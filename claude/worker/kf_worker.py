@@ -34,8 +34,8 @@ def country_code(value):
     if isinstance(value, dict): value = value.get("identifier") or value.get("name") or ""
     raw = str(value or "").strip().upper()
     if re.fullmatch(r"[A-Z]{2}", raw): return raw
-    return {"CZECHIA":"CZ","CZECH REPUBLIC":"CZ","ČESKO":"CZ","CESKO":"CZ",
-            "SLOVAKIA":"SK","SLOVAK REPUBLIC":"SK","SLOVENSKO":"SK",
+    return {"CZECHIA":"CZ","CZECH REPUBLIC":"CZ","ČESKÁ REPUBLIKA":"CZ","CESKA REPUBLIKA":"CZ","ČESKO":"CZ","CESKO":"CZ",
+            "SLOVAKIA":"SK","SLOVAK REPUBLIC":"SK","SLOVENSKÁ REPUBLIKA":"SK","SLOVENSKA REPUBLIKA":"SK","SLOVENSKO":"SK",
             "GERMANY":"DE","POLAND":"PL","AUSTRIA":"AT","HUNGARY":"HU"}.get(raw, "")
 
 def fetch_html(url):
@@ -148,7 +148,7 @@ def normalize_event(obj, page_url, seed):
     # Země kapel nelze bezpečně odvodit ze země konání koncertu.
     # Proto zakládáme pouze právě zpracovávanou kapelu; ostatní účinkující
     # zůstávají v datech zdrojové stránky, dokud jejich původ neověří další běh.
-    band_list = [{"name": seed["name"], "country_iso2": seed.get("country", ""), "city": city}]
+    band_list = [{"name": seed["name"], "country_iso2": seed.get("country", "")}]
     offers = obj.get("offers") or {}
     if isinstance(offers, list): offers = offers[0] if offers else {}
     price = str(offers.get("price")) if isinstance(offers, dict) and offers.get("price") is not None else ""
