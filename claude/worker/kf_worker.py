@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""K&F historical event collector. No LLM/API key beyond the protected K&F endpoint."""
+from __future__ import annotations
+import argparse, json, os, re, sys, time, unicodedata
+from collections import defaultdict
+from datetime import datetime
+from urllib.parse import urlparse
+import requests
+from bs4 import BeautifulSoup
+
+USER_AGENT = "KF-Historical-Collector/1.0 (+https://7x.wz.cz/_kf/)"
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"})
+TIMEOUT = 18
+MAX_PAGE_BYTES = 2_500_000
+
+def api_url(path):
+    return os.environ["KF_BASE_URL"].rstrip("/") + "/api/ai/" + path.lstrip("/")
+
+def api(method, path, payload=None):
+    headers = {"X-AI-Key": os.environ["AI_WRITE_KEY"], "Accept": "application/json"}
+    if payload is not None: headers["Content-Type"] = "application/json"
+    response = SESSION.request(method, api_url(path), headers=headers, json=payload, timeout=TIMEOUT)
+    if response.status_code >= 400: raise RuntimeError(f"API {path}: HTTP {response.status_code}: {response.text[:400]}")
+    return response.json()
+
+def norm(value):
+    value = unicodedata.normalize("NFKD", value or "")
+    value = "".join(c for c in value if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", value).strip().casefold()
+
+def country_code(value):
+    if isinstance(value, dict): value = value.get("identifier") or value.get("name") or ""
+    raw = str(value or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", raw): return raw
+    return {"CZECHIA":"CZ","CZECH REPUBLIC":"CZ","ČESKO":"CZ","CESKO":"CZ",
+            "SLOVAKIA":"SK","SLOVAK REPUBLIC":"SK","SLOVENSKO":"SK",
+            "GERMANY":"DE","POLAND":"PL","AUSTRIA":"AT","HUNGARY":"HU"}.get(raw, "")
+
+def fetch_html(url):
+    try:
+        r = SESSION.get(url, timeout=TIMEOUT, allow_redirects=True, stream=True)
+        if r.status_code != 200 or "text/html" not in r.headers.get("Content-Type", "").lower():
+            r.close(); return ""
+        chunks, size = [], 0
+        for chunk in r.iter_content(65536):
+            size += len(chunk)
+            if size > MAX_PAGE_BYTES: break
+            chunks.append(chunk)
+        r.close()
+        return b"".join(chunks).decode(r.encoding or "utf-8", errors="replace")
+    except requests.RequestException as exc:
+        print(f"WARN fetch {url}: {exc}", file=sys.stderr); return ""
+
+def search_pages(query, domains, limit=5):
+    found = []
+    for domain in domains:
+        try:
+            r = SESSION.get("https://www.bing.com/search", params={"q": f"{query} site:{domain}", "count": limit}, timeout=TIMEOUT)
+            soup = BeautifulSoup(r.text, "html.parser")
+            for a in soup.select("li.b_algo h2 a, h2 a"):
+                href = a.get("href", "")
+                host = (urlparse(href).hostname or "").lower()
+                if href.startswith("http") and (host == domain or host.endswith("." + domain)) and href not in found:
+                    found.append(href)
+                if len(found) >= limit * max(1, min(2, len(domains))): break
+        except requests.RequestException as exc:
+            print(f"WARN search {domain}: {exc}", file=sys.stderr)
+        time.sleep(0.35)
+    return found
+
+def walk_json(value):
+    if isinstance(value, list):
+        for item in value: yield from walk_json(item)
+    elif isinstance(value, dict):
+        yield value
+        if "@graph" in value: yield from walk_json(value["@graph"])
+        for key in ("mainEntity", "itemListElement"):
+            if key in value: yield from walk_json(value[key])
+
+def types_of(obj):
+    raw = obj.get("@type", [])
+    if isinstance(raw, str): raw = [raw]
+    return {str(x).rsplit("/", 1)[-1].lower() for x in raw}
+
+def first_text(value):
+    if isinstance(value, str): return value.strip()
+    if isinstance(value, dict): return str(value.get("name") or value.get("text") or "").strip()
+    if isinstance(value, list):
+        for item in value:
+            text = first_text(item)
+            if text: return text
+    return ""
+
+def date_parts(value):
+    if not value: return "", ""
+    value = value.strip()
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return dt.date().isoformat(), dt.strftime("%H:%M") if "T" in value else ""
+    except ValueError:
+        match = re.match(r"^(\d{4}-\d{2}-\d{2})", value)
+        return (match.group(1), "") if match else ("", "")
+
+def performers(value):
+    if not isinstance(value, list): value = [value] if value else []
+    result, seen = [], set()
+    for item in value:
+        name = first_text(item); key = norm(name)
+        if name and key not in seen:
+            seen.add(key); result.append({"name": name[:120]})
+    return result
+
+def event_objects(html):
+    soup = BeautifulSoup(html, "html.parser")
+    for script in soup.select('script[type="application/ld+json"]'):
+        try: data = json.loads(script.string or script.get_text())
+        except (ValueError, TypeError): continue
+        for obj in walk_json(data):
+            if types_of(obj) & {"event", "musicevent", "festival"}: yield obj
+
+def normalize_event(obj, page_url, seed):
+    name = first_text(obj.get("name"))
+    date_from, time_start = date_parts(str(obj.get("startDate") or ""))
+    if not name or not date_from: return None
+    location = obj.get("location") or {}
+    if isinstance(location, list): location = location[0] if location else {}
+    address = location.get("address") or {} if isinstance(location, dict) else {}
+    if isinstance(address, str): address_text, city, country = address, "", ""
+    elif isinstance(address, dict):
+        address_text = str(address.get("streetAddress") or "")
+        city = str(address.get("addressLocality") or address.get("addressRegion") or "")
+        country = country_code(address.get("addressCountry"))
+    else: address_text, city, country = "", "", ""
+    geo = location.get("geo") or {} if isinstance(location, dict) else {}
+    lat = geo.get("latitude") if isinstance(geo, dict) else None
+    lng = geo.get("longitude") if isinstance(geo, dict) else None
+    venue_name = first_text(location.get("name")) if isinstance(location, dict) else ""
+    country = country or seed.get("country", "")
+    city = city.strip()
+    band_list = performers(obj.get("performer"))
+    if not any(norm(x["name"]) == norm(seed["name"]) for x in band_list):
+        band_list.insert(0, {"name": seed["name"]})
+    for band in band_list:
+        band["country_iso2"] = country or seed.get("country", "")
+        band["city"] = city
+    offers = obj.get("offers") or {}
+    if isinstance(offers, list): offers = offers[0] if offers else {}
+    price = str(offers.get("price")) if isinstance(offers, dict) and offers.get("price") is not None else ""
+    if isinstance(offers, dict) and offers.get("priceCurrency"): price += " " + str(offers["priceCurrency"])
+    end_date, _ = date_parts(str(obj.get("endDate") or ""))
+    event = {"name":name[:160],"type":"festival" if "festival" in types_of(obj) else "concert",
+             "date_from":date_from,"date_to":end_date or date_from,"time_start":time_start,
+             "city":city,"country_iso2":country,
+             "description":BeautifulSoup(str(obj.get("description") or ""),"html.parser").get_text(" ",strip=True)[:5000],
+             "www":str(obj.get("url") or page_url)[:300],"price":price[:100]}
+    venue = None
+    if venue_name and city and country:
+        venue = {"name":venue_name[:120],"city":city[:120],"country_iso2":country,
+                 "address":address_text[:255],"www":str(location.get("url") or "")[:300]}
+        try:
+            if lat is not None and lng is not None: venue["lat"],venue["lng"] = float(lat),float(lng)
+        except (TypeError,ValueError): pass
+    if not city or not country: return None
+    return {"event":event,"venue":venue,"bands":band_list,"source_url":page_url,"sources":[page_url]}
+
+def add_seeds(raw):
+    for entry in re.split(r"[;\n]+", raw or ""):
+        entry = entry.strip()
+        if not entry: continue
+        name, country = entry.rsplit("|",1) if "|" in entry else (entry,"CZ")
+        result = api("POST","queue/add",{"name":name.strip(),"country":country.strip().upper()})
+        print(f"SEED {name.strip()}: {result}")
+
+def process_band(band, domains, max_pages):
+    name,country = band["name"],band.get("country","")
+    pages = search_pages(f'"{name}" (koncert OR festival OR gig)',domains,limit=max_pages)
+    events = defaultdict(list); fetched = 0
+    for url in pages[:max_pages*2]:
+        host = (urlparse(url).hostname or "").lower()
+        if not any(host == d or host.endswith("."+d) for d in domains): continue
+        html = fetch_html(url)
+        if not html: continue
+        fetched += 1
+        for obj in event_objects(html):
+            item = normalize_event(obj,url,band)
+            if item:
+                key = (norm(item["event"]["name"]),item["event"]["date_from"],norm(item["event"]["city"]))
+                events[key].append(item)
+        time.sleep(0.4)
+    imported,candidates = 0,[]
+    for matches in events.values():
+        first = matches[0]
+        all_sources = list(dict.fromkeys(x["source_url"] for x in matches))
+        domains_seen = {urlparse(x).hostname.lower() for x in all_sources}
+        first["sources"] = all_sources[:10]
+        first["verified"] = len(domains_seen) >= 2
+        first["bands"] = first.get("bands",[])[:8]
+        if first.get("venue") and not first["venue"].get("address") and not (
+            first["venue"].get("lat") is not None and first["venue"].get("lng") is not None):
+            first["venue"] = None
+        try:
+            result = api("POST","import",first)
+            print(f"IMPORT {first['event']['date_from']} {first['event']['name']}: {result}")
+            imported += 1
+        except Exception as exc:
+            candidates.append({"event":first["event"],"sources":all_sources,"error":str(exc)})
+            print(f"WARN import {first['event']['name']}: {exc}",file=sys.stderr)
+    progress = {"searched_pages":len(pages),"fetched_pages":fetched,"events_found":len(events),"events_sent":imported}
+    api("POST","queue/done",{"name":name,"country":country,"status":"done","progress":progress})
+    print(f"DONE {name}: {progress}")
+    return candidates
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--seed-bands",default=os.environ.get("SEED_BANDS",""))
+    parser.add_argument("--max-minutes",type=int,default=30)
+    parser.add_argument("--max-bands",type=int,default=100)
+    parser.add_argument("--max-pages",type=int,default=5)
+    args=parser.parse_args()
+    if not os.environ.get("KF_BASE_URL") or not os.environ.get("AI_WRITE_KEY"):
+        raise SystemExit("Missing KF_BASE_URL or AI_WRITE_KEY")
+    add_seeds(args.seed_bands)
+    config=api("GET","sources")
+    try:
+        with open("claude/worker/sources.json",encoding="utf-8") as f: domains=json.load(f).get("site_domains",[])
+    except (OSError,ValueError): domains=[]
+    for url in config.get("sources",[]):
+        host=(urlparse(url).hostname or "").lower()
+        if host and host not in domains: domains.insert(0,host)
+    domains=list(dict.fromkeys(domains))
+    if not domains: raise SystemExit("No crawl domains configured")
+    deadline=time.monotonic()+max(1,args.max_minutes)*60
+    processed,all_candidates=0,[]
+    while processed<args.max_bands and time.monotonic()<deadline:
+        item=api("GET","queue/next").get("band")
+        if not item: break
+        try: all_candidates.extend(process_band(item,domains,args.max_pages))
+        except Exception as exc:
+            print(f"ERROR {item.get('name')}: {exc}",file=sys.stderr)
+            try: api("POST","queue/done",{"name":item["name"],"country":item.get("country",""),"status":"todo","progress":{"last_error":str(exc)[:300]}})
+            except Exception as update_exc: print(f"ERROR queue reset: {update_exc}",file=sys.stderr)
+        processed+=1
+    with open("candidates.jsonl","w",encoding="utf-8") as f:
+        for item in all_candidates: f.write(json.dumps(item,ensure_ascii=False)+"\n")
+    print(f"Worker finished. Bands processed: {processed}; candidates: {len(all_candidates)}")
+
+if __name__=="__main__": main()
