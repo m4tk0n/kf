@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse, json, os, re, sys, time, unicodedata
 from collections import defaultdict
 from datetime import datetime
-from urllib.parse import urlparse, urlsplit, urlunsplit
+from urllib.parse import parse_qs, urlparse, urlsplit, urlunsplit
 import requests
 from bs4 import BeautifulSoup
 
@@ -53,25 +53,66 @@ def fetch_html(url):
     except requests.RequestException as exc:
         print(f"WARN fetch {url}: {exc}", file=sys.stderr); return ""
 
-def search_pages(query, domains, limit=5):
-    found = []
-    for domain in domains:
-        domain_found = 0
+def search_pages(query, domains, limit=10):
+    """Search the open web through Google; configured domains are extra hints, not a whitelist."""
+    name = query.split('"')[1] if '"' in query else query
+    queries = [
+        f'"{name}" koncert',
+        f'"{name}" koncerty',
+        f'"{name}" festival',
+        f'"{name}" live OR gig',
+        f'"{name}" akce OR vystoupení',
+        f'"{name}" 2020 OR 2021 OR 2022 OR 2023 OR 2024 OR 2025 OR 2026',
+    ]
+    # Known sources add extra targeted searches, but never restrict general Google results.
+    queries.extend(f'"{name}" site:{domain}' for domain in domains)
+    found, seen = [], set()
+    blocked_hosts = {
+        "google.com", "www.google.com", "accounts.google.com", "support.google.com",
+        "policies.google.com", "webcache.googleusercontent.com",
+    }
+    for search_query in queries:
         try:
-            r = SESSION.get("https://www.bing.com/search", params={"q": f"{query} site:{domain}", "count": limit}, timeout=TIMEOUT)
-            print(f"SEARCH HTTP {domain}: {r.status_code}; content-type={r.headers.get('Content-Type', '')}; bytes={len(r.content)}")
-            soup = BeautifulSoup(r.text, "html.parser")
-            for a in soup.select("li.b_algo h2 a, h2 a"):
-                href = a.get("href", "")
-                host = (urlparse(href).hostname or "").lower()
-                if href.startswith("http") and (host == domain or host.endswith("." + domain)) and href not in found:
-                    found.append(href)
-                    domain_found += 1
-                if domain_found >= limit: break
+            response = SESSION.get(
+                "https://www.google.com/search",
+                params={"q": search_query, "num": limit, "hl": "cs", "filter": "0"},
+                headers={"Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.7"},
+                timeout=TIMEOUT,
+            )
+            print(f"GOOGLE HTTP: {response.status_code}; bytes={len(response.content)}; query={search_query}")
+            if response.status_code != 200:
+                continue
+            soup = BeautifulSoup(response.text, "html.parser")
+            query_found = 0
+            for anchor in soup.select("a[href]"):
+                href = anchor.get("href", "").strip()
+                if href.startswith("/url?"):
+                    target = parse_qs(urlsplit(href).query).get("q", [""])[0]
+                    href = target
+                elif href.startswith("https://www.google.com/url?") or href.startswith("http://www.google.com/url?"):
+                    href = parse_qs(urlsplit(href).query).get("q", [""])[0]
+                if not href.startswith(("http://", "https://")):
+                    continue
+                parsed = urlsplit(href)
+                host = (parsed.hostname or "").lower()
+                if not host or host in blocked_hosts or host.endswith(".google.com"):
+                    continue
+                if host.startswith("webcache.") or host.endswith(".gstatic.com"):
+                    continue
+                normalized = urlunsplit((parsed.scheme, parsed.netloc, parsed.path, parsed.query, ""))
+                key = normalized.casefold()
+                if key in seen:
+                    continue
+                seen.add(key)
+                found.append(normalized)
+                query_found += 1
+                if query_found >= limit:
+                    break
+            print(f"GOOGLE RESULTS: {query_found}")
         except requests.RequestException as exc:
-            print(f"WARN search {domain}: {exc}", file=sys.stderr)
-        time.sleep(0.35)
-    print(f"SEARCH TOTAL: {len(found)} page(s) across {len(domains)} domain(s)")
+            print(f"WARN Google search: {exc}", file=sys.stderr)
+        time.sleep(0.7)
+    print(f"GOOGLE TOTAL: {len(found)} unique page(s) from {len(queries)} searches")
     return found
 
 def walk_json(value):
