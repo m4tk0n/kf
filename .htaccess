@@ -16,7 +16,7 @@ DirectoryIndex index.php index.html
 RewriteEngine On
 
 # AI API samostatného worker projektu obslouží /claude/index.php.
-RewriteRule ^claude/api/ai/(sources|lookup|import|queue/(add|next|done|stats))/?$ claude/index.php [QSA,L]
+RewriteRule ^claude/api/ai/(sources|lookup|import|queue/(add|next|done|stats|refresh))/?$ claude/index.php [QSA,L]
 
 RewriteRule ^debug/?$ index.php [L]
 RewriteRule ^events/([0-9]+)/([a-z0-9-]+)/?$ index.php?event=$1&slug=$2 [QSA,L,NC]
