@@ -59,6 +59,7 @@ def search_pages(query, domains, limit=5):
         domain_found = 0
         try:
             r = SESSION.get("https://www.bing.com/search", params={"q": f"{query} site:{domain}", "count": limit}, timeout=TIMEOUT)
+            print(f"SEARCH HTTP {domain}: {r.status_code}; content-type={r.headers.get('Content-Type', '')}; bytes={len(r.content)}")
             soup = BeautifulSoup(r.text, "html.parser")
             for a in soup.select("li.b_algo h2 a, h2 a"):
                 href = a.get("href", "")
@@ -70,6 +71,7 @@ def search_pages(query, domains, limit=5):
         except requests.RequestException as exc:
             print(f"WARN search {domain}: {exc}", file=sys.stderr)
         time.sleep(0.35)
+    print(f"SEARCH TOTAL: {len(found)} page(s) across {len(domains)} domain(s)")
     return found
 
 def walk_json(value):
