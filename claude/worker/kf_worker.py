@@ -84,7 +84,8 @@ def search_pages(query, domains, limit=10):
                 continue
             soup = BeautifulSoup(response.text, "html.parser")
             query_found = 0
-            for anchor in soup.select("a[href]"):
+            result_links = soup.select("div.MjjYud a[href], div.g a[href], #search a[href]")
+            for anchor in result_links:
                 href = anchor.get("href", "").strip()
                 if href.startswith("/url?"):
                     target = parse_qs(urlsplit(href).query).get("q", [""])[0]
