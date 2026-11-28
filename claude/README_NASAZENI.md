@@ -19,7 +19,7 @@ Pozor: `worker/` je potřeba z nasazení na server vyloučit (do `excluded` v `d
 3. **`/_kf/.env`** musí obsahovat `AI_WRITE_KEY` (dlouhý náhodný řetězec, 40+ znaků). Projekt `/claude/` ho načítá přes hlavní bootstrap; žádný vlastní `.env` nemá.
 4. **Commit a push** → tvůj workflow nasadí změny na server.
 5. **Zkouška API** (nahraď hodnoty):
-   `curl -H "X-AI-Key: TVUJ_KLIC" "https://7x.wz.cz/_kf/api/ai/queue/stats"` → má vrátit `{"todo":0,"doing":0,"done":0,"failed":0}`.
+   `curl -H "X-AI-Key: TVUJ_KLIC" "https://7x.wz.cz/_kf/claude/api/ai/queue/stats"` → má vrátit `{"todo":0,"doing":0,"done":0,"failed":0}`.
    Při 403 nesedí klíč, při 404 je `ai_import.enabled` vypnuté nebo se nenahrál `index.php`.
 6. **GitHub → Settings → Secrets and variables → Actions → New repository secret**:
    - `KF_BASE_URL` = `https://7x.wz.cz/_kf/claude/` (s lomítkem na konci)
