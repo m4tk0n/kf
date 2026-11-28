@@ -13,6 +13,7 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"})
 TIMEOUT = 18
 MAX_PAGE_BYTES = 2_500_000
+YEAR_FROM, YEAR_TO = 2020, 2026
 
 def api_url(path):
     return os.environ["KF_BASE_URL"].rstrip("/") + "/api/ai/" + path.lstrip("/")
@@ -123,6 +124,7 @@ def normalize_event(obj, page_url, seed):
     name = first_text(obj.get("name"))
     date_from, time_start = date_parts(str(obj.get("startDate") or ""))
     if not name or not date_from: return None
+    if not (YEAR_FROM <= int(date_from[:4]) <= YEAR_TO): return None
     location = obj.get("location") or {}
     if isinstance(location, list): location = location[0] if location else {}
     address = location.get("address") or {} if isinstance(location, dict) else {}
@@ -138,12 +140,10 @@ def normalize_event(obj, page_url, seed):
     venue_name = first_text(location.get("name")) if isinstance(location, dict) else ""
     country = country or seed.get("country", "")
     city = city.strip()
-    band_list = performers(obj.get("performer"))
-    if not any(norm(x["name"]) == norm(seed["name"]) for x in band_list):
-        band_list.insert(0, {"name": seed["name"]})
-    for band in band_list:
-        band["country_iso2"] = country or seed.get("country", "")
-        band["city"] = city
+    # Země kapel nelze bezpečně odvodit ze země konání koncertu.
+    # Proto zakládáme pouze právě zpracovávanou kapelu; ostatní účinkující
+    # zůstávají v datech zdrojové stránky, dokud jejich původ neověří další běh.
+    band_list = [{"name": seed["name"], "country_iso2": seed.get("country", ""), "city": city}]
     offers = obj.get("offers") or {}
     if isinstance(offers, list): offers = offers[0] if offers else {}
     price = str(offers.get("price")) if isinstance(offers, dict) and offers.get("price") is not None else ""
@@ -223,8 +223,13 @@ def main():
     add_seeds(args.seed_bands)
     config=api("GET","sources")
     try:
-        with open("claude/worker/sources.json",encoding="utf-8") as f: domains=json.load(f).get("site_domains",[])
-    except (OSError,ValueError): domains=[]
+        with open("claude/worker/sources.json",encoding="utf-8") as f:
+            source_config=json.load(f)
+            domains=source_config.get("site_domains",[])
+            YEAR_FROM=int(source_config.get("years_from",2020))
+            YEAR_TO=int(source_config.get("years_to",2026))
+    except (OSError,ValueError,TypeError):
+        domains=[]
     for url in config.get("sources",[]):
         host=(urlparse(url).hostname or "").lower()
         if host and host not in domains: domains.insert(0,host)
