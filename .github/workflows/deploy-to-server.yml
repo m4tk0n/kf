@@ -61,7 +61,7 @@ jobs:
           import subprocess
 
           excluded = (
-              ".git", ".github", ".env", "tests", "cache",
+              ".git", ".github", ".env", "tests", "cache", "claude/worker",
               "img", "uploads", "logs", "tmp", "ai-backups",
               ".ftp-deploy-sync-state.json",
           )
