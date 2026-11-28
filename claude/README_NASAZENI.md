@@ -18,15 +18,15 @@ Pozor: `worker/` je potřeba z nasazení na server vyloučit (do `excluded` v `d
 2. **Nastavení upravuj pouze v `/_kf/config.php`** podle `config_zmeny.txt`. Tím se vyhneš duplicitní konfiguraci.
 3. **`/_kf/.env`** musí obsahovat `AI_WRITE_KEY` (dlouhý náhodný řetězec, 40+ znaků). Projekt `/claude/` ho načítá přes hlavní bootstrap; žádný vlastní `.env` nemá.
 4. **Commit a push** → tvůj workflow nasadí změny na server.
-4. **Zkouška API** (nahraď hodnoty):
+5. **Zkouška API** (nahraď hodnoty):
    `curl -H "X-AI-Key: TVUJ_KLIC" "https://7x.wz.cz/_kf/api/ai/queue/stats"` → má vrátit `{"todo":0,"doing":0,"done":0,"failed":0}`.
    Při 403 nesedí klíč, při 404 je `ai_import.enabled` vypnuté nebo se nenahrál `index.php`.
-5. **GitHub → Settings → Secrets and variables → Actions → New repository secret**:
+6. **GitHub → Settings → Secrets and variables → Actions → New repository secret**:
    - `KF_BASE_URL` = `https://7x.wz.cz/_kf/claude/` (s lomítkem na konci)
    - `AI_WRITE_KEY` = stejný klíč jako na serveru
-6. **Spuštění**: GitHub → Actions → „KF worker“ → *Run workflow*, do pole `seed_bands` napiš `The Fialky|CZ;Vision Days|CZ`.
+7. **Spuštění**: GitHub → Actions → „KF worker“ → *Run workflow*, do pole `seed_bands` napiš `The Fialky|CZ;Vision Days|CZ`.
    Worker běží ~35 min, pak se sám spustí znovu, dokud je ve frontě práce. Hodinový cron je jen pojistka.
-7. **Kontrola výsledků**: potvrzené akce (≥ 2 nezávislé zdroje) se publikují rovnou. Nepotvrzené nebo sporné jdou do fronty `pending` (stránka *review*), u nich je v JSON `ai` seznam zdrojů a nevyřešených kapel.
+8. **Kontrola výsledků**: potvrzené akce (≥ 2 nezávislé zdroje) se publikují rovnou. Nepotvrzené nebo sporné jdou do fronty `pending` (stránka *review*), u nich je v JSON `ai` seznam zdrojů a nevyřešených kapel.
 
 ## Jak to rozhoduje
 - **Hledání duplicit** jde vždy přes `name` (bez rozlišení diakritiky a velikosti písmen), nikdy přes `name_ascii`. Sloupec `name_ascii` v tabulkách `pending` a `cities` je v DB povinný, plní ho stávající kód aplikace; moje kód ho nečte.
