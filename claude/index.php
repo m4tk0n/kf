@@ -21,7 +21,7 @@ function kf_dispatch(): void
     $m = [];
 
     // Chráněné API pro externí AI worker (vlastní autentizace hlavičkou X-AI-Key, bez CSRF a bez session).
-    if (preg_match('~^api/ai/([a-z]+(?:/[a-z]+)?)$~', $path, $am)) {
+    if (preg_match('~^(?:claude/)?api/ai/([a-z]+(?:/[a-z]+)?)$~', $path, $am)) {
         api_ai_handle($am[1]);
     }
 
