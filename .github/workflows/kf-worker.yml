@@ -7,7 +7,7 @@ on:
         description: "Kapely ve formátu Název|CZ;Další kapela|SK (nepovinné)"
         required: false
         type: string
-        default: ""
+        default: "Vision Days|CZ"
   schedule:
     - cron: "17 * * * *"
 
