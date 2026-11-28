@@ -136,7 +136,7 @@ return [
         'rate_limit_window_sec' => 3600,
         'rate_limit_max_hits' => 120,   // max. POST požadavků na IP za rate_limit_window_sec
         'rate_limit_max_entries' => 5000, // strop záznamů v data/ratelimit.json
-        'ai_endpoint_max_hits' => 60,   // max. požadavků na AI endpoint za rate_limit_window_sec
+        'ai_endpoint_max_hits' => 600,   // max. požadavků na AI endpoint za rate_limit_window_sec
         'auth_fail_max_hits' => 20,     // neplatné session tokeny, neplatný state/CSRF a podobné pokusy na IP za rate_limit_window_sec
         'install_key_max_hits' => 10,   // pokusy o zadání INSTALL_KEY na IP za rate_limit_window_sec
     ],
@@ -282,9 +282,11 @@ return [
         'endpoint' => 'api/ai', // GET api/ai/sources, POST api/ai/import (hlavička X-AI-Key = AI_WRITE_KEY z .env)
         'max_body_bytes' => 262144, // 256 kB na jeden požadavek
         'max_items_per_request' => 10,
-        'auto_approve' => false, // false => do fronty pending, true => rovnou publikovat
+        'auto_approve' => false, // obecné automatické schvalování zůstává vypnuté
+        'publish_verified' => true, // pouze balíčky ověřené ze dvou nezávislých domén se mohou publikovat
         'max_sources_per_run' => 3,
         'max_new_events_per_run' => 10,
+        'queue_max_tries' => 20,
         'sources' => [
             'https://punkhudba.wz.cz/koncerty/',
         ],
