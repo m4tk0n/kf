@@ -56,6 +56,7 @@ def fetch_html(url):
 def search_pages(query, domains, limit=5):
     found = []
     for domain in domains:
+        domain_found = 0
         try:
             r = SESSION.get("https://www.bing.com/search", params={"q": f"{query} site:{domain}", "count": limit}, timeout=TIMEOUT)
             soup = BeautifulSoup(r.text, "html.parser")
@@ -64,7 +65,8 @@ def search_pages(query, domains, limit=5):
                 host = (urlparse(href).hostname or "").lower()
                 if href.startswith("http") and (host == domain or host.endswith("." + domain)) and href not in found:
                     found.append(href)
-                if len(found) >= limit * max(1, min(2, len(domains))): break
+                    domain_found += 1
+                if domain_found >= limit: break
         except requests.RequestException as exc:
             print(f"WARN search {domain}: {exc}", file=sys.stderr)
         time.sleep(0.35)
@@ -177,7 +179,7 @@ def add_seeds(raw):
 
 def process_band(band, domains, max_pages):
     name,country = band["name"],band.get("country","")
-    pages = search_pages(f'"{name}" (koncert OR festival OR gig)',domains,limit=max_pages)
+    pages = search_pages(f'"{name}" (koncert OR festival OR gig)',domains,limit=2)
     events = defaultdict(list); fetched = 0
     for url in pages[:max_pages*2]:
         host = (urlparse(url).hostname or "").lower()
@@ -215,6 +217,7 @@ def process_band(band, domains, max_pages):
     return candidates
 
 def main():
+    global YEAR_FROM, YEAR_TO
     parser=argparse.ArgumentParser()
     parser.add_argument("--seed-bands",default=os.environ.get("SEED_BANDS",""))
     parser.add_argument("--max-minutes",type=int,default=30)
