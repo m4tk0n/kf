@@ -44,7 +44,7 @@ def add_seeds(session: requests.Session, raw: str):
         if not entry:
             continue
         name, country = entry.rsplit("|", 1) if "|" in entry else (entry, "CZ")
-        result = api(session, "POST", "queue/add", {"name": name.strip(), "country": country.strip().upper()})
+        result = api(session, "POST", "queue/add", {"name": name.strip(), "country": country.strip().upper(), "force": True})
         print(f"SEED {name.strip()}: {result}")
 
 
@@ -180,10 +180,19 @@ def main():
     if not os.environ.get("KF_BASE_URL") or not os.environ.get("AI_WRITE_KEY"):
         raise SystemExit("Missing KF_BASE_URL or AI_WRITE_KEY")
     session = make_session()
-    add_seeds(session, args.seed_bands)
     cfg = api(session, "GET", "sources")
-    refreshed = api(session, "GET", "queue/refresh")
+    refreshed = None
+    for attempt in range(12):
+        try:
+            refreshed = api(session, "GET", "queue/refresh")
+            break
+        except RuntimeError as exc:
+            if "HTTP 404" not in str(exc) or attempt == 11:
+                raise
+            print(f"Waiting for server deployment before queue refresh ({attempt + 1}/12)...")
+            time.sleep(15)
     print(f"QUEUE REFRESH: {refreshed}")
+    add_seeds(session, args.seed_bands)
     try:
         with open("claude/worker/sources.json", encoding="utf-8") as handle:
             source_config = json.load(handle)

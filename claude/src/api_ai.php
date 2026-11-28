@@ -67,7 +67,7 @@ function api_ai_handle(string $sub): never
     }
     if ($sub === 'queue/add' && $method === 'POST') {
         $d = $body();
-        json_out(ai_queue_add((string)($d['name'] ?? ''), (string)($d['country'] ?? '')));
+        json_out(ai_queue_add((string)($d['name'] ?? ''), (string)($d['country'] ?? ''), !empty($d['force'])));
     }
     if ($sub === 'queue/done' && $method === 'POST') {
         $d = $body();

@@ -20,7 +20,7 @@ Zadat kapelu jednou do fronty a nechat GitHub Actions automaticky objevit její 
 Seznam domén není whitelist pro stahování. Objevené veřejné stránky lze zpracovat, pokud odpovídají podporovanému adaptéru nebo obsahují JSON-LD.
 
 ## Průběh
-1. Seed se přidá do serverové fronty.
+1. Worker počká na dostupnost nového serverového API, obnoví starší dokončené položky a seed přidá do serverové fronty. Ruční seed kapelu vždy znovu zařadí ke zpracování.
 2. Worker objeví profily kapely na podporovaných zdrojích.
 3. Projde všechny roční archivy v nastaveném rozsahu; limit `--max-pages` je bezpečnostní strop, výchozí 100.
 4. Z každé stránky vytěží koncerty z běžného HTML i JSON-LD.
@@ -37,7 +37,7 @@ Seznam domén není whitelist pro stahování. Objevené veřejné stránky lze 
 - Záznamy z jediné domény zůstávají neověřené a podléhají existujícím pravidlům schvalování. Automatické schvalování všech záznamů se nezapíná.
 
 ## Spuštění a kontrola
-- GitHub Actions → KF worker → Run workflow.
+- GitHub Actions → KF worker → Run workflow; worker se také spouští po změnách samotné pipeline nebo jejího serverového API.
 - Seed: `Vision Days|CZ`.
 - Výchozí běh: 30 minut, nejvýše 100 kapel a 100 archivních stránek na kapelu.
 - Log musí obsahovat počty objevených profilů, zdrojových stránek, stažených stránek, vytěžených akcí, sloučených akcí, importů a chyb.

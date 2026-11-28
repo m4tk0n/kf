@@ -1,6 +1,14 @@
 name: KF worker
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "claude/worker/**"
+      - "claude/src/ai_import.php"
+      - "claude/src/api_ai.php"
+      - "config.php"
+      - ".github/workflows/kf-worker.yml"
   workflow_dispatch:
     inputs:
       seed_bands:
@@ -38,7 +46,7 @@ jobs:
         env:
           KF_BASE_URL: ${{ secrets.KF_BASE_URL }}
           AI_WRITE_KEY: ${{ secrets.AI_WRITE_KEY }}
-          SEED_BANDS: ${{ inputs.seed_bands }}
+          SEED_BANDS: ${{ inputs.seed_bands || 'Vision Days|CZ' }}
         run: |
           set -euo pipefail
           python -m unittest discover -s claude/worker/tests -v

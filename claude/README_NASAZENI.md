@@ -11,8 +11,8 @@
 - `AI_WRITE_KEY` = stejný tajný klíč jako v `/_kf/.env`. Klíč nevypisuj do logů ani dokumentace.
 
 ## Automatická pipeline
-1. GitHub Actions spouští worker ručně nebo každou hodinu.
-2. Worker obnoví dokončené položky fronty po intervalu `ai_import.queue_recheck_sec` (výchozí týden), aby se dohledávaly nové koncerty.
+1. GitHub Actions spouští worker po změnách pipeline, ručně nebo každou hodinu.
+2. Worker nejprve počká na dostupnost serverového API. Ruční seed kapelu vždy znovu zařadí; plánovaný běh obnoví dokončené položky fronty po intervalu `ai_import.queue_recheck_sec` (výchozí týden), aby se dohledávaly nové koncerty.
 3. Pro zadanou kapelu objeví profily pomocí Google, Bing a DuckDuckGo. Pokud vyhledávač vrátí 403/429, přeskočí ho a zkusí další.
 4. Zdrojové adaptéry projdou Bandzone roční archivy (od roku 2007 do aktuálního roku), Darkzin archiv a dostupné archivy Festivaly.eu.
 5. Každý adaptér zpracovává běžné HTML; JSON-LD je doplňkový univerzální zdroj.

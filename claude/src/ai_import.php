@@ -384,7 +384,7 @@ function ai_queue_file(): string
 }
 
 /** Přidá kapelu do fronty. Kapely mimo crawl_countries se do fronty nedávají. */
-function ai_queue_add(string $name, string $country): array
+function ai_queue_add(string $name, string $country, bool $force = false): array
 {
     $name = ai_str($name, 120);
     $country = strtoupper(ai_str($country, 2));
@@ -395,12 +395,19 @@ function ai_queue_add(string $name, string $country): array
         return ['added' => false, 'reason' => 'foreign'];
     }
     $max = (int)cfg('ai_import.queue_max', 3000);
-    return json_locked(ai_queue_file(), static function (array &$d) use ($name, $country, $max): array {
+    return json_locked(ai_queue_file(), static function (array &$d) use ($name, $country, $max, $force): array {
         $d['items'] = $d['items'] ?? [];
         foreach ($d['items'] as $k => $it) {
             if (mb_strtolower((string)$it['name']) === mb_strtolower($name) && ($it['country'] === $country || $it['country'] === '' || $country === '')) {
                 if ($it['country'] === '' && $country !== '') {
                     $d['items'][$k]['country'] = $country;
+                }
+                if ($force) {
+                    $d['items'][$k]['status'] = 'todo';
+                    $d['items'][$k]['progress'] = new stdClass();
+                    $d['items'][$k]['updated'] = time();
+                    $d['items'][$k]['tries'] = 0;
+                    return ['added' => false, 'reason' => 'requeued', 'status' => 'todo'];
                 }
                 return ['added' => false, 'reason' => 'known', 'status' => $it['status']];
             }
