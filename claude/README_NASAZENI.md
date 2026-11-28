@@ -23,7 +23,7 @@ Očekávaná odpověď je JSON s počty `todo`, `doing`, `done`, `failed`. HTTP 
 4. Výsledky běhu jsou v artefaktu `kf-candidates-<run id>`.
 
 ## Co worker dělá
-- Vyhledává stránky s akcemi přes Bing na doménách v `worker/sources.json` a na zdroji uvedeném v `config.php`.
+- Vyhledává přes Google na celém webu bez omezení na předem zadané domény. Pro každou kapelu používá několik českých i anglických dotazů; domény v `worker/sources.json` a zdroje z `config.php` přidávají pouze doplňkové cílené dotazy, nejsou whitelistem.
 - Stahuje HTML a čte pouze strukturovaná data `schema.org` (`Event`, `MusicEvent`, `Festival`) v JSON-LD.
 - Slučuje stejné akce podle názvu, data a města. Dvě různé zdrojové domény označí akci jako ověřenou; jedna doména ji odešle jako neověřenou.
 - Neověřené záznamy jdou do `pending`. Ověřené záznamy se publikují pouze pokud je v `config.php` výslovně `ai_import.publish_verified = true`; `auto_approve` zůstává `false`.
@@ -34,4 +34,4 @@ Očekávaná odpověď je JSON s počty `todo`, `doing`, `done`, `failed`. HTTP 
 - Klíč se posílá pouze v hlavičce `X-AI-Key`; nevypisuje se do logu.
 - Nové záznamy bez ověření dvou nezávislých domén se nevydávají jako ověřené.
 - Doporučený první běh: jedna kapela. Zkontroluj výsledek ve frontě schvalování a stáhni artefakt kandidátů.
-- Dostupnost výsledků Bing a strukturovaných dat závisí na zdrojích a může být omezena poskytovatelem vyhledávače či hostingu.
+- Dostupnost výsledků Google a strukturovaných dat závisí na zdrojích a může být omezena poskytovatelem vyhledávače či hostingu. Google může vrátit blokaci nebo CAPTCHA; worker stav a počet výsledků vypisuje do logu.
