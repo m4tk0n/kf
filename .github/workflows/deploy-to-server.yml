@@ -125,6 +125,7 @@ jobs:
               f"open -p {q(os.environ['FTP_PORT'])} {q(os.environ['FTP_SERVER'])}",
               f"user {q(os.environ['FTP_USERNAME'])} {q(os.environ['FTP_PASSWORD'])}",
               f"rm -r -f {q(posixpath.join(remote_root, 'tests'))}",
+              f"rm -r -f {q(posixpath.join(remote_root, 'claude/worker'))}",
           ]
 
           # Git does not track empty directories. If a directory is absent from
