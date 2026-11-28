@@ -2,7 +2,6 @@
 Options -Indexes
 DirectoryIndex index.php index.html
 
-# Dočasně zakázat indexaci a ukládání obsahu do mezipaměti.
 <IfModule mod_headers.c>
   Header always set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex"
   Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
@@ -10,18 +9,16 @@ DirectoryIndex index.php index.html
   Header always set Expires "0"
 </IfModule>
 
-# tajné soubory
 <FilesMatch "^(\.env|env\.example|config\.php|bootstrap\.php)$">
   Require all denied
 </FilesMatch>
 
-# pretty URL: vše, co není soubor ani složka, jde do index.php (auth/google/login, profile, admin/users ...)
 RewriteEngine On
 
-# /debug/ je zároveň adresář statických souborů; tuto adresu vždy předat routeru.
-RewriteRule ^debug/?$ index.php [L]
+# AI API samostatného worker projektu obslouží /claude/index.php.
+RewriteRule ^claude/api/ai/(sources|lookup|import|queue/(add|next|done|stats))/?$ claude/index.php [QSA,L]
 
-# Detail: ID je identifikátor, slug pouze čitelný doplněk.
+RewriteRule ^debug/?$ index.php [L]
 RewriteRule ^events/([0-9]+)/([a-z0-9-]+)/?$ index.php?event=$1&slug=$2 [QSA,L,NC]
 RewriteRule ^events/([0-9]+)/?$ index.php?event=$1 [QSA,L,NC]
 RewriteRule ^bands/([0-9]+)/([a-z0-9-]+)/?$ index.php?band=$1&slug=$2 [QSA,L,NC]
