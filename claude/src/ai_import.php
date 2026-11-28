@@ -455,6 +455,25 @@ function ai_queue_update(string $name, string $country, string $status, array $p
     });
 }
 
+function ai_queue_refresh(): array
+{
+    $interval = max(3600, (int)cfg('ai_import.queue_recheck_sec', 604800));
+    return json_locked(ai_queue_file(), static function (array &$d) use ($interval): array {
+        $now = time();
+        $requeued = 0;
+        foreach (($d['items'] ?? []) as $k => $it) {
+            if (($it['status'] ?? '') === 'done' && ($now - (int)($it['updated'] ?? 0)) >= $interval) {
+                $d['items'][$k]['status'] = 'todo';
+                $d['items'][$k]['progress'] = ['recheck' => true, 'previous_progress' => $it['progress'] ?? []];
+                $d['items'][$k]['updated'] = $now;
+                $d['items'][$k]['tries'] = 0;
+                $requeued++;
+            }
+        }
+        return ['requeued' => $requeued, 'interval_sec' => $interval];
+    });
+}
+
 function ai_queue_stats(): array
 {
     $c = ['todo' => 0, 'doing' => 0, 'done' => 0, 'failed' => 0];

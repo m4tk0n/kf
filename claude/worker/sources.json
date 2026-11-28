@@ -1,16 +1,12 @@
 {
-  "years_from": 2020,
-  "years_to": 2026,
-  "site_domains": [
-    "bandzone.cz",
-    "punkhudba.wz.cz",
-    "punk.cz",
-    "thepunkavec.cz",
-    "festivaly.eu",
-    "periferia.cz",
-    "podparou.cz"
+  "years_from": 2007,
+  "years_to": 2099,
+  "max_archive_pages_per_band": 100,
+  "sources": [
+    {"id": "bandzone", "domain": "bandzone.cz", "adapter": "bandzone", "priority": 1, "enabled": true},
+    {"id": "darkzin", "domain": "darkzin.cz", "adapter": "darkzin", "priority": 2, "enabled": true},
+    {"id": "festivaly", "domain": "festivaly.eu", "adapter": "festivaly", "priority": 3, "enabled": true}
   ],
-  "extra_keywords": ["Brněnec fest", "Fest Pod Parou", "Vision Days"],
-  "blocked_domains": ["facebook.com", "instagram.com", "fb.com", "x.com", "twitter.com", "tiktok.com"],
-  "country_hint": "CZ,SK"
+  "search_engines": ["google", "bing", "duckduckgo"],
+  "blocked_domains": ["facebook.com", "instagram.com", "fb.com", "x.com", "twitter.com", "tiktok.com"]
 }

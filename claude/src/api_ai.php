@@ -11,6 +11,7 @@ declare(strict_types=1);
  *   GET  api/ai/queue/next     – přidělí kapelu k procházení
  *   POST api/ai/queue/done     – {name, country?, status: todo|done|failed, progress?}
  *   GET  api/ai/queue/stats
+ *   GET  api/ai/queue/refresh – vrátí dokončené kapely po intervalu do fronty k opakované kontrole
  */
 function api_ai_handle(string $sub): never
 {
@@ -60,6 +61,9 @@ function api_ai_handle(string $sub): never
     }
     if ($sub === 'queue/stats' && $method === 'GET') {
         json_out(ai_queue_stats());
+    }
+    if ($sub === 'queue/refresh' && $method === 'GET') {
+        json_out(ai_queue_refresh());
     }
     if ($sub === 'queue/add' && $method === 'POST') {
         $d = $body();

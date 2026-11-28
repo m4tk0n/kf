@@ -287,6 +287,7 @@ return [
         'max_sources_per_run' => 3,
         'max_new_events_per_run' => 10,
         'queue_max_tries' => 20,
+        'queue_recheck_sec' => 604800, // po týdnu znovu automaticky projít archiv a dohledat nové koncerty
         'sources' => [
             'https://punkhudba.wz.cz/koncerty/',
         ],

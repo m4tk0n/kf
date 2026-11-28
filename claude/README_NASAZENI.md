@@ -1,37 +1,42 @@
-# K&F: automatické sbírání historických akcí a kapel
+# K&F: automatická pipeline pro sběr koncertů
 
 ## Architektura
-- Projekt běží samostatně z `/_kf/claude/`, ale používá společný `/_kf/bootstrap.php`, `/_kf/.env`, `/_kf/config.php` a databázi.
+- Projekt běží z `/_kf/claude/`, používá společný `/_kf/bootstrap.php`, `/_kf/.env`, `/_kf/config.php` a databázi.
 - Nevytvářej `claude/.env` ani `claude/config.php`.
-- `claude/worker/` běží pouze v GitHub Actions; na webový server se nemusí nahrávat.
-- API je na `https://7x.wz.cz/_kf/claude/api/ai/...`; root `.htaccess` předává tyto požadavky do `claude/index.php`.
+- `claude/worker/` běží pouze v GitHub Actions; FTP deploy jej záměrně vylučuje.
+- API: `https://7x.wz.cz/_kf/claude/api/ai/...`; root `.htaccess` předává požadavky do `claude/index.php`.
 
-## Secrets
-V GitHub → Settings → Secrets and variables → Actions musí být:
+## GitHub Actions secrets
 - `KF_BASE_URL` = `https://7x.wz.cz/_kf/claude/`
-- `AI_WRITE_KEY` = přesně stejný klíč jako `AI_WRITE_KEY` v `/_kf/.env`.
+- `AI_WRITE_KEY` = stejný tajný klíč jako v `/_kf/.env`. Klíč nevypisuj do logů ani dokumentace.
+
+## Automatická pipeline
+1. GitHub Actions spouští worker ručně nebo každou hodinu.
+2. Worker obnoví dokončené položky fronty po intervalu `ai_import.queue_recheck_sec` (výchozí týden), aby se dohledávaly nové koncerty.
+3. Pro zadanou kapelu objeví profily pomocí Google, Bing a DuckDuckGo. Pokud vyhledávač vrátí 403/429, přeskočí ho a zkusí další.
+4. Zdrojové adaptéry projdou Bandzone roční archivy (od roku 2007 do aktuálního roku), Darkzin archiv a dostupné archivy Festivaly.eu.
+5. Každý adaptér zpracovává běžné HTML; JSON-LD je doplňkový univerzální zdroj.
+6. Události se sjednotí podle data, města a podobnosti názvu. Dvě různé zdrojové domény znamenají ověření; jediná doména zůstává neověřená.
+7. Záznamy se posílají přes stávající chráněné API do K&F. Platí nastavení `ai_import.publish_verified` a `ai_import.auto_approve`; automatické schvalování všech záznamů se nezapíná.
+8. Pokud nebyl nalezen profil nebo se nepodařilo stáhnout žádnou stránku, kapela zůstane ve stavu `todo` a další hodinový běh to zkusí znovu.
 
 ## API kontrola
-`curl -H "X-AI-Key: TVUJ_KLIC" "https://7x.wz.cz/_kf/claude/api/ai/queue/stats"`
+```bash
+curl -H "X-AI-Key: TVUJ_KLIC" "https://7x.wz.cz/_kf/claude/api/ai/queue/stats"
+```
+Očekává se JSON s počty `todo`, `doing`, `done`, `failed`. Endpoint `queue/refresh` vrací starší dokončené položky do fronty.
 
-Očekávaná odpověď je JSON s počty `todo`, `doing`, `done`, `failed`. HTTP 403 znamená nesprávný nebo nenačtený klíč; 404 znamená chybnou cestu nebo vypnutý `ai_import.enabled`; 500 obvykle znamená chybu bootstrapu, DB nebo PHP modulu.
-
-## Spuštění
-1. Otevři GitHub → Actions → `KF worker` → `Run workflow`.
-2. Do `seed_bands` můžeš zadat např. `The Fialky|CZ;Vision Days|CZ`.
-3. Worker přidá kapely do serverové fronty a začne je zpracovávat. Plánované spuštění každou hodinu pokračuje ve frontě, pokud zůstala nedokončená práce.
-4. Výsledky běhu jsou v artefaktu `kf-candidates-<run id>`.
-
-## Co worker dělá
-- Vyhledává přes Google na celém webu bez omezení na předem zadané domény. Pro každou kapelu používá několik českých i anglických dotazů; domény v `worker/sources.json` a zdroje z `config.php` přidávají pouze doplňkové cílené dotazy, nejsou whitelistem.
-- Stahuje HTML a čte pouze strukturovaná data `schema.org` (`Event`, `MusicEvent`, `Festival`) v JSON-LD.
-- Slučuje stejné akce podle názvu, data a města. Dvě různé zdrojové domény označí akci jako ověřenou; jedna doména ji odešle jako neověřenou.
-- Neověřené záznamy jdou do `pending`. Ověřené záznamy se publikují pouze pokud je v `config.php` výslovně `ai_import.publish_verified = true`; `auto_approve` zůstává `false`.
-- Worker nevolá Anthropic ani jinou placenou AI službu. V této verzi nepoužívá OCR; stránky bez JSON-LD zatím neumí spolehlivě vytěžit.
-- Kapely v jednom balíčku jsou omezené na osm položek, aby se vešly do limitu `max_items_per_request = 10` (akce + místo + kapely).
+## Spuštění a kontrola
+- GitHub → Actions → KF worker → Run workflow.
+- Vstupní formát: `Vision Days|CZ;The Fialky|CZ`.
+- Výchozí limit: 30 minut, 100 kapel, 100 zdrojových stránek na kapelu.
+- Artefakt `kf-pipeline-<run id>` obsahuje souhrn zpracování.
+- Log musí uvádět objevené profily, zdrojové stránky, stažené stránky, vytěžené a sloučené akce, importy a chyby.
+- Testy parserů se spouštějí před každým sběrem: `python -m unittest discover -s claude/worker/tests -v`.
 
 ## Bezpečnost a limity
-- Klíč se posílá pouze v hlavičce `X-AI-Key`; nevypisuje se do logu.
-- Nové záznamy bez ověření dvou nezávislých domén se nevydávají jako ověřené.
-- Doporučený první běh: jedna kapela. Zkontroluj výsledek ve frontě schvalování a stáhni artefakt kandidátů.
-- Dostupnost výsledků Google a strukturovaných dat závisí na zdrojích a může být omezena poskytovatelem vyhledávače či hostingu. Google může vrátit blokaci nebo CAPTCHA; worker stav a počet výsledků vypisuje do logu.
+- Klíč se posílá pouze v hlavičce `X-AI-Key`.
+- Worker nevolá placenou LLM službu.
+- Neúplný klub se nezakládá bez adresy nebo GPS; samotná akce vyžaduje město a zemi.
+- Veřejné archivy nejsou zárukou absolutní úplnosti. HTML se může změnit, zdroje mohou omezit automatické stahování nebo odstranit historii.
+- Workflow success znamená, že proces doběhl bez pádu; skutečný výsledek se posuzuje podle počtu vytěžených a importovaných akcí a následné kontroly v K&F.
