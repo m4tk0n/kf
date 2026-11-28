@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse, json, os, re, sys, time, unicodedata
 from collections import defaultdict
 from datetime import datetime
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlsplit, urlunsplit
 import requests
 from bs4 import BeautifulSoup
 
@@ -121,6 +121,9 @@ def event_objects(html):
             if types_of(obj) & {"event", "musicevent", "festival"}: yield obj
 
 def normalize_event(obj, page_url, seed):
+    parts = urlsplit(page_url)
+    page_url = urlunsplit((parts.scheme, parts.netloc, parts.path, "", ""))
+    if len(page_url) > 255: return None
     name = first_text(obj.get("name"))
     date_from, time_start = date_parts(str(obj.get("startDate") or ""))
     if not name or not date_from: return None
@@ -192,7 +195,7 @@ def process_band(band, domains, max_pages):
     for matches in events.values():
         first = matches[0]
         all_sources = list(dict.fromkeys(x["source_url"] for x in matches))
-        domains_seen = {urlparse(x).hostname.lower() for x in all_sources}
+        domains_seen = {(urlparse(x).hostname or "").lower().removeprefix("www.") for x in all_sources}
         first["sources"] = all_sources[:10]
         first["verified"] = len(domains_seen) >= 2
         first["bands"] = first.get("bands",[])[:8]
