@@ -29,7 +29,10 @@ def api(session: requests.Session, method: str, path: str, payload=None):
     response = session.request(method, api_url(path), headers=headers, json=payload, timeout=25)
     if response.status_code >= 400:
         raise RuntimeError(f"API {path}: HTTP {response.status_code}: {response.text[:400]}")
-    return response.json()
+    try:
+        return response.json()
+    except ValueError as exc:
+        raise RuntimeError(f"API {path}: non-JSON HTTP {response.status_code}: {response.text[:200]}") from exc
 
 
 def norm(value: str) -> str:
@@ -186,10 +189,10 @@ def main():
         try:
             refreshed = api(session, "GET", "queue/refresh")
             break
-        except RuntimeError as exc:
-            if "HTTP 404" not in str(exc) or attempt == 11:
+        except Exception as exc:
+            if "HTTP 403" in str(exc) or attempt == 11:
                 raise
-            print(f"Waiting for server deployment before queue refresh ({attempt + 1}/12)...")
+            print(f"Waiting for server deployment before queue refresh ({attempt + 1}/12): {exc}")
             time.sleep(15)
     print(f"QUEUE REFRESH: {refreshed}")
     add_seeds(session, args.seed_bands)
