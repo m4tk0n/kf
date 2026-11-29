@@ -31,15 +31,15 @@ function seed_install_page(string $title, string $body, int $status = 200): neve
         . '<title>' . e($title) . '</title><style>'
         . ':root{color-scheme:light dark;--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--bd:#d9dde5;--ok:#1a7f37;--warn:#9a6700;--err:#cf222e;--ac:#0b5fff}'
         . '@media(prefers-color-scheme:dark){:root{--bg:#12151b;--fg:#e6e9ef;--card:#1b2029;--bd:#2f3745;--ok:#3fb950;--warn:#d29922;--err:#f85149;--ac:#5b9bff}}'
-        . '*{box-sizing:border-box}body{margin:0;padding:16px;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}'
-        . 'main{max-width:900px;margin:0 auto}h1{font-size:1.4rem;margin:.2em 0 .7em}h2{font-size:1.05rem;margin:0 0 .5em}'
+        . '*{box-sizing:border-box}body{margin:0;padding:16px;font:8px/1.35 system-ui,sans-serif;background:var(--bg);color:var(--fg)}'
+        . 'main{max-width:900px;margin:0 auto}h1{font-size:8px;margin:.2em 0 .7em}h2{font-size:8px;margin:0 0 .5em}'
         . '.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;margin:0 0 14px}'
-        . 'table{width:100%;border-collapse:collapse}td,th{padding:7px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top;font-size:.92rem}'
-        . 'th{font-weight:600}.state{display:inline-block;border-radius:6px;padding:1px 7px;font-size:.8rem;font-weight:600;color:#fff}'
+        . 'table{width:100%;border-collapse:collapse}td,th{padding:7px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top;font-size:8px}'
+        . 'th{font-weight:600}.state{display:inline-block;border-radius:6px;padding:1px 7px;font-size:8px;font-weight:600;color:#fff}'
         . '.ok{background:var(--ok)}.warn{background:var(--warn)}.err{background:var(--err)}'
         . 'button{padding:10px 16px;border:0;border-radius:8px;background:var(--ac);color:#fff;font:inherit;font-weight:600;cursor:pointer}'
         . 'button:disabled{opacity:.5;cursor:not-allowed}.muted{opacity:.75}.error{border-left:4px solid var(--err);padding-left:10px}'
-        . 'code{overflow-wrap:anywhere;font-size:.9em}.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}'
+        . 'code{overflow-wrap:anywhere;font-size:8px}.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}'
         . '</style></head><body><main><h1>' . e($title) . '</h1>' . $body . '</main></body></html>';
     exit;
 }
