@@ -94,7 +94,7 @@ function assetVersion($relativePath) {
         <input id="race-city" name="mesto" type="text" maxlength="255" disabled>
         <label for="race-color">Vyber barvu</label>
         <select id="race-color" name="barva" required>
-            <option value="#28a745">Zelená</option>
+            <option value="#28a745"> </option>
             <option value="#e53935">Červená</option>
             <option value="#4090ff">Modrá</option>
             <option value="#f57c00">Oranžová</option>
