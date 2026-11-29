@@ -39,7 +39,10 @@ try {
     if (!$colorColumn) {
         $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN barva CHAR(7) NULL");
     }
-    $pdo->exec("ALTER TABLE {$quotedTable} MODIFY datum_do DATE NULL");
+    $dateToColumn = $pdo->query("SHOW COLUMNS FROM {$quotedTable} LIKE 'datum_do'")->fetch();
+    if ($dateToColumn && strtoupper((string)($dateToColumn['Null'] ?? 'NO')) !== 'YES') {
+        $pdo->exec("ALTER TABLE {$quotedTable} MODIFY datum_do DATE NULL");
+    }
     $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
     if ($method === 'GET') {
