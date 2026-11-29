@@ -445,6 +445,46 @@ function route_seed_test_query(): never
     seed_admin_guard();
     header('Content-Type: application/json; charset=utf-8');
     header('Cache-Control: no-store');
+    // Přímý režim: zadání URL provede skutečný HTTP GET ze serveru.
+    $directUrl = trim(post_str('url', 2048));
+    if ($directUrl !== '') {
+        if (!filter_var($directUrl, FILTER_VALIDATE_URL) || !preg_match('~^https?://~i', $directUrl)) {
+            http_response_code(400);
+            echo json_encode(['error' => 'Zadej platnou HTTP nebo HTTPS URL.'], JSON_UNESCAPED_UNICODE);
+            exit;
+        }
+        try {
+            $response = http_request($directUrl, [
+                'method' => 'GET', 'timeout' => 20, 'max_bytes' => 524288, 'max_redirects' => 4,
+                'headers' => ['Accept: text/html,application/xhtml+xml,application/json,text/plain,*/*'],
+            ]);
+            $contentType = (string)($response['headers']['content-type'] ?? '');
+            $body = (string)$response['body'];
+            $title = '';
+            if (preg_match('~<title[^>]*>(.*?)</title>~is', $body, $match)) {
+                $title = trim(html_entity_decode(strip_tags($match[1]), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+            }
+            $decoded = json_decode($body, true);
+            if (json_last_error() === JSON_ERROR_NONE && is_array($decoded)) {
+                $output = json_encode($decoded, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+            } elseif (stripos($contentType, 'html') !== false || preg_match('~<html|<!doctype~i', $body)) {
+                $clean = preg_replace('~<(script|style|noscript|svg)[^>]*>.*?</\\\\1>~is', ' ', $body) ?? $body;
+                $output = trim(preg_replace('/[ \\t]+/u', ' ', html_entity_decode(strip_tags($clean), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
+            } else {
+                $output = trim($body);
+            }
+            echo json_encode([
+                'source' => 'Přímé načtení URL', 'url' => (string)$response['url'],
+                'status' => (int)$response['status'], 'bytes' => strlen($body),
+                'content_type' => $contentType, 'title' => $title,
+                'result' => mb_substr($output !== '' ? $output : 'Server vrátil prázdné tělo odpovědi.', 0, 30000),
+            ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        } catch (Throwable $e) {
+            http_response_code(502);
+            echo json_encode(['error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
+        }
+        exit;
+    }
     $source = post_str('source', 20);
     $query = mb_substr(trim(post_str('query', 250)), 0, 250);
     $targets = [
