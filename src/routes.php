@@ -498,7 +498,7 @@ function route_seed_stop_post(): never
     if (in_array((string)$job['status'], ['queued', 'running'], true)) {
         q("UPDATE " . seed_table('seed_jobs') . " SET status='cancelled',error_message=?,finished_at=? WHERE id=? AND status IN ('queued','running')",
             ['Ukončeno správcem.', time(), $jobId]);
-        seed_live_log($jobId, 'warning', 'Běh byl ručně ukončen správcem.');
+        q('INSERT INTO ' . seed_table('seed_logs') . ' (job_id,level,message,created_at) VALUES (?,?,?,?)', [$jobId, 'warning', 'Běh byl ručně ukončen správcem.', time()]);
     }
     redirect('seed/log?id=' . $jobId);
 }
