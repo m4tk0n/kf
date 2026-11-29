@@ -620,3 +620,45 @@ body.filter-mode #monthly-view .shift-person3 {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
 }
+
+
+/* Formulář závodní akce */
+.race-modal-content {
+    max-width: 380px;
+    max-height: 90dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.race-modal-content h3 { text-align: center; margin: 0 0 8px; }
+.race-modal-content label { font-size: 13px; font-weight: 600; color: #444; }
+.race-modal-content input,
+.race-modal-content select,
+.race-modal-content textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    color: #222;
+    font: inherit;
+    font-size: 15px;
+}
+.race-modal-content textarea { resize: vertical; }
+.race-modal-content input:disabled { background: #eee; color: #777; }
+.race-save-btn {
+    margin-top: 6px;
+    padding: 11px;
+    border: 0;
+    border-radius: 7px;
+    background: #28a745;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
+.race-save-btn:disabled { opacity: .6; }
+.race-form-error { color: #dc3545; font-size: 13px; white-space: normal; }
