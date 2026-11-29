@@ -175,7 +175,12 @@ document.addEventListener('DOMContentLoaded', () => {
         event.preventDefault();
         if (!isRacesMode || !isEditMode) return;
         const from = raceDateFrom.value;
-        const to = raceType.value === 'zavod' ? from : raceDateTo.value;
+        const isRace = raceType.value === 'zavod';
+        if (isRace) {
+            raceColor.value = '#28a745';
+            raceColor.disabled = true;
+        }
+        const to = isRace ? from : raceDateTo.value;
         if (!from || (to && to < from)) {
             raceError.textContent = 'Zkontroluj datum od a datum do.';
             return;
@@ -191,7 +196,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 nazev: document.getElementById('race-name').value.trim(),
                 mesto: raceType.value === 'zavod' ? raceCity.value.trim() : '',
                 popis: document.getElementById('race-description').value.trim(),
-                barva: raceColor.value
+                barva: isRace ? '#28a745' : raceColor.value
             });
             closeRaceModal();
             await renderCalendar();
