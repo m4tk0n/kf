@@ -111,16 +111,25 @@ def _first(value) -> str:
     return ""
 
 def _performer_bands(value, fallback: dict) -> list[dict]:
-    """Return every named performer from Event JSON-LD, retaining the searched band."""
+    """Return all named performers; only assign a country when the source supports it."""
     values = value if isinstance(value, list) else [value]
     result, seen = [], set()
+    fallback_name = str(fallback.get("name") or "").strip()
     for item in values:
         name = _first(item)
         key = name.casefold()
-        if name and key not in seen:
-            seen.add(key)
-            result.append({"name": name[:255], "country_iso2": fallback.get("country", "")})
-    fallback_name = str(fallback.get("name") or "").strip()
+        if not name or key in seen:
+            continue
+        seen.add(key)
+        country = ""
+        if key == fallback_name.casefold():
+            country = fallback.get("country", "")
+        elif isinstance(item, dict):
+            address = item.get("address") or {}
+            if isinstance(address, dict):
+                country = country_code(_first(address.get("addressCountry")))
+            country = country or country_code(str(item.get("country_iso2") or item.get("country") or ""))
+        result.append({"name": name[:255], "country_iso2": country})
     if fallback_name and fallback_name.casefold() not in seen:
         result.append({"name": fallback_name[:255], "country_iso2": fallback.get("country", "")})
     return result
