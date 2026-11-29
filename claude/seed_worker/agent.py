@@ -391,6 +391,8 @@ def _record_event(state, args, year_from, year_to):
     key = (_normal(name), date_from, _normal(city), country)
     events = state.setdefault("events", [])
     current = next((e for e in events if tuple(e.get("_key", [])) == key), None)
+    if current is None and len(events) >= MAX_EVENTS:
+        return {"ok": False, "error": "event_budget_reached"}
     if current is None:
         current = {
             "_key": list(key), "name": name,
@@ -558,10 +560,9 @@ def persist_candidates(session, job, state, reporter):
     for event in events:
         sources = event.get("source_urls", [])
         domains = {domain_of(url) for url in sources}
-        if len(domains) >= 2:
-            verified += 1
         if not sources:
             continue
+        saved_for_event = False
         for source_url in sources:
             source = state.get("visited", {}).get(source_url, {})
             item = {
@@ -582,10 +583,14 @@ def persist_candidates(session, job, state, reporter):
             try:
                 result = api(session, "POST", "result", {"job_id": int(job["id"]), "item": item})
                 if result.get("ok"):
-                    sent += 1
+                    saved_for_event = True
             except Exception as exc:
                 errors += 1
                 reporter(f"Zápis výsledku selhal ({event.get('name','')}): {str(exc)[:250]}", "error")
+        if saved_for_event:
+            sent += 1
+            if len(domains) >= 2:
+                verified += 1
     return sent, errors, verified
 
 
