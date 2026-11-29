@@ -29,9 +29,10 @@ async function renderCalendar() {
         try {
             raceEvents = await loadRaceEvents(formatDate(startDate), formatDate(endDate));
         } catch (error) {
+            // Kalendář musí zůstat vykreslený i bez dostupných závodních dat.
+            // Chyba načtení nesmí nahradit celou mřížku chybovou hláškou.
             console.error('Závodní akce nelze načíst.', error);
-            calendarEl.textContent = 'Závodní akce se nepodařilo načíst.';
-            return;
+            raceEvents = [];
         }
     } else {
         try {
