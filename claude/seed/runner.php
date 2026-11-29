@@ -2,6 +2,8 @@
 // claude/seed/runner.php
 declare(strict_types=1);
 
+require_once __DIR__ . '/search.php';
+
 function seed_live_log(int $job, string $level, string $message): void
 {
     q('INSERT INTO ' . seed_table('seed_logs') . ' (job_id, level, message, created_at) VALUES (?, ?, ?, ?)',
@@ -79,35 +81,8 @@ function seed_live_search(string $query): array
                 $url = trim(html_entity_decode((string)$href, ENT_QUOTES | ENT_HTML5, 'UTF-8'));
                 if ($url === '') continue;
 
-                $parts = parse_url($url);
-                $rawHost = strtolower((string)($parts['host'] ?? ''));
-                $path = (string)($parts['path'] ?? '');
-                $params = [];
-                if (isset($parts['query'])) parse_str((string)$parts['query'], $params);
-
-                // Google uses both relative /url?... and absolute google.com/url?... links.
-                if (($path === '/url' && preg_match('~(^|\\.)google\\.[a-z.]+$~i', $rawHost))
-                    || str_starts_with($url, '/url?')) {
-                    $url = (string)($params['q'] ?? $params['url'] ?? '');
-                // Bing wraps results in /ck/a?u=a1<base64url>.
-                } elseif (preg_match('~(^|\\.)bing\\.com$~i', $rawHost) && str_ends_with($path, '/ck/a')) {
-                    $token = (string)($params['u'] ?? '');
-                    if (str_starts_with($token, 'a1')) {
-                        $encoded = substr($token, 2);
-                        $encoded = strtr($encoded, '-_', '+/');
-                        $encoded .= str_repeat('=', (4 - strlen($encoded) % 4) % 4);
-                        $decoded = base64_decode($encoded, true);
-                        $token = is_string($decoded) ? $decoded : '';
-                    }
-                    $url = preg_match('~^https?://~i', $token) ? $token : '';
-                // DuckDuckGo uses /l/?uddg=<encoded destination>.
-                } elseif (str_contains($url, 'duckduckgo.com/l/')) {
-                    $url = (string)($params['uddg'] ?? '');
-                }
-
-                $url = trim(html_entity_decode($url, ENT_QUOTES | ENT_HTML5, 'UTF-8'));
-                if (str_starts_with($url, '//')) $url = 'https:' . $url;
-                if (!preg_match('~^https?://~i', $url)) continue;
+                $url = seed_live_unwrap_search_url($url);
+                if ($url === '') continue;
 
                 $host = strtolower((string)parse_url($url, PHP_URL_HOST));
                 if ($host === ''
