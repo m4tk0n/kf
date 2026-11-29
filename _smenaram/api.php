@@ -37,24 +37,28 @@ try {
 
         $osoba1 = $normalizeShift($input['osoba1'] ?? null);
         $osoba2 = $normalizeShift($input['osoba2'] ?? null);
+        $osoba3 = $normalizeShift($input['osoba3'] ?? null);
 
-        if ($osoba1 === null && $osoba2 === null) {
+        if ($osoba1 === null && $osoba2 === null && $osoba3 === null) {
             $stmt = $pdo->prepare("DELETE FROM `{$tableName}` WHERE datum = :datum");
             $stmt->execute([':datum' => $datum]);
         } else {
             // Každý placeholder je unikátní: funguje i s vypnutou emulací PDO prepared statements.
-            $sql = "INSERT INTO `{$tableName}` (datum, osoba1, osoba2)
-                    VALUES (:datum, :osoba1, :osoba2)
+            $sql = "INSERT INTO `{$tableName}` (datum, osoba1, osoba2, osoba3)
+                    VALUES (:datum, :osoba1, :osoba2, :osoba3)
                     ON DUPLICATE KEY UPDATE
                         osoba1 = :update_osoba1,
-                        osoba2 = :update_osoba2";
+                        osoba2 = :update_osoba2,
+                        osoba3 = :update_osoba3";
             $stmt = $pdo->prepare($sql);
             $stmt->execute([
                 ':datum' => $datum,
                 ':osoba1' => $osoba1,
                 ':osoba2' => $osoba2,
+                ':osoba3' => $osoba3,
                 ':update_osoba1' => $osoba1,
                 ':update_osoba2' => $osoba2,
+                ':update_osoba3' => $osoba3,
             ]);
         }
 
@@ -70,7 +74,7 @@ try {
         }
 
         $stmt = $pdo->prepare(
-            "SELECT datum, osoba1, osoba2
+            "SELECT datum, osoba1, osoba2, osoba3
              FROM `{$tableName}`
              WHERE datum BETWEEN :start AND :end"
         );
@@ -81,6 +85,7 @@ try {
             $result[$row['datum']] = [
                 'Osoba1' => $row['osoba1'],
                 'Osoba2' => $row['osoba2'],
+                'Osoba3' => $row['osoba3'],
             ];
         }
 
