@@ -1,5 +1,5 @@
 name: K&F seed collector
-# Manual-only collector; no schedule trigger.
+# Runs on demand and polls the persistent seed queue every five minutes.
 
 on:
   push:
@@ -13,6 +13,8 @@ on:
       - "claude/index.php"
       - ".github/workflows/kf-seed-worker.yml"
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
 
 permissions:
   contents: read
@@ -38,6 +40,8 @@ jobs:
         env:
           KF_BASE_URL: ${{ secrets.KF_BASE_URL }}
           AI_WRITE_KEY: ${{ secrets.AI_WRITE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
           SEED_RETRY_LAST: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[seed-retry]') }}
         run: |
           set -euo pipefail

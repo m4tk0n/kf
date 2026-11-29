@@ -256,7 +256,9 @@ def main():
     if not job:
         print("SEED QUEUE EMPTY")
         return
-    try: run_job(session, job)
+    try:
+        from agent import run_agent_job
+        run_agent_job(session, job)
     except Exception as exc:
         try:
             api(session, "POST", "log", {"job_id": int(job["id"]), "logs": [{"level": "error", "message": "Worker fatal error: " + str(exc)[:3500]}]})

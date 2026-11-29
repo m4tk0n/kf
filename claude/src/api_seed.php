@@ -51,7 +51,7 @@ function api_seed_handle(string $sub): never
     if ($sub === 'next' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'GET') {
         db()->beginTransaction();
         try {
-            $job = q("SELECT id,band_name,year_from,year_to,country_code FROM " . seed_table('seed_jobs') . " WHERE status='queued' OR (status='running' AND started_at < ?) ORDER BY id ASC LIMIT 1 FOR UPDATE", [time() - 1800])->fetch();
+            $job = q("SELECT id,band_name,year_from,year_to,country_code,search_state FROM " . seed_table('seed_jobs') . " WHERE status='queued' OR (status='running' AND started_at < ?) ORDER BY id ASC LIMIT 1 FOR UPDATE", [time() - 1800])->fetch();
             if (!$job) {
                 db()->commit();
                 json_out(['job' => null]);
@@ -76,6 +76,19 @@ function api_seed_handle(string $sub): never
             : false;
         if ($status === false) json_out(['error' => 'job_not_found'], 404);
         json_out(['job_id' => $jobId, 'status' => (string)$status, 'cancelled' => $status === 'cancelled']);
+    }
+
+    if ($sub === 'checkpoint' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
+        $state = $d['state'] ?? null;
+        if ($jobId < 1 || !is_array($state)) json_out(['error' => 'invalid_checkpoint'], 422);
+        $encoded = json_encode($state, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE);
+        if (!is_string($encoded) || strlen($encoded) > 900000) json_out(['error' => 'checkpoint_too_large'], 413);
+        $updated = q("UPDATE " . seed_table('seed_jobs') . " SET search_state=? WHERE id=? AND status <> 'cancelled'", [$encoded, $jobId])->rowCount();
+        if (!$updated && q('SELECT status FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn() === false) {
+            json_out(['error' => 'job_not_found'], 404);
+        }
+        json_out(['ok' => true]);
     }
 
     if ($sub === 'log' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
@@ -117,7 +130,10 @@ function api_seed_handle(string $sub): never
         $url = (string)($item['source_url'] ?? $ev['www'] ?? '');
         if (!filter_var($url, FILTER_VALIDATE_URL) || !preg_match('~^https?://~i', $url)) json_out(['error' => 'invalid_source_url'], 422);
         $title = (string)($ev['name'] ?? '');
-        $html = '<title>' . htmlspecialchars($title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</title>';
+        $sourceTitle = mb_substr((string)($item['source_title'] ?? $title), 0, 450);
+        $sourceExcerpt = mb_substr((string)($item['source_excerpt'] ?? ''), 0, 1600);
+        $html = '<title>' . htmlspecialchars($sourceTitle, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</title>'
+            . ($sourceExcerpt !== '' ? '<p>' . htmlspecialchars($sourceExcerpt, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</p>' : '');
         $sourceId = seed_live_source($jobId, $url, $html, 200);
         $location = [
             'name' => (string)($venue['name'] ?? ''),
@@ -147,6 +163,11 @@ function api_seed_handle(string $sub): never
                 $performerData = ['name' => $performerName];
                 $performerCountry = strtoupper(trim((string)(is_array($performer) ? ($performer['country_iso2'] ?? '') : '')));
                 if (preg_match('/^[A-Z]{2}$/', $performerCountry)) $performerData['country_iso2'] = $performerCountry;
+                $playTime = trim((string)(is_array($performer) ? ($performer['time_play'] ?? '') : ''));
+                if (preg_match('/^\d{1,2}:\d{2}$/', $playTime)) $performerData['time_play'] = $playTime;
+                $role = trim((string)(is_array($performer) ? ($performer['role'] ?? '') : ''));
+                if ($role !== '') $performerData['role'] = mb_substr($role, 0, 30);
+                $performerData['sort_order'] = count($schema['performer']);
                 $schema['performer'][] = $performerData;
             }
         }

@@ -292,7 +292,7 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
     }
     q('INSERT IGNORE INTO ' . seed_table('seed_source_links') . ' (source_id,event_id,field_name,evidence) VALUES (?,?,?,?)',[$source,$eventId,'event',$url]);
     $performers=$ev['performer'] ?? []; if (!is_array($performers)) $performers=[$performers];
-    $bandIds=[];
+    $bandIds=[]; $performerMeta=[];
     foreach ($performers as $p) {
         $n = seed_live_name($p);
         if ($n !== '') {
@@ -302,12 +302,23 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
             } elseif (seed_live_norm($n) === seed_live_norm($band)) {
                 $bandCountry = $country;
             }
-            $bandIds[] = seed_live_band($job, $n, $bandCountry);
+            $bandId = seed_live_band($job, $n, $bandCountry);
+            $bandIds[] = $bandId;
+            $playTime = is_array($p) ? trim((string)($p['time_play'] ?? '')) : '';
+            if (!preg_match('/^\d{1,2}:\d{2}$/', $playTime)) $playTime = '';
+            $performerMeta[$bandId] = [
+                'role' => is_array($p) && !empty($p['role']) ? mb_substr((string)$p['role'], 0, 30) : 'performer',
+                'sort_order' => is_array($p) ? max(0, (int)($p['sort_order'] ?? 0)) : 0,
+                'time_play' => $playTime !== '' ? $playTime . ':00' : null,
+            ];
         }
     }
     if (!$bandIds && $band!=='') $bandIds[]=seed_live_band($job,$band,$country);
     foreach (array_unique(array_filter($bandIds)) as $bid) {
-        q('INSERT IGNORE INTO ' . seed_table('seed_event_bands') . ' (event_id,band_id,role,sort_order) VALUES (?,?,?,?)',[$eventId,$bid,'performer',0]);
+        $meta = $performerMeta[$bid] ?? ['role'=>'performer','sort_order'=>0,'time_play'=>null];
+        q('INSERT INTO ' . seed_table('seed_event_bands') . ' (event_id,band_id,role,sort_order,time_play) VALUES (?,?,?,?,?)
+           ON DUPLICATE KEY UPDATE time_play=COALESCE(VALUES(time_play),time_play)',
+          [$eventId,$bid,$meta['role'],$meta['sort_order'],$meta['time_play']]);
         q('INSERT IGNORE INTO ' . seed_table('seed_source_links') . ' (source_id,band_id,field_name,evidence) VALUES (?,?,?,?)',[$source,$bid,'performer',$band]);
     }
     if ($venueId) q('INSERT IGNORE INTO ' . seed_table('seed_source_links') . ' (source_id,venue_id,field_name,evidence) VALUES (?,?,?,?)',[$source,$venueId,'location',$venueName]);
