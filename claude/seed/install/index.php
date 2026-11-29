@@ -268,7 +268,7 @@ if (is_post()) {
             ? 'Seed tabulky jsou připravené. Existující tabulky nebyly přepsány ani smazány.'
             : 'Instalace se zastavila při první chybě. Již vytvořené tabulky zůstávají zachovány; po opravě lze instalaci bezpečně spustit znovu.')
         . '</p><table><thead><tr><th>Soubor</th><th>Stav</th><th>Výsledek</th></tr></thead><tbody>' . $rows . '</tbody></table></div>'
-        . '<div class="card"><a href="' . e(url('claude/seed/install/')) . '">Zpět na přehled seed instalace</a></div>';
+        . '<div class="card"><a href="' . e(url('seed/history')) . '">Zpět na přehled seed instalace</a></div>';
     seed_install_page('Seed databáze – výsledek', $body, $result['ok'] ? 200 : 500);
 }
 
