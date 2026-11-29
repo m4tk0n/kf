@@ -101,3 +101,15 @@ Stránka Seed history obsahuje vlastní navigaci: historii úloh, log AI workeru
 - Schvalování zatím zobrazuje souhrn a frontu pending seed entit; stránka nic automaticky nepřenáší do produkce.
 - Validator provádí pouze kontroly konzistence a data nemění.
 - DB přehled uvádí počet řádků, velikost dat a indexů v KB a poslední dostupný čas zápisu.
+
+
+### Ruční spuštění procházení
+
+V soukromé navigaci je stránka `seed/run` (Spustit procházení). Aktuálně podporuje ruční zadání procházení jedné kapely:
+- Našeptávač hledá názvy v produkční tabulce kapel, v pending návrzích kapel a v `seed_bands`.
+- Stejné názvy slučuje do jednoho výsledku a u výsledku uvádí dostupné zdroje.
+- Uživatel vybere konkrétní záznam a rozsah let.
+- Vytvoří se řádek v `seed_jobs` a položka ve frontě workeru `data/ai_queue.json`.
+- Worker převezme rozsah let z konkrétní položky fronty a aktualizuje stav i průběh příslušného řádku `seed_jobs`.
+- Procházení začne při nejbližším spuštění workeru (plánovaně každou hodinu); formulář sám nespouští GitHub Actions okamžitě.
+- Procházení akcí, klubů/míst a turné zatím není implementováno; položky jsou v rozhraní označeny jako připravované.
