@@ -103,49 +103,50 @@ function turnOffEditMode() {
 function toggleYearlyView() {
     const monthlyView = document.getElementById('monthly-view');
     const yearlyView = document.getElementById('yearly-view');
+    const racesView = document.getElementById('races-view');
     const checkBtn = document.getElementById('check-btn');
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
     const racesBtn = document.getElementById('races-btn');
-    const racesView = document.getElementById('races-view');
 
-    const opening = yearlyView?.classList.contains('hidden') && racesView?.classList.contains('hidden');
+    const opening = monthlyView?.classList.contains('hidden');
 
     if (opening) {
-        isYearlyView = true;
-        isRacesMode = false;
-        displayYear = currentDate.getFullYear();
-        turnOffEditMode();
-        isFilterMode = false;
-        document.body.classList.remove('filter-mode');
-        checkBtn?.classList.remove('active');
-        checkBtn?.classList.add('disabled');
-        pencilBtn?.classList.add('disabled');
-
-        monthlyView?.classList.add('hidden');
-        if (isRacesMode) {
-            racesView?.classList.remove('hidden');
-            yearlyView?.classList.add('hidden');
-            renderRacesOverview();
-        } else {
-            yearlyView?.classList.remove('hidden');
-            racesView?.classList.add('hidden');
-            renderYearlyOverview();
-        }
-        menuBtn?.classList.add('active');
+        isYearlyView = false;
+        checkBtn?.classList.remove('disabled');
+        pencilBtn?.classList.remove('disabled');
+        yearlyView?.classList.add('hidden');
+        racesView?.classList.add('hidden');
+        monthlyView?.classList.remove('hidden');
+        menuBtn?.classList.remove('active');
         racesBtn?.classList.toggle('active', isRacesMode);
+        renderCalendar();
         return;
     }
 
-    isYearlyView = false;
-    checkBtn?.classList.remove('disabled');
-    pencilBtn?.classList.remove('disabled');
-    yearlyView?.classList.add('hidden');
-    racesView?.classList.add('hidden');
-    monthlyView?.classList.remove('hidden');
-    menuBtn?.classList.remove('active');
-    racesBtn?.classList.remove('active');
-    renderCalendar();
+    displayYear = currentDate.getFullYear();
+    turnOffEditMode();
+    isFilterMode = false;
+    document.body.classList.remove('filter-mode');
+    checkBtn?.classList.remove('active');
+    checkBtn?.classList.add('disabled');
+    pencilBtn?.classList.add('disabled');
+    monthlyView?.classList.add('hidden');
+    menuBtn?.classList.add('active');
+
+    if (isRacesMode) {
+        isYearlyView = true;
+        yearlyView?.classList.add('hidden');
+        racesView?.classList.remove('hidden');
+        racesBtn?.classList.add('active');
+        renderRacesOverview();
+    } else {
+        isYearlyView = true;
+        racesView?.classList.add('hidden');
+        yearlyView?.classList.remove('hidden');
+        racesBtn?.classList.remove('active');
+        renderYearlyOverview();
+    }
 }
 
 function changeMonth(delta) {
@@ -159,7 +160,7 @@ function changeYear(delta) {
     else renderYearlyOverview();
 }
 
-async function renderRacesOverview() {
+async async function renderRacesOverview() {
     const yearDisplay = document.getElementById('races-year-display');
     const container = document.getElementById('races-container');
     if (!container) return;
@@ -169,7 +170,7 @@ async function renderRacesOverview() {
     container.textContent = 'Načítání…';
 
     try {
-        const events = await loadRaceEvents(`${'${year}'}-01-01`, `${'${year}'}-12-31`);
+        const events = await loadRaceEvents(`${year}-01-01`, `${year}-12-31`);
         if (year !== displayYear || !isRacesMode || document.getElementById('races-view')?.classList.contains('hidden')) return;
 
         container.replaceChildren();
@@ -185,12 +186,12 @@ async function renderRacesOverview() {
             const dates = document.createElement('div');
             dates.className = 'race-event-dates';
             const formatShortDate = value => {
-                const [y, m, d] = value.split('-');
-                return `${'${Number(d)}'}.${'${Number(m)}.'}`;
+                const [, month, day] = value.split('-');
+                return `${Number(day)}.${Number(month)}.`;
             };
             dates.textContent = event.datum_od === event.datum_do
                 ? formatShortDate(event.datum_od)
-                : `${'${formatShortDate(event.datum_od)}'} – ${'${formatShortDate(event.datum_do)}'}`;
+                : `${formatShortDate(event.datum_od)} – ${formatShortDate(event.datum_do)}`;
 
             const details = document.createElement('div');
             details.className = 'race-event-details';
@@ -198,6 +199,7 @@ async function renderRacesOverview() {
             name.className = 'race-event-name';
             name.textContent = event.nazev || '';
             details.appendChild(name);
+
             if (event.popis) {
                 const description = document.createElement('div');
                 description.className = 'race-event-description';
@@ -214,9 +216,6 @@ async function renderRacesOverview() {
     }
 }
 
-
-// Přepnutí režimu Závody: používá stejný měsíční kalendář,
- // ale načítá výhradně záznamy z tabulky smenaram_z.
 function toggleRacesView() {
     const monthlyView = document.getElementById('monthly-view');
     const yearlyView = document.getElementById('yearly-view');
