@@ -31,10 +31,13 @@ function api_seed_handle(string $sub): never
         try {
             $job = q('SELECT id,status,started_at,search_iterations,pages_visited,events_found,events_verified,error_message FROM ' . seed_table('seed_jobs') . ' ORDER BY id DESC LIMIT 1 FOR UPDATE')->fetch();
             if (!$job) { db()->commit(); json_out(['ok'=>false,'reason'=>'no_jobs'],404); }
-            if (in_array($job['status'], ['queued','running'], true)) {
+            if ($job['status'] === 'queued') {
                 db()->commit();
-                json_out(['ok'=>false,'reason'=>'already_active','job_id'=>(int)$job['id'],'status'=>(string)$job['status'],'started_at'=>$job['started_at']===null?null:(int)$job['started_at'],'search_iterations'=>(int)$job['search_iterations'],'pages_visited'=>(int)$job['pages_visited'],'events_found'=>(int)$job['events_found'],'events_verified'=>(int)$job['events_verified'],'error_message'=>$job['error_message']]);
+                json_out(['ok'=>false,'reason'=>'already_queued','job_id'=>(int)$job['id'],'status'=>'queued']);
             }
+            // Worker workflow is serialized by GitHub concurrency. A new retry run can only
+            // reach this endpoint after the previous run has ended/cancelled, so a leftover
+            // running row is an abandoned claim and must be requeued instead of deadlocking.
             q("UPDATE " . seed_table('seed_jobs') . " SET status='queued',search_iterations=0,pages_visited=0,events_found=0,events_verified=0,error_message=NULL,started_at=NULL,finished_at=NULL WHERE id=?", [(int)$job['id']]);
             db()->commit();
             seed_live_log((int)$job['id'], 'info', 'Úloha byla znovu zařazena do Python worker fronty.');
