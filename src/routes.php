@@ -531,7 +531,7 @@ function route_seed_run_post(): never
     } catch(Throwable $e) { error_log('seed start: '.$e->getMessage()); redirect('seed/run?m=queue_error'); }
 }
 
-/** Samostatný krátký krok seed procesu, volaný stránkou živého logu. */
+/** Samostatný krátký krok seed procesu, volaný stránkou živého logu (jeden dotaz nebo jedna stránka na požadavek). */
 function route_seed_process(): never
 {
     seed_admin_guard();
