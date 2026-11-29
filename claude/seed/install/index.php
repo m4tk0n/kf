@@ -207,14 +207,14 @@ function seed_install_migration_files(): array
 function seed_install_execute_migration_statement(PDO $pdo, string $statement): string
 {
     $sql = trim($statement);
-    if (!preg_match('/^ALTER\\s+TABLE\\s+([A-Za-z0-9_]+)\\s+ADD\\s+(?:COLUMN\\s+)?([A-Za-z0-9_]+)\\b/i', $sql, $match)) {
+    if (!preg_match('/^ALTER\\s+TABLE\\s+([A-Za-z0-9_]+)\\s+ADD\\s+(COLUMN|KEY|INDEX)\\s+([A-Za-z0-9_]+)\\b/i', $sql, $match)) {
         $pdo->exec($statement);
         return 'provedeno';
     }
 
     $table = $match[1];
-    $object = $match[2];
-    $isColumn = (bool)preg_match('/^ALTER\\s+TABLE\\s+[A-Za-z0-9_]+\\s+ADD\\s+COLUMN\\b/i', $sql);
+    $object = $match[3];
+    $isColumn = strtoupper($match[2]) === 'COLUMN';
     if ($isColumn) {
         $exists = (bool)q(
             'SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
