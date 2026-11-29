@@ -29,7 +29,7 @@ function seed_live_unwrap_search_url(string $href): string
             $token = is_string($decoded) ? $decoded : '';
         }
         $url = preg_match('~^https?://~i', $token) ? $token : '';
-    } elseif (str_contains($url, 'duckduckgo.com/l/')) {
+    } elseif (str_contains($url, 'duckduckgo.com/l/') || str_starts_with($url, '/l/?')) {
         $url = (string)($params['uddg'] ?? '');
     }
 
