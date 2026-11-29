@@ -15,7 +15,6 @@ USER_AGENT = "KF-Historical-Collector/2.0 (+https://7x.wz.cz/_kf/)"
 TIMEOUT = 22
 MAX_PAGE_BYTES = 3_000_000
 TODAY = date.today()
-ALLOW_FUTURE_EVENTS = False
 
 
 def country_code(value: str, fallback: str = "") -> str:
@@ -128,7 +127,7 @@ def extract_jsonld(html: str, page_url: str, band: dict) -> list[dict]:
                 continue
             start = str(obj.get("startDate") or "")
             event_date, _ = parse_date(start)
-            if not event_date or (not ALLOW_FUTURE_EVENTS and event_date > TODAY.isoformat()):
+            if not event_date or event_date > TODAY.isoformat():
                 continue
             loc = obj.get("location") or {}
             if isinstance(loc, list):
@@ -265,7 +264,7 @@ def extract_darkzin(html: str, page_url: str, band: dict) -> list[dict]:
                 break
             if node.name == "table":
                 tables.append(node)
-    if ALLOW_FUTURE_EVENTS or not tables:
+    if not tables:
         tables = soup.find_all("table")
     for table in tables:
         for row in table.select("tr"):
