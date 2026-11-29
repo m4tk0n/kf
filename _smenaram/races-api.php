@@ -35,6 +35,10 @@ try {
     }
 
     $quotedTable = '`' . $tableName . '`';
+    $colorColumn = $pdo->query("SHOW COLUMNS FROM {$quotedTable} LIKE 'barva'")->fetch();
+    if (!$colorColumn) {
+        $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN barva CHAR(7) NULL");
+    }
     $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
     if ($method === 'GET') {
@@ -46,7 +50,7 @@ try {
         }
 
         $stmt = $pdo->prepare(
-            "SELECT id, typ, nazev, popis, datum_od, datum_do
+            "SELECT id, typ, nazev, popis, datum_od, datum_do, barva
              FROM {$quotedTable}
              WHERE datum_od <= :end_date AND datum_do >= :start_date
              ORDER BY datum_od, id"
@@ -117,6 +121,10 @@ try {
             }
 
             $description = trim((string)($input['popis'] ?? ''));
+            $color = strtoupper((string)($input['barva'] ?? '#28A745'));
+            if (!preg_match('/^#[0-9A-F]{6}$/', $color)) {
+                racesApiResponse(['status' => 'error', 'message' => 'Vyber platnou barvu.'], 400);
+            }
             $fromValue = racesApiDate($input['datum_od'] ?? null);
             $toValue = racesApiDate($input['datum_do'] ?? null);
             if ($fromValue === null || $toValue === null || $fromValue > $toValue) {
@@ -169,8 +177,8 @@ try {
 
             if ($id === null) {
                 $stmt = $pdo->prepare(
-                    "INSERT INTO {$quotedTable} (typ, nazev, popis, datum_od, datum_do)
-                     VALUES (:typ, :nazev, :popis, :datum_od, :datum_do)"
+                    "INSERT INTO {$quotedTable} (typ, nazev, popis, datum_od, datum_do, barva)
+                     VALUES (:typ, :nazev, :popis, :datum_od, :datum_do, :barva)"
                 );
                 $stmt->execute([
                     ':typ' => $type,
@@ -178,12 +186,13 @@ try {
                     ':popis' => $description === '' ? null : $description,
                     ':datum_od' => $fromValue,
                     ':datum_do' => $toValue,
+                    ':barva' => $color,
                 ]);
                 $savedId = (int)$pdo->lastInsertId();
             } else {
                 $stmt = $pdo->prepare(
                     "UPDATE {$quotedTable}
-                     SET typ = :typ, nazev = :nazev, popis = :popis,
+                     SET typ = :typ, nazev = :nazev, popis = :popis, barva = :barva,
                          datum_od = :datum_od, datum_do = :datum_do
                      WHERE id = :id"
                 );
@@ -193,6 +202,7 @@ try {
                     ':popis' => $description === '' ? null : $description,
                     ':datum_od' => $fromValue,
                     ':datum_do' => $toValue,
+                    ':barva' => $color,
                     ':id' => $id,
                 ]);
                 if ($stmt->rowCount() === 0) {
