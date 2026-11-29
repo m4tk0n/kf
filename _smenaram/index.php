@@ -90,6 +90,8 @@ function assetVersion($relativePath) {
             <option value="virtual">Virtuál</option>
             <option value="medaile">Garmin (🏅)</option>
         </select>
+        <label for="race-city">Město</label>
+        <input id="race-city" name="mesto" type="text" maxlength="255" disabled>
         <label for="race-color">Vyber barvu</label>
         <input id="race-color" name="barva" type="color" value="#28a745">
         <label for="race-date-from">Datum od</label>
