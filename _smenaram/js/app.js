@@ -25,6 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     isEditMode = true;
                     this.classList.add('active');
                     this.textContent = '✏️';
+                    document.getElementById('calendar')?.classList.add('edit-mode');
                 } else {
                     modal?.classList.remove('hidden');
                 }
@@ -95,6 +96,76 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('next-year')?.addEventListener('click', () => changeYear(1));
     document.getElementById('prev-races-year')?.addEventListener('click', () => changeYear(-1));
     document.getElementById('next-races-year')?.addEventListener('click', () => changeYear(1));
+
+    // Formulář závodní akce
+    const raceModal = document.getElementById('race-modal');
+    const raceForm = document.getElementById('race-form');
+    const raceType = document.getElementById('race-type');
+    const raceDateFrom = document.getElementById('race-date-from');
+    const raceDateTo = document.getElementById('race-date-to');
+    const raceError = document.getElementById('race-form-error');
+
+    function updateRaceDateTo() {
+        const singleDay = raceType?.value === 'zavod';
+        if (!raceDateTo) return;
+        raceDateTo.disabled = singleDay;
+        if (singleDay && raceDateFrom) raceDateTo.value = raceDateFrom.value;
+    }
+
+    function closeRaceModal() {
+        raceModal?.classList.add('hidden');
+        raceForm?.reset();
+        if (raceError) raceError.textContent = '';
+    }
+
+    window.openRaceForm = dateStr => {
+        if (!isRacesMode || !isEditMode || !raceModal || !raceForm) return;
+        raceForm.reset();
+        raceDateFrom.value = dateStr;
+        raceDateTo.value = dateStr;
+        if (raceError) raceError.textContent = '';
+        updateRaceDateTo();
+        raceModal.classList.remove('hidden');
+        document.getElementById('race-name')?.focus();
+    };
+
+    raceType?.addEventListener('change', updateRaceDateTo);
+    raceDateFrom?.addEventListener('change', () => {
+        if (raceType?.value === 'zavod') raceDateTo.value = raceDateFrom.value;
+        else if (!raceDateTo.value || raceDateTo.value < raceDateFrom.value) raceDateTo.value = raceDateFrom.value;
+    });
+    document.getElementById('race-cancel-btn')?.addEventListener('click', closeRaceModal);
+    raceModal?.addEventListener('click', event => {
+        if (event.target === raceModal) closeRaceModal();
+    });
+    raceForm?.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (!isRacesMode || !isEditMode) return;
+        const from = raceDateFrom.value;
+        const to = raceType.value === 'zavod' ? from : raceDateTo.value;
+        if (!from || !to || to < from) {
+            raceError.textContent = 'Zkontroluj datum od a datum do.';
+            return;
+        }
+        const submitButton = raceForm.querySelector('[type="submit"]');
+        submitButton.disabled = true;
+        raceError.textContent = '';
+        try {
+            await saveRaceEvent({
+                typ: raceType.value,
+                datum_od: from,
+                datum_do: to,
+                nazev: document.getElementById('race-name').value.trim(),
+                popis: document.getElementById('race-description').value.trim()
+            });
+            closeRaceModal();
+            await renderCalendar();
+        } catch (error) {
+            raceError.textContent = error.message || 'Akci se nepodařilo uložit.';
+        } finally {
+            submitButton.disabled = false;
+        }
+    });
 
     // První načtení měsíce
     renderCalendar();
