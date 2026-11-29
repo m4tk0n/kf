@@ -173,6 +173,48 @@ def process_band(session: requests.Session, band: dict, cfg: dict, max_pages: in
     return progress
 
 
+class DatabaseLogStream:
+    """Tee worker output to the Actions log and the private seed_logs table."""
+    def __init__(self, original, session, level: str):
+        self.original = original
+        self.session = session
+        self.level = level
+        self.buffer = ""
+
+    def write(self, value):
+        self.original.write(value)
+        self.buffer += value
+        while "\n" in self.buffer:
+            line, self.buffer = self.buffer.split("\n", 1)
+            self._send(line)
+        return len(value)
+
+    def flush(self):
+        if self.buffer.strip():
+            self._send(self.buffer)
+            self.buffer = ""
+        self.original.flush()
+
+    def _send(self, line: str):
+        line = line.strip()
+        if not line:
+            return
+        try:
+            api(self.session, "POST", "log", {
+                "level": self.level,
+                "message": line[:4000],
+            })
+        except Exception as exc:
+            self.original.write(f"[DB LOG ERROR] {str(exc)[:200]}\n")
+
+    def isatty(self):
+        return self.original.isatty()
+
+    @property
+    def encoding(self):
+        return getattr(self.original, "encoding", "utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed-bands", default=os.environ.get("SEED_BANDS", ""))
@@ -183,6 +225,8 @@ def main():
     if not os.environ.get("KF_BASE_URL") or not os.environ.get("AI_WRITE_KEY"):
         raise SystemExit("Missing KF_BASE_URL or AI_WRITE_KEY")
     session = make_session()
+    sys.stdout = DatabaseLogStream(sys.stdout, session, "info")
+    sys.stderr = DatabaseLogStream(sys.stderr, session, "error")
     cfg = api(session, "GET", "sources")
     refreshed = None
     for attempt in range(12):
