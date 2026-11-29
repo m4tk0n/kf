@@ -62,16 +62,20 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target === modal) modal.classList.add('hidden');
     });
 
-    // 2. Tlačítko zvýraznění (Fajfka)
+    // 2. Fajfka v běžném režimu / seznam akcí v režimu Závody
     if (checkBtn) {
         checkBtn.addEventListener('click', function() {
-            if (this.classList.contains('disabled') || isYearlyView) return;
+            if (this.classList.contains('disabled')) return;
+            if (isRacesMode) {
+                toggleRacesListView();
+                return;
+            }
+            if (isYearlyView) return;
             if (isEditMode) turnOffEditMode();
 
             isFilterMode = !isFilterMode;
             this.classList.toggle('active', isFilterMode);
             document.body.classList.toggle('filter-mode', isFilterMode);
-            
             renderCalendar();
         });
     }
@@ -248,19 +252,15 @@ function toggleYearlyView() {
     const checkBtn = document.getElementById('check-btn');
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
-    const racesBtn = document.getElementById('races-btn');
 
-    const opening = monthlyView?.classList.contains('hidden');
-
-    if (opening) {
+    if (isYearlyView) {
         isYearlyView = false;
-        checkBtn?.classList.remove('disabled');
-        pencilBtn?.classList.remove('disabled');
         yearlyView?.classList.add('hidden');
-        racesView?.classList.add('hidden');
         monthlyView?.classList.remove('hidden');
         menuBtn?.classList.remove('active');
-        racesBtn?.classList.toggle('active', isRacesMode);
+        checkBtn?.classList.remove('disabled');
+        pencilBtn?.classList.remove('disabled');
+        if (isRacesMode) checkBtn?.classList.remove('active');
         renderCalendar();
         return;
     }
@@ -268,25 +268,44 @@ function toggleYearlyView() {
     displayYear = currentDate.getFullYear();
     turnOffEditMode();
     isFilterMode = false;
+    isRacesListView = false;
     document.body.classList.remove('filter-mode');
     checkBtn?.classList.remove('active');
     checkBtn?.classList.add('disabled');
     pencilBtn?.classList.add('disabled');
     monthlyView?.classList.add('hidden');
+    racesView?.classList.add('hidden');
+    yearlyView?.classList.remove('hidden');
     menuBtn?.classList.add('active');
+    renderYearlyOverview();
+}
 
-    if (isRacesMode) {
-        isYearlyView = true;
-        yearlyView?.classList.add('hidden');
+function toggleRacesListView() {
+    if (!isRacesMode || isYearlyView) return;
+
+    const monthlyView = document.getElementById('monthly-view');
+    const racesView = document.getElementById('races-view');
+    const checkBtn = document.getElementById('check-btn');
+    const pencilBtn = document.getElementById('pencil-btn');
+    const opening = !isRacesListView;
+
+    turnOffEditMode();
+    isFilterMode = false;
+    document.body.classList.remove('filter-mode');
+    isRacesListView = opening;
+
+    if (opening) {
+        monthlyView?.classList.add('hidden');
         racesView?.classList.remove('hidden');
-        racesBtn?.classList.add('active');
+        checkBtn?.classList.add('active');
+        pencilBtn?.classList.add('disabled');
         renderRacesOverview();
     } else {
-        isYearlyView = true;
         racesView?.classList.add('hidden');
-        yearlyView?.classList.remove('hidden');
-        racesBtn?.classList.remove('active');
-        renderYearlyOverview();
+        monthlyView?.classList.remove('hidden');
+        checkBtn?.classList.remove('active');
+        pencilBtn?.classList.remove('disabled');
+        renderCalendar();
     }
 }
 
@@ -297,7 +316,7 @@ function changeMonth(delta) {
 
 function changeYear(delta) {
     displayYear += delta;
-    if (isRacesMode) renderRacesOverview();
+    if (isRacesListView) renderRacesOverview();
     else renderYearlyOverview();
 }
 
@@ -370,6 +389,7 @@ function toggleRacesView() {
 
     isRacesMode = !isRacesMode;
     isYearlyView = false;
+    isRacesListView = false;
     turnOffEditMode();
     isFilterMode = false;
     document.body.classList.remove('filter-mode');
@@ -381,6 +401,11 @@ function toggleRacesView() {
     menuBtn?.classList.remove('active');
     racesBtn?.classList.toggle('active', isRacesMode);
     if (racesBtn) racesBtn.textContent = isRacesMode ? '🏃🏼‍♀️' : '🧘🏼‍♀️';
+    if (checkBtn) {
+        checkBtn.textContent = isRacesMode ? '📋' : '✅';
+        checkBtn.title = isRacesMode ? 'Seznam závodních akcí' : 'Zvýraznit volné dny';
+        checkBtn.setAttribute('aria-label', checkBtn.title);
+    }
 
     checkBtn?.classList.remove('disabled');
     pencilBtn?.classList.remove('disabled');
