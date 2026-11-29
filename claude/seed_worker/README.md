@@ -8,7 +8,7 @@ Autonomous Python research agent for the K&F seed database. The agent plans new 
 - Python uses Gemini function calling as the reasoning engine. The model chooses when to search, which pages to open, what evidence is sufficient, and which related Czech/Slovak bands to investigate next.
 - Search and page reading are performed by the Python worker itself; the model does not rely on a built-in ChatGPT browsing session.
 - Research checkpoints are stored in `seed_jobs.search_state`. If an Actions run reaches its time limit, the next run resumes from the saved queries, visited pages and event candidates.
-- The worker writes only through `/claude/api/seed`. Event, performer, venue, source and source-link proposals remain in the existing `seed_*` tables. The API supplies the existing `genres` catalogue as numeric IDs plus labels; the model sends only `genre_id` numbers, and the PHP writer validates each ID before saving it in `seed_bands.genre_id`. When an opened source supports an unambiguous city and ISO-2 country, the PHP writer reuses or creates that city directly in the shared production `cities` table and stores its `city_id` on the seed event/venue. It reuses existing cities by country and normalized name; it never creates a city when the country is unknown. New seed records remain pending; this agent does not publish or auto-approve events, bands or venues.
+- The worker writes only through `/claude/api/seed`. Event, performer, venue, source and source-link proposals remain in the existing `seed_*` tables. The API supplies the existing `genres` catalogue as numeric IDs plus labels; the model sends only `genre_id` numbers, and the PHP writer validates each ID before saving it in `seed_bands.genre_id`. A band's home/base city is stored only when a source explicitly supports it; the concert/festival city is never copied as the band's city. For events, venues and bands, the PHP writer reuses or creates a verified city directly in the shared production `cities` table and stores its `city_id` on the corresponding seed record. It reuses existing cities by country and normalized name; it never creates a city when the country is unknown. New seed records remain pending; this agent does not publish or auto-approve events, bands or venues.
 - Events supported by two or more distinct source domains are counted as independently corroborated. One-source candidates are retained as pending research leads, not treated as verified.
 
 ## Band genres
@@ -16,15 +16,15 @@ Autonomous Python research agent for the K&F seed database. The agent plans new 
 - The agent receives the current genre catalogue from the production `genres` table as `id` + label pairs.
 - It classifies a band's primary genre only when supported by the research and sends the numeric `genre_id`; it never writes free-text genre names. If uncertain, it leaves the genre empty.
 - The PHP writer validates the ID against `genres.id` and stores it in `seed_bands.genre_id`. Unknown IDs are ignored.
-- Before the next worker run, run the Seed database update to apply migration `005_seed_band_genre_id.sql`.
+- `seed_bands` is created with nullable `genre_id` and `city_id`, each referencing the shared catalogue.
 
 ## City handling
 
-- A city is created only while saving an event whose supporting page was actually opened and whose city and country are explicit and unambiguous.
+- Event/venue cities are created only while saving an event whose supporting page was actually opened and whose city and country are explicit and unambiguous. A band's separate home/base city is created only when the opened evidence explicitly establishes that band's city and country.
 - The country is resolved through the production `countries.iso2` table. The city row is inserted into the production `cities` table with the correct `country_id` and a transliterated `name_ascii` value.
-- Existing cities are reused; a country-scoped database advisory lock prevents concurrent workers from creating the same city twice. Seed event and venue proposals retain the resulting `city_id`.
+- Existing cities are reused; a country-scoped database advisory lock prevents concurrent workers from creating the same city twice. Seed event, venue and band proposals retain the resulting `city_id`.
 - If the city or country cannot be resolved, the worker does not create a city row and logs a warning.
-- Before the first run after deployment, the active administrator account with user ID 2 must open `/claude/seed/install` and run the database update. This applies migrations `003` and `004` that add the city links to seed proposals. The API blocks writes until both migrations are present.
+- After deployment, the active administrator account with user ID 2 should open `/claude/seed/install` and run the database update. The installer creates missing tables and synchronizes the canonical reference columns on existing tables; separate migrations `003`–`005` are no longer used.
 
 ## Required GitHub Actions secrets
 
