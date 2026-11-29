@@ -28,6 +28,13 @@ The default model is `gemini-3.8-flash`; override with `GEMINI_MODEL` if needed.
 - The agent respects cancellation requests and does not write to production event/band/venue tables.
 - Review remains manual in the seed moderation flow.
 
+## Error diagnostics
+
+- The Actions console prints the worker output in real time, including the failing shell command and line number.
+- Python exceptions are logged with their full traceback; Gemini and Seed API failures include the model/endpoint context, HTTP status, request ID when available, and response body.
+- Tool-level and page-extraction failures are written to the seed job log with the tool name and relevant URL.
+- Every run uploads a `kf-seed-worker-log-…` artifact, including failed runs. Open the run in **Actions → K&F seed collector → run → Artifacts** and download the diagnostic log. Artifacts are retained for 14 days.
+
 ## Tests
 
 ```bash
