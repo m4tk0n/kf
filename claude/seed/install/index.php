@@ -189,6 +189,12 @@ function seed_install_run(): array
     }
 
     // Evidence migrací. Každý soubor se provede právě jednou.
+    $dbCharset = (string)cfg('db.charset');
+    $dbCollation = (string)cfg('db.collation');
+    if (!preg_match('/^[A-Za-z0-9_]+$/', $dbCharset) || !preg_match('/^[A-Za-z0-9_]+$/', $dbCollation)) {
+        throw new RuntimeException('Neplatné nastavení DB charset/collation.');
+    }
+
     $migrationTable = $prefix . 'seed_schema_migrations';
     $quotedMigrationTable = chr(96) . $migrationTable . chr(96);
     $pdo->exec(
@@ -197,7 +203,7 @@ function seed_install_run(): array
             checksum CHAR(64) NOT NULL,
             applied_at INT UNSIGNED NOT NULL,
             PRIMARY KEY (migration)
-        ) ENGINE=InnoDB DEFAULT CHARSET=' . (string)cfg('db.charset') . ' COLLATE=' . (string)cfg('db.collation)
+        ) ENGINE=InnoDB DEFAULT CHARSET=' . $dbCharset . ' COLLATE=' . $dbCollation
     );
 
     foreach (seed_install_migration_files() as $path => $file) {
