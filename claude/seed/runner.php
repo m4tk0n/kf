@@ -38,7 +38,7 @@ function seed_live_search(string $query): array
     ];
     $all = []; $stats = [];
     foreach ($engines as $engine => $endpoint) {
-        [$html, $code] = seed_live_fetch($endpoint . '?' . http_build_query(['q' => $query, 'num' => 10, 'count' => 10]), 12);
+        [$html, $code] = seed_live_fetch($endpoint . '?' . http_build_query(['q' => $query, 'num' => 10, 'count' => 10]), 8);
         $links = [];
         if ($html !== '' && class_exists(DOMDocument::class)) {
             $dom = new DOMDocument(); $oldErrors = libxml_use_internal_errors(true);
@@ -51,6 +51,10 @@ function seed_live_search(string $query): array
                     parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
                     $url = (string)($params['q'] ?? $params['url'] ?? '');
                 } elseif (str_starts_with($url, '//')) $url = 'https:' . $url;
+                if (str_contains($url, 'duckduckgo.com/l/')) {
+                    parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
+                    if (!empty($params['uddg'])) $url = rawurldecode((string)$params['uddg']);
+                }
                 if (!preg_match('~^https?://~i', $url)) continue;
                 $host = strtolower((string)parse_url($url, PHP_URL_HOST));
                 if ($host === '' || preg_match('~(^|\\.)(google|bing|duckduckgo)\\.com$~i', $host) || preg_match('~(^|\\.)google\\.[a-z.]+$~i', $host)) continue;
