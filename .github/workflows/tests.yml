@@ -77,6 +77,12 @@ jobs:
           python -m compileall -q claude/worker
           python -m unittest discover -s claude/worker/tests -v
 
+      - name: Test autonomous seed research agent
+        run: |
+          python -m pip install -r claude/seed_worker/requirements.txt
+          python -m compileall -q claude/seed_worker
+          KF_BASE_URL=https://example.test AI_WRITE_KEY=test GEMINI_API_KEY=test python -m unittest discover -s claude/seed_worker/tests -v
+
       - name: PHP syntax check
         run: |
           find . -path './.git' -prune -o -name '*.php' -print0 | xargs -0 -n1 php -l
