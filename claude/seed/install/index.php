@@ -122,12 +122,28 @@ function seed_install_table_status(PDO $pdo, string $table): array
     return ['exists' => true, 'rows' => (int)$pdo->query('SELECT COUNT(*) FROM ' . $quoted)->fetchColumn()];
 }
 
+/** @return array<string,string> */
+function seed_install_migration_files(): array
+{
+    $dir = dirname(__DIR__) . '/migrations';
+    $files = [];
+    foreach (glob($dir . '/*.sql') ?: [] as $path) {
+        $name = basename($path);
+        if (!preg_match('/^\\d{3}_[a-z0-9_]+\\.sql$/', $name)) {
+            continue;
+        }
+        $files[$path] = $name;
+    }
+    asort($files, SORT_NATURAL);
+    return $files;
+}
+
 /** @return array{ok:bool,log:array<int,array{file:string,ok:bool,message:string}>} */
 function seed_install_run(): array
 {
     $files = seed_install_sql_files();
-    if (count($files) !== 9) {
-        throw new RuntimeException('Očekáváno je 9 SQL souborů, nalezeno ' . count($files) . '. Zkontroluj claude/seed/sql/.');
+    if (count($files) < 9) {
+        throw new RuntimeException('Očekáváno je alespoň 9 základních SQL souborů, nalezeno ' . count($files) . '.');
     }
 
     $pdo = db();
@@ -137,8 +153,10 @@ function seed_install_run(): array
     }
 
     $log = [];
+
+    // Základní instalace: vytvoří pouze tabulky, které ještě neexistují.
     foreach ($files as $path => $file) {
-        $tableSuffix = (string)preg_replace('/^\d{3}_(seed_[a-z0-9_]+)\.sql$/', '$1', $file);
+        $tableSuffix = (string)preg_replace('/^\\d{3}_(seed_[a-z0-9_]+)\\.sql$/', '$1', $file);
         if ($tableSuffix === $file || $tableSuffix === '') {
             throw new RuntimeException('Neplatný název SQL souboru: ' . $file);
         }
@@ -164,6 +182,53 @@ function seed_install_run(): array
                 throw new RuntimeException('SQL doběhlo, ale tabulka ' . $table . ' nebyla nalezena.');
             }
             $log[] = ['file' => $file, 'ok' => true, 'message' => 'Vytvořeno (' . count($statements) . ' SQL příkazů).'];
+        } catch (Throwable $e) {
+            $log[] = ['file' => $file, 'ok' => false, 'message' => substr($e->getMessage(), 0, 350)];
+            return ['ok' => false, 'log' => $log];
+        }
+    }
+
+    // Evidence migrací. Každý soubor se provede právě jednou.
+    $migrationTable = $prefix . 'seed_schema_migrations';
+    $quotedMigrationTable = chr(96) . $migrationTable . chr(96);
+    $pdo->exec(
+        'CREATE TABLE IF NOT EXISTS ' . $quotedMigrationTable . ' (
+            migration VARCHAR(190) NOT NULL,
+            checksum CHAR(64) NOT NULL,
+            applied_at INT UNSIGNED NOT NULL,
+            PRIMARY KEY (migration)
+        ) ENGINE=InnoDB DEFAULT CHARSET=' . (string)cfg('db.charset') . ' COLLATE=' . (string)cfg('db.collation)
+    );
+
+    foreach (seed_install_migration_files() as $path => $file) {
+        $checksum = hash_file('sha256', $path);
+        $check = $pdo->prepare('SELECT checksum FROM ' . $quotedMigrationTable . ' WHERE migration = ?');
+        $check->execute([$file]);
+        $appliedChecksum = $check->fetchColumn();
+
+        if ($appliedChecksum !== false) {
+            if (!hash_equals((string)$appliedChecksum, $checksum)) {
+                $log[] = ['file' => $file, 'ok' => false, 'message' => 'Již provedená migrace byla změněna. Vytvoř novou migraci s dalším číslem; historii neupravuj.'];
+                return ['ok' => false, 'log' => $log];
+            }
+            $log[] = ['file' => $file, 'ok' => true, 'message' => 'Migrace již byla provedena.'];
+            continue;
+        }
+
+        $sql = seed_install_fill_sql((string)file_get_contents($path));
+        $statements = seed_install_split_sql($sql);
+        if (!$statements) {
+            $log[] = ['file' => $file, 'ok' => false, 'message' => 'Migrační SQL soubor je prázdný.'];
+            return ['ok' => false, 'log' => $log];
+        }
+
+        try {
+            foreach ($statements as $statement) {
+                $pdo->exec($statement);
+            }
+            $insert = $pdo->prepare('INSERT INTO ' . $quotedMigrationTable . ' (migration, checksum, applied_at) VALUES (?, ?, ?)');
+            $insert->execute([$file, $checksum, time()]);
+            $log[] = ['file' => $file, 'ok' => true, 'message' => 'Migrace provedena (' . count($statements) . ' SQL příkazů).'];
         } catch (Throwable $e) {
             $log[] = ['file' => $file, 'ok' => false, 'message' => substr($e->getMessage(), 0, 350)];
             return ['ok' => false, 'log' => $log];
@@ -218,16 +283,14 @@ foreach ($files as $file) {
 
 $body = '<div class="card"><p>Instalace vytvoří samostatné tabulky pro výzkumný seed. Produkční tabulky ani JSON soubory nemění.</p>'
     . '<p><strong>Přístup:</strong> pouze přihlášený a aktivní skutečný uživatel s ID 2.</p>'
-    . '<p><strong>Bezpečnost:</strong> instalace používá CSRF ochranu a pouze <code>CREATE TABLE IF NOT EXISTS</code>. Existující tabulky nemaže ani nepřepisuje.</p></div>'
+    . '<p><strong>Bezpečnost:</strong> instalace používá CSRF ochranu. Existující tabulky ani data nemaže; změny struktury provádí pouze přes nové verzované migrace.</p></div>'
     . '<div class="card"><h2>Stav tabulek</h2><table><thead><tr><th>SQL soubor</th><th>Tabulka</th><th>Stav</th><th>Řádků</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
 
-if ($allExists) {
-    $body .= '<div class="card"><span class="state ok">Všechny seed tabulky existují</span><p class="muted">Opětovné spuštění není potřeba. Existující struktura nebyla změněna.</p></div>';
-} else {
-    $body .= '<div class="card"><h2>Vytvořit chybějící tabulky</h2><p>Budou vytvořeny pouze tabulky, které zatím neexistují. Při chybě se instalace zastaví a lze ji po opravě zopakovat.</p>'
-        . '<form method="post"><input type="hidden" name="action" value="install">'
-        . '<input type="hidden" name="confirm" value="yes">' . csrf_field()
-        . '<div class="actions"><button type="submit">Nainstalovat seed tabulky</button></div></form></div>';
-}
+$body .= '<div class="card"><h2>Instalace a aktualizace databáze</h2>'
+    . '<p>Kontrola vytvoří chybějící tabulky a provede nové SQL migrace, které ještě nejsou zaznamenané v databázi. Již provedené migrace přeskočí.</p>'
+    . '<p class="muted">Lze spustit opakovaně. Existující tabulky ani data se nemažou. Každá změna struktury musí být přidána jako nový soubor do <code>claude/seed/migrations/</code>.</p>'
+    . '<form method="post"><input type="hidden" name="action" value="install">'
+    . '<input type="hidden" name="confirm" value="yes">' . csrf_field()
+    . '<div class="actions"><button type="submit">Zkontrolovat a aktualizovat seed databázi</button></div></form></div>';
 $body .= '<div class="card"><p class="muted">SQL soubory: <code>claude/seed/sql/</code> · Dokumentace: <code>claude/seed/README.md</code></p></div>';
 seed_install_page('Instalace seed databáze K&F', $body);
