@@ -18,6 +18,8 @@ BASE = os.environ["KF_BASE_URL"].rstrip("/") + "/api/seed/"
 KEY = os.environ["AI_WRITE_KEY"]
 TIMEOUT = 18
 MAX_LINKS = 120
+MAX_DETAIL_PAGES = 60
+MAX_PAGES = MAX_LINKS + MAX_DETAIL_PAGES
 SKIP_HOSTS = ("google.com", "bing.com", "duckduckgo.com", "facebook.com", "instagram.com", "youtube.com", "tiktok.com", "x.com", "twitter.com", "wikipedia.org")
 
 class Reporter:
@@ -152,19 +154,27 @@ def run_job(session, job):
         if archive_url not in expanded: expanded.append(archive_url)
     urls = expanded
     report.log(f"Po rozšíření profilů a archivů: {len(urls)} URL.")
-    candidates, pages, seen_events = [], 0, set()
-    for index, url in enumerate(urls[:MAX_LINKS], 1):
+    candidates_by_key, pages, visited = {}, 0, set()
+    queue = list(urls[:MAX_LINKS])
+    detail_pages_added = 0
+    while queue and pages < MAX_PAGES:
         if cancelled or is_cancelled(session, job_id):
             cancelled = True
             report.log("Ukončení požadováno správcem; procházení stránek se zastavuje.", "warning")
             break
+        url = queue.pop(0)
+        if url in visited:
+            continue
+        visited.add(url)
         html, status = fetch_html(session, url)
         pages += 1
-        report.log(f"PAGE {index}/{min(len(urls), MAX_LINKS)} status={status} bytes={len(html)} {url}",
+        report.log(f"PAGE {pages}/{MAX_PAGES} status={status} bytes={len(html)} {url}",
                    "info" if html else "warning")
-        if not html: continue
+        if not html:
+            continue
         kind = source_kind(url)
-        try: items = extract_page(kind, html, url, band)
+        try:
+            items = extract_page(kind, html, url, band)
         except Exception as exc:
             report.log(f"EXTRACT ERROR {url}: {str(exc)[:200]}", "warning")
             continue
@@ -172,25 +182,59 @@ def run_job(session, job):
         for item in items:
             ev = item.get("event") or {}
             dt = str(ev.get("date_from", ""))
-            if not dt or not (str(year_from) <= dt[:4] <= str(year_to)): continue
+            if not dt or not (str(year_from) <= dt[:4] <= str(year_to)):
+                continue
             key = (ev.get("name", "").casefold(), dt, ev.get("city", "").casefold())
-            if key not in seen_events:
-                seen_events.add(key)
-                item["source_url"] = item.get("source_url") or url
-                candidates.append(item)
-        time.sleep(0.2)
+            item["source_url"] = url
+            current = candidates_by_key.get(key)
+            if current is None:
+                item["_source_urls"] = [url]
+                candidates_by_key[key] = item
+            else:
+                if url not in current["_source_urls"]:
+                    current["_source_urls"].append(url)
+                if item.get("venue") and not current.get("venue"):
+                    current["venue"] = item["venue"]
+                known_bands = {str(b.get("name", "")).casefold() for b in current.get("bands", []) if isinstance(b, dict)}
+                for performer in item.get("bands", []):
+                    if isinstance(performer, dict) and performer.get("name", "").casefold() not in known_bands:
+                        current.setdefault("bands", []).append(performer)
+                        known_bands.add(performer.get("name", "").casefold())
+                for field in ("description", "time_start", "price"):
+                    if not current.get("event", {}).get(field) and ev.get(field):
+                        current["event"][field] = ev[field]
+
+            # Archive cards often identify the event URL but omit its venue and full lineup.
+            # Fetch the detail page as well so its JSON-LD can complete the same seed record.
+            detail_url = str(ev.get("www") or "").strip()
+            if (detail_url.startswith(("http://", "https://")) and detail_url != url
+                    and detail_url not in visited and detail_url not in queue
+                    and detail_pages_added < MAX_DETAIL_PAGES):
+                queue.insert(0, detail_url)
+                detail_pages_added += 1
+
+    candidates = list(candidates_by_key.values())
+    report.log(f"Procházení dokončeno: {pages} stránek, {len(candidates)} unikátních akcí, "
+               f"{detail_pages_added} detailních stránek zařazeno.")
     sent, errors = 0, 0
     for item in candidates:
         if cancelled or is_cancelled(session, job_id):
             cancelled = True
             report.log("Ukončení požadováno správcem; ukládání výsledků se zastavuje.", "warning")
             break
-        try:
-            result = api(session, "POST", "result", {"job_id": job_id, "item": item})
-            if result.get("ok"): sent += 1
-        except Exception as exc:
-            errors += 1
-            report.log(f"RESULT ERROR {item.get('event', {}).get('name', '')}: {str(exc)[:220]}", "error")
+        source_urls = item.pop("_source_urls", [item.get("source_url", "")])
+        saved = False
+        for source_url in source_urls:
+            payload_item = dict(item)
+            payload_item["source_url"] = source_url
+            try:
+                result = api(session, "POST", "result", {"job_id": job_id, "item": payload_item})
+                saved = saved or bool(result.get("ok"))
+            except Exception as exc:
+                errors += 1
+                report.log(f"RESULT ERROR {item.get('event', {}).get('name', '')}: {str(exc)[:220]}", "error")
+        if saved:
+            sent += 1
     stats = {"queries": queried, "pages": pages, "events": sent, "verified": 0}
     report.log(f"SUMMARY: queries={queried}, pages={pages}, extracted={len(candidates)}, saved={sent}, errors={errors}")
     report.finish()
