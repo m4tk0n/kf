@@ -20,7 +20,7 @@ permissions:
 
 concurrency:
   group: kf-seed-collector
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[seed-nocancel]') }}
 
 jobs:
   collect:
