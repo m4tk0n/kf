@@ -5,6 +5,7 @@
   const submit = document.getElementById('seed-test-submit');
   const stop = document.getElementById('seed-test-stop');
   const status = document.getElementById('seed-test-status');
+  const copy = document.getElementById('seed-test-copy');
   let controller = null;
 
   form.addEventListener('submit', async (event) => {
@@ -28,4 +29,21 @@
     } finally { controller = null; submit.disabled = false; stop.disabled = true; }
   });
   stop.addEventListener('click', () => { if (controller) controller.abort(); });
+  copy.addEventListener('click', async () => {
+    const value = output.value;
+    if (!value) { status.textContent = 'Není co kopírovat'; return; }
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(value);
+      } else {
+        output.focus();
+        output.select();
+        if (!document.execCommand('copy')) throw new Error('Kopírování se nepodařilo.');
+        output.setSelectionRange(0, 0);
+      }
+      status.textContent = 'Obsah zkopírován';
+    } catch (error) {
+      status.textContent = 'Kopírování se nepodařilo';
+    }
+  });
 })();
