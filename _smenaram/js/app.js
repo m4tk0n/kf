@@ -110,7 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function updateRaceDateTo() {
         if (!raceDateTo || !raceDateFrom) return;
         const isRace = raceType?.value === 'zavod';
-        raceDateTo.disabled = true;
+        raceDateTo.disabled = false;
         raceDateTo.value = isRace ? raceDateFrom.value : '';
     }
 
@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
         event.preventDefault();
         if (!isRacesMode || !isEditMode) return;
         const from = raceDateFrom.value;
-        const to = raceDateTo.disabled ? from : raceDateTo.value;
+        const to = raceDateTo.value || from;
         if (!from || !to || to < from) {
             raceError.textContent = 'Zkontroluj datum od a datum do.';
             return;
