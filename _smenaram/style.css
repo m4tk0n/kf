@@ -1,294 +1,281 @@
-/* style.css */
-/* Třída pro skrytí prvků */
-.hidden {
-    display: none !important;
+/* SměnářAM – jednotné styly */
+
+:root {
+    --page-bg: #ECE9D8;
+    --surface: #ffffff;
+    --text: #333333;
+    --muted: #777777;
+    --border: #e0e0e0;
+    --grid-border: #808080;
+    --record-bg: #f0f0f4;
+    --person-1: #ff6070;
+    --person-2: #4090ff;
+    --person-3: #28a745;
+    --danger: #dc3545;
+    --modal-overlay: rgba(0, 0, 0, .5);
 }
 
-html, body {
+/* Základ */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
     height: 100%;
-    height: 100dvh; /* Dynamická výška pro mobilní prohlížeče (zohledňuje adresní lištu) */
+    height: 100dvh;
     margin: 0;
     padding: 0;
-    overflow: hidden; /* Zamezí nechtěnému scrollování stránky */
+    overflow: hidden;
 }
 
 body {
     display: flex;
     flex-direction: column;
-    background-color: #ECE9D8; /* Pozadí celé stránky */
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     user-select: none;
     -webkit-tap-highlight-color: transparent;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-/* Prvky hlavičky si zachovají svou přirozenou výšku a nesmršťují se */
-.top-bar, 
-.month-picker, 
+.hidden {
+    display: none !important;
+}
+
+/* Horní lišta a navigace */
+.top-bar,
+.month-picker,
 .weekdays {
     flex-shrink: 0;
 }
 
-/* Horní lišta: rozdělení na název vlevo a skupinu ikon vpravo */
 .top-bar {
     display: flex;
-    justify-content: space-between; /* Název zcela vlevo, ikony zcela vpravo */
     align-items: center;
-    padding: 0 0 0 10px;
-    background-color: #ffffff;
-    border-bottom: 1px solid #e0e0e0;
+    justify-content: space-between;
+    padding-left: 10px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
 }
 
 .app-title {
-    font-weight: bold;
+    color: var(--text);
     font-size: 16px;
-    color: #333333;
+    font-weight: bold;
+    text-decoration: none;
 }
 
-/* Skupina ikon u sebe na pravém kraji */
 .icons-group {
     display: flex;
     align-items: center;
-    gap: 2px; /* Malá mezera přímo mezi ikonami */
+    gap: 2px;
 }
 
 .icon-btn {
+    padding: 6px 8px;
+    border: 1px solid transparent;
+    border-radius: 6px;
     font-size: 20px;
     cursor: pointer;
-    padding: 6px 8px;
-    border-radius: 6px;
-    border: 1px solid transparent;
-    transition: background 0.2s, border-color 0.2s;
+    transition: background-color .2s, border-color .2s;
 }
 
-.icon-btn.active {
-    /* background-color: #ffe0b2; */
-    /* border-color: #ffa726; */
-}
-
-/* Neaktivní tlačítko v horní liště */
 .icon-btn.disabled {
-    opacity: 0.3;
+    opacity: .3;
     cursor: not-allowed;
-    pointer-events: none; /* Zamezí klikání */
+    pointer-events: none;
     filter: grayscale(100%);
 }
 
-/* Přepínač měsíců */
-.month-picker {
+.month-picker,
+.year-picker {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     padding: 8px 15px;
-    background-color: #ECE9D8; /* Jako pozadí celé stránky */
-    font-weight: bold;
+    background: var(--page-bg);
+    border-bottom: 1px solid var(--border);
     font-size: 16px;
-    border-bottom: 1px solid #e0e0e0;
+    font-weight: bold;
 }
 
 .nav-btn {
-    font-size: 20px;
-    cursor: pointer;
     padding: 4px 12px;
     color: #007bff;
+    font-size: 20px;
+    cursor: pointer;
 }
 
-/* Hlavička dnů v týdnu */
 .weekdays {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    text-align: center;
-    background-color: #ECE9D8; /* Jako pozadí celé stránky */
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    padding: 6px 0;
+    background: var(--page-bg);
+    color: #555555;
     font-size: 12px;
     font-weight: bold;
-    padding: 6px 0;
-    color: #555;
+    text-align: center;
 }
 
-/* 1. Obal měsíčního pohledu se musí roztáhnout na zbytek obrazovky a předat flexbox dál */
+/* Měsíční kalendář */
 #monthly-view {
-    flex: 1;
     display: flex;
+    flex: 1;
     flex-direction: column;
-    min-height: 0; /* Důležité pro flexbox na mobilních prohlížečích */
+    min-height: 0;
 }
 
-/* 2. Úprava mřížky kalendáře */
 .calendar-grid {
-    flex: 1;
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    grid-template-rows: repeat(6, 1fr); /* 6 rovnocenných řádků */
+    flex: 1;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    grid-template-rows: repeat(6, minmax(0, 1fr));
     gap: 1px;
-    background-color: gray;
-    border-top: 1px solid gray;
-    border-bottom: 1px solid gray;
-    min-height: 0; /* Zamezí přetékání a roztáhne řádky přesně na 100 % zbývající výšky */
+    min-height: 0;
+    background: var(--grid-border);
+    border-top: 1px solid var(--grid-border);
+    border-bottom: 1px solid var(--grid-border);
 }
 
-/* Jednotlivé buňky dnů */
-/* Buňka dnu - musí natáhnout Flexbox na 100 % výšky */
 .day-cell {
-    padding: 3px;
     display: flex;
+    height: 100%;
+    min-width: 0;
     flex-direction: column;
-    justify-content: space-between; /* Zajistí rozprostření obsahu mezi vršek a spodek */
-    background-color: #ffffff;
+    justify-content: space-between;
     overflow: hidden;
-    height: 100%; /* DŮLEŽITÉ: Donutí buňku roztáhnout se na celou výšku řádku */
-    box-sizing: border-box;
+    padding: 3px;
+    background: var(--surface);
 }
 
-/* Dny mimo aktuální měsíc */
 .day-cell.other-month {
-    background-color: #ECE9D8; /* Stejné pozadí jako stránka */
-    color: #777777;
+    background: var(--page-bg);
+    color: var(--muted);
 }
 
-/* Buňka dnu se záznamem – podbarvení mezi bílou a šedou */
-.day-cell.current-month.has-shift {
-    background-color: #f0f0f4;
+.day-cell.current-month.has-shift,
+.day-cell.has-race-event.current-month {
+    background: var(--record-bg);
 }
 
-/* Hlavička buňky - zarovnání čísla dne na střed */
 .day-header {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     position: relative;
+    display: flex;
     width: 100%;
+    align-items: center;
+    justify-content: center;
     margin-bottom: 2px;
-    padding-top: 10px; /* Přidá mezeru od horního okraje buňky */
+    padding-top: 10px;
 }
 
-/* Zvětšené a vycentrované číslo dne */
 .day-number {
-    font-size: 16px; /* Zvětšené písmo */
+    font-size: 16px;
     font-weight: bold;
     text-align: center;
 }
 
-/* Zelená tečka pro dnešní den umísťovaná do rohu, aby nenarušovala středění čísla */
-/*
-.today-dot {
-    position: absolute;
-    right: 2px;
-    top: 2px;
-    width: 6px;
-    height: 6px;
-    background-color: #28a745;
-    border-radius: 50%;
-}
-*/
-
-/* Kontejner směn spuštěný ke spodnímu okraji buňky */
-/* Kontejner pro směny */
-.shifts-container {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    width: 100%;
-}
-
-/* Zajištění pozicování v buňce dnešního dne */
 .day-cell.is-today {
     position: relative;
 }
 
-/* Červené číslo dne pro dnešní den */
 .day-cell.is-today .day-number {
     color: #e53935;
-    font-weight: bold; 
 }
 
-/* Modrý kroužek roztažený přes celou buňku přes text a směny */
 .today-circle-img {
     position: absolute;
+    z-index: 10;
     top: 0;
     left: 0;
     width: 100%;
     height: 110%;
-    object-fit: fill;       /* Roztáhne obrázek přesně na celé rozměry buňky */
-    opacity: 0.6;          /* Průhlednost, aby byl text i směny pod ním vidět */
-    z-index: 10;            /* Dává obrázek NAD text i štítky směn */
-    pointer-events: none;   /* Umožní klikání na buňku skrz obrázek */
-    padding: 0;             /* Bez odsazení od okrajů */
-    box-sizing: border-box;
-    
-    /* Přidáním filtru změníte barvu modrého obrázku: */
-    /* filter: hue-rotate(130deg) saturate(250%); /* Příklad pro červenou barvu */
-    /* filter: hue-rotate(160deg) saturate(300%) brightness(1.1); */ /* oranžová */
-    /* filter: hue-rotate(30deg) saturate(200%); */  /* fialova */
-    filter: hue-rotate(250deg) saturate(200%); /* zelena */
+    padding: 0;
+    object-fit: fill;
+    opacity: .6;
+    pointer-events: none;
+    filter: hue-rotate(250deg) saturate(200%);
 }
 
-/* Fixní slot pro 1 řádek směny */
-.shift-slot {
-    min-height: 18px; /* Udrží výšku řádku, i když v něm není směna */
+.shifts-container {
     display: flex;
-    align-items: center;
     width: 100%;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.shift-slot {
+    display: flex;
+    width: 100%;
+    min-height: 18px;
+    align-items: center;
 }
 
 .shift-badge {
     width: 100%;
-    font-size: 10px;
+    overflow: hidden;
     padding: 2px 3px;
     border-radius: 3px;
+    color: #ffffff;
+    font-size: 10px;
     text-align: center;
-    color: white;
     white-space: nowrap;
-    overflow: hidden;
     text-overflow: ellipsis;
 }
 
-.shift-person1 { background-color: #ff6070; }
-.shift-person2 { background-color: #4090ff; }
-.shift-person3 { background-color: #28a745; }
+.shift-person1 { background: var(--person-1); }
+.shift-person2 { background: var(--person-2); }
+.shift-person3 { background: var(--person-3); }
 
-/* Režim úprav: Souvislé zvýraznění všech aktivních dnů bez dvojitých čar */
 .edit-mode .day-cell.current-month {
     cursor: pointer;
-    /* background-color: #fff8e1; /* Jemný teplý podkres označující editovatelnou oblast */
 }
 
-/* Odezva při klepnutí prstem na mobilu */
 .edit-mode .day-cell.current-month:active {
-    background-color: #ffe0b2;
+    background: #ffe0b2;
 }
 
-/* Modal Overlay - Překrytí obrazovky */
+body.filter-mode #monthly-view .day-cell.current-month.has-shift {
+    background: var(--page-bg);
+}
+
+body.filter-mode #monthly-view .shift-person1,
+body.filter-mode #monthly-view .shift-person2,
+body.filter-mode #monthly-view .shift-person3 {
+    border: 1px dashed #b8b5a1;
+    background: var(--page-bg);
+    color: #444444;
+}
+
+/* Společné modální okno */
 .modal-overlay {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
-    display: flex;
-    justify-content: center;
-    align-items: center;
     z-index: 1000;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: var(--modal-overlay);
 }
 
-.modal-overlay.hidden {
-    display: none;
-}
-
-/* Okno modalu */
 .modal-content {
-    background: #ffffff;
     width: 85%;
     max-width: 320px;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
     padding: 20px;
     border-radius: 12px;
+    background: var(--surface);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .25);
     text-align: center;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
 .modal-content h3 {
-    margin-bottom: 16px;
+    margin: 0 0 16px;
+    color: var(--text);
     font-size: 18px;
-    color: #333333;
 }
 
 .modal-buttons {
@@ -298,244 +285,194 @@ body {
     margin-bottom: 12px;
 }
 
-/* Tlačítka voleb */
 .preset-btn {
     padding: 12px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: #ffffff;
     font-size: 16px;
     font-weight: bold;
-    /* border: 1px solid #007bff; */
-    /* background-color: #f0f7ff; */
-    color: #fff;
-    border-radius: 8px;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
 }
 
 .preset-btn.btn-person1 {
-    border: 1px solid #ff6070;
-    background-color: #ff6070;
-    /* color: #007bff; */
+    border-color: var(--person-1);
+    background: var(--person-1);
 }
 
 .preset-btn.btn-person2 {
-    border: 1px solid #4090ff;
-    background-color: #4090ff;
-    /* color: #007bff; */
+    border-color: var(--person-2);
+    background: var(--person-2);
 }
 
 .preset-btn.btn-person3 {
-    border: 1px solid #28a745;
-    background-color: #28a745;
+    border-color: var(--person-3);
+    background: var(--person-3);
 }
 
 .preset-btn:active {
-    background-color: #007bff;
+    background: #007bff;
     color: #ffffff;
 }
 
 .preset-btn.btn-delete {
-    border-color: #dc3545;
-    background-color: #fff5f5;
-    color: #dc3545;
+    border-color: var(--danger);
+    background: #fff5f5;
+    color: var(--danger);
 }
 
 .preset-btn.btn-delete:active {
-    background-color: #dc3545;
+    background: var(--danger);
     color: #ffffff;
 }
 
 .btn-cancel {
     padding: 8px 16px;
-    font-size: 14px;
+    border: 0;
     background: transparent;
-    border: none;
-    color: #777777;
+    color: var(--muted);
+    font-size: 14px;
     cursor: pointer;
 }
 
-/* Režim zvýraznění volných dnů - POUZE pro měsíční kalendář */
-body.filter-mode #monthly-view .day-cell.has-shift {
-    background-color: #ECE9D8 !important;
-}
-
-body.filter-mode #monthly-view .shift-person1,
-body.filter-mode #monthly-view .shift-person2,
-body.filter-mode #monthly-view .shift-person3 {
-    background-color: #ECE9D8 !important;
-    color: #444444 !important; /* Tmavé písmo pro zachování čitelnosti */
-    border: 1px dashed #b8b5a1;  /* Jemné ohraničení */
-}
-
-/* Přepínač roku v ročním přehledu */
+/* Roční přehled */
 .year-picker {
     position: sticky;
+    z-index: 20;
     top: 0;
-    z-index: 20; /* Zaručí, že zůstane nad scrollovaným obsahem */
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 15px;
-    background-color: #ECE9D8; /* Jako pozadí celé stránky */
-    font-weight: bold;
-    font-size: 16px;
-    border-bottom: 1px solid #e0e0e0;
 }
 
-/* Kontejner ročního přehledu - zmenšené rozestupy mezi měsíci */
+#yearly-view {
+    position: relative;
+    max-height: calc(100dvh - 90px);
+    overflow-y: auto;
+    padding-bottom: 20px;
+    -webkit-overflow-scrolling: touch;
+}
+
 .yearly-container {
-    padding: 4px 2px;
     display: flex;
     flex-direction: column;
-    gap: 4px; /* Zmenšená mezera mezi jednotlivými měsíci */
+    gap: 4px;
+    padding: 4px 2px;
 }
 
-/* Blok pro jeden měsíc */
 .year-month-block {
-    /* background: #ffffff; */
-    border-radius: 3px;
-    padding: 0;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
     width: 100%;
+    padding: 0;
+    border-radius: 3px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
 }
 
-/* Tabulka měsíce */
 .year-month-table {
     width: 100%;
-    table-layout: fixed; /* Zaručí stejnou šířku všech 31 sloupců */
+    table-layout: fixed;
     border-collapse: collapse;
-    text-align: center;
     font-size: 8px;
+    text-align: center;
 }
 
-/* Základní vlastnosti všech buněk tabulky */
-.year-month-table th, 
+.year-month-table th,
 .year-month-table td {
-    border: 1px solid gray;
-    padding: 0;
-    vertical-align: middle;
     overflow: hidden;
-    box-sizing: border-box;
+    padding: 0;
+    border: 1px solid var(--grid-border);
+    vertical-align: middle;
 }
 
-/* 1. ŘÁDEK: Název měsíce - zcela bez rámečků */
 .year-month-table .month-title-row th {
+    height: 18px;
+    padding-left: 4px;
+    border: 0;
     background: transparent;
+    color: #222222;
     font-size: 11px;
     font-weight: bold;
     text-align: left;
-    padding-left: 4px;
-    color: #222222;
-    height: 18px;
-    border: none !important; /* Zruší horní, spodní i boční čáru hlavičky */
 }
 
-/* 2., 3. a 4. ŘÁDEK (Dny v týdnu, čísla dnů, záznamy) - STEJNÁ ŠÍŘKA I VÝŠKA BUNĚK */
 .year-month-table .weekday-row th,
 .year-month-table .day-num-row td,
 .year-month-table .shift-row td {
-    height: 14px; /* Stejná výška jako dynamická šířka buněk */
+    height: 14px;
     line-height: 14px;
 }
 
-/* 2. ŘÁDEK: Dny v týdnu */
 .year-month-table .weekday-row th {
-    /* background-color: #f8f9fa; */
-    font-weight: 600;
     color: #555555;
     font-size: 7px;
+    font-weight: 600;
 }
 
-/* Person3: označení Z v řádku názvů dnů */
 .year-month-table .weekday-row th.shift-person3 {
-    background-color: #28a745;
+    background: var(--person-3);
     color: #ffffff;
     font-weight: bold;
 }
 
-/* 3. ŘÁDEK: Číslo dne v měsíci */
 .year-month-table .day-num-row td {
-    /* background-color: #ffffff; */
-    /* font-weight: bold; */
     color: #111111;
 }
 
-/* 4. ŘÁDEK: Záznam / Směna */
 .year-month-table .shift-row td {
-    background-color: #ffffff;
+    background: var(--surface);
     font-size: 7px;
 }
 
-/* Podbarvení dne se záznamem */
 .year-month-table .shift-row td.has-record {
-    background-color: #f0f0f4;
+    background: var(--record-bg);
     font-weight: bold;
 }
 
-/* Farba a text pre Person 1 */
-.year-month-table .shift-row td.shift-person1 {
-    background-color: #ff6070;
-    color: #ffffff;
-    font-weight: bold;
-}
-
-/* Farba a text pre Person 2 */
-.year-month-table .shift-row td.shift-person2 {
-    background-color: #4090ff;
-    color: #ffffff;
-    font-weight: bold;
-}
-
-/* Barva a text pro Person 3 */
+.year-month-table .shift-row td.shift-person1,
+.year-month-table .shift-row td.shift-person2,
 .year-month-table .shift-row td.shift-person3 {
-    background-color: #28a745;
     color: #ffffff;
     font-weight: bold;
 }
 
-/* Uhlopriečne rozdelená bunka (dole/vľavo Person 1, hore/vpravo Person 2) */
+.year-month-table .shift-row td.shift-person1 { background: var(--person-1); }
+.year-month-table .shift-row td.shift-person2 { background: var(--person-2); }
+.year-month-table .shift-row td.shift-person3 { background: var(--person-3); }
+
 .year-month-table .shift-row td.shift-both {
-    background: linear-gradient(to top left, #4090ff 50%, #ff6070 50%);
+    background: linear-gradient(to top left, var(--person-2) 50%, var(--person-1) 50%);
 }
 
-/* Povolení vertikálního skrolování ročního přehledu */
-#yearly-view {
-    max-height: calc(100vh - 90px); /* Přizpůsobení podle výšky horních lišt */
+.year-month-table .empty-cell {
+    border: 0;
+    background: transparent;
+}
+
+.year-month-table .day-num-row td.is-today {
+    background: var(--person-3);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Roční seznam závodních akcí */
+#races-view {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    flex-direction: column;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
-    padding-bottom: 20px;
-    position: relative; /* Důležité pro vymezení sticky pozice uvnitř kontejneru */
 }
 
-/* Prázdné buňky pro doplnění kratších měsíců (bez pozadí a bez rámečků) */
-.year-month-table .empty-cell {
-    border: none !important;
-    background: transparent !important;
-}
-
-
-/* Zelené podbarvení aktuálního dne na 3. řádku ročního přehledu */
-.year-month-table .day-num-row td.is-today {
-    background-color: #28a745 !important;
-    color: #ffffff !important;
-    font-weight: bold;
-}
-
-
-/* Stránka Závody */
 .races-page-title {
     display: block;
     width: 100%;
-    box-sizing: border-box;
     padding: 8px 10px 2px;
+    color: var(--text);
     font-size: 16px;
     font-weight: bold;
-    color: #333333;
     text-align: center;
 }
 
 .races-group-title {
-    margin-top: 8px;
-    margin-bottom: 2px;
+    margin: 8px 0 2px;
     font-weight: bold;
     text-decoration: underline;
 }
@@ -544,32 +481,61 @@ body.filter-mode #monthly-view .shift-person3 {
     font-weight: bold;
 }
 
-#races-view {
-    flex: 1;
-    min-height: 0;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-}
-
 .races-container {
-    padding: 6px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 10px 20px;
     font-family: "Courier New", Courier, monospace;
     font-size: 14px;
     line-height: 1.6;
     white-space: pre-wrap;
 }
 
-/* Tečky závodních akcí v měsíčním kalendáři */
+.race-event {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 10px;
+    border-left: 4px solid #e53935;
+    border-radius: 3px;
+    background: var(--surface);
+}
+
+.race-event-virtual { border-left-color: var(--person-2); }
+.race-event-medaile { border-left-color: #d6a400; }
+
+.race-event-dates {
+    flex: 0 0 82px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.race-event-details {
+    min-width: 0;
+}
+
+.race-event-name {
+    font-weight: bold;
+}
+
+.race-event-description {
+    overflow-wrap: anywhere;
+    margin-top: 3px;
+    font-size: 13px;
+    white-space: pre-wrap;
+}
+
+/* Závodní tečky v měsíčním kalendáři */
 .race-dots {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-content: flex-start;
-    gap: 4px;
     width: 100%;
     min-height: 18px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+    gap: 4px;
     padding: 3px 1px;
-    box-sizing: border-box;
 }
 
 .race-dot {
@@ -580,100 +546,137 @@ body.filter-mode #monthly-view .shift-person3 {
     border-radius: 50%;
 }
 
-.race-dot-zavod { background-color: #e53935; }
-.race-dot-virtual { background-color: #4090ff; }
-.race-dot-medaile { background-color: #d6a400; }
-
-.day-cell.has-race-event.current-month {
-    background-color: #f0f0f4;
-}
-
-
-/* Seznam závodních akcí v ročním přehledu */
-.races-container {
-    padding: 8px 10px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-.race-event {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 8px 10px;
-    background: #ffffff;
-    border-left: 4px solid #e53935;
-    border-radius: 3px;
-}
-.race-event-virtual { border-left-color: #4090ff; }
-.race-event-medaile { border-left-color: #d6a400; }
-.race-event-dates {
-    flex: 0 0 82px;
-    font-weight: bold;
-    white-space: nowrap;
-}
-.race-event-details { min-width: 0; }
-.race-event-name { font-weight: bold; }
-.race-event-description {
-    margin-top: 3px;
-    font-size: 13px;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-}
-
+.race-dot-zavod { background: #e53935; }
+.race-dot-virtual { background: var(--person-2); }
+.race-dot-medaile { background: #d6a400; }
 
 /* Formulář závodní akce */
 .race-modal-content {
-    max-width: 380px;
-    max-height: 90dvh;
-    overflow-y: auto;
-    box-sizing: border-box;
-    text-align: left;
     display: flex;
+    width: 85%;
+    max-width: 380px;
     flex-direction: column;
     gap: 7px;
+    text-align: left;
 }
-.race-modal-content h3 { text-align: center; margin: 0 0 8px; }
+
+.race-modal-content h3 {
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.race-modal-content label {
+    color: #444444;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.race-modal-content input,
+.race-modal-content select,
+.race-modal-content textarea {
+    width: 100%;
+    height: 38px;
+    padding: 6px 9px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background: var(--surface);
+    color: #222222;
+    font: inherit;
+    font-size: 15px;
+}
+
+.race-modal-content textarea {
+    height: 76px;
+    resize: vertical;
+}
+
+.race-modal-content input:disabled,
+.race-modal-content select:disabled {
+    background: #eeeeee;
+    color: var(--muted);
+}
+
+.race-type-color-row,
 .race-date-row {
     display: flex;
     gap: 7px;
 }
+
+.race-type-color-row select,
 .race-date-row input {
     flex: 1;
     min-width: 0;
 }
-.race-type-color-row {
-    display: flex;
-    gap: 7px;
-}
-.race-type-color-row select {
-    flex: 1;
-    min-width: 0;
-}
+
 .race-type-color-row #race-color-trigger {
-    flex: 0 0 76px;
     width: 76px;
     height: 38px;
+    flex: 0 0 76px;
     padding: 0;
-    border: 1px solid #aaa;
+    border: 1px solid #aaaaaa;
     border-radius: 6px;
-    background: #4090ff;
+    background: var(--person-2);
     cursor: pointer;
 }
+
 .race-type-color-row #race-color-trigger:disabled {
     opacity: 1;
     cursor: default;
 }
+
+.race-form-actions {
+    display: flex;
+    gap: 7px;
+    margin-top: 6px;
+}
+
+.race-form-actions button {
+    height: 38px;
+    flex: 1;
+    margin: 0;
+}
+
+.race-form-actions .btn-cancel {
+    border: 1px solid #f1aeb5;
+    border-radius: 7px;
+    background: #f8d7da;
+    color: #842029;
+    font-size: 15px;
+}
+
+.race-save-btn {
+    padding: 6px 9px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--person-3);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.race-save-btn:disabled {
+    opacity: .6;
+}
+
+.race-form-error {
+    color: var(--danger);
+    font-size: 13px;
+    white-space: normal;
+}
+
+/* Výběr barvy */
 .race-color-modal-content {
-    width: auto;
-    max-width: 260px;
+    width: 248px;
+    max-width: calc(100vw - 32px);
     padding: 18px;
 }
+
 .race-color-grid {
     display: grid;
     grid-template-columns: repeat(4, 44px);
     gap: 12px;
 }
+
 .race-color-option {
     width: 44px;
     height: 44px;
@@ -681,67 +684,15 @@ body.filter-mode #monthly-view .shift-person3 {
     border: 2px solid rgba(0, 0, 0, .12);
     border-radius: 9px;
     background: var(--swatch-color);
-    cursor: pointer;
     box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
+    cursor: pointer;
 }
+
 .race-color-option:active {
     transform: scale(.92);
 }
+
 .race-color-option.selected {
-    outline: 3px solid #333;
+    outline: 3px solid #333333;
     outline-offset: 2px;
 }
-.race-modal-content label { font-size: 13px; font-weight: 600; color: #444; }
-.race-modal-content input,
-.race-modal-content select,
-.race-modal-content textarea {
-    width: 100%;
-    box-sizing: border-box;
-    height: 38px;
-    padding: 6px 9px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    background: #fff;
-    color: #222;
-    font: inherit;
-    font-size: 15px;
-}
-.race-modal-content textarea {
-    height: 76px;
-    resize: vertical;
-}
-.race-modal-content input:disabled,
-.race-modal-content select:disabled { background: #eee; color: #777; }
-.race-modal-content select#race-color {
-    font-weight: 600;
-    border-color: #aaa;
-    transition: background-color .15s, color .15s;
-}
-.race-form-actions {
-    display: flex;
-    gap: 7px;
-    margin-top: 6px;
-}
-.race-form-actions button {
-    flex: 1;
-    height: 38px;
-    margin: 0;
-}
-.race-form-actions .btn-cancel {
-    background: #f8d7da;
-    border: 1px solid #f1aeb5;
-    border-radius: 7px;
-    color: #842029;
-    font-size: 15px;
-}
-.race-save-btn {
-    padding: 6px 9px;
-    border: 0;
-    border-radius: 7px;
-    background: #28a745;
-    color: #fff;
-    font-size: 16px;
-    font-weight: bold;
-}
-.race-save-btn:disabled { opacity: .6; }
-.race-form-error { color: #dc3545; font-size: 13px; white-space: normal; }
