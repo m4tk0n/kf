@@ -6,7 +6,7 @@
 # [seed-retry] rerun after decoding Bing result URLs.
 # [seed-retry] exclude search-engine self-links and keep real result anchors.
 from __future__ import annotations
-import os, sys, time, base64
+import os, sys, time, base64, traceback
 from urllib.parse import parse_qs, unquote, urlsplit
 import requests
 from bs4 import BeautifulSoup
@@ -38,7 +38,12 @@ class Reporter:
 def api(session, method, path, payload=None):
     response = session.request(method, BASE + path, headers={"X-AI-Key": KEY, "Accept": "application/json"}, json=payload, timeout=30)
     if response.status_code >= 400:
-        raise RuntimeError(f"seed API {path}: HTTP {response.status_code}: {response.url}: {response.text[:300]}")
+        request_id = response.headers.get("x-request-id") or response.headers.get("x-correlation-id") or "unavailable"
+        raise RuntimeError(
+            f"Seed API request failed: method={method}, path={path}, "
+            f"HTTP {response.status_code}, request_id={request_id}, url={response.url}, "
+            f"response_headers={dict(response.headers)}, response_body={response.text[:5000]}"
+        )
     try:
         return response.json()
     except ValueError as exc:
@@ -60,7 +65,11 @@ def api_retry(session, method, path, payload=None, attempts=12):
         except Exception as exc:
             if attempt + 1 >= attempts:
                 raise
-            print(f"Čekám na seed API {path} ({attempt + 1}/{attempts}): {str(exc)[:220]}", flush=True)
+            print(
+                f"SEED API RETRY {attempt + 1}/{attempts}: {type(exc).__name__}: {exc}\n"
+                f"{traceback.format_exc()[-3000:]}",
+                file=sys.stderr, flush=True
+            )
             time.sleep(15)
 
 def is_cancelled(session, job_id):
@@ -260,9 +269,29 @@ def main():
         from agent import run_agent_job
         run_agent_job(session, job)
     except Exception as exc:
+        diagnostic = (
+            f"WORKER FATAL ERROR: {type(exc).__name__}: {exc}\n"
+            f"Job: {job.get('id')} · band={job.get('band_name')}\n"
+            f"Python: {sys.version}\n"
+            f"Model: {os.environ.get('GEMINI_MODEL', 'gemini-3.8-flash')}\n"
+            f"Traceback:\n{traceback.format_exc()}"
+        )
+        print(diagnostic, file=sys.stderr, flush=True)
         try:
-            api(session, "POST", "log", {"job_id": int(job["id"]), "logs": [{"level": "error", "message": "Worker fatal error: " + str(exc)[:3500]}]})
-            api(session, "POST", "done", {"job_id": int(job["id"]), "status": "error", "error": str(exc)[:3500]})
-        finally: raise
+            api(session, "POST", "log", {
+                "job_id": int(job["id"]),
+                "logs": [{"level": "error", "message": diagnostic[-12000:]}]
+            })
+            api(session, "POST", "done", {
+                "job_id": int(job["id"]), "status": "error",
+                "error": diagnostic[-12000:]
+            })
+        except Exception as report_exc:
+            print(
+                "FAILED TO SAVE FATAL ERROR TO SEED API: "
+                f"{type(report_exc).__name__}: {report_exc}\n{traceback.format_exc()}",
+                file=sys.stderr, flush=True
+            )
+        raise
 
 if __name__ == "__main__": main()
