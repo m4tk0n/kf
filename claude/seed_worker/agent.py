@@ -215,7 +215,7 @@ def _search_result_links(html, engine, base_url, limit):
         result_title = anchor.get_text(" ", strip=True)[:350] or anchor.get("aria-label", "").strip()[:350] or host
         parent = anchor.parent
         snippet = parent.parent.get_text(" ", strip=True) if parent and parent.parent else ""
-        snippet = re.sub(r"\\s+", " ", snippet).strip()[:650]
+        snippet = re.sub(r"\s+", " ", snippet).strip()[:650]
         results.append({"title": result_title, "url": url, "domain": host, "snippet": snippet})
         seen.add(url)
         if len(results) >= limit:
