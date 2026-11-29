@@ -48,16 +48,20 @@ async function renderCalendar() {
 
         const shift1 = shiftsData[dateStr]?.['Osoba1'];
         const shift2 = shiftsData[dateStr]?.['Osoba2'];
+        const shift3 = shiftsData[dateStr]?.['Osoba3'];
 
+        // Pořadí v dni: 1. Osoba3 (A - Z, zelená), 2. Osoba1, 3. Osoba2
+        const badge3 = shift3 ? `<div class="shift-badge shift-person3">${shift3}</div>` : '';
         const badge1 = shift1 ? `<div class="shift-badge shift-person1">${shift1}</div>` : '';
         const badge2 = shift2 ? `<div class="shift-badge shift-person2">${shift2}</div>` : '';
 
         const shiftsHtml = `
+            <div class="shift-slot">${badge3}</div>
             <div class="shift-slot">${badge1}</div>
             <div class="shift-slot">${badge2}</div>
         `;
 
-        if (shift1 || shift2) {
+        if (shift1 || shift2 || shift3) {
             dayCell.classList.add('has-shift');
         }
 
@@ -93,13 +97,16 @@ async function renderCalendar() {
 async function applyPresetToDay(dateStr) {
     const currentOsoba1 = shiftsData[dateStr]?.['Osoba1'] || '';
     const currentOsoba2 = shiftsData[dateStr]?.['Osoba2'] || '';
+    const currentOsoba3 = shiftsData[dateStr]?.['Osoba3'] || '';
 
     let newOsoba1 = currentOsoba1;
     let newOsoba2 = currentOsoba2;
+    let newOsoba3 = currentOsoba3;
 
     if (activePreset.clear) {
         newOsoba1 = '';
         newOsoba2 = '';
+        newOsoba3 = '';
     } else {
         if (activePreset.osoba1 !== undefined) {
             newOsoba1 = (currentOsoba1 === activePreset.osoba1) ? '' : activePreset.osoba1;
@@ -107,9 +114,12 @@ async function applyPresetToDay(dateStr) {
         if (activePreset.osoba2 !== undefined) {
             newOsoba2 = (currentOsoba2 === activePreset.osoba2) ? '' : activePreset.osoba2;
         }
+        if (activePreset.osoba3 !== undefined) {
+            newOsoba3 = (currentOsoba3 === activePreset.osoba3) ? '' : activePreset.osoba3;
+        }
     }
 
-    const saved = await saveDayShifts(dateStr, newOsoba1, newOsoba2);
+    const saved = await saveDayShifts(dateStr, newOsoba1, newOsoba2, newOsoba3);
     if (saved) {
         await renderCalendar();
     }
