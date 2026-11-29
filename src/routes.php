@@ -563,8 +563,9 @@ function route_seed_retry_post(): never
     $queryCount = max(0, ((int)$job['year_to'] - (int)$job['year_from'] + 1) * 8);
     if ((int)($state['qi'] ?? 0) >= $queryCount) {
         $state['qi'] = 0;
-        $state['empty'] = 0;
     }
+    // A retry starts a fresh consecutive-empty counter while preserving all other progress.
+    $state['empty'] = 0;
     $checkpoint = json_encode($state, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     q(
         "UPDATE " . seed_table('seed_jobs') . " SET status='queued', error_message=NULL, finished_at=NULL, search_state=? WHERE id=? AND status='error'",
