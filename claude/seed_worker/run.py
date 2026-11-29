@@ -294,7 +294,6 @@ def main():
 
     if args.retry_last:
         print("RETRY LATEST SEED JOB:", api_retry(session, "POST", "retry-last", {}), flush=True)
-        print("RETRY LATEST SEED JOB:", api_retry(session, "POST", "retry-last", {}), flush=True)
     result = api_retry(session, "GET", "next")
     job = (result or {}).get("job")
     if not job:
