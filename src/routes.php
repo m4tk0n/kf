@@ -452,12 +452,12 @@ function route_seed_test_query(): never
     if ($source === 'punkhudba') $googleQuery = '(site:hudbapunk.wz.cz OR site:punkhudba.wz.cz) ' . $query;
     if ($source === 'festivaly') $googleQuery = 'site:festivaly.eu ' . $query;
     $targets = [
-        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
+        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?udm=web&hl=cs&gl=cz&pws=0&nfpr=1&q=' . rawurlencode($googleQuery)],
         'bing' => ['label' => 'Bing', 'url' => 'https://www.bing.com/search?q=' . rawurlencode($query)],
         'wiki' => ['label' => 'Wikipedia', 'url' => 'https://' . (current_lang() === 'cs' ? 'cs' : 'en') . '.wikipedia.org/w/api.php?action=query&list=search&srsearch=' . rawurlencode($query) . '&format=json&utf8=1'],
-        'bandzone' => ['label' => 'Bandzone · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
-        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
-        'festivaly' => ['label' => 'festivaly.eu · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
+        'bandzone' => ['label' => 'Bandzone · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=web&hl=cs&gl=cz&pws=0&nfpr=1&q=' . rawurlencode($googleQuery)],
+        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=web&hl=cs&gl=cz&pws=0&nfpr=1&q=' . rawurlencode($googleQuery)],
+        'festivaly' => ['label' => 'festivaly.eu · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=web&hl=cs&gl=cz&pws=0&nfpr=1&q=' . rawurlencode($googleQuery)],
     ];
     if ($query === '' || !isset($targets[$source])) {
         http_response_code(400);
@@ -472,9 +472,9 @@ function route_seed_test_query(): never
         $items = [];
         if ($isGoogle) {
             // Zkoušíme pouze oficiální domény Google. Rozhraní udm=14 vrací klasické webové výsledky.
-            $hosts = ['www.google.com', 'www.google.cz'];
+            $hosts = ['www.google.com', 'www.google.cz', 'www.google.de', 'www.google.sk'];
             foreach ($hosts as $host) {
-                $url = 'https://' . $host . '/search?udm=14&num=20&hl=cs&filter=0&q=' . rawurlencode($googleQuery);
+                $url = 'https://' . $host . '/search?udm=web&hl=cs&gl=cz&pws=0&nfpr=1&filter=0&q=' . rawurlencode($googleQuery);
                 $candidate = http_request($url, [
                     'timeout' => 20,
                     'max_bytes' => 1048576,
