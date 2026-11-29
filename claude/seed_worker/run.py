@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Isolated K&F seed collector. Uses only /claude/api/seed and seed_* storage."""
 # [seed-retry] one-time integration run against the latest queued Vision Days job
+# [seed-retry] report active seed job state after the API diagnostic update
 # Apache now routes /claude/api/seed/* to the isolated PHP API.
 # [seed-retry] rerun after decoding Bing result URLs.
 # [seed-retry] exclude search-engine self-links and keep real result anchors.
