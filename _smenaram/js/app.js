@@ -252,7 +252,7 @@ function toggleRacesView() {
     racesBtn?.classList.toggle('active', isRacesMode);
 
     checkBtn?.classList.remove('disabled');
-    pencilBtn?.classList.toggle('disabled', !isRacesMode);
+    pencilBtn?.classList.remove('disabled');
 
     renderCalendar();
 }
