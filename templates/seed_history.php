@@ -3,7 +3,8 @@
 declare(strict_types=1);
 /** @var array $jobs @var bool $table_exists */
 ?>
-<section class="card">
+<section class="card seed-tool">
+  <?php require __DIR__ . '/seed_nav.php'; ?>
   <h1><?= e(t('menu.seed_history')) ?></h1>
   <?php if (!$table_exists): ?>
     <p class="muted"><?= e(t('seed_history.not_installed')) ?></p>
