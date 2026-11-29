@@ -209,6 +209,7 @@ function seed_live_band(int $job, string $name, ?string $country): int
 
 function seed_live_save_event(int $job, int $source, array $ev, string $url, string $band, ?string $country, int $fromYear, int $toYear): bool
 {
+    $country = is_string($country) && preg_match('/^[A-Z]{2}$/i', $country) ? strtoupper($country) : null;
     $name = seed_live_name($ev['name'] ?? '');
     $start = (string)($ev['startDate'] ?? ''); $end = (string)($ev['endDate'] ?? $start);
     $from = preg_match('/^\d{4}-\d{2}-\d{2}/',$start) ? substr($start,0,10) : '';
