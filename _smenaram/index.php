@@ -23,6 +23,7 @@ function assetVersion($relativePath) {
 <div class="top-bar">
     <span class="app-title">SměnářAM</span>
     <div class="icons-group">
+        <span id="races-btn" class="icon-btn" title="Závody" aria-label="Závody">🏃🏼‍♀️</span>
         <span id="pencil-btn" class="icon-btn" title="Režim úprav">🔒</span>
         <span id="check-btn" class="icon-btn" title="Zvýraznit volné dny">✅</span>
         <span id="menu-btn" class="icon-btn" title="Roční přehled">☰</span>
@@ -54,12 +55,24 @@ function assetVersion($relativePath) {
     <div id="yearly-container" class="yearly-container"></div>
 </div>
 
+<!-- 3. STRÁNKA ZÁVODŮ -->
+<div id="races-view" class="hidden">
+    <div class="year-picker">
+        <span id="prev-races-year" class="nav-btn">&lt;</span>
+        <span id="races-year-display"></span>
+        <span id="next-races-year" class="nav-btn">&gt;</span>
+    </div>
+    <div class="races-page-title">Závody</div>
+    <div id="races-container" class="races-container"></div>
+</div>
+
 <!-- Vyskakovací dialog pro výběr razítka -->
 <div id="preset-modal" class="modal-overlay hidden">
     <div class="modal-content">
         <h3>Vyberte směnu</h3>
         <div class="modal-buttons">
             <button class="preset-btn btn-person1" data-a="N">A - N</button>
+            <button class="preset-btn btn-person3" data-c="Z">-</button>
             <button class="preset-btn btn-person2" data-m="R">M - R</button>
             <button class="preset-btn btn-person2" data-m="N">M - N</button>
             <button class="preset-btn btn-delete" data-clear="true">Vymazat den</button>
