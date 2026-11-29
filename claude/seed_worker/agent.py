@@ -168,86 +168,132 @@ def canonical_url(url, base=""):
     return urlunsplit((p.scheme, p.netloc.lower(), p.path or "/", p.query, ""))[:1800]
 
 
+def _search_result_links(html, engine, base_url, limit):
+    """Extract external result links even when a search engine changes its result markup."""
+    soup = BeautifulSoup(html[:1_800_000], "html.parser")
+    title = soup.title.get_text(" ", strip=True) if soup.title else ""
+    all_anchors = soup.select("a[href]")
+    if engine == "Bing":
+        preferred = soup.select("li.b_algo h2 a[href], #b_results li h2 a[href]")
+    elif engine == "DuckDuckGo":
+        preferred = soup.select("a.result__a[href], a[data-testid='result-title-a'][href]")
+    else:
+        preferred = soup.select("div.MjjYud a[href], div.g a[href], a[jsname='UWckNb'][href]")
+    anchors = preferred + [a for a in all_anchors if a not in preferred]
+    results, seen, sample_hosts = [], set(), []
+    raw_external = 0
+    for anchor in anchors:
+        href = (anchor.get("href") or "").strip()
+        if not href:
+            continue
+        parts = urlsplit(href)
+        raw_host = (parts.hostname or "").lower()
+        if raw_host.endswith("google.com") and parts.path == "/url":
+            params = parse_qs(parts.query)
+            href = (params.get("q") or params.get("url") or [""])[0]
+        elif raw_host.endswith("bing.com") and parts.path.endswith("/ck/a"):
+            token = parse_qs(parts.query).get("u", [""])[0]
+            if token.startswith("a1"):
+                try:
+                    token = base64.urlsafe_b64decode(token[2:] + "=" * (-len(token[2:]) % 4)).decode("utf-8", errors="ignore")
+                except Exception:
+                    token = ""
+            href = token if token.startswith(("http://", "https://")) else ""
+        elif "duckduckgo.com/l/?" in href:
+            href = parse_qs(parts.query).get("uddg", [""])[0]
+        elif href.startswith("/url?"):
+            href = parse_qs(parts.query).get("q", [""])[0]
+        url = canonical_url(unquote(href), base_url)
+        host = domain_of(url) if url else ""
+        if not host or any(host == x or host.endswith("." + x) for x in SKIP_HOSTS):
+            continue
+        raw_external += 1
+        if host not in sample_hosts and len(sample_hosts) < 6:
+            sample_hosts.append(host)
+        if url in seen:
+            continue
+        result_title = anchor.get_text(" ", strip=True)[:350] or anchor.get("aria-label", "").strip()[:350] or host
+        parent = anchor.parent
+        snippet = parent.parent.get_text(" ", strip=True) if parent and parent.parent else ""
+        snippet = re.sub(r"\\s+", " ", snippet).strip()[:650]
+        results.append({"title": result_title, "url": url, "domain": host, "snippet": snippet})
+        seen.add(url)
+        if len(results) >= limit:
+            break
+    return results, {"title": title[:100], "anchors": len(all_anchors),
+                     "preferred": len(preferred), "external": raw_external,
+                     "sample_hosts": sample_hosts}
+
+
 def search_web(query, limit=8):
     query = str(query).strip()[:500]
     limit = max(1, min(int(limit or 8), 10))
     if not query:
         return {"error": "empty_query", "results": []}
     session = requests.Session()
-    session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; KF-Research-Agent/1.0)", "Accept-Language": "cs-CZ,cs;q=0.9,sk;q=0.8,en;q=0.7"})
+    session.headers.update({
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        "Accept-Language": "cs-CZ,cs;q=0.9,sk;q=0.8,en;q=0.7"
+    })
     found, seen, diagnostics = [], set(), []
     engines = [
         ("Bing", "https://www.bing.com/search", {"q": query, "count": limit}),
+        ("Bing RSS", "https://www.bing.com/search", {"q": query, "format": "rss"}),
         ("DuckDuckGo", "https://html.duckduckgo.com/html/", {"q": query}),
         ("Google", "https://www.google.com/search", {"q": query, "num": limit, "filter": "0"}),
     ]
     for engine, endpoint, params in engines:
         try:
             response = session.get(endpoint, params=params, timeout=HTTP_TIMEOUT)
-            soup = BeautifulSoup(response.text[:1_800_000], "html.parser")
-            page_title = soup.title.get_text(" ", strip=True) if soup.title else ""
-            blocked = response.status_code in (202, 403, 429) or any(
-                marker in (page_title + " " + response.text[:3000]).casefold()
-                for marker in ("captcha", "unusual traffic", "robot check", "verify you are human")
-            )
-            if blocked or response.status_code != 200:
-                diagnostics.append(f"{engine}: HTTP {response.status_code} / blocked")
-                continue
-            if engine == "Bing":
-                anchors = soup.select("li.b_algo h2 a[href], #b_results li h2 a[href]")
-                if not anchors:
-                    anchors = soup.select("a[href]")
-            elif engine == "DuckDuckGo":
-                anchors = soup.select("a.result__a[href], a[data-testid='result-title-a'][href]")
-            else:
-                anchors = soup.select("div.MjjYud a[href], div.g a[href], a[jsname='UWckNb'][href]")
-            added = 0
-            for anchor in anchors:
-                href = anchor.get("href", "")
-                if "duckduckgo.com/l/?" in href:
-                    from urllib.parse import parse_qs
-                    href = parse_qs(urlsplit(href).query).get("uddg", [""])[0]
-                elif href.startswith("/url?"):
-                    from urllib.parse import parse_qs
-                    href = parse_qs(urlsplit(href).query).get("q", [""])[0]
-                raw_parts = urlsplit(href)
-                raw_host = (raw_parts.hostname or "").lower()
-                if raw_host.endswith("google.com") and raw_parts.path == "/url":
-                    href = parse_qs(raw_parts.query).get("q", parse_qs(raw_parts.query).get("url", [""]))[0]
-                elif raw_host.endswith("bing.com") and raw_parts.path.endswith("/ck/a"):
-                    token = parse_qs(raw_parts.query).get("u", [""])[0]
-                    if token.startswith("a1"):
-                        try:
-                            encoded = token[2:] + "=" * (-len(token[2:]) % 4)
-                            token = base64.urlsafe_b64decode(encoded).decode("utf-8", errors="ignore")
-                        except Exception:
-                            token = ""
-                    if token.startswith(("http://", "https://")):
-                        href = token
-                url = canonical_url(unquote(href), endpoint)
-                host = domain_of(url) if url else ""
-                if not url or not host or any(host == x or host.endswith("." + x) for x in SKIP_HOSTS):
-                    continue
-                if url in seen:
-                    continue
-                title = anchor.get_text(" ", strip=True)[:350]
-                if not title:
-                    continue
-                parent = anchor.parent
-                snippet = parent.parent.get_text(" ", strip=True) if parent and parent.parent else ""
-                snippet = re.sub(r"\s+", " ", snippet).strip()[:650]
-                found.append({"title": title, "url": url, "domain": host, "snippet": snippet})
-                seen.add(url)
-                added += 1
+            if engine == "Bing RSS" and response.status_code == 200:
+                rss = BeautifulSoup(response.text[:1_800_000], "xml")
+                added = 0
+                for item in rss.select("item"):
+                    url = canonical_url(item.link.get_text(strip=True) if item.link else "", endpoint)
+                    host = domain_of(url) if url else ""
+                    if not url or not host or any(host == x or host.endswith("." + x) for x in SKIP_HOSTS) or url in seen:
+                        continue
+                    title = item.title.get_text(" ", strip=True) if item.title else host
+                    snippet = item.description.get_text(" ", strip=True)[:650] if item.description else ""
+                    found.append({"title": title[:350], "url": url, "domain": host, "snippet": snippet})
+                    seen.add(url)
+                    added += 1
+                    if len(found) >= limit:
+                        break
+                diagnostics.append(f"{engine}: HTTP {response.status_code}, results={added}")
                 if len(found) >= limit:
                     break
-            diagnostics.append(f"{engine}: {added} results")
+                continue
+            html = response.text[:1_800_000]
+            soup = BeautifulSoup(html, "html.parser")
+            page_title = soup.title.get_text(" ", strip=True) if soup.title else ""
+            blocked = response.status_code in (202, 403, 429) or any(
+                marker in (page_title + " " + html[:5000]).casefold()
+                for marker in ("captcha", "unusual traffic", "robot check", "verify you are human",
+                               "before you continue", "consent.google")
+            )
+            if blocked or response.status_code != 200:
+                diagnostics.append(f"{engine}: HTTP {response.status_code}, blocked={blocked}, title={page_title[:80]!r}")
+                continue
+            links, detail = _search_result_links(html, engine, endpoint, limit - len(found))
+            added = 0
+            for item in links:
+                if item["url"] not in seen:
+                    found.append(item)
+                    seen.add(item["url"])
+                    added += 1
+                    if len(found) >= limit:
+                        break
+            diagnostics.append(
+                f"{engine}: HTTP {response.status_code}, results={added}, "
+                f"anchors={detail['anchors']}, preferred={detail['preferred']}, "
+                f"external={detail['external']}, title={detail['title']!r}, hosts={detail['sample_hosts']}"
+            )
             if len(found) >= limit:
                 break
         except requests.RequestException as exc:
-            diagnostics.append(f"{engine}: {str(exc)[:100]}")
+            diagnostics.append(f"{engine}: network error {str(exc)[:120]}")
     return {"results": found[:limit], "diagnostics": diagnostics}
-
 
 def _public_host(host):
     if not host or host.casefold() in ("localhost", "localhost.localdomain"):
