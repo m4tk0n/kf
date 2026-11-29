@@ -19,7 +19,6 @@
           <option value="tour" disabled><?= e(t('seed.run.tours')) ?> (<?= e(t('seed.run.soon')) ?>)</option>
         </select>
       </label>
-
       <label><?= e(t('seed.run.band')) ?>
         <input type="search" name="band_query" maxlength="120" autocomplete="off" required
           placeholder="<?= e(t('seed.run.band_placeholder')) ?>"
@@ -29,7 +28,6 @@
         <div class="autocomplete-list" data-seed-band-results role="listbox" hidden></div>
         <span class="muted" data-seed-band-selected></span>
       </label>
-
       <div class="seed-years">
         <label><?= e(t('seed.run.year_from')) ?>
           <input type="number" name="year_from" min="1900" max="<?= (int)$year_to ?>" value="<?= (int)$year_from ?>" required>
@@ -38,8 +36,7 @@
           <input type="number" name="year_to" min="1900" max="<?= (int)$year_to ?>" value="<?= (int)$year_to ?>" required>
         </label>
       </div>
-
-      <p class="muted"><?= e(t('seed.run.queue_note')) ?></p>
+      <p class="muted">Po spuštění se ihned otevře živý log. Výsledky se zapisují pouze do seed databáze.</p>
       <button class="btn" type="submit" data-seed-run-submit disabled><?= e(t('seed.run.submit')) ?></button>
     </form>
   <?php endif; ?>

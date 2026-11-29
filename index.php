@@ -29,6 +29,7 @@ function kf_dispatch(): void
         'seed/history' => 'route_seed_tool',
         'seed/run' => 'route_seed_tool',
         'seed/suggest' => 'route_seed_tool',
+        'seed/process' => 'route_seed_process',
         'seed/log' => 'route_seed_tool',
         'seed/review' => 'route_seed_tool',
         'seed/validator' => 'route_seed_tool',

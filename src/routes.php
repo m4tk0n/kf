@@ -439,87 +439,38 @@ function seed_band_suggest(): never
     exit;
 }
 
-/** Přidá ručně zadanou kapelu do fronty workeru a založí dohledatelnou seed úlohu. */
+/** Vytvoří samostatnou úlohu a ihned otevře její živý log. */
 function route_seed_run_post(): never
 {
     seed_admin_guard();
-    if (!seed_table_exists('seed_jobs')) {
-        redirect('seed/run?m=not_installed');
+    if (!seed_table_exists('seed_jobs') || !seed_table_exists('seed_logs')) redirect('seed/run?m=not_installed');
+    if (post_str('kind', 20) !== 'band') redirect('seed/run?m=invalid');
+    $source=post_str('band_source',20); $id=(int)post_str('band_id',20); $name=''; $country='';
+    if($id>0 && $source==='production') {
+        $row=q('SELECT b.name,co.iso2 AS country_code FROM '.tbl('bands').' b LEFT JOIN '.tbl('cities').' c ON c.id=b.city_id LEFT JOIN '.tbl('countries').' co ON co.id=c.country_id WHERE b.id=?',[$id])->fetch();
+        if($row){$name=(string)$row['name'];$country=(string)($row['country_code']??'');}
+    } elseif($id>0 && $source==='pending') {
+        $row=q('SELECT title AS name FROM '.tbl('pending').' WHERE id=? AND type=?',[$id,(int)cfg('enums.pending_type.band')])->fetch();
+        if($row){$name=(string)$row['name'];$j=json_read_file(json_bucket_rel('pending',$id));$cid=(int)($j['values']['country_id']??0);if($cid)$country=(string)(q('SELECT iso2 FROM '.tbl('countries').' WHERE id=?',[$cid])->fetchColumn()?:'');}
+    } elseif($id>0 && $source==='seed' && seed_table_exists('seed_bands')) {
+        $row=q('SELECT name,country_code FROM '.seed_table('seed_bands').' WHERE id=?',[$id])->fetch();
+        if($row){$name=(string)$row['name'];$country=(string)($row['country_code']??'');}
     }
-    if (post_str('kind', 20) !== 'band') {
-        redirect('seed/run?m=invalid');
-    }
-
-    $source = post_str('band_source', 20);
-    $id = (int)post_str('band_id', 20);
-    $name = '';
-    $country = '';
-    if ($id > 0 && $source === 'production') {
-        $row = q(
-            'SELECT b.name, co.iso2 AS country_code FROM ' . tbl('bands') . ' b
-             LEFT JOIN ' . tbl('cities') . ' c ON c.id = b.city_id
-             LEFT JOIN ' . tbl('countries') . ' co ON co.id = c.country_id WHERE b.id = ?',
-            [$id]
-        )->fetch();
-        if ($row) {
-            $name = (string)$row['name'];
-            $country = (string)($row['country_code'] ?? '');
-        }
-    } elseif ($id > 0 && $source === 'pending') {
-        $row = q(
-            'SELECT title AS name FROM ' . tbl('pending') . ' WHERE id = ? AND type = ?',
-            [$id, (int)cfg('enums.pending_type.band')]
-        )->fetch();
-        if ($row) {
-            $name = (string)$row['name'];
-            $pendingJson = json_read_file(json_bucket_rel('pending', $id));
-            $countryId = (int)($pendingJson['values']['country_id'] ?? 0);
-            if ($countryId > 0) {
-                $country = (string)(q('SELECT iso2 FROM ' . tbl('countries') . ' WHERE id = ?', [$countryId])->fetchColumn() ?: '');
-            }
-        }
-    } elseif ($id > 0 && $source === 'seed' && seed_table_exists('seed_bands')) {
-        $row = q('SELECT name, country_code FROM ' . seed_table('seed_bands') . ' WHERE id = ?', [$id])->fetch();
-        if ($row) {
-            $name = (string)$row['name'];
-            $country = (string)($row['country_code'] ?? '');
-        }
-    }
-
-    $yearFrom = (int)post_str('year_from', 4);
-    $yearTo = (int)post_str('year_to', 4);
-    $currentYear = (int)date('Y');
-    if ($name === '' || $yearFrom < 1900 || $yearTo < $yearFrom || $yearTo > $currentYear) {
-        redirect('seed/run?m=invalid');
-    }
-
-    require_once KF_ROOT . '/claude/src/ai_import.php';
-    $pdo = db();
-    $pdo->beginTransaction();
+    $yf=(int)post_str('year_from',4);$yt=(int)post_str('year_to',4);$now=(int)date('Y');
+    if($name===''||$yf<1900||$yt<$yf||$yt>$now) redirect('seed/run?m=invalid');
     try {
-        q(
-            'INSERT INTO ' . seed_table('seed_jobs') . '
-             (band_name, year_from, year_to, country_code, status, created_at)
-             VALUES (?, ?, ?, ?, ?, ?)',
-            [$name, $yearFrom, $yearTo, $country !== '' ? $country : null, 'queued', time()]
-        );
-        $jobId = (int)$pdo->lastInsertId();
-        $queued = ai_queue_add($name, $country, true, $yearFrom, $yearTo, $jobId);
-        if (empty($queued['added'])) {
-            q('DELETE FROM ' . seed_table('seed_jobs') . ' WHERE id = ?', [$jobId]);
-            $pdo->commit();
-            $reason = (string)($queued['reason'] ?? '');
-            redirect('seed/run?m=' . ($reason === 'busy' ? 'queue_busy' : ($reason === 'foreign' ? 'country_not_supported' : 'already_queued')));
-        }
-        $pdo->commit();
-    } catch (Throwable $e) {
-        if ($pdo->inTransaction()) {
-            $pdo->rollBack();
-        }
-        error_log('seed queue: ' . $e->getMessage());
-        redirect('seed/run?m=queue_error');
-    }
-    redirect('seed/history?m=queued');
+        q('INSERT INTO '.seed_table('seed_jobs').' (band_name,year_from,year_to,country_code,status,created_at) VALUES (?,?,?,?,?,?)',
+          [$name,$yf,$yt,$country!==''?$country:null,'queued',time()]);
+        $jobId=(int)db()->lastInsertId();
+        redirect('seed/log?id='.$jobId);
+    } catch(Throwable $e) { error_log('seed start: '.$e->getMessage()); redirect('seed/run?m=queue_error'); }
+}
+
+/** Samostatný krátký krok seed procesu, volaný stránkou živého logu. */
+function route_seed_process(): never
+{
+    require_once KF_ROOT . '/claude/seed/runner.php';
+    seed_process_step(max(1,(int)($_GET['id']??0)));
 }
 
 /** Jednotný vstup do soukromých seed nástrojů. */
@@ -554,12 +505,14 @@ function route_seed_tool(): never
     }
 
     if ($section === 'seed/log') {
-        $exists = seed_table_exists('seed_logs');
-        $vars['logs'] = $exists
-            ? q('SELECT id, level, message, created_at FROM ' . seed_table('seed_logs') . ' ORDER BY id DESC LIMIT 100')->fetchAll()
-            : [];
-        $vars['logs_exists'] = $exists;
-        page(t('seed.menu.log'), 'seed_log', $vars);
+        $exists=seed_table_exists('seed_logs');
+        $jobId=max(0,(int)($_GET['id']??0));
+        $vars['job']=$exists&&$jobId>0?q('SELECT id,band_name,year_from,year_to,country_code,status,search_iterations,pages_visited,events_found,error_message FROM '.seed_table('seed_jobs').' WHERE id=?',[$jobId])->fetch():null;
+        if(!$vars['job']&&$exists&&$jobId===0){$vars['job']=q('SELECT id,band_name,year_from,year_to,country_code,status,search_iterations,pages_visited,events_found,error_message FROM '.seed_table('seed_jobs').' ORDER BY id DESC LIMIT 1')->fetch();$jobId=(int)($vars['job']['id']??0);}
+        $vars['job_id']=$jobId;$vars['logs']=[];
+        if($exists&&$jobId>0){try{$vars['logs']=q('SELECT id,level,message,created_at FROM '.seed_table('seed_logs').' WHERE job_id=? ORDER BY id ASC LIMIT 500',[$jobId])->fetchAll();}catch(Throwable $e){$exists=false;}}
+        $vars['logs_exists']=$exists;
+        page(t('seed.menu.log'),'seed_log',$vars);
     }
 
     if ($section === 'seed/review') {
@@ -655,8 +608,12 @@ function route_seed_tool(): never
                 'updated' => $meta['UPDATE_TIME'] ?: null, 'last_write' => $lastWrite,
             ];
         }
-        $vars['tables'] = $tables;
-        page(t('seed.menu.db'), 'seed_db', $vars);
+        $vars['tables']=$tables;
+        $vars['recent']=[];
+        foreach(['seed_events'=>['name','date_from'],'seed_bands'=>['name','country_code'],'seed_venues'=>['name','city'],'seed_sources'=>['url','domain']] as $suffix=>$cols){
+            if(seed_table_exists($suffix)) $vars['recent'][$suffix]=q('SELECT id,'.$cols[0].' AS title,'.$cols[1].' AS detail FROM '.seed_table($suffix).' ORDER BY id DESC LIMIT 20')->fetchAll();
+        }
+        page(t('seed.menu.db'),'seed_db',$vars);
     }
 
     abort(404, t('error.404'));
