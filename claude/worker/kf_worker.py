@@ -180,30 +180,37 @@ class DatabaseLogStream:
         self.session = session
         self.level = level
         self.buffer = ""
+        self.pending = []
 
     def write(self, value):
         self.original.write(value)
         self.buffer += value
         while "\n" in self.buffer:
             line, self.buffer = self.buffer.split("\n", 1)
-            self._send(line)
+            self._queue(line)
         return len(value)
 
     def flush(self):
         if self.buffer.strip():
-            self._send(self.buffer)
+            self._queue(self.buffer)
             self.buffer = ""
+        self._flush_batch()
         self.original.flush()
 
-    def _send(self, line: str):
+    def _queue(self, line: str):
         line = line.strip()
         if not line:
             return
+        self.pending.append({"level": self.level, "message": line[:4000]})
+        if len(self.pending) >= 10:
+            self._flush_batch()
+
+    def _flush_batch(self):
+        if not self.pending:
+            return
+        batch, self.pending = self.pending, []
         try:
-            api(self.session, "POST", "log", {
-                "level": self.level,
-                "message": line[:4000],
-            })
+            api(self.session, "POST", "log", {"logs": batch})
         except Exception as exc:
             self.original.write(f"[DB LOG ERROR] {str(exc)[:200]}\n")
 
