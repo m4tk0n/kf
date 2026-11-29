@@ -49,7 +49,12 @@ def api(session, method, path, payload=None):
 def api_retry(session, method, path, payload=None, attempts=12):
     for attempt in range(attempts):
         try:
-            return api(session, method, path, payload)
+            result = api(session, method, path, payload)
+            # Old deployed API refused to reclaim abandoned running jobs. Wait until
+            # the matching PHP fix reaches the server instead of treating that as success.
+            if path == "retry-last" and result.get("reason") == "already_active":
+                raise RuntimeError(f"server still reports abandoned job as active: {result}")
+            return result
         except Exception as exc:
             if attempt + 1 >= attempts:
                 raise
