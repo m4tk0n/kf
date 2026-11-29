@@ -40,26 +40,33 @@ function seed_live_search(string $query): array
     foreach ($engines as $engine => $endpoint) {
         [$html, $code] = seed_live_fetch($endpoint . '?' . http_build_query(['q' => $query, 'num' => 10, 'count' => 10]), 8);
         $links = [];
+        $hrefs = [];
+        // DOM není na všech sdílených hostinzích dostupné; v takovém případě
+        // použijeme regex fallback. Pokud DOM vrátí nulu, zkusíme fallback také.
         if ($html !== '' && class_exists(DOMDocument::class)) {
             $dom = new DOMDocument(); $oldErrors = libxml_use_internal_errors(true);
             $dom->loadHTML('<?xml encoding="UTF-8">' . $html);
             libxml_clear_errors(); libxml_use_internal_errors($oldErrors);
             $xp = new DOMXPath($dom);
-            foreach ($xp->query('//a[@href]') ?: [] as $link) {
-                $url = trim((string)$link->getAttribute('href'));
-                if (str_starts_with($url, '/url?')) {
-                    parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
-                    $url = (string)($params['q'] ?? $params['url'] ?? '');
-                } elseif (str_starts_with($url, '//')) $url = 'https:' . $url;
-                if (str_contains($url, 'duckduckgo.com/l/')) {
-                    parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
-                    if (!empty($params['uddg'])) $url = rawurldecode((string)$params['uddg']);
-                }
-                if (!preg_match('~^https?://~i', $url)) continue;
-                $host = strtolower((string)parse_url($url, PHP_URL_HOST));
-                if ($host === '' || preg_match('~(^|\\.)(google|bing|duckduckgo)\\.com$~i', $host) || preg_match('~(^|\\.)google\\.[a-z.]+$~i', $host)) continue;
-                $links[] = $url;
+            foreach ($xp->query('//a[@href]') ?: [] as $link) $hrefs[] = (string)$link->getAttribute('href');
+        }
+        if ($html !== '' && !$hrefs && preg_match_all('~<a\\b[^>]*\\bhref\\s*=\\s*(["\\'])(.*?)\\1[^>]*>~is', $html, $matches)) {
+            $hrefs = $matches[2];
+        }
+        foreach ($hrefs as $href) {
+            $url = trim(html_entity_decode((string)$href, ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+            if (str_starts_with($url, '/url?')) {
+                parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
+                $url = (string)($params['q'] ?? $params['url'] ?? '');
+            } elseif (str_starts_with($url, '//')) $url = 'https:' . $url;
+            if (str_contains($url, 'duckduckgo.com/l/')) {
+                parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
+                if (!empty($params['uddg'])) $url = rawurldecode((string)$params['uddg']);
             }
+            if (!preg_match('~^https?://~i', $url)) continue;
+            $host = strtolower((string)parse_url($url, PHP_URL_HOST));
+            if ($host === '' || preg_match('~(^|\\.)(google|bing|duckduckgo)\\.com$~i', $host) || preg_match('~(^|\\.)google\\.[a-z.]+$~i', $host)) continue;
+            $links[] = $url;
         }
         $links = array_values(array_unique($links));
         $stats[] = $engine . ' HTTP ' . $code . ', odkazů ' . count($links);
