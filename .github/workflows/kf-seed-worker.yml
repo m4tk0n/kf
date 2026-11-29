@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - ".htaccess"
       - "claude/seed_worker/**"
       - "claude/src/api_seed.php"
       - "claude/seed/runner.php"
