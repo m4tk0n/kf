@@ -1,45 +1,593 @@
-# Výzkumný seed 2026 – pravidla a rozsah
+# K&F – závazná metodika výzkumu a provázání seed dat
 
-## Priorita
+> Tento dokument je závazným pracovním postupem pro člověka i automatizovaný výzkum. Určuje, co hledat, v jakém pořadí, jak ověřovat informace, jak objevovat další entity, jak zapisovat vazby a kdy lze práci označit za dokončenou. Pokud údaj nelze doložit, nesmí se domýšlet ani nahrazovat odhadem.
 
-Primárně se vyhledávají české a slovenské kapely žánrů punk, punk rock, ska punk, hardcore punk, melodic hardcore punk a blízkých odnoží. V ČR a SR se rozsah rozšiřuje také o rock, metal a příbuzné podžánry. V zahraničí se nová místa a koncertní historie vyhledávají pouze u českých a slovenských punkových kapel a příbuzných žánrů; již dříve nalezená zahraniční místa z metalové větve zůstávají zachována. Zdrojem jsou především oficiální koncertní kalendáře kapel, pořadatelé, kluby, festivaly a ověřitelné předprodeje.
+## 1. Cíl a princip výzkumu
 
-## Pravidla pro akce
+Cílem není sestavit několik samostatných seznamů kapel, akcí a klubů. Cílem je vybudovat propojenou a doložitelnou síť:
 
-- Do `events_2026.jsonl` patří koncert nebo festival, pokud je v programu alespoň jedna česká či slovenská punková kapela z prioritního seznamu.
-- U festivalu se ukládá celý dohledaný program, tedy i účinkující jiných žánrů.
-- Samostatné koncerty kapel jiných žánrů bez punkové kapely se do event seedu nezařazují.
-- Kapely jiných žánrů, které se objeví v programech, se přesto ukládají do `bands_2026.jsonl` jako samostatné entity. Jejich koncertní historie se samostatně nerozšiřuje.
-- Zahraniční punkové kapely lze evidovat jako účinkující festivalu/akce, ale jejich samostatné koncertní historie se nerozšiřují. Zahraniční koncerty českých a slovenských punkových kapel se naopak evidují včetně míst konání.
-- Více koncertů stejné kapely v jeden den na různých místech se ponechává jako samostatné akce. Časová kolize není důvod k vyřazení.
-- Turné má nadřazený záznam typu `tour`; každá zastávka je samostatný event.
-- Opakované festivalové ročníky jsou samostatné akce. Stejný název sám o sobě neznamená turné.
-- Plánované účinkující se zapisují podle zveřejněného programu. Bez důkazu se netvrdí, že skutečně vystoupili.
-- Přesunuté a zrušené akce se zachovávají se správným stavem a původním datem.
+- **kapela** účinkuje na jedné nebo více **akcích**;
+- **akce** se koná na konkrétním **místě**;
+- **akce** má program složený z jedné nebo více **kapel**;
+- **turné** sdružuje více samostatných zastávek, přičemž každá zastávka je samostatnou akcí;
+- **zdroj** dokládá konkrétní údaje nebo konkrétní vazby;
+- nově objevená prioritní kapela, akce nebo místo může otevřít další větev výzkumu.
 
-## Soubory
+Výzkum proto probíhá jako opakovaný cyklus: **kapela → její koncerty → akce → celý program → další kapely → jejich koncerty → další akce a místa → nové zdroje → další kolo**.
 
-- `events_2026.jsonl` – akce, zastávky turné, účinkující, stavy a zdroje.
-- `bands_2026.jsonl` – samostatný registr všech kapel z dohledaných programů.
-- `venues_2026.jsonl` – samostatný registr míst konání; adresy a identity prostor se doplňují po ověření. Prioritní CZ/SK punkové kapely mají `classification=priority_cz_sk_punk`; ostatní kapely zůstávají evidované jako účinkující s neověřeným žánrem, dokud není ověřen.
+Každý záznam musí být dohledatelný ke zdroji. Každá vazba musí být doložena samostatně. Samotná existence kapely, akce nebo místa nedokazuje, že spolu souvisejí.
 
-## Stav výzkumu
+## 2. Rozsah, priority a pravidla zařazení
 
-Toto je průběžný výzkumný/staging seed, nikoli hotový SQL import do produkční databáze. Každý záznam nese zdroje a úroveň ověření. Po dokončení výzkumu bude nutné data deduplikovat proti skutečnému databázovému schématu a převést do finálních seed SQL.
+### 2.1 Geografický rozsah
 
-## Aktuální počty záznamů (29. 11. 2026)
+- Základní oblastí výzkumu jsou Česká republika a Slovensko.
+- U českých a slovenských prioritních kapel se dohledávají také jejich koncerty v zahraničí, včetně zahraničního místa konání.
+- Zahraniční kapely se evidují jako účinkující, pokud jsou doložené v programu zařazené české nebo slovenské akce/festivalu, případně v jiné výslovně zahrnuté akci.
+- Samostatná koncertní historie zahraničních kapel se v této výzkumné větvi nerozšiřuje.
+- Zahraniční místa se nově zařazují, pokud na nich vystoupila česká nebo slovenská kapela spadající do rozsahu výzkumu. Již doložená zahraniční místa z dřívějších větví se zachovávají.
+- Zahraniční kapela ani zahraniční místo se nezařadí jen proto, že se objevilo ve výsledcích vyhledávání. Musí existovat konkrétní vazba na akci v rozsahu výzkumu.
 
-- Akce a festivaly / záznamy: 547
-- Kapely: 492
-- Místa konání: 319 (291 CZ, 17 SK, 5 PL, 3 DE, 3 GB)
+### 2.2 Žánrové priority
 
-Počty jsou průběžné a mění se s pokračujícím výzkumem. Záznamy míst mají zatím často pouze lokalitu a název převzatý z programu; přesná adresa a identita prostoru nejsou automaticky považovány za ověřené.
+- V ČR a SR se přednostně vyhledávají punk, punk rock, ska punk, hardcore punk, melodic hardcore punk a blízké odnože.
+- V ČR a SR se rozsah rozšiřuje také o rock, metal a jejich příbuzné podžánry.
+- U zahraničních koncertů se samostatně rozšiřuje především historie českých a slovenských punkových a příbuzných prioritních kapel.
+- Žánr se nesmí odvodit pouze z názvu kapely, vzhledu, festivalu nebo žánru jiné společné kapely. Musí být doložen profilem kapely, jejím oficiálním popisem nebo důvěryhodným hudebním zdrojem.
+- Pokud žánr nelze spolehlivě určit, kapela zůstává evidována jako účinkující s klasifikací \`unclassified\`. Nevyřazuje se kvůli tomu z line-upu.
 
+### 2.3 Rozhodnutí, co se zapisuje
 
-## Zahraniční místa ověřená v aktuální etapě
+- Koncert nebo festival se zařadí do hlavního event seedu, pokud je v jeho doloženém programu alespoň jedna česká nebo slovenská prioritní kapela.
+- U takové akce se zapisuje celý dohledaný program, nejen prioritní kapely.
+- Kapely jiných žánrů z programu se zapisují do registru kapel jako samostatné entity a propojí se s akcí. Jejich další koncertní historie se automaticky nerozšiřuje.
+- Zahraniční kapely se zapisují jako účinkující, pokud jsou součástí doloženého programu zařazené akce.
+- Samostatný koncert kapely jiného žánru bez české/slovenské prioritní kapely se do hlavního event seedu nezařazuje, pokud jej výzkumné zadání výslovně nerozšíří.
+- Neúplný nebo neověřený kandidát se může uložit do pracovního výzkumu, ale nesmí být vydáván za potvrzený záznam.
+- Záznam se nesmí zahodit jen proto, že chybí čas, adresa, kompletní program nebo potvrzení skutečného odehrání. Chybějící údaje se označí jako neznámé a dostanou vlastní úkol k dohledání.
 
-- Polsko: Druid (Ruda Śląska), 2 Koła (Varšava), PDS Punkteon (Pobiedna), Ultra Chaos Piknik (Żelebsko), MOK (Czerwionka-Leszczyny).
-- Německo: L'86 (Finsterwalde), Underground Club (Eggenthal), Wunstock Festival (Wunsiedel).
-- Velká Británie: The Rock Bottom (Falkirk), Cart & Horses (London), 100 Club (London).
+## 3. Základní datový model a význam vazeb
 
-U části míst je zatím doložen název a účinkování kapely, ale nikoli přesná adresa nebo přesná identita festivalového areálu. Takové záznamy zůstávají označené odpovídající úrovní ověření a nejsou vydávány za plně ověřené provozovny.
+### 3.1 Entity
+
+- **Band (kapela):** samostatná hudební skupina nebo interpret. Název je zobrazovaný název, nikoli spolehlivý identifikátor.
+- **Event (akce):** konkrétní koncert, festival, samostatná festivalová část nebo zastávka turné v konkrétním termínu a místě.
+- **Venue (místo):** konkrétní fyzický prostor nebo areál, ve kterém se akce koná. Název města nebo neurčitý údaj typu „Praha“ není venue.
+- **Tour (turné):** nadřazený celek spojující více konkrétních zastávek. Turné není náhradou jednotlivých eventů.
+- **Source (zdroj):** konkrétní URL nebo jiný dohledatelný důkaz, který podporuje určité údaje.
+- **Relation (vazba):** doložený vztah mezi dvěma entitami, například kapela–akce nebo akce–místo.
+
+### 3.2 Povinné vazby
+
+1. **Band–Event:** kapela je uvedena v programu konkrétní akce.
+2. **Event–Venue:** konkrétní akce se koná na konkrétním místě.
+3. **Tour–Event:** konkrétní event je jednou zastávkou daného turné.
+4. **Source–Entity/Relation:** zdroj dokládá konkrétní vlastnosti entity nebo konkrétní vazbu.
+
+Vazba Band–Event se nesmí vytvořit jen proto, že kapela a akce mají stejný název ve výsledcích vyhledávání, že kapela hrála ve stejném městě nebo že se akce konala ve stejný den. Musí existovat důkaz, že kapela byla v programu právě této akce.
+
+Vazba Event–Venue se nesmí vytvořit jen podle města, názvu pořadatele nebo blízké adresy. Musí být doloženo, že se akce konala v daném prostoru.
+
+### 3.3 Stejná budova, různé prostory
+
+- Klub uvnitř kulturního domu, samostatný sál, hospoda nebo venkovní areál mohou být odlišná místa, i když sdílejí adresu nebo budovu.
+- Prostor se vede samostatně, pokud zdroje rozlišují jeho vlastní název nebo jde o provozně odlišné místo.
+- Například „Národní dům“ a „klub Kladívko“ se nesloučí jen proto, že klub sídlí v budově Národního domu.
+- Pokud zdroj uvádí pouze budovu a nelze zjistit konkrétní sál, použije se jen doložená úroveň přesnosti. Konkrétní klub se nesmí domyslet.
+
+## 4. Výzkumný cyklus – přesný postup
+
+Výzkum se vede jako fronta samostatných úloh. Každá úloha musí mít jednoznačný předmět, rozsah, stav, výsledek, použité zdroje a datum kontroly. Nově nalezené entity se zařazují do fronty podle pravidel níže.
+
+### Krok 1 – založení výchozí kapely
+
+U každé výchozí kapely:
+
+1. Zjisti přesný používaný název a případné varianty zápisu.
+2. Najdi oficiální web a oficiální profily kapely.
+3. Ověř zemi původu; pokud ji nelze potvrdit, ponech ji neznámou.
+4. Ověř žánr z více relevantních informací, přednostně z oficiálního popisu a důvěryhodných hudebních zdrojů.
+5. Najdi profily a archivy s koncertní historií.
+6. Zapiš zdroje včetně toho, co který zdroj dokládá.
+7. Urči klasifikaci:
+   - \`priority_cz_sk_punk\` – česká/slovenská kapela odpovídající punkové prioritě;
+   - jiná výslovně používaná prioritní klasifikace pouze tehdy, pokud ji datový formát a zadání definují;
+   - \`unclassified\` – původ nebo žánr není dostatečně ověřen, případně jde o kapelu mimo prioritní okruh, která byla nalezena v programu.
+8. Pokud je kapela prioritní, založ úlohu pro dohledání její koncertní historie v určeném časovém rozsahu.
+
+### Krok 2 – vyhledání koncertní historie kapely
+
+Hledání se nesmí omezit na jediný web, vyhledávač, profil ani seznam předem známých klubů.
+
+Pro každou prioritní kapelu postupně:
+
+1. Projdi její oficiální aktuální koncertní kalendář.
+2. Projdi archiv odehraných koncertů, pokud existuje.
+3. Projdi oficiální profily kapely na koncertních a hudebních platformách.
+4. Prohledej web obecnými dotazy kombinujícími název kapely, rok, město a výrazy jako:
+   - koncerty, koncert, akce, festival, line-up, program;
+   - odehrané koncerty, archiv koncertů, tour, live, gigs;
+   - název města, klubu, festivalu nebo spoluúčinkující kapely.
+5. Opakuj dotazy s variantami názvu kapely, diakritikou i bez ní a s obvyklými zkratkami.
+6. Vyhledávej v češtině, slovenštině i angličtině; podle země akce případně také v místním jazyce.
+7. Projdi relevantní výsledky, otevři původní stránky a hledej další odkazy na detail akce, program, pořadatele, klub a ostatní účinkující.
+8. Pokud stránka odkazuje na starší nebo novější archiv, projdi také související archivní roky v rozsahu výzkumu.
+9. Zaznamenej i zdroje, které byly prohledány, ale neposkytly žádný použitelný údaj. Zamezí se tak opakování stejné neúspěšné práce.
+10. U každého kandidáta založ nebo aktualizuj event až po kontrole, zda nejde o již evidovanou akci.
+
+Příklady dotazů (konkrétní rok a název se vždy dosadí podle úlohy):
+
+- \`"NÁZEV KAPELY" koncerty 2026\`
+- \`"NÁZEV KAPELY" odehrané koncerty 2025\`
+- \`"NÁZEV KAPELY" festival 2026 program\`
+- \`"NÁZEV KAPELY" tour 2026 gigs\`
+- \`"NÁZEV KAPELY" "NÁZEV MĚSTA" koncert\`
+- \`"NÁZEV KAPELY" "NÁZEV KLUBU"\`
+- \`"NÁZEV KAPELY" "NÁZEV SPOLUÚČINKUJÍCÍ KAPELY"\`
+
+Dotazy jsou výchozí vzory, nikoli pevný seznam. Pokud vracejí málo výsledků, musí se změnit formulace, jazyk, rok, varianta názvu nebo hledaný kontext.
+
+### Krok 3 – rozpracování každé nalezené akce
+
+Každý nalezený kandidát se prověří samostatně:
+
+1. Ověř název akce a zda jde o koncert, festival, turné nebo jiný typ.
+2. Ověř datum začátku a případně datum konce. Datum zveřejnění, datum předprodeje ani datum vložení příspěvku není datum konání.
+3. Ověř město a zemi.
+4. Ověř místo konání a jeho přesnou identitu podle části 7.
+5. Dohledávej čas začátku akce, konec akce a časy jednotlivých vystoupení odděleně. Čas vystoupení jedné kapely není automaticky časem začátku celé akce.
+6. Dohledávej pořadatele, oficiální stránku akce a předprodej, pokud existují.
+7. Dohledávej celý program – nejen kapelu, přes kterou byla akce objevena.
+8. Ověř, zda jde o samostatnou akci, festivalový ročník, samostatný den festivalu, afterparty nebo zastávku turné.
+9. Zaznamenej stav akce: plánovaná, uskutečněná s doloženým výsledkem, zrušená, přesunutá, případně neznámý stav.
+10. Zaznamenej, které údaje jsou doložené a které zůstávají neznámé nebo sporné.
+
+Pokud stránka obsahuje pouze stručný výpis, hledej detail akce na webu pořadatele, místa, festivalu, předprodeje a u dalších účinkujících. Každý nalezený odkaz může vést k dalšímu zdroji a dalším údajům.
+
+### Krok 4 – rozšíření line-upu a objevení dalších kapel
+
+Toto je povinný krok u každé akce, která vstupuje do seedu.
+
+1. Projdi celý program akce ve všech dostupných zdrojích.
+2. U festivalu projdi celý program všech doložených dnů a pódií, nikoli pouze den, ve kterém vystupuje výchozí kapela.
+3. U vícedenní akce rozlišuj účinkující podle dne a případně pódia. Nepřenášej automaticky kapelu z jednoho dne do jiného.
+4. U každé uvedené kapely ověř, zda již existuje v registru. Použij normalizaci názvu a kontrolu identity; samotná shoda textu nestačí.
+5. Novou kapelu založ jako samostatnou entitu a připoj ji k akci.
+6. Zemi a žánr doplň pouze po ověření. Neznámé hodnoty ponech prázdné a klasifikaci nastav na \`unclassified\`.
+7. U české/slovenské kapely ověř, zda patří do prioritního okruhu. Pokud ano, zařaď ji do fronty samostatného výzkumu koncertní historie.
+8. U kapely mimo prioritní okruh ji ponech jako účinkující; její další historii automaticky nerozšiřuj.
+9. U zahraniční kapely ji ponech jako účinkující doložené akce. Její samostatnou historii nerozšiřuj, pokud to nové zadání výslovně nepovolí.
+10. Pokud se zdroje v line-upu rozcházejí, ulož doložené varianty a rozpor. Nevybírej svévolně jednu verzi.
+
+**Zásadní pravidlo:** Nová prioritní kapela nalezená v line-upu se stává novým výchozím bodem dalšího kola. Výzkum se nesmí zastavit u původně zadané kapely.
+
+### Krok 5 – rozšíření přes místo konání
+
+U každé akce:
+
+1. Zjisti, zda název místa odpovídá konkrétnímu fyzickému prostoru.
+2. Vyhledej oficiální web místa, provozovatele nebo pořadatele.
+3. Ověř adresu z více relevantních zdrojů; přednost má aktuální oficiální kontakt provozovatele nebo města.
+4. Jako doplňkový zdroj adres lze použít katalogy klubů, mapové služby, kulturní portály a Resident Advisor. Resident Advisor je zdroj pro ověřování adres konkrétních nalezených klubů, nikoli povinný seznam míst, která se mají všechna převzít.
+5. Ověř, zda se místo nepřejmenovalo, nepřestěhovalo, nezaniklo nebo zda stejný název nepoužívá více prostor.
+6. Pokud je akce uvedena pouze s městem, nepřiřazuj jí náhodné místo z tohoto města.
+7. Pokud je uveden festivalový areál, rozliš název festivalu od fyzického areálu. Název festivalu není automaticky název venue.
+8. Pokud místo nelze přesně identifikovat, ponech kandidáta s nižší úrovní ověření a založ úlohu k dohledání. Nevymýšlej adresu ani GPS.
+9. Propoj místo se všemi akcemi, u kterých je jeho použití doložené.
+10. Pokud nové místo hostilo další relevantní akce a tyto akce spadají do výzkumného rozsahu, zařaď je jako nové kandidáty a projdi jejich program.
+
+### Krok 6 – rozšíření přes pořadatele, festivaly a další zdroje
+
+U ověřené akce a místa:
+
+1. Otevři web pořadatele a jeho archiv akcí.
+2. Otevři program místa konání a jeho archiv.
+3. Otevři web festivalu a archivy jednotlivých ročníků.
+4. Hledej další akce, na kterých vystupovaly již známé prioritní kapely.
+5. Hledej další akce stejného pořadatele nebo ve stejném místě, pokud spadají do geografického, časového a žánrového rozsahu.
+6. U každé nově nalezené akce znovu proveď kroky 3–5.
+7. Z každého zdroje zaznamenej konkrétní odkazy na další zdroje, pokud mají výzkumnou hodnotu.
+
+Tím se síť rozšiřuje nejen od kapel, ale také od akcí, klubů, festivalů a pořadatelů.
+
+### Krok 7 – opakování a ukončení cyklu
+
+- Každá nově objevená prioritní kapela dostane vlastní úlohu na koncertní historii.
+- Každá nová relevantní akce dostane úlohu na úplný program, místo a související zdroje.
+- Každé neověřené místo dostane úlohu na identitu a adresu.
+- Každý neúplný line-up dostane úlohu na dohledání dalších účinkujících.
+- Nově objevené zdroje se zařadí do fronty ke kontrole, pokud nebyly již prohledány.
+- Po zpracování jedné dávky se fronta znovu vyhodnotí. Nové prioritní entity se nesmějí ztratit ani zůstat mimo frontu.
+- Výzkumná větev je pro daný rozsah vyčerpaná až tehdy, když nejsou žádné neprozkoumané prioritní kapely, relevantní kandidátní akce, neúplné line-upy ani otevřené úlohy na místa a zdroje.
+- „Nic dalšího se nepodařilo najít“ znamená pouze výsledek konkrétního zaznamenaného hledání. Neznamená to důkaz, že další koncerty neexistují.
+
+## 5. Festivaly, vícedenní akce a turné
+
+### 5.1 Festivalové ročníky
+
+- Každý ročník festivalu je samostatný event.
+- Stejný název v různých letech není důvod ke sloučení.
+- Program se eviduje podle konkrétního ročníku, dne a pódia, pokud jsou tyto údaje dostupné.
+- Do line-upu se zařadí všechny dohledané kapely celého festivalu, včetně jiných žánrů.
+- Pokud je zveřejněna pouze část programu, označ ji jako částečně doloženou. Nedoplňuj kapely z jiného ročníku.
+- Festival a jeho afterparty jsou samostatné akce, pokud mají vlastní termín nebo samostatný program.
+- Pokud se festival koná na více fyzických místech, každé místo se eviduje samostatně a přiřadí se pouze k příslušným částem programu.
+
+### 5.2 Vícedenní festival
+
+- Ulož rozsah data od–do.
+- Pokud jednotlivé dny mají vlastní program a samostatný charakter, eviduj jejich účinkující a vazby podle konkrétního dne.
+- Nevytvářej umělé samostatné eventy jen kvůli každému dni, pokud jde o jedinou společnou akci bez samostatných denních programů.
+- Pokud je denní část samostatně propagována, má samostatný vstup, jiný prostor nebo vlastní program, posuď ji jako samostatný event a ulož důvod rozdělení.
+- Neznámé časy zůstávají prázdné.
+
+### 5.3 Turné
+
+- Turné je nadřazená entita se společným názvem, pokud je takto doložené pořadatelem nebo kapelou.
+- Každá zastávka má vlastní datum, město, zemi, místo, čas a seznam účinkujících.
+- Každá zastávka je samostatný event propojený s turné.
+- Hosté a předkapely se evidují u konkrétní zastávky, nikoli automaticky u všech zastávek.
+- Pokud se složení programu mezi zastávkami liší, zachovej rozdíly.
+- Série koncertů podobného názvu není automaticky turné. Bez důkazu společného turné se evidují samostatné akce.
+- Více koncertů stejné kapely v jeden den na různých místech zůstává samostatnými akcemi. Časová kolize není důvod k vyřazení ani ke sloučení.
+
+## 6. Ověřování informací a práce se zdroji
+
+### 6.1 Pořadí důvěryhodnosti zdrojů
+
+Při ověřování konkrétního údaje používej přednostně:
+
+1. Oficiální stránku kapely, pořadatele, festivalu nebo provozovatele místa.
+2. Oficiální detail akce nebo archiv odehraných koncertů účinkující kapely.
+3. Předprodejní systém s konkrétní stránkou akce a údaji od pořadatele.
+4. Oficiální kulturní kalendář města, kulturní instituce nebo provozovatele.
+5. Zavedený hudební portál, koncertní databázi nebo regionální médium.
+6. Sociální síť pořadatele, kapely nebo místa, pokud je zřejmé, že jde o autentický účet a konkrétní příspěvek.
+7. Uživatelské databáze, diskuse a neoficiální katalogy jako vodítko k dalšímu hledání, nikoli automaticky jako konečný důkaz.
+
+Pořadí je vodítko pro konkrétní typ údaje. Oficiální zdroj může být neaktuální nebo neúplný; v takovém případě se musí hledat další důkaz a rozpor zaznamenat.
+
+### 6.2 Zdroj musí dokládat konkrétní údaj
+
+U každého zdroje zaznamenej:
+- přesnou URL;
+- roli zdroje, například oficiální archiv kapely, detail akce, program místa, předprodej nebo katalog místa;
+- které údaje podporuje – například název, datum, čas, místo, adresu, konkrétní kapelu v line-upu nebo pořadatele;
+- datum kontroly;
+- případně poznámku o omezení zdroje nebo rozporu.
+
+Obecná domovská stránka bez konkrétního relevantního obsahu nedokládá datum ani line-up. Odkaz na vyhledávání není náhradou za otevřenou zdrojovou stránku.
+
+### 6.3 Nezávislost zdrojů
+
+- Dva weby, které pouze přebírají stejnou tiskovou zprávu nebo stejný automatický feed, nejsou dva nezávislé důkazy.
+- Přednost má kombinace různých typů zdrojů, například archiv kapely + pořadatel, nebo provozovatel místa + předprodej.
+- Počet zdrojů sám o sobě nezaručuje správnost. Rozhoduje, zda zdroj skutečně podporuje daný údaj.
+- Jediný přímý oficiální zdroj může být dostatečný pro údaj, který má výhradní autoritu, ale jeho omezení se musí uvést.
+- Pokud zdroje odporují, nevybírej automaticky většinovou variantu. Zaznamenej obě tvrzení, jejich původ a důvod, proč zatím nelze rozhodnout.
+
+### 6.4 Rozlišení plánovaného a skutečného vystoupení
+
+- Program, plakát, předprodej nebo oznámení pořadatele dokládá, že kapela byla ohlášena/plánována.
+- Archiv kapely označený jako odehraný koncert, fotoreportáž nebo jiný věrohodný doklad může podpořit tvrzení, že kapela skutečně vystoupila.
+- Samotné uplynutí data nedokazuje, že se akce uskutečnila nebo že kapela vystoupila.
+- Pokud je doloženo pouze oznámení, označ účast jako plánovanou, například \`listed_as_planned\`.
+- Pokud je účast doložena archivem odehraných koncertů, označ ji odpovídajícím stavem ověřené účasti.
+- Pokud výsledek akce není znám, ponech výsledek neověřený. Nevytvářej tvrzení „odehráno“ jen podle data v minulosti.
+
+### 6.5 Chybějící, nejisté a rozporné údaje
+
+- Neznámá hodnota se ukládá jako neznámá/prázdná, nikoli odhadem.
+- Přibližný údaj se nesmí převést na přesný údaj bez důkazu.
+- Pokud zdroj uvádí jen město, nesmí se domyslet klub ani adresa.
+- Pokud je znám jen název místa, nesmí se domyslet jeho identita podle podobného názvu.
+- Pokud se liší datum, místo nebo line-up, zaznamenej varianty a zdroje.
+- Oprava musí mít dohledatelný zdroj a nesmí bez vysvětlení přepsat původní doloženou informaci.
+- Neověřený záznam může zůstat v pracovním seedu, ale musí být jasně označen.
+
+## 7. Identifikace míst a adresy
+
+### 7.1 Ověření identity místa
+
+U každého venue ověř:
+1. používaný název v době konání akce;
+2. město a zemi;
+3. zda jde o klub, kulturní dům, hospodu, sál, venkovní areál, festivalový areál nebo jiný typ;
+4. přesnou fyzickou adresu, pokud ji lze doložit;
+5. zda jde o stejný prostor jako již evidované místo;
+6. zda se místo nepřestěhovalo nebo nezměnilo název;
+7. zda nejde o více různých prostor se stejným nebo podobným názvem.
+
+### 7.2 Aktuální a historická adresa
+
+- Pokud klub změnil adresu a jde o jinou fyzickou lokaci, každá lokace se eviduje jako samostatný venue záznam.
+- Historické místo se nesmí sloučit s aktuálním místem jen kvůli stejnému názvu klubu.
+- Pokud už adresa není aktuální, u historického místa uveď v popisu období provozu na dané adrese, ale pouze tehdy, pokud lze období ověřit.
+- Pokud přesné období nelze ověřit, datumy nevymýšlej a období neuváděj.
+- Přejmenování na stejné fyzické adrese samo o sobě nemusí znamenat nové fyzické místo. Rozhodni podle toho, zda jde o stejný prostor a provoz, a dolož vztah v poznámce.
+- Adresa musí odpovídat době konání příslušné akce. Současná adresa se nesmí automaticky připsat historické akci.
+
+### 7.3 Zdroje adres
+
+- Primárně používej oficiální kontakt provozovatele, web klubu, městský nebo kulturní katalog.
+- Doplňkově lze použít Resident Advisor, mapové služby a důvěryhodné katalogy.
+- Resident Advisor slouží jako zdroj pro ověření adresy již nalezeného místa. Není to úplný seznam klubů a není důvod přidávat všechny položky katalogu do seedu.
+- GPS souřadnice se ukládají jen tehdy, pokud jsou spolehlivě přiřazeny ke konkrétnímu vchodu nebo areálu. Souřadnice města nejsou souřadnicemi klubu.
+- Pokud nelze ověřit adresu ani GPS, místo zůstává neúplným kandidátem. Nesmí se vydávat za ověřené.
+
+## 8. Deduplikace a rozhodování o identitě
+
+### 8.1 Kapely
+
+Před založením nové kapely zkontroluj:
+- přesný název, diakritiku a interpunkci;
+- běžné zkratky a varianty názvu;
+- oficiální web a profily;
+- zemi, žánr a členy, pokud jsou veřejně doloženi;
+- zda nejde o tribute band, projekt stejného člena nebo jinou kapelu s podobným názvem.
+
+Shoda názvu sama o sobě nestačí ke sloučení. Pokud identita není jistá, ponech samostatné kandidáty a označ nutnost rozlišení.
+
+### 8.2 Akce
+
+Při porovnávání eventů kontroluj společně:
+- datum nebo rozsah dat;
+- název a varianty názvu;
+- město a zemi;
+- místo konání;
+- pořadatele;
+- program a zdrojové odkazy.
+
+Stejný název v jiném roce je jiný event. Stejný den ve stejném městě nemusí znamenat stejnou akci. Dvě různé akce na stejném místě a ve stejný den se neslučují bez důkazu, že jde o jednu událost.
+
+### 8.3 Místa
+
+Při porovnávání venue kontroluj:
+- fyzickou adresu;
+- město a zemi;
+- název v době konání;
+- provozovatele;
+- typ prostoru a umístění v budově;
+- časové období existence.
+
+Stejný název na jiné adrese je zpravidla jiný venue. Stejná adresa může obsahovat více samostatných prostor. Rozhodnutí musí vycházet z fyzické identity, nikoli pouze z názvu.
+
+### 8.4 Bezpečné slučování
+
+- Sloučení je dovoleno jen tehdy, když je identita doložená.
+- Před sloučením zachovej všechny zdroje, varianty názvu a poznámky.
+- Pokud existuje rozumná pochybnost, neslučuj. Označ kandidáty k ručnímu ověření.
+- Deduplikace nesmí odstranit odlišné festivalové ročníky, samostatné afterparty, různé zastávky turné ani historické lokace.
+
+## 9. Fronta výzkumu a stav každé úlohy
+
+Výzkum musí být obnovitelný a nesmí záviset na paměti člověka nebo na tom, že se stejná stránka znovu otevře.
+
+### 9.1 Typy úloh
+
+Minimálně rozlišuj:
+- \`band_history\` – dohledání koncertní historie prioritní kapely;
+- \`event_verify\` – ověření konkrétní akce;
+- \`event_lineup\` – dohledání kompletního programu;
+- \`venue_identity\` – identifikace místa a ověření adresy;
+- \`tour_expand\` – dohledání a ověření všech zastávek turné;
+- \`source_review\` – kontrola nového zdroje nebo dříve neúspěšného zdroje;
+- \`conflict_review\` – vyřešení rozporu mezi zdroji;
+- \`dedup_review\` – rozhodnutí o možné duplicitě.
+
+### 9.2 Stav úloh
+
+Každá úloha musí mít stav s jednoznačným významem:
+- \`todo\` – dosud nezpracováno;
+- \`doing\` – právě se zpracovává;
+- \`done\` – definovaný rozsah byl prohledán a výsledek uložen; neznamená to, že byly nalezeny všechny existující informace;
+- \`failed\` – úloha skončila technickou chybou nebo ji nelze dokončit; důvod musí být zaznamenán;
+- \`needs_review\` – výsledek vyžaduje lidské rozhodnutí, například kvůli rozporu nebo nejasné identitě.
+
+Pokud současná implementace používá jinou sadu stavů, zachovej její skutečné hodnoty a tento dokument aktualizuj podle implementace. Význam stavů ale musí zůstat jednoznačný.
+
+### 9.3 Co se ukládá o průběhu
+
+U každé úlohy eviduj podle možností systému:
+- typ úlohy a identifikaci zkoumané entity;
+- čas vytvoření, posledního pokusu a poslední změny;
+- časový a geografický rozsah;
+- použité vyhledávací dotazy a jejich varianty;
+- prohledané URL;
+- nalezené kandidáty a vytvořené vazby;
+- zdroje, které byly otevřeny a co doložily;
+- chyby, blokace a důvod neúspěchu;
+- nevyřešené otázky a navazující úlohy;
+- důvod, proč byla úloha označena jako dokončená.
+
+Neúspěšný požadavek na web není důkazem, že informace neexistuje. Technické selhání se eviduje jako chyba a podle možností se opakuje později nebo přes jiný zdroj.
+
+### 9.4 Opakované kontroly
+
+- Dokončená úloha se nesmí bezdůvodně zpracovávat znovu v každém cyklu.
+- Znovu se otevře, pokud se objeví nový zdroj, nový kandidát, nový rozpor, změněné zadání nebo uplynul interval plánované kontroly.
+- Nový důkaz se připojí ke stávající entitě nebo vazbě, nevytváří automaticky nový záznam.
+- Opakovaná kontrola nesmí přepsat starší důkazy ani historii změn.
+
+## 10. Struktura JSONL a pravidla zápisu
+
+Pracovní soubory současné etapy:
+
+- \`events_2026.jsonl\` – akce, festivaly, zastávky, program, stav a zdroje;
+- \`bands_2026.jsonl\` – registr kapel včetně kapel objevených v line-upech;
+- \`venues_2026.jsonl\` – registr míst konání a ověřování jejich identity.
+
+Každý řádek JSONL musí být samostatný validní JSON objekt. Jeden řádek představuje jeden záznam. Soubor nesmí obsahovat komentáře ani vícerádkové JSON objekty.
+
+### 10.1 Obecná pravidla
+
+- Zachovávej stávající klíče a datové konvence souborů; nové pole přidávej jen tehdy, pokud má jasný význam a je použitelné napříč záznamy stejného typu.
+- \`key\` musí být stabilní a jedinečný identifikátor pracovního záznamu. Nesmí se měnit při doplnění adresy, zdroje nebo opravení názvu.
+- Zobrazovaný název zachovávej v původním správném zápisu včetně diakritiky.
+- Neznámé hodnoty zapisuj jako \`null\`, prázdné pole nebo vynechané volitelné pole podle konvence daného souboru; nikdy nevymýšlej náhradní hodnotu.
+- Datum ukládej jako \`YYYY-MM-DD\`; čas jako \`HH:MM:SS\`, pokud je znám.
+- Zemi ukládej jako ISO 3166-1 alpha-2, pokud je ověřena.
+- URL ukládej jako přímý odkaz na konkrétní zdrojovou stránku, ne jako výsledek vyhledávání nebo obecnou domovskou stránku, pokud existuje konkrétnější stránka.
+- Záznamy aktualizuj, nezdvojuj. Nový zdroj připoj k existujícímu záznamu nebo vazbě.
+- Poznámka vysvětluje nejistotu, rozpor, zvláštní rozhodnutí nebo omezení. Nesmí nahrazovat strukturovaná pole.
+
+### 10.2 Záznam kapely
+
+Záznam kapely má obsahovat podle dostupných a ověřených informací:
+- typ záznamu \`band\`;
+- stabilní \`key\`;
+- \`name\`;
+- \`country\`, pokud je ověřena;
+- \`genres\`, pouze ověřené žánry;
+- \`classification\`;
+- \`sources\` s rolí a konkrétními údaji, které zdroj podporuje;
+- \`notes\` pro nevysvětlené okolnosti.
+
+Kapela nalezená pouze v line-upu se přesto zapíše. Neznámá země nebo žánr zůstává neznámá; taková kapela dostane \`unclassified\`, dokud nebude ověřena.
+
+### 10.3 Záznam akce
+
+Záznam akce má obsahovat podle dostupných a ověřených informací:
+- typ záznamu \`event\`;
+- stabilní \`key\`;
+- \`name\` a \`type\`;
+- \`date_from\` a \`date_to\`;
+- \`time_start\` a \`time_end\`, pokud jsou doložené;
+- \`city\`, \`country\` a \`venue\`, pokud jsou doložené;
+- případně adresu místa, pokud patří k ověřenému historickému kontextu akce;
+- \`bands\` se stavem doložení účasti každé kapely;
+- \`event_status\`;
+- \`sources\` s rolemi a poli, která podporují;
+- \`verification_level\`, \`checked_at\` a vysvětlující \`notes\`.
+
+Line-up musí rozlišovat potvrzenou účast od pouhého ohlášení. Pokud program není kompletní, uveď tuto skutečnost v poznámce; chybějící účinkující nevymýšlej.
+
+### 10.4 Záznam místa
+
+Záznam místa má obsahovat podle dostupných a ověřených informací:
+- typ záznamu \`venue\`;
+- stabilní \`key\`;
+- \`name\`;
+- \`city\`, \`country\`;
+- \`address\`, pouze pokud je ověřena;
+- \`sources\` s rolí a údaji, které podporují;
+- \`verification_level\`;
+- \`notes\`, včetně historického období na adrese, pouze pokud je doloženo.
+
+Místo převzaté pouze z programu akce může zůstat v registru s úrovní \`event_listing_only\`. Tato úroveň nesmí být zaměňována za ověřenou identitu nebo adresu.
+
+### 10.5 Konzistence vazeb
+
+- Každá kapela uvedená v \`events_2026.jsonl\` musí existovat jako entita v \`bands_2026.jsonl\` nebo být jednoznačně určena k vytvoření.
+- Každé venue použité u eventu musí odpovídat záznamu v \`venues_2026.jsonl\`, pokud je možné místo identifikovat.
+- Pokud místo nelze identifikovat, ponech textový údaj z programu a označ chybějící vazbu; nevytvářej falešný venue záznam.
+- Každá vazba musí mít alespoň jeden zdroj, který ji skutečně podporuje.
+- Při změně názvu nebo opravení identity se zachová stabilní klíč a všechny dosavadní zdroje.
+- Před exportem se kontrolují osiřelé vazby, duplicitní klíče, chybějící entity a neplatné JSON řádky.
+
+## 11. Praktické příklady rozhodování
+
+### Příklad A – kapela objeví festival a další kapely
+
+1. Výzkum kapely Vision Days najde její oficiální archiv s festivalem.
+2. Archiv dokládá název, datum, místo a účast Vision Days.
+3. Detail festivalu a stránka pořadatele odhalí kompletní line-up.
+4. Každá další kapela se porovná s registrem a případně založí.
+5. U nových českých/slovenských punkových kapel se založí úloha \`band_history\`.
+6. U ostatních kapel se uloží pouze doložená účast na festivalu, pokud nejsou v rozsahu dalšího výzkumu.
+7. Ověří se místo a připojí se k akci.
+8. Nové kapely rozšíří frontu a výzkum pokračuje.
+
+### Příklad B – festival má více dnů
+
+1. Zdroj uvádí festival od pátku do neděle.
+2. Program pro každý den se zpracuje samostatně.
+3. Kapela uvedená pouze v sobotním programu se nepřiřadí k pátku ani neděli.
+4. Pokud je nedělní afterparty samostatně propagována a má vlastní program, vznikne samostatný event.
+5. Každý ročník festivalu zůstává samostatným záznamem.
+
+### Příklad C – místo má historickou a současnou adresu
+
+1. Archiv kapely uvádí koncert v klubu určitého názvu.
+2. Historický zdroj dokládá, že klub tehdy sídlil na adrese A.
+3. Aktuální oficiální web uvádí adresu B.
+4. Pokud jde o přestěhování, vzniknou dvě samostatná venue pro dvě fyzické lokace.
+5. Období provozu na adrese A se uvede jen tehdy, pokud je doložené.
+6. Historická akce se propojí s adresou A, nikoli automaticky s dnešním sídlem.
+
+### Příklad D – pouze plánovaný line-up
+
+1. Plakát pořadatele uvádí kapelu na akci.
+2. Tím je doloženo ohlášení účasti, nikoli skutečné odehrání.
+3. Záznam se uloží se stavem plánované účasti.
+4. Po datu akce se hledá archiv kapely, reportáž nebo jiný doklad výsledku.
+5. Pokud se skutečné vystoupení nepodaří potvrdit, stav zůstane neověřený.
+
+### Příklad E – dvě akce ve stejný den
+
+1. Kapela má podle dvou zdrojů koncert odpoledne v jednom městě a večer jinde.
+2. Obě akce se evidují samostatně, pokud mají samostatné zdroje a místa.
+3. Časová nebo geografická nepravděpodobnost je důvod k ověření, nikoli automatickému smazání.
+4. Bez důkazu se žádná z akcí nevyřadí.
+
+### Příklad F – podobné názvy klubů
+
+1. Dva zdroje uvádějí klub stejného názvu v různých městech.
+2. Porovná se adresa, provozovatel a oficiální web.
+3. Pokud jde o různé prostory, vzniknou dva venue záznamy.
+4. Pokud identitu nelze rozhodnout, záznamy se nesloučí a dostanou úlohu \`dedup_review\`.
+
+## 12. Kontrolní seznam před dokončením výzkumné dávky
+
+Dávku lze označit za zpracovanou pouze po kontrole:
+
+- [ ] Všechny prioritní kapely z dávky mají prověřenou koncertní historii v určeném rozsahu.
+- [ ] Všechny nalezené relevantní akce mají ověřené základní údaje nebo jasně označené neznámé hodnoty.
+- [ ] U každé akce byl prověřen celý dostupný program.
+- [ ] Všechny nové kapely z line-upů jsou v registru a správně klasifikované nebo označené jako neověřené.
+- [ ] Nové prioritní kapely byly zařazeny do fronty dalšího výzkumu.
+- [ ] U každé akce bylo prověřeno místo konání a případná historická adresa.
+- [ ] Nové relevantní akce z archivů míst, pořadatelů a festivalů byly zařazeny k ověření.
+- [ ] Turné mají nadřazený záznam a samostatné zastávky, pokud je turné doloženo.
+- [ ] Festivalové ročníky, samostatné afterparty a různé fyzické prostory nebyly chybně sloučeny.
+- [ ] Každý důležitý údaj a každá vazba mají konkrétní zdroj.
+- [ ] Rozpory, chybějící údaje a neúspěšné pokusy jsou zaznamenány.
+- [ ] Neexistují duplicitní klíče, neplatné JSON řádky ani nechtěné osiřelé vazby.
+- [ ] Všechny navazující úlohy byly vytvořeny a nezůstala skrytá neprozkoumaná větev.
+
+Dokončení dávky neznamená, že je celá hudební scéna kompletně zmapována. Znamená pouze, že byl poctivě dokončen a zaznamenán definovaný rozsah práce.
+
+## 13. Co se nikdy nesmí dělat
+
+1. Nevymýšlet datum, čas, adresu, žánr, zemi, line-up, pořadatele ani historické období.
+2. Nepovažovat výsledek vyhledávání, úryvek výsledku nebo obecnou domovskou stránku za dostatečný důkaz, pokud lze otevřít původní zdroj.
+3. Nepřiřazovat kapelu k akci jen podle shody data a města.
+4. Nepřiřazovat akci ke klubu jen podle města.
+5. Nepovažovat plánované vystoupení automaticky za skutečně odehrané.
+6. Nepřidávat všechny kluby z katalogu adres do databáze bez vazby na relevantní akci.
+7. Neslučovat různé festivalové ročníky, samostatné afterparty, zastávky turné ani historické fyzické lokace.
+8. Nerozšiřovat samostatnou koncertní historii zahraničních kapel nebo kapel mimo prioritní žánry bez výslovné změny zadání.
+9. Nezahazovat neúplné záznamy, pokud mohou být užitečné jako kandidáti; místo toho je označit a založit úlohu k doplnění.
+10. Neoznačovat technicky neúspěšné hledání jako důkaz neexistence informace.
+11. Neoznačovat celou výzkumnou větev za dokončenou, pokud z ní nebyly zpracovány nově objevené prioritní kapely a relevantní návaznosti.
+12. Nepřepisovat nebo nema­zat důkazy při opravě záznamu.
+
+## 14. Výstup a vztah k produkční databázi
+
+Tato složka je pracovní výzkumné úložiště, nikoli produkční databáze ani automatický import.
+
+- Během výzkumu se ukládají kandidáti, zdroje, ověření, poznámky a vazby do pracovních JSONL/datových struktur.
+- Produkční tabulky se nemění přímo výzkumným procesem.
+- Před vytvořením finálního seedu se data znovu deduplikují a zkontrolují proti skutečnému produkčnímu SQL schématu.
+- Do produkčního seedu se převedou pouze údaje, které odpovídají existujícím polím a pravidlům aplikace.
+- Výzkumné zdroje a pracovní metadata se nesmějí přidávat do produkčních tabulek jen proto, že jsou užitečné pro výzkum.
+- Výsledkem má být jeden konzistentní, deduplikovaný a vzájemně propojený seed, nikoli několik konkurenčních sad SQL souborů.
+
+## 15. Pravidlo změn metodiky
+
+Tento dokument je jediným závazným popisem metodiky výzkumu v této složce.
+
+- Pokud se změní rozsah, priorita, formát dat nebo pravidlo ověřování, musí se nejprve upravit tento dokument.
+- Implementace, pracovníci a ruční výzkum musí následně odpovídat aktuální verzi metodiky.
+- Pokud skutečný datový formát nebo implementace neumí některé pravidlo splnit, nesmí se předstírat, že je splněno. Omezení se výslovně zaznamená a navrhne se konkrétní úprava.
+- Při rozporu mezi tímto dokumentem a staršími poznámkami v jiných souborech má přednost toto README, pokud uživatel výslovně neurčí jinak.
