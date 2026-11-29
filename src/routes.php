@@ -445,10 +445,10 @@ function route_seed_tool(): never
                 $checks[] = ['name' => 'Akce s neexistujícím místem', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_events') . ' e LEFT JOIN ' . seed_table('seed_venues') . ' v ON v.id = e.venue_id WHERE e.venue_id IS NOT NULL AND v.id IS NULL')->fetchColumn()];
             }
         }
-        if (seed_table_exists('seed_event_bands')) {
+        if (seed_table_exists('seed_event_bands') && seed_table_exists('seed_events') && seed_table_exists('seed_bands')) {
             $checks[] = ['name' => 'Vazby účinkujících s chybějící akcí nebo kapelou', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_event_bands') . ' eb LEFT JOIN ' . seed_table('seed_events') . ' e ON e.id = eb.event_id LEFT JOIN ' . seed_table('seed_bands') . ' b ON b.id = eb.band_id WHERE e.id IS NULL OR b.id IS NULL')->fetchColumn()];
         }
-        if (seed_table_exists('seed_tour_events')) {
+        if (seed_table_exists('seed_tour_events') && seed_table_exists('seed_tours') && seed_table_exists('seed_events')) {
             $checks[] = ['name' => 'Vazby turné s chybějícím turné nebo akcí', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_tour_events') . ' te LEFT JOIN ' . seed_table('seed_tours') . ' t ON t.id = te.tour_id LEFT JOIN ' . seed_table('seed_events') . ' e ON e.id = te.event_id WHERE t.id IS NULL OR e.id IS NULL')->fetchColumn()];
         }
         if (seed_table_exists('seed_source_links')) {
@@ -472,12 +472,17 @@ function route_seed_tool(): never
                 continue;
             }
             $rows = (int)q('SELECT COUNT(*) FROM ' . seed_table($suffix))->fetchColumn();
-            $timeColumn = in_array($suffix, ['seed_jobs', 'seed_bands', 'seed_venues', 'seed_tours', 'seed_events'], true)
-                ? 'created_at'
-                : ($suffix === 'seed_sources' ? 'accessed_at' : null);
+            $timeExpression = match ($suffix) {
+                'seed_jobs' => 'GREATEST(created_at, COALESCE(started_at, 0), COALESCE(finished_at, 0))',
+                'seed_bands', 'seed_venues', 'seed_tours', 'seed_events' => 'GREATEST(created_at, COALESCE(reviewed_at, 0), COALESCE(imported_at, 0))',
+                'seed_sources' => 'accessed_at',
+                'seed_logs' => 'created_at',
+                'seed_schema_migrations' => 'applied_at',
+                default => null,
+            };
             $lastWrite = null;
-            if ($timeColumn !== null) {
-                $value = q('SELECT MAX(' . $timeColumn . ') FROM ' . seed_table($suffix))->fetchColumn();
+            if ($timeExpression !== null) {
+                $value = q('SELECT MAX(' . $timeExpression . ') FROM ' . seed_table($suffix))->fetchColumn();
                 $lastWrite = $value ? (int)$value : null;
             }
             $tables[] = [
