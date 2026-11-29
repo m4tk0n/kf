@@ -17,7 +17,7 @@ RewriteEngine On
 
 # Externí AI worker a izolovaný seed worker obslouží /claude/index.php.
 RewriteRule ^claude/api/ai/(sources|lookup|import|log|queue/(add|next|done|stats|refresh))/?$ claude/index.php [QSA,L]
-RewriteRule ^claude/api/seed/(next|log|source|result|done|retry-last)/?$ claude/index.php [QSA,L]
+RewriteRule ^claude/api/seed/(next|log|source|result|done|status|retry-last)/?$ claude/index.php [QSA,L]
 
 RewriteRule ^debug/?$ index.php [L]
 RewriteRule ^events/([0-9]+)/([a-z0-9-]+)/?$ index.php?event=$1&slug=$2 [QSA,L,NC]
