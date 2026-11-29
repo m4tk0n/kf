@@ -45,6 +45,9 @@ The default model is `gemini-3.8-flash`; override with `GEMINI_MODEL` if needed.
 
 ## Error diagnostics
 
+- Failed search-engine and page HTTP requests are written to the existing seed-job log as structured `HTTP REQUEST FAILURE` records. Each record includes service, requested/final URL, numeric HTTP status (or null for a network failure), elapsed milliseconds, response size, content type, request ID when supplied, error type and detail.
+- HTTP 4xx responses are warnings; HTTP 5xx responses and network exceptions are errors. Invalid/non-public URLs are rejected before requesting them and logged as warnings.
+- Error logging does not create a new metadata table or alter the metadata persistence flow; it uses the existing job log API.
 - The Actions console prints the worker output in real time, including the failing shell command and line number.
 - Python exceptions are logged with their full traceback; Gemini and Seed API failures include the model/endpoint context, HTTP status, request ID when available, and response body.
 - Tool-level and page-extraction failures are written to the seed job log with the tool name and relevant URL.
