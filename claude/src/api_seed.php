@@ -69,6 +69,15 @@ function api_seed_handle(string $sub): never
         }
     }
 
+    if ($sub === 'status' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'GET') {
+        $jobId = max(0, (int)($_GET['id'] ?? 0));
+        $status = $jobId > 0
+            ? q('SELECT status FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn()
+            : false;
+        if ($status === false) json_out(['error' => 'job_not_found'], 404);
+        json_out(['job_id' => $jobId, 'status' => (string)$status, 'cancelled' => $status === 'cancelled']);
+    }
+
     if ($sub === 'log' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         $d = $body(); $job = max(0, (int)($d['job_id'] ?? 0)); $saved = 0;
         if ($job < 1) json_out(['error' => 'invalid_job'], 422);
@@ -102,6 +111,7 @@ function api_seed_handle(string $sub): never
     if ($sub === 'result' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
         $item = $d['item'] ?? null;
+        if ($jobId > 0 && q('SELECT status FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn() === 'cancelled') json_out(['ok'=>false,'cancelled'=>true]);
         if ($jobId < 1 || !is_array($item) || !is_array($item['event'] ?? null)) json_out(['error' => 'invalid_result'], 422);
         $ev = $item['event']; $venue = is_array($item['venue'] ?? null) ? $item['venue'] : null;
         $url = (string)($item['source_url'] ?? $ev['www'] ?? '');
@@ -138,7 +148,7 @@ function api_seed_handle(string $sub): never
         $status = (string)($d['status'] ?? 'completed');
         if ($jobId < 1 || !in_array($status, ['completed','error','queued'], true)) json_out(['error' => 'invalid_status'], 422);
         $stats = is_array($d['stats'] ?? null) ? $d['stats'] : [];
-        q('UPDATE ' . seed_table('seed_jobs') . ' SET status=?,search_iterations=?,pages_visited=?,events_found=?,events_verified=?,error_message=?,finished_at=? WHERE id=?', [
+        q('UPDATE ' . seed_table('seed_jobs') . ' SET status=?,search_iterations=?,pages_visited=?,events_found=?,events_verified=?,error_message=?,finished_at=? WHERE id=? AND status <> \'cancelled\'', [
             $status, (int)($stats['queries'] ?? 0), (int)($stats['pages'] ?? 0), (int)($stats['events'] ?? 0),
             (int)($stats['verified'] ?? 0), isset($d['error']) ? mb_substr((string)$d['error'],0,3500) : null,
             $status === 'queued' ? null : time(), $jobId
