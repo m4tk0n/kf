@@ -6,7 +6,8 @@ from urllib.parse import parse_qs, unquote, urlsplit
 import requests
 from bs4 import BeautifulSoup
 sys.path.insert(0, os.path.abspath("claude/worker"))
-from collectors import extract_page, fetch_html, make_session, source_kind, clean_url
+import collectors
+from collectors import extract_page, fetch_html, make_session, source_kind, clean_url, source_pages
 
 BASE = os.environ["KF_BASE_URL"].rstrip("/") + "/api/seed/"
 KEY = os.environ["AI_WRITE_KEY"]
@@ -74,6 +75,7 @@ def run_job(session, job):
     job_id = int(job["id"])
     band = {"name": job["band_name"], "country": job.get("country_code") or ""}
     year_from, year_to = int(job["year_from"]), int(job["year_to"])
+    collectors.ALLOW_FUTURE_EVENTS = True
     report = Reporter(session, job_id)
     report.log(f"Python worker převzal úlohu #{job_id}: {band['name']} · {year_from}–{year_to}")
     queries = [f'"{band["name"]}" {phrase} {year}'
@@ -87,6 +89,12 @@ def run_job(session, job):
         queried += 1
         if len(urls) >= MAX_LINKS: break
     report.log(f"Vyhledávání dokončeno: {queried} dotazů, {len(urls)} unikátních stránek.")
+    # Expand discovered Bandzone profiles into year-specific archives.
+    expanded = list(urls)
+    for _, archive_url in source_pages(urls, year_from, year_to):
+        if archive_url not in expanded: expanded.append(archive_url)
+    urls = expanded
+    report.log(f"Po rozšíření profilů a archivů: {len(urls)} URL.")
     candidates, pages, seen_events = [], 0, set()
     for index, url in enumerate(urls[:MAX_LINKS], 1):
         html, status = fetch_html(session, url)
