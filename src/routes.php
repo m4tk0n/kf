@@ -468,7 +468,7 @@ function route_seed_test_query(): never
             if (json_last_error() === JSON_ERROR_NONE && is_array($decoded)) {
                 $output = json_encode($decoded, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
             } elseif (stripos($contentType, 'html') !== false || preg_match('~<html|<!doctype~i', $body)) {
-                $clean = preg_replace('~<(script|style|noscript|svg)[^>]*>.*?</\\\\1>~is', ' ', $body) ?? $body;
+                $clean = preg_replace('~<(script|style|noscript|svg)[^>]*>.*?</\\1>~is', ' ', $body) ?? $body;
                 $output = trim(preg_replace('/[ \\t]+/u', ' ', html_entity_decode(strip_tags($clean), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
             } else {
                 $output = trim($body);
