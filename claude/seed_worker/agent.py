@@ -9,6 +9,7 @@ import os
 import re
 import socket
 import time
+import traceback
 from datetime import date
 from urllib.parse import parse_qs, unquote, urljoin, urlsplit, urlunsplit
 
@@ -334,7 +335,8 @@ def safe_read_page(url):
             "domain": domain_of(current), "text": text,
             "structured_events": structured,
             "links": page_links,
-            "excerpt": text[:1400]
+            "excerpt": text[:1400],
+            "extraction_error": extraction_error
         }
     except requests.RequestException as exc:
         if response is not None:
@@ -448,9 +450,22 @@ class GeminiBrain:
             json=payload, timeout=100
         )
         if response.status_code >= 400:
-            detail = response.text[:1200]
-            raise RuntimeError(f"Gemini API HTTP {response.status_code}: {detail}")
-        data = response.json()
+            detail = response.text[:5000]
+            request_id = response.headers.get("x-request-id") or response.headers.get("x-goog-request-id") or "unavailable"
+            raise RuntimeError(
+                f"Gemini API request failed: model={self.model!r}, "
+                f"HTTP {response.status_code}, request_id={request_id}, "
+                f"url={response.url}, response={detail}"
+            )
+        try:
+            data = response.json()
+        except ValueError as exc:
+            raise RuntimeError(
+                f"Gemini API returned invalid JSON: model={self.model!r}, "
+                f"HTTP {response.status_code}, url={response.url}, "
+                f"content-type={response.headers.get('Content-Type', '')!r}, "
+                f"body={response.text[:2500]!r}"
+            ) from exc
         candidates = data.get("candidates") or []
         if not candidates:
             raise RuntimeError("Gemini returned no candidate: " + json.dumps(data)[:800])
@@ -527,7 +542,17 @@ class AutonomousResearchAgent:
                 return "continue"
             if is_cancelled(self.session, int(self.job["id"])):
                 return "cancelled"
-            response_content = self.brain.generate(contents)
+            try:
+                response_content = self.brain.generate(contents)
+            except Exception as exc:
+                self.reporter(
+                    "GEMINI REQUEST ERROR\n"
+                    f"model={MODEL!r}; job_id={self.job.get('id')}; "
+                    f"error_type={type(exc).__name__}; error={exc}\n"
+                    + traceback.format_exc()[-6500:],
+                    "error"
+                )
+                raise
             parts = response_content.get("parts", [])
             function_calls = [p.get("functionCall") for p in parts if isinstance(p, dict) and p.get("functionCall")]
             contents.append(response_content)
@@ -544,8 +569,29 @@ class AutonomousResearchAgent:
                 args = call.get("args") or {}
                 try:
                     result = self._tool(name, args)
+                    if result.get("extraction_error"):
+                        detail = result["extraction_error"]
+                        self.reporter(
+                            f"PAGE EXTRACTION ERROR: {result.get('url', '')}\n"
+                            f"{detail.get('type')}: {detail.get('detail')}\n"
+                            f"{detail.get('traceback', '')}",
+                            "error"
+                        )
+                    if result.get("error"):
+                        self.reporter(
+                            f"TOOL ERROR: tool={name}; args={json.dumps(args, ensure_ascii=False)[:1200]}\n"
+                            f"result={json.dumps(result, ensure_ascii=False)[:3500]}",
+                            "warning"
+                        )
                 except Exception as exc:
-                    result = {"error": str(exc)[:350]}
+                    detail = traceback.format_exc()
+                    self.reporter(
+                        f"TOOL EXCEPTION: tool={name}; args={json.dumps(args, ensure_ascii=False)[:1200]}\n"
+                        f"{type(exc).__name__}: {exc}\n{detail[-5000:]}",
+                        "error"
+                    )
+                    result = {"error": str(exc)[:1200], "error_type": type(exc).__name__,
+                              "traceback": detail[-3000:]}
                 response_parts.append({"functionResponse": {"name": name, "response": {"result": result}}})
                 checkpoint(self.session, int(self.job["id"]), self.state)
             contents.append({"role": "user", "parts": response_parts})
