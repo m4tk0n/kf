@@ -105,6 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const raceDateFrom = document.getElementById('race-date-from');
     const raceDateTo = document.getElementById('race-date-to');
     const raceError = document.getElementById('race-form-error');
+    const raceColor = document.getElementById('race-color');
 
     function updateRaceDateTo() {
         if (!raceDateTo || !raceDateFrom) return;
@@ -160,7 +161,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 datum_od: from,
                 datum_do: to,
                 nazev: document.getElementById('race-name').value.trim(),
-                popis: document.getElementById('race-description').value.trim()
+                popis: document.getElementById('race-description').value.trim(),
+                barva: raceColor.value
             });
             closeRaceModal();
             await renderCalendar();
