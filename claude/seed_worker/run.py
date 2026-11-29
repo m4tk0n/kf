@@ -61,6 +61,10 @@ def api_retry(session, method, path, payload=None, attempts=12):
             print(f"Čekám na seed API {path} ({attempt + 1}/{attempts}): {str(exc)[:220]}", flush=True)
             time.sleep(15)
 
+def is_cancelled(session, job_id):
+    state = api(session, "GET", "status?id=" + str(int(job_id)))
+    return bool(state.get("cancelled")) or state.get("status") == "cancelled"
+
 def search(query, session, reporter):
     engines = (
         ("Google", "https://www.google.com/search", {"q": query, "num": 10, "filter": "0"}),
@@ -130,7 +134,12 @@ def run_job(session, job):
                for year in range(year_from, year_to + 1)
                for phrase in ("koncert", "koncerty", "festival", "turné", "tour", "gigs", "live", "concert")]
     urls, queried = [], 0
+    cancelled = False
     for query in queries:
+        if is_cancelled(session, job_id):
+            cancelled = True
+            report.log("Ukončení požadováno správcem; další vyhledávání se zastavuje.", "warning")
+            break
         report.log("Hledám: " + query)
         for url in search(query, session, report):
             if url not in urls: urls.append(url)
@@ -145,6 +154,10 @@ def run_job(session, job):
     report.log(f"Po rozšíření profilů a archivů: {len(urls)} URL.")
     candidates, pages, seen_events = [], 0, set()
     for index, url in enumerate(urls[:MAX_LINKS], 1):
+        if cancelled or is_cancelled(session, job_id):
+            cancelled = True
+            report.log("Ukončení požadováno správcem; procházení stránek se zastavuje.", "warning")
+            break
         html, status = fetch_html(session, url)
         pages += 1
         report.log(f"PAGE {index}/{min(len(urls), MAX_LINKS)} status={status} bytes={len(html)} {url}",
@@ -168,6 +181,10 @@ def run_job(session, job):
         time.sleep(0.2)
     sent, errors = 0, 0
     for item in candidates:
+        if cancelled or is_cancelled(session, job_id):
+            cancelled = True
+            report.log("Ukončení požadováno správcem; ukládání výsledků se zastavuje.", "warning")
+            break
         try:
             result = api(session, "POST", "result", {"job_id": job_id, "item": item})
             if result.get("ok"): sent += 1
@@ -177,7 +194,7 @@ def run_job(session, job):
     stats = {"queries": queried, "pages": pages, "events": sent, "verified": 0}
     report.log(f"SUMMARY: queries={queried}, pages={pages}, extracted={len(candidates)}, saved={sent}, errors={errors}")
     report.finish()
-    api(session, "POST", "done", {"job_id": job_id, "status": "completed" if errors == 0 else "error",
+    api(session, "POST", "done", {"job_id": job_id, "status": "cancelled" if cancelled else ("completed" if errors == 0 else "error"),
                                   "stats": stats, "error": f"{errors} result errors" if errors else None})
     return stats
 
