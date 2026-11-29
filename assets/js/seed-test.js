@@ -21,7 +21,7 @@
       const response = await fetch(form.action, {method: 'POST', body, credentials: 'same-origin', headers: {'Accept': 'application/json'}, signal: controller.signal});
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || 'Vyhledávání selhalo.');
-      output.value = ['Zdroj: ' + data.source, 'HTTP: ' + data.status, 'Adresa: ' + data.url, data.content_type ? 'Content-Type: ' + data.content_type : '', Number.isFinite(data.bytes) ? 'Staženo: ' + data.bytes + ' B' : '', data.title ? 'Název: ' + data.title : '', '', data.result].filter(Boolean).join('\n');
+      output.value = ['Zdroj: ' + data.source, 'HTTP: ' + data.status, 'Adresa: ' + data.url, '', data.result].join('\n');
       status.textContent = 'Hotovo';
     } catch (error) {
       if (error.name === 'AbortError') { output.value += '\n\nBěh byl ukončen.'; status.textContent = 'Ukončeno'; }

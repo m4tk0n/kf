@@ -5,7 +5,6 @@ CREATE TABLE IF NOT EXISTS `{prefix}seed_venues` (
   `name` VARCHAR(255) NOT NULL,
   `name_normalized` VARCHAR(255) NOT NULL,
   `country_code` CHAR(2) CHARACTER SET ascii COLLATE ascii_bin NULL DEFAULT NULL,
-  `city_id` SMALLINT UNSIGNED NULL DEFAULT NULL,
   `city` VARCHAR(150) NULL DEFAULT NULL,
   `address` VARCHAR(255) NULL DEFAULT NULL,
   `postal_code` VARCHAR(20) NULL DEFAULT NULL,
@@ -22,8 +21,6 @@ CREATE TABLE IF NOT EXISTS `{prefix}seed_venues` (
   PRIMARY KEY (`id`),
   KEY `idx_name_normalized` (`name_normalized`),
   KEY `idx_country_city` (`country_code`, `city`),
-  KEY `idx_city_id` (`city_id`),
   KEY `idx_status` (`status`),
-  KEY `idx_matched_venue` (`matched_venue_id`),
-  CONSTRAINT `{prefix}fk_seed_venues_city` FOREIGN KEY (`city_id`) REFERENCES `{prefix}cities` (`id`) ON DELETE SET NULL
+  KEY `idx_matched_venue` (`matched_venue_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET={charset} COLLATE={collation};

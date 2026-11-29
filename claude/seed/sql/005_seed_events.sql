@@ -9,7 +9,6 @@ CREATE TABLE IF NOT EXISTS `{prefix}seed_events` (
   `date_to` DATE NOT NULL,
   `time_start` TIME NULL DEFAULT NULL,
   `country_code` CHAR(2) CHARACTER SET ascii COLLATE ascii_bin NULL DEFAULT NULL,
-  `city_id` SMALLINT UNSIGNED NULL DEFAULT NULL,
   `city` VARCHAR(150) NULL DEFAULT NULL,
   `venue_id` BIGINT UNSIGNED NULL DEFAULT NULL,
   `description` TEXT NULL,
@@ -24,12 +23,10 @@ CREATE TABLE IF NOT EXISTS `{prefix}seed_events` (
   KEY `idx_job` (`job_id`),
   KEY `idx_dates` (`date_from`, `date_to`),
   KEY `idx_city_country` (`country_code`, `city`),
-  KEY `idx_city_id` (`city_id`),
   KEY `idx_venue_date` (`venue_id`, `date_from`),
   KEY `idx_name_date` (`name`, `date_from`),
   KEY `idx_status` (`status`),
   KEY `idx_matched_event` (`matched_event_id`),
   CONSTRAINT `{prefix}fk_seed_events_job` FOREIGN KEY (`job_id`) REFERENCES `{prefix}seed_jobs` (`id`) ON DELETE SET NULL,
-  CONSTRAINT `{prefix}fk_seed_events_venue` FOREIGN KEY (`venue_id`) REFERENCES `{prefix}seed_venues` (`id`) ON DELETE SET NULL,
-  CONSTRAINT `{prefix}fk_seed_events_city` FOREIGN KEY (`city_id`) REFERENCES `{prefix}cities` (`id`) ON DELETE SET NULL
+  CONSTRAINT `{prefix}fk_seed_events_venue` FOREIGN KEY (`venue_id`) REFERENCES `{prefix}seed_venues` (`id`) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET={charset} COLLATE={collation};

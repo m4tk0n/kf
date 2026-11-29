@@ -25,20 +25,28 @@ function api_seed_handle(string $sub): never
         if (!seed_table_exists($table)) json_out(['error' => 'seed_not_installed', 'table' => $table], 503);
     }
 
-    foreach (['seed_bands' => ['city_id', 'genre_id'], 'seed_events' => ['city_id'], 'seed_venues' => ['city_id']] as $table => $columns) {
-        foreach ($columns as $column) {
-            $exists = (int)q(
-                'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
-                [(string)cfg('db.prefix') . $table, $column]
-            )->fetchColumn();
-            if (!$exists) {
-                json_out([
-                    'error' => 'seed_schema_update_required',
-                    'message' => 'Nejdříve spusť kontrolu a aktualizaci databáze v /claude/seed/install.',
-                    'table' => seed_table($table),
-                    'column' => $column
-                ], 503);
-            }
+    $hasBandGenreId = (int)q(
+        'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
+        [(string)cfg('db.prefix') . 'seed_bands', 'genre_id']
+    )->fetchColumn();
+    if (!$hasBandGenreId) {
+        json_out([
+            'error' => 'seed_band_genre_migration_required',
+            'message' => 'Nejdříve spusť aktualizaci databáze v /claude/seed/install.',
+            'table' => seed_table('seed_bands')
+        ], 503);
+    }
+    foreach (['seed_events', 'seed_venues'] as $table) {
+        $hasCityId = (int)q(
+            'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
+            [(string)cfg('db.prefix') . $table, 'city_id']
+        )->fetchColumn();
+        if (!$hasCityId) {
+            json_out([
+                'error' => 'seed_city_migration_required',
+                'message' => 'Nejdříve spusť aktualizaci databáze v /claude/seed/install.',
+                'table' => seed_table($table)
+            ], 503);
         }
     }
     require_once KF_ROOT . '/claude/seed/runner.php';
@@ -181,10 +189,6 @@ function api_seed_handle(string $sub): never
                 $performerData = ['name' => $performerName];
                 $performerCountry = strtoupper(trim((string)(is_array($performer) ? ($performer['country_iso2'] ?? '') : '')));
                 if (preg_match('/^[A-Z]{2}$/', $performerCountry)) $performerData['country_iso2'] = $performerCountry;
-                $performerCity = trim((string)(is_array($performer) ? ($performer['city'] ?? '') : ''));
-                if ($performerCity !== '') $performerData['city'] = mb_substr($performerCity, 0, 100);
-                $performerCityCountry = strtoupper(trim((string)(is_array($performer) ? ($performer['city_country_iso2'] ?? '') : '')));
-                if (preg_match('/^[A-Z]{2}$/', $performerCityCountry)) $performerData['city_country_iso2'] = $performerCityCountry;
                 $playTime = trim((string)(is_array($performer) ? ($performer['time_play'] ?? '') : ''));
                 if (preg_match('/^\d{1,2}:\d{2}$/', $playTime)) $performerData['time_play'] = $playTime;
                 $role = trim((string)(is_array($performer) ? ($performer['role'] ?? '') : ''));
