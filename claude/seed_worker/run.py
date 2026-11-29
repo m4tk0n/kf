@@ -16,7 +16,7 @@ BASE = os.environ["KF_BASE_URL"].rstrip("/") + "/api/seed/"
 KEY = os.environ["AI_WRITE_KEY"]
 TIMEOUT = 18
 MAX_LINKS = 120
-SKIP_HOSTS = ("google.", "bing.com", "duckduckgo.com", "facebook.com", "instagram.com", "youtube.com", "tiktok.com", "x.com", "twitter.com", "wikipedia.org")
+SKIP_HOSTS = ("google.com", "bing.com", "duckduckgo.com", "facebook.com", "instagram.com", "youtube.com", "tiktok.com", "x.com", "twitter.com", "wikipedia.org")
 
 class Reporter:
     def __init__(self, session, job_id):
@@ -56,7 +56,15 @@ def search(query, session, reporter):
             )
             links = []
             if not blocked and r.status_code == 200:
-                for a in soup.select("a[href]"):
+                if name == "Google":
+                    anchors = soup.select("div.MjjYud a[href], div.g a[href], a[jsname='UWckNb'][href]")
+                elif name == "Bing":
+                    anchors = soup.select("li.b_algo h2 a[href], #b_results a[href]")
+                else:
+                    anchors = soup.select("a.result__a[href], a[data-testid='result-title-a'][href]")
+                if not anchors:
+                    anchors = soup.select("a[href]")
+                for a in anchors:
                     href = unquote(a.get("href", ""))
                     if "duckduckgo.com/l/?" in href:
                         href = parse_qs(urlsplit(href).query).get("uddg", [""])[0]
@@ -79,7 +87,7 @@ def search(query, session, reporter):
                             host = (urlsplit(url).hostname or "").lower()
                     if url and not any(host == x or host.endswith("." + x) for x in SKIP_HOSTS):
                         links.append(url)
-            reporter.log(f"SEARCH {name}: HTTP {r.status_code}, {len(html)} bytes, title={title[:90]!r}, links={len(links)}, blocked={blocked}",
+            reporter.log(f"SEARCH {name}: HTTP {r.status_code}, {len(html)} bytes, title={title[:90]!r}, links={len(links)}, sample={[a.get("href", "")[:100] for a in soup.select("a[href]")[:3]]}, blocked={blocked}",
                          "warning" if blocked or not links else "info")
             found.extend(links)
             time.sleep(0.35)
