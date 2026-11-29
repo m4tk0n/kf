@@ -10,6 +10,7 @@ import re
 import socket
 import time
 import traceback
+import xml.etree.ElementTree as ET
 from datetime import date
 from urllib.parse import parse_qs, unquote, urljoin, urlsplit, urlunsplit
 
@@ -246,21 +247,24 @@ def search_web(query, limit=8):
         try:
             response = session.get(endpoint, params=params, timeout=HTTP_TIMEOUT)
             if engine == "Bing RSS" and response.status_code == 200:
-                rss = BeautifulSoup(response.text[:1_800_000], "html.parser")
                 added = 0
-                for item in rss.select("item"):
-                    url = canonical_url(item.link.get_text(strip=True) if item.link else "", endpoint)
-                    host = domain_of(url) if url else ""
-                    if not url or not host or any(host == x or host.endswith("." + x) for x in SKIP_HOSTS) or url in seen:
-                        continue
-                    title = item.title.get_text(" ", strip=True) if item.title else host
-                    snippet = item.description.get_text(" ", strip=True)[:650] if item.description else ""
-                    found.append({"title": title[:350], "url": url, "domain": host, "snippet": snippet})
-                    seen.add(url)
-                    added += 1
-                    if len(found) >= limit:
-                        break
-                diagnostics.append(f"{engine}: HTTP {response.status_code}, results={added}")
+                try:
+                    root = ET.fromstring(response.content[:1_800_000])
+                    for item in root.findall(".//item"):
+                        url = canonical_url(item.findtext("link", default=""), endpoint)
+                        host = domain_of(url) if url else ""
+                        if not url or not host or any(host == x or host.endswith("." + x) for x in SKIP_HOSTS) or url in seen:
+                            continue
+                        title = item.findtext("title", default=host).strip()
+                        snippet = item.findtext("description", default="").strip()[:650]
+                        found.append({"title": title[:350], "url": url, "domain": host, "snippet": snippet})
+                        seen.add(url)
+                        added += 1
+                        if len(found) >= limit:
+                            break
+                    diagnostics.append(f"{engine}: HTTP {response.status_code}, results={added}")
+                except ET.ParseError as exc:
+                    diagnostics.append(f"{engine}: invalid RSS XML: {str(exc)[:100]}")
                 if len(found) >= limit:
                     break
                 continue
