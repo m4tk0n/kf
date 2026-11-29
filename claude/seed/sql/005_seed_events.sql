@@ -1,0 +1,32 @@
+-- claude/seed/sql/005_seed_events.sql
+-- Nalezené koncerty, festivaly a další hudební akce.
+CREATE TABLE IF NOT EXISTS `{prefix}seed_events` (
+  `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `job_id` BIGINT UNSIGNED NULL DEFAULT NULL,
+  `name` VARCHAR(255) NOT NULL,
+  `event_type` VARCHAR(30) NOT NULL DEFAULT 'concert',
+  `date_from` DATE NOT NULL,
+  `date_to` DATE NOT NULL,
+  `time_start` TIME NULL DEFAULT NULL,
+  `country_code` CHAR(2) CHARACTER SET ascii COLLATE ascii_bin NULL DEFAULT NULL,
+  `city` VARCHAR(150) NULL DEFAULT NULL,
+  `venue_id` BIGINT UNSIGNED NULL DEFAULT NULL,
+  `description` TEXT NULL,
+  `official_url` VARCHAR(1000) NULL DEFAULT NULL,
+  `confidence` DECIMAL(4,3) NULL DEFAULT NULL,
+  `status` VARCHAR(20) NOT NULL DEFAULT 'pending',
+  `matched_event_id` MEDIUMINT UNSIGNED NULL DEFAULT NULL,
+  `created_at` INT UNSIGNED NOT NULL,
+  `reviewed_at` INT UNSIGNED NULL DEFAULT NULL,
+  `imported_at` INT UNSIGNED NULL DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `idx_job` (`job_id`),
+  KEY `idx_dates` (`date_from`, `date_to`),
+  KEY `idx_city_country` (`country_code`, `city`),
+  KEY `idx_venue_date` (`venue_id`, `date_from`),
+  KEY `idx_name_date` (`name`, `date_from`),
+  KEY `idx_status` (`status`),
+  KEY `idx_matched_event` (`matched_event_id`),
+  CONSTRAINT `{prefix}fk_seed_events_job` FOREIGN KEY (`job_id`) REFERENCES `{prefix}seed_jobs` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `{prefix}fk_seed_events_venue` FOREIGN KEY (`venue_id`) REFERENCES `{prefix}seed_venues` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET={charset} COLLATE={collation};
