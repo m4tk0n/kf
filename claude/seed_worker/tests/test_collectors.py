@@ -31,12 +31,14 @@ class FutureEventTests(unittest.TestCase):
         html = """
         <script type="application/ld+json">
         {"@type":"MusicEvent","name":"Vision Days - Brno","startDate":"2026-12-11T19:00:00",
+         "performer":[{"@type":"MusicGroup","name":"Vision Days"},{"@type":"MusicGroup","name":"Driák"}],
          "location":{"name":"Melodka","address":{"addressLocality":"Brno","addressCountry":"CZ"}}}
         </script>
         """
         items = collectors.extract_jsonld(html, "https://example.org/event", {"name":"Vision Days","country":"CZ"})
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["event"]["date_from"], "2026-12-11")
+        self.assertEqual([band["name"] for band in items[0]["bands"]], ["Vision Days", "Driák"])
 
 if __name__ == "__main__":
     unittest.main()
