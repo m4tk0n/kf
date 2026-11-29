@@ -420,6 +420,19 @@ body.filter-mode #monthly-view .shift-person3 {
     font-size: 7px;
 }
 
+.year-month-table .race-days-row td.has-race-date {
+    background: var(--record-bg);
+}
+
+.year-race-mark {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--race-date-color, var(--person-3));
+    vertical-align: middle;
+}
+
 .year-month-table .shift-row td.has-record {
     background: var(--record-bg);
     font-weight: bold;
