@@ -45,6 +45,36 @@ class AgentStateTests(unittest.TestCase):
         self.assertTrue(result["ok"])
         self.assertEqual(self.state["events"][0]["performers"][0]["genre_id"], 4)
 
+    def test_records_verified_band_home_city_separately(self):
+        result = _record_event(self.state, {
+            "name": "Home City Fest", "type": "festival", "date_from": "2026-06-12",
+            "city": "Prague", "country_iso2": "CZ",
+            "source_urls": ["https://example.org/events"],
+            "performers": [{
+                "name": "Home City Band",
+                "city": "Brno",
+                "city_country_iso2": "CZ",
+                "country_iso2": "CZ"
+            }]
+        }, 2026, 2026)
+        self.assertTrue(result["ok"])
+        performer = self.state["events"][0]["performers"][0]
+        self.assertEqual(performer["city"], "Brno")
+        self.assertEqual(performer["city_country_iso2"], "CZ")
+        self.assertNotEqual(performer["city"], self.state["events"][0]["city"])
+
+    def test_ignores_band_city_without_country(self):
+        result = _record_event(self.state, {
+            "name": "Unknown Home City Fest", "type": "festival", "date_from": "2026-06-12",
+            "city": "Prague", "country_iso2": "CZ",
+            "source_urls": ["https://example.org/events"],
+            "performers": [{"name": "Unknown City Band", "city": "Brno"}]
+        }, 2026, 2026)
+        self.assertTrue(result["ok"])
+        performer = self.state["events"][0]["performers"][0]
+        self.assertNotIn("city", performer)
+        self.assertNotIn("city_country_iso2", performer)
+
     def test_ignores_unknown_genre_id(self):
         self.state["genre_ids"] = [4, 5]
         result = _record_event(self.state, {
