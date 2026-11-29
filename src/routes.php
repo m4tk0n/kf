@@ -447,60 +447,117 @@ function route_seed_test_query(): never
     header('Cache-Control: no-store');
     $source = post_str('source', 20);
     $query = mb_substr(trim(post_str('query', 250)), 0, 250);
+    $googleQuery = $query;
+    if ($source === 'bandzone') $googleQuery = 'site:bandzone.cz ' . $query;
+    if ($source === 'punkhudba') $googleQuery = '(site:hudbapunk.wz.cz OR site:punkhudba.wz.cz) ' . $query;
+    if ($source === 'festivaly') $googleQuery = 'site:festivaly.eu ' . $query;
     $targets = [
-        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?gbv=1&num=20&q=' . rawurlencode($query)],
+        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
         'bing' => ['label' => 'Bing', 'url' => 'https://www.bing.com/search?q=' . rawurlencode($query)],
         'wiki' => ['label' => 'Wikipedia', 'url' => 'https://' . (current_lang() === 'cs' ? 'cs' : 'en') . '.wikipedia.org/w/api.php?action=query&list=search&srsearch=' . rawurlencode($query) . '&format=json&utf8=1'],
-        'bandzone' => ['label' => 'Bandzone · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:bandzone.cz ' . $query)],
-        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('(site:hudbapunk.wz.cz OR site:punkhudba.wz.cz) ' . $query)],
-        'festivaly' => ['label' => 'festivaly.eu · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:festivaly.eu ' . $query)],
+        'bandzone' => ['label' => 'Bandzone · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
+        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
+        'festivaly' => ['label' => 'festivaly.eu · hledání v indexu Google', 'url' => 'https://www.google.com/search?udm=14&num=20&hl=cs&q=' . rawurlencode($googleQuery)],
     ];
     if ($query === '' || !isset($targets[$source])) {
         http_response_code(400);
         echo json_encode(['error' => 'Vyber zdroj a zadej hledaný výraz.'], JSON_UNESCAPED_UNICODE);
         exit;
     }
+
     $target = $targets[$source];
+    $isGoogle = in_array($source, ['google', 'bandzone', 'punkhudba', 'festivaly'], true);
     try {
-        $response = http_request($target['url'], ['timeout' => 15, 'max_bytes' => 524288]);
-        if ($response['status'] < 200 || $response['status'] >= 300) {
-            throw new RuntimeException('Zdroj vrátil HTTP ' . $response['status'] . '.');
-        }
-        if ($source === 'google' && preg_match('~(?:emsg=SG_REL|SG_REL)~i', $response['body'])) {
-            // Google někdy odmítne standardní HTML požadavek; zopakujeme jej přes zjednodušené HTML rozhraní.
-            $retryUrl = 'https://www.google.com/search?gbv=1&num=20&q=' . rawurlencode($query);
-            $response = http_request($retryUrl, [
-                'timeout' => 20,
-                'max_bytes' => 524288,
-                'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-                'headers' => ['Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language: cs-CZ,cs;q=0.9,en;q=0.8'],
-            ]);
-        }
-        if ($source === 'wiki') {
-            $data = json_decode($response['body'], true);
-            $lines = [];
-            foreach ((array)($data['query']['search'] ?? []) as $item) {
-                $title = (string)($item['title'] ?? '');
-                $snippet = trim(html_entity_decode(strip_tags((string)($item['snippet'] ?? '')), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
-                if ($title !== '') $lines[] = $title . "\n" . $snippet;
-            }
-            $output = $lines ? implode("\n\n", $lines) : 'Wikipedia nevrátila žádné výsledky.';
-        } else {
-            $html = preg_replace("~<(script|style|noscript|svg)[^>]*>.*?</\\1>~is", ' ', $response['body']) ?? $response['body'];
-            $items = [];
-            if (preg_match_all("~<a\\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>~is", $html, $matches, PREG_SET_ORDER)) {
-                foreach ($matches as $match) {
-                    $href = html_entity_decode($match[1], ENT_QUOTES | ENT_HTML5, 'UTF-8');
-                    $label = trim(preg_replace('/\\s+/u', ' ', html_entity_decode(strip_tags($match[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
-                    if ($label === '' || mb_strlen($label) < 3 || str_starts_with($href, '#') || str_starts_with($href, 'javascript:')) continue;
-                    if (str_starts_with($href, '//')) $href = 'https:' . $href;
-                    if (str_contains($href, 'google.com/url?')) { parse_str((string)parse_url($href, PHP_URL_QUERY), $urlParams); if (!empty($urlParams['q']) && is_string($urlParams['q'])) $href = $urlParams['q']; }
-                    $items[$label] = $label . "\n" . $href;
-                    if (count($items) >= 40) break;
+        $response = null;
+        $items = [];
+        if ($isGoogle) {
+            // Zkoušíme pouze oficiální domény Google. Rozhraní udm=14 vrací klasické webové výsledky.
+            $hosts = ['www.google.com', 'www.google.cz'];
+            foreach ($hosts as $host) {
+                $url = 'https://' . $host . '/search?udm=14&num=20&hl=cs&filter=0&q=' . rawurlencode($googleQuery);
+                $candidate = http_request($url, [
+                    'timeout' => 20,
+                    'max_bytes' => 1048576,
+                    'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36',
+                    'headers' => [
+                        'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+                        'Accept-Language: cs-CZ,cs;q=0.9,en-US;q=0.8,en;q=0.7',
+                        'Cache-Control: no-cache',
+                        'Pragma: no-cache',
+                        'Upgrade-Insecure-Requests: 1',
+                        'Sec-Fetch-Dest: document',
+                        'Sec-Fetch-Mode: navigate',
+                        'Sec-Fetch-Site: none',
+                    ],
+                ]);
+                $response = $candidate;
+                if ($candidate['status'] < 200 || $candidate['status'] >= 300) continue;
+
+                $html = preg_replace('~<(script|style|noscript|svg)[^>]*>.*?</\1>~is', ' ', $candidate['body']) ?? $candidate['body'];
+                $found = [];
+                if (preg_match_all('~<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(?:(?!</a>).)*?<h3\b[^>]*>(.*?)</h3>~is', $html, $matches, PREG_SET_ORDER)) {
+                    foreach ($matches as $match) {
+                        $href = html_entity_decode($match[1], ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                        $title = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($match[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
+                        if ($title === '') continue;
+                        if (str_starts_with($href, '//')) $href = 'https:' . $href;
+                        if (str_starts_with($href, '/')) $href = 'https://' . $host . $href;
+                        if (preg_match('~^https?://(?:www\.)?google\.[^/]+/url\?~i', $href)) {
+                            parse_str((string)parse_url($href, PHP_URL_QUERY), $params);
+                            $href = (string)($params['q'] ?? $params['url'] ?? '');
+                        }
+                        $parts = parse_url($href);
+                        $resultHost = strtolower((string)($parts['host'] ?? ''));
+                        if (!in_array(strtolower((string)($parts['scheme'] ?? '')), ['http', 'https'], true)) continue;
+                        if ($resultHost === '' || preg_match('~(^|\.)google\.[a-z.]+$~i', $resultHost)) continue;
+                        if (preg_match('~(^|\.)googleusercontent\.com$|(^|\.)gstatic\.com$|(^|\.)googleapis\.com$~i', $resultHost)) continue;
+                        $found[$href] = $title . "\n" . $href;
+                        if (count($found) >= 20) break;
+                    }
                 }
+                if ($found) {
+                    $items = array_values($found);
+                    break;
+                }
+                // Odpověď s SG_REL nebo CAPTCHA není stránka výsledků. Zkusíme druhou doménu Google.
             }
-            $plain = trim(preg_replace('/\\s+/u', ' ', html_entity_decode(strip_tags($html), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
-            $output = $items ? implode("\n\n", array_values($items)) : ($plain !== '' ? mb_substr($plain, 0, 12000) : 'Stránka nevrátila čitelný text.');
+            if (!$response || $response['status'] < 200 || $response['status'] >= 300) {
+                throw new RuntimeException('Google nyní neposkytl stránku s výsledky.');
+            }
+            if (!$items) {
+                throw new RuntimeException('Google vrátil ochrannou stránku místo výsledků. Zkusíme další požadavek při dalším spuštění.');
+            }
+            $output = implode("\n\n", $items);
+        } else {
+            $response = http_request($target['url'], ['timeout' => 15, 'max_bytes' => 524288]);
+            if ($response['status'] < 200 || $response['status'] >= 300) {
+                throw new RuntimeException('Zdroj vrátil HTTP ' . $response['status'] . '.');
+            }
+            if ($source === 'wiki') {
+                $data = json_decode($response['body'], true);
+                $lines = [];
+                foreach ((array)($data['query']['search'] ?? []) as $item) {
+                    $title = (string)($item['title'] ?? '');
+                    $snippet = trim(html_entity_decode(strip_tags((string)($item['snippet'] ?? '')), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+                    if ($title !== '') $lines[] = $title . "\n" . $snippet;
+                }
+                $output = $lines ? implode("\n\n", $lines) : 'Wikipedia nevrátila žádné výsledky.';
+            } else {
+                $html = preg_replace('~<(script|style|noscript|svg)[^>]*>.*?</\1>~is', ' ', $response['body']) ?? $response['body'];
+                $items = [];
+                if (preg_match_all('~<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>~is', $html, $matches, PREG_SET_ORDER)) {
+                    foreach ($matches as $match) {
+                        $href = html_entity_decode($match[1], ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                        $label = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($match[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
+                        if ($label === '' || mb_strlen($label) < 3 || str_starts_with($href, '#') || str_starts_with($href, 'javascript:')) continue;
+                        if (str_starts_with($href, '//')) $href = 'https:' . $href;
+                        if (str_contains($href, 'google.com/url?')) { parse_str((string)parse_url($href, PHP_URL_QUERY), $urlParams); if (!empty($urlParams['q']) && is_string($urlParams['q'])) $href = $urlParams['q']; }
+                        $items[$label] = $label . "\n" . $href;
+                        if (count($items) >= 40) break;
+                    }
+                }
+                $output = $items ? implode("\n\n", array_values($items)) : 'Stránka nevrátila čitelné výsledky.';
+            }
         }
         echo json_encode(['source' => $target['label'], 'url' => $response['url'], 'status' => $response['status'], 'result' => mb_substr($output, 0, 30000)], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     } catch (Throwable $e) {
