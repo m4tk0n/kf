@@ -672,7 +672,10 @@ body.filter-mode #monthly-view .shift-person3 {
     font: inherit;
     font-size: 15px;
 }
-.race-modal-content textarea { resize: vertical; }
+.race-modal-content textarea {
+    height: 76px;
+    resize: vertical;
+}
 .race-modal-content input:disabled,
 .race-modal-content select:disabled { background: #eee; color: #777; }
 .race-modal-content select#race-color {
