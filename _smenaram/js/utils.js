@@ -6,6 +6,7 @@ currentDate.setDate(1);
 let displayYear = currentDate.getFullYear();
 let isEditMode = false;
 let isYearlyView = false;
+let isRacesMode = false;
 let isFilterMode = false;
 let shiftsData = {};
 
