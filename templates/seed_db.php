@@ -7,7 +7,7 @@
   <h1><?= e(t('seed.menu.db')) ?></h1>
   <p class="muted">* Prefix tabulek: kf_seed_</p>
   <div class="tablewrap"><table>
-    <thead><tr><th>Tabulka</th><th>Řádků</th><th>Velikost kb</th><th>Zápis</th><th>Update</th></tr></thead>
+    <thead><tr><th>Tabulka</th><th>Řádků</th><th>KB</th><th>Zápis</th><th>Update</th></tr></thead>
     <tbody><?php foreach ($tables as $table): ?>
       <tr>
         <td><?= e(str_starts_with((string)$table['name'], 'kf_seed_') ? substr((string)$table['name'], 8) : (string)$table['name']) ?><?= !$table['exists'] ? ' <span class="bad">chybí</span>' : '' ?></td>
