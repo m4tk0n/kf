@@ -71,15 +71,40 @@ async function renderCalendar() {
                 dayCell.classList.add('has-race-event');
             }
 
+            // Typ závod se zobrazuje stejně jako Osoba3 – v prvním řádku směn.
+            const hasRace = eventsForDay.some(event => event.typ === 'zavod');
+            const shifts = document.createElement('div');
+            shifts.className = 'shifts-container';
+
+            const raceSlot = document.createElement('div');
+            raceSlot.className = 'shift-slot';
+            if (hasRace) {
+                const badge = document.createElement('div');
+                badge.className = 'shift-badge shift-person3';
+                badge.textContent = 'závod';
+                badge.title = eventsForDay
+                    .filter(event => event.typ === 'zavod')
+                    .map(event => event.nazev)
+                    .join(', ');
+                raceSlot.appendChild(badge);
+            }
+            shifts.appendChild(raceSlot);
+            shifts.appendChild(Object.assign(document.createElement('div'), { className: 'shift-slot' }));
+            shifts.appendChild(Object.assign(document.createElement('div'), { className: 'shift-slot' }));
+
+            // Virtuální akce a medaile si ponechávají barevné tečky.
             const dots = document.createElement('div');
             dots.className = 'race-dots';
-            eventsForDay.slice(0, 8).forEach(event => {
-                const dot = document.createElement('span');
-                dot.className = `race-dot race-dot-${event.typ}`;
-                dot.title = event.nazev;
-                dot.setAttribute('aria-label', event.nazev);
-                dots.appendChild(dot);
-            });
+            eventsForDay
+                .filter(event => event.typ !== 'zavod')
+                .slice(0, 8)
+                .forEach(event => {
+                    const dot = document.createElement('span');
+                    dot.className = `race-dot race-dot-${event.typ}`;
+                    dot.title = event.nazev;
+                    dot.setAttribute('aria-label', event.nazev);
+                    dots.appendChild(dot);
+                });
 
             const isToday = (dateStr === todayStr);
             if (isToday) dayCell.classList.add('is-today');
@@ -92,7 +117,8 @@ async function renderCalendar() {
             number.textContent = iteratorDate.getDate();
             header.appendChild(number);
             dayCell.appendChild(header);
-            dayCell.appendChild(dots);
+            dayCell.appendChild(shifts);
+            if (dots.childElementCount > 0) dayCell.appendChild(dots);
             if (todayImgHtml) {
                 const todayImage = document.createElement('img');
                 todayImage.src = SMENARAM_TODAY_IMAGE_URL;
