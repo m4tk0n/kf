@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     this.classList.add('active');
                     this.textContent = '✏️';
                     document.getElementById('calendar')?.classList.add('edit-mode');
+                    renderCalendar();
                 } else {
                     modal?.classList.remove('hidden');
                 }
@@ -128,6 +129,13 @@ document.addEventListener('DOMContentLoaded', () => {
         raceModal.classList.remove('hidden');
         document.getElementById('race-name')?.focus();
     };
+
+    document.getElementById('calendar')?.addEventListener('click', event => {
+        if (!isRacesMode || !isEditMode) return;
+        const dayCell = event.target.closest('.day-cell');
+        if (!dayCell || !dayCell.dataset.date) return;
+        window.openRaceForm(dayCell.dataset.date);
+    });
 
     raceType?.addEventListener('change', updateRaceDateTo);
     raceDateFrom?.addEventListener('change', () => {
