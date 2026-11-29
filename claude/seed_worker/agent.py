@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import ipaddress
+import hashlib
 import json
 import os
 import re
@@ -351,8 +352,26 @@ def safe_read_page(url):
                 break
             chunks.append(chunk)
         response.close()
-        html = b"".join(chunks).decode(response.encoding or "utf-8", errors="replace")
+        raw_content = b"".join(chunks)
+        html = raw_content.decode(response.encoding or "utf-8", errors="replace")
+        content_hash = hashlib.sha256(raw_content).hexdigest()
         soup = BeautifulSoup(html, "html.parser")
+        published_at = ""
+        for meta in soup.select("meta[property='article:published_time'], meta[property='og:published_time'], meta[name='datePublished'], meta[name='pubdate'], meta[name='publish_date']"):
+            candidate = (meta.get("content") or "").strip()
+            if candidate:
+                try:
+                    parsed_date = date.fromisoformat(candidate[:10])
+                    published_at = parsed_date.isoformat() + " 00:00:00"
+                    break
+                except ValueError:
+                    try:
+                        from datetime import datetime
+                        parsed_datetime = datetime.fromisoformat(candidate.replace("Z", "+00:00"))
+                        published_at = parsed_datetime.strftime("%Y-%m-%d %H:%M:%S")
+                        break
+                    except ValueError:
+                        pass
         title = soup.title.get_text(" ", strip=True)[:450] if soup.title else ""
         page_links = []
         for anchor in soup.select("a[href]"):
@@ -367,10 +386,12 @@ def safe_read_page(url):
         text = re.sub(r"\n{3,}", "\n\n", soup.get_text("\n", strip=True))
         text = re.sub(r"[ \t]+", " ", text)[:11500]
         job_band = getattr(collectors, "_AGENT_BAND", {"name": "", "country": ""})
+        extraction_error = None
         try:
             extracted = extract_page(source_kind(current), html, current, job_band)
-        except Exception:
+        except Exception as exc:
             extracted = []
+            extraction_error = {"type": type(exc).__name__, "detail": str(exc)[:300]}
         structured = []
         for item in extracted[:20]:
             event = item.get("event") or {}
@@ -389,6 +410,9 @@ def safe_read_page(url):
             "structured_events": structured,
             "links": page_links,
             "excerpt": text[:1400],
+            "content_hash": content_hash,
+            "source_type": source_kind(current),
+            "published_at": published_at,
             "extraction_error": extraction_error
         }
     except requests.RequestException as exc:
@@ -571,14 +595,39 @@ class AutonomousResearchAgent:
                 return {"error": "page_budget_reached"}
             result = safe_read_page(str(args.get("url", "")))
             if result.get("url") and not result.get("error"):
-                self.state.setdefault("visited", {})[result["url"]] = {
+                page = {
                     "title": result.get("title", ""),
                     "domain": result.get("domain", ""),
-                    "excerpt": result.get("excerpt", "")[:1400]
+                    "excerpt": result.get("excerpt", "")[:1400],
+                    "content_hash": result.get("content_hash", ""),
+                    "source_type": result.get("source_type", "generic"),
+                    "published_at": result.get("published_at", ""),
+                    "http_status": int(result.get("http_status", 200)),
                 }
+                self.state.setdefault("visited", {})[result["url"]] = page
+                try:
+                    saved = api(self.session, "POST", "source", {
+                        "job_id": int(self.job["id"]),
+                        "url": result["url"],
+                        "title": page["title"],
+                        "domain": page["domain"],
+                        "excerpt": page["excerpt"],
+                        "content_hash": page["content_hash"],
+                        "source_type": page["source_type"],
+                        "published_at": page["published_at"],
+                        "http_status": page["http_status"],
+                    })
+                    source_id = int(saved.get("source_id", 0))
+                    if not saved.get("ok") or source_id < 1:
+                        raise RuntimeError("API nevrátilo platné source_id")
+                    page["source_id"] = source_id
+                except Exception as exc:
+                    page["persist_error"] = str(exc)[:300]
+                    self.reporter(f"Uložení zdroje selhalo: {result['url'][:220]} · {str(exc)[:180]}", "error")
+                    return {"error": "source_persist_failed", "url": result["url"], "detail": str(exc)[:250]}
                 self.state["pages"] = int(self.state.get("pages", 0)) + 1
                 self.run_pages += 1
-                self.reporter(f"AI čte: {result.get('title','')[:100]} · {result.get('url','')[:220]}")
+                self.reporter(f"AI čte a ukládá zdroj: {result.get('title','')[:100]} · {result.get('url','')[:220]}")
             return result
         if name == "record_event":
             result = _record_event(self.state, args, int(self.job["year_from"]), int(self.job["year_to"]))
