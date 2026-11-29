@@ -448,7 +448,7 @@ function route_seed_test_query(): never
     $source = post_str('source', 20);
     $query = mb_substr(trim(post_str('query', 250)), 0, 250);
     $targets = [
-        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?q=' . rawurlencode($query)],
+        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?gbv=1&num=20&q=' . rawurlencode($query)],
         'bing' => ['label' => 'Bing', 'url' => 'https://www.bing.com/search?q=' . rawurlencode($query)],
         'wiki' => ['label' => 'Wikipedia', 'url' => 'https://' . (current_lang() === 'cs' ? 'cs' : 'en') . '.wikipedia.org/w/api.php?action=query&list=search&srsearch=' . rawurlencode($query) . '&format=json&utf8=1'],
         'bandzone' => ['label' => 'Bandzone · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:bandzone.cz ' . $query)],
@@ -466,11 +466,17 @@ function route_seed_test_query(): never
         if ($response['status'] < 200 || $response['status'] >= 300) {
             throw new RuntimeException('Zdroj vrátil HTTP ' . $response['status'] . '.');
         }
-        if ($source !== 'wiki' && preg_match('~(?:emsg=SG_REL|SG_REL)~i', $response['body'])) {
-            $output = "Google vrátil pomocnou nebo chybovou stránku místo výsledků vyhledávání.\n"
-                . "HTTP 200 potvrzuje pouze načtení stránky, nikoli úspěšné vyhledání.\n"
-                . "Zkus dotaz zopakovat později nebo použij jiný zdroj.";
-        } elseif ($source === 'wiki') {
+        if ($source === 'google' && preg_match('~(?:emsg=SG_REL|SG_REL)~i', $response['body'])) {
+            // Google někdy odmítne standardní HTML požadavek; zopakujeme jej přes zjednodušené HTML rozhraní.
+            $retryUrl = 'https://www.google.com/search?gbv=1&num=20&q=' . rawurlencode($query);
+            $response = http_request($retryUrl, [
+                'timeout' => 20,
+                'max_bytes' => 524288,
+                'user_agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+                'headers' => ['Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language: cs-CZ,cs;q=0.9,en;q=0.8'],
+            ]);
+        }
+        if ($source === 'wiki') {
             $data = json_decode($response['body'], true);
             $lines = [];
             foreach ((array)($data['query']['search'] ?? []) as $item) {
