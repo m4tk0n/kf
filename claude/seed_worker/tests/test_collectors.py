@@ -24,6 +24,9 @@ class FutureEventTests(unittest.TestCase):
         self.assertEqual(items[0]["event"]["city"], "Žilina")
         self.assertEqual(items[0]["event"]["country_iso2"], "SK")
 
+    def test_bandzone_search_page_is_not_artist_profile(self):
+        self.assertEqual(collectors._bandzone_profile("https://bandzone.cz/hledani?at=gig"), "")
+
     def test_future_jsonld_event(self):
         html = """
         <script type="application/ld+json">
