@@ -37,9 +37,14 @@ jobs:
         env:
           KF_BASE_URL: ${{ secrets.KF_BASE_URL }}
           AI_WRITE_KEY: ${{ secrets.AI_WRITE_KEY }}
+          SEED_RETRY_LAST: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[seed-retry]') }}
         run: |
           set -euo pipefail
           test -n "$KF_BASE_URL"
           test -n "$AI_WRITE_KEY"
           python -m unittest discover -s claude/seed_worker/tests -v
-          python claude/seed_worker/run.py
+          if [ "$SEED_RETRY_LAST" = "true" ]; then
+            python claude/seed_worker/run.py --retry-last
+          else
+            python claude/seed_worker/run.py
+          fi
