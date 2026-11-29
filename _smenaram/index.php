@@ -93,7 +93,7 @@ function assetVersion($relativePath) {
         <label for="race-date-from">Datum od</label>
         <input id="race-date-from" name="datum_od" type="date" required>
         <label for="race-date-to">Datum do</label>
-        <input id="race-date-to" name="datum_do" type="date" required>
+        <input id="race-date-to" name="datum_do" type="date" disabled>
         <label for="race-name">Název</label>
         <input id="race-name" name="nazev" type="text" maxlength="255" required>
         <label for="race-description">Popis</label>
