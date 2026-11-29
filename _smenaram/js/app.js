@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (pencilBtn) {
         pencilBtn.textContent = '🔒';
         pencilBtn.addEventListener('click', function() {
-            if (isYearlyView || isRacesMode || this.classList.contains('disabled')) return;
+            if (isYearlyView || this.classList.contains('disabled')) return;
 
             if (!isEditMode) {
                 modal?.classList.remove('hidden');
@@ -57,7 +57,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // 2. Tlačítko zvýraznění (Fajfka)
     if (checkBtn) {
         checkBtn.addEventListener('click', function() {
-            if (this.classList.contains('disabled') || isYearlyView || isRacesMode) return;
+            if (this.classList.contains('disabled') || isYearlyView) return;
+            if (isEditMode) turnOffEditMode();
 
             isFilterMode = !isFilterMode;
             this.classList.toggle('active', isFilterMode);
@@ -68,10 +69,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // 3. Ikona medaile (Závody)
-    medalBtn?.addEventListener('click', toggleRacesView);
+    medalBtn?.addEventListener('click', () => {
+        if (isEditMode) turnOffEditMode();
+        toggleRacesView();
+    });
 
     // 4. Hamburger menu (Roční přehled)
-    menuBtn?.addEventListener('click', toggleYearlyView);
+    menuBtn?.addEventListener('click', () => {
+        if (isEditMode) turnOffEditMode();
+        toggleYearlyView();
+    });
 
 
     // 4. Navigace
@@ -238,8 +245,8 @@ function toggleRacesView() {
     menuBtn?.classList.remove('active');
     racesBtn?.classList.toggle('active', isRacesMode);
 
-    checkBtn?.classList.toggle('disabled', isRacesMode);
-    pencilBtn?.classList.toggle('disabled', isRacesMode);
+    checkBtn?.classList.remove('disabled');
+    pencilBtn?.classList.toggle('disabled', !isRacesMode);
 
     renderCalendar();
 }
