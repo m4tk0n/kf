@@ -29,7 +29,7 @@ Toto je průběžný výzkumný/staging seed, nikoli hotový SQL import do produ
 
 ## Aktuální počty záznamů (29. 11. 2026)
 
-- Akce a festivaly / záznamy: 541
+- Akce a festivaly / záznamy: 542
 - Kapely: 491
 - Místa konání: 317 (291 CZ, 17 SK, 5 PL, 3 DE, 1 GB)
 
