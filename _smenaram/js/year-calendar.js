@@ -71,8 +71,9 @@ async function renderYearlyOverview() {
     const todayStr = formatDate(new Date());
 
     // Načítanie všetkých zmien pre vybraný rok
-    const startStr = `${displayYear}-01-01`;
-    const endStr = `${displayYear}-12-31`;
+    const year = displayYear;
+    const startStr = `${year}-01-01`;
+    const endStr = `${year}-12-31`;
 
     if (isRacesMode) {
         let raceEvents;
@@ -116,7 +117,7 @@ async function renderYearlyOverview() {
                         const eventNames = eventsForDay.map(event => event.nazev || 'Akce').join(', ');
                         const safeTitle = eventNames.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
                         const eventColor = eventsForDay[0].barva || '#28a745';
-                        rowEvents += `<td class="has-race-date" title="${safeTitle}" style="--race-date-color:${eventColor}"><span class="year-race-mark"></span></td>`;
+                        rowEvents += `<td class="shift-person3" title="${safeTitle}" style="background-color:${eventColor}">•</td>`;
                     } else {
                         rowEvents += '<td></td>';
                     }
