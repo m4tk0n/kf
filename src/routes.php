@@ -540,6 +540,43 @@ function route_seed_process(): never
     seed_process_step($jobId);
 }
 
+/** Znovu zařadí neúspěšnou seed úlohu se zachováním dosavadního výzkumu. */
+function route_seed_retry_post(): never
+{
+    seed_admin_guard();
+    $jobId = max(1, (int)post_str('id', 20));
+    if (!seed_table_exists('seed_jobs') || !seed_table_exists('seed_logs')) {
+        redirect('seed/log?id=' . $jobId);
+    }
+
+    $job = q('SELECT id,status,search_state,year_from,year_to FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetch();
+    if (!$job) redirect('seed/log');
+
+    if ((string)$job['status'] !== 'error') {
+        redirect('seed/log?id=' . $jobId);
+    }
+
+    $state = json_decode((string)($job['search_state'] ?? ''), true);
+    if (!is_array($state)) {
+        $state = ['qi' => 0, 'urls' => [], 'seen' => [], 'events' => 0, 'band' => 0];
+    }
+    $queryCount = max(0, ((int)$job['year_to'] - (int)$job['year_from'] + 1) * 8);
+    if ((int)($state['qi'] ?? 0) >= $queryCount) {
+        $state['qi'] = 0;
+        $state['empty'] = 0;
+    }
+    $checkpoint = json_encode($state, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    q(
+        "UPDATE " . seed_table('seed_jobs') . " SET status='queued', error_message=NULL, finished_at=NULL, search_state=? WHERE id=? AND status='error'",
+        [$checkpoint, $jobId]
+    );
+    q(
+        'INSERT INTO ' . seed_table('seed_logs') . ' (job_id,level,message,created_at) VALUES (?,?,?,?)',
+        [$jobId, 'info', 'Úloha znovu zařazena správcem. Dosavadní checkpoint a nalezená data zůstaly zachovány.', time()]
+    );
+    redirect('seed/log?id=' . $jobId);
+}
+
 /** Ruční ukončení aktivní seed úlohy správcem. */
 function route_seed_stop_post(): never
 {
