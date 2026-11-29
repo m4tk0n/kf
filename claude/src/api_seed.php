@@ -29,7 +29,7 @@ function api_seed_handle(string $sub): never
     if ($sub === 'next' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'GET') {
         db()->beginTransaction();
         try {
-            $job = q("SELECT id,band_name,year_from,year_to,country_code FROM " . seed_table('seed_jobs') . " WHERE status='queued' ORDER BY id ASC LIMIT 1 FOR UPDATE")->fetch();
+            $job = q("SELECT id,band_name,year_from,year_to,country_code FROM " . seed_table('seed_jobs') . " WHERE status='queued' OR (status='running' AND started_at < ?) ORDER BY id ASC LIMIT 1 FOR UPDATE", [time() - 1800])->fetch();
             if (!$job) {
                 db()->commit();
                 json_out(['job' => null]);
@@ -57,6 +57,8 @@ function api_seed_handle(string $sub): never
             $message = trim((string)($entry['message'] ?? ''));
             if ($message === '') continue;
             seed_live_log($job, $level, mb_substr($message, 0, 3500));
+            if (str_starts_with($message, 'Hledám:')) q('UPDATE ' . seed_table('seed_jobs') . ' SET search_iterations=search_iterations+1 WHERE id=?', [$job]);
+            if (str_starts_with($message, 'PAGE ')) q('UPDATE ' . seed_table('seed_jobs') . ' SET pages_visited=pages_visited+1 WHERE id=?', [$job]);
             $saved++;
         }
         json_out(['ok' => true, 'saved' => $saved]);
@@ -92,6 +94,7 @@ function api_seed_handle(string $sub): never
             'performer' => [['name' => (string)($jobBand = q('SELECT band_name FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn())]],
         ];
         $ok = seed_live_save_event($jobId, $sourceId, $schema, $url, (string)$jobBand, (string)($ev['country_iso2'] ?? ''), 1900, 2099);
+        if ($ok) q('UPDATE ' . seed_table('seed_jobs') . ' SET events_found=events_found+1 WHERE id=?', [$jobId]);
         json_out(['ok' => $ok, 'source_id' => $sourceId]);
     }
 
