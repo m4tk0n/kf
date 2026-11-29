@@ -109,10 +109,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const raceCity = document.getElementById('race-city');
 
     function updateRaceDateTo() {
-        if (!raceDateTo || !raceDateFrom) return;
         const isRace = raceType?.value === 'zavod';
-        raceDateTo.disabled = isRace;
-        raceDateTo.value = isRace ? raceDateFrom.value : '';
+
+        if (raceDateTo && raceDateFrom) {
+            raceDateTo.disabled = isRace;
+            raceDateTo.value = isRace ? raceDateFrom.value : '';
+        }
+
         if (raceCity) {
             raceCity.disabled = !isRace;
             if (!isRace) raceCity.value = '';
