@@ -122,6 +122,68 @@ function seed_install_table_status(PDO $pdo, string $table): array
     return ['exists' => true, 'rows' => (int)$pdo->query('SELECT COUNT(*) FROM ' . $quoted)->fetchColumn()];
 }
 
+/**
+ * Keep existing seed tables aligned with the canonical CREATE TABLE definitions.
+ * This replaces one-off schema migrations for shared catalogue references.
+ */
+function seed_install_ensure_reference_column(
+    PDO $pdo,
+    string $table,
+    string $column,
+    string $index,
+    string $target,
+    string $constraint
+): string {
+    foreach ([$table, $column, $index, $target, $constraint] as $identifier) {
+        if (!preg_match('/^[A-Za-z0-9_]+$/', $identifier)) {
+            throw new RuntimeException('Neplatný identifikátor databázového schématu.');
+        }
+    }
+
+    $targetExists = (bool)q(
+        'SELECT 1 FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=?',
+        [$target]
+    )->fetchColumn();
+    if (!$targetExists) {
+        throw new RuntimeException('Chybí referenční tabulka ' . $target . '.');
+    }
+
+    $changed = [];
+    $columnExists = (bool)q(
+        'SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
+        [$table, $column]
+    )->fetchColumn();
+    if (!$columnExists) {
+        $pdo->exec('ALTER TABLE `' . $table . '` ADD COLUMN `' . $column . '` SMALLINT UNSIGNED NULL DEFAULT NULL AFTER `country_code`');
+        $changed[] = 'sloupec ' . $column;
+    }
+
+    $indexExists = (bool)q(
+        'SELECT 1 FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND INDEX_NAME=?',
+        [$table, $index]
+    )->fetchColumn();
+    if (!$indexExists) {
+        $pdo->exec('ALTER TABLE `' . $table . '` ADD KEY `' . $index . '` (`' . $column . '`)');
+        $changed[] = 'index ' . $index;
+    }
+
+    $foreignKeyExists = (bool)q(
+        'SELECT 1 FROM information_schema.KEY_COLUMN_USAGE
+         WHERE CONSTRAINT_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?
+           AND REFERENCED_TABLE_NAME=? AND REFERENCED_COLUMN_NAME=\'id\'',
+        [$table, $column, $target]
+    )->fetchColumn();
+    if (!$foreignKeyExists) {
+        $pdo->exec(
+            'ALTER TABLE `' . $table . '` ADD CONSTRAINT `' . $constraint . '`
+             FOREIGN KEY (`' . $column . '`) REFERENCES `' . $target . '` (`id`) ON DELETE SET NULL'
+        );
+        $changed[] = 'cizí klíč ' . $constraint;
+    }
+
+    return $changed ? 'Doplněno: ' . implode(', ', $changed) . '.' : 'Sloupec, index a cizí klíč již existují.';
+}
+
 /** @return array<string,string> */
 function seed_install_migration_files(): array
 {
@@ -188,6 +250,27 @@ function seed_install_run(): array
         }
     }
 
+    // Referenční vazby jsou součástí kanonických CREATE TABLE souborů.
+    // U existujících tabulek je instalátor bezpečně doplní bez ztráty dat.
+    $referenceColumns = [
+        ['seed_bands', 'city_id', 'idx_city_id', $prefix . 'cities', 'fk_seed_bands_city'],
+        ['seed_bands', 'genre_id', 'idx_genre_id', $prefix . 'genres', 'fk_seed_bands_genre'],
+        ['seed_venues', 'city_id', 'idx_city_id', $prefix . 'cities', 'fk_seed_venues_city'],
+        ['seed_events', 'city_id', 'idx_city_id', $prefix . 'cities', 'fk_seed_events_city'],
+    ];
+    foreach ($referenceColumns as [$tableSuffix, $column, $index, $target, $constraint]) {
+        $table = $prefix . $tableSuffix;
+        try {
+            $message = seed_install_ensure_reference_column($pdo, $table, $column, $index, $target, $constraint);
+            $log[] = ['file' => $tableSuffix . '.' . $column, 'ok' => true, 'message' => $message];
+        } catch (Throwable $e) {
+            $log[] = ['file' => $tableSuffix . '.' . $column, 'ok' => false, 'message' => substr($e->getMessage(), 0, 350)];
+            return ['ok' => false, 'log' => $log];
+        }
+    }
+
+    // Původní migrace 001/002 zůstávají kvůli historickému schématu logů a checkpointů.
+    // Reference na cities/genres se již spravují výše podle základních definic tabulek.
     // Evidence migrací. Každý soubor se provede právě jednou.
     $dbCharset = (string)cfg('db.charset');
     $dbCollation = (string)cfg('db.collation');
@@ -289,12 +372,12 @@ foreach ($files as $file) {
 
 $body = '<div class="card"><p>Instalace vytvoří samostatné tabulky pro výzkumný seed. Produkční tabulky ani JSON soubory nemění.</p>'
     . '<p><strong>Přístup:</strong> pouze přihlášený a aktivní skutečný uživatel s ID 2.</p>'
-    . '<p><strong>Bezpečnost:</strong> instalace používá CSRF ochranu. Existující tabulky ani data nemaže; změny struktury provádí pouze přes nové verzované migrace.</p></div>'
+    . '<p><strong>Bezpečnost:</strong> instalace používá CSRF ochranu. Existující tabulky ani data nemaže; referenční sloupce a vazby doplňuje podle základních definic tabulek.</p></div>'
     . '<div class="card"><h2>Stav tabulek</h2><table><thead><tr><th>SQL soubor</th><th>Tabulka</th><th>Stav</th><th>Řádků</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
 
 $body .= '<div class="card"><h2>Instalace a aktualizace databáze</h2>'
-    . '<p>Kontrola vytvoří chybějící tabulky a provede nové SQL migrace, které ještě nejsou zaznamenané v databázi. Již provedené migrace přeskočí.</p>'
-    . '<p class="muted">Lze spustit opakovaně. Existující tabulky ani data se nemažou. Každá změna struktury musí být přidána jako nový soubor do <code>claude/seed/migrations/</code>.</p>'
+    . '<p>Kontrola vytvoří chybějící tabulky, doplní chybějící vazby na číselníky a provede pouze původní migrace logů/checkpointů, které ještě nejsou zaznamenané v databázi.</p>'
+    . '<p class="muted">Lze spustit opakovaně. Existující tabulky ani data se nemažou. Sloupce a vazby seed entit jsou definované v <code>claude/seed/sql/</code>.</p>'
     . '<form method="post"><input type="hidden" name="action" value="install">'
     . '<input type="hidden" name="confirm" value="yes">' . csrf_field()
     . '<div class="actions"><button type="submit">Zkontrolovat a aktualizovat seed databázi</button></div></form></div>';
