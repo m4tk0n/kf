@@ -23,12 +23,23 @@ async function renderCalendar() {
     let endDate = new Date(startDate);
     endDate.setDate(endDate.getDate() + 41);
 
-    try {
-        await loadShifts(formatDate(startDate), formatDate(endDate));
-    } catch (error) {
-        console.error('Kalendář nelze vykreslit bez aktuálních dat.', error);
-        calendarEl.textContent = 'Směny se nepodařilo načíst.';
-        return;
+    let raceEvents = [];
+    if (isRacesMode) {
+        try {
+            raceEvents = await loadRaceEvents(formatDate(startDate), formatDate(endDate));
+        } catch (error) {
+            console.error('Závodní akce nelze načíst.', error);
+            calendarEl.textContent = 'Závodní akce se nepodařilo načíst.';
+            return;
+        }
+    } else {
+        try {
+            await loadShifts(formatDate(startDate), formatDate(endDate));
+        } catch (error) {
+            console.error('Kalendář nelze vykreslit bez aktuálních dat.', error);
+            calendarEl.textContent = 'Směny se nepodařilo načíst.';
+            return;
+        }
     }
 
     let iteratorDate = new Date(startDate);
@@ -44,6 +55,50 @@ async function renderCalendar() {
             dayCell.classList.add('current-month');
         } else {
             dayCell.classList.add('other-month');
+        }
+
+        if (isRacesMode) {
+            const eventsForDay = raceEvents.filter(event =>
+                event.datum_od <= dateStr && event.datum_do >= dateStr
+            );
+
+            if (eventsForDay.length > 0) {
+                dayCell.classList.add('has-race-event');
+            }
+
+            const dots = document.createElement('div');
+            dots.className = 'race-dots';
+            eventsForDay.slice(0, 8).forEach(event => {
+                const dot = document.createElement('span');
+                dot.className = `race-dot race-dot-${event.typ}`;
+                dot.title = event.nazev;
+                dot.setAttribute('aria-label', event.nazev);
+                dots.appendChild(dot);
+            });
+
+            const isToday = (dateStr === todayStr);
+            if (isToday) dayCell.classList.add('is-today');
+            const todayImgHtml = isToday ? `<img src="${SMENARAM_TODAY_IMAGE_URL}" class="today-circle-img" alt="Dnes">` : '';
+
+            const header = document.createElement('div');
+            header.className = 'day-header';
+            const number = document.createElement('span');
+            number.className = 'day-number';
+            number.textContent = iteratorDate.getDate();
+            header.appendChild(number);
+            dayCell.appendChild(header);
+            dayCell.appendChild(dots);
+            if (todayImgHtml) {
+                const todayImage = document.createElement('img');
+                todayImage.src = SMENARAM_TODAY_IMAGE_URL;
+                todayImage.className = 'today-circle-img';
+                todayImage.alt = 'Dnes';
+                dayCell.appendChild(todayImage);
+            }
+
+            calendarEl.appendChild(dayCell);
+            iteratorDate.setDate(iteratorDate.getDate() + 1);
+            continue;
         }
 
         const shift1 = shiftsData[dateStr]?.['Osoba1'];
