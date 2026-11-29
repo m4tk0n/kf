@@ -432,7 +432,7 @@ function ai_queue_next(): array
 {
     $ttl = (int)cfg('ai_import.queue_claim_ttl_sec', 3600);
     $maxTries = (int)cfg('ai_import.queue_max_tries', 5);
-    return json_locked(ai_queue_file(), static function (array &$d) use ($ttl, $maxTries): array {
+    $result = json_locked(ai_queue_file(), static function (array &$d) use ($ttl, $maxTries): array {
         $now = time();
         foreach (($d['items'] ?? []) as $k => $it) {
             $stale = $it['status'] === 'doing' && ($now - (int)$it['updated']) > $ttl;
@@ -445,6 +445,14 @@ function ai_queue_next(): array
         }
         return ['band' => null];
     });
+    $jobId = (int)($result['band']['job_id'] ?? 0);
+    if ($jobId > 0 && function_exists('seed_table_exists') && seed_table_exists('seed_jobs')) {
+        q(
+            'UPDATE ' . seed_table('seed_jobs') . ' SET status = ?, started_at = COALESCE(started_at, ?), error_message = NULL WHERE id = ?',
+            ['running', time(), $jobId]
+        );
+    }
+    return $result;
 }
 
 function ai_queue_update(string $name, string $country, string $status, array $progress, int $jobId = 0): array
