@@ -227,7 +227,31 @@ def _search_result_links(html, engine, base_url, limit):
                      "sample_hosts": sample_hosts}
 
 
-def search_web(query, limit=8):
+def _log_http_failure(reporter, service, requested_url, response=None, elapsed_ms=0, exc=None, detail=None):
+    """Write structured HTTP failures to the existing seed-job log."""
+    if reporter is None:
+        return
+    request = getattr(response, "request", None) if response is not None else None
+    headers = getattr(response, "headers", {}) if response is not None else {}
+    record = {
+        "service": service,
+        "requested_url": getattr(request, "url", "") or requested_url,
+        "final_url": getattr(response, "url", "") if response is not None else "",
+        "http_status": int(response.status_code) if response is not None else None,
+        "duration_ms": int(elapsed_ms),
+        "response_size_bytes": len(getattr(response, "content", b"") or b"") if response is not None else 0,
+        "content_type": headers.get("Content-Type", "") if headers else "",
+        "request_id": (headers.get("x-request-id") or headers.get("x-correlation-id") or headers.get("x-goog-request-id") or "") if headers else "",
+        "error_type": type(exc).__name__ if exc is not None else "http_error",
+        "error": str(exc)[:700] if exc is not None else (detail or "HTTP request failed")[:700],
+    }
+    level = "error" if exc is not None or (record["http_status"] or 0) >= 500 else "warning"
+    try:
+        reporter("HTTP REQUEST FAILURE " + json.dumps(record, ensure_ascii=False), level)
+    except Exception as log_exc:
+        print("HTTP ERROR LOGGING FAILED: " + str(log_exc)[:300], flush=True)
+
+def search_web(query, limit=8, reporter=None):
     query = str(query).strip()[:500]
     limit = max(1, min(int(limit or 8), 10))
     if not query:
@@ -245,8 +269,10 @@ def search_web(query, limit=8):
         ("Google", "https://www.google.com/search", {"q": query, "num": limit, "filter": "0"}),
     ]
     for engine, endpoint, params in engines:
+        started = time.monotonic()
         try:
             response = session.get(endpoint, params=params, timeout=HTTP_TIMEOUT)
+            elapsed_ms = round((time.monotonic() - started) * 1000)
             if engine == "Bing RSS" and response.status_code == 200:
                 added = 0
                 try:
@@ -278,6 +304,8 @@ def search_web(query, limit=8):
                                "before you continue", "consent.google")
             )
             if blocked or response.status_code != 200:
+                _log_http_failure(reporter, engine, endpoint, response, elapsed_ms,
+                                  detail=f"blocked={blocked}; title={page_title[:160]}")
                 diagnostics.append(f"{engine}: HTTP {response.status_code}, blocked={blocked}, title={page_title[:80]!r}")
                 continue
             links, detail = _search_result_links(html, engine, endpoint, limit - len(found))
@@ -297,6 +325,8 @@ def search_web(query, limit=8):
             if len(found) >= limit:
                 break
         except requests.RequestException as exc:
+            elapsed_ms = round((time.monotonic() - started) * 1000)
+            _log_http_failure(reporter, engine, endpoint, elapsed_ms=elapsed_ms, exc=exc)
             diagnostics.append(f"{engine}: network error {str(exc)[:120]}")
     return {"results": found[:limit], "diagnostics": diagnostics}
 
@@ -313,7 +343,7 @@ def _public_host(host):
     return bool(addresses) and all(ip.is_global for ip in addresses)
 
 
-def safe_read_page(url):
+def safe_read_page(url, reporter=None):
     url = canonical_url(url)
     if not url:
         return {"error": "invalid_url"}
@@ -326,7 +356,9 @@ def safe_read_page(url):
             parsed = urlsplit(current)
             if not _public_host(parsed.hostname or ""):
                 return {"error": "blocked_non_public_host", "url": current}
+            request_started = time.monotonic()
             response = session.get(current, timeout=HTTP_TIMEOUT, allow_redirects=False, stream=True)
+            request_elapsed_ms = round((time.monotonic() - request_started) * 1000)
             if response.is_redirect or response.is_permanent_redirect:
                 location = response.headers.get("Location", "")
                 response.close()
@@ -336,15 +368,20 @@ def safe_read_page(url):
                 continue
             break
         if response is None:
-            return {"error": "no_response"}
+            _log_http_failure(reporter, "open_page", url, detail="No HTTP response after redirect handling")
+            return {"error": "no_response", "url": current}
         status = response.status_code
         content_type = response.headers.get("Content-Type", "").lower()
         if status != 200:
+            _log_http_failure(reporter, "open_page", url, response, request_elapsed_ms,
+                              detail=f"HTTP status {status}")
             response.close()
-            return {"error": f"http_{status}", "url": current}
+            return {"error": f"http_{status}", "url": current, "http_status": int(status)}
         if "html" not in content_type and "xhtml" not in content_type:
+            _log_http_failure(reporter, "open_page", url, response, request_elapsed_ms,
+                              detail=f"Unexpected content type: {content_type[:120]}")
             response.close()
-            return {"error": "not_html", "url": current, "content_type": content_type[:100]}
+            return {"error": "not_html", "url": current, "http_status": int(status), "content_type": content_type[:100]}
         chunks, size = [], 0
         for chunk in response.iter_content(65536):
             size += len(chunk)
@@ -416,9 +453,11 @@ def safe_read_page(url):
             "extraction_error": extraction_error
         }
     except requests.RequestException as exc:
+        elapsed_ms = round((time.monotonic() - locals().get("request_started", time.monotonic())) * 1000)
+        _log_http_failure(reporter, "open_page", current, response, elapsed_ms, exc=exc)
         if response is not None:
             response.close()
-        return {"error": "fetch_failed", "detail": str(exc)[:220], "url": current}
+        return {"error": "fetch_failed", "error_type": type(exc).__name__, "detail": str(exc)[:220], "url": current}
 
 
 def _normal(value):
@@ -588,12 +627,12 @@ class AutonomousResearchAgent:
             self.state["searches"] = int(self.state.get("searches", 0)) + 1
             self.run_searches += 1
             self.reporter("AI hledá: " + query[:240])
-            result = search_web(query, args.get("limit", 8))
+            result = search_web(query, args.get("limit", 8), self.reporter)
             return result
         if name == "open_page":
             if self.state.get("pages", 0) >= MAX_PAGES_TOTAL or self.run_pages >= 22:
                 return {"error": "page_budget_reached"}
-            result = safe_read_page(str(args.get("url", "")))
+            result = safe_read_page(str(args.get("url", "")), self.reporter)
             if result.get("url") and not result.get("error"):
                 page = {
                     "title": result.get("title", ""),
