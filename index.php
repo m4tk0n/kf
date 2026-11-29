@@ -68,6 +68,7 @@ function kf_dispatch(): void
         'profile/delete' => 'route_profile_delete',
         'filters' => 'route_filters_post',
         'seed/run' => 'route_seed_run_post',
+        'seed/stop' => 'route_seed_stop_post',
         'fav' => 'route_fav',
         'admin/users' => 'route_admin_users_post',
         'event/new' => 'route_event_new_post',
