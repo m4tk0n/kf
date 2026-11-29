@@ -8,8 +8,15 @@ Autonomous Python research agent for the K&F seed database. The agent plans new 
 - Python uses Gemini function calling as the reasoning engine. The model chooses when to search, which pages to open, what evidence is sufficient, and which related Czech/Slovak bands to investigate next.
 - Search and page reading are performed by the Python worker itself; the model does not rely on a built-in ChatGPT browsing session.
 - Research checkpoints are stored in `seed_jobs.search_state`. If an Actions run reaches its time limit, the next run resumes from the saved queries, visited pages and event candidates.
-- The worker writes only through `/claude/api/seed`. Event, performer, venue, source and source-link proposals remain in the existing `seed_*` tables. When an opened source supports an unambiguous city and ISO-2 country, the PHP writer reuses or creates that city directly in the shared production `cities` table and stores its `city_id` on the seed event/venue. It reuses existing cities by country and normalized name; it never creates a city when the country is unknown. New seed records remain pending; this agent does not publish or auto-approve events, bands or venues.
+- The worker writes only through `/claude/api/seed`. Event, performer, venue, source and source-link proposals remain in the existing `seed_*` tables. The API supplies the existing `genres` catalogue as numeric IDs plus labels; the model sends only `genre_id` numbers, and the PHP writer validates each ID before saving it in `seed_bands.genre_id`. When an opened source supports an unambiguous city and ISO-2 country, the PHP writer reuses or creates that city directly in the shared production `cities` table and stores its `city_id` on the seed event/venue. It reuses existing cities by country and normalized name; it never creates a city when the country is unknown. New seed records remain pending; this agent does not publish or auto-approve events, bands or venues.
 - Events supported by two or more distinct source domains are counted as independently corroborated. One-source candidates are retained as pending research leads, not treated as verified.
+
+## Band genres
+
+- The agent receives the current genre catalogue from the production `genres` table as `id` + label pairs.
+- It classifies a band's primary genre only when supported by the research and sends the numeric `genre_id`; it never writes free-text genre names. If uncertain, it leaves the genre empty.
+- The PHP writer validates the ID against `genres.id` and stores it in `seed_bands.genre_id`. Unknown IDs are ignored.
+- Before the next worker run, run the Seed database update to apply migration `005_seed_band_genre_id.sql`.
 
 ## City handling
 

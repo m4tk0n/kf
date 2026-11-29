@@ -25,6 +25,17 @@ function api_seed_handle(string $sub): never
         if (!seed_table_exists($table)) json_out(['error' => 'seed_not_installed', 'table' => $table], 503);
     }
 
+    $hasBandGenreId = (int)q(
+        'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
+        [(string)cfg('db.prefix') . 'seed_bands', 'genre_id']
+    )->fetchColumn();
+    if (!$hasBandGenreId) {
+        json_out([
+            'error' => 'seed_band_genre_migration_required',
+            'message' => 'Nejdříve spusť aktualizaci databáze v /claude/seed/install.',
+            'table' => seed_table('seed_bands')
+        ], 503);
+    }
     foreach (['seed_events', 'seed_venues'] as $table) {
         $hasCityId = (int)q(
             'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
@@ -75,6 +86,7 @@ function api_seed_handle(string $sub): never
             $job['id'] = (int)$job['id'];
             $job['year_from'] = (int)$job['year_from'];
             $job['year_to'] = (int)$job['year_to'];
+            $job['genres'] = q('SELECT id,name FROM ' . tbl('genres') . ' ORDER BY id')->fetchAll();
             json_out(['job' => $job]);
         } catch (Throwable $e) {
             if (db()->inTransaction()) db()->rollBack();
@@ -181,6 +193,8 @@ function api_seed_handle(string $sub): never
                 if (preg_match('/^\d{1,2}:\d{2}$/', $playTime)) $performerData['time_play'] = $playTime;
                 $role = trim((string)(is_array($performer) ? ($performer['role'] ?? '') : ''));
                 if ($role !== '') $performerData['role'] = mb_substr($role, 0, 30);
+                $genreId = is_array($performer) ? (int)($performer['genre_id'] ?? 0) : 0;
+                if ($genreId > 0) $performerData['genre_id'] = $genreId;
                 $performerData['sort_order'] = count($schema['performer']);
                 $schema['performer'][] = $performerData;
             }

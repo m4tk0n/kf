@@ -34,6 +34,28 @@ class AgentStateTests(unittest.TestCase):
         self.assertEqual(self.state["events"][0]["source_urls"], ["https://example.org/events"])
         self.assertEqual(self.state["events"][0]["performers"][0]["time_play"], "19:30")
 
+    def test_records_numeric_genre_id_from_catalogue(self):
+        self.state["genre_ids"] = [4, 5]
+        result = _record_event(self.state, {
+            "name": "Genre Fest", "type": "festival", "date_from": "2026-06-12",
+            "city": "Brno", "country_iso2": "CZ",
+            "source_urls": ["https://example.org/events"],
+            "performers": [{"name": "Punk Band", "genre_id": 4}]
+        }, 2026, 2026)
+        self.assertTrue(result["ok"])
+        self.assertEqual(self.state["events"][0]["performers"][0]["genre_id"], 4)
+
+    def test_ignores_unknown_genre_id(self):
+        self.state["genre_ids"] = [4, 5]
+        result = _record_event(self.state, {
+            "name": "Genre Fest", "type": "festival", "date_from": "2026-06-12",
+            "city": "Brno", "country_iso2": "CZ",
+            "source_urls": ["https://example.org/events"],
+            "performers": [{"name": "Unknown Genre Band", "genre_id": 9999}]
+        }, 2026, 2026)
+        self.assertTrue(result["ok"])
+        self.assertNotIn("genre_id", self.state["events"][0]["performers"][0])
+
     def test_rejects_unopened_source(self):
         result = _record_event(self.state, {
             "name": "Made Up", "type": "concert", "date_from": "2026-06-12",

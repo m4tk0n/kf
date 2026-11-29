@@ -102,7 +102,8 @@ FUNCTIONS = [
                             "name": {"type": "STRING"},
                             "country_iso2": {"type": "STRING"},
                             "time_play": {"type": "STRING"},
-                            "role": {"type": "STRING"}
+                            "role": {"type": "STRING"},
+                            "genre_id": {"type": "INTEGER", "description": "Numeric ID from the supplied genre catalogue; never send a genre name."}
                         },
                         "required": ["name"]
                     }
@@ -389,6 +390,13 @@ def _record_event(state, args, year_from, year_to):
         role = str(person.get("role", "")).strip()[:30]
         if role:
             performer["role"] = role
+        genre_id = person.get("genre_id")
+        try:
+            genre_id = int(genre_id)
+        except (TypeError, ValueError):
+            genre_id = 0
+        if genre_id in state.get("genre_ids", []):
+            performer["genre_id"] = genre_id
         performers.append(performer)
     key = (_normal(name), date_from, _normal(city), country)
     events = state.setdefault("events", [])
@@ -423,11 +431,14 @@ def _record_event(state, args, year_from, year_to):
         current["time_start"] = str(args["time_start"])[:5]
     if not current.get("description") and args.get("description"):
         current["description"] = str(args["description"]).strip()[:4000]
-    known = {_normal(p["name"]) for p in current["performers"]}
+    known = {_normal(p["name"]): p for p in current["performers"]}
     for performer in performers:
-        if _normal(performer["name"]) not in known:
+        key = _normal(performer["name"])
+        if key not in known:
             current["performers"].append(performer)
-            known.add(_normal(performer["name"]))
+            known[key] = current["performers"][-1]
+        elif not known[key].get("genre_id") and performer.get("genre_id"):
+            known[key]["genre_id"] = performer["genre_id"]
     return {"ok": True, "event": name, "date": date_from, "sources": len(current["source_urls"]), "performers": len(current["performers"])}
 
 
@@ -531,8 +542,13 @@ class AutonomousResearchAgent:
             f"years {self.job['year_from']}–{self.job['year_to']}, country context {self.job.get('country_code') or 'unknown'}. "
             "Resume prior work if present. Continue from the memory below; do not repeat already-used queries or pages. "
             "Search, open pages, compare sources, record supported events, and discover related Czech/Slovak bands. "
+            "For every performer/band, classify its best-supported primary genre using ONLY the supplied genre catalogue. "
+            "Send the numeric genre_id in record_event.performers; never send genre names as data and never invent an ID. "
+            "If evidence is insufficient or no catalogue genre fits, omit genre_id rather than guessing. "
+            "The catalogue maps numeric IDs to genre labels; only the numeric ID is stored. "
             "Do not stop after the first few results. Use the tools; record each event as soon as its evidence is adequate.\n\n"
-            "PERSISTED RESEARCH MEMORY:\n" + json.dumps(memory, ensure_ascii=False)[:52000]
+            "GENRE CATALOGUE (use IDs only in tool arguments):\n" + json.dumps(self.job.get("genres", []), ensure_ascii=False)[:24000] +
+            "\n\nPERSISTED RESEARCH MEMORY:\n" + json.dumps(memory, ensure_ascii=False)[:52000]
         )
         contents = [{"role": "user", "parts": [{"text": prompt}]}]
         for turn in range(MAX_TURNS_PER_RUN):
@@ -660,6 +676,10 @@ def run_agent_job(session, job):
     state.setdefault("notes", [])
     state.setdefault("searches", 0)
     state.setdefault("pages", 0)
+    state["genre_ids"] = [
+        int(item["id"]) for item in job.get("genres", [])
+        if isinstance(item, dict) and str(item.get("id", "")).isdigit()
+    ]
     checkpoint(session, job_id, state)
 
     agent = AutonomousResearchAgent(session, job, state, reporter)
