@@ -39,6 +39,7 @@ try {
     if (!$colorColumn) {
         $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN barva CHAR(7) NULL");
     }
+    $pdo->exec("ALTER TABLE {$quotedTable} MODIFY datum_do DATE NULL");
     $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
     if ($method === 'GET') {
@@ -52,7 +53,7 @@ try {
         $stmt = $pdo->prepare(
             "SELECT id, typ, nazev, popis, datum_od, datum_do, barva
              FROM {$quotedTable}
-             WHERE datum_od <= :end_date AND datum_do >= :start_date
+             WHERE datum_od <= :end_date AND COALESCE(datum_do, datum_od) >= :start_date
              ORDER BY datum_od, id"
         );
         $stmt->execute([':start_date' => $start, ':end_date' => $end]);
@@ -127,23 +128,27 @@ try {
             }
             $fromValue = racesApiDate($input['datum_od'] ?? null);
             $toValue = racesApiDate($input['datum_do'] ?? null);
-            if ($fromValue === null || $toValue === null || $fromValue > $toValue) {
-                racesApiResponse(['status' => 'error', 'message' => 'Zadej platný začátek a konec akce.'], 400);
+            if ($fromValue === null || (($input['datum_do'] ?? '') !== '' && $toValue === null)) {
+                racesApiResponse(['status' => 'error', 'message' => 'Zadej platné datum začátku a případně konce akce.'], 400);
             }
-
-            if ($type === 'zavod' && $fromValue !== $toValue) {
-                racesApiResponse(['status' => 'error', 'message' => 'Závod může trvat pouze jeden den.'], 400);
+            if ($type === 'zavod') {
+                if ($toValue !== null && $fromValue !== $toValue) {
+                    racesApiResponse(['status' => 'error', 'message' => 'Závod může trvat pouze jeden den.'], 400);
+                }
+                $toValue = $fromValue;
+            } elseif ($toValue !== null && $fromValue > $toValue) {
+                racesApiResponse(['status' => 'error', 'message' => 'Datum do nesmí být před datem od.'], 400);
             }
 
             $from = new DateTimeImmutable($fromValue);
-            $to = new DateTimeImmutable($toValue);
+            $to = new DateTimeImmutable($toValue ?? $fromValue);
             if (racesApiCountDays($from, $to) > 366) {
                 racesApiResponse(['status' => 'error', 'message' => 'Akce může trvat nejvýše 366 dní.'], 400);
             }
 
             $overlapSql = "SELECT id, datum_od, datum_do
                            FROM {$quotedTable}
-                           WHERE datum_od <= :to_date AND datum_do >= :from_date";
+                           WHERE datum_od <= :to_date AND COALESCE(datum_do, datum_od) >= :from_date";
             if ($id !== null) {
                 $overlapSql .= ' AND id <> :id';
             }
@@ -157,7 +162,7 @@ try {
             $dailyCounts = [];
             foreach ($overlapStmt->fetchAll() as $row) {
                 $eventFrom = new DateTimeImmutable($row['datum_od']);
-                $eventTo = new DateTimeImmutable($row['datum_do']);
+                $eventTo = new DateTimeImmutable($row['datum_do'] ?? $row['datum_od']);
                 for ($day = $eventFrom; $day <= $eventTo; $day = $day->modify('+1 day')) {
                     $key = $day->format('Y-m-d');
                     $dailyCounts[$key] = ($dailyCounts[$key] ?? 0) + 1;
