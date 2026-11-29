@@ -80,6 +80,30 @@ function assetVersion($relativePath) {
     </div>
 </div>
 
+<!-- Formulář nové závodní akce -->
+<div id="race-modal" class="modal-overlay hidden">
+    <form id="race-form" class="modal-content race-modal-content">
+        <h3>Nová akce</h3>
+        <label for="race-type">Typ</label>
+        <select id="race-type" name="typ" required>
+            <option value="zavod">Závod</option>
+            <option value="virtual">Virtuál</option>
+            <option value="medaile">Garmin (🏅)</option>
+        </select>
+        <label for="race-date-from">Datum od</label>
+        <input id="race-date-from" name="datum_od" type="date" required>
+        <label for="race-date-to">Datum do</label>
+        <input id="race-date-to" name="datum_do" type="date" required>
+        <label for="race-name">Název</label>
+        <input id="race-name" name="nazev" type="text" maxlength="255" required>
+        <label for="race-description">Popis</label>
+        <textarea id="race-description" name="popis" rows="3"></textarea>
+        <div id="race-form-error" class="race-form-error" role="alert"></div>
+        <button type="submit" class="race-save-btn">Uložit</button>
+        <button type="button" id="race-cancel-btn" class="btn-cancel">Zrušit</button>
+    </form>
+</div>
+
 <!-- Načtení skriptů -->
 <script src="./js/utils.js?v=<?= assetVersion('js/utils.js') ?>"></script>
 <script src="./js/api.js?v=<?= assetVersion('js/api.js') ?>"></script>
