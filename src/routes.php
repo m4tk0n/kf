@@ -342,30 +342,152 @@ function route_db(): never
 }
 
 
-/** Historie výzkumných seed úloh je dostupná pouze skutečnému uživateli ID 2. */
-function route_seed_history(): never
+/** Seed nástroje jsou dostupné pouze skutečnému, aktivnímu uživateli ID 2. */
+function seed_admin_guard(): void
 {
     require_login();
     $u = auth_real_resolve();
-    if ($u === null || (int)$u['id'] !== 2) {
-        security_log('forbidden', ['action' => 'seed_history']);
+    if ($u === null || (int)$u['id'] !== 2 || (int)($u['user_state'] ?? 0) !== (int)cfg('enums.user_state.active')) {
+        security_log('forbidden', ['action' => 'seed_admin']);
         abort(403, 'Přístup odepřen');
     }
+}
 
-    $table = (string)cfg('db.prefix') . 'seed_jobs';
-    $exists = (int)q(
+function seed_table(string $suffix): string
+{
+    if (!preg_match('/^seed_[a-z0-9_]+$/', $suffix)) {
+        throw new InvalidArgumentException('Neplatná seed tabulka.');
+    }
+    return '"' . str_replace('"', '""', (string)cfg('db.prefix') . $suffix) . '"';
+}
+
+function seed_table_exists(string $suffix): bool
+{
+    return (int)q(
         'SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ?',
-        [$table]
+        [(string)cfg('db.prefix') . $suffix]
     )->fetchColumn() > 0;
+}
 
-    $jobs = [];
-    if ($exists) {
-        $jobs = q(
-            'SELECT id, band_name, year_from, year_to, country_code, status, search_iterations,
-                    pages_visited, events_found, events_verified, error_message, created_at, started_at, finished_at
-             FROM `' . str_replace('`', '``', $table) . '` ORDER BY id DESC LIMIT 100'
-        )->fetchAll();
+/** Jednotný vstup do soukromých seed nástrojů. */
+function route_seed_tool(): never
+{
+    seed_admin_guard();
+    $section = req_path();
+    $jobsExists = seed_table_exists('seed_jobs');
+    $vars = ['section' => $section, 'jobs' => [], 'table_exists' => $jobsExists];
+
+    if ($section === 'seed/history') {
+        if ($jobsExists) {
+            $vars['jobs'] = q(
+                'SELECT id, band_name, year_from, year_to, country_code, status, search_iterations,
+                        pages_visited, events_found, events_verified, error_message, created_at, started_at, finished_at
+                 FROM ' . seed_table('seed_jobs') . ' ORDER BY id DESC LIMIT 100'
+            )->fetchAll();
+        }
+        page(t('menu.seed_history'), 'seed_history', $vars);
     }
 
-    page(t('menu.seed_history'), 'seed_history', ['jobs' => $jobs, 'table_exists' => $exists]);
+    if ($section === 'seed/log') {
+        $exists = seed_table_exists('seed_logs');
+        $vars['logs'] = $exists
+            ? q('SELECT id, level, message, created_at FROM ' . seed_table('seed_logs') . ' ORDER BY id DESC LIMIT 100')->fetchAll()
+            : [];
+        $vars['logs_exists'] = $exists;
+        page(t('seed.menu.log'), 'seed_log', $vars);
+    }
+
+    if ($section === 'seed/review') {
+        $records = [];
+        $counts = [];
+        foreach ([
+            'seed_events' => ['label' => 'Akce', 'title' => 'name', 'date' => 'date_from'],
+            'seed_bands' => ['label' => 'Kapely', 'title' => 'name', 'date' => null],
+            'seed_venues' => ['label' => 'Místa', 'title' => 'name', 'date' => null],
+            'seed_tours' => ['label' => 'Turné', 'title' => 'name', 'date' => null],
+        ] as $suffix => $meta) {
+            if (!seed_table_exists($suffix)) {
+                $counts[$suffix] = null;
+                continue;
+            }
+            $counts[$suffix] = (int)q('SELECT COUNT(*) FROM ' . seed_table($suffix) . " WHERE status = 'pending'")->fetchColumn();
+            $dateSelect = $meta['date'] !== null ? ', ' . $meta['date'] . ' AS item_date' : ', NULL AS item_date';
+            $rows = q(
+                'SELECT id, ' . $meta['title'] . ' AS title, status, created_at' . $dateSelect
+                . ' FROM ' . seed_table($suffix) . " WHERE status = 'pending' ORDER BY id DESC LIMIT 100"
+            )->fetchAll();
+            foreach ($rows as $row) {
+                $row['kind'] = $meta['label'];
+                $records[] = $row;
+            }
+        }
+        usort($records, static fn(array $a, array $b): int => (int)$b['created_at'] <=> (int)$a['created_at']);
+        $vars['counts'] = $counts;
+        $vars['records'] = array_slice($records, 0, 100);
+        page(t('seed.menu.review'), 'seed_review', $vars);
+    }
+
+    if ($section === 'seed/validator') {
+        $checks = [];
+        if (seed_table_exists('seed_jobs')) {
+            $checks[] = ['name' => 'Úlohy s obráceným rozsahem let', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_jobs') . ' WHERE year_from > year_to')->fetchColumn()];
+        }
+        if (seed_table_exists('seed_bands')) {
+            $checks[] = ['name' => 'Kapely bez názvu nebo normalizovaného názvu', 'count' => (int)q("SELECT COUNT(*) FROM " . seed_table('seed_bands') . " WHERE TRIM(name) = '' OR TRIM(name_normalized) = ''")->fetchColumn()];
+        }
+        if (seed_table_exists('seed_venues')) {
+            $checks[] = ['name' => 'Místa bez názvu nebo normalizovaného názvu', 'count' => (int)q("SELECT COUNT(*) FROM " . seed_table('seed_venues') . " WHERE TRIM(name) = '' OR TRIM(name_normalized) = ''")->fetchColumn()];
+        }
+        if (seed_table_exists('seed_events')) {
+            $checks[] = ['name' => 'Akce s koncem před začátkem', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_events') . ' WHERE date_to < date_from')->fetchColumn()];
+            if (seed_table_exists('seed_venues')) {
+                $checks[] = ['name' => 'Akce s neexistujícím místem', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_events') . ' e LEFT JOIN ' . seed_table('seed_venues') . ' v ON v.id = e.venue_id WHERE e.venue_id IS NOT NULL AND v.id IS NULL')->fetchColumn()];
+            }
+        }
+        if (seed_table_exists('seed_event_bands')) {
+            $checks[] = ['name' => 'Vazby účinkujících s chybějící akcí nebo kapelou', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_event_bands') . ' eb LEFT JOIN ' . seed_table('seed_events') . ' e ON e.id = eb.event_id LEFT JOIN ' . seed_table('seed_bands') . ' b ON b.id = eb.band_id WHERE e.id IS NULL OR b.id IS NULL')->fetchColumn()];
+        }
+        if (seed_table_exists('seed_tour_events')) {
+            $checks[] = ['name' => 'Vazby turné s chybějícím turné nebo akcí', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_tour_events') . ' te LEFT JOIN ' . seed_table('seed_tours') . ' t ON t.id = te.tour_id LEFT JOIN ' . seed_table('seed_events') . ' e ON e.id = te.event_id WHERE t.id IS NULL OR e.id IS NULL')->fetchColumn()];
+        }
+        if (seed_table_exists('seed_source_links')) {
+            $checks[] = ['name' => 'Důkazy bez právě jedné propojené entity', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_source_links') . ' WHERE (event_id IS NOT NULL) + (band_id IS NOT NULL) + (venue_id IS NOT NULL) + (tour_id IS NOT NULL) <> 1')->fetchColumn()];
+        }
+        $vars['checks'] = $checks;
+        page(t('seed.menu.validator'), 'seed_validator', $vars);
+    }
+
+    if ($section === 'seed/db') {
+        $suffixes = ['seed_jobs', 'seed_bands', 'seed_venues', 'seed_tours', 'seed_events', 'seed_event_bands', 'seed_tour_events', 'seed_sources', 'seed_source_links', 'seed_logs', 'seed_schema_migrations'];
+        $tables = [];
+        foreach ($suffixes as $suffix) {
+            $name = (string)cfg('db.prefix') . $suffix;
+            $meta = q(
+                'SELECT DATA_LENGTH, INDEX_LENGTH, UPDATE_TIME FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ?',
+                [$name]
+            )->fetch();
+            if (!$meta) {
+                $tables[] = ['name' => $name, 'exists' => false, 'rows' => 0, 'kb' => 0, 'updated' => null, 'last_write' => null];
+                continue;
+            }
+            $rows = (int)q('SELECT COUNT(*) FROM ' . seed_table($suffix))->fetchColumn();
+            $timeColumn = in_array($suffix, ['seed_jobs', 'seed_bands', 'seed_venues', 'seed_tours', 'seed_events'], true)
+                ? 'created_at'
+                : ($suffix === 'seed_sources' ? 'accessed_at' : null);
+            $lastWrite = null;
+            if ($timeColumn !== null) {
+                $value = q('SELECT MAX(' . $timeColumn . ') FROM ' . seed_table($suffix))->fetchColumn();
+                $lastWrite = $value ? (int)$value : null;
+            }
+            $tables[] = [
+                'name' => $name, 'exists' => true, 'rows' => $rows,
+                'kb' => round(((int)$meta['DATA_LENGTH'] + (int)$meta['INDEX_LENGTH']) / 1024, 1),
+                'updated' => $meta['UPDATE_TIME'] ?: null, 'last_write' => $lastWrite,
+            ];
+        }
+        $vars['tables'] = $tables;
+        page(t('seed.menu.db'), 'seed_db', $vars);
+    }
+
+    abort(404, t('error.404'));
 }
