@@ -1,4 +1,5 @@
 name: K&F seed collector
+# Manual-only collector; no schedule trigger.
 
 on:
   push:
