@@ -20,7 +20,8 @@ Primárně se vyhledávají české a slovenské kapely žánrů punk, punk rock
 ## Soubory
 
 - `events_2026.jsonl` – akce, zastávky turné, účinkující, stavy a zdroje.
-- `bands_2026.jsonl` – samostatný registr všech kapel z dohledaných programů. Prioritní CZ/SK punkové kapely mají `classification=priority_cz_sk_punk`; ostatní kapely zůstávají evidované jako účinkující s neověřeným žánrem, dokud není ověřen.
+- `bands_2026.jsonl` – samostatný registr všech kapel z dohledaných programů.
+- `venues_2026.jsonl` – samostatný registr míst konání; adresy a identity prostor se doplňují po ověření. Prioritní CZ/SK punkové kapely mají `classification=priority_cz_sk_punk`; ostatní kapely zůstávají evidované jako účinkující s neověřeným žánrem, dokud není ověřen.
 
 ## Stav výzkumu
 
