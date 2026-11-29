@@ -187,14 +187,19 @@ function seed_live_band(int $job, string $name, ?string $country): int
     $id = q('SELECT id FROM ' . seed_table('seed_bands') . ' WHERE name_normalized=? AND country_code <=> ? ORDER BY id LIMIT 1', [$norm, $country])->fetchColumn();
     if ($id !== false) return (int)$id;
 
-    $matched = q(
-        'SELECT b.id FROM ' . tbl('bands') . ' b
-         LEFT JOIN ' . tbl('cities') . ' c ON c.id=b.city_id
-         LEFT JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
-         WHERE b.name=? AND (? IS NULL OR co.iso2=?) ORDER BY b.id LIMIT 1',
-        [$name, $country, $country]
-    )->fetchColumn();
-    $matchedId = $matched !== false ? (int)$matched : null;
+    if ($country !== null && $country !== '') {
+        $matched = q(
+            'SELECT b.id FROM ' . tbl('bands') . ' b
+             JOIN ' . tbl('cities') . ' c ON c.id=b.city_id
+             JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
+             WHERE b.name=? AND co.iso2=? ORDER BY b.id LIMIT 1',
+            [$name, $country]
+        )->fetchColumn();
+        $matchedId = $matched !== false ? (int)$matched : null;
+    } else {
+        $matches = q('SELECT id FROM ' . tbl('bands') . ' WHERE name=? ORDER BY id LIMIT 2', [$name])->fetchAll();
+        $matchedId = count($matches) === 1 ? (int)$matches[0]['id'] : null;
+    }
     q('INSERT INTO ' . seed_table('seed_bands') . ' (name,name_normalized,country_code,confidence,status,matched_band_id,created_at) VALUES (?,?,?,?,?,?,?)',
       [mb_substr($name,0,255), $norm, $country, $matchedId ? 1.0 : 0.65, 'pending', $matchedId, time()]);
     $id = (int)db()->lastInsertId();
@@ -224,15 +229,25 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
         if ($v !== false) {
             $venueId = (int)$v;
         } else {
-            $matched = q(
-                'SELECT v.id FROM ' . tbl('venues') . ' v
-                 JOIN ' . tbl('cities') . ' c ON c.id=v.city_id
-                 JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
-                 WHERE v.name=? AND c.name=? AND (? IS NULL OR co.iso2=?)
-                 ORDER BY v.id LIMIT 1',
-                [$venueName, $city, $iso, $iso]
-            )->fetchColumn();
-            $matchedId = $matched !== false ? (int)$matched : null;
+            if ($iso !== null && $iso !== '') {
+                $matched = q(
+                    'SELECT v.id FROM ' . tbl('venues') . ' v
+                     JOIN ' . tbl('cities') . ' c ON c.id=v.city_id
+                     JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
+                     WHERE v.name=? AND c.name=? AND co.iso2=?
+                     ORDER BY v.id LIMIT 1',
+                    [$venueName, $city, $iso]
+                )->fetchColumn();
+                $matchedId = $matched !== false ? (int)$matched : null;
+            } else {
+                $matches = q(
+                    'SELECT v.id FROM ' . tbl('venues') . ' v
+                     JOIN ' . tbl('cities') . ' c ON c.id=v.city_id
+                     WHERE v.name=? AND c.name=? ORDER BY v.id LIMIT 2',
+                    [$venueName, $city]
+                )->fetchAll();
+                $matchedId = count($matches) === 1 ? (int)$matches[0]['id'] : null;
+            }
             $geo = is_array($loc['geo'] ?? null) ? $loc['geo'] : [];
             q('INSERT INTO ' . seed_table('seed_venues') . ' (name,name_normalized,country_code,city,address,latitude,longitude,confidence,status,matched_venue_id,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)',
               [mb_substr($venueName,0,255), seed_live_norm($venueName), $iso, $city ?: null,
@@ -255,15 +270,15 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
         $official = (string)($ev['url'] ?? $url);
         if (!filter_var($official, FILTER_VALIDATE_URL)) $official = $url;
         $cityName = $city ?: '';
-        $matched = q(
+        $matches = q(
             'SELECT e.id FROM ' . tbl('events') . ' e
              JOIN ' . tbl('cities') . ' c ON c.id=e.city_id
              JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
              WHERE e.name=? AND e.date_from=? AND c.name=? AND (? IS NULL OR co.iso2=?)
-             ORDER BY e.id LIMIT 1',
+             ORDER BY e.id LIMIT 2',
             [mb_substr($name,0,160), $from, $cityName, $country, $country]
-        )->fetchColumn();
-        $matchedId = $matched !== false ? (int)$matched : null;
+        )->fetchAll();
+        $matchedId = count($matches) === 1 ? (int)$matches[0]['id'] : null;
         $startTime = preg_match('/T(\\d{2}:\\d{2})(?::\\d{2})?/', $start, $tm) ? $tm[1] . ':00' : null;
         q('INSERT INTO ' . seed_table('seed_events') . ' (job_id,name,event_type,date_from,date_to,time_start,country_code,city,venue_id,description,official_url,confidence,status,matched_event_id,created_at)
           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
@@ -280,7 +295,12 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
     foreach ($performers as $p) {
         $n = seed_live_name($p);
         if ($n !== '') {
-            $bandCountry = is_array($p) ? seed_live_country((string)($p['country_iso2'] ?? ''), $country) : $country;
+            $bandCountry = null;
+            if (is_array($p) && preg_match('/^[A-Z]{2}$/i', (string)($p['country_iso2'] ?? ''))) {
+                $bandCountry = strtoupper((string)$p['country_iso2']);
+            } elseif (seed_live_norm($n) === seed_live_norm($band)) {
+                $bandCountry = $country;
+            }
             $bandIds[] = seed_live_band($job, $n, $bandCountry);
         }
     }
