@@ -106,12 +106,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const raceDateTo = document.getElementById('race-date-to');
     const raceError = document.getElementById('race-form-error');
     const raceColor = document.getElementById('race-color');
+    const raceCity = document.getElementById('race-city');
 
     function updateRaceDateTo() {
         if (!raceDateTo || !raceDateFrom) return;
         const isRace = raceType?.value === 'zavod';
         raceDateTo.disabled = isRace;
         raceDateTo.value = isRace ? raceDateFrom.value : '';
+        if (raceCity) {
+            raceCity.disabled = !isRace;
+            if (!isRace) raceCity.value = '';
+        }
     }
 
     function closeRaceModal() {
@@ -161,6 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 datum_od: from,
                 datum_do: to,
                 nazev: document.getElementById('race-name').value.trim(),
+                mesto: raceType.value === 'zavod' ? raceCity.value.trim() : '',
                 popis: document.getElementById('race-description').value.trim(),
                 barva: raceColor.value
             });
