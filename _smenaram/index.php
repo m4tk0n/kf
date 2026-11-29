@@ -102,13 +102,13 @@ function assetVersion($relativePath) {
             <option value="#d6a400">Zlatá</option>
             </select>
         </div>
-        <label for="race-city">Město</label>
-        <input id="race-city" name="mesto" type="text" maxlength="255" disabled>
         <label for="race-date-from">Datum</label>
         <div class="race-date-row">
             <input id="race-date-from" name="datum_od" type="date" required>
             <input id="race-date-to" name="datum_do" type="date" aria-label="Datum do" disabled>
         </div>
+        <label for="race-city">Město</label>
+        <input id="race-city" name="mesto" type="text" maxlength="255" disabled>
         <label for="race-name">Název</label>
         <input id="race-name" name="nazev" type="text" maxlength="255" required>
         <label for="race-description">Popis</label>
