@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Isolated K&F seed collector. Uses only /claude/api/seed and seed_* storage."""
+from __future__ import annotations
+import os, sys, time
+from urllib.parse import parse_qs, unquote, urlsplit
+import requests
+from bs4 import BeautifulSoup
+sys.path.insert(0, os.path.abspath("claude/worker"))
+from collectors import extract_page, fetch_html, make_session, source_kind, clean_url
+
+BASE = os.environ["KF_BASE_URL"].rstrip("/") + "/api/seed/"
+KEY = os.environ["AI_WRITE_KEY"]
+TIMEOUT = 18
+MAX_LINKS = 120
+SKIP_HOSTS = ("google.", "bing.com", "duckduckgo.com", "facebook.com", "instagram.com", "youtube.com", "tiktok.com", "x.com", "twitter.com", "wikipedia.org")
+
+class Reporter:
+    def __init__(self, session, job_id):
+        self.session, self.job_id, self.pending = session, job_id, []
+    def log(self, message, level="info"):
+        print(message, flush=True)
+        self.pending.append({"level": level, "message": message[:3500]})
+        if len(self.pending) >= 8: self.flush()
+    def flush(self):
+        if self.pending:
+            batch, self.pending = self.pending, []
+            api(self.session, "POST", "log", {"job_id": self.job_id, "logs": batch})
+    def finish(self): self.flush()
+
+def api(session, method, path, payload=None):
+    response = session.request(method, BASE + path, headers={"X-AI-Key": KEY}, json=payload, timeout=30)
+    if response.status_code >= 400:
+        raise RuntimeError(f"seed API {path}: HTTP {response.status_code}: {response.text[:300]}")
+    return response.json()
+
+def search(query, session, reporter):
+    engines = (
+        ("Google", "https://www.google.com/search", {"q": query, "num": 10, "filter": "0"}),
+        ("Bing", "https://www.bing.com/search", {"q": query, "count": 10}),
+        ("DuckDuckGo", "https://html.duckduckgo.com/html/", {"q": query}),
+    )
+    found = []
+    for name, endpoint, params in engines:
+        try:
+            r = session.get(endpoint, params=params, timeout=TIMEOUT, headers={"Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.7"})
+            html = r.text[:2_000_000]
+            soup = BeautifulSoup(html, "html.parser")
+            title = soup.title.get_text(" ", strip=True) if soup.title else ""
+            blocked = r.status_code in (202, 403, 429) or any(
+                word in (title + " " + html[:5000]).casefold()
+                for word in ("captcha", "unusual traffic", "robot check", "verify you are human")
+            )
+            links = []
+            if not blocked and r.status_code == 200:
+                for a in soup.select("a[href]"):
+                    href = unquote(a.get("href", ""))
+                    if "duckduckgo.com/l/?" in href:
+                        href = parse_qs(urlsplit(href).query).get("uddg", [""])[0]
+                    elif href.startswith("/url?"):
+                        href = parse_qs(urlsplit(href).query).get("q", [""])[0]
+                    url = clean_url(href)
+                    host = (urlsplit(url).hostname or "").lower()
+                    if url and not any(host == x or host.endswith("." + x) for x in SKIP_HOSTS):
+                        links.append(url)
+            reporter.log(f"SEARCH {name}: HTTP {r.status_code}, {len(html)} bytes, title={title[:90]!r}, links={len(links)}, blocked={blocked}",
+                         "warning" if blocked or not links else "info")
+            found.extend(links)
+            time.sleep(0.35)
+        except requests.RequestException as exc:
+            reporter.log(f"SEARCH {name}: network error: {str(exc)[:180]}", "warning")
+    return list(dict.fromkeys(found))
+
+def run_job(session, job):
+    job_id = int(job["id"])
+    band = {"name": job["band_name"], "country": job.get("country_code") or ""}
+    year_from, year_to = int(job["year_from"]), int(job["year_to"])
+    report = Reporter(session, job_id)
+    report.log(f"Python worker převzal úlohu #{job_id}: {band['name']} · {year_from}–{year_to}")
+    queries = [f'"{band["name"]}" {phrase} {year}'
+               for year in range(year_from, year_to + 1)
+               for phrase in ("koncert", "koncerty", "festival", "turné", "tour", "gigs", "live", "concert")]
+    urls, queried = [], 0
+    for query in queries:
+        report.log("Hledám: " + query)
+        for url in search(query, session, report):
+            if url not in urls: urls.append(url)
+        queried += 1
+        if len(urls) >= MAX_LINKS: break
+    report.log(f"Vyhledávání dokončeno: {queried} dotazů, {len(urls)} unikátních stránek.")
+    candidates, pages, seen_events = [], 0, set()
+    for index, url in enumerate(urls[:MAX_LINKS], 1):
+        html, status = fetch_html(session, url)
+        pages += 1
+        report.log(f"PAGE {index}/{min(len(urls), MAX_LINKS)} status={status} bytes={len(html)} {url}",
+                   "info" if html else "warning")
+        if not html: continue
+        kind = source_kind(url)
+        try: items = extract_page(kind, html, url, band)
+        except Exception as exc:
+            report.log(f"EXTRACT ERROR {url}: {str(exc)[:200]}", "warning")
+            continue
+        report.log(f"EXTRACT {kind}: {len(items)} event(s) from {url}")
+        for item in items:
+            ev = item.get("event") or {}
+            dt = str(ev.get("date_from", ""))
+            if not dt or not (str(year_from) <= dt[:4] <= str(year_to)): continue
+            key = (ev.get("name", "").casefold(), dt, ev.get("city", "").casefold())
+            if key not in seen_events:
+                seen_events.add(key)
+                item["source_url"] = item.get("source_url") or url
+                candidates.append(item)
+        time.sleep(0.2)
+    sent, errors = 0, 0
+    for item in candidates:
+        try:
+            result = api(session, "POST", "result", {"job_id": job_id, "item": item})
+            if result.get("ok"): sent += 1
+        except Exception as exc:
+            errors += 1
+            report.log(f"RESULT ERROR {item.get('event', {}).get('name', '')}: {str(exc)[:220]}", "error")
+    stats = {"queries": queried, "pages": pages, "events": sent, "verified": 0}
+    report.log(f"SUMMARY: queries={queried}, pages={pages}, extracted={len(candidates)}, saved={sent}, errors={errors}")
+    report.finish()
+    api(session, "POST", "done", {"job_id": job_id, "status": "completed" if errors == 0 else "error",
+                                  "stats": stats, "error": f"{errors} result errors" if errors else None})
+    return stats
+
+def main():
+    session = make_session()
+    job = api(session, "GET", "next").get("job")
+    if not job:
+        print("SEED QUEUE EMPTY")
+        return
+    try: run_job(session, job)
+    except Exception as exc:
+        try:
+            api(session, "POST", "log", {"job_id": int(job["id"]), "logs": [{"level": "error", "message": "Worker fatal error: " + str(exc)[:3500]}]})
+            api(session, "POST", "done", {"job_id": int(job["id"]), "status": "error", "error": str(exc)[:3500]})
+        finally: raise
+
+if __name__ == "__main__": main()
