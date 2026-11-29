@@ -384,7 +384,7 @@ function ai_queue_file(): string
 }
 
 /** Přidá kapelu do fronty. Kapely mimo crawl_countries se do fronty nedávají. */
-function ai_queue_add(string $name, string $country, bool $force = false): array
+function ai_queue_add(string $name, string $country, bool $force = false, int $yearFrom = 2007, int $yearTo = 0, int $jobId = 0): array
 {
     $name = ai_str($name, 120);
     $country = strtoupper(ai_str($country, 2));
@@ -395,7 +395,8 @@ function ai_queue_add(string $name, string $country, bool $force = false): array
         return ['added' => false, 'reason' => 'foreign'];
     }
     $max = (int)cfg('ai_import.queue_max', 3000);
-    return json_locked(ai_queue_file(), static function (array &$d) use ($name, $country, $max, $force): array {
+    if ($yearTo < 1) { $yearTo = (int)date('Y'); }
+    return json_locked(ai_queue_file(), static function (array &$d) use ($name, $country, $max, $force, $yearFrom, $yearTo, $jobId): array {
         $d['items'] = $d['items'] ?? [];
         foreach ($d['items'] as $k => $it) {
             if (mb_strtolower((string)$it['name']) === mb_strtolower($name) && ($it['country'] === $country || $it['country'] === '' || $country === '')) {
@@ -403,11 +404,17 @@ function ai_queue_add(string $name, string $country, bool $force = false): array
                     $d['items'][$k]['country'] = $country;
                 }
                 if ($force) {
+                    if (($it['status'] ?? '') === 'doing') {
+                        return ['added' => false, 'reason' => 'busy', 'status' => 'doing'];
+                    }
                     $d['items'][$k]['status'] = 'todo';
                     $d['items'][$k]['progress'] = new stdClass();
                     $d['items'][$k]['updated'] = time();
                     $d['items'][$k]['tries'] = 0;
-                    return ['added' => false, 'reason' => 'requeued', 'status' => 'todo'];
+                    $d['items'][$k]['years_from'] = $yearFrom;
+                    $d['items'][$k]['years_to'] = $yearTo;
+                    $d['items'][$k]['job_id'] = $jobId;
+                    return ['added' => true, 'reason' => 'requeued', 'status' => 'todo'];
                 }
                 return ['added' => false, 'reason' => 'known', 'status' => $it['status']];
             }
@@ -415,7 +422,7 @@ function ai_queue_add(string $name, string $country, bool $force = false): array
         if (count($d['items']) >= $max) {
             return ['added' => false, 'reason' => 'queue_full'];
         }
-        $d['items'][] = ['name' => $name, 'country' => $country, 'status' => 'todo', 'progress' => new stdClass(), 'updated' => time(), 'tries' => 0];
+        $d['items'][] = ['name' => $name, 'country' => $country, 'status' => 'todo', 'progress' => new stdClass(), 'updated' => time(), 'tries' => 0, 'years_from' => $yearFrom, 'years_to' => $yearTo, 'job_id' => $jobId];
         return ['added' => true];
     });
 }
@@ -433,20 +440,20 @@ function ai_queue_next(): array
                 $d['items'][$k]['status'] = 'doing';
                 $d['items'][$k]['updated'] = $now;
                 $d['items'][$k]['tries'] = (int)$it['tries'] + 1;
-                return ['band' => ['name' => $it['name'], 'country' => $it['country'], 'progress' => $it['progress']]];
+                return ['band' => ['name' => $it['name'], 'country' => $it['country'], 'progress' => $it['progress'], 'years_from' => (int)($it['years_from'] ?? 2007), 'years_to' => (int)($it['years_to'] ?? date('Y')), 'job_id' => (int)($it['job_id'] ?? 0)]];
             }
         }
         return ['band' => null];
     });
 }
 
-function ai_queue_update(string $name, string $country, string $status, array $progress): array
+function ai_queue_update(string $name, string $country, string $status, array $progress, int $jobId = 0): array
 {
     if (!in_array($status, ['todo', 'done', 'failed'], true)) {
         return ['ok' => false];
     }
     $country = strtoupper($country);
-    return json_locked(ai_queue_file(), static function (array &$d) use ($name, $country, $status, $progress): array {
+    return json_locked(ai_queue_file(), static function (array &$d) use ($name, $country, $status, $progress, $jobId): array {
         foreach (($d['items'] ?? []) as $k => $it) {
             if (mb_strtolower((string)$it['name']) === mb_strtolower($name) && ($it['country'] === $country || $country === '')) {
                 $d['items'][$k]['status'] = $status;
@@ -454,6 +461,27 @@ function ai_queue_update(string $name, string $country, string $status, array $p
                 $d['items'][$k]['updated'] = time();
                 if ($status === 'done') {
                     $d['items'][$k]['tries'] = 0;
+                }
+                $storedJobId = $jobId > 0 ? $jobId : (int)($it['job_id'] ?? 0);
+                if ($storedJobId > 0 && function_exists('seed_table_exists') && seed_table_exists('seed_jobs')) {
+                    $jobStatus = $status === 'done' ? 'completed' : ($status === 'failed' ? 'error' : 'queued');
+                    $finished = in_array($status, ['done', 'failed'], true) ? time() : null;
+                    q(
+                        'UPDATE ' . seed_table('seed_jobs') . '
+                         SET status = ?, search_iterations = ?, pages_visited = ?, events_found = ?, events_verified = ?,
+                             error_message = ?, finished_at = ?
+                         WHERE id = ?',
+                        [
+                            $jobStatus,
+                            (int)($progress['search_queries'] ?? 0),
+                            (int)($progress['fetched_pages'] ?? 0),
+                            (int)($progress['events_merged'] ?? 0),
+                            (int)($progress['events_verified'] ?? 0),
+                            isset($progress['last_error']) ? mb_substr((string)$progress['last_error'], 0, 4000) : null,
+                            $finished,
+                            $storedJobId,
+                        ]
+                    );
                 }
                 return ['ok' => true];
             }
