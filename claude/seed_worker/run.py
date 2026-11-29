@@ -193,8 +193,13 @@ def run_job(session, job):
             else:
                 if url not in current["_source_urls"]:
                     current["_source_urls"].append(url)
-                if item.get("venue") and not current.get("venue"):
-                    current["venue"] = item["venue"]
+                if item.get("venue"):
+                    if not current.get("venue"):
+                        current["venue"] = item["venue"]
+                    else:
+                        for field, value in item["venue"].items():
+                            if value not in (None, "") and current["venue"].get(field) in (None, ""):
+                                current["venue"][field] = value
                 known_bands = {str(b.get("name", "")).casefold() for b in current.get("bands", []) if isinstance(b, dict)}
                 for performer in item.get("bands", []):
                     if isinstance(performer, dict) and performer.get("name", "").casefold() not in known_bands:
