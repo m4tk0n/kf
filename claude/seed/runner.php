@@ -282,6 +282,7 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
     $cityId = $city !== '' ? seed_live_city($job, $city, $iso) : 0;
     $venueId = 0;
     if ($venueName !== '') {
+        $matchedId = null;
         $v = q('SELECT id FROM ' . seed_table('seed_venues') . ' WHERE name_normalized=? AND city <=> ? AND country_code <=> ? ORDER BY id LIMIT 1',
             [seed_live_norm($venueName), $city ?: null, $iso])->fetchColumn();
         if ($v !== false) {
@@ -295,8 +296,9 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
                 $matches = q(
                     'SELECT v.id FROM ' . tbl('venues') . ' v
                      JOIN ' . tbl('cities') . ' c ON c.id=v.city_id
-                     WHERE v.name=? AND c.name=? ORDER BY v.id LIMIT 2',
-                    [$venueName, $city]
+                     JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
+                     WHERE v.name=? AND c.name=? AND co.iso2=? ORDER BY v.id LIMIT 2',
+                    [$venueName, $city, $iso]
                 )->fetchAll();
                 $matchedId = count($matches) === 1 ? (int)$matches[0]['id'] : null;
             }
