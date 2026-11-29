@@ -1,6 +1,7 @@
 // js/month-calendar.js
 const SMENARAM_TODAY_IMAGE_URL = new URL('../images/todayblue.png', document.currentScript.src).href;
 async function renderCalendar() {
+    const renderingRacesMode = isRacesMode;
     const year = currentDate.getFullYear();
     const month = currentDate.getMonth();
     const todayStr = formatDate(new Date());
@@ -41,6 +42,9 @@ async function renderCalendar() {
             return;
         }
     }
+
+    // Ignoruj výsledek staršího načítání, pokud uživatel mezitím přepnul režim.
+    if (renderingRacesMode !== isRacesMode) return;
 
     let iteratorDate = new Date(startDate);
 
