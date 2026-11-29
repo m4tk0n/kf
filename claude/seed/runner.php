@@ -224,7 +224,7 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
         if (!filter_var($official,FILTER_VALIDATE_URL)) $official=$url;
         q('INSERT INTO ' . seed_table('seed_events') . ' (job_id,name,event_type,date_from,date_to,country_code,city,venue_id,description,official_url,confidence,status,created_at)
           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)',
-          [$job,mb_substr($name,0,255),'concert',$from,$to,$country,$city ? mb_substr($city,0,150) : null,$venueId ?: null,
+          [$job,mb_substr($name,0,255),(str_contains(strtolower((string)($ev['@type'] ?? '')),'festival') ? 'festival' : 'concert'),$from,$to,$country,$city ? mb_substr($city,0,150) : null,$venueId ?: null,
            $desc ? mb_substr($desc,0,5000) : null,mb_substr($official,0,1000),0.65,'pending',time()]);
         $eventId=(int)db()->lastInsertId(); seed_live_log($job,'success','DB: uložena akce #'.$eventId.' – '.$from.' – '.$name);
     }
