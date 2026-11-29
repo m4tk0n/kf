@@ -22,6 +22,6 @@
   <textarea class="seed-test-output" id="seed-test-output" readonly aria-label="Výsledek vyhledávání" placeholder="Výsledek vyhledávání se zobrazí zde."></textarea>
   <div class="seed-test-bottom">
     <span id="seed-test-status" role="status" aria-live="polite"></span>
-    <button class="btn" type="button" id="seed-test-stop" disabled>Ukončit běh</button>
+    <div class="inline"><button class="btn" type="button" id="seed-test-copy">Kopírovat</button><button class="btn" type="button" id="seed-test-stop" disabled>Ukončit běh</button></div>
   </div>
 </section>
