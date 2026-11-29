@@ -477,12 +477,30 @@ function route_seed_process(): never
     if (!$job) { http_response_code(404); echo json_encode(['error' => 'Úloha nebyla nalezena.']); exit; }
     $logs = q('SELECT id,level,message,created_at FROM ' . seed_table('seed_logs') . ' WHERE job_id=? ORDER BY id DESC LIMIT 100', [$jobId])->fetchAll();
     $total = max(1, ((int)$job['id'] > 0 ? 8 * (((int)(q('SELECT year_to-year_from+1 FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn()) ?: 1)) : 8));
-    $done = in_array($job['status'], ['completed','error'], true);
+    $done = in_array($job['status'], ['completed','error','cancelled'], true);
     echo json_encode(['done'=>$done,'status'=>$job['status'],'busy'=>$job['status']==='running',
         'queries_done'=>(int)$job['search_iterations'],'queries_total'=>$total,'pages'=>(int)$job['pages_visited'],
         'events'=>(int)$job['events_found'],'message'=>$job['error_message'] ?: 'Čeká se na Python worker nebo probíhá sběr.',
         'logs'=>array_reverse($logs)], JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
     exit;
+}
+
+/** Ruční ukončení aktivní seed úlohy správcem. */
+function route_seed_stop_post(): never
+{
+    seed_admin_guard();
+    $jobId = max(1, (int)post_str('id', 20));
+    if (!seed_table_exists('seed_jobs') || !seed_table_exists('seed_logs')) {
+        redirect('seed/log?id=' . $jobId);
+    }
+    $job = q('SELECT id,status FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetch();
+    if (!$job) redirect('seed/log');
+    if (in_array((string)$job['status'], ['queued', 'running'], true)) {
+        q("UPDATE " . seed_table('seed_jobs') . " SET status='cancelled',error_message=?,finished_at=? WHERE id=? AND status IN ('queued','running')",
+            ['Ukončeno správcem.', time(), $jobId]);
+        seed_live_log($jobId, 'warning', 'Běh byl ručně ukončen správcem.');
+    }
+    redirect('seed/log?id=' . $jobId);
 }
 
 /** Jednotný vstup do soukromých seed nástrojů. */
