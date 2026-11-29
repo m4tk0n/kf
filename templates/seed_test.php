@@ -19,7 +19,7 @@
       <label><input type="radio" name="source" value="festivaly"> festivaly.eu</label>
     </fieldset>
     <div class="seed-test-query-row">
-      <input type="search" name="query" id="seed-test-query" maxlength="250" placeholder="Co chceš hledat?" autocomplete="off" required>
+      <input type="search" name="query" id="seed-test-query" maxlength="250" placeholder="Co chceš hledat?" autocomplete="off">
       <button class="btn" type="submit" id="seed-test-submit">Odeslat dotaz</button>
     </div>
   </form>
