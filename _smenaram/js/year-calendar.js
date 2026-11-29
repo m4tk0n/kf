@@ -19,11 +19,9 @@ function turnOffEditMode() {
 function toggleYearlyView() {
     const monthlyView = document.getElementById('monthly-view');
     const yearlyView = document.getElementById('yearly-view');
-    const racesView = document.getElementById('races-view');
     const checkBtn = document.getElementById('check-btn');
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
-    const racesBtn = document.getElementById('races-btn');
 
     const opening = yearlyView?.classList.contains('hidden');
 
@@ -38,10 +36,8 @@ function toggleYearlyView() {
         pencilBtn?.classList.add('disabled');
 
         monthlyView?.classList.add('hidden');
-        racesView?.classList.add('hidden');
         yearlyView?.classList.remove('hidden');
         menuBtn?.classList.add('active');
-        racesBtn?.classList.remove('active');
         renderYearlyOverview();
         return;
     }
@@ -50,10 +46,8 @@ function toggleYearlyView() {
     checkBtn?.classList.remove('disabled');
     pencilBtn?.classList.remove('disabled');
     yearlyView?.classList.add('hidden');
-    racesView?.classList.add('hidden');
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
-    racesBtn?.classList.remove('active');
     renderCalendar();
 }
 
