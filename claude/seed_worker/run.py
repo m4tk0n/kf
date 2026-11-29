@@ -61,8 +61,21 @@ def search(query, session, reporter):
                         href = parse_qs(urlsplit(href).query).get("uddg", [""])[0]
                     elif href.startswith("/url?"):
                         href = parse_qs(urlsplit(href).query).get("q", [""])[0]
-                    url = clean_url(href)
-                    host = (urlsplit(url).hostname or "").lower()
+                    url = clean_url(href, endpoint)
+                    parsed = urlsplit(url)
+                    host = (parsed.hostname or "").lower()
+                    if host.endswith("bing.com") and parsed.path.endswith("/ck/a"):
+                        token = parse_qs(parsed.query).get("u", [""])[0]
+                        if token.startswith("a1"):
+                            try:
+                                raw = token[2:]
+                                raw += "=" * (-len(raw) % 4)
+                                token = base64.urlsafe_b64decode(raw).decode("utf-8", errors="ignore")
+                            except Exception:
+                                token = ""
+                        if token.startswith(("http://", "https://")):
+                            url = clean_url(token)
+                            host = (urlsplit(url).hostname or "").lower()
                     if url and not any(host == x or host.endswith("." + x) for x in SKIP_HOSTS):
                         links.append(url)
             reporter.log(f"SEARCH {name}: HTTP {r.status_code}, {len(html)} bytes, title={title[:90]!r}, links={len(links)}, blocked={blocked}",
