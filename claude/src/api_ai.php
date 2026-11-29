@@ -110,7 +110,8 @@ function api_ai_handle(string $sub): never
         $d = $body();
         json_out(ai_queue_update(
             (string)($d['name'] ?? ''), (string)($d['country'] ?? ''),
-            (string)($d['status'] ?? ''), is_array($d['progress'] ?? null) ? $d['progress'] : []
+            (string)($d['status'] ?? ''), is_array($d['progress'] ?? null) ? $d['progress'] : [],
+            (int)($d['job_id'] ?? 0)
         ));
     }
     if ($sub === 'import' && $method === 'POST') {
