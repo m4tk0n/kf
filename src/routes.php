@@ -340,3 +340,32 @@ function route_db(): never
     }
     page(t('menu.db'), 'db');
 }
+
+
+/** Historie výzkumných seed úloh je dostupná pouze skutečnému uživateli ID 2. */
+function route_seed_history(): never
+{
+    require_login();
+    $u = auth_real_resolve();
+    if ($u === null || (int)$u['id'] !== 2) {
+        security_log('forbidden', ['action' => 'seed_history']);
+        abort(403, 'Přístup odepřen');
+    }
+
+    $table = (string)cfg('db.prefix') . 'seed_jobs';
+    $exists = (int)q(
+        'SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ?',
+        [$table]
+    )->fetchColumn() > 0;
+
+    $jobs = [];
+    if ($exists) {
+        $jobs = q(
+            'SELECT id, band_name, year_from, year_to, country_code, status, search_iterations,
+                    pages_visited, events_found, events_verified, error_message, created_at, started_at, finished_at
+             FROM `' . str_replace('`', '``', $table) . '` ORDER BY id DESC LIMIT 100'
+        )->fetchAll();
+    }
+
+    page(t('menu.seed_history'), 'seed_history', ['jobs' => $jobs, 'table_exists' => $exists]);
+}

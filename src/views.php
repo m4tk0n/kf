@@ -56,6 +56,7 @@ function menu_items(?array $user): array
     $items = [];
     if ((int)$user['id'] === 2) {
         $items[] = ['label' => t('menu.db'), 'href' => url('db')];
+        $items[] = ['label' => t('menu.seed_history'), 'href' => url('seed/history')];
         $items[] = ['label' => t('menu.diagnostics'), 'href' => url('diagnostics')];
     }
     $items = array_merge($items, [

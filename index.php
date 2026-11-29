@@ -26,6 +26,7 @@ function kf_dispatch(): void
         'profile' => 'route_profile',
         'diagnostics' => 'route_diagnostics',
         'db' => 'route_db',
+        'seed/history' => 'route_seed_history',
         'diagnostics/log' => 'route_diagnostics_log',
         'debug/users' => 'route_debug_test_profiles',
         'filters' => 'route_filters',
