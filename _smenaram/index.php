@@ -90,17 +90,8 @@ function assetVersion($relativePath) {
                 <option value="virtual">Virtuál</option>
                 <option value="medaile">Garmin (🏅)</option>
             </select>
-            <select id="race-color" name="barva" aria-label="Barva" required>
-            <option value="#28a745"> </option>
-            <option value="#e53935">Červená</option>
-            <option value="#4090ff">Modrá</option>
-            <option value="#f57c00">Oranžová</option>
-            <option value="#8e44ad">Fialová</option>
-            <option value="#d81b60">Růžová</option>
-            <option value="#00acc1">Tyrkysová</option>
-            <option value="#607d8b">Šedá</option>
-            <option value="#d6a400">Zlatá</option>
-            </select>
+            <input type="hidden" id="race-color" name="barva" value="#4090ff">
+            <button type="button" id="race-color-trigger" class="race-color-trigger" aria-label="Vybrat barvu"></button>
         </div>
         <label for="race-date-from">Datum</label>
         <div class="race-date-row">
@@ -119,6 +110,21 @@ function assetVersion($relativePath) {
             <button type="submit" class="race-save-btn">Uložit</button>
         </div>
     </form>
+</div>
+
+<div id="race-color-modal" class="modal-overlay hidden">
+    <div class="modal-content race-color-modal-content" role="dialog" aria-modal="true" aria-label="Výběr barvy">
+        <div class="race-color-grid">
+            <button type="button" class="race-color-option" data-color="#e53935" style="--swatch-color:#e53935" aria-label="Červená"></button>
+            <button type="button" class="race-color-option" data-color="#4090ff" style="--swatch-color:#4090ff" aria-label="Modrá"></button>
+            <button type="button" class="race-color-option" data-color="#f57c00" style="--swatch-color:#f57c00" aria-label="Oranžová"></button>
+            <button type="button" class="race-color-option" data-color="#8e44ad" style="--swatch-color:#8e44ad" aria-label="Fialová"></button>
+            <button type="button" class="race-color-option" data-color="#d81b60" style="--swatch-color:#d81b60" aria-label="Růžová"></button>
+            <button type="button" class="race-color-option" data-color="#00acc1" style="--swatch-color:#00acc1" aria-label="Tyrkysová"></button>
+            <button type="button" class="race-color-option" data-color="#607d8b" style="--swatch-color:#607d8b" aria-label="Šedá"></button>
+            <button type="button" class="race-color-option" data-color="#d6a400" style="--swatch-color:#d6a400" aria-label="Zlatá"></button>
+        </div>
+    </div>
 </div>
 
 <!-- Načtení skriptů -->
