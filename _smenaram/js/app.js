@@ -160,7 +160,7 @@ function changeYear(delta) {
     else renderYearlyOverview();
 }
 
-async async function renderRacesOverview() {
+async function renderRacesOverview() {
     const yearDisplay = document.getElementById('races-year-display');
     const container = document.getElementById('races-container');
     if (!container) return;
