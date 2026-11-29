@@ -50,7 +50,7 @@ function seed_live_search(string $query): array
             $xp = new DOMXPath($dom);
             foreach ($xp->query('//a[@href]') ?: [] as $link) $hrefs[] = (string)$link->getAttribute('href');
         }
-        if ($html !== '' && !$hrefs && preg_match_all("~<a\\\\b[^>]*\\\\bhref\\\\s*=\\\\s*(['\\\"])(.*?)\\\\1[^>]*>~is", $html, $matches)) {
+        if ($html !== '' && !$hrefs && preg_match_all("~<a\\b[^>]*\\bhref\\s*=\\s*(['\\\"])(.*?)\\1[^>]*>~is", $html, $matches)) {
             $hrefs = $matches[2];
         }
         foreach ($hrefs as $href) {
