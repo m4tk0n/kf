@@ -2,6 +2,7 @@
 """Autonomous K&F research agent powered by Gemini function calling."""
 from __future__ import annotations
 
+import base64
 import ipaddress
 import json
 import os
@@ -9,7 +10,7 @@ import re
 import socket
 import time
 from datetime import date
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit, urlunsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -205,7 +206,21 @@ def search_web(query, limit=8):
                 elif href.startswith("/url?"):
                     from urllib.parse import parse_qs
                     href = parse_qs(urlsplit(href).query).get("q", [""])[0]
-                url = canonical_url(href, endpoint)
+                raw_parts = urlsplit(href)
+                raw_host = (raw_parts.hostname or "").lower()
+                if raw_host.endswith("google.com") and raw_parts.path == "/url":
+                    href = parse_qs(raw_parts.query).get("q", parse_qs(raw_parts.query).get("url", [""]))[0]
+                elif raw_host.endswith("bing.com") and raw_parts.path.endswith("/ck/a"):
+                    token = parse_qs(raw_parts.query).get("u", [""])[0]
+                    if token.startswith("a1"):
+                        try:
+                            encoded = token[2:] + "=" * (-len(token[2:]) % 4)
+                            token = base64.urlsafe_b64decode(encoded).decode("utf-8", errors="ignore")
+                        except Exception:
+                            token = ""
+                    if token.startswith(("http://", "https://")):
+                        href = token
+                url = canonical_url(unquote(href), endpoint)
                 host = domain_of(url) if url else ""
                 if not url or not host or any(host == x or host.endswith("." + x) for x in SKIP_HOSTS):
                     continue
@@ -285,6 +300,14 @@ def safe_read_page(url):
         html = b"".join(chunks).decode(response.encoding or "utf-8", errors="replace")
         soup = BeautifulSoup(html, "html.parser")
         title = soup.title.get_text(" ", strip=True)[:450] if soup.title else ""
+        page_links = []
+        for anchor in soup.select("a[href]"):
+            href = canonical_url(anchor.get("href", ""), current)
+            label = re.sub(r"\\s+", " ", anchor.get_text(" ", strip=True)).strip()[:180]
+            if href and label and domain_of(href) not in SKIP_HOSTS:
+                page_links.append({"title": label, "url": href})
+            if len(page_links) >= 35:
+                break
         for node in soup.select("script,style,noscript,svg,header,footer,nav,form"):
             node.decompose()
         text = re.sub(r"\n{3,}", "\n\n", soup.get_text("\n", strip=True))
@@ -310,6 +333,7 @@ def safe_read_page(url):
             "url": current, "title": title, "http_status": status,
             "domain": domain_of(current), "text": text,
             "structured_events": structured,
+            "links": page_links,
             "excerpt": text[:1400]
         }
     except requests.RequestException as exc:

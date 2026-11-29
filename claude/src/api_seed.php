@@ -147,7 +147,7 @@ function api_seed_handle(string $sub): never
         $schema = [
             '@type' => (($ev['type'] ?? 'concert') === 'festival' ? 'Festival' : 'MusicEvent'),
             'name' => $title,
-            'startDate' => (string)($ev['date_from'] ?? ''),
+            'startDate' => (string)($ev['date_from'] ?? '') . (preg_match('/^\\d{1,2}:\\d{2}$/', (string)($ev['time_start'] ?? '')) ? 'T' . (string)$ev['time_start'] : ''),
             'endDate' => (string)($ev['date_to'] ?? $ev['date_from'] ?? ''),
             'url' => (string)($ev['www'] ?? $url),
             'description' => (string)($ev['description'] ?? ''),
