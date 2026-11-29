@@ -10,6 +10,7 @@ on:
       - "claude/seed/runner.php"
       - "claude/bootstrap.php"
       - "claude/index.php"
+      - ".github/workflows/kf-seed-worker.yml"
   workflow_dispatch:
   schedule:
     - cron: "*/5 * * * *"
