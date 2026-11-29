@@ -136,8 +136,19 @@ function api_seed_handle(string $sub): never
             'url' => (string)($ev['www'] ?? $url),
             'description' => (string)($ev['description'] ?? ''),
             'location' => $location,
-            'performer' => [['name' => (string)($jobBand = q('SELECT band_name FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn())]],
+            'performer' => [],
         ];
+        $jobBand = (string)q('SELECT band_name FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn();
+        foreach ((array)($item['bands'] ?? []) as $performer) {
+            $performerName = is_array($performer)
+                ? trim((string)($performer['name'] ?? ''))
+                : (is_string($performer) ? trim($performer) : '');
+            if ($performerName !== '') $schema['performer'][] = ['name' => $performerName];
+        }
+        $performerNames = array_map(static fn(array $p): string => mb_strtolower($p['name']), $schema['performer']);
+        if ($jobBand !== '' && !in_array(mb_strtolower($jobBand), $performerNames, true)) {
+            $schema['performer'][] = ['name' => $jobBand];
+        }
         $ok = seed_live_save_event($jobId, $sourceId, $schema, $url, (string)$jobBand, (string)($ev['country_iso2'] ?? ''), 1900, 2099);
         if ($ok) q('UPDATE ' . seed_table('seed_jobs') . ' SET events_found=events_found+1 WHERE id=?', [$jobId]);
         json_out(['ok' => $ok, 'source_id' => $sourceId]);
