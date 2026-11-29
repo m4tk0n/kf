@@ -250,6 +250,7 @@ function toggleRacesView() {
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
     racesBtn?.classList.toggle('active', isRacesMode);
+    if (racesBtn) racesBtn.textContent = isRacesMode ? '🏃🏼‍♀️' : '🧘🏼‍♀️';
 
     checkBtn?.classList.remove('disabled');
     pencilBtn?.classList.remove('disabled');
