@@ -105,8 +105,8 @@ def process_band(session: requests.Session, band: dict, cfg: dict, max_pages: in
     print(f"\n=== BAND {name} ({band.get('country', '')}) ===")
     profiles, search_stats = discover_profile_urls(session, name)
     print(f"DISCOVERY: profiles={len(profiles)} stats={search_stats}")
-    year_from = int(cfg.get("years_from", 2007))
-    year_to = min(int(cfg.get("years_to", date.today().year)), date.today().year)
+    year_from = int(band.get("years_from") or cfg.get("years_from", 2007))
+    year_to = min(int(band.get("years_to") or cfg.get("years_to", date.today().year)), date.today().year)
     pages = source_pages(profiles, year_from, year_to)
     # Generic search results are still inspected, but source-specific archives go first.
     pages.sort(key=lambda x: {"bandzone": 0, "darkzin": 1, "festivaly": 2, "generic": 3}.get(x[0], 4))
@@ -153,6 +153,7 @@ def process_band(session: requests.Session, band: dict, cfg: dict, max_pages: in
         "profiles_found": len(profiles), "search_queries": search_stats["queries"],
         "source_pages": len(pages), "fetched_pages": fetched,
         "events_extracted": len(candidates), "events_merged": len(merged),
+        "events_verified": sum(1 for item in merged if item.get("verified")),
         "events_sent": imported, "pending": pending, "import_errors": errors,
         "failed_pages": failed[:20], "engine_blocked": search_stats["engine_blocked"],
         "years_from": year_from, "years_to": year_to,
@@ -168,6 +169,7 @@ def process_band(session: requests.Session, band: dict, cfg: dict, max_pages: in
         progress["last_error"] = "Some event imports failed."
     api(session, "POST", "queue/done", {
         "name": name, "country": band.get("country", ""), "status": status, "progress": progress,
+        "job_id": int(band.get("job_id") or 0),
     })
     print(f"SUMMARY {name}: {json.dumps(progress, ensure_ascii=False)}")
     return progress
@@ -267,6 +269,7 @@ def main():
                 api(session, "POST", "queue/done", {
                     "name": band["name"], "country": band.get("country", ""),
                     "status": "todo", "progress": {"last_error": str(exc)[:300]},
+                    "job_id": int(band.get("job_id") or 0),
                 })
             except Exception as queue_exc:
                 print(f"QUEUE UPDATE ERROR: {queue_exc}", file=sys.stderr)
