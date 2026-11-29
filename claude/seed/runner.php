@@ -341,15 +341,23 @@ function seed_process_step(int $jobId): never
             $s['band']=seed_live_band($jobId,$name,$country);
             if ($matched) q('UPDATE '.seed_table('seed_bands').' SET matched_band_id=? WHERE id=?',[$matched,$s['band']]);
             seed_live_log($jobId,'info','Začátek procházení '.$name.' · roky '.$yf.'–'.$yt);
+            foreach (['https://www.bing.com/','https://html.duckduckgo.com/html/','https://www.google.com/','https://bandzone.cz/'] as $probe) {
+                [$pb,$pc]=seed_live_fetch($probe,3);
+                seed_live_log($jobId,$pc>=200&&$pc<400?'info':'warning','Test spojení '.$probe.' → HTTP '.$pc.', '.strlen($pb).' B');
+            }
         }
-        $message='';
+        $message=''; $abort='';
         if (!$s['urls'] && $s['qi']<count($queries)) {
             $query=$queries[$s['qi']++]; seed_live_log($jobId,'info','Hledám: '.$query);
             [$links,$searchStats]=seed_live_search($query);
             foreach($links as $u) {
                 if(empty($s['seen'][$u]) && !in_array($u,$s['urls'],true)) $s['urls'][]=$u;
             }
+            $s['empty']=$links ? 0 : (int)($s['empty'] ?? 0)+1;
             $message='Vyhledávače: '.$searchStats.'. Celkem unikátních odkazů: '.count($links);
+            if ((int)$s['empty']>=3 && !$s['seen'] && !$s['urls']) {
+                $abort='Vyhledávače nevrátily žádné odkazy ve 3 dotazech za sebou ('.$searchStats.'). Server nemá odchozí přístup, nebo vyhledávače jeho požadavky blokují.';
+            }
             q('UPDATE '.seed_table('seed_jobs').' SET search_iterations=?,started_at=COALESCE(started_at,?),status=? WHERE id=?',[$s['qi'],time(),'running',$jobId]);
             seed_live_log($jobId,'info',$message);
         } elseif ($s['urls']) {
@@ -367,12 +375,14 @@ function seed_process_step(int $jobId): never
             seed_live_log($jobId,'info','Strukturované události: '.$found);
             $message='Zpracována stránka: '.$url;
         }
-        $done=!$s['urls'] && $s['qi']>=count($queries);
-        q('UPDATE '.seed_table('seed_jobs').' SET search_state=?,status=?,finished_at=? WHERE id=?',
-          [json_encode($s,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES),$done?'completed':'running',$done?time():null,$jobId]);
-        if($done) seed_live_log($jobId,'success','Dokončeno. Stránek: '.count($s['seen']).', nalezených akcí: '.(int)$s['events'].'.');
+        $done=$abort!=='' || (!$s['urls'] && $s['qi']>=count($queries));
+        $final=$abort!=='' ? 'error' : 'completed';
+        q('UPDATE '.seed_table('seed_jobs').' SET search_state=?,status=?,error_message=?,finished_at=? WHERE id=?',
+          [json_encode($s,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES),$done?$final:'running',$abort!==''?$abort:null,$done?time():null,$jobId]);
+        if($abort!=='') { seed_live_log($jobId,'error',$abort); $message=$abort; }
+        elseif($done) seed_live_log($jobId,(int)$s['events']>0?'success':'warning','Dokončeno. Stránek: '.count($s['seen']).', nalezených akcí: '.(int)$s['events'].'.');
         $logs=q('SELECT id,level,message,created_at FROM '.seed_table('seed_logs').' WHERE job_id=? ORDER BY id DESC LIMIT 100',[$jobId])->fetchAll();
-        echo json_encode(['done'=>$done,'status'=>$done?'completed':'running','message'=>$message,'queries_done'=>$s['qi'],'queries_total'=>count($queries),
+        echo json_encode(['done'=>$done,'status'=>$done?$final:'running','message'=>$message,'queries_done'=>$s['qi'],'queries_total'=>count($queries),
           'pages'=>count($s['seen']),'events'=>$s['events'],'logs'=>array_reverse($logs)],JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
         exit;
     } catch(Throwable $e) {
