@@ -29,9 +29,9 @@ Toto je průběžný výzkumný/staging seed, nikoli hotový SQL import do produ
 
 ## Aktuální počty záznamů (29. 11. 2026)
 
-- Akce a festivaly / záznamy: 543
+- Akce a festivaly / záznamy: 547
 - Kapely: 491
-- Místa konání: 317 (291 CZ, 17 SK, 5 PL, 3 DE, 1 GB)
+- Místa konání: 319 (291 CZ, 17 SK, 5 PL, 3 DE, 3 GB)
 
 Počty jsou průběžné a mění se s pokračujícím výzkumem. Záznamy míst mají zatím často pouze lokalitu a název převzatý z programu; přesná adresa a identita prostoru nejsou automaticky považovány za ověřené.
 
@@ -40,6 +40,6 @@ Počty jsou průběžné a mění se s pokračujícím výzkumem. Záznamy míst
 
 - Polsko: Druid (Ruda Śląska), 2 Koła (Varšava), PDS Punkteon (Pobiedna), Ultra Chaos Piknik (Żelebsko), MOK (Czerwionka-Leszczyny).
 - Německo: L'86 (Finsterwalde), Underground Club (Eggenthal), Wunstock Festival (Wunsiedel).
-- Velká Británie: The Rock Bottom (Falkirk).
+- Velká Británie: The Rock Bottom (Falkirk), Cart & Horses (London), 100 Club (London).
 
 U části míst je zatím doložen název a účinkování kapely, ale nikoli přesná adresa nebo přesná identita festivalového areálu. Takové záznamy zůstávají označené odpovídající úrovní ověření a nejsou vydávány za plně ověřené provozovny.
