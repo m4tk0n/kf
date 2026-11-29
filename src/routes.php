@@ -469,6 +469,11 @@ function route_seed_run_post(): never
         )->fetch();
         if ($row) {
             $name = (string)$row['name'];
+            $pendingJson = json_read_file(json_bucket_rel('pending', $id));
+            $countryId = (int)($pendingJson['values']['country_id'] ?? 0);
+            if ($countryId > 0) {
+                $country = (string)(q('SELECT iso2 FROM ' . tbl('countries') . ' WHERE id = ?', [$countryId])->fetchColumn() ?: '');
+            }
         }
     } elseif ($id > 0 && $source === 'seed' && seed_table_exists('seed_bands')) {
         $row = q('SELECT name, country_code FROM ' . seed_table('seed_bands') . ' WHERE id = ?', [$id])->fetch();
