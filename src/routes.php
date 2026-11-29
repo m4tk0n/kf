@@ -469,8 +469,20 @@ function route_seed_run_post(): never
 /** Samostatný krátký krok seed procesu, volaný stránkou živého logu. */
 function route_seed_process(): never
 {
-    require_once KF_ROOT . '/claude/seed/runner.php';
-    seed_process_step(max(1,(int)($_GET['id']??0)));
+    seed_admin_guard();
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: no-store');
+    $jobId = max(1, (int)($_GET['id'] ?? 0));
+    $job = q('SELECT id,status,search_iterations,pages_visited,events_found,error_message FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetch();
+    if (!$job) { http_response_code(404); echo json_encode(['error' => 'Úloha nebyla nalezena.']); exit; }
+    $logs = q('SELECT id,level,message,created_at FROM ' . seed_table('seed_logs') . ' WHERE job_id=? ORDER BY id DESC LIMIT 100', [$jobId])->fetchAll();
+    $total = max(1, ((int)$job['id'] > 0 ? 8 * (((int)(q('SELECT year_to-year_from+1 FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn()) ?: 1)) : 8));
+    $done = in_array($job['status'], ['completed','error'], true);
+    echo json_encode(['done'=>$done,'status'=>$job['status'],'busy'=>$job['status']==='running',
+        'queries_done'=>(int)$job['search_iterations'],'queries_total'=>$total,'pages'=>(int)$job['pages_visited'],
+        'events'=>(int)$job['events_found'],'message'=>$job['error_message'] ?: 'Čeká se na Python worker nebo probíhá sběr.',
+        'logs'=>array_reverse($logs)], JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
+    exit;
 }
 
 /** Jednotný vstup do soukromých seed nástrojů. */
