@@ -33,13 +33,13 @@ async function loadShifts(start, end) {
 }
 
 // Uložení směn všech osob v jednom dotazu
-async function saveDayShifts(datum, osoba1, osoba2) {
+async function saveDayShifts(datum, osoba1, osoba2, osoba3) {
     try {
         const response = await fetch(SMENARAM_API_URL, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             cache: 'no-store',
-            body: JSON.stringify({ datum, osoba1, osoba2 })
+            body: JSON.stringify({ datum, osoba1, osoba2, osoba3 })
         });
 
         const text = await response.text();
