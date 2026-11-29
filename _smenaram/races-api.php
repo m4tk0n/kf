@@ -39,6 +39,10 @@ try {
     if (!$colorColumn) {
         $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN barva CHAR(7) NULL");
     }
+    $cityColumn = $pdo->query("SHOW COLUMNS FROM {$quotedTable} LIKE 'mesto'")->fetch();
+    if (!$cityColumn) {
+        $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN mesto VARCHAR(255) NULL");
+    }
     $dateToColumn = $pdo->query("SHOW COLUMNS FROM {$quotedTable} LIKE 'datum_do'")->fetch();
     if ($dateToColumn && strtoupper((string)($dateToColumn['Null'] ?? 'NO')) !== 'YES') {
         $pdo->exec("ALTER TABLE {$quotedTable} MODIFY datum_do DATE NULL");
@@ -54,7 +58,7 @@ try {
         }
 
         $stmt = $pdo->prepare(
-            "SELECT id, typ, nazev, popis, datum_od, datum_do, barva
+            "SELECT id, typ, nazev, popis, mesto, datum_od, datum_do, barva
              FROM {$quotedTable}
              WHERE datum_od <= :end_date AND COALESCE(datum_do, datum_od) >= :start_date
              ORDER BY datum_od, id"
@@ -125,6 +129,13 @@ try {
             }
 
             $description = trim((string)($input['popis'] ?? ''));
+            $city = trim((string)($input['mesto'] ?? ''));
+            if ($type !== 'zavod') {
+                $city = '';
+            }
+            if (mb_strlen($city) > 255) {
+                racesApiResponse(['status' => 'error', 'message' => 'Město může mít nejvýše 255 znaků.'], 400);
+            }
             $color = strtoupper((string)($input['barva'] ?? '#28A745'));
             if (!preg_match('/^#[0-9A-F]{6}$/', $color)) {
                 racesApiResponse(['status' => 'error', 'message' => 'Vyber platnou barvu.'], 400);
@@ -185,13 +196,14 @@ try {
 
             if ($id === null) {
                 $stmt = $pdo->prepare(
-                    "INSERT INTO {$quotedTable} (typ, nazev, popis, datum_od, datum_do, barva)
-                     VALUES (:typ, :nazev, :popis, :datum_od, :datum_do, :barva)"
+                    "INSERT INTO {$quotedTable} (typ, nazev, popis, mesto, datum_od, datum_do, barva)
+                     VALUES (:typ, :nazev, :popis, :mesto, :datum_od, :datum_do, :barva)"
                 );
                 $stmt->execute([
                     ':typ' => $type,
                     ':nazev' => $name,
                     ':popis' => $description === '' ? null : $description,
+                    ':mesto' => $city === '' ? null : $city,
                     ':datum_od' => $fromValue,
                     ':datum_do' => $toValue,
                     ':barva' => $color,
@@ -200,7 +212,7 @@ try {
             } else {
                 $stmt = $pdo->prepare(
                     "UPDATE {$quotedTable}
-                     SET typ = :typ, nazev = :nazev, popis = :popis, barva = :barva,
+                     SET typ = :typ, nazev = :nazev, popis = :popis, mesto = :mesto, barva = :barva,
                          datum_od = :datum_od, datum_do = :datum_do
                      WHERE id = :id"
                 );
@@ -208,6 +220,7 @@ try {
                     ':typ' => $type,
                     ':nazev' => $name,
                     ':popis' => $description === '' ? null : $description,
+                    ':mesto' => $city === '' ? null : $city,
                     ':datum_od' => $fromValue,
                     ':datum_do' => $toValue,
                     ':barva' => $color,
