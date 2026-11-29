@@ -24,6 +24,7 @@ $clearFilterSession = (string)($_GET['clear_filter_session'] ?? '') === '1';
 <script src="<?= e(asset('js/form-validation.js')) ?>" defer></script>
 <script src="<?= e(asset('js/filters.js')) ?>" defer></script>
 <script src="<?= e(asset('js/app.js')) ?>" defer></script>
+<?php if (($path ?? '') === 'seed/test'): ?><script src="<?= e(asset('js/seed-test.js')) ?>" defer></script><?php endif; ?>
 <?php if ($isList): ?>
 <script src="<?= e(asset('js/list.js')) ?>" defer></script>
 <script src="<?= e(asset('js/pager.js')) ?>" defer></script>
@@ -42,7 +43,7 @@ $clearFilterSession = (string)($_GET['clear_filter_session'] ?? '') === '1';
 <script src="<?= e(asset('js/lightbox.js')) ?>" defer></script>
 <?php endif; ?>
 </head>
-<body data-home-url="<?= e(url('')) ?>" data-back-label="<?= e(t('common.back')) ?>" data-filter-identity="<?= e($filterIdentity) ?>"<?= $clearFilterSession ? ' data-clear-filter-session="1"' : '' ?><?= $flash && !$sessionReplaced ? ' data-flash-text="' . e($flash) . '"' : '' ?>>
+<body<?= ($path ?? '') === 'seed/test' ? ' class="seed-test-page"' : '' ?> data-home-url="<?= e(url('')) ?>" data-back-label="<?= e(t('common.back')) ?>" data-filter-identity="<?= e($filterIdentity) ?>"<?= $clearFilterSession ? ' data-clear-filter-session="1"' : '' ?><?= $flash && !$sessionReplaced ? ' data-flash-text="' . e($flash) . '"' : '' ?>>
 <div class="head">
   <?php if (!empty($user['is_impersonating'])): ?>
   <div class="wrap simulation-banner"><span>Testovací profil: <strong><?= e((string)$user['display_name']) ?></strong></span><a href="<?= e(url('debug/users')) ?>">Přepnout profil</a></div>

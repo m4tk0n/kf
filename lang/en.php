@@ -72,6 +72,7 @@ return [
     'seed.menu.validator' => 'Validator',
     'seed.menu.db' => 'DB',
     'seed.menu.install' => 'Install',
+    'seed.menu.test' => 'Test',
     'seed.menu.run' => 'Run crawler',
     'seed.run.kind' => 'What to crawl',
     'seed.run.bands' => 'Bands',

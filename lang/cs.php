@@ -72,6 +72,7 @@ return [
     'seed.menu.validator' => 'Validator',
     'seed.menu.db' => 'DB',
     'seed.menu.install' => 'Install',
+    'seed.menu.test' => 'Test',
     'seed.menu.run' => 'Spustit procházení',
     'seed.run.kind' => 'Co procházet',
     'seed.run.bands' => 'Kapely',

@@ -35,4 +35,5 @@ $seedLinks = [
   <a class="<?= $seedActive === $href ? 'active' : '' ?>" href="<?= e(url($href)) ?>"><?= e($label) ?></a>
 <?php endforeach; ?>
 <a href="<?= e(url('claude/seed/install/')) ?>"><?= e(t('seed.menu.install')) ?></a>
+<a class="<?= $seedActive === 'seed/test' ? 'active' : '' ?>" href="<?= e(url('seed/test')) ?>"><?= e(t('seed.menu.test')) ?></a>
 </nav>

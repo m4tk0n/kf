@@ -439,6 +439,66 @@ function seed_band_suggest(): never
     exit;
 }
 
+/** Vyhledávací test je samostatný nástroj; nezakládá Seed úlohu ani historii. */
+function route_seed_test_query(): never
+{
+    seed_admin_guard();
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: no-store');
+    $source = post_str('source', 20);
+    $query = mb_substr(trim(post_str('query', 250)), 0, 250);
+    $targets = [
+        'google' => ['label' => 'Google', 'url' => 'https://www.google.com/search?q=' . rawurlencode($query)],
+        'bing' => ['label' => 'Bing', 'url' => 'https://www.bing.com/search?q=' . rawurlencode($query)],
+        'wiki' => ['label' => 'Wikipedia', 'url' => 'https://' . (current_lang() === 'cs' ? 'cs' : 'en') . '.wikipedia.org/w/api.php?action=query&list=search&srsearch=' . rawurlencode($query) . '&format=json&utf8=1'],
+        'bandzone' => ['label' => 'Bandzone · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:bandzone.cz ' . $query)],
+        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:hudbapunk.wz.cz ' . $query)],
+        'festivaly' => ['label' => 'festivaly.eu · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:festivaly.eu ' . $query)],
+    ];
+    if ($query === '' || !isset($targets[$source])) {
+        http_response_code(400);
+        echo json_encode(['error' => 'Vyber zdroj a zadej hledaný výraz.'], JSON_UNESCAPED_UNICODE);
+        exit;
+    }
+    $target = $targets[$source];
+    try {
+        $response = http_request($target['url'], ['timeout' => 15, 'max_bytes' => 524288]);
+        if ($response['status'] < 200 || $response['status'] >= 300) {
+            throw new RuntimeException('Zdroj vrátil HTTP ' . $response['status'] . '.');
+        }
+        if ($source === 'wiki') {
+            $data = json_decode($response['body'], true);
+            $lines = [];
+            foreach ((array)($data['query']['search'] ?? []) as $item) {
+                $title = (string)($item['title'] ?? '');
+                $snippet = trim(html_entity_decode(strip_tags((string)($item['snippet'] ?? '')), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+                if ($title !== '') $lines[] = $title . "\n" . $snippet;
+            }
+            $output = $lines ? implode("\n\n", $lines) : 'Wikipedia nevrátila žádné výsledky.';
+        } else {
+            $html = preg_replace("~<(script|style|noscript|svg)[^>]*>.*?</\\1>~is", ' ', $response['body']) ?? $response['body'];
+            $items = [];
+            if (preg_match_all("~<a\\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>~is", $html, $matches, PREG_SET_ORDER)) {
+                foreach ($matches as $match) {
+                    $href = html_entity_decode($match[1], ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                    $label = trim(preg_replace('/\\s+/u', ' ', html_entity_decode(strip_tags($match[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
+                    if ($label === '' || mb_strlen($label) < 3 || str_starts_with($href, '#') || str_starts_with($href, 'javascript:')) continue;
+                    if (str_starts_with($href, '//')) $href = 'https:' . $href;
+                    $items[$label] = $label . "\n" . $href;
+                    if (count($items) >= 40) break;
+                }
+            }
+            $plain = trim(preg_replace('/\\s+/u', ' ', html_entity_decode(strip_tags($html), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
+            $output = $items ? implode("\n\n", array_values($items)) : ($plain !== '' ? mb_substr($plain, 0, 12000) : 'Stránka nevrátila čitelný text.');
+        }
+        echo json_encode(['source' => $target['label'], 'url' => $response['url'], 'status' => $response['status'], 'result' => mb_substr($output, 0, 30000)], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    } catch (Throwable $e) {
+        http_response_code(502);
+        echo json_encode(['error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
+    }
+    exit;
+}
+
 /** Vytvoří samostatnou úlohu a ihned otevře její živý log. */
 function route_seed_run_post(): never
 {
