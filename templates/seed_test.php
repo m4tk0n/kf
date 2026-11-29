@@ -5,6 +5,10 @@
   <?php require __DIR__ . '/seed_nav.php'; ?>
   <form class="seed-test-form" id="seed-test-form" method="post" action="<?= e(url('seed/test/query')) ?>">
     <?= csrf_field() ?>
+    <div class="seed-test-query-row">
+      <input type="url" name="url" maxlength="2048" placeholder="Přímá URL, např. https://example.com" autocomplete="url">
+      <span class="muted">Vyplněná URL má přednost před vyhledávacím dotazem.</span>
+    </div>
     <fieldset class="seed-test-sources">
       <legend>Kam hledat</legend>
       <label><input type="radio" name="source" value="google" checked> Google</label>
