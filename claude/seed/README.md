@@ -61,11 +61,32 @@ Instalační stránka je v `install/index.php` a na webu je dostupná na adrese:
 
 - Přístup je povolen pouze skutečně přihlášenému, aktivnímu uživateli s ID `2`. Kontroluje se reálná session, nikoli případná efektivní/testovací identita.
 - Každý požadavek POST vyžaduje platný CSRF token a kontrolu původu požadavku.
-- Stránka zobrazí stav všech devíti seed tabulek a počet jejich řádků.
-- Instalace vytváří pouze chybějící tabulky v pořadí podle názvů SQL souborů.
-- Používá `CREATE TABLE IF NOT EXISTS`; existující tabulky ani data nemaže a neupravuje.
-- Při chybě se zastaví. Již vytvořené tabulky zůstanou zachovány a instalaci lze po opravě znovu spustit.
+- Stránka zobrazí stav základních seed tabulek a počet jejich řádků.
+- Instalátor lze spouštět opakovaně: vytvoří chybějící základní tabulky a aplikuje dosud neprovedené migrace.
+- Existující tabulky ani data nemaže. Změny struktury existujících tabulek se provádějí výhradně verzovanými SQL migracemi.
+- Provedené migrace eviduje v tabulce `seed_schema_migrations` včetně SHA-256 kontrolního součtu. Již provedené migrace přeskočí; změněný historický soubor odmítne.
+- Při chybě se zastaví. Po opravě lze instalátor znovu spustit. Migrační SQL musí být navrženo tak, aby šlo bezpečně opakovat, pokud selže před zapsáním do evidence.
 - SQL soubory nejsou přímo dostupné přes HTTP; jejich čtení z PHP instalátoru zůstává povoleno.
 - Instalace se nespouští automaticky při deploymentu. Samotné nasazení souborů tabulky nevytvoří.
 
 Instalátor používá databázový prefix, charset a collation z hlavní konfigurace K&F. Nevytváří žádné produkční tabulky ani JSON soubory.
+
+
+## Aktualizace struktury databáze
+
+Nikdy neupravuj již nasazené soubory v `sql/001_seed_*.sql` až `sql/009_seed_*.sql` s očekáváním, že se změna projeví v existující databázi. Tyto soubory slouží pouze k vytvoření chybějících základních tabulek.
+
+Každou pozdější změnu struktury přidej jako nový soubor do `migrations/`, například:
+
+- `001_add_band_country.sql`
+- `002_add_event_external_id.sql`
+
+Pravidla migrací:
+
+1. Číselný prefix určuje pořadí. Již nasazené migrace nikdy nepřejmenovávej ani neupravuj.
+2. Každý nový soubor se aplikuje pouze jednou; instalátor jeho název a SHA-256 uloží do `seed_schema_migrations`.
+3. Používej bezpečné a podle možností idempotentní příkazy. MySQL DDL může provést implicitní commit, proto případné selhání nemusí vrátit předchozí příkazy zpět.
+4. Pokud migrace selže, oprav ji tak, aby zvládla již provedenou část, nebo připrav opravnou migraci. Neměň soubor migrace, která už byla úspěšně zaznamenána.
+5. Po nasazení nové migrace se přihlas jako uživatel ID 2 a spusť instalátor. Samotný deployment databázi nemění.
+
+Evidence migrací je samostatná seed tabulka a nijak nezasahuje do produkčního schématu.
