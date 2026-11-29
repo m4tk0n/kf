@@ -2,6 +2,7 @@
 """Isolated K&F seed collector. Uses only /claude/api/seed and seed_* storage."""
 # [seed-retry] one-time integration run against the latest queued Vision Days job
 # Apache now routes /claude/api/seed/* to the isolated PHP API.
+# [seed-retry] rerun after decoding Bing result URLs.
 from __future__ import annotations
 import os, sys, time
 from urllib.parse import parse_qs, unquote, urlsplit
