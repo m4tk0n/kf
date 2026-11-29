@@ -3,6 +3,7 @@
 $seedActive = (string)($section ?? 'seed/history');
 $seedLinks = [
     'seed/history' => t('menu.seed_history'),
+    'seed/run' => t('seed.menu.run'),
     'seed/log' => t('seed.menu.log'),
     'seed/review' => t('seed.menu.review'),
     'seed/validator' => t('seed.menu.validator'),
