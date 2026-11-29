@@ -30,3 +30,5 @@ RewriteRule ^(src|templates|lang|data|cron)(/|$) - [F,L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.php [L]
+
+# Seed API routing verified through GitHub Actions deployment.
