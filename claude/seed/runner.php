@@ -182,12 +182,24 @@ function seed_live_source(int $job, string $url, string $html, int $http): int
 
 function seed_live_band(int $job, string $name, ?string $country): int
 {
-    if ($name === '') return 0; $norm = seed_live_norm($name);
-    $id = q('SELECT id FROM ' . seed_table('seed_bands') . ' WHERE name_normalized=? AND country_code <=> ? ORDER BY id LIMIT 1',[$norm,$country])->fetchColumn();
+    if ($name === '') return 0;
+    $norm = seed_live_norm($name);
+    $id = q('SELECT id FROM ' . seed_table('seed_bands') . ' WHERE name_normalized=? AND country_code <=> ? ORDER BY id LIMIT 1', [$norm, $country])->fetchColumn();
     if ($id !== false) return (int)$id;
-    q('INSERT INTO ' . seed_table('seed_bands') . ' (name,name_normalized,country_code,confidence,status,created_at) VALUES (?,?,?,?,?,?)',
-      [mb_substr($name,0,255),$norm,$country,0.65,'pending',time()]);
-    $id = (int)db()->lastInsertId(); seed_live_log($job,'success','DB: uložena kapela #'.$id.' – '.$name); return $id;
+
+    $matched = q(
+        'SELECT b.id FROM ' . tbl('bands') . ' b
+         LEFT JOIN ' . tbl('cities') . ' c ON c.id=b.city_id
+         LEFT JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
+         WHERE b.name=? AND (? IS NULL OR co.iso2=?) ORDER BY b.id LIMIT 1',
+        [$name, $country, $country]
+    )->fetchColumn();
+    $matchedId = $matched !== false ? (int)$matched : null;
+    q('INSERT INTO ' . seed_table('seed_bands') . ' (name,name_normalized,country_code,confidence,status,matched_band_id,created_at) VALUES (?,?,?,?,?,?,?)',
+      [mb_substr($name,0,255), $norm, $country, $matchedId ? 1.0 : 0.65, 'pending', $matchedId, time()]);
+    $id = (int)db()->lastInsertId();
+    seed_live_log($job, 'success', 'DB: uložen návrh kapely #' . $id . ($matchedId ? ' (existující #' . $matchedId . ')' : '') . ' – ' . $name);
+    return $id;
 }
 
 function seed_live_save_event(int $job, int $source, array $ev, string $url, string $band, ?string $country, int $fromYear, int $toYear): bool
@@ -203,35 +215,75 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
     $city = is_array($loc) && is_array($loc['address'] ?? null) ? (string)($loc['address']['addressLocality'] ?? '') : '';
     $venueId = 0;
     if ($venueName !== '') {
-        $v = q('SELECT id FROM ' . seed_table('seed_venues') . ' WHERE name_normalized=? AND city <=> ? ORDER BY id LIMIT 1',[seed_live_norm($venueName),$city ?: null])->fetchColumn();
-        if ($v !== false) $venueId = (int)$v;
-        else {
-            $addr = is_array($loc['address'] ?? null) ? $loc['address'] : [];
-            $countryVal = $addr['addressCountry'] ?? $country;
-            if (is_array($countryVal)) $countryVal = $countryVal['name'] ?? $country;
-            $iso = is_string($countryVal) && preg_match('/^[A-Z]{2}$/i',$countryVal) ? strtoupper($countryVal) : $country;
-            q('INSERT INTO ' . seed_table('seed_venues') . ' (name,name_normalized,country_code,city,address,confidence,status,created_at) VALUES (?,?,?,?,?,?,?,?)',
-              [mb_substr($venueName,0,255),seed_live_norm($venueName),$iso,$city ?: null,mb_substr((string)($addr['streetAddress'] ?? ''),0,255),0.65,'pending',time()]);
-            $venueId=(int)db()->lastInsertId(); seed_live_log($job,'success','DB: uloženo místo #'.$venueId.' – '.$venueName);
+        $addr = is_array($loc['address'] ?? null) ? $loc['address'] : [];
+        $countryVal = $addr['addressCountry'] ?? $country;
+        if (is_array($countryVal)) $countryVal = $countryVal['name'] ?? $country;
+        $iso = is_string($countryVal) && preg_match('/^[A-Z]{2}$/i', $countryVal) ? strtoupper($countryVal) : $country;
+        $v = q('SELECT id FROM ' . seed_table('seed_venues') . ' WHERE name_normalized=? AND city <=> ? AND country_code <=> ? ORDER BY id LIMIT 1',
+            [seed_live_norm($venueName), $city ?: null, $iso])->fetchColumn();
+        if ($v !== false) {
+            $venueId = (int)$v;
+        } else {
+            $matched = q(
+                'SELECT v.id FROM ' . tbl('venues') . ' v
+                 JOIN ' . tbl('cities') . ' c ON c.id=v.city_id
+                 JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
+                 WHERE v.name=? AND c.name=? AND (? IS NULL OR co.iso2=?)
+                 ORDER BY v.id LIMIT 1',
+                [$venueName, $city, $iso, $iso]
+            )->fetchColumn();
+            $matchedId = $matched !== false ? (int)$matched : null;
+            $geo = is_array($loc['geo'] ?? null) ? $loc['geo'] : [];
+            q('INSERT INTO ' . seed_table('seed_venues') . ' (name,name_normalized,country_code,city,address,latitude,longitude,confidence,status,matched_venue_id,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)',
+              [mb_substr($venueName,0,255), seed_live_norm($venueName), $iso, $city ?: null,
+               mb_substr((string)($addr['streetAddress'] ?? ''),0,255),
+               isset($geo['latitude']) ? (float)$geo['latitude'] : null,
+               isset($geo['longitude']) ? (float)$geo['longitude'] : null,
+               $matchedId ? 1.0 : 0.65, 'pending', $matchedId, time()]);
+            $venueId = (int)db()->lastInsertId();
+            seed_live_log($job, 'success', 'DB: uložen návrh místa #' . $venueId . ($matchedId ? ' (existující #' . $matchedId . ')' : '') . ' – ' . $venueName);
         }
     }
-    $existing = q('SELECT id FROM ' . seed_table('seed_events') . ' WHERE name=? AND date_from=? AND city <=> ? ORDER BY id LIMIT 1',
-      [mb_substr($name,0,255),$from,$city ?: null])->fetchColumn();
+    $existing = q('SELECT id FROM ' . seed_table('seed_events') . ' WHERE name=? AND date_from=? AND city <=> ? AND country_code <=> ? ORDER BY id LIMIT 1',
+      [mb_substr($name,0,255), $from, $city ?: null, $country])->fetchColumn();
     if ($existing !== false) {
-        $eventId=(int)$existing; seed_live_log($job,'info','Duplicitní akce #'.$eventId.' – připojen další zdroj: '.$name);
+        $eventId = (int)$existing;
+        if ($venueId) q('UPDATE ' . seed_table('seed_events') . ' SET venue_id=COALESCE(venue_id,?) WHERE id=?', [$venueId, $eventId]);
+        seed_live_log($job, 'info', 'Duplicitní seed akce #' . $eventId . ' – připojen další zdroj: ' . $name);
     } else {
-        $desc=trim(strip_tags((string)($ev['description'] ?? ''))); $official=(string)($ev['url'] ?? $url);
-        if (!filter_var($official,FILTER_VALIDATE_URL)) $official=$url;
-        q('INSERT INTO ' . seed_table('seed_events') . ' (job_id,name,event_type,date_from,date_to,country_code,city,venue_id,description,official_url,confidence,status,created_at)
-          VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)',
-          [$job,mb_substr($name,0,255),(str_contains(strtolower((string)($ev['@type'] ?? '')),'festival') ? 'festival' : 'concert'),$from,$to,$country,$city ? mb_substr($city,0,150) : null,$venueId ?: null,
-           $desc ? mb_substr($desc,0,5000) : null,mb_substr($official,0,1000),0.65,'pending',time()]);
-        $eventId=(int)db()->lastInsertId(); seed_live_log($job,'success','DB: uložena akce #'.$eventId.' – '.$from.' – '.$name);
+        $desc = trim(strip_tags((string)($ev['description'] ?? '')));
+        $official = (string)($ev['url'] ?? $url);
+        if (!filter_var($official, FILTER_VALIDATE_URL)) $official = $url;
+        $cityName = $city ?: '';
+        $matched = q(
+            'SELECT e.id FROM ' . tbl('events') . ' e
+             JOIN ' . tbl('cities') . ' c ON c.id=e.city_id
+             JOIN ' . tbl('countries') . ' co ON co.id=c.country_id
+             WHERE e.name=? AND e.date_from=? AND c.name=? AND (? IS NULL OR co.iso2=?)
+             ORDER BY e.id LIMIT 1',
+            [mb_substr($name,0,160), $from, $cityName, $country, $country]
+        )->fetchColumn();
+        $matchedId = $matched !== false ? (int)$matched : null;
+        $startTime = preg_match('/T(\\d{2}:\\d{2})(?::\\d{2})?/', $start, $tm) ? $tm[1] . ':00' : null;
+        q('INSERT INTO ' . seed_table('seed_events') . ' (job_id,name,event_type,date_from,date_to,time_start,country_code,city,venue_id,description,official_url,confidence,status,matched_event_id,created_at)
+          VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
+          [$job, mb_substr($name,0,255), (str_contains(strtolower((string)($ev['@type'] ?? '')),'festival') ? 'festival' : 'concert'),
+           $from, $to, $startTime, $country, $city ? mb_substr($city,0,150) : null, $venueId ?: null,
+           $desc ? mb_substr($desc,0,5000) : null, mb_substr($official,0,1000), $matchedId ? 1.0 : 0.65,
+           'pending', $matchedId, time()]);
+        $eventId = (int)db()->lastInsertId();
+        seed_live_log($job, 'success', 'DB: uložen návrh akce #' . $eventId . ($matchedId ? ' (existující #' . $matchedId . ')' : '') . ' – ' . $from . ' – ' . $name);
     }
     q('INSERT IGNORE INTO ' . seed_table('seed_source_links') . ' (source_id,event_id,field_name,evidence) VALUES (?,?,?,?)',[$source,$eventId,'event',$url]);
     $performers=$ev['performer'] ?? []; if (!is_array($performers)) $performers=[$performers];
     $bandIds=[];
-    foreach ($performers as $p) { $n=seed_live_name($p); if ($n!=='') $bandIds[]=seed_live_band($job,$n,$country); }
+    foreach ($performers as $p) {
+        $n = seed_live_name($p);
+        if ($n !== '') {
+            $bandCountry = is_array($p) ? seed_live_country((string)($p['country_iso2'] ?? ''), $country) : $country;
+            $bandIds[] = seed_live_band($job, $n, $bandCountry);
+        }
+    }
     if (!$bandIds && $band!=='') $bandIds[]=seed_live_band($job,$band,$country);
     foreach (array_unique(array_filter($bandIds)) as $bid) {
         q('INSERT IGNORE INTO ' . seed_table('seed_event_bands') . ' (event_id,band_id,role,sort_order) VALUES (?,?,?,?)',[$eventId,$bid,'performer',0]);
