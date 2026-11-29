@@ -34,7 +34,7 @@ function api_seed_handle(string $sub): never
                 db()->commit();
                 json_out(['job' => null]);
             }
-            q("UPDATE " . seed_table('seed_jobs') . " SET status='running',started_at=COALESCE(started_at,?),error_message=NULL WHERE id=?", [time(), (int)$job['id']]);
+            q("UPDATE " . seed_table('seed_jobs') . " SET status='running',started_at=?,error_message=NULL WHERE id=?", [time(), (int)$job['id']]);
             db()->commit();
             $job['id'] = (int)$job['id'];
             $job['year_from'] = (int)$job['year_from'];
