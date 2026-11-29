@@ -234,9 +234,12 @@ function seed_live_source(int $job, string $url, string $html, int $http): int
     return (int)q('SELECT id FROM ' . seed_table('seed_sources') . ' WHERE job_id=? AND url_hash=?',[$job,$hash])->fetchColumn();
 }
 
-function seed_live_band(int $job, string $name, ?string $country, ?int $genreId = null): int
+function seed_live_band(int $job, string $name, ?string $country, ?int $genreId = null, ?string $cityName = null, ?string $cityCountry = null): int
 {
     if ($name === '') return 0;
+    $cityId = ($cityName !== null && trim($cityName) !== '' && $cityCountry !== null)
+        ? seed_live_city($job, $cityName, $cityCountry)
+        : 0;
     if ($genreId !== null && $genreId > 0) {
         $validGenre = q('SELECT id FROM ' . tbl('genres') . ' WHERE id=? LIMIT 1', [$genreId])->fetchColumn();
         if ($validGenre === false) $genreId = null;
@@ -247,6 +250,7 @@ function seed_live_band(int $job, string $name, ?string $country, ?int $genreId 
     $id = q('SELECT id FROM ' . seed_table('seed_bands') . ' WHERE name_normalized=? AND country_code <=> ? ORDER BY id LIMIT 1', [$norm, $country])->fetchColumn();
     if ($id !== false) {
         if ($genreId !== null) q('UPDATE ' . seed_table('seed_bands') . ' SET genre_id=COALESCE(genre_id,?) WHERE id=?', [$genreId, (int)$id]);
+        if ($cityId > 0) q('UPDATE ' . seed_table('seed_bands') . ' SET city_id=COALESCE(city_id,?) WHERE id=?', [$cityId, (int)$id]);
         return (int)$id;
     }
 
@@ -263,8 +267,8 @@ function seed_live_band(int $job, string $name, ?string $country, ?int $genreId 
         $matches = q('SELECT id FROM ' . tbl('bands') . ' WHERE name=? ORDER BY id LIMIT 2', [$name])->fetchAll();
         $matchedId = count($matches) === 1 ? (int)$matches[0]['id'] : null;
     }
-    q('INSERT INTO ' . seed_table('seed_bands') . ' (name,name_normalized,country_code,genre_id,confidence,status,matched_band_id,created_at) VALUES (?,?,?,?,?,?,?,?)',
-      [mb_substr($name,0,255), $norm, $country, $genreId, $matchedId ? 1.0 : 0.65, 'pending', $matchedId, time()]);
+    q('INSERT INTO ' . seed_table('seed_bands') . ' (name,name_normalized,country_code,city_id,genre_id,confidence,status,matched_band_id,created_at) VALUES (?,?,?,?,?,?,?,?,?)',
+      [mb_substr($name,0,255), $norm, $country, $cityId ?: null, $genreId, $matchedId ? 1.0 : 0.65, 'pending', $matchedId, time()]);
     $id = (int)db()->lastInsertId();
     seed_live_log($job, 'success', 'DB: uložen návrh kapely #' . $id . ($matchedId ? ' (existující #' . $matchedId . ')' : '') . ' – ' . $name);
     return $id;
@@ -371,7 +375,10 @@ function seed_live_save_event(int $job, int $source, array $ev, string $url, str
                 $bandCountry = $country;
             }
             $genreId = is_array($p) && isset($p['genre_id']) ? (int)$p['genre_id'] : null;
-            $bandId = seed_live_band($job, $n, $bandCountry, $genreId);
+            $bandCity = is_array($p) ? trim((string)($p['city'] ?? '')) : '';
+            $bandCityCountry = is_array($p) && preg_match('/^[A-Z]{2}$/i', (string)($p['city_country_iso2'] ?? ''))
+                ? strtoupper((string)$p['city_country_iso2']) : null;
+            $bandId = seed_live_band($job, $n, $bandCountry, $genreId, $bandCity !== '' ? $bandCity : null, $bandCityCountry);
             $bandIds[] = $bandId;
             $playTime = is_array($p) ? trim((string)($p['time_play'] ?? '')) : '';
             if (!preg_match('/^\d{1,2}:\d{2}$/', $playTime)) $playTime = '';
