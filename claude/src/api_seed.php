@@ -1,0 +1,111 @@
+<?php
+// claude/src/api_seed.php
+declare(strict_types=1);
+
+/**
+ * GitHub Actions seed worker API. Writes only to seed_* tables.
+ * Authentication reuses AI_WRITE_KEY but never calls the production AI import API.
+ */
+function api_seed_handle(string $sub): never
+{
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: no-store');
+    $key = (string)env('AI_WRITE_KEY', '');
+    $sent = (string)($_SERVER['HTTP_X_AI_KEY'] ?? '');
+    if ($key === '' || $sent === '' || !hash_equals($key, $sent)) {
+        json_out(['error' => 'forbidden'], 403);
+    }
+    $body = static function (): array {
+        $raw = (string)file_get_contents('php://input', false, null, 0, 1000000);
+        $data = json_decode($raw, true);
+        if (!is_array($data)) json_out(['error' => 'invalid_json'], 400);
+        return $data;
+    };
+    foreach (['seed_jobs','seed_logs','seed_sources','seed_source_links','seed_events','seed_bands','seed_venues','seed_event_bands'] as $table) {
+        if (!seed_table_exists($table)) json_out(['error' => 'seed_not_installed', 'table' => $table], 503);
+    }
+    require_once KF_ROOT . '/claude/seed/runner.php';
+
+    if ($sub === 'next' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'GET') {
+        db()->beginTransaction();
+        try {
+            $job = q("SELECT id,band_name,year_from,year_to,country_code FROM " . seed_table('seed_jobs') . " WHERE status='queued' ORDER BY id ASC LIMIT 1 FOR UPDATE")->fetch();
+            if (!$job) {
+                db()->commit();
+                json_out(['job' => null]);
+            }
+            q("UPDATE " . seed_table('seed_jobs') . " SET status='running',started_at=COALESCE(started_at,?),error_message=NULL WHERE id=?", [time(), (int)$job['id']]);
+            db()->commit();
+            $job['id'] = (int)$job['id'];
+            $job['year_from'] = (int)$job['year_from'];
+            $job['year_to'] = (int)$job['year_to'];
+            json_out(['job' => $job]);
+        } catch (Throwable $e) {
+            if (db()->inTransaction()) db()->rollBack();
+            error_log('seed api claim: ' . $e->getMessage());
+            json_out(['error' => 'claim_failed'], 500);
+        }
+    }
+
+    if ($sub === 'log' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        $d = $body(); $job = max(0, (int)($d['job_id'] ?? 0)); $saved = 0;
+        if ($job < 1) json_out(['error' => 'invalid_job'], 422);
+        foreach (array_slice((array)($d['logs'] ?? []), 0, 50) as $entry) {
+            if (!is_array($entry)) continue;
+            $level = strtolower((string)($entry['level'] ?? 'info'));
+            if (!in_array($level, ['debug','info','warning','error','success'], true)) $level = 'info';
+            $message = trim((string)($entry['message'] ?? ''));
+            if ($message === '') continue;
+            seed_live_log($job, $level, mb_substr($message, 0, 3500));
+            $saved++;
+        }
+        json_out(['ok' => true, 'saved' => $saved]);
+    }
+
+    if ($sub === 'result' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
+        $item = $d['item'] ?? null;
+        if ($jobId < 1 || !is_array($item) || !is_array($item['event'] ?? null)) json_out(['error' => 'invalid_result'], 422);
+        $ev = $item['event']; $venue = is_array($item['venue'] ?? null) ? $item['venue'] : null;
+        $url = (string)($item['source_url'] ?? $ev['www'] ?? '');
+        if (!filter_var($url, FILTER_VALIDATE_URL) || !preg_match('~^https?://~i', $url)) json_out(['error' => 'invalid_source_url'], 422);
+        $title = (string)($ev['name'] ?? '');
+        $html = '<title>' . htmlspecialchars($title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</title>';
+        $sourceId = seed_live_source($jobId, $url, $html, 200);
+        $location = [
+            'name' => (string)($venue['name'] ?? ''),
+            'address' => [
+                'addressLocality' => (string)($ev['city'] ?? $venue['city'] ?? ''),
+                'addressCountry' => (string)($ev['country_iso2'] ?? $venue['country_iso2'] ?? ''),
+                'streetAddress' => (string)($venue['address'] ?? ''),
+            ],
+        ];
+        if (isset($venue['lat'], $venue['lng'])) $location['geo'] = ['latitude' => $venue['lat'], 'longitude' => $venue['lng']];
+        $schema = [
+            '@type' => (($ev['type'] ?? 'concert') === 'festival' ? 'Festival' : 'MusicEvent'),
+            'name' => $title,
+            'startDate' => (string)($ev['date_from'] ?? ''),
+            'endDate' => (string)($ev['date_to'] ?? $ev['date_from'] ?? ''),
+            'url' => (string)($ev['www'] ?? $url),
+            'description' => (string)($ev['description'] ?? ''),
+            'location' => $location,
+            'performer' => [['name' => (string)($jobBand = q('SELECT band_name FROM ' . seed_table('seed_jobs') . ' WHERE id=?', [$jobId])->fetchColumn())]],
+        ];
+        $ok = seed_live_save_event($jobId, $sourceId, $schema, $url, (string)$jobBand, (string)($ev['country_iso2'] ?? ''), 1900, 2099);
+        json_out(['ok' => $ok, 'source_id' => $sourceId]);
+    }
+
+    if ($sub === 'done' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
+        $status = (string)($d['status'] ?? 'completed');
+        if ($jobId < 1 || !in_array($status, ['completed','error','queued'], true)) json_out(['error' => 'invalid_status'], 422);
+        $stats = is_array($d['stats'] ?? null) ? $d['stats'] : [];
+        q('UPDATE ' . seed_table('seed_jobs') . ' SET status=?,search_iterations=?,pages_visited=?,events_found=?,events_verified=?,error_message=?,finished_at=? WHERE id=?', [
+            $status, (int)($stats['queries'] ?? 0), (int)($stats['pages'] ?? 0), (int)($stats['events'] ?? 0),
+            (int)($stats['verified'] ?? 0), isset($d['error']) ? mb_substr((string)$d['error'],0,3500) : null,
+            $status === 'queued' ? null : time(), $jobId
+        ]);
+        json_out(['ok' => true]);
+    }
+    json_out(['error' => 'not_found'], 404);
+}
