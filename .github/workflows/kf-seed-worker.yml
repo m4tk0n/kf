@@ -12,8 +12,6 @@ on:
       - "claude/index.php"
       - ".github/workflows/kf-seed-worker.yml"
   workflow_dispatch:
-  schedule:
-    - cron: "*/5 * * * *"
 
 permissions:
   contents: read
