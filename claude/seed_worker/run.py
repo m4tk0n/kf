@@ -33,10 +33,27 @@ class Reporter:
     def finish(self): self.flush()
 
 def api(session, method, path, payload=None):
-    response = session.request(method, BASE + path, headers={"X-AI-Key": KEY}, json=payload, timeout=30)
+    response = session.request(method, BASE + path, headers={"X-AI-Key": KEY, "Accept": "application/json"}, json=payload, timeout=30)
     if response.status_code >= 400:
-        raise RuntimeError(f"seed API {path}: HTTP {response.status_code}: {response.text[:300]}")
-    return response.json()
+        raise RuntimeError(f"seed API {path}: HTTP {response.status_code}: {response.url}: {response.text[:300]}")
+    try:
+        return response.json()
+    except ValueError as exc:
+        raise RuntimeError(
+            f"seed API {path}: non-JSON HTTP {response.status_code}, "
+            f"content-type={response.headers.get('Content-Type', '')!r}, "
+            f"url={response.url}, body={response.text[:250]!r}"
+        ) from exc
+
+def api_retry(session, method, path, payload=None, attempts=12):
+    for attempt in range(attempts):
+        try:
+            return api(session, method, path, payload)
+        except Exception as exc:
+            if attempt + 1 >= attempts:
+                raise
+            print(f"Čekám na seed API {path} ({attempt + 1}/{attempts}): {str(exc)[:220]}", flush=True)
+            time.sleep(15)
 
 def search(query, session, reporter):
     engines = (
@@ -161,17 +178,8 @@ def run_job(session, job):
 def main():
     session = make_session()
     if "--retry-last" in sys.argv:
-        print("RETRY LATEST SEED JOB:", api(session, "POST", "retry-last", {}), flush=True)
-    result = None
-    for attempt in range(12):
-        try:
-            result = api(session, "GET", "next")
-            break
-        except Exception as exc:
-            if attempt == 11:
-                raise
-            print(f"Čekám na nasazení seed API ({attempt + 1}/12): {str(exc)[:180]}", flush=True)
-            time.sleep(15)
+        print("RETRY LATEST SEED JOB:", api_retry(session, "POST", "retry-last", {}), flush=True)
+    result = api_retry(session, "GET", "next")
     job = (result or {}).get("job")
     if not job:
         print("SEED QUEUE EMPTY")
