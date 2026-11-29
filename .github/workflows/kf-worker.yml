@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
     paths:
-      - "claude/worker/**"
       - "claude/src/ai_import.php"
       - "claude/src/api_ai.php"
       - "config.php"
