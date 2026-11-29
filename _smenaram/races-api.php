@@ -71,6 +71,17 @@ try {
             racesApiResponse(['status' => 'error', 'message' => 'Databázi se nepodařilo uzamknout. Zkus to znovu.'], 503);
         }
 
+        // apiResponse() ukončuje požadavek přes exit; shutdown handler proto
+        // uvolní zámek i při předčasném ukončení odpovědi.
+        register_shutdown_function(static function () use ($pdo, $lockName): void {
+            try {
+                $releaseStmt = $pdo->prepare('SELECT RELEASE_LOCK(:lock_name)');
+                $releaseStmt->execute([':lock_name' => $lockName]);
+            } catch (Throwable $e) {
+                error_log('[SmenarAM races API] Nepodařilo se uvolnit databázový zámek: ' . $e->getMessage());
+            }
+        });
+
         try {
             if ($action === 'delete') {
                 $id = filter_var($input['id'] ?? null, FILTER_VALIDATE_INT);
