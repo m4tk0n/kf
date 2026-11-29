@@ -7,7 +7,7 @@ function changeYear(delta) {
 function turnOffEditMode() {
     const pencilBtn = document.getElementById('pencil-btn');
     isEditMode = false;
-    activePreset = { osoba1: undefined, osoba2: undefined, osoba3: undefined, clear: false };
+    activePreset = { osoba1: undefined, osoba2: undefined, clear: false };
     if (pencilBtn) {
         pencilBtn.classList.remove('active');
         pencilBtn.textContent = '🔒';
@@ -110,12 +110,10 @@ async function renderYearlyOverview() {
 
                 const shift1 = shiftsData[dateStr]?.['Osoba1'] || '';
                 const shift2 = shiftsData[dateStr]?.['Osoba2'] || '';
-                const shift3 = shiftsData[dateStr]?.['Osoba3'] || '';
 
                 let shiftClass = '';
                 let shiftText = '';
 
-                // Person3 se zobrazuje v řádku názvů dnů místo zkratky dne.
                 if (shift1 && shift2) {
                     shiftClass = 'shift-both';
                     shiftText = '';
@@ -127,9 +125,7 @@ async function renderYearlyOverview() {
                     shiftText = shift2;
                 }
 
-                const weekdayClass = shift3 ? ' class="shift-person3"' : '';
-                const weekdayText = shift3 || dayOfWeek;
-                rowDayNames += `<th${weekdayClass}>${weekdayText}</th>`;
+                rowDayNames += `<th>${dayOfWeek}</th>`;
                 
                 // 3. ŘÁDEK: Přidání třídy is-today pro dnešní den
                 const todayClass = isToday ? ' class="is-today"' : '';
