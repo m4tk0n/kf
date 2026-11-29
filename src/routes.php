@@ -496,11 +496,12 @@ function route_seed_run_post(): never
             [$name, $yearFrom, $yearTo, $country !== '' ? $country : null, 'queued', time()]
         );
         $jobId = (int)$pdo->lastInsertId();
-        $queued = ai_queue_add($name, $country, false, $yearFrom, $yearTo, $jobId);
+        $queued = ai_queue_add($name, $country, true, $yearFrom, $yearTo, $jobId);
         if (empty($queued['added'])) {
             q('DELETE FROM ' . seed_table('seed_jobs') . ' WHERE id = ?', [$jobId]);
             $pdo->commit();
-            redirect('seed/run?m=already_queued');
+            $reason = (string)($queued['reason'] ?? '');
+            redirect('seed/run?m=' . ($reason === 'busy' ? 'queue_busy' : ($reason === 'foreign' ? 'country_not_supported' : 'already_queued')));
         }
         $pdo->commit();
     } catch (Throwable $e) {
