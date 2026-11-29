@@ -48,13 +48,11 @@ function api_ai_handle(string $sub): never
 
     if ($sub === 'log' && $method === 'POST') {
         $data = $body();
-        $message = trim(is_string($data['message'] ?? null) ? $data['message'] : '');
-        $level = is_string($data['level'] ?? null) ? strtolower($data['level']) : 'info';
-        if ($message === '') {
-            json_out(['error' => 'empty_message'], 422);
-        }
-        if (!in_array($level, ['debug', 'info', 'warning', 'error'], true)) {
-            $level = 'info';
+        $entries = [];
+        if (is_array($data['logs'] ?? null)) {
+            $entries = array_slice($data['logs'], 0, 50);
+        } else {
+            $entries = [$data];
         }
         $tableName = (string)cfg('db.prefix') . 'seed_logs';
         $exists = (bool)q(
@@ -65,10 +63,24 @@ function api_ai_handle(string $sub): never
             json_out(['error' => 'seed_logs_not_installed'], 503);
         }
         $quoted = chr(96) . str_replace(chr(96), chr(96) . chr(96), $tableName) . chr(96);
-        q('INSERT INTO ' . $quoted . ' (level, message, created_at) VALUES (?, ?, ?)', [
-            $level, mb_substr($message, 0, 4000), time(),
-        ]);
-        json_out(['ok' => true]);
+        $insert = db()->prepare('INSERT INTO ' . $quoted . ' (level, message, created_at) VALUES (?, ?, ?)');
+        $saved = 0;
+        foreach ($entries as $entry) {
+            if (!is_array($entry)) {
+                continue;
+            }
+            $message = trim(is_string($entry['message'] ?? null) ? $entry['message'] : '');
+            if ($message === '') {
+                continue;
+            }
+            $level = is_string($entry['level'] ?? null) ? strtolower($entry['level']) : 'info';
+            if (!in_array($level, ['debug', 'info', 'warning', 'error'], true)) {
+                $level = 'info';
+            }
+            $insert->execute([$level, mb_substr($message, 0, 4000), time()]);
+            $saved++;
+        }
+        json_out(['ok' => true, 'saved' => $saved]);
     }
 
     if ($sub === 'sources' && $method === 'GET') {
