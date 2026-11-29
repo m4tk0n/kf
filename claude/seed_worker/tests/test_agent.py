@@ -1,10 +1,11 @@
+import json
 import os
 import sys
 import unittest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from agent import _record_event, _search_result_links, canonical_url, domain_of
+from agent import _log_http_failure, _record_event, _search_result_links, canonical_url, domain_of
 
 
 class AgentStateTests(unittest.TestCase):
@@ -109,6 +110,55 @@ class AgentStateTests(unittest.TestCase):
 
     def test_domain_normalization(self):
         self.assertEqual(domain_of("https://www.example.org/page"), "example.org")
+
+
+    def test_http_failure_log_contains_numeric_status_and_request_metrics(self):
+        class FakeResponse:
+            status_code = 429
+            url = "https://www.google.com/search?q=test"
+            headers = {
+                "Content-Type": "text/html",
+                "Content-Length": "1234",
+                "x-request-id": "req-123"
+            }
+            request = type("Request", (), {"url": "https://www.google.com/search?q=test"})()
+            _content = b""
+
+        captured = []
+        _log_http_failure(
+            lambda message, level: captured.append((message, level)),
+            "Google",
+            "https://www.google.com/search",
+            FakeResponse(),
+            245,
+            detail="blocked=True"
+        )
+        self.assertEqual(len(captured), 1)
+        message, level = captured[0]
+        self.assertEqual(level, "warning")
+        record = json.loads(message.removeprefix("HTTP REQUEST FAILURE "))
+        self.assertEqual(record["http_status"], 429)
+        self.assertEqual(record["requested_url"], "https://www.google.com/search?q=test")
+        self.assertEqual(record["final_url"], "https://www.google.com/search?q=test")
+        self.assertEqual(record["duration_ms"], 245)
+        self.assertEqual(record["response_size_bytes"], 1234)
+        self.assertEqual(record["request_id"], "req-123")
+
+    def test_http_network_failure_is_logged_as_error(self):
+        captured = []
+        from requests import Timeout
+        _log_http_failure(
+            lambda message, level: captured.append((message, level)),
+            "Google",
+            "https://www.google.com/search",
+            elapsed_ms=30000,
+            exc=Timeout("request timed out")
+        )
+        self.assertEqual(captured[0][1], "error")
+        record = json.loads(captured[0][0].removeprefix("HTTP REQUEST FAILURE "))
+        self.assertIsNone(record["http_status"])
+        self.assertEqual(record["error_type"], "Timeout")
+        self.assertEqual(record["duration_ms"], 30000)
 
 
 class SearchResultParserTests(unittest.TestCase):
