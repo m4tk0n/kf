@@ -207,7 +207,7 @@ function seed_install_run(): array
     );
 
     foreach (seed_install_migration_files() as $path => $file) {
-        $checksum = hash_file('sha256', $path);
+        $checksum = hash("sha256", (string)file_get_contents($path));
         $check = $pdo->prepare('SELECT checksum FROM ' . $quotedMigrationTable . ' WHERE migration = ?');
         $check->execute([$file]);
         $appliedChecksum = $check->fetchColumn();
