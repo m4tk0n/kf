@@ -558,3 +558,33 @@ body.filter-mode #monthly-view .shift-person3 {
     line-height: 1.6;
     white-space: pre-wrap;
 }
+
+/* Tečky závodních akcí v měsíčním kalendáři */
+.race-dots {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 4px;
+    width: 100%;
+    min-height: 18px;
+    padding: 3px 1px;
+    box-sizing: border-box;
+}
+
+.race-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 50%;
+}
+
+.race-dot-zavod { background-color: #e53935; }
+.race-dot-virtual { background-color: #4090ff; }
+.race-dot-medaile { background-color: #d6a400; }
+
+.day-cell.has-race-event.current-month {
+    background-color: #f0f0f4;
+}
+
