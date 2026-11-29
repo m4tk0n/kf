@@ -108,8 +108,27 @@ document.addEventListener('DOMContentLoaded', () => {
     const raceColor = document.getElementById('race-color');
     const raceCity = document.getElementById('race-city');
 
+    function updateRaceColorState() {
+        if (!raceType || !raceColor) return;
+
+        const isRace = raceType.value === 'zavod';
+        raceColor.disabled = isRace;
+
+        if (isRace) {
+            raceColor.value = '#28a745';
+        } else if (raceColor.value === '#28a745') {
+            raceColor.value = '#4090ff';
+        }
+
+        raceColor.style.backgroundColor = raceColor.value;
+        raceColor.style.color = ['#f57c00', '#d6a400', '#00acc1'].includes(raceColor.value)
+            ? '#222'
+            : '#fff';
+    }
+
     function updateRaceDateTo() {
         const isRace = raceType?.value === 'zavod';
+        updateRaceColorState();
 
         if (raceDateTo && raceDateFrom) {
             raceDateTo.disabled = isRace;
@@ -146,6 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     raceType?.addEventListener('change', updateRaceDateTo);
+    raceColor?.addEventListener('change', updateRaceColorState);
     raceDateFrom?.addEventListener('change', updateRaceDateTo);
     document.getElementById('race-cancel-btn')?.addEventListener('click', closeRaceModal);
     raceModal?.addEventListener('click', event => {
