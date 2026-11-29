@@ -27,6 +27,13 @@
       <?php endforeach; ?>
     </div>
     <?php if (!empty($job['error_message'])): ?><p class="bad"><?= e((string)$job['error_message']) ?></p><?php endif; ?>
+    <?php if ((string)$job['status'] === 'error'): ?>
+      <form method="post" action="<?= e(url('seed/retry')) ?>" class="seed-retry-form">
+        <?= csrf_field() ?>
+        <input type="hidden" name="id" value="<?= (int)$job['id'] ?>">
+        <button class="btn" type="submit">Znovu spustit se zachováním dosavadního výzkumu</button>
+      </form>
+    <?php endif; ?>
     <p><a href="<?= e(url('seed/db')) ?>">Zobrazit zapsaná data v seed DB</a> · <a href="<?= e(url('seed/history')) ?>">Historie úloh</a></p>
     <?php if (in_array((string)$job['status'], ['queued', 'running'], true)): ?>
       <form method="post" action="<?= e(url('seed/stop')) ?>" class="seed-stop-form" data-seed-stop-form>
