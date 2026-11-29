@@ -46,6 +46,31 @@ function api_ai_handle(string $sub): never
         return $data;
     };
 
+    if ($sub === 'log' && $method === 'POST') {
+        $data = $body();
+        $message = trim(is_string($data['message'] ?? null) ? $data['message'] : '');
+        $level = is_string($data['level'] ?? null) ? strtolower($data['level']) : 'info';
+        if ($message === '') {
+            json_out(['error' => 'empty_message'], 422);
+        }
+        if (!in_array($level, ['debug', 'info', 'warning', 'error'], true)) {
+            $level = 'info';
+        }
+        $tableName = (string)cfg('db.prefix') . 'seed_logs';
+        $exists = (bool)q(
+            'SELECT 1 FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ?',
+            [$tableName]
+        )->fetchColumn();
+        if (!$exists) {
+            json_out(['error' => 'seed_logs_not_installed'], 503);
+        }
+        $quoted = chr(96) . str_replace(chr(96), chr(96) . chr(96), $tableName) . chr(96);
+        q('INSERT INTO ' . $quoted . ' (level, message, created_at) VALUES (?, ?, ?)', [
+            $level, mb_substr($message, 0, 4000), time(),
+        ]);
+        json_out(['ok' => true]);
+    }
+
     if ($sub === 'sources' && $method === 'GET') {
         $known = q('SELECT source_url FROM ' . tbl('pending') . ' WHERE source_url IS NOT NULL ORDER BY id DESC LIMIT 500')->fetchAll(PDO::FETCH_COLUMN);
         json_out(['sources' => array_values((array)cfg('ai_import.sources')), 'known_urls' => $known]);
