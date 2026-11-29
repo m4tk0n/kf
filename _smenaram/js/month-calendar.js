@@ -127,6 +127,10 @@ async function renderCalendar() {
                 dayCell.appendChild(todayImage);
             }
 
+            const raceDate = new Date(iteratorDate);
+            dayCell.addEventListener('click', () => {
+                if (isRacesMode && isEditMode) window.openRaceForm?.(formatDate(raceDate));
+            });
             calendarEl.appendChild(dayCell);
             iteratorDate.setDate(iteratorDate.getDate() + 1);
             continue;
