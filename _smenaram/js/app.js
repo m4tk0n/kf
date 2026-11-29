@@ -80,6 +80,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.getElementById('prev-year')?.addEventListener('click', () => changeYear(-1));
     document.getElementById('next-year')?.addEventListener('click', () => changeYear(1));
+    document.getElementById('prev-races-year')?.addEventListener('click', () => changeYear(-1));
+    document.getElementById('next-races-year')?.addEventListener('click', () => changeYear(1));
 
     // První načtení měsíce
     renderCalendar();
@@ -105,8 +107,9 @@ function toggleYearlyView() {
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
     const racesBtn = document.getElementById('races-btn');
+    const racesView = document.getElementById('races-view');
 
-    const opening = yearlyView?.classList.contains('hidden');
+    const opening = yearlyView?.classList.contains('hidden') && racesView?.classList.contains('hidden');
 
     if (opening) {
         isYearlyView = true;
@@ -120,10 +123,17 @@ function toggleYearlyView() {
         pencilBtn?.classList.add('disabled');
 
         monthlyView?.classList.add('hidden');
+        if (isRacesMode) {
+            racesView?.classList.remove('hidden');
+            yearlyView?.classList.add('hidden');
+            renderRacesOverview();
+        } else {
             yearlyView?.classList.remove('hidden');
+            racesView?.classList.add('hidden');
+            renderYearlyOverview();
+        }
         menuBtn?.classList.add('active');
-        racesBtn?.classList.remove('active');
-        renderYearlyOverview();
+        racesBtn?.classList.toggle('active', isRacesMode);
         return;
     }
 
@@ -131,6 +141,7 @@ function toggleYearlyView() {
     checkBtn?.classList.remove('disabled');
     pencilBtn?.classList.remove('disabled');
     yearlyView?.classList.add('hidden');
+    racesView?.classList.add('hidden');
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
     racesBtn?.classList.remove('active');
@@ -144,7 +155,63 @@ function changeMonth(delta) {
 
 function changeYear(delta) {
     displayYear += delta;
-    renderYearlyOverview();
+    if (isRacesMode) renderRacesOverview();
+    else renderYearlyOverview();
+}
+
+async function renderRacesOverview() {
+    const yearDisplay = document.getElementById('races-year-display');
+    const container = document.getElementById('races-container');
+    if (!container) return;
+
+    const year = displayYear;
+    if (yearDisplay) yearDisplay.textContent = year;
+    container.textContent = 'Načítání…';
+
+    try {
+        const events = await loadRaceEvents(`${'${year}'}-01-01`, `${'${year}'}-12-31`);
+        if (year !== displayYear || !isRacesMode || document.getElementById('races-view')?.classList.contains('hidden')) return;
+
+        container.replaceChildren();
+        if (events.length === 0) {
+            container.textContent = 'V tomto roce nejsou naplánované žádné akce.';
+            return;
+        }
+
+        events.forEach(event => {
+            const item = document.createElement('article');
+            item.className = `race-event race-event-${event.typ}`;
+
+            const dates = document.createElement('div');
+            dates.className = 'race-event-dates';
+            const formatShortDate = value => {
+                const [y, m, d] = value.split('-');
+                return `${'${Number(d)}'}.${'${Number(m)}.'}`;
+            };
+            dates.textContent = event.datum_od === event.datum_do
+                ? formatShortDate(event.datum_od)
+                : `${'${formatShortDate(event.datum_od)}'} – ${'${formatShortDate(event.datum_do)}'}`;
+
+            const details = document.createElement('div');
+            details.className = 'race-event-details';
+            const name = document.createElement('div');
+            name.className = 'race-event-name';
+            name.textContent = event.nazev || '';
+            details.appendChild(name);
+            if (event.popis) {
+                const description = document.createElement('div');
+                description.className = 'race-event-description';
+                description.textContent = event.popis;
+                details.appendChild(description);
+            }
+
+            item.append(dates, details);
+            container.appendChild(item);
+        });
+    } catch (error) {
+        console.error('Seznam závodních akcí se nepodařilo načíst.', error);
+        if (year === displayYear) container.textContent = 'Akce se nepodařilo načíst.';
+    }
 }
 
 
@@ -155,6 +222,7 @@ function toggleRacesView() {
     const yearlyView = document.getElementById('yearly-view');
     const menuBtn = document.getElementById('menu-btn');
     const racesBtn = document.getElementById('races-btn');
+    const racesView = document.getElementById('races-view');
     const checkBtn = document.getElementById('check-btn');
     const pencilBtn = document.getElementById('pencil-btn');
 
@@ -166,6 +234,7 @@ function toggleRacesView() {
     checkBtn?.classList.remove('active');
 
     yearlyView?.classList.add('hidden');
+    racesView?.classList.add('hidden');
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
     racesBtn?.classList.toggle('active', isRacesMode);
