@@ -7,7 +7,7 @@ function changeYear(delta) {
 function turnOffEditMode() {
     const pencilBtn = document.getElementById('pencil-btn');
     isEditMode = false;
-    activePreset = { osoba1: undefined, osoba2: undefined, clear: false };
+    activePreset = { osoba1: undefined, osoba2: undefined, osoba3: undefined, clear: false };
     if (pencilBtn) {
         pencilBtn.classList.remove('active');
         pencilBtn.textContent = '🔒';
@@ -19,9 +19,11 @@ function turnOffEditMode() {
 function toggleYearlyView() {
     const monthlyView = document.getElementById('monthly-view');
     const yearlyView = document.getElementById('yearly-view');
+    const racesView = document.getElementById('races-view');
     const checkBtn = document.getElementById('check-btn');
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
+    const racesBtn = document.getElementById('races-btn');
 
     const opening = yearlyView?.classList.contains('hidden');
 
@@ -36,8 +38,10 @@ function toggleYearlyView() {
         pencilBtn?.classList.add('disabled');
 
         monthlyView?.classList.add('hidden');
+        racesView?.classList.add('hidden');
         yearlyView?.classList.remove('hidden');
         menuBtn?.classList.add('active');
+        racesBtn?.classList.remove('active');
         renderYearlyOverview();
         return;
     }
@@ -46,8 +50,10 @@ function toggleYearlyView() {
     checkBtn?.classList.remove('disabled');
     pencilBtn?.classList.remove('disabled');
     yearlyView?.classList.add('hidden');
+    racesView?.classList.add('hidden');
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
+    racesBtn?.classList.remove('active');
     renderCalendar();
 }
 
@@ -104,10 +110,12 @@ async function renderYearlyOverview() {
 
                 const shift1 = shiftsData[dateStr]?.['Osoba1'] || '';
                 const shift2 = shiftsData[dateStr]?.['Osoba2'] || '';
+                const shift3 = shiftsData[dateStr]?.['Osoba3'] || '';
 
                 let shiftClass = '';
                 let shiftText = '';
 
+                // Person3 se zobrazuje v řádku názvů dnů místo zkratky dne.
                 if (shift1 && shift2) {
                     shiftClass = 'shift-both';
                     shiftText = '';
@@ -119,7 +127,9 @@ async function renderYearlyOverview() {
                     shiftText = shift2;
                 }
 
-                rowDayNames += `<th>${dayOfWeek}</th>`;
+                const weekdayClass = shift3 ? ' class="shift-person3"' : '';
+                const weekdayText = shift3 || dayOfWeek;
+                rowDayNames += `<th${weekdayClass}>${weekdayText}</th>`;
                 
                 // 3. ŘÁDEK: Přidání třídy is-today pro dnešní den
                 const todayClass = isToday ? ' class="is-today"' : '';
