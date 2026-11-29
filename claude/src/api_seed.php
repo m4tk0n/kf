@@ -83,6 +83,19 @@ function api_seed_handle(string $sub): never
         json_out(['ok' => true, 'saved' => $saved]);
     }
 
+    if ($sub === 'source' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
+        $url = (string)($d['url'] ?? '');
+        if ($jobId < 1 || !filter_var($url, FILTER_VALIDATE_URL) || !preg_match('~^https?://~i', $url)) json_out(['error'=>'invalid_source'],422);
+        $title = mb_substr((string)($d['title'] ?? ''),0,450);
+        $excerpt = mb_substr((string)($d['excerpt'] ?? ''),0,1600);
+        $html = ($title !== '' ? '<title>'.htmlspecialchars($title,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8').'</title>' : '')
+            . ($excerpt !== '' ? '<p>'.htmlspecialchars($excerpt,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8').'</p>' : '');
+        $http = max(0,min(599,(int)($d['http_status'] ?? 0)));
+        $sourceId = seed_live_source($jobId,$url,$html,$http);
+        json_out(['ok'=>$sourceId>0,'source_id'=>$sourceId]);
+    }
+
     if ($sub === 'result' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
         $item = $d['item'] ?? null;
