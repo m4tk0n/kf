@@ -253,31 +253,33 @@ function toggleYearlyView() {
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
 
-    if (isYearlyView) {
-        isYearlyView = false;
-        yearlyView?.classList.add('hidden');
-        monthlyView?.classList.remove('hidden');
-        menuBtn?.classList.remove('active');
-        checkBtn?.classList.remove('disabled');
-        pencilBtn?.classList.remove('disabled');
-        if (isRacesMode) checkBtn?.classList.remove('active');
-        renderCalendar();
+    const opening = yearlyView?.classList.contains('hidden');
+
+    if (opening) {
+        isYearlyView = true;
+        displayYear = currentDate.getFullYear();
+        turnOffEditMode();
+        isFilterMode = false;
+        isRacesListView = false;
+        document.body.classList.remove('filter-mode');
+        checkBtn?.classList.remove('active');
+        checkBtn?.classList.add('disabled');
+        pencilBtn?.classList.add('disabled');
+        monthlyView?.classList.add('hidden');
+        racesView?.classList.add('hidden');
+        yearlyView?.classList.remove('hidden');
+        menuBtn?.classList.add('active');
+        renderYearlyOverview();
         return;
     }
 
-    displayYear = currentDate.getFullYear();
-    turnOffEditMode();
-    isFilterMode = false;
-    isRacesListView = false;
-    document.body.classList.remove('filter-mode');
-    checkBtn?.classList.remove('active');
-    checkBtn?.classList.add('disabled');
-    pencilBtn?.classList.add('disabled');
-    monthlyView?.classList.add('hidden');
-    racesView?.classList.add('hidden');
-    yearlyView?.classList.remove('hidden');
-    menuBtn?.classList.add('active');
-    renderYearlyOverview();
+    isYearlyView = false;
+    checkBtn?.classList.remove('disabled');
+    pencilBtn?.classList.remove('disabled');
+    yearlyView?.classList.add('hidden');
+    monthlyView?.classList.remove('hidden');
+    menuBtn?.classList.remove('active');
+    renderCalendar();
 }
 
 function toggleRacesListView() {
