@@ -12,7 +12,7 @@ Seed databáze je samostatná pracovní část aplikace. Procházení zapisuje p
 
 ## Postup hledání
 
-Pro každý rok zadaného období se provádí obecné hledání názvu kapely a cílené dotazy na Bandzone, Darkzin a Festivaly.eu přes Bing. Nalezené odkazy se ukládají do `seed_sources`function raw() { [native code] }. Stránky se načítají jednotlivě; runner zpracovává strukturovaná data Schema.org Event/MusicEvent/Festival ve formátu JSON-LD. Akce mimo zadané roky, neplatná data a záznamy bez názvu se ignorují.
+Pro každý rok zadaného období se provádí obecné hledání názvu kapely a cílené dotazy na Bandzone, Darkzin a Festivaly.eu přes Bing. Nalezené odkazy se ukládají do `seed_sources`function raw() { [native code] }. Stránky se načítají jednotlivě. Runner zpracovává strukturovaná data Schema.org Event/MusicEvent/Festival ve formátu JSON-LD a navíc zdrojové HTML archivy Bandzone (časové značky koncertů) a tabulky koncertů Darkzin. Akce mimo zadané roky, neplatná data a záznamy bez názvu se ignorují.
 
 Z nalezených dat se ukládají:
 - kapely do `seed_bands`function raw() { [native code] } a vazby účinkujících do `seed_event_bands`function raw() { [native code] };
@@ -23,7 +23,7 @@ Z nalezených dat se ukládají:
 
 Duplicitní akce se párují podle názvu, data a města; k existujícímu seed záznamu se připojí další důkazní zdroj. Nalezené entity mají stav `pending`function raw() { [native code] }. Import do produkce je samostatný schvalovací krok a runner jej nikdy neprovádí.
 
-**Důležité omezení extrakce:** akce se automaticky ukládají pouze tehdy, když navštívená stránka poskytuje platná strukturovaná data JSON-LD Event. Ostatní stránky se přesto evidují jako zdroje a v logu je vidět, že byly navštíveny; runner z jejich běžného textu nevyrábí neověřené datum ani název akce.
+**Omezení extrakce:** mimo podporované HTML archivy Bandzone a Darkzin se akce automaticky ukládají pouze tehdy, když stránka poskytuje platná strukturovaná data JSON-LD Event. Ostatní stránky se evidují jako zdroje; z běžného textu se nevymýšlí neověřená data.
 
 ## Instalace
 

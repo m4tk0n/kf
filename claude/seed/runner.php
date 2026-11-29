@@ -62,13 +62,73 @@ function seed_live_walk_jsonld(mixed $node, array &$out): void
     }
 }
 
-function seed_live_events(string $html): array
+function seed_live_date(string $value): string
 {
-    $out = [];
-    if (preg_match_all('~<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>~is', $html, $m)) {
-        foreach ($m[1] as $json) {
-            $data = json_decode(html_entity_decode(trim($json), ENT_QUOTES | ENT_HTML5, 'UTF-8'), true);
-            if (is_array($data)) seed_live_walk_jsonld($data, $out);
+    if (preg_match('/(?<!\d)(20\d{2})-(\d{1,2})-(\d{1,2})(?!\d)/',$value,$m)) {
+        return checkdate((int)$m[2],(int)$m[3],(int)$m[1]) ? sprintf('%04d-%02d-%02d',(int)$m[1],(int)$m[2],(int)$m[3]) : '';
+    }
+    if (preg_match('/(?<!\d)(\d{1,2})\.\s*(\d{1,2})\.\s*(20\d{2})(?!\d)/',$value,$m)) {
+        return checkdate((int)$m[2],(int)$m[1],(int)$m[3]) ? sprintf('%04d-%02d-%02d',(int)$m[3],(int)$m[2],(int)$m[1]) : '';
+    }
+    return '';
+}
+
+function seed_live_country(string $value, ?string $fallback): ?string
+{
+    $v=mb_strtolower(trim($value));
+    if(preg_match('/^[a-z]{2}$/i',$v)) return strtoupper($v);
+    $map=['čr'=>'CZ','česko'=>'CZ','česká republika'=>'CZ','czechia'=>'CZ','czech republic'=>'CZ',
+      'slovensko'=>'SK','slovenská republika'=>'SK','slovakia'=>'SK','německo'=>'DE','germany'=>'DE',
+      'polsko'=>'PL','poland'=>'PL','rakousko'=>'AT','austria'=>'AT'];
+    return $map[$v] ?? $fallback;
+}
+
+function seed_live_events(string $html, string $pageUrl, string $bandName, ?string $country): array
+{
+    $out=[];
+    if(preg_match_all('~<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>~is',$html,$scripts)){
+        foreach($scripts[1] as $json){
+            $data=json_decode(html_entity_decode(trim($json),ENT_QUOTES|ENT_HTML5,'UTF-8'),true);
+            $found=[]; if(is_array($data)) seed_live_walk_jsonld($data,$found);
+            foreach($found as $ev) $out[]=$ev;
+        }
+    }
+    if(!class_exists(DOMDocument::class)) return $out;
+    $dom=new DOMDocument();$old=libxml_use_internal_errors(true);$dom->loadHTML('<?xml encoding="UTF-8">'.$html);libxml_clear_errors();libxml_use_internal_errors($old);
+    $xp=new DOMXPath($dom);$host=strtolower((string)parse_url($pageUrl,PHP_URL_HOST));
+    if(str_contains($host,'bandzone.cz')){
+        foreach($xp->query('//time[@datetime or @data-date] | //*[@data-start-date]')?:[] as $node){
+            $raw=$node->getAttribute('datetime')?:$node->getAttribute('data-date')?:$node->getAttribute('data-start-date');
+            $date=seed_live_date($raw);if(!$date)continue;
+            $box=$node;for($i=0;$i<5&&$box->parentNode;$i++){$box=$box->parentNode;}
+            $anchors=$xp->query('.//a[@href]',$box);$best=null;$bestText='';
+            foreach($anchors?:[] as $a){$txt=trim(preg_replace('/\s+/u',' ',$a->textContent));if(mb_strlen($txt)>mb_strlen($bestText)){$best=$a;$bestText=$txt;}}
+            if(!$best)continue;
+            $context=trim(preg_replace('/\s+/u',' ',$box->textContent));
+            $combined=$bestText.' '.$context.' '.$best->getAttribute('title').' '.$best->getAttribute('data-title');
+            if(mb_stripos($combined,$bandName)===false)continue;
+            if(!preg_match('/,\s*([^,]{2,70}),\s*(ČR|Česko|Česká republika|Slovensko|Slovakia|Czechia)(?:\s|$)/iu',$combined,$m))continue;
+            $city=trim($m[1]);$iso=seed_live_country($m[2],$country);if(!$city||!$iso)continue;
+            $title=trim($best->getAttribute('title')?:$best->getAttribute('data-title')?:$bestText);
+            $url=$best->getAttribute('href');if(!preg_match('~^https?://~i',$url))$url='https://bandzone.cz'.(str_starts_with($url,'/')?$url:'/'.$url);
+            $out[]=['@type'=>'MusicEvent','name'=>$title?:$bandName,'startDate'=>$date,'endDate'=>$date,'url'=>$url,
+              'location'=>['name'=>'','address'=>['addressLocality'=>$city,'addressCountry'=>$iso]]];
+        }
+    } elseif(str_contains($host,'darkzin.cz')){
+        foreach($xp->query('//table//tr')?:[] as $row){
+            $cells=$xp->query('./td|./th',$row);if(!$cells||$cells->length<4)continue;
+            $date=seed_live_date($cells->item(0)->textContent);if(!$date)continue;
+            $title=trim(preg_replace('/\s+/u',' ',$cells->item(1)->textContent));
+            $venue=trim(preg_replace('/\s+/u',' ',$cells->item(2)->textContent));
+            $city=trim(preg_replace('/\s+/u',' ',$cells->item(3)->textContent));
+            $countryText=$cells->length>4?trim($cells->item(4)->textContent):'';
+            $iso=seed_live_country($countryText,$country);if(!$title||!$city||!$iso)continue;
+            $anchor=$xp->query('.//a[@href]',$cells->item(1))->item(0);
+            $url=$anchor?$anchor->getAttribute('href'):$pageUrl;
+            if(!preg_match('~^https?://~i',$url))$url='https://darkzin.cz/'.ltrim($url,'/');
+            $out[]=['@type'=>str_contains(mb_strtolower($title),'fest')?'Festival':'MusicEvent','name'=>$title,
+              'startDate'=>$date,'endDate'=>$date,'url'=>$url,
+              'location'=>['name'=>$venue,'address'=>['addressLocality'=>$city,'addressCountry'=>$iso]]];
         }
     }
     return $out;
@@ -184,7 +244,14 @@ function seed_process_step(int $jobId): never
         if (!$s['urls'] && $s['qi']<count($queries)) {
             $query=$queries[$s['qi']++]; seed_live_log($jobId,'info','Hledám: '.$query);
             [$links,$http]=seed_live_search($query);
-            foreach($links as $u) if(empty($s['seen'][$u])) $s['urls'][]=$u;
+            $year=(int)($job['year_from'] + (int)floor(($s['qi']-1)/4));
+            foreach($links as $u) {
+                if(str_contains(strtolower((string)parse_url($u,PHP_URL_HOST)),'bandzone.cz') && !str_contains($u,'at=gig')) {
+                    $path=(string)parse_url($u,PHP_URL_PATH);
+                    if($path!=='' && !in_array(trim($path,'/'),['koncerty','kapely','kluby'],true)) $u='https://bandzone.cz'.$path.'?at=gig&gy='.$year;
+                }
+                if(empty($s['seen'][$u])) $s['urls'][]=$u;
+            }
             $message='Vyhledávání HTTP '.$http.', nalezeno odkazů: '.count($links);
             q('UPDATE '.seed_table('seed_jobs').' SET search_iterations=?,started_at=COALESCE(started_at,?),status=? WHERE id=?',[$s['qi'],time(),'running',$jobId]);
             seed_live_log($jobId,'info',$message);
@@ -197,7 +264,7 @@ function seed_process_step(int $jobId): never
             seed_live_log($jobId,$http>=200&&$http<400?'info':'warning','Zdroj #'.$source.' HTTP '.$http.' – '.$url);
             $found=0;
             if ($html!=='' && $http>=200 && $http<400) {
-                foreach(seed_live_events($html) as $ev) if(seed_live_save_event($jobId,$source,$ev,$url,$name,$country,$yf,$yt)) $found++;
+                foreach(seed_live_events($html,$url,$name,$country) as $ev) if(seed_live_save_event($jobId,$source,$ev,$url,$name,$country,$yf,$yt)) $found++;
             }
             if($found) { $s['events']+=$found; q('UPDATE '.seed_table('seed_jobs').' SET events_found=events_found+? WHERE id=?',[$found,$jobId]); }
             seed_live_log($jobId,'info','Strukturované události: '.$found);
