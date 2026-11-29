@@ -243,6 +243,7 @@ body {
 
 .shift-person1 { background-color: #ff6070; }
 .shift-person2 { background-color: #4090ff; }
+.shift-person3 { background-color: #28a745; }
 
 /* Režim úprav: Souvislé zvýraznění všech aktivních dnů bez dvojitých čar */
 .edit-mode .day-cell.current-month {
@@ -322,6 +323,11 @@ body {
     /* color: #007bff; */
 }
 
+.preset-btn.btn-person3 {
+    border: 1px solid #28a745;
+    background-color: #28a745;
+}
+
 .preset-btn:active {
     background-color: #007bff;
     color: #ffffff;
@@ -353,7 +359,8 @@ body.filter-mode #monthly-view .day-cell.has-shift {
 }
 
 body.filter-mode #monthly-view .shift-person1,
-body.filter-mode #monthly-view .shift-person2 {
+body.filter-mode #monthly-view .shift-person2,
+body.filter-mode #monthly-view .shift-person3 {
     background-color: #ECE9D8 !important;
     color: #444444 !important; /* Tmavé písmo pro zachování čitelnosti */
     border: 1px dashed #b8b5a1;  /* Jemné ohraničení */
@@ -438,6 +445,13 @@ body.filter-mode #monthly-view .shift-person2 {
     font-size: 7px;
 }
 
+/* Person3: označení Z v řádku názvů dnů */
+.year-month-table .weekday-row th.shift-person3 {
+    background-color: #28a745;
+    color: #ffffff;
+    font-weight: bold;
+}
+
 /* 3. ŘÁDEK: Číslo dne v měsíci */
 .year-month-table .day-num-row td {
     /* background-color: #ffffff; */
@@ -471,6 +485,13 @@ body.filter-mode #monthly-view .shift-person2 {
     font-weight: bold;
 }
 
+/* Barva a text pro Person 3 */
+.year-month-table .shift-row td.shift-person3 {
+    background-color: #28a745;
+    color: #ffffff;
+    font-weight: bold;
+}
+
 /* Uhlopriečne rozdelená bunka (dole/vľavo Person 1, hore/vpravo Person 2) */
 .year-month-table .shift-row td.shift-both {
     background: linear-gradient(to top left, #4090ff 50%, #ff6070 50%);
@@ -500,3 +521,40 @@ body.filter-mode #monthly-view .shift-person2 {
 }
 
 
+/* Stránka Závody */
+.races-page-title {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px 2px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333333;
+    text-align: center;
+}
+
+.races-group-title {
+    margin-top: 8px;
+    margin-bottom: 2px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.race-date {
+    font-weight: bold;
+}
+
+#races-view {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.races-container {
+    padding: 6px 10px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
