@@ -446,6 +446,9 @@ function route_seed_run_post(): never
     if (!seed_table_exists('seed_jobs')) {
         redirect('seed/run?m=not_installed');
     }
+    if (post_str('kind', 20) !== 'band') {
+        redirect('seed/run?m=invalid');
+    }
 
     $source = post_str('band_source', 20);
     $id = (int)post_str('band_id', 20);
