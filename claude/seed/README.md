@@ -12,19 +12,20 @@ Seed databáze je samostatná pracovní část aplikace. Procházení zapisuje p
 
 ## Postup hledání
 
-Pro každý rok zadaného období se provádí obecné hledání názvu kapely a cílené dotazy na Bandzone, Darkzin a Festivaly.eu přes Bing. Nalezené odkazy se ukládají do `seed_sources`function raw() { [native code] }. Stránky se načítají jednotlivě. Runner zpracovává strukturovaná data Schema.org Event/MusicEvent/Festival ve formátu JSON-LD a navíc zdrojové HTML archivy Bandzone (časové značky koncertů) a tabulky koncertů Darkzin. Akce mimo zadané roky, neplatná data a záznamy bez názvu se ignorují.
+Pro každý rok a kombinaci hledaného výrazu se provádí obecné vyhledávání napříč více vyhledávači: Google, Bing a DuckDuckGo. Dotazy obsahují různé výrazy (koncerty, koncert, festival, turné, tour, gigs, live, vystoupení), ale nepoužívají omezení `site:` ani pevný seznam domén. Výsledky se slučují a deduplikují; procházet se mohou stránky z libovolné domény. Konkrétní weby jako Bandzone, Darkzin nebo Festivaly.eu nejsou podmínkou ani prioritním seznamem.
+
+Nalezené odkazy se ukládají do `seed_sources` a stránky se načítají jednotlivě. Každý zdroj se zaznamená i v případě, že se z něj nepodaří vytěžit akci. Extrakce aktuálně podporuje strukturovaná data Schema.org Event/MusicEvent/Festival ve formátu JSON-LD a navíc známé HTML archivy Bandzone a tabulky Darkzin. U ostatních webů se automatické uložení akce zatím opírá o JSON-LD; samotné obecné HTML texty se zatím univerzálně neparsují.
 
 Z nalezených dat se ukládají:
-- kapely do `seed_bands`function raw() { [native code] } a vazby účinkujících do `seed_event_bands`function raw() { [native code] };
-- kluby a místa do `seed_venues`function raw() { [native code] };
-- akce do `seed_events`function raw() { [native code] };
-- navštívené zdroje a důkazy do `seed_sources`function raw() { [native code] } a `seed_source_links`function raw() { [native code] };
-- průběh do `seed_logs`function raw() { [native code] }, přiřazený přes `job_id`function raw() { [native code] }.
+- kapely do `seed_bands` a vazby účinkujících do `seed_event_bands`;
+- kluby a místa do `seed_venues`;
+- akce do `seed_events`;
+- navštívené zdroje a důkazy do `seed_sources` a `seed_source_links`;
+- průběh do `seed_logs`, přiřazený přes `job_id`.
 
-Duplicitní akce se párují podle názvu, data a města; k existujícímu seed záznamu se připojí další důkazní zdroj. Nalezené entity mají stav `pending`function raw() { [native code] }. Import do produkce je samostatný schvalovací krok a runner jej nikdy neprovádí.
+Duplicitní akce se párují podle názvu, data a města; k existujícímu seed záznamu se připojí další důkazní zdroj. Nalezené entity mají stav `pending`. Import do produkce je samostatný schvalovací krok a runner jej nikdy neprovádí.
 
-**Omezení extrakce:** mimo podporované HTML archivy Bandzone a Darkzin se akce automaticky ukládají pouze tehdy, když stránka poskytuje platná strukturovaná data JSON-LD Event. Ostatní stránky se evidují jako zdroje; z běžného textu se nevymýšlí neověřená data.
-
+**Omezení vyhledávání:** veřejné HTML výsledky Google, Bing a DuckDuckGo se mohou lišit podle dostupnosti, regionu, blokování automatizovaných požadavků a změn HTML. Selhání jednoho vyhledávače neblokuje pokus o ostatní.
 ## Instalace
 
 Migrace `migrations/002_seed_live_runner.sql`function raw() { [native code] } přidává stavový JSON do `seed_jobs`function raw() { [native code] } a vazbu logů na úlohu. Po nasazení ji spusť přes `/claude/seed/install/`function raw() { [native code] }. Vyžaduje se HTTP přístup serveru k Bing vyhledávání a k cílovým stránkám. Běh používá MySQL advisory lock, aby souběžné požadavky nespustily stejný krok dvakrát.
