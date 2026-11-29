@@ -452,7 +452,7 @@ function route_seed_test_query(): never
         'bing' => ['label' => 'Bing', 'url' => 'https://www.bing.com/search?q=' . rawurlencode($query)],
         'wiki' => ['label' => 'Wikipedia', 'url' => 'https://' . (current_lang() === 'cs' ? 'cs' : 'en') . '.wikipedia.org/w/api.php?action=query&list=search&srsearch=' . rawurlencode($query) . '&format=json&utf8=1'],
         'bandzone' => ['label' => 'Bandzone · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:bandzone.cz ' . $query)],
-        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:hudbapunk.wz.cz ' . $query)],
+        'punkhudba' => ['label' => 'hudbapunk.wz.cz · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('(site:hudbapunk.wz.cz OR site:punkhudba.wz.cz) ' . $query)],
         'festivaly' => ['label' => 'festivaly.eu · hledání v indexu', 'url' => 'https://www.google.com/search?q=' . rawurlencode('site:festivaly.eu ' . $query)],
     ];
     if ($query === '' || !isset($targets[$source])) {
@@ -484,6 +484,7 @@ function route_seed_test_query(): never
                     $label = trim(preg_replace('/\\s+/u', ' ', html_entity_decode(strip_tags($match[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?? '');
                     if ($label === '' || mb_strlen($label) < 3 || str_starts_with($href, '#') || str_starts_with($href, 'javascript:')) continue;
                     if (str_starts_with($href, '//')) $href = 'https:' . $href;
+                    if (str_contains($href, 'google.com/url?')) { parse_str((string)parse_url($href, PHP_URL_QUERY), $urlParams); if (!empty($urlParams['q']) && is_string($urlParams['q'])) $href = $urlParams['q']; }
                     $items[$label] = $label . "\n" . $href;
                     if (count($items) >= 40) break;
                 }
