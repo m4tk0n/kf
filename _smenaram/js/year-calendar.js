@@ -101,15 +101,15 @@ async function renderYearlyOverview() {
             let rowMonthTitle = `<tr class="month-title-row"><th colspan="31">${monthNames[m]}</th></tr>`;
             let rowDayNames = '<tr class="weekday-row">';
             let rowDayNums = '<tr class="day-num-row">';
-            let rowRaces = '<tr class="shift-row race-days-row">';
-            let rowGarmin = '<tr class="shift-row garmin-days-row">';
-            let rowVirtual = '<tr class="shift-row virtual-days-row">';
+            let rowVirtual = '<tr class="shift-row">';
 
-            const eventTypes = [
-                { type: 'zavod', fallbackColor: '#28a745', row: 'race' },
-                { type: 'medaile', fallbackColor: '#d6a400', row: 'garmin' },
-                { type: 'virtual', fallbackColor: '#4090ff', row: 'virtual' }
-            ];
+            const eventCell = (events, fallbackColor, content) => {
+                if (!events.length) return content;
+                const names = events.map(event => event.nazev || 'Akce').join(', ');
+                const safeTitle = names.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+                const color = events[0].barva || fallbackColor;
+                return content.replace('<CELL>', `title="${safeTitle}" style="background-color:${color}"`);
+            };
 
             for (let d = 1; d <= 31; d++) {
                 if (d <= daysInMonth) {
@@ -118,42 +118,47 @@ async function renderYearlyOverview() {
                     const eventsForDay = raceEvents.filter(event =>
                         event.datum_od <= dateStr && (event.datum_do || event.datum_od) >= dateStr
                     );
-                    rowDayNames += `<th>${shortWeekdays[dateObj.getDay()]}</th>`;
-                    rowDayNums += `<td>${d}</td>`;
+                    const races = eventsForDay.filter(event => event.typ === 'zavod');
+                    const garmin = eventsForDay.filter(event => event.typ === 'medaile');
+                    const virtual = eventsForDay.filter(event => event.typ === 'virtual');
 
-                    eventTypes.forEach(({ type, fallbackColor, row }) => {
-                        const matchingEvents = eventsForDay.filter(event => event.typ === type);
-                        let cell = '<td></td>';
-                        if (matchingEvents.length) {
-                            const eventNames = matchingEvents.map(event => event.nazev || 'Akce').join(', ');
-                            const safeTitle = eventNames.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-                            const eventColor = matchingEvents[0].barva || fallbackColor;
-                            cell = `<td class="shift-person3" title="${safeTitle}" style="background-color:${eventColor}">•</td>`;
-                        }
+                    let weekdayCell = `<th>${shortWeekdays[dateObj.getDay()]}</th>`;
+                    let dayNumberCell = `<td>${d}</td>`;
+                    let virtualCell = '<td></td>';
 
-                        if (row === 'race') rowRaces += cell;
-                        else if (row === 'garmin') rowGarmin += cell;
-                        else rowVirtual += cell;
-                    });
+                    if (races.length) {
+                        const title = races.map(event => event.nazev || 'Akce').join(', ');
+                        const safeTitle = title.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+                        weekdayCell = `<th title="${safeTitle}" style="background-color:${races[0].barva || '#28a745'}">${shortWeekdays[dateObj.getDay()]}</th>`;
+                    }
+                    if (garmin.length) {
+                        const title = garmin.map(event => event.nazev || 'Akce').join(', ');
+                        const safeTitle = title.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&gt;').replace(/>/g, '&gt;');
+                        dayNumberCell = `<td title="${safeTitle}" style="background-color:${garmin[0].barva || '#d6a400'}">${d}</td>`;
+                    }
+                    if (virtual.length) {
+                        const title = virtual.map(event => event.nazev || 'Akce').join(', ');
+                        const safeTitle = title.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&gt;').replace(/>/g, '&gt;');
+                        virtualCell = `<td class="shift-person3" title="${safeTitle}" style="background-color:${virtual[0].barva || '#4090ff'}">•</td>`;
+                    }
+
+                    rowDayNames += weekdayCell;
+                    rowDayNums += dayNumberCell;
+                    rowVirtual += virtualCell;
                 } else {
                     rowDayNames += '<th class="empty-cell"></th>';
                     rowDayNums += '<td class="empty-cell"></td>';
-                    rowRaces += '<td class="empty-cell"></td>';
-                    rowGarmin += '<td class="empty-cell"></td>';
                     rowVirtual += '<td class="empty-cell"></td>';
                 }
             }
 
             rowDayNames += '</tr>';
             rowDayNums += '</tr>';
-            rowRaces += '</tr>';
-            rowGarmin += '</tr>';
             rowVirtual += '</tr>';
-            table.innerHTML = `<thead>${rowMonthTitle}${rowDayNames}</thead><tbody>${rowDayNums}${rowRaces}${rowGarmin}${rowVirtual}</tbody>`;
+            table.innerHTML = `<thead>${rowMonthTitle}${rowDayNames}</thead><tbody>${rowDayNums}${rowVirtual}</tbody>`;
             monthBlock.appendChild(table);
             container.appendChild(monthBlock);
         }
-
         scrollToCurrentMonth();
         return;
     }
