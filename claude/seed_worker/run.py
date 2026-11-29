@@ -42,7 +42,7 @@ def api(session, method, path, payload=None):
         raise RuntimeError(
             f"Seed API request failed: method={method}, path={path}, "
             f"HTTP {response.status_code}, request_id={request_id}, url={response.url}, "
-            f"response_headers={dict(response.headers)}, response_body={response.text[:5000]}"
+            f"content_type={response.headers.get('Content-Type', '')!r}, response_body={response.text[:5000]}"
         )
     try:
         return response.json()
