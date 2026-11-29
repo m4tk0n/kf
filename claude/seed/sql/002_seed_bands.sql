@@ -1,10 +1,12 @@
 -- claude/seed/sql/002_seed_bands.sql
--- Kapely nalezené agentem; žánr zůstává jednoduchý text pro ruční opravu při schválení.
+-- Kapely nalezené agentem; město a žánr odkazují na sdílené číselníky.
 CREATE TABLE IF NOT EXISTS `{prefix}seed_bands` (
   `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(255) NOT NULL,
   `name_normalized` VARCHAR(255) NOT NULL,
   `country_code` CHAR(2) CHARACTER SET ascii COLLATE ascii_bin NULL DEFAULT NULL,
+  `city_id` SMALLINT UNSIGNED NULL DEFAULT NULL,
+  `genre_id` SMALLINT UNSIGNED NULL DEFAULT NULL,
   `city` VARCHAR(150) NULL DEFAULT NULL,
   `genre` VARCHAR(255) NULL DEFAULT NULL,
   `description` TEXT NULL,
@@ -20,6 +22,10 @@ CREATE TABLE IF NOT EXISTS `{prefix}seed_bands` (
   PRIMARY KEY (`id`),
   KEY `idx_name_normalized` (`name_normalized`),
   KEY `idx_country_city` (`country_code`, `city`),
+  KEY `idx_city_id` (`city_id`),
+  KEY `idx_genre_id` (`genre_id`),
   KEY `idx_status` (`status`),
-  KEY `idx_matched_band` (`matched_band_id`)
+  KEY `idx_matched_band` (`matched_band_id`),
+  CONSTRAINT `{prefix}fk_seed_bands_city` FOREIGN KEY (`city_id`) REFERENCES `{prefix}cities` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `{prefix}fk_seed_bands_genre` FOREIGN KEY (`genre_id`) REFERENCES `{prefix}genres` (`id`) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET={charset} COLLATE={collation};
