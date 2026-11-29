@@ -588,3 +588,35 @@ body.filter-mode #monthly-view .shift-person3 {
     background-color: #f0f0f4;
 }
 
+
+/* Seznam závodních akcí v ročním přehledu */
+.races-container {
+    padding: 8px 10px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.race-event {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 10px;
+    background: #ffffff;
+    border-left: 4px solid #e53935;
+    border-radius: 3px;
+}
+.race-event-virtual { border-left-color: #4090ff; }
+.race-event-medaile { border-left-color: #d6a400; }
+.race-event-dates {
+    flex: 0 0 82px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.race-event-details { min-width: 0; }
+.race-event-name { font-weight: bold; }
+.race-event-description {
+    margin-top: 3px;
+    font-size: 13px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
