@@ -135,7 +135,17 @@ def run_job(session, job):
 
 def main():
     session = make_session()
-    job = api(session, "GET", "next").get("job")
+    result = None
+    for attempt in range(12):
+        try:
+            result = api(session, "GET", "next")
+            break
+        except Exception as exc:
+            if attempt == 11:
+                raise
+            print(f"Čekám na nasazení seed API ({attempt + 1}/12): {str(exc)[:180]}", flush=True)
+            time.sleep(15)
+    job = (result or {}).get("job")
     if not job:
         print("SEED QUEUE EMPTY")
         return
