@@ -12,7 +12,7 @@
     <form method="post" action="<?= e(url('seed/run')) ?>" class="stack" data-seed-run-form>
       <?= csrf_field() ?>
       <label><?= e(t('seed.run.kind')) ?>
-        <select name="kind" disabled>
+        <select name="kind">
           <option value="band" selected><?= e(t('seed.run.bands')) ?></option>
           <option value="event" disabled><?= e(t('seed.run.events')) ?> (<?= e(t('seed.run.soon')) ?>)</option>
           <option value="venue" disabled><?= e(t('seed.run.venues')) ?> (<?= e(t('seed.run.soon')) ?>)</option>
