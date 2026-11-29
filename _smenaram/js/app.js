@@ -280,9 +280,10 @@ async function renderRacesOverview() {
                 const [, month, day] = value.split('-');
                 return `${Number(day)}.${Number(month)}.`;
             };
-            dates.textContent = event.datum_od === event.datum_do
+            const eventEndDate = event.datum_do || event.datum_od;
+            dates.textContent = event.datum_od === eventEndDate
                 ? formatShortDate(event.datum_od)
-                : `${formatShortDate(event.datum_od)} – ${formatShortDate(event.datum_do)}`;
+                : `${formatShortDate(event.datum_od)} – ${formatShortDate(eventEndDate)}`;
 
             const details = document.createElement('div');
             details.className = 'race-event-details';
