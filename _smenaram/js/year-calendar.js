@@ -73,6 +73,72 @@ async function renderYearlyOverview() {
     // Načítanie všetkých zmien pre vybraný rok
     const startStr = `${displayYear}-01-01`;
     const endStr = `${displayYear}-12-31`;
+
+    if (isRacesMode) {
+        let raceEvents;
+        try {
+            raceEvents = await loadRaceEvents(startStr, endStr);
+        } catch (error) {
+            console.error('Roční přehled závodních akcí se nepodařilo načíst.', error);
+            if (isRacesMode && isYearlyView && displayYear === year) {
+                container.textContent = 'Závodní akce se nepodařilo načíst.';
+            }
+            return;
+        }
+
+        if (!isRacesMode || !isYearlyView || displayYear !== year) return;
+
+        const shortWeekdays = ['Ne', 'Po', 'Út', 'St', 'Čt', 'Pá', 'So'];
+        for (let m = 0; m < 12; m++) {
+            const monthBlock = document.createElement('div');
+            monthBlock.className = 'year-month-block';
+            monthBlock.id = `year-month-${m}`;
+
+            const table = document.createElement('table');
+            table.className = 'year-month-table';
+            const daysInMonth = new Date(displayYear, m + 1, 0).getDate();
+            let rowMonthTitle = `<tr class="month-title-row"><th colspan="31">${monthNames[m]}</th></tr>`;
+            let rowDayNames = '<tr class="weekday-row">';
+            let rowDayNums = '<tr class="day-num-row">';
+            let rowEvents = '<tr class="shift-row race-days-row">';
+
+            for (let d = 1; d <= 31; d++) {
+                if (d <= daysInMonth) {
+                    const dateObj = new Date(displayYear, m, d);
+                    const dateStr = formatDate(dateObj);
+                    const eventsForDay = raceEvents.filter(event =>
+                        event.datum_od <= dateStr && (event.datum_do || event.datum_od) >= dateStr
+                    );
+                    rowDayNames += `<th>${shortWeekdays[dateObj.getDay()]}</th>`;
+                    rowDayNums += `<td${dateStr === todayStr ? ' class="is-today"' : ''}>${d}</td>`;
+
+                    if (eventsForDay.length) {
+                        const eventNames = eventsForDay.map(event => event.nazev || 'Akce').join(', ');
+                        const safeTitle = eventNames.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+                        const eventColor = eventsForDay[0].barva || '#28a745';
+                        rowEvents += `<td class="has-race-date" title="${safeTitle}" style="--race-date-color:${eventColor}"><span class="year-race-mark"></span></td>`;
+                    } else {
+                        rowEvents += '<td></td>';
+                    }
+                } else {
+                    rowDayNames += '<th class="empty-cell"></th>';
+                    rowDayNums += '<td class="empty-cell"></td>';
+                    rowEvents += '<td class="empty-cell"></td>';
+                }
+            }
+
+            rowDayNames += '</tr>';
+            rowDayNums += '</tr>';
+            rowEvents += '</tr>';
+            table.innerHTML = `<thead>${rowMonthTitle}${rowDayNames}</thead><tbody>${rowDayNums}${rowEvents}</tbody>`;
+            monthBlock.appendChild(table);
+            container.appendChild(monthBlock);
+        }
+
+        scrollToCurrentMonth();
+        return;
+    }
+
     await loadShifts(startStr, endStr);
 
     const shortWeekdays = ['Ne', 'Po', 'Út', 'St', 'Čt', 'Pá', 'So'];
