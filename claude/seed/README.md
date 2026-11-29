@@ -90,3 +90,14 @@ Pravidla migrací:
 5. Po nasazení nové migrace se přihlas jako uživatel ID 2 a spusť instalátor. Samotný deployment databázi nemění.
 
 Evidence migrací je samostatná seed tabulka a nijak nezasahuje do produkčního schématu.
+
+
+## Soukromé nástroje uživatele ID 2
+
+Stránka Seed history obsahuje vlastní navigaci: historii úloh, log AI workeru, přehled čekajících seed záznamů, validator, DB a odkaz na instalátor. Všechny stránky ověřují skutečnou aktivní session uživatele ID 2. Rozhraní používá kompaktní písmo 8 px.
+
+- Logy AI workeru se ukládají do seed_logs; nejsou to aplikační bezpečnostní logy. Worker posílá řádky stdout/stderr přes chráněné API.
+- Tabulka seed_logs se vytvoří migrací migrations/001_seed_logs.sql. Po nasazení je nutné spustit instalátor seed databáze.
+- Schvalování zatím zobrazuje souhrn a frontu pending seed entit; stránka nic automaticky nepřenáší do produkce.
+- Validator provádí pouze kontroly konzistence a data nemění.
+- DB přehled uvádí počet řádků, velikost dat a indexů v KB a poslední dostupný čas zápisu.
