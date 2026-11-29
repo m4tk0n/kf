@@ -642,6 +642,13 @@ body.filter-mode #monthly-view .shift-person3 {
     flex: 1;
     min-width: 0;
 }
+.race-type-color-row #race-color {
+    flex: 0 0 76px;
+    width: 76px;
+    height: 38px;
+    aspect-ratio: 2 / 1;
+    padding: 0;
+}
 .race-modal-content label { font-size: 13px; font-weight: 600; color: #444; }
 .race-modal-content input,
 .race-modal-content select,
