@@ -28,7 +28,7 @@ function api_seed_handle(string $sub): never
     foreach (['seed_events', 'seed_venues'] as $table) {
         $hasCityId = (int)q(
             'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
-            [seed_table($table), 'city_id']
+            [(string)cfg('db.prefix') . $table, 'city_id']
         )->fetchColumn();
         if (!$hasCityId) {
             json_out([
