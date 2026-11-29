@@ -246,7 +246,7 @@ def search_web(query, limit=8):
         try:
             response = session.get(endpoint, params=params, timeout=HTTP_TIMEOUT)
             if engine == "Bing RSS" and response.status_code == 200:
-                rss = BeautifulSoup(response.text[:1_800_000], "xml")
+                rss = BeautifulSoup(response.text[:1_800_000], "html.parser")
                 added = 0
                 for item in rss.select("item"):
                     url = canonical_url(item.link.get_text(strip=True) if item.link else "", endpoint)
