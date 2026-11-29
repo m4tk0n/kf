@@ -110,6 +110,21 @@ def _first(value) -> str:
                 return result
     return ""
 
+def _performer_bands(value, fallback: dict) -> list[dict]:
+    """Return every named performer from Event JSON-LD, retaining the searched band."""
+    values = value if isinstance(value, list) else [value]
+    result, seen = [], set()
+    for item in values:
+        name = _first(item)
+        key = name.casefold()
+        if name and key not in seen:
+            seen.add(key)
+            result.append({"name": name[:255], "country_iso2": fallback.get("country", "")})
+    fallback_name = str(fallback.get("name") or "").strip()
+    if fallback_name and fallback_name.casefold() not in seen:
+        result.append({"name": fallback_name[:255], "country_iso2": fallback.get("country", "")})
+    return result
+
 
 def extract_jsonld(html: str, page_url: str, band: dict) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
@@ -168,7 +183,7 @@ def extract_jsonld(html: str, page_url: str, band: dict) -> list[dict]:
                     "www": event_url[:300], "price": "",
                 },
                 "venue": venue, "source_url": event_url[:255], "source_domain": urlsplit(event_url).hostname or "",
-                "bands": [{"name": band["name"], "country_iso2": band.get("country", "")}],
+                "bands": _performer_bands(obj.get("performer"), band),
             })
     return result
 
