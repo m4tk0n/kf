@@ -5,7 +5,7 @@ import os, sys, time
 from urllib.parse import parse_qs, unquote, urlsplit
 import requests
 from bs4 import BeautifulSoup
-sys.path.insert(0, os.path.abspath("claude/worker"))
+sys.path.insert(0, os.path.abspath("claude/seed_worker"))
 import collectors
 from collectors import extract_page, fetch_html, make_session, source_kind, clean_url, source_pages
 
