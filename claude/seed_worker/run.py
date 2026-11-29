@@ -3,6 +3,7 @@
 # [seed-retry] one-time integration run against the latest queued Vision Days job
 # Apache now routes /claude/api/seed/* to the isolated PHP API.
 # [seed-retry] rerun after decoding Bing result URLs.
+# [seed-retry] exclude search-engine self-links and keep real result anchors.
 from __future__ import annotations
 import os, sys, time
 from urllib.parse import parse_qs, unquote, urlsplit
