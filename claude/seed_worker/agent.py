@@ -239,7 +239,7 @@ def _log_http_failure(reporter, service, requested_url, response=None, elapsed_m
         "final_url": getattr(response, "url", "") if response is not None else "",
         "http_status": int(response.status_code) if response is not None else None,
         "duration_ms": int(elapsed_ms),
-        "response_size_bytes": len(getattr(response, "content", b"") or b"") if response is not None else 0,
+        "response_size_bytes": (len(getattr(response, "_content", b"") or b"") or int(headers.get("Content-Length", 0) or 0)) if response is not None else 0,
         "content_type": headers.get("Content-Type", "") if headers else "",
         "request_id": (headers.get("x-request-id") or headers.get("x-correlation-id") or headers.get("x-goog-request-id") or "") if headers else "",
         "error_type": type(exc).__name__ if exc is not None else "http_error",
@@ -355,6 +355,7 @@ def safe_read_page(url, reporter=None):
         for _ in range(5):
             parsed = urlsplit(current)
             if not _public_host(parsed.hostname or ""):
+                _log_http_failure(reporter, "open_page", current, detail="Blocked non-public host before HTTP request")
                 return {"error": "blocked_non_public_host", "url": current}
             request_started = time.monotonic()
             response = session.get(current, timeout=HTTP_TIMEOUT, allow_redirects=False, stream=True)
@@ -364,7 +365,9 @@ def safe_read_page(url, reporter=None):
                 response.close()
                 current = canonical_url(location, current)
                 if not current:
-                    return {"error": "invalid_redirect"}
+                    _log_http_failure(reporter, "open_page", url, response,
+                                      request_elapsed_ms, detail="Redirect Location was invalid")
+                    return {"error": "invalid_redirect", "url": url}
                 continue
             break
         if response is None:
