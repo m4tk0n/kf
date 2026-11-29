@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * GitHub Actions seed worker API. Writes only to seed_* tables.
+ * GitHub Actions seed worker API. Writes research proposals to seed_* tables and verified cities to the shared cities catalogue.
  * Authentication reuses AI_WRITE_KEY but never calls the production AI import API.
  */
 function api_seed_handle(string $sub): never

@@ -17,6 +17,7 @@ Autonomous Python research agent for the K&F seed database. The agent plans new 
 - The country is resolved through the production `countries.iso2` table. The city row is inserted into the production `cities` table with the correct `country_id` and a transliterated `name_ascii` value.
 - Existing cities are reused; a country-scoped database advisory lock prevents concurrent workers from creating the same city twice. Seed event and venue proposals retain the resulting `city_id`.
 - If the city or country cannot be resolved, the worker does not create a city row and logs a warning.
+- Before the first run after deployment, the active administrator account with user ID 2 must open `/claude/seed/install` and run the database update. This applies migrations `003` and `004` that add the city links to seed proposals. The API blocks writes until both migrations are present.
 
 ## Required GitHub Actions secrets
 
@@ -32,7 +33,7 @@ The default model is `gemini-3.8-flash`; override with `GEMINI_MODEL` if needed.
 - Search results are leads, not evidence. An event candidate can only cite URLs that the worker actually opened.
 - Dates, city and country are mandatory. No missing date or venue is invented.
 - Each Actions run has bounded time, model turns, searches and page reads. The job is re-queued with a checkpoint when a run ends before the research is complete.
-- The agent respects cancellation requests and does not write to production event/band/venue tables.
+- The agent respects cancellation requests and does not write to production event/band/venue tables. Its only direct production-catalogue write is the verified city insert/reuse described above.
 - Review remains manual in the seed moderation flow.
 
 ## Error diagnostics
