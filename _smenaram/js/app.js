@@ -106,24 +106,28 @@ document.addEventListener('DOMContentLoaded', () => {
     const raceDateTo = document.getElementById('race-date-to');
     const raceError = document.getElementById('race-form-error');
     const raceColor = document.getElementById('race-color');
+    const raceColorTrigger = document.getElementById('race-color-trigger');
+    const raceColorModal = document.getElementById('race-color-modal');
     const raceCity = document.getElementById('race-city');
 
     function updateRaceColorState() {
         if (!raceType || !raceColor) return;
 
         const isRace = raceType.value === 'zavod';
-        raceColor.disabled = isRace;
-
         if (isRace) {
             raceColor.value = '#28a745';
         } else if (raceColor.value === '#28a745') {
             raceColor.value = '#4090ff';
         }
 
-        raceColor.style.backgroundColor = raceColor.value;
-        raceColor.style.color = ['#f57c00', '#d6a400', '#00acc1'].includes(raceColor.value)
-            ? '#222'
-            : '#fff';
+        if (raceColorTrigger) {
+            raceColorTrigger.disabled = isRace;
+            raceColorTrigger.style.backgroundColor = raceColor.value;
+        }
+        raceColorModal?.classList.add('hidden');
+        raceColorModal?.querySelectorAll('.race-color-option').forEach(option => {
+            option.classList.toggle('selected', option.dataset.color === raceColor.value);
+        });
     }
 
     function updateRaceDateTo() {
@@ -143,6 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function closeRaceModal() {
         raceModal?.classList.add('hidden');
+        raceColorModal?.classList.add('hidden');
         raceForm?.reset();
         if (raceError) raceError.textContent = '';
     }
@@ -165,7 +170,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     raceType?.addEventListener('change', updateRaceDateTo);
-    raceColor?.addEventListener('change', updateRaceColorState);
+    raceColorTrigger?.addEventListener('click', () => {
+        if (raceType?.value !== 'zavod') raceColorModal?.classList.remove('hidden');
+    });
+    raceColorModal?.querySelectorAll('.race-color-option').forEach(option => {
+        option.addEventListener('click', () => {
+            if (raceType?.value === 'zavod') return;
+            raceColor.value = option.dataset.color;
+            updateRaceColorState();
+        });
+    });
+    raceColorModal?.addEventListener('click', event => {
+        if (event.target === raceColorModal) raceColorModal.classList.add('hidden');
+    });
     raceDateFrom?.addEventListener('change', updateRaceDateTo);
     document.getElementById('race-cancel-btn')?.addEventListener('click', closeRaceModal);
     raceModal?.addEventListener('click', event => {
