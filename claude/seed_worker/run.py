@@ -257,8 +257,43 @@ def run_job(session, job):
     return stats
 
 def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(description="K&F seed collector")
+    parser.add_argument(
+        "--url",
+        metavar="URL",
+        help="načte přímo zadanou cílovou URL místo převzetí úlohy z fronty",
+    )
+    parser.add_argument(
+        "--retry-last",
+        action="store_true",
+        help="znovu zařadí poslední seed úlohu před načtením fronty",
+    )
+    args = parser.parse_args()
+
     session = make_session()
-    if "--retry-last" in sys.argv:
+
+    if args.url:
+        target_url = clean_url(args.url)
+        if not target_url or target_url != args.url.strip():
+            parser.error("--url musí být úplná platná HTTP(S) adresa")
+        started = time.monotonic()
+        html, status = fetch_html(session, target_url)
+        elapsed_ms = round((time.monotonic() - started) * 1000)
+        soup = BeautifulSoup(html, "html.parser") if html else None
+        title = soup.title.get_text(" ", strip=True) if soup and soup.title else ""
+        print("URL:", target_url, flush=True)
+        print("HTTP status:", status, flush=True)
+        print("Downloaded bytes:", len(html.encode("utf-8")), flush=True)
+        print("Elapsed ms:", elapsed_ms, flush=True)
+        print("Title:", title or "(nenalezen)", flush=True)
+        if not html:
+            raise SystemExit(1)
+        return
+
+    if args.retry_last:
+        print("RETRY LATEST SEED JOB:", api_retry(session, "POST", "retry-last", {}), flush=True)
         print("RETRY LATEST SEED JOB:", api_retry(session, "POST", "retry-last", {}), flush=True)
     result = api_retry(session, "GET", "next")
     job = (result or {}).get("job")
