@@ -16,6 +16,10 @@ $cases = [
         'https://duckduckgo.com/l/?uddg=' . rawurlencode('https://example.org/gig'),
         'https://example.org/gig',
     ],
+    'DuckDuckGo relative redirect' => [
+        '/l/?uddg=' . rawurlencode('https://example.org/relative-gig'),
+        'https://example.org/relative-gig',
+    ],
     'Bing base64url redirect' => [
         'https://www.bing.com/ck/a?u=' . rawurlencode(
             'a1' . rtrim(strtr(base64_encode('https://example.org/concert'), '+/', '-_'), '=')
