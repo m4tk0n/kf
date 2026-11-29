@@ -2,7 +2,7 @@
 
 ## Priorita
 
-Primárně se vyhledávají české a slovenské kapely žánrů punk, punk rock, ska punk, hardcore punk, melodic hardcore punk a blízkých odnoží. Zdrojem jsou především oficiální koncertní kalendáře kapel, pořadatelé, kluby, festivaly a ověřitelné předprodeje.
+Primárně se vyhledávají české a slovenské kapely žánrů punk, punk rock, ska punk, hardcore punk, melodic hardcore punk a blízkých odnoží. V ČR a SR se rozsah rozšiřuje také o rock, metal a příbuzné podžánry. V zahraničí se nová místa a koncertní historie vyhledávají pouze u českých a slovenských punkových kapel a příbuzných žánrů; již dříve nalezená zahraniční místa z metalové větve zůstávají zachována. Zdrojem jsou především oficiální koncertní kalendáře kapel, pořadatelé, kluby, festivaly a ověřitelné předprodeje.
 
 ## Pravidla pro akce
 
@@ -10,7 +10,7 @@ Primárně se vyhledávají české a slovenské kapely žánrů punk, punk rock
 - U festivalu se ukládá celý dohledaný program, tedy i účinkující jiných žánrů.
 - Samostatné koncerty kapel jiných žánrů bez punkové kapely se do event seedu nezařazují.
 - Kapely jiných žánrů, které se objeví v programech, se přesto ukládají do `bands_2026.jsonl` jako samostatné entity. Jejich koncertní historie se samostatně nerozšiřuje.
-- Zahraniční punkové kapely lze evidovat jako účinkující festivalu/akce, ale jejich samostatné zahraniční koncerty a místa se v této výzkumné fázi nevyhledávají.
+- Zahraniční punkové kapely lze evidovat jako účinkující festivalu/akce, ale jejich samostatné koncertní historie se nerozšiřují. Zahraniční koncerty českých a slovenských punkových kapel se naopak evidují včetně míst konání.
 - Více koncertů stejné kapely v jeden den na různých místech se ponechává jako samostatné akce. Časová kolize není důvod k vyřazení.
 - Turné má nadřazený záznam typu `tour`; každá zastávka je samostatný event.
 - Opakované festivalové ročníky jsou samostatné akce. Stejný název sám o sobě neznamená turné.
@@ -29,10 +29,17 @@ Toto je průběžný výzkumný/staging seed, nikoli hotový SQL import do produ
 
 ## Aktuální počty záznamů (29. 11. 2026)
 
-- Akce a festivaly: 455
-- Nadřazené záznamy turné: 6
-- Celkem záznamů v `events_2026.jsonl`: 461
-- Kapely: 313
-- Místa konání: 308
+- Akce a festivaly / záznamy: 532
+- Kapely: 491
+- Místa konání: 315 (291 CZ, 17 SK, 3 PL, 3 DE, 1 GB)
 
 Počty jsou průběžné a mění se s pokračujícím výzkumem. Záznamy míst mají zatím často pouze lokalitu a název převzatý z programu; přesná adresa a identita prostoru nejsou automaticky považovány za ověřené.
+
+
+## Zahraniční místa ověřená v aktuální etapě
+
+- Polsko: Druid (Ruda Śląska), 2 Koła (Varšava), Ultra Chaos Piknik (Żelebsko).
+- Německo: L'86 (Finsterwalde), Underground Club (Eggenthal), Wunstock Festival (Wunsiedel).
+- Velká Británie: The Rock Bottom (Falkirk).
+
+U části míst je zatím doložen název a účinkování kapely, ale nikoli přesná adresa nebo přesná identita festivalového areálu. Takové záznamy zůstávají označené odpovídající úrovní ověření a nejsou vydávány za plně ověřené provozovny.
