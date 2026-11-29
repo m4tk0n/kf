@@ -466,7 +466,11 @@ function route_seed_test_query(): never
         if ($response['status'] < 200 || $response['status'] >= 300) {
             throw new RuntimeException('Zdroj vrátil HTTP ' . $response['status'] . '.');
         }
-        if ($source === 'wiki') {
+        if ($source !== 'wiki' && preg_match('~(?:emsg=SG_REL|SG_REL)~i', $response['body'])) {
+            $output = "Google vrátil pomocnou nebo chybovou stránku místo výsledků vyhledávání.\n"
+                . "HTTP 200 potvrzuje pouze načtení stránky, nikoli úspěšné vyhledání.\n"
+                . "Zkus dotaz zopakovat později nebo použij jiný zdroj.";
+        } elseif ($source === 'wiki') {
             $data = json_decode($response['body'], true);
             $lines = [];
             foreach ((array)($data['query']['search'] ?? []) as $item) {
