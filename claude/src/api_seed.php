@@ -131,3 +131,5 @@ function api_seed_handle(string $sub): never
     }
     json_out(['error' => 'not_found'], 404);
 }
+
+// Deployment marker: isolated Python seed API, including retry/progress endpoints.
