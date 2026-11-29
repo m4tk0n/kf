@@ -634,6 +634,14 @@ body.filter-mode #monthly-view .shift-person3 {
     gap: 7px;
 }
 .race-modal-content h3 { text-align: center; margin: 0 0 8px; }
+.race-type-color-row {
+    display: flex;
+    gap: 7px;
+}
+.race-type-color-row select {
+    flex: 1;
+    min-width: 0;
+}
 .race-modal-content label { font-size: 13px; font-weight: 600; color: #444; }
 .race-modal-content input,
 .race-modal-content select,
