@@ -650,12 +650,46 @@ body.filter-mode #monthly-view .shift-person3 {
     flex: 1;
     min-width: 0;
 }
-.race-type-color-row #race-color {
+.race-type-color-row #race-color-trigger {
     flex: 0 0 76px;
     width: 76px;
     height: 38px;
-    aspect-ratio: 2 / 1;
     padding: 0;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    background: #4090ff;
+    cursor: pointer;
+}
+.race-type-color-row #race-color-trigger:disabled {
+    opacity: 1;
+    cursor: default;
+}
+.race-color-modal-content {
+    width: auto;
+    max-width: 260px;
+    padding: 18px;
+}
+.race-color-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 44px);
+    gap: 12px;
+}
+.race-color-option {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 2px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background: var(--swatch-color);
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
+}
+.race-color-option:active {
+    transform: scale(.92);
+}
+.race-color-option.selected {
+    outline: 3px solid #333;
+    outline-offset: 2px;
 }
 .race-modal-content label { font-size: 13px; font-weight: 600; color: #444; }
 .race-modal-content input,
