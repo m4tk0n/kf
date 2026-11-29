@@ -131,7 +131,6 @@ function toggleYearlyView() {
     checkBtn?.classList.remove('disabled');
     pencilBtn?.classList.remove('disabled');
     yearlyView?.classList.add('hidden');
-    racesView?.classList.add('hidden');
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
     racesBtn?.classList.remove('active');
@@ -154,7 +153,6 @@ function changeYear(delta) {
 function toggleRacesView() {
     const monthlyView = document.getElementById('monthly-view');
     const yearlyView = document.getElementById('yearly-view');
-    const racesView = document.getElementById('races-view');
     const menuBtn = document.getElementById('menu-btn');
     const racesBtn = document.getElementById('races-btn');
     const checkBtn = document.getElementById('check-btn');
@@ -168,7 +166,6 @@ function toggleRacesView() {
     checkBtn?.classList.remove('active');
 
     yearlyView?.classList.add('hidden');
-    racesView?.classList.add('hidden');
     monthlyView?.classList.remove('hidden');
     menuBtn?.classList.remove('active');
     racesBtn?.classList.toggle('active', isRacesMode);
