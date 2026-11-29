@@ -4,7 +4,7 @@ import unittest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from agent import _record_event, canonical_url, domain_of
+from agent import _record_event, _search_result_links, canonical_url, domain_of
 
 
 class AgentStateTests(unittest.TestCase):
@@ -109,6 +109,37 @@ class AgentStateTests(unittest.TestCase):
 
     def test_domain_normalization(self):
         self.assertEqual(domain_of("https://www.example.org/page"), "example.org")
+
+
+class SearchResultParserTests(unittest.TestCase):
+    def test_google_generic_anchor_fallback(self):
+        html = """
+        <html><head><title>Google Search</title></head><body>
+        <a href="https://example.org/vision-days-2020">Vision Days 2020 – koncerty</a>
+        <a href="https://www.google.com/preferences">Settings</a>
+        </body></html>
+        """
+        results, diagnostics = _search_result_links(html, "Google", "https://www.google.com/search", 8)
+        self.assertEqual([item["url"] for item in results], ["https://example.org/vision-days-2020"])
+        self.assertEqual(diagnostics["anchors"], 2)
+        self.assertEqual(diagnostics["external"], 1)
+
+    def test_bing_redirect_decoding(self):
+        html = """
+        <html><body><li class="b_algo"><h2>
+        <a href="https://www.bing.com/ck/a?u=https%3A%2F%2Fexample.org%2Fconcert">Example concert</a>
+        </h2></li></body></html>
+        """
+        results, _ = _search_result_links(html, "Bing", "https://www.bing.com/search", 8)
+        self.assertEqual(len(results), 1)
+        self.assertEqual(results[0]["url"], "https://example.org/concert")
+
+    def test_duckduckgo_redirect_decoding(self):
+        html = """
+        <html><body><a class="result__a" href="https://duckduckgo.com/l/?uddg=https%3A%2F%2Fexample.org%2Fevent">Event</a></body></html>
+        """
+        results, _ = _search_result_links(html, "DuckDuckGo", "https://html.duckduckgo.com/html/", 8)
+        self.assertEqual(results[0]["url"], "https://example.org/event")
 
 
 if __name__ == "__main__":
