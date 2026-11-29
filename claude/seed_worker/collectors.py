@@ -201,7 +201,7 @@ def extract_bandzone(html: str, page_url: str, band: dict) -> list[dict]:
     for time_node in soup.select("time[datetime], time[data-date], [data-start-date]"):
         raw_date = time_node.get("datetime") or time_node.get("data-date") or time_node.get("data-start-date") or ""
         event_date, _ = parse_date(raw_date)
-        if not event_date or event_date > TODAY.isoformat():
+        if not event_date or (not ALLOW_FUTURE_EVENTS and event_date > TODAY.isoformat()):
             continue
         container = time_node
         for _ in range(5):
@@ -273,7 +273,7 @@ def extract_darkzin(html: str, page_url: str, band: dict) -> list[dict]:
             if len(cells) < 4:
                 continue
             date_from, _ = parse_date(_text(cells[0]))
-            if not date_from or date_from > TODAY.isoformat():
+            if not date_from or (not ALLOW_FUTURE_EVENTS and date_from > TODAY.isoformat()):
                 continue
             title = _text(cells[1])
             venue_name = _text(cells[2])
@@ -310,7 +310,7 @@ def extract_festivaly(html: str, page_url: str, band: dict) -> list[dict]:
         if not text or band["name"].casefold() not in text.casefold():
             continue
         event_date, _ = parse_date(text)
-        if not event_date or event_date > TODAY.isoformat():
+        if not event_date or (not ALLOW_FUTURE_EVENTS and event_date > TODAY.isoformat()):
             continue
         anchors = [a for a in node.select("a[href]") if _text(a)]
         if not anchors:
