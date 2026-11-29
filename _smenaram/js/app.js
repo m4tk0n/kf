@@ -272,6 +272,7 @@ async function renderRacesOverview() {
         events.forEach(event => {
             const item = document.createElement('article');
             item.className = `race-event race-event-${event.typ}`;
+            if (event.barva) item.style.borderLeftColor = event.barva;
 
             const dates = document.createElement('div');
             dates.className = 'race-event-dates';
