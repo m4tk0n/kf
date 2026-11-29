@@ -10,24 +10,85 @@ function seed_live_log(int $job, string $level, string $message): void
         [$job, $level, '[JOB #' . $job . '] ' . mb_substr($message, 0, 3900), time()]);
 }
 
+function seed_live_resolve_url(string $base, string $location): string
+{
+    $location = trim($location);
+    if ($location === '') return $base;
+    if (preg_match('~^https?://~i', $location)) return $location;
+    $p = parse_url($base);
+    if (!is_array($p) || empty($p['scheme']) || empty($p['host'])) return $base;
+    $origin = $p['scheme'] . '://' . $p['host'] . (isset($p['port']) ? ':' . $p['port'] : '');
+    if (str_starts_with($location, '//')) return $p['scheme'] . ':' . $location;
+    if (str_starts_with($location, '/')) return $origin . $location;
+    $path = (string)($p['path'] ?? '/');
+    return $origin . rtrim(substr($path, 0, (int)strrpos($path, '/') + 1), '/') . '/' . $location;
+}
+
+/**
+ * Fetches one URL and returns body, final HTTP status and transport metrics.
+ * Metadata contains the effective URL after redirects, downloaded byte count
+ * and elapsed milliseconds. The third return value is additive for old callers.
+ */
 function seed_live_fetch(string $url, int $timeout = 8): array
 {
-    if (!preg_match('~^https?://~i', $url) || strlen($url) > 2048) return ['', 0];
+    $meta = ['requested_url' => $url, 'final_url' => $url, 'size_bytes' => 0, 'duration_ms' => 0];
+    $started = microtime(true);
+    if (!preg_match('~^https?://~i', $url) || strlen($url) > 2048) {
+        $meta['duration_ms'] = (int)round((microtime(true) - $started) * 1000);
+        return ['', 0, $meta];
+    }
     $host = strtolower((string)parse_url($url, PHP_URL_HOST));
-    if ($host === '' || in_array($host, ['localhost', '127.0.0.1'], true)) return ['', 0];
+    if ($host === '' || in_array($host, ['localhost', '127.0.0.1'], true)) {
+        $meta['duration_ms'] = (int)round((microtime(true) - $started) * 1000);
+        return ['', 0, $meta];
+    }
     $headers = "User-Agent: Mozilla/5.0 (compatible; KF-Seed/1.0)\r\nAccept: text/html,application/xhtml+xml,*/*\r\n";
     if (function_exists('curl_init')) {
         $ch = curl_init($url);
-        curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_MAXREDIRS => 3,
-            CURLOPT_CONNECTTIMEOUT => 4, CURLOPT_TIMEOUT => $timeout, CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; KF-Seed/1.0)',
-            CURLOPT_ENCODING => '', CURLOPT_HTTPHEADER => ['Accept: text/html,application/xhtml+xml,*/*']]);
-        $body = curl_exec($ch); $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
-        return [is_string($body) ? mb_substr($body, 0, 2000000) : '', $code];
+        curl_setopt_array($ch, [
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_FOLLOWLOCATION => true,
+            CURLOPT_MAXREDIRS => 3,
+            CURLOPT_CONNECTTIMEOUT => 4,
+            CURLOPT_TIMEOUT => $timeout,
+            CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; KF-Seed/1.0)',
+            CURLOPT_ENCODING => '',
+            CURLOPT_HTTPHEADER => ['Accept: text/html,application/xhtml+xml,*/*']
+        ]);
+        $body = curl_exec($ch);
+        $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        $effective = (string)curl_getinfo($ch, CURLINFO_EFFECTIVE_URL);
+        $downloaded = defined('CURLINFO_SIZE_DOWNLOAD_T')
+            ? (int)curl_getinfo($ch, CURLINFO_SIZE_DOWNLOAD_T)
+            : (int)round((float)curl_getinfo($ch, CURLINFO_SIZE_DOWNLOAD));
+        $elapsedMs = defined('CURLINFO_TOTAL_TIME_T')
+            ? (int)round((float)curl_getinfo($ch, CURLINFO_TOTAL_TIME_T) / 1000)
+            : (int)round((float)curl_getinfo($ch, CURLINFO_TOTAL_TIME) * 1000);
+        curl_close($ch);
+        $meta['final_url'] = $effective !== '' ? $effective : $url;
+        $meta['size_bytes'] = max(0, $downloaded);
+        $meta['duration_ms'] = max(0, $elapsedMs);
+        return [is_string($body) ? mb_substr($body, 0, 2000000) : '', $code, $meta];
     }
-    $ctx = stream_context_create(['http' => ['timeout' => $timeout, 'ignore_errors' => true, 'header' => $headers]]);
-    $body = @file_get_contents($url, false, $ctx); $code = 0;
-    foreach (($http_response_header ?? []) as $h) if (preg_match('~^HTTP/\S+\s+(\d{3})~', $h, $m)) $code = (int)$m[1];
-    return [is_string($body) ? mb_substr($body, 0, 2000000) : '', $code];
+
+    $ctx = stream_context_create(['http' => [
+        'timeout' => $timeout,
+        'ignore_errors' => true,
+        'follow_location' => 1,
+        'max_redirects' => 3,
+        'header' => $headers
+    ]]);
+    $body = @file_get_contents($url, false, $ctx);
+    $code = 0;
+    foreach (($http_response_header ?? []) as $h) {
+        if (preg_match('~^HTTP/\S+\s+(\d{3})~', $h, $m)) $code = (int)$m[1];
+        if (stripos($h, 'Location:') === 0) {
+            $meta['final_url'] = seed_live_resolve_url($meta['final_url'], trim(substr($h, 9)));
+        }
+    }
+    $meta['size_bytes'] = is_string($body) ? strlen($body) : 0;
+    $meta['duration_ms'] = (int)round((microtime(true) - $started) * 1000);
+    return [is_string($body) ? mb_substr($body, 0, 2000000) : '', $code, $meta];
 }
 
 function seed_live_search(string $query): array
@@ -43,7 +104,7 @@ function seed_live_search(string $query): array
     $stats = [];
 
     foreach ($engines as $engine => $endpoint) {
-        [$html, $code] = seed_live_fetch(
+        [$html, $code, $fetchMeta] = seed_live_fetch(
             $endpoint . '?' . http_build_query(['q' => $query, 'num' => 10, 'count' => 10]),
             8
         );
@@ -99,6 +160,9 @@ function seed_live_search(string $query): array
 
         $links = array_values(array_unique($links));
         $stats[] = $engine . ' HTTP ' . $code
+            . ', finální URL ' . $fetchMeta['final_url']
+            . ', ' . $fetchMeta['size_bytes'] . ' B'
+            . ', ' . $fetchMeta['duration_ms'] . ' ms'
             . ', anchorů ' . count($hrefs)
             . ', externích ' . $externalCount
             . ', odkazů ' . count($links)
@@ -465,8 +529,8 @@ function seed_process_step(int $jobId): never
             if ($matched) q('UPDATE '.seed_table('seed_bands').' SET matched_band_id=? WHERE id=?',[$matched,$s['band']]);
             seed_live_log($jobId,'info','Začátek procházení '.$name.' · roky '.$yf.'–'.$yt);
             foreach (['https://www.bing.com/','https://html.duckduckgo.com/html/','https://www.google.com/','https://bandzone.cz/'] as $probe) {
-                [$pb,$pc]=seed_live_fetch($probe,3);
-                seed_live_log($jobId,$pc>=200&&$pc<400?'info':'warning','Test spojení '.$probe.' → HTTP '.$pc.', '.strlen($pb).' B');
+                [$pb,$pc,$pm]=seed_live_fetch($probe,3);
+                seed_live_log($jobId,$pc>=200&&$pc<400?'info':'warning','Test spojení: požadavek '.$probe.' → HTTP '.$pc.', finální URL '.$pm['final_url'].', '.$pm['size_bytes'].' B, '.$pm['duration_ms'].' ms');
             }
         }
         $message=''; $abort='';
@@ -486,13 +550,14 @@ function seed_process_step(int $jobId): never
         } elseif ($s['urls']) {
             $url=array_shift($s['urls']); $s['seen'][$url]=1;
             seed_live_log($jobId,'info','Procházím: '.$url);
-            [$html,$http]=seed_live_fetch($url);
+            [$html,$http,$fetchMeta]=seed_live_fetch($url);
             q('UPDATE '.seed_table('seed_jobs').' SET pages_visited=pages_visited+1 WHERE id=?',[$jobId]);
-            $source=seed_live_source($jobId,$url,$html,$http);
-            seed_live_log($jobId,$http>=200&&$http<400?'info':'warning','Zdroj #'.$source.' HTTP '.$http.' – '.$url);
+            $finalUrl=(string)$fetchMeta['final_url'];
+            $source=seed_live_source($jobId,$finalUrl,$html,$http);
+            seed_live_log($jobId,$http>=200&&$http<400?'info':'warning','Načtení URL: požadavek '.$url.' → HTTP '.$http.', finální URL '.$finalUrl.', '.$fetchMeta['size_bytes'].' B, '.$fetchMeta['duration_ms'].' ms. Zdroj #'.$source);
             $found=0;
             if ($html!=='' && $http>=200 && $http<400) {
-                foreach(seed_live_events($html,$url,$name,$country) as $ev) if(seed_live_save_event($jobId,$source,$ev,$url,$name,$country,$yf,$yt)) $found++;
+                foreach(seed_live_events($html,$finalUrl,$name,$country) as $ev) if(seed_live_save_event($jobId,$source,$ev,$url,$name,$country,$yf,$yt)) $found++;
             }
             if($found) { $s['events']+=$found; q('UPDATE '.seed_table('seed_jobs').' SET events_found=events_found+? WHERE id=?',[$found,$jobId]); }
             seed_live_log($jobId,'info','Strukturované události: '.$found);
