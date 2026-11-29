@@ -45,7 +45,7 @@ VALUES
 ('Fléda', 'Brno', 'CZ', 'Štefánikova 24', NULL, '+420 533 433 432', 'https://www.fleda.cz', NULL),
 ('KNAK', 'Teplice', 'CZ', 'Rooseveltovo náměstí 265/3', NULL, '+420 601 383 965', NULL, NULL),
 ('Falcon Club', 'Klatovy', 'CZ', 'Kpt. Jaroše 118', NULL, '+420 721 611 816', 'https://falconclub.cz', NULL),
-('Frankie Rock Club', 'Nitra', 'SK', 'Mostná 42', '48.3151412, 18.0895657', NULL, 'https://www.frankierock.sk', NULL),
+('Frankie Rock Club', 'Nitra', 'SK', 'Mostná 42', '48.3151412, 18.0895657', '+421 911 640 520', 'https://www.frankierock.sk', NULL),
 ('Randal Club', 'Bratislava', 'SK', 'Karpatská 2', NULL, '+421 2 5262 1936', 'https://www.randalclub.eu', NULL),
 ('Smer Klub 77', 'Žilina', 'SK', 'Romualda Zaymusa 72/8', '49.221554, 18.740007', '+421 940 191 994', 'https://www.smer77.sk', NULL),
 ('RC Mlyn', 'Vrútky', 'SK', 'Matušovičovský rad 5652', NULL, '+421 905 233 666', 'https://rcmlyn.sk', NULL),
@@ -69,9 +69,10 @@ VALUES
 ('Trillians Rock Bar', 'Newcastle upon Tyne', 'GB', '3 Princess Square', NULL, '+44 7710 095238', 'https://trilliansnewcastle.co.uk', NULL),,
 ('Asgaard', 'Gent', 'BE', 'Driebeekstraat 3', NULL, NULL, 'https://www.grimmgent.com', NULL),,
 ('Hedon', 'Zwolle', 'NL', 'Burgemeester Drijbersingel 7', NULL, '+31 38 452 7229', 'https://hedon-zwolle.nl', NULL),,
-('DVG Club', 'Kortrijk', 'BE', 'Weggevoerdenlaan 5', NULL, NULL, 'https://www.dvgclub.com', NULL),,
-('p.m.k.', 'Innsbruck', 'AT', 'Viaduktbogen 19-20', NULL, '+43 512 908049', 'https://pmk.or.at', NULL),,
-('Dürer Kert', 'Budapest', 'HU', 'Öböl utca 1', '47.4600214, 19.0573803', NULL, 'https://durerkert.com', NULL);
+('DVG Club', 'Kortrijk', 'BE', 'Weggevoerdenlaan 5', NULL, NULL, NULL, NULL),,
+('p.m.k.', 'Innsbruck', 'AT', 'Viaduktbogen 19-20', NULL, '+43 512 908049', 'https://alt.pmk.or.at', NULL),,
+('Dürer Kert', 'Budapest', 'HU', 'Öböl utca 1', '47.4600214, 19.0573803', NULL, 'https://durerkert.com', NULL),
+('Collosseum Club', 'Košice', 'SK', 'Vrátna 639/70', '48.720165, 21.25385', NULL, 'http://www.collosseum.sk', NULL);
 
 -- Doplnění měst, která v aktuálním seznamu cities ještě nejsou.
 INSERT IGNORE INTO `{prefix}cities` (country_id, name, name_ascii)
