@@ -64,7 +64,7 @@ async function renderCalendar() {
 
         if (isRacesMode) {
             const eventsForDay = raceEvents.filter(event =>
-                event.datum_od <= dateStr && event.datum_do >= dateStr
+                event.datum_od <= dateStr && (event.datum_do || event.datum_od) >= dateStr
             );
 
             if (eventsForDay.length > 0) {
