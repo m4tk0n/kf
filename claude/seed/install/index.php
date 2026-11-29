@@ -200,6 +200,39 @@ function seed_install_migration_files(): array
     return $files;
 }
 
+/**
+ * Executes ALTER TABLE ADD COLUMN/KEY only when the target does not exist.
+ * This makes recovery safe when a previous migration stopped halfway through.
+ */
+function seed_install_execute_migration_statement(PDO $pdo, string $statement): string
+{
+    $sql = trim($statement);
+    if (!preg_match('/^ALTER\\s+TABLE\\s+([A-Za-z0-9_]+)\\s+ADD\\s+(?:COLUMN\\s+)?([A-Za-z0-9_]+)\\b/i', $sql, $match)) {
+        $pdo->exec($statement);
+        return 'provedeno';
+    }
+
+    $table = $match[1];
+    $object = $match[2];
+    $isColumn = (bool)preg_match('/^ALTER\\s+TABLE\\s+[A-Za-z0-9_]+\\s+ADD\\s+COLUMN\\b/i', $sql);
+    if ($isColumn) {
+        $exists = (bool)q(
+            'SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
+            [$table, $object]
+        )->fetchColumn();
+    } else {
+        $exists = (bool)q(
+            'SELECT 1 FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND INDEX_NAME=?',
+            [$table, $object]
+        )->fetchColumn();
+    }
+
+    if ($exists) {
+        return ($isColumn ? 'sloupec ' : 'index ') . $object . ' již existuje – přeskočeno';
+    }
+    $pdo->exec($statement);
+    return 'přidáno ' . ($isColumn ? 'sloupec ' : 'index ') . $object;
+}
 /** @return array{ok:bool,log:array<int,array{file:string,ok:bool,message:string}>} */
 function seed_install_run(): array
 {
@@ -312,12 +345,13 @@ function seed_install_run(): array
         }
 
         try {
+            $statementResults = [];
             foreach ($statements as $statement) {
-                $pdo->exec($statement);
+                $statementResults[] = seed_install_execute_migration_statement($pdo, $statement);
             }
             $insert = $pdo->prepare('INSERT INTO ' . $quotedMigrationTable . ' (migration, checksum, applied_at) VALUES (?, ?, ?)');
             $insert->execute([$file, $checksum, time()]);
-            $log[] = ['file' => $file, 'ok' => true, 'message' => 'Migrace provedena (' . count($statements) . ' SQL příkazů).'];
+            $log[] = ['file' => $file, 'ok' => true, 'message' => 'Migrace dokončena (' . implode('; ', $statementResults) . ').'];
         } catch (Throwable $e) {
             $log[] = ['file' => $file, 'ok' => false, 'message' => substr($e->getMessage(), 0, 350)];
             return ['ok' => false, 'log' => $log];
