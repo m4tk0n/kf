@@ -649,7 +649,13 @@ body.filter-mode #monthly-view .shift-person3 {
     font-size: 15px;
 }
 .race-modal-content textarea { resize: vertical; }
-.race-modal-content input:disabled { background: #eee; color: #777; }
+.race-modal-content input:disabled,
+.race-modal-content select:disabled { background: #eee; color: #777; }
+.race-modal-content select#race-color {
+    font-weight: 600;
+    border-color: #aaa;
+    transition: background-color .15s, color .15s;
+}
 .race-save-btn {
     margin-top: 6px;
     padding: 11px;
