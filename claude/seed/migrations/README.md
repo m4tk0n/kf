@@ -1,8 +1,8 @@
 # Historické změny seed databáze
 
-Tato složka obsahuje pouze původní úpravy logů a běhového checkpointu (`001_seed_logs.sql`, `002_seed_live_runner.sql`).
+Tato složka obsahuje číslované databázové migrace seed části. Historické migrace `001_seed_logs.sql` a `002_seed_live_runner.sql` upravují logy a běhový checkpoint.
 
-Nové sloupce a vazby seed entit se definují přímo v základních souborech `claude/seed/sql/`; instalátor zároveň bezpečně doplňuje chybějící referenční sloupce do již existujících tabulek. Samostatné soubory 003–005 byly sloučeny do základních definic a odstraněny.
+Základní tabulky a jejich výchozí sloupce se definují v `claude/seed/sql/`. Změny existujících tabulek se přidávají jako nové číslované migrace; instalátor je provádí postupně a eviduje jejich kontrolní součty. Historické jednorázové migrace 003–005 byly sloučeny do základních definic a odstraněny.
 
 ## 003 – Ověřování identity kapel a míst
 
