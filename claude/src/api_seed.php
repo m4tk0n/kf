@@ -146,7 +146,7 @@ function api_seed_handle(string $sub): never
     if ($sub === 'done' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         $d = $body(); $jobId = max(0, (int)($d['job_id'] ?? 0));
         $status = (string)($d['status'] ?? 'completed');
-        if ($jobId < 1 || !in_array($status, ['completed','error','queued'], true)) json_out(['error' => 'invalid_status'], 422);
+        if ($jobId < 1 || !in_array($status, ['completed','error','queued','cancelled'], true)) json_out(['error' => 'invalid_status'], 422);
         $stats = is_array($d['stats'] ?? null) ? $d['stats'] : [];
         q('UPDATE ' . seed_table('seed_jobs') . ' SET status=?,search_iterations=?,pages_visited=?,events_found=?,events_verified=?,error_message=?,finished_at=? WHERE id=? AND status <> \'cancelled\'', [
             $status, (int)($stats['queries'] ?? 0), (int)($stats['pages'] ?? 0), (int)($stats['events'] ?? 0),
