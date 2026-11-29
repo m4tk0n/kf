@@ -107,10 +107,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const raceError = document.getElementById('race-form-error');
 
     function updateRaceDateTo() {
-        const singleDay = raceType?.value === 'zavod';
-        if (!raceDateTo) return;
-        raceDateTo.disabled = singleDay;
-        if (singleDay && raceDateFrom) raceDateTo.value = raceDateFrom.value;
+        if (!raceDateTo || !raceDateFrom) return;
+        const isRace = raceType?.value === 'zavod';
+        raceDateTo.disabled = true;
+        raceDateTo.value = isRace ? raceDateFrom.value : '';
     }
 
     function closeRaceModal() {
@@ -123,11 +123,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!isRacesMode || !isEditMode || !raceModal || !raceForm) return;
         raceForm.reset();
         raceDateFrom.value = dateStr;
-        raceDateTo.value = dateStr;
+        raceDateTo.value = '';
         if (raceError) raceError.textContent = '';
         updateRaceDateTo();
         raceModal.classList.remove('hidden');
-        document.getElementById('race-name')?.focus();
     };
 
     document.getElementById('calendar')?.addEventListener('click', event => {
@@ -138,10 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     raceType?.addEventListener('change', updateRaceDateTo);
-    raceDateFrom?.addEventListener('change', () => {
-        if (raceType?.value === 'zavod') raceDateTo.value = raceDateFrom.value;
-        else if (!raceDateTo.value || raceDateTo.value < raceDateFrom.value) raceDateTo.value = raceDateFrom.value;
-    });
+    raceDateFrom?.addEventListener('change', updateRaceDateTo);
     document.getElementById('race-cancel-btn')?.addEventListener('click', closeRaceModal);
     raceModal?.addEventListener('click', event => {
         if (event.target === raceModal) closeRaceModal();
@@ -150,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
         event.preventDefault();
         if (!isRacesMode || !isEditMode) return;
         const from = raceDateFrom.value;
-        const to = raceType.value === 'zavod' ? from : raceDateTo.value;
+        const to = raceDateTo.disabled ? from : raceDateTo.value;
         if (!from || !to || to < from) {
             raceError.textContent = 'Zkontroluj datum od a datum do.';
             return;
