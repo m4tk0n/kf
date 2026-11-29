@@ -39,6 +39,8 @@ class FutureEventTests(unittest.TestCase):
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["event"]["date_from"], "2026-12-11")
         self.assertEqual([band["name"] for band in items[0]["bands"]], ["Vision Days", "Driák"])
+        self.assertEqual(items[0]["bands"][0]["country_iso2"], "CZ")
+        self.assertEqual(items[0]["bands"][1]["country_iso2"], "")
 
 if __name__ == "__main__":
     unittest.main()
