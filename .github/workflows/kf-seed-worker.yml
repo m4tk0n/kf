@@ -44,12 +44,35 @@ jobs:
           GEMINI_MODEL: gemini-3.8-flash
           SEED_RETRY_LAST: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[seed-retry]') }}
         run: |
-          set -euo pipefail
-          test -n "$KF_BASE_URL"
-          test -n "$AI_WRITE_KEY"
-          python -m unittest discover -s claude/seed_worker/tests -v
+          set -Eeuo pipefail
+          exec > >(tee -a "$RUNNER_TEMP/kf-seed-worker.log") 2>&1
+          trap 'status=$?; echo "::error::Seed worker failed (exit $status) at line $LINENO"; echo "Failed command: $BASH_COMMAND"; echo "Commit: $(git rev-parse HEAD)"; echo "Python: $(python --version 2>&1)"; exit "$status"' ERR
+
+          echo "=== K&F SEED WORKER DIAGNOSTICS ==="
+          echo "Run: $GITHUB_RUN_ID / attempt $GITHUB_RUN_ATTEMPT"
+          echo "Event: $GITHUB_EVENT_NAME"
+          echo "Commit: $(git rev-parse HEAD)"
+          echo "Python: $(python --version 2>&1)"
+          echo "Model: $GEMINI_MODEL"
+          test -n "$KF_BASE_URL" || { echo "::error::Missing GitHub secret KF_BASE_URL"; exit 1; }
+          test -n "$AI_WRITE_KEY" || { echo "::error::Missing GitHub secret AI_WRITE_KEY"; exit 1; }
+          test -n "$GEMINI_API_KEY" || { echo "::error::Missing GitHub secret GEMINI_API_KEY"; exit 1; }
+
+          echo "=== PYTHON TESTS ==="
+          python -X faulthandler -u -m unittest discover -s claude/seed_worker/tests -v
+          echo "=== START WORKER ==="
           if [ "$SEED_RETRY_LAST" = "true" ]; then
-            python claude/seed_worker/run.py --retry-last
+            python -X faulthandler -u claude/seed_worker/run.py --retry-last
           else
-            python claude/seed_worker/run.py
+            python -X faulthandler -u claude/seed_worker/run.py
           fi
+          echo "=== WORKER FINISHED ==="
+
+      - name: Upload detailed worker log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kf-seed-worker-log-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/kf-seed-worker.log
+          if-no-files-found: warn
+          retention-days: 14
