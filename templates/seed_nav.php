@@ -11,8 +11,8 @@ $seedLinks = [
 ?>
 <style>
 .seed-tool{font-size:8px;line-height:1.35;overflow-wrap:anywhere}
-.seed-tool h1{font-size:12px;line-height:1.2;margin:0 0 7px}
-.seed-tool h2{font-size:9px;margin:8px 0 4px}
+.seed-tool h1{font-size:8px;line-height:1.35;margin:0 0 7px}
+.seed-tool h2{font-size:8px;margin:8px 0 4px}
 .seed-tool p{margin:4px 0}
 .seed-tool .seed-nav{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}
 .seed-tool .seed-nav a{display:inline-flex;align-items:center;min-height:22px;padding:2px 6px;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--muted)}
