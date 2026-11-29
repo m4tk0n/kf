@@ -21,7 +21,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (isYearlyView || this.classList.contains('disabled')) return;
 
             if (!isEditMode) {
-                modal?.classList.remove('hidden');
+                if (isRacesMode) {
+                    isEditMode = true;
+                    this.classList.add('active');
+                    this.textContent = '✏️';
+                } else {
+                    modal?.classList.remove('hidden');
+                }
             } else {
                 turnOffEditMode();
             }
