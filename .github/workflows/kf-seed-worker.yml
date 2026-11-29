@@ -1,20 +1,8 @@
 name: K&F seed collector
-# Runs on demand and polls the persistent seed queue every five minutes.
+# Seed research runs only when explicitly started by an administrator.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".htaccess"
-      - "claude/seed_worker/**"
-      - "claude/src/api_seed.php"
-      - "claude/seed/runner.php"
-      - "claude/bootstrap.php"
-      - "claude/index.php"
-      - ".github/workflows/kf-seed-worker.yml"
   workflow_dispatch:
-  schedule:
-    - cron: '*/5 * * * *'
 
 permissions:
   contents: read

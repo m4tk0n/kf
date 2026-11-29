@@ -24,6 +24,20 @@ function api_seed_handle(string $sub): never
     foreach (['seed_jobs','seed_logs','seed_sources','seed_source_links','seed_events','seed_bands','seed_venues','seed_event_bands'] as $table) {
         if (!seed_table_exists($table)) json_out(['error' => 'seed_not_installed', 'table' => $table], 503);
     }
+
+    foreach (['seed_events', 'seed_venues'] as $table) {
+        $hasCityId = (int)q(
+            'SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?',
+            [seed_table($table), 'city_id']
+        )->fetchColumn();
+        if (!$hasCityId) {
+            json_out([
+                'error' => 'seed_city_migration_required',
+                'message' => 'Nejdříve spusť aktualizaci databáze v /claude/seed/install.',
+                'table' => seed_table($table)
+            ], 503);
+        }
+    }
     require_once KF_ROOT . '/claude/seed/runner.php';
 
     if ($sub === 'retry-last' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
