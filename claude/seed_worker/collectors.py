@@ -179,7 +179,7 @@ def _bandzone_profile(url: str) -> str:
     if not match:
         return ""
     slug = match.group(0)
-    if slug in ("/koncerty", "/kapely", "/kluby"):
+    if slug in ("/koncerty", "/kapely", "/kluby", "/hledani"):
         return ""
     return "https://bandzone.cz" + slug
 
