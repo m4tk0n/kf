@@ -104,6 +104,18 @@ FROM (
   UNION ALL SELECT 'Sheffield', 'Sheffield', 'GB'
   UNION ALL SELECT 'Newcastle upon Tyne', 'Newcastle upon Tyne', 'GB'
   UNION ALL SELECT 'London', 'London', 'GB'
+  UNION ALL SELECT 'Gent', 'Gent', 'BE'
+  UNION ALL SELECT 'Zwolle', 'Zwolle', 'NL'
+  UNION ALL SELECT 'Kortrijk', 'Kortrijk', 'BE'
+  UNION ALL SELECT 'Innsbruck', 'Innsbruck', 'AT'
+  UNION ALL SELECT 'Budapest', 'Budapest', 'HU'
+  UNION ALL SELECT 'Krnov', 'Krnov', 'CZ'
+  UNION ALL SELECT 'Jeseník', 'Jesenik', 'CZ'
+  UNION ALL SELECT 'Kutná Hora', 'Kutna Hora', 'CZ'
+  UNION ALL SELECT 'Velké Meziříčí', 'Velke Mezirici', 'CZ'
+  UNION ALL SELECT 'Jablonec nad Nisou', 'Jablonec nad Nisou', 'CZ'
+  UNION ALL SELECT 'Týnec nad Labem', 'Tynec nad Labem', 'CZ'
+  UNION ALL SELECT 'Tachov', 'Tachov', 'CZ'
 ) AS src
 JOIN `{prefix}countries` co ON co.iso2 = src.country;
 
