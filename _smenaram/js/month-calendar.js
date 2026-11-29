@@ -82,6 +82,7 @@ async function renderCalendar() {
                 const badge = document.createElement('div');
                 badge.className = 'shift-badge shift-person3';
                 badge.textContent = 'závod';
+                badge.style.backgroundColor = eventsForDay.find(event => event.typ === 'zavod')?.barva || '#28a745';
                 badge.title = eventsForDay
                     .filter(event => event.typ === 'zavod')
                     .map(event => event.nazev)
@@ -101,6 +102,7 @@ async function renderCalendar() {
                 .forEach(event => {
                     const dot = document.createElement('span');
                     dot.className = `race-dot race-dot-${event.typ}`;
+                    if (event.barva) dot.style.backgroundColor = event.barva;
                     dot.title = event.nazev;
                     dot.setAttribute('aria-label', event.nazev);
                     dots.appendChild(dot);
