@@ -19,8 +19,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: kf-seed-collector
-  cancel-in-progress: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[seed-nocancel]') }}
+  group: kf-seed-collector-v2
+  cancel-in-progress: false
 
 jobs:
   collect:
