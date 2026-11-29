@@ -28,6 +28,13 @@
     </div>
     <?php if (!empty($job['error_message'])): ?><p class="bad"><?= e((string)$job['error_message']) ?></p><?php endif; ?>
     <p><a href="<?= e(url('seed/db')) ?>">Zobrazit zapsaná data v seed DB</a> · <a href="<?= e(url('seed/history')) ?>">Historie úloh</a></p>
+    <?php if (in_array((string)$job['status'], ['queued', 'running'], true)): ?>
+      <form method="post" action="<?= e(url('seed/stop')) ?>" class="seed-stop-form" data-seed-stop-form>
+        <?= csrf_field() ?>
+        <input type="hidden" name="id" value="<?= (int)$job['id'] ?>">
+        <button class="btn seed-stop-button" type="submit">Ukončit běh</button>
+      </form>
+    <?php endif; ?>
   <?php endif; ?>
 </section>
 <style>
@@ -38,5 +45,8 @@
 .seed-live-line{display:grid;grid-template-columns:58px minmax(0,1fr);gap:7px;padding:3px 1px;border-bottom:1px solid var(--line)}
 .seed-live-line time{color:var(--muted)}
 .seed-live-warning{color:#d6a64b}
+.seed-stop-form{display:flex;justify-content:flex-end;margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}
+.seed-stop-button{background:#9b382e;color:#fff;border-color:#9b382e}
+.seed-stop-button:disabled{opacity:.65;cursor:wait}
 </style>
 <script src="<?= e(asset('js/seed-log.js')) ?>" defer></script>
