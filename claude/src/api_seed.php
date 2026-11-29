@@ -26,6 +26,25 @@ function api_seed_handle(string $sub): never
     }
     require_once KF_ROOT . '/claude/seed/runner.php';
 
+    if ($sub === 'retry-last' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        db()->beginTransaction();
+        try {
+            $job = q('SELECT id,status FROM ' . seed_table('seed_jobs') . ' ORDER BY id DESC LIMIT 1 FOR UPDATE')->fetch();
+            if (!$job) { db()->commit(); json_out(['ok'=>false,'reason'=>'no_jobs'],404); }
+            if (in_array($job['status'], ['queued','running'], true)) {
+                db()->commit();
+                json_out(['ok'=>false,'reason'=>'already_active','job_id'=>(int)$job['id']]);
+            }
+            q("UPDATE " . seed_table('seed_jobs') . " SET status='queued',search_iterations=0,pages_visited=0,events_found=0,events_verified=0,error_message=NULL,started_at=NULL,finished_at=NULL WHERE id=?", [(int)$job['id']]);
+            db()->commit();
+            seed_live_log((int)$job['id'], 'info', 'Úloha byla znovu zařazena do Python worker fronty.');
+            json_out(['ok'=>true,'job_id'=>(int)$job['id']]);
+        } catch (Throwable $e) {
+            if (db()->inTransaction()) db()->rollBack();
+            json_out(['error'=>'retry_failed'],500);
+        }
+    }
+
     if ($sub === 'next' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'GET') {
         db()->beginTransaction();
         try {
