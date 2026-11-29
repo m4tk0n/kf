@@ -325,7 +325,7 @@ function seed_process_step(int $jobId): never
     try {
         $job=q('SELECT * FROM '.seed_table('seed_jobs').' WHERE id=?',[$jobId])->fetch();
         if (!$job) { http_response_code(404); echo json_encode(['error'=>'Úloha nebyla nalezena.']); exit; }
-        if (in_array($job['status'],['completed','error'],true)) { echo json_encode(['done'=>true,'status'=>$job['status']]); exit; }
+        if (in_array($job['status'],['completed','error','cancelled'],true)) { echo json_encode(['done'=>true,'status'=>$job['status'],'message'=>(string)($job['error_message'] ?? '')]); exit; }
         $s=json_decode((string)($job['search_state'] ?? ''),true);
         if (!is_array($s)) $s=['qi'=>0,'urls'=>[],'seen'=>[],'events'=>0,'band'=>0];
         $name=(string)$job['band_name']; $country=$job['country_code']!==null?(string)$job['country_code']:null;
