@@ -50,7 +50,7 @@ VALUES
 ('Smer Klub 77', 'Žilina', 'SK', 'Romualda Zaymusa 72/8', '49.221554, 18.740007', '+421 940 191 994', 'https://www.smer77.sk', NULL),
 ('RC Mlyn', 'Vrútky', 'SK', 'Matušovičovský rad 5652', NULL, '+421 905 233 666', 'https://rcmlyn.sk', NULL),
 ('Piano Club', 'Trenčín', 'SK', 'Pod Sokolice 6575', NULL, '+421 905 278 785', 'https://pianoklub.sk', NULL),
-('Rock Fabric', 'Poprad', 'SK', NULL, NULL, NULL, NULL, NULL),
+('Rock Fabric', 'Poprad', 'SK', 'Podtatranská 149/7', '49.0565657, 20.2868908', '+421 911 111 453', NULL, NULL),
 ('Slezskoostravský hrad', 'Ostrava', 'CZ', 'Hradní 1', NULL, '+420 724 150 034', 'https://www.slezskoostravskyhrad.cz', NULL),
 ('Autokemp Brodský', 'Červený Kostelec', 'CZ', 'U Brodského 1042', '50.4654502, 16.1016313', '+420 498 100 402', 'https://www.campbrodsky.cz', NULL),
 ('Pevnost Josefov – festivalový areál', 'Jaroměř', 'CZ', '5. května', '50.340428, 15.935361', NULL, 'https://brutalassault.cz', NULL),
@@ -65,7 +65,13 @@ VALUES
 ('Rockclub Nordbayern', 'Selb', 'DE', 'Vielitz 37', NULL, '+49 170 4837560', 'https://rockclub-nordbayern.de', NULL),
 ('Yorkshireman', 'Sheffield', 'GB', '10 Arundel Gate', NULL, NULL, NULL, NULL),
 ('Trillians Rock Bar', 'Newcastle upon Tyne', 'GB', NULL, NULL, '+44 7710 095238', 'https://trilliansnewcastle.co.uk', NULL),
-('The Dev', 'London', 'GB', NULL, NULL, NULL, NULL, NULL);
+('The Dev', 'London', 'GB', '33 Kentish Town Road', NULL, NULL, NULL, NULL),,
+('Trillians Rock Bar', 'Newcastle upon Tyne', 'GB', '3 Princess Square', NULL, '+44 7710 095238', 'https://trilliansnewcastle.co.uk', NULL),,
+('Asgaard', 'Gent', 'BE', 'Driebeekstraat 3', NULL, NULL, 'https://www.grimmgent.com', NULL),,
+('Hedon', 'Zwolle', 'NL', 'Burgemeester Drijbersingel 7', NULL, '+31 38 452 7229', 'https://hedon-zwolle.nl', NULL),,
+('DVG Club', 'Kortrijk', 'BE', 'Weggevoerdenlaan 5', NULL, NULL, 'https://www.dvgclub.com', NULL),,
+('p.m.k.', 'Innsbruck', 'AT', 'Viaduktbogen 19-20', NULL, '+43 512 908049', 'https://pmk.or.at', NULL),,
+('Dürer Kert', 'Budapest', 'HU', 'Öböl utca 1', '47.4600214, 19.0573803', NULL, 'https://durerkert.com', NULL);
 
 -- Doplnění měst, která v aktuálním seznamu cities ještě nejsou.
 INSERT IGNORE INTO `{prefix}cities` (country_id, name, name_ascii)
