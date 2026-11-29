@@ -135,6 +135,8 @@ def run_job(session, job):
 
 def main():
     session = make_session()
+    if "--retry-last" in sys.argv:
+        print("RETRY LATEST SEED JOB:", api(session, "POST", "retry-last", {}), flush=True)
     result = None
     for attempt in range(12):
         try:
