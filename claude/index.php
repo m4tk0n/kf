@@ -24,7 +24,7 @@ function kf_dispatch(): void
     if (preg_match('~^(?:claude/)?api/ai/([a-z]+(?:/[a-z]+)?)$~', $path, $am)) {
         api_ai_handle($am[1]);
     }
-    if (preg_match('~^(?:claude/)?api/seed/([a-z]+)$~', $path, $sm)) {
+    if (preg_match('~^(?:claude/)?api/seed/([a-z-]+)$~', $path, $sm)) {
         api_seed_handle($sm[1]);
     }
 
