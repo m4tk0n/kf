@@ -73,8 +73,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // 4. Hamburger menu (Roční přehled)
     menuBtn?.addEventListener('click', toggleYearlyView);
 
-    document.getElementById('prev-races-year')?.addEventListener('click', () => changeRacesYear(-1));
-    document.getElementById('next-races-year')?.addEventListener('click', () => changeRacesYear(1));
 
     // 4. Navigace
     prevMonthBtn?.addEventListener('click', () => changeMonth(-1));
@@ -103,7 +101,6 @@ function turnOffEditMode() {
 function toggleYearlyView() {
     const monthlyView = document.getElementById('monthly-view');
     const yearlyView = document.getElementById('yearly-view');
-    const racesView = document.getElementById('races-view');
     const checkBtn = document.getElementById('check-btn');
     const pencilBtn = document.getElementById('pencil-btn');
     const menuBtn = document.getElementById('menu-btn');
@@ -123,8 +120,7 @@ function toggleYearlyView() {
         pencilBtn?.classList.add('disabled');
 
         monthlyView?.classList.add('hidden');
-        racesView?.classList.add('hidden');
-        yearlyView?.classList.remove('hidden');
+            yearlyView?.classList.remove('hidden');
         menuBtn?.classList.add('active');
         racesBtn?.classList.remove('active');
         renderYearlyOverview();
