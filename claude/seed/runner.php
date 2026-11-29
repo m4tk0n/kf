@@ -30,20 +30,38 @@ function seed_live_fetch(string $url, int $timeout = 8): array
 
 function seed_live_search(string $query): array
 {
-    $endpoint = (string)cfg('seed_research.search_endpoint', 'https://www.bing.com/search');
-    [$html, $code] = seed_live_fetch($endpoint . '?' . http_build_query(['q' => $query, 'count' => 10]), 12);
-    $links = [];
-    if ($html !== '' && class_exists(DOMDocument::class)) {
-        $dom = new DOMDocument(); $old = libxml_use_internal_errors(true); $dom->loadHTML('<?xml encoding="UTF-8">' . $html);
-        libxml_clear_errors(); libxml_use_internal_errors($old);
-        $xp = new DOMXPath($dom);
-        foreach ($xp->query('//li[contains(@class,"b_algo")]//h2/a[@href]') ?: [] as $a) {
-            $u = trim((string)$a->getAttribute('href'));
-            if (preg_match('~^https?://~i', $u) && !str_contains((string)parse_url($u, PHP_URL_HOST), 'bing.com')) $links[] = $u;
+    // Hledání je otevřené napříč webem, bez seznamu povolených domén.
+    $engines = [
+        'Google' => 'https://www.google.com/search',
+        'Bing' => (string)cfg('seed_research.search_endpoint', 'https://www.bing.com/search'),
+        'DuckDuckGo' => 'https://html.duckduckgo.com/html/',
+    ];
+    $all = []; $stats = [];
+    foreach ($engines as $engine => $endpoint) {
+        [$html, $code] = seed_live_fetch($endpoint . '?' . http_build_query(['q' => $query, 'num' => 10, 'count' => 10]), 12);
+        $links = [];
+        if ($html !== '' && class_exists(DOMDocument::class)) {
+            $dom = new DOMDocument(); $oldErrors = libxml_use_internal_errors(true);
+            $dom->loadHTML('<?xml encoding="UTF-8">' . $html);
+            libxml_clear_errors(); libxml_use_internal_errors($oldErrors);
+            $xp = new DOMXPath($dom);
+            foreach ($xp->query('//a[@href]') ?: [] as $link) {
+                $url = trim((string)$link->getAttribute('href'));
+                if (str_starts_with($url, '/url?')) {
+                    parse_str((string)parse_url($url, PHP_URL_QUERY), $params);
+                    $url = (string)($params['q'] ?? $params['url'] ?? '');
+                } elseif (str_starts_with($url, '//')) $url = 'https:' . $url;
+                if (!preg_match('~^https?://~i', $url)) continue;
+                $host = strtolower((string)parse_url($url, PHP_URL_HOST));
+                if ($host === '' || preg_match('~(^|\\.)(google|bing|duckduckgo)\\.com$~i', $host) || preg_match('~(^|\\.)google\\.[a-z.]+$~i', $host)) continue;
+                $links[] = $url;
+            }
         }
+        $links = array_values(array_unique($links));
+        $stats[] = $engine . ' HTTP ' . $code . ', odkazů ' . count($links);
+        foreach ($links as $url) $all[] = $url;
     }
-    if (!$links && preg_match_all('~<h2[^>]*>\s*<a[^>]+href=["\'](https?://[^"\']+)~i', $html, $m)) $links = $m[1];
-    return [array_slice(array_values(array_unique($links)), 0, 8), $code];
+    return [array_slice(array_values(array_unique($all)), 0, 30), implode('; ', $stats)];
 }
 
 function seed_live_norm(string $s): string
@@ -229,10 +247,10 @@ function seed_process_step(int $jobId): never
         $name=(string)$job['band_name']; $country=$job['country_code']!==null?(string)$job['country_code']:null;
         $yf=(int)$job['year_from']; $yt=(int)$job['year_to']; $queries=[];
         for($y=$yf;$y<=$yt;$y++) {
-            $queries[]='"'.$name.'" koncert '.$y;
-            $queries[]='site:bandzone.cz "'.$name.'" '.$y.' koncert';
-            $queries[]='site:darkzin.cz "'.$name.'" '.$y;
-            $queries[]='site:festivaly.eu "'.$name.'" '.$y;
+            // Obecné dotazy bez site: omezení; relevantní weby vybírají vyhledávače.
+            foreach (['koncerty','koncert','festival','turné','tour','gigs','live','vystoupení'] as $term) {
+                $queries[]='"'.$name.'" '.$term.' '.$y;
+            }
         }
         if (empty($s['band'])) {
             $matched=(int)(q('SELECT id FROM '.tbl('bands').' WHERE name COLLATE utf8mb4_unicode_ci=? ORDER BY id LIMIT 1',[$name])->fetchColumn() ?: 0);
@@ -243,16 +261,11 @@ function seed_process_step(int $jobId): never
         $message='';
         if (!$s['urls'] && $s['qi']<count($queries)) {
             $query=$queries[$s['qi']++]; seed_live_log($jobId,'info','Hledám: '.$query);
-            [$links,$http]=seed_live_search($query);
-            $year=(int)($job['year_from'] + (int)floor(($s['qi']-1)/4));
+            [$links,$searchStats]=seed_live_search($query);
             foreach($links as $u) {
-                if(str_contains(strtolower((string)parse_url($u,PHP_URL_HOST)),'bandzone.cz') && !str_contains($u,'at=gig')) {
-                    $path=(string)parse_url($u,PHP_URL_PATH);
-                    if($path!=='' && !in_array(trim($path,'/'),['koncerty','kapely','kluby'],true)) $u='https://bandzone.cz'.$path.'?at=gig&gy='.$year;
-                }
-                if(empty($s['seen'][$u])) $s['urls'][]=$u;
+                if(empty($s['seen'][$u]) && !in_array($u,$s['urls'],true)) $s['urls'][]=$u;
             }
-            $message='Vyhledávání HTTP '.$http.', nalezeno odkazů: '.count($links);
+            $message='Vyhledávače: '.$searchStats.'. Celkem unikátních odkazů: '.count($links);
             q('UPDATE '.seed_table('seed_jobs').' SET search_iterations=?,started_at=COALESCE(started_at,?),status=? WHERE id=?',[$s['qi'],time(),'running',$jobId]);
             seed_live_log($jobId,'info',$message);
         } elseif ($s['urls']) {
