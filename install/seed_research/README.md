@@ -26,3 +26,13 @@ Primárně se vyhledávají české a slovenské kapely žánrů punk, punk rock
 ## Stav výzkumu
 
 Toto je průběžný výzkumný/staging seed, nikoli hotový SQL import do produkční databáze. Každý záznam nese zdroje a úroveň ověření. Po dokončení výzkumu bude nutné data deduplikovat proti skutečnému databázovému schématu a převést do finálních seed SQL.
+
+## Aktuální počty záznamů (29. 11. 2026)
+
+- Akce a festivaly: 455
+- Nadřazené záznamy turné: 6
+- Celkem záznamů v `events_2026.jsonl`: 461
+- Kapely: 313
+- Místa konání: 308
+
+Počty jsou průběžné a mění se s pokračujícím výzkumem. Záznamy míst mají zatím často pouze lokalitu a název převzatý z programu; přesná adresa a identita prostoru nejsou automaticky považovány za ověřené.
