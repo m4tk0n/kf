@@ -84,16 +84,13 @@ function assetVersion($relativePath) {
 <div id="race-modal" class="modal-overlay hidden">
     <form id="race-form" class="modal-content race-modal-content">
         <h3>Nová akce</h3>
-        <label for="race-type">Typ</label>
-        <select id="race-type" name="typ" required>
-            <option value="zavod">Závod</option>
-            <option value="virtual">Virtuál</option>
-            <option value="medaile">Garmin (🏅)</option>
-        </select>
-        <label for="race-city">Město</label>
-        <input id="race-city" name="mesto" type="text" maxlength="255" disabled>
-        <label for="race-color">Vyber barvu</label>
-        <select id="race-color" name="barva" required>
+        <div class="race-type-color-row">
+            <select id="race-type" name="typ" aria-label="Typ" required>
+                <option value="zavod">Závod</option>
+                <option value="virtual">Virtuál</option>
+                <option value="medaile">Garmin (🏅)</option>
+            </select>
+            <select id="race-color" name="barva" aria-label="Barva" required>
             <option value="#28a745"> </option>
             <option value="#e53935">Červená</option>
             <option value="#4090ff">Modrá</option>
@@ -103,7 +100,10 @@ function assetVersion($relativePath) {
             <option value="#00acc1">Tyrkysová</option>
             <option value="#607d8b">Šedá</option>
             <option value="#d6a400">Zlatá</option>
-        </select>
+            </select>
+        </div>
+        <label for="race-city">Město</label>
+        <input id="race-city" name="mesto" type="text" maxlength="255" disabled>
         <label for="race-date-from">Datum od</label>
         <input id="race-date-from" name="datum_od" type="date" required>
         <label for="race-date-to">Datum do</label>
