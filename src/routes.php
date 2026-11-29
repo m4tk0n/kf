@@ -575,6 +575,10 @@ function route_seed_tool(): never
         seed_band_suggest();
     }
 
+    if ($section === 'seed/test') {
+        page(t('seed.menu.test'), 'seed_test', $vars);
+    }
+
     if ($section === 'seed/run') {
         page(t('seed.menu.run'), 'seed_run', $vars + [
             'seed_installed' => $jobsExists && seed_table_exists('seed_bands'),
