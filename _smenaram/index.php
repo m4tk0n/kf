@@ -72,7 +72,7 @@ function assetVersion($relativePath) {
         <h3>Vyberte směnu</h3>
         <div class="modal-buttons">
             <button class="preset-btn btn-person1" data-a="N">A - N</button>
-            <button class="preset-btn btn-person3" data-c="Z">-</button>
+            <button class="preset-btn btn-person3" data-c="Z">A - Z</button>
             <button class="preset-btn btn-person2" data-m="R">M - R</button>
             <button class="preset-btn btn-person2" data-m="N">M - N</button>
             <button class="preset-btn btn-delete" data-clear="true">Vymazat den</button>

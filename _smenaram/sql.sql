@@ -5,5 +5,5 @@ CREATE TABLE IF NOT EXISTS smenaram (
     osoba3 VARCHAR(10) DEFAULT NULL
 );
 
--- Pokud tabulka u≈æ existuje, spus¬ù tento √∏√°dek:
+-- Pokud tabulka uû existuje, spusù tento ¯·dek:
 ALTER TABLE smenaram ADD COLUMN osoba3 VARCHAR(10) DEFAULT NULL AFTER osoba2;
