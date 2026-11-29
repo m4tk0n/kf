@@ -143,7 +143,12 @@ function api_seed_handle(string $sub): never
             $performerName = is_array($performer)
                 ? trim((string)($performer['name'] ?? ''))
                 : (is_string($performer) ? trim($performer) : '');
-            if ($performerName !== '') $schema['performer'][] = ['name' => $performerName];
+            if ($performerName !== '') {
+                $performerData = ['name' => $performerName];
+                $performerCountry = strtoupper(trim((string)(is_array($performer) ? ($performer['country_iso2'] ?? '') : '')));
+                if (preg_match('/^[A-Z]{2}$/', $performerCountry)) $performerData['country_iso2'] = $performerCountry;
+                $schema['performer'][] = $performerData;
+            }
         }
         $performerNames = array_map(static fn(array $p): string => mb_strtolower($p['name']), $schema['performer']);
         if ($jobBand !== '' && !in_array(mb_strtolower($jobBand), $performerNames, true)) {
