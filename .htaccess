@@ -32,3 +32,5 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.php [L]
 
 # Seed API routing verified through GitHub Actions deployment.
+
+# Seed worker status endpoint supports cooperative cancellation.

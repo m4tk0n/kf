@@ -155,3 +155,5 @@ if (kf_get('partial') === '1') {
 }
 
 require abs_path((string)cfg('paths.templates')) . '/layout.php';
+
+// Seed stop form is routed through the normal CSRF-protected POST dispatcher.

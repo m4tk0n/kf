@@ -50,3 +50,5 @@
 .seed-stop-button:disabled{opacity:.65;cursor:wait}
 </style>
 <script src="<?= e(asset('js/seed-log.js')) ?>" defer></script>
+
+<!-- Seed run stop control is intentionally placed at the bottom of the live log. -->

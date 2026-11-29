@@ -9,3 +9,4 @@
   if(stopForm)stopForm.addEventListener('submit',()=>{const button=stopForm.querySelector('button');if(button){button.disabled=true;button.textContent='Ukončuji…';}});
   window.addEventListener('beforeunload',()=>{stopped=true;if(timer)clearTimeout(timer);});tick();
 })();
+// A cancelled job stops polling and removes its stop control.
