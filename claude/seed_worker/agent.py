@@ -46,7 +46,7 @@ Research rules:
 - Record festivals with their full supported lineup and individual stage times when available. Include every performer supported by the source, not just the target band.
 - Follow useful connections: discover other Czech/Slovak bands from lineups and research their concert history too. Continue with new events, festivals, tours and venues that those discoveries reveal. Do not expand endlessly: prioritize relevant Czech/Slovak acts and the target band.
 - Foreign bands may be included in an event lineup when they played at a relevant Czech/Slovak event. Foreign venues/events are in scope when a Czech/Slovak band in this research played there.
-- A band's nationality must be supported by evidence; do not infer it from its name or language.
+- A band's nationality must be supported by evidence; do not infer it from its name or language. For a performer, provide `city` and `city_country_iso2` only when a source explicitly establishes that band's home/base city. Never copy the concert or festival city into a band's city. Omit both fields when the band's home city is unknown.
 - Historical venue addresses are separate physical-location records when the location changed. Only provide an address period when a source verifies it.
 - Do not use Wikipedia as the sole evidence. Prefer official band, festival, venue, ticketing, archive and reputable music-media sources.
 - Do not repeat searches or pages already in the supplied research memory. Use the record_event tool for every supported event so it survives interrupted runs.
@@ -100,7 +100,9 @@ FUNCTIONS = [
                         "type": "OBJECT",
                         "properties": {
                             "name": {"type": "STRING"},
-                            "country_iso2": {"type": "STRING"},
+                            "country_iso2": {"type": "STRING", "description": "Band nationality country, not the event city country."},
+                            "city": {"type": "STRING", "description": "Verified band home/base city only; never use the concert or festival city."},
+                            "city_country_iso2": {"type": "STRING", "description": "ISO-2 country for the band's verified home/base city."},
                             "time_play": {"type": "STRING"},
                             "role": {"type": "STRING"},
                             "genre_id": {"type": "INTEGER", "description": "Numeric ID from the supplied genre catalogue; never send a genre name."}
@@ -384,6 +386,11 @@ def _record_event(state, args, year_from, year_to):
         code = str(person.get("country_iso2", "")).strip().upper()
         if re.fullmatch(r"[A-Z]{2}", code):
             performer["country_iso2"] = code
+        band_city = str(person.get("city", "")).strip()[:100]
+        city_country = str(person.get("city_country_iso2", "")).strip().upper()
+        if band_city and re.fullmatch(r"[A-Z]{2}", city_country):
+            performer["city"] = band_city
+            performer["city_country_iso2"] = city_country
         time_play = str(person.get("time_play", "")).strip()
         if re.fullmatch(r"\d{1,2}:\d{2}", time_play):
             performer["time_play"] = time_play
@@ -437,8 +444,10 @@ def _record_event(state, args, year_from, year_to):
         if key not in known:
             current["performers"].append(performer)
             known[key] = current["performers"][-1]
-        elif not known[key].get("genre_id") and performer.get("genre_id"):
-            known[key]["genre_id"] = performer["genre_id"]
+        else:
+            for field in ("genre_id", "city", "city_country_iso2", "country_iso2"):
+                if not known[key].get(field) and performer.get(field):
+                    known[key][field] = performer[field]
     return {"ok": True, "event": name, "date": date_from, "sources": len(current["source_urls"]), "performers": len(current["performers"])}
 
 
@@ -545,6 +554,7 @@ class AutonomousResearchAgent:
             "For every performer/band, classify its best-supported primary genre using ONLY the supplied genre catalogue. "
             "Send the numeric genre_id in record_event.performers; never send genre names as data and never invent an ID. "
             "If evidence is insufficient or no catalogue genre fits, omit genre_id rather than guessing. "
+            "For each band, include city and city_country_iso2 only if a source explicitly proves its home/base city; never reuse the event city as the band's city. "
             "The catalogue maps numeric IDs to genre labels; only the numeric ID is stored. "
             "Do not stop after the first few results. Use the tools; record each event as soon as its evidence is adequate.\n\n"
             "GENRE CATALOGUE (use IDs only in tool arguments):\n" + json.dumps(self.job.get("genres", []), ensure_ascii=False)[:24000] +
