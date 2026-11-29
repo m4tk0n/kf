@@ -5,7 +5,7 @@
 # [seed-retry] rerun after decoding Bing result URLs.
 # [seed-retry] exclude search-engine self-links and keep real result anchors.
 from __future__ import annotations
-import os, sys, time
+import os, sys, time, base64
 from urllib.parse import parse_qs, unquote, urlsplit
 import requests
 from bs4 import BeautifulSoup
