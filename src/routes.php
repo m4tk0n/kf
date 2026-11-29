@@ -358,7 +358,8 @@ function seed_table(string $suffix): string
     if (!preg_match('/^seed_[a-z0-9_]+$/', $suffix)) {
         throw new InvalidArgumentException('Neplatná seed tabulka.');
     }
-    return '"' . str_replace('"', '""', (string)cfg('db.prefix') . $suffix) . '"';
+    $name = (string)cfg('db.prefix') . $suffix;
+    return chr(96) . str_replace(chr(96), chr(96) . chr(96), $name) . chr(96);
 }
 
 function seed_table_exists(string $suffix): bool
