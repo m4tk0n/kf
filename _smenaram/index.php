@@ -23,7 +23,6 @@ function assetVersion($relativePath) {
 <div class="top-bar">
     <span class="app-title">SměnářAM</span>
     <div class="icons-group">
-        <span id="races-btn" class="icon-btn" title="Závody" aria-label="Závody">🏃🏼‍♀️</span>
         <span id="pencil-btn" class="icon-btn" title="Režim úprav">🔒</span>
         <span id="check-btn" class="icon-btn" title="Zvýraznit volné dny">✅</span>
         <span id="menu-btn" class="icon-btn" title="Roční přehled">☰</span>
@@ -53,17 +52,6 @@ function assetVersion($relativePath) {
         <span id="next-year" class="nav-btn">&gt;</span>
     </div>
     <div id="yearly-container" class="yearly-container"></div>
-</div>
-
-<!-- 3. STRÁNKA ZÁVODŮ -->
-<div id="races-view" class="hidden">
-    <div class="year-picker">
-        <span id="prev-races-year" class="nav-btn">&lt;</span>
-        <span id="races-year-display"></span>
-        <span id="next-races-year" class="nav-btn">&gt;</span>
-    </div>
-    <div class="races-page-title">Závody</div>
-    <div id="races-container" class="races-container"></div>
 </div>
 
 <!-- Vyskakovací dialog pro výběr razítka -->
