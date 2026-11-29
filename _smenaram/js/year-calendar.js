@@ -103,14 +103,6 @@ async function renderYearlyOverview() {
             let rowDayNums = '<tr class="day-num-row">';
             let rowVirtual = '<tr class="shift-row">';
 
-            const eventCell = (events, fallbackColor, content) => {
-                if (!events.length) return content;
-                const names = events.map(event => event.nazev || 'Akce').join(', ');
-                const safeTitle = names.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-                const color = events[0].barva || fallbackColor;
-                return content.replace('<CELL>', `title="${safeTitle}" style="background-color:${color}"`);
-            };
-
             for (let d = 1; d <= 31; d++) {
                 if (d <= daysInMonth) {
                     const dateObj = new Date(displayYear, m, d);
