@@ -64,7 +64,7 @@ VALUES
 ('DVG Club', 'Kortrijk', 'BE', 'Weggevoerdenlaan 5', NULL, NULL, NULL, NULL),
 ('p.m.k.', 'Innsbruck', 'AT', 'Viaduktbogen 19-20', NULL, '+43 512 908049', 'https://alt.pmk.or.at', NULL),
 ('Dürer Kert', 'Budapest', 'HU', 'Öböl utca 1', '47.4600214, 19.0573803', NULL, 'https://durerkert.com', NULL),
-('Club Nautilus', 'Hodonín', 'CZ', 'Národní třída 6', '48.8500849, 17.1278089', NULL, NULL, 'Klub ukončil činnost v dubnu 2026.'),
+('Club Nautilus', 'Hodonín', 'CZ', 'Národní třída 263/6', '48.8500849, 17.1278089', '+420 736 403 230', 'https://www.clubnautilus.cz', 'Klub ukončil činnost v dubnu 2026; poslední koncerty se konaly 25. 4. 2026.'),
 ('Kofola Music Club', 'Krnov', 'CZ', 'Bruntálská 72', '50.0857506, 17.6716270', '+420 603 302 939', 'https://www.kofolamusicclub.cz', NULL),
 ('Mlýnice', 'Jeseník', 'CZ', 'Lipovská 1337/19a', NULL, '+420 607 686 286', 'https://www.mlynice.eu', NULL),
 ('Klub Mír', 'Uherské Hradiště', 'CZ', 'náměstí Míru 765', '49.0674094, 17.4668903', '+420 776 882 405', 'https://www.klubmir.cz', NULL),
@@ -72,7 +72,13 @@ VALUES
 ('M-klub', 'Valašské Meziříčí', 'CZ', 'Komenského 67/1', NULL, '+420 607 029 949', 'https://mklub.kzvalmez.cz', NULL),
 ('Rock Depo', 'Velké Meziříčí', 'CZ', 'Novosady 1132/36', NULL, NULL, 'https://www.facebook.com/Rock-Depo', 'Koncert kapely Innersphere doložen 9. 2. 2024; provozovna je nyní označena jako neaktivní.'),
 ('Woko klub', 'Jablonec nad Nisou', 'CZ', 'Podzimní 686/21', NULL, '+420 775 507 177', 'https://www.wokoklub.cz', NULL)
-('Collosseum Club', 'Košice', 'SK', 'Vrátna 639/70', '48.720165, 21.25385', NULL, 'http://www.collosseum.sk', NULL);
+('Collosseum Club', 'Košice', 'SK', 'Vrátna 639/70', '48.720165, 21.25385', NULL, 'http://www.collosseum.sk', NULL),
+('Music Club JIŽÁK', 'Praha', 'CZ', 'Matúškova 831/1', '50.0372422, 14.5151219', '+420 735 168 111', 'https://www.musicclubjizak.cz', NULL),
+('Nová Pekáreň', 'Nitra', 'SK', 'Rázusova 2', '48.299595, 18.08145', '+421 905 321 143', 'https://www.novapekaren.sk', NULL),
+('Fajtův kopec', 'Velké Meziříčí', 'CZ', 'Fajtův kopec 1741', '49.3600982, 16.0261804', NULL, 'https://www.fajtfest.com', NULL),
+('Letní parket Ostrov', 'Týnec nad Labem', 'CZ', 'Bělohorská', '50.037685, 15.3524038', NULL, NULL, NULL),
+('Areál bývalého koupaliště Tachov', 'Tachov', 'CZ', 'U Náhonu 1411', '49.7967151, 12.6272254', NULL, NULL, NULL),
+('Výstaviště Zahrada Čech', 'Litoměřice', 'CZ', 'Na Vinici 948/13', '50.5350736, 14.1520984', '+420 416 732 805', 'https://www.mkz-ltm.cz/zahradacech', NULL)
 
 -- Doplnění měst, která v aktuálním seznamu cities ještě nejsou.
 INSERT IGNORE INTO `{prefix}cities` (country_id, name, name_ascii)
