@@ -151,7 +151,7 @@ Tato část je append-only. Každý nový záznam přidej na začátek nebo kone
 
 | Datum | Jednotka / výsledek | Změněné soubory | Commit | Stav / další krok |
 |---|---|---|---|---|
-| 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | Doplní se po uložení této dokumentační změny | Obnovit přímé URL a začít ročníkem 2002 |
+| 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | `5d635435caee3fa492e980063e526e6f16a960a0` (vytvoření checkpointu) | Obnovit přímé URL a začít ročníkem 2002 |
 
 ---
 
