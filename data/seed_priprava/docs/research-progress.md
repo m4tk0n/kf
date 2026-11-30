@@ -463,3 +463,7 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Založeny zdrojové soubory `source_ve.json` a `source_bl.json`; doplněn `source-volant-concert-archive`. Index a počty synchronizovány.
 - Aktuální počty: 247 kapel, 103 eventů, 75 míst, 319 zdrojů, 4 turné. Žádný produkční import.
 - Další výzkum prioritně: ověřit úplné identity a adresy Art club Opava a Garage Noir / starší Garáž v Děčíně; dohledat identitu kapely Družba; zkontrolovat Blank Out další koncerty a profily; vyřešit datum/venue konflikt 19.–20. 4. 2024 v Praze a Kralupech podle originálních detailů Houby a Volantu. Pokračovat v rozšiřování dalších kapel a klubů z koncertního archivu Volantu 2024.
+
+- Dodatečně ověřen Klub Art v Opavě: adresa Ostrožná 236/46, 746 01 Opava; suterén Obecního domu, vstup z Beethovenovy ulice; provozovatel Opavská kulturní organizace, web oko-opava.cz, kontakt obecni.dum@oko-opava.cz a telefon +420 734 518 907. Kapacita se mění podle uspořádání (50/80/150), proto není uložena jako jedno číslo. Zdroj přidán do `source_ve.json` a indexu.
+- U eventu Číro fest v Modré Vopici ponechán datum 20. 4. podle detailu Houby; oficiální archiv Volantu uvádí 19. 4. a čas Volantu 19:00. Rozpor je výslovně zaznamenán v eventu a zdrojích, nikoli svévolně opraven.
+- Ověření referencí po aktualizaci: všechny source vazby u rozšířených profilů a eventů mají odpovídající položku v indexu. Počty po doplnění Art: 247 kapel, 103 eventů, 75 míst, 320 zdrojů, 4 turné.
