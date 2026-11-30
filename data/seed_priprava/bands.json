@@ -6763,16 +6763,21 @@
     "id": "hory",
     "name": "HORY",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-2026-archive"
+    "genres": [
+      "post-punk",
+      "punk",
+      "hardcore punk"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "sources": [
+      "src-punkgen-2026-archive",
+      "src-band-hory-bandcamp"
+    ],
+    "verification": "Official Bandcamp identifies HORY as based in Olomouc, Czechia and tags the 2026 demo punk, DIY punk, hardcore punk and post-punk; festival profile confirms Olomouc origin and style.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Olomouc",
+    "url": "https://hory.bandcamp.com/album/demo-2026",
     "phone": null
   },
   {
@@ -6971,17 +6976,25 @@
     "id": "nicitel",
     "name": "NIČITEĽ",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "crust",
+      "sludge",
+      "hardcore",
+      "blackened"
+    ],
     "sources": [
       "src-punkgen-2026-archive",
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-band-nicitel-bandcamp",
+      "src-band-nicitel-radio-wave",
+      "src-band-nicitel-hradby-samoty"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Official Bandcamp confirms Spišská Nová Ves; Hradby Samoty profile documents formation in 2012 and bass/drums/screams lineup; Radio Wave interview describes the current sound across crust, sludge and black metal.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Spišská Nová Ves",
+    "url": "https://nicitel.bandcamp.com/",
     "phone": null
   },
   {
