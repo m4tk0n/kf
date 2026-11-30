@@ -108,3 +108,6 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 - Další rozšíření Fajrontu: doplněno dalších 34 koncertů z let 2020–2024; samostatný archiv Fajrontu nyní obsahuje 47 záznamů za roky 2020–2026.
 - Nově objevené kapely a místa byly doplněny do centrálních katalogů; vazby na existující ID jsou ověřené.
+
+- Další větev z Fajrontu: Dáša Fon Fľaša (Žilina) – 14 vybraných akcí z koncertního archivu 2020; archiv uvádí 42 akcí za tento rok, zbývající záznamy a roky 2021–2023 čekají na vytěžení.
+- Pivnica (Banská Bystrica) – doplněn profil, diskografie a doložená společná akce s Fajrontem a Sicherhatesystem 18. 9. 2026 v Noise baru.
