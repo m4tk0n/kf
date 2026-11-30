@@ -465,3 +465,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Doplněno 43 nových profilů účinkujících a 8 míst. Neověřená metadata zůstávají prázdná; Trigger (D) je veden odděleně od existující kapely Trigger.
 - Hloubka větve The Fialky → Summer Punk Party → Hopes → společné koncerty → Hyacinth dosahuje 5 hran. Další rekurze: ověřit identitu a koncertní archivy nově nalezených CZ/SK kapel; zahraniční účinkující nerozšiřovat mimo doložené místní akce.
 - Všechno pending, před sloučením do centrálního event katalogu nutná deduplikace. Produkce beze změny.
+
+
+## Rekurzivní větev Eat Me Fresh → The Dropp – hloubka 7 (30. 11. 2026)
+- Z Hyacinthovy sítě navázáno přes Eat Me Fresh na čtyři další koncerty 2024–2026 a následně přes společný koncert 25. 10. 2025 na The Dropp.
+- Přidány soubory bands/eat-me-fresh/events-2024-2026.json (4 nové uzly) a bands/the-dropp/events-2026.json (5 nových uzlů). Sdílené koncerty z dřívějších archivů se neopakovaly.
+- U The Dropp bylo dohledáno dalších pět koncertů až do 5. 11. 2026, včetně účinkujících Libido Challenge, Object, Something Like, Looks Like Hell, Don Gatto, Infarkt, Zvýšený riziko, Bellatrix, DDuckies, Inner Perception a Post omnes.
+- Doplněno 16 profilů a 3 místa. Zahraniční kapely Layback, Silica, Repressed a Wrecked Culture jsou zařazeny pouze kvůli doloženým českým koncertům.
+- Hloubka větve od The Fialky dosahuje 7 hran. Další rekurze bude pokračovat přes nově nalezené české účinkující; u jmen bez nezávislého profilu zůstávají metadata prázdná.
