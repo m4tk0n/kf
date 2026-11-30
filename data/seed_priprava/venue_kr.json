@@ -8,7 +8,7 @@
     "country_code": "CZ",
     "city": "Kralupy nad Vltavou",
     "city_id": null,
-    "address": "28. října",
+    "address": "28. října 106",
     "postal_code": "278 01",
     "latitude": null,
     "longitude": null,
@@ -55,8 +55,19 @@
           "city",
           "street"
         ]
+      },
+      {
+        "key": "source-venue-kreta-kralupy-city-record",
+        "role": "municipal_historical_address",
+        "supports": [
+          "venue_name",
+          "street",
+          "descriptive_number",
+          "city",
+          "historical_restaurant_identity"
+        ]
       }
     ],
-    "notes": "Kultura.cz uvádí Klub Kréta na ulici 28. října, 278 01 Kralupy nad Vltavou. Archiv kapely Deratizéři potvrzuje užívání označení music klub Kréta v březnu 2009. Přesné číslo popisné, web a aktuální stav klubu nejsou ověřeny."
+    "notes": "Kultura.cz uvádí Klub Kréta na ulici 28. října, 278 01 Kralupy nad Vltavou. Usnesení rady města z 8. 3. 2011 zmiňuje restauraci Kréta, čp. 106, v ulici 28. října; záznam místa proto doplněn na 28. října 106. Archiv Deratizérů potvrzuje užívání označení music klub Kréta v březnu 2009. Přesná současná provozní identita a stav klubu nejsou ověřeny."
   }
 ]
