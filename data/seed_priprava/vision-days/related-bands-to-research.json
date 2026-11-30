@@ -29,7 +29,16 @@
       "vision-days-2026-12-18-frydek-mistek",
       "vision-days-2026-12-19-plzen"
     ],
-    "status": "next_band_to_research"
+    "status": "in_progress",
+    "research_paths": [
+      "data/seed_priprava/bands/driak/events-2020.json",
+      "data/seed_priprava/bands/driak/events-2021.json",
+      "data/seed_priprava/bands/driak/events-2022.json",
+      "data/seed_priprava/bands/driak/events-2023.json",
+      "data/seed_priprava/bands/driak/events-2024.json",
+      "data/seed_priprava/bands/driak/events-2025.json",
+      "data/seed_priprava/bands/driak/events-2026.json"
+    ]
   },
   {
     "id": "ee",
@@ -53,7 +62,10 @@
       "vision-days-2026-11-07-kolin",
       "vision-days-2026-12-11-brno"
     ],
-    "status": "next_band_to_research"
+    "status": "in_progress",
+    "research_paths": [
+      "data/seed_priprava/bands/ee/events-2025.json"
+    ]
   },
   {
     "id": "houba",
@@ -103,7 +115,7 @@
     "found_in_years": [
       2025
     ],
-    "status": "next_band_to_research",
+    "status": "in_progress",
     "found_in_event_ids": [
       "vision-days-2025-09-26-praha",
       "vision-days-2025-09-27-plzen",
@@ -116,6 +128,9 @@
       "vision-days-2025-11-14-decin",
       "vision-days-2025-11-21-vimperk",
       "vision-days-2025-11-22-kosova-hora"
+    ],
+    "research_paths": [
+      "data/seed_priprava/bands/the-fialky/events-2025.json"
     ]
   },
   {
