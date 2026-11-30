@@ -151,7 +151,10 @@
     ],
     "verification": "address_confirmed",
     "event_ids": [
-      "zakazany-ovoce-2008-04-18-kosice-collosseum"
+      "zakazany-ovoce-2008-04-18-kosice-collosseum",
+      "causa-motiva-my-o-vlkoch-2026-11-07-kosice-collosseum",
+      "adacta-remdik-tvoi-postoi-2026-12-04-kosice-collosseum",
+      "slobodna-europa-2026-12-26-kosice-collosseum"
     ],
     "status": "pending",
     "gps": null,
@@ -293,7 +296,9 @@
       "src-venue-flak-address"
     ],
     "verification": "address_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "pivnica-fajront-2026-01-31-liptovsky-mikulas-flak"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -686,7 +691,9 @@
       "src-venue-smer77-official"
     ],
     "verification": "address_and_coordinates_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "slobodna-europa-2026-12-27-zilina-smer-klub-77"
+    ],
     "status": "pending",
     "gps": null,
     "phone": "+421 940 191 994",
@@ -1061,7 +1068,9 @@
       "src-venue-randal"
     ],
     "verification": "address_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "slobodna-europa-2026-12-24-bratislava-randal"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -1439,7 +1448,9 @@
       "src-venue-lucerna-music-bar"
     ],
     "verification": "official_address_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "slobodna-europa-2026-11-14-praha-lucerna"
+    ],
     "status": "pending",
     "gps": null,
     "phone": "+420 224 217 108",
@@ -2535,7 +2546,9 @@
       "src-punkgen-2026-archive"
     ],
     "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "pivnica-fajront-2026-11-06-nitra-mariatchi"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10780,7 +10793,9 @@
       "src-zuby-nehty-official-concerts"
     ],
     "verification": "name_and_city_confirmed_by_event_archive",
-    "event_ids": [],
+    "event_ids": [
+      "zuby-nehty-2026-11-19-praha-kastan"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -11146,7 +11161,8 @@
     ],
     "verification": "name_and_city_confirmed_by_event_archive",
     "event_ids": [
-      "totalni-fialky-nezfales-2026-03-14-bratislava-mmc"
+      "totalni-fialky-nezfales-2026-03-14-bratislava-mmc",
+      "slobodna-europa-2026-11-13-bratislava-mmc"
     ],
     "status": "pending",
     "gps": null,
@@ -12088,5 +12104,23 @@
     "gps": null,
     "phone": null,
     "url": null
+  },
+  {
+    "id": "sakura-klub-zvolen",
+    "name": "Sakura klub",
+    "city": "Zvolen",
+    "country_code": "SK",
+    "address": "J. Kozáčeka 829/2, 960 01 Zvolen, Slovensko",
+    "source_ids": [
+      "src-sakura-klub-official"
+    ],
+    "verification": "address_confirmed",
+    "event_ids": [
+      "slobodna-europa-2026-11-12-zvolen-sakura-klub"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://sakuraklub.sk/"
   }
 ]
