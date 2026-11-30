@@ -52,5 +52,49 @@
       }
     ],
     "notes": "Oficiální kontakt uvádí Národní 20, 110 00 Praha 1 a telefon +420 775 207 205. Klub byl založen 5. 1. 1990."
+  },
+  {
+    "type": "venue",
+    "key": "venue-rockle-klub-ceske-budejovice",
+    "name": "Rockle Klub",
+    "name_normalized": "rockleklub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "České Budějovice",
+    "city_id": null,
+    "address": "Na Sadech 18",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Českých Budějovicích, místo oslavy 35 let kapely Dezinfekce dne 28. 11. 2026.",
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [
+      "Rockle club"
+    ],
+    "confidence": 0.93,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-dznfkc-35-let-2026-fobiazine",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Darkzin uvádí adresu Na Sadech 18, České Budějovice."
   }
 ]
