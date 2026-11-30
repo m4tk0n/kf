@@ -409,15 +409,21 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Nový důkaz se připojí ke stávající entitě nebo vazbě, nevytváří automaticky nový záznam.
 - Opakovaná kontrola nesmí přepsat starší důkazy ani historii změn.
 
-## 10. Struktura JSONL a pravidla zápisu
+## 10. Struktura JSON souborů a pravidla zápisu
 
-Pracovní soubory současné etapy:
+Všechny datové soubory se ukládají přímo do jednoho adresáře \`data/seed_priprava/\`. Nevytvářejí se podadresáře pro kapely, akce, místa, turné ani zdroje. Typ záznamu určuje prefix názvu souboru a abecední skupinu určují první dvě písmena normalizovaného názvu entity.
 
-- \`events_2026.jsonl\` – akce, festivaly, zastávky, program, stav a zdroje;
-- \`bands_2026.jsonl\` – registr kapel včetně kapel objevených v line-upech;
-- \`venues_2026.jsonl\` – registr míst konání a ověřování jejich identity.
+Příklady názvů souborů:
 
-Každý řádek JSONL musí být samostatný validní JSON objekt. Jeden řádek představuje jeden záznam. Soubor nesmí obsahovat komentáře ani vícerádkové JSON objekty.
+- \`band_ab.json\`, \`band_zp.json\` – kapely;
+- \`event_ab.json\` – akce a festivaly;
+- \`venue_ab.json\` – místa konání;
+- \`tour_ab.json\` – turné;
+- \`source_ab.json\` – zdroje.
+
+Všechny tyto soubory leží vedle sebe v \`data/seed_priprava/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné abecední skupiny. Každý objekt má stabilní jedinečný identifikátor. Při překročení doporučené velikosti se použije pokračovací soubor, například \`band_ab_2.json\`, ve stejném adresáři.
+
+Pro určení skupiny se název převede na malá písmena, odstraní se diakritika a všechny mezery a znaky kromě písmen a číslic. Použijí se první dva zbývající znaky; pokud název žádné použitelné znaky nemá, použije se stabilní ID. \`index.json\` v témže adresáři mapuje každé ID na přesný název souboru. \`status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
 
 ### 10.1 Obecná pravidla
 
@@ -478,12 +484,12 @@ Místo převzaté pouze z programu akce může zůstat v registru s úrovní \`e
 
 ### 10.5 Konzistence vazeb
 
-- Každá kapela uvedená v \`events_2026.jsonl\` musí existovat jako entita v \`bands_2026.jsonl\` nebo být jednoznačně určena k vytvoření.
-- Každé venue použité u eventu musí odpovídat záznamu v \`venues_2026.jsonl\`, pokud je možné místo identifikovat.
+- Každá kapela uvedená v event souboru \`event_*.json\` musí existovat jako entita v odpovídajícím \`band_*.json\` nebo být jednoznačně určena k vytvoření.
+- Každé venue použité u eventu musí odpovídat záznamu v odpovídajícím \`venue_*.json\`, pokud je možné místo identifikovat.
 - Pokud místo nelze identifikovat, ponech textový údaj z programu a označ chybějící vazbu; nevytvářej falešný venue záznam.
 - Každá vazba musí mít alespoň jeden zdroj, který ji skutečně podporuje.
 - Při změně názvu nebo opravení identity se zachová stabilní klíč a všechny dosavadní zdroje.
-- Před exportem se kontrolují osiřelé vazby, duplicitní klíče, chybějící entity a neplatné JSON řádky.
+- Před exportem se kontrolují osiřelé vazby, duplicitní klíče, chybějící entity a neplatné JSON soubory nebo objekty.
 
 ## 11. Praktické příklady rozhodování
 
@@ -552,7 +558,7 @@ Dávku lze označit za zpracovanou pouze po kontrole:
 - [ ] Festivalové ročníky, samostatné afterparty a různé fyzické prostory nebyly chybně sloučeny.
 - [ ] Každý důležitý údaj a každá vazba mají konkrétní zdroj.
 - [ ] Rozpory, chybějící údaje a neúspěšné pokusy jsou zaznamenány.
-- [ ] Neexistují duplicitní klíče, neplatné JSON řádky ani nechtěné osiřelé vazby.
+- [ ] Neexistují duplicitní klíče, neplatné JSON soubory nebo objekty ani nechtěné osiřelé vazby.
 - [ ] Všechny navazující úlohy byly vytvořeny a nezůstala skrytá neprozkoumaná větev.
 
 Dokončení dávky neznamená, že je celá hudební scéna kompletně zmapována. Znamená pouze, že byl poctivě dokončen a zaznamenán definovaný rozsah práce.
@@ -576,7 +582,7 @@ Dokončení dávky neznamená, že je celá hudební scéna kompletně zmapován
 
 Tato složka je pracovní výzkumné úložiště, nikoli produkční databáze ani automatický import.
 
-- Během výzkumu se ukládají kandidáti, zdroje, ověření, poznámky a vazby do pracovních JSONL/datových struktur.
+- Během výzkumu se ukládají kandidáti, zdroje, ověření, poznámky a vazby do pracovních JSON souborů.
 - Produkční tabulky se nemění přímo výzkumným procesem.
 - Před vytvořením finálního seedu se data znovu deduplikují a zkontrolují proti skutečnému produkčnímu SQL schématu.
 - Do produkčního seedu se převedou pouze údaje, které odpovídají existujícím polím a pravidlům aplikace.
