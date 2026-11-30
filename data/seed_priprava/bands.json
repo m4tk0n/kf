@@ -513,12 +513,17 @@
     "id": "punk-floid",
     "name": "PUNK FLOID",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
-      "src-punkfloid-official-archive"
+      "src-punkfloid-official-archive",
+      "src-punk-floid-official-profile",
+      "src-punk-floid-zabreh-profile"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "official_band_profile",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkaci-detom-2025",
@@ -601,8 +606,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Zábřeh",
+    "url": "https://www.punkfloid.com/",
     "phone": null
   },
   {
@@ -829,7 +834,8 @@
       "src-ee-official-concerts",
       "src-vision-days-official-concert-calendar",
       "src-ee-official-profile",
-      "src-ee-goout-profile"
+      "src-ee-goout-profile",
+      "src-ee-punkcz-profile"
     ],
     "verification": "official_band_website_and_independent_band_biography",
     "event_ids": [
@@ -1103,12 +1109,15 @@
     "id": "sps",
     "name": "SPS",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-punkgen-archive",
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-official-band-history"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "official_band_history",
     "event_ids": [
       "punkgen-2022-havlickuv-brod-07-01",
       "sps-2025-11-22-bratislava",
@@ -1425,8 +1434,8 @@
       "sps-god-save-punk-ii-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://sps.litvinoff.cz/",
     "phone": null
   },
   {
@@ -2494,13 +2503,15 @@
     "name": "NEŽFALEŠ",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "punk rock"
     ],
     "sources": [
       "src-fialky-played-2025",
-      "src-nezfales-official-archive"
+      "src-nezfales-official-archive",
+      "src-nezfales-official-history"
     ],
-    "verification": "named_in_official_czech_band_tour_archive",
+    "verification": "official_band_history",
     "event_ids": [
       "fialky-2025-prague-03-01",
       "fialky-2025-bratislava-03-15",
@@ -2697,8 +2708,8 @@
       "punkrock-on-the-road-tour-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://www.nezfales.cz/",
     "phone": null
   },
   {
@@ -3739,7 +3750,8 @@
       "src-volant-official-calendar",
       "src-vision-days-volant-kosice-2026",
       "src-volant-official-profile",
-      "src-volant-pardubice-history"
+      "src-volant-pardubice-history",
+      "src-volant-radio-pardubice-history"
     ],
     "verification": "official_band_website_and_independent_band_history",
     "event_ids": [
@@ -3860,7 +3872,8 @@
     "name": "VISION DAYS",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "ska punk"
     ],
     "sources": [
       "src-punkaci-program-2025",
@@ -3868,9 +3881,10 @@
       "src-vision-days-official-concert-calendar",
       "src-vision-days-volant-kosice-2026",
       "src-vision-days-event-rakovnik-2026",
-      "src-vision-days-event-karlovy-vary-2026"
+      "src-vision-days-event-karlovy-vary-2026",
+      "src-vision-days-official-history"
     ],
-    "verification": "country_code_labelled_in_official_program_or_concert_archive",
+    "verification": "official_band_history",
     "event_ids": [
       "punkaci-detom-2025",
       "sps-2025-08-23-slany",
@@ -3939,7 +3953,7 @@
     ],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://www.visiondays.cz/",
     "phone": null,
     "logo_url": "https://www.visiondays.cz/res/logoVD_new2.png"
   },
@@ -4112,12 +4126,15 @@
     "name": "DILEMMA IN CINEMA",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "punk rock"
     ],
     "sources": [
-      "src-dilemma-in-cinema-official-archive"
+      "src-dilemma-in-cinema-official-archive",
+      "src-dilemma-official-history",
+      "src-dilemma-darkzin-profile"
     ],
-    "verification": "named_in_official_band_concert_archive",
+    "verification": "official_band_history",
     "event_ids": [
       "sps-2024-11-30-kolin",
       "sps-2024-11-22-sadov",
@@ -4215,8 +4232,8 @@
       "punkrock-on-the-road-tour-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Slaný",
+    "url": "https://www.dilemmaincinema.cz/",
     "phone": null
   },
   {
@@ -4227,9 +4244,10 @@
       "punk"
     ],
     "sources": [
-      "src-visaci-official-archive"
+      "src-visaci-official-archive",
+      "src-visaci-official-history"
     ],
-    "verification": "official_band_archive",
+    "verification": "official_band_history",
     "event_ids": [
       "sps-2024-07-25-trutnov",
       "sps-2026-08-22-vintirov",
@@ -4355,8 +4373,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://visaci.cz/",
     "phone": null
   },
   {
