@@ -3589,7 +3589,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-letni-parket-ujezd"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -3671,7 +3672,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-cyklokemp-lodenice"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -3820,7 +3822,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-willax"
     ],
     "tour_ids": [
       "sps-punk-film-tour-2025"
@@ -3880,7 +3883,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-zivak"
     ],
     "tour_ids": [
       "sps-punk-film-tour-2025"
@@ -3938,7 +3942,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-laritma"
     ],
     "tour_ids": [
       "sps-punk-film-tour-2025"
@@ -4028,7 +4033,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-slash-bar"
     ],
     "tour_ids": [
       "sps-punk-film-tour-2025"
@@ -4136,7 +4142,7 @@
     "end_date": "2024-12-14",
     "city": "Uherské Hradiště",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "klub-mir-uherske-hradiste",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4147,12 +4153,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Mír"
   },
   {
     "id": "sps-2024-12-13-liberec",
@@ -4162,7 +4170,7 @@
     "end_date": "2024-12-13",
     "city": "Liberec",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "bunkr-rock-club-liberec",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4173,12 +4181,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Bunkr Rock Club"
   },
   {
     "id": "sps-2024-12-07-pec-pod-snezkou",
@@ -4188,7 +4198,7 @@
     "end_date": "2024-12-07",
     "city": "Pec pod Sněžkou",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "klondike-pec-pod-snezkou",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4199,12 +4209,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "KlonDike music club"
   },
   {
     "id": "sps-2024-11-30-kolin",
@@ -4354,7 +4366,7 @@
     "end_date": "2024-11-15",
     "city": "Litoměřice",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "baronka-litomerice",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4365,12 +4377,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Baronka"
   },
   {
     "id": "sps-2024-10-25-brno",
@@ -4380,7 +4394,7 @@
     "end_date": "2024-10-25",
     "city": "Brno",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "prvni-patro-brno",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4398,14 +4412,16 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [
       "sps-fialky-tour-2024"
     ],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "První Patro"
   },
   {
     "id": "sps-2024-10-19-pisek",
@@ -4415,7 +4431,7 @@
     "end_date": "2024-10-19",
     "city": "Písek",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "divadlo-pod-carou-pisek",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4433,14 +4449,16 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [
       "sps-fialky-tour-2024"
     ],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Divadlo Pod čarou"
   },
   {
     "id": "sps-2024-10-11-praha",
@@ -4450,7 +4468,7 @@
     "end_date": "2024-10-11",
     "city": "Praha",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "rock-cafe-praha",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4468,14 +4486,16 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [
       "sps-fialky-tour-2024"
     ],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Rock Café"
   },
   {
     "id": "sps-2024-10-10-praha",
@@ -4485,7 +4505,7 @@
     "end_date": "2024-10-10",
     "city": "Praha",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "rock-cafe-praha",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4503,14 +4523,16 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [
       "sps-fialky-tour-2024"
     ],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Rock Café"
   },
   {
     "id": "sps-2024-10-05-pardubice",
@@ -4520,7 +4542,7 @@
     "end_date": "2024-10-05",
     "city": "Pardubice",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "zluty-pes-pardubice",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4538,14 +4560,16 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [
       "sps-fialky-tour-2024"
     ],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Music club Žlutý pes"
   },
   {
     "id": "sps-2024-10-04-jihlava",
@@ -4616,7 +4640,7 @@
     "end_date": "2024-08-16",
     "city": "Volyně",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "koupaliste-volyne",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4634,12 +4658,14 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-nezfales-official-archive"
+      "src-nezfales-official-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Koupaliště Volyně"
   },
   {
     "id": "sps-2024-08-09-harrachov",
@@ -4793,7 +4819,7 @@
     "end_date": "2024-07-25",
     "city": "Trutnov",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "na-bojisti-trutnov",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4811,9 +4837,10 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-visaci-official-archive"
+      "src-visaci-official-archive",
+      "src-sps-darkzin-venue-archive"
     ],
-    "venue_name": "CZ",
+    "venue_name": "na Bojišti",
     "tour_ids": [],
     "status": "pending",
     "url": null,
@@ -4827,7 +4854,7 @@
     "end_date": "2024-07-20",
     "city": "Vlčtejn",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "koncertni-areal-vlctejn",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4845,12 +4872,14 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "koncertní areál Vlčtejn"
   },
   {
     "id": "sps-2024-07-13-zelec-u-tabora",
@@ -4860,7 +4889,7 @@
     "end_date": "2024-07-13",
     "city": "Želeč u Tábora",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "fotbalove-hriste-zelec-u-tabora",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4871,12 +4900,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "fotbalové hřiště Želeč u Tábora"
   },
   {
     "id": "sps-2024-07-13-prysk",
@@ -4912,7 +4943,7 @@
     "end_date": "2024-07-12",
     "city": "Poděbrady",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "jezero-podebrady",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4923,12 +4954,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Jezero Poděbrady"
   },
   {
     "id": "sps-2024-07-05-manetin",
@@ -4938,7 +4971,7 @@
     "end_date": "2024-07-05",
     "city": "Manětín",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "areal-kd-manetin",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -4949,12 +4982,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "areál u Kulturního domu Manětín"
   },
   {
     "id": "sps-2024-06-29-slavicin",
@@ -4990,7 +5025,7 @@
     "end_date": "2024-06-22",
     "city": "Brněnec",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "areal-hasicske-hriste-brnenec",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -5022,9 +5057,10 @@
       "src-sps-official-concert-calendar",
       "src-fialky-official-concert-archive",
       "src-nezfales-official-archive",
-      "src-znouzectnost-bandzone-archive"
+      "src-znouzectnost-bandzone-archive",
+      "src-sps-darkzin-venue-archive"
     ],
-    "venue_name": "areál",
+    "venue_name": "areál hasičského hřiště za teplárnou",
     "tour_ids": [],
     "status": "pending",
     "url": null,
@@ -5064,7 +5100,7 @@
     "end_date": "2024-06-14",
     "city": "Újezd u Přelouče",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "letni-parket-ujezd-u-prelouce",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -5075,12 +5111,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Letní parket Újezd u Přelouče"
   },
   {
     "id": "sps-2024-05-25-mostiste-u-velkeho-mezirici",
@@ -5157,7 +5195,7 @@
     "end_date": "2024-05-17",
     "city": "Praha",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "ledarny-branik-praha",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -5168,12 +5206,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-sps-darkzin-venue-archive"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Ledárny Braník"
   },
   {
     "id": "sps-2024-05-11-morkovice-slizany",
@@ -11072,7 +11112,8 @@
     ],
     "source_ids": [
       "src-sps-official-concert-calendar",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-klondike"
     ],
     "tour_ids": [
       "sps-punk-film-tour-2025"
