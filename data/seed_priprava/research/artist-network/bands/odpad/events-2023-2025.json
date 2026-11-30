@@ -1,0 +1,245 @@
+{
+  "band_id": "odpad",
+  "band_name": "ODPAD",
+  "scope": "10 doložených koncertních uzlů z oficiálního koncertního archivu; doplněné line-upy tam, kde existuje další zdroj",
+  "checked_on": "2026-11-30",
+  "status": "pending",
+  "events": [
+    {
+      "id": "odpad-2023-03-03-presov-vibes",
+      "date": "2023-03-03",
+      "name": "Koncert k novému EP Čo Ak My?!",
+      "city": "Prešov",
+      "country_code": "SK",
+      "venue_name": "Vibes",
+      "venue_id": "vibes-presov",
+      "band_ids": [
+        "odpad",
+        "df",
+        "cliftons"
+      ],
+      "performers_announced": [
+        "DF",
+        "ODPAD",
+        "CLIFTONS"
+      ],
+      "lineup_completeness": "named_co_performers_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_archive_and_punkgen_archive",
+      "sources": [
+        "src-odpad-official",
+        "src-punkgen-archive-2023"
+      ],
+      "notes": "Oficiálny archív Odpad uvádza dátum, názov a Vibes; PUNKGEN nezávisle uvádza zostavu DF, Odpad a Cliftons. Čas 19:00 je doložený v PUNKGEN ako začiatok akcie."
+    },
+    {
+      "id": "odpad-2023-04-29-martin-kocka",
+      "date": "2023-04-29",
+      "name": "Sundown party vol. 3",
+      "city": "Martin",
+      "country_code": "SK",
+      "venue_name": "Piváreň Kocka",
+      "venue_id": "kocka-martin",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív kapely; další line-up nebol uveden."
+    },
+    {
+      "id": "odpad-2023-08-17-sered-ohy-fest",
+      "date": "2023-08-17",
+      "name": "OHY Fest Vol. IV",
+      "city": "Sereď",
+      "country_code": "SK",
+      "venue_name": "Camping Sereď",
+      "venue_id": "camping-sered",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív uvádza festival, dátum a areál Camping Sereď; ďalší line-up nebol uveden."
+    },
+    {
+      "id": "odpad-2023-10-21-zilina-smer-klub-77",
+      "date": "2023-10-21",
+      "name": "Let’s save the festival, let’s save Punkaci Detom",
+      "city": "Žilina",
+      "country_code": "SK",
+      "venue_name": "Smer Klub 77",
+      "venue_id": "smer-klub-77-zilina",
+      "band_ids": [
+        "odpad",
+        "sitnan",
+        "editor"
+      ],
+      "performers_announced": [
+        "ODPAD",
+        "SITŇAN",
+        "EDITOR"
+      ],
+      "lineup_completeness": "partial_archive_list",
+      "event_status": "performed_reported",
+      "verification": "official_band_archive_and_independent_artist_event_archive",
+      "sources": [
+        "src-odpad-official",
+        "src-sitnan-festivaly-archive"
+      ],
+      "notes": "Odpad uvádza akciu 21. 10. 2023 v Smer Klube 77; Festivaly.eu eviduje na rovnakom mieste a dátume Sitňan, Odpad, Editor a ďalších účinkujúcich. Kompletní line-up není dostupný."
+    },
+    {
+      "id": "odpad-2023-12-02-martin-kocka",
+      "date": "2023-12-02",
+      "name": "Mikulášska Punkovica",
+      "city": "Martin",
+      "country_code": "SK",
+      "venue_name": "Piváreň Kocka",
+      "venue_id": "kocka-martin",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív kapely; další line-up nebol uveden."
+    },
+    {
+      "id": "odpad-2024-01-13-martin-vcelin",
+      "date": "2024-01-13",
+      "name": "Koncert pre Lucku",
+      "city": "Martin",
+      "country_code": "SK",
+      "venue_name": "Včelín Music Bar",
+      "venue_id": "vcelin-martin",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív kapely; presný hrací čas ani ďalší line-up nebol uveden."
+    },
+    {
+      "id": "odpad-2024-06-08-mlada-boleslav-willax",
+      "date": "2024-06-08",
+      "name": "Bob má narozeniny",
+      "city": "Mladá Boleslav",
+      "country_code": "CZ",
+      "venue_name": "WILLAX CLUB",
+      "venue_id": "willax-klub-heineken-mlada-boleslav",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Zahraniční zastávka slovenské prioritní kapely; místo a datum uvádí oficiální archiv Odpad. Další line-up nebol uveden."
+    },
+    {
+      "id": "odpad-2024-11-30-vrutky-mlyn",
+      "date": "2024-11-30",
+      "name": "30 rokov ANTARES",
+      "city": "Vrútky",
+      "country_code": "SK",
+      "venue_name": "Mlyn",
+      "venue_id": "rc-mlyn-vrutky",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív uvádza akciu v Mlyne vo Vrútkach; totožnost s katalogizovaným RC Mlyn je pracovní a čeká na ověření."
+    },
+    {
+      "id": "odpad-2024-12-14-martin-kocka",
+      "date": "2024-12-14",
+      "name": "Ulov Kapra v Pivárni Kocka",
+      "city": "Martin",
+      "country_code": "SK",
+      "venue_name": "Kocka Music Bar",
+      "venue_id": "kocka-martin",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív kapely; ďalší účinkujúci neboli uvedení."
+    },
+    {
+      "id": "odpad-2025-01-17-presov-club-263",
+      "date": "2025-01-17",
+      "name": "SEMO 40",
+      "city": "Prešov",
+      "country_code": "SK",
+      "venue_name": "CLUB 263",
+      "venue_id": "263-klub-presov",
+      "band_ids": [
+        "odpad"
+      ],
+      "performers_announced": [
+        "ODPAD"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "official_band_concert_archive",
+      "sources": [
+        "src-odpad-official"
+      ],
+      "notes": "Oficiálny koncertný archív uvádza CLUB 263; ďalší line-up nebol uveden."
+    }
+  ],
+  "limitations": [
+    "U osmi akcí oficiální archiv kapely potvrzuje její účast, datum a místo, ale neuvádí kompletní line-up; performer list proto obsahuje jen ODPAD.",
+    "U 3. 3. 2023 je lineup doložen také PUNKGEN; u 21. 10. 2023 je sestava částečně doložena databází Festivaly.eu.",
+    "Adresy Vibes a Camping Sereď nebyly v použitých zdrojích ověřeny; nevyplňují se odhadem.",
+    "Všechny záznamy zůstávají pending a v přípravné struktuře."
+  ]
+}
