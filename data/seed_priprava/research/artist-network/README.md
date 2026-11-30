@@ -1,6 +1,6 @@
 # Koncertní síť – výchozí kapely
 
-Tato pracovní větev rozšiřuje seed K&F přes celé koncertní archivy výchozích kapel a dále přes line-upy jejich akcí.
+Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích kapel a dále přes line-upy jejich akcí. Všechny nové návrhy zůstávají `pending`; produkční katalog ani databáze nebyly měněny.
 
 ## Výchozí kapely
 - Stopif
@@ -9,20 +9,38 @@ Tato pracovní větev rozšiřuje seed K&F přes celé koncertní archivy výcho
 - Inseminační stanice
 - Zuby nehty
 
-## Zapsané archivy
-- `bands/davova-psychoza/events-2022.json` – 35 rokov tour 2022, včetně doložených supportů a festivalových sestav.
-- `bands/davova-psychoza/events-2025.json` – vybrané doložené zastávky 2025 tour.
-- `bands/slobodna-europa/events-2024.json`, `events-2025.json`, `events-2026.json` – koncertní archiv a společné koncerty s Chiki Liki Tu-a.
-- `bands/inseminacnistanice/events-2022-2026.json` – dostupné festivalové záznamy; ročníky Brněnecfestu 2025 a 2026 mají kompletní oznámené line-upy.
-- `bands/zuby-nehty/events-2026.json` – koncert doložený oficiálním webem.
-- Stopif zůstává navázán na existující profily a zdroje v hlavním katalogu; jeho koncertní archiv je další větev k doplnění.
+## Zapsané koncertní archivy
+- `bands/davova-psychoza/events-2022.json` – 20 záznamů 35 rokov tour 2022, včetně doložených supportů a festivalových sestav.
+- `bands/davova-psychoza/events-2025.json` – 24 záznamů: 23 zastávek 2025 tour a společná akce Marcel & Davová Psychóza na Subzero.
+- `bands/slobodna-europa/events-2020.json` – koncertní záznam 2020.
+- `bands/slobodna-europa/events-2023.json` – Grape, Topfest a Majestic Music Club 2023.
+- `bands/slobodna-europa/events-2024.json` – 10 koncertních a festivalových záznamů.
+- `bands/slobodna-europa/events-2025.json` – 5 koncertních a festivalových záznamů.
+- `bands/slobodna-europa/events-2026.json` – 9 záznamů včetně společných koncertů s Chiki Liki Tu-a.
+- `bands/inseminacnistanice/events-2022-2026.json` – 10 dostupných festivalových záznamů; ročníky Brněnecfestu 2025 a 2026 mají kompletní oznámené line-upy.
+- `bands/zuby-nehty/events-2025.json` – společná akce na Subzero s Chorobopop, Lidské zdroje a Marcel & Davová Psychóza.
+- `bands/zuby-nehty/events-2026.json` – koncert KC Kaštan Praha.
 
-## Pravidla vazeb
-- Každá akce obsahuje `performers_announced` a `band_ids` pro již založené profily kapel.
-- Nově objevené kapely se zakládají pouze při doložené CZ/SK příslušnosti nebo při jasné vazbě na CZ/SK akci.
-- Neúplný line-up se neoznačuje jako kompletní.
-- Neznámá adresa místa zůstává `null`; název a město se nepovažují za potvrzenou poštovní adresu.
+## Vazby
+- Každá akce obsahuje `performers_announced`, `band_ids` a `venue_id`.
+- Všechny dosud zapsané akce mají vazbu na katalogové ID místa.
+- Nově objevené kapely jsou doplněny do `bands.json`; jejich koncertní vazby jsou v poli `band_ids`.
+- Nově objevená místa jsou doplněna do `venues.json`; přesné adresy se nevyplňují bez samostatného ověření.
+- U neúplných sestav se používá `named_co_performers_only`; kompletní sestava se označuje pouze tam, kde ji zdroj skutečně uvádí.
 - Jedna kapela může být nalezena přes více kořenů; entity se deduplikují podle stabilního ID.
 - Hloubka průzkumu je až 10 hran od výchozích kapel; počet záznamů v jedné vrstvě není omezen.
 
-Všechny záznamy jsou pracovní a zůstávají ve stavu `pending`; produkční katalog ani databáze nebyly měněny.
+## Průběžný stav k 30. 11. 2026
+- 80 záznamů akcí napříč kapelními archivy, 79 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
+- 7 nově doplněných profilů kapel v centrálním katalogu.
+- 34 nových míst doplněných do centrálního katalogu.
+- 16 nových zdrojů doplněných do `sources.json`.
+- Centrální katalog po této vlně: 578 kapel, 631 míst a 689 zdrojů.
+- Další archivní ročníky a další úrovně kapelních vazeb zůstávají k průzkumu.
+
+## Pravidla dalšího průzkumu
+1. Projít celý dostupný koncertní archiv každé výchozí kapely.
+2. Z každé akce převzít všechny doložené účinkující a místo.
+3. Přes každou nově nalezenou CZ/SK kapelu pokračovat do jejího koncertního archivu.
+4. Evidovat společné koncerty, festivalové line-upy, split nahrávky a personální vazby jako odlišné typy vztahů.
+5. Nepovažovat podobný žánr ani pouhou zmínku za doloženou vazbu.
