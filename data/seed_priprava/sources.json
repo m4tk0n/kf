@@ -2546,5 +2546,97 @@
       "venue_url"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-zbrojovka",
+    "name": "Tři sestry Open Air Tour 2026 – Nová Zbrojovka, Brno",
+    "url": "https://www.smsticket.cz/vstupenky/65094-tri-sestry-a-hoste-open-air-tour-2026-nova-zbrojovka-brno-e-e-degradace",
+    "publisher": "SMS Ticket",
+    "source_type": "event_ticketing_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "event_date",
+      "lineup"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-kuncice",
+    "name": "Areál Pod lipami – adresa a GPS",
+    "url": "https://collaborate.darkzin.cz/mista-cesko/areal-pod-lipami-/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "venue_coordinates"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-konopiste",
+    "name": "Tři sestry Open Air Tour 2026 – Konopiště, místo a program",
+    "url": "https://trisestrytour.cz/?co=664&tour=koncerty",
+    "publisher": "Tři sestry Open Air Tour",
+    "source_type": "official_tour_date",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "event_date",
+      "lineup",
+      "performance_times"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-breznice",
+    "name": "KGB Březnice – kontakt a umístění Starého kluziště",
+    "url": "https://www.kgbbreznice.cz/kontakt",
+    "publisher": "KGB Březnice",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-zbrojovka-event",
+    "name": "Tři sestry Open Air Tour 2026 – Nová Zbrojovka, lineup",
+    "url": "https://www.smsticket.cz/vstupenky/65094-tri-sestry-a-hoste-open-air-tour-2026-nova-zbrojovka-brno-e-e-degradace",
+    "publisher": "SMS Ticket",
+    "source_type": "event_ticketing_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "event_start_time"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-konopiste-event",
+    "name": "Tři sestry Open Air Tour 2026 – Konopiště, oficiální program",
+    "url": "https://trisestrytour.cz/?co=664&tour=koncerty",
+    "publisher": "Tři sestry Open Air Tour",
+    "source_type": "official_tour_date",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_location",
+      "performance_times"
+    ],
+    "status": "verified"
   }
 ]
