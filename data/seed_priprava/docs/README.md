@@ -966,3 +966,8 @@ U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `s
 - Závazná obecná metodika `install/seed_research/README.md` zůstává samostatně v instalační části repozitáře; nejde o další README uvnitř datové přípravy.
 - Další výzkum naváže na poslední nedokončené úlohy uvedené v historickém deníku, ale všechny kandidáty znovu deduplikuje a ukládá už pouze do nových katalogových souborů.
 - Před první novou dávkou se musí připravit a ověřit `index.json`, `status.json` a první soubory. Produkční import zůstává zakázán.
+
+
+## Stabilní seed ID a budoucí import
+
+Závazná pravidla identity záznamů, mapování na produkční ID, zachování vazeb, idempotence, napojení na starší data a podmínek importu jsou rozepsána v [dokumentu Stabilní seed ID a bezpečné propojení s produkční databází](seed-id-import.md). V JSON je kanonickým seed identifikátorem pole `key`; produkční tabulky budou mít samostatný sloupec `seed_id`. Interní číselná `id` produkce se nikdy nepřepisují. Tento dokument nepovoluje produkční import ani nemění SQL schéma.
