@@ -90,14 +90,15 @@
     "2026-11-30: propojeny další tři akce SPS s již existujícími místy: 15. 11. Znojmo – Gogo, 21. 11. České Budějovice – MC Fabrika a 22. 11. Bratislava – Randal Club. Konkrétní vazby potvrzuje archiv koncertů SPS na Darkzin.",
     "2026-11-30: doplněno šest dalších míst s ověřenými adresami: Baronka Litoměřice, Sklářská chalupa Harrachov, Hospoda Pod Kopcem Plzeň, KD Klobučan, RO Sninské rybníky a Auto DA FÉ Kladno. Zároveň propojeno 22 starších akcí na tato místa a na již evidované KC Falcon a Smer Klub 77.",
     "2026-11-30: propojeno 40 akcí SPS z roku 2025 s místy podle archivu Darkzin; přidáno 26 míst s ověřeným názvem/městem, bez neověřených adres. SQL seed 70–74 vyžaduje regeneraci.",
-    "2026-11-30: doplněny ověřené adresy/kontakty u 7 míst a propojeno dalších 18 akcí SPS z roku 2024 s místy podle koncertního archivu."
+    "2026-11-30: doplněny ověřené adresy/kontakty u 7 míst a propojeno dalších 18 akcí SPS z roku 2024 s místy podle koncertního archivu.",
+    "2026-11-30: propojeno dalších 14 akcí SPS z roku 2024 s místy podle archivu Darkzin; přidáno 13 míst s ověřeným názvem/městem, bez neověřených adres."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 1345,
       "bands": 137,
-      "venues": 117,
+      "venues": 130,
       "sources": 353,
       "tours": 20
     },
@@ -109,7 +110,7 @@
     "invalidVenueSources": 0,
     "invalidTourEvents": 0,
     "invalidTourBands": 0,
-    "eventsWithoutVenue": 1077,
+    "eventsWithoutVenue": 1063,
     "performancesWithoutBand": 49,
     "performancesWithoutDate": 45,
     "sql_pending_seed": {
