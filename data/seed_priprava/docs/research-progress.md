@@ -333,3 +333,12 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - **Uložené entity:** band-starepusky, band-starapuska; zdroje source-starepusky-official-profile, source-starepusky-bandzone-concert-archive, source-starepusky-festival-2026-lineup, source-stara-puska-official-profile, source-stara-puska-cesky-rozhlas.
 - **Další krok:** projít všechny ročníky Bandzone 2010–2026 a přímé detaily koncertů; deduplikovat účinkující proti indexu; dohledat zejména Naarden, Proti směru a nově objevené CZ/SK kapely. Poté rozšířit jejich koncertní historii a fyzická místa až do hloubky 10 hran.
 - **Produkční import:** zakázán.
+
+## Pokračování Staré Pušky – koncertní archiv 2013 (2026-11-30)
+
+- Prošel jsem archiv 2013 a otevřel detaily pěti koncertů/festivalů. Roky 2012 a 2014–2019 mají v Bandzone ročníkové odkazy, ale načtené stránky v tomto běhu zobrazily pouze profil kapely bez seznamu koncertů; tento technický výsledek není důkazem, že se v daných letech nehrálo.
+- Nové kapely uložené jako samostatné profily: The Wilderness (SK, Trnava), Black And Blue (CZ, Frýdek-Místek; konec činnosti 2019), Búrka (SK, Zvolen), Minimálna Trvanlivosť Dúbravy (SK, Dúbravy), Žádnej Stres (CZ, Třemošnice), Aft (CZ, Jihlava) a Mad Pigs (CZ, Brno).
+- Další kandidáti z otevřených line-upů: Paramones; dále festivalové sestavy Nežfaleš, The Fialky, Houba, Zóna A, Slobodná Európa, Odpad, Zatrest, Grobiani, Dáša Fon Fľaša, Žádnej Stres, Aft, Mad Pigs, Argies, Ilegality, Začiatok Konca a Boy. Existující profily se nepřidávají znovu.
+- Přímé stránky: 2. 2. 2013 Staré Pušky v Motobare (The Wilderness, Paramones, Zotrwačnosť); 31. 5. 2013 KlubART (Black And Blue); 8. 6. 2013 Jihlava's Not Dead Fest 3 (Žádnej Stres, Aft, Mad Pigs a další); 30. 8. 2013 Agatovica fest (Nežfaleš, The Fialky, Zóna A, Slobodná Európa, Odpad, Degradace, Zatrest, Grobiani, Dáša Fon Fľaša); 6. 9. 2013 Banská Bystrica (Zhoda Náhod, Búrka, Minimálna Trvanlivosť Dúbravy).
+- Nové soubory: band_st.json, source_st.json, index.json, status.json a tento checkpoint.
+- Další krok: dohledat samostatnou historii kapely Naarden a Proti směru, poté procházet starší a novější koncertní archivy Starých pušek mimo Bandzone. U nových kapel pokračovat v deduplikaci a rozšiřování koncertní sítě do hloubky 10 hran.
