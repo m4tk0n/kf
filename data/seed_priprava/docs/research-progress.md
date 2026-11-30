@@ -355,3 +355,18 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Zjištěn a uložen rozpor: oficiální web kapely uvádí počátek historie na konci roku 2010; Bandzone zmiňuje ústní zmínku kolem roku 2005 a tvorbu materiálu na přelomu 2009/10; CS MUSIC a Mighty Sounds uvádějí vznik v roce 2005.
 - Pole formed u band-starepusky proto vráceno na null, dokud nebude rozpor vyřešen. Všechny varianty jsou zachovány v samostatných zdrojích.
 - Přidány zdroje source-starepusky-csmusic a source-starepusky-mightysounds.
+
+
+## Proti směru – obrácené rozšíření koncertní sítě (2026-11-30)
+
+- Samostatný profil Proti směru byl již založen; nyní byla doplněna vazba na koncertní archiv Bandzone. Profil uvádí 178 koncertních položek a ročníkové archivy 2007–2026. Archivní seznam je rozcestník, nikoli sám o sobě důkaz skutečného odehrání.
+- Přidán zdroj `source-protismeru-bandzone-archive` do `source_pr.json` a připojen k profilu `band-protismeru`.
+- Z přímých detailů Bandzone uloženy tři samostatné eventy:
+  - 9. 1. 2026 – BOYS ARE BACK IN TOWN, Lidový dům Opava; Proti Směru, Staré Pušky, Degradace.
+  - 16. 5. 2026 – Proti Směru a Štamgasti v Nové Korzo, Ružomberok; uveden čas 20:00 a adresa Panská 1, 034 01.
+  - 27.–29. 8. 2026 – PUNKÁČI DEŤOM, Kemping Opatovce; Proti Směru je uvedena v částečném výpisu programu.
+- Založeno místo Lidový dům Opava (adresa ponechána null) a Nové Korzo v Ružomberku (adresa převzata z detailu koncertu). Přidán minimální profil Štamgasti; město, země, žánr a identita zůstávají null, dokud nebudou ověřeny.
+- Eventy jsou vedeny jako `unknown` z hlediska skutečného odehrání; Bandzone detail dokládá zveřejněný program, nikoli nezávislé potvrzení realizace. Všechny nové záznamy zůstávají pending.
+- Uloženo do `event_2026_bo.json`, `event_2026_pr.json`, `event_2026_pu.json`, `band_st.json`, `venue_li.json`, `venue_no.json`, `source_bo.json`, `source_pr.json`, `source_pu.json`, `index.json`, `status.json`.
+- Další krok: zpracovat jednotlivé detaily turné Starých Pušek 2022, kde se Proti Směru objevuje jako host, a paralelně ověřit koncerty z archivů The Fialky 2008–2009. Poté pokračovat ročníkovými archivy Proti Směru 2007–2013. Neopakovat již zapsané tři eventy.
+- Produkční import: zakázán.
