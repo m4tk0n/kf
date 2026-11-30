@@ -100,34 +100,36 @@
   {
     "type": "venue",
     "key": "venue-vagon-praha",
-    "name": "Vagon",
-    "name_normalized": "vagonpraha",
+    "name": "Vagon Music Pub & Club",
+    "name_normalized": "vagonmusicpubclub",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Praha",
     "city_id": null,
-    "address": "Národní 961/25",
-    "postal_code": null,
+    "address": "Národní 25",
+    "postal_code": "110 00",
     "latitude": null,
     "longitude": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "website": "https://www.vagon.cz/",
+    "website_domain": "vagon.cz",
+    "website_verification_status": "verified",
     "website_verified_at": null,
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "phone": null,
-    "email": null,
+    "phone": "+420 733 737 301",
+    "email": "vagonclub@seznam.cz",
     "logo_url": null,
     "instagram_url": null,
-    "description": null,
+    "description": "Hudební klub v podzemních prostorách Paláce Metro na Národní třídě v Praze 1.",
     "operator": null,
-    "venue_type": "hudební klub / kulturní prostor",
+    "venue_type": "hudební klub",
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
-    "aliases": [],
+    "aliases": [
+      "Vagon"
+    ],
     "confidence": 0.91,
     "status": "pending",
     "matched_venue_id": null,
@@ -142,9 +144,23 @@
           "address",
           "event_location"
         ]
+      },
+      {
+        "key": "source-venue-vagon-praha",
+        "role": "official_city_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "postal_code",
+          "city",
+          "website",
+          "phone",
+          "email",
+          "venue_type"
+        ]
       }
     ],
-    "notes": "Identita, adresa a umístění jsou převzaty z konkrétního archivního detailu Darkzin. Další údaje nebyly ověřeny."
+    "notes": "Pražská turistická centrála potvrzuje adresu Národní 25, 110 00 Praha 1, umístění v Paláci Metro, web, telefon a e-mail. Oficiální web klubu rovněž uvádí Národní 25."
   },
   {
     "type": "venue",
