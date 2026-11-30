@@ -1,0 +1,60 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-msd-kolin",
+    "name": "Městský společenský dům v Kolíně",
+    "name_normalized": "mestskyspolecenskydumvkoline",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Kolín",
+    "city_id": null,
+    "address": "Zámecká 109",
+    "postal_code": "280 02",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.msd-kolin.cz/",
+    "facebook_url": null,
+    "phone": "+420 731 478 419",
+    "email": "msd.kolin@volny.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "městský společenský dům",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [
+      "MKS",
+      "Městský společenský dům Kolín",
+      "MSD Kolín"
+    ],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-msd-kolin-contact",
+        "role": "venue_identity_and_contact",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "website",
+          "email",
+          "phone"
+        ]
+      },
+      {
+        "key": "source-thefialky-god-save-punk-ii-2026",
+        "role": "2026_tour_venue_reference",
+        "supports": [
+          "The Fialky + SPS tour stop",
+          "2026"
+        ]
+      }
+    ],
+    "notes": "Oficiální web a veřejné institucionální záznamy uvádějí Zámecká 109, 280 02 Kolín. Název MKS v turné je zkratka téhož Městského společenského domu."
+  }
+]

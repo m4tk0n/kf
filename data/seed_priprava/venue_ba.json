@@ -1,0 +1,56 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-barrak-music-club-ostrava",
+    "name": "Barrák Music Club",
+    "name_normalized": "barrakmusicclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "city_id": null,
+    "address": "Fügnerova 595/1",
+    "postal_code": "702 00",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.barrak-club.cz/",
+    "facebook_url": null,
+    "phone": "+420 732 263 084",
+    "email": "marcel@barrak-club.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-barrak-contact",
+        "role": "venue_identity_and_contact",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "website",
+          "email",
+          "phone"
+        ]
+      },
+      {
+        "key": "source-thefialky-god-save-punk-ii-2026",
+        "role": "2026_tour_venue_reference",
+        "supports": [
+          "The Fialky + SPS tour stop",
+          "2026"
+        ]
+      }
+    ],
+    "notes": "Oficiální kontakt klubu uvádí Fügnerova 595/1, 702 00 Ostrava a booking/produkční kontakt."
+  }
+]

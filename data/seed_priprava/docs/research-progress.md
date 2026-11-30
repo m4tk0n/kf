@@ -36,7 +36,9 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 - **Profil SPS:** doplněno město Praha, punk, vznik 1988, Bandzone, veřejný kontaktní e-mail a současná sestava.
 - **Turné:** oficiální oznámení z 13. 9. 2026 potvrzuje 12 zastávek a 11 odlišných fyzických míst: MC Fabrika (České Budějovice), MKS (Kolín), Rock Café (Praha; 2 data), Bílej Medvěd (Plzeň), První Patro (Brno), MC Kotelna (Litomyšl), Divadlo Pod Čarou (Písek), Barrák (Ostrava), KD Klobučan (Valašské Klobouky), Willax Club (Mladá Boleslav), KD Vltava (Kralupy nad Vltavou).
 - **Rozsah této větve:** sbírat a doplňovat kapely a pořadatelská místa; koncerty a turné používat jako důkazy vazeb. Nezakládat duplicitní event záznamy.
-- **Další úkol:** ověřit identitu a adresy všech 11 míst, začít u MC Fabrika, MKS Kolín a Rock Café; následně hledat další české kapely a pořadatele propojené s těmito místy.
+- **Místa doplněná:** MC Fabrika, Městský společenský dům Kolín, Rock Café, Bílej Medvěd, První Patro, MC Kotelna, Divadlo Pod čarou, Barrák, KD Klobučan, Willax Club a KD Vltava.
+- **Neuzavřené údaje:** adresa KD Vltava zatím null (kontakt KaSS potvrzuje provozovatele, nikoli přesnou adresu prostoru); u Bílej Medvěd zůstává k ověření, zda koncertní označení míří na halu nebo pub ve stejném areálu.
+- **Další úkol:** vyřešit dvě neuzavřené identity/adresy, poté hledat další české kapely a pořadatele propojené s těmito místy.
 - **Pozastavená větev:** Punk Island SK – Dobrohošť 2002–2008; její úkoly zůstávají zachovány.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
@@ -312,3 +314,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Obnovena větev The Fialky 2026. Doplněny profily The Fialky a SPS z oficiálních profilů a kontaktních zdrojů. Uloženo oficiální oznámení turné God Save The Punk II se 12 zastávkami a 11 fyzickými místy jako zdroj propojení; event záznamy se v této větvi nezakládají. | `band_th.json`, `band_sp.json`, `source_th.json`, `source_sp.json`, `index.json`, `status.json`, tento soubor | `bed714edf8f00ef2843f55fec47b0c5ffda7030d` | Ověřit a doplnit profily 11 pořadatelských míst turné. |
+
+
+| 2026-11-30 | Založeno 11 samostatných venue profilů pro všechna fyzická místa podzimního turné God Save The Punk II. Doplněny ověřené adresy, kontakty a oficiální weby tam, kde byly doloženy. KD Vltava má adresu null; u Bílej Medvěd zůstává otevřeno rozlišení haly a pubu. | `venue_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Vyřešit KD Vltava a Bílej Medvěd; pokračovat dalšími kapelami a pořadateli. |

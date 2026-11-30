@@ -1,0 +1,109 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-mcfabrika-ceske-budejovice",
+    "name": "mcFABRIKA",
+    "name_normalized": "mcfabrika",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "České Budějovice",
+    "city_id": null,
+    "address": "Jeronýmova 6",
+    "postal_code": "370 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.mcfabrika.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": "produkce@mcfabrika.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-mcfabrika-contact",
+        "role": "venue_identity_and_contact",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "website",
+          "email"
+        ]
+      },
+      {
+        "key": "source-thefialky-god-save-punk-ii-2026",
+        "role": "2026_tour_venue_reference",
+        "supports": [
+          "The Fialky + SPS tour stop",
+          "2026"
+        ]
+      }
+    ],
+    "notes": "Oficiální kontakt uvádí Jeronýmova 6, 370 01 České Budějovice a produkce@mcfabrika.cz."
+  },
+  {
+    "type": "venue",
+    "key": "venue-mc-kotelna-litomysl",
+    "name": "MC Kotelna",
+    "name_normalized": "mckotelna",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Litomyšl",
+    "city_id": null,
+    "address": "Kpt. Jaroše 1129",
+    "postal_code": "570 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.mckotelna.cz/",
+    "facebook_url": null,
+    "phone": "+420 776 278 519",
+    "email": "info@mckotelna.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-mc-kotelna-contact",
+        "role": "venue_identity_and_contact",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "website",
+          "email",
+          "phone"
+        ]
+      },
+      {
+        "key": "source-thefialky-god-save-punk-ii-2026",
+        "role": "2026_tour_venue_reference",
+        "supports": [
+          "The Fialky + SPS tour stop",
+          "2026"
+        ]
+      }
+    ],
+    "notes": "Oficiální web uvádí adresu Kpt. Jaroše 1129, 570 01 Litomyšl, e-mail a telefon."
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-rock-cafe-praha",
+    "name": "Rock Café",
+    "name_normalized": "rockcafe",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "address": "Národní 20",
+    "postal_code": "110 00",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://rockcafe.cz/",
+    "facebook_url": null,
+    "phone": "+420 775 207 205",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-rock-cafe-contact",
+        "role": "venue_identity_and_contact",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "website",
+          "phone",
+          "history"
+        ]
+      },
+      {
+        "key": "source-thefialky-god-save-punk-ii-2026",
+        "role": "2026_tour_venue_reference",
+        "supports": [
+          "The Fialky + SPS tour stop",
+          "2026"
+        ]
+      }
+    ],
+    "notes": "Oficiální kontakt uvádí Národní 20, 110 00 Praha 1 a telefon +420 775 207 205. Klub byl založen 5. 1. 1990."
+  }
+]
