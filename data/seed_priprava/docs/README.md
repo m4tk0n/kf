@@ -1025,3 +1025,13 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - TicketLIVE uvádí !V.V.Ú. 21:00–21:50, Openrock 23:30–00:20. Do eventu byla převzata varianta TicketLIVE a rozpor přidán do otevřených úkolů; čas není považován za definitivně vyřešený.
 - U Lecsapunk je doplněna země HU podle označení (H) v programu; identita vůči starší položce Punk Island 2004 zůstává k ověření.
 - Event má stav scheduled, nikoli historical/performed. Produkční import zakázán.
+
+
+## Neziskovky neziskovkám – Ústí nad Labem (28. 10. 2006)
+
+- Z koncertního archivu Punk Floid a nezávislého přehledu Punk.cz dohledána akce Neziskovky neziskovkám III; archiv odehraných koncertů Houby uvádí stejný den a město, ale číslování II.
+- Založen event `event-neziskovky-neziskovkam-iii-usti-nad-labem-2006-10-28` v `event_2006_ne.json`, bez venue, protože zdroje konkrétní prostor nedokládají.
+- Zapsány doložené varianty line-upu: společné kapely Houba, NVÚ, Punk Floid a Benjaming Band; Punk Floid dále uvádí Totální Nasazení, Konflikt, Peshatu a Flaming Cocks; Punk.cz uvádí Exni!to! a Kulturní zřízenost. Celý program zůstává částečný.
+- Přidány minimální profily Houba, Peshata, Flaming Cocks, Exni!to! a Kulturní zřízenost; původ a žánry zůstávají null, dokud nebudou ověřeny.
+- Akce je historical podle archivu odehraných koncertů Houby; line-up a název ročníku zůstávají rozporné. Otevřen úkol `NEZISKOVKY-2006-LINEUP-DISCREPANCY`.
+- Produkční import zakázán.
