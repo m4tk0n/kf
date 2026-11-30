@@ -755,5 +755,171 @@
     "checked_at": "2026-11-30",
     "notes": "StayHappening uvádí čtyři kapely, zatímco archiv Modré Vopice uvádí navíc Klika vod hajzlu. Obě varianty jsou zachovány; skutečné odehrání není samostatně potvrzeno.",
     "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-punks-for-dogs-praskolesy-2026-03-28",
+    "name": "Punks for dogs 2026",
+    "event_type": "festival",
+    "date_from": "2026-03-28",
+    "date_to": "2026-03-28",
+    "time_start": "15:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praskolesy",
+    "city_id": null,
+    "venue_key": "venue-jitrenka-praskolesy",
+    "description": "Benefiční minifestival na podporu organizace Pomocné tlapky o.p.s. s účastí Vysokého napětí.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": "Praskolesy 300",
+    "postal_code": null,
+    "confidence": 0.91,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "verification_level": "multiple_event_listings",
+    "bands": [
+      {
+        "band_key": "band-vysoke-napeti",
+        "day": "2026-03-28",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-upside-down-cz",
+        "day": "2026-03-28",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-mrtvi-jdou",
+        "day": "2026-03-28",
+        "sort_order": 3,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-urtica",
+        "day": "2026-03-28",
+        "sort_order": 4,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-cerberos",
+        "day": "2026-03-28",
+        "sort_order": 5,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-punks-for-dogs-2026-koncertyostrava",
+        "lineup": [
+          {
+            "name": "Vysoké Napětí",
+            "band_key": "band-vysoke-napeti",
+            "day": "2026-03-28",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Upside Down-CZ",
+            "band_key": "band-upside-down-cz",
+            "day": "2026-03-28",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Mrtví Jdou",
+            "band_key": "band-mrtvi-jdou",
+            "day": "2026-03-28",
+            "sort_order": 3,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Urtica",
+            "band_key": "band-urtica",
+            "day": "2026-03-28",
+            "sort_order": 4,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Cerberos",
+            "band_key": "band-cerberos",
+            "day": "2026-03-28",
+            "sort_order": 5,
+            "participation_status": "listed"
+          }
+        ]
+      },
+      {
+        "source_key": "source-punks-for-dogs-2026-festivalyeu",
+        "lineup": [
+          {
+            "name": "Upside Down-CZ",
+            "band_key": "band-upside-down-cz",
+            "day": "2026-03-28",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Vysoké Napětí",
+            "band_key": "band-vysoke-napeti",
+            "day": "2026-03-28",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Cerberos",
+            "band_key": "band-cerberos",
+            "day": "2026-03-28",
+            "sort_order": 3,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Mrtví Jdou",
+            "band_key": "band-mrtvi-jdou",
+            "day": "2026-03-28",
+            "sort_order": 4,
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-punks-for-dogs-2026-koncertyostrava",
+        "role": "event_listing_and_lineup",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue_key",
+          "address",
+          "lineup"
+        ]
+      },
+      {
+        "key": "source-punks-for-dogs-2026-festivalyeu",
+        "role": "festival_listing_and_lineup_variant",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Koncerty Ostrava uvádí pět kapel včetně Urtica; Festivaly.eu uvádí čtyři a Urtica chybí. Obě varianty jsou zachovány. Skutečné odehrání není samostatně potvrzeno.",
+    "status": "pending"
   }
 ]
