@@ -12699,5 +12699,27 @@
     "gps": null,
     "phone": null,
     "url": null
+  },
+  {
+    "id": "tunel-bar-praha",
+    "name": "Tunel bar",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": "Hartigova 895/59, 130 00 Praha 3, Česká republika",
+    "coordinates": {
+      "latitude": 50.0890052,
+      "longitude": 14.4609047
+    },
+    "source_ids": [
+      "src-tunel-bar-address"
+    ],
+    "verification": "address_and_coordinates_confirmed_by_Darkzin_venue_profile",
+    "event_ids": [
+      "interpunkce-2026-12-12-praha-tunel-release"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
   }
 ]
