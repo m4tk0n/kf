@@ -2784,7 +2784,10 @@
     "genres": [],
     "sources": [
       "src-punkgen-archive",
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-incriminate-hapsy-profile",
+      "src-hopes-krang-kabinet-fullmoon-2026",
+      "src-hopes-krang-kabinet-darkzin-2026"
     ],
     "verification": "country_code_labelled_in_punkgen_archive",
     "event_ids": [
@@ -2793,7 +2796,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Lučenec",
     "url": null,
     "phone": null
   },
@@ -20580,7 +20583,11 @@
     ],
     "sources": [
       "src-hopes-soundczech-profile",
-      "src-fialky-summer-punk-party-2026"
+      "src-fialky-summer-punk-party-2026",
+      "src-hopes-boost-thotal-2026",
+      "src-hopes-krang-yi-last-encounter-2026",
+      "src-hopes-krang-kabinet-fullmoon-2026",
+      "src-hopes-krang-kabinet-darkzin-2026"
     ],
     "verification": "SoundCzech identifies Hopes as a Prague hardcore band; Fajtfest further describes it as a Prague–Liberec group.",
     "event_ids": [
@@ -20764,7 +20771,11 @@
     ],
     "sources": [
       "src-krang-soundczech-profile",
-      "src-fialky-bandzone-gigs-2026"
+      "src-fialky-bandzone-gigs-2026",
+      "src-hopes-boost-thotal-2026",
+      "src-hopes-krang-yi-last-encounter-2026",
+      "src-hopes-krang-kabinet-fullmoon-2026",
+      "src-hopes-krang-kabinet-darkzin-2026"
     ],
     "verification": "SoundCzech identifies Krang as a Czech melodic punk-rock band from the Valašsko region.",
     "event_ids": [
@@ -20794,6 +20805,146 @@
     "tour_ids": [],
     "status": "pending",
     "city": "Praha",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "boost",
+    "name": "Boost",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-boost-plzen-hudba-profile",
+      "src-hopes-boost-thotal-2026"
+    ],
+    "verification": "Plzeňská hudba identifies Boost as a hardcore band from Plzeň.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Plzeň",
+    "url": "https://boosthc.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "curselife",
+    "name": "Curselife",
+    "country_code": "DE",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-curselife-plzen-hudba-profile",
+      "src-hopes-boost-thotal-2026"
+    ],
+    "verification": "Plzeňská hudba lists Curselife as a German hardcore band; the local event listing confirms its participation in Plzeň.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://curselife.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "thotal",
+    "name": "Thotal",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-thotal-plzen-hudba-profile",
+      "src-hopes-boost-thotal-2026"
+    ],
+    "verification": "Plzeňská hudba identifies Thotal as a punk band from Plzeň.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Plzeň",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "hyacinth",
+    "name": "Hyacinth",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-hyacinth-plzen-hudba-profile",
+      "src-hopes-krang-kabinet-fullmoon-2026",
+      "src-hopes-krang-kabinet-darkzin-2026"
+    ],
+    "verification": "Plzeňská hudba identifies Hyacinth as a hardcore band from Plzeň.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Plzeň",
+    "url": "https://www.facebook.com/hyacinthhardcore",
+    "phone": null
+  },
+  {
+    "id": "kolmo",
+    "name": "Kölmo",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore punk",
+      "metallic hardcore"
+    ],
+    "sources": [
+      "src-kolmo-bandcamp-profile",
+      "src-kolmo-kabinetmuz-profile",
+      "src-hopes-krang-kabinet-fullmoon-2026",
+      "src-hopes-krang-kabinet-darkzin-2026"
+    ],
+    "verification": "Bandcamp identifies Kölmo as Czechia-based; Kabinet Múz describes its metal-influenced hardcore-punk sound. City left unspecified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://kolmo.bandcamp.com/",
+    "phone": null
+  },
+  {
+    "id": "yi",
+    "name": "YI",
+    "country_code": "CZ",
+    "genres": [
+      "indie",
+      "alkopunk"
+    ],
+    "sources": [
+      "src-yi-bandzone-profile",
+      "src-hopes-krang-yi-last-encounter-2026",
+      "src-hopes-krang-kabinet-fullmoon-2026"
+    ],
+    "verification": "Bandzone identifies YI as an indie/alkopunk band from Milevsko.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Milevsko",
+    "url": "https://bandzone.cz/yi",
+    "phone": null
+  },
+  {
+    "id": "last-encounter",
+    "name": "Last Encounter",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore",
+      "beatdown"
+    ],
+    "sources": [
+      "src-last-encounter-goout-profile",
+      "src-hopes-krang-yi-last-encounter-2026"
+    ],
+    "verification": "GoOut identifies Last Encounter as a Czech hardcore/beatdown band from České Budějovice.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "České Budějovice",
     "url": null,
     "phone": null
   }
