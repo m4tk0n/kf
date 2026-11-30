@@ -433,3 +433,11 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - 2010: oficiální archiv odehraných koncertů obsahuje Podzim Tour 2010 s účastmi Punk Floid, NVÚ, Totálního nasazení, Pipes and Pints a dalšími. Jde o výborný zdroj pro ověřené odehrání, line-upy a historická místa.
 - 2027: oficiální detail 20. 11. Ostrava Barrák uvádí „Houba/Punk Floid Tour 2027“. Zatím je doložen pouze tento jeden termín; hledat další zastávky, než bude tour zařazena do `tour.json`.
 - Historická biografie Houby navíc zmiňuje turné „U Šílena Tour 2007“, „Ničeho nelitujem tour 2019“, společné turné s The Fialky 2019 a náhradní tour na podzim 2021, a také turné s Punk Floid v roce 2010. Tyto větve jsou zařazeny do navazujícího výzkumu.
+
+
+### Rozšíření sítě kapel Houba – 2026-11-30
+
+- Z oficiálních koncertních oznámení Houby založeno 7 minimálních profilů: SRPŠ (historický předchůdce), JET8, Supertesla, Tom77, Bermudskej kvádr, Takhle vole a Sex Deviants. Profily jsou pending, bez domýšlení země, města, žánru nebo dalších údajů; zdroje dokládají pouze názvy a vazbu na koncertní oznámení / biografii.
+- Houba 2026 jarní eventy a nové venue jsou uloženy: 7 nových eventů, 2 nová místa; společně s již existujícím eventem 18. 4. je pokryto všech osm termínů jarní série.
+- Aktuální kontrolované počty podle indexu: kapely 246, eventy 96, venue 70, zdroje 301, turné 3. Počty v `status.json` byly synchronizovány s `index.json`.
+- Další zásadní kandidáti z oficiální biografie: U Šílena Tour 2007; turné s Punk Floid v roce 2010 a archivem doložené Podzim Tour 2010 (Punk Floid, NVÚ, Totální nasazení, Pipes and Pints); Ničeho nelitujem tour 2019; společné turné s The Fialky v roce 2019 a náhradní turné na podzim 2021; turné se Supertesla v roce 2023; Houba/Volant Tour 2024; Houba/Punk Floid Tour 2024; Houba/Punk Floid Tour 2027.
