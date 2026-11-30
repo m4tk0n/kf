@@ -26,26 +26,205 @@
     "confidence": 0.96,
     "matched_event_id": null,
     "event_status": "unknown",
-    "verification_level": "bandzone_event_detail",
+    "verification_level": "official_schedule_and_performer_archive",
     "bands": [
       {
         "band_key": "band-protismeru",
         "day": null,
         "sort_order": 1,
         "participation_status": "listed"
+      },
+      {
+        "band_key": "band-grobiani",
+        "day": "2026-08-27",
+        "time_start": "17:30",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-punkreas",
+        "day": "2026-08-27",
+        "time_start": "18:45",
+        "sort_order": 3,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-sitnan",
+        "day": "2026-08-28",
+        "time_start": "17:30",
+        "sort_order": 4,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-vvu",
+        "day": "2026-08-28",
+        "time_start": "18:45",
+        "sort_order": 5,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-thefialky",
+        "day": "2026-08-28",
+        "time_start": "21:30",
+        "sort_order": 6,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-punkfloid",
+        "day": "2026-08-28",
+        "time_start": "23:10",
+        "sort_order": 7,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "day": "2026-08-28",
+        "time_start": "19:20",
+        "sort_order": 8,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-zotrvacnost",
+        "day": "2026-08-29",
+        "time_start": "12:20",
+        "sort_order": 9,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-stamgasti",
+        "day": "2026-08-29",
+        "time_start": "15:20",
+        "sort_order": 10,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-visiondays",
+        "day": "2026-08-29",
+        "time_start": "16:20",
+        "sort_order": 11,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-starapuska",
+        "day": "2026-08-29",
+        "time_start": "16:50",
+        "sort_order": 12,
+        "participation_status": "listed"
       }
     ],
     "lineup_completeness": "partial",
     "lineup_variants": [
       {
-        "source_key": "source-punkaci-detom-protismeru-2026",
+        "source_key": "source-punkaci-detom-2026-official-schedule",
         "lineup": [
           {
-            "name": "Proti Směru",
-            "day": null,
+            "name": "Grobiani",
+            "band_key": "band-grobiani",
+            "day": "2026-08-27",
+            "time_start": "17:30",
             "sort_order": 1,
-            "band_key": "band-protismeru",
             "participation_status": "listed"
+          },
+          {
+            "name": "Punkreas",
+            "band_key": "band-punkreas",
+            "day": "2026-08-27",
+            "time_start": "18:45",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Sitňan",
+            "band_key": "band-sitnan",
+            "day": "2026-08-28",
+            "time_start": "17:30",
+            "sort_order": 3,
+            "participation_status": "listed"
+          },
+          {
+            "name": "!V.V.Ú.",
+            "band_key": "band-vvu",
+            "day": "2026-08-28",
+            "time_start": "18:45",
+            "sort_order": 4,
+            "participation_status": "listed"
+          },
+          {
+            "name": "The Fialky",
+            "band_key": "band-thefialky",
+            "day": "2026-08-28",
+            "time_start": "21:30",
+            "sort_order": 5,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Punk Floid",
+            "band_key": "band-punkfloid",
+            "day": "2026-08-28",
+            "time_start": "23:10",
+            "sort_order": 6,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Proti Směru",
+            "band_key": "band-protismeru",
+            "day": "2026-08-28",
+            "time_start": "18:10",
+            "sort_order": 7,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Dimenzia X",
+            "band_key": "band-dimenzia-x",
+            "day": "2026-08-28",
+            "time_start": "19:20",
+            "sort_order": 8,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Zotrwačnosť",
+            "band_key": "band-zotrvacnost",
+            "day": "2026-08-29",
+            "time_start": "12:20",
+            "sort_order": 9,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Štamgasti",
+            "band_key": "band-stamgasti",
+            "day": "2026-08-29",
+            "time_start": "15:20",
+            "sort_order": 10,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Vision Days",
+            "band_key": "band-visiondays",
+            "day": "2026-08-29",
+            "time_start": "16:20",
+            "sort_order": 11,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Stará Puška",
+            "band_key": "band-starapuska",
+            "day": "2026-08-29",
+            "time_start": "16:50",
+            "sort_order": 12,
+            "participation_status": "listed"
+          }
+        ]
+      },
+      {
+        "source_key": "source-punkaci-detom-2026-fialky-archive",
+        "lineup": [
+          {
+            "name": "The Fialky",
+            "band_key": "band-thefialky",
+            "day": "2026-08-28",
+            "time_start": "21:30",
+            "sort_order": 1,
+            "participation_status": "performed"
           }
         ]
       }
@@ -62,10 +241,30 @@
           "venue_key",
           "band_participation"
         ]
+      },
+      {
+        "key": "source-punkaci-detom-2026-official-schedule",
+        "role": "official_daily_schedule",
+        "supports": [
+          "date_from",
+          "date_to",
+          "lineup_by_day",
+          "performance_times",
+          "stages"
+        ]
+      },
+      {
+        "key": "source-punkaci-detom-2026-fialky-archive",
+        "role": "performer_concert_archive",
+        "supports": [
+          "event_participation",
+          "performance_date",
+          "other_performers"
+        ]
       }
     ],
     "checked_at": "2026-11-30",
-    "notes": "Detail vypisuje pouze Proti Směru; nejde o úplný line-up festivalu. Název místa odpovídá již evidovanému areálu Camping Rybníky Opatovce, jehož identita se při této položce znovu nezdvojuje. Skutečné odehrání není samostatně potvrzeno.",
+    "notes": "Detail vypisuje pouze Proti Směru; nejde o úplný line-up festivalu. Název místa odpovídá již evidovanému areálu Camping Rybníky Opatovce, jehož identita se při této položce znovu nezdvojuje. Skutečné odehrání není samostatně potvrzeno. Oficiální časový rozpis byl dohledán a doplnil 12 již existujících kapel do event vazeb; celý seznam programu má více účinkujících a bude dále normalizován. Archiv The Fialky nezávisle potvrzuje jejich vystoupení 28. 8. 2026. STOPIF v oficiálním programu uveden není.",
     "status": "pending"
   },
   {
