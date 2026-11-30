@@ -412,5 +412,107 @@
       "genre",
       "events"
     ]
+  },
+  {
+    "id": "src-knak-darkzin",
+    "name": "Darkzin – KNAK Teplice",
+    "url": "https://collaborate.darkzin.cz/kluby-cesko/knak/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "venue_identity"
+    ]
+  },
+  {
+    "id": "src-rklub-official",
+    "name": "R Klub Chrudim – oficiální web",
+    "url": "https://www.r-klub.cz/",
+    "publisher": "R Klub Chrudim",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-rklub-darkzin",
+    "name": "Darkzin – R Klub Chrudim",
+    "url": "https://collaborate.darkzin.cz/kluby-cesko/r-klub-chrudim/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile_and_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "current_address",
+      "historical_addresses",
+      "venue_coordinates"
+    ]
+  },
+  {
+    "id": "src-fuga-official",
+    "name": "Fuga Bratislava – oficiální kontakt",
+    "url": "https://fuga.forumabsurdum.sk/contact/",
+    "publisher": "Fuga / Forum Absurdum",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_history"
+    ]
+  },
+  {
+    "id": "src-fuga-darkzin",
+    "name": "Darkzin – Fuga Bratislava",
+    "url": "https://www.darkzin.cz/kluby-slovensko/fuga/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile_and_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "closure_date",
+      "venue_identity"
+    ]
+  },
+  {
+    "id": "src-klub-za-rampami-darkzin",
+    "name": "Darkzin – Klub za rampami",
+    "url": "https://www.darkzin.cz/kluby-slovensko/klub-za-rampami/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile_and_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "closure_date"
+    ]
+  },
+  {
+    "id": "src-beseda-darkzin",
+    "name": "Darkzin – Beseda Club Vsetín",
+    "url": "https://www.darkzin.cz/kluby-cesko/beseda-club/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile_and_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "venue_status"
+    ]
+  },
+  {
+    "id": "src-knak-directory",
+    "name": "Firmy.cz – KNAK Teplice",
+    "url": "https://www.firmy.cz/detail/13208330-knak-teplice-retenice.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
   }
 ]
