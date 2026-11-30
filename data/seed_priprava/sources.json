@@ -12120,5 +12120,111 @@
       "Tento zdroj nedokládá datum vystoupení jednotlivých kapel ani jejich pořadí."
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-heebie-jeebies-official",
+    "name": "Heebie Jeebies – oficiální historie kapely",
+    "url": "https://www.heebiejeebies.cz/cs/kapela",
+    "publisher": "Heebie Jeebies",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "formation_year",
+      "genre_context"
+    ],
+    "limitations": [
+      "Současná oficiální biografie popisuje historii kapely, ne přesnou sestavu ani konkrétní účast na festivalu v roce 2008."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-pozemek-punkcz",
+    "name": "Soukromey pozemek – dobový profil kapely",
+    "url": "https://www.punk.cz/index.asp?menu=602&record=5419",
+    "publisher": "Punk.cz",
+    "source_type": "band_directory_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "formation_year"
+    ],
+    "limitations": [
+      "Profil je historický katalogový záznam; současný stav kapely z něj nelze odvodit."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-mad-pigs-bandzone",
+    "name": "MAD PIGS – profil kapely",
+    "url": "https://bandzone.cz/madpigsofficial",
+    "publisher": "Bandzone / MAD PIGS",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre"
+    ],
+    "limitations": [
+      "Profil uvádí pozdější aktivitu a historii; samotný profil nedokládá vystoupení na Pod Parou 2008."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-in-public-ill-bandzone",
+    "name": "In Public Ill – profil kapely",
+    "url": "https://bandzone.cz/inpublicill",
+    "publisher": "Bandzone / In Public Ill",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre"
+    ],
+    "limitations": [
+      "Profil nedokládá konkrétní vystoupení na Pod Parou 2008."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-bella-fica-punkcz",
+    "name": "Bella Fica – rozhovor a historie kapely",
+    "url": "https://www.punk.cz/index.asp?menu=3&record=7743",
+    "publisher": "Punk.cz",
+    "source_type": "contemporary_band_interview",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "formation_year",
+      "lineup_history"
+    ],
+    "limitations": [
+      "Rozhovor je dobový a popisuje původ a sestavu v době rozhovoru; nedokládá konkrétní vystoupení na festivalu."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-zakazany-ovoce-official",
+    "name": "zakázanÝovoce – oficiální historie kapely",
+    "url": "https://www.zakazanyovoce.cz/kapela/",
+    "publisher": "zakázanÝovoce",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "formation_year",
+      "genre"
+    ],
+    "limitations": [
+      "Současná historie potvrzuje identitu a kontinuitu názvu, nikoli konkrétní festivalové vystoupení v roce 2008."
+    ],
+    "status": "pending"
   }
 ]
