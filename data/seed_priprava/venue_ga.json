@@ -130,5 +130,49 @@
     ],
     "notes": "Oficiální biografie Rozporu lokalizuje první koncert do garážového komplexu na Pionierské ulici. Magistrátní odpověď potvrzuje garáže na Pionierskej ulici v městské části Nové Mesto; číslo domu ani GPS nejsou určeny.",
     "status": "historical"
+  },
+  {
+    "type": "venue",
+    "key": "venue-garaze-panovska-hodonin",
+    "name": "Garáže na Pánovské ulici",
+    "name_normalized": "garazenapanovskeulici",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Hodonín",
+    "city_id": null,
+    "address": "Pánovská ulice",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní prostor označený v detailu Black Bridge Fest jako Garáže na Pánovské ulici. Přesná adresa ani GPS nebyly ověřeny.",
+    "operator": null,
+    "venue_type": "koncertní prostor / garáže",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [
+      "Garáže na Pánovské ulici"
+    ],
+    "confidence": 0.82,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-black-bridge-fest-2026-bandzone",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "event_location"
+        ]
+      }
+    ],
+    "notes": "Zatím evidováno pouze podle konkrétního detailu akce; nepřidávat přesnou adresu ani souřadnice bez dalšího zdroje."
   }
 ]
