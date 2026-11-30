@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 190,
-    "events": 42,
-    "venues": 39,
-    "sources": 215
+    "bands": 194,
+    "events": 44,
+    "venues": 41,
+    "sources": 218
   },
   "open_tasks": [
     {
@@ -206,6 +206,30 @@
       "type": "band_concert_history",
       "status": "todo",
       "description": "Prohledat koncertní archiv Do řady! od 1. 1. 2026; potvrzen další koncert 12. 12. 2026 v Hospodě Tachovská, Plzeň, s Játro, Na ToSeRePes, Plesnivý fazole, S.A.S., Švagrův punk a T.B.N."
+    },
+    {
+      "id": "STOPIF-2026-PUNK-RIOT",
+      "type": "event_verification",
+      "status": "todo",
+      "description": "Punk Riot vol. IV 5.–6. 12. 2026 v Piksle, Břeclav: ověřit přesný čas, zda jde o vícedenní událost či pouze noční přechod data, a po akci potvrdit odehrání Antikoncepce, Ilegality a Retarders."
+    },
+    {
+      "id": "STOPIF-2026-PUNK-BUDE",
+      "type": "event_lineup_conflict",
+      "status": "needs_review",
+      "description": "PUNK BUDE! vol.9 30. 10. 2026 v Modré Vopici: StayHappening uvádí RV-4, Galanti, The Neunikneš a Glejt; archiv místa přidává Klika vod hajzlu. Ověřit úplný line-up a přesnou adresu."
+    },
+    {
+      "id": "STOPIF-2026-VYSOKE-NAPETI-ARCHIVE",
+      "type": "band_concert_history",
+      "status": "doing",
+      "description": "Vysoké napětí: v roce 2026 jsou doloženy další akce mimo STOPIF – Detonator punk fest 12 (18. 4., Frýdek-Místek), Sto zvířat + Vysoké napětí (17. 4., Vídeň), Branná Fest (17.–18. 7.), Discoballs & Vysoké napětí (28. 8., Újezdec) a Punks for dogs (28. 3., Praskolesy). Zpracovat samostatné eventy, kompletní line-upy a venues."
+    },
+    {
+      "id": "STOPIF-2026-GALANTI-ARCHIVE",
+      "type": "band_concert_history",
+      "status": "todo",
+      "description": "Galanti: nalezeny další akce v roce 2026, mj. Galanti + SPOTS v Klubu Kaštan 10. 9. a PUNK BUDE! vol.9 30. 10.; dále koncert v Eternii 20. 11. Prověřit kompletní archivy a line-upy."
     }
   ]
 }
