@@ -11114,10 +11114,17 @@
         "name": "THE FIALKY",
         "country_code": "CZ",
         "band_id": "the-fialky"
+      },
+      {
+        "date": "2026-05-22",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
       }
     ],
     "source_ids": [
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-nezfales-darkzin-archive-2026"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -40773,6 +40780,199 @@
     ],
     "tour_ids": [
       "vision-days-at-je-na-co-vzpominat-tour-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "nezfales-2026-11-28-brno",
+    "name": "Nežfaleš / Supertesla / Švindl - Brno 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_id": "melodka-na-strelaku-brno",
+    "venue_name": "Melodka na Střeláku",
+    "event_start_time": "19:00",
+    "lineup_completeness": "band_archive_and_independent_event_listing",
+    "performances": [
+      {
+        "date": "2026-11-28",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
+      },
+      {
+        "date": "2026-11-28",
+        "name": "SUPERTESLA",
+        "country_code": "CZ",
+        "band_id": "supertesla"
+      },
+      {
+        "date": "2026-11-28",
+        "name": "ŠVINDL",
+        "country_code": "CZ",
+        "band_id": "svindl"
+      }
+    ],
+    "source_ids": [
+      "src-nezfales-darkzin-archive-2026",
+      "src-nezfales-supertesla-svindl-brno-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "nezfales-2026-10-16-bezno",
+    "name": "MACHI 50",
+    "event_type": "concert",
+    "start_date": "2026-10-16",
+    "end_date": "2026-10-16",
+    "city": "Bezno",
+    "country_code": "CZ",
+    "venue_id": "kulturni-dum-bezno",
+    "venue_name": "Kulturní dům Bezno",
+    "event_start_time": "19:00",
+    "lineup_completeness": "band_archive_and_independent_event_listing",
+    "performances": [
+      {
+        "date": "2026-10-16",
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni"
+      },
+      {
+        "date": "2026-10-16",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
+      },
+      {
+        "date": "2026-10-16",
+        "name": "DERATIZÉŘI",
+        "country_code": "CZ",
+        "band_id": "deratizeri"
+      },
+      {
+        "date": "2026-10-16",
+        "name": "DILEMMA IN CINEMA",
+        "country_code": "CZ",
+        "band_id": "dilemma-in-cinema"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "předprodej"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-nezfales-darkzin-archive-2026",
+      "src-nezfales-machi50-bezno-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "nezfales-2026-09-19-trutnov",
+    "name": "Otevřené hospody 2026",
+    "event_type": "festival",
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "city": "Trutnov",
+    "country_code": "CZ",
+    "venue_id": null,
+    "venue_name": null,
+    "lineup_completeness": "band_archive_and_independent_event_listing",
+    "performances": [
+      {
+        "date": "2026-09-19",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
+      },
+      {
+        "date": "2026-09-19",
+        "name": "DRIÁK",
+        "country_code": "CZ",
+        "band_id": "driak"
+      },
+      {
+        "date": "2026-09-19",
+        "name": "DUKLA VOZOVNA",
+        "country_code": "CZ",
+        "band_id": "dukla-vozovna"
+      },
+      {
+        "date": "2026-09-19",
+        "name": "VISION DAYS",
+        "country_code": "CZ",
+        "band_id": "vision-days"
+      }
+    ],
+    "source_ids": [
+      "src-nezfales-otevrene-hospody-2026",
+      "src-trutnov-otevrene-hospody-program-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "nezfales-2026-07-31-bucovice",
+    "name": "Tři sestry Open air Tour 2026",
+    "event_type": "concert",
+    "start_date": "2026-07-31",
+    "end_date": "2026-07-31",
+    "city": "Bučovice",
+    "country_code": "CZ",
+    "venue_id": "litava-park-bucovice",
+    "venue_name": "Areál Litava Park u zámku Bučovice",
+    "event_start_time": "18:30",
+    "lineup_completeness": "band_archive_and_independent_event_listing",
+    "performances": [
+      {
+        "date": "2026-07-31",
+        "name": "TŘI SESTRY",
+        "country_code": "CZ",
+        "band_id": "tri-sestry"
+      },
+      {
+        "date": "2026-07-31",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
+      },
+      {
+        "date": "2026-07-31",
+        "name": "G.O.C.",
+        "country_code": "CZ",
+        "band_id": "goc"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 750,
+          "note": "předprodej"
+        },
+        {
+          "amount": 850,
+          "note": "na místě"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-nezfales-darkzin-archive-2026",
+      "src-nezfales-trisestry-bucovice-2026"
     ],
     "status": "pending",
     "url": null,

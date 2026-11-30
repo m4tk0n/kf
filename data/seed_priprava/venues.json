@@ -1462,5 +1462,63 @@
     "gps": null,
     "phone": "+420 608 834 903",
     "url": "https://www.facebook.com/klub.macko"
+  },
+  {
+    "id": "melodka-na-strelaku-brno",
+    "name": "Melodka na Střeláku",
+    "city": "Brno",
+    "country_code": "CZ",
+    "address": "Pisárecká 525/7a, 603 00 Brno, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-melodka-strelak-official",
+      "src-nezfales-supertesla-svindl-brno-2026"
+    ],
+    "verification": "official_venue_address_confirmed",
+    "event_ids": [
+      "nezfales-2026-11-28-brno"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 733 669 731",
+    "url": "https://melodka.cz/"
+  },
+  {
+    "id": "kulturni-dum-bezno",
+    "name": "Kulturní dům Bezno",
+    "city": "Bezno",
+    "country_code": "CZ",
+    "address": "J. F. Pachty 285, Bezno, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-nezfales-machi50-bezno-2026"
+    ],
+    "verification": "event_listing_address_confirmed",
+    "event_ids": [
+      "nezfales-2026-10-16-bezno"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "litava-park-bucovice",
+    "name": "Areál Litava Park u zámku Bučovice",
+    "city": "Bučovice",
+    "country_code": "CZ",
+    "address": "Zámek 1, 685 01 Bučovice, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-nezfales-trisestry-bucovice-2026"
+    ],
+    "verification": "official_tour_address_confirmed",
+    "event_ids": [
+      "nezfales-2026-07-31-bucovice"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://trisestrytour.cz/"
   }
 ]

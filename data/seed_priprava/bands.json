@@ -363,7 +363,8 @@
       "zputnik-2020-07-11-strelna",
       "zputnik-2020-07-31-chvalkov",
       "zputnik-2020-08-07-harrachov",
-      "zputnik-2022-08-05-chvalkov"
+      "zputnik-2022-08-05-chvalkov",
+      "nezfales-2026-10-16-bezno"
     ],
     "tour_ids": [
       "totalni-nasazeni-smola-hrusky-tour-2022"
@@ -2627,7 +2628,12 @@
       "totalni-nasazeni-2020-04-12-jistebnice",
       "ee-2021-07-30-trebiz",
       "zputnik-2022-08-05-chvalkov",
-      "vvu-2025-04-25-praha"
+      "vvu-2025-04-25-praha",
+      "nezfales-2026-11-28-brno",
+      "nezfales-2026-10-16-bezno",
+      "nezfales-2026-09-19-trutnov",
+      "nezfales-2026-07-31-bucovice",
+      "fialky-2026-05-22-praha"
     ],
     "tour_ids": [
       "nezfales-houba-tour-autumn-2024",
@@ -2953,7 +2959,8 @@
       "vision-days-2026-12-12-liberec",
       "vision-days-2026-12-18-frydek-mistek",
       "vision-days-2026-12-19-plzen",
-      "vision-days-2026-11-27-rakovnik"
+      "vision-days-2026-11-27-rakovnik",
+      "nezfales-2026-09-19-trutnov"
     ],
     "tour_ids": [
       "vision-days-at-je-na-co-vzpominat-tour-2026"
@@ -3503,7 +3510,8 @@
     "verification": "country_code_labelled_in_official_program_or_concert_archive",
     "event_ids": [
       "punkaci-detom-2025",
-      "totalni-nasazeni-2025-08-01-chvalkov-u-kamenice-nad-lipou"
+      "totalni-nasazeni-2025-08-01-chvalkov-u-kamenice-nad-lipou",
+      "nezfales-2026-11-28-brno"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -3769,7 +3777,8 @@
       "totalni-nasazeni-2025-08-01-chvalkov-u-kamenice-nad-lipou",
       "totalni-nasazeni-2025-08-29-opatovce-u-trencina",
       "ee-2026-02-07-plzen",
-      "ee-2025-02-01-plzen"
+      "ee-2025-02-01-plzen",
+      "nezfales-2026-09-19-trutnov"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -3853,7 +3862,8 @@
       "vision-days-2026-12-18-frydek-mistek",
       "vision-days-2026-12-19-plzen",
       "vision-days-2026-11-27-rakovnik",
-      "vision-days-2026-11-28-karlovy-vary"
+      "vision-days-2026-11-28-karlovy-vary",
+      "nezfales-2026-09-19-trutnov"
     ],
     "tour_ids": [
       "vision-days-at-je-na-co-vzpominat-tour-2026"
@@ -4125,7 +4135,8 @@
       "dilemma-in-cinema-2025-11-29-plzen",
       "dilemma-in-cinema-2026-02-07-kladno",
       "dilemma-in-cinema-2026-02-28-olomouc",
-      "dilemma-in-cinema-2026-07-17-pavlikov"
+      "dilemma-in-cinema-2026-07-17-pavlikov",
+      "nezfales-2026-10-16-bezno"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4471,5 +4482,85 @@
     "url": "https://bandzone.cz/adhdhelmut",
     "phone": null,
     "logo_url": null
+  },
+  {
+    "id": "supertesla",
+    "name": "SUPERTESLA",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-supertesla-bandzone"
+    ],
+    "verification": "profile_source_confirms_band_name_genre_and_origin",
+    "event_ids": [
+      "nezfales-2026-11-28-brno"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://bandzone.cz/supertesla",
+    "phone": null
+  },
+  {
+    "id": "deratizeri",
+    "name": "DERATIZÉŘI",
+    "country_code": "CZ",
+    "genres": [
+      "folk-punk"
+    ],
+    "sources": [
+      "src-deratizeri-bandzone"
+    ],
+    "verification": "profile_source_confirms_band_name_genre_and_origin",
+    "event_ids": [
+      "nezfales-2026-10-16-bezno"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Slaný",
+    "url": "https://bandzone.cz/deratizeri",
+    "phone": null
+  },
+  {
+    "id": "tri-sestry",
+    "name": "TŘI SESTRY",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-tri-sestry-official"
+    ],
+    "verification": "profile_source_confirms_band_name_genre_and_origin",
+    "event_ids": [
+      "nezfales-2026-07-31-bucovice"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://trisestry.cz/",
+    "phone": null
+  },
+  {
+    "id": "goc",
+    "name": "G.O.C.",
+    "country_code": "CZ",
+    "genres": [
+      "hard rock"
+    ],
+    "sources": [
+      "src-goc-bandzone"
+    ],
+    "verification": "profile_source_confirms_band_name_genre_and_origin",
+    "event_ids": [
+      "nezfales-2026-07-31-bucovice"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Přerov",
+    "url": "https://bandzone.cz/goc",
+    "phone": null
   }
 ]
