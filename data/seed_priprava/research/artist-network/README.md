@@ -251,3 +251,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Jednoznačně nalezená existující místa byla připojena: Mlejn (Praha), Pod Kopcem (Plzeň) a Labe (Hořovice). Ostatní místa zůstávají pouze textovými údaji archivních záznamů, bez falešných venue ID.
 - Zdroj `src-in-public-ill-archive-2008` byl přidán do `sources.json`. Archiv dokládá koncertní záznamy, nikoli vždy úplný line-up nebo čas vystoupení. Vše pending; produkce beze změny.
 - Další fronta: rozšířit archiv zakázanÝovoce 2008 a dohledat koncertní archivy HEEBIE JEEBIES, MAD PIGS, SOUKROMEY POZEMEK a BELLA FICA; z nově nalezených společných akcí pokračovat přes další prioritní CZ/SK kapely.
+
+
+## Rekurzivní větev zakázanÝovoce – koncertní archiv 2008 (2026-11-30)
+- Přes oficiální archiv kapely byl zpracován celý seznam 57 položek koncertů roku 2008 v `bands/zakazany-ovoce/events-2008.json`.
+- Založeno 56 nových event vazeb; záznam 22. 8. 2008 Moravská Třebová – Pod Parou byl připojen ke stávajícímu festivalovému ID `punkfloid-2008-08-23-moravska-trebova-pod-parou` (festival probíhal 21.–23. 8.). Nebyl vytvořen duplicitní event.
+- U jednoznačných shod byla doplněna existující venue ID a zpětné `event_ids` v `venues.json`. U míst bez jednoznačné shody zůstává pouze text názvu/města a stav rozlišení.
+- Zdroj `src-zakazany-ovoce-concert-archive` je oficiální archiv odehraných koncertů. Neuvádí line-up dalších účinkujících ani časy, proto nebyly domýšleny.
+- Společně s větví IN PUBLIC ILL jsou nyní rozpracovány dvě nové CZ kapely nalezené v line-upu Pod Parou 2008. Další průchod: ověřit shody archivů proti již existujícím eventům, pokračovat HEEBIE JEEBIES, MAD PIGS, SOUKROMEY POZEMEK a BELLA FICA a z jejich koncertů rozšiřovat síť do maximální hloubky 10 hran.
+- Všechny nové vazby zůstávají pending; produkce nebyla změněna.
