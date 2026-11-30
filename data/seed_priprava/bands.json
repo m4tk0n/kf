@@ -2944,11 +2944,13 @@
     "country_code": "CZ",
     "genres": [],
     "sources": [
-      "src-punkgen-archive"
+      "src-punkgen-archive",
+      "src-ruzomberok-punk-night-rebels-2026"
     ],
     "verification": "country_code_labelled_in_punkgen_archive",
     "event_ids": [
-      "punkgen-2026-brno-04-18"
+      "punkgen-2026-brno-04-18",
+      "punkreas-2026-02-21-ruzomberok-nove-korzo"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4369,11 +4371,13 @@
       "punk"
     ],
     "sources": [
-      "src-punkaci-2024-goout"
+      "src-punkaci-2024-goout",
+      "src-ruzomberok-punk-night-rebels-2026"
     ],
     "verification": "country_of_origin_labelled_by_event_listing",
     "event_ids": [
-      "punkaci-detom-2024"
+      "punkaci-detom-2024",
+      "punkreas-2026-02-21-ruzomberok-nove-korzo"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -6475,7 +6479,12 @@
       "src-punkreas-ravenclaw-live-archive",
       "src-punkreas-punkgen-2005-archive",
       "src-punkreas-sitnan-concert-archive",
-      "src-punkreas-bandzone-profile"
+      "src-punkreas-bandzone-profile",
+      "src-punkreas-festivaly-archive",
+      "src-ruzomberok-punk-night-rebels-2026",
+      "src-metalmania-punkreas-2026-11-13",
+      "src-odpad-official",
+      "src-capeet-2026-archive"
     ],
     "verification": "Bandzone profile identifies Punkreas as a punk-metal band from Moldava nad Bodvou, formed in the mid-1990s; concert identity and country also supported by archival listings.",
     "event_ids": [
@@ -6493,7 +6502,12 @@
       "punkreas-2005-07-30-zelezna-breznica-ranc-38",
       "punkreas-2005-11-18-kosice-butterfly",
       "punkreas-2006-01-28-banska-bystrica-kd-podlavice",
-      "punkreas-2016-09-01-opatovce-punkaci-detom"
+      "punkreas-2016-09-01-opatovce-punkaci-detom",
+      "punkreas-2022-12-12-kosice-collosseum",
+      "punkreas-2026-02-21-ruzomberok-nove-korzo",
+      "punkreas-2026-06-09-kosice-collosseum",
+      "punkreas-2026-08-27-opatovce-punkaci-detom",
+      "punkreas-2026-11-13-kosice-collosseum"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -6507,10 +6521,13 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-ruzomberok-punk-night-rebels-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "punkreas-2026-02-21-ruzomberok-nove-korzo"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -6524,11 +6541,13 @@
     "genres": [],
     "sources": [
       "src-punkgen-2026-archive",
-      "src-hapsy-sitnan-2026"
+      "src-hapsy-sitnan-2026",
+      "src-ruzomberok-punk-night-rebels-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
     "event_ids": [
-      "sitnan-2026-03-14-martin-vcelin"
+      "sitnan-2026-03-14-martin-vcelin",
+      "punkreas-2026-02-21-ruzomberok-nove-korzo"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -10419,7 +10438,9 @@
       "src-punk-island-2008-punkgen",
       "src-punkreas-punkgen-2005-archive",
       "src-punkgen-archive-2023",
-      "src-sitnan-festivaly-archive"
+      "src-sitnan-festivaly-archive",
+      "src-metalmania-punkreas-2026-11-13",
+      "src-capeet-2026-archive"
     ],
     "verification": "Official band website identifies Odpad as a punk band from Martin, Slovakia, formed in 1995; it documents later metal elements while maintaining punk as the band's core style.",
     "event_ids": [
@@ -10442,7 +10463,8 @@
       "odpad-2024-06-08-mlada-boleslav-willax",
       "odpad-2024-11-30-vrutky-mlyn",
       "odpad-2024-12-14-martin-kocka",
-      "odpad-2025-01-17-presov-club-263"
+      "odpad-2025-01-17-presov-club-263",
+      "punkreas-2026-11-13-kosice-collosseum"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -10959,10 +10981,15 @@
     "country_code": "US",
     "genres": [],
     "sources": [
-      "src-podparou-2024-lineup"
+      "src-podparou-2024-lineup",
+      "src-punkreas-festivaly-archive",
+      "src-punkgen-2026-archive"
     ],
     "verification": "Name and country confirmed by the cited festival lineup archive. City, genres and official profile require separate verification.",
-    "event_ids": [],
+    "event_ids": [
+      "punkreas-2022-12-12-kosice-collosseum",
+      "punkreas-2026-06-09-kosice-collosseum"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
