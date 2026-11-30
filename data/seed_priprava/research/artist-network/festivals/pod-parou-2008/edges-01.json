@@ -7,8 +7,8 @@
   "scope": "První průchod 30 hranami z kapely PUNK FLOID, která je uvedena v line-upu Pod Parou 2008.",
   "method": "Audit již existujících event_ids v profilu kapely proti jejímu oficiálnímu archivu koncertů 2008. Nejde o nové event záznamy; při dalším průchodu budou existující eventy rozšířeny o další účinkující a venue vazby.",
   "sources": [
-    "src-podparou-2008-punkcz",
-    "src-punkfloid-official-archive"
+    "src-podparou-lineup-2008-punkcz",
+    "src-punkfloid-archive-2008"
   ],
   "edges": [
     {
@@ -17,7 +17,7 @@
       "to": "punkfloid-2008-01-19-stribro-unspecified",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-01-19-stribro-unspecified",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -27,7 +27,7 @@
       "to": "punkfloid-2008-01-26-lomnice-nad-popelkou-klub-aion",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-01-26-lomnice-nad-popelkou-klub-aion",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -37,7 +37,7 @@
       "to": "punkfloid-2008-01-26-zderina-u-police-nad-metuji-music-hall",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-01-26-zderina-u-police-nad-metuji-music-hall",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -47,7 +47,7 @@
       "to": "punkfloid-2008-02-09-mlada-boleslav-rychta",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-02-09-mlada-boleslav-rychta",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -57,7 +57,7 @@
       "to": "punkfloid-2008-02-09-stribrna-skalice-klub-na-marjance",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-02-09-stribrna-skalice-klub-na-marjance",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -67,7 +67,7 @@
       "to": "punkfloid-2008-02-15-jihlava-klub-upresnime",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-02-15-jihlava-klub-upresnime",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -77,7 +77,7 @@
       "to": "punkfloid-2008-02-22-litomerice-dynamo",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-02-22-litomerice-dynamo",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -87,7 +87,7 @@
       "to": "punkfloid-2008-02-29-zdar-nad-sazavou-batyskaf",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-02-29-zdar-nad-sazavou-batyskaf",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -97,7 +97,7 @@
       "to": "punkfloid-2008-03-01-praha-squat-milada",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-01-praha-squat-milada",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -107,7 +107,7 @@
       "to": "punkfloid-2008-03-01-dobris-rockova-dira",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-01-dobris-rockova-dira",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -117,7 +117,7 @@
       "to": "punkfloid-2008-03-15-kraliky-kamikaze",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-15-kraliky-kamikaze",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -127,7 +127,7 @@
       "to": "punkfloid-2008-03-21-litomysl-kotelna",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-21-litomysl-kotelna",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -137,7 +137,7 @@
       "to": "punkfloid-2008-03-22-jicin-cml",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-22-jicin-cml",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -147,7 +147,7 @@
       "to": "punkfloid-2008-03-28-zabreh-kdwc",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-28-zabreh-kdwc",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -157,7 +157,7 @@
       "to": "punkfloid-2008-03-29-trutnov-new-end",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-03-29-trutnov-new-end",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -167,7 +167,7 @@
       "to": "punkfloid-2008-04-04-praha-vagon",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-04-praha-vagon",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -177,7 +177,7 @@
       "to": "punkfloid-2008-04-05-neratovice-koupaliste",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-05-neratovice-koupaliste",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -187,7 +187,7 @@
       "to": "punkfloid-2008-04-11-jablonec-nad-nisou-sklenenka",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-11-jablonec-nad-nisou-sklenenka",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -197,7 +197,7 @@
       "to": "punkfloid-2008-04-18-decin-beseda",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-18-decin-beseda",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -207,7 +207,7 @@
       "to": "punkfloid-2008-04-19-teplice-bozak",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-19-teplice-bozak",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -217,7 +217,7 @@
       "to": "punkfloid-2008-04-25-ostrava-tancirna",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-25-ostrava-tancirna",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -227,7 +227,7 @@
       "to": "punkfloid-2008-04-26-havlickuv-brod-cechovka",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-26-havlickuv-brod-cechovka",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -237,7 +237,7 @@
       "to": "punkfloid-2008-04-30-kuncina-u-moravske-trebove-kulturni-dum",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-04-30-kuncina-u-moravske-trebove-kulturni-dum",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -247,7 +247,7 @@
       "to": "punkfloid-2008-05-03-olomouc-s-klub",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-05-03-olomouc-s-klub",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -257,7 +257,7 @@
       "to": "punkfloid-2008-05-10-uherske-hradiste-mir",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-05-10-uherske-hradiste-mir",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -267,7 +267,7 @@
       "to": "punkfloid-2008-05-16-zabreh-majales-plavecky-areal",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-05-16-zabreh-majales-plavecky-areal",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -277,7 +277,7 @@
       "to": "punkfloid-2008-05-24-kladno-deep-zone",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-05-24-kladno-deep-zone",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -287,7 +287,7 @@
       "to": "punkfloid-2008-06-13-jablonec-nad-jizerou-unspecified",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-06-13-jablonec-nad-jizerou-unspecified",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -297,7 +297,7 @@
       "to": "punkfloid-2008-06-20-martin-underground-fest-hirax",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-06-20-martin-underground-fest-hirax",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     },
@@ -307,7 +307,7 @@
       "to": "punkfloid-2008-06-21-usti-nad-labem-utulek-fest",
       "relationship": "performed_at",
       "event_id": "punkfloid-2008-06-21-usti-nad-labem-utulek-fest",
-      "source_id": "src-punkfloid-official-archive",
+      "source_id": "src-punkfloid-archive-2008",
       "status": "already_in_seed_pending",
       "notes": "Existující event_id v profilu PUNK FLOID; hrana je zde pouze auditována, nevytváří nový event ani novou entitu."
     }
