@@ -183,7 +183,9 @@
       "src-venue-sibir-address"
     ],
     "verification": "address_and_coordinates_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "zemezluc-40let-2026-11-20-brno-sibir"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -752,7 +754,8 @@
     ],
     "verification": "address_confirmed",
     "event_ids": [
-      "punkfloid-volant-2026-11-27-praha-vagon"
+      "punkfloid-volant-2026-11-27-praha-vagon",
+      "jakofakt-2026-04-04-praha-vagon"
     ],
     "status": "pending",
     "gps": null,
@@ -914,7 +917,12 @@
       "src-venue-podcarou-official"
     ],
     "verification": "address_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-03-14-pisek-divadlo-pod-carou",
+      "jakofakt-2026-07-18-pisek-divadlo-pod-carou",
+      "jakofakt-2026-09-19-pisek-divadlo-pod-carou",
+      "jakofakt-2026-11-21-pisek-zimni-mini-fest"
+    ],
     "status": "pending",
     "gps": null,
     "phone": "+420 774 598 315",
@@ -2078,7 +2086,9 @@
       "src-sps-darkzin-venue-archive",
       "src-venue-address-areal-zelesa-kamyk"
     ],
-    "event_ids": [],
+    "event_ids": [
+      "zelesa-fest-2026-05-22-kamyk-areal-zelesa"
+    ],
     "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
@@ -7385,7 +7395,9 @@
       "src-punkfloid-archive-2009"
     ],
     "verification": "historical_event_archive_only",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-12-05-strakonice-kremelka"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10060,7 +10072,9 @@
       "src-jakofakt-concerts"
     ],
     "verification": "Oficiální koncertní archiv Jakofakt? uvádí koncerty v Blatné v podniku U Datla; přesná adresa nebyla v archivu uvedena.",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-03-13-blatna-u-datla"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10077,7 +10091,9 @@
       "src-jakofakt-concerts"
     ],
     "verification": "Oficiální koncertní archiv Jakofakt? uvádí koncert 20.3.2026 v BOSS BAR v Poděbradech; přesná adresa nebyla v archivu uvedena.",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-03-20-podebrady-boss-bar"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10094,7 +10110,9 @@
       "src-jakofakt-concerts"
     ],
     "verification": "Oficiální koncertní archiv Jakofakt? uvádí koncerty v Blatné v Hospodě Na Vinici; přesná adresa nebyla v archivu uvedena.",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-04-25-blatna-hospoda-na-vinici"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10145,7 +10163,9 @@
       "src-jakofakt-concerts"
     ],
     "verification": "Oficiální koncertní archiv Jakofakt? uvádí koncert 27.9.2026 v pivovaru Transformátor v Hlavatcích; přesná adresa nebyla uvedena.",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-09-27-hlavatce-transformator"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10386,7 +10406,9 @@
       "src-vilduv-mlyn-official"
     ],
     "verification": "Official Vildův mlýn contact page gives the visitor address Sedlecká 83, Jistebnice (distinct from the association's correspondence address Sedlecká 232); Jakofakt? archive lists repeated concerts here.",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-07-28-jistebnice-vilduv-mlyn"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -10404,7 +10426,9 @@
       "src-u-vodnika-official"
     ],
     "verification": "Official U Vodníka website confirms the address Dukelská 196 in Třeboň; Jakofakt? archive lists a concert here on 3.7.2026.",
-    "event_ids": [],
+    "event_ids": [
+      "jakofakt-2026-07-03-trebon-u-vodnika"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -12147,5 +12171,25 @@
     "gps": null,
     "phone": null,
     "url": "https://sakuraklub.sk/"
+  },
+  {
+    "id": "letni-kino-chrudim",
+    "name": "Letní kino",
+    "city": "Chrudim",
+    "country_code": "CZ",
+    "address": "Lázeňská, 537 01 Chrudim, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-2026-punkfest-chrudim-city",
+      "src-2026-punkfest-chrudim-lineup"
+    ],
+    "event_ids": [
+      "punk-fest-chrudim-2026-08-07-chrudim-letni-kino"
+    ],
+    "verification": "event_listing_and_city_confirmation",
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
   }
 ]
