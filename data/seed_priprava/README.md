@@ -118,3 +118,9 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - U Zimního Jakofakt mini FESTu byl opraven název Benjaming's Clan a doplněn časový program všech šesti kapel. U St. Patrick's Party v Písku bylo sjednoceno stabilní ID a doplněn další zdroj.
 - Aktuální centrální počty: **2 104 akcí (363 v roce 2026), 792 kapel, 685 míst, 843 zdrojů a 20 turné**. Všechny záznamy zůstávají `pending`.
 - Instalační SQL seed 70–74 nebyl regenerován a je označen jako zastaralý. Produkční katalog ani databáze nebyly změněny.
+
+
+## Další koncertní větev PUNKGEN 2026 (30. 11. 2026)
+- Doplněno 11 nových koncertů: Ružomberok, Bardejov, Poprad, Bratislava, Košice, Prešov, Banská Bystrica a Olomouc. Zahrnuty jsou koncerty PUNKREAS, DF, ZLOČIN, MY O VLKOCH, DIMENZIA X a jejich spoluúčinkujících.
+- Záznam My o Vlkoch / Interpunkce / Komplex viny / Rozruch / Kurare v Brně 18. 4. byl rozpoznán jako již existující akce `punkgen-2026-brno-04-18`; duplicitní ID bylo sjednoceno.
+- Centrální katalog nyní obsahuje **2 115 akcí (374 v roce 2026), 792 kapel, 685 míst a 844 zdrojů**. Vše pending; SQL seed nebyl regenerován a produkce nebyla změněna.
