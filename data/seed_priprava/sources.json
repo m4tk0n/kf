@@ -6896,5 +6896,92 @@
       "discography"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-zemezluc-official-website",
+    "name": "Zeměžluč – oficiální web a koncertní kalendář",
+    "url": "https://www.zemezluc.cz/koncerty.php",
+    "publisher": "Zeměžluč",
+    "source_type": "official_band_concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "website",
+      "concert_dates",
+      "cities"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-just-war-obscene-extreme",
+    "name": "JUST WÄR – profil kapely",
+    "url": "https://obsceneextreme.cz/cs/bands/detail/id/just-war",
+    "publisher": "Obscene Extreme",
+    "source_type": "festival_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-just-war-bandzone",
+    "name": "Just Wär – profil kapely",
+    "url": "https://bandzone.cz/justwar",
+    "publisher": "Bandzone / Just Wär",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "members",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-censorshit-bandzone-profile",
+    "name": "Censorshit – profil a historie kapely",
+    "url": "https://bandzone.cz/censorshit?at=info",
+    "publisher": "Bandzone / Censorshit",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "formation_date",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-degradace-bandzone-profile",
+    "name": "Degradace – profil kapely",
+    "url": "https://bandzone.cz/degradace",
+    "publisher": "Bandzone / Degradace",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "formation_year",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-degradace-barrak",
+    "name": "XIII. století, Degradace – profil kapely a koncert",
+    "url": "https://www.barrak-club.cz/cz/program/889-xiii-stoleti-degradace",
+    "publisher": "Barrák Music Club",
+    "source_type": "official_venue_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "band_activity"
+    ],
+    "status": "pending"
   }
 ]
