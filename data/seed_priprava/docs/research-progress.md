@@ -13,9 +13,9 @@
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
-| Stav právě probíhajícího hledání | **Pozastaveno mezi jednotkami práce; žádný neuložený dotaz není rozepsán.** |
+| Stav právě probíhajícího hledání | **První obnovovací jednotka uložena; otevřený rozpor data 2006.** |
 | Priorita | Obnovit do nového katalogu doložené výsledky Punk Island 2002–2008, potom ověřit identitu a původ 99 dříve nalezených účinkujících a rozšiřovat jejich koncertní historii až do hloubky 10 hran. |
-| Další krok | Obnovit nejprve festivalové eventy a zdroje podle historických poznámek; dohledat pouze chybějící přímé URL, neopakovat plošně již provedené hledání. Poté pokračovat ověřením identity/původu 99 účinkujících. |
+| Další krok | Vyřešit rozpor data Punk Island V. 2006 (14.–15. 7. vs. 21.–22. 7.); poté obnovit ročníky 2002–2005 a 2007–2008. Následně ověřit identitu/původ účinkujících a pokračovat rekurzí do 10 hran. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -130,18 +130,18 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 | Typ | `event_verify` + `event_lineup` + `source_review` |
 | Cíl | Obnovit přímé důkazy k ročníkům 2002–2008 a jednotlivým účastem českých/slovenských kapel |
 | Stav | `doing` – čeká na první novou ověřovací jednotku po resetu katalogu |
-| Poslední dokončená jednotka v aktuálním čistém katalogu | Zatím žádná |
+| Poslední dokončená jednotka v aktuálním katalogu | Punk Island vol. 5 (2006): 1 event, 1 venue, 35 kapel, 5 zdrojů; index ověřen |
 | Neuložené výsledky | Žádné |
 | Další konkrétní krok | Obnovit z historicky ověřených podkladů eventy a zdroje ročníků 2002–2008; nejdříve doplnit chybějící přímé URL, uložit zdroj a vazby, pak přejít na ověření 99 účinkujících |
 | Omezení | Neopakovat již doložené nálezy bez důvodu; historické poznámky výše používat jako seznam tvrzení k ověření, nikoli jako potvrzená nová data |
 
 ### Právě prohledávám
 
-- **Aktivní dotaz:** `"Punk Island" Dobrohošť 2006 "ZÓNA A"` – ověřit konkrétní program/účast a přímou URL; první obnovovací jednotka po resetu katalogu.
-- **Aktivní URL:** zatím žádná; čeká se na výsledek prvního vyhledání.
-- **Poslední otevřený zdroj:** žádný; aktivní vyhledávání zahájeno po checkpointu.
-- **Další dotaz:** `"Punk Island" Dobrohošť 2006 "ZÓNA A"`; po uložení první ověřené jednotky pokračovat ročníky 2002–2008 podle historických pramenů.
-- **Co se hledá:** přímý důkaz festivalového ročníku/koncertu ZÓNA A vol. 5, datum, účinkující a doložené místo konání; následně další ročníky Punk Island.
+- **Aktivní dotaz:** `"Punk Island V" 2006 14 15 July` vs. `"Punk Island vol. 5" 21 22 July 2006` – dohledat primární důkaz přesného termínu.
+- **Aktivní URL:** https://www.punkgen.sk/fotky.php?year=2006 ; https://www.punkgen.sk/koncerty.php?year=2006 ; https://www.zonaa.sk/koncerty.html ; https://www.setlist.fm/festival/2006/punk-island-2006-73d4ba55.html
+- **Poslední otevřené zdroje:** Punkgen koncertní archiv (21.–22. 7. + line-up), Punkgen fotoarchiv (14.–15. 7., konflikt), oficiální archiv ZÓNA A (21. 7.), setlist.fm (21.–22. 7., Futbalové ihrisko).
+- **Další dotaz:** dobové plakáty a archivní stránky pořadatele Punk Island pro rok 2006; hledat potvrzení data 14.–15. nebo 21.–22. 7.
+- **Co se hledá:** rozhodnout termín bez mazání alternativy; ověřit skutečné odehrání účinkujících a přesnější identitu areálu.
 
 ---
 
@@ -151,6 +151,7 @@ Tato část je append-only. Každý nový záznam přidej na začátek nebo kone
 
 | Datum | Jednotka / výsledek | Změněné soubory | Commit | Stav / další krok |
 |---|---|---|---|---|
+| 2026-11-30 | Obnovena první jednotka Punk Island vol. 5 (2006): 35 účinkujících, 1 festivalový event, 1 venue, 5 zdrojů. Punkgen koncertní archiv + ZÓNA A + setlist.fm podporují 21.–22. 7.; Punkgen fotoarchiv uvádí 14.–15. 7., konflikt ponechán otevřený. | `data/seed_priprava/band_*.json`, `event_pu.json`, `venue_fu.json`, `source_*.json`, `index.json`, `status.json` | `596c0cb40d7d99b21f3a68ab8b6b168f03bfdd24` (katalog); `22b54c68861f9d6f4ffbf6aba90698e1c9749b7f` (oprava indexu) | Ověřit konflikt data a skutečné účasti; pak další ročníky 2002–2008 |
 | 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | `5d635435caee3fa492e980063e526e6f16a960a0` (vytvoření checkpointu) | Obnovit existující výsledky bez plošného opakování; poté ověřit 99 účinkujících |
 
 ---
