@@ -448,3 +448,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Všechna data zůstávají pending. Produkční data, centrální events.json a SQL seed nebyly touto dávkou měněny.
 
 - Místní vazby: existující Koupaliště Volyně propojeno s akcí; nově založeno Staré koupaliště (Říčany u Prahy) bez adresy. Adresa nebyla z dostupného zdroje doložena.
+
+
+## Rekurzivní větev Hopes – 2026 (30. 11. 2026)
+- Z větve The Fialky → Summer Punk Party → Hopes pokračuje síť přes tři další společné koncerty Hopes.
+- Do events-2026-known-bands.json přidány tři nové pracovní event uzly: 24. 1. Plzeň (Boost / Curselife / Hopes / Thotal), 27. 2. České Budějovice (Hopes / Krang / YI / Last Encounter) a 28. 2. Brno (Hopes / Krang / Hyacinth / Incriminate / Kölmo / YI). Všechny mají existující venue_id a doložené band_ids.
+- Doplněno 7 nových profilů kapel/interpretů: Boost, Curselife (DE), Thotal, Hyacinth, Kölmo, YI a Last Encounter. Existující Incriminate doplněn o původ v Lučenci.
+- Přidáno 13 zdrojů a zdrojové vazby ke třem existujícím místům. Žádné nové místo ani centrální event nebyly vytvořeny.
+- Rekurze pokračuje přes CZ/SK účinkující Hyacinth, YI, Boost, Thotal, Last Encounter a Kölmo; zahraniční Curselife zůstává pouze účastníkem české akce.
+- Hloubka této větve dosahuje 4 hran od kořene The Fialky. Vše pending; produkce beze změny.
