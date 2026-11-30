@@ -57,12 +57,15 @@
     "name_normalized": "stanaz",
     "country": "SK",
     "country_code": "SK",
-    "city": null,
+    "city": "Bratislava",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "streetpunk",
+      "Oi!"
+    ],
+    "genre": "streetpunk / Oi!",
     "genre_id": null,
-    "description": null,
+    "description": "Bratislavská streetpunková/Oi! kapela založená na konci září 2002 po rozpadu skupin Úkryt a Postoi. Dobový rozhovor v Real Enemy popisuje sestavu Mišo, Patrik, Bobo a Ďudo a dřívějšího bubeníka Kovu.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -83,30 +86,62 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
-    "members": [],
-    "classification": "unclassified",
-    "confidence": null,
+    "formed": 2002,
+    "members": [
+      {
+        "name": "Mišo",
+        "role": null,
+        "period": "sestava v rozhovoru Real Enemy"
+      },
+      {
+        "name": "Patrik",
+        "role": null,
+        "period": "sestava v rozhovoru Real Enemy"
+      },
+      {
+        "name": "Bobo",
+        "role": null,
+        "period": "sestava v rozhovoru Real Enemy"
+      },
+      {
+        "name": "Ďudo",
+        "role": null,
+        "period": "sestava v rozhovoru Real Enemy"
+      },
+      {
+        "name": "Kova",
+        "role": "bicí",
+        "period": "dřívější člen"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
     "matched_band_id": null,
     "sources": [
       {
-        "key": "source-punkgen-2005-program",
-        "role": "festival_lineup",
+        "key": "source-stanaz-real-enemy",
+        "role": "band_interview",
         "supports": [
           "name",
-          "festival_participation"
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members",
+          "origin_from_Ukryt_and_Postoi"
         ]
       },
       {
-        "key": "source-punkportal-2005-program",
-        "role": "festival_lineup_variant",
+        "key": "source-punkgen-2006-concert-list",
+        "role": "concert_archive",
         "supports": [
           "name",
           "festival_participation"
         ]
       }
     ],
-    "notes": "Účinkující uvedený v programových archivech Punk Island IV (2005). Profil čeká na samostatné ověření; neznámé údaje zůstávají null. Uvedení v programu není automatickým potvrzením skutečného odehrání.",
-    "status": "pending"
+    "notes": "Real Enemy uvádí vznik koncem září 2002 po rozpadu Úkrytu a Postoi, styl street-rock a sestavu Mišo, Patrik, Bobo a Ďudo; Kova byl dřívější bubeník. Telefon, e-mail, oficiální web a sociální profily nebyly ověřeny.",
+    "status": "pending",
+    "formed_month": 9
   }
 ]

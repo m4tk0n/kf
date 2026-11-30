@@ -31,11 +31,12 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie Rozporu a bratislavské Oi!/punk scény 1999–2002.
-- **Profily doplněné:** Postoi (Bratislava, Oi!/punk, track Továreň na kompilaci 2002, kytarista Babulo); Úkryt (Bratislava, punk/Oi!, alias Odtál Potál, člen Rumun); P.P. / Punkoví páni (Bratislava, punk rock, zakladatelé Gubo a Blejco).
-- **Vazby:** Stanaz vznikl po rozpadu Úkrytu a Postoi; P.P. vznikli po rozpadu St.Oi!. Tyto vazby jsou doloženy dobovým scénickým reportem a oficiální biografií Rozporu.
-- **Menzes:** zůstává samostatný neověřený profil; novější grindcore kapela Menzes z Moldavy nad Bodvou (vznik 2018) se neslučuje s účastníkem bratislavské akce 2001 bez důkazu.
-- **Další úkol:** ověřit identitu a samostatné profily Menzes z roku 2001; pokračovat koncertní historií bratislavských kapel a propojením na Stanaz.
+- **Aktivní větev:** bratislavská Oi!/streetpunk scéna navázaná na Úkryt, Postoi a Stanaz.
+- **Poslední uložená jednotka:** 5. 10. 2006, Košice, Collosseum – Los Fastidios + Stanaz; Tí z Lode jsou v archivu přeškrtnutí a vedení jako zrušení. Event `event_2006_lo.json`.
+- **Stanaz:** Bratislava, SK; streetpunk/Oi!; vznik konec září 2002 po rozpadu Úkrytu a Postoi; sestava Mišo, Patrik, Bobo, Ďudo; zdroj Real Enemy.
+- **Los Fastidios:** Verona, IT; Oi!/streetpunk/ska; vznik 1991; oficiální web a sociální profily doplněny.
+- **Tí z Lode:** profil pouze s minimální identitou; účast v roce 2006 není potvrzena, protože položka PUNKGEN je přeškrtnutá.
+- **Další úkol:** rozšířit koncertní historii Stanaz, Postoi a Úkrytu; ověřit, zda Tí z Lode představují samostatnou kapelu a zda koncert skutečně proběhl.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -289,3 +290,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita profilů Postoi, Úkryt a P.P.: všechny profilové source keys a indexové cesty existují. Postoi má tři zdroje, Úkryt a P.P. po dvou. | `band_po.json`, `band_uk.json`, `band_pp.json`, `source_*.json`, `index.json` | `ea61db023704f9f4fccd8c572ebd79a773bb5589` | Ověřit Menzes; pokračovat bratislavskou Oi! scénou. |
+
+
+| 2026-11-30 | Přidán koncert Los Fastidios + Stanaz z 5. 10. 2006 v Collosseum, Košice. Tí z Lode jsou v programu přeškrtnutí a vedeni jako cancelled. Doplněn profil Stanaz (Bratislava, vznik 2002, vazba na Úkryt a Postoi) a zahraniční profil Los Fastidios (Verona, vznik 1991, oficiální web a sociální profily). | `event_2006_lo.json`, `band_st.json`, `band_lo.json`, `band_ti.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Pokračovat koncertní historií Stanaz, Postoi a Úkrytu. |

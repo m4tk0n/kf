@@ -1,0 +1,92 @@
+[
+  {
+    "type": "event",
+    "key": "event-los-fastidios-stanaz-kosice-collosseum-2006-10-05",
+    "name": "Los Fastidios, Stanaz",
+    "event_type": "concert",
+    "date_from": "2006-10-05",
+    "date_to": "2006-10-05",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Košice",
+    "city_id": null,
+    "venue_key": "venue-collosseum-kosice",
+    "description": "Koncert italských Los Fastidios a bratislavské kapely Stanaz v Collosseum Club v Košicích. PUNKGEN uvádí také Tí z Lode, ale položka je přeškrtnutá.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": "Vrátna 639/70, Košice, Slovakia",
+    "postal_code": "040 01",
+    "confidence": 0.97,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "bands": [
+      {
+        "band_key": "band-losfastidios",
+        "day": "2006-10-05",
+        "participation_status": "listed_in_concert_archive"
+      },
+      {
+        "band_key": "band-stanaz",
+        "day": "2006-10-05",
+        "participation_status": "listed_in_concert_archive"
+      },
+      {
+        "band_key": "band-tizlode",
+        "day": "2006-10-05",
+        "participation_status": "cancelled"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-punkgen-2006-concert-list",
+        "lineup": [
+          {
+            "name": "Los Fastidios",
+            "day": "2006-10-05",
+            "sort_order": 1,
+            "band_key": "band-losfastidios",
+            "participation_status": "listed_in_concert_archive"
+          },
+          {
+            "name": "Stanaz",
+            "day": "2006-10-05",
+            "sort_order": 2,
+            "band_key": "band-stanaz",
+            "participation_status": "listed_in_concert_archive"
+          },
+          {
+            "name": "Tí z Lode",
+            "day": "2006-10-05",
+            "sort_order": 3,
+            "band_key": "band-tizlode",
+            "participation_status": "cancelled"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-punkgen-2006-concert-list",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup",
+          "cancellation"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "PUNKGEN uvádí 5. 10. 2006 v Collosseu v Košicích Los Fastidios a Stanaz; Tí z Lode jsou v archivu přeškrtnutí a vedeni jako zrušení/nepotvrzení. Jde o koncertní archiv, nikoli report, proto jsou účasti označeny listed_in_concert_archive.",
+    "status": "pending"
+  }
+]
