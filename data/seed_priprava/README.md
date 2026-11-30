@@ -138,4 +138,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Doplněno 14 nových profilů: H2O, Rat Boy, Krav Boca, Mad Rabbits, Hopes, ravebombs, Skyline, Skarface, Elektrïck Mann, United Flavour, MoveBreakers, Discoballs, Krang a The Shifty Grifts.
 - U osmi již existujících profilů (The Drowns, Rabies, Bez Šance, Znouzectnost, Fail Together, Zputnik, !V.V.Ú. a Kohout Plaší Smrt) byly doplněny zpětné vazby na odpovídající akci.
 - Zahraniční účinkující jsou evidováni pouze jako účastníci českých akcí; jejich samostatná koncertní historie se nerozšiřuje. U českých prioritních kapel bude následovat další rekurze.
-- Katalogy po zápisu: 2120 akcí, 882 kapel, 693 míst, 948 zdrojů a 22 turné. Vše pending; produkční databáze, centrální event katalog i instalační SQL nebyly touto dávkou změněny.
+- Katalogy po zápisu: 2120 akcí, 882 kapel, 710 míst, 948 zdrojů a 22 turné. Vše pending; produkční databáze, centrální event katalog i instalační SQL nebyly touto dávkou změněny.
+
+
+- Doplněna zpětná vazba místa Koupaliště Volyně na akci Summer Punk Party a nové pracovní místo Staré koupaliště v Říčanech u Prahy (bez adresy, protože nebyla ověřena). Aktuální katalogy: 2 120 akcí, 882 kapel, 710 míst, 948 zdrojů a 22 turné.
