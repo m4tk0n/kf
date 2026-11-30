@@ -91,28 +91,23 @@ data/seed_priprava/
 - Každá entita existuje právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
 - Výzkumné větve se vedou přes stejné katalogové záznamy a úkoly v `status.json`; nesmí vznikat paralelní katalog.
 
-### 4.3 Abecední rozdělení souborů
+### 4.3 Rozdělení katalogových souborů
 
-Záznamy se ukládají podle prvních dvou písmen normalizovaného názvu entity:
+Záznamy se ukládají podle prvních dvou písmen normalizovaného názvu entity. U kapel, míst, turné a zdrojů se používá abecední skupina; **akce se navíc povinně rozdělují podle kalendářního roku začátku akce**.
 
 - Kapely: `band_<písmena>.json`, například `band_ab.json`, `band_zp.json`.
-- Akce: `event_<písmena>.json`.
+- Akce: `event_<YYYY>_<písmena>.json`, například `event_2004_dp.json`, `event_2008_pu.json`.
 - Místa: `venue_<písmena>.json`.
 - Turné: `tour_<písmena>.json`.
 - Zdroje: `source_<písmena>.json`.
 
-Normalizace názvu pro určení souboru:
-1. převést na malá písmena;
-2. odstranit diakritiku;
-3. odstranit mezery, interpunkci a jiné znaky, které nejsou písmeny nebo číslicemi;
-4. použít první dvě zbývající písmena/číslice; pokud název obsahuje jen jeden znak, použít jeden znak;
-5. pokud název nemá žádný použitelný znak, použít stabilní ID záznamu.
+U akcí se rok bere z `date_from` a prefix z prvních dvou znaků normalizovaného `name`. Například „Punk Island vol. 7“ → `punkislandvol7` → `event_2008_pu.json`. Pokud název nemá žádný použitelný znak, použije se stabilní ID; pokud `date_from` není známé, použije se zvláštní pracovní soubor `event_unknown_<písmena>.json` a po zjištění roku se záznam přesune. Akce s rozsahem přes dva kalendářní roky patří podle roku `date_from` pouze do jednoho souboru.
 
-Příklad: název „Žlutý pes“ se pro zařazení do souboru normalizuje na `zlutypes` a patří do `band_zl.json`.
+Normalizace názvu: převést na malá písmena, odstranit diakritiku, mezery, interpunkci a všechny znaky kromě písmen a číslic; použít první dva zbývající znaky. Pokud zůstane jediný znak, použít jeden znak; pokud nezůstane žádný, použít stabilní ID.
 
-V jednom souboru jsou všechny záznamy stejného typu se stejnou dvoupísmennou skupinou, bez ohledu na rok, město nebo výzkumnou větev. Každý soubor obsahuje JSON pole objektů se stabilními ID.
+Příklad pro kapely: „Žlutý pes“ → `zlutypes` → `band_zl.json`. Příklad pro akce: „Punk Island vol. 7“ s `date_from=2008-07-18` → `event_2008_pu.json`.
 
-Pokud některá abecední skupina naroste natolik, že by soubor překročil doporučenou velikost, lze ji rozdělit na pokračovací soubory, například `band_ab_2.json`, `band_ab_3.json`. Všechny části zůstávají ve stejném adresáři a index musí uvádět přesnou cestu každého ID. Rozdělení se nesmí provést tak, aby vznikly duplicitní záznamy.
+Každý soubor obsahuje JSON pole objektů stejného typu a skupiny. U akcí musí všechny záznamy sdílet stejný rok `date_from` a stejný dvoupísmenný prefix názvu. Při překročení doporučené velikosti se použije pokračovací soubor, například `event_2008_pu_2.json`; přesné cesty všech ID se aktualizují v indexu.
 
 ### 4.4 Velikost souborů a index
 
@@ -131,7 +126,7 @@ Pokud některá abecední skupina naroste natolik, že by soubor překročil dop
     "vision-days": "band_vi.json"
   },
   "events": {
-    "vision-days-2026-12-04-example": "event_vi.json"
+    "punk-island-vol-7-2008-dobrohost": "event_2008_pu.json"
   },
   "venues": {
     "melodka-pisarecka-brno": "venue_me.json"

@@ -431,19 +431,19 @@ Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu
 
 ## 10. Struktura JSON souborů a pravidla zápisu
 
-Všechny datové soubory se ukládají přímo do jednoho adresáře \`data/seed_priprava/\`. Nevytvářejí se podadresáře pro kapely, akce, místa, turné ani zdroje. Typ záznamu určuje prefix názvu souboru a abecední skupinu určují první dvě písmena normalizovaného názvu entity.
+Všechny datové soubory se ukládají přímo do jednoho adresáře \`data/seed_priprava/\`. Nevytvářejí se podadresáře pro kapely, akce, místa, turné ani zdroje. Typ záznamu určuje prefix názvu souboru a abecední skupinu určují první dvě písmena normalizovaného názvu entity. **Akce mají navíc povinné rozdělení podle roku \`date_from\`.**
 
 Příklady názvů souborů:
 
 - \`band_ab.json\`, \`band_zp.json\` – kapely;
-- \`event_ab.json\` – akce a festivaly;
+- \`event_2004_dp.json\`, \`event_2008_pu.json\` – akce a festivaly;
 - \`venue_ab.json\` – místa konání;
 - \`tour_ab.json\` – turné;
 - \`source_ab.json\` – zdroje.
 
-Všechny tyto soubory leží vedle sebe v \`data/seed_priprava/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné abecední skupiny. Každý objekt má stabilní jedinečný identifikátor. Při překročení doporučené velikosti se použije pokračovací soubor, například \`band_ab_2.json\`, ve stejném adresáři.
+Všechny tyto soubory leží vedle sebe v \`data/seed_priprava/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné skupiny. Každý objekt má stabilní jedinečný identifikátor. U akcí se používá přesný vzor \`event_{rok yyyy}_{první dvě písmena názvu}.json\`: rok je čtyřmístný rok z \`date_from\`, prefix jsou první dva znaky normalizovaného \`name\`. Například „Punk Island vol. 7“ s datem v roce 2008 patří do \`event_2008_pu.json\`. Pokud \`date_from\` není známé, použije se dočasně \`event_unknown_{prefix}.json\`; po doložení roku se záznam přesune. Pokud název nemá použitelné znaky, použije se stabilní ID.
 
-Pro určení skupiny se název převede na malá písmena, odstraní se diakritika a všechny mezery a znaky kromě písmen a číslic. Použijí se první dva zbývající znaky; pokud název žádné použitelné znaky nemá, použije se stabilní ID. \`index.json\` v témže adresáři mapuje každé ID na přesný název souboru. \`status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
+U kapel, míst, turné a zdrojů zůstává dosavadní abecední dělení. Při překročení doporučené velikosti se použije pokračovací soubor, například \`event_2008_pu_2.json\`, ve stejném adresáři. \`index.json\` v témže adresáři mapuje každé ID na přesný název souboru. \`status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
 
 ### 10.1 Obecná pravidla
 

@@ -1,0 +1,219 @@
+[
+  {
+    "type": "event",
+    "key": "event-punk-island-vol-7-2008-dobrohost",
+    "name": "Punk Island vol. 7",
+    "event_type": "festival",
+    "date_from": "2008-07-18",
+    "date_to": "2008-07-19",
+    "time_start": null,
+    "time_end": null,
+    "city": "Dobrohošť",
+    "country": "SK",
+    "venue_key": null,
+    "bands": [
+      {
+        "band_key": "band-konflikt",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-17",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-antinowhereleague",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-antivirus",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-barackca",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-bsc",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-cenzura",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-clockworkrebels",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-dph",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-editor",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-fegyelmezoreszleg",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-gauneri",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-grobiani",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-hasiacipristroj",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-hetkoznapicsalodasok",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-ht",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-devilstreet13",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-ilegality",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-lastvoice",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-nvu",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-naconazov",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-odpad",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-polemic",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-pripadpresamantu",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-psychokillers",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-punkreas",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-rozpor",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-sitnan",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-skapecs",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-slobodnaeuropa",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-streetspirit",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-skandal",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-thefialky",
+        "day": "2008-07-19",
+        "time_start": "12:00:00",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-trigrose",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-vycurataspat",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-wergljuvpjos",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-zemezluc",
+        "participation_status": "listed_in_program"
+      },
+      {
+        "band_key": "band-zotrvacnost",
+        "participation_status": "listed_in_program"
+      }
+    ],
+    "event_status": "historical",
+    "verification_level": "multi_source",
+    "sources": [
+      {
+        "key": "source-punkgen-2008-program",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "lineup"
+        ]
+      },
+      {
+        "key": "source-lastfm-punk-island-2008-lineup",
+        "role": "festival_lineup_database",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "lineup"
+        ]
+      },
+      {
+        "key": "source-thefialky-concert-archive-2008",
+        "role": "performer_archive",
+        "supports": [
+          "band_participation:band-thefialky",
+          "performance_day",
+          "performance_time"
+        ]
+      },
+      {
+        "key": "source-muzikus-punk-island-2008",
+        "role": "festival_directory",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "organizer"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "PUNKGEN a Muzikus uvádějí termín 18.–19. 7. 2008 a Dobrohošť; Last.fm uvádí 38 účinkujících. Archiv The Fialky samostatně potvrzuje jejich účast 19. 7. 2008 ve 12:00. Program PUNKGEN není rozdělen podle dnů, proto jsou dny a časy ostatních kapel ponechány neznámé. Přesný fyzický areál není tímto zdrojem jednoznačně identifikován; venue_key zůstává null. Uvedení v programu není automaticky potvrzením skutečného odehrání.",
+    "status": "pending"
+  }
+]

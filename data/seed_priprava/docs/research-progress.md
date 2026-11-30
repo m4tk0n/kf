@@ -200,3 +200,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | DPH: identita rozlišena od DPH-DK z Dolného Kubína. Doložen vznik v létě 1997 v Nitře, žánr streetpunk/punk-rock, e-mail chrapundph@post.sk, Bandzone profil a historické sestavy. Aktuální zobrazení téhož Bandzone profilu uvádí Bratislavu, proto uloženo city=Nitra a current_city=Bratislava s poznámkou o rozdílu. Připojeno 6 zdrojů; web, Facebook, telefon a samostatné logo zůstaly null. | `band_dp.json`, `source_dp.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další: uložit koncert 27. 3. 2004 v Nitre (DPH, Rozpor, Degradace, Bulbulators) a identifikovat venue Santa Fé. |
+
+
+| 2026-11-30 | Změněna konvence ukládání akcí: povinný soubor `event_{YYYY}_{prefix}.json`, kde YYYY je rok `date_from` a prefix první dvě písmena normalizovaného názvu. Dosavadní tři Punk Island eventy rozděleny do `event_2006_pu.json`, `event_2007_pu.json` a `event_2008_pu.json`; stabilní event keys zachovány a index opraven včetně dosud chybějícího klíče ročníku 2008. | `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`, `index.json`, `status.json`, obě README | bude doplněn po commitu | Pokračovat obnovou Punk Island 2002–2005 a ukládat každou akci rovnou do souboru podle roku a prefixu. |
