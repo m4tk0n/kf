@@ -6184,5 +6184,178 @@
       "email"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-zemezluc-ct-bigbit",
+    "name": "Zeměžluč – profil kapely Bigbít",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/",
+    "publisher": "Česká televize",
+    "source_type": "editorial_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_origin",
+      "city",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-zemezluc-brno-encyclopedia",
+    "name": "Založení hudební skupiny Zeměžluč – Encyklopedie dějin města Brna",
+    "url": "https://encyklopedie.brna.cz/home-mmb/?acc=profil-udalosti&load=3780",
+    "publisher": "Encyklopedie dějin města Brna",
+    "source_type": "municipal_encyclopedia",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_origin",
+      "city",
+      "formation_year"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sas-bandzone-profile",
+    "name": "S.A.S. – profil a historie kapely",
+    "url": "https://bandzone.cz/sas?at=info",
+    "publisher": "Bandzone / S.A.S.",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "history",
+      "contact"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-pum-official-history",
+    "name": "P.U.M. – historie kapely",
+    "url": "https://pum-band.cz/o-nas/",
+    "publisher": "P.U.M.",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "genre",
+      "history",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-pum-official-concerts",
+    "name": "P.U.M. – oficiální koncertní kalendář",
+    "url": "https://pum-band.cz/koncerty/",
+    "publisher": "P.U.M.",
+    "source_type": "official_band_concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "venues",
+      "cities"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nvu-bandzone-profile",
+    "name": "N.V.Ú. – profil kapely",
+    "url": "https://bandzone.cz/nvu",
+    "publisher": "Bandzone / N.V.Ú.",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nvu-mighty-sounds-profile",
+    "name": "N.V.Ú. – profil kapely",
+    "url": "https://www.mightysounds.cz/kapela/nvu",
+    "publisher": "Mighty Sounds",
+    "source_type": "festival_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "genre",
+      "formation_year",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-tragedis-lodherov-municipality",
+    "name": "Punkrocková kapela TRAGEDIS – profil spolku",
+    "url": "https://www.lodherov.cz/zivot-v-obci/spolky-a-sdruzeni/punkrockova-kapela-tragedis/",
+    "publisher": "Obec Lodhéřov",
+    "source_type": "municipal_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "formation_date",
+      "history",
+      "website"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-plexis-official-site",
+    "name": "Plexis – oficiální stránky kapely",
+    "url": "https://www.plexis.ic.cz/",
+    "publisher": "Plexis",
+    "source_type": "official_band_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "website",
+      "history",
+      "contact"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-plexis-ct-bigbit",
+    "name": "Plexis – profil kapely Bigbít",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2665-plexis",
+    "publisher": "Česká televize",
+    "source_type": "editorial_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "formation_year",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-muerti-bandzone-profile",
+    "name": "Muerti – profil kapely",
+    "url": "https://bandzone.cz/muerti",
+    "publisher": "Bandzone / Muerti",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-muerti-keltska-noc-profile",
+    "name": "Muerti – profil kapely",
+    "url": "https://www.keltskanoc.cz/kapely/muerti",
+    "publisher": "Keltská noc",
+    "source_type": "festival_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "genre",
+      "origin",
+      "history"
+    ],
+    "status": "pending"
   }
 ]
