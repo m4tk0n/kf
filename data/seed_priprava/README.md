@@ -50,3 +50,5 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - U nových kapel zatím nejsou doplňovány žánry ani domovská města bez dalšího ověření.
 - U nových míst zůstává přesná adresa a GPS prázdná, dokud nebudou ověřeny.
 - Vazby na konkrétní akce a vystoupení se doplní v další fázi po dokončení katalogu.
+
+- Po rozšíření katalogu bylo doplněno 18 jednoznačných vazeb akcí na místa a 5 vazeb vystoupení na kapely.
