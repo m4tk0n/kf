@@ -1,0 +1,142 @@
+{
+  "band_id": "punkreas",
+  "band_name": "PUNKREAS",
+  "scope": "Další doložené koncertní a festivalové uzly z let 2022 a 2026 nalezené při pokračování přes spoluúčinkující",
+  "checked_on": "2026-11-30",
+  "status": "pending",
+  "events": [
+    {
+      "id": "punkreas-2022-12-12-kosice-collosseum",
+      "date": "2022-12-12",
+      "name": "The Casualties + Punkreas",
+      "city": "Košice",
+      "country_code": "SK",
+      "venue_name": "Collosseum Club",
+      "venue_id": "collosseum-kosice",
+      "band_ids": [
+        "punkreas",
+        "thecasualties"
+      ],
+      "performers_announced": [
+        "THE CASUALTIES",
+        "PUNKREAS"
+      ],
+      "lineup_completeness": "named_co_performers_only",
+      "event_status": "performed_reported",
+      "verification": "concert_history_database",
+      "sources": [
+        "src-punkreas-festivaly-archive"
+      ],
+      "notes": "Festivaly.eu eviduje koncert 12. 12. 2022 v Collosseu. Záznam je sekundární archivní doklad; čas a ďalší support neboli v zdroji uvedené."
+    },
+    {
+      "id": "punkreas-2026-02-21-ruzomberok-nove-korzo",
+      "date": "2026-02-21",
+      "name": "Punk Night Rebels",
+      "city": "Ružomberok",
+      "country_code": "SK",
+      "venue_name": "Piváreň Nové Korzo",
+      "venue_id": "nove-korzo-ruzomberok",
+      "band_ids": [
+        "punkreas",
+        "municia",
+        "rozruch",
+        "rror",
+        "zlocin"
+      ],
+      "performers_announced": [
+        "PUNKREAS",
+        "MUNICIA",
+        "ROZRUCH",
+        "RROR",
+        "ZLOČIN"
+      ],
+      "lineup_completeness": "full_announced_lineup",
+      "event_status": "performed_reported",
+      "verification": "municipal_event_listing",
+      "sources": [
+        "src-ruzomberok-punk-night-rebels-2026"
+      ],
+      "notes": "Městský kulturní kalendář uvádí 21. 2. 2026 od 18:00, Piváreň Nové Korzo a všech pět kapel včetně jejich žánrů/původu. Adresa Panská 1 je v témže zdroji."
+    },
+    {
+      "id": "punkreas-2026-06-09-kosice-collosseum",
+      "date": "2026-06-09",
+      "name": "The Casualties + Punkreas",
+      "city": "Košice",
+      "country_code": "SK",
+      "venue_name": "Collosseum Club",
+      "venue_id": "collosseum-kosice",
+      "band_ids": [
+        "punkreas",
+        "thecasualties"
+      ],
+      "performers_announced": [
+        "THE CASUALTIES",
+        "PUNKREAS"
+      ],
+      "lineup_completeness": "named_co_performers_only",
+      "event_status": "performed_reported",
+      "verification": "punkgen_concert_archive",
+      "sources": [
+        "src-punkgen-2026-archive"
+      ],
+      "notes": "PUNKGEN uvádí koncert The Casualties a Punkreas v Collosseu dne 9. 6. 2026; čas ani další hosté nejsou v archivním výpisu uvedeni."
+    },
+    {
+      "id": "punkreas-2026-08-27-opatovce-punkaci-detom",
+      "date": "2026-08-27",
+      "date_end": "2026-08-29",
+      "name": "Punkáči deťom 2026",
+      "city": "Opatovce",
+      "country_code": "SK",
+      "venue_name": "Kemping Rybníky Opatovce",
+      "venue_id": "kemping-rybniky-opatovce",
+      "band_ids": [
+        "punkreas"
+      ],
+      "performers_announced": [
+        "PUNKREAS"
+      ],
+      "lineup_completeness": "single_band_archive_only",
+      "event_status": "performed_reported",
+      "verification": "concert_history_database",
+      "sources": [
+        "src-punkreas-festivaly-archive"
+      ],
+      "notes": "Festivaly.eu eviduje Punkreas na ročníku 2026 v termínu 27.–29. 8. 2026. Přesný den vystoupení Punkreasu ani úplný festivalový line-up tento zdroj neuvádí; datum eventu proto představuje rozsah festivalu, nikoli potvrzený den hraní kapely."
+    },
+    {
+      "id": "punkreas-2026-11-13-kosice-collosseum",
+      "date": "2026-11-13",
+      "name": "Punkreas + Odpad + Sistem Error",
+      "city": "Košice",
+      "country_code": "SK",
+      "venue_name": "Collosseum Club",
+      "venue_id": "collosseum-kosice",
+      "band_ids": [
+        "punkreas",
+        "odpad"
+      ],
+      "performers_announced": [
+        "PUNKREAS",
+        "ODPAD",
+        "SISTEM ERROR"
+      ],
+      "lineup_completeness": "full_announced_lineup",
+      "event_status": "performed_reported",
+      "verification": "event_listing_and_official_band_archive",
+      "sources": [
+        "src-metalmania-punkreas-2026-11-13",
+        "src-odpad-official",
+        "src-capeet-2026-archive"
+      ],
+      "notes": "Metalmania uvádí přesný line-up, začátek 19:00, Collosseum Club a odkazy na profily Punkreasu a Odpad. Oficiální web Odpad potvrzuje datum a místo; Capeet nezávisle uvádí stejnou trojici. Název třetí kapely je v jednom zdroji psán „Sistem Error“, v jiném „Sistem Erorr“; zatím není spárována s katalogovým ID."
+    }
+  ],
+  "limitations": [
+    "U Punkáči deťom 2026 je doložen festivalový rozsah, nikoli přesný den vystoupení Punkreasu.",
+    "U 13. 11. 2026 je třetí účinkující zachován jako oznámený název bez katalogového ID kvůli rozdílnému zápisu.",
+    "Všechny záznamy zůstávají pending a pouze v přípravné struktuře."
+  ]
+}
