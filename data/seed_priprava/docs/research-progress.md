@@ -441,3 +441,14 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Houba 2026 jarní eventy a nové venue jsou uloženy: 7 nových eventů, 2 nová místa; společně s již existujícím eventem 18. 4. je pokryto všech osm termínů jarní série.
 - Aktuální kontrolované počty podle indexu: kapely 246, eventy 96, venue 70, zdroje 301, turné 3. Počty v `status.json` byly synchronizovány s `index.json`.
 - Další zásadní kandidáti z oficiální biografie: U Šílena Tour 2007; turné s Punk Floid v roce 2010 a archivem doložené Podzim Tour 2010 (Punk Floid, NVÚ, Totální nasazení, Pipes and Pints); Ničeho nelitujem tour 2019; společné turné s The Fialky v roce 2019 a náhradní turné na podzim 2021; turné se Supertesla v roce 2023; Houba/Volant Tour 2024; Houba/Punk Floid Tour 2024; Houba/Punk Floid Tour 2027.
+
+
+### Založení Houba/Volant Tour '24 – 2026-11-30
+
+- Oficiální detail Houby jednoznačně pojmenovává turné jako **Houba/Volant Tour '24**. Zpracováno 7 samostatných eventů: 23. 2. Praha – Vagon; 9. 3. Opava – Art; 16. 3. České Budějovice – Fabrika; 30. 3. Police nad Metují – Pellyho domy; 19. 4. Děčín – Garage Noir; 20. 4. Praha – Modrá Vopice / Číro fest; 20. 4. Kralupy nad Vltavou – Kréta.
+- Všech 7 eventů je uloženo v `event_2024_ho.json`, má samostatný oficiální zdroj a vazby na Houba + Volant. Turné je založeno v `tour.json` a odkazuje na všech 7 event ID v chronologickém pořadí.
+- Hosté: Bez šance (Praha 23. 2., Opava 9. 3., ČB 16. 3.); Police nad Metují uvádí výroční koncert „10 let Bez šance“; Kralupy uvádějí Družba a Blank Out a další. Družba byla založena jako minimální pending profil, Blank Out a Bez šance již existovaly. U Děčína a Číro festu detail další hosty neuvádí.
+- Nově doplněna místa Art (Opava), Baronka music club (Litoměřice – související koncert 15. 3. s V.T. Marvin, nikoli zastávka Volant tour), Pellyho domy (Police nad Metují), Garage Noir (Děčín) a Kréta (Kralupy). Existující místa Vagon, Fabrika a Modrá Vopice byla znovupoužita.
+- Důležitá deduplikace: 8. 3. Uherské Hradiště – Mír je oficiálně vedeno jako Houba/Punk Floid Tour '24, nikoli Houba/Volant Tour; 15. 3. Litoměřice – Baronka je Houba/V.T. Marvin + Až naprší a uschne. Ani jeden event proto není vložen do Houba/Volant Tour. Článek z 26. 2. uvádí 8 termínů včetně těchto dvou; detailní stránky a oficiální archiv ukazují, že je nutné je rozlišit.
+- U 19. 4. Děčín je URL slug chybně datován `20240412`, ale detail stránky uvádí datum 19. 4. 2024; seed používá datum podle obsahu detailu. U Kréty a Číro festu je line-up částečný, protože detail neuvádí úplný seznam kapel. Event status zůstává unknown, účasti listed.
+- Otevřené pokračování: ověřit adresy nově založených míst, doplnit úplné line-upy Číro festu a Kréty, ověřit další termíny a případné reporty skutečného odehrání. Produkční import nebyl proveden.
