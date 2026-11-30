@@ -367,7 +367,7 @@ async function renderRacesOverview() {
                 const endText = daysToEnd === 0
                     ? 'končí dnes'
                     : `končí za ${daysToEnd} ${daysToEnd === 1 ? 'den' : daysToEnd >= 2 && daysToEnd <= 4 ? 'dny' : 'dní'}`;
-                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.length} | ${endText}`;
+                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.length}, ${endText}`;
                 nextEventInfo.classList.remove('hidden');
             } else if (upcomingEvents.length) {
                 const [eventYear, eventMonth, eventDay] = upcomingEvents[0].datum_od.split('-').map(Number);
