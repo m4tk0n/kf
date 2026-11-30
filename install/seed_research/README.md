@@ -402,6 +402,26 @@ U každé úlohy eviduj podle možností systému:
 
 Neúspěšný požadavek na web není důkazem, že informace neexistuje. Technické selhání se eviduje jako chyba a podle možností se opakuje později nebo přes jiný zdroj.
 
+
+
+### 9.5 Povinný živý checkpoint a ukládání bez prodlevy
+
+Úplný aktuální stav a deník výzkumu se vede v jediném souboru `data/seed_priprava/docs/research-progress.md`. Tento soubor je povinným bodem obnovení při ztrátě spojení, přerušení relace nebo předání práce jinému běhu asistenta.
+
+- Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
+- Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
+- Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu, source a relation. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
+- Po každé malé ucelené jednotce práce ulož společně změněné JSON soubory, `index.json` a aktualizovaný checkpoint do GitHubu. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
+- Před pokračováním ověř, že commit existuje a že `index.json` odkazuje na správné soubory.
+- Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
+- Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
+- Historii checkpointů nemaž; přidávej nové záznamy. Aktuální stav úlohy lze aktualizovat, ale starší výsledky a důkazy se zachovávají.
+- Při obnovení nejprve načti `research-progress.md`, `index.json` a soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
+- Pokud dojde ke konfliktu mezi deníkem a uloženými JSON daty, za pravdivý považuj katalog a oprav checkpoint. Nevymýšlej chybějící obsah.
+- Nesmí zůstat větší neulošená dávka výsledků. Poslední potvrzený GitHub commit musí vždy obsahovat vše potřebné k obnovení práce.
+
+Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu, nikoli z historie konverzace nebo dočasné paměti.
+
 ### 9.4 Opakované kontroly
 
 - Dokončená úloha se nesmí bezdůvodně zpracovávat znovu v každém cyklu.
