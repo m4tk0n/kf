@@ -4,11 +4,13 @@
     "name": "Vagon",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Národní 25, 110 00 Praha 1, Česko",
     "source_ids": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-darkzin-events",
+      "src-vagon-official",
+      "src-prague-city-tourism"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "zalar-bratislava",
@@ -37,11 +39,12 @@
     "name": "Multižánrový Klub Živák",
     "city": "Rakovník",
     "country_code": "CZ",
-    "address": null,
+    "address": "V Jamce 2479, 269 01 Rakovník II, Česko",
     "source_ids": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-darkzin-events",
+      "src-zivak-directory"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "klub-macko-karlovy-vary",
