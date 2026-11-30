@@ -2,35 +2,37 @@
   {
     "type": "venue",
     "key": "venue-art-opava",
-    "name": "Art club",
-    "name_normalized": "artclub",
+    "name": "Klub Art",
+    "name_normalized": "klubart",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Opava",
     "city_id": null,
-    "address": null,
-    "postal_code": null,
+    "address": "Ostrožná 236/46",
+    "postal_code": "746 01",
     "latitude": null,
     "longitude": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "website": "https://www.oko-opava.cz/",
+    "website_domain": "oko-opava.cz",
+    "website_verification_status": "verified",
     "website_verified_at": null,
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "phone": null,
-    "email": null,
+    "phone": "+420 734 518 907",
+    "email": "obecni.dum@oko-opava.cz",
     "logo_url": null,
     "instagram_url": null,
-    "description": "Hudební klub v Opavě, ve kterém se 9. 3. 2024 konal koncert Volantu a Houby. Přesná adresa a současný provoz nebyly ověřeny.",
-    "operator": null,
-    "venue_type": "hudební klub",
+    "description": "Klubový prostor v suterénu Obecního domu v Opavě, vstup z ulice Beethovenova. Pořádají se zde koncerty, divadelní, filmové a alternativní kulturní akce.",
+    "operator": "Opavská kulturní organizace, příspěvková organizace",
+    "venue_type": "hudební a kulturní klub",
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
     "aliases": [
-      "Art"
+      "Art club",
+      "Art",
+      "Klub Art Opava"
     ],
     "confidence": 0.94,
     "status": "pending",
@@ -56,8 +58,20 @@
           "Volant_participation",
           "Houba_participation"
         ]
+      },
+      {
+        "key": "source-venue-art-opava-profile",
+        "role": "municipal_venue_identity_and_operator",
+        "supports": [
+          "venue_name",
+          "address",
+          "postal_code",
+          "operator",
+          "venue_type",
+          "location_in_building"
+        ]
       }
     ],
-    "notes": "Oficiální archiv Volantu používá přesnější zápis Art club; adresa, provozovatel a případná změna názvu čekají na další ověření."
+    "notes": "Statutární město Opava potvrzuje Klub Art v suterénu Obecního domu na Ostrožné 236/46, 746 01 Opava, provozovaný Opavskou kulturní organizací. Info-Opava doplňuje vstup z Beethovenovy ulice, telefon a e-mail. Kapacita závisí na uspořádání (50/80/150 míst); proto není zapsána jako jedno číslo."
   }
 ]
