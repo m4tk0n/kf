@@ -854,12 +854,14 @@
     "key": "band-stopif",
     "name": "STOPIF",
     "name_normalized": "stopif",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk-hardcore"
+    ],
+    "genre": "punk-hardcore",
     "genre_id": null,
     "description": null,
     "website": null,
@@ -869,9 +871,9 @@
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/stopif",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
     "phone": null,
     "phones": [],
     "email": null,
@@ -884,8 +886,8 @@
     "aliases": [],
     "formed": null,
     "members": [],
-    "classification": "unclassified",
-    "confidence": 0.7,
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.95,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
@@ -896,8 +898,51 @@
           "name",
           "event_participation"
         ]
+      },
+      {
+        "key": "source-stopif-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-coffee-masacre-2026-vikendo",
+        "role": "event_participation",
+        "supports": [
+          "2026_concerts",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-black-bridge-fest-2026-bandzone",
+        "role": "event_participation",
+        "supports": [
+          "2026_concerts",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-blansko-punk-vol10-2026-vikendo",
+        "role": "event_participation",
+        "supports": [
+          "2026_concerts",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-punx-summer-x-2026-bandzone",
+        "role": "event_participation",
+        "supports": [
+          "2026_concerts",
+          "event_participation"
+        ]
       }
     ],
-    "notes": "Kapela je doložena jako účinkující v archivním záznamu Punk Fest 2025 v klubu OKO, Havlíčkův Brod, 14. 3. 2025. Samostatný profil, původ, město a žánr zatím nebyly ověřeny."
+    "notes": "Bandzone profil uvádí Stopif jako punk-hardcore z Brna. V roce 2026 je kapela uvedena v programech Black Bridge Fest (Hodonín), Punx & Summer vol. X (Český Krumlov), Coffee Masacre (Brno) a Blansko PUNK vol.10 (Blansko). U všech jde o programové uvedení; samostatné potvrzení odehrání nebylo zatím dohledáno."
   }
 ]
