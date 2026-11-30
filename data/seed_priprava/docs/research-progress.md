@@ -322,3 +322,14 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Rozšířena větev The Fialky 2026 o dvě další festivalová místa z oficiálního koncertního archivu: Camping Rybníky Opatovce a Staré koupaliště v Říčanech/Radošovicích. Obě místa mají samostatné záznamy; adresy a GPS zůstaly null, protože nebyly spolehlivě doloženy. | `venue_ca.json`, `venue_st.json`, `source_ca.json`, `source_st.json`, `index.json`, `status.json`, tento soubor | `282cbfba410c97c7cafd489852eef521ebf23f9e` | Deduplikovat a doplňovat kapely z line-upů Punkáči deťom a Starák Fest. |
+
+## Výzkumná větev Staré Pušky / Stará Puška (2026-11-30)
+
+- **Nová aktivní větev:** Staré Pušky a samostatný sólový projekt Stará Puška (Petr „Sydney“ Matěj). Tyto entity jsou oddělené.
+- **Staré Pušky:** oficiální profil potvrzuje vznik koncem roku 2010, členy Petr „Sydney“ Matěj, Martin „Bart“ Hájek, Stanislav Hanák a Zdeněk „Špony“ Šponar. Vazby na Degradaci, Proti směru a Naarden jsou výslovně uvedeny v oficiální historii.
+- **Stará Puška:** samostatný sólový projekt Sydneyho; oficiální web a Český rozhlas potvrzují, že jde o komornější podobu odvozenou od Starých pušek. Nezaměňovat názvy ani záznamy.
+- **Koncertní archiv:** Bandzone archiv Starých pušek má ročníkové odkazy 2010–2026; prohledán rok 2011 a otevřeny detaily koncertů. Objeveny další názvy kapel z různých samostatných akcí: Agata, Vaudeville, Thunderbirds, Nežfaleš, Neslyšící děti, FLZ, SPZ 06-05, Žblept, The Adicts, The Lulkers, Eddie and the Hot Rods, Uhol Dopadu, Stoners of Apocalypse, Fishface, The Kľemones, Kaktus, Zhoda Náhod, Zašitá Diera, The 77, Fight4Life, Divalence, One United, Zotrwačnosť, Sistem Erorr, TZB – To Zas Bude, SPS, Konflikt, Kohout plaší smrt, The Fialky, Muerti, Degradace a Cirguz. Část již v indexu existuje; další deduplikace a profily čekají.
+- **Staré pušky festival 2026:** městský přehled uvádí 10.–11. 7. 2026 na Hlučínském jezeře a jmenuje The Fialky, Houba, Bratislavské dievčatá, Volant, E!E, Daffy & The Rafters, Priak a Springless; stránka uvádí příklady, nikoli úplný line-up.
+- **Uložené entity:** band-starepusky, band-starapuska; zdroje source-starepusky-official-profile, source-starepusky-bandzone-concert-archive, source-starepusky-festival-2026-lineup, source-stara-puska-official-profile, source-stara-puska-cesky-rozhlas.
+- **Další krok:** projít všechny ročníky Bandzone 2010–2026 a přímé detaily koncertů; deduplikovat účinkující proti indexu; dohledat zejména Naarden, Proti směru a nově objevené CZ/SK kapely. Poté rozšířit jejich koncertní historii a fyzická místa až do hloubky 10 hran.
+- **Produkční import:** zakázán.
