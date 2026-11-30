@@ -1,0 +1,84 @@
+[
+  {
+    "type": "event",
+    "key": "event-proti-smeru-stamgasti-ruzomberok-2026-05-16",
+    "name": "Proti Směru a Štamgasti v Nové Korzo",
+    "event_type": "concert",
+    "date_from": "2026-05-16",
+    "date_to": "2026-05-16",
+    "time_start": "20:00",
+    "time_end": "23:55",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Ružomberok",
+    "city_id": null,
+    "venue_key": "venue-nove-korzo-ruzomberok",
+    "description": "Společný koncert Proti Směru a Štamgastů v klubu Nové Korzo.",
+    "official_url": null,
+    "organizer": "Ivo – Proti směru",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": "Panská 1",
+    "postal_code": "034 01",
+    "confidence": 0.97,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-protismeru",
+        "day": "2026-05-16",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-stamgasti",
+        "day": "2026-05-16",
+        "sort_order": 2,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-protismeru-stamgasti-2026",
+        "lineup": [
+          {
+            "name": "Proti Směru",
+            "day": "2026-05-16",
+            "sort_order": 1,
+            "band_key": "band-protismeru",
+            "participation_status": "listed"
+          },
+          {
+            "name": "Štamgasti",
+            "day": "2026-05-16",
+            "sort_order": 2,
+            "band_key": "band-stamgasti",
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-protismeru-stamgasti-2026",
+        "role": "bandzone_concert_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Bandzone uvádí konkrétní místo a adresu. Skutečné odehrání není samostatně potvrzeno; event_status zůstává unknown. Profil Štamgastů je pouze minimální, identita čeká na ověření.",
+    "status": "pending"
+  }
+]
