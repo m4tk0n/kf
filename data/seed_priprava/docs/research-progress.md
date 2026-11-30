@@ -196,3 +196,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | HT / Hoten Toten: doplněno město Žilina, SK, žánr punk-rock, vznik 1989 (zdrojový rozpor s Bandzone 1990 zachován), oficiální web, Facebook, e-mail, Bandzone, YouTube a profilový obrázek s logem. Připojeno 7 zdrojů; telefon a samostatný logo soubor nebyly nalezeny. | `band_ht.json`, `source_ht.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další: ověřit kapely DPH a Sitňan, potom ročníky 2002–2005. |
+
+
+| 2026-11-30 | DPH: identita rozlišena od DPH-DK z Dolného Kubína. Doložen vznik v létě 1997 v Nitře, žánr streetpunk/punk-rock, e-mail chrapundph@post.sk, Bandzone profil a historické sestavy. Aktuální zobrazení téhož Bandzone profilu uvádí Bratislavu, proto uloženo city=Nitra a current_city=Bratislava s poznámkou o rozdílu. Připojeno 6 zdrojů; web, Facebook, telefon a samostatné logo zůstaly null. | `band_dp.json`, `source_dp.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další: uložit koncert 27. 3. 2004 v Nitre (DPH, Rozpor, Degradace, Bulbulators) a identifikovat venue Santa Fé. |
