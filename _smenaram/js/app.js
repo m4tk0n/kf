@@ -340,14 +340,18 @@ async function renderRacesOverview() {
     container.textContent = 'Načítání…';
 
     try {
-        const events = await loadRaceEvents(`${year}-01-01`, `${year}-12-31`);
+        const today = new Date();
+        const todayDate = formatDate(today);
+        const [events, allUpcomingEvents] = await Promise.all([
+            loadRaceEvents(`${year}-01-01`, `${year}-12-31`),
+            loadRaceEvents(todayDate, '9999-12-31')
+        ]);
         if (year !== displayYear || !isRacesMode || document.getElementById('races-view')?.classList.contains('hidden')) return;
 
         container.replaceChildren();
 
-        const today = new Date();
         const todayUtc = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
-        const upcomingEvents = events.filter(event => event.datum_od >= formatDate(today))
+        const upcomingEvents = allUpcomingEvents.filter(event => event.datum_od >= todayDate)
             .sort((a, b) => a.datum_od.localeCompare(b.datum_od));
         if (nextEventInfo) {
             if (upcomingEvents.length) {
