@@ -773,13 +773,16 @@
     "id": "konflikt",
     "name": "KONFLIKT",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
       "src-konflikt-gigography",
       "src-konflikt-official"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "official_band_biography_and_contact",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkgen-2022-havlickuv-brod-07-01",
@@ -817,8 +820,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Šamorín",
+    "url": "https://www.konflikt.sk/",
     "phone": null
   },
   {
@@ -1617,13 +1620,18 @@
     "id": "rozpor",
     "name": "ROZPOR",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk",
+      "crust",
+      "oi"
+    ],
     "sources": [
       "src-punkgen-archive",
       "src-rozpor-gigography",
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-rozpor-official"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "official_band_website",
     "event_ids": [
       "punkgen-2024-veseli-02-02",
       "punkgen-2024-znojmo-02-03",
@@ -1652,8 +1660,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Bratislava",
+    "url": "https://www.rozpor.sk/",
     "phone": null
   },
   {
@@ -2905,9 +2913,10 @@
     ],
     "sources": [
       "src-punkaci-2024-goout",
-      "src-znouzectnost-bandzone-archive"
+      "src-znouzectnost-bandzone-archive",
+      "src-znouzectnost-regional-profile"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "regional_band_profile",
     "event_ids": [
       "punkaci-detom-2024",
       "sps-2025-08-23-slany",
@@ -2925,8 +2934,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Plzeň",
+    "url": "https://www.znouzectnost.cz/",
     "phone": null
   },
   {
@@ -3079,13 +3088,16 @@
     "name": "!V.V.Ú.",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "punk rock",
+      "ska"
     ],
     "sources": [
       "src-punkaci-2024-goout",
-      "src-vvu-bandzone-archive"
+      "src-vvu-bandzone-archive",
+      "src-vvu-official"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "official_band_biography",
     "event_ids": [
       "punkaci-detom-2024",
       "sps-2025-08-23-slany",
@@ -3124,7 +3136,7 @@
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://www.veveucka.cz/",
     "phone": null
   },
   {
@@ -4382,12 +4394,14 @@
     "name": "ZPUTNIK",
     "country_code": "CZ",
     "genres": [
-      "industrial punk"
+      "industrial punk",
+      "punk"
     ],
     "sources": [
-      "src-zputnik-bandzone-archive"
+      "src-zputnik-bandzone-archive",
+      "src-zputnik-official"
     ],
-    "verification": "Bandzone_band_archive",
+    "verification": "official_band_contact_and_booking",
     "event_ids": [
       "sps-2026-08-21-slany",
       "sps-2026-07-11-prysk",
@@ -4441,8 +4455,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://zputnik.cz/",
     "phone": null
   },
   {
