@@ -14278,5 +14278,204 @@
       "band_members"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-boost-plzen-hudba-profile",
+    "name": "Boost – profil Plzeňská hudba",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=8215",
+    "publisher": "Plzeňská hudba",
+    "source_type": "artist_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "city",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-curselife-plzen-hudba-profile",
+    "name": "Curselife – profil Plzeňská hudba",
+    "url": "https://www.plzenskahudba.cz/kapely.php?filter=noregion",
+    "publisher": "Plzeňská hudba",
+    "source_type": "artist_directory_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-thotal-plzen-hudba-profile",
+    "name": "Thotal – profil Plzeňská hudba",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=10128",
+    "publisher": "Plzeňská hudba",
+    "source_type": "artist_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "city",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-hyacinth-plzen-hudba-profile",
+    "name": "Hyacinth – profil Plzeňská hudba",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=9291",
+    "publisher": "Plzeňská hudba",
+    "source_type": "artist_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "city",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-kolmo-bandcamp-profile",
+    "name": "Kölmo – Bandcamp profil",
+    "url": "https://kolmo.bandcamp.com/",
+    "publisher": "Kölmo",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-kolmo-kabinetmuz-profile",
+    "name": "Kölmo – profil v programu Kabinetu Múz",
+    "url": "https://www.kabinetmuz.cz/program/2026-04-28-faze-can-host",
+    "publisher": "Kabinet Múz",
+    "source_type": "venue_artist_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-yi-bandzone-profile",
+    "name": "YI – profil Bandzone",
+    "url": "https://bandzone.cz/yi",
+    "publisher": "Bandzone / YI",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "city",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-last-encounter-goout-profile",
+    "name": "Last Encounter – profil GoOut",
+    "url": "https://goout.net/cs/last-encounter/pzfqvqg/",
+    "publisher": "GoOut",
+    "source_type": "artist_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_code",
+      "city",
+      "genres",
+      "band_history"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-incriminate-hapsy-profile",
+    "name": "Incriminate – koncertní profil s uvedením původu",
+    "url": "https://hapsy.co/e/fat-the",
+    "publisher": "Hapsy / původní událost Facebook",
+    "source_type": "event_artist_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "country_code",
+      "genres"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-hopes-boost-thotal-2026",
+    "name": "Boost / Curselife / Hopes / Thotal – program Divadla pod lampou 24. 1. 2026",
+    "url": "https://www.plzenskahudba.cz/mista.php?detail=15",
+    "publisher": "Plzeňská hudba",
+    "source_type": "venue_program_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "performers",
+      "venue",
+      "city",
+      "start_time"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-hopes-krang-yi-last-encounter-2026",
+    "name": "Hopes / Krang / YI / Last Encounter – Klubovník únor 2026",
+    "url": "https://klubovna.net/klubovnik-klubove-akce-za-unor-2026/",
+    "publisher": "Klubovna.net",
+    "source_type": "event_calendar_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "performers",
+      "venue",
+      "city"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-hopes-krang-kabinet-fullmoon-2026",
+    "name": "Hopes / Krang / Hyacinth / Incriminate / Kölmo / YI – report FullMoon",
+    "url": "https://www.fullmoonzine.cz/hopes-krang-hyacinth-incriminate-kolmo-yi-28-2-2026-kabinet-muz-brno/",
+    "publisher": "FullMoon Zine",
+    "source_type": "post_event_review",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "performers",
+      "venue",
+      "city",
+      "event_performed"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-hopes-krang-kabinet-darkzin-2026",
+    "name": "Hopes / Krang / Hyacinth / Incriminate / Kölmo / YI – archiv Darkzin",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/hopes-krang-kolmo-hyacinth-yi-incirimante-brno-2026/",
+    "publisher": "Darkzin",
+    "source_type": "event_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "performers",
+      "venue",
+      "city",
+      "start_time"
+    ],
+    "status": "verified"
   }
 ]
