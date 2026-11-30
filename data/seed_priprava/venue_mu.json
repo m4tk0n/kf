@@ -1,0 +1,44 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-music-bar-renda-roudnice",
+    "name": "Music Bar Renda",
+    "name_normalized": "musicbarrenda",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Roudnice nad Labem",
+    "city_id": null,
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.9,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-jak-postaru-tour-2022-2022-04-09-roudnice-nad-labem",
+        "role": "concert_location",
+        "supports": [
+          "name",
+          "city",
+          "concert_location"
+        ]
+      }
+    ],
+    "notes": "Bandzone detail koncertu Jak postaru tour dne 2022-04-09 uvádí tento název a město. Přesná adresa nebyla v detailu uvedena a zůstává null."
+  }
+]
