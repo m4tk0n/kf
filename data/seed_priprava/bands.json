@@ -10896,21 +10896,26 @@
     "id": "antinowhereleague",
     "name": "Anti-Nowhere League",
     "country_code": "GB",
-    "genres": [],
+    "genres": [
+      "punk rock",
+      "hardcore punk"
+    ],
     "sources": [
       "src-podparou-2024-lineup",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-anti-nowhere-league-official",
+      "src-anti-nowhere-league-allmusic"
     ],
-    "verification": "Name and country confirmed by the cited festival lineup archive. City, genres and official profile require separate verification.",
+    "verification": "Official history dates the band to 1980; AllMusic identifies its formation in Royal Tunbridge Wells, Kent, England and its British punk style.",
     "event_ids": [
       "punk-island-2008-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Royal Tunbridge Wells",
+    "url": "https://antinowhereleague.com/",
     "phone": null
   },
   {
@@ -11271,7 +11276,11 @@
     "id": "hetkoznapicsalodasok",
     "name": "Hétköznapi Csalódások",
     "country_code": "HU",
-    "genres": [],
+    "genres": [
+      "punk",
+      "punk rock",
+      "new wave"
+    ],
     "sources": [
       "src-podparou-2025-lineup",
       "src-punk-island-2004-metalopolis",
@@ -11286,9 +11295,11 @@
       "src-punk-island-2008-muzikus",
       "src-punk-island-2008-punkgen",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-hetkoznapicsalodasok-hunderground",
+      "src-hetkoznapicsalodasok-pecs"
     ],
-    "verification": "Name and country confirmed by the cited festival lineup archive. City, genres and official profile require separate verification.",
+    "verification": "Hunderground and Pécs Community Foundation identify Hétköznapi Csalódások as a Pécs punk band formed in 1990; profile gives punk, punk rock and new wave.",
     "event_ids": [
       "punk-island-2004-dobrohost",
       "punk-island-2005-dobrohost",
@@ -11298,8 +11309,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Pécs",
+    "url": "http://www.hetkoznapicsalodasok.hu/",
     "phone": null
   },
   {
@@ -15843,20 +15854,26 @@
   {
     "id": "regatta-69",
     "name": "REGATTA 69",
-    "country_code": null,
-    "genres": [],
+    "country_code": "US",
+    "genres": [
+      "ska",
+      "ska punk",
+      "reggae"
+    ],
     "sources": [
       "src-punk-island-2004-metalopolis",
-      "src-punk-island-2004-setlist"
+      "src-punk-island-2004-setlist",
+      "src-regatta-69-echomix",
+      "src-regatta-69-allmusic"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandleader's current official profile and AllMusic identify Regatta 69 as a US ska-punk band formed in 1988, shaped by Chapel Hill's scene and touring Europe. Metalopolis independently names Regatta 69 at Punk Island 2004, supporting the identity match.",
     "event_ids": [
       "punk-island-2004-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Chapel Hill",
+    "url": "https://www.echomixartists.net/regatta69/",
     "phone": null
   },
   {
@@ -16151,25 +16168,30 @@
   {
     "id": "street-spirit",
     "name": "STREET SPIRIT",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk'n'roll",
+      "post-punk",
+      "gothic punk"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-street-spirit-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone identifies Street Spirit as a Trnava band formed around 1999–2000, playing punk'n'roll with post-punk and gothic-punk influences.",
     "event_ids": [
       "punk-island-2005-dobrohost",
       "punk-island-2008-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Trnava",
+    "url": "https://bandzone.cz/streetspirit",
     "phone": null
   },
   {
@@ -16216,20 +16238,24 @@
     "id": "akela",
     "name": "AKELA",
     "country_code": "HU",
-    "genres": [],
+    "genres": [
+      "power metal",
+      "thrash metal"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-akela-metal-archives"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
+    "verification": "Metal Archives identifies Akela as a Hungarian power/thrash metal band from Budapest, formed in 1990. This is not a punk band despite its festival appearance.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Budapest",
+    "url": "https://www.metal-archives.com/bands/Akela/20628",
     "phone": null
   },
   {
@@ -16668,21 +16694,25 @@
   {
     "id": "imodium",
     "name": "IMODIUM",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "rock",
+      "post-grunge"
+    ],
     "sources": [
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist"
+      "src-punk-island-2006-setlist",
+      "src-imodium-supraphon"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Supraphon identifies Imodium as a Czech rock/post-grunge band formed in Broumov in 1999. This is not a punk band despite its festival appearance.",
     "event_ids": [
       "punk-island-2006-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Broumov",
+    "url": "https://www.supraphon.cz/umelci/2473",
     "phone": null
   },
   {
@@ -16708,21 +16738,25 @@
   {
     "id": "cadaveres",
     "name": "CADAVERES",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "hardcore",
+      "thrash metal"
+    ],
     "sources": [
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist"
+      "src-punk-island-2006-setlist",
+      "src-cadaveres-a38"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "A38 identifies Cadaveres as a Hungarian hardcore/thrash band formed after the split of Székesfehérvár's Cadaveres de Tortugas in 2005; exact city is the predecessor band's origin, so retained as city pending direct band-profile confirmation.",
     "event_ids": [
       "punk-island-2006-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Székesfehérvár",
+    "url": "https://www.a38.hu/en/artist/cadaveres",
     "phone": null
   },
   {
@@ -17108,20 +17142,25 @@
   {
     "id": "sham-69",
     "name": "SHAM 69",
-    "country_code": null,
-    "genres": [],
+    "country_code": "GB",
+    "genres": [
+      "punk",
+      "oi!"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-sham69-official",
+      "src-sham69-allmusic"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official biography dates Sham 69 to 1975; AllMusic identifies its origin in Hersham, Surrey and classifies it within Oi!/punk.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Hersham",
+    "url": "https://www.officialsham69.com/",
     "phone": null
   },
   {
@@ -17169,20 +17208,23 @@
   {
     "id": "fatal-error",
     "name": "FATAL ERROR",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-fatal-error-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone profile for Error (Holíč) states the group previously performed as Fatal Error and identifies it as a Slovak punk-rock band formed in 2004 in Holíč; 2007 festival listing is chronologically consistent.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Holíč",
+    "url": "https://bandzone.cz/errorholic",
     "phone": null
   },
   {
