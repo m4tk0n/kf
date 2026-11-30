@@ -68,3 +68,13 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - **HORY** – doplněno město Olomouc, žánry post-punk/punk/hardcore punk a oficiální Bandcamp s demem 2026.
 - **NIČITEĽ** – doplněno město Spišská Nová Ves, žánry crust/sludge/hardcore/blackened a oficiální Bandcamp; údaje o vzniku a sestavě ověřeny profilem Hradby Samoty a rozhovorem Radio Wave.
 - Všechny změny doplňují dosud prázdná pole; oba záznamy zůstávají `pending`.
+
+
+## Kompletní sestavy Brněnecfestu a Festu Pod Parou – 30. 11. 2026
+
+- Porovnány archivní sestavy Brněnecfestu 2022, 2023, 2024, 2025 a 2026 a Festu Pod Parou 2023, 2024 a 2025 s existujícím katalogem kapel.
+- Doplněno 57 nových kapelních profilů; 2 již existujících profilů získalo další vazby na festivalové zdroje.
+- U kapel, kde archiv uvádí stát původu, byl zapsán ISO2 kód. U ostatních zůstává země, město, žánry a URL nevyplněné do samostatného ověření.
+- Zrušená kapela Wisdom in Chains (Pod Parou 2024) nebyla přidána jako vystupující, protože byla před festivalem nahrazena Visacím zámkem.
+- Všechny nové záznamy zůstávají pending. Akce ani jejich vystoupení nebyly touto katalogovou vlnou automaticky zakládány; propojení na konkrétní ročníky bude ověřeno v navazujícím kroku.
+- Zdroje sestav: Darkzin archivy Brněnecfestu 2022–2026 a Pod Parou 2023–2024; oficiální program Pod Parou 2025.
