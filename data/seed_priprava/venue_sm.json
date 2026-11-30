@@ -24,7 +24,9 @@
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
-    "aliases": [],
+    "aliases": [
+      "Smer Klub 77"
+    ],
     "confidence": 0.97,
     "status": "pending",
     "matched_venue_id": null,
@@ -39,8 +41,18 @@
           "postal_code",
           "concert_location"
         ]
+      },
+      {
+        "key": "source-smer77-official-contact",
+        "role": "current_official_venue_identity",
+        "supports": [
+          "current_name",
+          "address",
+          "city",
+          "country"
+        ]
       }
     ],
-    "notes": "Bandzone detail koncertu Jak postaru tour dne 2022-03-12 uvádí tento název a město. Adresa je převzata z detailu koncertu."
+    "notes": "Bandzone detail koncertu Jak postaru tour dne 2022-03-12 uvádí tento název a město. Adresa je převzata z detailu koncertu. Aktuální oficiální název prostoru je Smer Klub 77; oficiální kontakt potvrzuje stejnou adresu Romualda Zaymusa 72/8. Historický název Smer Music Bar je zachován."
   }
 ]
