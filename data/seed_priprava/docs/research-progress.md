@@ -500,6 +500,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 ### Volant 2026 – třetí hrana přes koncertní archiv Dukly Vozovny
 
 - Z archivu Dukly Vozovny a přímých detailů akcí založeno 5 samostatných eventů: 23. 10. Žďárná (Dukla Vozovna, Panthenol); 24. 10. Blackout 2026 v KC Jitka (Tragedis, Punk Floid, Dukla Vozovna, Fast Food Orchestra); 11. 11. Praha Vagon (Dukla Vozovna, Počasí, Všechno Špatně); 21. 11. Petráveč (Bermudskej kvádr, Nukleární hovada, Dukla Vozovna); 28. 11. Vysoké Mýto M-klub (Dukla Vozovna, Pořádně Cáklej Tým).
-- Založeno 5 minimálních profilů účinkujících, které v seedu chyběly: Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým (6 profilů). Neověřené údaje zůstávají null / unclassified. Bermudskej kvádr, Tragedis a Punk Floid byly znovupoužity.
+- Založeno 6 minimálních profilů účinkujících, které v seedu chyběly: Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým (6 profilů). Neověřené údaje zůstávají null / unclassified. Bermudskej kvádr, Tragedis a Punk Floid byly znovupoužity.
 - Založena 4 místa: Restaurace Miláček (Žďárná 73), KC Jitka (Otín 104), Kulturní dům Petráveč (Petráveč 40) a M-klub (Litomyšlská 71, Vysoké Mýto). Vagon byl znovupoužit.
 - Další krok: pokračovat přes koncertní historii Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým; u prioritních CZ/SK punkových kapel dohledat další akce a úplné programy až do hloubky 10 hran.
