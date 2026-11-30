@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 158,
-    "events": 23,
-    "venues": 25,
-    "sources": 167
+    "bands": 159,
+    "events": 35,
+    "venues": 34,
+    "sources": 180
   },
   "open_tasks": [
     {
@@ -116,6 +116,12 @@
       "type": "band_concert_history_and_lineup",
       "status": "doing",
       "description": "Proti Směru: Bandzone eviduje 178 koncertních položek a ročníkové archivy 2007–2026. Uloženy tři samostatné záznamy 2026 (BOYS ARE BACK IN TOWN 9. 1.; Proti Směru a Štamgasti 16. 5.; Punkáči deťom 27.–29. 8.) a nový minimální profil Štamgastů. Pokračovat detailními koncerty 2007–2013, společnými akcemi s The Fialky (2008–2009) a turné Starých Pušek 2022; každou účast ověřovat a deduplikovat. Naarden bez samostatného profilu, dokud nebude ověřena identita."
+    },
+    {
+      "id": "PROTI-SMERU-JAK-POSTARU-2022",
+      "type": "tour_concert_history",
+      "status": "doing",
+      "description": "Uloženo 12 detailních zastávek turné Staré Pušky – JAK POSTARU TOUR / host Proti Směru v roce 2022. Všechny účasti jsou listed / event_status unknown. Ověřit skutečné odehrání, případně doplnit další účinkující a historii míst; poté pokračovat archivy Proti Směru 2007–2013 a The Fialky 2008–2009."
     }
   ]
 }
