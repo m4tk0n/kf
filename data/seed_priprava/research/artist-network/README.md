@@ -97,3 +97,19 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přidány zdroje k ročníkům 2002–2008 a obnovené sérii 2025–2027. Do katalogu kapel byla doplněna ZÓNA A a existující profily byly propojeny s příslušnými festivalovými akcemi.
 - Všechna data zůstávají `pending`; produkce nebyla změněna.
 - Otevřené úkoly: ověřit úplné line-upy 2002, 2003 a 2008; dohledat dobové plakáty a původní oficiální archiv festivalu; potvrdit přesné venue/adresu areálu Dobrohošť; rozšířit line-upy 2004–2006 z plakátů a fotografií; dohledat další účinkující a jejich koncertní síť do hloubky 10 hran.
+
+
+## Dohledání line-upů a místa – Punk Island 2002–2008 (30. 11. 2026)
+- Zpřesněn archiv `festivals/punk-island/events.json` podle dobových a nezávislých zdrojů.
+- 2002: oficiální koncertní archiv ZÓNY A potvrzuje 19. 7. 2002 „Punk Island vol. 1“ a spoluúčast Konfliktu a Auróry. Kompletní lineup ani časový program se nepodařilo dohledat.
+- 2003: Setlist.fm eviduje 18.–19. 7. a devět kapel rozdělených podle dnů; archiv Totálního nasazení potvrzuje 19. 7. a uvádí navíc Zónu A, N.V.Ú., Davovou psychózu, Horkýže slíže a Volant. Číslování jako vol. 2 je pravděpodobné z návaznosti ročníků 2002 vol. 1 a 2004 vol. 3, ale přímý plakát nebyl nalezen. Setlist.fm navíc chybně/rozporně označuje 2003 jako první festival – rozpor je ponechán v poznámce, neřešen odhadem.
+- 2004: report Metalopolis doplnil další skutečně popsané účinkující: Mladé rozlety, Pexeso, Lecsapunk a Taumaturgia; popisuje také vystoupení Zóny A, Hétköznapi Csalódások, Konfliktu, Slobodné Európy, Prosektury, S.P.S., HT, Regatta 69 a Speichelbroiss. Setlist.fm eviduje jen šest kapel, proto není považován za úplný lineup.
+- 2005: opraveno rozdělení programu na pátek 22. 7. a sobotu 23. 7. PUNKGEN a dobový Punk Portál zveřejňují podobné, ale ne zcela totožné sestavy. Obě verze jsou uloženy odděleně v `lineup_variants`; sjednocený seznam je jen souhrn názvů, nikoli definitivní pořadí ani definitivní denní program.
+- 2006: doplněn podrobný dvoudenní lineup z PUNKGEN. Setlist.fm potvrzuje menší výběr 17 kapel a rozdělení hlavních jmen mezi oba dny.
+- 2007: doplněn kompletní časový program 38 vystoupení z dobového Punk Portálu. Časy jsou uloženy po dnech v poli `performances`; páteční a sobotní lineup se neslévá.
+- 2008: PUNKGEN rozšiřuje lineup na 39 uvedených názvů. Cicušky nezávisle potvrzují svůj páteční slot 18. 7. 2008 ve 14:40 a označují ročník za poslední původní ročník. Časy ostatních kapel nejsou domýšleny.
+- Místo: Ticketportal 2007 popisuje areál jako umělý ostrov mezi starým a novým ramenem Dunaje, přibližně 7 km od Šamorína. Potvrzuje tím širší polohu festivalového areálu, nikoli přesnou adresu, parcelu ani GPS fotbalového hřiště. Adresa a souřadnice proto zůstávají prázdné.
+- Z line-upů 2002–2008 je evidováno 194 výskytů názvů účinkujících. V `bands.json` bylo nově založeno 99 pracovních profilů pro dosud neevidované účinkující; země a žánry zůstávají nevyplněné, pokud je nelze bezpečně určit. Každý profil je propojen s konkrétním festivalovým eventem a zdrojem.
+- Kontrola integrity po zápisu: 12 eventů v celé větvi (historické ročníky + obnovená série), žádné duplicitní event ID, žádné chybějící vazby na band/venue/source a žádné neplatné vazby Band–Event.
+- Všechna nová a doplněná data zůstávají `pending`; produkce nebyla změněna.
+- Další úkoly: dohledat plakát/kompletní lineup 2002, původní oficiální archiv festivalu a přesnou polohu hřiště; ověřit identitu a původ 99 nově evidovaných účinkujících; prozkoumat jejich další CZ/SK koncerty podle priority a pokračovat rekurzí do hloubky 10 hran.
