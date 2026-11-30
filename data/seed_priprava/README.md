@@ -21,7 +21,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1 345 akcí, 137 kapel, 85 míst, 20 turné a 339 zdrojů.
+- 1 345 akcí, 137 kapel, 85 míst, 20 turné a 340 zdrojů.
 - PUNKROCK ON THE ROAD – TOUR 2026 je samostatný nadřazený záznam s 12 zastávkami od 14. 2. do 17. 4. 2026 a čtyřmi propojenými kapelami.
 - Punkrock X-MAS 2026 je nadřazený záznam se dvěma zastávkami: Jablonec nad Nisou a Praha.
 - Ať je na co vzpomínat tour 2026 propojuje sedm doložených zastávek VISION DAYS od 27. 11. do 19. 12.
