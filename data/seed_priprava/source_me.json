@@ -79,5 +79,63 @@
       "zrušená/pozastavená provozovna"
     ],
     "notes": "Firemní katalog uvádí Metroclub jako zrušenou/pozastavenou provozovnu na Námestí Sv. Juraja 1."
+  },
+  {
+    "type": "source",
+    "key": "source-melodka-official-current-profile",
+    "title": "Melodka – oficiální web a aktuální program",
+    "url": "https://melodka.cz/aktuality/",
+    "domain": "melodka.cz",
+    "source_type": "official_venue_website",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.97,
+    "supports": [
+      "Melodka",
+      "Brno",
+      "aktuální program",
+      "11. 12. 2026 Vision Days, Driák, E!E",
+      "adresa Pisárecká 525/7a"
+    ],
+    "notes": "Oficiální web uvádí současný program a adresu Pisárecká 525/7a."
+  },
+  {
+    "type": "source",
+    "key": "source-melodka-darkzin-profile",
+    "title": "Melodka – historie a adresy",
+    "url": "https://www.darkzin.cz/kluby-cesko/melodka/",
+    "domain": "darkzin.cz",
+    "source_type": "venue_database",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.97,
+    "supports": [
+      "Melodka",
+      "Brno",
+      "současná adresa Pisárecká 270/9",
+      "historická adresa Kounicova do konce 2023",
+      "Palackého třída do listopadu 2025"
+    ],
+    "notes": "Databáze uvádí současnou adresu Pisárecká 270/9 a starší působiště Kounicova a Palackého třída; současná adresa se rozchází s oficiálním webem."
+  },
+  {
+    "type": "source",
+    "key": "source-melodka-historical-address",
+    "title": "Melodka – historické obchodní podmínky",
+    "url": "https://www.melodka.cz/download/Vseobecne_obchodni_podminky_klubu_Melodka.pdf",
+    "domain": "melodka.cz",
+    "source_type": "official_venue_document",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.97,
+    "supports": [
+      "historické místo Melodka",
+      "Kounicova 20",
+      "Brno"
+    ],
+    "notes": "Oficiální PDF obchodních podmínek uvádí Melodku v budově na adrese Kounicova 20, Brno."
   }
 ]
