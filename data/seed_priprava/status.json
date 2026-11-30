@@ -97,7 +97,8 @@
     "2026-11-30: třetí ověřovací vlna doplnila adresy a GPS u 3 dalších míst. Zbývající místa bez adresy nemají dosud spolehlivě dohledanou přesnou polohu.",
     "2026-11-30: doplněna poloha Kravínu Chválkov a Amfiteátru Jihlava; opraven překlep v názvu města Chrášťany.",
     "2026-11-30: doplněna ověřená adresa Koľaje 22, Klubu Sadov a fotbalového hřiště Prysk; u motosrazu Strašice a areálu Zelesa doplněny ověřené GPS polohy bez vymyšlené poštovní adresy.",
-    "2026-11-30: doplněny adresy Koľaje 22, Klubu Sadov, fotbalového hřiště Prysk a výletiště Mostiště."
+    "2026-11-30: doplněny adresy Koľaje 22, Klubu Sadov, fotbalového hřiště Prysk a výletiště Mostiště.",
+    "2026-11-30: instalační SQL seed 70–74 byl znovu vygenerován ze všech aktuálních JSON souborů (2018 záznamů: 1345 akcí, 137 kapel, 130 míst, 386 zdrojů, 20 turné). Payload se ukládá přes MySQL FROM_BASE64() v UTF-8; SQL a JSON mají shodné počty."
   ],
   "seed_status": "pending",
   "seed_integrity": {
@@ -130,15 +131,16 @@
       "counts": {
         "events": 1345,
         "bands": 137,
-        "venues": 91,
-        "sources": 346,
+        "venues": 130,
+        "sources": 386,
         "tours": 20
       },
-      "total": 1939,
+      "total": 2018,
       "allPending": true,
       "payloadColumn": "pending.payload",
+      "payloadEncoding": "MySQL FROM_BASE64 UTF-8",
       "importMode": "installer_seed_only",
-      "needs_regeneration": true
+      "needs_regeneration": false
     },
     "venues_with_address": 126,
     "venues_without_address": [
