@@ -344,3 +344,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Nová místa: Bowling Bar Chmelnice (Příbram), Parlament Club (Plzeň), AUTO DA FÉ music pub (Kladno), Habeš Club (Strakonice) a Rockle Klub (České Budějovice). Adresy jsou doplněny pouze tam, kde je podporuje zdroj; Habeš Club zůstává bez adresy.
 - U každé zastávky je zapsán čas začátku a konce, line-up a vazba na tour. Zdrojem koncertních údajů je archiv kapely na Bandzone; adresy míst mají samostatné zdroje.
 - Zastávky jsou zatím pouze v rekurzivním výzkumném archivu. Kontrola centrálního `events.json` a deduplikace zůstávají otevřené; produkce nebyla změněna.
+
+- Kontrola druhé desetice: 10/10 event ID unikátních v novém výzkumném souboru; všechna ID kapel, míst, zdrojů a turné existují. Obě turné mají přesně 5 zastávek; zpětné vazby jsou zapsány v profilech kapel a míst.
+- Pracovní katalogy po druhé desítce: 800 kapel, 693 míst, 22 turné a 880 zdrojů. Centrální `events.json` nebyl změněn; před sloučením zůstává povinná kontrola duplicit.
+- Další rekurzivní fronta: koncertní archiv Zaseklý stroje (včetně dalších akcí s SPS a dalších kapel), koncertní archiv Zbytkáče (včetně 24. 6. 2023 s Evakuačním výtahem a Soukromey pozemek), poté samostatné archivy Stále nič, Stamp Out System a Flaška visočini. Zatím jde o kandidátní stopy pro další ověření, nikoli nové event zápisy.
