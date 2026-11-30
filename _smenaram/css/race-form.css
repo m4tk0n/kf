@@ -73,7 +73,8 @@
 }
 
 .race-form-actions {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 7px;
     margin-top: 6px;
 }
