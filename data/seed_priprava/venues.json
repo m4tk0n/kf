@@ -240,14 +240,16 @@
       "src-punkgen-archive",
       "src-venue-mir-address",
       "src-sps-darkzin-venue-archive",
-      "src-venue-klub-mir-official"
+      "src-venue-klub-mir-official",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "address_and_coordinates_confirmed",
     "event_ids": [
       "punkgen-2026-uherske-hradiste-04-02",
       "houba-2026-04-24-uherske-hradiste",
       "sps-2025-10-04-uherske-hradiste",
-      "sps-2024-12-14-uherske-hradiste"
+      "sps-2024-12-14-uherske-hradiste",
+      "punkfloid-2005-12-17-uherske-hradiste-mir"
     ],
     "status": "pending",
     "gps": null,
@@ -795,7 +797,8 @@
       "src-venue-modra-vopice",
       "src-sps-darkzin-venue-archive",
       "src-venue-modra-vopice-official",
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "address_confirmed",
     "event_ids": [
@@ -808,7 +811,9 @@
       "vvu-2025-04-25-praha",
       "vvu-2025-09-13-praha",
       "sps-2025-06-19-praha",
-      "punkfloid-2002-11-21-praha-modra-vopice"
+      "punkfloid-2002-11-21-praha-modra-vopice",
+      "punkfloid-2005-04-01-praha-modra-vopice",
+      "punkfloid-2005-04-09-praha-modra-vopice"
     ],
     "status": "pending",
     "gps": null,
@@ -4120,12 +4125,14 @@
     "coordinates": null,
     "source_ids": [
       "src-punkfloid-archive-2001",
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2001-04-07-hradec-kralove-el-diablo",
-      "punkfloid-2002-01-18-hradec-kralove-el-diablo"
+      "punkfloid-2002-01-18-hradec-kralove-el-diablo",
+      "punkfloid-2005-10-22-hradec-kralove-el-diablo"
     ],
     "status": "pending",
     "gps": null,
@@ -4420,13 +4427,15 @@
     "source_ids": [
       "src-punkfloid-archive-2002",
       "src-punkfloid-archive-2003",
-      "src-punkfloid-archive-2004"
+      "src-punkfloid-archive-2004",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2002-05-05-sumperk-majales",
       "punkfloid-2003-05-04-sumperk-majales",
-      "punkfloid-2004-05-26-sumperk-majales"
+      "punkfloid-2004-05-26-sumperk-majales",
+      "punkfloid-2005-05-04-sumperk-majales"
     ],
     "status": "pending",
     "gps": null,
@@ -4442,13 +4451,15 @@
     "coordinates": null,
     "source_ids": [
       "src-punkfloid-archive-2002",
-      "src-punkfloid-archive-2003"
+      "src-punkfloid-archive-2003",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2002-05-11-helvikovice-statek-u-krtka",
       "punkfloid-2002-08-31-helvikovice-statek-u-krtka",
-      "punkfloid-2003-03-29-helvikovice-statek-u-krtka"
+      "punkfloid-2003-03-29-helvikovice-statek-u-krtka",
+      "punkfloid-2005-07-30-helvikovice-statek-u-krtka"
     ],
     "status": "pending",
     "gps": null,
@@ -4578,12 +4589,14 @@
     "coordinates": null,
     "source_ids": [
       "src-punkfloid-archive-2002",
-      "src-punkfloid-archive-2004"
+      "src-punkfloid-archive-2004",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2002-09-27-pardubice-ponorka",
-      "punkfloid-2004-06-30-pardubice-ponorka"
+      "punkfloid-2004-06-30-pardubice-ponorka",
+      "punkfloid-2005-09-03-pardubice-ponorka"
     ],
     "status": "pending",
     "gps": null,
@@ -4894,11 +4907,13 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2004"
+      "src-punkfloid-archive-2004",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2004-05-22-zabreh-rafafest"
+      "punkfloid-2004-05-22-zabreh-rafafest",
+      "punkfloid-2005-09-10-zabreh-rafafest"
     ],
     "status": "pending",
     "gps": null,
@@ -5084,11 +5099,13 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2004"
+      "src-punkfloid-archive-2004",
+      "src-punkfloid-archive-2005"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2004-08-27-slany-rock-na-valniku"
+      "punkfloid-2004-08-27-slany-rock-na-valniku",
+      "punkfloid-2005-08-27-slany-rock-na-valniku"
     ],
     "status": "pending",
     "gps": null,
@@ -5203,6 +5220,463 @@
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2004-12-11-havlickuv-brod-vagon-punkovy-rej-c-3"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "apetit-music-club-olomouc-historical",
+    "name": "Apetit Music Club",
+    "city": "Olomouc",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-02-25-olomouc-apetit-music-club"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "pub-ostroga-zory-historical",
+    "name": "Pub Ostroga",
+    "city": "Zory",
+    "country_code": "PL",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-03-05-zory-pub-ostroga"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "maka-bar-logo-ricany-u-prahy-historical",
+    "name": "Maka bar (Logo)",
+    "city": "Říčany u Prahy",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-03-26-ricany-u-prahy-maka-bar-logo"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "marea-neagra-znojmo-historical",
+    "name": "Marea Neagra",
+    "city": "Znojmo",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-04-23-znojmo-marea-neagra"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "chvalecska-noc-chvalec-u-trutnova-historical",
+    "name": "Chvalečská noc",
+    "city": "Chvaleč u Trutnova",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-05-14-chvalec-u-trutnova-chvalecska-noc"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "amc-byvaly-s-klub-olomouc-historical",
+    "name": "AMC (bývalý S-klub)",
+    "city": "Olomouc",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-05-17-olomouc-amc-byvaly-s-klub"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "za-vraty-vtelno-u-mostu-historical",
+    "name": "Za vraty",
+    "city": "Vtelno u Mostu",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-05-21-vtelno-u-mostu-za-vraty"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "kc-skrychov-skrychov-u-oparan-historical",
+    "name": "KC Skrýchov",
+    "city": "Skrýchov u Opařan",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-06-04-skrychov-u-oparan-kc-skrychov",
+      "punkfloid-2005-09-24-skrychov-u-oparan-kc-skrychov"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "vitani-leta-zabreh-lupene-historical",
+    "name": "Vítání léta",
+    "city": "Zábřeh-Lupěné",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-06-18-zabreh-lupene-vitani-leta"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "zelenej-zakal-fest-kralupy-nad-vltavou-historical",
+    "name": "Zelenej zákal fest",
+    "city": "Kralupy nad Vltavou",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-06-25-kralupy-nad-vltavou-zelenej-zakal-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "mlejn-praha-historical",
+    "name": "Mlejn",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-06-25-praha-mlejn"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "brnenec-fest-brnenec-u-svitav-historical",
+    "name": "Brněnec Fest",
+    "city": "Brněnec u Svitav",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-07-02-brnenec-u-svitav-brnenec-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "mighty-sounds-olsi-u-tabora-historical",
+    "name": "Mighty Sounds",
+    "city": "Olší u Tábora",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-07-08-olsi-u-tabora-mighty-sounds"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "h-club-sumperk-historical",
+    "name": "H-Club",
+    "city": "Šumperk",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-08-05-sumperk-h-club"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "antifest-svojsice-historical",
+    "name": "Antifest",
+    "city": "Svojšice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-08-07-svojsice-antifest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "kulturni-dum-lostice-historical",
+    "name": "Kulturní dům",
+    "city": "Loštice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-10-07-lostice-kulturni-dum"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "amc-olomouc-historical",
+    "name": "AMC",
+    "city": "Olomouc",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-11-01-olomouc-amc"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "modra-vopice-10-let-mhd-praha-historical",
+    "name": "Modrá Vopice – 10 let MHD",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-11-04-praha-modra-vopice-10-let-mhd"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "kulturni-dum-zabreh-historical",
+    "name": "Kulturní dům",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-11-11-zabreh-kulturni-dum"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "k-centrum-sumperk-historical",
+    "name": "K-Centrum",
+    "city": "Šumperk",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-11-26-sumperk-k-centrum"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "kulturni-dum-trampled-boot-fest-no-4-velka-bites-historical",
+    "name": "Kulturní dům – Trampled Boot Fest No.4",
+    "city": "Velká Bíteš",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-12-02-velka-bites-kulturni-dum-trampled-boot-fest-no-4"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "moto-rock-bar-hodonin-historical",
+    "name": "Moto Rock Bar",
+    "city": "Hodonín",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-12-09-hodonin-moto-rock-bar"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "roxor-havlickuv-brod-historical",
+    "name": "Roxor",
+    "city": "Havlíčkův Brod",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-12-10-havlickuv-brod-roxor"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "g-klub-sumperk-historical",
+    "name": "G-Klub",
+    "city": "Šumperk",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2005"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2005-12-10-sumperk-g-klub"
     ],
     "status": "pending",
     "gps": null,
