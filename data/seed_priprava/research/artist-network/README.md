@@ -392,3 +392,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - U každé nové akce je uložen dostupný celý program a denní rozdělení, pokud je zdroj uvádí. U Číro Festu je lineup výslovně neúplný („a další“). Nové účinkující se deduplikují proti `bands.json`; neověřené profily zůstávají pending/unclassified.
 - Znovu použito místo Zkušebna Art Club ve Frýdku-Místku a Modrá Vopice v Praze; doplněna nová pracovní místa Hospoda Brouk, Bajkazyl Hradec Králové, Výletiště u Zrzávky a F O S GEN Ostrava. U venkovního koncertu V.T. Marvin není založeno falešné venue – zdroj popisuje místo jen jako bývalý kemp u restaurace Železná Panna.
 - Všechna nová data zůstávají `pending`; koncertní kalendář produkce ani centrální event seed nebyly měněny. Otevřené ověření: skutečné odehrání ohlášených akcí, oficiální profily nově nalezených kapel, přesná identita ostravského prostoru F O S GEN a případné další zastávky zimního turné.
+
+
+## Rekurzivní pokračování přes Antistress a Interpunkce (30. 11. 2026)
+- Z line-upů akcí Fosgenu byly vybrány dvě další prioritní české punkové kapely: Antistress (Praha, punk rock) a INTERPUNKCE (Praha, hardcore punk). Jejich historie byla rozšířena v samostatných souborech `bands/antistress/events-2025-2026.json` a `bands/interpunkce/events-2025-2026-followup.json`.
+- Antistress: doplněny 3 koncertní uzly – Moskyto Domažlice 3. 5. 2025 (odehraný záznam s kompletní čtveřicí), SPOTS – 30 let na Krenovce 28. 11. 2025 a E!E + Antistress ve Vagonu 20. 3. 2026. Existující Fosgen tour 15. 11. 2025 zůstává propojena v původním archivu, bez duplikace.
+- Interpunkce: doplněny 4 nové uzly – SPOTS na Krenovce 28. 11. 2025, SEKEC SYPEC MAZEC v Boskovicích 29. 5. 2026, 17 let Azylu v Liberci 29. 8. 2026 a Hardcore Night v Kolíně 28. 11. 2026. Starší koncerty PUNKGEN již propojené v katalogu nebyly duplikovány.
+- Line-upy byly rozšířeny o další účinkující a jejich pracovní profily; existující kapely a místa byla znovu použita. Nová místa: Usedlost Krenovka, Prostor Boskovice, Azyl Pivní Bar a BAR Pod Hodinama.
+- Všechny nové uzly zůstávají pending; oznámený program se nepovažuje automaticky za důkaz odehrání. Produkce ani centrální event seed nebyly měněny.
