@@ -35,7 +35,8 @@
     "The Fialky: založen samostatný archiv 41 koncertů 2025 a inventář 41 míst; ověřen vznik v únoru 2000.",
     "Sjednocena datová pole napříč existujícími seed JSON soubory: kapely mají city/url/phone; místa name/city/country_code/address/gps/phone/url; akce url/phone. Nezjištěné hodnoty jsou null. Doplněna dokumentace schématu.",
     "E!E 2025: doplněny a ověřeny adresy, weby a telefony míst Futurum Music Bar, mcFABRIKA, Barrák Music Club, Divadlo Pod čarou a Vagon; GPS zůstává null do ověření přesné polohy.",
-    "E!E 2025: doplněny a ověřeny adresy, URL a telefony KNAK Teplice, Na Rampě Mariánské Lázně, Kotelna Litomyšl, Bastion No.35 Jaroměř, Zkušebna Art Club Frýdek-Místek, Divadlo Pod lampou Plzeň a KC Falcon Klatovy. U Kotelny a Bastionu doplněny GPS podle zveřejněných souřadnic; Falcon má poznámku o dočasném uzavření v roce 2026."
+    "E!E 2025: doplněny a ověřeny adresy, URL a telefony KNAK Teplice, Na Rampě Mariánské Lázně, Kotelna Litomyšl, Bastion No.35 Jaroměř, Zkušebna Art Club Frýdek-Místek, Divadlo Pod lampou Plzeň a KC Falcon Klatovy. U Kotelny a Bastionu doplněny GPS podle zveřejněných souřadnic; Falcon má poznámku o dočasném uzavření v roce 2026.",
+    "E!E: profil doplněn o oficiální web a telefon manažera z oficiální kontaktní stránky. E!E 2025: doplněna adresa, GPS a web Sibiře Brno; adresa, telefon a Facebook Lucky Pery; adresa, telefon a Facebook Hospody Pod Kopcem; adresa, telefon a web Letního kina Strakonice."
   ],
   "counts": {
     "events_2026": 57,
@@ -61,7 +62,7 @@
     "the_fialky_events_2025": 41,
     "the_fialky_venues_2025": 41
   },
-  "current_position": "Pokračovat v ověřování zbývajících míst E!E 2025. Prioritně Sibiř Brno, MC Fabrika/Vagon/Barrák/Futurum již doplněny; dále Hospoda pod Kopcem, Lucky Perry, letní areály a další neurčitá místa. Následně E!E 2026 a Driák 2026; event URL/phone pouze ze samostatných pořadatelských zdrojů.",
+  "current_position": "Pokračovat v ověřování zbývajících míst E!E 2025 a 2026; poté Driák 2026. U již ověřených míst doplnit GPS jen z přesných souřadnic konkrétní provozovny. Event URL/phone dohledávat pouze pro samostatné stránky akce nebo kontakty pořadatele.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
@@ -78,7 +79,8 @@
     "GPS souřadnice zatím nejsou plošně dohledány a musí se ověřovat pro konkrétní fyzické adresy.",
     "URL a telefon u jednotlivých akcí se doplní pouze tam, kde existuje samostatná stránka akce nebo ověřený kontakt pořadatele.",
     "E!E 2025: u pěti míst doplněny kontakty a adresy; GPS souřadnice zatím nejsou ověřeny. Telefon MC Fabrika je převzat z profilu Bandzone, oficiální web telefon na kontaktní stránce nezobrazuje.",
-    "E!E 2025: Sibiř Brno zůstává bez ověřené adresy, telefonu a URL; další obecně pojmenovaná místa (město/areál) vyžadují identifikaci konkrétní lokality."
+    "E!E 2025: Sibiř Brno zůstává bez ověřené adresy, telefonu a URL; další obecně pojmenovaná místa (město/areál) vyžadují identifikaci konkrétní lokality.",
+    "Hospoda Pod Kopcem v Plzni-Božkov: v září 2026 byla podle zprávy médií uzavřena inspekcí; evidovat jako stav provozu k danému období, neplést s historií koncertu v roce 2025."
   ],
   "next_band_queue": [
     "Driák",
