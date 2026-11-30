@@ -78,12 +78,22 @@
     ],
     "lineup_completeness": "named_co_performers_only",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-price-tragedis-punkfloid-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": null,
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 380,
+          "note": "předprodej"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-03-21-trencin-klub-luc",
@@ -636,12 +646,22 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-ee-concerts-2025",
-      "src-driak-event-kravin"
+      "src-driak-event-kravin",
+      "src-driak-price-kravin-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.festiky.cz/kravin-fest-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 850,
+          "note": "předprodej"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-07-31-hostinne-hostinne",
@@ -921,13 +941,27 @@
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-sklub"
+      "src-driak-venue-sklub",
+      "src-driak-price-olomouc-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-10-02-olomouc",
     "url": null,
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 280,
+          "note": "předprodej"
+        },
+        {
+          "amount": 320,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-10-09-usti-nad-labem-narodni-dum-usti-nad-labem",
@@ -952,13 +986,27 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-ee-concerts-2026",
-      "src-driak-event-usti"
+      "src-driak-event-usti",
+      "src-driak-price-usti-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-10-09-usti-nad-labem",
     "url": "https://www.darkzin.cz/archiv-probehlych-akci/vision-days-e-e-driak-usti-nad-labem-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "předprodej"
+        },
+        {
+          "amount": 420,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-10-10-praha-modra-vopice",
@@ -988,13 +1036,27 @@
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-event-punkdistrofest"
+      "src-driak-event-punkdistrofest",
+      "src-driak-price-punkdistrofest-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://goout.net/cs/punkdistrofest-vol-ii/szrvciy/",
     "phone": null,
-    "event_start_time": "13:00"
+    "event_start_time": "13:00",
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 490,
+          "note": "předprodej"
+        },
+        {
+          "amount": 590,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-10-16-vimperk-hotel-zlata-hvezda-vimperk",
@@ -1080,13 +1142,27 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-ee-concerts-2026",
-      "src-driak-event-kolin-nov"
+      "src-driak-event-kolin-nov",
+      "src-driak-price-kolin-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-11-07-kolin",
     "url": "https://www.darkzin.cz/archiv-probehlych-akci/vision-days-e-e-driak-kolin-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "předprodej"
+        },
+        {
+          "amount": 400,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-11-13-bratislava-zalar",
@@ -1173,7 +1249,8 @@
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-event-rakovnik"
+      "src-driak-event-rakovnik",
+      "src-driak-price-rakovnik-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
@@ -1183,7 +1260,20 @@
     "event_start_time": "20:30",
     "verification_notes": [
       "Rozpor v identifikaci místa: oficiální event stránka GoOut a popis pořadatele uvádějí Dům osvěty, zatímco archiv Darkzin a Ticketportal v přehledu místa uvádějí Multižánrový Klub Živák. Do potvrzení pořadatelem zachovat jako otevřený rozpor."
-    ]
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 280,
+          "note": "předprodej"
+        },
+        {
+          "amount": 350,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-11-28-vrchlabi-viki-music-bar",
@@ -1204,12 +1294,22 @@
     ],
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-event-vrchlabi-nov"
+      "src-driak-event-vrchlabi-nov",
+      "src-driak-price-vrchlabi-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.darkzin.cz/archiv-probehlych-akci/totalni-nasazeni-driak-vrchlabi-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 400,
+          "note": null
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-12-04-zilina-smer-klub-77",
@@ -1230,12 +1330,26 @@
     ],
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-event-zilina-dec"
+      "src-driak-event-zilina-dec",
+      "src-driak-price-zilina-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": true,
     "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-zilina-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "EUR",
+      "tiers": [
+        {
+          "amount": 12,
+          "note": "předprodej"
+        },
+        {
+          "amount": 15,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-12-11-brno-melodka",
@@ -1258,12 +1372,26 @@
     ],
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-event-brno-dec"
+      "src-driak-event-brno-dec",
+      "src-driak-price-brno-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-e-e-driak-brno-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "předprodej"
+        },
+        {
+          "amount": 420,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-12-12-liberec-bunkr-club",
@@ -1284,12 +1412,26 @@
     ],
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-event-liberec-dec"
+      "src-driak-event-liberec-dec",
+      "src-driak-price-liberec-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-liberec-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 300,
+          "note": "předprodej"
+        },
+        {
+          "amount": 350,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-12-18-frydek-mistek-zkusebna-art-club",
@@ -1310,12 +1452,26 @@
     ],
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-event-fm-dec"
+      "src-driak-event-fm-dec",
+      "src-driak-price-frydek-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-frydek-mistek-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 300,
+          "note": "předprodej"
+        },
+        {
+          "amount": 350,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-12-19-plzen-divadlo-pod-lampou",
@@ -1336,11 +1492,25 @@
     ],
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-event-plzen-dec"
+      "src-driak-event-plzen-dec",
+      "src-driak-price-plzen-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-plzen-2026/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 300,
+          "note": "předprodej"
+        },
+        {
+          "amount": 350,
+          "note": "na místě"
+        }
+      ]
+    }
   }
 ]
