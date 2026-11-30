@@ -8,24 +8,24 @@
     "country_code": "CZ",
     "city": "Police nad Metují",
     "city_id": null,
-    "address": null,
-    "postal_code": null,
+    "address": "Masarykovo náměstí 75",
+    "postal_code": "549 54",
     "latitude": null,
     "longitude": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "website": "https://www.pellyhodomy.cz/",
+    "website_domain": "pellyhodomy.cz",
+    "website_verification_status": "verified",
     "website_verified_at": null,
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "phone": null,
-    "email": null,
+    "phone": "+420 491 421 346",
+    "email": "info@pellyhodomy.cz",
     "logo_url": null,
     "instagram_url": null,
-    "description": null,
-    "operator": null,
-    "venue_type": "hudební klub / kulturní prostor",
+    "description": "Centrum kultury, vzdělávání a sportu města Police nad Metují; kulturní a společenský prostor.",
+    "operator": "Město Police nad Metují",
+    "venue_type": "centrum kultury",
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
@@ -43,8 +43,30 @@
           "country",
           "event_location"
         ]
+      },
+      {
+        "key": "source-venue-pellyho-domy",
+        "role": "official_venue_identity_and_contact",
+        "supports": [
+          "name",
+          "address",
+          "postal_code",
+          "website",
+          "phone",
+          "email",
+          "venue_type"
+        ]
+      },
+      {
+        "key": "source-venue-pellyho-domy-city",
+        "role": "municipal_venue_profile",
+        "supports": [
+          "operator",
+          "address",
+          "postal_code"
+        ]
       }
     ],
-    "notes": "Oficiální detail Houby potvrzuje Pellyho domy jako místo akce 30. 3. 2024. Adresa nebyla v tomto výzkumném průchodu ověřena."
+    "notes": "Adresa a kontakty ověřeny oficiálním webem a městem. Historická akce Houba/Volant Tour '24 dne 30. 3. 2024 potvrzuje koncertní využití."
   }
 ]
