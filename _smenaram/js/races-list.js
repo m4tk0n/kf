@@ -70,7 +70,7 @@ async function renderRacesOverview() {
             item.className = `race-event race-event-${event.typ}`;
             item.tabIndex = 0;
             item.setAttribute('role', 'button');
-            item.addEventListener('click', () => window.openRaceDetails?.(event));
+            item.addEventListener('click', () => window.openRaceDetails(event));
             item.addEventListener('keydown', keyEvent => {
                 if (keyEvent.key === 'Enter' || keyEvent.key === ' ') {
                     keyEvent.preventDefault();
