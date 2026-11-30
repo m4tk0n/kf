@@ -176,3 +176,14 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - 7. 11. 2026 Košice, Collosseum: Benefit pre VLKa – Causa Motiva, My o Vlkoch, Dimenzia X. Program potvrzuje PUNKGEN a detail akce Corobime.sk.
 - Propojeny existující profily POSTEA, ASO-NAGA, Zločin, DF, Dimenzia X, Barackca, Causa Motiva a My o Vlkoch. M.D.C. zůstává pouze oznámeným zahraničním účinkujícím bez samostatného rozvoje.
 - Všechny čtyři event IDs byly před zápisem porovnány s existujícími vazbami; nové záznamy zůstávají pending a produkce nebyla změněna.
+
+
+## Další rekurze – My o Vlkoch (2026-11-30)
+- Z větví Dimenzia X a Causa Motiva pokračováno přes MY O VLKOCH. Zapsáno 5 nových koncertních uzlů v `bands/my-o-vlkoch/events-2026.json`.
+- 17. 4. Bratislava – garáže pod Prístavným mostom: Godot Youth, My o Vlkoch, Pipesh, PLESEŇ.
+- 29. 5. Prešov – 263 Klub: My o Vlkoch, UCHAFU, Causa Motiva; PUNKGEN a Hapsy uvádějí začátek 20:00.
+- 5. 6. Banská Bystrica – Bosorka: Nabosoposkle, My o Vlkoch, Tvoi Postoi, xCHARLESDeLONGEx.
+- 6. 6. Olomouc – SF Mini: My o Vlkoch, Tvoi Postoi, Nabosoposkle, Mekenzy.
+- 11. 9. Košice-Kavečany – Chata Hrešná: FÄT, The Pau, Incriminate, My o Vlkoch, Causa Motiva.
+- Propojeny existující profily všech jednoznačně identifikovaných kapel. xCHARLESDeLONGEx a FÄT zůstávají v oznámeném line-upu bez automatického spárování profilu.
+- Všechna data zůstávají pending; produkce nebyla změněna.
