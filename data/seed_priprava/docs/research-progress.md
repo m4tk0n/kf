@@ -137,11 +137,13 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní dotaz:** `Punk Island vol. 6 Dobrohošť 2007 program line-up` – obnovit festivalový event a ověřit denní sestavy podle přímých zdrojů.
-- **Aktivní URL:** zatím žádná; čeká se na otevření dobových programů.
-- **Poslední dokončená jednotka:** Punk Island vol. 5 (2006), commit `fdc2b3bea35fa92bff0e3d956f6ac649d28b74b4`.
-- **Další dotaz:** `Punk Island vol. 6 Dobrohošť 2007 program line-up`; následně archiv kapel pro jednotlivé účasti.
-- **Co se hledá:** termín, denní line-up, české/slovenské kapely, fyzické místo a přímé zdroje.
+- **Aktivní větev:** doplnění úplnosti existujících kapel, míst, akcí a zdrojů podle skutečného SQL schématu `claude/seed/sql/`.
+- **Aktivní dotaz:** nejprve ověřovat oficiální weby, Facebook, Bandzone, město, zemi, logo a kontakty již založených kapel; následně oficiální kontakty a adresy míst a oficiální stránky/pořadatele/flyery akcí.
+- **Aktivní URL:** zdroje se doplní po otevření a ověření; žádný profil se nesmí označit za úplný jen podle line-upu.
+- **Poslední dokončená jednotka:** kontrola SQL schématu a definice povinných polí; katalogové profily zatím čekají na doplnění skutečných hodnot.
+- **Další krok:** začít kapelami Punk Island 2006–2007, u každé dohledat a uložit skutečné oficiální profily a identifikační údaje; pak pokračovat venue a eventy.
+- **Pravidlo:** další rekurzivní větev se nezakládá s minimálním profilem bez polí SQL kontraktu. Chybějící údaje mají explicitní null a samostatný úkol k dohledání.
+
 
 ---
 
@@ -168,3 +170,8 @@ Po navázání práce proveď vždy v tomto pořadí:
 6. Po první nové jednotce práce zapiš výsledek do katalogu, aktualizuj checkpoint a commitni. Poté pokračuj další jednotkou.
 
 **Zásada:** raději časté malé commity s ověřeným výsledkem než velká dávka, která se při ztrátě spojení ztratí.
+
+
+## Oprava úplnosti podle SQL schématu (2026-11-30)
+
+Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze minimální jméno/zemi a zdroj. To neodpovídá datovému kontraktu výzkumných tabulek. Základem jsou `seed_bands`, `seed_venues`, `seed_events`, `seed_event_bands`, `seed_sources` a `seed_source_links` v `claude/seed/sql/`, včetně migrace `003_seed_identity_verification.sql`. Před pokračováním musí být existující JSON profily doplněny na plnou sadu klíčů; následně je nutné dohledat skutečné hodnoty z oficiálních zdrojů. Samotné doplnění klíčů není tvrzením, že hodnoty už byly dohledány. Neznámé hodnoty zůstávají null/prázdná pole. SQL ani produkční data se nemění.
