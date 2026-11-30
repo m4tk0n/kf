@@ -53,5 +53,56 @@
       }
     ],
     "notes": "Oficiální web uvádí Tyršova 28, 397 01 Písek, kontaktní údaje a vznik scény v roce 2000."
+  },
+  {
+    "type": "venue",
+    "key": "venue-divadlo-pod-lampou-plzen",
+    "name": "Divadlo pod lampou",
+    "name_normalized": "divadlopodlampou",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Plzni.",
+    "operator": null,
+    "venue_type": "hudební klub / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-jak-postaru-tour-2022-2022-11-12-plzen",
+        "role": "concert_location",
+        "supports": [
+          "name",
+          "city",
+          "concert_location"
+        ]
+      },
+      {
+        "key": "source-visiondays-tour-calendar",
+        "role": "official_tour_stop_venue",
+        "supports": [
+          "name",
+          "city",
+          "2026-12-19 tour stop"
+        ]
+      }
+    ],
+    "notes": "Místo je doloženo samostatným koncertem Starých Pušek v roce 2022 a oficiálním kalendářem Vision Days pro 19. 12. 2026; adresa zatím není ověřena."
   }
 ]
