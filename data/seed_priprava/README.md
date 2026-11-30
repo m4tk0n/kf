@@ -150,3 +150,11 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Do bands.json doplněno 7 profilů: Boost, Curselife, Thotal, Hyacinth, Kölmo, YI a Last Encounter. Existující profil Incriminate doplněn o město Lučenec.
 - Nové koncerty zůstávají v pracovním výzkumném archivu; centrální events.json nebyl měněn. Místa jsou již v katalogu, doplněny pouze zdrojové vazby.
 - Aktuální centrální počty: 2 120 akcí, 889 kapel, 710 míst, 961 zdrojů a 22 turné. Produkční data ani SQL seed nebyly změněny.
+
+
+## Rekurzivní větev Hyacinth – archiv 2021–2026 (30. 11. 2026)
+
+- Z archivu Plzeňské hudby bylo převzato 13 koncertních a festivalových uzlů v letech 2021–2026, včetně kompletních sestav u pěti festivalů.
+- Doplněno 43 nových profilů účinkujících. U jmen bez samostatně ověřeného profilu zůstávají původ, město a žánry prázdné; záznamy jsou pending.
+- Doplněno 8 míst: Zkušebna Roudná, New MōōVEMENT, Družba, Černý kafe, Dům Exodus, Chatová osada Luh, Muzeum Českého lesa a Soutok řek Radbuzy a Mže. Přesná adresa je vyplněna pouze u Zkušebny Roudná.
+- Aktuální centrální počty: 2 120 akcí, 932 kapel, 718 míst, 970 zdrojů a 22 turné. Těchto 13 akcí zůstává v pracovním archivu; centrální events.json nebyl měněn.
