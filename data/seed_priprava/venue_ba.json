@@ -56,19 +56,19 @@
   {
     "type": "venue",
     "key": "venue-baronka-music-club-litomerice",
-    "name": "Baronka music club",
-    "name_normalized": "baronkamusicclub",
+    "name": "Baronka",
+    "name_normalized": "baronka",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Litoměřice",
     "city_id": null,
-    "address": null,
-    "postal_code": null,
+    "address": "Lidická 72/14",
+    "postal_code": "412 01",
     "latitude": null,
     "longitude": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "website": "https://www.baronkaclub.cz/",
+    "website_domain": "baronkaclub.cz",
+    "website_verification_status": "verified",
     "website_verified_at": null,
     "facebook_url": null,
     "facebook_verification_status": "unverified",
@@ -77,13 +77,17 @@
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": null,
+    "description": "Litoměřický hudební klub a music bar s koncertním programem.",
     "operator": null,
-    "venue_type": "hudební klub / kulturní prostor",
-    "capacity": null,
+    "venue_type": "hudební klub / music bar",
+    "capacity": 150,
     "opened_year": null,
     "closed_year": null,
-    "aliases": [],
+    "aliases": [
+      "Baronka music bar",
+      "Baronka Live Music",
+      "Baronka live music bar"
+    ],
     "confidence": 0.94,
     "status": "pending",
     "matched_venue_id": null,
@@ -97,8 +101,28 @@
           "country",
           "event_location"
         ]
+      },
+      {
+        "key": "source-venue-baronka-litomerice",
+        "role": "official_venue_website",
+        "supports": [
+          "name",
+          "venue_type",
+          "website"
+        ]
+      },
+      {
+        "key": "source-venue-baronka-bandzone",
+        "role": "venue_identity_and_address",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "capacity"
+        ]
       }
     ],
-    "notes": "Místo je uvedeno v ročníkovém archivu Houby 2024; koncert 15. 3. 2024 s V.T. Marvin není součástí Houba/Volant Tour '24. Venue je přesto zaznamenáno jako relevantní sousední nález. Adresa zatím nebyla v této větvi ověřena."
+    "notes": "Oficiální web potvrzuje Litoměřický music bar Baronka; Bandzone uvádí adresu Lidická 72/14, 412 01 Litoměřice a kapacitu 150 osob."
   }
 ]
