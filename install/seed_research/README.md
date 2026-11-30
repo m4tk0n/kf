@@ -597,3 +597,8 @@ Tento dokument je jediným závazným popisem metodiky výzkumu v této složce.
 - Implementace, pracovníci a ruční výzkum musí následně odpovídat aktuální verzi metodiky.
 - Pokud skutečný datový formát nebo implementace neumí některé pravidlo splnit, nesmí se předstírat, že je splněno. Omezení se výslovně zaznamená a navrhne se konkrétní úprava.
 - Při rozporu mezi tímto dokumentem a staršími poznámkami v jiných souborech má přednost toto README, pokud uživatel výslovně neurčí jinak.
+
+
+## 16. Stabilní seed ID a bezpečné mapování do produkce
+
+Při zakládání každé entity zachovávej její stabilní JSON `key`. Toto pole je seed ID a nesmí se měnit při opravě názvu, data, adresy ani zdrojů. Produkční číselné `id` je odlišný interní identifikátor; nikdy jej nepřebírej ze seedu ani nepřepisuj. Budoucí import bude používat samostatný textový sloupec `seed_id` v tabulkách `bands`, `events`, `venues` a `events_tour`, přičemž přesný DDL se připraví až po opětovné kontrole aktuálního SQL schématu. Vazby Event–Band, Event–Venue a Tour–Event se při importu přeloží ze seed `key` na interní číselná ID v `event_bands`, `events.venue_id` a `events_tour_events`. Import musí být transakční, idempotentní, bezpečný při opakování a nesmí automaticky mazat produkční záznamy. Shoda názvu nestačí k propojení se starším produkčním řádkem; vyžaduje se jednoznačné ověření identity. Podrobný závazný kontrakt, pořadí importu, konflikty, příklady a kontrolní seznam jsou v [dokumentu seed-id-import.md](../../data/seed_priprava/docs/seed-id-import.md). Produkční import zůstává zakázán, dokud nebude samostatně schválen a otestován.
