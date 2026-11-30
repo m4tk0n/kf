@@ -158,3 +158,12 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Doplněno 43 nových profilů účinkujících. U jmen bez samostatně ověřeného profilu zůstávají původ, město a žánry prázdné; záznamy jsou pending.
 - Doplněno 8 míst: Zkušebna Roudná, New MōōVEMENT, Družba, Černý kafe, Dům Exodus, Chatová osada Luh, Muzeum Českého lesa a Soutok řek Radbuzy a Mže. Přesná adresa je vyplněna pouze u Zkušebny Roudná.
 - Aktuální centrální počty: 2 120 akcí, 932 kapel, 718 míst, 970 zdrojů a 22 turné. Těchto 13 akcí zůstává v pracovním archivu; centrální events.json nebyl měněn.
+
+
+## Rekurzivní větev Eat Me Fresh / The Dropp – 2024–2026 (30. 11. 2026)
+
+- Z archivu Eat Me Fresh byly doplněny čtyři nové koncertní uzly (12. 8. 2024, 5. 9. 2025, 25. 10. 2025 a 30. 4. 2026). Sdílené akce z archivu Hyacinth nebyly opakovány.
+- Z archivu The Dropp bylo doplněno pět koncertů v roce 2026 (17. 1., 19. 6., 13. 9., 31. 10. a 5. 11.). U všech jsou zapsány kompletní zveřejněné sestavy a časy začátků.
+- Doplněno 16 nových profilů: Layback, Silica, The Dropp, Thursday Therapy, Repressed, Wrecked Culture, Libido Challenge, Object, Something Like, Looks Like Hell, Don Gatto, Infarkt, Zvýšený riziko, Bellatrix, Inner Perception a Post omnes. River House byl doplněn o profilový zdroj, Liberec a žánr grunge.
+- Přidána 3 místa: Kurty (Tachov), Sportovní hala (Tachov) a Hospoda Tachovská (Plzeň). Přesné adresy nebyly zdroji doloženy.
+- Aktuální centrální počty: 2 120 akcí, 948 kapel, 721 míst, 977 zdrojů a 22 turné. Devět akcí zůstává v pracovních archivech; centrální events.json nebyl měněn.
