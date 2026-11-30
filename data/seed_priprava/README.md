@@ -78,3 +78,15 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Zrušená kapela Wisdom in Chains (Pod Parou 2024) nebyla přidána jako vystupující, protože byla před festivalem nahrazena Visacím zámkem.
 - Všechny nové záznamy zůstávají pending. Akce ani jejich vystoupení nebyly touto katalogovou vlnou automaticky zakládány; propojení na konkrétní ročníky bude ověřeno v navazujícím kroku.
 - Zdroje sestav: Darkzin archivy Brněnecfestu 2022–2026 a Pod Parou 2023–2024; oficiální program Pod Parou 2025.
+
+## Koncertní průzkum – Klub 007 Strahov a koncertní archiv Jakofakt? – 30. 11. 2026
+
+- Prošel jsem oficiální program Klubu 007 Strahov od listopadu 2026 do ledna 2027 a archiv koncertů Jakofakt? za roky 2022–2026.
+- Zapsáno 52 nových koncertních záznamů: 24 koncertů Klubu 007 Strahov a 28 koncertů z archivu Jakofakt?. Záznamy obsahují doložené datum, město, místo, sestavu a vazby na známé kapely.
+- Doplněno 67 nových kapelních záznamů z koncertních sestav. U zahraničních kapel je záznam přidán jen tehdy, když zdroj dokládá společný koncert s českou nebo slovenskou kapelou.
+- Doplněno 15 nových míst. U šesti míst byly následně ověřeny adresy: Pohoda Club Sedlčany, Rockle České Budějovice, Hostinec U Králů Mirotice, U Vodníka Třeboň, Vildův mlýn Jistebnice a Hostinec U Štálichů Čížová.
+- U dalších míst zůstává adresa prázdná, pokud ji zdroje nepotvrdily. Historické a současné provozovny se vedou odděleně.
+- Všechny nové akce, kapely a místa zůstávají `pending`; produkční katalog nebyl měněn.
+- Po této vlně: **2 050 akcí, 538 kapel, 592 míst a 603 zdrojů**. SQL seed 70–74 je nutné znovu vygenerovat z aktuálních JSON.
+- Hlavní zdroje: oficiální program [Klubu 007 Strahov](https://klub007strahov.cz/program/), [koncertní archiv Jakofakt?](https://www.jakofaktkapela.cz/koncerty/), profily kapel a ověřené kontaktní stránky míst.
+
