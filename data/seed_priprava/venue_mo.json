@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-modra-vopice-praha",
+    "name": "MusicClub Modrá Vopice",
+    "name_normalized": "musicclubmodravopice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "address": "K Žižkovu",
+    "postal_code": "190 00",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Praze, místo akce PUNK BUDE! vol.9 dne 30. 10. 2026.",
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [
+      "Modrá Vopice"
+    ],
+    "confidence": 0.9,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-punk-bude-vol9-2026-stayhappening",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Zdroj uvádí MusicClub Modrá Vopice, K Žižkovu, 190 00 Praha; číslo domu nebylo v tomto zdroji doloženo."
+  }
+]
