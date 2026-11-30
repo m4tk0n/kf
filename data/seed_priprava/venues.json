@@ -2172,16 +2172,20 @@
     "name": "Jezero Poděbrady",
     "city": "Poděbrady",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Poděbrady 1, 290 01 Poděbrady, Česká republika",
+    "coordinates": {
+      "latitude": 50.1367073,
+      "longitude": 15.1187128
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-jezero-podebrady"
     ],
     "event_ids": [
       "sps-2025-07-11-podebrady",
       "sps-2024-07-12-podebrady"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2493,15 +2497,19 @@
     "name": "starý klub B",
     "city": "Třebíč",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "V. Nezvala 68, 674 01 Třebíč, Česká republika",
+    "coordinates": {
+      "latitude": 49.2145785,
+      "longitude": 15.8724702
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-stary-klub-b-trebic"
     ],
     "event_ids": [
       "sps-2025-02-28-trebic"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2715,15 +2723,19 @@
     "name": "zámecký areál Slavičín",
     "city": "Slavičín",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Misárkova 20, 763 21 Slavičín, Česká republika",
+    "coordinates": {
+      "latitude": 49.0905454,
+      "longitude": 17.8759816
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-zamecky-areal-slavicin"
     ],
     "event_ids": [
       "sps-2024-06-29-slavicin"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
