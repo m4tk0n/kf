@@ -734,3 +734,5 @@
 - Profil Severals doplněn o Plzeň, ČR a žánry metalcore/djent/modern metal. Přidán profil Seeing Things (Brno, modern metal), doložený společným koncertem 20. 11. 2026.
 - Přidáno místo AFK Pečky – hřiště; ostatní místa už v katalogu existovala.
 - Aktuální centrální počty: 966 kapel, 723 míst, 991 zdrojů; centrální events.json zůstává na 2 120 akcích. Pět koncertů je zatím v pracovním archivu.
+
+- Opraveno propojení koncertu 28. 11. 2026 ve Svrčovci doplněním pracovního místa Kulturní dům (bez neověřené adresy). Aktuální počet míst: 724.
