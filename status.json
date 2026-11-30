@@ -1,0 +1,31 @@
+{
+  "updated_at": "2026-11-30",
+  "production_import": "forbidden",
+  "catalog_state": "initial_reconstruction",
+  "counts": {
+    "bands": 35,
+    "events": 1,
+    "venues": 1,
+    "sources": 5
+  },
+  "open_tasks": [
+    {
+      "id": "PI-DOBROHOST-2006-DATE-CONFLICT",
+      "type": "conflict_review",
+      "status": "needs_review",
+      "description": "Vyřešit rozpor mezi 14.–15. 7. v PUNKGEN fotoarchivu a 21.–22. 7. v koncertním archivu, ZÓNA A a setlist.fm."
+    },
+    {
+      "id": "PI-DOBROHOST-2006-LINEUP-PERFORMANCE",
+      "type": "event_lineup",
+      "status": "todo",
+      "description": "Ověřit skutečné odehrání účinkujících mimo Zónu A."
+    },
+    {
+      "id": "PI-DOBROHOST-2002-2008-REMAINING",
+      "type": "event_verify",
+      "status": "todo",
+      "description": "Obnovit ročníky 2002–2005 a 2007–2008 podle přímých zdrojů."
+    }
+  ]
+}

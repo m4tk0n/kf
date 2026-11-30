@@ -1,0 +1,24 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-futbalove-ihrisko-dobrohost",
+    "name": "Futbalové ihrisko",
+    "city": "Dobrohošť",
+    "country": "SK",
+    "address": null,
+    "verification_level": "event_listing_only",
+    "sources": [
+      {
+        "key": "source-setlistfm-punk-island-2006",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "country"
+        ]
+      }
+    ],
+    "notes": "Setlist.fm uvádí Futbalové ihrisko, Doborgaz/Dobrohošť. Přesná adresa ani GPS festivalového areálu nejsou ověřeny.",
+    "status": "pending"
+  }
+]
