@@ -203,12 +203,16 @@
     "id": "totalni-nasazeni",
     "name": "TOTÁLNÍ NASAZENÍ",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
-      "src-totalni-nasazeni-bandzone-archive"
+      "src-totalni-nasazeni-bandzone-archive",
+      "src-totalni-nasazeni-official-profile",
+      "src-totalni-nasazeni-bandzone-profile"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "official_band_biography_and_band_profile",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkaci-detom-2025",
@@ -373,8 +377,8 @@
       "punkrock-on-the-road-tour-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Slaný",
+    "url": "https://totaci.cz/",
     "phone": null
   },
   {
@@ -605,12 +609,15 @@
     "id": "houba",
     "name": "HOUBA",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
-      "src-houba-official-archive"
+      "src-houba-official-archive",
+      "src-houba-official-biography"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "official_band_biography",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkaci-detom-2025",
@@ -725,8 +732,8 @@
       "nezfales-houba-tour-autumn-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Ústí nad Labem",
+    "url": "https://www.houba.info/",
     "phone": null
   },
   {
@@ -813,14 +820,18 @@
     "id": "ee",
     "name": "E!E",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
       "src-ee-bandzone-archive",
       "src-ee-official-concerts",
-      "src-vision-days-official-concert-calendar"
+      "src-vision-days-official-concert-calendar",
+      "src-ee-official-profile",
+      "src-ee-goout-profile"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "official_band_website_and_independent_band_biography",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkaci-detom-2025",
@@ -934,8 +945,8 @@
       "vision-days-at-je-na-co-vzpominat-tour-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Příbram",
+    "url": "https://www.eecka.eu/",
     "phone": null
   },
   {
@@ -2184,9 +2195,10 @@
       "src-fialky-played-2025",
       "src-fialky-official-concert-archive",
       "src-fialky-bandzone-gigs-2026",
-      "src-fialky-punkrock-xmas-2026"
+      "src-fialky-punkrock-xmas-2026",
+      "src-fialky-official-bandstory"
     ],
-    "verification": "official_band_website",
+    "verification": "official_band_biography",
     "event_ids": [
       "fialky-2025-warsaw-05-16",
       "fialky-2025-ruda-slaska-05-17",
@@ -2452,8 +2464,8 @@
       "punkrock-on-the-road-tour-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://thefialky.cz/",
     "phone": null
   },
   {
@@ -2961,9 +2973,10 @@
     "sources": [
       "src-punkaci-program-2025",
       "src-driak-bandzone-archive",
-      "src-vision-days-official-concert-calendar"
+      "src-vision-days-official-concert-calendar",
+      "src-driak-official-bandstory"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "official_band_biography_and_history",
     "event_ids": [
       "punkaci-detom-2025",
       "punkaci-detom-2024",
@@ -3017,7 +3030,7 @@
     ],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://driak.cz/",
     "phone": null,
     "logo_url": "https://driak.cz/wp-content/uploads/2024/07/driak-logo-upravene-scaled.jpg"
   },
@@ -3724,9 +3737,11 @@
       "src-punkaci-program-2025",
       "src-volant-bandzone-archive",
       "src-volant-official-calendar",
-      "src-vision-days-volant-kosice-2026"
+      "src-vision-days-volant-kosice-2026",
+      "src-volant-official-profile",
+      "src-volant-pardubice-history"
     ],
-    "verification": "country_code_labelled_in_official_program_or_concert_archive",
+    "verification": "official_band_website_and_independent_band_history",
     "event_ids": [
       "punkaci-detom-2025",
       "sps-2025-06-13-chomutov",
@@ -3768,8 +3783,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Pardubice",
+    "url": "https://volant.cz/",
     "phone": null
   },
   {
