@@ -21,7 +21,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,345 akcí, 137 kapel, 130 míst, 20 turné a 386 zdrojů.
+- 1 345 akcí, 278 kapel, 164 míst, 20 turné a 387 zdrojů.
 - 126 z 130 míst má ověřenou adresu; bez adresy zůstávají: underground-club-eggenthal, motosraz-areal-strasice, areal-zelesa-kamyk, areal-arbesova-ceska-lipa.
 - 1,063 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
 - U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
@@ -41,3 +41,12 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - **Akce:** volitelné pole `poster_url` je přímá URL plakátu konkrétní akce.
 - **Kapela:** volitelné pole `logo_url` je přímá URL ověřeného loga kapely; neukládat fotografii kapely.
 - Ceny, plakáty a loga musí mít odpovídající zdroj v `sources.json` a odkaz na zdroj v záznamu.
+
+
+## Rozšíření katalogu kapel a míst – 30. 11. 2026
+
+- Podle koncertního archivu Punkgen 2026 bylo přidáno 141 nových kapel s výslovně uvedeným státem původu.
+- Přidáno 34 nových klubů a míst s doloženým názvem a městem.
+- U nových kapel zatím nejsou doplňovány žánry ani domovská města bez dalšího ověření.
+- U nových míst zůstává přesná adresa a GPS prázdná, dokud nebudou ověřeny.
+- Vazby na konkrétní akce a vystoupení se doplní v další fázi po dokončení katalogu.
