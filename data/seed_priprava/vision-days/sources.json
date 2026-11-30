@@ -6,7 +6,11 @@
     "publisher": "Vision Days",
     "source_type": "official_band_history",
     "accessed_on": "2026-11-30",
-    "supports": ["members_by_year","band_history","releases_and_video_timeline"]
+    "supports": [
+      "members_by_year",
+      "band_history",
+      "releases_and_video_timeline"
+    ]
   },
   {
     "id": "src-vision-days-official-discography",
@@ -15,7 +19,10 @@
     "publisher": "Vision Days",
     "source_type": "official_discography",
     "accessed_on": "2026-11-30",
-    "supports": ["album_titles","release_years"]
+    "supports": [
+      "album_titles",
+      "release_years"
+    ]
   },
   {
     "id": "src-vision-days-bandzone",
@@ -24,7 +31,12 @@
     "publisher": "Bandzone",
     "source_type": "band_profile",
     "accessed_on": "2026-11-30",
-    "supports": ["origin_city","genre","band_summary","discography_crosscheck"]
+    "supports": [
+      "origin_city",
+      "genre",
+      "band_summary",
+      "discography_crosscheck"
+    ]
   },
   {
     "id": "src-vision-days-darkzin-events",
@@ -33,8 +45,16 @@
     "publisher": "Darkzin",
     "source_type": "independent_event_archive",
     "accessed_on": "2026-11-30",
-    "supports": ["event_dates","event_names","venue_names","cities","countries"],
-    "limitations": ["Archive entries are candidates; verify against event organiser, venue, or band sources before publication."]
+    "supports": [
+      "event_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "countries"
+    ],
+    "limitations": [
+      "Archive entries are candidates; verify against event organiser, venue, or band sources before publication."
+    ]
   },
   {
     "id": "src-vision-days-setlist",
@@ -43,7 +63,29 @@
     "publisher": "Setlist.fm",
     "source_type": "community_setlist_archive",
     "accessed_on": "2026-11-30",
-    "supports": ["selected_event_dates","selected_venue_names","selected_performance_times"],
-    "limitations": ["Only selected shows have setlists; absence is not evidence that a show did not happen."]
+    "supports": [
+      "selected_event_dates",
+      "selected_venue_names",
+      "selected_performance_times"
+    ],
+    "limitations": [
+      "Only selected shows have setlists; absence is not evidence that a show did not happen."
+    ]
+  },
+  {
+    "id": "src-ee-concerts-2026",
+    "name": "E!E – koncerty 2026",
+    "url": "https://www.eecka.eu/concerts/?year=2026",
+    "publisher": "E!E",
+    "source_type": "official_band_concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "selected_shared_concert_dates",
+      "venue_names",
+      "city_names"
+    ],
+    "limitations": [
+      "Use only entries that explicitly list Vision Days as co-performer; do not infer a full festival lineup."
+    ]
   }
 ]
