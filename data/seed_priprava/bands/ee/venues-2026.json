@@ -4,11 +4,11 @@
     "name": "Auto Da Fé",
     "city": "Kladno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Ocelárenská 1793, 272 01 Kladno, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-autodafe-directory"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -46,42 +46,55 @@
     "name": "Hospoda pod Kopcem",
     "city": "Plzeň-Božkov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Božkovské náměstí 101/18, 326 00 Plzeň, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2025",
+      "src-ee-venue-pod-kopcem"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 792 290 546",
+    "url": "https://www.facebook.com/people/Hospoda-Pod-Kopcem/61578292471076",
+    "venue_status": "temporarily_closed_reported_2026-09"
   },
   {
     "id": "baronka-litomerice",
     "name": "Baronka",
     "city": "Litoměřice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Lidická 72/14, 412 01 Litoměřice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-baronka-darkzin"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": null,
+    "notes": "Některé katalogy uvádějí Lidická 57/11; Darkzin a Bandzone uvádějí 72/14. Rozpor ponechán v poznámce."
   },
   {
     "id": "becko-trebic",
-    "name": "Béčko",
+    "name": "Art Rock bistro U Lípy (Béčko)",
     "city": "Třebíč",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hrotovická 1202, 674 01 Třebíč, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-becko-darkzin"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": null,
+    "notes": "Původní provozovna ukončila činnost v roce 2021; nová lokalita otevřena v říjnu 2022.",
+    "historical_addresses": [
+      {
+        "address": "V. Nezvala 68, 674 01 Třebíč, Česko",
+        "valid_to": "2021",
+        "source_ids": [
+          "src-becko-darkzin"
+        ]
+      }
+    ]
   },
   {
     "id": "sud-slusovice",
@@ -130,11 +143,11 @@
     "name": "Stará Masna",
     "city": "Kroměříž",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hulínská 2322, 767 01 Kroměříž, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-stara-masna-official"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -158,14 +171,15 @@
     "name": "Vagon",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Národní 25, 110 00 Praha 1, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2025",
+      "src-venue-vagon"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 733 737 301",
+    "url": "https://www.vagon.cz/"
   },
   {
     "id": "prvni-patro-brno",
@@ -202,7 +216,7 @@
     "country_code": "CZ",
     "address": "V Jamce 2479, 269 01 Rakovník II, Česko",
     "source_ids": [
-      "src-ee-concerts-2026",
+      "src-ee-concerts-2025",
       "src-ee-venue-zivak"
     ],
     "status": "address_verified",
@@ -525,7 +539,7 @@
     "country_code": "CZ",
     "address": "Podlesí 9, 569 04 Brněnec, Česko",
     "source_ids": [
-      "src-ee-concerts-2026",
+      "src-ee-concerts-2025",
       "src-ee-venue-brnenec"
     ],
     "status": "address_verified",
@@ -669,7 +683,7 @@
     "country_code": "CZ",
     "address": "Chválkov 1, 394 93 Kamenice nad Lipou, Česko",
     "source_ids": [
-      "src-ee-concerts-2026",
+      "src-ee-concerts-2025",
       "src-ee-venue-kravin"
     ],
     "status": "address_verified",
@@ -1074,16 +1088,17 @@
   },
   {
     "id": "pbbowling-pribram",
-    "name": "Pbbowling",
+    "name": "PBbowling bar Na Chmelnici",
     "city": "Příbram",
     "country_code": "CZ",
-    "address": null,
+    "address": "Aloise Jiráska 264, 261 01 Příbram IV, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2025",
+      "src-ee-venue-pbbowling"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 605 589 992",
+    "url": "https://www.pbbowling.eu/"
   }
 ]
