@@ -1881,18 +1881,21 @@
     "id": "dasa-fon-flasa",
     "name": "DÁŠA FON FĽAŠA",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "acoustic punk"
+    ],
     "sources": [
       "src-punkgen-archive",
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-dasa-fon-flasa-bandzone-archive"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "Bandzone identifies Dáša Fon Fľaša as acoustic-punk from Žilina; its 2020 archive lists 42 concerts, with smaller archives in 2021–2023.",
     "event_ids": [
       "punkgen-2021-basta-bardejov-06-10"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Žilina",
     "url": null,
     "phone": null
   },
@@ -2849,17 +2852,20 @@
     "id": "pivnica",
     "name": "PIVNICA",
     "country_code": "SK",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "hardcore punk"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-pivnica-bandzone-profile"
+    ],
+    "verification": "Bandzone identifies Pivnica as hardcore-punk from Banská Bystrica; profile shows 252 total concerts and releases including splits with SVINĚ! and Active Minds.",
     "event_ids": [
       "punkgen-2026-liptovsky-mikulas-01-31"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Banská Bystrica",
     "url": null,
     "phone": null
   },
