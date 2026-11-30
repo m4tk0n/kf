@@ -736,3 +736,11 @@
 - Aktuální centrální počty: 966 kapel, 723 míst, 991 zdrojů; centrální events.json zůstává na 2 120 akcích. Pět koncertů je zatím v pracovním archivu.
 
 - Opraveno propojení koncertu 28. 11. 2026 ve Svrčovci doplněním pracovního místa Kulturní dům (bez neověřené adresy). Aktuální počet míst: 724.
+
+
+## Kontrola rekurzivního výzkumu – 30. 11. 2026
+
+- 8 pracovních archivů obsahuje celkem 119 event záznamů; všechna event ID jsou unikátní.
+- Všechny vazby band_ids, venue_id a source IDs v archivech jsou platné. Kontrola nenalezla duplicitní ID ani osiřelé reference.
+- Centrální katalog: 2 120 akcí, 966 kapel, 724 míst, 991 zdrojů a 22 turné. Nové eventy zůstávají pouze v research archivech.
+- Všechny nové a doplněné záznamy zůstávají pending. Produkce ani SQL seed nebyly změněny.
