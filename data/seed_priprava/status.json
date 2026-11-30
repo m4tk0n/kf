@@ -3,11 +3,11 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 246,
-    "events": 96,
-    "venues": 70,
-    "sources": 301,
-    "tours": 3
+    "bands": 247,
+    "events": 103,
+    "venues": 75,
+    "sources": 308,
+    "tours": 4
   },
   "open_tasks": [
     {
@@ -279,6 +279,12 @@
       "type": "band_concert_archive_recursive_research",
       "status": "doing",
       "description": "Zpracovat oficiální web Houby: ročníkové koncertní archivy 1996–2027, detailní stránky akcí a související koncerty jednotlivých míst. Priorita: Houba/Volant Tour 2024 (8 zastávek v článku, rozlišit 8. 3. Houba/Punk Floid Tour); Houba/Punk Floid Tour 2027 (zatím 1 doložená zastávka); Podzim Tour 2010 z archivu odehraných koncertů; jarní série s Vision Days 2026; podzimní koncerty s Nežfaleš/Jet8/Driák 2026; dále 2019–2021 a historické archivy. Deduplikovat eventy, doplnit line-upy, kapely, venue a source vazby; turné zakládat až po ověření zastávek."
+    },
+    {
+      "id": "HOUBA-VOLANT-TOUR-2024-LINEUP-AND-VENUES",
+      "type": "event_lineup_and_venue_completion",
+      "status": "doing",
+      "description": "Houba/Volant Tour '24: založeno 7 doložených zastávek, 5 míst a 1 nový profil Družba. Doplnit úplné line-upy, zejména Kréta a Číro fest; ověřit adresy Art, Baronka, Pellyho domy, Garage Noir a Kréta; prověřit, zda existují další zastávky mimo oficiální archiv 2024."
     }
   ]
 }
