@@ -494,3 +494,9 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Z koncertní historie Severals doplněno pět uzlů 2026. Čtyři mají pouze potvrzeného účinkujícího Severals; kompletní sestavy nebyly zdroji doloženy, proto nejsou domýšleny.
 - Profil Severals ověřen přes oficiální press kit a Bandcamp; Seeing Things přidána jako česká modern metalová kapela z Brna podle popisu akce.
 - Hloubka 10 dosažena. Další průzkum bude pokračovat v nové větvi až po deduplikaci pracovních archivů. Vše pending, produkce beze změny.
+
+
+## Kontrola integrity – 30. 11. 2026
+- Ověřeno 119 unikátních event ID napříč osmi pracovními archivy.
+- Žádné duplicitní band, venue, source ani event ID; všechny eventové vazby na kapely, místa a zdroje existují.
+- Centrální event katalog zůstává beze změny (2 120 akcí); research data nebyla importována do produkce.
