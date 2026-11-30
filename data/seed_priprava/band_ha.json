@@ -4,50 +4,136 @@
     "key": "band-hasiacipristroj",
     "name": "Hasiaci Prístroj",
     "name_normalized": "hasiacipristroj",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Banská Bystrica",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk-rock'n'roll"
+    ],
+    "genre": "punk-rock'n'roll",
     "genre_id": null,
-    "description": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "description": "Slovenská punk-rock'n'rollová kapela z Banské Bystrice, založená v roce 1990. Patří mezi nejstarší stále aktivní punkové skupiny na Slovensku. V roce 1991 vydala demo Pogoroll; v diskografii má mimo jiné Dajte nám pokoj, Hasičský bál, UA a Život v Kelte.",
+    "website": "http://www.hasiacipristroj.wz.cz/",
+    "website_domain": "hasiacipristroj.wz.cz",
+    "website_verification_status": "unavailable",
     "website_verified_at": null,
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/hasiacipristroj",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": 1795996800,
     "phone": null,
     "phones": [],
     "email": null,
     "emails": [],
-    "logo_url": null,
+    "logo_url": "https://cdn.bandzone.cz/band/ha/hasiacipristroj/gallery/profile.default/474569.jpg",
     "instagram_url": null,
     "youtube_url": null,
     "bandcamp_url": null,
     "spotify_url": null,
-    "aliases": [],
-    "formed": null,
-    "members": [],
-    "classification": "unclassified",
-    "confidence": null,
+    "aliases": [
+      "HP"
+    ],
+    "formed": 1990,
+    "members": [
+      {
+        "name": "Dušan Ivan",
+        "role": "kytara",
+        "period": "sestava uvedená v hudební databázi; aktuálnost neověřena"
+      },
+      {
+        "name": "Pavol Lapin",
+        "role": "baskytara, zpěv",
+        "period": "sestava uvedená v hudební databázi; aktuálnost neověřena"
+      },
+      {
+        "name": "Stano Berky",
+        "role": "bicí, doprovodný zpěv",
+        "period": "sestava uvedená v hudební databázi; aktuálnost neověřena"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
     "matched_band_id": null,
     "sources": [
       {
-        "key": "source-punkgen-2008-program",
-        "role": "festival_lineup",
+        "key": "source-hasiaci-bandzone-profile",
+        "role": "band_profile",
         "supports": [
           "name",
-          "festival_participation"
+          "city",
+          "genre",
+          "bandzone_url",
+          "logo_url",
+          "discography",
+          "history"
         ]
+      },
+      {
+        "key": "source-hasiaci-angelus-interview",
+        "role": "band_member_interview",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "active_status",
+          "history"
+        ]
+      },
+      {
+        "key": "source-hasiaci-czechmusic",
+        "role": "music_database",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "formed",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-hasiaci-projektpunk",
+        "role": "music_encyclopedia",
+        "supports": [
+          "name",
+          "city",
+          "formed_variant",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-hasiaci-punkcz",
+        "role": "punk_band_directory",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "website"
+        ]
+      },
+      {
+        "key": "source-hasiaci-bandzone-logo",
+        "role": "band_logo_asset",
+        "supports": [
+          "logo_url",
+          "band_identity"
+        ]
+      },
+      {
+        "key": "source-hasiaci-old-website",
+        "role": "official_band_website",
+        "supports": [
+          "website"
+        ],
+        "notes": "Odkaz uváděný v katalogu Punk.cz; doména nyní není dostupná."
       }
     ],
-    "notes": "Účinkující uvedený v programu Punk Island vol. 7 (2008). Identita a kontaktní profil čekají na samostatné ověření; neznámé údaje jsou ponechány null.",
-    "status": "pending"
+    "notes": "Město, země a žánr potvrzují Bandzone a nezávislé profily. Rozhovor s členem kapely z dubna 2026 výslovně uvádí vznik v roce 1990 v Banské Bystrici. Encyklopedie ProjektPunk uvádí počátek 1989; rozpor je zachován v source a nevede ke změně data založení bez dalšího důkazu. Starý web hasiacipristroj.wz.cz je dohledán, ale aktuálně nedostupný. Telefon, e-mail a Facebook nebyly spolehlivě ověřeny a zůstávají null. Logo je přímý profilový obrázek z Bandzone CDN.",
+    "status": "pending",
+    "active_since": 1990
   }
 ]
