@@ -137,14 +137,15 @@
     "2026-11-30: centrální events.json rozšířen o 54 nových akcí z koncertní sítě 2026; šest již existujících akcí nebylo duplikováno. Opraven line-up Zimního Jakofakt mini FESTu a sjednoceno ID St. Patrick's Party v Písku. Aktuální počty: 2104 akcí (363 v roce 2026), 792 kapel, 685 míst, 843 zdrojů a 20 turné. SQL seed zůstává zastaralý; všechny katalogové entity zůstávají pending (stav zdrojů vyjadřuje ověření zdroje, nikoli publikaci) a produkce beze změny.",
     "2026-11-30: další vlna PUNKGEN 2026 přidala 11 nových koncertů do centrálního events.json; jeden duplicitní záznam Brno 18. 4. byl sjednocen s existujícím punkgen-2026-brno-04-18. Aktuální počty: 2115 akcí (374 v roce 2026), 795 kapel, 688 míst, 857 zdrojů a 20 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
     "2026-11-30: šestý průchod doplnil 5 nových akcí a obohatil 3 existující záznamy (Hřebejkárna, Bučovice, MACHI 50); přidán profil Pankhart. Aktuální počty: 2120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
-    "2026-11-30: Rekurzivní větev The Fialky rozšířila sestavy Summer Punk Party 15. 8. 2026 a Starák Festu 14. 8. 2026. Doplněno 14 nových profilů kapel/interpretů a 15 profilových zdrojů; osm existujících profilů získalo doložené vazby na tyto akce. Eventy a místa nebyly duplikovány ani importovány; vše zůstává pending."
+    "2026-11-30: Rekurzivní větev The Fialky rozšířila sestavy Summer Punk Party 15. 8. 2026 a Starák Festu 14. 8. 2026. Doplněno 14 nových profilů kapel/interpretů a 15 profilových zdrojů; osm existujících profilů získalo doložené vazby na tyto akce. Eventy a místa nebyly duplikovány ani importovány; vše zůstává pending.",
+    "2026-11-30: U The Fialky byly doplněny vazby na dva již evidované srpnové koncerty. Koupaliště Volyně bylo propojeno s akcí Summer Punk Party; pro Starák Fest bylo založeno místo Staré koupaliště v Říčanech u Prahy bez neověřené adresy. Produkce beze změny."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2120,
       "bands": 882,
-      "venues": 693,
+      "venues": 710,
       "sources": 948,
       "tours": 22
     },
