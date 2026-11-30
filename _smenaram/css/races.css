@@ -65,6 +65,7 @@
     border-left: 4px solid #e53935;
     border-radius: 3px;
     background: var(--surface);
+    cursor: pointer;
 }
 
 .race-event-virtual { border-left-color: var(--person-2); }
