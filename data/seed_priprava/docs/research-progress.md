@@ -184,3 +184,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Punk Island vol. 7 (18.–19. 7. 2008) obnoven jako samostatný event se 38 účinkujícími. Přidány 4 zdroje a 23 nových kapelních entit; u nových profilů jsou neznámé kontakty, weby, loga, města a žánry ponechány null k následnému ověření. The Fialky mají doložený 19. 7. 2008 ve 12:00 vlastním archivem. Venue zůstává null, protože přesný areál není prokázán. | `event_pu.json`, `band_*.json`, `source_pu.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Následuje ověření profilů nových kapel a další historické ročníky. |
+
+
+| 2026-11-30 | Kontrola konzistence Punk Island vol. 7: doplněna chybějící položka Devil Street 13 a opraveno přepsání šesti existujících skupinových JSON souborů při prvním zápisu. Obnoveny původní záznamy The Eccos, The Kľemones, Trvalí Následky, Zóna A, Ska2tonic, SKA-Pécs, Prikázaný smer, Przeciw, Prosectura a Lay Out The Traps; přidány nové profily do stejných souborů bez ztráty starých záznamů. | `band_th.json`, `band_tr.json`, `band_zo.json`, `band_sk.json`, `band_pr.json`, `band_la.json`, `band_de.json`, `event_pu.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Ověřit počet 38 kapel a platnost všech indexových cest. |
