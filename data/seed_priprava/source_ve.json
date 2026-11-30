@@ -1,0 +1,166 @@
+[
+  {
+    "type": "source",
+    "key": "source-venue-pellyho-domy",
+    "title": "Pellyho domy – oficiální kontakt a adresa",
+    "url": "https://www.pellyhodomy.cz/kontakt",
+    "domain": "pellyhodomy.cz",
+    "source_type": "official_venue_contact",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.99,
+    "supports": [
+      "name",
+      "address",
+      "postal_code",
+      "website",
+      "phone",
+      "email",
+      "venue_type"
+    ],
+    "notes": "Oficiální kontakt uvádí Pellyho domy – Centrum kultury, vzdělávání a sportu, Masarykovo náměstí 75, 549 54 Police nad Metují."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-pellyho-domy-city",
+    "title": "Město Police nad Metují – Pellyho domy",
+    "url": "https://www.policenm.cz/mesto/organizace-mesta/",
+    "domain": "policenm.cz",
+    "source_type": "municipal_venue_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.98,
+    "supports": [
+      "official_name",
+      "address",
+      "postal_code",
+      "phone",
+      "email",
+      "operator"
+    ],
+    "notes": "Městský web uvádí Pellyho domy jako organizační složku města na adrese Masarykovo náměstí 75."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-garage-noir-decin",
+    "title": "Město Děčín – Music Club Garage Noir",
+    "url": "https://www.mmdecin.cz/component/k2/39-kultura-a-volny-cas?Itemid=1307",
+    "domain": "mmdecin.cz",
+    "source_type": "municipal_venue_directory",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.97,
+    "supports": [
+      "name",
+      "address",
+      "city",
+      "phone",
+      "website"
+    ],
+    "notes": "Městský seznam uvádí Music Club Garage Noir na Podmokelské 24, Děčín IV, v budově kina Sněžník; telefon 412 531 431 a web garagenoir.cz."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-baronka-litomerice",
+    "title": "Baronka Live Music – oficiální web a profil klubu",
+    "url": "https://www.baronkaclub.cz/",
+    "domain": "baronkaclub.cz",
+    "source_type": "official_venue_website",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.98,
+    "supports": [
+      "name",
+      "venue_type",
+      "website",
+      "opening_hours"
+    ],
+    "notes": "Oficiální web označuje místo jako Litoměřický music bar Baronka. Adresu doplňuje Bandzone profil Lidická 72/14, 412 01 Litoměřice."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-baronka-bandzone",
+    "title": "Bandzone – klub Baronka Litoměřice",
+    "url": "https://bandzone.cz/klub/baronka",
+    "domain": "bandzone.cz",
+    "source_type": "venue_directory_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.94,
+    "supports": [
+      "name",
+      "city",
+      "address",
+      "postal_code",
+      "capacity",
+      "venue_program"
+    ],
+    "notes": "Profil klubu uvádí Lidická 72/14, 412 01 Litoměřice a kapacitu 150 osob."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-kreta-kralupy",
+    "title": "Kultura.cz – Klub Kréta Kralupy nad Vltavou",
+    "url": "https://www.kultura.cz/mista/hudebni-kluby/kralupy-nad-vltavou/",
+    "domain": "kultura.cz",
+    "source_type": "venue_directory_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.9,
+    "supports": [
+      "name",
+      "city",
+      "street"
+    ],
+    "notes": "Kultura.cz uvádí Klub Kréta, 28. října, 278 01 Kralupy nad Vltavou. Přesné číslo popisné nebylo nalezeno."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-vagon-praha",
+    "title": "Prague City Tourism – Vagon Music Pub & Club",
+    "url": "https://prague.eu/cs/objevujte/vagon-music-pub-club/",
+    "domain": "prague.eu",
+    "source_type": "official_city_venue_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.99,
+    "supports": [
+      "name",
+      "address",
+      "postal_code",
+      "city",
+      "website",
+      "phone",
+      "email",
+      "venue_type"
+    ],
+    "notes": "Pražská turistická centrála uvádí Vagon Music Pub & Club, Národní 25, 110 00 Praha 1, web vagon.cz a kontakty."
+  },
+  {
+    "type": "source",
+    "key": "source-venue-art-opava-volant",
+    "title": "Volant – koncertní archiv 2024, Art club Opava",
+    "url": "https://www.volant.cz/html/archiv.php?rok=&ukaz=koncerty",
+    "domain": "volant.cz",
+    "source_type": "official_band_concert_archive",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.98,
+    "supports": [
+      "venue_name",
+      "city",
+      "event_date",
+      "Volant_participation",
+      "Houba_participation"
+    ],
+    "notes": "Oficiální archiv Volantu uvádí 9. 3. 2024 Opava – Art club + Houba. Adresa a identita provozovatele klubu zatím nebyly nezávisle ověřeny."
+  }
+]
