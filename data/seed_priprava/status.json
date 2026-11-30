@@ -139,15 +139,16 @@
     "2026-11-30: šestý průchod doplnil 5 nových akcí a obohatil 3 existující záznamy (Hřebejkárna, Bučovice, MACHI 50); přidán profil Pankhart. Aktuální počty: 2120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
     "2026-11-30: Rekurzivní větev The Fialky rozšířila sestavy Summer Punk Party 15. 8. 2026 a Starák Festu 14. 8. 2026. Doplněno 14 nových profilů kapel/interpretů a 15 profilových zdrojů; osm existujících profilů získalo doložené vazby na tyto akce. Eventy a místa nebyly duplikovány ani importovány; vše zůstává pending.",
     "2026-11-30: U The Fialky byly doplněny vazby na dva již evidované srpnové koncerty. Koupaliště Volyně bylo propojeno s akcí Summer Punk Party; pro Starák Fest bylo založeno místo Staré koupaliště v Říčanech u Prahy bez neověřené adresy. Produkce beze změny.",
-    "2026-11-30: Rekurzivní větev Hopes rozšířila výzkumný archiv o tři potvrzené koncerty v Plzni, Českých Budějovicích a Brně. Do centrálního katalogu doplněno 7 profilů (Boost, Curselife, Thotal, Hyacinth, Kölmo, YI, Last Encounter), rozšířen profil Incriminate o doložené město Lučenec a přidáno 13 zdrojů. Tři akce zůstávají v pracovním research archivu, nikoli v centrálním events.json."
+    "2026-11-30: Rekurzivní větev Hopes rozšířila výzkumný archiv o tři potvrzené koncerty v Plzni, Českých Budějovicích a Brně. Do centrálního katalogu doplněno 7 profilů (Boost, Curselife, Thotal, Hyacinth, Kölmo, YI, Last Encounter), rozšířen profil Incriminate o doložené město Lučenec a přidáno 13 zdrojů. Tři akce zůstávají v pracovním research archivu, nikoli v centrálním events.json.",
+    "2026-11-30: Větev Hopes → Hyacinth rozšířena o 13 archivních koncertních/festivalových uzlů z let 2021–2026. Doplněno 43 nových profilů účinkujících a 8 míst; neověřená identita/původ zůstává pending. Archiv je pracovní a před sloučením do centrálních events vyžaduje deduplikaci."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2120,
-      "bands": 889,
-      "venues": 710,
-      "sources": 961,
+      "bands": 932,
+      "venues": 718,
+      "sources": 970,
       "tours": 22
     },
     "allPending": true,
