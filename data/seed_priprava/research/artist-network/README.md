@@ -416,3 +416,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Pracovní katalogy po této dávce: 859 kapel, 706 míst a 926 zdrojů. Všechny nové entity a vazby zůstávají pending.
 - Automatická kontrola sedmi archivů: žádné chybějící `band_id`, `venue_id` ani `source_id`; zpětné vazby Band–Event a Band–Source jsou doplněny; žádné duplicitní stabilní ID kapel nebo míst nebylo nalezeno.
 - Produkční databáze, produkční SQL seed ani centrální event katalog nebyly měněny. Další fronta: úplnější koncertní archivy Interpunkce, Antistress, Riot Chaos a Nátěrové Hmota; následně nové prioritní kapely z line-upů jejich akcí. Hloubka výzkumu zůstává omezena na 10 hran od výchozí kapely Fosgen.
+
+
+## Rekurzivní pokračování – Interpunkce, release party v Tunel baru (30. 11. 2026)
+- Z koncertního přehledu Czechcore přidána budoucí akce 12. 12. 2026 v Tunel baru na Žižkově: release party split 12'' Brünner Todesmarsch a Interpunkce. Program uvádí Sarayevo, Brvdboi, Interpunkci a Brünner Todesmarsch; čas 18:00–22:00.
+- Doplněna nová vazba Band–Event do archivu Interpunkce a zpětné vazby do profilů Interpunkce a Brünner Todesmarsch. Pro dosud neověřené identity Sarayevo a Brvdboi byly založeny pouze pracovní profily s nevyplněným původem a žánrem.
+- Přidáno místo Tunel bar, Hartigova 895/59, Praha 3, s polohou doloženou samostatným profilem místa. Akce zůstává `announced`; k datu kontroly se ještě nekonala.
+- Produkční databáze, centrální `events.json` ani SQL seed nebyly změněny. Pokračovat ověřením koncertních archivů Interpunkce a dalších CZ/SK prioritních kapel z dosavadních line-upů; hloubka větve zůstává maximálně 10 hran od Fosgenu.
