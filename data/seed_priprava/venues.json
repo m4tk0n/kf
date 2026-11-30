@@ -1406,7 +1406,9 @@
       "src-sps-darkzin-venue-archive"
     ],
     "verification": "address_and_coordinates_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "fialky-2026-08-15-volyne"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -12755,6 +12757,25 @@
     "verification": "venue_name_and_event_relation_confirmed_by_performer_archive; address_not_verified",
     "event_ids": [
       "riot-chaos-2025-08-30-luzerady-garaz-statku"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "stare-koupaliste-ricany-u-prahy",
+    "name": "Staré koupaliště",
+    "city": "Říčany u Prahy",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026"
+    ],
+    "verification": "venue_name_and_city_confirmed_by_official_band_archive",
+    "event_ids": [
+      "fialky-2026-08-14-ricany-u-prahy"
     ],
     "status": "pending",
     "gps": null,
