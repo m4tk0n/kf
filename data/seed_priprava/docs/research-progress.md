@@ -137,11 +137,11 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní větev:** Punk Island SK – Dobrohošť, obnova ročníků 2002–2008 a ověření účinkujících.
-- **Dokončená jednotka:** Punk Island vol. 7 (18.–19. 7. 2008) uložen jako event se 38 položkami line-upu; přidány 23 nové band entity s plnou sadou SQL/rozšířených polí, ale s neověřenými hodnotami ponechanými null.
-- **Zdroje:** PUNKGEN 2008, Last.fm line-up, vlastní koncertní archiv The Fialky a katalog Muzikus; poslední z nich potvrzuje také pořadatele Agentúra DUNA.
-- **Další dotaz:** ověřit identitu a úplné profily 23 nově založených účinkujících; prioritně slovenské kapely, následně doplnit další ročníky 2002–2005.
-- **Otevřené body:** přesný fyzický areál Punk Islandu zůstává neověřen; denní rozpis většiny účinkujících pro 2008 není doložen.
+- **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008; rozšiřování do koncertní historie českých a slovenských prioritních kapel.
+- **Poslední dokončená jednotka:** Punk Island vol. 7 (18.–19. 7. 2008) uložen jako event se 38 unikátními účinkujícími; všech 38 band key má platný záznam v indexu. Přidány čtyři zdroje, 23 nových kapelních entit a obnoveny původní záznamy ve skupinových JSON souborech.
+- **Ověření:** `event_pu.json` obsahuje 38 kapel; index neobsahuje chybějící odkazy na kapely ani zdroje. Přesný fyzický areál zůstává neověřen.
+- **Další úloha:** ověřit úplné profily nových slovenských účinkujících z ročníku 2008; začít Hasiaci Prístroj (web, Facebook, město, země, žánr, telefon/e-mail, logo a další profily). Poté pokračovat ročníky 2002–2005.
+- **Zdroje pro ročník 2008:** `https://punkgen.sk/koncerty.php?year=2008`, `https://www.last.fm/festival/658298%2BPunk%2BIsland%2Bvol.7%2B%282008%29/lineup`, `https://thefialky.cz/koncerty-2000-2015/`, `https://www.muzikus.cz/muzikontakt-kategorie/festivaly-rock-pop-6-1-8/?dir=ASC&l=&off=2160&old=1&ord=1`.
 - **Produkční import:** zakázán.
 
 
@@ -187,3 +187,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Kontrola konzistence Punk Island vol. 7: doplněna chybějící položka Devil Street 13 a opraveno přepsání šesti existujících skupinových JSON souborů při prvním zápisu. Obnoveny původní záznamy The Eccos, The Kľemones, Trvalí Následky, Zóna A, Ska2tonic, SKA-Pécs, Prikázaný smer, Przeciw, Prosectura a Lay Out The Traps; přidány nové profily do stejných souborů bez ztráty starých záznamů. | `band_th.json`, `band_tr.json`, `band_zo.json`, `band_sk.json`, `band_pr.json`, `band_la.json`, `band_de.json`, `event_pu.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Ověřit počet 38 kapel a platnost všech indexových cest. |
+
+
+| 2026-11-30 | Punk Island vol. 7 uložen se 38 unikátními účinkujícími, 4 zdroji a 23 novými kapelními profily; index a všechny vazby ověřeny. Následná kontrola opravila chybějící Devil Street 13 a obnovila šest existujících skupinových souborů bez ztráty původních kapel. | `event_pu.json`, `band_*.json`, `source_pu.json`, `index.json`, tento soubor | `d51c165e74618d3083542b92b469fa3194709a56` (festival a první zápis); `30a23c8287525eb06d1191ef806af1a9079ef6d7` (oprava a obnova); `doplňuje se` | Pokračovat ověřením profilů nových účinkujících; venue zůstává neidentifikováno. |
