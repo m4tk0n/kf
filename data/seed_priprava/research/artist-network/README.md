@@ -457,3 +457,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přidáno 13 zdrojů a zdrojové vazby ke třem existujícím místům. Žádné nové místo ani centrální event nebyly vytvořeny.
 - Rekurze pokračuje přes CZ/SK účinkující Hyacinth, YI, Boost, Thotal, Last Encounter a Kölmo; zahraniční Curselife zůstává pouze účastníkem české akce.
 - Hloubka této větve dosahuje 4 hran od kořene The Fialky. Vše pending; produkce beze změny.
+
+
+## Rekurzivní větev Hyacinth – 13 akcí 2021–2026 (30. 11. 2026)
+- Navázáno přes Hopes → koncert 28. 2. 2026 → Hyacinth. Archiv Plzeňské hudby byl projit celý; vznikl soubor bands/hyacinth/events-2021-2026.json s 13 uzly.
+- U pěti festivalů byly otevřeny samostatné programové detaily a převzaty úplné sestavy: Netáhlofest II 2021, Dřemfest 10 2022, Šumava Against 2022, Slap Fest 2023 a Toutatis fest 2025. Dalších osm klubových koncertů má kompletní sestavy podle kapelního archivu.
+- Doplněno 43 nových profilů účinkujících a 8 míst. Neověřená metadata zůstávají prázdná; Trigger (D) je veden odděleně od existující kapely Trigger.
+- Hloubka větve The Fialky → Summer Punk Party → Hopes → společné koncerty → Hyacinth dosahuje 5 hran. Další rekurze: ověřit identitu a koncertní archivy nově nalezených CZ/SK kapel; zahraniční účinkující nerozšiřovat mimo doložené místní akce.
+- Všechno pending, před sloučením do centrálního event katalogu nutná deduplikace. Produkce beze změny.
