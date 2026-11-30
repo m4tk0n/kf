@@ -13,9 +13,9 @@
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
-| Stav právě probíhajícího hledání | **První obnovovací jednotka uložena; otevřený rozpor data 2006.** |
-| Priorita | Obnovit do nového katalogu doložené výsledky Punk Island 2002–2008, potom ověřit identitu a původ 99 dříve nalezených účinkujících a rozšiřovat jejich koncertní historii až do hloubky 10 hran. |
-| Další krok | Vyřešit rozpor data Punk Island V. 2006 (14.–15. 7. vs. 21.–22. 7.); poté obnovit ročníky 2002–2005 a 2007–2008. Následně ověřit identitu/původ účinkujících a pokračovat rekurzí do 10 hran. |
+| Stav právě probíhajícího hledání | **Tři festivalové ročníky (2006–2008) jsou v samostatných ročních souborech; kontrola indexu a vazeb prošla.** |
+| Priorita | Obnovit a ověřit ročníky Punk Island 2002–2005, potom dořešit rozpory ročníku 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
+| Další krok | Dohledat a obnovit ročník 2005 z přímých archivů PUNKGEN a Punk Portál, včetně zachování rozporů denního programu. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -27,7 +27,16 @@ Dřívější pracovní archiv této větve byl veden v cestách:
 - `data/seed_priprava/research/artist-network/festivals/punk-island/venues.json`
 - `data/seed_priprava/research/artist-network/festivals/punk-island/sources.json`
 
-Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesmí počítat jako s existujícími daty. Aktuální repozitář má při obnovení čistou datovou složku bez katalogových JSON souborů. Všechna nová data se proto zapisují podle aktuální metodiky přímo do `data/seed_priprava/`, bez podsložek podle typu. Staré počty a výsledky níže jsou pouze orientační historický checkpoint, nikoli tvrzení o aktuálně přítomných záznamech.
+Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesmí počítat jako s existujícími daty. Po resetu byly katalogové JSON soubory znovu postupně vytvořeny. Aktuální data jsou přímo v `data/seed_priprava/`, bez podsložek podle typu. Akce jsou nyní navíc rozdělené podle roku a dvoupísmenného prefixu názvu. Staré počty a výsledky níže jsou pouze orientační historický checkpoint, nikoli tvrzení o aktuálně přítomných záznamech.
+
+### Právě prohledávám
+
+- **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
+- **Uloženo:** Punk Island vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 3 eventy. Soubory: `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`.
+- **Kontrola:** všechny tři názvy souborů odpovídají roku `date_from` a prvním dvěma znakům normalizovaného názvu; index ukazuje na správný soubor; všech 111 vazeb účinkujících a všechny event source keys mají existující cílové záznamy v indexu.
+- **Aktivní další úkol:** obnovit ročník 2005, přímé zdroje PUNKGEN a Punk Portál; denní programy zachovat odděleně, pokud se rozcházejí.
+- **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
+- **Produkční import:** zakázán.
 
 ---
 
@@ -203,3 +212,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Změněna konvence ukládání akcí: povinný soubor `event_{YYYY}_{prefix}.json`, kde YYYY je rok `date_from` a prefix první dvě písmena normalizovaného názvu. Dosavadní tři Punk Island eventy rozděleny do `event_2006_pu.json`, `event_2007_pu.json` a `event_2008_pu.json`; stabilní event keys zachovány a index opraven včetně dosud chybějícího klíče ročníku 2008. | `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`, `index.json`, `status.json`, obě README | bude doplněn po commitu | Pokračovat obnovou Punk Island 2002–2005 a ukládat každou akci rovnou do souboru podle roku a prefixu. |
+
+
+| 2026-11-30 | Změněna konvence akcí na `event_{YYYY}_{prefix}.json`. Punk Island vol. 5–7 rozděleny podle roku; index a status opraveny. Ověřeno: 3 eventy, 111 účastí, žádné chybějící band/source reference. Commit `d086cbe8ed65f5b0605d92514589bffaa4e7bebf`. | `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`, `index.json`, `status.json`, README | `d086cbe8ed65f5b0605d92514589bffaa4e7bebf` | Obnovit Punk Island 2005; pokračovat bez duplicit. |
