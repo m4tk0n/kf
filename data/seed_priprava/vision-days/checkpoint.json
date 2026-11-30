@@ -57,7 +57,8 @@
     "Driák 2026: doplněny lineupy a event URL Punkrock for Ferdinand (7 kapel), Punkáči deťom (36 kapel), Houba & Nežfaleš Litoměřice, Punkové ukončení léta (10 kapel), Punkdistrofest Vol. II (11 kapel) a Krásný Volant fest (8 kapel). U Kravín festu doplněny první potvrzené kapely, neúplnost sestavy označena. Upřesněna přesná adresa Modré Vopice K Žižkovu 381/1.",
     "Driák 2026: doplněny a ověřeny klubové akce Vision Days & Driák Kladno (19:00 otevření), Aš (doplněna Cela pro Klárku), Bratislava Žalár (19:00) a Rakovník (20:30). Vimperk 16.10.2026 označen jako zrušený a sestava Vision Days, Driák, Houba potvrzena.",
     "Driák 2026: opraven chybně evidovaný termín Punkáči na sněhu z 28.2. na 14.3.2026 a doplněna úplná sestava (IZS, P.U.M, Houba, Vision Days, Punk Floid, Driák). U Rock'n'Rollem proti rakovině doplněn lineup Žádnej Stres, Benjaming's Clan, Driák a začátek 16:00. Doplněna samostatná akce Totální Nasazení & Driák Vrchlabí 28.11.2026 a pět prosincových koncertů Vision Days + Driák (Žilina, Brno s E!E, Liberec, Frýdek-Místek, Plzeň). Přidány profily pěti míst včetně ověřených adres/kontaktů; Melodka použila aktuální oficiální adresu, která se liší od staršího záznamu Darkzin.",
-    "Do pravidel seed schématu doplněna volitelná pole logo_url u kapel a poster_url u akcí včetně ověřování a zdrojování."
+    "Do pravidel seed schématu doplněna volitelná pole logo_url u kapel a poster_url u akcí včetně ověřování a zdrojování.",
+    "Driák 2026: doplněno ověřené vstupné u 13 akcí včetně předprodejních a místních cen; profily Driák a Vision Days doplněny o přímé URL oficiálních log."
   ],
   "counts": {
     "events_2026": 57,
@@ -83,7 +84,7 @@
     "the_fialky_events_2025": 41,
     "the_fialky_venues_2025": 41
   },
-  "current_position": "Pokračovat v ověřování Driák 2026: projít všechny jednotlivé event stránky v Darkzin pro kompletní line-upy, zejména květen až listopad; prověřit rozpory adres (Melodka, Rakovník) a doplnit GPS pro nová místa. Pak dokončit E!E 2025 zbývajících 51 míst a E!E 2026.",
+  "current_position": "Pokračovat v Driák 2026: dohledat plakáty jednotlivých akcí a další ověřené ceny; následně pokračovat v ověřování E!E 2025 zbývajících míst a E!E 2026. Ceny jsou uloženy jako price.currency + price.tiers[].",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
