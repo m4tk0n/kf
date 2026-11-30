@@ -358,7 +358,7 @@ async function renderRacesOverview() {
             .sort((a, b) => a.datum_od.localeCompare(b.datum_od));
         if (nextEventInfo) {
             if (ongoingEvents.length) {
-                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.map(event => event.nazev).filter(Boolean).join(', ')}`;
+                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.length}`;
                 nextEventInfo.classList.remove('hidden');
             } else if (upcomingEvents.length) {
                 const [eventYear, eventMonth, eventDay] = upcomingEvents[0].datum_od.split('-').map(Number);
