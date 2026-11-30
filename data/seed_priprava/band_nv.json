@@ -4,19 +4,54 @@
     "key": "band-nvu",
     "name": "NVÚ",
     "country": "CZ",
-    "genres": [],
-    "classification": "unclassified",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
       {
-        "key": "source-punkgen-2006-program",
-        "role": "festival_lineup",
+        "key": "source-nvu-bandzone",
+        "role": "band_profile",
         "supports": [
           "name",
-          "festival_participation"
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "bandzone_url",
+          "members",
+          "concert_count"
+        ]
+      },
+      {
+        "key": "source-nvu-projektpunk",
+        "role": "music_encyclopedia",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "history",
+          "discography"
         ]
       }
     ],
-    "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
-    "status": "pending"
+    "notes": "ProjektPunk uvádí 1987–, Hradec Králové; Bandzone potvrzuje město, punkrockový žánr a koncertní historii. Nezaměňovat s novější samostatnou kapelou !V.V.Ú.",
+    "status": "pending",
+    "name_normalized": "nvu",
+    "country_code": "CZ",
+    "city": "Hradec Králové",
+    "city_id": null,
+    "genre": "punk rock",
+    "formed": 1987,
+    "aliases": [
+      "N.V.Ú.",
+      "Nepřichází v úvahu"
+    ],
+    "description": "Česká punkrocková kapela z Hradce Králové, vznikla v roce 1987 přejmenováním skupiny Kmitací adaptér. Bandzone uvádí přes 2 000 koncertů po celé Evropě již v roce 2007.",
+    "bandzone_url": "https://bandzone.cz/nvu",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "confidence": 0.99
   }
 ]
