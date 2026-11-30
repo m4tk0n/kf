@@ -209,3 +209,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Důležitá kontrola: archivní položka Pod Parou 23. 8. 2008 je již součástí výchozího festivalového uzlu a nesmí být založena podruhé jako samostatný koncert PUNK FLOID.
 - Stav: pracovní audit pending. Produkční data nebyla změněna.
 - Další průchod: z 30 existujících eventů doplnit a ověřit účinkující, venue IDs a případné další kapely; následně pokračovat přes další prioritní CZ/SK kapely z festivalového line-upu tak, aby celková rekurze nepřekročila 10 hran od kořene.
+
+
+## Pod Parou 2008 – druhý a třetí průchod (2026-11-30)
+- `edges-02-lineups-venues.json` doplňuje prvních 30 auditovaných koncertních uzlů o spoluúčinkující opsané z oficiálního archivu PUNK FLOID a o jednoznačně odpovídající existující `venue_id`.
+- `edges-03-lineups-venues.json` pokračuje dalšími 29 uzly od 21. 6. do 20. 11. 2008. Výchozí festival Pod Parou 23. 8. je z dávky vynechán, protože jde o kořenovou akci a nesmí se duplikovat.
+- V tomto průchodu nebyly vytvořeny duplicitní eventy ani venue entity. Event ID byla ověřena proti profilu PUNK FLOID v `bands.json`; místa byla připojena pouze při jednoznačné shodě v `venues.json`.
+- Uvedení spoluúčinkující jsou jména z archivních položek, nikoli automaticky kompletní sestavy. Neznámé identity zůstávají bez `band_id`; neurčená místa bez `venue_id`. Všechny nové výzkumné vazby zůstávají `pending`.
+- Další fronta: dokončit zbytek archivu PUNK FLOID 2008 (od 21. 11. do 27. 12.), následně rozšířit celé programy festivalových uzlů (Mighty Sounds, Sitňan Fest, Punk do Police, Útulek Fest, Recykl Fest a Pod Parou) a prioritní CZ/SK kapely z nich zařadit do dalších rekurzivních větví. Hloubka maximálně 10 hran; produkce beze změny.
