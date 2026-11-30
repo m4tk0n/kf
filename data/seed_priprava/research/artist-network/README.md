@@ -263,10 +263,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 
 
 ## Koncertní síť 2026 – první průchod se dvěma hranami (30. 11. 2026)
-- Vytvořen soubor `events-2026-known-bands.json` s 11 konkrétními akcemi a 11 unikátními event ID. Každá akce má doložené vazby na existující kapely a katalogové místo (Band → Event → Venue, dvě hrany).
+- Vytvořen soubor `events-2026-known-bands.json` s 12 konkrétními akcemi a 12 unikátními event ID. Každá akce má doložené vazby na existující kapely a katalogové místo (Band → Event → Venue, dvě hrany).
 - Zpracované akce: PUNKROCK ON THE ROAD (Bratislava 14. 3., Brno 28. 3., Pardubice 10. 4.), Tři sestry open air (Praha 22. 5.), Zakoule Punk Fest (Praha 18. 6.), Brněnecfest (4. 7.), Nežfaleš + Houba (Litoměřice 4. 9.), Punk Floid & Volant (Brno 3. 10.), Punk Floid / Volant tour (Lesnice 7. 11.), Krásný Volant fest (Pardubice 14. 11.), Nežfaleš + Volant (Jindřichův Hradec 21. 11.) a Punk Floid & Volant (Praha 27. 11.).
 - Zásadní rozšíření line-upu: Zakoule Punk Fest má 8 doložených kapel a časy vystoupení; Brněnecfest má 18 doložených kapel a časový program 08:55–03:45. U Lesnice je neověřený textový účinkující Punkce ponechán bez band_id.
-- Propojeno 29 různých existujících kapel; nebylo nutné zakládat duplicitní profily. Bylo doplněno 8 zdrojů do `sources.json`, 11 event vazeb do katalogu míst a odpovídající event IDs do profilů kapel.
+- Propojeno 25 různých existujících kapel; nebylo nutné zakládat duplicitní profily. Bylo doplněno 8 zdrojů do `sources.json`, 12 event vazeb do katalogu míst a odpovídající event IDs do profilů kapel.
 - Zdroje: oficiální koncertní archivy Punk Floid, Volant, Nežfaleš a Totální nasazení a konkrétní detaily akcí Punk Floid.
 - Rozsah této dávky je první ověřený výběr, nikoli úplná kontrola všech 768 kapel. Další průchod má pokračovat po prioritních CZ/SK kapelách a hledat alespoň jednu doloženou akci 2026 na kapelu, kde existuje veřejný archiv.
 - Všechna data zůstávají `pending`; produkce nebyla změněna.
