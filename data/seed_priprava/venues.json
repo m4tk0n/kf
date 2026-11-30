@@ -742,7 +742,9 @@
     ],
     "verification": "address_confirmed",
     "event_ids": [
-      "zakoule-punkfest-2026-06-18-praha-modra-vopice"
+      "zakoule-punkfest-2026-06-18-praha-modra-vopice",
+      "soukromey-pozemek-2023-01-21-praha-modra-vopice",
+      "soukromey-pozemek-2024-02-03-praha-modra-vopice"
     ],
     "status": "pending",
     "gps": null,
@@ -12312,5 +12314,110 @@
     "gps": null,
     "phone": null,
     "url": null
+  },
+  {
+    "id": "bowling-bar-chmelnice-pribram",
+    "name": "Bowling Bar Chmelnice",
+    "city": "Příbram",
+    "country_code": "CZ",
+    "address": "Aloise Jiráska 264, 261 01 Příbram, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-soukromey-bandzone-archive-2023",
+      "src-soukromey-bandzone-archive-2024",
+      "src-venue-bowling-chmelnice-address"
+    ],
+    "verification": "Bandzone concert archive confirms venue identity; municipal facility record confirms address",
+    "event_ids": [
+      "soukromey-pozemek-2023-01-14-pribram-bowling-chmelnice",
+      "soukromey-pozemek-2024-02-17-pribram-bowling-chmelnice"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "parlament-club-plzen",
+    "name": "Parlament Club",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "address": "Kollárova 840/2, 301 00 Plzeň, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-soukromey-bandzone-archive-2023",
+      "src-soukromey-bandzone-archive-2024",
+      "src-venue-parlament-club-address"
+    ],
+    "verification": "Bandzone concert archive confirms venue use; official venue website confirms address",
+    "event_ids": [
+      "soukromey-pozemek-2023-01-27-plzen-parlament-club",
+      "soukromey-pozemek-2024-01-27-plzen-parlament-club"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://parlamentclubplzen.cz/"
+  },
+  {
+    "id": "auto-da-fe-music-pub-kladno",
+    "name": "AUTO DA FÉ music pub",
+    "city": "Kladno",
+    "country_code": "CZ",
+    "address": "Ocelárenská 1793, 272 01 Kladno, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-soukromey-bandzone-archive-2023",
+      "src-soukromey-bandzone-archive-2024",
+      "src-venue-auto-da-fe-address"
+    ],
+    "verification": "Bandzone concert archive confirms venue use; business directory confirms address",
+    "event_ids": [
+      "soukromey-pozemek-2023-02-11-kladno-auto-da-fe",
+      "soukromey-pozemek-2024-01-06-kladno-auto-da-fe"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://autodafe.eu"
+  },
+  {
+    "id": "habes-club-strakonice",
+    "name": "Habeš Club",
+    "city": "Strakonice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-soukromey-bandzone-archive-2023"
+    ],
+    "verification": "Bandzone concert archive confirms venue name and city; address not yet verified",
+    "event_ids": [
+      "soukromey-pozemek-2023-02-18-strakonice-habes-club"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "rockle-klub-ceske-budejovice",
+    "name": "Rockle Klub",
+    "city": "České Budějovice",
+    "country_code": "CZ",
+    "address": "Na Sadech 18, 370 01 České Budějovice, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-soukromey-bandzone-archive-2024",
+      "src-venue-rockle-klub-address"
+    ],
+    "verification": "Bandzone event detail confirms venue; official venue information confirms address",
+    "event_ids": [
+      "soukromey-pozemek-2024-02-10-ceske-budejovice-rockle"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://rockle-klub.metro.biz/"
   }
 ]
