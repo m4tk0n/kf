@@ -147,3 +147,14 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Punkreasův profil byl doplněn o ověřený žánr punk-metal, město Moldava nad Bodvou a oficiální web; všech deset event ID bylo připojeno k existujícímu profilu. Existující profily spoluúčinkujících byly propojeny pouze tam, kde byla identita jednoznačná.
 - Všech 10 uzlů je `pending`; jde o retrospektivní archivní evidence, nikoli vždy o nezávislý report z koncertu. U Punkáči deťom 2016 zůstává přesný areál neověřený a venue_id prázdné.
 - Žádná data nebyla importována do produkce. Další rekurzivní větev: projít koncertní archivy nově propojených prioritních CZ/SK kapel, začít HT, Sitňan, Nekultúra a Odpad; současně dohledat kompletní line-upy a přesné prostory u nových akcí. Hloubka celé sítě zůstává maximálně 10 hran.
+
+
+## Rekurzivní pokračování přes spoluúčinkující Punkreasu – další koncertní uzly (2026-11-30)
+- Navázáno přes kapely ODPAD, SITŇAN a HOTEN TOTEN (HT), které byly nalezeny v line-upech koncertů Punkreasu. Zapsány tři samostatné archivní větve; všechny záznamy zůstávají `pending`.
+- `bands/odpad/events-2023-2025.json`: 10 nových akcí od 3. 3. 2023 do 17. 1. 2025. Oficiální koncertní archiv Odpad potvrzuje datum, akci a místo. U 3. 3. 2023 PUNKGEN nezávisle potvrzuje line-up DF, Odpad, Cliftons; u 21. 10. 2023 je sestava částečně doložena databází Festivaly.eu.
+- `bands/sitnan/events-2026.json`: 3 nové akce – Včelín Martin (14. 3.), Weranda Bratislava (9. 5.) a Mariatchi Nitra (30. 5.). Zapsány všechny doložené názvy účinkujících; Pankhart a Hochštapleri nebyli automaticky spárováni s neověřenými profily.
+- `bands/ht/events-2026.json`: Zatrest Fest vol. 5 v Chomoutově (20. 6. 2026), včetně kompletního oznámeného programu. HT je propojeno s existujícím profilem `ht`; duplicitní kandidátní profil `hoten-toten` zatím nebyl sloučen.
+- Doplněny zdroje pro archiv Odpad, PUNKGEN 2023, koncertní archiv Sitňanu, detailní event stránky 2026 a program Zatrest Festu. Doplněna dvě místa: Vibes (Prešov) a TJ Sokol Chomoutov; adresy zůstávají prázdné, pokud nebyly doloženy.
+- Nové event IDs byly před zápisem porovnány s event IDs všech existujících profilů kapel; duplicity nebyly nalezeny. Všechny vazby na katalogová band/venue/source IDs byly kontrolovány před zápisem.
+- Další fronta: pokračovat přes DF, Cliftons, Editor, ŠHT, Zločin, Dimenzia X, Polnapol, Punk Floid a Čertůf Punk; nejprve ověřit identitu a prioritu CZ/SK, poté procházet koncertní archivy prioritních kapel. Hloubka celé sítě zůstává maximálně 10 hran.
+- Produkční katalog ani databáze nebyly změněny.
