@@ -197,17 +197,18 @@
   },
   {
     "id": "zivak-rakovnik",
-    "name": "Živák",
+    "name": "Multižánrový Klub Živák",
     "city": "Rakovník",
     "country_code": "CZ",
-    "address": null,
+    "address": "V Jamce 2479, 269 01 Rakovník II, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee-venue-zivak"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 739 073 021",
+    "url": "https://www.facebook.com/klubzivak"
   },
   {
     "id": "restaurace-na-veselce-nova-ves-u-bakova-nad-jizerou",
@@ -522,12 +523,16 @@
     "name": "areál hasičského hřiště za teplárnou",
     "city": "Brněnec",
     "country_code": "CZ",
-    "address": null,
+    "address": "Podlesí 9, 569 04 Brněnec, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee-venue-brnenec"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.6331037,
+      "longitude": 16.5168888
+    },
     "phone": null,
     "url": null
   },
@@ -662,14 +667,18 @@
     "name": "kravín Chválkov",
     "city": "Chválkov u Kamenice nad Lipou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Chválkov 1, 394 93 Kamenice nad Lipou, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee-venue-kravin"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.3249323,
+      "longitude": 14.9652078
+    },
     "phone": null,
-    "url": null
+    "url": "https://kravinfest.cz/"
   },
   {
     "id": "krinicke-namesti-krasna-lipa",
