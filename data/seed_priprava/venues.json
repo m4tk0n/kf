@@ -1422,5 +1422,45 @@
     "gps": null,
     "phone": null,
     "url": null
+  },
+  {
+    "id": "dum-osvety-rakovnik",
+    "name": "Dům osvěty Rakovník",
+    "city": "Rakovník",
+    "country_code": "CZ",
+    "address": "Dukel. hrdinů 59/2, 269 01 Rakovník, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-dum-osvety-rakovnik-address",
+      "src-vision-days-event-rakovnik-2026"
+    ],
+    "verification": "address_confirmed_by_event_listing",
+    "event_ids": [
+      "vision-days-2026-11-27-rakovnik"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://www.kulturnicentrum.cz/kalendar-akci/dum-osvety/"
+  },
+  {
+    "id": "klub-macko-karlovy-vary",
+    "name": "Klub Máčko",
+    "city": "Karlovy Vary",
+    "country_code": "CZ",
+    "address": "Lidická 580/61, 360 01 Karlovy Vary, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-klub-macko-karlovy-vary-address",
+      "src-vision-days-event-karlovy-vary-2026"
+    ],
+    "verification": "address_confirmed_by_business_listing",
+    "event_ids": [
+      "vision-days-2026-11-28-karlovy-vary"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 608 834 903",
+    "url": "https://www.facebook.com/klub.macko"
   }
 ]

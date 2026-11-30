@@ -13,43 +13,33 @@ Katalogové návrhy akcí, kapel, míst a turné jsou ve stavu `pending`; nejsou
 
 ## SQL seed do databázové fronty
 
-Při čisté instalaci se připravené záznamy vloží do tabulky `pending` těmito soubory v `install/sql/seed/`:
+Při čisté instalaci se připravené záznamy vloží do tabulky `pending` soubory v `install/sql/seed/`:
 
-- `70_seed_pending_events.sql` – 1,325 akcí (typ pending 1)
-- `71_seed_pending_bands.sql` – 130 kapel (typ pending 2)
-- `72_seed_pending_venues.sql` – 67 míst (typ pending 3)
-- `73_seed_pending_sources.sql` – 286 zdrojů (typ pending 6)
+- `70_seed_pending_events.sql` – 1,327 akcí (typ pending 1)
+- `71_seed_pending_bands.sql` – 131 kapel (typ pending 2)
+- `72_seed_pending_venues.sql` – 69 míst (typ pending 3)
+- `73_seed_pending_sources.sql` – 291 zdrojů (typ pending 6)
 - `74_seed_pending_tours.sql` – 18 turné (typ pending 7)
 
-Plný původní záznam je uložen v `pending.payload`; při prvním otevření návrhu se z něj vytvoří pracovní JSON v `data/pending/`. SQL soubory vkládají návrhy jako pending pod systémovým účtem AI. Nepublikují je do katalogových tabulek. SQL soubory se spouštějí pouze při instalaci / opětovném spuštění instalátoru, nikoli běžným FTP nahráním.
+Plný původní záznam je uložen v `pending.payload`; návrhy se nevkládají do katalogových tabulek. SQL soubory se spouštějí pouze při instalaci / opětovném spuštění instalátoru, nikoli běžným FTP deployem.
 
 ## Propojení
 
-Vazby používají stabilní textová ID, nikoli pořadí záznamů:
-
-- akce: `venue_id`, `performances[].band_id`, `tour_ids`, `source_ids`
-- kapely: `event_ids`, `tour_ids`, `sources`
-- místa: `event_ids`, `source_ids`
-- turné: `event_ids`, `band_ids`, `source_ids`
-
-Neznámé vazby zůstávají prázdné nebo `null`; nevytvářejí se odhadem.
+Vazby používají stabilní textová ID, nikoli pořadí záznamů: akce → místa, vystoupení → kapely, akce → turné, turné → zastávky a kapely. Neznámé vazby zůstávají prázdné nebo `null`; nevytvářejí se odhadem.
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,325 akcí, 130 kapel, 67 míst, 18 turné a 286 zdrojů.
-- Všechna ID akcí, kapel, míst, zdrojů a zastávek turné jsou jedinečná; všechny existující vazby procházejí kontrolou integrity.
+- 1,327 akcí, 131 kapel, 69 míst, 18 turné a 291 zdrojů.
+- Všechna ID i existující vazby procházejí kontrolou integrity.
 - 1,165 akcí je bez přiřazeného místa.
 - U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
-- Doplněno šest koncertů VISION DAYS v prosinci 2026 včetně doložených cen, začátků, účinkujících a míst. Pět zastávek je propojeno do doloženého turné `Ať je na co vzpomínat tour 2026`; Košice 5. 12. je samostatná akce.
-- Instalační SQL soubory 70–74 byly znovu vygenerovány přímo z aktuálních JSON souborů a mají shodné počty.
-
-## Důležité
-
-`status: "pending"` označuje stav katalogového návrhu v přípravném balíčku. SQL seed vytváří skutečné řádky v databázové frontě a ukládá celý původní JSON záznam do `pending.payload`. SQL soubory se vykonávají při instalaci, nikoli při běžném FTP deployi.
+- Doplněny další dvě zastávky Ať je na co vzpomínat tour 2026: 27. 11. Rakovník a 28. 11. Karlovy Vary. Turné nyní obsahuje sedm doložených zastávek. Košice 5. 12. s Volantem je samostatná akce.
+- Doplněn profil ADHD Helmut a místa Dům osvěty Rakovník a Klub Máčko Karlovy Vary.
+- Všechny záznamy v JSON a instalačních SQL jsou pending.
 
 ## Cena, plakát a logo
 
-- **Akce:** volitelné pole `price` má tvar `{"currency":"CZK","tiers":[{"amount":300,"note":"předprodej"},{"amount":350,"note":"na místě"}]}`. Každá doložená cenová hladina je samostatná položka; `note` může být `null`. U zdarma lze použít částku 0 s poznámkou `zdarma`. Pokud cena není ověřená, pole se vynechá nebo zůstane `null`.
-- **Akce:** volitelné pole `poster_url` je přímá URL plakátu konkrétní akce; neukládat běžnou fotografii nebo výchozí obrázek stránky.
+- **Akce:** volitelné pole `price` má tvar `{"currency":"CZK","tiers":[{"amount":300,"note":"předprodej"},{"amount":350,"note":"na místě"}]}`. Pokud cena není ověřená, pole se vynechá nebo zůstane `null`.
+- **Akce:** volitelné pole `poster_url` je přímá URL plakátu konkrétní akce.
 - **Kapela:** volitelné pole `logo_url` je přímá URL ověřeného loga kapely; neukládat fotografii kapely.
 - Ceny, plakáty a loga musí mít odpovídající zdroj v `sources.json` a odkaz na zdroj v záznamu.

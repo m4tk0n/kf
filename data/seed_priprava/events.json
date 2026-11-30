@@ -40675,5 +40675,107 @@
     "status": "pending",
     "url": null,
     "phone": null
+  },
+  {
+    "id": "vision-days-2026-11-27-rakovnik",
+    "name": "VISION DAYS & Driák - Rakovník 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-27",
+    "end_date": "2026-11-27",
+    "city": "Rakovník",
+    "country_code": "CZ",
+    "venue_id": "dum-osvety-rakovnik",
+    "venue_name": "Dům osvěty Rakovník",
+    "lineup_completeness": "official_band_calendar_and_independent_event_listing",
+    "performances": [
+      {
+        "date": "2026-11-27",
+        "name": "VISION DAYS",
+        "country_code": "CZ",
+        "band_id": "vision-days"
+      },
+      {
+        "date": "2026-11-27",
+        "name": "DRIÁK",
+        "country_code": "CZ",
+        "band_id": "driak"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 280,
+          "note": "předprodej"
+        },
+        {
+          "amount": 350,
+          "note": "na místě"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-vision-days-official-concert-calendar",
+      "src-vision-days-event-rakovnik-2026",
+      "src-dum-osvety-rakovnik-address"
+    ],
+    "tour_ids": [
+      "vision-days-at-je-na-co-vzpominat-tour-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "vision-days-2026-11-28-karlovy-vary",
+    "name": "VISION DAYS & ADHD Helmut - Karlovy Vary 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "city": "Karlovy Vary",
+    "country_code": "CZ",
+    "venue_id": "klub-macko-karlovy-vary",
+    "venue_name": "Klub Máčko",
+    "event_start_time": "19:00",
+    "lineup_completeness": "official_band_calendar_and_independent_event_listing",
+    "performances": [
+      {
+        "date": "2026-11-28",
+        "name": "VISION DAYS",
+        "country_code": "CZ",
+        "band_id": "vision-days"
+      },
+      {
+        "date": "2026-11-28",
+        "name": "ADHD Helmut",
+        "country_code": "CZ",
+        "band_id": "adhd-helmut"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 220,
+          "note": "předprodej"
+        },
+        {
+          "amount": 270,
+          "note": "na místě"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-vision-days-official-concert-calendar",
+      "src-vision-days-event-karlovy-vary-2026",
+      "src-adhd-helmut-bandzone-archive",
+      "src-klub-macko-karlovy-vary-address"
+    ],
+    "tour_ids": [
+      "vision-days-at-je-na-co-vzpominat-tour-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
   }
 ]

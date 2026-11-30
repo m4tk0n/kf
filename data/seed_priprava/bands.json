@@ -2952,7 +2952,8 @@
       "vision-days-2026-12-11-brno",
       "vision-days-2026-12-12-liberec",
       "vision-days-2026-12-18-frydek-mistek",
-      "vision-days-2026-12-19-plzen"
+      "vision-days-2026-12-19-plzen",
+      "vision-days-2026-11-27-rakovnik"
     ],
     "tour_ids": [
       "vision-days-at-je-na-co-vzpominat-tour-2026"
@@ -3787,7 +3788,9 @@
       "src-punkaci-program-2025",
       "src-vision-days-bandzone-archive",
       "src-vision-days-official-concert-calendar",
-      "src-vision-days-volant-kosice-2026"
+      "src-vision-days-volant-kosice-2026",
+      "src-vision-days-event-rakovnik-2026",
+      "src-vision-days-event-karlovy-vary-2026"
     ],
     "verification": "country_code_labelled_in_official_program_or_concert_archive",
     "event_ids": [
@@ -3848,7 +3851,9 @@
       "vision-days-2026-12-11-brno",
       "vision-days-2026-12-12-liberec",
       "vision-days-2026-12-18-frydek-mistek",
-      "vision-days-2026-12-19-plzen"
+      "vision-days-2026-12-19-plzen",
+      "vision-days-2026-11-27-rakovnik",
+      "vision-days-2026-11-28-karlovy-vary"
     ],
     "tour_ids": [
       "vision-days-at-je-na-co-vzpominat-tour-2026"
@@ -4443,5 +4448,28 @@
     "city": null,
     "url": null,
     "phone": null
+  },
+  {
+    "id": "adhd-helmut",
+    "name": "ADHD Helmut",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-adhd-helmut-bandzone-archive"
+    ],
+    "verification": "bandzone_profile_confirms_origin_genre_and_history",
+    "event_ids": [
+      "vision-days-2026-11-28-karlovy-vary"
+    ],
+    "tour_ids": [
+      "vision-days-at-je-na-co-vzpominat-tour-2026"
+    ],
+    "status": "pending",
+    "city": "Hájek",
+    "url": "https://bandzone.cz/adhdhelmut",
+    "phone": null,
+    "logo_url": null
   }
 ]
