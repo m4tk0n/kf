@@ -239,7 +239,8 @@
     "source_ids": [
       "src-punkgen-archive",
       "src-venue-mir-address",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-klub-mir-official"
     ],
     "verification": "address_and_coordinates_confirmed",
     "event_ids": [
@@ -250,8 +251,8 @@
     ],
     "status": "pending",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 776 882 405",
+    "url": "https://www.klubmir.cz/"
   },
   {
     "id": "zalar-bratislava",
@@ -792,7 +793,8 @@
     },
     "source_ids": [
       "src-venue-modra-vopice",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-modra-vopice-official"
     ],
     "verification": "address_confirmed",
     "event_ids": [
@@ -809,7 +811,7 @@
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.modravopice.cz/"
   },
   {
     "id": "vagon-praha",
@@ -818,7 +820,8 @@
     "country_code": "CZ",
     "address": "Národní 25, 110 00 Praha 1, Česká republika",
     "source_ids": [
-      "src-venue-vagon"
+      "src-venue-vagon",
+      "src-venue-vagon-official"
     ],
     "verification": "address_confirmed",
     "event_ids": [
@@ -841,8 +844,8 @@
     ],
     "status": "pending",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 733 737 301",
+    "url": "https://vagon.cz/"
   },
   {
     "id": "mc-fabrika-ceske-budejovice",
