@@ -142,3 +142,11 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 
 - Doplněna zpětná vazba místa Koupaliště Volyně na akci Summer Punk Party a nové pracovní místo Staré koupaliště v Říčanech u Prahy (bez adresy, protože nebyla ověřena). Aktuální katalogy: 2 120 akcí, 882 kapel, 710 míst, 948 zdrojů a 22 turné.
+
+
+## Rekurzivní větev Hopes – koncerty 2026 (30. 11. 2026)
+
+- Do pracovního archivu events-2026-known-bands.json přidány tři doložené koncerty: 24. 1. Plzeň (Boost, Curselife, Hopes, Thotal), 27. 2. České Budějovice (Hopes, Krang, YI, Last Encounter) a 28. 2. Brno (Hopes, Krang, Hyacinth, Incriminate, Kölmo, YI).
+- Do bands.json doplněno 7 profilů: Boost, Curselife, Thotal, Hyacinth, Kölmo, YI a Last Encounter. Existující profil Incriminate doplněn o město Lučenec.
+- Nové koncerty zůstávají v pracovním výzkumném archivu; centrální events.json nebyl měněn. Místa jsou již v katalogu, doplněny pouze zdrojové vazby.
+- Aktuální centrální počty: 2 120 akcí, 889 kapel, 710 míst, 961 zdrojů a 22 turné. Produkční data ani SQL seed nebyly změněny.
