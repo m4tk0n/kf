@@ -301,20 +301,28 @@
     "country_code": "CZ",
     "venue_name": "Pivovar Ferdinand",
     "performers_announced": [
-      "Driák"
+      "Punk Floid",
+      "RV4",
+      "VT Marvin",
+      "Driák",
+      "Blank Out",
+      "Dezinfekce",
+      "Reckless"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-ferdinand"
+      "src-driak-venue-ferdinand",
+      "src-driak-event-ferdinand"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/punkrock-for-ferdinand-2026-vol-13-/",
+    "phone": null,
+    "event_start_time": "14:00"
   },
   {
     "id": "driak-2026-07-04-brnenec-areal-hasicskeho-hriste-za-teplarnou",
@@ -602,19 +610,28 @@
     "country_code": "CZ",
     "venue_name": "kravín Chválkov",
     "performers_announced": [
-      "Driák"
+      "Totální nasazení",
+      "Nežfaleš",
+      "The Fialky",
+      "Driák",
+      "Vision Days",
+      "Volant",
+      "Tragedis",
+      "E!E",
+      "Nízká úroveň"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "named_co_performers_only",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-driak-event-kravin"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://www.festiky.cz/kravin-fest-2026/",
     "phone": null
   },
   {
@@ -700,19 +717,55 @@
     "country_code": "SK",
     "venue_name": "Kemping Rybníky Opatovce",
     "performers_announced": [
-      "Driák"
+      "The Fialky",
+      "Nežfaleš",
+      "Vision Days",
+      "Punk Floid",
+      "Booze & Glory",
+      "Driák",
+      "Total Chaos",
+      "Hoten Toten",
+      "Stará Puška",
+      "Supertesla",
+      "Proti směru",
+      "Fail Together",
+      "Tragedis",
+      "Perkele",
+      "Curlies",
+      "Green Monster",
+      "Bratislavské dievčatá",
+      "Štamgasti",
+      "The Rumkicks",
+      "Crossczech",
+      "Punkreas",
+      "Märnø",
+      "Saints & Sinners",
+      "Plus Mínus",
+      "Dimenzia X",
+      "Me Against All",
+      "True Reason",
+      "Grobiani",
+      "Dafy and the Rafters",
+      "Ska Petarda",
+      "Zotrwačnosť",
+      "Agata",
+      "Cybo",
+      "Springless",
+      "Bilbo",
+      "Mental Tension"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-opatovce"
+      "src-driak-venue-opatovce",
+      "src-driak-event-punkaci-detom"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://kdykam.com/cs/event/90032/",
     "phone": null
   },
   {
@@ -727,20 +780,22 @@
     "performers_announced": [
       "Houba",
       "Nežfaleš",
-      "Driák"
+      "Driák",
+      "Bermudskej kvádr"
     ],
     "band_ids": [
       "houba",
       "nezfales",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-event-houba-nezfales"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://houba.info/clanek/podzimni-koncerty-s-nezfales-a-jet8/",
     "phone": null
   },
   {
@@ -753,19 +808,29 @@
     "country_code": "CZ",
     "venue_name": "Pivnice Kufr",
     "performers_announced": [
-      "Driák"
+      "Driák",
+      "Volant",
+      "Vision Days",
+      "Cémur Šámur",
+      "Fiasko",
+      "Bermudskej kvádr",
+      "IQ:60",
+      "HV Kvartet",
+      "EKG Blues",
+      "Šicí stroj band"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-kufr"
+      "src-driak-venue-kufr",
+      "src-driak-event-punkove-ukonceni"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://www.foodyas.com/CZ/Vrchlab%C3%AD/177221498815083/Pivnice-Kufr-Vrchlab%C3%AD",
     "phone": null
   },
   {
@@ -883,7 +948,7 @@
   },
   {
     "id": "driak-2026-10-10-praha-modra-vopice",
-    "name": "Punkdistrofest 2026 (vol.2)",
+    "name": "Punkdistrofest Vol. II 2026",
     "event_type": "festival",
     "start_date": "2026-10-10",
     "end_date": "2026-10-10",
@@ -891,19 +956,31 @@
     "country_code": "CZ",
     "venue_name": "Modrá Vopice",
     "performers_announced": [
-      "Driák"
+      "Vision Days",
+      "Driák",
+      "!V.V.Ú.",
+      "Bez Šance",
+      "Posilový autobus",
+      "IQ:60",
+      "Rumble Ansamble",
+      "Upside Down!cz",
+      "IZS",
+      "Švagrův Punk",
+      "Zvýšený riziko"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-event-punkdistrofest"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://goout.net/cs/punkdistrofest-vol-ii/szrvciy/",
+    "phone": null,
+    "event_start_time": "13:00"
   },
   {
     "id": "driak-2026-10-16-vimperk-hotel-zlata-hvezda-vimperk",
@@ -1023,7 +1100,7 @@
   },
   {
     "id": "driak-2026-11-14-pardubice-abc-klub",
-    "name": "Volant fest 2026",
+    "name": "Krásný Volant fest 2026",
     "event_type": "festival",
     "start_date": "2026-11-14",
     "end_date": "2026-11-14",
@@ -1031,22 +1108,30 @@
     "country_code": "CZ",
     "venue_name": "ABC klub",
     "performers_announced": [
+      "Volant",
+      "Totální nasazení",
+      "Stará puška",
+      "Punk Floid",
       "Driák",
-      "Volant"
+      "Vision Days",
+      "Ýmo Mihai",
+      "V.P.R."
     ],
     "band_ids": [
       "driak",
       "volant"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-abc"
+      "src-driak-venue-abc",
+      "src-driak-event-volantfest"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://www.smsticket.cz/vstupenky/73350-krasny-volant-fest-2026-abc-klub-pardubice-totalni-nasazeni-punk-floid",
+    "phone": null,
+    "event_start_time": "16:00"
   },
   {
     "id": "driak-2026-11-27-rakovnik-dum-osvety",
