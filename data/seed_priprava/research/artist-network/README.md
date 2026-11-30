@@ -10,6 +10,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Zuby nehty
 
 ## Zapsané koncertní archivy
+- `festivals/punk-island/events.json` – historické ročníky Punk Island 2002–2008 a obnovená série Cestujúci Punk Island Fest 2025–2027; 12 samostatných akcí, neúplné historické line-upy označeny.
 - `bands/stopif/events-2021-2026.json` – 7 akcí z let 2021–2026 včetně festivalů, klubových koncertů a společných line-upů.
 - `bands/davova-psychoza/events-2022.json` – 20 záznamů 35 rokov tour 2022, včetně doložených supportů a festivalových sestav.
 - `bands/davova-psychoza/events-2025.json` – 24 záznamů: 23 zastávek 2025 tour a společná akce Marcel & Davová Psychóza na Subzero.
@@ -84,3 +85,15 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Doplněna 3 místa do `venues.json`: Robotnícky dom (adresa potvrzena městským programem), Orlovňa (místo potvrzeno, adresa neověřena) a Pláž pod Ufom (místo potvrzeno, adresa neověřena). Všechna zůstávají `pending`.
 - U Punkáči deťom je uložen zveřejněný lineup jako názvy účinkujících. Jednotlivé band IDs se doplní až po deduplikaci; nevytvářet nové kapely jen podle textové varianty názvu.
 - Další úloha: dohledat přesný hrací den Slobodné Európy na Pohodě a Punkáči deťom, ověřit čtyři zbývající prosincové zastávky a rozpracovat festivalový lineup Punkáči deťom jako samostatnou síť kapel a dalších akcí.
+
+
+## Pokračování výzkumu – Punk Island, všechny dohledané ročníky (30. 11. 2026)
+- Založena samostatná větev `festivals/punk-island/events.json`.
+- Historická open-air řada v Dobrohošti: 2002 (vol. 1), 2003 (pravděpodobně vol. 2 – číslování není přímo potvrzeno), 2004 (vol. 3), 2005 (IV), 2006 (vol. 5), 2007 (vol. 6) a 2008 (poslední původní ročník).
+- Roky 2003–2007 mají doložená data 18.–19. 7. 2003, 16.–17. 7. 2004, 22.–23. 7. 2005, 21.–22. 7. 2006 a 20.–21. 7. 2007. Pro rok 2002 je doložen 19. 7.; pro 2008 18.–19. 7.
+- U ročníků 2004, 2005, 2006 a 2007 jsou zapsány dostupné sestavy; 2007 má časový program po dnech. U 2002, 2003 a 2008 zůstává lineup částečný. Nejsou přenášena jména z jiných ročníků.
+- Návrat po 17 letech proběhl v klubovém formátu Cestujúci Punk Island Fest: Bratislava 19. 12. 2025 (MMC), Košice 24. 1. 2026 (Collosseum). Další pokračování vol. 2 je oznámeno pro Bratislavu 18. 12. 2026, Košice 23. 1. 2027 a Banskou Bystrici 20. 2. 2027.
+- Zapsáno celkem 12 samostatných event uzlů; festivalový areál Dobrohošť a Urban Spot byly doplněny do `venues.json`. Existující místa MMC, Collosseum a Randal Club jsou propojena na existující venue IDs.
+- Přidány zdroje k ročníkům 2002–2008 a obnovené sérii 2025–2027. Do katalogu kapel byla doplněna ZÓNA A a existující profily byly propojeny s příslušnými festivalovými akcemi.
+- Všechna data zůstávají `pending`; produkce nebyla změněna.
+- Otevřené úkoly: ověřit úplné line-upy 2002, 2003 a 2008; dohledat dobové plakáty a původní oficiální archiv festivalu; potvrdit přesné venue/adresu areálu Dobrohošť; rozšířit line-upy 2004–2006 z plakátů a fotografií; dohledat další účinkující a jejich koncertní síť do hloubky 10 hran.
