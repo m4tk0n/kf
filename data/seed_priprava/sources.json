@@ -10317,5 +10317,41 @@
       "lineups"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-dasa-fon-flasa-bandzone-archive",
+    "name": "Dáša Fon Fľaša – koncertní archiv 2020",
+    "url": "https://bandzone.cz/dasafonflasa?at=gig&gy=2020&np=5",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "concert_dates",
+      "venue_names",
+      "cities",
+      "lineups"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-pivnica-bandzone-profile",
+    "name": "Pivnica – profil a koncertní přehled",
+    "url": "https://bandzone.cz/pivnica",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_history",
+      "concert_dates",
+      "venue_names",
+      "co_performers"
+    ],
+    "status": "pending"
   }
 ]
