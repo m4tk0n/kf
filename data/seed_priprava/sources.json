@@ -13072,5 +13072,173 @@
       "lineup"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-soukromey-bandzone-archive-2023",
+    "name": "Soukromey pozemek – archiv koncertů 2023",
+    "url": "https://bandzone.cz/soukromeypozemek?at=gig&gy=2023",
+    "publisher": "Bandzone / Soukromey pozemek",
+    "source_type": "band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_names",
+      "venue_names",
+      "listed_co_performers",
+      "event_start_times",
+      "event_end_times"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-bandzone-archive-2024",
+    "name": "Soukromey pozemek – archiv koncertů 2024",
+    "url": "https://bandzone.cz/soukromeypozemek?at=gig&gy=2024",
+    "publisher": "Bandzone / Soukromey pozemek",
+    "source_type": "band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_names",
+      "venue_names",
+      "listed_co_performers",
+      "event_start_times",
+      "event_end_times"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-zasekly-stroje-bandzone-profile",
+    "name": "Zaseklý stroje – profil kapely",
+    "url": "https://bandzone.cz/zs",
+    "publisher": "Bandzone / Zaseklý stroje",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "official_profile"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-stale-nic-bandzone-profile",
+    "name": "Stále nič – profil kapely",
+    "url": "https://bandzone.cz/stalenic",
+    "publisher": "Bandzone / Stále nič",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "official_profile"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-zbytkac-plzenskahudba-profile",
+    "name": "Zbytkáč – profil a koncertní přehled",
+    "url": "https://www.plzenskahudba.cz/kapely.php?detail=9790",
+    "publisher": "Plzeňská hudba",
+    "source_type": "regional_band_profile_and_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "concert_dates",
+      "venue_names",
+      "co_performers"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-stamp-out-system-bandzone-profile",
+    "name": "Stamp Out System – profil kapely",
+    "url": "https://bandzone.cz/stampoutsystemsos",
+    "publisher": "Bandzone / Stamp Out System",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "official_profile"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-flaska-visocini-bandzone-profile",
+    "name": "Flaška visočini – profil kapely",
+    "url": "https://bandzone.cz/flaskavisocini",
+    "publisher": "Bandzone / Flaška visočini",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "formation_period",
+      "official_profile"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-venue-bowling-chmelnice-address",
+    "name": "Bowling Chmelnice Příbram – adresa areálu",
+    "url": "https://sport.pribram.eu/zarizeni/bowling-chmelnice",
+    "publisher": "Město Příbram",
+    "source_type": "municipal_facility_record",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-venue-parlament-club-address",
+    "name": "Parlament Club Plzeň – adresa",
+    "url": "https://parlamentclubplzen.cz/",
+    "publisher": "Parlament Club",
+    "source_type": "official_venue_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-venue-auto-da-fe-address",
+    "name": "AUTO DA FÉ music pub Kladno – adresa",
+    "url": "https://www.firmy.cz/detail/13121928-auto-da-fe-music-pub-kladno.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-venue-rockle-klub-address",
+    "name": "Rockle Klub České Budějovice – adresa",
+    "url": "https://rockle-klub.metro.biz/?lang=cs",
+    "publisher": "Rockle Klub",
+    "source_type": "official_venue_information",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
   }
 ]
