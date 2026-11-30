@@ -119,6 +119,24 @@ async function renderCalendar() {
             number.textContent = iteratorDate.getDate();
             header.appendChild(number);
             dayCell.appendChild(header);
+
+            // Barevné linky ukazují souvislou platnost každé akce.
+            const eventLines = document.createElement('div');
+            eventLines.className = 'race-event-lines';
+            eventsForDay
+                .slice()
+                .sort((a, b) => (a.datum_od || '').localeCompare(b.datum_od || '') || (a.nazev || '').localeCompare(b.nazev || ''))
+                .forEach(event => {
+                    const line = document.createElement('span');
+                    line.className = 'race-event-line';
+                    line.style.backgroundColor = event.barva || (event.typ === 'zavod' ? '#28a745' : event.typ === 'medaile' ? '#d6a400' : '#4090ff');
+                    line.classList.toggle('is-start', (event.datum_od || '') === dateStr);
+                    line.classList.toggle('is-end', (event.datum_do || event.datum_od || '') === dateStr);
+                    line.title = event.nazev || 'Akce';
+                    eventLines.appendChild(line);
+                });
+            if (eventLines.childElementCount > 0) dayCell.appendChild(eventLines);
+
             dayCell.appendChild(shifts);
             if (dots.childElementCount > 0) dayCell.appendChild(dots);
             if (todayImgHtml) {
