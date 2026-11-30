@@ -10,6 +10,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Zuby nehty
 
 ## Zapsané koncertní archivy
+- `bands/stopif/events-2021-2026.json` – 7 akcí z let 2021–2026 včetně festivalů, klubových koncertů a společných line-upů.
 - `bands/davova-psychoza/events-2022.json` – 20 záznamů 35 rokov tour 2022, včetně doložených supportů a festivalových sestav.
 - `bands/davova-psychoza/events-2025.json` – 24 záznamů: 23 zastávek 2025 tour a společná akce Marcel & Davová Psychóza na Subzero.
 - `bands/slobodna-europa/events-2020.json` – koncertní záznam 2020.
@@ -31,11 +32,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Hloubka průzkumu je až 10 hran od výchozích kapel; počet záznamů v jedné vrstvě není omezen.
 
 ## Průběžný stav k 30. 11. 2026
-- 84 záznamů akcí napříč kapelními archivy, 83 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
-- 7 nově doplněných profilů kapel v centrálním katalogu.
-- 35 nových míst doplněných do centrálního katalogu.
-- 16 nových zdrojů doplněných do `sources.json`.
-- Centrální katalog po této vlně: 578 kapel, 632 míst a 689 zdrojů.
+- 91 záznamů akcí napříč kapelními archivy, 90 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
+- 21 nově doplněných profilů kapel v centrálním katalogu.
+- 38 nových míst doplněných do centrálního katalogu.
+- 19 nových zdrojů doplněných do `sources.json`.
+- Centrální katalog po této vlně: 592 kapel, 635 míst a 692 zdrojů.
 - Další archivní ročníky a další úrovně kapelních vazeb zůstávají k průzkumu.
 
 ## Pravidla dalšího průzkumu
