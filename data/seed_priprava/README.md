@@ -167,3 +167,11 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Doplněno 16 nových profilů: Layback, Silica, The Dropp, Thursday Therapy, Repressed, Wrecked Culture, Libido Challenge, Object, Something Like, Looks Like Hell, Don Gatto, Infarkt, Zvýšený riziko, Bellatrix, Inner Perception a Post omnes. River House byl doplněn o profilový zdroj, Liberec a žánr grunge.
 - Přidána 3 místa: Kurty (Tachov), Sportovní hala (Tachov) a Hospoda Tachovská (Plzeň). Přesné adresy nebyly zdroji doloženy.
 - Aktuální centrální počty: 2 120 akcí, 948 kapel, 721 míst, 977 zdrojů a 22 turné. Devět akcí zůstává v pracovních archivech; centrální events.json nebyl měněn.
+
+
+## Rekurzivní větev Infarkt – 2025–2026 (30. 11. 2026)
+
+- Z archivu Infarkt byly doplněny tři nové koncerty: 21. 11. 2025 Parlament Club, 23. 5. 2026 Hospoda Tachovská a 6. 6. 2026 Letní scéna v Hlohové. Koncert 31. 10. 2026 nebyl opakován, protože už je v archivu The Dropp.
+- Ověřeno deset profilů: Libido Challenge, Object, Something Like, Looks Like Hell, Don Gatto, Infarkt, Zvýšený riziko, Bellatrix, Inner Perception a Post omnes. Doplněny města, země, žánry a profilové zdroje.
+- Doplněny dva nové profily účinkujících: Diverze a Bohužel. Přidáno místo Letní scéna (Hlohová).
+- Aktuální centrální počty: 950 kapel, 722 míst, 987 zdrojů; centrálních akcí zůstává 2 120. Tři akce zůstávají v pracovním archivu.
