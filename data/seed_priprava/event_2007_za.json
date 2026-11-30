@@ -1,0 +1,92 @@
+[
+  {
+    "type": "event",
+    "key": "event-zaciatok-konca-dph-godnoise-sala-2007-12-01",
+    "name": "Začiatok Konca, DPH, Godnoise",
+    "event_type": "concert",
+    "date_from": "2007-12-01",
+    "date_to": "2007-12-01",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Šaľa",
+    "city_id": null,
+    "venue_key": "venue-metroclub-sala",
+    "description": "Koncert kapel Začiatok Konca, DPH a Godnoise v historickém klubu Metroclub v Šali.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": "927 01",
+    "confidence": 0.96,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "verification_level": "concert_archive_listing",
+    "bands": [
+      {
+        "band_key": "band-zaciatokkonca",
+        "day": "2007-12-01",
+        "participation_status": "listed_in_concert_archive"
+      },
+      {
+        "band_key": "band-dph",
+        "day": "2007-12-01",
+        "participation_status": "listed_in_concert_archive"
+      },
+      {
+        "band_key": "band-godnoise",
+        "day": "2007-12-01",
+        "participation_status": "listed_in_concert_archive"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-punkgen-2007-concert-list",
+        "lineup": [
+          {
+            "name": "Začiatok Konca",
+            "day": "2007-12-01",
+            "sort_order": 1,
+            "band_key": "band-zaciatokkonca",
+            "participation_status": "listed_in_concert_archive"
+          },
+          {
+            "name": "DPH",
+            "day": "2007-12-01",
+            "sort_order": 2,
+            "band_key": "band-dph",
+            "participation_status": "listed_in_concert_archive"
+          },
+          {
+            "name": "Godnoise",
+            "day": "2007-12-01",
+            "sort_order": 3,
+            "band_key": "band-godnoise",
+            "participation_status": "listed_in_concert_archive"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-punkgen-2007-concert-list",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "PUNKGEN uvádí koncertní záznam, nikoli report; účasti jsou proto označeny listed_in_concert_archive, nikoli confirmed_performed. Přesná adresa Metroclubu v roce 2007 zůstává nejasná kvůli třem různým adresním variantám.",
+    "status": "pending"
+  }
+]

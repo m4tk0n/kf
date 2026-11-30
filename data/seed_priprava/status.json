@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 136,
-    "events": 10,
-    "venues": 3,
-    "sources": 91
+    "bands": 137,
+    "events": 11,
+    "venues": 4,
+    "sources": 97
   },
   "open_tasks": [
     {
@@ -68,6 +68,12 @@
       "type": "band_identity",
       "status": "todo",
       "description": "Ověřit identitu No Choice z koncertu 2. 9. 2006 v Košicích; neztotožňovat bez důkazu s One Choice."
+    },
+    {
+      "id": "METROCLUB-SALA-ADDRESS",
+      "type": "venue_identity",
+      "status": "todo",
+      "description": "Vyřešit adresní varianty historického Metroclubu v Šali: Hlavná 19, Námestie Sv. Juraja 1 a Námestie Alexandra Dubčeka; ověřit, která platila pro koncert 1. 12. 2007."
     }
   ]
 }

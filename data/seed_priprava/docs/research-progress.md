@@ -32,10 +32,10 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
-- **Poslední uložené jednotky:** 2. 9. 2006 No Choice + DPH a 28. 10. 2006 Rozpor + Incident, oba koncerty v Collosseum Club, Košice. Soubory `event_2006_no.json` a `event_2006_ro.json`.
-- **Venue:** Collosseum Club, Vrátna 639/70, Košice; alternativní adresa Dominikánske námestie 580/35 zachována jako druhá varianta. Web a kontaktní e-mail doloženy; GPS null.
-- **Profily doplněné:** Incident (Košice, později Poprad / Spišská Nová Ves) s Bandzone profilem a historií. No Choice je zatím neidentifikovaná kapela, profil zůstává pending.
-- **Další úkol:** ověřit identitu No Choice a pokračovat koncertní historií DPH, Rozpor a Incident; současně doplňovat neúplné festivalové line-upy 2002–2008.
+- **Poslední uložená jednotka:** 1. 12. 2007, Šaľa, Metroclub – Začiatok Konca, DPH, Godnoise. Event `event_2007_za.json`, venue `venue_me.json`.
+- **Kapela Godnoise:** Topoľčany, SK; hardcore; vznik 2004; Bandzone profil a historická sestava doplněny.
+- **Venue Metroclub:** web, Facebook, telefon a e-mail dohledány. Tři adresní varianty (Hlavná 19, Námestie Sv. Juraja 1, Námestie Alexandra Dubčeka) zůstávají oddělené; nelze zatím určit, která platila v roce 2007.
+- **Další úkol:** ověřit historickou adresu Metroclubu a pokračovat koncertní historií DPH, Začiatok Konca a Godnoise.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -253,3 +253,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita dvou koncertů 2006: oba event soubory odpovídají roku a dvoupísmennému prefixu názvu; všechny band/source reference existují. Collosseum Club má tři zdroje, dvě adresní varianty a všechny indexové cesty vedou na existující soubory. | `event_2006_no.json`, `event_2006_ro.json`, `venue_co.json`, `index.json`, `status.json` | `a836af7878a00cf4910760bc80f2343777fef9bc` | Pokračovat koncertní historií DPH, Rozpor a Incident. |
+
+
+| 2026-11-30 | Přidán koncert Začiatok Konca, DPH a Godnoise z 1. 12. 2007 v Metroclubu, Šaľa. Doplněn profil Godnoise (Topoľčany, hardcore, vznik 2004) a historický venue záznam s webem, Facebookem, telefonem a e-mailem. Tři adresní varianty zůstaly nevyřešené, GPS null. | `event_2007_za.json`, `venue_me.json`, `band_go.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Ověřit adresu Metroclubu a pokračovat dalšími koncerty. |
