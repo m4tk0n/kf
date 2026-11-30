@@ -147,38 +147,49 @@
     "id": "barbar-punk",
     "name": "BARBAR PUNK",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-podparou-lineup-2025"
+    "genres": [
+      "punk",
+      "folk"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "sources": [
+      "src-podparou-lineup-2025",
+      "src-barbar-punk-official",
+      "src-barbar-punk-darkzin",
+      "src-barbar-punk-hudebni-knihovna"
+    ],
+    "verification": "Official site, Darkzin and Hudební knihovna identify the band as a Brno punk/folk group formed in 2007.",
     "event_ids": [
       "fest-pod-parou-2025",
       "totalni-nasazeni-2025-07-19-lovosice"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Brno",
+    "url": "https://www.barbarpunk.cz/",
     "phone": null
   },
   {
     "id": "zatrest",
     "name": "ZATREST",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-podparou-lineup-2025"
+    "genres": [
+      "punk",
+      "punk rock"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "sources": [
+      "src-podparou-lineup-2025",
+      "src-zatrest-bandzone-profile",
+      "src-zatrest-goout"
+    ],
+    "verification": "Bandzone identifies Zatrest as an Olomouc punk-rock band, formed in Chomoutov in 1995; GoOut independently describes its punk style.",
     "event_ids": [
       "fest-pod-parou-2025",
       "fialky-2025-07-05-brnenec"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Olomouc",
+    "url": "https://bandzone.cz/zatrest",
     "phone": null
   },
   {
@@ -493,20 +504,25 @@
     "id": "ilegality",
     "name": "ILEGALITY",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk",
+      "hardcore"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
-      "src-punkgen-2025-archive"
+      "src-punkgen-2025-archive",
+      "src-ilegality-bandzone-profile",
+      "src-ilegality-goout"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "Bandzone lists Bratislava and punk/hardcore; GoOut identifies Ilegality as a Slovak punk band founded in 1998.",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkgen-2022-havlickuv-brod-07-01"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Bratislava",
+    "url": "https://bandzone.cz/ilegality",
     "phone": null
   },
   {
@@ -1453,11 +1469,15 @@
     "id": "naco-nazov",
     "name": "NAČO NÁZOV",
     "country_code": "SK",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "punk"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-naco-nazov-bandzone",
+      "src-naco-nazov-punkcz"
+    ],
+    "verification": "Current Bandzone profile lists Trenčín and dates the formation under this name to spring 1995; Punk.cz documents earlier Púchov origins.",
     "event_ids": [
       "punkaci-detom-2025",
       "punkgen-2022-havlickuv-brod-07-01",
@@ -1465,8 +1485,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Trenčín",
+    "url": "https://bandzone.cz/naconazov",
     "phone": null
   },
   {
@@ -2183,11 +2203,14 @@
     "id": "nazi-tampons",
     "name": "NAZI TAMPONS",
     "country_code": "SK",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "garage punk"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-nazi-tampons-cnk-event"
+    ],
+    "verification": "Official Košice cultural centre event profile identifies Nazi Tampons as a garage-punk band from Košice.",
     "event_ids": [
       "punkgen-2021-basta-bardejov-06-10",
       "punkgen-2024-zilina-01-13",
@@ -2195,7 +2218,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Košice",
     "url": null,
     "phone": null
   },
