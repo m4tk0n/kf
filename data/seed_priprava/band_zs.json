@@ -1,0 +1,72 @@
+[
+  {
+    "type": "band",
+    "key": "band-zadnejstres",
+    "name": "Žádnej Stres",
+    "name_normalized": "zadnejstres",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Třemošnice",
+    "city_id": null,
+    "genres": [
+      "ska-punk"
+    ],
+    "genre": "ska-punk",
+    "description": "Třemošnická ska-punková kapela založená v roce 2005.",
+    "website": "https://www.bandzone.cz/zadnejstres",
+    "website_domain": "bandzone.cz",
+    "website_verification_status": "linked_from_profile",
+    "website_verified_at": "2026-11-30",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://www.bandzone.cz/zadnejstres",
+    "bandzone_verification_status": "verified_from_punkcz",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": "zadnejstres@seznam.cz",
+    "emails": [
+      {
+        "address": "zadnejstres@seznam.cz",
+        "label": "kontakt uvedený v profilu Punk.cz"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2005,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.96,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-zadnej-stres-punkcz",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre"
+        ]
+      },
+      {
+        "key": "source-zadnej-stres-goout",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre"
+        ]
+      }
+    ],
+    "notes": "Punk.cz uvádí ska-punk, Třemošnici, vznik 2005 a současné členy; další koncertní historii bude nutné rozšířit samostatně.",
+    "status": "pending"
+  }
+]
