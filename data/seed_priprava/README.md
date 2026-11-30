@@ -105,3 +105,6 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Přidán samostatný profil FAJRONT a 13 koncertů z let 2025–2026 z jeho Bandzone archivu; zapsáno 50 vazeb na kapely a 12 vazeb na místa.
 - Doplněny další kapely nalezené v line-upech; u kandidátů bez samostatného potvrzení původu zůstává `country_code: null` a `status: pending`.
 - Aktuální centrální katalog: 606 kapel, 639 míst a 693 zdrojů. Produkční katalog nebyl měněn.
+
+- Další rozšíření Fajrontu: doplněno dalších 34 koncertů z let 2020–2024; samostatný archiv Fajrontu nyní obsahuje 47 záznamů za roky 2020–2026.
+- Nově objevené kapely a místa byly doplněny do centrálních katalogů; vazby na existující ID jsou ověřené.
