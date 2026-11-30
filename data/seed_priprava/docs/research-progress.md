@@ -12,10 +12,10 @@
 |---|---|
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
-| Aktivní výzkumná větev | **Proti směru – samostatná koncertní historie a síť společných akcí** |
-| Stav právě probíhajícího hledání | **Bandzone archiv uvádí 178 koncertních položek za roky 2007–2026. Uloženo 15 samostatných eventů: 12 zastávek turné z roku 2022 a tři eventy z roku 2026; všechny účasti zatím vedeny jako zveřejněný program, nikoli potvrzené odehrání.** |
-| Priorita | Rozšířit koncertní historii Proti směru přes jednotlivé detaily koncertů, turné Starých Pušek 2022 a společné archivy The Fialky 2008–2009; z každé akce vytěžit celý doložený line-up a místa až do hloubky 10 hran. |
-| Další krok | Otevřít jednotlivé zastávky turné Starých Pušek 2022 s hostujícími Proti směru, deduplikovat proti `index.json` a doplnit eventy, venues, účinkující a zdroje. Poté zpracovat koncerty z archivů The Fialky 2008–2009 a ročníkové archivy Proti směru 2007–2013. |
+| Aktivní výzkumná větev | **Turné CZ/SK kapel – ověřování turné a propojování samostatných eventů** |
+| Stav právě probíhajícího hledání | **Založen centrální `tour.json` se dvěma doloženými turné: JAK POSTARU TOUR 2022 (12 již existujících eventů) a God Save The Punk II. 2026 (12 nově založených eventů SPS + The Fialky).** |
+| Priorita | Prověřit další pojmenovaná turné SPS, The Fialky, Vision Days, Driáku a dalších kapel; deduplikovat zastávky, zakládat chybějící samostatné eventy a doplňovat tour.json až do hloubky 10 hran. |
+| Další krok | Zpracovat zastávky SPS + The Fialky God Save The Punk 2024, SPS Punk & Film 2025, POPRVÝ SPOLU TOUR 2024 a oficiální turné Vision Days 2026/2027. Poté pokračovat archivními tour kapel Houba, Plexis a NVÚ; nezakládat turné bez důkazu společného projektu. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -379,4 +379,24 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Každá zastávka má samostatný přímý zdroj `source-jak-postaru-tour-2022-...` v `source_ja.json`. Všechny účasti jsou vedeny jako `listed` a eventy jako `unknown`; detailní stránka dokládá zveřejněný line-up, ne nezávislé skutečné odehrání.
 - Zapsáno do `event_2022_st.json`, `band_lo.json`, `source_lo.json`, `source_ja.json`, devíti souborů `venue_*.json`, `index.json`, `status.json` a tohoto checkpointu.
 - Další krok: dohledat reporty, fotografie a kapelní archivy k potvrzení skutečného odehrání; následně projít ročníkové koncertní archivy Proti Směru 2007–2013 a společné koncerty s The Fialky 2008–2009. Neopakovat 12 uložených eventů.
+- Produkční import: zakázán.
+
+
+## Rekurzivní výzkum turné CZ/SK kapel (2026-11-30)
+
+- Rozsah první kontroly: Vision Days, SPS, Driák, Houba, Plexis, NVÚ a související kapely nalezené v existujícím seedu.
+- Založen jediný centrální soubor `tour.json` se dvěma potvrzenými záznamy:
+  - `tour-jak-postaru-2022` – JAK POSTARU TOUR 2022, 12 eventů Starých Pušek s hostujícím Proti Směru. Všechny eventy již byly v `event_2022_st.json`; nově pouze propojeny.
+  - `tour-god-save-the-punk-ii-2026` – God Save The Punk II. 2026, 12 zastávek SPS + The Fialky. Nově založeny samostatné eventy v `event_2026_sp.json`; venues již existovaly. Oficiální oznámení The Fialky potvrzuje data a místa. Stav skutečného odehrání je ponechán `unknown`, účasti `listed`.
+- Do indexu přidáno 12 event ID, 2 tour ID a 2 nové source ID. Counts: 83 eventů, 277 zdrojů, 2 turné.
+- Nové zdroje: `source-sps-official-news-archive` (oficiální novinky SPS) a `source-visiondays-tour-calendar` (oficiální koncertní kalendář Vision Days). Aktualizovány profily SPS, The Fialky a Vision Days a poznámka oficiálního zdroje The Fialky.
+- Další ověřené kandidáty na turné, které zatím nemají kompletní eventovou sadu v seedu:
+  - SPS + The Fialky – God Save The Punk 2024 (oficiální SPS archiv a Bandzone koncertní archiv).
+  - SPS – Punk & Film Turné 2025; oficiální SPS novinky uvádějí jarní i podzimní část, detail Melodky výslovně uvádí 12 jarních koncertů. Ověřit rozsah a zda evidovat jednu tour nebo samostatné části.
+  - SPS + Totální nasazení – POPRVÝ SPOLU TOUR 2024; dohledány listopadové zastávky 22., 23., 29. a 30. 11.
+  - Vision Days + Driák – Ať je na co vzpomínat Tour od 27. 11. 2026; oficiální kalendář uvádí také 28. 11. a 4., 11., 12., 18. a 19. 12. 2026. Z dřívějších eventů je doložen pouze 27. 11.; ostatní zastávky je nutné založit po ověření venue a detailů.
+  - Vision Days + Totální nasazení – oficiální kalendář uvádí společné turné od 12. 2. do 2. 4. 2027; eventy zatím nejsou v seedu.
+- Houba: oficiální kalendář 2026 uvádí jednotlivé koncerty včetně „Svět sám pro sebe ´26“ a afterparty, ale z otevřeného zdroje nevyplývá samostatné pojmenované turné.
+- Plexis a NVÚ: v prvním průchodu nebyl nalezen spolehlivý důkaz konkrétního turné; pokračovat přes jejich archivy a zdroje, nikoli odvozovat turné ze společných vystoupení.
+- Další krok: zpracovat eventy a tour záznamy pro výše uvedené potvrzené kandidáty, počínaje Ať je na co vzpomínat Tour a SPS Punk & Film 2025; poté pokračovat v koncertních archivech dalších kapel do hloubky 10 hran.
 - Produkční import: zakázán.
