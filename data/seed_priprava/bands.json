@@ -1731,19 +1731,23 @@
     "id": "interpunkce",
     "name": "INTERPUNKCE",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "hardcore punk"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-interpunkce-radio-wave",
+      "src-interpunkce-bandzone"
+    ],
+    "verification": "Český rozhlas describes Interpunkce as a Prague hardcore-punk band active since 2010/officially 2015; Bandzone confirms city and genre.",
     "event_ids": [
       "punkgen-2025-kosice-03-14",
       "punkgen-2026-brno-04-18"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://bandzone.cz/interpunkce",
     "phone": null
   },
   {
@@ -1873,19 +1877,26 @@
     "id": "buchty-nouze",
     "name": "BUCHTY/NOUZE",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "noise rock",
+      "punk",
+      "indie"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-buchty-nouze-bandcamp",
+      "src-buchty-nouze-radio-wave",
+      "src-buchty-nouze-goout"
+    ],
+    "verification": "Bandcamp identifies Ostrava; Český rozhlas and GoOut describe the group as Ostrava-based noise rock with punk/indie elements.",
     "event_ids": [
       "punkgen-2026-trnava-01-23",
       "punkgen-2026-zilina-01-24"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Ostrava",
+    "url": "https://buchtynouze.bandcamp.com/",
     "phone": null
   },
   {
@@ -2092,19 +2103,25 @@
     "id": "50m-znak",
     "name": "50M ZNAK",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "punk rock",
+      "emo punk",
+      "melodic hardcore"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-50m-znak-kabinet-records",
+      "src-50m-znak-radio-wave"
+    ],
+    "verification": "Kabinet Records and Český rozhlas identify 50m Znak as a Prague band; sources describe punk-rock, emo and melodic-hardcore influences.",
     "event_ids": [
       "punkgen-2026-trnava-01-23",
       "punkgen-2026-zilina-01-24"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://50mznak.bandcamp.com/album/nadechnout-se",
     "phone": null
   },
   {
