@@ -12660,5 +12660,202 @@
       "lineup"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-soukromey-punc-punk-2010-fobiazine",
+    "name": "Punc Punk Open Air Festival 2010 – dobové oznámení line-upu",
+    "url": "https://www.fobiazine.net/article/4019/punc-punk-open-air-festival-2010-info",
+    "publisher": "Fobiazine",
+    "source_type": "contemporary_festival_announcement",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_start_time",
+      "venue_name",
+      "announced_lineup",
+      "band_identity"
+    ],
+    "limitations": [
+      "Oznámení programu dokládá plánovanou účast, nikoli samo o sobě skutečné odehrání každého vystoupení."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-mhd-concert-archive",
+    "name": "MHD – koncertní archiv 2000–2015",
+    "url": "https://www.mhd.nu/kdy-a-kde.html",
+    "publisher": "MHD",
+    "source_type": "official_band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_names",
+      "venue_names",
+      "listed_co_performers"
+    ],
+    "limitations": [
+      "Archiv uvádí výběr spoluúčinkujících; nemusí jít o úplný program."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-bandzone-archive-2011",
+    "name": "Soukromey pozemek – archiv koncertů 2011",
+    "url": "https://bandzone.cz/soukromeypozemek?at=gig&gy=2011",
+    "publisher": "Bandzone / Soukromey pozemek",
+    "source_type": "band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_names",
+      "venue_names",
+      "listed_co_performers"
+    ],
+    "limitations": [
+      "U položek archivu nemusí být seznam spoluúčinkujících úplný; duplicitní záznamy stejné akce se slučují."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-bandzone-archive-2012",
+    "name": "Soukromey pozemek – archiv koncertů 2012",
+    "url": "https://bandzone.cz/soukromeypozemek?at=gig&gy=2012",
+    "publisher": "Bandzone / Soukromey pozemek",
+    "source_type": "band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "venue_name",
+      "listed_co_performers"
+    ],
+    "limitations": [
+      "Archivní záznam nedokládá vždy kompletní program."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-plzenskahudba-moskyto-2011",
+    "name": "Moskyto Domažlice – koncertní přehled 2011",
+    "url": "https://plzenskahudba.cz/mista.php?detail=33",
+    "publisher": "Plzeňská hudba",
+    "source_type": "venue_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "venue_name",
+      "city",
+      "event_start_times",
+      "lineups"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-plzenskahudba-moskyto-2012",
+    "name": "Moskyto Domažlice – koncertní přehled 2012",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=323",
+    "publisher": "Plzeňská hudba",
+    "source_type": "concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "venue_name",
+      "city",
+      "event_start_time",
+      "lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-fialky-archive-2010",
+    "name": "The Fialky – koncerty 2000–2015",
+    "url": "https://thefialky.cz/koncerty-2000-2015/",
+    "publisher": "The Fialky",
+    "source_type": "official_band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "city",
+      "listed_co_performers"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-plzenskahudba-podkopcem-2010",
+    "name": "Hospoda Pod Kopcem – archiv koncertů 2010",
+    "url": "https://ww.plzenskahudba.cz/mista.php?detail=58",
+    "publisher": "Plzeňská hudba",
+    "source_type": "venue_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "venue_name",
+      "city",
+      "event_start_time",
+      "lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-soukromey-breznice-25years-2024",
+    "name": "Punk na Starém kluzišti – 25 let Soukromey pozemek",
+    "url": "https://www.breznice.cz/e_download.php?file=data%2Feditor%2F107cs_171.pdf&original=%C4%8CERVEN+2024+web.pdf",
+    "publisher": "Město Březnice / Březnické noviny",
+    "source_type": "municipal_cultural_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_start_time",
+      "venue_name",
+      "city",
+      "full_lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-v3ska-official-profile",
+    "name": "V3SKA – oficiální profil kapely",
+    "url": "https://v3ska.cz/cs/",
+    "publisher": "V3SKA",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "formation_year",
+      "genre",
+      "official_url"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-kosutka-hills-bandzone-profile",
+    "name": "Košutka Hills – profil kapely",
+    "url": "https://bandzone.cz/kosutkahills?at=info",
+    "publisher": "Bandzone / Košutka Hills",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre",
+      "band_history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-punkus-humbertos-bandzone-profile",
+    "name": "Punkus Humbertos – profil kapely",
+    "url": "https://bandzone.cz/punkushumbertos",
+    "publisher": "Bandzone / Punkus Humbertos",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "origin_city",
+      "genre"
+    ],
+    "status": "pending"
   }
 ]
