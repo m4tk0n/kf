@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const checkBtn = document.getElementById('check-btn');
     const menuBtn = document.getElementById('menu-btn');
     const medalBtn = document.getElementById('races-btn');
+    const racesTitleSuffix = document.getElementById('races-title-suffix');
     const prevMonthBtn = document.getElementById('prev-month');
     const nextMonthBtn = document.getElementById('next-month');
 
@@ -410,6 +411,8 @@ function toggleRacesView() {
     menuBtn?.classList.remove('active');
     racesBtn?.classList.toggle('active', isRacesMode);
     if (racesBtn) racesBtn.textContent = isRacesMode ? '🏃🏼‍♀️' : '🧘🏼‍♀️';
+    const titleSuffix = document.getElementById('races-title-suffix');
+    if (titleSuffix) titleSuffix.textContent = isRacesMode ? ' - akce' : '';
     if (checkBtn) {
         checkBtn.textContent = isRacesMode ? '📋' : '✅';
         checkBtn.title = isRacesMode ? 'Seznam závodních akcí' : 'Zvýraznit volné dny';
