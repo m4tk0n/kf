@@ -137,12 +137,13 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní větev:** doplnění úplnosti existujících kapel, míst, akcí a zdrojů podle skutečného SQL schématu `claude/seed/sql/`.
-- **Aktivní dotaz:** nejprve ověřovat oficiální weby, Facebook, Bandzone, město, zemi, logo a kontakty již založených kapel; následně oficiální kontakty a adresy míst a oficiální stránky/pořadatele/flyery akcí.
-- **Aktivní URL:** zdroje se doplní po otevření a ověření; žádný profil se nesmí označit za úplný jen podle line-upu.
-- **Poslední dokončená jednotka:** kontrola SQL schématu a definice povinných polí; katalogové profily zatím čekají na doplnění skutečných hodnot.
-- **Další krok:** začít kapelami Punk Island 2006–2007, u každé dohledat a uložit skutečné oficiální profily a identifikační údaje; pak pokračovat venue a eventy.
-- **Pravidlo:** další rekurzivní větev se nezakládá s minimálním profilem bez polí SQL kontraktu. Chybějící údaje mají explicitní null a samostatný úkol k dohledání.
+- **Aktivní větev:** doplňování úplných SQL-kompatibilních profilů účinkujících Punk Island 2002–2008; navazuji po profilu Vision Days.
+- **Aktivní entita:** Konflikt (Slovensko); kontrola identity, oficiálního webu, Facebooku, dalších sociálních profilů, města, země, žánru, kontaktů a loga.
+- **Aktivní dotaz:** `Konflikt punk band Slovakia official website Facebook contact phone logo city`; dále ověřit jednotlivé profily proti oficiálnímu webu a nezávislým zdrojům.
+- **Aktivní URL:** zatím žádná nová; zapíšu po otevření zdrojů.
+- **Poslední dokončená jednotka:** Vision Days – doplněn profil a šest zdrojů (commity `e778832`, `cd508dd`, `7d9421b`, `07a9317`).
+- **Další krok:** dokončit ověření Konfliktu a uložit profil + sources + index + checkpoint; poté pokračovat dalšími dosud neúplnými kapelami z line-upu.
+- **Produkční import:** zakázán.
 
 
 ---
