@@ -349,3 +349,9 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Proti směru je výslovně uvedena v historii Starých pušek jako jeden z jejich hudebních základů; baskytarista a zpěvák Bárt byl u zrodu Starých pušek.
 - Samostatná identita kapely Naarden zatím nebyla nalezena. Jméno je doloženo pouze jako jesenická kapela v rodokmenu Starých pušek; nezakládat profil bez dalšího zdroje.
 - Uložené entity: band-protismeru; zdroje source-protismeru-official, source-protismeru-csmusic a source-protismeru-real-enemy-interview.
+
+## Rozpor roku vzniku Starých pušek (2026-11-30)
+
+- Zjištěn a uložen rozpor: oficiální web kapely uvádí počátek historie na konci roku 2010; Bandzone zmiňuje ústní zmínku kolem roku 2005 a tvorbu materiálu na přelomu 2009/10; CS MUSIC a Mighty Sounds uvádějí vznik v roce 2005.
+- Pole formed u band-starepusky proto vráceno na null, dokud nebude rozpor vyřešen. Všechny varianty jsou zachovány v samostatných zdrojích.
+- Přidány zdroje source-starepusky-csmusic a source-starepusky-mightysounds.
