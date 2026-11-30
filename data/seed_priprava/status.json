@@ -4,9 +4,9 @@
   "catalog_state": "reconstruction_in_progress",
   "counts": {
     "bands": 247,
-    "events": 103,
-    "venues": 75,
-    "sources": 324,
+    "events": 152,
+    "venues": 100,
+    "sources": 325,
     "tours": 4
   },
   "open_tasks": [
@@ -285,6 +285,14 @@
       "type": "event_lineup_and_venue_completion",
       "status": "doing",
       "description": "Houba/Volant Tour '24: založeno 7 doložených zastávek, 5 míst a 1 nový profil Družba. Doplnit úplné line-upy, zejména Kréta a Číro fest; ověřit adresy Art, Baronka, Pellyho domy, Garage Noir a Kréta; prověřit, zda existují další zastávky mimo oficiální archiv 2024."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "VOLANT-2026-RECURSIVE-NETWORK",
+      "type": "band_concert_history_and_lineup",
+      "status": "doing",
+      "description": "Volant od 1. 1. 2026: oficiální archiv 2026 zpracován do samostatných eventů a vazeb, nové minimální venue profily uloženy; existující akce 11. 4. Ostrava, 26. 6. Hnačov, 24. 7. Bez Šance Fest a 14. 11. Krásný Volant fest propojeny bez duplikace. Pokračovat ověřováním úplných line-upů, identit dalších uvedených účinkujících, přesných adres a potvrzení skutečného odehrání; poté prohledat koncertní historii nově objevených prioritních CZ/SK kapel do hloubky 10 hran."
     }
   ]
 }
