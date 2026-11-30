@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const checkBtn = document.getElementById('check-btn');
     const menuBtn = document.getElementById('menu-btn');
     const medalBtn = document.getElementById('races-btn');
-    const racesTitleSuffix = document.getElementById('races-title-suffix');
     const prevMonthBtn = document.getElementById('prev-month');
     const nextMonthBtn = document.getElementById('next-month');
 
