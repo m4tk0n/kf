@@ -1846,7 +1846,9 @@
       "src-sps-darkzin-venue-archive",
       "src-venue-address-kravin-chvalkov"
     ],
-    "event_ids": [],
+    "event_ids": [
+      "kravin-fest-2026-07-31-chvalkov-kravin"
+    ],
     "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
@@ -3300,7 +3302,9 @@
       "src-rozpor-2024-moravia"
     ],
     "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives Darkzin uvádí adresu Bohuslavice 201 a koncert Rozpor + Distax + Märnø 2. 3. 2024.",
-    "event_ids": [],
+    "event_ids": [
+      "the-vile-zemeluc-2026-08-28-bohuslavice-noise-bar"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -11099,7 +11103,9 @@
       "src-punkgen-2025-archive"
     ],
     "verification": "name_and_city_confirmed_by_punkgen_2025_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "posledni-punkova-show-2026-04-11-hodonin-nautilus"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -12188,6 +12194,48 @@
       "punk-fest-chrudim-2026-08-07-chrudim-letni-kino"
     ],
     "verification": "event_listing_and_city_confirmation",
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "prirodni-koupaliste-klopina",
+    "name": "Přírodní koupaliště Klopina",
+    "city": "Klopina",
+    "country_code": "CZ",
+    "address": "Klopina 20, 789 73 Klopina, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-2026-klopinafest"
+    ],
+    "event_ids": [
+      "klopinafest-2026-09-05-klopina-koupaliste"
+    ],
+    "verification": "event_archive_address_confirmed",
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "villa-strooikaas-otovice",
+    "name": "Villa Strooikaas",
+    "city": "Otovice",
+    "country_code": "CZ",
+    "address": "Otovice 139, 549 72 Otovice, Česká republika",
+    "coordinates": {
+      "latitude": 50.5548352,
+      "longitude": 16.3882778
+    },
+    "source_ids": [
+      "src-villa-strooikaas-address-2026"
+    ],
+    "event_ids": [
+      "chlev-nas-vii-2026-07-11-otovice-villa-strooikaas",
+      "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas"
+    ],
+    "verification": "venue_profile_address_and_coordinates_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
