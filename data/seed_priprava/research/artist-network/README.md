@@ -158,3 +158,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Nové event IDs byly před zápisem porovnány s event IDs všech existujících profilů kapel; duplicity nebyly nalezeny. Všechny vazby na katalogová band/venue/source IDs byly kontrolovány před zápisem.
 - Další fronta: pokračovat přes DF, Cliftons, Editor, ŠHT, Zločin, Dimenzia X, Polnapol, Punk Floid a Čertůf Punk; nejprve ověřit identitu a prioritu CZ/SK, poté procházet koncertní archivy prioritních kapel. Hloubka celé sítě zůstává maximálně 10 hran.
 - Produkční katalog ani databáze nebyly změněny.
+
+
+## Punkreas – další dohledané koncerty 2022–2026 (2026-11-30)
+- Přidán soubor `bands/punkreas/events-2022-2026-followup.json` s pěti novými, deduplikovanými uzly: The Casualties + Punkreas (Košice 12. 12. 2022), Punk Night Rebels (Ružomberok 21. 2. 2026), The Casualties + Punkreas (Košice 9. 6. 2026), Punkáči deťom 2026 (Opatovce 27.–29. 8.; přesný den Punkreasu neznámý) a Punkreas + Odpad + Sistem Error (Košice 13. 11. 2026).
+- Punk Night Rebels má kompletní program potvrzený městským kalendářem: Punkreas, Municia, Rozruch, RRor a Zločin. Doplněno venue Piváreň Nové Korzo, Panská 1, Ružomberok.
+- Koncert 13. 11. 2026 potvrzuje Metalmania, oficiální koncertní archiv Odpad a nezávislý kalendář Capeet; čas začátku 19:00. Třetí účinkující je zachován jako název „Sistem Error/Erorr“ bez automatického spárování profilu.
+- Propojeny existující profily Punkreas, Odpad, Municia, Rozruch, RRor, Zločin a The Casualties. U The Casualties je rozšířena pouze vazba na konkrétní akce; samostatná zahraniční koncertní historie se nerozvíjí.
+- Přidány čtyři zdroje a jedno místo. Všechna data zůstávají `pending`; produkce nebyla změněna.
