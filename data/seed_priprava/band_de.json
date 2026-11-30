@@ -137,5 +137,104 @@
     ],
     "notes": "Bandzone uvádí Ostravu, punk rock'n'roll, vznik 1999 a přijetí názvu Degradace v roce 2001. Telefon a logo nebyly ověřeny.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-degustator",
+    "name": "Degustator",
+    "name_normalized": "degustator",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Svit",
+    "city_id": null,
+    "genres": [
+      "punk-rock",
+      "rock'n'roll-heavy"
+    ],
+    "genre": "punk-rock / rock'n'roll-heavy",
+    "description": "Slovenská punkrocková kapela ze Svitu. Bandzone profil uvádí také styl rock'n'roll-heavy, skladby Budúcnosť, Spoveď degustátora, Predná hora, Ženy a chlast a albumy Degustator – Rock n Mol (2006) a Live in Streetball (2008).",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/degustator?at=info",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": null,
+    "phone": "+421903776423",
+    "phones": [
+      {
+        "number": "+421903776423",
+        "label": "kontakt uvedený v novince Bandzone"
+      }
+    ],
+    "email": "martinsevcik81@gmail.com",
+    "emails": [
+      {
+        "address": "martinsevcik81@gmail.com",
+        "label": "kontakt uvedený na Bandzone"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [
+      {
+        "name": "Mato",
+        "role": "kytara, zpěv",
+        "period": "sestava uvedená v biografii Bandzone"
+      },
+      {
+        "name": "Majo",
+        "role": "kytara, zpěv",
+        "period": "sestava uvedená v biografii Bandzone"
+      },
+      {
+        "name": "Miro",
+        "role": "baskytara",
+        "period": "sestava uvedená v biografii Bandzone"
+      },
+      {
+        "name": "Aďo",
+        "role": "bicí",
+        "period": "sestava uvedená v biografii Bandzone"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-degustator-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "phone",
+          "email",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-punkgen-2008-concert-list",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí Svit, rock'n'roll-heavy, bio kapely popisuje punk-rock a sestavu Mato, Majo, Miro a Aďo. V roce 2015 hledala kapela zpěváka; rok vzniku nebyl ověřen. Telefon a e-mail jsou uvedeny v novince Bandzone.",
+    "status": "pending"
   }
 ]

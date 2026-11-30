@@ -89,5 +89,94 @@
     "checked_at": "2026-11-30",
     "notes": "PUNKGEN uvádí záznam koncertu 12. 1. 2008 ve 20:00 v Metro klubu v Šali. Jde o koncertní archiv, nikoli report; účasti jsou proto označeny listed_in_concert_archive. Přesná adresa Metroclubu zůstává otevřená a je uložena pouze jako několik adresních variant u venue.",
     "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-rozpor-degustator-drevotrieska-poprad-2008-01-11",
+    "name": "Rozpor, Degustator, Drevotrieska",
+    "event_type": "concert",
+    "date_from": "2008-01-11",
+    "date_to": "2008-01-11",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Poprad",
+    "city_id": null,
+    "venue_key": null,
+    "description": "Koncert kapel Rozpor, Degustator a Drevotrieska v Popradu. Konkrétní klub/místo není v koncertním archivu uvedeno.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "verification_level": "concert_archive_listing",
+    "bands": [
+      {
+        "band_key": "band-rozpor",
+        "day": "2008-01-11",
+        "participation_status": "listed_in_concert_archive"
+      },
+      {
+        "band_key": "band-degustator",
+        "day": "2008-01-11",
+        "participation_status": "listed_in_concert_archive"
+      },
+      {
+        "band_key": "band-drevotrieskax",
+        "day": "2008-01-11",
+        "participation_status": "listed_in_concert_archive"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-punkgen-2008-concert-list",
+        "lineup": [
+          {
+            "name": "Rozpor",
+            "day": "2008-01-11",
+            "sort_order": 1,
+            "band_key": "band-rozpor",
+            "participation_status": "listed_in_concert_archive"
+          },
+          {
+            "name": "Degustator",
+            "day": "2008-01-11",
+            "sort_order": 2,
+            "band_key": "band-degustator",
+            "participation_status": "listed_in_concert_archive"
+          },
+          {
+            "name": "Drevotrieska",
+            "day": "2008-01-11",
+            "sort_order": 3,
+            "band_key": "band-drevotrieskax",
+            "participation_status": "listed_in_concert_archive"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-punkgen-2008-concert-list",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "PUNKGEN koncertní archiv uvádí 11. 1. 2008 v Popradu kapely Rozpor, Degustator a Drevotrieska. Místo konání není uvedeno. Název Drevotrieska je předběžně propojen s profilem Drevotrieska X z Tatranské Štrby; tato identifikace zůstává pracovní.",
+    "status": "pending"
   }
 ]

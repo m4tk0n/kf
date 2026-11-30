@@ -123,5 +123,67 @@
     ],
     "notes": "WDR uvádí Dritte Wahl jako německou punkrockovou kapelu z Rostocku, založenou 1986; Bandliste a další zdroje dokládají první koncert na podzim 1988. Oficiální web potvrzuje Rostock, kontaktní e-mail a současné členy. V roce 2003 byl v sestavě ještě Marko „Busch’n“ Busch.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-drevotrieskax",
+    "name": "Drevotrieska X",
+    "name_normalized": "drevotrieskax",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Tatranská Štrba",
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "Drevotrieska"
+    ],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.85,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-drevotrieska-databaza",
+        "role": "punk_band_directory",
+        "supports": [
+          "name",
+          "city",
+          "country"
+        ]
+      },
+      {
+        "key": "source-punkgen-2008-concert-list",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Databáza slovenského punku uvádí Drevotrieska X z Tatranské Štrby; koncertní archiv PUNKGEN pro 11. 1. 2008 zapisuje v Popradu Drevotriesku bez X. Je pravděpodobné, že jde o stejnou kapelu, ale zkrácený název je veden pouze jako pracovní alias. Žánr, rok vzniku a další profily nebyly ověřeny.",
+    "status": "pending"
   }
 ]

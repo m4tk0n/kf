@@ -32,10 +32,9 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
-- **Poslední uložená jednotka:** 12. 1. 2008, Šaľa, Metro klub – Rozpor, Vandali, DPH. Event `event_2008_ro.json`, venue `venue_me.json`.
-- **Profil Vandali:** Svätý Jur, SK; power-rock'n'roll / punk; vznik 2003 (Hudba.sk uvádí 2004); alias Butt Spencer; Bandzone, web (nyní zaparkovaný), Facebook a kontakt doplněny.
-- **Venue Metroclub:** tři adresní varianty stále nevyřešeny; koncerty 1. 12. 2007 a 12. 1. 2008 propojeny na tentýž pracovní venue záznam.
-- **Další úkol:** ověřit historickou adresu Metroclubu, pokračovat koncertní historií DPH, Rozpor a Vandali a rozšiřovat další propojení.
+- **Poslední uložené jednotky:** 11. 1. 2008, Poprad – Rozpor, Degustator, Drevotrieska (místo neuvedeno); 12. 1. 2008, Šaľa, Metroclub – Rozpor, Vandali, DPH. Obě akce jsou v `event_2008_ro.json`.
+- **Profily doplněné:** Degustator (Svit, punk-rock, Bandzone, telefon/e-mail) a Drevotrieska X (Tatranská Štrba); spojení názvu Drevotrieska s Drevotrieska X zůstává pracovní.
+- **Další úkol:** dohledat místo koncertu v Popradu 11. 1. 2008 a pokračovat koncertní historií Rozporu, DPH, Vandali a dalších účinkujících.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -265,3 +264,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita eventu Rozpor, Vandali, DPH: event soubor odpovídá roku a prefixu, všechny tři band keys a všech pět source keys existují v indexu. Profil Vandali má čtyři profilové zdroje a všechny indexové cesty existují. | `event_2008_ro.json`, `band_va.json`, `index.json`, `status.json` | `3a62c4632f3ae85d7601d6d293aad51cc0cad2c0` | Pokračovat dalšími koncerty a ověřit Metroclub adresu. |
+
+
+| 2026-11-30 | Do `event_2008_ro.json` přidán koncert Rozpor, Degustator a Drevotrieska z 11. 1. 2008 v Popradu; místo nebylo v archivu uvedeno. Doplněny profily Degustator (Svit, kontakty a sestava) a Drevotrieska X (Tatranská Štrba); spojení zkráceného názvu Drevotrieska zůstává pracovní. | `event_2008_ro.json`, `band_de.json`, `band_dr.json`, `source_de.json`, `source_dr.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Dohledat venue v Popradu a pokračovat dalšími koncerty. |
