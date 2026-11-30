@@ -48,14 +48,22 @@
     "name": "R Klub Chrudim",
     "city": "Chrudim",
     "country_code": "CZ",
-    "address": "Husova 300, 537 01 Chrudim, Česko",
+    "address": null,
     "source_ids": [
       "src-rklub-official",
       "src-rklub-darkzin"
     ],
-    "status": "address_verified_with_historical_address_note",
+    "status": "historical_address_unresolved",
     "historical_addresses": [
-      "Průmyslová 890, Chrudim – datum platnosti zatím neověřeno"
+      {
+        "address": "Průmyslová 890, Chrudim, Česko",
+        "valid_from": null,
+        "valid_to": null,
+        "source_ids": [
+          "src-rklub-darkzin"
+        ],
+        "note": "Darkzin lists this as an older address; period unknown. Do not assign to 2023 show until dated."
+      }
     ]
   },
   {
@@ -456,5 +464,18 @@
       "src-vision-days-darkzin-events"
     ],
     "status": "pending_address_verification"
+  },
+  {
+    "id": "r-klub-chrudim-husova-300",
+    "name": "R Klub Chrudim",
+    "city": "Chrudim",
+    "country_code": "CZ",
+    "address": "Husova 300, 537 01 Chrudim, Česko",
+    "source_ids": [
+      "src-rklub-official",
+      "src-rklub-darkzin"
+    ],
+    "status": "current_location_not_yet_linked_to_2023_event",
+    "notes": "Current location; the date of move from Průmyslová 890 is not yet verified."
   }
 ]
