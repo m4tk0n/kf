@@ -58,3 +58,11 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Přidáno 108 dalších kapel s výslovně uvedeným státem původu.
 - Přidáno 22 dalších míst s doloženým názvem a městem.
 - Přesné adresy, domovská města kapel a žánry zůstávají prázdné, dokud nejsou ověřeny samostatným zdrojem.
+
+
+## Ověřené doplnění katalogu – 30. 11. 2026
+
+- **SEKTOR 20,0** – slovenská punk/hardcore/metal kapela ze Žiliny, aktivní od srpna 2012; profil Bandzone potvrzuje původ, žánrové vlivy a sestavu.
+- **MEKENZY** – slovenská punk/powerviolence kapela z Trnavy; profil GoOut, Bandcamp a koncertní záznam potvrzují žánr, oficiální odkaz a město.
+- **Hospoda Santov** – Malá Bystřice 148, 756 27; oficiální web potvrzuje adresu, telefon a web, Darkzin doplňuje GPS a koncertní historii.
+- Všechny tři záznamy jsou `pending`; nebyly měněny existující katalogové záznamy ani produkční data. Instalační SQL seed je nutné znovu vygenerovat z aktuálních JSON.
