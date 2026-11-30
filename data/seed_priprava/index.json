@@ -22,7 +22,12 @@
     "band-stara-pesatova": "band_st.json",
     "band-atomova-mihule": "band_at.json",
     "band-kudla-v-zadech": "band_ku.json",
-    "band-mladej-bordel": "band_ml.json"
+    "band-mladej-bordel": "band_ml.json",
+    "band-amores-perros": "band_am.json",
+    "band-chut": "band_ch.json",
+    "band-ci5-plzen": "band_ci.json",
+    "band-cerberos": "band_ce.json",
+    "band-od-nas-zazrak-necekej": "band_od.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -35,7 +40,8 @@
     "event-bulac-drtimosaz-sas-tbn-2026-03-21-plzen": "event_2026_bu.json",
     "event-po-nas-potopa-vol-3-2026-04-17-ostrava": "event_2026_po.json",
     "event-hardcore-punk-fest-2026-08-15-ostrava": "event_2026_ha.json",
-    "event-punk-fest-mirovka-2026-12-18-havlickuv-brod": "event_2026_pu.json"
+    "event-punk-fest-mirovka-2026-12-18-havlickuv-brod": "event_2026_pu.json",
+    "event-stenly-fest-2026-06-13-plzen": "event_2026_st.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -46,7 +52,8 @@
     "venue-parlament-club-plzen": "venue_pa.json",
     "venue-restaurace-peronka-stribro": "venue_re.json",
     "venue-rock-hill-music-club-ostrava": "venue_ro.json",
-    "venue-kulturni-dum-mirovka": "venue_ku.json"
+    "venue-kulturni-dum-mirovka": "venue_ku.json",
+    "venue-plzenska-formanka-plzen": "venue_pl.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -92,6 +99,9 @@
     "source-punk-fest-mirovka-bandzone-event": "source_pu.json",
     "source-punk-fest-mirovka-cecek": "source_pu.json",
     "source-punk-fest-mirovka-jihlava": "source_ku.json",
-    "source-punk-fest-mirovka-darkzin": "source_ku.json"
+    "source-punk-fest-mirovka-darkzin": "source_ku.json",
+    "source-stenly-fest-bandzone-event": "source_st.json",
+    "source-drtimosaz-bandzone-archive-2026": "source_dr.json",
+    "source-plzenska-formanka-official": "source_pl.json"
   }
 }

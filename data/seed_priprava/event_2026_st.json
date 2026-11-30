@@ -1,0 +1,145 @@
+[
+  {
+    "type": "event",
+    "key": "event-stenly-fest-2026-06-13-plzen",
+    "name": "STENLY FEST",
+    "name_normalized": "stenlyfest",
+    "event_type": "festival",
+    "date_from": "2026-06-13",
+    "date_to": "2026-06-13",
+    "time_start": "13:00:00",
+    "time_end": "23:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-plzenska-formanka-plzen",
+    "venue": "Plzeňská Formanka",
+    "address": "Purkyňova 706/41, 301 00 Plzeň",
+    "postal_code": "30100",
+    "description": "Venkovní charitativní hudební festival. Program: Chuť 13:00–14:00, Ci5 14:20–15:20, Miloš Novotný 15:40–16:40 (sólo vystoupení), Cerberos 17:00–18:00, Amores Perros 18:20–19:20, Od nás zázrak nečekej 19:40–20:40 a Drtimosaz 21:00–22:00.",
+    "official_url": null,
+    "organizer": "Amores Perros",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-chut",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "13:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-stenly-fest-bandzone-event",
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-ci5-plzen",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": "14:20:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-stenly-fest-bandzone-event",
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-cerberos",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": "17:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-stenly-fest-bandzone-event",
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-amores-perros",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": "18:20:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-stenly-fest-bandzone-event",
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-od-nas-zazrak-necekej",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": "19:40:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-stenly-fest-bandzone-event",
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-drtimosaz",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": "21:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-stenly-fest-bandzone-event",
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-stenly-fest-bandzone-event",
+        "role": "event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "city",
+          "venue",
+          "address",
+          "bands",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-drtimosaz-bandzone-archive-2026",
+        "role": "artist_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-plzenska-formanka-official",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_detail_and_artist_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Pořadí 3 je sólo vystoupení Miloše Novotného 15:40–16:40; není vloženo jako kapela, ale zůstává v úplném programu v description."
+  }
+]

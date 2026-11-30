@@ -1,0 +1,60 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-plzenska-formanka-plzen",
+    "name": "Plzeňská Formanka",
+    "name_normalized": "plzenskaformanka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": "Purkyňova 706/41, 301 00 Plzeň",
+    "postal_code": "30100",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://plzenskaformanka.cz/",
+    "website_domain": "plzenskaformanka.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 773 616 604",
+    "email": "formankaplzen@gmail.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Restaurace a společenský prostor v centru Plzně; místo konání venkovního hudebního festivalu STENLY FEST.",
+    "operator": "Tetyana Jahodová",
+    "venue_type": "restaurant_pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-plzenska-formanka-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "website",
+          "phone",
+          "email"
+        ]
+      },
+      {
+        "key": "source-stenly-fest-bandzone-event",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": "Oficiální web uvádí Purkyňova 41; PlzeňskéKapely.cz a Firmy.cz upřesňují adresu na Purkyňova 706/41."
+  }
+]

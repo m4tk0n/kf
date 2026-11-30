@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Inseminační stanice – PUNK FEST Mírovka a účinkující",
+  "current_batch": "Drtimosaz – STENLY FEST a celý line-up",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 23,
-    "events": 11,
-    "venues": 9,
-    "sources": 44
+    "bands": 28,
+    "events": 12,
+    "venues": 10,
+    "sources": 47
   },
   "completed_paths": [
     {
@@ -85,6 +85,14 @@
       "path": [
         "band-inseminacni-stanice",
         "event-punk-fest-mirovka-2026-12-18-havlickuv-brod"
+      ]
+    },
+    {
+      "root": "band-drtimosaz",
+      "depth": 1,
+      "path": [
+        "band-drtimosaz",
+        "event-stenly-fest-2026-06-13-plzen"
       ]
     }
   ],
@@ -216,6 +224,36 @@
       "depth": 3,
       "status": "open",
       "description": "Prohledat koncertní archiv Kudly v zádech a navazující akce."
+    },
+    {
+      "key": "expand-amores-perros-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Amores Perros a další rock-punkové akce."
+    },
+    {
+      "key": "expand-chut-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Chuť a relevantní akce."
+    },
+    {
+      "key": "expand-ci5-plzen-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Ci5 Plzeň."
+    },
+    {
+      "key": "expand-cerberos-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv správného profilu Cerberos big-beat-rock / Plzeň."
+    },
+    {
+      "key": "expand-od-nas-zazrak-necekej-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Od nás zázrak nečekej."
     }
   ],
   "notes": [

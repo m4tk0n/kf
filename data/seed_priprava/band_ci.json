@@ -1,0 +1,61 @@
+[
+  {
+    "type": "band",
+    "key": "band-ci5-plzen",
+    "name": "Ci5 Plzeň",
+    "name_normalized": "ci5plzen",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "hard-rock",
+      "rock"
+    ],
+    "genre": "hard-rock",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/ci5plzen",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "2000",
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.91,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-stenly-fest-bandzone-event",
+        "role": "event_and_artist_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres",
+          "formed",
+          "bandzone_url",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

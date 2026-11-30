@@ -603,3 +603,14 @@ Aktuální počty: 17 kapel, 10 akcí, 8 míst, 40 zdrojů.
 - Další krok: doplnit profily a prohledat koncertní archivy nových CZ/SK kapel; hloubka výzkumu 10 hran, produkční import zakázán.
 
 Aktuální počty: 23 kapel, 11 akcí, 9 míst, 44 zdrojů.
+
+
+## Drtimosaz – STENLY FEST (2026-12-01)
+
+- **13. 6. 2026 – STENLY FEST**, Plzeňská Formanka, Plzeň, 13:00–23:55. Bandzone detail a archiv Drtimosaz uvádějí akci jako proběhlou; line-up a časy: Chuť 13:00, Ci5 Plzeň 14:20, Miloš Novotný (sólo) 15:40, Cerberos 17:00, Amores Perros 18:20, Od nás zázrak nečekej 19:40 a Drtimosaz 21:00.
+- Založeny profily Amores Perros (rock-punk, Plzeň, vznik 2005), Chuť (dance music/rock, Plzeň), Ci5 Plzeň (hard rock/rock, Plzeň, vznik 2000), Cerberos (big-beat/rock, Plzeň; správný profil Bandzone ID 81667) a Od nás zázrak nečekej (rock/big-beat, Plzeň).
+- Založena venue Plzeňská Formanka, Purkyňova 706/41, 301 00 Plzeň; oficiální web uvádí Purkyňova 41 a PlzeňskéKapely/Firmy.cz doplňují číslo 706.
+- Miloš Novotný je uveden v úplném programu jako sólový interpret, nikoli jako kapela; proto je zachován v description a není vytvořen band záznam.
+- Další krok: prohledat koncertní archivy nově objevených kapel a další akce Drtimosaz; hloubka výzkumu 10 hran, produkční import zakázán.
+
+Aktuální počty: 28 kapel, 12 akcí, 10 míst, 47 zdrojů.
