@@ -32,10 +32,10 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
-- **Poslední uložená jednotka:** 1. 12. 2007, Šaľa, Metroclub – Začiatok Konca, DPH, Godnoise. Event `event_2007_za.json`, venue `venue_me.json`.
-- **Kapela Godnoise:** Topoľčany, SK; hardcore; vznik 2004; Bandzone profil a historická sestava doplněny.
-- **Venue Metroclub:** web, Facebook, telefon a e-mail dohledány. Tři adresní varianty (Hlavná 19, Námestie Sv. Juraja 1, Námestie Alexandra Dubčeka) zůstávají oddělené; nelze zatím určit, která platila v roce 2007.
-- **Další úkol:** ověřit historickou adresu Metroclubu a pokračovat koncertní historií DPH, Začiatok Konca a Godnoise.
+- **Poslední uložená jednotka:** 12. 1. 2008, Šaľa, Metro klub – Rozpor, Vandali, DPH. Event `event_2008_ro.json`, venue `venue_me.json`.
+- **Profil Vandali:** Svätý Jur, SK; power-rock'n'roll / punk; vznik 2003 (Hudba.sk uvádí 2004); alias Butt Spencer; Bandzone, web (nyní zaparkovaný), Facebook a kontakt doplněny.
+- **Venue Metroclub:** tři adresní varianty stále nevyřešeny; koncerty 1. 12. 2007 a 12. 1. 2008 propojeny na tentýž pracovní venue záznam.
+- **Další úkol:** ověřit historickou adresu Metroclubu, pokračovat koncertní historií DPH, Rozpor a Vandali a rozšiřovat další propojení.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -259,3 +259,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita eventu Začiatok Konca, DPH, Godnoise: soubor `event_2007_za.json` odpovídá roku a prefixu; všechny band/source reference existují. Venue Metroclub má tři adresní varianty a čtyři zdroje, adresa pro rok 2007 zůstává otevřená. | `event_2007_za.json`, `venue_me.json`, `index.json`, `status.json` | `a13637b06e98c1e42abcb9a2dcc4e6c5327f5a43` | Pokračovat dalšími doloženými koncerty DPH, Godnoise a Začiatok Konca. |
+
+
+| 2026-11-30 | Přidán koncert Rozpor, Vandali a DPH z 12. 1. 2008 ve 20:00 v Metro klubu, Šaľa. Doplněn profil Vandali: Svätý Jur, power-rock'n'roll, členové, alias Butt Spencer, Bandzone, web, Facebook a e-mail. Rozpor roku založení 2003/2004 zachován; web vandali.sk je nyní zaparkovaný. | `event_2008_ro.json`, `band_va.json`, `source_va.json`, `source_pu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Pokračovat koncertní historií DPH, Rozpor a Vandali. |
