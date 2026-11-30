@@ -77,7 +77,7 @@ window.openRaceForm = dateStr => {
 };
 
 window.openRaceDetails = event => {
-    if (!isRacesMode || !raceModal || !raceForm) return;
+    if (!raceModal || !raceForm) return;
     editingRaceId = Number(event.id);
     raceForm.reset();
     raceType.value = event.typ || 'zavod';
