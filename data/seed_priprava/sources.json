@@ -2638,5 +2638,92 @@
       "performance_times"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-loucky",
+    "name": "Areál Loučky Litvínov – adresa a kontakty",
+    "url": "https://www.mulitvinov.cz/areal-loucky/d-420537",
+    "publisher": "Město Litvínov",
+    "source_type": "municipal_venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-zelesa",
+    "name": "Areál Zelesa – poloha a GPS",
+    "url": "https://www.darkzin.cz/mista-cesko/areal-zelesa/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "venue_coordinates"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-pelhrimov",
+    "name": "Malá scéna KD Máj – adresa a kontakt kulturního domu",
+    "url": "https://www.firmy.cz/detail/653980-kulturni-dum-maj-pelhrimov.html",
+    "publisher": "Firmy.cz",
+    "source_type": "venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-trpik",
+    "name": "Hřiště u KD Trpík – místo konání Free Punk Festu",
+    "url": "https://www.trpik.cz/evt_file.php?file=1629",
+    "publisher": "Obec Trpík",
+    "source_type": "official_event_attachment",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "event_date",
+      "lineup",
+      "performance_times"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-free-punk-fest",
+    "name": "Free Punk Rock Fest 2026 – oficiální plakát a kompletní časový program",
+    "url": "https://www.trpik.cz/evt_file.php?file=1629",
+    "publisher": "Obec Trpík",
+    "source_type": "official_event_attachment",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "performance_times"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-jendysova-zelesa",
+    "name": "Jendysova 50 na Zelesa – místo a termín",
+    "url": "https://stayhappening.com/e/jendysova-50-na-zelesa-E2ISYO13M8O",
+    "publisher": "Zelesa Festival / StayHappening",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "venue_name",
+      "venue_location"
+    ],
+    "status": "verified"
   }
 ]
