@@ -3179,5 +3179,126 @@
       "venue_url"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-driak-official-contact",
+    "name": "Driák – oficiální web a veřejný telefon kapely",
+    "url": "https://bandzone.cz/driak?at=info",
+    "publisher": "Bandzone / Driák",
+    "source_type": "band_profile_and_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_official_url",
+      "band_phone",
+      "band_members"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-venue-trutnov",
+    "name": "Národní dům Trutnov – adresa a kontakt",
+    "url": "https://www.firmy.cz/detail/13820489-uffo-narodni-dum-trutnov-stredni-predmesti.html",
+    "publisher": "Firmy.cz / UFFO",
+    "source_type": "venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-venue-rakovnik",
+    "name": "Dům osvěty Rakovník – adresa a kontakt",
+    "url": "https://goout.net/cs/dum-osvety-rakovnik/vzfejg/",
+    "publisher": "GoOut",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-event-trisestry41",
+    "name": "Tři sestry 41 let Open Air 2026 – oficiální program a časy",
+    "url": "https://trisestryopenair.cz/?q=program",
+    "publisher": "Tři sestry Open Air",
+    "source_type": "official_event_program",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "event_start_time",
+      "performance_times"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-event-egerfest",
+    "name": "Eger Fest 2026 – kompletní lineup a začátek",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/eger-fest-2026/",
+    "publisher": "Darkzin",
+    "source_type": "event_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "event_start_time"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-event-punkshow",
+    "name": "Punk show! 2026 – lineup The Fialky a Driák",
+    "url": "https://www.darkzin.cz/seznam-novych-akci/punk-show-2026/",
+    "publisher": "Darkzin",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-event-trenchtown",
+    "name": "Trenchtown gangsters párty vol.8 – lineup a začátek",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/trenchtown-gangsters-party-vol-8-2026-/",
+    "publisher": "Darkzin",
+    "source_type": "event_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "event_start_time"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-driak-event-zelesa",
+    "name": "Zelesa fest 2026 – kompletní lineup a začátek",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/zelesa-fest-2026/",
+    "publisher": "Darkzin",
+    "source_type": "event_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "event_start_time"
+    ],
+    "status": "verified"
   }
 ]
