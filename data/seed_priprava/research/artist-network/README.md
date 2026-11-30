@@ -327,4 +327,4 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Kontrola referencí po zápisu: 10/10 event ID je unikátních v tomto výzkumném souboru; všechny použité `band_id`, `venue_id` a `source_id` odkazují na existující pracovní záznamy. Pracovní katalogy po doplnění: 795 kapel, 688 míst a 855 zdrojů. Centrální event deduplikace zůstává před sloučením povinná.
 
 - Dodatečné ověření Moskyta: detail koncertu 7. 5. 2011 potvrzuje adresu Kozinova 46; adresa byla doplněna k historickému venue záznamu a zdroj připojen k akci.
-- Aktualizovaný počet zdrojů: 856.
+- Aktualizovaný počet zdrojů: 857.
