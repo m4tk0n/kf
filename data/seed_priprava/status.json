@@ -6,7 +6,7 @@
     "bands": 190,
     "events": 42,
     "venues": 39,
-    "sources": 213
+    "sources": 215
   },
   "open_tasks": [
     {
@@ -176,6 +176,36 @@
       "type": "event_performance_verification",
       "status": "todo",
       "description": "Najít reporty, fotografie nebo archivy kapel potvrzující skutečné odehrání STOPIF na čtyřech akcích roku 2026; zatím jde o doložená uvedení v programech."
+    },
+    {
+      "id": "STOPIF-DEPTH-10-CHECKPOINT",
+      "type": "recursive_network_checkpoint",
+      "status": "doing",
+      "description": "STOPIF 2026 rekurzivní síť: zpracována 4 přímá vystoupení, jejich line-upy a první navazující koncertní větev. Další hrana přes Dimenzia X a Zotrwačnosť vede na festival Punkáči deťom 27.–29. 8. 2026; oficiální rozpis doplnil 12 existujících kapelních vazeb. Pokračovat do hloubky 10 hran přes koncertní archivy nových prioritních kapel, celé programy jejich akcí, místa a pořadatele."
+    },
+    {
+      "id": "STOPIF-2026-PUNKACI-LINEUP-REMAINDER",
+      "type": "event_lineup_completion",
+      "status": "doing",
+      "description": "Doplnit kompletní line-up Punkáči deťom 2026 ze zdroje source-punkaci-detom-2026-official-schedule; aktuálně je v event vazbách 12 z více než 35 vystupujících, další položky zahrnují Me Against All, True Reason, Hoten Toten, Total Chaos, The Rumkicks, Dafy and the Rafters, Springless, Bratislavské Dievčatá, Ska Petarda, Agáta, Cybo, Märnø, Upside Down!CZ, Covers for Lovers, Nežfaleš, Curlies, Fail Together, Mental Tension, Crossczech, Tragedis, Saints & Sinners, Booze & Glory, Perkele, Green Monster, Supertesla, Driák a Plus Mínus."
+    },
+    {
+      "id": "STOPIF-2026-ANTIKONCEPCE-NEXT-EDGE",
+      "type": "band_concert_history",
+      "status": "todo",
+      "description": "Prohledat koncertní archiv Antikoncepce od 1. 1. 2026; nový kandidát Punk Riot vol. IV, Břeclav/Piksla 5. 12. 2026 s Ilegality a Retarders."
+    },
+    {
+      "id": "STOPIF-2026-VTMARVIN-NEXT-EDGE",
+      "type": "band_concert_history",
+      "status": "todo",
+      "description": "Prohledat koncertní archiv VT Marvin od 1. 1. 2026; potvrzen další koncert 23. 12. 2026 v Klubu 007 Strahov."
+    },
+    {
+      "id": "STOPIF-2026-DORADY-NEXT-EDGE",
+      "type": "band_concert_history",
+      "status": "todo",
+      "description": "Prohledat koncertní archiv Do řady! od 1. 1. 2026; potvrzen další koncert 12. 12. 2026 v Hospodě Tachovská, Plzeň, s Játro, Na ToSeRePes, Plesnivý fazole, S.A.S., Švagrův punk a T.B.N."
     }
   ]
 }
