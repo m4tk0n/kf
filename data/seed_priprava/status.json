@@ -4,9 +4,9 @@
   "catalog_state": "reconstruction_in_progress",
   "counts": {
     "bands": 134,
-    "events": 7,
-    "venues": 1,
-    "sources": 82
+    "events": 8,
+    "venues": 2,
+    "sources": 85
   },
   "open_tasks": [
     {
@@ -56,6 +56,12 @@
       "type": "event_lineup",
       "status": "todo",
       "description": "Dohledat jména zbývajících 23 kapel z prvního ročníku Punk Island 2002; Konflikt uvádí celkem 26 evropských skupin, Zóna A archiv jmenuje zatím pouze Zónu A, Konflikt a Auroru."
+    },
+    {
+      "id": "NITRA-SANTA-FE-ADDRESS",
+      "type": "venue_identity",
+      "status": "todo",
+      "description": "Dohledat přesné číslo domu a GPS bývalého klubu Santa Fé na ulici Fraňa Mojtu v Nitře; nyní je doložena pouze ulice."
     }
   ]
 }

@@ -1,0 +1,66 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-santa-fe-nitra",
+    "name": "Santa Fé",
+    "name_normalized": "santafe",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Nitra",
+    "city_id": null,
+    "address": "Fraňa Mojtu, Nitra, Slovakia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický klub Santa Fé v Nitre na ulici Fraňa Mojtu. Pozdější vzpomínkový zdroj uvádí, že podnik byl následně přestavěn na biliardový klub.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.93,
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-punkgen-dph-2004-report",
+        "role": "concert_at_venue",
+        "supports": [
+          "name",
+          "city",
+          "event_date"
+        ]
+      },
+      {
+        "key": "source-nitrak-santafe",
+        "role": "historical_venue_location",
+        "supports": [
+          "name",
+          "city",
+          "street"
+        ]
+      },
+      {
+        "key": "source-kamnapivo-santafe",
+        "role": "historical_venue_history",
+        "supports": [
+          "name",
+          "street",
+          "later_use"
+        ]
+      }
+    ],
+    "notes": "PUNKGEN potvrzuje klub Santa Fé v Nitře v březnu 2004. Nitrak.sk jej zpětně umisťuje na Ulici Fraňa Mojtu; Kamnapivo uvádí, že bývalé Santafé bylo později přestavěno na biliardový klub. Číslo domu, PSČ a GPS nebyly nalezeny; nepřiřazovat souřadnice z jiné provozovny na stejné ulici.",
+    "status": "historical"
+  }
+]

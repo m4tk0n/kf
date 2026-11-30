@@ -31,13 +31,11 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
-- **Uloženo:** všech 7 ročníků vol. 1–7 (2002–2008) je založeno v samostatných ročních souborech `event_2002_pu.json` až `event_2008_pu.json`.
-- **Ročník 2002:** 19. 7. 2002, Dobrohošť. Zóna A archiv uvádí Zónu A, Konflikt a Auroru; historie Konfliktu uvádí celkem 26 evropských kapel a 1 300 návštěvníků. Zbývajících 23 kapel není zatím jmenovitě doloženo. Venue není bezpečně identifikováno.
-- **Ročník 2003:** 14 unikátních kapel; otevřený rozpor data 18.–19. 7. vs. 25. 7. a neúplný program.
-- **Ročník 2004:** 19 skutečně popsaných vystoupení + 2 položky pouze plánované podle setlist.fm; úplný oficiální program chybí.
-- **Ročník 2005:** 41 unikátních kapel ve dvou variantách programu; Street Spirit / Free Spirit zůstává nevyřešeno.
-- **Další úkol:** doplnit chybějících 23 jmen ročníku 2002; poté systematicky ověřit úplnost ročníků 2003–2008 a identitu všech účinkujících.
+- **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
+- **Poslední uložená jednotka:** 27. 3. 2004, Nitra, Santa Fé – DPH, Rozpor, Degradace, Bulbulators a Skampararas; The Analogs byli plánovaní, ale nahrazeni Bulbulators. Event `event_2004_dp.json`, venue `venue_sa.json`.
+- **Venue:** Santa Fé je doloženo na ulici Fraňa Mojtu v Nitře; později přestavěno na biliardový klub. Číslo domu a GPS nejsou ověřeny.
+- **Profily doplněné:** Degradace (Ostrava, CZ), Bulbulators (Slezsko, PL), The Analogs (Szczecin, PL). Analogs mají status pouze plánované/nahrazené.
+- **Další úkol:** rozšířit koncertní historii DPH, Rozpor a Degradace do dalších doložených koncertů; paralelně dohledat přesnou adresu Santa Fé a úplné line-upy Punk Island 2002–2008.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -243,3 +241,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita Punk Island vol. 1: 3 známé band keys, 3 zdroje, indexové cesty existují; celkový počet 26 kapel je uložen odděleně od jmenovitě známé části line-upu. | `event_2002_pu.json`, `index.json`, `status.json` | `2950bfc4f5a6d083b37cdb5b1e7b6cc1f132bd55` | Doplnit 23 neznámých účinkujících a pokračovat rekurzí do koncertní historie kapel. |
+
+
+| 2026-11-30 | Přidán samostatný koncert DPH, Rozpor, Degradace, Bulbulators a Skampararas z 27. 3. 2004 v klubu Santa Fé, Nitra; The Analogs uloženi jako plánovaní a nahrazení. Založen historický venue záznam s doloženou ulicí Fraňa Mojtu a bez domýšlené adresy/GPS. Doplněny profily Degradace, Bulbulators a The Analogs. | `event_2004_dp.json`, `venue_sa.json`, `band_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Pokračovat rekurzivní koncertní historií DPH, Rozpor a Degradace. |

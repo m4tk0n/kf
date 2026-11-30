@@ -1,0 +1,130 @@
+[
+  {
+    "type": "event",
+    "key": "event-dph-rozpor-degradace-bulbulators-skampararas-nitra-2004-03-27",
+    "name": "DPH, Rozpor, Degradace, Bulbulators, Skampararas",
+    "event_type": "concert",
+    "date_from": "2004-03-27",
+    "date_to": "2004-03-27",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Nitra",
+    "city_id": null,
+    "venue_key": "venue-santa-fe-nitra",
+    "description": "Punkový koncert v klubu Santa Fé v Nitře. Vystoupili DPH, Rozpor, Degradace, polští Bulbulators a později také Skampararas. Bulbulators nahradili původně plánované The Analogs.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": "Fraňa Mojtu, Nitra, Slovakia",
+    "postal_code": null,
+    "confidence": 0.99,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "verification_level": "contemporary_firsthand_report",
+    "bands": [
+      {
+        "band_key": "band-dph",
+        "day": "2004-03-27",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-rozpor",
+        "day": "2004-03-27",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-degradace",
+        "day": "2004-03-27",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-bulbulators",
+        "day": "2004-03-27",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-theanalogs",
+        "day": "2004-03-27",
+        "participation_status": "scheduled_replaced"
+      },
+      {
+        "band_key": "band-skampararas",
+        "day": "2004-03-27",
+        "participation_status": "performed"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-punkgen-dph-2004-report",
+        "lineup": [
+          {
+            "name": "DPH",
+            "day": "2004-03-27",
+            "sort_order": 1,
+            "band_key": "band-dph",
+            "participation_status": "performed"
+          },
+          {
+            "name": "Rozpor",
+            "day": "2004-03-27",
+            "sort_order": 2,
+            "band_key": "band-rozpor",
+            "participation_status": "performed"
+          },
+          {
+            "name": "Degradace",
+            "day": "2004-03-27",
+            "sort_order": 3,
+            "band_key": "band-degradace",
+            "participation_status": "performed"
+          },
+          {
+            "name": "The Analogs",
+            "day": "2004-03-27",
+            "sort_order": 4,
+            "band_key": "band-theanalogs",
+            "participation_status": "scheduled_replaced"
+          },
+          {
+            "name": "Bulbulators",
+            "day": "2004-03-27",
+            "sort_order": 4,
+            "band_key": "band-bulbulators",
+            "participation_status": "performed_replacement"
+          },
+          {
+            "name": "Skampararas",
+            "day": "2004-03-27",
+            "sort_order": 5,
+            "band_key": "band-skampararas",
+            "participation_status": "performed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-punkgen-dph-2004-report",
+        "role": "contemporary_concert_report",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup",
+          "performance_order",
+          "replacement"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Report PUNKGEN z 27. 3. 2004 uvádí DPH, Rozpor, Degradace, Bulbulators a Skampararas v klubu Santa Fé v Nitře. Bulbulators přijeli místo původně plánovaných Analogs. Článek popisuje konec koncertu přibližně ve 3:00, ale přesný časový údaj není uložen jako time_end. Identifikace Analogs s The Analogs ze Szczecinu je pravděpodobná; účast zůstává pouze scheduled_replaced.",
+    "status": "pending"
+  }
+]
