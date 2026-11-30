@@ -971,3 +971,8 @@ U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `s
 ## Stabilní seed ID a budoucí import
 
 Závazná pravidla identity záznamů, mapování na produkční ID, zachování vazeb, idempotence, napojení na starší data a podmínek importu jsou rozepsána v [dokumentu Stabilní seed ID a bezpečné propojení s produkční databází](seed-id-import.md). V JSON je kanonickým seed identifikátorem pole `key`; produkční tabulky budou mít samostatný sloupec `seed_id`. Interní číselná `id` produkce se nikdy nepřepisují. Tento dokument nepovoluje produkční import ani nemění SQL schéma.
+
+
+## Průběžný stav výzkumu a obnovení po výpadku
+
+Aktuální úloha, právě prohledávané dotazy a URL, průběžné výsledky, poslední uložené soubory, commit a přesný další krok se povinně zapisují do [živého checkpointu a deníku výzkumu](research-progress.md). Po každém ověřeném zdroji, profilu, účasti nebo vazbě se výsledek ihned ukládá do JSON katalogu a indexu a současně se aktualizuje checkpoint. Větší neuložené dávky nejsou povoleny. Při ztrátě spojení se pokračuje od posledního potvrzeného GitHub commitu podle tohoto deníku; dokončené hledání se bez nového důvodu neopakuje.
