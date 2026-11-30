@@ -114,5 +114,148 @@
       "Volant performance times where stated"
     ],
     "notes": "Oficiální koncertní archiv Volantu pro rok 2026. Záznamy dokládají zveřejněné/archivované koncertní položky a výslovně uvedené spoluúčinkující; neúplné formulace „a další“ zůstávají částečným line-upem. Samotný archivní zápis není nezávislým potvrzením skutečného odehrání."
+  },
+  {
+    "type": "source",
+    "key": "source-dukla-vozovna-official",
+    "title": "Dukla Vozovna – oficiální web",
+    "url": "https://duklavozovna.cz/",
+    "domain": "duklavozovna.cz",
+    "source_type": "official_band_website",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.98,
+    "supports": [
+      "name",
+      "website",
+      "contact",
+      "concerts"
+    ],
+    "notes": "Oficiální web kapely uvádí kontakty a koncertní přehled."
+  },
+  {
+    "type": "source",
+    "key": "source-dukla-vozovna-goout",
+    "title": "Dukla Vozovna – GoOut",
+    "url": "https://goout.net/cs/dukla-vozovna/pzlwb/",
+    "domain": "goout.net",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.9,
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "formed",
+      "genre_context"
+    ],
+    "notes": "Profil uvádí vznik na konci roku 1999, pardubické působení a hudební žánr rock; další zdroj M-klub výslovně označuje kapelu jako pardubickou punkovou."
+  },
+  {
+    "type": "source",
+    "key": "source-zadnej-stres-punkcz",
+    "title": "Žádnej Stres – Punk.cz",
+    "url": "https://www.punk.cz/index.asp?menu=602&record=5536",
+    "domain": "punk.cz",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.9,
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "formed",
+      "genre",
+      "members"
+    ],
+    "notes": "Profil uvádí vznik 2005, Třemošnici, ska-punk a členy kapely."
+  },
+  {
+    "type": "source",
+    "key": "source-zadnej-stres-goout",
+    "title": "Žádnej Stres – GoOut",
+    "url": "https://goout.net/cs/zadnej-stres/pzsvs/",
+    "domain": "goout.net",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.9,
+    "supports": [
+      "name",
+      "city",
+      "formed",
+      "genre"
+    ],
+    "notes": "Profil potvrzuje Třemošnicko-chrudimský původ, vznik 2005 a ska/punkové zaměření."
+  },
+  {
+    "type": "source",
+    "key": "source-najezd-punku-tremak-2026",
+    "title": "Nájezd punku do Třemáku 2026 – Darkzin",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/najezd-punku-do-tremaku-2026/",
+    "domain": "darkzin.cz",
+    "source_type": "event_archive_detail",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.94,
+    "supports": [
+      "name",
+      "date_from",
+      "city",
+      "venue_key",
+      "venue_address",
+      "time_start",
+      "lineup",
+      "Volant participation"
+    ],
+    "notes": "Detail dokládá 2. 5. 2026, Kulturní dům Třemošnice, Internátní 365, začátek 18:00 a line-up Žádnej Stres, Dukla Vozovna, Vision Days a Volant."
+  },
+  {
+    "type": "source",
+    "key": "source-mimo-volant-smsticket-2026",
+    "title": "VOLANT & MIMO – Smsticket",
+    "url": "https://www.smsticket.cz/vstupenky/73741-volant-mimo-dobre-misto-ujezdec-uhersky-brod",
+    "domain": "smsticket.cz",
+    "source_type": "event_ticket_detail",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.95,
+    "supports": [
+      "name",
+      "date_from",
+      "city",
+      "venue_key",
+      "time_start",
+      "lineup",
+      "performers"
+    ],
+    "notes": "Detail dokládá koncert Volant & MIMO 19. 9. 2026 od 20:00 v Dobrém Místě Újezdec; popis označuje MIMO za lokální kapelu."
+  },
+  {
+    "type": "source",
+    "key": "source-mimo-dobre-misto-2026",
+    "title": "Dobré Místo Újezdec – program akcí",
+    "url": "https://www.dobremistoujezdec.cz/akce",
+    "domain": "dobremistoujezdec.cz",
+    "source_type": "official_venue_event_listing",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened_search_excerpt",
+    "reliability": 0.98,
+    "supports": [
+      "event_date",
+      "event_name",
+      "performers",
+      "venue"
+    ],
+    "notes": "Oficiální program místa uvádí MIMO & VOLANT dne 19. 9. 2026."
   }
 ]
