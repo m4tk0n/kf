@@ -2548,12 +2548,13 @@
     "name": "Deja vu",
     "city": "Čadca",
     "country_code": "SK",
-    "address": null,
+    "address": "Námestie slobody 60/13, 022 01 Čadca, Slovensko",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-venue-deja-vu-cadca-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Business directory confirms the address; event listings independently identify this Déjà vu as a concert venue in Čadca.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
@@ -2606,17 +2607,18 @@
     "name": "Pallasit",
     "city": "Zruč nad Sázavou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Průmyslová 1041, 285 22 Zruč nad Sázavou, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-venue-pallasit-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Official Pallasit venue page confirms the address in Průmyslová 1041.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://pallasit-popes-ass.mozellosite.com/"
   },
   {
     "id": "kocka-martin",
@@ -2814,38 +2816,40 @@
     "name": "Včelín",
     "city": "Martin",
     "country_code": "SK",
-    "address": null,
+    "address": "Zámocká 28, 036 08 Martin – Záturčie, Slovensko",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-venue-vcelin-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Official Včelín contact page confirms the address in Martin–Záturčie.",
     "event_ids": [
       "punkgen-2026-11-07-martin-vcelin"
     ],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://vcelinmusicbar.sk/"
   },
   {
     "id": "sf-mini-olomouc",
     "name": "SF Mini",
     "city": "Olomouc",
     "country_code": "CZ",
-    "address": null,
+    "address": "Brněnská 110/49, 779 00 Olomouc, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-venue-sf-mini-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Local cultural directory confirms SF Mini's full address in Olomouc.",
     "event_ids": [
       "my-o-vlkoch-2026-06-06-olomouc-sf-mini"
     ],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://sfmini.musicforliberation.com/"
   },
   {
     "id": "skate-park-banska-bystrica",
@@ -2869,19 +2873,20 @@
     "name": "Chata Hrešná",
     "city": "Košice",
     "country_code": "SK",
-    "address": null,
+    "address": "Hrešná 218, 040 01 Košice, Slovensko",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-venue-hresna-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Official Chata Hrešná website confirms the full address.",
     "event_ids": [
       "my-o-vlkoch-2026-09-11-kosice-chata-hresna"
     ],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://chatahresna.sk/"
   },
   {
     "id": "bufet-na-dobrom-mieste-bratislava",
@@ -12430,5 +12435,23 @@
     "gps": null,
     "phone": null,
     "url": "https://rockle-klub.metro.biz/"
+  },
+  {
+    "id": "robot-budapest",
+    "name": "Robot",
+    "city": "Budapest",
+    "country_code": "HU",
+    "address": "Akácfa utca 49, 1073 Budapest, Maďarsko",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-robot-budapest-address",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Concert-club identity and Budapest address confirmed by a venue directory; PUNKGEN documents the 3 April 2026 MÄRNO show.",
+    "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
   }
 ]
