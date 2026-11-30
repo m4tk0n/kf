@@ -224,3 +224,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Závěrečné položky přidávají doložené spoluúčinkující: Sex Deviants a Kohout plaší smrt (Hořovice/Plzeň), The Fialky, Nežfaleš a Proti směru (Matrix), Dying Passion a další (Hajčuk), Confession (Lesnice), Exni!To a Vyčůrat a spát (Bunkr), Tass/RV4/Pray for Death/LPS (Kutná Hora), Wajgl a SPS (Kladno).
 - Celý rok 2008 je nyní pokryt dávkami `edges-01` až `edges-04`: 30 + 29 + 8 nově zpracovaných archivních hran, mimo kořenový festival. Všechny event ID byly ověřeny proti profilu PUNK FLOID; žádný nový event nebyl vytvořen duplicitně.
 - Následuje rozšíření festivalových line-upů a prioritních kapel z těchto společných akcí. Vše zůstává `pending`; produkce beze změny.
+
+
+## Rekurzivní rozšíření přes Mighty Sounds 2008 (2026-11-30)
+- Přes archivní koncertní uzel PUNK FLOID 18. 7. 2008 navázáno na ročník Mighty Sounds 2008. Oficiální festivalový archiv uvádí 88 položek line-upu na čtyřech stránkách.
+- Celý oznámený roster je uložen v `festivals/pod-parou-2008/mighty-sounds-2008-lineup.json`. Zachováno všech 88 položek, přičemž po normalizaci zůstává 86 unikátních názvů kvůli variantám Random Hand a Pipes and Pints/Pipes & Pints.
+- Připojeno 10 přesných shod na již existující profily: The Turbo AC's, PUNK FLOID, Sto zvířat, VOLANT, Totální Nasazení, Polemic, N.V.Ú., Exni!To, Apple Juice a Fast Food Orchestra. Ostatní identity zůstávají k ověření; žádné země ani nové profily nebyly domýšleny.
+- Přidán zdroj `src-mighty-sounds-lineup-2008`. Oficiální line-up dokládá oznámené účinkující a žánrové štítky, nikoli skutečné odehrání, časy ani pořadí vystoupení.
+- Další rekurze: ověřit CZ/SK původ a identitu nevyřešených kapel, propojit ty s existujícími profily a rozšířit koncertní historii prioritních CZ/SK kapel. Ostatní zahraniční interpreti zůstanou pouze účinkujícími festivalu. Vše pending, bez produkčního importu.
