@@ -10353,5 +10353,63 @@
       "co_performers"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-slobodna-europa-kristove-roky-2022-metalopolis",
+    "name": "Slobodná Európa – Kristove roky Tour 2022 (jarní termíny)",
+    "url": "https://www.metalopolis.net/News/33153/SLOBODNA-EUROPA/",
+    "publisher": "Metalopolis",
+    "source_type": "music_news_tour_announcement",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "tour_name",
+      "spring_tour_dates",
+      "cities",
+      "venues",
+      "special_guests"
+    ],
+    "limitations": [
+      "Oznámení turné; samo o sobě nepotvrzuje skutečné odehrání každé zastávky."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-slobodna-europa-kristove-roky-2022-hudba",
+    "name": "Slobodná Európa – aktualizace termínů Kristove roky Tour 2022",
+    "url": "https://hudba.zoznam.sk/spravy/05-04-2022-slobodna-europa-meni-termin-koncertu-v-bratislave-a-oznamuje-specialneho-hosta/",
+    "publisher": "Hudba.sk",
+    "source_type": "music_news_tour_update",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "spring_tour_dates",
+      "rescheduled_date",
+      "special_guests",
+      "performed_opening_dates"
+    ],
+    "limitations": [
+      "Aktualizace 5. 4. 2022 uvádí nové termíny po prvních koncertech; u dalších zastávek potvrzuje ohlášení, nikoli jejich uskutečnění."
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-slobodna-europa-kristove-roky-2022-nadvorie",
+    "name": "Slobodná Európa – Kristove roky Tour 2022 (prosincový program)",
+    "url": "https://nadvorie.com/program/slobodna-europa/",
+    "publisher": "Nádvorie / Malý Berlín",
+    "source_type": "official_venue_event_detail_and_tour_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_time",
+      "venue_name",
+      "venue_room",
+      "tour_name",
+      "winter_tour_dates",
+      "band_lineup"
+    ],
+    "limitations": [
+      "Detail konkrétně potvrzuje koncert v Trnavě 3. 12.; další prosincové termíny jsou uvedeny v přehledu turné."
+    ],
+    "status": "pending"
   }
 ]
