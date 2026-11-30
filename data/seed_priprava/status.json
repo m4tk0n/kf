@@ -135,16 +135,17 @@
     "2026-11-30: rozšířen archiv FAJRONTu o další ročníky 2023–2024 (17 akcí) a 2020–2022 (17 akcí). Celkem je nyní v samostatných archivech Fajrontu 47 koncertů z let 2020–2026. Zapsány další kapely z line-upů a jejich band_ids, doplněna místa včetně Bajkazylu Brno. Kontrola ověřila cílová ID všech vazeb v těchto dvou souborech. Vše pending.",
     "2026-11-30: další větev přes FAJRONT rozšířena na Dášu Fon Fľašu a Pivnicu. Přidán profil a 14 vybraných akcí Dáši Fon Fľaše z roku 2020 (archiv uvádí 42 akcí v roce 2020; zbylé záznamy a roky 2021–2023 zůstávají k vytěžení). Přidán profil Pivnica a doložená společná akce Pivnica + Fajront + Sicherhatesystem v Noise baru 18. 9. 2026; Bandzone uvádí 252 koncertů celkem a split vydání se SVINĚ! a Active Minds. Doplněno 16 kapelních profilů, 13 míst a 2 zdroje. V těchto nových souborech jsou všechny band_ids a venue_id ověřené.",
     "2026-11-30: centrální events.json rozšířen o 54 nových akcí z koncertní sítě 2026; šest již existujících akcí nebylo duplikováno. Opraven line-up Zimního Jakofakt mini FESTu a sjednoceno ID St. Patrick's Party v Písku. Aktuální počty: 2104 akcí (363 v roce 2026), 792 kapel, 685 míst, 843 zdrojů a 20 turné. SQL seed zůstává zastaralý; všechny katalogové entity zůstávají pending (stav zdrojů vyjadřuje ověření zdroje, nikoli publikaci) a produkce beze změny.",
-    "2026-11-30: další vlna PUNKGEN 2026 přidala 11 nových koncertů do centrálního events.json; jeden duplicitní záznam Brno 18. 4. byl sjednocen s existujícím punkgen-2026-brno-04-18. Aktuální počty: 2115 akcí (374 v roce 2026), 795 kapel, 688 míst, 857 zdrojů a 20 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna."
+    "2026-11-30: další vlna PUNKGEN 2026 přidala 11 nových koncertů do centrálního events.json; jeden duplicitní záznam Brno 18. 4. byl sjednocen s existujícím punkgen-2026-brno-04-18. Aktuální počty: 2115 akcí (374 v roce 2026), 795 kapel, 688 míst, 857 zdrojů a 20 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
+    "2026-11-30: šestý průchod doplnil 5 nových akcí a obohatil 3 existující záznamy (Hřebejkárna, Bučovice, MACHI 50); přidán profil Pankhart. Aktuální počty: 2120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
-      "events": 2115,
-      "bands": 795,
-      "venues": 688,
-      "sources": 857,
-      "tours": 20
+      "events": 2120,
+      "bands": 801,
+      "venues": 693,
+      "sources": 880,
+      "tours": 22
     },
     "allPending": true,
     "invalidEventVenues": 0,
@@ -155,7 +156,7 @@
     "invalidTourEvents": 0,
     "invalidTourBands": 0,
     "eventsWithoutVenue": 1149,
-    "performancesWithoutBand": 870,
+    "performancesWithoutBand": 877,
     "performancesWithoutDate": 63,
     "sql_pending_seed": {
       "files": [
@@ -178,9 +179,9 @@
       "payloadEncoding": "MySQL FROM_BASE64 UTF-8",
       "importMode": "installer_seed_only",
       "needs_regeneration": true,
-      "note": "Centrální JSON seed byl 30. 11. 2026 rozšířen o 65 dalších akcí v několika dávkách. Instalační SQL 70–74 nebyl regenerován; produkční databáze nebyla změněna."
+      "note": "Centrální JSON seed byl 30. 11. 2026 rozšířen o 70 nových akcí a související aktualizace. Instalační SQL 70–74 nebyl regenerován; produkční databáze nebyla změněna."
     },
-    "venues_with_address": 156,
+    "venues_with_address": 160,
     "venues_without_address": [
       "underground-club-eggenthal",
       "motosraz-areal-strasice",
@@ -713,7 +714,8 @@
       "vibes-presov",
       "tj-sokol-chomoutov",
       "druhy-patro-libochovice-historical",
-      "stare-kluziste-breznice-historical"
+      "stare-kluziste-breznice-historical",
+      "habes-club-strakonice"
     ]
   }
 }
