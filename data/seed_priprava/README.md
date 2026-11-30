@@ -129,4 +129,4 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 ## Další koncerty a festivaly 2026 – čtvrtá aktualizace (30. 11. 2026)
 - Doplněno pět nových centrálních akcí: Zatrest Fest, Sitňan na Werandě, Sitňan v Mariatchi, Punkreas / Odpad / Sistem Error a Cestujúci Punk Island vol. 2. U tří dříve evidovaných akcí (Hřebejkárna, Bučovice, MACHI 50) byly doplněny další zdroje a časy.
 - Přidán profil PANKHART (SK, punk rock, Šurany) s ověřením z rozhovoru Angelusfest.
-- Aktuální centrální počty: **2 120 akcí (379 v roce 2026), 801 kapel, 693 míst, 869 zdrojů a 20 turné**. Vše pending; SQL seed nebyl regenerován a produkce nebyla změněna.
+- Aktuální centrální počty: **2 120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné**. Vše pending; SQL seed nebyl regenerován a produkce nebyla změněna.
