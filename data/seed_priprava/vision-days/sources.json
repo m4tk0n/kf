@@ -253,5 +253,64 @@
       "venue_address",
       "venue_history"
     ]
+  },
+  {
+    "id": "src-rock-cafe-official",
+    "name": "Rock Café – oficiální kontakt a historie",
+    "url": "https://rockcafe.cz/cs/info-a-kontakty/",
+    "publisher": "Rock Café",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_history"
+    ]
+  },
+  {
+    "id": "src-sloup-koupaliste-official",
+    "name": "Koupaliště Sloup v Čechách – oficiální kontakty",
+    "url": "https://koupaliste.sloupvcechach.cz/kontakty",
+    "publisher": "Obec Sloup v Čechách",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address"
+    ]
+  },
+  {
+    "id": "src-abc-klub-official",
+    "name": "ABC Klub Pardubice – oficiální web",
+    "url": "https://www.abcklub.cz/",
+    "publisher": "ABC Klub",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_description"
+    ]
+  },
+  {
+    "id": "src-hotel-zlata-hvezda-official",
+    "name": "Hotel Zlatá hvězda Vimperk – oficiální kontakt",
+    "url": "https://www.hotelzlatahvezda.cz/hotel/kontakt",
+    "publisher": "Hotel Zlatá hvězda",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address"
+    ]
+  },
+  {
+    "id": "src-bunkr-liberec-tourism",
+    "name": "Visit Liberec – Bunkr Rock Club",
+    "url": "https://www.visitliberec.eu/vyhledavani/?cat=kultura_a_zabava&detail=14000&v=Bunkr+Rock+Club",
+    "publisher": "Visit Liberec",
+    "source_type": "city_tourism_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_history",
+      "venue_identity"
+    ]
   }
 ]
