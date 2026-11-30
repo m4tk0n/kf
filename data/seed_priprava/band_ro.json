@@ -4,9 +4,37 @@
     "key": "band-rozpor",
     "name": "Rozpor",
     "country": "SK",
-    "genres": [],
-    "classification": "unclassified",
+    "genres": [
+      "Oi!",
+      "hardcore punk"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "official_band_biography",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members",
+          "history",
+          "first_concert",
+          "concert_100",
+          "concert_punk_island_2008"
+        ]
+      },
+      {
+        "key": "source-rozpor-official-contact",
+        "role": "official_band_contact",
+        "supports": [
+          "website",
+          "email",
+          "phone"
+        ]
+      },
       {
         "key": "source-punkgen-2006-program",
         "role": "festival_lineup",
@@ -14,10 +42,97 @@
           "name",
           "festival_participation"
         ]
+      },
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "official_band_biography",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre",
+          "members",
+          "concert_history"
+        ]
+      },
+      {
+        "key": "source-rozpor-official-contact",
+        "role": "official_band_contact",
+        "supports": [
+          "website",
+          "email",
+          "phone"
+        ]
       }
     ],
-    "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
-    "status": "pending"
+    "notes": "Oficiální biografie uvádí začátek hraní v květnu 1999, první koncert 2. 10. 1999, sestavu a vývoj kapely. Kontakt na oficiálním webu uvádí rozpor@rozpor.sk a +421 903 129 822. 24. 11. 2007 odehrál Rozpor svůj 100. koncert v klubu Hopa na Kramároch; v červenci 2008 na Punk Island odehrál jen část setu, zvukař jej vypnul po čtvrté skladbě.",
+    "status": "pending",
+    "name_normalized": "rozpor",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "genre": "Oi! / hardcore punk",
+    "description": "Slovenská Oi! a hardcore-punková kapela z Bratislavy, která začala hrát v květnu 1999. Je známá antifašistickými postoji, energickou pódiovou show a vlastní historií dokumentovanou na oficiálním webu. První koncert odehrála 2. 10. 1999 v garážovém komplexu na Pionierské ulici.",
+    "website": "https://rozpor.sk/",
+    "website_domain": "rozpor.sk",
+    "website_verification_status": "verified",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "phone": "+421903129822",
+    "phones": [
+      {
+        "number": "+421903129822",
+        "label": "oficiální kontakt kapely"
+      }
+    ],
+    "email": "rozpor@rozpor.sk",
+    "emails": [
+      {
+        "address": "rozpor@rozpor.sk",
+        "label": "oficiální kontakt kapely"
+      }
+    ],
+    "aliases": [
+      "RozpoR",
+      "ЯozpoR"
+    ],
+    "formed": 1999,
+    "formed_month": 5,
+    "members": [
+      {
+        "name": "Walter",
+        "role": "zakládající člen; nástroj v biografii neurčen",
+        "period": "zakládající sestava od 1999"
+      },
+      {
+        "name": "Filip",
+        "role": "bicí",
+        "period": "zakládající sestava od 1999"
+      },
+      {
+        "name": "Lupes",
+        "role": "baskytara",
+        "period": "zakládající sestava od 1999"
+      },
+      {
+        "name": "Mišo Krivošík",
+        "role": "kytara",
+        "period": "dočasný kytarista v počáteční sestavě"
+      },
+      {
+        "name": "Datra",
+        "role": "kytara",
+        "period": "od počáteční sestavy 1999"
+      },
+      {
+        "name": "Rumun (Roman)",
+        "role": "zpěv, baskytara",
+        "period": "od června 2001"
+      }
+    ],
+    "confidence": 0.99
   },
   {
     "type": "band",

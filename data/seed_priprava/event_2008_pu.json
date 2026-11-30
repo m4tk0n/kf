@@ -118,7 +118,7 @@
       },
       {
         "band_key": "band-rozpor",
-        "participation_status": "listed_in_program"
+        "participation_status": "performed_partial"
       },
       {
         "band_key": "band-sitnan",
@@ -210,10 +210,19 @@
           "city",
           "organizer"
         ]
+      },
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "performer_official_biography",
+        "supports": [
+          "band_participation:band-rozpor",
+          "date_from",
+          "partial_performance"
+        ]
       }
     ],
     "checked_at": "2026-11-30",
-    "notes": "PUNKGEN a Muzikus uvádějí termín 18.–19. 7. 2008 a Dobrohošť; Last.fm uvádí 38 účinkujících. Archiv The Fialky samostatně potvrzuje jejich účast 19. 7. 2008 ve 12:00. Program PUNKGEN není rozdělen podle dnů, proto jsou dny a časy ostatních kapel ponechány neznámé. Přesný fyzický areál není tímto zdrojem jednoznačně identifikován; venue_key zůstává null. Uvedení v programu není automaticky potvrzením skutečného odehrání.",
+    "notes": "PUNKGEN a Muzikus uvádějí termín 18.–19. 7. 2008 a Dobrohošť; Last.fm uvádí 38 účinkujících. Archiv The Fialky samostatně potvrzuje jejich účast 19. 7. 2008 ve 12:00. Program PUNKGEN není rozdělen podle dnů, proto jsou dny a časy ostatních kapel ponechány neznámé. Přesný fyzický areál není tímto zdrojem jednoznačně identifikován; venue_key zůstává null. Uvedení v programu není automaticky potvrzením skutečného odehrání. Oficiální biografie Rozporu potvrzuje, že kapela hrála v pátek 18. 7. 2008 a její set byl přerušen po čtvrté skladbě; stav účasti je proto performed_partial.",
     "status": "pending"
   }
 ]

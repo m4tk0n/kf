@@ -32,9 +32,11 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
-- **Poslední uložené jednotky:** 11. 1. 2008, Poprad – Rozpor, Degustator, Drevotrieska (místo neuvedeno); 12. 1. 2008, Šaľa, Metroclub – Rozpor, Vandali, DPH. Obě akce jsou v `event_2008_ro.json`.
-- **Profily doplněné:** Degustator (Svit, punk-rock, Bandzone, telefon/e-mail) a Drevotrieska X (Tatranská Štrba); spojení názvu Drevotrieska s Drevotrieska X zůstává pracovní.
-- **Další úkol:** dohledat místo koncertu v Popradu 11. 1. 2008 a pokračovat koncertní historií Rozporu, DPH, Vandali a dalších účinkujících.
+- **Poslední uložená jednotka:** 24. 11. 2007, Bratislava, Hopa (Kramáre) – stý koncert Rozporu. Event `event_2007_ro.json`, venue `venue_ho.json`.
+- **Rozpor:** profil doplněn podle oficiální biografie a kontaktu: Bratislava, SK; Oi! / hardcore punk; vznik květen 1999; web, e-mail, telefon, historická sestava a koncertní historie.
+- **Punk Island 2008:** oficiální biografie potvrzuje, že Rozpor 18. 7. 2008 skutečně hrál, ale zvukař set ukončil po čtvrté skladbě. Účast v `event_2008_pu.json` změněna na `performed_partial`.
+- **Venue Hopa:** Jaskový rad 7, Bratislava; na stejném místě později fungovala Intergalaktická Obluda. Fyzické místo je vedeno jednou, Hopa a Obluda jako historické názvy/provozní fáze.
+- **Další úkol:** rozšířit koncertní historii Rozporu z oficiální biografie (první koncert 2. 10. 1999, DK Dúbravka 26. 11. 1999, garáže pod Prístavným mostom 30. 6. 2001) a ověřit jednotlivá místa.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -270,3 +272,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita obou položek v `event_2008_ro.json`: oba eventy sdílejí správný roční a dvoupísmenný prefix, všechny band/source reference existují. | `event_2008_ro.json`, `index.json`, `status.json` | `2c8e1889044c7b131d86b4ccc34ac6df0900dba2` | Dohledat venue v Popradu 11. 1. 2008 a pokračovat dalšími koncerty. |
+
+
+| 2026-11-30 | Rozšířen profil Rozpor podle oficiální biografie a kontaktu; uloženo 24. 11. 2007 jeho 100. vystoupení v klubu Hopa na Kramároch. Hopa a pozdější Intergalaktická Obluda propojeny jako jedna fyzická lokalita s historickými názvy. U Punk Island 18. 7. 2008 potvrzeno skutečné, ale přerušené vystoupení Rozporu; status changed to `performed_partial`. | `band_ro.json`, `source_ro.json`, `venue_ho.json`, `event_2007_ro.json`, `event_2008_pu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Pokračovat historickými koncerty Rozporu z let 1999–2001. |
