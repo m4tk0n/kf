@@ -11549,16 +11549,18 @@
     "name": "HiFi Club",
     "city": "Plzeň",
     "country_code": "CZ",
-    "address": null,
+    "address": "náměstí Republiky 105/12, 301 00 Plzeň, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-hifi-club-plzenskahudba"
+      "src-hifi-club-plzenskahudba",
+      "src-hifi-club-firmycz",
+      "src-hifi-club-bbkult"
     ],
-    "verification": "Plzeňská hudba identifies HiFi Club as a concert venue in Plzeň and lists its concert archive; an exact postal address has not been independently verified.",
+    "verification": "Adresa náměstí Republiky 105/12 a telefon jsou shodně uvedeny v katalozích Firmy.cz a bbkult.net; Plzeňská hudba dokládá koncertní využití místa.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
-    "phone": null,
+    "phone": "+420 607 777 002",
     "url": "https://www.facebook.com/hifi.klub.plzen/"
   },
   {
@@ -11820,12 +11822,13 @@
     "name": "cross][club",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Plynární 1096/23, 170 00 Praha 7-Holešovice, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-cross-club-official-contact"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí koncert 7.2.2022 v pražském cross][club; odlišné místo od historického klubu Cross v Plzni.",
+    "verification": "Oficiální kontaktní stránka Cross Clubu uvádí adresu Plynární 1096/23, Praha 7-Holešovice.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
