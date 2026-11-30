@@ -202,5 +202,71 @@
     ],
     "notes": "Účinkující uvedený v programu Punk Island vol. 7 (2008). Identita a kontaktní profil čekají na samostatné ověření; neznámé údaje jsou ponechány null.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-protest",
+    "name": "Protest",
+    "name_normalized": "protest",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Martin",
+    "city_id": null,
+    "genres": [
+      "death metal",
+      "grindcore"
+    ],
+    "genre": "death metal / grindcore",
+    "genre_id": null,
+    "description": "Slovenská grindcorová a deathmetalová kapela z Martina, založená v roce 1989.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1989,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.86,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-protest-martinmetalmusic",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members"
+        ]
+      },
+      {
+        "key": "source-metalopolis-punk-island-2004",
+        "role": "festival_report",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Profil Protest z Martinmetalmusic uvádí vznik v roce 1989, Martin a styly death metal/grindcore. Metalopolis v reportu Punk Island vol. 3 označuje vystupující Protest jako martinský grindový; propojení identity je pravděpodobné, ale ponecháno s nižší jistotou.",
+    "status": "pending"
   }
 ]

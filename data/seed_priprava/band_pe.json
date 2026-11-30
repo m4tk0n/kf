@@ -1,0 +1,105 @@
+[
+  {
+    "type": "band",
+    "key": "band-pexeso",
+    "name": "Pexeso",
+    "name_normalized": "pexeso",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Lučenec",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Slovenská punková kapela z Lučence. Původní sestava fungovala v letech 1997–2001; po pauze vzniklo v roce 2003 nové složení, které hrálo přibližně do roku 2006.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/pexeso?at=info",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1997,
+    "members": [
+      {
+        "name": "Miki",
+        "role": "bicí, zpěv",
+        "period": "sestava 1997–2001"
+      },
+      {
+        "name": "Ľubo",
+        "role": "baskytara, občas zpěv",
+        "period": "sestava 1997–2001"
+      },
+      {
+        "name": "Maroš",
+        "role": "kytara, zpěv",
+        "period": "sestava 1997–2001 a 2003–2006"
+      },
+      {
+        "name": "Peťo",
+        "role": "baskytara",
+        "period": "sestava od 2001"
+      },
+      {
+        "name": "Ďuro",
+        "role": "bicí",
+        "period": "sestava 2003–2006"
+      },
+      {
+        "name": "Majo",
+        "role": "baskytara",
+        "period": "sestava 2003–2006"
+      },
+      {
+        "name": "Falko",
+        "role": "kytara, zpěv",
+        "period": "sestava 2003–2006"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-pexeso-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "bandzone_url",
+          "members",
+          "history"
+        ]
+      },
+      {
+        "key": "source-metalopolis-punk-island-2004",
+        "role": "festival_report",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Bandzone profil Pexeso uvádí punk / Lučenec a historii sestav: 1997–2001 původní trio; v roce 2003 vzniklo nové složení na troskách TomCat a V.A.M., které hrálo do 2006.",
+    "status": "pending"
+  }
+]

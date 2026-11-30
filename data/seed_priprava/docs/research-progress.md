@@ -13,9 +13,9 @@
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
-| Stav právě probíhajícího hledání | **Čtyři festivalové ročníky (2005–2008) jsou uloženy; kontrola indexu a vazeb pro ročník 2005 probíhá.** |
-| Priorita | Obnovit a ověřit ročníky Punk Island 2002–2004, potom dořešit rozpory ročníku 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
-| Další krok | Dohledat ročník 2004 (dříve uváděn zdroj Metalopolis), obnovit kompletní line-up a ověřit místo konání. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
+| Stav právě probíhajícího hledání | **Pět festivalových ročníků (2004–2008) je uloženo; kontrola indexu a vazeb pro ročník 2004 probíhá.** |
+| Priorita | Obnovit a ověřit ročníky Punk Island 2002–2003, potom dořešit rozpory ročníku 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
+| Další krok | Dohledat ročník 2003 z archivu Totálního nasazení a dalších dobových zdrojů; obnovit line-up a ověřit místo konání. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -32,12 +32,10 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
-- **Uloženo:** Punk Island vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 4 eventy. Soubory: `event_2005_pu.json` až `event_2008_pu.json`.
-- **Ročník 2005:** 22.–23. 7. 2005, Dobrohošť, fotbalové hřiště; 41 unikátních účinkujících v unii dvou variant programu. PUNKGEN a Punk Portál se rozcházejí u páteční kapely Street Spirit / Free Spirit. Zdroje zachovány odděleně.
-- **Profily doplněné:** Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm; u 21 dalších nových účinkujících jsou založeny úplné profilové klíče, ale neznámé údaje zůstávají null a čekají na ověření.
-- **Venue:** ročník 2005 propojen s existujícím `venue-futbalove-ihrisko-dobrohost`; Punk Portál potvrzuje fotbalové hřiště. Přesná adresa a GPS nejsou známy.
-- **Kontrola:** event má 41 unikátních band keys; všechny cílové kapely a čtyři zdroje existují v indexu.
-- **Další úkol:** obnovit ročník 2004 podle přímého zdroje Metalopolis; paralelně ověřovat 21 nových účinkujících z roku 2005.
+- **Uloženo:** Punk Island vol. 3 (2004), vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 5 eventů. Soubory `event_2004_pu.json` až `event_2008_pu.json`.
+- **Ročník 2004:** 16.–17. 7. 2004; 19 skutečně popsaných vystoupení podle reportu Metalopolis a 2 další položky pouze jako plánované podle setlist.fm. Zóna A potvrzuje vlastní účast 16. 7. Venue fotbalové hřiště Dobrohošť.
+- **Nové profily:** Protest (Martin, SK), Mladé Rozlety (Bratislava, SK), Pexeso (Lučenec, SK), Up to Vegas (DE) doplněny z profilových zdrojů; Svině!, Lecsapunk, Taumaturgia, Regatta 69 a CPG založeny s neznámými údaji null.
+- **Další úkol:** obnovit ročník 2003 podle archivu Totálního nasazení a dobových pramenů; zároveň dohledat úplný oficiální line-up 2004.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -225,3 +223,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Punk Island IV (2005) uložen jako `event_2005_pu.json` se 41 unikátními účinkujícími a dvěma zachovanými programovými variantami. Opravena cesta profilu The Vendetta podle normalizovaného názvu: `band_th.json`. Čtyři event zdroje a 25 nových kapelních profilů; u čtyř doplněny ověřené profily. Venue propojeno s fotbalovým hřištěm. | `event_2005_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Obnovit Punk Island 2004; ověřovat Street Spirit / Free Spirit a další nové profily. |
+
+
+| 2026-11-30 | Punk Island vol. 3 (2004) uložen jako `event_2004_pu.json`. Metalopolis potvrzuje 19 skutečných vystoupení v reportu, setlist.fm uvádí 6 plánovaných položek a oficiální archiv Zóny A potvrzuje její účast 16. 7. Venue propojeno na fotbalové hřiště. Přidáno 9 nových kapelních profilů; 4 byly obohaceny z dalších zdrojů. | `event_2004_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Obnovit Punk Island 2003; dohledat úplný oficiální program 2004. |
