@@ -162,11 +162,13 @@
     "country_code": "CZ",
     "genres": [],
     "sources": [
-      "src-podparou-lineup-2025"
+      "src-podparou-lineup-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "country_confirmed_by_official_program_label",
     "event_ids": [
-      "fest-pod-parou-2025"
+      "fest-pod-parou-2025",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4291,7 +4293,8 @@
       "src-driak-bandzone-archive",
       "src-vision-days-official-concert-calendar",
       "src-driak-official-bandstory",
-      "src-fosgen-cirofest-2025"
+      "src-fosgen-cirofest-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "official_band_biography_and_history",
     "event_ids": [
@@ -4345,7 +4348,8 @@
       "krasny-volant-fest-2026-11-14-pardubice-abc-klub",
       "zelesa-fest-2026-05-22-kamyk-areal-zelesa",
       "kravin-fest-2026-07-31-chvalkov-kravin",
-      "ciro-fest-2025-praha-modra-vopice"
+      "ciro-fest-2025-praha-modra-vopice",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [
       "vision-days-at-je-na-co-vzpominat-tour-2026"
@@ -5196,7 +5200,8 @@
       "src-volant-radio-pardubice-history",
       "src-punk-island-2003-setlist",
       "src-punk-island-2003-totaci",
-      "src-fosgen-cirofest-2025"
+      "src-fosgen-cirofest-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "official_band_website_and_independent_band_history",
     "event_ids": [
@@ -5407,7 +5412,8 @@
       "zelesa-fest-2026-05-22-kamyk-areal-zelesa",
       "kravin-fest-2026-07-31-chvalkov-kravin",
       "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas",
-      "ciro-fest-2025-praha-modra-vopice"
+      "ciro-fest-2025-praha-modra-vopice",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -10446,10 +10452,13 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-temca-slavi-50-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2024_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "the-peacemakers-2026-08-29-litvinov-ponorka-temca"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -10705,10 +10714,13 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-temca-slavi-50-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2024_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "the-peacemakers-2026-08-29-litvinov-ponorka-temca"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -11018,10 +11030,13 @@
     ],
     "sources": [
       "src-brnenecfest-2023-lineup",
-      "src-svoloc-bandzone"
+      "src-svoloc-bandzone",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Bandzone identifies Svoloč as punk / village punk from the Kladensko region; exact city is not stated, so city remains null.",
-    "event_ids": [],
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -11336,10 +11351,13 @@
     ],
     "sources": [
       "src-podparou-2023-lineup",
-      "src-paragraf219-goout"
+      "src-paragraf219-goout",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "GoOut identifies Paragraf 219 as a Prague alko-punk band active since 2004; the official band site documents its history.",
-    "event_ids": [],
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": "Praha",
@@ -11648,19 +11666,25 @@
   {
     "id": "riotchaos",
     "name": "Riot Chaos",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-podparou-2024-lineup",
-      "src-fosgen-tour-brouk-2025"
+      "src-fosgen-tour-brouk-2025",
+      "src-pekne-slanej-fest-2025",
+      "src-vinobrani-litomerice-2026"
     ],
     "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
     "event_ids": [
-      "fosgen-2025-11-15-praha-hospoda-brouk"
+      "fosgen-2025-11-15-praha-hospoda-brouk",
+      "pekne-slanej-fest-2025-slany",
+      "riot-chaos-2026-09-19-litomerice-baronka"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Peruc",
     "url": null,
     "phone": null
   },
@@ -11676,12 +11700,14 @@
       "src-rumbleansamble-bio",
       "src-rumbleansamble-concerts",
       "src-pcherske-hudebni-leto-2026",
-      "src-fosgen-cirofest-2025"
+      "src-fosgen-cirofest-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "The official biography documents the band's formation in 2022, its Kladensko roots and punk context; the official concert archive lists dates and locations from 2025.",
     "event_ids": [
       "punk-fest-chrudim-2026-08-07-chrudim-letni-kino",
-      "ciro-fest-2025-praha-modra-vopice"
+      "ciro-fest-2025-praha-modra-vopice",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -12064,10 +12090,13 @@
     "sources": [
       "src-indian-rezervace-plzenskekapely",
       "src-punkove-namesti-2026-report",
-      "src-indianska-rezervace-bandzone"
+      "src-indianska-rezervace-bandzone",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Bandzone uvádí tříčlennou plzeňskou punkovou kapelu fungující od roku 2011; historie profilu uvádí vznik v lednu 2011 v Hrádku u Rokycan a první koncert 22.10.2011 v Rokycanech.",
-    "event_ids": [],
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": "Hrádek u Rokycan",
@@ -14219,11 +14248,13 @@
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-rozpor-2022-ciro"
+      "src-rozpor-2022-ciro",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
     "event_ids": [
-      "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas"
+      "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -16690,12 +16721,14 @@
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal",
       "src-a-bude-hur-bandzone",
-      "src-a-bude-hur-punkcz"
+      "src-a-bude-hur-punkcz",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Bandzone biography identifies the group as formed on Dobříšsko in 1992 and describes underpunk; Punk.cz profile lists Prague and underpunk. City retained as profile-listed base, not formation location.",
     "event_ids": [
       "punk-island-2005-dobrohost",
-      "zelesa-fest-2026-05-22-kamyk-areal-zelesa"
+      "zelesa-fest-2026-05-22-kamyk-areal-zelesa",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -17483,12 +17516,14 @@
       "src-punk-island-2008-muzikus",
       "src-punk-island-2008-punkgen",
       "src-vycurat-a-spat-bandzone",
-      "src-vycurat-a-spat-mighty"
+      "src-vycurat-a-spat-mighty",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Bandzone and Mighty Sounds identify Vyčůrat a spát as a Prague/Czech punk-rock band formed in 1999.",
     "event_ids": [
       "punk-island-2006-dobrohost",
-      "punk-island-2008-dobrohost"
+      "punk-island-2008-dobrohost",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -18650,12 +18685,14 @@
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-driak-event-zelesa"
+      "src-driak-event-zelesa",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "name_confirmed_in_event_lineup_only",
     "event_ids": [
       "zelesa-fest-2026-05-22-kamyk-areal-zelesa",
-      "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas"
+      "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -19389,11 +19426,13 @@
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-fosgen-cirofest-2025"
+      "src-fosgen-cirofest-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
     "event_ids": [
-      "ciro-fest-2025-praha-modra-vopice"
+      "ciro-fest-2025-praha-modra-vopice",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -19445,11 +19484,13 @@
       "folk punk"
     ],
     "sources": [
-      "src-fosgen-tour-brouk-2025"
+      "src-fosgen-tour-brouk-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
     "event_ids": [
-      "fosgen-2025-11-15-praha-hospoda-brouk"
+      "fosgen-2025-11-15-praha-hospoda-brouk",
+      "pekne-slanej-fest-2025-slany"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -19468,7 +19509,8 @@
       "src-fosgen-tour-brouk-2025",
       "src-antistress-domazlice-2025",
       "src-antistress-vagon-2026",
-      "src-spots-krenovka-2025"
+      "src-spots-krenovka-2025",
+      "src-pekne-slanej-fest-2025"
     ],
     "verification": "Plzeňská hudba identifies Antistress as a Prague punk-rock band and links its Bandzone profile.",
     "event_ids": [
@@ -19491,15 +19533,17 @@
       "punk rock"
     ],
     "sources": [
-      "src-fosgen-punk-rock-night-2026"
+      "src-fosgen-punk-rock-night-2026",
+      "src-temca-slavi-50-2026"
     ],
     "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
     "event_ids": [
-      "fosgen-2026-02-21-hradec-kralove-bajkazyl"
+      "fosgen-2026-02-21-hradec-kralove-bajkazyl",
+      "the-peacemakers-2026-08-29-litvinov-ponorka-temca"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Teplice",
     "url": null,
     "phone": null
   },
@@ -19508,18 +19552,22 @@
     "name": "Nátěrová Hmota",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "punk core"
     ],
     "sources": [
-      "src-fosgen-punk-rock-night-2026"
+      "src-fosgen-punk-rock-night-2026",
+      "src-double-shot-2026",
+      "src-temca-slavi-50-2026"
     ],
     "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
     "event_ids": [
-      "fosgen-2026-02-21-hradec-kralove-bajkazyl"
+      "fosgen-2026-02-21-hradec-kralove-bajkazyl",
+      "naterova-hmota-2026-03-21-ceska-skalice-double-shot"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Hradec Králové",
     "url": null,
     "phone": null
   },
@@ -20006,6 +20054,204 @@
     "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
     "event_ids": [
       "interpunkce-2026-11-28-kolin-hardcore-night"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "chlat-v-potpazi",
+    "name": "Chlat v Potpaží",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-pekne-slanej-fest-2025"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "rozchod",
+    "name": "Rozchod!",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-pekne-slanej-fest-2025"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "bez-pecek",
+    "name": "Bez Pecek",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-pekne-slanej-fest-2025"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "evakuacni-vytah",
+    "name": "Evakuační Výtah",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-pekne-slanej-fest-2025"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "dmk",
+    "name": "DMK",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-pekne-slanej-fest-2025"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fatal-punishment",
+    "name": "Fatal Punishment",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-vinobrani-litomerice-2026"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "riot-chaos-2026-09-19-litomerice-baronka"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "ppl",
+    "name": "PPL",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-vinobrani-litomerice-2026"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "riot-chaos-2026-09-19-litomerice-baronka"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "asvra",
+    "name": "ASVRA",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-vinobrani-litomerice-2026"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "riot-chaos-2026-09-19-litomerice-baronka"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jay-zen",
+    "name": "JAY-ZEN",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-double-shot-2026"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "naterova-hmota-2026-03-21-ceska-skalice-double-shot"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "praseci-farma",
+    "name": "PRASEČÍ FARMA",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-double-shot-2026"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "naterova-hmota-2026-03-21-ceska-skalice-double-shot"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "tom-77",
+    "name": "TOM 77",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-temca-slavi-50-2026"
+    ],
+    "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
+    "event_ids": [
+      "the-peacemakers-2026-08-29-litvinov-ponorka-temca"
     ],
     "tour_ids": [],
     "status": "pending",
