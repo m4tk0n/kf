@@ -121,15 +121,16 @@
     "2026-11-30: doplněno 28 koncertních záznamů z oficiálního koncertního archivu Jakofakt? za roky 2022–2026. Záznamy obsahují doložené sestavy, místa a vazby na existující kapely; nové spoluúčinkující byly přidány jako pending profily s dosud neověřenými podrobnostmi. U festivalového koncertu 21.11.2026 doplněna sestava podle webu Benjaming's Clan a Písek.info.",
     "2026-11-30: ověřeny a doplněny profily kapel Indiánská Rezervace (vznik 2011, Hrádek u Rokycan), Plesnivý Fazole (Karlovy Vary, vznik 1998), Doživotní Lekce (Horní Loděnice, sestava a vydání) a Nízká Úroveň (Rokycany, vznik 2013, ska punk); přidán ověřený profil a adresa klubu U Pardála, U Spilky 90, Rokycany. Přidány tři zdroje, všechny záznamy zůstávají pending. Instalační SQL seed 70–74 zůstává k regeneraci.",
     "2026-11-30: doplněny ověřené adresy klubů cross][club Praha (oficiální web: Plynární 1096/23) a HiFi Club Plzeň (Firmy.cz a bbkult.net: náměstí Republiky 105/12, shodný telefon). U historického Cross v Plzni a současné Agory Chrudim nebyla identita/adresa zaměněna; nejednoznačnost Agory zůstává otevřená. Všechny záznamy pending; SQL seed vyžaduje regeneraci.",
-    "2026-11-30: doplněny profily Horkýže Slíže (Nitra, SK, vznik 1992), Hoten Toten (Žilina, SK, vznik 1989) a Priessnitz (Jeseník, CZ, vznik 1989). Zároveň doplněno místo Nicoteens Martin – Sever, Zvolenská 29, kde je oznámen koncert Hoten Toten 12. 12. 2026. Všechny nové záznamy jsou pending; propojení koncertu do events.json zůstává samostatným krokem."
+    "2026-11-30: doplněny profily Horkýže Slíže (Nitra, SK, vznik 1992), Hoten Toten (Žilina, SK, vznik 1989) a Priessnitz (Jeseník, CZ, vznik 1989). Zároveň doplněno místo Nicoteens Martin – Sever, Zvolenská 29, kde je oznámen koncert Hoten Toten 12. 12. 2026. Všechny nové záznamy jsou pending; propojení koncertu do events.json zůstává samostatným krokem.",
+    "2026-11-30: doplněny čtyři profily z ověřených CZ/SK koncertních sestav: Me Against All (Bratislava; hardcore-punk), Cybo (Žilina; punk), Dafy and the Rafters (Bratislava; punk-rock'n'roll) a Upside Down!cz (Litomyšl; punk-rock, vznik 2014). Profily mají samostatné zdroje, všechny záznamy zůstávají pending; vystoupení budou propojena při importu odpovídajících akcí."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2050,
-      "bands": 541,
+      "bands": 545,
       "venues": 594,
-      "sources": 617,
+      "sources": 625,
       "tours": 20
     },
     "allPending": true,
