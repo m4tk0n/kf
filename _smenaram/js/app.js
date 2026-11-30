@@ -178,7 +178,7 @@ async function toggleYearlyView() {
         yearlyView?.classList.remove('hidden');
         menuBtn?.classList.add('active');
         try {
-            await Promise.all([loadAssetStyle('year-calendar.css'), loadAssetScript('year-calendar.js')]);
+            await Promise.all([loadAssetStyle('year-calendar.css'), loadAssetScript('year-calendar.js'), ...(isRacesMode ? [loadAssetScript('races-api.js')] : [])]);
             renderYearlyOverview();
         } catch (error) { console.error(error); }
         return;
@@ -218,7 +218,7 @@ async function toggleRacesListView() {
         checkBtn?.classList.add('active');
         pencilBtn?.classList.add('disabled');
         try {
-            await loadAssetScript('races-list.js');
+            await Promise.all([loadAssetScript('races-api.js'), loadAssetScript('races-list.js')]);
             renderRacesOverview();
         } catch (error) {
             console.error(error);
