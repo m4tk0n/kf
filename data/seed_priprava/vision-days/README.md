@@ -58,3 +58,10 @@ Všechny roční i souhrnné JSON soubory používají jednotnou strukturu:
 Nezjištěné údaje mají hodnotu `null`, nikoli odhad. U telefonů ukládat mezinárodní formát, pokud jej zdroj uvádí. URL má být přednostně oficiální stránka kapely, místa nebo konkrétní akce. GPS musí odpovídat fyzické adrese daného místa, ne pouze středu města. Pokud se klub přestěhoval, každá historická adresa je samostatné fyzické místo a období působení se uvádí jen při doložení.
 
 U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `source_ids` / `sources` poli a stav ověření. Samotné doplnění prázdných polí do starších záznamů neznamená, že jsou údaje ověřené.
+
+
+## Média kapel a akcí
+- **Kapela:** volitelné pole `logo_url` obsahuje přímou URL ověřeného loga kapely. Použít logo z oficiálního webu nebo oficiálního profilu; nezaměňovat za fotografii kapely. Pokud ověřitelné logo není dostupné, hodnota je `null`.
+- **Akce:** volitelné pole `poster_url` obsahuje přímou URL plakátu konkrétní akce. Upřednostnit plakát pořadatele nebo oficiální události; nezaměňovat za obecnou fotografii místa či kapely. Pokud plakát není dohledatelný nebo nelze bezpečně přiřadit ke konkrétní akci, hodnota je `null`.
+- Odkazy na loga a plakáty evidovat i jako zdroj v `sources.json` a přiřadit je k příslušnému profilu/akci. Přednost má stabilní přímá URL obrázku; pokud zdroj nabízí pouze stránku s plakátem, uložit URL této stránky a typ zdroje jasně označit.
+- Tato pole jsou volitelná a doplňují stávající schéma; nepřidávat vymyšlené nebo neověřené URL.
