@@ -20,5 +20,89 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 6; profil čeká na samostatné ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-bellafica",
+    "name": "Bella Fica",
+    "name_normalized": "bellafica",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ústí nad Labem",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Punková kapela z Ústí nad Labem. Vznikla počátkem října 2005; Bandzone uvádí působení na scéně v letech 2006–2010. Vydala demo Hlava na stole (2006) a nahrávky Ptáci, Masky a Strach (2007).",
+    "website": "https://www.bellafica.cz",
+    "website_domain": "bellafica.cz",
+    "website_verification_status": "linked_from_bandzone",
+    "website_verified_at": "2026-11-30",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/bellafica",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": "bellafica@bellafica.cz",
+    "emails": [
+      {
+        "address": "bellafica@bellafica.cz",
+        "label": "historický kontakt na Bandzone"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "BF"
+    ],
+    "formed": 2005,
+    "active_periods": [
+      {
+        "from": 2006,
+        "to": 2010
+      }
+    ],
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bellafica-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "website",
+          "email",
+          "active_periods",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-bellafica-punkcz-interview",
+        "role": "band_interview",
+        "supports": [
+          "formed",
+          "city",
+          "members",
+          "lineup_history"
+        ]
+      }
+    ],
+    "notes": "Punk.cz rozhovor uvádza vznik začiatkom októbra 2005 v Ústí nad Labem a pôvodnú i zmenenú zostavu. Bandzone uvádza obdobie pôsobenia 2006–2010 a nahrávky. Historické kontakty nie sú potvrdené ako aktuálne."
   }
 ]
