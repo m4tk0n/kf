@@ -1,0 +1,69 @@
+[
+  {
+    "type": "band",
+    "key": "band-iq60",
+    "name": "IQ:60",
+    "name_normalized": "iq60",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Ostravská punková kapela IQ:60; Česká televize dokumentuje její historii od roku 1982.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1982,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-iq60-ceskatelevize",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-punkdistrofest-2026-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed"
+        ]
+      }
+    ],
+    "notes": "Profil doplněn z uvedených zdrojů; další koncertní historie zatím nebyla rozpracována. Česká televize popisuje IQ:60 v historickém kontextu ostravské punkové scény; věk 44 let v oznámení z roku 2026 podporuje rok vzniku 1982."
+  }
+]
