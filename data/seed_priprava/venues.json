@@ -10572,13 +10572,12 @@
     "name": "Agora",
     "city": "Chrudim",
     "country_code": "CZ",
-    "address": "Štěpánkova 92, 537 01 Chrudim, Česká republika",
+    "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-volant-official-archive-2003-2004",
-      "src-agora-chrudim-event"
+      "src-volant-official-archive-2003-2004"
     ],
-    "verification": "Bandzone event listing confirms Agora in Chrudim as the venue for Riot Punx Chrudim on 7.11.2026 and provides the address Štěpánkova 92.",
+    "verification": "Historical Chrudim Agora venue record supported by the 2003 Volant concert archive; kept separate from the current club that reopened in 2025.",
     "event_ids": [
       "volant-2003-12-12-chrudim-agora"
     ],
@@ -11537,5 +11536,27 @@
     "gps": null,
     "phone": null,
     "url": null
+  },
+  {
+    "id": "klub-agora-chrudim",
+    "name": "Klub Agora",
+    "city": "Chrudim",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": {
+      "latitude": 49.9514225,
+      "longitude": 15.7927508
+    },
+    "source_ids": [
+      "src-agora-current-darkzin",
+      "src-agora-sance-protebe",
+      "src-agora-chrudim-event"
+    ],
+    "verification": "Current Klub Agora reopened on 17.10.2025. Sources differ on the house number (Štěpánkova 91 vs 92), so the exact address is left null pending verification; coordinates come from Darkzin. Kept separate from the historical 2003 venue record.",
+    "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://sanceprotebe.cz/chrudim/"
   }
 ]
