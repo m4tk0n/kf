@@ -118,15 +118,16 @@
     "2026-11-30: pokračování koncertního průzkumu přes oficiální program Klubu 007 Strahov (listopad 2026 až leden 2027) a koncertní archiv Jakofakt? (2021–2026). Přidáno 40 nových kapel z doložených společných sestav, včetně zahraničních pouze při společném koncertě s CZ kapelou; přidáno 12 nových míst z koncertního archivu. Neověřené adresy zůstaly null, všechny nové záznamy jsou pending. Samostatné event záznamy a vazby účinkujících se doplní až po ověření struktury event seed souboru.",
     "2026-11-30: doplněny ověřené adresy a GPS u míst objevených v koncertním archivu Jakofakt? (Pohoda Club Sedlčany, Rockle České Budějovice, Hostinec U Králů Mirotice, U Vodníka Třeboň, Vildův mlýn Jistebnice a Hostinec U Štálichů Čížová); Palackého sady doplněny o oficiální městský zdroj. Neověřené adresy ostatních míst zůstaly null.",
     "2026-11-30: do events.json přidáno 24 koncertních záznamů z oficiálního programu Klubu 007 Strahov (listopad 2026 až leden 2027), včetně sestav a vazeb na kapely. Uloženy i nové minimální profily 8 českých interpretů uvedených v programu. Záznamy jsou pending.",
-    "2026-11-30: doplněno 28 koncertních záznamů z oficiálního koncertního archivu Jakofakt? za roky 2022–2026. Záznamy obsahují doložené sestavy, místa a vazby na existující kapely; nové spoluúčinkující byly přidány jako pending profily s dosud neověřenými podrobnostmi. U festivalového koncertu 21.11.2026 doplněna sestava podle webu Benjaming's Clan a Písek.info."
+    "2026-11-30: doplněno 28 koncertních záznamů z oficiálního koncertního archivu Jakofakt? za roky 2022–2026. Záznamy obsahují doložené sestavy, místa a vazby na existující kapely; nové spoluúčinkující byly přidány jako pending profily s dosud neověřenými podrobnostmi. U festivalového koncertu 21.11.2026 doplněna sestava podle webu Benjaming's Clan a Písek.info.",
+    "2026-11-30: ověřeny a doplněny profily kapel Indiánská Rezervace (vznik 2011, Hrádek u Rokycan), Plesnivý Fazole (Karlovy Vary, vznik 1998), Doživotní Lekce (Horní Loděnice, sestava a vydání) a Nízká Úroveň (Rokycany, vznik 2013, ska punk); přidán ověřený profil a adresa klubu U Pardála, U Spilky 90, Rokycany. Přidány tři zdroje, všechny záznamy zůstávají pending. Instalační SQL seed 70–74 zůstává k regeneraci."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2050,
       "bands": 538,
-      "venues": 592,
-      "sources": 603,
+      "venues": 593,
+      "sources": 606,
       "tours": 20
     },
     "allPending": true,
@@ -161,7 +162,7 @@
       "payloadEncoding": "MySQL FROM_BASE64 UTF-8",
       "importMode": "installer_seed_only",
       "needs_regeneration": true,
-      "note": "Po rozšíření katalogu a následném doplnění vazeb je nutné SQL seed znovu vygenerovat."
+      "note": "Po doplnění profilů kapel, míst a zdrojů je nutné SQL seed znovu vygenerovat."
     },
     "venues_with_address": 137,
     "venues_without_address": [
