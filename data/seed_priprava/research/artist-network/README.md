@@ -296,3 +296,13 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přidáno místo Letní kino Chrudim; Areál Zelesa, Sibiř a ostatní místa byla propojena na existující venue záznamy. Nové zdroje dokládají festivalový program a adresu Letního kina Chrudim, kulturní kalendář Blatné, přesné časy Zimního Jakofakt mini FESTu a archiv akce 40 LET ZEMĚŽLUČ.
 - Souhrn po čtyřech průchodech: 54 unikátních akcí; 115 různých kapel s vazbou na rok 2026; 39 různých míst. Každá akce má doložené dvě hrany Band → Event → Venue.
 - Koncerty uvedené pouze v kalendáři kapely jsou ponechány jako `announced`, i když datum již uplynulo; samotný kalendář nedokazuje, že se vystoupení skutečně uskutečnilo. Produkce beze změny, vše pending.
+
+
+## Koncertní síť 2026 – pátý průchod: Zeměžluč a sdílené festivaly (30. 11. 2026)
+- Doplněno 6 akcí: POSLEDNÍ PUNKOVÁ SHOW (Hodonín 11. 4.), Chlév náš VII. (Otovice 11. 7.), Kravín fest (31. 7.–1. 8.), Otovickej Punk VI. (Otovice 15. 8.), The Vile + Zeměžluč (Bohuslavice 28. 8.) a Klopinafest (5. 9.).
+- U Kravín festu je zachováno 22 účinkujících v konečném programu a všech 22 doložených časových slotů včetně rozdělení na oba dny. Původně plánované Totální nasazení bylo nahrazeno !V.V.Ú.; do konečného programu se nepřenáší.
+- U Klopinafestu je zachováno osm kapel; u The Vile jsou zapsány časy všech čtyř vystoupení; u Chlév náš VII. je zachován celý program z archivu Silver Rocket.
+- Doplněno 6 nových profilů: Queens of Everything, Myši v Savu, Psychohlína, J.Z.L.F., Jet8 a IZS. Zůstávají bez země a žánru, dokud je nepotvrdí samostatný profil nebo důvěryhodný zdroj.
+- Přidána místa Přírodní koupaliště Klopina a Villa Strooikaas s ověřenou adresou; ostatní akce používají existující venue IDs.
+- Souhrn po pěti průchodech: 60 akcí, 137 různých kapel a 44 míst. Všechny eventy mají doloženou vazbu Band → Event → Venue.
+- Vše pending; produkce nebyla změněna.
