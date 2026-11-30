@@ -55,12 +55,15 @@
     "key": "band-zotrvacnost",
     "name": "Zotrwačnosť",
     "name_normalized": "zotrwacnost",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Trnava",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk",
+      "thrash"
+    ],
+    "genre": "punk / thrash",
     "genre_id": null,
     "description": null,
     "website": null,
@@ -85,8 +88,8 @@
     "aliases": [],
     "formed": null,
     "members": [],
-    "classification": "unclassified",
-    "confidence": null,
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.92,
     "matched_band_id": null,
     "sources": [
       {
@@ -96,9 +99,19 @@
           "name",
           "festival_participation"
         ]
+      },
+      {
+        "key": "source-black-bridge-fest-2026-bandzone",
+        "role": "band_profile_and_event_lineup",
+        "supports": [
+          "country",
+          "city",
+          "genre",
+          "event_participation"
+        ]
       }
     ],
-    "notes": "Účinkující uvedený v programu Punk Island vol. 7 (2008). Identita a kontaktní profil čekají na samostatné ověření; neznámé údaje jsou ponechány null.",
+    "notes": "Bandzone profil v detailu Black Bridge Fest uvádí Trnavu, Slovensko a žánr punk/thrash. Účast na Black Bridge Fest 20. 6. 2026 je uvedena v programu.",
     "status": "pending"
   }
 ]
