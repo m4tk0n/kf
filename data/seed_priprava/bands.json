@@ -22151,17 +22151,24 @@
   {
     "id": "severals",
     "name": "Severals",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "metalcore",
+      "djent",
+      "modern metal"
+    ],
     "sources": [
-      "src-something-like-plzen-hudba-profile"
+      "src-something-like-plzen-hudba-profile",
+      "src-severals-bandsintown-archive",
+      "src-severals-official-presskit",
+      "src-severals-bandcamp-profile"
     ],
     "verification": "Jméno je doloženo v koncertním archivu kapely Zvýšený riziko nebo Something Like; původ a žánr čekají na ověření.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Plzeň",
+    "url": "https://severals.bandcamp.com/",
     "phone": null
   },
   {
@@ -22225,6 +22232,24 @@
     "tour_ids": [],
     "status": "pending",
     "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "seeing-things",
+    "name": "Seeing Things",
+    "country_code": "CZ",
+    "genres": [
+      "modern metal"
+    ],
+    "sources": [
+      "src-severals-ticketportal-2026-11-20"
+    ],
+    "verification": "Ticketportal popisuje Seeing Things jako modern metalovou kapelu z Brna, která vystoupila se Severals 20. 11. 2026.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Brno",
     "url": null,
     "phone": null
   }
