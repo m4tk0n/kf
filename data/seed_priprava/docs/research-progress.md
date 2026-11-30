@@ -137,12 +137,11 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní větev:** doplňování úplných SQL-kompatibilních profilů účinkujících Punk Island 2002–2008; navazuji po profilu Vision Days.
-- **Aktivní entita:** Konflikt (Slovensko); kontrola identity, oficiálního webu, Facebooku, dalších sociálních profilů, města, země, žánru, kontaktů a loga.
-- **Aktivní dotaz:** `Konflikt punk band Slovakia official website Facebook contact phone logo city`; dále ověřit jednotlivé profily proti oficiálnímu webu a nezávislým zdrojům.
-- **Aktivní URL:** zatím žádná nová; zapíšu po otevření zdrojů.
-- **Poslední dokončená jednotka:** Vision Days – doplněn profil a šest zdrojů (commity `e778832`, `cd508dd`, `7d9421b`, `07a9317`).
-- **Další krok:** dokončit ověření Konfliktu a uložit profil + sources + index + checkpoint; poté pokračovat dalšími dosud neúplnými kapelami z line-upu.
+- **Aktivní větev:** koncertní historie prioritní kapely Konflikt (SK), navázání na Punk Island 2006–2007.
+- **Aktivní dotaz:** hledání koncertů a festivalů Konfliktu v letech 2002–2008 přes dobové archivy, pořadatele a koncertní portály; zvláštní kontrola Punk Island 2002, 2003, 2004, 2005 a 2008.
+- **Aktivní URL:** po otevření relevantních archivů doplním přímé adresy do source katalogu.
+- **Poslední dokončená jednotka:** úplný profil Konflikt uložen, šest zdrojů indexováno; potvrzeno město Šamorín, SK, žánr punk-rock, vznik 1990 a kontakty.
+- **Další krok:** procházet koncertní archivy po jednotlivých ročnících, ukládat pouze nové doložené akce a vazby; u každé akce doplnit celý program a venue.
 - **Produkční import:** zakázán.
 
 
