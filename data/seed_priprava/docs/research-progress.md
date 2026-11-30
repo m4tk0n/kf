@@ -34,8 +34,9 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 - **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
 - **Uloženo:** Punk Island vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 4 eventy. Soubory: `event_2005_pu.json` až `event_2008_pu.json`.
 - **Ročník 2005:** 22.–23. 7. 2005, Dobrohošť, fotbalové hřiště; 41 unikátních účinkujících v unii dvou variant programu. PUNKGEN a Punk Portál se rozcházejí u páteční kapely Street Spirit / Free Spirit. Zdroje zachovány odděleně.
-- **Profily doplněné v této jednotce:** Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm; u 21 dalších nových účinkujících jsou založeny úplné profilové klíče, ale neznámé údaje zůstávají null a čekají na ověření.
+- **Profily doplněné:** Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm; u 21 dalších nových účinkujících jsou založeny úplné profilové klíče, ale neznámé údaje zůstávají null a čekají na ověření.
 - **Venue:** ročník 2005 propojen s existujícím `venue-futbalove-ihrisko-dobrohost`; Punk Portál potvrzuje fotbalové hřiště. Přesná adresa a GPS nejsou známy.
+- **Kontrola:** event má 41 unikátních band keys; všechny cílové kapely a čtyři zdroje existují v indexu.
 - **Další úkol:** obnovit ročník 2004 podle přímého zdroje Metalopolis; paralelně ověřovat 21 nových účinkujících z roku 2005.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
@@ -221,3 +222,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Punk Island IV (2005): ověřeno 22.–23. 7. v Dobrohošti, fotbalové hřiště. Založeno 41 unikátních účinkujících z obou programových variant; rozdíl Street Spirit / Free Spirit zachován. Doplněny čtyři profily (Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm), u 21 dalších profilů neznámé hodnoty zůstávají null. Přidány 4 festivalové zdroje a 5 profilových zdrojů. | `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, `research-progress.md` | bude doplněn po commitu | Uložit event Punk Island IV s oběma lineup variants; pak ročník 2004. |
+
+
+| 2026-11-30 | Punk Island IV (2005) uložen jako `event_2005_pu.json` se 41 unikátními účinkujícími a dvěma zachovanými programovými variantami. Čtyři event zdroje a 25 nových kapelních profilů; u čtyř doplněny ověřené profily. Venue propojeno s fotbalovým hřištěm. | `event_2005_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Obnovit Punk Island 2004; ověřovat Street Spirit / Free Spirit a další nové profily. |
