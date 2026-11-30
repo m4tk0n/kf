@@ -131,3 +131,8 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - U Regatta 69, Mensen, Suffocate, Bankrupt a dalších podobně pojmenovaných interpretů se musí zachovat rozdíl mezi doloženou existencí kapely a definitivním spárováním s konkrétním festivalovým účinkujícím. Poznámky u profilů výslovně zachycují případy, kde je identita pravděpodobná, ale nikoli nezávisle potvrzená.
 - Další pokračování: došetřit zbývající profily s prázdnými poli, zejména jména z denních programů 2007 a 2008; následně dohledat oficiální profily, koncertní archivy a navazující CZ/SK koncertní historii ověřených prioritních kapel. Hloubka výzkumu zůstává až 10 hran.
 - Kontrola se týkala pouze pracovních souborů data/seed_priprava/. Produkční databáze ani produkční seed nebyly změněny.
+## Další ověření účinkujících – program 2007 a slovenské kapely (30. 11. 2026)
+- Z programu PUNKGEN 2007 byly doplněny doložené země původu u Trvalé Následky (CZ), Brambilla (AT), Falošní Obvinení (CZ), Noman's Band (RO), Wergljuv Pjos (CZ), Titosbojs (HR), Schlepphoden (DE), Lay Out The Traps (GB) a Menace (GB). Samotný programový štítek země nedokládá žánr ani město.
+- Zpřesněny profily PDP / Poďme do práce, Hospital Bukra, Drek u pest, Przeciw, Ska-Pécs a Ex-Tip podle specializovaných a lokálních zdrojů.
+- Oficiální biografie nyní dokládají také Slobodnou Európu (Bratislava, punk rock) a Odpad (Martin, punk). Hasiaci prístroj má doplněn další nezávislý profilový zdroj.
+- U nejednoznačných jmen zůstávají pole prázdná. Nejsou doplňovány domnělé profily podle podobného názvu.
