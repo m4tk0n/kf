@@ -9,43 +9,52 @@
     "country_code": "CZ",
     "venue_name": "Národní dům Trutnov",
     "performers_announced": [
+      "Žádnej Stres",
+      "Benjaming's Clan",
       "Driák"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-event-rocknrollem"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/rock-n-rollem-proti-rakovine-2026/",
     "phone": null
   },
   {
-    "id": "driak-2026-02-28-jihlava-d-club-jihlava",
+    "id": "driak-2026-03-14-jihlava-d-club-jihlava",
     "name": "Punkáči na sněhu fest 2026 (vol.5)",
     "event_type": "festival",
-    "start_date": "2026-02-28",
-    "end_date": "2026-02-28",
+    "start_date": "2026-03-14",
+    "end_date": "2026-03-14",
     "city": "Jihlava",
     "country_code": "CZ",
     "venue_name": "D club Jihlava",
     "performers_announced": [
+      "IZS",
+      "P.U.M",
+      "Houba",
+      "Vision Days",
+      "Punk Floid",
       "Driák"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-dclub"
+      "src-driak-venue-dclub",
+      "src-driak-event-punkaci-na-snehu"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/punkaci-na-snehu-fest-2026-vol-5-/",
     "phone": null
   },
   {
@@ -939,15 +948,16 @@
       "ee",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-driak-event-usti"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-10-09-usti-nad-labem",
-    "url": null,
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/vision-days-e-e-driak-usti-nad-labem-2026/",
     "phone": null
   },
   {
@@ -1035,15 +1045,16 @@
       "vision-days",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-driak-event-praha-nov"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-11-06-praha",
-    "url": null,
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/vision-days-driak-praha-2026/",
     "phone": null
   },
   {
@@ -1065,15 +1076,16 @@
       "ee",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-driak-event-kolin-nov"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-11-07-kolin",
-    "url": null,
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/vision-days-e-e-driak-kolin-2026/",
     "phone": null
   },
   {
@@ -1172,5 +1184,163 @@
     "verification_notes": [
       "Rozpor v identifikaci místa: oficiální event stránka GoOut a popis pořadatele uvádějí Dům osvěty, zatímco archiv Darkzin a Ticketportal v přehledu místa uvádějí Multižánrový Klub Živák. Do potvrzení pořadatelem zachovat jako otevřený rozpor."
     ]
+  },
+  {
+    "id": "driak-2026-11-28-vrchlabi-viki-music-bar",
+    "name": "Totální Nasazení & Driák - Vrchlabí 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "city": "Vrchlabí",
+    "country_code": "CZ",
+    "venue_name": "Viki Music Bar",
+    "performers_announced": [
+      "Totální Nasazení",
+      "Driák"
+    ],
+    "band_ids": [
+      "totalni-nasazeni",
+      "driak"
+    ],
+    "lineup_completeness": "complete_announced_lineup",
+    "sources": [
+      "src-driak-event-vrchlabi-nov"
+    ],
+    "status": "pending_verification",
+    "foreign_band_research": false,
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/totalni-nasazeni-driak-vrchlabi-2026/",
+    "phone": null
+  },
+  {
+    "id": "driak-2026-12-04-zilina-smer-klub-77",
+    "name": "VISION DAYS & Driák - Žilina 2026",
+    "event_type": "concert",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "city": "Žilina",
+    "country_code": "SK",
+    "venue_name": "Smer Klub 77",
+    "performers_announced": [
+      "Vision Days",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ],
+    "lineup_completeness": "complete_announced_lineup",
+    "sources": [
+      "src-driak-event-zilina-dec"
+    ],
+    "status": "pending_verification",
+    "foreign_band_research": true,
+    "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-zilina-2026/",
+    "phone": null
+  },
+  {
+    "id": "driak-2026-12-11-brno-melodka",
+    "name": "VISION DAYS & E!E & Driák - Brno 2026",
+    "event_type": "concert",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_name": "Melodka",
+    "performers_announced": [
+      "Vision Days",
+      "E!E",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "ee",
+      "driak"
+    ],
+    "lineup_completeness": "complete_announced_lineup",
+    "sources": [
+      "src-driak-event-brno-dec"
+    ],
+    "status": "pending_verification",
+    "foreign_band_research": false,
+    "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-e-e-driak-brno-2026/",
+    "phone": null
+  },
+  {
+    "id": "driak-2026-12-12-liberec-bunkr-club",
+    "name": "VISION DAYS & Driák - Liberec 2026",
+    "event_type": "concert",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "city": "Liberec",
+    "country_code": "CZ",
+    "venue_name": "Bunkr club",
+    "performers_announced": [
+      "Vision Days",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ],
+    "lineup_completeness": "complete_announced_lineup",
+    "sources": [
+      "src-driak-event-liberec-dec"
+    ],
+    "status": "pending_verification",
+    "foreign_band_research": false,
+    "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-liberec-2026/",
+    "phone": null
+  },
+  {
+    "id": "driak-2026-12-18-frydek-mistek-zkusebna-art-club",
+    "name": "VISION DAYS & Driák - Frýdek-Místek 2026",
+    "event_type": "concert",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "city": "Frýdek-Místek",
+    "country_code": "CZ",
+    "venue_name": "Zkušebna Art Club",
+    "performers_announced": [
+      "Vision Days",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ],
+    "lineup_completeness": "complete_announced_lineup",
+    "sources": [
+      "src-driak-event-fm-dec"
+    ],
+    "status": "pending_verification",
+    "foreign_band_research": false,
+    "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-frydek-mistek-2026/",
+    "phone": null
+  },
+  {
+    "id": "driak-2026-12-19-plzen-divadlo-pod-lampou",
+    "name": "VISION DAYS & Driák - Plzeň 2026",
+    "event_type": "concert",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "venue_name": "Divadlo pod lampou",
+    "performers_announced": [
+      "Vision Days",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ],
+    "lineup_completeness": "complete_announced_lineup",
+    "sources": [
+      "src-driak-event-plzen-dec"
+    ],
+    "status": "pending_verification",
+    "foreign_band_research": false,
+    "url": "https://www.darkzin.cz/seznam-novych-akci/vision-days-driak-plzen-2026/",
+    "phone": null
   }
 ]
