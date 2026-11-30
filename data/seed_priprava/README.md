@@ -21,13 +21,12 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,345 akcí, 137 kapel, 83 míst, 19 turné a 337 zdrojů.
-- Všechna ID i existující vazby procházejí kontrolou integrity.
-- 1,165 akcí je bez přiřazeného místa.
-- U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
-- Kontrola archivu The Fialky za rok 2026 byla doplněna a propojena; festivalové dny s vystoupením v jiném dni používají datum setu v `performances[].date`.
-- Bez Šance Fest XII. v Polici nad Metují je sjednocen jako jedna dvoudenní akce 24.–25. 7. 2026; SPS hraje 24. 7. a The Fialky 25. 7.
+- 1,345 akcí, 137 kapel, 83 míst, 20 turné a 337 zdrojů.
+- PUNKROCK ON THE ROAD – TOUR 2026 je samostatný nadřazený záznam s 12 zastávkami od 14. 2. do 17. 4. 2026 a čtyřmi propojenými kapelami.
 - Punkrock X-MAS 2026 je nadřazený záznam se dvěma zastávkami: Jablonec nad Nisou a Praha.
+- Ať je na co vzpomínat tour 2026 propojuje sedm doložených zastávek VISION DAYS od 27. 11. do 19. 12.
+- Festivalové dny s vystoupením v jiném dni používají datum setu v `performances[].date`.
+- Všechny záznamy zůstávají ve schvalovací frontě.
 
 ## Cena, plakát a logo
 
