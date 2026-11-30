@@ -45,7 +45,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Rozšíření katalogu kapel a míst – 30. 11. 2026
 
-- Podle koncertního archivu Punkgen 2026 bylo přidáno 141 nových kapel s výslovně uvedeným státem původu.
+- Podle koncertního archivu Punkgen 2026 bylo přidáno 140 nových kapel s výslovně uvedeným státem původu.
 - Přidáno 34 nových klubů a míst s doloženým názvem a městem.
 - U nových kapel zatím nejsou doplňovány žánry ani domovská města bez dalšího ověření.
 - U nových míst zůstává přesná adresa a GPS prázdná, dokud nebudou ověřeny.
