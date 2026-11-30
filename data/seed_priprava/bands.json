@@ -1561,7 +1561,8 @@
       "src-podparou-lineup-2025",
       "src-konflikt-gigography",
       "src-konflikt-official",
-      "src-konflikt-35-narodeniny-kovacova-2025"
+      "src-konflikt-35-narodeniny-kovacova-2025",
+      "src-konflikt-supermusic-network"
     ],
     "verification": "Slovenský původ a punk-rock potvrzuje oficiální biografie kapely; oficiální web uvádí vznik v dubnu 1990 jako Azyl, přejmenování na Konflikt A v roce 1992 a zkrácení na Konflikt v roce 1998. Aktuální oficiální sestava: Jury (kytara/zpěv), Kristián (baskytara), Tomax (kytara/zpěv), Laco (bicí/zpěv). Další ověřený zdroj dokládá vystoupení na Punk Rock Open Air v Kováčové 7. 6. 2025 s Alternative, Minority a Hrubý domáci produkt.",
     "event_ids": [
@@ -10123,7 +10124,9 @@
     ],
     "sources": [
       "src-punkaci-program-2025",
-      "src-polemic-bandzone"
+      "src-polemic-bandzone",
+      "src-konflikt-hspk-tour-2012",
+      "src-polemic-official-concert-archive"
     ],
     "verification": "origin_city_and_genre_confirmed_by_band_profile",
     "event_ids": [
@@ -13049,7 +13052,8 @@
     ],
     "sources": [
       "src-horkyze-slize-official-history",
-      "src-horkyze-slize-members"
+      "src-horkyze-slize-members",
+      "src-konflikt-hspk-tour-2012"
     ],
     "verification": "Oficiální historie kapely uvádí vznik v Nitře v roce 1992; oficiální web potvrzuje zakládající členy a pokračování skupiny.",
     "event_ids": [],
@@ -13413,6 +13417,47 @@
     "status": "pending",
     "city": null,
     "url": null,
+    "phone": null
+  },
+  {
+    "id": "alkehol",
+    "name": "ALKEHOL",
+    "country_code": "CZ",
+    "genres": [
+      "rock",
+      "punk rock"
+    ],
+    "sources": [
+      "src-alkehol-official-gigography",
+      "src-alkehol-bandzone-gigography",
+      "src-konflikt-supermusic-network"
+    ],
+    "verification": "Český původ a identita kapely potvrzeny oficiálním webem a koncertním archivem Bandzone; KONFLIKT uvádí společné československé turné v roce 2009. Záznam není totožný s již evidovaným interpretem Alkehol revival.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://www.alkehol.cz/",
+    "phone": null
+  },
+  {
+    "id": "doga",
+    "name": "DOGA",
+    "country_code": "CZ",
+    "genres": [
+      "hard rock"
+    ],
+    "sources": [
+      "src-doga-official",
+      "src-doga-bandzone-gigography",
+      "src-konflikt-doga-tour-2013"
+    ],
+    "verification": "Český původ, město Karviná, vznik v roce 1988 a žánr hard rock potvrzuje oficiální web kapely a profil Darkzin; společné turné s KONFLIKTem je doloženo oznámením z 9. 2. 2013 na SuperMusic.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Karviná",
+    "url": "https://www.dogamusic.cz/",
     "phone": null
   }
 ]
