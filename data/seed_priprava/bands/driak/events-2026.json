@@ -86,20 +86,26 @@
     "country_code": "SK",
     "venue_name": "Klub Lúč",
     "performers_announced": [
-      "Driák"
+      "Podwórkowi Chuligani",
+      "Driák",
+      "Septum Šejdrem",
+      "Štamgasti",
+      "!V.V.Ú."
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-klubluc"
+      "src-driak-venue-klubluc",
+      "src-driak-event-trenchtown"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/trenchtown-gangsters-party-vol-8-2026-/",
+    "phone": null,
+    "event_start_time": "19:00"
   },
   {
     "id": "driak-2026-04-18-vrchlabi-viki-music-bar",
@@ -111,19 +117,21 @@
     "country_code": "CZ",
     "venue_name": "Viki Music Bar",
     "performers_announced": [
+      "The Fialky",
       "Driák"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-viki"
+      "src-driak-venue-viki",
+      "src-driak-event-punkshow"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://www.darkzin.cz/seznam-novych-akci/punk-show-2026/",
     "phone": null
   },
   {
@@ -136,20 +144,33 @@
     "country_code": "CZ",
     "venue_name": "Park u řeky Ohře",
     "performers_announced": [
-      "Driák"
+      "Houba",
+      "Driák",
+      "Steelfaith",
+      "Konfront",
+      "Funkce šroubu",
+      "Streetmachine",
+      "M3TA",
+      "Tydle videl",
+      "Stav mysli",
+      "Neurol",
+      "Paragraf 219",
+      "Toxic Pancreas"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-egrefest"
+      "src-driak-venue-egrefest",
+      "src-driak-event-egerfest"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/eger-fest-2026/",
+    "phone": null,
+    "event_start_time": "12:00"
   },
   {
     "id": "driak-2026-05-22-kamyk-nad-vltavou-areal-zelesa",
@@ -161,23 +182,41 @@
     "country_code": "CZ",
     "venue_name": "areál Zelesa",
     "performers_announced": [
-      "Driák"
+      "Zeměžluč",
+      "Volant",
+      "Driák",
+      "S.A.S.",
+      "ABH92",
+      "El Grafofuna",
+      "TrubaDůry",
+      "Ohlašovna Požáru",
+      "T.B.N.",
+      "Gomerova pauza na pivo",
+      "A bude hůř",
+      "S.N.A.D.",
+      "P.V.A.",
+      "Skandální přirození",
+      "Sladkobol",
+      "Bijolit",
+      "Lucky Four"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-event-zelesa"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/zelesa-fest-2026/",
+    "phone": null,
+    "event_start_time": "17:00"
   },
   {
     "id": "driak-2026-05-22-praha-ledarny-branik",
-    "name": "Tři sestry 41 let - Open Air 2026",
+    "name": "Tři sestry 41 let Open Air 2026",
     "event_type": "concert",
     "start_date": "2026-05-22",
     "end_date": "2026-05-23",
@@ -185,20 +224,48 @@
     "country_code": "CZ",
     "venue_name": "Ledárny Braník",
     "performers_announced": [
-      "Driák"
+      "SPS",
+      "The Fialky",
+      "Totální nasazení",
+      "Nežfaleš",
+      "Vision Days",
+      "Driák",
+      "Bratislavské Dievčatá",
+      "Tři sestry",
+      "MZH",
+      "Synové výčepu",
+      "Degradace",
+      "Doctor P.P.",
+      "E!E"
     ],
     "band_ids": [
       "driak"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-driak-event-trisestry41"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://trisestryopenair.cz/?q=program",
+    "phone": null,
+    "event_start_time": "13:30",
+    "performance_times": [
+      {
+        "band": "Driák",
+        "date": "2026-05-22",
+        "start_time": "15:00",
+        "end_time": "15:40"
+      },
+      {
+        "band": "E!E",
+        "date": "2026-05-23",
+        "start_time": "18:10",
+        "end_time": "19:05"
+      }
+    ]
   },
   {
     "id": "driak-2026-06-12-ujezd-u-prelouce-letni-parket-ujezd-u-prelouce",
