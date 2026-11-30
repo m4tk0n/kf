@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 165,
-    "events": 35,
+    "bands": 168,
+    "events": 36,
     "venues": 34,
-    "sources": 200
+    "sources": 203
   },
   "open_tasks": [
     {
@@ -128,6 +128,12 @@
       "type": "band_concert_history_and_lineup",
       "status": "doing",
       "description": "Výzkumná větev kapel NVÚ, !V.V.Ú., Mladé Rozlety, Bella Fica, Konflikt, Znouzectnost, Zeměžluč, Inseminační stanice, Punkreas (SK), Punk Floid a VPV (Veteráni příští války). Deduplikováno: NVÚ, Mladé Rozlety, Konflikt, Zeměžluč a Punkreas již existovaly; jejich profily byly doplněny. Přidány samostatné profily !V.V.Ú., Bella Fica, Znouzectnost, Inseminační stanice, Punk Floid a VPV. Pokračovat úplnými koncertními archivy a line-upy, zejména Punk Floid 2004–2007, oficiálním kalendářem !V.V.Ú. a archivem Zeměžluč; propojovat přes sdílené akce, nikoli pouze přes podobné interprety."
+    },
+    {
+      "id": "CESTUJUCI-PUNK-ISLAND-VOL2-2026",
+      "type": "event_lineup_time_conflict",
+      "status": "needs_review",
+      "description": "Event Cestujúci Punk Island vol. 2, Bratislava, 18. 12. 2026 je založen s kompletním line-upem a časy podle TicketLIVE. Openrock uvádí !V.V.Ú. ve 23:30–00:20, TicketLIVE ve 21:00–21:50; ověřit správný čas přímo u pořadatele. Dále rozlišit identitu Lecsapunk oproti historickému stejnojmennému záznamu Punk Island 2004."
     }
   ]
 }
