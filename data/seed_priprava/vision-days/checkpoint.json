@@ -8,7 +8,8 @@
     "Zahraniční kapely pouze evidovat jako účinkující konkrétní akce; nezkoumat jejich další koncertní historii.",
     "Zahraniční akce i místa ukládat a ověřovat stejně jako CZ/SK.",
     "Každé neúplné místo samostatně vyhledat podle názvu + města; adresu/historii neodhadovat.",
-    "Po každé dávce aktualizovat tento checkpoint."
+    "Po každé dávce aktualizovat tento checkpoint.",
+    "U kapel doplnit logo_url, pokud je dostupné ověřené logo; u akcí poster_url, pokud je dostupný plakát konkrétní akce. Nezaměňovat logo/plakát za běžnou fotografii."
   ],
   "completed": [
     "Profil Vision Days a základní zdroje uloženy.",
@@ -55,7 +56,8 @@
     "Driák 2026: doplněny kompletní sestavy a programy Barvy léta (Driák 18:00–18:50), Bez Šance Fest XII. (Driák 18:35 v pátek), Let's Go Party Strakonice, Prasofest 2026 a Brněnecfest XXV (Driák 09:40–10:40). U Staré pušky festivalu doplněni potvrzení spoluúčinkující; úplný program pro Driákův den zůstává k ověření.",
     "Driák 2026: doplněny lineupy a event URL Punkrock for Ferdinand (7 kapel), Punkáči deťom (36 kapel), Houba & Nežfaleš Litoměřice, Punkové ukončení léta (10 kapel), Punkdistrofest Vol. II (11 kapel) a Krásný Volant fest (8 kapel). U Kravín festu doplněny první potvrzené kapely, neúplnost sestavy označena. Upřesněna přesná adresa Modré Vopice K Žižkovu 381/1.",
     "Driák 2026: doplněny a ověřeny klubové akce Vision Days & Driák Kladno (19:00 otevření), Aš (doplněna Cela pro Klárku), Bratislava Žalár (19:00) a Rakovník (20:30). Vimperk 16.10.2026 označen jako zrušený a sestava Vision Days, Driák, Houba potvrzena.",
-    "Driák 2026: opraven chybně evidovaný termín Punkáči na sněhu z 28.2. na 14.3.2026 a doplněna úplná sestava (IZS, P.U.M, Houba, Vision Days, Punk Floid, Driák). U Rock'n'Rollem proti rakovině doplněn lineup Žádnej Stres, Benjaming's Clan, Driák a začátek 16:00. Doplněna samostatná akce Totální Nasazení & Driák Vrchlabí 28.11.2026 a pět prosincových koncertů Vision Days + Driák (Žilina, Brno s E!E, Liberec, Frýdek-Místek, Plzeň). Přidány profily pěti míst včetně ověřených adres/kontaktů; Melodka použila aktuální oficiální adresu, která se liší od staršího záznamu Darkzin."
+    "Driák 2026: opraven chybně evidovaný termín Punkáči na sněhu z 28.2. na 14.3.2026 a doplněna úplná sestava (IZS, P.U.M, Houba, Vision Days, Punk Floid, Driák). U Rock'n'Rollem proti rakovině doplněn lineup Žádnej Stres, Benjaming's Clan, Driák a začátek 16:00. Doplněna samostatná akce Totální Nasazení & Driák Vrchlabí 28.11.2026 a pět prosincových koncertů Vision Days + Driák (Žilina, Brno s E!E, Liberec, Frýdek-Místek, Plzeň). Přidány profily pěti míst včetně ověřených adres/kontaktů; Melodka použila aktuální oficiální adresu, která se liší od staršího záznamu Darkzin.",
+    "Do pravidel seed schématu doplněna volitelná pole logo_url u kapel a poster_url u akcí včetně ověřování a zdrojování."
   ],
   "counts": {
     "events_2026": 57,
