@@ -133,5 +133,72 @@
     ],
     "notes": "Oficiální historie uvádí přesné datum založení 4. 11. 1992 v Nitře a zakládající členy. O2 Arena potvrzuje Nitra, Slovensko, punk rock a rok založení 1992. Telefon, e-mail a logo nebyly ověřeny; oficiální historická stránka se při přímém načtení timeoutovala.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-houba",
+    "name": "Houba",
+    "name_normalized": "houba",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.7,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkfloid-archive-2006",
+        "role": "concert_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-punkcz-neziskovky-2006",
+        "role": "concert_lineup_variant",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-houba-archive-2006",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Kapela je doložena v line-upu Neziskovky neziskovkám v Ústí nad Labem dne 28. 10. 2006. Samostatný profil a identita čekají na ověření."
   }
 ]
