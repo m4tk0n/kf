@@ -12729,11 +12729,14 @@
     "name": "River House",
     "country_code": "CZ",
     "genres": [
-      "indie pop"
+      "indie pop",
+      "grunge"
     ],
     "sources": [
       "src-klub007-program-nov2026",
-      "src-klub007-fobia-nov-dec2026"
+      "src-klub007-fobia-nov-dec2026",
+      "src-river-house-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
     ],
     "verification": "Česká kapela uvedená v programu 007 20.11.2026 v sestavě Post Hardcore / Indie Pop.",
     "event_ids": [
@@ -12741,8 +12744,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Liberec",
+    "url": "https://riverhouse.bandcamp.com",
     "phone": null
   },
   {
@@ -12859,7 +12862,8 @@
       "pop punk"
     ],
     "sources": [
-      "src-klub007-program-dec2026-jan2027"
+      "src-klub007-program-dec2026-jan2027",
+      "src-the-dropp-plzen-hudba-profile"
     ],
     "verification": "Česká pop-punková kapela uvedená v programu 007 8.12.2026.",
     "event_ids": [
@@ -20855,7 +20859,8 @@
     ],
     "sources": [
       "src-thotal-plzen-hudba-profile",
-      "src-hopes-boost-thotal-2026"
+      "src-hopes-boost-thotal-2026",
+      "src-eat-me-fresh-plzen-hudba-profile"
     ],
     "verification": "Plzeňská hudba identifies Thotal as a punk band from Plzeň.",
     "event_ids": [],
@@ -21010,7 +21015,8 @@
     "sources": [
       "src-lusky-plzen-hudba-profile",
       "src-hyacinth-netahlofest-2021",
-      "src-hyacinth-slap-fest-2023"
+      "src-hyacinth-slap-fest-2023",
+      "src-eat-me-fresh-plzen-hudba-profile"
     ],
     "verification": "Jméno je doloženo v publikované sestavě koncertního nebo festivalového archivu kapely Hyacinth; identita a další profilové údaje čekají na samostatné ověření.",
     "event_ids": [],
@@ -21638,6 +21644,278 @@
       "src-hyacinth-slap-fest-2023"
     ],
     "verification": "Jméno je doloženo v publikované sestavě koncertního nebo festivalového archivu kapely Hyacinth; identita a další profilové údaje čekají na samostatné ověření.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "layback",
+    "name": "Layback",
+    "country_code": "GB",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-layback-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies Layback as a London, UK hardcore band.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "London",
+    "url": "https://laybackhc.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "silica",
+    "name": "Silica",
+    "country_code": "GB",
+    "genres": [
+      "post-hardcore"
+    ],
+    "sources": [
+      "src-silica-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies Silica as a London, UK post-hardcore band.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "London",
+    "url": "https://silicamusic.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "the-dropp",
+    "name": "The Dropp",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies The Dropp as a hardcore band from Tachov.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Tachov",
+    "url": "https://bandzone.cz/thedropp",
+    "phone": null
+  },
+  {
+    "id": "thursday-therapy",
+    "name": "Thursday Therapy",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-thursday-therapy-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies Thursday Therapy as a hardcore band from Mariánské Lázně.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Mariánské Lázně",
+    "url": "https://thursdaytherapy.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "repressed",
+    "name": "Repressed",
+    "country_code": "DE",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-repressed-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies Repressed as a hardcore band from Kassel, Germany.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Kassel",
+    "url": "https://repressedhc.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "wrecked-culture",
+    "name": "Wrecked Culture",
+    "country_code": "DE",
+    "genres": [],
+    "sources": [
+      "src-wrecked-culture-plzen-hudba-profile",
+      "src-eat-me-fresh-plzen-hudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies Wrecked Culture as a German act; city is left unspecified because the listed locality is unclear.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://wreckedculture.bandcamp.com",
+    "phone": null
+  },
+  {
+    "id": "libido-challenge",
+    "name": "Libido Challenge",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "object",
+    "name": "Object",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "something-like",
+    "name": "Something Like",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "looks-like-hell",
+    "name": "Looks Like Hell",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "don-gatto",
+    "name": "Don Gatto",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "infarkt",
+    "name": "Infarkt",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "zvyseny-riziko",
+    "name": "Zvýšený riziko",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "bellatrix",
+    "name": "Bellatrix",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "inner-perception",
+    "name": "Inner Perception",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "post-omnes",
+    "name": "Post omnes",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
