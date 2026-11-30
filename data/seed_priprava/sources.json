@@ -2055,5 +2055,93 @@
       "venue_url"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-bilina",
+    "name": "Letní amfiteátr Kyselka – identifikace místa",
+    "url": "https://www.firmy.cz/detail/2415420-letni-amfiteatr-kyselka-bilina.html",
+    "publisher": "Firmy.cz",
+    "source_type": "venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-novarole",
+    "name": "Rock iN Roll 2026 – obecní dokument potvrzující pláž u Novorolského rybníku",
+    "url": "https://www.novarole.cz/modules/file_storage/download.php?file=01c1199d%7C1154",
+    "publisher": "Město Nová Role",
+    "source_type": "municipal_document",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "event_date"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-krasna-lipa",
+    "name": "Pivovar Falkenštejn – adresa a kontakt v místě Křinického náměstí",
+    "url": "https://www.pivofalkenstejn.cz/kontakt/kontakty-a-rezervace.html",
+    "publisher": "Pivovar Falkenštejn",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-vilagos",
+    "name": "Világoš fest 2026 – areál, adresa, GPS a lineup",
+    "url": "https://datumdutam.cz/mob/akce/vilagos-fest-vol-3-zamecky-park",
+    "publisher": "DatumDutam",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "venue_coordinates",
+      "lineup",
+      "event_date"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-trutnoff",
+    "name": "Trutnoff 2026 – oficiální informace o areálu Na Bojišti",
+    "url": "https://www.festivaltrutnoff.cz/cs/areal-na-bojisti",
+    "publisher": "Trutnoff Open Air Festival",
+    "source_type": "official_venue_information",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-domazlice",
+    "name": "Tři sestry Open Air Tour 2026 – Domažlice, Sokoliště",
+    "url": "https://trisestrytour.cz/?co=661&tour=koncerty",
+    "publisher": "Tři sestry Open Air Tour",
+    "source_type": "official_tour_date",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "event_date",
+      "lineup",
+      "performance_times"
+    ],
+    "status": "verified"
   }
 ]
