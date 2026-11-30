@@ -1,0 +1,56 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-unleaded-coffee-brno",
+    "name": "Unleaded Coffee",
+    "name_normalized": "unleadedcoffee",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "address": "Hybešova 301/55",
+    "postal_code": "602 00",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kavárna a koncertní prostor uvedený jako místo akce Coffee Masacre dne 18. 9. 2026.",
+    "operator": null,
+    "venue_type": "kavárna / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [
+      "Unleaded coffee"
+    ],
+    "confidence": 0.9,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-coffee-masacre-2026-vikendo",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-coffee-masacre-2026-stayhappening",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code"
+        ]
+      }
+    ],
+    "notes": "Vikendo uvádí Hybešovu 46, StayHappening uvádí Hybešova 301/55. Rozpor v čísle ulice je otevřený; přesná adresa potřebuje další ověření."
+  }
+]
