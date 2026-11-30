@@ -745,12 +745,17 @@
     "id": "nvu",
     "name": "N.V.Ú.",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-podparou-lineup-2025",
-      "src-nvu-bandzone-archive"
+      "src-nvu-bandzone-archive",
+      "src-nvu-bandzone-profile",
+      "src-nvu-mighty-sounds-profile"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "verification": "Bandzone identifies N.V.Ú. as a Hradec Králové punk-rock band; Mighty Sounds documents its history from 1987.",
     "event_ids": [
       "fest-pod-parou-2025",
       "sps-2025-08-23-slany",
@@ -765,8 +770,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Hradec Králové",
+    "url": "https://bandzone.cz/nvu",
     "phone": null
   },
   {
@@ -1465,12 +1470,16 @@
     "id": "zemeluc",
     "name": "ZEMĚŽLUČ",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-punkgen-archive",
-      "src-zemezluc-official-concert-calendar"
+      "src-zemezluc-official-concert-calendar",
+      "src-zemezluc-ct-bigbit",
+      "src-zemezluc-brno-encyclopedia"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "Czech Television Bigbít and Brno City Encyclopedia identify the band as founded in Brno in 1986.",
     "event_ids": [
       "punkgen-2022-havlickuv-brod-07-01",
       "punkaci-detom-2024",
@@ -1594,7 +1603,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Brno",
     "url": null,
     "phone": null
   },
@@ -2943,12 +2952,16 @@
     "name": "MUERTI",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "streetpunk",
+      "oi"
     ],
     "sources": [
-      "src-punkaci-2024-goout"
+      "src-punkaci-2024-goout",
+      "src-muerti-bandzone-profile",
+      "src-muerti-keltska-noc-profile"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "Bandzone profile identifies the group as Liberec-based streetpunk/Oi; Keltská noc independently describes its Jablonec nad Nisou origin. Retain Bandzone's listed base city.",
     "event_ids": [
       "punkaci-detom-2024",
       "fialky-2025-07-05-brnenec",
@@ -2958,8 +2971,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Liberec",
+    "url": "https://bandzone.cz/muerti",
     "phone": null
   },
   {
@@ -3059,12 +3072,13 @@
     "name": "TRAGEDIS",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk rock"
     ],
     "sources": [
-      "src-punkaci-2024-goout"
+      "src-punkaci-2024-goout",
+      "src-tragedis-lodherov-municipality"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "Official municipality profile states the band formed in Lodhéřov on 4 April 2008 and describes its punk-rock activity.",
     "event_ids": [
       "punkaci-detom-2024",
       "nezfales-2026-10-17-litomysl",
@@ -3079,8 +3093,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Lodhéřov",
+    "url": "https://www.tragedis.cz/",
     "phone": null
   },
   {
@@ -3225,14 +3239,19 @@
     "name": "P.U.M.",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk rock",
+      "hardcore",
+      "ska",
+      "hard rock"
     ],
     "sources": [
       "src-punkaci-2024-goout",
       "src-punkaci-program-2025",
-      "src-pum-bandzone-archive"
+      "src-pum-bandzone-archive",
+      "src-pum-official-history",
+      "src-pum-official-concerts"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "Official band history describes punk-rock with thrash-metal, hard-rock, hardcore, ska and rock-and-roll elements; no home city assigned.",
     "event_ids": [
       "punkaci-detom-2025",
       "punkaci-detom-2024",
@@ -3260,7 +3279,7 @@
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://pum-band.cz/",
     "phone": null
   },
   {
@@ -4464,12 +4483,16 @@
     "name": "PLEXIS",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "punk rock",
+      "street rock"
     ],
     "sources": [
-      "src-plexis-bandzone-archive"
+      "src-plexis-bandzone-archive",
+      "src-plexis-official-site",
+      "src-plexis-ct-bigbit"
     ],
-    "verification": "Bandzone_archive",
+    "verification": "Czech Television Bigbít and the band's site document its Prague origins in 1984 and punk/street-rock history.",
     "event_ids": [
       "sps-2022-08-12-ricany-u-prahy",
       "fialky-2021-10-09-praha",
@@ -4482,8 +4505,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://www.plexis.ic.cz/",
     "phone": null
   },
   {
@@ -4494,9 +4517,10 @@
       "punk-rock"
     ],
     "sources": [
-      "src-sas-bandzone-archive"
+      "src-sas-bandzone-archive",
+      "src-sas-bandzone-profile"
     ],
-    "verification": "Bandzone_band_archive",
+    "verification": "Bandzone profile gives Nýřany and punk-rock; profile biography dates origins to 1993.",
     "event_ids": [
       "sps-2025-08-23-slany",
       "sps-2025-06-13-chomutov",
@@ -4545,8 +4569,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Nýřany",
+    "url": "https://bandzone.cz/sas",
     "phone": null
   },
   {
