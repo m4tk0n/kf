@@ -1,0 +1,339 @@
+{
+  "band_id": "soukromey-pozemek",
+  "band_name": "SOUKROMEY POZEMEK",
+  "checked_on": "2026-11-30",
+  "scope": "První desetice historických koncertních uzlů 2010–2024; každý uzel je samostatná akce, nikoli automaticky nový centrální event.",
+  "status": "pending_dedup",
+  "edge_depth": 2,
+  "source_ids": [
+    "src-soukromey-punc-punk-2010-fobiazine",
+    "src-soukromey-mhd-concert-archive",
+    "src-soukromey-bandzone-archive-2011",
+    "src-soukromey-bandzone-archive-2012",
+    "src-soukromey-plzenskahudba-moskyto-2011",
+    "src-soukromey-plzenskahudba-moskyto-2012",
+    "src-soukromey-fialky-archive-2010",
+    "src-soukromey-plzenskahudba-podkopcem-2010",
+    "src-soukromey-breznice-25years-2024",
+    "src-v3ska-official-profile",
+    "src-kosutka-hills-bandzone-profile",
+    "src-punkus-humbertos-bandzone-profile"
+  ],
+  "new_event_count": 10,
+  "events": [
+    {
+      "id": "soukromey-pozemek-2010-06-05-praha-punc-punk-open-air",
+      "date": "2010-06-05",
+      "name": "Punc Punk Open Air Festival 2010",
+      "city": "Praha",
+      "country_code": "CZ",
+      "venue_name": "Modrá Vopice",
+      "venue_id": "modra-vopice-praha",
+      "start_time": "13:00",
+      "band_ids": [
+        "soukromey-pozemek",
+        "theexploited",
+        "paragraf219",
+        "nvu",
+        "rv4"
+      ],
+      "performers_announced": [
+        "THE EXPLOITED",
+        "Al & The Black Cats",
+        "PARAGRAF 219",
+        "N.V.Ú.",
+        "RV-4",
+        "SOUKROMEY POZEMEK",
+        "MHD",
+        "LÁSKA A PŘÁTELSTVÍ",
+        "HOVNO SAPIENS",
+        "VYCHCANÝ KNEDLÍKY"
+      ],
+      "event_status": "announced_in_contemporary_lineup",
+      "verification": "contemporary_festival_announcement_and_mhd_archive",
+      "source_ids": [
+        "src-soukromey-punc-punk-2010-fobiazine",
+        "src-soukromey-mhd-concert-archive"
+      ],
+      "duplicate_check": "not_found_in_known_band_event_ids; central_event_catalog_check_pending",
+      "notes": "Dobové oznámení uvádí začátek ve 13:00 a celý oznámený program. Zdroj dokládá ohlášení účasti, nikoli samostatně skutečné odehrání každého slotu."
+    },
+    {
+      "id": "soukromey-pozemek-2010-05-01-hostinne-revolution-vol-7",
+      "date": "2010-05-01",
+      "name": "Revolution vol. 7",
+      "city": "Hostinné – Arnultovice",
+      "country_code": "CZ",
+      "venue_name": null,
+      "venue_id": null,
+      "start_time": null,
+      "band_ids": [
+        "soukromey-pozemek",
+        "driak"
+      ],
+      "performers_announced": [
+        "SOUKROMEY POZEMEK",
+        "DRIÁK",
+        "SDZ"
+      ],
+      "event_status": "archived_performance_listing",
+      "verification": "official_the_fialky_concert_archive",
+      "source_ids": [
+        "src-soukromey-fialky-archive-2010"
+      ],
+      "duplicate_check": "not_found_in_known_band_event_ids; central_event_catalog_check_pending",
+      "notes": "Oficiální archiv The Fialky uvádí Soukromey pozemek, Driák a SDZ. Konkrétní fyzické místo konání není v použitém záznamu uvedeno."
+    },
+    {
+      "id": "soukromey-pozemek-2010-10-16-praha-benefest-vol-2",
+      "date": "2010-10-16",
+      "name": "Benefest vol. 2",
+      "city": "Praha",
+      "country_code": "CZ",
+      "venue_name": "Modrá Vopice",
+      "venue_id": "modra-vopice-praha",
+      "start_time": null,
+      "band_ids": [
+        "soukromey-pozemek",
+        "paragraf219"
+      ],
+      "performers_announced": [
+        "SNB",
+        "Paragraf 219",
+        "SOUKROMEY POZEMEK",
+        "SPOTS",
+        "Děti v lihu",
+        "Twisted Rod"
+      ],
+      "event_status": "archived_performance_listing",
+      "verification": "mhd_concert_archive",
+      "source_ids": [
+        "src-soukromey-mhd-concert-archive"
+      ],
+      "duplicate_check": "not_found_in_known_band_event_ids; central_event_catalog_check_pending",
+      "notes": "Koncertní archiv MHD uvádí datum, Modrou Vopici a Soukromey pozemek v programu. Čas a úplnost programu nejsou potvrzeny."
+    },
+    {
+      "id": "soukromey-pozemek-2010-12-31-plzen-pod-kopcem-silvestrovska-maskarni",
+      "date": "2010-12-31",
+      "name": "Silvestrovská maškarní",
+      "city": "Plzeň – Božkov",
+      "country_code": "CZ",
+      "venue_name": "Hospoda Pod Kopcem",
+      "venue_id": "hospoda-pod-kopcem-plzen",
+      "start_time": "19:00",
+      "band_ids": [
+        "soukromey-pozemek",
+        "plesnivy-fazole",
+        "sas"
+      ],
+      "performers_announced": [
+        "3:2 pro MH",
+        "Neparkovat vjezd",
+        "Pilsner Oiquell",
+        "Plesnivý Fazole",
+        "S.A.S.",
+        "S.V.Z.",
+        "SOUKROMEY POZEMEK"
+      ],
+      "event_status": "archived_performance_listing",
+      "verification": "venue_concert_archive_and_band_archive",
+      "source_ids": [
+        "src-soukromey-plzenskahudba-podkopcem-2010",
+        "src-soukromey-bandzone-archive-2011"
+      ],
+      "duplicate_check": "not_found_in_known_band_event_ids; central_event_catalog_check_pending",
+      "notes": "Plzeňská hudba uvádí začátek v 19:00 a sestavu; Bandzone archiv kapely potvrzuje stejnou silvestrovskou akci. Časový rozsah přesahuje půlnoc do 1. 1. 2011, ale jde o jedinou akci."
+    },
+    {
+      "id": "soukromey-pozemek-2011-01-15-strakonice-kremelka-pivnica",
+      "date": "2011-01-15",
+      "name": "Pivnica, Soukromey pozemek a další",
+      "city": "Strakonice",
+      "country_code": "CZ",
+      "venue_name": "Křemelka",
+      "venue_id": "kremelka-strakonice-historical",
+      "start_time": null,
+      "band_ids": [
+        "soukromey-pozemek",
+        "pivnica",
+        "inseminacnistanice"
+      ],
+      "performers_announced": [
+        "PIVNICA",
+        "SOUKROMEY POZEMEK",
+        "SVÉRÁZNÁ OPOJNOST",
+        "INSEMINAČNÍ STANICE"
+      ],
+      "event_status": "archived_performance_listing",
+      "verification": "band_concert_archive",
+      "source_ids": [
+        "src-soukromey-bandzone-archive-2011"
+      ],
+      "duplicate_check": "two_same_date_bandzone_entries_collapsed_to_one_candidate; central_event_catalog_check_pending",
+      "notes": "Bandzone obsahuje dvě položky stejného data a místa; jsou sloučeny do jediného kandidátního uzlu. Uvedení účinkující vycházejí z archivního popisu."
+    },
+    {
+      "id": "soukromey-pozemek-2011-05-07-domazlice-moskyto-v3ska",
+      "date": "2011-05-07",
+      "name": "Soukromey pozemek a V3SKA",
+      "city": "Domažlice",
+      "country_code": "CZ",
+      "venue_name": "Moskyto",
+      "venue_id": "moskyto-domazlice-historical",
+      "start_time": "20:00",
+      "band_ids": [
+        "soukromey-pozemek",
+        "v3ska"
+      ],
+      "performers_announced": [
+        "SOUKROMEY POZEMEK",
+        "V3SKA"
+      ],
+      "event_status": "performed_reported",
+      "verification": "bandzone_event_detail_and_venue_concert_archive",
+      "source_ids": [
+        "src-soukromey-bandzone-archive-2011",
+        "src-soukromey-plzenskahudba-moskyto-2011"
+      ],
+      "duplicate_check": "not_found_in_known_band_event_ids; central_event_catalog_check_pending",
+      "notes": "Detail Bandzone uvádí přesný čas 20:00 a adresu Moskyto, Kozinova 46; Plzeňská hudba nezávisle potvrzuje datum, místo a účinkující."
+    },
+    {
+      "id": "soukromey-pozemek-2011-09-23-libochovice-druhy-patro",
+      "date": "2011-09-23",
+      "name": "Climax, Soukromey pozemek a Švindl",
+      "city": "Libochovice",
+      "country_code": "CZ",
+      "venue_name": "Druhý Patro",
+      "venue_id": "druhy-patro-libochovice-historical",
+      "start_time": null,
+      "band_ids": [
+        "soukromey-pozemek",
+        "svindl"
+      ],
+      "performers_announced": [
+        "CLIMAX",
+        "SOUKROMEY POZEMEK",
+        "ŠVINDL"
+      ],
+      "event_status": "archived_performance_listing",
+      "verification": "band_concert_archive",
+      "source_ids": [
+        "src-soukromey-bandzone-archive-2011"
+      ],
+      "duplicate_check": "central_event_catalog_check_pending",
+      "notes": "Záznam je uveden v koncertním archivu kapely; identita interpreta Climax a přesná adresa místa zůstávají neověřené."
+    },
+    {
+      "id": "soukromey-pozemek-2011-11-04-plzen-jam-svz-tour",
+      "date": "2011-11-04",
+      "name": "SVZ tour",
+      "city": "Plzeň",
+      "country_code": "CZ",
+      "venue_name": "Club Jam",
+      "venue_id": null,
+      "start_time": "20:00",
+      "band_ids": [
+        "soukromey-pozemek",
+        "kosutka-hills",
+        "punkus-humbertos"
+      ],
+      "performers_announced": [
+        "SOUKROMEY POZEMEK",
+        "PUNKUS HUMBERTOs",
+        "S.V.Z.",
+        "KOŠUTKA HILLS"
+      ],
+      "event_status": "lineup_conflict_pending",
+      "verification": "band_archive_and_local_concert_calendar_disagree_on_lineup",
+      "source_ids": [
+        "src-soukromey-bandzone-archive-2011"
+      ],
+      "duplicate_check": "central_event_catalog_check_pending",
+      "notes": "Plzeňská hudba uvádí Soukromey pozemek, Košutka Hills, Punkus Humbertos a S.V.Z.; Bandzone archiv kapely zobrazuje stejný večer jako SVZ tour, ale ve výpisu spoluúčinkujících Soukromey pozemek chybí. Zachován rozpor; definitivní účast vyžaduje další zdroj."
+    },
+    {
+      "id": "soukromey-pozemek-2011-12-10-domazlice-moskyto-znouzectnost",
+      "date": "2011-12-10",
+      "name": "Soukromey pozemek a Znouzectnost",
+      "city": "Domažlice",
+      "country_code": "CZ",
+      "venue_name": "Moskyto",
+      "venue_id": "moskyto-domazlice-historical",
+      "start_time": "21:00",
+      "band_ids": [
+        "soukromey-pozemek",
+        "znouzectnost"
+      ],
+      "performers_announced": [
+        "SOUKROMEY POZEMEK",
+        "ZNOUZECTNOST"
+      ],
+      "event_status": "performed_reported",
+      "verification": "band_archive_and_venue_concert_archive",
+      "source_ids": [
+        "src-soukromey-bandzone-archive-2011",
+        "src-soukromey-plzenskahudba-moskyto-2011"
+      ],
+      "duplicate_check": "not_found_in_known_band_event_ids; central_event_catalog_check_pending",
+      "notes": "Bandzone archiv kapely a koncertní přehled Moskyta uvádějí stejné datum, místo a společný program."
+    },
+    {
+      "id": "soukromey-pozemek-2012-03-09-domazlice-moskyto-spz-sticx",
+      "date": "2012-03-09",
+      "name": "Soukromey pozemek, SPZ 06-05 a SticX",
+      "city": "Domažlice",
+      "country_code": "CZ",
+      "venue_name": "Moskyto",
+      "venue_id": "moskyto-domazlice-historical",
+      "start_time": "19:00",
+      "band_ids": [
+        "soukromey-pozemek"
+      ],
+      "performers_announced": [
+        "SOUKROMEY POZEMEK",
+        "SPZ 06-05",
+        "STICX"
+      ],
+      "event_status": "performed_reported",
+      "verification": "band_archive_and_local_concert_calendar",
+      "source_ids": [
+        "src-soukromey-bandzone-archive-2012",
+        "src-soukromey-plzenskahudba-moskyto-2012"
+      ],
+      "duplicate_check": "central_event_catalog_check_pending",
+      "notes": "Bandzone archiv i Plzeňská hudba uvádějí 9. 3. 2012 v Moskyto; Plzeňská hudba doplňuje začátek v 19:00. SPZ 06-05 a SticX zatím nejsou propojeny na katalogová ID."
+    },
+    {
+      "id": "soukromey-pozemek-2024-06-15-breznice-25-years-punk-fest",
+      "date": "2024-06-15",
+      "name": "Punk fest na oslavu 25. výročí kapely Soukromey pozemek",
+      "city": "Březnice",
+      "country_code": "CZ",
+      "venue_name": "Staré kluziště",
+      "venue_id": "stare-kluziste-breznice-historical",
+      "start_time": "17:00",
+      "band_ids": [
+        "soukromey-pozemek",
+        "plesnivy-fazole",
+        "rv4"
+      ],
+      "performers_announced": [
+        "SOUKROMEY POZEMEK",
+        "PLESNIVÝ FAZOLE",
+        "RV-4",
+        "SCREAMING EYES",
+        "STAMP OUT SYSTÉM",
+        "ZASEKLÝ STROJE"
+      ],
+      "event_status": "performed_reported",
+      "verification": "municipal_publication_retrospective_and_program",
+      "source_ids": [
+        "src-soukromey-breznice-25years-2024"
+      ],
+      "duplicate_check": "central_event_catalog_check_pending",
+      "notes": "Březnické noviny uvádějí festival 15. 6. od 17:00 na Starém kluzišti a jmenují pět hostujících kapel. Adresa areálu není v použitém zdroji uvedena."
+    }
+  ]
+}
