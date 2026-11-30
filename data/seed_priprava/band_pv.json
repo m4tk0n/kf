@@ -4,12 +4,14 @@
     "key": "band-pva",
     "name": "P.V.A.",
     "name_normalized": "pva",
-    "country": null,
+    "country": "CZ",
     "country_code": null,
-    "city": null,
+    "city": "Plzeň",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
     "genre_id": null,
     "description": null,
     "website": null,
@@ -34,7 +36,7 @@
     "aliases": [],
     "formed": null,
     "members": [],
-    "classification": "unclassified",
+    "classification": "priority_cz_sk_punk",
     "confidence": 0.65,
     "matched_band_id": null,
     "status": "pending",
@@ -48,6 +50,6 @@
         ]
       }
     ],
-    "notes": "Zatím doložena pouze účast v line-upu; další údaje zůstávají neověřené."
+    "notes": null
   }
 ]
