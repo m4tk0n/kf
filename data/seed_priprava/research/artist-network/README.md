@@ -198,3 +198,14 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přibylo 9 archivních záznamů, z toho 8 nových unikátních event ID a jedna vazba na již existující sdílenou akci. Katalogové počty kapel a míst se nemění; nebyly vytvářeny neověřené profily ani nová místa.
 - Všechna data zůstávají `pending`; produkční katalog ani databáze nebyly změněny.
 - Další fronta z této větve: ověřit identitu Berlin Manson, Kathaa a Nic Śmiesznego; následně projít koncertní archivy nově propojených prioritních kapel, zejména PIPESH, NABOSOPOSKLE, TVOI POSTOI, FUKOTY a SUMA. Pokračovat rekurzivně do hloubky 10 hran.
+
+
+## Rekurzivní větev – Pod Parou 2008, první průchod 30 hran (2026-11-30)
+- Výchozí festivalový uzel: Pod Parou 2008 (21.–23. 8. 2008, Liščí stezka u Moravské Třebové). Dobový line-up zveřejněný 24. 4. 2008 uvádí 48 účinkujících včetně PUNK FLOID; nezávislý dobový článek TN.cz potvrzuje konání festivalu 21.–23. 8. 2008 a vystoupení The Casualties, Totálního nasazení, Vyčůrat a spát a Čertůf Punk.
+- Jako první rekurzivní větev zvolen PUNK FLOID, jehož účast na festivalu dokládá line-up a jehož oficiální archiv koncertů obsahuje samostatné záznamy pro rok 2008.
+- Založen audit `festivals/pod-parou-2008/edges-01.json` s přesně 30 hranami PUNK FLOID → koncertní event IDs z roku 2008. Všech 30 event IDs již existovalo v profilu kapely v `bands.json`; nebyly znovu vytvořeny ani duplikovány.
+- Rozsah první dávky: 19. 1. až 21. 6. 2008. Zahrnuje klubové koncerty i festivalové akce. Archiv uvádí u řady položek spoluúčinkující (např. Houba, Volant, Vision Days, N.V.Ú., Werglův Pjos, Znouzectnost, Tleskač a další); tyto vazby budou v následujícím průchodu ověřeny a napojeny na existující eventy, nikoli odhadnuty z pouhé žánrové podobnosti.
+- Použitý oficiální archiv PUNK FLOID: https://www.punkfloid.com/2008-archiv-koncertu. Festivalový lineup: https://www.punk.cz/index.asp?menu=3&pgf0=20&record=7886&tot0=36. Nezávislé potvrzení konání a vybraných účinkujících: https://tn.nova.cz/zpravodajstvi/clanek/103879-galerie-punkovych-ucesu-tisice-pankacu-radi-pod-parou.
+- Důležitá kontrola: archivní položka Pod Parou 23. 8. 2008 je již součástí výchozího festivalového uzlu a nesmí být založena podruhé jako samostatný koncert PUNK FLOID.
+- Stav: pracovní audit pending. Produkční data nebyla změněna.
+- Další průchod: z 30 existujících eventů doplnit a ověřit účinkující, venue IDs a případné další kapely; následně pokračovat přes další prioritní CZ/SK kapely z festivalového line-upu tak, aby celková rekurze nepřekročila 10 hran od kořene.
