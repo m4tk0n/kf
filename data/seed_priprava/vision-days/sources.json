@@ -619,5 +619,79 @@
       "full_lineup",
       "country_and_city"
     ]
+  },
+  {
+    "id": "src-futurum-official",
+    "name": "Futurum Music Bar – oficiální kontakt",
+    "url": "https://futurum.musicbar.cz/kontakty/",
+    "publisher": "Futurum Music Bar",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-crossclub-official",
+    "name": "Cross Club – oficiální kontakt",
+    "url": "https://www.crossfestival.cz/kontakty/",
+    "publisher": "Cross Club",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-meetfactory-official",
+    "name": "MeetFactory – oficiální kontakt",
+    "url": "https://www.meetfactory.cz/cs/kontakty/jak-k-nam",
+    "publisher": "MeetFactory",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "venue_access"
+    ]
+  },
+  {
+    "id": "src-smer77-official",
+    "name": "Smer Klub 77 – oficiální kontakt",
+    "url": "https://www.smer77.sk/kontakt/",
+    "publisher": "Smer Klub 77",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-kabinetmuz-official",
+    "name": "Kabinet MÚZ – oficiální kontakt",
+    "url": "https://www.kabinetmuz.cz/kontakt",
+    "publisher": "Kabinet MÚZ",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-klubovna-kanalu-directory",
+    "name": "Klubovna u Kanálu – katalog",
+    "url": "https://www.firmy.cz/detail/13589657-klubovna-u-kanalu-kuk-racice.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
   }
 ]
