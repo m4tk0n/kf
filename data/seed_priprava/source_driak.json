@@ -604,5 +604,96 @@
       "venue_type"
     ],
     "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-bez-sance-fest-2026-darkzin",
+    "title": "BEZ ŠANCE FEST XII. – Darkzin",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/bez-sance-fest-xii-2026-/",
+    "source_type": "event_archive_detail",
+    "supports": [
+      "name",
+      "date_from",
+      "date_to",
+      "city",
+      "venue",
+      "lineup",
+      "time_play"
+    ],
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "notes": "Konkrétní detail nebo profil otevřen; zdroj podporuje pouze vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-bez-sance-fest-2026-broumovsko",
+    "title": "Bez šance fest XII. – Region Broumovsko",
+    "url": "https://www.broumovsko.cz/akce/bez-sance-fest-xii",
+    "source_type": "regional_event_calendar",
+    "supports": [
+      "name",
+      "date_from",
+      "date_to",
+      "city",
+      "lineup",
+      "time_start",
+      "time_play"
+    ],
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "notes": "Konkrétní detail nebo profil otevřen; zdroj podporuje pouze vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-hospudka-u-pavla-darkzin",
+    "title": "Hospůdka U Pavla – Darkzin",
+    "url": "https://www.darkzin.cz/mista-cesko/hospudka-u-pavla-/",
+    "source_type": "venue_profile",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "address",
+      "latitude",
+      "longitude",
+      "event_history"
+    ],
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "notes": "Konkrétní detail nebo profil otevřen; zdroj podporuje pouze vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-hospudka-u-pavla-firmycz",
+    "title": "Hospůdka U Pavla – Firmy.cz",
+    "url": "https://www.firmy.cz/detail/13261299-hospudka-u-pavla-police-nad-metuji.html",
+    "source_type": "venue_directory",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "address",
+      "phone"
+    ],
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "notes": "Konkrétní detail nebo profil otevřen; zdroj podporuje pouze vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-kohout-plasi-smrt-official",
+    "title": "Kohout Plaší Smrt – oficiální web",
+    "url": "https://kohoutplasismrt.cz/about/",
+    "source_type": "official_band_biography",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre",
+      "formed"
+    ],
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "notes": "Konkrétní detail nebo profil otevřen; zdroj podporuje pouze vyjmenovaná pole."
   }
 ]
