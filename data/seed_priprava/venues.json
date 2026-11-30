@@ -860,7 +860,8 @@
     "source_ids": [
       "src-venue-rock-cafe",
       "src-sps-darkzin-venue-archive",
-      "src-venue-rockcafe-official"
+      "src-venue-rockcafe-official",
+      "src-severals-bandsintown-archive"
     ],
     "verification": "address_confirmed",
     "event_ids": [
@@ -997,7 +998,8 @@
     "address": "Zborovská 82/7, 150 00 Praha 5, Česká republika",
     "source_ids": [
       "src-venue-futurum",
-      "src-venue-futurum-official"
+      "src-venue-futurum-official",
+      "src-severals-bandsintown-archive"
     ],
     "verification": "address_confirmed",
     "event_ids": [],
@@ -1251,7 +1253,8 @@
     "source_ids": [
       "src-ee26-venue-melodka",
       "src-driak-venue-melodka-current",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-severals-bandsintown-archive"
     ],
     "event_ids": [
       "punkfloid-volant-2026-10-03-brno-melodka"
@@ -1292,7 +1295,8 @@
     "source_ids": [
       "src-ee-venue-pod-lampou",
       "src-driak-venue-podlampou",
-      "src-hopes-boost-thotal-2026"
+      "src-hopes-boost-thotal-2026",
+      "src-severals-ticketportal-2026-11-20"
     ],
     "event_ids": [],
     "coordinates": null,
@@ -12982,6 +12986,23 @@
     "coordinates": null,
     "source_ids": [
       "src-infarkt-plzen-hudba-profile"
+    ],
+    "event_ids": [],
+    "verification": "venue_name_and_city_confirmed_by_artist_concert_archive",
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "afk-pecky",
+    "name": "AFK Pečky – hřiště",
+    "city": "Pečky",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-severals-bandsintown-archive"
     ],
     "event_ids": [],
     "verification": "venue_name_and_city_confirmed_by_artist_concert_archive",
