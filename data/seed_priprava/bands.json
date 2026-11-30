@@ -14881,7 +14881,7 @@
   {
     "id": "zaciatok-konca",
     "name": "Začiatok konca",
-    "country_code": null,
+    "country_code": "SK",
     "genres": [],
     "sources": [
       "src-fajront-bandzone-archive",
@@ -14894,7 +14894,7 @@
       "src-punk-island-2007-punkportal",
       "src-punk-island-2007-ticketportal"
     ],
-    "verification": "name_confirmed_in_fajront_bandzone_concert_archive; origin_pending",
+    "verification": "name_confirmed_in_fajront_bandzone_concert_archive; origin_pending Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost",
       "punk-island-2006-dobrohost",
@@ -15772,23 +15772,27 @@
   {
     "id": "prosectura",
     "name": "PROSECTURA",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-punk-island-2004-metalopolis",
       "src-punk-island-2004-setlist",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-prosectura-port-hu",
+      "src-prosectura-zene-hu"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Hungarian band profiles identify Prosectura as a punk band founded in Szekszárd in 1989; one source gives the band's website.",
     "event_ids": [
       "punk-island-2004-dobrohost",
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Szekszárd",
+    "url": "http://www.prosectura.hu",
     "phone": null
   },
   {
@@ -15839,21 +15843,25 @@
   {
     "id": "karpina",
     "name": "KARPINA",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-karpina-hudba-sk",
+      "src-karpina-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Hudba.sk identifies Karpina as a Slovak punk-rock band; Bandzone profile lists Bratislava.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Bratislava",
+    "url": "http://www.karpina.sk",
     "phone": null
   },
   {
@@ -15982,21 +15990,25 @@
   {
     "id": "svablast",
     "name": "ŠVABLAST",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "death metal",
+      "hardcore"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-svablast-metal-archives"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Metal Archives identifies Švablast as a Bratislava, Slovakia death-metal/hardcore band formed in 2003. Festival-lineup identity is consistent with the band name; source is specialist database, not an official profile.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Bratislava",
+    "url": "https://www.metal-archives.com/bands/%C5%A0vablast/78760",
     "phone": null
   },
   {
@@ -16027,21 +16039,25 @@
   {
     "id": "obliterate",
     "name": "OBLITERATE",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "death metal",
+      "grindcore"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-obliterate-metal-archives"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Metal Archives identifies the Slovak band Obliterate from Košice as death metal/grindcore, active since 1992.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Košice",
+    "url": "https://www.metal-archives.com/bands/Obliterate/13116",
     "phone": null
   },
   {
@@ -16073,21 +16089,24 @@
   {
     "id": "lukopodium",
     "name": "LÜKOPODIUM",
-    "country_code": null,
-    "genres": [],
+    "country_code": "AT",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-lukopodium-sr-archiv"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "SR-Archiv identifies Lükopodium as Deutschpunk from Amstetten-Neufurth, active 2001–2009; Bandliste describes punk rock/streetpunk.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Amstetten",
+    "url": "https://sra.at/band/50033",
     "phone": null
   },
   {
@@ -16137,14 +16156,14 @@
   {
     "id": "skampararas",
     "name": "SKAMPARARAS",
-    "country_code": null,
+    "country_code": "PL",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16157,14 +16176,14 @@
   {
     "id": "inerdzia",
     "name": "INERDZIA",
-    "country_code": null,
+    "country_code": "IT",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16177,14 +16196,14 @@
   {
     "id": "akela",
     "name": "AKELA",
-    "country_code": null,
+    "country_code": "HU",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16197,14 +16216,14 @@
   {
     "id": "analohg",
     "name": "ANALOHG",
-    "country_code": null,
+    "country_code": "DE",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16217,34 +16236,38 @@
   {
     "id": "rockin-rockcats",
     "name": "ROCKIN ROCKCATS",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "rockabilly"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-rockin-rockcats-songbook",
+      "src-rockin-rockcats-atempo"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Hungarian music profile identifies Rockin' RockCats as a Hatvan-origin rockabilly band formed in 1994; ATEMPO documents its activity.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Hatvan",
+    "url": "https://songbook.hu/performer/5435/rockin-rockcats",
     "phone": null
   },
   {
     "id": "s-n-t",
     "name": "S.N.T.",
-    "country_code": null,
+    "country_code": "SK",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16257,36 +16280,42 @@
   {
     "id": "kundotkov-syndrom",
     "name": "KUNDOTKOV SYNDRÓM",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-kundotkov-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone profile identifies Kundotkov Syndróm as a punk-rock group from Trnava; its history records releases in 1998, 1999 and 2001.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Trnava",
+    "url": "https://bandzone.cz/kundotkovsyndrom",
     "phone": null
   },
   {
     "id": "the-klemones",
     "name": "THE KĽEMONES",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-the-klemones-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone profile identifies The Kľemones as punk-rock'n'roll; the band announcement documents its final concert on 16 May 2014 after 13 years. The 2005 festival listing independently labels the act Slovak.",
     "event_ids": [
       "punk-island-2005-dobrohost",
       "punk-island-2007-dobrohost"
@@ -16294,20 +16323,20 @@
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://bandzone.cz/theklemones",
     "phone": null
   },
   {
     "id": "stanaz",
     "name": "STANAZ",
-    "country_code": null,
+    "country_code": "SK",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16320,14 +16349,14 @@
   {
     "id": "pancierove-muchy",
     "name": "PANCIEROVÉ MUCHY",
-    "country_code": null,
+    "country_code": "SK",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16340,14 +16369,14 @@
   {
     "id": "nikdy-viac",
     "name": "NIKDY VIAC",
-    "country_code": null,
+    "country_code": "SK",
     "genres": [],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
@@ -16720,45 +16749,55 @@
   {
     "id": "dogma-inc",
     "name": "DOGMA INC.",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "thrash metal",
+      "hardcore",
+      "grindcore"
+    ],
     "sources": [
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist"
+      "src-punk-island-2006-setlist",
+      "src-dogma-inc-metal-archives"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Metal Archives identifies Dogma Inc. as a Slovak band from Šaľa, formed in 2001, playing thrash metal/hardcore/grindcore.",
     "event_ids": [
       "punk-island-2006-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Šaľa",
+    "url": "https://www.metal-archives.com/bands/Dogma_Inc./108114",
     "phone": null
   },
   {
     "id": "vycurat-a-spat",
     "name": "VYČŮRAT A SPÁT",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
       "src-punk-island-2006-setlist",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-vycurat-a-spat-bandzone",
+      "src-vycurat-a-spat-mighty"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone and Mighty Sounds identify Vyčůrat a spát as a Prague/Czech punk-rock band formed in 1999.",
     "event_ids": [
       "punk-island-2006-dobrohost",
       "punk-island-2008-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://bandzone.cz/vycurataspat",
     "phone": null
   },
   {
@@ -16808,21 +16847,24 @@
   {
     "id": "zhoda-nahod",
     "name": "ZHODA NÁHOD",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist"
+      "src-punk-island-2006-setlist",
+      "src-zhoda-nahod-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone identifies Zhoda Náhod as a Nitra band formed in 2000, playing melodic punk rock.",
     "event_ids": [
       "punk-island-2006-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Nitra",
+    "url": "https://bandzone.cz/zhodanahod",
     "phone": null
   },
   {
@@ -16886,20 +16928,25 @@
   {
     "id": "szakadek",
     "name": "SZAKADÉK",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "punk rock",
+      "grunge",
+      "crossover"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-szakadek-hunderground"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Hungarian music profiles identify Szakadék (HU) as punk rock/grunge/crossover, formed around 1997; MyMusic lists Budapest.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Budapest",
+    "url": "http://www.szakadek.hu",
     "phone": null
   },
   {
