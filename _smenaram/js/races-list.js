@@ -22,9 +22,9 @@ async function renderRacesOverview() {
 
         const todayUtc = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
         const ongoingEvents = allUpcomingEvents.filter(event =>
-            event.datum_od <= todayDate && (event.datum_do || event.datum_od) >= todayDate
+            Number(event.splneno) !== 1 && event.datum_od <= todayDate && (event.datum_do || event.datum_od) >= todayDate
         );
-        const upcomingEvents = allUpcomingEvents.filter(event => event.datum_od > todayDate)
+        const upcomingEvents = allUpcomingEvents.filter(event => Number(event.splneno) !== 1 && event.datum_od > todayDate)
             .sort((a, b) => a.datum_od.localeCompare(b.datum_od));
         if (nextEventInfo) {
             if (ongoingEvents.length) {
