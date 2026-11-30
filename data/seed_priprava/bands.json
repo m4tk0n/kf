@@ -2915,19 +2915,26 @@
   {
     "id": "goofy-ginz",
     "name": "GOOFY GINZ",
-    "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "country_code": "PL",
+    "genres": [
+      "psychedelic",
+      "shoegaze",
+      "grunge",
+      "alternative"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-goofy-ginz-bandcamp",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Official Bandcamp identifies Rzeszów, Poland and describes the band's psychedelic, shoegaze, grunge and alternative sound; PUNKGEN lists the band on a shared Trnava bill.",
     "event_ids": [
       "punkgen-2026-trnava-01-23"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Rzeszów",
+    "url": "https://goofyginz.bandcamp.com/",
     "phone": null
   },
   {
@@ -6952,18 +6959,21 @@
     "id": "lucifer-efekt",
     "name": "LUCIFER EFEKT",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-2026-archive"
+    "genres": [
+      "punk rock"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "sources": [
+      "src-punkgen-2026-archive",
+      "src-lucifer-efekt-bandcamp"
+    ],
+    "verification": "Official Bandcamp identifies Rožnov pod Radhoštěm, Czech Republic and punk style; the band's history is also described by Fobiazine.",
     "event_ids": [
       "punkgen-2026-12-12-brno-kabinet-muz"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Rožnov pod Radhoštěm",
+    "url": "https://luciferefekt.bandcamp.com/",
     "phone": null
   },
   {
