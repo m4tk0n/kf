@@ -45,3 +45,16 @@
 - Stabilní ID kapely: `vision-days`.
 - ID akce používají prefix `vision-days-YYYY-MM-DD-...`.
 - ID místa je samostatné pro konkrétní fyzickou lokalitu; při změně adresy vzniká nové místo.
+
+
+## Povinná kontaktní a lokalizační pole
+
+Všechny roční i souhrnné JSON soubory používají jednotnou strukturu:
+
+- **Kapela:** `name`, `country_code`, `city`, `url`, `phone`. Zachovávají se také žánry, vznik, sestava, zdroje a stav ověření.
+- **Místo:** `name`, `city`, `country_code`, `address`, `gps`, `phone`, `url`. `gps` je objekt `{"latitude": číslo, "longitude": číslo}`, případně `null`.
+- **Akce:** `url`, `phone` vedle názvu, dat, města, země, místa, účinkujících a vazeb na kapely.
+
+Nezjištěné údaje mají hodnotu `null`, nikoli odhad. U telefonů ukládat mezinárodní formát, pokud jej zdroj uvádí. URL má být přednostně oficiální stránka kapely, místa nebo konkrétní akce. GPS musí odpovídat fyzické adrese daného místa, ne pouze středu města. Pokud se klub přestěhoval, každá historická adresa je samostatné fyzické místo a období působení se uvádí jen při doložení.
+
+U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `source_ids` / `sources` poli a stav ověření. Samotné doplnění prázdných polí do starších záznamů neznamená, že jsou údaje ověřené.
