@@ -18,180 +18,223 @@
     "name": "D club Jihlava",
     "city": "Jihlava",
     "country_code": "CZ",
-    "address": null,
+    "address": "Žižkova 1696/15, 586 01 Jihlava, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-dclub"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 737 142 815",
+    "url": "https://delnak.cz/"
   },
   {
     "id": "futurum-music-bar-praha",
-    "name": "Futurum Music Bar",
+    "name": "Futurum",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Zborovská 7, 150 00 Praha 5, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2025",
+      "src-venue-futurum"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 777 589 213",
+    "url": "https://futurum.musicbar.cz/"
   },
   {
     "id": "klub-luc-trencin",
     "name": "Klub Lúč",
     "city": "Trenčín",
     "country_code": "SK",
-    "address": null,
+    "address": "Mierové námestie 17, 911 01 Trenčín, Slovensko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-klubluc"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+421 903 027 910",
+    "url": "https://www.klubluc.sk/"
   },
   {
     "id": "viki-music-bar-vrchlabi",
     "name": "Viki Music Bar",
     "city": "Vrchlabí",
     "country_code": "CZ",
-    "address": null,
+    "address": "V. Hálka 1154, 543 01 Vrchlabí, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-viki"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.6244775,
+      "longitude": 15.6114643
+    },
+    "phone": "+420 736 772 487",
+    "url": "https://www.victorybar.cz/"
   },
   {
     "id": "park-u-reky-ohre-bohusovice-nad-ohri",
     "name": "Park u řeky Ohře",
     "city": "Bohušovice nad Ohří",
     "country_code": "CZ",
-    "address": null,
+    "address": "Tylova 44, 411 56 Bohušovice nad Ohří, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-egrefest"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.4931323,
+      "longitude": 14.1567569
+    },
     "phone": null,
     "url": null
   },
   {
     "id": "areal-zelesa-kamyk-nad-vltavou",
-    "name": "areál Zelesa",
+    "name": "Areál Zelesa",
     "city": "Kamýk nad Vltavou",
     "country_code": "CZ",
     "address": null,
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-zelesa"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.6244322,
+      "longitude": 14.2541257
+    },
     "phone": null,
-    "url": null
+    "url": "https://www.darkzin.cz/mista-cesko/areal-zelesa/"
   },
   {
     "id": "ledarny-branik-praha",
     "name": "Ledárny Braník",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Ledařská, 147 00 Praha 4, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-ledarny"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.031619,
+      "longitude": 14.414577
+    },
     "phone": null,
-    "url": null
+    "url": "https://prague.eu/cs/objevujte/ledarny-branik/"
   },
   {
     "id": "letni-parket-ujezd-u-prelouce-ujezd-u-prelouce",
-    "name": "Letní parket Újezd u Přelouče",
+    "name": "Letní parket",
     "city": "Újezd u Přelouče",
     "country_code": "CZ",
-    "address": null,
+    "address": "Újezd u Přelouče 77, 533 16 Újezd u Přelouče, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-parket"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.104343,
+      "longitude": 15.490481
+    },
+    "phone": "+420 776 274 644",
+    "url": "https://www.parketujezd1978.cz/"
   },
   {
     "id": "pivovar-ferdinand-benesov",
     "name": "Pivovar Ferdinand",
     "city": "Benešov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Táborská 306, 256 01 Benešov, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-ferdinand"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.7797123,
+      "longitude": 14.6904519
+    },
+    "phone": "+420 724 958 755",
+    "url": "https://www.pivovarferdinand.cz/"
   },
   {
     "id": "areal-hasicskeho-hriste-za-teplarnou-brnenec",
     "name": "areál hasičského hřiště za teplárnou",
     "city": "Brněnec",
     "country_code": "CZ",
-    "address": null,
+    "address": "Podlesí 9, 569 04 Brněnec, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2025",
+      "src-ee-venue-brnenec"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.6331037,
+      "longitude": 16.5168888
+    },
     "phone": null,
     "url": null
   },
   {
     "id": "jezero-podebrady-podebrady",
-    "name": "Jezero Poděbrady",
+    "name": "Areál Barvy léta – louka u Jezera",
     "city": "Poděbrady",
     "country_code": "CZ",
-    "address": null,
+    "address": "louka vedle koupaliště Jezero, 290 01 Poděbrady, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-podebrady"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "address_verified",
+    "gps": {
+      "latitude": 50.1375944,
+      "longitude": 15.1194194
+    },
+    "phone": "+420 731 587 787",
+    "url": "https://www.barvyleta.cz/"
   },
   {
     "id": "hlucinska-sterkovna-hlucin",
     "name": "Hlučínská Štěrkovna",
     "city": "Hlučín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Celní 1731/12a, 748 01 Hlučín, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-sterkovna"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.892213,
+      "longitude": 18.1772728
+    },
     "phone": null,
-    "url": null
+    "url": "https://www.sterkovistehlucin.cz/"
   },
   {
     "id": "koncertni-areal-vlctejn-vlctejn",
     "name": "koncertní areál Vlčtejn",
     "city": "Vlčtejn",
     "country_code": "CZ",
-    "address": null,
+    "address": "Koncertní areál, 332 04 Vlčtejn, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-vlctejn"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.6198403,
+      "longitude": 13.5000811
+    },
     "phone": null,
     "url": null
   },
@@ -200,42 +243,54 @@
     "name": "Hospůdka U Pavla",
     "city": "Police nad Metují",
     "country_code": "CZ",
-    "address": null,
+    "address": "Žděřina 390, 549 54 Police nad Metují, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-upavla"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.5264927,
+      "longitude": 16.2199838
+    },
+    "phone": "+420 608 003 298",
+    "url": "https://www.facebook.com/ZderinaHospudka"
   },
   {
     "id": "hospudka-ostrov-na-podskali-strakonice",
-    "name": "Hospůdka Ostrov Na Podskalí",
+    "name": "Hospůdka Ostrov na Podskalí",
     "city": "Strakonice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Ostrov Podskalí, 386 01 Strakonice, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-ostrov"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.25754,
+      "longitude": 13.8850986
+    },
+    "phone": "+420 777 248 366",
+    "url": "https://www.ostrovnapodskali.cz/"
   },
   {
     "id": "kravin-chvalkov-chvalkov",
     "name": "kravín Chválkov",
     "city": "Chválkov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Chválkov 1, 394 93 Kamenice nad Lipou, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2025",
+      "src-ee-venue-kravin"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.3249323,
+      "longitude": 14.9652078
+    },
     "phone": null,
-    "url": null
+    "url": "https://kravinfest.cz/"
   },
   {
     "id": "hostinne-hostinne",
@@ -270,28 +325,33 @@
     "name": "Restaurace Na Horách",
     "city": "Česká Třebová",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hory 351, 560 02 Česká Třebová, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-nahorach"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 603 496 864",
+    "url": "https://www.facebook.com/people/Restaurace-Na-Hor%C3%A1ch/100049051825583"
   },
   {
     "id": "kemping-rybniky-opatovce-opatovce",
     "name": "Kemping Rybníky Opatovce",
     "city": "Opatovce",
     "country_code": "SK",
-    "address": null,
+    "address": "Rybníky Opatovce, 913 11 Opatovce, Slovensko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-opatovce"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 48.8598185,
+      "longitude": 17.9666783
+    },
+    "phone": "+421 903 951 208",
+    "url": "https://www.campingopatovce.sk/"
   },
   {
     "id": "baronka-litomerice",
@@ -312,154 +372,174 @@
     "name": "Pivnice Kufr",
     "city": "Vrchlabí",
     "country_code": "CZ",
-    "address": null,
+    "address": "Nádražní 623, 543 01 Vrchlabí, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-kufr"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.facebook.com/Pivnice-Kufr"
   },
   {
     "id": "black-road-cafe-kladno",
     "name": "Black Road Café",
     "city": "Kladno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Vodárenská 2375, 272 01 Kladno, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-blackroad"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 737 766 939",
+    "url": "https://www.blackroadcafe.cz/"
   },
   {
     "id": "laritma-as",
-    "name": "LaRitma",
+    "name": "Kulturní centrum LaRitma",
     "city": "Aš",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kostelní 43, 352 01 Aš, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-laritma"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.2261111,
+      "longitude": 12.1866667
+    },
+    "phone": "+420 776 667 410",
+    "url": "https://w.laritma.cz/"
   },
   {
     "id": "sklub-olomouc",
     "name": "Sklub",
     "city": "Olomouc",
     "country_code": "CZ",
-    "address": null,
+    "address": "17. listopadu 43, 779 00 Olomouc, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-sklub"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 777 725 226",
+    "url": "https://s-klub.cz/"
   },
   {
     "id": "narodni-dum-usti-nad-labem-usti-nad-labem",
     "name": "Národní dům Ústí nad Labem",
     "city": "Ústí nad Labem",
     "country_code": "CZ",
-    "address": null,
+    "address": "Velká Hradební 619/33, 400 01 Ústí nad Labem, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-narodak"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 727 927 570",
+    "url": "https://www.ksul.cz/"
   },
   {
     "id": "modra-vopice-praha",
-    "name": "Modrá Vopice",
+    "name": "Music Club Modrá Vopice",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "roh ulic Spojovací a K Žižkovu, 190 00 Praha 9, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-modra-vopice"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.099397,
+      "longitude": 14.493744
+    },
     "phone": null,
-    "url": null
+    "url": "https://www.modravopice.cz/"
   },
   {
     "id": "hotel-zlata-hvezda-vimperk-vimperk",
     "name": "Hotel Zlatá hvězda Vimperk",
     "city": "Vimperk",
     "country_code": "CZ",
-    "address": null,
+    "address": "1. máje 103, 385 01 Vimperk, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-zlata-hvezda"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 388 313 400",
+    "url": "https://www.hotelzlatahvezda.cz/"
   },
   {
     "id": "vagon-praha",
     "name": "Vagon",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Národní 25, 110 00 Praha 1, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2025",
+      "src-venue-vagon"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 733 737 301",
+    "url": "https://www.vagon.cz/"
   },
   {
     "id": "mestsky-spolecensky-dum-v-koline-kolin",
     "name": "Městský společenský dům v Kolíně",
     "city": "Kolín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Zámecká 109, 280 02 Kolín, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-kolin"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 731 478 419",
+    "url": "https://www.msd-kolin.cz/"
   },
   {
     "id": "zalar-bratislava",
     "name": "Žalár",
     "city": "Bratislava",
     "country_code": "SK",
-    "address": null,
+    "address": "Štefánikova 47, 811 04 Bratislava, Slovensko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-zalar"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+421 904 906 052",
+    "url": "https://www.citylife.sk/miesto/zalar"
   },
   {
     "id": "abc-klub-pardubice",
     "name": "ABC klub",
     "city": "Pardubice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Štolbova 2665, 530 02 Pardubice, Česko",
     "source_ids": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-venue-abc"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.0327222,
+      "longitude": 15.7822806
+    },
+    "phone": "+420 777 270 328",
+    "url": "https://www.abcklub.cz/"
   },
   {
     "id": "dum-osvety-rakovnik",
