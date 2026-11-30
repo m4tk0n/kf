@@ -423,3 +423,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Doplněna nová vazba Band–Event do archivu Interpunkce a zpětné vazby do profilů Interpunkce a Brünner Todesmarsch. Pro dosud neověřené identity Sarayevo a Brvdboi byly založeny pouze pracovní profily s nevyplněným původem a žánrem.
 - Přidáno místo Tunel bar, Hartigova 895/59, Praha 3, s polohou doloženou samostatným profilem místa. Akce zůstává `announced`; k datu kontroly se ještě nekonala.
 - Produkční databáze, centrální `events.json` ani SQL seed nebyly změněny. Pokračovat ověřením koncertních archivů Interpunkce a dalších CZ/SK prioritních kapel z dosavadních line-upů; hloubka větve zůstává maximálně 10 hran od Fosgenu.
+
+
+## Další koncertní vazby – Riot Chaos a The Peacemakers (30. 11. 2026)
+- Riot Chaos: doplněn Jelen Fest 2025 v Mimoni (24. 5. 2025), včetně osmi účinkujících a časového programu; Riot Chaos má doložený slot v 17:00. Doplněna také Garáž na Statku vol. 7 (Lužerady/Louny, 30. 8. 2025), kde Riot Chaos uvádí archiv spoluúčinkující německé kapely Endstation Chaos. Její seznam je neúplný, proto zůstává `named_co_performers_only`.
+- The Peacemakers: doplněn Rock fest – Růžová 2026 (20. 6. 2026), kde Bandzone uvádí kapelu a čas akce 11:00–23:45. Konkrétní místo konání nebylo pojmenováno, proto zůstává `venue_id` prázdné.
+- Přidány samostatné zdroje, pracovní místa Restaurace U JELENA a Statek Lužerady bez neověřených adres a zpětné vazby Band–Event. Ohlášené akce zůstávají `announced`, protože nebyl nalezen nezávislý report o odehrání.
+- Produkční databáze, centrální `events.json` ani SQL seed nebyly změněny.
