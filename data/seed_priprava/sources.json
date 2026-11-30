@@ -4398,5 +4398,100 @@
       "phone"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-venue-2kola-address",
+    "name": "2Koła Warszawa – adresa",
+    "url": "https://goout.net/pl/2-kola/vzlxeb/",
+    "publisher": "GoOut",
+    "source_type": "venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-kapu-linz-address",
+    "name": "KAPU Linz – oficiální adresa",
+    "url": "https://kapu.at/impressum",
+    "publisher": "KAPU",
+    "source_type": "official_venue_imprint",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-l86-address",
+    "name": "L'86 Finsterwalde – adresa",
+    "url": "https://punkimosten.wordpress.com/links/veranstaltungsorte/",
+    "publisher": "Punk im Osten",
+    "source_type": "venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-raiffeisenhof-address",
+    "name": "Dinkel Festival – umístění HIP Stage / Raiffeisenhof",
+    "url": "https://www.festivalsindeutschland.de/festival/dinkel-festival-dinkelscherben",
+    "publisher": "Festivals in Deutschland",
+    "source_type": "festival_venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-monte-paradiso-address",
+    "name": "Monte Paradiso Club Pula – adresa",
+    "url": "https://www.songkick.com/venues/1490233-monte-paradiso-club",
+    "publisher": "Songkick",
+    "source_type": "venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "past_concerts"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-ag-club-address",
+    "name": "AG Club Sarajevo – adresa",
+    "url": "https://www.sarajevonavigator.ba/en/places/ag-club-1103",
+    "publisher": "Sarajevo Navigator",
+    "source_type": "venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "phone"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-smer77-official",
+    "name": "Smer Klub 77 Žilina – oficiální kontakt a adresa",
+    "url": "https://www.smer77.sk/kontakt/",
+    "publisher": "Smer Klub 77",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "coordinates",
+      "phone"
+    ],
+    "status": "verified"
   }
 ]

@@ -13,15 +13,7 @@ Všechny katalogové návrhy akcí, kapel, míst a turné jsou ve stavu `pending
 
 ## SQL seed do databázové fronty
 
-Při čisté instalaci se připravené záznamy vloží do tabulky `pending` soubory v `install/sql/seed/`:
-
-- `70_seed_pending_events.sql` – 1,331 akcí
-- `71_seed_pending_bands.sql` – 135 kapel
-- `72_seed_pending_venues.sql` – 72 míst
-- `73_seed_pending_sources.sql` – 302 zdrojů
-- `74_seed_pending_tours.sql` – 18 turné
-
-Plný původní záznam je uložen v `pending.payload`; návrhy se nevkládají do katalogových tabulek. SQL soubory se spouštějí pouze při instalaci / opětovném spuštění instalátoru, nikoli běžným FTP deployem.
+Při čisté instalaci se připravené záznamy vloží do tabulky `pending` soubory v `install/sql/seed/`. Plný původní záznam je uložen v `pending.payload`; návrhy se nevkládají do katalogových tabulek. SQL soubory se spouštějí pouze při instalaci / opětovném spuštění instalátoru, nikoli běžným FTP deployem.
 
 ## Propojení
 
@@ -29,13 +21,12 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,331 akcí, 135 kapel, 72 míst, 18 turné a 302 zdrojů.
-- Všechna ID i existující vazby procházejí kontrolou integrity.
-- 1,166 akcí je bez přiřazeného místa.
-- U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
-- Doplněny čtyři chybějící akce z archivu NEŽFALEŠ: Brno 28. 11., Bezno 16. 10., Trutnov 19. 9. a Bučovice 31. 7. Opravena i vazba na existující akci v Praze 22. 5.
-- Doplněny profily SUPERTESLA, DERATIZÉŘI, TŘI SESTRY a G.O.C.
-- U nové Melodky na Střeláku je vedena samostatná fyzická lokace Pisárecká 525/7a; starší adresy se neslučují do jednoho místa.
+- 1,331 akcí, 135 kapel, 71 míst, 18 turné a 309 zdrojů.
+- 69 z 71 míst má ověřenou adresu; bez adresy zůstávají: kolaj-22-poprad, underground-club-eggenthal.
+- Smer Klub a Smer Klub 77 v Žilině byly sjednoceny na jeden fyzický záznam; starší a novější akce tak odkazují na stejné místo.
+- Další ověřovací vlna doplnila adresy pro 2Koła, KAPU, L'86, Raiffeisenhof/HIP Stage, Monte Paradiso Club a AG Club.
+- Koľaj 22 Poprad a Underground Club Eggenthal zůstávají bez adresy, protože přesnou lokaci nelze spolehlivě doložit.
+- Všechny existující vazby na akce, kapely, místa, zdroje a turné procházejí kontrolou integrity.
 
 ## Cena, plakát a logo
 

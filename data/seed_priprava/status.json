@@ -75,15 +75,17 @@
     "2026-11-30: doplněny dvě další zastávky oficiálně uvedené na koncertním kalendáři VISION DAYS: 27. 11. Rakovník (Dům osvěty, Driák) a 28. 11. Karlovy Vary (Klub Máčko, ADHD Helmut). Turné Ať je na co vzpomínat 2026 nyní zahrnuje všech sedm doložených zastávek 27. 11.–19. 12.; samostatná akce VISION DAYS & Volant v Košicích 5. 12. zůstává mimo turné.",
     "2026-11-30: doplněna kapela ADHD Helmut podle vlastního profilu Bandzone (punk, Hájek, vznik 2017) a dvě místa s doloženými adresami: Dům osvěty Rakovník a Klub Máčko Karlovy Vary.",
     "2026-11-30: kontrola oficiálního archivu NEŽFALEŠ odhalila čtyři chybějící koncerty 2026: 28. 11. Brno (Melodka na Střeláku), 16. 10. Bezno (MACHI 50), 19. 9. Trutnov (Otevřené hospody) a 31. 7. Bučovice (Tři sestry Open air Tour). Doplněny také chybějící vazba NEŽFALEŠ na existující akci 22. 5. Praha.",
-    "2026-11-30: doplněny profily SUPERTESLA, DERATIZÉŘI, TŘI SESTRY a G.O.C.; u Melodky na Střeláku je evidována nová fyzická adresa odděleně od staršího prostoru."
+    "2026-11-30: doplněny profily SUPERTESLA, DERATIZÉŘI, TŘI SESTRY a G.O.C.; u Melodky na Střeláku je evidována nová fyzická adresa odděleně od staršího prostoru.",
+    "2026-11-30: další vlna ověřování adres doplnila 6 míst: 2Koła (Warszawa), KAPU (Linz), L'86 (Finsterwalde), Raiffeisenhof/HIP Stage (Dinkelscherben), Monte Paradiso Club (Pula) a AG Club (Sarajevo).",
+    "2026-11-30: záznam Smer Klub v Žilině z koncertu The Fialky 22. 3. 2025 byl sjednocen s týmž fyzickým místem Smer Klub 77; adresa a kontakty jsou doloženy oficiálním webem. Koľaj 22 Poprad a Underground Club Eggenthal zůstávají bez adresy, protože se nepodařilo spolehlivě ověřit přesnou lokaci."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 1331,
       "bands": 135,
-      "venues": 72,
-      "sources": 302,
+      "venues": 71,
+      "sources": 309,
       "tours": 18
     },
     "allPending": true,
@@ -108,14 +110,19 @@
       "counts": {
         "events": 1331,
         "bands": 135,
-        "venues": 72,
-        "sources": 302,
+        "venues": 71,
+        "sources": 309,
         "tours": 18
       },
-      "total": 1858,
+      "total": 1864,
       "allPending": true,
       "payloadColumn": "pending.payload",
       "importMode": "installer_seed_only"
-    }
+    },
+    "venues_with_address": 69,
+    "venues_without_address": [
+      "kolaj-22-poprad",
+      "underground-club-eggenthal"
+    ]
   }
 }

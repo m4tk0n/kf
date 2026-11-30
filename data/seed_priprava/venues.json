@@ -331,13 +331,14 @@
     "name": "2Koła",
     "city": "Warszawa",
     "country_code": "PL",
-    "address": null,
+    "address": "ul. Tunelowa 2b, Warszawa, Polska",
     "coordinates": null,
     "source_ids": [
       "src-fialky-played-2025",
-      "src-punkowastrona-2025-05"
+      "src-punkowastrona-2025-05",
+      "src-venue-2kola-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_event_source",
+    "verification": "address_confirmed_by_venue_listing",
     "event_ids": [
       "fialky-2025-warsaw-05-16"
     ],
@@ -414,12 +415,13 @@
     "name": "Raiffeisenhof – HIP Stage",
     "city": "Dinkelscherben",
     "country_code": "DE",
-    "address": null,
+    "address": "Augsburger Straße 4–6, 86424 Dinkelscherben, Německo",
     "coordinates": null,
     "source_ids": [
-      "src-dinkel-2025"
+      "src-dinkel-2025",
+      "src-venue-raiffeisenhof-address"
     ],
-    "verification": "venue_name_and_city_confirmed_by_event_source",
+    "verification": "festival_site_address_confirmed",
     "event_ids": [
       "minority-2025-dinkelscherben-07-25"
     ],
@@ -456,12 +458,13 @@
     "name": "L'86",
     "city": "Finsterwalde",
     "country_code": "DE",
-    "address": null,
+    "address": "Oskar-Kjellberg-Straße 28, Finsterwalde, Německo",
     "coordinates": null,
     "source_ids": [
-      "src-fialky-played-2025"
+      "src-fialky-played-2025",
+      "src-venue-l86-address"
     ],
-    "verification": "venue_name_and_city_listed_in_official_band_archive",
+    "verification": "address_confirmed_by_regional_venue_directory",
     "event_ids": [
       "fialky-2025-finsterwalde-03-07"
     ],
@@ -514,25 +517,6 @@
     "url": null
   },
   {
-    "id": "smer-klub-zilina",
-    "name": "Smer Klub",
-    "city": "Žilina",
-    "country_code": "SK",
-    "address": null,
-    "coordinates": null,
-    "source_ids": [
-      "src-fialky-played-2025"
-    ],
-    "verification": "venue_name_and_city_listed_in_official_band_archive",
-    "event_ids": [
-      "fialky-2025-zilina-03-22"
-    ],
-    "status": "pending",
-    "gps": null,
-    "phone": null,
-    "url": null
-  },
-  {
     "id": "the-rock-bottom-falkirk",
     "name": "The Rock Bottom",
     "city": "Falkirk",
@@ -557,12 +541,13 @@
     "name": "KAPU",
     "city": "Linz",
     "country_code": "AT",
-    "address": null,
+    "address": "Kapuzinerstraße 36, 4020 Linz, Rakousko",
     "coordinates": null,
     "source_ids": [
-      "src-blankout-balkan-2024"
+      "src-blankout-balkan-2024",
+      "src-venue-kapu-linz-address"
     ],
-    "verification": "venue_and_city_listed_in_official_tour_announcement",
+    "verification": "official_address_confirmed",
     "event_ids": [
       "blankout-balkan-2024-linz"
     ],
@@ -599,12 +584,13 @@
     "name": "Monte Paradiso",
     "city": "Pula",
     "country_code": "HR",
-    "address": null,
+    "address": "Gajeva ulica 3, 52100 Pula, Chorvatsko",
     "coordinates": null,
     "source_ids": [
-      "src-blankout-balkan-2024"
+      "src-blankout-balkan-2024",
+      "src-venue-monte-paradiso-address"
     ],
-    "verification": "venue_and_city_listed_in_official_tour_announcement",
+    "verification": "address_confirmed_by_concert_venue_listing",
     "event_ids": [
       "blankout-balkan-2024-pula"
     ],
@@ -637,12 +623,13 @@
     "name": "AG Club",
     "city": "Sarajevo",
     "country_code": "BA",
-    "address": null,
+    "address": "Patriotske lige 30, Sarajevo, Bosna a Hercegovina",
     "coordinates": null,
     "source_ids": [
-      "src-blankout-balkan-2024"
+      "src-blankout-balkan-2024",
+      "src-venue-ag-club-address"
     ],
-    "verification": "venue_and_city_listed_in_official_tour_announcement",
+    "verification": "address_confirmed_by_local_venue_directory",
     "event_ids": [
       "blankout-balkan-2024-sarajevo"
     ],
@@ -766,13 +753,15 @@
     "source_ids": [
       "src-punkaci-darkzin-archive",
       "src-venue-smer77-address",
-      "src-driak-event-zilina-dec"
+      "src-driak-event-zilina-dec",
+      "src-venue-smer77-official"
     ],
     "verification": "address_and_coordinates_confirmed",
     "event_ids": [
       "punkaci-detom-winter-2025",
       "punkaci-detom-winter-2026",
-      "vision-days-2026-12-04-zilina"
+      "vision-days-2026-12-04-zilina",
+      "fialky-2025-zilina-03-22"
     ],
     "status": "pending",
     "gps": null,
