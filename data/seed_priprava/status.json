@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 249,
-    "events": 152,
-    "venues": 99,
-    "sources": 333,
+    "bands": 254,
+    "events": 157,
+    "venues": 103,
+    "sources": 339,
     "tours": 4
   },
   "open_tasks": [
@@ -299,6 +299,12 @@
       "type": "recursive_network_checkpoint",
       "status": "doing",
       "description": "Volant 2026: doplněny profily Dukla Vozovna (CZ, Pardubice, punk, vznik 1999) a Žádnej Stres (CZ, Třemošnice, ska-punk, vznik 2005), minimální profil MIMO ponechán unclassified kvůli neověřené identitě. Propojit jejich další koncerty a festivaly, rozšiřovat line-upy a místa až do hloubky 10 hran; nezačínat koncertní historii MIMO bez ověření identity."
+    },
+    {
+      "id": "VOLANT-2026-DEPTH-3-DUKLA-ARCHIVE",
+      "type": "recursive_network_checkpoint",
+      "status": "doing",
+      "description": "Větev Volant → Dukla Vozovna rozšířena na pět dalších akcí říjen–listopad 2026: Žďárná, Blackout/Jindřichův Hradec, Praha/Vagon, Petráveč a Vysoké Mýto. Doplněny celé doložené line-upy, 4 nová místa a 5 minimálních profilů účinkujících. Další krok: prohledat koncertní historii nově objevených prioritních CZ/SK kapel, doplnit profily a místa, pokračovat do hloubky 10 hran."
     }
   ]
 }
