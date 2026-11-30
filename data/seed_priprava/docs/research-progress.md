@@ -415,3 +415,12 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
   - 2026: podzimní plán s Nežfaleš, Jet8 a dalšími uvádí 12 dat/míst, line-up se mění podle zastávky; evidovat samostatné akce, nikoli automaticky jednu tour.
   - 2026: článek z 28. 10. výslovně používá název „Turné s Nežfaleš“ a potvrzuje 6. 11. Znojmo Gogo a 7. 11. Praha Rock Café (+ Supertesla). Ověřit, zda je to pokračování širší podzimní série.
 - Další krok: projít všechny detaily ročníků 2024 a 2026, doplnit chybějící eventy a venue, následně 2019–2021 (včetně doloženého turné s The Fialky v roce 2019 a náhradních termínů 2021) a ročníky 2008–2018. U každé akce vytěžit všechny kapely a ověřit historické názvy/adresy míst. Produkční import zakázán.
+
+
+### Doplnění Houba – jarní koncerty 2026
+
+- Z oficiálních detailů koncertů byly nově založeny samostatné eventy: 20. 3. Klatovy – Falcon klub; 21. 3. Brno – První patro; 10. 4. České Budějovice – mcFABRIKA; 11. 4. Ostrava – Barrák; 17. 4. Odolena Voda – KD; 24. 4. Uherské Hradiště – Mír; 25. 4. Praha – Číro fest / Modrá Vopice.
+- 18. 4. Nová Role již existovalo jako event a bylo doplněno o zdroj oficiálního oznámení Houby.
+- Založeny dvě nové venue: Falcon klub Klatovy a KD Odolena Voda. Adresy nebyly dohledány a zůstávají null. U Odolena Voda je rozpor: koncertní detail uvádí KD, starší souhrnný článek Santa; vyžaduje kontrolu.
+- Každá nová zastávka má samostatný source z oficiální detailní stránky a odkaz na společný jarní přehled. Účasti jsou `listed`, event_status `unknown`, line-up `partial`.
+- Série s Vision Days není vložena do `tour.json`, protože oficiální zdroj ji označuje jako jarní koncerty, nikoli výslovně jako pojmenované turné.
