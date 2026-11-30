@@ -412,5 +412,143 @@
     ],
     "notes": "Świdnicki Ośrodek Kultury uvádí vznik v roce 1995 ve Szczecinu, žánr streetpunk a sestavu. Oficiální YouTube kanál odkazuje na analogs.pl. Identifikace zkráceného jména Analogs v reportu s kapelou The Analogs je pravděpodobná, ale pracovní.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-thetrousers",
+    "name": "The Trousers",
+    "name_normalized": "thetrousers",
+    "country": "HU",
+    "country_code": "HU",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.8,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-cestujuci-punk-island-bratislava-2026",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "country",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Maďarská kapela uvedená v programu Cestujúci Punk Island vol. 2 v Bratislavě 18. 12. 2026. Samostatná biografie a žánr zatím nebyly ověřeny."
+  },
+  {
+    "type": "band",
+    "key": "band-hrubydomaciprodukt",
+    "name": "Hrubý domácí produkt",
+    "name_normalized": "hrubydomaciprodukt",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Punkrocková formace známá také pod zkratkou HDP. Ve veřejném profilu jsou uvedeni Ivan Mihok, Miloš Železňák, Jakub Čizmazia a Jozef Ragan.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "HDP"
+    ],
+    "formed": null,
+    "members": [
+      {
+        "name": "Ivan Mihok",
+        "role": "zpěv, kytara",
+        "period": null
+      },
+      {
+        "name": "Miloš Železňák",
+        "role": "kytara",
+        "period": null
+      },
+      {
+        "name": "Jakub Čizmazia",
+        "role": "baskytara, zpěv",
+        "period": null
+      },
+      {
+        "name": "Jozef Ragan",
+        "role": "bicí",
+        "period": null
+      }
+    ],
+    "classification": "unclassified",
+    "confidence": 0.9,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hruby-domaci-produkt-goout",
+        "role": "music_profile",
+        "supports": [
+          "name",
+          "genre",
+          "aliases",
+          "members"
+        ]
+      },
+      {
+        "key": "source-cestujuci-punk-island-bratislava-2026",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Profil GoOut potvrzuje punkrockový žánr, zkratku HDP a uvedenou sestavu. Země, město a rok vzniku zatím nebyly spolehlivě ověřeny."
   }
 ]
