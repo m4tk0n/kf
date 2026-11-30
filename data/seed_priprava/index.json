@@ -6,15 +6,32 @@
     "band-sas": "band_sa.json",
     "band-tbn": "band_tb.json",
     "band-ee": "band_ee.json",
-    "band-stamp-out-system": "band_st.json"
+    "band-stamp-out-system": "band_st.json",
+    "band-vision-days": "band_vi.json",
+    "band-nyrananka": "band_ny.json",
+    "band-inseminacni-stanice": "band_in.json",
+    "band-einhorn-krieger": "band_ei.json",
+    "band-bulac": "band_bu.json",
+    "band-drtimosaz": "band_dr.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
-    "event-vyvrhell-fest-2026-02-07-plzen": "event_2026_vy.json"
+    "event-vyvrhell-fest-2026-02-07-plzen": "event_2026_vy.json",
+    "event-ee-vision-days-2026-02-06-jindrichuv-hradec": "event_2026_ee.json",
+    "event-ee-vision-days-2026-02-13-litomerice": "event_2026_ee.json",
+    "event-den-horniku-na-lazarce-2026-08-29-nyrany": "event_2026_de.json",
+    "event-vyvrhells-v-parlaci-2026-09-12-plzen": "event_2026_vy.json",
+    "event-sas-tbn-2026-02-20-stribro": "event_2026_sa.json",
+    "event-bulac-drtimosaz-sas-tbn-2026-03-21-plzen": "event_2026_bu.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
-    "venue-hospoda-pod-kopcem-plzen": "venue_ho.json"
+    "venue-hospoda-pod-kopcem-plzen": "venue_ho.json",
+    "venue-lucky-pery-jindrichuv-hradec": "venue_lu.json",
+    "venue-baronka-litomerice": "venue_ba.json",
+    "venue-hospoda-na-lazarce-nyrany": "venue_na.json",
+    "venue-parlament-club-plzen": "venue_pa.json",
+    "venue-restaurace-peronka-stribro": "venue_pe.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -28,6 +45,26 @@
     "source-lucerna-event-2026-01-22": "source_lu.json",
     "source-tbn-plzenskahudba-profile": "source_tb.json",
     "source-volant-archive-2026": "source_vo.json",
-    "source-vyvrhell-report-2026-02-07": "source_vy.json"
+    "source-vyvrhell-report-2026-02-07": "source_vy.json",
+    "source-ee-official-concert-calendar-2026": "source_ee.json",
+    "source-ee-bandzone-archive-2026": "source_ee.json",
+    "source-ee-visiondays-jh-bandzone-event": "source_ee.json",
+    "source-ee-visiondays-litomerice-darkzin-event": "source_ee.json",
+    "source-lucky-pery-bandzone-profile": "source_lu.json",
+    "source-lucky-pery-darkzin-profile": "source_lu.json",
+    "source-baronka-darkzin-profile": "source_ba.json",
+    "source-den-horniku-vikendo-event": "source_de.json",
+    "source-na-lazarce-firmycz-profile": "source_na.json",
+    "source-sas-parlac-bandzone-announcement": "source_pa.json",
+    "source-parlament-club-goout-profile": "source_pa.json",
+    "source-peronka-infocentrum-profile": "source_pe.json",
+    "source-bulac-plzenskahudba-profile": "source_bu.json",
+    "source-drtimosaz-bandzone-profile": "source_dr.json",
+    "source-vision-days-bandzone-profile": "source_vi.json",
+    "source-inseminacni-bandzone-profile": "source_in.json",
+    "source-nyrananka-official-profile": "source_ny.json",
+    "source-nyrananka-history": "source_ny.json",
+    "source-sas-official-website": "source_sa.json",
+    "source-stamp-out-system-bandzone-profile": "source_st.json"
   }
 }

@@ -1,0 +1,184 @@
+[
+  {
+    "type": "event",
+    "key": "event-ee-vision-days-2026-02-06-jindrichuv-hradec",
+    "name": "E!E & Vision Days - Jindřichův Hradec 2026",
+    "name_normalized": "eevisiondaysjindrichuvhradec2026",
+    "event_type": "concert",
+    "date_from": "2026-02-06",
+    "date_to": "2026-02-06",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jindřichův Hradec",
+    "venue_key": "venue-lucky-pery-jindrichuv-hradec",
+    "venue": "Lucky Pery",
+    "address": null,
+    "postal_code": null,
+    "description": "Společný koncert E!E a Vision Days v klubu Lucky Pery.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-ee-official-concert-calendar-2026",
+          "source-ee-visiondays-jh-bandzone-event",
+          "source-ee-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-ee-visiondays-jh-bandzone-event",
+          "source-ee-official-concert-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-ee-visiondays-jh-bandzone-event",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-ee-official-concert-calendar-2026",
+        "role": "official_band_calendar",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-ee-bandzone-archive-2026",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "band_calendar_and_event_detail",
+    "checked_at": "2026-12-01",
+    "notes": "Adresa Lucky Pery je sporná; do eventu se nekopíruje neověřená adresa."
+  },
+  {
+    "type": "event",
+    "key": "event-ee-vision-days-2026-02-13-litomerice",
+    "name": "E!E & Vision Days - Litoměřice 2026",
+    "name_normalized": "eevisiondayslitomerice2026",
+    "event_type": "concert",
+    "date_from": "2026-02-13",
+    "date_to": "2026-02-13",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Litoměřice",
+    "venue_key": "venue-baronka-litomerice",
+    "venue": "Baronka",
+    "address": "Lidická 72/14, Litoměřice",
+    "postal_code": null,
+    "description": "Společný koncert E!E a Vision Days v Baronce; termín byl přesunut z 12. na 13. února 2026.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-ee-official-concert-calendar-2026",
+          "source-ee-visiondays-litomerice-darkzin-event"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-ee-visiondays-litomerice-darkzin-event",
+          "source-ee-official-concert-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-ee-visiondays-litomerice-darkzin-event",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "address",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-ee-official-concert-calendar-2026",
+        "role": "official_band_calendar",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-baronka-darkzin-profile",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "checked_at": "2026-12-01",
+    "notes": "Darkzin výslovně uvádí přesun z 12. 2. na 13. 2.; seed používá opravené datum."
+  }
+]

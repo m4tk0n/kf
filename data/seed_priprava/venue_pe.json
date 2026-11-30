@@ -1,0 +1,58 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-restaurace-peronka-stribro",
+    "name": "Restaurace Peronka",
+    "name_normalized": "restauraceperonka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Stříbro",
+    "address": "Nádražní 1380, 349 01 Stříbro",
+    "postal_code": "34901",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420775935298",
+    "email": "LenkaFaloutova01@gmail.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Restaurace a nádražní občerstvení ve Stříbře.",
+    "operator": null,
+    "venue_type": "restaurant",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-peronka-infocentrum-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "phone",
+          "email"
+        ]
+      },
+      {
+        "key": "source-tbn-plzenskahudba-profile",
+        "role": "event_venue_source",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": null
+  }
+]

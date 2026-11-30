@@ -1,0 +1,60 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-baronka-litomerice",
+    "name": "Baronka",
+    "name_normalized": "baronka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Litoměřice",
+    "address": "Lidická 72/14",
+    "postal_code": null,
+    "latitude": 50.53591,
+    "longitude": 14.130479,
+    "website": "https://www.baronkaclub.cz/",
+    "website_domain": "baronkaclub.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Litoměřicích.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-baronka-darkzin-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "latitude",
+          "longitude",
+          "capacity"
+        ]
+      },
+      {
+        "key": "source-ee-visiondays-litomerice-darkzin-event",
+        "role": "event_venue_source",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": null
+  }
+]

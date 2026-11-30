@@ -54,5 +54,70 @@
     ],
     "verification_level": "address_verified",
     "notes": "Oficiální stránka uvádí adresu Vodičkova 36; detail koncertu Bandzone ji rozepisuje jako Vodičkova 704/36."
+  },
+  {
+    "type": "venue",
+    "key": "venue-lucky-pery-jindrichuv-hradec",
+    "name": "Lucky Pery",
+    "name_normalized": "luckypery",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jindřichův Hradec",
+    "address": null,
+    "postal_code": null,
+    "latitude": 49.1537985,
+    "longitude": 14.9975952,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Jindřichově Hradci s koncertním programem.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.93,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-lucky-pery-bandzone-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "capacity"
+        ]
+      },
+      {
+        "key": "source-lucky-pery-darkzin-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude",
+          "capacity"
+        ]
+      },
+      {
+        "key": "source-ee-visiondays-jh-bandzone-event",
+        "role": "event_venue_source",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "identity_verified_address_conflict",
+    "notes": "Bandzone uvádí Rezkova 256, zatímco Darkzin a GoOut uvádějí 9. května 256/II. Adresa proto zůstává null."
   }
 ]

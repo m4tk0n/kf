@@ -1,0 +1,64 @@
+[
+  {
+    "type": "band",
+    "key": "band-drtimosaz",
+    "name": "Drtimosaz",
+    "name_normalized": "drtimosaz",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "rock-punk"
+    ],
+    "genre": "rock-punk",
+    "genre_id": null,
+    "description": "Rock-punková kapela z Plzně, založená v lednu 2004.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/drtimosaz",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "2004",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.96,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-drtimosaz-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-bulac-plzenskahudba-profile",
+        "role": "event_archive",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

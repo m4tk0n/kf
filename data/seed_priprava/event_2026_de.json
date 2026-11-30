@@ -1,0 +1,104 @@
+[
+  {
+    "type": "event",
+    "key": "event-den-horniku-na-lazarce-2026-08-29-nyrany",
+    "name": "DEN HORNÍKŮ na Lazarce",
+    "name_normalized": "denhornikunalazarce",
+    "event_type": "festival",
+    "date_from": "2026-08-29",
+    "date_to": "2026-08-29",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nýřany",
+    "venue_key": "venue-hospoda-na-lazarce-nyrany",
+    "venue": "Hospoda Na Lazarce",
+    "address": "Revoluční 811, 330 23 Nýřany",
+    "postal_code": null,
+    "description": "Celodenní program od 12:00; Nýřaňanka od 15:00 a S.A.S. s T.B.N. přibližně od 18:00. Akce byla spojena s benefiční sbírkou.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-nyrananka",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "15:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-den-horniku-vikendo-event",
+          "source-nyrananka-official-profile"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": "18:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-den-horniku-vikendo-event",
+          "source-sas-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-tbn",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": "18:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-den-horniku-vikendo-event",
+          "source-tbn-plzenskahudba-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-den-horniku-vikendo-event",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "bands",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-sas-bandzone-profile",
+        "role": "event_report",
+        "supports": [
+          "event_status",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-na-lazarce-firmycz-profile",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_program_and_performer_report",
+    "checked_at": "2026-12-01",
+    "notes": "PlzeňskéKapely uvádí začátek koncertního programu v 15:00; Vikendo rozlišuje celodenní akci od hudebních vystoupení."
+  }
+]

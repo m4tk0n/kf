@@ -1,0 +1,122 @@
+[
+  {
+    "type": "event",
+    "key": "event-bulac-drtimosaz-sas-tbn-2026-03-21-plzen",
+    "name": "Bulač, Drtimosaz, S.A.S., T.B.N.",
+    "name_normalized": "bulacdrtimosazsastbn",
+    "event_type": "concert",
+    "date_from": "2026-03-21",
+    "date_to": "2026-03-21",
+    "time_start": "19:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň-Božkov",
+    "venue_key": "venue-hospoda-pod-kopcem-plzen",
+    "venue": "Hospoda Pod Kopcem",
+    "address": "Božkovské náměstí 101/18, Plzeň",
+    "postal_code": null,
+    "description": "Koncert kapel Bulač, Drtimosaz, S.A.S. a T.B.N. v prostoru Pod kopcem.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bulac",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bulac-plzenskahudba-profile",
+          "source-tbn-plzenskahudba-profile"
+        ]
+      },
+      {
+        "band_key": "band-drtimosaz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-drtimosaz-bandzone-profile",
+          "source-tbn-plzenskahudba-profile"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-tbn-plzenskahudba-profile"
+        ]
+      },
+      {
+        "band_key": "band-tbn",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-tbn-plzenskahudba-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-tbn-plzenskahudba-profile",
+        "role": "artist_concert_archive",
+        "supports": [
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-bulac-plzenskahudba-profile",
+        "role": "band_profile",
+        "supports": [
+          "bands",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-drtimosaz-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "bands",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-hospoda-pod-kopcem-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "artist_archive_and_band_profiles",
+    "checked_at": "2026-12-01",
+    "notes": null
+  }
+]

@@ -1,0 +1,574 @@
+# K&F – živý stav a deník rekurzivního výzkumu
+
+> **Tento soubor je povinný bod obnovení práce.** Zapisuje se sem, co se právě zkoumá, jaké dotazy a zdroje se používají, co už bylo ověřeno, co bylo skutečně uloženo a jaký je přesný další krok. Při výpadku spojení se pokračuje podle posledního uloženého checkpointu, nikoli podle paměti konverzace.
+
+**Pravidlo:** žádný nově ověřený údaj, zdroj ani vazba nesmí zůstat pouze v konverzaci nebo v dočasných poznámkách. Nejdříve se uloží do seed JSON souboru a indexu, současně se aktualizuje tento checkpoint; až potom se pokračuje dalším hledáním.
+
+---
+
+## 1. Aktuální checkpoint
+
+| Položka | Stav |
+|---|---|
+| Aktualizováno | 2026-12-01 |
+| Repozitář / větev | `m4tk0n/kf` / `main` |
+| Aktivní výzkumná větev | **Rekurzivní síť 2026 – Volant, Punk Floid, Dukla Vozovna, S.A.S., T.B.N., E!E a Stamp Out System.** |
+| Stav právě probíhajícího hledání | **Dokončeny další 3 hrany od S.A.S., T.B.N., E!E a Stamp Out System. Přidáno 6 eventů, 6 kapel, 5 venue a 20 zdrojů.** |
+| Aktuální počty v katalogu | 13 kapel, 8 eventů, 7 venue, 32 zdrojů. |
+| Priorita | Pokračovat od nově objevených prioritních kapel na hloubku 4 a dále; prohledat koncertní archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System. |
+| Další krok | Rozšířit archiv E!E a S.A.S. po dalších akcích 2026; u každé akce ověřit úplný program, venue a skutečné odehrání. |
+| Produkční import | Zakázán. |
+
+### Důležitá poznámka k obnovení
+
+Aktuální katalog je po resetu JSON znovu vytvářen přímo v `data/seed_priprava/`; historické checkpointy níže jsou pouze výzkumný deník a jejich staré počty nejsou aktuálním stavem katalogu. Za aktuální počet a vazby se považuje pouze `index.json` a příslušné JSON záznamy.
+
+### Právě prohledávám
+
+- **Výchozí kapely:** S.A.S., T.B.N., E!E a Stamp Out System.
+- **Dokončené tříhranné cesty:**
+  - S.A.S. → Den horníků na Lazarce → T.B.N. → VYVRHELLS V PARLÁČI.
+  - T.B.N. → Den horníků na Lazarce → S.A.S. → VYVRHELLS V PARLÁČI.
+  - E!E → E!E & Vision Days v Jindřichově Hradci → Vision Days → E!E & Vision Days v Litoměřicích.
+  - Stamp Out System → Vyvrhell Fest 7. 2. → S.A.S. → Den horníků na Lazarce.
+- **Nové kapely:** Vision Days, Nýřaňanka, Inseminační stanice, Einhorn Krieger, Bulač a Drtimosaz.
+- **Nová místa:** Lucky Pery, Baronka, Hospoda Na Lazarce, Parlament Club a Restaurace Peronka.
+- **Nevyřešené rozpory:** Lucky Pery – rozdílné adresy Rezkova 256 a 9. května 256/II; VYVRHELLS V PARLÁČI – oznámený začátek 19:00 proti výpisu Bandzone 20:00.
+- **Neověřené skutečné odehrání:** E!E & Vision Days 6. 2. a 13. 2.; VYVRHELLS V PARLÁČI 12. 9.
+- **Další kandidáti:** další koncerty E!E z oficiálního kalendáře; další koncerty S.A.S. a T.B.N. z archivů; koncertní historie nově objevených prioritních kapel.
+- **Produkční import:** zakázán.
+
+---
+
+## 2. Rozsah a pravidla historické větve Punk Island (archivní úkol)
+
+- Festival: slovenský Punk Island v Dobrohošti.
+- Historický rozsah: ročníky 2002 až 2008 včetně.
+- Ověřovat jednotlivé účasti českých a slovenských kapel samostatně.
+- Každá účast musí mít přímé URL ke konkrétní stránce, archivu, dobovému fanzinu, plakátu nebo jinému dohledatelnému důkazu.
+- Přednost mají archivy samotných kapel a dobové fanziny; souhrnné festivalové line-upy nemusí být úplné.
+- U každého nálezu evidovat rok, datum/den (pokud je doložen), název kapely, ověřenou identitu, zdrojovou URL a přesně co zdroj dokládá.
+- Při rozporu zdrojů zachovat obě doložené varianty a označit konflikt. Nevybírat jednu variantu bez důkazu.
+- Nedělat duplicitní eventy, kapely, venue ani zdroje. Před vytvořením záznamu kontrolovat existující katalog a `index.json`.
+- Po dokončení této festivalové větve pokračovat koncertní historií českých a slovenských prioritních kapel podle obecné metodiky, včetně rekurzivní hloubky až 10 hran.
+
+---
+
+## 3. Historicky známé výsledky – nutno znovu ověřit proti zdrojům
+
+Následující body pocházejí z předchozího výzkumného checkpointu. Protože původní JSON archivy byly odstraněny při resetu, považují se za **historické poznámky k obnovení**, ne za aktuálně uložená a znovu ověřená data.
+
+### 3.1 Ročníky a dříve prohledané prameny
+
+| Ročník | Dříve prohledaný pramen / poznámka | Stav při obnovení |
+|---|---|---|
+| 2002 | Archiv ZÓNA A; festival byl spojován se založením Jury/Konflikt | Znovu dohledat přímou URL a ověřit line-up |
+| 2003 | Archiv Totální nasazení | Znovu dohledat přímou URL a ověřit účasti |
+| 2004 | Metalopolis | Znovu dohledat přímou URL a ověřit program |
+| 2005 | PUNKGEN a Punk Portál; dříve zjištěny rozpory v rozdělení kapel po dnech | Zachovat a doložit obě varianty, dokud nebude rozpor vyřešen |
+| 2006 | Podrobnější program; dříve dohledávána také ZÓNA A vol. 5 | Znovu ověřit přesné datum, účasti a přímé zdroje |
+| 2007 | Podrobnější program; ZÓNA A vol. 6 | Znovu ověřit data a jednotlivé účasti |
+| 2008 | PUNKGEN a Cicušky | Znovu dohledat přímé URL a ověřit program |
+
+### 3.2 Konkrétní historické poznámky k ověření
+
+- Festival měl vzniknout v roce 2002 ve spojení s Jury/Konflikt.
+- Organizaci měl od pátého ročníku (2006) převzít subjekt DUNA.
+- Účast Konfliktu byla dříve doložena pro roky 2005, 2006, 2007 a 2008.
+- Dřívější poznámka uvádí ZÓNA A vol. 5 – 21. 7. 2006, Dobrohošť.
+- Dřívější poznámka uvádí ZÓNA A vol. 6 – 20.–21. 7. 2007; zmiňovány kapely Konflikt, Menace a Sham 69.
+- Dříve se objevilo také tvrzení o účasti ZÓNA A dne 30. 6. 2006. Je v potenciálním rozporu s jinou poznámkou o ročníku/koncertu 21. 7. 2006; neslučovat ani neopravovat bez přímých důkazů.
+
+### 3.3 Historický stav profilů
+
+Předchozí checkpoint uváděl 133 propojených profilů kapel, z nichž 59 mělo úplný profil. Samostatný navazující úkol uváděl 99 nově nalezených účinkujících k ověření identity a původu; tento rozsah je nutné znovu spočítat proti obnovenému katalogu a deduplikovat, nejde o potvrzení 99 nových záznamů v aktuálním katalogu. V tehdejším souboru chybělo:
+- země původu u 46 profilů;
+- žánr u 67 profilů;
+- město u 72 profilů;
+- URL profilu u 70 profilů.
+
+Tato čísla jsou pouze orientační, protože příslušné staré soubory byly odstraněny. Po obnovení katalogu se musí skutečné počty spočítat znovu. Historický další úkol byl: ověřovat identitu a původ 99 nově nalezených účinkujících, doplnit město, žánr a oficiální URL neúplných kapel a následně rozšiřovat jejich koncertní historii.
+
+### 3.4 Místo konání
+
+Přesná adresa a GPS festivalového areálu Dobrohošť nebyly v předchozím checkpointu spolehlivě vyřešeny. Neodvozovat adresu ze středu obce ani nepřiřazovat souřadnice obce jako souřadnice areálu. Zapsat pouze po ověření konkrétního prostoru.
+
+---
+
+## 4. Povinný postup průběžného ukládání
+
+Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
+
+1. **Před hledáním:** aktualizovat níže uvedenou sekci „Právě prohledávám“ – konkrétní entita/ročník, otázka, dotaz a očekávaný výsledek.
+2. **Po otevření zdroje:** ihned zapsat přímou URL, název/typ zdroje a co může doložit. Pokud zdroj nic relevantního nedokládá, zaznamenat i tento výsledek.
+3. **Po každém potvrzeném údaji:** zapsat nebo doplnit odpovídající entitu, source a vazbu do JSON katalogu. Nevytvářet dávku neuložených výsledků.
+4. **Po každé malé ucelené jednotce práce:** aktualizovat `index.json`, tento checkpoint a commitnout změny do GitHubu. Jednotkou může být jeden ověřený zdroj, jedna kapela, jedna účast nebo jedna opravená vazba.
+5. **Před dalším hledáním:** ověřit, že předchozí zápis skutečně existuje v repozitáři a že index odkazuje na správný soubor.
+6. **Při technické chybě:** uložit chybu, URL, čas a stav `failed` nebo `needs_review`; technické selhání nikdy nevykládat jako důkaz, že údaj neexistuje.
+7. **Při přerušení spojení:** poslední commit je jediný potvrzený bod obnovení. Po návratu načíst tento soubor, index a dotčené JSON soubory; nezačínat znovu od začátku a neopakovat dokončené hledání.
+8. **Při konfliktu:** uložit obě varianty, jejich zdroje a přesný rozpor. Konflikt zůstává otevřený, dokud jej nerozhodne další důkaz nebo ruční kontrola.
+
+**Nesmí existovat neuložená hromadná dávka nálezů.** Pokud je nalezen nový záznam, uloží se ihned; nesmí se čekat na dokončení celé kapely, ročníku nebo výzkumné větve.
+
+### 4.1 Co musí obsahovat každý záznam v deníku
+
+- čas a datum;
+- identifikátor úlohy a zkoumanou entitu/ročník;
+- konkrétní otázku a použitý vyhledávací dotaz;
+- přesnou URL každého otevřeného relevantního zdroje;
+- výsledek: co zdroj potvrzuje, vyvrací nebo nedokáže rozhodnout;
+- nalezené entity a vazby včetně jejich stabilních `key`;
+- přesné JSON soubory změněné v této jednotce;
+- commit SHA, který změnu uložil;
+- nevyřešené body a přesný další krok.
+
+### 4.2 Jak zacházet s neúspěšným hledáním
+
+- Uložit dotaz, hledanou variantu, URL nebo vyhledávací stránku a důvod, proč výsledek nestačil.
+- Rozlišovat „zdroj neobsahuje hledaný údaj“, „stránka není dostupná“, „vyhledávání selhalo“ a „údaj se nepodařilo ověřit“.
+- Po technickém selhání lze zkusit archivní kopii nebo jiný typ zdroje; opakovaný pokus musí být zaznamenán.
+- Dokončená úloha znamená pouze dokončení definovaného rozsahu hledání, nikoli absolutní důkaz neexistence dalších koncertů.
+
+---
+
+## 5. Aktuálně otevřená úloha – pokračování sítě 2026
+
+| Pole | Hodnota |
+|---|---|
+| ID úlohy | `KF-2026-NETWORK-3EDGE-SAS-TBN-EE-STAMP` |
+| Typ | `band_history` + `event_lineup` + `venue_identity` + `event_verify` |
+| Cíl | Dokončit tři hrany od S.A.S., T.B.N., E!E a Stamp Out System a navázat od nově objevených prioritních kapel. |
+| Stav | `done` – tři hrany byly uloženy do seed katalogu a ověřeny. |
+| Poslední dokončená jednotka | 6 eventů, 6 nových profilů kapel, 5 nových venue a 20 nových zdrojů; index a vazby zkontrolovány. |
+| Neuložené výsledky | Žádné. |
+| Další konkrétní krok | Pokračovat od hloubky 4 přes koncertní archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System; souběžně rozšířit E!E a S.A.S. |
+| Omezení | Lucky Pery má rozpor v adrese; VYVRHELLS V PARLÁČI nemá nezávislé potvrzení odehrání. Nevybírat svévolně jednu adresu ani stav akce. |
+
+### Právě prohledávám
+
+- **Aktivní větev:** koncertní historie S.A.S., T.B.N., E!E a Stamp Out System; nově nalezené prioritní kapely se zařazují do fronty.
+- **Poslední dokončené eventy:** 20. 2. S.A.S. + T.B.N. ve Stříbře; 21. 3. Bulač, Drtimosaz, S.A.S. a T.B.N. v Plzni-Božkově; 29. 8. Den horníků na Lazarce; 12. 9. VYVRHELLS V PARLÁČI; 6. 2. a 13. 2. E!E + Vision Days.
+- **Další krok:** prohledat koncertní archivy nových kapel od roku 2026, potom rozšířit podle pravidel až do hloubky 10 hran.
+- **Produkční import:** zakázán.
+
+---
+
+## 6. Historie průběžných checkpointů
+
+Tato část je append-only. Každý nový záznam přidej na začátek nebo konec s časem, stavem a commitem. Starší položky nemaž ani nepřepisuj; opravy připoj jako nový záznam.
+
+| Datum | Jednotka / výsledek | Změněné soubory | Commit | Stav / další krok |
+|---|---|---|---|---|
+| 2026-11-30 | Obnovena první jednotka Punk Island vol. 5 (2006): 35 účinkujících, 1 festivalový event, 1 venue, 5 zdrojů. Následnou kontrolou opraveno umístění všech katalogových souborů do `data/seed_priprava/`; index má 42 položek a všechny event/source reference jsou platné. Punkgen koncertní archiv + ZÓNA A + setlist.fm podporují 21.–22. 7.; Punkgen fotoarchiv uvádí 14.–15. 7., konflikt ponechán otevřený. | `data/seed_priprava/band_*.json`, `data/seed_priprava/event_pu.json`, `data/seed_priprava/venue_fu.json`, `data/seed_priprava/source_*.json`, `data/seed_priprava/index.json`, `data/seed_priprava/status.json` | `596c0cb40d7d99b21f3a68ab8b6b168f03bfdd24` (první katalogová verze); `22b54c68861f9d6f4ffbf6aba90698e1c9749b7f` (oprava indexu); `fdc2b3bea35fa92bff0e3d956f6ac649d28b74b4` (přesun do správného adresáře a odstranění chybných kořenových souborů) | Ověřit konflikt data a skutečné účasti; pak další ročníky 2002–2008 |
+| 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | `5d635435caee3fa492e980063e526e6f16a960a0` (vytvoření checkpointu) | Obnovit existující výsledky bez plošného opakování; poté ověřit 99 účinkujících |
+
+---
+
+## 7. Kontrola při každém obnovení
+
+Po navázání práce proveď vždy v tomto pořadí:
+
+1. Načti tento soubor a zjisti poslední commit a stav úlohy.
+2. Načti `index.json` a pouze JSON soubory, na které ukazuje pro právě obnovovanou větev.
+3. Ověř, že poslední dokončená jednotka je v datech skutečně přítomna a její reference jsou platné.
+4. Zkontroluj sekci „Právě prohledávám“ a pokračuj přesně dalším uvedeným dotazem.
+5. Pokud se stav dokumentu a katalogu rozcházejí, za pravdivý považuj uložený katalog a oprav checkpoint; nikdy nevymýšlej chybějící data.
+6. Po první nové jednotce práce zapiš výsledek do katalogu, aktualizuj checkpoint a commitni. Poté pokračuj další jednotkou.
+
+**Zásada:** raději časté malé commity s ověřeným výsledkem než velká dávka, která se při ztrátě spojení ztratí.
+
+
+## Oprava úplnosti podle SQL schématu (2026-11-30)
+
+Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze minimální jméno/zemi a zdroj. To neodpovídá datovému kontraktu výzkumných tabulek. Základem jsou `seed_bands`, `seed_venues`, `seed_events`, `seed_event_bands`, `seed_sources` a `seed_source_links` v `claude/seed/sql/`, včetně migrace `003_seed_identity_verification.sql`. Před pokračováním musí být existující JSON profily doplněny na plnou sadu klíčů; následně je nutné dohledat skutečné hodnoty z oficiálních zdrojů. Samotné doplnění klíčů není tvrzením, že hodnoty už byly dohledány. Neznámé hodnoty zůstávají null/prázdná pole. SQL ani produkční data se nemění.
+
+
+| 2026-11-30 | Profil Vision Days doplněn podle SQL kontraktu: Brněnec, CZ, ska punk, vznik 1990, oficiální web, Facebook, Bandzone, Instagram, YouTube, logo PNG, e-mail a dva telefony. Připojeno 6 přímých zdrojů. | `band_vi.json`, `source_vi.json`, `index.json` | průběžně uloženo v commitech této jednotky | Další: stejným způsobem doplnit další kapely; poté místa a akce. |
+
+
+| 2026-11-30 | Konflikt: ověřen profil podle oficiálního webu, agentury ROCK’n’GO, oficiálního YouTube kanálu, Bandzone a FOBIAZINE. Doplněny země SK, město Šamorín, punk-rock, vznik 1990, aliasy Azyl/Konflikt A, web, sociální sítě, kontaktní telefon/e-maily a kontaktní adresa; Bandzone profil nebyl nalezen. Logo zatím neověřeno. | `band_ko.json`, `source_ko.json`, `index.json` | čeká na potvrzení zápisu v následujících commitech | Následuje rozšíření koncertní historie Konfliktu a identifikace míst; potom další kapely. |
+
+
+| 2026-11-30 | Punk Island vol. 7 (18.–19. 7. 2008) obnoven jako samostatný event se 38 účinkujícími. Přidány 4 zdroje a 23 nových kapelních entit; u nových profilů jsou neznámé kontakty, weby, loga, města a žánry ponechány null k následnému ověření. The Fialky mají doložený 19. 7. 2008 ve 12:00 vlastním archivem. Venue zůstává null, protože přesný areál není prokázán. | `event_pu.json`, `band_*.json`, `source_pu.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Následuje ověření profilů nových kapel a další historické ročníky. |
+
+
+| 2026-11-30 | Kontrola konzistence Punk Island vol. 7: doplněna chybějící položka Devil Street 13 a opraveno přepsání šesti existujících skupinových JSON souborů při prvním zápisu. Obnoveny původní záznamy The Eccos, The Kľemones, Trvalí Následky, Zóna A, Ska2tonic, SKA-Pécs, Prikázaný smer, Przeciw, Prosectura a Lay Out The Traps; přidány nové profily do stejných souborů bez ztráty starých záznamů. | `band_th.json`, `band_tr.json`, `band_zo.json`, `band_sk.json`, `band_pr.json`, `band_la.json`, `band_de.json`, `event_pu.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Ověřit počet 38 kapel a platnost všech indexových cest. |
+
+
+| 2026-11-30 | Punk Island vol. 7 uložen se 38 unikátními účinkujícími, 4 zdroji a 23 novými kapelními profily; index a všechny vazby ověřeny. Následná kontrola opravila chybějící Devil Street 13 a obnovila šest existujících skupinových souborů bez ztráty původních kapel. | `event_pu.json`, `band_*.json`, `source_pu.json`, `index.json`, tento soubor | `d51c165e74618d3083542b92b469fa3194709a56` (festival a první zápis); `30a23c8287525eb06d1191ef806af1a9079ef6d7` (oprava a obnova); `doplňuje se` | Pokračovat ověřením profilů nových účinkujících; venue zůstává neidentifikováno. |
+
+
+| 2026-11-30 | Hasiaci Prístroj: doplněno město Banská Bystrica, SK, žánr punk-rock'n'roll, vznik 1990, Bandzone profil, přímý odkaz na logo, starý web a historická sestava. Připojeno 7 zdrojů. Telefon, e-mail a Facebook zůstaly null; starý web je nedostupný. ProjektPunk uvádí počátek 1989, zatímco rozhovor s členem uvádí vznik 1990 – rozpor zachován. | `band_ha.json`, `source_ha.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další profil: HT / Hoten Toten, následně další slovenské kapely z line-upu 2008. |
+
+
+| 2026-11-30 | HT / Hoten Toten: doplněno město Žilina, SK, žánr punk-rock, vznik 1989 (zdrojový rozpor s Bandzone 1990 zachován), oficiální web, Facebook, e-mail, Bandzone, YouTube a profilový obrázek s logem. Připojeno 7 zdrojů; telefon a samostatný logo soubor nebyly nalezeny. | `band_ht.json`, `source_ht.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další: ověřit kapely DPH a Sitňan, potom ročníky 2002–2005. |
+
+
+| 2026-11-30 | DPH: identita rozlišena od DPH-DK z Dolného Kubína. Doložen vznik v létě 1997 v Nitře, žánr streetpunk/punk-rock, e-mail chrapundph@post.sk, Bandzone profil a historické sestavy. Aktuální zobrazení téhož Bandzone profilu uvádí Bratislavu, proto uloženo city=Nitra a current_city=Bratislava s poznámkou o rozdílu. Připojeno 6 zdrojů; web, Facebook, telefon a samostatné logo zůstaly null. | `band_dp.json`, `source_dp.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další: uložit koncert 27. 3. 2004 v Nitre (DPH, Rozpor, Degradace, Bulbulators) a identifikovat venue Santa Fé. |
+
+
+| 2026-11-30 | Změněna konvence ukládání akcí: povinný soubor `event_{YYYY}_{prefix}.json`, kde YYYY je rok `date_from` a prefix první dvě písmena normalizovaného názvu. Dosavadní tři Punk Island eventy rozděleny do `event_2006_pu.json`, `event_2007_pu.json` a `event_2008_pu.json`; stabilní event keys zachovány a index opraven včetně dosud chybějícího klíče ročníku 2008. | `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`, `index.json`, `status.json`, obě README | bude doplněn po commitu | Pokračovat obnovou Punk Island 2002–2005 a ukládat každou akci rovnou do souboru podle roku a prefixu. |
+
+
+| 2026-11-30 | Změněna konvence akcí na `event_{YYYY}_{prefix}.json`. Punk Island vol. 5–7 rozděleny podle roku; index a status opraveny. Ověřeno: 3 eventy, 111 účastí, žádné chybějící band/source reference. Commit `d086cbe8ed65f5b0605d92514589bffaa4e7bebf`. | `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`, `index.json`, `status.json`, README | `d086cbe8ed65f5b0605d92514589bffaa4e7bebf` | Obnovit Punk Island 2005; pokračovat bez duplicit. |
+
+
+| 2026-11-30 | Punk Island IV (2005): ověřeno 22.–23. 7. v Dobrohošti, fotbalové hřiště. Založeno 41 unikátních účinkujících z obou programových variant; rozdíl Street Spirit / Free Spirit zachován. Doplněny čtyři profily (Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm), u 21 dalších profilů neznámé hodnoty zůstávají null. Přidány 4 festivalové zdroje a 5 profilových zdrojů. | `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, `research-progress.md` | bude doplněn po commitu | Uložit event Punk Island IV s oběma lineup variants; pak ročník 2004. |
+
+
+| 2026-11-30 | Punk Island IV (2005) uložen jako `event_2005_pu.json` se 41 unikátními účinkujícími a dvěma zachovanými programovými variantami. Opravena cesta profilu The Vendetta podle normalizovaného názvu: `band_th.json`. Čtyři event zdroje a 25 nových kapelních profilů; u čtyř doplněny ověřené profily. Venue propojeno s fotbalovým hřištěm. | `event_2005_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Obnovit Punk Island 2004; ověřovat Street Spirit / Free Spirit a další nové profily. |
+
+
+| 2026-11-30 | Punk Island vol. 3 (2004) uložen jako `event_2004_pu.json`. Metalopolis potvrzuje 19 skutečných vystoupení v reportu, setlist.fm uvádí 6 plánovaných položek a oficiální archiv Zóny A potvrzuje její účast 16. 7. Venue propojeno na fotbalové hřiště. Přidáno 9 nových kapelních profilů; 4 byly obohaceny z dalších zdrojů. | `event_2004_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | `7bcfa8390b9bf625c0e2d1cca5e23a66ccad1dca` | Obnovit Punk Island 2003; dohledat úplný oficiální program 2004. |
+
+
+| 2026-11-30 | Ověřena integrita Punk Island vol. 3: 21 účastí (19 doložených vystoupení, 2 pouze plánované), 2 lineup varianty, všechny band/source reference existují a všechny indexové cesty vedou na existující soubory. | `event_2004_pu.json`, `index.json`, `status.json` | `7bcfa8390b9bf625c0e2d1cca5e23a66ccad1dca` | Pokračovat ročníkem 2003. |
+
+
+| 2026-11-30 | Punk Island vol. 2 (2003) uložen jako `event_2003_pu.json` se 14 unikátními účinkujícími ve třech doložených seznamech. Zachován rozpor data 18.–19. 7. vs. 25. 7. 2003 a rozlišené plánované / archivem kapely doložené účasti. Přidány profily Davová psychóza, Horkýže Slíže, Volant, Dritte Wahl a čtyři další účinkující s neznámými údaji null. | `event_2003_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | `9578300bc69f598bc959055f592da0110584640a` | Obnovit Punk Island 2002 a vyřešit otevřené rozpory. |
+
+
+| 2026-11-30 | Ověřena integrita Punk Island vol. 2 (2003): 14 unikátních kapel, tři oddělené lineup variants, čtyři datové varianty, žádné chybějící band/source reference ani indexové cesty. | `event_2003_pu.json`, `index.json`, `status.json` | `9578300bc69f598bc959055f592da0110584640a` | Pokračovat ročníkem 2002; ponechat otevřený rozpor data 2003. |
+
+
+| 2026-11-30 | Punk Island vol. 1 (2002) uložen jako `event_2002_pu.json`. Zóna A archiv potvrzuje datum 19. 7. 2002, Dobrohošť a tři jmenovité účinkující; historie Konfliktu dokládá celkem 26 kapel a 1300 návštěvníků. Neznámých 23 jmen a přesné venue zůstávají otevřené, bez odhadů. | `event_2002_pu.json`, `source_pu.json`, `index.json`, `status.json`, tento soubor | `2950bfc4f5a6d083b37cdb5b1e7b6cc1f132bd55` | Dohledat 23 chybějících jmen a pokračovat ověřováním ostatních ročníků. |
+
+
+| 2026-11-30 | Ověřena integrita Punk Island vol. 1: 3 známé band keys, 3 zdroje, indexové cesty existují; celkový počet 26 kapel je uložen odděleně od jmenovitě známé části line-upu. | `event_2002_pu.json`, `index.json`, `status.json` | `2950bfc4f5a6d083b37cdb5b1e7b6cc1f132bd55` | Doplnit 23 neznámých účinkujících a pokračovat rekurzí do koncertní historie kapel. |
+
+
+| 2026-11-30 | Přidán samostatný koncert DPH, Rozpor, Degradace, Bulbulators a Skampararas z 27. 3. 2004 v klubu Santa Fé, Nitra; The Analogs uloženi jako plánovaní a nahrazení. Založen historický venue záznam s doloženou ulicí Fraňa Mojtu a bez domýšlené adresy/GPS. Doplněny profily Degradace, Bulbulators a The Analogs. | `event_2004_dp.json`, `venue_sa.json`, `band_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `3097db1f4e92494a41f5f3303d2e1b76685d0e0a` | Pokračovat rekurzivní koncertní historií DPH, Rozpor a Degradace. |
+
+
+| 2026-11-30 | Ověřena integrita koncertu 27. 3. 2004: 6 účastí včetně plánovaných The Analogs nahrazených Bulbulators, všechny band/source reference existují. Venue Santa Fé má doloženou ulici Fraňa Mojtu; adresa bez čísla a GPS null. | `event_2004_dp.json`, `venue_sa.json`, `index.json`, `status.json` | `3097db1f4e92494a41f5f3303d2e1b76685d0e0a` | Rozšířit koncertní historii DPH, Rozpor, Degradace a dalších kapel. |
+
+
+| 2026-11-30 | Přidány koncerty No Choice + DPH (2. 9. 2006) a Rozpor + Incident (28. 10. 2006) v Collosseum Club, Košice. Založen venue profil s dvěma doloženými adresními variantami, webem a e-mailem. Doplněn profil Incident; No Choice zůstává neidentifikovaný a pending. | `event_2006_no.json`, `event_2006_ro.json`, `venue_co.json`, `band_in.json`, `band_no.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `a836af7878a00cf4910760bc80f2343777fef9bc` | Ověřit No Choice a pokračovat dalšími koncerty kapel. |
+
+
+| 2026-11-30 | Ověřena integrita dvou koncertů 2006: oba event soubory odpovídají roku a dvoupísmennému prefixu názvu; všechny band/source reference existují. Collosseum Club má tři zdroje, dvě adresní varianty a všechny indexové cesty vedou na existující soubory. | `event_2006_no.json`, `event_2006_ro.json`, `venue_co.json`, `index.json`, `status.json` | `a836af7878a00cf4910760bc80f2343777fef9bc` | Pokračovat koncertní historií DPH, Rozpor a Incident. |
+
+
+| 2026-11-30 | Přidán koncert Začiatok Konca, DPH a Godnoise z 1. 12. 2007 v Metroclubu, Šaľa. Doplněn profil Godnoise (Topoľčany, hardcore, vznik 2004) a historický venue záznam s webem, Facebookem, telefonem a e-mailem. Tři adresní varianty zůstaly nevyřešené, GPS null. | `event_2007_za.json`, `venue_me.json`, `band_go.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `a13637b06e98c1e42abcb9a2dcc4e6c5327f5a43` | Ověřit adresu Metroclubu a pokračovat dalšími koncerty. |
+
+
+| 2026-11-30 | Ověřena integrita eventu Začiatok Konca, DPH, Godnoise: soubor `event_2007_za.json` odpovídá roku a prefixu; všechny band/source reference existují. Venue Metroclub má tři adresní varianty a čtyři zdroje, adresa pro rok 2007 zůstává otevřená. | `event_2007_za.json`, `venue_me.json`, `index.json`, `status.json` | `a13637b06e98c1e42abcb9a2dcc4e6c5327f5a43` | Pokračovat dalšími doloženými koncerty DPH, Godnoise a Začiatok Konca. |
+
+
+| 2026-11-30 | Přidán koncert Rozpor, Vandali a DPH z 12. 1. 2008 ve 20:00 v Metro klubu, Šaľa. Doplněn profil Vandali: Svätý Jur, power-rock'n'roll, členové, alias Butt Spencer, Bandzone, web, Facebook a e-mail. Rozpor roku založení 2003/2004 zachován; web vandali.sk je nyní zaparkovaný. | `event_2008_ro.json`, `band_va.json`, `source_va.json`, `source_pu.json`, `index.json`, `status.json`, tento soubor | `3a62c4632f3ae85d7601d6d293aad51cc0cad2c0` | Pokračovat koncertní historií DPH, Rozpor a Vandali. |
+
+
+| 2026-11-30 | Ověřena integrita eventu Rozpor, Vandali, DPH: event soubor odpovídá roku a prefixu, všechny tři band keys a všech pět source keys existují v indexu. Profil Vandali má čtyři profilové zdroje a všechny indexové cesty existují. | `event_2008_ro.json`, `band_va.json`, `index.json`, `status.json` | `3a62c4632f3ae85d7601d6d293aad51cc0cad2c0` | Pokračovat dalšími koncerty a ověřit Metroclub adresu. |
+
+
+| 2026-11-30 | Do `event_2008_ro.json` přidán koncert Rozpor, Degustator a Drevotrieska z 11. 1. 2008 v Popradu; místo nebylo v archivu uvedeno. Doplněny profily Degustator (Svit, kontakty a sestava) a Drevotrieska X (Tatranská Štrba); spojení zkráceného názvu Drevotrieska zůstává pracovní. | `event_2008_ro.json`, `band_de.json`, `band_dr.json`, `source_de.json`, `source_dr.json`, `index.json`, `status.json`, tento soubor | `2c8e1889044c7b131d86b4ccc34ac6df0900dba2` | Dohledat venue v Popradu a pokračovat dalšími koncerty. |
+
+
+| 2026-11-30 | Ověřena integrita obou položek v `event_2008_ro.json`: oba eventy sdílejí správný roční a dvoupísmenný prefix, všechny band/source reference existují. | `event_2008_ro.json`, `index.json`, `status.json` | `2c8e1889044c7b131d86b4ccc34ac6df0900dba2` | Dohledat venue v Popradu 11. 1. 2008 a pokračovat dalšími koncerty. |
+
+
+| 2026-11-30 | Rozšířen profil Rozpor podle oficiální biografie a kontaktu; uloženo 24. 11. 2007 jeho 100. vystoupení v klubu Hopa na Kramároch. Hopa a pozdější Intergalaktická Obluda propojeny jako jedna fyzická lokalita s historickými názvy. U Punk Island 18. 7. 2008 potvrzeno skutečné, ale přerušené vystoupení Rozporu; status changed to `performed_partial`. | `band_ro.json`, `source_ro.json`, `venue_ho.json`, `event_2007_ro.json`, `event_2008_pu.json`, `index.json`, `status.json`, tento soubor | `a20b72115d5bb38680efc9b3a82cfcb1be2e7f2f` | Pokračovat historickými koncerty Rozporu z let 1999–2001. |
+
+
+| 2026-11-30 | Ověřena integrita Rozpor 100. koncertu a Hopa: správné soubory a indexové cesty, všechny band/source reference existují. U Punk Island 2008 je status Rozporu `performed_partial` podložen oficiální biografií. | `event_2007_ro.json`, `venue_ho.json`, `event_2008_pu.json`, `band_ro.json`, `index.json`, `status.json` | `a20b72115d5bb38680efc9b3a82cfcb1be2e7f2f` | Pokračovat koncerty Rozporu z let 1999–2001. |
+
+
+| 2026-11-30 | Z oficiální biografie Rozporu založeny tři historické koncerty: 2. 10. 1999 Pionierska, 26. 11. 1999 DK Dúbravka a 30. 6. 2001 Garáže pod Prístavným mostom. Založeny tři venue záznamy a čtyři kapelní profily pro Postoi, Úkryt, Menzes a P.P.; jejich samostatná identita zůstává k ověření. Garážový komplex Pionierska je zařazen do `venue_ga.json` podle názvu „Garážový“. | `event_1999_ro.json`, `event_2001_ro.json`, `venue_ga.json`, `venue_dk.json`, `band_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `51c41f38d941f0e39212bb3a8aa20c33ebd58135`; opravy `dd5da23861281c8f850e15e689325714d0004f74`, `9517e3e05026ff26c77b07de0bfd226643c78e56` | Ověřit čtyři kapely a pokračovat historií Rozporu. |
+
+
+| 2026-11-30 | Ověřena integrita tří koncertů Rozporu z let 1999 a 2001: správné event soubory a prefixy, názvy kapel v lineup variants opraveny, všechny band/source reference existují. Pionierska garage venue správně zařazena do `venue_ga.json` podle názvu „Garážový komplex“. | `event_1999_ro.json`, `event_2001_ro.json`, `venue_ga.json`, `venue_dk.json`, `index.json` | `51c41f38d941f0e39212bb3a8aa20c33ebd58135` + opravy | Dohledat samostatné profily Postoi, Úkryt, Menzes a P.P. a pokračovat koncertní historií. |
+
+
+| 2026-11-30 | Doplněny profily Postoi, Úkryt a P.P. podle oficiální biografie Rozporu a dobového reportu Real Enemy. Postoi propojeno s kompilací Punk Rock Made in Slovakia vol. 3 (2002); Úkryt s aliasem Odtál Potál a členem Rumun; P.P. se zakladateli Gubo a Blejco. Menzes zůstává neověřen a není sloučen s pozdější kapelou stejného jména. | `band_po.json`, `band_uk.json`, `band_pp.json`, `source_po.json`, `source_re.json`, `source_ro.json`, `index.json`, `status.json`, tento soubor | `ea61db023704f9f4fccd8c572ebd79a773bb5589` | Ověřit Menzes a pokračovat bratislavskou Oi! scénou. |
+
+
+| 2026-11-30 | Ověřena integrita profilů Postoi, Úkryt a P.P.: všechny profilové source keys a indexové cesty existují. Postoi má tři zdroje, Úkryt a P.P. po dvou. | `band_po.json`, `band_uk.json`, `band_pp.json`, `source_*.json`, `index.json` | `ea61db023704f9f4fccd8c572ebd79a773bb5589` | Ověřit Menzes; pokračovat bratislavskou Oi! scénou. |
+
+
+| 2026-11-30 | Přidán koncert Los Fastidios + Stanaz z 5. 10. 2006 v Collosseum, Košice. Tí z Lode jsou v programu přeškrtnutí a vedeni jako cancelled. Doplněn profil Stanaz (Bratislava, vznik 2002, vazba na Úkryt a Postoi) a zahraniční profil Los Fastidios (Verona, vznik 1991, oficiální web a sociální profily). | `event_2006_lo.json`, `band_st.json`, `band_lo.json`, `band_ti.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `18662a388e7e4a033f6e3904f553aa7210864a8d` | Pokračovat koncertní historií Stanaz, Postoi a Úkrytu. |
+
+
+| 2026-11-30 | Ověřena integrita eventu Los Fastidios + Stanaz: správný soubor `event_2006_lo.json`, všechny tři band keys a zdroje existují. Tí z Lode jsou vedeny jako cancelled podle přeškrtnuté položky v PUNKGEN archivu. | `event_2006_lo.json`, `band_st.json`, `band_lo.json`, `band_ti.json`, `index.json` | `18662a388e7e4a033f6e3904f553aa7210864a8d` | Pokračovat koncertní historií Stanaz, Postoi a Úkrytu. |
+
+
+| 2026-11-30 | Přidán koncert Incident, DPH, Rozpor a Fatal Error z 9. 12. 2005 v klubu Global, Trenčianska Teplá. Založen historický venue záznam; Kamnapivo spojuje lokalitu s pozdější Sokolovňou club na ulici Športovcov. Přesná adresa a GPS zůstávají null. | `event_2005_in.json`, `venue_gl.json`, `source_pu.json`, `source_gl.json`, `index.json`, `status.json`, tento soubor | `27b46645ad95ff3a37cfb6ab3ee8c4455687a422` | Pokračovat koncertní historií Incidentu, DPH a Rozporu. |
+
+
+| 2026-11-30 | Ověřena integrita eventu Incident, DPH, Rozpor, Fatal Error: správný roční a dvoupísmenný prefix, všechny band/source reference existují. Venue Global má doloženou návaznost na pozdější Sokolovňu club; adresa zůstává bez čísla a GPS null. | `event_2005_in.json`, `venue_gl.json`, `index.json`, `status.json` | `27b46645ad95ff3a37cfb6ab3ee8c4455687a422` | Pokračovat dalšími koncerty Incidentu, DPH a Rozporu. |
+
+
+| 2026-11-30 | Přidán koncert Začiatok Konca, Tí z Lode, DPH, Stanaz a Mínusová stabilita z 3. 12. 2005 v 18:00 v klubu Hlava 22, Bratislava. Založen historický venue záznam bez nedoložené adresy a základní profil Mínusové stability. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json`, `status.json`, tento soubor | `9f3a216e2369bdf0a089c7c610f5ad3ac507b6bb` | Dohledat adresu Hlava 22 a profil Mínusové stability. |
+
+
+| 2026-11-30 | Ověřena integrita eventu Hlava 22: správný soubor `event_2005_za.json`, všech pět band keys a source key existují. Venue Hlava 22 má pouze doložený název a město; adresa a GPS zůstávají null. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json` | `9f3a216e2369bdf0a089c7c610f5ad3ac507b6bb` | Dohledat adresu Hlava 22 a profil Mínusové stability. |
+
+
+| 2026-11-30 | Obnovena větev The Fialky 2026. Doplněny profily The Fialky a SPS z oficiálních profilů a kontaktních zdrojů. Uloženo oficiální oznámení turné God Save The Punk II se 12 zastávkami a 11 fyzickými místy jako zdroj propojení; event záznamy se v této větvi nezakládají. | `band_th.json`, `band_sp.json`, `source_th.json`, `source_sp.json`, `index.json`, `status.json`, tento soubor | `bed714edf8f00ef2843f55fec47b0c5ffda7030d` | Ověřit a doplnit profily 11 pořadatelských míst turné. |
+
+
+| 2026-11-30 | Založeno 11 samostatných venue profilů pro všechna fyzická místa podzimního turné God Save The Punk II. Doplněny ověřené adresy, kontakty a oficiální weby tam, kde byly doloženy. KD Vltava má adresu null; u Bílej Medvěd zůstává otevřeno rozlišení haly a pubu. | `venue_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `329e3a345a5b0cf33bd5686b37f337fd462b5508` | Vyřešit KD Vltava a Bílej Medvěd; pokračovat dalšími kapelami a pořadateli. |
+
+
+| 2026-11-30 | Rozšířena větev The Fialky 2026 o dvě další festivalová místa z oficiálního koncertního archivu: Camping Rybníky Opatovce a Staré koupaliště v Říčanech/Radošovicích. Obě místa mají samostatné záznamy; adresy a GPS zůstaly null, protože nebyly spolehlivě doloženy. | `venue_ca.json`, `venue_st.json`, `source_ca.json`, `source_st.json`, `index.json`, `status.json`, tento soubor | `282cbfba410c97c7cafd489852eef521ebf23f9e` | Deduplikovat a doplňovat kapely z line-upů Punkáči deťom a Starák Fest. |
+
+## Výzkumná větev Staré Pušky / Stará Puška (2026-11-30)
+
+- **Nová aktivní větev:** Staré Pušky a samostatný sólový projekt Stará Puška (Petr „Sydney“ Matěj). Tyto entity jsou oddělené.
+- **Staré Pušky:** oficiální profil potvrzuje vznik koncem roku 2010, členy Petr „Sydney“ Matěj, Martin „Bart“ Hájek, Stanislav Hanák a Zdeněk „Špony“ Šponar. Vazby na Degradaci, Proti směru a Naarden jsou výslovně uvedeny v oficiální historii.
+- **Stará Puška:** samostatný sólový projekt Sydneyho; oficiální web a Český rozhlas potvrzují, že jde o komornější podobu odvozenou od Starých pušek. Nezaměňovat názvy ani záznamy.
+- **Koncertní archiv:** Bandzone archiv Starých pušek má ročníkové odkazy 2010–2026; prohledán rok 2011 a otevřeny detaily koncertů. Objeveny další názvy kapel z různých samostatných akcí: Agata, Vaudeville, Thunderbirds, Nežfaleš, Neslyšící děti, FLZ, SPZ 06-05, Žblept, The Adicts, The Lulkers, Eddie and the Hot Rods, Uhol Dopadu, Stoners of Apocalypse, Fishface, The Kľemones, Kaktus, Zhoda Náhod, Zašitá Diera, The 77, Fight4Life, Divalence, One United, Zotrwačnosť, Sistem Erorr, TZB – To Zas Bude, SPS, Konflikt, Kohout plaší smrt, The Fialky, Muerti, Degradace a Cirguz. Část již v indexu existuje; další deduplikace a profily čekají.
+- **Staré pušky festival 2026:** městský přehled uvádí 10.–11. 7. 2026 na Hlučínském jezeře a jmenuje The Fialky, Houba, Bratislavské dievčatá, Volant, E!E, Daffy & The Rafters, Priak a Springless; stránka uvádí příklady, nikoli úplný line-up.
+- **Uložené entity:** band-starepusky, band-starapuska; zdroje source-starepusky-official-profile, source-starepusky-bandzone-concert-archive, source-starepusky-festival-2026-lineup, source-stara-puska-official-profile, source-stara-puska-cesky-rozhlas.
+- **Další krok:** projít všechny ročníky Bandzone 2010–2026 a přímé detaily koncertů; deduplikovat účinkující proti indexu; dohledat zejména Naarden, Proti směru a nově objevené CZ/SK kapely. Poté rozšířit jejich koncertní historii a fyzická místa až do hloubky 10 hran.
+- **Produkční import:** zakázán.
+
+## Pokračování Staré Pušky – koncertní archiv 2013 (2026-11-30)
+
+- Prošel jsem archiv 2013 a otevřel detaily pěti koncertů/festivalů. Roky 2012 a 2014–2019 mají v Bandzone ročníkové odkazy, ale načtené stránky v tomto běhu zobrazily pouze profil kapely bez seznamu koncertů; tento technický výsledek není důkazem, že se v daných letech nehrálo.
+- Nové kapely uložené jako samostatné profily: The Wilderness (SK, Trnava), Black And Blue (CZ, Frýdek-Místek; konec činnosti 2019), Búrka (SK, Zvolen), Minimálna Trvanlivosť Dúbravy (SK, Dúbravy), Žádnej Stres (CZ, Třemošnice), Aft (CZ, Jihlava) a Mad Pigs (CZ, Brno).
+- Další kandidáti z otevřených line-upů: Paramones; dále festivalové sestavy Nežfaleš, The Fialky, Houba, Zóna A, Slobodná Európa, Odpad, Zatrest, Grobiani, Dáša Fon Fľaša, Žádnej Stres, Aft, Mad Pigs, Argies, Ilegality, Začiatok Konca a Boy. Existující profily se nepřidávají znovu.
+- Přímé stránky: 2. 2. 2013 Staré Pušky v Motobare (The Wilderness, Paramones, Zotrwačnosť); 31. 5. 2013 KlubART (Black And Blue); 8. 6. 2013 Jihlava's Not Dead Fest 3 (Žádnej Stres, Aft, Mad Pigs a další); 30. 8. 2013 Agatovica fest (Nežfaleš, The Fialky, Zóna A, Slobodná Európa, Odpad, Degradace, Zatrest, Grobiani, Dáša Fon Fľaša); 6. 9. 2013 Banská Bystrica (Zhoda Náhod, Búrka, Minimálna Trvanlivosť Dúbravy).
+- Nové soubory: band_st.json, source_st.json, index.json, status.json a tento checkpoint.
+- Další krok: dohledat samostatnou historii kapely Naarden a Proti směru, poté procházet starší a novější koncertní archivy Starých pušek mimo Bandzone. U nových kapel pokračovat v deduplikaci a rozšiřování koncertní sítě do hloubky 10 hran.
+
+## Proti směru – samostatný profil (2026-11-30)
+
+- Založen samostatný profil kapely Proti směru: Opava, ČR, vznik 2001, punk rock / melodický Oi-punk / streetpunk. Uložena současná sestava a veřejný kontakt z oficiálního webu.
+- Proti směru je výslovně uvedena v historii Starých pušek jako jeden z jejich hudebních základů; baskytarista a zpěvák Bárt byl u zrodu Starých pušek.
+- Samostatná identita kapely Naarden zatím nebyla nalezena. Jméno je doloženo pouze jako jesenická kapela v rodokmenu Starých pušek; nezakládat profil bez dalšího zdroje.
+- Uložené entity: band-protismeru; zdroje source-protismeru-official, source-protismeru-csmusic a source-protismeru-real-enemy-interview.
+
+## Rozpor roku vzniku Starých pušek (2026-11-30)
+
+- Zjištěn a uložen rozpor: oficiální web kapely uvádí počátek historie na konci roku 2010; Bandzone zmiňuje ústní zmínku kolem roku 2005 a tvorbu materiálu na přelomu 2009/10; CS MUSIC a Mighty Sounds uvádějí vznik v roce 2005.
+- Pole formed u band-starepusky proto vráceno na null, dokud nebude rozpor vyřešen. Všechny varianty jsou zachovány v samostatných zdrojích.
+- Přidány zdroje source-starepusky-csmusic a source-starepusky-mightysounds.
+
+
+## Proti směru – obrácené rozšíření koncertní sítě (2026-11-30)
+
+- Samostatný profil Proti směru byl již založen; nyní byla doplněna vazba na koncertní archiv Bandzone. Profil uvádí 178 koncertních položek a ročníkové archivy 2007–2026. Archivní seznam je rozcestník, nikoli sám o sobě důkaz skutečného odehrání.
+- Přidán zdroj `source-protismeru-bandzone-archive` do `source_pr.json` a připojen k profilu `band-protismeru`.
+- Z přímých detailů Bandzone uloženy tři samostatné eventy:
+  - 9. 1. 2026 – BOYS ARE BACK IN TOWN, Lidový dům Opava; Proti Směru, Staré Pušky, Degradace.
+  - 16. 5. 2026 – Proti Směru a Štamgasti v Nové Korzo, Ružomberok; uveden čas 20:00 a adresa Panská 1, 034 01.
+  - 27.–29. 8. 2026 – PUNKÁČI DEŤOM, Kemping Opatovce; Proti Směru je uvedena v částečném výpisu programu.
+- Založeno místo Lidový dům Opava (adresa ponechána null) a Nové Korzo v Ružomberku (adresa převzata z detailu koncertu). Přidán minimální profil Štamgasti; město, země, žánr a identita zůstávají null, dokud nebudou ověřeny.
+- Eventy jsou vedeny jako `unknown` z hlediska skutečného odehrání; Bandzone detail dokládá zveřejněný program, nikoli nezávislé potvrzení realizace. Všechny nové záznamy zůstávají pending.
+- Uloženo do `event_2026_bo.json`, `event_2026_pr.json`, `event_2026_pu.json`, `band_st.json`, `venue_li.json`, `venue_no.json`, `source_bo.json`, `source_pr.json`, `source_pu.json`, `index.json`, `status.json`.
+- Další krok: zpracovat jednotlivé detaily turné Starých Pušek 2022, kde se Proti Směru objevuje jako host, a paralelně ověřit koncerty z archivů The Fialky 2008–2009. Poté pokračovat ročníkovými archivy Proti Směru 2007–2013. Neopakovat již zapsané tři eventy.
+- Produkční import: zakázán.
+
+
+## Proti směru – turné Starých Pušek „JAK POSTARU TOUR“ (2022)
+
+- Prošel jsem archiv Starých Pušek pro rok 2022 a otevřel všech 12 detailů zastávek, kde je Proti Směru uvedeno jako host. Samostatný koncert Starých Pušek 10. 9. 2022 v Opavě, u něhož je výslovně uvedeno „bez Proti Směru“, nebyl do této větve přidán.
+- Uloženo 12 eventů do `event_2022_st.json`: 25. 2. Jindřichův Hradec (Lucky Pery), 11. 3. Bratislava (Randal Club), 12. 3. Žilina (Smer Music Bar), 8. 4. Praha (Rock Café), 9. 4. Roudnice nad Labem (Music Bar Renda), 7. 5. Jeseník (Klub Mlýnice), 19. 8. Volyně (Summer Punk Párty; přesné venue není uvedeno), 23. 9. Uherské Hradiště (Mír), 24. 9. Hradec Králové (Country Club Lucie), 22. 10. Brno (Melodka), 12. 11. Plzeň (Divadlo pod lampou) a 2. 12. Ostrava (Barrák).
+- Založeno devět samostatných venue záznamů pro nová fyzická místa; Rock Café a Barrák byly propojeny na již existující venue. U Melodky je evidována konkrétní lokace Kounicova 685/20 pro rok 2022; automatické sloučení s jiným pozdějším působištěm se neprovádí. U Summer Punk Párty zůstává venue null, protože detail uvádí pouze festival a město Volyně.
+- Přidán profil Louty (Roudnice nad Labem, punk-rock) podle samostatného Bandzone profilu; účast na koncertě 9. 4. 2022 je tak propojena s identitou kapely.
+- Každá zastávka má samostatný přímý zdroj `source-jak-postaru-tour-2022-...` v `source_ja.json`. Všechny účasti jsou vedeny jako `listed` a eventy jako `unknown`; detailní stránka dokládá zveřejněný line-up, ne nezávislé skutečné odehrání.
+- Zapsáno do `event_2022_st.json`, `band_lo.json`, `source_lo.json`, `source_ja.json`, devíti souborů `venue_*.json`, `index.json`, `status.json` a tohoto checkpointu.
+- Další krok: dohledat reporty, fotografie a kapelní archivy k potvrzení skutečného odehrání; následně projít ročníkové koncertní archivy Proti Směru 2007–2013 a společné koncerty s The Fialky 2008–2009. Neopakovat 12 uložených eventů.
+- Produkční import: zakázán.
+
+
+## Rekurzivní výzkum turné CZ/SK kapel (2026-11-30)
+
+- Rozsah první kontroly: Vision Days, SPS, Driák, Houba, Plexis, NVÚ a související kapely nalezené v existujícím seedu.
+- Založen jediný centrální soubor `tour.json` se dvěma potvrzenými záznamy:
+  - `tour-jak-postaru-2022` – JAK POSTARU TOUR 2022, 12 eventů Starých Pušek s hostujícím Proti Směru. Všechny eventy již byly v `event_2022_st.json`; nově pouze propojeny.
+  - `tour-god-save-the-punk-ii-2026` – God Save The Punk II. 2026, 12 zastávek SPS + The Fialky. Nově založeny samostatné eventy v `event_2026_sp.json`; venues již existovaly. Oficiální oznámení The Fialky potvrzuje data a místa. Stav skutečného odehrání je ponechán `unknown`, účasti `listed`.
+- Do indexu přidáno 12 event ID, 2 tour ID a 2 nové source ID. Counts: 83 eventů, 277 zdrojů, 2 turné.
+- Nové zdroje: `source-sps-official-news-archive` (oficiální novinky SPS) a `source-visiondays-tour-calendar` (oficiální koncertní kalendář Vision Days). Aktualizovány profily SPS, The Fialky a Vision Days a poznámka oficiálního zdroje The Fialky.
+- Další ověřené kandidáty na turné, které zatím nemají kompletní eventovou sadu v seedu:
+  - SPS + The Fialky – God Save The Punk 2024 (oficiální SPS archiv a Bandzone koncertní archiv).
+  - SPS – Punk & Film Turné 2025; oficiální SPS novinky uvádějí jarní i podzimní část, detail Melodky výslovně uvádí 12 jarních koncertů. Ověřit rozsah a zda evidovat jednu tour nebo samostatné části.
+  - SPS + Totální nasazení – POPRVÝ SPOLU TOUR 2024; dohledány listopadové zastávky 22., 23., 29. a 30. 11.
+  - Vision Days + Driák – Ať je na co vzpomínat Tour od 27. 11. 2026; oficiální kalendář uvádí také 28. 11. a 4., 11., 12., 18. a 19. 12. 2026. Z dřívějších eventů je doložen pouze 27. 11.; ostatní zastávky je nutné založit po ověření venue a detailů.
+  - Vision Days + Totální nasazení – oficiální kalendář uvádí společné turné od 12. 2. do 2. 4. 2027; eventy zatím nejsou v seedu.
+- Houba: oficiální kalendář 2026 uvádí jednotlivé koncerty včetně „Svět sám pro sebe ´26“ a afterparty, ale z otevřeného zdroje nevyplývá samostatné pojmenované turné.
+- Plexis a NVÚ: v prvním průchodu nebyl nalezen spolehlivý důkaz konkrétního turné; pokračovat přes jejich archivy a zdroje, nikoli odvozovat turné ze společných vystoupení.
+- Další krok: zpracovat eventy a tour záznamy pro výše uvedené potvrzené kandidáty, počínaje Ať je na co vzpomínat Tour a SPS Punk & Film 2025; poté pokračovat v koncertních archivech dalších kapel do hloubky 10 hran.
+- Produkční import: zakázán.
+
+
+## Oficiální web Houby – rekurzivní koncertní síť (2026-11-30)
+
+- Ověřen primární web `https://www.houba.info/`; oficiální biografie uvádí vznik v roce 1995 v Ústí nad Labem na troskách SRPŠ, punkrockový žánr a historii spolupráce s Punk Floid a Leniwiec.
+- Oficiální koncertní archiv má ročníky 1996–2027, s detailními stránkami koncertů a odkazy na další koncerty v konkrétních místech. Je to hlavní zdroj pro doplňování eventů, venue a kapel.
+- Založeny source záznamy v `source_ho.json`: oficiální biografie, koncertní archiv, jarní série s Vision Days 2026, podzimní koncertní plán s Nežfaleš/Jet8, explicitní Turné s Nežfaleš a archiv 2024 s Houba/Volant Tour a Houba/Punk Floid Tour.
+- Doplněn profil `band-houba`: CZ, Ústí nad Labem, punk rock, vznik 1995, oficiální web a vazby na nové zdroje.
+- Připojeny oficiální zdroje k existujícím eventům 18. 4. 2026 Nová Role a zastávkám 6.–7. 11. 2026, kde se překrývají s již uloženými akcemi.
+- Výzkumné nálezy turné:
+  - 2024: oficiální archiv explicitně uvádí Houba/Volant Tour (23. 2. Praha Vagon, 9. 3. Opava Art, 16. 3. České Budějovice Fabrika, 19. 4. Děčín Garage Noir a další zastávky čekají na průchod ročníku) a Houba/Punk Floid Tour (8. 3. Uherské Hradiště Mír). Nezakládám zatím tour záznamy, dokud nebude ověřen úplný seznam a stávající eventy.
+  - 2026: článek „Jaro s Vision Days a dalšími“ uvádí 8 společných koncertů (20. 3. Klatovy, 21. 3. Brno, 10. 4. České Budějovice, 11. 4. Ostrava, 17. 4. Odolena Voda, 18. 4. Nová Role, 24. 4. Uherské Hradiště, 25. 4. Praha). Jde o společnou sérii; článek ji nejmenuje jako samostatné turné, proto se tour záznam nezakládá bez dalšího důkazu.
+  - 2026: podzimní plán s Nežfaleš, Jet8 a dalšími uvádí 12 dat/míst, line-up se mění podle zastávky; evidovat samostatné akce, nikoli automaticky jednu tour.
+  - 2026: článek z 28. 10. výslovně používá název „Turné s Nežfaleš“ a potvrzuje 6. 11. Znojmo Gogo a 7. 11. Praha Rock Café (+ Supertesla). Ověřit, zda je to pokračování širší podzimní série.
+- Další krok: projít všechny detaily ročníků 2024 a 2026, doplnit chybějící eventy a venue, následně 2019–2021 (včetně doloženého turné s The Fialky v roce 2019 a náhradních termínů 2021) a ročníky 2008–2018. U každé akce vytěžit všechny kapely a ověřit historické názvy/adresy míst. Produkční import zakázán.
+
+
+### Doplnění Houba – jarní koncerty 2026
+
+- Z oficiálních detailů koncertů byly nově založeny samostatné eventy: 20. 3. Klatovy – Falcon klub; 21. 3. Brno – První patro; 10. 4. České Budějovice – mcFABRIKA; 11. 4. Ostrava – Barrák; 17. 4. Odolena Voda – KD; 24. 4. Uherské Hradiště – Mír; 25. 4. Praha – Číro fest / Modrá Vopice.
+- 18. 4. Nová Role již existovalo jako event a bylo doplněno o zdroj oficiálního oznámení Houby.
+- Založeny dvě nové venue: Falcon klub Klatovy a KD Odolena Voda. Adresy nebyly dohledány a zůstávají null. U Odolena Voda je rozpor: koncertní detail uvádí KD, starší souhrnný článek Santa; vyžaduje kontrolu.
+- Každá nová zastávka má samostatný source z oficiální detailní stránky a odkaz na společný jarní přehled. Účasti jsou `listed`, event_status `unknown`, line-up `partial`.
+- Série s Vision Days není vložena do `tour.json`, protože oficiální zdroj ji označuje jako jarní koncerty, nikoli výslovně jako pojmenované turné.
+
+
+### Další ověřené turné a archivní zdroje Houby
+
+- 2024: oficiální článek „Tour s Volantama jede, pokračujeme Moravou a Slezskem“ z 26. 2. 2024 vypisuje osm termínů: 8. 3. Uherské Hradiště Mír; 9. 3. Opava Art; 15. 3. Litoměřice Baronka; 16. 3. České Budějovice Fabrika; 30. 3. Police nad Metují Pellyho domy; 19. 4. Děčín Garage Noir; 20. 4. Praha Čírofest; 20. 4. Kralupy nad Vltavou Kréta. Detail 8. 3. ale výslovně označuje samostatné Houba/Punk Floid Tour '24; ostatní potvrzené detaily nesou Houba/Volant Tour '24. Nezaměňovat dvě souběžné tour.
+- 2024: detail 23. 2. Praha Vagon navíc explicitně uvádí Houba/Volant Tour '24; detail 9. 3. Opava, 16. 3. České Budějovice, 30. 3. Police a 19. 4. Děčín potvrzují stejné turné. Úplná eventová sada a venue záznamy budou zpracovány samostatně.
+- 2010: oficiální archiv odehraných koncertů obsahuje Podzim Tour 2010 s účastmi Punk Floid, NVÚ, Totálního nasazení, Pipes and Pints a dalšími. Jde o výborný zdroj pro ověřené odehrání, line-upy a historická místa.
+- 2027: oficiální detail 20. 11. Ostrava Barrák uvádí „Houba/Punk Floid Tour 2027“. Zatím je doložen pouze tento jeden termín; hledat další zastávky, než bude tour zařazena do `tour.json`.
+- Historická biografie Houby navíc zmiňuje turné „U Šílena Tour 2007“, „Ničeho nelitujem tour 2019“, společné turné s The Fialky 2019 a náhradní tour na podzim 2021, a také turné s Punk Floid v roce 2010. Tyto větve jsou zařazeny do navazujícího výzkumu.
+
+
+### Rozšíření sítě kapel Houba – 2026-11-30
+
+- Z oficiálních koncertních oznámení Houby založeno 7 minimálních profilů: SRPŠ (historický předchůdce), JET8, Supertesla, Tom77, Bermudskej kvádr, Takhle vole a Sex Deviants. Profily jsou pending, bez domýšlení země, města, žánru nebo dalších údajů; zdroje dokládají pouze názvy a vazbu na koncertní oznámení / biografii.
+- Houba 2026 jarní eventy a nové venue jsou uloženy: 7 nových eventů, 2 nová místa; společně s již existujícím eventem 18. 4. je pokryto všech osm termínů jarní série.
+- Aktuální kontrolované počty podle indexu: kapely 246, eventy 96, venue 70, zdroje 301, turné 3. Počty v `status.json` byly synchronizovány s `index.json`.
+- Další zásadní kandidáti z oficiální biografie: U Šílena Tour 2007; turné s Punk Floid v roce 2010 a archivem doložené Podzim Tour 2010 (Punk Floid, NVÚ, Totální nasazení, Pipes and Pints); Ničeho nelitujem tour 2019; společné turné s The Fialky v roce 2019 a náhradní turné na podzim 2021; turné se Supertesla v roce 2023; Houba/Volant Tour 2024; Houba/Punk Floid Tour 2024; Houba/Punk Floid Tour 2027.
+
+
+### Založení Houba/Volant Tour '24 – 2026-11-30
+
+- Oficiální detail Houby jednoznačně pojmenovává turné jako **Houba/Volant Tour '24**. Zpracováno 7 samostatných eventů: 23. 2. Praha – Vagon; 9. 3. Opava – Art; 16. 3. České Budějovice – Fabrika; 30. 3. Police nad Metují – Pellyho domy; 19. 4. Děčín – Garage Noir; 20. 4. Praha – Modrá Vopice / Číro fest; 20. 4. Kralupy nad Vltavou – Kréta.
+- Všech 7 eventů je uloženo v `event_2024_ho.json`, má samostatný oficiální zdroj a vazby na Houba + Volant. Turné je založeno v `tour.json` a odkazuje na všech 7 event ID v chronologickém pořadí.
+- Hosté: Bez šance (Praha 23. 2., Opava 9. 3., ČB 16. 3.); Police nad Metují uvádí výroční koncert „10 let Bez šance“; Kralupy uvádějí Družba a Blank Out a další. Družba byla založena jako minimální pending profil, Blank Out a Bez šance již existovaly. U Děčína a Číro festu detail další hosty neuvádí.
+- Nově doplněna místa Art (Opava), Baronka music club (Litoměřice – související koncert 15. 3. s V.T. Marvin, nikoli zastávka Volant tour), Pellyho domy (Police nad Metují), Garage Noir (Děčín) a Kréta (Kralupy). Existující místa Vagon, Fabrika a Modrá Vopice byla znovupoužita.
+- Důležitá deduplikace: 8. 3. Uherské Hradiště – Mír je oficiálně vedeno jako Houba/Punk Floid Tour '24, nikoli Houba/Volant Tour; 15. 3. Litoměřice – Baronka je Houba/V.T. Marvin + Až naprší a uschne. Ani jeden event proto není vložen do Houba/Volant Tour. Článek z 26. 2. uvádí 8 termínů včetně těchto dvou; detailní stránky a oficiální archiv ukazují, že je nutné je rozlišit.
+- U 19. 4. Děčín je URL slug chybně datován `20240412`, ale detail stránky uvádí datum 19. 4. 2024; seed používá datum podle obsahu detailu. U Kréty a Číro festu je line-up částečný, protože detail neuvádí úplný seznam kapel. Event status zůstává unknown, účasti listed.
+- Otevřené pokračování: ověřit adresy nově založených míst, doplnit úplné line-upy Číro festu a Kréty, ověřit další termíny a případné reporty skutečného odehrání. Produkční import nebyl proveden.
+
+
+### Houba/Volant Tour '24 – doplnění kapel a venue (2026-11-30)
+
+- Rozšířen profil Volantu: potvrzen pardubický původ, punkrockový žánr, charakteristický saxofon a doplněn oficiální archiv odehraných koncertů `https://www.volant.cz/html/archiv.php?rok=&ukaz=koncerty`. Archiv uvádí 23. 2. 2024 Praha – Vagon + Houba; 9. 3. Opava – Art club + Houba; 16. 3. České Budějovice – Fabrika + Houba; 30. 3. Police nad Metují – Pellyho domy + Houba, Bez šance a další; 19. 4. Praha – Modrá Vopice / Číro fest (Volant od 19:00) a samostatně 19. 4. Děčín – Garáž + Houba. Rozpor s jinými archivními položkami (zejména 20. 4. Praha/Kralupy) zůstává otevřený a nesmí se automaticky sjednocovat.
+- Rozšířen profil Bez Šance: česká punková kapela z Police nad Metují, vznik 2014; doplněna čtveřice Ondřej Hornych, Petr Samuel Zuda, Jan Dostál a Petr Michal (od 2023) včetně nástrojů. Bandzone uvádí první koncert 3. 10. 2014 v Polici nad Metují a historii bývalých členů.
+- Rozšířen profil Blank Out: česká punková kapela z Kolína, vznik 2011; Kolínský deník dokládá pořadatelství Garage Fest a návrat festivalu v roce 2025 do skutečných garáží. Název profilu normalizován na „Blank Out“.
+- Doplněna venue: Pellyho domy – Masarykovo náměstí 75, 549 54 Police nad Metují, web pellyhodomy.cz, telefon a e-mail; provozovatelem je město. Garage Noir – Podmokelská 24, Děčín IV, v budově kina Sněžník; doplněn městský kontakt a web. Baronka – Lidická 72/14, 412 01 Litoměřice, oficiální web a kapacita 150. Klub Kréta – 28. října, 278 01 Kralupy nad Vltavou; přesné číslo popisné neověřeno. Vagon – Národní 25, 110 00 Praha 1, Palác Metro, oficiální web a kontakty. Art zpřesněno na Art club podle archivu Volantu, adresa zatím neověřena.
+- Založeny zdrojové soubory `source_ve.json` a `source_bl.json`; doplněn `source-volant-concert-archive`. Index a počty synchronizovány.
+- Aktuální počty: 247 kapel, 103 eventů, 75 míst, 319 zdrojů, 4 turné. Žádný produkční import.
+- Další výzkum prioritně: ověřit úplné identity a adresy Art club Opava a Garage Noir / starší Garáž v Děčíně; dohledat identitu kapely Družba; zkontrolovat Blank Out další koncerty a profily; vyřešit datum/venue konflikt 19.–20. 4. 2024 v Praze a Kralupech podle originálních detailů Houby a Volantu. Pokračovat v rozšiřování dalších kapel a klubů z koncertního archivu Volantu 2024.
+
+- Dodatečně ověřen Klub Art v Opavě: adresa Ostrožná 236/46, 746 01 Opava; suterén Obecního domu, vstup z Beethovenovy ulice; provozovatel Opavská kulturní organizace, web oko-opava.cz, kontakt obecni.dum@oko-opava.cz a telefon +420 734 518 907. Kapacita se mění podle uspořádání (50/80/150), proto není uložena jako jedno číslo. Zdroj přidán do `source_ve.json` a indexu.
+- U eventu Číro fest v Modré Vopici ponechán datum 20. 4. podle detailu Houby; oficiální archiv Volantu uvádí 19. 4. a čas Volantu 19:00. Rozpor je výslovně zaznamenán v eventu a zdrojích, nikoli svévolně opraven.
+- Ověření referencí po aktualizaci: všechny source vazby u rozšířených profilů a eventů mají odpovídající položku v indexu. Počty po doplnění Art: 247 kapel, 103 eventů, 75 míst, 320 zdrojů, 4 turné.
+
+- Identifikována a doplněna kapela Družba z Kralup nad Vltavou: český punk/punk-rock, vznik doložen od roku 2000, Bandzone profil potvrzuje Kralupy, e-mail druzba@email.cz, odkaz na oficiální web a nahrávky 2004/2007/2016. Záznam je nyní prioritní CZ punk; aktuální aktivita není samostatně potvrzena. Přidán zdroj Punk.cz a Bandzone do `source_dr.json`.
+- Volant: doplněna oficiální aktuální sestava z kontaktní stránky – Pavel Milichovský, Jan Vlasatík, Hanzi Hlubocký, Václav Novotný, Zdeněk Mašek; stálí hosté Zbyněk Bosák a Veronika Chládková. Doplněn veřejný telefon +420 603 958 496 a zdroj do `source_vo.json`.
+- Po doplnění Družby a členů Volantu aktualizován index a počty: 247 kapel, 103 eventů, 75 míst, 323 zdrojů, 4 turné.
+
+- Klub Kréta v Kralupech nad Vltavou byl dále zpřesněn: městský zápis z 8. 3. 2011 uvádí restauraci Kréta, čp. 106, v ulici 28. října; záznam venue nyní používá adresu 28. října 106, 278 01. Historické koncertní zdroje dokládají užívání prostoru jako music klub Kréta nejpozději v březnu 2009. Není zatím potvrzeno, zda šlo po celou dobu o totožný provozní klub.
+- Družba: doplněna historie z Punk.cz – původní přezdívky Fešo a Balkán (kytary), Gríša (baskytara), později Vašoc po odchodu Balkána; první demo Poslední punker (2004). Plná jména členů nejsou doložena a nebyla domýšlena. Zdroje Družby jsou uloženy do existujícího agregovaného souboru `source_dr.json` společně s dalšími D-zdroji.
+- Po synchronizaci indexu/statusu: 247 kapel, 103 eventů, 75 míst, 324 zdrojů, 4 turné.
+
+
+## Volant – rekurzivní síť koncertů 2026 (2026-11-30)
+
+- Načten oficiální archiv `https://www.volant.cz/konc_main.php?year=2026` a doplňkově aktuální hlavní web Volantu. Archiv obsahuje desítky koncertních položek od ledna do prosince 2026.
+- Založeno 49 nových samostatných eventů do `event_2026_vo.json`; zachovány jednotlivé koncerty ve stejný den v různých městech. Časy jsou ukládány jako časy vystoupení Volantu, nikoli jako začátek celé akce. Line-upy jsou označeny jako částečné tam, kde archiv uvádí jen část programu nebo „a další“.
+- Založeno 25 nových minimálních profilů míst do `venue_vo.json`; neověřené adresy, provozovatelé a další údaje zůstávají null. U soukromých akcí a položek s neurčeným areálem zůstává `venue_key` null.
+- Existující eventy 11. 4. Ostrava (Houba + Vision Days), 26. 6. PUNK FEST HNAČOV, 24. 7. BEZ ŠANCE FEST XII. a 14. 11. Krásný Volant fest nebyly duplikovány; doplněna oficiální archivní source vazba a u 11. 4. také účast Volantu.
+- Přidán zdroj `source-volant-2026-official-archive` do `source_vo.json`; nové entity zaindexovány. Stav skutečného odehrání zůstává `unknown`, protože samotný archivní záznam není nezávislým potvrzením realizace.
+- Další krok: doplnit celé line-upy a profily nově objevených kapel (zejména Dukla vozovna, MIMO, Fousatej Hat, Projekt X, Záviš, Baumaxa a další); ověřit adresy a identity nových míst; dohledat reporty/fotografie potvrzující odehrání. Poté rozšířit koncertní historii nově objevených prioritních CZ/SK kapel do hloubky 10 hran.
+- Počty po této dávce: 247 kapel, 152 eventů, 100 míst, 325 zdrojů, 4 turné.
+- Produkční import: zakázán.
+
+
+### Volant 2026 – druhá hrana přes Duklu Vozovnu, Žádnej Stres a MIMO
+
+- Z line-upu 2. 5. 2026 v KD Třemošnice doplněn úplný program podle Darkzin: Žádnej Stres, Dukla Vozovna, Vision Days, Volant. Ověřen začátek 18:00, adresa KD Internátní 365, Třemošnice; oficiální archiv Volantu uvádí jeho set od 23:30.
+- Založeny profily Dukla Vozovna (Pardubice, punk, vznik 1999) a Žádnej Stres (Třemošnice, ska-punk, vznik 2005), včetně oficiálních/odborných profilových zdrojů. Jejich koncertní vazby byly doplněny do odpovídajících Volantových eventů.
+- Založen minimální profil MIMO pro koncert 19. 9. 2026 v Dobrém Místě Újezdec; identita zůstává unclassified a město/žánr null. Smsticket potvrzuje MIMO + Volant od 20:00, oficiální archiv Volantu uvádí set Volantu od 22:00.
+- Další krok: prohledat koncertní archivy Dukly Vozovny a Žádného Stresu od 1. 1. 2026, doplnit další společné akce a celý program; MIMO nejprve jednoznačně identifikovat. Pokračovat rekurzí až do hloubky 10 hran.
+
+
+### Volant 2026 – třetí hrana přes koncertní archiv Dukly Vozovny
+
+- Z archivu Dukly Vozovny a přímých detailů akcí založeno 5 samostatných eventů: 23. 10. Žďárná (Dukla Vozovna, Panthenol); 24. 10. Blackout 2026 v KC Jitka (Tragedis, Punk Floid, Dukla Vozovna, Fast Food Orchestra); 11. 11. Praha Vagon (Dukla Vozovna, Počasí, Všechno Špatně); 21. 11. Petráveč (Bermudskej kvádr, Nukleární hovada, Dukla Vozovna); 28. 11. Vysoké Mýto M-klub (Dukla Vozovna, Pořádně Cáklej Tým).
+- Založeno 6 minimálních profilů účinkujících, které v seedu chyběly: Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým (6 profilů). Neověřené údaje zůstávají null / unclassified. Bermudskej kvádr, Tragedis a Punk Floid byly znovupoužity.
+- Založena 4 místa: Restaurace Miláček (Žďárná 73), KC Jitka (Otín 104), Kulturní dům Petráveč (Petráveč 40) a M-klub (Litomyšlská 71, Vysoké Mýto). Vagon byl znovupoužit.
+- Další krok: pokračovat přes koncertní historii Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým; u prioritních CZ/SK punkových kapel dohledat další akce a úplné programy až do hloubky 10 hran.
+
+
+## Nový výzkum od nuly – Volant / Punk Floid / Dukla Vozovna (2026-12-01)
+
+Výchozí uzel je koncert **Volant 30 let + Dukla vozovna + Punk Floid**, 22. 1. 2026, Lucerna Music Bar, Praha. Výzkum této dávky nezačíná z historické větve; všechny entity a vazby níže byly znovu ověřeny z aktuálně dostupných zdrojů.
+
+### Ověřené akce
+
+- **22. 1. 2026 – Volant 30 let + Dukla vozovna + Punk Floid**, Lucerna Music Bar, Praha. Oficiální program uvádí otevření dveří v 19:00, začátek programu v 19:30 a časy Punk Floid 19:30, Dukla Vozovna 20:45, Volant 21:55. Bandzone potvrzuje datum, místo, účinkující a adresu Vodičkova 704/36. Skutečné odehrání zatím není nezávisle doloženo, proto event_status=unknown.
+- **7. 2. 2026 – VYVRHELL FEST (EX- ÚMRTÍ SIDA FEST)**, Hospoda Pod Kopcem, Plzeň. Bandzone uvádí 16:00–23:55 a šest kapel: S.A.S., T.B.N., E!E, Volant, Dukla Vozovna a Stamp Out System. Nezávislý report potvrzuje uskutečnění a popisuje vystoupení všech šesti; event_status=held. Čas Volantu 20:00 je doložen jeho oficiálním archivem. Ostatní časy nejsou doplněny.
+- U Hospody Pod Kopcem je ověřena adresa Božkovské náměstí 101/18, Plzeň a GPS 49.7325151, 13.4237521.
+
+### Tři hrany od každé výchozí kapely
+
+Počítání: Band–Event = 1 hrana, Event–Band = 1 hrana, Band–Event = 1 hrana. Vazby Event–Venue jsou navíc uloženy přímo v event záznamech.
+
+1. Volant → koncert 22. 1. → Dukla Vozovna → Vyvrhell Fest 7. 2.
+2. Punk Floid → koncert 22. 1. → Volant → Vyvrhell Fest 7. 2.
+3. Dukla Vozovna → koncert 22. 1. → Volant → Vyvrhell Fest 7. 2.
+
+### Nově založené katalogové záznamy
+
+- 7 kapel: Volant, Punk Floid, Dukla Vozovna, S.A.S., T.B.N., E!E a Stamp Out System.
+- 2 akce: koncert v Lucerna Music Baru a Vyvrhell Fest.
+- 2 místa: Lucerna Music Bar a Hospoda Pod Kopcem.
+- 12 zdrojů v samostatných source souborech.
+- Index a status byly vytvořeny nově; všechny vazby na band, venue a source klíče byly před zápisem ověřeny.
+
+### Poznámky k ověření
+
+- U Punk Floid Bandzone v hlavičce profilu zobrazuje Olomouc, ale biografický text uvádí Zábřeh na Moravě. V katalogu je zatím použito Zábřeh s výslovnou poznámkou o rozporu.
+- Report z Vyvrhell Festu píše v mezititulku „Stramp out System“, zatímco detail stejné akce na Bandzone uvádí „Stamp Out System“. Zapsán je název z detailu akce a překlep je veden jako alias/poznámka, nikoli jako druhá kapela.
+- Nové záznamy mají status pending. Do produkce nebylo nic importováno.
+- V kořeni data/seed_priprava zůstává historický soubor `undefined` bez indexové vazby; obsahuje starý samostatný profil Houba. Nebyl použit ani změněn, protože nepatří do nového katalogu a jeho odstranění by bylo samostatnou úpravou.
+
+### Další krok
+
+Pokračovat od hloubky 4 přes koncertní archivy S.A.S., T.B.N., E!E a Stamp Out System; souběžně ověřit skutečné odehrání koncertu 22. 1. 2026 a vyřešit rozpor města Punk Floid.
+
+
+## Rekurzivní síť S.A.S. / T.B.N. / E!E / Stamp Out System – pokračování (2026-12-01)
+
+### Ověřené a uložené akce
+
+- **20. 2. 2026 – S.A.S. + T.B.N.**, Restaurace Peronka, Stříbro, začátek 19:00. Archiv T.B.N. řadí akci mezi odehrané koncerty; místo je ověřeno oficiálním infocentrem Stříbro.
+- **21. 3. 2026 – Bulač, Drtimosaz, S.A.S., T.B.N.**, Hospoda Pod Kopcem, Plzeň-Božkov, začátek 19:00. Archiv T.B.N. uvádí všechny čtyři účinkující a místo v sekci odehraných koncertů. Bulač je punková kapela ze Stonavy; Drtimosaz rock-punková kapela z Plzně, vznik 2004.
+- **29. 8. 2026 – DEN HORNÍKŮ na Lazarce**, Hospoda Na Lazarce, Nýřany. Celodenní program od 12:00, Nýřaňanka od 15:00 a S.A.S. s T.B.N. přibližně od 18:00. Příspěvek S.A.S. z 31. 8. potvrzuje, že se akce povedla. Místo má ověřenou adresu Revoluční 811, 330 23 Nýřany.
+- **12. 9. 2026 – VYVRHELLS V PARLÁČI**, Parlament Club, Plzeň. Oznámené pořadí: T.B.N., S.A.S., Einhorn Krieger, Inseminační stanice. Oznámení pořadatele uvádí začátek 19:00; výpis koncertu Bandzone uvádí 20:00–23:55. Rozpor zůstává otevřený a skutečné odehrání není nezávisle potvrzené.
+- **6. 2. 2026 – E!E & Vision Days**, Lucky Pery, Jindřichův Hradec.
+- **13. 2. 2026 – E!E & Vision Days**, Baronka, Litoměřice. Detail uvádí přesun z 12. na 13. února. U obou akcí zůstává event_status unknown, protože nebyl nalezen nezávislý report potvrzující odehrání.
+
+### Nové profily a místa
+
+- Nové kapely: Vision Days (punk-ska, Brněnec), Nýřaňanka (dechová hudba, Nýřany, vznik 1932), Inseminační stanice (aggro-punk, Brno, vznik 2008), Einhorn Krieger (německá kapela, další údaje neověřené), Bulač (punk, Stonava) a Drtimosaz (rock-punk, Plzeň, vznik 2004).
+- Nová místa: Lucky Pery, Baronka, Hospoda Na Lazarce, Parlament Club a Restaurace Peronka.
+- U Lucky Pery zůstává adresa null: Bandzone uvádí Rezkova 256, Darkzin a GoOut uvádějí 9. května 256/II. GPS z Darkzinu je uložena odděleně, ale nevybírá se jedna sporná adresa.
+- Doplněn profil S.A.S. o oficiální web, e-mail a veřejné telefonní kontakty.
+- Doplněn profil Stamp Out System o Bandzone profil; jeho přesný název, žánr a město Libořice jsou tímto profilem potvrzeny.
+
+### Tři hrany od každé výchozí kapely
+
+1. S.A.S. → Den horníků na Lazarce → T.B.N. → VYVRHELLS V PARLÁČI.
+2. T.B.N. → Den horníků na Lazarce → S.A.S. → VYVRHELLS V PARLÁČI.
+3. E!E → E!E & Vision Days v Jindřichově Hradci → Vision Days → E!E & Vision Days v Litoměřicích.
+4. Stamp Out System → Vyvrhell Fest 7. 2. → S.A.S. → Den horníků na Lazarce.
+
+Počítání hran: Band–Event = 1, Event–Band = 2, Band–Event = 3. Vazby Event–Venue jsou navíc.
+
+### Uložené změny
+
+- 6 nových eventů, 6 nových kapel, 5 nových venue a 20 nových source záznamů.
+- Doplněny zdroje a kontakty u S.A.S.; doplněn profil Stamp Out System.
+- Země jsou ukládány jako ISO alpha-2 kódy (CZ, DE), nikoli jako textové názvy nebo produkční číselná ID.
+- Nové záznamy zůstávají pending. Produkční import nebyl proveden.
+- Kontrola JSON, unikátních klíčů, indexových cest a všech vazeb proběhla před commitem.
+
+### Další krok
+
+Pokračovat od hloubky 4 přes archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System. Rozšířit koncertní archiv E!E a S.A.S.; u každé nové akce zpracovat celý line-up, místo a zdroje. Samostatně vyřešit adresní rozpor Lucky Pery a dohledat potvrzení skutečného odehrání koncertů s event_status unknown.

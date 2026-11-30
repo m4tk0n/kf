@@ -151,5 +151,108 @@
     "verification_level": "event_listing_and_independent_report",
     "checked_at": "2026-12-01",
     "notes": "Bandzone uvádí šest účinkujících; nezávislý report potvrzuje, že všech šest vystoupilo. Pořadí vystoupení ostatních kapel ani jejich časy nejsou doloženy."
+  },
+  {
+    "type": "event",
+    "key": "event-vyvrhells-v-parlaci-2026-09-12-plzen",
+    "name": "VYVRHELLS V PARLÁČI",
+    "name_normalized": "vyvrhellsvparlaci",
+    "event_type": "concert",
+    "date_from": "2026-09-12",
+    "date_to": "2026-09-12",
+    "time_start": "19:00:00",
+    "time_end": "23:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-parlament-club-plzen",
+    "venue": "Parlament Club",
+    "address": "Kollárova 840/2, 301 00 Plzeň",
+    "postal_code": null,
+    "description": "Koncert pořádaný S.A.S.; oznámené pořadí kapel: T.B.N., S.A.S., Einhorn Krieger a Inseminační stanice.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-tbn",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-sas-parlac-bandzone-announcement"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-sas-parlac-bandzone-announcement"
+        ]
+      },
+      {
+        "band_key": "band-einhorn-krieger",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-sas-parlac-bandzone-announcement"
+        ]
+      },
+      {
+        "band_key": "band-inseminacni-stanice",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-sas-parlac-bandzone-announcement",
+          "source-inseminacni-bandzone-profile"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-sas-parlac-bandzone-announcement",
+        "role": "organizer_announcement",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "bands.sort_order",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-parlament-club-goout-profile",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "organizer_announcement_and_venue_profile",
+    "checked_at": "2026-12-01",
+    "notes": "Oznámení S.A.S. uvádí začátek v 19:00; výpis koncertu na Bandzone uvádí 20:00–23:55. Skutečné odehrání není nezávisle potvrzeno."
   }
 ]

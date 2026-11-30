@@ -1,0 +1,58 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-hospoda-na-lazarce-nyrany",
+    "name": "Hospoda Na Lazarce",
+    "name_normalized": "hospodanalazarce",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nýřany",
+    "address": "Revoluční 811, 330 23 Nýřany",
+    "postal_code": "33023",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.facebook.com/pivnicenalazarce",
+    "website_domain": "facebook.com/pivnicenalazarce",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420721823096",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hospoda v Nýřanech, ve které se koná Den horníků na Lazarce.",
+    "operator": null,
+    "venue_type": "pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-na-lazarce-firmycz-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "phone",
+          "website"
+        ]
+      },
+      {
+        "key": "source-den-horniku-vikendo-event",
+        "role": "event_venue_source",
+        "supports": [
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": null
+  }
+]

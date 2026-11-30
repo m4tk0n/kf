@@ -1,0 +1,59 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-parlament-club-plzen",
+    "name": "Parlament Club",
+    "name_normalized": "parlamentclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": "Kollárova 840/2, 301 00 Plzeň",
+    "postal_code": "30100",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.facebook.com/parlament.plzen",
+    "website_domain": "facebook.com/parlament.plzen",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420739781500",
+    "email": "parlamentclub.plzen@gmail.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rockový klub v Plzni; koncerty se konají ve spodní sklepní části.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-parlament-club-goout-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "phone",
+          "email",
+          "website"
+        ]
+      },
+      {
+        "key": "source-sas-parlac-bandzone-announcement",
+        "role": "event_venue_source",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": null
+  }
+]

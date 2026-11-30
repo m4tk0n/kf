@@ -1,0 +1,64 @@
+[
+  {
+    "type": "band",
+    "key": "band-inseminacni-stanice",
+    "name": "Inseminační stanice",
+    "name_normalized": "inseminacnistanice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "genres": [
+      "aggro-punk"
+    ],
+    "genre": "aggro-punk",
+    "genre_id": null,
+    "description": "Brněnská punková kapela vzniklá v roce 2008.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/inseminacnistanice",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "2008",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-inseminacni-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-sas-parlac-bandzone-announcement",
+        "role": "event_announcement",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

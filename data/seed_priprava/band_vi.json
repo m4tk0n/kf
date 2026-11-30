@@ -1,0 +1,71 @@
+[
+  {
+    "type": "band",
+    "key": "band-vision-days",
+    "name": "Vision Days",
+    "name_normalized": "visiondays",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brněnec",
+    "city_id": null,
+    "genres": [
+      "punk-ska"
+    ],
+    "genre": "punk-ska",
+    "genre_id": null,
+    "description": "Česká punk-ska kapela z Brněnce.",
+    "website": "http://www.visiondays.cz/",
+    "website_domain": "visiondays.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/visiondays",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-vision-days-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "website"
+        ]
+      },
+      {
+        "key": "source-ee-visiondays-jh-bandzone-event",
+        "role": "event_listing",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-ee-visiondays-litomerice-darkzin-event",
+        "role": "event_listing",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

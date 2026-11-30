@@ -1,51 +1,62 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Volant / Punk Floid / Dukla Vozovna – 3-edge network",
+  "current_batch": "S.A.S. / T.B.N. / E!E / Stamp Out System – next 3-edge network",
   "scope": {
     "root_band_keys": [
-      "band-volant",
-      "band-punk-floid",
-      "band-dukla-vozovna"
+      "band-sas",
+      "band-tbn",
+      "band-ee",
+      "band-stamp-out-system"
     ],
     "depth_limit": 3,
-    "depth_definition": "Band–Event = 1 hrana; Event–Band = 1 hrana; Band–Event = 1 hrana. Vazba Event–Venue je evidována navíc."
+    "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 7,
-    "events": 2,
-    "venues": 2,
-    "sources": 12
+    "bands": 13,
+    "events": 8,
+    "venues": 7,
+    "sources": 32
   },
   "completed_paths": [
     {
-      "root": "band-volant",
+      "root": "band-sas",
       "depth": 3,
       "path": [
-        "band-volant",
-        "event-volant-30-let-2026-01-22-praha",
-        "band-dukla-vozovna",
-        "event-vyvrhell-fest-2026-02-07-plzen"
+        "band-sas",
+        "event-den-horniku-na-lazarce-2026-08-29-nyrany",
+        "band-tbn",
+        "event-vyvrhells-v-parlaci-2026-09-12-plzen"
       ]
     },
     {
-      "root": "band-punk-floid",
+      "root": "band-tbn",
       "depth": 3,
       "path": [
-        "band-punk-floid",
-        "event-volant-30-let-2026-01-22-praha",
-        "band-volant",
-        "event-vyvrhell-fest-2026-02-07-plzen"
+        "band-tbn",
+        "event-den-horniku-na-lazarce-2026-08-29-nyrany",
+        "band-sas",
+        "event-vyvrhells-v-parlaci-2026-09-12-plzen"
       ]
     },
     {
-      "root": "band-dukla-vozovna",
+      "root": "band-ee",
       "depth": 3,
       "path": [
-        "band-dukla-vozovna",
-        "event-volant-30-let-2026-01-22-praha",
-        "band-volant",
-        "event-vyvrhell-fest-2026-02-07-plzen"
+        "band-ee",
+        "event-ee-vision-days-2026-02-06-jindrichuv-hradec",
+        "band-vision-days",
+        "event-ee-vision-days-2026-02-13-litomerice"
+      ]
+    },
+    {
+      "root": "band-stamp-out-system",
+      "depth": 3,
+      "path": [
+        "band-stamp-out-system",
+        "event-vyvrhell-fest-2026-02-07-plzen",
+        "band-sas",
+        "event-den-horniku-na-lazarce-2026-08-29-nyrany"
       ]
     }
   ],
@@ -65,34 +76,70 @@
   },
   "open_tasks": [
     {
-      "key": "verify-jan22-held-status",
-      "depth": 1,
-      "status": "open",
-      "description": "Dohledat nezávislý doklad skutečného odehrání koncertu 22. 1. 2026 v Lucerna Music Baru."
-    },
-    {
-      "key": "expand-sas-depth4",
+      "key": "expand-vision-days-depth4",
       "depth": 4,
       "status": "open",
-      "description": "Projít koncertní archiv S.A.S. a navázat přes další relevantní akce."
+      "description": "Prohledat koncertní archiv Vision Days a navázat přes další relevantní akce."
     },
     {
-      "key": "expand-tbn-depth4",
+      "key": "expand-inseminacni-stanice-depth4",
       "depth": 4,
       "status": "open",
-      "description": "Projít koncertní archiv T.B.N. a ověřit další koncertní vazby."
+      "description": "Prohledat koncertní archiv Inseminační stanice; zpracovat další akce s CZ/SK prioritními kapelami."
     },
     {
-      "key": "expand-ee-depth4",
+      "key": "expand-bulac-depth4",
       "depth": 4,
       "status": "open",
-      "description": "Projít oficiální koncertní archiv E!E a navázat přes další line-upy."
+      "description": "Prohledat koncertní archiv Bulač a ověřit další koncertní vazby."
+    },
+    {
+      "key": "expand-drtimosaz-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Drtimosaz a navázat přes relevantní akce."
     },
     {
       "key": "expand-stamp-out-system-depth4",
       "depth": 4,
       "status": "open",
-      "description": "Ověřit samostatný profil Stamp Out System a jeho koncertní archiv."
+      "description": "Prohledat koncertní archiv Stamp Out System a ověřit další koncerty."
+    },
+    {
+      "key": "expand-sas-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Doplnit další koncertní historii S.A.S. v roce 2026 a ověřit line-upy."
+    },
+    {
+      "key": "expand-tbn-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Doplnit další koncertní historii T.B.N. a celý archiv."
+    },
+    {
+      "key": "expand-ee-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Prohledat další položky oficiálního kalendáře a Bandzone archivu E!E."
+    },
+    {
+      "key": "verify-vyvrhells-parlac-held",
+      "depth": 1,
+      "status": "open",
+      "description": "Najít report nebo fotografie potvrzující skutečné odehrání 12. 9. 2026 v Parlament Clubu."
+    },
+    {
+      "key": "resolve-lucky-pery-address",
+      "depth": 0,
+      "status": "open",
+      "description": "Vyřešit rozpor mezi adresou Rezkova 256 a 9. května 256/II; do té doby ponechat address null."
+    },
+    {
+      "key": "verify-jan22-held-status",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat nezávislý doklad skutečného odehrání koncertu 22. 1. 2026 v Lucerna Music Baru."
     },
     {
       "key": "resolve-punk-floid-city",
@@ -102,9 +149,11 @@
     }
   ],
   "notes": [
-    "Všechna nová data zůstávají pending.",
-    "Event 22. 1. 2026 má event_status unknown, protože nebyl nalezen nezávislý doklad skutečného odehrání.",
-    "Event 7. 2. 2026 má event_status held na základě nezávislého reportu.",
-    "Soubor data/seed_priprava/undefined zůstal nedotčen; není v indexu ani součástí nového katalogu."
+    "Všechny nové entity zůstávají pending.",
+    "Eventy 20. 2., 21. 3. a 29. 8. 2026 mají event_status held na základě archivů odehraných koncertů nebo následného potvrzení účinkující kapely.",
+    "Eventy E!E & Vision Days 6. 2. a 13. 2. a VYVRHELLS V PARLÁČI 12. 9. mají event_status unknown; dostupné zdroje zatím nedokládají skutečné odehrání.",
+    "U Lucky Pery je adresa ponechána null kvůli rozporu zdrojů.",
+    "Země jsou v polích country/country_code uloženy jako ISO alpha-2 kódy, nikoli jako číselná ID.",
+    "Produkční import nebyl proveden."
   ]
 }

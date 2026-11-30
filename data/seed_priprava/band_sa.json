@@ -14,20 +14,26 @@
     "genre": "punk rock",
     "genre_id": null,
     "description": "Nýřanská punk-rocková kapela.",
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
+    "website": "https://s-a-s51.webnode.cz/",
+    "website_domain": "s-a-s51.webnode.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
     "bandzone_url": "https://bandzone.cz/sas",
     "bandzone_verification_status": "verified",
     "bandzone_verified_at": "2026-12-01",
-    "phone": null,
-    "phones": [],
-    "email": null,
-    "emails": [],
+    "phone": "+420606583591",
+    "phones": [
+      "+420606583591",
+      "+420607549420",
+      "+420775261515"
+    ],
+    "email": "S.A.S.punk.cz@seznam.cz",
+    "emails": [
+      "S.A.S.punk.cz@seznam.cz"
+    ],
     "logo_url": null,
     "instagram_url": null,
     "youtube_url": null,
@@ -45,7 +51,14 @@
         "key": "source-sas-bandzone-profile",
         "role": "band_profile",
         "supports": [
-          "name"
+          "name",
+          "city",
+          "genres",
+          "website",
+          "email",
+          "phone",
+          "phones",
+          "event_report"
         ]
       },
       {
@@ -57,6 +70,13 @@
           "genres",
           "formed",
           "event_participation"
+        ]
+      },
+      {
+        "key": "source-sas-official-website",
+        "role": "official_band_website",
+        "supports": [
+          "website"
         ]
       }
     ],

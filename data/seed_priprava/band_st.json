@@ -21,9 +21,9 @@
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/stampoutsystemsos",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
     "phone": null,
     "phones": [],
     "email": null,
@@ -59,6 +59,15 @@
         "supports": [
           "formed",
           "event_participation"
+        ]
+      },
+      {
+        "key": "source-stamp-out-system-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres"
         ]
       }
     ],
