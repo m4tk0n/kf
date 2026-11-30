@@ -31,12 +31,11 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie kapely Rozpor – návaznost na festivaly Punk Island a další koncertní místa.
-- **Uloženo z oficiální biografie:** 2. 10. 1999 první koncert v garážovém komplexu Pionierska; 26. 11. 1999 koncert v DK Dúbravka; 30. 6. 2001 koncert v garážích pod Prístavným mostom s Postoi, Úkryt, Menzes, P.P. a Rozpor.
-- **Nové soubory:** `event_1999_ro.json` (2 akce), `event_2001_ro.json` (1 akce), `venue_pi.json`, `venue_dk.json`, `venue_ga.json`.
-- **Nové profily:** Postoi, Úkryt, Menzes a P.P. mají kompletní profilová pole, ale zatím jen základní identitu z oficiální biografie; jejich samostatné profily čekají na ověření.
-- **Venue:** Pionierska a Garáže pod Prístavným mostom jsou historické DIY prostory bez přesného čísla/GPS; DK Dúbravka je na Saratovské 2/A.
-- **Další úkol:** ověřit samostatné identity čtyř kapel z koncertu 30. 6. 2001 a pokračovat dalšími historickými koncerty Rozporu.
+- **Aktivní větev:** koncertní historie Rozporu a bratislavské Oi!/punk scény 1999–2002.
+- **Profily doplněné:** Postoi (Bratislava, Oi!/punk, track Továreň na kompilaci 2002, kytarista Babulo); Úkryt (Bratislava, punk/Oi!, alias Odtál Potál, člen Rumun); P.P. / Punkoví páni (Bratislava, punk rock, zakladatelé Gubo a Blejco).
+- **Vazby:** Stanaz vznikl po rozpadu Úkrytu a Postoi; P.P. vznikli po rozpadu St.Oi!. Tyto vazby jsou doloženy dobovým scénickým reportem a oficiální biografií Rozporu.
+- **Menzes:** zůstává samostatný neověřený profil; novější grindcore kapela Menzes z Moldavy nad Bodvou (vznik 2018) se neslučuje s účastníkem bratislavské akce 2001 bez důkazu.
+- **Další úkol:** ověřit identitu a samostatné profily Menzes z roku 2001; pokračovat koncertní historií bratislavských kapel a propojením na Stanaz.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -284,3 +283,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita tří koncertů Rozporu z let 1999 a 2001: správné event soubory a prefixy, názvy kapel v lineup variants opraveny, všechny band/source reference existují. Pionierska garage venue správně zařazena do `venue_ga.json` podle názvu „Garážový komplex“. | `event_1999_ro.json`, `event_2001_ro.json`, `venue_ga.json`, `venue_dk.json`, `index.json` | `51c41f38d941f0e39212bb3a8aa20c33ebd58135` + opravy | Dohledat samostatné profily Postoi, Úkryt, Menzes a P.P. a pokračovat koncertní historií. |
+
+
+| 2026-11-30 | Doplněny profily Postoi, Úkryt a P.P. podle oficiální biografie Rozporu a dobového reportu Real Enemy. Postoi propojeno s kompilací Punk Rock Made in Slovakia vol. 3 (2002); Úkryt s aliasem Odtál Potál a členem Rumun; P.P. se zakladateli Gubo a Blejco. Menzes zůstává neověřen a není sloučen s pozdější kapelou stejného jména. | `band_po.json`, `band_uk.json`, `band_pp.json`, `source_po.json`, `source_re.json`, `source_ro.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Ověřit Menzes a pokračovat bratislavskou Oi! scénou. |

@@ -6,12 +6,15 @@
     "name_normalized": "ukryt",
     "country": "SK",
     "country_code": "SK",
-    "city": null,
+    "city": "Bratislava",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk rock",
+      "Oi!"
+    ],
+    "genre": "punk rock / Oi!",
     "genre_id": null,
-    "description": null,
+    "description": "Bratislavská punkrocková/Oi! kapela, která vystupovala na začátku 2000s. Vznikla z dřívější formace Odtál Potál; její zpěvák a baskytarista Roman „Rumun“ později přešel do Rozporu. Po rozpadu Úkrytu vznikl také projekt Stanaz.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -31,23 +34,45 @@
     "youtube_url": null,
     "bandcamp_url": null,
     "spotify_url": null,
-    "aliases": [],
+    "aliases": [
+      "Odtál Potál"
+    ],
     "formed": null,
-    "members": [],
+    "members": [
+      {
+        "name": "Roman „Rumun“",
+        "role": "zpěv, baskytara",
+        "period": "člen Úkrytu před příchodem do Rozporu v červnu 2001"
+      }
+    ],
     "classification": "priority_cz_sk_punk",
-    "confidence": 0.75,
+    "confidence": 0.95,
     "matched_band_id": null,
     "sources": [
       {
         "key": "source-rozpor-official-biography",
-        "role": "concert_lineup",
+        "role": "band_history_and_member_history",
         "supports": [
           "name",
+          "city",
+          "genre",
+          "alias Odtál Potál",
+          "member Rumun",
           "concert_participation"
+        ]
+      },
+      {
+        "key": "source-bratislava-scene-2007",
+        "role": "scene_report",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "relationship_to_Stanaz"
         ]
       }
     ],
-    "notes": "Kapela uvedená v oficiální biografii Rozporu jako účinkující na koncertě v Bratislavě 30. 6. 2001. Země SK vyplývá z kontextu místní bratislavské Oi! scény; město původu, žánr, rok vzniku a kontaktní profily nebyly individuálně ověřeny.",
+    "notes": "Oficiální biografie Rozporu uvádí Úkryt (ex-Odtál Potál), kde Rumun zpíval a hrál na baskytaru; v roce 2001 přešel do Rozporu. Report o bratislavské scéně uvádí, že Stanaz vznikl po rozpadu Úkrytu a Postoi.",
     "status": "pending"
   }
 ]
