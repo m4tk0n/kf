@@ -10837,5 +10837,35 @@
       "future_event"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-punk-island-2005-punkportal",
+    "name": "Punk Island 2005 – dobový program po dnech",
+    "url": "https://www.punkportal.hu/article.php?id=525",
+    "publisher": "Punk Portál",
+    "source_type": "contemporary_festival_program",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "venue",
+      "friday_lineup",
+      "saturday_lineup"
+    ],
+    "limitations": [
+      "Line-up se v některých jménech liší od PUNKGEN; uchovávat samostatnou variantu."
+    ]
+  },
+  {
+    "id": "src-punk-island-2008-punkgen",
+    "name": "Punk Island 2008 – archiv koncertů a festivalový program",
+    "url": "https://punkgen.sk/koncerty.php?year=2008",
+    "publisher": "PUNKGEN",
+    "source_type": "community_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "festival_dates",
+      "venue",
+      "extended_lineup"
+    ]
   }
 ]
