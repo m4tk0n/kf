@@ -13,7 +13,7 @@
     ],
     "genre": "punk rock",
     "genre_id": null,
-    "description": null,
+    "description": "Česká punkrocková kapela z Lánova, založená v roce 2003. V pětičlenné sestavě používá také akordeon.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -34,25 +34,107 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 2003,
     "members": [],
     "classification": "priority_cz_sk_punk",
-    "confidence": 0.88,
+    "confidence": 0.99,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
       {
-        "key": "source-visiondays-event-2026-01-23-bandzone",
-        "role": "concert_event_performer_profile",
+        "key": "source-driak-bandzone-profile",
+        "role": "band_profile",
         "supports": [
           "name",
           "city",
           "country",
           "genre",
+          "formed",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-driak-darkzin-profile",
+        "role": "band_database",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-driak-bandzone-2026-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "concert_history_2026"
+        ]
+      },
+      {
+        "key": "source-vd-driak-bratislava-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-kolin-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-praha-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-vimperk-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-usti-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-olomouc-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-as-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-kladno-2026",
+        "role": "concert_event",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vd-driak-rakovnik-2026",
+        "role": "concert_event",
+        "supports": [
           "event_participation"
         ]
       }
     ],
-    "notes": "Minimální profil založený na údajích uvedených v detailu koncertu Vision Days na Bandzone. Samostatný profil a další koncertní historie čekají na ověření."
+    "notes": "Bandzone a Darkzin shodně uvádějí původ v Lánově, punk rock a rok vzniku 2003. Koncertní historie 2026 se rozšiřuje přes samostatné doložené akce."
   }
 ]
