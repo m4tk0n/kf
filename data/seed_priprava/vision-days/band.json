@@ -3,29 +3,92 @@
   "name": "Vision Days",
   "country_code": "CZ",
   "city": "Brněnec",
-  "genres": ["Ska punk"],
+  "genres": [
+    "Ska punk"
+  ],
   "active": true,
   "formed_year": 1990,
   "members_2025": [
-    {"name":"IAn","role":"kytara, zpěv"},
-    {"name":"Krtek","role":"kytara, zpěv"},
-    {"name":"Sančéz","role":"harmonika, zpěv"},
-    {"name":"Míra","role":"basa, zpěv"},
-    {"name":"Dominik","role":"bicí"},
-    {"name":"Pájin","role":"harmonika, pozoun, zpěv"},
-    {"name":"Filip","role":"záskok basa, kytara"}
+    {
+      "name": "IAn",
+      "role": "kytara, zpěv"
+    },
+    {
+      "name": "Krtek",
+      "role": "kytara, zpěv"
+    },
+    {
+      "name": "Sančéz",
+      "role": "harmonika, zpěv"
+    },
+    {
+      "name": "Míra",
+      "role": "basa, zpěv"
+    },
+    {
+      "name": "Dominik",
+      "role": "bicí"
+    },
+    {
+      "name": "Pájin",
+      "role": "harmonika, pozoun, zpěv"
+    },
+    {
+      "name": "Filip",
+      "role": "záskok basa, kytara"
+    }
   ],
   "discography_highlights": [
-    {"year":2022,"title":"Lifehack","type":"album"},
-    {"year":2019,"title":"It's time","type":"album"},
-    {"year":2016,"title":"Dokonalý svět","type":"album"},
-    {"year":2013,"title":"Don't worry be punk","type":"album"},
-    {"year":2010,"title":"Viva la ironie","type":"album"},
-    {"year":2008,"title":"Proti srsti","type":"album"},
-    {"year":2005,"title":"Na háku","type":"album"},
-    {"year":2002,"title":"Řetěz od boudy","type":"album"},
-    {"year":2000,"title":"Before everything ...","type":"album"},
-    {"year":1998,"title":"New cult","type":"album"}
+    {
+      "year": 2022,
+      "title": "Lifehack",
+      "type": "album"
+    },
+    {
+      "year": 2019,
+      "title": "It's time",
+      "type": "album"
+    },
+    {
+      "year": 2016,
+      "title": "Dokonalý svět",
+      "type": "album"
+    },
+    {
+      "year": 2013,
+      "title": "Don't worry be punk",
+      "type": "album"
+    },
+    {
+      "year": 2010,
+      "title": "Viva la ironie",
+      "type": "album"
+    },
+    {
+      "year": 2008,
+      "title": "Proti srsti",
+      "type": "album"
+    },
+    {
+      "year": 2005,
+      "title": "Na háku",
+      "type": "album"
+    },
+    {
+      "year": 2002,
+      "title": "Řetěz od boudy",
+      "type": "album"
+    },
+    {
+      "year": 2000,
+      "title": "Before everything ...",
+      "type": "album"
+    },
+    {
+      "year": 1998,
+      "title": "New cult",
+      "type": "album"
+    }
   ],
   "official_website": "https://www.visiondays.cz/",
   "bandzone": "https://bandzone.cz/visiondays",
@@ -45,5 +108,7 @@
     "formed_year": "single_secondary_source",
     "members": "official_band_history_2025"
   },
-  "status": "pending"
+  "status": "pending",
+  "url": "https://www.visiondays.cz/",
+  "phone": "+420 604 579 351"
 }
