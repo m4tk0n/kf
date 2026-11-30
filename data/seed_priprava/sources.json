@@ -13529,5 +13529,109 @@
       "history"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-fosgen-cirofest-2024-video",
+    "name": "FOSGEN – Čírofest 2024 (video)",
+    "url": "https://www.youtube.com/watch?v=RiAXZs-u96Q",
+    "publisher": "Paul Liquib - Production",
+    "source_type": "performance_video",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_performance",
+      "event_identity"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fosgen-pisek-2024-benefit",
+    "name": "Benefiční koncert punkových kapel – Písek 6. 12. 2024",
+    "url": "https://www.ddaskoly.cz/aktualne-domov-pisek?mainSection-dataAggregatorCalendar-9795393-date=202603&paginator-page=4",
+    "publisher": "Dětský domov, MŠ, ZŠ a Praktická škola Písek",
+    "source_type": "official_event_announcement",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_venue",
+      "lineup",
+      "event_start_time"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fosgen-barbarfest-2025",
+    "name": "BARBAR FEST 2025 – program čtvrtek",
+    "url": "https://bandzone.cz/koncert/549253-radoskov-barbarska-osada-barbar-fest",
+    "publisher": "Bandzone / správce koncertu",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_venue",
+      "lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fosgen-afed-protest-2025",
+    "name": "Hudbou proti SPD – zpráva o punkovém happeningu",
+    "url": "https://afed.cz/text/8530/hudbou-proti-spd?lang=czech",
+    "publisher": "Anarchistická federace",
+    "source_type": "event_report",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_location",
+      "band_performance",
+      "event_report"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fosgen-punkgen-pardubice-2025",
+    "name": "PUNKGEN – koncerty 2025, Pardubice 7. 11.",
+    "url": "https://www.punkgen.sk/koncerty.php?year=2025",
+    "publisher": "PUNKGEN",
+    "source_type": "concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_city",
+      "event_venue",
+      "lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fosgen-crossclub-2026",
+    "name": "PUNK NIGHT 18:00 – Cross Club 7. 5. 2026",
+    "url": "https://www.crossclub.cz/cs/program/8517-punk-night-18-00-dnb-dbear-night/",
+    "publisher": "Cross Club",
+    "source_type": "official_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_time",
+      "event_venue",
+      "lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fosgen-jump-or-die-2026",
+    "name": "Jump or Die Fest 2026 (vol. 3) – program",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/jump-or-die-fest-2026-vol-3-/",
+    "publisher": "Darkzin",
+    "source_type": "event_archive_and_program",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_venue",
+      "venue_address",
+      "lineup",
+      "performance_times",
+      "band_genre"
+    ],
+    "status": "pending"
   }
 ]
