@@ -3007,12 +3007,14 @@
     "id": "rozruch",
     "name": "ROZRUCH",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "oi punk"
+    ],
     "sources": [
       "src-punkgen-archive",
       "src-ruzomberok-punk-night-rebels-2026"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "Ružomberok municipal event listing identifies ROZRUCH as an oi-punk band from Znojmo.",
     "event_ids": [
       "punkgen-2026-brno-04-18",
       "punkreas-2026-02-21-ruzomberok-nove-korzo",
@@ -3020,7 +3022,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Znojmo",
     "url": null,
     "phone": null
   },
@@ -4481,20 +4483,20 @@
     "name": "MUNICIA",
     "country_code": "SK",
     "genres": [
-      "punk"
+      "oi crust"
     ],
     "sources": [
       "src-punkaci-2024-goout",
       "src-ruzomberok-punk-night-rebels-2026"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "Ružomberok municipal event listing confirms Bratislava origin and describes MUNICIA as oi/crust; concert participation is independently listed in PUNKGEN.",
     "event_ids": [
       "punkaci-detom-2024",
       "punkreas-2026-02-21-ruzomberok-nove-korzo"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Bratislava",
     "url": null,
     "phone": null
   },
@@ -6673,18 +6675,20 @@
     "id": "rror",
     "name": "RROR",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "rock'n'roll"
+    ],
     "sources": [
       "src-punkgen-2026-archive",
       "src-ruzomberok-punk-night-rebels-2026"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Ružomberok municipal event listing identifies RRor as a dirty rock'n'roll band from Brezová pod Bradlom.",
     "event_ids": [
       "punkreas-2026-02-21-ruzomberok-nove-korzo"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Brezová pod Bradlom",
     "url": null,
     "phone": null
   },
@@ -6692,13 +6696,15 @@
     "id": "zlocin",
     "name": "ZLOČIN",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "hardcore punk"
+    ],
     "sources": [
       "src-punkgen-2026-archive",
       "src-hapsy-sitnan-2026",
       "src-ruzomberok-punk-night-rebels-2026"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Ružomberok municipal event listing confirms Liptovský Mikuláš origin and describes ZLOČIN as hardcore punk.",
     "event_ids": [
       "sitnan-2026-03-14-martin-vcelin",
       "punkreas-2026-02-21-ruzomberok-nove-korzo",
@@ -6706,7 +6712,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Liptovský Mikuláš",
     "url": null,
     "phone": null
   },
@@ -18973,6 +18979,146 @@
     "tour_ids": [],
     "verification": "official_interview_and_event_listing",
     "status": "pending",
+    "phone": null
+  },
+  {
+    "id": "favorite-obsession",
+    "name": "Favorite Obsession",
+    "country_code": "CZ",
+    "genres": [
+      "shoegaze",
+      "dream pop"
+    ],
+    "sources": [
+      "src-favorite-obsession-plzenskahudba",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Plzeňská hudba confirms Most origin and shoegaze; PUNKGEN 2026 archive documents the band in a shared concert lineup.",
+    "event_ids": [
+      "punkgen-2026-01-23-trnava-kubik"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Most",
+    "url": "https://bandzone.cz/_111644",
+    "phone": null
+  },
+  {
+    "id": "forrest-trump",
+    "name": "Forrest Trump",
+    "country_code": "CZ",
+    "genres": [],
+    "sources": [
+      "src-forrest-trump-plzenskahudba",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Plzeňská hudba confirms Domažlice origin and concert history; genre is left unclassified because the profile labels it only as other.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Domažlice",
+    "url": "https://bandzone.cz/_114106",
+    "phone": null
+  },
+  {
+    "id": "fvck-kvlt",
+    "name": "FVCK_KVLT",
+    "country_code": "SK",
+    "genres": [
+      "rap",
+      "trap",
+      "punk"
+    ],
+    "sources": [
+      "src-fvck-kvlt-kabinet",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Kabinet Records identifies FVCK_KVLT as Denis Bango's project and describes its rap/trap sound with punk-scene DIY influences.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Trnava",
+    "url": "https://www.kabinetrecords.cz/kapela/7/fvck_kvlt/",
+    "phone": null
+  },
+  {
+    "id": "bigger-half",
+    "name": "BIGGER HALF",
+    "country_code": "PL",
+    "genres": [
+      "punk",
+      "dub"
+    ],
+    "sources": [
+      "src-bigger-half-bandcamp",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Official Bandcamp identifies Nowy Sącz, Poland and describes the project as punk/dub; PUNKGEN lists the band in the 2026 Forever Megashit program.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Nowy Sącz",
+    "url": "https://biggerhalf.bandcamp.com/",
+    "phone": null
+  },
+  {
+    "id": "xcharlesdelongex",
+    "name": "xCHARLESDeLONGEx",
+    "country_code": "SK",
+    "genres": [
+      "hardcore punk"
+    ],
+    "sources": [
+      "src-xcharlesdelongex-bandcamp",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Official Bandcamp release and Czechcore concert listing identify the Slovak band and describe its fast hardcore-punk sound.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://xcharlesdelongex.bandcamp.com/",
+    "phone": null
+  },
+  {
+    "id": "laskar",
+    "name": "LASKAR",
+    "country_code": "SK",
+    "genres": [
+      "screamo",
+      "emoviolence",
+      "post-hardcore"
+    ],
+    "sources": [
+      "src-laskar-bandcamp",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Official Bandcamp identifies Prievidza, Slovakia and tags the release as punk, emo, emoviolence, post-hardcore and screamo.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Prievidza",
+    "url": "https://laskarband.bandcamp.com/",
+    "phone": null
+  },
+  {
+    "id": "clavv",
+    "name": "CLAVV",
+    "country_code": "DE",
+    "genres": [
+      "occult punk",
+      "black punk"
+    ],
+    "sources": [
+      "src-clavv-bandcamp",
+      "src-punkgen-2026-archive"
+    ],
+    "verification": "Official Bandcamp identifies Germany and occult-punk style; PUNKGEN lists CLAVV in the 5 June 2026 Brno bill with Slovak bands.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://clavv.bandcamp.com/",
     "phone": null
   }
 ]
