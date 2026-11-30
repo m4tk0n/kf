@@ -475,3 +475,15 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Klub Kréta v Kralupech nad Vltavou byl dále zpřesněn: městský zápis z 8. 3. 2011 uvádí restauraci Kréta, čp. 106, v ulici 28. října; záznam venue nyní používá adresu 28. října 106, 278 01. Historické koncertní zdroje dokládají užívání prostoru jako music klub Kréta nejpozději v březnu 2009. Není zatím potvrzeno, zda šlo po celou dobu o totožný provozní klub.
 - Družba: doplněna historie z Punk.cz – původní přezdívky Fešo a Balkán (kytary), Gríša (baskytara), později Vašoc po odchodu Balkána; první demo Poslední punker (2004). Plná jména členů nejsou doložena a nebyla domýšlena. Zdroje Družby jsou uloženy do existujícího agregovaného souboru `source_dr.json` společně s dalšími D-zdroji.
 - Po synchronizaci indexu/statusu: 247 kapel, 103 eventů, 75 míst, 324 zdrojů, 4 turné.
+
+
+## Volant – rekurzivní síť koncertů 2026 (2026-11-30)
+
+- Načten oficiální archiv `https://www.volant.cz/konc_main.php?year=2026` a doplňkově aktuální hlavní web Volantu. Archiv obsahuje desítky koncertních položek od ledna do prosince 2026.
+- Založeno 49 nových samostatných eventů do `event_2026_vo.json`; zachovány jednotlivé koncerty ve stejný den v různých městech. Časy jsou ukládány jako časy vystoupení Volantu, nikoli jako začátek celé akce. Line-upy jsou označeny jako částečné tam, kde archiv uvádí jen část programu nebo „a další“.
+- Založeno 25 nových minimálních profilů míst do `venue_vo.json`; neověřené adresy, provozovatelé a další údaje zůstávají null. U soukromých akcí a položek s neurčeným areálem zůstává `venue_key` null.
+- Existující eventy 11. 4. Ostrava (Houba + Vision Days), 26. 6. PUNK FEST HNAČOV, 24. 7. BEZ ŠANCE FEST XII. a 14. 11. Krásný Volant fest nebyly duplikovány; doplněna oficiální archivní source vazba a u 11. 4. také účast Volantu.
+- Přidán zdroj `source-volant-2026-official-archive` do `source_vo.json`; nové entity zaindexovány. Stav skutečného odehrání zůstává `unknown`, protože samotný archivní záznam není nezávislým potvrzením realizace.
+- Další krok: doplnit celé line-upy a profily nově objevených kapel (zejména Dukla vozovna, MIMO, Fousatej Hat, Projekt X, Záviš, Baumaxa a další); ověřit adresy a identity nových míst; dohledat reporty/fotografie potvrzující odehrání. Poté rozšířit koncertní historii nově objevených prioritních CZ/SK kapel do hloubky 10 hran.
+- Počty po této dávce: 247 kapel, 152 eventů, 100 míst, 325 zdrojů, 4 turné.
+- Produkční import: zakázán.
