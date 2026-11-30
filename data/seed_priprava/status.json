@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 159,
+    "bands": 165,
     "events": 35,
     "venues": 34,
-    "sources": 180
+    "sources": 200
   },
   "open_tasks": [
     {
@@ -122,6 +122,12 @@
       "type": "tour_concert_history",
       "status": "doing",
       "description": "Uloženo 12 detailních zastávek turné Staré Pušky – JAK POSTARU TOUR / host Proti Směru v roce 2022. Všechny účasti jsou listed / event_status unknown. Ověřit skutečné odehrání, případně doplnit další účinkující a historii míst; poté pokračovat archivy Proti Směru 2007–2013 a The Fialky 2008–2009."
+    },
+    {
+      "id": "PUNK-LEGENDS-RECURSIVE-NETWORK",
+      "type": "band_concert_history_and_lineup",
+      "status": "doing",
+      "description": "Výzkumná větev kapel NVÚ, !V.V.Ú., Mladé Rozlety, Bella Fica, Konflikt, Znouzectnost, Zeměžluč, Inseminační stanice, Punkreas (SK), Punk Floid a VPV (Veteráni příští války). Deduplikováno: NVÚ, Mladé Rozlety, Konflikt, Zeměžluč a Punkreas již existovaly; jejich profily byly doplněny. Přidány samostatné profily !V.V.Ú., Bella Fica, Znouzectnost, Inseminační stanice, Punk Floid a VPV. Pokračovat úplnými koncertními archivy a line-upy, zejména Punk Floid 2004–2007, oficiálním kalendářem !V.V.Ú. a archivem Zeměžluč; propojovat přes sdílené akce, nikoli pouze přes podobné interprety."
     }
   ]
 }
