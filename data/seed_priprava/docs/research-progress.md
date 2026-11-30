@@ -239,4 +239,7 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 | 2026-11-30 | Ověřena integrita Punk Island vol. 2 (2003): 14 unikátních kapel, tři oddělené lineup variants, čtyři datové varianty, žádné chybějící band/source reference ani indexové cesty. | `event_2003_pu.json`, `index.json`, `status.json` | `9578300bc69f598bc959055f592da0110584640a` | Pokračovat ročníkem 2002; ponechat otevřený rozpor data 2003. |
 
 
-| 2026-11-30 | Punk Island vol. 1 (2002) uložen jako `event_2002_pu.json`. Zóna A archiv potvrzuje datum 19. 7. 2002, Dobrohošť a tři jmenovité účinkující; historie Konfliktu dokládá celkem 26 kapel a 1300 návštěvníků. Neznámých 23 jmen a přesné venue zůstávají otevřené, bez odhadů. | `event_2002_pu.json`, `source_pu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Dohledat 23 chybějících jmen a pokračovat ověřováním ostatních ročníků. |
+| 2026-11-30 | Punk Island vol. 1 (2002) uložen jako `event_2002_pu.json`. Zóna A archiv potvrzuje datum 19. 7. 2002, Dobrohošť a tři jmenovité účinkující; historie Konfliktu dokládá celkem 26 kapel a 1300 návštěvníků. Neznámých 23 jmen a přesné venue zůstávají otevřené, bez odhadů. | `event_2002_pu.json`, `source_pu.json`, `index.json`, `status.json`, tento soubor | `2950bfc4f5a6d083b37cdb5b1e7b6cc1f132bd55` | Dohledat 23 chybějících jmen a pokračovat ověřováním ostatních ročníků. |
+
+
+| 2026-11-30 | Ověřena integrita Punk Island vol. 1: 3 známé band keys, 3 zdroje, indexové cesty existují; celkový počet 26 kapel je uložen odděleně od jmenovitě známé části line-upu. | `event_2002_pu.json`, `index.json`, `status.json` | `2950bfc4f5a6d083b37cdb5b1e7b6cc1f132bd55` | Doplnit 23 neznámých účinkujících a pokračovat rekurzí do koncertní historie kapel. |
