@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 147,
+    "bands": 149,
     "events": 20,
     "venues": 23,
-    "sources": 141
+    "sources": 146
   },
   "open_tasks": [
     {
@@ -104,6 +104,12 @@
       "type": "band_identity_review",
       "status": "todo",
       "description": "Deduplikovat a doplnit profily kapel z dalších vystoupení The Fialky v roce 2026, zejména line-upy Punkáči deťom 15 a Starák Fest 2026; CZ/SK kapely dále propojovat s koncertní historií, zahraniční pouze evidovat."
+    },
+    {
+      "id": "STARE-PUSKY-RECURSIVE-NETWORK",
+      "type": "band_concert_history_and_lineup",
+      "status": "doing",
+      "description": "Prohledat koncertní archiv Starých pušek 2010–2026 a rozšířit síť účinkujících a míst. První nalezené kandidáty: Agata, Vaudeville, Thunderbirds, Nežfaleš, Neslyšící děti, FLZ, SPZ 06-05, Žblept, The Adicts, The Lulkers, Eddie and the Hot Rods, Uhol Dopadu, Stoners of Apocalypse, Fishface, The Kľemones, Kaktus, Zhoda Náhod, Zašitá Diera, The 77, Fight4Life, Divalence, One United, Zotrwačnosť, Sistem Error, TZB – To Zas Bude, SPS, Konflikt, Kohout plaší smrt, The Fialky, Muerti, Degradace, Cirguz. Deduplikovat podle indexu a u každé kapely ověřit identitu; seznam obsahuje jména z různých samostatných koncertů a není jedním line-upem."
     }
   ]
 }
