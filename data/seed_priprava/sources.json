@@ -8999,5 +8999,127 @@
       "website"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-horkyze-slize-official-history",
+    "name": "Horkýže Slíže – oficiální historie",
+    "url": "https://www.horkyze-slize.cz/historie-horkyze-slize/",
+    "publisher": "Horkýže Slíže",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "country_code",
+      "formation_year",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-horkyze-slize-members",
+    "name": "Horkýže Slíže – členové kapely",
+    "url": "https://www.horkyze-slize.cz/clenove-kapely/",
+    "publisher": "Horkýže Slíže",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hoten-toten-bandzone",
+    "name": "Hoten Toten – Bandzone profil",
+    "url": "https://bandzone.cz/ht?at=info",
+    "publisher": "Bandzone",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "genre",
+      "formation_year",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hoten-toten-csmusic",
+    "name": "Hoten Toten – profil a historie",
+    "url": "https://www.csmusic.sk/skup-527-hoten-toten",
+    "publisher": "CS MUSIC",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "country_code",
+      "formation_year",
+      "genre"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-priessnitz-official-bio",
+    "name": "Priessnitz – oficiální biografie",
+    "url": "https://priessnitz.com/bio",
+    "publisher": "Priessnitz",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "formation_year",
+      "history",
+      "genre"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-priessnitz-hudebni-slovnik",
+    "name": "Priessnitz – Český hudební slovník",
+    "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002168&task=record.record_detail",
+    "publisher": "Centrum hudební lexikografie, FF MU",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "formation_year",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nicoteens-martin-contact",
+    "name": "Nicoteens Martin – oficiální kontakty a provozovna",
+    "url": "https://www.nicoteens.sk/kontakt/",
+    "publisher": "Nicoteens",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "address",
+      "city",
+      "country_code"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hoten-toten-martin-event",
+    "name": "Hoten Toten – koncert v Nicoteens Martin-Sever 12. 12. 2026",
+    "url": "https://hapsy.co/sk/e/hoten-toten-3",
+    "publisher": "hapsy",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "address"
+    ],
+    "status": "pending"
   }
 ]
