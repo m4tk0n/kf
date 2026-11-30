@@ -1,0 +1,65 @@
+[
+  {
+    "type": "band",
+    "key": "band-sas",
+    "name": "S.A.S.",
+    "name_normalized": "sas",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nýřany",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Nýřanská punk-rocková kapela.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/sas",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "1993",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.91,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-sas-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name"
+        ]
+      },
+      {
+        "key": "source-vyvrhell-report-2026-02-07",
+        "role": "event_report",
+        "supports": [
+          "city",
+          "country",
+          "genres",
+          "formed",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

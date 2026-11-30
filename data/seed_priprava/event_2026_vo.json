@@ -1,0 +1,111 @@
+[
+  {
+    "type": "event",
+    "key": "event-volant-30-let-2026-01-22-praha",
+    "name": "Volant 30 let + Dukla vozovna + Punk Floid",
+    "name_normalized": "volant30letduklavoznovapunkfloid",
+    "event_type": "concert",
+    "date_from": "2026-01-22",
+    "date_to": "2026-01-22",
+    "time_start": "19:30:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "venue_key": "venue-lucerna-music-bar-praha",
+    "venue": "Lucerna Music Bar",
+    "address": "Vodičkova 704/36, 110 00 Praha-Nové Město",
+    "postal_code": "11000",
+    "description": "Společný koncert v rámci Krásná trojka tour; Volant slavil 30 let a Punk Floid 25 let. Dveře se otevíraly v 19:00, program začínal v 19:30.",
+    "official_url": "https://musicbar.cz/cs/program/volant-30-let-dukla-vozovna-punk-floid/",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "19:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-lucerna-event-2026-01-22",
+          "source-bandzone-event-2026-01-22"
+        ]
+      },
+      {
+        "band_key": "band-dukla-vozovna",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": "20:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-lucerna-event-2026-01-22",
+          "source-bandzone-event-2026-01-22"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": "21:55:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-lucerna-event-2026-01-22",
+          "source-bandzone-event-2026-01-22"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.99,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-lucerna-event-2026-01-22",
+        "role": "official_event_page",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "bands.time_play",
+          "venue",
+          "address",
+          "official_url"
+        ]
+      },
+      {
+        "key": "source-bandzone-event-2026-01-22",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-volant-archive-2026",
+        "role": "official_band_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "official_event_page_and_independent_listing",
+    "checked_at": "2026-12-01",
+    "notes": "Konání je doloženo oficiálním programem a archivem účinkující kapely, ale nebyl nalezen nezávislý report potvrzující skutečné odehrání; event_status proto zůstává unknown."
+  }
+]

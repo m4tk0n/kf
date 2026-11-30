@@ -503,3 +503,41 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Založeno 6 minimálních profilů účinkujících, které v seedu chyběly: Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým (6 profilů). Neověřené údaje zůstávají null / unclassified. Bermudskej kvádr, Tragedis a Punk Floid byly znovupoužity.
 - Založena 4 místa: Restaurace Miláček (Žďárná 73), KC Jitka (Otín 104), Kulturní dům Petráveč (Petráveč 40) a M-klub (Litomyšlská 71, Vysoké Mýto). Vagon byl znovupoužit.
 - Další krok: pokračovat přes koncertní historii Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým; u prioritních CZ/SK punkových kapel dohledat další akce a úplné programy až do hloubky 10 hran.
+
+
+## Nový výzkum od nuly – Volant / Punk Floid / Dukla Vozovna (2026-12-01)
+
+Výchozí uzel je koncert **Volant 30 let + Dukla vozovna + Punk Floid**, 22. 1. 2026, Lucerna Music Bar, Praha. Výzkum této dávky nezačíná z historické větve; všechny entity a vazby níže byly znovu ověřeny z aktuálně dostupných zdrojů.
+
+### Ověřené akce
+
+- **22. 1. 2026 – Volant 30 let + Dukla vozovna + Punk Floid**, Lucerna Music Bar, Praha. Oficiální program uvádí otevření dveří v 19:00, začátek programu v 19:30 a časy Punk Floid 19:30, Dukla Vozovna 20:45, Volant 21:55. Bandzone potvrzuje datum, místo, účinkující a adresu Vodičkova 704/36. Skutečné odehrání zatím není nezávisle doloženo, proto event_status=unknown.
+- **7. 2. 2026 – VYVRHELL FEST (EX- ÚMRTÍ SIDA FEST)**, Hospoda Pod Kopcem, Plzeň. Bandzone uvádí 16:00–23:55 a šest kapel: S.A.S., T.B.N., E!E, Volant, Dukla Vozovna a Stamp Out System. Nezávislý report potvrzuje uskutečnění a popisuje vystoupení všech šesti; event_status=held. Čas Volantu 20:00 je doložen jeho oficiálním archivem. Ostatní časy nejsou doplněny.
+- U Hospody Pod Kopcem je ověřena adresa Božkovské náměstí 101/18, Plzeň a GPS 49.7325151, 13.4237521.
+
+### Tři hrany od každé výchozí kapely
+
+Počítání: Band–Event = 1 hrana, Event–Band = 1 hrana, Band–Event = 1 hrana. Vazby Event–Venue jsou navíc uloženy přímo v event záznamech.
+
+1. Volant → koncert 22. 1. → Dukla Vozovna → Vyvrhell Fest 7. 2.
+2. Punk Floid → koncert 22. 1. → Volant → Vyvrhell Fest 7. 2.
+3. Dukla Vozovna → koncert 22. 1. → Volant → Vyvrhell Fest 7. 2.
+
+### Nově založené katalogové záznamy
+
+- 7 kapel: Volant, Punk Floid, Dukla Vozovna, S.A.S., T.B.N., E!E a Stamp Out System.
+- 2 akce: koncert v Lucerna Music Baru a Vyvrhell Fest.
+- 2 místa: Lucerna Music Bar a Hospoda Pod Kopcem.
+- 12 zdrojů v samostatných source souborech.
+- Index a status byly vytvořeny nově; všechny vazby na band, venue a source klíče byly před zápisem ověřeny.
+
+### Poznámky k ověření
+
+- U Punk Floid Bandzone v hlavičce profilu zobrazuje Olomouc, ale biografický text uvádí Zábřeh na Moravě. V katalogu je zatím použito Zábřeh s výslovnou poznámkou o rozporu.
+- Report z Vyvrhell Festu píše v mezititulku „Stramp out System“, zatímco detail stejné akce na Bandzone uvádí „Stamp Out System“. Zapsán je název z detailu akce a překlep je veden jako alias/poznámka, nikoli jako druhá kapela.
+- Nové záznamy mají status pending. Do produkce nebylo nic importováno.
+- V kořeni data/seed_priprava zůstává historický soubor `undefined` bez indexové vazby; obsahuje starý samostatný profil Houba. Nebyl použit ani změněn, protože nepatří do nového katalogu a jeho odstranění by bylo samostatnou úpravou.
+
+### Další krok
+
+Pokračovat od hloubky 4 přes koncertní archivy S.A.S., T.B.N., E!E a Stamp Out System; souběžně ověřit skutečné odehrání koncertu 22. 1. 2026 a vyřešit rozpor města Punk Floid.

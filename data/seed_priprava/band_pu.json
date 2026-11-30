@@ -1,0 +1,71 @@
+[
+  {
+    "type": "band",
+    "key": "band-punk-floid",
+    "name": "Punk Floid",
+    "name_normalized": "punkfloid",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Zábřeh",
+    "city_id": null,
+    "genres": [
+      "melodic punk rock"
+    ],
+    "genre": "melodic punk rock",
+    "genre_id": null,
+    "description": "Česká kapela hrající melodický punk rock.",
+    "website": "https://www.punkfloid.com/",
+    "website_domain": "punkfloid.com",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/punkfloid",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.94,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkfloid-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "website"
+        ]
+      },
+      {
+        "key": "source-lucerna-event-2026-01-22",
+        "role": "official_event_page",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-bandzone-event-2026-01-22",
+        "role": "event_listing",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Bandzone v hlavičce profilu uvádí Olomouc, zatímco text profilu uvádí Zábřeh na Moravě; jako město je zatím použito Zábřeh podle biografického textu."
+  }
+]

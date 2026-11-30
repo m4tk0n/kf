@@ -1,0 +1,75 @@
+[
+  {
+    "type": "band",
+    "key": "band-volant",
+    "name": "Volant",
+    "name_normalized": "volant",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "city_id": null,
+    "genres": [
+      "punk-power",
+      "ska-punk rock"
+    ],
+    "genre": "punk-power / ska-punk rock",
+    "genre_id": null,
+    "description": "Česká punk-power / ska-punk rocková kapela z Pardubic.",
+    "website": "https://www.volant.cz/",
+    "website_domain": "volant.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/volant",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "1992",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-volant-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "website"
+        ]
+      },
+      {
+        "key": "source-volant-archive-2026",
+        "role": "official_concert_archive",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vyvrhell-report-2026-02-07",
+        "role": "event_report",
+        "supports": [
+          "formed",
+          "city",
+          "genres",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Report uvádí vznik v roce 1992 a restart v roce 1995."
+  }
+]

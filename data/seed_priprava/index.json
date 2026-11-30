@@ -1,0 +1,33 @@
+{
+  "bands": {
+    "band-volant": "band_vo.json",
+    "band-punk-floid": "band_pu.json",
+    "band-dukla-vozovna": "band_du.json",
+    "band-sas": "band_sa.json",
+    "band-tbn": "band_tb.json",
+    "band-ee": "band_ee.json",
+    "band-stamp-out-system": "band_st.json"
+  },
+  "events": {
+    "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
+    "event-vyvrhell-fest-2026-02-07-plzen": "event_2026_vy.json"
+  },
+  "venues": {
+    "venue-lucerna-music-bar-praha": "venue_lu.json",
+    "venue-hospoda-pod-kopcem-plzen": "venue_ho.json"
+  },
+  "sources": {
+    "source-bandzone-event-2026-01-22": "source_ba.json",
+    "source-vyvrhell-bandzone-event-2026-02-07": "source_ba.json",
+    "source-volant-bandzone-profile": "source_ba.json",
+    "source-punkfloid-bandzone-profile": "source_ba.json",
+    "source-dukla-bandzone-profile": "source_ba.json",
+    "source-sas-bandzone-profile": "source_ba.json",
+    "source-ee-official-website": "source_ee.json",
+    "source-hospoda-pod-kopcem-darkzin": "source_ho.json",
+    "source-lucerna-event-2026-01-22": "source_lu.json",
+    "source-tbn-plzenskahudba-profile": "source_pl.json",
+    "source-volant-archive-2026": "source_vo.json",
+    "source-vyvrhell-report-2026-02-07": "source_vy.json"
+  }
+}

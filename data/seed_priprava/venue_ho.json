@@ -1,0 +1,59 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-hospoda-pod-kopcem-plzen",
+    "name": "Hospoda Pod Kopcem",
+    "name_normalized": "hospodapodkopcem",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": "Božkovské náměstí 101/18, Plzeň",
+    "postal_code": null,
+    "latitude": 49.7325151,
+    "longitude": 13.4237521,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hospoda v plzeňské části Božkov, ve které se pořádají koncerty.",
+    "operator": null,
+    "venue_type": "pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hospoda-pod-kopcem-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      },
+      {
+        "key": "source-vyvrhell-bandzone-event-2026-02-07",
+        "role": "event_venue_source",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": "Adresa a GPS jsou převzaty z profilu místa; detail koncertu potvrzuje konání akce v tomto prostoru."
+  }
+]

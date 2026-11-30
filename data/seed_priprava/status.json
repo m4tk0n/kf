@@ -1,0 +1,110 @@
+{
+  "last_updated": "2026-12-01",
+  "research_state": "in_progress",
+  "current_batch": "Volant / Punk Floid / Dukla Vozovna – 3-edge network",
+  "scope": {
+    "root_band_keys": [
+      "band-volant",
+      "band-punk-floid",
+      "band-dukla-vozovna"
+    ],
+    "depth_limit": 3,
+    "depth_definition": "Band–Event = 1 hrana; Event–Band = 1 hrana; Band–Event = 1 hrana. Vazba Event–Venue je evidována navíc."
+  },
+  "counts": {
+    "bands": 7,
+    "events": 2,
+    "venues": 2,
+    "sources": 12
+  },
+  "completed_paths": [
+    {
+      "root": "band-volant",
+      "depth": 3,
+      "path": [
+        "band-volant",
+        "event-volant-30-let-2026-01-22-praha",
+        "band-dukla-vozovna",
+        "event-vyvrhell-fest-2026-02-07-plzen"
+      ]
+    },
+    {
+      "root": "band-punk-floid",
+      "depth": 3,
+      "path": [
+        "band-punk-floid",
+        "event-volant-30-let-2026-01-22-praha",
+        "band-volant",
+        "event-vyvrhell-fest-2026-02-07-plzen"
+      ]
+    },
+    {
+      "root": "band-dukla-vozovna",
+      "depth": 3,
+      "path": [
+        "band-dukla-vozovna",
+        "event-volant-30-let-2026-01-22-praha",
+        "band-volant",
+        "event-vyvrhell-fest-2026-02-07-plzen"
+      ]
+    }
+  ],
+  "integrity": {
+    "checked_at": "2026-12-01",
+    "result": "passed",
+    "checks": {
+      "valid_json": true,
+      "unique_entity_keys": true,
+      "unique_source_keys": true,
+      "all_index_paths_exist": true,
+      "all_band_references_resolve": true,
+      "all_venue_references_resolve": true,
+      "all_source_references_resolve": true,
+      "no_production_import": true
+    }
+  },
+  "open_tasks": [
+    {
+      "key": "verify-jan22-held-status",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat nezávislý doklad skutečného odehrání koncertu 22. 1. 2026 v Lucerna Music Baru."
+    },
+    {
+      "key": "expand-sas-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Projít koncertní archiv S.A.S. a navázat přes další relevantní akce."
+    },
+    {
+      "key": "expand-tbn-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Projít koncertní archiv T.B.N. a ověřit další koncertní vazby."
+    },
+    {
+      "key": "expand-ee-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Projít oficiální koncertní archiv E!E a navázat přes další line-upy."
+    },
+    {
+      "key": "expand-stamp-out-system-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Ověřit samostatný profil Stamp Out System a jeho koncertní archiv."
+    },
+    {
+      "key": "resolve-punk-floid-city",
+      "depth": 0,
+      "status": "open",
+      "description": "Vyřešit rozpor mezi městem Olomouc v hlavičce Bandzone a Zábřehem v biografickém textu Punk Floid."
+    }
+  ],
+  "notes": [
+    "Všechna nová data zůstávají pending.",
+    "Event 22. 1. 2026 má event_status unknown, protože nebyl nalezen nezávislý doklad skutečného odehrání.",
+    "Event 7. 2. 2026 má event_status held na základě nezávislého reportu.",
+    "Soubor data/seed_priprava/undefined zůstal nedotčen; není v indexu ani součástí nového katalogu."
+  ]
+}
