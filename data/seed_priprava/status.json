@@ -92,7 +92,8 @@
     "2026-11-30: propojeno 40 akcí SPS z roku 2025 s místy podle archivu Darkzin; přidáno 26 míst s ověřeným názvem/městem, bez neověřených adres. SQL seed 70–74 vyžaduje regeneraci.",
     "2026-11-30: doplněny ověřené adresy/kontakty u 7 míst a propojeno dalších 18 akcí SPS z roku 2024 s místy podle koncertního archivu.",
     "2026-11-30: propojeno dalších 14 akcí SPS z roku 2024 s místy podle archivu Darkzin; přidáno 13 míst s ověřeným názvem/městem, bez neověřených adres.",
-    "2026-11-30: individuálně dohledáno a doplněno 15 adres míst; u 12 míst doplněny ověřené GPS souřadnice. Přidáno 15 samostatných zdrojových záznamů. SQL seed vyžaduje regeneraci."
+    "2026-11-30: individuálně dohledáno a doplněno 15 adres míst; u 12 míst doplněny ověřené GPS souřadnice. Přidáno 15 samostatných zdrojových záznamů. SQL seed vyžaduje regeneraci.",
+    "2026-11-30: další individuální ověřování adres doplnilo 8 míst; u dostupných záznamů byly doplněny také GPS souřadnice. Přidáno 8 zdrojových záznamů."
   ],
   "seed_status": "pending",
   "seed_integrity": {
@@ -100,7 +101,7 @@
       "events": 1345,
       "bands": 137,
       "venues": 130,
-      "sources": 368,
+      "sources": 376,
       "tours": 20
     },
     "allPending": true,
@@ -135,28 +136,21 @@
       "importMode": "installer_seed_only",
       "needs_regeneration": true
     },
-    "venues_with_address": 110,
+    "venues_with_address": 117,
     "venues_without_address": [
       "kolaj-22-poprad",
       "underground-club-eggenthal",
       "kravin-chvalkov",
       "jezero-podebrady",
       "motosraz-areal-strasice",
-      "areal-kd-manetin",
       "areal-zelesa-kamyk",
       "stary-klub-b-trebic",
-      "sklub-olomouc",
-      "masters-of-rock-cafe-zlin",
       "klub-sadov",
-      "d-club-jihlava",
       "amfiteatr-jihlava",
       "areal-arbesova-ceska-lipa",
       "fotbalove-hriste-prysk",
       "zamecky-areal-slavicin",
-      "sport-centrum-chrastany",
-      "vyletiste-mostiste",
-      "atc-merkur-pasohlavky",
-      "kulturni-dum-lesnice"
+      "vyletiste-mostiste"
     ]
   }
 }
