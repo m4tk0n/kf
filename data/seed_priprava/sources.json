@@ -5885,5 +5885,162 @@
       "coordinates"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-sps-official-band-history",
+    "name": "SPS – oficiální historie a sestava",
+    "url": "https://sps.litvinoff.cz/_kapela.html",
+    "publisher": "SPS",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "band_history",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nezfales-official-history",
+    "name": "Nežfaleš – oficiální web a historie",
+    "url": "https://www.nezfales.cz/",
+    "publisher": "Nežfaleš",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "band_history",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-visaci-official-history",
+    "name": "Visací zámek – oficiální historie",
+    "url": "https://visaci.cz/page/historie",
+    "publisher": "Visací zámek",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "band_history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-punk-floid-official-profile",
+    "name": "Punk Floid – oficiální profil kapely",
+    "url": "https://www.punkfloid.com/kapela",
+    "publisher": "Punk Floid",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "members",
+      "band_history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-punk-floid-zabreh-profile",
+    "name": "Punk Floid – profil TIC Zábřeh",
+    "url": "https://tourism.zabreh.cz/katalog-sluzby-firmy/punk-floid-o-s/",
+    "publisher": "Turistické informační centrum Zábřeh",
+    "source_type": "institutional_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "band_history",
+      "phone",
+      "email"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-vision-days-official-history",
+    "name": "Vision Days – oficiální historie kapely",
+    "url": "https://www.visiondays.cz/historie_kapely",
+    "publisher": "Vision Days",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "genre",
+      "band_history",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-dilemma-official-history",
+    "name": "Dilemma in Cinema – oficiální historie",
+    "url": "https://www.dilemmaincinema.cz/index.php?kategorie_polozky=kategorie_o_kapele",
+    "publisher": "Dilemma in Cinema",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "genre",
+      "band_history",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-dilemma-darkzin-profile",
+    "name": "Dilemma in Cinema – profil Darkzin",
+    "url": "https://www.darkzin.cz/shlednute-kapely/dilemma-in-cinema/",
+    "publisher": "Darkzin",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country_code",
+      "city",
+      "genre",
+      "active_status"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-ee-punkcz-profile",
+    "name": "E!E – profil a historie kapely Punk.cz",
+    "url": "https://www.punk.cz/index.asp?menu=602&pgf0=60&record=5074&tot0=429",
+    "publisher": "Punk.cz",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "band_history",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-volant-radio-pardubice-history",
+    "name": "Volant – Legendární pardubické kapely",
+    "url": "https://pardubice.rozhlas.cz/legendarni-pardubicke-kapely-8530907/1",
+    "publisher": "Český rozhlas Pardubice",
+    "source_type": "radio_interview",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "band_history",
+      "members"
+    ],
+    "status": "pending"
   }
 ]
