@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-piksla-breclav",
+    "name": "Piksla",
+    "name_normalized": "piksla",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Břeclav",
+    "city_id": null,
+    "address": "Národních hrdinů 18",
+    "postal_code": "691 00",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Břeclavi, místo koncertu Punk Riot vol. IV 5. 12. 2026.",
+    "operator": null,
+    "venue_type": "hudební klub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-punk-riot-vol-iv-2026-bandzone",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí adresu Národních hrdinů 18, 691 00 Břeclav."
+  }
+]
