@@ -17671,43 +17671,49 @@
     "city": "Chomutov",
     "country_code": "CZ",
     "venue_id": "hrebikarna-chomutov",
-    "lineup_completeness": "official_band_archive",
+    "lineup_completeness": "complete_official_program",
     "performances": [
       {
         "date": "2026-06-12",
         "name": "NEŽFALEŠ",
         "country_code": "CZ",
-        "band_id": "nezfales"
+        "band_id": "nezfales",
+        "start_time": "18:45"
       },
       {
         "date": "2026-06-12",
         "name": "THE FIALKY",
         "country_code": "CZ",
-        "band_id": "the-fialky"
+        "band_id": "the-fialky",
+        "start_time": "21:15"
       },
       {
         "date": "2026-06-12",
         "name": "TOTÁLNÍ NASAZENÍ",
         "country_code": "CZ",
-        "band_id": "totalni-nasazeni"
+        "band_id": "totalni-nasazeni",
+        "start_time": "20:00"
       },
       {
         "date": "2026-06-12",
         "name": "PESHATA",
         "country_code": "CZ",
-        "band_id": "peshata"
+        "band_id": "peshata",
+        "start_time": "17:30"
       },
       {
         "date": "2026-06-12",
         "name": "DUKLA VOZOVNA",
         "country_code": "CZ",
-        "band_id": "dukla-vozovna"
+        "band_id": "dukla-vozovna",
+        "start_time": "22:30"
       }
     ],
     "source_ids": [
       "src-nezfales-official-archive",
       "src-fialky-bandzone-gigs-2026",
-      "src-fialky-hrebejkarny-2026"
+      "src-fialky-hrebejkarny-2026",
+      "src-2026-hrebikarna-bandzone"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -41113,7 +41119,9 @@
     },
     "source_ids": [
       "src-nezfales-darkzin-archive-2026",
-      "src-nezfales-machi50-bezno-2026"
+      "src-nezfales-machi50-bezno-2026",
+      "src-2026-machi50-darkzin",
+      "src-2026-machi50-gig"
     ],
     "status": "pending",
     "url": null,
@@ -41211,7 +41219,8 @@
     },
     "source_ids": [
       "src-nezfales-darkzin-archive-2026",
-      "src-nezfales-trisestry-bucovice-2026"
+      "src-nezfales-trisestry-bucovice-2026",
+      "src-2026-tri-sestry-bucovice"
     ],
     "status": "pending",
     "url": null,
@@ -72357,6 +72366,294 @@
     "source_ids": [
       "src-punkgen-archive-2026",
       "src-punkgen-report-2026-09-11"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "ht-2026-06-20-chomoutov-zatrest-fest",
+    "name": "ZATREST FEST vol. 5",
+    "event_type": "festival",
+    "start_date": "2026-06-20",
+    "end_date": "2026-06-20",
+    "city": "Chomoutov",
+    "country_code": "CZ",
+    "venue_id": "tj-sokol-chomoutov",
+    "venue_name": "Tělovýchovná jednota Sokol Chomoutov",
+    "event_start_time": "12:00",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "date": "2026-06-20",
+        "name": "Čertůf punk",
+        "country_code": "CZ",
+        "band_id": "certuf-punk"
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Už jsme doma",
+        "country_code": null,
+        "band_id": null
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Punk Floid",
+        "country_code": "CZ",
+        "band_id": "punk-floid"
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Do řady!",
+        "country_code": "CZ",
+        "band_id": "do-rady"
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Funkce šroubu",
+        "country_code": null,
+        "band_id": null
+      },
+      {
+        "date": "2026-06-20",
+        "name": "N.V.Ú.",
+        "country_code": "CZ",
+        "band_id": "nvu"
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Hoten Toten",
+        "country_code": "SK",
+        "band_id": "hoten-toten"
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Buřinky II",
+        "country_code": null,
+        "band_id": null
+      },
+      {
+        "date": "2026-06-20",
+        "name": "3045 mámTě rád Maruško",
+        "country_code": null,
+        "band_id": null
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Inkoust Pana Boučka",
+        "country_code": "CZ",
+        "band_id": "inkoustpanaboucka"
+      },
+      {
+        "date": "2026-06-20",
+        "name": "Koupím Si Kulomet",
+        "country_code": null,
+        "band_id": "koupim-si-kulomet"
+      }
+    ],
+    "source_ids": [
+      "src-2026-zatrest-fest-festivaly",
+      "src-2026-zatrest-fest-bandzone"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "sitnan-2026-05-09-bratislava-weranda",
+    "name": "Sitňan / Dimenzia X / PolnaPol / Hochštapleri",
+    "event_type": "concert",
+    "start_date": "2026-05-09",
+    "end_date": "2026-05-09",
+    "city": "Bratislava",
+    "country_code": "SK",
+    "venue_id": "weranda-bratislava",
+    "venue_name": "Weranda",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "date": "2026-05-09",
+        "name": "SITŇAN",
+        "country_code": "SK",
+        "band_id": "sitnan"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "DIMENZIA X",
+        "country_code": "SK",
+        "band_id": "dimenzia-x"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "POLNAPOL",
+        "country_code": "SK",
+        "band_id": "polnapol"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "HOCHŠTAPLERI",
+        "country_code": null,
+        "band_id": null
+      }
+    ],
+    "source_ids": [
+      "src-2026-sitnan-weranda"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "sitnan-2026-05-30-nitra-mariatchi",
+    "name": "Nitrianska PUNK ROCK TaNcoVačkA",
+    "event_type": "concert",
+    "start_date": "2026-05-30",
+    "end_date": "2026-05-30",
+    "city": "Nitra",
+    "country_code": "SK",
+    "venue_id": "mariatchi-nitra",
+    "venue_name": "Mariatchi",
+    "event_start_time": "19:00",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "date": "2026-05-30",
+        "name": "SITŇAN",
+        "country_code": "SK",
+        "band_id": "sitnan"
+      },
+      {
+        "date": "2026-05-30",
+        "name": "ŠHT",
+        "country_code": null,
+        "band_id": "sht"
+      },
+      {
+        "date": "2026-05-30",
+        "name": "PANKHART",
+        "country_code": "SK",
+        "band_id": "pankhart"
+      }
+    ],
+    "source_ids": [
+      "src-2026-sitnan-nitra",
+      "src-2026-pankhart-angelus"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkreas-2026-11-13-kosice-collosseum",
+    "name": "Punkreas / Odpad / Sistem Error",
+    "event_type": "concert",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-13",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum Club",
+    "event_start_time": "19:00",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "date": "2026-11-13",
+        "name": "PUNKREAS",
+        "country_code": "SK",
+        "band_id": "punkreas"
+      },
+      {
+        "date": "2026-11-13",
+        "name": "ODPAD",
+        "country_code": "SK",
+        "band_id": "odpad"
+      },
+      {
+        "date": "2026-11-13",
+        "name": "SISTEM ERROR",
+        "country_code": null,
+        "band_id": null
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkreas-odpad-sistem-error"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "cestujuci-punk-island-2026-bratislava",
+    "name": "Cestujúci Punk Island vol. 2",
+    "event_type": "concert",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "city": "Bratislava",
+    "country_code": "SK",
+    "venue_id": "randal-club-bratislava",
+    "venue_name": "Randal Club",
+    "event_start_time": "17:30",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "date": "2026-12-18",
+        "name": "The Trousers",
+        "country_code": null,
+        "band_id": null,
+        "start_time": "18:00",
+        "end_time": "18:40"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "P.U.M.",
+        "country_code": "CZ",
+        "band_id": "p-u-m",
+        "start_time": "19:00",
+        "end_time": "19:40"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Hrubý Domáci Produkt",
+        "country_code": "SK",
+        "band_id": "hruby-domaci-produkt",
+        "start_time": "20:00",
+        "end_time": "20:40"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Punkreas",
+        "country_code": "SK",
+        "band_id": "punkreas"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Konflikt",
+        "country_code": "SK",
+        "band_id": "konflikt"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "!V.V.Ú.",
+        "country_code": "CZ",
+        "band_id": "vvu"
+      },
+      {
+        "date": "2026-12-19",
+        "name": "Lecsapunk",
+        "country_code": null,
+        "band_id": "lecsapunk",
+        "start_time": "00:40",
+        "end_time": "01:30"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punk-island-ticketlive",
+      "src-2026-punk-island-openrock"
     ],
     "tour_ids": [],
     "status": "pending",
