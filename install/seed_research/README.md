@@ -490,7 +490,7 @@ Pravidla:
 - Záznamy aktualizuj, nezdvojuj. Nový zdroj připoj k existujícímu záznamu nebo vazbě.
 - Poznámka vysvětluje nejistotu, rozpor, zvláštní rozhodnutí nebo omezení. Nesmí nahrazovat strukturovaná pole.
 
-### 10.2 Záznam kapely
+### 10.3 Záznam kapely
 
 Záznam kapely má obsahovat podle dostupných a ověřených informací:
 - typ záznamu \`band\`;
@@ -504,7 +504,7 @@ Záznam kapely má obsahovat podle dostupných a ověřených informací:
 
 Kapela nalezená pouze v line-upu se přesto zapíše. Neznámá země nebo žánr zůstává neznámá; taková kapela dostane \`unclassified\`, dokud nebude ověřena.
 
-### 10.3 Záznam akce
+### 10.4 Záznam akce
 
 Záznam akce má obsahovat podle dostupných a ověřených informací:
 - typ záznamu \`event\`;
@@ -521,7 +521,7 @@ Záznam akce má obsahovat podle dostupných a ověřených informací:
 
 Line-up musí rozlišovat potvrzenou účast od pouhého ohlášení. Pokud program není kompletní, uveď tuto skutečnost v poznámce; chybějící účinkující nevymýšlej.
 
-### 10.4 Záznam místa
+### 10.5 Záznam místa
 
 Záznam místa má obsahovat podle dostupných a ověřených informací:
 - typ záznamu \`venue\`;
@@ -535,7 +535,7 @@ Záznam místa má obsahovat podle dostupných a ověřených informací:
 
 Místo převzaté pouze z programu akce může zůstat v registru s úrovní \`event_listing_only\`. Tato úroveň nesmí být zaměňována za ověřenou identitu nebo adresu.
 
-### 10.5 Konzistence vazeb
+### 10.6 Konzistence vazeb
 
 - Každá kapela uvedená v event souboru \`event_*.json\` musí existovat jako entita v odpovídajícím \`band_*.json\` nebo být jednoznačně určena k vytvoření.
 - Každé venue použité u eventu musí odpovídat záznamu v odpovídajícím \`venue_*.json\`, pokud je možné místo identifikovat.
