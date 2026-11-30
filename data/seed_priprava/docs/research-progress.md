@@ -137,11 +137,11 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní dotaz:** `"Punk Island V" 2006 14 15 July` vs. `"Punk Island vol. 5" 21 22 July 2006` – dohledat primární důkaz přesného termínu.
-- **Aktivní URL:** https://www.punkgen.sk/fotky.php?year=2006 ; https://www.punkgen.sk/koncerty.php?year=2006 ; https://www.zonaa.sk/koncerty.html ; https://www.setlist.fm/festival/2006/punk-island-2006-73d4ba55.html
-- **Poslední otevřené zdroje:** Punkgen koncertní archiv (21.–22. 7. + line-up), Punkgen fotoarchiv (14.–15. 7., konflikt), oficiální archiv ZÓNA A (21. 7.), setlist.fm (21.–22. 7., Futbalové ihrisko).
-- **Další dotaz:** dobové plakáty a archivní stránky pořadatele Punk Island pro rok 2006; hledat potvrzení data 14.–15. nebo 21.–22. 7.
-- **Co se hledá:** rozhodnout termín bez mazání alternativy; ověřit skutečné odehrání účinkujících a přesnější identitu areálu.
+- **Aktivní dotaz:** `Punk Island vol. 6 Dobrohošť 2007 program line-up` – obnovit festivalový event a ověřit denní sestavy podle přímých zdrojů.
+- **Aktivní URL:** zatím žádná; čeká se na otevření dobových programů.
+- **Poslední dokončená jednotka:** Punk Island vol. 5 (2006), commit `fdc2b3bea35fa92bff0e3d956f6ac649d28b74b4`.
+- **Další dotaz:** `Punk Island vol. 6 Dobrohošť 2007 program line-up`; následně archiv kapel pro jednotlivé účasti.
+- **Co se hledá:** termín, denní line-up, české/slovenské kapely, fyzické místo a přímé zdroje.
 
 ---
 
