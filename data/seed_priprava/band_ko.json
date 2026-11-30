@@ -4,19 +4,152 @@
     "key": "band-konflikt",
     "name": "Konflikt",
     "country": "SK",
-    "genres": [],
-    "classification": "unclassified",
+    "genres": [
+      "punk-rock"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
       {
-        "key": "source-punkgen-2006-program",
-        "role": "festival_lineup",
+        "key": "source-konflikt-official-site",
+        "role": "official_band_website",
         "supports": [
           "name",
-          "festival_participation"
+          "website",
+          "country",
+          "genre",
+          "formed",
+          "aliases",
+          "facebook_url",
+          "instagram_url",
+          "youtube_url",
+          "spotify_url",
+          "twitter_url",
+          "email",
+          "phone",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-konflikt-rockngo",
+        "role": "booking_agency_profile",
+        "supports": [
+          "name",
+          "country",
+          "genre",
+          "formed",
+          "website",
+          "facebook_url",
+          "youtube_url",
+          "booking_email"
+        ]
+      },
+      {
+        "key": "source-konflikt-youtube",
+        "role": "official_video_channel",
+        "supports": [
+          "name",
+          "country",
+          "contact_address",
+          "formed",
+          "genre",
+          "phone",
+          "email",
+          "youtube_url"
+        ]
+      },
+      {
+        "key": "source-konflikt-bandzone-2011",
+        "role": "concert_listing",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "historical_concerts"
+        ]
+      },
+      {
+        "key": "source-konflikt-fobia-2025",
+        "role": "music_press_profile",
+        "supports": [
+          "name",
+          "formed",
+          "country",
+          "genre",
+          "festival_organizer"
+        ]
+      },
+      {
+        "key": "source-konflikt-bandzone-no-profile",
+        "role": "platform_identity_check",
+        "supports": [
+          "bandzone_profile_status"
         ]
       }
     ],
-    "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
-    "status": "pending"
+    "notes": "Město Šamorín je uvedeno u kapely v několika dobových profilech koncertů na Bandzone; adresa Veterná 16 je uvedena v popisu oficiálního YouTube kanálu a je vedena jako kontaktní adresa, nikoli automaticky jako zkušebna či místo vzniku. Oficiální web dokládá názvovou historii, vznik 1990, žánr, web, sociální sítě a hlavní kontakt. Bandzone uvádí, že kapela nemá vlastní Bandzone profil.",
+    "status": "pending",
+    "name_normalized": "konflikt",
+    "country_code": "SK",
+    "city": "Šamorín",
+    "city_id": null,
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": "Slovenská punk-rocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A; v roce 1998 odstranila z názvu písmeno A a ustálila se jako Konflikt. Oficiální web ji označuje jako punk-rockovou kapelu a popisuje také vlivy metalu, hardcore, folku a ska.",
+    "formed": 1990,
+    "aliases": [
+      "Azyl",
+      "Konflikt A"
+    ],
+    "website": "https://www.konflikt.sk/",
+    "website_domain": "konflikt.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": 1795996800,
+    "facebook_url": "https://www.facebook.com/konfliktofficial/",
+    "facebook_verification_status": "linked_from_official_website",
+    "facebook_verified_at": 1795996800,
+    "bandzone_url": null,
+    "bandzone_verification_status": "not_found",
+    "bandzone_verified_at": 1795996800,
+    "instagram_url": "https://www.instagram.com/konflikt_official/",
+    "youtube_url": "https://www.youtube.com/@Konflikt_Official",
+    "spotify_url": "https://open.spotify.com/artist/16dQ2X23MNi4HqIdULPelI",
+    "twitter_url": "https://twitter.com/KonfliktOffici1",
+    "logo_url": null,
+    "phone": "+421 907 717 459",
+    "phones": [
+      {
+        "number": "+421 907 717 459",
+        "label": "Jury – manažér / press / booking koncertov"
+      },
+      {
+        "number": "+421 905 241 074",
+        "label": "Miroslava Jurányi – booking Slovensko"
+      },
+      {
+        "number": "+420 606 087 037",
+        "label": "Jaroslav Sládeček – booking Česká republika"
+      }
+    ],
+    "email": "jury@konflikt.sk",
+    "emails": [
+      {
+        "address": "jury@konflikt.sk",
+        "label": "manažér / press / booking koncertov"
+      },
+      {
+        "address": "manager@konflikt.sk",
+        "label": "booking Slovensko"
+      },
+      {
+        "address": "info@rockngo.cz",
+        "label": "booking Česká republika"
+      }
+    ],
+    "contact_address": "Veterná 16, 931 01 Šamorín, Slovensko",
+    "members": [],
+    "confidence": 0.99,
+    "matched_band_id": null
   }
 ]
