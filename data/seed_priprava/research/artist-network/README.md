@@ -242,3 +242,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Ostatní nepropojená jména (např. Tleskač, Werglův Pjos, Ska´N´Daal, Kulturní Zřízenost, Družba, Bojkot a další) zůstávají kandidáty k identifikaci. Země nejsou odvozovány z toho, že chybí v dobovém line-upu.
 - Zdroj dokládá ohlášení účasti, nikoli skutečné odehrání každé kapely. Všech 48 položek je proto vedeno jako `announced_in_contemporary_lineup` a celý výzkum zůstává pending. Produkce nebyla změněna.
 - Další rekurze: pro nově ověřené CZ kapely dohledat archivy koncertů a další sdílené akce; současně identifikovat dosud nerozpoznané položky festivalového programu a doplnit další relevantní CZ/SK kapely. Hloubka maximálně 10 hran.
+
+
+## Rekurzivní větev IN PUBLIC ILL – koncertní archiv 2008 (2026-11-30)
+- Z festivalového line-upu Pod Parou 2008 byla identifikována a ověřena česká kapela IN PUBLIC ILL (Strašice). Její Bandzone archiv uvádí 14 koncertních položek v roce 2008 včetně Pod Parou 23. 8.
+- V `bands/in-public-ill/events-2008.json` je uloženo 14 položek. Třináct nových koncertních uzlů bylo připojeno do profilu IN PUBLIC ILL; festival 23. 8. používá již existující sdílené event ID `punkfloid-2008-08-23-moravska-trebova-pod-parou` a nebyl duplikován.
+- Připojena existující ID spoluúčinkujících: SEX DEVIANTS, ZNOUZECTNOST, VISION DAYS, SAS, SVINĚ! a S.N.A.D. Jejich profily byly doplněny o nové event vazby. Ostatní názvy spoluúčinkujících zůstávají nerozpoznané a nebyly zakládány bez ověření.
+- Jednoznačně nalezená existující místa byla připojena: Mlejn (Praha), Pod Kopcem (Plzeň) a Labe (Hořovice). Ostatní místa zůstávají pouze textovými údaji archivních záznamů, bez falešných venue ID.
+- Zdroj `src-in-public-ill-archive-2008` byl přidán do `sources.json`. Archiv dokládá koncertní záznamy, nikoli vždy úplný line-up nebo čas vystoupení. Vše pending; produkce beze změny.
+- Další fronta: rozšířit archiv zakázanÝovoce 2008 a dohledat koncertní archivy HEEBIE JEEBIES, MAD PIGS, SOUKROMEY POZEMEK a BELLA FICA; z nově nalezených společných akcí pokračovat přes další prioritní CZ/SK kapely.
