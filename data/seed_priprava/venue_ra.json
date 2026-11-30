@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-randal-club-bratislava",
+    "name": "Randal Club",
+    "name_normalized": "randalclub",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "address": "Karpatská 3089/2",
+    "postal_code": "811 05",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-jak-postaru-tour-2022-2022-03-11-bratislava",
+        "role": "concert_location",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "concert_location"
+        ]
+      }
+    ],
+    "notes": "Bandzone detail koncertu Jak postaru tour dne 2022-03-11 uvádí tento název a město. Adresa je převzata z detailu koncertu."
+  }
+]
