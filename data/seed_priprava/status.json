@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 140,
-    "events": 14,
-    "venues": 5,
-    "sources": 109
+    "bands": 144,
+    "events": 17,
+    "venues": 8,
+    "sources": 113
   },
   "open_tasks": [
     {
@@ -74,6 +74,12 @@
       "type": "venue_identity",
       "status": "todo",
       "description": "Vyřešit adresní varianty historického Metroclubu v Šali: Hlavná 19, Námestie Sv. Juraja 1 a Námestie Alexandra Dubčeka; ověřit, která platila pro koncert 1. 12. 2007."
+    },
+    {
+      "id": "ROZPOR-1999-2001-BAND-PROFILES",
+      "type": "band_profile_completion",
+      "status": "todo",
+      "description": "Dohledat samostatné profily a identitu Postoi, Úkryt, Menzes a P.P. (Punkoví páni), které jsou zatím doloženy pouze koncertem 30. 6. 2001."
     }
   ]
 }

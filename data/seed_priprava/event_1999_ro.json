@@ -1,0 +1,132 @@
+[
+  {
+    "type": "event",
+    "key": "event-rozpor-first-concert-pionierska-bratislava-1999-10-02",
+    "name": "Rozpor – první koncert",
+    "event_type": "concert",
+    "date_from": "1999-10-02",
+    "date_to": "1999-10-02",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "venue_key": "venue-pionierska-garage-bratislava",
+    "description": "Rozpor – první koncert – koncert kapely Rozpor v Bratislavě.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.99,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "bands": [
+      {
+        "band_key": "band-rozpor",
+        "day": "1999-10-02",
+        "participation_status": "performed"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-rozpor-official-biography",
+        "lineup": [
+          {
+            "name": "band-rozpor",
+            "day": "1999-10-02",
+            "sort_order": 1,
+            "band_key": "band-rozpor",
+            "participation_status": "performed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "official_performer_biography",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Oficiální biografie označuje koncert 2. 10. 1999 za první vystoupení Rozporu. Proběhl v garážovém komplexu na Pionierskej ulici; přítomno bylo přibližně 100 lidí. St.Oi! zde měli zkušebnu, ale zdroj nepotvrzuje jejich vystoupení.",
+    "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-rozpor-dk-dubravka-bratislava-1999-11-26",
+    "name": "Rozpor – koncert DK Dúbravka",
+    "event_type": "concert",
+    "date_from": "1999-11-26",
+    "date_to": "1999-11-26",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "venue_key": "venue-dk-dubravka-bratislava",
+    "description": "Rozpor – koncert DK Dúbravka – koncert kapely Rozpor v Bratislavě.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.99,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "bands": [
+      {
+        "band_key": "band-rozpor",
+        "day": "1999-11-26",
+        "participation_status": "performed"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-rozpor-official-biography",
+        "lineup": [
+          {
+            "name": "band-rozpor",
+            "day": "1999-11-26",
+            "sort_order": 1,
+            "band_key": "band-rozpor",
+            "participation_status": "performed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "official_performer_biography",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Oficiální biografie Rozporu uvádí koncert v DK Dúbravka dne 26. 11. 1999. Další účinkující nejsou v dostupném popisu uvedeni.",
+    "status": "pending"
+  }
+]

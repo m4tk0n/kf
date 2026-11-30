@@ -31,12 +31,12 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
-- **Poslední uložená jednotka:** 24. 11. 2007, Bratislava, Hopa (Kramáre) – stý koncert Rozporu. Event `event_2007_ro.json`, venue `venue_ho.json`.
-- **Rozpor:** profil doplněn podle oficiální biografie a kontaktu: Bratislava, SK; Oi! / hardcore punk; vznik květen 1999; web, e-mail, telefon, historická sestava a koncertní historie.
-- **Punk Island 2008:** oficiální biografie potvrzuje, že Rozpor 18. 7. 2008 skutečně hrál, ale zvukař set ukončil po čtvrté skladbě. Účast v `event_2008_pu.json` změněna na `performed_partial`.
-- **Venue Hopa:** Jaskový rad 7, Bratislava; na stejném místě později fungovala Intergalaktická Obluda. Fyzické místo je vedeno jednou, Hopa a Obluda jako historické názvy/provozní fáze.
-- **Další úkol:** rozšířit koncertní historii Rozporu z oficiální biografie (první koncert 2. 10. 1999, DK Dúbravka 26. 11. 1999, garáže pod Prístavným mostom 30. 6. 2001) a ověřit jednotlivá místa.
+- **Aktivní větev:** koncertní historie kapely Rozpor – návaznost na festivaly Punk Island a další koncertní místa.
+- **Uloženo z oficiální biografie:** 2. 10. 1999 první koncert v garážovém komplexu Pionierska; 26. 11. 1999 koncert v DK Dúbravka; 30. 6. 2001 koncert v garážích pod Prístavným mostom s Postoi, Úkryt, Menzes, P.P. a Rozpor.
+- **Nové soubory:** `event_1999_ro.json` (2 akce), `event_2001_ro.json` (1 akce), `venue_pi.json`, `venue_dk.json`, `venue_ga.json`.
+- **Nové profily:** Postoi, Úkryt, Menzes a P.P. mají kompletní profilová pole, ale zatím jen základní identitu z oficiální biografie; jejich samostatné profily čekají na ověření.
+- **Venue:** Pionierska a Garáže pod Prístavným mostom jsou historické DIY prostory bez přesného čísla/GPS; DK Dúbravka je na Saratovské 2/A.
+- **Další úkol:** ověřit samostatné identity čtyř kapel z koncertu 30. 6. 2001 a pokračovat dalšími historickými koncerty Rozporu.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -278,3 +278,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita Rozpor 100. koncertu a Hopa: správné soubory a indexové cesty, všechny band/source reference existují. U Punk Island 2008 je status Rozporu `performed_partial` podložen oficiální biografií. | `event_2007_ro.json`, `venue_ho.json`, `event_2008_pu.json`, `band_ro.json`, `index.json`, `status.json` | `a20b72115d5bb38680efc9b3a82cfcb1be2e7f2f` | Pokračovat koncerty Rozporu z let 1999–2001. |
+
+
+| 2026-11-30 | Z oficiální biografie Rozporu založeny tři historické koncerty: 2. 10. 1999 Pionierska, 26. 11. 1999 DK Dúbravka a 30. 6. 2001 Garáže pod Prístavným mostom. Založeny tři venue záznamy a čtyři kapelní profily pro Postoi, Úkryt, Menzes a P.P.; jejich samostatná identita zůstává k ověření. | `event_1999_ro.json`, `event_2001_ro.json`, `venue_pi.json`, `venue_dk.json`, `venue_ga.json`, `band_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Ověřit čtyři kapely a pokračovat historií Rozporu. |

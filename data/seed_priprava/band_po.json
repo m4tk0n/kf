@@ -20,5 +20,56 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 6; profil čeká na samostatné ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-postoi",
+    "name": "Postoi",
+    "name_normalized": "postoi",
+    "country": "SK",
+    "country_code": "SK",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.75,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "concert_lineup",
+        "supports": [
+          "name",
+          "concert_participation"
+        ]
+      }
+    ],
+    "notes": "Kapela uvedená v oficiální biografii Rozporu jako účinkující na koncertě v Bratislavě 30. 6. 2001. Země SK vyplývá z kontextu místní bratislavské Oi! scény; město původu, žánr, rok vzniku a kontaktní profily nebyly individuálně ověřeny.",
+    "status": "pending"
   }
 ]

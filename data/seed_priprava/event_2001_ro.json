@@ -1,0 +1,115 @@
+[
+  {
+    "type": "event",
+    "key": "event-rozpor-postoi-ukryt-menzes-pp-bratislava-2001-06-30",
+    "name": "Rozpor, Postoi, Úkryt, Menzes, P.P.",
+    "event_type": "concert",
+    "date_from": "2001-06-30",
+    "date_to": "2001-06-30",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "venue_key": "venue-garages-pristavny-most-bratislava",
+    "description": "Rozpor, Postoi, Úkryt, Menzes, P.P. – koncert kapely Rozpor v Bratislavě.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.99,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "bands": [
+      {
+        "band_key": "band-postoi",
+        "day": "2001-06-30",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-ukryt",
+        "day": "2001-06-30",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-menzes",
+        "day": "2001-06-30",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-pp",
+        "day": "2001-06-30",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-rozpor",
+        "day": "2001-06-30",
+        "participation_status": "performed"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-rozpor-official-biography",
+        "lineup": [
+          {
+            "name": "band-postoi",
+            "day": "2001-06-30",
+            "sort_order": 1,
+            "band_key": "band-postoi",
+            "participation_status": "performed"
+          },
+          {
+            "name": "band-ukryt",
+            "day": "2001-06-30",
+            "sort_order": 2,
+            "band_key": "band-ukryt",
+            "participation_status": "performed"
+          },
+          {
+            "name": "band-menzes",
+            "day": "2001-06-30",
+            "sort_order": 3,
+            "band_key": "band-menzes",
+            "participation_status": "performed"
+          },
+          {
+            "name": "band-pp",
+            "day": "2001-06-30",
+            "sort_order": 4,
+            "band_key": "band-pp",
+            "participation_status": "performed"
+          },
+          {
+            "name": "band-rozpor",
+            "day": "2001-06-30",
+            "sort_order": 5,
+            "band_key": "band-rozpor",
+            "participation_status": "performed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "official_performer_biography",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Koncert v garážích pod Prístavným mostom dne 30. 6. 2001. Oficiální biografie uvádí Rozpor a skupiny Postoi, Úkryt, Menzes a P.P. (Punkoví páni); šlo o první koncert Rozporu s novým zpěvákem Romanem.",
+    "status": "pending"
+  }
+]

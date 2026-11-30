@@ -1,0 +1,73 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-garages-pristavny-most-bratislava",
+    "name": "Garáže pod Prístavným mostom",
+    "name_normalized": "garazepodpristavnymmostom",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "address": "Pod Prístavným mostom, Bratislava, Slovakia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "description": "Bratislavský DIY koncertní a zkušební prostor v garážovém komplexu pod Prístavným mostom, používaný undergroundovou a punkovou scénou nejpozději od poloviny 90. let.",
+    "operator": null,
+    "venue_type": "DIY venue / garage complex",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "concert_at_venue",
+        "supports": [
+          "name",
+          "city",
+          "event_date"
+        ]
+      },
+      {
+        "key": "source-garages-pristavny-most-history",
+        "role": "historical_venue_history",
+        "supports": [
+          "name",
+          "city",
+          "DIY_venue",
+          "use_since_mid_1990s"
+        ]
+      },
+      {
+        "key": "source-garages-pristavny-most-bandzone",
+        "role": "concert_listing",
+        "supports": [
+          "name",
+          "city",
+          "venue_identity"
+        ]
+      },
+      {
+        "key": "source-rozpor-official-biography",
+        "role": "concert_at_venue",
+        "supports": [
+          "name",
+          "city",
+          "event_date"
+        ]
+      }
+    ],
+    "notes": "Oficiální biografie Rozporu uvádí koncert 30. 6. 2001 v garážích pod Prístavným mostom. Historický článek potvrzuje dlouhodobé DIY koncertní využití; přesná adresa, číslo a GPS nebyly nalezeny.",
+    "status": "historical"
+  }
+]
