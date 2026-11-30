@@ -80,3 +80,14 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 - Přidán event Po nás potopa vol.3 (17. 4. 2026) v Rock Hill music clubu; celý line-up: Zákaz konzumace, Bulač a Štolwerk Děhylov.
 - Založena venue Rock Hill music club s ověřenou adresou a nové profily účinkujících. Neověřená identita Štolwerk Děhylov zůstává unclassified.
 - Další krok: pokračovat přes koncertní archiv Zákaz konzumace, Bulač a ostatní nové kapely; hloubka až 10 hran, bez produkčního importu.
+
+
+## Aktuální checkpoint – 1. 12. 2026
+
+- Katalog seed přípravy: **28 kapel, 12 akcí, 10 míst, 47 zdrojů**. Aktuální přesné počty a index jsou v `data/seed_priprava/status.json` a ``data/seed_priprava/index.json`.
+- Rekurzivní hloubka: **10 hran**; pokračuje se od větví Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System a navazuje se přes nově nalezené kapely.
+- Nově uložené akce: Po nás potopa vol.3 (17. 4., Rock Hill music club), STENLY FEST (13. 6., Plzeňská Formanka), HARDCORE PUNK FEST (15. 8., Rock Hill music club) a plánovaný PUNK FEST Mírovka (18. 12., Kulturní dům Mírovka).
+- Nové profily z této dávky: Zákaz konzumace, Štolwerk Děhylov, Antivirus, Khatano, Odpad, P.V.A., Stará Pešatová, Atomová Mihule, Kudla v zádech, Mladej bordel, Amores Perros, Chuť, Ci5 Plzeň, Cerberos a Od nás zázrak nečekej.
+- Nová místa: Rock Hill music club, Kulturní dům Mírovka a Plzeňská Formanka. U Kulturního domu Mírovka je ověření zatím pouze event_listing_only.
+- Další krok: rozpracovat zbytek archivu Drtimosaz (Kravál v Tachovský, PUNKOVÝ ŽNĚ vol.3, Festival na ulici 2026 a Podzimní bouře), archiv Vision Days a koncertní historii Stamp Out System včetně Běhu Žatecké 11. Poté pokračovat přes koncertní archivy nových CZ/SK kapel do hloubky 10 hran.
+- `data/seed_priprava/docs/research-progress.md` je aktuální živý checkpoint. Všechny změny zůstávají v seed přípravě; **produkční import je zakázán**.
