@@ -50,3 +50,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 3. Přes každou nově nalezenou CZ/SK kapelu pokračovat do jejího koncertního archivu.
 4. Evidovat společné koncerty, festivalové line-upy, split nahrávky a personální vazby jako odlišné typy vztahů.
 5. Nepovažovat podobný žánr ani pouhou zmínku za doloženou vazbu.
+
+
+## Pokračování výzkumu – Dáša Fon Fľaša 2020 (30. 11. 2026)
+- Navázáno na nedokončený archivní rok 2020, ve kterém Bandzone uvádí 42 koncertních záznamů; původní výběr obsahoval 14 akcí.
+- Jednotlivě otevřeno a zkontrolováno prvních 10 položek archivu (2.–23. 1. 2020). Výsledek je uložen v `bands/dasa-fon-flasa/audit-2020-first10.json`.
+- Zkontrolované kandidáty zatím nepřičítat k počtu seed akcí: nejprve je nutné porovnat jejich identitu s existujícími 14 záznamy. Stav auditu je `dedup_required`.
+- V line-upech se nově objevují kandidáti Zatmenie Mysle, Punkreas, Ctib a Johnny Násilník. U Johnny Násilník je nutné samostatně ověřit identitu; Bandzone uvádí, že kapela nemá profil.
+- Záznamy z Koperu, Postojny, Rijeky, Puly a Novi Marofu jsou zahraniční koncerty slovenské prioritní kapely, proto zůstávají v rozsahu. U TBA v Koperu se nesmí vytvářet konkrétní venue.
+- Další pokračování: otevřít položky archivu od 24. 1. 2020, ověřit jejich detaily, deduplikovat proti stávajícím akcím a následně rozšířit koncertní historii nových prioritních CZ/SK kapel. Hloubka celé sítě zůstává maximálně 10 hran od výchozích kapel.
