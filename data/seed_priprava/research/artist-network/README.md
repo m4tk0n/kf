@@ -137,3 +137,13 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Oficiální biografie nyní dokládají také Slobodnou Európu (Bratislava, punk rock) a Odpad (Martin, punk). Hasiaci prístroj má doplněn další nezávislý profilový zdroj.
 - U nejednoznačných jmen zůstávají pole prázdná. Nejsou doplňovány domnělé profily podle podobného názvu.
 - Aktuální kontrola po této dávce: 133/133 band ID má existující profil, všechny zdrojové vazby jsou platné a bez duplicit. Úplná pole country + genres + city + url má 59 profilů; zbývá doplnit zemi u 46, žánr u 67, město u 72 a URL u 70 profilů. Neznámé údaje se nedoplňují odhadem.
+
+
+## Pokračování výzkumu – Punkreas, prvních 10 koncertních uzlů (2026-11-30)
+- Založena větev `bands/punkreas/events-2004-2016.json` s deseti samostatnými koncertními uzly z let 2004–2016.
+- Zdroje: oficiální koncertní archiv Ravenclaw (2 koncerty v Redutě, Moldava nad Bodvou), archiv PUNKGEN 2005 (6 koncertů v Košicích, Bardejově, Trenčíně, Zvolenu a Železné Breznici) a archiv Sitňanu (koncert v KD Podlavice 2006 a Punkáči deťom v Opatovcích 2016).
+- Nově potvrzené vazby na existující profily: HOTEN TOTEN (HT), ODPAD, PICASSO BLOT, FATAL ERROR, ŠHT, SITŇAN, NEKULTÚRA, DIMENZIA X, KONFLIKT, TRI GROŠE a KARPINA. Nejednoznační účinkující zůstávají pouze jako názvy v line-upu bez automatického spárování.
+- Do `venues.json` přidáno 7 historických míst: Reduta (Moldava nad Bodvou), Butterfly Club (Košice), Rocker café (Bardejov), Hala Somer – Merina (Trenčín), Ave pub (Zvolen), Ranč 38 (Železná Breznica) a KD Podlavice (Banská Bystrica). Adresy a GPS zůstávají prázdné, protože použité archivy je nedokládají.
+- Punkreasův profil byl doplněn o ověřený žánr punk-metal, město Moldava nad Bodvou a oficiální web; všech deset event ID bylo připojeno k existujícímu profilu. Existující profily spoluúčinkujících byly propojeny pouze tam, kde byla identita jednoznačná.
+- Všech 10 uzlů je `pending`; jde o retrospektivní archivní evidence, nikoli vždy o nezávislý report z koncertu. U Punkáči deťom 2016 zůstává přesný areál neověřený a venue_id prázdné.
+- Žádná data nebyla importována do produkce. Další rekurzivní větev: projít koncertní archivy nově propojených prioritních CZ/SK kapel, začít HT, Sitňan, Nekultúra a Odpad; současně dohledat kompletní line-upy a přesné prostory u nových akcí. Hloubka celé sítě zůstává maximálně 10 hran.
