@@ -247,6 +247,46 @@
           "festival_participation",
           "festival_lineup"
         ]
+      },
+      {
+        "key": "source-starepusky-bandzone-2013-archive",
+        "role": "concert_archive",
+        "supports": [
+          "concert_history",
+          "collaborating_bands"
+        ]
+      },
+      {
+        "key": "source-starepusky-motobar-2013",
+        "role": "concert_detail",
+        "supports": [
+          "concert_history",
+          "collaborating_bands"
+        ]
+      },
+      {
+        "key": "source-starepusky-klubart-2013",
+        "role": "concert_detail",
+        "supports": [
+          "concert_history",
+          "collaborating_bands"
+        ]
+      },
+      {
+        "key": "source-starepusky-agatovica-2013",
+        "role": "concert_detail",
+        "supports": [
+          "concert_history",
+          "collaborating_bands"
+        ]
+      },
+      {
+        "key": "source-starepusky-jihlavasnotdead-2013",
+        "role": "concert_detail",
+        "supports": [
+          "concert_history",
+          "collaborating_bands"
+        ]
       }
     ],
     "notes": "Oficiální web a Bandzone uvádějí severomoravský původ; Bandzone profil zobrazuje Ostravu. Samostatný sólový projekt Petra Matěje je veden odděleně jako Stará Puška. Historie kapely výslovně odkazuje na Degradaci, Proti směru a Naarden.",
@@ -336,6 +376,406 @@
       }
     ],
     "notes": "Nezaměňovat se skupinou Staré Pušky; jde o samostatně evidovaný sólový projekt téhož frontmana.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-thewilderness",
+    "name": "The Wilderness",
+    "name_normalized": "thewilderness",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Trnava",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Slovenská punková kapela z Trnavy.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/thewildernesstt",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-thewilderness-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Bandzone potvrzuje název, město Trnava a punkový žánr. Další identifikační údaje zatím nedohledány.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-blackandblue",
+    "name": "Black And Blue",
+    "name_normalized": "blackandblue",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frýdek-Místek",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Punková kapela z Frýdku-Místku, aktivní přibližně v letech 2009–2019.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/blackandblue",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2009,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-blackandblue-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Bandzone oznámil ukončení činnosti 1. 11. 2019. V roce 2013 vystoupila se Starými puškami v opavském KlubART.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-burka",
+    "name": "Búrka",
+    "name_normalized": "burka",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Zvolen",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Slovenská punkrocková kapela ze Zvolena.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/burka",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2009,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-burka-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Profil uvádí oficiální vznik v únoru 2009 a sestavu Matúš, Mato (Blato) a Sedliak. Odkaz na společný koncert se Starými puškami je z 6. 9. 2013.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-minimalnatrvanlivostdubravy",
+    "name": "Minimálna Trvanlivosť Dúbravy",
+    "name_normalized": "minimalnatrvanlivostdubravy",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Dúbravy",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Slovenská punkrocková kapela z Dúbrav; vznikla přibližně kolem roku 2000.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/minimalnatrvanlivostdubravy",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2000,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-minimalnatrvanlivost-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí demo Vid na fľaši z roku 2004 a studiovou nahrávku Žijeme iba raz z roku 2006.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-zadnejstres",
+    "name": "Žádnej Stres",
+    "name_normalized": "zadnejstres",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Třemošnice",
+    "city_id": null,
+    "genres": [
+      "ska punk",
+      "punk"
+    ],
+    "genre": "ska punk / punk",
+    "genre_id": null,
+    "description": "Východočeská kapela z Třemošnice hrající energický punk-ska-punk s českými texty, dechovou sekcí a harmonikou.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/zadnejstres",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2005,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-zadnejstres-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí vznik v roce 2005 a sedmičlennou sestavu.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-aft",
+    "name": "Aft",
+    "name_normalized": "aft",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "city_id": null,
+    "genres": [
+      "punk rock'n'roll"
+    ],
+    "genre": "punk rock'n'roll",
+    "genre_id": null,
+    "description": "Punkrock'n'rollová kapela z Jihlavy.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/aft",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-aft-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Bandzone profil potvrzuje Jihlavu a žánr punk-rock'n'roll. Vystoupila na Jihlava's Not Dead Fest 3 dne 8. 6. 2013.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-madpigs",
+    "name": "Mad Pigs",
+    "name_normalized": "madpigs",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "genres": [
+      "hardcore punk"
+    ],
+    "genre": "hardcore punk",
+    "genre_id": null,
+    "description": "Česká hardcorepunková kapela z Brna, vzniklá v letech 2001–2002.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/madpigsofficial",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2001,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-madpigs-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "band_history"
+        ]
+      }
+    ],
+    "notes": "Kapela původně krátce vystupovala pod názvem Schweine Revolution; Bandzone uvádí vznik 2001/2002. Vystoupila na Jihlava's Not Dead Fest 3 dne 8. 6. 2013.",
     "status": "pending"
   }
 ]
