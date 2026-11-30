@@ -348,3 +348,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Kontrola druhé desetice: 10/10 event ID unikátních v novém výzkumném souboru; všechna ID kapel, míst, zdrojů a turné existují. Obě turné mají přesně 5 zastávek; zpětné vazby jsou zapsány v profilech kapel a míst.
 - Pracovní katalogy po druhé desítce: 800 kapel, 693 míst, 22 turné a 880 zdrojů. Centrální `events.json` nebyl změněn; před sloučením zůstává povinná kontrola duplicit.
 - Další rekurzivní fronta: koncertní archiv Zaseklý stroje (včetně dalších akcí s SPS a dalších kapel), koncertní archiv Zbytkáče (včetně 24. 6. 2023 s Evakuačním výtahem a Soukromey pozemek), poté samostatné archivy Stále nič, Stamp Out System a Flaška visočini. Zatím jde o kandidátní stopy pro další ověření, nikoli nové event zápisy.
+
+
+## Další CZ/SK koncerty a festivaly 2026 – šestý průchod (30. 11. 2026)
+- Do výzkumné sítě přidáno dalších 8 akcí: Hřebejkárna, Zatrest Fest, Tři sestry Open Air v Bučovicích, dvě akce Sitňan, MACHI 50, Punkreas / Odpad / Sistem Error a Cestujúci Punk Island vol. 2.
+- Pět akcí bylo nových v centrálním `events.json`; tři už existovaly a byly pouze obohaceny o zdroje nebo časy. Cestující Punk Island je nadcházející akce 18.–19. 12. 2026. Časy prostředních tří kapel jsou ponechány prázdné kvůli rozporu mezi TicketLIVE a Openrock.
+- Přidán nový profil PANKHART ze Šurian (SK, punk rock) na základě rozhovoru Angelusfest. Sistem Error a Hochštapleri zůstávají textovými účinkujícími, dokud nebude jednoznačně ověřena jejich identita.
+- Centrální seed nyní obsahuje 2 120 akcí, z toho 379 začínajících v roce 2026; 801 kapel, 693 míst a 869 zdrojů. Vše pending; produkce beze změny.
