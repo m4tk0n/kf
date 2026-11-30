@@ -98,3 +98,10 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Každá akce má `band_ids` a `venue_id` tam, kde je místo známo. Kontrola: 192 vazeb na kapely, 90 vazeb na místa, žádná chybějící cílová ID.
 - Centrální katalog po doplnění: 592 kapel, 635 míst a 692 zdrojů. Přibylo 21 kapel, 38 míst a 19 zdrojů.
 - Všechny nové záznamy zůstávají `pending`. Samostatné kapelní archivy zatím nejsou sloučeny do centrálního `events.json`; před generováním instalačního SQL je nutné provést deduplikaci a sloučení.
+
+## Rozšíření přes Fajront – 30. 11. 2026
+
+- Z Davové Psychózy přes společný koncert 1. 11. 2025 na Záhradě CNK pokračuje další větev k FAJRONTu (Banská Bystrica).
+- Přidán samostatný profil FAJRONT a 13 koncertů z let 2025–2026 z jeho Bandzone archivu; zapsáno 50 vazeb na kapely a 12 vazeb na místa.
+- Doplněny další kapely nalezené v line-upech; u kandidátů bez samostatného potvrzení původu zůstává `country_code: null` a `status: pending`.
+- Aktuální centrální katalog: 606 kapel, 639 míst a 693 zdrojů. Produkční katalog nebyl měněn.
