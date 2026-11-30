@@ -193,3 +193,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Hasiaci Prístroj: doplněno město Banská Bystrica, SK, žánr punk-rock'n'roll, vznik 1990, Bandzone profil, přímý odkaz na logo, starý web a historická sestava. Připojeno 7 zdrojů. Telefon, e-mail a Facebook zůstaly null; starý web je nedostupný. ProjektPunk uvádí počátek 1989, zatímco rozhovor s členem uvádí vznik 1990 – rozpor zachován. | `band_ha.json`, `source_ha.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další profil: HT / Hoten Toten, následně další slovenské kapely z line-upu 2008. |
+
+
+| 2026-11-30 | HT / Hoten Toten: doplněno město Žilina, SK, žánr punk-rock, vznik 1989 (zdrojový rozpor s Bandzone 1990 zachován), oficiální web, Facebook, e-mail, Bandzone, YouTube a profilový obrázek s logem. Připojeno 7 zdrojů; telefon a samostatný logo soubor nebyly nalezeny. | `band_ht.json`, `source_ht.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další: ověřit kapely DPH a Sitňan, potom ročníky 2002–2005. |
