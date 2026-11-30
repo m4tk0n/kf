@@ -64,70 +64,82 @@ Rozdělení tedy není rozdělení databáze na nezávislé kopie. Je to technic
 
 ### 4.2 Cílová adresářová struktura
 
-Používat jednoduchou strukturu bez abecedních, ročních, hashových ani kapelních podadresářů:
+Všechny datové JSON soubory se ukládají přímo do jednoho adresáře `data/seed_priprava/`. Nevytvářejí se podadresáře podle typu entity, roku, kapely ani jiného kritéria.
 
 ```text
 data/seed_priprava/
-├── README.md
+├── docs/
+│   └── README.md
 ├── index.json
 ├── status.json
-├── bands/
-│   ├── bands-001.json
-│   ├── bands-002.json
-│   └── ...
-├── events/
-│   ├── events-001.json
-│   ├── events-002.json
-│   └── ...
-├── venues/
-│   ├── venues-001.json
-│   └── ...
-├── tours/
-│   ├── tours-001.json
-│   └── ...
-└── sources/
-    ├── sources-001.json
-    └── ...
+├── band_ab.json
+├── band_zp.json
+├── event_ab.json
+├── event_zp.json
+├── venue_ab.json
+├── venue_zp.json
+├── tour_ab.json
+├── source_ab.json
+└── ...
 ```
 
-- `README.md` je jediná dokumentace uvnitř `data/seed_priprava/`.
-- `index.json` je strojově generovaný rozcestník stabilních ID na konkrétní shard. Není druhou kopií záznamů.
-- `status.json` obsahuje stav přípravy, počty, poslední kontrolu integrity a frontu otevřených úkolů. Není zdrojem pravdy pro obsah entit.
-- Soubory v `bands/`, `events/`, `venues/`, `tours/` a `sources/` jsou vlastní datové záznamy.
-- Každý záznam existuje právě jednou v příslušném katalogu. Nevytvářet složky typu `bands/<slug>/`, `bands/<rok>/` ani samostatné kapelní kopie eventů.
+- `docs/README.md` je jediná dokumentace uvnitř `data/seed_priprava/`.
+- `index.json` mapuje každé stabilní ID na typ záznamu a relativní cestu k souboru.
+- `status.json` obsahuje stav přípravy, počty, poslední kontrolu integrity a frontu otevřených úkolů. Není kopií katalogových záznamů.
+- Všechny soubory `band_*.json`, `event_*.json`, `venue_*.json`, `tour_*.json` a `source_*.json` leží vedle sebe přímo v tomto adresáři.
+- Předpona určuje typ záznamu; dvoupísmenná přípona určuje abecední skupinu podle názvu entity.
+- Každá entita existuje právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
 - Výzkumné větve se vedou přes stejné katalogové záznamy a úkoly v `status.json`; nesmí vznikat paralelní katalog.
 
-### 4.3 Velikost a tvorba shardů
+### 4.3 Abecední rozdělení souborů
+
+Záznamy se ukládají podle prvních dvou písmen normalizovaného názvu entity:
+
+- Kapely: `band_<písmena>.json`, například `band_ab.json`, `band_zp.json`.
+- Akce: `event_<písmena>.json`.
+- Místa: `venue_<písmena>.json`.
+- Turné: `tour_<písmena>.json`.
+- Zdroje: `source_<písmena>.json`.
+
+Normalizace názvu pro určení souboru:
+1. převést na malá písmena;
+2. odstranit diakritiku;
+3. odstranit mezery, interpunkci a jiné znaky, které nejsou písmeny nebo číslicemi;
+4. použít první dvě zbývající písmena/číslice; pokud název obsahuje jen jeden znak, použít jeden znak;
+5. pokud název nemá žádný použitelný znak, použít stabilní ID záznamu.
+
+Příklad: název „Žlutý pes“ se pro zařazení do souboru normalizuje na `zlutypes` a patří do `band_zl.json`.
+
+V jednom souboru jsou všechny záznamy stejného typu se stejnou dvoupísmennou skupinou, bez ohledu na rok, město nebo výzkumnou větev. Každý soubor obsahuje JSON pole objektů se stabilními ID.
+
+Pokud některá abecední skupina naroste natolik, že by soubor překročil doporučenou velikost, lze ji rozdělit na pokračovací soubory, například `band_ab_2.json`, `band_ab_3.json`. Všechny části zůstávají ve stejném adresáři a index musí uvádět přesnou cestu každého ID. Rozdělení se nesmí provést tak, aby vznikly duplicitní záznamy.
+
+### 4.4 Velikost souborů a index
 
 - Cílová velikost jednoho souboru je přibližně **50–100 KB**.
-- **150 KB je maximální doporučená velikost**. Při přiblížení k limitu se založí další shard.
-- Číslování je průběžné a pevné: `bands-001.json`, `bands-002.json` atd.
-- Záznamy se ukládají jako JSON pole objektů se stabilními ID. Jeden soubor obsahuje pouze jeden typ entity.
-- Nový záznam se přidá do shardu daného typu, který má dostatek místa. Pokud se nevejde, založí se další číslovaný shard.
-- Existující ID se aktualizuje na místě v jeho současném shardu; nevytváří se druhý záznam.
+- **150 KB je maximální doporučená velikost**. Při přiblížení k limitu se založí pokračovací soubor pro stejnou abecední skupinu.
+- Názvy souborů jsou stabilní podle typu a abecední skupiny; nepoužívá se číslování celého katalogu.
+- Existující ID se aktualizuje v souboru určeném jeho aktuální abecední skupinou. Při opravě názvu, která změní skupinu, se záznam přesune do odpovídajícího souboru a současně se aktualizuje index; ID zůstává stejné.
 - Při mazání nebo sloučení duplicit se aktualizují všechny vazby a index.
-- Shardy se nerozdělují podle roku. Akce z různých roků mohou být ve stejném shardu; rozhodující je velikost souboru.
-- Při přeuspořádání shardů se současně přegeneruje `index.json` a provede kontrola všech referencí.
-
-### 4.4 Index
+- Při přeuspořádání nebo rozdělení souborů se současně přegeneruje `index.json` a provede kontrola všech referencí.
 
 `index.json` mapuje každé stabilní ID na typ a relativní cestu, například:
 
 ```json
 {
   "bands": {
-    "vision-days": "bands/bands-001.json"
+    "vision-days": "band_vi.json"
   },
   "events": {
-    "vision-days-2026-12-04-example": "events/events-003.json"
+    "vision-days-2026-12-04-example": "event_vi.json"
   },
   "venues": {
-    "melodka-pisarecka-brno": "venues/venues-001.json"
+    "melodka-pisarecka-brno": "venue_me.json"
   }
 }
 ```
 
-Ukázka je pouze ilustrativní. Skutečné ID a cesty se zapisují výhradně podle existujících dat. Index se generuje z katalogových shardů; ruční změna indexu bez odpovídající změny dat je zakázaná.
+Ukázka je pouze ilustrativní. Skutečné ID a cesty se zapisují výhradně podle existujících dat. Index se generuje z katalogových souborů; ruční změna indexu bez odpovídající změny dat je zakázaná.
 
 ### 4.5 Formát záznamů a vazby
 
@@ -142,16 +154,16 @@ Ukázka je pouze ilustrativní. Skutečné ID a cesty se zapisují výhradně po
 
 ### 4.6 Pravidla práce se soubory
 
-1. Před zápisem načti z indexu shard odpovídající ID.
+1. Před zápisem načti z indexu soubor odpovídající ID.
 2. Ověř, zda záznam již neexistuje pod stejným nebo variantním názvem.
-3. Aktualizuj existující záznam nebo přidej nový do správného shardu.
+3. Aktualizuj existující záznam nebo přidej nový do správného abecedního souboru.
 4. Aktualizuj všechny dotčené vazby.
 5. Přegeneruj index a aktualizuj status/checkpoint.
-6. Proveď kontrolu duplicit ID, osiřelých vazeb, chybějících zdrojů a velikosti shardů.
+6. Proveď kontrolu duplicit ID, osiřelých vazeb, chybějících zdrojů a velikosti souborů.
 7. Změny zapisuj do GitHubu po logických dávkách; nikdy nepřepisuj starší obsah bez načtení aktuální verze.
-8. Do produkce se nic neimportuje. SQL pending se připravuje až samostatně z ověřených shardů a pouze pro instalační seed.
+8. Do produkce se nic neimportuje. SQL pending se připravuje až samostatně z ověřených souborů a pouze pro instalační seed.
 
-### 4.7 Co do shardů nepatří
+### 4.7 Co do souborů nepatří
 
 - Výzkumné poznámky, seznamy dotazů a checkpointy se nevkládají do katalogu kapel/akcí jako falešné entity.
 - Tentýž event se nekopíruje do samostatných souborů jednotlivých kapel.
@@ -169,7 +181,7 @@ Po každé výzkumné dávce zkontrolovat:
 - konzistenci zpětných vazeb;
 - správné stavy `pending`, `announced`, `cancelled` nebo jiný definovaný stav;
 - správné rozlišení festivalových ročníků, dnů a turné;
-- velikost každého shardu a správnost `index.json`;
+- velikost každého souboru a správnost `index.json`;
 - skutečnost, že se nezměnila produkční databáze ani produkční katalog.
 
 Chybějící venue, lineup nebo čas se nesmí automaticky doplnit odhadem. Kontrola integrity má chybu nebo mezeru nahlásit, nikoli ji maskovat.
@@ -222,7 +234,7 @@ Dne 30. 11. 2026 bylo na žádost uživatele odstraněno všech 115 JSON soubor�
 
 Toto odstranění znamená nový začátek datové vrstvy. Historické výzkumné poznámky a rozhodnutí jsou zachovány v tomto dokumentu, ale původní JSON katalogy a pracovní archivy již nejsou dostupné. Žádné počty z historických kontrol se proto nesmějí považovat za aktuální počet záznamů v nově budovaném seedu.
 
-Před novým sběrem se musí založit cílová struktura podle kapitoly 4. Nejprve se vytvoří prázdné katalogové shardy a jejich index/status, poté se budou nové nebo znovu ověřené záznamy zapisovat přímo do správného katalogu. Nesmí se obnovit starý model kapelních a ročních JSON kopií.
+Před novým sběrem se musí založit cílová struktura podle kapitoly 4. Nejprve se vytvoří prázdné katalogové soubory a jejich index/status, poté se budou nové nebo znovu ověřené záznamy zapisovat přímo do správného katalogu. Nesmí se obnovit starý model kapelních a ročních JSON kopií.
 
 ### Historický snapshot před odstraněním
 
@@ -952,5 +964,5 @@ U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `s
 - Jediný README dokument v `data/seed_priprava/` je tento soubor: `data/seed_priprava/README.md`.
 - `data/seed_priprava/research/artist-network/README.md` a `data/seed_priprava/vision-days/README.md` se po bezpečném sloučení odstraní.
 - Závazná obecná metodika `install/seed_research/README.md` zůstává samostatně v instalační části repozitáře; nejde o další README uvnitř datové přípravy.
-- Další výzkum naváže na poslední nedokončené úlohy uvedené v historickém deníku, ale všechny kandidáty znovu deduplikuje a ukládá už pouze do nových katalogových shardů.
-- Před první novou dávkou se musí připravit a ověřit `index.json`, `status.json` a první shardy. Produkční import zůstává zakázán.
+- Další výzkum naváže na poslední nedokončené úlohy uvedené v historickém deníku, ale všechny kandidáty znovu deduplikuje a ukládá už pouze do nových katalogových souborů.
+- Před první novou dávkou se musí připravit a ověřit `index.json`, `status.json` a první soubory. Produkční import zůstává zakázán.
