@@ -21,6 +21,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - `bands/inseminacnistanice/events-2022-2026.json` – 10 dostupných festivalových záznamů; ročníky Brněnecfestu 2025 a 2026 mají kompletní oznámené line-upy.
 - `bands/zuby-nehty/events-2025.json` – společná akce na Subzero s Chorobopop, Lidské zdroje a Marcel & Davová Psychóza.
 - `bands/zuby-nehty/events-2026.json` – koncert KC Kaštan Praha.
+- `bands/fajront/events-2025-2026.json` – 13 koncertů Fajrontu a 50 vazeb na účinkující.
 
 ## Vazby
 - Každá akce obsahuje `performers_announced`, `band_ids` a `venue_id`.
