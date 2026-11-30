@@ -726,3 +726,11 @@
     ]
   }
 }
+
+
+## Hloubka 10 – Severals / Seeing Things (30. 11. 2026)
+
+- Větev Something Like → Severals rozšířena o pět koncertních uzlů roku 2026: Futurum Music Bar, Nová Melodka, Rock Café, Pečky Fest a Divadlo pod lampou.
+- Profil Severals doplněn o Plzeň, ČR a žánry metalcore/djent/modern metal. Přidán profil Seeing Things (Brno, modern metal), doložený společným koncertem 20. 11. 2026.
+- Přidáno místo AFK Pečky – hřiště; ostatní místa už v katalogu existovala.
+- Aktuální centrální počty: 966 kapel, 723 míst, 991 zdrojů; centrální events.json zůstává na 2 120 akcích. Pět koncertů je zatím v pracovním archivu.
