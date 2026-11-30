@@ -137,11 +137,11 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní dotaz:** žádný – výzkum je mezi jednotkami práce.
-- **Aktivní URL:** žádná.
-- **Poslední otevřený zdroj:** po resetu katalogu zatím žádný znovu neotevřen.
-- **Další dotaz:** Punk Island Dobrohošť 2002–2008 – rekonstrukce již ověřených eventů a zdrojů; následně identita a původ 99 účinkujících.
-- **Co se hledá:** přímý důkaz každé české/slovenské kapely, datum/den vystoupení, identita kapely a přesné místo konání.
+- **Aktivní dotaz:** `"Punk Island" Dobrohošť 2006 "ZÓNA A"` – ověřit konkrétní program/účast a přímou URL; první obnovovací jednotka po resetu katalogu.
+- **Aktivní URL:** zatím žádná; čeká se na výsledek prvního vyhledání.
+- **Poslední otevřený zdroj:** žádný; aktivní vyhledávání zahájeno po checkpointu.
+- **Další dotaz:** `"Punk Island" Dobrohošť 2006 "ZÓNA A"`; po uložení první ověřené jednotky pokračovat ročníky 2002–2008 podle historických pramenů.
+- **Co se hledá:** přímý důkaz festivalového ročníku/koncertu ZÓNA A vol. 5, datum, účinkující a doložené místo konání; následně další ročníky Punk Island.
 
 ---
 
