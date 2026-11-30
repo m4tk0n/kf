@@ -2461,9 +2461,20 @@
       "src-punkgen-archive",
       "src-rozpor-gigography",
       "src-punkgen-2024-archive",
-      "src-rozpor-official"
+      "src-rozpor-official",
+      "src-rozpor-official-biography",
+      "src-rozpor-darkzin-gigography",
+      "src-rozpor-festivaly-gigography",
+      "src-rozpor-2026-kabinet",
+      "src-rozpor-2025-solidrones",
+      "src-rozpor-2024-bez-sance",
+      "src-rozpor-2024-moravia",
+      "src-rozpor-2023-kabinet",
+      "src-rozpor-2022-sibiri",
+      "src-rozpor-2022-punks-not-dead",
+      "src-rozpor-2022-ciro"
     ],
-    "verification": "official_band_website",
+    "verification": "Oficiální biografie potvrzuje vznik v Bratislavě v květnu 1999 a oi!/hardcore-punk zaměření. Rozšířený koncertní archiv Darkzin a Festivaly.eu dokládá vystoupení v letech 2020–2026 v ČR, SR a dalších zemích; doplněny zdroje k jednotlivým doloženým sestavám.",
     "event_ids": [
       "punkgen-2024-veseli-02-02",
       "punkgen-2024-znojmo-02-03",
@@ -13159,6 +13170,279 @@
     "status": "pending",
     "city": "Litomyšl",
     "url": "https://www.upsidedownpunk.cz/",
+    "phone": null
+  },
+  {
+    "id": "mental-tension",
+    "name": "Mental Tension",
+    "country_code": "SK",
+    "genres": [],
+    "sources": [
+      "src-rozpor-2026-kabinet"
+    ],
+    "verification": "Slovenská hardcore/punk kapela uvedená v programu koncertu RozpoR + Adacta v Kabinetu múz 13. 2. 2026.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "kanal",
+    "name": "Kanál",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2025-solidrones"
+    ],
+    "verification": "Kapela uvedená v sestavě Solidrones Fundraiser 7. 5. 2025 společně s RozpoR, Adacta a Beton; původ ani profil zatím samostatně neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "marnø",
+    "name": "Märnø",
+    "country_code": "CZ",
+    "genres": [],
+    "sources": [
+      "src-rozpor-2024-moravia",
+      "src-rozpor-2024-bez-sance"
+    ],
+    "verification": "Moravská emo-crust kapela; doložena v koncertních sestavách s RozpoR v roce 2024.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "pozor-mamut",
+    "name": "Pozor Mamut",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-punks-not-dead"
+    ],
+    "verification": "Kapela uvedená v programu Punk's Not Dead Fest 28 v Jihlavě 23. 9. 2022; původ a samostatný profil zatím neověřeny.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "vpv",
+    "name": "VPV (Veteráni příští války)",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-punks-not-dead"
+    ],
+    "verification": "Kapela uvedená jako náhradník za Tragedis v programu Punk's Not Dead Fest 28 v Jihlavě 23. 9. 2022; původ zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "just-war",
+    "name": "Just War",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v rozsáhlém programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "streetmachine",
+    "name": "Streetmachine",
+    "country_code": "CZ",
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Česká kapela uvedená v programu Číro Festu 2022; profil a domovské město zatím nedoplněny.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "reckless",
+    "name": "Reckless",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "honorace",
+    "name": "Honorace",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "country_code": "SK",
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Slovenská kapela uvedená v programu Číro Festu 2022.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "porad-stejne",
+    "name": "Pořád Stejně",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "ejakulujici-kokos",
+    "name": "Ejakulující kokos",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "mentalni-zkrat",
+    "name": "Mentální zkrat",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "galanti",
+    "name": "Galanti",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2022-ciro"
+    ],
+    "verification": "Kapela uvedená v programu Číro Festu 2022; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "cliftons",
+    "name": "Cliftons",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2025-ruzo"
+    ],
+    "verification": "Punková kapela uvedená v oficiálním programu města Ružomberok pro koncert 6. 12. 2025.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "zimna-wojna",
+    "name": "Zimna Wojna",
+    "country_code": "PL",
+    "genres": [],
+    "sources": [
+      "src-rozpor-2024-bez-sance"
+    ],
+    "verification": "Polská kapela uvedená v programu Bez Šance Festu X. v červenci 2024.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "rv-4",
+    "name": "RV-4",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-rozpor-2024-bez-sance"
+    ],
+    "verification": "Kapela uvedená v programu Bez Šance Festu X. v červenci 2024; samostatný profil zatím neověřen.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
     "phone": null
   }
 ]
