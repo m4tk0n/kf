@@ -124,3 +124,9 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Doplněno 11 nových koncertů: Ružomberok, Bardejov, Poprad, Bratislava, Košice, Prešov, Banská Bystrica a Olomouc. Zahrnuty jsou koncerty PUNKREAS, DF, ZLOČIN, MY O VLKOCH, DIMENZIA X a jejich spoluúčinkujících.
 - Záznam My o Vlkoch / Interpunkce / Komplex viny / Rozruch / Kurare v Brně 18. 4. byl rozpoznán jako již existující akce `punkgen-2026-brno-04-18`; duplicitní ID bylo sjednoceno.
 - Centrální katalog nyní obsahuje **2 115 akcí (374 v roce 2026), 792 kapel, 685 míst a 844 zdrojů**. Vše pending; SQL seed nebyl regenerován a produkce nebyla změněna.
+
+
+## Další koncerty a festivaly 2026 – čtvrtá aktualizace (30. 11. 2026)
+- Doplněno pět nových centrálních akcí: Zatrest Fest, Sitňan na Werandě, Sitňan v Mariatchi, Punkreas / Odpad / Sistem Error a Cestujúci Punk Island vol. 2. U tří dříve evidovaných akcí (Hřebejkárna, Bučovice, MACHI 50) byly doplněny další zdroje a časy.
+- Přidán profil PANKHART (SK, punk rock, Šurany) s ověřením z rozhovoru Angelusfest.
+- Aktuální centrální počty: **2 120 akcí (379 v roce 2026), 801 kapel, 693 míst, 869 zdrojů a 20 turné**. Vše pending; SQL seed nebyl regenerován a produkce nebyla změněna.
