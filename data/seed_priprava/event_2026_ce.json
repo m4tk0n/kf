@@ -1,0 +1,180 @@
+[
+  {
+    "type": "event",
+    "key": "event-cestujuci-punk-island-vol-2-bratislava-2026-12-18",
+    "name": "Cestujúci Punk Island vol. 2",
+    "event_type": "festival",
+    "date_from": "2026-12-18",
+    "date_to": "2026-12-19",
+    "time_start": "17:30",
+    "time_end": "01:30",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "venue_key": "venue-randal-club-bratislava",
+    "description": "Bratislavská zastávka putovního festivalu Cestujúci Punk Island vol. 2. Otevření klubu v 17:30, první kapela od 18:00; poslední vystoupení končí po půlnoci.",
+    "official_url": "https://www.konflikt.sk/",
+    "organizer": "KONFLIKT",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-bratislava-18-12-2026",
+    "flyer_url": "https://www.veveucka.cz/upload/plakaty/plakos_konflikt.jpg",
+    "image_url": null,
+    "address": "Karpatská 3089/2",
+    "postal_code": "811 05",
+    "confidence": 0.99,
+    "matched_event_id": null,
+    "event_status": "scheduled",
+    "verification_level": "official_event_listing_and_ticketing",
+    "bands": [
+      {
+        "band_key": "band-thetrousers",
+        "day": "2026-12-18",
+        "time_start": "18:00",
+        "time_end": "18:40",
+        "sort_order": 1,
+        "participation_status": "scheduled"
+      },
+      {
+        "band_key": "band-pum",
+        "day": "2026-12-18",
+        "time_start": "19:00",
+        "time_end": "19:40",
+        "sort_order": 2,
+        "participation_status": "scheduled"
+      },
+      {
+        "band_key": "band-hrubydomaciprodukt",
+        "day": "2026-12-18",
+        "time_start": "20:00",
+        "time_end": "20:40",
+        "sort_order": 3,
+        "participation_status": "scheduled"
+      },
+      {
+        "band_key": "band-vvu",
+        "day": "2026-12-18",
+        "time_start": "21:00",
+        "time_end": "21:50",
+        "sort_order": 4,
+        "participation_status": "scheduled"
+      },
+      {
+        "band_key": "band-punkreas",
+        "day": "2026-12-18",
+        "time_start": "22:10",
+        "time_end": "23:00",
+        "sort_order": 5,
+        "participation_status": "scheduled"
+      },
+      {
+        "band_key": "band-konflikt",
+        "day": "2026-12-18",
+        "time_start": "23:20",
+        "time_end": "00:20",
+        "sort_order": 6,
+        "participation_status": "scheduled"
+      },
+      {
+        "band_key": "band-lecsapunk",
+        "day": "2026-12-19",
+        "time_start": "00:40",
+        "time_end": "01:30",
+        "sort_order": 7,
+        "participation_status": "scheduled"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-cestujuci-punk-island-bratislava-2026",
+        "lineup": [
+          {
+            "name": "The Trousers",
+            "band_key": "band-thetrousers",
+            "day": "2026-12-18",
+            "time_start": "18:00",
+            "time_end": "18:40",
+            "sort_order": 1,
+            "participation_status": "scheduled"
+          },
+          {
+            "name": "P.U.M.",
+            "band_key": "band-pum",
+            "day": "2026-12-18",
+            "time_start": "19:00",
+            "time_end": "19:40",
+            "sort_order": 2,
+            "participation_status": "scheduled"
+          },
+          {
+            "name": "Hrubý domácí produkt",
+            "band_key": "band-hrubydomaciprodukt",
+            "day": "2026-12-18",
+            "time_start": "20:00",
+            "time_end": "20:40",
+            "sort_order": 3,
+            "participation_status": "scheduled"
+          },
+          {
+            "name": "!V.V.Ú.",
+            "band_key": "band-vvu",
+            "day": "2026-12-18",
+            "time_start": "21:00",
+            "time_end": "21:50",
+            "sort_order": 4,
+            "participation_status": "scheduled"
+          },
+          {
+            "name": "Punkreas",
+            "band_key": "band-punkreas",
+            "day": "2026-12-18",
+            "time_start": "22:10",
+            "time_end": "23:00",
+            "sort_order": 5,
+            "participation_status": "scheduled"
+          },
+          {
+            "name": "Konflikt",
+            "band_key": "band-konflikt",
+            "day": "2026-12-18",
+            "time_start": "23:20",
+            "time_end": "00:20",
+            "sort_order": 6,
+            "participation_status": "scheduled"
+          },
+          {
+            "name": "Lecsapunk",
+            "band_key": "band-lecsapunk",
+            "day": "2026-12-19",
+            "time_start": "00:40",
+            "time_end": "01:30",
+            "sort_order": 7,
+            "participation_status": "scheduled"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-cestujuci-punk-island-bratislava-2026",
+        "role": "ticketing_event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "city",
+          "venue_key",
+          "lineup",
+          "band_times",
+          "ticket_url"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "TicketLIVE uvádí otevírací dobu 17:30 a program 18:00–01:30. Akce je plánovaná, nikoli odehraná. Openrock uvádí u !V.V.Ú. čas 23:30, zatímco TicketLIVE 21:00; zachována je varianta TicketLIVE a časový rozpor je zaznamenán jako otevřený k ověření.",
+    "status": "pending"
+  }
+]
