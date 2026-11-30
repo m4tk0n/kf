@@ -87,15 +87,16 @@
     "2026-11-30: doplněno KC Falcon v Klatovech pro SPS 14. 11. 2025 podle oficiálního webu klubu a GoOut; adresa a telefon jsou ověřeny.",
     "2026-11-30: doplněno Cart & Horses v Londýně pro dvě doložená vystoupení SPS 31. 10. a 1. 11. 2025; adresa a telefon jsou ověřeny na oficiálním webu klubu a koncertní archiv potvrzuje obě vystoupení.",
     "Po doplnění KC Falcon a Cart & Horses je nutné znovu vygenerovat instalační SQL seed 70–74 z aktuálních JSON; do té doby zůstává SQL seed na předchozí verzi.",
-    "2026-11-30: propojeny další tři akce SPS s již existujícími místy: 15. 11. Znojmo – Gogo, 21. 11. České Budějovice – MC Fabrika a 22. 11. Bratislava – Randal Club. Konkrétní vazby potvrzuje archiv koncertů SPS na Darkzin."
+    "2026-11-30: propojeny další tři akce SPS s již existujícími místy: 15. 11. Znojmo – Gogo, 21. 11. České Budějovice – MC Fabrika a 22. 11. Bratislava – Randal Club. Konkrétní vazby potvrzuje archiv koncertů SPS na Darkzin.",
+    "2026-11-30: doplněno šest dalších míst s ověřenými adresami: Baronka Litoměřice, Sklářská chalupa Harrachov, Hospoda Pod Kopcem Plzeň, KD Klobučan, RO Sninské rybníky a Auto DA FÉ Kladno. Zároveň propojeno 22 starších akcí na tato místa a na již evidované KC Falcon a Smer Klub 77."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 1345,
       "bands": 137,
-      "venues": 85,
-      "sources": 340,
+      "venues": 91,
+      "sources": 346,
       "tours": 20
     },
     "allPending": true,
@@ -106,7 +107,7 @@
     "invalidVenueSources": 0,
     "invalidTourEvents": 0,
     "invalidTourBands": 0,
-    "eventsWithoutVenue": 1159,
+    "eventsWithoutVenue": 1135,
     "performancesWithoutBand": 49,
     "performancesWithoutDate": 45,
     "sql_pending_seed": {
@@ -120,17 +121,17 @@
       "counts": {
         "events": 1345,
         "bands": 137,
-        "venues": 83,
-        "sources": 337,
+        "venues": 91,
+        "sources": 346,
         "tours": 20
       },
-      "total": 1922,
+      "total": 1939,
       "allPending": true,
       "payloadColumn": "pending.payload",
       "importMode": "installer_seed_only",
       "needs_regeneration": true
     },
-    "venues_with_address": 82,
+    "venues_with_address": 88,
     "venues_without_address": [
       "kolaj-22-poprad",
       "underground-club-eggenthal"

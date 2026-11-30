@@ -21,12 +21,18 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1 345 akcí, 137 kapel, 85 míst, 20 turné a 340 zdrojů.
-- PUNKROCK ON THE ROAD – TOUR 2026 je samostatný nadřazený záznam s 12 zastávkami od 14. 2. do 17. 4. 2026 a čtyřmi propojenými kapelami.
-- Punkrock X-MAS 2026 je nadřazený záznam se dvěma zastávkami: Jablonec nad Nisou a Praha.
-- Ať je na co vzpomínat tour 2026 propojuje sedm doložených zastávek VISION DAYS od 27. 11. do 19. 12.
-- Festivalové dny s vystoupením v jiném dni používají datum setu v `performances[].date`.
-- Všechny záznamy zůstávají ve schvalovací frontě.
+- 1,345 akcí, 137 kapel, 91 míst, 20 turné a 346 zdrojů.
+- 88 z 91 míst má ověřenou adresu.
+- Propojeno dalších 24 akcí na Baronku, Sklářskou chalupu, Hospodu Pod Kopcem, KD Klobučan, RO Sninské rybníky, Auto DA FÉ, KC Falcon a Smer Klub 77.
+- 1,135 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
+- Všechny existující vazby procházejí kontrolou integrity.
+
+## Turné
+
+- PUNKROCK ON THE ROAD – TOUR 2026: 12 zastávek, 14. 2.–17. 4., čtyři kapely.
+- Ať je na co vzpomínat tour 2026: sedm zastávek VISION DAYS, 27. 11.–19. 12.
+- Punkrock X-MAS 2026: dvě zastávky, 11.–12. 12.
+- Ostatní turné zůstávají samostatnými nadřazenými záznamy.
 
 ## Cena, plakát a logo
 
@@ -34,10 +40,3 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - **Akce:** volitelné pole `poster_url` je přímá URL plakátu konkrétní akce.
 - **Kapela:** volitelné pole `logo_url` je přímá URL ověřeného loga kapely; neukládat fotografii kapely.
 - Ceny, plakáty a loga musí mít odpovídající zdroj v `sources.json` a odkaz na zdroj v záznamu.
-
-
-## Poslední doplnění míst – 30. 11. 2026
-
-- KC Falcon, Klatovy: doplněno k SPS 14. 11. 2025; oficiální adresa a telefon.
-- Cart & Horses, London: doplněno ke dvěma koncertům SPS 31. 10. a 1. 11. 2025; oficiální adresa a telefon.
-- Po těchto změnách je nutné znovu vygenerovat instalační SQL seed soubory 70–74 z JSON.

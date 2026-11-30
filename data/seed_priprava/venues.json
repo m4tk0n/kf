@@ -761,7 +761,9 @@
       "punkaci-detom-winter-2025",
       "punkaci-detom-winter-2026",
       "vision-days-2026-12-04-zilina",
-      "fialky-2025-zilina-03-22"
+      "fialky-2025-zilina-03-22",
+      "totalni-nasazeni-2022-11-05-zilina",
+      "plexis-2020-01-31-zilina"
     ],
     "status": "pending",
     "gps": null,
@@ -1777,7 +1779,10 @@
     ],
     "verification": "official_venue_address_confirmed",
     "event_ids": [
-      "sps-2025-11-14-klatovy"
+      "sps-2025-11-14-klatovy",
+      "ee-2025-10-25-klatovy",
+      "ee-2020-01-17-klatovy",
+      "plexis-2020-02-28-klatovy"
     ],
     "status": "pending",
     "gps": null,
@@ -1804,5 +1809,144 @@
     "gps": null,
     "phone": "+44 20 8534 0774",
     "url": "https://www.cartandhorses.london/"
+  },
+  {
+    "id": "baronka-litomerice",
+    "name": "Baronka",
+    "city": "Litoměřice",
+    "country_code": "CZ",
+    "address": "Lidická 72/14, 412 01 Litoměřice, Česká republika",
+    "coordinates": {
+      "latitude": 50.53591,
+      "longitude": 14.130479
+    },
+    "source_ids": [
+      "src-venue-baronka-litomerice"
+    ],
+    "verification": "address_and_coordinates_confirmed",
+    "event_ids": [
+      "fialky-2021-09-03-litomerice",
+      "nezfales-2021-10-01-litomerice",
+      "punk-floid-2026-10-09-litomerice",
+      "ee-2021-12-04-litomerice",
+      "dilemma-in-cinema-2023-04-07-litomerice",
+      "zputnik-2020-09-02-litomerice"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://www.baronkaclub.cz/"
+  },
+  {
+    "id": "sklarska-chalupa-harrachov",
+    "name": "Sklářská chalupa",
+    "city": "Harrachov",
+    "country_code": "CZ",
+    "address": "Harrachov 416, 512 46 Harrachov, Česká republika",
+    "coordinates": {
+      "latitude": 50.7768258,
+      "longitude": 15.4217838
+    },
+    "source_ids": [
+      "src-venue-sklarska-chalupa"
+    ],
+    "verification": "address_and_coordinates_confirmed",
+    "event_ids": [
+      "ee-2022-02-05-harrachov",
+      "ee-2021-02-12-harrachov",
+      "ee-2020-02-15-harrachov"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "hospoda-pod-kopcem-plzen",
+    "name": "Hospoda Pod Kopcem",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "address": "Božkovské náměstí 101/18, 326 00 Plzeň, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-hospoda-pod-kopcem"
+    ],
+    "verification": "address_confirmed_by_business_listing",
+    "event_ids": [
+      "ee-2026-02-07-plzen",
+      "ee-2025-02-01-plzen"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 792 290 546",
+    "url": "https://www.facebook.com/people/Hospoda-Pod-Kopcem/61578292471076"
+  },
+  {
+    "id": "kd-klobucan-valasske-klobouky",
+    "name": "KD Klobučan",
+    "city": "Valašské Klobouky",
+    "country_code": "CZ",
+    "address": "Masarykovo náměstí 942, 766 01 Valašské Klobouky, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-kd-klobucan"
+    ],
+    "verification": "official_address_confirmed",
+    "event_ids": [
+      "konflikt-2024-10-12-valasske-klobouky",
+      "rozpor-2025-10-25-valasske-klobouky"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 577 320 609",
+    "url": "https://www.kdklobucan.cz/"
+  },
+  {
+    "id": "ro-sninske-rybniky",
+    "name": "RO Sninské rybníky",
+    "city": "Snina",
+    "country_code": "SK",
+    "address": "Rybnícka 2540, 069 01 Snina, Slovensko",
+    "coordinates": {
+      "latitude": 48.9737778,
+      "longitude": 22.18975
+    },
+    "source_ids": [
+      "src-venue-ro-sninske-rybniky"
+    ],
+    "verification": "address_and_coordinates_confirmed",
+    "event_ids": [
+      "konflikt-2025-06-28-snina",
+      "konflikt-2024-06-29-snina"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "0917 671 790",
+    "url": "https://www.biokupaliskosnina.sk/"
+  },
+  {
+    "id": "auto-da-fe-kladno",
+    "name": "Auto DA FÉ",
+    "city": "Kladno",
+    "country_code": "CZ",
+    "address": "Ocelárenská 1793, 272 01 Kladno, Česká republika",
+    "coordinates": {
+      "latitude": 50.145402,
+      "longitude": 14.1075189
+    },
+    "source_ids": [
+      "src-venue-auto-da-fe"
+    ],
+    "verification": "address_and_coordinates_confirmed",
+    "event_ids": [
+      "ee-2025-02-08-kladno",
+      "dilemma-in-cinema-2021-10-02-kladno",
+      "dilemma-in-cinema-2026-02-07-kladno",
+      "vision-days-2024-01-19-kladno"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 720 213 370",
+    "url": "https://autodafe.eu/"
   }
 ]
