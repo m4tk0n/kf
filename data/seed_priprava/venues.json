@@ -925,12 +925,14 @@
     "country_code": "CZ",
     "address": "Chaloupeckého 1903/6, 169 00 Praha 6, Česká republika",
     "source_ids": [
-      "src-venue-klub-007"
+      "src-venue-klub-007",
+      "src-houba-2000-02-16-praha-klub-007-strahov"
     ],
     "verification": "address_confirmed",
     "event_ids": [
       "fialky-2025-09-26-praha",
-      "rozpor-2024-06-14-praha"
+      "rozpor-2024-06-14-praha",
+      "houba-2000-02-16-praha-klub-007-strahov"
     ],
     "status": "pending",
     "gps": null,
@@ -969,14 +971,16 @@
     "address": "Ke Koupališti 62, 530 09 Pardubice, Česká republika",
     "source_ids": [
       "src-venue-zluty-pes",
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-houba-2000-02-17-pardubice-music-club-zluty-pes"
     ],
     "verification": "address_confirmed",
     "event_ids": [
       "totalni-nasazeni-2025-03-15-pardubice",
       "totalni-nasazeni-2022-10-21-pardubice",
       "sps-2025-10-03-pardubice",
-      "sps-2024-10-05-pardubice"
+      "sps-2024-10-05-pardubice",
+      "houba-2000-02-17-pardubice-music-club-zluty-pes"
     ],
     "status": "pending",
     "gps": null,
@@ -3829,6 +3833,236 @@
     ],
     "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives",
     "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "lidovy-dum-cesky-brod-historical",
+    "name": "Lidový dům",
+    "city": "Český Brod",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-01-15-cesky-brod-lidovy-dum"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-01-15-cesky-brod-lidovy-dum"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "chabarovice-fest-usti-nad-labem-historical",
+    "name": "Chabařovice Fest",
+    "city": "Ústí nad Labem",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-01-22-usti-nad-labem-chabarovice-fest",
+      "src-houba-2000-03-24-usti-nad-labem-chabarovice-fest"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-01-22-usti-nad-labem-chabarovice-fest",
+      "houba-2000-03-24-usti-nad-labem-chabarovice-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "cajovna-om-vtelno-u-mostu-historical",
+    "name": "Čajovna Óm",
+    "city": "Vtelno u Mostu",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-01-28-vtelno-u-mostu-cajovna-om"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-01-28-vtelno-u-mostu-cajovna-om"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "podletna-teplice-historical",
+    "name": "Podletná",
+    "city": "Teplice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-01-29-teplice-podletna"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-01-29-teplice-podletna"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "apollo-usti-nad-labem-historical",
+    "name": "Apollo",
+    "city": "Ústí nad Labem",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-02-04-usti-nad-labem-apollo"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-02-04-usti-nad-labem-apollo"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "sklipek-louny-historical",
+    "name": "Sklípek",
+    "city": "Louny",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-02-05-louny-sklipek"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-02-05-louny-sklipek"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "u-labute-brevnice-u-havlickova-brodu-historical",
+    "name": "U Labutě",
+    "city": "Břevnice u Havlíčkova Brodu",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-02-18-brevnice-u-havlickova-brodu-u-labute"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-02-18-brevnice-u-havlickova-brodu-u-labute"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "kulturni-dum-trebechovice-pod-orebem-historical",
+    "name": "Kulturní dům",
+    "city": "Třebechovice pod Orebem",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-02-19-trebechovice-pod-orebem-kulturni-dum"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-02-19-trebechovice-pod-orebem-kulturni-dum"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "cross-plzen-historical",
+    "name": "Cross",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-02-20-plzen-cross"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-02-20-plzen-cross"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "spawn-olomouc-historical",
+    "name": "Spawn",
+    "city": "Olomouc",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-03-03-olomouc-spawn"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-03-03-olomouc-spawn"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "u-pacienta-babice-historical",
+    "name": "U Pacienta",
+    "city": "Babice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-03-04-babice-u-pacienta"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-03-04-babice-u-pacienta"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "kulturni-dum-horice-v-podkrkonosi-historical",
+    "name": "Kulturní dům",
+    "city": "Hořice v Podkrkonoší",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-houba-2000-03-25-horice-v-podkrkonosi-kulturni-dum"
+    ],
+    "verification": "historical_event_listing_only",
+    "event_ids": [
+      "houba-2000-03-25-horice-v-podkrkonosi-kulturni-dum"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
