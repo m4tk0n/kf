@@ -81,12 +81,13 @@
     "2026-11-30: porovnání oficiálního archivu The Fialky za rok 2026 s propojeným seedem odhalilo osm dalších chybějících akcí: Summer Punk Party Volyně, Farák Fest, Staré Pušky Fest Hlučín, Den fotbalu Polička, Motozraz Drienok, Moták Fest, Hand on heart tour Praha a Punk rock večírek Domažlice. Doplněny také chybějící vazby na existující akce v Chválkově, Třebízi, Táboře, Praze a Mostišti.",
     "2026-11-30: doplněno sedm míst s ověřenou adresou pro tuto vlnu: Koupaliště Volyně, Farský kopec, Štěrkovna Hlučín, Stadion SK Polička, ŠRZ Drienok, Lucerna Music Bar a KD Mrákov.",
     "2026-11-30: další kontrola koncertního archivu The Fialky a Bandzone doplnila 7 akcí: Ostrava 28. 2., Rock for People 11. 6., Benátská! 23. 7., YESFEST 29. 8., Motosraz Kameňák 5. 9. a Punkrock X-MAS v Jablonci 11. 12. a Praze 12. 12. Doplněna také vazba The Fialky na Hřebejkárnu 12. 6. v Chomutově.",
-    "2026-11-30: Punkrock X-MAS 2026 je nově modelováno jako nadřazený záznam se dvěma zastávkami a společným seznamem kapel."
+    "2026-11-30: Punkrock X-MAS 2026 je nově modelováno jako nadřazený záznam se dvěma zastávkami a společným seznamem kapel.",
+    "2026-11-30: sloučeny duplicitní záznamy Bez Šance Fest XII. v Polici nad Metují. SPS uvádí začátek 24. 7., The Fialky odehrály svůj set 25. 7.; jde o jednu dvoudenní akci s rozsahem 24.–25. 7. 2026."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
-      "events": 1346,
+      "events": 1345,
       "bands": 137,
       "venues": 83,
       "sources": 337,
@@ -100,7 +101,7 @@
     "invalidVenueSources": 0,
     "invalidTourEvents": 0,
     "invalidTourBands": 0,
-    "eventsWithoutVenue": 1166,
+    "eventsWithoutVenue": 1165,
     "performancesWithoutBand": 49,
     "performancesWithoutDate": 45,
     "sql_pending_seed": {
@@ -112,13 +113,13 @@
         "74_seed_pending_tours.sql"
       ],
       "counts": {
-        "events": 1346,
+        "events": 1345,
         "bands": 137,
         "venues": 83,
         "sources": 337,
         "tours": 19
       },
-      "total": 1922,
+      "total": 1921,
       "allPending": true,
       "payloadColumn": "pending.payload",
       "importMode": "installer_seed_only"

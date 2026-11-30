@@ -6200,7 +6200,7 @@
     "name": "Bez Šance Fest XII.",
     "event_type": "festival",
     "start_date": "2026-07-24",
-    "end_date": "2026-07-24",
+    "end_date": "2026-07-25",
     "city": "Police nad Metují",
     "country_code": "CZ",
     "venue_id": null,
@@ -6211,10 +6211,17 @@
         "name": "SPS",
         "country_code": "CZ",
         "band_id": "sps"
+      },
+      {
+        "date": "2026-07-25",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-fialky-official-concert-archive"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -11060,32 +11067,6 @@
     "performances": [
       {
         "date": "2026-08-14",
-        "name": "THE FIALKY",
-        "country_code": "CZ",
-        "band_id": "the-fialky"
-      }
-    ],
-    "source_ids": [
-      "src-fialky-official-concert-archive"
-    ],
-    "tour_ids": [],
-    "status": "pending",
-    "url": null,
-    "phone": null
-  },
-  {
-    "id": "fialky-2026-07-25-police-nad-metuji",
-    "name": "Bez Šance Fest XII.",
-    "event_type": "festival",
-    "start_date": "2026-07-25",
-    "end_date": "2026-07-25",
-    "city": "Police nad Metují",
-    "country_code": "CZ",
-    "venue_id": null,
-    "lineup_completeness": "official_band_calendar",
-    "performances": [
-      {
-        "date": "2026-07-25",
         "name": "THE FIALKY",
         "country_code": "CZ",
         "band_id": "the-fialky"

@@ -21,14 +21,13 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,346 akcí, 137 kapel, 83 míst, 19 turné a 337 zdrojů.
+- 1,345 akcí, 137 kapel, 83 míst, 19 turné a 337 zdrojů.
 - Všechna ID i existující vazby procházejí kontrolou integrity.
-- 1,166 akcí je bez přiřazeného místa.
+- 1,165 akcí je bez přiřazeného místa.
 - U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
-- Doplněno dalších sedm akcí The Fialky: Ostrava, Rock for People, Benátská!, YESFEST, Motosraz Kameňák a obě zastávky Punkrock X-MAS 2026.
-- Hřebejkárna 12. 6. v Chomutově je propojena s The Fialky, Nežfaleš, Totálním nasazením, Peshatou a Duklou Vozovnou.
-- Punkrock X-MAS 2026 je nadřazené turné/akční řada se dvěma zastávkami: Jablonec nad Nisou a Praha.
-- Nově doplněna místa Park 360, Sportovní areál Vesec, Dřenice u Chebu, Motosraz Kameňák a STAGE klub s ověřenými polohami nebo adresami.
+- Kontrola archivu The Fialky za rok 2026 byla doplněna a propojena; festivalové dny s vystoupením v jiném dni používají datum setu v `performances[].date`.
+- Bez Šance Fest XII. v Polici nad Metují je sjednocen jako jedna dvoudenní akce 24.–25. 7. 2026; SPS hraje 24. 7. a The Fialky 25. 7.
+- Punkrock X-MAS 2026 je nadřazený záznam se dvěma zastávkami: Jablonec nad Nisou a Praha.
 
 ## Cena, plakát a logo
 
