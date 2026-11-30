@@ -21,8 +21,8 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1 345 akcí, 277 kapel, 164 míst, 20 turné a 387 zdrojů.
-- 126 ze 164 míst má vyplněnou adresu; 38 míst čeká na ověření přesné adresy.
+- 1 345 akcí, 385 kapel, 186 míst, 20 turné a 389 zdrojů.
+- 126 ze 186 míst má vyplněnou adresu; 60 míst čeká na ověření přesné adresy.
 - 1 045 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
 - U 44 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
 - Všechna ID i existující vazby na akce, kapely, místa, zdroje a turné procházejí kontrolou integrity.
@@ -52,3 +52,9 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Vazby na konkrétní akce a vystoupení se doplní v další fázi po dokončení katalogu.
 
 - Po rozšíření katalogu bylo doplněno 18 jednoznačných vazeb akcí na místa a 5 vazeb vystoupení na kapely.
+
+## Další rozšíření katalogu – Punkgen 2024 a 2025
+
+- Přidáno 108 dalších kapel s výslovně uvedeným státem původu.
+- Přidáno 22 dalších míst s doloženým názvem a městem.
+- Přesné adresy, domovská města kapel a žánry zůstávají prázdné, dokud nejsou ověřeny samostatným zdrojem.
