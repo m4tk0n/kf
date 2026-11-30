@@ -313,3 +313,13 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - U St. Patrick's Party v Písku 14. 3. 2026 bylo sjednoceno stabilní ID `jakofakt-2026-03-14-pisek-dpc`. U Zimního Jakofakt mini FESTu byl opraven chybný zápis Benjamini na Benjaming's Clan a doplněny časy všech šesti vystoupení.
 - Centrální `events.json` nyní obsahuje 2 104 akcí, z toho 363 akcí v roce 2026. Všechny nové vazby Band → Event → Venue byly ověřeny.
 - Vše pending; produkce nebyla změněna a SQL seed nebyl regenerován.
+
+
+## SOUKROMEY POZEMEK – první desetice koncertních uzlů (30. 11. 2026)
+- Založen pracovní archiv `bands/soukromey-pozemek/events-2010-2024.json` s 10 samostatnými kandidátními uzly z let 2010–2024.
+- Zdroje zahrnují dobové oznámení Punc Punk Open Air Festivalu, koncertní archivy MHD, The Fialky a Bandzone, archiv Moskyta na Plzeňské hudbě a retrospektivní program Města Březnice.
+- Nově doplněné profily kapel: V3SKA (Stod, ska s prvky reggae a punku), Košutka Hills (Plzeň, punk rock) a Punkus Humbertos (Hořovice, punk). Všechny mají přímý profilový zdroj.
+- Nová pracovní místa: Moskyto (Domažlice), Druhý Patro (Libochovice) a Staré kluziště (Březnice). Adresy zůstávají prázdné, pokud je použitý zdroj nedokládá. Existující Křemelka, Modrá Vopice a Hospoda Pod Kopcem jsou znovu použity pod stávajícími ID.
+- Dvě položky Bandzone z 15. 1. 2011 pro stejnou akci byly sloučeny do jednoho kandidátního uzlu. U 4. 11. 2011 je zachován rozpor v line-upu mezi Bandzone a Plzeňskou hudbou.
+- Kontrola proti známým event vazbám v profilech kapel neodhalila shodu ID; úplná kontrola centrálního `events.json` a následné sloučení proto zůstávají otevřené. Všechny eventy jsou `pending_dedup`; zatím nejsou přidány do centrálního event katalogu.
+- Produkční databáze nebyla změněna.
