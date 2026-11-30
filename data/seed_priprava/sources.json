@@ -7690,5 +7690,472 @@
       "country_codes_when_published"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-inseminacni-bandzone",
+    "name": "Inseminační stanice – profil kapely",
+    "url": "https://bandzone.cz/inseminacnistanice",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-inseminacni-festivaly-eu",
+    "name": "Inseminační stanice – archiv koncertů",
+    "url": "https://festivaly.eu/interpreti/inseminacni-stanice/2161/uskutocnene-akcie",
+    "publisher": "Festivaly.eu",
+    "source_type": "concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "festival_lineups"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-svoloc-bandzone",
+    "name": "Svoloč – profil kapely",
+    "url": "https://bandzone.cz/svoloc",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "genres",
+      "regional_origin",
+      "official_website_link"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-falesnyobvineni-punkcz",
+    "name": "Falešný Obvinění – profil kapely",
+    "url": "https://www.punk.cz/index.asp?menu=602&record=13005",
+    "publisher": "Punk.cz",
+    "source_type": "editorial_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "first_concert",
+      "bandzone_link"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-paragraf219-goout",
+    "name": "Paragraf 219 – profil kapely",
+    "url": "https://goout.net/cs/paragraf-219/pzlde/",
+    "publisher": "GoOut",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "home_venue"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-demophobia-plzenskekapely",
+    "name": "Démophobia – profil kapely",
+    "url": "https://www.plzenskekapely.cz/kapely/demophobia",
+    "publisher": "PlzeňskéKapely.cz",
+    "source_type": "regional_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "discography",
+      "concert_listing"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-rumbleansamble-bio",
+    "name": "Rumble Ansamble – oficiální biografie",
+    "url": "https://www.rumbleansamble.cz/bio/",
+    "publisher": "Rumble Ansamble",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "formation_year",
+      "regional_origin",
+      "genre_context",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-rumbleansamble-concerts",
+    "name": "Rumble Ansamble – koncertní archiv",
+    "url": "https://www.rumbleansamble.cz/koncerty/",
+    "publisher": "Rumble Ansamble",
+    "source_type": "official_band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "cities",
+      "venue_names"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-upsidedown-official",
+    "name": "Upside Down!cz – oficiální web a koncerty",
+    "url": "https://www.upsidedownpunk.cz/",
+    "publisher": "Upside Down!cz",
+    "source_type": "official_band_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "concert_dates",
+      "venue_names"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hejtman-rockfest",
+    "name": "Hejtman – profil kapely a koncertní program",
+    "url": "https://www.rockfest-kurim.cz/kapela/hejtman",
+    "publisher": "Rockfest Kuřim",
+    "source_type": "festival_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hejtman-concerts",
+    "name": "Hejtman – koncertní kalendář 2026",
+    "url": "https://www.hejtmanband.com/koncerty/",
+    "publisher": "Hejtman",
+    "source_type": "official_band_concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "venue_names",
+      "cities",
+      "event_names"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-inkoust-sacrastic",
+    "name": "Inkoust pana Boučka – profil a historie kapely",
+    "url": "https://sacrastic.cz/predstavujeme-kapely-inkoust-pana-boucka",
+    "publisher": "Sacrastic.cz",
+    "source_type": "music_editorial_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-snad-bandzone",
+    "name": "S.N.A.D. – profil kapely",
+    "url": "https://bandzone.cz/snad",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-jakofakt-profile",
+    "name": "Jakofakt? – oficiální profil kapely",
+    "url": "https://www.jakofaktkapela.cz/kapela/",
+    "publisher": "Jakofakt?",
+    "source_type": "official_band_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-jakofakt-concerts",
+    "name": "Jakofakt? – oficiální koncertní archiv 2024–2026",
+    "url": "https://www.jakofaktkapela.cz/koncerty/",
+    "publisher": "Jakofakt?",
+    "source_type": "official_band_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "supporting_bands"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nizka-uroven-darkzin",
+    "name": "Nízká Úroveň – profil kapely",
+    "url": "https://www.darkzin.cz/shlednute-kapely/nizka-uroven/",
+    "publisher": "Darkzin",
+    "source_type": "independent_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genres",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nizka-uroven-youtube",
+    "name": "Nízká Úroveň – oficiální profil a bio",
+    "url": "https://www.youtube.com/@nizkauroven-official5804",
+    "publisher": "Nízká Úroveň",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "official_bandzone_link"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-pcherske-hudebni-leto-2026",
+    "name": "Pcherské hudební léto 2026 – obecní program",
+    "url": "https://www.obecpchery.cz/zivot-v-obci/kalendar-akci/pcherske-hudebni-leto-429_110cs.html",
+    "publisher": "Obec Pchery",
+    "source_type": "municipal_event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "performers",
+      "venue_name",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-punkove-namesti-2026-vikendo",
+    "name": "Punkové náměstí vol. 2 – program a místo",
+    "url": "https://vikendo.cz/events/punkovy-namesti-vol-1",
+    "publisher": "Vikendo.cz",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "performers",
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-punkove-namesti-2026-report",
+    "name": "Punkové náměstí vol. 2 – report a profily kapel",
+    "url": "https://ludek.blovsky.cz/punkove-namesti-vol-2-patecni-mejdan-v-rokycanech-se-tremi-kapelami",
+    "publisher": "Luděk Blovský",
+    "source_type": "event_report",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_names",
+      "cities",
+      "genres",
+      "formation_years"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-septum-bandzone",
+    "name": "Septum Šejdrem – profil kapely",
+    "url": "https://bandzone.cz/_123269",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "releases"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-mecenas-tour-plzen-2026",
+    "name": "Mecenáš tour – Plzeň, koncertní sestava",
+    "url": "https://vikendo.cz/events/mecenas-tour-plzen",
+    "publisher": "Vikendo.cz",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "performers",
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-melodka-october-2026",
+    "name": "Septum Šejdrem, Travex, Doživotní lekce – oficiální program Melodky",
+    "url": "https://melodka.cz/program/akce/24-10-2026-septum-sejdrem-krest-travex-dozivotni-lekce",
+    "publisher": "Melodka",
+    "source_type": "official_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "performers",
+      "performance_times",
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-takhle-vole-bandzone",
+    "name": "Takhle Vole – profil kapely",
+    "url": "https://bandzone.cz/takhlevole",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-indian-rezervace-plzenskekapely",
+    "name": "Indiánská Rezervace – profil kapely",
+    "url": "https://www.plzenskekapely.cz/kapely/indianska-rezervace",
+    "publisher": "PlzeňskéKapely.cz",
+    "source_type": "regional_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "concerts"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-areal-zopy-darkzin",
+    "name": "Areál Žopy – profil místa a archiv akcí",
+    "url": "https://collaborate.darkzin.cz/mista-cesko/areal-zopy/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "country",
+      "address",
+      "coordinates",
+      "event_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-kd-borsov-smsticket",
+    "name": "KD Boršov – profil místa",
+    "url": "https://www.smsticket.cz/mista/4964-kd-borsov-moravska-trebova",
+    "publisher": "smsticket.cz",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "address"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-bunkr-official",
+    "name": "Bunkr Mokrá–Horákov – oficiální profil areálu",
+    "url": "https://vzabunkr.cz/",
+    "publisher": "Bunkr Mokrá–Horákov",
+    "source_type": "official_venue_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "venue_history",
+      "venue_type"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hifi-club-plzenskahudba",
+    "name": "HiFi Club – koncertní archiv a profil místa",
+    "url": "https://plzenskahudba.cz/mista.php?detail=524",
+    "publisher": "Plzeňská hudba",
+    "source_type": "venue_directory_and_event_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-masarykovo-namesti-vikendo",
+    "name": "Masarykovo náměstí Rokycany – koncertní místo",
+    "url": "https://vikendo.cz/events/punkovy-namesti-vol-1",
+    "publisher": "Vikendo.cz",
+    "source_type": "event_venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "venue_address",
+      "event_date"
+    ],
+    "status": "pending"
   }
 ]
