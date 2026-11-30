@@ -17512,7 +17512,7 @@
     "end_date": "2026-06-12",
     "city": "Chomutov",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "hrebikarna-chomutov",
     "lineup_completeness": "official_band_archive",
     "performances": [
       {
@@ -17520,15 +17520,42 @@
         "name": "NEŽFALEŠ",
         "country_code": "CZ",
         "band_id": "nezfales"
+      },
+      {
+        "date": "2026-06-12",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      },
+      {
+        "date": "2026-06-12",
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni"
+      },
+      {
+        "date": "2026-06-12",
+        "name": "PESHATA",
+        "country_code": "CZ",
+        "band_id": "peshata"
+      },
+      {
+        "date": "2026-06-12",
+        "name": "DUKLA VOZOVNA",
+        "country_code": "CZ",
+        "band_id": "dukla-vozovna"
       }
     ],
     "source_ids": [
-      "src-nezfales-official-archive"
+      "src-nezfales-official-archive",
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-hrebejkarny-2026"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Hřebíkárna"
   },
   {
     "id": "nezfales-2026-05-30-mostiste-u-velkeho-mezirici",
@@ -41269,6 +41296,283 @@
       "src-fialky-official-concert-archive",
       "src-fialky-punkrock-vecirek-2026",
       "src-venue-kd-mrakov"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-02-28-ostrava",
+    "name": "The Fialky a Nežfaleš",
+    "event_type": "concert",
+    "start_date": "2026-02-28",
+    "end_date": "2026-02-28",
+    "city": "Ostrava",
+    "country_code": "CZ",
+    "venue_id": "barrak-ostrava",
+    "venue_name": "Barrák Music Club",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-02-28",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      },
+      {
+        "date": "2026-02-28",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-ostrava-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-06-11-hradec-kralove",
+    "name": "Rock for People 2026",
+    "event_type": "festival",
+    "start_date": "2026-06-10",
+    "end_date": "2026-06-14",
+    "city": "Hradec Králové",
+    "country_code": "CZ",
+    "venue_id": "park-360-hradec-kralove",
+    "venue_name": "Park 360",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-06-11",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "start_time": "21:20",
+        "end_time": "22:05",
+        "stage": "Reflex Stage"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-rock-for-people-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-07-23-liberec",
+    "name": "Benátská! s Impulsem 2026",
+    "event_type": "festival",
+    "start_date": "2026-07-23",
+    "end_date": "2026-07-26",
+    "city": "Liberec",
+    "country_code": "CZ",
+    "venue_id": "sportovni-areal-vesec-liberec",
+    "venue_name": "Sportovní areál Vesec",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-07-23",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-benatska-2026",
+      "src-venue-vesec"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-08-29-jesenice",
+    "name": "YESFEST 2026",
+    "event_type": "festival",
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "city": "Jesenice u Chebu",
+    "country_code": "CZ",
+    "venue_id": "yesfest-drenice-cheb",
+    "venue_name": "Dřenice u Chebu",
+    "event_start_time": "12:00",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-08-29",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "vstupné"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-yesfest-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-09-05-kamenicna",
+    "name": "Motosraz Kameňák 2026",
+    "event_type": "festival",
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-06",
+    "city": "Kameničná",
+    "country_code": "CZ",
+    "venue_id": "motosraz-kamenak-kamenicna",
+    "venue_name": "Motosraz Kameňák",
+    "event_start_time": "12:00",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-09-05",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "start_time": "18:00"
+      },
+      {
+        "date": "2026-09-05",
+        "name": "DUKLA VOZOVNA",
+        "country_code": "CZ",
+        "band_id": "dukla-vozovna"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 300,
+          "note": "na místě"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-motosraz-kamenak-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-12-11-jablonec",
+    "name": "Punkrock X-MAS 2026 – Warm Up",
+    "event_type": "concert",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "city": "Jablonec nad Nisou",
+    "country_code": "CZ",
+    "venue_id": "stage-klub-jablonec",
+    "venue_name": "STAGE klub",
+    "event_start_time": "19:30",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-12-11",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "start_time": "22:00",
+        "end_time": "23:00"
+      },
+      {
+        "date": "2026-12-11",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "start_time": "20:40",
+        "end_time": "21:40"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "předprodej"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-punkrock-xmas-2026",
+      "src-venue-stage-klub"
+    ],
+    "tour_ids": [
+      "punkrock-xmas-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-12-12-praha",
+    "name": "Punkrock X-MAS vol. 19",
+    "event_type": "concert",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "futurum-music-bar-praha",
+    "venue_name": "Futurum Music Bar",
+    "event_start_time": "18:50",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "date": "2026-12-12",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      },
+      {
+        "date": "2026-12-12",
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales"
+      },
+      {
+        "date": "2026-12-12",
+        "name": "STARÁ PUŠKA",
+        "country_code": "CZ",
+        "band_id": "stara-puska"
+      },
+      {
+        "date": "2026-12-12",
+        "name": "ŠTAMGASTI",
+        "country_code": "CZ",
+        "band_id": "stamgasti"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-punkrock-xmas-2026"
+    ],
+    "tour_ids": [
+      "punkrock-xmas-2026"
     ],
     "status": "pending",
     "url": null,

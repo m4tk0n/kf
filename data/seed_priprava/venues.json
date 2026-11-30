@@ -870,7 +870,8 @@
       "houba-2026-04-11-ostrava",
       "punk-floid-2025-09-27-ostrava",
       "totalni-nasazeni-2025-04-12-ostrava",
-      "ee-2025-11-08-ostrava"
+      "ee-2025-11-08-ostrava",
+      "fialky-2026-02-28-ostrava"
     ],
     "status": "pending",
     "gps": null,
@@ -1075,7 +1076,8 @@
       "punk-floid-2026-03-19-praha",
       "totalni-nasazeni-2025-03-08-praha",
       "ee-2025-02-14-praha",
-      "rozpor-2025-01-11-praha"
+      "rozpor-2025-01-11-praha",
+      "fialky-2026-12-12-praha"
     ],
     "status": "pending",
     "gps": null,
@@ -1653,5 +1655,113 @@
     "gps": null,
     "phone": null,
     "url": "https://www.kdmrakov.cz/"
+  },
+  {
+    "id": "park-360-hradec-kralove",
+    "name": "Park 360",
+    "city": "Hradec Králové",
+    "country_code": "CZ",
+    "address": "Věkoše, Hradec Králové, Česká republika",
+    "coordinates": {
+      "latitude": 50.2471111,
+      "longitude": 15.8359999
+    },
+    "source_ids": [
+      "src-venue-park360"
+    ],
+    "verification": "official_venue_location_confirmed",
+    "event_ids": [
+      "fialky-2026-06-11-hradec-kralove"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://park360.cz/"
+  },
+  {
+    "id": "sportovni-areal-vesec-liberec",
+    "name": "Sportovní areál Vesec",
+    "city": "Liberec",
+    "country_code": "CZ",
+    "address": "Sportovní areál Vesec, 463 11 Liberec, Česká republika",
+    "coordinates": {
+      "latitude": 50.7264444,
+      "longitude": 15.067
+    },
+    "source_ids": [
+      "src-venue-vesec"
+    ],
+    "verification": "official_venue_address_and_coordinates_confirmed",
+    "event_ids": [
+      "fialky-2026-07-23-liberec"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 485 243 877",
+    "url": "https://www.arealvesec.cz/"
+  },
+  {
+    "id": "yesfest-drenice-cheb",
+    "name": "Dřenice u Chebu – YESFEST",
+    "city": "Jesenice u Chebu",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": {
+      "latitude": 50.0731667,
+      "longitude": 12.45825
+    },
+    "source_ids": [
+      "src-fialky-yesfest-2026"
+    ],
+    "verification": "official_festival_coordinates_confirmed",
+    "event_ids": [
+      "fialky-2026-08-29-jesenice"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://yesfest.cz/"
+  },
+  {
+    "id": "motosraz-kamenak-kamenicna",
+    "name": "Motosraz Kameňák",
+    "city": "Kameničná",
+    "country_code": "CZ",
+    "address": "Kameničná 115, 564 01 Kameničná, Česká republika",
+    "coordinates": {
+      "latitude": 50.1201803,
+      "longitude": 16.4349061
+    },
+    "source_ids": [
+      "src-fialky-motosraz-kamenak-2026",
+      "src-venue-kamenak"
+    ],
+    "verification": "event_location_and_coordinates_confirmed",
+    "event_ids": [
+      "fialky-2026-09-05-kamenicna"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://www.facebook.com/MotosrazKamenak"
+  },
+  {
+    "id": "stage-klub-jablonec",
+    "name": "STAGE klub",
+    "city": "Jablonec nad Nisou",
+    "country_code": "CZ",
+    "address": "Jiráskova 4898/9, 466 01 Jablonec nad Nisou, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-stage-klub"
+    ],
+    "verification": "official_venue_address_confirmed",
+    "event_ids": [
+      "fialky-2026-12-11-jablonec"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 725 293 312",
+    "url": "https://www.klubstage.cz/"
   }
 ]

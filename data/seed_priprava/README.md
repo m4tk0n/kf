@@ -21,13 +21,14 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,339 akcí, 135 kapel, 78 míst, 18 turné a 324 zdrojů.
+- 1,346 akcí, 137 kapel, 83 míst, 19 turné a 337 zdrojů.
 - Všechna ID i existující vazby procházejí kontrolou integrity.
-- 1,167 akcí je bez přiřazeného místa.
+- 1,166 akcí je bez přiřazeného místa.
 - U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
-- Kontrola oficiálního koncertního archivu The Fialky za rok 2026 doplnila osm akcí a pět chybějících vazeb na již evidované akce.
-- Doplněna místa Koupaliště Volyně, Farský kopec, Štěrkovna Hlučín, Stadion SK Polička, ŠRZ Drienok, Lucerna Music Bar a KD Mrákov s doloženými adresami.
-- Všechny záznamy zůstávají ve schvalovací frontě.
+- Doplněno dalších sedm akcí The Fialky: Ostrava, Rock for People, Benátská!, YESFEST, Motosraz Kameňák a obě zastávky Punkrock X-MAS 2026.
+- Hřebejkárna 12. 6. v Chomutově je propojena s The Fialky, Nežfaleš, Totálním nasazením, Peshatou a Duklou Vozovnou.
+- Punkrock X-MAS 2026 je nadřazené turné/akční řada se dvěma zastávkami: Jablonec nad Nisou a Praha.
+- Nově doplněna místa Park 360, Sportovní areál Vesec, Dřenice u Chebu, Motosraz Kameňák a STAGE klub s ověřenými polohami nebo adresami.
 
 ## Cena, plakát a logo
 

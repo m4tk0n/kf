@@ -364,7 +364,8 @@
       "zputnik-2020-07-31-chvalkov",
       "zputnik-2020-08-07-harrachov",
       "zputnik-2022-08-05-chvalkov",
-      "nezfales-2026-10-16-bezno"
+      "nezfales-2026-10-16-bezno",
+      "nezfales-2026-06-12-chomutov"
     ],
     "tour_ids": [
       "totalni-nasazeni-smola-hrusky-tour-2022"
@@ -2167,7 +2168,9 @@
     "sources": [
       "src-fialky-2025-summer",
       "src-fialky-played-2025",
-      "src-fialky-official-concert-archive"
+      "src-fialky-official-concert-archive",
+      "src-fialky-bandzone-gigs-2026",
+      "src-fialky-punkrock-xmas-2026"
     ],
     "verification": "official_band_website",
     "event_ids": [
@@ -2412,7 +2415,15 @@
       "punk-floid-2026-08-01-trebiz",
       "punk-floid-2026-06-26-tabor",
       "nezfales-2026-06-18-praha",
-      "nezfales-2026-05-30-mostiste-u-velkeho-mezirici"
+      "nezfales-2026-05-30-mostiste-u-velkeho-mezirici",
+      "nezfales-2026-06-12-chomutov",
+      "fialky-2026-02-28-ostrava",
+      "fialky-2026-06-11-hradec-kralove",
+      "fialky-2026-07-23-liberec",
+      "fialky-2026-08-29-jesenice",
+      "fialky-2026-09-05-kamenicna",
+      "fialky-2026-12-11-jablonec",
+      "fialky-2026-12-12-praha"
     ],
     "tour_ids": [
       "the-fialky-25-punkrock-years-tour-2025",
@@ -2422,7 +2433,8 @@
       "the-fialky-punk-rock-radio-tour-2022",
       "the-fialky-dont-worry-be-punk-tour-2023",
       "the-fialky-winter-punkrock-show-2023",
-      "the-fialky-winter-punk-mini-tour-2026"
+      "the-fialky-winter-punk-mini-tour-2026",
+      "punkrock-xmas-2026"
     ],
     "status": "pending",
     "city": null,
@@ -2646,11 +2658,15 @@
       "nezfales-2026-10-16-bezno",
       "nezfales-2026-09-19-trutnov",
       "nezfales-2026-07-31-bucovice",
-      "fialky-2026-05-22-praha"
+      "fialky-2026-05-22-praha",
+      "fialky-2026-02-28-ostrava",
+      "fialky-2026-12-11-jablonec",
+      "fialky-2026-12-12-praha"
     ],
     "tour_ids": [
       "nezfales-houba-tour-autumn-2024",
-      "nezfales-houba-tour-autumn-2026"
+      "nezfales-houba-tour-autumn-2026",
+      "punkrock-xmas-2026"
     ],
     "status": "pending",
     "city": null,
@@ -2721,9 +2737,12 @@
     "event_ids": [
       "punkaci-detom-2025",
       "fialky-2025-bratislava-03-15",
-      "punkaci-detom-2024"
+      "punkaci-detom-2024",
+      "fialky-2026-12-12-praha"
     ],
-    "tour_ids": [],
+    "tour_ids": [
+      "punkrock-xmas-2026"
+    ],
     "status": "pending",
     "city": null,
     "url": null,
@@ -3791,7 +3810,9 @@
       "totalni-nasazeni-2025-08-29-opatovce-u-trencina",
       "ee-2026-02-07-plzen",
       "ee-2025-02-01-plzen",
-      "nezfales-2026-09-19-trutnov"
+      "nezfales-2026-09-19-trutnov",
+      "nezfales-2026-06-12-chomutov",
+      "fialky-2026-09-05-kamenicna"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4574,6 +4595,48 @@
     "status": "pending",
     "city": "Přerov",
     "url": "https://bandzone.cz/goc",
+    "phone": null
+  },
+  {
+    "id": "stara-puska",
+    "name": "STARÁ PUŠKA",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-fialky-punkrock-xmas-2026"
+    ],
+    "verification": "official_event_announcement_or_band_profile",
+    "event_ids": [
+      "fialky-2026-12-12-praha"
+    ],
+    "tour_ids": [
+      "punkrock-xmas-2026"
+    ],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "peshata",
+    "name": "PESHATA",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-peshata-bandzone-2026"
+    ],
+    "verification": "official_event_announcement_or_band_profile",
+    "event_ids": [
+      "nezfales-2026-06-12-chomutov"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://bandzone.cz/peshata",
     "phone": null
   }
 ]
