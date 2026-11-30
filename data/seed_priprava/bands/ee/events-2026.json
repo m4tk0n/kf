@@ -1188,28 +1188,67 @@
   },
   {
     "id": "ee-2026-07-24-trpik-trpik",
-    "name": "Free Punk Fest",
+    "name": "Free Punk Rock Fest – Trpík 2026",
     "event_type": "festival",
     "start_date": "2026-07-24",
     "end_date": "2026-07-24",
     "city": "Trpík",
     "country_code": "CZ",
-    "venue_name": "Trpík",
+    "venue_name": "Hřiště u kulturního domu Trpík",
     "performers_announced": [
-      "E!E"
+      "LEIER",
+      "HUSÝ KRK",
+      "E!E",
+      "UPSIDE DOWN! CZ",
+      "EXISTENCE NOVÉ DOBY",
+      "ZUPPER"
     ],
     "band_ids": [
       "ee"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
-    "event_start_time": null,
+    "lineup_completeness": "complete_announced_lineup",
+    "event_start_time": "20:30",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-free-punk-fest"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
-    "phone": null
+    "url": "https://www.trpik.cz/zivot-v-obci/aktuality/zkraceni-nocniho-klidu-499cs.html",
+    "phone": null,
+    "event_open_time": "17:30",
+    "performance_times": [
+      {
+        "band": "LEIER",
+        "start_time": "17:30",
+        "end_time": "18:30"
+      },
+      {
+        "band": "HUSÝ KRK",
+        "start_time": "19:00",
+        "end_time": "20:00"
+      },
+      {
+        "band": "E!E",
+        "start_time": "20:30",
+        "end_time": "21:30"
+      },
+      {
+        "band": "UPSIDE DOWN! CZ",
+        "start_time": "22:00",
+        "end_time": "23:00"
+      },
+      {
+        "band": "EXISTENCE NOVÉ DOBY",
+        "start_time": "23:30",
+        "end_time": "00:30"
+      },
+      {
+        "band": "ZUPPER",
+        "start_time": "01:00",
+        "end_time": "02:00"
+      }
+    ]
   },
   {
     "id": "ee-2026-07-25-nova-role-plaz",
@@ -1707,7 +1746,7 @@
   },
   {
     "id": "ee-2026-09-19-kamyk-nad-vltavou-zelesa",
-    "name": "E!E - Zelesa",
+    "name": "Jendysova 50 na Zelesa",
     "event_type": "concert",
     "start_date": "2026-09-19",
     "end_date": "2026-09-19",
@@ -1723,11 +1762,12 @@
     "lineup_completeness": "lineup_not_yet_verified",
     "event_start_time": "20:00",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-jendysova-zelesa"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://stayhappening.com/e/jendysova-50-na-zelesa-E2ISYO13M8O",
     "phone": null
   },
   {
