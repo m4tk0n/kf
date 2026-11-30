@@ -424,3 +424,12 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Založeny dvě nové venue: Falcon klub Klatovy a KD Odolena Voda. Adresy nebyly dohledány a zůstávají null. U Odolena Voda je rozpor: koncertní detail uvádí KD, starší souhrnný článek Santa; vyžaduje kontrolu.
 - Každá nová zastávka má samostatný source z oficiální detailní stránky a odkaz na společný jarní přehled. Účasti jsou `listed`, event_status `unknown`, line-up `partial`.
 - Série s Vision Days není vložena do `tour.json`, protože oficiální zdroj ji označuje jako jarní koncerty, nikoli výslovně jako pojmenované turné.
+
+
+### Další ověřené turné a archivní zdroje Houby
+
+- 2024: oficiální článek „Tour s Volantama jede, pokračujeme Moravou a Slezskem“ z 26. 2. 2024 vypisuje osm termínů: 8. 3. Uherské Hradiště Mír; 9. 3. Opava Art; 15. 3. Litoměřice Baronka; 16. 3. České Budějovice Fabrika; 30. 3. Police nad Metují Pellyho domy; 19. 4. Děčín Garage Noir; 20. 4. Praha Čírofest; 20. 4. Kralupy nad Vltavou Kréta. Detail 8. 3. ale výslovně označuje samostatné Houba/Punk Floid Tour '24; ostatní potvrzené detaily nesou Houba/Volant Tour '24. Nezaměňovat dvě souběžné tour.
+- 2024: detail 23. 2. Praha Vagon navíc explicitně uvádí Houba/Volant Tour '24; detail 9. 3. Opava, 16. 3. České Budějovice, 30. 3. Police a 19. 4. Děčín potvrzují stejné turné. Úplná eventová sada a venue záznamy budou zpracovány samostatně.
+- 2010: oficiální archiv odehraných koncertů obsahuje Podzim Tour 2010 s účastmi Punk Floid, NVÚ, Totálního nasazení, Pipes and Pints a dalšími. Jde o výborný zdroj pro ověřené odehrání, line-upy a historická místa.
+- 2027: oficiální detail 20. 11. Ostrava Barrák uvádí „Houba/Punk Floid Tour 2027“. Zatím je doložen pouze tento jeden termín; hledat další zastávky, než bude tour zařazena do `tour.json`.
+- Historická biografie Houby navíc zmiňuje turné „U Šílena Tour 2007“, „Ničeho nelitujem tour 2019“, společné turné s The Fialky 2019 a náhradní tour na podzim 2021, a také turné s Punk Floid v roce 2010. Tyto větve jsou zařazeny do navazujícího výzkumu.
