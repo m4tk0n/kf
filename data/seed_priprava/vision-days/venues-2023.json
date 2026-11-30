@@ -15,11 +15,11 @@
     "name": "Beseda Club",
     "city": "Vsetín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Svárov 671, 755 01 Vsetín, Česko",
     "source_ids": [
-      "src-vision-days-darkzin-events"
+      "src-beseda-darkzin"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "vagon-praha",
@@ -48,22 +48,27 @@
     "name": "R Klub Chrudim",
     "city": "Chrudim",
     "country_code": "CZ",
-    "address": null,
+    "address": "Husova 300, 537 01 Chrudim, Česko",
     "source_ids": [
-      "src-vision-days-darkzin-events"
+      "src-rklub-official",
+      "src-rklub-darkzin"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified_with_historical_address_note",
+    "historical_addresses": [
+      "Průmyslová 890, Chrudim – datum platnosti zatím neověřeno"
+    ]
   },
   {
     "id": "knak-teplice",
     "name": "KNAK",
     "city": "Teplice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Rooseveltovo náměstí 265/3, 415 03 Teplice, Česko",
     "source_ids": [
-      "src-vision-days-darkzin-events"
+      "src-knak-darkzin",
+      "src-knak-directory"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "hotel-zlata-hvezda-vimperk-vimperk",
@@ -411,11 +416,13 @@
     "name": "Fuga",
     "city": "Bratislava",
     "country_code": "SK",
-    "address": null,
+    "address": "Námestie SNP 142/24, 811 01 Bratislava, Slovensko",
     "source_ids": [
-      "src-vision-days-darkzin-events"
+      "src-fuga-official",
+      "src-fuga-darkzin"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified",
+    "venue_status": "closed_2026-02-15"
   },
   {
     "id": "basswood-republic-nachod",
