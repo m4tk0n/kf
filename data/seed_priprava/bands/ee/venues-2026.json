@@ -671,17 +671,18 @@
   },
   {
     "id": "zelec-zelec",
-    "name": "Želeč",
+    "name": "Fotbalové hřiště Želeč u Tábora",
     "city": "Želeč",
     "country_code": "CZ",
-    "address": null,
+    "address": "Fotbalové hřiště, 391 74 Želeč u Tábora, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-footfest"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://footfest.cz/"
   },
   {
     "id": "trpik-trpik",
@@ -836,15 +837,19 @@
   },
   {
     "id": "tocnik-tocnik",
-    "name": "Točník",
+    "name": "Fotbalové hřiště Točník",
     "city": "Točník",
     "country_code": "CZ",
-    "address": null,
+    "address": "Fotbalové hřiště, 267 51 Točník, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-tocnik"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.886946388723764,
+      "longitude": 13.884760192580544
+    },
     "phone": null,
     "url": null
   },
@@ -963,17 +968,21 @@
   },
   {
     "id": "bastion-jaromer",
-    "name": "Bastion",
+    "name": "Bastion No.35",
     "city": "Jaroměř",
     "country_code": "CZ",
-    "address": null,
+    "address": "5. května 287, 551 02 Jaroměř, Josefov, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2025",
+      "src-ee-venue-bastion"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.3437472,
+      "longitude": 15.9257694
+    },
+    "phone": "+420 727 890 862",
+    "url": "https://www.bastion35.cz/"
   },
   {
     "id": "narodak-usti-nad-labem",
@@ -991,28 +1000,31 @@
   },
   {
     "id": "lucerna-ceske-budejovice",
-    "name": "Lucerna",
+    "name": "Lucerna – Dance Club",
     "city": "České Budějovice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Skuherského 1392/75, 370 01 České Budějovice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-lucerna"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 775 994 259",
+    "url": "http://www.lucernacb.cz",
+    "venue_status": "listed_inactive_by_directory_2026-11"
   },
   {
     "id": "dlouhy-16-zahori-semily",
-    "name": "Dlouhý 16",
+    "name": "Sokolovna Dlouhý",
     "city": "Záhoří (Semily)",
     "country_code": "CZ",
-    "address": null,
+    "address": "Dlouhý 16, 468 22 Záhoří, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-dlouhy"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -1110,31 +1122,33 @@
   },
   {
     "id": "lampa-plzen",
-    "name": "Lampa",
+    "name": "Pod Lampou",
     "city": "Plzeň",
     "country_code": "CZ",
-    "address": null,
+    "address": "Havířská 11, 301 00 Plzeň, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2025",
+      "src-ee-venue-pod-lampou"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 378 037 800",
+    "url": "https://podlampou.cz/"
   },
   {
     "id": "melodka-brno",
     "name": "Melodka",
     "city": "Brno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Pisárecká 525/7a, 603 00 Brno, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-melodka"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 733 669 731",
+    "url": "https://www.melodka.cz/"
   },
   {
     "id": "pbbowling-pribram",
