@@ -850,20 +850,22 @@
       "vision-days",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-blackroad"
+      "src-driak-venue-blackroad",
+      "src-driak-event-kladno"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-09-11-kladno",
-    "url": null,
-    "phone": null
+    "url": "https://vikendo.cz/events/vision-days-a-driak-kladno-black-road-cafe",
+    "phone": null,
+    "event_start_time": "19:00"
   },
   {
     "id": "driak-2026-09-12-as-laritma",
-    "name": "VISION DAYS & Driák - Aš 2026",
+    "name": "Vision Days + Driák + Cela pro Klárku – Aš 2026",
     "event_type": "concert",
     "start_date": "2026-09-12",
     "end_date": "2026-09-12",
@@ -872,20 +874,22 @@
     "venue_name": "LaRitma",
     "performers_announced": [
       "Vision Days",
-      "Driák"
+      "Driák",
+      "Cela pro Klárku"
     ],
     "band_ids": [
       "vision-days",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-event-as"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-09-12-as",
-    "url": null,
+    "url": "https://vikendo.cz/events/vision-days-driak-cela-pro-klarku-as-la-ritma",
     "phone": null
   },
   {
@@ -905,7 +909,7 @@
       "vision-days",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
       "src-driak-venue-sklub"
@@ -984,7 +988,7 @@
   },
   {
     "id": "driak-2026-10-16-vimperk-hotel-zlata-hvezda-vimperk",
-    "name": "VISION DAYS & Driák & Houba - Vimperk 2026 (zrušeno)",
+    "name": "(ZRUŠENO) Vision Days & Driák & Houba – Vimperk 2026",
     "event_type": "concert",
     "start_date": "2026-10-16",
     "end_date": "2026-10-16",
@@ -1001,16 +1005,18 @@
       "driak",
       "houba"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-zlata-hvezda"
+      "src-driak-venue-zlata-hvezda",
+      "src-driak-event-vimperk-cancelled"
     ],
     "status": "cancelled",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-10-16-vimperk-cancelled",
-    "url": null,
-    "phone": null
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/vision-days-driak-houba-vimperk-2026/",
+    "phone": null,
+    "event_start_time": "19:00"
   },
   {
     "id": "driak-2026-11-06-praha-vagon",
@@ -1087,16 +1093,18 @@
       "vision-days",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-zalar"
+      "src-driak-venue-zalar",
+      "src-driak-event-bratislava"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-11-13-bratislava",
-    "url": null,
-    "phone": null
+    "url": "https://hapsy.co/sk/o/zalar-198",
+    "phone": null,
+    "event_start_time": "19:00"
   },
   {
     "id": "driak-2026-11-14-pardubice-abc-klub",
@@ -1150,14 +1158,19 @@
       "vision-days",
       "driak"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "sources": [
-      "src-driak-darkzin-archive"
+      "src-driak-darkzin-archive",
+      "src-driak-event-rakovnik"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-11-27-rakovnik",
-    "url": null,
-    "phone": null
+    "url": "https://goout.net/cs/vision-days%2Bdriak/szqxeiy/",
+    "phone": null,
+    "event_start_time": "20:30",
+    "verification_notes": [
+      "Rozpor v identifikaci místa: oficiální event stránka GoOut a popis pořadatele uvádějí Dům osvěty, zatímco archiv Darkzin a Ticketportal v přehledu místa uvádějí Multižánrový Klub Živák. Do potvrzení pořadatelem zachovat jako otevřený rozpor."
+    ]
   }
 ]
