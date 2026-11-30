@@ -596,10 +596,12 @@
     "country_code": "CZ",
     "venue_name": "Kemp pod Zámkem (Kemp Mlýnská)",
     "performers_announced": [
-      "E!E",
-      "Tri Groše",
       "NŠOČI",
-      "Stará Pešatová"
+      "Tri Groše",
+      "E!E",
+      "Stará Pešatová",
+      "Psychohlína",
+      "K.P.D."
     ],
     "band_ids": [
       "ee"
@@ -608,11 +610,12 @@
     "event_start_time": "21:55",
     "sources": [
       "src-ee-concerts-2026",
-      "src-ee26-open-air-camp"
+      "src-ee26-open-air-camp",
+      "src-ee26-open-air-camp-lineup"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": "https://kdykam.com/cs/event/485/",
+    "url": "https://www.smsticket.cz/vstupenky/64916-open-air-camp-festival-kemp-mlynska-jaroslavice-nsoci-tri-grose-e-e",
     "phone": null
   },
   {
@@ -1809,31 +1812,34 @@
   },
   {
     "id": "ee-2026-10-09-usti-nad-labem-narodak",
-    "name": "Vision Days - Ústí nad Labem 2026",
+    "name": "Vision Days, E!E & Driák – Ústí nad Labem",
     "event_type": "concert",
     "start_date": "2026-10-09",
     "end_date": "2026-10-09",
     "city": "Ústí nad Labem",
     "country_code": "CZ",
-    "venue_name": "Nároďák",
+    "venue_name": "Národní dům Ústí nad Labem",
     "performers_announced": [
+      "Vision Days",
       "E!E",
-      "Vision Days"
+      "Driák"
     ],
     "band_ids": [
       "ee",
       "vision-days"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "event_start_time": "22:30",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-narodak-event"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "canonical_event_id": "vision-days-2026-10-09-usti-nad-labem",
-    "url": null,
-    "phone": null
+    "url": "https://www.bandsintown.com/e/108894686-driak-%28official%29-at-kulturni-stredisko-mesta-usti-nad-labem-prispevkova-organizace",
+    "phone": null,
+    "event_open_time": "19:00"
   },
   {
     "id": "ee-2026-10-10-ceske-budejovice-lucerna",
