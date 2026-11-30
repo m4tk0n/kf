@@ -65,3 +65,11 @@ U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `s
 - **Akce:** volitelné pole `poster_url` obsahuje přímou URL plakátu konkrétní akce. Upřednostnit plakát pořadatele nebo oficiální události; nezaměňovat za obecnou fotografii místa či kapely. Pokud plakát není dohledatelný nebo nelze bezpečně přiřadit ke konkrétní akci, hodnota je `null`.
 - Odkazy na loga a plakáty evidovat i jako zdroj v `sources.json` a přiřadit je k příslušnému profilu/akci. Přednost má stabilní přímá URL obrázku; pokud zdroj nabízí pouze stránku s plakátem, uložit URL této stránky a typ zdroje jasně označit.
 - Tato pole jsou volitelná a doplňují stávající schéma; nepřidávat vymyšlené nebo neověřené URL.
+
+
+## Cena, plakát a logo
+
+- **Akce:** volitelné pole `price` má tvar `{"currency":"CZK","tiers":[{"amount":300,"note":"předprodej"},{"amount":350,"note":"na místě"}]}`. Každá doložená cenová hladina je samostatná položka; `note` může být `null`. U zdarma lze použít částku 0 s poznámkou `zdarma`. Pokud cena není ověřená, pole se vynechá nebo zůstane `null`.
+- **Akce:** volitelné pole `poster_url` je přímá URL plakátu konkrétní akce; neukládat běžnou fotografii nebo výchozí obrázek stránky.
+- **Kapela:** volitelné pole `logo_url` je přímá URL ověřeného loga kapely; neukládat fotografii kapely.
+- Ceny, plakáty a loga musí mít odpovídající zdroj v `sources.json` a odkaz na zdroj v záznamu.
