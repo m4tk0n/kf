@@ -50,7 +50,7 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 ## Poslední dávka – The Fialky 2026
 
 - Z oficiálního archivu odehraných koncertů The Fialky za rok 2026 byly zpracovány všechny položky od ledna do listopadu; dny označené kapelou jako „nehrajeme“ nebyly převedeny na akce.
-- V seedu je nyní **56 akcí propojených s `band-thefialky`**. Z toho 37 nových samostatných eventů je v `event_2026_tf.json`; ostatní vazby byly doplněny do existujících eventů.
+- V seedu je nyní 56 akcí propojených s `band-thefialky` napříč soubory. `event_2026_tf.json` obsahuje výhradně 25 eventů s klíči `event-thefialky-*`. Jedenáct zastávek PUNKROCK ON THE ROAD je vedeno v `event_2026_pu.json` a Starák Fest 2026 v `event_2026_st.json`. Další účasti The Fialky jsou vazby doplněné do již existujících eventů.
 - Založeno turné **PUNKROCK ON THE ROAD – TOUR 2026** s 11 zastávkami a nadřazenou vazbou v `tour.json`.
 - Zachováno všech 12 eventů turné **God Save The Punk II. 2026** a doplněna vazba na festivaly Starák Fest, Punkáči deťom, Brněnec Fest, Staré Pušky fest, Kravín Fest, Bez Šance Fest XII. a další koncerty/festivaly z archivu.
 - U Starých Pušek fest a Kravín Fest byl rozsah dat upraven podle doloženého vícedenního průběhu; časy The Fialky jsou vedeny jako časy vystoupení, ne začátek celé akce.
@@ -64,3 +64,12 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 4. Pokračovat rekurzí až do hloubky 10 hran, deduplikovat každou novou akci a zaznamenávat konkrétní zdroje vazeb.
 5. Poté projít aktuální koncertní kalendář The Fialky pro rok 2027 a další roky, odděleně od archivu odehraných koncertů.
 6. Žádný import do produkce.
+
+
+## Oprava rozdělení event souborů – 30. 11. 2026
+
+- Opraveno chybné zařazení: `event_2026_tf.json` nyní obsahuje pouze 25 eventů s klíči začínajícími `event-thefialky-`.
+- 11 eventů PUNKROCK ON THE ROAD bylo přesunuto do `event_2026_pu.json`; Starák Fest 2026 do `event_2026_st.json`.
+- Ověřeno: všechny tři soubory mají správné cesty v `index.json`; osm omylem vytvořených souborů `event_2018_tf.json` až `event_2025_tf.json` bylo odstraněno a jejich indexové záznamy vyčištěny.
+- Odstraněn také nepoužitý zdroj `source-thefialky-concert-archive-2018-2025` a jeho vazba z profilu kapely. Archivní roky 2018–2025 nebyly do seedu zapsány.
+- Produkční import nebyl proveden.
