@@ -43,6 +43,10 @@ try {
     if (!$cityColumn) {
         $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN mesto VARCHAR(255) NULL");
     }
+    $completedColumn = $pdo->query("SHOW COLUMNS FROM {$quotedTable} LIKE 'splneno'")->fetch();
+    if (!$completedColumn) {
+        $pdo->exec("ALTER TABLE {$quotedTable} ADD COLUMN splneno TINYINT(1) NOT NULL DEFAULT 0");
+    }
     $dateToColumn = $pdo->query("SHOW COLUMNS FROM {$quotedTable} LIKE 'datum_do'")->fetch();
     if ($dateToColumn && strtoupper((string)($dateToColumn['Null'] ?? 'NO')) !== 'YES') {
         $pdo->exec("ALTER TABLE {$quotedTable} MODIFY datum_do DATE NULL");
@@ -58,7 +62,7 @@ try {
         }
 
         $stmt = $pdo->prepare(
-            "SELECT id, typ, nazev, popis, mesto, datum_od, datum_do, barva
+            "SELECT id, typ, nazev, popis, mesto, datum_od, datum_do, barva, splneno
              FROM {$quotedTable}
              WHERE datum_od <= :end_date AND COALESCE(datum_do, datum_od) >= :start_date
              ORDER BY datum_od, id"
@@ -95,6 +99,17 @@ try {
         });
 
         try {
+            if ($action === 'complete') {
+                $id = filter_var($input['id'] ?? null, FILTER_VALIDATE_INT);
+                $completed = filter_var($input['splneno'] ?? null, FILTER_VALIDATE_INT);
+                if (!$id || $id < 1 || !in_array($completed, [0, 1], true)) {
+                    racesApiResponse(['status' => 'error', 'message' => 'Neplatné označení akce.'], 400);
+                }
+                $stmt = $pdo->prepare("UPDATE {$quotedTable} SET splneno = :splneno WHERE id = :id");
+                $stmt->execute([':splneno' => $completed, ':id' => $id]);
+                racesApiResponse(['status' => 'success', 'id' => $id, 'splneno' => $completed]);
+            }
+
             if ($action === 'delete') {
                 $id = filter_var($input['id'] ?? null, FILTER_VALIDATE_INT);
                 if (!$id || $id < 1) {
