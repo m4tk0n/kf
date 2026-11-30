@@ -100,7 +100,8 @@
     "2026-11-30: doplněny adresy Koľaje 22, Klubu Sadov, fotbalového hřiště Prysk a výletiště Mostiště.",
     "2026-11-30: instalační SQL seed 70–74 byl znovu vygenerován ze všech aktuálních JSON souborů (2018 záznamů: 1345 akcí, 137 kapel, 130 míst, 386 zdrojů, 20 turné). Payload se ukládá přes MySQL FROM_BASE64() v UTF-8; SQL a JSON mají shodné počty.",
     "2026-11-30: rozšířen samostatný katalog kapel a klubů podle koncertního archivu Punkgen 2026. Přidáno 140 nových kapel s výslovně uvedeným původem a 34 míst s doloženým názvem a městem; přesné adresy nebyly odhadovány. Vazby na akce a vystoupení zůstávají pro další fázi.",
-    "2026-11-30: po rozšíření katalogu bylo doplněno 18 jednoznačných vazeb akcí na existující místa a 5 vazeb vystoupení na nové české/slovenské kapely. Nejednoznačné názvy zůstaly nepropojené."
+    "2026-11-30: po rozšíření katalogu bylo doplněno 18 jednoznačných vazeb akcí na existující místa a 5 vazeb vystoupení na nové české/slovenské kapely. Nejednoznačné názvy zůstaly nepropojené.",
+    "2026-11-30: kontrola obousměrnosti vazeb odhalila a opravila 1 chybějící zpětnou vazbu kapely a 4 chybějící zpětné vazby míst na již propojené akce."
   ],
   "seed_status": "pending",
   "seed_integrity": {
