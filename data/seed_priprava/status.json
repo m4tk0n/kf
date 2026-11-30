@@ -104,15 +104,16 @@
     "2026-11-30: kontrola obousměrnosti vazeb odhalila a opravila 1 chybějící zpětnou vazbu kapely a 4 chybějící zpětné vazby míst na již propojené akce.",
     "2026-11-30: druhá a třetí archivní vlna Punkgen 2024–2025 přidala 108 nových českých a slovenských kapel a 22 míst. Záznamy obsahují jen doložený název, stát a město; přesné adresy ani žánry se bez dalšího zdroje neodhadují.",
     "2026-11-30: opraveno přiřazení zdrojů Punkgen 2024 a 2025 ke kapelám a místům podle konkrétního ročníku archivu; odstraněno původní nepřesné automatické rozdělení zdrojů.",
-    "2026-11-30: doplněny další 2 přesné vazby akcí na místa Fuga a Pink Whale podle shody názvu, města a státu."
+    "2026-11-30: doplněny další 2 přesné vazby akcí na místa Fuga a Pink Whale podle shody názvu, města a státu.",
+    "2026-11-30: doplněny čtyři profily z festivalové sestavy Punkáči deťom 2025: RAID SIREN, TRI GROŠE, ODPAD a POLEMIC. Původ a město byly ověřeny v samostatných profilech; doplněny také vazby jejich vystoupení na festival."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 1345,
-      "bands": 385,
+      "bands": 389,
       "venues": 186,
-      "sources": 389,
+      "sources": 393,
       "tours": 20
     },
     "allPending": true,
@@ -124,7 +125,7 @@
     "invalidTourEvents": 0,
     "invalidTourBands": 0,
     "eventsWithoutVenue": 1043,
-    "performancesWithoutBand": 44,
+    "performancesWithoutBand": 40,
     "performancesWithoutDate": 45,
     "sql_pending_seed": {
       "files": [
