@@ -430,3 +430,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - The Peacemakers: doplněn Rock fest – Růžová 2026 (20. 6. 2026), kde Bandzone uvádí kapelu a čas akce 11:00–23:45. Konkrétní místo konání nebylo pojmenováno, proto zůstává `venue_id` prázdné.
 - Přidány samostatné zdroje, pracovní místa Restaurace U JELENA a Statek Lužerady bez neověřených adres a zpětné vazby Band–Event. Ohlášené akce zůstávají `announced`, protože nebyl nalezen nezávislý report o odehrání.
 - Produkční databáze, centrální `events.json` ani SQL seed nebyly změněny.
+
+
+## Antistress – potvrzení Punkdistro Festu 2025 (30. 11. 2026)
+- Doplněn Punkdistro Fest 2025 (13. 9. 2025, Modrá Vopice, Praha) do koncertního archivu Antistress. GoOut uvádí začátek 13:00 a kompletní desetijmenný program; živé video na Bandzone je výslovně označeno jako vystoupení Antistress z této akce.
+- Stav akce je `performed_reported` pouze na základě přímého videozáznamu Antistress. Nevyvozuje se z toho automaticky odehrání všech ostatních ohlášených kapel.
+- Doplněny profily No More Hiroshima a Kal'i Cipa jako účinkujících s potvrzeným názvem a zemí; jejich žánr a město zůstávají nevyplněné. Ostatní kapely byly propojeny s existujícími profily.
+- Produkční databáze, centrální `events.json` ani SQL seed nebyly změněny.
