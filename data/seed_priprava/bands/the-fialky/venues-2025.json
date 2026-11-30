@@ -15,11 +15,11 @@
     "name": "L'86",
     "city": "Finsterwalde",
     "country_code": "DE",
-    "address": null,
+    "address": "Leipziger Straße 28, 03238 Finsterwalde, Německo",
     "source_ids": [
-      "src-fialky-played-concerts-2025"
+      "src-l86-directory"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "mmc-bratislava",
@@ -81,11 +81,11 @@
     "name": "Druid",
     "city": "Ruda Śląska",
     "country_code": "PL",
-    "address": null,
+    "address": "Piotra Niedurnego 69, 41-709 Ruda Śląska, Polsko",
     "source_ids": [
-      "src-fialky-played-concerts-2025"
+      "src-druid-pub-official"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "klubovna-u-kanalu-racice",
@@ -283,7 +283,8 @@
     "source_ids": [
       "src-fialky-played-concerts-2025"
     ],
-    "status": "pending_address_verification"
+    "status": "unresolved_exact_venue_identity",
+    "notes": "Vyhledávání názvu + Eggenthal nenašlo jednoznačně odpovídající provozovnu. Výsledný Schützenhütte v Eggenthal nelze bez potvrzení ztotožnit s Underground Club z archivu The Fialky."
   },
   {
     "id": "wunsiedel-wunsiedel",
