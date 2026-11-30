@@ -20,21 +20,31 @@
     "Založeno 35 kandidátních akcí 2024 a inventář míst 2024.",
     "Založeno šest dílčích profilů navazujících CZ kapel: Driák, E!E, Houba, The Fialky, Totální nasazení, Volant.",
     "Fronta navazujících CZ/SK kapel rozšířena na 33 položek.",
-    "Založeno 45 kandidátních akcí Vision Days 2023 a inventář 42 míst."
+    "Založeno 45 kandidátních akcí Vision Days 2023 a inventář 42 míst.",
+    "Založeno 31 kandidátních akcí 2022 a inventář 28 míst.",
+    "Založeno 9 kandidátních akcí 2021 a inventář 8 míst.",
+    "Založeno 11 kandidátních akcí 2020 a inventář 11 míst.",
+    "Kompletní archivní rozsah Vision Days 2020–2026 je nyní rozdělen do samostatných ročních souborů; záznamy jsou stále kandidátní a čekají na ověření lineupů a míst."
   ],
   "counts": {
     "events_2026": 57,
     "venues_2026": 17,
     "events_2025": 53,
-    "venue_working_rows_2025": 43,
+    "venues_2025": 43,
     "events_2024": 35,
     "venues_2024": 33,
-    "band_profiles_created": 6,
-    "related_bands_in_queue": 33,
     "events_2023": 45,
-    "venues_2023": 41
+    "venues_2023": 41,
+    "events_2022": 31,
+    "venues_2022": 28,
+    "events_2021": 9,
+    "venues_2021": 8,
+    "events_2020": 11,
+    "venues_2020": 11,
+    "band_profiles_created": 6,
+    "related_bands_in_queue": 33
   },
-  "current_position": "Rok 2023 je nyní založen jako kandidátní seznam. Pokračovat dohledáním kompletních lineupů a adres všech míst pro 2023, následně zpracovat 2022, 2021 a 2020. Paralelně rozvíjet frontu CZ/SK kapel.",
+  "current_position": "Všechny roky 2020–2026 mají počáteční kandidátní soubory. Další fáze: ověřit lineupy a každé místo samostatně vyhledat (název + město), pak rekurzivně prozkoumat všechny CZ/SK kapely z lineupů. Nejdříve dočistit 2025–2023, poté 2022–2020. U každé větve průběžně ukládat samostatné soubory.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
@@ -42,7 +52,8 @@
     "Kompletní festivalové lineupy 2025 zatím nejsou ověřeny.",
     "U mnoha míst chybí adresy a informace o případném přesunu.",
     "venues-2024.json zatím obsahuje pouze pracovní názvy/města a čeká na adresní rešerši.",
-    "events-2023.json obsahuje akce s názvy turné 2022, ale konáním v roce 2023; zachovat datum konání jako primární rok a ověřit identitu tour."
+    "events-2023.json obsahuje akce s názvy turné 2022, ale konáním v roce 2023; zachovat datum konání jako primární rok a ověřit identitu tour.",
+    "Počty a ID míst v jednotlivých ročních souborech zatím nejsou deduplikovány napříč roky; před SQL importem vytvořit jednotný registr fyzických míst."
   ],
   "next_band_queue": [
     "Driák",
