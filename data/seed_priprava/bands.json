@@ -18169,9 +18169,22 @@
     ],
     "verification": "contemporary_punkcz_band_profile_identifies_Příbram_origin_and_punk_genre",
     "event_ids": [
-      "punkfloid-2008-08-23-moravska-trebova-pod-parou"
+      "punkfloid-2008-08-23-moravska-trebova-pod-parou",
+      "soukromey-pozemek-2023-01-14-pribram-bowling-chmelnice",
+      "soukromey-pozemek-2023-01-21-praha-modra-vopice",
+      "soukromey-pozemek-2023-01-27-plzen-parlament-club",
+      "soukromey-pozemek-2023-02-11-kladno-auto-da-fe",
+      "soukromey-pozemek-2023-02-18-strakonice-habes-club",
+      "soukromey-pozemek-2024-01-06-kladno-auto-da-fe",
+      "soukromey-pozemek-2024-01-27-plzen-parlament-club",
+      "soukromey-pozemek-2024-02-03-praha-modra-vopice",
+      "soukromey-pozemek-2024-02-10-ceske-budejovice-rockle",
+      "soukromey-pozemek-2024-02-17-pribram-bowling-chmelnice"
     ],
-    "tour_ids": [],
+    "tour_ids": [
+      "soukromey-pozemek-zasekly-stroje-tour-2023",
+      "soukromey-pozemek-zasekly-stroje-tour-2024"
+    ],
     "status": "pending",
     "city": "Příbram",
     "url": "http://www.soukromey.cz",
@@ -18815,6 +18828,118 @@
     "status": "pending",
     "city": "Hořovice",
     "url": "https://bandzone.cz/punkushumbertos",
+    "phone": null
+  },
+  {
+    "id": "zasekly-stroje",
+    "name": "Zaseklý stroje",
+    "country_code": "CZ",
+    "genres": [
+      "thrash punk"
+    ],
+    "sources": [
+      "src-zasekly-stroje-bandzone-profile"
+    ],
+    "verification": "Bandzone profile identifies Příbram origin and thrash-punk genre",
+    "event_ids": [
+      "soukromey-pozemek-2023-01-14-pribram-bowling-chmelnice",
+      "soukromey-pozemek-2023-01-21-praha-modra-vopice",
+      "soukromey-pozemek-2023-01-27-plzen-parlament-club",
+      "soukromey-pozemek-2023-02-11-kladno-auto-da-fe",
+      "soukromey-pozemek-2023-02-18-strakonice-habes-club",
+      "soukromey-pozemek-2024-01-06-kladno-auto-da-fe",
+      "soukromey-pozemek-2024-01-27-plzen-parlament-club",
+      "soukromey-pozemek-2024-02-03-praha-modra-vopice",
+      "soukromey-pozemek-2024-02-10-ceske-budejovice-rockle",
+      "soukromey-pozemek-2024-02-17-pribram-bowling-chmelnice"
+    ],
+    "tour_ids": [
+      "soukromey-pozemek-zasekly-stroje-tour-2023",
+      "soukromey-pozemek-zasekly-stroje-tour-2024"
+    ],
+    "status": "pending",
+    "city": "Příbram",
+    "url": "https://bandzone.cz/zs",
+    "phone": null
+  },
+  {
+    "id": "stale-nic",
+    "name": "Stále nič",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-stale-nic-bandzone-profile"
+    ],
+    "verification": "Bandzone profile identifies punk genre and Prague location",
+    "event_ids": [
+      "soukromey-pozemek-2023-01-21-praha-modra-vopice"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://bandzone.cz/stalenic",
+    "phone": null
+  },
+  {
+    "id": "zbytkac",
+    "name": "Zbytkáč",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-zbytkac-plzenskahudba-profile"
+    ],
+    "verification": "Plzeňská hudba identifies punk genre and Plzeň origin",
+    "event_ids": [
+      "soukromey-pozemek-2023-01-27-plzen-parlament-club"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Plzeň",
+    "url": "https://bandzone.cz/zbytkacek",
+    "phone": null
+  },
+  {
+    "id": "stamp-out-system",
+    "name": "Stamp Out System",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-stamp-out-system-bandzone-profile"
+    ],
+    "verification": "Bandzone profile identifies punk genre and Libořice origin",
+    "event_ids": [
+      "soukromey-pozemek-2023-02-11-kladno-auto-da-fe"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Libořice",
+    "url": "https://bandzone.cz/stampoutsystemsos",
+    "phone": null
+  },
+  {
+    "id": "flaska-visocini",
+    "name": "Flaška visočini",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-flaska-visocini-bandzone-profile"
+    ],
+    "verification": "Bandzone profile identifies punk genre and Temelín origin; formation period 2007–2008",
+    "event_ids": [
+      "soukromey-pozemek-2023-02-18-strakonice-habes-club"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Temelín",
+    "url": "https://bandzone.cz/flaskavisocini",
     "phone": null
   }
 ]
