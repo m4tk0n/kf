@@ -1006,13 +1006,15 @@
     "url": "https://www.firmy.cz/detail/13208330-knak-teplice-retenice.html",
     "publisher": "Firmy.cz",
     "source_type": "venue_directory",
-    "accessed_on": "2026-11-28",
+    "accessed_on": "2026-11-30",
     "supports": [
       "venue_name",
       "venue_city",
-      "venue_address"
+      "venue_address",
+      "venue_phone",
+      "venue_url"
     ],
-    "status": "pending"
+    "status": "verified"
   },
   {
     "id": "src-venue-lucky-pery",
@@ -1504,5 +1506,92 @@
       "venue_address"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-ee-venue-rampa",
+    "name": "Na Rampě – adresa a kontaktní údaje",
+    "url": "https://www.marianskelazne.cz/katalog-firem-marianske-lazne/kultura/kluby/club-na-rampe/",
+    "publisher": "Město Mariánské Lázně",
+    "source_type": "municipal_venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-venue-kotelna",
+    "name": "Kotelna Litomyšl – adresa, kontakt a GPS",
+    "url": "https://www.mckotelna.cz/",
+    "publisher": "Kotelna Litomyšl",
+    "source_type": "official_venue_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url",
+      "venue_coordinates"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee-venue-bastion",
+    "name": "Bastion No.35 – adresa, kontakt a GPS",
+    "url": "https://www.vychodni-cechy.info/jaromer/9_2924_bastion-no-35/",
+    "publisher": "Východní Čechy",
+    "source_type": "regional_tourism_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url",
+      "venue_coordinates"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee-venue-zkusebna",
+    "name": "Zkušebna Art Club – adresa a kontaktní údaje",
+    "url": "https://bandzone.cz/klub/zkusebnaartclub?at=contacts&tii=2860584",
+    "publisher": "Bandzone / Zkušebna Art Club",
+    "source_type": "venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee-venue-pod-lampou",
+    "name": "Divadlo Pod lampou – adresa a kontaktní údaje",
+    "url": "https://podlampou.cz/about/",
+    "publisher": "Divadlo Pod lampou",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee-venue-falcon",
+    "name": "KC Falcon Klatovy – adresa a kontaktní údaje",
+    "url": "https://falconclub.cz/",
+    "publisher": "KC Falcon",
+    "source_type": "official_venue_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url",
+      "venue_status"
+    ],
+    "status": "verified"
   }
 ]
