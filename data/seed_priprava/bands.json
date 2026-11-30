@@ -10126,7 +10126,8 @@
       "src-punkaci-program-2025",
       "src-polemic-bandzone",
       "src-konflikt-hspk-tour-2012",
-      "src-polemic-official-concert-archive"
+      "src-polemic-official-concert-archive",
+      "src-polemic-festivaly-gigography"
     ],
     "verification": "origin_city_and_genre_confirmed_by_band_profile",
     "event_ids": [
@@ -13431,7 +13432,8 @@
     "sources": [
       "src-alkehol-official-gigography",
       "src-alkehol-bandzone-gigography",
-      "src-konflikt-supermusic-network"
+      "src-konflikt-supermusic-network",
+      "src-arakain-alkehol-aa-tour-2025"
     ],
     "verification": "Český původ a identita kapely potvrzeny oficiálním webem a koncertním archivem Bandzone; KONFLIKT uvádí společné československé turné v roce 2009. Záznam není totožný s již evidovaným interpretem Alkehol revival.",
     "event_ids": [],
@@ -13537,6 +13539,86 @@
     "status": "pending",
     "city": "Nitra",
     "url": "https://zocivoci.sk/",
+    "phone": null
+  },
+  {
+    "id": "arakain",
+    "name": "ARAKAIN",
+    "country_code": "CZ",
+    "genres": [
+      "heavy metal",
+      "hard rock"
+    ],
+    "sources": [
+      "src-arakain-official-bio",
+      "src-arakain-alkehol-aa-tour-2025"
+    ],
+    "verification": "Český původ, Praha a vznik v roce 1982 potvrzuje oficiální biografie; společné A+A Tour 2025 s ALKEHOL je doloženo oficiálním oznámením včetně 14 termínů.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://arakain.eu/",
+    "phone": null
+  },
+  {
+    "id": "helenine-oci",
+    "name": "HEĽENINE OČI",
+    "country_code": "SK",
+    "genres": [
+      "rock",
+      "ska",
+      "alternative"
+    ],
+    "sources": [
+      "src-helenine-oci-official",
+      "src-majales-nitra-2025-lineup"
+    ],
+    "verification": "Slovenský původ, Prešov, vznik v roce 1999 a multižánrový styl potvrzuje oficiální web; účast na Majálesu Nitra 2025 je uvedena v koncertním archivu Polemic.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Prešov",
+    "url": "https://www.hel.sk/",
+    "phone": null
+  },
+  {
+    "id": "hex",
+    "name": "HEX",
+    "country_code": "SK",
+    "genres": [
+      "rock",
+      "alternative"
+    ],
+    "sources": [
+      "src-hex-pohoda-profile",
+      "src-majales-nitra-2025-lineup"
+    ],
+    "verification": "Slovenský původ a vazbu na Bratislavu potvrzuje profil festivalu Pohoda; účast na Majálesu Nitra 2025 je uvedena v koncertním archivu Polemic.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Bratislava",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "gladiator",
+    "name": "GLADIATOR",
+    "country_code": "SK",
+    "genres": [
+      "rock"
+    ],
+    "sources": [
+      "src-gladiator-kzp-profile",
+      "src-majales-nitra-2025-lineup"
+    ],
+    "verification": "Slovenský původ, Nitra a vznik v roce 1989 potvrzuje profil Kultúrnych zariadení Petržalky; účast na Majálesu Nitra 2025 je uvedena v koncertním archivu Polemic.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Nitra",
+    "url": "https://www.gladiator.sk/",
     "phone": null
   }
 ]
