@@ -550,5 +550,60 @@
       }
     ],
     "notes": "Profil GoOut potvrzuje punkrockový žánr, zkratku HDP a uvedenou sestavu. Země, město a rok vzniku zatím nebyly spolehlivě ověřeny."
+  },
+  {
+    "type": "band",
+    "key": "band-theneuniknes",
+    "name": "The Neunikneš",
+    "name_normalized": "theneuniknes",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "city_id": null,
+    "genres": [
+      "hardcore-punk"
+    ],
+    "genre": "hardcore-punk",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.87,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-punk-bude-vol9-2026-stayhappening",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Ostravská hardcore-punková kapela uvedená v programu PUNK BUDE! vol.9 30. 10. 2026.",
+    "status": "pending"
   }
 ]
