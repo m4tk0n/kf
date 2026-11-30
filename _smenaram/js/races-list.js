@@ -71,9 +71,15 @@ async function renderRacesOverview() {
                 return `${Number(day)}.${Number(month)}.`;
             };
             const eventEndDate = event.datum_do || event.datum_od;
-            dates.textContent = event.datum_od === eventEndDate
+            const dateText = event.datum_od === eventEndDate
                 ? formatShortDate(event.datum_od)
                 : `${formatShortDate(event.datum_od)} – ${formatShortDate(eventEndDate)}`;
+            const eventTypeNames = {
+                zavod: 'Závod',
+                medaile: 'Medaile',
+                virtual: 'Virtual'
+            };
+            dates.textContent = `${dateText} (${eventTypeNames[event.typ] || event.typ || 'Akce'})`;
 
             const details = document.createElement('div');
             details.className = 'race-event-details';
