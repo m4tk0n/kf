@@ -16960,13 +16960,14 @@
   {
     "id": "trvale-nasledky",
     "name": "TRVALÉ NÁSLEDKY",
-    "country_code": null,
+    "country_code": "CZ",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17041,13 +17042,14 @@
   {
     "id": "brambilla",
     "name": "BRAMBILLA",
-    "country_code": null,
+    "country_code": "AT",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17060,13 +17062,14 @@
   {
     "id": "falosni-obvineni",
     "name": "FALOŠNÍ OBVINENÍ",
-    "country_code": null,
+    "country_code": "CZ",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17079,13 +17082,14 @@
   {
     "id": "noman-s-band",
     "name": "NOMAN'S BAND",
-    "country_code": null,
+    "country_code": "RO",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17098,16 +17102,17 @@
   {
     "id": "wergljuv-pjos",
     "name": "WERGLJUV PJOS",
-    "country_code": null,
+    "country_code": "CZ",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
       "src-punk-island-2007-ticketportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost",
       "punk-island-2008-dobrohost"
@@ -17121,32 +17126,37 @@
   {
     "id": "ex-tip",
     "name": "EX-TIP",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-extip-official"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "The band's official channel documents its Slovak punk history: formed as TIP in 1979, renamed Ex-Tip in 1981, and described as the first Slovak punk band to perform live. No home city is stated in this source.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://www.youtube.com/@extipofficial",
     "phone": null
   },
   {
     "id": "titosbojs",
     "name": "TITOSBOJS",
-    "country_code": null,
+    "country_code": "HR",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17183,24 +17193,28 @@
   {
     "id": "ska-pecs",
     "name": "SKA-PÉCS",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "ska punk"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
       "src-punk-island-2007-ticketportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-ska-pecs-songbook",
+      "src-ska-pecs-pecsma"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Songbook.hu identifies Ska-Pécs as a Pécs-based Hungarian ska-punk band formed in 2005; Pécsma independently confirms the ska-punk style.",
     "event_ids": [
       "punk-island-2007-dobrohost",
       "punk-island-2008-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Pécs",
+    "url": "https://songbook.hu/performer/2619/ska-pecs",
     "phone": null
   },
   {
@@ -17266,51 +17280,61 @@
   {
     "id": "pdp",
     "name": "PDP",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-pdp-punkgen-interview",
+      "src-pdp-pis-article"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "PUNKGEN interview and regional press identify PDP as Poďme do práce, a Slovak punk band formed in 1992; later base is Prešov, with origins at a military school in Banská Bystrica.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Prešov",
+    "url": "https://www.punkgen.sk/interview.php?with=pdp",
     "phone": null
   },
   {
     "id": "hospital-bukra",
     "name": "HOSPITAL BUKRA",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk",
+      "hard rock"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-hospital-bukra-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone identifies Hospital Bukra as a band from Leopoldov playing punk and hard rock; profile activity and 2007 programme are chronologically consistent.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Leopoldov",
+    "url": "https://bandzone.cz/hospitalbukra",
     "phone": null
   },
   {
     "id": "schlepphoden",
     "name": "SCHLEPPHODEN",
-    "country_code": null,
+    "country_code": "DE",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17323,32 +17347,34 @@
   {
     "id": "drek-u-pest",
     "name": "DREK U PEST",
-    "country_code": null,
+    "country_code": "SI",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-drek-u-pest-bsf"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Slovenian Film Database identifies Drek u pest as a band from Kranj, Slovenia. Genre not specified by this source.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Kranj",
+    "url": "https://bsf.si/en/organization/drek-u-pest/",
     "phone": null
   },
   {
     "id": "lay-out-the-traps",
     "name": "LAY OUT THE TRAPS",
-    "country_code": null,
+    "country_code": "GB",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
@@ -17361,32 +17387,38 @@
   {
     "id": "przeciw",
     "name": "PRZECIW",
-    "country_code": null,
-    "genres": [],
+    "country_code": "PL",
+    "genres": [
+      "hardcore punk",
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-przeciw-bsf-report",
+      "src-przeciw-tektura"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Polish sources identify Przeciw as a Lublin band playing hardcore/punk rock; formed in 1994.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Lublin",
+    "url": "https://www.przeciw.band.pl/",
     "phone": null
   },
   {
     "id": "menace",
     "name": "MENACE",
-    "country_code": null,
+    "country_code": "GB",
     "genres": [],
     "sources": [
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-punk-island-2007-punkgen"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "lineup_mention_identity_and_origin_unverified Country code explicitly printed next to this performer in the contemporary 2007 PUNKGEN Punk Island programme; other identity fields are not inferred from that label.",
     "event_ids": [
       "punk-island-2007-dobrohost"
     ],
