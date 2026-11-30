@@ -745,7 +745,8 @@
     "event_ids": [
       "zakoule-punkfest-2026-06-18-praha-modra-vopice",
       "soukromey-pozemek-2023-01-21-praha-modra-vopice",
-      "soukromey-pozemek-2024-02-03-praha-modra-vopice"
+      "soukromey-pozemek-2024-02-03-praha-modra-vopice",
+      "fosgen-2024-04-19-praha-ciro-fest"
     ],
     "status": "pending",
     "gps": null,
@@ -10559,7 +10560,9 @@
       "src-cross-club-official-contact"
     ],
     "verification": "Oficiální kontaktní stránka Cross Clubu uvádí adresu Plynární 1096/23, Praha 7-Holešovice.",
-    "event_ids": [],
+    "event_ids": [
+      "fosgen-2026-05-07-praha-cross-club-punk-night"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -12451,6 +12454,63 @@
     ],
     "verification": "Concert-club identity and Budapest address confirmed by a venue directory; PUNKGEN documents the 3 April 2026 MÄRNO show.",
     "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "papirak-pisek",
+    "name": "Papírák",
+    "city": "Písek",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-pisek-2024-benefit"
+    ],
+    "verification": "Název místa je uveden v dobovém oznámení koncertu; přesná adresa zatím nebyla ověřena.",
+    "event_ids": [
+      "fosgen-2024-12-06-pisek-beneficni-koncert"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "barbarska-osada-radoskov",
+    "name": "Barbarská Osada",
+    "city": "Radoškov",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-barbarfest-2025"
+    ],
+    "verification": "Místo konání BARBAR FESTu uvedeno v koncertním záznamu Bandzone; přesná adresa nebyla ověřena.",
+    "event_ids": [
+      "fosgen-2025-08-21-radoskov-barbar-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://barbarfest.cz/"
+  },
+  {
+    "id": "hostinec-skokan-prostredni-becva",
+    "name": "Hostinec Skokan",
+    "city": "Prostřední Bečva",
+    "country_code": "CZ",
+    "address": "Prostřední Bečva 127, Prostřední Bečva, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-jump-or-die-2026"
+    ],
+    "verification": "Název, obec a adresa jsou uvedeny v archivu akce Jump or Die Fest 2026.",
+    "event_ids": [
+      "fosgen-2026-08-07-prostredni-becva-jump-or-die"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
