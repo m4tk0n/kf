@@ -175,3 +175,6 @@ Po navázání práce proveď vždy v tomto pořadí:
 ## Oprava úplnosti podle SQL schématu (2026-11-30)
 
 Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze minimální jméno/zemi a zdroj. To neodpovídá datovému kontraktu výzkumných tabulek. Základem jsou `seed_bands`, `seed_venues`, `seed_events`, `seed_event_bands`, `seed_sources` a `seed_source_links` v `claude/seed/sql/`, včetně migrace `003_seed_identity_verification.sql`. Před pokračováním musí být existující JSON profily doplněny na plnou sadu klíčů; následně je nutné dohledat skutečné hodnoty z oficiálních zdrojů. Samotné doplnění klíčů není tvrzením, že hodnoty už byly dohledány. Neznámé hodnoty zůstávají null/prázdná pole. SQL ani produkční data se nemění.
+
+
+| 2026-11-30 | Profil Vision Days doplněn podle SQL kontraktu: Brněnec, CZ, ska punk, vznik 1990, oficiální web, Facebook, Bandzone, Instagram, YouTube, logo PNG, e-mail a dva telefony. Připojeno 6 přímých zdrojů. | `band_vi.json`, `source_vi.json`, `index.json` | průběžně uloženo v commitech této jednotky | Další: stejným způsobem doplnit další kapely; poté místa a akce. |
