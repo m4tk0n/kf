@@ -6261,16 +6261,22 @@
     "id": "septum-sejdrem",
     "name": "SEPTUM ŠEJDREM",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-2026-archive"
+    "genres": [
+      "punk",
+      "alternative"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "sources": [
+      "src-punkgen-2026-archive",
+      "src-septum-bandzone",
+      "src-mecenas-tour-plzen-2026",
+      "src-melodka-october-2026"
+    ],
+    "verification": "Bandzone identifies Septum Šejdrem as a Brno punk/alternative band; official Melodka and event listings document its 2026 concerts with Travex and Doživotní lekce.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Brno",
+    "url": "https://bandzone.cz/_123269",
     "phone": null
   },
   {
@@ -8797,15 +8803,19 @@
     "id": "travex",
     "name": "TRAVEX",
     "country_code": "SK",
-    "genres": [],
-    "sources": [
-      "src-punkgen-2025-archive"
+    "genres": [
+      "punk"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
+    "sources": [
+      "src-punkgen-2025-archive",
+      "src-melodka-october-2026",
+      "src-mecenas-tour-plzen-2026"
+    ],
+    "verification": "The official Melodka program explicitly marks Travex as Slovak and identifies it as a punk band from Bratislava; kept distinct from unrelated acts using the same name.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Bratislava",
     "url": null,
     "phone": null
   },
