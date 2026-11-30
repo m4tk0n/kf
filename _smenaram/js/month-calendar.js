@@ -65,8 +65,8 @@ async function renderCalendar() {
                 raceLineLanes.set(event, lane);
                 maxRaceLineLanes = Math.max(maxRaceLineLanes, laneEnds.length);
             });
-        calendarEl.style.setProperty('--race-line-height', maxRaceLineLanes > 3 ? '5px' : '6px');
-        calendarEl.style.setProperty('--race-line-step', maxRaceLineLanes > 3 ? '7px' : '8px');
+        calendarEl.style.setProperty('--race-line-height', maxRaceLineLanes >= 6 ? '5px' : '6px');
+        calendarEl.style.setProperty('--race-line-step', maxRaceLineLanes >= 6 ? '7px' : '8px');
     } else {
         calendarEl.style.removeProperty('--race-line-height');
         calendarEl.style.removeProperty('--race-line-step');
