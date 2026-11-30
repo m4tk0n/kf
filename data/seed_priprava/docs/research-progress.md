@@ -38,7 +38,9 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 - **Rozsah této větve:** sbírat a doplňovat kapely a pořadatelská místa; koncerty a turné používat jako důkazy vazeb. Nezakládat duplicitní event záznamy.
 - **Místa doplněná:** MC Fabrika, Městský společenský dům Kolín, Rock Café, Bílej Medvěd, První Patro, MC Kotelna, Divadlo Pod čarou, Barrák, KD Klobučan, Willax Club a KD Vltava.
 - **Neuzavřené údaje:** adresa KD Vltava zatím null (kontakt KaSS potvrzuje provozovatele, nikoli přesnou adresu prostoru); u Bílej Medvěd zůstává k ověření, zda koncertní označení míří na halu nebo pub ve stejném areálu.
-- **Další úkol:** vyřešit dvě neuzavřené identity/adresy, poté hledat další české kapely a pořadatele propojené s těmito místy.
+- **Další místa z oficiálního archivu 2026:** Camping Rybníky Opatovce (Punkáči deťom, 28. 8. 2026) a Staré koupaliště, Říčany/Radošovice (Starák Fest, 14. 8. 2026). Založeny samostatné venue profily.
+- **Neuzavřené údaje:** adresa KD Vltava, přesné vymezení prostoru Bílej Medvěd, adresa/GPS Camping Rybníky a adresa/GPS Starého koupaliště zůstávají null, dokud nebudou doloženy.
+- **Další úkol:** pokračovat kapelami z line-upů Punkáči deťom a Starák Fest; nejprve deduplikovat proti `index.json`, zahraniční kapely pouze evidovat, české a slovenské dále propojovat s koncertní historií.
 - **Pozastavená větev:** Punk Island SK – Dobrohošť 2002–2008; její úkoly zůstávají zachovány.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
@@ -317,3 +319,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Založeno 11 samostatných venue profilů pro všechna fyzická místa podzimního turné God Save The Punk II. Doplněny ověřené adresy, kontakty a oficiální weby tam, kde byly doloženy. KD Vltava má adresu null; u Bílej Medvěd zůstává otevřeno rozlišení haly a pubu. | `venue_*.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | `329e3a345a5b0cf33bd5686b37f337fd462b5508` | Vyřešit KD Vltava a Bílej Medvěd; pokračovat dalšími kapelami a pořadateli. |
+
+
+| 2026-11-30 | Rozšířena větev The Fialky 2026 o dvě další festivalová místa z oficiálního koncertního archivu: Camping Rybníky Opatovce a Staré koupaliště v Říčanech/Radošovicích. Obě místa mají samostatné záznamy; adresy a GPS zůstaly null, protože nebyly spolehlivě doloženy. | `venue_ca.json`, `venue_st.json`, `source_ca.json`, `source_st.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Deduplikovat a doplňovat kapely z line-upů Punkáči deťom a Starák Fest. |

@@ -1,0 +1,57 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-camping-rybniky-opatovce",
+    "name": "Camping Rybníky Opatovce",
+    "name_normalized": "campingrybnikyopatovce",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Opatovce",
+    "city_id": null,
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kempingový areál pri Opatovských rybníkoch u Trenčína; dějiště festivalu Punkáči deťom.",
+    "operator": null,
+    "venue_type": "kemping / festivalový areál",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [
+      "Kemping Rybníky Opatovce",
+      "Opatovské Rybníky"
+    ],
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-punkaci-detom-2026-venue",
+        "role": "festival_location_reference",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "2026 festival location"
+        ]
+      },
+      {
+        "key": "source-thefialky-concert-archive-2026",
+        "role": "2026_band_appearance_reference",
+        "supports": [
+          "The Fialky",
+          "Punkáči Děťom",
+          "28. 8. 2026"
+        ]
+      }
+    ],
+    "notes": "Oficiální web festivalu uvádí 27.–29. 8. 2026 Camping Rybníky Opatovce (Trenčín). Přesná adresa a GPS nejsou v otevřeném oficiálním zdroji doloženy; ponecháno null."
+  }
+]
