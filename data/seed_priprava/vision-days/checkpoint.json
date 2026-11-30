@@ -15,21 +15,30 @@
     "Kandidátní archiv akcí Vision Days 2026 uložen.",
     "51 kandidátních akcí Vision Days 2025 uloženo do events-2025.json.",
     "Založeny seznamy míst 2025 a 2026.",
-    "První adresy ověřeny: Vagon Praha; Multižánrový Klub Živák Rakovník; První Patro Brno; Kotelna Litomyšl; Club Na Rampě Mariánské Lázně."
+    "První adresy ověřeny: Vagon Praha; Multižánrový Klub Živák Rakovník; První Patro Brno; Kotelna Litomyšl; Club Na Rampě Mariánské Lázně.",
+    "51 původních kandidátů 2025 rozšířeno na 53; oficiální archiv The Fialky doplnil 16 sestav/časů a dvě další akce.",
+    "Založeno 35 kandidátních akcí 2024 a inventář míst 2024.",
+    "Založeno šest dílčích profilů navazujících CZ kapel: Driák, E!E, Houba, The Fialky, Totální nasazení, Volant.",
+    "Fronta navazujících CZ/SK kapel rozšířena na 33 položek."
   ],
   "counts": {
     "events_2026": 57,
     "venues_2026": 17,
-    "events_2025": 51,
-    "venue_working_rows_2025": 43
+    "events_2025": 53,
+    "venue_working_rows_2025": 43,
+    "events_2024": 35,
+    "venues_2024": 33,
+    "band_profiles_created": 6,
+    "related_bands_in_queue": 33
   },
-  "current_position": "Rok 2025 je založen jako kandidátní seznam, zatím není kompletně prověřen. Pokračovat opravou/deduplikací míst, ověřením adres a dohledáním úplných lineupů pro všechny festivaly i koncerty. Pak zpracovat 2024, následně 2023, 2022, 2021, 2020. Paralelně rozvíjet české kapely z line-upů.",
+  "current_position": "Pokračovat rokem 2024: doplnit kompletní lineupy a samostatně dohledat adresy všech míst; následně roky 2023, 2022, 2021, 2020. Paralelně rozvíjet frontu 33 CZ/SK kapel. 2025 má 53 kandidátních akcí, ale lineupy jsou ověřené jen u části.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
     "venues-2025.json obsahuje duplicitní a jeden provizorní chybný ID; vyčistit před dalším rozšiřováním.",
     "Kompletní festivalové lineupy 2025 zatím nejsou ověřeny.",
-    "U mnoha míst chybí adresy a informace o případném přesunu."
+    "U mnoha míst chybí adresy a informace o případném přesunu.",
+    "venues-2024.json zatím obsahuje pouze pracovní názvy/města a čeká na adresní rešerši."
   ],
   "next_band_queue": [
     "Driák",
