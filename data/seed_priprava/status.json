@@ -4,9 +4,9 @@
   "catalog_state": "reconstruction_in_progress",
   "counts": {
     "bands": 131,
-    "events": 6,
+    "events": 7,
     "venues": 1,
-    "sources": 75
+    "sources": 78
   },
   "open_tasks": [
     {
@@ -31,7 +31,7 @@
       "id": "PI-DOBROHOST-2002-2008-REMAINING",
       "type": "event_verify",
       "status": "todo",
-      "description": "Obnovit ročník Punk Island 2002; ročníky 2003–2008 jsou nyní uloženy."
+      "description": "Všechny ročníky Punk Island 2002–2008 jsou založeny; pokračuje ověřování úplnosti line-upů, identit a otevřených rozporů."
     },
     {
       "id": "PI-DOBROHOST-2005-BAND-PROFILES",
@@ -50,6 +50,12 @@
       "type": "event_date_verification",
       "status": "todo",
       "description": "Vyřešit rozpor data Punk Island II 2003: 18.–19. 7. podle setlist.fm, 18. 7. podle Zóny A, 19. 7. podle Totálního nasazení, 25. 7. podle PUNKGEN fotoarchivu."
+    },
+    {
+      "id": "PI-DOBROHOST-2002-LINEUP-REMAINING",
+      "type": "event_lineup",
+      "status": "todo",
+      "description": "Dohledat jména zbývajících 23 kapel z prvního ročníku Punk Island 2002; Konflikt uvádí celkem 26 evropských skupin, Zóna A archiv jmenuje zatím pouze Zónu A, Konflikt a Auroru."
     }
   ]
 }

@@ -32,11 +32,12 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
-- **Uloženo:** Punk Island vol. 2 (2003), vol. 3 (2004), vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 6 eventů. Soubory `event_2003_pu.json` až `event_2008_pu.json`.
-- **Ročník 2003:** hlavní datum 18.–19. 7. podle setlist.fm; Zóna A potvrzuje 18. 7., Totální nasazení 19. 7. PUNKGEN fotoarchiv uvádí 25. 7. – rozpor zachován. 14 unikátních kapel, z toho 9 pouze plánovaných podle setlist.fm a 6 doložených archivem kapely / oficiálním archivem Zóny A.
-- **Profily doplněné:** Davová psychóza (Bratislava), Horkýže Slíže (Nitra), Volant (Pardubice), Dritte Wahl (Rostock); další 4 účinkující mají kompletní profilová pole s null tam, kde údaje nebyly ověřeny.
-- **Venue:** ročník 2003 propojen s existujícím fotbalovým hřištěm v Dobrohošti; setlist.fm uvádí přesný název místa.
-- **Další úkol:** obnovit ročník 2002; dořešit datum a úplnost programu 2003.
+- **Uloženo:** všech 7 ročníků vol. 1–7 (2002–2008) je založeno v samostatných ročních souborech `event_2002_pu.json` až `event_2008_pu.json`.
+- **Ročník 2002:** 19. 7. 2002, Dobrohošť. Zóna A archiv uvádí Zónu A, Konflikt a Auroru; historie Konfliktu uvádí celkem 26 evropských kapel a 1 300 návštěvníků. Zbývajících 23 kapel není zatím jmenovitě doloženo. Venue není bezpečně identifikováno.
+- **Ročník 2003:** 14 unikátních kapel; otevřený rozpor data 18.–19. 7. vs. 25. 7. a neúplný program.
+- **Ročník 2004:** 19 skutečně popsaných vystoupení + 2 položky pouze plánované podle setlist.fm; úplný oficiální program chybí.
+- **Ročník 2005:** 41 unikátních kapel ve dvou variantách programu; Street Spirit / Free Spirit zůstává nevyřešeno.
+- **Další úkol:** doplnit chybějících 23 jmen ročníku 2002; poté systematicky ověřit úplnost ročníků 2003–2008 a identitu všech účinkujících.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -236,3 +237,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita Punk Island vol. 2 (2003): 14 unikátních kapel, tři oddělené lineup variants, čtyři datové varianty, žádné chybějící band/source reference ani indexové cesty. | `event_2003_pu.json`, `index.json`, `status.json` | `9578300bc69f598bc959055f592da0110584640a` | Pokračovat ročníkem 2002; ponechat otevřený rozpor data 2003. |
+
+
+| 2026-11-30 | Punk Island vol. 1 (2002) uložen jako `event_2002_pu.json`. Zóna A archiv potvrzuje datum 19. 7. 2002, Dobrohošť a tři jmenovité účinkující; historie Konfliktu dokládá celkem 26 kapel a 1300 návštěvníků. Neznámých 23 jmen a přesné venue zůstávají otevřené, bez odhadů. | `event_2002_pu.json`, `source_pu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Dohledat 23 chybějících jmen a pokračovat ověřováním ostatních ročníků. |

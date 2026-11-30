@@ -1,0 +1,112 @@
+[
+  {
+    "type": "event",
+    "key": "event-punk-island-vol-1-2002-dobrohost",
+    "name": "Punk Island vol. 1",
+    "event_type": "festival",
+    "date_from": "2002-07-19",
+    "date_to": "2002-07-19",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Dobrohošť",
+    "city_id": null,
+    "venue_key": null,
+    "description": "První ročník slovenského punkového festivalu Punk Island v Dobrohošti. Historie pořadatelské kapely Konflikt uvádí 26 evropských kapel a přibližně 1 300 návštěvníků.",
+    "official_url": null,
+    "organizer": "Jury / Konflikt (zakladatelská iniciativa; právní pořadatel neověřen)",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.97,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "verification_level": "official_band_archive_and_festival_history",
+    "bands": [
+      {
+        "band_key": "band-zonaa",
+        "day": "2002-07-19",
+        "participation_status": "listed_in_official_band_archive"
+      },
+      {
+        "band_key": "band-konflikt",
+        "day": "2002-07-19",
+        "participation_status": "listed_in_official_band_archive"
+      },
+      {
+        "band_key": "band-aurora",
+        "day": "2002-07-19",
+        "participation_status": "listed_in_official_band_archive"
+      }
+    ],
+    "total_lineup_size": 26,
+    "lineup_completeness": "partial",
+    "lineup_variants": [
+      {
+        "source_key": "source-zonaa-punk-island-2002",
+        "lineup": [
+          {
+            "name": "Zóna A",
+            "day": "2002-07-19",
+            "sort_order": 1,
+            "band_key": "band-zonaa",
+            "participation_status": "listed_in_official_band_archive"
+          },
+          {
+            "name": "Konflikt",
+            "day": "2002-07-19",
+            "sort_order": 2,
+            "band_key": "band-konflikt",
+            "participation_status": "listed_in_official_band_archive"
+          },
+          {
+            "name": "Aurora",
+            "day": "2002-07-19",
+            "sort_order": 3,
+            "band_key": "band-aurora",
+            "participation_status": "listed_in_official_band_archive"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-zonaa-punk-island-2002",
+        "role": "performer_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "known_lineup"
+        ]
+      },
+      {
+        "key": "source-konflikt-history-punk-island",
+        "role": "founder_band_history",
+        "supports": [
+          "festival_origin",
+          "total_lineup_size",
+          "attendance"
+        ]
+      },
+      {
+        "key": "source-muzikus-punk-island-origin",
+        "role": "festival_history_article",
+        "supports": [
+          "festival_origin",
+          "founder",
+          "inspiration",
+          "city"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Zóna A archiv dokládá 19. 7. 2002 v Dobrohošti Punk Island vol. 1 a jako spoluúčinkující uvádí Konflikt a Auroru. Historie Konfliktu uvádí 26 evropských kapel a 1300 návštěvníků. Jmenovitě jsou doloženy pouze tyto tři kapely; dalších 23 účinkujících se zatím nepodařilo identifikovat. Přesná část areálu / venue není doložena, proto venue_key zůstává null. Právní pořadatel není znám; Jury/Konflikt je uveden pouze jako zakladatelská iniciativa.",
+    "status": "pending"
+  }
+]
