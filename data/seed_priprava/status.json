@@ -6,8 +6,8 @@
     "bands": 238,
     "events": 83,
     "venues": 65,
-    "sources": 277,
-    "tours": 2
+    "sources": 291,
+    "tours": 3
   },
   "open_tasks": [
     {
@@ -273,6 +273,12 @@
       "type": "tour_network_research",
       "status": "doing",
       "description": "Prověřit a postupně založit eventy a turné z ověřených oznámení: SPS + The Fialky – God Save The Punk 2024; SPS – Punk & Film Turné 2025 (jarní a podzimní část, ověřit zda jde o jedno nebo dvě turné); SPS + Totální nasazení – POPRVÝ SPOLU TOUR 2024; Vision Days + Driák – Ať je na co vzpomínat Tour (od 27. 11. 2026); Vision Days + Totální nasazení – turné 2027. Zkontrolovat všechny zastávky proti indexu, doplnit chybějící eventy/venues/sources a propojit přes tour.json. Houba, Plexis a NVÚ: zatím nebylo nalezeno dostatečné doložení konkrétního společného turné; pokračovat v archivech a nevyvozovat turné z běžných koncertů."
+    },
+    {
+      "id": "HOUBA-OFFICIAL-ARCHIVE-RECURSIVE",
+      "type": "band_concert_archive_recursive_research",
+      "status": "doing",
+      "description": "Zpracovat oficiální web Houby: ročníkové koncertní archivy 1996–2027, detailní stránky akcí a související koncerty jednotlivých klubů. Priorita: kompletní zastávky Houba/Volant Tour a Houba/Punk Floid Tour 2024; osm jarních koncertů s Vision Days 2026; podzimní koncerty s Nežfaleš/Jet8/Driák 2026; dále starší koncerty 2019–2021 s The Fialky a dalšími. Deduplikovat eventy, doplnit line-upy, kapely, venue a source vazby; turné zakládat pouze při výslovném doložení."
     }
   ]
 }
