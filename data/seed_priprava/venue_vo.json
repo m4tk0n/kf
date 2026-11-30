@@ -296,8 +296,8 @@
     "country_code": "CZ",
     "city": "Třemošnice",
     "city_id": null,
-    "address": null,
-    "postal_code": null,
+    "address": "Internátní 365",
+    "postal_code": "538 43",
     "latitude": null,
     "longitude": null,
     "website": null,
@@ -331,9 +331,19 @@
           "country",
           "event_location"
         ]
+      },
+      {
+        "key": "source-najezd-punku-tremak-2026",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "event_location"
+        ]
       }
     ],
-    "notes": "Místo je uvedeno v oficiálním koncertním archivu Volantu pro rok 2026. Adresa, provozovatel a další identifikační údaje zatím nebyly nezávisle ověřeny; ponecháno null."
+    "notes": "Oficiální a archivní detaily akce uvádějí Kulturní dům, Internátní 365, 538 43 Třemošnice."
   },
   {
     "type": "venue",
