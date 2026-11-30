@@ -334,14 +334,51 @@
     "country_code": "CZ",
     "venue_name": "Modrá Vopice",
     "performers_announced": [
-      "Vision Days"
+      "Staré pušky",
+      "Punk Floid",
+      "Houba",
+      "P.U.M.",
+      "Volant",
+      "Vision Days",
+      "!V.V.Ú.",
+      "Muerti",
+      "Proti směru",
+      "Apple Juice",
+      "Sex Deviants",
+      "BEZ ŠANCE",
+      "Švindl",
+      "Zlomená 14",
+      "Přísun povolen",
+      "Ravachol",
+      "Cela pro Klárku",
+      "Unity",
+      "Primitivi"
     ],
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "stare-pusky",
+      "punk-floid",
+      "houba",
+      "pum",
+      "volant",
+      "vvu",
+      "muerti",
+      "proti-smeru",
+      "apple-juice",
+      "sex-deviants",
+      "bez-sance",
+      "svindl",
+      "zlomena-14",
+      "prisun-povolen",
+      "ravachol",
+      "cela-pro-klarku",
+      "unity",
+      "primitivi"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "full_lineup_from_event_report",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-darkzin-events",
+      "src-darkzin-event-ciro-2024"
     ],
     "status": "pending_verification"
   },
@@ -385,12 +422,14 @@
       "volant",
       "sticx"
     ],
-    "lineup_completeness": "lineup_from_official_co_performer_archive",
+    "lineup_completeness": "full_lineup_from_event_report",
     "sources": [
       "src-vision-days-darkzin-events",
-      "src-fialky-played-concerts-2025"
+      "src-fialky-played-concerts-2025",
+      "src-darkzin-event-napunk-2024"
     ],
-    "status": "pending_verification"
+    "status": "pending_verification",
+    "event_start_time": "20:00"
   },
   {
     "id": "vision-days-2024-05-11-lesnice",
@@ -402,14 +441,29 @@
     "country_code": "CZ",
     "venue_name": "kulturní dům Lesnice",
     "performers_announced": [
-      "Vision Days"
+      "SPS",
+      "NVÚ",
+      "Dukla Vozovna",
+      "Hejtman",
+      "Vision Days",
+      "Byt číslo 4",
+      "Zatrest",
+      "Zaseklý stroje"
     ],
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "sps",
+      "nvu",
+      "dukla-vozovna",
+      "hejtman",
+      "byt-cislo-4",
+      "zatrest",
+      "zasekly-stroje"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "full_lineup_from_event_report",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-darkzin-events",
+      "src-darkzin-event-fogo-2024"
     ],
     "status": "pending_verification"
   },
@@ -445,25 +499,34 @@
     "venue_name": "výletiště Mostiště",
     "performers_announced": [
       "SPS",
+      "The Fialky",
       "Nežfaleš",
       "Houba",
       "Vision Days",
       "Bermudskéj Kvádr",
-      "Blank Out"
+      "Blank Out",
+      "Myšlenkový pochod",
+      "Pozor Mamut"
     ],
     "band_ids": [
       "vision-days",
+      "sps",
+      "the-fialky",
       "nezfales",
       "houba",
-      "vision-days",
-      "bermudsky-kvadr"
+      "bermudsky-kvadr",
+      "blank-out",
+      "myslenkovy-pochod",
+      "pozor-mamut"
     ],
-    "lineup_completeness": "lineup_from_official_co_performer_archive",
+    "lineup_completeness": "full_lineup_from_event_report",
     "sources": [
       "src-vision-days-darkzin-events",
-      "src-fialky-played-concerts-2025"
+      "src-fialky-played-concerts-2025",
+      "src-darkzin-event-glady-2024"
     ],
-    "status": "pending_verification"
+    "status": "pending_verification",
+    "event_start_time": "12:00"
   },
   {
     "id": "vision-days-2024-06-14-benesov",
