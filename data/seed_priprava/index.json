@@ -1372,7 +1372,7 @@
     },
     "band-zadnejstres": {
       "type": "band",
-      "file": "band_st.json"
+      "file": "band_zs.json"
     },
     "band-aft": {
       "type": "band",
@@ -3309,6 +3309,42 @@
     "event-volant-2026-12-30-soukroma-akce-volant": {
       "type": "event",
       "file": "event_2026_vo.json"
+    },
+    "source-dukla-vozovna-official": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "source-dukla-vozovna-goout": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "source-zadnej-stres-punkcz": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "source-zadnej-stres-goout": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "source-najezd-punku-tremak-2026": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "source-mimo-volant-smsticket-2026": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "source-mimo-dobre-misto-2026": {
+      "type": "source",
+      "file": "source_vo.json"
+    },
+    "band-dukla-vozovna": {
+      "type": "band",
+      "file": "band_dv.json"
+    },
+    "band-mimo": {
+      "type": "band",
+      "file": "band_mimo.json"
     }
   }
 }
