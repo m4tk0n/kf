@@ -232,3 +232,13 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Připojeno 10 přesných shod na již existující profily: The Turbo AC's, PUNK FLOID, Sto zvířat, VOLANT, Totální Nasazení, Polemic, N.V.Ú., Exni!To, Apple Juice a Fast Food Orchestra. Ostatní identity zůstávají k ověření; žádné země ani nové profily nebyly domýšleny.
 - Přidán zdroj `src-mighty-sounds-lineup-2008`. Oficiální line-up dokládá oznámené účinkující a žánrové štítky, nikoli skutečné odehrání, časy ani pořadí vystoupení.
 - Další rekurze: ověřit CZ/SK původ a identitu nevyřešených kapel, propojit ty s existujícími profily a rozšířit koncertní historii prioritních CZ/SK kapel. Ostatní zahraniční interpreti zůstanou pouze účinkujícími festivalu. Vše pending, bez produkčního importu.
+
+
+## Pod Parou 2008 – kompletní dobový line-up a rozšíření katalogu (2026-11-30)
+- Ověřen celý seznam 48 ohlášených kapel z dobového článku Punk.cz z 24. 4. 2008. Přehled je uložen v `festivals/pod-parou-2008/lineup-48-punkcz.json`.
+- Festivalový event byl navázán na existující ID `punkfloid-2008-08-23-moravska-trebova-pod-parou` z archivu PUNK FLOID; nebylo vytvořeno nové event ID ani duplicitní festivalová akce.
+- Přesné shody byly napojeny na existující band profily. Po ověření původu byly do `bands.json` přidány nové CZ profily: HEEBIE JEEBIES (Hronov), SOUKROMEY POZEMEK (Příbram), MAD PIGS (Brno), IN PUBLIC ILL (Strašice), BELLA FICA (Ústí nad Labem) a zakázanÝovoce (Říčany). Každý profil má vlastní zdroj a vazbu na existující festivalový event ID.
+- Zdroje identity: oficiální historie Heebie Jeebies; dobový katalog Punk.cz pro Soukromey pozemek a Bella Fica; Bandzone profily Mad Pigs a In Public Ill; oficiální historie zakázanÝovoce. Nové zdroje jsou zapsány v `sources.json`.
+- Ostatní nepropojená jména (např. Tleskač, Werglův Pjos, Ska´N´Daal, Kulturní Zřízenost, Družba, Bojkot a další) zůstávají kandidáty k identifikaci. Země nejsou odvozovány z toho, že chybí v dobovém line-upu.
+- Zdroj dokládá ohlášení účasti, nikoli skutečné odehrání každé kapely. Všech 48 položek je proto vedeno jako `announced_in_contemporary_lineup` a celý výzkum zůstává pending. Produkce nebyla změněna.
+- Další rekurze: pro nově ověřené CZ kapely dohledat archivy koncertů a další sdílené akce; současně identifikovat dosud nerozpoznané položky festivalového programu a doplnit další relevantní CZ/SK kapely. Hloubka maximálně 10 hran.
