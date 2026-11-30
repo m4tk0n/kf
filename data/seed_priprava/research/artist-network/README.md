@@ -316,10 +316,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 
 
 ## SOUKROMEY POZEMEK – první desetice koncertních uzlů (30. 11. 2026)
-- Založen pracovní archiv `bands/soukromey-pozemek/events-2010-2024.json` s 10 samostatnými kandidátními uzly z let 2010–2024.
+- Založen pracovní archiv `bands/soukromey-pozemek/events-2010-2024.json` s přesně 10 samostatnými kandidátními uzly z let 2010–2024.
 - Zdroje zahrnují dobové oznámení Punc Punk Open Air Festivalu, koncertní archivy MHD, The Fialky a Bandzone, archiv Moskyta na Plzeňské hudbě a retrospektivní program Města Březnice.
 - Nově doplněné profily kapel: V3SKA (Stod, ska s prvky reggae a punku), Košutka Hills (Plzeň, punk rock) a Punkus Humbertos (Hořovice, punk). Všechny mají přímý profilový zdroj.
 - Nová pracovní místa: Moskyto (Domažlice), Druhý Patro (Libochovice) a Staré kluziště (Březnice). Adresy zůstávají prázdné, pokud je použitý zdroj nedokládá. Existující Křemelka, Modrá Vopice a Hospoda Pod Kopcem jsou znovu použity pod stávajícími ID.
-- Dvě položky Bandzone z 15. 1. 2011 pro stejnou akci byly sloučeny do jednoho kandidátního uzlu. U 4. 11. 2011 je zachován rozpor v line-upu mezi Bandzone a Plzeňskou hudbou.
+- Dvě položky Bandzone z 15. 1. 2011 pro stejnou akci byly sloučeny do jednoho kandidátního uzlu. Koncert 4. 11. 2011 v Club Jam zůstává mimo tuto desítku jako otevřená stopa, protože Bandzone a Plzeňská hudba uvádějí rozdílný line-up.
 - Kontrola proti známým event vazbám v profilech kapel neodhalila shodu ID; úplná kontrola centrálního `events.json` a následné sloučení proto zůstávají otevřené. Všechny eventy jsou `pending_dedup`; zatím nejsou přidány do centrálního event katalogu.
 - Produkční databáze nebyla změněna.
