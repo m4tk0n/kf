@@ -137,11 +137,11 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008; rozšiřování do koncertní historie českých a slovenských prioritních kapel.
-- **Poslední dokončená jednotka:** Punk Island vol. 7 (18.–19. 7. 2008) uložen jako event se 38 unikátními účinkujícími; všech 38 band key má platný záznam v indexu. Přidány čtyři zdroje, 23 nových kapelních entit a obnoveny původní záznamy ve skupinových JSON souborech.
-- **Ověření:** `event_pu.json` obsahuje 38 kapel; index neobsahuje chybějící odkazy na kapely ani zdroje. Přesný fyzický areál zůstává neověřen.
-- **Další úloha:** ověřit úplné profily nových slovenských účinkujících z ročníku 2008; začít Hasiaci Prístroj (web, Facebook, město, země, žánr, telefon/e-mail, logo a další profily). Poté pokračovat ročníky 2002–2005.
-- **Zdroje pro ročník 2008:** `https://punkgen.sk/koncerty.php?year=2008`, `https://www.last.fm/festival/658298%2BPunk%2BIsland%2Bvol.7%2B%282008%29/lineup`, `https://thefialky.cz/koncerty-2000-2015/`, `https://www.muzikus.cz/muzikontakt-kategorie/festivaly-rock-pop-6-1-8/?dir=ASC&l=&off=2160&old=1&ord=1`.
+- **Aktivní větev:** ověřování úplných profilů slovenských kapel z Punk Island vol. 7 (2008).
+- **Poslední dokončená jednotka:** Hasiaci Prístroj – Banská Bystrica, SK; punk-rock'n'roll; vznik 1990; Bandzone profil a přímý odkaz na logo; starý web dohledán, ale nedostupný. Sedm zdrojů uloženo. Telefon, e-mail a Facebook nebyly ověřeny a zůstávají null.
+- **Aktivní entita:** HT / Hoten Toten – ověřit identitu, město Žilina, oficiální web a sociální profily, žánr, rok vzniku, kontakty a logo.
+- **Aktivní dotaz:** `HT Hoten Toten Žilina punk official website Facebook contact phone logo`.
+- **Další krok:** po ověření HT uložit band profil, source records a index; poté pokračovat dalšími slovenskými kapelami line-upu 2008.
 - **Produkční import:** zakázán.
 
 
