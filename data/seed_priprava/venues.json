@@ -4141,12 +4141,15 @@
     "coordinates": null,
     "source_ids": [
       "src-punkfloid-archive-2001",
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2003"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2001-04-13-sumperk-cernobyl",
-      "punkfloid-2002-12-07-sumperk-cernobyl"
+      "punkfloid-2002-12-07-sumperk-cernobyl",
+      "punkfloid-2003-04-12-sumperk-cernobyl",
+      "punkfloid-2003-06-07-sumperk-cernobyl"
     ],
     "status": "pending",
     "gps": null,
@@ -4373,11 +4376,13 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2004"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2002-04-27-zabreh-zed"
+      "punkfloid-2002-04-27-zabreh-zed",
+      "punkfloid-2004-01-10-zabreh-zed"
     ],
     "status": "pending",
     "gps": null,
@@ -4392,11 +4397,13 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2003"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2002-05-03-moravska-trebova-zappa"
+      "punkfloid-2002-05-03-moravska-trebova-zappa",
+      "punkfloid-2003-02-15-moravska-trebova-zappa"
     ],
     "status": "pending",
     "gps": null,
@@ -4411,11 +4418,15 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2003",
+      "src-punkfloid-archive-2004"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2002-05-05-sumperk-majales"
+      "punkfloid-2002-05-05-sumperk-majales",
+      "punkfloid-2003-05-04-sumperk-majales",
+      "punkfloid-2004-05-26-sumperk-majales"
     ],
     "status": "pending",
     "gps": null,
@@ -4430,12 +4441,14 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2003"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2002-05-11-helvikovice-statek-u-krtka",
-      "punkfloid-2002-08-31-helvikovice-statek-u-krtka"
+      "punkfloid-2002-08-31-helvikovice-statek-u-krtka",
+      "punkfloid-2003-03-29-helvikovice-statek-u-krtka"
     ],
     "status": "pending",
     "gps": null,
@@ -4564,11 +4577,13 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2004"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2002-09-27-pardubice-ponorka"
+      "punkfloid-2002-09-27-pardubice-ponorka",
+      "punkfloid-2004-06-30-pardubice-ponorka"
     ],
     "status": "pending",
     "gps": null,
@@ -4621,11 +4636,13 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-punkfloid-archive-2002"
+      "src-punkfloid-archive-2002",
+      "src-punkfloid-archive-2003"
     ],
     "verification": "historical_event_archive_only",
     "event_ids": [
-      "punkfloid-2002-11-09-zabreh-rc-zed"
+      "punkfloid-2002-11-09-zabreh-rc-zed",
+      "punkfloid-2003-04-26-zabreh-rc-zed"
     ],
     "status": "pending",
     "gps": null,
@@ -4664,6 +4681,528 @@
     "verification": "historical_event_archive_only",
     "event_ids": [
       "punkfloid-2002-12-14-zabreh-kdwc"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "vagon-havlickuv-brod-historical",
+    "name": "Vagon",
+    "city": "Havlíčkův Brod",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003",
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-03-01-havlickuv-brod-vagon",
+      "punkfloid-2004-05-29-havlickuv-brod-vagon"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "intergalakticky-slet-hasicu-jetrichovice-u-broumova-historical",
+    "name": "Intergalaktický slet hasičů",
+    "city": "Jetřichovice u Broumova",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-03-22-jetrichovice-u-broumova-intergalakticky-slet-hasicu"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "rafanda-zabreh-historical",
+    "name": "Rafanda",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003",
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-05-10-zabreh-rafanda",
+      "punkfloid-2003-11-29-zabreh-rafanda",
+      "punkfloid-2003-12-20-zabreh-rafanda",
+      "punkfloid-2004-02-14-zabreh-rafanda",
+      "punkfloid-2004-03-20-zabreh-rafanda"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "vitani-leta-zabreh-historical",
+    "name": "Vítání léta",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003",
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-06-28-zabreh-vitani-leta",
+      "punkfloid-2004-06-19-zabreh-vitani-leta"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "statek-u-krtka-helvikovice-u-zamberka-historical",
+    "name": "Statek u Krtka",
+    "city": "Helvíkovice u Žamberka",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-07-26-helvikovice-u-zamberka-statek-u-krtka"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "rafanda-rafa-fest-zabreh-historical",
+    "name": "Rafanda – Rafa Fest",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-09-27-zabreh-rafanda-rafa-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "svatba-jaryna-lestina-historical",
+    "name": "svatba Jaryna",
+    "city": "Leština",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2003"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2003-10-11-lestina-svatba-jaryna"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "vagon-praha-historical",
+    "name": "Vagon",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-03-10-praha-vagon"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "jakina-pub-osek-u-duchcova-historical",
+    "name": "Jakina Pub",
+    "city": "Osek u Duchcova",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-05-14-osek-u-duchcova-jakina-pub"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "u-krtka-helvikovice-u-zamberka-historical",
+    "name": "U Krtka",
+    "city": "Helvíkovice u Žamberka",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-05-21-helvikovice-u-zamberka-u-krtka"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "rafafest-zabreh-historical",
+    "name": "Rafafest",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-05-22-zabreh-rafafest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "suplik-prerov-historical",
+    "name": "Šuplík",
+    "city": "Přerov",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-05-28-prerov-suplik"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "s-klub-olomouc-historical",
+    "name": "S-klub",
+    "city": "Olomouc",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-06-12-olomouc-s-klub"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "7-a-1-2-fest-zabreh-historical",
+    "name": "7 a 1/2 fest",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-06-26-zabreh-7-a-1-2-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "underground-fest-martin-historical",
+    "name": "Underground fest",
+    "city": "Martin",
+    "country_code": "SK",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-07-10-martin-underground-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "na-myslivne-prusanky-u-hodonina-historical",
+    "name": "Na myslivně",
+    "city": "Prušánky u Hodonína",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-07-16-prusanky-u-hodonina-na-myslivne"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "sandrik-punkovy-pogec-c-5-vsetin-historical",
+    "name": "Sandrik – Punkový pogec č. 5",
+    "city": "Vsetín",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-07-24-vsetin-sandrik-punkovy-pogec-c-5"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "areal-pod-skalou-vy-kravy-fest-rebiz-historical",
+    "name": "Areál pod skalou – Vy krávy fest",
+    "city": "Řebíz",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-07-31-rebiz-areal-pod-skalou-vy-kravy-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "fest-pod-parou-moravska-trebova-historical",
+    "name": "Fest Pod Parou",
+    "city": "Moravská Třebová",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-08-20-moravska-trebova-fest-pod-parou"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "krusovicky-sklipek-kladno-historical",
+    "name": "Krušovický sklípek",
+    "city": "Kladno",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-08-21-kladno-krusovicky-sklipek"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "rock-na-valniku-slany-historical",
+    "name": "Rock na Valníku",
+    "city": "Slaný",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-08-27-slany-rock-na-valniku"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "modra-vopice-boneflyer-punk-fest-no-ii-praha-historical",
+    "name": "Modrá Vopice – Boneflyer Punk Fest No.II",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-09-25-praha-modra-vopice-boneflyer-punk-fest-no-ii"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "bozkov-pod-kopcem-plzen-historical",
+    "name": "Božkov pod Kopcem",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-10-23-plzen-bozkov-pod-kopcem"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "klub-ve-zdi-zabreh-historical",
+    "name": "Klub Ve Zdi",
+    "city": "Zábřeh",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-10-29-zabreh-klub-ve-zdi"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "rc-aqualung-ex-jam-club-opava-historical",
+    "name": "RC Aqualung (ex Jam club)",
+    "city": "Opava",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-10-30-opava-rc-aqualung-ex-jam-club"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "ponorka-dusickova-party-pardubice-historical",
+    "name": "Ponorka – Dušičková párty",
+    "city": "Pardubice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-11-05-pardubice-ponorka-dusickova-party"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "vagon-punkovy-rej-c-3-havlickuv-brod-historical",
+    "name": "Vagon – Punkový rej č. 3",
+    "city": "Havlíčkův Brod",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkfloid-archive-2004"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "punkfloid-2004-12-11-havlickuv-brod-vagon-punkovy-rej-c-3"
     ],
     "status": "pending",
     "gps": null,
