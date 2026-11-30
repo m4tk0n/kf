@@ -70,11 +70,11 @@
     "name": "2 Koła",
     "city": "Varšava",
     "country_code": "PL",
-    "address": null,
+    "address": "Tunelowa 2b, 01-221 Warszawa, Polsko",
     "source_ids": [
-      "src-fialky-played-concerts-2025"
+      "src-2kola-goout"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "druid-ruda-slaska",
@@ -287,15 +287,16 @@
     "notes": "Vyhledávání názvu + Eggenthal nenašlo jednoznačně odpovídající provozovnu. Výsledný Schützenhütte v Eggenthal nelze bez potvrzení ztotožnit s Underground Club z archivu The Fialky."
   },
   {
-    "id": "wunsiedel-wunsiedel",
-    "name": "Wunsiedel",
+    "id": "festplatz-burgermuhlweiher-wunsiedel",
+    "name": "Festplatz Burgermühlweiher (Wunstock Festival)",
     "city": "Wunsiedel",
     "country_code": "DE",
-    "address": null,
+    "address": "Festplatz Burgermühlweiher, 95632 Wunsiedel, Německo",
     "source_ids": [
-      "src-fialky-played-concerts-2025"
+      "src-wunstock-miz",
+      "src-wunstock-site"
     ],
-    "status": "pending_address_verification"
+    "status": "festival_ground_location_verified_town_level"
   },
   {
     "id": "rock-cafe-praha",
