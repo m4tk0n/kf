@@ -58,8 +58,9 @@
 
 .race-event {
     display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
+    gap: 2px;
     padding: 8px 10px;
     border-left: 4px solid #e53935;
     border-radius: 3px;
@@ -70,9 +71,7 @@
 .race-event-medaile { border-left-color: #d6a400; }
 
 .race-event-dates {
-    flex: 0 0 82px;
     font-weight: bold;
-    white-space: nowrap;
 }
 
 .race-event-details {
