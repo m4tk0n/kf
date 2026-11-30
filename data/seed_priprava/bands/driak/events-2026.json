@@ -183,13 +183,27 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-driak-venue-egrefest",
-      "src-driak-event-egerfest"
+      "src-driak-event-egerfest",
+      "src-driak-price-egerfest-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.darkzin.cz/archiv-probehlych-akci/eger-fest-2026/",
     "phone": null,
-    "event_start_time": "12:00"
+    "event_start_time": "12:00",
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 350,
+          "note": "předprodej"
+        },
+        {
+          "amount": 400,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-05-22-kamyk-nad-vltavou-areal-zelesa",
@@ -225,13 +239,23 @@
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-event-zelesa"
+      "src-driak-event-zelesa",
+      "src-driak-price-zelesa-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/zelesa-fest-2026/",
     "phone": null,
-    "event_start_time": "17:00"
+    "event_start_time": "17:00",
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 550,
+          "note": null
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-05-22-praha-ledarny-branik",
@@ -448,7 +472,8 @@
     "lineup_completeness": "complete_announced_lineup",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-event-barvy-leta"
+      "src-driak-event-barvy-leta",
+      "src-driak-price-barvy-leta-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
@@ -468,7 +493,16 @@
         "start_time": "22:00",
         "end_time": "22:50"
       }
-    ]
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 1000,
+          "note": "předprodej – dvoudenní vstup"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-07-10-hlucin-hlucinska-sterkovna",
@@ -497,12 +531,22 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-driak-venue-sterkovna",
-      "src-driak-event-stare-pusky"
+      "src-driak-event-stare-pusky",
+      "src-driak-price-stare-pusky-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://www.sak-hlucin.cz/cs/stare-pusky-festival-2026/a-1630/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 900,
+          "note": "1. vlna předprodeje"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-07-18-vlctejn-koncertni-areal-vlctejn",
@@ -531,13 +575,27 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-driak-venue-vlctejn",
-      "src-driak-event-prasofest"
+      "src-driak-event-prasofest",
+      "src-driak-price-prasofest-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/prasofest-2026-c-13-/",
     "phone": null,
-    "event_start_time": "12:00"
+    "event_start_time": "12:00",
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 600,
+          "note": "předprodej"
+        },
+        {
+          "amount": 700,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-07-24-police-nad-metuji-hospudka-u-pavla",
@@ -575,7 +633,8 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-driak-venue-upavla",
-      "src-driak-event-bezsance"
+      "src-driak-event-bezsance",
+      "src-driak-price-bezsance-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
@@ -588,7 +647,20 @@
         "date": "2026-07-24",
         "start_time": "18:35"
       }
-    ]
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 555,
+          "note": "1. vlna předprodeje do 24.12.2025"
+        },
+        {
+          "amount": 666,
+          "note": "poslední vlna předprodeje"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-07-25-strakonice-hospudka-ostrov-na-podskali",
@@ -729,12 +801,26 @@
     "lineup_completeness": "lineup_not_yet_verified",
     "sources": [
       "src-driak-darkzin-archive",
-      "src-driak-venue-nahorach"
+      "src-driak-venue-nahorach",
+      "src-driak-price-hory-open-air-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": null,
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 300,
+          "note": "předprodej"
+        },
+        {
+          "amount": 400,
+          "note": "na místě"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-08-27-opatovce-kemping-rybniky-opatovce",
@@ -790,12 +876,22 @@
     "sources": [
       "src-driak-darkzin-archive",
       "src-driak-venue-opatovce",
-      "src-driak-event-punkaci-detom"
+      "src-driak-event-punkaci-detom",
+      "src-driak-price-punkaci-detom-2026"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
     "url": "https://kdykam.com/cs/event/90032/",
-    "phone": null
+    "phone": null,
+    "price": {
+      "currency": "EUR",
+      "tiers": [
+        {
+          "amount": 70,
+          "note": "předprodej"
+        }
+      ]
+    }
   },
   {
     "id": "driak-2026-09-04-litomerice-baronka",
