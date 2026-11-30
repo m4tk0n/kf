@@ -1,7 +1,7 @@
 {
   "band_id": "my-o-vlkoch",
   "band_name": "MY O VLKOCH",
-  "scope": "5 koncertních uzlů z koncertního archivu PUNKGEN 2026",
+  "scope": "9 koncertních uzlů z koncertního archivu PUNKGEN 2026; jedna listopadová akce je sdílená s větví Dimenzia X",
   "checked_on": "2026-11-30",
   "status": "pending",
   "events": [
@@ -142,6 +142,120 @@
         "src-punkgen-2026-archive"
       ],
       "notes": "PUNKGEN uvádí 11. 9. 2026 v 17:00 na Chatě Hrešná pět názvů. FÄT a Causa Motiva jsou ponechány v line-upu; pro FÄT nebyla potvrzena identita proti existujícímu profilu FAT."
+    },
+    {
+      "id": "my-o-vlkoch-2026-04-18-brno-sibir",
+      "date": "2026-04-18",
+      "date_end": "2026-04-18",
+      "name": "Koncert v Sibiři",
+      "city": "Brno",
+      "country_code": "CZ",
+      "venue_name": "Sibiř",
+      "venue_id": "sibiř-brno",
+      "performers_announced": [
+        "MY O VLKOCH",
+        "INTERPUNKCE",
+        "KOMPLEX VINY",
+        "ROZRUCH",
+        "KURARE"
+      ],
+      "lineup_completeness": "full_announced_lineup",
+      "event_status": "performed_reported",
+      "verification": "community_concert_archive",
+      "sources": [
+        "src-punkgen-2026-archive"
+      ],
+      "notes": "PUNKGEN uvádí 18. 4. 2026 v 18:30 v klubu Sibiř My o Vlkoch, Interpunkce, Komplex Viny, Rozruch a Kuraře.",
+      "band_ids": [
+        "my-o-vlkoch",
+        "interpunkce",
+        "komplex-viny",
+        "rozruch",
+        "kurare"
+      ]
+    },
+    {
+      "id": "my-o-vlkoch-2026-05-01-kosice-collosseum",
+      "date": "2026-05-01",
+      "date_end": "2026-05-01",
+      "name": "Koncert v Collosseu",
+      "city": "Košice",
+      "country_code": "SK",
+      "venue_name": "Collosseum",
+      "venue_id": "collosseum-kosice",
+      "performers_announced": [
+        "INNOXIA CORPORA",
+        "ANTISOCIAL SKILLS",
+        "MY O VLKOCH"
+      ],
+      "lineup_completeness": "full_announced_lineup",
+      "event_status": "performed_reported",
+      "verification": "community_concert_archive",
+      "sources": [
+        "src-punkgen-2026-archive"
+      ],
+      "notes": "PUNKGEN uvádí 1. 5. 2026 v Collosseu Innoxia Corpora, Antisocial Skills a My o Vlkoch.",
+      "band_ids": [
+        "innoxia-corpora",
+        "antisocial-skills",
+        "my-o-vlkoch"
+      ]
+    },
+    {
+      "id": "my-o-vlkoch-2026-10-30-snina-fiesta",
+      "date": "2026-10-30",
+      "date_end": "2026-10-30",
+      "name": "Koncert vo Fiestě",
+      "city": "Snina",
+      "country_code": "SK",
+      "venue_name": "Fiesta",
+      "venue_id": "fiesta-snina",
+      "performers_announced": [
+        "DECIS",
+        "PIVNICA",
+        "MY O VLKOCH",
+        "NIC ŚMIESZNEHO"
+      ],
+      "lineup_completeness": "full_announced_lineup",
+      "event_status": "performed_reported",
+      "verification": "community_concert_archive",
+      "sources": [
+        "src-punkgen-2026-archive"
+      ],
+      "notes": "PUNKGEN uvádí 30. 10. 2026 ve Fiestě ve Snině Decis, Pivnicu, My o Vlkoch a polskou kapelu Nic Śmiesznego. Poslední název zůstává bez katalogového ID.",
+      "band_ids": [
+        "decis",
+        "pivnica",
+        "my-o-vlkoch"
+      ]
+    },
+    {
+      "id": "dimenzia-x-2026-11-07-kosice-collosseum",
+      "date": "2026-11-07",
+      "date_end": "2026-11-07",
+      "name": "Benefit pre VLKa",
+      "city": "Košice",
+      "country_code": "SK",
+      "venue_name": "Collosseum",
+      "venue_id": "collosseum-kosice",
+      "performers_announced": [
+        "CAUSA MOTIVA",
+        "MY O VLKOCH",
+        "DIMENZIA X"
+      ],
+      "lineup_completeness": "full_announced_lineup",
+      "event_status": "performed_reported",
+      "verification": "community_concert_archive_and_event_listing",
+      "sources": [
+        "src-punkgen-2026-archive",
+        "src-benefit-vlka-2026"
+      ],
+      "notes": "Sdílený event již existuje ve větvi DIMENZIA X; používá se stejné ID, nevytváří se druhá akce. PUNKGEN uvádí 7. 11. 2026 v 18:00 v Collosseu Causa Motiva, My o Vlkoch a Dimenziu X.",
+      "band_ids": [
+        "causa-motiva",
+        "my-o-vlkoch",
+        "dimenzia-x"
+      ]
     }
   ],
   "limitations": [
