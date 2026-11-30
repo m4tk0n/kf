@@ -408,3 +408,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - U Vinobraní Litoměřice byl oddělen program klubu Baronka od programu Tržnice F. Holzmanna; Riot Chaos má na Baronku doložený slot 20:15. U Pěkně Slanej festu zůstává lineup neúplný, protože pořadatel uvádí jen výběr účinkujících.
 - Přidáno místo Hospoda U Konvalinků v České Skalici s adresou z oficiálního městského kalendáře; existující Plochá dráha Slaný, Baronka Litoměřice a Hudební klub Ponorka Litvínov byly znovu použity.
 - Všechny nové uzly zůstávají pending. Neimportovat do produkce; dále ověřovat skutečné odehrání a pokračovat přes nově nalezené české/slovenské prioritní kapely.
+
+
+## Stav po automatickém pokračování větve Fosgen – 30. 11. 2026
+- Výzkum rozšířen přes Fosgen/F.O.S.GEN. do dalších prioritních kapel Antistress, INTERPUNKCE, Riot Chaos, Fogi & S. P., Nátěrová Hmota a The Peacemakers.
+- V sedmi samostatných kapelních archivech je nyní 27 záznamů vazeb Band–Event; po deduplikaci podle event ID jde o 24 unikátních akcí. Sdílené akce (např. SPOTS – 30 let, Pěkně Slanej fest a Temča slaví 50!) mají jedno event ID a více kapelních vazeb.
+- Pracovní katalogy po této dávce: 859 kapel, 706 míst a 926 zdrojů. Všechny nové entity a vazby zůstávají pending.
+- Automatická kontrola sedmi archivů: žádné chybějící `band_id`, `venue_id` ani `source_id`; zpětné vazby Band–Event a Band–Source jsou doplněny; žádné duplicitní stabilní ID kapel nebo míst nebylo nalezeno.
+- Produkční databáze, produkční SQL seed ani centrální event katalog nebyly měněny. Další fronta: úplnější koncertní archivy Interpunkce, Antistress, Riot Chaos a Nátěrové Hmota; následně nové prioritní kapely z line-upů jejich akcí. Hloubka výzkumu zůstává omezena na 10 hran od výchozí kapely Fosgen.
