@@ -2,7 +2,7 @@
   "scope": "Dohledané koncerty a festivaly 2026 pro existující CZ/SK kapely; pracovní průchod se dvěma hranami Band–Event–Venue.",
   "checked_on": "2026-11-30",
   "status": "pending_verification",
-  "edge_depth": 2,
+  "edge_depth": 4,
   "events": [
     {
       "id": "totalni-fialky-nezfales-2026-03-14-bratislava-mmc",
@@ -2491,6 +2491,95 @@
         }
       ],
       "notes": "Kompletní sedmipoložkový line-up je doložen. TicketLIVE a Openrock se rozcházejí v časech prostředních tří kapel (Punkreas, Konflikt, !V.V.Ú.); tyto časy proto nejsou převzaty. The Trousers zůstává textovým zahraničním účinkujícím."
+    },
+    {
+      "id": "hopes-2026-01-24-plzen-divadlo-pod-lampou",
+      "date": "2026-01-24",
+      "name": "Boost / Curselife / Hopes / Thotal",
+      "city": "Plzeň",
+      "country_code": "CZ",
+      "venue_name": "Divadlo pod lampou",
+      "venue_id": "divadlo-pod-lampou-plzen",
+      "band_ids": [
+        "boost",
+        "curselife",
+        "hopes",
+        "thotal"
+      ],
+      "performers_announced": [
+        "Boost",
+        "Curselife",
+        "Hopes",
+        "Thotal"
+      ],
+      "event_status": "performed_reported",
+      "verification": "venue_program_archive_and_event_listing",
+      "sources": [
+        "src-hopes-boost-thotal-2026"
+      ],
+      "time_start": "20:00",
+      "notes": "Program místa uvádí všechny čtyři účinkující, začátek ve 20:00 a vstupné 250/300 Kč."
+    },
+    {
+      "id": "hopes-2026-02-27-ceske-budejovice-mc-fabrika",
+      "date": "2026-02-27",
+      "name": "Hopes / Krang / YI / Last Encounter",
+      "city": "České Budějovice",
+      "country_code": "CZ",
+      "venue_name": "MC Fabrika",
+      "venue_id": "mc-fabrika-ceske-budejovice",
+      "band_ids": [
+        "hopes",
+        "krang",
+        "yi",
+        "last-encounter"
+      ],
+      "performers_announced": [
+        "Hopes",
+        "Krang",
+        "YI",
+        "Last Encounter"
+      ],
+      "event_status": "performed_reported",
+      "verification": "event_calendar_and_performer_history",
+      "sources": [
+        "src-hopes-krang-yi-last-encounter-2026",
+        "src-last-encounter-goout-profile"
+      ],
+      "notes": "Klubovník uvádí datum 27. 2. a sestavu; GoOut u Last Encounter potvrzuje společné vystoupení s Hopes, Krang a YI v Českých Budějovicích v roce 2026. Čas není doložen."
+    },
+    {
+      "id": "hopes-2026-02-28-brno-kabinet-muz",
+      "date": "2026-02-28",
+      "name": "Hopes / Krang / Hyacinth / Incriminate / Kölmo / YI",
+      "city": "Brno",
+      "country_code": "CZ",
+      "venue_name": "Kabinet Múz",
+      "venue_id": "kabinet-muz-brno",
+      "band_ids": [
+        "hopes",
+        "krang",
+        "hyacinth",
+        "incriminate",
+        "kolmo",
+        "yi"
+      ],
+      "performers_announced": [
+        "Hopes",
+        "Krang",
+        "Hyacinth",
+        "Incriminate",
+        "Kölmo",
+        "YI"
+      ],
+      "event_status": "performed_reported",
+      "verification": "post_event_review_and_event_archive",
+      "sources": [
+        "src-hopes-krang-kabinet-fullmoon-2026",
+        "src-hopes-krang-kabinet-darkzin-2026"
+      ],
+      "time_start": "19:00",
+      "notes": "FullMoon zveřejnil report po akci a potvrzuje šest kapel; Darkzin uvádí datum, místo a začátek. Zápis INCIRIMANTE v jednom přehledu je normalizován na ověřený název INCRIMINATE."
     }
   ],
   "limitations": [
@@ -2502,6 +2591,7 @@
     "Třetí dávka rozšiřuje rok 2026 o další koncertní uzly z kalendáře PUNKGEN; záznamy bez samostatného reportu zůstávají pouze ohlášené.",
     "Čtvrtý průchod doplňuje samostatné koncerty Jakofakt?, Zelesa fest 2026, Punk Fest Chrudim VI a 40 LET ZEMĚŽLUČ. Nově nalezené kapely, které zatím mají pouze doklad v line-upu, jsou vedeny jako unclassified bez domyšlené země a žánru.",
     "Pátý průchod rozšiřuje větev Zeměžluč přes doložené akce 2026 a festivalové programy. Zahraniční interpreti zůstávají textovými účinkujícími, pokud již nemají odpovídající katalogový profil; nové CZ kapely doložené pouze line-upem zůstávají bez odvozené země a žánru.",
-    "Šestý průchod rozšiřuje rok 2026 o další CZ/SK punkové koncerty a festivaly, včetně nadcházejícího Cestujícího Punk Islandu. U eventů s rozpornými časy mezi zdroji jsou nejednoznačné časy záměrně ponechány prázdné."
+    "Šestý průchod rozšiřuje rok 2026 o další CZ/SK punkové koncerty a festivaly, včetně nadcházejícího Cestujícího Punk Islandu. U eventů s rozpornými časy mezi zdroji jsou nejednoznačné časy záměrně ponechány prázdné.",
+    "Větev Hopes byla rozšířena o tři ověřené koncerty 2026. Kompletní archiv Hopes za roky 2020–2025 a další úrovně nově nalezených CZ/SK kapel zůstávají k průzkumu."
   ]
 }
