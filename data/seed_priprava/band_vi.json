@@ -4,21 +4,118 @@
     "key": "band-visiondays",
     "name": "Vision Days",
     "country": "CZ",
-    "genres": [],
-    "classification": "unclassified",
+    "genres": [
+      "ska punk"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
       {
-        "key": "source-punkgen-2007-program",
-        "role": "festival_lineup",
+        "key": "source-visiondays-official-site",
+        "role": "official_band_website",
         "supports": [
           "name",
-          "festival_participation",
-          "performance_day",
-          "performance_time"
+          "website",
+          "facebook_url",
+          "logo_url",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-visiondays-contact",
+        "role": "official_contact_page",
+        "supports": [
+          "phone",
+          "phones",
+          "email"
+        ]
+      },
+      {
+        "key": "source-visiondays-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "phone",
+          "email",
+          "members",
+          "bandzone_url",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-visiondays-youtube",
+        "role": "official_video_channel",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "website",
+          "instagram_url",
+          "phone",
+          "email"
+        ]
+      },
+      {
+        "key": "source-visiondays-darkzin",
+        "role": "band_database",
+        "supports": [
+          "country",
+          "city",
+          "genre",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-visiondays-plzenskahudba",
+        "role": "band_profile_and_concert_archive",
+        "supports": [
+          "city",
+          "genre",
+          "website"
         ]
       }
     ],
-    "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 6; profil čeká na samostatné ověření.",
-    "status": "pending"
+    "notes": "Původ, rok vzniku a žánr ověřeny nezávislými profily; město Brněnec potvrzuje oficiální YouTube kanál a další hudební profily. Facebook odkaz je převzat z oficiálního webu, samotný Facebook blokoval přístup. Logo je přímý PNG soubor z oficiální domény.",
+    "status": "pending",
+    "name_normalized": "visiondays",
+    "country_code": "CZ",
+    "city": "Brněnec",
+    "city_id": null,
+    "genre": "ska punk",
+    "genre_id": null,
+    "description": "Česká ska-punková kapela z Brněnce, založená v roce 1990. Dříve vystupovala také pod názvem WA:D.",
+    "formed": 1990,
+    "aliases": [
+      "WA:D"
+    ],
+    "website": "https://www.visiondays.cz/",
+    "website_domain": "visiondays.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": 1795996800,
+    "facebook_url": "https://www.facebook.com/pages/VISION-DAYS/100301725398",
+    "facebook_verification_status": "linked_from_official_website",
+    "facebook_verified_at": 1795996800,
+    "bandzone_url": "https://bandzone.cz/visiondays",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": 1795996800,
+    "instagram_url": "https://www.instagram.com/visiondays/",
+    "youtube_url": "https://www.youtube.com/@VisionDaysOfficial",
+    "logo_url": "https://www.visiondays.cz/res/logoVD_new2.png",
+    "phone": "+420 772 721 347",
+    "phones": [
+      {
+        "number": "+420 772 721 347",
+        "label": "booking / koncerty"
+      },
+      {
+        "number": "+420 604 579 351",
+        "label": "další kontakt uvedený na oficiálním webu"
+      }
+    ],
+    "email": "vision.days@email.cz",
+    "members": [],
+    "confidence": 0.99,
+    "matched_band_id": null
   }
 ]
