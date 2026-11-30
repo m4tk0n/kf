@@ -116,7 +116,7 @@
     ],
     "genre": "punk rock / 77 punk",
     "genre_id": null,
-    "description": "Pražská punkrocková kapela založená 2. 2. 2000. Sama se označuje jako punk 77; mezi uváděné vlivy patří Ramones, Vibrators, Cock Sparrer, Adicts, 999, Sex Pistols, The Clash a Rancid. Na podzim 2026 absolvovala společné klubové turné God Save The Punk II se SPS.",
+    "description": "Pražská punkrocková kapela založená 2. 2. 2000. Sama se označuje jako punk 77; mezi uváděné vlivy patří Ramones, Vibrators, Cock Sparrer, Adicts, 999, Sex Pistols, The Clash a Rancid. Koncertní archiv 2018–2026 je rozpracován do samostatných eventů a vazeb na kapely, festivaly a místa.",
     "website": "https://thefialky.cz/",
     "website_domain": "thefialky.cz",
     "website_verification_status": "verified",
@@ -263,9 +263,21 @@
           "Totální nasazení",
           "Nežfaleš"
         ]
+      },
+      {
+        "key": "source-thefialky-concert-archive-2018-2025",
+        "role": "official_concert_archive",
+        "supports": [
+          "concert_history_2018_2025",
+          "event_participation",
+          "dates",
+          "venue_references",
+          "lineups",
+          "performance_times_where_stated"
+        ]
       }
     ],
-    "notes": "Oficiální web stanovuje založení na 2. 2. 2000 a uvádí současné členy i historii jejich působení. Telefon je zveřejněn jako booking kontakt Kečupa; obecný a booking e-mail je band@thefialky.cz. 2026 turné má 12 zastávek, ale koncerty zde slouží pouze jako doklad vazby kapely na místa; 12 samostatných event záznamů zastávek bylo založeno v event_2026_sp.json a propojeno s centrálním tour.json. Jarní PUNKROCK ON THE ROAD 2026 je nyní vedeno jako samostatné turné s 11 zastávkami.",
+    "notes": "Oficiální web stanovuje založení na 2. 2. 2000 a uvádí současné členy i historii jejich působení. Telefon je zveřejněn jako booking kontakt Kečupa; obecný a booking e-mail je band@thefialky.cz. 2026 turné má 12 zastávek, ale koncerty zde slouží pouze jako doklad vazby kapely na místa; 12 samostatných event záznamů zastávek bylo založeno v event_2026_sp.json a propojeno s centrálním tour.json. Jarní PUNKROCK ON THE ROAD 2026 je nyní vedeno jako samostatné turné s 11 zastávkami. Oficiální archiv odehraných koncertů 2018–2025 byl rozdělen do samostatných eventů a propojen přes source-thefialky-concert-archive-2018-2025; soukromé akce a ne-koncertní položky nebyly automaticky zakládány jako veřejné koncerty.",
     "status": "pending"
   },
   {
