@@ -53,7 +53,12 @@
         "DRITTE WAHL",
         "FRUSTKILLER",
         "KONFLIKT",
-        "MENSEN"
+        "MENSEN",
+        "ZÓNA A",
+        "N.V.Ú.",
+        "DAVOVÁ PSYCHÓZA",
+        "HORKÝŽE SLÍŽE",
+        "VOLANT"
       ],
       "lineup_completeness": "partial_archive_list",
       "event_status": "performed_reported",
@@ -62,7 +67,7 @@
         "src-punk-island-2003-setlist",
         "src-punk-island-2003-totaci"
       ],
-      "notes": "Setlist.fm eviduje 18.–19. 7. 2003, rozděluje devět jmen podle dnů. Totální nasazení uvádí na 19. 7. další line-up jména Zóna A, N.V.Ú., Davová psychóza, Horkýže slíže, Volant a Aurora. Číslo vol. 2 je odvozeno z ročníku 2002 označeného vol. 1 a následujícího vol. 3 v roce 2004; není přímo potvrzeno názvem plakátu."
+      "notes": "Setlist.fm eviduje 18.–19. 7. 2003, rozděluje devět jmen podle dnů. Totální nasazení uvádí na 19. 7. další line-up jména Zóna A, N.V.Ú., Davová psychóza, Horkýže slíže, Volant a Aurora. Číslo vol. 2 je odvozeno z ročníku 2002 označeného vol. 1 a následujícího vol. 3 v roce 2004; není přímo potvrzeno názvem plakátu. Totální nasazení uvádí navíc Zónu A, N.V.Ú., Davovou psychózu, Horkýže slíže a Volant jako účinkující 19. 7.; jde o další doložený výpis line-upu, který není totožný s devíti položkami setlist.fm."
     },
     {
       "id": "punk-island-2004-dobrohost",
@@ -109,7 +114,7 @@
         "src-punk-island-2004-metalopolis",
         "src-punk-island-2004-setlist"
       ],
-      "notes": "Metalopolis report potvrzuje konání 16.–17. 7. 2004 a jmenuje kapely, které autor viděl/slyšel. Nejde o kompletní line-up; sestava je označena jako částečná."
+      "notes": "Metalopolis report potvrzuje konání 16.–17. 7. 2004 a jmenuje kapely, které autor viděl/slyšel. Nejde o kompletní line-up; sestava je označena jako částečná. Report Metalopolis doplňuje jména Mladé rozlety (pátek), Pexeso, Lecsapunk a Taumaturgia (sobota); zároveň přímo popisuje vystoupení Zóny A, Hétköznapi Csalódások, Konfliktu, Slobodné Európy, Prosektury, S.P.S., HT, Regatta 69 a Speichelbroiss. Časový rozpis kapel není v reportu kompletní."
     },
     {
       "id": "punk-island-2005-dobrohost",
@@ -169,16 +174,134 @@
         "THE KĽEMONES",
         "STANAZ",
         "PANCIEROVÉ MUCHY",
-        "NIKDY VIAC"
+        "NIKDY VIAC",
+        "FREE SPIRIT",
+        "BANKRUPT",
+        "THE KLEMONES",
+        "ANALOGH",
+        "HASIACI PRÍSTROJ"
       ],
       "lineup_completeness": "two_day_lineup_listed",
       "event_status": "performed_reported",
       "verification": "community_concert_archive",
       "sources": [
         "src-punk-island-2005-punkgen",
-        "src-punk-island-2005-totaci"
+        "src-punk-island-2005-totaci",
+        "src-punk-island-2005-punkportal"
       ],
-      "notes": "PUNKGEN archiv označuje akci jako PUNK ISLAND IV a uvádí dvoudenní program. Totální nasazení potvrzuje termín 22. 7. 2005, ale neuvádí další jména. PUNKGEN je komunitní zdroj, lineup vyžaduje kontrolu proti dobovým plakátům."
+      "notes": "Dva dobové nezávislé programové výpisy (PUNKGEN a Punk Portál) se v několika jménech liší. Proto jsou zachovány jako dvě samostatné varianty line-upu rozdělené podle dnů; performers_announced je jejich sjednocení. Neshody se nesmějí svévolně sloučit do jednoho definitivního programu.",
+      "lineup_variants": [
+        {
+          "source_id": "src-punk-island-2005-punkgen",
+          "days": [
+            {
+              "date": "2005-07-22",
+              "performers": [
+                "KARPINA",
+                "AURORA",
+                "SCRAPY",
+                "THE VENDETTA",
+                "ZÓNA A",
+                "ULICZNY OPRYSZEK",
+                "JAN. FEAT UDSSR",
+                "TOTÁLNÍ NASAZENÍ",
+                "DANCE TRAUMA",
+                "ODPAD",
+                "BAUNK RUPT",
+                "ŠVABLAST",
+                "A BUDE HŮŘ",
+                "ZATREST",
+                "OBLITERATE",
+                "BENJAMING BAND",
+                "LÜKOPODIUM",
+                "SAS",
+                "FRONTÁLIS ÜTKÖZÉS",
+                "STREET SPIRIT"
+              ]
+            },
+            {
+              "date": "2005-07-23",
+              "performers": [
+                "KONFLIKT",
+                "N.V.Ú.",
+                "HÉTKÖZNAPI CSALÓDÁSOK",
+                "ZEMĚŽLUČ",
+                "SKAMPARARAS",
+                "INERDZIA",
+                "HASIACÍ PRÍSTROJ",
+                "AKELA",
+                "ANALOHG",
+                "ROCKIN ROCKCATS",
+                "ZAČIATOK KONCA",
+                "ROZPOR",
+                "BARACKCA",
+                "S.N.T.",
+                "KUNDOTKOV SYNDRÓM",
+                "VISION DAYS",
+                "THE KĽEMONES",
+                "STANAZ",
+                "PANCIEROVÉ MUCHY",
+                "NIKDY VIAC"
+              ]
+            }
+          ]
+        },
+        {
+          "source_id": "src-punk-island-2005-punkportal",
+          "days": [
+            {
+              "date": "2005-07-22",
+              "performers": [
+                "FREE SPIRIT",
+                "FRONTÁLIS ÜTKÖZÉS",
+                "SAS",
+                "LÜKOPODIUM",
+                "BENJAMING BAND",
+                "OBLITERATE",
+                "ZATREST",
+                "BANKRUPT",
+                "ŠVABLAST",
+                "A BUDE HŮŘ",
+                "JAN. FEAT UDSSR",
+                "ODPAD",
+                "ULICZNY OPRYSZEK",
+                "AURORA",
+                "ZÓNA A",
+                "KARPINA",
+                "SCRAPY",
+                "TOTÁLNÍ NASAZENÍ",
+                "THE VENDETTA",
+                "DANCE TRAUMA"
+              ]
+            },
+            {
+              "date": "2005-07-23",
+              "performers": [
+                "NIKDY VIAC",
+                "PANCIEROVÉ MUCHY",
+                "STANAZ",
+                "THE KLEMONES",
+                "VISION DAYS",
+                "KUNDOTKOV SYNDRÓM",
+                "S.N.T.",
+                "BARACKCA",
+                "ROZPOR",
+                "ZAČIATOK KONCA",
+                "ANALOGH",
+                "INERDZIA",
+                "AKELA",
+                "N.V.Ú.",
+                "HÉTKÖZNAPI CSALÓDÁSOK",
+                "KONFLIKT",
+                "ZEMĚŽLUČ",
+                "SKAMPARARAS",
+                "HASIACI PRÍSTROJ",
+                "ROCKIN ROCKCATS"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "punk-island-2006-dobrohost",
@@ -242,7 +365,55 @@
         "src-punk-island-2006-punkportal",
         "src-punk-island-2006-setlist"
       ],
-      "notes": "PUNKGEN uvádí ročník vol. 5 a kompletnější dvoudenní sestavu. Setlist.fm eviduje 17 kapel; Punk Portal potvrzuje ročník vol. 5, datum a hlavní účinkující. Rozdílný rozsah line-upů je zachován, žádný zdroj není považován za definitivně úplný."
+      "notes": "PUNKGEN uvádí ročník vol. 5 a kompletnější dvoudenní sestavu. Setlist.fm eviduje 17 kapel; Punk Portal potvrzuje ročník vol. 5, datum a hlavní účinkující. Rozdílný rozsah line-upů je zachován, žádný zdroj není považován za definitivně úplný. PUNKGEN poskytuje kompletní rozpis po dnech; setlist.fm potvrzuje menší podmnožinu vystupujících a nezávisle podporuje rozdělení hlavních kapel mezi pátek a sobotu.",
+      "lineup_by_day": [
+        {
+          "date": "2006-07-21",
+          "performers": [
+            "THE TOY DOLLS",
+            "KONFLIKT",
+            "AURÓRA",
+            "ZÓNA A",
+            "N.V.Ú.",
+            "AWARIAT NATO",
+            "E!E",
+            "THE ECCOS",
+            "RED INSECT",
+            "ROZPOR",
+            "YELLOW SPOTS",
+            "DIGITUS IN RECTO",
+            "LORD ALEX",
+            "BUMPER",
+            "ŠHT",
+            "KATETER",
+            "PIVNICA"
+          ]
+        },
+        {
+          "date": "2006-07-22",
+          "performers": [
+            "BRUTAL POLKA",
+            "S.P.S.",
+            "NAČO NÁZOV",
+            "HÉTKÖZNAPI CSALÓDÁSOK",
+            "SPEICHELBROISS",
+            "ZAČIATOK KONCA",
+            "IMODIUM",
+            "VALIUM 77",
+            "ILEGALITY",
+            "CADAVERES",
+            "SKA2TONIC",
+            "TRAGIC VISION",
+            "PUNKREAS",
+            "DOGMA INC.",
+            "VYČŮRAT A SPÁT",
+            "BSC",
+            "HOW?NO!CUC",
+            "ZHODA NÁHOD",
+            "PRIKAZANÝ SMER"
+          ]
+        }
+      ]
     },
     {
       "id": "punk-island-2007-dobrohost",
@@ -313,7 +484,57 @@
         "src-punk-island-2007-punkportal",
         "src-punk-island-2007-ticketportal"
       ],
-      "notes": "Punk Portal uvádí kompletní časový program po dnech; Ticketportal potvrzuje označení vol. 6, datum, místo a počet 182 kapel napříč historií festivalu do roku 2007. Některé názvy mají možné varianty přepisu."
+      "notes": "Punk Portal uvádí kompletní časový program po dnech; Ticketportal potvrzuje označení vol. 6, datum, místo a počet 182 kapel napříč historií festivalu do roku 2007. Některé názvy mají možné varianty přepisu. Doplněn přesný denní lineup a časy jednotlivých kapel z dobového programu Punk Portálu; pátek 20. 7. a sobota 21. 7. jsou zachovány odděleně.",
+      "lineup_by_day": [
+        {
+          "date": "2007-07-20",
+          "performers": [
+            "TRVALÉ NÁSLEDKY",
+            "NAPOINTU ZABUDNUTÉ",
+            "SZAKADÉK",
+            "NO A ČO",
+            "BRAMBILLA",
+            "FALOŠNÍ OBVINENÍ",
+            "THE KLEMONES",
+            "NOMAN'S BAND",
+            "WERGLJUV PJOS",
+            "EX-TIP",
+            "TITOSBOJS",
+            "ZAČIATOK KONCA",
+            "SPEICHELBROISS",
+            "HÉTKÖZNAPI CSALÓDÁSOK",
+            "SHAM 69",
+            "KONFLIKT",
+            "S.P.S.",
+            "EDITOR",
+            "SKA-PÉCS"
+          ]
+        },
+        {
+          "date": "2007-07-21",
+          "performers": [
+            "NÁHODNÝ WISKIT",
+            "FATAL ERROR",
+            "PARASITE",
+            "PDP",
+            "HOSPITAL BUKRA",
+            "VISION DAYS",
+            "SCHLEPPHODEN",
+            "DREK U PEST",
+            "ODPAD",
+            "LAY OUT THE TRAPS",
+            "PRZECIW",
+            "NAČO NÁZOV",
+            "BENJAMING BAND",
+            "SLOBODNÁ EURÓPA",
+            "MENACE",
+            "PROSECTURA",
+            "POLEMIC",
+            "TOTÁLNÍ NASAZENÍ",
+            "ILEGALITY"
+          ]
+        }
+      ]
     },
     {
       "id": "punk-island-2008-dobrohost",
@@ -339,21 +560,43 @@
       ],
       "performers_announced": [
         "ANTI NOWHERE LEAGUE",
-        "CENZÚRA",
-        "TRI GROŠE",
-        "ODPAD",
-        "ROZPOR",
-        "N.V.Ú.",
-        "HT",
-        "KONFLIKT",
-        "HASIACÍ PRÍSTROJ",
-        "THE FIALKY",
-        "PUNKREAS",
-        "ILEGALITY",
-        "NAČO NÁZOV",
         "POLEMIC",
+        "KONFLIKT",
+        "HT",
         "SLOBODNÁ EURÓPA",
+        "HÉTKÖZNAПICSALÓDÁSOK",
+        "N.V.Ú.",
+        "NAČO NÁZOV",
+        "ZEMĚŽLUČ",
+        "ROZPOR",
+        "DPH",
+        "ODPAD",
         "SITŇAN",
+        "SKA-PÉCS",
+        "HASIACI PRÍSTROJ",
+        "TRI GROŠE",
+        "DEVIL STREET 13",
+        "GAUNĚŘI",
+        "BARACKCA",
+        "CLOCKWORK REBELS",
+        "PSYCHO KILLERS",
+        "ILEGALITY",
+        "PUNKREAS",
+        "FEGYELMEZŐ RÉSZLEG",
+        "WERGLJUV PJOS",
+        "BSC",
+        "THE FIALKY",
+        "GROBIANI",
+        "ZOTRVAČNOSŤ",
+        "CENZÚRA",
+        "VYČŮRAT A SPÁT",
+        "LAST VOICE",
+        "STREET SPIRIT",
+        "PRÍPAD PRE SAMANTU",
+        "ANTIVIRUS",
+        "ŠKANDÁL",
+        "EDITOR",
+        "17",
         "CICUŠKY"
       ],
       "lineup_completeness": "partial_band_announcement",
@@ -361,9 +604,10 @@
       "verification": "performer_official_announcement_and_festival_listing",
       "sources": [
         "src-punk-island-2008-cicusky",
-        "src-punk-island-2008-muzikus"
+        "src-punk-island-2008-muzikus",
+        "src-punk-island-2008-punkgen"
       ],
-      "notes": "Cicušky potvrzují účast 18. 7. v 14:40 a označují ročník za poslední; uvádějí částečný lineup. Muzikus potvrzuje festival 18.–19. 7. 2008. Úplný program nebyl nalezen."
+      "notes": "PUNKGEN poskytuje rozšířený line-up (38 názvů) pro celý festival 18.–19. 7. 2008. Cicušky samostatně potvrzují svůj páteční slot 18. 7. ve 14:40 a označují ročník za poslední; jejich výčet je jen částečný. Úplný rozpis časů jednotlivých kapel zatím nenalezen."
     },
     {
       "id": "cestujuci-punk-island-2025-bratislava",
