@@ -15,9 +15,12 @@
 - `sources.json` – zdroje, jejich rozsah a omezení.
 - `events-2026.json` – kandidátní akce roku 2026.
 - `venues-2026.json` – místa akcí 2026.
-- `events-2025.json` – 51 kandidátních akcí z archivu Vision Days / Darkzin za rok 2025.
-- `venues-2025.json` – 43 pracovních záznamů míst pro akce 2025; před sloučením nutné deduplikovat proti 2026 a vyčistit identifikátory.
-- `related-bands-to-research.json` – fronta českých kapel nalezených v sestavách.
+- `events-2025.json` – 53 kandidátních akcí z archivu Vision Days / Darkzin a doplněných lineupů 2025.
+- `venues-2025.json` – 43 pracovních záznamů míst pro akce 2025; před sloučením nutné deduplikovat proti ostatním rokům.
+- `events-2024.json`, `events-2023.json`, `events-2022.json`, `events-2021.json`, `events-2020.json` – kandidátní roční archivy.
+- `venues-2024.json` až `venues-2020.json` – samostatné pracovní inventáře míst.
+- `related-bands-to-research.json` – fronta CZ/SK kapel nalezených v sestavách.
+- `../bands/<slug>/band.json` – samostatné profily šesti navazujících CZ kapel.
 - `checkpoint.json` – přesné místo pokračování a otevřené úkoly.
 
 ## Stav výzkumu
@@ -31,11 +34,11 @@
 - Bratislava / Žilina / Opatovce jsou slovenské zastávky; evidovat akce a místa, ale nerozvíjet zahraniční kapely.
 
 ## Další postup
-1. Opravit identifikátory a deduplikovat `venues-2025.json` proti `venues-2026.json`.
-2. Samostatně dohledat adresu, identitu a případnou historii každého zbývajícího místa; rozlišit současné a historické provozovny.
-3. Pro rok 2025 dohledat kompletní festivalové lineupy a další účinkující u každé akce; přidat vazby kapel.
-4. Pokračovat v letech 2024, 2023, 2022, 2021 a 2020 do samostatných souborů.
-5. Z každého potvrzeného CZ/SK spoluúčinkujícího vytvořit samostatnou výzkumnou větev a doplnit jeho koncertní historii.
+1. Ověřit kompletní lineupy všech akcí 2025–2020, včetně festivalových programů a časů.
+2. Samostatně dohledat adresu, identitu a případnou historii každého místa podle názvu + města; rozlišit současné a historické provozovny.
+3. Deduplikovat fyzická místa napříč roky a zachovat odlišné adresy jako samostatné záznamy.
+4. Z každého potvrzeného CZ/SK spoluúčinkujícího vytvořit samostatnou výzkumnou větev a doplnit jeho koncertní historii.
+5. Zahraniční kapely evidovat pouze u konkrétních akcí; neprohlubovat jejich vlastní historii.
 6. Zpracovat samostatné soubory pro kapely, akce, místa a vazby; připravit SQL pending až po ověření.
 
 ## Identifikátory
