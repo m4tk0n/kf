@@ -11281,5 +11281,71 @@
       "genres"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-aurora-hu-official",
+    "name": "Aurora – oficiální biografie",
+    "url": "https://aurora.hu/biografia/",
+    "publisher": "Aurora",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_of_origin",
+      "city",
+      "genres",
+      "formation_year"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-romeo-verzik-official",
+    "name": "Rómeó Vérzik – oficiální biografie",
+    "url": "https://romeoverzik.sk/rolunk/",
+    "publisher": "Rómeó Vérzik",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_of_origin",
+      "city",
+      "genres",
+      "formation_year"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-speichelbroiss-band-history",
+    "name": "Speichelbroiss – historie a diskografie",
+    "url": "https://de.wikipedia.org/wiki/Speichelbroiss",
+    "publisher": "Speichelbroiss",
+    "source_type": "band_history_reference",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_of_origin",
+      "city",
+      "genres",
+      "formation_year",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-frustkiller-pressure",
+    "name": "Frustkiller – Pressure Magazine profil",
+    "url": "https://www.pressure-magazine.de/bandprofil/frustkiller-5628/",
+    "publisher": "Pressure Magazine",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_identity",
+      "country_of_origin",
+      "region",
+      "genres",
+      "formation_year",
+      "band_history"
+    ],
+    "status": "pending"
   }
 ]
