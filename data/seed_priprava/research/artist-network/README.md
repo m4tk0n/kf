@@ -487,3 +487,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Z archivu Something Like doplněny tři nové koncerty 2024–2025. Koncert 17. 1. 2026 s Libido Challenge, Object a The Dropp nebyl opakován.
 - Přidáno 15 minimálních profilů účinkujících a místo Kulturní dům ve Svrčovci. Neověřený původ a žánry zůstávají prázdné.
 - Hloubka větve od The Fialky dosahuje 9 hran. Další krok: ověřit profily a koncertní archivy nových jmen, potom pokračovat k hloubce 10.
+
+
+## Hloubka 10 – Severals → Seeing Things (30. 11. 2026)
+- Desátá hrana vedla přes společný koncert Severals a Seeing Things v Divadle pod lampou 20. 11. 2026.
+- Z koncertní historie Severals doplněno pět uzlů 2026. Čtyři mají pouze potvrzeného účinkujícího Severals; kompletní sestavy nebyly zdroji doloženy, proto nejsou domýšleny.
+- Profil Severals ověřen přes oficiální press kit a Bandcamp; Seeing Things přidána jako česká modern metalová kapela z Brna podle popisu akce.
+- Hloubka 10 dosažena. Další průzkum bude pokračovat v nové větvi až po deduplikaci pracovních archivů. Vše pending, produkce beze změny.
