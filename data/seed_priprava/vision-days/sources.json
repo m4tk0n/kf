@@ -790,5 +790,93 @@
     "limitations": [
       "The calendar lists some private events and incomplete venue names; do not infer missing locations or full lineups."
     ]
+  },
+  {
+    "id": "src-junior-pribram-official",
+    "name": "Junior Klub Příbram – oficiální kontakt",
+    "url": "https://www.juniorklubpribram.cz/kontakt",
+    "publisher": "Junior Klub Příbram",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_operator"
+    ]
+  },
+  {
+    "id": "src-drago-directory",
+    "name": "MusicBar Drago – katalog",
+    "url": "https://www.firmy.cz/detail/13152244-musicbar-drago-koprivnice.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact",
+      "venue_status"
+    ]
+  },
+  {
+    "id": "src-autodafe-directory",
+    "name": "Auto Da Fé – katalog",
+    "url": "https://www.firmy.cz/detail/13121928-auto-da-fe-music-pub-kladno.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-baronka-darkzin",
+    "name": "Darkzin – Baronka Litoměřice",
+    "url": "https://www.darkzin.cz/kluby-cesko/baronka/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile_and_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_coordinates",
+      "venue_history"
+    ]
+  },
+  {
+    "id": "src-stara-masna-official",
+    "name": "Stará Masna Kroměříž – oficiální kontakt",
+    "url": "https://stara-masna.cz/kontakt",
+    "publisher": "Stará Masna",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-becko-darkzin",
+    "name": "Darkzin – Béčko / Art Rock bistro U Lípy Třebíč",
+    "url": "https://www.darkzin.cz/kluby-cesko/hudebni-klub-b-becko-/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile_and_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "current_address",
+      "historical_addresses",
+      "closure_and_reopening_dates"
+    ]
+  },
+  {
+    "id": "src-klubmir-official",
+    "name": "Klub Mír – oficiální informace a kontakt",
+    "url": "https://www.klubmir.cz/informace",
+    "publisher": "Klub Mír",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_history",
+      "venue_coordinates"
+    ]
   }
 ]
