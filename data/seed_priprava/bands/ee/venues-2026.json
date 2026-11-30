@@ -98,17 +98,18 @@
   },
   {
     "id": "sud-slusovice",
-    "name": "Sud",
+    "name": "Music Club SUD",
     "city": "Slušovice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Dostihová 672, 763 15 Slušovice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-sud"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 728 604 385",
+    "url": "https://www.sudslusovice.cz/music-club.html"
   },
   {
     "id": "svitavy-svitavy",
@@ -126,17 +127,21 @@
   },
   {
     "id": "bunkr-liberec",
-    "name": "Bunkr",
+    "name": "Bunkr Rock Club",
     "city": "Liberec",
     "country_code": "CZ",
-    "address": null,
+    "address": "Tržní náměstí 1385/8, 460 01 Liberec, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-bunkr"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.774139,
+      "longitude": 15.060444
+    },
+    "phone": "+420 724 248 081",
+    "url": "https://www.facebook.com/BunkrMusicClub"
   },
   {
     "id": "stara-masna-kromeriz",
@@ -186,28 +191,30 @@
     "name": "První Patro",
     "city": "Brno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Šilingrovo náměstí 7, 602 00 Brno, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-prvni-patro"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 732 565 202",
+    "url": "https://patrobrno.cz/"
   },
   {
     "id": "mlynice-jesenik",
-    "name": "Mlýnice",
+    "name": "Klub Mlýnice",
     "city": "Jeseník",
     "country_code": "CZ",
-    "address": null,
+    "address": "Lipovská 1337/19a, 790 01 Jeseník, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-mlynice"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 607 686 286",
+    "url": "https://www.mlynice.eu/"
   },
   {
     "id": "zivak-rakovnik",
@@ -229,14 +236,15 @@
     "name": "Restaurace Na Veselce",
     "city": "Nová Ves u Bakova nad Jizerou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Nová Ves u Bakova 32, 294 01 Nová Ves u Bakova, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-veselka"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 606 494 230",
+    "url": "https://www.na-veselce.cz/"
   },
   {
     "id": "sokolovna-kosova-hora",
@@ -268,17 +276,21 @@
   },
   {
     "id": "kravin-klub-dolni-benesov",
-    "name": "Kravín klub",
+    "name": "Klub Kravín",
     "city": "Dolní Benešov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hlučínská 680, 747 22 Dolní Benešov, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-kravin"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.916016,
+      "longitude": 18.131115
+    },
+    "phone": "+420 602 742 588",
+    "url": "https://kravin.info/"
   },
   {
     "id": "loucky-litvinov-litvinov",
@@ -299,14 +311,18 @@
     "name": "Ledárny Braník",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "Ledařská, 147 00 Praha 4, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-ledarny"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.031619,
+      "longitude": 14.414577
+    },
     "phone": null,
-    "url": null
+    "url": "https://prague.eu/cs/objevujte/ledarny-branik/"
   },
   {
     "id": "areal-pivovaru-pardubice",
@@ -436,17 +452,21 @@
   },
   {
     "id": "modra-vopice-praha",
-    "name": "Modrá Vopice",
+    "name": "Music Club Modrá Vopice",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
+    "address": "roh ulic Spojovací a K Žižkovu, 190 00 Praha 9, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-modra-vopice"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.099397,
+      "longitude": 14.493744
+    },
     "phone": null,
-    "url": null
+    "url": "https://www.modravopice.cz/"
   },
   {
     "id": "kemp-velky-vir-velky-vir",
