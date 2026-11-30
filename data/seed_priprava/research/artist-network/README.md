@@ -446,3 +446,5 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přidáno 15 profilových zdrojů. Line-upy jsou doloženy existujícími zdroji src-fialky-summer-punk-party-2026 a src-fialky-bandzone-gigs-2026; nevznikly duplicitní eventy ani místa.
 - Další rekurze prioritních CZ kapel: Mad Rabbits, Hopes, ravebombs, Elektrïck Mann, Krang, The Shifty Grifts a Discoballs. Skyline, United Flavour a MoveBreakers zůstávají v této fázi jako účinkující mimo punkovou prioritu; zahraniční kapely se samostatně nerozšiřují.
 - Všechna data zůstávají pending. Produkční data, centrální events.json a SQL seed nebyly touto dávkou měněny.
+
+- Místní vazby: existující Koupaliště Volyně propojeno s akcí; nově založeno Staré koupaliště (Říčany u Prahy) bez adresy. Adresa nebyla z dostupného zdroje doložena.
