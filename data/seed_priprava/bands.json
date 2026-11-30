@@ -8649,5 +8649,90 @@
     "city": null,
     "url": null,
     "phone": null
+  },
+  {
+    "id": "raid-siren",
+    "name": "RAID SIREN",
+    "country_code": "SK",
+    "genres": [
+      "punk",
+      "crust-punk"
+    ],
+    "sources": [
+      "src-punkaci-program-2025",
+      "src-raid-siren-radio-tlis"
+    ],
+    "verification": "origin_city_and_punk_genre_confirmed_by_band_interview",
+    "event_ids": [
+      "punkaci-detom-2025"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Bratislava",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "tri-grose",
+    "name": "TRI GROŠE",
+    "country_code": "SK",
+    "genres": [
+      "punk-rock"
+    ],
+    "sources": [
+      "src-punkaci-program-2025",
+      "src-tri-grose-bandzone"
+    ],
+    "verification": "origin_city_and_punk_genre_confirmed_by_band_profile",
+    "event_ids": [
+      "punkaci-detom-2025"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Čadca",
+    "url": "https://bandzone.cz/trigrose",
+    "phone": null
+  },
+  {
+    "id": "odpad",
+    "name": "ODPAD",
+    "country_code": "SK",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-punkaci-program-2025",
+      "src-odpad-official"
+    ],
+    "verification": "origin_city_and_punk_genre_confirmed_by_official_band_site",
+    "event_ids": [
+      "punkaci-detom-2025"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Martin",
+    "url": "https://www.punkodpad.sk/",
+    "phone": null
+  },
+  {
+    "id": "polemic",
+    "name": "POLEMIC",
+    "country_code": "SK",
+    "genres": [
+      "ska-reggae"
+    ],
+    "sources": [
+      "src-punkaci-program-2025",
+      "src-polemic-bandzone"
+    ],
+    "verification": "origin_city_and_genre_confirmed_by_band_profile",
+    "event_ids": [
+      "punkaci-detom-2025"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Bratislava",
+    "url": "https://www.polemic.sk/",
+    "phone": null
   }
 ]
