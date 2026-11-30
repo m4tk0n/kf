@@ -178,36 +178,38 @@
   {
     "type": "venue",
     "key": "venue-garagenoir-decin",
-    "name": "Garage Noir",
-    "name_normalized": "garagenoir",
+    "name": "Music Club Garage Noir",
+    "name_normalized": "musicclubgaragenoir",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Děčín",
     "city_id": null,
-    "address": null,
+    "address": "Podmokelská 24",
     "postal_code": null,
     "latitude": null,
     "longitude": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "website": "http://www.garagenoir.cz/",
+    "website_domain": "garagenoir.cz",
+    "website_verification_status": "listed_by_city",
     "website_verified_at": null,
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "phone": null,
+    "phone": "+420 412 531 431",
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": null,
+    "description": "Hudební klub v Děčíně IV, umístěný v budově kina Sněžník.",
     "operator": null,
-    "venue_type": "hudební klub / kulturní prostor",
+    "venue_type": "hudební klub",
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
     "aliases": [
       "Garage Noir",
-      "Garagenoir"
+      "Garagenoir",
+      "Garage",
+      "Le Garage Noir"
     ],
     "confidence": 0.94,
     "status": "pending",
@@ -222,8 +224,19 @@
           "country",
           "event_location"
         ]
+      },
+      {
+        "key": "source-venue-garage-noir-decin",
+        "role": "municipal_venue_identity_and_contact",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "phone",
+          "website"
+        ]
       }
     ],
-    "notes": "Oficiální detail Houby uvádí Děčín / Garagenoir dne 19. 4. 2024; alias Garage Noir je použit podle názvu turné a ročníkového archivu. Adresa nebyla v tomto průchodu ověřena."
+    "notes": "Městský seznam Děčína potvrzuje adresu Podmokelská 24, Děčín IV (v kině Sněžník), telefon a web. Název Garage Noir/Garáž je doložen koncertními archivy."
   }
 ]
