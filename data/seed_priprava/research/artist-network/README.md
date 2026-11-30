@@ -33,11 +33,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Hloubka průzkumu je až 10 hran od výchozích kapel; počet záznamů v jedné vrstvě není omezen.
 
 ## Průběžný stav k 30. 11. 2026
-- 91 záznamů akcí napříč kapelními archivy, 90 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
-- 21 nově doplněných profilů kapel v centrálním katalogu.
-- 38 nových míst doplněných do centrálního katalogu.
-- 19 nových zdrojů doplněných do `sources.json`.
-- Centrální katalog po této vlně: 592 kapel, 635 míst a 692 zdrojů.
+- 104 záznamů akcí napříč kapelními archivy, 103 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
+- 35 nově doplněných profilů kapel v centrálním katalogu.
+- 42 nových míst doplněných do centrálního katalogu.
+- 20 nových zdrojů doplněných do `sources.json`.
+- Centrální katalog po této vlně: 606 kapel, 639 míst a 693 zdrojů.
 - Další archivní ročníky a další úrovně kapelních vazeb zůstávají k průzkumu.
 
 ## Pravidla dalšího průzkumu
