@@ -179,3 +179,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Profil Vision Days doplněn podle SQL kontraktu: Brněnec, CZ, ska punk, vznik 1990, oficiální web, Facebook, Bandzone, Instagram, YouTube, logo PNG, e-mail a dva telefony. Připojeno 6 přímých zdrojů. | `band_vi.json`, `source_vi.json`, `index.json` | průběžně uloženo v commitech této jednotky | Další: stejným způsobem doplnit další kapely; poté místa a akce. |
+
+
+| 2026-11-30 | Konflikt: ověřen profil podle oficiálního webu, agentury ROCK’n’GO, oficiálního YouTube kanálu, Bandzone a FOBIAZINE. Doplněny země SK, město Šamorín, punk-rock, vznik 1990, aliasy Azyl/Konflikt A, web, sociální sítě, kontaktní telefon/e-maily a kontaktní adresa; Bandzone profil nebyl nalezen. Logo zatím neověřeno. | `band_ko.json`, `source_ko.json`, `index.json` | čeká na potvrzení zápisu v následujících commitech | Následuje rozšíření koncertní historie Konfliktu a identifikace míst; potom další kapely. |
