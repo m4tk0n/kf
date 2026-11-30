@@ -4,50 +4,153 @@
     "key": "band-ht",
     "name": "HT",
     "name_normalized": "ht",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Žilina",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
     "genre_id": null,
-    "description": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
+    "description": "Slovenská punk-rocková kapela z Žiliny. Vznikla na konci roku 1989 pod názvem Hotentoten; v roce 1993 zkrátila název na HT. Po přerušení činnosti na konci 1998 se vrátila na pódia v prosinci 2002. Vydala mimo jiné alba Predstieranie šťastia, Hotentot'n'roll!, Plán B, Absinth, Biele noci / Vlčie roky a 1000 rokov od raja.",
+    "website": "https://hotentoten.sk/",
+    "website_domain": "hotentoten.sk",
+    "website_verification_status": "unavailable",
     "website_verified_at": null,
-    "facebook_url": null,
-    "facebook_verification_status": "unverified",
+    "facebook_url": "https://www.facebook.com/pages/HT-Hoten-Toten-official/154485657972838",
+    "facebook_verification_status": "linked_from_bandzone_and_press",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/ht",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": 1795996800,
     "phone": null,
     "phones": [],
-    "email": null,
-    "emails": [],
-    "logo_url": null,
+    "email": "hotentoten.sk@gmail.com",
+    "emails": [
+      {
+        "address": "hotentoten.sk@gmail.com",
+        "label": "kontakt kapely uvedený na Bandzone"
+      }
+    ],
+    "logo_url": "https://csmusic.cz/image_skupiny/527.jpg",
     "instagram_url": null,
-    "youtube_url": null,
+    "youtube_url": "https://www.youtube.com/user/HTofficial",
     "bandcamp_url": null,
     "spotify_url": null,
-    "aliases": [],
-    "formed": null,
-    "members": [],
-    "classification": "unclassified",
-    "confidence": null,
+    "aliases": [
+      "Hoten Toten",
+      "Hotentoten"
+    ],
+    "formed": 1989,
+    "members": [
+      {
+        "name": "Sveťo Vladař",
+        "role": "zpěv, baskytara",
+        "period": "sestava 2012–2013"
+      },
+      {
+        "name": "Lukáš Rusnák",
+        "role": "kytara",
+        "period": "sestava 2012–2013"
+      },
+      {
+        "name": "Braňo „Kveto“ Galuška",
+        "role": "bicí",
+        "period": "sestava 2011–2013"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
     "matched_band_id": null,
     "sources": [
       {
-        "key": "source-punkgen-2008-program",
-        "role": "festival_lineup",
+        "key": "source-ht-bandzone",
+        "role": "band_profile",
         "supports": [
           "name",
-          "festival_participation"
+          "website",
+          "facebook_url",
+          "email",
+          "bandzone_url",
+          "formed_variant",
+          "genre",
+          "discography",
+          "history"
         ]
+      },
+      {
+        "key": "source-ht-csmusic",
+        "role": "music_database_and_biography",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "aliases",
+          "genre",
+          "history",
+          "discography",
+          "members_history"
+        ]
+      },
+      {
+        "key": "source-ht-greginet",
+        "role": "press_band_profile",
+        "supports": [
+          "name",
+          "website",
+          "facebook_url",
+          "youtube_url",
+          "country",
+          "city",
+          "formed",
+          "members"
+        ]
+      },
+      {
+        "key": "source-ht-topky-2007",
+        "role": "press_article",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "history",
+          "members"
+        ]
+      },
+      {
+        "key": "source-ht-musicbase",
+        "role": "music_database",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "aliases",
+          "genre",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-ht-logo",
+        "role": "band_image_with_logo",
+        "supports": [
+          "logo_url",
+          "band_identity"
+        ]
+      },
+      {
+        "key": "source-ht-official-website",
+        "role": "official_band_website",
+        "supports": [
+          "website"
+        ],
+        "notes": "Oficiální web odkazovaný Bandzone a CS Music; aktuálně se jej nepodařilo načíst."
       }
     ],
-    "notes": "Účinkující uvedený v programu Punk Island vol. 7 (2008). Identita a kontaktní profil čekají na samostatné ověření; neznámé údaje jsou ponechány null.",
-    "status": "pending"
+    "notes": "Bandzone uvádí vznik v roce 1990; CS Music a Rockboard uvádějí vznik na konci roku 1989. Jako rok vzniku je zvolen 1989 podle podrobnější historie počátků na žilinském gymnáziu; rozpor je zachován ve zdrojích. Oficiální web je https://hotentoten.sk/, ale aktuálně jej nelze načíst. Facebook je přímo propojen z Bandzone a uváděn v dobovém profilu GREGI.NET; Facebook načtení bylo throttled. Telefon nebyl nalezen. Logo je dostupné v podobě profilové fotografie s logem HT v pravém dolním rohu, samostatný soubor loga nebyl nalezen.",
+    "status": "pending",
+    "active_since": 1989
   }
 ]
