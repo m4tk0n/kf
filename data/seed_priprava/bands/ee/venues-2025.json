@@ -26,11 +26,11 @@
     "name": "Auto Da Fé",
     "city": "Kladno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Ocelárenská 1793, 272 01 Kladno, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-autodafe-directory"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "futurum-praha",
@@ -48,11 +48,12 @@
     "name": "MusicBar Drago",
     "city": "Kopřivnice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Smetanova 1121/2, 742 21 Kopřivnice, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-drago-directory"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified",
+    "venue_status": "closed_or_current_status_conflicting_sources"
   },
   {
     "id": "mc-fabrika-ceske-budejovice",
@@ -81,22 +82,23 @@
     "name": "Baronka",
     "city": "Litoměřice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Lidická 72/14, 412 01 Litoměřice, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-baronka-darkzin"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified",
+    "notes": "Některé katalogy uvádějí Lidická 57/11; Darkzin a Bandzone uvádějí 72/14. Rozpor ponechán v poznámce."
   },
   {
     "id": "stara-masna-kromeriz",
     "name": "Stará Masna",
     "city": "Kroměříž",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hulínská 2322, 767 01 Kroměříž, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-stara-masna-official"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "u-pepicka-zahorany",
@@ -111,25 +113,35 @@
   },
   {
     "id": "becko-trebic",
-    "name": "Béčko",
+    "name": "Art Rock bistro U Lípy (Béčko)",
     "city": "Třebíč",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hrotovická 1202, 674 01 Třebíč, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-becko-darkzin"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified",
+    "historical_addresses": [
+      {
+        "address": "V. Nezvala 68, 674 01 Třebíč, Česko",
+        "valid_to": "2021",
+        "source_ids": [
+          "src-becko-darkzin"
+        ]
+      }
+    ],
+    "notes": "Původní provozovna ukončila činnost v roce 2021; nová lokalita otevřena v říjnu 2022."
   },
   {
     "id": "junior-klub-pribram",
     "name": "Junior klub",
     "city": "Příbram",
     "country_code": "CZ",
-    "address": null,
+    "address": "Příbram 39, 261 01 Příbram VIII, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-junior-pribram-official"
     ],
-    "status": "pending_address_verification"
+    "status": "address_verified"
   },
   {
     "id": "mir-uherske-hradiste",
