@@ -400,3 +400,18 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Plexis a NVÚ: v prvním průchodu nebyl nalezen spolehlivý důkaz konkrétního turné; pokračovat přes jejich archivy a zdroje, nikoli odvozovat turné ze společných vystoupení.
 - Další krok: zpracovat eventy a tour záznamy pro výše uvedené potvrzené kandidáty, počínaje Ať je na co vzpomínat Tour a SPS Punk & Film 2025; poté pokračovat v koncertních archivech dalších kapel do hloubky 10 hran.
 - Produkční import: zakázán.
+
+
+## Oficiální web Houby – rekurzivní koncertní síť (2026-11-30)
+
+- Ověřen primární web `https://www.houba.info/`; oficiální biografie uvádí vznik v roce 1995 v Ústí nad Labem na troskách SRPŠ, punkrockový žánr a historii spolupráce s Punk Floid a Leniwiec.
+- Oficiální koncertní archiv má ročníky 1996–2027, s detailními stránkami koncertů a odkazy na další koncerty v konkrétních místech. Je to hlavní zdroj pro doplňování eventů, venue a kapel.
+- Založeny source záznamy v `source_ho.json`: oficiální biografie, koncertní archiv, jarní série s Vision Days 2026, podzimní koncertní plán s Nežfaleš/Jet8, explicitní Turné s Nežfaleš a archiv 2024 s Houba/Volant Tour a Houba/Punk Floid Tour.
+- Doplněn profil `band-houba`: CZ, Ústí nad Labem, punk rock, vznik 1995, oficiální web a vazby na nové zdroje.
+- Připojeny oficiální zdroje k existujícím eventům 18. 4. 2026 Nová Role a zastávkám 6.–7. 11. 2026, kde se překrývají s již uloženými akcemi.
+- Výzkumné nálezy turné:
+  - 2024: oficiální archiv explicitně uvádí Houba/Volant Tour (23. 2. Praha Vagon, 9. 3. Opava Art, 16. 3. České Budějovice Fabrika, 19. 4. Děčín Garage Noir a další zastávky čekají na průchod ročníku) a Houba/Punk Floid Tour (8. 3. Uherské Hradiště Mír). Nezakládám zatím tour záznamy, dokud nebude ověřen úplný seznam a stávající eventy.
+  - 2026: článek „Jaro s Vision Days a dalšími“ uvádí 8 společných koncertů (20. 3. Klatovy, 21. 3. Brno, 10. 4. České Budějovice, 11. 4. Ostrava, 17. 4. Odolena Voda, 18. 4. Nová Role, 24. 4. Uherské Hradiště, 25. 4. Praha). Jde o společnou sérii; článek ji nejmenuje jako samostatné turné, proto se tour záznam nezakládá bez dalšího důkazu.
+  - 2026: podzimní plán s Nežfaleš, Jet8 a dalšími uvádí 12 dat/míst, line-up se mění podle zastávky; evidovat samostatné akce, nikoli automaticky jednu tour.
+  - 2026: článek z 28. 10. výslovně používá název „Turné s Nežfaleš“ a potvrzuje 6. 11. Znojmo Gogo a 7. 11. Praha Rock Café (+ Supertesla). Ověřit, zda je to pokračování širší podzimní série.
+- Další krok: projít všechny detaily ročníků 2024 a 2026, doplnit chybějící eventy a venue, následně 2019–2021 (včetně doloženého turné s The Fialky v roce 2019 a náhradních termínů 2021) a ročníky 2008–2018. U každé akce vytěžit všechny kapely a ověřit historické názvy/adresy míst. Produkční import zakázán.
