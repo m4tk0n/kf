@@ -12007,5 +12007,44 @@
     "gps": null,
     "phone": null,
     "url": null
+  },
+  {
+    "id": "vibes-presov",
+    "name": "Vibes",
+    "city": "Prešov",
+    "country_code": "SK",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-punkgen-archive-2023",
+      "src-odpad-official"
+    ],
+    "verification": "historical_event_archive_only",
+    "event_ids": [
+      "odpad-2023-03-03-presov-vibes"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "tj-sokol-chomoutov",
+    "name": "Tělovýchovná jednota Sokol Chomoutov",
+    "city": "Chomoutov",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-zatrest-fest-2026"
+    ],
+    "verification": "event_program_listing_only",
+    "event_ids": [
+      "ht-2026-06-20-chomoutov-zatrest-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
   }
 ]
