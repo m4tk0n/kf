@@ -354,4 +354,4 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Do výzkumné sítě přidáno dalších 8 akcí: Hřebejkárna, Zatrest Fest, Tři sestry Open Air v Bučovicích, dvě akce Sitňan, MACHI 50, Punkreas / Odpad / Sistem Error a Cestujúci Punk Island vol. 2.
 - Pět akcí bylo nových v centrálním `events.json`; tři už existovaly a byly pouze obohaceny o zdroje nebo časy. Cestující Punk Island je nadcházející akce 18.–19. 12. 2026. Časy prostředních tří kapel jsou ponechány prázdné kvůli rozporu mezi TicketLIVE a Openrock.
 - Přidán nový profil PANKHART ze Šurian (SK, punk rock) na základě rozhovoru Angelusfest. Sistem Error a Hochštapleri zůstávají textovými účinkujícími, dokud nebude jednoznačně ověřena jejich identita.
-- Centrální seed nyní obsahuje 2 120 akcí, z toho 379 začínajících v roce 2026; 801 kapel, 693 míst a 869 zdrojů. Vše pending; produkce beze změny.
+- Centrální seed nyní obsahuje 2 120 akcí, z toho 379 začínajících v roce 2026; 801 kapel, 693 míst a 880 zdrojů. Vše pending; produkce beze změny.
