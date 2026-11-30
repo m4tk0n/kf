@@ -1058,7 +1058,8 @@
       "event_status": "announced",
       "verification": "official_band_calendar_and_local_cultural_calendar",
       "sources": [
-        "src-jakofakt-concerts"
+        "src-jakofakt-concerts",
+        "src-2026-jakofakt-blatna-listy"
       ],
       "notes": "Koncertní archiv kapely uvádí Jakofakt? a Benjaming's Clan. Blatenské listy navíc uvádějí Highlander; jeho identita není v registru ověřena, proto zůstává pouze textovým účinkujícím."
     },
@@ -1310,9 +1311,48 @@
       "verification": "official_venue_listing_and_local_press",
       "sources": [
         "src-jakofakt-concerts",
-        "src-ancha-rezonet-pisekinfo"
+        "src-ancha-rezonet-pisekinfo",
+        "src-2026-jakofakt-mini-vikendo"
       ],
-      "notes": "Místní článek a kalendář klubu potvrzují datum, místo, šest kapel a začátek v 19:00. Vikendo zveřejňuje i časový program 19:00–00:00; pořadí vystoupení je v něm uvedeno."
+      "notes": "Místní článek a kalendář klubu potvrzují datum, místo, šest kapel a začátek v 19:00. Vikendo zveřejňuje i časový program 19:00–00:00; pořadí vystoupení je v něm uvedeno.",
+      "performance_times": [
+        {
+          "band_id": "escape2",
+          "band_name": "Escape 2",
+          "time_start": "19:00",
+          "time_end": "19:50"
+        },
+        {
+          "band_id": "together",
+          "band_name": "Together?",
+          "time_start": "19:50",
+          "time_end": "20:40"
+        },
+        {
+          "band_id": "benjamings-clan",
+          "band_name": "Benjaming's Clan",
+          "time_start": "20:40",
+          "time_end": "21:30"
+        },
+        {
+          "band_id": "jakofakt",
+          "band_name": "Jakofakt?",
+          "time_start": "21:30",
+          "time_end": "22:20"
+        },
+        {
+          "band_id": "rezonet",
+          "band_name": "Rezonet",
+          "time_start": "22:20",
+          "time_end": "23:10"
+        },
+        {
+          "band_id": "ancha-band",
+          "band_name": "Anča Band",
+          "time_start": "23:10",
+          "time_end": "24:00"
+        }
+      ]
     },
     {
       "id": "zelesa-fest-2026-05-22-kamyk-areal-zelesa",
