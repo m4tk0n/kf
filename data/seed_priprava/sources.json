@@ -9769,5 +9769,120 @@
       "history"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-arakain-official-bio",
+    "name": "Arakain – oficiální biografie",
+    "url": "https://arakain.eu/biografie/",
+    "publisher": "Arakain",
+    "source_type": "official_band_biography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "country_code",
+      "formation_year",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-arakain-alkehol-aa-tour-2025",
+    "name": "Arakain + Alkehol – A+A Tour 2025, termíny a místa",
+    "url": "https://arakain.eu/2024/11/27/aa-tour-2025/",
+    "publisher": "Arakain",
+    "source_type": "official_tour_announcement",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "tour_name",
+      "tour_dates",
+      "tour_stops",
+      "tour_participants",
+      "venue_names",
+      "cities"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-helenine-oci-official",
+    "name": "Heľenine Oči – oficiální web a biografie",
+    "url": "https://www.hel.sk/",
+    "publisher": "Heľenine Oči",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "country_code",
+      "formation_year",
+      "genre",
+      "members",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-hex-pohoda-profile",
+    "name": "HEX – profil kapely na festivalu Pohoda",
+    "url": "https://www.pohodafestival.sk/en/artist/hex-2026",
+    "publisher": "Pohoda Festival",
+    "source_type": "festival_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "country_code",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-gladiator-kzp-profile",
+    "name": "Gladiator – profil a historie kapely",
+    "url": "https://www.kzp.sk/podujatie/gladiator",
+    "publisher": "Kultúrne zariadenia Petržalky",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "origin_city",
+      "country_code",
+      "formation_year",
+      "genre"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-majales-nitra-2025-lineup",
+    "name": "Majáles Nitra 2025 – festivalový lineup",
+    "url": "https://www.concertarchives.org/bands/polemic",
+    "publisher": "Concert Archives",
+    "source_type": "festival_lineup_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_location",
+      "lineup",
+      "performing_bands"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-polemic-festivaly-gigography",
+    "name": "Polemic – koncertní archiv Festivaly.eu",
+    "url": "https://festivaly.eu/sk/interpreti/polemic/4960/uskutocnene-akcie",
+    "publisher": "Festivaly.eu",
+    "source_type": "band_gigography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "festival_lineups"
+    ],
+    "status": "pending"
   }
 ]
