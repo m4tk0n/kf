@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 223,
-    "events": 58,
-    "venues": 53,
-    "sources": 236
+    "bands": 224,
+    "events": 67,
+    "venues": 62,
+    "sources": 250
   },
   "open_tasks": [
     {
@@ -260,6 +260,12 @@
       "type": "band_concert_history_and_lineup",
       "status": "doing",
       "description": "Vision Days: z 17 koncertních položek archivu 2026 je zpracováno 9 samostatných akcí (23. 1., 6. 2., 14. 3., 18. 4., 22. 5., 6. 6., 20. 6., 26. 6. a 30. 7.), s celými doloženými line-upy, 13 novými profily kapel a 7 novými venue záznamy. Pokračovat zbývajícími 8 koncerty 5. 6., 12.–14. 6., 4. 7., 24. 7., 15. 8., 21.–23. 8., 17. 10. a 14. 11.; ověřit úplné programy, deduplikovat účinkující a pokračovat po nových prioritních kapelách do hloubky 10 hran."
+    },
+    {
+      "id": "DRIAK-2026-RECURSIVE-NETWORK",
+      "type": "band_concert_history_and_lineup",
+      "status": "doing",
+      "description": "Driák: doplněn ověřený profil (Lánov, punk rock, vznik 2003) a 9 samostatných koncertů Vision Days & Driák v roce 2026 (11. 9., 12. 9., 2. 10., 9. 10., 16. 10. zrušeno, 6. 11., 7. 11., 13. 11. a 27. 11.). Pokračovat dalšími koncerty Driák 2026, ověřit úplné line-upy, pořadatele a místa; následně rozšířit nově nalezené prioritní kapely."
     }
   ]
 }
