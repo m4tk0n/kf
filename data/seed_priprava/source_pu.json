@@ -75,5 +75,81 @@
       "line-up"
     ],
     "notes": "Řádky 1032–1036 obsahují termín a seznam účinkujících."
+  },
+  {
+    "type": "source",
+    "key": "source-punkgen-2008-program",
+    "title": "PUNKGEN – koncerty 2008, Punk Island",
+    "url": "https://punkgen.sk/koncerty.php?year=2008",
+    "domain": "punkgen.sk",
+    "source_type": "concert_archive",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.9,
+    "supports": [
+      "Punk Island vol. 7",
+      "18.–19. 7. 2008",
+      "Dobrohošť (v archivu zapsáno chybně Dohrohošť)",
+      "line-up festivalu"
+    ],
+    "notes": "Archiv uvádí 37 účinkujících včetně Konfliktu; program není rozdělen podle dnů."
+  },
+  {
+    "type": "source",
+    "key": "source-lastfm-punk-island-2008-lineup",
+    "title": "Last.fm – Punk Island vol. 7 (2008), line-up",
+    "url": "https://www.last.fm/festival/658298%2BPunk%2BIsland%2Bvol.7%2B%282008%29/lineup",
+    "domain": "last.fm",
+    "source_type": "festival_lineup",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.75,
+    "supports": [
+      "Punk Island vol. 7",
+      "18.–19. 7. 2008",
+      "Dobrohošť, Slovensko",
+      "38 položek line-upu včetně Konfliktu"
+    ],
+    "notes": "Uživatelsky spravovaný koncertní záznam; použit jako druhotná kontrola rozsahu line-upu, nikoli jako důkaz skutečného odehrání."
+  },
+  {
+    "type": "source",
+    "key": "source-thefialky-concert-archive-2008",
+    "title": "The Fialky – koncerty 2000–2015",
+    "url": "https://thefialky.cz/koncerty-2000-2015/",
+    "domain": "thefialky.cz",
+    "source_type": "band_concert_archive",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.95,
+    "supports": [
+      "The Fialky – Punk Island vol. 7",
+      "19. 7. 2008",
+      "Dobrohošť, SK",
+      "čas vystoupení 12:00"
+    ],
+    "notes": "Archiv samotné kapely uvádí konkrétní účast na Punk Island vol. 7 dne 19. 7. 2008 a čas 12:00."
+  },
+  {
+    "type": "source",
+    "key": "source-muzikus-punk-island-2008",
+    "title": "Muzikus – přehled festivalů, Punk Island Fest 2008",
+    "url": "https://www.muzikus.cz/muzikontakt-kategorie/festivaly-rock-pop-6-1-8/?dir=ASC&l=&off=2160&old=1&ord=1",
+    "domain": "muzikus.cz",
+    "source_type": "festival_directory",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.85,
+    "supports": [
+      "PUNK ISLAND FEST 2008",
+      "Dobrohošť, Slovensko",
+      "18.–19. 7. 2008",
+      "pořadatel Agentúra DUNA"
+    ],
+    "notes": "Festivalový katalog potvrzuje termín, lokalitu a pořadatele."
   }
 ]

@@ -137,11 +137,11 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie prioritní kapely Konflikt (SK), navázání na Punk Island 2006–2007.
-- **Aktivní dotaz:** hledání koncertů a festivalů Konfliktu v letech 2002–2008 přes dobové archivy, pořadatele a koncertní portály; zvláštní kontrola Punk Island 2002, 2003, 2004, 2005 a 2008.
-- **Aktivní URL:** po otevření relevantních archivů doplním přímé adresy do source katalogu.
-- **Poslední dokončená jednotka:** úplný profil Konflikt uložen, šest zdrojů indexováno; potvrzeno město Šamorín, SK, žánr punk-rock, vznik 1990 a kontakty.
-- **Další krok:** procházet koncertní archivy po jednotlivých ročnících, ukládat pouze nové doložené akce a vazby; u každé akce doplnit celý program a venue.
+- **Aktivní větev:** Punk Island SK – Dobrohošť, obnova ročníků 2002–2008 a ověření účinkujících.
+- **Dokončená jednotka:** Punk Island vol. 7 (18.–19. 7. 2008) uložen jako event se 38 položkami line-upu; přidány 23 nové band entity s plnou sadou SQL/rozšířených polí, ale s neověřenými hodnotami ponechanými null.
+- **Zdroje:** PUNKGEN 2008, Last.fm line-up, vlastní koncertní archiv The Fialky a katalog Muzikus; poslední z nich potvrzuje také pořadatele Agentúra DUNA.
+- **Další dotaz:** ověřit identitu a úplné profily 23 nově založených účinkujících; prioritně slovenské kapely, následně doplnit další ročníky 2002–2005.
+- **Otevřené body:** přesný fyzický areál Punk Islandu zůstává neověřen; denní rozpis většiny účinkujících pro 2008 není doložen.
 - **Produkční import:** zakázán.
 
 
@@ -181,3 +181,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Konflikt: ověřen profil podle oficiálního webu, agentury ROCK’n’GO, oficiálního YouTube kanálu, Bandzone a FOBIAZINE. Doplněny země SK, město Šamorín, punk-rock, vznik 1990, aliasy Azyl/Konflikt A, web, sociální sítě, kontaktní telefon/e-maily a kontaktní adresa; Bandzone profil nebyl nalezen. Logo zatím neověřeno. | `band_ko.json`, `source_ko.json`, `index.json` | čeká na potvrzení zápisu v následujících commitech | Následuje rozšíření koncertní historie Konfliktu a identifikace míst; potom další kapely. |
+
+
+| 2026-11-30 | Punk Island vol. 7 (18.–19. 7. 2008) obnoven jako samostatný event se 38 účinkujícími. Přidány 4 zdroje a 23 nových kapelních entit; u nových profilů jsou neznámé kontakty, weby, loga, města a žánry ponechány null k následnému ověření. The Fialky mají doložený 19. 7. 2008 ve 12:00 vlastním archivem. Venue zůstává null, protože přesný areál není prokázán. | `event_pu.json`, `band_*.json`, `source_pu.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Následuje ověření profilů nových kapel a další historické ročníky. |
