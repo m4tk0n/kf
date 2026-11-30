@@ -301,17 +301,18 @@
   },
   {
     "id": "loucky-litvinov-litvinov",
-    "name": "Loučky Litvínov",
+    "name": "Areál Loučky Litvínov",
     "city": "Litvínov",
     "country_code": "CZ",
-    "address": null,
+    "address": "K Loučkám 1700, 436 01 Litvínov, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-loucky"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 724 303 049",
+    "url": "https://www.mulitvinov.cz/areal-loucky/d-420537"
   },
   {
     "id": "ledarny-branik-praha",
@@ -707,17 +708,18 @@
   },
   {
     "id": "trpik-trpik",
-    "name": "Trpík",
+    "name": "Hřiště u kulturního domu Trpík",
     "city": "Trpík",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hřiště u KD, 561 34 Trpík, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-trpik"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.trpik.cz/"
   },
   {
     "id": "plaz-nova-role",
@@ -981,17 +983,21 @@
   },
   {
     "id": "zelesa-kamyk-nad-vltavou",
-    "name": "ZELESA",
+    "name": "Areál Zelesa",
     "city": "Kamýk nad Vltavou",
     "country_code": "CZ",
     "address": null,
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-zelesa"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.6244322,
+      "longitude": 14.2541257
+    },
     "phone": null,
-    "url": null
+    "url": "https://www.darkzin.cz/mista-cesko/areal-zelesa/"
   },
   {
     "id": "bastion-jaromer",
@@ -1120,17 +1126,18 @@
   },
   {
     "id": "mala-scena-kd-pelhrimov",
-    "name": "Malá scéna KD",
+    "name": "Malá scéna KD Máj",
     "city": "Pelhřimov",
     "country_code": "CZ",
-    "address": null,
+    "address": "třída Legií 1115, 393 01 Pelhřimov, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-pelhrimov"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 565 321 184",
+    "url": "https://www.kulturape.cz/"
   },
   {
     "id": "kremelka-strakonice",
