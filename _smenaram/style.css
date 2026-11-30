@@ -485,6 +485,16 @@ body.filter-mode #monthly-view .shift-person3 {
     font-weight: bold;
 }
 
+.races-next-event {
+    margin: 8px 10px 0;
+    padding: 8px 10px;
+    border-radius: 3px;
+    background: var(--surface);
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
 .races-container {
     display: flex;
     flex-direction: column;
