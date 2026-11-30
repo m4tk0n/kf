@@ -8,10 +8,10 @@
     "country_code": "CZ",
     "city": "Praha",
     "city_id": null,
-    "address": "K Žižkovu",
+    "address": "K Žižkovu 381/1",
     "postal_code": "190 00",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 50.099458,
+    "longitude": 14.494383,
     "website": null,
     "facebook_url": null,
     "phone": null,
@@ -39,8 +39,31 @@
           "city",
           "address"
         ]
+      },
+      {
+        "key": "source-punkdistrofest-2026-bandzone",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "event_location"
+        ]
+      },
+      {
+        "key": "source-punkdistrofest-2026-vypadnout",
+        "role": "venue_address_and_coordinates",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "latitude",
+          "longitude"
+        ]
       }
     ],
-    "notes": "Zdroj uvádí MusicClub Modrá Vopice, K Žižkovu, 190 00 Praha; číslo domu nebylo v tomto zdroji doloženo."
+    "notes": "Bandzone a Vypadnout potvrzují adresu K Žižkovu 381/1, 190 00 Praha 9; Vypadnout uvádí GPS 50.099458, 14.494383. Dříve uložený kratší zápis K Žižkovu byl tímto zpřesněn."
   }
 ]
