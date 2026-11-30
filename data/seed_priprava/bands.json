@@ -1617,7 +1617,9 @@
       "src-punk-island-2007-ticketportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "Slovenský původ a punk-rock potvrzuje oficiální biografie kapely; oficiální web uvádí vznik v dubnu 1990 jako Azyl, přejmenování na Konflikt A v roce 1992 a zkrácení na Konflikt v roce 1998. Aktuální oficiální sestava: Jury (kytara/zpěv), Kristián (baskytara), Tomax (kytara/zpěv), Laco (bicí/zpěv). Další ověřený zdroj dokládá vystoupení na Punk Rock Open Air v Kováčové 7. 6. 2025 s Alternative, Minority a Hrubý domáci produkt.",
     "event_ids": [
@@ -1671,7 +1673,10 @@
       "cestujuci-punk-island-2026-kosice",
       "cestujuci-punk-island-2026-bratislava",
       "cestujuci-punk-island-2027-kosice",
-      "cestujuci-punk-island-2027-banska-bystrica"
+      "cestujuci-punk-island-2027-banska-bystrica",
+      "punkreas-2005-11-18-kosice-butterfly",
+      "punkreas-2006-01-28-banska-bystrica-kd-podlavice",
+      "punkreas-2016-09-01-opatovce-punkaci-detom"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4312,12 +4317,16 @@
     ],
     "sources": [
       "src-punkaci-2024-goout",
-      "src-nekultura-bandzone-profile"
+      "src-nekultura-bandzone-profile",
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "Bandzone profile identifies Nekultura as a punk band from Hlohovec, Slovakia.",
     "event_ids": [
       "punkaci-detom-2025",
-      "punkaci-detom-2024"
+      "punkaci-detom-2024",
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38",
+      "punkreas-2006-01-28-banska-bystrica-kd-podlavice"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4648,7 +4657,9 @@
       "src-punk-island-2008-muzikus",
       "src-punk-island-2008-punkgen",
       "src-sitnan-bandzone",
-      "src-sitnan-hudba-sk"
+      "src-sitnan-hudba-sk",
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "Bandzone and Hudba.sk identify Sitňan as a Slovak punk-rock band formed in 1992 in Žiar nad Hronom.",
     "event_ids": [
@@ -4656,7 +4667,9 @@
       "punkfloid-2004-07-24-vsetin-sandrik-punkovy-pogec-c-5",
       "punkfloid-2008-08-09-trnava-hora-sitnan-fest",
       "punk-island-2008-dobrohost",
-      "punk-island-2004-dobrohost"
+      "punk-island-2004-dobrohost",
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38",
+      "punkreas-2006-01-28-banska-bystrica-kd-podlavice"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -6432,7 +6445,9 @@
     "id": "punkreas",
     "name": "PUNKREAS",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk-metal"
+    ],
     "sources": [
       "src-punkgen-2026-archive",
       "src-punk-island-2004-metalopolis",
@@ -6442,20 +6457,34 @@
       "src-punk-island-2006-setlist",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-punkreas-ravenclaw-live-archive",
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkreas-sitnan-concert-archive",
+      "src-punkreas-bandzone-profile"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Bandzone profile identifies Punkreas as a punk-metal band from Moldava nad Bodvou, formed in the mid-1990s; concert identity and country also supported by archival listings.",
     "event_ids": [
       "punk-island-2004-dobrohost",
       "punk-island-2008-dobrohost",
       "cestujuci-punk-island-2026-kosice",
       "cestujuci-punk-island-2026-bratislava",
-      "punk-island-2006-dobrohost"
+      "punk-island-2006-dobrohost",
+      "punkreas-2004-05-15-moldava-reduta",
+      "punkreas-2004-12-18-moldava-reduta",
+      "punkreas-2005-02-05-kosice-butterfly",
+      "punkreas-2005-05-13-bardejov-rocker-cafe",
+      "punkreas-2005-05-21-trencin-hala-somer-merina",
+      "punkreas-2005-05-27-zvolen-ave-pub",
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38",
+      "punkreas-2005-11-18-kosice-butterfly",
+      "punkreas-2006-01-28-banska-bystrica-kd-podlavice",
+      "punkreas-2016-09-01-opatovce-punkaci-detom"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Moldava nad Bodvou",
+    "url": "https://www.punkreas.sk/",
     "phone": null
   },
   {
@@ -10234,10 +10263,13 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-punkreas-punkgen-2005-archive"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2024_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "punkreas-2005-05-21-trencin-hala-somer-merina"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -10326,13 +10358,15 @@
       "src-tri-grose-bandzone",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "origin_city_and_punk_genre_confirmed_by_band_profile",
     "event_ids": [
       "punkaci-detom-2025",
       "punkfloid-2006-03-10-havlickuv-brod-effect-music-club-punk-proti-proudu",
-      "punk-island-2008-dobrohost"
+      "punk-island-2008-dobrohost",
+      "punkreas-2006-01-28-banska-bystrica-kd-podlavice"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -10358,7 +10392,8 @@
       "src-punk-island-2007-ticketportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-punkreas-punkgen-2005-archive"
     ],
     "verification": "Official band website identifies Odpad as a punk band from Martin, Slovakia, formed in 1995; it documents later metal elements while maintaining punk as the band's core style.",
     "event_ids": [
@@ -10370,7 +10405,8 @@
       "punk-island-2007-dobrohost",
       "punk-island-2008-dobrohost",
       "cestujuci-punk-island-2027-banska-bystrica",
-      "punk-island-2005-dobrohost"
+      "punk-island-2005-dobrohost",
+      "punkreas-2005-05-21-trencin-hala-somer-merina"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -14311,10 +14347,14 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-stopif-punx-summer-2026"
+      "src-stopif-punx-summer-2026",
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "name_confirmed_by_event_listing; origin pending separate verification",
-    "event_ids": [],
+    "event_ids": [
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -15852,12 +15892,14 @@
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
       "src-punk-island-2008-punkgen",
-      "src-hoten-toten-bandzone"
+      "src-hoten-toten-bandzone",
+      "src-punkreas-punkgen-2005-archive"
     ],
     "verification": "Bandzone profile identifies HT as Bratislava punk-rock band Hoten Toten, formed in 1990; HT is the established abbreviation.",
     "event_ids": [
       "punk-island-2004-dobrohost",
-      "punk-island-2008-dobrohost"
+      "punk-island-2008-dobrohost",
+      "punkreas-2005-02-05-kosice-butterfly"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -15902,11 +15944,13 @@
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal",
       "src-karpina-hudba-sk",
-      "src-karpina-bandzone"
+      "src-karpina-bandzone",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "Hudba.sk identifies Karpina as a Slovak punk-rock band; Bandzone profile lists Bratislava.",
     "event_ids": [
-      "punk-island-2005-dobrohost"
+      "punk-island-2005-dobrohost",
+      "punkreas-2016-09-01-opatovce-punkaci-detom"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -16659,11 +16703,14 @@
     "sources": [
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist"
+      "src-punk-island-2006-setlist",
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkreas-sitnan-concert-archive"
     ],
     "verification": "lineup_mention_identity_and_origin_unverified",
     "event_ids": [
-      "punk-island-2006-dobrohost"
+      "punk-island-2006-dobrohost",
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -17249,11 +17296,13 @@
     "sources": [
       "src-punk-island-2007-punkportal",
       "src-punk-island-2007-ticketportal",
-      "src-fatal-error-bandzone"
+      "src-fatal-error-bandzone",
+      "src-punkreas-punkgen-2005-archive"
     ],
     "verification": "Bandzone profile for Error (Holíč) states the group previously performed as Fatal Error and identifies it as a Slovak punk-rock band formed in 2004 in Holíč; 2007 festival listing is chronologically consistent.",
     "event_ids": [
-      "punk-island-2007-dobrohost"
+      "punk-island-2007-dobrohost",
+      "punkreas-2005-05-21-trencin-hala-somer-merina"
     ],
     "tour_ids": [],
     "status": "pending",
