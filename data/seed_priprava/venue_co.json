@@ -1,0 +1,94 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-collosseum-kosice",
+    "name": "Collosseum Club",
+    "name_normalized": "collosseumclub",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Košice",
+    "city_id": null,
+    "address": "Vrátna 639/70, Košice, Slovakia",
+    "postal_code": "040 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.collosseum.sk/",
+    "website_domain": "collosseum.sk",
+    "website_verification_status": "linked_from_city_tourism_and_directory",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": "koncerty@collosseum.sk",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Košický undergroundový koncertní klub se zaměřením na punk, hardcore, metal, ska, reggae a alternativní scénu.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "address_variants": [
+      "Dominikánske námestie 580/35, Košice, Slovakia"
+    ],
+    "sources": [
+      {
+        "key": "source-collosseum-visitkosice",
+        "role": "city_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "country",
+          "postal_code",
+          "website",
+          "venue_type"
+        ]
+      },
+      {
+        "key": "source-collosseum-ticketlive",
+        "role": "venue_directory",
+        "supports": [
+          "name",
+          "address_variant",
+          "city",
+          "country",
+          "website"
+        ]
+      },
+      {
+        "key": "source-collosseum-zlatestranky",
+        "role": "business_directory",
+        "supports": [
+          "name",
+          "address",
+          "email",
+          "website"
+        ]
+      },
+      {
+        "key": "source-punkgen-nochoice-dph-2006",
+        "role": "concert_at_venue",
+        "supports": [
+          "name",
+          "city",
+          "event_date"
+        ]
+      },
+      {
+        "key": "source-punkgen-rozpor-incident-2006",
+        "role": "concert_at_venue",
+        "supports": [
+          "name",
+          "city",
+          "event_date"
+        ]
+      }
+    ],
+    "notes": "Visit Košice uvádí Vrátna 639/70; TicketLIVE uvádí Dominikánske námestie 580/35. Obě adresy jsou zachovány jako varianty téhož klubu; vstup je podle městského profilu na Dominikánském náměstí. GPS nebyly ověřeny.",
+    "status": "active"
+  }
+]

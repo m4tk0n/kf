@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 134,
-    "events": 8,
-    "venues": 2,
-    "sources": 85
+    "bands": 136,
+    "events": 10,
+    "venues": 3,
+    "sources": 91
   },
   "open_tasks": [
     {
@@ -62,6 +62,12 @@
       "type": "venue_identity",
       "status": "todo",
       "description": "Dohledat přesné číslo domu a GPS bývalého klubu Santa Fé na ulici Fraňa Mojtu v Nitře; nyní je doložena pouze ulice."
+    },
+    {
+      "id": "NO-CHOICE-IDENTITY",
+      "type": "band_identity",
+      "status": "todo",
+      "description": "Ověřit identitu No Choice z koncertu 2. 9. 2006 v Košicích; neztotožňovat bez důkazu s One Choice."
     }
   ]
 }

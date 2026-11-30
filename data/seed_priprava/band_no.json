@@ -42,5 +42,59 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 6; profil čeká na samostatné ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-nochoice",
+    "name": "No Choice",
+    "name_normalized": "nochoice",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "melodic US punk rock"
+    ],
+    "genre": "melodic US punk rock",
+    "genre_id": null,
+    "description": "Kapela uvedená v reportu PUNKGEN z koncertu v Collosseu v Košicích 2. 9. 2006. Report ji popisuje jako melodický US punk rock; skupina hrála před DPH.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.75,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-punkgen-nochoice-dph-2006",
+        "role": "concert_report",
+        "supports": [
+          "name",
+          "genre",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Identita není zatím rozlišena. Název No Choice je obecný; neslučovat s kapelou One Choice z Košic bez přímého důkazu. Země, město, web, sociální sítě a kontakty zůstávají null.",
+    "status": "pending"
   }
 ]

@@ -917,6 +917,50 @@
     "event-dph-rozpor-degradace-bulbulators-skampararas-nitra-2004-03-27": {
       "type": "event",
       "file": "event_2004_dp.json"
+    },
+    "band-incident": {
+      "type": "band",
+      "file": "band_in.json"
+    },
+    "band-nochoice": {
+      "type": "band",
+      "file": "band_no.json"
+    },
+    "source-punkgen-nochoice-dph-2006": {
+      "type": "source",
+      "file": "source_pu.json"
+    },
+    "source-punkgen-rozpor-incident-2006": {
+      "type": "source",
+      "file": "source_pu.json"
+    },
+    "source-collosseum-visitkosice": {
+      "type": "source",
+      "file": "source_co.json"
+    },
+    "source-collosseum-ticketlive": {
+      "type": "source",
+      "file": "source_co.json"
+    },
+    "source-collosseum-zlatestranky": {
+      "type": "source",
+      "file": "source_co.json"
+    },
+    "source-incident-databaza": {
+      "type": "source",
+      "file": "source_in.json"
+    },
+    "venue-collosseum-kosice": {
+      "type": "venue",
+      "file": "venue_co.json"
+    },
+    "event-nochoice-dph-kosice-collosseum-2006-09-02": {
+      "type": "event",
+      "file": "event_2006_no.json"
+    },
+    "event-rozpor-incident-kosice-collosseum-2006-10-28": {
+      "type": "event",
+      "file": "event_2006_ro.json"
     }
   }
 }

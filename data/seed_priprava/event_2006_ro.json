@@ -1,0 +1,80 @@
+[
+  {
+    "type": "event",
+    "key": "event-rozpor-incident-kosice-collosseum-2006-10-28",
+    "name": "Rozpor, Incident",
+    "event_type": "concert",
+    "date_from": "2006-10-28",
+    "date_to": "2006-10-28",
+    "time_start": null,
+    "time_end": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Košice",
+    "city_id": null,
+    "venue_key": "venue-collosseum-kosice",
+    "description": "Koncert bratislavské kapely Rozpor a kapely Incident v Collosseum Club v Košicích.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": "Vrátna 639/70, Košice, Slovakia",
+    "postal_code": "040 01",
+    "confidence": 0.99,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "bands": [
+      {
+        "band_key": "band-rozpor",
+        "day": "2006-10-28",
+        "participation_status": "performed"
+      },
+      {
+        "band_key": "band-incident",
+        "day": "2006-10-28",
+        "participation_status": "performed"
+      }
+    ],
+    "lineup_variants": [
+      {
+        "source_key": "source-punkgen-rozpor-incident-2006",
+        "lineup": [
+          {
+            "name": "Rozpor",
+            "day": "2006-10-28",
+            "sort_order": 1,
+            "band_key": "band-rozpor",
+            "participation_status": "performed"
+          },
+          {
+            "name": "Incident",
+            "day": "2006-10-28",
+            "sort_order": 2,
+            "band_key": "band-incident",
+            "participation_status": "performed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-punkgen-rozpor-incident-2006",
+        "role": "contemporary_concert_report",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "lineup",
+          "performance_order"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Report uvádí, že dění začalo přibližně kolem 21. hodiny; přesný čas začátku není uložen. Popisuje Rozpor jako první kapelu a Incident jako druhou.",
+    "status": "pending"
+  }
+]

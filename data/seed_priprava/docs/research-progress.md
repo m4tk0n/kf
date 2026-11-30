@@ -32,10 +32,10 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** koncertní historie kapel z Punk Island – rekurzivní rozšiřování do dalších koncertů a míst.
-- **Poslední uložená jednotka:** 27. 3. 2004, Nitra, Santa Fé – DPH, Rozpor, Degradace, Bulbulators a Skampararas; The Analogs byli plánovaní, ale nahrazeni Bulbulators. Event `event_2004_dp.json`, venue `venue_sa.json`.
-- **Venue:** Santa Fé je doloženo na ulici Fraňa Mojtu v Nitře; později přestavěno na biliardový klub. Číslo domu a GPS nejsou ověřeny.
-- **Profily doplněné:** Degradace (Ostrava, CZ), Bulbulators (Slezsko, PL), The Analogs (Szczecin, PL). Analogs mají status pouze plánované/nahrazené.
-- **Další úkol:** rozšířit koncertní historii DPH, Rozpor a Degradace do dalších doložených koncertů; paralelně dohledat přesnou adresu Santa Fé a úplné line-upy Punk Island 2002–2008.
+- **Poslední uložené jednotky:** 2. 9. 2006 No Choice + DPH a 28. 10. 2006 Rozpor + Incident, oba koncerty v Collosseum Club, Košice. Soubory `event_2006_no.json` a `event_2006_ro.json`.
+- **Venue:** Collosseum Club, Vrátna 639/70, Košice; alternativní adresa Dominikánske námestie 580/35 zachována jako druhá varianta. Web a kontaktní e-mail doloženy; GPS null.
+- **Profily doplněné:** Incident (Košice, později Poprad / Spišská Nová Ves) s Bandzone profilem a historií. No Choice je zatím neidentifikovaná kapela, profil zůstává pending.
+- **Další úkol:** ověřit identitu No Choice a pokračovat koncertní historií DPH, Rozpor a Incident; současně doplňovat neúplné festivalové line-upy 2002–2008.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -247,3 +247,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita koncertu 27. 3. 2004: 6 účastí včetně plánovaných The Analogs nahrazených Bulbulators, všechny band/source reference existují. Venue Santa Fé má doloženou ulici Fraňa Mojtu; adresa bez čísla a GPS null. | `event_2004_dp.json`, `venue_sa.json`, `index.json`, `status.json` | `3097db1f4e92494a41f5f3303d2e1b76685d0e0a` | Rozšířit koncertní historii DPH, Rozpor, Degradace a dalších kapel. |
+
+
+| 2026-11-30 | Přidány koncerty No Choice + DPH (2. 9. 2006) a Rozpor + Incident (28. 10. 2006) v Collosseum Club, Košice. Založen venue profil s dvěma doloženými adresními variantami, webem a e-mailem. Doplněn profil Incident; No Choice zůstává neidentifikovaný a pending. | `event_2006_no.json`, `event_2006_ro.json`, `venue_co.json`, `band_in.json`, `band_no.json`, `source_*.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Ověřit No Choice a pokračovat dalšími koncerty kapel. |
