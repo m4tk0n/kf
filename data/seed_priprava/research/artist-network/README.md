@@ -6,7 +6,7 @@ Repozitář: `m4tk0n/kf`, větev `main`
 
 ## Aktuální stav seedu
 
-- Kapely: 254
+- Kapely: 255
 - Akce: 157
 - Místa: 103
 - Zdroje: 339
