@@ -270,3 +270,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Zdroje: oficiální koncertní archivy Punk Floid, Volant, Nežfaleš a Totální nasazení a konkrétní detaily akcí Punk Floid.
 - Rozsah této dávky je první ověřený výběr, nikoli úplná kontrola všech 768 kapel. Další průchod má pokračovat po prioritních CZ/SK kapelách a hledat alespoň jednu doloženou akci 2026 na kapelu, kde existuje veřejný archiv.
 - Všechna data zůstávají `pending`; produkce nebyla změněna.
+
+
+## Koncertní síť 2026 – druhý průchod (30. 11. 2026)
+- Doplněno dalších 11 akcí: Pivnica/Fajront v Liptovském Mikuláši; koncerty Pivnica, NÄ, Empty Hall of Fame, Thalidomie, Causa Motiva, My o Vlkoch a Dimenzia X v Nitře a Košicích; šest akcí Slobodné Európy včetně posledních koncertů před pauzou; Zuby nehty v KC Kaštan.
+- Nové propojené kapely z této dávky: Pivnica, Fajront, The Plan C, NÄ, Empty Hall of Fame, Thalidomie, Causa Motiva, My o Vlkoch, Dimenzia X, Adacta, Remdik, Tvoi Postoi, Slobodná Európa, Chiki Liki Tu-a, Bez ladu a skladu a Zuby nehty. Všechny už mají existující profily.
+- Doplněno nové místo Sakura klub Zvolen s adresou z oficiálního webu. Ostatní místa byla propojena na existující venue IDs.
+- PUNKGEN uvádí line-upy 31. 1., 6. 11., 7. 11. a 4. 12. 2026; oficiální web Slobodné Európy a tisková zpráva dokládají podzimní a vánoční termíny. Zuby nehty / Pěnička kurpunk je doloženo událostním katalogem; druhá kapela zůstává textovým účinkujícím bez profilu.
+- Souhrn po dvou průchodech: 23 akcí, 25 kapel z první dávky + další existující kapely v druhé dávce, 12 zdrojů přidaných v této druhé dávce a 1 nové místo. Každá akce má doložené vazby Band → Event → Venue; hloubka je přesně 2 hrany.
+- Všechny záznamy zůstávají `pending`; produkce nebyla změněna.
