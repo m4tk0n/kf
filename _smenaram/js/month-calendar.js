@@ -124,6 +124,7 @@ async function renderCalendar() {
             const eventLines = document.createElement('div');
             eventLines.className = 'race-event-lines';
             eventsForDay
+                .filter(event => event.typ !== 'zavod')
                 .slice()
                 .sort((a, b) => (a.datum_od || '').localeCompare(b.datum_od || '') || (a.nazev || '').localeCompare(b.nazev || ''))
                 .forEach(event => {
