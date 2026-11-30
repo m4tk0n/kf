@@ -139,18 +139,20 @@
     "key": "band-houba",
     "name": "Houba",
     "name_normalized": "houba",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ústí nad Labem",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
     "genre_id": null,
-    "description": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
+    "description": "Česká punkrocková kapela z Ústí nad Labem, založená v roce 1995 na troskách grind/punkové kapely SRPŠ.",
+    "website": "https://www.houba.info/",
+    "website_domain": "houba.info",
+    "website_verification_status": "official_site_opened",
+    "website_verified_at": "2026-11-30",
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
@@ -167,10 +169,10 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1995,
     "members": [],
-    "classification": "unclassified",
-    "confidence": 0.7,
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
@@ -197,8 +199,102 @@
           "name",
           "event_participation"
         ]
+      },
+      {
+        "key": "source-houba-official-biography",
+        "role": "official_band_biography",
+        "supports": [
+          "name",
+          "formed",
+          "country",
+          "city",
+          "genre",
+          "band_history",
+          "SRPŠ predecessor",
+          "Punk Floid split album",
+          "Leniwiec split album"
+        ]
+      },
+      {
+        "key": "source-houba-official-concert-archive",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "event dates",
+          "event names",
+          "cities",
+          "venues",
+          "Houba participation",
+          "historical venue concert links",
+          "annual concert archive 1996–2027"
+        ]
+      },
+      {
+        "key": "source-houba-jaro-vision-days-2026",
+        "role": "official_band_tour_announcement",
+        "supports": [
+          "2026-03-20 Klatovy KC Falcon",
+          "2026-03-21 Brno První patro",
+          "2026-04-10 České Budějovice Fabrika",
+          "2026-04-11 Ostrava Barrák",
+          "2026-04-17 Odolena Voda KD",
+          "2026-04-18 Nová Role KD",
+          "2026-04-24 Uherské Hradiště Mír",
+          "2026-04-25 Praha Modrá Vopice",
+          "Houba and Vision Days participation"
+        ]
+      },
+      {
+        "key": "source-houba-podzim-nezfales-jet8-2026",
+        "role": "official_band_concert_announcement",
+        "supports": [
+          "2026-09-04 Litoměřice Baronka",
+          "2026-09-18 Jindřichův Hradec Lucky Perry",
+          "2026-10-02 Kladno Auto Da Fé",
+          "2026-10-03 Liberec Bunkr",
+          "2026-10-16 Vimperk Zlatá hvězda",
+          "2026-10-23 Košice Colosseum",
+          "2026-10-24 Žilina Smer klub 77",
+          "2026-11-06 Znojmo Gogo",
+          "2026-11-07 Praha Rock Café",
+          "2026-11-20 Most Rokáč Vinohrady",
+          "2026-11-21 Strakonice Prostor1415",
+          "2026-11-21 Rokycany U Pardála",
+          "Nežfaleš",
+          "Jet8",
+          "Driák",
+          "Bermudskej kvádr",
+          "Takhle vole",
+          "Supertesla",
+          "Tom77",
+          "Sex Deviants"
+        ]
+      },
+      {
+        "key": "source-houba-nezfales-tour-2026",
+        "role": "official_band_tour_announcement",
+        "supports": [
+          "2026-11-06 Znojmo Gogo",
+          "2026-11-07 Praha Rock Café",
+          "Houba",
+          "Nežfaleš",
+          "Supertesla"
+        ]
+      },
+      {
+        "key": "source-houba-2024-tour-archive",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "2024-02-23 Praha Vagon – Houba/Volant Tour",
+          "2024-03-08 Uherské Hradiště Mír – Houba/Punk Floid Tour",
+          "2024-03-09 Opava Art – Houba/Volant Tour",
+          "2024-03-16 České Budějovice Fabrika – Houba/Volant Tour",
+          "2024-04-19 Děčín Garage Noir – Houba/Volant Tour",
+          "Houba",
+          "Volant",
+          "Punk Floid"
+        ]
       }
     ],
-    "notes": "Kapela je doložena v line-upu Neziskovky neziskovkám v Ústí nad Labem dne 28. 10. 2006. Samostatný profil a identita čekají na ověření."
+    "notes": "Oficiální biografie potvrzuje vznik v roce 1995 v Ústí nad Labem na troskách kapely SRPŠ. Oficiální web má ročníkové koncertní archivy 1996–2027 a detailní stránky jednotlivých akcí. V roce 2024 uvádí pojmenované Houba/Volant Tour a Houba/Punk Floid Tour; v roce 2026 společné jarní koncerty s Vision Days a podzimní koncerty s Nežfaleš/Jet8. Spolupráce a společné koncerty se evidují po jednotlivých doložených zastávkách; turné se zakládá pouze při doloženém společném projektu."
   }
 ]
