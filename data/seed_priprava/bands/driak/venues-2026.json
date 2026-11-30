@@ -557,5 +557,78 @@
     "gps": null,
     "phone": "+420 313 512 494",
     "url": "https://www.kulturnicentrum.cz/"
+  },
+  {
+    "id": "smer-klub-77-zilina",
+    "name": "Smer Klub 77",
+    "city": "Žilina",
+    "country_code": "SK",
+    "address": "Romualda Zaymusa 72/8, 010 01 Žilina, Slovensko",
+    "gps": {
+      "latitude": 49.221554,
+      "longitude": 18.740007
+    },
+    "phone": "+421 903 504 978",
+    "url": "https://www.smer77.sk/",
+    "source_ids": [
+      "src-driak-venue-smer77"
+    ],
+    "status": "contact_and_address_verified"
+  },
+  {
+    "id": "melodka-pisarecka-brno",
+    "name": "Melodka",
+    "city": "Brno",
+    "country_code": "CZ",
+    "address": "Pisárecká 525/7a, 603 00 Brno, Česko",
+    "gps": null,
+    "phone": "+420 733 669 731",
+    "url": "https://melodka.cz/",
+    "source_ids": [
+      "src-driak-venue-melodka-current"
+    ],
+    "status": "contact_and_address_verified"
+  },
+  {
+    "id": "bunkr-club-liberec",
+    "name": "Bunkr club",
+    "city": "Liberec",
+    "country_code": "CZ",
+    "address": "nám. Tržní 876/11, 460 01 Liberec, Česko",
+    "gps": null,
+    "phone": "+420 725 293 312",
+    "url": "https://www.facebook.com/Bunkrrockclub",
+    "source_ids": [
+      "src-driak-venue-bunkr"
+    ],
+    "status": "contact_and_address_verified"
+  },
+  {
+    "id": "zkusebna-art-club-frydek-mistek",
+    "name": "Zkušebna Art Club",
+    "city": "Frýdek-Místek",
+    "country_code": "CZ",
+    "address": "Heydukova 85, 738 01 Frýdek-Místek, Česko",
+    "gps": null,
+    "phone": "+420 775 494 115",
+    "url": "https://www.zkusebna.club/",
+    "source_ids": [
+      "src-driak-venue-zkusebna"
+    ],
+    "status": "contact_and_address_verified"
+  },
+  {
+    "id": "divadlo-pod-lampou-plzen",
+    "name": "Divadlo pod lampou",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "address": "Havířská 11, 301 00 Plzeň, Česko",
+    "gps": null,
+    "phone": "+420 602 211 324",
+    "url": "https://podlampou.cz/",
+    "source_ids": [
+      "src-driak-venue-podlampou"
+    ],
+    "status": "contact_and_address_verified"
   }
 ]
