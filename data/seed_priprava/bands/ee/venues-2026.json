@@ -163,17 +163,18 @@
   },
   {
     "id": "naplavka-karlovy-vary",
-    "name": "Náplavka",
+    "name": "Pivnice Club Náplavka",
     "city": "Karlovy Vary",
     "country_code": "CZ",
-    "address": null,
+    "address": "U Koupaliště 860/1, 360 05 Karlovy Vary, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-naplavka"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 725 455 420",
+    "url": "https://www.clubnaplavka.cz/"
   },
   {
     "id": "vagon-praha",
@@ -420,28 +421,30 @@
   },
   {
     "id": "strakonice-strakonice",
-    "name": "Strakonice",
+    "name": "Letní kino Strakonice",
     "city": "Strakonice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Pod Hradem 9, 386 01 Strakonice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-strakonice"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 383 311 530",
+    "url": "https://www.kultura.strakonice.cz/"
   },
   {
     "id": "brandysek-brandysek-u-kladna",
-    "name": "Brandýsek",
+    "name": "Areál bývalé vodárny",
     "city": "Brandýsek u Kladna",
     "country_code": "CZ",
-    "address": null,
+    "address": "Slánská 47, 273 41 Brandýsek, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-brandysek"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -451,11 +454,12 @@
     "name": "Náměstí J. A. Alise",
     "city": "Příbram",
     "country_code": "CZ",
-    "address": null,
+    "address": "náměstí J. A. Alise, 261 01 Příbram VI, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-pribram"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -483,39 +487,48 @@
     "name": "Kemp Velký Vír",
     "city": "Velký Vír",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kemp Velký Vír, Kožlí, 398 04 Kožlí, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-velky-vir"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.5246,
+      "longitude": 14.1607
+    },
     "phone": null,
     "url": null
   },
   {
     "id": "libcice-nad-vltavou-libcice-nad-vltavou",
-    "name": "Libčice nad Vltavou",
+    "name": "Prostor pod Chýnovským hájem",
     "city": "Libčice nad Vltavou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Chýnov 252, 252 66 Libčice nad Vltavou, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-libcice"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 50.1925594,
+      "longitude": 14.3485306
+    },
     "phone": null,
     "url": null
   },
   {
     "id": "manetin-manetin",
-    "name": "Manětín",
+    "name": "Areál u Kulturního domu Manětín",
     "city": "Manětín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Manětín 253, 331 62 Manětín, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-manetin"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -554,17 +567,18 @@
   },
   {
     "id": "loket-loket",
-    "name": "Loket",
+    "name": "Přírodní amfiteátr Loket",
     "city": "Loket",
     "country_code": "CZ",
-    "address": null,
+    "address": "Zámecká 67/10, 357 33 Loket, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-loket"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "http://www.loket.cz/kulturni-akce/prirodni-amfiteatr-loket/"
   },
   {
     "id": "areal-hasicskeho-hriste-za-teplarnou-brnenec",
@@ -586,31 +600,36 @@
   },
   {
     "id": "hluboka-nad-vltavou-hluboka-nad-vltavou",
-    "name": "Hluboká nad Vltavou",
+    "name": "Postřižinská zahrada – Přístaviště Hamry",
     "city": "Hluboká nad Vltavou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Hamry, 373 41 Hluboká nad Vltavou, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-hluboka"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
   },
   {
     "id": "podebrady-podebrady",
-    "name": "Poděbrady",
+    "name": "Areál Barvy léta – louka u Jezera",
     "city": "Poděbrady",
     "country_code": "CZ",
-    "address": null,
+    "address": "louka vedle koupaliště Jezero, 290 01 Poděbrady, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-podebrady"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "address_verified",
+    "gps": {
+      "latitude": 50.1375944,
+      "longitude": 15.1194194
+    },
+    "phone": "+420 731 587 787",
+    "url": "https://www.barvyleta.cz/"
   },
   {
     "id": "bustehrad-u-lidic-bustehrad",
@@ -628,14 +647,15 @@
   },
   {
     "id": "soprec-soprec",
-    "name": "Sopřeč",
+    "name": "Areál pohostinství Sopřeč",
     "city": "Sopřeč",
     "country_code": "CZ",
-    "address": null,
+    "address": "Sopřeč 72, 533 16 Sopřeč, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-soprec"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
