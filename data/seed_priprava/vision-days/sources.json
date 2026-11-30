@@ -156,5 +156,102 @@
       "concert_activity",
       "festival_lineups"
     ]
+  },
+  {
+    "id": "src-vagon-official",
+    "name": "Vagon – oficiální web a kontakt",
+    "url": "https://www.vagon.cz/kontakt.php",
+    "publisher": "Vagon",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_operator"
+    ]
+  },
+  {
+    "id": "src-prague-city-tourism",
+    "name": "Prague City Tourism – Vagon",
+    "url": "https://prague.eu/cs/objevujte/vagon-music-pub-club/",
+    "publisher": "Prague City Tourism",
+    "source_type": "city_tourism_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_location"
+    ]
+  },
+  {
+    "id": "src-zivak-directory",
+    "name": "Multižánrový Klub Živák – katalog",
+    "url": "https://www.firmy.cz/detail/13614719-multizanrovy-klub-zivak-rakovnik-ii.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-prvni-patro-official",
+    "name": "První Patro – oficiální kontakt",
+    "url": "https://patrobrno.cz/kontakt/",
+    "publisher": "První Patro",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-kotelna-official",
+    "name": "Kotelna Litomyšl – oficiální web",
+    "url": "https://www.mckotelna.cz/",
+    "publisher": "Music Club Kotelna",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_contact"
+    ]
+  },
+  {
+    "id": "src-litomysl-kotelna-history",
+    "name": "Město Litomyšl – historie Music Club Kotelna",
+    "url": "https://www.litomysl.cz/kultura/music_club_kotelna_",
+    "publisher": "Město Litomyšl",
+    "source_type": "municipal_venue_history",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_history",
+      "opening_date"
+    ]
+  },
+  {
+    "id": "src-na-rampe-official",
+    "name": "Na Rampě – oficiální web",
+    "url": "https://d-club.cz/na-rampe",
+    "publisher": "D-Club",
+    "source_type": "official_venue",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_description"
+    ]
+  },
+  {
+    "id": "src-marianskelazne-na-rampe",
+    "name": "Mariánské Lázně – katalog Club Na Rampě",
+    "url": "https://www.marianskelazne.cz/katalog-firem-marianske-lazne/kultura/kluby/club-na-rampe/",
+    "publisher": "Město Mariánské Lázně",
+    "source_type": "municipal_venue_directory",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_history"
+    ]
   }
 ]
