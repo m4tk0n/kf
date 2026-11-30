@@ -62,6 +62,7 @@ function assetVersion($relativePath) {
         <span id="races-year-display"></span>
         <span id="next-races-year" class="nav-btn">&gt;</span>
     </div>
+    <div id="races-next-event-info" class="races-next-event hidden" aria-live="polite"></div>
     <div id="races-container" class="races-container"></div>
 </div>
 
