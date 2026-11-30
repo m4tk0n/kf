@@ -6,7 +6,7 @@
     "bands": 147,
     "events": 20,
     "venues": 10,
-    "sources": 121
+    "sources": 126
   },
   "open_tasks": [
     {
@@ -92,6 +92,12 @@
       "type": "band_identity",
       "status": "todo",
       "description": "Dohledat identitu a samostatný profil kapely Mínusová stabilita, zatím doložené pouze koncertem v Hlava 22 3. 12. 2005."
+    },
+    {
+      "id": "FIALKY-2026-VENUES",
+      "type": "venue_profile_completion",
+      "status": "in_progress",
+      "description": "Doplnit a ověřit samostatné profily 11 fyzických míst z 12 zastávek turné God Save The Punk II (2026) The Fialky + SPS; akce slouží jako zdroj vazeb, nebudou se v této větvi zakládat."
     }
   ]
 }

@@ -31,11 +31,13 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie bratislavské Oi!/punk scény – Rozpor, DPH, Incident, Stanaz a propojená místa.
-- **Poslední uložená jednotka:** 3. 12. 2005, Bratislava, Hlava 22 – Začiatok Konca, Tí z Lode, DPH, Stanaz, Mínusová stabilita. Event `event_2005_za.json`, venue `venue_ha.json`.
-- **Mínusová stabilita:** založen základní profil z jediného koncertního záznamu; další identita neověřena.
-- **Venue Hlava 22:** doložen pouze název a město; adresa a GPS null.
-- **Další úkol:** dohledat přesnou adresu Hlava 22 a profil Mínusové stability; pokračovat koncertní historií DPH a Stanaz.
+- **Aktivní větev:** The Fialky – koncertní síť roku 2026, společné podzimní turné God Save The Punk II se SPS.
+- **Profil The Fialky:** doplněno město Praha, punk rock / 77 punk, vznik 2. 2. 2000, oficiální web, Facebook, Bandzone, booking e-mail a telefon, členové a historie sestavy.
+- **Profil SPS:** doplněno město Praha, punk, vznik 1988, Bandzone, veřejný kontaktní e-mail a současná sestava.
+- **Turné:** oficiální oznámení z 13. 9. 2026 potvrzuje 12 zastávek a 11 odlišných fyzických míst: MC Fabrika (České Budějovice), MKS (Kolín), Rock Café (Praha; 2 data), Bílej Medvěd (Plzeň), První Patro (Brno), MC Kotelna (Litomyšl), Divadlo Pod Čarou (Písek), Barrák (Ostrava), KD Klobučan (Valašské Klobouky), Willax Club (Mladá Boleslav), KD Vltava (Kralupy nad Vltavou).
+- **Rozsah této větve:** sbírat a doplňovat kapely a pořadatelská místa; koncerty a turné používat jako důkazy vazeb. Nezakládat duplicitní event záznamy.
+- **Další úkol:** ověřit identitu a adresy všech 11 míst, začít u MC Fabrika, MKS Kolín a Rock Café; následně hledat další české kapely a pořadatele propojené s těmito místy.
+- **Pozastavená větev:** Punk Island SK – Dobrohošť 2002–2008; její úkoly zůstávají zachovány.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -307,3 +309,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita eventu Hlava 22: správný soubor `event_2005_za.json`, všech pět band keys a source key existují. Venue Hlava 22 má pouze doložený název a město; adresa a GPS zůstávají null. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json` | `9f3a216e2369bdf0a089c7c610f5ad3ac507b6bb` | Dohledat adresu Hlava 22 a profil Mínusové stability. |
+
+
+| 2026-11-30 | Obnovena větev The Fialky 2026. Doplněny profily The Fialky a SPS z oficiálních profilů a kontaktních zdrojů. Uloženo oficiální oznámení turné God Save The Punk II se 12 zastávkami a 11 fyzickými místy jako zdroj propojení; event záznamy se v této větvi nezakládají. | `band_th.json`, `band_sp.json`, `source_th.json`, `source_sp.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Ověřit a doplnit profily 11 pořadatelských míst turné. |

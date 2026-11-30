@@ -4,20 +4,94 @@
     "key": "band-sps",
     "name": "SPS",
     "country": "CZ",
-    "genres": [],
-    "classification": "unclassified",
+    "genres": [
+      "punk"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
       {
-        "key": "source-punkgen-2006-program",
-        "role": "festival_lineup",
+        "key": "source-sps-bandzone",
+        "role": "band_profile_and_biography",
         "supports": [
           "name",
-          "festival_participation"
+          "country",
+          "city",
+          "genre",
+          "formed",
+          "members",
+          "email",
+          "band_history"
+        ]
+      },
+      {
+        "key": "source-thefialky-god-save-punk-ii-2026",
+        "role": "joint_tour_announcement",
+        "supports": [
+          "association_with_the_fialky",
+          "2026_tour",
+          "12_tour_stops"
         ]
       }
     ],
-    "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
-    "status": "pending"
+    "notes": "Bandzone uvádí vznik v Praze v roce 1988, žánr punk, e-mail spska@centrum.cz a sestavu Krkavec, Skleník, Petr Čepelák a Marek Vácha. Oficiální The Fialky tour announcement potvrzuje společné turné v roce 2026.",
+    "status": "pending",
+    "name_normalized": "sps",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Pražská punková kapela založená v roce 1988. Vydala mimo jiné alba Jsme v hajzlu, Podivný dědictví a Před popravčí četou; po rozpadu v druhé polovině 90. let se vrátila v roce 2002. V roce 2026 absolvovala s The Fialky společné turné God Save The Punk II.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/sps",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": "spska@centrum.cz",
+    "emails": [
+      {
+        "address": "spska@centrum.cz",
+        "purpose": "band_contact"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1988,
+    "members": [
+      {
+        "name": "Zdeněk „Krkavec“ Růžička",
+        "role": "kytara, zpěv",
+        "period": "současná sestava uvedená na Bandzone"
+      },
+      {
+        "name": "Jan „Skleník“ Sklenář",
+        "role": "baskytara, zpěv",
+        "period": "současná sestava uvedená na Bandzone"
+      },
+      {
+        "name": "Petr Čepelák",
+        "role": "kytara",
+        "period": "současná sestava uvedená na Bandzone"
+      },
+      {
+        "name": "Marek Vácha",
+        "role": "bicí",
+        "period": "současná sestava uvedená na Bandzone"
+      }
+    ],
+    "confidence": 0.98,
+    "matched_band_id": null
   },
   {
     "type": "band",
