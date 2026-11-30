@@ -123,13 +123,14 @@
     "2026-11-30: doplněny ověřené adresy klubů cross][club Praha (oficiální web: Plynární 1096/23) a HiFi Club Plzeň (Firmy.cz a bbkult.net: náměstí Republiky 105/12, shodný telefon). U historického Cross v Plzni a současné Agory Chrudim nebyla identita/adresa zaměněna; nejednoznačnost Agory zůstává otevřená. Všechny záznamy pending; SQL seed vyžaduje regeneraci.",
     "2026-11-30: doplněny profily Horkýže Slíže (Nitra, SK, vznik 1992), Hoten Toten (Žilina, SK, vznik 1989) a Priessnitz (Jeseník, CZ, vznik 1989). Zároveň doplněno místo Nicoteens Martin – Sever, Zvolenská 29, kde je oznámen koncert Hoten Toten 12. 12. 2026. Všechny nové záznamy jsou pending; propojení koncertu do events.json zůstává samostatným krokem.",
     "2026-11-30: doplněny čtyři profily z ověřených CZ/SK koncertních sestav: Me Against All (Bratislava; hardcore-punk), Cybo (Žilina; punk), Dafy and the Rafters (Bratislava; punk-rock'n'roll) a Upside Down!cz (Litomyšl; punk-rock, vznik 2014). Profily mají samostatné zdroje, všechny záznamy zůstávají pending; vystoupení budou propojena při importu odpovídajících akcí.",
-    "2026-11-30: rozsáhle rozšířen výzkum kapely RozpoR. Doplněny profily dalších 17 účinkujících z doložených sestav 2022–2026, nové zdroje ke koncertní historii a biografii, nová místa Rock Hill Ostrava, 10BAR Trnava a Hospůdka U Pavla; ověřeny/doplněny adresy Pink Whale, BarBar Zvolen, Nové Korzo Ružomberok a Noise Bar Bohuslavice. Neověřená identita a původ kapel zůstaly prázdné/null, všechny záznamy pending."
+    "2026-11-30: rozsáhle rozšířen výzkum kapely RozpoR. Doplněny profily dalších 17 účinkujících z doložených sestav 2022–2026, nové zdroje ke koncertní historii a biografii, nová místa Rock Hill Ostrava, 10BAR Trnava a Hospůdka U Pavla; ověřeny/doplněny adresy Pink Whale, BarBar Zvolen, Nové Korzo Ružomberok a Noise Bar Bohuslavice. Neověřená identita a původ kapel zůstaly prázdné/null, všechny záznamy pending.",
+    "2026-11-30: při následné kontrole odstraněn kolizní druhý záznam JUST WAR; koncertní zdroj byl připojen k již existujícímu profilu JUST WÄR. Opravena úplná adresa Pink Whale podle oficiálního kontaktu."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2050,
-      "bands": 562,
+      "bands": 561,
       "venues": 597,
       "sources": 643,
       "tours": 20
