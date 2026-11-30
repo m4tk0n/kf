@@ -217,3 +217,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - V tomto průchodu nebyly vytvořeny duplicitní eventy ani venue entity. Event ID byla ověřena proti profilu PUNK FLOID v `bands.json`; místa byla připojena pouze při jednoznačné shodě v `venues.json`.
 - Uvedení spoluúčinkující jsou jména z archivních položek, nikoli automaticky kompletní sestavy. Neznámé identity zůstávají bez `band_id`; neurčená místa bez `venue_id`. Všechny nové výzkumné vazby zůstávají `pending`.
 - Další fronta: dokončit zbytek archivu PUNK FLOID 2008 (od 21. 11. do 27. 12.), následně rozšířit celé programy festivalových uzlů (Mighty Sounds, Sitňan Fest, Punk do Police, Útulek Fest, Recykl Fest a Pod Parou) a prioritní CZ/SK kapely z nich zařadit do dalších rekurzivních větví. Hloubka maximálně 10 hran; produkce beze změny.
+
+
+## Pod Parou 2008 – dokončení archivu PUNK FLOID 2008 (2026-11-30)
+- `edges-04-lineups-venues.json` doplňuje posledních 8 položek oficiálního archivu PUNK FLOID od 21. 11. do 27. 12. 2008. Tím je průchod archivem 2008 dokončen; kořenová akce Pod Parou 23. 8. zůstává jediným festivalovým uzlem a není duplikována.
+- Závěrečné položky přidávají doložené spoluúčinkující: Sex Deviants a Kohout plaší smrt (Hořovice/Plzeň), The Fialky, Nežfaleš a Proti směru (Matrix), Dying Passion a další (Hajčuk), Confession (Lesnice), Exni!To a Vyčůrat a spát (Bunkr), Tass/RV4/Pray for Death/LPS (Kutná Hora), Wajgl a SPS (Kladno).
+- Celý rok 2008 je nyní pokryt dávkami `edges-01` až `edges-04`: 30 + 29 + 8 nově zpracovaných archivních hran, mimo kořenový festival. Všechny event ID byly ověřeny proti profilu PUNK FLOID; žádný nový event nebyl vytvořen duplicitně.
+- Následuje rozšíření festivalových line-upů a prioritních kapel z těchto společných akcí. Vše zůstává `pending`; produkce beze změny.
