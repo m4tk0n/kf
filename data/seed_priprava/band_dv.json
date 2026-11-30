@@ -1,0 +1,69 @@
+[
+  {
+    "type": "band",
+    "key": "band-dukla-vozovna",
+    "name": "Dukla Vozovna",
+    "name_normalized": "duklavozovna",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "description": "Pardubická punková kapela; oficiální web publikuje koncertní přehled a kontakty. Profil GoOut uvádí vznik na konci roku 1999.",
+    "website": "https://duklavozovna.cz/",
+    "website_domain": "duklavozovna.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-11-30",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": "manager@duklavozovna.cz",
+    "emails": [
+      {
+        "address": "manager@duklavozovna.cz",
+        "label": "kontakt na oficiálním webu"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1999,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.93,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-dukla-vozovna-official",
+        "role": "official_band_website",
+        "supports": [
+          "name",
+          "website",
+          "contact",
+          "concerts"
+        ]
+      },
+      {
+        "key": "source-dukla-vozovna-goout",
+        "role": "band_history",
+        "supports": [
+          "formed",
+          "city"
+        ]
+      }
+    ],
+    "notes": "M-klub výslovně označuje Duklu Vozovnu jako pardubickou punkovou kapelu. GoOut uvádí vznik na konci roku 1999; žánrové štítky zdrojů se liší (punk vs. rock), profil používá punk podle popisu pořadatele.",
+    "status": "pending"
+  }
+]
