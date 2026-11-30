@@ -15,6 +15,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - `bands/davova-psychoza/events-2025.json` – 24 záznamů: 23 zastávek 2025 tour a společná akce Marcel & Davová Psychóza na Subzero.
 - `bands/slobodna-europa/events-2020.json` – koncertní záznam 2020.
 - `bands/slobodna-europa/events-2022.json` – 10 koncertních uzlů z jarního a prosincového Kristove roky Tour 2022; neúplně ověřené venue zůstávají bez katalogové vazby.
+- `bands/slobodna-europa/events-2022-followup.json` – dalších 10 uzlů: Pohoda 2022, Punkáči deťom 2022, letní koncert v Bratislavě, zrušený koncert v Košicích a 6 prosincových zastávek turné.
 - `bands/slobodna-europa/events-2023.json` – Grape, Topfest a Majestic Music Club 2023.
 - `bands/slobodna-europa/events-2024.json` – 10 koncertních a festivalových záznamů.
 - `bands/slobodna-europa/events-2025.json` – 5 koncertních a festivalových záznamů.
@@ -72,3 +73,14 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Některá místa (Dom kultúry ŽSR, Frankie Rock Club, Piano Club a Žiwell) zatím nemají bezpečně potvrzené katalogové ID; vazby zůstávají prázdné a čekají na ověření. Nejsou vytvářeny odhadem.
 - Stav nových záznamů zůstává `pending`; část termínů je doložena oznámením turné, nikoli samostatným potvrzením skutečného odehrání.
 - Další úloha: dohledat detailní potvrzení zbývajících zastávek, ověřit čtyři nepropojená místa a rozšířit line-upy tam, kde existují další doložené účinkující.
+
+
+## Pokračování výzkumu – Slobodná Európa 2022, další uzly (30. 11. 2026)
+- Doplněn soubor `bands/slobodna-europa/events-2022-followup.json` s 10 dalšími uzly. Navazuje na první desítku jarního/zimního turné a neopakuje její event IDs.
+- Letní uzly: Pohoda Festival (7.–9. 7.; přesný den vystoupení Slobodné Európy není doložen), zrušený koncert Slobodná Európa & Catastrofy v Košicích 22. 7., Punkáči deťom (24.–27. 8.; přesný den kapely není doložen) a koncert na Pláži pod Ufom v Bratislavě 27. 8. s harmonogramem Catastrofy 20:00 / Slobodná Európa 21:00.
+- Prosincové uzly: Banská Bystrica 9. 12., Skalica 10. 12., Žilina 17. 12., Bratislava 24. 12., Košice 25. 12. a Prešov 26. 12. 2022. První dvě zastávky mají doplňující nezávislé potvrzení; zbylé čtyři jsou doloženy přehledem turné Nádvorie a zůstávají ohlášené, dokud nebude nalezen report.
+- Zrušený koncert v Košicích je veden jako `cancelled`, nikoli jako odehraná akce. Festivalové datum se nesmí zaměnit za přesný hrací den kapely.
+- Doplněno 8 zdrojů do `sources.json` a 10 event vazeb do profilu `slobodna-europa` v `bands.json`.
+- Doplněna 3 místa do `venues.json`: Robotnícky dom (adresa potvrzena městským programem), Orlovňa (místo potvrzeno, adresa neověřena) a Pláž pod Ufom (místo potvrzeno, adresa neověřena). Všechna zůstávají `pending`.
+- U Punkáči deťom je uložen zveřejněný lineup jako názvy účinkujících. Jednotlivé band IDs se doplní až po deduplikaci; nevytvářet nové kapely jen podle textové varianty názvu.
+- Další úloha: dohledat přesný hrací den Slobodné Európy na Pohodě a Punkáči deťom, ověřit čtyři zbývající prosincové zastávky a rozpracovat festivalový lineup Punkáči deťom jako samostatnou síť kapel a dalších akcí.
