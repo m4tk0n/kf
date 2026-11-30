@@ -8894,5 +8894,59 @@
       "event_use"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-indianska-rezervace-bandzone",
+    "name": "Indiánská Rezervace – oficiální profil a historie",
+    "url": "https://bandzone.cz/ir?at=info",
+    "publisher": "Bandzone.cz",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genre",
+      "formation_year",
+      "members",
+      "history",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-plesnivy-fazole-bandzone",
+    "name": "Plesnivý Fazole – profil kapely a členové",
+    "url": "https://bandzone.cz/plesnivyfazole?at=info",
+    "publisher": "Bandzone.cz",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genre",
+      "formation_year",
+      "members",
+      "discography",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-u-pardala-plzenskekapely",
+    "name": "U Pardála – profil klubu, adresa a koncertní archiv",
+    "url": "https://www.plzenskekapely.cz/kluby/hospudka-u-pardala",
+    "publisher": "PlzeňskéKapely.cz",
+    "source_type": "venue_profile_and_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "address",
+      "concert_archive",
+      "performers"
+    ],
+    "status": "pending"
   }
 ]
