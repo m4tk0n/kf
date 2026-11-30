@@ -40313,5 +40313,62 @@
     "status": "pending",
     "url": null,
     "phone": null
+  },
+  {
+    "id": "the-punkavec-fest-2026-04-17-litomerice-baronka",
+    "name": "The Punkavec fest vol. 1 & Jawy narozeniny",
+    "event_type": "concert",
+    "start_date": "2026-04-17",
+    "end_date": "2026-04-17",
+    "city": "Litoměřice",
+    "country_code": "CZ",
+    "venue_id": null,
+    "venue_name": "Music Bar Baronka",
+    "event_start_time": "20:00",
+    "door_time": "18:00",
+    "lineup_completeness": "complete_announced_lineup",
+    "performances": [
+      {
+        "date": "2026-04-17",
+        "name": "Louty",
+        "country_code": "CZ",
+        "band_id": null
+      },
+      {
+        "date": "2026-04-17",
+        "name": "Močový Khameni",
+        "country_code": "CZ",
+        "band_id": null
+      },
+      {
+        "date": "2026-04-17",
+        "name": "Remember The Heroes",
+        "country_code": "CZ",
+        "band_id": null
+      },
+      {
+        "date": "2026-04-17",
+        "name": "SKÚ",
+        "country_code": "CZ",
+        "band_id": null
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 300,
+          "note": null
+        }
+      ]
+    },
+    "source_ids": [
+      "src-punkavec-fest-vol1-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": "https://musick.events/event/c7c73991024ecd67e83dff0e4e59253b44",
+    "poster_url": null,
+    "phone": null
   }
 ]
