@@ -166,3 +166,13 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Koncert 13. 11. 2026 potvrzuje Metalmania, oficiální koncertní archiv Odpad a nezávislý kalendář Capeet; čas začátku 19:00. Třetí účinkující je zachován jako název „Sistem Error/Erorr“ bez automatického spárování profilu.
 - Propojeny existující profily Punkreas, Odpad, Municia, Rozruch, RRor, Zločin a The Casualties. U The Casualties je rozšířena pouze vazba na konkrétní akce; samostatná zahraniční koncertní historie se nerozvíjí.
 - Přidány čtyři zdroje a jedno místo. Všechna data zůstávají `pending`; produkce nebyla změněna.
+
+
+## Další rekurze – Zločin, DF a Dimenzia X (2026-11-30)
+- Z nových line-upů větví Punkreas/ODPAD/Sitňan pokračováno přes Zločin, DF a Dimenzia X. Zapsány 4 nové akce do samostatných větví `bands/zlocin/events-2026.json`, `bands/df/events-2026.json` a `bands/dimenzia-x/events-2026.json`.
+- 20. 3. 2026 Bardejov, Bašta: POSTEA, ASO-NAGA, DF.
+- 21. 3. 2026 Poprad, Tatran pub: POSTEA, ASO-NAGA, Zločin.
+- 14. 5. 2026 Košice, Collosseum: M.D.C., Barackca, Dimenzia X.
+- 7. 11. 2026 Košice, Collosseum: Benefit pre VLKa – Causa Motiva, My o Vlkoch, Dimenzia X. Program potvrzuje PUNKGEN a detail akce Corobime.sk.
+- Propojeny existující profily POSTEA, ASO-NAGA, Zločin, DF, Dimenzia X, Barackca, Causa Motiva a My o Vlkoch. M.D.C. zůstává pouze oznámeným zahraničním účinkujícím bez samostatného rozvoje.
+- Všechny čtyři event IDs byly před zápisem porovnány s existujícími vazbami; nové záznamy zůstávají pending a produkce nebyla změněna.
