@@ -112,15 +112,16 @@
     "2026-11-30: doplněny ověřené profily již evidovaných kapel HORY (Olomouc; post-punk/punk/hardcore punk; oficiální Bandcamp a profil Mighty Sounds) a NIČITEĽ (Spišská Nová Ves; crust/sludge/hardcore/blackened; Bandcamp, Hradby Samoty a rozhovor Radio Wave).",
     "2026-11-30: po doplnění profilů kapel je v seed katalogu 391 kapel, 563 míst a 518 zdrojů; záznamy zůstávají pending.",
     "2026-11-30: kompletní porovnání sestav Brněnecfestu 2022–2026 a Festu Pod Parou 2023–2025 proti katalogu bands.json. Doplněno 57 nových profilů kapel a rozšířeny zdrojové vazby u 2 již existujících kapel. Stát původu je vyplněn pouze tam, kde jej uvádí zdroj; u ostatních zůstává null. Žánry, města a oficiální profily budou doplňovány samostatným ověřením. Všechny nové záznamy jsou pending.",
-    "2026-11-30: koncertní průzkum kapel z festivalových sestav a navazujících klubových kalendářů. Doplněny ověřené profily 16 již evidovaných kapel, přidáno 6 nových kapel (S.N.A.D., Jakofakt?, Nízká Úroveň, Indiánská Rezervace, Plesnivý Fazole a Doživotní lekce) a 12 nových míst podle koncertních archivů a oficiálních programů. Neověřené adresy zůstaly null; všechny nové záznamy jsou pending. Koncertní zdroje byly připojeny ke kapelám a místům; jednotlivé nové záznamy akcí a vazby vystoupení budou doplněny v samostatné importní vlně."
+    "2026-11-30: koncertní průzkum kapel z festivalových sestav a navazujících klubových kalendářů. Doplněny ověřené profily 16 již evidovaných kapel, přidáno 6 nových kapel (S.N.A.D., Jakofakt?, Nízká Úroveň, Indiánská Rezervace, Plesnivý Fazole a Doživotní lekce) a 12 nových míst podle koncertních archivů a oficiálních programů. Neověřené adresy zůstaly null; všechny nové záznamy jsou pending. Koncertní zdroje byly připojeny ke kapelám a místům; jednotlivé nové záznamy akcí a vazby vystoupení budou doplněny v samostatné importní vlně.",
+    "2026-11-30: další koncertní průzkum přes oficiální program Klubu 007 Strahov a klubové koncertní archivy. Přidáno 17 nových kapel z punk/hardcore/metal/alternative sestav včetně zahraničních účinkujících jen tam, kde hráli na stejné akci s CZ/SK kapelami; doplněny profily Born2Drill a Doživotní Lekce. Doplněny zdroje a adresa Klubu 007, aktualizována adresa historického záznamu Agora Chrudim a přidán Sport Bar Penalta v Přerově. Nové kapely a místo zůstávají pending; vazby na jednotlivé eventy čekají na samostatné zpracování."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 1345,
-      "bands": 454,
-      "venues": 575,
-      "sources": 556,
+      "bands": 471,
+      "venues": 576,
+      "sources": 581,
       "tours": 20
     },
     "allPending": true,
@@ -157,7 +158,7 @@
       "needs_regeneration": true,
       "note": "Po rozšíření katalogu a následném doplnění vazeb je nutné SQL seed znovu vygenerovat."
     },
-    "venues_with_address": 131,
+    "venues_with_address": 132,
     "venues_without_address": [
       "underground-club-eggenthal",
       "motosraz-areal-strasice",
