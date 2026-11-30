@@ -1,0 +1,109 @@
+/* Roční seznam závodních akcí */
+#races-view {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    flex-direction: column;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.races-page-title {
+    display: block;
+    width: 100%;
+    padding: 8px 10px 2px;
+    color: var(--text);
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.races-group-title {
+    margin: 8px 0 2px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.race-date {
+    font-weight: bold;
+}
+
+.races-next-event {
+    margin: 8px 10px 0;
+    padding: 8px 10px;
+    border-radius: 3px;
+    background: #d4edda;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.races-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 10px 20px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.race-event {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 10px;
+    border-left: 4px solid #e53935;
+    border-radius: 3px;
+    background: var(--surface);
+}
+
+.race-event-virtual { border-left-color: var(--person-2); }
+.race-event-medaile { border-left-color: #d6a400; }
+
+.race-event-dates {
+    flex: 0 0 82px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.race-event-details {
+    min-width: 0;
+}
+
+.race-event-name {
+    font-weight: bold;
+}
+
+.race-event-description {
+    overflow-wrap: anywhere;
+    margin-top: 3px;
+    font-size: 13px;
+    white-space: pre-wrap;
+}
+
+/* Závodní tečky v měsíčním kalendáři */
+.race-dots {
+    display: flex;
+    width: 100%;
+    min-height: 18px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+    gap: 4px;
+    padding: 3px 1px;
+}
+
+.race-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 50%;
+}
+
+.race-dot-zavod { background: #e53935; }
+.race-dot-virtual { background: var(--person-2); }
+.race-dot-medaile { background: #d6a400; }
+

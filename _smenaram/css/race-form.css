@@ -1,0 +1,146 @@
+/* Formulář závodní akce */
+.race-modal-content {
+    display: flex;
+    width: 85%;
+    max-width: 380px;
+    flex-direction: column;
+    gap: 7px;
+    text-align: left;
+}
+
+.race-modal-content h3 {
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.race-modal-content label {
+    color: #444444;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.race-modal-content input,
+.race-modal-content select,
+.race-modal-content textarea {
+    width: 100%;
+    height: 38px;
+    padding: 6px 9px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background: var(--surface);
+    color: #222222;
+    font: inherit;
+    font-size: 15px;
+}
+
+.race-modal-content textarea {
+    height: 76px;
+    resize: vertical;
+}
+
+.race-modal-content input:disabled,
+.race-modal-content select:disabled {
+    background: #eeeeee;
+    color: var(--muted);
+}
+
+.race-type-color-row,
+.race-date-row {
+    display: flex;
+    gap: 7px;
+}
+
+.race-type-color-row select,
+.race-date-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.race-type-color-row #race-color-trigger {
+    width: 76px;
+    height: 38px;
+    flex: 0 0 76px;
+    padding: 0;
+    border: 1px solid #aaaaaa;
+    border-radius: 6px;
+    background: var(--person-2);
+    cursor: pointer;
+}
+
+.race-type-color-row #race-color-trigger:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.race-form-actions {
+    display: flex;
+    gap: 7px;
+    margin-top: 6px;
+}
+
+.race-form-actions button {
+    height: 38px;
+    flex: 1;
+    margin: 0;
+}
+
+.race-form-actions .btn-cancel {
+    border: 1px solid #f1aeb5;
+    border-radius: 7px;
+    background: #f8d7da;
+    color: #842029;
+    font-size: 15px;
+}
+
+.race-save-btn {
+    padding: 6px 9px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--person-3);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.race-save-btn:disabled {
+    opacity: .6;
+}
+
+.race-form-error {
+    color: var(--danger);
+    font-size: 13px;
+    white-space: normal;
+}
+
+/* Výběr barvy */
+.race-color-modal-content {
+    width: 248px;
+    max-width: calc(100vw - 32px);
+    padding: 18px;
+}
+
+.race-color-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 44px);
+    gap: 12px;
+}
+
+.race-color-option {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 2px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background: var(--swatch-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
+    cursor: pointer;
+}
+
+.race-color-option:active {
+    transform: scale(.92);
+}
+
+.race-color-option.selected {
+    outline: 3px solid #333333;
+    outline-offset: 2px;
+}
