@@ -3,10 +3,27 @@
     "type": "band",
     "key": "band-punkreas",
     "name": "Punkreas",
-    "country": null,
-    "genres": [],
-    "classification": "unclassified",
+    "country": "SK",
+    "genres": [
+      "punk",
+      "punk metal"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
+      {
+        "key": "source-punkreas-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url",
+          "formed_period",
+          "discography",
+          "members"
+        ]
+      },
       {
         "key": "source-punkgen-2006-program",
         "role": "festival_lineup",
@@ -16,7 +33,19 @@
         ]
       }
     ],
-    "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
-    "status": "pending"
+    "notes": "Bandzone potvrzuje slovenský původ, Moldavu nad Bodvou, punk-metal a vznik v polovině 90. let. Přesný rok vzniku zůstává null.",
+    "status": "pending",
+    "name_normalized": "punkreas",
+    "country_code": "SK",
+    "city": "Moldava nad Bodvou",
+    "city_id": null,
+    "genre": "punk-metal",
+    "formed": null,
+    "bandzone_url": "https://bandzone.cz/punkreas",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "confidence": 0.98,
+    "aliases": [],
+    "description": "Slovenská punk-metalová kapela z Moldavy nad Bodvou, vznikla v polovici 90. rokov. Vychádza z punku 77; mezi její nahrávky patří Hnusný štát, Krutá realita a Systemus abortus."
   }
 ]
