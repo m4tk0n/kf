@@ -90,3 +90,11 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Po této vlně: **2 050 akcí, 538 kapel, 592 míst a 603 zdrojů**. SQL seed 70–74 je nutné znovu vygenerovat z aktuálních JSON.
 - Hlavní zdroje: oficiální program [Klubu 007 Strahov](https://klub007strahov.cz/program/), [koncertní archiv Jakofakt?](https://www.jakofaktkapela.cz/koncerty/), profily kapel a ověřené kontaktní stránky míst.
 
+
+## Rekurzivní koncertní síť – 30. 11. 2026
+
+- Rozšířeny pracovní archivy kapel STOPIF, DAVOVÁ PSYCHÓZA, SLOBODNÁ EURÓPA, INSEMINAČNÍ STANICE a ZUBY NEHTY; podrobnosti a odkazy na soubory jsou v `research/artist-network/README.md`.
+- Přidáno 91 řádků koncertních záznamů v samostatných kapelních archivech, 90 unikátních ID akcí. Sdílený záznam Subzero je záměrně veden v archivech Davové Psychózy a Zuby nehty.
+- Každá akce má `band_ids` a `venue_id` tam, kde je místo známo. Kontrola: 192 vazeb na kapely, 90 vazeb na místa, žádná chybějící cílová ID.
+- Centrální katalog po doplnění: 592 kapel, 635 míst a 692 zdrojů. Přibylo 21 kapel, 38 míst a 19 zdrojů.
+- Všechny nové záznamy zůstávají `pending`. Samostatné kapelní archivy zatím nejsou sloučeny do centrálního `events.json`; před generováním instalačního SQL je nutné provést deduplikaci a sloučení.
