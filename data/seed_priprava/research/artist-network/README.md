@@ -373,3 +373,13 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Doplněny další dva profily zahraničních kapel doložených v programech českých a slovenských akcí: HEMIPTERA (Brighton and Hove, GB; melodic anarchist crust) a BULLSHIT DETƎCTÖR (San Antonio, US; Oi!/street punk).
 - HEMIPTERA je uvedena v programu koncertu s Mekenzy v Košicích; BULLSHIT DETƎCTÖR v programu akce s Remdik a Gauner v Bratislavě. Jejich další samostatná koncertní historie se nerozšiřuje, protože jde o zahraniční účinkující.
 - Přidány 3 profilové zdroje. Katalogy po doplnění: 810 kapel, 694 míst a 900 zdrojů. Vše pending; eventy ani produkce nebyly změněny.
+
+
+## Rekurzivní větev FOSGEN – koncertní vazby 2024–2026 (30. 11. 2026)
+- Založen profil `fosgen` (CZ; environmental street punk podle programu Jump or Die Fest 2026). Město původu a oficiální profil zatím nebyly ověřeny.
+- Vytvořen archiv `bands/fosgen/events-2024-2026.json` se 7 koncertními uzly: Číro Fest 2024, benefiční punkový koncert v Papíráku (Písek) 2024, BARBAR FEST 2025, happening Hudbou proti SPD 2025, Pardubice 2025 s účinkujícím F.O.S.GEN. (pravděpodobná identita), PUNK NIGHT v Cross Clubu 2026 a Jump or Die Fest 2026.
+- Potvrzené odehrání: video Fosgenu z Číro Festu 2024 a report AFed z happeningu 18. 9. 2025. Ostatní programové záznamy jsou ponechány jako `announced`; oznámený lineup není důkazem skutečného odehrání.
+- U Jump or Die Festu je zapsán celý desetipoložkový program a doložený slot Fosgenu 7. 8. 2026 ve 23:30. U Cross Clubu je zapsán kompletní lineup punkové stage, začátek 18:00 a konec 05:00; čas Fosgenu není znám.
+- Doplněny zdroje pro všech 7 uzlů. Z katalogových míst znovu použita Modrá Vopice a cross][club; přidána pracovní místa Papírák, Barbarská Osada a Hostinec Skokan. U protestního happeningu a koncertu v Pardubicích zůstává konkrétní venue ID prázdné.
+- Varianty `Fosgen` a `F.O.S.GEN.` jsou spojeny s profilem s poznámkou o pravděpodobné identitě; italská kapela `Fosgene` a polská `Sos Fosgen` jsou odlišné entity a nejsou sloučeny.
+- Všechny nové záznamy zůstávají `pending`. Produkční data ani centrální event katalog nebyly změněny. Další rekurze: ověřit úplné koncertní archivy Fosgenu za 2024–2026, vyjasnit identitu F.O.S.GEN. z Pardubic, doplnit další koncerty a rozšířit síť přes prioritní kapely z uvedených line-upů.
