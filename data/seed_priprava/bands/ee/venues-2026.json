@@ -361,17 +361,18 @@
   },
   {
     "id": "nova-zbrojovka-brno",
-    "name": "Nová Zbrojovka",
+    "name": "Nová Zbrojovka – areál",
     "city": "Brno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Lazaretní 615, 615 00 Brno, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-zbrojovka"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.smsticket.cz/vstupenky/65094-tri-sestry-a-hoste-open-air-tour-2026-nova-zbrojovka-brno-e-e-degradace"
   },
   {
     "id": "zruc-senec-zruc-senec-u-plzne",
@@ -768,15 +769,19 @@
   },
   {
     "id": "letohrad-kuncice-letohrad-kuncice",
-    "name": "Letohrad Kunčice",
+    "name": "Areál Pod lipami (Kunčické hřiště)",
     "city": "Letohrad-Kunčice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kunčické hřiště, 561 51 Letohrad, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-kuncice"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.0244253,
+      "longitude": 16.5206789
+    },
     "phone": null,
     "url": null
   },
@@ -890,17 +895,18 @@
   },
   {
     "id": "stare-kluziste-breznice",
-    "name": "Staré kluziště",
+    "name": "Staré kluziště (KGB)",
     "city": "Březnice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Sadová, 262 72 Březnice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-breznice"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 606 115 251",
+    "url": "https://www.kgbbreznice.cz/kontakt"
   },
   {
     "id": "lysa-nad-labem-lysa-nad-labem",
@@ -960,17 +966,18 @@
   },
   {
     "id": "konopiste-konopiste",
-    "name": "Konopiště",
+    "name": "Přírodní amfiteátr Konopiště",
     "city": "Konopiště",
     "country_code": "CZ",
-    "address": null,
+    "address": "Amfiteátr, 256 01 Konopiště, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-konopiste"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://trisestrytour.cz/?co=664&tour=koncerty"
   },
   {
     "id": "zelesa-kamyk-nad-vltavou",
