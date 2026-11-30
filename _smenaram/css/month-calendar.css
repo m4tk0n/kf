@@ -127,3 +127,28 @@ body.filter-mode #monthly-view .shift-person3 {
     color: #444444;
 }
 
+.race-event-lines {
+    display: flex;
+    width: calc(100% + 6px);
+    flex-direction: column;
+    gap: 2px;
+    flex-shrink: 0;
+    margin: 0 -3px;
+}
+
+.race-event-line {
+    display: block;
+    width: 100%;
+    height: 3px;
+    flex: 0 0 3px;
+}
+
+.race-event-line.is-start {
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+.race-event-line.is-end {
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
