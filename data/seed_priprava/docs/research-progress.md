@@ -13,9 +13,9 @@
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
-| Stav právě probíhajícího hledání | **Tři festivalové ročníky (2006–2008) jsou v samostatných ročních souborech; kontrola indexu a vazeb prošla.** |
-| Priorita | Obnovit a ověřit ročníky Punk Island 2002–2005, potom dořešit rozpory ročníku 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
-| Další krok | Dohledat a obnovit ročník 2005 z přímých archivů PUNKGEN a Punk Portál, včetně zachování rozporů denního programu. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
+| Stav právě probíhajícího hledání | **Čtyři festivalové ročníky (2005–2008) jsou uloženy; kontrola indexu a vazeb pro ročník 2005 probíhá.** |
+| Priorita | Obnovit a ověřit ročníky Punk Island 2002–2004, potom dořešit rozpory ročníku 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
+| Další krok | Dohledat ročník 2004 (dříve uváděn zdroj Metalopolis), obnovit kompletní line-up a ověřit místo konání. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -32,11 +32,14 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
-- **Uloženo:** Punk Island vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 3 eventy. Soubory: `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`.
-- **Kontrola:** všechny tři názvy souborů odpovídají roku `date_from` a prvním dvěma znakům normalizovaného názvu; index ukazuje na správný soubor; všech 111 vazeb účinkujících a všechny event source keys mají existující cílové záznamy v indexu.
-- **Aktivní další úkol:** obnovit ročník 2005, přímé zdroje PUNKGEN a Punk Portál; denní programy zachovat odděleně, pokud se rozcházejí.
+- **Uloženo:** Punk Island vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 4 eventy. Soubory: `event_2005_pu.json` až `event_2008_pu.json`.
+- **Ročník 2005:** 22.–23. 7. 2005, Dobrohošť, fotbalové hřiště; 41 unikátních účinkujících v unii dvou variant programu. PUNKGEN a Punk Portál se rozcházejí u páteční kapely Street Spirit / Free Spirit. Zdroje zachovány odděleně.
+- **Profily doplněné v této jednotce:** Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm; u 21 dalších nových účinkujících jsou založeny úplné profilové klíče, ale neznámé údaje zůstávají null a čekají na ověření.
+- **Venue:** ročník 2005 propojen s existujícím `venue-futbalove-ihrisko-dobrohost`; Punk Portál potvrzuje fotbalové hřiště. Přesná adresa a GPS nejsou známy.
+- **Další úkol:** obnovit ročník 2004 podle přímého zdroje Metalopolis; paralelně ověřovat 21 nových účinkujících z roku 2005.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
+
 
 ---
 
@@ -215,3 +218,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Změněna konvence akcí na `event_{YYYY}_{prefix}.json`. Punk Island vol. 5–7 rozděleny podle roku; index a status opraveny. Ověřeno: 3 eventy, 111 účastí, žádné chybějící band/source reference. Commit `d086cbe8ed65f5b0605d92514589bffaa4e7bebf`. | `event_2006_pu.json`, `event_2007_pu.json`, `event_2008_pu.json`, `index.json`, `status.json`, README | `d086cbe8ed65f5b0605d92514589bffaa4e7bebf` | Obnovit Punk Island 2005; pokračovat bez duplicit. |
+
+
+| 2026-11-30 | Punk Island IV (2005): ověřeno 22.–23. 7. v Dobrohošti, fotbalové hřiště. Založeno 41 unikátních účinkujících z obou programových variant; rozdíl Street Spirit / Free Spirit zachován. Doplněny čtyři profily (Karpina, Nikdy Viac, S.N.T!, Kundotkov Syndróm), u 21 dalších profilů neznámé hodnoty zůstávají null. Přidány 4 festivalové zdroje a 5 profilových zdrojů. | `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, `research-progress.md` | bude doplněn po commitu | Uložit event Punk Island IV s oběma lineup variants; pak ročník 2004. |

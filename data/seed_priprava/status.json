@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 66,
+    "bands": 114,
     "events": 3,
     "venues": 1,
-    "sources": 8
+    "sources": 53
   },
   "open_tasks": [
     {
@@ -31,7 +31,13 @@
       "id": "PI-DOBROHOST-2002-2008-REMAINING",
       "type": "event_verify",
       "status": "todo",
-      "description": "Obnovit ročníky Punk Island 2002–2005; ročník 2008 je již uložen."
+      "description": "Obnovit ročníky Punk Island 2002–2004; ročníky 2005–2008 jsou nyní uloženy."
+    },
+    {
+      "id": "PI-DOBROHOST-2005-BAND-PROFILES",
+      "type": "band_identity_review",
+      "status": "todo",
+      "description": "Doplnit úplné profily a ověřit identitu 21 nových účinkujících Punk Island IV 2005; zvlášť vyřešit Street Spirit vs Free Spirit."
     }
   ]
 }
