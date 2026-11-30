@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 206,
-    "events": 48,
-    "venues": 45,
-    "sources": 224
+    "bands": 210,
+    "events": 49,
+    "venues": 46,
+    "sources": 226
   },
   "open_tasks": [
     {
@@ -248,6 +248,12 @@
       "type": "band_concert_history_and_lineup",
       "status": "doing",
       "description": "Větev Galanti rozšířena o Kill the Silence 20. 11. 2026 v Eternii Smíchov: Infekcja (PL), Ruina (PL), Dezinfekce a Galanti. Doložena změna místa z AC254 na Eternii. Další krok: prohledat koncertní historii Dezinfekce a další koncerty Galanti v roce 2026."
+    },
+    {
+      "id": "STOPIF-10-EDGE-PATH-2026",
+      "type": "recursive_network_checkpoint",
+      "status": "doing",
+      "description": "Dosažena desetih ranová cesta od STOPIF v rozsahu od 1. 1. 2026: STOPIF → Blansko PUNK vol.10 → Vysoké napětí → Detonator punk fest 12 → Do řady! → PUNK BUDE! vol.9 → Galanti → Kill the Silence → Dezinfekce → DZNFKC – 35 let → Innoxia Corpora. Všechny eventy a vazby jsou zapsány do seedu. Pokračovat dalšími větvemi, zejména SPOTS/Galanti, další koncerty Dezinfekce, Vysokého napětí, Antikoncepce a úplným line-upem Punkáči deťom 2026."
     }
   ]
 }
