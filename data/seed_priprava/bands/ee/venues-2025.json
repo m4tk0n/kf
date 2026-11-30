@@ -4,28 +4,31 @@
     "name": "Hospoda pod Kopcem",
     "city": "Plzeň-Božkov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Božkovské náměstí 101/18, 326 00 Plzeň, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-pod-kopcem"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 792 290 546",
+    "url": "https://www.facebook.com/people/Hospoda-Pod-Kopcem/61578292471076",
+    "venue_status": "temporarily_closed_reported_2026-09"
   },
   {
     "id": "lucky-perry-jindrichuv-hradec",
     "name": "Lucky Perry",
     "city": "Jindřichův Hradec",
     "country_code": "CZ",
-    "address": null,
+    "address": "9. května 256, 377 01 Jindřichův Hradec, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-lucky-perry"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 605 451 715",
+    "url": "https://www.facebook.com/LuckyPeryKlub"
   },
   {
     "id": "auto-da-fe-kladno",
@@ -298,14 +301,15 @@
     "name": "Letní kino",
     "city": "Strakonice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Pod Hradem 9, 386 01 Strakonice, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-letni-kino"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 383 311 530",
+    "url": "https://www.kultura.strakonice.cz/"
   },
   {
     "id": "fotbalove-hriste-vikyrovice-vikyrovice",
@@ -948,14 +952,18 @@
     "name": "Sibiř",
     "city": "Brno",
     "country_code": "CZ",
-    "address": null,
+    "address": "Dukelská třída 123/50, 602 00 Brno, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-venue-sibir-address"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.2116116,
+      "longitude": 16.6341111
+    },
     "phone": null,
-    "url": null
+    "url": "https://www.darkzin.cz/kluby-cesko/sibir/"
   },
   {
     "id": "rampa-marianske-lazne",
