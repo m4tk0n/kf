@@ -582,3 +582,13 @@ Pokračovat od hloubky 4 přes archivy Vision Days, Inseminační stanice, Bula�
 - Hloubka výzkumu nastavena na 10 hran. Další krok: prověřit koncertní historii Zákaz konzumace a další koncerty Bulače; žádný produkční import.
 
 Aktuální počty: 15 kapel, 9 akcí, 8 míst, 38 zdrojů.
+
+
+## Bulač – HARDCORE PUNK FEST (2026-12-01)
+
+- **15. 8. 2026 – HARDCORE PUNK FEST**, Rock Hill music club, Ostrava, 19:00–23:55. Bandzone uvádí Antivirus (HC/Punk Brazílie), Khatano, Zákaz konzumace a Bulač; akce je vedena v archivu proběhlých koncertů, event_status=held.
+- Založen profil Antivirus s údaji o zemi a žánru pouze podle oznámení akce; samostatná identita zůstává neověřená. Založen profil Khatano (Ostrava, metal-hardcore, vznik 2012), klasifikace unclassified.
+- Rock Hill music club je znovupoužit z existujícího venue záznamu; žádná duplicita.
+- Hloubka výzkumu zůstává 10 hran. Další krok: pokračovat přes koncertní archiv Khatano a ostatní nově objevené kapely; žádný produkční import.
+
+Aktuální počty: 17 kapel, 10 akcí, 8 míst, 40 zdrojů.

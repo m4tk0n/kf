@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Bulač – další koncerty a navazující line-up",
+  "current_batch": "Bulač – HARDCORE PUNK FEST a noví účinkující",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 15,
-    "events": 9,
+    "bands": 17,
+    "events": 10,
     "venues": 8,
-    "sources": 38
+    "sources": 40
   },
   "completed_paths": [
     {
@@ -69,6 +69,14 @@
       "path": [
         "band-bulac",
         "event-po-nas-potopa-vol-3-2026-04-17-ostrava"
+      ]
+    },
+    {
+      "root": "band-bulac",
+      "depth": 1,
+      "path": [
+        "band-bulac",
+        "event-hardcore-punk-fest-2026-08-15-ostrava"
       ]
     }
   ],
@@ -170,6 +178,12 @@
       "depth": 2,
       "status": "open",
       "description": "Ověřit samostatnou identitu Štolwerk Děhylov; do té doby ponechat unclassified."
+    },
+    {
+      "key": "expand-khatano-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Khatano a další relevantní hardcore/punk akce."
     }
   ],
   "notes": [
@@ -180,6 +194,7 @@
     "Země jsou v polích country/country_code uloženy jako ISO alpha-2 kódy, nikoli jako číselná ID.",
     "Produkční import nebyl proveden.",
     "S.A.S. má samostatné přímé zdroje pro zprávu po Dni horníků, archiv koncertů a oznámení VYVRHELLS V PARLÁČI.",
-    "Přidán event Po nás potopa vol.3 17. 4. 2026; Bandzone uvádí účinkující Zákaz konzumace, Bulač a Štolwerk Děhylov. Rock Hill music club má ověřenou adresu 28. října 258/296."
+    "Přidán event Po nás potopa vol.3 17. 4. 2026; Bandzone uvádí účinkující Zákaz konzumace, Bulač a Štolwerk Děhylov. Rock Hill music club má ověřenou adresu 28. října 258/296.",
+    "Přidán HARDCORE PUNK FEST 15. 8. 2026 v Rock Hill music clubu; Bandzone uvádí Antivirus (Brazílie), Khatano, Zákaz konzumace a Bulač. Khatano je metal-hardcore, proto zůstává unclassified."
   ]
 }
