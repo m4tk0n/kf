@@ -255,5 +255,354 @@
       "event_status"
     ],
     "notes": "Konkrétní profil nebo detail události; záznam podporuje pouze vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-bez-sance-official",
+    "title": "Bez Šance – oficiální web",
+    "url": "https://www.bezsance.com/",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed",
+      "concert_calendar"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-bez-sance-bandzone",
+    "title": "Bez Šance – Bandzone",
+    "url": "https://bandzone.cz/bezsance",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "genre",
+      "formed"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-posilovy-autobus-youtube",
+    "title": "Posilový autobus – vlastní kanál, historie kapely",
+    "url": "https://www.youtube.com/watch?v=w7XZKy7PLTQ",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "formed",
+      "genre"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-ceskatelevize",
+    "title": "IQ:60 – Česká televize, Bigbít",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2684-iq-60/",
+    "source_type": "band_history",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre",
+      "formed"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-rumble-ansamble-official",
+    "title": "Rumble Ansamble – oficiální biografie",
+    "url": "https://www.rumbleansamble.cz/bio/",
+    "source_type": "official_band_biography",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre",
+      "formed",
+      "members"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-svagruv-punk-bandzone",
+    "title": "Švagrův Punk – Bandzone",
+    "url": "https://bandzone.cz/svagruvpunk?at=info&cd=1",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre",
+      "formed",
+      "members"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-zvyseny-riziko-bandzone",
+    "title": "Zvýšený Riziko – Bandzone",
+    "url": "https://bandzone.cz/zvysenyriziko",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-zvyseny-riziko-stagezone",
+    "title": "Zvýšený Riziko – Stagezone",
+    "url": "https://www.stagezone.cz/kapely/zvyseny-riziko",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-punkdistrofest-2026-bandzone",
+    "title": "Punkdistrofest 2 – Bandzone",
+    "url": "https://bandzone.cz/koncert/560156-2026-10-10-svagruvpunk-modra-vopice",
+    "source_type": "bandzone_event_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "time_start",
+      "time_end",
+      "city",
+      "venue"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-punkdistrofest-2026-vypadnout",
+    "title": "Punkdistrofest Vol. II – Vypadnout.cz",
+    "url": "https://www.vypadnout.cz/praha/do-modre-vopice-zamiri-v-rijnu-jedenact-punkovych-kapel/",
+    "source_type": "media_event_preview",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "time_start",
+      "city",
+      "venue",
+      "address",
+      "lineup"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-punkdistrofest-2026-darkzin",
+    "title": "Punkdistrofest 2026 (vol.2) – Darkzin",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/punkdistrofest-2026-vol-2-/",
+    "source_type": "event_archive_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "city",
+      "venue",
+      "lineup"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-volant-fest-2026-smsticket",
+    "title": "Krásný Volant fest 2026 – smsticket",
+    "url": "https://www.smsticket.cz/vstupenky/73350-krasny-volant-fest-2026-abc-klub-pardubice-totalni-nasazeni-punk-floid",
+    "source_type": "ticketing_event_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "time_start",
+      "city",
+      "venue",
+      "lineup",
+      "organizer"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-volant-fest-2026-official",
+    "title": "Volant – koncertní archiv 2026",
+    "url": "https://www.volant.cz/konc_main.php?year=2026",
+    "source_type": "official_band_concert_archive",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "date_from",
+      "city",
+      "venue",
+      "lineup",
+      "time_start"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-volant-fest-2026-darkzin",
+    "title": "Krásný Volant fest 2026 – Darkzin",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/volant-fest-2026/",
+    "source_type": "event_archive_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "time_start",
+      "city",
+      "venue",
+      "lineup"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-driak-vrchlabi-2026-bandzone",
+    "title": "Totální nasazení & Driák ve Vrchlabí – Bandzone",
+    "url": "https://bandzone.cz/koncert/1001390-2026-11-28-totaci-viki-music-bar-vrchlabi",
+    "source_type": "bandzone_event_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "time_start",
+      "time_end",
+      "city",
+      "venue",
+      "lineup"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-driak-vrchlabi-2026-darkzin",
+    "title": "Totální Nasazení & Driák – Vrchlabí – Darkzin",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/totalni-nasazeni-driak-vrchlabi-2026/",
+    "source_type": "event_archive_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "time_start",
+      "city",
+      "venue",
+      "lineup"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-driak-vrchlabi-2026-totaci",
+    "title": "Totální nasazení – oficiální koncertní kalendář",
+    "url": "https://totaci.cz/koncerty",
+    "source_type": "official_band_concert_calendar",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "date_from",
+      "city",
+      "venue",
+      "event_participation"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-driak-vrchlabi-2026-bandsintown",
+    "title": "Totální nasazení & Driák – Bandsintown",
+    "url": "https://www.bandsintown.com/e/108923240-totalni-nasazeni-at-viki-music-bar-vrchlabi?came_from=2230",
+    "source_type": "concert_platform_event_detail",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "date_from",
+      "city",
+      "venue",
+      "lineup"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-abc-klub-official",
+    "title": "ABC Klub – oficiální web a adresa",
+    "url": "https://www.abcklub.cz/",
+    "source_type": "official_venue_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "address",
+      "operator",
+      "venue_type"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
+  },
+  {
+    "type": "source",
+    "key": "source-viki-music-bar-darkzin",
+    "title": "Viki Music Bar – profil místa Darkzin",
+    "url": "https://www.darkzin.cz/kluby-cesko/viki-music-bar/",
+    "source_type": "venue_profile",
+    "checked_at": "2026-11-30",
+    "verification_status": "opened",
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "address",
+      "latitude",
+      "longitude",
+      "venue_type"
+    ],
+    "notes": "Konkrétní zdroj otevřen a použit pouze pro vyjmenovaná pole."
   }
 ]
