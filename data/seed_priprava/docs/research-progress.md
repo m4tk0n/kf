@@ -138,10 +138,10 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 ### Právě prohledávám
 
 - **Aktivní větev:** ověřování úplných profilů slovenských kapel z Punk Island vol. 7 (2008).
-- **Poslední dokončená jednotka:** Hasiaci Prístroj – Banská Bystrica, SK; punk-rock'n'roll; vznik 1990; Bandzone profil a přímý odkaz na logo; starý web dohledán, ale nedostupný. Sedm zdrojů uloženo. Telefon, e-mail a Facebook nebyly ověřeny a zůstávají null.
-- **Aktivní entita:** HT / Hoten Toten – ověřit identitu, město Žilina, oficiální web a sociální profily, žánr, rok vzniku, kontakty a logo.
-- **Aktivní dotaz:** `HT Hoten Toten Žilina punk official website Facebook contact phone logo`.
-- **Další krok:** po ověření HT uložit band profil, source records a index; poté pokračovat dalšími slovenskými kapelami line-upu 2008.
+- **Poslední dokončená jednotka:** HT / Hoten Toten – Žilina, SK; punk-rock; vznik na konci 1989 (Bandzone uvádí 1990); oficiální web, Facebook, e-mail, Bandzone, YouTube a obrázek s logem. Sedm zdrojů uloženo. Telefon a samostatný logo soubor nebyly nalezeny.
+- **Aktivní entita:** DPH – ověřit správnou identitu kapely, město, zemi, žánr, oficiální web/sociální profily, kontakty a logo.
+- **Aktivní dotaz:** `DPH punk band Slovakia DPH kapela punk mesto kontakt logo`.
+- **Další krok:** po vyřešení identity uložit úplný profil a zdroje; poté pokračovat Sitňan a dalšími slovenskými účinkujícími.
 - **Produkční import:** zakázán.
 
 
