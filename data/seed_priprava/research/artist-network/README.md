@@ -437,3 +437,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Stav akce je `performed_reported` pouze na základě přímého videozáznamu Antistress. Nevyvozuje se z toho automaticky odehrání všech ostatních ohlášených kapel.
 - Doplněny profily No More Hiroshima a Kal'i Cipa jako účinkujících s potvrzeným názvem a zemí; jejich žánr a město zůstávají nevyplněné. Ostatní kapely byly propojeny s existujícími profily.
 - Produkční databáze, centrální `events.json` ani SQL seed nebyly změněny.
+
+
+## Rekurzivní větev The Fialky – festivalové sestavy 2026 (30. 11. 2026)
+- Z oficiálního koncertního archivu The Fialky byly vybrány dva existující uzly s úplnějšími programy: Summer Punk Party ve Volyni (15. 8. 2026) a Starák Fest v Říčanech u Prahy (14. 8. 2026). Event IDs: fialky-2026-08-15-volyne a fialky-2026-08-14-ricany-u-prahy.
+- Nově založeno 14 profilů účinkujících: H2O (US), Rat Boy (GB), Krav Boca (FR), Mad Rabbits, Hopes, ravebombs, Skyline, Skarface (FR), Elektrïck Mann, United Flavour, MoveBreakers, Discoballs, Krang a The Shifty Grifts. Původ, město a žánry jsou vyplněny pouze tam, kde je podporují profilové zdroje.
+- Osm existujících profilů dostalo zpětné event vazby: The Drowns, Rabies, Bez Šance, Znouzectnost, Fail Together, Zputnik, !V.V.Ú. a Kohout Plaší Smrt.
+- Přidáno 15 profilových zdrojů. Line-upy jsou doloženy existujícími zdroji src-fialky-summer-punk-party-2026 a src-fialky-bandzone-gigs-2026; nevznikly duplicitní eventy ani místa.
+- Další rekurze prioritních CZ kapel: Mad Rabbits, Hopes, ravebombs, Elektrïck Mann, Krang, The Shifty Grifts a Discoballs. Skyline, United Flavour a MoveBreakers zůstávají v této fázi jako účinkující mimo punkovou prioritu; zahraniční kapely se samostatně nerozšiřují.
+- Všechna data zůstávají pending. Produkční data, centrální events.json a SQL seed nebyly touto dávkou měněny.
