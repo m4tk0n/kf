@@ -31,12 +31,10 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** bratislavská Oi!/streetpunk scéna navázaná na Úkryt, Postoi a Stanaz.
-- **Poslední uložená jednotka:** 5. 10. 2006, Košice, Collosseum – Los Fastidios + Stanaz; Tí z Lode jsou v archivu přeškrtnutí a vedení jako zrušení. Event `event_2006_lo.json`.
-- **Stanaz:** Bratislava, SK; streetpunk/Oi!; vznik konec září 2002 po rozpadu Úkrytu a Postoi; sestava Mišo, Patrik, Bobo, Ďudo; zdroj Real Enemy.
-- **Los Fastidios:** Verona, IT; Oi!/streetpunk/ska; vznik 1991; oficiální web a sociální profily doplněny.
-- **Tí z Lode:** profil pouze s minimální identitou; účast v roce 2006 není potvrzena, protože položka PUNKGEN je přeškrtnutá.
-- **Další úkol:** rozšířit koncertní historii Stanaz, Postoi a Úkrytu; ověřit, zda Tí z Lode představují samostatnou kapelu a zda koncert skutečně proběhl.
+- **Aktivní větev:** koncertní historie bratislavské Oi!/punk scény – Rozpor, DPH, Incident, Stanaz a jejich propojená místa.
+- **Poslední uložená jednotka:** 9. 12. 2005, Trenčianska Teplá, klub Global – Incident, DPH, Rozpor, Fatal Error. Event `event_2005_in.json`, venue `venue_gl.json`.
+- **Venue Global:** doloženo na ulici Športovcov; později zde podle místního adresáře fungovala Sokolovňa club. Číslo domu a GPS nejsou známy.
+- **Další úkol:** rozšířit koncertní historii Incidentu, DPH a Rozporu z archivů 2005–2008; ověřit, zda Global a pozdější Sokolovňa označují stejný fyzický prostor.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -296,3 +294,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita eventu Los Fastidios + Stanaz: správný soubor `event_2006_lo.json`, všechny tři band keys a zdroje existují. Tí z Lode jsou vedeny jako cancelled podle přeškrtnuté položky v PUNKGEN archivu. | `event_2006_lo.json`, `band_st.json`, `band_lo.json`, `band_ti.json`, `index.json` | `18662a388e7e4a033f6e3904f553aa7210864a8d` | Pokračovat koncertní historií Stanaz, Postoi a Úkrytu. |
+
+
+| 2026-11-30 | Přidán koncert Incident, DPH, Rozpor a Fatal Error z 9. 12. 2005 v klubu Global, Trenčianska Teplá. Založen historický venue záznam; Kamnapivo spojuje lokalitu s pozdější Sokolovňou club na ulici Športovcov. Přesná adresa a GPS zůstávají null. | `event_2005_in.json`, `venue_gl.json`, `source_pu.json`, `source_gl.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Pokračovat koncertní historií Incidentu, DPH a Rozporu. |
