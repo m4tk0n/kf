@@ -559,7 +559,7 @@
   },
   {
     "id": "ee-2026-05-29-pardubice-areal-pivovaru",
-    "name": "Tři sestry tour - Pardubice",
+    "name": "Tři sestry Open Air Tour 2026 – Pardubický pivovar",
     "event_type": "concert",
     "start_date": "2026-05-29",
     "end_date": "2026-05-29",
@@ -567,46 +567,52 @@
     "country_code": "CZ",
     "venue_name": "Areál pivovaru",
     "performers_announced": [
+      "Tři sestry",
       "E!E",
-      "Tři sestry"
+      "Degradace"
     ],
     "band_ids": [
       "ee",
       "tri-sestry"
     ],
-    "lineup_completeness": "named_co_performers_only",
+    "lineup_completeness": "complete_announced_lineup",
     "event_start_time": "19:45",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-pardubice-tour"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://goout.net/cs/tri-sestry-open-air-tour-2026/szeawgy/",
     "phone": null
   },
   {
     "id": "ee-2026-05-30-jaroslavice-u-znojma-jaroslavice-u-znojma",
-    "name": "Open Air Camp fest",
+    "name": "Open Air Camp 2026 – Jaroslavice",
     "event_type": "festival",
     "start_date": "2026-05-30",
     "end_date": "2026-05-30",
     "city": "Jaroslavice u Znojma",
     "country_code": "CZ",
-    "venue_name": "Jaroslavice u Znojma",
+    "venue_name": "Kemp pod Zámkem (Kemp Mlýnská)",
     "performers_announced": [
-      "E!E"
+      "E!E",
+      "Tri Groše",
+      "NŠOČI",
+      "Stará Pešatová"
     ],
     "band_ids": [
       "ee"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "complete_announced_lineup",
     "event_start_time": "21:55",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-open-air-camp"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://kdykam.com/cs/event/485/",
     "phone": null
   },
   {
@@ -929,27 +935,30 @@
   },
   {
     "id": "ee-2026-06-27-libochovice-libochovice",
-    "name": "Slavia fest pro Majdu a Vladěnku",
+    "name": "Slavistické srdce pro Majdu a Vladěnku",
     "event_type": "festival",
     "start_date": "2026-06-27",
     "end_date": "2026-06-27",
     "city": "Libochovice",
     "country_code": "CZ",
-    "venue_name": "Libochovice",
+    "venue_name": "Fotbalové hřiště v městském parku",
     "performers_announced": [
+      "Rozchod",
+      "Vision Days",
       "E!E"
     ],
     "band_ids": [
       "ee"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "named_co_performers_only",
     "event_start_time": "21:30",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-slavia-fest"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
-    "url": null,
+    "url": "https://www.libochovice.cz/mesto/kultura/kalendar-akci/slavisticke-srdce-pro-majdu-a-vladenku-567_133cs.html",
     "phone": null
   },
   {
