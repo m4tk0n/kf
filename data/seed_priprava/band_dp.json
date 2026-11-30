@@ -4,14 +4,18 @@
     "key": "band-dph",
     "name": "DPH",
     "name_normalized": "dph",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Nitra",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "streetpunk",
+      "punk-rock",
+      "oi! punk"
+    ],
+    "genre": "streetpunk / punk-rock",
     "genre_id": null,
-    "description": null,
+    "description": "Slovenská streetpunková kapela založená v létě 1997 v Nitře. Hrála melodický streetpunkrock a oi! punk; v roce 2008 měla na Bandzone profil uvedený singl Zdvihni hlavu! a v roce 2004 ji PUNKGEN zachytil jako aktivní nitrianskou kapelu.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -19,35 +23,127 @@
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/dph",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": 1795996800,
     "phone": null,
     "phones": [],
-    "email": null,
-    "emails": [],
+    "email": "chrapundph@post.sk",
+    "emails": [
+      {
+        "address": "chrapundph@post.sk",
+        "label": "kontakt kapely uvedený na Bandzone"
+      }
+    ],
     "logo_url": null,
     "instagram_url": null,
     "youtube_url": null,
     "bandcamp_url": null,
     "spotify_url": null,
-    "aliases": [],
-    "formed": null,
-    "members": [],
-    "classification": "unclassified",
-    "confidence": null,
+    "aliases": [
+      "D.P.H."
+    ],
+    "formed": 1997,
+    "members": [
+      {
+        "name": "Chrapúň",
+        "role": "zpěv",
+        "period": "sestava popsaná v profilu Punk.cz (2007)"
+      },
+      {
+        "name": "Miško",
+        "role": "kytara, zpěv",
+        "period": "sestava popsaná v profilu Punk.cz (2007)"
+      },
+      {
+        "name": "Rasťo",
+        "role": "kytara, zpěv",
+        "period": "sestava popsaná v profilu Punk.cz (2007)"
+      },
+      {
+        "name": "Horal",
+        "role": "baskytara",
+        "period": "sestava popsaná v profilu Punk.cz (2007)"
+      },
+      {
+        "name": "Juro",
+        "role": "bicí",
+        "period": "sestava popsaná v profilu Punk.cz (2007)"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
     "matched_band_id": null,
     "sources": [
       {
-        "key": "source-punkgen-2008-program",
-        "role": "festival_lineup",
+        "key": "source-dph-bandzone",
+        "role": "band_profile",
         "supports": [
           "name",
-          "festival_participation"
+          "city_variant",
+          "genre",
+          "bandzone_url",
+          "email",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-dph-punkgen-interview",
+        "role": "band_interview",
+        "supports": [
+          "name",
+          "formed",
+          "genre",
+          "member_history",
+          "band_history",
+          "aliases"
+        ]
+      },
+      {
+        "key": "source-dph-punkcz-profile",
+        "role": "punk_band_directory",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre",
+          "members"
+        ]
+      },
+      {
+        "key": "source-dph-punkgen-2004-concert",
+        "role": "concert_report",
+        "supports": [
+          "name",
+          "city",
+          "historical_concerts",
+          "band_identity"
+        ]
+      },
+      {
+        "key": "source-dph-punkgen-2006-concert",
+        "role": "concert_report",
+        "supports": [
+          "name",
+          "historical_concerts",
+          "band_identity"
+        ]
+      },
+      {
+        "key": "source-dph-database-punk",
+        "role": "punk_scene_directory",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "identity"
         ]
       }
     ],
-    "notes": "Účinkující uvedený v programu Punk Island vol. 7 (2008). Identita a kontaktní profil čekají na samostatné ověření; neznámé údaje jsou ponechány null.",
-    "status": "pending"
+    "notes": "DPH z Punk Island line-up je nitrianská kapela založená v roce 1997, nikoli DPH-DK z Dolného Kubína. Bandzone URL /dph je společná identifikace, avšak její aktuálně zobrazený profil uvádí Bratislavu, zatímco dobové a archivní zdroje (PUNKGEN, Punk.cz, Databáza punku) potvrzují původ v Nitře. Proto city=Nitra a current_city=Bratislava; rozdíl je zachován, nevykládá se jako nová kapela. PUNKGEN rozhovor z 2004 popisuje tehdejší personální změnu; Punk.cz uvádí jinou sestavu v pozdějším období. Telefon, Facebook, web a samostatné logo nebyly ověřeny.",
+    "status": "pending",
+    "current_city": "Bratislava",
+    "active_since": 1997
   }
 ]
