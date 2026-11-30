@@ -21,10 +21,10 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1 345 akcí, 278 kapel, 164 míst, 20 turné a 387 zdrojů.
-- 126 z 130 míst má ověřenou adresu; bez adresy zůstávají: underground-club-eggenthal, motosraz-areal-strasice, areal-zelesa-kamyk, areal-arbesova-ceska-lipa.
-- 1,063 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
-- U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
+- 1 345 akcí, 277 kapel, 164 míst, 20 turné a 387 zdrojů.
+- 126 ze 164 míst má vyplněnou adresu; 38 míst čeká na ověření přesné adresy.
+- 1 045 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
+- U 44 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
 - Všechna ID i existující vazby na akce, kapely, místa, zdroje a turné procházejí kontrolou integrity.
 - Všechna data zůstávají ve schvalovací frontě; seed je připraven pro čistou instalaci, nikoli k přímému publikování.
 
