@@ -136,15 +136,16 @@
     "2026-11-30: další větev přes FAJRONT rozšířena na Dášu Fon Fľašu a Pivnicu. Přidán profil a 14 vybraných akcí Dáši Fon Fľaše z roku 2020 (archiv uvádí 42 akcí v roce 2020; zbylé záznamy a roky 2021–2023 zůstávají k vytěžení). Přidán profil Pivnica a doložená společná akce Pivnica + Fajront + Sicherhatesystem v Noise baru 18. 9. 2026; Bandzone uvádí 252 koncertů celkem a split vydání se SVINĚ! a Active Minds. Doplněno 16 kapelních profilů, 13 míst a 2 zdroje. V těchto nových souborech jsou všechny band_ids a venue_id ověřené.",
     "2026-11-30: centrální events.json rozšířen o 54 nových akcí z koncertní sítě 2026; šest již existujících akcí nebylo duplikováno. Opraven line-up Zimního Jakofakt mini FESTu a sjednoceno ID St. Patrick's Party v Písku. Aktuální počty: 2104 akcí (363 v roce 2026), 792 kapel, 685 míst, 843 zdrojů a 20 turné. SQL seed zůstává zastaralý; všechny katalogové entity zůstávají pending (stav zdrojů vyjadřuje ověření zdroje, nikoli publikaci) a produkce beze změny.",
     "2026-11-30: další vlna PUNKGEN 2026 přidala 11 nových koncertů do centrálního events.json; jeden duplicitní záznam Brno 18. 4. byl sjednocen s existujícím punkgen-2026-brno-04-18. Aktuální počty: 2115 akcí (374 v roce 2026), 795 kapel, 688 míst, 857 zdrojů a 20 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
-    "2026-11-30: šestý průchod doplnil 5 nových akcí a obohatil 3 existující záznamy (Hřebejkárna, Bučovice, MACHI 50); přidán profil Pankhart. Aktuální počty: 2120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna."
+    "2026-11-30: šestý průchod doplnil 5 nových akcí a obohatil 3 existující záznamy (Hřebejkárna, Bučovice, MACHI 50); přidán profil Pankhart. Aktuální počty: 2120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
+    "2026-11-30: Rekurzivní větev The Fialky rozšířila sestavy Summer Punk Party 15. 8. 2026 a Starák Festu 14. 8. 2026. Doplněno 14 nových profilů kapel/interpretů a 15 profilových zdrojů; osm existujících profilů získalo doložené vazby na tyto akce. Eventy a místa nebyly duplikovány ani importovány; vše zůstává pending."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2120,
-      "bands": 801,
+      "bands": 882,
       "venues": 693,
-      "sources": 880,
+      "sources": 948,
       "tours": 22
     },
     "allPending": true,
