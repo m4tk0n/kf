@@ -84,6 +84,19 @@
     margin: 0;
 }
 
+.race-delete-btn,
+.race-complete-btn {
+    padding: 6px 5px;
+    border: 0;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.race-delete-btn { background: #b02a37; }
+.race-complete-btn { background: #198754; }
+
 .race-form-actions .btn-cancel {
     border: 1px solid #f1aeb5;
     border-radius: 7px;
