@@ -2083,16 +2083,20 @@
     "name": "Kravín Chválkov",
     "city": "Chválkov u Kamenice nad Lipou",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Kravín, Chválkov, Česká republika",
+    "coordinates": {
+      "latitude": 49.3249323,
+      "longitude": 14.9652078
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-kravin-chvalkov"
     ],
     "event_ids": [
       "sps-2025-08-02-chvalkov-u-kamenice-nad-lipou",
       "sps-2024-08-03-chvalkov-u-kamenice-nad-lipou"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2666,15 +2670,19 @@
     "name": "amfiteátr Jihlava",
     "city": "Jihlava",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Březinovy sady 4733/16, 586 01 Jihlava, Česká republika",
+    "coordinates": {
+      "latitude": 49.3990002,
+      "longitude": 15.593529
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-amfiteatr-jihlava"
     ],
     "event_ids": [
       "sps-2024-08-09-jihlava"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2744,7 +2752,7 @@
   {
     "id": "sport-centrum-chrastany",
     "name": "Sport centrum Chrášťany",
-    "city": "Chřášťany u Prahy",
+    "city": "Chrášťany",
     "country_code": "CZ",
     "address": "Plzeňská 250, 252 19 Chrášťany, Česká republika",
     "coordinates": null,
