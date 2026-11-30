@@ -1,5 +1,5 @@
 // js/race-form.js – načítá se až při aktivaci režimu Závody.
-function initRaceForm() {
+window.initRaceForm = function() {
 // Inicializace formuláře závodní akce
 const raceModal = document.getElementById('race-modal');
 const raceForm = document.getElementById('race-form');
@@ -96,13 +96,6 @@ window.openRaceDetails = event => {
     raceCompleteBtn.textContent = Number(event.splneno) === 1 ? 'Zrušit splnění' : 'Splněno';
     raceModal.classList.remove('hidden');
 };
-
-document.getElementById('calendar')?.addEventListener('click', event => {
-    if (!isRacesMode || !isEditMode) return;
-    const dayCell = event.target.closest('.day-cell');
-    if (!dayCell || !dayCell.dataset.date) return;
-    window.openRaceForm(dayCell.dataset.date);
-});
 
 raceType?.addEventListener('change', updateRaceDateTo);
 raceColorTrigger?.addEventListener('click', () => {
