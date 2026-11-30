@@ -656,17 +656,18 @@
   },
   {
     "id": "letni-amfiteatr-bilina",
-    "name": "Letní amfiteátr",
+    "name": "Letní amfiteátr Kyselka",
     "city": "Bílina",
     "country_code": "CZ",
-    "address": null,
+    "address": "Amfiteátr Kyselka, 418 01 Bílina, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-bilina"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.kckaskada.cz/"
   },
   {
     "id": "zelec-zelec",
@@ -698,14 +699,15 @@
   },
   {
     "id": "plaz-nova-role",
-    "name": "pláž",
+    "name": "Pláž u Novorolského rybníku",
     "city": "Nová Role",
     "country_code": "CZ",
-    "address": null,
+    "address": "Pláž u Novorolského rybníku, 362 25 Nová Role, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-novarole"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
@@ -730,17 +732,18 @@
   },
   {
     "id": "krinicke-namesti-krasna-lipa",
-    "name": "Křinické náměstí",
+    "name": "Křinické náměstí – prostor u pivovaru Falkenštejn",
     "city": "Krásná Lípa",
     "country_code": "CZ",
-    "address": null,
+    "address": "Křinické náměstí, 407 46 Krásná Lípa, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-krasna-lipa"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.pivofalkenstejn.cz/"
   },
   {
     "id": "letohrad-kuncice-letohrad-kuncice",
@@ -786,31 +789,36 @@
   },
   {
     "id": "bystrice-nad-uhlavou-bystrice-nad-uhlavou",
-    "name": "Bystřice nad Úhlavou",
+    "name": "Zámecký park Bystřice nad Úhlavou",
     "city": "Bystřice nad Úhlavou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Bystřice nad Úhlavou 1, 340 22 Nýrsko, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-vilagos"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "address_verified",
+    "gps": {
+      "latitude": 49.3064586,
+      "longitude": 13.1503022
+    },
     "phone": null,
     "url": null
   },
   {
     "id": "trutnoff-trutnov",
-    "name": "Trutnoff",
+    "name": "Amfiteátr Na Bojišti (Trutnoff)",
     "city": "Trutnov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Královédvorská 536, 541 01 Trutnov, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-trutnoff"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.festivaltrutnoff.cz/cs/areal-na-bojisti"
   },
   {
     "id": "slany-slany",
@@ -842,14 +850,15 @@
   },
   {
     "id": "domazlice-domazlice",
-    "name": "Domažlice",
+    "name": "Areál Sokoliště",
     "city": "Domažlice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Benešova 281, 344 01 Domažlice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-domazlice"
     ],
-    "status": "pending_address_verification",
+    "status": "address_verified",
     "gps": null,
     "phone": null,
     "url": null
