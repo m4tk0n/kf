@@ -59,9 +59,24 @@ async function renderRacesOverview() {
             return;
         }
 
-        events.forEach(event => {
+        const activeEvents = events.filter(event =>
+            Number(event.splneno) !== 1 && (event.datum_do || event.datum_od) >= todayDate
+        );
+        const endedEvents = events.filter(event =>
+            Number(event.splneno) === 1 || (event.datum_do || event.datum_od) < todayDate
+        );
+        const appendEvent = event => {
             const item = document.createElement('article');
             item.className = `race-event race-event-${event.typ}`;
+            item.tabIndex = 0;
+            item.setAttribute('role', 'button');
+            item.addEventListener('click', () => window.openRaceDetails?.(event));
+            item.addEventListener('keydown', keyEvent => {
+                if (keyEvent.key === 'Enter' || keyEvent.key === ' ') {
+                    keyEvent.preventDefault();
+                    window.openRaceDetails?.(event);
+                }
+            });
             if (event.barva) item.style.borderLeftColor = event.barva;
 
             const dates = document.createElement('div');
@@ -101,7 +116,15 @@ async function renderRacesOverview() {
 
             item.append(dates, details);
             container.appendChild(item);
-        });
+        };
+        activeEvents.forEach(appendEvent);
+        if (endedEvents.length) {
+            const endedTitle = document.createElement('div');
+            endedTitle.className = 'races-group-title';
+            endedTitle.textContent = 'Ukončené';
+            container.appendChild(endedTitle);
+            endedEvents.forEach(appendEvent);
+        }
     } catch (error) {
         console.error('Seznam závodních akcí se nepodařilo načíst.', error);
         if (year === displayYear) {
