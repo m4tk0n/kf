@@ -1992,15 +1992,18 @@
     "name": "bývalý areál Feromont",
     "city": "Pohořelice",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "U Cihelny, Pohořelice, Česká republika",
+    "coordinates": {
+      "latitude": 48.9800383,
+      "longitude": 16.5009434
+    },
     "source_ids": [
       "src-sps-darkzin-venue-archive"
     ],
     "event_ids": [
       "sps-2025-09-06-pohorelice"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
