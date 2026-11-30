@@ -21,12 +21,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1 345 akcí, 389 kapel, 186 míst, 20 turné a 393 zdrojů.
-- 126 ze 186 míst má vyplněnou adresu; 60 míst čeká na ověření přesné adresy.
-- 1 043 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
-- U 40 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
-- Všechna ID i existující vazby na akce, kapely, místa, zdroje a turné procházejí kontrolou integrity.
-- Všechna data zůstávají ve schvalovací frontě; seed je připraven pro čistou instalaci, nikoli k přímému publikování.
+
 
 ## Turné
 
@@ -66,3 +61,10 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - **MEKENZY** – slovenská punk/powerviolence kapela z Trnavy; profil GoOut, Bandcamp a koncertní záznam potvrzují žánr, oficiální odkaz a město.
 - **Hospoda Santov** – Malá Bystřice 148, 756 27; oficiální web potvrzuje adresu, telefon a web, Darkzin doplňuje GPS a koncertní historii.
 - Všechny tři záznamy jsou `pending`; nebyly měněny existující katalogové záznamy ani produkční data. Instalační SQL seed je nutné znovu vygenerovat z aktuálních JSON.
+
+
+## Doplnění profilů kapel – 30. 11. 2026
+
+- **HORY** – doplněno město Olomouc, žánry post-punk/punk/hardcore punk a oficiální Bandcamp s demem 2026.
+- **NIČITEĽ** – doplněno město Spišská Nová Ves, žánry crust/sludge/hardcore/blackened a oficiální Bandcamp; údaje o vzniku a sestavě ověřeny profilem Hradby Samoty a rozhovorem Radio Wave.
+- Všechny změny doplňují dosud prázdná pole; oba záznamy zůstávají `pending`.
