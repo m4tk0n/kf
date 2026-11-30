@@ -1035,3 +1035,13 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Přidány minimální profily Houba, Peshata, Flaming Cocks, Exni!to! a Kulturní zřízenost; původ a žánry zůstávají null, dokud nebudou ověřeny.
 - Akce je historical podle archivu odehraných koncertů Houby; line-up a název ročníku zůstávají rozporné. Otevřen úkol `NEZISKOVKY-2006-LINEUP-DISCREPANCY`.
 - Produkční import zakázán.
+
+
+## Punk Fest 2025 – Inseminační stanice (Havlíčkův Brod, 14. 3. 2025)
+
+- Darkzin archiv potvrzuje akci Punk Fest 2025 v klubu OKO, Smetanovo nám. 30, Havlíčkův Brod, začátek 19:00.
+- Založen event `event-punk-fest-2025-havlickuv-brod-2025-03-14` v `event_2025_pu.json` s kompletním zveřejněným seznamem šesti kapel: Inseminační stanice, T.D.O., 111. Pivní peruť, STOPIF, Koblych a I.Z.S.
+- Založeno místo `venue-klub-oko-havlickuv-brod` s adresou a souřadnicemi převzatými z profilu místa.
+- Přidány minimální profily T.D.O., 111. Pivní peruť, STOPIF, Koblych a I.Z.S. Neznámé údaje zůstávají null. I.Z.S. se automaticky neslučuje s Inseminační stanicí.
+- Event je historical jako minulá akce v archivu; účast jednotlivých kapel zůstává listed, nikoli independently performed.
+- Produkční import zakázán.
