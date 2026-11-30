@@ -746,7 +746,8 @@
       "zakoule-punkfest-2026-06-18-praha-modra-vopice",
       "soukromey-pozemek-2023-01-21-praha-modra-vopice",
       "soukromey-pozemek-2024-02-03-praha-modra-vopice",
-      "fosgen-2024-04-19-praha-ciro-fest"
+      "fosgen-2024-04-19-praha-ciro-fest",
+      "ciro-fest-2025-praha-modra-vopice"
     ],
     "status": "pending",
     "gps": null,
@@ -1265,7 +1266,9 @@
       "src-ee-venue-zkusebna",
       "src-driak-venue-zkusebna"
     ],
-    "event_ids": [],
+    "event_ids": [
+      "fosgen-2026-04-18-frydek-mistek-detonator"
+    ],
     "coordinates": null,
     "verification": "address_confirmed",
     "status": "pending",
@@ -12512,6 +12515,82 @@
     "verification": "Název, obec a adresa jsou uvedeny v archivu akce Jump or Die Fest 2026.",
     "event_ids": [
       "fosgen-2026-08-07-prostredni-becva-jump-or-die"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "hospoda-brouk-praha",
+    "name": "Hospoda Brouk",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": "Vltavská 533, Praha 5, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-tour-brouk-2025"
+    ],
+    "verification": "Bandzone event listing gives the venue and street address.",
+    "event_ids": [
+      "fosgen-2025-11-15-praha-hospoda-brouk"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "bajkazyl-hradec-kralove",
+    "name": "Bajkazyl Hradec Králové",
+    "city": "Hradec Králové",
+    "country_code": "CZ",
+    "address": "Československé armády 216/41, 500 03 Hradec Králové, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-punk-rock-night-2026"
+    ],
+    "verification": "Bandzone event listing gives venue and full address.",
+    "event_ids": [
+      "fosgen-2026-02-21-hradec-kralove-bajkazyl"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "vyletiste-u-zrzavky-hostasovice",
+    "name": "Výletiště u Zrzávky",
+    "city": "Hostašovice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-vzdor-2026"
+    ],
+    "verification": "Bandzone and Fobia Zine identify the festival site as Výletiště/Pramen Zrzávky in Hostašovice; no street address asserted.",
+    "event_ids": [
+      "fosgen-2026-08-15-hostasovice-vzdor-fest"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "f-o-s-gen-ostrava",
+    "name": "F O S GEN",
+    "city": "Ostrava",
+    "country_code": "CZ",
+    "address": "28. října 258/296, Ostrava, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-fosgen-last-party-2026"
+    ],
+    "verification": "Event listing identifies the venue and address; independent verification of the venue's official name is pending.",
+    "event_ids": [
+      "fosgen-2026-11-06-ostrava-last-system-generator-party"
     ],
     "status": "pending",
     "gps": null,
