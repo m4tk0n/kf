@@ -189,4 +189,4 @@ raceCompleteBtn?.addEventListener('click', async () => {
         raceCompleteBtn.disabled = false;
     }
 });
-}
+};
