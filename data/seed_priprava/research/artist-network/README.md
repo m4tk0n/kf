@@ -355,3 +355,15 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Pět akcí bylo nových v centrálním `events.json`; tři už existovaly a byly pouze obohaceny o zdroje nebo časy. Cestující Punk Island je nadcházející akce 18.–19. 12. 2026. Časy prostředních tří kapel jsou ponechány prázdné kvůli rozporu mezi TicketLIVE a Openrock.
 - Přidán nový profil PANKHART ze Šurian (SK, punk rock) na základě rozhovoru Angelusfest. Sistem Error a Hochštapleri zůstávají textovými účinkujícími, dokud nebude jednoznačně ověřena jejich identita.
 - Centrální seed nyní obsahuje 2 120 akcí, z toho 379 začínajících v roce 2026; 801 kapel, 693 míst a 880 zdrojů. Vše pending; produkce beze změny.
+
+
+## Nové kapely a místa – rozšíření přes PUNKGEN 2026 (30. 11. 2026)
+- Hlavní sběr byl přesunut na nové profily kapel a fyzická místa z programu PUNKGEN 2026; koncertní kalendář sloužil jako rozcestník a důkaz účasti, ne jako důvod zakládat duplicitní eventy.
+- Nově založeno 7 profilů kapel: Favorite Obsession (Most, shoegaze/dream pop), Forrest Trump (Domažlice; žánr ponechán neklasifikovaný podle profilu), FVCK_KVLT (Trnava, rap/trap s punkovými DIY vlivy), BIGGER HALF (Nowy Sącz, PL; punk/dub), xCHARLESDeLONGEx (SK, hardcore punk), LASKAR (Prievidza, SK; screamo/emoviolence/post-hardcore) a CLAVV (DE, occult punk/black punk).
+- Ověřeny a doplněny již existující profily GOOFY GINZ (opraven původ na Polsko, město Rzeszów a doplněny žánry) a LUCIFER EFEKT (Rožnov pod Radhoštěm, CZ; punk rock). Nebyly vytvořeny duplicitní záznamy.
+- U již existujících kapel byly doplněny ověřené lokality a žánry: MUNICIA (Bratislava, oi/crust), ZLOČIN (Liptovský Mikuláš, hardcore punk), RROR (Brezová pod Bradlom, rock'n'roll) a ROZRUCH (Znojmo, oi punk).
+- Nově založeno jedno místo: Robot (Budapest, HU), navázané na koncertní stopu české kapely MÄRNO. Adresa Akácfa utca 49 je doložena samostatným katalogovým zdrojem.
+- Doplněny adresy u 7 existujících míst: Včelín (Martin), Chata Hrešná (Košice), SF Mini (Olomouc), Pallasit (Zruč nad Sázavou), Déjà vu (Čadca), Tatran Pub (Poprad) a Hospůdka Nad Viktorkou (Praha). U adres bez čísla popisného zůstává zachována pouze doložená úroveň přesnosti.
+- Přidáno 17 zdrojů pro profily kapel a adresy míst. Všechny nové a doplněné záznamy zůstávají pending.
+- Pracovní katalogy po tomto průchodu: 808 kapel, 694 míst a 897 zdrojů. Centrální event katalog ani produkční databáze nebyly změněny; žádné nové eventy nebyly importovány.
+- Další fronta sběru: projít další řádky PUNKGEN 2026 a jeho profily kapel, se zaměřením na chybějící CZ/SK kapely a zahraniční účinkující doložené na CZ/SK akcích; současně dohledat adresy míst, která v katalogu stále zůstávají bez adresy.
