@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 173,
-    "events": 37,
-    "venues": 34,
-    "sources": 205
+    "bands": 178,
+    "events": 38,
+    "venues": 35,
+    "sources": 206
   },
   "open_tasks": [
     {
@@ -140,6 +140,12 @@
       "type": "event_lineup_conflict",
       "status": "needs_review",
       "description": "Neziskovky 28. 10. 2006 v Ústí nad Labem: Punk Floid a Punk.cz uvádějí III, archiv Houby II. Line-upy se liší a jsou neúplné; dohledat flyer, pořadatele, venue a potvrdit další kapely. Zatím zapsáno 10 jmen z variant."
+    },
+    {
+      "id": "PUNK-FEST-2025-OKO-LINEUP",
+      "type": "band_identity_verification",
+      "status": "doing",
+      "description": "Punk Fest 2025, klub OKO, 14. 3. 2025: event uložen se šesti položkami line-upu. Ověřit samostatné identity a profily T.D.O., 111. Pivní peruť, STOPIF, Koblych a I.Z.S.; zejména neztotožňovat I.Z.S. s Inseminační stanicí bez důkazu."
     }
   ]
 }
