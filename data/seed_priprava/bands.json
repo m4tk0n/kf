@@ -89,7 +89,8 @@
     "country_code": "CZ",
     "genres": [],
     "sources": [
-      "src-podparou-lineup-2025"
+      "src-podparou-lineup-2025",
+      "src-zatrest-fest-2026"
     ],
     "verification": "country_confirmed_by_official_program_label",
     "event_ids": [
@@ -99,7 +100,8 @@
       "punkfloid-2004-05-29-havlickuv-brod-vagon",
       "punkfloid-2005-07-02-brnenec-u-svitav-brnenec-fest",
       "punkfloid-2005-10-22-hradec-kralove-el-diablo",
-      "totalni-nasazeni-2002-02-23-puchov-salas-nimnica"
+      "totalni-nasazeni-2002-02-23-puchov-salas-nimnica",
+      "ht-2026-06-20-chomoutov-zatrest-fest"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -795,7 +797,8 @@
       "src-podparou-lineup-2025",
       "src-punkfloid-official-archive",
       "src-punk-floid-official-profile",
-      "src-punk-floid-zabreh-profile"
+      "src-punk-floid-zabreh-profile",
+      "src-zatrest-fest-2026"
     ],
     "verification": "official_band_profile",
     "event_ids": [
@@ -1276,7 +1279,8 @@
       "punkfloid-2009-11-16-praha-vagon",
       "punkfloid-2009-11-27-prostejov-apollo",
       "punkfloid-2009-11-28-benesov-u-prahy-unspecified",
-      "punkfloid-2009-12-18-lesnice-kd-rostakovo-vanocni-veseleni-no-2"
+      "punkfloid-2009-12-18-lesnice-kd-rostakovo-vanocni-veseleni-no-2",
+      "ht-2026-06-20-chomoutov-zatrest-fest"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4627,14 +4631,17 @@
       "src-punk-island-2007-ticketportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-odpad-official",
+      "src-sitnan-festivaly-archive"
     ],
     "verification": "country_of_origin_labelled_by_event_listing",
     "event_ids": [
       "punkaci-detom-2024",
       "punk-island-2004-dobrohost",
       "punk-island-2007-dobrohost",
-      "punk-island-2008-dobrohost"
+      "punk-island-2008-dobrohost",
+      "odpad-2023-10-21-zilina-smer-klub-77"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4659,7 +4666,10 @@
       "src-sitnan-bandzone",
       "src-sitnan-hudba-sk",
       "src-punkreas-punkgen-2005-archive",
-      "src-punkreas-sitnan-concert-archive"
+      "src-punkreas-sitnan-concert-archive",
+      "src-hapsy-sitnan-2026",
+      "src-odpad-official",
+      "src-sitnan-festivaly-archive"
     ],
     "verification": "Bandzone and Hudba.sk identify Sitňan as a Slovak punk-rock band formed in 1992 in Žiar nad Hronom.",
     "event_ids": [
@@ -4669,7 +4679,11 @@
       "punk-island-2008-dobrohost",
       "punk-island-2004-dobrohost",
       "punkreas-2005-07-30-zelezna-breznica-ranc-38",
-      "punkreas-2006-01-28-banska-bystrica-kd-podlavice"
+      "punkreas-2006-01-28-banska-bystrica-kd-podlavice",
+      "sitnan-2026-03-14-martin-vcelin",
+      "sitnan-2026-05-09-bratislava-weranda",
+      "sitnan-2026-05-30-nitra-mariatchi",
+      "odpad-2023-10-21-zilina-smer-klub-77"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -6509,10 +6523,13 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-hapsy-sitnan-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "sitnan-2026-03-14-martin-vcelin"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -6844,10 +6861,14 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-odpad-official",
+      "src-punkgen-archive-2023"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "odpad-2023-03-03-presov-vibes"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -7647,10 +7668,13 @@
     "country_code": "SK",
     "genres": [],
     "sources": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-hapsy-sitnan-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "sitnan-2026-05-09-bratislava-weranda"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -10393,7 +10417,9 @@
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
       "src-punk-island-2008-punkgen",
-      "src-punkreas-punkgen-2005-archive"
+      "src-punkreas-punkgen-2005-archive",
+      "src-punkgen-archive-2023",
+      "src-sitnan-festivaly-archive"
     ],
     "verification": "Official band website identifies Odpad as a punk band from Martin, Slovakia, formed in 1995; it documents later metal elements while maintaining punk as the band's core style.",
     "event_ids": [
@@ -10406,7 +10432,17 @@
       "punk-island-2008-dobrohost",
       "cestujuci-punk-island-2027-banska-bystrica",
       "punk-island-2005-dobrohost",
-      "punkreas-2005-05-21-trencin-hala-somer-merina"
+      "punkreas-2005-05-21-trencin-hala-somer-merina",
+      "odpad-2023-03-03-presov-vibes",
+      "odpad-2023-04-29-martin-kocka",
+      "odpad-2023-08-17-sered-ohy-fest",
+      "odpad-2023-10-21-zilina-smer-klub-77",
+      "odpad-2023-12-02-martin-kocka",
+      "odpad-2024-01-13-martin-vcelin",
+      "odpad-2024-06-08-mlada-boleslav-willax",
+      "odpad-2024-11-30-vrutky-mlyn",
+      "odpad-2024-12-14-martin-kocka",
+      "odpad-2025-01-17-presov-club-263"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -13732,10 +13768,14 @@
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-rozpor-2025-ruzo"
+      "src-rozpor-2025-ruzo",
+      "src-odpad-official",
+      "src-punkgen-archive-2023"
     ],
     "verification": "Punková kapela uvedená v oficiálním programu města Ružomberok pro koncert 6. 12. 2025.",
-    "event_ids": [],
+    "event_ids": [
+      "odpad-2023-03-03-presov-vibes"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -14349,11 +14389,13 @@
     "sources": [
       "src-stopif-punx-summer-2026",
       "src-punkreas-punkgen-2005-archive",
-      "src-punkreas-sitnan-concert-archive"
+      "src-punkreas-sitnan-concert-archive",
+      "src-hapsy-sitnan-2026"
     ],
     "verification": "name_confirmed_by_event_listing; origin pending separate verification",
     "event_ids": [
-      "punkreas-2005-07-30-zelezna-breznica-ranc-38"
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38",
+      "sitnan-2026-05-09-bratislava-weranda"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -15893,13 +15935,15 @@
       "src-punk-island-2008-muzikus",
       "src-punk-island-2008-punkgen",
       "src-hoten-toten-bandzone",
-      "src-punkreas-punkgen-2005-archive"
+      "src-punkreas-punkgen-2005-archive",
+      "src-zatrest-fest-2026"
     ],
     "verification": "Bandzone profile identifies HT as Bratislava punk-rock band Hoten Toten, formed in 1990; HT is the established abbreviation.",
     "event_ids": [
       "punk-island-2004-dobrohost",
       "punk-island-2008-dobrohost",
-      "punkreas-2005-02-05-kosice-butterfly"
+      "punkreas-2005-02-05-kosice-butterfly",
+      "ht-2026-06-20-chomoutov-zatrest-fest"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -16705,12 +16749,15 @@
       "src-punk-island-2006-punkportal",
       "src-punk-island-2006-setlist",
       "src-punkreas-punkgen-2005-archive",
-      "src-punkreas-sitnan-concert-archive"
+      "src-punkreas-sitnan-concert-archive",
+      "src-hapsy-sitnan-2026"
     ],
     "verification": "lineup_mention_identity_and_origin_unverified",
     "event_ids": [
       "punk-island-2006-dobrohost",
-      "punkreas-2005-07-30-zelezna-breznica-ranc-38"
+      "punkreas-2005-07-30-zelezna-breznica-ranc-38",
+      "sitnan-2026-03-14-martin-vcelin",
+      "sitnan-2026-05-30-nitra-mariatchi"
     ],
     "tour_ids": [],
     "status": "pending",
