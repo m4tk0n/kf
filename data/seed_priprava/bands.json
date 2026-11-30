@@ -2001,7 +2001,14 @@
     "sources": [
       "src-punkgen-archive",
       "src-sps-official-concert-calendar",
-      "src-sps-official-band-history"
+      "src-sps-official-band-history",
+      "src-punk-island-2004-metalopolis",
+      "src-punk-island-2004-setlist",
+      "src-punk-island-2006-punkgen",
+      "src-punk-island-2006-punkportal",
+      "src-punk-island-2006-setlist",
+      "src-punk-island-2007-punkportal",
+      "src-punk-island-2007-ticketportal"
     ],
     "verification": "official_band_history",
     "event_ids": [
@@ -5954,7 +5961,10 @@
     ],
     "sources": [
       "src-sas-bandzone-archive",
-      "src-sas-bandzone-profile"
+      "src-sas-bandzone-profile",
+      "src-punk-island-2005-punkgen",
+      "src-punk-island-2005-totaci",
+      "src-punk-island-2005-punkportal"
     ],
     "verification": "Bandzone profile gives Nýřany and punk-rock; profile biography dates origins to 1993.",
     "event_ids": [
@@ -6002,7 +6012,8 @@
       "sas-2026-10-03-pisek",
       "sas-2025-02-15-branickov",
       "sas-2025-02-22-vesely-zdar",
-      "punkfloid-2005-09-24-prehysov-u-nyran-unspecified"
+      "punkfloid-2005-09-24-prehysov-u-nyran-unspecified",
+      "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -11269,14 +11280,17 @@
       "src-punk-island-2006-setlist",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-punk-island-2007-punkportal",
+      "src-punk-island-2007-ticketportal"
     ],
     "verification": "Name and country confirmed by the cited festival lineup archive. City, genres and official profile require separate verification.",
     "event_ids": [
       "punk-island-2004-dobrohost",
       "punk-island-2005-dobrohost",
       "punk-island-2006-dobrohost",
-      "punk-island-2008-dobrohost"
+      "punk-island-2008-dobrohost",
+      "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -15762,32 +15776,6 @@
     "phone": null
   },
   {
-    "id": "s-p-s",
-    "name": "S.P.S.",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-punk-island-2004-metalopolis",
-      "src-punk-island-2004-setlist",
-      "src-punk-island-2006-punkgen",
-      "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist",
-      "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
-    ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
-    "event_ids": [
-      "punk-island-2004-dobrohost",
-      "punk-island-2006-dobrohost",
-      "punk-island-2007-dobrohost"
-    ],
-    "tour_ids": [],
-    "status": "pending",
-    "city": null,
-    "url": null,
-    "phone": null
-  },
-  {
     "id": "ht",
     "name": "HT",
     "country_code": null,
@@ -16055,26 +16043,6 @@
   {
     "id": "lukopodium",
     "name": "LÜKOPODIUM",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-punk-island-2005-punkgen",
-      "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
-    ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
-    "event_ids": [
-      "punk-island-2005-dobrohost"
-    ],
-    "tour_ids": [],
-    "status": "pending",
-    "city": null,
-    "url": null,
-    "phone": null
-  },
-  {
-    "id": "sas-2005",
-    "name": "SAS",
     "country_code": null,
     "genres": [],
     "sources": [
@@ -17025,25 +16993,6 @@
   {
     "id": "titosbojs",
     "name": "TITOSBOJS",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
-    ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
-    "event_ids": [
-      "punk-island-2007-dobrohost"
-    ],
-    "tour_ids": [],
-    "status": "pending",
-    "city": null,
-    "url": null,
-    "phone": null
-  },
-  {
-    "id": "hetkoznapicsalodasok-2007",
-    "name": "HÉTKÖZNAPICSALÓDÁSOK",
     "country_code": null,
     "genres": [],
     "sources": [
