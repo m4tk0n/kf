@@ -13,7 +13,7 @@
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Proti směru – samostatná koncertní historie a síť společných akcí** |
-| Stav právě probíhajícího hledání | **Bandzone archiv uvádí 178 koncertních položek za roky 2007–2026. Uloženy tři samostatné eventy z roku 2026; všechny účasti zatím vedeny jako zveřejněný program, nikoli potvrzené odehrání.** |
+| Stav právě probíhajícího hledání | **Bandzone archiv uvádí 178 koncertních položek za roky 2007–2026. Uloženo 15 samostatných eventů: 12 zastávek turné z roku 2022 a tři eventy z roku 2026; všechny účasti zatím vedeny jako zveřejněný program, nikoli potvrzené odehrání.** |
 | Priorita | Rozšířit koncertní historii Proti směru přes jednotlivé detaily koncertů, turné Starých Pušek 2022 a společné archivy The Fialky 2008–2009; z každé akce vytěžit celý doložený line-up a místa až do hloubky 10 hran. |
 | Další krok | Otevřít jednotlivé zastávky turné Starých Pušek 2022 s hostujícími Proti směru, deduplikovat proti `index.json` a doplnit eventy, venues, účinkující a zdroje. Poté zpracovat koncerty z archivů The Fialky 2008–2009 a ročníkové archivy Proti směru 2007–2013. |
 | Produkční import | Zakázán. |
@@ -367,4 +367,16 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Eventy jsou vedeny jako `unknown` z hlediska skutečného odehrání; Bandzone detail dokládá zveřejněný program, nikoli nezávislé potvrzení realizace. Všechny nové záznamy zůstávají pending.
 - Uloženo do `event_2026_bo.json`, `event_2026_pr.json`, `event_2026_pu.json`, `band_st.json`, `venue_li.json`, `venue_no.json`, `source_bo.json`, `source_pr.json`, `source_pu.json`, `index.json`, `status.json`.
 - Další krok: zpracovat jednotlivé detaily turné Starých Pušek 2022, kde se Proti Směru objevuje jako host, a paralelně ověřit koncerty z archivů The Fialky 2008–2009. Poté pokračovat ročníkovými archivy Proti Směru 2007–2013. Neopakovat již zapsané tři eventy.
+- Produkční import: zakázán.
+
+
+## Proti směru – turné Starých Pušek „JAK POSTARU TOUR“ (2022)
+
+- Prošel jsem archiv Starých Pušek pro rok 2022 a otevřel všech 12 detailů zastávek, kde je Proti Směru uvedeno jako host. Samostatný koncert Starých Pušek 10. 9. 2022 v Opavě, u něhož je výslovně uvedeno „bez Proti Směru“, nebyl do této větve přidán.
+- Uloženo 12 eventů do `event_2022_st.json`: 25. 2. Jindřichův Hradec (Lucky Pery), 11. 3. Bratislava (Randal Club), 12. 3. Žilina (Smer Music Bar), 8. 4. Praha (Rock Café), 9. 4. Roudnice nad Labem (Music Bar Renda), 7. 5. Jeseník (Klub Mlýnice), 19. 8. Volyně (Summer Punk Párty; přesné venue není uvedeno), 23. 9. Uherské Hradiště (Mír), 24. 9. Hradec Králové (Country Club Lucie), 22. 10. Brno (Melodka), 12. 11. Plzeň (Divadlo pod lampou) a 2. 12. Ostrava (Barrák).
+- Založeno devět samostatných venue záznamů pro nová fyzická místa; Rock Café a Barrák byly propojeny na již existující venue. U Melodky je evidována konkrétní lokace Kounicova 685/20 pro rok 2022; automatické sloučení s jiným pozdějším působištěm se neprovádí. U Summer Punk Párty zůstává venue null, protože detail uvádí pouze festival a město Volyně.
+- Přidán profil Louty (Roudnice nad Labem, punk-rock) podle samostatného Bandzone profilu; účast na koncertě 9. 4. 2022 je tak propojena s identitou kapely.
+- Každá zastávka má samostatný přímý zdroj `source-jak-postaru-tour-2022-...` v `source_ja.json`. Všechny účasti jsou vedeny jako `listed` a eventy jako `unknown`; detailní stránka dokládá zveřejněný line-up, ne nezávislé skutečné odehrání.
+- Zapsáno do `event_2022_st.json`, `band_lo.json`, `source_lo.json`, `source_ja.json`, devíti souborů `venue_*.json`, `index.json`, `status.json` a tohoto checkpointu.
+- Další krok: dohledat reporty, fotografie a kapelní archivy k potvrzení skutečného odehrání; následně projít ročníkové koncertní archivy Proti Směru 2007–2013 a společné koncerty s The Fialky 2008–2009. Neopakovat 12 uložených eventů.
 - Produkční import: zakázán.
