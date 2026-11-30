@@ -331,6 +331,7 @@ function changeYear(delta) {
 
 async function renderRacesOverview() {
     const yearDisplay = document.getElementById('races-year-display');
+    const nextEventInfo = document.getElementById('races-next-event-info');
     const container = document.getElementById('races-container');
     if (!container) return;
 
@@ -343,6 +344,25 @@ async function renderRacesOverview() {
         if (year !== displayYear || !isRacesMode || document.getElementById('races-view')?.classList.contains('hidden')) return;
 
         container.replaceChildren();
+
+        const today = new Date();
+        const todayUtc = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+        const upcomingEvents = events.filter(event => event.datum_od >= formatDate(today))
+            .sort((a, b) => a.datum_od.localeCompare(b.datum_od));
+        if (nextEventInfo) {
+            if (upcomingEvents.length) {
+                const [eventYear, eventMonth, eventDay] = upcomingEvents[0].datum_od.split('-').map(Number);
+                const eventUtc = Date.UTC(eventYear, eventMonth - 1, eventDay);
+                const days = Math.round((eventUtc - todayUtc) / 86400000);
+                const unit = days === 1 ? 'den' : days >= 2 && days <= 4 ? 'dny' : 'dní';
+                nextEventInfo.textContent = `Nejbližší akce za ${days} ${unit}`;
+                nextEventInfo.classList.remove('hidden');
+            } else {
+                nextEventInfo.textContent = '';
+                nextEventInfo.classList.add('hidden');
+            }
+        }
+
         if (events.length === 0) {
             container.textContent = 'V tomto roce nejsou naplánované žádné akce.';
             return;
@@ -383,7 +403,10 @@ async function renderRacesOverview() {
         });
     } catch (error) {
         console.error('Seznam závodních akcí se nepodařilo načíst.', error);
-        if (year === displayYear) container.textContent = 'Akce se nepodařilo načíst.';
+        if (year === displayYear) {
+            container.textContent = 'Akce se nepodařilo načíst.';
+            nextEventInfo?.classList.add('hidden');
+        }
     }
 }
 
