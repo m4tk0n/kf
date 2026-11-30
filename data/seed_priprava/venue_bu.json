@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-bunkr-rock-club-liberec",
+    "name": "Bunkr Rock Club",
+    "name_normalized": "bunkrrockclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Liberec",
+    "city_id": null,
+    "address": "Tržní náměstí 1385/8",
+    "postal_code": "460 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Liberci, umístěný v bývalém atomovém krytu.",
+    "operator": null,
+    "venue_type": "hudební klub / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-bunkr-visitliberec",
+        "role": "city_tourism_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code"
+        ]
+      }
+    ],
+    "notes": "Adresa a identita místa ověřeny v oficiálním turistickém průvodci Libercem."
+  }
+]
