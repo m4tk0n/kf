@@ -76,16 +76,20 @@ async function renderRacesOverview() {
                 : `${formatShortDate(event.datum_od)} – ${formatShortDate(eventEndDate)}`;
             const eventTypeNames = {
                 zavod: 'Závod',
-                medaile: 'Medaile',
+                medaile: 'Garmin',
                 virtual: 'Virtual'
             };
-            dates.textContent = `${dateText} (${eventTypeNames[event.typ] || event.typ || 'Akce'})`;
+            dates.textContent = dateText;
 
             const details = document.createElement('div');
             details.className = 'race-event-details';
             const name = document.createElement('div');
             name.className = 'race-event-name';
             name.textContent = event.nazev || '';
+            const eventType = document.createElement('span');
+            eventType.className = 'race-event-type';
+            eventType.textContent = ` (${eventTypeNames[event.typ] || event.typ || 'Akce'})`;
+            name.appendChild(eventType);
             details.appendChild(name);
 
             if (event.popis) {
