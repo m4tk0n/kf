@@ -31,10 +31,11 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie bratislavské Oi!/punk scény – Rozpor, DPH, Incident, Stanaz a jejich propojená místa.
-- **Poslední uložená jednotka:** 9. 12. 2005, Trenčianska Teplá, klub Global – Incident, DPH, Rozpor, Fatal Error. Event `event_2005_in.json`, venue `venue_gl.json`.
-- **Venue Global:** doloženo na ulici Športovcov; později zde podle místního adresáře fungovala Sokolovňa club. Číslo domu a GPS nejsou známy.
-- **Další úkol:** rozšířit koncertní historii Incidentu, DPH a Rozporu z archivů 2005–2008; ověřit, zda Global a pozdější Sokolovňa označují stejný fyzický prostor.
+- **Aktivní větev:** koncertní historie bratislavské Oi!/punk scény – Rozpor, DPH, Incident, Stanaz a propojená místa.
+- **Poslední uložená jednotka:** 3. 12. 2005, Bratislava, Hlava 22 – Začiatok Konca, Tí z Lode, DPH, Stanaz, Mínusová stabilita. Event `event_2005_za.json`, venue `venue_ha.json`.
+- **Mínusová stabilita:** založen základní profil z jediného koncertního záznamu; další identita neověřena.
+- **Venue Hlava 22:** doložen pouze název a město; adresa a GPS null.
+- **Další úkol:** dohledat přesnou adresu Hlava 22 a profil Mínusové stability; pokračovat koncertní historií DPH a Stanaz.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -300,3 +301,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita eventu Incident, DPH, Rozpor, Fatal Error: správný roční a dvoupísmenný prefix, všechny band/source reference existují. Venue Global má doloženou návaznost na pozdější Sokolovňu club; adresa zůstává bez čísla a GPS null. | `event_2005_in.json`, `venue_gl.json`, `index.json`, `status.json` | `27b46645ad95ff3a37cfb6ab3ee8c4455687a422` | Pokračovat dalšími koncerty Incidentu, DPH a Rozporu. |
+
+
+| 2026-11-30 | Přidán koncert Začiatok Konca, Tí z Lode, DPH, Stanaz a Mínusová stabilita z 3. 12. 2005 v 18:00 v klubu Hlava 22, Bratislava. Založen historický venue záznam bez nedoložené adresy a základní profil Mínusové stability. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Dohledat adresu Hlava 22 a profil Mínusové stability. |

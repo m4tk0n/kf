@@ -3,9 +3,9 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 146,
-    "events": 19,
-    "venues": 9,
+    "bands": 147,
+    "events": 20,
+    "venues": 10,
     "sources": 121
   },
   "open_tasks": [
@@ -80,6 +80,18 @@
       "type": "band_profile_completion",
       "status": "todo",
       "description": "Dohledat samostatné profily a identitu Postoi, Úkryt, Menzes a P.P. (Punkoví páni), které jsou zatím doloženy pouze koncertem 30. 6. 2001."
+    },
+    {
+      "id": "HLAVA22-ADDRESS",
+      "type": "venue_identity",
+      "status": "todo",
+      "description": "Dohledat přesnou adresu a historii klubu Hlava 22 v Bratislavě, doloženého koncertním archivem 3. 12. 2005."
+    },
+    {
+      "id": "MINUSOVA-STABILITA-PROFILE",
+      "type": "band_identity",
+      "status": "todo",
+      "description": "Dohledat identitu a samostatný profil kapely Mínusová stabilita, zatím doložené pouze koncertem v Hlava 22 3. 12. 2005."
     }
   ]
 }
