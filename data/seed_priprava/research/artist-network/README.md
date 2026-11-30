@@ -480,3 +480,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Ověřeny profily Libido Challenge (Blatná), Object (Kraslice), Something Like (Tachov), Looks Like Hell (Plzeň), Don Gatto (Szekszárd, HU), Infarkt (Plzeň), Zvýšený riziko (Klatovy), Bellatrix (Blovice), Inner Perception (Praha) a Post omnes (Praha).
 - Přidány profily Diverze a Bohužel; u nich zůstává původ a žánr nevyplněn. Přidáno místo Letní scéna v Hlohové.
 - Hloubka větve od The Fialky dosahuje 8 hran. Další rekurze bude pokračovat přes Zvýšený riziko a Something Like, jejichž archivy obsahují další společné koncerty a nové kapely.
+
+
+## Rekurzivní větev Zvýšený riziko / Something Like – hloubka 9 (30. 11. 2026)
+- Z archivu Zvýšený riziko doplněny tři nové koncerty 2026 (14. 3., 18. 4. a 28. 11.). Koncert 31. 10. s Infarkt a The Dropp nebyl opakován.
+- Z archivu Something Like doplněny tři nové koncerty 2024–2025. Koncert 17. 1. 2026 s Libido Challenge, Object a The Dropp nebyl opakován.
+- Přidáno 15 minimálních profilů účinkujících a místo Kulturní dům ve Svrčovci. Neověřený původ a žánry zůstávají prázdné.
+- Hloubka větve od The Fialky dosahuje 9 hran. Další krok: ověřit profily a koncertní archivy nových jmen, potom pokračovat k hloubce 10.
