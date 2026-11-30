@@ -2606,7 +2606,7 @@
     "end_date": "2025-11-14",
     "city": "Klatovy",
     "country_code": "CZ",
-    "venue_id": null,
+    "venue_id": "falcon-club-klatovy",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -2617,14 +2617,16 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-venue-falcon-klatovy"
     ],
     "tour_ids": [
       "sps-punk-film-tour-2025"
     ],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "KC Falcon"
   },
   {
     "id": "sps-2025-11-01-london",
@@ -2634,7 +2636,7 @@
     "end_date": "2025-11-01",
     "city": "London",
     "country_code": "GB",
-    "venue_id": null,
+    "venue_id": "cart-and-horses-london",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -2645,12 +2647,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-venue-cart-and-horses-london"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Cart & Horses"
   },
   {
     "id": "sps-2025-10-31-london",
@@ -2660,7 +2664,7 @@
     "end_date": "2025-10-31",
     "city": "London",
     "country_code": "GB",
-    "venue_id": null,
+    "venue_id": "cart-and-horses-london",
     "lineup_completeness": "official_band_calendar",
     "performances": [
       {
@@ -2671,12 +2675,14 @@
       }
     ],
     "source_ids": [
-      "src-sps-official-concert-calendar"
+      "src-sps-official-concert-calendar",
+      "src-venue-cart-and-horses-london"
     ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "venue_name": "Cart & Horses"
   },
   {
     "id": "sps-2025-10-24-praha",
