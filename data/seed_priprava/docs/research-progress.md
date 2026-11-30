@@ -495,3 +495,11 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Založeny profily Dukla Vozovna (Pardubice, punk, vznik 1999) a Žádnej Stres (Třemošnice, ska-punk, vznik 2005), včetně oficiálních/odborných profilových zdrojů. Jejich koncertní vazby byly doplněny do odpovídajících Volantových eventů.
 - Založen minimální profil MIMO pro koncert 19. 9. 2026 v Dobrém Místě Újezdec; identita zůstává unclassified a město/žánr null. Smsticket potvrzuje MIMO + Volant od 20:00, oficiální archiv Volantu uvádí set Volantu od 22:00.
 - Další krok: prohledat koncertní archivy Dukly Vozovny a Žádného Stresu od 1. 1. 2026, doplnit další společné akce a celý program; MIMO nejprve jednoznačně identifikovat. Pokračovat rekurzí až do hloubky 10 hran.
+
+
+### Volant 2026 – třetí hrana přes koncertní archiv Dukly Vozovny
+
+- Z archivu Dukly Vozovny a přímých detailů akcí založeno 5 samostatných eventů: 23. 10. Žďárná (Dukla Vozovna, Panthenol); 24. 10. Blackout 2026 v KC Jitka (Tragedis, Punk Floid, Dukla Vozovna, Fast Food Orchestra); 11. 11. Praha Vagon (Dukla Vozovna, Počasí, Všechno Špatně); 21. 11. Petráveč (Bermudskej kvádr, Nukleární hovada, Dukla Vozovna); 28. 11. Vysoké Mýto M-klub (Dukla Vozovna, Pořádně Cáklej Tým).
+- Založeno 5 minimálních profilů účinkujících, které v seedu chyběly: Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým (6 profilů). Neověřené údaje zůstávají null / unclassified. Bermudskej kvádr, Tragedis a Punk Floid byly znovupoužity.
+- Založena 4 místa: Restaurace Miláček (Žďárná 73), KC Jitka (Otín 104), Kulturní dům Petráveč (Petráveč 40) a M-klub (Litomyšlská 71, Vysoké Mýto). Vagon byl znovupoužit.
+- Další krok: pokračovat přes koncertní historii Panthenol, Fast Food Orchestra, Počasí, Všechno Špatně, Nukleární hovada a Pořádně Cáklej Tým; u prioritních CZ/SK punkových kapel dohledat další akce a úplné programy až do hloubky 10 hran.
