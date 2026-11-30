@@ -175,6 +175,9 @@ async function renderCalendar() {
             }
 
             dayCell.dataset.date = dateStr;
+            dayCell.addEventListener('click', () => {
+                if (isEditMode) window.openRaceForm?.(dateStr);
+            });
             calendarEl.appendChild(dayCell);
             iteratorDate.setDate(iteratorDate.getDate() + 1);
             continue;
