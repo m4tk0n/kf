@@ -113,3 +113,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Kontrola integrity po zápisu: 12 eventů v celé větvi (historické ročníky + obnovená série), žádné duplicitní event ID, žádné chybějící vazby na band/venue/source a žádné neplatné vazby Band–Event.
 - Všechna nová a doplněná data zůstávají `pending`; produkce nebyla změněna.
 - Další úkoly: dohledat plakát/kompletní lineup 2002, původní oficiální archiv festivalu a přesnou polohu hřiště; ověřit identitu a původ 99 nově evidovaných účinkujících; prozkoumat jejich další CZ/SK koncerty podle priority a pokračovat rekurzí do hloubky 10 hran.
+
+## Ověřování identit účinkujících Punk Island (30. 11. 2026)
+- Zahájena samostatná kontrola 133 profilů propojených s ročníky Punk Island 2002–2008; kontrolují se identita, země původu, žánry, domovské město, oficiální URL a zdrojové vazby.
+- Doložené profily byly doplněny nebo opraveny: Hasiaci prístroj, Dritte Wahl, Barackca, Pexeso, Benjaming Band, A bude hůř, Uliczny Opryszek, Hoten Toten (HT), Švablast, Obliterate, Dogma Inc., Prosectura, Karpina, Kundotkov Syndróm, Zhoda Náhod, The Kľemones, Szakadék, Lükopodium, Vyčůrat a spát, Rockin' RockCats, Aurora, Rómeó Vérzik, Speichelbroiss a Frustkiller.
+- U části dalších kapel byl doplněn pouze stát, pokud jej dobový program PUNKGEN/Punk Portál uvádí přímo vedle názvu. Takový štítek nedokládá automaticky město, žánr ani oficiální web.
+- Zjištěny důležité žánrové odchylky od punku: Švablast, Obliterate a Dogma Inc. jsou metalové/hardcore projekty; Rockin' RockCats jsou rockabilly; Rómeó Vérzik je rock/hard rock. Tyto kapely zůstávají účinkujícími festivalu, ale nesmějí být chybně klasifikovány jako punk.
+- Regatta 69, Mensen, Suffocate a další stejnojmenné kandidáty je nutné dále ověřit proti konkrétnímu festivalovému účinkujícímu; shoda názvu sama o sobě nestačí. U nejednoznačných identit zůstávají pole nevyplněná.
+- Přidány přímé zdrojové záznamy do sources.json; aktualizace zůstávají v pracovním seedu data/seed_priprava/. Žádný import do produkce neproběhl.
+- Další krok: pokračovat zbývajícími profily, zejména nejednoznačnými názvy z let 2002–2008, a následně rozšířit koncertní historii ověřených prioritních CZ/SK kapel do hloubky 10 hran.
