@@ -24,6 +24,8 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - `bands/fajront/events-2025-2026.json` – 13 koncertů Fajrontu a 50 vazeb na účinkující.
 - `bands/fajront/events-2023-2024.json` – 17 koncertů a 64 vazeb na účinkující.
 - `bands/fajront/events-2020-2022.json` – 17 koncertů a 70 vazeb na účinkující.
+- `bands/dasa-fon-flasa/events-2020.json` – 14 vybraných akcí z archivu 2020 (celkem 42 evidovaných akcí v tomto roce; další záznamy se doplní).
+- `bands/pivnica/events-2026.json` – společný koncert Pivnica, Fajront a Sicherhatesystem.
 
 ## Vazby
 - Každá akce obsahuje `performers_announced`, `band_ids` a `venue_id`.
@@ -35,11 +37,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Hloubka průzkumu je až 10 hran od výchozích kapel; počet záznamů v jedné vrstvě není omezen.
 
 ## Průběžný stav k 30. 11. 2026
-- 138 záznamů akcí napříč kapelními archivy, 137 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
-- 75 nově doplněných profilů kapel v centrálním katalogu.
-- 57 nových míst doplněných do centrálního katalogu.
-- 20 nových zdrojů doplněných do `sources.json`.
-- Centrální katalog po této vlně: 646 kapel, 654 míst a 693 zdrojů.
+- 154 záznamů akcí napříč kapelními archivy, 153 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
+- 91 nově doplněných profilů kapel v centrálním katalogu.
+- 70 nových míst doplněných do centrálního katalogu.
+- 22 nových zdrojů doplněných do `sources.json`.
+- Centrální katalog po této vlně: 662 kapel, 667 míst a 695 zdrojů.
 - Další archivní ročníky a další úrovně kapelních vazeb zůstávají k průzkumu.
 
 ## Pravidla dalšího průzkumu
