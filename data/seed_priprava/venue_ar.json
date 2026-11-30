@@ -2,8 +2,8 @@
   {
     "type": "venue",
     "key": "venue-art-opava",
-    "name": "Art",
-    "name_normalized": "art",
+    "name": "Art club",
+    "name_normalized": "artclub",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Opava",
@@ -23,13 +23,15 @@
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": null,
+    "description": "Hudební klub v Opavě, ve kterém se 9. 3. 2024 konal koncert Volantu a Houby. Přesná adresa a současný provoz nebyly ověřeny.",
     "operator": null,
-    "venue_type": "hudební klub / kulturní prostor",
+    "venue_type": "hudební klub",
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
-    "aliases": [],
+    "aliases": [
+      "Art"
+    ],
     "confidence": 0.94,
     "status": "pending",
     "matched_venue_id": null,
@@ -43,8 +45,19 @@
           "country",
           "event_location"
         ]
+      },
+      {
+        "key": "source-venue-art-opava-volant",
+        "role": "concert_archive_venue_reference",
+        "supports": [
+          "name",
+          "city",
+          "event_date",
+          "Volant_participation",
+          "Houba_participation"
+        ]
       }
     ],
-    "notes": "Oficiální detail Houby uvádí Art jako místo konání koncertu 9. 3. 2024. Adresa nebyla v tomto výzkumném průchodu ověřena."
+    "notes": "Oficiální archiv Volantu používá přesnější zápis Art club; adresa, provozovatel a případná změna názvu čekají na další ověření."
   }
 ]
