@@ -1742,15 +1742,16 @@
     "name": "Dřenice u Chebu – YESFEST",
     "city": "Jesenice u Chebu",
     "country_code": "CZ",
-    "address": null,
+    "address": "Dřenice, Jesenice u Chebu, Česká republika",
     "coordinates": {
       "latitude": 50.0731667,
       "longitude": 12.45825
     },
     "source_ids": [
-      "src-fialky-yesfest-2026"
+      "src-fialky-yesfest-2026",
+      "src-venue-address-yesfest-drenice-cheb"
     ],
-    "verification": "official_festival_coordinates_confirmed",
+    "verification": "address_confirmed",
     "event_ids": [
       "fialky-2026-08-29-jesenice"
     ],
@@ -1998,7 +1999,8 @@
       "longitude": 16.5009434
     },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-byvaly-areal-feromont-pohorelice"
     ],
     "event_ids": [
       "sps-2025-09-06-pohorelice"
@@ -2014,16 +2016,17 @@
     "name": "na Bojišti",
     "city": "Trutnov",
     "country_code": "CZ",
-    "address": null,
+    "address": "Královédvorská 536, 541 01 Trutnov, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-na-bojisti-trutnov"
     ],
     "event_ids": [
       "sps-2025-08-22-trutnov",
       "sps-2024-07-25-trutnov"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2034,15 +2037,19 @@
     "name": "Staré koupaliště – Radošovice",
     "city": "Říčany u Prahy",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Radošovice, 251 01 Říčany, Česká republika",
+    "coordinates": {
+      "latitude": 49.999437,
+      "longitude": 14.6863262
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-stare-koupaliste-radosovice"
     ],
     "event_ids": [
       "sps-2025-08-15-ricany-u-prahy"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2053,15 +2060,19 @@
     "name": "areál Keltské noci",
     "city": "Vysoké nad Jizerou",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Skiareál Šachty, Vysoké nad Jizerou, Česká republika",
+    "coordinates": {
+      "latitude": 50.6920656,
+      "longitude": 15.3931058
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-areal-keltske-noci-vysoke-nad-jizerou"
     ],
     "event_ids": [
       "sps-2025-08-08-vysoke-nad-jizerou"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2092,16 +2103,17 @@
     "name": "fotbalové hřiště Želeč u Tábora",
     "city": "Želeč u Tábora",
     "country_code": "CZ",
-    "address": null,
+    "address": "Fotbalové hřiště Želeč u Tábora, 391 74 Želeč u Tábora, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-fotbalove-hriste-zelec-u-tabora"
     ],
     "event_ids": [
       "sps-2025-07-19-zelec-u-tabora",
       "sps-2024-07-13-zelec-u-tabora"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2112,16 +2124,20 @@
     "name": "koncertní areál Vlčtejn",
     "city": "Vlčtejn",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Vlčtejn, Česká republika",
+    "coordinates": {
+      "latitude": 49.6198403,
+      "longitude": 13.5000811
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-koncertni-areal-vlctejn"
     ],
     "event_ids": [
       "sps-2025-07-19-vlctejn",
       "sps-2024-07-20-vlctejn"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2132,16 +2148,20 @@
     "name": "areál zahrada Hořice",
     "city": "Hořice v Podkrkonoší",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Klicperova, 508 01 Hořice, Česká republika",
+    "coordinates": {
+      "latitude": 50.3593101,
+      "longitude": 15.6210485
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-areal-zahrada-horice"
     ],
     "event_ids": [
       "sps-2025-07-18-horice-v-podkrkonosi",
       "sps-2025-07-17-horice"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2172,16 +2192,20 @@
     "name": "areál hasičského hřiště za teplárnou",
     "city": "Brněnec u Svitav",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Podlesí 9, 569 04 Brněnec, Česká republika",
+    "coordinates": {
+      "latitude": 49.6331037,
+      "longitude": 16.5168888
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-areal-hasicske-hriste-brnenec"
     ],
     "event_ids": [
       "sps-2025-07-05-brnenec-u-svitav",
       "sps-2024-06-22-brnenec"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2231,15 +2255,19 @@
     "name": "Tréninkové hřiště Petrovice u Sedlčan",
     "city": "Petrovice u Sedlčan",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Petrovice u Sedlčan 197, 262 55 Petrovice, Česká republika",
+    "coordinates": {
+      "latitude": 49.552621,
+      "longitude": 14.336261
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-treninkove-hriste-petrovice"
     ],
     "event_ids": [
       "sps-2025-06-21-petrovice-u-sedlcan"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2250,15 +2278,19 @@
     "name": "Letní parket Hořepník",
     "city": "Hořepník",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Pod Skálou 154, 394 21 Hořepník, Česká republika",
+    "coordinates": {
+      "latitude": 49.5114535,
+      "longitude": 15.0969575
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-letni-parket-horepnik"
     ],
     "event_ids": [
       "sps-2025-06-14-horepnik"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2329,16 +2361,20 @@
     "name": "Ledárny Braník",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Ledařská 5, 147 00 Praha 4 – Braník, Česká republika",
+    "coordinates": {
+      "latitude": 50.032913,
+      "longitude": 14.4067545
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-ledarny-branik-praha"
     ],
     "event_ids": [
       "sps-2025-05-16-praha",
       "sps-2024-05-17-praha"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2349,15 +2385,19 @@
     "name": "Restaurace Na Staré Faře",
     "city": "Kunice u Prahy",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Kunice 25, 251 63 Kunice, Česká republika",
+    "coordinates": {
+      "latitude": 49.9356965,
+      "longitude": 14.6696543
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-restaurace-na-stare-fare-kunice"
     ],
     "event_ids": [
       "sps-2025-05-10-kunice-u-prahy"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2467,15 +2507,19 @@
     "name": "PB bowling klub",
     "city": "Příbram",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Aloise Jiráska 264, 261 01 Příbram IV, Česká republika",
+    "coordinates": {
+      "latitude": 49.684301,
+      "longitude": 14.0021736
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-pb-bowling-klub-pribram"
     ],
     "event_ids": [
       "sps-2025-02-22-pribram"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2507,15 +2551,16 @@
     "name": "Městský společenský dům",
     "city": "Kolín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Zámecká 109, 280 02 Kolín, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-mestsky-spolecensky-dum-kolin"
     ],
     "event_ids": [
       "sps-2024-11-30-kolin"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
