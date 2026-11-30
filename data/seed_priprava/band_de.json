@@ -49,5 +49,93 @@
     ],
     "notes": "Účinkující uvedený v programu Punk Island vol. 7 (2008). Identita a kontaktní profil čekají na samostatné ověření; neznámé údaje jsou ponechány null.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-degradace",
+    "name": "Degradace",
+    "name_normalized": "degradace",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "city_id": null,
+    "genres": [
+      "punk rock'n'roll"
+    ],
+    "genre": "punk rock'n'roll",
+    "genre_id": null,
+    "description": "Česká punk rock'n'rollová kapela z Ostravy. Vznikla v roce 1999, pod názvem Degradace hraje od roku 2001.",
+    "website": "https://www.degradace.cz/",
+    "website_domain": "degradace.cz",
+    "website_verification_status": "linked_from_bandzone",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/degradace",
+    "facebook_verification_status": "linked_from_bandzone",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/degradace?at=info",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": "degradace@seznam.cz",
+    "emails": [
+      {
+        "address": "degradace@seznam.cz",
+        "label": "kontakt kapely na Bandzone"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1999,
+    "members": [
+      {
+        "name": "Rudee",
+        "role": "zpěv, baskytara",
+        "period": "sestava uvedená na Bandzone"
+      },
+      {
+        "name": "Tommy Heroin",
+        "role": "kytara, zpěv",
+        "period": "sestava uvedená na Bandzone"
+      },
+      {
+        "name": "Alec Munro",
+        "role": "kytara, zpěv",
+        "period": "sestava uvedená na Bandzone"
+      },
+      {
+        "name": "Rob",
+        "role": "bicí, zpěv",
+        "period": "sestava uvedená na Bandzone"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-degradace-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "website",
+          "facebook_url",
+          "bandzone_url",
+          "email",
+          "members",
+          "discography"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí Ostravu, punk rock'n'roll, vznik 1999 a přijetí názvu Degradace v roce 2001. Telefon a logo nebyly ověřeny.",
+    "status": "pending"
   }
 ]

@@ -18,5 +18,64 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-bulbulators",
+    "name": "Bulbulators",
+    "name_normalized": "bulbulators",
+    "country": "PL",
+    "country_code": "PL",
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Polská punkrocková kapela z regionu Slezsko. Bandcamp ji popisuje jako Bulbulators śląskie, Poland a Punk Rock Silesia since 1989.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": "https://bulbulators.bandcamp.com/",
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1989,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-bulbulators-bandcamp",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "region",
+          "genre",
+          "formed",
+          "bandcamp_url",
+          "discography"
+        ]
+      }
+    ],
+    "notes": "Bandcamp profil potvrzuje Polsko, slezský původ, punk rock a aktivitu od roku 1989. Město, telefon, e-mail, oficiální web a samostatné logo nebyly ověřeny.",
+    "status": "pending",
+    "region": "Śląskie"
   }
 ]

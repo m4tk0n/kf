@@ -210,5 +210,101 @@
     ],
     "notes": "Účinkující uvedený v programových archivech Punk Island IV (2005). Profil čeká na samostatné ověření; neznámé údaje zůstávají null. Uvedení v programu není automatickým potvrzením skutečného odehrání.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-theanalogs",
+    "name": "The Analogs",
+    "name_normalized": "theanalogs",
+    "country": "PL",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "city_id": null,
+    "genres": [
+      "streetpunk",
+      "oi!",
+      "punk rock"
+    ],
+    "genre": "streetpunk / Oi! / punk rock",
+    "genre_id": null,
+    "description": "Polská streetpunková a Oi! kapela ze Štětína (Szczecin), založená v roce 1995. V programu koncertu v Nitře v roce 2004 je uváděna zkráceně jako Analogs; podle reportu byla nahrazena Bulbulators.",
+    "website": "https://analogs.pl/",
+    "website_domain": "analogs.pl",
+    "website_verification_status": "linked_from_official_youtube",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": "https://www.youtube.com/@TheAnalogsTV",
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "Analogs"
+    ],
+    "formed": 1995,
+    "members": [
+      {
+        "name": "Dominik „Harry“ Pyrzyna",
+        "role": "zpěv",
+        "period": "sestava uvedená 2014"
+      },
+      {
+        "name": "Krystian „Kris“ Faszczewski",
+        "role": "kytara",
+        "period": "sestava uvedená 2014"
+      },
+      {
+        "name": "Paweł „Piguła“ Czekała",
+        "role": "kytara",
+        "period": "sestava uvedená 2014"
+      },
+      {
+        "name": "Przemysław „Benon“ Kaczmarek",
+        "role": "baskytara",
+        "period": "sestava uvedená 2014"
+      },
+      {
+        "name": "Karol „Karlito“ Faszczewski",
+        "role": "bicí",
+        "period": "sestava uvedená 2014"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-analogs-sok",
+        "role": "festival_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members"
+        ]
+      },
+      {
+        "key": "source-analogs-youtube",
+        "role": "official_band_channel",
+        "supports": [
+          "name",
+          "website",
+          "youtube_url"
+        ]
+      }
+    ],
+    "notes": "Świdnicki Ośrodek Kultury uvádí vznik v roce 1995 ve Szczecinu, žánr streetpunk a sestavu. Oficiální YouTube kanál odkazuje na analogs.pl. Identifikace zkráceného jména Analogs v reportu s kapelou The Analogs je pravděpodobná, ale pracovní.",
+    "status": "pending"
   }
 ]
