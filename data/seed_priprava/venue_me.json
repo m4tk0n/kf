@@ -95,5 +95,107 @@
     ],
     "notes": "Zdroje se rozcházejí v adrese: Hlavná 19, Námestie Sv. Juraja 1 a Námestie Alexandra Dubčeka. Všechny varianty jsou zachovány; bez historického plánu či přímého potvrzení nelze určit, zda jde o více vstupů, přejmenování ulice nebo změnu lokality. Telefon a e-mail jsou převzaty z Kamnapivo; jejich současná platnost není ověřena. GPS zůstává null.",
     "status": "historical"
+  },
+  {
+    "type": "venue",
+    "key": "venue-melodka-kounicova-brno",
+    "name": "Melodka",
+    "name_normalized": "melodka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "address": "Kounicova 20",
+    "postal_code": "602 00",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historická fyzická lokace hudebního klubu Melodka na Kounicově ulici.",
+    "operator": null,
+    "venue_type": "hudební klub / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": 2023,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-melodka-historical-address",
+        "role": "official_historical_venue_address",
+        "supports": [
+          "name",
+          "address",
+          "city"
+        ]
+      },
+      {
+        "key": "source-melodka-darkzin-profile",
+        "role": "historical_venue_period",
+        "supports": [
+          "historical_address",
+          "closed_year"
+        ]
+      }
+    ],
+    "notes": "Historická lokace ukončila působení na konci roku 2023. Novější působiště jsou samostatné venue záznamy."
+  },
+  {
+    "type": "venue",
+    "key": "venue-melodka-pisarecka-brno",
+    "name": "Melodka",
+    "name_normalized": "melodkapisarecka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": "https://melodka.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Současná fyzická lokace klubu Melodka na Pisárecké ulici.",
+    "operator": null,
+    "venue_type": "hudební klub / koncertní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-melodka-official-current-profile",
+        "role": "official_current_venue_and_program",
+        "supports": [
+          "name",
+          "city",
+          "event_listing"
+        ]
+      },
+      {
+        "key": "source-melodka-darkzin-profile",
+        "role": "venue_database",
+        "supports": [
+          "name",
+          "city",
+          "address_variant",
+          "GPS"
+        ]
+      }
+    ],
+    "notes": "Oficiální web uvádí Pisárecká 525/7a, Darkzin uvádí Pisárecká 270/9. Adresa je proto ponechána null do vyřešení rozporu; nejde o historickou lokaci na Kounicově."
   }
 ]
