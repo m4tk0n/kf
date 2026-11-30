@@ -1,5 +1,20 @@
 // js/month-calendar.js
 const SMENARAM_TODAY_IMAGE_URL = new URL('../images/todayblue.png', document.currentScript.src).href;
+
+// Jeden delegovaný handler reaguje podle právě aktivního režimu.
+// Zabraňuje tomu, aby po přepnutí režimu zůstala na buňkách stará akce.
+document.getElementById('calendar')?.addEventListener('click', async event => {
+    const dayCell = event.target.closest('.day-cell[data-date]');
+    if (!dayCell || !isEditMode) return;
+
+    const dateStr = dayCell.dataset.date;
+    if (isRacesMode) {
+        window.openRaceForm?.(dateStr);
+    } else {
+        await applyPresetToDay(dateStr);
+    }
+});
+
 async function renderCalendar() {
     const renderingRacesMode = isRacesMode;
     const year = currentDate.getFullYear();
@@ -175,9 +190,6 @@ async function renderCalendar() {
             }
 
             dayCell.dataset.date = dateStr;
-            dayCell.addEventListener('click', () => {
-                if (isEditMode) window.openRaceForm?.(dateStr);
-            });
             calendarEl.appendChild(dayCell);
             iteratorDate.setDate(iteratorDate.getDate() + 1);
             continue;
@@ -217,14 +229,7 @@ async function renderCalendar() {
             ${todayImgHtml}
         `;
 
-        const currentIterDate = new Date(iteratorDate);
-
-        dayCell.addEventListener('click', async () => {
-            if (isEditMode) {
-                await applyPresetToDay(formatDate(currentIterDate));
-            }
-        });
-
+        dayCell.dataset.date = dateStr;
         calendarEl.appendChild(dayCell);
         iteratorDate.setDate(iteratorDate.getDate() + 1);
     }
