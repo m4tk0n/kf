@@ -1,0 +1,97 @@
+[
+  {
+    "type": "event",
+    "key": "event-boys-are-back-in-town-opava-2026-01-09",
+    "name": "BOYS ARE BACK IN TOWN",
+    "event_type": "concert",
+    "date_from": "2026-01-09",
+    "date_to": "2026-01-09",
+    "time_start": "20:00",
+    "time_end": "23:55",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Opava",
+    "city_id": null,
+    "venue_key": "venue-lidovy-dum-opava",
+    "description": "Koncert Proti Směru, Starých Pušek a Degradace v Lidovém domě v Opavě.",
+    "official_url": null,
+    "organizer": "Ivo – Proti směru",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.97,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-protismeru",
+        "day": "2026-01-09",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-starepusky",
+        "day": "2026-01-09",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-degradace",
+        "day": "2026-01-09",
+        "sort_order": 3,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-boys-are-back-in-town-2026",
+        "lineup": [
+          {
+            "name": "Proti Směru",
+            "day": "2026-01-09",
+            "sort_order": 1,
+            "band_key": "band-protismeru",
+            "participation_status": "listed"
+          },
+          {
+            "name": "Staré Pušky",
+            "day": "2026-01-09",
+            "sort_order": 2,
+            "band_key": "band-starepusky",
+            "participation_status": "listed"
+          },
+          {
+            "name": "Degradace",
+            "day": "2026-01-09",
+            "sort_order": 3,
+            "band_key": "band-degradace",
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-boys-are-back-in-town-2026",
+        "role": "bandzone_concert_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Uložen jako zveřejněná koncertní položka. Bandzone detail sám o sobě nepotvrzuje skutečné odehrání; event_status proto zůstává unknown.",
+    "status": "pending"
+  }
+]
