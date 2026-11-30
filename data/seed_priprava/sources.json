@@ -8157,5 +8157,399 @@
       "event_date"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-klub007-official-contact",
+    "name": "Klub 007 Strahov – oficiální kontakt a adresa",
+    "url": "https://klub007strahov.cz/kontakt/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "official_address",
+      "location_description"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-klub007-program-2026",
+    "name": "Klub 007 Strahov – koncertní program 2026",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_venue_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "performers",
+      "genres",
+      "concert_program"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-111-pivni-perut-bandzone",
+    "name": "111. Pivní peruť – profil a historie kapely",
+    "url": "https://bandzone.cz/111pivniperut",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "reunion_year",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-primitiv-plebs-bandzone",
+    "name": "Primitiv Plebs – profil kapely",
+    "url": "https://bandzone.cz/primitivplebs",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sightless-era-darkzin",
+    "name": "Sightless Era – profil kapely",
+    "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sightless-era/",
+    "publisher": "Darkzin",
+    "source_type": "independent_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genres",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sightless-era-linktree",
+    "name": "Sightless Era – oficiální rozcestník",
+    "url": "https://linktr.ee/sightlessera",
+    "publisher": "Sightless Era",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "official_links"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sunblind-007-program",
+    "name": "Sunblind – profil a koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "event_lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-all-blessed-kills-007",
+    "name": "All Blessed Kills – koncertní profil",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "genres",
+      "event_lineup",
+      "official_linktree"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-louty-bandcamp",
+    "name": "Louty – oficiální profil a koncertní kalendář",
+    "url": "https://louty.bandcamp.com/",
+    "publisher": "Louty",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genres",
+      "concert_dates",
+      "venue_names"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-voh-bandzone",
+    "name": "V.O.H. – profil kapely",
+    "url": "https://bandzone.cz/voh",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-prisun-povolen-bandzone",
+    "name": "Přísun Povolen – profil kapely",
+    "url": "https://bandzone.cz/prisunpovolen",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "concerts"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-onionrings-bandzone",
+    "name": "The Onion Rings – profil kapely",
+    "url": "https://bandzone.cz/theonionrings",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-onionrings-czechblade",
+    "name": "The Onion Rings – článek o kapele",
+    "url": "https://www.czechblade.cz/clanek/8094/jsme-osklivi-ale-hrajeme-v-kapele-raduji-se-the-onion-rings/",
+    "publisher": "Czech Blade",
+    "source_type": "music_editorial_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "formation_year",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-kt-bandits-plzenskekapely",
+    "name": "KT Bandits – profil a koncertní archiv",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=9937",
+    "publisher": "Plzeňská hudba",
+    "source_type": "regional_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-springless-bandcamp",
+    "name": "Springless – oficiální profil",
+    "url": "https://springless.bandcamp.com/album/springless",
+    "publisher": "Springless",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genres",
+      "discography"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-scheissburg-007-program",
+    "name": "Scheissburg – profil a koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "genres",
+      "event_lineup",
+      "bandcamp_link"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-dafy-rafters-007-program",
+    "name": "Dafy & The Rafters – koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "genres",
+      "event_lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-fan-club-007-program",
+    "name": "Fan Club – koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "genres",
+      "event_lineup",
+      "bandcamp_link"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-mess-007-program",
+    "name": "MESS – koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "city",
+      "genres",
+      "event_lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sikm-007-program",
+    "name": "SIKM – koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "city",
+      "genres",
+      "event_lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-overjoyed-007-program",
+    "name": "The Overjoyed – koncertní program 007",
+    "url": "https://klub007strahov.cz/program/",
+    "publisher": "Klub 007 Strahov",
+    "source_type": "official_band_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country",
+      "city",
+      "genres",
+      "event_lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-born2drill-bandzone-event",
+    "name": "Born2Drill – koncertní profil a město",
+    "url": "https://bandzone.cz/koncert/563767-2026-11-07-111pivniperut-agora",
+    "publisher": "Bandzone.cz",
+    "source_type": "band_profile_concert_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "country",
+      "genres",
+      "concert_date",
+      "event_venue"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-dozivotni-lekce-bandzone",
+    "name": "Doživotní Lekce – profil kapely",
+    "url": "https://bandzone.cz/dozivotnilekce",
+    "publisher": "Bandzone.cz",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genres",
+      "members"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sport-bar-penalta-event",
+    "name": "Sport Bar Penalta – Slavic Invasion Tour 2026",
+    "url": "https://goout.net/cs/slavic-invasion-tour-prerov/szgfvmy/",
+    "publisher": "GoOut",
+    "source_type": "event_and_venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "performers",
+      "venue_name",
+      "venue_address",
+      "coordinates",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-agora-chrudim-event",
+    "name": "Agora Chrudim – Riot Punx Chrudim 2026",
+    "url": "https://bandzone.cz/koncert/563767-2026-11-07-111pivniperut-agora",
+    "publisher": "Bandzone.cz",
+    "source_type": "event_and_venue_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "performers",
+      "venue_name",
+      "venue_address",
+      "city"
+    ],
+    "status": "pending"
   }
 ]
