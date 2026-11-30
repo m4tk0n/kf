@@ -226,7 +226,7 @@ async function toggleRacesListView() {
                 loadAssetScript('race-form.js')
             ]);
             if (!window.__smenaramRaceFormInitialized) {
-                initRaceForm();
+                window.initRaceForm();
                 window.__smenaramRaceFormInitialized = true;
             }
             renderRacesOverview();
@@ -294,7 +294,7 @@ async function toggleRacesView() {
     if (isRacesMode) {
         try {
             await Promise.all([loadAssetStyle('races.css'), loadAssetStyle('race-form.css'), loadAssetScript('races-api.js'), loadAssetScript('race-form.js')]);
-            if (!window.__smenaramRaceFormInitialized) { initRaceForm(); window.__smenaramRaceFormInitialized = true; }
+            if (!window.__smenaramRaceFormInitialized) { window.initRaceForm(); window.__smenaramRaceFormInitialized = true; }
         } catch (error) { console.error(error); }
     }
     renderCalendar();
