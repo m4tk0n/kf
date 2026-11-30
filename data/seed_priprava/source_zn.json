@@ -1,0 +1,45 @@
+[
+  {
+    "type": "source",
+    "key": "source-znouzectnost-official-history",
+    "title": "Znouzectnost – oficiální archiv, stručná historie v datech",
+    "url": "https://www.znc.cz/archive/index/detail/id/165",
+    "domain": "znc.cz",
+    "source_type": "official_band_history",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.95,
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "formed",
+      "first_concert",
+      "members",
+      "aliases"
+    ],
+    "notes": "Oficiální archiv uvádí založení v roce 1986 a první veřejné vystoupení 26. 11. 1986 v klubu Oko v Plzni."
+  },
+  {
+    "type": "source",
+    "key": "source-znouzectnost-ceska-televize",
+    "title": "Česká televize – Bigbít: Znouzectnost",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2625-znouzectnost-take-znc/",
+    "domain": "ceskatelevize.cz",
+    "source_type": "music_encyclopedia",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.95,
+    "supports": [
+      "name",
+      "city",
+      "formed",
+      "history",
+      "genre",
+      "members"
+    ],
+    "notes": "Hudební encyklopedie ČT potvrzuje Plzeň, rok 1986, punkové kořeny a personální historii."
+  }
+]
