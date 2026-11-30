@@ -303,4 +303,7 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 | 2026-11-30 | Ověřena integrita eventu Incident, DPH, Rozpor, Fatal Error: správný roční a dvoupísmenný prefix, všechny band/source reference existují. Venue Global má doloženou návaznost na pozdější Sokolovňu club; adresa zůstává bez čísla a GPS null. | `event_2005_in.json`, `venue_gl.json`, `index.json`, `status.json` | `27b46645ad95ff3a37cfb6ab3ee8c4455687a422` | Pokračovat dalšími koncerty Incidentu, DPH a Rozporu. |
 
 
-| 2026-11-30 | Přidán koncert Začiatok Konca, Tí z Lode, DPH, Stanaz a Mínusová stabilita z 3. 12. 2005 v 18:00 v klubu Hlava 22, Bratislava. Založen historický venue záznam bez nedoložené adresy a základní profil Mínusové stability. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Dohledat adresu Hlava 22 a profil Mínusové stability. |
+| 2026-11-30 | Přidán koncert Začiatok Konca, Tí z Lode, DPH, Stanaz a Mínusová stabilita z 3. 12. 2005 v 18:00 v klubu Hlava 22, Bratislava. Založen historický venue záznam bez nedoložené adresy a základní profil Mínusové stability. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json`, `status.json`, tento soubor | `9f3a216e2369bdf0a089c7c610f5ad3ac507b6bb` | Dohledat adresu Hlava 22 a profil Mínusové stability. |
+
+
+| 2026-11-30 | Ověřena integrita eventu Hlava 22: správný soubor `event_2005_za.json`, všech pět band keys a source key existují. Venue Hlava 22 má pouze doložený název a město; adresa a GPS zůstávají null. | `event_2005_za.json`, `venue_ha.json`, `band_mi.json`, `index.json` | `9f3a216e2369bdf0a089c7c610f5ad3ac507b6bb` | Dohledat adresu Hlava 22 a profil Mínusové stability. |
