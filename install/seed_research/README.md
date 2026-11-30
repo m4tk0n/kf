@@ -622,3 +622,34 @@ Tento dokument je jediným závazným popisem metodiky výzkumu v této složce.
 ## 16. Stabilní seed ID a bezpečné mapování do produkce
 
 Při zakládání každé entity zachovávej její stabilní JSON `key`. Toto pole je seed ID a nesmí se měnit při opravě názvu, data, adresy ani zdrojů. Produkční číselné `id` je odlišný interní identifikátor; nikdy jej nepřebírej ze seedu ani nepřepisuj. Budoucí import bude používat samostatný textový sloupec `seed_id` v tabulkách `bands`, `events`, `venues` a `events_tour`, přičemž přesný DDL se připraví až po opětovné kontrole aktuálního SQL schématu. Vazby Event–Band, Event–Venue a Tour–Event se při importu přeloží ze seed `key` na interní číselná ID v `event_bands`, `events.venue_id` a `events_tour_events`. Import musí být transakční, idempotentní, bezpečný při opakování a nesmí automaticky mazat produkční záznamy. Shoda názvu nestačí k propojení se starším produkčním řádkem; vyžaduje se jednoznačné ověření identity. Podrobný závazný kontrakt, pořadí importu, konflikty, příklady a kontrolní seznam jsou v [dokumentu seed-id-import.md](../../data/seed_priprava/docs/seed-id-import.md). Produkční import zůstává zakázán, dokud nebude samostatně schválen a otestován.
+
+
+## SQL jako základ datového modelu a rozšířené identifikátory
+
+Při každém zápisu se vychází z aktuálního výzkumného SQL schématu v `claude/seed/sql/` a z migrací v `claude/seed/migrations/`. JSON nesmí být zjednodušený seznam jmen. Musí zachovat všechna pole, která lze mapovat do těchto tabulek, a vedle nich může nést další ověřené identifikátory a kontakty. Před změnou SQL se znovu načte celé aktuální schéma; samotný výzkum SQL nemění.
+
+### Kapela – mapování na `seed_bands`
+
+Základní SQL pole: `name`, `name_normalized`, `country_code`, `city_id`, `city`, `genre_id`, `genre`, `description`, `website`, `facebook_url`, `bandzone_url`, `confidence`, `status`, `matched_band_id`. Migrace `003_seed_identity_verification.sql` doplňuje ověřovací stav a datum ověření webu, Facebooku a Bandzone.
+
+V JSON se navíc drží podle dostupnosti: `phone`, `email`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
+
+### Místo – mapování na `seed_venues`
+
+Základní SQL pole: `name`, `name_normalized`, `country_code`, `city`, `address`, `postal_code`, `latitude`, `longitude`, `website`, `facebook_url`, `confidence`, `status`, `matched_venue_id`; migrace doplňuje ověřování webu a Facebooku.
+
+V JSON se navíc ukládají podle dostupnosti: `phone`, `email`, `logo_url`, `instagram_url`, `description`, `operator`, `venue_type`, `capacity`, `opened_year`, `closed_year`. Historické adresy jsou samostatná fyzická místa. Období provozu na adrese se uvede jen s důkazem. GPS se nikdy neodvozuje ze středu města.
+
+### Akce – mapování na `seed_events` a `seed_event_bands`
+
+Základní SQL pole akce: `name`, `event_type`, `date_from`, `date_to`, `time_start`, `country_code`, `city`, `venue_id`, `description`, `official_url`, `confidence`, `status`, `matched_event_id`. Vazba na místo se v pracovním JSON zapisuje přes stabilní `venue_key`, nikdy odhadnutým číselným ID.
+
+V JSON se navíc ukládají podle dostupnosti: `organizer`, `promoter`, `facebook_url`, `ticket_url`, `flyer_url`, `image_url`, `address`, `postal_code`. Každá položka `bands[]` nese `band_key`, roli, pořadí, den a doložený čas vystoupení; odpovídá vazbě `seed_event_bands` (`role`, `sort_order`, `time_play`). Časy začátku a konce vystoupení lze ponechat jako rozšíření JSON, protože SQL zatím obsahuje pouze `time_play`.
+
+### Zdroje a důkazní vazby
+
+Záznam `source` odpovídá `seed_sources`: konkrétní `url`, `url_hash` (při importu), `domain`, `title`, `source_type`, `published_at`, `accessed_at`, `http_status`, `content_hash`, `page_excerpt`, `reliability`. Vazby zdroje na entity a konkrétní pole odpovídají `seed_source_links` (`field_name`, `evidence`). Každý důležitý údaj musí být dohledatelný přes `sources[]` a přesné `supports[]`.
+
+### Povinná úplnost profilů
+
+Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když některé hodnoty zůstávají null nebo prázdná pole. Při každém průchodu se aktivně dohledává oficiální web, Facebook, další sociální profily, telefon/e-mail, město, země, logo a popis; u míst také adresa, GPS a provozovatel; u akcí oficiální stránka, pořadatel, předprodej, flyer a celý line-up. Každá nalezená hodnota musí mít zdroj, který ji skutečně podporuje. Ověření URL se vede odděleně od pouhé existence odkazu. Neznámá hodnota je null; prázdný profil není důvodem sloupce vynechat. Pole navíc nesmí měnit význam SQL polí ani se vydávat za produkční sloupce.
