@@ -15488,8 +15488,12 @@
   {
     "id": "aurora",
     "name": "AURÓRA",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "punk",
+      "punk rock",
+      "hardcore punk"
+    ],
     "sources": [
       "src-punk-island-zona-a-2002",
       "src-punk-island-history-setlist",
@@ -15500,9 +15504,10 @@
       "src-punk-island-2005-punkportal",
       "src-punk-island-2006-punkgen",
       "src-punk-island-2006-punkportal",
-      "src-punk-island-2006-setlist"
+      "src-punk-island-2006-setlist",
+      "src-aurora-hu-official"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official Aurora biography identifies the Hungarian punk band founded in 1983; PUNKGEN explicitly labels the Punk Island 2005 Aurora as Hungarian. The 2003 lineup identity remains consistent but the band-name match should be treated cautiously.",
     "event_ids": [
       "punk-island-2002-dobrohost",
       "punk-island-2003-dobrohost",
@@ -15511,34 +15516,42 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Győr",
+    "url": "https://aurora.hu/",
     "phone": null
   },
   {
     "id": "romeo-verzik",
     "name": "RÓMEÓ VÉRZIK",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "rock",
+      "hard rock"
+    ],
     "sources": [
       "src-punk-island-2003-setlist",
-      "src-punk-island-2003-totaci"
+      "src-punk-island-2003-totaci",
+      "src-romeo-verzik-official"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official band biography identifies Rómeó Vérzik as a band from Šamorín (Somorja), Slovakia, founded in 1995; it describes a dirty rock'n'roll/hard-rock direction. GoOut separately classifies it as Hungarian hard rock, reflecting cultural/language identity rather than geographic origin.",
     "event_ids": [
       "punk-island-2003-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Šamorín",
+    "url": "https://romeoverzik.sk/",
     "phone": null
   },
   {
     "id": "speichelbroiss",
     "name": "SPEICHELBROISS",
-    "country_code": null,
-    "genres": [],
+    "country_code": "DE",
+    "genres": [
+      "oi!",
+      "street punk",
+      "punk"
+    ],
     "sources": [
       "src-punk-island-2003-setlist",
       "src-punk-island-2003-totaci",
@@ -15548,9 +15561,10 @@
       "src-punk-island-2006-punkportal",
       "src-punk-island-2006-setlist",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-speichelbroiss-band-history"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Band history identifies Speichelbroiss as a German Oi!/street-punk band from Weiden in der Oberpfalz, founded in 1994; its 2002–2008 releases and 2007 festival appearance support the time-period match.",
     "event_ids": [
       "punk-island-2003-dobrohost",
       "punk-island-2004-dobrohost",
@@ -15559,8 +15573,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Weiden in der Oberpfalz",
+    "url": "https://www.facebook.com/speichelbroiss.official",
     "phone": null
   },
   {
@@ -15639,13 +15653,18 @@
   {
     "id": "frustkiller",
     "name": "FRUSTKILLER",
-    "country_code": null,
-    "genres": [],
+    "country_code": "DE",
+    "genres": [
+      "punk rock",
+      "melodic hardcore",
+      "ska"
+    ],
     "sources": [
       "src-punk-island-2003-setlist",
-      "src-punk-island-2003-totaci"
+      "src-punk-island-2003-totaci",
+      "src-frustkiller-pressure"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Pressure Magazine identifies Frustkiller as a German punk-rock band formed in late 1997, with melodic-core and ska influences. Source gives a region rather than a precise city, so city remains null.",
     "event_ids": [
       "punk-island-2003-dobrohost"
     ],
