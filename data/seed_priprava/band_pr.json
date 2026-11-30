@@ -268,5 +268,120 @@
     ],
     "notes": "Profil Protest z Martinmetalmusic uvádí vznik v roce 1989, Martin a styly death metal/grindcore. Metalopolis v reportu Punk Island vol. 3 označuje vystupující Protest jako martinský grindový; propojení identity je pravděpodobné, ale ponecháno s nižší jistotou.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-protismeru",
+    "name": "Proti směru",
+    "name_normalized": "protismeru",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Opava",
+    "city_id": null,
+    "genres": [
+      "punk rock",
+      "Oi! punk",
+      "streetpunk"
+    ],
+    "genre": "punk rock / Oi! punk / streetpunk",
+    "genre_id": null,
+    "description": "Opavská punková a streetpunková kapela založená v roce 2001. Patří mezi hudební kořeny skupiny Staré Pušky; její baskytarista a zpěvák Martin „Bart“ Hájek se podílel na vzniku Starých pušek.",
+    "website": "https://www.protismeru.wtf/",
+    "website_domain": "protismeru.wtf",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-11-30",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": "+420 732 876 145",
+    "phones": [
+      {
+        "number": "+420 732 876 145",
+        "purpose": "kontakt kapely"
+      }
+    ],
+    "email": "protismeru@seznam.cz",
+    "emails": [
+      {
+        "address": "protismeru@seznam.cz",
+        "purpose": "kontakt kapely"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "Proti Směru"
+    ],
+    "formed": 2001,
+    "members": [
+      {
+        "name": "Béďa",
+        "role": "kytara, zpěv",
+        "period": "současná sestava dle oficiálního webu"
+      },
+      {
+        "name": "Petras",
+        "role": "basa",
+        "period": "současná sestava dle oficiálního webu"
+      },
+      {
+        "name": "Bárt",
+        "role": "hlavní zpěv",
+        "period": "současná sestava dle oficiálního webu"
+      },
+      {
+        "name": "Standa",
+        "role": "bicí, zpěv",
+        "period": "současná sestava dle oficiálního webu"
+      },
+      {
+        "name": "Ivo",
+        "role": "kytara, zpěv",
+        "period": "současná sestava dle oficiálního webu"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-protismeru-official",
+        "role": "official_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "website",
+          "members",
+          "contact"
+        ]
+      },
+      {
+        "key": "source-protismeru-csmusic",
+        "role": "band_biography",
+        "supports": [
+          "formed",
+          "city",
+          "genre",
+          "band_history"
+        ]
+      },
+      {
+        "key": "source-protismeru-real-enemy-interview",
+        "role": "historical_band_interview",
+        "supports": [
+          "formed",
+          "genre",
+          "historical_members"
+        ]
+      }
+    ],
+    "notes": "Oficiální web a CS MUSIC potvrzují Opavu a vznik v roce 2001. Dobový rozhovor upřesňuje melodický Oi-punk. Proti směru je jedním z doložených pilířů Starých pušek; nejde o stejnou kapelu.",
+    "status": "pending"
   }
 ]
