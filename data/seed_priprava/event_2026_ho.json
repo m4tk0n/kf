@@ -321,6 +321,12 @@
         "day": "2026-04-11",
         "sort_order": 2,
         "participation_status": "listed"
+      },
+      {
+        "band_key": "band-volant",
+        "day": "2026-04-11",
+        "sort_order": 3,
+        "participation_status": "listed"
       }
     ],
     "lineup_completeness": "partial",
@@ -338,6 +344,29 @@
             "band_key": "band-visiondays",
             "day": "2026-04-11",
             "sort_order": 2,
+            "participation_status": "listed"
+          }
+        ]
+      },
+      {
+        "source_key": "source-volant-2026-official-archive",
+        "lineup": [
+          {
+            "band_key": "band-houba",
+            "day": "2026-04-11",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-04-11",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-volant",
+            "day": "2026-04-11",
+            "sort_order": 3,
             "participation_status": "listed"
           }
         ]
@@ -365,6 +394,16 @@
           "venue_key",
           "Houba",
           "Vision Days"
+        ]
+      },
+      {
+        "key": "source-volant-2026-official-archive",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "Volant participation"
         ]
       }
     ],
