@@ -190,9 +190,12 @@
     "type": "band",
     "key": "band-druzba",
     "name": "Družba",
-    "country": null,
-    "genres": [],
-    "classification": "unclassified",
+    "country": "CZ",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
       {
         "key": "source-event-houba-volant-tour-kralupy-kreta-2024-04-20",
@@ -201,9 +204,51 @@
           "name",
           "Kralupy nad Vltavou event participation"
         ]
+      },
+      {
+        "key": "source-druzba-punkcz",
+        "role": "punk_band_history_and_identity",
+        "supports": [
+          "name",
+          "genre",
+          "city",
+          "website",
+          "history_2000-2006"
+        ]
+      },
+      {
+        "key": "source-druzba-bandzone",
+        "role": "band_profile_and_discography",
+        "supports": [
+          "name",
+          "genre",
+          "city",
+          "website",
+          "email",
+          "discography"
+        ]
       }
     ],
-    "notes": "Minimální záznam kapely uvedené v oficiálním detailu koncertu Houba v Kralupech nad Vltavou 20. 4. 2024; samostatná identita, země a žánr čekají na ověření.",
-    "status": "pending"
+    "notes": "Punk.cz uvádí klasický punk z Kralup nad Vltavou a historii 9/2000–6/2006; Bandzone potvrzuje punk-rock, Kralupy, kontakt druzba@email.cz, web druzba.wz.cz a nahrávky: demo Poslední punker (2004), album Hlavně vydržet! (2007), album Kecy! (2016). Punk.cz kapelu označuje jako stále hrající, současná aktivita ale není nezávisle ověřena.",
+    "status": "pending",
+    "name_normalized": "druzba",
+    "country_code": "CZ",
+    "city": "Kralupy nad Vltavou",
+    "genre": "punk rock",
+    "description": "Česká punkrocková kapela z Kralup nad Vltavou. Historie kapely je doložena od roku 2000; Bandzone eviduje nahrávky z let 2004, 2007 a 2016.",
+    "website": "http://www.druzba.wz.cz/uvodni.php",
+    "website_domain": "druzba.wz.cz",
+    "website_verification_status": "listed_by_band_profiles",
+    "bandzone_url": "https://bandzone.cz/druzba",
+    "bandzone_verification_status": "verified",
+    "email": "druzba@email.cz",
+    "emails": [
+      {
+        "address": "druzba@email.cz",
+        "label": "kontakt uvedený na Bandzone"
+      }
+    ],
+    "formed": 2000,
+    "confidence": 0.94
   }
 ]
