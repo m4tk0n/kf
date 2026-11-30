@@ -351,10 +351,16 @@ async function renderRacesOverview() {
         container.replaceChildren();
 
         const todayUtc = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
-        const upcomingEvents = allUpcomingEvents.filter(event => event.datum_od >= todayDate)
+        const ongoingEvents = allUpcomingEvents.filter(event =>
+            event.datum_od <= todayDate && (event.datum_do || event.datum_od) >= todayDate
+        );
+        const upcomingEvents = allUpcomingEvents.filter(event => event.datum_od > todayDate)
             .sort((a, b) => a.datum_od.localeCompare(b.datum_od));
         if (nextEventInfo) {
-            if (upcomingEvents.length) {
+            if (ongoingEvents.length) {
+                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.map(event => event.nazev).filter(Boolean).join(', ')}`;
+                nextEventInfo.classList.remove('hidden');
+            } else if (upcomingEvents.length) {
                 const [eventYear, eventMonth, eventDay] = upcomingEvents[0].datum_od.split('-').map(Number);
                 const eventUtc = Date.UTC(eventYear, eventMonth - 1, eventDay);
                 const days = Math.round((eventUtc - todayUtc) / 86400000);
