@@ -57,5 +57,123 @@
     ],
     "notes": "Účinkující uvedený v programových archivech Punk Island IV (2005). Profil čeká na samostatné ověření; neznámé údaje zůstávají null. Uvedení v programu není automatickým potvrzením skutečného odehrání.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-davovapsychoza",
+    "name": "Davová psychóza",
+    "name_normalized": "davovapsychoza",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Slovenská punková kapela z Bratislavy, aktivní od roku 1987. Vznikla ze skupin Kota 22 a Ditruvit; v roce 2004 vydala album Nakŕmte prežratých.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/davovapsychozaofficial/",
+    "facebook_verification_status": "linked_from_mighty_sounds",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1987,
+    "members": [
+      {
+        "name": "Roman Hlobeň „Klinec“",
+        "role": "baskytara, doprovodný zpěv",
+        "period": "1987–1994"
+      },
+      {
+        "name": "Martin Šebeň",
+        "role": "bicí, klavír, zpěv, klávesy",
+        "period": "1987–1998"
+      },
+      {
+        "name": "Marcel Duchoň",
+        "role": "kytara, doprovodný zpěv, zpěv",
+        "period": "od 1987"
+      },
+      {
+        "name": "Ján Kassa",
+        "role": "zpěv",
+        "period": "od 1988"
+      },
+      {
+        "name": "Rasťo Gore",
+        "role": "baskytara, zpěv",
+        "period": "od 1995"
+      },
+      {
+        "name": "Jakub Minárik",
+        "role": "bicí",
+        "period": "1998–2002"
+      },
+      {
+        "name": "Tibor Adamec „Cibi“",
+        "role": "bicí",
+        "period": "od 2002"
+      },
+      {
+        "name": "Roman Hulín",
+        "role": "baskytara, zpěv",
+        "period": "od 2002"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-davova-czechmusic",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-davova-mightysounds",
+        "role": "festival_band_profile",
+        "supports": [
+          "name",
+          "country",
+          "formed",
+          "genre",
+          "facebook_url"
+        ]
+      },
+      {
+        "key": "source-totaci-punk-island-2003",
+        "role": "performer_concert_archive",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "CzechMusic uvádí Bratislavu, vznik ze skupin Kota 22 a Ditruvit, rok 1987, historické členy a diskografii. Mighty Sounds potvrzuje zemi, žánr a rok vzniku a odkazuje na Facebook; Facebook byl při přímém načtení blokován.",
+    "status": "pending"
   }
 ]

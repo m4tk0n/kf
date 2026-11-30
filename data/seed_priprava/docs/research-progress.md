@@ -13,9 +13,9 @@
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
-| Stav právě probíhajícího hledání | **Pět festivalových ročníků (2004–2008) je uloženo; kontrola indexu a vazeb pro ročník 2004 probíhá.** |
-| Priorita | Obnovit a ověřit ročníky Punk Island 2002–2003, potom dořešit rozpory ročníku 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
-| Další krok | Dohledat ročník 2003 z archivu Totálního nasazení a dalších dobových zdrojů; obnovit line-up a ověřit místo konání. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
+| Stav právě probíhajícího hledání | **Šest festivalových ročníků (2003–2008) je uloženo; u ročníku 2003 zůstává otevřený rozpor data a neúplný line-up.** |
+| Priorita | Obnovit ročník Punk Island 2002, dořešit rozpory ročníků 2003 a 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
+| Další krok | Dohledat ročník Punk Island 2002 a obnovit jeho line-up z dobových archivů; ověřit přesné datum a místo. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -32,10 +32,11 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 ### Právě prohledávám
 
 - **Aktivní větev:** Punk Island SK – Dobrohošť, ročníky 2002–2008.
-- **Uloženo:** Punk Island vol. 3 (2004), vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 5 eventů. Soubory `event_2004_pu.json` až `event_2008_pu.json`.
-- **Ročník 2004:** 16.–17. 7. 2004; 19 skutečně popsaných vystoupení podle reportu Metalopolis a 2 další položky pouze jako plánované podle setlist.fm. Zóna A potvrzuje vlastní účast 16. 7. Venue fotbalové hřiště Dobrohošť.
-- **Nové profily:** Protest (Martin, SK), Mladé Rozlety (Bratislava, SK), Pexeso (Lučenec, SK), Up to Vegas (DE) doplněny z profilových zdrojů; Svině!, Lecsapunk, Taumaturgia, Regatta 69 a CPG založeny s neznámými údaji null.
-- **Další úkol:** obnovit ročník 2003 podle archivu Totálního nasazení a dobových pramenů; zároveň dohledat úplný oficiální line-up 2004.
+- **Uloženo:** Punk Island vol. 2 (2003), vol. 3 (2004), vol. 4 (2005), vol. 5 (2006), vol. 6 (2007), vol. 7 (2008), celkem 6 eventů. Soubory `event_2003_pu.json` až `event_2008_pu.json`.
+- **Ročník 2003:** hlavní datum 18.–19. 7. podle setlist.fm; Zóna A potvrzuje 18. 7., Totální nasazení 19. 7. PUNKGEN fotoarchiv uvádí 25. 7. – rozpor zachován. 14 unikátních kapel, z toho 9 pouze plánovaných podle setlist.fm a 6 doložených archivem kapely / oficiálním archivem Zóny A.
+- **Profily doplněné:** Davová psychóza (Bratislava), Horkýže Slíže (Nitra), Volant (Pardubice), Dritte Wahl (Rostock); další 4 účinkující mají kompletní profilová pole s null tam, kde údaje nebyly ověřeny.
+- **Venue:** ročník 2003 propojen s existujícím fotbalovým hřištěm v Dobrohošti; setlist.fm uvádí přesný název místa.
+- **Další úkol:** obnovit ročník 2002; dořešit datum a úplnost programu 2003.
 - **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
 - **Produkční import:** zakázán.
 
@@ -229,3 +230,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Ověřena integrita Punk Island vol. 3: 21 účastí (19 doložených vystoupení, 2 pouze plánované), 2 lineup varianty, všechny band/source reference existují a všechny indexové cesty vedou na existující soubory. | `event_2004_pu.json`, `index.json`, `status.json` | `7bcfa8390b9bf625c0e2d1cca5e23a66ccad1dca` | Pokračovat ročníkem 2003. |
+
+
+| 2026-11-30 | Punk Island vol. 2 (2003) uložen jako `event_2003_pu.json` se 14 unikátními účinkujícími ve třech doložených seznamech. Zachován rozpor data 18.–19. 7. vs. 25. 7. 2003 a rozlišené plánované / archivem kapely doložené účasti. Přidány profily Davová psychóza, Horkýže Slíže, Volant, Dritte Wahl a čtyři další účinkující s neznámými údaji null. | `event_2003_pu.json`, `band_*.json`, `source_*.json`, `venue_fu.json`, `index.json`, `status.json`, tento soubor | bude doplněn po commitu | Obnovit Punk Island 2002 a vyřešit otevřené rozpory. |

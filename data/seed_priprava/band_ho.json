@@ -40,5 +40,98 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 6; profil čeká na samostatné ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-horkyzeslize",
+    "name": "Horkýže Slíže",
+    "name_normalized": "horkyzeslize",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Nitra",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Slovenská punkrocková kapela z Nitry, založená 4. 11. 1992 Peterem Hrivňákem (Kuko), Máriem Sabem (Saboter) a Martinem Košovanem (Košo).",
+    "website": "https://www.horkyze-slize.cz/",
+    "website_domain": "horkyze-slize.cz",
+    "website_verification_status": "linked_from_official_history_page",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1992,
+    "members": [
+      {
+        "name": "Peter Hrivňák „Kuko“",
+        "role": "zpěv, baskytara",
+        "period": "zakládající sestava od 1992"
+      },
+      {
+        "name": "Mário Sabo „Saboter“",
+        "role": "kytara",
+        "period": "zakládající sestava od 1992"
+      },
+      {
+        "name": "Martin Košovan „Košo“",
+        "role": "bicí",
+        "period": "zakládající sestava 1992–2002"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-horkyze-official-history",
+        "role": "official_band_history",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "formed",
+          "founding_members",
+          "history"
+        ]
+      },
+      {
+        "key": "source-horkyze-o2arena",
+        "role": "press_band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre",
+          "founding_members"
+        ]
+      },
+      {
+        "key": "source-totaci-punk-island-2003",
+        "role": "performer_concert_archive",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Oficiální historie uvádí přesné datum založení 4. 11. 1992 v Nitře a zakládající členy. O2 Arena potvrzuje Nitra, Slovensko, punk rock a rok založení 1992. Telefon, e-mail a logo nebyly ověřeny; oficiální historická stránka se při přímém načtení timeoutovala.",
+    "status": "pending"
   }
 ]

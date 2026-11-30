@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 123,
-    "events": 5,
+    "bands": 131,
+    "events": 6,
     "venues": 1,
-    "sources": 62
+    "sources": 75
   },
   "open_tasks": [
     {
@@ -31,7 +31,7 @@
       "id": "PI-DOBROHOST-2002-2008-REMAINING",
       "type": "event_verify",
       "status": "todo",
-      "description": "Obnovit ročníky Punk Island 2002–2003; ročníky 2004–2008 jsou nyní uloženy."
+      "description": "Obnovit ročník Punk Island 2002; ročníky 2003–2008 jsou nyní uloženy."
     },
     {
       "id": "PI-DOBROHOST-2005-BAND-PROFILES",
@@ -44,6 +44,12 @@
       "type": "event_lineup",
       "status": "todo",
       "description": "Dohledat úplný oficiální line-up Punk Island vol. 3 (2004); Metalopolis je pouze report vybraných skutečných vystoupení a setlist.fm obsahuje pouze 6 plánovaných položek."
+    },
+    {
+      "id": "PI-DOBROHOST-2003-DATE-CONFLICT",
+      "type": "event_date_verification",
+      "status": "todo",
+      "description": "Vyřešit rozpor data Punk Island II 2003: 18.–19. 7. podle setlist.fm, 18. 7. podle Zóny A, 19. 7. podle Totálního nasazení, 25. 7. podle PUNKGEN fotoarchivu."
     }
   ]
 }

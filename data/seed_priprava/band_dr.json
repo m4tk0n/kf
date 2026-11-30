@@ -20,5 +20,108 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 6; profil čeká na samostatné ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-drittewahl",
+    "name": "Dritte Wahl",
+    "name_normalized": "drittewahl",
+    "country": "DE",
+    "country_code": "DE",
+    "city": "Rostock",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Německá punkrocková kapela z Rostocku, založená v roce 1986. Hraje německojazyčný punk rock s metalovými prvky a politickými texty.",
+    "website": "https://drittewahl.de/",
+    "website_domain": "drittewahl.de",
+    "website_verification_status": "verified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": "band@dritte-wahl.de",
+    "emails": [
+      {
+        "address": "band@dritte-wahl.de",
+        "label": "kontakt kapely na oficiálním webu"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1986,
+    "members": [
+      {
+        "name": "Gunnar Schröder",
+        "role": "kytara, zpěv",
+        "period": "od založení"
+      },
+      {
+        "name": "Marko „Busch’n“ Busch",
+        "role": "zpěv, baskytara",
+        "period": "zakládající sestava až 2005"
+      },
+      {
+        "name": "Jörn „Krel“ Schröder",
+        "role": "bicí",
+        "period": "od založení"
+      },
+      {
+        "name": "Toralf „Holm“ Bornhöft",
+        "role": "baskytara",
+        "period": "zakládající sestava do 1991"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-drittewahl-wdr",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre",
+          "history",
+          "members"
+        ]
+      },
+      {
+        "key": "source-drittewahl-official",
+        "role": "official_band_website",
+        "supports": [
+          "name",
+          "city",
+          "website",
+          "email",
+          "current_members"
+        ]
+      },
+      {
+        "key": "source-setlistfm-punk-island-2003",
+        "role": "festival_lineup",
+        "supports": [
+          "name",
+          "festival_participation_scheduled"
+        ]
+      }
+    ],
+    "notes": "WDR uvádí Dritte Wahl jako německou punkrockovou kapelu z Rostocku, založenou 1986; Bandliste a další zdroje dokládají první koncert na podzim 1988. Oficiální web potvrzuje Rostock, kontaktní e-mail a současné členy. V roce 2003 byl v sestavě ještě Marko „Busch’n“ Busch.",
+    "status": "pending"
   }
 ]

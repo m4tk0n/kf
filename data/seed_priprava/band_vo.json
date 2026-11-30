@@ -1,0 +1,92 @@
+[
+  {
+    "type": "band",
+    "key": "band-volant",
+    "name": "Volant",
+    "name_normalized": "volant",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Česká punkrocková kapela z Pardubic. Oficiální web používá e-mailový kontakt Milich (milich@volant.cz); zdroje se rozcházejí v roce založení 1995/1996.",
+    "website": "https://www.volant.cz/",
+    "website_domain": "volant.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/pages/Volant-skupina/36318044389",
+    "facebook_verification_status": "linked_from_official_website",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": "milich@volant.cz",
+    "emails": [
+      {
+        "address": "milich@volant.cz",
+        "label": "kontakt uvedený na oficiálním webu"
+      }
+    ],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1995,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-volant-official",
+        "role": "official_band_website",
+        "supports": [
+          "name",
+          "website",
+          "email",
+          "facebook_url",
+          "concerts"
+        ]
+      },
+      {
+        "key": "source-volant-mightysounds",
+        "role": "festival_band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-volant-backstagehub",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre"
+        ]
+      },
+      {
+        "key": "source-totaci-punk-island-2003",
+        "role": "performer_concert_archive",
+        "supports": [
+          "name",
+          "festival_participation"
+        ]
+      }
+    ],
+    "notes": "Oficiální web potvrzuje kontakt milich@volant.cz a Facebook odkaz. Mighty Sounds uvádí punkrock, Českou republiku a vznik 1996; Backstagehub uvádí Pardubice a rok 1995. Jako formed je pracovně uložen 1995 s poznámkou o rozporu. Telefon a logo nebyly ověřeny.",
+    "status": "pending"
+  }
+]
