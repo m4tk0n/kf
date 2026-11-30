@@ -12382,5 +12382,76 @@
       "co_performers"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-punkgen-concerts-2026",
+    "name": "PUNKGEN – koncerty 2026",
+    "url": "https://www.punkgen.sk/koncerty.php?year=2026",
+    "publisher": "PUNKGEN",
+    "source_type": "concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "venue_names",
+      "lineup",
+      "performance_times"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-slobodna-europa-2026-official",
+    "name": "Slobodná Európa – oficiální koncertní kalendář 2026",
+    "url": "https://www.slobodnaeuropa.sk/",
+    "publisher": "Slobodná Európa",
+    "source_type": "official_band_concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "venue_names",
+      "co_performers"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-slobodna-europa-last-shows-2026",
+    "name": "Posledné koncerty Slobodnej Európy s Whiskym pred dvojročnou pauzou",
+    "url": "https://zv-podujatia.com/2026/11/09/posledne-koncerty-slobodnej-europy-s-whiskym-pred-dvojrocnou-pauzou/",
+    "publisher": "ZV-podujatia / ProMusic",
+    "source_type": "press_release",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "venue_names",
+      "lineup"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-zuby-nehty-kastan-2026",
+    "name": "Zuby nehty, Pěnička kurpunk – Kaštan 19. 11. 2026",
+    "url": "https://www.zaumenim.cz/akce/zuby-nehty-penicka-kurpunk-2026-11-19/",
+    "publisher": "ZaUmenim.cz",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "event_name",
+      "venue_name",
+      "co_performers"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-sakura-klub-official",
+    "name": "Sakura klub Zvolen – oficiální kontakt a adresa",
+    "url": "https://sakuraklub.sk/",
+    "publisher": "Sakura klub",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address"
+    ],
+    "status": "pending"
   }
 ]
