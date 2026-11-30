@@ -439,5 +439,125 @@
       }
     ],
     "notes": "Identita, adresa a umístění jsou převzaty z konkrétního archivního detailu Darkzin. Další údaje nebyly ověřeny."
+  },
+  {
+    "type": "venue",
+    "key": "venue-abc-klub-pardubice",
+    "name": "ABC Klub",
+    "name_normalized": "abcklubpardubice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "city_id": null,
+    "address": "Štolbova 2665",
+    "postal_code": "530 02",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.abcklub.cz/",
+    "website_domain": "abcklub.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-11-30",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": "Rype s.r.o.",
+    "venue_type": "hudební klub / kulturní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-abc-klub-official",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "event_location"
+        ]
+      },
+      {
+        "key": "source-volant-fest-2026-smsticket",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "event_location"
+        ]
+      }
+    ],
+    "notes": "Oficiální web uvádí adresu Štolbova 2665, 530 02 Pardubice. Festivalový detail potvrzuje použití místa pro Krásný Volant fest 2026."
+  },
+  {
+    "type": "venue",
+    "key": "venue-viki-music-bar-vrchlabi",
+    "name": "Viki Music Bar",
+    "name_normalized": "vikimusicbarvrchlabi",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Vrchlabí",
+    "city_id": null,
+    "address": "V. Hálka 1154",
+    "postal_code": null,
+    "latitude": 50.6244775,
+    "longitude": 15.6114643,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub / kulturní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-viki-music-bar-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "event_location"
+        ]
+      },
+      {
+        "key": "source-driak-vrchlabi-2026-bandzone",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "event_location"
+        ]
+      }
+    ],
+    "notes": "Darkzin a Bandzone uvádějí V. Hálka 1154; GPS převzata z profilu místa Darkzin. StayHappening uvádí alternativní zápis Vítězslava Hálka 40, který je vhodné dále ověřit."
   }
 ]
