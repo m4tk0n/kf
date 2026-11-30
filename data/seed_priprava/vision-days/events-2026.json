@@ -954,18 +954,19 @@
     "end_date": "2026-11-27",
     "city": "Rakovník",
     "country_code": "CZ",
-    "venue_name": "Multižánrový Klub Živák",
+    "venue_name": "Dům osvěty",
     "performers_announced": [
       "Vision Days",
       "Driák"
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-official-concerts"
     ],
-    "status": "pending_verification",
+    "status": "confirmed_by_official_band_calendar",
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "driak"
     ]
   },
   {
@@ -976,17 +977,19 @@
     "end_date": "2026-11-28",
     "city": "Karlovy Vary",
     "country_code": "CZ",
-    "venue_name": "Klub Máčko",
+    "venue_name": "Máčko",
     "performers_announced": [
-      "Vision Days"
+      "Vision Days",
+      "ADHD Helmut"
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-official-concerts"
     ],
-    "status": "pending_verification",
+    "status": "confirmed_by_official_band_calendar",
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "adhd-helmut"
     ]
   },
   {
@@ -997,18 +1000,19 @@
     "end_date": "2026-12-04",
     "city": "Žilina",
     "country_code": "SK",
-    "venue_name": "Smer Klub 77",
+    "venue_name": "Smer 77",
     "performers_announced": [
       "Vision Days",
       "Driák"
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-official-concerts"
     ],
-    "status": "pending_verification",
+    "status": "confirmed_by_official_band_calendar",
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "driak"
     ]
   },
   {
@@ -1044,16 +1048,18 @@
     "venue_name": "Melodka",
     "performers_announced": [
       "Vision Days",
-      "E!E",
-      "Driák"
+      "Driák",
+      "E!E"
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-official-concerts"
     ],
-    "status": "pending_verification",
+    "status": "confirmed_by_official_band_calendar",
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "driak",
+      "ee"
     ]
   },
   {
@@ -1064,18 +1070,19 @@
     "end_date": "2026-12-12",
     "city": "Liberec",
     "country_code": "CZ",
-    "venue_name": "Bunkr club",
+    "venue_name": "Bunkr",
     "performers_announced": [
       "Vision Days",
       "Driák"
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-official-concerts"
     ],
-    "status": "pending_verification",
+    "status": "confirmed_by_official_band_calendar",
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "driak"
     ]
   },
   {
@@ -1093,11 +1100,12 @@
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
-      "src-vision-days-darkzin-events"
+      "src-vision-days-official-concerts"
     ],
-    "status": "pending_verification",
+    "status": "confirmed_by_official_band_calendar",
     "band_ids": [
-      "vision-days"
+      "vision-days",
+      "driak"
     ]
   },
   {
@@ -1108,18 +1116,90 @@
     "end_date": "2026-12-19",
     "city": "Plzeň",
     "country_code": "CZ",
-    "venue_name": "Divadlo pod lampou",
+    "venue_name": "Pod lampou",
     "performers_announced": [
       "Vision Days",
       "Driák"
     ],
     "lineup_completeness": "partial_archive_listing",
     "sources": [
+      "src-vision-days-official-concerts"
+    ],
+    "status": "confirmed_by_official_band_calendar",
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ]
+  },
+  {
+    "id": "vision-days-2026-11-06-praha",
+    "name": "VISION DAYS & Driák - Praha 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-06",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_name": "Vagon",
+    "performers_announced": [
+      "Vision Days",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ],
+    "lineup_completeness": "partial_archive_listing",
+    "sources": [
       "src-vision-days-darkzin-events"
     ],
-    "status": "pending_verification",
+    "status": "pending_verification"
+  },
+  {
+    "id": "vision-days-2026-11-07-kolin",
+    "name": "VISION DAYS & E!E & Driák - Kolín 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "city": "Kolín",
+    "country_code": "CZ",
+    "venue_name": "Městský společenský dům v Kolíně",
+    "performers_announced": [
+      "Vision Days",
+      "E!E",
+      "Driák"
+    ],
     "band_ids": [
-      "vision-days"
-    ]
+      "vision-days",
+      "ee",
+      "driak"
+    ],
+    "lineup_completeness": "partial_archive_listing",
+    "sources": [
+      "src-vision-days-darkzin-events"
+    ],
+    "status": "pending_verification"
+  },
+  {
+    "id": "vision-days-2026-11-13-bratislava",
+    "name": "VISION DAYS & Driák - Bratislava 2026",
+    "event_type": "concert",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-13",
+    "city": "Bratislava",
+    "country_code": "SK",
+    "venue_name": "Žalár",
+    "performers_announced": [
+      "Vision Days",
+      "Driák"
+    ],
+    "band_ids": [
+      "vision-days",
+      "driak"
+    ],
+    "lineup_completeness": "partial_archive_listing",
+    "sources": [
+      "src-vision-days-darkzin-events"
+    ],
+    "status": "pending_verification"
   }
 ]
