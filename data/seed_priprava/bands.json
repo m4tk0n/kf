@@ -4637,7 +4637,7 @@
     "name": "SITŇAN",
     "country_code": "SK",
     "genres": [
-      "punk"
+      "punk rock"
     ],
     "sources": [
       "src-punkaci-2024-goout",
@@ -4645,9 +4645,11 @@
       "src-punk-island-2004-setlist",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-sitnan-bandzone",
+      "src-sitnan-hudba-sk"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "Bandzone and Hudba.sk identify Sitňan as a Slovak punk-rock band formed in 1992 in Žiar nad Hronom.",
     "event_ids": [
       "punkaci-detom-2024",
       "punkfloid-2004-07-24-vsetin-sandrik-punkovy-pogec-c-5",
@@ -4657,8 +4659,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Žiar nad Hronom",
+    "url": "https://bandzone.cz/sitnan",
     "phone": null
   },
   {
@@ -5312,7 +5314,7 @@
     "name": "VISION DAYS",
     "country_code": "CZ",
     "genres": [
-      "punk",
+      "punk rock",
       "ska punk"
     ],
     "sources": [
@@ -5327,9 +5329,10 @@
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-vision-days-mighty"
     ],
-    "verification": "official_band_history",
+    "verification": "Mighty Sounds and the band's official channel identify Vision Days as a Czech punk/ska-punk band from Brněnec, active since 1990.",
     "event_ids": [
       "punkaci-detom-2025",
       "sps-2025-08-23-slany",
@@ -5419,7 +5422,7 @@
       "vision-days-at-je-na-co-vzpominat-tour-2026"
     ],
     "status": "pending",
-    "city": null,
+    "city": "Brněnec",
     "url": "https://www.visiondays.cz/",
     "phone": null,
     "logo_url": "https://www.visiondays.cz/res/logoVD_new2.png"
@@ -14893,7 +14896,10 @@
     "id": "zaciatok-konca",
     "name": "Začiatok konca",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk rock",
+      "hardcore punk"
+    ],
     "sources": [
       "src-fajront-bandzone-archive",
       "src-punk-island-2005-punkgen",
@@ -14903,9 +14909,10 @@
       "src-punk-island-2006-punkportal",
       "src-punk-island-2006-setlist",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-zaciatok-konca-hudba-sk"
     ],
-    "verification": "name_confirmed_in_fajront_bandzone_concert_archive; origin_pending Country code explicitly printed beside the band's name in the contemporary 2005 Punk Island programme; identity not otherwise resolved.",
+    "verification": "Hudba.sk identifies Začiatok konca as a Slovak punk-rock/hardcore-punk band from Topoľčany, active since 1990.",
     "event_ids": [
       "punk-island-2005-dobrohost",
       "punk-island-2006-dobrohost",
@@ -14913,8 +14920,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Topoľčany",
+    "url": "http://zaciatok-konca.street-music.net/",
     "phone": null
   },
   {
@@ -15591,20 +15598,24 @@
   {
     "id": "suffocate",
     "name": "SUFFOCATE",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "death metal",
+      "grindcore"
+    ],
     "sources": [
       "src-punk-island-2003-setlist",
-      "src-punk-island-2003-totaci"
+      "src-punk-island-2003-totaci",
+      "src-suffocate-metal-archives"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Metal Archives identifies a Slovak death-metal/grindcore band Suffocate from Tešedíkovo, active from 1992; the name and active period fit the 2003 Punk Island lineup, but the lineup source does not independently confirm the artist identity.",
     "event_ids": [
       "punk-island-2003-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Tešedíkovo",
+    "url": "https://www.metal-archives.com/bands/Suffocate/2508",
     "phone": null
   },
   {
@@ -16454,21 +16465,27 @@
   {
     "id": "bankrupt",
     "name": "BANKRUPT",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "punk rock",
+      "melodic punk",
+      "pop punk"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-bankrupt-official",
+      "src-bankrupt-bandcamp"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official site and Bandcamp identify Bankrupt as a Budapest, Hungary melodic punk-rock band. Its active period overlaps the 2005 Punk Island listing; exact lineup identity is plausible but should remain subject to review.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Budapest",
+    "url": "https://bankrupt.hu/",
     "phone": null
   },
   {
@@ -16755,7 +16772,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": "Székesfehérvár",
+    "city": null,
     "url": "https://www.a38.hu/en/artist/cadaveres",
     "phone": null
   },
