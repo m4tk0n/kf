@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 168,
-    "events": 36,
+    "bands": 173,
+    "events": 37,
     "venues": 34,
-    "sources": 203
+    "sources": 205
   },
   "open_tasks": [
     {
@@ -134,6 +134,12 @@
       "type": "event_lineup_time_conflict",
       "status": "needs_review",
       "description": "Event Cestujúci Punk Island vol. 2, Bratislava, 18. 12. 2026 je založen s kompletním line-upem a časy podle TicketLIVE. Openrock uvádí !V.V.Ú. ve 23:30–00:20, TicketLIVE ve 21:00–21:50; ověřit správný čas přímo u pořadatele. Dále rozlišit identitu Lecsapunk oproti historickému stejnojmennému záznamu Punk Island 2004."
+    },
+    {
+      "id": "NEZISKOVKY-2006-LINEUP-DISCREPANCY",
+      "type": "event_lineup_conflict",
+      "status": "needs_review",
+      "description": "Neziskovky 28. 10. 2006 v Ústí nad Labem: Punk Floid a Punk.cz uvádějí III, archiv Houby II. Line-upy se liší a jsou neúplné; dohledat flyer, pořadatele, venue a potvrdit další kapely. Zatím zapsáno 10 jmen z variant."
     }
   ]
 }
