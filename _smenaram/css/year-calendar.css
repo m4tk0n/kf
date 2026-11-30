@@ -1,10 +1,4 @@
 /* Roční přehled */
-.year-picker {
-    position: sticky;
-    z-index: 20;
-    top: 0;
-}
-
 #yearly-view {
     position: relative;
     max-height: calc(100dvh - 90px);

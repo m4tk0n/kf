@@ -1,3 +1,10 @@
+/* Společný pager ročního pohledu a seznamu akcí */
+.year-picker {
+    position: sticky;
+    z-index: 20;
+    top: 0;
+}
+
 /* Roční seznam závodních akcí */
 #races-view {
     display: flex;
