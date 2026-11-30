@@ -831,14 +831,16 @@
     "name": "Falcon",
     "city": "Klatovy",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kpt. Jaroše 118, 339 01 Klatovy, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-falcon"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 721 611 816",
+    "url": "https://falconclub.cz/",
+    "venue_status": "temporarily_closed_2026"
   },
   {
     "id": "lucerna-ceske-budejovice",
@@ -873,14 +875,15 @@
     "name": "KNAK",
     "city": "Teplice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Rooseveltovo náměstí 265/3, 415 03 Teplice, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-venue-knak"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 601 383 965",
+    "url": "https://www.facebook.com/knak.pubandbar"
   },
   {
     "id": "barrak-ostrava",
@@ -959,56 +962,66 @@
     "name": "Rampa",
     "city": "Mariánské Lázně",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kollárova 7, 353 01 Mariánské Lázně, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-rampa"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 773 675 517",
+    "url": "https://narampeclub.cz/"
   },
   {
     "id": "bastion-no-35-jaromer",
     "name": "Bastion No.35",
     "city": "Jaroměř",
     "country_code": "CZ",
-    "address": null,
+    "address": "5. května 287, 551 02 Jaroměř, Josefov, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-bastion"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.3437472,
+      "longitude": 15.9257694
+    },
+    "phone": "+420 727 890 862",
+    "url": "https://www.bastion35.cz/"
   },
   {
     "id": "kotelna-litomysl",
     "name": "Kotelna",
     "city": "Litomyšl",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kpt. Jaroše 1129, 570 01 Litomyšl, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-venue-kotelna"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.87368,
+      "longitude": 16.3070239
+    },
+    "phone": "+420 776 278 519",
+    "url": "https://www.mckotelna.cz/"
   },
   {
     "id": "zkusebna-art-club-frydek-mistek",
     "name": "Zkušebna Art Club",
     "city": "Frýdek-Místek",
     "country_code": "CZ",
-    "address": null,
+    "address": "Heydukova 85, 738 01 Frýdek-Místek, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-zkusebna"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 775 494 115",
+    "url": "https://www.zkusebna.club/"
   },
   {
     "id": "pbbowling-pribram",
@@ -1029,14 +1042,15 @@
     "name": "Pod Lampou",
     "city": "Plzeň",
     "country_code": "CZ",
-    "address": null,
+    "address": "Havířská 11, 301 00 Plzeň, Česko",
     "source_ids": [
-      "src-ee-concerts-2025"
+      "src-ee-concerts-2025",
+      "src-ee-venue-pod-lampou"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 378 037 800",
+    "url": "https://podlampou.cz/"
   },
   {
     "id": "zlata-hvezda-vimperk",
