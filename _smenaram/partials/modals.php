@@ -39,7 +39,7 @@
         <textarea id="race-description" name="popis" rows="3"></textarea>
         <div id="race-form-error" class="race-form-error" role="alert"></div>
         <div class="race-form-actions">
-            <button type="button" id="race-cancel-btn" class="btn-cancel">Zpět</button>
+            <button type="button" id="race-cancel-btn" class="btn-cancel">Zrušit</button>
             <button type="button" id="race-delete-btn" class="race-delete-btn hidden">Smazat</button>
             <button type="submit" class="race-save-btn">Uložit</button>
             <button type="button" id="race-complete-btn" class="race-complete-btn hidden">Splněno</button>
