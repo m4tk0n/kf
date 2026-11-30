@@ -2725,5 +2725,124 @@
       "venue_location"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-pardubice",
+    "name": "Areál Pardubického pivovaru – adresa místa Tři sestry tour",
+    "url": "https://goout.net/cs/tri-sestry-open-air-tour-2026/szeawgy/",
+    "publisher": "GoOut",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "event_date",
+      "lineup"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-jaroslavice",
+    "name": "Open Air Camp 2026 – Kemp pod Zámkem / Kemp Mlýnská",
+    "url": "https://kdykam.com/cs/event/485/",
+    "publisher": "Kdykám",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "event_date",
+      "lineup"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-libochovice",
+    "name": "Slavistické srdce pro Majdu a Vladěnku – fotbalové hřiště v městském parku",
+    "url": "https://www.libochovice.cz/mesto/kultura/kalendar-akci/slavisticke-srdce-pro-majdu-a-vladenku-567_133cs.html",
+    "publisher": "Město Libochovice",
+    "source_type": "municipal_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_location",
+      "event_date",
+      "lineup"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-marva",
+    "name": "MarVa klub – adresa a identifikace hudebního klubu",
+    "url": "https://www.bandsintown.com/de/v/10305323-marva-klub",
+    "publisher": "Bandsintown",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-narodak",
+    "name": "Národní dům Ústí nad Labem – adresa, kontakt a web",
+    "url": "https://www.ksul.cz/kontakty/",
+    "publisher": "Kulturní středisko města Ústí nad Labem",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_address",
+      "venue_phone",
+      "venue_url"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-pardubice-tour",
+    "name": "Tři sestry Open Air Tour 2026 – Pardubice, lineup",
+    "url": "https://www.tydenikpernstejn.cz/clanek?id=5516",
+    "publisher": "Týdeník Pernštejn",
+    "source_type": "event_report",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "performance_times"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-open-air-camp",
+    "name": "Open Air Camp 2026 – Jaroslavice, místo a sestava",
+    "url": "https://kdykam.com/cs/event/485/",
+    "publisher": "Kdykám",
+    "source_type": "event_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_location"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-slavia-fest",
+    "name": "Slavistické srdce pro Majdu a Vladěnku – oficiální program",
+    "url": "https://www.libochovice.cz/mesto/kultura/kalendar-akci/slavisticke-srdce-pro-majdu-a-vladenku-567_133cs.html",
+    "publisher": "Město Libochovice",
+    "source_type": "municipal_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_location"
+    ],
+    "status": "verified"
   }
 ]
