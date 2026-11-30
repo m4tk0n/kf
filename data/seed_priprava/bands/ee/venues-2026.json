@@ -18,14 +18,18 @@
     "name": "MaXim Holice",
     "city": "Holice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Smetanova 179, 534 01 Holice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-maxim"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.0658061,
+      "longitude": 15.9858952
+    },
+    "phone": "+420 776 006 232",
+    "url": "https://www.maximholice.cz/"
   },
   {
     "id": "lucky-pery-jindrichuv-hradec",
@@ -251,28 +255,30 @@
     "name": "Sokolovna",
     "city": "Kosova Hora",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kosova Hora 198, 262 91 Kosova Hora, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-kosova-hora"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 736 425 786",
+    "url": "https://prosokoly.sokol.eu/sokolovna/tj-sokol-kosova-hora"
   },
   {
     "id": "hospoda-u-mlejna-radvanec-ceska-lipa",
     "name": "Hospoda U Mlejna",
     "city": "Radvanec (Česká Lípa)",
     "country_code": "CZ",
-    "address": null,
+    "address": "Radvanec 75, 473 01 Radvanec, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-mlejna"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 725 884 386",
+    "url": "https://www.facebook.com/people/Hospoda-U-Mlejna/100057487867768"
   },
   {
     "id": "kravin-klub-dolni-benesov",
@@ -399,14 +405,18 @@
     "name": "Letní parket",
     "city": "Újezd u Přelouče",
     "country_code": "CZ",
-    "address": null,
+    "address": "Újezd u Přelouče 77, 533 16 Újezd u Přelouče, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-parket"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.104343,
+      "longitude": 15.490481
+    },
+    "phone": "+420 776 274 644",
+    "url": "https://www.parketujezd1978.cz/"
   },
   {
     "id": "strakonice-strakonice",
@@ -512,15 +522,19 @@
   },
   {
     "id": "zamecka-zahrada-lounovice-pod-blanikem",
-    "name": "Zámecká zahrada",
+    "name": "Zámecká zahrada Louňovice pod Blaníkem",
     "city": "Louňovice pod Blaníkem",
     "country_code": "CZ",
-    "address": null,
+    "address": "náměstí J. Žižky 1, 257 06 Louňovice pod Blaníkem, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-zahrada-lounovice"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 49.6367083,
+      "longitude": 14.8459731
+    },
     "phone": null,
     "url": null
   },
@@ -996,45 +1010,51 @@
   },
   {
     "id": "stage-jablonec-nad-nisou",
-    "name": "Stage",
+    "name": "STAGE klub",
     "city": "Jablonec nad Nisou",
     "country_code": "CZ",
-    "address": null,
+    "address": "Jiráskova 4898/9, 466 01 Jablonec nad Nisou, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-stage"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 725 293 312",
+    "url": "https://www.klubstage.cz/"
   },
   {
     "id": "laritma-as",
-    "name": "LaRitma",
+    "name": "Kulturní centrum LaRitma",
     "city": "Aš",
     "country_code": "CZ",
-    "address": null,
+    "address": "Kostelní 43, 352 01 Aš, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-laritma"
     ],
-    "status": "pending_address_verification",
-    "gps": null,
-    "phone": null,
-    "url": null
+    "status": "contact_and_address_verified",
+    "gps": {
+      "latitude": 50.2261111,
+      "longitude": 12.1866667
+    },
+    "phone": "+420 776 667 410",
+    "url": "https://w.laritma.cz/"
   },
   {
     "id": "kulturni-dum-kolin",
-    "name": "Kulturní dům",
+    "name": "Městský společenský dům v Kolíně",
     "city": "Kolín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Zámecká 109, 280 02 Kolín, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-kolin"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 731 478 419",
+    "url": "https://www.msd-kolin.cz/"
   },
   {
     "id": "lestkov-u-marianskych-lazni-lestkov",
@@ -1066,17 +1086,18 @@
   },
   {
     "id": "kremelka-strakonice",
-    "name": "Křemelka",
+    "name": "Sportovní areál STARZ Křemelka",
     "city": "Strakonice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Na Křemelce, 386 01 Strakonice, Česko",
     "source_ids": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-venue-kremelka"
     ],
-    "status": "pending_address_verification",
+    "status": "contact_and_address_verified",
     "gps": null,
-    "phone": null,
-    "url": null
+    "phone": "+420 602 432 124",
+    "url": "https://www.starz.cz/fotbalova-hriste/hriste-na-kremelce/kontakt/"
   },
   {
     "id": "lampa-plzen",
