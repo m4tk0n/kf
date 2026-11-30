@@ -4,9 +4,10 @@
   "catalog_state": "reconstruction_in_progress",
   "counts": {
     "bands": 238,
-    "events": 71,
+    "events": 83,
     "venues": 65,
-    "sources": 275
+    "sources": 277,
+    "tours": 2
   },
   "open_tasks": [
     {
@@ -266,6 +267,12 @@
       "type": "band_concert_history_and_lineup",
       "status": "doing",
       "description": "Driák: doplněno 13 samostatných koncertů/festivalů 2026 včetně Punkdistrofestu, Krásného Volant festu, koncertu s Totálním nasazením ve Vrchlabí a kompletního 18kapelového Bez Šance Fest XII. Pokračovat dalšími doloženými položkami archivu Driák: Punkové Ukončení Léta 5. 9., Hory Open Air a Mayday fest 22. 8., Porciunkule a Kravín fest 31. 7.–2. 8., Let's Go Party 25. 7., Prasofest 18. 7., Staré Pušky festival a Barvy léta 10.–11. 7., Brněnecfest 4. 7., Punkrock for Ferdinand 20. 6., Punkplugged 12.–13. 6., Tragedis + Punk Floid + Driák 19. 3., Punkáči na sněhu 14. 3. a lednové koncerty. U každé akce ověř celý line-up a deduplikuj kapely a místa; následně rozšiřuj nově nalezené prioritní kapely."
+    },
+    {
+      "id": "TOURS-RECURSIVE-REVIEW-2024-2027",
+      "type": "tour_network_research",
+      "status": "doing",
+      "description": "Prověřit a postupně založit eventy a turné z ověřených oznámení: SPS + The Fialky – God Save The Punk 2024; SPS – Punk & Film Turné 2025 (jarní a podzimní část, ověřit zda jde o jedno nebo dvě turné); SPS + Totální nasazení – POPRVÝ SPOLU TOUR 2024; Vision Days + Driák – Ať je na co vzpomínat Tour (od 27. 11. 2026); Vision Days + Totální nasazení – turné 2027. Zkontrolovat všechny zastávky proti indexu, doplnit chybějící eventy/venues/sources a propojit přes tour.json. Houba, Plexis a NVÚ: zatím nebylo nalezeno dostatečné doložení konkrétního společného turné; pokračovat v archivech a nevyvozovat turné z běžných koncertů."
     }
   ]
 }
