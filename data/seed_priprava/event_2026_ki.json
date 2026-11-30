@@ -1,0 +1,123 @@
+[
+  {
+    "type": "event",
+    "key": "event-kill-the-silence-praha-2026-11-20",
+    "name": "Kill the Silence",
+    "event_type": "concert",
+    "date_from": "2026-11-20",
+    "date_to": "2026-11-20",
+    "time_start": "19:00",
+    "time_end": "22:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "venue_key": "venue-eternia-smichov-praha",
+    "description": "Hardcore/crust koncert s kapelami Infekcja, Ruina, Dezinfekce a Galanti. Původně plánované místo AC254 bylo změněno na Eternii.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": "Nádražní 349/3",
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "historical",
+    "verification_level": "multiple_event_announcements",
+    "bands": [
+      {
+        "band_key": "band-infekcja",
+        "day": "2026-11-20",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-ruina",
+        "day": "2026-11-20",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-dezinfekce",
+        "day": "2026-11-20",
+        "sort_order": 3,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-galanti",
+        "day": "2026-11-20",
+        "sort_order": 4,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-kill-the-silence-2026-czechcore",
+        "lineup": [
+          {
+            "name": "Infekcja",
+            "band_key": "band-infekcja",
+            "day": "2026-11-20",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Ruina",
+            "band_key": "band-ruina",
+            "day": "2026-11-20",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Dezinfekce",
+            "band_key": "band-dezinfekce",
+            "day": "2026-11-20",
+            "sort_order": 3,
+            "participation_status": "listed"
+          },
+          {
+            "name": "Galanti",
+            "band_key": "band-galanti",
+            "day": "2026-11-20",
+            "sort_order": 4,
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-kill-the-silence-2026-czechcore",
+        "role": "event_announcement",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "city",
+          "venue_key",
+          "lineup"
+        ]
+      },
+      {
+        "key": "source-kill-the-silence-2026-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "address",
+          "lineup"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Czechcore a Darkzin shodně uvádějí čtyři kapely a Eternii. Darkzin zaznamenává změnu místa z AC254. Skutečné odehrání není samostatně potvrzeno.",
+    "status": "pending"
+  }
+]
