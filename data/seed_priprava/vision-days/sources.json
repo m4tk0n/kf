@@ -878,5 +878,24 @@
       "venue_history",
       "venue_coordinates"
     ]
+  },
+  {
+    "id": "src-ee-concerts-2024",
+    "name": "E!E – oficiální koncertní kalendář 2024",
+    "url": "https://www.eecka.eu/concerts/?year=2024",
+    "publisher": "E!E",
+    "source_type": "official_band_concert_calendar",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "co_performers",
+      "set_times"
+    ],
+    "limitations": [
+      "Calendar entries with only a town or an abbreviated venue require separate location verification."
+    ]
   }
 ]
