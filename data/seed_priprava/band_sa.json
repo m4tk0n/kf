@@ -62,21 +62,26 @@
         ]
       },
       {
-        "key": "source-vyvrhell-report-2026-02-07",
-        "role": "event_report",
-        "supports": [
-          "city",
-          "country",
-          "genres",
-          "formed",
-          "event_participation"
-        ]
-      },
-      {
         "key": "source-sas-official-website",
         "role": "official_band_website",
         "supports": [
           "website"
+        ]
+      },
+      {
+        "key": "source-sas-den-horniku-report",
+        "role": "event_report",
+        "supports": [
+          "event_status",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-sas-plzenskahudba-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_participation",
+          "concert_history"
         ]
       }
     ],

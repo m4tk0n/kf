@@ -33,7 +33,8 @@
         "time_play": null,
         "participation_status": "performed",
         "sources": [
-          "source-tbn-plzenskahudba-profile"
+          "source-tbn-plzenskahudba-profile",
+          "source-sas-plzenskahudba-archive"
         ]
       },
       {
@@ -72,6 +73,17 @@
           "venue",
           "address",
           "city"
+        ]
+      },
+      {
+        "key": "source-sas-plzenskahudba-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "time_start",
+          "event_status"
         ]
       }
     ],

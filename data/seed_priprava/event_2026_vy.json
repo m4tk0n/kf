@@ -186,7 +186,9 @@
         "time_play": null,
         "participation_status": "announced",
         "sources": [
-          "source-sas-parlac-bandzone-announcement"
+          "source-sas-parlac-bandzone-announcement",
+          "source-tbn-plzenskahudba-profile",
+          "source-sas-plzenskahudba-archive"
         ]
       },
       {
@@ -197,7 +199,8 @@
         "time_play": null,
         "participation_status": "announced",
         "sources": [
-          "source-sas-parlac-bandzone-announcement"
+          "source-sas-parlac-bandzone-announcement",
+          "source-sas-plzenskahudba-archive"
         ]
       },
       {
@@ -230,6 +233,15 @@
     "matched_event_id": null,
     "sources": [
       {
+        "key": "source-parlament-club-goout-profile",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      },
+      {
         "key": "source-sas-parlac-bandzone-announcement",
         "role": "organizer_announcement",
         "supports": [
@@ -242,12 +254,22 @@
         ]
       },
       {
-        "key": "source-parlament-club-goout-profile",
-        "role": "venue_profile",
+        "key": "source-sas-plzenskahudba-archive",
+        "role": "band_concert_archive",
         "supports": [
-          "venue",
-          "address",
-          "city"
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-tbn-plzenskahudba-profile",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue"
         ]
       }
     ],

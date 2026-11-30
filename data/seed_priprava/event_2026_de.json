@@ -46,7 +46,9 @@
         "participation_status": "performed",
         "sources": [
           "source-den-horniku-vikendo-event",
-          "source-sas-bandzone-profile"
+          "source-sas-bandzone-profile",
+          "source-sas-den-horniku-report",
+          "source-sas-plzenskahudba-archive"
         ]
       },
       {
@@ -58,7 +60,8 @@
         "participation_status": "performed",
         "sources": [
           "source-den-horniku-vikendo-event",
-          "source-tbn-plzenskahudba-profile"
+          "source-tbn-plzenskahudba-profile",
+          "source-sas-plzenskahudba-archive"
         ]
       }
     ],
@@ -94,6 +97,21 @@
           "venue",
           "address",
           "city"
+        ]
+      },
+      {
+        "key": "source-sas-den-horniku-report",
+        "role": "performer_event_report",
+        "supports": [
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-sas-plzenskahudba-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "bands",
+          "event_status"
         ]
       }
     ],
