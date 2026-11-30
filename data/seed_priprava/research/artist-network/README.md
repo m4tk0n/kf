@@ -335,3 +335,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Doplněny akce PUNKREAS v Ružomberku a Košicích, DF v Bardejově, ZLOČIN v Popradu a koncertní větev MY O VLKOCH v Bratislavě, Brně, Košicích, Prešově, Banské Bystrici a Olomouci.
 - Doplněn report PUNKGEN pro Chatu Hrešná 11. 9. 2026. Všechny nové akce mají existující kapelní profily a místa; nové band ani venue profily nebylo třeba zakládat.
 - Centrální seed nyní: 2 115 akcí, z toho 374 v roce 2026. Vše pending; produkce beze změny.
+
+
+## SOUKROMEY POZEMEK – druhá desetice a dvě turné (30. 11. 2026)
+- Založen pracovní archiv `bands/soukromey-pozemek/events-2023-2024.json` s přesně 10 samostatnými koncertními uzly: pět zastávek turné 2023 a pět zastávek turné 2024.
+- Založeny dvě nadřazené entity turné: `soukromey-pozemek-zasekly-stroje-tour-2023` (14. 1.–18. 2. 2023) a `soukromey-pozemek-zasekly-stroje-tour-2024` (6. 1.–17. 2. 2024). Každá zastávka zůstává samostatným eventem.
+- Nově založené profily kapel: Zaseklý stroje (Příbram, thrash punk), Stále nič (Praha, punk), Zbytkáč (Plzeň, punk), Stamp Out System (Libořice, punk) a Flaška visočini (Temelín, punk). Každý profil má vlastní zdroj.
+- Nová místa: Bowling Bar Chmelnice (Příbram), Parlament Club (Plzeň), AUTO DA FÉ music pub (Kladno), Habeš Club (Strakonice) a Rockle Klub (České Budějovice). Adresy jsou doplněny pouze tam, kde je podporuje zdroj; Habeš Club zůstává bez adresy.
+- U každé zastávky je zapsán čas začátku a konce, line-up a vazba na tour. Zdrojem koncertních údajů je archiv kapely na Bandzone; adresy míst mají samostatné zdroje.
+- Zastávky jsou zatím pouze v rekurzivním výzkumném archivu. Kontrola centrálního `events.json` a deduplikace zůstávají otevřené; produkce nebyla změněna.
