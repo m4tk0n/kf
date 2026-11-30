@@ -13,7 +13,7 @@
     ],
     "genre": "punk rock",
     "genre_id": null,
-    "description": "Česká punkrocková kapela z Pardubic. Oficiální web používá e-mailový kontakt Milich (milich@volant.cz); zdroje se rozcházejí v roce založení 1995/1996.",
+    "description": "Pardubická česká punkrocková kapela s charakteristickým saxofonem; původními protagonisty byli Pavel Milichovský a Jan Vlasatík. Oficiální archiv eviduje koncerty od roku 2003 a potvrzuje dlouhodobé koncertní vazby s Houbou, Punk Floid, Bez šance a dalšími kapelami.",
     "website": "https://www.volant.cz/",
     "website_domain": "volant.cz",
     "website_verification_status": "verified",
@@ -84,9 +84,20 @@
           "name",
           "festival_participation"
         ]
+      },
+      {
+        "key": "source-volant-concert-archive",
+        "role": "official_played_concert_archive",
+        "supports": [
+          "concert_history",
+          "venues",
+          "co_performers",
+          "performance_times",
+          "2024_events"
+        ]
       }
     ],
-    "notes": "Oficiální web potvrzuje kontakt milich@volant.cz a Facebook odkaz. Mighty Sounds uvádí punkrock, Českou republiku a vznik 1996; Backstagehub uvádí Pardubice a rok 1995. Jako formed je pracovně uložen 1995 s poznámkou o rozporu. Telefon a logo nebyly ověřeny.",
+    "notes": "Oficiální web potvrzuje kontakt milich@volant.cz a Facebook odkaz. Mighty Sounds uvádí punkrock, Českou republiku a vznik 1996; Backstagehub uvádí Pardubice a rok 1995. Jako formed je pracovně uložen 1995 s poznámkou o rozporu. Telefon a logo nebyly ověřeny. Oficiální archiv odehraných koncertů byl nově otevřen a přidán jako zdroj; pro rok 2024 uvádí mimo jiné koncerty s Houbou v Praze, Opavě, Českých Budějovicích, Polici nad Metují a Děčíně. Archiv dále uvádí 19. 4. 2024 Číro fest v Modré Vopici, kde Volant hrál od 19:00. Založení 1995/1996 zůstává rozporné.",
     "status": "pending"
   }
 ]
