@@ -44,7 +44,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - 91 nově doplněných profilů kapel v centrálním katalogu.
 - 70 nových míst doplněných do centrálního katalogu.
 - 22 nových zdrojů doplněných do `sources.json`.
-- Centrální katalog po této vlně: 662 kapel, 667 míst a 695 zdrojů.
+- Aktuální počty pracovních katalogů při kontrole 30. 11. 2026: 762 kapel, 681 míst a 806 zdrojů (počty převzaty přímo z bands.json, venues.json a sources.json).
 - Další archivní ročníky a další úrovně kapelních vazeb zůstávají k průzkumu.
 
 ## Pravidla dalšího průzkumu
