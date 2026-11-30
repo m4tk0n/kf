@@ -2113,7 +2113,7 @@
     "type": "event",
     "key": "event-volant-2026-08-01-kravin-fest",
     "name": "Kravín Fest",
-    "date_from": "2026-08-01",
+    "date_from": "2026-07-31",
     "date_to": "2026-08-01",
     "event_type": "festival",
     "time_start": null,
@@ -2144,6 +2144,13 @@
         "sort_order": 1,
         "participation_status": "listed",
         "time_play": "15:00"
+      },
+      {
+        "band_key": "band-thefialky",
+        "day": "2026-07-31",
+        "sort_order": 2,
+        "participation_status": "performed",
+        "time_play": "21:15"
       }
     ],
     "lineup_completeness": "partial",
@@ -2157,6 +2164,18 @@
             "sort_order": 1,
             "participation_status": "listed",
             "time_play": "15:00"
+          }
+        ]
+      },
+      {
+        "source_key": "source-thefialky-concert-archive-2026",
+        "lineup": [
+          {
+            "band_key": "band-thefialky",
+            "day": "2026-07-31",
+            "sort_order": 1,
+            "participation_status": "performed",
+            "time_play": "21:15"
           }
         ]
       }
@@ -2173,10 +2192,19 @@
           "lineup",
           "performance_times"
         ]
+      },
+      {
+        "key": "source-thefialky-concert-archive-2026",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "The Fialky participation",
+          "performance_date",
+          "performance_time"
+        ]
       }
     ],
     "checked_at": "2026-11-30",
-    "notes": "Oficiální archiv Volantu dokládá zveřejněnou/archivovanou položku. Uvedený čas je čas vystoupení Volantu, nikoli začátek celé akce. Skutečné odehrání není nezávisle potvrzeno.",
+    "notes": "Oficiální archiv Volantu dokládá zveřejněnou/archivovanou položku. Uvedený čas je čas vystoupení Volantu, nikoli začátek celé akce. Skutečné odehrání není nezávisle potvrzeno. Rozsah festivalu opraven na 31. 7.–1. 8.; archiv The Fialky uvádí jejich set 31. 7. ve 21:15.",
     "status": "pending"
   },
   {
