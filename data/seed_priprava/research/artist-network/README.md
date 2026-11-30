@@ -400,3 +400,11 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Interpunkce: doplněny 4 nové uzly – SPOTS na Krenovce 28. 11. 2025, SEKEC SYPEC MAZEC v Boskovicích 29. 5. 2026, 17 let Azylu v Liberci 29. 8. 2026 a Hardcore Night v Kolíně 28. 11. 2026. Starší koncerty PUNKGEN již propojené v katalogu nebyly duplikovány.
 - Line-upy byly rozšířeny o další účinkující a jejich pracovní profily; existující kapely a místa byla znovu použita. Nová místa: Usedlost Krenovka, Prostor Boskovice, Azyl Pivní Bar a BAR Pod Hodinama.
 - Všechny nové uzly zůstávají pending; oznámený program se nepovažuje automaticky za důkaz odehrání. Produkce ani centrální event seed nebyly měněny.
+
+
+## Další rekurze – Riot Chaos, Fogi & S. P., Nátěrová Hmota a The Peacemakers (30. 11. 2026)
+- Přes Antistress a line-upy společných akcí byly dohledány další návaznosti: Riot Chaos a Fogi & S. P. na Pěkně Slanej festu 30. 5.–1. 6. 2025; Riot Chaos na Vinobraní Litoměřice 19. 9. 2026; Nátěrová Hmota na DOUBLE SHOT vol. 1 v České Skalici 21. 3. 2026 a na akci Temča slaví 50! v Litvínově 29. 8. 2026; The Peacemakers na stejné litvínovské akci.
+- Založeny samostatné pracovní archivy `bands/riotchaos/events-2025-2026.json`, `bands/fogi-s-p/events-2025.json`, `bands/naterova-hmota/events-2026.json` a `bands/the-peacemakers/events-2026.json`. Sdílené akce se mezi archivy opakují jako vazby na stejný event ID, nikoli jako duplicitní event entity.
+- U Vinobraní Litoměřice byl oddělen program klubu Baronka od programu Tržnice F. Holzmanna; Riot Chaos má na Baronku doložený slot 20:15. U Pěkně Slanej festu zůstává lineup neúplný, protože pořadatel uvádí jen výběr účinkujících.
+- Přidáno místo Hospoda U Konvalinků v České Skalici s adresou z oficiálního městského kalendáře; existující Plochá dráha Slaný, Baronka Litoměřice a Hudební klub Ponorka Litvínov byly znovu použity.
+- Všechny nové uzly zůstávají pending. Neimportovat do produkce; dále ověřovat skutečné odehrání a pokračovat přes nově nalezené české/slovenské prioritní kapely.
