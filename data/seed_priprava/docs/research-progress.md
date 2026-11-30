@@ -14,8 +14,8 @@
 | Repozitář / větev | `m4tk0n/kf` / `main` |
 | Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
 | Stav právě probíhajícího hledání | **Pozastaveno mezi jednotkami práce; žádný neuložený dotaz není rozepsán.** |
-| Priorita | Dokončit ověření účastí českých a slovenských kapel a profilů účinkujících; následně pokračovat v rekurzi až do hloubky 10 hran. |
-| Další krok | Znovu sestavit a ověřit přímé URL k pramenům ročníků Punk Island 2002–2008; poté pokračovat neúplnými profily účinkujících a jejich doloženými koncertními vazbami. |
+| Priorita | Obnovit do nového katalogu doložené výsledky Punk Island 2002–2008, potom ověřit identitu a původ 99 dříve nalezených účinkujících a rozšiřovat jejich koncertní historii až do hloubky 10 hran. |
+| Další krok | Obnovit nejprve festivalové eventy a zdroje podle historických poznámek; dohledat pouze chybějící přímé URL, neopakovat plošně již provedené hledání. Poté pokračovat ověřením identity/původu 99 účinkujících. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -72,13 +72,13 @@ Následující body pocházejí z předchozího výzkumného checkpointu. Proto�
 
 ### 3.3 Historický stav profilů
 
-Předchozí checkpoint uváděl 133 propojených profilů kapel, z nichž 59 mělo úplný profil. V tehdejším souboru chybělo:
+Předchozí checkpoint uváděl 133 propojených profilů kapel, z nichž 59 mělo úplný profil. Samostatný navazující úkol uváděl 99 nově nalezených účinkujících k ověření identity a původu; tento rozsah je nutné znovu spočítat proti obnovenému katalogu a deduplikovat, nejde o potvrzení 99 nových záznamů v aktuálním katalogu. V tehdejším souboru chybělo:
 - země původu u 46 profilů;
 - žánr u 67 profilů;
 - město u 72 profilů;
 - URL profilu u 70 profilů.
 
-Tato čísla jsou pouze orientační, protože příslušné staré soubory byly odstraněny. Po obnovení katalogu se musí skutečné počty spočítat znovu. Historický další úkol byl: ověřovat identitu, původ, město, žánr a oficiální URL neúplných kapel; následně rozšiřovat jejich koncertní historii.
+Tato čísla jsou pouze orientační, protože příslušné staré soubory byly odstraněny. Po obnovení katalogu se musí skutečné počty spočítat znovu. Historický další úkol byl: ověřovat identitu a původ 99 nově nalezených účinkujících, doplnit město, žánr a oficiální URL neúplných kapel a následně rozšiřovat jejich koncertní historii.
 
 ### 3.4 Místo konání
 
@@ -132,7 +132,7 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 | Stav | `doing` – čeká na první novou ověřovací jednotku po resetu katalogu |
 | Poslední dokončená jednotka v aktuálním čistém katalogu | Zatím žádná |
 | Neuložené výsledky | Žádné |
-| Další konkrétní krok | Znovu dohledat přímé archivní URL pro ročník 2002 (ZÓNA A a dobové materiály), uložit zdroj a ověřené účasti; následně pokračovat chronologicky ročníkem 2003 |
+| Další konkrétní krok | Obnovit z historicky ověřených podkladů eventy a zdroje ročníků 2002–2008; nejdříve doplnit chybějící přímé URL, uložit zdroj a vazby, pak přejít na ověření 99 účinkujících |
 | Omezení | Neopakovat již doložené nálezy bez důvodu; historické poznámky výše používat jako seznam tvrzení k ověření, nikoli jako potvrzená nová data |
 
 ### Právě prohledávám
@@ -140,7 +140,7 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 - **Aktivní dotaz:** žádný – výzkum je mezi jednotkami práce.
 - **Aktivní URL:** žádná.
 - **Poslední otevřený zdroj:** po resetu katalogu zatím žádný znovu neotevřen.
-- **Další dotaz:** Punk Island Dobrohošť 2002 – původní program, účinkující, archiv ZÓNA A, dobové fanziny a přímé archivní kopie.
+- **Další dotaz:** Punk Island Dobrohošť 2002–2008 – rekonstrukce již ověřených eventů a zdrojů; následně identita a původ 99 účinkujících.
 - **Co se hledá:** přímý důkaz každé české/slovenské kapely, datum/den vystoupení, identita kapely a přesné místo konání.
 
 ---
@@ -151,7 +151,7 @@ Tato část je append-only. Každý nový záznam přidej na začátek nebo kone
 
 | Datum | Jednotka / výsledek | Změněné soubory | Commit | Stav / další krok |
 |---|---|---|---|---|
-| 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | `5d635435caee3fa492e980063e526e6f16a960a0` (vytvoření checkpointu) | Obnovit přímé URL a začít ročníkem 2002 |
+| 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | `5d635435caee3fa492e980063e526e6f16a960a0` (vytvoření checkpointu) | Obnovit existující výsledky bez plošného opakování; poté ověřit 99 účinkujících |
 
 ---
 
