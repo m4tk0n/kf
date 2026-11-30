@@ -128,18 +128,22 @@
     "id": "takhle-vole",
     "name": "TAKHLE VOLE",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-podparou-lineup-2025"
+    "genres": [
+      "punk rock"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "sources": [
+      "src-podparou-lineup-2025",
+      "src-takhle-vole-bandzone",
+      "src-mecenas-tour-plzen-2026"
+    ],
+    "verification": "Bandzone and the 2026 profile identify Takhle Vole as a punk-rock band from Kardašova Řečice, formed in 2022.",
     "event_ids": [
       "fest-pod-parou-2025"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Kardašova Řečice",
+    "url": "https://bandzone.cz/takhlevole",
     "phone": null
   },
   {
@@ -10142,19 +10146,23 @@
   {
     "id": "inseminacnistanice",
     "name": "Inseminační stanice",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-brnenecfest-2022-lineup",
       "src-brnenecfest-2024-lineup",
-      "src-brnenecfest-2026-lineup"
+      "src-brnenecfest-2026-lineup",
+      "src-inseminacni-bandzone",
+      "src-inseminacni-festivaly-eu"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "verification": "Bandzone confirms the band is from Brno, formed in 2008, and plays punk; Festivaly.eu lists its concert history including Brněnecfest, Fest Pod Parou, Punkáči deťom and Mayday Fest.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Brno",
+    "url": "https://bandzone.cz/inseminacnistanice",
     "phone": null
   },
   {
@@ -10193,33 +10201,39 @@
   {
     "id": "falesnyobvineni",
     "name": "Falešný obvinění",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-brnenecfest-2023-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "punk-rock"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-brnenecfest-2023-lineup",
+      "src-falesnyobvineni-punkcz"
+    ],
+    "verification": "Punk.cz identifies Falešný Obvinění as a Kladno punk-rock band, founded in 2003, with first concert on 17.12.2004 at bar Barnie.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Kladno",
+    "url": "http://bandzone.cz/fo",
     "phone": null
   },
   {
     "id": "svoloc",
     "name": "Svoloč",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-brnenecfest-2023-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "punk"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-brnenecfest-2023-lineup",
+      "src-svoloc-bandzone"
+    ],
+    "verification": "Bandzone identifies Svoloč as punk / village punk from the Kladensko region; exact city is not stated, so city remains null.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://www.svoloc.cz/",
     "phone": null
   },
   {
@@ -10499,33 +10513,39 @@
   {
     "id": "demophobia",
     "name": "Démophobia",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-podparou-2023-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "folk"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-podparou-2023-lineup",
+      "src-demophobia-plzenskekapely"
+    ],
+    "verification": "PlzeňskéKapely.cz identifies Démophobia as a Plzeň band and classifies its style as folk; profile also documents its releases and videos.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Plzeň",
     "url": null,
     "phone": null
   },
   {
     "id": "paragraf219",
     "name": "Paragraf 219",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-podparou-2023-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "punk"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-podparou-2023-lineup",
+      "src-paragraf219-goout"
+    ],
+    "verification": "GoOut identifies Paragraf 219 as a Prague alko-punk band active since 2004; the official band site documents its history.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://www.paragraf219.com/kapela.php?historie=1",
     "phone": null
   },
   {
@@ -10787,16 +10807,19 @@
   {
     "id": "inkoustpanaboucka",
     "name": "Inkoust Pana Boučka",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-podparou-2024-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "punk rock"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-podparou-2024-lineup",
+      "src-inkoust-sacrastic"
+    ],
+    "verification": "Sacrastic.cz identifies Inkoust pana Boučka as a Mladá Boleslav punk-rock band founded in 1984 and documents its return and releases.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Mladá Boleslav",
     "url": null,
     "phone": null
   },
@@ -10819,49 +10842,64 @@
   {
     "id": "rumbleansamble",
     "name": "Rumble Ansamble",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-podparou-2024-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "punk"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-podparou-2024-lineup",
+      "src-rumbleansamble-bio",
+      "src-rumbleansamble-concerts",
+      "src-pcherske-hudebni-leto-2026"
+    ],
+    "verification": "The official biography documents the band's formation in 2022, its Kladensko roots and punk context; the official concert archive lists dates and locations from 2025.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://www.rumbleansamble.cz/",
     "phone": null
   },
   {
     "id": "upsidedown",
     "name": "Upside Down",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-podparou-2024-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "punk rock"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-podparou-2024-lineup",
+      "src-upsidedown-official"
+    ],
+    "verification": "The official site identifies Upside Down!cz as a Litomyšl punk-rock band active since 2014 and publishes its concert calendar.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Litomyšl",
+    "url": "https://www.upsidedownpunk.cz/",
     "phone": null
   },
   {
     "id": "hejtman",
     "name": "Hejtman",
-    "country_code": null,
-    "genres": [],
-    "sources": [
-      "src-podparou-2024-lineup"
+    "country_code": "CZ",
+    "genres": [
+      "thrash metal",
+      "black metal",
+      "punk",
+      "rock'n'roll"
     ],
-    "verification": "Name confirmed by the cited festival lineup archive; country of origin, city, genres and official profile require separate verification.",
+    "sources": [
+      "src-podparou-2024-lineup",
+      "src-hejtman-rockfest",
+      "src-hejtman-concerts"
+    ],
+    "verification": "Rockfest Kuřim identifies Hejtman as a Prague metal band mixing thrash metal, black metal, punk and rock'n'roll; the official website publishes its 2026 concert calendar.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://www.hejtmanband.com/",
     "phone": null
   },
   {
@@ -11049,6 +11087,121 @@
       "src-podparou-2025-lineup"
     ],
     "verification": "Name and country confirmed by the cited festival lineup archive. City, genres and official profile require separate verification.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "snad",
+    "name": "S.N.A.D.",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-snad-bandzone",
+      "src-pcherske-hudebni-leto-2026"
+    ],
+    "verification": "Bandzone identifies S.N.A.D. as a punk band from Pchery, founded in September 1997; the municipality also lists the band in Pcherské hudební léto 2026.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Pchery",
+    "url": "https://bandzone.cz/snad",
+    "phone": null
+  },
+  {
+    "id": "jakofakt",
+    "name": "Jakofakt?",
+    "country_code": "CZ",
+    "genres": [
+      "folk-punk"
+    ],
+    "sources": [
+      "src-jakofakt-profile",
+      "src-jakofakt-concerts"
+    ],
+    "verification": "The official site identifies Jakofakt? as a folk-punk band from Písek, formed in 2019, and publishes a detailed concert archive for 2024–2026.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Písek",
+    "url": "https://www.jakofaktkapela.cz/",
+    "phone": null
+  },
+  {
+    "id": "nizka-uroven",
+    "name": "Nízká Úroveň",
+    "country_code": "CZ",
+    "genres": [
+      "ska punk",
+      "punk rock"
+    ],
+    "sources": [
+      "src-nizka-uroven-darkzin",
+      "src-nizka-uroven-youtube",
+      "src-punkove-namesti-2026-report"
+    ],
+    "verification": "Darkzin identifies Nízká Úroveň as a Rokycany ska-punk band formed in 2013; the official profile describes its punk-rock sound and concert activity.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Rokycany",
+    "url": "https://bandzone.cz/nizkaurovenrokycany",
+    "phone": null
+  },
+  {
+    "id": "indian-rezervace",
+    "name": "Indiánská Rezervace",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-indian-rezervace-plzenskekapely",
+      "src-punkove-namesti-2026-report"
+    ],
+    "verification": "PlzeňskéKapely.cz identifies Indiánská Rezervace as a punk band from Hrádek u Rokycan; the 2026 Punkové náměstí report confirms its activity and concert lineup.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Hrádek u Rokycan",
+    "url": "http://www.facebook.com/pages/Indi%C3%A1nsk%C3%A1-Rezervace/174887465937599",
+    "phone": null
+  },
+  {
+    "id": "plesnivy-fazole",
+    "name": "Plesnivý Fazole",
+    "country_code": "CZ",
+    "genres": [
+      "punk-rock"
+    ],
+    "sources": [
+      "src-punkove-namesti-2026-report",
+      "src-punkove-namesti-2026-vikendo"
+    ],
+    "verification": "The 2026 Punkové náměstí report identifies Plesnivý Fazole as a Karlovy Vary punk-rock band active since 1998; the event listing confirms its performance in Rokycany.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Karlovy Vary",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "dozivotni-lekce",
+    "name": "Doživotní lekce",
+    "country_code": null,
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-melodka-october-2026"
+    ],
+    "verification": "The official Melodka program identifies Doživotní lekce as a young punk band and lists its 24.10.2026 performance; origin is not stated and remains null.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
