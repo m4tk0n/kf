@@ -122,3 +122,12 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Regatta 69, Mensen, Suffocate a další stejnojmenné kandidáty je nutné dále ověřit proti konkrétnímu festivalovému účinkujícímu; shoda názvu sama o sobě nestačí. U nejednoznačných identit zůstávají pole nevyplněná.
 - Přidány přímé zdrojové záznamy do sources.json; aktualizace zůstávají v pracovním seedu data/seed_priprava/. Žádný import do produkce neproběhl.
 - Další krok: pokračovat zbývajícími profily, zejména nejednoznačnými názvy z let 2002–2008, a následně rozšířit koncertní historii ověřených prioritních CZ/SK kapel do hloubky 10 hran.
+
+## Průběžná kontrola profilu všech účinkujících Punk Island (30. 11. 2026, aktualizace)
+- Kontrola registru proti 12 festivalovým eventům našla 133 unikátních band ID; všech 133 odkazuje na existující profil a všechny vazby na zdroje existují. Nejsou duplicitní band ID ani source ID.
+- U 54 profilů jsou vyplněna všechna čtyři základní pole country_code, genres, city a url. Tento počet vyjadřuje úplnost polí, nikoli automaticky definitivní potvrzení identity každého stejnojmenného účinkujícího.
+- Aktuálně zůstává bez země 61 profilů, bez žánru 72, bez města 78 a bez URL 77. Pole zůstávají prázdná, pokud nalezené zdroje nepotvrzují konkrétní údaj.
+- Opraveny také žánrové záměny: Akela je maďarský power/thrash metal; Imodium český rock/post-grunge; Cadaveres maďarský hardcore/thrash metal; Hétköznapi Csalódások maďarský punk; Suffocate slovenský death metal/grindcore; Regatta 69 americký ska-punk; Sham 69 a Anti-Nowhere League britský punk; Sitňan a Začiatok konca slovenský punk; Vision Days český punk/ska-punk.
+- U Regatta 69, Mensen, Suffocate, Bankrupt a dalších podobně pojmenovaných interpretů se musí zachovat rozdíl mezi doloženou existencí kapely a definitivním spárováním s konkrétním festivalovým účinkujícím. Poznámky u profilů výslovně zachycují případy, kde je identita pravděpodobná, ale nikoli nezávisle potvrzená.
+- Další pokračování: došetřit zbývající profily s prázdnými poli, zejména jména z denních programů 2007 a 2008; následně dohledat oficiální profily, koncertní archivy a navazující CZ/SK koncertní historii ověřených prioritních kapel. Hloubka výzkumu zůstává až 10 hran.
+- Kontrola se týkala pouze pracovních souborů data/seed_priprava/. Produkční databáze ani produkční seed nebyly změněny.
