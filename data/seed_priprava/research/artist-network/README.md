@@ -14,6 +14,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - `bands/davova-psychoza/events-2022.json` – 20 záznamů 35 rokov tour 2022, včetně doložených supportů a festivalových sestav.
 - `bands/davova-psychoza/events-2025.json` – 24 záznamů: 23 zastávek 2025 tour a společná akce Marcel & Davová Psychóza na Subzero.
 - `bands/slobodna-europa/events-2020.json` – koncertní záznam 2020.
+- `bands/slobodna-europa/events-2022.json` – 10 koncertních uzlů z jarního a prosincového Kristove roky Tour 2022; neúplně ověřené venue zůstávají bez katalogové vazby.
 - `bands/slobodna-europa/events-2023.json` – Grape, Topfest a Majestic Music Club 2023.
 - `bands/slobodna-europa/events-2024.json` – 10 koncertních a festivalových záznamů.
 - `bands/slobodna-europa/events-2025.json` – 5 koncertních a festivalových záznamů.
@@ -59,3 +60,15 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - V line-upech se nově objevují kandidáti Zatmenie Mysle, Punkreas, Ctib a Johnny Násilník. U Johnny Násilník je nutné samostatně ověřit identitu; Bandzone uvádí, že kapela nemá profil.
 - Záznamy z Koperu, Postojny, Rijeky, Puly a Novi Marofu jsou zahraniční koncerty slovenské prioritní kapely, proto zůstávají v rozsahu. U TBA v Koperu se nesmí vytvářet konkrétní venue.
 - Další pokračování: otevřít položky archivu od 24. 1. 2020, ověřit jejich detaily, deduplikovat proti stávajícím akcím a následně rozšířit koncertní historii nových prioritních CZ/SK kapel. Hloubka celé sítě zůstává maximálně 10 hran od výchozích kapel.
+
+
+## Pokračování výzkumu – Slobodná Európa 2022 (30. 11. 2026)
+- Doplněna samostatná větev `bands/slobodna-europa/events-2022.json` s 10 koncertními uzly z jarního a prosincového Kristove roky Tour 2022.
+- Jarní část: Zvolen 1. 4., Košice 2. 4., Vrútky 22. 4., Nitra 23. 4., Brno 28. 4., Praha 29. 4., Trenčín 7. 5. a Bratislava 13. 5. 2022.
+- Prosincová část: Piešťany 2. 12. a Trnava 3. 12. 2022. U trnavského koncertu oficiální detail místa potvrzuje také čas 20:00 a sál Malý Berlín – Hlavná sála.
+- Zaznamenáni výslovně uvedení hosté: Catastrofy (Brno, Praha) a Bez ladu a skladu (Bratislava). Neúplné sestavy nebyly domýšleny.
+- Bratislavský koncert byl přesunut z původně avizovaného 6. 5. na 13. 5.; do sítě je vložen pouze platný aktualizovaný termín.
+- Doplněny 3 zdroje do `sources.json` a 10 event vazeb do profilu `slobodna-europa` v `bands.json`.
+- Některá místa (Dom kultúry ŽSR, Frankie Rock Club, Piano Club a Žiwell) zatím nemají bezpečně potvrzené katalogové ID; vazby zůstávají prázdné a čekají na ověření. Nejsou vytvářeny odhadem.
+- Stav nových záznamů zůstává `pending`; část termínů je doložena oznámením turné, nikoli samostatným potvrzením skutečného odehrání.
+- Další úloha: dohledat detailní potvrzení zbývajících zastávek, ověřit čtyři nepropojená místa a rozšířit line-upy tam, kde existují další doložené účinkující.
