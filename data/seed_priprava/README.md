@@ -130,3 +130,12 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 - Doplněno pět nových centrálních akcí: Zatrest Fest, Sitňan na Werandě, Sitňan v Mariatchi, Punkreas / Odpad / Sistem Error a Cestujúci Punk Island vol. 2. U tří dříve evidovaných akcí (Hřebejkárna, Bučovice, MACHI 50) byly doplněny další zdroje a časy.
 - Přidán profil PANKHART (SK, punk rock, Šurany) s ověřením z rozhovoru Angelusfest.
 - Aktuální centrální počty: **2 120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné**. Vše pending; SQL seed nebyl regenerován a produkce nebyla změněna.
+
+
+## Rekurzivní doplnění přes The Fialky – 30. 11. 2026
+
+- Z oficiálního archivu The Fialky a souvisejících profilových zdrojů byly rozpracovány dva již evidované koncertní uzly: Summer Punk Party ve Volyni (15. 8. 2026) a Starák Fest v Říčanech u Prahy (14. 8. 2026).
+- Doplněno 14 nových profilů: H2O, Rat Boy, Krav Boca, Mad Rabbits, Hopes, ravebombs, Skyline, Skarface, Elektrïck Mann, United Flavour, MoveBreakers, Discoballs, Krang a The Shifty Grifts.
+- U osmi již existujících profilů (The Drowns, Rabies, Bez Šance, Znouzectnost, Fail Together, Zputnik, !V.V.Ú. a Kohout Plaší Smrt) byly doplněny zpětné vazby na odpovídající akci.
+- Zahraniční účinkující jsou evidováni pouze jako účastníci českých akcí; jejich samostatná koncertní historie se nerozšiřuje. U českých prioritních kapel bude následovat další rekurze.
+- Katalogy po zápisu: 2120 akcí, 882 kapel, 693 míst, 948 zdrojů a 22 turné. Vše pending; produkční databáze, centrální event katalog i instalační SQL nebyly touto dávkou změněny.
