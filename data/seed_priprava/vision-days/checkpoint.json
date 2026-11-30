@@ -76,7 +76,8 @@
     "2026-11-30: doplněny profily DIKTÄT (Poprad, Slovensko; d-beat/crust/punk), NÄ (Banská Bystrica; raw punk/hardcore) a Nazi Tampons (Košice; garage/snotty punk). DIKTÄT ověřen přes rozhovor a novinku Punkgen, NÄ přes Bandcamp, Nazi Tampons přes Bandcamp, Bandzone a labelový zdroj. Vše pending.",
     "2026-11-30: doplněny a ověřeny profily Zeměžluč (oficiální web zemezluc.cz), JUST WÄR (Praha/Žižkov), Censorshit (Ostrov nad Ohří, hardcore) a Degradace (Ostrava, punk rock'n'roll). Přidány oficiální/primární profily a zdroje, vše pending.",
     "2026-11-30: historický archiv Houba – z oficiálních samostatných stránek koncertů přeneseno 15 ověřených koncertů z ledna až března 2000 do centrálního events.json. U každého doplněno datum, město, dobový název místa, kompletní zveřejněná sestava, přímá URL a samostatný source record. Pro dosud neevidované historické lokace vytvořeny samostatné pending venue záznamy bez domýšlení adres; existující Klub 007 a Žlutý pes znovupoužity. Obousměrné event_ids doplněny pro Houba, N.V.Ú. a Zeměžluč.",
-    "2026-11-30: historický archiv Punk Floid – z oficiálních ročních archivů přeneseno 14 koncertů z roku 2001 a 39 koncertů z roku 2002. U každé akce doplněno datum, dostupné město a název místa, Punk Floid jako účinkující a další výslovně uvedené kapely; neúplné sestavy označeny partial_official_archive_listing. Přidány zdroje pro oba roční archivy, historické venue záznamy pouze tam, kde archiv uvádí konkrétní místo. Obousměrné event_ids doplněny pro všechny již existující profily kapel."
+    "2026-11-30: historický archiv Punk Floid – z oficiálních ročních archivů přeneseno 14 koncertů z roku 2001 a 39 koncertů z roku 2002. U každé akce doplněno datum, dostupné město a název místa, Punk Floid jako účinkující a další výslovně uvedené kapely; neúplné sestavy označeny partial_official_archive_listing. Přidány zdroje pro oba roční archivy, historické venue záznamy pouze tam, kde archiv uvádí konkrétní místo. Obousměrné event_ids doplněny pro všechny již existující profily kapel.",
+    "2026-11-30: Punk Floid – z oficiálních archivů doplněno 31 koncertů roku 2003 a 34 koncertů roku 2004. Zachována neúplnost lineupů tam, kde archiv uvádí jen část sestavy; multi-day festival 26.–27.7.2003 zapsán jako vícedenní akce. Přidány roční source records a historická venue pouze pro výslovně uvedená místa; doplněny obousměrné vazby pro existující profily kapel."
   ],
   "counts": {
     "events_2026": 57,
@@ -105,9 +106,11 @@
     "historical_events_2000": 15,
     "historical_venues_2000": 12,
     "historical_events_2001_2002": 53,
-    "historical_venues_2001_2002": 31
+    "historical_venues_2001_2002": 31,
+    "historical_events_2003_2004": 69,
+    "historical_venues_2003_2004": 27
   },
-  "current_position": "Pokračovat bez přerušení v historických koncertech. Punk Floid: vytěžit roky 2003, 2004 a 2005 (oficiální archiv), potom roky 2006–2013. Houba: pokračovat z 2000 přes 2001–2005, roční archivy obsahují desítky dalších koncertů a jednotlivé event pages s lineupy. Paralelně hledat primární archivy E!E, Totální nasazení, N.V.Ú., Visací zámek, Plexis, SPS, Volant a Zeměžluč. Vše deduplikovat, neověřené venue adresy nevyplňovat a doplňovat obousměrné vazby.",
+  "current_position": "Pokračovat bez pauzy: Punk Floid 2005 a následně 2006–2013; pak Houba 2000–2005 a další primární koncertní archivy CZ/SK kapel. Po každé roční dávce kontrolovat duplicity, event_ids a zdroje.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
