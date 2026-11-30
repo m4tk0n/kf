@@ -190,7 +190,7 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": 2010,
+    "formed": null,
     "members": [
       {
         "name": "Petr „Sydney“ Matěj",
@@ -287,9 +287,29 @@
           "concert_history",
           "collaborating_bands"
         ]
+      },
+      {
+        "key": "source-starepusky-csmusic",
+        "role": "band_biography",
+        "supports": [
+          "name",
+          "genre",
+          "formed",
+          "band_history"
+        ]
+      },
+      {
+        "key": "source-starepusky-mightysounds",
+        "role": "band_biography",
+        "supports": [
+          "name",
+          "genre",
+          "formed",
+          "band_history"
+        ]
       }
     ],
-    "notes": "Oficiální web a Bandzone uvádějí severomoravský původ; Bandzone profil zobrazuje Ostravu. Samostatný sólový projekt Petra Matěje je veden odděleně jako Stará Puška. Historie kapely výslovně odkazuje na Degradaci, Proti směru a Naarden.",
+    "notes": "Datum vzniku není rozhodnuto: oficiální web uvádí, že historie kapely sahá na konec roku 2010; Bandzone zmiňuje ústní zmínku kolem roku 2005 a vznik materiálu na přelomu 2009/10; CS MUSIC a Mighty Sounds uvádějí rok 2005. Všechny varianty jsou zachovány jako rozpor. Bandzone profil zobrazuje Ostravu. Samostatný sólový projekt Petra Matěje je veden odděleně jako Stará Puška. Historie kapely výslovně odkazuje na Degradaci, Proti směru a Naarden.",
     "status": "pending"
   },
   {
