@@ -2,18 +2,18 @@
   {
     "type": "band",
     "key": "band-blankout",
-    "name": "blank out",
+    "name": "Blank Out",
     "name_normalized": "blankout",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Kolín",
     "city_id": null,
     "genres": [
-      "punk rock"
+      "punk"
     ],
-    "genre": "punk rock",
+    "genre": "punk",
     "genre_id": null,
-    "description": null,
+    "description": "Česká punková kapela z Kolína, aktivní od roku 2011. Pořádá také kolínský Garage Fest; v roce 2025 se festival vrátil ke garážovým undergroundovým začátkům.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -34,7 +34,7 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 2011,
     "members": [],
     "classification": "priority_cz_sk_punk",
     "confidence": 0.88,
@@ -51,8 +51,29 @@
           "genre",
           "event_participation"
         ]
+      },
+      {
+        "key": "source-blankout-darkzin",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre",
+          "activity"
+        ]
+      },
+      {
+        "key": "source-blankout-garagefest-report",
+        "role": "band_history_and_festival_organizer",
+        "supports": [
+          "Garage Fest",
+          "Kolín",
+          "underground_origins"
+        ]
       }
     ],
-    "notes": "Minimální profil založený na údajích uvedených v detailu koncertu Vision Days na Bandzone. Samostatný profil a další koncertní historie čekají na ověření."
+    "notes": "Darkzin uvádí českou kapelu z Kolína, aktivní od roku 2011, žánr punk. Kolínský deník popisuje Garage Fest pořádaný kapelou Blank Out a návrat ke koncertům ve skutečných garážích v září 2025. Konkrétní osobní členové a oficiální web nebyli v tomto průchodu ověřeni."
   }
 ]
