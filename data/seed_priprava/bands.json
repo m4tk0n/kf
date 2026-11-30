@@ -6283,15 +6283,18 @@
     "id": "born2drill",
     "name": "BORN2DRILL",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-punkgen-2026-archive"
+    "genres": [
+      "raw punk"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "sources": [
+      "src-punkgen-2026-archive",
+      "src-born2drill-bandzone-event"
+    ],
+    "verification": "Bandzone concert profile identifies Born2Drill as a Prague raw-punk band; interview and festival archive confirm its recent activity.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Praha",
     "url": null,
     "phone": null
   },
@@ -11204,19 +11207,360 @@
   {
     "id": "dozivotni-lekce",
     "name": "Doživotní lekce",
-    "country_code": null,
+    "country_code": "CZ",
+    "genres": [
+      "punk-rock'n'roll"
+    ],
+    "sources": [
+      "src-melodka-october-2026",
+      "src-dozivotni-lekce-bandzone"
+    ],
+    "verification": "Bandzone identifies Doživotní Lekce as a punk-rock'n'roll band from Horní Loděnice, Olomoucký kraj; its profile documents members and releases.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Horní Loděnice",
+    "url": "https://bandzone.cz/dozivotnilekce",
+    "phone": null
+  },
+  {
+    "id": "pivni-perut-111",
+    "name": "111. Pivní peruť",
+    "country_code": "CZ",
+    "genres": [
+      "punk rock"
+    ],
+    "sources": [
+      "src-111-pivni-perut-bandzone",
+      "src-klub007-program-2026"
+    ],
+    "verification": "Bandzone identifies the Prague punk-rock band, formed in 1990 and reactivated in 2023; its return concert was in 2024 and the 2026 007 program confirms current activity.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://bandzone.cz/111pivniperut",
+    "phone": null
+  },
+  {
+    "id": "primitiv-plebs",
+    "name": "Primitiv Plebs",
+    "country_code": "CZ",
     "genres": [
       "punk"
     ],
     "sources": [
-      "src-melodka-october-2026"
+      "src-primitiv-plebs-bandzone",
+      "src-klub007-program-2026"
     ],
-    "verification": "The official Melodka program identifies Doživotní lekce as a young punk band and lists its 24.10.2026 performance; origin is not stated and remains null.",
+    "verification": "Bandzone identifies Primitiv Plebs as a punk band from Ledeč nad Sázavou; the 007 program lists it with Nízká Úroveň in November 2026.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Ledeč nad Sázavou",
+    "url": "https://bandzone.cz/primitivplebs",
+    "phone": null
+  },
+  {
+    "id": "sightless-era",
+    "name": "Sightless Era",
+    "country_code": "CZ",
+    "genres": [
+      "metalcore",
+      "djent"
+    ],
+    "sources": [
+      "src-sightless-era-darkzin",
+      "src-sightless-era-linktree",
+      "src-klub007-program-2026"
+    ],
+    "verification": "Darkzin and the band's official link hub identify Sightless Era as a Třebíč metalcore/djent band; the official 007 program lists its December 2026 concert.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Třebíč",
+    "url": "https://linktr.ee/sightlessera",
+    "phone": null
+  },
+  {
+    "id": "sunblind",
+    "name": "Sunblind",
+    "country_code": "CZ",
+    "genres": [
+      "nu metal",
+      "hardcore"
+    ],
+    "sources": [
+      "src-sunblind-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies Sunblind as a Prague nu-metal/hardcore band and lists its December 2026 concert.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "all-blessed-kills",
+    "name": "All Blessed Kills",
+    "country_code": "CZ",
+    "genres": [
+      "death metal",
+      "metalcore"
+    ],
+    "sources": [
+      "src-all-blessed-kills-007",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies All Blessed Kills as a Czech death/metalcore band and links its Linktree; exact home city is not stated.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://linktr.ee/allblessedkills",
+    "phone": null
+  },
+  {
+    "id": "louty",
+    "name": "Louty",
+    "country_code": "CZ",
+    "genres": [
+      "skate punk",
+      "punk rock"
+    ],
+    "sources": [
+      "src-louty-bandcamp",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The band's official Bandcamp identifies Louty as a melodic punk-rock band from Roudnice nad Labem, active since 2012, and publishes concert dates.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Roudnice nad Labem",
+    "url": "https://louty.bandcamp.com/",
+    "phone": null
+  },
+  {
+    "id": "voh",
+    "name": "V.O.H.",
+    "country_code": "CZ",
+    "genres": [
+      "punk",
+      "hardcore",
+      "metal",
+      "crust"
+    ],
+    "sources": [
+      "src-voh-bandzone",
+      "src-klub007-program-2026"
+    ],
+    "verification": "Bandzone identifies V.O.H. (Victims Of Hate) as a Prague band active since 2001, combining punk, hardcore, metal and crust.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://bandzone.cz/voh",
+    "phone": null
+  },
+  {
+    "id": "prisun-povolen",
+    "name": "Přísun Povolen",
+    "country_code": "CZ",
+    "genres": [
+      "punk rock"
+    ],
+    "sources": [
+      "src-prisun-povolen-bandzone",
+      "src-klub007-program-2026"
+    ],
+    "verification": "Bandzone identifies Přísun Povolen as a Prague punk-rock band; the profile documents its releases and 2026 concert activity.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://bandzone.cz/prisunpovolen",
+    "phone": null
+  },
+  {
+    "id": "the-onion-rings",
+    "name": "The Onion Rings",
+    "country_code": "CZ",
+    "genres": [
+      "punk rock",
+      "pop punk"
+    ],
+    "sources": [
+      "src-onionrings-bandzone",
+      "src-onionrings-czechblade",
+      "src-klub007-program-2026"
+    ],
+    "verification": "Bandzone and Czech Blade identify The Onion Rings as a Prague punk-rock band with trumpet, formed around 2021–2022; the 2026 007 concert listing confirms activity.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://bandzone.cz/theonionrings",
+    "phone": null
+  },
+  {
+    "id": "kt-bandits",
+    "name": "KT Bandits",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-kt-bandits-plzenskekapely",
+      "src-born2drill-bandzone-event"
+    ],
+    "verification": "Plzeňská hudba identifies KT Bandits as a punk band from Klatovy and documents concerts from 2023 onward; the November 2026 Chrudim lineup confirms current activity.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Klatovy",
+    "url": "https://www.facebook.com/ktbandits",
+    "phone": null
+  },
+  {
+    "id": "springless",
+    "name": "Springless",
+    "country_code": "CZ",
+    "genres": [
+      "punk rock",
+      "skate punk"
+    ],
+    "sources": [
+      "src-springless-bandcamp",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The band's Bandcamp identifies Springless as a Prague punk-rock band; the official 007 program lists it as support for The Overjoyed.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://springless.bandcamp.com/album/springless",
+    "phone": null
+  },
+  {
+    "id": "scheissburg",
+    "name": "Scheissburg",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore punk",
+      "psych rock"
+    ],
+    "sources": [
+      "src-scheissburg-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies Scheissburg as a Czech hardcore-punk/psych-rock band and links its Bandcamp; exact home city is not stated.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://scheissburg.bandcamp.com/album/c-m-n-b",
+    "phone": null
+  },
+  {
+    "id": "dafy-and-the-rafters",
+    "name": "Dafy & The Rafters",
+    "country_code": "SK",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-dafy-rafters-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program explicitly identifies Dafy & The Rafters as a Slovak punk band; exact home city is not stated.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
     "city": null,
     "url": null,
+    "phone": null
+  },
+  {
+    "id": "fan-club-us",
+    "name": "Fan Club",
+    "country_code": "US",
+    "genres": [
+      "hardcore punk",
+      "psych rock"
+    ],
+    "sources": [
+      "src-fan-club-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies Fan Club as a US hardcore-punk/psych-rock band and links its Bandcamp; it performed with Czech band Scheissburg in Prague in November 2026.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": "https://officialfanclubfanclub.bandcamp.com/album/stimulation",
+    "phone": null
+  },
+  {
+    "id": "mess-mx",
+    "name": "MESS",
+    "country_code": "MX",
+    "genres": [
+      "punk",
+      "oi!"
+    ],
+    "sources": [
+      "src-mess-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies MESS as a Mexican punk/Oi! band from Guadalajara; its Prague appearance was paired with Czech band The Volume.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Guadalajara",
+    "url": "https://www.facebook.com/MESStheterribles/",
+    "phone": null
+  },
+  {
+    "id": "sikm-us",
+    "name": "SIKM",
+    "country_code": "US",
+    "genres": [
+      "hardcore punk",
+      "street punk",
+      "oi!"
+    ],
+    "sources": [
+      "src-sikm-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies SIKM as a US hardcore-punk/Oi! band from Atlanta; its Prague appearance was paired with Czech band VOLE.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Atlanta",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "the-overjoyed",
+    "name": "The Overjoyed",
+    "country_code": "GR",
+    "genres": [
+      "punk rock",
+      "power pop"
+    ],
+    "sources": [
+      "src-overjoyed-007-program",
+      "src-klub007-program-2026"
+    ],
+    "verification": "The official 007 program identifies The Overjoyed as an Athens punk-rock/power-pop band and lists Springless from Prague as support.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Athens",
+    "url": "https://theoverjoyed.bandcamp.com/",
     "phone": null
   }
 ]
