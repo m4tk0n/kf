@@ -47,6 +47,24 @@ async function renderCalendar() {
     // Ignoruj výsledek staršího načítání, pokud uživatel mezitím přepnul režim.
     if (renderingRacesMode !== isRacesMode) return;
 
+    // Každá akce dostane jednu pevnou řadu pro celé své trvání.
+    // Řadu lze znovu použít až po skončení předchozí akce.
+    const raceLineLanes = new Map();
+    if (renderingRacesMode) {
+        const laneEnds = [];
+        raceEvents
+            .filter(event => event.typ !== 'zavod')
+            .slice()
+            .sort((a, b) => (a.datum_od || '').localeCompare(b.datum_od || '') || (a.datum_do || a.datum_od || '').localeCompare(b.datum_do || b.datum_od || '') || (a.nazev || '').localeCompare(b.nazev || ''))
+            .forEach(event => {
+                const eventEnd = event.datum_do || event.datum_od;
+                let lane = laneEnds.findIndex(endDate => endDate < event.datum_od);
+                if (lane === -1) lane = laneEnds.length;
+                laneEnds[lane] = eventEnd;
+                raceLineLanes.set(event, lane);
+            });
+    }
+
     let iteratorDate = new Date(startDate);
 
     for (let i = 0; i < 42; i++) {
@@ -130,7 +148,8 @@ async function renderCalendar() {
                 .forEach(event => {
                     const line = document.createElement('span');
                     line.className = 'race-event-line';
-                    line.style.backgroundColor = event.barva || (event.typ === 'zavod' ? '#28a745' : event.typ === 'medaile' ? '#d6a400' : '#4090ff');
+                    line.style.setProperty('--race-line-lane', raceLineLanes.get(event) ?? 0);
+                    line.style.backgroundColor = event.barva || (event.typ === 'medaile' ? '#d6a400' : '#4090ff');
                     line.classList.toggle('is-start', (event.datum_od || '') === dateStr);
                     line.classList.toggle('is-end', (event.datum_do || event.datum_od || '') === dateStr);
                     line.title = event.nazev || 'Akce';
