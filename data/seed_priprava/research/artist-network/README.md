@@ -473,3 +473,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - U The Dropp bylo dohledáno dalších pět koncertů až do 5. 11. 2026, včetně účinkujících Libido Challenge, Object, Something Like, Looks Like Hell, Don Gatto, Infarkt, Zvýšený riziko, Bellatrix, DDuckies, Inner Perception a Post omnes.
 - Doplněno 16 profilů a 3 místa. Zahraniční kapely Layback, Silica, Repressed a Wrecked Culture jsou zařazeny pouze kvůli doloženým českým koncertům.
 - Hloubka větve od The Fialky dosahuje 7 hran. Další rekurze bude pokračovat přes nově nalezené české účinkující; u jmen bez nezávislého profilu zůstávají metadata prázdná.
+
+
+## Rekurzivní větev Infarkt – hloubka 8 (30. 11. 2026)
+- Z větve The Dropp → Infarkt byly dohledány a uloženy tři další koncertní uzly z let 2025–2026. Sdílený koncert 31. 10. 2026 se neopakuje.
+- Ověřeny profily Libido Challenge (Blatná), Object (Kraslice), Something Like (Tachov), Looks Like Hell (Plzeň), Don Gatto (Szekszárd, HU), Infarkt (Plzeň), Zvýšený riziko (Klatovy), Bellatrix (Blovice), Inner Perception (Praha) a Post omnes (Praha).
+- Přidány profily Diverze a Bohužel; u nich zůstává původ a žánr nevyplněn. Přidáno místo Letní scéna v Hlohové.
+- Hloubka větve od The Fialky dosahuje 8 hran. Další rekurze bude pokračovat přes Zvýšený riziko a Something Like, jejichž archivy obsahují další společné koncerty a nové kapely.
