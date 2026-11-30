@@ -4197,7 +4197,8 @@
       "src-punkaci-2024-goout",
       "src-znouzectnost-bandzone-archive",
       "src-znouzectnost-regional-profile",
-      "src-fialky-summer-punk-party-2026"
+      "src-fialky-summer-punk-party-2026",
+      "src-infarkt-plzen-hudba-profile"
     ],
     "verification": "regional_band_profile",
     "event_ids": [
@@ -18638,7 +18639,8 @@
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-driak-event-zelesa"
+      "src-driak-event-zelesa",
+      "src-infarkt-plzen-hudba-profile"
     ],
     "verification": "name_confirmed_in_event_lineup_only",
     "event_ids": [
@@ -18656,7 +18658,8 @@
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-driak-event-zelesa"
+      "src-driak-event-zelesa",
+      "src-infarkt-plzen-hudba-profile"
     ],
     "verification": "name_confirmed_in_event_lineup_only",
     "event_ids": [
@@ -21766,140 +21769,202 @@
   {
     "id": "libido-challenge",
     "name": "Libido Challenge",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-libido-challenge-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Blatná",
+    "url": "http://bandzone.cz/libidochallenge",
     "phone": null
   },
   {
     "id": "object",
     "name": "Object",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "metal"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-object-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Kraslice",
+    "url": "http://www.objectband.cz",
     "phone": null
   },
   {
     "id": "something-like",
     "name": "Something Like",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-something-like-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Tachov",
+    "url": "http://bandzone.cz/somethinglike",
     "phone": null
   },
   {
     "id": "looks-like-hell",
     "name": "Looks Like Hell",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "metal"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-looks-like-hell-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Plzeň",
+    "url": "https://www.facebook.com/profile.php?id=61584504942004",
     "phone": null
   },
   {
     "id": "don-gatto",
     "name": "Don Gatto",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "hardcore"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-don-gatto-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Szekszárd",
+    "url": "http://www.dongatto.com",
     "phone": null
   },
   {
     "id": "infarkt",
     "name": "Infarkt",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-infarkt-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Plzeň",
     "url": null,
     "phone": null
   },
   {
     "id": "zvyseny-riziko",
     "name": "Zvýšený riziko",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-zvyseny-riziko-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Klatovy",
+    "url": "https://bandzone.cz/zvysenyriziko",
     "phone": null
   },
   {
     "id": "bellatrix",
     "name": "Bellatrix",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "power metal"
+    ],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-the-dropp-plzen-hudba-profile",
+      "src-bellatrix-plzen-hudba-profile"
     ],
     "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Blovice",
     "url": null,
     "phone": null
   },
   {
     "id": "inner-perception",
     "name": "Inner Perception",
+    "country_code": "CZ",
+    "genres": [
+      "post hardcore"
+    ],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile",
+      "src-inner-perception-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://inner-perception.com",
+    "phone": null
+  },
+  {
+    "id": "post-omnes",
+    "name": "Post omnes",
+    "country_code": "CZ",
+    "genres": [
+      "hardcore"
+    ],
+    "sources": [
+      "src-the-dropp-plzen-hudba-profile",
+      "src-post-omnes-plzen-hudba-profile"
+    ],
+    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Praha",
+    "url": "https://bandzone.cz/_122388",
+    "phone": null
+  },
+  {
+    "id": "diverze",
+    "name": "Diverze",
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-infarkt-plzen-hudba-profile"
     ],
-    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "verification": "Jméno je doloženo v koncertním archivu kapely Infarkt; další profilové údaje zatím nejsou ověřeny.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
@@ -21908,14 +21973,14 @@
     "phone": null
   },
   {
-    "id": "post-omnes",
-    "name": "Post omnes",
+    "id": "bohuzel",
+    "name": "Bohužel",
     "country_code": null,
     "genres": [],
     "sources": [
-      "src-the-dropp-plzen-hudba-profile"
+      "src-infarkt-plzen-hudba-profile"
     ],
-    "verification": "Name confirmed in the published 2026 concert line-up of The Dropp; origin, genre and other profile details remain unverified.",
+    "verification": "Jméno je doloženo v koncertním archivu kapely Infarkt; další profilové údaje zatím nejsou ověřeny.",
     "event_ids": [],
     "tour_ids": [],
     "status": "pending",
