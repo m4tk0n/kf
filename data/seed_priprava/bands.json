@@ -3202,17 +3202,18 @@
       "punk"
     ],
     "sources": [
-      "src-punkaci-2024-goout"
+      "src-punkaci-2024-goout",
+      "src-nekultura-bandzone-profile"
     ],
-    "verification": "country_of_origin_labelled_by_event_listing",
+    "verification": "Bandzone profile identifies Nekultura as a punk band from Hlohovec, Slovakia.",
     "event_ids": [
       "punkaci-detom-2025",
       "punkaci-detom-2024"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Hlohovec",
+    "url": "https://bandzone.cz/nekultura",
     "phone": null
   },
   {
@@ -3630,12 +3631,14 @@
     "name": "ŠVINDL",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk rock"
     ],
     "sources": [
-      "src-punkaci-program-2025"
+      "src-punkaci-program-2025",
+      "src-svindl-official",
+      "src-svindl-bandzone-profile"
     ],
-    "verification": "country_code_labelled_in_official_program_or_concert_archive",
+    "verification": "Official website and Bandzone identify Švindl as a Litoměřice punk-rock band, active since 2008.",
     "event_ids": [
       "punkaci-detom-2025",
       "totalni-nasazeni-2025-08-01-chvalkov-u-kamenice-nad-lipou",
@@ -3643,8 +3646,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Litoměřice",
+    "url": "https://svindl.cz/",
     "phone": null
   },
   {
@@ -3902,9 +3905,10 @@
     "sources": [
       "src-punkaci-program-2025",
       "src-dukla-vozovna-cesky-rozhlas",
-      "src-dukla-vozovna-klub-na-rampe"
+      "src-dukla-vozovna-klub-na-rampe",
+      "src-dukla-vozovna-official"
     ],
-    "verification": "Český rozhlas identifies Dukla Vozovna among legendary Pardubice bands; a venue profile documents its formation and early Pardubice activity.",
+    "verification": "Official band website and Bandzone identify the band; Bandzone and Czech Radio confirm Pardubice.",
     "event_ids": [
       "punkaci-detom-2025",
       "sps-2020-08-21-slany",
@@ -3919,7 +3923,7 @@
     "tour_ids": [],
     "status": "pending",
     "city": "Pardubice",
-    "url": null,
+    "url": "https://duklavozovna.cz/",
     "phone": null
   },
   {
