@@ -11,6 +11,10 @@ const raceColor = document.getElementById('race-color');
 const raceColorTrigger = document.getElementById('race-color-trigger');
 const raceColorModal = document.getElementById('race-color-modal');
 const raceCity = document.getElementById('race-city');
+const raceModalTitle = document.getElementById('race-modal-title');
+const raceDeleteBtn = document.getElementById('race-delete-btn');
+const raceCompleteBtn = document.getElementById('race-complete-btn');
+let editingRaceId = null;
 
 function updateRaceColorState() {
     if (!raceType || !raceColor) return;
@@ -48,6 +52,10 @@ function updateRaceDateTo() {
 }
 
 function closeRaceModal() {
+    editingRaceId = null;
+    raceModalTitle.textContent = 'Nová akce';
+    raceDeleteBtn?.classList.add('hidden');
+    raceCompleteBtn?.classList.add('hidden');
     raceModal?.classList.add('hidden');
     raceColorModal?.classList.add('hidden');
     raceForm?.reset();
@@ -56,11 +64,36 @@ function closeRaceModal() {
 
 window.openRaceForm = dateStr => {
     if (!isRacesMode || !isEditMode || !raceModal || !raceForm) return;
+    editingRaceId = null;
+    raceModalTitle.textContent = 'Nová akce';
+    raceDeleteBtn?.classList.add('hidden');
+    raceCompleteBtn?.classList.add('hidden');
     raceForm.reset();
     raceDateFrom.value = dateStr;
     raceDateTo.value = '';
     if (raceError) raceError.textContent = '';
     updateRaceDateTo();
+    raceModal.classList.remove('hidden');
+};
+
+window.openRaceDetails = event => {
+    if (!isRacesMode || !raceModal || !raceForm) return;
+    editingRaceId = Number(event.id);
+    raceForm.reset();
+    raceType.value = event.typ || 'zavod';
+    raceDateFrom.value = event.datum_od || '';
+    raceDateTo.value = event.datum_do || '';
+    document.getElementById('race-name').value = event.nazev || '';
+    document.getElementById('race-description').value = event.popis || '';
+    raceCity.value = event.mesto || '';
+    raceColor.value = event.barva || '#4090ff';
+    if (raceError) raceError.textContent = '';
+    updateRaceDateTo();
+    if (raceType.value !== 'zavod') raceDateTo.value = event.datum_do || '';
+    raceModalTitle.textContent = 'Detail akce';
+    raceDeleteBtn?.classList.remove('hidden');
+    raceCompleteBtn?.classList.remove('hidden');
+    raceCompleteBtn.textContent = Number(event.splneno) === 1 ? 'Zrušit splnění' : 'Splněno';
     raceModal.classList.remove('hidden');
 };
 
@@ -92,7 +125,7 @@ raceModal?.addEventListener('click', event => {
 });
 raceForm?.addEventListener('submit', async event => {
     event.preventDefault();
-    if (!isRacesMode || !isEditMode) return;
+    if (!isRacesMode || (!editingRaceId && !isEditMode)) return;
     const from = raceDateFrom.value;
     const isRace = raceType.value === 'zavod';
     if (isRace) {
@@ -109,6 +142,7 @@ raceForm?.addEventListener('submit', async event => {
     raceError.textContent = '';
     try {
         await saveRaceEvent({
+            ...(editingRaceId ? { id: editingRaceId } : {}),
             typ: raceType.value,
             datum_od: from,
             datum_do: to,
@@ -117,12 +151,49 @@ raceForm?.addEventListener('submit', async event => {
             popis: document.getElementById('race-description').value.trim(),
             barva: isRace ? '#28a745' : raceColor.value
         });
+        const wasEditing = Boolean(editingRaceId);
         closeRaceModal();
-        await renderCalendar();
+        if (wasEditing && isRacesListView) await renderRacesOverview();
+        else await renderCalendar();
     } catch (error) {
         raceError.textContent = error.message || 'Akci se nepodařilo uložit.';
     } finally {
         submitButton.disabled = false;
+    }
+});
+
+raceDeleteBtn?.addEventListener('click', async () => {
+    if (!editingRaceId || !window.confirm('Opravdu chceš tuto akci smazat? Smazání nelze vrátit.')) return;
+    raceDeleteBtn.disabled = true;
+    try {
+        await deleteRaceEvent(editingRaceId);
+        closeRaceModal();
+        if (isRacesListView) await renderRacesOverview();
+        else await renderCalendar();
+    } catch (error) {
+        raceError.textContent = error.message || 'Akci se nepodařilo smazat.';
+    } finally {
+        raceDeleteBtn.disabled = false;
+    }
+});
+
+raceCompleteBtn?.addEventListener('click', async () => {
+    if (!editingRaceId) return;
+    const completed = raceCompleteBtn.textContent === 'Splněno' ? 1 : 0;
+    raceCompleteBtn.disabled = true;
+    try {
+        await racesApiRequest(SMENARAM_RACES_API_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action: 'complete', id: editingRaceId, splneno: completed })
+        });
+        closeRaceModal();
+        if (isRacesListView) await renderRacesOverview();
+        else await renderCalendar();
+    } catch (error) {
+        raceError.textContent = error.message || 'Stav akce se nepodařilo uložit.';
+    } finally {
+        raceCompleteBtn.disabled = false;
     }
 });
 }
