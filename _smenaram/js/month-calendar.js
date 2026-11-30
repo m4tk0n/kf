@@ -50,6 +50,7 @@ async function renderCalendar() {
     // Každá akce dostane jednu pevnou řadu pro celé své trvání.
     // Řadu lze znovu použít až po skončení předchozí akce.
     const raceLineLanes = new Map();
+    let maxRaceLineLanes = 0;
     if (renderingRacesMode) {
         const laneEnds = [];
         raceEvents
@@ -62,7 +63,13 @@ async function renderCalendar() {
                 if (lane === -1) lane = laneEnds.length;
                 laneEnds[lane] = eventEnd;
                 raceLineLanes.set(event, lane);
+                maxRaceLineLanes = Math.max(maxRaceLineLanes, laneEnds.length);
             });
+        calendarEl.style.setProperty('--race-line-height', maxRaceLineLanes > 3 ? '5px' : '6px');
+        calendarEl.style.setProperty('--race-line-step', maxRaceLineLanes > 3 ? '7px' : '8px');
+    } else {
+        calendarEl.style.removeProperty('--race-line-height');
+        calendarEl.style.removeProperty('--race-line-step');
     }
 
     let iteratorDate = new Date(startDate);
