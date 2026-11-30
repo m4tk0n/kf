@@ -1002,3 +1002,15 @@ Záznam `source` odpovídá `seed_sources`: konkrétní `url`, `url_hash` (při 
 ### Povinná úplnost profilů
 
 Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když některé hodnoty zůstávají null nebo prázdná pole. Při každém průchodu se aktivně dohledává oficiální web, Facebook, další sociální profily, telefon/e-mail, město, země, logo a popis; u míst také adresa, GPS a provozovatel; u akcí oficiální stránka, pořadatel, předprodej, flyer a celý line-up. Každá nalezená hodnota musí mít zdroj, který ji skutečně podporuje. Ověření URL se vede odděleně od pouhé existence odkazu. Neznámá hodnota je null; prázdný profil není důvodem sloupce vynechat. Pole navíc nesmí měnit význam SQL polí ani se vydávat za produkční sloupce.
+
+
+## Výzkumná větev – český a slovenský punk (30. 11. 2026)
+
+- Zkontrolován seznam 11 zadaných kapel. Existující profily nebyly duplikovány: NVÚ, Mladé Rozlety, Konflikt, Zeměžluč a Punkreas (SK).
+- Doplněny existující profily NVÚ (Hradec Králové, vznik 1987, punk rock), Zeměžluč (Brno, vznik 1986, punk) a Punkreas (Moldava nad Bodvou, SK, punk-metal, vznik v polovině 90. let; přesný rok zůstává null).
+- Založeny samostatné profily !V.V.Ú. (vznik 2019; personální návaznost na NVÚ, nikoli totožná kapela), Bella Fica (Ústí nad Labem, vznik 2005, činnost doložena 2006–2010), Znouzectnost (Plzeň, vznik 1986), Inseminační stanice (Brno, vznik 2008), Punk Floid (Zábřeh; vznik na přelomu 1999/2000, přesný rok ponechán null) a VPV – Veteráni příští války (Bystřice pod Hostýnem, vznik 2009).
+- Ke všem novým profilům a doplněným údajům přidány konkrétní zdroje. Punk Floid má založené samostatné zdroje koncertních archivů 2004, 2006 a 2007; archivní koncerty se budou převádět na samostatné eventy po deduplikaci a rozpracování celého line-upu.
+- První propojení doložená ve veřejných zdrojích: Punk Floid – N.V.Ú. (archivy 2004, 2006 a 2007), Punk Floid – Konflikt (2006/2007), Punk Floid – Znouzectnost (2006/2007). Punk Island vol. 3 (2004) již propojuje Konflikt, Mladé Rozlety a Punkreas; existující event se nebude duplikovat.
+- Oficiální kalendář !V.V.Ú. uvádí 18. 12. 2026 Cestujúci Punk Island vol. 2 v Randal Clubu Bratislava s Konfliktem, Punkreasem a dalšími kapelami. Plakát potvrzuje také samotné !V.V.Ú.; akce je zatím kandidát na samostatný event a vyžaduje doplnění všech účinkujících a kontrolu venue ID.
+- Všech 11 záznamů zůstává pending. Produkční import je zakázán.
+- Další krok: zpracovat jednotlivé koncertní záznamy Punk Floid 2004–2007, oficiální archiv !V.V.Ú. včetně prosincové akce 2026, a koncertní kalendář Zeměžluč; následně rozšířit koncertní historii Inseminační stanice, Punkreasu a dalších prioritních kapel z úplných line-upů.
