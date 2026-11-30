@@ -33,7 +33,8 @@
     "Driák: založeny samostatné roční archivy akcí 2020–2026 a inventáře míst; opraven profil podle oficiální historie a Darkzin (Lánov, vznik 2003, punk rock).",
     "E!E: založen oficiální kalendář 2025 jako samostatný soubor (74 termínů) a inventář 74 míst.",
     "The Fialky: založen samostatný archiv 41 koncertů 2025 a inventář 41 míst; ověřen vznik v únoru 2000.",
-    "Sjednocena datová pole napříč existujícími seed JSON soubory: kapely mají city/url/phone; místa name/city/country_code/address/gps/phone/url; akce url/phone. Nezjištěné hodnoty jsou null. Doplněna dokumentace schématu."
+    "Sjednocena datová pole napříč existujícími seed JSON soubory: kapely mají city/url/phone; místa name/city/country_code/address/gps/phone/url; akce url/phone. Nezjištěné hodnoty jsou null. Doplněna dokumentace schématu.",
+    "E!E 2025: doplněny a ověřeny adresy, weby a telefony míst Futurum Music Bar, mcFABRIKA, Barrák Music Club, Divadlo Pod čarou a Vagon; GPS zůstává null do ověření přesné polohy."
   ],
   "counts": {
     "events_2026": 57,
@@ -59,7 +60,7 @@
     "the_fialky_events_2025": 41,
     "the_fialky_venues_2025": 41
   },
-  "current_position": "Pokračovat v rešerši a skutečném vyplňování url/phone u kapel a míst, adres, GPS, telefonů a webů míst; následně dohledávat URL a telefony akcí. U každého neznámého místa samostatně vyhledat název + město. Nezastavovat rekurzi CZ/SK kapel.",
+  "current_position": "Pokračovat v ověřování dalších míst E!E 2025 (zejména KNAK, Sibiř, Rampa, Kotelna, Bastion No.35, Zkušebna Art Club, Falcon, Pod Lampou a další), doplňovat adresu/web/telefon a přesné GPS. Poté E!E 2026 a Driák 2026; event URL/phone až podle samostatných pořadatelských zdrojů.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
@@ -73,9 +74,9 @@
     "E!E kalendář 2025 obsahuje 74 termínů, ale některé názvy míst jsou jen město/oblast; dohledat konkrétní místo a adresu samostatně.",
     "Driák roční archivy 2020–2026 jsou kandidátní; některé festivalové line-upy nejsou doplněny a čekají na event reporty.",
     "The Fialky 2025 zahrnuje zahraniční koncerty; u Eggenthalu zatím není ověřena přesná identita místa Underground Club.",
-    "Nově přidaná kontaktní pole jsou u většiny starších záznamů zatím null; je nutné je postupně vyplnit podle ověřených oficiálních zdrojů a adresářů.",
     "GPS souřadnice zatím nejsou plošně dohledány a musí se ověřovat pro konkrétní fyzické adresy.",
-    "URL a telefon u jednotlivých akcí se doplní pouze tam, kde existuje samostatná stránka akce nebo ověřený kontakt pořadatele."
+    "URL a telefon u jednotlivých akcí se doplní pouze tam, kde existuje samostatná stránka akce nebo ověřený kontakt pořadatele.",
+    "E!E 2025: u pěti míst doplněny kontakty a adresy; GPS souřadnice zatím nejsou ověřeny. Telefon MC Fabrika je převzat z profilu Bandzone, oficiální web telefon na kontaktní stránce nezobrazuje."
   ],
   "next_band_queue": [
     "Driák",
