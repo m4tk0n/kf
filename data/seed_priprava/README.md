@@ -22,7 +22,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 ## Stav kontroly k 30. 11. 2026
 
 - 1 345 akcí, 137 kapel, 130 míst, 20 turné a 379 zdrojů.
-- 95 ze 130 míst má ověřenou adresu.
+- 122 ze 130 míst má ověřenou adresu.
 - V této fázi bylo propojeno 72 akcí SPS z let 2024–2025 s konkrétními místy podle koncertního archivu Darkzin; dalších 130 míst bylo doplněno do katalogu. U nových míst bez ověřené adresy zůstává adresa prázdná.
 - 1 063 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
 - Všechny existující vazby procházejí kontrolou integrity (0 neplatných vazeb na místa a zdroje).
