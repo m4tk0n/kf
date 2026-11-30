@@ -1791,18 +1791,24 @@
     "id": "diktat",
     "name": "DIKTÄT",
     "country_code": "SK",
-    "genres": [],
-    "sources": [
-      "src-punkgen-archive"
+    "genres": [
+      "d-beat",
+      "crust",
+      "punk"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "sources": [
+      "src-punkgen-archive",
+      "src-diktat-punkgen-interview",
+      "src-diktat-punkgen-2026"
+    ],
+    "verification": "Punkgen identifies DIKTÄT as Slovak; its 2026 news calls the band Poprad-based and documents the Koľaj 22 connection.",
     "event_ids": [
       "punkgen-2025-kosice-03-14",
       "punkgen-2025-banska-bystrica-01-04"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Poprad",
     "url": null,
     "phone": null
   },
@@ -2083,20 +2089,26 @@
     "id": "na",
     "name": "NÄ",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk",
+      "hardcore",
+      "raw punk",
+      "speed punk"
+    ],
     "sources": [
       "src-punkgen-archive",
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-na-bandcamp-profile"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "Bandcamp identifies NÄ as Banská Bystrica, Slovakia and tags the music punk, hardcore, raw punk and speed punk.",
     "event_ids": [
       "punkgen-2026-liptovsky-mikulas-01-31",
       "punkgen-2025-banska-bystrica-01-04"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Banská Bystrica",
+    "url": "https://nabb.bandcamp.com/",
     "phone": null
   },
   {
@@ -2221,13 +2233,17 @@
     "name": "NAZI TAMPONS",
     "country_code": "SK",
     "genres": [
-      "garage punk"
+      "garage punk",
+      "snotty punk'n'roll"
     ],
     "sources": [
       "src-punkgen-archive",
-      "src-nazi-tampons-cnk-event"
+      "src-nazi-tampons-cnk-event",
+      "src-nazi-tampons-bandcamp",
+      "src-nazi-tampons-cultburger",
+      "src-nazi-tampons-bandzone"
     ],
-    "verification": "Official Košice cultural centre event profile identifies Nazi Tampons as a garage-punk band from Košice.",
+    "verification": "Bandcamp, Cultburger Records and Bandzone identify the Košice band and its garage/snotty punk style.",
     "event_ids": [
       "punkgen-2021-basta-bardejov-06-10",
       "punkgen-2024-zilina-01-13",
@@ -2236,7 +2252,7 @@
     "tour_ids": [],
     "status": "pending",
     "city": "Košice",
-    "url": null,
+    "url": "https://nazitampons.bandcamp.com/",
     "phone": null
   },
   {
