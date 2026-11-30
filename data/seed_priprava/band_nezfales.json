@@ -14,10 +14,10 @@
     "genre": "punk rock'n'roll",
     "genre_id": null,
     "description": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
+    "website": "https://www.nezfales.cz/",
+    "website_domain": "nezfales.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-11-30",
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
@@ -34,10 +34,10 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 2002,
     "members": [],
     "classification": "priority_cz_sk_punk",
-    "confidence": 0.88,
+    "confidence": 0.97,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
@@ -51,8 +51,25 @@
           "genre",
           "event_participation"
         ]
+      },
+      {
+        "key": "source-nezfales-official-archive",
+        "role": "official_concert_archive",
+        "supports": [
+          "concert_history_2026",
+          "city",
+          "venue",
+          "event_dates"
+        ]
+      },
+      {
+        "key": "source-nezfales-bandzone-2026-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "concert_history_2026"
+        ]
       }
     ],
-    "notes": "Minimální profil založený na údajích uvedených v detailu koncertu Vision Days na Bandzone. Samostatný profil a další koncertní historie čekají na ověření."
+    "notes": "Oficiální web a Bandzone poskytují rozsáhlý koncertní archiv. V roce 2026 se objevuje mimo jiné na akci Vision Days v Ústí nad Labem 23. 1.; další samostatná koncertní historie se nyní rozpracovává."
   }
 ]
