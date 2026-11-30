@@ -162,5 +162,66 @@
     "notes": "Databáza slovenského punku uvádí vznik v Košicích 1995, přesun do Popradu po roce 2000 a konec činnosti 2018. Bandzone profil zobrazuje Spišskou Novou Ves; města jsou zachována jako historická a aktuálně uváděná lokalita. Telefon, e-mail, oficiální web a logo nebyly ověřeny.",
     "status": "pending",
     "current_city": "Spišská Nová Ves"
+  },
+  {
+    "type": "band",
+    "key": "band-inseminacnistanice",
+    "name": "Inseminační stanice",
+    "name_normalized": "inseminacnistanice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Brněnská punková kapela vzniklá v roce 2008. Vydala nahrávky Trochu mimo (2009), V naznamení vítězství (2010), Trvalý následky (2012) a Pravdě se koukni do očí (2014).",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/inseminacnistanice",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "IS"
+    ],
+    "formed": 2008,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-inseminacni-stanice-bandzone",
+        "role": "band_profile_and_music_archive",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "formed",
+          "genre",
+          "bandzone_url",
+          "discography",
+          "concert_archive"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí Brno, vznik 2008, punkový žánr a diskografii 2008–2014. Profil je samostatný; podobní interpreti na Bandzone nejsou důkazem společného koncertu."
   }
 ]
