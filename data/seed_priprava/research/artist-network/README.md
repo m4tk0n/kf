@@ -40,7 +40,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Hloubka průzkumu je až 10 hran od výchozích kapel; počet záznamů v jedné vrstvě není omezen.
 
 ## Průběžný stav k 30. 11. 2026
-- 154 záznamů akcí napříč kapelními archivy, 153 unikátních ID akcí (Subzero je záměrně sdílená akce v archivech Davové Psychózy a Zuby nehty).
+- 163 záznamů akcí napříč kapelními archivy, 161 unikátních ID akcí (sdílené akce zahrnují Subzero, koncert Davové Psychózy + My o Vlkoch 31. 10. 2025 a Benefit pre VLKa 7. 11. 2026).
 - 91 nově doplněných profilů kapel v centrálním katalogu.
 - 70 nových míst doplněných do centrálního katalogu.
 - 22 nových zdrojů doplněných do `sources.json`.
@@ -187,3 +187,14 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - 11. 9. Košice-Kavečany – Chata Hrešná: FÄT, The Pau, Incriminate, My o Vlkoch, Causa Motiva.
 - Propojeny existující profily všech jednoznačně identifikovaných kapel. xCHARLESDeLONGEx a FÄT zůstávají v oznámeném line-upu bez automatického spárování profilu.
 - Všechna data zůstávají pending; produkce nebyla změněna.
+
+
+## Rekurzivní pokračování – MY O VLKOCH, archivy 2025–2026 (2026-11-30)
+- Prošel jsem další záznamy PUNKGEN 2025 a doplnil samostatnou větev `bands/my-o-vlkoch/events-2025.json` s pěti novými uzly: Bašta Bardejov (25. 1.), Collosseum Košice (20. 6.), HidePark Nitra (25. 7.), FFUD fest Sereď (8.–9. 8.) a Bašta Bardejov (14. 11.).
+- Koncert Davové Psychózy, My o Vlkoch a Distax v Popradu 31. 10. 2025 nebyl duplikován; už je evidován ve větvi Davové Psychózy pod ID `davova-psychoza-2025-10-31-poprad`.
+- Rozšířen archiv `bands/my-o-vlkoch/events-2026.json` o tři další uzly: Sibiř Brno (18. 4.), Collosseum Košice (1. 5.) a Fiesta Snina (30. 10.). Benefit pre VLKa 7. 11. 2026 je připojen pod existujícím sdíleným ID z větve Dimenzia X, bez vytvoření duplicitní akce.
+- U všech nových uzlů jsou použita existující katalogová ID míst. Jednoznačně identifikované kapely byly propojeny s jejich profily; Berlin Manson, Kathaa a Nic Śmiesznego zůstávají pouze jako názvy účinkujících, dokud nebude ověřena jejich identita.
+- U FFUD festu je zachováno datum festivalu 8.–9. 8.; přesný den vystoupení My o Vlkoch není doložen. Přeškrtnuté/zrušené kapely z programu nejsou vedeny jako vystupující.
+- Přibylo 9 archivních záznamů, z toho 8 nových unikátních event ID a jedna vazba na již existující sdílenou akci. Katalogové počty kapel a míst se nemění; nebyly vytvářeny neověřené profily ani nová místa.
+- Všechna data zůstávají `pending`; produkční katalog ani databáze nebyly změněny.
+- Další fronta z této větve: ověřit identitu Berlin Manson, Kathaa a Nic Śmiesznego; následně projít koncertní archivy nově propojených prioritních kapel, zejména PIPESH, NABOSOPOSKLE, TVOI POSTOI, FUKOTY a SUMA. Pokračovat rekurzivně do hloubky 10 hran.
