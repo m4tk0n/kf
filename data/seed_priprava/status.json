@@ -1,7 +1,7 @@
 {
   "project": "K&F seed preparation",
   "format_version": 1,
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-30",
   "database_used": false,
   "scope": {
     "countries": [
@@ -68,16 +68,19 @@
     "Při propojení seed balíčku bylo opraveno 137 chybných event_type, přesunuto 137 kódů zemí do country_code a doplněny 2 jednoznačné vazby akcí na existující místa.",
     "Neověřené údaje, neznámé země původu, chybějící místa a chybějící data vystoupení zůstávají null nebo nedoplněné; jsou určeny ke kontrole před schválením.",
     "Byly vytvořeny SQL seed soubory 70–74_seed_pending_*.sql. Při instalaci vkládají všech 1 631 připravených záznamů (akce, kapely, místa, zdroje, turné) do skutečné tabulky pending a ukládají celý původní JSON záznam do sloupce pending.payload. Všechny záznamy zůstávají pending; nejde o přímé publikování.",
-    "SQL seed soubory se vykonávají při instalaci, nikoli při běžném FTP deployi. FTP deploy pouze nahraje soubory na server."
+    "SQL seed soubory se vykonávají při instalaci, nikoli při běžném FTP deployi. FTP deploy pouze nahraje soubory na server.",
+    "2026-11-30: doplněno šest koncertů VISION DAYS v prosinci 2026. Pět zastávek 4.–19. 12. tvoří doložené Ať je na co vzpomínat tour 2026; 5. 12. Košice s Volantem je samostatná akce mimo toto turné.",
+    "2026-11-30: doplněna místa Melodka (Pisárecká), Zkušebna Art Club a Divadlo pod lampou; nové akce byly napojeny na již evidované Smer Klub 77, Collosseum a Bunkr Rock Club.",
+    "2026-11-30: znovu vygenerovány všechny SQL pending seed soubory 70–74 přímo z aktuálních JSON dat; JSON a instalační SQL mají shodné počty."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
-      "events": 1318,
+      "events": 1325,
       "bands": 130,
-      "venues": 64,
-      "sources": 102,
-      "tours": 17
+      "venues": 67,
+      "sources": 286,
+      "tours": 18
     },
     "allPending": true,
     "invalidEventVenues": 0,
@@ -87,8 +90,8 @@
     "invalidVenueSources": 0,
     "invalidTourEvents": 0,
     "invalidTourBands": 0,
-    "eventsWithoutVenue": 1164,
-    "performancesWithoutBand": 45,
+    "eventsWithoutVenue": 1165,
+    "performancesWithoutBand": 49,
     "performancesWithoutDate": 45,
     "sql_pending_seed": {
       "files": [
@@ -99,13 +102,13 @@
         "74_seed_pending_tours.sql"
       ],
       "counts": {
-        "events": 1318,
+        "events": 1325,
         "bands": 130,
-        "venues": 64,
-        "sources": 102,
-        "tours": 17
+        "venues": 67,
+        "sources": 286,
+        "tours": 18
       },
-      "total": 1631,
+      "total": 1826,
       "allPending": true,
       "payloadColumn": "pending.payload",
       "importMode": "installer_seed_only"

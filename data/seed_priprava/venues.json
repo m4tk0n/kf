@@ -166,12 +166,14 @@
     "coordinates": null,
     "source_ids": [
       "src-punkgen-archive",
-      "src-venue-collosseum-address"
+      "src-venue-collosseum-address",
+      "src-vision-days-volant-kosice-2026"
     ],
     "verification": "address_confirmed",
     "event_ids": [
       "punkgen-2025-kosice-03-14",
-      "totalni-nasazeni-2022-11-11-kosice"
+      "totalni-nasazeni-2022-11-11-kosice",
+      "vision-days-2026-12-05-kosice"
     ],
     "status": "pending",
     "gps": null,
@@ -763,12 +765,14 @@
     },
     "source_ids": [
       "src-punkaci-darkzin-archive",
-      "src-venue-smer77-address"
+      "src-venue-smer77-address",
+      "src-driak-event-zilina-dec"
     ],
     "verification": "address_and_coordinates_confirmed",
     "event_ids": [
       "punkaci-detom-winter-2025",
-      "punkaci-detom-winter-2026"
+      "punkaci-detom-winter-2026",
+      "vision-days-2026-12-04-zilina"
     ],
     "status": "pending",
     "gps": null,
@@ -1121,14 +1125,16 @@
       "long": 15.060444
     },
     "source_ids": [
-      "src-venue-bunkr-liberec"
+      "src-venue-bunkr-liberec",
+      "src-driak-event-liberec-dec"
     ],
     "verification": "address_confirmed",
     "event_ids": [
       "fialky-2022-03-11-liberec",
       "houba-2022-04-15-liberec",
       "punk-floid-2026-04-18-liberec",
-      "totalni-nasazeni-2025-03-28-liberec"
+      "totalni-nasazeni-2025-03-28-liberec",
+      "vision-days-2026-12-12-liberec"
     ],
     "status": "pending",
     "gps": null,
@@ -1352,6 +1358,66 @@
       "zputnik-2022-09-24-brno",
       "sas-2026-09-19-brno"
     ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "melodka-brno",
+    "name": "Melodka",
+    "city": "Brno",
+    "country_code": "CZ",
+    "address": "Pisárecká 270/9, Brno, Česká republika",
+    "source_ids": [
+      "src-ee26-venue-melodka",
+      "src-driak-venue-melodka-current"
+    ],
+    "event_ids": [
+      "vision-days-2026-12-11-brno"
+    ],
+    "coordinates": null,
+    "verification": "address_confirmed",
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "zkusebna-art-club-frydek-mistek",
+    "name": "Zkušebna Art Club",
+    "city": "Frýdek-Místek",
+    "country_code": "CZ",
+    "address": "Heydukova 85, Frýdek-Místek, Česká republika",
+    "source_ids": [
+      "src-ee-venue-zkusebna",
+      "src-driak-venue-zkusebna"
+    ],
+    "event_ids": [
+      "vision-days-2026-12-18-frydek-mistek"
+    ],
+    "coordinates": null,
+    "verification": "address_confirmed",
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "divadlo-pod-lampou-plzen",
+    "name": "Divadlo pod lampou",
+    "city": "Plzeň",
+    "country_code": "CZ",
+    "address": "Havířská 11, 301 00 Plzeň, Česká republika",
+    "source_ids": [
+      "src-ee-venue-pod-lampou",
+      "src-driak-venue-podlampou"
+    ],
+    "event_ids": [
+      "vision-days-2026-12-19-plzen"
+    ],
+    "coordinates": null,
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,

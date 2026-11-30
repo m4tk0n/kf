@@ -515,5 +515,37 @@
     ],
     "verification": "named_tour_from_bandzone_archive",
     "status": "pending"
+  },
+  {
+    "id": "vision-days-at-je-na-co-vzpominat-tour-2026",
+    "name": "Ať je na co vzpomínat tour 2026",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-19",
+    "band_ids": [
+      "vision-days",
+      "driak",
+      "ee"
+    ],
+    "event_ids": [
+      "vision-days-2026-12-04-zilina",
+      "vision-days-2026-12-11-brno",
+      "vision-days-2026-12-12-liberec",
+      "vision-days-2026-12-18-frydek-mistek",
+      "vision-days-2026-12-19-plzen"
+    ],
+    "country_codes": [
+      "SK",
+      "CZ"
+    ],
+    "source_ids": [
+      "src-vision-days-official-concert-calendar",
+      "src-driak-event-zilina-dec",
+      "src-driak-event-brno-dec",
+      "src-driak-event-liberec-dec",
+      "src-driak-event-fm-dec",
+      "src-driak-event-plzen-dec"
+    ],
+    "verification": "tour_name_and_stops_listed_in_official_band_archive",
+    "status": "pending"
   }
 ]

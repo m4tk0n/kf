@@ -17,10 +17,10 @@ function seed_live_unwrap_search_url(string $href): string
     $params = [];
     if (isset($parts['query'])) parse_str((string)$parts['query'], $params);
 
-    if (($path === '/url' && preg_match('~(^|\.)google\.[a-z.]+$~i', $host))
+    if (($path === '/url' && preg_match('~(^|\\.)google\\.[a-z.]+$~i', $host))
         || str_starts_with($url, '/url?')) {
         $url = (string)($params['q'] ?? $params['url'] ?? '');
-    } elseif (preg_match('~(^|\.)bing\.com$~i', $host) && str_ends_with($path, '/ck/a')) {
+    } elseif (preg_match('~(^|\\.)bing\\.com$~i', $host) && str_ends_with($path, '/ck/a')) {
         $token = (string)($params['u'] ?? '');
         if (str_starts_with($token, 'a1')) {
             $encoded = strtr(substr($token, 2), '-_', '+/');
@@ -29,7 +29,7 @@ function seed_live_unwrap_search_url(string $href): string
             $token = is_string($decoded) ? $decoded : '';
         }
         $url = preg_match('~^https?://~i', $token) ? $token : '';
-    } elseif (str_contains($url, 'duckduckgo.com/l/')) {
+    } elseif (str_contains($url, 'duckduckgo.com/l/') || ($host === '' && $path === '/l/')) {
         $url = (string)($params['uddg'] ?? '');
     }
 
