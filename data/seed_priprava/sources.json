@@ -6042,5 +6042,67 @@
       "members"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-zputnik-official",
+    "name": "Zputnik – oficiální web kapely a booking",
+    "url": "https://zputnik.cz/",
+    "publisher": "Zputnik",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "booking_contact"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-vvu-official",
+    "name": "!V.V.Ú. – oficiální web a biografie",
+    "url": "https://www.veveucka.cz/o_kapele",
+    "publisher": "!V.V.Ú.",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "genre",
+      "band_history",
+      "members",
+      "contact"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-rozpor-official",
+    "name": "RozpoR – oficiální web kapely",
+    "url": "https://www.rozpor.sk/",
+    "publisher": "RozpoR",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country_code",
+      "genre",
+      "discography",
+      "concerts"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-znouzectnost-regional-profile",
+    "name": "Znouzectnost – regionální profil PlzeňskéKapely.cz",
+    "url": "https://www.plzenskekapely.cz/kapely/znouzectnost",
+    "publisher": "PlzeňskéKapely.cz",
+    "source_type": "regional_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "city",
+      "genre",
+      "concerts"
+    ],
+    "status": "pending"
   }
 ]
