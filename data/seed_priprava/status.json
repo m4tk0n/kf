@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 247,
+    "bands": 250,
     "events": 152,
     "venues": 99,
-    "sources": 325,
+    "sources": 332,
     "tours": 4
   },
   "open_tasks": [
@@ -293,6 +293,12 @@
       "type": "band_concert_history_and_lineup",
       "status": "doing",
       "description": "Volant od 1. 1. 2026: oficiální archiv 2026 zpracován do samostatných eventů a vazeb, nové minimální venue profily uloženy; existující akce 11. 4. Ostrava, 26. 6. Hnačov, 24. 7. Bez Šance Fest a 14. 11. Krásný Volant fest propojeny bez duplikace. Pokračovat ověřováním úplných line-upů, identit dalších uvedených účinkujících, přesných adres a potvrzení skutečného odehrání; poté prohledat koncertní historii nově objevených prioritních CZ/SK kapel do hloubky 10 hran."
+    },
+    {
+      "id": "VOLANT-2026-DEPTH-2-DUKLA-ZS-MIMO",
+      "type": "recursive_network_checkpoint",
+      "status": "doing",
+      "description": "Volant 2026: doplněny profily Dukla Vozovna (CZ, Pardubice, punk, vznik 1999) a Žádnej Stres (CZ, Třemošnice, ska-punk, vznik 2005), minimální profil MIMO ponechán unclassified kvůli neověřené identitě. Propojit jejich další koncerty a festivaly, rozšiřovat line-upy a místa až do hloubky 10 hran; nezačínat koncertní historii MIMO bez ověření identity."
     }
   ]
 }
