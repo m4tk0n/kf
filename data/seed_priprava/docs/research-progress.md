@@ -137,11 +137,12 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ### Právě prohledávám
 
-- **Aktivní větev:** ověřování úplných profilů slovenských kapel z Punk Island vol. 7 (2008).
-- **Poslední dokončená jednotka:** HT / Hoten Toten – Žilina, SK; punk-rock; vznik na konci 1989 (Bandzone uvádí 1990); oficiální web, Facebook, e-mail, Bandzone, YouTube a obrázek s logem. Sedm zdrojů uloženo. Telefon a samostatný logo soubor nebyly nalezeny.
-- **Aktivní entita:** DPH – ověřit správnou identitu kapely, město, zemi, žánr, oficiální web/sociální profily, kontakty a logo.
-- **Aktivní dotaz:** `DPH punk band Slovakia DPH kapela punk mesto kontakt logo`.
-- **Další krok:** po vyřešení identity uložit úplný profil a zdroje; poté pokračovat Sitňan a dalšími slovenskými účinkujícími.
+- **Aktivní větev:** koncertní historie slovenských kapel z Punk Island vol. 7 a jejich propojení na starší CZ/SK koncerty.
+- **Poslední dokončená jednotka:** DPH – profil rozlišen od DPH-DK; původ Nitra, SK, vznik 1997, streetpunk/punk-rock, Bandzone a e-mail. Šest zdrojů uloženo; současný Bandzone profil uvádí Bratislavu, rozpor je zaznamenán.
+- **Aktivní event:** 27. 3. 2004, Nitra, Santa Fé – DPH, Rozpor, Degradace, Bulbulators.
+- **Aktivní dotaz:** ověřit historický klub Santa Fé v Nitře, přesnou identitu místa, adresu, provozní období a případné kontakty; nevymýšlet adresu ani GPS.
+- **Zdroj koncertu:** `https://www.punkgen.sk/reporty.php?id=5`.
+- **Další krok:** vytvořit event a venue jen v rozsahu doložených údajů; následně dohledat koncerty DPH a profily dalších účinkujících.
 - **Produkční import:** zakázán.
 
 
