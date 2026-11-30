@@ -306,3 +306,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přidána místa Přírodní koupaliště Klopina a Villa Strooikaas s ověřenou adresou; ostatní akce používají existující venue IDs.
 - Souhrn po pěti průchodech: 60 akcí, 137 různých kapel a 44 míst. Všechny eventy mají doloženou vazbu Band → Event → Venue.
 - Vše pending; produkce nebyla změněna.
+
+
+## Sloučení koncertní sítě 2026 do centrálního event seedu (30. 11. 2026)
+- Z výzkumného archivu bylo do `events.json` přeneseno 54 nových eventů; šest dalších už v centrálním seedu existovalo a nebyly duplikovány.
+- U St. Patrick's Party v Písku 14. 3. 2026 bylo sjednoceno stabilní ID `jakofakt-2026-03-14-pisek-dpc`. U Zimního Jakofakt mini FESTu byl opraven chybný zápis Benjamini na Benjaming's Clan a doplněny časy všech šesti vystoupení.
+- Centrální `events.json` nyní obsahuje 2 104 akcí, z toho 363 akcí v roce 2026. Všechny nové vazby Band → Event → Venue byly ověřeny.
+- Vše pending; produkce nebyla změněna a SQL seed nebyl regenerován.
