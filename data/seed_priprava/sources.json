@@ -6513,5 +6513,63 @@
       "lineup"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-dukla-vozovna-official",
+    "name": "Dukla Vozovna – oficiální web",
+    "url": "https://duklavozovna.cz/",
+    "publisher": "Dukla Vozovna",
+    "source_type": "official_band_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "website",
+      "contact",
+      "concert_dates"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-svindl-official",
+    "name": "Švindl – oficiální web",
+    "url": "https://svindl.cz/",
+    "publisher": "Švindl",
+    "source_type": "official_band_website",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "website",
+      "city",
+      "genre",
+      "history"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-svindl-bandzone-profile",
+    "name": "Švindl – profil kapely",
+    "url": "https://bandzone.cz/svindl",
+    "publisher": "Bandzone / Švindl",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "history",
+      "contact"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-nekultura-bandzone-profile",
+    "name": "Nekultura – profil kapely",
+    "url": "https://bandzone.cz/nekultura",
+    "publisher": "Bandzone / Nekultura",
+    "source_type": "band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "city",
+      "genre",
+      "country"
+    ],
+    "status": "pending"
   }
 ]
