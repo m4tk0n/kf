@@ -1,18 +1,34 @@
 [
   {
     "type": "source",
-    "key": "source-punkfloid-bandzone-profile",
-    "url": "https://bandzone.cz/punkfloid",
+    "key": "source-punk-fest-mirovka-bandzone-event",
+    "url": "https://bandzone.cz/koncert/562696-2026-12-18-starapesatova-kd",
     "url_hash": null,
     "domain": "bandzone.cz",
-    "title": "Punk Floid – Bandzone",
-    "source_type": "band_profile",
+    "title": "PUNK FEST – Bandzone",
+    "source_type": "event_detail",
     "published_at": null,
     "accessed_at": "2026-12-01",
     "http_status": 200,
     "content_hash": null,
-    "page_excerpt": "Profil popisuje melodický punk rock kapely ze Zábřeha; hlavička profilu současně zobrazuje Olomouc.",
+    "page_excerpt": "Detail uvádí 18. 12. 2026 od 18:00 v KD Mírovka a sedm účinkujících.",
     "reliability": "medium",
-    "notes": "Rozpor města je ponechán k ověření."
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-punk-fest-mirovka-cecek",
+    "url": "https://cecek.com/main.php3?id=11",
+    "url_hash": null,
+    "domain": "cecek.com",
+    "title": "PUNK FEST Mírovka – Cecek Records",
+    "source_type": "organizer_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Pořadatelský kalendář uvádí 18. 12. 2026, KD Mírovka, sedm kapel a začátek v 18:00.",
+    "reliability": "high",
+    "notes": null
   }
 ]

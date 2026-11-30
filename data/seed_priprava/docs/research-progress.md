@@ -592,3 +592,14 @@ Aktuální počty: 15 kapel, 9 akcí, 8 míst, 38 zdrojů.
 - Hloubka výzkumu zůstává 10 hran. Další krok: pokračovat přes koncertní archiv Khatano a ostatní nově objevené kapely; žádný produkční import.
 
 Aktuální počty: 17 kapel, 10 akcí, 8 míst, 40 zdrojů.
+
+
+## Inseminační stanice – PUNK FEST Mírovka (2026-12-01)
+
+- **18. 12. 2026 – PUNK FEST**, Kulturní dům Mírovka, Mírovka u Havlíčkova Brodu, začátek 18:00. Pořadatel Cecek, Bandzone a Jihlava.info uvádějí sedm účinkujících: Stará Pešatová, Inseminační stanice, Odpad, P.V.A., Atomová Mihule, Kudla v zádech a Mladej bordel. Event_status=planned.
+- Založeny minimální profily všech šesti účinkujících, kteří v seedu dosud chyběli; zatím mají pouze název a vazbu na line-up, další údaje zůstávají null/unclassified.
+- Založena venue Kulturní dům Mírovka, Mírovka 66, 580 01 Havlíčkův Brod. Adresa je doložena kulturními/eventovými přehledy, verification_level=event_listing_only.
+- Pořadí line-upu se mezi pořadatelským kalendářem Cecek a detailem Bandzone liší; v eventu je pořadí převzato z Bandzone a rozpor je uveden v poznámce.
+- Další krok: doplnit profily a prohledat koncertní archivy nových CZ/SK kapel; hloubka výzkumu 10 hran, produkční import zakázán.
+
+Aktuální počty: 23 kapel, 11 akcí, 9 míst, 44 zdrojů.

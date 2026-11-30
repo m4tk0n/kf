@@ -1,0 +1,57 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-kulturni-dum-mirovka",
+    "name": "Kulturní dům Mírovka",
+    "name_normalized": "kulturnidummirovka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Mírovka (Havlíčkův Brod)",
+    "address": "Mírovka 66, 580 01 Havlíčkův Brod",
+    "postal_code": "58001",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní dům v Mírovce u Havlíčkova Brodu; doložen jako místo konání Punk Festu 18. 12. 2026.",
+    "operator": null,
+    "venue_type": "cultural_house",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.88,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punk-fest-mirovka-jihlava",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-punk-fest-mirovka-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_only",
+    "notes": "Identita a adresa jsou doloženy kulturními/eventovými přehledy, nikoli oficiálním profilem provozovatele."
+  }
+]

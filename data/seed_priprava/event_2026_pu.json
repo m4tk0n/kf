@@ -1,0 +1,161 @@
+[
+  {
+    "type": "event",
+    "key": "event-punk-fest-mirovka-2026-12-18-havlickuv-brod",
+    "name": "PUNK FEST",
+    "name_normalized": "punkfest",
+    "event_type": "festival",
+    "date_from": "2026-12-18",
+    "date_to": "2026-12-18",
+    "time_start": "18:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Mírovka (Havlíčkův Brod)",
+    "venue_key": "venue-kulturni-dum-mirovka",
+    "venue": "Kulturní dům Mírovka",
+    "address": "Mírovka 66, 580 01 Havlíčkův Brod",
+    "postal_code": "58001",
+    "description": "Punkový festival se sedmi kapelami; vstupné 400 Kč pouze na místě.",
+    "official_url": "https://cecek.com/main.php3?id=11",
+    "organizer": "Cecek Records",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-stara-pesatova",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-inseminacni-stanice",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-odpad",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-pva",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-atomova-mihule",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-kudla-v-zadech",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-mladej-bordel",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-fest-mirovka-bandzone-event"
+        ]
+      }
+    ],
+    "event_status": "planned",
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-punk-fest-mirovka-bandzone-event",
+        "role": "event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-punk-fest-mirovka-cecek",
+        "role": "organizer_program",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-punk-fest-mirovka-jihlava",
+        "role": "cultural_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "address",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-punk-fest-mirovka-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "venue",
+          "address",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "organizer_announcement_and_event_listing",
+    "checked_at": "2026-12-01",
+    "notes": "Pořadí kapel se mezi pořadatelským kalendářem Cecek a detailem Bandzone liší; sort_order přebírám z detailu Bandzone."
+  }
+]

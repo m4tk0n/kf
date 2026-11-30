@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Bulač – HARDCORE PUNK FEST a noví účinkující",
+  "current_batch": "Inseminační stanice – PUNK FEST Mírovka a účinkující",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 17,
-    "events": 10,
-    "venues": 8,
-    "sources": 40
+    "bands": 23,
+    "events": 11,
+    "venues": 9,
+    "sources": 44
   },
   "completed_paths": [
     {
@@ -77,6 +77,14 @@
       "path": [
         "band-bulac",
         "event-hardcore-punk-fest-2026-08-15-ostrava"
+      ]
+    },
+    {
+      "root": "band-inseminacni-stanice",
+      "depth": 1,
+      "path": [
+        "band-inseminacni-stanice",
+        "event-punk-fest-mirovka-2026-12-18-havlickuv-brod"
       ]
     }
   ],
@@ -184,6 +192,30 @@
       "depth": 3,
       "status": "open",
       "description": "Prohledat koncertní archiv Khatano a další relevantní hardcore/punk akce."
+    },
+    {
+      "key": "expand-odpad-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Odpad (Žilina) a další česko-slovenské akce."
+    },
+    {
+      "key": "expand-pva-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv P.V.A. a celé line-upy relevantních akcí."
+    },
+    {
+      "key": "expand-stara-pesatova-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Staré Pešatové a navazující punkové akce."
+    },
+    {
+      "key": "expand-kudla-v-zadech-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Kudly v zádech a navazující akce."
     }
   ],
   "notes": [

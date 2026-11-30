@@ -16,7 +16,13 @@
     "band-zakaz-konzumace": "band_za.json",
     "band-stolwerk-dehylov": "band_st.json",
     "band-antivirus-brazil": "band_an.json",
-    "band-khatano": "band_kh.json"
+    "band-khatano": "band_kh.json",
+    "band-odpad": "band_od.json",
+    "band-pva": "band_pv.json",
+    "band-stara-pesatova": "band_st.json",
+    "band-atomova-mihule": "band_at.json",
+    "band-kudla-v-zadech": "band_ku.json",
+    "band-mladej-bordel": "band_ml.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -28,7 +34,8 @@
     "event-sas-tbn-2026-02-20-stribro": "event_2026_sa.json",
     "event-bulac-drtimosaz-sas-tbn-2026-03-21-plzen": "event_2026_bu.json",
     "event-po-nas-potopa-vol-3-2026-04-17-ostrava": "event_2026_po.json",
-    "event-hardcore-punk-fest-2026-08-15-ostrava": "event_2026_ha.json"
+    "event-hardcore-punk-fest-2026-08-15-ostrava": "event_2026_ha.json",
+    "event-punk-fest-mirovka-2026-12-18-havlickuv-brod": "event_2026_pu.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -38,7 +45,8 @@
     "venue-hospoda-na-lazarce-nyrany": "venue_ho.json",
     "venue-parlament-club-plzen": "venue_pa.json",
     "venue-restaurace-peronka-stribro": "venue_re.json",
-    "venue-rock-hill-music-club-ostrava": "venue_ro.json"
+    "venue-rock-hill-music-club-ostrava": "venue_ro.json",
+    "venue-kulturni-dum-mirovka": "venue_ku.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -80,6 +88,10 @@
     "source-rock-hill-official-profile": "source_ro.json",
     "source-rock-hill-firmycz-profile": "source_ro.json",
     "source-hardcore-punk-fest-bandzone-event": "source_ha.json",
-    "source-khatano-bandzone-profile": "source_kh.json"
+    "source-khatano-bandzone-profile": "source_kh.json",
+    "source-punk-fest-mirovka-bandzone-event": "source_pu.json",
+    "source-punk-fest-mirovka-cecek": "source_pu.json",
+    "source-punk-fest-mirovka-jihlava": "source_ku.json",
+    "source-punk-fest-mirovka-darkzin": "source_ku.json"
   }
 }
