@@ -190,3 +190,6 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 
 
 | 2026-11-30 | Punk Island vol. 7 uložen se 38 unikátními účinkujícími, 4 zdroji a 23 novými kapelními profily; index a všechny vazby ověřeny. Následná kontrola opravila chybějící Devil Street 13 a obnovila šest existujících skupinových souborů bez ztráty původních kapel. | `event_pu.json`, `band_*.json`, `source_pu.json`, `index.json`, tento soubor | `d51c165e74618d3083542b92b469fa3194709a56` (festival a první zápis); `30a23c8287525eb06d1191ef806af1a9079ef6d7` (oprava a obnova); `doplňuje se` | Pokračovat ověřením profilů nových účinkujících; venue zůstává neidentifikováno. |
+
+
+| 2026-11-30 | Hasiaci Prístroj: doplněno město Banská Bystrica, SK, žánr punk-rock'n'roll, vznik 1990, Bandzone profil, přímý odkaz na logo, starý web a historická sestava. Připojeno 7 zdrojů. Telefon, e-mail a Facebook zůstaly null; starý web je nedostupný. ProjektPunk uvádí počátek 1989, zatímco rozhovor s členem uvádí vznik 1990 – rozpor zachován. | `band_ha.json`, `source_ha.json`, `index.json`, `research-progress.md` | bude doplněn po commitu | Další profil: HT / Hoten Toten, následně další slovenské kapely z line-upu 2008. |
