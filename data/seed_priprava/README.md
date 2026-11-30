@@ -23,7 +23,7 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 - 1 345 akcí, 385 kapel, 186 míst, 20 turné a 389 zdrojů.
 - 126 ze 186 míst má vyplněnou adresu; 60 míst čeká na ověření přesné adresy.
-- 1 045 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
+- 1 043 akcí zůstává bez přiřazeného místa; neznámé lokace se neodhadují.
 - U 44 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
 - Všechna ID i existující vazby na akce, kapely, místa, zdroje a turné procházejí kontrolou integrity.
 - Všechna data zůstávají ve schvalovací frontě; seed je připraven pro čistou instalaci, nikoli k přímému publikování.
