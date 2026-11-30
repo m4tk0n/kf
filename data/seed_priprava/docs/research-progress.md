@@ -12,10 +12,10 @@
 |---|---|
 | Aktualizováno | 2026-11-30 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
-| Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
-| Stav právě probíhajícího hledání | **Šest festivalových ročníků (2003–2008) je uloženo; u ročníku 2003 zůstává otevřený rozpor data a neúplný line-up.** |
-| Priorita | Obnovit ročník Punk Island 2002, dořešit rozpory ročníků 2003 a 2006 a ověřit identity účinkujících; dále rozšiřovat koncertní historii až do hloubky 10 hran. |
-| Další krok | Dohledat ročník Punk Island 2002 a obnovit jeho line-up z dobových archivů; ověřit přesné datum a místo. Akce zapisovat do `event_{YYYY}_{prefix}.json`. |
+| Aktivní výzkumná větev | **Proti směru – samostatná koncertní historie a síť společných akcí** |
+| Stav právě probíhajícího hledání | **Bandzone archiv uvádí 178 koncertních položek za roky 2007–2026. Uloženy tři samostatné eventy z roku 2026; všechny účasti zatím vedeny jako zveřejněný program, nikoli potvrzené odehrání.** |
+| Priorita | Rozšířit koncertní historii Proti směru přes jednotlivé detaily koncertů, turné Starých Pušek 2022 a společné archivy The Fialky 2008–2009; z každé akce vytěžit celý doložený line-up a místa až do hloubky 10 hran. |
+| Další krok | Otevřít jednotlivé zastávky turné Starých Pušek 2022 s hostujícími Proti směru, deduplikovat proti `index.json` a doplnit eventy, venues, účinkující a zdroje. Poté zpracovat koncerty z archivů The Fialky 2008–2009 a ročníkové archivy Proti směru 2007–2013. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -31,20 +31,18 @@ Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesm
 
 ### Právě prohledávám
 
-- **Aktivní větev:** The Fialky – koncertní síť roku 2026, společné podzimní turné God Save The Punk II se SPS.
-- **Profil The Fialky:** doplněno město Praha, punk rock / 77 punk, vznik 2. 2. 2000, oficiální web, Facebook, Bandzone, booking e-mail a telefon, členové a historie sestavy.
-- **Profil SPS:** doplněno město Praha, punk, vznik 1988, Bandzone, veřejný kontaktní e-mail a současná sestava.
-- **Turné:** oficiální oznámení z 13. 9. 2026 potvrzuje 12 zastávek a 11 odlišných fyzických míst: MC Fabrika (České Budějovice), MKS (Kolín), Rock Café (Praha; 2 data), Bílej Medvěd (Plzeň), První Patro (Brno), MC Kotelna (Litomyšl), Divadlo Pod Čarou (Písek), Barrák (Ostrava), KD Klobučan (Valašské Klobouky), Willax Club (Mladá Boleslav), KD Vltava (Kralupy nad Vltavou).
-- **Rozsah této větve:** sbírat a doplňovat kapely a pořadatelská místa; koncerty a turné používat jako důkazy vazeb. Nezakládat duplicitní event záznamy.
-- **Místa doplněná:** MC Fabrika, Městský společenský dům Kolín, Rock Café, Bílej Medvěd, První Patro, MC Kotelna, Divadlo Pod čarou, Barrák, KD Klobučan, Willax Club a KD Vltava.
-- **Neuzavřené údaje:** adresa KD Vltava zatím null (kontakt KaSS potvrzuje provozovatele, nikoli přesnou adresu prostoru); u Bílej Medvěd zůstává k ověření, zda koncertní označení míří na halu nebo pub ve stejném areálu.
-- **Další místa z oficiálního archivu 2026:** Camping Rybníky Opatovce (Punkáči deťom, 28. 8. 2026) a Staré koupaliště, Říčany/Radošovice (Starák Fest, 14. 8. 2026). Založeny samostatné venue profily.
-- **Neuzavřené údaje:** adresa KD Vltava, přesné vymezení prostoru Bílej Medvěd, adresa/GPS Camping Rybníky a adresa/GPS Starého koupaliště zůstávají null, dokud nebudou doloženy.
-- **Další úkol:** pokračovat kapelami z line-upů Punkáči deťom a Starák Fest; nejprve deduplikovat proti `index.json`, zahraniční kapely pouze evidovat, české a slovenské dále propojovat s koncertní historií.
-- **Pozastavená větev:** Punk Island SK – Dobrohošť 2002–2008; její úkoly zůstávají zachovány.
-- **Pravidlo souborů akcí:** `event_{YYYY}_{prefix}.json`; YYYY z `date_from`, prefix první dvě písmena normalizovaného názvu.
+- **Aktivní větev:** Proti směru (Opava, CZ; vznik 2001; punk rock / Oi! / streetpunk).
+- **Koncertní archiv:** Bandzone profil uvádí 178 koncertních položek a ročníkové archivy 2007–2026. Archiv je rozcestník; jednotlivé účasti se zapisují až po kontrole detailní stránky nebo dalšího nezávislého zdroje.
+- **Uložené eventy 2026:**
+  - 9. 1. – BOYS ARE BACK IN TOWN, Lidový dům Opava; Proti Směru, Staré Pušky, Degradace.
+  - 16. 5. – Proti Směru a Štamgasti v Nové Korzo, Ružomberok; 20:00, adresa Panská 1, 034 01.
+  - 27.–29. 8. – PUNKÁČI DEŤOM, Kemping Opatovce; Proti Směru v částečném výpisu programu.
+- **Nové entity:** profil Štamgasti (minimální, identita a původ neověřeny); venue Lidový dům Opava (adresa null) a Nové Korzo Ružomberok (adresa doložena).
+- **Nové soubory:** `event_2026_bo.json`, `event_2026_pr.json`, `event_2026_pu.json`, `band_st.json`, `venue_li.json`, `venue_no.json`, `source_bo.json`, aktualizované `source_pr.json`, `source_pu.json`, `band_pr.json`, `index.json`, `status.json`.
+- **Stav ověření:** všechny tři eventy mají `event_status: unknown`; Bandzone dokládá zveřejněný program, ne nezávisle skutečné odehrání. Nové záznamy jsou pending.
+- **Další kandidáti:** 2022 – turné Starých Pušek s hostujícím Proti Směru (Rock Café Praha, Summer Punk Párty Volyně, Klub Mír Uherské Hradiště, Country Club Lucie Hradec Králové, Melodka Brno, Divadlo pod lampou Plzeň, Barrák Ostrava); 2008–2009 – společné koncerty v archivech The Fialky. Tyto položky zatím nejsou přidány jako eventy.
+- **Pozastavené větve:** Punk Island SK – Dobrohošť 2002–2008 a The Fialky 2026; jejich úkoly zůstávají zachovány níže a ve status.json.
 - **Produkční import:** zakázán.
-
 
 ---
 
