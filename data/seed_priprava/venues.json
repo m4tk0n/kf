@@ -1182,7 +1182,9 @@
       "src-venue-ponorka-litvinov"
     ],
     "verification": "address_confirmed",
-    "event_ids": [],
+    "event_ids": [
+      "the-peacemakers-2026-08-29-litvinov-ponorka-temca"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -1673,7 +1675,8 @@
     ],
     "verification": "address_and_coordinates_confirmed",
     "event_ids": [
-      "nezfales-houba-2026-09-04-litomerice-baronka"
+      "nezfales-houba-2026-09-04-litomerice-baronka",
+      "riot-chaos-2026-09-19-litomerice-baronka"
     ],
     "status": "pending",
     "gps": null,
@@ -9318,7 +9321,9 @@
       "src-totalni-nasazeni-archive-2002"
     ],
     "verification": "historical_event_archive_only",
-    "event_ids": [],
+    "event_ids": [
+      "pekne-slanej-fest-2025-slany"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -12670,6 +12675,25 @@
     "verification": "Darkzin event archive identifies venue and address.",
     "event_ids": [
       "interpunkce-2026-11-28-kolin-hardcore-night"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "u-konvalinku-ceska-skalice",
+    "name": "Hospoda U Konvalinků",
+    "city": "Česká Skalice",
+    "country_code": "CZ",
+    "address": "Husovo náměstí 14, Česká Skalice, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-double-shot-2026"
+    ],
+    "verification": "Oficiální kalendář města Česká Skalice uvádí adresu místa.",
+    "event_ids": [
+      "naterova-hmota-2026-03-21-ceska-skalice-double-shot"
     ],
     "status": "pending",
     "gps": null,
