@@ -4,8 +4,8 @@
     "key": "band-lecsapunk",
     "name": "Lecsapunk",
     "name_normalized": "lecsapunk",
-    "country": null,
-    "country_code": null,
+    "country": "HU",
+    "country_code": "HU",
     "city": null,
     "city_id": null,
     "genres": [],
@@ -45,9 +45,18 @@
           "name",
           "festival_participation"
         ]
+      },
+      {
+        "key": "source-cestujuci-punk-island-bratislava-2026",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "country",
+          "event_participation"
+        ]
       }
     ],
-    "notes": "Kapela uvedená v reportu nebo plánovaném line-upu Punk Island vol. 3 (2004). Profil čeká na samostatné ověření; neznámé údaje zůstávají null.",
+    "notes": "Kapela uvedená v reportu nebo plánovaném line-upu Punk Island vol. 3 (2004). Profil čeká na samostatné ověření; neznámé údaje zůstávají null. Další položka Cestujúci Punk Island vol. 2 (18. 12. 2026) uvádí Lecsapunk s označením (H), což ukazuje na Maďarsko; identita vůči staršímu záznamu Punk Island 2004 zůstává k ověření.",
     "status": "pending"
   }
 ]
