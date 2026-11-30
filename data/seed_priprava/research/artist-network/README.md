@@ -136,3 +136,4 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Zpřesněny profily PDP / Poďme do práce, Hospital Bukra, Drek u pest, Przeciw, Ska-Pécs a Ex-Tip podle specializovaných a lokálních zdrojů.
 - Oficiální biografie nyní dokládají také Slobodnou Európu (Bratislava, punk rock) a Odpad (Martin, punk). Hasiaci prístroj má doplněn další nezávislý profilový zdroj.
 - U nejednoznačných jmen zůstávají pole prázdná. Nejsou doplňovány domnělé profily podle podobného názvu.
+- Aktuální kontrola po této dávce: 133/133 band ID má existující profil, všechny zdrojové vazby jsou platné a bez duplicit. Úplná pole country + genres + city + url má 59 profilů; zbývá doplnit zemi u 46, žánr u 67, město u 72 a URL u 70 profilů. Neznámé údaje se nedoplňují odhadem.
