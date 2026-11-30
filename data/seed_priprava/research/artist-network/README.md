@@ -73,3 +73,10 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 - Ověřeno: všechny tři soubory mají správné cesty v `index.json`; osm omylem vytvořených souborů `event_2018_tf.json` až `event_2025_tf.json` bylo odstraněno a jejich indexové záznamy vyčištěny.
 - Odstraněn také nepoužitý zdroj `source-thefialky-concert-archive-2018-2025` a jeho vazba z profilu kapely. Archivní roky 2018–2025 nebyly do seedu zapsány.
 - Produkční import nebyl proveden.
+
+
+## Rekurzivní větev Bulač – 1. 12. 2026
+
+- Přidán event Po nás potopa vol.3 (17. 4. 2026) v Rock Hill music clubu; celý line-up: Zákaz konzumace, Bulač a Štolwerk Děhylov.
+- Založena venue Rock Hill music club s ověřenou adresou a nové profily účinkujících. Neověřená identita Štolwerk Děhylov zůstává unclassified.
+- Další krok: pokračovat přes koncertní archiv Zákaz konzumace, Bulač a ostatní nové kapely; hloubka až 10 hran, bez produkčního importu.

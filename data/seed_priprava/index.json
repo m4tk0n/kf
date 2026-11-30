@@ -12,7 +12,9 @@
     "band-inseminacni-stanice": "band_in.json",
     "band-einhorn-krieger": "band_ei.json",
     "band-bulac": "band_bu.json",
-    "band-drtimosaz": "band_dr.json"
+    "band-drtimosaz": "band_dr.json",
+    "band-zakaz-konzumace": "band_za.json",
+    "band-stolwerk-dehylov": "band_st.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -22,7 +24,8 @@
     "event-den-horniku-na-lazarce-2026-08-29-nyrany": "event_2026_de.json",
     "event-vyvrhells-v-parlaci-2026-09-12-plzen": "event_2026_vy.json",
     "event-sas-tbn-2026-02-20-stribro": "event_2026_sa.json",
-    "event-bulac-drtimosaz-sas-tbn-2026-03-21-plzen": "event_2026_bu.json"
+    "event-bulac-drtimosaz-sas-tbn-2026-03-21-plzen": "event_2026_bu.json",
+    "event-po-nas-potopa-vol-3-2026-04-17-ostrava": "event_2026_po.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -31,7 +34,8 @@
     "venue-baronka-litomerice": "venue_ba.json",
     "venue-hospoda-na-lazarce-nyrany": "venue_ho.json",
     "venue-parlament-club-plzen": "venue_pa.json",
-    "venue-restaurace-peronka-stribro": "venue_re.json"
+    "venue-restaurace-peronka-stribro": "venue_re.json",
+    "venue-rock-hill-music-club-ostrava": "venue_ro.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -67,6 +71,10 @@
     "source-sas-official-website": "source_sa.json",
     "source-stamp-out-system-bandzone-profile": "source_st.json",
     "source-sas-den-horniku-report": "source_sa.json",
-    "source-sas-plzenskahudba-archive": "source_sa.json"
+    "source-sas-plzenskahudba-archive": "source_sa.json",
+    "source-po-nas-potopa-bandzone-event": "source_po.json",
+    "source-zakaz-konzumace-bandzone-profile": "source_za.json",
+    "source-rock-hill-official-profile": "source_ro.json",
+    "source-rock-hill-firmycz-profile": "source_ro.json"
   }
 }

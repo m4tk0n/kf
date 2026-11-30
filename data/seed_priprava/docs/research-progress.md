@@ -572,3 +572,13 @@ Počítání hran: Band–Event = 1, Event–Band = 2, Band–Event = 3. Vazby E
 ### Další krok
 
 Pokračovat od hloubky 4 přes archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System. Rozšířit koncertní archiv E!E a S.A.S.; u každé nové akce zpracovat celý line-up, místo a zdroje. Samostatně vyřešit adresní rozpor Lucky Pery a dohledat potvrzení skutečného odehrání koncertů s event_status unknown.
+
+
+## Bulač – Po nás potopa vol.3 (2026-12-01)
+
+- **17. 4. 2026 – Po nás potopa vol.3**, Rock Hill music club, Ostrava, 17:00–6:00 následujícího dne. Bandzone detail uvádí Zákaz konzumace, Bulač a Štolwerk Děhylov; archiv Bulače řadí akci mezi proběhlé koncerty. Stav eventu: held.
+- Založeny profily Zákaz konzumace (Havířov, garage-punk, vznik 2018) a minimální unclassified profil Štolwerk Děhylov bez odvozování sídla z názvu.
+- Založeno Rock Hill music club, adresa 28. října 258/296, 709 00 Ostrava; potvrzeno oficiálním webem a Firmy.cz.
+- Hloubka výzkumu nastavena na 10 hran. Další krok: prověřit koncertní historii Zákaz konzumace a další koncerty Bulače; žádný produkční import.
+
+Aktuální počty: 15 kapel, 9 akcí, 8 míst, 38 zdrojů.

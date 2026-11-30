@@ -1,22 +1,26 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "S.A.S. / T.B.N. / E!E / Stamp Out System – next 3-edge network",
+  "current_batch": "Bulač – další koncerty a navazující line-up",
   "scope": {
     "root_band_keys": [
       "band-sas",
       "band-tbn",
       "band-ee",
-      "band-stamp-out-system"
+      "band-stamp-out-system",
+      "band-vision-days",
+      "band-inseminacni-stanice",
+      "band-bulac",
+      "band-drtimosaz"
     ],
-    "depth_limit": 3,
+    "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 13,
-    "events": 8,
-    "venues": 7,
-    "sources": 34
+    "bands": 15,
+    "events": 9,
+    "venues": 8,
+    "sources": 38
   },
   "completed_paths": [
     {
@@ -57,6 +61,14 @@
         "event-vyvrhell-fest-2026-02-07-plzen",
         "band-sas",
         "event-den-horniku-na-lazarce-2026-08-29-nyrany"
+      ]
+    },
+    {
+      "root": "band-bulac",
+      "depth": 1,
+      "path": [
+        "band-bulac",
+        "event-po-nas-potopa-vol-3-2026-04-17-ostrava"
       ]
     }
   ],
@@ -146,6 +158,18 @@
       "depth": 0,
       "status": "open",
       "description": "Vyřešit rozpor mezi městem Olomouc v hlavičce Bandzone a Zábřehem v biografickém textu Punk Floid."
+    },
+    {
+      "key": "expand-zakaz-konzumace-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Zákaz konzumace a navázat přes další relevantní akce."
+    },
+    {
+      "key": "expand-stolwerk-identity",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit samostatnou identitu Štolwerk Děhylov; do té doby ponechat unclassified."
     }
   ],
   "notes": [
@@ -155,6 +179,7 @@
     "U Lucky Pery je adresa ponechána null kvůli rozporu zdrojů.",
     "Země jsou v polích country/country_code uloženy jako ISO alpha-2 kódy, nikoli jako číselná ID.",
     "Produkční import nebyl proveden.",
-    "S.A.S. má samostatné přímé zdroje pro zprávu po Dni horníků, archiv koncertů a oznámení VYVRHELLS V PARLÁČI."
+    "S.A.S. má samostatné přímé zdroje pro zprávu po Dni horníků, archiv koncertů a oznámení VYVRHELLS V PARLÁČI.",
+    "Přidán event Po nás potopa vol.3 17. 4. 2026; Bandzone uvádí účinkující Zákaz konzumace, Bulač a Štolwerk Děhylov. Rock Hill music club má ověřenou adresu 28. října 258/296."
   ]
 }

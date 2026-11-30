@@ -1,0 +1,61 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-rock-hill-music-club-ostrava",
+    "name": "Rock Hill music club",
+    "name_normalized": "rockhillmusicclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": "28. října 258/296, 709 00 Ostrava",
+    "postal_code": "70900",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://rockhillclub.cz/",
+    "website_domain": "rockhillclub.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": "https://www.facebook.com/rockhillmusicclub/",
+    "facebook_verification_status": "verified",
+    "facebook_verified_at": "2026-12-01",
+    "phone": "+420 732 833 539",
+    "email": "rockhillclub@gmail.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Underground hudební klub v ostravských Hulvákách; pořádá koncerty a kulturní akce.",
+    "operator": "Rock Hill s.r.o.",
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-rock-hill-official-profile",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "website",
+          "phone",
+          "email",
+          "description"
+        ]
+      },
+      {
+        "key": "source-rock-hill-firmycz-profile",
+        "role": "venue_directory",
+        "supports": [
+          "address",
+          "phone",
+          "email"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": "Adresa 28. října 258/296 je potvrzena oficiálním webem klubu a Firmy.cz."
+  }
+]
