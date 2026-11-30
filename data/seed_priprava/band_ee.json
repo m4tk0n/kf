@@ -4,8 +4,10 @@
     "key": "band-ee",
     "name": "E!E",
     "country": "CZ",
-    "genres": [],
-    "classification": "unclassified",
+    "genres": [
+      "punk rock'n'roll"
+    ],
+    "classification": "priority_cz_sk_punk",
     "sources": [
       {
         "key": "source-punkgen-2006-program",
@@ -14,9 +16,26 @@
           "name",
           "festival_participation"
         ]
+      },
+      {
+        "key": "source-visiondays-event-2026-02-06-bandzone",
+        "role": "band_profile_and_event",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "event_participation"
+        ]
       }
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
-    "status": "pending"
+    "status": "pending",
+    "name_normalized": "ee",
+    "country_code": "CZ",
+    "city": "Příbram",
+    "genre": "punk rock'n'roll",
+    "confidence": 0.94,
+    "description": "Česká punkrock'n'rollová kapela z Příbrami; profil Bandzone uvádí sestavu od roku 1993."
   }
 ]
