@@ -1,7 +1,7 @@
 # Artist Network – pracovní checkpoint
 
 Aktualizováno: 2026-11-30  
-Větev: **The Fialky 2026 → PUNKROCK ON THE ROAD → festivalové a klubové vazby**  
+Větev: **The Fialky 2026 → úplný archiv koncertů → line-upy, místa a rekurze**  
 Repozitář: `m4tk0n/kf`, větev `main`
 
 ## Aktuální stav seedu
@@ -49,17 +49,18 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 
 ## Poslední dávka – The Fialky 2026
 
-- Z oficiálního archivu a oznámení kapely doplněno samostatné turné **PUNKROCK ON THE ROAD – TOUR 2026** s 11 zastávkami od 14. 2. do 17. 4. 2026.
-- Založeno 11 eventů a nadřazený záznam turné; všechny zastávky propojeny s The Fialky, Totálním nasazením a Nežfaleš.
-- Doplněn samostatný event Starák Fest 2026 v Říčanech a vazba The Fialky.
-- The Fialky doplněny do existujících eventů Brněnec Fest a Staré Pušky fest; Staré Pušky fest opraven na rozsah 10.–11. 7. 2026.
-- Již existující vazby na The Fialky v akcích Tři sestry 41 let, Houba/Vision Days (23. 1.), Bez Šance Fest XII., Punkáči deťom a 12 zastávkách God Save The Punk II. byly zachovány.
-- Všechna data zůstávají v pracovním seedu; nic nebylo importováno do produkce.
+- Z oficiálního archivu odehraných koncertů The Fialky za rok 2026 byly zpracovány všechny položky od ledna do listopadu; dny označené kapelou jako „nehrajeme“ nebyly převedeny na akce.
+- V seedu je nyní **56 akcí propojených s `band-thefialky`**. Z toho 37 nových samostatných eventů je v `event_2026_tf.json`; ostatní vazby byly doplněny do existujících eventů.
+- Založeno turné **PUNKROCK ON THE ROAD – TOUR 2026** s 11 zastávkami a nadřazenou vazbou v `tour.json`.
+- Zachováno všech 12 eventů turné **God Save The Punk II. 2026** a doplněna vazba na festivaly Starák Fest, Punkáči deťom, Brněnec Fest, Staré Pušky fest, Kravín Fest, Bez Šance Fest XII. a další koncerty/festivaly z archivu.
+- U Starých Pušek fest a Kravín Fest byl rozsah dat upraven podle doloženého vícedenního průběhu; časy The Fialky jsou vedeny jako časy vystoupení, ne začátek celé akce.
+- Nic nebylo importováno do produkce.
 
 ## Nedokončená větev – The Fialky 2026
 
-1. Pokračovat zbývajícími položkami oficiálního archivu The Fialky z ledna až září 2026, které zatím nemají event v seedu (Winter punk mini tour, Zimní Brněnec, samostatné koncerty a festivaly).
-2. U každé položky ověřit shodu data, města a místa proti existujícím eventům; nevytvářet duplicity.
-3. Doplnit přesná venue pro 9 zastávek PUNKROCK ON THE ROAD, kde zatím zůstává venue_key null, a normalizovat kompletní line-upy včetně střídajícího supportu.
-4. Z každé nové akce rozšířit line-up, místa, pořadatele a prioritní CZ/SK kapely; pokračovat rekurzí až do hloubky 10 hran.
-5. Žádný import do produkce.
+1. Doplnit a ověřit přesná fyzická místa u eventů, kde zatím `venue_key` zůstává null; zejména 9 zastávek PUNKROCK ON THE ROAD a festivalové areály.
+2. Rozšířit částečné line-upy na kompletní programy podle oficiálních rozpisů a zdrojů pořadatelů; střídající support PUNKROCK ON THE ROAD přiřazovat jen tam, kde je doložen pro konkrétní zastávku.
+3. Z každého eventu projít ostatní účinkující, pořadatele, festivaly a místa; nové prioritní CZ/SK kapely zařazovat do fronty koncertní historie.
+4. Pokračovat rekurzí až do hloubky 10 hran, deduplikovat každou novou akci a zaznamenávat konkrétní zdroje vazeb.
+5. Poté projít aktuální koncertní kalendář The Fialky pro rok 2027 a další roky, odděleně od archivu odehraných koncertů.
+6. Žádný import do produkce.
