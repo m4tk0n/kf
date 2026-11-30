@@ -328,3 +328,10 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 
 - Dodatečné ověření Moskyta: detail koncertu 7. 5. 2011 potvrzuje adresu Kozinova 46; adresa byla doplněna k historickému venue záznamu a zdroj připojen k akci.
 - Aktualizovaný počet zdrojů: 857.
+
+
+## PUNKGEN 2026 – další propojení (30. 11. 2026)
+- Přidáno 12 záznamů do výzkumné sítě z koncertního kalendáře PUNKGEN. Jeden záznam (Brno 18. 4.) byl sjednocen s již existujícím ID `punkgen-2026-brno-04-18`, takže do centrálního `events.json` přibylo 11 nových akcí.
+- Doplněny akce PUNKREAS v Ružomberku a Košicích, DF v Bardejově, ZLOČIN v Popradu a koncertní větev MY O VLKOCH v Bratislavě, Brně, Košicích, Prešově, Banské Bystrici a Olomouci.
+- Doplněn report PUNKGEN pro Chatu Hrešná 11. 9. 2026. Všechny nové akce mají existující kapelní profily a místa; nové band ani venue profily nebylo třeba zakládat.
+- Centrální seed nyní: 2 115 akcí, z toho 374 v roce 2026. Vše pending; produkce beze změny.
