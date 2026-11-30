@@ -3790,7 +3790,8 @@
       "src-slobodna-europa-last-tour-2026",
       "src-slobodna-europa-melodka-2026",
       "src-slobodna-europa-barrak-2026",
-      "src-slobodna-europa-lucerna-2026"
+      "src-slobodna-europa-lucerna-2026",
+      "src-slobodna-europa-concertarchives"
     ],
     "verification": "country_of_origin_labelled_by_event_listing",
     "event_ids": [
@@ -13695,6 +13696,86 @@
     "status": "pending",
     "city": "Prešov",
     "url": "https://www.chikiliki.sk/",
+    "phone": null
+  },
+  {
+    "id": "sargazmus",
+    "name": "Sargazmus",
+    "country_code": "SK",
+    "genres": [],
+    "sources": [
+      "src-punkgen-2025-archive"
+    ],
+    "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fosgen",
+    "name": "F.O.S.GEN",
+    "country_code": "CZ",
+    "genres": [],
+    "sources": [
+      "src-punkgen-2025-archive"
+    ],
+    "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "bokom-okolky",
+    "name": "Bokom Okolky",
+    "country_code": "SK",
+    "genres": [],
+    "sources": [
+      "src-punkgen-2025-archive"
+    ],
+    "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "kazostroj",
+    "name": "Kazostroj",
+    "country_code": "SK",
+    "genres": [],
+    "sources": [
+      "src-punkgen-2025-archive"
+    ],
+    "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "retarders",
+    "name": "Retarders",
+    "country_code": "CZ",
+    "genres": [],
+    "sources": [
+      "src-punkgen-2025-archive"
+    ],
+    "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
     "phone": null
   }
 ]
