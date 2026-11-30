@@ -119,7 +119,8 @@
     "2026-11-30: doplněny ověřené adresy a GPS u míst objevených v koncertním archivu Jakofakt? (Pohoda Club Sedlčany, Rockle České Budějovice, Hostinec U Králů Mirotice, U Vodníka Třeboň, Vildův mlýn Jistebnice a Hostinec U Štálichů Čížová); Palackého sady doplněny o oficiální městský zdroj. Neověřené adresy ostatních míst zůstaly null.",
     "2026-11-30: do events.json přidáno 24 koncertních záznamů z oficiálního programu Klubu 007 Strahov (listopad 2026 až leden 2027), včetně sestav a vazeb na kapely. Uloženy i nové minimální profily 8 českých interpretů uvedených v programu. Záznamy jsou pending.",
     "2026-11-30: doplněno 28 koncertních záznamů z oficiálního koncertního archivu Jakofakt? za roky 2022–2026. Záznamy obsahují doložené sestavy, místa a vazby na existující kapely; nové spoluúčinkující byly přidány jako pending profily s dosud neověřenými podrobnostmi. U festivalového koncertu 21.11.2026 doplněna sestava podle webu Benjaming's Clan a Písek.info.",
-    "2026-11-30: ověřeny a doplněny profily kapel Indiánská Rezervace (vznik 2011, Hrádek u Rokycan), Plesnivý Fazole (Karlovy Vary, vznik 1998), Doživotní Lekce (Horní Loděnice, sestava a vydání) a Nízká Úroveň (Rokycany, vznik 2013, ska punk); přidán ověřený profil a adresa klubu U Pardála, U Spilky 90, Rokycany. Přidány tři zdroje, všechny záznamy zůstávají pending. Instalační SQL seed 70–74 zůstává k regeneraci."
+    "2026-11-30: ověřeny a doplněny profily kapel Indiánská Rezervace (vznik 2011, Hrádek u Rokycan), Plesnivý Fazole (Karlovy Vary, vznik 1998), Doživotní Lekce (Horní Loděnice, sestava a vydání) a Nízká Úroveň (Rokycany, vznik 2013, ska punk); přidán ověřený profil a adresa klubu U Pardála, U Spilky 90, Rokycany. Přidány tři zdroje, všechny záznamy zůstávají pending. Instalační SQL seed 70–74 zůstává k regeneraci.",
+    "2026-11-30: doplněny ověřené adresy klubů cross][club Praha (oficiální web: Plynární 1096/23) a HiFi Club Plzeň (Firmy.cz a bbkult.net: náměstí Republiky 105/12, shodný telefon). U historického Cross v Plzni a současné Agory Chrudim nebyla identita/adresa zaměněna; nejednoznačnost Agory zůstává otevřená. Všechny záznamy pending; SQL seed vyžaduje regeneraci."
   ],
   "seed_status": "pending",
   "seed_integrity": {
@@ -127,7 +128,7 @@
       "events": 2050,
       "bands": 538,
       "venues": 593,
-      "sources": 606,
+      "sources": 609,
       "tours": 20
     },
     "allPending": true,
