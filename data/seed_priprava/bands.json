@@ -2736,7 +2736,8 @@
       "src-spots-krenovka-2025",
       "src-interpunkce-sekec-sypec-2026",
       "src-interpunkce-azyl-2026",
-      "src-interpunkce-kolin-2026"
+      "src-interpunkce-kolin-2026",
+      "src-interpunkce-tunel-release-2026"
     ],
     "verification": "Český rozhlas describes Interpunkce as a Prague hardcore-punk band active since 2010/officially 2015; Bandzone confirms city and genre.",
     "event_ids": [
@@ -2746,7 +2747,8 @@
       "spots-2025-11-28-praha-krenovka-30-years",
       "interpunkce-2026-05-29-boskovice-prostor",
       "interpunkce-2026-08-29-liberec-azyl-17-years",
-      "interpunkce-2026-11-28-kolin-hardcore-night"
+      "interpunkce-2026-11-28-kolin-hardcore-night",
+      "interpunkce-2026-12-12-praha-tunel-release"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -10372,10 +10374,13 @@
     "country_code": "CZ",
     "genres": [],
     "sources": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-interpunkce-tunel-release-2026"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2024_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "interpunkce-2026-12-12-praha-tunel-release"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -20252,6 +20257,42 @@
     "verification": "Identified in the lineup of a sourced event; further identity/profile verification pending.",
     "event_ids": [
       "the-peacemakers-2026-08-29-litvinov-ponorka-temca"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "sarayevo",
+    "name": "Sarayevo",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-interpunkce-tunel-release-2026"
+    ],
+    "verification": "name_and_event_participation_confirmed_by_Czechcore_event_listing; band_identity_and_origin_unverified",
+    "event_ids": [
+      "interpunkce-2026-12-12-praha-tunel-release"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "city": null,
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "brvdboi",
+    "name": "Brvdboi",
+    "country_code": null,
+    "genres": [],
+    "sources": [
+      "src-interpunkce-tunel-release-2026"
+    ],
+    "verification": "name_and_event_participation_confirmed_by_Czechcore_event_listing; band_identity_and_origin_unverified",
+    "event_ids": [
+      "interpunkce-2026-12-12-praha-tunel-release"
     ],
     "tour_ids": [],
     "status": "pending",
