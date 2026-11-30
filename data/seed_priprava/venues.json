@@ -949,9 +949,11 @@
     "address": "Chaloupeckého 1903/6, 169 00 Praha 6, Česká republika",
     "source_ids": [
       "src-venue-klub-007",
-      "src-houba-2000-02-16-praha-klub-007-strahov"
+      "src-houba-2000-02-16-praha-klub-007-strahov",
+      "src-klub007-official-contact",
+      "src-klub007-program-2026"
     ],
-    "verification": "address_confirmed",
+    "verification": "Official Klub 007 contact page confirms the club's address at Koleje ČVUT, Blok 7, Chaloupeckého 1903/6; official program provides 2026 concerts.",
     "event_ids": [
       "fialky-2025-09-26-praha",
       "rozpor-2024-06-14-praha",
@@ -10570,12 +10572,13 @@
     "name": "Agora",
     "city": "Chrudim",
     "country_code": "CZ",
-    "address": null,
+    "address": "Štěpánkova 92, 537 01 Chrudim, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-volant-official-archive-2003-2004"
+      "src-volant-official-archive-2003-2004",
+      "src-agora-chrudim-event"
     ],
-    "verification": "historical_event_archive_only",
+    "verification": "Bandzone event listing confirms Agora in Chrudim as the venue for Riot Punx Chrudim on 7.11.2026 and provides the address Štěpánkova 92.",
     "event_ids": [
       "volant-2003-12-12-chrudim-agora"
     ],
@@ -11514,5 +11517,25 @@
     "gps": null,
     "phone": null,
     "url": "https://www.facebook.com/hifi.klub.plzen/"
+  },
+  {
+    "id": "sport-bar-penalta-prerov",
+    "name": "Sport Bar Penalta",
+    "city": "Přerov",
+    "country_code": "CZ",
+    "address": "Na Odpoledni 347/5, 750 02 Přerov, Česká republika",
+    "coordinates": {
+      "latitude": 49.454954,
+      "longitude": 17.441572
+    },
+    "source_ids": [
+      "src-sport-bar-penalta-event"
+    ],
+    "verification": "GoOut confirms the venue, address and coordinates for Slavic Invasion Tour on 21.11.2026.",
+    "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
   }
 ]
