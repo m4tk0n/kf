@@ -8776,5 +8776,123 @@
       "supporting_bands"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-pohoda-club-official",
+    "name": "Pohoda Club Sedlčany – oficiální kontakt",
+    "url": "https://www.pohodaclub.cz/?page_id=37",
+    "publisher": "Pohoda Club",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "address",
+      "phone"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-rockle-darkzin",
+    "name": "Rockle Klub – profil místa a GPS",
+    "url": "https://www.darkzin.cz/kluby-cesko/rockle-klub/",
+    "publisher": "Darkzin",
+    "source_type": "venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "address",
+      "coordinates",
+      "event_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-rockle-official-contact",
+    "name": "Rockle Klub – kontaktní údaje",
+    "url": "https://rockle-klub.metro.biz/?lang=cs",
+    "publisher": "Rockle Klub",
+    "source_type": "venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "address",
+      "phone"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-u-kralu-firmycz",
+    "name": "Hostinec U Králů – adresa provozovny",
+    "url": "https://www.firmy.cz/detail/13333664-hostinec-u-kralu-mirotice.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-u-vodnika-official",
+    "name": "Restaurace U Vodníka Třeboň – oficiální kontakt",
+    "url": "https://www.trebonskyvodnik.cz/",
+    "publisher": "Restaurace a penzion U Vodníka",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "address",
+      "city",
+      "phone"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-vilduv-mlyn-official",
+    "name": "Vildův mlýn – oficiální kontakt a adresa areálu",
+    "url": "https://vilduvmlyn.cz/kontakt/",
+    "publisher": "Vildův mlýn",
+    "source_type": "official_venue_contact",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "address",
+      "city",
+      "coordinates"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-stalichu-firmycz",
+    "name": "Hostinec U Štálichů – adresa",
+    "url": "https://www.firmy.cz/detail/13824938-hostinec-u-stalichu-cizova.html",
+    "publisher": "Firmy.cz",
+    "source_type": "business_listing",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "address",
+      "city"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-palackeho-sady-pisek",
+    "name": "Palackého sady – oficiální profil městského parku",
+    "url": "https://www.pisek.eu/cs/zajimavosti/mestska-zelen/palackeho-sady/",
+    "publisher": "Město Písek",
+    "source_type": "municipal_venue_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "city",
+      "venue_type",
+      "event_use"
+    ],
+    "status": "pending"
   }
 ]
