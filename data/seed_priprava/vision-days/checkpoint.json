@@ -29,7 +29,10 @@
     "Propojeny identifikátory CZ/SK spoluúčinkujících v ročních akcích 2020–2023; fronta navazujících kapel rozšířena na 45.",
     "Doplněny kompletní sestavy z přímých reportů: GLÁDY V PŘED Fest 2024, FO.GO Fest 2024, nAPuNK! 2024, Číro Fest 2024, Punkáči deťom 2023, TrutnOFF 2023 a Brněnecfest 2023.",
     "Doplněny začátky akcí a adresy míst z přímých reportů: FO.GO Fest, KC Labuť, TrutnOFF a Brněnecfest.",
-    "Fronta CZ/SK kapel rozšířena na 99 podle doložených lineupů; zahraniční účinkující zůstávají pouze u akcí."
+    "Fronta CZ/SK kapel rozšířena na 99 podle doložených lineupů; zahraniční účinkující zůstávají pouze u akcí.",
+    "Driák: založeny samostatné roční archivy akcí 2020–2026 a inventáře míst; opraven profil podle oficiální historie a Darkzin (Lánov, vznik 2003, punk rock).",
+    "E!E: založen oficiální kalendář 2025 jako samostatný soubor (74 termínů) a inventář 74 míst.",
+    "The Fialky: založen samostatný archiv 41 koncertů 2025 a inventář 41 míst; ověřen vznik v únoru 2000."
   ],
   "counts": {
     "events_2026": 57,
@@ -47,9 +50,15 @@
     "events_2020": 11,
     "venues_2020": 11,
     "band_profiles_created": 6,
-    "related_bands_in_queue": 99
+    "related_bands_in_queue": 135,
+    "driak_events_2020_2026": 138,
+    "driak_venues_2020_2026": 121,
+    "ee_events_2025": 74,
+    "ee_venues_2025": 74,
+    "the_fialky_events_2025": 41,
+    "the_fialky_venues_2025": 41
   },
-  "current_position": "Další krok: pokračovat rekurzivně v kapelách z fronty. Priorita: Driák, E!E, Houba, The Fialky, Totální nasazení, Volant. U každé získat samostatný archiv koncertů, vytvořit eventy/venues a z každé CZ/SK sestavy přidávat další kapely. Paralelně ověřovat všechny festivalové lineupy Vision Days 2020–2026.",
+  "current_position": "Pokračovat rekurzivně: dokončit lineupy a adresy míst u Driák 2020–2026 a E!E 2025; doplnit další roky E!E, The Fialky a ostatních CZ/SK kapel z fronty. Priorita zůstává provázání kapela–akce–místo a kompletní line-upy.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
@@ -59,7 +68,10 @@
     "venues-2024.json zatím obsahuje pouze pracovní názvy/města a čeká na adresní rešerši.",
     "events-2023.json obsahuje akce s názvy turné 2022, ale konáním v roce 2023; zachovat datum konání jako primární rok a ověřit identitu tour.",
     "Počty a ID míst v jednotlivých ročních souborech zatím nejsou deduplikovány napříč roky; před SQL importem vytvořit jednotný registr fyzických míst.",
-    "R Klub Chrudim: Darkzin uvádí historickou adresu Průmyslová 890, ale bez dat platnosti. Nepropojovat s akcí z 24.02.2023, dokud nebude ověřeno, kde se tehdy koncert konal."
+    "R Klub Chrudim: Darkzin uvádí historickou adresu Průmyslová 890, ale bez dat platnosti. Nepropojovat s akcí z 24.02.2023, dokud nebude ověřeno, kde se tehdy koncert konal.",
+    "E!E kalendář 2025 obsahuje 74 termínů, ale některé názvy míst jsou jen město/oblast; dohledat konkrétní místo a adresu samostatně.",
+    "Driák roční archivy 2020–2026 jsou kandidátní; některé festivalové line-upy nejsou doplněny a čekají na event reporty.",
+    "The Fialky 2025 zahrnuje zahraniční koncerty; u Eggenthalu zatím není ověřena přesná identita místa Underground Club."
   ],
   "next_band_queue": [
     "Driák",
