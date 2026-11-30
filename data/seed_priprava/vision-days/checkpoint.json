@@ -61,7 +61,8 @@
     "Driák 2026: doplněno ověřené vstupné u 13 akcí včetně předprodejních a místních cen; profily Driák a Vision Days doplněny o přímé URL oficiálních log.",
     "Do obecného events.json přidána samostatná akce The Punkavec fest vol. 1 & Jawy narozeniny (17.4.2026, Baronka Litoměřice): čtyři potvrzené kapely, dveře 18:00, koncert 20:00, vstup 300 Kč. Plakát se nepodařilo ověřit, poster_url zůstává null.",
     "Driák 2026: další ověřené ceny doplněny pro Eger Fest, Zelesa fest, Barvy léta, Staré pušky festival, Prasofest, Bez Šance Fest, Hory Open Air a Punkáči deťom.",
-    "Centrální bands.json synchronizován o logo_url pro Driák a Vision Days. Z akce The Punkavec fest 2026 přidány do fronty výzkumu čtyři CZ kapely: Louty, Močový Khameni, Remember The Heroes a SKÚ."
+    "Centrální bands.json synchronizován o logo_url pro Driák a Vision Days. Z akce The Punkavec fest 2026 přidány do fronty výzkumu čtyři CZ kapely: Louty, Močový Khameni, Remember The Heroes a SKÚ.",
+    "2026-11-30: ověřena obousměrná integrace šesti prosincových akcí VISION DAYS do centrálního seed balíčku. Akce 4.12. Žilina, 5.12. Košice, 11.12. Brno, 12.12. Liberec, 18.12. Frýdek-Místek a 19.12. Plzeň jsou v events.json; vazby na profily Vision Days, Driák, E!E a Volant, odpovídající místa a zdroje existují. Pět zastávek 4.12. a 11.–19.12. je propojeno s nadřazeným Ať je na co vzpomínat tour 2026; Košice zůstávají samostatně mimo turné. Všechny záznamy mají status=pending."
   ],
   "counts": {
     "events_2026": 57,
@@ -87,7 +88,7 @@
     "the_fialky_events_2025": 41,
     "the_fialky_venues_2025": 41
   },
-  "current_position": "Pokračovat v ověřování Driák 2026 a doplňování plakátů, pokud budou dostupné jako konkrétní obrazové URL. Pak pokračovat v E!E 2025 zbývajících místech a E!E 2026. Do obecného events.json je přidána samostatná akce The Punkavec fest vol.1.",
+  "current_position": "Pokračovat rekurzivně ve vazbách z českých a slovenských kapel v kompletních lineupech Vision Days 2020–2026. Priorita: Driák a jeho zbývající akce/místa; následně E!E, Houba, Volant, The Fialky a Totální nasazení. Každou novou vazbu zapsat současně do events.json, bands.json, venues.json a sources.json; turné jen při doloženém společném názvu/trase. Poté regenerovat SQL pending seed 70–74 a zkontrolovat integritu.",
   "open_issues": [
     "2026-11-27 Rakovník: oficiální kalendář Vision Days uvádí Dům osvěty, Darkzin uvádí Multižánrový Klub Živák; ověřit.",
     "2025-04-26 Rakovník: archivní název uvádí 2024, datum je 2025; ověřit.",
