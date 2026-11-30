@@ -767,7 +767,8 @@
     "verification": "address_confirmed",
     "event_ids": [
       "punkfloid-volant-2026-11-27-praha-vagon",
-      "jakofakt-2026-04-04-praha-vagon"
+      "jakofakt-2026-04-04-praha-vagon",
+      "antistress-2026-03-20-praha-vagon"
     ],
     "status": "pending",
     "gps": null,
@@ -12301,7 +12302,9 @@
       "src-soukromey-moskyto-bandzone-event-2011"
     ],
     "verification": "venue_name_city_and_address_confirmed_by_concert_event_detail_and_independent_venue_archive",
-    "event_ids": [],
+    "event_ids": [
+      "antistress-2025-05-03-domazlice-moskyto"
+    ],
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -12591,6 +12594,82 @@
     "verification": "Event listing identifies the venue and address; independent verification of the venue's official name is pending.",
     "event_ids": [
       "fosgen-2026-11-06-ostrava-last-system-generator-party"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "usedlost-krenovka-praha",
+    "name": "Usedlost Krenovka",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": "Husitská 22, Praha, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-spots-krenovka-2025"
+    ],
+    "verification": "Official SPOTS event page identifies the venue as the cellar of the Krenovka estate at Husitská 22.",
+    "event_ids": [
+      "spots-2025-11-28-praha-krenovka-30-years"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "prostor-boskovice",
+    "name": "Prostor",
+    "city": "Boskovice",
+    "country_code": "CZ",
+    "address": null,
+    "coordinates": null,
+    "source_ids": [
+      "src-interpunkce-sekec-sypec-2026"
+    ],
+    "verification": "Bandzone event listing identifies venue name and town; street address not provided.",
+    "event_ids": [
+      "interpunkce-2026-05-29-boskovice-prostor"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "azyl-pivni-bar-liberec",
+    "name": "Azyl Pivní Bar",
+    "city": "Liberec",
+    "country_code": "CZ",
+    "address": "Široká 302/31, Liberec, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-interpunkce-azyl-2026"
+    ],
+    "verification": "Event listing identifies venue and address.",
+    "event_ids": [
+      "interpunkce-2026-08-29-liberec-azyl-17-years"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "bar-pod-hodinama-kolin",
+    "name": "BAR Pod Hodinama",
+    "city": "Kolín",
+    "country_code": "CZ",
+    "address": "Legerova 68, Kolín, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-interpunkce-kolin-2026"
+    ],
+    "verification": "Darkzin event archive identifies venue and address.",
+    "event_ids": [
+      "interpunkce-2026-11-28-kolin-hardcore-night"
     ],
     "status": "pending",
     "gps": null,
