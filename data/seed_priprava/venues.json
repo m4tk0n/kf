@@ -2235,16 +2235,17 @@
     "name": "areál u Kulturního domu Manětín",
     "city": "Manětín",
     "country_code": "CZ",
-    "address": null,
+    "address": "Manětín 253, 331 62 Manětín, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-areal-kd-manetin"
     ],
     "event_ids": [
       "sps-2025-06-21-manetin",
       "sps-2024-07-05-manetin"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2343,14 +2344,18 @@
     "city": "Kamýk nad Vltavou",
     "country_code": "CZ",
     "address": null,
-    "coordinates": null,
+    "coordinates": {
+      "latitude": 49.6244322,
+      "longitude": 14.2541257
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-areal-zelesa-kamyk"
     ],
     "event_ids": [
       "sps-2025-05-24-kamyk-nad-vltavou"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2571,15 +2576,16 @@
     "name": "Sklub",
     "city": "Olomouc",
     "country_code": "CZ",
-    "address": null,
+    "address": "17. listopadu 1126/43, 779 00 Olomouc, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-sklub-olomouc"
     ],
     "event_ids": [
       "sps-2024-11-29-olomouc"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2590,15 +2596,19 @@
     "name": "Masters of Rock café",
     "city": "Zlín",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Tyršovo nábřeží 5497, 760 01 Zlín, Česká republika",
+    "coordinates": {
+      "latitude": 49.22825,
+      "longitude": 17.6614444
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-masters-of-rock-cafe-zlin"
     ],
     "event_ids": [
       "sps-2024-11-23-zlin"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2628,15 +2638,16 @@
     "name": "D club Jihlava",
     "city": "Jihlava",
     "country_code": "CZ",
-    "address": null,
+    "address": "Žižkova 1696/15, 586 01 Jihlava, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-d-club-jihlava"
     ],
     "event_ids": [
       "sps-2024-10-04-jihlava"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2723,15 +2734,16 @@
     "name": "Sport centrum Chrášťany",
     "city": "Chřášťany u Prahy",
     "country_code": "CZ",
-    "address": null,
+    "address": "Plzeňská 250, 252 19 Chrášťany, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-sport-centrum-chrastany"
     ],
     "event_ids": [
       "sps-2024-06-15-chrastany-u-prahy"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2761,15 +2773,19 @@
     "name": "ATC Merkur",
     "city": "Pasohlávky",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Pasohlávky 114 E, 691 22 Pasohlávky, Česká republika",
+    "coordinates": {
+      "latitude": 48.9003579,
+      "longitude": 16.569331
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-atc-merkur-pasohlavky"
     ],
     "event_ids": [
       "sps-2024-05-24-pasohlavky"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2780,15 +2796,16 @@
     "name": "kulturní dům Lesnice",
     "city": "Lesnice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Lesnice 168, 789 01 Lesnice, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-kulturni-dum-lesnice"
     ],
     "event_ids": [
       "sps-2024-05-11-lesnice"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
