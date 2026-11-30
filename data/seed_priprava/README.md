@@ -111,3 +111,10 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 - Další větev z Fajrontu: Dáša Fon Fľaša (Žilina) – 14 vybraných akcí z koncertního archivu 2020; archiv uvádí 42 akcí za tento rok, zbývající záznamy a roky 2021–2023 čekají na vytěžení.
 - Pivnica (Banská Bystrica) – doplněn profil, diskografie a doložená společná akce s Fajrontem a Sicherhatesystem 18. 9. 2026 v Noise baru.
+
+
+## Koncertní síť 2026 – sloučení do centrálního seedu (30. 11. 2026)
+- Do centrálního `events.json` bylo doplněno 54 nových akcí z výzkumné sítě. Šest dalších záznamů už existovalo a bylo obohaceno bez vytváření duplicit.
+- U Zimního Jakofakt mini FESTu byl opraven název Benjaming's Clan a doplněn časový program všech šesti kapel. U St. Patrick's Party v Písku bylo sjednoceno stabilní ID a doplněn další zdroj.
+- Aktuální centrální počty: **2 104 akcí (363 v roce 2026), 792 kapel, 685 míst, 843 zdrojů a 20 turné**. Všechny záznamy zůstávají `pending`.
+- Instalační SQL seed 70–74 nebyl regenerován a je označen jako zastaralý. Produkční katalog ani databáze nebyly změněny.
