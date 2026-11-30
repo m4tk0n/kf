@@ -290,9 +290,9 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 
 
 ## Koncertní síť 2026 – čtvrtý průchod: Jakofakt?, Zeměžluč a festivalové line-upy (30. 11. 2026)
-- Doplněno 14 akcí: 11 koncertních termínů Jakofakt? (Blatná, Písek, Poděbrady, Praha, Třeboň, Jistebnice, Hlavatce, Strakonice), Zelesa fest 2026 (22.–23. 5.), Punk Fest Chrudim VI (7.–8. 8.) a 40 LET ZEMĚŽLUČ (20. 11.).
+- Doplněno 15 akcí: 11 koncertních termínů Jakofakt? (Blatná, Písek, Poděbrady, Praha, Třeboň, Jistebnice, Hlavatce, Strakonice), Zelesa fest 2026 (22.–23. 5.), Punk Fest Chrudim VI (7.–8. 8.) a 40 LET ZEMĚŽLUČ (20. 11.).
 - U Zelesa festu je zachováno všech 17 účinkujících. U Punk Festu Chrudim je zachováno rozdělení 4 pátečních a 10 sobotních kapel. U výroční akce Zeměžluče je uvedeno všech 5 kapel a doložený začátek v 19:00.
 - Doplněno 18 nových kapelních profilů, které v dosavadním katalogu chyběly: ABH92, El Grafofuna, TrubaDůry, Ohlašovna Požáru, T.B.N., Gomerova pauza na pivo, P.V.A., Skandální přirození, Sladkobol, Bijolit, Lucky Four, Víme proč, Korkonto, Na Hraně, Insania, Idiot Crusoe, Oldskulls a Neklan. Profily jsou záměrně bez ověřené země a žánru, protože použité programy potvrzují zatím pouze název a účast.
-- Přidáno místo Letní kino Chrudim; Areál Zelesa, Sibiř a ostatní místa byla propojena na existující venue záznamy. Nové zdroje dokládají festivalový program Chrudimi a archiv akce 40 LET ZEMĚŽLUČ.
+- Přidáno místo Letní kino Chrudim; Areál Zelesa, Sibiř a ostatní místa byla propojena na existující venue záznamy. Nové zdroje dokládají festivalový program a adresu Letního kina Chrudim, kulturní kalendář Blatné, přesné časy Zimního Jakofakt mini FESTu a archiv akce 40 LET ZEMĚŽLUČ.
 - Souhrn po čtyřech průchodech: 54 unikátních akcí; 115 různých kapel s vazbou na rok 2026; 39 různých míst. Každá akce má doložené dvě hrany Band → Event → Venue.
 - Koncerty uvedené pouze v kalendáři kapely jsou ponechány jako `announced`, i když datum již uplynulo; samotný kalendář nedokazuje, že se vystoupení skutečně uskutečnilo. Produkce beze změny, vše pending.
