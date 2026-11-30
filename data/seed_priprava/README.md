@@ -46,3 +46,11 @@ Neznámé vazby zůstávají prázdné nebo `null`; nevytvářejí se odhadem.
 ## Důležité
 
 `status: "pending"` označuje stav záznamu v přípravném balíčku. SQL seed nyní vytváří skutečné řádky v databázové frontě a ukládá úplný zdrojový payload. Aktuální schvalovací workflow stále umí publikovat pouze běžné návrhy akcí; připravené historické záznamy kapel, míst, zdrojů a turné jsou ve frontě, ale jejich schválení do katalogových tabulek vyžaduje další rozšíření moderace. U historických akcí zůstávají textová ID a neúplné údaje zachovány v payloadu; automaticky se nepřevádějí na databázová ID.
+
+
+## Cena, plakát a logo
+
+- **Akce:** volitelné pole `price` má tvar `{"currency":"CZK","tiers":[{"amount":300,"note":"předprodej"},{"amount":350,"note":"na místě"}]}`. Každá doložená cenová hladina je samostatná položka; `note` může být `null`. U zdarma lze použít částku 0 s poznámkou `zdarma`. Pokud cena není ověřená, pole se vynechá nebo zůstane `null`.
+- **Akce:** volitelné pole `poster_url` je přímá URL plakátu konkrétní akce; neukládat běžnou fotografii nebo výchozí obrázek stránky.
+- **Kapela:** volitelné pole `logo_url` je přímá URL ověřeného loga kapely; neukládat fotografii kapely.
+- Ceny, plakáty a loga musí mít odpovídající zdroj v `sources.json` a odkaz na zdroj v záznamu.
