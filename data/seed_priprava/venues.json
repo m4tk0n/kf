@@ -2962,12 +2962,13 @@
     "name": "Nové Korzo",
     "city": "Ružomberok",
     "country_code": "SK",
-    "address": null,
+    "address": "Panská 1, 034 01 Ružomberok, Slovensko",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-rozpor-2025-ruzo"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive Oficiální městský program uvádí Panská ul. 1 a koncert Rozpor 6. 12. 2025.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
@@ -3472,12 +3473,13 @@
     "name": "Barbar",
     "city": "Zvolen",
     "country_code": "SK",
-    "address": null,
+    "address": "Námestie SNP 36, 960 01 Zvolen, Slovensko",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2026-archive"
+      "src-punkgen-2026-archive",
+      "src-barbar-zvolen-darkzin"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "venue_name_and_city_confirmed_by_punkgen_2026_concert_archive Darkzin uvádí adresu Námestie SNP 36 a koncertní archiv včetně akce s Rozpor 10. 4. 2026.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
@@ -3625,19 +3627,20 @@
     "name": "Pink Whale",
     "city": "Bratislava",
     "country_code": "SK",
-    "address": null,
+    "address": "Nábrežie armádneho generála Ludvíka Svobodu, 811 02 Bratislava, Slovensko",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-pink-whale-contact"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives",
+    "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives Oficiální kontaktní stránka potvrzuje polohu na Nábreží armádneho generála Ludvíka Svobodu.",
     "event_ids": [
       "rozpor-2024-05-25-bratislava"
     ],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://pinkwhale.sk/"
   },
   {
     "id": "fuga-bratislava",
@@ -3697,12 +3700,13 @@
     "name": "Noise bar",
     "city": "Bohuslavice nad Metují",
     "country_code": "CZ",
-    "address": null,
+    "address": "Bohuslavice 201, 549 06 Bohuslavice nad Metují, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-rozpor-2024-moravia"
     ],
-    "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives",
+    "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives Darkzin uvádí adresu Bohuslavice 201 a koncert Rozpor + Distax + Märnø 2. 3. 2024.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
@@ -3799,10 +3803,11 @@
     "name": "Piksla",
     "city": "Břeclav",
     "country_code": "CZ",
-    "address": null,
+    "address": "Národních hrdinů 439, 690 02 Břeclav, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-rozpor-2024-moravia"
     ],
     "verification": "venue_name_and_city_confirmed_by_punkgen_2024_2025_concert_archives",
     "event_ids": [],
@@ -11926,5 +11931,58 @@
     "gps": null,
     "phone": null,
     "url": "https://www.nicoteens.sk/"
+  },
+  {
+    "id": "rock-hill-ostrava",
+    "name": "Rock Hill Music Club",
+    "city": "Ostrava",
+    "country_code": "CZ",
+    "address": "28. října 258/296, 709 00 Ostrava, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-rock-hill-official",
+      "src-rock-hill-visitostrava"
+    ],
+    "verification": "Oficiální web a Visit Ostrava potvrzují koncertní klub a adresu 28. října 258/296.",
+    "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 732 833 539",
+    "url": "https://rockhillclub.cz/"
+  },
+  {
+    "id": "10bar-trnava",
+    "name": "10BAR",
+    "city": "Trnava",
+    "country_code": "SK",
+    "address": "Šrobárova 670/10, 917 01 Trnava, Slovensko",
+    "coordinates": null,
+    "source_ids": [
+      "src-10bar-darkzin"
+    ],
+    "verification": "Darkzin potvrzuje klub, adresu Šrobárova 670/10 a koncertní archiv včetně vystoupení Rozporu 11. 4. 2026.",
+    "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "hospudka-u-pavla-police-nad-metuji",
+    "name": "Hospůdka U Pavla",
+    "city": "Police nad Metují",
+    "country_code": "CZ",
+    "address": "Žděřina 390, 549 54 Police nad Metují, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-u-pavla-firmycz",
+      "src-rozpor-2024-bez-sance"
+    ],
+    "verification": "Firmy.cz uvádí adresu Žděřina 390; Darkzin potvrzuje koncertní areál a pořádání Bez Šance Festu.",
+    "event_ids": [],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
   }
 ]
