@@ -1,0 +1,44 @@
+[
+  {
+    "type": "source",
+    "key": "source-bellafica-bandzone",
+    "title": "Bandzone – Bella Fica",
+    "url": "https://bandzone.cz/bellafica",
+    "domain": "bandzone.cz",
+    "source_type": "band_profile",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.95,
+    "supports": [
+      "name",
+      "city",
+      "country",
+      "genre",
+      "website",
+      "email",
+      "active_periods",
+      "discography"
+    ],
+    "notes": "Profil uvádí Ústí nad Labem, punk/rock, kontaktní údaje, odkaz na oficiální web a nahrávky 2006–2008."
+  },
+  {
+    "type": "source",
+    "key": "source-bellafica-punkcz-interview",
+    "title": "Punk.cz – rozhovor s kapelou Bella Fica",
+    "url": "https://www.punk.cz/index.asp?menu=3&record=7743",
+    "domain": "punk.cz",
+    "source_type": "band_interview",
+    "checked_at": "2026-11-30",
+    "accessed_at": "2026-11-30",
+    "verification_status": "opened",
+    "reliability": 0.95,
+    "supports": [
+      "formed",
+      "city",
+      "members",
+      "lineup_history"
+    ],
+    "notes": "Rozhovor uvádí vznik počátkem října 2005 v Ústí nad Labem a popisuje původní i pozdější sestavu."
+  }
+]
