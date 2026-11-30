@@ -1,0 +1,169 @@
+# K&F – živý stav a deník rekurzivního výzkumu
+
+> **Tento soubor je povinný bod obnovení práce.** Zapisuje se sem, co se právě zkoumá, jaké dotazy a zdroje se používají, co už bylo ověřeno, co bylo skutečně uloženo a jaký je přesný další krok. Při výpadku spojení se pokračuje podle posledního uloženého checkpointu, nikoli podle paměti konverzace.
+
+**Pravidlo:** žádný nově ověřený údaj, zdroj ani vazba nesmí zůstat pouze v konverzaci nebo v dočasných poznámkách. Nejdříve se uloží do seed JSON souboru a indexu, současně se aktualizuje tento checkpoint; až potom se pokračuje dalším hledáním.
+
+---
+
+## 1. Aktuální checkpoint
+
+| Položka | Stav |
+|---|---|
+| Aktualizováno | 2026-11-30 |
+| Repozitář / větev | `m4tk0n/kf` / `main` |
+| Aktivní výzkumná větev | **Punk Island SK – Dobrohošť, ročníky 2002–2008** |
+| Stav právě probíhajícího hledání | **Pozastaveno mezi jednotkami práce; žádný neuložený dotaz není rozepsán.** |
+| Priorita | Dokončit ověření účastí českých a slovenských kapel a profilů účinkujících; následně pokračovat v rekurzi až do hloubky 10 hran. |
+| Další krok | Znovu sestavit a ověřit přímé URL k pramenům ročníků Punk Island 2002–2008; poté pokračovat neúplnými profily účinkujících a jejich doloženými koncertními vazbami. |
+| Produkční import | Zakázán. |
+
+### Důležitá poznámka k obnovení
+
+Dřívější pracovní archiv této větve byl veden v cestách:
+
+- `data/seed_priprava/research/artist-network/festivals/punk-island/events.json`
+- `data/seed_priprava/research/artist-network/festivals/punk-island/bands.json`
+- `data/seed_priprava/research/artist-network/festivals/punk-island/venues.json`
+- `data/seed_priprava/research/artist-network/festivals/punk-island/sources.json`
+
+Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesmí počítat jako s existujícími daty. Aktuální repozitář má při obnovení čistou datovou složku bez katalogových JSON souborů. Všechna nová data se proto zapisují podle aktuální metodiky přímo do `data/seed_priprava/`, bez podsložek podle typu. Staré počty a výsledky níže jsou pouze orientační historický checkpoint, nikoli tvrzení o aktuálně přítomných záznamech.
+
+---
+
+## 2. Rozsah a pravidla aktivní větve
+
+- Festival: slovenský Punk Island v Dobrohošti.
+- Historický rozsah: ročníky 2002 až 2008 včetně.
+- Ověřovat jednotlivé účasti českých a slovenských kapel samostatně.
+- Každá účast musí mít přímé URL ke konkrétní stránce, archivu, dobovému fanzinu, plakátu nebo jinému dohledatelnému důkazu.
+- Přednost mají archivy samotných kapel a dobové fanziny; souhrnné festivalové line-upy nemusí být úplné.
+- U každého nálezu evidovat rok, datum/den (pokud je doložen), název kapely, ověřenou identitu, zdrojovou URL a přesně co zdroj dokládá.
+- Při rozporu zdrojů zachovat obě doložené varianty a označit konflikt. Nevybírat jednu variantu bez důkazu.
+- Nedělat duplicitní eventy, kapely, venue ani zdroje. Před vytvořením záznamu kontrolovat existující katalog a `index.json`.
+- Po dokončení této festivalové větve pokračovat koncertní historií českých a slovenských prioritních kapel podle obecné metodiky, včetně rekurzivní hloubky až 10 hran.
+
+---
+
+## 3. Historicky známé výsledky – nutno znovu ověřit proti zdrojům
+
+Následující body pocházejí z předchozího výzkumného checkpointu. Protože původní JSON archivy byly odstraněny při resetu, považují se za **historické poznámky k obnovení**, ne za aktuálně uložená a znovu ověřená data.
+
+### 3.1 Ročníky a dříve prohledané prameny
+
+| Ročník | Dříve prohledaný pramen / poznámka | Stav při obnovení |
+|---|---|---|
+| 2002 | Archiv ZÓNA A; festival byl spojován se založením Jury/Konflikt | Znovu dohledat přímou URL a ověřit line-up |
+| 2003 | Archiv Totální nasazení | Znovu dohledat přímou URL a ověřit účasti |
+| 2004 | Metalopolis | Znovu dohledat přímou URL a ověřit program |
+| 2005 | PUNKGEN a Punk Portál; dříve zjištěny rozpory v rozdělení kapel po dnech | Zachovat a doložit obě varianty, dokud nebude rozpor vyřešen |
+| 2006 | Podrobnější program; dříve dohledávána také ZÓNA A vol. 5 | Znovu ověřit přesné datum, účasti a přímé zdroje |
+| 2007 | Podrobnější program; ZÓNA A vol. 6 | Znovu ověřit data a jednotlivé účasti |
+| 2008 | PUNKGEN a Cicušky | Znovu dohledat přímé URL a ověřit program |
+
+### 3.2 Konkrétní historické poznámky k ověření
+
+- Festival měl vzniknout v roce 2002 ve spojení s Jury/Konflikt.
+- Organizaci měl od pátého ročníku (2006) převzít subjekt DUNA.
+- Účast Konfliktu byla dříve doložena pro roky 2005, 2006, 2007 a 2008.
+- Dřívější poznámka uvádí ZÓNA A vol. 5 – 21. 7. 2006, Dobrohošť.
+- Dřívější poznámka uvádí ZÓNA A vol. 6 – 20.–21. 7. 2007; zmiňovány kapely Konflikt, Menace a Sham 69.
+- Dříve se objevilo také tvrzení o účasti ZÓNA A dne 30. 6. 2006. Je v potenciálním rozporu s jinou poznámkou o ročníku/koncertu 21. 7. 2006; neslučovat ani neopravovat bez přímých důkazů.
+
+### 3.3 Historický stav profilů
+
+Předchozí checkpoint uváděl 133 propojených profilů kapel, z nichž 59 mělo úplný profil. V tehdejším souboru chybělo:
+- země původu u 46 profilů;
+- žánr u 67 profilů;
+- město u 72 profilů;
+- URL profilu u 70 profilů.
+
+Tato čísla jsou pouze orientační, protože příslušné staré soubory byly odstraněny. Po obnovení katalogu se musí skutečné počty spočítat znovu. Historický další úkol byl: ověřovat identitu, původ, město, žánr a oficiální URL neúplných kapel; následně rozšiřovat jejich koncertní historii.
+
+### 3.4 Místo konání
+
+Přesná adresa a GPS festivalového areálu Dobrohošť nebyly v předchozím checkpointu spolehlivě vyřešeny. Neodvozovat adresu ze středu obce ani nepřiřazovat souřadnice obce jako souřadnice areálu. Zapsat pouze po ověření konkrétního prostoru.
+
+---
+
+## 4. Povinný postup průběžného ukládání
+
+Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
+
+1. **Před hledáním:** aktualizovat níže uvedenou sekci „Právě prohledávám“ – konkrétní entita/ročník, otázka, dotaz a očekávaný výsledek.
+2. **Po otevření zdroje:** ihned zapsat přímou URL, název/typ zdroje a co může doložit. Pokud zdroj nic relevantního nedokládá, zaznamenat i tento výsledek.
+3. **Po každém potvrzeném údaji:** zapsat nebo doplnit odpovídající entitu, source a vazbu do JSON katalogu. Nevytvářet dávku neuložených výsledků.
+4. **Po každé malé ucelené jednotce práce:** aktualizovat `index.json`, tento checkpoint a commitnout změny do GitHubu. Jednotkou může být jeden ověřený zdroj, jedna kapela, jedna účast nebo jedna opravená vazba.
+5. **Před dalším hledáním:** ověřit, že předchozí zápis skutečně existuje v repozitáři a že index odkazuje na správný soubor.
+6. **Při technické chybě:** uložit chybu, URL, čas a stav `failed` nebo `needs_review`; technické selhání nikdy nevykládat jako důkaz, že údaj neexistuje.
+7. **Při přerušení spojení:** poslední commit je jediný potvrzený bod obnovení. Po návratu načíst tento soubor, index a dotčené JSON soubory; nezačínat znovu od začátku a neopakovat dokončené hledání.
+8. **Při konfliktu:** uložit obě varianty, jejich zdroje a přesný rozpor. Konflikt zůstává otevřený, dokud jej nerozhodne další důkaz nebo ruční kontrola.
+
+**Nesmí existovat neuložená hromadná dávka nálezů.** Pokud je nalezen nový záznam, uloží se ihned; nesmí se čekat na dokončení celé kapely, ročníku nebo výzkumné větve.
+
+### 4.1 Co musí obsahovat každý záznam v deníku
+
+- čas a datum;
+- identifikátor úlohy a zkoumanou entitu/ročník;
+- konkrétní otázku a použitý vyhledávací dotaz;
+- přesnou URL každého otevřeného relevantního zdroje;
+- výsledek: co zdroj potvrzuje, vyvrací nebo nedokáže rozhodnout;
+- nalezené entity a vazby včetně jejich stabilních `key`;
+- přesné JSON soubory změněné v této jednotce;
+- commit SHA, který změnu uložil;
+- nevyřešené body a přesný další krok.
+
+### 4.2 Jak zacházet s neúspěšným hledáním
+
+- Uložit dotaz, hledanou variantu, URL nebo vyhledávací stránku a důvod, proč výsledek nestačil.
+- Rozlišovat „zdroj neobsahuje hledaný údaj“, „stránka není dostupná“, „vyhledávání selhalo“ a „údaj se nepodařilo ověřit“.
+- Po technickém selhání lze zkusit archivní kopii nebo jiný typ zdroje; opakovaný pokus musí být zaznamenán.
+- Dokončená úloha znamená pouze dokončení definovaného rozsahu hledání, nikoli absolutní důkaz neexistence dalších koncertů.
+
+---
+
+## 5. Aktuálně otevřená úloha
+
+| Pole | Hodnota |
+|---|---|
+| ID úlohy | `PI-DOBROHOST-2002-2008-RESUME` |
+| Typ | `event_verify` + `event_lineup` + `source_review` |
+| Cíl | Obnovit přímé důkazy k ročníkům 2002–2008 a jednotlivým účastem českých/slovenských kapel |
+| Stav | `doing` – čeká na první novou ověřovací jednotku po resetu katalogu |
+| Poslední dokončená jednotka v aktuálním čistém katalogu | Zatím žádná |
+| Neuložené výsledky | Žádné |
+| Další konkrétní krok | Znovu dohledat přímé archivní URL pro ročník 2002 (ZÓNA A a dobové materiály), uložit zdroj a ověřené účasti; následně pokračovat chronologicky ročníkem 2003 |
+| Omezení | Neopakovat již doložené nálezy bez důvodu; historické poznámky výše používat jako seznam tvrzení k ověření, nikoli jako potvrzená nová data |
+
+### Právě prohledávám
+
+- **Aktivní dotaz:** žádný – výzkum je mezi jednotkami práce.
+- **Aktivní URL:** žádná.
+- **Poslední otevřený zdroj:** po resetu katalogu zatím žádný znovu neotevřen.
+- **Další dotaz:** Punk Island Dobrohošť 2002 – původní program, účinkující, archiv ZÓNA A, dobové fanziny a přímé archivní kopie.
+- **Co se hledá:** přímý důkaz každé české/slovenské kapely, datum/den vystoupení, identita kapely a přesné místo konání.
+
+---
+
+## 6. Historie průběžných checkpointů
+
+Tato část je append-only. Každý nový záznam přidej na začátek nebo konec s časem, stavem a commitem. Starší položky nemaž ani nepřepisuj; opravy připoj jako nový záznam.
+
+| Datum | Jednotka / výsledek | Změněné soubory | Commit | Stav / další krok |
+|---|---|---|---|---|
+| 2026-11-30 | Vytvořen obnovovací checkpoint po resetu JSON katalogu. Převzaty historické poznámky Punk Island 2002–2008; staré cesty jsou pouze historické. | Tento soubor; metodika a hlavní README odkazují na něj | Doplní se po uložení této dokumentační změny | Obnovit přímé URL a začít ročníkem 2002 |
+
+---
+
+## 7. Kontrola při každém obnovení
+
+Po navázání práce proveď vždy v tomto pořadí:
+
+1. Načti tento soubor a zjisti poslední commit a stav úlohy.
+2. Načti `index.json` a pouze JSON soubory, na které ukazuje pro právě obnovovanou větev.
+3. Ověř, že poslední dokončená jednotka je v datech skutečně přítomna a její reference jsou platné.
+4. Zkontroluj sekci „Právě prohledávám“ a pokračuj přesně dalším uvedeným dotazem.
+5. Pokud se stav dokumentu a katalogu rozcházejí, za pravdivý považuj uložený katalog a oprav checkpoint; nikdy nevymýšlej chybějící data.
+6. Po první nové jednotce práce zapiš výsledek do katalogu, aktualizuj checkpoint a commitni. Poté pokračuj další jednotkou.
+
+**Zásada:** raději časté malé commity s ověřeným výsledkem než velká dávka, která se při ztrátě spojení ztratí.
