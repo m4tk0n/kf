@@ -125,5 +125,61 @@
     ],
     "notes": "Oficiální biografie uvádí vznik ve Veroně v roce 1991, zakladatele Enrica a současnou sestavu. Sociální profily jsou propojeny přes oficiální web a Bandsintown. Profil zachycuje současné členy; sestava v roce 2006 se lišila.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-louty",
+    "name": "Louty",
+    "name_normalized": "louty",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Roudnice nad Labem",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/louty",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.96,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-louty-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "bandzone_url"
+        ]
+      }
+    ],
+    "notes": "Bandzone profil potvrzuje punk-rockový styl a Roudnici nad Labem. Další biografické údaje nebyly doplňovány bez zdroje.",
+    "status": "pending"
   }
 ]
