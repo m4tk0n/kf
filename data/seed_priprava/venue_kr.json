@@ -2,14 +2,14 @@
   {
     "type": "venue",
     "key": "venue-kreta-kralupy-nad-vltavou",
-    "name": "Kréta",
-    "name_normalized": "kreta",
+    "name": "Klub Kréta",
+    "name_normalized": "klubkreta",
     "country": "CZ",
     "country_code": "CZ",
     "city": "Kralupy nad Vltavou",
     "city_id": null,
-    "address": null,
-    "postal_code": null,
+    "address": "28. října",
+    "postal_code": "278 01",
     "latitude": null,
     "longitude": null,
     "website": null,
@@ -23,13 +23,16 @@
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": null,
+    "description": "Hudební klub v Kralupech nad Vltavou, doložený koncertními záznamy nejpozději v roce 2006 a 2009.",
     "operator": null,
-    "venue_type": "hudební klub / kulturní prostor",
+    "venue_type": "hudební klub",
     "capacity": null,
     "opened_year": null,
     "closed_year": null,
-    "aliases": [],
+    "aliases": [
+      "Kréta",
+      "Music club Kréta"
+    ],
     "confidence": 0.94,
     "status": "pending",
     "matched_venue_id": null,
@@ -43,8 +46,17 @@
           "country",
           "event_location"
         ]
+      },
+      {
+        "key": "source-venue-kreta-kralupy",
+        "role": "venue_directory_identity_and_street",
+        "supports": [
+          "name",
+          "city",
+          "street"
+        ]
       }
     ],
-    "notes": "Oficiální detail Houby potvrzuje Krétu jako místo koncertu v Kralupech nad Vltavou 20. 4. 2024. Adresa nebyla v tomto výzkumném průchodu ověřena."
+    "notes": "Kultura.cz uvádí Klub Kréta na ulici 28. října, 278 01 Kralupy nad Vltavou. Archiv kapely Deratizéři potvrzuje užívání označení music klub Kréta v březnu 2009. Přesné číslo popisné, web a aktuální stav klubu nejsou ověřeny."
   }
 ]
