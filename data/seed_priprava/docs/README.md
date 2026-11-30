@@ -1014,3 +1014,14 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Oficiální kalendář !V.V.Ú. uvádí 18. 12. 2026 Cestujúci Punk Island vol. 2 v Randal Clubu Bratislava s Konfliktem, Punkreasem a dalšími kapelami. Plakát potvrzuje také samotné !V.V.Ú.; akce je zatím kandidát na samostatný event a vyžaduje doplnění všech účinkujících a kontrolu venue ID.
 - Všech 11 záznamů zůstává pending. Produkční import je zakázán.
 - Další krok: zpracovat jednotlivé koncertní záznamy Punk Floid 2004–2007, oficiální archiv !V.V.Ú. včetně prosincové akce 2026, a koncertní kalendář Zeměžluč; následně rozšířit koncertní historii Inseminační stanice, Punkreasu a dalších prioritních kapel z úplných line-upů.
+
+
+## Cestujúci Punk Island vol. 2 – Bratislava (18. 12. 2026)
+
+- Z oficiálního kalendáře !V.V.Ú., plakátu a detailu TicketLIVE doložena bratislavská zastávka festivalu v Randal Clubu.
+- Založen event `event-cestujuci-punk-island-vol-2-bratislava-2026-12-18` do `event_2026_ce.json`, propojen s existujícím místem `venue-randal-club-bratislava`.
+- Line-up podle TicketLIVE: The Trousers, P.U.M., Hrubý domácí produkt, !V.V.Ú., Punkreas, Konflikt a Lecsapunk. Zapsány i jednotlivé časy vystoupení; poslední kapela hraje po půlnoci.
+- Doplněny profily P.U.M. a Hrubého domácího produktu, přidán minimální záznam The Trousers. Existující profily !V.V.Ú., Punkreas, Konflikt a Lecsapunk byly znovu použity bez duplikace.
+- TicketLIVE uvádí !V.V.Ú. 21:00–21:50, Openrock 23:30–00:20. Do eventu byla převzata varianta TicketLIVE a rozpor přidán do otevřených úkolů; čas není považován za definitivně vyřešený.
+- U Lecsapunk je doplněna země HU podle označení (H) v programu; identita vůči starší položce Punk Island 2004 zůstává k ověření.
+- Event má stav scheduled, nikoli historical/performed. Produkční import zakázán.
