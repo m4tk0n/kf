@@ -285,5 +285,5 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Doplněno dalších 16 akcí z koncertního kalendáře PUNKGEN: Trnava, Žilina, Malá Bystrica, Košice, Banská Bystrica, Námestovo, Nitra, Brno, Snina, Martin a Praha.
 - Rozšířeny vazby pro 50M ZNAK, BUCHTY/NOUZE, BARREN, STERN, ÚHOR, CTIB, HORY, OMĚJ, VČERA BYLO POZDĚ, VOLE, ACID FORCE, ORBITAL DAMAGE, SEE YOU IN HELL, KRIMINALITÄT, CONCUSSA, DR. PAKO, NEKULTÚRA, DF, THE PLAN C, RUMASKA, TRUE REASON, FLASHBACK, CANCER VOID, IDIOCRACY, KAOSQUAD, KANDAR, FÖRTELEM, DECIS, AMOCLEN, THORWALD, BLATOIDEA, RITALIN, ROŽAVA, SEKEROMLAT, DPS, KOITU-SS, HELLCHOKE, SKIPLIFE a další již evidované účinkující.
 - Všechny nové akce mají existující katalogové venue ID; nebylo nutné zakládat další místa ani duplicitní kapely. Záznamy z kalendáře bez samostatného reportu zůstávají `announced`.
-- Souhrn tří průchodů: 39 akcí, 19 různých katalogových míst a 79 různých kapel s doloženou vazbou na alespoň jednu akci roku 2026. Všechny akce mají dvě hrany Band → Event → Venue.
+- Souhrn tří průchodů: 39 akcí, 28 různých katalogových míst a 79 různých kapel s doloženou vazbou na alespoň jednu akci roku 2026. Všechny akce mají dvě hrany Band → Event → Venue.
 - Všechna data zůstávají `pending`; produkce nebyla změněna.
