@@ -1627,7 +1627,7 @@
   },
   {
     "id": "ee-2026-08-29-neveklov-neveklov",
-    "name": "Na Antuce fest",
+    "name": "Na Antuce Fest 2026",
     "event_type": "festival",
     "start_date": "2026-08-29",
     "end_date": "2026-08-29",
@@ -1635,15 +1635,19 @@
     "country_code": "CZ",
     "venue_name": "Neveklov",
     "performers_announced": [
-      "E!E"
+      "E!E",
+      "RockTom",
+      "Allmara"
     ],
     "band_ids": [
       "ee"
     ],
-    "lineup_completeness": "lineup_not_yet_verified",
+    "lineup_completeness": "named_co_performers_only",
     "event_start_time": "16:30",
     "sources": [
-      "src-ee-concerts-2026"
+      "src-ee-concerts-2026",
+      "src-ee26-na-antuce-rocktom",
+      "src-ee26-na-antuce-allmara"
     ],
     "status": "pending_verification",
     "foreign_band_research": false,
