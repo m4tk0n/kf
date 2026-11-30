@@ -487,3 +487,11 @@ Kontrola zjistila, že první obnovené profily Punk Island obsahovaly pouze min
 - Další krok: doplnit celé line-upy a profily nově objevených kapel (zejména Dukla vozovna, MIMO, Fousatej Hat, Projekt X, Záviš, Baumaxa a další); ověřit adresy a identity nových míst; dohledat reporty/fotografie potvrzující odehrání. Poté rozšířit koncertní historii nově objevených prioritních CZ/SK kapel do hloubky 10 hran.
 - Počty po této dávce: 247 kapel, 152 eventů, 100 míst, 325 zdrojů, 4 turné.
 - Produkční import: zakázán.
+
+
+### Volant 2026 – druhá hrana přes Duklu Vozovnu, Žádnej Stres a MIMO
+
+- Z line-upu 2. 5. 2026 v KD Třemošnice doplněn úplný program podle Darkzin: Žádnej Stres, Dukla Vozovna, Vision Days, Volant. Ověřen začátek 18:00, adresa KD Internátní 365, Třemošnice; oficiální archiv Volantu uvádí jeho set od 23:30.
+- Založeny profily Dukla Vozovna (Pardubice, punk, vznik 1999) a Žádnej Stres (Třemošnice, ska-punk, vznik 2005), včetně oficiálních/odborných profilových zdrojů. Jejich koncertní vazby byly doplněny do odpovídajících Volantových eventů.
+- Založen minimální profil MIMO pro koncert 19. 9. 2026 v Dobrém Místě Újezdec; identita zůstává unclassified a město/žánr null. Smsticket potvrzuje MIMO + Volant od 20:00, oficiální archiv Volantu uvádí set Volantu od 22:00.
+- Další krok: prohledat koncertní archivy Dukly Vozovny a Žádného Stresu od 1. 1. 2026, doplnit další společné akce a celý program; MIMO nejprve jednoznačně identifikovat. Pokračovat rekurzí až do hloubky 10 hran.
