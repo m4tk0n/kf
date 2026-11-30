@@ -18759,5 +18759,62 @@
     "city": null,
     "url": null,
     "phone": null
+  },
+  {
+    "id": "v3ska",
+    "name": "V3SKA",
+    "country_code": "CZ",
+    "genres": [
+      "ska",
+      "reggae",
+      "punk"
+    ],
+    "sources": [
+      "src-v3ska-official-profile"
+    ],
+    "verification": "official_band_profile_confirms_Stod_origin_and_ska_with_reggae_and_punk_influences",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Stod",
+    "url": "https://v3ska.cz/cs/",
+    "phone": null
+  },
+  {
+    "id": "kosutka-hills",
+    "name": "Košutka Hills",
+    "country_code": "CZ",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "sources": [
+      "src-kosutka-hills-bandzone-profile"
+    ],
+    "verification": "Bandzone_profile_confirms_punk_rock_and_Plzen_origin",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Plzeň",
+    "url": "https://bandzone.cz/kosutkahills",
+    "phone": null
+  },
+  {
+    "id": "punkus-humbertos",
+    "name": "Punkus Humbertos",
+    "country_code": "CZ",
+    "genres": [
+      "punk"
+    ],
+    "sources": [
+      "src-punkus-humbertos-bandzone-profile"
+    ],
+    "verification": "Bandzone_profile_confirms_punk_and_Horovice_origin",
+    "event_ids": [],
+    "tour_ids": [],
+    "status": "pending",
+    "city": "Hořovice",
+    "url": "https://bandzone.cz/punkushumbertos",
+    "phone": null
   }
 ]
