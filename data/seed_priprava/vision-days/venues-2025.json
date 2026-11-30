@@ -112,7 +112,7 @@
     "status": "address_verified"
   },
   {
-    "id": "mestska-hala-...",
+    "id": "kulturni-dum-tremosnice",
     "name": "Kulturní dům Třemošnice",
     "city": "Třemošnice",
     "country_code": "CZ",
@@ -125,18 +125,22 @@
     "name": "Rock Café",
     "city": "Praha",
     "country_code": "CZ",
-    "address": null,
-    "source_ids": [],
-    "status": "pending_address_verification"
+    "address": "Národní 20, 110 00 Praha 1, Česko",
+    "source_ids": [
+      "src-rock-cafe-official"
+    ],
+    "status": "address_verified"
   },
   {
     "id": "koupaliste-sloup-v-cechach",
     "name": "Koupaliště Sloup v Čechách",
     "city": "Sloup v Čechách",
     "country_code": "CZ",
-    "address": null,
-    "source_ids": [],
-    "status": "pending_address_verification"
+    "address": "Cvikovská, 471 52 Sloup v Čechách, Česko",
+    "source_ids": [
+      "src-sloup-koupaliste-official"
+    ],
+    "status": "address_verified"
   },
   {
     "id": "kemping-rybniky-opatovce",
@@ -260,27 +264,33 @@
     "name": "ABC klub",
     "city": "Pardubice",
     "country_code": "CZ",
-    "address": null,
-    "source_ids": [],
-    "status": "pending_address_verification"
+    "address": "Štolbova 2665, 530 02 Pardubice, Česko",
+    "source_ids": [
+      "src-abc-klub-official"
+    ],
+    "status": "address_verified"
   },
   {
     "id": "hotel-zlata-hvezda-vimperk",
     "name": "Hotel Zlatá hvězda Vimperk",
     "city": "Vimperk",
     "country_code": "CZ",
-    "address": null,
-    "source_ids": [],
-    "status": "pending_address_verification"
+    "address": "1. máje 103, 385 01 Vimperk, Česko",
+    "source_ids": [
+      "src-hotel-zlata-hvezda-official"
+    ],
+    "status": "address_verified"
   },
   {
     "id": "bunkr-club-liberec",
-    "name": "Bunkr club",
+    "name": "Bunkr Rock Club",
     "city": "Liberec",
     "country_code": "CZ",
-    "address": null,
-    "source_ids": [],
-    "status": "pending_address_verification"
+    "address": "Tržní náměstí 1385/8, 460 01 Liberec, Česko",
+    "source_ids": [
+      "src-bunkr-liberec-tourism"
+    ],
+    "status": "address_verified"
   },
   {
     "id": "mc-fabrika-ceske-budejovice",
