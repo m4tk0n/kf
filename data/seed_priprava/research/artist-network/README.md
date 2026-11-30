@@ -323,3 +323,5 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Dvě položky Bandzone z 15. 1. 2011 pro stejnou akci byly sloučeny do jednoho kandidátního uzlu. Koncert 4. 11. 2011 v Club Jam zůstává mimo tuto desítku jako otevřená stopa, protože Bandzone a Plzeňská hudba uvádějí rozdílný line-up.
 - Kontrola proti známým event vazbám v profilech kapel neodhalila shodu ID; úplná kontrola centrálního `events.json` a následné sloučení proto zůstávají otevřené. Všechny eventy jsou `pending_dedup`; zatím nejsou přidány do centrálního event katalogu.
 - Produkční databáze nebyla změněna.
+
+- Kontrola referencí po zápisu: 10/10 event ID je unikátních v tomto výzkumném souboru; všechny použité `band_id`, `venue_id` a `source_id` odkazují na existující pracovní záznamy. Pracovní katalogy po doplnění: 795 kapel, 688 míst a 855 zdrojů. Centrální event deduplikace zůstává před sloučením povinná.
