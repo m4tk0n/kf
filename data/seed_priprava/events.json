@@ -68193,10 +68193,17 @@
         "name": "Benjaming's Clan",
         "country_code": "CZ",
         "band_id": "benjamings-clan"
+      },
+      {
+        "date": "2026-03-13",
+        "name": "Highlander",
+        "country_code": null,
+        "band_id": null
       }
     ],
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-2026-jakofakt-blatna-listy"
     ],
     "venue_name": "Hospoda U Datla",
     "tour_ids": [],
@@ -68235,7 +68242,8 @@
       }
     ],
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-2026-jakofakt-st-patrick-pisek"
     ],
     "venue_name": "Divadlo Pod čarou",
     "tour_ids": [],
@@ -68390,55 +68398,69 @@
     "city": "Písek",
     "country_code": "CZ",
     "venue_id": "divadlo-pod-carou-pisek",
-    "lineup_completeness": "partial_official_archive_listing",
+    "lineup_completeness": "complete_official_program",
     "performances": [
+      {
+        "date": "2026-11-21",
+        "name": "Escape 2",
+        "country_code": "CZ",
+        "band_id": "escape2",
+        "start_time": "19:00",
+        "end_time": "19:50"
+      },
+      {
+        "date": "2026-11-21",
+        "name": "Together?",
+        "country_code": "CZ",
+        "band_id": "together",
+        "start_time": "19:50",
+        "end_time": "20:40"
+      },
+      {
+        "date": "2026-11-21",
+        "name": "Benjaming's Clan",
+        "country_code": "CZ",
+        "band_id": "benjamings-clan",
+        "start_time": "20:40",
+        "end_time": "21:30"
+      },
       {
         "date": "2026-11-21",
         "name": "Jakofakt?",
         "country_code": "CZ",
-        "band_id": "jakofakt"
-      },
-      {
-        "date": "2026-11-21",
-        "name": "Benjamini",
-        "country_code": "CZ",
-        "band_id": "benjamini"
-      },
-      {
-        "date": "2026-11-21",
-        "name": "Together",
-        "country_code": "CZ",
-        "band_id": "together"
-      },
-      {
-        "date": "2026-11-21",
-        "name": "Anča Band",
-        "country_code": "CZ",
-        "band_id": "ancha-band"
+        "band_id": "jakofakt",
+        "start_time": "21:30",
+        "end_time": "22:20"
       },
       {
         "date": "2026-11-21",
         "name": "Rezonet",
         "country_code": "CZ",
-        "band_id": "rezonet"
+        "band_id": "rezonet",
+        "start_time": "22:20",
+        "end_time": "23:10"
       },
       {
         "date": "2026-11-21",
-        "name": "Escape 2",
+        "name": "Anča Band",
         "country_code": "CZ",
-        "band_id": "escape2"
+        "band_id": "ancha-band",
+        "start_time": "23:10",
+        "end_time": "00:00"
       }
     ],
     "source_ids": [
       "src-jakofakt-archive-2021-2026",
       "src-ancha-rezonet-pisekinfo",
-      "src-benjamings-clan-official"
+      "src-benjamings-clan-official",
+      "src-2026-jakofakt-mini-vikendo"
     ],
     "venue_name": "Divadlo Pod čarou",
     "tour_ids": [],
     "status": "pending",
     "url": null,
-    "phone": null
+    "phone": null,
+    "event_start_time": "19:00"
   },
   {
     "id": "jakofakt-2026-12-05-strakonice-kremelka",
@@ -69182,6 +69204,2683 @@
       "src-jakofakt-archive-2021-2026"
     ],
     "venue_name": "Divadlo Pod čarou",
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "totalni-fialky-nezfales-2026-03-14-bratislava-mmc",
+    "name": "PUNKROCK ON THE ROAD – TOUR 2026",
+    "event_type": "concert",
+    "start_date": "2026-03-14",
+    "end_date": "2026-03-14",
+    "city": "Bratislava",
+    "country_code": "SK",
+    "venue_id": "majestic-music-club-bratislava",
+    "venue_name": "Majestic Music Club",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni",
+        "date": "2026-03-14"
+      },
+      {
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-03-14"
+      },
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-03-14"
+      }
+    ],
+    "source_ids": [
+      "src-2026-totaci-archive",
+      "src-2026-nezfales-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "totalni-fialky-nezfales-2026-03-28-brno-prvni-patro",
+    "name": "PUNKROCK ON THE ROAD – TOUR 2026",
+    "event_type": "concert",
+    "start_date": "2026-03-28",
+    "end_date": "2026-03-28",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_id": "prvni-patro-brno",
+    "venue_name": "První Patro",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni",
+        "date": "2026-03-28"
+      },
+      {
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-03-28"
+      },
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-03-28"
+      }
+    ],
+    "source_ids": [
+      "src-2026-totaci-archive",
+      "src-2026-nezfales-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "totalni-fialky-nezfales-2026-04-10-pardubice-abc-klub",
+    "name": "PUNKROCK ON THE ROAD – TOUR 2026",
+    "event_type": "concert",
+    "start_date": "2026-04-10",
+    "end_date": "2026-04-10",
+    "city": "Pardubice",
+    "country_code": "CZ",
+    "venue_id": "abc-klub-pardubice",
+    "venue_name": "ABC klub",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni",
+        "date": "2026-04-10"
+      },
+      {
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-04-10"
+      },
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-04-10"
+      }
+    ],
+    "source_ids": [
+      "src-2026-totaci-archive",
+      "src-2026-nezfales-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "tri-sestry-open-air-2026-05-22-praha-ledarny-branik",
+    "name": "Tři sestry open air 2026 – Zdeněk SPS 60",
+    "event_type": "festival",
+    "start_date": "2026-05-22",
+    "end_date": "2026-05-22",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "ledarny-branik-praha",
+    "venue_name": "Ledárny Braník",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "TŘI SESTRY",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-05-22"
+      },
+      {
+        "name": "SPS",
+        "country_code": "CZ",
+        "band_id": "sps",
+        "date": "2026-05-22"
+      },
+      {
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-05-22"
+      },
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-05-22"
+      },
+      {
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni",
+        "date": "2026-05-22"
+      }
+    ],
+    "source_ids": [
+      "src-2026-totaci-archive",
+      "src-2026-nezfales-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "zakoule-punkfest-2026-06-18-praha-modra-vopice",
+    "name": "Zakoule Punk Fest 2026",
+    "event_type": "festival",
+    "start_date": "2026-06-18",
+    "end_date": "2026-06-18",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "modra-vopice-praha",
+    "venue_name": "Modrá Vopice",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "KOHOUT PLAŠÍ SMRT",
+        "country_code": "CZ",
+        "band_id": "kohout-plasi-smrt",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "BEZ ŠANCE",
+        "country_code": "CZ",
+        "band_id": "bez-sance",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "PUNK FLOID",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "E!E",
+        "country_code": "CZ",
+        "band_id": "ee",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "HOUBA",
+        "country_code": "CZ",
+        "band_id": "houba",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "PROTI SMĚRU",
+        "country_code": "CZ",
+        "band_id": "proti-smeru",
+        "date": "2026-06-18"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkfloid-zakoule"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "brnenecfest-2026-07-04-brnenec-fest",
+    "name": "Brněnecfest 2026",
+    "event_type": "festival",
+    "start_date": "2026-07-04",
+    "end_date": "2026-07-04",
+    "city": "Brněnec",
+    "country_code": "CZ",
+    "venue_id": "brnenec-fest-brnenec-u-svitav-historical",
+    "venue_name": "Brněnec Fest",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "VHS",
+        "country_code": "CZ",
+        "band_id": "vhs",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "DRIÁK",
+        "country_code": "CZ",
+        "band_id": "driak",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "TRAGEDIS",
+        "country_code": "CZ",
+        "band_id": "tragedis",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "INSEMINAČNÍ STANICE",
+        "country_code": "CZ",
+        "band_id": "inseminacnistanice",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "P.U.M.",
+        "country_code": "CZ",
+        "band_id": "p-u-m",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "E!E",
+        "country_code": "CZ",
+        "band_id": "ee",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "HOUBA",
+        "country_code": "CZ",
+        "band_id": "houba",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "PUNK FLOID",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "VISION DAYS",
+        "country_code": "CZ",
+        "band_id": "vision-days",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "VISACÍ ZÁMEK",
+        "country_code": "CZ",
+        "band_id": "visaci-zamek",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "LOS FASTIDIOS",
+        "country_code": "IT",
+        "band_id": "losfastidios",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "DUKLA VOZOVNA",
+        "country_code": "CZ",
+        "band_id": "dukla-vozovna",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "V.V.Ú.",
+        "country_code": "CZ",
+        "band_id": "vvu",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "BEZ ŠANCE",
+        "country_code": "CZ",
+        "band_id": "bez-sance",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "ŽÁDNEJ STRES",
+        "country_code": "CZ",
+        "band_id": "zadnej-stres",
+        "date": "2026-07-04"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkfloid-brnenec"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "nezfales-houba-2026-09-04-litomerice-baronka",
+    "name": "Nežfaleš + Houba podzim 2026",
+    "event_type": "concert",
+    "start_date": "2026-09-04",
+    "end_date": "2026-09-04",
+    "city": "Litoměřice",
+    "country_code": "CZ",
+    "venue_id": "baronka-litomerice",
+    "venue_name": "Baronka",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-09-04"
+      },
+      {
+        "name": "HOUBA",
+        "country_code": "CZ",
+        "band_id": "houba",
+        "date": "2026-09-04"
+      }
+    ],
+    "source_ids": [
+      "src-2026-nezfales-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkfloid-volant-2026-10-03-brno-melodka",
+    "name": "Punk Floid & Volant tour",
+    "event_type": "concert",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_id": "melodka-brno",
+    "venue_name": "Melodka",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "PUNK FLOID",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-10-03"
+      },
+      {
+        "name": "VOLANT",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-10-03"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkfloid-melodka"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkfloid-volant-tour-2026-11-07-lesnice-kulturak",
+    "name": "Punk Floid / Volant tour",
+    "event_type": "concert",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "city": "Lesnice",
+    "country_code": "CZ",
+    "venue_id": "kulturni-dum-lesnice",
+    "venue_name": "kulturní dům Lesnice",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "PUNK FLOID",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "VOLANT",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "N.V.Ú.",
+        "country_code": "CZ",
+        "band_id": "nvu",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "BEZ ŠANCE",
+        "country_code": "CZ",
+        "band_id": "bez-sance",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "DOŽIVOTNÍ LEKCE",
+        "country_code": "CZ",
+        "band_id": "dozivotni-lekce",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "PUNKCE",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-07"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkfloid-lesnice"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "krasny-volant-fest-2026-11-14-pardubice-abc-klub",
+    "name": "Krásný Volant fest 2026",
+    "event_type": "festival",
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-14",
+    "city": "Pardubice",
+    "country_code": "CZ",
+    "venue_id": "abc-klub-pardubice",
+    "venue_name": "ABC klub",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "VOLANT",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "TOTÁLNÍ NASAZENÍ",
+        "country_code": "CZ",
+        "band_id": "totalni-nasazeni",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "PUNK FLOID",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "DRIÁK",
+        "country_code": "CZ",
+        "band_id": "driak",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "VISION DAYS",
+        "country_code": "CZ",
+        "band_id": "vision-days",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "STARÁ PUŠKA",
+        "country_code": "CZ",
+        "band_id": "stara-puska",
+        "date": "2026-11-14"
+      }
+    ],
+    "source_ids": [
+      "src-2026-volant-archive",
+      "src-2026-totaci-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "nezfales-volant-2026-11-21-jindrichuv-hradec-lucky-pery",
+    "name": "Live v Jindřichově Hradci",
+    "event_type": "concert",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-21",
+    "city": "Jindřichův Hradec",
+    "country_code": "CZ",
+    "venue_id": "lucky-pery-jindrichuv-hradec",
+    "venue_name": "Lucky Pery club",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "NEŽFALEŠ",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-11-21"
+      },
+      {
+        "name": "VOLANT",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-11-21"
+      }
+    ],
+    "source_ids": [
+      "src-2026-nezfales-archive",
+      "src-2026-volant-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkfloid-volant-2026-11-27-praha-vagon",
+    "name": "Punk Floid & Volant",
+    "event_type": "concert",
+    "start_date": "2026-11-27",
+    "end_date": "2026-11-27",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "vagon-praha",
+    "venue_name": "Vagon Music Pub & Club",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "PUNK FLOID",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-11-27"
+      },
+      {
+        "name": "VOLANT",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-11-27"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkfloid-archive",
+      "src-2026-volant-archive"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "pivnica-fajront-2026-01-31-liptovsky-mikulas-flak",
+    "name": "Pivnica / Fajront / The Plan C / NÄ",
+    "event_type": "concert",
+    "start_date": "2026-01-31",
+    "end_date": "2026-01-31",
+    "city": "Liptovský Mikuláš",
+    "country_code": "SK",
+    "venue_id": "flak-liptovsky-mikulas",
+    "venue_name": "Fläk",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "PIVNICA",
+        "country_code": "SK",
+        "band_id": "pivnica",
+        "date": "2026-01-31"
+      },
+      {
+        "name": "FAJRONT",
+        "country_code": "SK",
+        "band_id": "fajront",
+        "date": "2026-01-31"
+      },
+      {
+        "name": "THE PLAN C",
+        "country_code": "SK",
+        "band_id": "the-plan-c",
+        "date": "2026-01-31"
+      },
+      {
+        "name": "NÄ",
+        "country_code": "SK",
+        "band_id": "na",
+        "date": "2026-01-31"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "pivnica-fajront-2026-11-06-nitra-mariatchi",
+    "name": "Punk / hardcore koncert",
+    "event_type": "concert",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-06",
+    "city": "Nitra",
+    "country_code": "SK",
+    "venue_id": "mariatchi-nitra",
+    "venue_name": "Mariatchi",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "EMPTY HALL OF FAME",
+        "country_code": "CZ",
+        "band_id": "empty-hall-of-fame",
+        "date": "2026-11-06"
+      },
+      {
+        "name": "THALIDOMIE",
+        "country_code": "CZ",
+        "band_id": "thalidomie",
+        "date": "2026-11-06"
+      },
+      {
+        "name": "PIVNICA",
+        "country_code": "SK",
+        "band_id": "pivnica",
+        "date": "2026-11-06"
+      },
+      {
+        "name": "NÄ",
+        "country_code": "SK",
+        "band_id": "na",
+        "date": "2026-11-06"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "causa-motiva-my-o-vlkoch-2026-11-07-kosice-collosseum",
+    "name": "Benefit pre VLKa",
+    "event_type": "concert",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "CAUSA MOTIVA",
+        "country_code": "SK",
+        "band_id": "causa-motiva",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "MY O VLKOCH",
+        "country_code": "SK",
+        "band_id": "my-o-vlkoch",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "DIMENZIA X",
+        "country_code": "SK",
+        "band_id": "dimenzia-x",
+        "date": "2026-11-07"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "adacta-remdik-tvoi-postoi-2026-12-04-kosice-collosseum",
+    "name": "Adacta / Remdik / Tvoi Postoi",
+    "event_type": "concert",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "ADACTA",
+        "country_code": "SK",
+        "band_id": "adacta",
+        "date": "2026-12-04"
+      },
+      {
+        "name": "REMDIK",
+        "country_code": "SK",
+        "band_id": "remdik",
+        "date": "2026-12-04"
+      },
+      {
+        "name": "TVOI POSTOI",
+        "country_code": "SK",
+        "band_id": "tvoi-postoi",
+        "date": "2026-12-04"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "slobodna-europa-2026-11-12-zvolen-sakura-klub",
+    "name": "Slobodná Európa / Garage / Bez ladu a skladu",
+    "event_type": "concert",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-12",
+    "city": "Zvolen",
+    "country_code": "SK",
+    "venue_id": "sakura-klub-zvolen",
+    "venue_name": "Sakura klub",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "SLOBODNÁ EURÓPA",
+        "country_code": "SK",
+        "band_id": "slobodna-europa",
+        "date": "2026-11-12"
+      },
+      {
+        "name": "GARAGE & TONY DUCHÁČEK",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-12"
+      },
+      {
+        "name": "BEZ LADU A SKLADU",
+        "country_code": "SK",
+        "band_id": "bez-ladu-a-skladu",
+        "date": "2026-11-12"
+      }
+    ],
+    "source_ids": [
+      "src-slobodna-europa-last-shows-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "slobodna-europa-2026-11-13-bratislava-mmc",
+    "name": "Slobodná Európa / Chiki Liki Tu-a / Garage",
+    "event_type": "concert",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-13",
+    "city": "Bratislava",
+    "country_code": "SK",
+    "venue_id": "majestic-music-club-bratislava",
+    "venue_name": "Majestic Music Club",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "SLOBODNÁ EURÓPA",
+        "country_code": "SK",
+        "band_id": "slobodna-europa",
+        "date": "2026-11-13"
+      },
+      {
+        "name": "CHIKI LIKI TU-A",
+        "country_code": "SK",
+        "band_id": "chiki-liki-tu-a",
+        "date": "2026-11-13"
+      },
+      {
+        "name": "GARAGE & TONY DUCHÁČEK",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-13"
+      }
+    ],
+    "source_ids": [
+      "src-slobodna-europa-2026-official",
+      "src-slobodna-europa-last-shows-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "slobodna-europa-2026-11-14-praha-lucerna",
+    "name": "Slobodná Európa / Chiki Liki Tu-a",
+    "event_type": "concert",
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-14",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "lucerna-music-bar-praha",
+    "venue_name": "Lucerna Music Bar",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "SLOBODNÁ EURÓPA",
+        "country_code": "SK",
+        "band_id": "slobodna-europa",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "CHIKI LIKI TU-A",
+        "country_code": "SK",
+        "band_id": "chiki-liki-tu-a",
+        "date": "2026-11-14"
+      }
+    ],
+    "source_ids": [
+      "src-slobodna-europa-2026-official",
+      "src-slobodna-europa-last-shows-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "slobodna-europa-2026-12-24-bratislava-randal",
+    "name": "Vianočný koncert Slobodnej Európy",
+    "event_type": "concert",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "city": "Bratislava",
+    "country_code": "SK",
+    "venue_id": "randal-club-bratislava",
+    "venue_name": "Randal Club",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "SLOBODNÁ EURÓPA",
+        "country_code": "SK",
+        "band_id": "slobodna-europa",
+        "date": "2026-12-24"
+      }
+    ],
+    "source_ids": [
+      "src-slobodna-europa-last-shows-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "slobodna-europa-2026-12-26-kosice-collosseum",
+    "name": "Vianočný koncert Slobodnej Európy",
+    "event_type": "concert",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "SLOBODNÁ EURÓPA",
+        "country_code": "SK",
+        "band_id": "slobodna-europa",
+        "date": "2026-12-26"
+      }
+    ],
+    "source_ids": [
+      "src-slobodna-europa-last-shows-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "slobodna-europa-2026-12-27-zilina-smer-klub-77",
+    "name": "Vianočný koncert Slobodnej Európy",
+    "event_type": "concert",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-27",
+    "city": "Žilina",
+    "country_code": "SK",
+    "venue_id": "smer-klub-77-zilina",
+    "venue_name": "Smer Klub 77",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "SLOBODNÁ EURÓPA",
+        "country_code": "SK",
+        "band_id": "slobodna-europa",
+        "date": "2026-12-27"
+      }
+    ],
+    "source_ids": [
+      "src-slobodna-europa-last-shows-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "zuby-nehty-2026-11-19-praha-kastan",
+    "name": "Zuby nehty, Pěnička kurpunk",
+    "event_type": "concert",
+    "start_date": "2026-11-19",
+    "end_date": "2026-11-19",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "kc-kastan-praha",
+    "venue_name": "KC Kaštan",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "name": "ZUBY NEHTY",
+        "country_code": "CZ",
+        "band_id": "zuby-nehty",
+        "date": "2026-11-19"
+      },
+      {
+        "name": "PĚNIČKA KURPUNK",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-19"
+      }
+    ],
+    "source_ids": [
+      "src-zuby-nehty-kastan-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-01-23-trnava-kubik",
+    "name": "Koncert 50M ZNAK / BUCHTY/NOUZE",
+    "event_type": "concert",
+    "start_date": "2026-01-23",
+    "end_date": "2026-01-23",
+    "city": "Trnava",
+    "country_code": "SK",
+    "venue_id": "kubik-trnava",
+    "venue_name": "Kubík",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "50M ZNAK",
+        "country_code": "CZ",
+        "band_id": "50m-znak",
+        "date": "2026-01-23"
+      },
+      {
+        "name": "BUCHTY/NOUZE",
+        "country_code": "CZ",
+        "band_id": "buchty-nouze",
+        "date": "2026-01-23"
+      },
+      {
+        "name": "FAVORITE OBSESSION",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-01-23"
+      },
+      {
+        "name": "GOOFY GINZ",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-01-23"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-01-24-zilina-hajovna",
+    "name": "Koncert 50M ZNAK / BUCHTY/NOUZE",
+    "event_type": "concert",
+    "start_date": "2026-01-24",
+    "end_date": "2026-01-24",
+    "city": "Žilina",
+    "country_code": "SK",
+    "venue_id": "hajovna-zilina",
+    "venue_name": "Hájovňa",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "50M ZNAK",
+        "country_code": "CZ",
+        "band_id": "50m-znak",
+        "date": "2026-01-24"
+      },
+      {
+        "name": "BUCHTY/NOUZE",
+        "country_code": "CZ",
+        "band_id": "buchty-nouze",
+        "date": "2026-01-24"
+      },
+      {
+        "name": "BARREN",
+        "country_code": "SK",
+        "band_id": "barren",
+        "date": "2026-01-24"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-07-25-mala-bystrica-santov",
+    "name": "Festival v Santově",
+    "event_type": "festival",
+    "start_date": "2026-07-25",
+    "end_date": "2026-07-25",
+    "city": "Malá Bystrica",
+    "country_code": "SK",
+    "venue_id": "santov-mala-bystrica",
+    "venue_name": "Santov",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "STERN",
+        "country_code": "CZ",
+        "band_id": "stern",
+        "date": "2026-07-25"
+      },
+      {
+        "name": "ÚHOR",
+        "country_code": "CZ",
+        "band_id": "uhor",
+        "date": "2026-07-25"
+      },
+      {
+        "name": "CTIB",
+        "country_code": "CZ",
+        "band_id": "ctib",
+        "date": "2026-07-25"
+      },
+      {
+        "name": "PUTAN CLUB",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-25"
+      },
+      {
+        "name": "HORY",
+        "country_code": "CZ",
+        "band_id": "hory",
+        "date": "2026-07-25"
+      },
+      {
+        "name": "OMĚJ",
+        "country_code": "CZ",
+        "band_id": "omej",
+        "date": "2026-07-25"
+      },
+      {
+        "name": "VČERA BYLO POZDĚ",
+        "country_code": "CZ",
+        "band_id": "vcera-bylo-pozde",
+        "date": "2026-07-25"
+      },
+      {
+        "name": "VOLE",
+        "country_code": "CZ",
+        "band_id": "vole",
+        "date": "2026-07-25"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-07-27-kosice-collosseum",
+    "name": "Municipal Waste / Acid Force / Orbital Damage",
+    "event_type": "concert",
+    "start_date": "2026-07-27",
+    "end_date": "2026-07-27",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "MUNICIPAL WASTE",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-27"
+      },
+      {
+        "name": "ACID FORCE",
+        "country_code": "SK",
+        "band_id": "acid-force",
+        "date": "2026-07-27"
+      },
+      {
+        "name": "ORBITAL DAMAGE",
+        "country_code": "SK",
+        "band_id": "orbital-damage",
+        "date": "2026-07-27"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-09-18-kosice-collosseum",
+    "name": "See You in Hell / Kriminalität / ConcUSSA",
+    "event_type": "concert",
+    "start_date": "2026-09-18",
+    "end_date": "2026-09-18",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "SEE YOU IN HELL",
+        "country_code": "CZ",
+        "band_id": "see-you-in-hell",
+        "date": "2026-09-18"
+      },
+      {
+        "name": "KRIMINALITÄT",
+        "country_code": "CZ",
+        "band_id": "kriminalitat",
+        "date": "2026-09-18"
+      },
+      {
+        "name": "CONCUSSA",
+        "country_code": "SK",
+        "band_id": "concussa",
+        "date": "2026-09-18"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-10-10-banska-bystrica-bosorka",
+    "name": "Koncert Dr. Pako / Nekultúra / DF",
+    "event_type": "concert",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "city": "Banská Bystrica",
+    "country_code": "SK",
+    "venue_id": "bosorka-banska-bystrica",
+    "venue_name": "Bosorka",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "DR. PAKO",
+        "country_code": "SK",
+        "band_id": "dr-pako",
+        "date": "2026-10-10"
+      },
+      {
+        "name": "NEKULTÚRA",
+        "country_code": "SK",
+        "band_id": "nekultura",
+        "date": "2026-10-10"
+      },
+      {
+        "name": "DF",
+        "country_code": "SK",
+        "band_id": "df",
+        "date": "2026-10-10"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-10-10-namestovo-furmanka",
+    "name": "The Plan C / Rumaska",
+    "event_type": "concert",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "city": "Námestovo",
+    "country_code": "SK",
+    "venue_id": "furmanka-namestovo",
+    "venue_name": "Furmanka",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "THE PLAN C",
+        "country_code": "SK",
+        "band_id": "the-plan-c",
+        "date": "2026-10-10"
+      },
+      {
+        "name": "RUMASKA",
+        "country_code": "SK",
+        "band_id": "rumaska",
+        "date": "2026-10-10"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-10-17-nitra-mariatchi",
+    "name": "True Reason / Flashback / Sad News",
+    "event_type": "concert",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-17",
+    "city": "Nitra",
+    "country_code": "SK",
+    "venue_id": "mariatchi-nitra",
+    "venue_name": "Mariatchi",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "TRUE REASON",
+        "country_code": "SK",
+        "band_id": "true-reason",
+        "date": "2026-10-17"
+      },
+      {
+        "name": "FLASHBACK",
+        "country_code": "CZ",
+        "band_id": "flashback",
+        "date": "2026-10-17"
+      },
+      {
+        "name": "SAD NEWS",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-17"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-10-24-brno-kabinet-muz",
+    "name": "Koncert v Kabinetu Múz",
+    "event_type": "concert",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-24",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_id": "kabinet-muz-brno",
+    "venue_name": "Kabinet Múz",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "NICKEL CRACK",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-24"
+      },
+      {
+        "name": "JACK",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-24"
+      },
+      {
+        "name": "BLACK SACHBACK",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-24"
+      },
+      {
+        "name": "TERATOMA",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-24"
+      },
+      {
+        "name": "CANCER VOID",
+        "country_code": "CZ",
+        "band_id": "cancer-void",
+        "date": "2026-10-24"
+      },
+      {
+        "name": "IDIOCRACY",
+        "country_code": "CZ",
+        "band_id": "idiocracy",
+        "date": "2026-10-24"
+      },
+      {
+        "name": "KAOSQUAD",
+        "country_code": "CZ",
+        "band_id": "kaosquad",
+        "date": "2026-10-24"
+      },
+      {
+        "name": "KANDAR",
+        "country_code": "CZ",
+        "band_id": "kandar",
+        "date": "2026-10-24"
+      },
+      {
+        "name": "NO GOD RHETORIC",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-24"
+      },
+      {
+        "name": "FÖRTELEM",
+        "country_code": "CZ",
+        "band_id": "fortelem",
+        "date": "2026-10-24"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-10-30-snina-fiesta",
+    "name": "Decis / Pivnica / My o Vlkoch",
+    "event_type": "concert",
+    "start_date": "2026-10-30",
+    "end_date": "2026-10-30",
+    "city": "Snina",
+    "country_code": "SK",
+    "venue_id": "fiesta-snina",
+    "venue_name": "Fiesta",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "DECIS",
+        "country_code": "SK",
+        "band_id": "decis",
+        "date": "2026-10-30"
+      },
+      {
+        "name": "PIVNICA",
+        "country_code": "SK",
+        "band_id": "pivnica",
+        "date": "2026-10-30"
+      },
+      {
+        "name": "MY O VLKOCH",
+        "country_code": "SK",
+        "band_id": "my-o-vlkoch",
+        "date": "2026-10-30"
+      },
+      {
+        "name": "NIC ŚMIESZNEGO",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-10-30"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-11-06-kosice-collosseum",
+    "name": "Koncert v Collosseu",
+    "event_type": "concert",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-06",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "AMOCLEN",
+        "country_code": "CZ",
+        "band_id": "amoclen",
+        "date": "2026-11-06"
+      },
+      {
+        "name": "HIGH PURITY",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-06"
+      },
+      {
+        "name": "THORWALD",
+        "country_code": "SK",
+        "band_id": "thorwald",
+        "date": "2026-11-06"
+      },
+      {
+        "name": "USNU?",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-06"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-11-07-martin-vcelin",
+    "name": "Empty Hall of Fame / Thalidomie / Pivnica / NÄ",
+    "event_type": "concert",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "city": "Martin",
+    "country_code": "SK",
+    "venue_id": "vcelin-martin",
+    "venue_name": "Včelín",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "EMPTY HALL OF FAME",
+        "country_code": "CZ",
+        "band_id": "empty-hall-of-fame",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "THALIDOMIE",
+        "country_code": "CZ",
+        "band_id": "thalidomie",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "PIVNICA",
+        "country_code": "SK",
+        "band_id": "pivnica",
+        "date": "2026-11-07"
+      },
+      {
+        "name": "NÄ",
+        "country_code": "SK",
+        "band_id": "na",
+        "date": "2026-11-07"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-11-08-kosice-collosseum",
+    "name": "Blatoidea / Ritalin",
+    "event_type": "concert",
+    "start_date": "2026-11-08",
+    "end_date": "2026-11-08",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "BLATOIDEA",
+        "country_code": "GB",
+        "band_id": "blatoidea",
+        "date": "2026-11-08"
+      },
+      {
+        "name": "RITALIN",
+        "country_code": "CZ",
+        "band_id": "ritalin",
+        "date": "2026-11-08"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-11-11-kosice-collosseum",
+    "name": "Voltage / Mor / ConcUSSA",
+    "event_type": "concert",
+    "start_date": "2026-11-11",
+    "end_date": "2026-11-11",
+    "city": "Košice",
+    "country_code": "SK",
+    "venue_id": "collosseum-kosice",
+    "venue_name": "Collosseum",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "VOLTAGE",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-11"
+      },
+      {
+        "name": "MOR",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-11-11"
+      },
+      {
+        "name": "CONCUSSA",
+        "country_code": "SK",
+        "band_id": "concussa",
+        "date": "2026-11-11"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-11-14-praha-hospudka-nad-viktorkou",
+    "name": "Benefit pre Azylový útulok v Chýnově",
+    "event_type": "concert",
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-14",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "hospudka-nad-viktorkou-praha",
+    "venue_name": "Hospůdka nad Viktorkou",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "ROŽAVA",
+        "country_code": "CZ",
+        "band_id": "rozava",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "SEKEROMLAT",
+        "country_code": "CZ",
+        "band_id": "sekeromlat",
+        "date": "2026-11-14"
+      },
+      {
+        "name": "DPS",
+        "country_code": "CZ",
+        "band_id": "dps",
+        "date": "2026-11-14"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punkgen-2026-12-12-brno-kabinet-muz",
+    "name": "Koncert v Kabinetu Múz",
+    "event_type": "concert",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_id": "kabinet-muz-brno",
+    "venue_name": "Kabinet Múz",
+    "lineup_completeness": "archive_listing",
+    "performances": [
+      {
+        "name": "KOITU SS",
+        "country_code": "CZ",
+        "band_id": "koitu-ss",
+        "date": "2026-12-12"
+      },
+      {
+        "name": "HELLCHOKE",
+        "country_code": "SK",
+        "band_id": "hellchoke",
+        "date": "2026-12-12"
+      },
+      {
+        "name": "SEE YOU IN HELL",
+        "country_code": "CZ",
+        "band_id": "see-you-in-hell",
+        "date": "2026-12-12"
+      },
+      {
+        "name": "SKIPLIFE",
+        "country_code": "CZ",
+        "band_id": "skiplife",
+        "date": "2026-12-12"
+      },
+      {
+        "name": "SHAMPOON KILLER",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-12-12"
+      },
+      {
+        "name": "LUCIFER EFEKT",
+        "country_code": "CZ",
+        "band_id": "lucifer-efekt",
+        "date": "2026-12-12"
+      },
+      {
+        "name": "SNĚŤ",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-12-12"
+      }
+    ],
+    "source_ids": [
+      "src-punkgen-concerts-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jakofakt-2026-04-25-blatna-hospoda-na-vinici",
+    "name": "Koncert Jakofakt?",
+    "event_type": "concert",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-25",
+    "city": "Blatná",
+    "country_code": "CZ",
+    "venue_id": "hospoda-na-vinici-blatna",
+    "venue_name": "Hospoda Na Vinici",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-04-25"
+      }
+    ],
+    "source_ids": [
+      "src-jakofakt-concerts"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jakofakt-2026-07-03-trebon-u-vodnika",
+    "name": "Okolo Třeboně",
+    "event_type": "concert",
+    "start_date": "2026-07-03",
+    "end_date": "2026-07-03",
+    "city": "Třeboň",
+    "country_code": "CZ",
+    "venue_id": "u-vodnika-trebon",
+    "venue_name": "U Vodníka",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-07-03"
+      }
+    ],
+    "source_ids": [
+      "src-jakofakt-concerts"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jakofakt-2026-07-18-pisek-divadlo-pod-carou",
+    "name": "Akustická terasa",
+    "event_type": "concert",
+    "start_date": "2026-07-18",
+    "end_date": "2026-07-18",
+    "city": "Písek",
+    "country_code": "CZ",
+    "venue_id": "divadlo-pod-carou-pisek",
+    "venue_name": "Divadlo Pod čarou",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-07-18"
+      }
+    ],
+    "source_ids": [
+      "src-jakofakt-concerts"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jakofakt-2026-07-28-jistebnice-vilduv-mlyn",
+    "name": "Koncert Jakofakt?",
+    "event_type": "concert",
+    "start_date": "2026-07-28",
+    "end_date": "2026-07-28",
+    "city": "Jistebnice",
+    "country_code": "CZ",
+    "venue_id": "vildův-mlyn-jistebnice",
+    "venue_name": "Vildův mlýn",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-07-28"
+      }
+    ],
+    "source_ids": [
+      "src-jakofakt-concerts"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jakofakt-2026-09-19-pisek-divadlo-pod-carou",
+    "name": "Benefiční koncert pro Dům u Slona",
+    "event_type": "concert",
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "city": "Písek",
+    "country_code": "CZ",
+    "venue_id": "divadlo-pod-carou-pisek",
+    "venue_name": "Divadlo Pod čarou",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-09-19"
+      }
+    ],
+    "source_ids": [
+      "src-jakofakt-concerts"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "jakofakt-2026-09-27-hlavatce-transformator",
+    "name": "Pivní slavnosti",
+    "event_type": "concert",
+    "start_date": "2026-09-27",
+    "end_date": "2026-09-27",
+    "city": "Hlavatce",
+    "country_code": "CZ",
+    "venue_id": "pivovar-transformator-hlavatce",
+    "venue_name": "Pivovar Transformátor",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-09-27"
+      }
+    ],
+    "source_ids": [
+      "src-jakofakt-concerts"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "zelesa-fest-2026-05-22-kamyk-areal-zelesa",
+    "name": "Zelesa fest 2026",
+    "event_type": "festival",
+    "start_date": "2026-05-22",
+    "end_date": "2026-05-23",
+    "city": "Kamýk nad Vltavou",
+    "country_code": "CZ",
+    "venue_id": "areal-zelesa-kamyk",
+    "venue_name": "areál Zelesa",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc"
+      },
+      {
+        "name": "Volant",
+        "country_code": "CZ",
+        "band_id": "volant"
+      },
+      {
+        "name": "Driák",
+        "country_code": "CZ",
+        "band_id": "driak"
+      },
+      {
+        "name": "S.A.S.",
+        "country_code": "CZ",
+        "band_id": "sas"
+      },
+      {
+        "name": "ABH92",
+        "country_code": null,
+        "band_id": "abh92"
+      },
+      {
+        "name": "El Grafofuna",
+        "country_code": null,
+        "band_id": "el-grafofuna"
+      },
+      {
+        "name": "TrubaDůry",
+        "country_code": null,
+        "band_id": "trubadury"
+      },
+      {
+        "name": "Ohlašovna Požáru",
+        "country_code": null,
+        "band_id": "ohlasovna-pozaru"
+      },
+      {
+        "name": "T.B.N.",
+        "country_code": null,
+        "band_id": "tbn"
+      },
+      {
+        "name": "Gomerova pauza na pivo",
+        "country_code": null,
+        "band_id": "gomerova-pauza-na-pivo"
+      },
+      {
+        "name": "A bude hůř",
+        "country_code": "CZ",
+        "band_id": "a-bude-hur"
+      },
+      {
+        "name": "S.N.A.D.",
+        "country_code": "CZ",
+        "band_id": "snad"
+      },
+      {
+        "name": "P.V.A.",
+        "country_code": null,
+        "band_id": "pva"
+      },
+      {
+        "name": "Skandální přirození",
+        "country_code": null,
+        "band_id": "skandalni-prirozeni"
+      },
+      {
+        "name": "Sladkobol",
+        "country_code": null,
+        "band_id": "sladkobol"
+      },
+      {
+        "name": "Bijolit",
+        "country_code": null,
+        "band_id": "bijolit"
+      },
+      {
+        "name": "Lucky Four",
+        "country_code": null,
+        "band_id": "lucky-four"
+      }
+    ],
+    "source_ids": [
+      "src-driak-event-zelesa",
+      "src-ee26-venue-zelesa"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "punk-fest-chrudim-2026-08-07-chrudim-letni-kino",
+    "name": "Punk Fest Chrudim VI",
+    "event_type": "festival",
+    "start_date": "2026-08-07",
+    "end_date": "2026-08-08",
+    "city": "Chrudim",
+    "country_code": "CZ",
+    "venue_id": "letni-kino-chrudim",
+    "venue_name": "Letní kino",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "name": "Víme proč",
+        "country_code": null,
+        "band_id": "vime-proc",
+        "date": "2026-08-07"
+      },
+      {
+        "name": "Korkonto",
+        "country_code": null,
+        "band_id": "korkonto",
+        "date": "2026-08-07"
+      },
+      {
+        "name": "Na Hraně",
+        "country_code": null,
+        "band_id": "na-hrane",
+        "date": "2026-08-07"
+      },
+      {
+        "name": "Rumble Ansamble",
+        "country_code": "CZ",
+        "band_id": "rumbleansamble",
+        "date": "2026-08-07"
+      },
+      {
+        "name": "Houba",
+        "country_code": "CZ",
+        "band_id": "houba",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "E!E",
+        "country_code": "CZ",
+        "band_id": "ee",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "!V.V.Ú.",
+        "country_code": "CZ",
+        "band_id": "vvu",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "Inseminační stanice",
+        "country_code": "CZ",
+        "band_id": "inseminacnistanice",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "Streetmachine",
+        "country_code": "CZ",
+        "band_id": "streetmachine",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "Jakofakt?",
+        "country_code": "CZ",
+        "band_id": "jakofakt",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "Born2Drill",
+        "country_code": "CZ",
+        "band_id": "born2drill",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "Upside Down",
+        "country_code": "CZ",
+        "band_id": "upsidedown",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "VPV",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-08-08"
+      },
+      {
+        "name": "Banda",
+        "country_code": "CZ",
+        "band_id": "banda",
+        "date": "2026-08-08"
+      },
+      {
+        "name": "VPV (Veteráni příští války)",
+        "country_code": null,
+        "band_id": "vpv"
+      }
+    ],
+    "source_ids": [
+      "src-2026-punkfest-chrudim-lineup",
+      "src-2026-punkfest-chrudim-city"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "zemezluc-40let-2026-11-20-brno-sibir",
+    "name": "40 LET ZEMĚŽLUČ",
+    "event_type": "concert",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-20",
+    "city": "Brno",
+    "country_code": "CZ",
+    "venue_id": "sibiř-brno",
+    "venue_name": "Sibiř",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc",
+        "date": "2026-11-20"
+      },
+      {
+        "name": "Insania",
+        "country_code": null,
+        "band_id": "insania",
+        "date": "2026-11-20"
+      },
+      {
+        "name": "Idiot Crusoe",
+        "country_code": null,
+        "band_id": "idiot-crusoe",
+        "date": "2026-11-20"
+      },
+      {
+        "name": "Oldskulls",
+        "country_code": null,
+        "band_id": "oldskulls",
+        "date": "2026-11-20"
+      },
+      {
+        "name": "Neklan",
+        "country_code": null,
+        "band_id": "neklan",
+        "date": "2026-11-20"
+      }
+    ],
+    "source_ids": [
+      "src-2026-zemezluc-40let",
+      "src-zemezluc-official-concert-calendar"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "posledni-punkova-show-2026-04-11-hodonin-nautilus",
+    "name": "POSLEDNÍ PUNKOVÁ SHOW",
+    "event_type": "concert",
+    "start_date": "2026-04-11",
+    "end_date": "2026-04-11",
+    "city": "Hodonín",
+    "country_code": "CZ",
+    "venue_id": "nautilus-hodonin",
+    "venue_name": "Club Nautilus",
+    "event_start_time": "19:00",
+    "lineup_completeness": "partial_official_archive_listing",
+    "performances": [
+      {
+        "name": "Dimenzia X",
+        "country_code": "SK",
+        "band_id": "dimenzia-x",
+        "date": "2026-04-11"
+      },
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc",
+        "date": "2026-04-11"
+      },
+      {
+        "name": "TVOi POSTOi",
+        "country_code": "SK",
+        "band_id": "tvoi-postoi",
+        "date": "2026-04-11"
+      },
+      {
+        "name": "Moral Hangover",
+        "country_code": "CZ",
+        "band_id": "moral-hangover",
+        "date": "2026-04-11"
+      },
+      {
+        "name": "Märnø",
+        "country_code": "CZ",
+        "band_id": "marnø",
+        "date": "2026-04-11"
+      }
+    ],
+    "source_ids": [
+      "src-2026-posledni-punkova-show"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "chlev-nas-vii-2026-07-11-otovice-villa-strooikaas",
+    "name": "Chlév náš VII.",
+    "event_type": "concert",
+    "start_date": "2026-07-11",
+    "end_date": "2026-07-11",
+    "city": "Otovice",
+    "country_code": "CZ",
+    "venue_id": "villa-strooikaas-otovice",
+    "venue_name": "Villa Strooikaas",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "name": "Aran Satan",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-11"
+      },
+      {
+        "name": "DVO",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-11"
+      },
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc",
+        "date": "2026-07-11"
+      },
+      {
+        "name": "Hothouse",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-11"
+      },
+      {
+        "name": "Tilikum",
+        "country_code": "CZ",
+        "band_id": "tilikum",
+        "date": "2026-07-11"
+      },
+      {
+        "name": "Drutty",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-11"
+      },
+      {
+        "name": "DJ Kazimierz Salceson",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-07-11"
+      }
+    ],
+    "source_ids": [
+      "src-2026-chlev-nas-vii",
+      "src-villa-strooikaas-address-2026"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "the-vile-zemeluc-2026-08-28-bohuslavice-noise-bar",
+    "name": "The Vile (UK) & Zeměžluč – Bohuslavice nad Metují 2026",
+    "event_type": "concert",
+    "start_date": "2026-08-28",
+    "end_date": "2026-08-28",
+    "city": "Bohuslavice nad Metují",
+    "country_code": "CZ",
+    "venue_id": "noise-bar-bohuslavice-nad-metuji",
+    "venue_name": "NOISE Bar",
+    "event_start_time": "19:00",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "name": "Out of Control",
+        "country_code": "CZ",
+        "band_id": "out-of-control",
+        "date": "2026-08-28",
+        "start_time": "20:00"
+      },
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc",
+        "date": "2026-08-28",
+        "start_time": "20:45"
+      },
+      {
+        "name": "Rozruch",
+        "country_code": "CZ",
+        "band_id": "rozruch",
+        "date": "2026-08-28",
+        "start_time": "21:40"
+      },
+      {
+        "name": "The Vile",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-08-28",
+        "start_time": "22:20"
+      }
+    ],
+    "source_ids": [
+      "src-2026-zemezluc-the-vile"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "klopinafest-2026-09-05-klopina-koupaliste",
+    "name": "Klopinafest 2026 (vol. 6)",
+    "event_type": "festival",
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-05",
+    "city": "Klopina",
+    "country_code": "CZ",
+    "venue_id": "prirodni-koupaliste-klopina",
+    "venue_name": "Přírodní koupaliště Klopina",
+    "event_start_time": "12:00",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "name": "Queens of Everything",
+        "country_code": null,
+        "band_id": "queens-of-everything",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "Myši v Savu",
+        "country_code": null,
+        "band_id": "mysi-v-savu",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "Nežfaleš",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "Stará puška",
+        "country_code": "CZ",
+        "band_id": "stara-puska",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "VHS",
+        "country_code": "CZ",
+        "band_id": "vhs",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "Znouzectnost",
+        "country_code": "CZ",
+        "band_id": "znouzectnost",
+        "date": "2026-09-05"
+      },
+      {
+        "name": "Zputnik",
+        "country_code": "CZ",
+        "band_id": "zputnik",
+        "date": "2026-09-05"
+      }
+    ],
+    "source_ids": [
+      "src-2026-klopinafest"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "kravin-fest-2026-07-31-chvalkov-kravin",
+    "name": "Kravín fest 2026 (vol. 10)",
+    "event_type": "festival",
+    "start_date": "2026-07-31",
+    "end_date": "2026-08-01",
+    "city": "Chválkov",
+    "country_code": "CZ",
+    "venue_id": "kravin-chvalkov",
+    "venue_name": "Kravín Chválkov",
+    "event_start_time": "16:00",
+    "lineup_completeness": "complete_official_program",
+    "performances": [
+      {
+        "name": "Born2Drill",
+        "country_code": "CZ",
+        "band_id": "born2drill",
+        "date": "2026-07-31",
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "name": "J.Z.L.F.",
+        "country_code": null,
+        "band_id": "jzlf",
+        "date": "2026-07-31",
+        "start_time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "name": "Bratislavské Dievčatá",
+        "country_code": "SK",
+        "band_id": "bratislavske-dievcata",
+        "date": "2026-07-31",
+        "start_time": "19:00",
+        "end_time": "20:00"
+      },
+      {
+        "name": "E!E",
+        "country_code": "CZ",
+        "band_id": "ee",
+        "date": "2026-07-31",
+        "start_time": "20:00",
+        "end_time": "21:15"
+      },
+      {
+        "name": "The Fialky",
+        "country_code": "CZ",
+        "band_id": "the-fialky",
+        "date": "2026-07-31",
+        "start_time": "21:15",
+        "end_time": "22:30"
+      },
+      {
+        "name": "The Cloverhearts",
+        "country_code": "AU",
+        "band_id": "thecloverhearts",
+        "date": "2026-07-31",
+        "start_time": "22:30",
+        "end_time": "23:15"
+      },
+      {
+        "name": "Zeměžluč",
+        "country_code": "CZ",
+        "band_id": "zemeluc",
+        "date": "2026-07-31",
+        "start_time": "23:15",
+        "end_time": "00:15"
+      },
+      {
+        "name": "Jet8",
+        "country_code": null,
+        "band_id": "jet8",
+        "date": "2026-07-31",
+        "start_time": "00:15",
+        "end_time": "01:15"
+      },
+      {
+        "name": "111. Pivní Peruť",
+        "country_code": "CZ",
+        "band_id": "pivni-perut-111",
+        "date": "2026-07-31",
+        "start_time": "01:15",
+        "end_time": "02:15"
+      },
+      {
+        "name": "Psychohlína",
+        "country_code": null,
+        "band_id": "psychohlina",
+        "date": "2026-08-01",
+        "start_time": "10:30",
+        "end_time": "12:00"
+      },
+      {
+        "name": "Nízká Úroveň",
+        "country_code": "CZ",
+        "band_id": "nizka-uroven",
+        "date": "2026-08-01",
+        "start_time": "12:00",
+        "end_time": "13:00"
+      },
+      {
+        "name": "Punk Floid",
+        "country_code": "CZ",
+        "band_id": "punk-floid",
+        "date": "2026-08-01",
+        "start_time": "13:00",
+        "end_time": "14:00"
+      },
+      {
+        "name": "Nežfaleš",
+        "country_code": "CZ",
+        "band_id": "nezfales",
+        "date": "2026-08-01",
+        "start_time": "14:00",
+        "end_time": "15:00"
+      },
+      {
+        "name": "Volant",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-08-01",
+        "start_time": "15:00",
+        "end_time": "16:15"
+      },
+      {
+        "name": "Driák",
+        "country_code": "CZ",
+        "band_id": "driak",
+        "date": "2026-08-01",
+        "start_time": "16:15",
+        "end_time": "17:30"
+      },
+      {
+        "name": "Tragedis",
+        "country_code": "CZ",
+        "band_id": "tragedis",
+        "date": "2026-08-01",
+        "start_time": "17:30",
+        "end_time": "18:45"
+      },
+      {
+        "name": "!V.V.Ú.",
+        "country_code": "CZ",
+        "band_id": "vvu",
+        "date": "2026-08-01",
+        "start_time": "18:45",
+        "end_time": "20:00"
+      },
+      {
+        "name": "Vision Days",
+        "country_code": "CZ",
+        "band_id": "vision-days",
+        "date": "2026-08-01",
+        "start_time": "20:00",
+        "end_time": "21:15"
+      },
+      {
+        "name": "Rumkicks",
+        "country_code": "KR",
+        "band_id": "rumkicks",
+        "date": "2026-08-01",
+        "start_time": "21:15",
+        "end_time": "22:30"
+      },
+      {
+        "name": "Total Chaos",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-08-01",
+        "start_time": "22:30",
+        "end_time": "23:45"
+      },
+      {
+        "name": "The Mistakes",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-08-01",
+        "start_time": "23:45",
+        "end_time": "00:45"
+      },
+      {
+        "name": "IZS",
+        "country_code": null,
+        "band_id": "izs",
+        "date": "2026-08-01",
+        "start_time": "00:45",
+        "end_time": "01:45"
+      }
+    ],
+    "source_ids": [
+      "src-2026-kravin-fest"
+    ],
+    "tour_ids": [],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "otovickej-punk-vi-2026-08-15-otovice-villa-strooikaas",
+    "name": "Otovickej Punk VI. OPEN AIR",
+    "event_type": "festival",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "city": "Otovice",
+    "country_code": "CZ",
+    "venue_id": "villa-strooikaas-otovice",
+    "venue_name": "Villa Strooikaas",
+    "event_start_time": "15:00",
+    "lineup_completeness": "band_archive_and_event_listing",
+    "performances": [
+      {
+        "name": "Volant",
+        "country_code": "CZ",
+        "band_id": "volant",
+        "date": "2026-08-15"
+      },
+      {
+        "name": "V.T. Marvin",
+        "country_code": "CZ",
+        "band_id": "vt-marvin",
+        "date": "2026-08-15"
+      },
+      {
+        "name": "Galanti",
+        "country_code": null,
+        "band_id": "galanti",
+        "date": "2026-08-15"
+      },
+      {
+        "name": "Uliczny Opryszek",
+        "country_code": "PL",
+        "band_id": "uliczny-opryszek",
+        "date": "2026-08-15"
+      },
+      {
+        "name": "Švindl",
+        "country_code": "CZ",
+        "band_id": "svindl",
+        "date": "2026-08-15"
+      },
+      {
+        "name": "Slick",
+        "country_code": null,
+        "band_id": null,
+        "date": "2026-08-15"
+      },
+      {
+        "name": "Sladkobol",
+        "country_code": null,
+        "band_id": "sladkobol",
+        "date": "2026-08-15"
+      }
+    ],
+    "source_ids": [
+      "src-2026-otovickej-punk",
+      "src-villa-strooikaas-address-2026"
+    ],
     "tour_ids": [],
     "status": "pending",
     "url": null,
