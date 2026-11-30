@@ -1,0 +1,532 @@
+{
+  "root_event_id": "fest-pod-parou-2008",
+  "root_band_id": "punk-floid",
+  "checked_on": "2026-11-30",
+  "status": "pending",
+  "scope": "Další archivní úsek po prvních 30 uzlech: 29 nových hran od 21. 6. do 20. 11. 2008. Festival Pod Parou 23. 8. 2008 je vynechán, protože jde o kořenový event a jeho vazba již existuje.",
+  "method": "Event IDs ověřena proti profilu PUNK FLOID v bands.json. Spoluúčinkující přepsáni z oficiálního archivu; venue ID připojena jen při jednoznačné shodě s existujícím venues.json. Neúplné line-upy ani neurčená místa nebyly domýšleny.",
+  "sources": [
+    "src-punkfloid-archive-2008"
+  ],
+  "edges": [
+    {
+      "id": "pod-parou-2008-followup-edge-01",
+      "event_id": "punkfloid-2008-06-21-podecely-u-chroustovic-unspecified",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Speichelbroiss",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Pandemia Sistema",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-02",
+      "event_id": "punkfloid-2008-06-21-doksy-u-machova-jezera-bandzone-cz-fest",
+      "relationship": "event_performer",
+      "performers": [],
+      "lineup_coverage": "lineup_not_listed_in_source_excerpt",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-03",
+      "event_id": "punkfloid-2008-06-28-brnenec-brnenec-fest",
+      "relationship": "event_performer",
+      "performers": [],
+      "lineup_coverage": "lineup_not_listed_in_source_excerpt",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-04",
+      "event_id": "punkfloid-2008-07-12-zabreh-die-punke-kurve",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Houba",
+          "band_id": "houba"
+        },
+        {
+          "name": "RAF",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "ZATREST",
+          "band_id": "zatrest"
+        },
+        {
+          "name": "Dead Pope's Company",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Madgod",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-05",
+      "event_id": "punkfloid-2008-07-18-olsi-u-tabora-mighty-sounds",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "PUNK FLOID",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "VOLANT",
+          "band_id": "volant"
+        },
+        {
+          "name": "The Toasters",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "The Real McKenzies",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Totální nasazení",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-06",
+      "event_id": "punkfloid-2008-07-26-novy-dvur-areal-recyklacniho-zavodu-resta-recykl-fest",
+      "relationship": "event_performer",
+      "performers": [],
+      "lineup_coverage": "lineup_not_listed_in_source_excerpt",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-07",
+      "event_id": "punkfloid-2008-08-01-hrusova-ceska-hospoda",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Dukla Vozovna",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-08",
+      "event_id": "punkfloid-2008-08-02-litomerice-severni-vitr",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VOLANT",
+          "band_id": "volant"
+        },
+        {
+          "name": "Totální nasazení",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "N.V.Ú.",
+          "band_id": "nvu"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-09",
+      "event_id": "punkfloid-2008-08-08-police-u-moravskych-budejovic-punk-do-police",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Houba",
+          "band_id": "houba"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-10",
+      "event_id": "punkfloid-2008-08-09-trnava-hora-sitnan-fest",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Sitňan",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Houba",
+          "band_id": "houba"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-11",
+      "event_id": "punkfloid-2008-08-15-uhersky-brod-unspecified",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "R.A.F.",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Nohow",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-12",
+      "event_id": "punkfloid-2008-09-19-strakonice-unspecified",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Exni!To",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-13",
+      "event_id": "punkfloid-2008-09-20-velke-popovice-unspecified",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "ZakázanÝ ovoce",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-14",
+      "event_id": "punkfloid-2008-09-20-ceske-budejovice-unspecified",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Exni!To",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-15",
+      "event_id": "punkfloid-2008-09-27-zabreh-klub-ve-zdi",
+      "relationship": "event_performer",
+      "performers": [],
+      "lineup_coverage": "lineup_not_listed_in_source_excerpt",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-16",
+      "event_id": "punkfloid-2008-10-03-praha-vagon",
+      "venue_id": "vagon-praha-historical",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VOLANT",
+          "band_id": "volant"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-17",
+      "event_id": "punkfloid-2008-10-10-olomouc-s-klub",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VOLANT",
+          "band_id": "volant"
+        },
+        {
+          "name": "Vision Days",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-18",
+      "event_id": "punkfloid-2008-10-11-jihlava-edgar",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Kohout plaší smrt",
+          "band_id": "kohout-plasi-smrt"
+        },
+        {
+          "name": "Sex Deviants",
+          "band_id": "sex-deviants"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-19",
+      "event_id": "punkfloid-2008-10-18-nova-paka-kulturni-dum",
+      "venue_id": "kulturni-dum-nova-paka-historical",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VHS",
+          "band_id": "vhs"
+        },
+        {
+          "name": "Kohout plaší smrt",
+          "band_id": "kohout-plasi-smrt"
+        },
+        {
+          "name": "N.V.Ú.",
+          "band_id": "nvu"
+        },
+        {
+          "name": "Houba",
+          "band_id": "houba"
+        },
+        {
+          "name": "E!E",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-20",
+      "event_id": "punkfloid-2008-10-18-litomerice-baronka",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Sex Deviants",
+          "band_id": "sex-deviants"
+        },
+        {
+          "name": "Kohout plaší smrt",
+          "band_id": "kohout-plasi-smrt"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-21",
+      "event_id": "punkfloid-2008-10-24-stara-tura-country-and-rock-bar-hasicaren",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Stavebný Materiál",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Fatal Error",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Dr.Zetor",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-22",
+      "event_id": "punkfloid-2008-10-31-lomnice-nad-popelkou-klub-aion",
+      "venue_id": "klub-aion-lomnice-nad-popelkou-historical",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VHS",
+          "band_id": "vhs"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-23",
+      "event_id": "punkfloid-2008-11-01-tremosnice-unspecified",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Žádnej stres",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-24",
+      "event_id": "punkfloid-2008-11-07-hradek-u-znojma-kulturni-dum",
+      "venue_id": "kulturni-dum-hradek-u-znojma-historical",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "Funeral of Dead",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Obdurate",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Vychcaný Knedlíky",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Ú.S.P.",
+          "identity_status": "unresolved_or_not_catalogued"
+        },
+        {
+          "name": "Ztroskotaná existence",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-25",
+      "event_id": "punkfloid-2008-11-08-banska-bystrica-klub-77",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "host_unspecified",
+          "identity_status": "unresolved_or_not_catalogued"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-26",
+      "event_id": "punkfloid-2008-11-14-podoli-u-uherskeho-hradiste-kulturak",
+      "venue_id": "kulturni-dum-podoli-u-uherskeho-hradiste-historical",
+      "relationship": "event_performer",
+      "performers": [],
+      "lineup_coverage": "lineup_not_listed_in_source_excerpt",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-27",
+      "event_id": "punkfloid-2008-11-15-skrychov-u-oparan-kulturni-dum",
+      "venue_id": "kulturni-dum-skrychov-u-oparan-historical",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VOLANT",
+          "band_id": "volant"
+        },
+        {
+          "name": "Kohout plaší smrt",
+          "band_id": "kohout-plasi-smrt"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-28",
+      "event_id": "punkfloid-2008-11-16-havlickuv-brod-effect-klub",
+      "relationship": "event_performer",
+      "performers": [],
+      "lineup_coverage": "lineup_not_listed_in_source_excerpt",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    },
+    {
+      "id": "pod-parou-2008-followup-edge-29",
+      "event_id": "punkfloid-2008-11-20-brno-faval",
+      "relationship": "event_performer",
+      "performers": [
+        {
+          "name": "VOLANT",
+          "band_id": "volant"
+        }
+      ],
+      "lineup_coverage": "named_co_performers_only",
+      "source_id": "src-punkfloid-archive-2008",
+      "status": "pending",
+      "notes": "Převzato z oficiálního archivního záznamu PUNK FLOID 2008; neúplný výčet není považován za kompletní line-up."
+    }
+  ]
+}
