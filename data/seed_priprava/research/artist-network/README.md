@@ -367,3 +367,9 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Přidáno 17 zdrojů pro profily kapel a adresy míst. Všechny nové a doplněné záznamy zůstávají pending.
 - Pracovní katalogy po tomto průchodu: 808 kapel, 694 míst a 897 zdrojů. Centrální event katalog ani produkční databáze nebyly změněny; žádné nové eventy nebyly importovány.
 - Další fronta sběru: projít další řádky PUNKGEN 2026 a jeho profily kapel, se zaměřením na chybějící CZ/SK kapely a zahraniční účinkující doložené na CZ/SK akcích; současně dohledat adresy míst, která v katalogu stále zůstávají bez adresy.
+
+
+## Zahraniční účinkující z CZ/SK koncertních programů (30. 11. 2026)
+- Doplněny další dva profily zahraničních kapel doložených v programech českých a slovenských akcí: HEMIPTERA (Brighton and Hove, GB; melodic anarchist crust) a BULLSHIT DETƎCTÖR (San Antonio, US; Oi!/street punk).
+- HEMIPTERA je uvedena v programu koncertu s Mekenzy v Košicích; BULLSHIT DETƎCTÖR v programu akce s Remdik a Gauner v Bratislavě. Jejich další samostatná koncertní historie se nerozšiřuje, protože jde o zahraniční účinkující.
+- Přidány 3 profilové zdroje. Katalogy po doplnění: 810 kapel, 694 míst a 900 zdrojů. Vše pending; eventy ani produkce nebyly změněny.
