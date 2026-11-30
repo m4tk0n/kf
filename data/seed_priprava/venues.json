@@ -11564,51 +11564,57 @@
     "name": "Pohoda club",
     "city": "Sedlčany",
     "country_code": "CZ",
-    "address": null,
+    "address": "Na Severním sídlišti 1151, 264 01 Sedlčany, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-pohoda-club-official"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí vystoupení 27.1.2024 v Pohoda clubu v Sedlčanech; adresa nebyla uvedena.",
+    "verification": "Official club contact page confirms the Sedlčany address Na Severním sídlišti 1151; Jakofakt? concert archive confirms a show here on 27.1.2024.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.pohodaclub.cz/"
   },
   {
     "id": "rockle-ceske-budejovice",
     "name": "Rockle",
     "city": "České Budějovice",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Na Sadech 18, 370 01 České Budějovice, Česká republika",
+    "coordinates": {
+      "latitude": 48.9769254,
+      "longitude": 14.4780321
+    },
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-rockle-darkzin"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí opakované koncerty v klubu Rockle v Českých Budějovicích.",
+    "verification": "Address and GPS confirmed by Darkzin venue profile and official Rockle Klub contact page; Jakofakt? archive confirms concerts in 2022 and 2024.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://rockle-klub.metro.biz/?lang=cs"
   },
   {
     "id": "hostinec-u-kralu-mirotice",
     "name": "Hostinec U Králů",
     "city": "Mirotice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Náměstí Mikoláše Alše 70, 398 01 Mirotice, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-u-kralu-firmycz"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí koncerty 3.6. a 9.9.2022 v Hostinci U Králů v Miroticích.",
+    "verification": "Address confirmed by business listing and municipality profile; Jakofakt? archive confirms concerts here on 3.6. and 9.9.2022.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.hostinecukralu.cz/"
   },
   {
     "id": "music-club-opravna-vzducholodi-dolni-trebonin",
@@ -11649,34 +11655,36 @@
     "name": "Vildův mlýn",
     "city": "Jistebnice",
     "country_code": "CZ",
-    "address": null,
+    "address": "Sedlecká 83, 391 33 Jistebnice, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-vilduv-mlyn-official"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí opakovaná vystoupení v areálu Vildův mlýn v Jistebnici.",
+    "verification": "Official Vildův mlýn contact page gives the visitor address Sedlecká 83, Jistebnice (distinct from the association's correspondence address Sedlecká 232); Jakofakt? archive lists repeated concerts here.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://vilduvmlyn.cz/"
   },
   {
     "id": "u-vodnika-trebon",
     "name": "U Vodníka",
     "city": "Třeboň",
     "country_code": "CZ",
-    "address": null,
+    "address": "Dukelská 196, 379 01 Třeboň, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-u-vodnika-official"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí vystoupení 3.7.2026 v podniku U Vodníka v Třeboni.",
+    "verification": "Official U Vodníka website confirms the address Dukelská 196 in Třeboň; Jakofakt? archive lists a concert here on 3.7.2026.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.trebonskyvodnik.cz/"
   },
   {
     "id": "hradecky-letnak-hradek-u-rokycan",
@@ -11717,12 +11725,13 @@
     "name": "Hostinec U Štálichů",
     "city": "Čížová",
     "country_code": "CZ",
-    "address": null,
+    "address": "Čížová 26, 398 31 Čížová, Česká republika",
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-stalichu-firmycz"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí koncert 7.10.2023 v Hostinci U Štálichů v Čížové.",
+    "verification": "Address confirmed by Firmy.cz and the Čížová information centre; Jakofakt? archive confirms a concert here on 7.10.2023.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
@@ -11737,14 +11746,15 @@
     "address": null,
     "coordinates": null,
     "source_ids": [
-      "src-jakofakt-archive-2021-2026"
+      "src-jakofakt-archive-2021-2026",
+      "src-palackeho-sady-pisek"
     ],
-    "verification": "Koncertní archiv Jakofakt? uvádí městské pivní slavnosti 3.9.2022 v Palackého sadech v Písku.",
+    "verification": "The City of Písek identifies Palackého sady as a public park used for cultural events; Jakofakt? archive lists a concert event here on 3.9.2022.",
     "event_ids": [],
     "status": "pending",
     "gps": null,
     "phone": null,
-    "url": null
+    "url": "https://www.pisek.eu/cs/zajimavosti/mestska-zelen/palackeho-sady/"
   },
   {
     "id": "cross-club-praha",
