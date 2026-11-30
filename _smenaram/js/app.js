@@ -368,6 +368,7 @@ async function renderRacesOverview() {
                     ? 'končí dnes'
                     : `končí za ${daysToEnd} ${daysToEnd === 1 ? 'den' : daysToEnd >= 2 && daysToEnd <= 4 ? 'dny' : 'dní'}`;
                 nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.length}, ${endText}`;
+                nextEventInfo.style.backgroundColor = daysToEnd < 3 ? '#f8d7da' : '#d4edda';
                 nextEventInfo.classList.remove('hidden');
             } else if (upcomingEvents.length) {
                 const [eventYear, eventMonth, eventDay] = upcomingEvents[0].datum_od.split('-').map(Number);
@@ -375,6 +376,7 @@ async function renderRacesOverview() {
                 const days = Math.round((eventUtc - todayUtc) / 86400000);
                 const unit = days === 1 ? 'den' : days >= 2 && days <= 4 ? 'dny' : 'dní';
                 nextEventInfo.textContent = `Nejbližší akce za ${days} ${unit}`;
+                nextEventInfo.style.backgroundColor = '#d4edda';
                 nextEventInfo.classList.remove('hidden');
             } else {
                 nextEventInfo.textContent = '';
