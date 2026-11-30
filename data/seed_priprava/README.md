@@ -21,12 +21,13 @@ Vazby používají stabilní textová ID: akce → místa, vystoupení → kapel
 
 ## Stav kontroly k 30. 11. 2026
 
-- 1,331 akcí, 135 kapel, 71 míst, 18 turné a 309 zdrojů.
-- 69 z 71 míst má ověřenou adresu; bez adresy zůstávají: kolaj-22-poprad, underground-club-eggenthal.
-- Smer Klub a Smer Klub 77 v Žilině byly sjednoceny na jeden fyzický záznam; starší a novější akce tak odkazují na stejné místo.
-- Další ověřovací vlna doplnila adresy pro 2Koła, KAPU, L'86, Raiffeisenhof/HIP Stage, Monte Paradiso Club a AG Club.
-- Koľaj 22 Poprad a Underground Club Eggenthal zůstávají bez adresy, protože přesnou lokaci nelze spolehlivě doložit.
-- Všechny existující vazby na akce, kapely, místa, zdroje a turné procházejí kontrolou integrity.
+- 1,339 akcí, 135 kapel, 78 míst, 18 turné a 324 zdrojů.
+- Všechna ID i existující vazby procházejí kontrolou integrity.
+- 1,167 akcí je bez přiřazeného místa.
+- U 49 vystoupení chybí vazba na profil kapely a u 45 chybí datum vystoupení; údaje zůstávají k ruční kontrole.
+- Kontrola oficiálního koncertního archivu The Fialky za rok 2026 doplnila osm akcí a pět chybějících vazeb na již evidované akce.
+- Doplněna místa Koupaliště Volyně, Farský kopec, Štěrkovna Hlučín, Stadion SK Polička, ŠRZ Drienok, Lucerna Music Bar a KD Mrákov s doloženými adresami.
+- Všechny záznamy zůstávají ve schvalovací frontě.
 
 ## Cena, plakát a logo
 

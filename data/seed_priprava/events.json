@@ -17459,11 +17459,18 @@
         "name": "PUNK FLOID",
         "country_code": "CZ",
         "band_id": "punk-floid"
+      },
+      {
+        "date": "2026-06-18",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
       }
     ],
     "source_ids": [
       "src-nezfales-official-archive",
-      "src-punkfloid-official-archive"
+      "src-punkfloid-official-archive",
+      "src-fialky-official-concert-archive"
     ],
     "venue_name": "Zakoule Punk Fest",
     "tour_ids": [],
@@ -17539,10 +17546,17 @@
         "name": "NEŽFALEŠ",
         "country_code": "CZ",
         "band_id": "nezfales"
+      },
+      {
+        "date": "2026-05-30",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
       }
     ],
     "source_ids": [
-      "src-nezfales-official-archive"
+      "src-nezfales-official-archive",
+      "src-fialky-official-concert-archive"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -22613,10 +22627,17 @@
         "name": "PUNK FLOID",
         "country_code": "CZ",
         "band_id": "punk-floid"
+      },
+      {
+        "date": "2026-08-01",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
       }
     ],
     "source_ids": [
-      "src-punkfloid-official-archive"
+      "src-punkfloid-official-archive",
+      "src-fialky-official-concert-archive"
     ],
     "venue_name": "Let's Go Fest",
     "tour_ids": [],
@@ -22667,10 +22688,17 @@
         "name": "PUNK FLOID",
         "country_code": "CZ",
         "band_id": "punk-floid"
+      },
+      {
+        "date": "2026-06-26",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
       }
     ],
     "source_ids": [
-      "src-punkfloid-official-archive"
+      "src-punkfloid-official-archive",
+      "src-fialky-official-concert-archive"
     ],
     "venue_name": "Mighty Sounds",
     "tour_ids": [],
@@ -31179,10 +31207,17 @@
         "name": "ZEMĚŽLUČ",
         "country_code": "CZ",
         "band_id": "zemeluc"
+      },
+      {
+        "date": "2026-07-31",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
       }
     ],
     "source_ids": [
-      "src-zemezluc-official-concert-calendar"
+      "src-zemezluc-official-concert-calendar",
+      "src-fialky-official-concert-archive"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -40974,6 +41009,266 @@
     "source_ids": [
       "src-nezfales-darkzin-archive-2026",
       "src-nezfales-trisestry-bucovice-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-08-15-volyne",
+    "name": "Summer Punk Party Volyně 2026",
+    "event_type": "festival",
+    "start_date": "2026-08-14",
+    "end_date": "2026-08-15",
+    "city": "Volyně",
+    "country_code": "CZ",
+    "venue_id": "koupaliste-volyne",
+    "venue_name": "Koupaliště Volyně",
+    "lineup_completeness": "band_archive_and_event_listing_partial",
+    "performances": [
+      {
+        "date": "2026-08-15",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-summer-punk-party-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-08-01-hermanova-hut",
+    "name": "Farák Fest 2026 (11. ročník)",
+    "event_type": "festival",
+    "start_date": "2026-08-01",
+    "end_date": "2026-08-01",
+    "city": "Heřmanova Huť",
+    "country_code": "CZ",
+    "venue_id": "farsky-kopec-hermanova-hut",
+    "venue_name": "Farský kopec",
+    "event_start_time": "13:00",
+    "lineup_completeness": "official_festival_program_and_band_report_partial",
+    "performances": [
+      {
+        "date": "2026-08-01",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 650,
+          "note": "I. vlna předprodeje"
+        },
+        {
+          "amount": 750,
+          "note": "II. vlna předprodeje"
+        },
+        {
+          "amount": 850,
+          "note": "III. vlna předprodeje"
+        },
+        {
+          "amount": 900,
+          "note": "IV. vlna předprodeje"
+        },
+        {
+          "amount": 990,
+          "note": "na místě"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-farak-fest-2026",
+      "src-venue-farsky-kopec"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-07-11-hlucin",
+    "name": "Staré Pušky Fest 2026",
+    "event_type": "festival",
+    "start_date": "2026-07-11",
+    "end_date": "2026-07-11",
+    "city": "Hlučín",
+    "country_code": "CZ",
+    "venue_id": "sterkovna-hlucin",
+    "venue_name": "Štěrkovna Hlučín",
+    "lineup_completeness": "event_listing_partial",
+    "performances": [
+      {
+        "date": "2026-07-11",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-stare-pusky-2026",
+      "src-venue-sterkovna-hlucin"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-07-03-policka",
+    "name": "Den fotbalu Polička 2026",
+    "event_type": "festival",
+    "start_date": "2026-07-03",
+    "end_date": "2026-07-05",
+    "city": "Polička",
+    "country_code": "CZ",
+    "venue_id": "stadion-sk-policka",
+    "venue_name": "Stadion SK Polička",
+    "event_start_time": "14:00",
+    "lineup_completeness": "official_event_listing_partial",
+    "performances": [
+      {
+        "date": "2026-07-03",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "price": {
+      "currency": "CZK",
+      "tiers": [
+        {
+          "amount": 999,
+          "note": "předprodej"
+        }
+      ]
+    },
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-den-fotbalu-2026",
+      "src-venue-stadion-policka"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-06-19-mosovce",
+    "name": "Motozraz Drienok 2026",
+    "event_type": "festival",
+    "start_date": "2026-06-19",
+    "end_date": "2026-06-21",
+    "city": "Mošovce",
+    "country_code": "SK",
+    "venue_id": "srz-drienok-mosovce",
+    "venue_name": "Športovo-rekreačné zariadenie Drienok",
+    "lineup_completeness": "official_band_archive_and_event_listing_partial",
+    "performances": [
+      {
+        "date": "2026-06-20",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-motozraz-drienok-2026",
+      "src-venue-drienok"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-06-12-trebetice",
+    "name": "Moták Fest 2026",
+    "event_type": "festival",
+    "start_date": "2026-06-12",
+    "end_date": "2026-06-14",
+    "city": "Třebětice",
+    "country_code": "CZ",
+    "venue_id": null,
+    "venue_name": "Třebětice",
+    "lineup_completeness": "band_archive_partial",
+    "performances": [
+      {
+        "date": "2026-06-13",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-motak-fest-2026"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-05-31-praha",
+    "name": "Hand on heart tour 2026",
+    "event_type": "concert",
+    "start_date": "2026-05-31",
+    "end_date": "2026-05-31",
+    "city": "Praha",
+    "country_code": "CZ",
+    "venue_id": "lucerna-music-bar-praha",
+    "venue_name": "Lucerna Music Bar",
+    "event_start_time": "20:40",
+    "lineup_completeness": "official_band_archive_partial",
+    "performances": [
+      {
+        "date": "2026-05-31",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-hand-on-heart-2026",
+      "src-venue-lucerna-music-bar"
+    ],
+    "status": "pending",
+    "url": null,
+    "phone": null
+  },
+  {
+    "id": "fialky-2026-05-29-domazlice",
+    "name": "Punk rock večírek!",
+    "event_type": "concert",
+    "start_date": "2026-05-29",
+    "end_date": "2026-05-29",
+    "city": "Domažlice",
+    "country_code": "CZ",
+    "venue_id": "kd-mrakov",
+    "venue_name": "KD Mrákov",
+    "event_start_time": "22:50",
+    "lineup_completeness": "bandzone_event_listing",
+    "performances": [
+      {
+        "date": "2026-05-29",
+        "name": "THE FIALKY",
+        "country_code": "CZ",
+        "band_id": "the-fialky"
+      }
+    ],
+    "source_ids": [
+      "src-fialky-official-concert-archive",
+      "src-fialky-punkrock-vecirek-2026",
+      "src-venue-kd-mrakov"
     ],
     "status": "pending",
     "url": null,

@@ -1509,5 +1509,149 @@
     "gps": null,
     "phone": null,
     "url": "https://trisestrytour.cz/"
+  },
+  {
+    "id": "koupaliste-volyne",
+    "name": "Koupaliště Volyně",
+    "city": "Volyně",
+    "country_code": "CZ",
+    "address": "Nábřeží Dr. Kafky 75, Volyně, Česká republika",
+    "coordinates": {
+      "latitude": 49.1647381,
+      "longitude": 13.8950425
+    },
+    "source_ids": [
+      "src-venue-koupaliste-volyne",
+      "src-fialky-summer-punk-party-2026"
+    ],
+    "verification": "address_and_coordinates_confirmed",
+    "event_ids": [
+      "fialky-2026-08-15-volyne"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "farsky-kopec-hermanova-hut",
+    "name": "Farský kopec",
+    "city": "Heřmanova Huť",
+    "country_code": "CZ",
+    "address": "Revoluční 7, Heřmanova Huť, Česká republika",
+    "coordinates": {
+      "latitude": 49.7055619,
+      "longitude": 13.0842424
+    },
+    "source_ids": [
+      "src-venue-farsky-kopec",
+      "src-fialky-farak-fest-2026"
+    ],
+    "verification": "address_and_coordinates_confirmed",
+    "event_ids": [
+      "fialky-2026-08-01-hermanova-hut"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://www.farak-fest.cz/"
+  },
+  {
+    "id": "sterkovna-hlucin",
+    "name": "Štěrkovna Hlučín",
+    "city": "Hlučín",
+    "country_code": "CZ",
+    "address": "Školní 694, Hlučín, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-sterkovna-hlucin"
+    ],
+    "verification": "event_listing_address_confirmed",
+    "event_ids": [
+      "fialky-2026-07-11-hlucin"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "stadion-sk-policka",
+    "name": "Stadion SK Polička",
+    "city": "Polička",
+    "country_code": "CZ",
+    "address": "U Liboháje 60, Polička, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-stadion-policka",
+      "src-fialky-den-fotbalu-2026"
+    ],
+    "verification": "event_listing_address_confirmed",
+    "event_ids": [
+      "fialky-2026-07-03-policka"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "srz-drienok-mosovce",
+    "name": "Športovo-rekreačné zariadenie Drienok",
+    "city": "Mošovce",
+    "country_code": "SK",
+    "address": "Na Drienok 460/10, 038 21 Mošovce, Slovensko",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-drienok",
+      "src-fialky-motozraz-drienok-2026"
+    ],
+    "verification": "event_listing_address_confirmed",
+    "event_ids": [
+      "fialky-2026-06-19-mosovce"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": null
+  },
+  {
+    "id": "lucerna-music-bar-praha",
+    "name": "Lucerna Music Bar",
+    "city": "Praha",
+    "country_code": "CZ",
+    "address": "Vodičkova 36, 110 00 Praha 1, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-lucerna-music-bar"
+    ],
+    "verification": "official_address_confirmed",
+    "event_ids": [
+      "fialky-2026-05-31-praha"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": "+420 224 217 108",
+    "url": "https://musicbar.cz/"
+  },
+  {
+    "id": "kd-mrakov",
+    "name": "KD Mrákov",
+    "city": "Mrákov",
+    "country_code": "CZ",
+    "address": "Mrákov 55, 345 01 Mrákov, Česká republika",
+    "coordinates": null,
+    "source_ids": [
+      "src-venue-kd-mrakov",
+      "src-fialky-punkrock-vecirek-2026"
+    ],
+    "verification": "venue_listing_address_confirmed",
+    "event_ids": [
+      "fialky-2026-05-29-domazlice"
+    ],
+    "status": "pending",
+    "gps": null,
+    "phone": null,
+    "url": "https://www.kdmrakov.cz/"
   }
 ]
