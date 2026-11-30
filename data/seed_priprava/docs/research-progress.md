@@ -10,43 +10,37 @@
 
 | Položka | Stav |
 |---|---|
-| Aktualizováno | 2026-11-30 |
+| Aktualizováno | 2026-12-01 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
-| Aktivní výzkumná větev | **Turné CZ/SK kapel – ověřování turné a propojování samostatných eventů** |
-| Stav právě probíhajícího hledání | **Založen centrální `tour.json` se dvěma doloženými turné: JAK POSTARU TOUR 2022 (12 již existujících eventů) a God Save The Punk II. 2026 (12 nově založených eventů SPS + The Fialky).** |
-| Priorita | Prověřit další pojmenovaná turné SPS, The Fialky, Vision Days, Driáku a dalších kapel; deduplikovat zastávky, zakládat chybějící samostatné eventy a doplňovat tour.json až do hloubky 10 hran. |
-| Další krok | Zpracovat zastávky SPS + The Fialky God Save The Punk 2024, SPS Punk & Film 2025, POPRVÝ SPOLU TOUR 2024 a oficiální turné Vision Days 2026/2027. Poté pokračovat archivními tour kapel Houba, Plexis a NVÚ; nezakládat turné bez důkazu společného projektu. |
+| Aktivní výzkumná větev | **Rekurzivní síť 2026 – Volant, Punk Floid, Dukla Vozovna, S.A.S., T.B.N., E!E a Stamp Out System.** |
+| Stav právě probíhajícího hledání | **Dokončeny další 3 hrany od S.A.S., T.B.N., E!E a Stamp Out System. Přidáno 6 eventů, 6 kapel, 5 venue a 22 zdrojů.** |
+| Aktuální počty v katalogu | 13 kapel, 8 eventů, 7 venue, 34 zdrojů. |
+| Priorita | Pokračovat od nově objevených prioritních kapel na hloubku 4 a dále; prohledat koncertní archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System. |
+| Další krok | Rozšířit archiv E!E a S.A.S. po dalších akcích 2026; u každé akce ověřit úplný program, venue a skutečné odehrání. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
 
-Dřívější pracovní archiv této větve byl veden v cestách:
-
-- `data/seed_priprava/research/artist-network/festivals/punk-island/events.json`
-- `data/seed_priprava/research/artist-network/festivals/punk-island/bands.json`
-- `data/seed_priprava/research/artist-network/festivals/punk-island/venues.json`
-- `data/seed_priprava/research/artist-network/festivals/punk-island/sources.json`
-
-Tyto cesty patří ke staré struktuře a po resetu JSON souborů se s nimi nesmí počítat jako s existujícími daty. Po resetu byly katalogové JSON soubory znovu postupně vytvořeny. Aktuální data jsou přímo v `data/seed_priprava/`, bez podsložek podle typu. Akce jsou nyní navíc rozdělené podle roku a dvoupísmenného prefixu názvu. Staré počty a výsledky níže jsou pouze orientační historický checkpoint, nikoli tvrzení o aktuálně přítomných záznamech.
+Aktuální katalog je po resetu JSON znovu vytvářen přímo v `data/seed_priprava/`; historické checkpointy níže jsou pouze výzkumný deník a jejich staré počty nejsou aktuálním stavem katalogu. Za aktuální počet a vazby se považuje pouze `index.json` a příslušné JSON záznamy.
 
 ### Právě prohledávám
 
-- **Aktivní větev:** Proti směru (Opava, CZ; vznik 2001; punk rock / Oi! / streetpunk).
-- **Koncertní archiv:** Bandzone profil uvádí 178 koncertních položek a ročníkové archivy 2007–2026. Archiv je rozcestník; jednotlivé účasti se zapisují až po kontrole detailní stránky nebo dalšího nezávislého zdroje.
-- **Uložené eventy 2026:**
-  - 9. 1. – BOYS ARE BACK IN TOWN, Lidový dům Opava; Proti Směru, Staré Pušky, Degradace.
-  - 16. 5. – Proti Směru a Štamgasti v Nové Korzo, Ružomberok; 20:00, adresa Panská 1, 034 01.
-  - 27.–29. 8. – PUNKÁČI DEŤOM, Kemping Opatovce; Proti Směru v částečném výpisu programu.
-- **Nové entity:** profil Štamgasti (minimální, identita a původ neověřeny); venue Lidový dům Opava (adresa null) a Nové Korzo Ružomberok (adresa doložena).
-- **Nové soubory:** `event_2026_bo.json`, `event_2026_pr.json`, `event_2026_pu.json`, `band_st.json`, `venue_li.json`, `venue_no.json`, `source_bo.json`, aktualizované `source_pr.json`, `source_pu.json`, `band_pr.json`, `index.json`, `status.json`.
-- **Stav ověření:** všechny tři eventy mají `event_status: unknown`; Bandzone dokládá zveřejněný program, ne nezávisle skutečné odehrání. Nové záznamy jsou pending.
-- **Další kandidáti:** 2022 – turné Starých Pušek s hostujícím Proti Směru (Rock Café Praha, Summer Punk Párty Volyně, Klub Mír Uherské Hradiště, Country Club Lucie Hradec Králové, Melodka Brno, Divadlo pod lampou Plzeň, Barrák Ostrava); 2008–2009 – společné koncerty v archivech The Fialky. Tyto položky zatím nejsou přidány jako eventy.
-- **Pozastavené větve:** Punk Island SK – Dobrohošť 2002–2008 a The Fialky 2026; jejich úkoly zůstávají zachovány níže a ve status.json.
+- **Výchozí kapely:** S.A.S., T.B.N., E!E a Stamp Out System.
+- **Dokončené tříhranné cesty:**
+  - S.A.S. → Den horníků na Lazarce → T.B.N. → VYVRHELLS V PARLÁČI.
+  - T.B.N. → Den horníků na Lazarce → S.A.S. → VYVRHELLS V PARLÁČI.
+  - E!E → E!E & Vision Days v Jindřichově Hradci → Vision Days → E!E & Vision Days v Litoměřicích.
+  - Stamp Out System → Vyvrhell Fest 7. 2. → S.A.S. → Den horníků na Lazarce.
+- **Nové kapely:** Vision Days, Nýřaňanka, Inseminační stanice, Einhorn Krieger, Bulač a Drtimosaz.
+- **Nová místa:** Lucky Pery, Baronka, Hospoda Na Lazarce, Parlament Club a Restaurace Peronka.
+- **Nevyřešené rozpory:** Lucky Pery – rozdílné adresy Rezkova 256 a 9. května 256/II; VYVRHELLS V PARLÁČI – oznámený začátek 19:00 proti výpisu Bandzone 20:00.
+- **Neověřené skutečné odehrání:** E!E & Vision Days 6. 2. a 13. 2.; VYVRHELLS V PARLÁČI 12. 9.
+- **Další kandidáti:** další koncerty E!E z oficiálního kalendáře; další koncerty S.A.S. a T.B.N. z archivů; koncertní historie nově objevených prioritních kapel.
 - **Produkční import:** zakázán.
 
 ---
 
-## 2. Rozsah a pravidla aktivní větve
+## 2. Rozsah a pravidla historické větve Punk Island (archivní úkol)
 
 - Festival: slovenský Punk Island v Dobrohošti.
 - Historický rozsah: ročníky 2002 až 2008 včetně.
@@ -137,29 +131,25 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 
 ---
 
-## 5. Aktuálně otevřená úloha
+## 5. Aktuálně otevřená úloha – pokračování sítě 2026
 
 | Pole | Hodnota |
 |---|---|
-| ID úlohy | `PI-DOBROHOST-2002-2008-RESUME` |
-| Typ | `event_verify` + `event_lineup` + `source_review` |
-| Cíl | Obnovit přímé důkazy k ročníkům 2002–2008 a jednotlivým účastem českých/slovenských kapel |
-| Stav | `doing` – čeká na první novou ověřovací jednotku po resetu katalogu |
-| Poslední dokončená jednotka v aktuálním katalogu | Punk Island vol. 5 (2006): 1 event, 1 venue, 35 kapel, 5 zdrojů; index ověřen |
-| Neuložené výsledky | Žádné |
-| Další konkrétní krok | Obnovit z historicky ověřených podkladů eventy a zdroje ročníků 2002–2008; nejdříve doplnit chybějící přímé URL, uložit zdroj a vazby, pak přejít na ověření 99 účinkujících |
-| Omezení | Neopakovat již doložené nálezy bez důvodu; historické poznámky výše používat jako seznam tvrzení k ověření, nikoli jako potvrzená nová data |
+| ID úlohy | `KF-2026-NETWORK-3EDGE-SAS-TBN-EE-STAMP` |
+| Typ | `band_history` + `event_lineup` + `venue_identity` + `event_verify` |
+| Cíl | Dokončit tři hrany od S.A.S., T.B.N., E!E a Stamp Out System a navázat od nově objevených prioritních kapel. |
+| Stav | `done` – tři hrany byly uloženy do seed katalogu a ověřeny. |
+| Poslední dokončená jednotka | 6 eventů, 6 nových profilů kapel, 5 nových venue a 22 nových zdrojů; index a vazby zkontrolovány. |
+| Neuložené výsledky | Žádné. |
+| Další konkrétní krok | Pokračovat od hloubky 4 přes koncertní archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System; souběžně rozšířit E!E a S.A.S. |
+| Omezení | Lucky Pery má rozpor v adrese; VYVRHELLS V PARLÁČI nemá nezávislé potvrzení odehrání. Nevybírat svévolně jednu adresu ani stav akce. |
 
 ### Právě prohledávám
 
-- **Aktivní větev:** koncertní historie slovenských kapel z Punk Island vol. 7 a jejich propojení na starší CZ/SK koncerty.
-- **Poslední dokončená jednotka:** DPH – profil rozlišen od DPH-DK; původ Nitra, SK, vznik 1997, streetpunk/punk-rock, Bandzone a e-mail. Šest zdrojů uloženo; současný Bandzone profil uvádí Bratislavu, rozpor je zaznamenán.
-- **Aktivní event:** 27. 3. 2004, Nitra, Santa Fé – DPH, Rozpor, Degradace, Bulbulators.
-- **Aktivní dotaz:** ověřit historický klub Santa Fé v Nitře, přesnou identitu místa, adresu, provozní období a případné kontakty; nevymýšlet adresu ani GPS.
-- **Zdroj koncertu:** `https://www.punkgen.sk/reporty.php?id=5`.
-- **Další krok:** vytvořit event a venue jen v rozsahu doložených údajů; následně dohledat koncerty DPH a profily dalších účinkujících.
+- **Aktivní větev:** koncertní historie S.A.S., T.B.N., E!E a Stamp Out System; nově nalezené prioritní kapely se zařazují do fronty.
+- **Poslední dokončené eventy:** 20. 2. S.A.S. + T.B.N. ve Stříbře; 21. 3. Bulač, Drtimosaz, S.A.S. a T.B.N. v Plzni-Božkově; 29. 8. Den horníků na Lazarce; 12. 9. VYVRHELLS V PARLÁČI; 6. 2. a 13. 2. E!E + Vision Days.
+- **Další krok:** prohledat koncertní archivy nových kapel od roku 2026, potom rozšířit podle pravidel až do hloubky 10 hran.
 - **Produkční import:** zakázán.
-
 
 ---
 
@@ -541,3 +531,44 @@ Počítání: Band–Event = 1 hrana, Event–Band = 1 hrana, Band–Event = 1 h
 ### Další krok
 
 Pokračovat od hloubky 4 přes koncertní archivy S.A.S., T.B.N., E!E a Stamp Out System; souběžně ověřit skutečné odehrání koncertu 22. 1. 2026 a vyřešit rozpor města Punk Floid.
+
+
+## Rekurzivní síť S.A.S. / T.B.N. / E!E / Stamp Out System – pokračování (2026-12-01)
+
+### Ověřené a uložené akce
+
+- **20. 2. 2026 – S.A.S. + T.B.N.**, Restaurace Peronka, Stříbro, začátek 19:00. Archiv T.B.N. řadí akci mezi odehrané koncerty; místo je ověřeno oficiálním infocentrem Stříbro.
+- **21. 3. 2026 – Bulač, Drtimosaz, S.A.S., T.B.N.**, Hospoda Pod Kopcem, Plzeň-Božkov, začátek 19:00. Archiv T.B.N. uvádí všechny čtyři účinkující a místo v sekci odehraných koncertů. Bulač je punková kapela ze Stonavy; Drtimosaz rock-punková kapela z Plzně, vznik 2004.
+- **29. 8. 2026 – DEN HORNÍKŮ na Lazarce**, Hospoda Na Lazarce, Nýřany. Celodenní program od 12:00, Nýřaňanka od 15:00 a S.A.S. s T.B.N. přibližně od 18:00. Příspěvek S.A.S. z 31. 8. potvrzuje, že se akce povedla. Místo má ověřenou adresu Revoluční 811, 330 23 Nýřany.
+- **12. 9. 2026 – VYVRHELLS V PARLÁČI**, Parlament Club, Plzeň. Oznámené pořadí: T.B.N., S.A.S., Einhorn Krieger, Inseminační stanice. Oznámení S.A.S. (9. 9.) a archiv Plzeňské hudby uvádějí začátek 19:00; výpis koncertu Bandzone uvádí 20:00–23:55. Rozpor zůstává otevřený a skutečné odehrání není nezávisle potvrzené.
+- **6. 2. 2026 – E!E & Vision Days**, Lucky Pery, Jindřichův Hradec.
+- **13. 2. 2026 – E!E & Vision Days**, Baronka, Litoměřice. Detail uvádí přesun z 12. na 13. února. U obou akcí zůstává event_status unknown, protože nebyl nalezen nezávislý report potvrzující odehrání.
+
+### Nové profily a místa
+
+- Nové kapely: Vision Days (punk-ska, Brněnec), Nýřaňanka (dechová hudba, Nýřany, vznik 1932), Inseminační stanice (aggro-punk, Brno, vznik 2008), Einhorn Krieger (německá kapela, další údaje neověřené), Bulač (punk, Stonava) a Drtimosaz (rock-punk, Plzeň, vznik 2004).
+- Nová místa: Lucky Pery, Baronka, Hospoda Na Lazarce, Parlament Club a Restaurace Peronka.
+- U Lucky Pery zůstává adresa null: Bandzone uvádí Rezkova 256, Darkzin a GoOut uvádějí 9. května 256/II. GPS z Darkzinu je uložena odděleně, ale nevybírá se jedna sporná adresa.
+- Doplněn profil S.A.S. o oficiální web, e-mail a veřejné telefonní kontakty.
+- Doplněn profil Stamp Out System o Bandzone profil; jeho přesný název, žánr a město Libořice jsou tímto profilem potvrzeny.
+
+### Tři hrany od každé výchozí kapely
+
+1. S.A.S. → Den horníků na Lazarce → T.B.N. → VYVRHELLS V PARLÁČI.
+2. T.B.N. → Den horníků na Lazarce → S.A.S. → VYVRHELLS V PARLÁČI.
+3. E!E → E!E & Vision Days v Jindřichově Hradci → Vision Days → E!E & Vision Days v Litoměřicích.
+4. Stamp Out System → Vyvrhell Fest 7. 2. → S.A.S. → Den horníků na Lazarce.
+
+Počítání hran: Band–Event = 1, Event–Band = 2, Band–Event = 3. Vazby Event–Venue jsou navíc.
+
+### Uložené změny
+
+- 6 nových eventů, 6 nových kapel, 5 nových venue a 22 nových source záznamů.
+- Doplněny zdroje a kontakty u S.A.S.; doplněn profil Stamp Out System.
+- Země jsou ukládány jako ISO alpha-2 kódy (CZ, DE), nikoli jako textové názvy nebo produkční číselná ID.
+- Nové záznamy zůstávají pending. Produkční import nebyl proveden.
+- Kontrola JSON, unikátních klíčů, indexových cest a všech vazeb proběhla před commitem.
+
+### Další krok
+
+Pokračovat od hloubky 4 přes archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System. Rozšířit koncertní archiv E!E a S.A.S.; u každé nové akce zpracovat celý line-up, místo a zdroje. Samostatně vyřešit adresní rozpor Lucky Pery a dohledat potvrzení skutečného odehrání koncertů s event_status unknown.
