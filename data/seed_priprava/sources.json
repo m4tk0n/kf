@@ -2844,5 +2844,55 @@
       "venue_location"
     ],
     "status": "verified"
+  },
+  {
+    "id": "src-ee26-venue-jaroslavice-exact",
+    "name": "Kemp Mlýnská – přesná adresa, poloha a kontakt festivalu",
+    "url": "https://www.smsticket.cz/vstupenky/64916-open-air-camp-festival-kemp-mlynska-jaroslavice-nsoci-tri-grose-e-e",
+    "publisher": "SMS Ticket / Open Air Camp Festival",
+    "source_type": "event_ticketing_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "venue_name",
+      "venue_address",
+      "venue_coordinates",
+      "venue_phone",
+      "venue_url",
+      "event_date"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-open-air-camp-lineup",
+    "name": "Open Air Camp Festival 2026 – kompletní lineup a pořadatelský kontakt",
+    "url": "https://www.smsticket.cz/vstupenky/64916-open-air-camp-festival-kemp-mlynska-jaroslavice-nsoci-tri-grose-e-e",
+    "publisher": "SMS Ticket",
+    "source_type": "event_ticketing_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "performance_times",
+      "organizer_contact"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "src-ee26-narodak-event",
+    "name": "Vision Days, E!E & Driák – oficiální event stránka kapely Driák",
+    "url": "https://www.bandsintown.com/e/108894686-driak-%28official%29-at-kulturni-stredisko-mesta-usti-nad-labem-prispevkova-organizace",
+    "publisher": "Bandsintown / Driák",
+    "source_type": "artist_event_page",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "event_date",
+      "lineup",
+      "venue_name",
+      "venue_address",
+      "event_start_time"
+    ],
+    "status": "verified"
   }
 ]
