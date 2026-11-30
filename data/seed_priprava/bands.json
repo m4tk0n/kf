@@ -1602,7 +1602,8 @@
       "punk-island-2008-dobrohost",
       "punk-island-2003-dobrohost",
       "punk-island-2006-dobrohost",
-      "punkfloid-volant-tour-2026-11-07-lesnice-kulturak"
+      "punkfloid-volant-tour-2026-11-07-lesnice-kulturak",
+      "ht-2026-06-20-chomoutov-zatrest-fest"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -2591,7 +2592,8 @@
     "verification": "country_code_labelled_in_punkgen_archive",
     "event_ids": [
       "punkgen-2022-havlickuv-brod-07-01",
-      "punkfloid-2006-03-24-olomouc-amc"
+      "punkfloid-2006-03-24-olomouc-amc",
+      "ht-2026-06-20-chomoutov-zatrest-fest"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4395,7 +4397,8 @@
       "vvu-2025-09-13-praha",
       "brnenecfest-2026-07-04-brnenec-fest",
       "punk-fest-chrudim-2026-08-07-chrudim-letni-kino",
-      "kravin-fest-2026-07-31-chvalkov-kravin"
+      "kravin-fest-2026-07-31-chvalkov-kravin",
+      "cestujuci-punk-island-2026-bratislava"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -4536,7 +4539,8 @@
       "vvu-2025-04-25-praha",
       "vvu-2025-07-18-bustehrad",
       "vvu-2025-09-13-praha",
-      "brnenecfest-2026-07-04-brnenec-fest"
+      "brnenecfest-2026-07-04-brnenec-fest",
+      "cestujuci-punk-island-2026-bratislava"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -8974,7 +8978,9 @@
       "src-punkgen-2025-archive"
     ],
     "verification": "name_and_country_confirmed_by_punkgen_2025_concert_archive",
-    "event_ids": [],
+    "event_ids": [
+      "cestujuci-punk-island-2026-bratislava"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -11537,7 +11543,9 @@
       "src-inkoust-sacrastic"
     ],
     "verification": "Sacrastic.cz identifies Inkoust pana Boučka as a Mladá Boleslav punk-rock band founded in 1984 and documents its return and releases.",
-    "event_ids": [],
+    "event_ids": [
+      "ht-2026-06-20-chomoutov-zatrest-fest"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": "Mladá Boleslav",
@@ -13808,7 +13816,9 @@
       "src-hoten-toten-csmusic"
     ],
     "verification": "Bandzone a CS MUSIC dokládají punk-rockovou skupinu z prostředí Žiliny; CS MUSIC uvádí vznik v roce 1989 na žilinském gymnáziu.",
-    "event_ids": [],
+    "event_ids": [
+      "ht-2026-06-20-chomoutov-zatrest-fest"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": "Žilina",
@@ -14529,7 +14539,9 @@
       "src-stopif-bandzone-gigography"
     ],
     "verification": "name_confirmed_by_event_listing; origin pending separate verification",
-    "event_ids": [],
+    "event_ids": [
+      "ht-2026-06-20-chomoutov-zatrest-fest"
+    ],
     "tour_ids": [],
     "status": "pending",
     "city": null,
@@ -16235,7 +16247,8 @@
     ],
     "verification": "lineup_mention_identity_and_origin_unverified",
     "event_ids": [
-      "punk-island-2004-dobrohost"
+      "punk-island-2004-dobrohost",
+      "cestujuci-punk-island-2026-bratislava"
     ],
     "tour_ids": [],
     "status": "pending",
@@ -18940,6 +18953,26 @@
     "status": "pending",
     "city": "Temelín",
     "url": "https://bandzone.cz/flaskavisocini",
+    "phone": null
+  },
+  {
+    "id": "pankhart",
+    "name": "PANKHART",
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
+    "city": "Šurany",
+    "url": "https://www.facebook.com/pankhartkapela/",
+    "sources": [
+      "src-2026-pankhart-angelus"
+    ],
+    "event_ids": [
+      "sitnan-2026-05-30-nitra-mariatchi"
+    ],
+    "tour_ids": [],
+    "verification": "official_interview_and_event_listing",
+    "status": "pending",
     "phone": null
   }
 ]
