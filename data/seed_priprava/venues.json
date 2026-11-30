@@ -297,12 +297,16 @@
     "name": "Koľaj 22",
     "city": "Poprad",
     "country_code": "SK",
-    "address": null,
-    "coordinates": null,
+    "address": "Murgašova 19, 058 01 Poprad, Slovensko",
+    "coordinates": {
+      "latitude": 49.060859,
+      "longitude": 20.300732
+    },
     "source_ids": [
-      "src-punkgen-archive"
+      "src-punkgen-archive",
+      "src-venue-address-kolaj-22-poprad"
     ],
-    "verification": "venue_name_and_city_listed_in_concert_archive",
+    "verification": "address_confirmed",
     "event_ids": [
       "punkgen-2025-poprad-01-17"
     ],
@@ -2225,9 +2229,13 @@
     "city": "Strašice u Strakonic",
     "country_code": "CZ",
     "address": null,
-    "coordinates": null,
+    "coordinates": {
+      "latitude": 49.7355169,
+      "longitude": 13.7575478
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-motosraz-areal-strasice"
     ],
     "event_ids": [
       "sps-2025-06-28-strasice-u-strakonic"
@@ -2631,15 +2639,19 @@
     "name": "Klub Sadov",
     "city": "Sadov",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Sadov 127, 360 01 Sadov, Česká republika",
+    "coordinates": {
+      "latitude": 50.2675356,
+      "longitude": 12.8940719
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-klub-sadov"
     ],
     "event_ids": [
       "sps-2024-11-22-sadov"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
@@ -2712,15 +2724,19 @@
     "name": "Fotbalové hřiště Prysk",
     "city": "Prysk",
     "country_code": "CZ",
-    "address": null,
-    "coordinates": null,
+    "address": "Vesnička 85/85, 471 15 Prysk, Česká republika",
+    "coordinates": {
+      "latitude": 50.7948434,
+      "longitude": 14.450947
+    },
     "source_ids": [
-      "src-sps-darkzin-venue-archive"
+      "src-sps-darkzin-venue-archive",
+      "src-venue-address-fotbalove-hriste-prysk"
     ],
     "event_ids": [
       "sps-2024-07-13-prysk"
     ],
-    "verification": "venue_name_and_event_link_verified_from_concert_archive",
+    "verification": "address_confirmed",
     "status": "pending",
     "gps": null,
     "phone": null,
