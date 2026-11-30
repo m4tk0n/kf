@@ -1,0 +1,510 @@
+[
+  {
+    "type": "event",
+    "key": "event-houba-vision-days-usti-nad-labem-2026-01-23",
+    "name": "Houba, Vision Days, Nežfaleš, blank out…",
+    "event_type": "concert",
+    "date_from": "2026-01-23",
+    "date_to": "2026-01-23",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ústí nad Labem",
+    "city_id": null,
+    "venue_key": "venue-dum-kultury-usti-nad-labem",
+    "description": "Koncert s pěti uvedenými kapelami podle detailu Bandzone.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-houba",
+        "day": "2026-01-23",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-visiondays",
+        "day": "2026-01-23",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-nezfales",
+        "day": "2026-01-23",
+        "sort_order": 3,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-blankout",
+        "day": "2026-01-23",
+        "sort_order": 4,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-thefialky",
+        "day": "2026-01-23",
+        "sort_order": 5,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-visiondays-event-2026-01-23-bandzone",
+        "lineup": [
+          {
+            "band_key": "band-houba",
+            "day": "2026-01-23",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-01-23",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-nezfales",
+            "day": "2026-01-23",
+            "sort_order": 3,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-blankout",
+            "day": "2026-01-23",
+            "sort_order": 4,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-thefialky",
+            "day": "2026-01-23",
+            "sort_order": 5,
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-visiondays-event-2026-01-23-bandzone",
+        "role": "bandzone_event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "lineup",
+          "event_status"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Bandzone dokládá zveřejněný program a místo. Zveřejněná účast není sama o sobě potvrzením skutečného odehrání; event_status proto zůstává unknown.",
+    "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-vision-days-ee-jindrichuv-hradec-2026-02-06",
+    "name": "VISION DAYS | E!E",
+    "event_type": "concert",
+    "date_from": "2026-02-06",
+    "date_to": "2026-02-06",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jindřichův Hradec",
+    "city_id": null,
+    "venue_key": "venue-lucky-pery-jindrichuv-hradec",
+    "description": "Společný koncert Vision Days a E!E.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-visiondays",
+        "day": "2026-02-06",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-ee",
+        "day": "2026-02-06",
+        "sort_order": 2,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-visiondays-event-2026-02-06-bandzone",
+        "lineup": [
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-02-06",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-ee",
+            "day": "2026-02-06",
+            "sort_order": 2,
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-visiondays-event-2026-02-06-bandzone",
+        "role": "bandzone_event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "lineup",
+          "event_status"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Bandzone dokládá zveřejněný program a místo. Zveřejněná účast není sama o sobě potvrzením skutečného odehrání; event_status proto zůstává unknown.",
+    "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-punkaci-na-snehu-fest-v-jihlava-2026-03-14",
+    "name": "Punkáči na sněhu fest V.",
+    "event_type": "festival",
+    "date_from": "2026-03-14",
+    "date_to": "2026-03-15",
+    "time_start": "18:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "city_id": null,
+    "venue_key": "venue-delnicky-dum-jihlava",
+    "description": "Pátý ročník festivalu; pořadatel uvádí open 17:00 a start 18:00. Uvedeno šest kapel.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-punkfloid",
+        "day": "2026-03-14",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-houba",
+        "day": "2026-03-14",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-visiondays",
+        "day": "2026-03-14",
+        "sort_order": 3,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-driak",
+        "day": "2026-03-14",
+        "sort_order": 4,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-pum",
+        "day": "2026-03-14",
+        "sort_order": 5,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-izs",
+        "day": "2026-03-14",
+        "sort_order": 6,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-visiondays-event-2026-03-14-bandzone",
+        "lineup": [
+          {
+            "band_key": "band-punkfloid",
+            "day": "2026-03-14",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-houba",
+            "day": "2026-03-14",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-03-14",
+            "sort_order": 3,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-driak",
+            "day": "2026-03-14",
+            "sort_order": 4,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-pum",
+            "day": "2026-03-14",
+            "sort_order": 5,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-izs",
+            "day": "2026-03-14",
+            "sort_order": 6,
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-visiondays-event-2026-03-14-bandzone",
+        "role": "bandzone_event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "lineup",
+          "event_status",
+          "time_start"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Bandzone dokládá zveřejněný program a místo. Zveřejněná účast není sama o sobě potvrzením skutečného odehrání; event_status proto zůstává unknown.",
+    "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-spuntqane-vision-days-houba-nova-role-2026-04-18",
+    "name": "ŠpuntQaně, Vision Days a Houba v KD Nová Role",
+    "event_type": "concert",
+    "date_from": "2026-04-18",
+    "date_to": "2026-04-18",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nová Role",
+    "city_id": null,
+    "venue_key": "venue-kd-nova-role",
+    "description": "Společný koncert ŠpuntQaně, Vision Days a Houba.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-spuntqane",
+        "day": "2026-04-18",
+        "sort_order": 1,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-visiondays",
+        "day": "2026-04-18",
+        "sort_order": 2,
+        "participation_status": "listed"
+      },
+      {
+        "band_key": "band-houba",
+        "day": "2026-04-18",
+        "sort_order": 3,
+        "participation_status": "listed"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-visiondays-event-2026-04-18-bandzone",
+        "lineup": [
+          {
+            "band_key": "band-spuntqane",
+            "day": "2026-04-18",
+            "sort_order": 1,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-04-18",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-houba",
+            "day": "2026-04-18",
+            "sort_order": 3,
+            "participation_status": "listed"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-visiondays-event-2026-04-18-bandzone",
+        "role": "bandzone_event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "lineup",
+          "event_status"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Bandzone dokládá zveřejněný program a místo. Zveřejněná účast není sama o sobě potvrzením skutečného odehrání; event_status proto zůstává unknown.",
+    "status": "pending"
+  },
+  {
+    "type": "event",
+    "key": "event-totaci-vision-days-melodka-brno-2026-07-30",
+    "name": "Totáči & Vision Days open air na Melodce",
+    "event_type": "concert",
+    "date_from": "2026-07-30",
+    "date_to": "2026-07-30",
+    "time_start": "18:00",
+    "time_end": "22:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "venue_key": "venue-melodka-kounicova-brno",
+    "description": "Open-air koncert před Melodkou na Střeláku; program uvádí Totální nasazení 19:00–20:15 a Vision Days 20:45–22:00.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "address": null,
+    "postal_code": null,
+    "confidence": 0.94,
+    "matched_event_id": null,
+    "event_status": "unknown",
+    "verification_level": "bandzone_event_detail",
+    "bands": [
+      {
+        "band_key": "band-totalninasazeni",
+        "day": "2026-07-30",
+        "sort_order": 1,
+        "participation_status": "listed",
+        "time_play": "19:00–20:15"
+      },
+      {
+        "band_key": "band-visiondays",
+        "day": "2026-07-30",
+        "sort_order": 2,
+        "participation_status": "listed",
+        "time_play": "20:45–22:00"
+      }
+    ],
+    "lineup_completeness": "complete",
+    "lineup_variants": [
+      {
+        "source_key": "source-visiondays-event-2026-07-30-bandzone",
+        "lineup": [
+          {
+            "band_key": "band-totalninasazeni",
+            "day": "2026-07-30",
+            "sort_order": 1,
+            "participation_status": "listed",
+            "time_play": "19:00–20:15"
+          },
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-07-30",
+            "sort_order": 2,
+            "participation_status": "listed",
+            "time_play": "20:45–22:00"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "key": "source-visiondays-event-2026-07-30-bandzone",
+        "role": "bandzone_event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "lineup",
+          "event_status",
+          "time_start",
+          "time_end"
+        ]
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "notes": "Bandzone dokládá zveřejněný program a místo. Zveřejněná účast není sama o sobě potvrzením skutečného odehrání; event_status proto zůstává unknown.",
+    "status": "pending"
+  }
+]
