@@ -138,15 +138,16 @@
     "2026-11-30: další vlna PUNKGEN 2026 přidala 11 nových koncertů do centrálního events.json; jeden duplicitní záznam Brno 18. 4. byl sjednocen s existujícím punkgen-2026-brno-04-18. Aktuální počty: 2115 akcí (374 v roce 2026), 795 kapel, 688 míst, 857 zdrojů a 20 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
     "2026-11-30: šestý průchod doplnil 5 nových akcí a obohatil 3 existující záznamy (Hřebejkárna, Bučovice, MACHI 50); přidán profil Pankhart. Aktuální počty: 2120 akcí (379 v roce 2026), 801 kapel, 693 míst, 880 zdrojů a 22 turné. Vše pending; SQL seed zůstává zastaralý a produkce nebyla změněna.",
     "2026-11-30: Rekurzivní větev The Fialky rozšířila sestavy Summer Punk Party 15. 8. 2026 a Starák Festu 14. 8. 2026. Doplněno 14 nových profilů kapel/interpretů a 15 profilových zdrojů; osm existujících profilů získalo doložené vazby na tyto akce. Eventy a místa nebyly duplikovány ani importovány; vše zůstává pending.",
-    "2026-11-30: U The Fialky byly doplněny vazby na dva již evidované srpnové koncerty. Koupaliště Volyně bylo propojeno s akcí Summer Punk Party; pro Starák Fest bylo založeno místo Staré koupaliště v Říčanech u Prahy bez neověřené adresy. Produkce beze změny."
+    "2026-11-30: U The Fialky byly doplněny vazby na dva již evidované srpnové koncerty. Koupaliště Volyně bylo propojeno s akcí Summer Punk Party; pro Starák Fest bylo založeno místo Staré koupaliště v Říčanech u Prahy bez neověřené adresy. Produkce beze změny.",
+    "2026-11-30: Rekurzivní větev Hopes rozšířila výzkumný archiv o tři potvrzené koncerty v Plzni, Českých Budějovicích a Brně. Do centrálního katalogu doplněno 7 profilů (Boost, Curselife, Thotal, Hyacinth, Kölmo, YI, Last Encounter), rozšířen profil Incriminate o doložené město Lučenec a přidáno 13 zdrojů. Tři akce zůstávají v pracovním research archivu, nikoli v centrálním events.json."
   ],
   "seed_status": "pending",
   "seed_integrity": {
     "counts": {
       "events": 2120,
-      "bands": 882,
+      "bands": 889,
       "venues": 710,
-      "sources": 948,
+      "sources": 961,
       "tours": 22
     },
     "allPending": true,
