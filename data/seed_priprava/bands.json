@@ -7841,20 +7841,24 @@
     "id": "pexeso",
     "name": "PEXESO",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-punkgen-2026-archive",
       "src-punk-island-2004-metalopolis",
-      "src-punk-island-2004-setlist"
+      "src-punk-island-2004-setlist",
+      "src-pexeso-bandzone",
+      "src-pexeso-interview"
     ],
-    "verification": "name_and_country_confirmed_by_punkgen_2026_concert_archive",
+    "verification": "Bandzone identifies Pexeso as a punk band from Lučenec; interview corroborates the band's history and describes its sound as Slovak punk/punk-rock.",
     "event_ids": [
       "punk-island-2004-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Lučenec",
+    "url": "https://bandzone.cz/pexeso",
     "phone": null
   },
   {
@@ -14672,8 +14676,11 @@
   {
     "id": "hasiaci-pristroj",
     "name": "Hasiaci Prístroj",
-    "country_code": null,
-    "genres": [],
+    "country_code": "SK",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
     "sources": [
       "src-fajront-bandzone-archive",
       "src-punk-island-2005-punkgen",
@@ -14681,17 +14688,18 @@
       "src-punk-island-2005-punkportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-hasiaci-pristroj-bandzone"
     ],
-    "verification": "name_confirmed_in_fajront_bandzone_concert_archive; origin_pending",
+    "verification": "Bandzone profile identifies Hasiaci prístroj as a Slovak punk group from Banská Bystrica; biography and discography corroborate identity and punk roots.",
     "event_ids": [
       "punk-island-2005-dobrohost",
       "punk-island-2008-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Banská Bystrica",
+    "url": "https://bandzone.cz/hasiacipristroj",
     "phone": null
   },
   {
@@ -15577,8 +15585,10 @@
   {
     "id": "barackca",
     "name": "BARACKCA",
-    "country_code": null,
-    "genres": [],
+    "country_code": "HU",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2003-setlist",
       "src-punk-island-2003-totaci",
@@ -15587,9 +15597,11 @@
       "src-punk-island-2005-punkportal",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-barackca-official",
+      "src-barackca-bandcamp"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official biography dates formation to 1993 and describes development toward punk rock; official Bandcamp identifies Budapest, Hungary.",
     "event_ids": [
       "punk-island-2003-dobrohost",
       "punk-island-2005-dobrohost",
@@ -15597,27 +15609,31 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Budapest",
+    "url": "https://barackca.hu/",
     "phone": null
   },
   {
     "id": "dritte-wahl",
     "name": "DRITTE WAHL",
-    "country_code": null,
-    "genres": [],
+    "country_code": "DE",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2003-setlist",
-      "src-punk-island-2003-totaci"
+      "src-punk-island-2003-totaci",
+      "src-dritte-wahl-official",
+      "src-dritte-wahl-rostock"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official band website gives Rostock contact; Rostock city source confirms origin in Rostock, formation in 1988, and punk-rock classification.",
     "event_ids": [
       "punk-island-2003-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Rostock",
+    "url": "https://www.dritte-wahl.de/",
     "phone": null
   },
   {
@@ -15777,25 +15793,28 @@
   },
   {
     "id": "ht",
-    "name": "HT",
-    "country_code": null,
-    "genres": [],
+    "name": "HOTEN TOTEN (HT)",
+    "country_code": "SK",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2004-metalopolis",
       "src-punk-island-2004-setlist",
       "src-punk-island-2008-cicusky",
       "src-punk-island-2008-muzikus",
-      "src-punk-island-2008-punkgen"
+      "src-punk-island-2008-punkgen",
+      "src-hoten-toten-bandzone"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone profile identifies HT as Bratislava punk-rock band Hoten Toten, formed in 1990; HT is the established abbreviation.",
     "event_ids": [
       "punk-island-2004-dobrohost",
       "punk-island-2008-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Bratislava",
+    "url": "https://bandzone.cz/ht",
     "phone": null
   },
   {
@@ -15880,21 +15899,24 @@
   {
     "id": "uliczny-opryszek",
     "name": "ULICZNY OPRYSZEK",
-    "country_code": null,
-    "genres": [],
+    "country_code": "PL",
+    "genres": [
+      "punk"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-uliczny-opryszek-official"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Official band website identifies Uliczny Opryszek as a punk band formed in 1991 in Nowy Tomyśl, Poland.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Nowy Tomyśl",
+    "url": "https://ulicznyopryszek.pl/",
     "phone": null
   },
   {
@@ -15980,21 +16002,26 @@
   {
     "id": "a-bude-hur",
     "name": "A BUDE HŮŘ",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "underpunk",
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
-      "src-punk-island-2005-punkportal"
+      "src-punk-island-2005-punkportal",
+      "src-a-bude-hur-bandzone",
+      "src-a-bude-hur-punkcz"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Bandzone biography identifies the group as formed on Dobříšsko in 1992 and describes underpunk; Punk.cz profile lists Prague and underpunk. City retained as profile-listed base, not formation location.",
     "event_ids": [
       "punk-island-2005-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://bandzone.cz/abudehur",
     "phone": null
   },
   {
@@ -16020,24 +16047,27 @@
   {
     "id": "benjaming-band",
     "name": "BENJAMING BAND",
-    "country_code": null,
-    "genres": [],
+    "country_code": "CZ",
+    "genres": [
+      "punk rock"
+    ],
     "sources": [
       "src-punk-island-2005-punkgen",
       "src-punk-island-2005-totaci",
       "src-punk-island-2005-punkportal",
       "src-punk-island-2007-punkportal",
-      "src-punk-island-2007-ticketportal"
+      "src-punk-island-2007-ticketportal",
+      "src-benjaming-band-punkcz"
     ],
-    "verification": "lineup_mention_identity_and_origin_unverified",
+    "verification": "Punk.cz band profile documents origin in Petříkovice u Trutnova, formation in 1999, and punk-rock'n'roll style; do not merge with successor Benjaming's Clan.",
     "event_ids": [
       "punk-island-2005-dobrohost",
       "punk-island-2007-dobrohost"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Petříkovice u Trutnova",
+    "url": "http://www.benjamingband.cz",
     "phone": null
   },
   {
