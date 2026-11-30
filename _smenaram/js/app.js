@@ -358,7 +358,16 @@ async function renderRacesOverview() {
             .sort((a, b) => a.datum_od.localeCompare(b.datum_od));
         if (nextEventInfo) {
             if (ongoingEvents.length) {
-                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.length}`;
+                const nextEndingDate = ongoingEvents
+                    .map(event => event.datum_do || event.datum_od)
+                    .sort()[0];
+                const [endYear, endMonth, endDay] = nextEndingDate.split('-').map(Number);
+                const endUtc = Date.UTC(endYear, endMonth - 1, endDay);
+                const daysToEnd = Math.round((endUtc - todayUtc) / 86400000);
+                const endText = daysToEnd === 0
+                    ? 'končí dnes'
+                    : `končí za ${daysToEnd} ${daysToEnd === 1 ? 'den' : daysToEnd >= 2 && daysToEnd <= 4 ? 'dny' : 'dní'}`;
+                nextEventInfo.textContent = `Právě probíhající akce: ${ongoingEvents.length} | ${endText}`;
                 nextEventInfo.classList.remove('hidden');
             } else if (upcomingEvents.length) {
                 const [eventYear, eventMonth, eventDay] = upcomingEvents[0].datum_od.split('-').map(Number);
