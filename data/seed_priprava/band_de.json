@@ -236,5 +236,61 @@
     ],
     "notes": "Bandzone uvádí Svit, rock'n'roll-heavy, bio kapely popisuje punk-rock a sestavu Mato, Majo, Miro a Aďo. V roce 2015 hledala kapela zpěváka; rok vzniku nebyl ověřen. Telefon a e-mail jsou uvedeny v novince Bandzone.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-dezinfekce",
+    "name": "Dezinfekce",
+    "name_normalized": "dezinfekce",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genres": [
+      "hardcore-punk"
+    ],
+    "genre": "hardcore-punk",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.86,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-kill-the-silence-2026-czechcore",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Česká hardcore-punková kapela uvedená v programu Kill the Silence 20. 11. 2026 v Praze.",
+    "status": "pending"
   }
 ]
