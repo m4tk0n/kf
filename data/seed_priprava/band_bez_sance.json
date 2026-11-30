@@ -13,7 +13,7 @@
     ],
     "genre": "punk rock'n'roll",
     "genre_id": null,
-    "description": "Česká punkrocková kapela z Police nad Metují, na scéně od roku 2014.",
+    "description": "Česká punkrocková / punk'n'roll kapela z Police nad Metují. Vznikla v roce 2014; první koncert odehrála 3. 10. 2014 v Polici nad Metují. Pořádá vlastní festival Bez Šance Fest.",
     "website": "https://www.bezsance.com/",
     "website_domain": "bezsance.com",
     "website_verification_status": "verified",
@@ -35,7 +35,28 @@
     "spotify_url": null,
     "aliases": [],
     "formed": 2014,
-    "members": [],
+    "members": [
+      {
+        "name": "Ondřej Hornych",
+        "role": "baskytara, zpěv",
+        "period": "od 2014"
+      },
+      {
+        "name": "Petr Samuel Zuda",
+        "role": "kytara, zpěv",
+        "period": "od 2014"
+      },
+      {
+        "name": "Jan Dostál",
+        "role": "bicí",
+        "period": "od 2014"
+      },
+      {
+        "name": "Petr Michal",
+        "role": "kytara, zpěv",
+        "period": "od 2023"
+      }
+    ],
     "classification": "priority_cz_sk_punk",
     "confidence": 0.99,
     "matched_band_id": null,
@@ -62,8 +83,19 @@
           "genre",
           "formed"
         ]
+      },
+      {
+        "key": "source-bez-sance-bandzone",
+        "role": "band_history_and_members",
+        "supports": [
+          "members",
+          "member_periods",
+          "first_concert",
+          "band_history",
+          "local_origin"
+        ]
       }
     ],
-    "notes": "Profil doplněn z uvedených zdrojů; další koncertní historie zatím nebyla rozpracována."
+    "notes": "Oficiální web potvrzuje žánrové označení punk, vznik 2014 a současné členy. Bandzone doplňuje historii: první schůzka v březnu 2013, první koncert 3. 10. 2014 v Polici nad Metují; uvádí také bývalé členy a historii koncertů. Členové: Ondřej Hornych (baskytara/zpěv), Petr Samuel Zuda (kytara/zpěv), Jan Dostál (bicí), Petr Michal (kytara/zpěv od 2023)."
   }
 ]
