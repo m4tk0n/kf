@@ -903,7 +903,7 @@
   {
     "type": "event",
     "key": "event-volant-2026-05-02-koncert-volant-dukla-vozovna-vision-days-zadn",
-    "name": "Koncert Volant + Dukla vozovna + Vision Days + Žádnej Stres",
+    "name": "Nájezd punku do Třemáku 2026",
     "date_from": "2026-05-02",
     "date_to": "2026-05-02",
     "event_type": "concert",
@@ -914,7 +914,7 @@
     "city": "Třemošnice",
     "city_id": null,
     "venue_key": "venue-kd-tremosnice",
-    "description": "Kulturní dům není přesněji identifikován; Žádnej Stres zatím není v této dávce propojen profilem.",
+    "description": "Úplný čtyřkapelový line-up Žádnej Stres, Dukla Vozovna, Vision Days a Volant; Darkzin uvádí začátek akce v 18:00 a Volantův oficiální archiv jeho vystoupení od 23:30.",
     "official_url": "https://www.volant.cz/konc_main.php?year=2026",
     "organizer": null,
     "promoter": null,
@@ -961,41 +961,29 @@
         "source_key": "source-volant-2026-official-archive",
         "lineup": [
           {
-            "band_key": "band-volant",
+            "band_key": "band-zadnejstres",
             "day": "2026-05-02",
             "sort_order": 1,
-            "participation_status": "listed",
-            "time_play": "23:30"
-          },
-          {
-            "band_key": "band-visiondays",
-            "day": "2026-05-02",
-            "sort_order": 2,
-            "participation_status": "listed"
-          }
-        ]
-      },
-      {
-        "source_key": "source-volant-2026-official-archive",
-        "lineup": [
-          {
-            "band_key": "band-volant",
-            "day": "2026-05-02",
-            "sort_order": 1,
-            "participation_status": "listed",
-            "time_play": "23:30"
-          },
-          {
-            "band_key": "band-visiondays",
-            "day": "2026-05-02",
-            "sort_order": 2,
             "participation_status": "listed"
           },
           {
             "band_key": "band-dukla-vozovna",
             "day": "2026-05-02",
+            "sort_order": 2,
+            "participation_status": "listed"
+          },
+          {
+            "band_key": "band-visiondays",
+            "day": "2026-05-02",
             "sort_order": 3,
             "participation_status": "listed"
+          },
+          {
+            "band_key": "band-volant",
+            "day": "2026-05-02",
+            "sort_order": 4,
+            "participation_status": "listed",
+            "time_play": "23:30"
           }
         ]
       },
