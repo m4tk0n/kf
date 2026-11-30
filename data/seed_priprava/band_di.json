@@ -113,7 +113,7 @@
     "formed": null,
     "members": [],
     "classification": "priority_cz_sk_punk",
-    "confidence": 0.88,
+    "confidence": 0.94,
     "matched_band_id": null,
     "sources": [
       {
@@ -125,9 +125,20 @@
           "city",
           "genre"
         ]
+      },
+      {
+        "key": "source-punkaci-detom-2026-official-schedule",
+        "role": "festival_performance",
+        "supports": [
+          "country",
+          "city",
+          "genre",
+          "event_participation",
+          "performance_time"
+        ]
       }
     ],
-    "notes": "Bratislavská punková kapela uvedená v line-upu Punx & Summer vol. X 2026.",
+    "notes": "Slovenská punková kapela z Bratislavy. Oficiální rozpis Punkáči deťom 2026 uvádí vystoupení 28. 8. v 19:20; Festivaly.eu potvrzuje slovenský původ a punkové zařazení.",
     "status": "pending"
   }
 ]
