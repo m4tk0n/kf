@@ -1005,12 +1005,15 @@
     "id": "distax",
     "name": "DISTAX",
     "country_code": "SK",
-    "genres": [],
+    "genres": [
+      "crust"
+    ],
     "sources": [
       "src-punkgen-archive",
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-distax-bandzone-profile"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "Bandzone profile identifies DISTAX as a Poprad crust band and documents its history from 2011.",
     "event_ids": [
       "punkgen-2020-zilina-hajovna-01-03",
       "punkgen-2024-veseli-02-02",
@@ -1018,8 +1021,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Poprad",
+    "url": "https://bandzone.cz/distax",
     "phone": null
   },
   {
@@ -1677,12 +1680,18 @@
     "id": "marno",
     "name": "MÄRNO",
     "country_code": "CZ",
-    "genres": [],
+    "genres": [
+      "melodic crust",
+      "hardcore",
+      "punk"
+    ],
     "sources": [
       "src-punkgen-archive-2026",
-      "src-punkgen-2024-archive"
+      "src-punkgen-2024-archive",
+      "src-marno-darkzin-profile",
+      "src-marno-tk-roznov-profile"
     ],
-    "verification": "country_code_labelled_in_punkgen_archive",
+    "verification": "Darkzin and Téčko independently identify MÄRNO as originating from Uherské Hradiště and describe its melodic crust/hardcore/punk style.",
     "aliases": [
       "MARNO"
     ],
@@ -1694,7 +1703,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Uherské Hradiště",
     "url": null,
     "phone": null
   },
@@ -2738,9 +2747,10 @@
     ],
     "sources": [
       "src-fialky-played-2025",
-      "src-stare-pusky-bandzone-archive"
+      "src-stare-pusky-bandzone-archive",
+      "src-stare-pusky-official-site"
     ],
-    "verification": "named_in_official_czech_band_tour_archive",
+    "verification": "Official website verified; available profile sources confirm punk genre. Home city not assigned.",
     "event_ids": [
       "fialky-2025-bratislava-03-15",
       "fialky-2025-zilina-03-22",
@@ -2752,7 +2762,7 @@
     "tour_ids": [],
     "status": "pending",
     "city": null,
-    "url": null,
+    "url": "https://starepusky.cz/",
     "phone": null
   },
   {
@@ -2760,13 +2770,15 @@
     "name": "BRATISLAVSKÉ DIEVČATÁ",
     "country_code": "SK",
     "genres": [
-      "punk"
+      "punk rock"
     ],
     "sources": [
       "src-fialky-played-2025",
-      "src-punkgen-2025-archive"
+      "src-punkgen-2025-archive",
+      "src-bratislavske-dievcata-official",
+      "src-bratislavske-dievcata-frontman"
     ],
-    "verification": "named_in_official_tour_archive",
+    "verification": "Official website and Bandzone identify Bratislava; official bio dates formation to 8 March 2016 and describes 1975–77 punk rock.",
     "event_ids": [
       "punkaci-detom-2025",
       "fialky-2025-bratislava-03-15",
@@ -2775,8 +2787,8 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Bratislava",
+    "url": "https://www.bratislavskedievcata.sk/",
     "phone": null
   },
   {
@@ -2784,13 +2796,18 @@
     "name": "ŠTAMGASTI",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk rock",
+      "hardcore",
+      "oi",
+      "ska",
+      "folk"
     ],
     "sources": [
       "src-fialky-played-2025",
-      "src-punkaci-program-2025"
+      "src-punkaci-program-2025",
+      "src-stamgasti-official"
     ],
-    "verification": "named_in_official_czech_band_tour_archive",
+    "verification": "Official website states formation in Brno in 2023 and describes its hybrid punk-rock, hardcore, Oi, ska and folk style.",
     "event_ids": [
       "punkaci-detom-2025",
       "fialky-2025-bratislava-03-15",
@@ -2801,8 +2818,8 @@
       "punkrock-xmas-2026"
     ],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Brno",
+    "url": "https://stamgasti.cz/",
     "phone": null
   },
   {
@@ -3875,12 +3892,15 @@
     "name": "DUKLA VOZOVNA",
     "country_code": "CZ",
     "genres": [
-      "punk"
+      "punk",
+      "punk rock"
     ],
     "sources": [
-      "src-punkaci-program-2025"
+      "src-punkaci-program-2025",
+      "src-dukla-vozovna-cesky-rozhlas",
+      "src-dukla-vozovna-klub-na-rampe"
     ],
-    "verification": "country_code_labelled_in_official_program_or_concert_archive",
+    "verification": "Český rozhlas identifies Dukla Vozovna among legendary Pardubice bands; a venue profile documents its formation and early Pardubice activity.",
     "event_ids": [
       "punkaci-detom-2025",
       "sps-2020-08-21-slany",
@@ -3894,7 +3914,7 @@
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
+    "city": "Pardubice",
     "url": null,
     "phone": null
   },
