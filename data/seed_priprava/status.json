@@ -3,10 +3,10 @@
   "production_import": "forbidden",
   "catalog_state": "reconstruction_in_progress",
   "counts": {
-    "bands": 178,
-    "events": 38,
-    "venues": 35,
-    "sources": 206
+    "bands": 190,
+    "events": 42,
+    "venues": 39,
+    "sources": 213
   },
   "open_tasks": [
     {
@@ -146,6 +146,36 @@
       "type": "band_identity_verification",
       "status": "doing",
       "description": "Punk Fest 2025, klub OKO, 14. 3. 2025: event uložen se šesti položkami line-upu. Ověřit samostatné identity a profily T.D.O., 111. Pivní peruť, STOPIF, Koblych a I.Z.S.; zejména neztotožňovat I.Z.S. s Inseminační stanicí bez důkazu."
+    },
+    {
+      "id": "STOPIF-RECURSIVE-NETWORK-2026",
+      "type": "band_concert_history_and_lineup",
+      "status": "doing",
+      "description": "Rekurzivní výzkum STOPIF od 1. 1. 2026 do hloubky 10 hran. První průchod: čtyři akce (Black Bridge Fest, Punx & Summer vol. X, Coffee Masacre, Blansko PUNK vol.10), čtyři místa a celý dohledaný program. Další krok: prohledat koncertní archivy nově objevených prioritních CZ/SK kapel a pokračovat přes jejich akce, line-upy, pořadatele a místa."
+    },
+    {
+      "id": "STOPIF-2026-UNLEADED-ADDRESS",
+      "type": "venue_identity",
+      "status": "needs_review",
+      "description": "Ověřit adresu Unleaded Coffee v Brně: Vikendo uvádí Hybešovu 46, StayHappening Hybešova 301/55."
+    },
+    {
+      "id": "STOPIF-2026-BLACK-BRIDGE-VENUE",
+      "type": "venue_identity",
+      "status": "todo",
+      "description": "Dohledat přesnou adresu, GPS, provozovatele a identitu prostoru Garáže na Pánovské ulici v Hodoníně."
+    },
+    {
+      "id": "STOPIF-2026-PUNX-SUMMER-LINEUP",
+      "type": "event_lineup_conflict",
+      "status": "needs_review",
+      "description": "Punx & Summer vol. X: starší oznámení uvádí Thalidomide, pozdější program uvádí Do řady! jako náhradu kvůli nemoci. Dohledat potvrzení pořadatele nebo report skutečného odehrání."
+    },
+    {
+      "id": "STOPIF-2026-PERFORMANCE-VERIFY",
+      "type": "event_performance_verification",
+      "status": "todo",
+      "description": "Najít reporty, fotografie nebo archivy kapel potvrzující skutečné odehrání STOPIF na čtyřech akcích roku 2026; zatím jde o doložená uvedení v programech."
     }
   ]
 }
