@@ -21,36 +21,46 @@
     "id": "just-war",
     "name": "JUST WÄR",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-podparou-lineup-2025"
+    "genres": [
+      "hardcore punk",
+      "punk"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "sources": [
+      "src-podparou-lineup-2025",
+      "src-just-war-obscene-extreme",
+      "src-just-war-bandzone"
+    ],
+    "verification": "Obscene Extreme identifies JUST WÄR as originating in Prague's Žižkov underground; Bandzone profile documents the Prague lineup.",
     "event_ids": [
       "fest-pod-parou-2025"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Praha",
+    "url": "https://bandzone.cz/justwar",
     "phone": null
   },
   {
     "id": "censorshit",
     "name": "CENSORSHIT",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-podparou-lineup-2025"
+    "genres": [
+      "hardcore",
+      "punk",
+      "metal"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "sources": [
+      "src-podparou-lineup-2025",
+      "src-censorshit-bandzone-profile"
+    ],
+    "verification": "Bandzone profile gives Ostrov and hardcore; biography dates formation to January 1997 in Ostrov nad Ohří.",
     "event_ids": [
       "fest-pod-parou-2025"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Ostrov",
+    "url": "https://bandzone.cz/censorshit",
     "phone": null
   },
   {
@@ -983,19 +993,25 @@
     "id": "degradace",
     "name": "DEGRADACE",
     "country_code": "CZ",
-    "genres": [],
-    "sources": [
-      "src-podparou-lineup-2025"
+    "genres": [
+      "punk",
+      "punk rock",
+      "rock'n'roll"
     ],
-    "verification": "country_confirmed_by_official_program_label",
+    "sources": [
+      "src-podparou-lineup-2025",
+      "src-degradace-bandzone-profile",
+      "src-degradace-barrak"
+    ],
+    "verification": "Bandzone identifies Degradace as an Ostrava punk rock'n'roll band formed in 1999; Barrák calls it an Ostrava band.",
     "event_ids": [
       "fest-pod-parou-2025",
       "punkaci-detom-2025"
     ],
     "tour_ids": [],
     "status": "pending",
-    "city": null,
-    "url": null,
+    "city": "Ostrava",
+    "url": "https://www.degradace.cz/",
     "phone": null
   },
   {
@@ -1500,9 +1516,10 @@
       "src-punkgen-archive",
       "src-zemezluc-official-concert-calendar",
       "src-zemezluc-ct-bigbit",
-      "src-zemezluc-brno-encyclopedia"
+      "src-zemezluc-brno-encyclopedia",
+      "src-zemezluc-official-website"
     ],
-    "verification": "Czech Television Bigbít and Brno City Encyclopedia identify the band as founded in Brno in 1986.",
+    "verification": "Official band website provides its concert calendar and contact/navigation sections; Czech Television and Brno City Encyclopedia confirm Brno origin.",
     "event_ids": [
       "punkgen-2022-havlickuv-brod-07-01",
       "punkaci-detom-2024",
@@ -1627,7 +1644,7 @@
     "tour_ids": [],
     "status": "pending",
     "city": "Brno",
-    "url": null,
+    "url": "https://www.zemezluc.cz/",
     "phone": null
   },
   {
