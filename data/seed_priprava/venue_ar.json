@@ -1,0 +1,50 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-art-opava",
+    "name": "Art",
+    "name_normalized": "art",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Opava",
+    "city_id": null,
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hudební klub / kulturní prostor",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "aliases": [],
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_venue_id": null,
+    "sources": [
+      {
+        "key": "source-event-houba-volant-tour-opava-art-2024-03-09",
+        "role": "event_location",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "event_location"
+        ]
+      }
+    ],
+    "notes": "Oficiální detail Houby uvádí Art jako místo konání koncertu 9. 3. 2024. Adresa nebyla v tomto výzkumném průchodu ověřena."
+  }
+]
