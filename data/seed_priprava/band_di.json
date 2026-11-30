@@ -18,5 +18,116 @@
     ],
     "notes": "Minimální záznam účinkujícího z programu Punk Island vol. 5; profil čeká na ověření.",
     "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-die-disgustineverything",
+    "name": "DIE (Disgust In Everything)",
+    "name_normalized": "diedisgustineverything",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Hodonín",
+    "city_id": null,
+    "genres": [
+      "crust",
+      "thrash"
+    ],
+    "genre": "crust / thrash",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/die",
+    "bandzone_verification_status": "linked_from_event_detail",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.88,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-black-bridge-fest-2026-bandzone",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation",
+          "city",
+          "genre"
+        ]
+      }
+    ],
+    "notes": "Hodonínská kapela; profilový popis Bandzone uvádí vznik projektu kolem roku 2022 a žánr crust/thrash.",
+    "status": "pending"
+  },
+  {
+    "type": "band",
+    "key": "band-dimenzia-x",
+    "name": "Dimenzia X",
+    "name_normalized": "dimenziax",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/dimenziax",
+    "bandzone_verification_status": "linked_from_event_detail",
+    "bandzone_verified_at": "2026-11-30",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.88,
+    "matched_band_id": null,
+    "sources": [
+      {
+        "key": "source-punx-summer-x-2026-bandzone",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation",
+          "city",
+          "genre"
+        ]
+      }
+    ],
+    "notes": "Bratislavská punková kapela uvedená v line-upu Punx & Summer vol. X 2026.",
+    "status": "pending"
   }
 ]
