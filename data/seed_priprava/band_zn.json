@@ -1,0 +1,97 @@
+[
+  {
+    "type": "band",
+    "key": "band-znouzectnost",
+    "name": "Znouzectnost",
+    "name_normalized": "znouzectnost",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "rock"
+    ],
+    "genre": "punk / rock",
+    "genre_id": null,
+    "description": "Plzeňská kapela založená v roce 1986 členy skupin Zastávka Mileč a Kuličkové Ložisko. První veřejné vystoupení odehrála 26. 11. 1986 ve vysokoškolském klubu Oko v Plzni. Její tvorba vychází z punku, ale zahrnuje i další hudební polohy.",
+    "website": "https://www.znc.cz/",
+    "website_domain": "znc.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-11-30",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "ZNC",
+      "Znouze"
+    ],
+    "formed": 1986,
+    "members": [
+      {
+        "name": "Jaroslav Matějovský (Caine)",
+        "role": "zpěv, dvoutónová kytara; později bicí",
+        "period": "od založení"
+      },
+      {
+        "name": "Petr Škabrada (Déma)",
+        "role": "zpěv, kytara",
+        "period": "od založení"
+      },
+      {
+        "name": "Oldřich Neumann (Golda)",
+        "role": "zpěv, baskytara",
+        "period": "od založení"
+      },
+      {
+        "name": "Rudolf Procházka (Jožžin)",
+        "role": "zpěv, bicí",
+        "period": "1986–1987"
+      }
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-znouzectnost-official-history",
+        "role": "official_band_history",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "formed",
+          "first_concert",
+          "members",
+          "aliases"
+        ]
+      },
+      {
+        "key": "source-znouzectnost-ceska-televize",
+        "role": "public_broadcaster_music_encyclopedia",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "history",
+          "genre",
+          "members"
+        ]
+      }
+    ],
+    "notes": "Oficiální archiv uvádí první koncert 26. 11. 1986 v klubu Oko. Česká televize potvrzuje Plzeň, rok 1986 a historický vývoj kapely."
+  }
+]
