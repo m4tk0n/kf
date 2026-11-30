@@ -218,7 +218,17 @@ async function toggleRacesListView() {
         checkBtn?.classList.add('active');
         pencilBtn?.classList.add('disabled');
         try {
-            await Promise.all([loadAssetScript('races-api.js'), loadAssetScript('races-list.js')]);
+            await Promise.all([
+                loadAssetStyle('race-form.css'),
+                loadAssetStyle('races.css'),
+                loadAssetScript('races-api.js'),
+                loadAssetScript('races-list.js'),
+                loadAssetScript('race-form.js')
+            ]);
+            if (!window.__smenaramRaceFormInitialized) {
+                initRaceForm();
+                window.__smenaramRaceFormInitialized = true;
+            }
             renderRacesOverview();
         } catch (error) {
             console.error(error);
