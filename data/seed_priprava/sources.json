@@ -9549,5 +9549,143 @@
       "lineup"
     ],
     "status": "pending"
+  },
+  {
+    "id": "src-konflikt-supermusic-network",
+    "name": "KONFLIKT – archiv článků, turné a spoluúčinkujících",
+    "url": "https://www.supermusic.cz/skupina.php?action=news&idskupiny=7954",
+    "publisher": "SuperMusic.cz",
+    "source_type": "band_news_and_tour_archive",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "tour_participants",
+      "tour_announcement",
+      "event_context",
+      "collaborating_bands"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-konflikt-doga-tour-2013",
+    "name": "Doga (CZ) + Konflikt (SK) Tour – oznámení",
+    "url": "https://www.supermusic.cz/sprava.php?idskupiny=7954&idspravy=447154",
+    "publisher": "SuperMusic.cz",
+    "source_type": "tour_announcement",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "tour_name",
+      "tour_participants",
+      "tour_announcement_date"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-konflikt-hspk-tour-2012",
+    "name": "Horkýže Slíže, Konflikt a Polemic – společné turné",
+    "url": "https://www.supermusic.cz/sprava.php?idskupiny=7954&idspravy=311586",
+    "publisher": "SuperMusic.cz / SITA",
+    "source_type": "tour_announcement",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "tour_name",
+      "tour_participants",
+      "tour_announcement_date"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-alkehol-official-gigography",
+    "name": "Alkehol – oficiální archiv odehraných koncertů",
+    "url": "https://www.alkehol.cz/koncerty/odehrane/",
+    "publisher": "Alkehol",
+    "source_type": "official_band_gigography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "venue_names",
+      "cities",
+      "concert_archive"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-alkehol-bandzone-gigography",
+    "name": "Alkehol – archiv koncertů Bandzone 2020–2026",
+    "url": "https://bandzone.cz/alkehol?at=gig&gy=2026",
+    "publisher": "Bandzone",
+    "source_type": "band_gigography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "lineups"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-doga-official",
+    "name": "Doga – oficiální profil kapely",
+    "url": "https://www.dogamusic.cz/",
+    "publisher": "Doga",
+    "source_type": "official_band_profile",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "band_name",
+      "country_code",
+      "origin_city",
+      "formation_year",
+      "genre",
+      "official_website"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-doga-bandzone-gigography",
+    "name": "Doga – archiv koncertů Bandzone 2020–2026",
+    "url": "https://bandzone.cz/doga?at=gig&gy=2026",
+    "publisher": "Bandzone",
+    "source_type": "band_gigography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "lineups"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-horkyze-slize-concert-archive",
+    "name": "Horkýže Slíže – koncertní historie 2020–2026",
+    "url": "https://www.concertarchives.org/bands/horkyze-slize--2?date=past",
+    "publisher": "Concert Archives",
+    "source_type": "band_gigography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_dates",
+      "event_names",
+      "venue_names",
+      "cities",
+      "festival_lineups"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "src-polemic-official-concert-archive",
+    "name": "Polemic – oficiální archiv koncertních článků",
+    "url": "https://www.polemic.sk/blog/koncerty-sk/",
+    "publisher": "Polemic",
+    "source_type": "official_band_gigography",
+    "accessed_on": "2026-11-30",
+    "supports": [
+      "concert_archive",
+      "concert_dates",
+      "event_names",
+      "festival_lineups"
+    ],
+    "status": "pending"
   }
 ]
