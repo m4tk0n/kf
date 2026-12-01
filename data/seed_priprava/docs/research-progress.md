@@ -1113,12 +1113,12 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Aktuální počty: **344 kapel, 175 akcí, 125 míst, 414 zdrojů**. Všechny nové entity pending; produkční import neproveden.
 
 
-## Změna datového modelu – diskografie (2026-12-01)
+## Změna datového modelu – diskografie (2026-12-01, aktuální pravidlo)
 
-- Schválen samostatný soubor `discography_{band-key}.json` pro každou kapelu s alespoň jedním ověřeným vydáním.
+- Diskografie se ukládá přímo do pole `discography` v JSON souboru příslušné kapely. Samostatné soubory `discography_*.json` se nevytvářejí.
 - Každá položka má výhradně `year`, `title`, `format`, `reissue`. Reedice je samostatná položka s `reissue: true`; původní vydání má `false`.
-- Do `index.json` přidána mapa `discographies`, zatím prázdná. Žádné prázdné soubory ani neověřené diskografie se nezakládají.
-- Výzkum diskografie je nově součástí průchodu každou kapelou. Zdroje se vedou standardně u profilu kapely a v registru zdrojů, nikoli jako další pole položky.
+- Zdroje se vedou standardně u profilu kapely a v registru zdrojů, nikoli jako další pole položky.
+- Předchozí pokus se samostatnými soubory diskografie je překonán a po vyčištění katalogu se nepoužívá.
 - Produkční import neproveden.
 
 
@@ -1140,3 +1140,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Přidáno 17 nových profilů účinkujících, 7 samostatných fyzických míst a 16 zdrojů. Tři zdroje již uložené diskografie AQVA byly doplněny do mapy `index.sources`.
 - Ověřené tříhranné cesty vedou přes Volant a Degradaci; u dvou historických hostujících vazeb zůstává účast announced.
 - Otevřeny úlohy pro ověření AQVA na Punk Picnic 15, post-event potvrzení Rock Hillu a pokračování od hloubky 4. Produkční import neproveden.
+
+
+## Hrdinové nové fronty – nový začátek katalogu (2026-12-01)
+
+- Po vyčištění všech JSON souborů byl výzkum HNF zahájen znovu podle aktuálního datového modelu.
+- Vytvořen `band_hrdinove-nove-fronty_cz.json` se stabilním klíčem `band-hrdinove-nove-fronty`, profilem, původní i comebackovou sestavou a diskografií vloženou přímo do profilu.
+- Diskografie obsahuje 18 ověřených vydání včetně původních demokazet, posmrtných kompilací, reedicí a nahrávek po návratu v letech 2021–2025.
+- Vytvořen `source_hn.json` s 15 zdroji, aktualizovány `index.json` a `status.json`. Kontrola potvrdila všechny vazby profilu na zdroje a všechny mapy zdrojů v indexu.
+- Aktuální katalog: 1 kapela, 0 akcí, 0 míst, 0 turné, 15 zdrojů. Historické koncerty HNF popsané v předchozích částech deníku jsou zatím pouze výzkumné poznámky, ne obnovené JSON entity.
+- Další krok: znovu ověřovat a ukládat koncerty HNF, jejich kompletní line-upy, místa a zdroje; pokračovat rekurzivně do hloubky 10 hran. Žádný produkční import.
