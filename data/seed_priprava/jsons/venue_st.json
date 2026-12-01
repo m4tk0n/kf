@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-statek-janka-soldana-oskava",
+    "name": "Statek Janka Soldána",
+    "name_normalized": "statek janka soldana",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Oskava-Libina",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický statek v Oskavě-Libině poblíž Uničova, na kterém se v letech 1986 a 1987 konal Antirockfest. Šlo o významné místo neoficiální undergroundové scény.",
+    "operator": "Jan Soldán (pořadatel Antirockfestu)",
+    "venue_type": "private_estate",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_scene_article",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-antirockfest-ct-article",
+        "role": "historical_scene_article",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "operator",
+          "venue_type"
+        ]
+      },
+      {
+        "source_key": "source-antirockfest-pamet-naroda",
+        "role": "oral_history_and_biographical_profile",
+        "supports": [
+          "city",
+          "description",
+          "operator"
+        ]
+      }
+    ],
+    "notes": "Přesná adresa ani současná identita usedlosti nejsou doloženy; nejde o ověřenou současnou provozovnu."
+  }
+]
