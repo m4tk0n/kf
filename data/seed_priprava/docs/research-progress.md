@@ -919,3 +919,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Opraven popis Rock Bilance: šlo o koncert, na kterém HNF oznámili konec, nikoli o jejich poslední odehrané vystoupení.
 - Po dávce: 263 kapel, 132 akcí, 116 míst, 322 zdrojů. Všechny entity pending. Produkční import zakázán.
 - Zdroje: https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1 ; https://www.idnes.cz/ostrava/zpravy/ostravske-stopy-petr-stepan-hudba-xiii-stoleti-gotic-rock-punk-hudba-ostrava.A260330_897505_ostrava-zpravy_dmk ; https://www.restaurantguru.com/Novy-Zalak-Ostrava .
+
+
+## Hrdinové nové fronty – návaznost na XIII. století (2026-12-01)
+
+- Rozšířen již existující minimální profil `band-xiii-stoleti`; nový duplicitní záznam nevznikl. Doplněna Jihlava, žánr gothic rock a společné členství Petra a Pavla Štěpánových v HNF a XIII. století.
+- Návaznost kapel dokládá iDNES: XIII. století vzniklo na troskách HNF a sestavu debutového alba Amulet tvořili mimo jiné bratři Petr a Pavel Štěpánovi. Pavel je jako člen obou kapel uveden také v databázi CzechMusic.
+- Rok vzniku XIII. století zůstává null: Darkzin uvádí 1989, GoOut 1990 a další historické texty 1991. Rozpor se nesjednocuje odhadem.
+- V seedu už byla XIII. století uvedena v programu Slánského festivalu Valník No. 27 (21.–22. 8. 2026); existující event se neduplikoval.
+- Přidáno pět zdrojů. Otevřen úkol pro úplný průchod koncertního archivu XIII. století 2026, s důrazem na kontrolu existujících eventů a doplnění pouze chybějících vazeb.
+- Po dávce: 263 kapel, 132 akcí, 116 míst, 327 zdrojů. Produkční import zakázán.
+- Zdroje: https://goout.net/cs/xiii-stoleti/pzmmkgb/ ; https://www.darkzin.cz/shlednute-kapely/xiii-stoleti/ ; https://www.idnes.cz/kultura/hudba/xiii-stoleti-hrdinove-nove-fronty-petr-stepan.A220628_103026_hudba_jgo ; https://www.czechmusic.net/artist.php?id=2646-Pavel-Stepan&lang=CZ .
