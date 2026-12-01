@@ -464,11 +464,12 @@ U kapel, míst a zdrojů zůstává dosavadní abecední dělení. Turné se nik
 
 ### 10.1 Záznam turné
 
-Všechna turné jsou uložena jako JSON pole objektů v jediném souboru `data/seed_priprava/tour.json`. Každý objekt obsahuje pouze tyto údaje:
+Všechna turné jsou uložena jako JSON pole objektů v jediném souboru `data/seed_priprava/tour.json`. Každý objekt obsahuje tyto údaje:
 
 - `tour_id` – stabilní a jedinečný identifikátor turné;
-- `tour_name` – společný doložený název turné;
-- `events` – pole stabilních ID samostatných eventů, které tvoří zastávky turné.
+- `name` – společný doložený název turné;
+- `url` – nepovinný odkaz na stránku s informacemi o turné nebo seznamem zastávek;
+- `stops` – pole stabilních ID samostatných eventů, které tvoří zastávky turné.
 
 Příklad struktury:
 
@@ -476,8 +477,9 @@ Příklad struktury:
 [
   {
     "tour_id": "tour-example-2026",
-    "tour_name": "Example Tour 2026",
-    "events": [
+    "name": "Example Tour 2026",
+    "url": "https://example.com/tour",
+    "stops": [
       "event-example-city-a-2026-09-10",
       "event-example-city-b-2026-09-12"
     ]
@@ -487,9 +489,9 @@ Příklad struktury:
 
 Pravidla:
 
-- `events` obsahuje pouze ID eventů, nikdy kopie jejich názvů, dat, míst, line-upů, časů ani zdrojů.
-- Každé ID v `events` musí existovat v `index.json` a odkazovat na záznam typu `event`.
-- Pořadí ID v `events` odpovídá chronologii zastávek podle data eventů.
+- `stops` obsahuje pouze ID eventů, nikdy kopie jejich názvů, dat, míst, line-upů ani časů.
+- Každé ID v `stops` musí existovat v `index.json` a odkazovat na záznam typu `event`.
+- Pořadí ID v `stops` odpovídá chronologii zastávek podle data eventů.
 - Každé `tour_id` musí být jedinečné a v `index.json` se mapuje na soubor `tour.json`.
 - Zastávka zůstává plnohodnotným samostatným eventem, i když je součástí turné.
 - Nevytvářej zpětný odkaz z eventu na turné, pokud pro něj nebude samostatně schválené datové pravidlo.
@@ -554,7 +556,7 @@ Místo převzaté pouze z programu akce může zůstat v registru s úrovní \`e
 
 ### 10.6 Diskografie kapely
 
-Diskografie se ukládá odděleně od profilu kapely, do souboru `discography_{band-key}.json` přímo v `data/seed_priprava/`. Jeden soubor patří právě jedné kapele; její identitu určuje stabilní `band-key` v názvu souboru a mapování v `index.json`. Soubor obsahuje JSON pole položek a každá položka má pouze tato pole:
+Diskografie se ukládá přímo do pole `discography` uvnitř JSON souboru příslušné kapely. Samostatné soubory `discography_*.json` se nevytvářejí. Každá položka diskografie má tato pole:
 
 - `year` – rok vydání jako čtyřmístné číslo;
 - `title` – název vydání;
@@ -588,7 +590,7 @@ Pravidla:
 - Neznámý rok se nedoplňuje odhadem; položka se zapíše až po ověření roku.
 - Stejný titul na různých nosičích může být více položek, pokud jde o doložená samostatná vydání.
 - Před zápisem se kontrolují duplicity v daném souboru.
-- Zdroje dokládající diskografii se evidují standardním způsobem v registru zdrojů a připojí se k profilu kapely s podporou `discography`; položky diskografie zůstávají přesně čtyřpolové.
+- Zdroje dokládající diskografii se evidují standardním způsobem v registru zdrojů a připojí se k profilu kapely s podporou `discography`; každá položka diskografie zůstává přesně čtyřpolová.
 
 ### 10.7 Konzistence vazeb
 
