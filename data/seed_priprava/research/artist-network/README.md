@@ -214,7 +214,7 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 ## Punkáči deťom 2026 – další rekurzivní uzel (1. 12. 2026)
 
-- Přidán kompletní festival Punkáči deťom 2026 (vol.15), 27.–29. 8., Kemping Rybníky Opatovce, Slovensko. Oficiální harmonogram obsahuje 41 kapelních setů na dvou scénách; pořadatel po festivalu potvrdil, že se ročník vydařil.
+- Přidán kompletní festival Punkáči deťom 2026 (vol.15), 27.–29. 8., Kemping Rybníky Opatovce, Slovensko. Oficiální harmonogram obsahuje 40 kapelních setů na dvou scénách; pořadatel po festivalu potvrdil, že se ročník vydařil.
 - Propojeny Vision Days, Proti Směru, Tragedis, !V.V.Ú., Upside Down!cz a další účinkující. Profily čtyř prioritních kapel byly doplněny z oficiálních zdrojů.
 - Nová větev: `band-proti-smeru` → koncertní archiv 2026 (12 záznamů) → další koncerty a festivaly; navazující úloha hloubky 4.
 - Individuální odehrání setů zůstává announced; status festivalu jako celku held. Produkční import zakázán.
