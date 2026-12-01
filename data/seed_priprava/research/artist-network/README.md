@@ -2,7 +2,7 @@
 
 > **Stav výzkumu:** Tento soubor je pouze podpůrný archiv historických rešerší. Autoritativní aktuální stav a další krok jsou výhradně v `../../jsons/source/_research-progress.md`. Starší stavové hlavičky níže mohou být historické; při rozporu vždy platí JSON checkpoint.
 
-> **Aktuální indexovací pravidla:** katalog používá společný `_index.json` (textové klíče a cesty), typové indexy `_index_band.json`, `_index_event_YYYY.json`, `_index_venue.json` (číselná ID), čítače `_counters.json` a stavový soubor `_status.json`. Zdroje jsou samostatné soubory `source_*.json` evidované v mapě `sources` společného indexu. Nové číslované profily patří do `band/`, `event/` a `venue/`; starší kořenové soubory se nemažou ani automaticky nepřesouvají.
+> **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
 > **Aktuální výzkumná větev (1. 12. 2026):** Hrdinové nové fronty (HNF) – tříhranná cesta přes Rockfest 87, F.P.B. a Punkový parník 1985. Výsledky jsou zatím výzkumnými poznámkami; před dalším katalogovým zápisem je nutné použít aktuální číselné ID a příslušné typové indexy.
 >
@@ -10,7 +10,7 @@
 >
 > **Hloubka výzkumu:** uživatel pro aktuální větev HNF výslovně zadal přesně 3 hrany. Obecná metodika projektu dovoluje až 10 hran; konkrétní zadání větve má přednost.
 >
-> **Aktivní katalog:** společný `_index.json` eviduje klíče a cesty kapel, akcí, míst, zdrojů a turné; typové indexy evidují číselná ID novějších záznamů. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají v `source_*.json`. Platnost kořenových souborů se ověřuje proti společnému indexu. Produkční import je zakázán.
+> **Aktivní katalog:** typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní registry číselných ID pro svůj druh entity. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají přímo v souborech `source/*.json`; vazby na ně jsou v `sources[]` příslušných entit. Žádný společný `_index.json` ani souhrnný registr všech typů se nevytváří.
 
 ## Bon Pari – doložené koncerty v Praze 1984 (1. 12. 2026)
 
@@ -115,7 +115,7 @@ Repozitář: `m4tk0n/kf`, větev `main`
 
 ## Aktuální stav seedu
 
-Počty entit se nezapisují ručně do checkpointu. Společný `_index.json` kontroluje stabilní klíče a cesty; typové indexy kontrolují číselná ID; `_counters.json` určuje další ID a `_status.json` zaznamenává stav výzkumu. Zdroje se kontrolují v `source_*.json` a jejich mapě ve společném indexu. Produkční import je zakázán.
+Počty entit se nezapisují ručně do checkpointu. Typové indexy kontrolují číselná ID a cesty; `_counters.json` určuje další ID a `_status.json` zaznamenává stav výzkumu. Zdroje se kontrolují přímo v souborech `source/*.json` a přes `sources[]` u entit. Společný `_index.json` se nepoužívá. Produkční import je zakázán.
 
 ## Poslední dávky – Volant 2026
 
