@@ -782,7 +782,7 @@
     },
     "band-kohout-plasi-smrt-unknown": {
       "type": "band",
-      "file": "band_prawda_lineups_unknown.json"
+      "file": "band_kohout-plasi-smrt_unknown.json"
     },
     "band-konec-koncu-unknown": {
       "type": "band",
@@ -1335,6 +1335,14 @@
     "band-kokote-minute-unknown": {
       "type": "band",
       "file": "band_kokote-minute_unknown.json"
+    },
+    "band-sklenikovy-efekt-unknown": {
+      "type": "band",
+      "file": "band_sklenikovy-efekt_unknown.json"
+    },
+    "band-pozitivni-deviace-unknown": {
+      "type": "band",
+      "file": "band_pozitivni-deviace_unknown.json"
     }
   },
   "events": {
@@ -3853,6 +3861,26 @@
     "event-houba-fest-for-rock-pigs-libochovice-2003-08-09": {
       "type": "event",
       "file": "event_2003_ho.json"
+    },
+    "event-houba-sklenikovy-efekt-ex-tip-chrudim-2004-05-28": {
+      "type": "event",
+      "file": "event_2004_ho.json"
+    },
+    "event-houba-volant-leniwiec-praha-mlejn-2004-06-04": {
+      "type": "event",
+      "file": "event_2004_ho.json"
+    },
+    "event-houba-sex-deviants-plzen-pod-lampou-2004-09-17": {
+      "type": "event",
+      "file": "event_2004_ho.json"
+    },
+    "event-houba-pozitivni-deviace-kohout-sex-deviants-vtelno-2004-10-09": {
+      "type": "event",
+      "file": "event_2004_ho.json"
+    },
+    "event-houba-zpraku-volant-praha-mlejn-2004-10-08": {
+      "type": "event",
+      "file": "event_2004_ho.json"
     }
   },
   "venues": {
@@ -5089,6 +5117,26 @@
       "file": "source_do.json"
     },
     "source-houba-review-libochovice-fest-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-chrudim-2004": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-mlejn-2004": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-plzen-2004": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-vtelno-2004": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-mlejn-october-2004": {
       "type": "source",
       "file": "source_do.json"
     }
