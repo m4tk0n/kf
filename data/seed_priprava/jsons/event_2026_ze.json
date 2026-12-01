@@ -827,65 +827,6 @@
   },
   {
     "type": "event",
-    "key": "event-zemezluc-krkonose-2026-10-03",
-    "name": "Koncert Zeměžluč – Krkonoše – Dvorská bouda",
-    "name_normalized": "koncert-zemezluc-krkonose-dvorska-bouda",
-    "event_type": "concert",
-    "date_from": "2026-10-03",
-    "date_to": "2026-10-03",
-    "year": 2026,
-    "time_start": null,
-    "time_end": null,
-    "city": "Krkonoše",
-    "country": "Czechia",
-    "country_code": "CZ",
-    "venue_key": null,
-    "address": null,
-    "postal_code": null,
-    "description": "Koncertní zastávka Zeměžluče uvedená v oficiálním koncertním archivu kapely.",
-    "website_url": null,
-    "phone": null,
-    "email": null,
-    "price": null,
-    "organizer": null,
-    "promoter": null,
-    "facebook_url": null,
-    "ticket_url": null,
-    "flyer_url": null,
-    "image_url": null,
-    "bands": [
-      {
-        "band_key": "band-zemezluc-cz",
-        "role": "performer",
-        "sort_order": 1,
-        "day": null,
-        "time_play": null,
-        "time_start": null,
-        "time_end": null,
-        "attendance_status": "announced"
-      }
-    ],
-    "event_status": "occurred",
-    "confidence": "high",
-    "status": "pending",
-    "matched_event_id": null,
-    "verification_level": "official_band_concert_archive",
-    "checked_at": "2026-12-01",
-    "sources": [
-      {
-        "source_key": "source-zemezluc-official-concerts",
-        "role": "official_band_concert_archive",
-        "supports": [
-          "date_from",
-          "city",
-          "bands"
-        ]
-      }
-    ],
-    "notes": "Oficiální koncertní archiv Zeměžluče uvádí datum a místo. Konkrétní klub/místo konání ani skutečná účast kapely nebyly tímto zdrojem samostatně potvrzeny."
-  },
-  {
-    "type": "event",
     "key": "event-zemezluc-brno-2026-11-20",
     "name": "Koncert Zeměžluč – Brno – Sibiř",
     "name_normalized": "koncert-zemezluc-brno-sibir",
@@ -1074,5 +1015,123 @@
       }
     ],
     "notes": "Čas otevření klubu 19:30; Zeměžluč má podle zveřejněného programu hrát ve 21:00. Účast je zatím vedena jako announced."
+  },
+  {
+    "type": "event",
+    "key": "event-zemezluc-brno-2026-09-25",
+    "name": "Koncert Zeměžluč – Brno – Střelák",
+    "name_normalized": "koncert-zemezluc-brno-strelak",
+    "event_type": "concert",
+    "date_from": "2026-09-25",
+    "date_to": "2026-09-25",
+    "year": 2026,
+    "time_start": null,
+    "time_end": null,
+    "city": "Brno",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní zastávka Zeměžluče uvedená v oficiálním koncertním archivu kapely pro rok 2026.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zemezluc-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_band_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-zemezluc-official-concerts",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Oficiální koncertní archiv kapely uvádí datum a místo této zastávky. Přesný čas a skutečná účast nejsou samostatně potvrzeny."
+  },
+  {
+    "type": "event",
+    "key": "event-zemezluc-praha-2026-09-26",
+    "name": "Koncert Zeměžluč – Praha – Klub 007 Strahov",
+    "name_normalized": "koncert-zemezluc-praha-klub-007-strahov",
+    "event_type": "concert",
+    "date_from": "2026-09-26",
+    "date_to": "2026-09-26",
+    "year": 2026,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní zastávka Zeměžluče uvedená v oficiálním koncertním archivu kapely pro rok 2026.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zemezluc-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_band_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-zemezluc-official-concerts",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Oficiální koncertní archiv kapely uvádí datum a místo této zastávky. Přesný čas a skutečná účast nejsou samostatně potvrzeny."
   }
 ]
