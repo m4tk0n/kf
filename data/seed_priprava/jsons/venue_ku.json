@@ -83,5 +83,48 @@
       }
     ],
     "notes": "V archivu MCH Bandu je uvedeno pouze označení Kulturní dům; bez adresy nelze bezpečně určit současný objekt."
+  },
+  {
+    "type": "venue",
+    "key": "venue-kulturni-dum-katovice",
+    "name": "Kulturní dům Katovice",
+    "name_normalized": "kulturni dum katovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Katovice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní dům v Katovicích u Strakonic; dobová reportáž zde dokládá koncert Telexu/Novoduru 31. 8. 1996.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "contemporary_event_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-telex-katovice-1996-metalbreath",
+        "role": "contemporary_event_report",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "venue_type"
+        ]
+      }
+    ],
+    "notes": "Adresa a přesná současná identita objektu nejsou ověřeny."
   }
 ]
