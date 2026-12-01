@@ -790,3 +790,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Přesné datum a úplný program ostravského krajského kola Rockfestu 1987 se nepodařilo dohledat. KD Novodvorská v prosinci 1989 zůstává jedinou neověřenou vzpomínkou návštěvníka Bandzone. Pro roky 1991–1993 nebyl nalezen další konkrétní koncertní termín; diskografie a existence kapely do roku 1993 samy o sobě konkrétní koncert nedokládají.
 - Aktuální katalog po zápisu: **37 kapel, 30 akcí, 12 míst, 51 zdrojů, 0 turné**. Index zdrojů aktualizován; produkční import neproveden.
 - Další krok: rozplést chronologii pražského Rockfestu 1987 versus ostravské krajské kolo; hledat dobové programy/ohlasy ostravského kola, ověřit KD Novodvorská a pokračovat po koncertních archivech 1988–1993. Poté rozvinout další havířovsko-valmezské kapely do hloubky 10 hran.
+
+## Středně rychlé šípy – nová havířovská větev (2026-12-01)
+
+- ČT Bigbít potvrzuje kapelu Středně rychlé šípy z Havířova, působící v letech 1985–1986. Sestava: Luboš „Hubert“ Niesner (zpěv), Oldřich „Medvídek“ Juran (baskytara; zároveň Klec), Kláda (kytara) a Pavel „Mladý Ďábel“ Pavlica (bicí).
+- V září 1986 pořídil Jiří „Bobeš“ Prokš (Radegast a Masomlejn) jejich sedmipísňovou nahrávku. Doprovodné sbory nazpívali členové Radegastu a Klece. Po nahrávání se skupina rozešla.
+- Založen profil `band-stredne-rychle-sipy-cz` v `band_stredne-rychle-sipy_cz.json`. Přidána doložená kompilace `Razie 86` (LP, 2021), na níž jsou skladby „Hrdina naší doby“ a „Hvězdy“; původní nahrávku nelze zaměňovat za rok vydání LP.
+- Přidány zdroje ČT Bigbít a tracklist Punkdistro do `source_st.json`; článek Jiřího Prokše v magazínu Uni byl propojen jako třetí podpůrný zdroj bez duplikace zdrojového záznamu.
+- Uni článek uvádí, že snad proběhl koncert v Dělnickém domě s kapelami včetně Středně rychlých šípů. Formulace je nejistá, proto nebyl vytvořen event ani venue a účast se nepovažuje za potvrzenou.
+- Nová kapela byla přidána mezi samostatné prioritní kořeny s vlastním limitem 10 hran. Aktuální katalog: **38 kapel, 30 akcí, 12 míst, 53 zdrojů, 0 turné**. Indexové cesty a zdrojové vazby budou ověřeny před uzavřením dávky; produkční import neproveden.
