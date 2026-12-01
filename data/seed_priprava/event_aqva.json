@@ -1,0 +1,966 @@
+[
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-first-concert-1996-02-09-novy-jicin",
+    "name": "První koncert AQVA SILENTIA",
+    "name_normalized": "prvni koncert aqva silentia 1996",
+    "event_type": "concert",
+    "date_from": "1996-02-09",
+    "date_to": "1996-02-09",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nový Jičín",
+    "venue_key": "venue-wagoon-novy-jicin",
+    "venue": "Klub Wagoon",
+    "address": null,
+    "postal_code": null,
+    "description": "První koncert AQVA SILENTIA 9. 2. 1996 v novojičínském klubu Wagoon; kapela vystoupila jako předskokan Znouzectnosti.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-aqva-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-aqva-bandzone-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-bandzone-profile",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "artist_profile_with_first_concert_history",
+    "checked_at": "2026-12-01",
+    "notes": "Kapelní profil výslovně označuje vystoupení za první koncert; přesný čas není uveden."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-15-let-proti-zkaze-2010-04-10-brno",
+    "name": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+    "name_normalized": "aqva silentia 15 let proti zkaze tour 2010 brno",
+    "event_type": "concert",
+    "date_from": "2010-04-10",
+    "date_to": "2010-04-10",
+    "time_start": "20:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "venue_key": "venue-melodka-kounicova-brno",
+    "venue": "Hudební klub Melodka – Kounicova",
+    "address": "Kounicova 20, 602 00 Brno",
+    "postal_code": null,
+    "description": "Zastávka výročního turné AQVA SILENTIA v historickém prostoru Melodky na Kounicově; oznámený program zahrnoval Zeměžluč, Vysoké napětí a Bumbalu.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      },
+      {
+        "band_key": "band-zemezluc",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      },
+      {
+        "band_key": "band-bumbala",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.88,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-melodka-2010",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-melodka-kounicova-history",
+        "role": "venue_history",
+        "supports": [
+          "venue",
+          "address",
+          "historical_location"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement_and_official_venue_history",
+    "checked_at": "2026-12-01",
+    "notes": "Předkoncertní pozvánka; skutečné odehrání jednotlivých setů nebylo nalezeno."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-15-let-proti-zkaze-2010-04-24-frydek-mistek",
+    "name": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+    "name_normalized": "aqva silentia 15 let proti zkaze tour 2010 frydek mistek",
+    "event_type": "concert",
+    "date_from": "2010-04-24",
+    "date_to": "2010-04-24",
+    "time_start": "19:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frýdek-Místek",
+    "venue_key": "venue-sokolik-frydek-mistek",
+    "venue": "Klub Sokolík",
+    "address": null,
+    "postal_code": null,
+    "description": "Zastávka výročního turné AQVA SILENTIA v klubu Sokolík. Oznámený program uvádí Neznalost Neomlouvá, Spínací špendlík, Vision Days a Vysoké napětí; jako možné anglické překvapení se v diskusi objevuje Criminal Mind.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-neznalost-neomlouva",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-spinaci-spendlik",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-criminal-mind-uk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.86,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-sokolik-2010",
+        "role": "event_listing_and_discussion",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement",
+    "checked_at": "2026-12-01",
+    "notes": "Criminal Mind je uveden pouze jako možné překvapení; jeho skutečný příjezd není doložen."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-last-concert-2010-11-13-ostrava",
+    "name": "AQVA SILENTIA – poslední koncert",
+    "name_normalized": "aqva silentia posledni koncert chliv 2010",
+    "event_type": "concert",
+    "date_from": "2010-11-13",
+    "date_to": "2010-11-13",
+    "time_start": "17:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "venue_key": "venue-chliv-ostrava",
+    "venue": "Klub Chlív",
+    "address": null,
+    "postal_code": null,
+    "description": "Derniéra původní koncertní činnosti AQVA SILENTIA v ostravském klubu Chlív. Oznámený program zahrnoval hosty Hasiaci prístroj, Zeměžluč, Volant, Mad Pigs, Degradace a Vysoké napětí.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-aqva-chliv-2010",
+          "source-aqva-barrak-2015-announcement"
+        ]
+      },
+      {
+        "band_key": "band-hasiaci-pristroj",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-zemezluc",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-mad-pigs",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-degradace",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-chliv-2010",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-aqva-barrak-2015-announcement",
+        "role": "retrospective_event_reference",
+        "supports": [
+          "last_concert",
+          "event_date"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement_and_later_retrospective",
+    "checked_at": "2026-12-01",
+    "notes": "Datum posledního vystoupení kapely je znovu uvedeno v retrospektivním článku z roku 2015. Předkoncertní zdroj potvrzuje hosty v programu, nikoli jejich jednotlivé odehrané sety."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-20th-anniversary-2015-11-14-ostrava",
+    "name": "AQVA SILENTIA – 20. narozeniny",
+    "name_normalized": "aqva silentia 20 narozeniny 2015 barrak",
+    "event_type": "concert",
+    "date_from": "2015-11-14",
+    "date_to": "2015-11-14",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "venue_key": "venue-barrak-music-club-ostrava",
+    "venue": "Barrák Music Club",
+    "address": "Fügnerova 595/1, 702 00 Ostrava",
+    "postal_code": null,
+    "description": "Jednorázový koncert k 20. výročí první zkoušky AQVA SILENTIA v ostravském Barráku. Ohlášení uvádělo hosty Malomocnost prázdnoty, Do řady!, Zeměžluč a AttackCo.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-aqva-barrak-2015-announcement",
+          "source-aqva-barrak-2015-postevent"
+        ]
+      },
+      {
+        "band_key": "band-malomocnost-prazdnoty",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-barrak-2015-announcement"
+        ]
+      },
+      {
+        "band_key": "band-do-rady",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-barrak-2015-announcement"
+        ]
+      },
+      {
+        "band_key": "band-zemezluc",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-barrak-2015-announcement"
+        ]
+      },
+      {
+        "band_key": "band-attackco",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-barrak-2015-announcement"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-barrak-2015-announcement",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-aqva-barrak-2015-postevent",
+        "role": "artist_post_event_message",
+        "supports": [
+          "event_status",
+          "event_participation"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement_and_artist_post_event_message",
+    "checked_at": "2026-12-01",
+    "notes": "Kapela 24.11.2015 výslovně děkuje za sobotní koncert 14.11.; skutečné vystoupení hostujících kapel zůstává pouze oznámené."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-rock-depo-2020-09-18-velke-mezirici",
+    "name": "Aqua Silentia / Kůrovec v Rock Depu",
+    "name_normalized": "aqua silentia kurovec rock depo 2020",
+    "event_type": "concert",
+    "date_from": "2020-09-18",
+    "date_to": "2020-09-18",
+    "time_start": "20:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Velké Meziříčí",
+    "venue_key": "venue-rock-depo-velke-mezirici",
+    "venue": "Rock Depo",
+    "address": "Novosady 1132/36, 594 01 Velké Meziříčí",
+    "postal_code": null,
+    "description": "Koncert Aqua Silentia, Kůrovce a Čich Feny v Rock Depu ve Velkém Meziříčí; eventový kalendář uvádí začátek ve 20:00.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-rockdepo-2020"
+        ]
+      },
+      {
+        "band_key": "band-kurovec",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-rockdepo-2020"
+        ]
+      },
+      {
+        "band_key": "band-cich-feny",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-rockdepo-2020"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.9,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-rockdepo-2020",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-aqva-rockdepo-venue",
+        "role": "venue_directory",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_directory",
+    "checked_at": "2026-12-01",
+    "notes": "Nalezená stránka je pozvánka v kalendáři; nezávislý post-event report nebyl dohledán."
+  },
+  {
+    "type": "event",
+    "key": "event-cidre-punk-fest-vol-5-2022-07-16-ujezd-u-chanovic",
+    "name": "Cidre Punk Fest vol. 5",
+    "name_normalized": "cidre punk fest vol 5 2022",
+    "event_type": "festival",
+    "date_from": "2022-07-16",
+    "date_to": "2022-07-16",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Újezd u Chanovic",
+    "venue_key": "venue-mostarna-ujezd-u-chanovic",
+    "venue": "Areál Moštárny",
+    "address": "Újezd u Chanovic, Česko",
+    "postal_code": null,
+    "description": "Pátý ročník Cidre Punk Festu v areálu Moštárny. Post-event report potvrzuje sety Piknik, Ty Zmrde!, Problems!, Volant, Nízká úroveň a AQVA SILENTIA; AQVA hrála jako závěrečná kapela.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-piknik",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-cidre-punkfest-2022-report",
+          "source-cidre-punkfest-2022-poster"
+        ]
+      },
+      {
+        "band_key": "band-ty-zmrde",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-cidre-punkfest-2022-report",
+          "source-cidre-punkfest-2022-poster"
+        ]
+      },
+      {
+        "band_key": "band-problems",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-cidre-punkfest-2022-report",
+          "source-cidre-punkfest-2022-poster"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-cidre-punkfest-2022-report",
+          "source-cidre-punkfest-2022-poster"
+        ]
+      },
+      {
+        "band_key": "band-nizka-uroven",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-cidre-punkfest-2022-report",
+          "source-cidre-punkfest-2022-poster"
+        ]
+      },
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-cidre-punkfest-2022-report",
+          "source-cidre-punkfest-2022-poster"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.99,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-cidre-punkfest-2022-report",
+        "role": "post_event_festival_report",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-cidre-punkfest-2022-poster",
+        "role": "contemporary_event_poster",
+        "supports": [
+          "name",
+          "date_from",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_contemporary_poster",
+    "checked_at": "2026-12-01",
+    "notes": "Report potvrzuje skutečné sety všech šesti kapel; přesné časy vystoupení nejsou doloženy."
+  },
+  {
+    "type": "event",
+    "key": "event-rock-bike-fest-2022-07-23-hukvaldy",
+    "name": "Rock Bike Fest 2022",
+    "name_normalized": "rock bike fest 2022 hukvaldy",
+    "event_type": "festival",
+    "date_from": "2022-07-23",
+    "date_to": "2022-07-24",
+    "time_start": "17:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Hukvaldy",
+    "venue_key": "venue-koupaliste-hukvaldy-rockbikefest",
+    "venue": "Areál koupaliště Hukvaldy – Hospůdka na Koupališti",
+    "address": "Dolní Sklenov, 739 46 Hukvaldy, Česko",
+    "postal_code": null,
+    "description": "Šestý ročník Rock Bike Festu v areálu koupaliště Hukvaldy. Večerní hudební program tvořily Degradace, AQVA SILENTIA, Critical Acclaim, Hell Paso, Bikkinyshop a Nomura; program pokračoval po půlnoci do 24. 7.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-degradace",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2022-07-23",
+        "time_play": "17:30–18:20",
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rockbikefest-2022-summary",
+          "source-rockbikefest-2022-timetable"
+        ]
+      },
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2022-07-23",
+        "time_play": "18:50–19:40",
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rockbikefest-2022-summary",
+          "source-rockbikefest-2022-timetable"
+        ]
+      },
+      {
+        "band_key": "band-critical-acclaim",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2022-07-23",
+        "time_play": "20:10–21:00",
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rockbikefest-2022-summary",
+          "source-rockbikefest-2022-timetable"
+        ]
+      },
+      {
+        "band_key": "band-hell-paso",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2022-07-23",
+        "time_play": "21:30–22:20",
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rockbikefest-2022-summary",
+          "source-rockbikefest-2022-timetable"
+        ]
+      },
+      {
+        "band_key": "band-bikkinyshop",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2022-07-23",
+        "time_play": "22:50–23:40",
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rockbikefest-2022-summary",
+          "source-rockbikefest-2022-timetable"
+        ]
+      },
+      {
+        "band_key": "band-nomura",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2022-07-24",
+        "time_play": "00:10–01:00",
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rockbikefest-2022-summary",
+          "source-rockbikefest-2022-timetable"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.99,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-rockbikefest-2022-summary",
+        "role": "official_post_event_report",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-rockbikefest-2022-timetable",
+        "role": "event_timetable",
+        "supports": [
+          "time_start",
+          "bands",
+          "time_play"
+        ]
+      },
+      {
+        "key": "source-rockbikefest-hukvaldy-venue",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_post_event_report_and_published_timetable",
+    "checked_at": "2026-12-01",
+    "notes": "Pořadatel potvrzuje konání; přesné časy setů a přechod Nomury po půlnoci dokládá Moravskoslezský deník."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-znouzectnost-rock-hill-2026-11-14-ostrava",
+    "name": "Znouzectnost + AQVA SILENTIA + Neklan",
+    "name_normalized": "znouzectnost aqva silentia neklan rock hill 2026",
+    "event_type": "concert",
+    "date_from": "2026-11-14",
+    "date_to": "2026-11-14",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "venue_key": "venue-rock-hill-music-club-ostrava",
+    "venue": "Rock Hill music club",
+    "address": "28. října 258/296, 709 00 Ostrava",
+    "postal_code": null,
+    "description": "Katalog Vikendo uvádí společný koncert Znouzectnosti a AQVA SILENTIA v Rock Hillu; mezi kapelami měla vystoupit recitace textaře AQVY Neklana.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-rockhill-2026-listing"
+        ]
+      },
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-rockhill-2026-listing"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.8,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-rockhill-2026-listing",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_catalog_listing",
+    "checked_at": "2026-12-01",
+    "notes": "Termín již uplynul, ale nezávislý post-event report ani potvrzení odehrání nebylo nalezeno."
+  }
+]
