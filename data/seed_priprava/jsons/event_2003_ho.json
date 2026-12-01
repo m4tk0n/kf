@@ -593,5 +593,235 @@
       }
     ],
     "notes": "Pořadí kapel a průběh festivalu popisuje dobová recenze Martíčka. Přesné místo konání v článku není uvedeno."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-no-a-co-no-side-ricany-2003-05-31",
+    "name": "No a Co?! + Houba + No side – Maka Bar",
+    "name_normalized": "no a co houba no side maka bar",
+    "event_type": "concert",
+    "date_from": "2003-05-31",
+    "date_to": "2003-05-31",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Říčany u Prahy",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Maka Baru (bývalý RC Logo). Pořadí podle dobové recenze: No a Co?!, Houba, No side.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-no-a-co-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-no-side-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-ricany-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Recenze uvádí první No a Co?!, poté Houba; autor chtěl zůstat na No side, ale odjel dříve."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-sps-slany-altanek-2003-06-28",
+    "name": "Houba + SPS – Altánek",
+    "name_normalized": "houba sps alt nek",
+    "event_type": "concert",
+    "date_from": "2003-06-28",
+    "date_to": "2003-06-28",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Slaný",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Altánku ve Slaném. Houba hrála přibližně v 19:15; hlavní kapelou večera byli SPS. Další účinkující si autor recenze nepamatoval.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "19:15",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sps-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-slany-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Lineup je neúplný: zdroj potvrzuje Houba a SPS, ostatní kapely nelze z recenze bezpečně určit."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-svine-leniwiec-klopotnica-halny-fest-2003-07-04",
+    "name": "Halny Festival – Svině + Houba + Leniwiec",
+    "name_normalized": "halny festival svin houba leniwiec",
+    "event_type": "festival",
+    "date_from": "2003-07-04",
+    "date_to": "2003-07-04",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Kłopotnica",
+    "country": "Poland",
+    "country_code": "PL",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Halny Festival v Kłopotnici v Polsku. Houba hrála jako třetí přibližně ve 20:00; vystoupily také Svině a Leniwiec. Další účinkující nejsou v recenzi identifikováni.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-svine-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": "20:00",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-leniwiec-pl",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-klopotnica-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Recenze uvádí, že Volant nedorazil, Yellow Leaf mělo poruchu auta a No Sympathy nemohli hrát; tyto kapely proto nejsou v lineupu."
   }
 ]
