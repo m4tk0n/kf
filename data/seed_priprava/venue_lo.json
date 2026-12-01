@@ -1,0 +1,48 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-louka-koupaliste-cihelna-pardubice",
+    "name": "Louka u koupaliště Cihelna",
+    "name_normalized": "loukaoukoupalistecihelna",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "address": "Ke Koupališti 68, 530 03 Pardubice, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-pardubice-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  }
+]

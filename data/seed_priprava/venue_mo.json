@@ -1,0 +1,47 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-modra-vopice-praha",
+    "name": "Modrá Vopice",
+    "name_normalized": "modravopice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "K Žižkovu 381/1, 190 00 Praha 9",
+    "postal_code": "190 00",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Pražský hudební klub; detail Bandzone uvádí adresu K Žižkovu 381/1.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-za-koule-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Kdykám uvádí odlišnou adresní variantu Spojovací 306/12; zachována adresa z detailu Bandzone."
+  }
+]

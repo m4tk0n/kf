@@ -1,0 +1,246 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-nove-korzo-ruzomberok",
+    "name": "Piváreň Nové Korzo",
+    "name_normalized": "pivaren-nove-korzo-ruzomberok",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Ružomberok",
+    "address": "Panská 1, 034 01 Ružomberok",
+    "postal_code": "034 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Piváreň Nové Korzo, prostor pro koncerty a kulturní akce.",
+    "operator": null,
+    "venue_type": "pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "official_city_event_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-pink-whale-bratislava",
+    "name": "PINK WHALE",
+    "name_normalized": "pinkwhale",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Nábrežie arm. gen. L. Svobodu 1868rkm, 811 02 Bratislava",
+    "postal_code": "811 02",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://pinkwhale.sk/",
+    "website_domain": "pinkwhale.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Plovoucí nezávislý kulturní prostor na Dunaji, pořádající koncerty a další kulturní akce.",
+    "operator": null,
+    "venue_type": "floating_venue",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-pink-whale-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-pink-whale-official-venue",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-pivovar-samson-ceske-budejovice",
+    "name": "Pivovar Samson",
+    "name_normalized": "pivovarsamson",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "České Budějovice",
+    "address": "Lidická tř. 458/51, 370 01 České Budějovice, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "brewery",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-ceske-budejovice-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  },
+  {
+    "type": "venue",
+    "key": "venue-pivovar-protivin-platan",
+    "name": "Pivovar Protivín (Platan)",
+    "name_normalized": "pivovarprotivinplatan",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Protivín",
+    "address": "Pivovar 168, 398 11 Protivín, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "brewery_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-protivin-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  },
+  {
+    "type": "venue",
+    "key": "venue-pivovar-rohozec",
+    "name": "Pivovar Rohozec",
+    "name_normalized": "pivovarrohozec",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Turnov",
+    "address": "Malý Rohozec 29, 511 01 Turnov, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "brewery_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-rohozec-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  }
+]

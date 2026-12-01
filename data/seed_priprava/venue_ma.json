@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-majestic-music-club-bratislava",
+    "name": "Majestic Music Club",
+    "name_normalized": "majesticmusicclub",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Karpatská 2, 811 05 Bratislava",
+    "postal_code": "811 05",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://majestic.sk/",
+    "website_domain": "majestic.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Velký koncertní klub v Bratislavě na křižovatce Karpatské a Šancové ulice.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-bratislava-2026-majestic",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-majestic-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  }
+]

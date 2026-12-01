@@ -56,5 +56,105 @@
     ],
     "verification_level": "address_verified",
     "notes": "Oficiální web uvádí Purkyňova 41; PlzeňskéKapely.cz a Firmy.cz upřesňují adresu na Purkyňova 706/41."
+  },
+  {
+    "type": "venue",
+    "key": "venue-plovarna-sobeslav",
+    "name": "Plovárna Soběslav",
+    "name_normalized": "plovarnasobeslav",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Soběslav",
+    "address": "Na Petříně, 392 01 Soběslav",
+    "postal_code": "392 01",
+    "latitude": 49.252344,
+    "longitude": 14.7136586,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Plovárna v areálu kempu na Na Petříně; městský web potvrzuje lokalitu a orientační GPS bod.",
+    "operator": null,
+    "venue_type": "swimming_pool_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-sobepunk-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-plovarna-sobeslav-city",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Souřadnice jsou městský bod Plovárny, nikoli přesná poloha koncertního pódia."
+  },
+  {
+    "type": "venue",
+    "key": "venue-plaz-frymburk",
+    "name": "Pláž Frymburk",
+    "name_normalized": "plazfrymburk",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frymburk",
+    "address": "Frymburk 24, 382 79 Frymburk, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-frymburk-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; samostatné potvrzení provozovatelem zatím neprovedeno."
   }
 ]

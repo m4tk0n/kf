@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-nova-cvernovka-bratislava",
+    "name": "Nová Cvernovka",
+    "name_normalized": "novacvernovka",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Račianska 78, 831 02 Bratislava",
+    "postal_code": "831 02",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://novacvernovka.eu/",
+    "website_domain": "novacvernovka.eu",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kreativní a kulturní centrum v areálu bývalé chemické školy; pořádá koncerty a festivaly.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-stupavar-2026-nova-cvernovka",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-nova-cvernovka-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  }
+]
