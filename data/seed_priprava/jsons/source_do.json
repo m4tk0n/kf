@@ -1133,5 +1133,57 @@
         "evidence": "Profil dokládá název, město, žánr a rok vzniku kapely."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-jet8-strakonice-2026-ct",
+    "url": "https://art.ceskatelevize.cz/kulturni-prehled/houba-jet8/0ElQL",
+    "url_hash": null,
+    "domain": "art.ceskatelevize.cz",
+    "title": "Houba & Jet8 – Strakonice, Prostor I4I5",
+    "source_type": "event_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Kulturní přehled ČT/GoOut uvádí koncert 21. 11. 2026 v Prostoru I4I5 ve Strakonicích. Doors 19:00, Houba 20:00, Jet8 21:15.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Konkrétní datum, místo, pořadí vystoupení a časy Houby a Jet8."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Program uvádí vystoupení Houby ve Strakonicích 21. 11. 2026."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-jet8-soundczech-profile",
+    "url": "https://www.soundczech.cz/cs/umelci/3132-jet8",
+    "url_hash": null,
+    "domain": "soundczech.cz",
+    "title": "Jet8 – SoundCzech",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Jet8 je pražská punk/hardcore kapela s dechovou sekcí, vzniklá v roce 2005.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-jet8-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil dokládá město, žánr a rok vzniku kapely."
+      }
+    ]
   }
 ]
