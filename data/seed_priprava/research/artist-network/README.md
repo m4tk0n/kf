@@ -1037,3 +1037,15 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Ve veřejně dohledatelných zdrojích nebyla nalezena další konkrétní zastávka s datem a místem. Jedinou konkrétně doloženou položkou zůstává Junior klub Na Chmelnici 1. 12. 1989 (program 17:30 a 20:30). Další zastávky se nezakládají odhadem.
 - Strilek Records potvrzuje existenci oficiálního turné, ale další termíny ani místa neuvádí. Program Junior klubu je nadále veden jako scheduled, protože zatím nebyl nalezen nezávislý primární doklad skutečného odehrání.
 - Další výzkum větve Do řady!: pokračovat v hledání samostatných koncertů mimo Stage Diving 89, zejména období 1990–2005; nepřekračovat 2 hrany od výchozí kapely.
+
+
+### Do řady! – koncertní historie 1990–1998 (1. 12. 2026)
+
+- **25. 8. 1990 – Czech'n'Roll!, amfiteátr Kyselka, Bílina, 15:00.** Dobové Voknoviny č. 25 (7. 8. 1990) uvádějí Do řady!, Zeměžluč, SPS a Mental Service. Jde o předběžný program, event má stav `announced`, nikoli potvrzené odehrání.
+- **1. 8. 1992 – RC Tukan, Ústí nad Labem.** Reprodukce dobového plakátu v diplomové práci UJEP uvádí Keatons (Wales), Šanov 1 a Do řady!; čas není uveden. Event má stav `announced`.
+- **30. 1. 1993 – RC Tukan, Ústí nad Labem.** Přehled programu klubu uvádí Do řady!; obecný začátek klubových koncertů 21:00–21:30 nelze bezpečně přiřadit konkrétní kapele. Event má stav `announced`.
+- **6. 6. 1998 – V+V bar, Most; 26. 6. 1998 – RC Moskva, Bílina; 4. 9. 1998 – RC Cirgus, Chomutov; 10. 10. 1998 – Čajovna, Vtelno u Mostu.** Všechny čtyři koncerty jsou uvedeny v archivu odehraných koncertů kapely Houba. Houba je proto propojena jako spoluúčinkující; 26. 6. je navíc uvedena N.V.Ú. Tyto čtyři eventy mají stav `occurred`.
+- Založeny minimální profily Keatons (Wales), Mental Service, Houba a N.V.Ú. a nové venue profily. Neznámé adresy ani sestavy nebyly domýšleny. RC Tukan je lokalizován do prostor bývalého Divadla hudby v areálu Spolchemie, Klíšská ulice; číslo popisné klubu není potvrzeno.
+- Čajovna ve Vtelně není automaticky sloučena s později uváděnou Čajovnou Óm; historická identita a přesná adresa zůstávají otevřené.
+- Hrana 1: Do řady! → jednotlivé eventy. Hrana 2: event → venue + doložený celý line-up. Koncertní historie nově objevených spoluúčinkujících se dále nerozvíjí.
+- Produkční import zakázán.
