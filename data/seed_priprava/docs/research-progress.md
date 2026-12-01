@@ -805,3 +805,19 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno 27 účinkujících vazeb, 10 profilů a osm míst. Nové prioritní CZ/SK větve: Horkýže Slíže (punk-rock) a Polemic (ska, Bratislava). Všechny nové event_status zůstávají unknown; TicketLIVE označení „proběhlo“ není samo o sobě post-event potvrzením.
 - Další otevřená část archivu: Koľaj 22 Poprad, Stromoradie Prešov, RC Mlyn Vrútky, Sakura Zvolen, Majestic Bratislava, Lucerna Praha a vánoční turné 24.–27. 12. Žádný produkční import.
 - Zdroje: https://www.darkzin.cz/archiv-probehlych-akci/slobodna-europa-chiki-liki-tu-a-bratislava-2026/ ; https://www.darkzin.cz/archiv-probehlych-akci/slobodna-europa-chiki-liki-tu-a-zilina-2026/ ; https://www.ajdnes.sk/slobodna-europa--chiki-liki-tu-a/banska-stiavnica/157356 ; https://www.bystricoviny.sk/wp-content/uploads/2026/06/Banskobystricke-kulturne-leto-Program-Jun-Jul-August-September-2026.pdf#page=1 ; https://www.darkzin.cz/archiv-probehlych-akci/slizovica-2026/ ; https://www.hellmagazine.eu/horkyze-slize-okrstia-novy-album-priamo-na-slizovici-do-nitry-mieri-soulfly-aj-korpiklaani/ ; https://www.ticketlive.cz/cs/event/slobodna-europa-chiki-liki-tu-a-brno-16-10-2026 ; https://www.ticketlive.cz/cs/event/slobodna-europa-chiki-liki-tu-a-ostrava-17-10-2026 ; https://www.ticketlive.cz/cs/event/slobodna-europa-chiki-liki-tu-a-uherske-hradiste-23-10-2026 .
+
+
+## Slobodná Európa – dokončení koncertního seznamu 2026 (2026-12-01)
+
+- **22. 8. – Koľaj 22, Poprad:** Slobodná Európa + Chiki Liki Tu-a, 18:30. Koľaj 22 se po požáru z listopadu 2025 přestěhovala do nových prostor na Murgašově 19; historický prostor u železniční tratě je samostatná lokalita.
+- **30. 10. – Stromoradie, Prešov:** Slobodná Európa, 20:00.
+- **31. 10. – RC Mlyn, Vrútky:** Slobodná Európa, 20:00.
+- **12. 11. – Sakura Klub, Zvolen:** Slobodná Európa, Garage & Tony Ducháček, Bez ladu a skladu; 21:00.
+- **13. 11. – Majestic Music Club, Bratislava:** Slobodná Európa, Garage & Tony Ducháček, Chiki Liki Tu-a; 20:00.
+- **14. 11. – Lucerna Music Bar, Praha:** Slobodná Európa + Chiki Liki Tu-a; doors 18:00, start 18:45.
+- **24. 12. – Randal Club, Bratislava:** Slobodná Európa; Citylife uvádí 22:00, TicketLIVE 22:30, rozpor je zachován v poznámce.
+- **26. 12. – Collosseum Club, Košice:** Slobodná Európa, 20:00.
+- **27. 12. – Smer Klub 77, Žilina:** Slobodná Európa, 20:00.
+- Přidán profil Garage & Tony Ducháček (český underground rock, vznik 1979) a šest míst: Koľaj 22, Stromoradie, RC Mlyn, Sakura Klub, Majestic Music Club a Randal Club. Koľaj 22 je nová adresa po přesunu z vyhořelého prostoru; staré místo u železnice se neslučuje s novým.
+- Zpracován celý nalezený seznam 2026; otevřen úkol pro post-event ověření všech 17 koncertů a další průchod kapelou Garage & Tony Ducháček. Všechny nové event_status unknown, žádný produkční import.
+- Zdroje: https://www.ajdnes.sk/slobodna-europa--chiki-liki-tu-a/poprad/157361 ; https://www.teraz.sk/presovsky-kraj/kolaj-22-sa-po-poziari-vracia-novy-p/986748-clanok.html ; https://www.ticketlive.sk/sk/event/slobodna-europa-presov-30-10-2026 ; https://www.ticketlive.sk/sk/event/slobodna-europa-vrutky-31-10-2026 ; https://www.ticketlive.sk/sk/event/slobodna-europa-garage-tony-duchacek-zvolen-12-11-2026 ; https://majestic.sk/event-detail/6abccdd59264105a5b6c3997/ ; https://musicbar.cz/cs/program/slobodna-europa-chiki-liki-tu-a-sk/ ; https://www.ticketlive.sk/sk/event/slobodna-europa-bratislava-24-12-2026 ; https://www.ticketlive.sk/sk/event/slobodna-europa-kosice-26-12-2026 ; https://www.ticketlive.sk/sk/event/slobodna-europa-zilina-27-12-2026 .
