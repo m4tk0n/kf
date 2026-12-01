@@ -15,7 +15,7 @@
     "genre": "punk",
     "genre_id": null,
     "classification": "priority_cz_sk_punk",
-    "description": "Liberecká punková kapela založená přibližně v roce 1983. První sestavu tvořili Ivan Macháček (kytara, zpěv), Mirek Macháček (baskytara, zpěv) a Tomáš Hájíček (bicí, zpěv). V roce 1984 vystoupila na přehlídce rockových skupin v Ostrově nad Ohří. Na jaře 1985 hrála jako neoficiální předkapela Mopedu v libereckém klubu SSM Plamen. V létě 1985 odehrála další dvě vystoupení v Liberci a jedno v Přelouči v sestavě s Martinem Týmou na baskytaru. Po obnovení v roce 1989 vystoupila v roce 1990 s Krysou a Třemi sestrami; poslední koncert odehrála v červnu 1992 v liberecké hospodě Růžový palouček.",
+    "description": "Liberecká punková kapela založená přibližně v roce 1983. První sestavu tvořili Ivan Macháček (kytara, zpěv), Mirek Macháček (baskytara, zpěv) a Tomáš Hájíček (bicí, zpěv). V roce 1984 vystoupila na přehlídce rockových skupin v Ostrově nad Ohří. Na jaře 1985 hrála jako neoficiální předkapela Mopedu v libereckém klubu SSM Plamen. V létě 1985 odehrála další dvě vystoupení v Liberci a jedno v Přelouči v sestavě s Martinem Týmou na baskytaru. Po obnovení v roce 1989 vystoupila v roce 1990 s Krysou a Třemi sestrami; poslední koncert odehrála v červnu 1992 v liberecké hospodě Růžový palouček. Po přestávce se kapela v letech 2000–2004 příležitostně vracela na koncertní pódia: vystoupila na Summer Jamu v RC Golet, na Antifestu 2002 a 2004 a na Průšových kavárenských Vánocích 2003 v Paláci Akropolis.",
     "website_url": "http://www.hubertmachane.cz/",
     "facebook_url": null,
     "bandzone_url": null,
@@ -55,6 +55,12 @@
         "title": "Zazdili nám WC",
         "format": "LP",
         "reissue": false
+      },
+      {
+        "year": 2001,
+        "title": "Summer Jam 2001 Live",
+        "format": "CD",
+        "reissue": false
       }
     ],
     "event_ids": [
@@ -64,7 +70,11 @@
       "event-hubert-machane-krysa-liberec-university-canteen-1990-spring",
       "event-hubert-machane-tri-sestry-vratislavice-1990-winter",
       "event-hubert-machane-ruzovy-paloucek-liberec-1992-06",
-      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992"
+      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
+      "event-hubert-machane-summer-jam-2001-rc-golet",
+      "event-hubert-machane-antifest-svojsice-2002-08-02",
+      "event-hubert-machane-prusovy-kavarenske-vanoce-2003",
+      "event-antifest-svojsice-2004-08-06-07"
     ],
     "sources": [
       {
@@ -118,6 +128,35 @@
       {
         "source_key": "source-krucipusk-pribeh-heavy-metalu",
         "role": "retrospective_band_history",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-summerjam2001",
+        "role": "discography_and_live_recording",
+        "supports": [
+          "event_ids",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2002-plexis",
+        "role": "historical_festival_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2004-leniwiec",
+        "role": "festival_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2004-musicphoto",
+        "role": "festival_photo_archive",
         "supports": [
           "event_ids"
         ]
