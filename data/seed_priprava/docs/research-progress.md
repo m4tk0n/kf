@@ -23,6 +23,18 @@
 
 ---
 
+## Bon Pari – doplnění oficiálního archivu Junior klubu (1. 12. 2026)
+
+- Otevřen oficiální archiv programu Junior klubu Na Chmelnici pro roky 1984–1986. Pro rok 1984 potvrzuje 23. 3. Bon Pari v 19:30 a 8. 4. program Garáž + Bon Pari + A 64. U 8. 4. archiv pořadatele uvádí 14:00 a 18:00; sekundární soupis v bakalářské práci uvádí odlišně 15:00 a 19:00. V seed je jako autoritativní použit archiv pořadatele, rozpor je zachován v poznámce zdroje.
+- V archivu 1986 nalezeny další termíny Bon Pari: 27. 4. v 16:00 a 19:00; 23. 5. v 19:30 v rámci Květné hudební přehlídky; 27. 9. v 16:00 a 19:00. Založeny tři samostatné eventy, účast je zatím announced a event_status unknown, protože archivní program sám nepotvrzuje odehrání.
+- Prohlédnut archiv Junior klubu za rok 1985; v dostupném programu nebyl nalezen Bon Pari. Jde pouze o negativní výsledek tohoto konkrétního archivu, nikoli důkaz, že kapela v roce 1985 nekoncertovala.
+- ProjektPunk potvrzuje dochované záznamy Live 1985, Live 1986 (dva samostatné záznamy), další Live s neznámým rokem a Live Bohuslavice 2001. U Live 1985 stránka uvádí pouze, že bylo nahráno 1985 nebo 1986, a sestavu Jan Suk, Vlastimil Franek, Petr David, Luboš Zelner; konkrétní datum a místo zatím neuvádí. Tyto nahrávky nebyly chybně převedeny na eventy.
+- Beat Salon: zdroje nadále dokládají finále a 3. místo Bon Pari, ale přesné datum a místo se nepodařilo ověřit. Popmuseum uvádí „o dva roky později“ v textu o úmrtí Jana Suka (2009), což je relativní historická formulace; nepoužívám ji jako přesný event.
+- Aktualizováno `event_1984_bo.json`, `band_bo-pari_cz.json`, `source_bo.json`, `_index.json`; vytvořen `event_1986_bo.json`. Katalog po dávce: 6 kapel, 6 akcí, 2 místa, 21 zdrojů, 0 turné. Kompletní kontrola indexu, zdrojových odkazů, vazeb event–band, event–venue a zpětných vazeb band–event úspěšná.
+- Další krok: hledat dobové plakáty a lokální zprávy k Beat Salonu, přesné místo a den nahrávky Live/Nic moc 23. 10. 1984 v Gongu, konkrétní místo a sestavu Live 1985/1986 a Bohuslavice 2001; poté pokračovat koncertními vazbami Bon Pari → Znouzectnost a další příbramské/plzeňské kapely.
+
+---
+
 ### První vyhledávací zdroje
 
 - Bon Pari: https://www.projektpunk.cz/online/Bon-Pari ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2628-bon-pari/ ; https://www.punk.cz/index.asp?menu=602&record=5544
