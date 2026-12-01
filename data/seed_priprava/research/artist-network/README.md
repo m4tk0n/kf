@@ -844,10 +844,11 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Další krok: pokračovat přes Koroze/Knorrovo těleso a jejich vazby na Martina Knora, Slepé střevo a Happyend; dohledat konkrétní prostor přehlídky v Lysolajích a festivalu v Ostrově nad Ohří. Poté rozvinout další valmezské projekty a samostatně vyhodnotit program Antirockfestu 1986–1987.
 
 
-## Ostrov nad Ohří – zpřesnění festivalu 6. 10. 1984 (2026-12-01)
+## Ostrov nad Ohří – dvě oddělené koncertní stopy z roku 1984 (2026-12-01)
 
-- Oficiální archiv MCH Bandu uvádí přesné datum **6. 10. 1984**, přehlídku rockových skupin a místo **Kulturní dům, Ostrov nad Ohří**. MCH Band zde uvedl novou sestavu a pořad „1980rwell“ pod krycím jménem Alfred Startka.
-- Toto přesné datum a venue byly propojeny s dříve evidovaným podzimním festivalem Koroze; ČT Bigbít zároveň potvrzuje vystoupení Oi Oi Hubert Macháně na ostrovském festivalu v roce 1984. Událost byla zpřesněna na 6. 10. 1984 a doplněna o Oi Oi Hubert Macháně a MCH Band. Propojení Koroze/Oi Oi s konkrétním dnem je založeno na shodě města, ročního období a typu přehlídky; není to přímé datum v jejich profilech.
-- Založeno historické venue Kulturní dům Ostrov nad Ohří bez neověřené adresy, nový prioritní profil Oi Oi Hubert Macháně a podpůrný profil MCH Band. Krycí název Alfred Startka není veden jako samostatná kapela.
-- ProjektPunk navíc eviduje nahrávku Podchodem vchod – Live Ostrov nad Ohří (1984); její přiřazení ke konkrétní přehlídce 6. 10. zatím není potvrzeno, proto nebyla přidána do line-upu.
-- Line-up zůstává částečný. Další krok: ověřit účast Podchodem vchod, další účinkující a přesnou identitu kulturního domu; pokračovat přes Oi Oi Hubert Macháně a ostrovské přehlídky 1983–1985.
+- Oficiální archiv MCH Bandu uvádí **6. 10. 1984**, přehlídku rockových skupin a místo **Kulturní dům, Ostrov nad Ohří**. MCH Band zde uvedl novou sestavu a pořad „1980rwell“ pod krycím jménem Alfred Startka.
+- Punk.cz uvádí, že Oi Oi Hubert Macháně hráli na tomto festivalu mezi Babaletem a MCH Bandem. Reggae.cz nezávisle potvrzuje účast Babaletu 6. 10. 1984. Založen event s částečným line-upem Babalet, Oi Oi Hubert Macháně a MCH Band; úplný program není znám.
+- **Oprava předchozího propojení:** vystoupení Koroze na podzimním festivalu v Ostrově 1984 není zatím výslovně přiřazeno k přehlídce 6. 10. 1984. Koroze proto zůstává v samostatném eventu s rokem 1984, bez dne a venue. Obě akce se neslučují bez přímého důkazu.
+- Založeno historické venue Kulturní dům Ostrov nad Ohří bez neověřené adresy a podpůrný profil Babalet. Krycí název Alfred Startka není veden jako samostatná kapela.
+- ProjektPunk eviduje nahrávku Podchodem vchod – Live Ostrov nad Ohří (1984); její přiřazení k přehlídce 6. 10. zatím není potvrzeno, proto nebyla přidána do line-upu.
+- Další krok: ověřit účast Podchodem vchod, další účinkující a přesnou identitu kulturního domu; rozvinout desetih ranou větev Oi Oi Hubert Macháně a ostrovské přehlídky 1983–1985.
