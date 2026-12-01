@@ -504,5 +504,211 @@
       }
     ],
     "notes": "Archivní detail akce uvádí Dezinfekci v line-upu. Bez samostatného post-event reportu je attendance_status ponecháno jako announced."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-hc-punk-night-v-lampe-divadlo-pod-lampou-plzen-2025-01-25",
+    "name": "HC/PUNK NIGHT v Lampě 2025",
+    "name_normalized": "hc punk night v lampe 2025",
+    "event_type": "concert",
+    "date_from": "2025-01-25",
+    "date_to": "2025-01-25",
+    "year": 2025,
+    "time_start": "20:00",
+    "time_end": null,
+    "city": "Plzeň",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Havířská 11, 301 00 Plzeň, Czechia",
+    "postal_code": null,
+    "description": "HC/PUNK NIGHT v Lampě. Program: Dezinfekce, KT Bandits a TOSH! Začátek ve 20:00, vstupné 200/250 Kč.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": "200/250 Kč",
+    "organizer": "Divadlo pod lampou",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "venue_program_and_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-hc-punk-night-2025-plzenskahudba",
+        "role": "venue_program",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands",
+          "time_start",
+          "price"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-hc-punk-night-2025-darkzin",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands",
+          "time_start",
+          "price"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem pořadatele nebo koncertním archivem. Bez samostatného post-event reportu zůstává attendance_status announced."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-vcera-bylo-pozde-inspiratio-vratnice-roznov-pod-radhostem-2025-09-19",
+    "name": "Dezinfekce, Včera bylo pozdě, Inspiratio",
+    "name_normalized": "dezinfekce vcera bylo pozde inspiratio",
+    "event_type": "concert",
+    "date_from": "2025-09-19",
+    "date_to": "2025-09-19",
+    "year": 2025,
+    "time_start": "20:00",
+    "time_end": null,
+    "city": "Rožnov pod Radhoštěm",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Palackého 션",
+    "postal_code": null,
+    "description": "Punkový koncert s křtem nové desky Včera bylo pozdě. Program pořadatele uvádí Dezinfekci, Včera bylo pozdě a Inspiratio. Začátek ve 20:00.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": "150 Kč předprodej / 200 Kč na místě",
+    "organizer": "Vrátnice",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "organizer_event_page",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-vratnice-2025-organizer",
+        "role": "organizer_event_page",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands",
+          "time_start",
+          "price"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem pořadatele nebo koncertním archivem. Bez samostatného post-event reportu zůstává attendance_status announced."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-grindcore-family-weekend-ungdomshuset-kobenhavn-2025-10-10",
+    "name": "The Grindcore Family Weekend 2025 (vol. 12)",
+    "name_normalized": "the grindcore family weekend 2025 vol 12",
+    "event_type": "festival",
+    "date_from": "2025-10-10",
+    "date_to": "2025-10-11",
+    "year": 2025,
+    "time_start": null,
+    "time_end": null,
+    "city": "København",
+    "country": "Denmark",
+    "country_code": "DK",
+    "venue_key": null,
+    "address": "Dortheavej 61, 2400 København NV, Denmark",
+    "postal_code": null,
+    "description": "Dvoudenní grindcore festival v Ungdomshuset. Dezinfekce je uvedena v programu soboty 11. 10. 2025 od 19:00; tento čas je začátkem akce v programu, nikoli potvrzeným časem setu kapely.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": "Ungdomshuset",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2025-10-11",
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "organizer_calendar_and_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-grindcore-family-weekend-2025-ungdomshuset",
+        "role": "organizer_calendar",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-grindcore-family-weekend-2025-darkzin",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem pořadatele nebo koncertním archivem. Bez samostatného post-event reportu zůstává attendance_status announced."
   }
 ]
