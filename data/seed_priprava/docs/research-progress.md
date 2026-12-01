@@ -902,9 +902,20 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 ## Hrdinové nové fronty – Rock Bilance ’88 a poslední koncert (2026-12-01)
 
 - Přidán event **Rock Bilance ’88**, 4. 12. 1988, Lucerna – Velký sál, Praha. Záznam je oddělen od Lucerna Music Baru; jde o historický velký sál Paláce Lucerna.
-- Dobová recenze ve fanzinu Za 2 piva popisuje skutečné vystoupení MCH Bandu, Echtu, Psích vojáků, Egypta, Krásných nových strojů, Zóny A, HNF a Michael's Uncle. U HNF výslovně označuje vystoupení za jejich poslední koncert.
+- Dobová recenze ve fanzinu Za 2 piva popisuje skutečné vystoupení MCH Bandu, Echtu, Psích vojáků, Egypta, Krásných nových strojů, Zóny A, HNF a Michael's Uncle. HNF zde oznámili konec původní činnosti, ale později ještě odehráli závěrečný koncert v ostravském Žaláku.
 - Přesné datum 4. 12. 1988 uvádí archiv Zona A a Concert Archives. Záhlaví dobového fanzinu nese 3. 12. 1988; může jít o datum vydání čísla, nikoli koncertu. Rozpor zůstává otevřen k ověření primárním plakátem.
 - Majklův strýček a Michael's Uncle jsou vedeny jako jeden profil s aliasem, nikoli jako dvě kapely. Přidáno pět nových minimálních profilů: MCH Band, Echt, Psí vojáci, Egypt a Krásné nové stroje. Line-up nemusí být kompletní; jsou uvedeny všechny kapely jmenovitě popsané recenzí.
 - Přidáno historické venue Lucerna – Velký sál, oddělené od Lucerna Music Baru. Přidány dva zdroje.
 - Po dávce: 261 kapel, 131 akcí, 115 míst, 319 zdrojů. Všechny entity pending. Produkční import zakázán.
 - Zdroje: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf#page=4 ; https://www.zonaa.sk/koncerty.html ; https://www.concertarchives.org/bands/michael-s-uncle .
+
+
+## Hrdinové nové fronty – skutečně poslední koncert v ostravském Žaláku (2026-12-01)
+
+- Opravena chronologie: Rock Bilance ’88 v Lucerně (4. 12. 1988) nebyla posledním odehraným koncertem HNF. Kapela zde oznámila ukončení původní činnosti, ale následně ještě vystoupila v Ostravě.
+- Přidán event **Hrdinové nové fronty – poslední koncert v Žaláku**, 11. 12. 1988, Klub Žalák, Ostrava-Mariánské Hory. Magazín Patriot uvádí přesné datum, HNF, Masomlejn a Buřinky II; rozhovor s Petrem Štěpánem potvrzuje, že šlo o poslední koncert a že jeho záznam vyšel na trojalbu *Svět se posral*.
+- Přidáno historické venue Klub Žalák, Přemyslovců 38/503. Magazín Patriot dokládá rockovou etapu od roku 1986 a historickou identitu sálu hostince; adresa je doplněna z katalogového zdroje. Konec provozu rockového klubu není doložen.
+- Přidány minimální profily Masomlejn a Buřinky II; obě kapely zůstávají unclassified do ověření identity a žánru.
+- Opraven popis Rock Bilance: šlo o koncert, na kterém HNF oznámili konec, nikoli o jejich poslední odehrané vystoupení.
+- Po dávce: 263 kapel, 132 akcí, 116 míst, 322 zdrojů. Všechny entity pending. Produkční import zakázán.
+- Zdroje: https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1 ; https://www.idnes.cz/ostrava/zpravy/ostravske-stopy-petr-stepan-hudba-xiii-stoleti-gotic-rock-punk-hudba-ostrava.A260330_897505_ostrava-zpravy_dmk ; https://www.restaurantguru.com/Novy-Zalak-Ostrava .
