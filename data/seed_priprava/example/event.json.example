@@ -1,6 +1,7 @@
 // Aktivní název souboru: event_<rok>_<prefix>.json
 // Rok je čtyřmístný rok z date_from; prefix jsou první dva znaky normalizovaného name.
 // Příklad: event_2026_pu.json. Pokud date_from není známé: event_unknown_<prefix>.json. Po doložení roku soubor přejmenuj.
+// price = stručná základní cena; podrobnosti a rozdíly (předprodej, na místě, vlny) patří do description.
 [
   {
     "type": "event",
@@ -19,9 +20,10 @@
     "address": null,
     "postal_code": null,
     "description": null,
-    "official_url": null,
     "website_url": null,
     "phone": null,
+    "email": null,
+    "price": null,
     "organizer": null,
     "promoter": null,
     "facebook_url": null,
