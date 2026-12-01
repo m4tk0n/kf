@@ -30,7 +30,8 @@
     "event_ids": [
       "event-antifest-svojsice-2004-08-06-07",
       "event-hubert-machane-antifest-svojsice-2002-08-02",
-      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
+      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+      "event-houba-nvu-nova-paka-kd-2007-11-24"
     ],
     "sources": [
       {
@@ -59,6 +60,13 @@
       {
         "source_key": "source-barvy-leta-2005-radio-prague",
         "role": "contemporary_event_report",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-nova-paka-2007",
+        "role": "contemporary_band_review",
         "supports": [
           "event_ids"
         ]
