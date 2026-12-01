@@ -251,7 +251,8 @@
       "event-houba-anyway-punk-floid-praha-mlejn-2007-09-07",
       "event-houba-ples-radio-brod-termesivy-kd-2007-09-27",
       "event-houba-presov-bunker-2007-09-28",
-      "event-houba-nebezpecie-padu-proti-srsti-sakumprask-zilina-kozel-pub-2007-09-29"
+      "event-houba-nebezpecie-padu-proti-srsti-sakumprask-zilina-kozel-pub-2007-09-29",
+      "event-do-rady-20-let-bilina-2007-09-01"
     ],
     "sources": [
       {
@@ -442,6 +443,27 @@
       {
         "source_key": "source-houba-tour-slovakia-2007",
         "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-novinky-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-plexis-archive-2007",
+        "role": "event_lineup_or_concert_archive",
         "supports": [
           "event_ids"
         ]
