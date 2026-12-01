@@ -842,3 +842,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Rozšířeny profily Koroze a Slepého střeva, založeny tři nové unclassified profily brněnských účinkujících a přidán retrospektivní zdroj. Indexové vazby kapela–event a event–line-up ověřeny. Produkční import neproveden.
 - Paralelní kontrola Antirockfestu 1986: svědectví Jana Soldána, archiv Našrot a profily ČT potvrzují ročník na statku Janka Soldána a účast MCH Bandu, Orchestru Bissext, Hally Belly, Posádkové hudby Marného Slávy a Křečových žil; zdroje se rozcházejí v měsíci (červen vs. červenec). Tento ročník zatím nebyl přidán do hlavního event seedu, protože v doloženém programu nebyla potvrzena česká/slovenská prioritní punková kapela podle aktuální metodiky. Zůstává výzkumným kandidátem, nevyřazenou stopou.
 - Další krok: pokračovat přes Koroze/Knorrovo těleso a jejich vazby na Martina Knora, Slepé střevo a Happyend; dohledat konkrétní prostor přehlídky v Lysolajích a festivalu v Ostrově nad Ohří. Poté rozvinout další valmezské projekty a samostatně vyhodnotit program Antirockfestu 1986–1987.
+
+
+## Ostrov nad Ohří – zpřesnění festivalu 6. 10. 1984 (2026-12-01)
+
+- Oficiální archiv MCH Bandu uvádí přesné datum **6. 10. 1984**, přehlídku rockových skupin a místo **Kulturní dům, Ostrov nad Ohří**. MCH Band zde uvedl novou sestavu a pořad „1980rwell“ pod krycím jménem Alfred Startka.
+- Toto přesné datum a venue byly propojeny s dříve evidovaným podzimním festivalem Koroze; ČT Bigbít zároveň potvrzuje vystoupení Oi Oi Hubert Macháně na ostrovském festivalu v roce 1984. Událost byla zpřesněna na 6. 10. 1984 a doplněna o Oi Oi Hubert Macháně a MCH Band. Propojení Koroze/Oi Oi s konkrétním dnem je založeno na shodě města, ročního období a typu přehlídky; není to přímé datum v jejich profilech.
+- Založeno historické venue Kulturní dům Ostrov nad Ohří bez neověřené adresy, nový prioritní profil Oi Oi Hubert Macháně a podpůrný profil MCH Band. Krycí název Alfred Startka není veden jako samostatná kapela.
+- ProjektPunk navíc eviduje nahrávku Podchodem vchod – Live Ostrov nad Ohří (1984); její přiřazení ke konkrétní přehlídce 6. 10. zatím není potvrzeno, proto nebyla přidána do line-upu.
+- Line-up zůstává částečný. Další krok: ověřit účast Podchodem vchod, další účinkující a přesnou identitu kulturního domu; pokračovat přes Oi Oi Hubert Macháně a ostrovské přehlídky 1983–1985.
