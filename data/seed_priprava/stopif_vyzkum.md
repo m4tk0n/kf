@@ -345,3 +345,25 @@ Poznámka k podobnému názvu: záznam „Stresotanec“ z 28. 9. 2024 zatím au
 ### Aktuální nevyřešené koncerty
 - 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce: identita „Samota“ není ověřena. Nalezený Bandzone profil Samota z Prahy hraje alternative rock a není potvrzeno, že jde o účinkující z Včelína.
 - 4. 11. 2023 – Stopif + Samotá + Kapitán: identita Samotá a Kapitán není bezpečně ověřena. Profil Kapitán ze Zlína je alternative-grunge, ale není potvrzeno, že jde o účinkujícího z této punkové akce.
+
+
+## Desátá úroveň – PUNK'S AND SKINS UNITED VOL.5, Brno
+
+Nové profily:
+- S.A.S. – band ID 00140, Nýřany, punk-rock, kořeny od roku 1993.
+- Proti Směru – band ID 00141, Opava, punk-rock, založení 2001.
+
+Nová akce:
+- PUNK'S AND SKINS UNITED VOL.5 – 21. 9. 2024, 20:00–23:55, Unleaded Coffee, Hybešova 46, Brno – event ID 00031.
+- Místo je propojeno přes existující venue ID 00003.
+- Ověření: Bandzone koncertní stránka uvádí datum, časy, místo i kapely S.A.S., Proti Směru a THE PRIDE.
+- S.A.S. a Proti Směru mají nově založené profily a vazby v eventu. THE PRIDE je na stránce Bandzone zobrazen dvakrát, ale bez samostatného profilu a bez dalších údajů k bezpečné identifikaci. Proto není zatím připojen jako kapelní ID; je uveden v popisu akce jako nevyřešený účinkující.
+- Cena vstupného není ve zdroji uvedena.
+
+### Zdroje desáté úrovně
+- https://bandzone.cz/koncert/545328-brno-unleaded-coffee-punk-s-and-skins-united-vol-5
+- https://bandzone.cz/sas
+- https://bandzone.cz/protismeru
+- https://www.protismeru.wtf/
+- https://unleadedcoffee.cz/
+
