@@ -50,5 +50,70 @@
       }
     ],
     "notes": "Minimální profil založený kvůli doloženému programu koncertu. Identita, sestava a další údaje čekají na samostatné ověření."
+  },
+  {
+    "type": "band",
+    "key": "band-rumble-ansamble",
+    "name": "Rumble Ansamble",
+    "name_normalized": "rumbleansamble",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Kladno",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": "Kladenská punkrocková kapela založená v roce 2022, navazující na členy kapel Bezstarost a Wajgl.",
+    "website": "https://www.rumbleansamble.cz/",
+    "website_domain": "rumbleansamble.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "2022",
+    "members": [
+      "Ďuďu",
+      "Svobi",
+      "Alfy",
+      "Peťák",
+      "Vojta"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-iq60-rumble-ansamble-profile",
+        "role": "official_band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed",
+          "description",
+          "members",
+          "website"
+        ]
+      }
+    ],
+    "notes": "Oficiální biografie uvádí první koncerty po založení v roce 2022 a sestavu Ďuďu, Svobi, Alfy, Peťák, Vojta."
   }
 ]
