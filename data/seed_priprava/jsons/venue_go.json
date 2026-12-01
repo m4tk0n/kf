@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-obvodni-kulturni-dum-gong-praha",
+    "name": "Obvodní kulturní dům Gong",
+    "name_normalized": "obvodni kulturni dum gong",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Sokolovská 969, Praha 9, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://www.divadlogong.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní dům v Praze 9, dnes provozovaný jako Divadlo Gong.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_identity_and_address",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-gong-history",
+        "role": "venue_history",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "venue_type",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Název a adresa odpovídají budově dnešního Divadla Gong; koncertní záznam Bon Pari uvádí pouze Gong."
+  }
+]
