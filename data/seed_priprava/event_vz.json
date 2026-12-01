@@ -1,0 +1,68 @@
+[
+  {
+    "type": "event",
+    "key": "event-hnf-sid-vicious-memorial-zborna-unknown-year",
+    "name": "Vzpomínání na Sida Viciouse",
+    "name_normalized": "vzpomnaniSidaViciouse",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Zborná u Jihlavy",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Punková akce „Vzpomínání na Sida Viciouse“, která se podle historického článku konala 1. února ve Zborné u Jihlavy a účastnili se jí Hrdinové nové fronty. Rok, konkrétní místo a další účinkující nejsou v dostupném prameni uvedeni.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-punk-made-czechoslovakia-article"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.83,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-punk-made-czechoslovakia-article",
+        "role": "historical_punk_scene_article",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-vokno11-bibliography-1986",
+        "role": "samizdat_periodical_catalogue",
+        "supports": [
+          "name",
+          "event_history"
+        ]
+      }
+    ],
+    "verification_level": "historical_punk_scene_article_day_without_year",
+    "checked_at": "2026-12-01",
+    "notes": "Záznam je oddělený od premiéry HNF na přehlídce ve Zborné 2.11.1985. Článek uvádí pouze den a měsíc (1. února), nikoli rok. Datum zůstává null, dokud nebude dohledán původní text ve Voknu nebo jiný dobový pramen. Původní text článku byl identifikován jako Václav Žufan a další: „Punk made in Czechoslovakia? Punk v Čechách? Žije dál nebo je tu po smrti?“, Vokno č. 11/1986, s. 37–41; číslo vyšlo na podzim 1986. To naznačuje, že 1. února mohlo jít o rok 1986, ale samotný článek rok akce výslovně neuvádí. Datum proto zůstává null do ověření původního kontextu."
+  }
+]
