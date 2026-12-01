@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11"
+      "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11",
+      "event-houba-hodne-podne-peshata-skrychov-kd-2007-12-14"
     ],
     "sources": [
       {
@@ -48,6 +49,13 @@
           "city",
           "formed",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-skrychov-december-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
