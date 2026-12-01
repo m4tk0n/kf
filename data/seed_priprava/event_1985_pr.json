@@ -1,0 +1,47 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-hnf-premiere-zborna-1985-11-02-jihlava",
+    "name": "Přehlídka punkových skupin",
+    "type": "concert",
+    "date_from": "1985-11-02",
+    "date_to": "1985-11-02",
+    "time_start": null,
+    "city": "Zborná u Jihlavy",
+    "country": "CZ",
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      }
+    ],
+    "event_status": "completed",
+    "status": "pending",
+    "lineup_note": "HNF jsou potvrzeni jako účinkující. Přehlídka byla víceskupinová, ale další kapely zatím nejsou spolehlivě identifikovány.",
+    "sources": [
+      {
+        "source_key": "source-hnf-idnes-zborna-1985",
+        "role": "retrospective_interview",
+        "supports": [
+          "date_from",
+          "city",
+          "first_hnf_concert"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ct-bigbit",
+        "role": "historical_band_archive",
+        "supports": [
+          "event_existence",
+          "audio_recording",
+          "band_participation"
+        ]
+      }
+    ],
+    "verification_level": "two_independent_sources",
+    "checked_at": "2026-12-01",
+    "notes": "První oficiální vystoupení HNF. Přesné datum 2. 11. 1985 a místo Zborná u Jihlavy uvádí rozhovor s Petrem Štěpánem na iDNES; ČT Bigbít eviduje dochovaný zvukový záznam Zborná 1985 s HNF. Konkrétní fyzický sál ani úplný line-up nejsou doloženy, proto se nezakládá venue a nepřidávají se další kapely."
+  }
+]
