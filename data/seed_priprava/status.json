@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Horkýže Slíže – další festivaly červenec až září 2026",
+  "current_batch": "HNF – historická koncertní síť a živý návrat 2022",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -11,16 +11,17 @@
       "band-vision-days",
       "band-inseminacni-stanice",
       "band-bulac",
-      "band-drtimosaz"
+      "band-drtimosaz",
+      "band-hrdinove-nove-fronty"
     ],
     "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 244,
-    "events": 128,
-    "venues": 112,
-    "sources": 310
+    "bands": 250,
+    "events": 129,
+    "venues": 113,
+    "sources": 314
   },
   "completed_paths": [
     {
@@ -1885,12 +1886,6 @@
       "description": "Rozšířit koncertní archiv Pivnica (SK hardcore punk) po objevení v koncertě My o vlkoch 30.10.2026."
     },
     {
-      "key": "expand-horkyze-slize-depth5",
-      "depth": 5,
-      "status": "open",
-      "description": "Zpracováno šest festivalových akcí (čtyři Majálesy, Lážo Plážo, Ogar Fest), 14 akcí série Rock in a šest dalších akcí červenec–září (Frymburské kulturní léto, Prague Open Air, Brod 1995, Dočesná, Banícky jarmok, Rock in Olomouc). Zbývá BOLKA Fest, Benátská, Hudba na vinicích a Pálavské vinobraní; doplnit úplné line-upy a ověřit post-event."
-    },
-    {
       "key": "expand-polemic-depth5",
       "depth": 5,
       "status": "open",
@@ -1913,6 +1908,30 @@
       "depth": 7,
       "status": "open",
       "description": "Prohledat koncertní archiv Cocotte Minute po propojení přes Horkýže Slíže & Cocotte Minute v Kolíně 17.10.2026."
+    },
+    {
+      "key": "expand-hnf-historical-concerts-1985-1988",
+      "depth": 1,
+      "status": "open",
+      "description": "Prohledat historické koncertní prameny HNF 1985–1988; dohledat konkrétní data, místa, kompletní line-upy a dobové reporty, zejména Zborná 1985, Rockfest 1988, Rock bilance 88 a derniéru v Ostravě."
+    },
+    {
+      "key": "expand-hnf-live-return-2022",
+      "depth": 1,
+      "status": "open",
+      "description": "Prověřit další koncerty HNF po návratu v roce 2022; oddělit doložená vystoupení od pouhých plánů a ověřit, zda existují další koncerty po Punk Picnic 15."
+    },
+    {
+      "key": "expand-xiii-stoleti-from-hnf-members",
+      "depth": 2,
+      "status": "open",
+      "description": "Navázat přes Petra a Pavla Štěpánovy a další členy HNF na XIII. století; dohledávat relevantní české koncerty a festivaly, které propojí historickou větev HNF s dalšími kapelami."
+    },
+    {
+      "key": "verify-punk-picnic-15-announced-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Najít nezávislé potvrzení skutečného vystoupení Nekultúra a AQVA SILENTIA na Punk Picnic 15; do té doby ponechat účasti announced."
     }
   ],
   "notes": [
@@ -1950,6 +1969,7 @@
     "Doplněno 12 samostatných jarních koncertů Horkýže Slíže z archivu Darkzin: 19.2. Pardubice, 20.2. Šumperk, 21.2. Olomouc, 6.3. Písek, 7.3. Tábor, 12.3. Praha, 13.3. Mariánské Lázně, 14.3. Hořovice, 20.3. Fryšták, 21.3. Studénka, 27.3. Teplice a 28.3. Kadaň. Přidáno 12 akcí, 11 míst a 12 detailních zdrojů. Profil Horkýže Slíže doplněn o vznik 1992, původ Nitra a žánr punk-rock podle jejich Darkzin profilu. Všechny event_status unknown. Produkční import zakázán.",
     "Prohloubena větev Horkýže Slíže – šest festivalových akcí 25.4.–19.9.2026: Hradecký, Pražský, Brněnský a Ostravský Majáles, Lážo Plážo Fest a Ogar Fest. Přidány kompletní doložené sestavy majálesů (18 účinkujících) a program Lážo Plážo (12 účinkujících s časy) a Ogar Fest (5 účinkujících s časy). U Hradeckého Majálesu není venue doložena v detailu akce, proto zůstává null. U všech event_status unknown a účasti announced. Nové profily performerů bez samostatného ověření jsou unclassified. Produkční import zakázán.",
     "Z archivu Horkýže Slíže doplněno 14 festivalových akcí série Rock in: České Budějovice, Jaroměř, Jihlava, Loket, Ostrava, Moravský Krumlov, Kačina, Pardubice, Protivín, Chomutov, Ústí nad Labem, Slavkov, Rohozec a Konopiště. Z každého detailu převzaty pouze jmenovitě uvedené kapely; text „a další“ znamená neúplný line-up. Přidány tři minimální profily Traktor, Dymytry a Koblížci! a 13 nových míst (Dolní oblast Vítkovice již existovala). Všechny event_status unknown a účasti announced. Produkční import zakázán.",
-    "Doplněno dalších šest akcí z archivu Horkýže Slíže: 4. Frymburské kulturní léto (25.7., Horkýže Slíže + Morčata na útěku), Prague Open Air (28.7., Horkýže Slíže), Brod 1995 (22.8., deset jmenovitých interpretů), Dočesná/69. Žatecké slavnosti (4.–5.9., šest jmen), Banícky jarmok (4.–6.9., osm jmen) a Rock in Olomouc (12.9., pět jmen). Přidáno pět míst; Banícky jarmok zůstává bez konkrétní venue. Nové kapely bez samostatného ověření zůstávají unclassified. Všechny event_status unknown a účasti announced. Produkční import zakázán."
+    "Doplněno dalších šest akcí z archivu Horkýže Slíže: 4. Frymburské kulturní léto (25.7., Horkýže Slíže + Morčata na útěku), Prague Open Air (28.7., Horkýže Slíže), Brod 1995 (22.8., deset jmenovitých interpretů), Dočesná/69. Žatecké slavnosti (4.–5.9., šest jmen), Banícky jarmok (4.–6.9., osm jmen) a Rock in Olomouc (12.9., pět jmen). Přidáno pět míst; Banícky jarmok zůstává bez konkrétní venue. Nové kapely bez samostatného ověření zůstávají unclassified. Všechny event_status unknown a účasti announced. Produkční import zakázán.",
+    "Přepnuta aktivní výzkumná větev na HNF podle pokynu uživatele; Horkýže Slíže se dále nerozšiřují. Založen profil Hrdinové nové fronty a minimální profily všech šesti účinkujících Punk Picnic 15. Přidán event PUNK PICNIC 15 (6.8.2022) v Kulturním areálu Kamenité, Vyšní Lhoty, s post-event reportem PUNKGEN a archivem místa. HNF, Šanov 1, Hasiaci prístroj a Davová psychóza mají doloženou účast reportem; Nekultúra a AQVA SILENTIA zůstávají announced. Produkční import zakázán."
   ]
 }
