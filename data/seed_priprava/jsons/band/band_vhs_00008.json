@@ -3,29 +3,70 @@
   "id": "00008",
   "identity_id": "00008",
   "name": "VHS",
+  "full_name": "Volné hudební sdružení",
   "city": null,
   "country": "CZ",
   "genres": [
-    "punk"
+    "punk rock"
   ],
-  "urls": [],
+  "urls": [
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/vhsvolnehudebnisdruzeni"
+    },
+    {
+      "type": "official",
+      "url": "https://www.vhspunk.cz/"
+    }
+  ],
   "description": {
-    "period": null,
-    "text": "Kapela uvedená pod názvem VHS v programech Brněnecfestu 2022, 2024 a 2026. Z dostupných ověřitelných zdrojů se zatím nepodařilo jednoznačně určit její původ, sestavu, diskografii ani oficiální kontaktní profil; záměrně nejsou doplněny údaje jiných kapel se stejnou zkratkou."
+    "period": "2005-",
+    "text": "Punkrocková kapela VHS (Volné hudební sdružení) vznikla na podzim roku 2005. Zakládajícími členy byli Adam Vitásek (Vitas), Milan Rychtr (Íják) a Petr Nevečeřal (Sváča); v raném období se sestava rozšířila o Davida Háka (Šperha) a další muzikanty. V lednu 2009 kapela nahrála první CD Marakana nikdy víc. Od jara 2009 měla zkušební základnu v Horní Kalné. Zdroje uvádějí původ v oblasti Krkonoš; konkrétní město není jednoznačně ustálené."
   },
-  "discography": [],
+  "discography": [
+    {
+      "year": 2009,
+      "title": "Marakana nikdy víc",
+      "type": "studio_album"
+    },
+    {
+      "year": 2012,
+      "title": "Brutální kost",
+      "type": "studio_album"
+    },
+    {
+      "year": 2013,
+      "title": "Teta z Červenýho Kostelce",
+      "type": "single"
+    },
+    {
+      "year": 2015,
+      "title": "Stařešina",
+      "type": "single"
+    },
+    {
+      "year": 2015,
+      "title": "Rocker",
+      "type": "single"
+    },
+    {
+      "year": 2015,
+      "title": "Cesta",
+      "type": "single"
+    }
+  ],
   "sources": [
     {
-      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/brnenecfest-xxv-aneb-punkovej-klystyr-2026/",
-      "note": "Program Brněnecfestu 2026 uvádí VHS jako účinkující kapelu."
+      "url": "https://bandzone.cz/vhsvolnehudebnisdruzeni?at=info",
+      "note": "Profil kapely: rozšířený název, vznik v roce 2005, členové, historie, první album a zkušebna v Horní Kalné."
     },
     {
-      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/brnenecfest-xxiii-aneb-punkovej-klystyr-2024/",
-      "note": "Program Brněnecfestu 2024 potvrzuje opakovanou účast kapely VHS."
+      "url": "https://bandzone.cz/vhsvolnehudebnisdruzeni",
+      "note": "Diskografie: alba Marakana nikdy víc (2009), Brutální kost (2012) a singly 2013 a 2015."
     },
     {
-      "url": "https://mautic.darkzin.cz/archiv-probehlych-akci/brnenecfest-xxi-aneb-punkovej-klystyr-2022/",
-      "note": "Program Brněnecfestu 2022 uvádí kapelu VHS."
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5493",
+      "note": "Doplňující profil potvrzuje rok založení 2005 a region Krkonoše."
     }
   ]
 }
