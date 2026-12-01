@@ -372,7 +372,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-rozpor-mecheche-banska-bystrica-2025-10-24"
+      "event-rozpor-mecheche-banska-bystrica-2025-10-24",
+      "event-rozpor-koncert-pre-vlka-svidnik-2026-11-28"
     ],
     "sources": [
       {
@@ -380,6 +381,13 @@
         "role": "event_lineup",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "event_lineup",
+        "supports": [
           "event_ids"
         ]
       }
@@ -1819,5 +1827,143 @@
     "status": "pending",
     "matched_band_id": null,
     "notes": "Minimální profil slouží k jednoznačnému propojení line-upu; další historii nerozvíjet bez samostatného ověření identity."
+  },
+  {
+    "type": "band",
+    "key": "band-velkosklad-unknown",
+    "name": "Veľkosklad",
+    "name_normalized": "veľkosklad",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená v line-upu benefičního koncertu RozpoRu v listopadu 2026; další biografické údaje zatím nejsou ověřeny.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-rozpor-koncert-pre-vlka-lucenec-2026-11-27"
+    ],
+    "sources": [
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pouze pro doložení line-upu; další historii nerozvíjet bez samostatného ověření."
+  },
+  {
+    "type": "band",
+    "key": "band-prievan-unknown",
+    "name": "Prievan",
+    "name_normalized": "prievan",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená v line-upu benefičního koncertu RozpoRu v listopadu 2026; další biografické údaje zatím nejsou ověřeny.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-rozpor-koncert-pre-vlka-lucenec-2026-11-27"
+    ],
+    "sources": [
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pouze pro doložení line-upu; další historii nerozvíjet bez samostatného ověření."
+  },
+  {
+    "type": "band",
+    "key": "band-nazi-tampons-unknown",
+    "name": "Nazi Tampons",
+    "name_normalized": "nazi tampons",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená v line-upu benefičního koncertu RozpoRu v listopadu 2026; další biografické údaje zatím nejsou ověřeny.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-rozpor-koncert-pre-vlka-svidnik-2026-11-28"
+    ],
+    "sources": [
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pouze pro doložení line-upu; další historii nerozvíjet bez samostatného ověření."
   }
 ]
