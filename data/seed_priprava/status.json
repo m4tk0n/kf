@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Slobodná Európa – osm koncertů a Slížovica 2026",
+  "current_batch": "Slobodná Európa – dokončení koncertního archivu 2026",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 197,
-    "events": 61,
-    "venues": 54,
-    "sources": 243
+    "bands": 198,
+    "events": 70,
+    "venues": 60,
+    "sources": 260
   },
   "completed_paths": [
     {
@@ -925,6 +925,28 @@
         "event-slobodna-chiki-2026-10-23-klub-mir-uherske-hradiste",
         "band-chiki-liki-tua"
       ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 4,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-detom-15-2026-08-27-opatovce",
+        "band-slobodna-europa",
+        "event-slobodna-garage-bezladu-2026-11-12-zvolen",
+        "band-garage-tony-duchacek"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 4,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-detom-15-2026-08-27-opatovce",
+        "band-slobodna-europa",
+        "event-slobodna-garage-chiki-2026-11-13-majestic-bratislava",
+        "band-garage-tony-duchacek"
+      ]
     }
   ],
   "integrity": {
@@ -1364,12 +1386,6 @@
       "description": "Dohledat konkrétní místa u Punks and skins united vol.11 (Brno) a SOS FEST VOL. XI (Jeseník); zatím je doloženo pouze město."
     },
     {
-      "key": "expand-slobodna-europa-depth5",
-      "depth": 5,
-      "status": "open",
-      "description": "Pokračovat v koncertním archivu Slobodná Európa 2026: zpracováno 17.7., 18.7., 14.8., 21.8., Slížovica 28.8., 16.10., 17.10. a 23.10.; zbývá ověřit Koľaj 22 Poprad, Stromoradie Prešov, RC Mlyn Vrútky, Sakura Zvolen, Majestic Bratislava, Lucerna Praha a vánoční turné 24.–27.12."
-    },
-    {
       "key": "expand-glejt-depth5",
       "depth": 5,
       "status": "open",
@@ -1416,6 +1432,18 @@
       "depth": 5,
       "status": "open",
       "description": "Prohledat koncertní archiv Polemic 2026 po propojení přes Slížovicu; prioritně slovenský ska/punk."
+    },
+    {
+      "key": "verify-slobodna-europa-2026-event-status",
+      "depth": 5,
+      "status": "open",
+      "description": "Dohledat post-event reporty/fotografie a potvrdit skutečné odehrání 17 koncertů Slobodná Európa 2026; zatím jsou event_status unknown."
+    },
+    {
+      "key": "expand-garage-tony-depth5",
+      "depth": 5,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Garage & Tony Ducháček po propojení přes Zvolen a Majestic v listopadu 2026."
     }
   ],
   "notes": [
@@ -1447,6 +1475,7 @@
     "Hloubka 5/6: rozšířeny koncertní vazby Dimenzia X a Godnoise. Přidány Stupavar Brewing Punk (20.3., Nová Cvernovka), Soya fest! (6.6., SoyaHaus), M.D.C./Barackca/Dimenzia X (14.5., Collosseum), Benefit pre Vlka v KC Kláštor (6.11.), Benefit pre VLKa v Collosseum (7.11.) a Metla fest 6 (15.8., Dubňany). Fotogalerie PUNKGEN potvrzuje konání 7.11. a všechny tři účastníky; ostatní nové event_status zůstávají unknown. Metla fest má rozpor programu MÄRNØ vs Slavenkust a adresy Hodonínská 1680 vs Sportovní 1766. Přidáno 13 nových kapelních profilů, 5 venue a 30 zdrojů. Produkční import zakázán.",
     "Oprava zdrojů Metla fest/Soya fest: odstraněny dva neplatné odkazy, nahrazeny ověřeným profilem SoyaHaus a Kultura365; přidán PUNKGEN kalendář pro čas benefice 7.11. U Metla festu je aktuální seznam účinkujících Slavenkust, MÄRNØ je pouze zastaralý text v SMS Ticketu.",
     "Proveden průchod PUNKGEN koncertním kalendářem 2026 pro My o vlkoch. Přidáno osm nových akcí (17.4., 18.4., 1.5., 29.5., 5.6., 6.6., 11.9., 30.10.); koncert 7.11. byl v seedu již z předchozího kroku a nebyl duplikován. Nově 32 vazeb účinkujících, 20 minimálních kapelních profilů, 7 míst a 8 zdrojů. Nové kapely bez nezávislého profilu zůstávají unclassified; Pivnica je ověřena jako slovenský hardcore-punk. Všech osm nových event_status unknown. Produkční import zakázán.",
-    "Prohloubena větev Slobodná Európa: přidáno osm akcí 17.7., 18.7., 14.8., 21.8., Slížovica 28.8., 16.10., 17.10. a 23.10. Nově 27 účinkujících vazeb, 10 kapelních profilů, 8 míst a 25 zdrojů. U Slížovice doplněn program z Darkzin a Hellmagazine; Marcel Ihnačák je kuchařský host, nikoli hudební kapela. Všechny nové event_status unknown. Žádný produkční import."
+    "Prohloubena větev Slobodná Európa: přidáno osm akcí 17.7., 18.7., 14.8., 21.8., Slížovica 28.8., 16.10., 17.10. a 23.10. Nově 27 účinkujících vazeb, 10 kapelních profilů, 8 míst a 25 zdrojů. U Slížovice doplněn program z Darkzin a Hellmagazine; Marcel Ihnačák je kuchařský host, nikoli hudební kapela. Všechny nové event_status unknown. Žádný produkční import.",
+    "Dokončen průchod známým koncertním seznamem Slobodná Európa 2026: přidáno dalších 9 akcí 22.8., 30.10., 31.10., 12.11., 13.11., 14.11., 24.12., 26.12. a 27.12. Koľaj 22 je vedena na novém místě Murgašova 19 po požáru a přesunu v roce 2026. V prosinci jsou koncerty zatím budoucí. Přidán profil Garage & Tony Ducháček a šest venue. Všechny event_status unknown; otevřeno ověření skutečného odehrání. Produkční import zakázán."
   ]
 }
