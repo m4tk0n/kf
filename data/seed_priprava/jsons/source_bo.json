@@ -424,5 +424,107 @@
       }
     ],
     "notes": "Oficiální archiv programu Junior klubu. Programové záznamy samy o sobě nepotvrzují skutečné odehrání koncertů."
+  },
+  {
+    "type": "source",
+    "key": "source-bon-pari-znc-connection-ct",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2628-bon-pari/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Bon Pari – historický vliv na Znouzectnost, ČT Bigbít",
+    "source_type": "historical_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "ČT uvádí, že Bon Pari podnítili vznik dalších mimopražských novovlnných kapel a výslovně jmenuje plzeňskou Znouzectnost, která se k Bon Pari hlásí.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT popisuje vliv Bon Pari na vznik dalších kapel."
+      },
+      {
+        "entity_key": "band-znouzectnost-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Znouzectnost je výslovně uvedena jako kapela hlásící se k vlivu Bon Pari."
+      }
+    ],
+    "notes": "Dokládá historickou inspirační vazbu, nikoli personální členství ani společný koncert."
+  },
+  {
+    "type": "source",
+    "key": "source-bon-pari-znc-pilsen-2014",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=5153",
+    "url_hash": null,
+    "domain": "plzenskahudba.cz",
+    "title": "Bon Pari – archiv odehraných koncertů, Plzeňská hudba",
+    "source_type": "concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv uvádí 26. 12. 2014 Bon Pari a Znouzectnost v Divadle pod lampou v Plzni, začátek 20:30.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí datum 26.12.2014."
+      },
+      {
+        "entity_key": "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí Bon Pari a Znouzectnost."
+      },
+      {
+        "entity_key": "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí Divadlo pod lampou, Plzeň."
+      },
+      {
+        "entity_key": "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Archiv uvádí začátek ve 20:30."
+      }
+    ],
+    "notes": "Sekundární koncertní archiv. Neobsahuje samostatný post-event report, proto účasti zůstávají announced a event_status unknown."
+  },
+  {
+    "type": "source",
+    "key": "source-divadlo-pod-lampou-official",
+    "url": "https://podlampou.cz/about/",
+    "url_hash": null,
+    "domain": "podlampou.cz",
+    "title": "Divadlo pod lampou – oficiální informace a kontakt",
+    "source_type": "official_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web uvádí adresu Havířská 11, Plzeň, a vznik hudebního klubu v roce 1990.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-divadlo-pod-lampou-plzen",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Oficiální web uvádí Havířská 11, Plzeň."
+      },
+      {
+        "entity_key": "venue-divadlo-pod-lampou-plzen",
+        "entity_type": "venue",
+        "field_name": "opened_year",
+        "evidence": "Historie uvádí vznik hudebního klubu v roce 1990."
+      }
+    ],
+    "notes": "Oficiální identifikace a současná adresa místa."
   }
 ]
