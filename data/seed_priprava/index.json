@@ -63,7 +63,11 @@
     "band-rv-4": "band_np.json",
     "band-1flfsoap": "band_np.json",
     "band-frequency-illusion": "band_np.json",
-    "band-the-queues": "band_np.json"
+    "band-the-queues": "band_np.json",
+    "band-artur-manetin": "band_mn.json",
+    "band-status-praesents": "band_mn.json",
+    "band-alkehol": "band_mn.json",
+    "band-protheus": "band_mn.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -85,7 +89,8 @@
     "event-punkaci-na-snehu-fest-v-2026-03-14-jihlava": "event_2026_pu.json",
     "event-spuntqane-vision-days-houba-2026-04-18-nova-role": "event_2026_sp.json",
     "event-tri-sestry-41-let-open-air-2026-05-22-praha": "event_2026_ts.json",
-    "event-neco-jako-punk-do-police-2026-06-05-police": "event_2026_np.json"
+    "event-neco-jako-punk-do-police-2026-06-05-police": "event_2026_np.json",
+    "event-rock-for-jk-manetin-2026-06-20-manetin": "event_2026_mn.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -104,7 +109,8 @@
     "venue-delnicky-dum-jihlava": "venue_de.json",
     "venue-kulturni-dum-nova-role": "venue_kd.json",
     "venue-a-park-ledarny-branik": "venue_ab.json",
-    "venue-zamek-police": "venue_zp.json"
+    "venue-zamek-police": "venue_zp.json",
+    "venue-areal-kd-manetin": "venue_mn.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -203,6 +209,13 @@
     "source-neco-jako-punk-do-police-smsticket": "source_np.json",
     "source-neco-jako-punk-do-police-darkzin": "source_np.json",
     "source-zamek-police-darkzin-venue": "source_np.json",
-    "source-neco-jako-punk-do-police-prokulturu": "source_np.json"
+    "source-neco-jako-punk-do-police-prokulturu": "source_np.json",
+    "source-rock-for-jk-manetin-bandzone-event": "source_mn.json",
+    "source-rock-for-jk-manetin-report-qap": "source_mn.json",
+    "source-rock-for-jk-manetin-artur-profile": "source_mn.json",
+    "source-rock-for-jk-manetin-status-praesents-official": "source_mn.json",
+    "source-rock-for-jk-manetin-alkehol-official": "source_mn.json",
+    "source-rock-for-jk-manetin-protheus-official": "source_mn.json",
+    "source-rock-for-jk-manetin-kd-contact": "source_mn.json"
   }
 }
