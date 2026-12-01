@@ -83,6 +83,7 @@ data/seed_priprava/
 │   ├── _index_band.json
 │   ├── _index_event_YYYY.json
 │   ├── _index_venue.json
+│   ├── _tour.json
 │   ├── _counters.json
 │   ├── _status.json
 │   ├── band_*.json / event_*.json / venue_*.json
@@ -107,12 +108,12 @@ Adresář obsahuje dvě vrstvy indexace, které se vzájemně doplňují:
 - **Akce:** nové záznamy ukládej do `jsons/event/`; ID přiděl z `_counters.json`, záznam přidej do odpovídajícího `_index_event_YYYY.json` podle roku a do mapy `events` v `_index.json`.
 - **Místa:** nové profily ukládej do `jsons/venue/`; ID přiděl z `_counters.json`, aktualizuj `_index_venue.json` a mapu `venues` v `_index.json`.
 - **Zdroje:** ukládej jako samostatné soubory `source_*.json` v kořeni `jsons/`; jejich stabilní klíče a cesty eviduj v mapě `sources` v `_index.json`.
-- **Turné:** každý profil ukládej samostatně do `jsons/tour/tour_<slug>_<id>.json`; přiděl číselné ID z `_counters.json` a cestu se stabilním klíčem eviduj v mapě `tours` v `_index.json`. Strukturu zastávek upravuje `docs/tour.md`.
+- **Turné:** všechna turné ukládej do jediného souboru `jsons/_tour.json` jako pole objektů s klíči `id`, `name` a `stops`; každá zastávka je pouze číselné ID samostatného eventu. ID přiděluj z `_counters.json`. Strukturu upravuje `docs/tour.md`.
 - Starší kořenové soubory kapel, akcí a míst nemaž ani automaticky nepřesouvej. Zachovej jejich klíče a cesty v `_index.json`, dokud nebude provedena samostatná migrace.
 
 ### 4.4 Velikost souborů a indexy
 
-- `_index.json` je společný registr typu map: `bands`, `events`, `venues`, `sources` a `tours`. Každá položka mapuje stabilní textový klíč na relativní cestu souboru v `jsons/`.
+- `_index.json` je společný registr typu map: `bands`, `events`, `venues` a `sources`. Každá položka mapuje stabilní textový klíč na relativní cestu souboru v `jsons/`.
 - `_index_band.json` má `type: band_index` a `items[]`; každá položka obsahuje číselné `id` a relativní cestu `file` do `band/`.
 - Každý `_index_event_YYYY.json` má `type: event_index`, případně `year`, a `items[]` s číselným `id` a cestou `file` do `event/`. Akci zařaď do indexu podle roku jejího data.
 - `_index_venue.json` má `type: venue_index` a `items[]` s číselným `id` a cestou `file` do `venue/`.
@@ -127,7 +128,7 @@ Adresář obsahuje dvě vrstvy indexace, které se vzájemně doplňují:
 - Kapela obsahuje profilové údaje, členy, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Diskografie se neukládá do samostatných souborů.
 - Event obsahuje datum nebo rozsah, město, zemi, stav, venue ID, účinkující, časy vystoupení a zdroje, pokud jsou doložené.
 - Venue obsahuje název, město, stát, adresu, GPS, kontakty a zdroje; neověřené hodnoty zůstávají `null`.
-- Tour je samostatný profil v `jsons/tour/tour_<slug>_<id>.json`. Pole `stops[]` obsahuje objekty pouze s `event_id`; datum, název, místo a účinkující se načítají z profilu eventu. Podrobná pravidla a ukázka jsou v `docs/tour.md`.
+- Tour je položka v poli `jsons/_tour.json` s klíči `id`, `name` a `stops[]`; `stops[]` obsahuje přímo číselná ID eventů. Datum, název, místo a účinkující se načítají z profilu eventu. Podrobná pravidla a ukázka jsou v `docs/tour.md`.
 - Každá položka `sources[]` obsahuje konkrétní `url` a `note`, která vysvětluje, co zdroj dokládá. Důkazní vazba se eviduje u entity, kterou zdroj podporuje.
 - Zpětné vazby (například event IDs u kapely) se udržují konzistentní s primárními vazbami. Po každé dávce se ověří obě strany vztahu.
 - Jeden zdroj může dokládat více záznamů; jeho URL a poznámku lze uvést v `sources[]` u každé relevantní entity.

@@ -22,7 +22,7 @@ U kapely platí:
 
 - **Místo:** `type`, `id`, `name`, `city`, `country`, `address`, `gps`, `urls[]`, `description`, `sources[]`.
 - **Akce:** `type`, `id`, `name`, `date`, `city`, `country`, `venue_id`, `price`, `bands[]`, `description`, `urls[]`, `sources[]`.
-- **Turné:** samostatný soubor `tour_<slug>_<id>.json` s profilem turné a polem `stops[]`; každá zastávka obsahuje pouze `event_id`.
+- **Turné:** položka v jediném souboru `jsons/_tour.json`; každá položka obsahuje pouze `id`, `name` a `stops[]`, kde jsou přímo číselná ID samostatných eventů.
 
 Objekt `description` má pole `period` a `text`. Položky `urls[]` mají `type` a `url`. Položky `sources[]` mají `url` a `note`. Diskografie kapely je přímo v `discography[]`; každá položka zachovává strukturu podle vzoru kapely. Program akce je v `bands[]`; každá položka propojuje kapelu přes její `id` a může obsahovat pořadí a doložené časy vystoupení.
 
@@ -33,7 +33,7 @@ Přípona `.json.example` označuje pouze vzor. Aktivní datové záznamy patř�
 - Kapela: `band_<slug>_<id>.json`, například `band_rozpor_00001.json`.
 - Místo: `venue_<slug>_<id>.json`, například `venue_areal_hasicskeho_hriste_vitka_00001.json`.
 - Akce: `<datum>_<slug>_<id>.json`, například `2026-07-04_brnenecfest-xxv-aneb-punkovej-klystyr_00001.json`.
-- Turné: `tour_<slug>_<id>.json` v adresáři `jsons/tour/`.
+- Turné: společný soubor `jsons/_tour.json`.
 
 Slug je čitelná normalizovaná část názvu bez diakritiky; stabilní ID se přiděluje podle aktuální evidence a nesmí se svévolně měnit. Název souboru musí odpovídat typu záznamu, jeho názvu, datu (u akce) a ID uvnitř JSON.
 
@@ -41,7 +41,7 @@ Slug je čitelná normalizovaná část názvu bez diakritiky; stabilní ID se p
 
 Každý zdroj má samostatný profil v `jsons/source/source_*.json`; jeho klíč a relativní cesta jsou uvedeny v mapě `sources` společného `jsons/_index.json`. Entita zároveň obsahuje `sources[]` s konkrétní důkazní URL a poznámkou, které údaje nebo vazby zdroj dokládá. Obecná domovská stránka se nepoužívá, pokud existuje konkrétnější stránka.
 
-Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce–kapela přes `bands[].id`. Vazba turné–zastávka je vedena přes `stops[].event_id`, které odkazuje na číselné ID samostatného eventu. Datum, název, místo a účinkující se u zastávky neduplikují, ale čtou se z profilu eventu. ID musí odpovídat existujícím záznamům. Nepropojuj entity jen podle podobnosti názvu, města nebo data.
+Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce–kapela přes `bands[].id`. Vazba turné–zastávka je vedena přímo číselnými ID v poli `stops[]` souboru `_tour.json`. Datum, název, místo a účinkující se v turné neduplikují, ale čtou se z profilu eventu. ID musí odpovídat existujícím záznamům. Nepropojuj entity jen podle podobnosti názvu, města nebo data.
 
 Přípona `.json.example` znamená, že soubor není aktivním záznamem a nesmí být načítán ani importován jako seed. Aktivní záznamy jsou pouze v adresáři `jsons/`. Pracovní seed se nikdy automaticky neimportuje do produkce.
 

@@ -472,12 +472,12 @@ Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu
 
 ## 10. Struktura JSON souborů a pravidla zápisu
 
-Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adresáře pro kapely, akce, místa a turné. Pomocné indexy a čítače jsou uloženy přímo v kořeni tohoto adresáře.
+Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adresáře pro kapely, akce a místa. Turné jsou vedena společně v jediném souboru `_tour.json`. Pomocné indexy a čítače jsou uloženy přímo v kořeni tohoto adresáře.
 
 - `band/` – profily kapel; indexuje je `_index_band.json`.
 - `event/` – koncerty a festivaly; každý kalendářní rok má vlastní index `_index_event_YYYY.json`.
 - `venue/` – fyzická místa; indexuje je `_index_venue.json`.
-- `tour/` – samostatné profily turné; eviduje je mapa `tours` v `_index.json` a číselný čítač `tour` v `_counters.json`.
+- `_tour.json` – společný seznam všech turné; každá položka obsahuje pouze `id`, `name` a `stops` (pole číselných ID samostatných eventů). Nové ID se přiděluje z čítače `tour` v `_counters.json`.
 - Zdroje – samostatné soubory `source_*.json` v adresáři `jsons/source/`; jejich stabilní klíče a cesty eviduje mapa `sources` v `_index.json`.
 - `_counters.json` – číselné řady ID pro band, venue, tour a event.
 
@@ -517,31 +517,38 @@ Po každé malé jednotce práce ulož změněné datové soubory a aktualizuj s
 
 ### 10.1 Záznam turné
 
-Každé turné je samostatný JSON objekt ve vlastním souboru v adresáři `data/seed_priprava/jsons/tour/`. Název souboru má tvar `tour_<slug>_<ID>.json`; číselné `id` se přiděluje z čítače `tour` v `_counters.json`.
+Všechna turné se ukládají společně do jediného souboru `data/seed_priprava/jsons/_tour.json`. Soubor obsahuje JSON pole; každá položka představuje jedno turné a má pouze tři klíče: `id`, `name` a `stops`.
 
-Záznam turné obsahuje společné údaje o turné a pole `stops`. Každá položka `stops[]` obsahuje **pouze `event_id`** – číselné ID samostatného koncertu/eventu. Datum, název akce, místo, město, účinkující ani časy se do zastávky nekopírují.
-
-Příklad vazby zastávek:
+Příklad:
 
 ```json
-{
-  "stops": [
-    { "event_id": "00042" },
-    { "event_id": "00043" }
-  ]
-}
+[
+  {
+    "id": "00001",
+    "name": "Punk na výletě 2026",
+    "stops": ["00042", "00043", "00044"]
+  },
+  {
+    "id": "00002",
+    "name": "Ať je na co vzpomínat tour 2026",
+    "stops": ["00051", "00052"]
+  }
+]
 ```
 
 Pravidla:
 
-- Každá zastávka musí odkazovat na existující event podle jeho číselného `id` v příslušném ročním indexu `_index_event_YYYY.json`.
-- `event_id` je jediný údaj uložený u zastávky. Nepřidávej `date`, `event_key`, název akce, město, místo ani jiné kopie údajů z eventu.
-- Datum a ostatní informace se vždy načítají z profilu propojeného eventu. Pokud datum eventu není známé, zůstává neznámé v profilu eventu; v turné se kvůli tomu nevytváří zvláštní hodnota.
-- Zastávky řaď chronologicky podle data načteného z propojených eventů. U zastávek s neznámým datem nevymýšlej pořadí; zachovej doložené pořadí, pokud ho zdroj uvádí.
-- Zastávka zůstává plnohodnotným samostatným eventem, i když je součástí turné. Hosté a předkapely se evidují pouze u konkrétního eventu.
-- Nevytvářej zpětný odkaz z eventu na turné, dokud nebude takové pole samostatně schváleno.
-- Turné založ pouze tehdy, když společné turné dokládá kapela nebo pořadatel. Podobné názvy koncertů samy o sobě nestačí.
-- Každé turné má vlastní číselné `id`; jeho soubor a stabilní klíč se evidují v mapě `tours` společného `_index.json`. Čítač `tour` aktualizuj ve stejné změnové dávce jako profil a index. Další typový index turné nezaváděj bez aktualizace této metodiky.
+- `id` je stabilní číselné ID turné přidělené z čítače `tour` v `_counters.json`; nikdy jej neodvozuj z počtu položek ani neměň při úpravě názvu.
+- `name` je doložený společný název turné.
+- `stops` je pole číselných ID samostatných eventů. Každé ID musí odkazovat na existující event v příslušném ročním indexu `_index_event_YYYY.json`.
+- Do položky turné ani do `stops` nepřidávej datum, název koncertu, město, místo, line-up, časy, zdroje ani jiné kopie údajů. Všechny podrobnosti zastávky se načítají z profilu eventu.
+- Každá zastávka zůstává plnohodnotným samostatným eventem; hosté, předkapely, pořadí účinkujících a časy se evidují u konkrétního eventu.
+- Zastávky řaď chronologicky podle dat v event profilech. U neznámých dat zachovej pouze doložené pořadí; nic neodhaduj.
+- Jedno event ID se v rámci stejného turné nesmí opakovat.
+- Turné založ pouze tehdy, když společné turné dokládá kapela nebo pořadatel. Podobné názvy koncertů nebo opakování kapely ve více městech samy o sobě nestačí.
+- `_tour.json` není součástí mapy `tours` v `_index.json` a nezavádí se samostatný typový index turné. Čítač `tour` zůstává autoritativním zdrojem dalších ID.
+- Při každé změně aktualizuj `_tour.json` a případně `_counters.json` v jedné změnové dávce. Ověř jedinečnost ID turné, existenci všech event ID a nepřítomnost duplicitních zastávek.
+- Neprováděj automatickou migraci existujících turné bez samostatného auditu a kontroly zachování jejich vazeb.
 
 ### 10.2 Obecná pravidla
 
