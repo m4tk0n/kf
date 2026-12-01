@@ -4047,5 +4047,766 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-07-17-pink-whale",
+    "name": "Slobodná Európa & Chiki Liki Tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-07-17",
+    "date_to": "2026-07-17",
+    "time_start": "18:30:00",
+    "time_end": null,
+    "city": "Bratislava",
+    "venue_key": "venue-pink-whale-bratislava",
+    "venue": "PINK WHALE",
+    "address": "Nábrežie arm. gen. L. Svobodu 1868rkm, 811 02 Bratislava",
+    "description": "Darkzin uvádí 18:30 a dvě slovenské kapely; venue je plovoucí kulturní prostor na Dunaji.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-pink-whale-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-07-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-pink-whale-2026-darkzin",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-pink-whale-2026-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-pink-whale-official-venue",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "Darkzin uvádí 18:30 a dvě slovenské kapely; venue je plovoucí kulturní prostor na Dunaji.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-07-18-smer-klub-77",
+    "name": "Slobodná Európa & Chiki Liki Tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-07-18",
+    "date_to": "2026-07-18",
+    "time_start": null,
+    "time_end": null,
+    "city": "Žilina",
+    "venue_key": "venue-smer-klub-77-zilina",
+    "venue": "Smer Klub 77",
+    "address": "Romualda Zaymusa 72/8, 010 01 Žilina",
+    "description": "Darkzin potvrzuje datum, místo a dvě kapely; přesný začátek není v archivním záznamu uveden.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-zilina-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-07-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-zilina-2026-darkzin",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-zilina-2026-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-smer77-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "Darkzin potvrzuje datum, místo a dvě kapely; přesný začátek není v archivním záznamu uveden.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-08-14-amfiteater-banska-stiavnica",
+    "name": "Slobodná Európa + Chiki liki tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-08-14",
+    "date_to": "2026-08-14",
+    "time_start": "18:30:00",
+    "time_end": null,
+    "city": "Banská Štiavnica",
+    "venue_key": "venue-amfiteater-banska-stiavnica",
+    "venue": "Amfiteáter Banská Štiavnica",
+    "address": "Novozámocká 1789/20/A, Banská Štiavnica",
+    "description": "AJdnes uvádí dvě kapely a začátek 18:30; Amfiteáter je pod Novým zámkem.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-banska-stiavnica-2026-ajdnes"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-banska-stiavnica-2026-ajdnes",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-banska-stiavnica-2026-ajdnes",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-amfiteater-goout",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "AJdnes uvádí dvě kapely a začátek 18:30; Amfiteáter je pod Novým zámkem.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-08-21-zahrada-banska-bystrica",
+    "name": "Slobodná Európa + Chiki liki tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-08-21",
+    "date_to": "2026-08-21",
+    "time_start": "18:30:00",
+    "time_end": null,
+    "city": "Banská Bystrica",
+    "venue_key": "venue-zahrada-cnk-banska-bystrica",
+    "venue": "Záhrada CNK",
+    "address": "Námestie SNP 16/16, 974 01 Banská Bystrica",
+    "description": "Městský program Banskobystrického kulturního léta uvádí koncert od 18:30.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-21",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-zahrada-2026-bystricoviny"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-21",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-zahrada-2026-bystricoviny",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-zahrada-2026-bystricoviny",
+        "role": "official_city_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-zahrada-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "Městský program Banskobystrického kulturního léta uvádí koncert od 18:30.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slizovica-2026-08-28-nitra",
+    "name": "Slížovica 2026",
+    "name_normalized": "slizovica2026",
+    "event_type": "festival",
+    "date_from": "2026-08-28",
+    "date_to": "2026-08-28",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "city": "Nitra",
+    "venue_key": "venue-agrokomplex-nitra",
+    "venue": "Agrokomplex Nitra",
+    "address": "Výstavná 4, 949 01 Nitra",
+    "description": "Darkzin uvádí program 12 účinkujících včetně Ivana Mládka & Banjo Band; Hellmagazine doplňuje Dr. Zetor a Symfobia. Marcel Ihnačák je v jednom přehledu hostem kuchařského programu, nikoli hudební kapelou, proto není v bands. Event_status unknown.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin",
+          "source-slizovica-2026-hellmagazine"
+        ]
+      },
+      {
+        "band_key": "band-soulfly",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin",
+          "source-slizovica-2026-hellmagazine"
+        ]
+      },
+      {
+        "band_key": "band-korpiklaani",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin",
+          "source-slizovica-2026-hellmagazine"
+        ]
+      },
+      {
+        "band_key": "band-ivan-mladek-banjo-band",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-vidiek",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-catastrofy",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-lanaya",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin",
+          "source-slizovica-2026-hellmagazine"
+        ]
+      },
+      {
+        "band_key": "band-polemic",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-dr-zetor",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-hellmagazine"
+        ]
+      },
+      {
+        "band_key": "band-symfobia",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-08-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slizovica-2026-hellmagazine"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slizovica-2026-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-slizovica-2026-hellmagazine",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-agrokomplex-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "Darkzin uvádí program 12 účinkujících včetně Ivana Mládka & Banjo Band; Hellmagazine doplňuje Dr. Zetor a Symfobia. Marcel Ihnačák je v jednom přehledu hostem kuchařského programu, nikoli hudební kapelou, proto není v bands. Event_status unknown.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-10-16-melodka-brno",
+    "name": "Slobodná Európa + Chiki liki tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-10-16",
+    "date_to": "2026-10-16",
+    "time_start": "19:45:00",
+    "time_end": null,
+    "city": "Brno",
+    "venue_key": "venue-melodka-brno",
+    "venue": "Hudební klub Melodka",
+    "address": "Pisárecká 525/7a, 603 00 Brno",
+    "description": "TicketLIVE uvádí 19:45 (doors 19:00) a obě kapely. Melodka má novou adresu Pisárecká; starší záznamy uvádějí předchozí působiště.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-melodka-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-melodka-2026-ticketlive",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-melodka-2026-ticketlive",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-melodka-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "TicketLIVE uvádí 19:45 (doors 19:00) a obě kapely. Melodka má novou adresu Pisárecká; starší záznamy uvádějí předchozí působiště.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-10-17-barrak-ostrava",
+    "name": "Slobodná Európa + Chiki liki tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-10-17",
+    "date_to": "2026-10-17",
+    "time_start": "19:45:00",
+    "time_end": null,
+    "city": "Ostrava",
+    "venue_key": "venue-barrak-music-club-ostrava",
+    "venue": "Barrák Music Club",
+    "address": "Fügnerova 595/1, 702 00 Ostrava",
+    "description": "TicketLIVE uvádí 19:45 (doors 19:00), Slobodnou Európu a Chiki liki tu-a.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-barrak-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-barrak-2026-ticketlive",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-barrak-2026-ticketlive",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-barrak-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "TicketLIVE uvádí 19:45 (doors 19:00), Slobodnou Európu a Chiki liki tu-a.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-slobodna-chiki-2026-10-23-klub-mir-uherske-hradiste",
+    "name": "Slobodná Európa + Chiki liki tu-a",
+    "name_normalized": "slobodnaeuropachikilikitua",
+    "event_type": "concert",
+    "date_from": "2026-10-23",
+    "date_to": "2026-10-23",
+    "time_start": "19:45:00",
+    "time_end": null,
+    "city": "Uherské Hradiště",
+    "venue_key": "venue-klub-mir-uherske-hradiste",
+    "venue": "Klub Mír",
+    "address": "Náměstí Míru 765, 686 01 Uherské Hradiště",
+    "description": "TicketLIVE uvádí 19:45 (doors 19:00), Slobodnou Európu a Chiki liki tu-a.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-23",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-klub-mir-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-chiki-liki-tua",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-23",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-slobodna-klub-mir-2026-ticketlive",
+          "source-chiki-liki-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-slobodna-klub-mir-2026-ticketlive",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-klub-mir-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_listing_and_venue_profile",
+    "notes": "TicketLIVE uvádí 19:45 (doors 19:00), Slobodnou Európu a Chiki liki tu-a.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
