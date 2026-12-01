@@ -293,7 +293,12 @@
     "band-do-rady": "band_zn_history.json",
     "band-po-ctyrech": "band_zn_history.json",
     "band-velky-zert": "band_zn_history.json",
-    "band-lozisko": "band_zn_history.json"
+    "band-lozisko": "band_zn_history.json",
+    "band-klec": "band_ra_network.json",
+    "band-iq60": "band_ra_network.json",
+    "band-krach": "band_ra_network.json",
+    "band-brachyblast": "band_ra_network.json",
+    "band-hlavy-2000": "band_ra_network.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -455,7 +460,8 @@
     "event-znc-karlovy-vary-mklub-1988-10-07": "event_zn_86_88.json",
     "event-znc-rockfest-city-plzen-1988-10-23": "event_zn_86_88.json",
     "event-znc-happy-xmas-recording-1988-12-17": "event_zn_86_88.json",
-    "event-ee-premiere-podarilu-1988-01-pribram": "event_1988_bp.json"
+    "event-ee-premiere-podarilu-1988-01-pribram": "event_1988_bp.json",
+    "event-radegast-klec-iq60-brachyblast-druzba-ostrava-unknown": "event_ra.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -959,6 +965,13 @@
     "source-bon-pari-ee-ct-bigbit": "source_bp.json",
     "source-bon-pari-ee-punkcz-profile": "source_bp.json",
     "source-bon-pari-ee-pribram-report": "source_bp.json",
-    "source-ee-podarilu-historical-location": "source_bp.json"
+    "source-ee-podarilu-historical-location": "source_bp.json",
+    "source-radegast-ct-bigbit": "source_ra.json",
+    "source-radegast-czechmusic": "source_ra.json",
+    "source-klec-ct-bigbit": "source_ra.json",
+    "source-iq60-ct-bigbit": "source_ra.json",
+    "source-masomlejn-ct-bigbit": "source_ra.json",
+    "source-radegast-magazinuni-hlavy2000": "source_ra.json",
+    "source-radegast-druzba-event": "source_ra.json"
   }
 }
