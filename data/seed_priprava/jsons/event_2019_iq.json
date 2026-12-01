@@ -1,0 +1,152 @@
+[
+  {
+    "type": "event",
+    "key": "event-iq60-gymnasium-havirov-2019-10-12",
+    "name": "IQ:60 – vystoupení na oslavách 50. výročí Gymnázia Komenského",
+    "name_normalized": "iq60 vystoupeni oslavy 50 vyroci gymnazia komenskeho",
+    "event_type": "concert",
+    "date_from": "2019-10-12",
+    "date_to": "2019-10-12",
+    "time_start": "16:15:00",
+    "time_end": "17:00:00",
+    "city": "Havířov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-gymnazium-komenskeho-havirov",
+    "address": null,
+    "postal_code": null,
+    "description": "Odpolední vystoupení IQ:60 v rámci oslav 50. výročí založení Gymnázia Komenského. Post-event report uvádí, že kapela hrála v Havířově před večerním koncertem v Sokolíku.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "16:15:00",
+        "time_start": "16:15:00",
+        "time_end": "17:00:00",
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "post_event_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-bandzone-2019-archive",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "venue_key",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-iq60-bandzone-profile",
+        "role": "post_event_report",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Archiv Bandzone uvádí časový slot 16:15–17:00. Následná reportáž potvrzuje, že IQ:60 na oslavách skutečně vystoupili. Další účinkující ani konkrétní místnost/pódium školy nejsou doloženy."
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-sokolik-rockfest-2019-10-12",
+    "name": "Sokolík Rockfest 2019",
+    "name_normalized": "sokolik rockfest 2019",
+    "event_type": "festival",
+    "date_from": "2019-10-12",
+    "date_to": "2019-10-12",
+    "time_start": "18:00:00",
+    "time_end": null,
+    "city": "Frýdek-Místek",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-klub-sokolik-frydek-mistek",
+    "address": null,
+    "postal_code": null,
+    "description": "Večerní koncert IQ:60 na Sokolík Rockfestu. Dobová koncertní reportáž popisuje odehrané vystoupení a set kapely; úplný program festivalu není zatím doložen.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "18:00:00",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "post_event_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-bandzone-2019-archive",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue_key",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-iq60-bandzone-profile",
+        "role": "post_event_report",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-iq60-sokolik-directory",
+        "role": "venue_directory",
+        "supports": [
+          "venue_key"
+        ]
+      }
+    ],
+    "notes": "Archiv uvádí začátek akce v 18:00. Následná recenze na Bandzone potvrzuje odehrání setu IQ:60. Další účinkující festivalu nejsou v použitých zdrojích úplně vyjmenováni; line-up zůstává částečný."
+  }
+]
