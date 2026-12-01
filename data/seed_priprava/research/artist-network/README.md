@@ -771,3 +771,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Zapsány akce Mixuláš 1986 (S-klub Olomouc), Branky u Valmezu 1986, Havířov duben 1987 a ostravské krajské kolo Rockfestu 1989. Přesná data a místa zůstávají null tam, kde je zdroje neuvádějí.
 - Venue S-klub je samostatné místo; historická adresa pro rok 1986 není ověřena.
 - Katalog: **37 kapel, 25 akcí, 11 míst, 49 zdrojů, 0 turné**. Produkční import zakázán.
+
+
+## Radegast – koncertní síť 1985–1987 a M-klub ve Valmezu (2026-12-01)
+
+- ČT Bigbít výslovně potvrzuje koncerty Radegastu v roce 1985 ve Valmezu, Havířově a Staré Lysé; pro první dvě města jsou založeny samostatné eventy bez domyšlených dnů a prostorů.
+- Pro rok 1987 ČT uvádí úspěšné koncerty v Pardubicích, Havířově a Brně; založeny tři samostatné městské eventy s přesným rokem a neznámým dnem.
+- Ostravské krajské kolo Rockfestu 1987 se konalo v prosinci; přesný den a úplný program zatím nejsou známy.
+- ČT článek o Rytmické mládeži potvrzuje existenci M-klubu ve Valašském Meziříčí a jeho pravidelný týdenní hudební program. Založeno venue `venue-m-klub-valasske-mezirici`, ale není spojeno s konkrétním koncertem Radegastu, protože místo jeho vystoupení ve Valmezu nebylo doloženo.
+- Přes personální vazbu Jiřího „Ďábla“ Pavlici (Klec → Radegast) a vydavatelství Rytmická mládež se otevírají další větve: Katafalk, Středně rychlé šípy, Piráti klidných vod, Kmochova paralýza, Slepé střevo, Třírychlostní Pepíček a valmezské kapely.
+- Katalog: **37 kapel, 30 akcí, 12 míst, 50 zdrojů, 0 turné**. Produkční import zakázán.
