@@ -171,7 +171,7 @@
     "country": "Czechia",
     "country_code": "CZ",
     "city": "Chomutov",
-    "address": null,
+    "address": "28. října 1068/13",
     "postal_code": null,
     "latitude": null,
     "longitude": null,
@@ -181,7 +181,7 @@
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": "Hudební prostor uvedený v archivním koncertním programu Do řady!; přesná adresa není v použitých pramenech ověřena.",
+    "description": "Hudební bar Huháč v Chomutově, 28. října 1068/13. V prosinci 2024 zde proběhl koncert Do řady!, Niobe a Ztráty Času; v prosinci 2026 je oznámen koncert Do řady!, Legalizace a Station Beggars.",
     "operator": null,
     "venue_type": "pub",
     "capacity": null,
@@ -199,6 +199,15 @@
         "supports": [
           "name",
           "city"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-huhac-2026-vikendo",
+        "role": "upcoming_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
         ]
       }
     ],
