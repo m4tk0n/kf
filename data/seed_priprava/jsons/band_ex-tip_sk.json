@@ -1,0 +1,71 @@
+[
+  {
+    "type": "band",
+    "key": "band-ex-tip-sk",
+    "name": "Ex-Tip",
+    "name_normalized": "ex tip",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Bratislavská punkrocková kapela s kořeny v projektu Tip z roku 1979. V roce 2010 vystoupila v Olomouci společně s Hubertem Macháně a The Frustrators.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "Tip",
+      "Extip"
+    ],
+    "formed": 1979,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18"
+    ],
+    "sources": [
+      {
+        "source_key": "source-ex-tip-punkcz-profile",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-punkcz",
+        "role": "event_announcement",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-report-svornost",
+        "role": "post_event_report",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Punk.cz uvádí kořeny kapely v roce 1979 a název Ex-Tip; další historický přehled popisuje přejmenování Tip → Ex-Tip v roce 1981, jiný zdroj uvádí rok 1982. Pole formed zachycuje počátky projektu Tip; přesný rok přijetí názvu Ex-Tip zůstává sporný."
+  }
+]
