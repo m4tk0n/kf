@@ -1,0 +1,86 @@
+[
+  {
+    "type": "source",
+    "key": "source-hnf-ct",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Hrdinové nové fronty – Česká televize, Bigbít",
+    "source_type": "historical_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "HNF vznikli v Jihlavě na konci roku 1985; uvádí členy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "ČT uvádí vznik v Jihlavě."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "ČT uvádí vznik na sklonku roku 1985."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "ČT uvádí Petra a Pavla Štěpánovy a Leoše Kosteleckého."
+      }
+    ],
+    "notes": "Základní zdroj pro identitu a původní období kapely."
+  },
+  {
+    "type": "source",
+    "key": "source-hnf-bandzone",
+    "url": "https://bandzone.cz/hnf",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "H.N.F. – Hrdinové Nové Fronty – Bandzone",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí založení 1985 v Jihlavě a původní sestavu Petra a Pavla Štěpánových a Leoše Kosteleckého.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "bandzone_url",
+        "evidence": "Jde o profil HNF na Bandzone."
+      }
+    ],
+    "notes": "Sekundární profil; pro historické údaje je upřednostněna ČT."
+  },
+  {
+    "type": "source",
+    "key": "source-hnf-punkcz",
+    "url": "https://www.punk.cz/index.asp?menu=1852&record=7943",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "HNF – koncert v Brně, únor 1988",
+    "source_type": "concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv obsahuje dokumentaci koncertu HNF v přednáškové síni právnické fakulty v Brně v únoru 1988.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Stránka uvádí HNF a konkrétní koncert v Brně v únoru 1988."
+      }
+    ],
+    "notes": "Konkrétní koncertní stopa; event založit až po získání přesného data a místa."
+  }
+]
