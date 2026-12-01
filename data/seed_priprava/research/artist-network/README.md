@@ -553,3 +553,15 @@ Toto pravidlo nahrazuje předchozí omezení HNF na 2 hrany a starší obecné p
 - Všechny výsledky zůstávají v `data/seed_priprava/`; produkční import je zakázán.
 
 Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadní záznamy se nemění ani nemažou.
+
+
+## HNF – derniéra v Žaláku a nová větev Masomlejn / Buřinky II (2026-12-01)
+
+- Doplněna poslední koncertní událost HNF: **11. 12. 1988, Žalák, Ostrava–Mariánské Hory**.
+- Kompletní doložený program večera: **Hrdinové nové fronty, Masomlejn, Buřinky II**. Magazín Patriot uvádí datum, místo i všechny tři kapely; oficiální historie Buřinek II potvrzuje jejich první koncert jako předskokanů Masomlejnu a HNF.
+- Petr Štěpán v rozhovoru pro iDNES výslovně opravuje rozšířenou domněnku, že poslední koncert HNF proběhl v Lucerně: ostravský Žalák následoval přibližně o čtrnáct dní později. Rozhovor označuje záznam z 11. 12. 1988 za pravděpodobný; datum je samostatně výslovně uvedeno v Magazínu Patriot.
+- Založeno historické venue **Žalák**, Přemyslovců 503, Ostrava–Mariánské Hory. Historický rockový sál je oddělen od jiných dnešních provozoven podobného názvu.
+- Založen profil **Masomlejn** (Havířov, od 1986) podle ČT Bigbít a rozhovoru Ostravan.cz; doloženi zakladatel Martin Lukáš a původní spoluhráči.
+- Založen profil **Buřinky II** (Ostrava, od 1987; původně Knedlík vzor 58) podle oficiální historie kapely. První koncert v Žaláku a přejmenování doloženy; sestava uvedena podle kapely.
+- Hloubka sítě: hrana 1 HNF–derniéra; hrana 2 event–Masomlejn / Buřinky II / Žalák. Nové kapely jsou připravené pro rozpracování hran 3–5.
+- Otevřeno: koncertní archivy Masomlejnu a Buřinek II, další akce v Žaláku a návazné CZ/SK kapely. Produkční import zakázán.
