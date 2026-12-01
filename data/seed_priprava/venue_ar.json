@@ -174,5 +174,124 @@
     ],
     "verification_level": "venue_archive_and_regional_tourism_directory",
     "notes": "Jde o areál v Letohradu-Kunčicích; neslučovat s fotbalovým hřištěm TJ Sokol v Kunčicích pod Ondřejníkem."
+  },
+  {
+    "type": "venue",
+    "key": "venue-mostarna-ujezd-u-chanovic",
+    "name": "Areál Moštárny",
+    "name_normalized": "arealmostarny",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Újezd u Chanovic",
+    "address": "Újezd u Chanovic, Česko",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Areál Moštárny v Újezdě u Chanovic, kde se 16. 7. 2022 konal Cidre Punk Fest vol. 5. Přesná uliční adresa není doložena.",
+    "operator": null,
+    "venue_type": "open_air_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-cidre-punkfest-2022-report",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-cidre-punkfest-2022-poster",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_contemporary_poster",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-koupaliste-hukvaldy-rockbikefest",
+    "name": "Areál koupaliště Hukvaldy – Hospůdka na Koupališti",
+    "name_normalized": "arealkoupalistehukvaldyhospudkanakoupalisti",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Hukvaldy",
+    "address": "Dolní Sklenov, 739 46 Hukvaldy, Česko",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Areál koupaliště v Hukvaldech včetně Hospůdky na Koupališti; místo konání Rock Bike Festu 23. 7. 2022.",
+    "operator": null,
+    "venue_type": "open_air_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-rockbikefest-2022-summary",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-rockbikefest-2022-timetable",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-rockbikefest-hukvaldy-venue",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_organizer_report_and_venue_profile",
+    "notes": null
   }
 ]
