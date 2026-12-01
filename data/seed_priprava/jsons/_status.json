@@ -2,11 +2,11 @@
   "updated_at": "2026-12-01",
   "state": "in_progress",
   "active_root": "band-oi-oi-hubert-machane-cz",
-  "active_task": "OI-OI-HUBERT-MACHANE-1985-1986",
+  "active_task": "HUBERT-MACHANE-1990-1992",
   "max_depth": 10,
-  "current_depth": 5,
-  "last_completed_unit": "Doplněn koncert Oi Oi Hubert Macháně jako neoficiální předkapely Mopedu na jaře 1985 v libereckém klubu SSM Plamen a derniéra na libereckých kolejích na podzim 1986. Přidán profil Moped, historické venue Plamen, dvě nové události a čtyři položky diskografie; další nedatované koncerty zůstaly pouze v poznámkách.",
-  "next_step": "Dohledat konkrétní data a místa dvou libereckých a jednoho přeloučského koncertu v létě 1985; ověřit, zda živá nahrávka Oi! Oi! Hubert Macháně – A 64 – FPB představuje samostatnou akci s A 64 a FPB; pokračovat přes Oi Oi Hooligans a obnovenou sestavu Hubert Macháně 1989–1992.",
+  "current_depth": 6,
+  "last_completed_unit": "Doplněny tři koncerty obnoveného Huberta Macháně: jaro 1990 s Krysou v menze VŠ Liberec, zima 1990 s Třemi sestrami v Pivovarské restauraci Vratislavice a poslední koncert v červnu 1992 v hospodě Růžový palouček. Založeny profily Krysa, Tři sestry a Oi Oi Hooligans a dvě historická venue.",
+  "next_step": "Prohloubit větev Oi Oi Hooligans a Tři sestry, ověřit koncerty a sestavy 1989–1992, identifikovat Růžový palouček a historickou Pivovarskou restauraci. Následně prověřit koncertní záznamy Krysy a její vazby na německý underground.",
   "production_import": false,
   "active_roots": [
     "band-bon-pari-cz",
@@ -26,7 +26,9 @@
     "band-koroze-cz",
     "band-mnaga-a-zdorp-cz",
     "band-smrt-mladeho-sebevraha-cz",
-    "band-oi-oi-hubert-machane-cz"
+    "band-oi-oi-hubert-machane-cz",
+    "band-tri-sestry-cz",
+    "band-oi-oi-hooligans-cz"
   ],
   "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny. Nově zapsán nedatovaný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba; rok a přesná identita venue zůstávají neznámé. Masomlejn (band-masomlejn-cz) byl objeven přes personální vazby Radegastu a přidán mezi aktivní kořeny; vlastní desetih raná větev bude následovat po dokončení Radegastu. ČT Bigbít nově doložil městské koncerty Radegastu v letech 1985 a 1987; M-klub ve Valmezu je evidován jako samostatné historické venue, nikoli jako neověřené místo koncertu."
 }
