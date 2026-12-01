@@ -125,7 +125,7 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 | Další konkrétní krok | Pokračovat od hloubky 4 přes koncertní archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System; souběžně rozšířit E!E a S.A.S. |
 | Omezení | Lucky Pery má rozpor v adrese; VYVRHELLS V PARLÁČI nemá nezávislé potvrzení odehrání. Nevybírat svévolně jednu adresu ani stav akce. |
 
-### Právě prohledávám
+### Tehdy prohledávaná větev
 
 - **Aktivní větev:** koncertní historie S.A.S., T.B.N., E!E a Stamp Out System; nově nalezené prioritní kapely se zařazují do fronty.
 - **Poslední dokončené eventy:** 20. 2. S.A.S. + T.B.N. ve Stříbře; 21. 3. Bulač, Drtimosaz, S.A.S. a T.B.N. v Plzni-Božkově; 29. 8. Den horníků na Lazarce; 12. 9. VYVRHELLS V PARLÁČI; 6. 2. a 13. 2. E!E + Vision Days.
@@ -1079,7 +1079,7 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 ## Aqva Silentia – diskografie (2026-12-01)
 
 - Kapela již existovala jako `band-aqva-silentia` v `band_hr.json`; duplicitní profil nebyl vytvořen.
-- Vytvořen `data/seed_priprava/discography_aqva-silentia.json` s pěti položkami: 1997 `Po nás potopa` MC; 1998 `Úděl Kassandry` MC; 1999 `Úděl Kassandry` CD (reedice); 2003 `Doba zrcadlová` CD; 2006 `Otočte mapy` CD.
+- Vytvořen `data/seed_priprava/pole `discography` přímo v profilu kapely` s pěti položkami: 1997 `Po nás potopa` MC; 1998 `Úděl Kassandry` MC; 1999 `Úděl Kassandry` CD (reedice); 2003 `Doba zrcadlová` CD; 2006 `Otočte mapy` CD.
 - 1999 CD vydání je doloženo textem kapely jako CD-ROM v roce následujícím po MC vydání z roku 1998. Remaster v roce 2003 nebyl bez důkazu nového vydání zapsán jako samostatná reedice.
 - Přidány zdroje `source-aqva-punkcz-discography`, `source-aqva-metalopolis-doba-zrcadlova` a `source-aqva-fobia-otocte-mapy`; profil kapely je propojen s těmito zdroji. `_index.json` obsahuje mapování diskografie.
 - Změněné soubory: `band_hr.json`, `source_hr.json`, `_index.json`, `_status.json`, `research/artist-network/README.md`, `docs/research-progress.md` a nový polem `discography` přímo v profilu kapely.
