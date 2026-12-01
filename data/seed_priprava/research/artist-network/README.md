@@ -461,3 +461,9 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Doplněny minimální profily Ty Syčáci, Queens of Everything, frankie & the deadbeats, Stone Leek, Reflections of Karma a DiscoBalls. Queens of Everything je ověřena jako pražská punk-rock'n'rollová kapela a dostává vlastní prioritní větev; ostatní zůstávají unclassified, dokud nebude ověřena jejich identita/žánr.
 - Skutečné odehrání festivalu ani jednotlivých setů není doloženo post-event zdrojem; event_status zůstává unknown a účasti announced. Všechny nové entity pending. Produkční import neproveden.
 - Další větve: koncertní archiv Bloody Mary a Queens of Everything; otevřen úkol pro post-event potvrzení Kunčického Kraválu.
+
+
+## Čertůf punk – další doložené koncertní stopy 2022 (otevřeno)
+
+- V archivech byly nalezeny dva další kandidátní festivalové výskyty mimo dosud zpracované záznamy: **Punk Fest XV** (1.–2. 7. 2022, areál pod Chlístovskou skálou; zveřejněný program uvádí Čertůf punk 1. 7. ve 21:00) a **Fest Pod Parou 2022** (28.–30. 7. 2022, Na Bojišti, Trutnov; oficiální pořadatel potvrzuje zařazení Čertůf punk do line-upu).
+- Tyto dva kandidáty zatím nepřidávám do event seedu: je třeba nejprve projít finální harmonogram, úplný program, konkrétní fyzická místa a ověřit, zda nejde o již existující eventy pod jiným názvem. Otevřen úkol `expand-certuf-punk-2022-festival-appearances`.
