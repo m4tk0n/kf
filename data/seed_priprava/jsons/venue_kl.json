@@ -103,5 +103,55 @@
       }
     ],
     "notes": "Přesná historická adresa a současná identita objektu nejsou v použitých zdrojích doloženy."
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-ladvi-praha",
+    "name": "Klub Ládví",
+    "name_normalized": "klub ladvi",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Klubový prostor v Praze 8, ve kterém se v roce 1992 konal koncert Huberta Macháně, Tří sester a Krucipüsku. Přesná historická adresa a současná identita prostoru nejsou zatím ověřeny.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_event_listing",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-krucipusk-pribeh-heavy-metalu",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-tul-liberec-vetes-krucipusk-interview",
+        "role": "academic_oral_history",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "notes": "Není doplňována adresa dnešního kulturního domu Ládví bez potvrzení, že jde o totožný historický prostor."
   }
 ]
