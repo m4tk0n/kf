@@ -30,13 +30,19 @@
         "entity_key": "event-kmochova-paralyza-verovany-1989",
         "entity_type": "event",
         "field_name": "city",
-        "evidence": "Zdroj uvádí vystoupení na festivalu ve Věrovanech na jaře 1989."
+        "evidence": "Zdroj uvádí vystoupení Kmochovy paralýzy na festivalu ve Věrovanech na jaře 1989."
       },
       {
-        "entity_key": "event-kmochova-paralyza-mosty-1989",
+        "entity_key": "event-kmochova-paralyza-mosty-unknown",
         "entity_type": "event",
         "field_name": "city",
-        "evidence": "Zdroj uvádí koncert v hospodě v Mostech u Českého Těšína, který rozehnala Veřejná bezpečnost."
+        "evidence": "Zdroj uvádí koncert Kmochovy paralýzy v hospodě v Mostech u Českého Těšína, který rozehnala Veřejná bezpečnost; datum a rok nejsou uvedeny."
+      },
+      {
+        "entity_key": "event-kmochova-paralyza-tovacov-1989-04",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "ProjektPunk eviduje nahrávku Live Tovačov s datováním 1989, 4. (duben)."
       }
     ]
   },
@@ -60,6 +66,12 @@
         "entity_type": "band",
         "field_name": "discography",
         "evidence": "ProjektPunk eviduje koncertní nahrávku Live Tovačov (1989, 4.)."
+      },
+      {
+        "entity_key": "event-kmochova-paralyza-tovacov-1989-04",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Záznam Live Tovačov je veden jako koncert Kmochovy paralýzy."
       }
     ]
   }
