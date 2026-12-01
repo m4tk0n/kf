@@ -595,7 +595,7 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 ## Změna rozsahu rekurze – 5 hran od každé hledané kapely (2026-12-01)
 
 - Uživatel upřesnil, že limit **5 hran platí samostatně od každé kapely, která je předmětem výzkumu**.
-- Každá nově objevená CZ/SK prioritní kapela zařazená do fronty dostává vlastní výchozí bod a vlastní pětih raný limit. Hloubka se neodečítá od vzdálenosti původního kořene HNF.
-- Tím se ruší dosavadní interpretace jediné globální hloubky sítě jako společného limitu. Hodnota `current_depth` u HNF nadále popisuje pouze větev od kořene HNF; nesmí blokovat samostatné pětih rané větve dalších kapel.
+- Každá nově objevená CZ/SK prioritní kapela zařazená do fronty dostává vlastní výchozí bod a vlastní limit pěti hran. Hloubka se neodečítá od vzdálenosti původního kořene HNF.
+- Tím se ruší dosavadní interpretace jediné globální hloubky sítě jako společného limitu. Hodnota `current_depth` u HNF nadále popisuje pouze větev od kořene HNF; nesmí blokovat samostatné větve s limitem pěti hran dalších kapel.
 - U každé větve se sledují doložené vazby, celý line-up, místa, festivaly a související akce. Již existující záznamy se doplňují bez opakování a bez duplicit.
 - Zahraniční kapely evidované jen jako účinkující nedostávají vlastní výzkumnou větev. Produkční import zůstává zakázán.
