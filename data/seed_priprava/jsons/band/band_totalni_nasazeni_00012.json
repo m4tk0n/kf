@@ -5,148 +5,354 @@
   "name": "Totální nasazení",
   "city": "Slaný",
   "country": "CZ",
+  "formed": "1990",
+  "classification": "priority_cz_sk_punk",
   "genres": [
     "punk rock",
     "punk metal"
   ],
+  "website": "https://totaci.cz/",
+  "facebook_url": null,
+  "bandzone_url": "https://bandzone.cz/totaci",
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "phone": "+420 603 528 373",
+  "email": "swabians@volny.cz",
+  "logo_url": null,
+  "aliases": [],
   "urls": [
     {
       "type": "official",
       "url": "https://totaci.cz/"
+    },
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/totaci"
+    }
+  ],
+  "members": [
+    {
+      "name": "Svatopluk „Sváťa“ Šváb",
+      "instrument": "baskytara, zpěv",
+      "period": "1990–",
+      "status": "current"
+    },
+    {
+      "name": "Pavel „P. P. Cvok“ Pešata",
+      "instrument": "kytara, zpěv",
+      "period": "1992–2013; 2018–",
+      "status": "current"
+    },
+    {
+      "name": "Martin Semrád",
+      "instrument": "bicí",
+      "period": "2025–",
+      "status": "current"
+    },
+    {
+      "name": "Martin Janda",
+      "instrument": "kytara, zpěv",
+      "period": "1990–1992",
+      "status": "former"
+    },
+    {
+      "name": "Pavel „Pípa“ Pospíšil",
+      "instrument": "bicí",
+      "period": "1990–2008",
+      "status": "former"
+    },
+    {
+      "name": "Jan Orthober",
+      "instrument": "kytara",
+      "period": "1992–1994",
+      "status": "former"
+    },
+    {
+      "name": "Michel Coolman",
+      "instrument": "kytara",
+      "period": "2003–2004",
+      "status": "former"
+    },
+    {
+      "name": "Jan „Šukec“ Šulgan",
+      "instrument": "kytara, zpěv",
+      "period": "2005–2008",
+      "status": "former"
+    },
+    {
+      "name": "Karel „Karloss“ Máša",
+      "instrument": "kytara, zpěv",
+      "period": "2014–2022",
+      "status": "former"
+    },
+    {
+      "name": "Petr „Franky“ Žák",
+      "instrument": "bicí",
+      "period": "2008–2024",
+      "status": "former"
     }
   ],
   "description": {
-    "period": "1990-",
-    "text": "Punkrocková kapela ze Slaného, která vznikla koncem roku 1990 z punk-metalové skupiny Dehöt. Původní trojici tvořili Martin Janda, Svatopluk „Sváťa“ Šváb a Pavel „Pípa“ Pospíšil. Aktuální sestava podle oficiálního webu: Svatopluk „Sváťa“ Šváb (baskytara, zpěv), Pavel „P. P. Cvok“ Pešata (kytara, zpěv) a Martin Semrád (bicí)."
+    "period": "1990–",
+    "text": "Punkrocková kapela ze Slaného, založená na přelomu listopadu a prosince 1990. Vznikla z punk-metalové skupiny Dehöt, která se rozpadla po odchodu zpěváka Viktora; pokračující trojici tvořili Martin Janda (kytara, zpěv), Svatopluk „Sváťa“ Šváb (baskytara, zpěv) a Pavel „Pípa“ Pospíšil (bicí). Kořeny předcházející kapely sahají k pokusům Sváti a Pípy o založení skupiny kolem roku 1987 a k prvnímu hraní Sváti ve Smrtícím dechu v roce 1988; nejde však ještě o vznik Totálního nasazení. Současnou sestavu tvoří Sváťa (baskytara, zpěv), P. P. Cvok (kytara, zpěv) a Martin Semrád (bicí). Kapela sama se označuje jako punkrocková; její tvorba kombinuje punkrock s různorodými hudebními vlivy."
   },
   "discography": [
     {
       "year": 1991,
       "title": "Wiktorovy ostatky",
-      "type": "single"
+      "format": "MC",
+      "reissue": false
     },
     {
       "year": 1992,
       "title": "Dneska má svátek Marie",
-      "type": "studio_album"
+      "format": "MC",
+      "reissue": false
     },
     {
       "year": 1993,
       "title": "Bätmäni",
-      "type": "studio_album"
+      "format": "MC",
+      "reissue": false
     },
     {
       "year": 1994,
       "title": "Totální nasazení 1994",
-      "type": "studio_album"
+      "format": "MC",
+      "reissue": false
     },
     {
       "year": 1996,
       "title": "Stínohry",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 1997,
       "title": "Pocta době",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 1998,
       "title": "..souhlasíš se vším?",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 1999,
       "title": "Živáky",
-      "type": "live_album"
+      "format": "MC",
+      "reissue": false
+    },
+    {
+      "year": 2000,
+      "title": "Spreyopithecus chaluhensis",
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2002,
       "title": "Crabalaganja",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2003,
       "title": "Delta Force – Živák z Delty",
-      "type": "live_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2005,
       "title": "Když mrvy na šichtu táhnou",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2006,
       "title": "Tak mi to PUČ!",
-      "type": "live_album"
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2006,
+      "title": "Živáky",
+      "format": "CD",
+      "reissue": true
     },
     {
       "year": 2007,
       "title": "Krokodýl Ghandee",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2009,
       "title": "Charóne, ty si nás převez...",
-      "type": "live_album"
+      "format": "DVD",
+      "reissue": false
     },
     {
       "year": 2010,
-      "title": "Best of 1990–2010",
-      "type": "compilation"
+      "title": "Best on 1990–2010",
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2011,
       "title": "Crazy Story",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Unplugged unpunked live Divadlo Slaný 2010",
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2013,
       "title": "Oceloví ptáci",
-      "type": "studio_album"
-    },
-    {
-      "year": 2015,
-      "title": "Černobílý svět",
-      "type": "studio_album"
-    },
-    {
-      "year": 2023,
-      "title": "Totální nasazení v Lucerně",
-      "type": "live_album"
-    },
-    {
-      "year": 2026,
-      "title": "Gerontosaurus senilis",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
     },
     {
       "year": 2014,
       "title": "Zbytečnákapela.cz",
-      "type": "studio_album"
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "25 let Černobílý svět",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "Live Rock Café 2015",
+      "format": "DVD",
+      "reissue": false
     },
     {
       "year": 2019,
-      "title": "Kazoo or Die!",
-      "type": "studio_album"
+      "title": "Kazoo or die!",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2023,
+      "title": "Totální nasazení v Lucerně",
+      "format": "CD/DVD",
+      "reissue": false
+    },
+    {
+      "year": 2026,
+      "title": "Gerontosaurus senilis",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Stínohry",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2017,
+      "title": "25 let Černobílý svět",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2018,
+      "title": "Zbytečnákapela.cz",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2019,
+      "title": "Crabalaganja",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2019,
+      "title": "Kazoo or die!",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2021,
+      "title": "Spreyopithecus chaluhensis",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2021,
+      "title": "Krokodýl Ghandee",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2023,
+      "title": "Totální nasazení v Lucerně",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2024,
+      "title": "Crazy Story",
+      "format": "LP",
+      "reissue": true
+    },
+    {
+      "year": 2026,
+      "title": "Gerontosaurus senilis",
+      "format": "LP",
+      "reissue": true
     }
   ],
   "sources": [
     {
       "url": "https://totaci.cz/kapela",
-      "note": "Oficiální historie kapely, původ ze Slaného, vznik a současná sestava."
+      "note": "Oficiální historie kapely: vznik na přelomu listopadu a prosince 1990, původ z Dehöt, vývoj sestav, současní a bývalí členové a historie činnosti."
     },
     {
       "url": "https://totaci.cz/diskografie",
-      "note": "Oficiální diskografie včetně vydání Gerontosaurus senilis (2026) a živých alb."
+      "note": "Oficiální diskografie: dema, řadová a živá alba, kompilace, formáty a doložené reedice včetně Gerontosaurus senilis (2026)."
     },
     {
-      "url": "https://czechmusic.net/band.php?id=1094-Totalni-nasazeni&lang=CZ",
-      "note": "Historie od roku 1990 a doplňující diskografie."
+      "url": "https://totaci.cz/",
+      "note": "Oficiální web: aktuální novinky a kontakty kapely a managementu; stav ověřen 1. 12. 2026."
     },
     {
       "url": "https://bandzone.cz/totaci",
-      "note": "Profil Bandzone doplňuje alba Zbytečnákapela.cz (2014) a Kazoo or Die! (2019), vedle Ocelových ptáků."
+      "note": "Profil Bandzone: Slaný, Středočeský kraj, punk-rock, vznik na podzim 1990, více než 1700 odehraných koncertů a profil kapely."
+    },
+    {
+      "url": "https://www.forum24.cz/svata-svab-z-totalniho-nasazeni-ze-punkova-kapela-nemusi-umet-dobre-hrat-je-kolosalni-blbost",
+      "note": "Rozhovor se Sváťou Švábem z 15. 9. 2024: osobní svědectví o hudebních začátcích v roce 1988, vzniku Totálního nasazení na podzim 1990 a žánrovém sebeurčení jako punkrock."
+    },
+    {
+      "url": "https://www.indies.eu/alba/7728/gerontosaurus-senilis/",
+      "note": "Vydavatelský záznam alba Gerontosaurus senilis: datum vydání 17. 4. 2026, sestava při nahrávání, dvanáct skladeb a informace o změně bubeníka v roce 2025."
+    },
+    {
+      "url": "https://czechmusic.net/band.php?id=1094-Totalni-nasazeni&lang=CZ",
+      "note": "CzechMusic Database: historie, personální vývoj a doplňující diskografie."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5465&tot0=185",
+      "note": "Punk.cz: nezávislý profil kapely, vznik 1990, město Slaný a starší sestava."
     }
+  ],
+  "notes": [
+    "Oficiální web uvádí založení na přelomu listopadu a prosince 1990; jiné zdroje zjednodušeně uvádějí podzim 1990. Pole formed proto zachycuje pouze rok 1990.",
+    "Oficiální historie uvádí první etapu kapely Dehöt a předchozí pokusy o hraní, ale první veřejný koncert Totálního nasazení není v použitých zdrojích jednoznačně datován.",
+    "Na oficiálním webu je uvedeno LP vydání Když mrvy na šichtu táhnou v roce 2027; protože jde k 1. 12. 2026 o budoucí vydání, není zatím zařazeno mezi uskutečněná vydání."
   ]
 }
