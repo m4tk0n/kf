@@ -1,0 +1,83 @@
+[
+  {
+    "type": "event",
+    "key": "event-do-rady-huhac-chomutov-2026-12-11",
+    "name": "Tradiční punkrock koncert v Huháči",
+    "name_normalized": "tradicni punkrock koncert v huhaci",
+    "event_type": "concert",
+    "date_from": "2026-12-11",
+    "date_to": "2026-12-11",
+    "year": 2026,
+    "time_start": null,
+    "time_end": null,
+    "city": "Chomutov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-huhac-chomutov",
+    "address": "28. října 1068/13",
+    "postal_code": null,
+    "description": "Předvánoční punkrockový koncert v Huháči s kapelami Do řady!, Legalizace a Station Beggars. Dobový listing uvádí přesné místo a line-up, ale neuvádí čas začátku.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-legalizace-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-station-beggars-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-huhac-2026-vikendo",
+        "role": "upcoming_event_listing",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "scheduled",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_upcoming_event_listing",
+    "checked_at": "2026-12-01",
+    "notes": "Čas začátku není uveden. Jde o budoucí oznámenou akci, nikoli odehraný koncert."
+  }
+]
