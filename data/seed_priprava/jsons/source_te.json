@@ -19,6 +19,12 @@
         "entity_type": "band",
         "field_name": "name",
         "evidence": "Rozhovor s Karlem Boušou: Novodur vznikl přibližně v roce 1984; původní sestava, zákaz v roce 1985, výměna kytaristů a dočasné přejmenování na Armavir."
+      },
+      {
+        "entity_key": "band-novodur-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Rozhovor s Karlem Boušou popisuje Novodur, jeho vznik, původní sestavu a přechod k Telexu."
       }
     ],
     "notes": ""
@@ -43,6 +49,12 @@
         "entity_type": "band",
         "field_name": "name",
         "evidence": "Profil uvádí strakonickou punkovou kapelu, aktivitu 1984–2005, Novodur a přejmenování na Telex v roce 1986, členy a diskografii."
+      },
+      {
+        "entity_key": "band-novodur-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Profil popisuje Novodur jako původní název strakonické kapely a její přejmenování."
       }
     ],
     "notes": ""
@@ -87,10 +99,10 @@
     "reliability": "high",
     "links": [
       {
-        "entity_key": "band-telex-cz",
+        "entity_key": "band-novodur-cz",
         "entity_type": "band",
         "field_name": "name",
-        "evidence": "Text dokládá plánovanou zábavu Novoduru ve Volenicích 15. 3. 1986 a dodatečný zákaz 2,5 hodiny před začátkem."
+        "evidence": "Dobový text dokládá plánovanou zábavu Novoduru ve Volenicích 15. 3. 1986 a její zákaz."
       },
       {
         "entity_key": "event-novodur-volenice-1986-03-15-cancelled",
@@ -370,5 +382,71 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "type": "source",
+    "key": "source-novodur-ujep-thesis",
+    "url": "https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430#page=56",
+    "url_hash": null,
+    "domain": "ujep.cz",
+    "title": "Radek Rákos: Historie punkerství a skinheadství v Československu – diplomová práce",
+    "source_type": "academic_thesis",
+    "published_at": "2017",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Práce uvádí Novodur jako jihočeskou punkovou kapelu od roku 1984, zásah při vystoupení ve Volenicích roku 1986, zákaz a následný návrat pod názvem Armavir přibližně o dva roky později; poté vznik Telexu.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-novodur-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Strany 55–56 popisují vznik Novoduru, zásah ve Volenicích roku 1986, zákaz, přejmenování na Armavir a následně Telex."
+      },
+      {
+        "entity_key": "band-telex-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Práce popisuje Telex jako další název navazující po Armaviru."
+      },
+      {
+        "entity_key": "event-novodur-volenice-1986-03-15-cancelled",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Práce uvádí zásah při vystoupení Novoduru ve Volenicích roku 1986."
+      }
+    ],
+    "notes": "Akademická práce odkazuje v citaci 164 na E. Svítivého, Punk not dead (1991), s. 129."
+  },
+  {
+    "type": "source",
+    "key": "source-novodur-oef-history",
+    "url": "https://obsceneextreme.cz/cs/bands/detail/id/telex-2019",
+    "url_hash": null,
+    "domain": "obsceneextreme.cz",
+    "title": "TELEX 2019 – historický profil Obscene Extreme",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Historický profil uvádí posloupnost Novodur (1984), Armavir (1986) a následně Telex o několik měsíců později; zmiňuje zákazy činnosti.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-novodur-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil popisuje Novodur jako původní název kapely a posloupnost dalších názvů."
+      },
+      {
+        "entity_key": "band-telex-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil popisuje navazující název Telex po etapě Armavir."
+      }
+    ],
+    "notes": "Časová osa se částečně rozchází s rozhovorem Karla Bouši a akademickou prací."
   }
 ]
