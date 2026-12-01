@@ -5287,5 +5287,40 @@
         "evidence": "Druhý budoucí koncertní listing pro 12. 12. 2026 uvádí Do řady! v Teplicích, v konfliktu s listingem pro Plzeň."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-huhac-2026-vikendo",
+    "url": "https://vikendo.cz/events/tradicni-punkrock-koncert-v-huhaci",
+    "url_hash": null,
+    "domain": "vikendo.cz",
+    "title": "Tradiční punkrock koncert v Huháči – Vikendo",
+    "source_type": "upcoming_event_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Vikendo uvádí 11. 12. 2026 v Huháči, 28. října 1068/13, Chomutov, koncert Do řady!, Legalizace a Station Beggars. Přesný čas začátku není uveden.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-huhac-chomutov-2026-12-11",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Listing uvádí pátek 11. 12. 2026."
+      },
+      {
+        "entity_key": "event-do-rady-huhac-chomutov-2026-12-11",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Listing uvádí Huháč, 28. října 1068/13, Chomutov."
+      },
+      {
+        "entity_key": "event-do-rady-huhac-chomutov-2026-12-11",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Listing uvádí kompletní line-up Do řady!, Legalizace a Station Beggars."
+      }
+    ]
   }
 ]
