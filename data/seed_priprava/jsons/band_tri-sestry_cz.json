@@ -32,7 +32,8 @@
     "discography": [],
     "event_ids": [
       "event-hubert-machane-tri-sestry-vratislavice-1990-winter",
-      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992"
+      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
+      "event-hubert-machane-prusovy-kavarenske-vanoce-2003"
     ],
     "sources": [
       {
@@ -55,6 +56,13 @@
       {
         "source_key": "source-tul-liberec-vetes-krucipusk-interview",
         "role": "academic_oral_history",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "retrospective_band_history",
         "supports": [
           "event_ids"
         ]
