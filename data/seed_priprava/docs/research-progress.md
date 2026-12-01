@@ -978,3 +978,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidán venue `venue-lidovy-dum-musilka-brno`, Lidový dům Musilka, Musilova 2, Brno-Husovice. Oficiální KS Omega rozlišuje Lidový dům Musilka na Musilova 2 od svého sídla na Musilova 2a; zapsána je adresa kulturního domu.
 - Po dávce: **274 kapel, 140 akcí, 120 míst, 349 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.ksomega.cz/pronajmy-a-vylepy/prostory/1 .
+
+
+## Hrdinové nové fronty – premiéry programů a festival Бджола-88 (2026-12-01)
+
+- **Duben 1986 – koncertní premiéra Války:** ČT Bigbít uvádí, že HNF představili program Válka živě poprvé v dubnu 1986. Přidán event `event-hnf-valka-live-premiere-1986-04-unknown`; den, město a venue zůstávají neznámé.
+- **Březen 1987 – premiéra Obyčejných hrdinů:** Punk Schrott a ČT Bigbít uvádějí březen 1987; Punk Schrott dodává publikum cca 250 osob v sále pro 100. Přidán event `event-hnf-obycejni-hrdinove-premiere-1987-03-unknown`; přesný den a venue zůstávají neznámé.
+- **1988 – Бджола-88 / Vítr přeměn, Dněpropetrovsk:** Pavel Štěpán v Paměti národa potvrzuje dvě vystoupení HNF na festivalu Vítr přeměn v Dněpropetrovsku. Organizátor Valerij Ljubčenko v ZN.ua identifikuje svůj druhý mezinárodní festival Бджола-88 jako akci se stejným druhým názvem Ветер перемен. Přidán event `event-hnf-bdzola-88-dnepropetrovsk-unknown`; datum, fyzické místo a úplný line-up nejsou doloženy.
+- **Henčov 1985 – upřesnění programu:** ČT profil Závodničky 5 potvrzuje její koncertní premiéru na henčovské akci v roce 1985 a další vystoupení ve Zborné a Pístově. Přidán profil `band-zavodnicka-5` a confirmed vazba na Henčov. Podle svědectví Pavla Štěpána byl Sidol na akci pozván, ale Bedřich Musil nemohl dorazit; Petr Štěpán jej pro tento večer zastoupil v sestavě Vylízaný palice. Sidol je proto v line-upu pouze announced, nikoli confirmed. Doplněna sestava Sidolu: Pavel Štěpán, Leoš Kostelecký, Bedřich Musil.
+- Svědectví Paměti národa dále potvrzuje, že HNF pořádali koncerty ve Zborné, Pístově a Jíříně a zvali Závodničku 5, Partu Brusiče Karhana a Frantu Mast. Konkrétní data a line-upy nejsou uvedeny; otevřeny samostatné úlohy pro Pístov a Jířín.
+- Po dávce: **275 kapel, 143 akcí, 120 míst, 352 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.punk.cz/index.asp?menu=3&record=10272 ; https://www.memoryofnations.eu/en/stepan-pavel-20260719-0 ; https://zn.ua/ART/otkroveniya_v_stile_rok_ispoved.html ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3978-zavodnicka-5/ .
