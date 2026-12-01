@@ -429,12 +429,12 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
 - Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu, source a relation. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
-- Po každé malé ucelené jednotce práce ulož společně změněné JSON soubory, `index.json` a aktualizovaný checkpoint do GitHubu. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
-- Před pokračováním ověř, že commit existuje a že `index.json` odkazuje na správné soubory.
+- Po každé malé ucelené jednotce práce ulož společně změněné JSON soubory, `_index.json` a aktualizovaný checkpoint do GitHubu. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
+- Před pokračováním ověř, že commit existuje a že `_index.json` odkazuje na správné soubory.
 - Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
 - Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
 - Historii checkpointů nemaž; přidávej nové záznamy. Aktuální stav úlohy lze aktualizovat, ale starší výsledky a důkazy se zachovávají.
-- Při obnovení nejprve načti `research-progress.md`, `index.json` a soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
+- Při obnovení nejprve načti `research-progress.md`, `_index.json` a soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
 - Pokud dojde ke konfliktu mezi deníkem a uloženými JSON daty, za pravdivý považuj katalog a oprav checkpoint. Nevymýšlej chybějící obsah.
 - Nesmí zůstat větší neulošená dávka výsledků. Poslední potvrzený GitHub commit musí vždy obsahovat vše potřebné k obnovení práce.
 
@@ -491,9 +491,9 @@ Příklad struktury:
 Pravidla:
 
 - `stops` obsahuje pouze ID eventů, nikdy kopie jejich názvů, dat, míst, line-upů ani časů.
-- Každé ID v `stops` musí existovat v `index.json` a odkazovat na záznam typu `event`.
+- Každé ID v `stops` musí existovat v `_index.json` a odkazovat na záznam typu `event`.
 - Pořadí ID v `stops` odpovídá chronologii zastávek podle data eventů.
-- Každé `tour_id` musí být jedinečné a v `index.json` se mapuje na soubor `tour.json`.
+- Každé `tour_id` musí být jedinečné a v `_index.json` se mapuje na soubor `tour.json`.
 - Zastávka zůstává plnohodnotným samostatným eventem, i když je součástí turné.
 - Nevytvářej zpětný odkaz z eventu na turné, pokud pro něj nebude samostatně schválené datové pravidlo.
 - Turné založ pouze tehdy, když společné turné dokládá kapela nebo pořadatel. Podobné názvy koncertů samy o sobě nestačí.
