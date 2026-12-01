@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Horkýže Slíže 2026 – festivalová větev duben až září",
+  "current_batch": "Horkýže Slíže – série Rock in 2026",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 227,
-    "events": 108,
-    "venues": 94,
-    "sources": 290
+    "bands": 230,
+    "events": 122,
+    "venues": 107,
+    "sources": 304
   },
   "completed_paths": [
     {
@@ -1888,7 +1888,7 @@
       "key": "expand-horkyze-slize-depth5",
       "depth": 5,
       "status": "open",
-      "description": "Zpracováno šest festivalových akcí 25.4.–19.9.2026 (čtyři Majálesy, Lážo Plážo Fest a Ogar Fest). Zbývají další festivalová vystoupení z archivu Horkýže Slíže 30.5.–12.9.2026, která nebyla v této dávce detailně zpracována, a doplnění úplných line-upů Rock in sérií."
+      "description": "Zpracováno šest festivalových akcí (čtyři Majálesy, Lážo Plážo, Ogar Fest) a 14 akcí série Rock in 23.5.–22.8.2026. Zbývají další festivalová vystoupení z archivu Horkýže Slíže: BOLKA Fest, Benátská, Frymburské kulturní léto, Hudba na vinicích, Prague Open Air, Brod 1995, Žatecké slavnosti, Banícky jarmok, Pálavské vinobraní a Rock in Olomouc; doplnit celé line-upy a ověřit post-event."
     },
     {
       "key": "expand-polemic-depth5",
@@ -1948,6 +1948,7 @@
     "Dokončen průchod známým koncertním seznamem Slobodná Európa 2026: přidáno dalších 9 akcí 22.8., 30.10., 31.10., 12.11., 13.11., 14.11., 24.12., 26.12. a 27.12. Koľaj 22 je vedena na novém místě Murgašova 19 po požáru a přesunu v roce 2026. V prosinci jsou koncerty zatím budoucí. Přidán profil Garage & Tony Ducháček a šest venue. Všechny event_status unknown; otevřeno ověření skutečného odehrání. Produkční import zakázán.",
     "Prohloubena větev Horkýže Slíže přes Slížovicu 28.8. Přidáno všech 20 zastávek Čarovné tour 9.10.–27.11.2026; dvě pražské noci 3. a 4.11. jsou samostatné koncerty. 17.10. Kolín propojuje Horkýže Slíže a Cocotte Minute. Nově 20 akcí, 18 míst, jeden profil a šest zdrojů. Adresy nových kulturních domů a klubů zůstávají null do ověření. Všechny event_status unknown. Produkční import zakázán.",
     "Doplněno 12 samostatných jarních koncertů Horkýže Slíže z archivu Darkzin: 19.2. Pardubice, 20.2. Šumperk, 21.2. Olomouc, 6.3. Písek, 7.3. Tábor, 12.3. Praha, 13.3. Mariánské Lázně, 14.3. Hořovice, 20.3. Fryšták, 21.3. Studénka, 27.3. Teplice a 28.3. Kadaň. Přidáno 12 akcí, 11 míst a 12 detailních zdrojů. Profil Horkýže Slíže doplněn o vznik 1992, původ Nitra a žánr punk-rock podle jejich Darkzin profilu. Všechny event_status unknown. Produkční import zakázán.",
-    "Prohloubena větev Horkýže Slíže – šest festivalových akcí 25.4.–19.9.2026: Hradecký, Pražský, Brněnský a Ostravský Majáles, Lážo Plážo Fest a Ogar Fest. Přidány kompletní doložené sestavy majálesů (18 účinkujících) a program Lážo Plážo (12 účinkujících s časy) a Ogar Fest (5 účinkujících s časy). U Hradeckého Majálesu není venue doložena v detailu akce, proto zůstává null. U všech event_status unknown a účasti announced. Nové profily performerů bez samostatného ověření jsou unclassified. Produkční import zakázán."
+    "Prohloubena větev Horkýže Slíže – šest festivalových akcí 25.4.–19.9.2026: Hradecký, Pražský, Brněnský a Ostravský Majáles, Lážo Plážo Fest a Ogar Fest. Přidány kompletní doložené sestavy majálesů (18 účinkujících) a program Lážo Plážo (12 účinkujících s časy) a Ogar Fest (5 účinkujících s časy). U Hradeckého Majálesu není venue doložena v detailu akce, proto zůstává null. U všech event_status unknown a účasti announced. Nové profily performerů bez samostatného ověření jsou unclassified. Produkční import zakázán.",
+    "Z archivu Horkýže Slíže doplněno 14 festivalových akcí série Rock in: České Budějovice, Jaroměř, Jihlava, Loket, Ostrava, Moravský Krumlov, Kačina, Pardubice, Protivín, Chomutov, Ústí nad Labem, Slavkov, Rohozec a Konopiště. Z každého detailu převzaty pouze jmenovitě uvedené kapely; text „a další“ znamená neúplný line-up. Přidány tři minimální profily Traktor, Dymytry a Koblížci! a 13 nových míst (Dolní oblast Vítkovice již existovala). Všechny event_status unknown a účasti announced. Produkční import zakázán."
   ]
 }
