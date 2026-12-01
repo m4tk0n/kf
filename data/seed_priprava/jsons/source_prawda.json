@@ -220,5 +220,41 @@
       }
     ],
     "notes": "Dobová tisková zpráva potvrzující změnu programu."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-rock-valnik-2002",
+    "url": "https://old.kultura.slansko.cz/upload/2008/09/rocenka-01-02.pdf",
+    "url_hash": null,
+    "domain": "old.kultura.slansko.cz",
+    "title": "Královské město Slaný v letech 2001–2002 – městská ročenka",
+    "source_type": "municipal_historical_chronicle",
+    "published_at": "2003",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Kalendárium uvádí 31. srpna 2002 třetí ročník festivalu Rock na Valníku v areálu letního kina. Mezi zahraničními kapelami jmenuje polskou legendu Prawda; dále Cizsmaskandur, Cancelled a slovenské Plus minus. Z českých kapel jmenuje Šanov 1, N.V.Ú., Jaksi taksi a Totální nasazení.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-prawda-rock-na-valniku-slany-2002-08-31",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Městská ročenka výslovně uvádí datum 31. srpna a třetí ročník festivalu."
+      },
+      {
+        "entity_key": "event-prawda-rock-na-valniku-slany-2002-08-31",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Ročenka jmenuje Prawdu a sedm dalších účinkujících."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je výslovně uvedena jako jedna ze zahraničních skupin."
+      }
+    ],
+    "notes": "Městská ročenka shrnuje roky 2001–2002; datum akce je uvedeno v kalendáriu roku 2002."
   }
 ]
