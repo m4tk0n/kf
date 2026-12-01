@@ -386,7 +386,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-do-rady-20-let-bilina-2007-09-01"
+      "event-do-rady-20-let-bilina-2007-09-01",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
     ],
     "sources": [
       {
@@ -394,6 +395,13 @@
         "role": "contemporary_festival_lineup",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "festival_lineup",
+        "supports": [
           "event_ids"
         ]
       }
