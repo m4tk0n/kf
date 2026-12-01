@@ -64,86 +64,65 @@ Rozdělení tedy není rozdělení databáze na nezávislé kopie. Je to technic
 
 ### 4.2 Cílová adresářová struktura
 
-Všechny datové JSON soubory se ukládají přímo do jednoho adresáře `data/seed_priprava/`. Nevytvářejí se podadresáře podle typu entity, roku, kapely ani jiného kritéria.
+Všechny aktivní katalogové JSON soubory jsou výhradně v `data/seed_priprava/jsons/`. V tomto adresáři nejsou podadresáře podle typu entity.
 
 ```text
 data/seed_priprava/
 ├── docs/
-│   └── README.md
-├── index.json
-├── status.json
-├── band_the-fialky_cz.json
-├── band_vision-days_cz.json
-├── event_ab.json
-├── event_zp.json
-├── venue_ab.json
-├── venue_zp.json
-├── tour.json
-├── source_ab.json
-└── ...
+│   ├── README.md
+│   ├── research-progress.md
+│   └── seed-id-import.md
+├── example/
+│   ├── README.md
+│   └── *.json.example
+├── jsons/
+│   ├── README.md
+│   ├── band_*.json
+│   ├── event_*.json
+│   ├── venue_*.json
+│   ├── source_*.json
+│   ├── tour.json
+│   ├── _index.json
+│   └── _status.json
+└── research/
+    └── artist-network/
+        └── README.md
 ```
 
-- `docs/README.md` je jediná dokumentace uvnitř `data/seed_priprava/`.
-- `index.json` mapuje každé stabilní ID na typ záznamu a relativní cestu k souboru.
-- `status.json` obsahuje stav přípravy, počty, poslední kontrolu integrity a frontu otevřených úkolů. Není kopií katalogových záznamů.
-- Všechny soubory `band_*.json`, `event_*.json`, `venue_*.json`, `source_*.json` a jediný společný `tour.json` leží přímo v tomto adresáři.
-- Předpona určuje typ záznamu. Soubory kapel se nově pojmenovávají podle normalizovaného názvu a ISO 3166-1 alpha-2 kódu země; ostatní typy se nadále řídí pravidly níže.
-- Každá entita existuje právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
-- Výzkumné větve se vedou přes stejné katalogové záznamy a úkoly v `status.json`; nesmí vznikat paralelní katalog.
+- `jsons/` je jediné místo pro aktivní datové JSON, centrální index a stav.
+- `_index.json` mapuje každé stabilní `key` nebo `tour_id` na typ a přesný soubor v `jsons/`.
+- `_status.json` obsahuje pouze poslední potvrzený checkpoint a kontrolní metadata; není kopií katalogu.
+- `example/` obsahuje pouze vzory s příponou `.json.example`; nejde o aktivní data.
+- Dokumentace a výzkumné deníky zůstávají mimo katalogové JSON.
+- Každá entita existuje v katalogu právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
+- Historické názvy souborů a cesty uvedené ve starších záznamech jsou archivní informace, nikoli aktuální umístění.
 
 ### 4.3 Rozdělení katalogových souborů
 
-Místa, turné a zdroje se ukládají podle prvních dvou písmen normalizovaného názvu entity; kapely používají samostatné pojmenování podle normalizovaného názvu a ISO2 země. **Akce se povinně rozdělují podle kalendářního roku začátku akce**.
+- **Kapely:** `band_<nazev-slug>_<iso2>.json`; slug je malými písmeny, bez diakritiky, mezery a oddělovače se mění na pomlčky a interpunkce se odstraňuje. Při kolizi stejného slugu a ISO2 se přidá `-2`, `-3` před ISO2. Příklad: `band_hrdinove-nove-fronty_cz.json`.
+- **Akce:** `event_<rok>_<prefix>.json`; rok je čtyřmístný rok z `date_from`, prefix jsou první dva znaky normalizovaného názvu. Příklad: `event_2026_pu.json`. Neznámý rok: `event_unknown_<prefix>.json`; po doložení roku se záznam přesune a index aktualizuje.
+- **Místa:** `venue_<abecedni-skupina>.json`; skupina vychází z prvních dvou znaků normalizovaného názvu. Při překročení velikosti souboru se přidává `_2`, `_3`.
+- **Zdroje:** `source_<abecedni-skupina>.json`; stejná abecední konvence a pokračovací suffix.
+- **Turné:** vždy jediný společný soubor `tour.json`; nikdy nevytvářej `tour_<slug>.json`. `stops` obsahuje stabilní klíče samostatných eventů, nikoli kopie údajů zastávek.
 
-- **Kapely:** `band_<nazev>_<iso2>.json`, například `band_the-fialky_cz.json` nebo `band_vision-days_cz.json`. Název se zapisuje jako čitelný slug normalizovaného jména: malá písmena, bez diakritiky, mezery a oddělovače se převedou na pomlčky, odstraní se interpunkce. `iso2` je malé ISO 3166-1 alpha-2 `country_code` kapely. Pokud již existuje soubor se stejným normalizovaným názvem i stejným ISO2, další dostane pořadové rozlišení před kódem země: `band_<nazev>-2_<iso2>.json`, dále `-3`, `-4` atd. Pořadí se přiděluje podle již obsazených názvů souborů; existující soubor se nepřepisuje ani neslučuje automaticky. Stejný název kapely v jiné zemi má jiný ISO2 a tedy samostatný soubor.
-- Akce: `event_<YYYY>_<písmena>.json`, například `event_2004_dp.json`, `event_2008_pu.json`.
-- Místa: `venue_<písmena>.json`.
-- Turné: všechna turné jsou společně v jediném souboru `tour.json`.
-- Zdroje: `source_<písmena>.json`.
-
-U akcí se rok bere z `date_from` a prefix z prvních dvou znaků normalizovaného `name`. Například „Punk Island vol. 7“ → `punkislandvol7` → `event_2008_pu.json`. Pokud název nemá žádný použitelný znak, použije se stabilní ID; pokud `date_from` není známé, použije se zvláštní pracovní soubor `event_unknown_<písmena>.json` a po zjištění roku se záznam přesune. Akce s rozsahem přes dva kalendářní roky patří podle roku `date_from` pouze do jednoho souboru.
-
-Normalizace pro abecední skupiny ostatních typů: převést na malá písmena, odstranit diakritiku, mezery, interpunkci a všechny znaky kromě písmen a číslic; použít první dva zbývající znaky. Pokud zůstane jediný znak, použít jeden znak; pokud nezůstane žádný, použít stabilní ID. Pro kapely platí samostatné pojmenování čitelným slugem uvedené výše.
-
-Příklad pro kapely: „The Fialky“ (CZ) → `the-fialky` → `band_the-fialky_cz.json`; druhý samostatný záznam se stejným normalizovaným názvem v CZ → `band_the-fialky-2_cz.json`. Příklad pro akce: „Punk Island vol. 7“ s `date_from=2008-07-18` → `event_2008_pu.json`.
-
-Každý soubor obsahuje JSON pole objektů stejného typu a skupiny. U akcí musí všechny záznamy sdílet stejný rok `date_from` a stejný dvoupísmenný prefix názvu. Při překročení doporučené velikosti se použije pokračovací soubor, například `event_2008_pu_2.json`; přesné cesty všech ID se aktualizují v indexu.
+Každý datový soubor obsahuje JSON pole objektů jednoho typu. Každý objekt má stabilní jedinečný `key` (u turné `tour_id`). Neznámé hodnoty zůstávají `null`, prázdný řetězec nebo prázdné pole podle typu; nic se neodhaduje.
 
 ### 4.4 Velikost souborů a index
 
-- Cílová velikost jednoho souboru je přibližně **50–100 KB**.
-- **150 KB je maximální doporučená velikost**. Při přiblížení k limitu se založí pokračovací soubor pro stejnou abecední skupinu.
-- Názvy souborů jsou stabilní podle typu a identifikace entity; u kapel se používá normalizovaný název + ISO2 a případný pořadový suffix při kolizi, u ostatních typů platí jejich abecední skupina; nepoužívá se číslování celého katalogu.
-- Existující ID se aktualizuje v souboru určeném jeho aktuální abecední skupinou. Při opravě názvu, která změní skupinu, se záznam přesune do odpovídajícího souboru a současně se aktualizuje index; ID zůstává stejné.
-- Při mazání nebo sloučení duplicit se aktualizují všechny vazby a index.
-- Při přeuspořádání nebo rozdělení souborů se současně přegeneruje `index.json` a provede kontrola všech referencí.
-
-`index.json` mapuje každé stabilní ID na typ a relativní cestu, například:
-
-```json
-{
-  "bands": {
-    "vision-days": "band_vi.json"
-  },
-  "events": {
-    "punk-island-vol-7-2008-dobrohost": "event_2008_pu.json"
-  },
-  "venues": {
-    "melodka-pisarecka-brno": "venue_me.json"
-  }
-}
-```
-
-Ukázka je pouze ilustrativní. Skutečné ID a cesty se zapisují výhradně podle existujících dat. Index se generuje z katalogových souborů; ruční změna indexu bez odpovídající změny dat je zakázaná.
+- Cílová velikost souboru je přibližně **50–100 KB**; při přiblížení k **150 KB** založ pokračovací soubor stejné skupiny.
+- Pokračovací soubory používají suffix `_2`, `_3` atd. Existující soubor se bez důvodu nepřejmenovává.
+- Při přesunu záznamu mezi soubory zůstává jeho `key` stejné a aktualizuje se `_index.json`.
+- `_index.json` se generuje z katalogových souborů; ruční změna bez odpovídající změny dat je zakázaná.
+- Každá cesta v indexu musí být relativní k `jsons/` a musí ukazovat na existující soubor.
 
 ### 4.5 Formát záznamů a vazby
 
-- Každý objekt musí mít stabilní `id`.
+- Každý objekt kapely, akce, místa a zdroje musí mít stabilní `key`; turné používá stabilní `tour_id`.
 - Kapela obsahuje profilové údaje, členy, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Diskografie se neukládá do samostatných souborů.
 - Event obsahuje datum nebo rozsah, město, zemi, stav, venue ID, účinkující, časy vystoupení a zdroje, pokud jsou doložené.
 - Venue obsahuje název, město, stát, adresu, GPS, kontakty a zdroje; neověřené hodnoty zůstávají `null`.
-- Tour obsahuje stabilní `tour_id`, společný `name`, nepovinné `url` a pole `stops` se stabilními ID eventů. Všechna turné jsou v jediném `tour.json`.
-- Source obsahuje URL, typ, datum kontroly, popis toho, co dokládá, a případná omezení.
+- Tour obsahuje stabilní `tour_id`, společný `name`, nepovinné `url` a pole `stops` se stabilními `key` eventů. Všechna turné jsou v jediném `tour.json`.
+- Source obsahuje `url`, typ, datum kontroly a pole `links[]`; každá vazba uvádí `entity_key`, `entity_type`, `field_name` a konkrétní `evidence`.
 - Zpětné vazby (například event IDs u kapely) se udržují konzistentní s primárními vazbami. Po každé dávce se ověří obě strany vztahu.
 - Jeden zdroj může dokládat více záznamů; zdroj se neduplikuje jen kvůli tomu, že je použit u více entit.
 
@@ -153,10 +132,11 @@ Ukázka je pouze ilustrativní. Skutečné ID a cesty se zapisují výhradně po
 2. Ověř, zda záznam již neexistuje pod stejným nebo variantním názvem.
 3. Aktualizuj existující záznam nebo přidej nový do správného abecedního souboru.
 4. Aktualizuj všechny dotčené vazby.
-5. Přegeneruj index a aktualizuj status/checkpoint.
-6. Proveď kontrolu duplicit ID, osiřelých vazeb, chybějících zdrojů a velikosti souborů.
-7. Změny zapisuj do GitHubu po logických dávkách; nikdy nepřepisuj starší obsah bez načtení aktuální verze.
-8. Do produkce se nic neimportuje. SQL pending se připravuje až samostatně z ověřených souborů a pouze pro instalační seed.
+5. Ulož všechny změněné datové JSON soubory a poté přegeneruj `_index.json`.
+6. Ověř jedinečnost ID, všechny reference, zdroje, povinná pole a velikosti souborů. Pokud kontrola selže, `_status.json` neměň.
+7. Až po úspěšné kontrole ulož `_status.json` jako úplně poslední soubor ukládací jednotky. Je to potvrzovací tečka; průběžný deník `research-progress.md` aktualizuj během práce.
+8. Změny zapisuj do GitHubu po malých ověřitelných jednotkách; nikdy nepřepisuj starší obsah bez načtení aktuální verze.
+9. Do produkce se nic neimportuje. SQL pending se připravuje až samostatně z ověřených souborů a pouze pro instalační seed.
 
 ### 4.7 Co do souborů nepatří
 
@@ -176,7 +156,7 @@ Po každé výzkumné dávce zkontrolovat:
 - konzistenci zpětných vazeb;
 - správné stavy `pending`, `announced`, `cancelled` nebo jiný definovaný stav;
 - správné rozlišení festivalových ročníků, dnů a turné;
-- velikost každého souboru a správnost `index.json`;
+- velikost každého souboru a správnost `_index.json`;
 - skutečnost, že se nezměnila produkční databáze ani produkční katalog.
 
 Chybějící venue, lineup nebo čas se nesmí automaticky doplnit odhadem. Kontrola integrity má chybu nebo mezeru nahlásit, nikoli ji maskovat.
@@ -223,19 +203,17 @@ Základní cyklus:
 - Volitelné `logo_url` u kapely a `poster_url` u akce musí odkazovat na ověřené logo/plakát a mít odpovídající zdroj. Fotografie není logo ani plakát.
 - Cena akce má strukturu měny a jednotlivých cenových hladin; zdarma lze uvést jako částku 0 s poznámkou. Neověřená cena se vynechá.
 
-## 9. Aktuální stav po vyčištění JSON
+## 9. Aktuální stav přípravného katalogu
 
-Dne 30. 11. 2026 bylo na žádost uživatele odstraněno všech 115 tehdejších JSON souborů z `data/seed_priprava/`. README dokumentace a historické výzkumné poznámky zůstaly zachovány. Produkční data nebyla změněna.
+Stav ověřený při aktualizaci dokumentace **1. 12. 2026**:
 
-Nový katalog se začal znovu plnit 1. 12. 2026. Aktuálně obsahuje:
-- 1 profil kapely: `band_hrdinove-nove-fronty_cz.json`;
-- diskografii HNF uloženou přímo v profilu kapely (18 doložených vydání);
-- 15 záznamů zdrojů v `source_hn.json`;
-- centrální `index.json` a `status.json`.
+- V `data/seed_priprava/jsons/` je pouze tento soubor `README.md`.
+- V adresáři nejsou žádné aktivní katalogové JSON soubory, `_index.json` ani `_status.json`.
+- Vzory `.json.example` v `example/` nejsou aktivní data a nesmějí být považovány za katalog.
+- Proto nyní nelze pravdivě uvést aktuální počty kapel, akcí, míst, turné ani zdrojů. Starší počty v denících jsou historické checkpointy a nesmějí se vydávat za současný stav.
+- Produkční databáze nebyla změněna a produkční import je zakázán.
 
-Aktuální počty po první obnovené dávce HNF jsou 6 kapel, 3 akce, 1 místo, 0 turné a 30 zdrojů. HNF má 20 položek diskografie přímo ve svém profilu. Zapsán je první oficiální koncert HNF ve Zborné (2. 11. 1985), koncert 10 let punku (4. 10. 1986) a návratový koncert na PUNK PICNIC 15 (6. 8. 2022). U druhé akce jsou čtyři účasti potvrzeny post-event reportem a dvě zůstávají pouze announced podle archivu místa.
-
-Další práce pokračuje koncertní historií HNF 1985–1988 a ověřováním dalších koncertů po návratu. Pět dalších profilů vzniklo kvůli line-upu PUNK PICNIC 15; jejich samostatný výzkum historie a diskografie je otevřený. Nesmí se obnovit starý model kapelních a ročních JSON kopií.
+Před obnovením datového výzkumu je nutné znovu založit aktivní záznamy v `jsons/`, vygenerovat `_index.json`, ověřit všechny vazby a teprve poté vytvořit `_status.json`. Výzkumné poznámky a dřívější důkazy se zachovávají v denících; žádný záznam se nesmí obnovovat odhadem.
 
 ### Historický snapshot před odstraněním
 
@@ -960,14 +938,19 @@ U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `s
 - Centrální katalog: 2 120 akcí, 966 kapel, 724 míst, 991 zdrojů a 22 turné. Nové eventy zůstávají pouze v research archivech.
 - Všechny nové a doplněné záznamy zůstávají pending. Produkce ani SQL seed nebyly změněny.
 
-## 11. Jediná dokumentace a další pokračování
+## 11. Dokumentace a další pokračování
 
-- Jediný README dokument v `data/seed_priprava/` je tento soubor: `data/seed_priprava/README.md`.
-- `data/seed_priprava/research/artist-network/README.md` a `data/seed_priprava/vision-days/README.md` se po bezpečném sloučení odstraní.
-- Závazná obecná metodika `install/seed_research/README.md` zůstává samostatně v instalační části repozitáře; nejde o další README uvnitř datové přípravy.
-- Další výzkum naváže na poslední nedokončené úlohy uvedené v historickém deníku, ale všechny kandidáty znovu deduplikuje a ukládá už pouze do nových katalogových souborů.
-- Před první novou dávkou se musí připravit a ověřit `index.json`, `status.json` a první soubory. Produkční import zůstává zakázán.
+Dokumentace je rozdělena podle účelu:
 
+- `docs/README.md` – pravidla datového modelu, struktury a kontroly.
+- `docs/research-progress.md` – živý checkpoint a chronologický deník výzkumu.
+- `docs/seed-id-import.md` – kontrakt stabilních ID a budoucího importu.
+- `research/artist-network/README.md` – pracovní přehled propojené sítě a navazujících větví.
+- `example/README.md` a `jsons/README.md` – pravidla vzorů a aktivního katalogového adresáře.
+
+Závazná metodika výzkumu je v `install/seed_research/README.md`. Při rozporu platí v tomto pořadí: výslovný aktuální pokyn uživatele, závazná metodika, aktuální katalogové JSON a index, živý checkpoint, historické záznamy.
+
+Další výzkum nesmí opakovat již doložené hledání. Nejprve se porovnají historické deníky a identifikují poslední nedokončené úlohy. Pokud si checkpointy odporují nebo chybí aktivní katalog, rozpor se výslovně vyřeší; nesmí se svévolně vybrat starý počet či větev.
 
 ## Stabilní seed ID a budoucí import
 
@@ -987,7 +970,7 @@ Při každém zápisu se vychází z aktuálního výzkumného SQL schématu v `
 
 Základní SQL pole: `name`, `name_normalized`, `country_code`, `city_id`, `city`, `genre_id`, `genre`, `description`, `website`, `facebook_url`, `bandzone_url`, `confidence`, `status`, `matched_band_id`. Migrace `003_seed_identity_verification.sql` doplňuje ověřovací stav a datum ověření webu, Facebooku a Bandzone.
 
-Každý profil kapely má vždy klíče `facebook_url`, `web_url` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `bandzone_url`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. `web_url` se při mapování převádí na SQL pole `website`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
+Každý profil kapely má vždy klíče `website_url`, `facebook_url`, `phone` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `bandzone_url`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. `website_url` se při mapování převádí na SQL pole `website`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
 
 ### Místo – mapování na `seed_venues`
 
@@ -1003,7 +986,7 @@ Každá akce má vždy klíče `facebook_url`, `web_url`, `email` a `phone`; pok
 
 ### Zdroje a důkazní vazby
 
-Záznam `source` odpovídá `seed_sources`: konkrétní `url`, `url_hash` (při importu), `domain`, `title`, `source_type`, `published_at`, `accessed_at`, `http_status`, `content_hash`, `page_excerpt`, `reliability`. Vazby zdroje na entity a konkrétní pole odpovídají `seed_source_links` (`field_name`, `evidence`). Každý důležitý údaj musí být dohledatelný přes `sources[]` a přesné `supports[]`.
+Záznam `source` odpovídá `seed_sources`: konkrétní `url`, `url_hash` (při importu), `domain`, `title`, `source_type`, `published_at`, `accessed_at`, `http_status`, `content_hash`, `page_excerpt`, `reliability`. Vazby zdroje na entity a konkrétní pole odpovídají `seed_source_links` (`field_name`, `evidence`). Každý důležitý údaj musí být dohledatelný přes `links[]` v záznamu zdroje a přesné `supports[]` u odkazů na zdroj v entitách.
 
 ### Povinná úplnost profilů
 
