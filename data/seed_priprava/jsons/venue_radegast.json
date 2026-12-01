@@ -1,0 +1,128 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-palac-kultury-praha",
+    "name": "Palác kultury – Malý sál",
+    "name_normalized": "palac kultury maly sal",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Malý sál Paláce kultury, ve kterém se 1. 4. 1988 konal program Tvrdé jádro festivalu Rockfest ’88.",
+    "operator": null,
+    "venue_type": "concert_hall",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_listing_only",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-rockfest88-poster",
+        "role": "festival_poster",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přesná historická adresa ani současný stav prostoru nejsou v použitém plakátu uvedeny."
+  },
+  {
+    "type": "venue",
+    "key": "venue-vscht-koleje-pardubice",
+    "name": "Koleje VŠCHT – prostor mezi bloky B a C",
+    "name_normalized": "koleje vscht prostor mezi bloky b a c",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Prostor mezi bloky B a C vysokoškolských kolejí, kde se podle Voknovin konal majáles 1. 5. 1990.",
+    "operator": null,
+    "venue_type": "outdoor_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_listing_only",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-voknoviny-1990",
+        "role": "contemporary_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přesná adresa a identita konkrétního areálu kolejí nebyla nezávisle ověřena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-sokolovna-cechovice-prostejov",
+    "name": "Sokolovna Čechovice",
+    "name_normalized": "sokolovna cechovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Prostějov – Čechovice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Sokolovna v Prostějově-Čechovicích, kterou Voknoviny uvádějí jako místo koncertu s Radegastem a dalšími kapelami v květnovém programu roku 1990.",
+    "operator": null,
+    "venue_type": "sokol_hall",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_listing_only",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-voknoviny-1990",
+        "role": "contemporary_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Adresa a přesné datum akce nejsou z OCR bezpečně určeny."
+  }
+]
