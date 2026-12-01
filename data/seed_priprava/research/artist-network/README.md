@@ -989,3 +989,14 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Hrana 1: Do řady! → jednotlivé eventy. Hrana 2: event → doložené venue a/nebo účinkující. U první pražské akce a Jarocinu zůstává místo nevyřešeno; nedoplňovat odhadem.
 - Stage Diving 89 je potvrzené krátké české turné Do řady! s italskými The Crime Gang Bang, ale zatím nebyly nalezeny spolehlivě ověřené zastávky, data ani místa. Nezakládat domyšlené zastávky.
 - Produkční import zakázán.
+
+
+### Junior klub Na Chmelnici – Do řady! / Stage Diving 89 (dokončeno 1. 12. 2026)
+
+- Oficiální archiv programu Paláce Akropolis dokládá dvě koncertní položky **Majklův strýček + Do řady!** dne 3. 11. 1989 v 17:30 a 20:30 a dvě položky **Do řady! + The Crime Gang Bang** dne 1. 12. 1989 v 17:30 a 20:30. Zapsáno jako čtyři samostatné programové události v `event_1989_dr.json`, protože archiv uvádí dva samostatné časy.
+- Všechny čtyři události jsou propojeny s již existujícím historickým venue `venue-junior-klub-na-chmelnici-praha` (Koněvova 219, Praha 3). Nebyla založena nová kopie místa.
+- The Crime Gang Bang má nový minimální profil `band_the-crime-gang-bang_it.json`; italský původ uvádí ČT Bigbít. Ostatní koncertní historie této kapely se nezkoumá.
+- Koncert 1. 12. 1989 s The Crime Gang Bang je konkrétní doložená zastávka po Punkedenu v rámci krátkého turné **Stage Diving 89**. ČT Bigbít potvrzuje název turné a společné účinkování; archiv Junior klubu dokládá datum, časy, místo a oba účinkující. Další zastávky turné zatím nebyly spolehlivě nalezeny.
+- Archivní program sám o sobě neprokazuje, že se vystoupení skutečně uskutečnila; eventy proto mají `event_status: scheduled` a účastníci `attendance_status: scheduled`.
+- Hrana 1: Do řady! → koncertní událost. Hrana 2: koncertní událost → venue + další účinkující. Limit 2 hran zachován.
+- Produkční import zakázán.
