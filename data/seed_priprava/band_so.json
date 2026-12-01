@@ -1,0 +1,71 @@
+[
+  {
+    "type": "band",
+    "key": "band-soukromey-pozemek",
+    "name": "Soukromey pozemek",
+    "name_normalized": "soukromeypozemek",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Příbram",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "Oi!"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Příbramská punková/Oi! kapela založená v únoru 1999 po rozpadu skupiny Sequence of tenses. V původní sestavě z roku 1999 hráli Jirka, Karel, Pája a Voves; historický profil Punk.cz z roku 2006 uvádí Zdeno, Wojtu, Jirku, Páju a Vazi. Kapela vydala tři DIY alba: Krvavá svoboda... (2004), ...slepé vítězství (2005) a Rouhání (2010).",
+    "website": "http://www.soukromey.cz",
+    "website_domain": "soukromey.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/soukromeypozemek",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "1999",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.99,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-soukromey-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "formed",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-soukromey-punkcz-profile",
+        "role": "band_profile",
+        "supports": [
+          "formed",
+          "city",
+          "genres",
+          "members",
+          "first_concert"
+        ]
+      }
+    ],
+    "notes": "Členové se v průběhu historie měnili; sestavy 1999 a 2006 jsou v popisu rozlišené. Punk.cz uvádí první koncert 15. 4. 1999."
+  }
+]
