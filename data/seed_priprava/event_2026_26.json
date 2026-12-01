@@ -1947,5 +1947,721 @@
     "verification_level": "official_event_program_and_official_post_event_confirmation_and_venue_profile",
     "checked_at": "2026-12-01",
     "notes": "Festival se konal, potvrzuje oficiální poděkování pořadatele. Program má dvě souběžné stage; časy jsou převzaty z oficiálního rozpisu. Stará Puška měla dva sety na United Stage (16:50 a 18:10); v line-upu je vedena jednou s prvním časem a druhý set je uveden zde v poznámce. Individuální odehrání všech kapel není post-event zdrojem potvrzeno, proto participation_status zůstává announced."
+  },
+  {
+    "type": "event",
+    "key": "event-boys-are-back-in-town-2026-01-09-opava",
+    "name": "BOYS ARE BACK IN TOWN",
+    "name_normalized": "boysarebackintown",
+    "event_type": "concert",
+    "date_from": "2026-01-09",
+    "date_to": "2026-01-09",
+    "time_start": "20:00:00",
+    "time_end": "23:55:00",
+    "city": "Opava",
+    "venue_key": "venue-lidovy-dum-opava",
+    "venue": "Lidový dům Opava",
+    "address": "Otická 10, 746 01 Opava",
+    "description": "Proti Směru, Staré Pušky a Degradace. Oficiální web místa uvádí Otická 10; jiné katalogy rozepisují Otická 1711/10.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-01-09",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-boys-are-back-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-stara-puska",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-01-09",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-boys-are-back-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-degradace",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-01-09",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-boys-are-back-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-boys-are-back-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-lidovy-dum-opava-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Proti Směru, Staré Pušky a Degradace. Oficiální web místa uvádí Otická 10; jiné katalogy rozepisují Otická 1711/10.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-punks-and-skins-united-vol-11-2026-01-24-brno",
+    "name": "Punks and skins united vol.11",
+    "name_normalized": "punksandskinsunitedvol11",
+    "event_type": "concert",
+    "date_from": "2026-01-24",
+    "date_to": "2026-01-24",
+    "time_start": "19:00:00",
+    "time_end": "23:55:00",
+    "city": "Brno",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "description": "Čtyři kapely podle Bandzone. Konkrétní klub není uveden a venue_key zůstává null.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-01-24",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-punks-skins-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-01-24",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-punks-skins-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-bratislavske-dievcata",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-01-24",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-punks-skins-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-plesnivy-fazole",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-01-24",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-punks-skins-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-punks-skins-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Čtyři kapely podle Bandzone. Konkrétní klub není uveden a venue_key zůstává null.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-trenchtown-gangsters-party-vol-9-2026-05-08-trencin",
+    "name": "Trenchtown gangsters party vol. 9",
+    "name_normalized": "trenchtowngangsterspartyvol9",
+    "event_type": "festival",
+    "date_from": "2026-05-08",
+    "date_to": "2026-05-08",
+    "time_start": "19:00:00",
+    "time_end": "23:55:00",
+    "city": "Trenčín",
+    "venue_key": "venue-klub-luc-trencin",
+    "venue": "Klub Lúč",
+    "address": "Mierové námestie 17, 911 01 Trenčín",
+    "description": "Pět kapel podle AJdnes; Bandzone uvádí pouze první tři. Začátek 19:00 podle městského kalendáře, Bandzone uvádí 20:00. Klub Lúč je od října 2023 na adrese Mierové námestie 17.",
+    "official_url": "https://www.klubluc.sk/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-trenchtown-bandzone",
+          "source-trenchtown-2026-ajdnes"
+        ]
+      },
+      {
+        "band_key": "band-bratislavske-dievcata",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-trenchtown-bandzone",
+          "source-trenchtown-2026-ajdnes"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-trenchtown-bandzone",
+          "source-trenchtown-2026-ajdnes"
+        ]
+      },
+      {
+        "band_key": "band-dafy-and-the-rafters",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-trenchtown-2026-ajdnes"
+        ]
+      },
+      {
+        "band_key": "band-skampararas",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-trenchtown-2026-ajdnes"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-trenchtown-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-trenchtown-2026-ajdnes",
+        "role": "event_listing",
+        "supports": [
+          "bands",
+          "date_from",
+          "time_start"
+        ]
+      },
+      {
+        "key": "source-klub-luc-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address"
+        ]
+      },
+      {
+        "key": "source-klub-luc-history",
+        "role": "official_venue_history",
+        "supports": [
+          "venue_history"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Pět kapel podle AJdnes; Bandzone uvádí pouze první tři. Začátek 19:00 podle městského kalendáře, Bandzone uvádí 20:00. Klub Lúč je od října 2023 na adrese Mierové námestie 17.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-proti-smeru-stamgasti-nove-korzo-2026-05-16-ruzomberok",
+    "name": "Všetci za jedného, jeden za všetkých",
+    "name_normalized": "vsetcizajednehojedenzavsetkych",
+    "event_type": "concert",
+    "date_from": "2026-05-16",
+    "date_to": "2026-05-16",
+    "time_start": "18:00:00",
+    "time_end": "23:55:00",
+    "city": "Ružomberok",
+    "venue_key": "venue-nove-korzo-ruzomberok",
+    "venue": "Piváreň Nové Korzo",
+    "address": "Panská 1, 034 01 Ružomberok",
+    "description": "Městský kalendář uvádí pět účinkujících a začátek v 18:00; Bandzone uvádí dvě kapely a čas 20:00. Individuální časy setů nejsou doloženy.",
+    "official_url": "https://www.ruzomberok.sk/podujatia/vsetci-za-jedneho-jeden-za-vsetkych/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-bandzone",
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-stamgasti",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-bandzone",
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-ataraxia-ruzomberok",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-godnoise",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "official_city_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Městský kalendář uvádí pět účinkujících a začátek v 18:00; Bandzone uvádí dvě kapely a čas 20:00. Individuální časy setů nejsou doloženy.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-za-koule-punk-fest-2026-06-18-praha",
+    "name": "Za Koule Punk Fest 2026",
+    "name_normalized": "zakoulepunkfest2026",
+    "event_type": "festival",
+    "date_from": "2026-06-18",
+    "date_to": "2026-06-18",
+    "time_start": "15:00:00",
+    "time_end": "23:55:00",
+    "city": "Praha",
+    "venue_key": "venue-modra-vopice-praha",
+    "venue": "Modrá Vopice",
+    "address": "K Žižkovu 381/1, 190 00 Praha 9",
+    "description": "Osm účinkujících a časy podle Kdykám/Vikendo; Proti Směru 23:00. Kdykám označuje akci jako proběhlou, ale bez nezávislého post-event důkazu zůstává event_status unknown.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-kohout-plasi-smrt",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-18",
+        "time_play": "15:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-bez-sance",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-18",
+        "time_play": "16:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-18",
+        "time_play": "17:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-18",
+        "time_play": "18:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-the-fialky",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-18",
+        "time_play": "19:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-za-koule-bandzone",
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-18",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-18",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-18",
+        "time_play": "23:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-za-koule-bandzone",
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-za-koule-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-za-koule-2026-kdykam",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-za-koule-2026-vikendo",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "bands.time_play"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Osm účinkujících a časy podle Kdykám/Vikendo; Proti Směru 23:00. Kdykám označuje akci jako proběhlou, ale bez nezávislého post-event důkazu zůstává event_status unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-sos-fest-xi-2026-06-19-jesenik",
+    "name": "SOS FEST VOL. XI",
+    "name_normalized": "sosfestvolxi",
+    "event_type": "festival",
+    "date_from": "2026-06-19",
+    "date_to": "2026-06-19",
+    "time_start": "20:00:00",
+    "time_end": "23:55:00",
+    "city": "Jeseník",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "description": "Archiv uvádí pouze Proti Směru. Fyzické místo a úplný program nebyly dohledány; venue_key zůstává null.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-19",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-sos-fest-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-sos-fest-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Archiv uvádí pouze Proti Směru. Fyzické místo a úplný program nebyly dohledány; venue_key zůstává null.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-sobepunk-vol-i-2026-08-08-sobeslav",
+    "name": "Soběpunk vol. I",
+    "name_normalized": "sobepunkvoli",
+    "event_type": "festival",
+    "date_from": "2026-08-08",
+    "date_to": "2026-08-08",
+    "time_start": "20:00:00",
+    "time_end": "23:55:00",
+    "city": "Soběslav",
+    "venue_key": "venue-plovarna-sobeslav",
+    "venue": "Plovárna Soběslav",
+    "address": "Na Petříně, 392 01 Soběslav",
+    "description": "Archiv uvádí Proti Směru a Plovárnu Soběslav. Další účinkující ani nezávislý post-event doklad nebyli nalezeni; GPS je orientační bod Plovárny.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-sobepunk-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-sobepunk-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-plovarna-sobeslav-city",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Archiv uvádí Proti Směru a Plovárnu Soběslav. Další účinkující ani nezávislý post-event doklad nebyli nalezeni; GPS je orientační bod Plovárny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
