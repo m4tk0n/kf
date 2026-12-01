@@ -6,7 +6,7 @@
     "name_normalized": "triryrychlostni pepicek",
     "country": "Czechia",
     "country_code": "CZ",
-    "city": null,
+    "city": "Havířov – Valašské Meziříčí – Brno",
     "city_id": null,
     "genres": [
       "alternative"
@@ -14,7 +14,7 @@
     "genre": "alternative",
     "genre_id": null,
     "classification": "unclassified",
-    "description": "Alternativní hudební projekt Jiřího „Bobeše“ Prokše; v prosinci 1982 vystoupil s IQ:60 a Krachem na Létorockách v Žilině.",
+    "description": "Elektronický alternativní projekt tří studentů brněnských vysokých škol, založený na jaře 1982 Petrem „Karkulou“ Randulou (claviset, syntetizér), Jiřím Dvořákem (zpěv, kytara) a Jiřím „Bobešem“ Prokšem (baskytara). Skupina záměrně nepoužívala bicí; první vystoupení absolvovala v srpnu 1982 v Havířově, následovala brněnská Valná Hromada na podzim 1982 a dvě vystoupení v Praze v roce 1983. Po odchodu členů na vojnu na podzim 1983 se projekt rozpadl.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -26,11 +26,14 @@
     "email": null,
     "logo_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1982,
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-iq60-letorocky-zilina-1982-12"
+      "event-triryrychlostni-pepicek-havirov-1982-08",
+      "event-triryrychlostni-pepicek-valna-hromada-1982",
+      "event-triryrychlostni-pepicek-praha-1983-a",
+      "event-triryrychlostni-pepicek-praha-1983-b"
     ],
     "sources": [
       {
@@ -47,6 +50,17 @@
         "supports": [
           "name",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-triryrychlostni-pepicek-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "formed",
+          "city",
+          "members",
+          "description",
+          "event_ids"
         ]
       }
     ],
