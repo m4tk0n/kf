@@ -4,14 +4,16 @@
     "key": "band-radegast",
     "name": "Radegast",
     "name_normalized": "radegast",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Havířov",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "hardcore punk"
+    ],
+    "genre": "hardcore punk",
     "genre_id": null,
-    "description": null,
+    "description": "Havířovská hardcore-punková kapela (1981–1993), jedna z prvních českých skupin, které se výslovně přihlásily k hardcoru. Založil ji Milan „Afoň“ Jonšta s Jaroslavem „Semišem“ Sonnkem; významnou ranou postavou byl Miroslav „Zrzek“ Staněk.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -32,10 +34,19 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
-    "members": [],
-    "classification": "unclassified",
-    "confidence": 0.68,
+    "formed": "1981",
+    "members": [
+      "Milan „Afoň“ Jonšta",
+      "Jaroslav „Semiš“ Sonnek",
+      "Miroslav „Zrzek“ Staněk",
+      "Jiří „Bobeš“ Prokš",
+      "Pavel „Eskimo“ Kaniok",
+      "Dana Kalousová",
+      "Josef Jano",
+      "Jiří „Ďábel“ Pavlica"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
@@ -45,8 +56,41 @@
         "supports": [
           "event_participation"
         ]
+      },
+      {
+        "key": "source-radegast-ct-bigbit",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "formed",
+          "genre",
+          "description",
+          "members",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-radegast-czechmusic",
+        "role": "band_profile_and_discography",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre",
+          "members"
+        ]
+      },
+      {
+        "key": "source-radegast-magazinuni-hlavy2000",
+        "role": "historical_member_background",
+        "supports": [
+          "members",
+          "historical_connection"
+        ]
       }
     ],
-    "notes": "Zatím doloženo pouze v historickém programu Rockfestu ’88; identitu, původ a žánr ověřit před dalším rozšiřováním."
+    "notes": "ČT Bigbít datuje existenci 1981–1993 a popisuje přechod od raného punku k ultrarychlému hardcore. Název navrhl Miroslav „Zrzek“ Staněk podle severomoravského piva Radegast. Milan Jonšta předtím působil v Hlavách 2000 a Krachu; Jaroslav Sonnek souběžně v IQ:60; Jiří Prokš a Dana Kalous přešli v roce 1986 do Masomlejnu; od roku 1988 hrál s Radegastem Jiří Pavlica z Klece."
   }
 ]
