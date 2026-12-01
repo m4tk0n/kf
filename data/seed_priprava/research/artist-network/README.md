@@ -623,3 +623,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založeno samostatné historické venue **Rock Hill (historický klub, Hulvácký kopec)** bez adresy, protože přesná adresa nebyla ověřena. Nesmí se sloučit s novodobým Rock Hill Music Clubem v jiné lokalitě.
 - Účinkující „Marcel Woodman“ je veden pod dobovým označením ze zdroje a zatím není slučován s kapelou Rock & Roll Band Marcela Woodmana; identita vyžaduje další ověření.
 - Aktuální počty: **23 kapel, 12 akcí, 9 míst, 0 turné, 58 zdrojů**. Produkční import neproveden.
+
+
+## Rekurzivní větev – IQ:60 / Rock and Roll v srdci (1. 12. 2026)
+
+- Zapsán benefiční koncert **Rock and Roll v srdci – benefiční koncert pro Dalibora**, 9. 2. 2019, 19:00, Stolárna Club Havířov.
+- Kompletní line-up IQ:60, Vixlaivant, Sorefingers a Panthenol potvrzuje kronika města Havířova; shodný termín, místo a program uvádějí také koncertní archivy Bandzone IQ:60 a Panthenolu.
+- Založeny profily Vixlaivant (Havířov, rock-punk), Sorefingers (Havířov, rock-grunge) a Panthenol (Tišnov, punk-rock). Pravopis Vixlaivant je sjednocen podle vlastního profilu kapely; varianta Vixlajvant v městské kronice je zachována jako pramenná odchylka.
+- U Panthenolu doplněna diskografie: Můj svět (2015, CD), Mám pocit (2018, CD), Svobodu všem (2021, EP). Panthenol a Vixlaivant jsou novými prioritními CZ kapelami a dostávají vlastní samostatné pětih rané větve.
+- U Sorefingers je podle kroniky města doložen vznik kolem roku 2010; kapela zůstává mimo punkovou prioritu a její profil se zatím dále nerozvíjí.
+- Aktuální počty: **26 kapel, 13 akcí, 9 míst, 0 turné, 65 zdrojů**. Produkční import neproveden.
