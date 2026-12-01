@@ -365,6 +365,14 @@
     "event-antirockfest-oskava-libina-1987-06-27": {
       "type": "event",
       "file": "event_1987_an.json"
+    },
+    "event-smrt-mladeho-sebevraha-valmez-rockove-podium-unknown": {
+      "type": "event",
+      "file": "event_unknown_sm.json"
+    },
+    "event-smrt-mladeho-sebevraha-olomouc-na-pile-1989-06": {
+      "type": "event",
+      "file": "event_unknown_sm.json"
     }
   },
   "venues": {
@@ -423,6 +431,10 @@
     "venue-statek-janka-soldana-oskava": {
       "type": "venue",
       "file": "venue_st.json"
+    },
+    "venue-hostinec-na-pile-olomouc": {
+      "type": "venue",
+      "file": "venue_ho.json"
     }
   },
   "tours": {},
@@ -700,6 +712,18 @@
       "file": "source_an.json"
     },
     "source-smrt-mladeho-sebevraha-punkcz": {
+      "type": "source",
+      "file": "source_sm.json"
+    },
+    "source-smrt-mladeho-sebevraha-bandzone": {
+      "type": "source",
+      "file": "source_sm.json"
+    },
+    "source-smrt-mladeho-sebevraha-crumpit": {
+      "type": "source",
+      "file": "source_sm.json"
+    },
+    "source-smrt-mladeho-sebevraha-supraphon": {
       "type": "source",
       "file": "source_sm.json"
     }
