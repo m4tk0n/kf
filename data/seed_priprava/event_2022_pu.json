@@ -1,0 +1,132 @@
+[
+  {
+    "type": "event",
+    "key": "event-punk-picnic-15-2022-08-06-vysni-lhoty",
+    "name": "PUNK PICNIC 15",
+    "name_normalized": "punkpicnic152022",
+    "event_type": "festival",
+    "date_from": "2022-08-06",
+    "date_to": "2022-08-06",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Vyšní Lhoty",
+    "venue_key": "venue-kulturni-areal-kamenite",
+    "venue": "Kulturní areál Kamenité",
+    "address": "Vyšní Lhoty 159",
+    "postal_code": null,
+    "description": "Punkový festival ve Vyšních Lhotách. Report PUNKGEN popisuje průběh akce a živá vystoupení HNF, Šanov 1, Hasiaci prístroj a Davové psychózy; archiv místa uvádí kompletní šestici účinkujících.",
+    "official_url": null,
+    "organizer": "parta okolo Zkušebna Art Club a AQVA SILENTIA",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-punk-picnic-15-punkgen-report",
+          "source-punk-picnic-15-darkzin-venue-archive"
+        ]
+      },
+      {
+        "band_key": "band-davova-psychoza",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-punk-picnic-15-punkgen-report",
+          "source-punk-picnic-15-darkzin-venue-archive"
+        ]
+      },
+      {
+        "band_key": "band-sanov-1",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-punk-picnic-15-punkgen-report",
+          "source-punk-picnic-15-darkzin-venue-archive"
+        ]
+      },
+      {
+        "band_key": "band-hasiaci-pristroj",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-punk-picnic-15-punkgen-report",
+          "source-punk-picnic-15-darkzin-venue-archive"
+        ]
+      },
+      {
+        "band_key": "band-nekultura",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-picnic-15-darkzin-venue-archive"
+        ]
+      },
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punk-picnic-15-darkzin-venue-archive"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-punk-picnic-15-punkgen-report",
+        "role": "event_report",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-punk-picnic-15-darkzin-venue-archive",
+        "role": "venue_event_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "address",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_venue_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Line-up podle Darkzin obsahuje šest kapel. PUNKGEN report přímo popisuje sety HNF, Šanov 1, Hasiaci prístroj a Davové psychózy; Nekultúra a AQVA SILENTIA jsou zatím pouze v archivním line-upu, proto mají participation_status announced. Přesné časy vystoupení HNF ani začátek celé akce nejsou doloženy."
+  }
+]
