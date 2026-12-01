@@ -1,0 +1,134 @@
+[
+  {
+    "type": "event",
+    "key": "event-obscene-extreme-punk-as-fuck-2019-07-03",
+    "name": "Obscene Extreme 2019 – Punk As Fuck Fest (středa)",
+    "name_normalized": "obscene extreme 2019 – punk as fuck fest (středa)",
+    "event_type": "festival",
+    "date_from": "2019-07-03",
+    "date_to": "2019-07-03",
+    "time_start": "13:00",
+    "time_end": null,
+    "city": "Trutnov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-trutnov-battlefield",
+    "address": null,
+    "postal_code": null,
+    "description": "Oficiální program dne; video potvrzuje vystoupení Telexu. Časové okno není set Telexu.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-final-flag-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-indian-nightmare-de",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-mar-de-rabia-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-scandal-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-n-v-u-cz",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-telex-cz",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2019-07-03",
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-fleas-and-lice-nl",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-warhead-unknown",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-oi-polloi-gb",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-gbh-gb",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2019-07-03",
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_source",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-telex-oef-2019-schedule",
+        "role": "event_source",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-telex-oef-2019-video",
+        "role": "event_source",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "",
+    "year": 2019
+  }
+]
