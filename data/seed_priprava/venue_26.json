@@ -1326,5 +1326,431 @@
     ],
     "verification_level": "concert_listing_and_venue_profile",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-pink-whale-bratislava",
+    "name": "PINK WHALE",
+    "name_normalized": "pinkwhale",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Nábrežie arm. gen. L. Svobodu 1868rkm, 811 02 Bratislava",
+    "postal_code": "811 02",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://pinkwhale.sk/",
+    "website_domain": "pinkwhale.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Plovoucí nezávislý kulturní prostor na Dunaji, pořádající koncerty a další kulturní akce.",
+    "operator": null,
+    "venue_type": "floating_venue",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-pink-whale-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-pink-whale-official-venue",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-smer-klub-77-zilina",
+    "name": "Smer Klub 77",
+    "name_normalized": "smerklub77",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Žilina",
+    "address": "Romualda Zaymusa 72/8, 010 01 Žilina",
+    "postal_code": "010 01",
+    "latitude": 49.221554,
+    "longitude": 18.740007,
+    "website": "https://www.smer77.sk/",
+    "website_domain": "smer77.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v pěší zóně Žiliny, otevřený v roce 2018.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-zilina-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-smer77-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-amfiteater-banska-stiavnica",
+    "name": "Amfiteáter Banská Štiavnica",
+    "name_normalized": "amfiteaterbanskastiavnica",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Banská Štiavnica",
+    "address": "Novozámocká 1789/20/A, Banská Štiavnica",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní amfiteátr pod Novým zámkem, pořádá koncerty a festivaly.",
+    "operator": null,
+    "venue_type": "amphitheater",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-banska-stiavnica-2026-ajdnes",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-amfiteater-goout",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-zahrada-cnk-banska-bystrica",
+    "name": "Záhrada CNK",
+    "name_normalized": "zahradacnk",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Banská Bystrica",
+    "address": "Námestie SNP 16/16, 974 01 Banská Bystrica",
+    "postal_code": "974 01",
+    "latitude": 48.7363595,
+    "longitude": 19.1437357,
+    "website": "https://zahradacnk.sk/",
+    "website_domain": "zahradacnk.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Centrum nezávislé kultury a komunitní prostor v centru Banské Bystrice.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-zahrada-2026-bystricoviny",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-zahrada-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-agrokomplex-nitra",
+    "name": "Agrokomplex Nitra",
+    "name_normalized": "agrokomplexnitra",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Nitra",
+    "address": "Výstavná 4, 949 01 Nitra",
+    "postal_code": "949 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://agrokomplex.sk/",
+    "website_domain": "agrokomplex.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Národní výstaviště a rozsáhlý venkovní areál využívaný pro festivaly.",
+    "operator": null,
+    "venue_type": "exhibition_grounds",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slizovica-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-agrokomplex-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-melodka-brno",
+    "name": "Hudební klub Melodka",
+    "name_normalized": "melodkabrno",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Pisárecká 525/7a, 603 00 Brno",
+    "postal_code": "603 00",
+    "latitude": 49.1913998,
+    "longitude": 16.5649554,
+    "website": "https://www.melodka.cz/",
+    "website_domain": "melodka.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Brně, od roku 2026 v prostoru Pisárecká; předchozí prostory na Kounicově a Palackého třídě jsou samostatné historické adresy.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-melodka-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-melodka-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Darkzin uvádí alternativní adresní zápis Pisárecká 270/9; oficiální web klubu uvádí Pisárecká 525/7a."
+  },
+  {
+    "type": "venue",
+    "key": "venue-barrak-music-club-ostrava",
+    "name": "Barrák Music Club",
+    "name_normalized": "barrakmusicclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": "Fügnerova 595/1, 702 00 Ostrava",
+    "postal_code": "702 00",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.barrak-club.cz/",
+    "website_domain": "barrak-club.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v Ostravě.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-barrak-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-barrak-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-mir-uherske-hradiste",
+    "name": "Klub Mír",
+    "name_normalized": "klubmiruherskehradiste",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Uherské Hradiště",
+    "address": "Náměstí Míru 765, 686 01 Uherské Hradiště",
+    "postal_code": "686 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.klubmir.cz/",
+    "website_domain": "klubmir.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v centru Uherského Hradiště, v provozu od roku 1991.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-klub-mir-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-klub-mir-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
   }
 ]
