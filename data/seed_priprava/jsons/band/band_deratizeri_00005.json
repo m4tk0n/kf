@@ -1,31 +1,172 @@
 {
   "type": "band",
   "id": "00005",
+  "key": "band-deratizeri-cz",
   "identity_id": "00005",
   "name": "Deratizéři",
+  "aliases": [],
   "city": "Slaný",
   "country": "CZ",
+  "formed": 1999,
   "genres": [
     "folk punk",
-    "folk-punkrock"
+    "folk rock",
+    "folk'n'roll"
   ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
+    {
+      "type": "official",
+      "url": "https://deratizeri.cz/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/deratizeri"
+    },
     {
       "type": "bandzone",
       "url": "https://bandzone.cz/deratizeri"
     }
   ],
+  "logo_url": null,
   "description": {
     "period": "1999-",
-    "text": "Česká folk-punkrocková skupina ze Slaného, založená v roce 1999 původně jako vedlejší projekt Sváti z Totálního nasazení."
+    "text": "Slánská folkrocková a folk-punková skupina vznikla v létě 1999 jako studiový doprovodný soubor Sváti Švába pro album Slánské pověsti. Po dokončení nahrávky se z projektu stala regulérní kapela; název navrhl Caine ze Znouzectnosti. Původní sestavu tvořili Sváťa, Nika, Kolí, Begi a Franky. Po období stagnace a rozpadu se v roce 2007 obnovila nová sestava, v níž zůstali Sváťa a Franky; přibyli Martina, RaCeK, Knack a Hans von Orthober. V letech 2010–2013 se měnily zpěvačky. Oficiální historický profil uvádí sestavu z období 2013–2014; novější Bandzone profil zobrazuje Sváťu, marttie, hapolitra a Franky, proto nelze starší sestavu vydávat za současnou bez dalšího ověření."
   },
-  "discography": [],
-  "sources": [
+  "first_concert": {
+    "date": null,
+    "period": "po létě 1999",
+    "event_name": null,
+    "city": "Slaný",
+    "venue_id": null,
+    "note": "Zdroje dokládají přechod ze studiového projektu k veřejnému vystupování, ale neuvádějí přesné datum ani místo prvního koncertu."
+  },
+  "members": [
     {
-      "url": "https://bandzone.cz/deratizeri",
-      "note": "Profil kapely dokládá původ ve Slaném, vznik v roce 1999, historii a sestavu."
+      "name": "Sváťa (Svatopluk Šváb)",
+      "role": "elektrická kytara, zpěv",
+      "period": "od 1999",
+      "status": "founding"
+    },
+    {
+      "name": "Franky",
+      "role": "bicí",
+      "period": "původní sestava od 1999; obnovená sestava od 2007",
+      "status": "historical"
+    },
+    {
+      "name": "Nika",
+      "role": "zpěv, baskytara",
+      "period": "původní sestava 1999–2001",
+      "status": "former"
+    },
+    {
+      "name": "Kolí",
+      "role": "zpěv, saxofon, housle, flétny",
+      "period": "původní sestava 1999–2001",
+      "status": "former"
+    },
+    {
+      "name": "Begi",
+      "role": "zpěv, akustická kytara, mandolína",
+      "period": "původní sestava do 2002",
+      "status": "former"
+    },
+    {
+      "name": "RaCeK",
+      "role": "akustická kytara, ukulele, zpěv",
+      "period": "od 2001/2007 podle etap",
+      "status": "historical"
+    },
+    {
+      "name": "Martina",
+      "role": "zpěv, saxofon, flétny",
+      "period": "od 2007",
+      "status": "historical"
+    },
+    {
+      "name": "Knack",
+      "role": "kontrabas, zpěv",
+      "period": "od 2007",
+      "status": "historical"
+    },
+    {
+      "name": "Hans von Orthober",
+      "role": "elektrická kytara",
+      "period": "od 2007",
+      "status": "historical"
+    },
+    {
+      "name": "Zuzana",
+      "role": "zpěv, tamburína",
+      "period": "2013–2014",
+      "status": "former"
+    },
+    {
+      "name": "Lenka",
+      "role": "zpěv",
+      "period": "2010–2013",
+      "status": "former"
     }
   ],
-  "email": null,
-  "phone": null
+  "discography": [
+    {
+      "year": 2000,
+      "title": "Slánské pověsti",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2001,
+      "title": "V pasti...",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2005,
+      "title": "Zbloudilá",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2008,
+      "title": "Slánské pověsti, mordy a neřesti",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2009,
+      "title": "Bestie Off 1999–2009",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Folk's not dead",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2012,
+      "title": "Výběrofka",
+      "format": "CD",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://deratizeri.cz/der08/index.php?show=kapela",
+      "note": "Oficiální historie, vznik 1999, změny sestav a diskografie do roku 2012."
+    },
+    {
+      "url": "https://bandzone.cz/deratizeri?at=info",
+      "note": "Profil kapely: aktuální zobrazená sestava, kontakty, vznik a historický popis."
+    },
+    {
+      "url": "https://bandzone.cz/deratizeri",
+      "note": "Aktuální hudební profil a novinky kapely."
+    }
+  ],
+  "email": "swabians@volny.cz",
+  "phone": "+420 603 528 373"
 }
