@@ -1,0 +1,72 @@
+[
+  {
+    "type": "event",
+    "key": "event-hnf-drahovce-dom-kultury-1987-11-unknown",
+    "name": "Koncert Zóny A a HNF – Dom kultúry Drahovce",
+    "name_normalized": "koncertzonaahnfdomkultury",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Drahovce",
+    "venue_key": null,
+    "venue": "Dom kultúry Drahovce",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Zóny A v Domě kultury v Drahovcích v listopadu 1987, na kterém byli jako další účinkující uvedeni Hrdinové nové fronty. Přesný den a konkrétní historická adresa sálu nejsou doloženy.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zona-a",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-drahovce-zona-a-archive"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-drahovce-zona-a-archive"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.87,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-drahovce-zona-a-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_with_unknown_day",
+    "checked_at": "2026-12-01",
+    "notes": "Archiv Zóny A uvádí pouze ?? .11.1987. Datum proto zůstává null, bez dosazování prvního či posledního dne měsíce. Název Dom kultúry je převzat z archivu; přesný historický objekt a adresa nejsou ověřeny a venue_key zůstává null."
+  }
+]
