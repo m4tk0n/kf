@@ -7,7 +7,7 @@
     "event_type": "festival",
     "date_from": null,
     "date_to": null,
-    "time_start": null,
+    "time_start": "19:00:00",
     "time_end": null,
     "city": "Třanovice",
     "country": "Czechia",
@@ -15,7 +15,7 @@
     "venue_key": "venue-kulturni-dum-tranovice",
     "address": null,
     "postal_code": null,
-    "description": "Dobová reportáž popisuje začátek října a přehlídku v místním kulturním domě. ČT uvádí Třanovice také v koncertní sezóně IQ:60 roku 1983; rok této konkrétní přehlídky však není potvrzen.",
+    "description": "Dobová reportáž uvádí začátek koncertu v 19:00 a přehlídku na začátku října v místním kulturním domě. V pořadí vystoupili PbK I, Adolf Morgenstern, Radegast, PBK & Blues, IQ:60, Brachyblast a Druhá směna kovošrotu.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -113,10 +113,11 @@
           "city",
           "venue_key",
           "bands",
-          "description"
+          "description",
+          "time_start"
         ]
       }
     ],
-    "notes": "Dobová reportáž z Voknovin popisuje začátek října a line-up sedmi kapel včetně IQ:60. Tuto přehlídku nelze ztotožnit s prvním třanovickým minifestivalem z roku 1982, který je doložen samostatnou fotografickou stopou Paměti národa. Akademická práce uvádí ročníky minifestivalu 1982, 1983, 1985 a 1986; Voknoviny však neumožňují bezpečně určit, ke kterému ročníku nebo případné pozdější akci jejich reportáž patří. Rok i přesné datum proto zůstávají null."
+    "notes": "Dobová reportáž z Voknovin uvádí začátek v 19:00 a pořadí sedmi kapel. Katalog samizdatových periodik datuje číslo Voknoviny 4/1988 do ledna 1988; formulace „začátkem října“ proto pravděpodobně míří na říjen 1987, ale rok není v samotné reportáži výslovně uveden a zůstává null. Tuto přehlídku nelze ztotožnit s prvním třanovickým minifestivalem z roku 1982. Přesný den zůstává neznámý."
   }
 ]
