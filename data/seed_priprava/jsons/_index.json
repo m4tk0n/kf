@@ -211,6 +211,18 @@
     "band-moped-cz": {
       "type": "band",
       "file": "band_moped_cz.json"
+    },
+    "band-krysa-de": {
+      "type": "band",
+      "file": "band_krysa_de.json"
+    },
+    "band-tri-sestry-cz": {
+      "type": "band",
+      "file": "band_tri-sestry_cz.json"
+    },
+    "band-oi-oi-hooligans-cz": {
+      "type": "band",
+      "file": "band_oi-oi-hooligans_cz.json"
     }
   },
   "events": {
@@ -421,6 +433,18 @@
     "event-oi-oi-hubert-machane-liberec-dormitories-1986": {
       "type": "event",
       "file": "event_unknown_oi.json"
+    },
+    "event-hubert-machane-krysa-liberec-university-canteen-1990-spring": {
+      "type": "event",
+      "file": "event_unknown_hu.json"
+    },
+    "event-hubert-machane-tri-sestry-vratislavice-1990-winter": {
+      "type": "event",
+      "file": "event_unknown_hu.json"
+    },
+    "event-hubert-machane-ruzovy-paloucek-liberec-1992-06": {
+      "type": "event",
+      "file": "event_unknown_hu.json"
     }
   },
   "venues": {
@@ -491,6 +515,14 @@
     "venue-klub-mladeze-ssm-plamen-liberec": {
       "type": "venue",
       "file": "venue_kl.json"
+    },
+    "venue-pivovarska-restaurace-vratislavice": {
+      "type": "venue",
+      "file": "venue_pi.json"
+    },
+    "venue-hospoda-ruzovy-paloucek-liberec": {
+      "type": "venue",
+      "file": "venue_ru.json"
     }
   },
   "tours": {},
@@ -818,6 +850,18 @@
     "source-klub-plamen-tul-thesis": {
       "type": "source",
       "file": "source_kl.json"
+    },
+    "source-tri-sestry-ct-profile": {
+      "type": "source",
+      "file": "source_tr.json"
+    },
+    "source-krysa-zapivapiva": {
+      "type": "source",
+      "file": "source_kr.json"
+    },
+    "source-pivovarska-restaurace-vratislavice": {
+      "type": "source",
+      "file": "source_pi.json"
     }
   }
 }
