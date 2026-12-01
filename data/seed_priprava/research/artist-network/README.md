@@ -888,3 +888,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Stejný rozhovor doplňuje Veteš: aktivní od roku 1990, sestava Pavel Zadražil, Petr Slavík, Jan Zrůst a Michal Bubák; dvě dema natočená v rozhlase v Ústí nad Labem; předskakování libereckému Neru a vystoupení na festivalu ve Starém Kolíně. Přesná data a místa těchto dvou typů akcí nejsou doložena, proto nebyly vytvořeny samostatné eventy.
 - Doplněny vazby Krucipüsk–Hubert Macháně–Tři sestry a aktualizován profil Veteše. Záznamy koncertů v Ládví mají dva nezávislé retrospektivní podklady (rozhovor a historii kapely); line-up je potvrzen, přesný den zůstává neznámý.
 - Další krok: dohledat konkrétní datum koncertu v Ládví a další rané koncerty Krucipüsku 1991–1993; rozpracovat turné s Debustrolem a Kabátem z roku 1993, ověřit účast Veteše na festivalu ve Starém Kolíně a další liberecké vazby.
+
+
+## Krucipüsk – turné s Kreatorem, první část 1993 (2026-12-01)
+
+- Dobový plakát v časopisu **Metal Breath 2/93** uvádí „KREATOR – Special Guest Star KRUCIPÜSK“ a společný program **1st part of the 1993 Tour**. Založen nadřazený záznam turné `tour-kreator-krucipusk-1993-part-1` a 22 samostatných eventů od 19. 5. do 16. 8. 1993 v Česku a na Slovensku.
+- Zastávky mají samostatné datum, město, čas z plakátu a lineup Kreator + Krucipüsk. Plakát v tabulce uvádí pouze města, nikoli konkrétní kluby nebo sály; venue proto zůstává null a bude se dohledávat. Čas je převzat z kolonky „Time“, nikoli ověřen z druhého zdroje.
+- Dva další řádky plakátu nebyly importovány: 24. 6. 1993 „Fr. Králové“ (nejednoznačné město) a 19. 8. 1993 nečitelný název místa „Hofepn??“. Nejsou domýšleny.
+- Založen podpůrný profil německého Kreatoru a přidán dobový zdroj plakátu. Všechny eventy jsou označeny jako oznámené/plánované, nikoli jako nezávisle potvrzené odehrané koncerty. Turné je propojeno pouze přes pole `stops` v `tour.json`; eventy nemají zpětný odkaz na turné.
+- Oficiální historie Krucipüsku navíc uvádí samostatné turné s Debustrolem a Kabátem v roce 1993. Jde o další, oddělenou tour stopu bez doloženého společného názvu a zastávek; zatím není založen nadřazený záznam ani eventy.
+- Další krok: dohledat fyzická venue a potvrzení uskutečnění 22 zastávek, vyřešit dva vynechané řádky plakátu a samostatně prozkoumat turné s Debustrolem a Kabátem.
