@@ -114,7 +114,7 @@ Používají se pouze oddělené typové indexy:
 
 ## Další konkrétní krok
 
-Dokončit audit úplnosti sedmi profilů kapel: ověřit chybějící odkazy na sociální sítě a loga, doplnit diskografii jen podle ověřených vydání a zkontrolovat, zda mají source profily samostatné odkazy pro každé pole. Poté pokračovat v dříve rozpracované větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
+Profily kapel 00002–00008 a jejich 23 source záznamů byly zkontrolovány: povinná pole existují, diskografie má validní položky a zdrojové vazby používají samostatná pole. Nevyřešené rozpory a neznámé údaje jsou uvedeny u profilů. Nyní pokračovat v aktivní větvi HNF: Hrdinové nové fronty → Rockfest 87 → F.P.B. → Punkový parník 1985. v dříve rozpracované větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
 
 ## Pravidla pokračování
 
