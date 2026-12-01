@@ -260,3 +260,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Koľaj 22 je nová lokalita na Murgašově 19 po požáru a přesunu v roce 2026; stará lokalita u železnice je samostatný historický prostor.
 - Propojen Garage & Tony Ducháček a přidán jeho profil. Vánoční koncerty 24.–27.12. jsou k 1.12. budoucí a mají event_status unknown.
 - Všech 17 nalezených akcí Slobodné Európy je v seedu. Otevřen post-event ověřovací úkol. Žádný produkční import.
+
+
+## Horkýže Slíže – Čarovné tour 2026 (1. 12. 2026)
+
+- Z Darkzin archivu a tour listingu zpracováno 20 zastávek od 9.10. do 27.11.2026; pražské koncerty 3. a 4.11. jsou samostatné záznamy.
+- Kolín 17.10. propojuje Horkýže Slíže s Cocotte Minute; přidán profil Cocotte Minute.
+- Přidáno 18 nových venue. Adresy zatím nejsou ověřené, proto zůstávají null; jména a města jsou doložená archivem kapely a tour listingem.
+- Otevřené větve: jarní a letní koncerty/festivaly Horkýže Slíže, archiv Cocotte Minute a post-event ověření Čarovného tour. Žádný produkční import.
