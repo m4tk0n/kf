@@ -288,5 +288,145 @@
       }
     ],
     "notes": "Report potvrzuje Like Fool jako první kapelu a následné vystoupení Houby."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-no-sympathy-lovosice-osmicka-2007-04-30",
+    "name": "No Sympathy + Houba – Čarodějnice",
+    "name_normalized": "no sympathy houba carodejnice",
+    "event_type": "concert",
+    "date_from": "2007-04-30",
+    "date_to": "2007-04-30",
+    "year": 2007,
+    "time_start": null,
+    "time_end": null,
+    "city": "Lovosice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Městská čarodějnická akce v areálu Osmička. No Sympathy odehráli před Houbou přibližně dvacetiminutový set; Houba poté hrála přibližně 90 minut.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": "Město Lovosice",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-no-sympathy-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-lovosice-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Původní report Houby výslovně uvádí No Sympathy před Houbou; další program městské akce (mažoretky, šerm, zábavová kapela) není veden jako kapelní line-up."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-sonic-boom-foundation-chomutov-cumbajspil-2007-08-31",
+    "name": "Cumbajšpíl – městský park",
+    "name_normalized": "cumbajspil mestsky park",
+    "event_type": "festival",
+    "date_from": "2007-08-31",
+    "date_to": "2007-08-31",
+    "year": 2007,
+    "time_start": null,
+    "time_end": null,
+    "city": "Chomutov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Festival Cumbajšpíl. Před Houbou hrála neidentifikovaná kapela z Karlových Varů a německá grungerocková kapela; po Houbě vystoupili Sonic Boom Foundation z Berlína. Později vystoupil Jiří Schmitzer místo plánovaných WWW.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sonic-boom-foundation-de-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-chomutov-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí Houba → Sonic Boom Foundation je potvrzeno reportem. Jiří Schmitzer je sólový písničkář, nikoli kapela, proto není přidán do vazeb bands. WWW podle reportu nevystoupili."
   }
 ]
