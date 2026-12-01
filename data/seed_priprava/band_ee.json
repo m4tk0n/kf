@@ -35,7 +35,12 @@
     "spotify_url": null,
     "aliases": [],
     "formed": "1987",
-    "members": [],
+    "members": [
+      "Robert „Kyseláč“ Kyselo (bicí)",
+      "Vilda Řapek (baskytara)",
+      "Petr „Bakča“ Bakalerov (kytara, zpěv)",
+      "Miroslav „Berger“ Burgerstein (akordeon, zpěv)"
+    ],
     "classification": "priority_cz_sk_punk",
     "confidence": 0.95,
     "matched_band_id": null,
@@ -66,8 +71,36 @@
         "supports": [
           "event_participation"
         ]
+      },
+      {
+        "key": "source-bon-pari-ee-ct-bigbit",
+        "role": "historical_band_profile",
+        "supports": [
+          "formed",
+          "members",
+          "influence_from_band-bon-pari",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-bon-pari-ee-punkcz-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "formed",
+          "members",
+          "influence_from_band-bon-pari",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-bon-pari-ee-pribram-report",
+        "role": "regional_historical_report",
+        "supports": [
+          "influence_from_band-bon-pari",
+          "event_participation"
+        ]
       }
     ],
-    "notes": null
+    "notes": "Vznik na podzim 1987. Bon Pari jsou výslovně doloženi jako hlavní inspirace vzniku E!E. Koncertní premiéra proběhla v hospodě U Podařilů v Příbrami; ČT Bigbít uvádí leden 1988, zatímco regionální zdroj léto 1988. Rozpor v datu zůstává otevřen."
   }
 ]
