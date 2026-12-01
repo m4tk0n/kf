@@ -4,6 +4,14 @@ Aktualizováno: 2026-12-01
 Větev: **Vision Days 2026 → archiv koncertů → line-upy, místa a rekurze**  
 Repozitář: `m4tk0n/kf`, větev `main`
 
+## Aktuální pokračování – Vision Days 2026 (1. 12. 2026)
+
+- Poslední uložená jednotka: Világoš fest vol. 3, 15.–16. 8. 2026, Zámecký park Bystřice nad Úhlavou.
+- V katalogu je celý sedmipoložkový program a časy; nově propojeny Žádnej Stres, Fiasko a Bez Šance.
+- Otevřené navazující úlohy: koncertní archivy těchto tří kapel a zbytek koncertního archivu Vision Days 2026.
+- Stav odehrání Világoše zůstává unknown; účasti jsou announced. Žádný produkční import.
+
+
 ## Aktuální stav seedu
 
 Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kapel, míst, zdrojů a turné se zjišťuje přímým přepočtem z JSON souborů v `data/seed_priprava/` a kontrolou `index.json`. Produkční import je zakázán.
