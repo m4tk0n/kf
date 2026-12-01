@@ -967,3 +967,14 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Nově nalezený kandidát Punkeden má rozpor v datu: dobová recenze Melodie reprodukovaná archivem Našrot uvádí 6. 10. 1989, retrospektivní článek iREPORT uvádí 5. 10. 1989. Do ověření primárního programu zůstává datum otevřené. Line-up se mezi prameny mírně liší; nepřepisovat bez doložení.
 - Další krok: dokončit nejvýše 2 hrany od Do řady! přes Punkeden, případně další doložené eventy; u každého projít pouze venue a celý line-up. Nepokračovat do koncertní historie nově objevených kapel.
 - Produkční import zakázán.
+
+
+### Punkeden – 6. 10. 1989, Palác Žofín (dokončeno 1. 12. 2026)
+
+- Event `event-punkeden-zofin-1989-10-06` v `event_1989_pu.json`; venue `venue-palac-zofin-praha` v `venue_zo.json`.
+- Datum 6. 10. 1989 potvrzuje archivovaný přepis dobové recenze Melodie 1/1990 („Praha – Žofín 6.10.1989“) a nezávisle odborná studie Národního muzea Ondřeje Štěpánka (2020). iREPORT (2011) uvádí 5. 10. 1989; rozpor je zachován v event notes a zdroji, pro datum zvoleno 6. 10.
+- Line-up se mezi prameny liší. Našrot historie uvádí 12 kapel (Našrot, Michael’s Uncle, Plexis, Tři sestry, Kritická situace, Šanov 1, Telex, Do řady!, Modré tanky, Zóna A, Lord Alex, Mladé rozlety). Melodie popisuje SPS, Kritickou situaci, Do řady, Našrot, Majklův strýček, Tři sestry, Plexis, Telex, Šanov, Modré tanky, Spray, Lord Alex a Zónu A. iREPORT uvádí Plexis, Kritickou situaci, Zónu A, Lord Alex, Majklův strýček, Tři sestry, SPS, Do řady!, Telex, Šanov I, Modré tanky, Mladé rozlety a Našrot. Zapsán sjednocený soubor všech jmen, která některý zdroj uvádí; přesné rozdíly jsou v jednotlivých zdrojích `source_pu.json` a v event poznámce.
+- Přesný sál není doložen. Venue je evidováno jako Palác Žofín na Slovanském ostrově; oficiální současná adresa Slovanský ostrov 226, Praha 1 není vydávána za ověřenou adresu z roku 1989.
+- Aktualizovány vazby existujících kapel; sedm chybějících účinkujících má nově minimální profily, bez rozvíjení biografií a koncertní historie.
+- Hrana 1: Do řady! → Punkeden. Hrana 2: Punkeden → Palác Žofín + line-up. Limit dvou hran dodržen; další koncertní historie kapel z line-upu se nezkoumá.
+- Produkční import zakázán.
