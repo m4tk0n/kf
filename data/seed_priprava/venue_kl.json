@@ -255,5 +255,140 @@
     ],
     "verification_level": "event_listing_and_venue_profile",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-wagoon-novy-jicin",
+    "name": "Klub Wagoon",
+    "name_normalized": "klubwagoon",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nový Jičín",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický klub v Novém Jičíně; Bandzone uvádí, že zde AQVA SILENTIA odehrála svůj první koncert 9. 2. 1996 jako předkapela Znouzectnosti.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.82,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-bandzone-profile",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_archive",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-sokolik-frydek-mistek",
+    "name": "Klub Sokolík",
+    "name_normalized": "klubsokolik",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frýdek-Místek",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Klub Sokolík ve Frýdku-Místku, uvedený jako místo koncertu AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR dne 24. 4. 2010.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.82,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-sokolik-2010",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_archive",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-chliv-ostrava",
+    "name": "Klub Chlív",
+    "name_normalized": "klubchliv",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Ostravský klub Chlív, kde se 13. 11. 2010 uskutečnila derniéra AQVA SILENTIA. Přesná historická adresa nebyla v použitých pramenech ověřena.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.82,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-chliv-2010",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_archive",
+    "notes": null
   }
 ]
