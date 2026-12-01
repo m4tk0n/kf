@@ -1,0 +1,26 @@
+[
+  {
+    "type": "source",
+    "key": "source-example",
+    "url": "https://example.com/specific-page",
+    "url_hash": null,
+    "domain": "example.com",
+    "title": "Název konkrétní zdrojové stránky",
+    "source_type": "official_website",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": null,
+    "links": [
+      {
+        "entity_key": "band-example-name-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Stránka uvádí název kapely."
+      }
+    ],
+    "notes": null
+  }
+]
