@@ -889,5 +889,116 @@
       }
     ],
     "notes": "Údaje o názvu a adrese přebíráme pouze z archivního záznamu konkrétní akce; nepřidáváme neověřené provozní období ani GPS."
+  },
+  {
+    "type": "venue",
+    "key": "venue-slimak-pub-lucenec",
+    "name": "Slimák Pub",
+    "name_normalized": "slimák pub",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Lučenec",
+    "address": "Begova 23/15",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání uvedené v programu benefičního koncertu RozpoRu v listopadu 2026.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_band_listing_and_concert_calendar",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-rozpor-official-concerts-2026",
+        "role": "venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "source_key": "source-slimak-pub-goout",
+        "role": "venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Koncertní venue potvrzené oficiálním programem RozpoRu; GoOut uvádí plnou adresu Begova 23/15, některé festivalové katalogy zkracují na Begova 15."
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-holicstvo-svidnik",
+    "name": "Klub Holičstvo",
+    "name_normalized": "klub holičstvo",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Svidník",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání uvedené v programu benefičního koncertu RozpoRu v listopadu 2026.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_band_listing_and_concert_calendar",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-rozpor-official-concerts-2026",
+        "role": "venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Oficiální koncertní stránka RozpoRu a kalendář Capeet potvrzují místo v Svidníku, ale přesnou provozovnu/adresu nelze bezpečně určit. Ve veřejných katalozích se objevují různé podobně pojmenované prostory na odlišných adresách; adresu zatím nepřebírat."
   }
 ]
