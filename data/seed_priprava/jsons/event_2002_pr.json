@@ -29,7 +29,7 @@
     "image_url": null,
     "bands": [
       {
-        "band_key": "band-jt-unknown",
+        "band_key": "band-jaksi-taksi-unknown",
         "role": "performer",
         "sort_order": 1,
         "day": null,
@@ -49,7 +49,7 @@
         "attendance_status": "confirmed"
       },
       {
-        "band_key": "band-lef-unknown",
+        "band_key": "band-left-for-dead-unknown",
         "role": "performer",
         "sort_order": 3,
         "day": null,
@@ -59,9 +59,19 @@
         "attendance_status": "confirmed"
       },
       {
-        "band_key": "band-houba-cz",
+        "band_key": "band-ilegality-unknown",
         "role": "performer",
         "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 5,
         "day": null,
         "time_play": null,
         "time_start": null,
@@ -86,9 +96,19 @@
           "event_status",
           "description"
         ]
+      },
+      {
+        "source_key": "source-prawda-trebic-review-2002",
+        "role": "contemporary_band_review",
+        "supports": [
+          "bands",
+          "description",
+          "date_from",
+          "city"
+        ]
       }
     ],
-    "notes": "Archiv odehraných koncertů Houby uvádí 27. 9. 2002, Třebíč, KD Borovina a v poli dalších účinkujících JT, Prawda, Lef. Zkratky JT a Lef ponechány přesně podle zdroje; jejich identita není ověřena."
+    "notes": "Report Houby potvrzuje 27. 9. 2002, KD Borovina v Třebíči a sestavu Prawda, Left for Dead (Anglie), Jaksi Taksi, Ilegality a další; Houba hrála poslední, přibližně ve 2:00. Archiv Houby uvádí zkratky JT, Prawda, Lef, které odpovídají Jaksi Taksi a Left for Dead."
   },
   {
     "type": "event",
@@ -221,5 +241,106 @@
       }
     ],
     "notes": "Ročenka města Slaný uvádí 31. 8. 2002 třetí ročník festivalu v areálu letního kina. Výslovně jmenuje čtyři zahraniční skupiny: Cizsmaskandur, Prawda, Cancelled a Plus minus; mezi českými skupinami uvádí Šanov 1, N.V.Ú., Jaksi taksi a Totální nasazení. Jde o doloženou část lineup, nikoli úplný seznam."
+  },
+  {
+    "type": "event",
+    "key": "event-prawda-roxor-havlickuv-brod-2002-09-28",
+    "name": "Prawda + Innoxia Corpora + Status Praesents + Aqva Silentia + D.A.D.",
+    "name_normalized": "prawda-innoxia-corpora-status-praesents-aqva-silentia-d-a-d",
+    "event_type": "concert",
+    "date_from": "2002-09-28",
+    "date_to": "2002-09-28",
+    "year": 2002,
+    "time_start": null,
+    "time_end": null,
+    "city": "Havlíčkův Brod",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "",
+    "postal_code": null,
+    "description": "Koncert v klubu Roxor v Havlíčkově Brodě. Archiv Cecek Records uvádí Prawdu (PL) a další čtyři kapely.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-prawda-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-innoxia-corpora-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-status-praesents-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-aqva-silentia-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-d-a-d-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_promoter_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prawda-cecek-history",
+        "role": "historical_promoter_archive",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Název Status Praesents přepsán podle původního archivu Cecek Records."
   }
 ]
