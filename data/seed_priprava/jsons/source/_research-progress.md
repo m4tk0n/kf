@@ -49,7 +49,7 @@
 - `band_00007` Beautiful Bastards
 - `band_00008` Peshata
 
-Všechny profily kapel `00002–00008` byly následně doplněny do úplné struktury: stabilní `key`, `identity_id`, aliasy, město a země, rok vzniku, žánry a klasifikace, oficiální a další ověřené URL, logo (null, pokud nebylo ověřeno), historie, první koncert, informace o současných a bývalých členech pouze v `description.text`, diskografie, kontakty a zdroje. Neznámé údaje zůstávají null nebo prázdné.
+Všechny profily kapel `00002–00008` byly následně doplněny do úplné struktury: stabilní `key`, `identity_id`, aliasy, město a země, rok vzniku, žánry a klasifikace, oficiální a další ověřené URL, logo (null, pokud nebylo ověřeno), historie, první koncert, informace o současných a bývalých členech pouze v `description.text`, úplná ověřená diskografie, kontakty a zdroje. Neznámé údaje zůstávají null nebo prázdné.
 
 ### Nová místa
 
@@ -108,13 +108,12 @@ Používají se pouze oddělené typové indexy:
 - U části venue je GPS ponecháno jako `null`; doplnit pouze po ověření konkrétního prostoru.
 - U The Fialky existuje rozpor v oficiálních podkladech ohledně příchodu Toma (říjen 2001 vs. říjen 2002); obě varianty jsou zachovány.
 - U Deratizérů Bandzone uvádí současná jména členů bez nástrojů; historická sestava z oficiálního archivu je oddělena a není vydávána za aktuální.
-- U Peshaty není u všech vydání doložen fyzický formát ani rok na oficiálním webu; diskografie obsahuje pouze doložené roky a typy nosičů.
 - Při budoucí změně turné znovu ověřit obousměrnou integritu `_tour.json` ↔ `event.tour_id` ↔ event index.
 - Názvy a sestavy zastávek jsou doloženy jednotlivými stránkami Bandzone; hlavní trojice kapel je potvrzena oficiálními stránkami The Fialky, Totálního nasazení, Nežfaleš a SMS Ticket.
 
 ## Další konkrétní krok
 
-Profily kapel 00002–00008 a jejich 23 source záznamů byly zkontrolovány: povinná pole existují, diskografie má validní položky a zdrojové vazby používají samostatná pole. Nevyřešené rozpory a neznámé údaje jsou uvedeny u profilů. Nyní pokračovat v aktivní větvi HNF: Hrdinové nové fronty → Rockfest 87 → F.P.B. → Punkový parník 1985. v dříve rozpracované větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
+Diskografický audit kapel 00002–00008 byl dokončen a zapsán níže. Další výzkum pokračuje v aktivní větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
 
 ## Pravidla pokračování
 
@@ -131,3 +130,33 @@ Profily kapel 00002–00008 a jejich 23 source záznamů byly zkontrolovány: po
 - Samostatné pole `members` se nepoužívá a nesmí se vytvářet.
 - Informace o současných i bývalých členech, nástrojích a obdobích působení patří výhradně do `description.text`.
 - Profily kapel `00002–00008` byly převedeny: údaje z původního pole `members` byly začleněny do popisu a pole odstraněno.
+
+
+## Audit a doplnění diskografií kapel 00002–00008 (2. 12. 2026)
+
+Na výslovný pokyn byl proveden úplný kontrolní průchod diskografiemi všech sedmi profilů. Předchozí seznamy nebyly považovány za úplné. Byly porovnány oficiální diskografie, profily Bandzone/Bandcamp/Apple Music a katalogy vydavatelů či distributorů. Do `discography[]` byly zapsány pouze položky s doloženým rokem a formátem.
+
+| Kapela | ID | Položek po auditu |
+|---|---:|---:|
+| The Fialky | 00002 | 33 |
+| Totální nasazení | 00003 | 43 |
+| Nežfaleš | 00004 | 26 |
+| Deratizéři | 00005 | 15 |
+| Dilemma In Cinema | 00006 | 12 |
+| Beautiful Bastards | 00007 | 3 |
+| Peshata | 00008 | 7 |
+
+Důležité doplnění:
+- The Fialky: doplněny reedice, starší live nahrávky a singly doložené na oficiálním webu; kompilace bez jednoznačného roku nejsou datovány odhadem.
+- Totální nasazení: doplněna raná dema 1991–1994, živá nahrávka, další živá/kompilační vydání a doložené LP reedice.
+- Nežfaleš: doplněno MC Best of Cecek Years, reedice, singly, demo a raritní/live položky.
+- Deratizéři: doplněna alba Myšketýři, Best of, reedice Zbloudilá & V pasti a LP reedice Výběrofka.
+- Dilemma In Cinema: doplněna vydání 2014, 2015, 2020, 2021 a samostatné digitální album Dilemma in Cinema I. (2026).
+- Beautiful Bastards: Bandzone potvrzuje tři vydání; seznam odpovídá dostupnému katalogu.
+- Peshata: sedm položek potvrzuje oficiální web a Bandcamp.
+
+Nový source profil: `jsons/source/source_discography_audit.json` (10 záznamů). Doplňující důkazní vazby jsou v `sources[]` příslušných kapel. Existující source profil kapel byl opraven tak, aby žádný důkaz neodkazoval na zakázané pole `members`; tyto důkazy podporují `description`.
+
+Metodika `install/seed_research/README.md`, část 10.6, nyní výslovně vyžaduje kontrolu kompletní oficiální diskografie, dalších katalogů, reedicí, singlů, dem, live nahrávek a kontrolu úplnosti před uzavřením profilu. Existující diskografie se nesmí považovat za úplnou jen proto, že už obsahuje položky.
+
+Všechny změny zůstávají pouze v `data/seed_priprava/`; produkční import neproběhl.
