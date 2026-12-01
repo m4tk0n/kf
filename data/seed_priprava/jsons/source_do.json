@@ -1434,5 +1434,92 @@
         "evidence": "Člen kapely popisuje odehraný festival."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-ricany-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=234",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Říčany, Maka Bar (31. 5. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí No a Co?!, Houba a No side v Maka Baru v Říčanech 31. 5. 2003.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-no-a-co-no-side-ricany-2003-05-31",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí první No a Co?!, poté Houba; autor chtěl zůstat na No side."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-slany-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=250",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Slaný, Altánek (28. 6. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje, že Houba hrála v Altánku ve Slaném přibližně v 19:15 a hlavní kapelou byli SPS; další kapely si autor nepamatoval.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-sps-slany-altanek-2003-06-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze potvrzuje Houba a SPS, ale neúplný zbytek lineupu."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-klopotnica-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=251",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Halny Festival, Kłopotnica (4. 7. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje Halny Festival v Kłopotnici 4. 7. 2003. Houba hrála třetí přibližně ve 20:00; vystoupily také Svině a Leniwiec. Volant, Yellow Leaf a No Sympathy nedorazili.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-svine-leniwiec-klopotnica-halny-fest-2003-07-04",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí pořadí Houby, účast Sviní a Leniwiec a výslovně zmiňuje nedorazivší kapely."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný festival."
+      }
+    ]
   }
 ]
