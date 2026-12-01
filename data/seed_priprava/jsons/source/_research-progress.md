@@ -49,6 +49,8 @@
 - `band_00007` Beautiful Bastards
 - `band_00008` Peshata
 
+Všechny profily kapel `00002–00008` byly následně doplněny do úplné struktury: stabilní `key`, `identity_id`, aliasy, město a země, rok vzniku, žánry a klasifikace, oficiální a další ověřené URL, logo (null, pokud nebylo ověřeno), historie, první koncert, současní a bývalí členové, diskografie, kontakty a zdroje. Neznámé údaje zůstávají null nebo prázdné.
+
 ### Nová místa
 
 - `venue_00002` Hala Depo 2015, Plzeň
@@ -71,6 +73,7 @@ Nové samostatné source profily:
 - `jsons/source/source_ne.json` – oficiální zpráva Nežfaleš po turné
 - `jsons/source/source_to.json` – oficiální novinky Totálního nasazení
 - `jsons/source/source_sm.json` – skupina předprodejů SMS Ticket
+- `jsons/source/source_band_profiles.json` – 23 samostatných důkazních záznamů k úplným profilům sedmi kapel
 
 Každý nový event, band a venue má vlastní `sources[]` s URL a vysvětlením, co zdroj dokládá. Zdrojové profily mají vazby v poli `links[]`.
 
@@ -103,13 +106,15 @@ Používají se pouze oddělené typové indexy:
 ## Otevřené body po této jednotce
 
 - U části venue je GPS ponecháno jako `null`; doplnit pouze po ověření konkrétního prostoru.
-- U nově založených kapel je diskografie prázdná, pokud nebyla v této jednotce samostatně ověřena. Při dalším průchodu profily doplnit, nikoli domýšlet.
+- U The Fialky existuje rozpor v oficiálních podkladech ohledně příchodu Toma (říjen 2001 vs. říjen 2002); obě varianty jsou zachovány.
+- U Deratizérů Bandzone uvádí současná jména členů bez nástrojů; historická sestava z oficiálního archivu je oddělena a není vydávána za aktuální.
+- U Peshaty není u všech vydání doložen fyzický formát ani rok na oficiálním webu; diskografie obsahuje pouze doložené roky a typy nosičů.
 - Při budoucí změně turné znovu ověřit obousměrnou integritu `_tour.json` ↔ `event.tour_id` ↔ event index.
 - Názvy a sestavy zastávek jsou doloženy jednotlivými stránkami Bandzone; hlavní trojice kapel je potvrzena oficiálními stránkami The Fialky, Totálního nasazení, Nežfaleš a SMS Ticket.
 
 ## Další konkrétní krok
 
-Po kontrole integrity pokračovat v dříve rozpracované větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
+Dokončit audit úplnosti sedmi profilů kapel: ověřit chybějící odkazy na sociální sítě a loga, doplnit diskografii jen podle ověřených vydání a zkontrolovat, zda mají source profily samostatné odkazy pro každé pole. Poté pokračovat v dříve rozpracované větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
 
 ## Pravidla pokračování
 
