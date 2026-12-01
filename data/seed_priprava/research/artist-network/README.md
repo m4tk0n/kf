@@ -733,3 +733,10 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založen samostatný event event-iq60-tranovice-festival-1982, s potvrzenou účastí IQ:60. Přesné datum a fyzické místo/usedlost nejsou známy, proto zůstává venue null.
 - Tato akce není sloučena s pozdější přehlídkou popsanou ve Voknovinách 1988/04; její rok není bezpečně přiřazen k některému ročníku.
 - Katalog: **16 kapel, 15 akcí, 7 míst, 0 turné, 35 zdrojů**. Produkční import neproveden.
+
+
+## Oprava názvů event souborů IQ:60
+
+- Akce s doloženým rokem 1982 jsou nyní v `event_1982_iq.json`; akce s doloženým rokem 1983 v `event_1983_iq.json`, i když přesný den není znám. Neznámé přesné datum se zapisuje jako `date_from:null` a `date_to:null`, doložený rok do pole `year`.
+- `event_unknown_iq.json` zůstává pouze pro třanovickou přehlídku z Voknovin, u níž není doložen ani rok.
+- Metodika kapitoly 10 byla upravena, aby se soubory třídily podle známého roku konání, nikoli podle úplnosti data.
