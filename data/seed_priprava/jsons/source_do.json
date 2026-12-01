@@ -2803,5 +2803,63 @@
         "evidence": "Dobová recenze člena Houby popisuje odehraný koncert."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-nova-paka-2006",
+    "url": "https://archiv.houba.info/recenze.php?recenze=391",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Nová Paka, Sekec Mazec (8. 4. 2006)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí VHS, Houba, Vysoké Napětí a TASS.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-vhs-vysoke-napeti-tass-nova-paka-2006-04-08",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobová recenze potvrzuje pořadí VHS, Houba, Vysoké Napětí a TASS."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Dobová recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-pardubice-2006",
+    "url": "https://archiv.houba.info/recenze.php?recenze=392",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Pardubice, Žlutý pes (15. 4. 2006)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí Márdi, Houba, Volant, N.V.Ú. a VPR.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-mardi-volant-nvu-vpr-pardubice-2006-04-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobová recenze potvrzuje pořadí Márdi, Houba, Volant, N.V.Ú. a VPR."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Dobová recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
   }
 ]
