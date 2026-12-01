@@ -263,7 +263,13 @@
     "band-krasne-nove-stroje": "band_kr.json",
     "band-masomlejn": "band_ma.json",
     "band-burinky-ii": "band_bu.json",
-    "band-modry-tanky": "band_mt.json"
+    "band-modry-tanky": "band_mt.json",
+    "band-krokoband": "band_kro.json",
+    "band-ciment": "band_ciment.json",
+    "band-tublatanka": "band_tublatanka.json",
+    "band-z-kopce": "band_zkopce.json",
+    "band-dunaj": "band_dunaj.json",
+    "band-laura-a-jeji-tygri": "band_laura.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -400,7 +406,9 @@
     "event-hnf-last-concert-zalak-1988-12-11-ostrava": "event_1988_hn.json",
     "event-hnf-premiere-zborna-1985-11-02-jihlava": "event_1985_zo.json",
     "event-hnf-10-let-punku-1986-10-04": "event_1986_10.json",
-    "event-rockfest-87-1987-04-24-26-praha": "event_1987_rf.json"
+    "event-rockfest-87-1987-04-24-26-praha": "event_1987_rf.json",
+    "event-rockovy-kolotoc-1987-04-11-bratislava": "event_1987_rc.json",
+    "event-certovo-kolo-1987-10-26-bratislava": "event_1987_ck.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -519,7 +527,9 @@
     "venue-palac-kultury-maly-sal-praha": "venue_pa.json",
     "venue-lucerna-velky-sal-praha": "venue_lu.json",
     "venue-klub-zalak-ostrava": "venue_za.json",
-    "venue-palac-kultury-praha": "venue_pk.json"
+    "venue-palac-kultury-praha": "venue_pk.json",
+    "venue-mlada-garda-bratislava": "venue_mlada_garda.json",
+    "venue-sportova-hala-pasienky-bratislava": "venue_pasienky.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -856,6 +866,15 @@
     "source-hnf-rockfest-87-phr": "source_hr.json",
     "source-hnf-rockfest-87-recording": "source_hr.json",
     "source-hnf-palac-kultury-address": "source_hr.json",
-    "source-hnf-reunion-studio-2021": "source_hr.json"
+    "source-hnf-reunion-studio-2021": "source_hr.json",
+    "source-hnf-rockovy-kolotoc-zona-a": "source_hr.json",
+    "source-hnf-rockovy-kolotoc-video": "source_hr.json",
+    "source-hnf-rockovy-kolotoc-setlist": "source_hr.json",
+    "source-hnf-mlada-garda-address": "source_hr.json",
+    "source-hnf-certovo-kolo-zp-report": "source_hr.json",
+    "source-hnf-certovo-kolo-fragment-review": "source_hr.json",
+    "source-hnf-certovo-kolo-zona-a": "source_hr.json",
+    "source-hnf-pasienky-address": "source_hr.json",
+    "source-hnf-pasienky-architecture": "source_hr.json"
   }
 }
