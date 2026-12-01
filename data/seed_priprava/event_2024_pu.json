@@ -1,0 +1,294 @@
+[
+  {
+    "type": "event",
+    "key": "event-punk-metal-session-na-fialce-2024-09-28-pribram",
+    "name": "Punk – Metal Session na Fialce",
+    "name_normalized": "punkmetalsessionnafialce",
+    "event_type": "concert",
+    "date_from": "2024-09-28",
+    "date_to": "2024-09-28",
+    "time_start": "20:00:00",
+    "time_end": "23:59:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Příbram",
+    "venue_key": "venue-bowling-fialka-pribram",
+    "venue": "Bowling Fialka",
+    "address": null,
+    "postal_code": null,
+    "description": "Punk-metalový večer v Bowling Fialka v Příbrami.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-soukromey-pozemek",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2024-09-28",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-punkmetal-2024"
+        ]
+      },
+      {
+        "band_key": "band-zasekly-stroje",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2024-09-28",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-punkmetal-2024"
+        ]
+      },
+      {
+        "band_key": "band-hospoda",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2024-09-28",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-punkmetal-2024"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-soukromey-punkmetal-2024",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-soukromey-fialka-venue",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "detail-event-page_and_official_venue_profile",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-punk-u-datla-2024-11-02-blatna",
+    "name": "PUNK U DATLA!",
+    "name_normalized": "punkudatla",
+    "event_type": "concert",
+    "date_from": "2024-11-02",
+    "date_to": "2024-11-02",
+    "time_start": "20:00:00",
+    "time_end": "23:59:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Blatná",
+    "venue_key": "venue-hospoda-u-datla-blatna",
+    "venue": "Hospoda U Datla",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert dvou příbramských kapel v Hospodě U Datla v Blatné.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zasekly-stroje",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2024-11-02",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-punkudatla-2024"
+        ]
+      },
+      {
+        "band_key": "band-soukromey-pozemek",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2024-11-02",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-punkudatla-2024"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-soukromey-punkudatla-2024",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-soukromey-datla-venue",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "detail-event-page",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-punk-no-iii-2024-12-14-chomutov",
+    "name": "Punk No III.",
+    "name_normalized": "punknoiii",
+    "event_type": "festival",
+    "date_from": "2024-12-14",
+    "date_to": "2024-12-15",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Chomutov",
+    "venue_key": null,
+    "venue": "Klub Dole",
+    "address": null,
+    "postal_code": null,
+    "description": "Dvoudenní punkový koncertní program v Klubu Dole v Chomutově; Bandzone uvádí šest kapel.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-haj-hou",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2024-12-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-soukromey-punkno3-2024"
+        ]
+      },
+      {
+        "band_key": "band-the-waste",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2024-12-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-soukromey-punkno3-2024"
+        ]
+      },
+      {
+        "band_key": "band-ztrata-casu",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2024-12-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-soukromey-punkno3-2024"
+        ]
+      },
+      {
+        "band_key": "band-soukromey-pozemek",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2024-12-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-soukromey-punkno3-2024"
+        ]
+      },
+      {
+        "band_key": "band-plesnivy-fazole",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2024-12-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-soukromey-punkno3-2024"
+        ]
+      },
+      {
+        "band_key": "band-stamp-out-system",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2024-12-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-soukromey-punkno3-2024"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.9,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-soukromey-punkno3-2024",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "archivní_event_page",
+    "checked_at": "2026-12-01",
+    "notes": "Akce je v archivu minulých koncertů, ale jednotlivé sety nemají post-event potvrzení; účasti zůstávají announced."
+  }
+]
