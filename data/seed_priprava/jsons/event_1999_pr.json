@@ -154,6 +154,17 @@
           "date_from",
           "city"
         ]
+      },
+      {
+        "source_key": "source-houba-historical-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
       }
     ],
     "notes": "Archiv Biblbroxx uvádí datum 19. 6. 1999, Kamennou u Jihlavy a účast Prawdy (PL) spolu s dalšími vypsanými kapelami. Přesné místo konání není uvedeno."
