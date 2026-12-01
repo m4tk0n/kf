@@ -1,0 +1,93 @@
+[
+  {
+    "type": "event",
+    "key": "event-mdc-barackca-dimenzia-x-2026-05-14-kosice",
+    "name": "M.D.C. [USA], Barackca [HU], Dimenzia X [SK]",
+    "name_normalized": "mdcusabarackcahudimenziaxsk",
+    "event_type": "concert",
+    "date_from": "2026-05-14",
+    "date_to": "2026-05-14",
+    "time_start": "18:00:00",
+    "time_end": "22:00:00",
+    "city": "Košice",
+    "venue_key": "venue-collosseum-club-kosice",
+    "venue": "Collosseum Club",
+    "address": "Vrátna 639/70, 040 01 Košice",
+    "description": "Oficiální program Collosseum: otevření 18:00, Dimenzia X 19:00–19:45, Barackca 20:00–20:45 a M.D.C. 21:00–22:00.",
+    "official_url": "https://collosseum.sk/2026/02/11/m-d-c-usa-barackca-hu/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-14",
+        "time_play": "19:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-mdc-2026-collosseum"
+        ]
+      },
+      {
+        "band_key": "band-barackca",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-14",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-mdc-2026-collosseum"
+        ]
+      },
+      {
+        "band_key": "band-mdc-millions-of-dead-cops",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-14",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-mdc-2026-collosseum"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-mdc-2026-collosseum",
+        "role": "official_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "bands.time_play",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-collosseum-visitkosice",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Oficiální program Collosseum: otevření 18:00, Dimenzia X 19:00–19:45, Barackca 20:00–20:45 a M.D.C. 21:00–22:00.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]

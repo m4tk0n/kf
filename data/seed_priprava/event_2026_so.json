@@ -1,0 +1,194 @@
+[
+  {
+    "type": "event",
+    "key": "event-sos-fest-xi-2026-06-19-jesenik",
+    "name": "SOS FEST VOL. XI",
+    "name_normalized": "sosfestvolxi",
+    "event_type": "festival",
+    "date_from": "2026-06-19",
+    "date_to": "2026-06-19",
+    "time_start": "20:00:00",
+    "time_end": "23:55:00",
+    "city": "Jeseník",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "description": "Archiv uvádí pouze Proti Směru. Fyzické místo a úplný program nebyly dohledány; venue_key zůstává null.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-19",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-sos-fest-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-sos-fest-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Archiv uvádí pouze Proti Směru. Fyzické místo a úplný program nebyly dohledány; venue_key zůstává null.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-sobepunk-vol-i-2026-08-08-sobeslav",
+    "name": "Soběpunk vol. I",
+    "name_normalized": "sobepunkvoli",
+    "event_type": "festival",
+    "date_from": "2026-08-08",
+    "date_to": "2026-08-08",
+    "time_start": "20:00:00",
+    "time_end": "23:55:00",
+    "city": "Soběslav",
+    "venue_key": "venue-plovarna-sobeslav",
+    "venue": "Plovárna Soběslav",
+    "address": "Na Petříně, 392 01 Soběslav",
+    "description": "Archiv uvádí Proti Směru a Plovárnu Soběslav. Další účinkující ani nezávislý post-event doklad nebyli nalezeni; GPS je orientační bod Plovárny.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-sobepunk-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-sobepunk-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-plovarna-sobeslav-city",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Archiv uvádí Proti Směru a Plovárnu Soběslav. Další účinkující ani nezávislý post-event doklad nebyli nalezeni; GPS je orientační bod Plovárny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-soya-fest-2026-06-06-lesonice",
+    "name": "Soya fest! 2026",
+    "name_normalized": "soyafest2026",
+    "event_type": "festival",
+    "date_from": "2026-06-06",
+    "date_to": "2026-06-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Lesonice u Moravského Krumlova",
+    "venue_key": "venue-soyahaus-lesonice",
+    "venue": "SoyaHaus",
+    "address": null,
+    "description": "Bandzone novinka kapely avizuje Soya fest dne 6. 6. 2026; Darkzin potvrzuje akci a venue SoyaHaus. Kompletní line-up a čas nejsou doloženy.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-dimenzia-x-2026-soya-bandzone",
+          "source-soya-fest-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-dimenzia-x-2026-soya-bandzone",
+        "role": "band_official_event_announcement",
+        "supports": [
+          "date_from",
+          "bands",
+          "city"
+        ]
+      },
+      {
+        "key": "source-soyahaus-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Bandzone novinka kapely avizuje Soya fest dne 6. 6. 2026; Darkzin potvrzuje akci a venue SoyaHaus. Kompletní line-up a čas nejsou doloženy.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]
