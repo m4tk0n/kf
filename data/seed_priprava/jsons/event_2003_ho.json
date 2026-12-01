@@ -463,5 +463,135 @@
       }
     ],
     "notes": "Pořadí PSP a Houby je v recenzi formulováno nejistě ('tuším', 'myslím'); Aurora a Sunscreen jsou potvrzeny jako následující kapely. Houba měla hrát kolem 18:00."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-utulek-fest-usti-2003-06-20",
+    "name": "Útulek Fest 2003 – Houba + Iné Kafe + další",
+    "name_normalized": "utulek fest 2003 houba ine kafe",
+    "event_type": "festival",
+    "date_from": "2003-06-20",
+    "date_to": "2003-06-20",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ústí nad Labem",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Útulek Fest 2003. Dobová recenze pořadatele uvádí v pořadí Tryskáči, Cool People, Houba, Intimní život, Glory Days, Radost, Iné Kafe a Už jsme doma. Festival začal přibližně o 30 minut později kvůli čekání na zvukaře.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-tryskaci-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-cool-people-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-intimni-zivot-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-glory-days-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-radost-unknown",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-ine-kafe-sk",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-uz-jsme-doma-cz",
+        "role": "performer",
+        "sort_order": 8,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-utulek-fest-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí kapel a průběh festivalu popisuje dobová recenze Martíčka. Přesné místo konání v článku není uvedeno."
   }
 ]
