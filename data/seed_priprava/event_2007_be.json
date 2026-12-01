@@ -1,0 +1,210 @@
+[
+  {
+    "type": "event",
+    "key": "event-bella-fica-bozak-2007-05-05-teplice",
+    "name": "Bella Fica, In Public Ill, Tryskáči a Punk Floid",
+    "name_normalized": "bellaficainpublicilltryskaciapunkfloid",
+    "event_type": "concert",
+    "date_from": "2007-05-05",
+    "date_to": "2007-05-05",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Teplice",
+    "venue_key": "venue-bozak-teplice",
+    "venue": "Club Božák",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v teplickém klubu Božák. Archiv In Public Ill i archiv Punk Floid shodně uvádějí In Public Ill, Bella Fica, Tryskáči a Punk Floid.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-in-public-ill",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007",
+          "source-bella-fica-punkfloid-bozak-2007"
+        ]
+      },
+      {
+        "band_key": "band-tryskaci",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007",
+          "source-bella-fica-punkfloid-bozak-2007"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007",
+          "source-bella-fica-punkfloid-bozak-2007"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-inpublicill-bozak-2007",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-bella-fica-punkfloid-bozak-2007",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "two_independent_band_concert_archives",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-bella-fica-rumburk-2007-12-15",
+    "name": "Bella Fica, Brajgl, Zpraku! a Houba",
+    "name_normalized": "bellaficabrajglzprakuahouba",
+    "event_type": "concert",
+    "date_from": "2007-12-15",
+    "date_to": "2007-12-15",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Rumburk",
+    "venue_key": null,
+    "venue": "RC Sklep / Hudební klub Netopýr",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Rumburku. Retrospektivní report Houby potvrzuje Bella Fica, Brajgl, Zpraku! a Houba; Bella Fica vystoupila jako první. Report místo označuje RC Sklep, koncertní archiv Houby uvádí Hudební klub Netopýr.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      },
+      {
+        "band_key": "band-brajgl",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      },
+      {
+        "band_key": "band-zpraku",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-houba-rumburk-2007",
+        "role": "post_event_report",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-bella-fica-houba-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Venue nebylo založeno: rozpor RC Sklep vs. Hudební klub Netopýr zatím neumožňuje bezpečně určit fyzický prostor."
+  }
+]
