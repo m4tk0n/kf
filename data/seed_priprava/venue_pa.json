@@ -55,5 +55,51 @@
     ],
     "verification_level": "address_verified",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-palac-kultury-maly-sal-praha",
+    "name": "Palác kultury – Malý sál",
+    "name_normalized": "palackulturymalysal",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický Malý sál Paláce kultury v Praze; doložen jako scéna Tvrdé jádro festivalu Rockfest ’88 dne 1. 4. 1988.",
+    "operator": null,
+    "venue_type": "concert_hall",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.91,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-rockfest-88-ustr-poster",
+        "role": "historical_event_program",
+        "supports": [
+          "name",
+          "city",
+          "event_history"
+        ]
+      }
+    ],
+    "verification_level": "historical_event_listing_only",
+    "notes": "Konkrétní sál je uveden na archivním festivalovém plakátu. Adresa ani GPS nejsou z tohoto zdroje doloženy."
   }
 ]
