@@ -15,7 +15,7 @@
     "genre": "punk",
     "genre_id": null,
     "classification": "priority_cz_sk_punk",
-    "description": "Liberecká punková kapela založená přibližně v roce 1983. První sestavu tvořili Ivan Macháček (kytara, zpěv), Mirek Macháček (baskytara, zpěv) a Tomáš Hájíček (bicí, zpěv). V roce 1984 vystoupila na podzimním festivalu v Ostrově nad Ohří; později se skupina odmlčela a v letech 1989–1991 znovu působila.",
+    "description": "Liberecká punková kapela založená přibližně v roce 1983. První sestavu tvořili Ivan Macháček (kytara, zpěv), Mirek Macháček (baskytara, zpěv) a Tomáš Hájíček (bicí, zpěv). V roce 1984 vystoupila na přehlídce rockových skupin v Ostrově nad Ohří. Na jaře 1985 hrála jako neoficiální předkapela Mopedu v libereckém klubu SSM Plamen. V létě 1985 odehrála další dvě vystoupení v Liberci a jedno v Přelouči v sestavě s Martinem Týmou na baskytaru. První období kapely skončilo derniérou na libereckých kolejích na podzim 1986; v roce 1989 se obnovila pod názvem Hubert Macháně.",
     "website_url": "http://www.hubertmachane.cz/",
     "facebook_url": null,
     "bandzone_url": null,
@@ -31,9 +31,36 @@
     ],
     "formed": 1983,
     "members": [],
-    "discography": [],
+    "discography": [
+      {
+        "year": 1984,
+        "title": "Ostrov nad Ohří 84",
+        "format": "MC",
+        "reissue": false
+      },
+      {
+        "year": 1985,
+        "title": "Live in Reichenberg",
+        "format": "MC",
+        "reissue": false
+      },
+      {
+        "year": 1985,
+        "title": "Oi! Oi! Hubert Macháně – A 64 – FPB",
+        "format": "MC",
+        "reissue": false
+      },
+      {
+        "year": 1991,
+        "title": "Zazdili nám WC",
+        "format": "LP",
+        "reissue": false
+      }
+    ],
     "event_ids": [
-      "event-oi-oi-hubert-machane-ostrov-1984-10-06"
+      "event-oi-oi-hubert-machane-ostrov-1984-10-06",
+      "event-oi-oi-hubert-machane-liberec-plamen-1985-spring",
+      "event-oi-oi-hubert-machane-liberec-dormitories-1986"
     ],
     "sources": [
       {
@@ -55,11 +82,18 @@
           "description",
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-projektpunk",
+        "role": "discography",
+        "supports": [
+          "discography"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "ČT datuje vznik přibližně do roku 1983 a potvrzuje účast na ostrovském festivalu 1984; Punk.cz doplňuje dobový kontext a sestavu. Přesný den a konkrétní místo vystoupení jsou přiřazeny k přehlídce 6. 10. 1984 podle shody sezóny, města a typu akce; jde o výzkumné propojení, nikoli přímou citaci data z profilu kapely."
+    "notes": "Punk.cz (první osoba) potvrzuje koncert na podzimním festivalu v Ostrově 1984 mezi Babaletem a MCH Bandem; na jaře 1985 neoficiální předkapelu Mopedu v klubu SSM Plamen; po změně baskytaristy na Martina Týmu dvě další vystoupení v Liberci a jedno v Přelouči; zrušený koncert v klubu Na Chmelnici; konec sestavy v létě 1986. ČT Bigbít upřesňuje derniéru na libereckých kolejích na podzim 1986 a uvádí dochované nahrávky. Dvě další liberecká vystoupení a jedno v Přelouči nemají přesné datum ani venue, proto nejsou samostatně rozepisována. Zrušený koncert Na Chmelnici není evidován jako uskutečněná akce."
   }
 ]
