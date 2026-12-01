@@ -1,0 +1,121 @@
+[
+  {
+    "type": "event",
+    "key": "event-houba-vision-days-nezfales-2026-01-23-usti",
+    "name": "Houba, Vision Days a Nežfaleš… v Dům kultury",
+    "name_normalized": "houbavisiondaysanezfalesdumkultury",
+    "event_type": "concert",
+    "date_from": "2026-01-23",
+    "date_to": "2026-01-23",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ústí nad Labem",
+    "venue_key": "venue-dum-kultury-usti",
+    "venue": "Dům kultury",
+    "address": "Velká hradební 19, 400 01 Ústí nad Labem",
+    "postal_code": "40001",
+    "description": "Line-up: Houba, Vision Days, Nežfaleš, Blank Out a The Fialky.",
+    "official_url": null,
+    "organizer": "Kečup",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-vision-days-jan23-bandzone-event",
+          "source-houba-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-vision-days-jan23-bandzone-event",
+          "source-vision-days-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-vision-days-jan23-bandzone-event",
+          "source-nezfales-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-blank-out",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-vision-days-jan23-bandzone-event",
+          "source-blank-out-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-the-fialky",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-vision-days-jan23-bandzone-event",
+          "source-the-fialky-bandzone-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-vision-days-jan23-bandzone-event",
+        "role": "event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "address",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-vision-days-bandzone-archive-2026",
+        "role": "artist_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail_and_artist_archive",
+    "checked_at": "2026-12-01",
+    "notes": null
+  }
+]

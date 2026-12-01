@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Drtimosaz – Kravál v Tachovský, PUNKOVÝ ŽNĚ vol.3 a Podzimní bouře",
+  "current_batch": "Vision Days – první část archivu 2026",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 37,
-    "events": 15,
-    "venues": 12,
-    "sources": 63
+    "bands": 45,
+    "events": 18,
+    "venues": 15,
+    "sources": 77
   },
   "completed_paths": [
     {
@@ -119,6 +119,33 @@
       "path": [
         "band-drtimosaz",
         "event-kraval-v-tachovsky-2026-01-31-plzen"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-houba-vision-days-nezfales-2026-01-23-usti",
+        "band-houba"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-na-snehu-fest-v-2026-03-14-jihlava",
+        "band-punk-floid"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-spuntqane-vision-days-houba-2026-04-18-nova-role",
+        "band-spuntqane"
       ]
     }
   ],
@@ -340,6 +367,60 @@
       "depth": 1,
       "status": "open",
       "description": "Ověřit, zda Bijolit skutečně vystoupil na Podzimní bouři 14. 11. 2026; Bandzone jej uvádí, report popisuje pouze tři jiné kapely."
+    },
+    {
+      "key": "expand-houba-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Houby a navazující punkové akce."
+    },
+    {
+      "key": "expand-nezfales-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Nežfaleš a navazující punkové akce."
+    },
+    {
+      "key": "expand-blank-out-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Blank Out."
+    },
+    {
+      "key": "expand-driak-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Driáku a navazující punkové akce."
+    },
+    {
+      "key": "expand-pum-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv P.U.M. a navazující punkové akce."
+    },
+    {
+      "key": "expand-izs-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv I.Z.S. a navazující punkové akce."
+    },
+    {
+      "key": "expand-spuntqane-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv ŠpuntQaně a navazující punkové akce."
+    },
+    {
+      "key": "expand-the-fialky-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv The Fialky a navazující punkové akce."
+    },
+    {
+      "key": "expand-vision-days-remaining-2026-archive",
+      "depth": 3,
+      "status": "open",
+      "description": "Zpracovat zbývající koncerty z 2026 archivu Vision Days: 22.5. Tři sestry 41 let; 5.6. Něco jako Punk do Police; 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 30.7. Totáči & Vision Days; 15.8. Világoš fest; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit každou vazbu v detailu a doplnit kompletní line-up."
     }
   ],
   "notes": [
@@ -354,6 +435,8 @@
     "Přidán HARDCORE PUNK FEST 15. 8. 2026 v Rock Hill music clubu; Bandzone uvádí Antivirus (Brazílie), Khatano, Zákaz konzumace a Bulač. Khatano je metal-hardcore, proto zůstává unclassified.",
     "Profily Odpad, P.V.A., Stará Pešatová, Atomová Mihule a Kudla v zádech byly doplněny podle přímého detailu Bandzone PUNK FEST Mírovka; Odpad je podle detailu z Martina (SK), nikoli z Žiliny.",
     "Přidány tři další akce z archivu Drtimosaz: Kravál v Tachovský 31. 1., PUNKOVÝ ŽNĚ vol.3 9. 5. a Podzimní bouře 14. 11. 2026. U Punkových žní Bandzone uvádí devět kapel, report potvrzuje osm; Bijolit zůstává announced. U Podzimní bouře Bandzone uvádí čtyři kapely, report potvrzuje tři; Bijolit zůstává announced.",
-    "Festival na ulici 2026 (14.–22. 8.) zůstává otevřenou úlohou, protože program zahrnuje osm scén a 142 vystoupení; nebyl vytvořen neúplný festivalový event."
+    "Festival na ulici 2026 (14.–22. 8.) zůstává otevřenou úlohou, protože program zahrnuje osm scén a 142 vystoupení; nebyl vytvořen neúplný festivalový event.",
+    "Z archivu Vision Days byly zpracovány koncerty 23. 1. (Dům kultury Ústí), 14.–15. 3. (Punkáči na sněhu fest V.) a 18. 4. (KD Nová Role), vždy s úplným line-upem a časy, pokud je zdroj uvádí.",
+    "Darkzin uvádí vznik Vision Days 1990, GoOut 1993; formed zůstává null kvůli rozporu."
   ]
 }

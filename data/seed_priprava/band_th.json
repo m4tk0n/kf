@@ -1,0 +1,67 @@
+[
+  {
+    "type": "band",
+    "key": "band-the-fialky",
+    "name": "The Fialky",
+    "name_normalized": "thefialky",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": null,
+    "website": "https://thefialky.cz/",
+    "website_domain": "thefialky.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/thefialky",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "2000",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.93,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-the-fialky-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "formed",
+          "website",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-vision-days-jan23-bandzone-event",
+        "role": "event_listing",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

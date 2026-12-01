@@ -36,7 +36,15 @@
     "band-dbh": "band_db.json",
     "band-ctyrlistek": "band_ct.json",
     "band-vypity-lahvace": "band_vy.json",
-    "band-pod-stolem": "band_po.json"
+    "band-pod-stolem": "band_po.json",
+    "band-houba": "band_ho.json",
+    "band-nezfales": "band_ne.json",
+    "band-blank-out": "band_bl.json",
+    "band-driak": "band_dr.json",
+    "band-pum": "band_pu.json",
+    "band-izs": "band_iz.json",
+    "band-spuntqane": "band_sp.json",
+    "band-the-fialky": "band_th.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -53,7 +61,10 @@
     "event-stenly-fest-2026-06-13-plzen": "event_2026_st.json",
     "event-punkovy-zne-vol-3-2026-05-09-zerovice": "event_2026_pu.json",
     "event-podzimni-boure-2026-11-14-plzen": "event_2026_po.json",
-    "event-kraval-v-tachovsky-2026-01-31-plzen": "event_2026_kr.json"
+    "event-kraval-v-tachovsky-2026-01-31-plzen": "event_2026_kr.json",
+    "event-houba-vision-days-nezfales-2026-01-23-usti": "event_2026_ho.json",
+    "event-punkaci-na-snehu-fest-v-2026-03-14-jihlava": "event_2026_pu.json",
+    "event-spuntqane-vision-days-houba-2026-04-18-nova-role": "event_2026_sp.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -67,7 +78,10 @@
     "venue-kulturni-dum-mirovka": "venue_ku.json",
     "venue-plzenska-formanka-plzen": "venue_pl.json",
     "venue-letni-parket-zerovice": "venue_le.json",
-    "venue-hospoda-tachovska-plzen": "venue_ho.json"
+    "venue-hospoda-tachovska-plzen": "venue_ho.json",
+    "venue-dum-kultury-usti": "venue_du.json",
+    "venue-delnicky-dum-jihlava": "venue_de.json",
+    "venue-kulturni-dum-nova-role": "venue_kd.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -132,6 +146,20 @@
     "source-pod-stolem-bandzone-profile": "source_po.json",
     "source-vypity-lahvace-bandzone-profile": "source_vy.json",
     "source-hospoda-tachovska-stagezone-profile": "source_ho.json",
-    "source-hospoda-tachovska-plzenskahudba-profile": "source_ho.json"
+    "source-hospoda-tachovska-plzenskahudba-profile": "source_ho.json",
+    "source-vision-days-bandzone-archive-2026": "source_vi.json",
+    "source-vision-days-darkzin-profile": "source_vi.json",
+    "source-vision-days-jan23-bandzone-event": "source_ho.json",
+    "source-punkaci-na-snehu-bandzone-event": "source_pu.json",
+    "source-spuntqane-visiondays-houba-bandzone-event": "source_sp.json",
+    "source-houba-bandzone-profile": "source_ho.json",
+    "source-nezfales-bandzone-profile": "source_ne.json",
+    "source-blank-out-bandzone-profile": "source_bl.json",
+    "source-driak-bandzone-profile": "source_dr.json",
+    "source-pum-bandzone-profile": "source_pu.json",
+    "source-izs-bandzone-profile": "source_iz.json",
+    "source-spuntqane-bandzone-profile": "source_sp.json",
+    "source-the-fialky-bandzone-profile": "source_th.json",
+    "source-kd-nova-role-official-profile": "source_kd.json"
   }
 }

@@ -632,3 +632,16 @@ Přímý detail Bandzone potvrzuje: Odpad – Martin (SK), punk-rock; P.V.A. –
 - Další ověřovací úkoly: detailní line-up Kraválu v Tachovský a skutečná účast Bijolitu na Podzimní bouři.
 
 Aktuální počty: 37 kapel, 15 akcí, 12 míst, 63 zdrojů.
+
+
+## Vision Days – první část koncertního archivu 2026 (2026-12-01)
+
+- **23. 1. 2026 – Houba, Vision Days a Nežfaleš…**, Dům kultury, Ústí nad Labem. Kompletní line-up: Houba, Vision Days, Nežfaleš, Blank Out a The Fialky. Bandzone uvádí adresu Velká hradební 19, 400 01 Ústí nad Labem.
+- **14.–15. 3. 2026 – Punkáči na sněhu fest V.**, Dělnický dům, Jihlava. Otevření 17:00, začátek 18:00, konec 02:00. Kompletní line-up: Punk Floid, Houba, Vision Days, Driák, P.U.M a I.Z.S. Adresa místa: Žižkova 1696/15, 586 01 Jihlava.
+- **18. 4. 2026 – ŠpuntQaně, Vision Days a Houba**, Kulturní dům Nová Role. Kompletní line-up: ŠpuntQaně, Vision Days a Houba. Oficiální městský zdroj potvrzuje adresu Chodovská 236/6, 362 25 Nová Role.
+- Doplněny profily Houba (Ústí nad Labem, punk-rock, 1995), Nežfaleš (Praha, punk-rock'n'roll, 2002), Blank Out (Kolín, punk-rock), Driák (Lánov, punk-rock, 2003), P.U.M (Praha, metal-punk, 2010), I.Z.S. (Havlíčkův Brod, punk, vznik na přelomu 2024/2025), ŠpuntQaně (Andělská Hora, punk-rock, 2003) a The Fialky (Praha, punk-rock, 2000).
+- Založena místa Dům kultury, Ústí nad Labem; Dělnický dům, Jihlava; Kulturní dům Nová Role. U Nové Role byla adresa a souřadnice převzata z oficiálního webu města.
+- Profil Vision Days má rozpor v roce vzniku: Darkzin uvádí 1990, GoOut 1993; pole formed zůstává null.
+- Další krok: zpracovat zbývajících 13 položek archivu Vision Days z roku 2026, vždy ověřit účast v detailu akce a uložit kompletní line-up.
+
+Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.

@@ -1,0 +1,65 @@
+[
+  {
+    "type": "band",
+    "key": "band-blank-out",
+    "name": "Blank Out",
+    "name_normalized": "blankout",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Kolín",
+    "city_id": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/blankout",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.93,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-blank-out-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-vision-days-jan23-bandzone-event",
+        "role": "event_listing",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-kulturni-dum-nova-role",
+    "name": "Kulturní dům Nová Role",
+    "name_normalized": "kulturnidumnovarole",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nová Role",
+    "address": "Chodovská 236/6, 362 25 Nová Role",
+    "postal_code": "36225",
+    "latitude": 50.270621,
+    "longitude": 12.784255,
+    "website": "https://www.novarole.cz/",
+    "website_domain": "novarole.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 353 176 323",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Městský kulturní dům v Nové Roli.",
+    "operator": "Město Nová Role",
+    "venue_type": "cultural_house",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-kd-nova-role-official-profile",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "latitude",
+          "longitude",
+          "website",
+          "phone"
+        ]
+      },
+      {
+        "key": "source-spuntqane-visiondays-houba-bandzone-event",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "official_city_venue_profile",
+    "notes": "Souřadnice převzaty z oficiální stránky města."
+  }
+]
