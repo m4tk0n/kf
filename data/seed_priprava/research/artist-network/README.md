@@ -417,3 +417,15 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Další doložená personální větev: Jiří Prokš a Dana Kalous z Radegastu přešli v roce 1986 do Masomlejnu. Jiří Pavlica (ex-Klec) nastoupil do Radegastu na podzim 1988.
 - Otevřeno: datum a přesná restaurace Družba; ostravské krajské kolo Rockfestu v prosinci 1987; konkrétní data koncertů 1985–1989.
 - Aktuální počty: **299 kapel, 161 akcí, 124 míst, 383 zdrojů**. Všechny entity pending. Produkční import zakázán.
+
+
+## IQ:60 – koncertní síť a návrat (2026-12-01)
+
+- Opraven existující profil **IQ:60** podle ČT Bigbít a rozhovoru s Jaroslavem „Semišem“ Sonnkem: vznik na přelomu 1981/82, první sestava, obnovení 1987–1988 a návrat v roce 2015. Doplněny doložené historické sestavy a současné personální změny; kapela zůstává pending.
+- Z Bandzone archivu doplněn koncert **Inseminační stanice + IQ:60 + Mletý Standard** v Rock Hill music clubu v Ostravě 18.9.2021. Je evidován jako event_status unknown, protože archivní položka sama není post-event důkazem.
+- Zpracován koncert **IQ:60 – 44 let** (3.10.2026, Rock Hill music club, Ostrava) s Mletým Standardem a polskými The Thinners. Datum a program potvrzují Bandzone a Bandsintown; skutečné odehrání zůstává unknown.
+- Zpracován **Punkdistrofest Vol. II** (10.10.2026, Modrá Vopice, Praha) s kompletním programem 11 kapel. Dodatečné video IQ:60 – Amore Tullamore z 24.11.2026 potvrzuje skutečné vystoupení IQ:60; ostatní účasti zůstávají announced. Označení „IQ:60 (pre Radegast)“ nebylo chybně převedeno na účast Radegastu.
+- Založeny minimální profily Mletý Standard, The Thinners (PL), Posilový autobus, Rumble Ansamble a Zvýšený riziko. Zahraniční The Thinners jsou evidováni pouze jako účinkující české akce, jejich samostatná historie se nerozšiřuje.
+- Historické prameny dále potvrzují Létorocky v Žilině (prosinec 1982), pražskou Valnou hromadu (únor 1983) a říjnovou přehlídku v Třanovicích s Radegastem, PBK & Blues, IQ:60 a Brachyblastem. Přesná data a některé fyzické prostory nejsou známy; zůstaly otevřené úlohy, žádné datum ani venue nebyly domyšleny.
+- Cesty rozšířeny do hloubky 2 přes Inseminační stanici, Mletý Standard, The Thinners a další účinkující Punkdistrofestu. Nové záznamy jsou pending; žádný produkční import.
+- Aktuální počty: **304 kapel, 164 akcí, 124 míst, 396 zdrojů**.
