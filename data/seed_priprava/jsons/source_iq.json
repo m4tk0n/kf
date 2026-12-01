@@ -107,7 +107,7 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Profil uvádí Havířov, punk'n'roll, comeback v roce 2015, personální změny a vydání Pivo není voda a další nahrávky.",
+    "page_excerpt": "Profil kapely a vložená koncertní reportáž potvrzují comeback, personální změny a odehrání dvojkoncertu 12.10.2019 v Havířově a Sokolíku ve Frýdku-Místku.",
     "reliability": "medium",
     "links": [
       {
@@ -127,6 +127,18 @@
         "entity_type": "band",
         "field_name": "discography",
         "evidence": "Profil uvádí vydání Pivo není voda a Strach."
+      },
+      {
+        "entity_key": "event-iq60-gymnasium-havirov-2019-10-12",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Post-event report na profilu Bandzone uvádí, že IQ:60 odpoledne vystoupili na oslavě 50. výročí Gymnázia Komenského v Havířově."
+      },
+      {
+        "entity_key": "event-iq60-sokolik-rockfest-2019-10-12",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Post-event report popisuje odehraný večerní koncert IQ:60 v klubu Sokolík ve Frýdku-Místku."
       }
     ],
     "notes": "Profil je průběžně aktualizovaný; u historických údajů je porovnán s ČT a rozhovory."
@@ -280,5 +292,101 @@
       }
     ],
     "notes": "Rok vydání/reportáže a přesné datum akce nejsou z OCR bezpečně určitelné. ČT uvádí Třanovice také v koncertní sezóně IQ:60 roku 1983; nelze potvrdit, zda jde o tutéž přehlídku."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-bandzone-2019-archive",
+    "url": "https://bandzone.cz/iq60?at=gig&gy=2019",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "IQ:60 – archiv koncertů 2019, Bandzone",
+    "source_type": "concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv uvádí 12.10.2019 vystoupení IQ:60 na oslavách 50. výročí Gymnázia Komenského v Havířově (16:15–17:00) a Sokolík Rockfestu ve Frýdku-Místku (od 18:00).",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-iq60-gymnasium-havirov-2019-10-12",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí 12.10.2019, začátek vystoupení 16:15 a konec 17:00."
+      },
+      {
+        "entity_key": "event-iq60-gymnasium-havirov-2019-10-12",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí Gymnázium Komenského v Havířově."
+      },
+      {
+        "entity_key": "event-iq60-sokolik-rockfest-2019-10-12",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí Sokolík Rockfest dne 12.10.2019 od 18:00."
+      },
+      {
+        "entity_key": "event-iq60-sokolik-rockfest-2019-10-12",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí Klub Sokolík ve Frýdku-Místku."
+      }
+    ],
+    "notes": "Koncertní archiv Bandzone. U Sokolík Rockfestu je v tomto záznamu známá účast IQ:60; úplný program akce se z této položky nepodařilo rekonstruovat."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-gymnasium-official-contact",
+    "url": "https://gkh.cz/kontakt/",
+    "url_hash": null,
+    "domain": "gkh.cz",
+    "title": "Gymnázium Komenského Havířov – oficiální kontakt",
+    "source_type": "official_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web školy uvádí název Gymnázium, Havířov-Město, Komenského 2 a adresu J. A. Komenského 328/2, 736 01 Havířov-Město.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-gymnazium-komenskeho-havirov",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Oficiální kontaktní stránka školy uvádí adresu J. A. Komenského 328/2, 736 01 Havířov-Město."
+      }
+    ],
+    "notes": "Zdroj potvrzuje současnou identitu a adresu školy; historické použití konkrétní místnosti při koncertu není uvedeno."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-sokolik-directory",
+    "url": "https://www.info-frydek-mistek.cz/spolek-pratel-frydku-mistku/index.html?loc=country-1",
+    "url_hash": null,
+    "domain": "info-frydek-mistek.cz",
+    "title": "Spolek přátel Frýdku-Místku – Info-Frýdek",
+    "source_type": "venue_directory",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Katalog uvádí restauraci Sokolík na adrese Hlavní třída 109, Frýdek-Místek, a jako provozovatele Spolek přátel Frýdku-Místku; uvádí web sokolikfm.cz.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "venue-klub-sokolik-frydek-mistek",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Místní katalog uvádí adresu Hlavní třída 109, Frýdek-Místek."
+      },
+      {
+        "entity_key": "venue-klub-sokolik-frydek-mistek",
+        "entity_type": "venue",
+        "field_name": "operator",
+        "evidence": "Katalog uvádí Spolek přátel Frýdku-Místku jako provozovatele."
+      }
+    ],
+    "notes": "Sekundární místní katalog; aktuální adresa sama o sobě nedokazuje historickou adresu v roce 2019."
   }
 ]
