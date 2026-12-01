@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Horkýže Slíže – 12 samostatných koncertů 2026",
+  "current_batch": "Horkýže Slíže 2026 – festivalová větev duben až září",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 199,
-    "events": 102,
-    "venues": 89,
-    "sources": 279
+    "bands": 227,
+    "events": 108,
+    "venues": 94,
+    "sources": 290
   },
   "completed_paths": [
     {
@@ -1888,7 +1888,7 @@
       "key": "expand-horkyze-slize-depth5",
       "depth": 5,
       "status": "open",
-      "description": "Zpracováno 20 zastávek Čarovné tour 9.10.–27.11. a 12 samostatných koncertů 19.2.–28.3.2026. Zbývá festivalová vystoupení 25.4.–19.9.2026 a další hostující kapely."
+      "description": "Zpracováno šest festivalových akcí 25.4.–19.9.2026 (čtyři Majálesy, Lážo Plážo Fest a Ogar Fest). Zbývají další festivalová vystoupení z archivu Horkýže Slíže 30.5.–12.9.2026, která nebyla v této dávce detailně zpracována, a doplnění úplných line-upů Rock in sérií."
     },
     {
       "key": "expand-polemic-depth5",
@@ -1947,6 +1947,7 @@
     "Prohloubena větev Slobodná Európa: přidáno osm akcí 17.7., 18.7., 14.8., 21.8., Slížovica 28.8., 16.10., 17.10. a 23.10. Nově 27 účinkujících vazeb, 10 kapelních profilů, 8 míst a 25 zdrojů. U Slížovice doplněn program z Darkzin a Hellmagazine; Marcel Ihnačák je kuchařský host, nikoli hudební kapela. Všechny nové event_status unknown. Žádný produkční import.",
     "Dokončen průchod známým koncertním seznamem Slobodná Európa 2026: přidáno dalších 9 akcí 22.8., 30.10., 31.10., 12.11., 13.11., 14.11., 24.12., 26.12. a 27.12. Koľaj 22 je vedena na novém místě Murgašova 19 po požáru a přesunu v roce 2026. V prosinci jsou koncerty zatím budoucí. Přidán profil Garage & Tony Ducháček a šest venue. Všechny event_status unknown; otevřeno ověření skutečného odehrání. Produkční import zakázán.",
     "Prohloubena větev Horkýže Slíže přes Slížovicu 28.8. Přidáno všech 20 zastávek Čarovné tour 9.10.–27.11.2026; dvě pražské noci 3. a 4.11. jsou samostatné koncerty. 17.10. Kolín propojuje Horkýže Slíže a Cocotte Minute. Nově 20 akcí, 18 míst, jeden profil a šest zdrojů. Adresy nových kulturních domů a klubů zůstávají null do ověření. Všechny event_status unknown. Produkční import zakázán.",
-    "Doplněno 12 samostatných jarních koncertů Horkýže Slíže z archivu Darkzin: 19.2. Pardubice, 20.2. Šumperk, 21.2. Olomouc, 6.3. Písek, 7.3. Tábor, 12.3. Praha, 13.3. Mariánské Lázně, 14.3. Hořovice, 20.3. Fryšták, 21.3. Studénka, 27.3. Teplice a 28.3. Kadaň. Přidáno 12 akcí, 11 míst a 12 detailních zdrojů. Profil Horkýže Slíže doplněn o vznik 1992, původ Nitra a žánr punk-rock podle jejich Darkzin profilu. Všechny event_status unknown. Produkční import zakázán."
+    "Doplněno 12 samostatných jarních koncertů Horkýže Slíže z archivu Darkzin: 19.2. Pardubice, 20.2. Šumperk, 21.2. Olomouc, 6.3. Písek, 7.3. Tábor, 12.3. Praha, 13.3. Mariánské Lázně, 14.3. Hořovice, 20.3. Fryšták, 21.3. Studénka, 27.3. Teplice a 28.3. Kadaň. Přidáno 12 akcí, 11 míst a 12 detailních zdrojů. Profil Horkýže Slíže doplněn o vznik 1992, původ Nitra a žánr punk-rock podle jejich Darkzin profilu. Všechny event_status unknown. Produkční import zakázán.",
+    "Prohloubena větev Horkýže Slíže – šest festivalových akcí 25.4.–19.9.2026: Hradecký, Pražský, Brněnský a Ostravský Majáles, Lážo Plážo Fest a Ogar Fest. Přidány kompletní doložené sestavy majálesů (18 účinkujících) a program Lážo Plážo (12 účinkujících s časy) a Ogar Fest (5 účinkujících s časy). U Hradeckého Majálesu není venue doložena v detailu akce, proto zůstává null. U všech event_status unknown a účasti announced. Nové profily performerů bez samostatného ověření jsou unclassified. Produkční import zakázán."
   ]
 }
