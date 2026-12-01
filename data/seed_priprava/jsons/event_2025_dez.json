@@ -140,5 +140,245 @@
       }
     ],
     "notes": "Program pořadatele uvádí plánovaný set Dezinfekce 21:30–22:00. Darkzin akci uvádí v archivu. Přesné odehrání setu není samostatně doloženo."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-hlas-zvirat-benefit-tunel-praha-2025-06-20",
+    "name": "Hlas Zvířat benefit 2025",
+    "name_normalized": "hlas zvirat benefit 2025",
+    "event_type": "concert",
+    "date_from": "2025-06-20",
+    "date_to": "2025-06-20",
+    "year": 2025,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Hartigova 895/59, Praha, Czechia",
+    "postal_code": null,
+    "description": "Benefiční koncert Hlas Zvířat. Koncertní archiv Dezinfekce uvádí kapelu v programu akce.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "secondary_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-hlas-zvirat-2025-darkzin",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem nebo koncertním archivem, nikoli samostatným post-event reportem; attendance_status proto zůstává announced."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-besi-nad-rekou-aqua-loca-ceske-budejovice-2025-05-17",
+    "name": "Běsi nad řekou – hardcore punk večírek pro mladší i pokročilé 2025",
+    "name_normalized": "besi nad rekou hardcore punk vecirek pro mladsi i pokrocile 2025",
+    "event_type": "concert",
+    "date_from": "2025-05-17",
+    "date_to": "2025-05-17",
+    "year": 2025,
+    "time_start": null,
+    "time_end": null,
+    "city": "České Budějovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Hardcore-punkový večírek. Koncertní archiv Dezinfekce uvádí kapelu v programu akce.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "secondary_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-besi-nad-rekou-2025-darkzin",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem nebo koncertním archivem, nikoli samostatným post-event reportem; attendance_status proto zůstává announced."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-dead-shall-rise-open-air-luzna-2025-08-22",
+    "name": "Dead Shall Rise Open Air 2025 (vol. 3)",
+    "name_normalized": "dead shall rise open air 2025 vol 3",
+    "event_type": "festival",
+    "date_from": "2025-08-22",
+    "date_to": "2025-08-23",
+    "year": 2025,
+    "time_start": "18:15",
+    "time_end": "18:55",
+    "city": "Lužná",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Hlavačov, Lužná, Czechia",
+    "postal_code": null,
+    "description": "Dvoudenní grindcore / metalový festival. Dezinfekce vystoupila v sobotním programu 23. 8. 2025 v plánovaném čase 18:15–18:55. Program dále zahrnoval mimo jiné Deadroots, Nganga, Libido Challenge, Aggressive Tyrants, Narcosa, Abortion, Acid Force, Cannibal Ferox, Rageous Intent, Depression, Reactory a Murder Rape Amputate.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2025-08-23",
+        "time_play": "18:15",
+        "time_start": "18:15",
+        "time_end": "18:55",
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "festival_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-dead-shall-rise-2025-festiky",
+        "role": "festival_program",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "address",
+          "time_start"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem nebo koncertním archivem, nikoli samostatným post-event reportem; attendance_status proto zůstává announced."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-always-carry-a-bible-rockle-ceske-budejovice-2025-12-13",
+    "name": "Always Carry a Bible 2025",
+    "name_normalized": "always carry a bible 2025",
+    "event_type": "concert",
+    "date_from": "2025-12-13",
+    "date_to": "2025-12-13",
+    "year": 2025,
+    "time_start": null,
+    "time_end": null,
+    "city": "České Budějovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Na Sadech 18, České Budějovice, Czechia",
+    "postal_code": null,
+    "description": "Koncertní akce Always Carry a Bible 2025. Koncertní archiv Dezinfekce uvádí kapelu v programu akce.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "secondary_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-always-carry-a-bible-2025-darkzin",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je doložena programem nebo koncertním archivem, nikoli samostatným post-event reportem; attendance_status proto zůstává announced."
   }
 ]
