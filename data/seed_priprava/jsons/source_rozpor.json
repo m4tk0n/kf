@@ -103,6 +103,30 @@
         "entity_type": "venue",
         "field_name": "name",
         "evidence": "Biografie uvádí místo venue-garaze-pod-pristavnym-mostom-bratislava."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Oficiálna biografia je písaná Datrom a identifikuje kapelu RozpoR."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Biografia uvádza vznik kapely v máji 1999."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Biografia opisuje vznik a pôsobenie kapely v Bratislave."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "Biografia zaznamenáva pôvodnú zostavu a neskoršie personálne zmeny."
       }
     ],
     "notes": null
@@ -121,7 +145,14 @@
     "content_hash": null,
     "page_excerpt": "Oficiálna diskografia uvádza osem titulov z rokov 2000, 2002, 2004, 2009, 2011, 2014, 2016 a 2022; detailné stránky potvrdzujú nosiče CD, MC a LP.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "discography",
+        "evidence": "Oficiálna diskografia uvádza osem titulov z rokov 2000–2022."
+      }
+    ],
     "notes": null
   },
   {
@@ -138,7 +169,26 @@
     "content_hash": null,
     "page_excerpt": "Oficiálny kontakt: rozpor@rozpor.sk, +421 903 129 822.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "email",
+        "evidence": "Oficiálny kontakt uvádza rozpor@rozpor.sk."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "phone",
+        "evidence": "Oficiálny kontakt uvádza +421 903 129 822."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "website_url",
+        "evidence": "Kontakt je súčasťou oficiálneho webu kapely."
+      }
+    ],
     "notes": null
   },
   {
@@ -155,7 +205,20 @@
     "content_hash": null,
     "page_excerpt": "Bandzone uvádza Bratislavu, vznik v máji 1999, štýly Oi!, hardcore a punk s výletmi do ska a reggae; opisuje antifašistické postoje.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Bandzone uvádza Oi!, hardcore a punk s presahmi do ska a reggae."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Bandzone uvádza vznik v máji 1999."
+      }
+    ],
     "notes": null
   },
   {
@@ -172,7 +235,14 @@
     "content_hash": null,
     "page_excerpt": "Popis videa k albumu Hrubá sila uvádza aktuálnu zostavu Fabko – spev a perkusie, Datra – gitara a vokály, Zooroo – bicie, Bedla – basa; nahrávanie a mix v štúdiu Šopa.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "Oficiálny videoklip uvádza zostavu Fabko, Datra, Zooroo a Bedla s nástrojmi."
+      }
+    ],
     "notes": null
   },
   {
@@ -441,7 +511,14 @@
     "content_hash": null,
     "page_excerpt": "Pohoda uvádza RozpoR na EUrópa Stage v piatok o 02:30; kapela vznikla v Bratislave v roku 1999, vydala osem štúdiových nahrávok a má za sebou stovky koncertov.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Oficiální profil Pohody potvrzuje účast RozpoRu na ročníku 2026."
+      }
+    ],
     "notes": null
   },
   {
@@ -458,7 +535,14 @@
     "content_hash": null,
     "page_excerpt": "Přehled koncertní historie RozpoRu s akcemi 2020–2026 a vybranými záznamy 2024–2025; jednotlivé stránky akcí poskytují line-up, datum, místo a často adresu.",
     "reliability": "medium",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Koncertní archiv eviduje doložené akce RozpoRu v letech 2020–2026."
+      }
+    ],
     "notes": null
   },
   {
