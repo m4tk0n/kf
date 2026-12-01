@@ -53,7 +53,9 @@
       "event-stage-diving-89-junior-klub-1989-12-01-1730",
       "event-stage-diving-89-junior-klub-1989-12-01-2030",
       "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11",
-      "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01"
+      "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01",
+      "event-do-rady-totalni-nasazeni-plzen-klub-c-1997-01-10",
+      "event-do-rady-totalni-nasazeni-lom-1998-09-12"
     ],
     "sources": [
       {
@@ -182,6 +184,13 @@
         "supports": [
           "event_ids",
           "members"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-totalni-nasazeni-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_ids"
         ]
       },
       {
