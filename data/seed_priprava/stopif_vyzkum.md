@@ -170,3 +170,38 @@ Obě akce mají vazby na všechny uvedené profily a na venue ID 00006. Vstupné
 - https://bandzone.cz/fan/petrpolcikpunk
 - https://bandzone.cz/fan/thrallum
 - https://bandzone.cz/kohoutplasismrt?at=gig&gy=2023
+
+
+## Čtvrtá úroveň – další koncerty z archivu Včelína
+
+Nové profily:
+- Tri Groše – band ID 00125
+- Jediná Možnosť – band ID 00126
+- Odpad – band ID 00127
+- Pivnica – band ID 00128
+
+Nové akce:
+- 13. 1. 2024 – Jediná Možnosť + Odpad + Brmbolce + Pivnica, Včelín music bar – event ID 00024.
+- 23. 3. 2024 – Výročný koncert: P.V.A. + Tri Groše + Brmbolce + Bez Šance, Včelín music bar – event ID 00025.
+
+Vazby jsou zapsány na profily všech účinkujících a venue ID 00006. P.V.A. je připojeno na existující profil ID 00066 a Bez Šance na existující profil ID 00020.
+
+Další nalezené archivní koncerty, které lze rozpracovat:
+- 9. 12. 2023 – Driák + Pexeso + Blots + Unity, Včelín.
+- 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce, Včelín.
+- 2. 3. 2024 – Zeměžluč + Indiánská Rezervace + Zero Tolerance + Sektor 20,0, Včelín.
+- 1. 11. 2025 – Evil Conduct + Pilsner Oiquell + S.A.S. + Stopif, Melodka, Brno; akci potvrzuje také kalendář Brno – město hudby.
+- 14. 2. 2026 – Ilegality + Brmbolce + Strestanec + Cliftons, Včelín.
+- 7. 3. 2026 – Barikády z popelnic + Katalizator + Chaos v rytme, Včelín.
+
+U těchto akcí je třeba nejprve ověřit identitu všech kapel a případná existující ID; neznámé názvy se nesmí automaticky slučovat s podobně pojmenovanými profily.
+
+## Zdroje čtvrté úrovně
+- https://bandzone.cz/trigrose
+- https://bandzone.cz/jedinamoznost
+- https://bandzone.cz/odpad?at=info
+- https://bandzone.cz/pivnica
+- https://bandzone.cz/koncert/366836-2015-03-14-pivnica-vcelin-music-bar
+- https://bandzone.cz/koncert/525282-martin-kupalisko-fest-2022-martin
+- https://bandzone.cz/koncert/10015-martin-fbc-klub-brmbolce-odpad-zotrwacnost-vt-marvin
+- https://www.mestohudby.cz/calendar/all/list/2026-01-01?sd=01&sm=11&sy=2025
