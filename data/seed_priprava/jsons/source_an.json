@@ -25,6 +25,12 @@
         "entity_type": "venue",
         "field_name": "name",
         "evidence": "ČT jmenuje statek Janka Soldána jako místo Antirockfestu v Oskavě-Libině."
+      },
+      {
+        "entity_key": "event-antirockfest-oskava-libina-1987-06-27",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "ČT lokalizuje Antirockfest na statek Janka Soldána v Oskavě-Libině."
       }
     ]
   },
@@ -54,6 +60,12 @@
         "entity_type": "venue",
         "field_name": "description",
         "evidence": "Zdroj popisuje Antirockfest na odlehlém statku v Oskavě."
+      },
+      {
+        "entity_key": "event-antirockfest-oskava-libina-1987-06-27",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Paměť národa potvrzuje, že Antirockfest probíhal na odlehlém statku v Oskavě."
       }
     ]
   }
