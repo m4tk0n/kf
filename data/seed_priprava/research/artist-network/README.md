@@ -500,12 +500,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Tyto dva kandidáty zatím nepřidávám do event seedu: je třeba nejprve projít finální harmonogram, úplný program, konkrétní fyzická místa a ověřit, zda nejde o již existující eventy pod jiným názvem. Otevřen úkol `expand-certuf-punk-2022-festival-appearances`.
 
 
-## Diskografie kapel – datový formát (2026-12-01)
+## Diskografie kapel – aktuální datový formát (2026-12-01)
 
-- Diskografie se nově ukládá do samostatných souborů `discography_{band-key}.json`, vždy jeden soubor pro jednu kapelu.
+- Diskografie se ukládá přímo do pole `discography` v JSON souboru příslušné kapely; samostatné soubory `discography_*.json` se nevytvářejí.
 - Položka obsahuje pouze `year`, `title`, `format` a `reissue`; reedice je samostatné vydání s `reissue: true`.
-- V `index.json` je pro tento účel mapa `discographies` (klíč kapely → soubor). Soubor se zakládá až při prvním ověřeném vydání.
 - Zdroje diskografie se evidují obvyklým způsobem v registru zdrojů a u profilu kapely; do položek diskografie se další metadata nepřidávají.
+- Předchozí pokus se samostatnými soubory diskografie je překonán. Staré záznamy diskografií AQVA SILENTIA a dalších kapel nebyly po vyčištění katalogu obnoveny; budou znovu zapsány do příslušných profilů při dalším výzkumu.
 - Produkční import zůstává zakázán.
 
 
