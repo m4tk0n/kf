@@ -1,0 +1,44 @@
+[
+  {
+    "record_type": "venue",
+    "key": "venue-u-posty-ostrava-trebovice",
+    "name": "Hospoda U Pošty (U Pavlíka)",
+    "city": "Ostrava – Třebovice",
+    "country": "CZ",
+    "address": null,
+    "sources": [
+      {
+        "source_key": "source-hnf-burinky2-official",
+        "role": "official_band_history",
+        "supports": [
+          "name",
+          "city",
+          "event_2019-11-09"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ostravan-burinky-smejci-2019",
+        "role": "event_announcement",
+        "supports": [
+          "name",
+          "city",
+          "event_2019-11-09"
+        ]
+      },
+      {
+        "source_key": "source-hnf-burinky3-video-2019",
+        "role": "live_video",
+        "supports": [
+          "venue_alias_U_Pavlika"
+        ]
+      }
+    ],
+    "verification_level": "historical_venue_name_and_city",
+    "checked_at": "2026-12-01",
+    "notes": "Restaurace v Ostravě-Třebovicích, uváděná také jako U Pavlíka. Přesná adresa nebyla v použitých zdrojích ověřena; nedoplňovat odhadem.",
+    "status": "pending",
+    "phone": null,
+    "web_url": null,
+    "email": null
+  }
+]
