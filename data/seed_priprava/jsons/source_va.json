@@ -1,0 +1,49 @@
+[
+  {
+    "type": "source",
+    "key": "source-valmez-ct-article",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/204-valmez/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Valmez – Česká televize, Bigbít",
+    "source_type": "historical_scene_article",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek popisuje M-klub, Valašský špalíček a valmezské skupiny Slepé střevo, Koroze, Happyend, Smrt mladého sebevraha a Mňága & Žďorp.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-koroze-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT označuje Korozi za valmezskou punkovou kapelu a uvádí pozdější název Knorrovo těleso."
+      },
+      {
+        "entity_key": "band-happyend-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "ČT řadí Happyend mezi skupiny Valašského Meziříčí."
+      },
+      {
+        "entity_key": "band-mnaga-a-zdorp-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "ČT uvádí Mňágu & Žďorp mezi skupinami Valašského Meziříčí."
+      },
+      {
+        "entity_key": "venue-m-klub-valasske-mezirici",
+        "entity_type": "venue",
+        "field_name": "description",
+        "evidence": "ČT popisuje M-klub jako pravidelně programovaný hudební klub ve Valašském Meziříčí."
+      },
+      {
+        "entity_key": "event-mnaga-valassky-spalicek-1987",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "ČT uvádí Valašský špalíček jako každoroční festival ve Valašském Meziříčí, tradičně poslední víkend v červnu."
+      }
+    ]
+  }
+]
