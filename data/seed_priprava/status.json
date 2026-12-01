@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Bella Fica – koncertní síť do hloubky 3",
+  "current_batch": "Soukromey pozemek – diskografie a koncertní síť do hloubky 3",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,7 +17,8 @@
       "band-znouzectnost",
       "band-certuf-punk",
       "band-aqva-silentia",
-      "band-bella-fica"
+      "band-bella-fica",
+      "band-soukromey-pozemek"
     ],
     "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
@@ -2810,6 +2811,24 @@
       "depth": 1,
       "status": "open",
       "description": "Dohledat post-event potvrzení benefičního festivalu ve Strašově 20. 6. 2009 a skutečné účasti Bella Fica, Vision Days a Dukly Vozovny."
+    },
+    {
+      "key": "expand-soukromey-pozemek-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Prohledat celý archiv 251 koncertů kapely Soukromey pozemek; doplnit další roky, line-upy, festivaly a propojení dalších kapel."
+    },
+    {
+      "key": "verify-soukromey-2023-habes-duplicate",
+      "depth": 1,
+      "status": "open",
+      "description": "Vyřešit možné duplicitní záznamy koncertu 18. 2. 2023 ve Strakonicích: Habeš Club vs. Hospoda Habeš."
+    },
+    {
+      "key": "verify-soukromey-zelesa-fest-venue",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat fyzické místo a kompletní line-up Zelesa fest 25 (23.–25. 5. 2025, Švastalova Lhota)."
     }
   ],
   "notes": [
