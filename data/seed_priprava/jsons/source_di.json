@@ -1,0 +1,37 @@
+[
+  {
+    "type": "source",
+    "key": "source-hubert-machane-summerjam2001",
+    "url": "https://metalbz.estranky.cz/clanky/Diskografie-Huberta-Machane.html",
+    "url_hash": null,
+    "domain": "metalbz.estranky.cz",
+    "title": "Diskografie Huberta Macháně – MetalBz",
+    "source_type": "discography_and_live_recording",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Diskografie uvádí CD Summer Jam 2001 Live jako záznam koncertu v RC Golet v Liberci z roku 2001.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-summer-jam-2001-rc-golet",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "Diskografie datuje záznam Summer Jam 2001 Live do roku 2001."
+      },
+      {
+        "entity_key": "event-hubert-machane-summer-jam-2001-rc-golet",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Diskografie uvádí RC Golet v Liberci jako místo koncertu."
+      },
+      {
+        "entity_key": "venue-rc-golet-liberec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Diskografie uvádí klub RC Golet."
+      }
+    ]
+  }
+]
