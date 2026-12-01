@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: Čertovo kolo (26. 10. 1987), Športová hala Pasienky, Bratislava; předchozí jednotkou je Rockový kolotoč (11. 4. 1987), Mladá Garda, Bratislava. Chronologie zahrnuje také premiéru HNF ve Zborné (2. 11. 1985), koncert 10 let punku (4. 10. 1986), Rockfest ’87/’88, Rock Bilanci ’88, derniéru v Žaláku a živý návrat Punk Picnic 15 (2022).
+- Poslední uložená jednotka: předchůdné vystoupení Vylízaných palic na festivalu v Henčově v létě 1985; přesný den a sál zůstávají neznámé. Dalšími jednotkami jsou Čertovo kolo (26. 10. 1987), Rockový kolotoč (11. 4. 1987), Zborná (2. 11. 1985), 10 let punku (4. 10. 1986), Rockfest ’87/’88, Rock Bilance ’88, derniéra v Žaláku a živý návrat Punk Picnic 15 (2022).
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: dohledat sál a celý line-up Zborné 1985; ověřit místo a program koncertu 10 let punku 1986; rozklíčovat koncertní šňůru HNF 1987 včetně listopadových Drahovic, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988; ověřit Masomlejn, Buřinky II a Modré Tanky.
+- Další kroky: dohledat přesný den a sál Henčova; sál a celý line-up Zborné 1985; místo a program koncertu 10 let punku 1986; rozklíčovat koncertní šňůru HNF 1987 včetně listopadových Drahovic, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988; ověřit Sidol, Admirál Bob, Partu Brusiče Karhana, Frantu Mast, Masomlejn, Buřinky II a Modré Tanky.
 - Žádný produkční import.
 
 
@@ -336,3 +336,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidána dvě historická místa (Mladá Garda a Športová hala Pasienky), pět nových kapelních profilů a indexováno dříve existující neindexovaný profil Krokobandu.
 - Po dávce: **270 kapel, 137 akcí, 119 míst, 344 zdrojů**. Všechny entity pending. Produkční import zakázán.
 - Otevřené: koncertní šňůra HNF 1987 (zejména Drahovce v listopadu), premiéra Obyčejných hrdinů, Live Brno-Musilka 1988, přesný sál a line-up Zborné, místo 10 let punku a ověření Modrých Tanků.
+
+
+## HNF – předchůdné vystoupení Vylízaných palic v Henčově (2026-12-01)
+
+- Doplněn festival v Henčově u Jihlavy, na kterém trojice Petr a Pavel Štěpánovi a Leoš Kostelecký vystoupila jednorázově pod názvem **Vylízaný palice**. Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů klade akci do léta 1985; ČT Bigbít uvádí září 1985. Přesný den a fyzický sál nejsou známy, proto zůstávají datum a venue null.
+- Reportáž Punk Maglajz popisuje program Sidol, Parta Brusiče Karhana, Franta Mast a závěrečné vystoupení Vylízaných palic, které odehrály dvě skladby. Přidány samostatné profily Sidol, Parta Brusiče Karhana a Franta Mast.
+- HNF je propojeno s předchozími kapelami členů: Petr Štěpán působil v Admirálu Bob; Pavel Štěpán a Leoš Kostelecký v Sidolu. Přidán profil Admirál Bob. Vylízaný palice nejsou vedeny jako samostatná trvalá kapela ani běžný alias; jde o jednorázový předchůdný název stejného tria.
+- Aktuální počty: **274 kapel, 138 akcí, 119 míst, 347 zdrojů**. Všechny entity pending. Produkční import zakázán.
