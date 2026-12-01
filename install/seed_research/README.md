@@ -215,7 +215,7 @@ Při každém zpracování konkrétní kapely se současně provede její diskog
 - U každé nalezené akce ověř celý dostupný line-up, datum, místo a stav; založ nebo doplň všechny doložené vazby. U festivalu projdi celý doložený program, nejen vystoupení výchozí kapely.
 - Nově nalezené české a slovenské prioritní kapely se v rámci této dávky rozpracují stejným způsobem do tří hran od jejich vlastního profilu. Tím se při zpracování jedné kapely rozšíří i navazující síť, nikoli pouze její přímé koncerty.
 - Nové entity, zdroje a vazby zapisuj průběžně podle části 9.5. Existující záznamy doplňuj; duplicity nevytvářej. Neověřené údaje ani vazby neodhaduj.
-- Tři hrany jsou standardní rozsah jedné kapelní dávky. Pokud navazující větev zůstává relevantní a existují další otevřené uzly, pokračuj v celkové rekurzivní síti až do hloubky 10 hran podle hlavního zadání. Hloubka 3 tedy není důvodem k zastavení celé výzkumné větve.
+- Tři hrany jsou standardní rozsah jedné kapelní dávky, nikoli pevný limit. Vždy platí konkrétní limit schválený uživatelem a uložený v aktivním statusu. Pro aktuální větev HNF je závazné maximum 5 hran; starší pokyn pokračovat až do 10 hran se pro tuto větev nepoužije.
 - Diskografie je souběžná část práce a do počtu koncertních hran se nezapočítává.
 
 ## 5. Festivaly, vícedenní akce a turné
