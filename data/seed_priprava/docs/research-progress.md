@@ -774,3 +774,19 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Nové profily: Slobodná Európa (SK punk-rock, od 1989), Švablast (SK metal-grind), Barackca (HU punk-rock), M.D.C. (US hardcore punk), VBPS (SK punk), My o vlkoch (Košice, hardcore punk od 2014), Causa Motiva (zatím unclassified), Catastrofy (SK thrash metal), Malignant Tumour (CZ), Anti Anti Anti (DE thrashpunk), Disfigured Corpse (CZ death metal/grindcore), Glejt (Dubňany, punk od 2002) a Slavenkust (PL grind/crust/d-beat). Nové venue: Nová Cvernovka, Collosseum Club, KC Kláštor, Přírodní areál Dubňany a SoyaHaus.
 - Otevřené další větve: Slobodná Európa, My o vlkoch, Glejt, VBPS; ověřit Soya fest a rozpor Metla festu. Žádný produkční import.
 - Zdroje: https://novacvernovka.eu/program/stupavar-brewing-punk ; https://www.ticketlive.sk/sk/event/stupavar-brewing-punk-bratislava-20-03-2026 ; https://collosseum.sk/2026/02/11/m-d-c-usa-barackca-hu/ ; https://kcklastor.sk/event/benefit-pre-vlka ; https://corobime.sk/udalost/benefit-pre-vlka-dimenzia-x-my-o-vlkoch-a-causa-motiva-2026-4744eef4848a ; https://www.punkgen.sk/fotky.php/fotky/zemuk/fotky.php?album=878 ; https://www.smsticket.cz/vstupenky/70584-metla-fest-6-prirodni-areal-dubnany-total-chaos-malignant-tumour-anti-anti-anti ; https://www.regionhodoninsko.cz/kalendar-akci/obec/4953-dubnany/66293-metla-fest-6-dubnany.html ; https://www.kdykde.cz/akce/metla-fest-6/ ; https://collaborate.darkzin.cz/mista-cesko/soyahaus/ .
+
+
+## My o vlkoch – průchod koncertním kalendářem 2026, hloubka 6 (2026-12-01)
+
+- Z PUNKGEN kalendáře 2026 zpracováno osm dalších koncertů My o vlkoch; benefit pre VLKa 7. 11. v Collosseum už v seedu byl a nebyl duplikován.
+- **17. 4. – Bratislava, Garáže pod Prístavným mostom:** Godot Youth, My o vlkoch, Pipesh, Pleseň; 19:00.
+- **18. 4. – Brno, Sibiř:** My o vlkoch, Interpunkce, Komplex Viny, Rozruch, Kurare; 18:30.
+- **1. 5. – Košice, Collosseum:** Innoxia Corpora, Antisocial Skills, My o vlkoch; čas neuveden.
+- **29. 5. – Prešov, Klub 263:** My o vlkoch, Uchafu, Causa Motiva; 20:00.
+- **5. 6. – Banská Bystrica, Bosorka:** Nabosoposkle, My o vlkoch, Tvoi Postoi, xCharlesDelongex; 20:00.
+- **6. 6. – Olomouc, SF Mini:** My o vlkoch, Tvoi Postoi, Nabosoposkle, Mekenzy; čas neuveden. Archiv Darkzin potvrzuje stejnou sestavu v SF Mini.
+- **11. 9. – Košice-Kavečany, Chata Hrešná:** FÄT, The Pau, Incriminate, My o vlkoch, Causa Motiva; čas neuveden.
+- **30. 10. – Snina, Fiesta bar:** Decis, Pivnica, My o vlkoch, Nic Śmiesznego; Bandzone uvádí 18:00–23:59 a tři kapely, PUNKGEN doplňuje Nic Śmiesznego.
+- Přidáno 32 vazeb kapela–akce, 20 minimálních kapelních profilů a sedm venue. Pivnica je doložena jako slovenská hardcore-punková kapela z Banské Bystrice; ostatní nové profily bez vlastního ověření zůstávají unclassified.
+- Všech osm nových event_status zůstává unknown; archivní listing sám o sobě nepotvrzuje skutečné odehrání. Otevřen úkol pro post-event ověření a další průchod kapelou Pivnica. Žádný produkční import.
+- Zdroje: https://www.punkgen.sk/koncerty.php?year=2026 ; https://bandzone.cz/koncert/562761-2026-10-30-decis-fiesta-bar ; https://cloud.citylife.sk/miesto/koncerty-na-garazach-garaze-pod-pristavnym-mostom-bratislava ; https://collaborate.darkzin.cz/kluby-cesko/sibir/ ; https://vamosout.com/sk/presov/nightlife/263-pub/ ; https://goout.net/sk/bosorka/vzcaae/ ; https://www.darkzin.cz/mista-cesko/sf-mini/ ; https://chatahresna.sk/ ; https://www.ticketlive.sk/sk/venue/fiesta-bar-snina .
