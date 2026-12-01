@@ -1,0 +1,45 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-vixlaivant",
+    "name": "Vixlaivant",
+    "country": "CZ",
+    "city": "Havířov",
+    "genres": [
+      "rock",
+      "punk"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-vixlaivant-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "lineup_context"
+        ]
+      },
+      {
+        "source_key": "source-hnf-havirov-chronicle-2019",
+        "role": "event_lineup",
+        "supports": [
+          "event_2019-02-09"
+        ]
+      }
+    ],
+    "notes": "Havířovská rock-punková kapela. Vlastní profil na Bandzone uvádí název Vixlaivant, město Havířov a žánrové zařazení rock/punk. Městská kronika z roku 2019 používá pravopisnou variantu Vixlajvant; koncertní archiv IQ:60 používá Vixlaivant. Záznam zachovává identitu podle vlastního profilu kapely.",
+    "status": "pending",
+    "confidence": "high",
+    "event_ids": [
+      "event-rock-and-roll-v-srdci-stolarna-2019-02-09"
+    ],
+    "facebook_url": null,
+    "web_url": null,
+    "email": null
+  }
+]
