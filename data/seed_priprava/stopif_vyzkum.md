@@ -267,3 +267,29 @@ Všechny event–band vazby směřují na profily přes ID a oba eventy mají ve
 - 14. 2. 2026 – Ilegality + Brmbolce + Strestanec + Cliftons. Tři profily existují; identita Strestanec zůstává neověřená.
 - 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce. Samota zůstává nejednoznačná.
 - 4. 11. 2023 – Stopif + Samotá + Kapitán. Samotá/Samota a Kapitán stále čekají na rozlišení identity.
+
+
+## Sedmá úroveň – doplnění koncertu 9. 12. 2023
+
+Nový profil:
+- Unity – band ID 00136, Liptovský Mikuláš, Oi! punk, vznik září 2015. Identitu potvrzuje Bandzone profil a samostatný profilový popis kapely.
+
+Nová akce:
+- 9. 12. 2023 – Driák + Pexeso + The Blots + Unity, Včelín music bar, Martin – event ID 00028.
+
+Archiv Včelína uvádí u akce název „Blots“. Jde o martinskou kapelu The Blots, což podporuje její samostatný koncertní profil z Včelína s uvedením města Martin a punk-rockového žánru. Unity je potvrzená kapela z Liptovského Mikuláše, nikoli jiná stejnojmenná skupina.
+
+Všechny čtyři vazby event–band jsou zapsané přes ID: Driák 00005, Pexeso 00124, The Blots 00118 a Unity 00136. Místo je propojeno přes venue_id 00006. Vstupné a časy nebyly doplněny, protože nejsou doložené archivním přehledem.
+
+### Zdroje sedmé úrovně
+- https://vcelinmusicbar.sk/odohrane
+- https://bandzone.cz/unityoipunk?at=video&cd=1&vc=3
+- https://bandzone.cz/koncert/404838-2017-04-22-plexis-modra-vopice
+- https://bandzone.cz/koncert/409400-martin-vcelin-music-bar-dr-pako-proti-srsti-the-blots-dph-dk
+- https://bandzone.cz/driak?at=news&np=8&vc=2
+- https://bandzone.cz/pexeso?at=info
+
+### Zbývající nevyřešené koncerty
+- 14. 2. 2026 – Ilegality + Brmbolce + Strestanec + Cliftons: identita Strestanec není dosud bezpečně ověřena.
+- 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce: identita Samota zůstává nejednoznačná.
+- 4. 11. 2023 – Stopif + Samotá + Kapitán: identity Samotá/Samota a Kapitán zůstávají nejednoznačné.
