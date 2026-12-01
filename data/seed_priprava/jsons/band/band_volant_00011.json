@@ -3,18 +3,65 @@
   "id": "00011",
   "identity_id": "00011",
   "name": "Volant",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "city": "Pardubice",
+  "country": "CZ",
+  "genres": [
+    "ska punk",
+    "punk rock"
+  ],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://volant.cz/"
+    },
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/volant"
+    }
+  ],
   "description": {
-    "period": null,
-    "text": "Profil založen na základě účasti na Brněnecfestu 2026. Další biografické údaje zatím nejsou ověřeny."
+    "period": "1996-",
+    "text": "Pardubická punková kapela založená v roce 1996. Sama se charakterizuje jako ska-punk rock se specifickým humorem a saxofonem. Zakládajícím a dlouhodobým členem je Pavel „Milich“ Milichovský; v kapele od roku 2006 působí také Jan „Hanzi“ Hlubocký. Další členové se v průběhu let měnili."
   },
+  "discography": [
+    {
+      "year": 2002,
+      "title": "Paramo, Semtín, Pervitín",
+      "type": "studio_album"
+    },
+    {
+      "year": 2005,
+      "title": "Točte se Pankáčové!",
+      "type": "studio_album"
+    },
+    {
+      "year": 2009,
+      "title": "Hogo Pogo",
+      "type": "studio_album"
+    },
+    {
+      "year": 2012,
+      "title": "(s)hits",
+      "type": "compilation"
+    },
+    {
+      "year": 2020,
+      "title": "Make Punk Greta Again",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://www.lacultura.cz/brnenecfest-xxv-jubilejni-rocnik-punkoveho-festivalu-opet-rozbouri-brnenec/tiskova-zprava/",
-      "note": "Tisková zpráva k Brněnecfestu XXV; potvrzuje účast kapely a program festivalu 4. 7. 2026."
+      "url": "https://czechmusic.net/band.php?id=755-Volant",
+      "note": "Vznik v roce 1996, původ v Pardubicích, členové a diskografie."
+    },
+    {
+      "url": "https://bandzone.cz/volant?at=info",
+      "note": "Profil kapely, žánr ska-punk rock, saxofon, město a skladby."
+    },
+    {
+      "url": "https://www.rozhlas.cz/pardubice/legendarnipardubickekapely",
+      "note": "Český rozhlas – kontext pardubické hudební scény a kapela Volant."
     }
   ]
 }

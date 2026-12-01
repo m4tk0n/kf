@@ -3,18 +3,68 @@
   "id": "00009",
   "identity_id": "00009",
   "name": "P.U.M.",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "city": "Praha",
+  "country": "CZ",
+  "genres": [
+    "punk rock",
+    "hardcore punk",
+    "hard rock",
+    "thrash metal",
+    "ska"
+  ],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://pum-band.cz/"
+    },
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/pum"
+    }
+  ],
   "description": {
-    "period": null,
-    "text": "Profil založen na základě účasti na Brněnecfestu 2026. Další biografické údaje zatím nejsou ověřeny."
+    "period": "2010-",
+    "text": "Pražská punkrocková kapela s přesahy do hardcoru, hard rocku, thrash metalu, ska a rock’n’rollu. Předchůdce v jiné sestavě a pod jiným názvem existoval od roku 2008; oficiální vznik P.U.M. kapela datuje do února 2010. Zakládajícími členy jsou Robert „Papouch“ Papoušek (kytara, zpěv) a Jakub „Petris“ Peterka (sólová kytara, zpěv). Od roku 2017 hraje na bicí Filip „Fifin“ Domorázek. Na baskytaře se vystřídali Kateřina Sýkorová, Bedřich Homolka, Tomáš Vodrážka, Martin Mošnička a Matěj Šimon (od roku 2025)."
   },
+  "discography": [
+    {
+      "year": 2014,
+      "title": "Ex Infernis",
+      "type": "studio_album"
+    },
+    {
+      "year": 2016,
+      "title": "Tvé jméno je nikdo",
+      "type": "studio_album"
+    },
+    {
+      "year": 2019,
+      "title": "Bejval jsem anarchista",
+      "type": "studio_album"
+    },
+    {
+      "year": 2021,
+      "title": "Ostuda punku",
+      "type": "studio_album"
+    },
+    {
+      "year": 2025,
+      "title": "Svět nezměníme",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://www.lacultura.cz/brnenecfest-xxv-jubilejni-rocnik-punkoveho-festivalu-opet-rozbouri-brnenec/tiskova-zprava/",
-      "note": "Tisková zpráva k Brněnecfestu XXV; potvrzuje účast kapely a program festivalu 4. 7. 2026."
+      "url": "https://pum-band.cz/o-nas/",
+      "note": "Oficiální historie, vznik v únoru 2010, žánrové vlivy, členové a přehled kariéry."
+    },
+    {
+      "url": "https://pum-band.cz/diskografie/",
+      "note": "Oficiální diskografie včetně pěti studiových alb a jejich roků."
+    },
+    {
+      "url": "https://bandzone.cz/pum",
+      "note": "Profil kapely, město Praha, sestava a historické změny v obsazení."
     }
   ]
 }
