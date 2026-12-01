@@ -3,18 +3,57 @@
   "id": "00018",
   "identity_id": "00018",
   "name": "Dukla Vozovna",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "city": "Pardubice",
+  "country": "CZ",
+  "genres": [
+    "punk rock",
+    "folk punk"
+  ],
+  "urls": [
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/duklavozovna"
+    }
+  ],
   "description": {
     "period": null,
-    "text": "Profil založen na základě účasti na Brněnecfestu 2026. Další biografické údaje zatím nejsou ověřeny."
+    "text": "Pardubická punková kapela. Název převzala od zastávky městské hromadné dopravy Dukla vozovna; členové se jako teenageři potkávali na koncertech v pardubickém RC Žlutý pes. V sestavách a nahrávkách se objevují mimo jiné Roman Anděl, Radovan a David Skalečtí, Jiří Krupička a Radim Drejsl."
   },
+  "discography": [
+    {
+      "year": 2000,
+      "title": "Cvičná jízda",
+      "type": "studio_album"
+    },
+    {
+      "year": 2003,
+      "title": "Zastávka svět",
+      "type": "studio_album"
+    },
+    {
+      "year": 2005,
+      "title": "Mistři!",
+      "type": "studio_album"
+    },
+    {
+      "year": 2009,
+      "title": "Prášek proti smrti",
+      "type": "studio_album"
+    },
+    {
+      "year": 2015,
+      "title": "Sen nezbedného punka",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://www.lacultura.cz/brnenecfest-xxv-jubilejni-rocnik-punkoveho-festivalu-opet-rozbouri-brnenec/tiskova-zprava/",
-      "note": "Tisková zpráva k Brněnecfestu XXV; potvrzuje účast kapely a program festivalu 4. 7. 2026."
+      "url": "https://www.hudebniskupiny.cz/dukla-vozovna",
+      "note": "Profil kapely, původ v Pardubicích, sestava a diskografie."
+    },
+    {
+      "url": "https://pardubice.rozhlas.cz/legendarni-pardubicke-kapely-8530907",
+      "note": "Český rozhlas: pardubický původ kapely a vznik názvu podle zastávky MHD."
     }
   ]
 }
