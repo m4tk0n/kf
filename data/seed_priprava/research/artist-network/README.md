@@ -1,7 +1,16 @@
 # Artist Network – pracovní checkpoint
 
+## Aktuální pokračování – Zastávka Mileč (1. 12. 2026)
+
+- Aktivní výchozí kapela: Zastávka Mileč (Plzeň, punk, 1983–1984). Základní sestavu tvořili Déma, Jožžin a Bowí.
+- Doložená koncertní síť: společné vystoupení s Bon Pari, kde Zastávka hrála jako předkapela; derniéra na punkové svatbě ve Slunečné u České Lípy v září 1984.
+- Přes Bon Pari je dosažena hloubka 3 přes Beat Salon 1983: Moped (1. místo), Společenství Bédy Foltýna (2. místo), Bon Pari (3. místo).
+- Přesné datum a fyzické místo koncertu s Bon Pari, přesný den a sál punkové svatby i přesné datum a místo Beat Salonu zůstávají otevřené. Dvě doložená předskakování Bon Pari nebyla uměle rozdělena do dvou eventů, protože jejich identita není zatím rozlišena.
+- Nové profily a akce jsou pending; nebylo založeno žádné neověřené venue. Produkční import zakázán.
+
+
 Aktualizováno: 2026-12-01  
-Větev: **HNF → historické koncerty 1985–1988 → živý návrat 2022 → návaznosti přes členy**  
+Větev: **Zastávka Mileč → Bon Pari → Beat Salon 1983 (hloubka 3); předchozí větev HNF zůstává uložená níže**  
 Repozitář: `m4tk0n/kf`, větev `main`
 
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
