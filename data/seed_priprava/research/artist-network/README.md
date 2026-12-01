@@ -416,4 +416,4 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - U již existujícího eventu **Rockfest ’88 – Tvrdé jádro (1. 4. 1988, Palác kultury – Malý sál)** změněna účast Radegastu z announced na confirmed podle ČT Bigbít, která potvrzuje skutečné vystoupení a jeho pořadí jako první kapely.
 - Další doložená personální větev: Jiří Prokš a Dana Kalous z Radegastu přešli v roce 1986 do Masomlejnu. Jiří Pavlica (ex-Klec) nastoupil do Radegastu na podzim 1988.
 - Otevřeno: datum a přesná restaurace Družba; ostravské krajské kolo Rockfestu v prosinci 1987; konkrétní data koncertů 1985–1989.
-- Aktuální počty: **299 kapel, 161 akcí, 124 míst, 382 zdrojů**. Všechny entity pending. Produkční import zakázán.
+- Aktuální počty: **299 kapel, 161 akcí, 124 míst, 383 zdrojů**. Všechny entity pending. Produkční import zakázán.
