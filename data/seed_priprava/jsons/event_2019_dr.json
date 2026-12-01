@@ -1,0 +1,258 @@
+[
+  {
+    "type": "event",
+    "key": "event-umrti-sida-fest-plzen-bilej-medved-2019-02-02",
+    "name": "Úmrtí Sida Fest 2019",
+    "name_normalized": "umrti sida fest 2019",
+    "event_type": "festival",
+    "date_from": "2019-02-02",
+    "date_to": "2019-02-03",
+    "year": 2019,
+    "time_start": "16:00",
+    "time_end": "02:00",
+    "city": "Plzeň",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-bilej-medved-plzen",
+    "address": null,
+    "postal_code": null,
+    "description": "Úmrtí Sida Fest v klubu Bílej Medvěd v Plzni. Archiv uvádí devět kapel včetně Do řady!; festivalový katalog eviduje uskutečnění 2.–3. 2. 2019.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-999-gb",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-presumpce-neviny-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-bradavice-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-vpv-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-falesny-obvineni-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-znouzectnost-cz",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-stamp-out-system-unknown",
+        "role": "performer",
+        "sort_order": 8,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-trest-smrti-unknown",
+        "role": "performer",
+        "sort_order": 9,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-sas",
+        "role": "concert_archive_or_venue_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-plzenskahudba",
+        "role": "concert_archive_or_venue_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "concert_archive_or_venue_program",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-do-rady-sas-pankrac-2019-12-14",
+    "name": "Koncert v Pankráci u Nýřan",
+    "name_normalized": "koncert v pankraci u nyran",
+    "event_type": "concert",
+    "date_from": "2019-12-14",
+    "date_to": "2019-12-14",
+    "year": 2019,
+    "time_start": "20:00",
+    "time_end": null,
+    "city": "Pankrác u Nýřan",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Do řady!, N.V.Ú., P.V.A., S.A.S. a T.B.N. v Pankráci u Nýřan. Zdroj uvádí pouze obecné označení hostinec, proto není vytvořeno samostatné venue.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-n-v-u-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-pva-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sas-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-tbn-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-sas-pankrac-2019",
+        "role": "concert_archive_or_venue_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "concert_archive_or_venue_program",
+    "checked_at": "2026-12-01",
+    "notes": "Zdroj neidentifikuje konkrétní prostor, uvádí pouze obecné označení hostinec; venue_key proto zůstává null."
+  }
+]
