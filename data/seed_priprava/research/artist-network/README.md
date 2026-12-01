@@ -429,3 +429,18 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Historické prameny dále potvrzují Létorocky v Žilině (prosinec 1982), pražskou Valnou hromadu (únor 1983) a říjnovou přehlídku v Třanovicích s Radegastem, PBK & Blues, IQ:60 a Brachyblastem. Přesná data a některé fyzické prostory nejsou známy; zůstaly otevřené úlohy, žádné datum ani venue nebyly domyšleny.
 - Cesty rozšířeny do hloubky 2 přes Inseminační stanici, Mletý Standard, The Thinners a další účinkující Punkdistrofestu. Nové záznamy jsou pending; žádný produkční import.
 - Aktuální počty: **304 kapel, 164 akcí, 124 míst, 396 zdrojů**.
+
+
+## Čertůf punk – svitavská punková síť (2026-12-01)
+
+- Založen profil **Čertůf punk**: Svitavy, vznik 1988, punk. Historie a sestavy ověřeny především u vydavatelství Střílek Records a CzechMusic. Původní sestava: Fifi (zpěv), Čabas (basa), Blondýn (kytara), zpočátku půjčovaní bubeníci; v roce 1989 nastoupil Ludwig, později Samba. Po odchodu Fifi v listopadu 2005 nastoupil Kočka ze Sněžný Slepoty a kapela obnovila činnost v květnu 2006.
+- Zpracován **Úmrtí Sida fest 2015** v Hospoda Pod Kopcem, Plzeň-Božkov (7.–8.2.2015). Plzeňská hudba uvádí deset účinkujících a přesné časy; Čertůf punk hrál 7.2. v 19:00.
+- Zpracován **Úmrtí Sida fest 2018** (3.2.2018, Hospoda Pod Kopcem). Post-event report potvrzuje skutečné vystoupení deseti kapel; původně avizované Plexis a Apple Juice nevystoupily.
+- Zpracován svitavský koncert **Jak to bylo… (aneb 21 let v chaosu)** (26.6.2009, Náměstí Míru) s Kentonem, Magnetikem a Čertůf punk. Scéna na náměstí není určena; venue nebylo založeno.
+- Zpracován koncert v Zábřehu (11.4.2025, Klub Ve Zdi) s Našrot, Čertůf punk, Myši v savu, Punkce a Ztracenou generací. Přesná adresa klubu zůstává neověřena.
+- Zpracován **Číro Fest 2025** (25.–26.4.2025, Modrá Vopice, Praha); Čertůf punk vystoupil 26.4. ve 22:00. Přidán celý dohledaný program festivalu.
+- Zpracováno **Klobucké Punkování 2** (25.10.2025, KD Klobučan) s Volantem, Zputnikem, RozpoRem, Čertůf punk a Uhol Dopadu.
+- Zpracovány festivaly roku 2026: **Detonator punk fest 12** (18.4., Zkušebna Art Club, Frýdek-Místek), **Punkplugged Acoustic Fest** (12.–13.6., Újezd u Přelouče), **Zatrest Fest vo.5** (20.6., Chomoutov), **Krasfest** (5.9., Sloup) a koncert ve Znojmě (3.10.) s T.D.O., Kudla v Zádech a Antikoncepcí.
+- U tří venkovních akcí zůstává venue nevyplněno, protože zdroje uvádějí pouze obecný „letní parket“, „fotbalové hřiště“ a „koupaliště“. U znojemského koncertu je nejasné, zda „Jakub Tauber“ označuje místo nebo pořadatele. Žádné místo nebylo domyšleno.
+- Založeny minimální profily dalších účinkujících, aby line-upy byly propojené; neověřené údaje zůstávají null a všechny nové entity pending.
+- Aktuální počty: **344 kapel, 175 akcí, 125 míst, 414 zdrojů**. Produkční import neproveden.
