@@ -166,5 +166,164 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-zatrest-fest-vo5-2026-06-20-chomoutov",
+    "name": "Zatrest Fest vo.5",
+    "name_normalized": "zatrestfestvo5",
+    "event_type": "festival",
+    "date_from": "2026-06-20",
+    "date_to": "2026-06-20",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Chomoutov",
+    "venue_key": null,
+    "venue": "Fotbalové hřiště",
+    "address": null,
+    "postal_code": null,
+    "description": "Pátý ročník punkového festivalu pořádaného kapelou Zatrest. Program: Čertůf punk, Už Jsme Doma, Punk Floid, Do řady!, Funkce šroubu, N.V.Ú., Buřinky II, 3045 mámTě rád Maruško, Inkoust Pana Boučka a Koupím Si Kulomet.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-uz-jsme-doma",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-do-rady",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-funkce-sroubu",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-nvu",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-burinky-ii",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-3045-mamte-rad-marusko",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-inkoust-pana-boucka",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-koupim-si-kulomet",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail",
+    "notes": "Místo je uvedeno jen jako fotbalové hřiště v Chomoutově; bez konkrétní adresy nebylo založeno venue.",
+    "checked_at": "2026-12-01"
   }
 ]
