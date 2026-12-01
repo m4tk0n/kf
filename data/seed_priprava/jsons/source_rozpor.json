@@ -2104,5 +2104,161 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-official-concerts-2026",
+    "url": "https://www.rozpor.sk/koncerty",
+    "url_hash": null,
+    "domain": "rozpor.sk",
+    "title": "RozpoR – oficiální koncertní program",
+    "source_type": "official_band_concert_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální stránka koncertů RozpoRu uvádí 27. 11. 2026 Slimák Pub, Koncert pre VLKa, Lučenec a 28. 11. 2026 Klub Holičstvo, Koncert pre VLKa, Svidník.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-rozpor-koncert-pre-vlka-lucenec-2026-11-27",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oficiální stránka uvádí koncert 2026-11-27 – Koncert pre VLKa – Lučenec."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena na oficiální koncertní stránce."
+      },
+      {
+        "entity_key": "band-velkosklad-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena na oficiální koncertní stránce."
+      },
+      {
+        "entity_key": "band-prievan-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena na oficiální koncertní stránce."
+      },
+      {
+        "entity_key": "venue-slimak-pub-lucenec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Oficiální stránka uvádí venue venue-slimak-pub-lucenec."
+      },
+      {
+        "entity_key": "event-rozpor-koncert-pre-vlka-svidnik-2026-11-28",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oficiální stránka uvádí koncert 2026-11-28 – Koncert pre VLKa – Svidník."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena na oficiální koncertní stránce."
+      },
+      {
+        "entity_key": "band-sistem-error-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena na oficiální koncertní stránce."
+      },
+      {
+        "entity_key": "band-nazi-tampons-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena na oficiální koncertní stránce."
+      },
+      {
+        "entity_key": "venue-klub-holicstvo-svidnik",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Oficiální stránka uvádí venue venue-klub-holicstvo-svidnik."
+      }
+    ],
+    "notes": "Starší cache domovské stránky uváděla pro 28. 11. 2026 Collosseum Košice; aktuální stránka koncertů na oficiálním webu uvádí Klub Holičstvo Svidník. Svidník potvrzuje také nezávislý kalendář Capeet."
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-capeet-2026-november",
+    "url": "https://www.capeet.com/gigs_list_SK_2026.html",
+    "url_hash": null,
+    "domain": "capeet.com",
+    "title": "Slovak gigs list 2026 – Capeet",
+    "source_type": "concert_calendar",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Capeet uvádí 27. 11. 2026 RozpoR / Veľkosklad / Prievan v Slimák Pub, Lučenec a 28. 11. 2026 RozpoR / Sistem Error / Nazi Tampons v klubu Holičstvo, Svidník.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-koncert-pre-vlka-lucenec-2026-11-27",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Capeet uvádí line-up RozpoR, Veľkosklad, Prievan."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v nezávislém kalendáři koncertů."
+      },
+      {
+        "entity_key": "band-velkosklad-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v nezávislém kalendáři koncertů."
+      },
+      {
+        "entity_key": "band-prievan-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v nezávislém kalendáři koncertů."
+      },
+      {
+        "entity_key": "venue-slimak-pub-lucenec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Kalendář uvádí venue venue-slimak-pub-lucenec."
+      },
+      {
+        "entity_key": "event-rozpor-koncert-pre-vlka-svidnik-2026-11-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Capeet uvádí line-up RozpoR, Sistem Error, Nazi Tampons."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v nezávislém kalendáři koncertů."
+      },
+      {
+        "entity_key": "band-sistem-error-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v nezávislém kalendáři koncertů."
+      },
+      {
+        "entity_key": "band-nazi-tampons-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v nezávislém kalendáři koncertů."
+      },
+      {
+        "entity_key": "venue-klub-holicstvo-svidnik",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Kalendář uvádí venue venue-klub-holicstvo-svidnik."
+      }
+    ],
+    "notes": "Nezávislý kalendář potvrzuje obě sestavy i správné místo druhé akce."
   }
 ]
