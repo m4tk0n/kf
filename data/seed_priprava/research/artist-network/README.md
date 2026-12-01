@@ -939,3 +939,19 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Přidány zdroje source-hubert-machane-2010-punkcz, source-hubert-machane-2010-report-svornost, source-ex-tip-punkcz-profile, source-15-minut-history-soundczech a source-frustrators-bandzone. Všechny tři kapely jsou propojeny s eventem a venue.
 - Katalog po zápisu: **147 kapel, 84 akcí, 25 míst, 1 turné a 108 zdrojů**. Produkční import neproveden.
 - Další krok: dohledat koncerty Huberta Macháně 2006–2009; následně rozvinout Ex-Tip jako samostatný prioritní slovenský punkový kořen do hloubky 10 a propojit jej s ranou bratislavskou scénou a Zónou A.
+
+
+## Telex / Novodur / Armavir – první koncertní síť (2026-12-01)
+
+- Existující účinkující profil Telexu z Antifestu 2004 byl rozšířen na prioritní strakonickou punk/hardcore kapelu. Zachována jediná entita s aliasy **Novodur**, **Armavir** a **TELEX 2019**; samostatné duplicitní profily nebyly založeny.
+- Rozpor v chronologii názvů je zachován: rozhovor Karla Boušy klade vznik Novoduru přibližně do roku 1984 a zákaz do roku 1985; CzechMusic uvádí přejmenování na Telex v roce 1986; Punk.cz a OEF popisují Armavir v roce 1988 a následný vznik Telexu. Rok 1984 se vztahuje ke kořenovému projektu Novodur.
+- Založena zrušená akce Novoduru ve Volenicích 15. 3. 1986; Veřejná bezpečnost ji zakázala přibližně 2,5 hodiny před začátkem. Nejde o odehraný koncert.
+- Retrospektiva Fobiazine zmiňuje soutěž v Praze v říjnu 1989, kde Telex vyhrál divácké hlasování; přesný den a venue nejsou známy. Založen kandidátní event bez domyšleného data a místa.
+- Dobová reportáž Metal Breath potvrzuje koncert Telexu/Novoduru 31. 8. 1996 v KD Katovice u Strakonic. Založeno samostatné historické venue bez neověřené adresy.
+- Potvrzen koncert Telex, Muerti a Exni!to 6. 7. 2012 v 20:00 v Letním kině Strakonice; městský zpravodaj dokládá program a následná reportáž potvrzuje vystoupení Telexu.
+- Pozvánka na 15. 9. 2012 uvádí Telex, Dezinfekci, Z ničeho nic a Na Hadry v DK Slavie v Českých Budějovicích od 21:00; bez post-event potvrzení zůstává akce announced.
+- Pro 1. Rockový fest 3. 9. 2016 na II. hradním nádvoří ve Strakonicích byl zapsán úplný program osmi účinkujících. Městský zpravodaj uvádí začátek 16:30, předfestivalový článek 17:30; rozpor je zachován a odehrání zatím není post-event zdrojem potvrzeno.
+- Pro Obscene Extreme / Punk As Fuck Fest 3. 7. 2019 v Trutnově byl zapsán program dne včetně Telexu 2019. Oficiální video potvrzuje vystoupení Telexu; účast ostatních kapel zůstává doložena programem.
+- Založeno 18 podpůrných profilů účinkujících z line-upů 2012, 2016 a 2019, 7 eventů, 5 venue a 13 zdrojů. Všechna data zůstávají pending; neověřené adresy, dny a časy nejsou domýšleny.
+- **Další krok:** projít koncertní historii Novoduru/Armaviru/Telexu 1984–1995, identifikovat místa živých nahrávek České Budějovice a Praha 1989, dohledat další koncerty 1996–2005 a personální větev L.D. Totenkopf. Pokračovat do hloubky 10.
+- Produkční import neproveden.
