@@ -250,5 +250,5 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 - Přidány koncerty 17.7. Pink Whale Bratislava, 18.7. Smer Klub 77 Žilina, 14.8. Amfiteáter Banská Štiavnica, 21.8. Záhrada CNK Banská Bystrica, Slížovica 28.8. Agrokomplex Nitra, 16.10. Melodka Brno, 17.10. Barrák Ostrava a 23.10. Klub Mír Uherské Hradiště.
 - U klubových koncertů s Chiki Liki Tu-a jsou propojeny obě kapely. Slížovica má line-up rozšířený o Dr. Zetor a Symfobia podle Hellmagazine; Marcel Ihnačák je kuchařský host a není uložen jako kapela.
-- Přidáno 10 kapelních profilů, osm míst a 26 vazeb kapela–akce. Horkýže Slíže a Polemic jsou prioritní CZ/SK punk/ska větve.
+- Přidáno 10 kapelních profilů, osm míst a 27 vazeb kapela–akce. Horkýže Slíže a Polemic jsou prioritní CZ/SK punk/ska větve.
 - Všech osm nových akcí má event_status unknown. Další průchod Slobodná Európa pokračuje zbývajícími podzimními a vánočními koncerty. Žádný produkční import.
