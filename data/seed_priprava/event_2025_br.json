@@ -1,0 +1,75 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-burinky-ii-reunion-barrak-2025-01-25",
+    "name": "Buřinky II – znovuzrození v Barráku",
+    "type": "concert",
+    "date_from": "2025-01-25",
+    "date_to": "2025-01-25",
+    "time_start": "19:00",
+    "city": "Ostrava",
+    "country": "CZ",
+    "venue_key": "venue-barrak-music-club-ostrava",
+    "bands": [
+      {
+        "band_key": "band-burinky-ii",
+        "verification": "announced",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-iq-60",
+        "verification": "announced",
+        "role": "performer",
+        "sort_order": 2
+      },
+      {
+        "band_key": "band-marxova-tchyne",
+        "verification": "announced",
+        "role": "performer",
+        "sort_order": 3
+      }
+    ],
+    "event_status": "unknown",
+    "status": "pending",
+    "lineup_note": "Oficiální archiv Barráku uvádí 25. 1. 2025 od 19:00 program Buřinky II, IQ:60 a Marxova tchýně. Bandzone archiv IQ:60 uvádí stejný koncert jako proběhlou archivní položku; nebyl však nalezen samostatný post-event report.",
+    "sources": [
+      {
+        "source_key": "source-hnf-barrak-history-2025",
+        "role": "official_venue_event_archive",
+        "supports": [
+          "date_from",
+          "time_start",
+          "venue_key",
+          "complete_lineup"
+        ]
+      },
+      {
+        "source_key": "source-hnf-burinky2-official",
+        "role": "official_band_history",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "Buřinky_II_return"
+        ]
+      },
+      {
+        "source_key": "source-hnf-iq60-bandzone-2025",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "time_start",
+          "venue_key",
+          "complete_lineup"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_archive_and_band_concert_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Akce je v historickém archivu klubu a koncertním archivu IQ:60. Protože nebyl dohledán samostatný report nebo video potvrzující skutečné odehrání všech setů, stav event_status zůstává unknown a účasti announced.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
