@@ -1,5 +1,7 @@
 # K&F – živý stav a deník rekurzivního výzkumu
 
+> **Aktuální katalogové indexy:** kapely `_index_band.json`; akce samostatně podle roku `_index_event_YYYY.json`; místa `_index_venue.json`; číselné řady `_counters.json`. Zdroje jsou v `source_*.json`. Společný `_index.json` a `_status.json` se nepoužívají. Starší odkazy v historických záznamech jsou archivní a nejsou návodem pro nové zápisy.
+
 ## Aktuální checkpoint – starší české punkové kořeny (1. 12. 2026)
 
 - **Původní prioritní kořeny:** Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985), Soukromey pozemek (Příbram, 1999). IQ:60 (Havířov, přelom 1981/1982) je nyní přidán jako další historický kořen a aktivní větev; další starší české a slovenské kapely budou přidávány z doložených vazeb.
@@ -7,7 +9,7 @@
 - **První uložená jednotka:** tři profily kapel a deset zdrojů v `jsons/`. Zdrojové vazby, jedinečnost klíčů a index byly ověřeny.
 - **Původní pořadí práce:** Bon Pari → HNF → Soukromey pozemek. Aktuálně je samostatně aktivní historická větev IQ:60; po jejím zpracování se výzkum vrátí k dalším otevřeným kořenům.
 - **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané prioritní kapely.
-- **Ukládání:** aktivní JSON pouze v `jsons/`; datové JSON → `_index.json` → kontrola → `_status.json` jako poslední soubor ukládací jednotky.
+- **Ukládání:** aktivní profily v `band/`, akce v `event/`, místa v `venue/`, zdroje v `source_*.json`; po změně aktualizovat příslušný typový index a při novém ID také `_counters.json`.
 - **Produkční import:** zakázán. Produkční data se nemění.
 
 ## Bon Pari – první přesně datované pražské koncerty (1. 12. 2026)
@@ -110,7 +112,7 @@ Tento postup platí pro každé vyhledávání a každou rekurzivní větev:
 1. **Před hledáním:** aktualizovat níže uvedenou sekci „Právě prohledávám“ – konkrétní entita/ročník, otázka, dotaz a očekávaný výsledek.
 2. **Po otevření zdroje:** ihned zapsat přímou URL, název/typ zdroje a co může doložit. Pokud zdroj nic relevantního nedokládá, zaznamenat i tento výsledek.
 3. **Po každém potvrzeném údaji:** zapsat nebo doplnit odpovídající entitu, source a vazbu do JSON katalogu. Nevytvářet dávku neuložených výsledků.
-4. **Po každé malé ucelené jednotce práce:** aktualizovat `_index.json`, tento checkpoint a commitnout změny do GitHubu. Jednotkou může být jeden ověřený zdroj, jedna kapela, jedna účast nebo jedna opravená vazba.
+4. **Po každé malé ucelené jednotce práce:** aktualizovat odpovídající `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`; při novém ID také `_counters.json`. Poté aktualizovat tento checkpoint a commitnout změny do GitHubu.
 5. **Před dalším hledáním:** ověřit, že předchozí zápis skutečně existuje v repozitáři a že index odkazuje na správný soubor.
 6. **Při technické chybě:** uložit chybu, URL, čas a stav `failed` nebo `needs_review`; technické selhání nikdy nevykládat jako důkaz, že údaj neexistuje.
 7. **Při přerušení spojení:** poslední commit je jediný potvrzený bod obnovení. Po návratu načíst tento soubor, index a dotčené JSON soubory; nezačínat znovu od začátku a neopakovat dokončené hledání.
@@ -177,7 +179,7 @@ Tato část je append-only. Každý nový záznam přidej na začátek nebo kone
 Po navázání práce proveď vždy v tomto pořadí:
 
 1. Načti tento soubor a zjisti poslední commit a stav úlohy.
-2. Načti `_index.json` a pouze JSON soubory, na které ukazuje pro právě obnovovanou větev.
+2. Načti `_counters.json`, `_index_band.json`, všechny existující `_index_event_YYYY.json` a `_index_venue.json`; pro danou větev otevři pouze odpovídající záznamy. Zdroje dohledávej v `source_*.json`.
 3. Ověř, že poslední dokončená jednotka je v datech skutečně přítomna a její reference jsou platné.
 4. Zkontroluj sekci „Právě prohledávám“ a pokračuj přesně dalším uvedeným dotazem.
 5. Pokud se stav dokumentu a katalogu rozcházejí, za pravdivý považuj uložený katalog a oprav checkpoint; nikdy nevymýšlej chybějící data.
