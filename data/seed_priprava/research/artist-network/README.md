@@ -599,3 +599,18 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Tím se ruší dosavadní interpretace jediné globální hloubky sítě jako společného limitu. Hodnota `current_depth` u HNF nadále popisuje pouze větev od kořene HNF; nesmí blokovat samostatné větve s limitem pěti hran dalších kapel.
 - U každé větve se sledují doložené vazby, celý line-up, místa, festivaly a související akce. Již existující záznamy se doplňují bez opakování a bez duplicit.
 - Zahraniční kapely evidované jen jako účinkující nedostávají vlastní výzkumnou větev. Produkční import zůstává zakázán.
+
+
+## Rekurzivní větev – Marxova tchýně / Festival mrtvých kapel (1. 12. 2026)
+
+- Z oficiální historie Buřinek II doplněn **Festival mrtvých kapel**, 4. 7. 2003, Tenisák, Děhylov.
+- Uvedený program: Buřinky II, Marxova tchýně, Úspěch, Hazard a Vabank. Založeny minimální profily účinkujících, u nichž nebyla bezpečně ověřena žánrová klasifikace nebo přesná identita.
+- Profil kapely Hazard na Bandzone potvrzuje vzpomínkovou akci v roce 2003 a účast Buřinek II, Marxovy tchýně a Vabanku, ale nazývá ji „Noc mrtvých kapel“ a Úspěch nezmiňuje. V seedu je zachován název a úplný program z podrobnější oficiální historie Buřinek II; rozdíl je popsán v poznámce eventu.
+- Založeno historické venue **Tenisák**, Děhylov, s adresou Ke Koupališti 161/14. Oficiální web TJ Sokol Děhylov potvrzuje, že hospůdka TENISÁK funguje v budově sportovního zázemí od roku 1995.
+- IQ:60: doplněn historický údaj o jediném koncertu první sestavy ve sklepních prostorách klubu mladých v Havířově a premiéře obnovené sestavy na Létorockách na VŠD v Žilině v prosinci 1982. Přesná data a prostory nebyly domýšleny.
+- Doplněna ověřená diskografie IQ:60: Nahrávky 1983 (demo), Punk’n’roll (CD, 2001), Pivo není voda (CD, 2022) a Strach (EP, 2024).
+- Aktuální počty po zápisu: **21 kapel, 11 akcí, 8 míst, 0 turné, 56 zdrojů**. Produkční import neproveden.
+
+### Otevřené navazující kroky
+- Rozšířit koncertní historii Marxovy tchýně po návratu v roce 2003 a ověřit výroční koncert v Barráku.
+- Prověřit Rock and Roll v srdci ve Stolárně 9. 2. 2019: městská kronika potvrzuje IQ:60, Vixlajvant, Sorefingers a Panthenol; před zápisem akce vyřešit identitu Panthenolu a pravopis kapely Vixlajvant/Vixlaivant.
