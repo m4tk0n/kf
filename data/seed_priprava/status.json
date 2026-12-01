@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Bon Pari – historické propojení na E!E a koncertní premiéra v Příbrami, hloubka 3",
+  "current_batch": "Radegast – havířovská hardcore-punková síť, hloubka 3",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -20,10 +20,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 294,
-    "events": 160,
+    "bands": 299,
+    "events": 161,
     "venues": 124,
-    "sources": 376
+    "sources": 383
   },
   "completed_paths": [
     {
@@ -1694,6 +1694,36 @@
       ],
       "path_type": "historical_influence_then_concert_and_venue",
       "notes": "Bon Pari je doložen jako hlavní inspirace vzniku E!E; E!E má doloženou koncertní premiéru v hospodě U Podařilů. Datum se rozchází leden/léto 1988."
+    },
+    {
+      "root": "band-radegast",
+      "depth": 3,
+      "path": [
+        "band-radegast",
+        "event-radegast-klec-iq60-brachyblast-druzba-ostrava-unknown",
+        "band-klec"
+      ],
+      "notes": "Společný koncert Klec, Radegast, IQ:60 a Brachyblast v ostravské restauraci Družba; datum a přesná adresa neznámé."
+    },
+    {
+      "root": "band-radegast",
+      "depth": 3,
+      "path": [
+        "band-radegast",
+        "event-rockfest-88-tvrde-jadro-1988-04-01-praha",
+        "band-hrdinove-nove-fronty"
+      ],
+      "notes": "Radegast skutečně vystoupil v programu Tvrdé jádro; HNF je potvrzeným účinkujícím stejného programu."
+    },
+    {
+      "root": "band-radegast",
+      "depth": 3,
+      "path": [
+        "band-radegast",
+        "band-masomlejn"
+      ],
+      "path_type": "member_overlap",
+      "notes": "Jiří Prokš a Dana Kalous přešli v roce 1986 z Radegastu do Masomlejnu; personální vazba je přímá a doložená."
     }
   ],
   "integrity": {
@@ -2449,12 +2479,27 @@
       "depth": 1,
       "status": "open",
       "description": "Pokračovat koncertní historií Bon Pari 1983–1986. ČT Bigbít potvrzuje dvojkoncerty Na Chmelnici a v Gongu a vystupování po celé republice; dohledat konkrétní data, místa, line-upy a případné další akce. Nedělat duplicitní eventy bez rozlišení."
+    },
+    {
+      "key": "verify-radegast-druzba-date-address",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat datum a přesnou adresu ostravské restaurace Družba, kde Klec uspořádala společný koncert Klec, Radegast, IQ:60 a Brachyblast. Nezakládat venue bez identifikace konkrétní restaurace."
+    },
+    {
+      "key": "expand-radegast-1985-1989-concerts",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat konkrétní data a místa koncertů Radegastu v letech 1985–1989. ČT Bigbít uvádí Valmez, Havířov, Starou Lysou, Pardubice, Brno, krajské kolo Rockfestu v Ostravě (prosinec 1987) a Rockfest ’88 v Praze; ověřovat jednotlivé akce bez odhadování data."
+    },
+    {
+      "key": "verify-radegast-rockfest-ostrava-1987",
+      "depth": 2,
+      "status": "open",
+      "description": "Dohledat přesný den, místo a celý program ostravského krajského kola Rockfestu v prosinci 1987, na němž Radegast získal postup do pražského finále."
     }
   ],
   "notes": [
-    "Všechny nové entity zůstávají pending.",
-    "Eventy 20. 2., 21. 3. a 29. 8. 2026 mají event_status held na základě archivů odehraných koncertů nebo následného potvrzení účinkující kapely.",
-    "Eventy E!E & Vision Days 6. 2. a 13. 2. a VYVRHELLS V PARLÁČI 12. 9. mají event_status unknown; dostupné zdroje zatím nedokládají skutečné odehrání.",
     "U Lucky Pery je adresa ponechána null kvůli rozporu zdrojů.",
     "Země jsou v polích country/country_code uloženy jako ISO alpha-2 kódy, nikoli jako číselná ID.",
     "Produkční import nebyl proveden.",
@@ -2503,6 +2548,7 @@
     "K akci „Vzpomínání na Sida Viciouse“ doplněna bibliografická identifikace původního článku ve Voknu č. 11/1986 (podzim 1986), s. 37–41. Rok 1986 je nyní pravděpodobný, ale neprokázaný; event date zůstává null.",
     "Větev Zastávka Mileč rozšířena do hloubky 3: založen profil plzeňské punkové kapely (1983–1984), zapsána její předkapelní vazba na Bon Pari a derniéra na punkové svatbě ve Slunečné (září 1984). Přes Bon Pari byla síť rozšířena na Beat Salon 1983 s pořadím Moped, Společenství Bédy Foltýna a Bon Pari. Přesná data a místa koncertů Zastávky zůstávají otevřená; nebyly vytvořeny duplicitní eventy pro dvě nedostatečně rozlišená předskakování. Žádné venue nebylo založeno bez ověřené fyzické identity. Produkční import zakázán.",
     "Větev Znouzectnost rozšířena přes oficiální koncertní chronologii 1986–1988: založen první veřejný koncert v Oko (26.11.1986), I. Hodokvas a další koncerty v Božkově/Plzni (1987), Opatov (11.6.1988), Dýšina, Sokolka u Plas, Karlovy Vary, Rockfest 1988 a živé nahrávání Happy Xmas v Sboru Karla Farského. Přidány doložené line-upy a minimální profily dalších účinkujících. Třetí hrana: Znouzectnost → Opatov 11.6.1988 → Masomlejn → Rockový kolotoč 11.4.1987 (již existující event). Založena místa VŠ klub OKO, KD Šeříkovka a Sbor Karla Farského; u neurčitých míst se venue nevymýšlí. Otevřen rozpor v datu posledního koncertu Jožžina (25. vs 29.9.1987). Produkční import zakázán.",
-    "Bon Pari: doplněna přímá historická vazba na vznik E!E. Přidán event koncertní premiéry E!E v hospodě U Podařilů a historické venue na náměstí T. G. Masaryka v Příbrami. Datum premiéry je sporné (leden vs. léto 1988), proto zůstává date_from null. Všechny entity pending; produkční import neproveden."
+    "Bon Pari: doplněna přímá historická vazba na vznik E!E. Přidán event koncertní premiéry E!E v hospodě U Podařilů a historické venue na náměstí T. G. Masaryka v Příbrami. Datum premiéry je sporné (leden vs. léto 1988), proto zůstává date_from null. Všechny entity pending; produkční import neproveden.",
+    "Radegast: doplněn profil havířovské hardcore-punkové kapely 1981–1993, přidán společný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba (datum a přesná adresa neznámé), potvrzena účast Radegastu na Rockfestu ’88 podle ČT Bigbít. Vytvořeny profily Klec, IQ:60, Krach, Brachyblast a Hlavy 2000. Vše pending; produkční import neproveden."
   ]
 }
