@@ -1,0 +1,52 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-klub-c-plzen",
+    "name": "Klub C",
+    "name_normalized": "klub c",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rockový klub C v Plzni, v koncertním archivu Totálního nasazení uváděný jako místo vystoupení 10. 1. 1997.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "band_concert_archive_and_contemporary_press",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-totalni-nasazeni-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-plzen-klub-c-press-1998",
+        "role": "contemporary_press",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Archiv Totálního nasazení používá zkrácené označení „C“. Plzeňský tisk z května 1998 identifikuje plzeňský rockový klub C jako „Céčko“. Přesná adresa není v použitých zdrojích doložena."
+  }
+]
