@@ -701,20 +701,32 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Oficiální biografie uvádí vznik Houby v roce 1995, punkrockový styl a historii kapely.",
+    "page_excerpt": "Oficiální biografie: Houba vznikla na podzim 1995 v Ústí nad Labem na troskách grind/punkové SRPŠ. První koncert 7. 4. 1996 v Rumburku; v roce 1996 přes 20 koncertů, v roce 1998 přesně 28 akcí. Popisuje historii sestav, odchod Petra Rathouského, krátké působení Hřebíka, příchod druhého kytaristy MSK/Míry v dubnu 2006, studiovou historii a turné v ČR i zahraničí. Uvádí přes 900 živých vystoupení a více než 8 500 prodaných desek.",
     "reliability": "high",
     "links": [
       {
         "entity_key": "band-houba-cz",
         "entity_type": "band",
         "field_name": "formed",
-        "evidence": "Oficiální biografie uvádí vznik kapely v roce 1995."
+        "evidence": "Oficiální biografie uvádí vznik na podzim 1995."
       },
       {
         "entity_key": "band-houba-cz",
         "entity_type": "band",
         "field_name": "genre",
-        "evidence": "Oficiální biografie označuje kapelu jako punkrockovou."
+        "evidence": "Oficiální web kapelu označuje jako punkrockovou."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Biografie a historie kapely ji spojují s Ústím nad Labem."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Biografie dokumentuje vznik, první koncert, historii členů, koncertní činnost, zahraniční turné a festivaly."
       }
     ]
   },
@@ -848,5 +860,167 @@
       }
     ],
     "notes": "Zdroj identifikuje plzeňský klub C, nikoli jeho přesnou adresu."
+  },
+  {
+    "type": "source",
+    "key": "source-houba-official-discography",
+    "url": "https://www.houba.info/diskografie/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Houba – oficiální diskografie",
+    "source_type": "official_discography",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální diskografie uvádí vydání Fičící pes (1997), Hnus Fialovej (1997), Pan Káč (1999), Kuře Punk Pao (2000), ...Ať von zacvrč! (2002), Crazy Bros – Houba vs. Leniwiec (2004), 10 let punkrocku v Ústí pod Labem (2005), U Šílena Nesersrny (2007), Split CD Houba / Punk Floid (2010), Tom 77 (2012), Houba2013 (2014), Ničeho nelitujem! (2019) a Svět sám pro sebe 2004–2022 (2023).",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "discography",
+        "evidence": "Seznam vydání, roky, vydavatelé a názvy podle oficiální diskografie kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-official-concerts",
+    "url": "https://www.houba.info/koncerty/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Houba – oficiální koncertní archiv",
+    "source_type": "official_band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální koncertní archiv obsahuje roční přehledy za roky 1996–2027. Uvádí počty: 1996 8, 1997 18, 1998 28, 1999 39, 2000 70, 2001 64, 2002 71, 2003 72, 2004 59, 2005 66, 2006 70, 2007 66, 2008 74, 2009 33, 2010 44, 2011 34, 2012 43, 2013 45, 2014 47, 2015 19, 2016 18, 2017 37, 2018 34, 2019 36, 2020 26, 2021 25, 2022 23, 2023 30, 2024 38, 2025 22, 2026 46, 2027 35 (stav zobrazený při přístupu 1. 12. 2026).",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Roční archiv dokládá dlouhodobou koncertní aktivitu a aktuální koncerty."
+      }
+    ],
+    "notes": "Počty jsou počty položek zobrazené na ročních stránkách; samy o sobě nejsou samostatnými event záznamy. Roční archivy je nutné procházet a eventy ověřovat jednotlivě."
+  },
+  {
+    "type": "source",
+    "key": "source-houba-bandzone-profile",
+    "url": "https://bandzone.cz/houba?at=info&vc=1",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Houba – Bandzone profil",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Profil kapely uvádí punkrockovou kapelu z Ústí nad Labem, založenou roku 1995. Jako sestavu roku 2017 uvádí Majkl – zpěv, Martíček – basa a zpěv, Jirků – kytara, Hrdla – bubny a MSK – druhá kytara. Potvrzuje přes 1000 živých vystoupení a dvě turné na západě USA (2012 a 2014).",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil dokládá historickou sestavu z roku 2017 a doplňující koncertní historii."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-punkcz-profile",
+    "url": "https://www.punk.cz/index.asp?menu=602&pgf0=40&record=5236&tot0=127",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Houba – Punk.cz, profil kapely",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Historický profil uvádí sestavu Mikl – zpěv, Martíček – basa a zpěv, Hrdla – bicí, Jirka Brokl – kytara; založení 1995, punk-rock, první koncert duben 1996, město Ústí nad Labem.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historický profil uvádí členy a nástrojové role; jde o časově starší sestavu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-fobiazine-2026-news",
+    "url": "https://www.fobiazine.net/news_detail/21763/houba-slavi-31-let-na-scene-a-pripravuje-novou-desku",
+    "url_hash": null,
+    "domain": "fobiazine.net",
+    "title": "HOUBA slaví 31 let na scéně a připravuje novou desku",
+    "source_type": "music_news",
+    "published_at": "2025-11-25",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Rozhovor k 31 letům kapely: nová deska plánovaná na rok 2026, koncertní plán na rok 2026 téměř 50 akcí v ČR a dvě na Slovensku; zmiňuje dlouhodobé vztahy s Vision Days a plánované koncerty s Nežfaleš a Jet8.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Aktuální informace o koncertní aktivitě, spolupracujících kapelách a přípravě nového alba."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-fobiazine-2026-video",
+    "url": "https://www.fobiazine.net/news_detail/22486/houba-vydava-singl-vlastovky",
+    "url_hash": null,
+    "domain": "fobiazine.net",
+    "title": "HOUBA vydává singl Vlaštovky",
+    "source_type": "music_news",
+    "published_at": "2026-09-18",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Zpráva o třetím singlu Vlaštovky z připravované desky; potvrzuje kapelu jako aktivní a uvádí Martina Noska (Martíčka) jako kontaktní osobu, Majkla jako zpěváka.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Aktuální singl a příprava nového alba v roce 2026."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-forum24-interview",
+    "url": "https://www.forum24.cz/marticek-z-kapely-houba-nejbizarnejsi-bylo-kdyz-jsme-hrali-v-belorusku-hlidala-nas-ruska-mafie",
+    "url_hash": null,
+    "domain": "forum24.cz",
+    "title": "Martíček z kapely Houba – rozhovor",
+    "source_type": "band_interview",
+    "published_at": "2025-01-??",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Rozhovor s Martinem Noskem alias Martíčkem, baskytaristou a zpěvákem kapely Houba. Uvádí, že zpěvák Majkl je jeho bratr Michael Nosek; vysvětluje původ názvu kapely a začátky v ústeckém klubu Tukan.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Rozhovor potvrzuje identitu Martíčka jako Martina Noska a Majkla jako Michaela Noska a doplňuje původ názvu."
+      }
+    ]
   }
 ]
