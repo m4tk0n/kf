@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-zizkovske-divadlo-praha",
+    "name": "Žižkovské divadlo",
+    "name_normalized": "zizkovske divadlo",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Štítného 520/5, 130 00 Praha 3",
+    "postal_code": "130 00",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://www.zdjc.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historická pražská divadelní scéna znovuotevřená v sezóně 1976/1977 pod názvem Žižkovské divadlo. V roce 1989 byla přejmenována na Žižkovské divadlo T. G. Masaryka; později nese název Žižkovské divadlo Járy Cimrmana.",
+    "operator": null,
+    "venue_type": "theatre",
+    "capacity": null,
+    "opened_year": 1976,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_venue_history",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-zizkovske-divadlo-history",
+        "role": "official_venue_history",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "opened_year",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Historický název Žižkovské divadlo se používal do roku 1989; nejde o uzavření fyzického prostoru, ale o přejmenování. Adresa současného objektu je ověřena jako Štítného 520/5."
+  }
+]
