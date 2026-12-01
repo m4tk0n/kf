@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-erloeserkirche-berlin",
+    "name": "Erlöserkirche Rummelsburg",
+    "name_normalized": "erloeserkirche rummelsburg",
+    "country": "Germany",
+    "country_code": "DE",
+    "city": "Berlin",
+    "address": "Nöldnerstraße 43",
+    "postal_code": "10317",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://www.paul-gerhardt.com/ueber-uns/unsere-kirchen/erloeserkirche",
+    "facebook_url": null,
+    "phone": "+49 30 512 91 03",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Evangelický kostel v berlínské čtvrti Rummelsburg, který se v 80. letech stal místem setkávání opozičních a punkových skupin. V dubnu 1988 zde proběhl festival AlösA-Frühlingsfest.",
+    "operator": "Ev. Paul-Gerhardt-Kirchengemeinde Lichtenberg",
+    "venue_type": "church",
+    "capacity": null,
+    "opened_year": 1892,
+    "closed_year": null,
+    "confidence": "high",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_venue_profile_and_historical_event_source",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-fruehlingsfest-venue",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "website_url",
+          "phone"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fruehlingsfest-interview",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Oficiální stránka farnosti uvádí adresu Nöldnerstraße 43, 10317 Berlin a historii kostela. Vazbu na AlösA-Frühlingsfest v dubnu 1988 dokládají pamětnický rozhovor a archivní popis kazety."
+  }
+]
