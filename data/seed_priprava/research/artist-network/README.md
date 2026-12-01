@@ -1,6 +1,6 @@
 # Artist Network – historický přehled propojené koncertní sítě
 
-> **Aktuální indexovací pravidla:** aktivní katalog používá `_index_band.json`, samostatné `_index_event_YYYY.json`, `_index_venue.json` a `_counters.json`. Profily jsou v podadresářích `band/`, `event/`, `venue/`; zdroje v kořenových `source_*.json`. Společný `_index.json` ani `_status.json` se nepoužívají. Jejich výskyty v níže uvedených starších záznamech jsou pouze historické.
+> **Aktuální indexovací pravidla:** katalog používá společný `_index.json` (textové klíče a cesty), typové indexy `_index_band.json`, `_index_event_YYYY.json`, `_index_venue.json` (číselná ID), čítače `_counters.json` a stavový soubor `_status.json`. Zdroje jsou samostatné soubory `source_*.json` evidované v mapě `sources` společného indexu. Nové číslované profily patří do `band/`, `event/` a `venue/`; starší kořenové soubory se nemažou ani automaticky nepřesouvají.
 
 > **Aktuální výzkumná větev (1. 12. 2026):** Hrdinové nové fronty (HNF) – tříhranná cesta přes Rockfest 87, F.P.B. a Punkový parník 1985. Výsledky jsou zatím výzkumnými poznámkami; před dalším katalogovým zápisem je nutné použít aktuální číselné ID a příslušné typové indexy.
 >
@@ -8,7 +8,7 @@
 >
 > **Hloubka výzkumu:** uživatel pro aktuální větev HNF výslovně zadal přesně 3 hrany. Obecná metodika projektu dovoluje až 10 hran; konkrétní zadání větve má přednost.
 >
-> **Aktivní katalog:** počty a cesty kapel se čtou z `_index_band.json`, akcí z odpovídajících `_index_event_YYYY.json`, míst z `_index_venue.json`; další číselná ID určuje `_counters.json`. Zdroje se dohledávají v `source_*.json`. Neindexované soubory se nepovažují za platné katalogové záznamy. Produkční import je zakázán.
+> **Aktivní katalog:** společný `_index.json` eviduje klíče a cesty kapel, akcí, míst, zdrojů a turné; typové indexy evidují číselná ID novějších záznamů. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají v `source_*.json`. Platnost kořenových souborů se ověřuje proti společnému indexu. Produkční import je zakázán.
 
 ## Bon Pari – doložené koncerty v Praze 1984 (1. 12. 2026)
 
@@ -106,14 +106,14 @@ Repozitář: `m4tk0n/kf`, větev `main`
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
 - Po smazání předchozích JSON katalogů jsou dříve zpracované koncerty HNF z let 1985–1988 a návratu v roce 2022 zachovány pouze jako výzkumné poznámky v `docs/research-progress.md`. Nejsou zatím obnoveny jako katalogové entity a před zápisem se znovu ověří.
 - Nově založen profil `band-hrdinove-nove-fronty` v `band_hrdinove-nove-fronty_cz.json`, včetně původní sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého, comebackového baskytaristy Mirka Palečka a 20 položek diskografie přímo v profilu. Zapsán první koncert ve Zborné 2. 11. 1985, koncert 10 let punku 4. 10. 1986 a návratový PUNK PICNIC 15 dne 6. 8. 2022 včetně místa Kulturní areál Kamenité a šesti profilů účinkujících.
-- Předchozí zápis HNF vytvořil soubory v kořeni `jsons/` a společný `_index.json`; tato podoba neodpovídá aktuální struktuře katalogu a nesmí se považovat za platně zaindexovaná data. Při dalším zápisu se musí profily, eventy a místa uložit do příslušných podadresářů s novými ID podle `_counters.json` a doplnit typové indexy.
+- Záznamy větve HNF byly vytvořeny ve starším klíčovém formátu v kořeni `jsons/` a jsou vedeny ve společném `_index.json`. Nejsou součástí číselných typových indexů. Při dalším výzkumu se nové entity zapisují podle současného číslovaného schématu do `band/`, `event/` a `venue/`; existující kořenové záznamy se bez samostatné migrační úlohy nepřesouvají ani nemažou.
 - Další kroky: znovu zpracovat koncertní historii HNF 1985–1988; ověřit koncerty po návratu v roce 2021–2022; doplňovat kompletní line-upy, místa a další kapely; pokračovat rekurzivně do hloubky 10 hran.
 - Žádný produkční import.
 
 
 ## Aktuální stav seedu
 
-Počty entit se nezapisují ručně do checkpointu. Kapely, akce a místa se ověřují proti příslušným typovým indexům; číselné řady proti `_counters.json`. Zdroje se kontrolují přímo v souborech `source_*.json`. Neindexované soubory nejsou součástí aktivního katalogu. Produkční import je zakázán.
+Počty entit se nezapisují ručně do checkpointu. Společný `_index.json` kontroluje stabilní klíče a cesty; typové indexy kontrolují číselná ID; `_counters.json` určuje další ID a `_status.json` zaznamenává stav výzkumu. Zdroje se kontrolují v `source_*.json` a jejich mapě ve společném indexu. Produkční import je zakázán.
 
 ## Poslední dávky – Volant 2026
 
