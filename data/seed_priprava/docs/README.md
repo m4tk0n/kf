@@ -14,8 +14,8 @@ Cílem je vybudovat propojenou, deduplikovanou a doložitelnou síť kapel, konc
 - Neověřené údaje zůstávají `null`, prázdné nebo výslovně neověřené. Nic se neodhaduje.
 - Sdílená akce má jedno event ID, i když se objeví v archivech více kapel.
 - Historické fyzické adresy míst jsou samostatná místa, pokud jde o odlišné prostory.
-- Výzkum pokračuje rekurzivně až do hloubky 10 hran od příslušného kořene.
-- **Aktuální prioritní kořeny a pořadí práce** jsou vedeny v `research/artist-network/README.md` a živém checkpointu `docs/research-progress.md`. Nové zadání může otevřít samostatný kořen, aniž by se tím měnil historický stav ostatních větví.
+- Výzkum pokračuje rekurzivně maximálně do hloubky 3 doložených hran od každého samostatného prioritního kořene.
+- **Aktuální prioritní kořeny a pořadí práce** jsou vedeny výhradně v `jsons/source/_research-progress.md`; `research/artist-network/README.md` je podpůrný archiv. Nové zadání může otevřít samostatný kořen, aniž by se tím měnil historický stav ostatních větví.
 
 ## 2. Rozsah výzkumu
 
@@ -61,7 +61,7 @@ Jeden velký soubor pro všechny kapely, akce nebo zdroje rychle narůstá na st
 5. Duplicitní pracovní archivy podle kapel a roků vedou k více verzím stejné akce nebo místa.
 6. Ověření integrity vyžaduje zbytečné procházení velkých souborů.
 
-Rozdělení tedy není rozdělení databáze na nezávislé kopie. Je to technické rozdělení jednoho logického katalogu do menších souborů. Stabilní ID a centrální index zachovají jednotný celek.
+Rozdělení tedy není rozdělení databáze na nezávislé kopie. Je to technické rozdělení jednoho logického katalogu do menších souborů. Stabilní ID a oddělené typové indexy zachovávají jednotný celek; společný index se nevytváří.
 
 ### 4.2 Aktuální adresářová struktura
 
@@ -97,7 +97,7 @@ Adresář obsahuje dvě vrstvy indexace, které se vzájemně doplňují:
 - `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní typové indexy číselných ID a cest pro všechny záznamy příslušného typu. Společný `_index.json` se nevytváří ani nepoužívá.
 - `_counters.json` drží číselné řady ID pro band, venue, tour a event.
 - `_status.json` uchovává aktivní výzkumný kořen, úlohu, hloubku, checkpoint, počty a informaci o produkčním importu.
-- Zdroje jsou samostatné soubory `source_*.json`; společný index je eviduje v mapě `sources`.
+- Zdroje jsou samostatné soubory `source_*.json`; společný index zdrojů se nevytváří. Jejich důkazní vazby jsou přímo v `sources[]` příslušných entit.
 - Aktivní katalogové profily se ukládají do typových podadresářů a evidují pouze v odpovídajícím typovém indexu. Staré kořenové soubory, pokud existují, nejsou automaticky součástí aktivního katalogu.
 
 ### 4.3 Rozdělení katalogových souborů
@@ -122,7 +122,7 @@ Adresář obsahuje dvě vrstvy indexace, které se vzájemně doplňují:
 ### 4.5 Formát záznamů a vazby
 
 - Každý objekt kapely, akce, místa i turné používá stabilní číselné `id` přidělené z příslušného čítače.
-- Kapela obsahuje profilové údaje, členy, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Diskografie se neukládá do samostatných souborů.
+- Kapela obsahuje profilové údaje, historický popis v `description.text`, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Informace o současných i bývalých členech patří pouze do `description.text`; samostatné pole `members` se nevytváří. Diskografie se neukládá do samostatných souborů.
 - Event začíná polem `tour_id` (hodnota `null`, pokud není součástí turné, jinak ID turné jako řetězec). Dále obsahuje datum nebo rozsah, město, zemi, stav, venue ID, účinkující, časy vystoupení a zdroje, pokud jsou doložené.
 - Venue obsahuje název, město, stát, adresu, GPS, kontakty a zdroje; neověřené hodnoty zůstávají `null`.
 - Tour je položka v poli `jsons/_tour.json` s klíči `id`, `name` a `stops[]`; `stops[]` obsahuje přímo číselná ID eventů. Datum, název, místo a účinkující se načítají z profilu eventu. Podrobná pravidla a ukázka jsou v `docs/tour.md`.
@@ -972,7 +972,7 @@ Při každém zápisu se vychází z aktuálního výzkumného SQL schématu v `
 
 Základní SQL pole: `name`, `name_normalized`, `country_code`, `city_id`, `city`, `genre_id`, `genre`, `description`, `website`, `facebook_url`, `bandzone_url`, `confidence`, `status`, `matched_band_id`. Migrace `003_seed_identity_verification.sql` doplňuje ověřovací stav a datum ověření webu, Facebooku a Bandzone.
 
-Každý profil kapely má vždy klíče `website_url`, `facebook_url`, `phone` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `bandzone_url`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. `website_url` se při mapování převádí na SQL pole `website`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
+Každý profil kapely má vždy klíče `website_url`, `facebook_url`, `phone` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `bandzone_url`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`. Informace o současných i bývalých členech se zapisují výhradně do `description.text`; pole `members[]` neexistuje. `website_url` se při mapování převádí na SQL pole `website`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
 
 ### Místo – mapování na `seed_venues`
 
