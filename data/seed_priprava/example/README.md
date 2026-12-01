@@ -35,3 +35,20 @@ Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce�
 Přípona `.json.example` znamená, že soubor není aktivním záznamem a nesmí být načítán ani importován jako seed. Aktivní záznamy jsou pouze v adresáři `jsons/`. Pracovní seed se nikdy automaticky neimportuje do produkce.
 
 Tyto tři vzory vycházejí z reálných záznamů; jejich konkrétní obsah je pouze ukázkový. Při výzkumu se zapisují výhradně ověřené údaje, zachovávají se existující ID a vazby a nic se nedoplňuje odhadem.
+
+
+## Centrální indexy – povinné pravidlo práce
+
+Typové indexy jsou autoritativní registry seed dat:
+
+- `jsons/_index_band.json` – centrální registr kapel;
+- `jsons/_index_venue.json` – centrální registr klubů a míst;
+- `jsons/_index_event_YYYY.json` – centrální registr akcí pro příslušný rok YYYY.
+
+Před založením entity vždy nejdříve prohledej příslušný index a existující profily. Při doplnění existující entity zachovej její ID a soubor. Při založení nové entity vytvoř profil a současně aktualizuj příslušný typový index; akci zařaď do indexu podle roku jejího data. Aktualizuj také společný `_index.json` a podle potřeby čítače a stav.
+
+Po každé změně ověř obousměrnou integritu: každá položka indexu odkazuje na existující profil se shodným ID a každý profil je uveden v odpovídajícím indexu. U akcí musí souhlasit rok v názvu ročního indexu, jeho poli `year` a datu akce. Chybějící profil ani indexovou položku nemaž automaticky bez ověření příčiny.
+
+## Vzory jsou závazným schématem
+
+Při tvorbě nebo úpravě profilu vycházej z odpovídajícího souboru `.json.example` v tomto adresáři a z jeho popisu. Zachovej přesné názvy polí, datové typy, vnořené objekty a pole. Nevymýšlej další pole, nepřejmenovávej existující pole a neměň jejich typy. Volitelné neznámé údaje ponechávej podle vzoru jako `null` nebo prázdné pole. Pokud je nutná změna schématu, musí se nejprve promítnout do vzoru a dokumentace; teprve potom do aktivních profilů.

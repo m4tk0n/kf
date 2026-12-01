@@ -478,7 +478,27 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - Zdroje kontroluj v samostatných souborech `source_*.json` a ověř jejich klíče/cesty v mapě `sources` souboru `_index.json`.
 - Společný `_index.json` a `_status.json` jsou povinné pomocné soubory katalogu; `_index.json` se aktualizuje spolu s typovými indexy a `_status.json` po ověření pracovní jednotky.
 
-### 10.0.2 Ukládání a kontrola
+### 10.0.2 Centrální typové indexy – autoritativní registry
+
+Typové indexy jsou centrální registry a jediný autoritativní rozcestník pro příslušný druh entity. Při práci s nimi se řiď jejich skutečným obsahem a strukturou; nevytvářej paralelní seznamy ani alternativní indexy.
+
+- `_index_band.json` je **centrální mozek kapel**. Eviduje všechny profily kapel, jejich stabilní `id` a relativní cestu `file`.
+- `_index_venue.json` je **centrální mozek klubů a míst**. Eviduje všechny profily fyzických míst, jejich stabilní `id` a relativní cestu `file`.
+- Každý `_index_event_YYYY.json` je **centrální mozek akcí pro konkrétní kalendářní rok YYYY**. Eviduje akce daného roku; rok v názvu souboru, poli `year` a date záznamu musí souhlasit.
+- Společný `_index.json` je nadřazený společný registr klíčů a cest. Nenahrazuje typové indexy a nenahrazuje kontrolu příslušného ročního event indexu.
+
+Povinný postup při každém zápisu nebo aktualizaci:
+
+1. Nejdříve načti příslušný typový index a vyhledej v něm kandidáta podle názvu, aliasů, identity, data a dalších rozlišovacích údajů. Kontroluj také existující profilové soubory, aby nevznikla duplicita.
+2. Pokud entita existuje, zachovej její stabilní ID a cestu; uprav existující profil. Nevytvářej nové ID jen kvůli novému zdroji, aliasu nebo doplnění údajů.
+3. Pokud jde o novou entitu, přiděl ID podle `_counters.json`, vytvoř profilový soubor a současně přidej odpovídající položku do typového indexu. U akce použij index roku jejího data.
+4. Změnu promítni také do společného `_index.json` a podle povahy změny do `_counters.json` a `_status.json`.
+5. Po zápisu proveď obousměrnou kontrolu: každá položka indexu musí odkazovat na existující profil se shodným ID a správným typem; každý profilový soubor musí být uveden v příslušném typovém indexu. Ověř také jedinečnost ID, správnost relativních cest a shodu roku u akcí.
+6. Zkontroluj všechny dotčené vazby mezi akcemi, kapelami, místy a zdroji. Samotná položka v indexu nedokládá vztah mezi entitami.
+
+Při zjištění osiřelé položky nebo neindexovaného profilu problém nejprve zaznamenej a ověř jeho příčinu. Index ani profil nemaž automaticky jen proto, že druhý soubor chybí; nejprve rozhodni podle historie a doloženého zadání, zda má být záznam obnoven, opraven, nebo odstraněn. Mazání profilu musí mít odpovídající a zkontrolovanou úpravu všech dotčených indexů a vazeb.
+
+### 10.0.3 Ukládání a kontrola
 
 Po každé malé jednotce práce ulož změněné datové soubory a aktualizuj společný `_index.json` i odpovídající typový index. Při novém číselném ID aktualizuj také `_counters.json`; po ověření jednotky aktualizuj `_status.json`. Ověř cesty, jedinečnost klíčů a ID, source reference, vazby event–band a event–venue i reciproční vazby. Průběžný checkpoint zapisuj do `data/seed_priprava/docs/research-progress.md`.
 
