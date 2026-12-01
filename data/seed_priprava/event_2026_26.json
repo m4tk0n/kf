@@ -3299,5 +3299,753 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-godot-youth-2026-04-17-bratislava",
+    "name": "Godot Youth, My o vlkoch, Pipesh, Pleseň",
+    "name_normalized": "godotyouthmyovlkochpipeshplesen",
+    "event_type": "concert",
+    "date_from": "2026-04-17",
+    "date_to": "2026-04-17",
+    "time_start": "19:00:00",
+    "time_end": null,
+    "city": "Bratislava",
+    "venue_key": "venue-garaze-pristavny-most-bratislava",
+    "venue": "Garáže pod Prístavným mostom",
+    "address": "Prístavná 9, 821 09 Bratislava",
+    "description": "PUNKGEN kalendář uvádí začátek 19:00 a čtyři účinkující. Venue je prostor garáží na Prístavné 9; bez přesného čísla garáže.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-godot-youth",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-04-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-04-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-pipesh",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-04-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-plesen",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-04-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí začátek 19:00 a čtyři účinkující. Venue je prostor garáží na Prístavné 9; bez přesného čísla garáže.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-sibir-2026-04-18-brno",
+    "name": "My o vlkoch, Interpunkce, Komplex Viny, Rozruch, Kurare",
+    "name_normalized": "myovlkochinterpunkcekomplexvinyrozruchkurare",
+    "event_type": "concert",
+    "date_from": "2026-04-18",
+    "date_to": "2026-04-18",
+    "time_start": "18:30:00",
+    "time_end": null,
+    "city": "Brno",
+    "venue_key": "venue-sibir-brno",
+    "venue": "Sibiř",
+    "address": "Dukelská třída 123/50, 614 00 Brno",
+    "description": "PUNKGEN kalendář uvádí pět kapel a začátek 18:30.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-interpunkce",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-komplex-viny",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-rozruch",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-kurare",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí pět kapel a začátek 18:30.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-innoxia-corpora-2026-05-01-kosice",
+    "name": "Innoxia Corpora, Antisocial Skills, My o vlkoch",
+    "name_normalized": "innoxiacorporaantisocialskillsmyovlkoch",
+    "event_type": "concert",
+    "date_from": "2026-05-01",
+    "date_to": "2026-05-01",
+    "time_start": null,
+    "time_end": null,
+    "city": "Košice",
+    "venue_key": "venue-collosseum-club-kosice",
+    "venue": "Collosseum Club",
+    "address": "Vrátna 639/70, 040 01 Košice",
+    "description": "PUNKGEN kalendář uvádí tři kapely; začátek není v seznamu uveden.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-innoxia-corpora",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-antisocial-skills",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí tři kapely; začátek není v seznamu uveden.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-uchafu-2026-05-29-presov",
+    "name": "My o vlkoch, Uchafu, Causa Motiva",
+    "name_normalized": "myovlkochuchafucausamotiva",
+    "event_type": "concert",
+    "date_from": "2026-05-29",
+    "date_to": "2026-05-29",
+    "time_start": "20:00:00",
+    "time_end": null,
+    "city": "Prešov",
+    "venue_key": "venue-klub-263-presov",
+    "venue": "Klub 263",
+    "address": "Hlavná 62A, 080 01 Prešov",
+    "description": "PUNKGEN kalendář uvádí tři kapely a začátek 20:00.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-29",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-uchafu",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-29",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-causa-motiva",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-29",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí tři kapely a začátek 20:00.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-nabosoposkle-2026-06-05-banska-bystrica",
+    "name": "Nabosoposkle, My o vlkoch, Tvoi Postoi, xCharlesDelongex",
+    "name_normalized": "nabosoposklemyovlkochtvoipostoixcharlesdelongex",
+    "event_type": "concert",
+    "date_from": "2026-06-05",
+    "date_to": "2026-06-05",
+    "time_start": "20:00:00",
+    "time_end": null,
+    "city": "Banská Bystrica",
+    "venue_key": "venue-bosorka-banska-bystrica",
+    "venue": "Bosorka",
+    "address": "Horná 4, 974 01 Banská Bystrica",
+    "description": "PUNKGEN kalendář uvádí čtyři kapely a začátek 20:00.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-nabosoposkle",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-tvoi-postoi",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-xcharlesdelongex",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí čtyři kapely a začátek 20:00.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-sf-mini-2026-06-06-olomouc",
+    "name": "My o vlkoch, Tvoi Postoi, Nabosoposkle, Mekenzy",
+    "name_normalized": "myovlkochtvoipostoinabosoposklemekenzy",
+    "event_type": "concert",
+    "date_from": "2026-06-06",
+    "date_to": "2026-06-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Olomouc",
+    "venue_key": "venue-sf-mini-olomouc",
+    "venue": "SF Mini",
+    "address": "Brněnská 110/49, 779 00 Olomouc",
+    "description": "PUNKGEN kalendář uvádí čtyři kapely; Darkzin archiv potvrzuje stejnou sestavu v SF Mini. Čas není doložen.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-tvoi-postoi",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-nabosoposkle",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-mekenzy",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí čtyři kapely; Darkzin archiv potvrzuje stejnou sestavu v SF Mini. Čas není doložen.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-chata-hresna-2026-09-11-kosice",
+    "name": "FÄT, The Pau, Incriminate, My o vlkoch, Causa Motiva",
+    "name_normalized": "fatthepauincriminatemyovlkochcausamotiva",
+    "event_type": "concert",
+    "date_from": "2026-09-11",
+    "date_to": "2026-09-11",
+    "time_start": "17:00:00",
+    "time_end": null,
+    "city": "Košice-Kavečany",
+    "venue_key": "venue-chata-hresna-kosice",
+    "venue": "Chata Hrešná",
+    "address": "Hrešná 218, 040 01 Košice",
+    "description": "PUNKGEN kalendář uvádí pět kapel v Chate Hrešná; přesný začátek není uveden, proto time_start null.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-fat",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-the-pau",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-incriminate",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      },
+      {
+        "band_key": "band-causa-motiva",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-09-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-chata-hresna-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "PUNKGEN kalendář uvádí pět kapel v Chate Hrešná; přesný začátek není uveden, proto time_start null.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-my-o-vlkoch-decisi-2026-10-30-snina",
+    "name": "Decis, Pivnica, My o vlkoch, Nic Śmiesznego",
+    "name_normalized": "decispivnicamyovlkochnicsmiesznego",
+    "event_type": "concert",
+    "date_from": "2026-10-30",
+    "date_to": "2026-10-30",
+    "time_start": "18:00:00",
+    "time_end": "23:59:00",
+    "city": "Snina",
+    "venue_key": "venue-fiesta-bar-snina",
+    "venue": "Fiesta bar",
+    "address": "Študentská 4058, 069 01 Snina",
+    "description": "Bandzone uvádí 18:00–23:59 a tři kapely; PUNKGEN doplňuje Nic Śmiesznego jako čtvrtého účinkujícího.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-decis",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-30",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-my-o-vlkoch-2026-fiesta-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-pivnica",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-30",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-my-o-vlkoch-2026-fiesta-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-10-30",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-my-o-vlkoch-2026-fiesta-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-nic-smiesznego",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-10-30",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkgen-calendar-2026"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-my-o-vlkoch-2026-fiesta-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_calendar_and_venue_profile",
+    "notes": "Bandzone uvádí 18:00–23:59 a tři kapely; PUNKGEN doplňuje Nic Śmiesznego jako čtvrtého účinkujícího.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
