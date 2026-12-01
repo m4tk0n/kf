@@ -565,3 +565,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založen profil **Buřinky II** (Ostrava, od 1987; původně Knedlík vzor 58) podle oficiální historie kapely. První koncert v Žaláku a přejmenování doloženy; sestava uvedena podle kapely.
 - Hloubka sítě: hrana 1 HNF–derniéra; hrana 2 event–Masomlejn / Buřinky II / Žalák. Nové kapely jsou připravené pro rozpracování hran 3–5.
 - Otevřeno: koncertní archivy Masomlejnu a Buřinek II, další akce v Žaláku a návazné CZ/SK kapely. Produkční import zakázán.
+
+## Masomlejn a Buřinky II – historické profily a první koncerty (2026-12-01)
+
+- Doplněn profil **Masomlejnu** o vznik v Havířově roku 1986, zakladatele Martina Lukáše, původní personální vývoj a popis crazy-punkového projevu. ČT Bigbít uvádí jak archivní video z „prvního koncertu“ v Brankách u Valašského Meziříčí (1986), tak koncertní premiéru na Mixuláši v olomouckém S-klubu na konci roku 1986. Protože jde o dvě nesnadno slučitelné informace, první koncert zatím není převeden na samostatný event a rozpor zůstává výslovně zaznamenán.
+- Doplněn profil **Buřinek II** o vznik koncem roku 1987 pod názvem Knedlík vzor 58, původní sestavu, první koncert v Žaláku v prosinci 1988, přejmenování před vystoupením, druhý koncert v Dolní Lhotě na jaře 1989, další doložené etapy, přejmenování na Buřinky III a návrat názvu Buřinky II v roce 2025.
+- První koncert Buřinek II je již propojen s existujícím eventem `event-hnf-derniere-zalak-1988-12-11`; nový event se nevytvářel.
+- ProjektPunk potvrzuje dochované nahrávky Buřinek II: Live Ostrava (1988), Rockfest (1990), Mrtvot (1990), Live Vyšní Lhoty (1991), další Live Ostrava (bez roku) a Live Vilímkovice (1995). Samotné názvy nahrávek nejsou dostatečným důkazem přesného data, programu ani místa akce; záznamy se proto zatím nezakládají.
+- Otevřeno: rozřešit rozpor u prvního koncertu Masomlejnu; dohledat přesné termíny, line-upy a prostory dalších koncertů obou kapel. Hloubka sítě zůstává 2; jejich další koncerty budou třetí hranou od HNF.
+- Produkční import neproveden.
