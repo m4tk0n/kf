@@ -1,0 +1,47 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-junior-klub-na-chmelnici-praha",
+    "name": "Junior klub Na Chmelnici",
+    "name_normalized": "junior klub na chmelnici",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Koněvova 219, Praha 3, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický klub na Žižkově. Na této adrese působil od prosince 1980 do konce prosince 1995; pozdější působení Junior klubu v Paláci Akropolis je jiná fyzická lokalita.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": 1980,
+    "closed_year": 1995,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_identity_and_address",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-junior-klub-history",
+        "role": "official_historical_archive",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "opened_year",
+          "closed_year",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Historická adresa je uváděna v podobě Koněvova 219; současné číslování adresy se může lišit."
+  }
+]
