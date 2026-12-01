@@ -183,6 +183,18 @@
     "band-smrt-mladeho-sebevraha-cz": {
       "type": "band",
       "file": "band_smrt-mladeho-sebevraha_cz.json"
+    },
+    "band-jeste-jsme-se-nedohodli-cz": {
+      "type": "band",
+      "file": "band_je.json"
+    },
+    "band-nukleus-cz": {
+      "type": "band",
+      "file": "band_nu.json"
+    },
+    "band-pro-pocit-jistoty-cz": {
+      "type": "band",
+      "file": "band_pr.json"
     }
   },
   "events": {
@@ -373,6 +385,14 @@
     "event-smrt-mladeho-sebevraha-olomouc-na-pile-1989-06": {
       "type": "event",
       "file": "event_unknown_sm.json"
+    },
+    "event-koroze-praha-lysolaje-1983": {
+      "type": "event",
+      "file": "event_unknown_pr.json"
+    },
+    "event-koroze-ostrov-nad-ohri-1984": {
+      "type": "event",
+      "file": "event_unknown_ko.json"
     }
   },
   "venues": {
@@ -726,6 +746,10 @@
     "source-smrt-mladeho-sebevraha-supraphon": {
       "type": "source",
       "file": "source_sm.json"
+    },
+    "source-valmez-oblibeny-chronology": {
+      "type": "source",
+      "file": "source_va.json"
     }
   }
 }
