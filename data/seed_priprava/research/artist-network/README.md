@@ -1201,3 +1201,13 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - ID 00100–00131 byly zkontrolovány souvisle, nikoli jen podle původních zdrojů; u nejasných identit a nedoložených údajů zůstaly mezery. Aktualizované profily byly po zápisu znovu načteny a ověřeny.
 - Poslední dokončený profil: **Sektor 20,0 (00131)**. Další pokračování od **ID 00132**.
 - Změny zůstávají výhradně v data/seed_priprava/jsons/band/. Produkční import neproběhl.
+
+
+### Pokračování auditu – dokončení ID 00132–00141 (1. 12. 2026)
+
+- Doplněny a po zápisu ověřeny profily ID 00132–00141: Cliftons, Chaos v Rytme, Barikády z popelnic, Zero Tolerance, Unity, Pankhart, Zločin, Stres tanec, S.A.S. a Proti Směru.
+- Rozšířena diskografie, historie, sestavy, veřejné kontakty a zdroje podle dostupnosti. U Stres tanec zůstává připravovaný split s Retroprotestem mimo diskografii, protože zdroj z 19. 8. 2025 potvrzoval pouze přípravu vydání.
+- Celkem je nyní dokončeno **38 profilů**: ID 00100–00107 a 00112–00141. ID 00108–00111 jsou stále jen předběžně načteny a čekají na úplný audit.
+- Zbývá úplně prověřit **103 profilů** (ID 00001–00099 a 00108–00111).
+- Poslední dokončený profil: **Proti Směru (00141)**. Další krok: úplně prověřit ID 00108–00111, poté pokračovat od ID 00001.
+- Produkční import neproveden.
