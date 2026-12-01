@@ -268,3 +268,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Kolín 17.10. propojuje Horkýže Slíže s Cocotte Minute; přidán profil Cocotte Minute.
 - Přidáno 18 nových venue. Adresy zatím nejsou ověřené, proto zůstávají null; jména a města jsou doložená archivem kapely a tour listingem.
 - Otevřené větve: jarní a letní koncerty/festivaly Horkýže Slíže, archiv Cocotte Minute a post-event ověření Čarovného tour. Žádný produkční import.
+
+
+## Horkýže Slíže – jarní koncerty 2026 (1. 12. 2026)
+
+- Přidáno 12 koncertů 19.2.–28.3.2026: Pardubice, Šumperk, Olomouc, Písek, Tábor, Praha, Mariánské Lázně, Hořovice, Fryšták, Studénka, Teplice a Kadaň.
+- Přidáno 11 míst s ověřenými adresami z jednotlivých karet Darkzin; Lucerna Music Bar již existoval. Všechny akce mají event_status unknown a účast announced.
+- Profil Horkýže Slíže doplněn o vznik 1992, původ Nitra a žánr punk-rock.
+- Otevřeno pokračování přes festivalové koncerty Horkýže Slíže 25.4.–19.9.2026. Žádný produkční import.
