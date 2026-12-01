@@ -1,0 +1,95 @@
+[
+  {
+    "type": "event",
+    "key": "event-certuf-tdo-kudla-antikoncepce-2026-10-03-znojmo",
+    "name": "Čertůf punk + T.D.O. + Kudla v Zádech + Antikoncepce",
+    "name_normalized": "certufpunktdokudlavzadechantikoncepce",
+    "event_type": "concert",
+    "date_from": "2026-10-03",
+    "date_to": "2026-10-04",
+    "time_start": "21:00:00",
+    "time_end": "00:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Znojmo",
+    "venue_key": null,
+    "venue": "Jakub Tauber",
+    "address": "Pražská 1599/19, Znojmo",
+    "postal_code": null,
+    "description": "Čtyři punkové kapely: Antikoncepce, T.D.O., Čertůf punk a Kudla v Zádech. Klub se otevíral v 19:00; Čertůf punk hrál 23:05–23:55.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-antikoncepce",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-03",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-tdo",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-03",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-10-03",
+        "time_play": "23:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-kudla-v-zadech",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-10-04",
+        "time_play": "00:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-znojmo-vikendo",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_with_set_times",
+    "notes": "Vikendo označuje místo „Jakub Tauber“, což může být jméno pořadatele/provozovatele; event proto zatím nemá venue_key. Po půlnoci hraje Kudla v Zádech.",
+    "checked_at": "2026-12-01"
+  }
+]
