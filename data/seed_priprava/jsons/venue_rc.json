@@ -56,5 +56,89 @@
       }
     ],
     "notes": "Adresa je doložena pro současný Bunkr Rock Club; obecní zdroj potvrzuje, že klub sídlí v prostorách bývalého Casta a Goletu. Přesná časová období názvů RC Golet/Casta Club nejsou doložena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-rc-moskva-bilina",
+    "name": "RC Moskva",
+    "name_normalized": "rc moskva",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Bílina",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rockový klub v Bílině, uváděný jako místo koncertu Houby, Do řady! a N.V.Ú. dne 26. 6. 1998.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "source-do-rady-houba-archive-1998",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-houba-archive-1998",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Archiv koncertů uvádí pouze název RC Moskva a město Bílina; přesná adresa není doložena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-rc-cirgus-chomutov",
+    "name": "RC Cirgus",
+    "name_normalized": "rc cirgus",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Chomutov",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rockový klub v Chomutově, uváděný jako místo koncertu Houby a Do řady! dne 4. 9. 1998.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "source-do-rady-houba-archive-1998",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-houba-archive-1998",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Archiv koncertů uvádí pouze název RC Cirgus a město Chomutov; přesná adresa není doložena."
   }
 ]
