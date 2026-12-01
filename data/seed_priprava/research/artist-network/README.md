@@ -821,3 +821,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Přidány zdroje `source_he.json`, `source_va.json`, `source_mn.json`, `source_ro.json`, `source_an.json`, `source_sm.json`; rozšířeny `source_tr.json` a `source_sl.json`. Přidány profily Happyend, Koroze, Mňága a Žďorp a Smrt mladého sebevraha; nová venue Žižkovské divadlo a Statek Janka Soldána.
 - Katalog po zápisu: **46 kapel, 45 akcí, 14 míst, 69 zdrojů, 0 turné**. Všechny nové entity a vazby jsou zařazeny do indexu. Produkční import neproveden.
 - Další krok: rozvinout Smrt mladého sebevraha přes demo Veselý hřbitov a další koncerty; dohledat konkrétní programy Antirockfestu 1986–1987; prověřit Korozi/Knorrovo těleso, Happyend a další valmezské projekty (Velký Plytkoš, Minimální orchestr, Betula Pendula, Ciment). Poté pokračovat koncertní historií Mňágy a Žďorp a vrátit se k otevřeným stopám Radegastu.
+
+
+## Smrt mladého sebevraha – diskografie a koncerty 1987–1989 (2026-12-01)
+
+- Bandzone upřesňuje mezisestavu po odchodu Jiřího Fialy a Jindřicha Spilky: krátce zpíval Toncek a baskytaru hrál Borek Fridrich. V této sestavě proběhl jeden koncert na místním Rockovém pódiu ve Valašském Meziříčí; přesný rok, datum ani fyzické místo nejsou uvedeny. Založen samostatný nedatovaný event bez venue.
+- Na jaře 1988 se vrátil Jindřich Spilka a vznikla sedmnáctiskladbová kazeta, jejíž druhá část byla dotočena v červnu. Samostatně doložené sedmiskladbové demo **Veselý hřbitov** není totéž co sedmnáctiskladbová kazeta. „Veselý hřbitov“ je zároveň přezdívka Valašského Meziříčí, nikoli alternativní název kapely.
+- Diskografie doplněna o demo Veselý hřbitov (rok neznámý), kazetu Smrt mladého sebevraha (nahrávka 1988), kazetovou reedici Black Point (1991) a 17skladbové LP vydání z 10. 4. 2020. Neznámý rok prvního dema zůstává null.
+- Bandzone i Punk.cz potvrzují další koncert SMS v červnu 1989 v hostinci Na Pile v Olomouci; u mikrofonu byl hostující Ivoš Kachtík. Založen samostatný event s rokem 1989 a měsícem uvedeným v popisu, bez vymyšleného dne, a historické venue Hostinec Na Pile bez neověřené adresy.
+- Přidány tři zdroje (Bandzone, Crumpit, Supraphonline), rozšířen profil SMS a aktualizovány eventové vazby. Indexové vazby kapela–event, event–venue a entity–zdroj ověřeny. Produkční import neproveden.
+- Další krok: rozpracovat Antirockfest 1986 jako samostatný ročník podle svědectví Jana Soldána, archivu Našrot a Paměti národa; následně dohledat úplný line-up ročníku 1987 a koncertní vazby Koroze/Knorrovo těleso, Happyendu, Velkého Plytkoše a dalších valmezských projektů.
