@@ -978,3 +978,14 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Aktualizovány vazby existujících kapel; sedm chybějících účinkujících má nově minimální profily, bez rozvíjení biografií a koncertní historie.
 - Hrana 1: Do řady! → Punkeden. Hrana 2: Punkeden → Palác Žofín + line-up. Limit dvou hran dodržen; další koncertní historie kapel z line-upu se nezkoumá.
 - Produkční import zakázán.
+
+
+### Další koncertní stopa Do řady! – 1987–1988 (dokončeno 1. 12. 2026)
+
+- **První koncert – Národní dům Praha, listopad 1987:** event `event-do-rady-first-concert-prague-1987-11` v `event_1987_na.json`. ČT Bigbít uvádí první koncert v listopadu 1987 a přibližně šest skladeb plus cover Siouxsie & The Banshees. Přesný den a konkrétní pražský Národní dům nejsou identifikovány (existuje více objektů); venue záměrně nepřiřazeno.
+- **AlösA-Frühlingsfest – Erlöserkirche Berlin, 22.–23. 4. 1988:** event `event-do-rady-fruehlingsfest-berlin-1988-04-22-23` v `event_1988_fr.json`; venue `venue-erloeserkirche-berlin` v `venue_er.json`. Rozmezí 22.–23. 4. pochází z archivního katalogu kazety „Frühlingsfest Alösa 22.04–23.04.1988“; pamětnický rozhovor Geralfa Pochopa potvrzuje AlösA-Frühlingsfest v Erlöserkirche v dubnu 1988 a účast Do řady!, O.P.M. a Šanova. Archivní popis kazety uvádí také Aurora, Total im Arsch, Horschix Änkel, Reaktion, Spermacombo, Wartburgs für Walter, Reasors Exzess a Fanatische Frisöre. Přesný den setu Do řady! neznámý. Ověřená adresa kostela: Nöldnerstraße 43, 10317 Berlin.
+- **Festiwal Muzyków Rockowych Jarocin ’88 – 3.–6. 8. 1988:** event `event-do-rady-jarocin-1988-08-03-06` v `event_1988_ja.json`. Dobový polský článek potvrzuje termín festivalu 3.–6. 8. 1988; Vladimír Volman v Paměti národa potvrzuje vystoupení Do řady!, záskok bubeníka z Detonator BM a 25. místo z 90 skupin. Přesný den vystoupení ani scéna nejsou doloženy; venue záměrně nepřiřazeno. Detonator BM není zapsán jako samostatný účinkující.
+- Pro Berlín doplněno 8 minimálních profilů účinkujících a propojeny existující Aurora a Šanov 1. Biografie a koncertní historie těchto kapel se dále nerozvíjí.
+- Hrana 1: Do řady! → jednotlivé eventy. Hrana 2: event → doložené venue a/nebo účinkující. U první pražské akce a Jarocinu zůstává místo nevyřešeno; nedoplňovat odhadem.
+- Stage Diving 89 je potvrzené krátké české turné Do řady! s italskými The Crime Gang Bang, ale zatím nebyly nalezeny spolehlivě ověřené zastávky, data ani místa. Nezakládat domyšlené zastávky.
+- Produkční import zakázán.
