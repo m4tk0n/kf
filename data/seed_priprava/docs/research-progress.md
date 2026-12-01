@@ -858,3 +858,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Hradecký Majáles nemá v detailu Darkzin potvrzené konkrétní venue; zůstává bez vazby na místo. Ostatní místa mají adresu z event listingu nebo oficiálního zdroje.
 - Všech šest event_status zůstává unknown a účasti announced; bez post-event potvrzení nelze plánovaný program považovat za skutečně odehraný. Nové profily performerů bez samostatného ověření jsou unclassified.
 - Zdroje: https://www.majales.cz/artist/ ; https://www.bvv.cz/pronajmy/aktuality/vystaviste-rozezni-brnensky-majales ; https://www.inzlin.info/downloads/inZlin_duben_2026.pdf#page=51 ; https://ogarfest.cz/program-ogarfest/ ; https://art.ceskatelevize.cz/kulturni-prehled/ogar-fest-aneb-september-fest-po-nasimu-2026/0DtDC ; jednotlivé detailní stránky Darkzin jsou zapsány v source_26.json.
+
+
+## Horkýže Slíže – série Rock in 2026 (1. 12. 2026)
+
+- Přidáno 14 festivalových akcí série Rock in: 23.5. České Budějovice (Pivovar Samson), 30.5. Jaroměř (pevnost Josefov), 5.6. Jihlava, 6.6. Loket, 12.6. Ostrava (Dolní oblast Vítkovice), 13.6. Moravský Krumlov, 18.6. Kačina, 19.6. Pardubice, 25.6. Protivín, 27.6. Chomutov, 8.8. Ústí nad Labem, 14.8. Slavkov, 15.8. Rohozec a 22.8. Konopiště.
+- Z detailů Darkzin převzaty pouze jmenovitě uvedené kapely; stránky u line-upu končí „a další“, proto nejsou sestavy označeny jako kompletní. Časy začátku akce jsou 14:00 podle jednotlivých detailů.
+- Přidáno 13 nových míst (Dolní oblast Vítkovice již v seedu byla) a tři minimální profily Traktor, Dymytry a Koblížci!, zatím unclassified do ověření jejich profilů.
+- Všech 14 event_status unknown a účasti announced; bez post-event reportů nelze potvrdit odehrání ani kompletní line-up. Žádný produkční import.
