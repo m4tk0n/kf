@@ -1058,5 +1058,80 @@
       }
     ],
     "notes": "Archivní textové řádky zkracují některé názvy dalších kapel; při importu se doplňují pouze názvy, které lze samostatně bezpečně rozpoznat."
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-plzen-matrix-2002",
+    "url": "https://archiv.houba.info/recenze.php?recenze=166",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu v Plzni, RC Matrix (9. 3. 2002)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze Martíčka potvrzuje vystoupení Houby 9. 3. 2002 v RC Matrix v Plzni. Houba hrála první, po ní In Public Ill a jako poslední Pod Stolem. Tři sestry revival na akci nedorazily, proto nejsou v lineupu zahrnuty.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-plzen-rc-matrix-2002-03-09",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobová recenze potvrzuje Houba, In Public Ill a Pod Stolem; zároveň uvádí, že Tři sestry revival nepřijely."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Autorská recenze kapely dokládá koncert Houby 9. 3. 2002."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-in-public-ill-bandzone",
+    "url": "https://bandzone.cz/inpublicill",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "In Public Ill – Bandzone profil",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Saxopunková kapela ze Strašic u Rokycan; profil uvádí nahrávky Délire de toucher, To neřeš, Podivné zvrácenosti a Inflace idiotů.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-in-public-ill-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Bandzone profil dokládá název, původ a žánrové zařazení kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-pod-stolem-band-profile",
+    "url": "https://www.bbkult.net/cz/addresses/65840-pod-stolem-punkrockova-kapela/",
+    "url_hash": null,
+    "domain": "bbkult.net",
+    "title": "Pod stolem – punkrocková kapela",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Plzeňská punkrocková kapela vznikla v roce 1992; profil popisuje sestavu a diskografii včetně vydání Rajc songs (2002).",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-pod-stolem-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil dokládá název, město, žánr a rok vzniku kapely."
+      }
+    ]
   }
 ]
