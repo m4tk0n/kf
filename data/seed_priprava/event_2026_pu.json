@@ -1265,5 +1265,153 @@
     "verification_level": "multiple_event_listings_and_post_event_video",
     "notes": "IQ:60 je v programu označeno jako předskokan Radegastu; toto označení je převzato jako poznámka v popisu a samo o sobě nezakládá účast Radegastu. Video IQ:60 z Punkdistrofestu publikované 24.11.2026 potvrzuje skutečné vystoupení IQ:60. Ostatní kapely jsou zatím pouze announced.",
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-punkplugged-acoustic-fest-2026-06-12-ujezd-u-prelouce",
+    "name": "Punkplugged Acoustic Fest",
+    "name_normalized": "punkpluggedacousticfest",
+    "event_type": "festival",
+    "date_from": "2026-06-12",
+    "date_to": "2026-06-13",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Újezd u Přelouče",
+    "venue_key": null,
+    "venue": "Letní parket",
+    "address": null,
+    "postal_code": null,
+    "description": "Akustický punkový festival s Čertůf punk, SPS, E!E, !V.V.Ú., Punk Floid, Dukla Vozovna, S.A.S., Driák a Volant.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-dukla-vozovna",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-punkplugged-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail",
+    "notes": "Bandzone uvádí místo pouze jako letní parket v Újezdě u Přelouče; bez dostatečné identifikace a adresy nebylo založeno venue.",
+    "checked_at": "2026-12-01"
   }
 ]
