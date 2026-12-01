@@ -1,0 +1,61 @@
+[
+  {
+    "type": "band",
+    "key": "band-vision-days-cz",
+    "name": "Vision Days",
+    "name_normalized": "vision days",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Brněnec",
+    "city_id": null,
+    "genres": [
+      "ska punk"
+    ],
+    "genre": "ska punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Česká ska-punková kapela z Brněnce.",
+    "website_url": "https://www.visiondays.cz/",
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": "+420 604 579 351",
+    "email": "vision.days@email.cz",
+    "logo_url": null,
+    "aliases": [],
+    "formed": 1990,
+    "members": [],
+    "discography": [],
+    "event_ids": [],
+    "sources": [
+      {
+        "source_key": "source-vision-days-darkzin",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country_code",
+          "city",
+          "genre",
+          "formed",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-vision-days-official-history",
+        "role": "official_profile",
+        "supports": [
+          "website_url",
+          "email",
+          "phone"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Výchozí kořen nového výzkumu. Koncertní historie 2020–2026 se zpracovává od prvního dohledaného záznamu; zatím nebyly vytvořeny event vazby."
+  }
+]
