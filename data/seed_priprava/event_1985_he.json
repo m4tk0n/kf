@@ -26,30 +26,30 @@
     "image_url": null,
     "bands": [
       {
-        "band_key": "band-sidol",
+        "band_key": "band-zavodnicka-5",
         "role": "performer",
         "sort_order": 1,
         "day": null,
         "time_play": null,
         "participation_status": "confirmed",
         "sources": [
-          "source-hnf-hencov-punkmaglajz-report",
-          "source-hnf-hencov-pribehy-sousedu"
+          "source-hnf-zavodnicka5-ct-profile"
         ]
       },
       {
-        "band_key": "band-parta-brusice-karhana",
+        "band_key": "band-sidol",
         "role": "performer",
         "sort_order": 2,
         "day": null,
         "time_play": null,
-        "participation_status": "confirmed",
+        "participation_status": "announced",
         "sources": [
-          "source-hnf-hencov-punkmaglajz-report"
+          "source-hnf-hencov-punkmaglajz-report",
+          "source-hnf-memoryofnations-pavel-2026"
         ]
       },
       {
-        "band_key": "band-franta-mast",
+        "band_key": "band-parta-brusice-karhana",
         "role": "performer",
         "sort_order": 3,
         "day": null,
@@ -60,9 +60,20 @@
         ]
       },
       {
-        "band_key": "band-hrdinove-nove-fronty",
+        "band_key": "band-franta-mast",
         "role": "performer",
         "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-hencov-punkmaglajz-report"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 5,
         "day": null,
         "time_play": null,
         "participation_status": "confirmed",
@@ -117,10 +128,27 @@
           "city",
           "bands"
         ]
+      },
+      {
+        "key": "source-hnf-memoryofnations-pavel-2026",
+        "role": "artist_witness_biography",
+        "supports": [
+          "name",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-zavodnicka5-ct-profile",
+        "role": "band_profile_and_history",
+        "supports": [
+          "bands",
+          "event_participation"
+        ]
       }
     ],
     "verification_level": "oral_history_and_historical_fanzine_report",
     "checked_at": "2026-12-01",
-    "notes": "Jde o předchůdné jednorázové vystoupení téhož tria, které později pokračovalo jako HNF; nevedeme Vylízaný palice jako samostatnou trvalou kapelu ani jako běžný alias. ČT Bigbít uvádí předpremiéru v září 1985, Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů ji zasazuje do léta 1985 na festival v Henčově. Přesný den a konkrétní sál zůstávají neznámé, proto jsou datum a venue null. Dobová reportáž uvádí Sidol, Partu Brusiče Karhana, Frantu Mast a závěrečné vystoupení Vylízaných palic."
+    "notes": "Jde o předchůdné jednorázové vystoupení téhož tria, které později pokračovalo jako HNF; nevedeme Vylízaný palice jako samostatnou trvalou kapelu ani jako běžný alias. ČT Bigbít uvádí předpremiéru v září 1985, Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů ji zasazuje do léta 1985 na festival v Henčově. Přesný den a konkrétní sál zůstávají neznámé, proto jsou datum a venue null. Dobová reportáž uvádí Sidol, Partu Brusiče Karhana, Frantu Mast a závěrečné vystoupení Vylízaných palic. Zpřesnění podle svědectví Pavla Štěpána v Paměti národa: Sidol byl na akci původně pozván, ale Bedřich Musil nemohl dorazit; Petr Štěpán jej pro tento večer nahradil a zbylí tři hudebníci vystoupili jako Vylízaný palice. Proto je Sidol nyní pouze announced, nikoli confirmed. Česká televize potvrzuje, že Závodnička 5 měla na Henčově v roce 1985 svou koncertní premiéru; její účast je přidána jako confirmed."
   }
 ]
