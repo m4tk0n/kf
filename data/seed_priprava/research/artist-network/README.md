@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: Rockfest ’87 (24.–26. 4. 1987), Palác kultury, Praha; nově doplněna také premiéra HNF ve Zborné (2. 11. 1985) a koncert 10 let punku (4. 10. 1986). Pozdější chronologie zůstává propojena přes Rockfest ’88, Rock Bilanci ’88, derniéru v Žaláku a živý návrat Punk Picnic 15 (2022).
+- Poslední uložená jednotka: Čertovo kolo (26. 10. 1987), Športová hala Pasienky, Bratislava; předchozí jednotkou je Rockový kolotoč (11. 4. 1987), Mladá Garda, Bratislava. Chronologie zahrnuje také premiéru HNF ve Zborné (2. 11. 1985), koncert 10 let punku (4. 10. 1986), Rockfest ’87/’88, Rock Bilanci ’88, derniéru v Žaláku a živý návrat Punk Picnic 15 (2022).
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: dohledat sál a celý line-up Zborné 1985; ověřit místo a program koncertu 10 let punku 1986; rozklíčovat koncertní šňůru HNF 1987, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988; ověřit Masomlejn, Buřinky II a Modré Tanky.
+- Další kroky: dohledat sál a celý line-up Zborné 1985; ověřit místo a program koncertu 10 let punku 1986; rozklíčovat koncertní šňůru HNF 1987 včetně listopadových Drahovic, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988; ověřit Masomlejn, Buřinky II a Modré Tanky.
 - Žádný produkční import.
 
 
@@ -326,3 +326,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - U živého návratu na Punk Picnic 15 (6. 8. 2022) doplněn baskytarista Mirek Paleček. Návrat HNF v roce 2021 byl studiový, nikoli doložený koncertní comeback. Ve veřejně dohledaných zdrojích nebyl nalezen další živý koncert po Punk Picnic 15.
 - Aktuální počty z `index.json`: **264 kapel, 135 akcí, 117 míst, 335 zdrojů**. Všechny entity zůstávají pending. Produkční import zakázán.
 - Otevřené úlohy: přesný sál a úplný program Zborné; lokalizace akce 10 let punku; koncertní šňůra a premiéra Obyčejných hrdinů 1987; Live Brno-Musilka 1988; ověření Modrých Tanků.
+
+
+## HNF – koncertní síť Bratislava 1987 (2026-12-01)
+
+- **11. 4. 1987 – Rockový kolotoč, Mladá Garda, Bratislava:** přidán koncert HNF, Zóny A a Masomlejn. Datum a místo potvrzuje koncertní archiv Zóny A, dochovaný videozáznam HNF uvádí stejný termín a areál; setlist.fm doplňuje sedm skladeb HNF. Přesný vnitřní sál Mladé Gardy není znám.
+- **26. 10. 1987 – Čertovo kolo, Športová hala Pasienky, Bratislava:** dobová reportáž v Západočeském průseru uvádí přesné datum, halu, pořadí a 11 účinkujících: Krokoband, HNF, Zóna A, Bez ladu a skladu, Krásné nové stroje, Ciment, Tublatanka, PVO, Z kopce, Dunaj a Laura a její tygři. Archiv Zóny A nezávisle potvrzuje datum a část line-upu; časopis Fragment-K přináší další dobovou recenzi.
+- PVO bylo ověřeno jako krycí název Psích vojáků („Psí vojáci osobně“), nikoli samostatná kapela; alias je doplněn do profilu `band-psi-vojaci`.
+- Přidána dvě historická místa (Mladá Garda a Športová hala Pasienky), pět nových kapelních profilů a indexováno dříve existující neindexovaný profil Krokobandu.
+- Po dávce: **270 kapel, 137 akcí, 119 míst, 344 zdrojů**. Všechny entity pending. Produkční import zakázán.
+- Otevřené: koncertní šňůra HNF 1987 (zejména Drahovce v listopadu), premiéra Obyčejných hrdinů, Live Brno-Musilka 1988, přesný sál a line-up Zborné, místo 10 let punku a ověření Modrých Tanků.
