@@ -10454,5 +10454,645 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-frymburske-kulturni-leto-2026-07-25",
+    "name": "4. Frymburské kulturní léto (Horkýže Slíže + Morčata na útěku)",
+    "name_normalized": "4frymburskekulturniletohorkyzeslizemorcatanauteku",
+    "event_type": "festival",
+    "date_from": "2026-07-25",
+    "date_to": "2026-07-25",
+    "time_start": "20:00:00",
+    "time_end": null,
+    "city": "Frymburk",
+    "venue_key": "venue-plaz-frymburk",
+    "venue": "Pláž Frymburk",
+    "address": "Frymburk 24, 382 79 Frymburk, Czechia",
+    "description": "Festivalová akce z koncertního archivu Horkýže Slíže 2026; line-up je přepisem jmenovitě uvedených interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-frymburk-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-morcata-na-uteku",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-07-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-frymburk-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-frymburk-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "U akcí s více účinkujícími zdroj uvádí „a další“, proto je line-up neúplný. Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-prague-open-air-2026-07-28-horkyze-slize",
+    "name": "Prague Open Air 2026 – Horkýže Slíže",
+    "name_normalized": "pragueopenair2026horkyzeslize",
+    "event_type": "festival",
+    "date_from": "2026-07-28",
+    "date_to": "2026-07-28",
+    "time_start": "17:00:00",
+    "time_end": null,
+    "city": "Praha",
+    "venue_key": "venue-vystaviste-praha-holesovice",
+    "venue": "Výstaviště Praha Holešovice",
+    "address": "Výstaviště 67, 170 00 Praha 7, Czechia",
+    "description": "Festivalová akce z koncertního archivu Horkýže Slíže 2026; line-up je přepisem jmenovitě uvedených interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-prague-open-air-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-prague-open-air-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "U akcí s více účinkujícími zdroj uvádí „a další“, proto je line-up neúplný. Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-brod-1995-2026-08-22-cesky-brod",
+    "name": "Brod 1995 (vol. 13 – 2026)",
+    "name_normalized": "brod1995vol132026",
+    "event_type": "festival",
+    "date_from": "2026-08-22",
+    "date_to": "2026-08-22",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "city": "Český Brod",
+    "venue_key": "venue-areal-kutilka-cesky-brod",
+    "venue": "Areál Kutilka",
+    "address": "Na Kutilce, 282 01 Český Brod, Czechia",
+    "description": "Festivalová akce z koncertního archivu Horkýže Slíže 2026; line-up je přepisem jmenovitě uvedených interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-chinaski",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-janek-ledecky",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-trautenberk",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kapitan-demo",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-mydy",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-imodium",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-civilni-obrana",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-willow",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-jary-tauber",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-08-22",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-brod-1995-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-brod-1995-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "U akcí s více účinkujícími zdroj uvádí „a další“, proto je line-up neúplný. Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-zatecke-slavnosti-chmele-piva-2026-09-04-zatec",
+    "name": "69. Žatecké slavnosti chmele a piva (Dočesná 2026)",
+    "name_normalized": "69zateckeslavnostichmeleapivadocesna2026",
+    "event_type": "festival",
+    "date_from": "2026-09-04",
+    "date_to": "2026-09-05",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "city": "Žatec",
+    "venue_key": "venue-letni-kino-zatec",
+    "venue": "Letní kino Žatec",
+    "address": "Jaroslava Vrchlického, 438 01 Žatec, Czechia",
+    "description": "Festivalová akce z koncertního archivu Horkýže Slíže 2026; line-up je přepisem jmenovitě uvedených interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-zatecke-slavnosti-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-krucipusk",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-zatecke-slavnosti-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-zatecke-slavnosti-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-slza",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-zatecke-slavnosti-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-katerina-marie-ticha",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-zatecke-slavnosti-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-wohnout",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-zatecke-slavnosti-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-zatecke-slavnosti-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "U akcí s více účinkujícími zdroj uvádí „a další“, proto je line-up neúplný. Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-banicky-jarmok-2026-09-04-prievidza",
+    "name": "Banícky jarmok 2026 (vol. 40)",
+    "name_normalized": "banickyjarmok2026vol40",
+    "event_type": "festival",
+    "date_from": "2026-09-04",
+    "date_to": "2026-09-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Prievidza",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "description": "Festivalová akce z koncertního archivu Horkýže Slíže 2026; line-up je přepisem jmenovitě uvedených interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-maguranka",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-dj-jordy-ray",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-sima",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ine-kafe",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-polemic",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-helenine-oci",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kandracovci",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-09-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-banicky-jarmok-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-banicky-jarmok-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "U akcí s více účinkujícími zdroj uvádí „a další“, proto je line-up neúplný. Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-rock-in-olomouc-2026-09-12-olomouc",
+    "name": "Rock in Olomouc 2026",
+    "name_normalized": "rockinolomouc2026",
+    "event_type": "festival",
+    "date_from": "2026-09-12",
+    "date_to": "2026-09-12",
+    "time_start": "14:00:00",
+    "time_end": null,
+    "city": "Olomouc",
+    "venue_key": "venue-korunni-pevnustka-olomouc",
+    "venue": "Korunní pevnůstka",
+    "address": "17. listopadu 7, 779 00 Olomouc, Czechia",
+    "description": "Festivalová akce z koncertního archivu Horkýže Slíže 2026; line-up je přepisem jmenovitě uvedených interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-traktor",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-rock-in-olomouc-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-trautenberk",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-rock-in-olomouc-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-rock-in-olomouc-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-alkehol",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-rock-in-olomouc-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-koblizci",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-09-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-rock-in-olomouc-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-rock-in-olomouc-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "U akcí s více účinkujícími zdroj uvádí „a další“, proto je line-up neúplný. Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.92,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
