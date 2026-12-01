@@ -1,27 +1,22 @@
 # K&F – živý stav a deník rekurzivního výzkumu
 
-## Aktuální checkpoint – nový začátek od původního kořene Vision Days (1. 12. 2026)
+## Aktuální checkpoint – starší české punkové kořeny (1. 12. 2026)
 
-- **Výchozí kořen:** Vision Days (`band-vision-days-cz`), původní vstupní bod výzkumu K&F.
-- **Rozsah prvního průchodu:** koncertní historie Vision Days za roky 2020–2026; poté rekurze přes kompletní line-upy, místa, pořadatele, festivaly a další české/slovenské prioritní kapely až do 10 doložených hran od každého kořene.
-- **Žádná poslední větev se nehledá ani nepovažuje za aktivní.** Starší kapitoly tohoto deníku a artist-network jsou pouze historické poznámky. Nejsou zadáním k pokračování a nesmějí určovat pořadí nového výzkumu.
-- **První vyhledávací průchod:** oficiální web Vision Days, archiv Darkzin a setlist.fm. Darkzin poskytuje chronologický archiv koncertů 2020–2026; oficiální historie shrnuje ročníkovou aktivitu a turné; setlist.fm má jen omezený počet setlistových záznamů.
-- **První uložená jednotka:** profil Vision Days a dva zdroje v `jsons/`; vazby zdrojů a `_index.json` byly ověřeny. Hloubka koncertní sítě je zatím 0, protože dosud nebyl založen a ověřen žádný event.
-- **Právě prohledávám:** první úplný průchod archivem Darkzin od nejstaršího kandidátního data v roce 2020. Každý záznam se ověřuje samostatně; zrušené akce se nesmějí zaměnit za odehrané.
-- **Platná hloubka:** až **10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely**.
-- **Ukládání:** aktivní JSON patří výhradně do `jsons/`. Pořadí ukládání je datové JSON → `_index.json` → kontrola konzistence → `_status.json` jako poslední soubor. Při chybě kontroly se `_status.json` nemění.
+- **Aktivní kořeny v pořadí:** Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985), Soukromey pozemek (Příbram, 1999). Jde o první prioritní skupinu; další starší české a slovenské kapely budou přidávány z doložených vazeb.
+- **Žádná předchozí větev není výchozím bodem.** Vision Days byl omylem zvolen jako nový kořen; jeho profil zůstává uložen, ale výzkumná priorita se přesouvá na starší kapely.
+- **První uložená jednotka:** tři profily kapel a osm zdrojů v `jsons/`. Zdrojové vazby, jedinečnost klíčů a index byly ověřeny.
+- **Pořadí práce:** nejprve Bon Pari – koncertní stopy a místa zejména 1981–1986; poté HNF – původní období 1985–1988 i doložený návrat po roce 2020; poté Soukromey pozemek – koncertní historie 1999–2026.
+- **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané prioritní kapely.
+- **Ukládání:** aktivní JSON pouze v `jsons/`; datové JSON → `_index.json` → kontrola → `_status.json` jako poslední soubor ukládací jednotky.
 - **Produkční import:** zakázán. Produkční data se nemění.
 
-### První vyhledávací dotazy a zdroje
+### První vyhledávací zdroje
 
-- Dotaz: `Vision Days koncerty archiv 2020 2021 2022 2023 2024 2025 2026`.
-- Archiv kapely na Darkzin: https://www.darkzin.cz/shlednute-kapely/vision-days/
-- Oficiální historie: https://www.visiondays.cz/historie_kapely
-- Setlistový archiv: https://www.setlist.fm/setlists/vision-days-43f7abcf.html
-- První nalezený kandidát: **Pirates of the Pubs, Revock a Vision Days**, 17. 4. 2020, 19:00, Sklep music bar, Tylova 836, Pelhřimov. Darkzin uvádí všechny tři kapely, datum, čas a místo na detailu https://www.darkzin.cz/archiv-probehlych-akci/pirates-of-the-pubs-revock-a-vision-days/.
-- Kandidát zatím **není potvrzen jako odehraný**: detail Darkzin je označen datem obsahu 7. 3. 2020, tedy před akcí, a samotné zařazení do archivu není post-event důkaz. Vládní opatření od 13. 3. 2020 omezovala kulturní akce a přístup veřejnosti do hudebních klubů; to samo o sobě nedokazuje konkrétní zrušení. Event proto zatím nevytvářet jako historical/performed. Facebookový odkaz na událost z detailu byl nalezen, ale načtení Facebooku selhalo omezením přístupu; není to důkaz zrušení ani odehrání.
-- Venue profil Darkzin uvádí Sklep music bar, Tylova 836, Pelhřimov, GPS 49.429405, 15.223466 a ukončení provozu v roce 2022: https://www.darkzin.cz/kluby-cesko/sklep-music-bar/. Adresa a identita místa jsou kandidátně doložené, historický stav klubu bude samostatně ověřen.
-- Další krok: hledat post-event potvrzení nebo oznámení zrušení koncertu 17. 4. 2020; poté založit event, venue a profily obou dalších účinkujících. Do té doby zůstává účast všech tří kapel pouze announced/candidate.
+- Bon Pari: https://www.projektpunk.cz/online/Bon-Pari ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2628-bon-pari/ ; https://www.punk.cz/index.asp?menu=602&record=5544
+- HNF: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://bandzone.cz/hnf ; https://www.punk.cz/index.asp?menu=1852&record=7943
+- Soukromey pozemek: https://www.pribram.cz/clanek/soukromey-pozemek-jdeme-si-za-svym-snem-chceme-set-na-slagr-tv/828/ ; https://www.pribram.cz/clanek/narozeniny-kapely-soukromey-pozemek-naplnily-bunggrr-k-prasknuti/12783/
+- Bon Pari: zdroje se rozcházejí v roce vzniku 1981/1982; rok založení proto zůstává null.
+- Další konkrétní krok: dohledat první přesně datované koncerty Bon Pari a jejich místa. Dochované živé nahrávky z let 1985 a 1986 v ProjektPunk jsou vodítkem k dalšímu ověřování, nikoli samy o sobě dostatečným důkazem přesného data a místa.
 
 ---
 ## Historické checkpointy a průběh výzkumu
