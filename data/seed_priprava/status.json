@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Čertůf punk – historická a současná koncertní síť",
+  "current_batch": "Čertůf punk – koncertní archiv a navazující festivalové větve",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -14,16 +14,17 @@
       "band-drtimosaz",
       "band-hrdinove-nove-fronty",
       "band-zastavka-milec",
-      "band-znouzectnost"
+      "band-znouzectnost",
+      "band-certuf-punk"
     ],
     "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 344,
-    "events": 175,
-    "venues": 125,
-    "sources": 414
+    "bands": 351,
+    "events": 177,
+    "venues": 127,
+    "sources": 424
   },
   "completed_paths": [
     {
@@ -1805,6 +1806,24 @@
         "band-uz-jsme-doma"
       ],
       "notes": "Zatrest Fest vo.5 propojuje Čertůf punk s Už Jsme Doma, Punk Floid, Do řady! a dalšími kapelami."
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-kuncicky-kraval-2026-08-07-letohrad-kuncice",
+        "band-queens-of-everything"
+      ]
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-kuncicky-kraval-2026-08-07-letohrad-kuncice",
+        "band-bloody-mary"
+      ]
     }
   ],
   "integrity": {
@@ -2644,6 +2663,24 @@
       "depth": 1,
       "status": "open",
       "description": "Dohledat přesné fyzické areály a adresy letního parketu v Újezdě u Přelouče, fotbalového hřiště v Chomoutově a koupaliště ve Sloupu; venue nebyla založena pouze podle obecného názvu."
+    },
+    {
+      "key": "expand-certuf-bloody-mary-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Bloody Mary (Brno, punk-rock'n'roll), nově objevené přes Buco slaví 50!!!; doplňovat akce, line-upy a místa."
+    },
+    {
+      "key": "expand-certuf-queens-of-everything-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Queens of Everything (Praha, punk-rock'n'roll), nově objevené přes Kunčický Kravál 2026."
+    },
+    {
+      "key": "verify-kuncicky-kraval-2026-held",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat post-event report/fotografie Kunčického Kraválu 7.8.2026 a potvrdit skutečné vystoupení účinkujících; do té doby ponechat event_status unknown."
     }
   ],
   "notes": [
@@ -2699,6 +2736,7 @@
     "Radegast: doplněn profil havířovské hardcore-punkové kapely 1981–1993, přidán společný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba (datum a přesná adresa neznámé), potvrzena účast Radegastu na Rockfestu ’88 podle ČT Bigbít. Vytvořeny profily Klec, IQ:60, Krach, Brachyblast a Hlavy 2000. Vše pending; produkční import neproveden."
   ],
   "history": [
-    "Čertůf punk: přidán koncert Buco slaví 50!!! (1.8.2026, Unleaded Coffee, Brno) s Bloody Mary a Kudlou v zádech. Line-up a datum potvrzuje detail Bandzone, adresu místa oficiální web + profil klubu. Přidán profil Bloody Mary a otevřena její samostatná prioritní koncertní větev. Skutečné odehrání zůstává unknown; všechny nové záznamy pending. Bez produkčního importu."
+    "Čertůf punk: přidán koncert Buco slaví 50!!! (1.8.2026, Unleaded Coffee, Brno) s Bloody Mary a Kudlou v zádech. Line-up a datum potvrzuje detail Bandzone, adresu místa oficiální web + profil klubu. Přidán profil Bloody Mary a otevřena její samostatná prioritní koncertní větev. Skutečné odehrání zůstává unknown; všechny nové záznamy pending. Bez produkčního importu.",
+    "Čertůf punk: přidán Kunčický Kravál 2026 (7.8., Areál Pod lipami, Letohrad-Kunčice) s úplným jedenáctičlenným line-upem. Bandzone a Darkzin dokládají program; oficiální archivy Iné Kafe a E!E potvrzují jejich sety v 21:00 a 23:00. Přidán samostatný areál Pod lipami a šest minimálních profilů účinkujících, včetně prioritní Queens of Everything. Otevřeny nové koncertní větve; event_status unknown, vše pending."
   ]
 }
