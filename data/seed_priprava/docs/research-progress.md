@@ -1222,3 +1222,15 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Přidány tři zdroje do `source_masomlejn.json` (ČT Bigbít – profil kapely; studie UPOL o olomoucké scéně; ČT – Z Valmezu na Hanou). U eventů s neznámým dnem zůstává `date_from` null a doložený rok je v poli `year`.
 - Katalog po zápisu: **37 kapel, 25 akcí, 11 míst, 49 zdrojů, 0 turné**. Ověřeny všechny indexové cesty, zdrojové vazby a zpětné vazby Masomlejn → eventy. Produkční import neproveden.
 - Další krok: dokončit otevřené koncertní stopy Radegastu 1985–1993; Masomlejn je zařazen mezi samostatné kořeny s vlastním limitem 10 hran a bude rozpracován po dokončení aktivní větve Radegast.
+
+
+## Radegast – doložení koncertů 1985 a 1987, rozšíření valmezské sítě (2026-12-01)
+
+- Znovu otevřen profil ČT Bigbít Radegastu. Zdroj výslovně uvádí první koncertní zastávky v roce 1985: Valmez, Havířov a Stará Lysá. Pro Stará Lysá zůstává dříve evidovaný rozpor dat 7. 9. / 4. 10. 1985. Pro Valmez a Havířov byly založeny samostatné městské eventy bez přesného dne a venue.
+- ČT dále výslovně uvádí úspěšné koncerty Radegastu v Pardubicích, Havířově a Brně v roce 1987 po obnovení činnosti v sestavě Milan Jonšta, Jiří Prokš a Josef Jano. Založeny tři samostatné eventy s rokem 1987, přesný den a venue zůstávají null.
+- Ostravské krajské kolo Rockfestu 1987 je podle ČT v prosinci; stávající event zůstává bez přesného dne, ale popis zachovává měsíc a postup do pražského finále 1988.
+- Profil Radegastu doplněn o koncertní vývoj 1985–1988 a příchod Jiřího „Ďábla“ Pavlici (ex-Klec) na podzim 1988. Rozšířeny důkazní vazby zdroje ČT na všech pět nových městských eventů.
+- Článek ČT **Havířovsko-valmezská Rytmická mládež** rozšířil síť: potvrzuje M-klub ve Valašském Meziříčí jako pravidelně programovaný hudební klub a uvádí širší okruh kapel kolem Jiřího Prokše. Založeno venue `venue-m-klub-valasske-mezirici` v `venue_mk.json`; historická adresa zůstává null. M-klub nebyl přiřazen k Radegastovu koncertu ve Valmezu, protože zdroj konkrétní prostor neurčuje.
+- Zdroj `source-radegast-ct-rytmicka-mladez` přidán do `source_radegast.json`.
+- Katalog po zápisu: **37 kapel, 30 akcí, 12 míst, 50 zdrojů, 0 turné**. Ověřeny indexové cesty, nové eventy, zpětné vazby Radegast → eventy a zdroje. Produkční import neproveden.
+- Další krok: dohledat konkrétní datum a úplný program ostravského krajského Rockfestu 1987; ověřit stopu KD Novodvorská v prosinci 1989; hledat další doložené koncerty Radegastu 1988–1993. Následně rozvinout nově objevené větve havířovsko-valmezské sítě (Katafalk, Středně rychlé šípy, Piráti klidných vod, Kmochova paralýza, Slepé střevo a další) do hloubky až 10 hran.
