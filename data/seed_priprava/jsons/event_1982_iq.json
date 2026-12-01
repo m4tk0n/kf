@@ -1,0 +1,152 @@
+[
+  {
+    "type": "event",
+    "key": "event-iq60-letorocky-zilina-1982-12",
+    "name": "IQ:60, Krach a Třírychlostní Pepíček – Létorocky",
+    "name_normalized": "iq60 krach a triryrychlostni pepicek letorocky",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Žilina",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": "venue-vsd-zilina",
+    "address": null,
+    "postal_code": null,
+    "description": "Prosinec 1982; přesný den není doložen. Premiéra obnovené sestavy IQ:60 na akci Létorocky.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-krach-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-triry-chlostni-pepicek-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "ČT potvrzuje vystoupení IQ:60 s Krachem a Třírychlostním Pepíčkem. Přesné datum a konkrétní sál v areálu VŠD nejsou známy.",
+    "year": 1982
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-tranovice-festival-1982",
+    "name": "Minifestival v Třanovicích 1982",
+    "name_normalized": "minifestival v tranovicich 1982",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Třanovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "První ročník třanovického minifestivalu se konal na statku v Třanovicích. Akademická práce uvádí přibližně 250 návštěvníků; fotografický archiv Paměti národa identifikuje IQ:60 jako jednu z vystupujících kapel.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_photo_and_academic_research",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-pamet-naroda-kiss",
+        "role": "historical_photo_archive",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-iq60-karvinsko-thesis",
+        "role": "academic_historical_research",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Znám pouze rok 1982; přesný den a měsíc nejsou doloženy. Akce se podle životopisného textu konala na statku babičky pořadatele Radomíra Kisse, ale přesná usedlost ani adresa nejsou identifikovány, proto není vytvořeno samostatné venue. Fotogalerie obsahuje také snímky dalších kapel, avšak jejich časové přiřazení k jednotlivým ročníkům není ve všech případech v souladu s akademickou chronologií; zatím nejsou přidány do line-upu tohoto eventu.",
+    "year": 1982
+  }
+]
