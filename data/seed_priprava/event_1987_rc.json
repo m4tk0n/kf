@@ -1,0 +1,115 @@
+[
+  {
+    "type": "event",
+    "key": "event-rockovy-kolotoc-1987-04-11-bratislava",
+    "name": "Rockový kolotoč",
+    "name_normalized": "rockovykolotoc",
+    "event_type": "concert",
+    "date_from": "1987-04-11",
+    "date_to": "1987-04-11",
+    "time_start": null,
+    "time_end": null,
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "venue_key": "venue-mlada-garda-bratislava",
+    "venue": "Mladá Garda",
+    "address": "Račianska 103, 831 02 Bratislava 3, Slovakia",
+    "postal_code": "83102",
+    "description": "Bratislavský koncertní večer v areálu Mladá Garda. HNF zde odehráli set zachycený na archivní nahrávce; koncertní archiv Zóny A uvádí vedle nich také Zónu A a Masomlejn.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zona-a",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1987-04-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockovy-kolotoc-zona-a"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-04-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockovy-kolotoc-zona-a",
+          "source-hnf-rockovy-kolotoc-video",
+          "source-hnf-rockovy-kolotoc-setlist"
+        ]
+      },
+      {
+        "band_key": "band-masomlejn",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1987-04-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockovy-kolotoc-zona-a"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-rockovy-kolotoc-zona-a",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-rockovy-kolotoc-video",
+        "role": "archival_live_recording",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-rockovy-kolotoc-setlist",
+        "role": "user_contributed_setlist",
+        "supports": [
+          "date_from",
+          "city",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-hnf-mlada-garda-address",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "postal_code"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_archival_live_recording",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a místo potvrzuje koncertní archiv Zóny A a popis dochované nahrávky HNF. Setlist.fm uvádí HNF v Bratislavě ve stejný den, ale venue nezná; konkrétní místo Mladá Garda potvrzují dva další prameny. Zóna A a Masomlejn jsou uvedeni jako další účinkující v archivu Zóny A."
+  }
+]
