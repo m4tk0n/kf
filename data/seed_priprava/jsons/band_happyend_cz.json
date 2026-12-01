@@ -1,0 +1,84 @@
+[
+  {
+    "type": "band",
+    "key": "band-happyend-cz",
+    "name": "Happyend",
+    "name_normalized": "happyend",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Valašské Meziříčí",
+    "city_id": null,
+    "genres": [
+      "alternative",
+      "minimalism",
+      "pop"
+    ],
+    "genre": "alternative",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Alternativní skupina z Valašského Meziříčí působící v letech 1985–1987. Vznikla po odchodu několika členů z Minimálního orchestru. Sestavu tvořili Petr Fiala, Martin Knorr, Herbert Ullrich, Jiří Fiala a Jiří „Čeči“ Čiernava; krátce s nimi hrál také houslista Michal Beránek. První koncert jim doma zařídil dramaturg M-klubu Karel Prokeš. Skupina vystoupila na Rockfestech 1986 a 1987, natočila jedinou kazetu …Happyend! v květnu 1986 a dochovalo se video z koncertu v ostravském klubu Delta z roku 1987. Po nepovedeném vystoupení na druhém Rockfestu se na jaře 1987 rozešla.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "Happy End"
+    ],
+    "formed": 1985,
+    "members": [],
+    "discography": [
+      {
+        "year": 1986,
+        "title": "…Happyend!",
+        "format": "MC",
+        "reissue": false
+      }
+    ],
+    "event_ids": [
+      "event-happyend-first-concert-valmez-unknown",
+      "event-happyend-rockfest-1986",
+      "event-happyend-rockfest-1987",
+      "event-happyend-delta-ostrava-1987"
+    ],
+    "sources": [
+      {
+        "source_key": "source-happyend-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "description",
+          "discography",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-valmez-ct-article",
+        "role": "historical_scene_article",
+        "supports": [
+          "city",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-slepe-strevo-vsezvest",
+        "role": "retrospective_band_history",
+        "supports": [
+          "event_ids",
+          "description"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "ČT uvádí první koncert zařízený dramaturgem M-klubu, ale neříká výslovně, že se konal přímo v M-klubu; venue proto není přiřazeno. První Rockfest se konal v červnu 1986 v Paláci kultury; Happyend se zúčastnil také druhého ročníku 1987."
+  }
+]
