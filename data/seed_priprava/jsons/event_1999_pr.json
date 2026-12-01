@@ -117,6 +117,16 @@
         "time_start": null,
         "time_end": null,
         "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-biblbroxx-unknown",
+        "role": "performer",
+        "sort_order": 10,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
       }
     ],
     "event_status": "occurred",
@@ -135,8 +145,98 @@
           "bands",
           "event_status"
         ]
+      },
+      {
+        "source_key": "source-prawda-cecek-history",
+        "role": "historical_promoter_archive",
+        "supports": [
+          "bands",
+          "date_from",
+          "city"
+        ]
       }
     ],
     "notes": "Archiv Biblbroxx uvádí datum 19. 6. 1999, Kamennou u Jihlavy a účast Prawdy (PL) spolu s dalšími vypsanými kapelami. Přesné místo konání není uvedeno."
+  },
+  {
+    "type": "event",
+    "key": "event-prawda-vagon-havlickuv-brod-1999-04-08",
+    "name": "Prawda + P.S.P. + Nasty Monkeys",
+    "name_normalized": "prawda-p-s-p-nasty-monkeys",
+    "event_type": "concert",
+    "date_from": "1999-04-08",
+    "date_to": "1999-04-08",
+    "year": 1999,
+    "time_start": null,
+    "time_end": null,
+    "city": "Havlíčkův Brod",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "",
+    "postal_code": null,
+    "description": "Koncert v klubu Vagon v Havlíčkově Brodě. Archiv pořadatele Cecek Records uvádí Prawdu (PL) mezi účinkujícími.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-prawda-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-p-s-p-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-nasty-monkeys-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_promoter_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prawda-cecek-history",
+        "role": "historical_promoter_archive",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Lineup podle historie akcí pořadatele Cecek Records."
   }
 ]
