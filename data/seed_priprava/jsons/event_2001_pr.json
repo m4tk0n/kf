@@ -1,0 +1,103 @@
+[
+  {
+    "type": "event",
+    "key": "event-prawda-babice-u-pacienta-2001-10-20",
+    "name": "Prawda + Totální Nasazení + Co-Ca + Houba + S.N.B.",
+    "name_normalized": "prawda-totalni-nasazeni-co-ca-houba-s-n-b",
+    "event_type": "concert",
+    "date_from": "2001-10-20",
+    "date_to": "2001-10-20",
+    "year": 2001,
+    "time_start": null,
+    "time_end": null,
+    "city": "Babice u Havlíčkova Brodu",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "",
+    "postal_code": null,
+    "description": "Koncert v hospodě U Pacienta v Babicích u Havlíčkova Brodu. Cecek Records uvádí Prawdu (PL) a další čtyři kapely.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-prawda-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-totalni-nasazeni-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-co-ca-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-s-n-b-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_promoter_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prawda-cecek-history",
+        "role": "historical_promoter_archive",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Lineup podle historie akcí pořadatele Cecek Records."
+  }
+]
