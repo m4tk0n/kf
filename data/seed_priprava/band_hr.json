@@ -13,7 +13,7 @@
     ],
     "genre": "punk",
     "genre_id": null,
-    "description": "Česká punková kapela z Jihlavy. Původní období činnosti 1985–1988; v roce 2022 se uskutečnilo živé vystoupení po dlouhé přestávce.",
+    "description": "Česká punková kapela z Jihlavy. Původní období činnosti 1985–1988; poslední koncert odehrála 11. 12. 1988 v ostravském klubu Žalák. V roce 2022 se uskutečnilo pozdější živé vystoupení po dlouhé přestávce.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -72,9 +72,27 @@
         "supports": [
           "event_participation"
         ]
+      },
+      {
+        "key": "source-hnf-zalak-patriot-report",
+        "role": "historical_last_concert_report",
+        "supports": [
+          "event_participation",
+          "last_concert",
+          "event_date",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-hnf-zalak-idnes-interview",
+        "role": "artist_interview",
+        "supports": [
+          "last_concert",
+          "event_participation"
+        ]
       }
     ],
-    "notes": "Česká televize uvádí původní sestavu a ukončení původní punkové činnosti v roce 1988. Koncert 6. 8. 2022 dokládá pozdější živý návrat, nikoli automaticky trvalé obnovení kapely."
+    "notes": "Česká televize uvádí původní sestavu a období činnosti 1985–1988. Poslední vystoupení původní sestavy se uskutečnilo 11. 12. 1988 v ostravském klubu Žalák; následné vystoupení na Punk Picnic 15 v roce 2022 je samostatný pozdější živý návrat, nikoli důkaz trvalého obnovení kapely."
   },
   {
     "type": "band",
