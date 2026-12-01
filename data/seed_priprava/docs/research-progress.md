@@ -989,3 +989,10 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Svědectví Paměti národa dále potvrzuje, že HNF pořádali koncerty ve Zborné, Pístově a Jíříně a zvali Závodničku 5, Partu Brusiče Karhana a Frantu Mast. Konkrétní data a line-upy nejsou uvedeny; otevřeny samostatné úlohy pro Pístov a Jířín.
 - Po dávce: **275 kapel, 143 akcí, 120 míst, 352 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.punk.cz/index.asp?menu=3&record=10272 ; https://www.memoryofnations.eu/en/stepan-pavel-20260719-0 ; https://zn.ua/ART/otkroveniya_v_stile_rok_ispoved.html ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3978-zavodnicka-5/ .
+
+
+### Doplnění – sportovní hala v Dněpropetrovsku (2026-12-01)
+
+- Rozhovor Petra Štěpána pro iDNES nezávisle potvrzuje koncert HNF v Dněpropetrovsku v roce 1988 a upřesňuje, že se konal v obrovské zaplněné sportovní hale. Do eventu `event-hnf-bdzola-88-dnepropetrovsk-unknown` doplněn obecný textový údaj `Sportovní hala (název nezjištěn)`; venue_key a adresa zůstávají null, protože konkrétní objekt nebyl identifikován.
+- Aktuální počty: **275 kapel, 143 akcí, 120 míst, 353 zdrojů**. Produkční import zakázán.
+- Zdroj: https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv .
