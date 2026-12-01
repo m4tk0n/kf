@@ -1084,3 +1084,12 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Přidáno Klobucké Punkování 2 (25.10.2025, KD Klobučan) a festivaly 2026: Detonator punk fest 12, Punkplugged Acoustic Fest, Zatrest Fest vo.5, Krasfest a koncert ve Znojmě 3.10.2026.
 - Otevřené ověření: úplný Bandzone archiv 2006–2027, rané koncerty 1988–1990, přesná scéna na Náměstí Míru a nejasná identita místa „Jakub Tauber“. Neověřené venkovní areály nebyly založeny jako venues.
 - Aktuální počty: **344 kapel, 175 akcí, 125 míst, 414 zdrojů**. Všechny nové entity pending; produkční import neproveden.
+
+
+## Změna datového modelu – diskografie (2026-12-01)
+
+- Schválen samostatný soubor `discography_{band-key}.json` pro každou kapelu s alespoň jedním ověřeným vydáním.
+- Každá položka má výhradně `year`, `title`, `format`, `reissue`. Reedice je samostatná položka s `reissue: true`; původní vydání má `false`.
+- Do `index.json` přidána mapa `discographies`, zatím prázdná. Žádné prázdné soubory ani neověřené diskografie se nezakládají.
+- Výzkum diskografie je nově součástí průchodu každou kapelou. Zdroje se vedou standardně u profilu kapely a v registru zdrojů, nikoli jako další pole položky.
+- Produkční import neproveden.
