@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-vv-bar-most",
+    "name": "V+V bar",
+    "name_normalized": "v v bar",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Most",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Bar v Mostě uváděný jako místo koncertu Houby a Do řady! dne 6. 6. 1998.",
+    "operator": null,
+    "venue_type": "bar",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "source-do-rady-houba-archive-1998",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-houba-archive-1998",
+        "role": "historical_venue_or_event_source",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Archiv koncertů uvádí pouze název V+V bar a město Most; přesná adresa není doložena."
+  }
+]
