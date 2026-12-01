@@ -1189,3 +1189,15 @@ Rozsah této úlohy je výhradně **všech 141 profilů uvedených v data/seed_p
 - Zbývá prověřit **134 profilů**. Dříve upravené profily (např. Houba, HNF, Inseminační stanice, Driák, Nežfaleš, P.U.M., E!E a Totální nasazení) se započítají až po novém úplném auditu.
 - Poslední dokončená položka: **Průser (00106)**. Pokračovat od **Zputnik (00105)** – nejprve vyřešit identitu, poté navázat ID 00107.
 - Změny jsou ukládány přímo do existujících souborů v data/seed_priprava/jsons/band/; produkční import je zakázán.
+
+
+### Pokračování kompletního auditu profilů kapel (1. 12. 2026)
+
+Tento stav nahrazuje předchozí průběžný součet z téhož dne:
+- Index obsahuje 141 profilů.
+- Veřejnými zdroji bylo v tomto pokračování samostatně prověřeno a aktualizováno **28 profilů: ID 00100–00107 a 00112–00131**.
+- Profily ID **00108–00111** byly načteny a předběžně posouzeny, ale zatím neprošly stejným úplným veřejným auditem; nejsou započteny mezi dokončené.
+- Zbývá tedy **113 profilů k úplnému auditu**, plus dokončit hloubkovou kontrolu ID 00108–00111.
+- ID 00100–00131 byly zkontrolovány souvisle, nikoli jen podle původních zdrojů; u nejasných identit a nedoložených údajů zůstaly mezery. Aktualizované profily byly po zápisu znovu načteny a ověřeny.
+- Poslední dokončený profil: **Sektor 20,0 (00131)**. Další pokračování od **ID 00132**.
+- Změny zůstávají výhradně v data/seed_priprava/jsons/band/. Produkční import neproběhl.
