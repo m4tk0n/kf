@@ -97,7 +97,7 @@ U každé výchozí kapely:
 
 
 
-U každé nově zkoumané kapely se zároveň prověří její vydaná diskografie. Zapisují se pouze ověřená vydání; diskografie je samostatný soubor `discography_{band-key}.json` a její přesný formát je definován v části 10.6.
+U každé nově zkoumané kapely se zároveň prověří její vydaná diskografie. Zapisují se pouze ověřená vydání přímo do pole `discography` v JSON souboru kapely; její přesný formát je definován v části 10.6. Samostatné soubory diskografie se nevytvářejí.
 
 ### Krok 2 – vyhledání koncertní historie kapely
 
