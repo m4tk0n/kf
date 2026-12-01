@@ -1,28 +1,132 @@
 {
   "type": "band",
   "id": "00006",
+  "key": "band-dilemma-in-cinema-cz",
   "identity_id": "00006",
   "name": "Dilemma In Cinema",
+  "aliases": [],
   "city": "Slaný",
   "country": "CZ",
+  "formed": 2009,
   "genres": [
     "punk rock"
   ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
     {
       "type": "bandzone",
       "url": "https://bandzone.cz/dilemmaincinema"
     }
   ],
+  "logo_url": null,
   "description": {
     "period": "2009-",
-    "text": "Punkrocková kapela ze Slaného. Profil kapely uvádí vznik sestavy v lednu 2009 a personální návaznost na hudebníky z Totálního nasazení."
+    "text": "Punkrocková kapela ze Slaného. Vznikla na začátku ledna 2009 po odchodu bubeníka Pípy z Totálního nasazení v prosinci 2008; spolu s kytaristou a zpěvákem P. P. Cvokem hledali baskytaristu, kterým se stal Sáďa. První zkouška proběhla 8. 1. 2009, kde kapela přijala název Dilemma In Cinema a vytvořila první kompletní skladbu Barová noc. Bandzone profil uvádí sestavu Pípa (bicí), P. P. Cvok (kytara, zpěv) a Sáďa (baskytara), Ciril je popisován jako stálý host. První koncertní datum není v dostupném profilu určeno."
   },
-  "discography": [],
+  "first_concert": {
+    "date": null,
+    "period": null,
+    "event_name": null,
+    "city": "Slaný",
+    "venue_id": null,
+    "note": "Zdroj popisuje první zkoušku 8. 1. 2009, nikoli datum prvního veřejného koncertu."
+  },
+  "members": [
+    {
+      "name": "Pípa (Pavel Pospíšil)",
+      "role": "bicí, texty, doprovodný zpěv",
+      "period": "od 2009",
+      "status": "current"
+    },
+    {
+      "name": "P. P. Cvok (Pavel Pešata)",
+      "role": "kytara, zpěv, hudba",
+      "period": "od 2009",
+      "status": "current"
+    },
+    {
+      "name": "Sáďa",
+      "role": "baskytara",
+      "period": "od 2009",
+      "status": "current"
+    },
+    {
+      "name": "Ciril",
+      "role": "zpěv – stálý host",
+      "period": "hostující období",
+      "status": "guest"
+    }
+  ],
+  "discography": [
+    {
+      "year": 2009,
+      "title": "Debut",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2013,
+      "title": "Jedem v černym",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2014,
+      "title": "new EP",
+      "format": "EP",
+      "reissue": false
+    },
+    {
+      "year": 2014,
+      "title": "SK RAKOVNÍK",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "singl 2015",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2016,
+      "title": "Vedro jako v Tel Avivu",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Sedíme na zábradlí",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2019,
+      "title": "Kup Si!",
+      "format": "EP",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "singl 2020",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2026,
+      "title": "Nekupuj si",
+      "format": "CD",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://bandzone.cz/dilemmaincinema",
-      "note": "Profil kapely uvádí původ ve Slaném, vznik v lednu 2009, členy a diskografii."
+      "note": "Historie vzniku, první zkouška 8. 1. 2009, sestava, město, žánr a diskografie."
+    },
+    {
+      "url": "https://bandzone.cz/koncert/557844-plzen-hala-depo-punkrock-on-the-road-tour-2026",
+      "note": "Doložení účasti Dilemma In Cinema na plzeňské zastávce turné."
     }
   ],
   "email": null,
