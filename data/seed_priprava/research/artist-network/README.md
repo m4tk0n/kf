@@ -291,3 +291,10 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Z archivu kapely a detailů Darkzin přidáno 14 festivalových akcí od 23.5. do 22.8.2026: České Budějovice, Jaroměř, Jihlava, Loket, Ostrava, Moravský Krumlov, Kačina, Pardubice, Protivín, Chomutov, Ústí nad Labem, Slavkov, Rohozec a Konopiště.
 - Uloženy jen kapely jmenovitě uvedené na detailech; stránky výslovně doplňují „a další“, takže line-upy zůstávají neúplné. Přidáno 13 míst a profily Traktor, Dymytry a Koblížci! (unclassified).
 - Všechny akce mají event_status unknown a účasti announced. Další krok: doplnit zbylé festivaly Horkýže Slíže 2026 mimo sérii Rock in a ověřit úplné line-upy a skutečné konání. Žádný produkční import.
+
+
+## Horkýže Slíže – festivaly červenec až září 2026 (1. 12. 2026)
+
+- Přidáno šest akcí: Frymburské kulturní léto, Prague Open Air, Brod 1995, 69. Žatecké slavnosti/Dočesná, Banícky jarmok a Rock in Olomouc. Uloženo 32 kapelních vazeb a pět nových míst; Banícky jarmok zůstává bez konkrétní venue.
+- Programy, které uvádějí „a další“, jsou označeny jako neúplné. Nové profily performerů bez samostatného ověření zůstávají unclassified.
+- Všechny nové event_status unknown a účasti announced. Další průchod Horkýže Slíže má prověřit BOLKA Fest, Benátskou, Hudbu na vinicích a Pálavské vinobraní a následně přejít na další otevřenou větev. Žádný produkční import.
