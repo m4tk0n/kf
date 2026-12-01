@@ -1,0 +1,36 @@
+[
+  {
+    "record_type": "venue",
+    "key": "venue-stolarna-havirov",
+    "name": "Stolárna Club Havířov",
+    "city": "Havířov",
+    "country": "CZ",
+    "address": "Lašská 19, 736 01 Havířov – Město",
+    "sources": [
+      {
+        "source_key": "source-hnf-stolarna-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "website"
+        ]
+      },
+      {
+        "source_key": "source-hnf-darkzin-stolarna-2025",
+        "role": "venue_event_archive",
+        "supports": [
+          "event_2025-05-23"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_profile_and_event_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Havířovský hudební klub. Oficiální web uvádí adresu Lašská 19, 736 01 Havířov – Město.",
+    "status": "pending",
+    "phone": "+420 774 489 788",
+    "web_url": "https://stolarnaclub.cz/",
+    "email": "info@stolarnaclub.cz"
+  }
+]
