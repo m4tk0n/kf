@@ -30,7 +30,8 @@
     "event_ids": [
       "event-radegast-rockfest-1988-04-01",
       "event-hubert-machane-antifest-svojsice-2002-08-02",
-      "event-punkeden-zofin-1989-10-06"
+      "event-punkeden-zofin-1989-10-06",
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
     ],
     "sources": [
       {
@@ -72,6 +73,34 @@
       {
         "source_key": "source-punkeden-nm-study",
         "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-legalizace",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-plexis",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-zona-a",
+        "role": "event_lineup_or_concert_archive",
         "supports": [
           "event_ids"
         ]
