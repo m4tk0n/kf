@@ -1,0 +1,126 @@
+[
+  {
+    "type": "event",
+    "key": "event-hnf-vylizany-palice-hencov-1985",
+    "name": "Festival v Henčově – Vylízaný palice",
+    "name_normalized": "festivalhencovvylizanypalice",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Festival v Henčově u Jihlavy v létě 1985, na kterém trojice Petr a Pavel Štěpánovi a Leoš Kostelecký vystoupila jednorázově pod názvem Vylízaný palice. Program podle reportáže tvořily také Sidol, Parta Brusiče Karhana a Franta Mast. Přesné datum a fyzické místo festivalu nejsou doloženy.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-sidol",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-hencov-punkmaglajz-report",
+          "source-hnf-hencov-pribehy-sousedu"
+        ]
+      },
+      {
+        "band_key": "band-parta-brusice-karhana",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-hencov-punkmaglajz-report"
+        ]
+      },
+      {
+        "band_key": "band-franta-mast",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-hencov-punkmaglajz-report"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-hencov-punkmaglajz-report",
+          "source-hnf-hencov-pamet-naroda",
+          "source-hnf-hencov-pribehy-sousedu"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.91,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-hencov-pamet-naroda",
+        "role": "oral_history_interview",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-hencov-pribehy-sousedu",
+        "role": "oral_history_transcript",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-hencov-punkmaglajz-report",
+        "role": "historical_fanzine_event_report",
+        "supports": [
+          "name",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-ct-bigbit-profile",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "oral_history_and_historical_fanzine_report",
+    "checked_at": "2026-12-01",
+    "notes": "Jde o předchůdné jednorázové vystoupení téhož tria, které později pokračovalo jako HNF; nevedeme Vylízaný palice jako samostatnou trvalou kapelu ani jako běžný alias. ČT Bigbít uvádí předpremiéru v září 1985, Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů ji zasazuje do léta 1985 na festival v Henčově. Přesný den a konkrétní sál zůstávají neznámé, proto jsou datum a venue null. Dobová reportáž uvádí Sidol, Partu Brusiče Karhana, Frantu Mast a závěrečné vystoupení Vylízaných palic."
+  }
+]
