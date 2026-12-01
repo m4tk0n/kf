@@ -3,18 +3,48 @@
   "id": "00006",
   "identity_id": "00006",
   "name": "Tragedis",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "city": "Jindřichův Hradec",
+  "country": "CZ",
+  "genres": [
+    "folk punk",
+    "punk rock"
+  ],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://tragedis.cz/"
+    }
+  ],
   "description": {
     "period": null,
-    "text": "Profil založen na základě účasti na Brněnecfestu 2026. Další biografické údaje zatím nejsou ověřeny."
+    "text": "Jihočeská folk-punková kapela z Jindřichova Hradce, která hraje vlastní tvorbu a koncertuje v Česku i zahraničí. Na oficiálním webu uvádí více než patnáct let činnosti. Nahrávky zachycují melodický punk rock s folkovými prvky."
   },
+  "discography": [
+    {
+      "year": 2010,
+      "title": "Demo 2010",
+      "type": "demo"
+    },
+    {
+      "year": 2013,
+      "title": "Za tím si stůj",
+      "type": "studio_album"
+    },
+    {
+      "year": 2017,
+      "title": "Nikdy to nevzdám",
+      "type": "studio_album"
+    },
+    {
+      "year": 2023,
+      "title": "Periferie",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://www.lacultura.cz/brnenecfest-xxv-jubilejni-rocnik-punkoveho-festivalu-opet-rozbouri-brnenec/tiskova-zprava/",
-      "note": "Tisková zpráva k Brněnecfestu XXV; potvrzuje účast kapely a program festivalu 4. 7. 2026."
+      "url": "https://tragedis.cz/v2/modules/all/all.php",
+      "note": "Oficiální web: původ v Jindřichově Hradci, folk-punkové zaměření a diskografie včetně dat vydání."
     }
   ]
 }

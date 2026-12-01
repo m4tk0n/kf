@@ -3,18 +3,53 @@
   "id": "00004",
   "identity_id": "00004",
   "name": "Inseminační stanice",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "city": "Brno",
+  "country": "CZ",
+  "genres": [
+    "punk",
+    "aggro-punk"
+  ],
+  "urls": [
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/inseminacnistanice"
+    }
+  ],
   "description": {
-    "period": null,
-    "text": "Profil založen na základě účasti na Brněnecfestu 2026. Další biografické údaje zatím nejsou ověřeny."
+    "period": "2008-",
+    "text": "Brněnská punková kapela založená v roce 2008. V repertoáru kombinuje přímočarý punk s aggro-punkovým výrazem; na Bandzone uvádí nahrávky od roku 2008."
   },
+  "discography": [
+    {
+      "year": 2008,
+      "title": "První odběr",
+      "type": "demo"
+    },
+    {
+      "year": 2009,
+      "title": "Trochu mimo",
+      "type": "demo"
+    },
+    {
+      "year": 2010,
+      "title": "V nazna(m)ení vítězství",
+      "type": "EP"
+    },
+    {
+      "year": 2012,
+      "title": "Trvalý následky",
+      "type": "EP"
+    },
+    {
+      "year": 2014,
+      "title": "Pravdě se koukni do očí",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://www.lacultura.cz/brnenecfest-xxv-jubilejni-rocnik-punkoveho-festivalu-opet-rozbouri-brnenec/tiskova-zprava/",
-      "note": "Tisková zpráva k Brněnecfestu XXV; potvrzuje účast kapely a program festivalu 4. 7. 2026."
+      "url": "https://bandzone.cz/inseminacnistanice",
+      "note": "Profil kapely uvádí Brno, vznik v roce 2008, žánr aggro-punk a přehled nahrávek včetně titulů a let."
     }
   ]
 }
