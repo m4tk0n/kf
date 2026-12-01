@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "AQVA SILENTIA – koncertní síť do hloubky 3",
+  "current_batch": "Bella Fica – koncertní síť do hloubky 3",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -16,16 +16,17 @@
       "band-zastavka-milec",
       "band-znouzectnost",
       "band-certuf-punk",
-      "band-aqva-silentia"
+      "band-aqva-silentia",
+      "band-bella-fica"
     ],
     "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 368,
-    "events": 186,
-    "venues": 134,
-    "sources": 443
+    "bands": 378,
+    "events": 194,
+    "venues": 138,
+    "sources": 461
   },
   "completed_paths": [
     {
@@ -1858,6 +1859,46 @@
         "event-klobucke-punkovani-2-2025-10-25-valasske-klobouky"
       ],
       "notes": "Derniéra AQVA SILENTIA propojuje kapelu s Volantem; archiv Klobuckého Punkování 2 propojuje Volant s dalšími českými a slovenskými punkovými kapelami. Hostující set Volantu v Chlívě je v dostupném prameni oznámený."
+    },
+    {
+      "root": "band-bella-fica",
+      "depth": 3,
+      "path": [
+        "band-bella-fica",
+        "event-bella-fica-punknclash-2007-01-26-havlickuv-brod",
+        "band-vision-days",
+        "event-houba-vision-days-nezfales-2026-01-23-usti"
+      ]
+    },
+    {
+      "root": "band-bella-fica",
+      "depth": 3,
+      "path": [
+        "band-bella-fica",
+        "event-bella-fica-bozak-2007-05-05-teplice",
+        "band-punk-floid",
+        "event-punkaci-na-snehu-fest-v-2026-03-14-jihlava"
+      ]
+    },
+    {
+      "root": "band-bella-fica",
+      "depth": 3,
+      "path": [
+        "band-bella-fica",
+        "event-bella-fica-mlejn-2008-02-08-praha",
+        "band-houba",
+        "event-houba-vision-days-nezfales-2026-01-23-usti"
+      ]
+    },
+    {
+      "root": "band-bella-fica",
+      "depth": 3,
+      "path": [
+        "band-bella-fica",
+        "event-beneficni-festival-2009-06-20-strasov",
+        "band-dukla-vozovna",
+        "event-vyvrhell-fest-2026-02-07-plzen"
+      ]
     }
   ],
   "integrity": {
@@ -2739,6 +2780,36 @@
       "depth": 1,
       "status": "open",
       "description": "Dohledat post-event report nebo fotografie potvrzující konání koncertu Znouzectnost + AQVA SILENTIA v Rock Hillu 14.11.2026."
+    },
+    {
+      "key": "expand-bella-fica-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Pokračovat koncertní historií Bella Fica od hloubky 4; projít Bandzone archiv 97 koncertů, dohledat úplné programy, další akce a místa."
+    },
+    {
+      "key": "verify-bella-fica-punknclash-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Vyřešit rozpor mezi detailem a archivem EFFECT music clubu u Punk’n’Clash festu NO.1 dne 26. 1. 2007 (čas 18:00/18:30 a rozdílné kapely)."
+    },
+    {
+      "key": "verify-bella-fica-rumburk-venue",
+      "depth": 1,
+      "status": "open",
+      "description": "Ověřit, zda koncert Bella Fica, Brajgl, Zpraku! a Houba 15. 12. 2007 proběhl v RC Sklep nebo Hudebním klubu Netopýr; do vyřešení nepřiřazovat venue."
+    },
+    {
+      "key": "verify-bella-fica-knyttlojc-venues",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat fyzická místa a úplné line-upy 5. Knyttlojc open air (10. 5. 2008) a U Knyttlů na zahradě fest (8. 5. 2009) v Žatci."
+    },
+    {
+      "key": "verify-bella-fica-strahov-2009-held",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat post-event potvrzení benefičního festivalu ve Strašově 20. 6. 2009 a skutečné účasti Bella Fica, Vision Days a Dukly Vozovny."
     }
   ],
   "notes": [
