@@ -1,0 +1,185 @@
+[
+  {
+    "type": "event",
+    "key": "event-iq60-valna-hromada-praha-1983-02",
+    "name": "IQ:60 – Valná hromada v Praze",
+    "name_normalized": "iq60 valna hromada v praze",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Únor 1983; IQ:60 se podle vzpomínky Jaroslava Sonnka dostali na pódium mezi vystupující a zahráli několik skladeb.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "oral_history",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ostravan-interview",
+        "role": "oral_history_interview",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přímá vzpomínka člena kapely. Přesný den, konkrétní pražské místo a úplný oficiální program nejsou doloženy; následující den na jiné lokaci už kapela nebyla vpuštěna.",
+    "year": 1983
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-ostrava-radvanice-1983",
+    "name": "IQ:60 – koncert v Ostravě-Radvanicích",
+    "name_normalized": "iq60 koncert ostrava radvanice",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrava",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní sezóna 1983; ČT uvádí Ostravu-Radvanice, přesné datum a prostor nejsou známy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Místo je upřesněno na Radvanice podle ČT; konkrétní venue ani další účinkující nejsou doloženi.",
+    "year": 1983
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-hnojnik-1983",
+    "name": "IQ:60 – undergroundová akce v Hnojníku",
+    "name_normalized": "iq60 undergroundova akce hnojnik",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Hnojník",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní sezóna 1983; undergroundovou akci následně rozehnali příslušníci Veřejné bezpečnosti.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "ČT potvrzuje účast IQ:60 a zásah VB, ale neuvádí přesné datum, objekt ani další program.",
+    "year": 1983
+  }
+]
