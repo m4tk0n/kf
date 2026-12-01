@@ -1,0 +1,60 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-zamecky-park-bystrice-nad-uhlavou",
+    "name": "Zámecký park Bystřice nad Úhlavou",
+    "name_normalized": "zameckyparkbystricenaduhlavou",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Bystřice nad Úhlavou",
+    "address": "Bystřice nad Úhlavou 1, 340 22 Nýrsko",
+    "postal_code": "34022",
+    "latitude": 49.307452,
+    "longitude": 13.15346,
+    "website": "https://www.zamekbystricenaduhlavou.cz/",
+    "website_domain": "zamekbystricenaduhlavou.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 377 240 240",
+    "email": "sprava@sdcorporation.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Zámecký park a zahrada u zámku Bystřice nad Úhlavou; místo konání open-air festivalu Világoš fest vol. 3.",
+    "operator": null,
+    "venue_type": "outdoor_park",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-vilagos-fest-2026-event-listing",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-zamek-bystrice-official-park",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "postal_code",
+          "latitude",
+          "longitude",
+          "website",
+          "phone",
+          "email"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_official_venue_profile",
+    "notes": "Zdroj zámku ověřuje park, adresu a GPS areálu; přesná poloha festivalového pódia v parku není samostatně doložena."
+  }
+]
