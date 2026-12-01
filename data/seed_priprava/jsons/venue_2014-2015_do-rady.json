@@ -1,0 +1,133 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-ponorka-litvinov",
+    "name": "Ponorka",
+    "name_normalized": "ponorka",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Litvínov",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://www.ponorka-litvinov.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub Ponorka v Litvínově. Archiv klubu uvádí koncert Do řady!, Zero Zero a Legalizace dne 4. 10. 2014; přesná adresa není v použitém programu uvedena.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "high",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "venue_program_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-ponorka-2014-club-archive",
+        "role": "official_venue_archive",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "notes": "Adresa a GPS zůstávají null, dokud nebudou ověřeny."
+  },
+  {
+    "type": "venue",
+    "key": "venue-rockpubblica-slany",
+    "name": "RockPUBlica",
+    "name_normalized": "rockpubblica",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Slaný",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub RockPUBlica ve Slaném, uváděný v koncertním archivu Legalizace jako místo koncertu Do řady! dne 10. 4. 2015.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "band_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-rockpubblica-2015-bandzone",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "notes": "Přesná adresa není ověřena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-hvjezda-teplice",
+    "name": "Klub Hvjezda",
+    "name_normalized": "klub hvjezda",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Teplice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub Hvjezda v Teplicích. Dobové oznámení z 26. 10. 2015 uvádí koncert Do řady! a Zero Zero dne 31. 10. 2015.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "high",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "contemporary_event_announcement",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-hvjezda-2015-zitteplice",
+        "role": "contemporary_venue_announcement",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-hvjezda-2015-legalizace",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "notes": "Přesná adresa není ověřena."
+  }
+]
