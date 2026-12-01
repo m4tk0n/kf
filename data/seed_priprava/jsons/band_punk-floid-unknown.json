@@ -29,7 +29,8 @@
     "discography": [],
     "event_ids": [
       "event-houba-punk-floid-koniec-swiata-proti-smeru-opava-2004-10-30",
-      "event-houba-ns-brajgl-punk-floid-aurora-hb-roxor-2005-12-10"
+      "event-houba-ns-brajgl-punk-floid-aurora-hb-roxor-2005-12-10",
+      "event-houba-anyway-punk-floid-praha-mlejn-2007-09-07"
     ],
     "sources": [
       {
@@ -39,6 +40,13 @@
           "name",
           "event_ids",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-praha-mlejn-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
