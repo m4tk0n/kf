@@ -16,7 +16,10 @@
       "original period",
       "original lineup",
       "genre",
-      "1985–1988 recording and demo chronology"
+      "1985–1988 recording and demo chronology",
+      "HNF_Rockfest_88_performance",
+      "HNF_Rockova_bilance_88_performance",
+      "HNF_last_concert_period_1988"
     ]
   },
   {
@@ -543,6 +546,90 @@
       "end_of_valka_program",
       "1987_program_premiere_context",
       "tour_history"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-ustrcr-rockfest-88",
+    "name": "Rockfest ’88 – plakát a program",
+    "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176",
+    "domain": "ustrcr.cz",
+    "title": "Plakát festivalu Rockfest ’88",
+    "source_type": "historical_festival_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "event_date_1988-04-01",
+      "Malý sál / Tvrdé jádro",
+      "lineup_Radegast_FPB_Majkluv_strycek_Visaci_zamek_Zona_A_HNF_Uz_jsme_doma"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-zona-a-rockbilance-88",
+    "name": "Zóna A – koncertný archív Rockbilance 1988",
+    "url": "https://www.zonaa.sk/koncerty.html",
+    "domain": "zonaa.sk",
+    "title": "Zóna A – koncerty",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "event_date_1988-12-04",
+      "Lucerna",
+      "HNF_participation",
+      "Majkluv_strycek_listed_as_co_performer"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-memory-nations-rockbilance",
+    "name": "Pavel Štěpán – Paměť národa",
+    "url": "https://www.memoryofnations.eu/cs/stepan-pavel-20170216-0",
+    "domain": "memoryofnations.eu",
+    "title": "Pavel Štěpán (1967)",
+    "source_type": "oral_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "HNF_Rockfest_1987",
+      "HNF_Rockova_bilance_1988",
+      "Rockova_bilance_venue_Lucerna",
+      "HNF_performance_context"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-praguecc-palace-address",
+    "name": "Kongresové centrum Praha – kontakty",
+    "url": "https://www.praguecc.cz/",
+    "domain": "praguecc.cz",
+    "title": "Kongresové centrum Praha",
+    "source_type": "official_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "historical_Palac_kultury_successor",
+      "address_5_kvetna_1640_65_Praha_4"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-lucerna-address",
+    "name": "Palác Lucerna – kontakty",
+    "url": "https://www.lucerna.cz/cz/8_kontakty",
+    "domain": "lucerna.cz",
+    "title": "Kontakty – Lucerna Velký sál",
+    "source_type": "official_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "Palac_Lucerna_address_Stepanska_61_Praha_1"
     ]
   }
 ]
