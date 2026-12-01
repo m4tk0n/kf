@@ -1193,6 +1193,14 @@
     "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01": {
       "type": "event",
       "file": "event_1999_do.json"
+    },
+    "event-do-rady-totalni-nasazeni-plzen-klub-c-1997-01-10": {
+      "type": "event",
+      "file": "event_1997_do.json"
+    },
+    "event-do-rady-totalni-nasazeni-lom-1998-09-12": {
+      "type": "event",
+      "file": "event_1998_do.json"
     }
   },
   "venues": {
@@ -1359,6 +1367,10 @@
     "venue-industry-praha": {
       "type": "venue",
       "file": "venue_in.json"
+    },
+    "venue-klub-c-plzen": {
+      "type": "venue",
+      "file": "venue_c.json"
     }
   },
   "tours": {
@@ -1961,6 +1973,10 @@
       "file": "source_do.json"
     },
     "source-do-rady-totalni-nasazeni-archive": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-plzen-klub-c-press-1998": {
       "type": "source",
       "file": "source_do.json"
     }
