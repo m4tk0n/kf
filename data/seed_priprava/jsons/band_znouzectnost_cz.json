@@ -1,0 +1,62 @@
+[
+  {
+    "type": "band",
+    "key": "band-znouzectnost-cz",
+    "name": "Znouzectnost",
+    "name_normalized": "znouzectnost",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Plzeňská punková kapela založená v roce 1986; ČT Bigbít uvádí, že se hlásí k vlivu příbramských Bon Pari.",
+    "website_url": "https://www.znc.cz/",
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "ZNC"
+    ],
+    "formed": 1986,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26"
+    ],
+    "sources": [
+      {
+        "source_key": "source-bon-pari-znc-connection-ct",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "formed",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-znc-pilsen-2014",
+        "role": "concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Samostatná koncertní historie Znouzectnosti zatím nebyla v této větvi rozšířena; první evidovaná vazba je historický vliv Bon Pari a společný koncert 26.12.2014."
+  }
+]
