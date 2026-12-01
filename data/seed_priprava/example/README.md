@@ -11,6 +11,6 @@ Aktuální pravidla pojmenování:
 
 Každý datový soubor obsahuje JSON pole objektů stejného typu. Ukázky níže obsahují jeden objekt. Zachovávej kompletní sadu polí daného typu i tehdy, když hodnota není známá (použij `null`, `[]` nebo prázdný řetězec podle typu pole). Nikdy nevymýšlej hodnoty ani vazby.
 
-Všechny aktivní datové soubory zůstávají přímo v `data/seed_priprava/`, nikoli v tomto adresáři. `index.json` mapuje každé stabilní ID na přesný soubor; `status.json` obsahuje pouze stav výzkumu a kontrolní metadata. Produkční import je zakázán, dokud nebude samostatně schválen.
+Všechny aktivní JSON datové soubory patří do `data/seed_priprava/jsons/`, nikoli do tohoto adresáře. `index.json` mapuje každé stabilní ID na přesný soubor v `jsons/`; `status.json` obsahuje pouze stav výzkumu a kontrolní metadata a také patří do `jsons/`. Produkční import je zakázán, dokud nebude samostatně schválen.
 
 Přednost mají závazná pravidla v `install/seed_research/README.md`.
