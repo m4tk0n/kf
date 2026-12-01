@@ -1,0 +1,250 @@
+[
+  {
+    "type": "event",
+    "key": "event-punkeden-zofin-1989-10-06",
+    "name": "Punkeden",
+    "name_normalized": "punkeden",
+    "event_type": "festival",
+    "date_from": "1989-10-06",
+    "date_to": "1989-10-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-palac-zofin-praha",
+    "address": null,
+    "postal_code": null,
+    "description": "Punkově-hardcoreový festival na pražském Žofíně, dobovou recenzí Melodie označený jako Punkový ráj na Žofíně. Akce patřila k největším punkovým přehlídkám pozdního období státního socialismu; dobové a retrospektivní prameny uvádějí návštěvnost přibližně 2 000 až 2 500 lidí.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-sps-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-kriticka-situace-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-nasrot-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-majkluv-strycek-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-tri-sestry-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-plexis-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-telex-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sanov-1-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-modre-tanky-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-spray-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-lord-alex-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zona-a-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-mlade-rozlety-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-michaels-uncle-unknown",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_review_and_academic_study",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-punkeden-nasrot-history",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nm-study",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-zofin-official-venue",
+        "role": "venue_identity_and_address",
+        "supports": [
+          "venue_key"
+        ]
+      }
+    ],
+    "notes": "Datum 6. 10. 1989 je převzato z archivované dobové recenze Melodie 1/1990 (titulek „Praha – Žofín 6.10.1989“) a nezávisle potvrzeno odbornou studií Národního muzea. iREPORT (2011) uvádí 5. 10. 1989; rozpor je zachován, ale pro datum akce mají přednost dobový pramen a akademická studie. Line-up se mezi zdroji liší: Našrot uvádí 12 kapel včetně Michael’s Uncle a Mladých rozletů, ale bez SPS a Spray; Melodie popisuje SPS a Spray, ale neuvádí Michael’s Uncle ani Mladé rozlety; iREPORT uvádí 13 jmen včetně SPS a Mladých rozletů. Zapsán sjednocený soubor všech kapel jmenovaných alespoň jedním konkrétním pramenem; jednotlivé zdroje zachovávají přesné rozdíly. Žádné časy vystoupení nejsou doloženy. Prameny užívají označení Žofín; jako venue je identifikován Palác Žofín na Slovanském ostrově. Návštěvnost je uváděna různě (cca 2 000 až 2 500)."
+  }
+]
