@@ -942,3 +942,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Po dávce: **264 kapel, 135 akcí, 117 míst, 335 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Otevřené úlohy: dohledat sál a kompletní line-up Zborné; určit místo akce 10 let punku; rozklíčovat koncertní šňůru HNF 1987 a premiéru Obyčejných hrdinů; dohledat datum a line-up Live Brno-Musilka 1988; ověřit identitu Modrých Tanků.
 - Zdroje: https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv ; https://www.punk.cz/index.asp?menu=3&record=10272 ; https://www.punk.cz/index.asp?menu=1852&record=7972 ; https://www.dvorana-rakovnik.cz/z-historie-bigbitu-na-rakovnicku-61.html ; https://www.punkrock.cz/hrdinove-nove-fronty---punk-a-pogo-rockfest-87/ ; https://www.youtube.com/watch?v=31ngZv_biJo ; https://www.praguecc.cz/ .
+
+
+## Hrdinové nové fronty – Bratislava 1987: Rockový kolotoč a Čertovo kolo (2026-12-01)
+
+- **11. 4. 1987 – Rockový kolotoč, Mladá Garda, Bratislava:** přidán event s HNF, Zónou A a Masomlejnem. Datum a místo dokládá archiv Zóny A; dochovaná nahrávka HNF potvrzuje koncert v areálu Mladá Garda a setlist.fm uvádí sedm skladeb. Přesný sál v areálu není znám. Přidán venue `venue-mlada-garda-bratislava`.
+- **26. 10. 1987 – Čertovo kolo, Športová hala Pasienky, Bratislava:** přidán event s kompletním doloženým pořadím 11 účinkujících: Krokoband, HNF, Zóna A, Bez ladu a skladu, Krásné nové stroje, Ciment, Tublatanka, PVO (Psí vojáci), Z kopce, Dunaj a Laura a její tygři. Přesné datum, halu a pořadí popisuje dobový report v Západočeském průseru; archiv Zóny A nezávisle potvrzuje část programu a Fragment-K přináší dobovou recenzi. Přidán venue `venue-sportova-hala-pasienky-bratislava`.
+- PVO je oficiální krycí označení Psích vojáků („Psí vojáci osobně“), nikoli samostatná kapela; doplněno jako alias do existujícího profilu.
+- Přidáno pět nových profilů účinkujících a indexován dříve existující neindexovaný profil Krokobandu.
+- Po dávce: **270 kapel, 137 akcí, 119 míst, 344 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Otevřené úlohy: koncertní šňůra HNF 1987 (včetně listopadových Drahovic), premiéra Obyčejných hrdinů, Live Brno-Musilka 1988, přesný sál a úplný program Zborné 1985, místo koncertu 10 let punku a identita Modrých Tanků.
+- Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.youtube.com/watch?v=uVoCQH2BbeI ; https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-3f9a1d7.html ; https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23 ; https://files.scriptum.cz/scriptum/fragment_k/fragment-k_1988_1_ocr.pdf#page=91 ; https://garda.sk/ ; https://zastupitelstvo.bratislava.sk/data/att/51710.pdf ; https://register-architektury.sk/objekt/126-sportova-hala-pasienky .
