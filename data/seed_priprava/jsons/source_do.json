@@ -1521,5 +1521,40 @@
         "evidence": "Recenze člena Houby popisuje odehraný festival."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-slany-ustek-fest-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=235",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Slaný a Úštěk, dvojkoncert (14. 6. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje dvě vystoupení Houby 14. 6. 2003. Ve Slaném v letním kině vystoupili Face of Dalí, Deratizéři, Houba a SNAD. V Úštěku v Kulturáku vystoupili Volant, Houba, Sex Deviants, Zpraku! a N.V.Ú.; Hřebík z No Sympathy si s Houbou zahrál po jejím setu.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-face-of-dali-deratizeri-snad-slany-2003-06-14",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí pořadí Face of Dalí, Deratizéři, Houba a SNAD."
+      },
+      {
+        "entity_key": "event-houba-volant-sex-deviants-zpraku-nvu-ustek-2003-06-14",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí pořadí Volant, Houba, Sex Deviants, Zpraku! a N.V.Ú.; zmiňuje hostování Hřebíka."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Dobová recenze člena Houby popisuje oba odehrané koncerty."
+      }
+    ]
   }
 ]
