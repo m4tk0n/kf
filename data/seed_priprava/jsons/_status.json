@@ -5,8 +5,8 @@
   "active_task": "RADEGAST-HISTORICAL-CONCERT-NETWORK",
   "max_depth": 10,
   "current_depth": 2,
-  "last_completed_unit": "Radegast: doplněn čas začátku 19:00 a úplný sedmikapelový program již evidované třanovické přehlídky z dobové reportáže Voknovin; rok zůstává neznámý. Přidán zdroj Punk.cz jako nevyřešená stopa k pražskému Rockfestu 1987, bez založení neověřeného eventu. Katalog 37 kapel, 30 akcí, 12 míst, 51 zdrojů; ověřeny indexové cesty, zdrojové vazby a jedinečnost ID.",
-  "next_step": "Rozplést chronologii pražského Rockfestu 1987 versus ostravské krajské kolo; hledat dobové programy a ohlasy ostravského kola, ověřit KD Novodvorská v prosinci 1989 a pokračovat po koncertních archivech Radegastu 1988–1993. Poté rozvinout další havířovsko-valmezské kapely (Katafalk, Středně rychlé šípy, Piráti klidných vod, Kmochova paralýza, Slepé střevo, Třírychlostní Pepíček a další) do hloubky až 10 hran.",
+  "last_completed_unit": "Radegast: doplněn čas 19:00 a úplný sedmikapelový program třanovické přehlídky z Voknovin; rok zůstává neznámý. Přidán nevyřešený zdroj k pražskému Rockfestu 1987. Založen profil Středně rychlých šípů včetně sestavy, nahrávky 1986 a kompilace Razie 86 (LP 2021); nejistá zmínka o Dělnickém domě nebyla převedena na event. Katalog 38 kapel, 30 akcí, 12 míst, 53 zdrojů; indexové cesty, jedinečnost ID a vazby ověřeny.",
+  "next_step": "Dohledat dobové programy a ohlasy ostravského krajského Rockfestu 1987 a vyřešit rozpor s pražským Rockfestem 1987; ověřit KD Novodvorská v prosinci 1989 a další koncerty Radegastu 1988–1993. Poté rozvinout samostatnou desetih ranou větev Středně rychlých šípů a pokračovat přes Katafalk, Piráty klidných vod, Kmochovu paralýzu, Slepé střevo a další havířovsko-valmezské kapely.",
   "production_import": false,
   "active_roots": [
     "band-bon-pari-cz",
@@ -15,7 +15,8 @@
     "band-iq-60-cz",
     "band-radegast-cz",
     "band-brachyblast-cz",
-    "band-masomlejn-cz"
+    "band-masomlejn-cz",
+    "band-stredne-rychle-sipy-cz"
   ],
   "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny. Nově zapsán nedatovaný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba; rok a přesná identita venue zůstávají neznámé. Masomlejn (band-masomlejn-cz) byl objeven přes personální vazby Radegastu a přidán mezi aktivní kořeny; vlastní desetih raná větev bude následovat po dokončení Radegastu. ČT Bigbít nově doložil městské koncerty Radegastu v letech 1985 a 1987; M-klub ve Valmezu je evidován jako samostatné historické venue, nikoli jako neověřené místo koncertu."
 }
