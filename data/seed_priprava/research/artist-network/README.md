@@ -17,6 +17,19 @@
 - Přidány profily A 64 a Garáž. Garáž zůstává unclassified, protože zatím máme pouze důkaz účasti v programu.
 - Další krok: přesný termín/místo finále Beat Salonu 1983, další pražské koncerty 1983–1986, identifikace živých nahrávek 1985/1986 a Bohuslavice 2001.
 
+## Bon Pari – oficiální archiv Junior klubu 1984–1986 (1. 12. 2026)
+
+- 23. 3. 1984, 19:30 – Bon Pari, Junior klub Na Chmelnici.
+- 8. 4. 1984 – Garáž + Bon Pari + A 64, dvě uvedení 14:00 a 18:00 podle oficiálního archivu pořadatele. Sekundární akademický soupis uvádí odlišné časy 15:00 a 19:00; seed používá primární archiv a zachovává rozpor v poznámce.
+- 27. 4. 1986 – Bon Pari, dvě uvedení 16:00 a 19:00.
+- 23. 5. 1986, 19:30 – Bon Pari v rámci Květné hudební přehlídky.
+- 27. 9. 1986 – Bon Pari, dvě uvedení 16:00 a 19:00.
+- Všechny tři koncertní termíny 1986 jsou zapsány jako announced/unknown, protože archivní program sám nedokládá odehrání.
+- Program 1985 byl prohledán; Bon Pari se v dostupném archivu nevyskytuje. To není důkaz absence koncertů mimo Junior klub.
+- ProjektPunk eviduje Live 1985, dva záznamy Live 1986, další Live s neznámým rokem a Live Bohuslavice 2001. Bez data a místa nahrání se záznamy nepřevádějí na koncertní eventy.
+- Beat Salon: účast ve finále a 3. místo doloženy; přesné datum a místo zatím ne.
+- Katalog: 6 kapel, 6 akcí, 2 místa, 21 zdrojů. Produkční import zakázán.
+
 ## První výzkumný průchod – Bon Pari
 
 - Bon Pari: Příbram, nová vlna/punk. Česká televize popisuje koncertní aktivitu v letech 1983–1984 v klubech Na Chmelnici a Gong i po republice a účast ve finále Beat Salonu 1983. Přesná data jednotlivých koncertů zatím nejsou ověřena.
