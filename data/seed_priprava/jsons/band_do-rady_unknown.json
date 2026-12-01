@@ -55,7 +55,9 @@
       "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11",
       "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01",
       "event-do-rady-totalni-nasazeni-plzen-klub-c-1997-01-10",
-      "event-do-rady-totalni-nasazeni-lom-1998-09-12"
+      "event-do-rady-totalni-nasazeni-lom-1998-09-12",
+      "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+      "event-do-rady-20-let-bilina-2007-09-01"
     ],
     "sources": [
       {
@@ -196,6 +198,27 @@
       {
         "source_key": "source-do-rady-totalni-nasazeni-archive",
         "role": "band_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-bilinsky-zpravodaj-2006",
+        "role": "contemporary_event_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "contemporary_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-novinky-2007",
+        "role": "contemporary_event_announcement",
         "supports": [
           "event_ids"
         ]
