@@ -63,59 +63,62 @@ Jeden velký soubor pro všechny kapely, akce nebo zdroje rychle narůstá na st
 
 Rozdělení tedy není rozdělení databáze na nezávislé kopie. Je to technické rozdělení jednoho logického katalogu do menších souborů. Stabilní ID a centrální index zachovají jednotný celek.
 
-### 4.2 Cílová adresářová struktura
+### 4.2 Aktuální adresářová struktura
 
-Všechny aktivní katalogové JSON soubory jsou výhradně v `data/seed_priprava/jsons/`. V tomto adresáři nejsou podadresáře podle typu entity.
+Aktivní katalog používá podadresáře podle typu entity. Pomocné indexy a čítače jsou přímo v kořeni `data/seed_priprava/jsons/`.
 
 ```text
 data/seed_priprava/
 ├── docs/
 │   ├── README.md
-│   ├── research-progress.md
-│   └── seed-id-import.md
+│   └── research-progress.md
 ├── example/
-│   ├── README.md
 │   └── *.json.example
 ├── jsons/
-│   ├── README.md
-│   ├── band_*.json
-│   ├── event_*.json
-│   ├── venue_*.json
+│   ├── band/
+│   │   └── band_*_<id>.json
+│   ├── event/
+│   │   └── <YYYY-MM-DD>_<slug>_<id>.json
+│   ├── venue/
+│   │   └── venue_*_<id>.json
 │   ├── source_*.json
-│   ├── tour.json
-│   ├── _index.json
-│   └── _status.json
+│   ├── _index_band.json
+│   ├── _index_event_YYYY.json
+│   ├── _index_venue.json
+│   └── _counters.json
 └── research/
     └── artist-network/
         └── README.md
 ```
 
-- `jsons/` je jediné místo pro aktivní datové JSON, centrální index a stav.
-- `_index.json` mapuje každé stabilní `key` nebo `tour_id` na typ a přesný soubor v `jsons/`.
-- `_status.json` obsahuje pouze poslední potvrzený checkpoint a kontrolní metadata; není kopií katalogu.
-- `example/` obsahuje pouze vzory s příponou `.json.example`; nejde o aktivní data.
-- Dokumentace a výzkumné deníky zůstávají mimo katalogové JSON.
-- Každá entita existuje v katalogu právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
-- Historické názvy souborů a cesty uvedené ve starších záznamech jsou archivní informace, nikoli aktuální umístění.
-
+- `band/`, `event/` a `venue/` obsahují vlastní katalogové záznamy.
+- Pomocné indexy nejsou nahrazeny jedním společným indexem: kapely mají `_index_band.json`, místa `_index_venue.json` a akce samostatný `_index_event_YYYY.json` pro každý rok.
+- `_counters.json` uchovává číselné řady ID pro `band`, `venue`, `tour` a `event`.
+- Zdroje jsou uloženy v kořenových souborech `source_*.json`; v aktuální struktuře není samostatný `_index_source.json`.
+- Soubor `_status.json` ani společný `_index.json` nejsou součástí aktuálního indexovacího systému.
+- Starší odkazy na společný index v historických denících popisují předchozí způsob práce, nikoli současnou strukturu.
+- Produkční databáze a produkční import jsou mimo tento katalog.
+ 
 ### 4.3 Rozdělení katalogových souborů
 
-- **Kapely:** `band_<nazev-slug>_<iso2>.json`; slug je malými písmeny, bez diakritiky, mezery a oddělovače se mění na pomlčky a interpunkce se odstraňuje. Při kolizi stejného slugu a ISO2 se přidá `-2`, `-3` před ISO2. Příklad: `band_hrdinove-nove-fronty_cz.json`.
-- **Akce:** `event_<rok>_<prefix>.json`; rok je čtyřmístný rok z `date_from`, prefix jsou první dva znaky normalizovaného názvu. Příklad: `event_2026_pu.json`. Neznámý rok: `event_unknown_<prefix>.json`; po doložení roku se záznam přesune a index aktualizuje.
-- **Místa:** `venue_<abecedni-skupina>.json`; skupina vychází z prvních dvou znaků normalizovaného názvu. Při překročení velikosti souboru se přidává `_2`, `_3`.
-- **Zdroje:** `source_<abecedni-skupina>.json`; stejná abecední konvence a pokračovací suffix.
-- **Turné:** vždy jediný společný soubor `tour.json`; nikdy nevytvářej `tour_<slug>.json`. `stops` obsahuje stabilní klíče samostatných eventů, nikoli kopie údajů zastávek.
+- **Kapely:** ukládají se do `jsons/band/`. Každý profil má stabilní číselné ID a vlastní soubor; přesnou cestu určuje položka v `_index_band.json`.
+- **Akce:** ukládají se do `jsons/event/`. Soubor obsahuje datum, normalizovaný název a stabilní číselné ID. Akce se indexují podle roku v samostatných souborech `_index_event_YYYY.json`.
+- **Místa:** ukládají se do `jsons/venue/`; přesnou cestu a číselné ID určuje `_index_venue.json`.
+- **Zdroje:** ukládají se do kořenových souborů `source_*.json`, rozdělených podle zavedené skupinové konvence. Zdrojové reference se ověřují přímo podle stabilního source ID v těchto souborech.
+- **Turné:** používají vlastní záznamy a číselnou řadu `tour` v `_counters.json`. Před zápisem ověř aktuální soubory a existující konvenci; nevytvářej nový index bez opory v adresáři.
+- Každý datový záznam musí mít stabilní ID podle aktuálního schématu daného typu. Neznámé hodnoty zůstávají null nebo prázdné podle schématu.
+ 
+### 4.4 Velikost souborů a indexy
 
-Každý datový soubor obsahuje JSON pole objektů jednoho typu. Každý objekt má stabilní jedinečný `key` (u turné `tour_id`). Neznámé hodnoty zůstávají `null`, prázdný řetězec nebo prázdné pole podle typu; nic se neodhaduje.
-
-### 4.4 Velikost souborů a index
-
-- Cílová velikost souboru je přibližně **50–100 KB**; při přiblížení k **150 KB** založ pokračovací soubor stejné skupiny.
-- Pokračovací soubory používají suffix `_2`, `_3` atd. Existující soubor se bez důvodu nepřejmenovává.
-- Při přesunu záznamu mezi soubory zůstává jeho `key` stejné a aktualizuje se `_index.json`.
-- `_index.json` se generuje z katalogových souborů; ruční změna bez odpovídající změny dat je zakázaná.
-- Každá cesta v indexu musí být relativní k `jsons/` a musí ukazovat na existující soubor.
-
+- Před zápisem načti příslušný typový index a ověř, zda ID již existuje.
+- `_index_band.json` má strukturu `type: band_index` a `items[]` s položkami `id` a `file`; cesty jsou relativní ke kořeni `jsons/`.
+- Každý `_index_event_YYYY.json` má `type: event_index`, `year` a `items[]` s položkami `id` a `file`. Event patří do indexu odpovídajícího roku.
+- `_index_venue.json` má strukturu `type: venue_index` a `items[]` s položkami `id` a `file`.
+- `_counters.json` je zdrojem dalšího číselného ID. Před založením záznamu načti čítač příslušného typu; ID nepřiděluj odhadem ani podle počtu položek.
+- Po změně záznamu aktualizuj odpovídající typový index. Při založení nového záznamu aktualizuj také příslušný čítač. U akcí aktualizuj pouze index jejich roku.
+- Cesty v indexech musí ukazovat na existující soubory a každé ID musí být jedinečné v rámci typu.
+- Zdroje se kontrolují vyhledáním source ID v souborech `source_*.json`; nevytvářej pro ně neexistující index.
+ 
 ### 4.5 Formát záznamů a vazby
 
 - Každý objekt kapely, akce, místa a zdroje musí mít stabilní `key`; turné používá stabilní `tour_id`.
@@ -129,16 +132,16 @@ Každý datový soubor obsahuje JSON pole objektů jednoho typu. Každý objekt 
 
 ### 4.6 Pravidla práce se soubory
 
-1. Před zápisem načti z indexu soubor odpovídající ID.
-2. Ověř, zda záznam již neexistuje pod stejným nebo variantním názvem.
-3. Aktualizuj existující záznam nebo přidej nový do správného abecedního souboru.
-4. Aktualizuj všechny dotčené vazby.
-5. Ulož všechny změněné datové JSON soubory a poté přegeneruj `_index.json`.
-6. Ověř jedinečnost ID, všechny reference, zdroje, povinná pole a velikosti souborů. Pokud kontrola selže, `_status.json` neměň.
-7. Až po úspěšné kontrole ulož `_status.json` jako úplně poslední soubor ukládací jednotky. Je to potvrzovací tečka; průběžný deník `research-progress.md` aktualizuj během práce.
-8. Změny zapisuj do GitHubu po malých ověřitelných jednotkách; nikdy nepřepisuj starší obsah bez načtení aktuální verze.
+1. Načti `_counters.json` a příslušný typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`.
+2. Ověř, zda záznam již neexistuje; u zdrojů projdi odpovídající soubory `source_*.json`.
+3. Aktualizuj existující záznam nebo založ nový soubor ve správném podadresáři podle zavedeného názvosloví a schématu.
+4. Aktualizuj všechny dotčené obousměrné vazby.
+5. Ulož datový soubor a následně odpovídající typový index; při novém ID aktualizuj také `_counters.json`.
+6. Ověř jedinečnost ID, všechny reference, zdroje, povinná pole a existenci cest v indexech.
+7. Aktualizuj průběžný deník `research-progress.md` a ulož změny do GitHubu po malých ověřitelných jednotkách.
+8. Nezaváděj společný `_index.json`, `_status.json` ani nový typ indexu, pokud jej aktuální adresář a schéma nepoužívají.
 9. Do produkce se nic neimportuje. SQL pending se připravuje až samostatně z ověřených souborů a pouze pro instalační seed.
-
+ 
 ### 4.7 Co do souborů nepatří
 
 - Výzkumné poznámky, seznamy dotazů a checkpointy se nevkládají do katalogu kapel/akcí jako falešné entity.
@@ -206,19 +209,17 @@ Základní cyklus:
 
 ## 9. Aktuální stav přípravného katalogu
 
-Stav ověřený při aktualizaci dokumentace **1. 12. 2026**:
+Aktivní struktura v `data/seed_priprava/jsons/` používá typové indexy a čítače:
 
-- V `data/seed_priprava/jsons/` je pouze tento soubor `README.md`.
-- V adresáři nejsou žádné aktivní katalogové JSON soubory, `_index.json` ani `_status.json`.
-- Vzory `.json.example` v `example/` nejsou aktivní data a nesmějí být považovány za katalog.
-- Proto nyní nelze pravdivě uvést aktuální počty kapel, akcí, míst, turné ani zdrojů. Starší počty v denících jsou historické checkpointy a nesmějí se vydávat za současný stav.
-- Produkční databáze nebyla změněna a produkční import je zakázán.
+- `_index_band.json` – číselná ID a cesty profilů v `band/`.
+- `_index_event_YYYY.json` – číselná ID a cesty akcí v `event/`, samostatně pro každý rok.
+- `_index_venue.json` – číselná ID a cesty míst v `venue/`.
+- `_counters.json` – čítače pro kapely, místa, turné a akce.
+- `source_*.json` – zdrojové záznamy v kořeni katalogu; samostatný source index zde není.
 
-Před obnovením datového výzkumu je nutné znovu založit aktivní záznamy v `jsons/`, vygenerovat `_index.json`, ověřit všechny vazby a teprve poté vytvořit `_status.json`. Výzkumné poznámky a dřívější důkazy se zachovávají v denících; žádný záznam se nesmí obnovovat odhadem.
+Společný `_index.json` a `_status.json` nejsou součástí aktuálního systému. Pokud se v historických denících vyskytují, jde o popis staršího katalogového modelu. Aktuální počet záznamů se zjišťuje z příslušných typových indexů a datových souborů; čítače určují další ID, nikoli náhradu kontroly skutečných záznamů.
 
-### Historický snapshot před odstraněním
-
-Poslední zaznamenaná kontrola uváděla přibližně 2 120 akcí, 966 kapel, 724 míst, 991 zdrojů a 22 turné; tyto počty pocházejí z různých kontrolních okamžiků a v původních poznámkách se mírně rozcházejí. Všechny připravované záznamy měly stav `pending`. Uváděné SQL soubory 70–74 byly pouze instalační seed a jejich regenerace byla označena jako nutná. Tyto SQL soubory nejsou součástí nového pracovního JSON katalogu a produkce nebyla změněna.
+Při obnově nebo pokračování výzkumu se nejprve načtou všechny pomocné soubory přímo z `jsons/`, ověří se jejich vzájemná konzistence a teprve poté se zapisují nové záznamy. Neindexovaný soubor se nesmí automaticky považovat za platnou katalogovou entitu. Produkční import je zakázán.
 
 ## 10. Historický výzkumný deník a převzaté poznámky
 
@@ -960,7 +961,7 @@ Závazná pravidla identity záznamů, mapování na produkční ID, zachování
 
 ## Průběžný stav výzkumu a obnovení po výpadku
 
-Aktuální úloha, právě prohledávané dotazy a URL, průběžné výsledky, poslední uložené soubory, commit a přesný další krok se povinně zapisují do [živého checkpointu a deníku výzkumu](research-progress.md). Po každém ověřeném zdroji, profilu, účasti nebo vazbě se výsledek ihned ukládá do JSON katalogu; následně se přegeneruje `_index.json`, provede kontrola a `_status.json` se uloží až jako poslední soubor jednotky. Větší neuložené dávky nejsou povoleny. Při ztrátě spojení se pokračuje od posledního potvrzeného GitHub commitu podle tohoto deníku; dokončené hledání se bez nového důvodu neopakuje.
+Aktuální úloha, právě prohledávané dotazy a URL, průběžné výsledky, poslední uložené soubory, commit a přesný další krok se povinně zapisují do [živého checkpointu a deníku výzkumu](research-progress.md). Po každém ověřeném zdroji, profilu, účasti nebo vazbě se výsledek ihned ukládá do katalogu; následně se aktualizuje příslušný typový index (kapely, místo nebo roční index akce), případně `_counters.json`, a ověří se všechny reference. Společný `_index.json` ani `_status.json` se nepoužívají. Větší neuložené dávky nejsou povoleny. Při ztrátě spojení se pokračuje od posledního potvrzeného GitHub commitu podle tohoto deníku; dokončené hledání se bez nového důvodu neopakuje.
 
 
 ## SQL jako základ datového modelu a rozšířené identifikátory
