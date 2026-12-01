@@ -210,3 +210,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Upside Down!cz Fest no.2 (17. 10., Music Club Kotelna) – 10 účinkujících; rozpor městského kalendáře a ticketingu ohledně Upside Down!cz zaznamenán.
 - Krásný Volant fest 2026 (14. 11., ABC Klub Pardubice) – osm účinkujících.
 - Všech šest eventů má `event_status: unknown`; bez post-event důkazů jsou účasti `announced`. Nové neověřené profily jsou `unclassified`. Produkční import zakázán.
+
+
+## Punkáči deťom 2026 – další rekurzivní uzel (1. 12. 2026)
+
+- Přidán kompletní festival Punkáči deťom 2026 (vol.15), 27.–29. 8., Kemping Rybníky Opatovce, Slovensko. Oficiální harmonogram obsahuje 41 kapelních setů na dvou scénách; pořadatel po festivalu potvrdil, že se ročník vydařil.
+- Propojeny Vision Days, Proti Směru, Tragedis, !V.V.Ú., Upside Down!cz a další účinkující. Profily čtyř prioritních kapel byly doplněny z oficiálních zdrojů.
+- Nová větev: `band-proti-smeru` → koncertní archiv 2026 (12 záznamů) → další koncerty a festivaly; navazující úloha hloubky 4.
+- Individuální odehrání setů zůstává announced; status festivalu jako celku held. Produkční import zakázán.
