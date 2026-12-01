@@ -57,6 +57,16 @@ Každý záznam musí být dohledatelný ke zdroji. Každá vazba musí být dol
 - **Source (zdroj):** konkrétní URL nebo jiný dohledatelný důkaz, který podporuje určité údaje.
 - **Relation (vazba):** doložený vztah mezi dvěma entitami, například kapela–akce nebo akce–místo.
 
+
+
+### Samostatné profily historických názvů kapel
+
+- Každá doložená kapela, která pod určitým názvem skutečně veřejně vystupovala, musí mít vlastní záznam v registru kapel – i když šlo o krátkou etapu, zákaz činnosti, přechodný název nebo skupinu se stejnými členy jako její předchůdce či nástupce.
+- Takový název se nesmí ponechat pouze jako alias v profilu pozdější kapely. Alias lze použít pro pravopisné varianty a nedoložené/nepoužívané varianty, nikoli jako náhradu samostatného profilu doložené koncertní etapy.
+- V profilu se uvede přibližné nebo přesné období, sestava pouze v rozsahu doloženém zdroji, okolnosti změny názvu a odkazy na předchůdce i nástupce. Vztahy se ukládají obousměrně přes `predecessor_band_key` a `successor_band_key`.
+- Každá doložená koncertní etapa se propojí s akcemi pod názvem, pod kterým kapela vystupovala. Pokud je doloženo vystoupení, ale nikoli datum nebo venue, lze založit nedatovanou událost s `date_from: null`, neznámým místem a přesným vysvětlením v poznámce. Datum ani místo se nesmějí domýšlet.
+- Při více přejmenováních se vede řetězec samostatných entit (např. Novodur → Armavir → Telex), nikoli jedna entita s dlouhým seznamem aliasů. Rozpory ve zdrojích se zachovají v popisu a poznámkách.
+
 ### 3.2 Povinné vazby
 
 1. **Band–Event:** kapela je uvedena v programu konkrétní akce.
