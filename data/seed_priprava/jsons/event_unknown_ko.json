@@ -88,5 +88,64 @@
       }
     ],
     "notes": "Rok a přesné datum nejsou v článku Jiřího Prokše uvedeny. Název restaurace Družba není zatím možné přiřadit ke konkrétní fyzické budově/adrese, proto venue_key zůstává null. Pořadí kapel v záznamu nevyjadřuje pořadí vystoupení."
+  },
+  {
+    "type": "event",
+    "key": "event-koroze-ostrov-nad-ohri-1984",
+    "name": "Koroze – festival v Ostrově nad Ohří",
+    "name_normalized": "koroze festival v ostrove nad ohri",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrov nad Ohří",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Festival v Ostrově nad Ohří, na kterém na podzim 1984 vystoupila valmezská kapela Koroze. Podle retrospektivy šlo o její poslední doloženou fázi před rozpadem; po změně názvu na Knorovo těleso se skupina rozpadla. Přesné datum, název festivalu a fyzické místo nejsou doloženy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-koroze-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "retrospective_band_history",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-valmez-oblibeny-chronology",
+        "role": "retrospective_band_history",
+        "supports": [
+          "year",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Zdroj uvádí pouze podzim 1984, bez dne, názvu festivalu a místa konání. Žádné venue nebylo domyšleno."
   }
 ]
