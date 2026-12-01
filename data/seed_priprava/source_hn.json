@@ -945,5 +945,77 @@
       "venue_name",
       "city"
     ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-hazard-bandzone",
+    "name": "Hazard – profil a historie na Bandzone",
+    "url": "https://bandzone.cz/hazardostrava?at=info",
+    "domain": "bandzone.cz",
+    "title": "Hazard Ostrava – O kapele",
+    "source_type": "band_profile_and_event_memory",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "formed_1988",
+      "origin_Hlucin",
+      "rock_blues_genre",
+      "ceased_activity_1998",
+      "2003_Noc_mrtvych_kapel_event",
+      "Burinky_II_Marxova_Tchyne_Vabank_participation"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-tenisak-dehylov",
+    "name": "Tenisák Děhylov – oficiální web a kontakt",
+    "url": "https://www.tenisakdehylov.cz/",
+    "domain": "tenisakdehylov.cz",
+    "title": "TJ Sokol Děhylov – Tenisák",
+    "source_type": "official_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "venue_name_Tenisak",
+      "venue_history_hospoda_since_1995"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-iq60-supraphonline-2022",
+    "name": "IQ:60 – Supraphonline: Pivo není voda",
+    "url": "https://www.supraphonline.cz/album/698306-pivo-neni-voda",
+    "domain": "supraphonline.cz",
+    "title": "Pivo není voda",
+    "source_type": "release_catalog",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "album_title",
+      "release_date_2022-04-01",
+      "CD_release",
+      "tracklist"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-iq60-czechblade-strach",
+    "name": "IQ:60 – Czechblade: Strach",
+    "url": "https://czechblade.cz/clanek/8069/iq-60-strach/",
+    "domain": "czechblade.cz",
+    "title": "IQ:60 - Strach",
+    "source_type": "release_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "EP_title_Strach",
+      "release_year_2024",
+      "four_tracks",
+      "recording_November_2024"
+    ]
   }
 ]
