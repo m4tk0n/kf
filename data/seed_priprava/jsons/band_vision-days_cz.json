@@ -29,7 +29,9 @@
     "formed": 1990,
     "members": [],
     "discography": [],
-    "event_ids": [],
+    "event_ids": [
+      "event-houba-vision-days-volant-kuncina-kd-2007-11-24"
+    ],
     "sources": [
       {
         "source_key": "source-vision-days-darkzin",
@@ -50,6 +52,13 @@
           "website_url",
           "email",
           "phone"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-kuncina-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
