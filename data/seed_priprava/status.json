@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Čertůf punk – koncertní archiv a navazující festivalové větve",
+  "current_batch": "AQVA SILENTIA – koncertní síť do hloubky 3",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -15,16 +15,17 @@
       "band-hrdinove-nove-fronty",
       "band-zastavka-milec",
       "band-znouzectnost",
-      "band-certuf-punk"
+      "band-certuf-punk",
+      "band-aqva-silentia"
     ],
     "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 351,
-    "events": 177,
-    "venues": 127,
-    "sources": 427
+    "bands": 368,
+    "events": 186,
+    "venues": 134,
+    "sources": 443
   },
   "completed_paths": [
     {
@@ -1824,6 +1825,39 @@
         "event-kuncicky-kraval-2026-08-07-letohrad-kuncice",
         "band-bloody-mary"
       ]
+    },
+    {
+      "root": "band-aqva-silentia",
+      "depth": 3,
+      "path": [
+        "band-aqva-silentia",
+        "event-cidre-punk-fest-vol-5-2022-07-16-ujezd-u-chanovic",
+        "band-volant",
+        "event-klobucke-punkovani-2-2025-10-25-valasske-klobouky"
+      ],
+      "notes": "Cidre Punk Fest 2022 post-event report potvrzuje společné vystoupení AQVA SILENTIA a Volantu; Volant je dále propojen s již evidovaným Klobuckým Punkováním 2."
+    },
+    {
+      "root": "band-aqva-silentia",
+      "depth": 3,
+      "path": [
+        "band-aqva-silentia",
+        "event-rock-bike-fest-2022-07-23-hukvaldy",
+        "band-degradace",
+        "event-aqva-silentia-last-concert-2010-11-13-ostrava"
+      ],
+      "notes": "Rock Bike Fest 2022 potvrzuje vystoupení AQVA SILENTIA a Degradace; Degradace je uvedena také v programu derniéry AQVA SILENTIA v Chlívě 2010, její účast na tomto setu zůstává announced."
+    },
+    {
+      "root": "band-aqva-silentia",
+      "depth": 3,
+      "path": [
+        "band-aqva-silentia",
+        "event-aqva-silentia-last-concert-2010-11-13-ostrava",
+        "band-volant",
+        "event-klobucke-punkovani-2-2025-10-25-valasske-klobouky"
+      ],
+      "notes": "Derniéra AQVA SILENTIA propojuje kapelu s Volantem; archiv Klobuckého Punkování 2 propojuje Volant s dalšími českými a slovenskými punkovými kapelami. Hostující set Volantu v Chlívě je v dostupném prameni oznámený."
     }
   ],
   "integrity": {
@@ -2687,6 +2721,24 @@
       "depth": 1,
       "status": "open",
       "description": "Prověřit dva další doložené výskyty Čertůf punk v roce 2022: Punk Fest XV (1.–2.7.2022, areál pod Chlístovskou skálou; set Čertůf punk 1.7. v 21:00; Darkzin https://collaborate.darkzin.cz/archiv-probehlych-akci/punk-fest-xv-2022-/) a Fest Pod Parou 2022 (28.–30.7.2022, Na Bojišti Trutnov; pořadatel potvrzuje zařazení kapely; Darkzin https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2021-vol-19-/ a oficiální pořadatel https://www.podparou.cz/index.php/novinky/detail/id/2376?l=cs). Ověřit finální program, konkrétní den/set, venue a zda již existují odpovídající záznamy; při dalším zápisu deduplikovat."
+    },
+    {
+      "key": "expand-aqva-silentia-depth4",
+      "depth": 4,
+      "status": "open",
+      "description": "Pokračovat v koncertním archivu AQVA SILENTIA od hloubky 4; rozšiřovat další relevantní akce a účinkující."
+    },
+    {
+      "key": "verify-aqva-punk-picnic15-set",
+      "depth": 1,
+      "status": "open",
+      "description": "Nezávisle ověřit, zda AQVA SILENTIA skutečně odehrála set na Punk Picnic 15 (6.8.2022); zatím je doložena v archivním line-upu a jako spoluorganizátor, nikoli v popisu reportu."
+    },
+    {
+      "key": "verify-aqva-rockhill-2026-held",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat post-event report nebo fotografie potvrzující konání koncertu Znouzectnost + AQVA SILENTIA v Rock Hillu 14.11.2026."
     }
   ],
   "notes": [
@@ -2739,10 +2791,12 @@
     "Větev Zastávka Mileč rozšířena do hloubky 3: založen profil plzeňské punkové kapely (1983–1984), zapsána její předkapelní vazba na Bon Pari a derniéra na punkové svatbě ve Slunečné (září 1984). Přes Bon Pari byla síť rozšířena na Beat Salon 1983 s pořadím Moped, Společenství Bédy Foltýna a Bon Pari. Přesná data a místa koncertů Zastávky zůstávají otevřená; nebyly vytvořeny duplicitní eventy pro dvě nedostatečně rozlišená předskakování. Žádné venue nebylo založeno bez ověřené fyzické identity. Produkční import zakázán.",
     "Větev Znouzectnost rozšířena přes oficiální koncertní chronologii 1986–1988: založen první veřejný koncert v Oko (26.11.1986), I. Hodokvas a další koncerty v Božkově/Plzni (1987), Opatov (11.6.1988), Dýšina, Sokolka u Plas, Karlovy Vary, Rockfest 1988 a živé nahrávání Happy Xmas v Sboru Karla Farského. Přidány doložené line-upy a minimální profily dalších účinkujících. Třetí hrana: Znouzectnost → Opatov 11.6.1988 → Masomlejn → Rockový kolotoč 11.4.1987 (již existující event). Založena místa VŠ klub OKO, KD Šeříkovka a Sbor Karla Farského; u neurčitých míst se venue nevymýšlí. Otevřen rozpor v datu posledního koncertu Jožžina (25. vs 29.9.1987). Produkční import zakázán.",
     "Bon Pari: doplněna přímá historická vazba na vznik E!E. Přidán event koncertní premiéry E!E v hospodě U Podařilů a historické venue na náměstí T. G. Masaryka v Příbrami. Datum premiéry je sporné (leden vs. léto 1988), proto zůstává date_from null. Všechny entity pending; produkční import neproveden.",
-    "Radegast: doplněn profil havířovské hardcore-punkové kapely 1981–1993, přidán společný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba (datum a přesná adresa neznámé), potvrzena účast Radegastu na Rockfestu ’88 podle ČT Bigbít. Vytvořeny profily Klec, IQ:60, Krach, Brachyblast a Hlavy 2000. Vše pending; produkční import neproveden."
+    "Radegast: doplněn profil havířovské hardcore-punkové kapely 1981–1993, přidán společný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba (datum a přesná adresa neznámé), potvrzena účast Radegastu na Rockfestu ’88 podle ČT Bigbít. Vytvořeny profily Klec, IQ:60, Krach, Brachyblast a Hlavy 2000. Vše pending; produkční import neproveden.",
+    "AQVA SILENTIA: doplněn profil a koncertní síť 1996–2026. Přidáno 9 eventů, 17 kapelních profilů, 7 fyzických míst a 16 zdrojů; tříhranné cesty vedou přes Cidre Punk Fest/Volant a Rock Bike Fest/Degradaci. Diskografie již existovala; doplněna indexace jejích tří zdrojů. Punk Picnic 15 zůstává pro účast AQVA announced, Rock Hill 14.11.2026 má event_status unknown. Produkční import zakázán."
   ],
   "history": [
     "Čertůf punk: přidán koncert Buco slaví 50!!! (1.8.2026, Unleaded Coffee, Brno) s Bloody Mary a Kudlou v zádech. Line-up a datum potvrzuje detail Bandzone, adresu místa oficiální web + profil klubu. Přidán profil Bloody Mary a otevřena její samostatná prioritní koncertní větev. Skutečné odehrání zůstává unknown; všechny nové záznamy pending. Bez produkčního importu.",
-    "Čertůf punk: přidán Kunčický Kravál 2026 (7.8., Areál Pod lipami, Letohrad-Kunčice) s úplným jedenáctičlenným line-upem. Bandzone a Darkzin dokládají program; oficiální archivy Iné Kafe a E!E potvrzují jejich sety v 21:00 a 23:00. Přidán samostatný areál Pod lipami a šest minimálních profilů účinkujících, včetně prioritní Queens of Everything. Otevřeny nové koncertní větve; event_status unknown, vše pending."
+    "Čertůf punk: přidán Kunčický Kravál 2026 (7.8., Areál Pod lipami, Letohrad-Kunčice) s úplným jedenáctičlenným line-upem. Bandzone a Darkzin dokládají program; oficiální archivy Iné Kafe a E!E potvrzují jejich sety v 21:00 a 23:00. Přidán samostatný areál Pod lipami a šest minimálních profilů účinkujících, včetně prioritní Queens of Everything. Otevřeny nové koncertní větve; event_status unknown, vše pending.",
+    "AQVA SILENTIA: rozšířena koncertní historie od prvního koncertu 9.2.1996 ve Wagoonu po akce 2026. Přidáno 9 eventů (první koncert, dvě zastávky 15 LET PROTI ZKÁZE TOUR 2010, derniéra v Chlívě, 20. výročí v Barráku, Rock Depo 2020, Cidre Punk Fest 2022, Rock Bike Fest 2022 a Rock Hill 2026), 17 nových účinkujících, 7 venue a 16 zdrojů. Dvě post-event reportáže potvrzují Cidre Punk Fest a Rock Bike Fest; Bandzone potvrzuje koncert v Barráku 2015. Předkoncertní oznámení zůstávají announced/unknown. Diskografie nebyla duplikována. Produkční import neproveden."
   ]
 }
