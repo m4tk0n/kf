@@ -3247,7 +3247,21 @@
       "event-davova-psychoza-randal-club-2025-12-03",
       "event-davova-psychoza-futurum-music-bar-2025-12-04",
       "event-davova-psychoza-vratnice-2025-12-05",
-      "event-davova-psychoza-hudebni-club-nautilus-2025-12-06"
+      "event-davova-psychoza-hudebni-club-nautilus-2025-12-06",
+      "event-davova-psychoza-mighty-sounds-2010-07-16",
+      "event-davova-psychoza-pohoda-festival-2013-07-11",
+      "event-davova-psychoza-mighty-sounds-2013-07-21",
+      "event-davova-psychoza-prievidza-2018-04-14",
+      "event-davova-psychoza-majestic-music-club-2018-04-28",
+      "event-davova-psychoza-prirodny-amfiteater-2022-08-05",
+      "event-davova-psychoza-areal-kamenite-2022-08-06",
+      "event-davova-psychoza-stromoradie-2022-08-11",
+      "event-davova-psychoza-kassa-2022-08-13",
+      "event-davova-psychoza-na-strelnici-2022-08-18",
+      "event-davova-psychoza-letni-kino-2022-08-19",
+      "event-davova-psychoza-letiste-trencin-2022-08-24",
+      "event-davova-psychoza-strelnica-tibin-2022-07-30",
+      "event-davova-psychoza-muko-klub-date-unknown"
     ],
     "sources": [
       {
@@ -3383,6 +3397,34 @@
       },
       {
         "source_key": "source-davova-events-2025-roznov",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-concertarchives",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2022-kidsandheroes",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2022-festivalyeu",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-1988-kultura",
         "role": "concert_archive",
         "supports": [
           "events"
