@@ -2,10 +2,10 @@
 
 ## Aktuální checkpoint – starší české punkové kořeny (1. 12. 2026)
 
-- **Aktivní kořeny v pořadí:** Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985), Soukromey pozemek (Příbram, 1999). Jde o první prioritní skupinu; další starší české a slovenské kapely budou přidávány z doložených vazeb.
+- **Původní prioritní kořeny:** Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985), Soukromey pozemek (Příbram, 1999). IQ:60 (Havířov, přelom 1981/1982) je nyní přidán jako další historický kořen a aktivní větev; další starší české a slovenské kapely budou přidávány z doložených vazeb.
 - **Žádná předchozí větev není výchozím bodem.** Vision Days byl omylem zvolen jako nový kořen; jeho profil zůstává uložen, ale výzkumná priorita se přesouvá na starší kapely.
 - **První uložená jednotka:** tři profily kapel a deset zdrojů v `jsons/`. Zdrojové vazby, jedinečnost klíčů a index byly ověřeny.
-- **Pořadí práce:** nejprve Bon Pari – koncertní stopy a místa zejména 1981–1986; poté HNF – původní období 1985–1988 i doložený návrat po roce 2020; poté Soukromey pozemek – koncertní historie 1999–2026.
+- **Původní pořadí práce:** Bon Pari → HNF → Soukromey pozemek. Aktuálně je samostatně aktivní historická větev IQ:60; po jejím zpracování se výzkum vrátí k dalším otevřeným kořenům.
 - **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané prioritní kapely.
 - **Ukládání:** aktivní JSON pouze v `jsons/`; datové JSON → `_index.json` → kontrola → `_status.json` jako poslední soubor ukládací jednotky.
 - **Produkční import:** zakázán. Produkční data se nemění.
