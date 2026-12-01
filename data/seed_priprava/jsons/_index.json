@@ -63,6 +63,82 @@
     "band-druha-smena-kovosrotu-cz": {
       "type": "band",
       "file": "band_druha-smena-kovosrotu_cz.json"
+    },
+    "band-fpb-cz": {
+      "type": "band",
+      "file": "band_fpb_cz.json"
+    },
+    "band-plexis-cz": {
+      "type": "band",
+      "file": "band_plexis_cz.json"
+    },
+    "band-mrtvy-miminka-cz": {
+      "type": "band",
+      "file": "band_mrtvy-miminka_cz.json"
+    },
+    "band-majkluv-strycek-cz": {
+      "type": "band",
+      "file": "band_majkluv-strycek_cz.json"
+    },
+    "band-vz-cz": {
+      "type": "band",
+      "file": "band_vz_cz.json"
+    },
+    "band-zona-a-cz": {
+      "type": "band",
+      "file": "band_zona-a_cz.json"
+    },
+    "band-uz-jsme-doma-cz": {
+      "type": "band",
+      "file": "band_uz-jsme-doma_cz.json"
+    },
+    "band-gun-dreams-cz": {
+      "type": "band",
+      "file": "band_gun-dreams_cz.json"
+    },
+    "band-bokomaru-cz": {
+      "type": "band",
+      "file": "band_bokomaru_cz.json"
+    },
+    "band-fleret-cz": {
+      "type": "band",
+      "file": "band_fleret_cz.json"
+    },
+    "band-bez-ladu-a-skladu-cz": {
+      "type": "band",
+      "file": "band_bez-ladu-a-skladu_cz.json"
+    },
+    "band-petr-lulka-cz": {
+      "type": "band",
+      "file": "band_petr-lulka_cz.json"
+    },
+    "band-visaci-zamek-cz": {
+      "type": "band",
+      "file": "band_visaci-zamek_cz.json"
+    },
+    "band-hudba-praha-cz": {
+      "type": "band",
+      "file": "band_hudba-praha_cz.json"
+    },
+    "band-zemezluc-cz": {
+      "type": "band",
+      "file": "band_zemezluc_cz.json"
+    },
+    "band-czechcore-srk-cz": {
+      "type": "band",
+      "file": "band_czechcore-srk_cz.json"
+    },
+    "band-presovves-cz": {
+      "type": "band",
+      "file": "band_presovves_cz.json"
+    },
+    "band-adm-cz": {
+      "type": "band",
+      "file": "band_adm_cz.json"
+    },
+    "band-elektricka-svine-cz": {
+      "type": "band",
+      "file": "band_elektricka-svine_cz.json"
     }
   },
   "events": {
@@ -125,6 +201,26 @@
     "event-iq60-tranovice-festival-1982": {
       "type": "event",
       "file": "event_1982_iq.json"
+    },
+    "event-radegast-stara-lysa-1985": {
+      "type": "event",
+      "file": "event_1985_ra.json"
+    },
+    "event-radegast-rockfest-ostrava-1987": {
+      "type": "event",
+      "file": "event_1987_ra.json"
+    },
+    "event-radegast-rockfest-1988-04-01": {
+      "type": "event",
+      "file": "event_1988_ro.json"
+    },
+    "event-radegast-majales-pardubice-1990-05-01": {
+      "type": "event",
+      "file": "event_1990_ma.json"
+    },
+    "event-radegast-prostejov-cechovice-1990": {
+      "type": "event",
+      "file": "event_1990_pr.json"
     }
   },
   "venues": {
@@ -155,6 +251,18 @@
     "venue-klub-sokolik-frydek-mistek": {
       "type": "venue",
       "file": "venue_iq.json"
+    },
+    "venue-palac-kultury-praha": {
+      "type": "venue",
+      "file": "venue_radegast.json"
+    },
+    "venue-vscht-koleje-pardubice": {
+      "type": "venue",
+      "file": "venue_radegast.json"
+    },
+    "venue-sokolovna-cechovice-prostejov": {
+      "type": "venue",
+      "file": "venue_radegast.json"
     }
   },
   "tours": {},
@@ -298,6 +406,46 @@
     "source-iq60-karvinsko-thesis": {
       "type": "source",
       "file": "source_iq.json"
+    },
+    "source-radegast-ct-profile": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-czechmusic": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-bandzone": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-christiania": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-karvinsko-thesis": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-magazin-uni": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-fobiazine-stara-lysa": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-plexis-archive": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-rockfest88-poster": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-voknoviny-1990": {
+      "type": "source",
+      "file": "source_radegast.json"
     }
   }
 }
