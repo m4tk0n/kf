@@ -534,5 +534,211 @@
       }
     ],
     "notes": "Zdroj identifikuje budovu a adresu; nedokládá sám o sobě konání koncertu Do řady!."
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-voknoviny-1990",
+    "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_25_1990.pdf#page=7",
+    "url_hash": null,
+    "domain": "vons.cz",
+    "title": "Vokno / Voknoviny č. 25 – program srpen 1990",
+    "source_type": "contemporary_event_listing",
+    "published_at": "1990-08-07",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Program na 25. 8. uvádí Bílina, amfiteátr Kyselka, 15:00, akci CZECH'N'ROLL! s kapelami Do řady, Zeměžluč, SPS a Mental Service.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-czechnroll-bilina-1990-08-25",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Dobový program uvádí datum 25. 8., Bílina, amfiteátr Kyselka a začátek v 15:00."
+      },
+      {
+        "entity_key": "venue-amfiteatr-kyselka-bilina",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Program výslovně uvádí amfiteátr Kyselka v Bílině."
+      },
+      {
+        "entity_key": "band-do-rady-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Do řady je uvedena mezi vystupujícími kapelami."
+      },
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Zeměžluč je uvedena mezi vystupujícími kapelami."
+      },
+      {
+        "entity_key": "band-sps-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "SPS je uvedeno mezi vystupujícími kapelami."
+      },
+      {
+        "entity_key": "band-mental-service-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Mental Service je uvedena mezi vystupujícími kapelami."
+      }
+    ],
+    "notes": "Vydání má datum 7. 8. 1990 a jde o program před konáním akce; dokládá oznámení, nikoli skutečné odehrání."
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-tukan-ujep-2020",
+    "url": "https://www.modry-petr.cz/wp-content/uploads/2022/10/Monika_Beresova_DP_RC_Tukan_06_11_2020.pdf",
+    "url_hash": null,
+    "domain": "modry-petr.cz",
+    "title": "Monika Bérešová – Vznik, vývoj a pád rockového klubu Tukan v Ústí nad Labem v letech 1992–1993",
+    "source_type": "academic_historical_study",
+    "published_at": "2020-11-06",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Příloha 5/a reprodukuje programový plakát RC Tukan, kde je 1. 8. 1992 uvedeno Keatons (Wales), Šanov 1 a Do řady!. Tabulka programu ledna 1993 uvádí Do řady! dne 30. 1. 1993. Práce lokalizuje klub do prostor bývalého Divadla hudby v areálu Spolchemie a uvádí Klíšskou ulici.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-tukan-usti-1992-08-01",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Příloha 5/a reprodukuje plakát s termínem 1. 8. 1992 a účinkujícími Keatons, Šanov 1 a Do řady!."
+      },
+      {
+        "entity_key": "event-do-rady-tukan-usti-1993-01-30",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Přehled programu RC Tukan pro leden 1993 uvádí Do řady! dne 30. 1."
+      },
+      {
+        "entity_key": "venue-rock-club-tukan-usti",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Práce uvádí RC Tukan v prostorách bývalého Divadla hudby v areálu Spolchemie a dobový plakát uvádí Klíšskou ulici."
+      },
+      {
+        "entity_key": "band-keatons-wales",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Plakát označuje Keatons jako skupinu z Walesu."
+      },
+      {
+        "entity_key": "band-sanov-1-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Plakát uvádí Šanov 1 v programu 1. 8. 1992."
+      },
+      {
+        "entity_key": "band-do-rady-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Plakát a programová tabulka uvádějí Do řady! v obou termínech."
+      }
+    ],
+    "notes": "Práce reprodukuje programy, nikoli nezávislá potvrzení skutečného odehrání jednotlivých termínů. Přesná adresa klubu není doložena; Klíšská 311 je sídlem společnosti Tukan s.r.o., nikoli bezpečně potvrzeným číslem venue."
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-houba-archive-1998",
+    "url": "https://archiv.houba.info/koncerty.php?odehrane=ano",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – archiv odehraných koncertů",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "links": [
+      {
+        "entity_key": "event-do-rady-houba-most-vv-bar-1998-06-06",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv odehraných koncertů kapely Houba uvádí datum, město, místo a Do řady! jako dalšího účinkujícího; na 26. 6. také N.V.Ú."
+      },
+      {
+        "entity_key": "event-do-rady-houba-bilina-rc-moskva-1998-06-26",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv odehraných koncertů kapely Houba uvádí datum, město, místo a Do řady! jako dalšího účinkujícího; na 26. 6. také N.V.Ú."
+      },
+      {
+        "entity_key": "event-do-rady-houba-chomutov-rc-cirgus-1998-09-04",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv odehraných koncertů kapely Houba uvádí datum, město, místo a Do řady! jako dalšího účinkujícího; na 26. 6. také N.V.Ú."
+      },
+      {
+        "entity_key": "event-do-rady-houba-vtelno-cajovna-1998-10-10",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv odehraných koncertů kapely Houba uvádí datum, město, místo a Do řady! jako dalšího účinkujícího; na 26. 6. také N.V.Ú."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Jde o archiv odehraných koncertů kapely Houba; Do řady! a N.V.Ú. jsou uvedeny jako další účinkující."
+      }
+    ],
+    "notes": "Zdrojový archiv zobrazuje odehrané koncerty kapely Houba a v jednotlivých řádcích uvádí další účinkující."
+  },
+  {
+    "type": "source",
+    "key": "source-houba-official-bio",
+    "url": "https://www.houba.info/biografie/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Houba – oficiální biografie",
+    "source_type": "official_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální biografie uvádí vznik Houby v roce 1995, punkrockový styl a historii kapely.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Oficiální biografie uvádí vznik kapely v roce 1995."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Oficiální biografie označuje kapelu jako punkrockovou."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-nvu-bandzone",
+    "url": "https://bandzone.cz/nvu",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "N.V.Ú. – Bandzone profil",
+    "source_type": "official_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí punkrockovou kapelu N.V.Ú. z Hradce Králové a její historii.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-nvu-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Profil identifikuje N.V.Ú. jako punkrockovou kapelu z Hradce Králové."
+      }
+    ]
   }
 ]
