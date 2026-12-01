@@ -1297,3 +1297,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Opraveny osiřelé vazby z předchozí dávky: profily Do řady!, Zero-Zero a účinkujících 2006–2007 mají nyní reciproční `event_ids[]`; nové eventy, venues, kapely a zdroje jsou zapsány do `_index.json`. Každý event má zdroje pro datum, místo a line-up. Žádné produkční záznamy nebyly měněny.
 - Hloubka této větve je držena na 2 hranách: Do řady! → event → venue + celý line-up. Historie nově nalezených spoluúčinkujících se bez samostatného prioritního zadání nerozvíjí.
 - Další krok: dohledat úplný line-up a potvrzené odehrání festivalu Track Brack 2013, případně navazující ročníky Do řady! Open Air 2014+; následně se vrátit k dosud slabě pokrytým koncertním letům 2000–2005 a 1993–1996. Produkční import zůstává zakázán.
+
+
+### Track Brack Open Air Bílina 2013 (doplněno 1. 12. 2026)
+
+- Založen event event-track-brack-open-air-bilina-2013-06-15 dne **15. 6. 2013** v již existujícím venue venue-amfiteatr-kyselka-bilina. Festivaly.eu označuje akci za proběhlou; dobové oznámení e-region z 29. 4. 2013 potvrzuje datum, místo, dvě scény a dobrovolné vstupné.
+- Doplněn úplný **21členný line-up** podle Festivaly.eu a AtlasČeska: Koonda Holaa, Los Placebos, Frantic Flintstones, OVO, Anger Inside, Do řady!, Chantal Morte, Radical Satan, Dilated, Sapiens, Headwar, John Makay, La Singe Blanc, Petula Clarck, Duflan Duflan, Faces Are Fiction, F.A.King, Austin Towsend, Solar Skeleton, Don Vito a Fuzz Orchestra.
+- Založeno 20 minimálních profilů pro účinkující, kteří dosud nebyli v indexu; profily slouží pouze k propojení line-upu a nerozvíjejí samostatnou historii zahraničních kapel ani dalších podpůrných účinkujících. Do řady! má reciproční event_ids[]; existující venue Kyselka má doplněnou vazbu na ročník 2013.
+- Rozpor v datu: archiv Dilated uvádí 8. 6. 2013, ale dobové oznámení, Festivaly.eu, AtlasČeska a koncertní archiv F.A.King uvádějí 15. 6. 2013. Event proto používá 15. 6. a rozpor je zaznamenán v poznámce. Časy jednotlivých vystoupení nejsou doloženy; všechny účasti zůstávají scheduled.
+- Index, zdroje, event a všechny profily jsou propojeny. Produkční import neproveden.
+- Další krok: pokračovat dalšími ročníky Track Brack / Bořeň Mysteria a dohledat případné koncerty Do řady! na festivalech 2014–2016; poté se vrátit k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve Do řady! zůstává omezena na 2 hrany.
