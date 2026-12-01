@@ -987,19 +987,19 @@ Při každém zápisu se vychází z aktuálního výzkumného SQL schématu v `
 
 Základní SQL pole: `name`, `name_normalized`, `country_code`, `city_id`, `city`, `genre_id`, `genre`, `description`, `website`, `facebook_url`, `bandzone_url`, `confidence`, `status`, `matched_band_id`. Migrace `003_seed_identity_verification.sql` doplňuje ověřovací stav a datum ověření webu, Facebooku a Bandzone.
 
-V JSON se navíc drží podle dostupnosti: `phone`, `email`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
+Každý profil kapely má vždy klíče `facebook_url`, `web_url` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `bandzone_url`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. `web_url` se při mapování převádí na SQL pole `website`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
 
 ### Místo – mapování na `seed_venues`
 
 Základní SQL pole: `name`, `name_normalized`, `country_code`, `city`, `address`, `postal_code`, `latitude`, `longitude`, `website`, `facebook_url`, `confidence`, `status`, `matched_venue_id`; migrace doplňuje ověřování webu a Facebooku.
 
-V JSON se navíc ukládají podle dostupnosti: `phone`, `email`, `logo_url`, `instagram_url`, `description`, `operator`, `venue_type`, `capacity`, `opened_year`, `closed_year`. Historické adresy jsou samostatná fyzická místa. Období provozu na adrese se uvede jen s důkazem. GPS se nikdy neodvozuje ze středu města.
+Každé místo má vždy klíče `phone`, `web_url` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `logo_url`, `instagram_url`, `description`, `operator`, `venue_type`, `capacity`, `opened_year`, `closed_year`. `web_url` se při mapování převádí na SQL pole `website`. Historické adresy jsou samostatná fyzická místa. Období provozu na adrese se uvede jen s důkazem. GPS se nikdy neodvozuje ze středu města.
 
 ### Akce – mapování na `seed_events` a `seed_event_bands`
 
 Základní SQL pole akce: `name`, `event_type`, `date_from`, `date_to`, `time_start`, `country_code`, `city`, `venue_id`, `description`, `official_url`, `confidence`, `status`, `matched_event_id`. Vazba na místo se v pracovním JSON zapisuje přes stabilní `venue_key`, nikdy odhadnutým číselným ID.
 
-V JSON se navíc ukládají podle dostupnosti: `organizer`, `promoter`, `facebook_url`, `ticket_url`, `flyer_url`, `image_url`, `address`, `postal_code`. Každá položka `bands[]` nese `band_key`, roli, pořadí, den a doložený čas vystoupení; odpovídá vazbě `seed_event_bands` (`role`, `sort_order`, `time_play`). Časy začátku a konce vystoupení lze ponechat jako rozšíření JSON, protože SQL zatím obsahuje pouze `time_play`.
+Každá akce má vždy klíče `facebook_url`, `web_url`, `email` a `phone`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `organizer`, `promoter`, `ticket_url`, `flyer_url`, `image_url`, `address`, `postal_code`. `web_url` se při mapování převádí na SQL pole `official_url`. Každá položka `bands[]` nese `band_key`, roli, pořadí, den a doložený čas vystoupení; odpovídá vazbě `seed_event_bands` (`role`, `sort_order`, `time_play`). Časy začátku a konce vystoupení lze ponechat jako rozšíření JSON, protože SQL zatím obsahuje pouze `time_play`.
 
 ### Zdroje a důkazní vazby
 
