@@ -233,7 +233,7 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Dobová reportáž popisuje začátek října v Třanovicích a pořadí sedmi kapel včetně IQ:60; přesný rok přehlídky není doložen.",
+    "page_excerpt": "Dobová reportáž popisuje začátek října v Třanovicích, začátek koncertu v 19:00 a pořadí sedmi kapel včetně Radegastu a IQ:60; přesný rok a den přehlídky nejsou výslovně uvedeny.",
     "reliability": "high",
     "links": [
       {
@@ -246,7 +246,7 @@
         "entity_key": "event-iq60-tranovice-showcase-unknown-year",
         "entity_type": "event",
         "field_name": "date_from",
-        "evidence": "Reportáž uvádí začátek října, ale neuvádí rok ani přesný den."
+        "evidence": "Reportáž uvádí začátek října, ale neuvádí rok ani přesný den; katalog periodika datuje číslo 4/1988 do ledna 1988, což naznačuje říjen 1987, nikoli však výslovně."
       },
       {
         "entity_key": "venue-kulturni-dum-tranovice",
@@ -289,9 +289,15 @@
         "entity_type": "band",
         "field_name": "name",
         "evidence": "Reportáž uvádí závěrečnou kapelu Druhá směna kovošrotu."
+      },
+      {
+        "entity_key": "event-iq60-tranovice-showcase-unknown-year",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Reportáž výslovně uvádí začátek koncertu v 19:00."
       }
     ],
-    "notes": "Voknoviny 1988/04 přinášejí reportáž o hudební přehlídce v Třanovicích na začátku října, ale neuvádějí rok konání. Nelze ji ztotožnit s prvním minifestivalem z roku 1982; akademická práce dokumentuje samostatné ročníky 1982, 1983, 1985 a 1986, ale přesné přiřazení reportáže k jednomu z nich není doloženo."
+    "notes": "Voknoviny 1988/04 přinášejí reportáž o hudební přehlídce v Třanovicích na začátku října a uvádějí začátek koncertu v 19:00. Bibliografický katalog samizdatových periodik datuje číslo 4/1988 do ledna 1988, takže říjen 1987 je pravděpodobný, ale rok není výslovně uveden v reportáži a zůstává nevyplněn. Nelze ji ztotožnit s prvním minifestivalem z roku 1982; akademická práce dokumentuje samostatné ročníky 1982, 1983, 1985 a 1986."
   },
   {
     "type": "source",
