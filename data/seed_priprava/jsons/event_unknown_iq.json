@@ -377,6 +377,74 @@
         ]
       }
     ],
-    "notes": "Rok a přesný den nejsou v reportáži uvedeny. Nelze potvrdit, zda jde o koncert v Třanovicích z roku 1983 zmíněný ČT; záznam proto zůstává s neznámým datem a rokem. Úplný line-up podle reportáže je zachován v pořadí vystoupení."
+    "notes": "Dobová reportáž z Voknovin popisuje začátek října a line-up sedmi kapel včetně IQ:60. Tuto přehlídku nelze ztotožnit s prvním třanovickým minifestivalem z roku 1982, který je doložen samostatnou fotografickou stopou Paměti národa. Akademická práce uvádí ročníky minifestivalu 1982, 1983, 1985 a 1986; Voknoviny však neumožňují bezpečně určit, ke kterému ročníku nebo případné pozdější akci jejich reportáž patří. Rok i přesné datum proto zůstávají null."
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-tranovice-festival-1982",
+    "name": "Minifestival v Třanovicích 1982",
+    "name_normalized": "minifestival v tranovicich 1982",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Třanovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "První ročník třanovického minifestivalu se konal na statku v Třanovicích. Akademická práce uvádí přibližně 250 návštěvníků; fotografický archiv Paměti národa identifikuje IQ:60 jako jednu z vystupujících kapel.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_photo_and_academic_research",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-pamet-naroda-kiss",
+        "role": "historical_photo_archive",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-iq60-karvinsko-thesis",
+        "role": "academic_historical_research",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Znám pouze rok 1982; přesný den a měsíc nejsou doloženy. Akce se podle životopisného textu konala na statku babičky pořadatele Radomíra Kisse, ale přesná usedlost ani adresa nejsou identifikovány, proto není vytvořeno samostatné venue. Fotogalerie obsahuje také snímky dalších kapel, avšak jejich časové přiřazení k jednotlivým ročníkům není ve všech případech v souladu s akademickou chronologií; zatím nejsou přidány do line-upu tohoto eventu."
   }
 ]
