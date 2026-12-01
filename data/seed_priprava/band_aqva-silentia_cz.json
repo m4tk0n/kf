@@ -1,0 +1,43 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-aqva-silentia",
+    "name": "Aqva Silentia",
+    "country": "CZ",
+    "city": "Ostrava",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1991,
+    "bandzone_url": "https://bandzone.cz/aqvasilentia",
+    "members": [],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-aqva-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      },
+      {
+        "source_key": "source-hnf-aqva-punkcz",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      }
+    ],
+    "notes": "Minimální profil obnovený z ověřených veřejných profilů kvůli line-upu PUNK PICNIC 15. Historie a diskografie budou znovu zpracovány do tohoto profilu.",
+    "confidence": "medium",
+    "status": "pending"
+  }
+]

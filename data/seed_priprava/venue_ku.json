@@ -1,0 +1,31 @@
+[
+  {
+    "record_type": "venue",
+    "key": "venue-kulturni-areal-kamenite-vysni-lhoty",
+    "name": "Kulturní areál Kamenité",
+    "city": "Vyšní Lhoty",
+    "country": "CZ",
+    "address": "Vyšní Lhoty 159",
+    "gps": {
+      "lat": 49.645172,
+      "long": 18.4813359
+    },
+    "sources": [
+      {
+        "source_key": "source-hnf-darkzin-kamenite",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address",
+          "gps"
+        ]
+      }
+    ],
+    "verification_level": "venue_archive_with_address_and_coordinates",
+    "checked_at": "2026-12-01",
+    "notes": "Konkrétní fyzický areál v obci Vyšní Lhoty. Adresa a GPS převzaty z profilu místa Darkzin.",
+    "status": "pending"
+  }
+]

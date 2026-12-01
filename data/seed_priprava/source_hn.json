@@ -280,5 +280,217 @@
       "first_hnf_concert_place",
       "premiere_of_band"
     ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-punkgen-punk-picnic",
+    "name": "HNF – PUNKGEN report Punk Picnic 15",
+    "url": "https://www.punkgen.sk/reporty.php?id=740",
+    "domain": "punkgen.sk",
+    "title": "PUNKGEN report Punk Picnic 15",
+    "source_type": "post_event_report",
+    "published_at": "2022-08-18",
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "event_date",
+      "event_location",
+      "HNF_performance",
+      "Sanov_1_performance",
+      "Hasiaci_pristroj_performance",
+      "Davova_Psychoza_performance"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-darkzin-kamenite",
+    "name": "HNF – Darkzin archive Kulturní areál Kamenité",
+    "url": "https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/",
+    "domain": "darkzin.cz",
+    "title": "Darkzin archive Kulturní areál Kamenité",
+    "source_type": "venue_and_event_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "venue_name",
+      "venue_city",
+      "venue_address",
+      "venue_gps",
+      "Punk_Picnic_15_date",
+      "complete_announced_lineup"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-davova-bandzone",
+    "name": "HNF – Bandzone Davová Psychóza",
+    "url": "https://bandzone.cz/davovapsychoza",
+    "domain": "bandzone.cz",
+    "title": "Bandzone Davová Psychóza",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-davova-czechmusic",
+    "name": "HNF – CzechMusic Davová Psychóza",
+    "url": "https://www.czechmusic.net/band.php?id=174-Davova-psychoza&lang=EN",
+    "domain": "czechmusic.net",
+    "title": "CzechMusic Davová Psychóza",
+    "source_type": "band_database",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-sanov-ct",
+    "name": "HNF – ČT Bigbít Šanov 1",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2616-sanov-1/",
+    "domain": "ceskatelevize.cz",
+    "title": "ČT Bigbít Šanov 1",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-sanov-bandzone",
+    "name": "HNF – Bandzone Šanov 1",
+    "url": "https://bandzone.cz/sanov1",
+    "domain": "bandzone.cz",
+    "title": "Bandzone Šanov 1",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-hasiaci-bandzone",
+    "name": "HNF – Bandzone Hasiaci prístroj",
+    "url": "https://bandzone.cz/hasiacipristroj?at=info",
+    "domain": "bandzone.cz",
+    "title": "Bandzone Hasiaci prístroj",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed",
+      "history"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-hasiaci-projektpunk",
+    "name": "HNF – ProjektPunk Hasiaci prístroj",
+    "url": "https://www.projektpunk.cz/online/Hasiaci-pristroj",
+    "domain": "projektpunk.cz",
+    "title": "ProjektPunk Hasiaci prístroj",
+    "source_type": "band_discography_encyclopedia",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-nekultura-bandzone",
+    "name": "HNF – Bandzone Nekultura",
+    "url": "https://bandzone.cz/nekultura?at=info",
+    "domain": "bandzone.cz",
+    "title": "Bandzone Nekultura",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-aqva-bandzone",
+    "name": "HNF – Bandzone Aqva Silentia",
+    "url": "https://bandzone.cz/aqvasilentia",
+    "domain": "bandzone.cz",
+    "title": "Bandzone Aqva Silentia",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed",
+      "history"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-aqva-punkcz",
+    "name": "HNF – Punk.cz Aqva Silentia",
+    "url": "https://www.punk.cz/index.asp?menu=602&record=5104",
+    "domain": "punk.cz",
+    "title": "Punk.cz Aqva Silentia",
+    "source_type": "band_database",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "name",
+      "country",
+      "city",
+      "genre",
+      "formed"
+    ]
   }
 ]

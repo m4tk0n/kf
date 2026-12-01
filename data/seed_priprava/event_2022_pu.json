@@ -1,0 +1,77 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-punk-picnic-15-vysni-lhoty-2022-08-06",
+    "name": "PUNK PICNIC 15",
+    "type": "festival",
+    "date_from": "2022-08-06",
+    "date_to": "2022-08-06",
+    "time_start": null,
+    "city": "Vyšní Lhoty",
+    "country": "CZ",
+    "venue_key": "venue-kulturni-areal-kamenite-vysni-lhoty",
+    "bands": [
+      {
+        "band_key": "band-sanov-1",
+        "verification": "confirmed",
+        "role": "performer"
+      },
+      {
+        "band_key": "band-hasiaci-pristroj",
+        "verification": "confirmed",
+        "role": "performer"
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "verification": "confirmed",
+        "role": "performer"
+      },
+      {
+        "band_key": "band-davova-psychoza",
+        "verification": "confirmed",
+        "role": "performer"
+      },
+      {
+        "band_key": "band-nekultura",
+        "verification": "announced",
+        "role": "performer"
+      },
+      {
+        "band_key": "band-aqva-silentia",
+        "verification": "announced",
+        "role": "performer"
+      }
+    ],
+    "event_status": "completed_confirmed_by_post_event_report",
+    "status": "pending",
+    "lineup_note": "Archiv místa uvádí šest kapel. PUNKGEN report z místa potvrzuje vystoupení Šanov 1, Hasiaci prístroj, HNF a Davové Psychózy. Nekultura a Aqva Silentia jsou zatím doloženy pouze archivním line-upem a zůstávají announced.",
+    "sources": [
+      {
+        "source_key": "source-hnf-punkgen-punk-picnic",
+        "role": "post_event_report",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "HNF_performance",
+          "Sanov_1_performance",
+          "Hasiaci_pristroj_performance",
+          "Davova_Psychoza_performance"
+        ]
+      },
+      {
+        "source_key": "source-hnf-darkzin-kamenite",
+        "role": "venue_event_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "venue_key",
+          "complete_announced_lineup"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_venue_archive",
+    "checked_at": "2026-12-01",
+    "notes": "PUNKGEN report popisuje skutečný průběh akce i vystoupení HNF. Darkzin archiv místa uvádí kompletní šestici účinkujících. Přesné časy vystoupení HNF nejsou uvedeny."
+  }
+]

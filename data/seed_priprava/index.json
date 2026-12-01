@@ -1,11 +1,19 @@
 {
   "bands": {
-    "band-hrdinove-nove-fronty": "band_hrdinove-nove-fronty_cz.json"
+    "band-hrdinove-nove-fronty": "band_hrdinove-nove-fronty_cz.json",
+    "band-davova-psychoza": "band_davova-psychoza_sk.json",
+    "band-sanov-1": "band_sanov-1_cz.json",
+    "band-hasiaci-pristroj": "band_hasiaci-pristroj_sk.json",
+    "band-nekultura": "band_nekultura_sk.json",
+    "band-aqva-silentia": "band_aqva-silentia_cz.json"
   },
   "events": {
-    "event-hnf-premiere-zborna-1985-11-02-jihlava": "event_1985_pr.json"
+    "event-hnf-premiere-zborna-1985-11-02-jihlava": "event_1985_pr.json",
+    "event-punk-picnic-15-vysni-lhoty-2022-08-06": "event_2022_pu.json"
   },
-  "venues": {},
+  "venues": {
+    "venue-kulturni-areal-kamenite-vysni-lhoty": "venue_ku.json"
+  },
   "tours": {},
   "sources": {
     "source-hnf-ct-bigbit": "source_hn.json",
@@ -23,6 +31,17 @@
     "source-hnf-idnes-comeback": "source_hn.json",
     "source-hnf-supraphonline-to-svet": "source_hn.json",
     "source-hnf-czechblade-2022": "source_hn.json",
-    "source-hnf-idnes-zborna-1985": "source_hn.json"
+    "source-hnf-idnes-zborna-1985": "source_hn.json",
+    "source-hnf-punkgen-punk-picnic": "source_hn.json",
+    "source-hnf-darkzin-kamenite": "source_hn.json",
+    "source-hnf-davova-bandzone": "source_hn.json",
+    "source-hnf-davova-czechmusic": "source_hn.json",
+    "source-hnf-sanov-ct": "source_hn.json",
+    "source-hnf-sanov-bandzone": "source_hn.json",
+    "source-hnf-hasiaci-bandzone": "source_hn.json",
+    "source-hnf-hasiaci-projektpunk": "source_hn.json",
+    "source-hnf-nekultura-bandzone": "source_hn.json",
+    "source-hnf-aqva-bandzone": "source_hn.json",
+    "source-hnf-aqva-punkcz": "source_hn.json"
   }
 }

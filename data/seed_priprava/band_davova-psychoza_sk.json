@@ -1,0 +1,42 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-davova-psychoza",
+    "name": "Davová Psychóza",
+    "country": "SK",
+    "city": "Bratislava",
+    "genres": [
+      "punk"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1987,
+    "bandzone_url": "https://bandzone.cz/davovapsychoza",
+    "members": [],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-davova-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      },
+      {
+        "source_key": "source-hnf-davova-czechmusic",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      }
+    ],
+    "notes": "Minimální profil vytvořen kvůli doloženému line-upu PUNK PICNIC 15. Samostatný výzkum koncertní historie a diskografie teprve čeká.",
+    "confidence": "medium",
+    "status": "pending"
+  }
+]

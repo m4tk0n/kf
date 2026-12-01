@@ -1,0 +1,43 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-hasiaci-pristroj",
+    "name": "Hasiaci prístroj",
+    "country": "SK",
+    "city": "Banská Bystrica",
+    "genres": [
+      "punk",
+      "punk rock'n'roll"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1989,
+    "bandzone_url": "https://bandzone.cz/hasiacipristroj",
+    "members": [],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-hasiaci-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      },
+      {
+        "source_key": "source-hnf-hasiaci-projektpunk",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      }
+    ],
+    "notes": "Zdroje se rozcházejí v počátku činnosti (1989–1991); prozatím je použit rok 1989 podle ProjektPunk. Profil vznikl kvůli line-upu PUNK PICNIC 15; samostatný výzkum historie a diskografie teprve čeká.",
+    "confidence": "medium",
+    "status": "pending"
+  }
+]

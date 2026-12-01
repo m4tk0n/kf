@@ -1,0 +1,43 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-sanov-1",
+    "name": "Šanov 1",
+    "country": "CZ",
+    "city": "Teplice",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1987,
+    "bandzone_url": "https://bandzone.cz/sanov1",
+    "members": [],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-sanov-ct",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      },
+      {
+        "source_key": "source-hnf-sanov-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      }
+    ],
+    "notes": "Minimální profil vytvořen kvůli doloženému line-upu PUNK PICNIC 15. Samostatný výzkum koncertní historie a diskografie teprve čeká.",
+    "confidence": "medium",
+    "status": "pending"
+  }
+]
