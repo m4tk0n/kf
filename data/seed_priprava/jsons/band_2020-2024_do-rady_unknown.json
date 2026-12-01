@@ -73,12 +73,20 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-otovicky-punk-la-sahula-otovice-2023-03-04"
+      "event-otovicky-punk-la-sahula-otovice-2023-03-04",
+      "event-rozpor-trenchtown-gangsters-party-trencin-2025-03-15"
     ],
     "sources": [
       {
         "source_key": "source-do-rady-otovicky-punk-2023-broumovsko",
         "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-event-2025-03-15",
+        "role": "event_lineup",
         "supports": [
           "event_ids"
         ]
