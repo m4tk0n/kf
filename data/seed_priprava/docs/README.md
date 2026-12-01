@@ -78,7 +78,7 @@ data/seed_priprava/
 ├── event_zp.json
 ├── venue_ab.json
 ├── venue_zp.json
-├── tour_ab.json
+├── tour.json
 ├── source_ab.json
 └── ...
 ```
@@ -86,7 +86,7 @@ data/seed_priprava/
 - `docs/README.md` je jediná dokumentace uvnitř `data/seed_priprava/`.
 - `index.json` mapuje každé stabilní ID na typ záznamu a relativní cestu k souboru.
 - `status.json` obsahuje stav přípravy, počty, poslední kontrolu integrity a frontu otevřených úkolů. Není kopií katalogových záznamů.
-- Všechny soubory `band_*.json`, `event_*.json`, `venue_*.json`, `tour_*.json` a `source_*.json` leží vedle sebe přímo v tomto adresáři.
+- Všechny soubory `band_*.json`, `event_*.json`, `venue_*.json`, `source_*.json` a jediný společný `tour.json` leží přímo v tomto adresáři.
 - Předpona určuje typ záznamu. Soubory kapel se nově pojmenovávají podle normalizovaného názvu a ISO 3166-1 alpha-2 kódu země; ostatní typy se nadále řídí pravidly níže.
 - Každá entita existuje právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
 - Výzkumné větve se vedou přes stejné katalogové záznamy a úkoly v `status.json`; nesmí vznikat paralelní katalog.
@@ -98,7 +98,7 @@ Místa, turné a zdroje se ukládají podle prvních dvou písmen normalizované
 - **Kapely:** `band_<nazev>_<iso2>.json`, například `band_the-fialky_cz.json` nebo `band_vision-days_cz.json`. Název se zapisuje jako čitelný slug normalizovaného jména: malá písmena, bez diakritiky, mezery a oddělovače se převedou na pomlčky, odstraní se interpunkce. `iso2` je malé ISO 3166-1 alpha-2 `country_code` kapely. Pokud již existuje soubor se stejným normalizovaným názvem i stejným ISO2, další dostane pořadové rozlišení před kódem země: `band_<nazev>-2_<iso2>.json`, dále `-3`, `-4` atd. Pořadí se přiděluje podle již obsazených názvů souborů; existující soubor se nepřepisuje ani neslučuje automaticky. Stejný název kapely v jiné zemi má jiný ISO2 a tedy samostatný soubor.
 - Akce: `event_<YYYY>_<písmena>.json`, například `event_2004_dp.json`, `event_2008_pu.json`.
 - Místa: `venue_<písmena>.json`.
-- Turné: `tour_<písmena>.json`.
+- Turné: všechna turné jsou společně v jediném souboru `tour.json`.
 - Zdroje: `source_<písmena>.json`.
 
 U akcí se rok bere z `date_from` a prefix z prvních dvou znaků normalizovaného `name`. Například „Punk Island vol. 7“ → `punkislandvol7` → `event_2008_pu.json`. Pokud název nemá žádný použitelný znak, použije se stabilní ID; pokud `date_from` není známé, použije se zvláštní pracovní soubor `event_unknown_<písmena>.json` a po zjištění roku se záznam přesune. Akce s rozsahem přes dva kalendářní roky patří podle roku `date_from` pouze do jednoho souboru.
@@ -139,10 +139,10 @@ Ukázka je pouze ilustrativní. Skutečné ID a cesty se zapisují výhradně po
 ### 4.5 Formát záznamů a vazby
 
 - Každý objekt musí mít stabilní `id`.
-- Kapela obsahuje profilové údaje a vazby na eventy/zdroje podle jednotného schématu.
+- Kapela obsahuje profilové údaje, členy, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Diskografie se neukládá do samostatných souborů.
 - Event obsahuje datum nebo rozsah, město, zemi, stav, venue ID, účinkující, časy vystoupení a zdroje, pokud jsou doložené.
 - Venue obsahuje název, město, stát, adresu, GPS, kontakty a zdroje; neověřené hodnoty zůstávají `null`.
-- Tour obsahuje společný doložený název a seznam ID zastávek.
+- Tour obsahuje stabilní `tour_id`, společný `name`, nepovinné `url` a pole `stops` se stabilními ID eventů. Všechna turné jsou v jediném `tour.json`.
 - Source obsahuje URL, typ, datum kontroly, popis toho, co dokládá, a případná omezení.
 - Zpětné vazby (například event IDs u kapely) se udržují konzistentní s primárními vazbami. Po každé dávce se ověří obě strany vztahu.
 - Jeden zdroj může dokládat více záznamů; zdroj se neduplikuje jen kvůli tomu, že je použit u více entit.
