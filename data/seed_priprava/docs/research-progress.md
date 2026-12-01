@@ -1081,6 +1081,12 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Po dávce: **304 kapel, 164 akcí, 124 míst, 396 zdrojů**. Produkční import neproveden.
 
 
+- Do aktuálního seed katalogu znovu zapsán profil `band-iq-60-cz` včetně osmi doložených diskografických položek. Vznik 1981/82 zůstává `formed:null`; u vydání `Punk'n'roll` je zachován rozpor ČT 2001 / Bandzone 2000 / Czech Blade 2020.
+- Založeny historické eventy `event-iq60-letorocky-zilina-1982-12` (prosinec 1982; Krach a Třírychlostní Pepíček), `event-iq60-valna-hromada-praha-1983-02`, `event-iq60-ostrava-radvanice-1983`, `event-iq60-hnojnik-1983` a `event-iq60-tranovice-showcase-unknown-year`.
+- Třanovická dobová reportáž potvrzuje celý line-up v pořadí PbK I, Adolf Morgenstern, Radegast, PBK & Blues, IQ:60, Brachyblast a Druhá směna kovošrotu. Rok a přesný den nejsou uvedeny; nelze potvrdit, zda jde o koncert Třanovice zmíněný ČT v roce 1983.
+- Založeny profily Krach, Třírychlostní Pepíček, Radegast, PBK & Blues, Brachyblast, PbK I, Adolf Morgenstern a Druhá směna kovošrotu. Založena místa VŠD Žilina a Kulturní dům Třanovice pouze na úrovni `event_listing_only`, bez domýšlení adres.
+- Kontrola aktuálního indexu a všech nových JSON: **16 kapel, 12 akcí, 5 míst, 30 zdrojů, 0 turné**; 22 nových objektů načteno, žádné chybné source/band/event/venue vazby. Produkční import neproveden.
+- Další krok: ověřit třanovickou možnou duplicitu, dohledat přesná data a místa koncertů 1987–1988 a projít koncertní archiv Bandzone od comebacku v roce 2015 včetně kompletních line-upů a post-event potvrzení.
 ## Čertůf punk – svitavská punková síť (2026-12-01)
 
 - Založen profil Čertůf punk (Svitavy, 1988, punk). Střílek Records potvrzuje původní sestavu Fifi, Čabas, Blondýn a půjčované bubeníky; v roce 1989 nastoupil Ludwig, později Samba. Fifi odešel v listopadu 2005, Kočka ze Sněžný Slepoty jej nahradil a kapela obnovila činnost v květnu 2006.
