@@ -13,7 +13,7 @@
     ],
     "genre": "punk-rock",
     "genre_id": null,
-    "description": "Plzeňská punková skupina, známá také jako ZNC nebo Znouze.",
+    "description": "Plzeňská punková skupina založená v roce 1986 hudebníky z rozpadlých kapel Zastávka Mileč a Kuličkové ložisko. Známá také jako ZNC nebo Znouze.",
     "website": "https://www.znc.cz/",
     "website_domain": "znc.cz",
     "website_verification_status": "verified",
@@ -38,7 +38,12 @@
       "Znouze"
     ],
     "formed": "1986",
-    "members": [],
+    "members": [
+      "Jaroslav „Caine“ Matějovský (kytara, zpěv; od 1987 bicí)",
+      "Petr „Déma“ Škabrada (kytara, zpěv)",
+      "Oldřich „Golda“ Neumann (baskytara, zpěv)",
+      "Rudolf „Jožžin“ Procházka (bicí, zpěv; do 25.9.1987)"
+    ],
     "classification": "priority_cz_sk_punk",
     "confidence": 0.98,
     "matched_band_id": null,
@@ -63,8 +68,38 @@
           "genres",
           "city"
         ]
+      },
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "formed",
+          "members",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-znc-ct-bigbit-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "formed",
+          "members"
+        ]
+      },
+      {
+        "key": "source-znc-oko-1986-plzensky-denik",
+        "role": "historical_event_report",
+        "supports": [
+          "event_participation"
+        ]
       }
     ],
-    "notes": null
+    "notes": "Založení roku 1986 a první veřejné vystoupení 26.11.1986 v plzeňském VŠ klubu Oko. Zakládající sestava Caine, Déma, Golda a Jožžin. Bowí se připojil v roce 1988; Jožžinova poslední akce s kapelou byla 29.9.1987 podle koncertního archivu, zatímco souhrnná historie uvádí 25.9.1987 – tento rozpor ponechán k ověření. Základní chronologie 1986–1988 je rozpracována v event_zn_86_88.json.",
+    "checked_at": "2026-12-01"
   }
 ]
