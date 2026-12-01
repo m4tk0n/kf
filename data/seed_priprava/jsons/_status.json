@@ -1,12 +1,12 @@
 {
   "updated_at": "2026-12-01",
   "state": "in_progress",
-  "active_root": "band-oi-oi-hubert-machane-cz",
-  "active_task": "HUBERT-MACHANE-2006-2010-EX-TIP-BRANCH",
+  "active_root": "band-telex-cz",
+  "active_task": "TELEX-HISTORY-AND-10-EDGE-NETWORK",
   "max_depth": 10,
-  "current_depth": 10,
-  "last_completed_unit": "Antifest 2002 (40 účinkujících), Barvy léta 2005 (23 účinkujících) a potvrzený koncert Večer legend 18. 9. 2010 v Olomouci (The Frustrators → Hubert Macháně → Ex-Tip). Založeny profily 27 nových účinkujících napříč akcemi 2005/2010, prioritní slovenský profil Ex-Tip a dvě nová venue; všechny eventové vazby jsou indexované.",
-  "next_step": "Dohledat další koncerty Huberta Macháně v letech 2006–2009 a doplnit jejich místa; následně rozvinout Ex-Tip jako samostatný prioritní slovenský punkový kořen do hloubky 10, zejména koncerty Bratislava/ČR 1979–2010 a personální vazby na Zónu A.",
+  "current_depth": 3,
+  "last_completed_unit": "Telex obohacen z původního účinkujícího profilu na prioritní strakonickou punk/hardcore kapelu; doplněny aliasy Novodur a Armavir, diskografie a doložené koncertní vazby 1986–2019. Založeno 18 podpůrných profilů line-upů, 7 eventů, 5 venue a 13 zdrojů. Produkční import neproveden.",
+  "next_step": "Pokračovat v desetih rané větvi Telexu: dohledat koncerty Novoduru/Armaviru/Telexu 1984–1995, přesná místa živých záznamů České Budějovice a Praha 1989, ověřit účast na akcích 2012/2016 a časy setů Obscene Extreme 2019; poté rozvinout personální větev L.D. Totenkopf a další doložené vazby.",
   "production_import": false,
   "active_roots": [
     "band-bon-pari-cz",
@@ -29,7 +29,8 @@
     "band-oi-oi-hubert-machane-cz",
     "band-tri-sestry-cz",
     "band-oi-oi-hooligans-cz",
-    "band-krucipusk-cz"
+    "band-krucipusk-cz",
+    "band-telex-cz"
   ],
-  "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny. Nově zapsán nedatovaný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba; rok a přesná identita venue zůstávají neznámé. Masomlejn (band-masomlejn-cz) byl objeven přes personální vazby Radegastu a přidán mezi aktivní kořeny; vlastní desetih raná větev bude následovat po dokončení Radegastu. ČT Bigbít nově doložil městské koncerty Radegastu v letech 1985 a 1987; M-klub ve Valmezu je evidován jako samostatné historické venue, nikoli jako neověřené místo koncertu."
+  "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny. Nově zapsán nedatovaný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba; rok a přesná identita venue zůstávají neznámé. Masomlejn (band-masomlejn-cz) byl objeven přes personální vazby Radegastu a přidán mezi aktivní kořeny; vlastní desetih raná větev bude následovat po dokončení Radegastu. ČT Bigbít nově doložil městské koncerty Radegastu v letech 1985 a 1987; M-klub ve Valmezu je evidován jako samostatné historické venue, nikoli jako neověřené místo koncertu. Telex (band-telex-cz) byl doplněn jako samostatný prioritní kořen; další průzkum pokračuje do hloubky 10. Jeho starší koncertní historie se teprve dohledává."
 }
