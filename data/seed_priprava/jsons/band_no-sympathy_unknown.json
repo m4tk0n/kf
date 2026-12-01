@@ -8,12 +8,14 @@
     "country_code": null,
     "city": null,
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk-hardcore"
+    ],
+    "genre": "punk-hardcore",
     "genre_id": null,
     "classification": "unclassified",
-    "description": "Kapela No Sympathy, doložená v lineupu Fest for Rock Pigs 2003.",
-    "website_url": null,
+    "description": "Punk-hardcore projekt propojený s Houbou. Profil No Sympathy na Bandzone uvádí oficiální web na doméně houba.info; v komentáři z roku 2020 člen profilu potvrzuje, že zpěv zajišťují Hřebík (Tom77) a Martíček z Houby. Kapela měla koncertní aktivitu doloženou ještě v roce 2018.",
+    "website_url": "https://www.nosympathy.houba.info/",
     "facebook_url": null,
     "bandzone_url": null,
     "instagram_url": null,
@@ -50,11 +52,20 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-no-sympathy-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "genres",
+          "website_url",
+          "description"
+        ]
       }
     ],
     "confidence": "high",
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Minimální profil vytvořen pouze pro doložení účasti na konkrétní akci; další biografické údaje nejsou doplňovány."
+    "notes": "Bandzone profil a komentáře ukazují přímou personální vazbu na Houbu. Samostatnou historii a kompletní sestavu No Sympathy je potřeba dohledat."
   }
 ]
