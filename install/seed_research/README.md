@@ -488,7 +488,7 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `_index_venue.json`: `type: "venue_index"`, pole `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `venue/`.
 - `_counters.json`: číselné čítače `band`, `venue`, `tour` a `event`. Před přidělením ID vždy načti aktuální hodnotu; ID nepřiděluj podle odhadu počtu záznamů.
 - Cesty v indexech jsou relativní ke kořeni `jsons/`. Každé ID se smí v rámci příslušného typu vyskytovat pouze jednou.
-- Zdroje kontroluj v samostatných souborech `source/source_*.json` a ověř jejich klíče/cesty v mapě `sources` souboru `_index.json`.
+- Zdroje kontroluj přímo v samostatných souborech `source/source_*.json`; jejich konkrétní vazby ověřuj přes `sources[]` u příslušných entit. Samostatný index zdrojů se nevytváří.
 - Typové indexy a `_counters.json` jsou pomocné registry katalogu; `_status.json` se aktualizuje po ověření pracovní jednotky.
 
 ### 10.0.2 Centrální typové indexy – autoritativní registry
@@ -498,7 +498,7 @@ Typové indexy jsou centrální registry a jediný autoritativní rozcestník pr
 - `_index_band.json` je **centrální mozek kapel**. Eviduje všechny profily kapel, jejich stabilní `id` a relativní cestu `file`.
 - `_index_venue.json` je **centrální mozek klubů a míst**. Eviduje všechny profily fyzických míst, jejich stabilní `id` a relativní cestu `file`.
 - Každý `_index_event_YYYY.json` je **centrální mozek akcí pro konkrétní kalendářní rok YYYY**. Eviduje akce daného roku; rok v názvu souboru, poli `year` a date záznamu musí souhlasit.
-- Společný `_index.json` je nadřazený společný registr klíčů a cest. Nenahrazuje typové indexy a nenahrazuje kontrolu příslušného ročního event indexu.
+- Společný `_index.json` se nepoužívá. Každý typový index je samostatný autoritativní registr pouze pro svůj typ entity.
 
 Povinný postup při každém zápisu nebo aktualizaci:
 
@@ -549,7 +549,7 @@ Pravidla:
 - Zastávky řaď chronologicky podle dat v event profilech. U neznámých dat zachovej pouze doložené pořadí; nic neodhaduj.
 - Jedno event ID se v rámci stejného turné nesmí opakovat.
 - Turné založ pouze tehdy, když společné turné dokládá kapela nebo pořadatel. Podobné názvy koncertů nebo opakování kapely ve více městech samy o sobě nestačí.
-- `_tour.json` není součástí mapy `tours` v `_index.json` a nezavádí se samostatný typový index turné. Čítač `tour` zůstává autoritativním zdrojem dalších ID.
+- `_tour.json` je samostatný soubor; nezavádí se samostatný typový index turné. Čítač `tour` zůstává autoritativním zdrojem dalších ID.
 - Při každé změně aktualizuj `_tour.json`, `tour_id` v dotčených event profilech a případně `_counters.json` v jedné změnové dávce. Ověř jedinečnost ID turné, existenci všech event ID, nepřítomnost duplicitních zastávek a obousměrnou shodu `tour_id` ↔ `stops`.
 - Neprováděj automatickou migraci existujících turné bez samostatného auditu a kontroly zachování jejich vazeb.
 
@@ -795,7 +795,7 @@ V JSON se navíc ukládají podle dostupnosti: `organizer`, `promoter`, `faceboo
 
 ### Zdroje a důkazní vazby
 
-Každý zdroj se ukládá jako samostatný záznam do `data/seed_priprava/jsons/source/` v souboru `source_*.json`. Záznamy zdrojů jsou evidovány v mapě `sources` společného `jsons/_index.json`; hodnota mapy obsahuje relativní cestu `source/source_*.json`. Entity si současně ponechávají vlastní pole `sources[]` jako seznam důkazních odkazů na konkrétní URL a poznámku, co zdroj dokládá. Samostatný source profil je centrální evidencí zdroje, zatímco `sources[]` u entity vyjadřuje, které zdroje podporují její údaje a vazby. Při budoucím SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek.
+Každý zdroj se ukládá jako samostatný záznam do `data/seed_priprava/jsons/source/` v souboru `source_*.json`. Záznamy zdrojů jsou uloženy v samostatných souborech `jsons/source/source_*.json`; žádný společný index zdrojů se nevytváří. Entity si ponechávají vlastní pole `sources[]` jako seznam důkazních odkazů na konkrétní URL a poznámku, co zdroj dokládá. Samostatný source profil je centrální evidencí zdroje, zatímco `sources[]` u entity vyjadřuje, které zdroje podporují její údaje a vazby. Při budoucím SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek.
 
 ### Povinná úplnost profilů
 
@@ -819,7 +819,7 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Před každým pokračováním výzkumu tento Markdown načti jako první stavový dokument. Starší `data/seed_priprava/docs/research-progress.md` se již nepoužívá jako zdroj aktuálního stavu; je pouze archivem historických poznámek.
 - `data/seed_priprava/research/artist-network/README.md` je podpůrný archiv detailních rešerší, nikoli autoritativní checkpoint. Pokud se jeho stavová hlavička liší od Markdown checkpointu, platí Markdown.
 - Po každé ucelené jednotce aktualizuj `_research-progress.md`: aktivní větev, dosaženou hloubku, provedené zápisy, otevřené rozpory a jediný konkrétní další krok. Neponechávej paralelní aktuální stav v Markdownu.
-- Tento soubor je řídicí checkpoint, nikoli běžný důkazní zdroj; neeviduje se jako položka mapy `sources` v `_index.json`.
+- Tento soubor je řídicí checkpoint, nikoli běžný důkazní zdroj; není součástí žádného typového indexu ani zdrojového profilu.
 
 ## Autoritativní čítače ID – _counters.json
 
