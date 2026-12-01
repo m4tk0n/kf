@@ -1,15 +1,17 @@
 # Artist Network – pracovní checkpoint
 
 Aktualizováno: 2026-12-01  
-Větev: **Vision Days 2026 → archiv koncertů → line-upy, místa a rekurze**  
+Větev: **HNF → historické koncerty 1985–1988 → živý návrat 2022 → návaznosti přes členy**  
 Repozitář: `m4tk0n/kf`, větev `main`
 
-## Aktuální pokračování – Vision Days 2026 (1. 12. 2026)
+## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
-- Poslední uložená jednotka: Világoš fest vol. 3, 15.–16. 8. 2026, Zámecký park Bystřice nad Úhlavou.
-- V katalogu je celý sedmipoložkový program a časy; nově propojeny Žádnej Stres, Fiasko a Bez Šance.
-- Otevřené navazující úlohy: koncertní archivy těchto tří kapel a zbytek koncertního archivu Vision Days 2026.
-- Stav odehrání Világoše zůstává unknown; účasti jsou announced. Žádný produkční import.
+- Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
+- Poslední uložená jednotka: PUNK PICNIC 15, 6. 8. 2022, Kulturní areál Kamenité, Vyšní Lhoty.
+- PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
+- Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Všechny nové entity zůstávají pending.
+- Další kroky: projít historické koncertní prameny HNF 1985–1988, dohledat další živá vystoupení po návratu 2022 a pokračovat přes členy do XIII. století.
+- Žádný produkční import.
 
 
 ## Aktuální stav seedu
@@ -26,11 +28,11 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 
 ## Nedokončená větev a další kroky
 
-1. Projít koncertní archiv Dukly Vozovny od 1. 1. 2026; dohledat její samostatné koncerty, celé line-upy, místa a pořadatele.
-2. Projít koncertní archiv Žádného Stresu od 1. 1. 2026 a navazující festivaly.
-3. Jednoznačně identifikovat MIMO; do té doby nerozšiřovat jeho samostatnou koncertní historii.
-4. Doplnit zbývající účinkující uvedené v oficiálním archivu Volantu (např. Fousatej Hat, Projekt X, Záviš, Baumaxa a další) a ověřit jejich identity.
-5. Ověřit adresy nových venue a potvrzení skutečného odehrání, pokud existují reporty, fotografie nebo archivy kapel.
+1. Projít historické koncertní prameny HNF 1985–1988; prioritně Zborná 1985, Rockfest 1988, Rock bilance 88 a derniéru v Ostravě.
+2. Projít další doložitelné koncerty HNF po návratu v roce 2022 a ověřit, zda následovala další vystoupení.
+3. Ověřit Nekultúru a AQVA SILENTIA na Punk Picnic 15; do té doby ponechat účasti announced.
+4. Ověřit oficiální adresu a GPS Kulturního areálu Kamenité.
+5. Navázat přes členy HNF na XIII. století a jeho relevantní koncertní síť.
 6. Pokračovat rekurzí až do hloubky 10 hran; každou novou akci rozpracovat na celý line-up a každou novou prioritní CZ/SK kapelu zařadit do fronty koncertní historie.
 
 ## Kontrolní pravidla
@@ -298,3 +300,9 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno šest akcí: Frymburské kulturní léto, Prague Open Air, Brod 1995, 69. Žatecké slavnosti/Dočesná, Banícky jarmok a Rock in Olomouc. Uloženo 32 kapelních vazeb a pět nových míst; Banícky jarmok zůstává bez konkrétní venue.
 - Programy, které uvádějí „a další“, jsou označeny jako neúplné. Nové profily performerů bez samostatného ověření zůstávají unclassified.
 - Všechny nové event_status unknown a účasti announced. Další průchod Horkýže Slíže má prověřit BOLKA Fest, Benátskou, Hudbu na vinicích a Pálavské vinobraní a následně přejít na další otevřenou větev. Žádný produkční import.
+
+## Výzkumné počty po dávce HNF (1. 12. 2026)
+
+- 250 kapel, 129 akcí, 113 míst, 314 zdrojů podle aktualizovaného `index.json`.
+- Nové soubory: `band_hr.json`, `event_2022_pu.json`, `source_hr.json`; doplněno `venue_ku.json`.
+- Podrobnosti, zdroje a přesné stavy účastí jsou v `docs/research-progress.md` a `status.json`.
