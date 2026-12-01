@@ -675,3 +675,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno 11 nových kapelních entit s klasifikací `unclassified`; zatím jsou doloženy pouze jako účinkující a jejich původ/žánr zůstává nevyplněn.
 - Venue Zámek Police má adresu Police 1, 675 34 Police a GPS převzaté z profilu místa. Akce probíhala v prostoru zámecké galerie (Galerky), ale není doložena jako samostatná venue.
 - Event_status zůstává `unknown`: datum je minulé, ale nebyl nalezen nezávislý report/fotografie potvrzující skutečné konání. Založena samostatná ověřovací úloha.
+
+
+## Rock for JK Manětín 2026 – ověřený event (1. 12. 2026)
+
+- Založen event `event-rock-for-jk-manetin-2026-06-20-manetin`, 20. 6. 2026, s osmi kapelami a časy podle detailu Bandzone.
+- Line-up: Artur 13:00, E!E 14:30, Status Praesents 16:00, Totální nasazení 17:30, Vision Days 19:00, Alkehol 20:30, Protheus 22:00, SPS 23:30.
+- Následný report QAP z 21. 6. 2026 potvrzuje skutečné vystoupení všech osmi kapel a obsahuje 95 fotografií.
+- Venue je vedeno jako `Areál u Kulturního domu Manětín`, protože report popisuje open-air prostor u KD; adresa a GPS nejsou ověřeny.
+- Přidány čtyři kapelní profily: Artur (Manětín, hard rock, 1992), Status Praesents (Praha, metal-hardcore), Alkehol (český beer-rock; město/rok neznámé) a Protheus (kapela Jana Macků, aktivní od 2022). Všechny mají status pending.
+- Založeny samostatné úlohy pro dohledání dalších relevantních koncertů nově objevených kapel.
