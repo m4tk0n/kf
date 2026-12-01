@@ -1,17 +1,20 @@
 {
   "updated_at": "2026-12-01",
   "state": "in_progress",
-  "active_root": "band-bon-pari-cz",
-  "active_task": "OLDER-CZ-PUNK-ROOTS",
+  "active_root": "band-iq-60-cz",
+  "active_task": "IQ60-HISTORICAL-CONCERT-NETWORK",
   "max_depth": 10,
-  "current_depth": 3,
-  "last_completed_unit": "Bon Pari: doplněna doložená inspirační vazba na Znouzectnost podle ČT Bigbít; založen profil Znouzectnosti jako nové prioritní větve; z archivu Plzeňská hudba zapsán společný koncert Bon Pari + Znouzectnost 26.12.2014 v Divadle pod lampou (20:30), účasti announced/event unknown; založeno venue s oficiální adresou Havířská 11. Beat Salon 1983: druhé místo Společenství Bédy Foltýna za Mopedem nezávisle podpořeno rozhovorem, přesný termín a místo stále neznámé.",
-  "next_step": "Dohledat primární archiv Beat Salonu 1983 (přesné datum, místo, úplný program); samostatně rozšířit koncertní historii Znouzectnosti od jejího vzniku 1986; poté pokračovat přes další doložené vazby Bon Pari na příbramské a plzeňské kapely a místa.",
+  "current_depth": 2,
+  "last_completed_unit": "IQ:60: do aktuálního seed katalogu znovu zapsán profil včetně osmi diskografických položek; založeny eventy Létorocky 1982, Valná hromada 1983, Ostrava-Radvanice 1983, Hnojník 1983 a třanovická přehlídka s neznámým rokem. Zapsán celý doložený třanovický line-up, osm dalších profilů účinkujících a dvě event_listing_only místa.",
+  "next_step": "Ověřit, zda třanovická přehlídka z Voknovin odpovídá koncertu IQ:60 v Třanovicích z roku 1983; dohledat přesná data a místa koncertů 1987–1988; zpracovat koncertní archiv Bandzone od comebacku v roce 2015 včetně kompletních line-upů, míst a post-event potvrzení.",
   "production_import": false,
   "active_roots": [
     "band-bon-pari-cz",
     "band-hrdinove-nove-fronty-cz",
-    "band-soukromey-pozemek-cz"
+    "band-soukromey-pozemek-cz",
+    "band-iq-60-cz",
+    "band-radegast-cz",
+    "band-brachyblast-cz"
   ],
   "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán."
 }
