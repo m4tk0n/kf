@@ -1023,3 +1023,17 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Žádné venue nebylo založeno bez doložené fyzické identity. Všechny nové entity zůstávají pending. Produkční import neproveden.
 
 Aktuální počty po dávce: **279 kapel, 147 akcí, 120 míst, 363 zdrojů**.
+
+
+## Znouzectnost – koncertní síť do hloubky 3 (1. 12. 2026)
+
+- Aktualizován existující profil **Znouzectnost / ZNC**: Plzeň, založení 1986, zakládající sestava Caine, Déma, Golda a Jožžin; doplněny zdroje ČT Bigbít, oficiální archiv kapely a Plzeňský deník.
+- Přidána doložená koncertní chronologie: první veřejné vystoupení v plzeňském VŠ klubu OKO 26.11.1986 (OPM, Tančírna, PVC); I. Hodokvas v Božkově 5.9.1987 (Bradavice); Božkov 29.9.1987 (OPM); klub OKO 18.11.1987 a Koterov 21.11.1987 (Minstrel, OPM, Ložisko); Dasnice 20.2.1988 (Luncheonbeat, Beatové družstvo, Ložisko); Opatov 11.6.1988 (Helmutova stříkačka, OPM, F.A.S., Do řady!, Masomlejn); Dýšina 18.6.1988; Sokolka u Plas 16.7.1988; Karlovy Vary M-klub 7.10.1988; městské kolo Rockfestu v KD Šeříkovka 23.10.1988; živé nahrávání Happy Xmas v Sboru Karla Farského 17.12.1988.
+- Přesná data a účasti vycházejí primárně z oficiální koncertní chronologie ZNC; Karlovy Vary jsou potvrzeny také oficiálním videem. U prvního Oka je nezávislé potvrzení Plzeňským deníkem; Opatov podporuje také katalog živé nahrávky F.A.S.
+- Třetí hrana s návazností na již existující síť: **Znouzectnost → Opatov 11.6.1988 → Masomlejn → Rockový kolotoč 11.4.1987** (Mladá Garda, Bratislava; existující event z HNF/Zóny A větve).
+- Založeny minimální profily OPM, Tančírna, PVC, Bradavice, Minstrel, Kuličkové ložisko, Luncheonbeat, Beatové družstvo, Gigantická pauza, Helmutova stříkačka, F.A.S., Do řady!, Po čtyřech, Velký žert a Ložisko. U Ložiska není zatím prokázána totožnost s Kuličkovým ložiskem; všechny profily zůstávají unclassified, pokud původ/žánr není doložen.
+- Založena místa VŠ klub OKO (bez neověřené úplné adresy), KD Šeříkovka (Šeříková 2428/13) a Sbor Karla Farského (Husova 1). U dalších akcí jsou venue ponechána neurčená, pokud archiv uvádí pouze město, hospodu nebo obecný popis.
+- Otevřené úlohy: ověřit úplný line-up Opatova a prvního Oka; pokračovat zbývajícími koncerty 1988; prověřit rozpor posledního koncertu Jožžina (stručná historie uvádí 25.9.1987, chronologie 29.9.1987).
+- Produkční import neproveden.
+
+Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
