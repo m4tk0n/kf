@@ -430,7 +430,7 @@
     },
     "band-jaksi-taksi-unknown": {
       "type": "band",
-      "file": "band_jaksi-taksi_unknown.json"
+      "file": "band_prawda_lineups_unknown.json"
     },
     "band-we-me-no-unknown": {
       "type": "band",
@@ -670,7 +670,7 @@
     },
     "band-sanov-1-unknown": {
       "type": "band",
-      "file": "band_sa_unknown.json"
+      "file": "band_prawda_lineups_unknown.json"
     },
     "band-modre-tanky-unknown": {
       "type": "band",
@@ -929,6 +929,18 @@
       "file": "band_prawda_lineups_unknown.json"
     },
     "band-malomocnost-prazdnoty-unknown": {
+      "type": "band",
+      "file": "band_prawda_lineups_unknown.json"
+    },
+    "band-cizsmaskandur-unknown": {
+      "type": "band",
+      "file": "band_prawda_lineups_unknown.json"
+    },
+    "band-cancelled-unknown": {
+      "type": "band",
+      "file": "band_prawda_lineups_unknown.json"
+    },
+    "band-plus-minus-unknown": {
       "type": "band",
       "file": "band_prawda_lineups_unknown.json"
     }
@@ -1397,6 +1409,10 @@
     "event-prawda-barrak-music-hrad-ostrava-2021-07-03": {
       "type": "event",
       "file": "event_2021_pr.json"
+    },
+    "event-prawda-rock-na-valniku-slany-2002-08-31": {
+      "type": "event",
+      "file": "event_2002_pr.json"
     }
   },
   "venues": {
@@ -2175,6 +2191,10 @@
     "source-plzen-klub-c-press-1998": {
       "type": "source",
       "file": "source_do.json"
+    },
+    "source-prawda-rock-valnik-2002": {
+      "type": "source",
+      "file": "source_prawda.json"
     }
   }
 }
