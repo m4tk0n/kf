@@ -43,7 +43,8 @@
       "Vidím to nadějně! (2026)"
     ],
     "event_ids": [
-      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
+      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+      "event-punkeden-zofin-1989-10-06"
     ],
     "sources": [
       {
@@ -94,6 +95,34 @@
         "supports": [
           "discography",
           "genre"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nasrot-history",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nm-study",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
