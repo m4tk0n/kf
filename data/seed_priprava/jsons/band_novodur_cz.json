@@ -1,0 +1,99 @@
+{
+  "type": "band",
+  "key": "band-novodur-cz",
+  "name": "Novodur",
+  "name_normalized": "novodur",
+  "country": "Czechia",
+  "country_code": "CZ",
+  "city": "Strakonice",
+  "city_id": null,
+  "genres": [
+    "punk rock"
+  ],
+  "genre": "punk rock",
+  "genre_id": null,
+  "classification": "priority_cz_sk_punk",
+  "description": "Strakonická punkrocková kapela působící přibližně v letech 1984–1986. Podle rozhovoru se zpěvákem Karlem Boušou vznikla kolem roku 1984; Bouša uvádí zákaz činnosti v roce 1985, zatímco akademická práce dokládá vystoupení Novoduru ve Volenicích v roce 1986 a jeho následný zákaz. Po této etapě skupina pokračovala pod názvem Armavir a o několik měsíců později jako Telex. Časová posloupnost zákazu a přejmenování se v pramenech rozchází. Navazující kapela pod novým názvem: Telex (band-telex-cz).",
+  "website_url": null,
+  "facebook_url": null,
+  "bandzone_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "phone": null,
+  "email": null,
+  "logo_url": null,
+  "aliases": [],
+  "formed": 1984,
+  "members": [
+    "Karel Bouša – zpěv",
+    "Martin Horský – baskytara",
+    "Miloš Vondráček – bicí",
+    "Jiří Král – kytara",
+    "Pavel Ouředník – kytara"
+  ],
+  "discography": [],
+  "event_ids": [
+    "event-novodur-volenice-1986-03-15-cancelled"
+  ],
+  "successor_band_key": "band-telex-cz",
+  "sources": [
+    {
+      "source_key": "source-telex-punkcz-interview",
+      "role": "firsthand_interview",
+      "supports": [
+        "name",
+        "formed",
+        "members",
+        "description",
+        "successor_band_key"
+      ]
+    },
+    {
+      "source_key": "source-telex-czechmusic-profile",
+      "role": "historical_profile",
+      "supports": [
+        "name",
+        "formed",
+        "city",
+        "genre",
+        "description",
+        "successor_band_key"
+      ]
+    },
+    {
+      "source_key": "source-novodur-ujep-thesis",
+      "role": "academic_historical_study",
+      "supports": [
+        "name",
+        "city",
+        "formed",
+        "description",
+        "event_ids",
+        "successor_band_key"
+      ]
+    },
+    {
+      "source_key": "source-novodur-oef-history",
+      "role": "historical_band_profile",
+      "supports": [
+        "name",
+        "description",
+        "successor_band_key"
+      ]
+    },
+    {
+      "source_key": "source-telex-volenice-1986-listy",
+      "role": "historical_event_source",
+      "supports": [
+        "name",
+        "event_ids"
+      ]
+    }
+  ],
+  "confidence": null,
+  "status": "pending",
+  "matched_band_id": null,
+  "notes": "Časové údaje se rozcházejí. Karel Bouša v rozhovoru uvádí vznik kolem roku 1984 a zákaz Novoduru v roce 1985; diplomová práce Radka Rákose uvádí zásah při vystoupení Novoduru ve Volenicích v roce 1986 a následný zákaz, návrat jako Armavir přibližně v roce 1987. Obscene Extreme uvádí Armavir již v roce 1986 a přejmenování na Telex o několik měsíců později. CzechMusic uvádí přejmenování na Telex v roce 1986. Záznam proto uvádí přibližné období 1984–1986 a nepřiřazuje přesné datum změny názvu."
+}
