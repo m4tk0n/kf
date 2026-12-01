@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-divadlo-pod-lampou-plzen",
+    "name": "Divadlo pod lampou",
+    "name_normalized": "divadlo pod lampou",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": "Havířská 11, Plzeň, Czechia",
+    "postal_code": "301 00",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://podlampou.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Plzni; podle oficiální historie vznikl v roce 1990.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": 1990,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_identity_and_address",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-divadlo-pod-lampou-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "opened_year",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Oficiální adresa na webu klubu: Havířská 11, Plzeň."
+  }
+]
