@@ -932,11 +932,12 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-soya-fest-2026-darkzin",
+        "key": "source-soyahaus-darkzin",
         "role": "event_listing",
         "supports": [
           "venue",
-          "city"
+          "city",
+          "event_archive"
         ]
       },
       {
