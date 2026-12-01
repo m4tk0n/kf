@@ -1,0 +1,58 @@
+[
+  {
+    "type": "band",
+    "key": "band-angelic-upstarts-gb",
+    "name": "Angelic Upstarts",
+    "name_normalized": "angelic upstarts",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Britská punková skupina uvedená jako účinkující před Hubertem Macháně na Antifestu 2002 ve Svojšicích.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-hubert-machane-antifest-svojsice-2002-08-02"
+    ],
+    "sources": [
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "historical_event_lineup",
+        "supports": [
+          "name",
+          "country",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2002-plexis",
+        "role": "historical_event_lineup",
+        "supports": [
+          "name",
+          "country",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Podrobnější biografické údaje a domovské město nebyly v použitých pramenech ověřeny."
+  }
+]
