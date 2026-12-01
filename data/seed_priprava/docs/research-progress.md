@@ -866,3 +866,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Z detailů Darkzin převzaty pouze jmenovitě uvedené kapely; stránky u line-upu končí „a další“, proto nejsou sestavy označeny jako kompletní. Časy začátku akce jsou 14:00 podle jednotlivých detailů.
 - Přidáno 13 nových míst (Dolní oblast Vítkovice již v seedu byla) a tři minimální profily Traktor, Dymytry a Koblížci!, zatím unclassified do ověření jejich profilů.
 - Všech 14 event_status unknown a účasti announced; bez post-event reportů nelze potvrdit odehrání ani kompletní line-up. Žádný produkční import.
+
+
+## Horkýže Slíže – další festivaly červenec až září 2026 (1. 12. 2026)
+
+- Přidáno 4. Frymburské kulturní léto (25.7., Horkýže Slíže + Morčata na útěku), Prague Open Air (28.7., samostatný koncert Horkýže Slíže), Brod 1995 (22.8., deset jmenovitých interpretů), 69. Žatecké slavnosti/Dočesná (4.–5.9., šest jmen), Banícky jarmok (4.–6.9., osm jmen) a Rock in Olomouc (12.9., pět jmen).
+- Přidáno pět míst: Pláž Frymburk, Výstaviště Praha Holešovice, Areál Kutilka, Letní kino Žatec a Korunní pevnůstka Olomouc. U Baníckého jarmoku zůstává venue null, protože detail neuvádí konkrétní prostor.
+- U vícedenních festivalů jsou uloženi pouze jmenovitě uvedení interpreti; u Brod 1995, Dočesné, Baníckého jarmoku a Rock in Olomouc zdroj naznačuje další účinkující, takže sestavy nejsou úplné.
+- Všech šest event_status unknown, účasti announced; bez post-event důkazů nelze tvrdit, že se všechny sety odehrály. Žádný produkční import.
