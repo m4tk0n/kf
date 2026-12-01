@@ -1,0 +1,84 @@
+[
+  {
+    "type": "band",
+    "key": "band-kreator-de",
+    "name": "Kreator",
+    "name_normalized": "kreator",
+    "country": "Germany",
+    "country_code": "DE",
+    "city": "Essen",
+    "city_id": null,
+    "genres": [
+      "thrash metal"
+    ],
+    "genre": "thrash metal",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Německá thrashmetalová skupina z Essenu. Pod názvem Kreator vznikla v roce 1984; její předchůdci Tyrant a Tormentor působili od roku 1982. V roce 1993 absolvovala turné „1st part of the 1993 Tour“ s Krucipüskem jako speciálním hostem.",
+    "website_url": "https://kreator-terrorzone.de/",
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "Tyrant",
+      "Tormentor"
+    ],
+    "formed": 1984,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-kreator-krucipusk-liberec-1993-05-19",
+      "event-kreator-krucipusk-chomutov-1993-05-20",
+      "event-kreator-krucipusk-kladno-1993-05-21",
+      "event-kreator-krucipusk-decin-1993-05-22",
+      "event-kreator-krucipusk-zlin-1993-06-05",
+      "event-kreator-krucipusk-cheb-1993-06-09",
+      "event-kreator-krucipusk-plzen-1993-06-10",
+      "event-kreator-krucipusk-mirotice-1993-06-11",
+      "event-kreator-krucipusk-pisek-1993-06-12",
+      "event-kreator-krucipusk-ceske-budejovice-1993-06-14",
+      "event-kreator-krucipusk-brno-1993-06-15",
+      "event-kreator-krucipusk-bratislava-1993-06-16",
+      "event-kreator-krucipusk-pardubice-1993-06-22",
+      "event-kreator-krucipusk-nova-paka-1993-06-24",
+      "event-kreator-krucipusk-ceska-lipa-1993-07-09",
+      "event-kreator-krucipusk-litomerice-1993-07-10",
+      "event-kreator-krucipusk-pelhrimov-1993-07-13",
+      "event-kreator-krucipusk-moravske-budejovice-1993-07-14",
+      "event-kreator-krucipusk-jihlava-1993-07-15",
+      "event-kreator-krucipusk-ceske-budejovice-1993-07-16",
+      "event-kreator-krucipusk-plzen-1993-07-17",
+      "event-kreator-krucipusk-hradec-kralove-1993-08-16"
+    ],
+    "sources": [
+      {
+        "source_key": "source-kreator-munzinger-profile",
+        "role": "music_reference_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre"
+        ]
+      },
+      {
+        "source_key": "source-metalbreath-kreator-krucipusk-tour-1993",
+        "role": "contemporary_tour_flyer",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Kreator je podpůrná zahraniční kapela; profil je v seedu kvůli účasti na turné s prioritní CZ kapelou Krucipüsk."
+  }
+]
