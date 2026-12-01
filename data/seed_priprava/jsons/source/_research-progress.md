@@ -5,10 +5,10 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** PUNKROCK ON THE ROAD – TOUR 2026
+- **Dokončená pracovní jednotka:** PUNKROCK ON THE ROAD – TOUR 2026 – první rozšíření hran do dalších akcí
 - **Klíč turné:** `tour-punkrock-on-the-road-2026`
 - **ID turné:** `00001`
-- **Stav:** vytvořeno, zapsáno a ověřeno; typové indexy mají jedinečná ID a všech 11 zastávek má správné `tour_id`, `venue_id` a vazby na kapely
+- **Stav:** původní turné zůstává ověřeno; doplněna navazující síť pěti zastávek DERATIZAČNÍ ZOO TOUR 2026 a samostatná akce MACHI 50
 - **Rozsah:** 11 samostatných zastávek od 14. 2. do 17. 4. 2026
 - **Hlavní kapely:** The Fialky, Totální nasazení, Nežfaleš
 - **Další doložení účinkující:** Deratizéři, Dilemma In Cinema, Beautiful Bastards; Peshata pouze na plzeňské zastávce
@@ -82,17 +82,17 @@ Každý nový event, band a venue má vlastní `sources[]` s URL a vysvětlením
 Po dokončení této jednotky:
 
 - Kapely: 8 profilů, poslední ID `00008`
-- Místa: 12 profilů, poslední ID `00012`
-- Akce 2026: 12 profilů, poslední ID `00012`
-- Turné: 1 položka, poslední ID `00001`
+- Místa: 18 profilů, poslední ID `00018`
+- Akce 2026: 18 profilů, poslední ID `00018`
+- Turné: 2 položky, poslední ID `00002`
 
 Autoritativní čítače v `jsons/_counters.json`:
 ```json
 {
   "band": 8,
-  "venue": 12,
-  "tour": 1,
-  "event": 12
+  "venue": 18,
+  "tour": 2,
+  "event": 18
 }
 ```
 
@@ -113,7 +113,7 @@ Používají se pouze oddělené typové indexy:
 
 ## Další konkrétní krok
 
-Diskografický audit kapel 00002–00008 byl dokončen a zapsán níže. Další výzkum pokračuje v aktivní větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
+Pokračovat v rozšiřování hran z nových akcí a účastníků: z MACHI 50 prověřit další koncertní vazby Nežfaleš a Totálního nasazení a z míst ověřit další relevantní akce. DERATIZAČNÍ ZOO TOUR 2026 je zpracováno jako pět doložených zastávek; z těchto eventů se dále nepokračuje nad třetí hranou. Každá nově nalezená prioritní kapela případně dostane samostatnou výchozí větev s limitem tří hran.
 
 ## Pravidla pokračování
 
@@ -160,3 +160,31 @@ Nový source profil: `jsons/source/source_discography_audit.json` (10 záznamů)
 Metodika `install/seed_research/README.md`, část 10.6, nyní výslovně vyžaduje kontrolu kompletní oficiální diskografie, dalších katalogů, reedicí, singlů, dem, live nahrávek a kontrolu úplnosti před uzavřením profilu. Existující diskografie se nesmí považovat za úplnou jen proto, že už obsahuje položky.
 
 Všechny změny zůstávají pouze v `data/seed_priprava/`; produkční import neproběhl.
+
+
+## Rozšíření hran od PUNKROCK ON THE ROAD – TOUR 2026 (2. 12. 2026)
+
+### Nově založené turné a akce
+
+- Z původních účastníků Deratizéři, Peshata a Dilemma In Cinema byla doložena další samostatná koncertní větev **DERATIZAČNÍ ZOO TOUR 2026**.
+- Nové turné má ID `00002` a je uloženo ve stejném `_tour.json`; pět chronologických zastávek tvoří event ID `00013`–`00017`.
+- Zastávky: 9. 10. Plzeň – Divadlo pod lampou; 10. 10. Praha – Vagon Music Pub & Club; 17. 10. České Budějovice – mcFABRIKA; 23. 10. Liberec – Bunkr Music Club; 24. 10. Brno – Metro Music Bar.
+- Všech pět eventů má `tour_id: "00002"`, tři účinkující (Dilemma In Cinema, Deratizéři, Peshata) a doložené vazby na konkrétní místa. U Plzně a Brna jsou zapsány přesné časy setů; jinde časy zůstávají nevyplněné, protože nebyly ověřeny.
+- Samostatně byl založen event **MACHI 50** (ID `00018`) dne 16. 10. 2026 v Kulturním domě Bezno. Line-up: Totální nasazení, Nežfaleš, Deratizéři a Dilemma In Cinema.
+
+### Nová místa
+
+- `00013` Divadlo pod lampou, Plzeň
+- `00014` Vagon Music Pub & Club, Praha
+- `00015` mcFABRIKA, České Budějovice
+- `00016` Bunkr Music Club, Liberec
+- `00017` Metro Music Bar, Brno
+- `00018` Kulturní dům Bezno
+
+### Zdroje a kontrola
+
+- Nový source profil: `jsons/source/source_tour_edges_2026.json`; obsahuje 17 záznamů událostí a míst s vazbami na eventy, venues, kapely a turné.
+- Aktualizovány `_tour.json`, `_index_event_2026.json`, `_index_venue.json`, `_counters.json` a tento checkpoint.
+- Hloubka větve Deratizéři → zastávka DERATIZAČNÍ ZOO TOUR → další zastávky stejného turné je nejvýše 3 hrany. Dál se z těchto zastávek nepokračuje bez založení samostatné větve od nové prioritní kapely.
+- MACHI 50 je propojeno s již existujícími profily čtyř kapel; jeho další vazby jsou otevřenou větví.
+- Kontrola před zápisem: původní eventy 00001–00012, původní venue 00001–00012 a kapely 00001–00008 zachovány; nová ID navazují na čítače. Produkční import neproveden.
