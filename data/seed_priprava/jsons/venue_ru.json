@@ -1,0 +1,44 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-hospoda-ruzovy-paloucek-liberec",
+    "name": "Hospoda Růžový palouček",
+    "name_normalized": "hospoda ruzovy paloucek",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Liberec",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historická liberecká hospoda, ve které Hubert Macháně odehráli poslední koncert v červnu 1992. Přesná adresa a současná identita podniku nejsou doloženy.",
+    "operator": null,
+    "venue_type": "pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_event_listing",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Venue je ponecháno bez adresy; není doloženo, zda jde o současný podnik stejného jména."
+  }
+]
