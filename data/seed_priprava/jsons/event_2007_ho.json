@@ -1574,8 +1574,8 @@
     "time_start": null,
     "time_end": null,
     "city": "Prešov",
-    "country": "Czechia",
-    "country_code": "CZ",
+    "country": "Slovakia",
+    "country_code": "SK",
     "venue_key": null,
     "address": null,
     "postal_code": null,
@@ -1614,7 +1614,7 @@
       {
         "band_key": "band-houba-cz",
         "role": "performer",
-        "sort_order": 3,
+        "sort_order": 2,
         "day": null,
         "time_play": null,
         "time_start": null,
@@ -1638,6 +1638,13 @@
           "bands",
           "description"
         ]
+      },
+      {
+        "source_key": "source-houba-official-archive-september-2007",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "bands"
+        ]
       }
     ],
     "notes": "Nezhoda a ZoPsaH jsou pouze uvedeny v oficiálním koncertním archivu; nejsou potvrzeny v reportu jako odehrané."
@@ -1654,8 +1661,8 @@
     "time_start": null,
     "time_end": null,
     "city": "Žilina",
-    "country": "Czechia",
-    "country_code": "CZ",
+    "country": "Slovakia",
+    "country_code": "SK",
     "venue_key": null,
     "address": null,
     "postal_code": null,
