@@ -685,3 +685,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Venue je vedeno jako `Areál u Kulturního domu Manětín`, protože report popisuje open-air prostor u KD; adresa a GPS nejsou ověřeny.
 - Přidány čtyři kapelní profily: Artur (Manětín, hard rock, 1992), Status Praesents (Praha, metal-hardcore), Alkehol (český beer-rock; město/rok neznámé) a Protheus (kapela Jana Macků, aktivní od 2022). Všechny mají status pending.
 - Založeny samostatné úlohy pro dohledání dalších relevantních koncertů nově objevených kapel.
+
+
+## Motákfest 2026 – ověřený event (1. 12. 2026)
+
+- Založen event `event-motakfest-2026-06-12-trebetice`, 12.–13. 6. 2026, event_status `held`, s kompletním oficiálním programem 17 kapel.
+- Pátek 12. 6.: Laters 17:00, Warning Vision 18:30, Zputnik 20:00, Rasmane 21:30, Vítkovo kvarteto 23:00. Sobota 13. 6.: Kohout plaší smrt 12:00, Byt číslo 4 12:45, The Fialky 13:40, Černá 14:40, Poletíme? 15:40, Vision Days 16:50, Panoptiko 17:50, Lautr 19:00, Krucipüsk 20:00, Tři sestry 21:50, Morčata na útěku 23:45, Hairy Groupies 00:45 (již 14. 6.).
+- Oficiální program pořadatele obsahuje u soboty chybný údaj 12.6.; sobota je správně 13.6. podle termínu 12.–13.6. a obecní fotogalerie.
+- Oficiální zpráva pořadatele z 16.6. děkuje návštěvníkům a potvrzuje konání festivalu. Individuální odehrání kapel není tímto potvrzeno, proto participation_status zůstává `announced`.
+- Přidáno venue `Sportovní areál Třebětice u Dačic`; GPS je převzata z oficiálního webu Motákfestu.
+- Přidáno 14 nových kapelních entit. Ověřené profily doplněny pro Warning Vision, Zputnik, Vítkovo kvarteto, Kohout plaší smrt a Byt číslo 4; ostatní zůstávají unclassified do ověření.
