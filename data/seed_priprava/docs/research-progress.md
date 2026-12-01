@@ -716,3 +716,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Změněné soubory: `band_vl.json`, `event_2026_vl.json`, `venue_vl.json`, `source_vl.json`, `band_vi.json`, `band_ee.json`, `band_mf.json`, `band_kt.json`, `index.json`, `status.json`, `docs/research-progress.md`, `research/artist-network/README.md`.
 - Zdroje: https://www.jsmezplzne.cz/eventdetail.aspx?id=215872 ; https://vikendo.cz/events/vilagos-fest-vol-3-2026 ; https://goout.net/cs/vilagos-vol-3/szdmkfy/ ; https://www.zamekbystricenaduhlavou.cz/navsteva/ ; https://bandzone.cz/zadnejstres ; https://www.punk.cz/index.asp?menu=602&record=5536 ; https://kapelafiasko.cz/ ; https://bandzone.cz/fiaskorock ; https://www.bezsance.com/ .
 - Další krok: prohledat archivy Žádnej Stres, Fiasko a Bez Šance; pokračovat zbytkem archivu Vision Days 2026.
+
+
+## Totáči & Vision Days – Melodka na Střeláku (2026-12-01)
+
+- Přidán event `event-totalaci-vision-days-2026-07-30-brno`, 30. 7. 2026, open-air před Melodkou na Střeláku. Bandzone uvádí 18:00–22:00, Totální nasazení 19:00–20:15 a Vision Days 20:45–22:00.
+- Založeno samostatné venue `Melodka na Střeláku – venkovní scéna`; aktuální adresu Pisárecká 525/7a, 603 00 Brno ověřuje oficiální web klubu. Venkovní prostor je odlišen od vnitřního klubu. GPS konkrétní scény není doložena.
+- Darkzin uvádí starší adresu Pisárecká 270/9; tato varianta nebyla použita, protože oficiální aktuální kontakt klubu uvádí 525/7a.
+- Bez nezávislého reportu zůstává `event_status` unknown a obě účasti announced.
+- Zdroje: https://bandzone.cz/koncert/562181-2026-07-30-totaci-melodka ; https://collaborate.darkzin.cz/archiv-probehlych-akci/totalni-nasazeni-vision-days-brno-2026/ ; https://melodka.cz/kontakt/ ; https://www.melodka.cz/aktualita/16-11-2025-melodka-zije-zije-zije .
