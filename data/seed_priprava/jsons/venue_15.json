@@ -46,8 +46,25 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-punkcz",
+        "role": "event_announcement",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-report-svornost",
+        "role": "post_event_report",
+        "supports": [
+          "event_ids"
+        ]
       }
     ],
-    "notes": "Současná adresa Komenského 31 je doložena pro prostory po přestěhování v roce 2009; první umístění v Tereziánské zbrojnici je samostatná historická lokace, zatím bez přesné adresy."
+    "notes": "Současná adresa Komenského 31 je doložena pro prostory po přestěhování v roce 2009; první umístění v Tereziánské zbrojnici je samostatná historická lokace, zatím bez přesné adresy.",
+    "event_ids": [
+      "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18"
+    ]
   }
 ]
