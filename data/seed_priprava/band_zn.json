@@ -1,0 +1,70 @@
+[
+  {
+    "type": "band",
+    "key": "band-znouzectnost",
+    "name": "Znouzectnost",
+    "name_normalized": "znouzectnost",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": "Plzeňská punková skupina, známá také jako ZNC nebo Znouze.",
+    "website": "https://www.znc.cz/",
+    "website_domain": "znc.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "ZNC",
+      "Znouze"
+    ],
+    "formed": "1986",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-znouzectnost-official-history",
+        "role": "official_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "formed",
+          "website"
+        ]
+      },
+      {
+        "key": "source-punk-fest-hnacov-report",
+        "role": "event_report",
+        "supports": [
+          "event_participation",
+          "genres",
+          "city"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]
