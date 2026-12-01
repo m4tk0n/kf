@@ -1,0 +1,88 @@
+[
+  {
+    "type": "event",
+    "key": "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20",
+    "name": "Houba + Jet8 – Prostor I4I5",
+    "name_normalized": "houba jet8 prostor i4i5",
+    "event_type": "concert",
+    "date_from": "2027-03-20",
+    "date_to": "2027-03-20",
+    "year": 2027,
+    "time_start": null,
+    "time_end": null,
+    "city": "Strakonice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-prostor-i4i5-strakonice",
+    "address": "Na Ostrově 1415",
+    "postal_code": "386 01",
+    "description": "Přesunutý koncert Houby a Jet8 v Prostoru I4I5. Oficiální stránka Houby potvrzuje nový termín 20. 3. 2027 a účast Jet8; čas začátku zatím není uveden.",
+    "website_url": "https://www.houba.info/koncerty/20261107-strakonice-komunitko-1415/",
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": "Ostrov 1415 z.s.",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-jet8-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      }
+    ],
+    "event_status": "scheduled",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_band_announcement_and_event_listing",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-rescheduled-strakonice-2027",
+        "role": "official_postponement_notice",
+        "supports": [
+          "date_from",
+          "event_status",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-houba-strakonice-2027-official-event",
+        "role": "official_band_event_listing",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-prostor-i4i5-official",
+        "role": "official_venue_website",
+        "supports": [
+          "venue_key",
+          "address"
+        ]
+      }
+    ],
+    "notes": "Samostatný event pro nový termín přesunutý z 21. 11. 2026. Houba je hlavní pořadatel/účinkující; oficiální stránka uvádí Jet8. Přesný čas zatím nebyl zveřejněn."
+  }
+]
