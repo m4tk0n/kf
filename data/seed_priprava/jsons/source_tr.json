@@ -105,5 +105,52 @@
         "evidence": "ČT uvádí dvě vystoupení skupiny v Praze v roce 1983."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-triryrychlostni-pepicek-magazin-uni",
+    "url": "https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/",
+    "url_hash": null,
+    "domain": "magazinuni.cz",
+    "title": "Valné hromady a jejich pražské obdoby 1981–1983 – magazín Uni",
+    "source_type": "oral_history_and_scene_essay",
+    "published_at": "2017-07",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Petr Randula vzpomíná na tři pražské koncerty Třírychlostního Pepíčka: 25. 2. 1983 v Čáslavské a dvojkoncert následující den v Žižkovském divadle.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-triry-chlostni-pepicek-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Petr Randula uvádí tři pražské koncerty v únoru 1983."
+      },
+      {
+        "entity_key": "event-triryrychlostni-pepicek-praha-1983-a",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Petr Randula přesně datuje koncert v Čáslavské na 25. února 1983."
+      },
+      {
+        "entity_key": "event-triryrychlostni-pepicek-praha-1983-a",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "Vzpomínka popisuje koncert jako jeden ze tří pražských koncertů."
+      },
+      {
+        "entity_key": "event-triryrychlostni-pepicek-praha-1983-b",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Petr Randula datuje dvojkoncert v Žižkovském divadle na 26. února 1983."
+      },
+      {
+        "entity_key": "event-triryrychlostni-pepicek-praha-1983-b",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Petr Randula výslovně jmenuje Žižkovské divadlo."
+      }
+    ]
   }
 ]
