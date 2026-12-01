@@ -1405,5 +1405,34 @@
         "evidence": "Recenze člena Houby popisuje odehraný koncert."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-utulek-fest-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=249",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Útulek Fest 2003, Ústí nad Labem (20. 6. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze pořadatele potvrzuje Útulek Fest 2003 v Ústí nad Labem a pořadí účinkujících: Tryskáči, Cool People, Houba, Intimní život, Glory Days, Radost, Iné Kafe a Už jsme doma.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-utulek-fest-usti-2003-06-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí všech osm účinkujících a jejich pořadí."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Člen kapely popisuje odehraný festival."
+      }
+    ]
   }
 ]
