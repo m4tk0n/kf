@@ -1,0 +1,157 @@
+[
+  {
+    "type": "event",
+    "key": "event-rockfest-87-1987-04-24-26-praha",
+    "name": "Rockfest ’87",
+    "name_normalized": "rockfest87",
+    "event_type": "festival",
+    "date_from": "1987-04-24",
+    "date_to": "1987-04-26",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "venue_key": "venue-palac-kultury-praha",
+    "venue": "Palác kultury",
+    "address": "5. května 1640/65, Nusle, 140 21 Praha 4, Czechia",
+    "postal_code": "14021",
+    "description": "Druhý ročník festivalu Rockfest v Paláci kultury. HNF zde odehráli koncert zachycený na archivní nahrávce Punk a pogo / Live in Rockfest 87. Fotogalerie z akce dále zachycuje FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A.",
+    "official_url": null,
+    "organizer": "Ústřední výbor Socialistického svazu mládeže",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-fpb",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockfest-87-photos"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-04-24",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockfest-87-photos",
+          "source-hnf-rockfest-87-phr",
+          "source-hnf-rockfest-87-recording"
+        ]
+      },
+      {
+        "band_key": "band-majkluv-strycek",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockfest-87-photos"
+        ]
+      },
+      {
+        "band_key": "band-modry-tanky",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockfest-87-photos"
+        ]
+      },
+      {
+        "band_key": "band-radegast",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockfest-87-photos"
+        ]
+      },
+      {
+        "band_key": "band-zona-a",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-rockfest-87-photos"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-rockfest-87-dates",
+        "role": "historical_event_report",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-hnf-rockfest-87-photos",
+        "role": "historical_event_photo_archive",
+        "supports": [
+          "name",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-hnf-rockfest-87-phr",
+        "role": "record_release_and_event_history",
+        "supports": [
+          "name",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-rockfest-87-recording",
+        "role": "archival_live_recording",
+        "supports": [
+          "date_from",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-palac-kultury-address",
+        "role": "official_venue_contact",
+        "supports": [
+          "venue",
+          "address",
+          "postal_code"
+        ]
+      }
+    ],
+    "verification_level": "historical_report_photo_archive_and_live_recording",
+    "checked_at": "2026-12-01",
+    "notes": "Festival se konal 24.–26.4.1987. Přesný den HNF setu 24.4. je uveden v popisu archivní nahrávky na YouTube, nikoli v primárním programu; den je proto méně jistý než samotná účast. Fotogalerie dokládá přítomnost uvedených šesti kapel, nikoli úplný line-up. Nejsou doplňováni laureáti z jiných ročníků ani kapely bez přímé vazby na tento ročník."
+  }
+]
