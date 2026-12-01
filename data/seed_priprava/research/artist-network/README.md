@@ -57,8 +57,8 @@ Repozitář: `m4tk0n/kf`, větev `main`
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
 - Po smazání předchozích JSON katalogů jsou dříve zpracované koncerty HNF z let 1985–1988 a návratu v roce 2022 zachovány pouze jako výzkumné poznámky v `docs/research-progress.md`. Nejsou zatím obnoveny jako katalogové entity a před zápisem se znovu ověří.
-- Nově založen profil `band-hrdinove-nove-fronty` v `band_hrdinove-nove-fronty_cz.json`, včetně původní sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého, comebackového baskytaristy Mirka Palečka a 18 položek diskografie přímo v profilu.
-- Zdroje profilu jsou v `source_hn.json`; `index.json` a `status.json` byly znovu vytvořeny a ověřeny. Aktuální stav: 1 kapela, 0 akcí, 0 míst, 0 turné, 15 zdrojů.
+- Nově založen profil `band-hrdinove-nove-fronty` v `band_hrdinove-nove-fronty_cz.json`, včetně původní sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého, comebackového baskytaristy Mirka Palečka a 18 položek diskografie přímo v profilu. Zapsán první koncert ve Zborné 2. 11. 1985 a návratový PUNK PICNIC 15 dne 6. 8. 2022 včetně místa Kulturní areál Kamenité a šesti profilů účinkujících.
+- Zdroje profilu jsou v `source_hn.json`; `index.json` a `status.json` byly znovu vytvořeny a ověřeny. Aktuální stav: 6 kapel, 2 akce, 1 místo, 0 turné, 27 zdrojů.
 - Další kroky: znovu zpracovat koncertní historii HNF 1985–1988; ověřit koncerty po návratu v roce 2021–2022; doplňovat kompletní line-upy, místa a další kapely; pokračovat rekurzivně do hloubky 10 hran.
 - Žádný produkční import.
 
