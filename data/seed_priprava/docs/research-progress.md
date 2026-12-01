@@ -1071,3 +1071,16 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Přidán Punkdistrofest Vol. II (10.10.2026, Modrá Vopice, Praha), kompletní program 11 kapel. Video IQ:60 z 24.11.2026 potvrzuje jejich vystoupení; ostatní účasti zůstávají announced.
 - Nové profily: Mletý Standard, The Thinners (PL), Posilový autobus, Rumble Ansamble a Zvýšený riziko. Všechny nové entity pending.
 - Po dávce: **304 kapel, 164 akcí, 124 míst, 396 zdrojů**. Produkční import neproveden.
+
+
+## Čertůf punk – svitavská punková síť (2026-12-01)
+
+- Založen profil Čertůf punk (Svitavy, 1988, punk). Střílek Records potvrzuje původní sestavu Fifi, Čabas, Blondýn a půjčované bubeníky; v roce 1989 nastoupil Ludwig, později Samba. Fifi odešel v listopadu 2005, Kočka ze Sněžný Slepoty jej nahradil a kapela obnovila činnost v květnu 2006.
+- Přidán Úmrtí Sida fest 7.–8.2.2015 v Hospoda Pod Kopcem, Plzeň-Božkov; line-up 10 kapel a časy z Plzeňské hudby. Čertůf punk v 19:00.
+- Přidán Úmrtí Sida fest 3.2.2018 na stejném místě; reportáž potvrzuje skutečně odehraný program 10 kapel.
+- Přidán koncert k 21 letům kapely 26.6.2009 na Náměstí Míru ve Svitavách (Kenton, Magnetik, Čertůf punk); přesná scéna není známa.
+- Přidán koncert 11.4.2025 v Klubu Ve Zdi v Zábřehu (Našrot, Čertůf punk, Myši v savu, Punkce, Ztracená generace).
+- Přidán Číro Fest 25.–26.4.2025 v Modré Vopici; Čertůf punk v sobotu 26.4. ve 22:00, doplněn program po dnech.
+- Přidáno Klobucké Punkování 2 (25.10.2025, KD Klobučan) a festivaly 2026: Detonator punk fest 12, Punkplugged Acoustic Fest, Zatrest Fest vo.5, Krasfest a koncert ve Znojmě 3.10.2026.
+- Otevřené ověření: úplný Bandzone archiv 2006–2027, rané koncerty 1988–1990, přesná scéna na Náměstí Míru a nejasná identita místa „Jakub Tauber“. Neověřené venkovní areály nebyly založeny jako venues.
+- Aktuální počty: **344 kapel, 175 akcí, 125 míst, 414 zdrojů**. Všechny nové entity pending; produkční import neproveden.
