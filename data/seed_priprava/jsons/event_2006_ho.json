@@ -312,5 +312,714 @@
       }
     ],
     "notes": "V pořadí vystoupili In Public Ill, Houba a Sex Deviants."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-nezfales-zakazany-ovoce-louny-2006-03-04",
+    "name": "Nežfaleš + Houba + Zakázaný ovoce – Getiton",
+    "name_normalized": "ne fale houba zak zan ovoce getiton",
+    "event_type": "concert",
+    "date_from": "2006-03-04",
+    "date_to": "2006-03-04",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Louny",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v klubu Getiton. V pořadí vystoupili Nežfaleš, Houba a Zakázaný ovoce.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-nezfales-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zakazany-ovoce-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-louny-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Dobová recenze potvrzuje pořadí všech tří kapel."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-josef-maranek-leniwiec-hb-effect-2006-03-10",
+    "name": "Josef Mařánek + Houba + Leniwiec – Effect Music Club",
+    "name_normalized": "josef ma nek houba leniwiec effect music club",
+    "event_type": "concert",
+    "date_from": "2006-03-10",
+    "date_to": "2006-03-10",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Havlíčkův Brod",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Effect Music Clubu. Při příjezdu hráli Josef Mařánek, po nich nastoupila Houba a následně Leniwiec.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-josef-maranek-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-leniwiec-pl",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-hb-effect-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Dobová recenze potvrzuje uvedené pořadí."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-leniwiec-neprijaty-hovor-harrachov-2006-03-11",
+    "name": "Houba + Leniwiec + Nepřijatý hovor – Play and Music Club",
+    "name_normalized": "houba leniwiec nep ijat hovor play and music club",
+    "event_type": "concert",
+    "date_from": "2006-03-11",
+    "date_to": "2006-03-11",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Harrachov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Play and Music Clubu. Po neidentifikované první kapele vystoupila Houba, po ní Leniwiec a nakonec Nepřijatý hovor.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-leniwiec-pl",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-neprijaty-hovor-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-harrachov-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "První kapela není v recenzi identifikována; evidovány jsou pouze potvrzené názvy."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-zakazany-ovoce-to-be-continued-ricany-2006-03-18",
+    "name": "Houba + Zakázaný ovoce + To Be Continued – Maka Bar",
+    "name_normalized": "houba zak zan ovoce to be continued maka bar",
+    "event_type": "concert",
+    "date_from": "2006-03-18",
+    "date_to": "2006-03-18",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Říčany u Prahy",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Maka Baru. Houba hrála první, po ní vystoupili Zakázaný ovoce a rakouští To Be Continued.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zakazany-ovoce-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-to-be-continued-at",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-ricany-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Nežfaleš byli na místě jako známá kapela, ale recenze nepotvrzuje jejich vystoupení."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-kade-lahsie-no-sympathy-prievidza-2006-02-25",
+    "name": "Kade Ľahšie + Houba + No Sympathy + Hlavná cesta – Flash klub",
+    "name_normalized": "kade ah ie houba no sympathy hlavn cesta flash klub",
+    "event_type": "concert",
+    "date_from": "2006-02-25",
+    "date_to": "2006-02-25",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Prievidza",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert ve Flash klubu. V pořadí vystoupili Kade Ľahšie, Houba, No Sympathy a Hlavná cesta.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-kade-lahsie-sk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-no-sympathy-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-hlavna-cesta-sk",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-prievidza-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Recenze uvádí přesné pořadí a potvrzuje všechny čtyři kapely."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-hlavna-cesta-no-sympathy-trencin-2006-02-24",
+    "name": "Hlavná cesta + Houba + No Sympathy – Klub Lúč",
+    "name_normalized": "hlavn cesta houba no sympathy klub l",
+    "event_type": "concert",
+    "date_from": "2006-02-24",
+    "date_to": "2006-02-24",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Trenčín",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Klubu Lúč. Před Houbou hrály Hlavná cesta a ještě jedna neidentifikovaná kapela; po Houbě vystoupili No Sympathy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-hlavna-cesta-sk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-no-sympathy-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-trencin-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Jedna kapela mezi Hlavnou cestou a Houbou není v recenzi pojmenována a není vedena v lineupu."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-bojkovice-kulturni-dum-2006-02-24",
+    "name": "Houba – Kulturní dům",
+    "name_normalized": "houba kulturn d m",
+    "event_type": "concert",
+    "date_from": "2006-02-24",
+    "date_to": "2006-02-24",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Bojkovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Houby v kulturním domě v Bojkovicích. Kapela hrála přibližně od 20:15 do 21:00.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "20:15",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-bojkovice-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Recenze se soustředí na vystoupení Houby; další účinkující nejsou uvedeni."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-zabili-mi-zolvie-kamenia-gora-2006-02-11",
+    "name": "Houba + Zabili mi Zolvie – Dom Kultury",
+    "name_normalized": "houba zabili mi zolvie dom kultury",
+    "event_type": "concert",
+    "date_from": "2006-02-11",
+    "date_to": "2006-02-11",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Kamienna Góra",
+    "country": "Poland",
+    "country_code": "PL",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Domu Kultury v Kamiennej Góře. Houba hrála jako první, po ní vystoupili Zabili mi Zolvie.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zabili-mi-zolvie-pl",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-kamenia-gora-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Dobová recenze výslovně uvádí, že na akci hrály pouze tyto dvě kapely."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-storm-zpraku-rockcafe-praha-2006-02-10",
+    "name": "Storm + Houba + Zpraku! – Rock Café",
+    "name_normalized": "storm houba zpraku rock caf",
+    "event_type": "concert",
+    "date_from": "2006-02-10",
+    "date_to": "2006-02-10",
+    "year": 2006,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Rock Café. V pořadí vystoupili pražští Storm, Houba a Zpraku!",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-storm-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zpraku-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-rockcafe-2006",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Dobová recenze potvrzuje pořadí všech tří kapel."
   }
 ]
