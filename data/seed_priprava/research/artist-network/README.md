@@ -852,3 +852,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založeno historické venue Kulturní dům Ostrov nad Ohří bez neověřené adresy a podpůrný profil Babalet. Krycí název Alfred Startka není veden jako samostatná kapela.
 - ProjektPunk eviduje nahrávku Podchodem vchod – Live Ostrov nad Ohří (1984); její přiřazení k přehlídce 6. 10. zatím není potvrzeno, proto nebyla přidána do line-upu.
 - Další krok: ověřit účast Podchodem vchod, další účinkující a přesnou identitu kulturního domu; rozvinout desetih ranou větev Oi Oi Hubert Macháně a ostrovské přehlídky 1983–1985.
+
+
+## Oi Oi Hubert Macháně – liberecké koncerty 1985–1986 (2026-12-01)
+
+- Punk.cz potvrzuje na jaře 1985 neoficiální vystoupení Oi Oi Hubert Macháně jako předkapely Mopedu v libereckém klubu SSM Plamen. Založen event s rokem 1985, bez vymyšleného dne, a historické venue Klub mládeže SSM Plamen.
+- TUL bakalářská práce „Bigbeat na Liberecku od 70. let 20. století“ dokládá klub Plamen jako významné liberecké klubové zařízení, pravidelný program od roku 1976 a konec provozu v červnu 1990. Přesná adresa nebyla nalezena a zůstává null.
+- ČT Bigbít potvrzuje derniéru Oi Oi Hubert Macháně na libereckých kolejích na podzim 1986. Založen samostatný event bez konkrétní budovy a dne. Punk.cz uvádí rozpad sestavy již v létě 1986; časový rozpor je ponechán v poznámce.
+- Punk.cz dále uvádí dvě další vystoupení v Liberci a jedno v Přelouči v létě 1985 po příchodu baskytaristy Martina Týmy. Bez konkrétních dat, názvů akcí a venue nebyly vytvářeny fiktivní samostatné eventy. Koncert na Na Chmelnici byl na poslední chvíli zrušen a není veden jako uskutečněná akce.
+- Doplněna diskografie Oi Oi Hubert Macháně: živé nahrávky Ostrov nad Ohří 84, Live in Reichenberg a Oi! Oi! Hubert Macháně – A 64 – FPB (1985) a LP Zazdili nám WC (1991). Přidán podpůrný profil Moped a jeho vazba na koncert v Plamenu.
+- Další krok: dohledat konkrétní data a místa dvou libereckých a jednoho přeloučského koncertu v létě 1985; ověřit, zda živá nahrávka Oi! Oi! Hubert Macháně – A 64 – FPB představuje samostatnou akci s A 64 a FPB; pokračovat přes Oi Oi Hooligans a obnovenou sestavu Hubert Macháně 1989–1992.
