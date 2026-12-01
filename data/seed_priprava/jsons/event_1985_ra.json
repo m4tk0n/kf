@@ -1,0 +1,120 @@
+[
+  {
+    "type": "event",
+    "key": "event-radegast-stara-lysa-1985",
+    "name": "Radegast, FPB, Plexis a Mrtvý miminka – Stará Lysá",
+    "name_normalized": "radegast, fpb, plexis a mrtvy miminka – stara lysa",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Stará Lysá",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní akce v tanečním sále; pozdější popis uvádí společné vystoupení Radegastu, FPB, Plexis a Mrtvý miminka.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-plexis-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-fpb-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-mrtvy-miminka-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-radegast-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_concert_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-fobiazine-stara-lysa",
+        "role": "historical_concert_report",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "bands",
+          "description",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-radegast-plexis-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "year",
+          "city",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-radegast-bandzone",
+        "role": "band_profile_and_archive",
+        "supports": [
+          "year",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-radegast-magazin-uni",
+        "role": "oral_history_and_scene_essay",
+        "supports": [
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Datum není sjednoceno: archiv Plexis uvádí 7. 9. 1985, Fobiazine 4. 10. 1985. Uni potvrzuje koncert v Lysé nad Labem s FPB a Plexis, ale neuvádí datum. Záznam proto zůstává na úrovni roku 1985; nelze rozhodnout, zda jde o jedinou akci s chybným datem, nebo o dvě samostatné akce.",
+    "year": 1985
+  }
+]
