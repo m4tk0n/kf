@@ -1,0 +1,308 @@
+[
+  {
+    "type": "event",
+    "key": "event-do-rady-vyvrhells-tynec-u-klatov-2018-03-17",
+    "name": "Benefiční Vyvrhells párty pro Kubíka",
+    "name_normalized": "beneficni vyvrhells party pro kubika",
+    "event_type": "concert",
+    "date_from": "2018-03-17",
+    "date_to": "2018-03-17",
+    "year": 2018,
+    "time_start": "17:00",
+    "time_end": null,
+    "city": "Týnec u Klatov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-u-malatu-tynec-u-klatov",
+    "address": null,
+    "postal_code": null,
+    "description": "Benefiční Vyvrhells párty pro Kubíka s Bijolitem, Do řady!, Košutka Hills, NHT, S.A.S. a Zputnikem.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bijolit-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-kosutka-hills-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-nht-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sas-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zputnik-unknown",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-sas-2018-plzenskahudba",
+        "role": "concert_archive_or_venue_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "concert_archive_or_venue_program",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-do-rady-sas-pankrac-2018-09-15",
+    "name": "Koncert v Pankráci u Nýřan",
+    "name_normalized": "koncert v pankraci u nyran",
+    "event_type": "concert",
+    "date_from": "2018-09-15",
+    "date_to": "2018-09-15",
+    "year": 2018,
+    "time_start": "20:00",
+    "time_end": null,
+    "city": "Pankrác u Nýřan",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Do řady!, Hakmak, S.A.S., Speichelbroiss a VPV v Pankráci u Nýřan. Zdroj uvádí pouze obecné označení hostinec, proto není vytvořeno samostatné venue.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-hakmak-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sas-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-speichelbroiss-de",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-vpv-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-sas-2018-plzenskahudba",
+        "role": "concert_archive_or_venue_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "concert_archive_or_venue_program",
+    "checked_at": "2026-12-01",
+    "notes": "Zdroj neidentifikuje konkrétní prostor, uvádí pouze obecné označení hostinec; venue_key proto zůstává null."
+  },
+  {
+    "type": "event",
+    "key": "event-do-rady-zputnik-bozak-teplice-2018-09-21",
+    "name": "Do řady! + Zputnik + Legalizace + The Peacemakers – MC Božák",
+    "name_normalized": "do rady! + zputnik + legalizace + the peacemakers – mc bozak",
+    "event_type": "concert",
+    "date_from": "2018-09-21",
+    "date_to": "2018-09-22",
+    "year": 2018,
+    "time_start": "20:00",
+    "time_end": "02:00",
+    "city": "Teplice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-mc-bozak-teplice",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Do řady!, Zputniku, Legalizace a The Peacemakers v MC Božák v Teplicích.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zputnik-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-legalizace-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-the-peacemakers-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-legalizace-2018-bandzone",
+        "role": "concert_archive_or_venue_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "concert_archive_or_venue_program",
+    "checked_at": "2026-12-01",
+    "notes": null
+  }
+]
