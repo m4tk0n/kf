@@ -970,3 +970,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Název Dom kultúry je převzat z archivu; venue_key a adresa zůstávají null, dokud nebude ověřena historická identita sálu.
 - Po dávce: **274 kapel, 139 akcí, 119 míst, 348 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Zdroj: https://www.zonaa.sk/koncerty.html .
+
+
+## Hrdinové nové fronty – Live Brno-Musilka (1988)
+
+- Přidán event `event-hnf-live-brno-musilka-1988` na základě katalogu dochovaných nahrávek ČT Bigbít. Koncert HNF v Brně je doložen na úrovni roku 1988; přesné datum a další účinkující nejsou uvedeni, proto datum zůstává null.
+- Přidán venue `venue-lidovy-dum-musilka-brno`, Lidový dům Musilka, Musilova 2, Brno-Husovice. Oficiální KS Omega rozlišuje Lidový dům Musilka na Musilova 2 od svého sídla na Musilova 2a; zapsána je adresa kulturního domu.
+- Po dávce: **274 kapel, 140 akcí, 120 míst, 349 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.ksomega.cz/pronajmy-a-vylepy/prostory/1 .
