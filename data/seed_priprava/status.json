@@ -18,10 +18,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 270,
-    "events": 137,
+    "bands": 274,
+    "events": 138,
     "venues": 119,
-    "sources": 344
+    "sources": 347
   },
   "completed_paths": [
     {
@@ -1483,6 +1483,14 @@
         "band-hrdinove-nove-fronty",
         "event-certovo-kolo-1987-10-26-bratislava"
       ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-hnf-vylizany-palice-hencov-1985"
+      ]
     }
   ],
   "integrity": {
@@ -2135,7 +2143,7 @@
       "key": "verify-hnf-vylizany-palice-1985",
       "depth": 1,
       "status": "open",
-      "description": "Dohledat předpremiérové vystoupení v září 1985 pod názvem Vylízaný palice; přesné datum, místo a zda šlo o samostatný koncert."
+      "description": "Dohledat přesný den a konkrétní místo festivalu v Henčově v létě 1985; již potvrzeno jednorázové vystoupení tria pod názvem Vylízaný palice a základní program Sidol, Parta Brusiče Karhana, Franta Mast."
     },
     {
       "key": "verify-modry-tanky-identity",
@@ -2148,6 +2156,12 @@
       "depth": 1,
       "status": "open",
       "description": "Dohledat přesné datum, fyzické místo a line-up koncertu HNF v Domě kultury v Drahovcích v listopadu 1987; koncertní archiv Zóny A uvádí pouze ?? .11.1987 a HNF jako další kapelu."
+    },
+    {
+      "key": "verify-hnf-hencov-supporting-bands",
+      "depth": 2,
+      "status": "open",
+      "description": "Dohledat samostatnou historii, přesné identity a další koncerty kapel Sidol, Admirál Bob, Parta Brusiče Karhana a Franta Mast; ověřit vazby členů Sidolu a Admirála Boba na vznik HNF."
     }
   ],
   "notes": [
@@ -2192,6 +2206,7 @@
     "Oprava chronologie: Rock Bilance ’88 v Lucerně 4.12.1988 nebyla posledním odehraným koncertem HNF, kapela zde pouze oznámila konec původní činnosti. Skutečný poslední koncert proběhl 11.12.1988 v klubu Žalák v Ostravě. Přidán event s potvrzeným line-upem HNF, Masomlejn a Buřinky II; datum a sestavu dokládá Magazín Patriot, rozhovor s Petrem Štěpánem potvrzuje poslední vystoupení a přibližné datum. Přidáno historické venue s adresou Přemyslovců 38/503 a dva minimální profily účinkujících. Opraven popis Rock Bilance. Produkční import zakázán.",
     "Prohloubena větev HNF přes následnickou kapelu XIII. století. Existující minimální profil band-xiii-stoleti byl doplněn o Jihlavu, gothic rock a společné členy Petr a Pavel Štěpánovi; vznik na troskách HNF doložuje iDNES. Rok vzniku zůstává null kvůli rozporům 1989/1990/1991. Přidáno pět zdrojů. V seedu už existuje XIII. století v line-upu Valník No. 27; další koncertní archiv 2026 je otevřen k průchodu bez duplicit. Produkční import zakázán.",
     "HNF historická větev rozšířena o první oficiální vystoupení ve Zborné 2.11.1985 (datum a místo doloženo iDNES; venue a další line-up neznámé), koncert 10 let punku 4.10.1986 (kapelní historie; město/venue/line-up neznámé) a Rockfest ’87 24.–26.4.1987 (Palác kultury, HNF set na archivní nahrávce; fotogalerie dále dokládá FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A). Přidán samostatný záznam celé budovy Paláce kultury, odlišený od Malého sálu, a minimální profil Modrých Tanků. U HNF doplněn Mirek Paleček jako baskytarista živého návratu 2022. Veřejný průchod návratem po roce 2021: studiový reunion 2021, jediný doložený živý koncert po rozpadu Punk Picnic 15 (6.8.2022). Otevřeny konkrétní úkoly pro koncertní šňůru 1987, premiéru Obyčejných hrdinů, Musilku 1988 a Vylízané palice 1985. Produkční import zakázán.",
-    "HNF 1987 větev dále rozšířena o Rockový kolotoč (11.4.1987, Mladá Garda, Bratislava; HNF, Zóna A, Masomlejn) a Čertovo kolo (26.10.1987, Športová hala Pasienky, Bratislava; dobový report uvádí pořadí a 11 účinkujících). Přidána dvě historická místa, pět nových kapelních profilů a indexováno dříve existující neindexované Krokoband. PVO je potvrzeno jako oficiální krycí označení Psích vojáků, nikoli samostatná kapela; alias doplněn do profilu Psích vojáků. Produkční import zakázán."
+    "HNF 1987 větev dále rozšířena o Rockový kolotoč (11.4.1987, Mladá Garda, Bratislava; HNF, Zóna A, Masomlejn) a Čertovo kolo (26.10.1987, Športová hala Pasienky, Bratislava; dobový report uvádí pořadí a 11 účinkujících). Přidána dvě historická místa, pět nových kapelních profilů a indexováno dříve existující neindexované Krokoband. PVO je potvrzeno jako oficiální krycí označení Psích vojáků, nikoli samostatná kapela; alias doplněn do profilu Psích vojáků. Produkční import zakázán.",
+    "Doplněno předcházející jednorázové vystoupení Vylízaných palic na festivalu v Henčově v létě 1985. Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů potvrzuje Henčov a vznik tria; ČT Bigbít klade předpremiéru do září 1985; reportáž Punk Maglajz zachycuje program Sidol, Parta Brusiče Karhana, Franta Mast a závěrečné dvě skladby Vylízaných palic. Přesné datum a fyzické místo zůstávají null. Přidány profily Sidol, Admirál Bob, Parta Brusiče Karhana a Franta Mast; HNF je propojeno s předchozími kapelami členů. Produkční import zakázán."
   ]
 }
