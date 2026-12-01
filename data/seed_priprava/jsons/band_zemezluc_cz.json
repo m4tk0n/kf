@@ -29,7 +29,25 @@
     "discography": [],
     "event_ids": [
       "event-radegast-prostejov-cechovice-1990",
-      "event-hubert-machane-antifest-svojsice-2002-08-02"
+      "event-hubert-machane-antifest-svojsice-2002-08-02",
+      "event-zemezluc-prostredni-becva-2026-03-20",
+      "event-zemezluc-hodonin-2026-04-11",
+      "event-zemezluc-opole-2026-04-18",
+      "event-zemezluc-praha-2026-05-08",
+      "event-zemezluc-brno-2026-05-09",
+      "event-zemezluc-zelesa-fest-2026-05-23",
+      "event-zemezluc-horice-2026-06-27",
+      "event-zemezluc-otovice-2026-07-11",
+      "event-zemezluc-banska-bystrica-2026-07-17",
+      "event-zemezluc-vestinek-2026-07-18",
+      "event-zemezluc-kravinfest-2026-07-31",
+      "event-zemezluc-horni-jiretin-2026-08-15",
+      "event-zemezluc-bohuslavice-2026-08-28",
+      "event-zemezluc-klopina-2026-09-05",
+      "event-zemezluc-krkonose-2026-10-03",
+      "event-zemezluc-brno-2026-11-20",
+      "event-zemezluc-litomerice-2026-11-21",
+      "event-zemezluc-certovska-punkarna-mc-fabrika-ceske-budejovice-2026-12-04"
     ],
     "sources": [
       {
@@ -77,6 +95,13 @@
         "supports": [
           "formed",
           "members"
+        ]
+      },
+      {
+        "source_key": "source-zemezluc-certovska-punkarna-2026-czakce",
+        "role": "event_listing",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
