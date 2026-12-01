@@ -1,410 +1,6 @@
 [
   {
     "type": "band",
-    "key": "band-klec",
-    "name": "Klec",
-    "name_normalized": "klec",
-    "country": "CZ",
-    "country_code": "CZ",
-    "city": "Havířov",
-    "city_id": null,
-    "genres": [
-      "post-punk"
-    ],
-    "genre": "post-punk",
-    "genre_id": null,
-    "description": "Havířovská post-punková kapela z okruhu Rytmické mládeže, v 80. letech personálně propojená s Radegastem, IQ:60 a Brachyblastem.",
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
-    "facebook_url": null,
-    "facebook_verification_status": "unverified",
-    "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
-    "phone": null,
-    "phones": [],
-    "email": null,
-    "emails": [],
-    "logo_url": null,
-    "instagram_url": null,
-    "youtube_url": null,
-    "bandcamp_url": null,
-    "spotify_url": null,
-    "aliases": [],
-    "formed": "1981",
-    "members": [
-      "Vlastimil „Klec“ Dlabaja",
-      "Jiří „Ďábel“ Pavlica",
-      "Oldřich „Medvídek“ Juran",
-      "Aleš „Klement“ Juran"
-    ],
-    "classification": "priority_cz_sk_punk",
-    "confidence": 0.87,
-    "matched_band_id": null,
-    "status": "pending",
-    "sources": [
-      {
-        "key": "source-radegast-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "country",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      },
-      {
-        "key": "source-klec-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      }
-    ],
-    "notes": "Historický profil vytvořen z pramenů ČT Bigbít; neúplné údaje zůstávají nevyplněné."
-  },
-  {
-    "type": "band",
-    "key": "band-iq60",
-    "name": "IQ:60",
-    "name_normalized": "iq60",
-    "country": "CZ",
-    "country_code": "CZ",
-    "city": "Havířov",
-    "city_id": null,
-    "genres": [
-      "punk",
-      "punk rock'n'roll"
-    ],
-    "genre": "punk-rock'n'roll",
-    "genre_id": null,
-    "description": "Havířovská punk'n'rollová kapela založená na přelomu let 1981 a 1982. První sestava ukončila činnost v roce 1984; obnovená sestava hrála v letech 1987–1988. Kapela byla znovu oživena v roce 2015.",
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
-    "facebook_url": null,
-    "facebook_verification_status": "unverified",
-    "facebook_verified_at": null,
-    "bandzone_url": "https://bandzone.cz/iq60",
-    "bandzone_verification_status": "verified",
-    "bandzone_verified_at": null,
-    "phone": null,
-    "phones": [],
-    "email": null,
-    "emails": [],
-    "logo_url": null,
-    "instagram_url": null,
-    "youtube_url": null,
-    "bandcamp_url": null,
-    "spotify_url": null,
-    "aliases": [],
-    "formed": "1981/1982",
-    "members": [
-      "Jaroslav „Semiš“ Sonnek",
-      "Pavel „Eskimo“ Kaniok",
-      "Modrák",
-      "Mouka",
-      "Miroslav „Zrzek“ Staněk",
-      "Horymír „Cripple“ Kuchta",
-      "Pavel „Doktor“ Hrnčíř",
-      "Milan „Afoň“ Jonšta",
-      "Pavel „Mladý Ďábel“ Pavlica",
-      "Stanislav „Básník“ Hansel",
-      "Pavel Buroň",
-      "Aleš „Klement“ Juran",
-      "Lukáš Hrnčíř",
-      "Milan Adámek",
-      "Robert"
-    ],
-    "classification": "priority_cz_sk_punk",
-    "confidence": 0.97,
-    "matched_band_id": null,
-    "status": "pending",
-    "sources": [
-      {
-        "key": "source-iq60-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "country",
-          "genre",
-          "formed",
-          "description",
-          "members",
-          "historical_event_participation"
-        ]
-      },
-      {
-        "key": "source-iq60-ostravan-interview",
-        "role": "historical_band_interview",
-        "supports": [
-          "formed",
-          "members",
-          "history",
-          "historical_event_participation",
-          "reunion",
-          "member_overlap"
-        ]
-      },
-      {
-        "key": "source-iq60-bandzone-profile",
-        "role": "official_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "country",
-          "genre",
-          "formed",
-          "members",
-          "website",
-          "reunion",
-          "current_lineup"
-        ]
-      },
-      {
-        "key": "source-iq60-voknoviny-1988",
-        "role": "contemporary_event_report",
-        "supports": [
-          "historical_event_participation",
-          "event_lineup",
-          "event_city",
-          "event_venue_text"
-        ]
-      }
-    ],
-    "notes": "Opraveno podle ČT Bigbít a rozhovoru s Jaroslavem „Semišem“ Sonnkem. První sestava 1981/82 odehrála jediný koncert v neurčeném sklepním prostoru klubu mladých v Havířově. Obnovená sestava měla premiéru v Žilině v prosinci 1982; v roce 1983 hrála také v Praze-Strašnicích, Ostravě-Radvanicích, Hnojníku a Třanovicích. V únoru 1983 se IQ:60 neplánovaně dostala na pódium akce Valná hromada v Praze; následující den nebyla na opakování akce vpuštěna. V roce 1987 kapela obnovila činnost s novou sestavou, v červenci 1988 oznámila konec. V roce 2015 se vrátila; sestava se dále měnila. Členové se v různých obdobích prolínali s Radegastem, Klecí, Brachyblastem a dalšími havířovskými skupinami."
-  },
-  {
-    "type": "band",
-    "key": "band-krach",
-    "name": "Krach",
-    "name_normalized": "krach",
-    "country": "CZ",
-    "country_code": "CZ",
-    "city": "Havířov",
-    "city_id": null,
-    "genres": [
-      "punk"
-    ],
-    "genre": "punk",
-    "genre_id": null,
-    "description": "Havířovská punková kapela založená kolem roku 1982; v její sestavě působili Milan „Afoň“ Jonšta a Pavel „Eskimo“ Kaniok, kteří byli propojeni s Radegastem.",
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
-    "facebook_url": null,
-    "facebook_verification_status": "unverified",
-    "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
-    "phone": null,
-    "phones": [],
-    "email": null,
-    "emails": [],
-    "logo_url": null,
-    "instagram_url": null,
-    "youtube_url": null,
-    "bandcamp_url": null,
-    "spotify_url": null,
-    "aliases": [],
-    "formed": "1982",
-    "members": [
-      "Milan „Afoň“ Jonšta",
-      "Pavel „Eskimo“ Kaniok",
-      "Vlastimil „Klec“ Dlabaja"
-    ],
-    "classification": "priority_cz_sk_punk",
-    "confidence": 0.87,
-    "matched_band_id": null,
-    "status": "pending",
-    "sources": [
-      {
-        "key": "source-radegast-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "country",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      },
-      {
-        "key": "source-klec-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      }
-    ],
-    "notes": "Historický profil vytvořen z pramenů ČT Bigbít; neúplné údaje zůstávají nevyplněné."
-  },
-  {
-    "type": "band",
-    "key": "band-brachyblast",
-    "name": "Brachyblast",
-    "name_normalized": "brachyblast",
-    "country": "CZ",
-    "country_code": "CZ",
-    "city": "Havířov",
-    "city_id": null,
-    "genres": [
-      "punk"
-    ],
-    "genre": "punk",
-    "genre_id": null,
-    "description": "Havířovská punková kapela z okruhu Rytmické mládeže; doložená na společném koncertě s Radegastem, Klecí a IQ:60.",
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
-    "facebook_url": null,
-    "facebook_verification_status": "unverified",
-    "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
-    "phone": null,
-    "phones": [],
-    "email": null,
-    "emails": [],
-    "logo_url": null,
-    "instagram_url": null,
-    "youtube_url": null,
-    "bandcamp_url": null,
-    "spotify_url": null,
-    "aliases": [],
-    "formed": null,
-    "members": [],
-    "classification": "priority_cz_sk_punk",
-    "confidence": 0.87,
-    "matched_band_id": null,
-    "status": "pending",
-    "sources": [
-      {
-        "key": "source-radegast-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "country",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      },
-      {
-        "key": "source-klec-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      }
-    ],
-    "notes": "Historický profil vytvořen z pramenů ČT Bigbít; neúplné údaje zůstávají nevyplněné."
-  },
-  {
-    "type": "band",
-    "key": "band-hlavy-2000",
-    "name": "Hlavy 2000",
-    "name_normalized": "hlavy2000",
-    "country": "CZ",
-    "country_code": "CZ",
-    "city": "Havířov",
-    "city_id": null,
-    "genres": [
-      "punk"
-    ],
-    "genre": "punk",
-    "genre_id": null,
-    "description": "Jedna z nejranějších havířovských punkových kapel; Milan „Afoň“ Jonšta z ní přešel k dalším projektům včetně Radegastu.",
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
-    "facebook_url": null,
-    "facebook_verification_status": "unverified",
-    "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
-    "phone": null,
-    "phones": [],
-    "email": null,
-    "emails": [],
-    "logo_url": null,
-    "instagram_url": null,
-    "youtube_url": null,
-    "bandcamp_url": null,
-    "spotify_url": null,
-    "aliases": [],
-    "formed": "1977",
-    "members": [
-      "Milan „Afoň“ Jonšta"
-    ],
-    "classification": "priority_cz_sk_punk",
-    "confidence": 0.87,
-    "matched_band_id": null,
-    "status": "pending",
-    "sources": [
-      {
-        "key": "source-radegast-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "country",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      },
-      {
-        "key": "source-klec-ct-bigbit",
-        "role": "historical_band_profile",
-        "supports": [
-          "name",
-          "city",
-          "genre",
-          "description",
-          "members",
-          "historical_connection"
-        ]
-      }
-    ],
-    "notes": "Historický profil vytvořen z pramenů ČT Bigbít; neúplné údaje zůstávají nevyplněné."
-  },
-  {
-    "type": "band",
     "key": "band-certuf-punk",
     "name": "Čertůf punk",
     "name_normalized": "certufpunk",
@@ -417,17 +13,17 @@
     ],
     "genre": "punk",
     "genre_id": null,
-    "description": null,
-    "website": null,
-    "website_domain": null,
-    "website_verification_status": "unverified",
-    "website_verified_at": null,
+    "description": "Svitavská punková kapela založená v roce 1988. Původní sestavu tvořili Fifi (zpěv), Čabas (basa), Blondýn (kytara) a zpočátku půjčovaní bubeníci; v roce 1989 nastoupil Ludwig, později bubeník Samba. Po odchodu Fifi v listopadu 2005 jej nahradil Kočka ze Sněžný Slepoty a kapela obnovila činnost v květnu 2006.",
+    "website": "https://www.strilek.net/certuf_punk.htm",
+    "website_domain": "strilek.net",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/certufpunk",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
     "phone": null,
     "phones": [],
     "email": null,
@@ -448,15 +44,63 @@
       "Kočka"
     ],
     "classification": "priority_cz_sk_punk",
-    "confidence": 0.76,
+    "confidence": 0.98,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-strilek-profile",
+        "role": "official_band_history",
         "supports": [
-          "name"
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members",
+          "description",
+          "website",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-certuf-czechmusic-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-certuf-bandzone-profile",
+        "role": "band_profile_and_gig_archive",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "description",
+          "discography",
+          "gig_archive"
+        ]
+      },
+      {
+        "key": "source-certuf-goout-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "members",
+          "description"
         ]
       }
     ],
@@ -505,10 +149,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -557,10 +201,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -609,10 +253,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -661,10 +305,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -713,10 +357,17 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
+        "supports": [
+          "event_participation"
         ]
       }
     ],
@@ -765,10 +416,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -815,10 +466,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2009-svitavy-calendar",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -865,10 +516,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2009-svitavy-calendar",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -917,10 +568,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2015-umrti-sida-plzenskahudba",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -931,8 +582,8 @@
     "key": "band-conflict",
     "name": "Conflict",
     "name_normalized": "conflict",
-    "country": "CZ",
-    "country_code": "CZ",
+    "country": null,
+    "country_code": null,
     "city": null,
     "city_id": null,
     "genres": [
@@ -964,19 +615,19 @@
     "formed": null,
     "members": [],
     "classification": "unclassified",
-    "confidence": 0.76,
+    "confidence": 0.4,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2015-umrti-sida-plzenskahudba",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
-    "notes": "Minimální profil založený kvůli doloženému programu koncertu. Identita, sestava a další údaje čekají na samostatné ověření."
+    "notes": "Identita interpreta „Conflict“ v programu Úmrtí Sida fest 2015 není dostatečně určena; zemi ani konkrétní kapelu nelze bezpečně přiřadit."
   },
   {
     "type": "band",
@@ -1021,10 +672,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-zabreh-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1073,10 +724,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-zabreh-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1125,10 +776,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-zabreh-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1177,10 +828,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-zabreh-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1229,10 +880,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1279,15 +930,7 @@
     "confidence": 0.76,
     "matched_band_id": null,
     "status": "pending",
-    "sources": [
-      {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
-        "supports": [
-          "name"
-        ]
-      }
-    ],
+    "sources": [],
     "notes": "Minimální profil založený kvůli doloženému programu koncertu. Identita, sestava a další údaje čekají na samostatné ověření."
   },
   {
@@ -1333,10 +976,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1385,10 +1028,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1437,10 +1080,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1489,10 +1132,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1541,10 +1184,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1593,10 +1236,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1645,10 +1288,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1697,10 +1340,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1749,10 +1392,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1801,10 +1444,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1853,10 +1496,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-klobucke-sms",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1905,10 +1548,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2025-klobucke-sms",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1957,10 +1600,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-detonator-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -1971,8 +1614,8 @@
     "key": "band-jedina-moznost",
     "name": "Jediná možnosť",
     "name_normalized": "jedinamoznost",
-    "country": "CZ",
-    "country_code": "CZ",
+    "country": "SK",
+    "country_code": "SK",
     "city": null,
     "city_id": null,
     "genres": [
@@ -2009,14 +1652,14 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-detonator-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
-    "notes": "Minimální profil založený kvůli doloženému programu koncertu. Identita, sestava a další údaje čekají na samostatné ověření."
+    "notes": "Slovenský interpret uvedený v line-upu Detonator punk festu 12; město původu nebylo ověřeno."
   },
   {
     "type": "band",
@@ -2061,10 +1704,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-detonator-ct",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2113,10 +1756,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2165,10 +1808,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2217,10 +1860,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2269,10 +1912,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2321,10 +1964,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2373,10 +2016,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-krasfest-bandzone",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2425,10 +2068,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-znojmo-vikendo",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
@@ -2477,10 +2120,10 @@
     "status": "pending",
     "sources": [
       {
-        "key": "source-certuf-bandzone-profile",
-        "role": "lineup_entity_identification",
+        "key": "source-certuf-2026-znojmo-vikendo",
+        "role": "event_lineup",
         "supports": [
-          "name"
+          "event_participation"
         ]
       }
     ],
