@@ -61,7 +61,8 @@
       "event-do-rady-zputnik-znc-bilina-kd-fontana-2011-04-15",
       "event-do-rady-open-air-bilina-kyselka-2011-09-03",
       "event-do-rady-plexis-zihle-kd-2011-10-22",
-      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12",
+      "event-track-brack-open-air-bilina-2013-06-15"
     ],
     "sources": [
       {
@@ -251,6 +252,34 @@
       {
         "source_key": "source-do-rady-open-air-2012-bandzone",
         "role": "concert_archive_or_event_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-track-brack-2013-festivaly-eu",
+        "role": "festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-track-brack-2013-atlas-ceska",
+        "role": "festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-track-brack-2013-e-region",
+        "role": "festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-track-brack-2013-faking",
+        "role": "festival_lineup",
         "supports": [
           "event_ids"
         ]
