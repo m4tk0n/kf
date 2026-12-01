@@ -1211,3 +1211,11 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zbývá úplně prověřit **103 profilů** (ID 00001–00099 a 00108–00111).
 - Poslední dokončený profil: **Proti Směru (00141)**. Další krok: úplně prověřit ID 00108–00111, poté pokračovat od ID 00001.
 - Produkční import neproveden.
+
+
+### Průběžný audit všech profilů – aktualizace 1. 12. 2026
+
+- Dokončena kontrola a doplnění profilů ID **00001–00025**. U profilů s dohledanými kontakty byly doplněny veřejné bookingové e-maily a telefony; u diskografií byly opraveny nebo doplněny doložené tituly. Plexisovjanka je vedena jako samostatný vzpomínkový projekt, nikoli jako pokračování původních Plexis.
+- Spolu s dříve dokončenými ID **00100–00141** je nyní úplně prověřeno **67 z 141 profilů**.
+- Zbývá prověřit **74 profilů: ID 00026–00099**.
+- Další pokračování od **ID 00026**. Všechny zápisy jsou v `data/seed_priprava/jsons/band/`; produkční import neproběhl.
