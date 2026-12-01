@@ -1,0 +1,99 @@
+[
+  {
+    "type": "event",
+    "key": "event-antifest-svojsice-2004-08-06-07",
+    "name": "Antifest 2004 – Svojšice",
+    "name_normalized": "antifest 2004 svojsice",
+    "event_type": "festival",
+    "date_from": "2004-08-06",
+    "date_to": "2004-08-07",
+    "year": 2004,
+    "time_start": null,
+    "time_end": null,
+    "city": "Svojšice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-antifest-svojsice",
+    "address": null,
+    "postal_code": null,
+    "description": "Dvoudenní Antifest ve Svojšicích 6.–7. srpna 2004. Fotodokumentace potvrzuje Huberta Macháně a GBH v pátek 6. 8. a Znouzectnost v sobotu 7. 8. Retrospektivní program Leniwiec uvádí další účinkující, kteří zatím nejsou všichni normalizováni do samostatných profilů.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-gbh-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-znouzectnost-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "festival_photo_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-antifest-2004-leniwiec",
+        "role": "festival_program",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2004-musicphoto",
+        "role": "festival_photo_archive",
+        "supports": [
+          "date_from",
+          "date_to",
+          "bands",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "retrospective_band_history",
+        "supports": [
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Leniwiec uvádí rozsáhlý program: Zatrest, Operace Artaban, Amanita Muscaria, Partyzáni feat J.Z.L.F., Speichelbroiss, Lousy, M.D.M., Turbo ACS, Nátěrová hmota, GBH, Beerzone, Müellstation, Leniwiec, Mad Pigs, Ráďa Smráďa, Benjaming Band, E!E, Princovia, Church of Confidence, Totální nasazení, Našrot, Sitňan, Heebie-Jeebies, Barseros, Włochaty, Rock n’ Roll Gang, The Pauki, N.V.Ú., She-Male Trouble, Green Monster, The Crack, Argy Bargy, Last Resort, Red Insect, Sex Deviants, HT, Gauneři, Antidote, Telex a Charge 69. Musicphoto navíc uvádí Záviše. Line-up je v tomto eventu záměrně částečný; další profily a vazby budou doplněny v následujícím průchodu."
+  }
+]
