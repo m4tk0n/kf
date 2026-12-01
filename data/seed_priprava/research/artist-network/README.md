@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: PUNK PICNIC 15, 6. 8. 2022, Kulturní areál Kamenité, Vyšní Lhoty.
+- Poslední uložená jednotka: Rockfest ’88 – Tvrdé jádro, 1. 4. 1988, Malý sál Paláce kultury, Praha; předchozí jednotka Punk Picnic 15 (6. 8. 2022) zůstává propojena.
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
-- Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Všechny nové entity zůstávají pending.
-- Další kroky: projít historické koncertní prameny HNF 1985–1988, dohledat další živá vystoupení po návratu 2022 a pokračovat přes členy do XIII. století.
+- Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
+- Další kroky: zpracovat Rock Bilance 88 v Lucerně 4. 12. 1988, dohledat Zbornou 1985, potvrdit účasti ostatních kapel Rockfestu a pokračovat přes členy do XIII. století.
 - Žádný produkční import.
 
 
@@ -306,3 +306,6 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - 250 kapel, 129 akcí, 113 míst, 314 zdrojů podle aktualizovaného `index.json`.
 - Nové soubory: `band_hr.json`, `event_2022_pu.json`, `source_hr.json`; doplněno `venue_ku.json`.
 - Podrobnosti, zdroje a přesné stavy účastí jsou v `docs/research-progress.md` a `status.json`.
+
+- Další rozšíření HNF: Rockfest ’88 – Tvrdé jádro (1. 4. 1988) přidal šest minimálních profilů účinkujících, 1 event, 1 historické venue a 3 zdroje. Účast HNF confirmed, ostatní kapely announced.
+- Po dávce Rockfest ’88: 256 kapel, 130 akcí, 114 míst, 317 zdrojů podle `index.json`.
