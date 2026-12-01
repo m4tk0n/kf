@@ -2281,5 +2281,34 @@
         "evidence": "Dobová recenze člena Houby popisuje odehraný koncert."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-utulek-fest-2005",
+    "url": "https://archiv.houba.info/recenze.php?recenze=348",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Útulek Fest 2005, Habrák, Ústí nad Labem (17. 6. 2005)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí účinkujících na Útulek Festu 2005: Parkování také vzadu, Brajgl, Tryskáči, FS, Houba, Leniwiec, Editor, Pepa Nos, Laura a její tygři, Tygr gang, Našrot a Houpací koně. Tryskáči nebyli v programu, ale zahráli; Leniwiec se zdrželi v Liberci a Houba vystoupila před nimi.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-utulek-fest-usti-habrak-2005-06-17",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí pořadí kapel a změny programu."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Člen kapely popisuje pořadatelem spolupořádaný festival."
+      }
+    ]
   }
 ]
