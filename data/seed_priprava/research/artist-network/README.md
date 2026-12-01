@@ -396,3 +396,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidán samostatný event `event-hnf-sid-vicious-memorial-zborna-unknown-year`, oddělený od premiéry HNF 2. 11. 1985. `date_from` a `date_to` zůstávají null; rok nebude odhadován.
 - Otevřena úloha `verify-hnf-sid-vicious-memorial-zborna-year` pro dohledání původního článku Vokno, roku, sálu a line-upu.
 - Aktuální počty: **275 kapel, 144 akcí, 120 míst, 355 zdrojů**. Všechny entity pending. Produkční import zakázán.
+
+
+## Bon Pari – vliv na E!E a první koncert (2026-12-01)
+
+- ČT Bigbít, Punk.cz a regionální zpráva nezávisle potvrzují, že Bon Pari byly zásadní inspirací pro vznik příbramské punkové kapely E!E (1987). Existující profil E!E byl doplněn o původní sestavu a vazbu na Bon Pari.
+- Přidán event koncertní premiéry E!E v hospodě U Podařilů v Příbrami. ČT Bigbít a Punk.cz uvádějí leden 1988, regionální článek z roku 2022 léto 1988; přesný den ani měsíc proto nejsou uzavřeny a datum zůstává null.
+- Přidáno historické venue Hospoda U Podařilů na náměstí T. G. Masaryka. Městský zpravodaj potvrzuje historický objekt v západní frontě náměstí; číslo popisné nebylo ověřeno.
+- Cesta do hloubky 3: Bon Pari → E!E (historický vliv) → koncertní premiéra E!E → Hospoda U Podařilů.
+- Otevřeno: ověřit přesný termín premiéry E!E; pokračovat v koncertním archivu Bon Pari 1983–1986, zejména dvojkoncertech Na Chmelnici a v Gongu.
+- Aktuální počty: **294 kapel, 160 akcí, 124 míst, 376 zdrojů**. Všechny nové a doplněné záznamy zůstávají pending. Produkční import zakázán.
