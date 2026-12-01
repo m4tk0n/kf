@@ -1,0 +1,89 @@
+[
+  {
+    "type": "band",
+    "key": "band-slepe-strevo-cz",
+    "name": "Slepé střevo",
+    "name_normalized": "slepe strevo",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Valašské Meziříčí",
+    "city_id": null,
+    "genres": [
+      "underground",
+      "alternative"
+    ],
+    "genre": "alternative",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Alternativní a undergroundová skupina založená Petrem „Fili“ Fialou ve Valašském Meziříčí v roce 1983. První sestavu tvořili Petr Fiala, Jarek „Malý bidlo“ Odstrčil, Hynek Hulík, Ivo Chmelař a Karel Mikuš; později se přidali Broňa Volfová a další muzikanti. Veřejně debutovala v létě 1983 na Beatové lize v maskách a s provokativními improvizacemi. V roce 1984 vystoupila v Dolní Bečvě; v dubnu a květnu 1985 natočila repertoár na kazetu Nečum a tleskej. Kapela skončila v roce 1986. V některých obdobích používala krycí název Rytmus 84.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "Rytmus 84"
+    ],
+    "formed": 1983,
+    "members": [],
+    "discography": [
+      {
+        "year": 1985,
+        "title": "Nečum a tleskej",
+        "format": "MC",
+        "reissue": false
+      }
+    ],
+    "event_ids": [
+      "event-slepe-strevo-beatova-liga-valmez-1983",
+      "event-slepe-strevo-dolni-becva-1984"
+    ],
+    "sources": [
+      {
+        "source_key": "source-slepe-strevo-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-slepe-strevo-pamet-naroda",
+        "role": "oral_history_interview",
+        "supports": [
+          "description",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-slepe-strevo-czechmusic",
+        "role": "band_profile_and_discography",
+        "supports": [
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-slepe-strevo-vsezvest",
+        "role": "retrospective_band_history",
+        "supports": [
+          "event_ids",
+          "discography",
+          "description"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "ČT uvádí konec kapely v roce 1986. Retrospektiva Všezvěst popisuje nahrání kazety v dubnu a květnu 1985; CzechMusic uvádí titul Nečum a tleskej jako vydání Rytmické mládeže 1985. První veřejný koncert je doložen na Beatové lize v létě/červnu 1983; přesný den a prostor nejsou známy."
+  }
+]
