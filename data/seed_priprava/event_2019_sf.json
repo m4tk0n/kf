@@ -1,0 +1,75 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-burinky-iii-smejci-forever-2019-11-09",
+    "name": "Smejči forever – poslední koncert Buřinky III",
+    "type": "concert",
+    "date_from": "2019-11-09",
+    "date_to": "2019-11-09",
+    "time_start": null,
+    "city": "Ostrava",
+    "country": "CZ",
+    "venue_key": "venue-u-posty-ostrava-trebovice",
+    "bands": [
+      {
+        "band_key": "band-burinky-ii",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-cierne-more",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 2
+      }
+    ],
+    "event_status": "completed_historical_post_event_report",
+    "status": "pending",
+    "lineup_note": "Vzpomínková akce Smejči forever. Buřinky vystoupily v sestavě označované jako Buřinky III; dochované video z 9. 11. 2019 potvrzuje jejich vystoupení. Čierne more je potvrzeno následným reportem. Štolwerk byl původně avizován, ale podle reportu nevystoupil, proto není zařazen do line-upu.",
+    "sources": [
+      {
+        "source_key": "source-hnf-burinky2-official",
+        "role": "official_band_history",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "Buřinky_III_lineup"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ostravan-burinky-smejci-2019",
+        "role": "pre_event_interview",
+        "supports": [
+          "event_name",
+          "date_from",
+          "venue_key",
+          "announced_lineup"
+        ]
+      },
+      {
+        "source_key": "source-hnf-burinky3-video-2019",
+        "role": "live_concert_video",
+        "supports": [
+          "Buřinky_III_performance",
+          "date_from"
+        ]
+      },
+      {
+        "source_key": "source-hnf-burinky3-2019-report",
+        "role": "post_event_report",
+        "supports": [
+          "Čierne_more_performance",
+          "Štolwerk_cancelled"
+        ]
+      }
+    ],
+    "verification_level": "official_band_history_plus_live_video_and_post_event_report",
+    "checked_at": "2026-12-01",
+    "notes": "Oficiální historie kapely uvádí restauraci U Pošty (U Pavlíka), Ostrava-Třebovice. Ostravan.cz před akcí uváděl také Čierne more a Štolwerk; následný report potvrzuje Čierne more a uvádí, že Štolwerk odpadl. V line-upu jsou proto pouze doložení účinkující.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
