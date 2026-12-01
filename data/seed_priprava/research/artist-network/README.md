@@ -614,3 +614,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 ### Otevřené navazující kroky
 - Rozšířit koncertní historii Marxovy tchýně po návratu v roce 2003 a ověřit výroční koncert v Barráku.
 - Prověřit Rock and Roll v srdci ve Stolárně 9. 2. 2019: městská kronika potvrzuje IQ:60, Vixlajvant, Sorefingers a Panthenol; před zápisem akce vyřešit identitu Panthenolu a pravopis kapely Vixlajvant/Vixlaivant.
+
+
+## Rekurzivní větev – Marxova tchýně / otevření Rock Hillu (1. 12. 2026)
+
+- Doplněn koncert **Otevření klubu Rock Hill**, 4. 10. 1991, Ostrava – Hulvácký kopec.
+- Městská encyklopedie Ostravy uvádí účinkující Marxova tchýně, Marcel Woodman a Katka a její pistolníci; rozhovor Ostravanu nezávisle potvrzuje vystoupení Marxovy tchýně v původním Rock Hillu právě 4. října 1991.
+- Založeno samostatné historické venue **Rock Hill (historický klub, Hulvácký kopec)** bez adresy, protože přesná adresa nebyla ověřena. Nesmí se sloučit s novodobým Rock Hill Music Clubem v jiné lokalitě.
+- Účinkující „Marcel Woodman“ je veden pod dobovým označením ze zdroje a zatím není slučován s kapelou Rock & Roll Band Marcela Woodmana; identita vyžaduje další ověření.
+- Aktuální počty: **23 kapel, 12 akcí, 9 míst, 0 turné, 58 zdrojů**. Produkční import neproveden.
