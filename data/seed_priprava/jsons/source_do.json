@@ -3046,5 +3046,69 @@
         "evidence": "Bandzone profil kapely."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-lovosice-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=432",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu v Lovosicích, areál Osmička (30. 4. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Houba uvádí, že před jejím přibližně devadesátiminutovým vystoupením odehrála No Sympathy dvacetiminutový set.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-no-sympathy-lovosice-osmicka-2007-04-30",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report výslovně uvádí No Sympathy před Houbou."
+      },
+      {
+        "entity_key": "band-no-sympathy-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "No Sympathy vystoupili před Houbou."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-chomutov-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=437",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze festivalu Cumbajšpíl v Chomutově (31. 8. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Report popisuje vystoupení Houby a následný koncert Sonic Boom Foundation z Berlína; později vystoupil Jiří Schmitzer místo WWW.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-sonic-boom-foundation-chomutov-cumbajspil-2007-08-31",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report uvádí Sonic Boom Foundation po Houbě."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report Houby potvrzuje vystoupení."
+      },
+      {
+        "entity_key": "band-sonic-boom-foundation-de-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report uvádí Sonic Boom Foundation z Berlína."
+      }
+    ]
   }
 ]
