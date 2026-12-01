@@ -1,0 +1,57 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-sportovni-areal-trebetice",
+    "name": "Sportovní areál Třebětice u Dačic",
+    "name_normalized": "sportovniarealtrebeticeudacic",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Třebětice u Dačic",
+    "address": "Třebětice u Dačic",
+    "postal_code": null,
+    "latitude": 49.0484475,
+    "longitude": 15.5165631,
+    "website": "https://www.motakfest.cz/",
+    "website_domain": "motakfest.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Sportovní areál v Třeběticích u Dačic využívaný pro open-air festival Motákfest.",
+    "operator": "Motácká kulturní společnost z.s.",
+    "venue_type": "sports_ground",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-motakfest-2026-official-venue",
+        "role": "official_venue_information",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude",
+          "website"
+        ]
+      },
+      {
+        "key": "source-motakfest-2026-official-recap",
+        "role": "official_event_report",
+        "supports": [
+          "event_venue_listing"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_information",
+    "notes": "Oficiální web pořadatele uvádí sportovní areál a GPS; adresa je uvedena jen jako obec Třebětice u Dačic."
+  }
+]
