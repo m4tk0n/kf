@@ -31,7 +31,8 @@
       "event-radegast-rockfest-1988-04-01",
       "event-punkeden-zofin-1989-10-06",
       "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-1730",
-      "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-2030"
+      "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-2030",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
     ],
     "sources": [
       {
@@ -66,6 +67,48 @@
       {
         "source_key": "source-do-rady-junior-klub-1989-schedule",
         "role": "official_venue_archive_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-bandzone",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-nasrot",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zputnik",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zatrest",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-znouzectnost",
+        "role": "event_lineup_or_concert_archive",
         "supports": [
           "event_ids"
         ]
