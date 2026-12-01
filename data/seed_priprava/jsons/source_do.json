@@ -468,5 +468,71 @@
       }
     ],
     "notes": "Akademický zdroj potvrzuje historickou identitu a ulici, přesné číslo popisné zůstává záznamem stávajícího venue profilu."
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-strilek-history",
+    "url": "https://www.strilek.net/do_rady.htm",
+    "url_hash": null,
+    "domain": "strilek.net",
+    "title": "Do řady! – historický profil a chronologie sestav, Strilek Records",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí první koncert Do řady! dne 14. 11. 1987 v Lidovém domě na Žižkově; popisuje sestavy a turné Stage Diving 89 s italskými The Crime Gang Bang.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-do-rady-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Profil uvádí chronologii kapely, první koncert 14. 11. 1987 a turné Stage Diving 89."
+      },
+      {
+        "entity_key": "event-do-rady-first-concert-prague-1987-11",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Profil uvádí přesné datum prvního koncertu 14. 11. 1987 a Lidový dům na Žižkově."
+      },
+      {
+        "entity_key": "venue-lidovy-dum-zizkov",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Profil uvádí první koncert Do řady! v Lidovém domě na Žižkově."
+      }
+    ],
+    "notes": "Údaj o místě se liší od ČT Bigbít, která uvádí Národní dům v Praze."
+  },
+  {
+    "type": "source",
+    "key": "source-lidovy-dum-zizkov-archmap",
+    "url": "https://archmap.cz/cs/objekt/1488",
+    "url_hash": null,
+    "domain": "archmap.cz",
+    "title": "Lidový dům Žižkov – Atlas české architektury",
+    "source_type": "architectural_historical_register",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Atlas identifikuje Lidový dům Žižkov na adrese Roháčova 132/15, Praha; objekt sloužil jako Lidový dům dělnického hnutí od roku 1924.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-lidovy-dum-zizkov",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Atlas výslovně pojmenovává objekt Lidový dům Žižkov a uvádí adresu Roháčova 132/15."
+      },
+      {
+        "entity_key": "venue-lidovy-dum-zizkov",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Atlas uvádí adresu Roháčova 132/15."
+      }
+    ],
+    "notes": "Zdroj identifikuje budovu a adresu; nedokládá sám o sobě konání koncertu Do řady!."
   }
 ]
