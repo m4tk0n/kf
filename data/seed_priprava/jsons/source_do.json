@@ -372,5 +372,89 @@
       }
     ],
     "notes": "Zdroj dokládá termín festivalu, nikoli konkrétní den vystoupení Do řady!."
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-junior-klub-1989-schedule",
+    "url": "https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98",
+    "url_hash": null,
+    "domain": "palacakropolis.cz",
+    "title": "Palác Akropolis – archiv programu Junior klubu 1989",
+    "source_type": "official_venue_archive_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv programu Junior klubu uvádí 3. 11. 1989 dvojkoncert Majklův strýček + Do řady! v 17:30 a 20:30 a 1. 12. 1989 Do řady + The Crime Gang Bang v 17:30 a 20:30.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-1730",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí Majklův strýček + Do řady dne 3. 11. 1989."
+      },
+      {
+        "entity_key": "event-stage-diving-89-junior-klub-1989-12-01-1730",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí Do řady + The Crime Gang Bang dne 1. 12. 1989."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archiv výslovně označuje místo jako Junior klub."
+      },
+      {
+        "entity_key": "band-do-rady-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Do řady! je uvedeno u obou koncertních termínů."
+      },
+      {
+        "entity_key": "band-majkluv-strycek-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Majklův strýček je uveden společně s Do řady! dne 3. 11. 1989."
+      },
+      {
+        "entity_key": "band-the-crime-gang-bang-it",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "The Crime Gang Bang je uvedena společně s Do řady! dne 1. 12. 1989."
+      }
+    ],
+    "notes": "Archiv uvádí pro oba koncerty dvě programové položky, 17:30 a 20:30."
+  },
+  {
+    "type": "source",
+    "key": "source-junior-klub-history-academic",
+    "url": "https://dspace.cuni.cz/handle/20.500.11956/103363?show=full",
+    "url_hash": null,
+    "domain": "dspace.cuni.cz",
+    "title": "Kristýna Matolínová – Pražská alternativní amatérská divadelní scéna v druhé polovině 80. let a na počátku 90. let",
+    "source_type": "academic_historical_study",
+    "published_at": "2018-01-01",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Bakalářská práce popisuje Junior klub Na Chmelnici jako pražský žižkovský klub fungující od roku 1981 do roku 1995; uvádí, že klub stál na rušné Koněvově ulici.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Akademická práce potvrzuje historickou identitu Junior klubu Na Chmelnici."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Práce lokalizuje klub na Koněvovu ulici na Žižkově."
+      }
+    ],
+    "notes": "Akademický zdroj potvrzuje historickou identitu a ulici, přesné číslo popisné zůstává záznamem stávajícího venue profilu."
   }
 ]
