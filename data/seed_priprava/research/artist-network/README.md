@@ -130,3 +130,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Potvrzen čas Vision Days 17:05–17:50 z oficiálního programu a skutečné odehrání oficiálním videem kapely.
 - Čtyři zdroje byly uloženy a připojeny k profilu kapely. Další krok: vytvořit festivalový event včetně všech 13 účinkujících a místa; následně zpracovat Něco jako Punk do Police a další koncerty.
 - Produkční import zůstává zakázán.
+
+
+## Dokončený uzel – Tři sestry 41 let Open Air 2026 (1. 12. 2026)
+
+- Přidán event 22.–23. 5. 2026 v A-parku Ledárny Braník, Praha; 13 účinkujících, program rozdělen podle dne a doložené časy vystoupení.
+- Přidáno venue A-park Ledárny Braník (adresa pouze na úrovni ulice Ledařská; číslo a GPS neověřeny).
+- Přidáno osm nových profilů CZ/SK kapel z line-upu. Jejich koncertní historie se stává novou frontou hloubky 3.
+- Oficiální pořadatel potvrzuje konání festivalu; skutečné vystoupení Vision Days potvrzuje oficiální video.
+- Rozpor u Bratislavské Dievčatá vs. pořadatelský program: jejich vlastní stránka uvádí navíc Zaseklý stroje, oficiální program nikoliv. Zaseklý stroje zatím nejsou přidány do potvrzeného line-upu.
+- Produkční import neproveden.
