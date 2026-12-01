@@ -220,9 +220,9 @@ Profily byly založeny na základě vlastních Bandzone profilů kapel a/nebo ne
 
 ### Další ověřené koncertní vazby – zatím bez event zápisu
 
-- 2. 3. 2024 – Včelín archiv potvrzuje Zeměžluč, Indiánskou rezervaci, Zero Tolerance a Sektor 20,0. Profily Zeměžluč, Indiánská rezervace a Sektor 20,0 jsou nově zapsány. Zero Tolerance zatím nemá bezpečně identifikovaný profil, proto event nevytvářím bez úplné sady ID.
+- 2. 3. 2024 – akce zapsána jako event ID 00027. Všichni čtyři účinkující mají profily: Zeměžluč 00129, Indiánská rezervace 00130, Zero Tolerance 00135 a Sektor 20,0 00131.
 - 14. 2. 2026 – Včelín archiv potvrzuje Ilegality, Brmbolce, Strestanec a Cliftons. Cliftons je nově zapsán jako ID 00132. Identita Strestanec zatím není bezpečně ověřena, proto event nevytvářím.
-- 7. 3. 2026 – Včelín archiv potvrzuje Barikády z popelnic, Katalyzátor a Chaos v rytme. Chaos v Rytme je nově zapsán jako ID 00133. Není zatím potvrzeno, zda Katalyzátor je totožný s již existujícím profilem Katalizator ID 00117; Barikády z popelnic také nemají ověřený profil. Event zatím nevytvářím.
+- 7. 3. 2026 – akce zapsána jako event ID 00026. Barikády z popelnic mají nový profil 00134; Chaos v Rytme je 00133. Pravopis „Katalyzátor“ v archivu odpovídá profilu Katalizator 00117 (stejná martinská kapela a shodná sestava potvrzená dalšími koncerty).
 - 9. 12. 2023 – Včelín archiv potvrzuje Driák, Pexeso, Blots a Unity. Driák (ID 00005) a Pexeso (ID 00124) existují. Není zatím bezpečně potvrzeno, zda „Blots“ znamená The Blots ID 00118, a identita Unity nebyla ověřena. Event zatím nevytvářím.
 - 25. 3. 2023 – Nežfaleš, Houba, Samota a Brmbolce. Samota zůstává nejednoznačná; event čeká na rozlišení identity.
 
@@ -239,3 +239,31 @@ Profily byly založeny na základě vlastních Bandzone profilů kapel a/nebo ne
 - https://www.databazapunku.sk/kapitola-c/
 - https://bandzone.cz/chaosvrytme?at=info
 
+
+
+## Šestá úroveň – další potvrzené profily a koncerty
+
+Nové profily:
+- Barikády z popelnic – band ID 00134, Hodonín, punk, vznik 2011.
+- Zero Tolerance – band ID 00135, Topoľčany, nu-metal/hardcore, vznik 2010.
+
+Nové akce:
+- 2. 3. 2024 – Zemežluč + Indiánská Rezervace + Zero Tolerance + Sektor 20,0, Včelín music bar, Martin – event ID 00027.
+- 7. 3. 2026 – Sobota plná punk rocku: Barikády z popelnic + Katalyzátor + Chaos v rytme, Včelín music bar, Martin – event ID 00026.
+
+Všechny event–band vazby směřují na profily přes ID a oba eventy mají venue_id 00006. U obou akcí zůstává cena a čas vystoupení neuvedený, protože archivní zdroj tyto údaje v seznamu nezobrazuje.
+
+### Zdroje šesté úrovně
+- https://vcelinmusicbar.sk/odohrane
+- https://bandzone.cz/barikadyzpopelnic?at=info
+- https://bandzone.cz/zerotolerance
+- https://zerotolerance.estranky.sk/clanky/o-nas.html
+- https://czechblade.cz/clanek/5097/zero-tolerance-sa-hlasia-o-slovo/
+- https://bandzone.cz/_123701
+- https://bandzone.cz/chaosvrytme?at=info
+
+### Nevyřešené koncerty
+- 9. 12. 2023 – Driák + Pexeso + Blots + Unity. Driák 00005 a Pexeso 00124 jsou ověřené. Zůstává ověřit, zda Blots odpovídá The Blots 00118 a zda Unity je konkrétní Oi! kapela z Liptovského Mikuláše.
+- 14. 2. 2026 – Ilegality + Brmbolce + Strestanec + Cliftons. Tři profily existují; identita Strestanec zůstává neověřená.
+- 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce. Samota zůstává nejednoznačná.
+- 4. 11. 2023 – Stopif + Samotá + Kapitán. Samotá/Samota a Kapitán stále čekají na rozlišení identity.
