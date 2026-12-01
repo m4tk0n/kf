@@ -13,7 +13,7 @@
     "city": "Strakonice",
     "country": "Czechia",
     "country_code": "CZ",
-    "venue_key": null,
+    "venue_key": "venue-prostor-i4i5-strakonice",
     "address": "Na Ostrově 1415, Strakonice",
     "postal_code": null,
     "description": "Koncert Houby a Jet8 v Prostoru I4I5. Doors 19:00, Houba 20:00, Jet8 21:15.",
@@ -36,7 +36,7 @@
         "time_play": "20:00",
         "time_start": "20:00",
         "time_end": null,
-        "attendance_status": "confirmed"
+        "attendance_status": "cancelled"
       },
       {
         "band_key": "band-jet8-cz",
@@ -46,10 +46,10 @@
         "time_play": "21:15",
         "time_start": "21:15",
         "time_end": null,
-        "attendance_status": "confirmed"
+        "attendance_status": "cancelled"
       }
     ],
-    "event_status": "occurred",
+    "event_status": "postponed",
     "confidence": "high",
     "status": "pending",
     "matched_event_id": null,
@@ -67,8 +67,16 @@
           "time_start",
           "description"
         ]
+      },
+      {
+        "source_key": "source-houba-rescheduled-strakonice-2027",
+        "role": "official_postponement_notice",
+        "supports": [
+          "event_status",
+          "notes"
+        ]
       }
     ],
-    "notes": "Pořadí a časy vystoupení jsou převzaty z programového přehledu."
+    "notes": "Původní termín se neuskutečnil. Oficiální web Houby dne 21. 11. 2026 oznámil přesun na 20. 3. 2027; Jet8 přesun přijali. Samostatný event pro nový termín je event-houba-jet8-strakonice-prostor-i4i5-2027-03-20."
   }
 ]
