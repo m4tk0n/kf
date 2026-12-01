@@ -1,0 +1,89 @@
+[
+  {
+    "type": "event",
+    "key": "event-hubert-machane-antifest-svojsice-2002-08-02",
+    "name": "Antifest 2002 – Svojšice",
+    "name_normalized": "antifest 2002 svojsice",
+    "event_type": "festival",
+    "date_from": "2002-08-02",
+    "date_to": "2002-08-02",
+    "year": 2002,
+    "time_start": null,
+    "time_end": null,
+    "city": "Svojšice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-antifest-svojsice",
+    "address": null,
+    "postal_code": null,
+    "description": "Antifest ve Svojšicích 2. srpna 2002. Hubert Macháně vystoupili po britských kapelách Vibrators a Angelic Upstarts; přesné časy a pořadí těchto dvou zahraničních kapel nejsou doloženy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-vibrators-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-angelic-upstarts-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_festival_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-antifest-2002-plexis",
+        "role": "historical_festival_archive",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "retrospective_band_history",
+        "supports": [
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Plexis archiv uvádí Antifest 2. 8. 2002; retrospektiva Huberta Macháně potvrzuje vystoupení po Vibrators a Angelic Upstarts."
+  }
+]
