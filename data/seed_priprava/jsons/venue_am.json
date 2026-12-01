@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-amfiteatr-kyselka-bilina",
+    "name": "Amfiteátr Kyselka",
+    "name_normalized": "amfiteatr kyselka",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Bílina",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní amfiteátr v areálu Kyselka v Bílině. Dobový program Voknoviny č. 25 jej uvádí jako místo akce Czech'n'Roll! dne 25. 8. 1990.",
+    "operator": null,
+    "venue_type": "open_air",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "source-do-rady-voknoviny-1990",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-voknoviny-1990",
+        "role": "historical_venue_or_event_source",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Dobový program uvádí pouze název areálu a město; přesná adresa ani konkrétní poloha pódia nejsou v použitém prameni specifikovány."
+  }
+]
