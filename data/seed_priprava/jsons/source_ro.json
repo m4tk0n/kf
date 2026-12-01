@@ -1,0 +1,37 @@
+[
+  {
+    "type": "source",
+    "key": "source-rockfest-ct-history",
+    "url": "https://art.ceskatelevize.cz/360/normalizacni-hudebni-festivaly-vykladni-skrin-i-drobny-hrebik-do-rakve-rezimu-wjFu9",
+    "url_hash": null,
+    "domain": "art.ceskatelevize.cz",
+    "title": "Normalizační hudební festivaly – Rockfest, Česká televize",
+    "source_type": "historical_festival_article",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek uvádí první ročník Rockfestu v červnu 1986 v Paláci kultury a každoroční třídenní přehlídku v letech 1986–1989.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-happyend-rockfest-1986",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "ČT datuje první ročník Rockfestu do června 1986."
+      },
+      {
+        "entity_key": "event-happyend-rockfest-1986",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "ČT uvádí konání prvního ročníku v Paláci kultury."
+      },
+      {
+        "entity_key": "event-happyend-rockfest-1987",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "ČT uvádí Rockfest jako každoroční přehlídku v Paláci kultury v letech 1986–1989."
+      }
+    ]
+  }
+]
