@@ -104,7 +104,8 @@
       "event-radegast-rockfest-ostrava-1987",
       "event-radegast-rockfest-1988-04-01",
       "event-radegast-majales-pardubice-1990-05-01",
-      "event-radegast-prostejov-cechovice-1990"
+      "event-radegast-prostejov-cechovice-1990",
+      "event-radegast-ostrava-druzba-unknown-date"
     ],
     "sources": [
       {
@@ -189,6 +190,16 @@
         "supports": [
           "description",
           "members"
+        ]
+      },
+      {
+        "source_key": "source-radegast-ct-klec-druzba",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "event_ids"
         ]
       }
     ],
