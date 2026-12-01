@@ -1,6 +1,6 @@
 # K&F – živý stav a deník rekurzivního výzkumu
 
-> **Aktuální katalogové indexy:** kapely `_index_band.json`; akce samostatně podle roku `_index_event_YYYY.json`; místa `_index_venue.json`; číselné řady `_counters.json`. Zdroje jsou v `source_*.json`. Společný `_index.json` a `_status.json` se nepoužívají. Starší odkazy v historických záznamech jsou archivní a nejsou návodem pro nové zápisy.
+> **Aktuální katalogové pomocné soubory:** společný `_index.json` (stabilní textové klíče a cesty), typové indexy `_index_band.json`, `_index_event_YYYY.json`, `_index_venue.json` (číselná ID), `_counters.json` (číselné řady), `_status.json` (aktivní výzkumný stav) a samostatné zdrojové soubory `source_*.json`. Všechny jsou uloženy v `data/seed_priprava/jsons/`.
 
 ## Aktuální checkpoint – starší české punkové kořeny (1. 12. 2026)
 
@@ -9,7 +9,7 @@
 - **První uložená jednotka:** tři profily kapel a deset zdrojů v `jsons/`. Zdrojové vazby, jedinečnost klíčů a index byly ověřeny.
 - **Původní pořadí práce:** Bon Pari → HNF → Soukromey pozemek. Aktuálně je samostatně aktivní historická větev IQ:60; po jejím zpracování se výzkum vrátí k dalším otevřeným kořenům.
 - **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané prioritní kapely.
-- **Ukládání:** aktivní profily v `band/`, akce v `event/`, místa v `venue/`, zdroje v `source_*.json`; po změně aktualizovat příslušný typový index a při novém ID také `_counters.json`.
+- **Ukládání:** nové číslované profily v `band/`, akce v `event/`, místa v `venue/`; zdroje v `source_*.json`. Po změně aktualizovat společný `_index.json`, příslušný typový index a při novém ID také `_counters.json`; po ověření jednotky aktualizovat `_status.json`.
 - **Produkční import:** zakázán. Produkční data se nemění.
 
 ## Bon Pari – první přesně datované pražské koncerty (1. 12. 2026)
@@ -179,7 +179,7 @@ Tato část je append-only. Každý nový záznam přidej na začátek nebo kone
 Po navázání práce proveď vždy v tomto pořadí:
 
 1. Načti tento soubor a zjisti poslední commit a stav úlohy.
-2. Načti `_counters.json`, `_index_band.json`, všechny existující `_index_event_YYYY.json` a `_index_venue.json`; pro danou větev otevři pouze odpovídající záznamy. Zdroje dohledávej v `source_*.json`.
+2. Načti `_index.json`, `_counters.json`, `_status.json`, `_index_band.json`, všechny existující `_index_event_YYYY.json` a `_index_venue.json`; pro danou větev otevři odpovídající záznamy. Zdroje dohledávej v `source_*.json` a jejich mapě `sources` v `_index.json`.
 3. Ověř, že poslední dokončená jednotka je v datech skutečně přítomna a její reference jsou platné.
 4. Zkontroluj sekci „Právě prohledávám“ a pokračuj přesně dalším uvedeným dotazem.
 5. Pokud se stav dokumentu a katalogu rozcházejí, za pravdivý považuj uložený katalog a oprav checkpoint; nikdy nevymýšlej chybějící data.
