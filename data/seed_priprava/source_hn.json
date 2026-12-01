@@ -1052,5 +1052,132 @@
       "Marxova_Tchyne_performance_at_Rock_Hill_1991-10-04",
       "historical_venue_identity"
     ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-havirov-chronicle-2019",
+    "name": "Kronika města Havířova 2019 – únorový diář",
+    "url": "https://www.kronikahavirov.cz/lib/exe/fetch.php?media=kronika%3A2019%3Apriloha_3_diar_kronikarky.pdf",
+    "domain": "kronikahavirov.cz",
+    "title": "Příloha č. 3 Kroniky města Havířova – Z diáře kronikářky",
+    "source_type": "municipal_chronicle",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "event_2019-02-09",
+      "event_name_Rock_and_roll_v_srdci",
+      "benefit_for_Dalibor",
+      "complete_lineup_IQ60_Vixlajvant_Sorefingers_Panthenol",
+      "venue_Stolarna"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-iq60-bandzone-2019",
+    "name": "IQ:60 – koncertní archiv Bandzone 2019",
+    "url": "https://bandzone.cz/iq60?at=gig&gy=2019",
+    "domain": "bandzone.cz",
+    "title": "IQ:60 – archiv proběhlých koncertů 2019",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "event_2019-02-09",
+      "time_19:00",
+      "venue_Stolarna",
+      "lineup_Vixlaivant_Sorefingers_Panthenol"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-panthenol-bandzone-2019",
+    "name": "Panthenol – koncertní archiv Bandzone 2019",
+    "url": "https://bandzone.cz/panthenol?at=gig&gy=2019",
+    "domain": "bandzone.cz",
+    "title": "Panthenol – archiv proběhlých koncertů 2019",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "event_2019-02-09",
+      "time_19:00",
+      "venue_Stolarna",
+      "lineup_IQ60_Vixlaivant_Sorefingers"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-vixlaivant-bandzone",
+    "name": "Vixlaivant – profil Bandzone",
+    "url": "https://bandzone.cz/vixlaivant?at=info",
+    "domain": "bandzone.cz",
+    "title": "Vixlaivant",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "band_name",
+      "city_Havirov",
+      "genres_rock_punk",
+      "band_identity"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-sorefingers-bandzone",
+    "name": "Sorefingers – profil Bandzone",
+    "url": "https://bandzone.cz/sorefingers",
+    "domain": "bandzone.cz",
+    "title": "Sorefingers",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "band_name",
+      "city_Havirov",
+      "genre_rock_grunge"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-panthenol-official",
+    "name": "Panthenol – oficiální historie kapely",
+    "url": "https://www.kapela-panthenol.cz/kapela/",
+    "domain": "kapela-panthenol.cz",
+    "title": "Příběh naší kapely – Panthenol",
+    "source_type": "official_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "band_name",
+      "origin_Tisnov",
+      "formed_1990",
+      "genre_punk_rock",
+      "activity_return_2012",
+      "first_return_concert_2013-01-12"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-sorefingers-havirov-2017",
+    "name": "Kronika města Havířova 2017 – Festiválek v Letním",
+    "url": "https://www.kronikahavirov.cz/lib/exe/fetch.php?media=kronika%3A2017%3Akronika_mesta_havirova_2017.pdf",
+    "domain": "kronikahavirov.cz",
+    "title": "Kronika města Havířova 2017",
+    "source_type": "municipal_chronicle",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "Sorefingers_formed_around_2010",
+      "Sorefingers_rock_grunge_genre",
+      "Vixlaivant_and_IQ60_historical_context"
+    ]
   }
 ]
