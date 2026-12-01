@@ -56,6 +56,16 @@
           "bands",
           "description"
         ]
+      },
+      {
+        "source_key": "source-rockfest-ct-history",
+        "role": "historical_festival_article",
+        "supports": [
+          "year",
+          "city",
+          "venue_key",
+          "description"
+        ]
       }
     ],
     "notes": null,
