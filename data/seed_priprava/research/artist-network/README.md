@@ -369,4 +369,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - **1988 – Бджола-88 / Vítr přeměn, Dněpropetrovsk:** Pavel Štěpán v novém svědectví pro Paměť národa uvádí, že HNF na festivalu Vítr přeměn vystoupili dvakrát a získali ocenění za energii. Organizátor Valerij Ljubčenko v retrospektivním článku ZN.ua potvrzuje, že jeho druhý mezinárodní festival Бджола-88 nesl také název Ветер перемен. Petr Štěpán v iDNES nezávisle potvrzuje koncert HNF v Dněpropetrovsku roku 1988 v zaplněné sportovní hale; její konkrétní název neznáme. Event `event-hnf-bdzola-88-dnepropetrovsk-unknown` proto obsahuje jen obecný textový údaj sportovní hala, bez venue_key a adresy.
 - **Henčov 1985 – oprava line-upu:** ČT potvrzuje koncertní premiéru Závodničky 5 v Henčově a její další koncerty ve Zborné a Pístově. Založen profil `band-zavodnicka-5`. Podle Pavla Štěpána byl Sidol na Henčov původně pozván, ale Bedřich Musil nedorazil a Petr Štěpán jej pro tento večer zastoupil v sestavě Vylízaný palice; Sidol proto změněn z confirmed na announced. Doplněna původní sestava Sidolu: Pavel Štěpán, Leoš Kostelecký a Bedřich Musil.
 - Nově otevřené větve: dohledat úplný program a místo festivalu Бджола-88; samostatné koncerty HNF v Pístově a Jíříně; přesné údaje k oběma premiérám programů.
-- Aktuální počty: **275 kapel, 143 akcí, 120 míst, 353 zdrojů**. Všechny entity pending. Produkční import zakázán.
+- Aktuální počty: **275 kapel, 144 akcí, 120 míst, 354 zdrojů**. Všechny entity pending. Produkční import zakázán.
+
+
+### Zborná – „Vzpomínání na Sida Viciouse“ (rok neznámý)
+
+- Historický článek Punk.cz uvádí účast HNF na akci „Vzpomínání na Sida Viciouse“ dne 1. února ve Zborné u Jihlavy. Rok, fyzické místo a další line-up nejsou uvedeny.
+- Přidán samostatný event `event-hnf-sid-vicious-memorial-zborna-unknown-year`, oddělený od premiéry HNF 2. 11. 1985. `date_from` a `date_to` zůstávají null; rok nebude odhadován.
+- Otevřena úloha `verify-hnf-sid-vicious-memorial-zborna-year` pro dohledání původního článku Vokno, roku, sálu a line-upu.
+- Aktuální počty: **275 kapel, 144 akcí, 120 míst, 354 zdrojů**. Všechny entity pending. Produkční import zakázán.
