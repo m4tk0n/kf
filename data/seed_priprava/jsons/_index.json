@@ -3,6 +3,18 @@
     "band-vision-days-cz": {
       "type": "band",
       "file": "band_vision-days_cz.json"
+    },
+    "band-bon-pari-cz": {
+      "type": "band",
+      "file": "band_bo-pari_cz.json"
+    },
+    "band-hrdinove-nove-fronty-cz": {
+      "type": "band",
+      "file": "band_hrdinove-nove-fronty_cz.json"
+    },
+    "band-soukromey-pozemek-cz": {
+      "type": "band",
+      "file": "band_soukromey-pozemek_cz.json"
     }
   },
   "events": {},
@@ -20,6 +32,38 @@
     "source-vision-days-official-contact": {
       "type": "source",
       "file": "source_vi.json"
+    },
+    "source-bon-pari-projektpunk": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-ct": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-punkcz": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-hnf-ct": {
+      "type": "source",
+      "file": "source_hn.json"
+    },
+    "source-hnf-bandzone": {
+      "type": "source",
+      "file": "source_hn.json"
+    },
+    "source-hnf-punkcz": {
+      "type": "source",
+      "file": "source_hn.json"
+    },
+    "source-soukromey-pribram-2014": {
+      "type": "source",
+      "file": "source_so.json"
+    },
+    "source-soukromey-pribram-2019": {
+      "type": "source",
+      "file": "source_so.json"
     }
   }
 }
