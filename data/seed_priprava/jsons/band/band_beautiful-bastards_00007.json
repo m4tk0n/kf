@@ -1,28 +1,104 @@
 {
   "type": "band",
   "id": "00007",
+  "key": "band-beautiful-bastards-sk",
   "identity_id": "00007",
   "name": "Beautiful Bastards",
+  "aliases": [
+    "Beautiful Beasts"
+  ],
   "city": "Topoľčany",
   "country": "SK",
+  "formed": 2014,
   "genres": [
     "punk rock"
   ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
     {
       "type": "bandzone",
       "url": "https://bandzone.cz/beautifulbastards"
     }
   ],
+  "logo_url": null,
   "description": {
     "period": "2014-",
-    "text": "Slovenská punkrocková kapela z Topoľčan. Profil kapely uvádí vznik v roce 2014 a dřívější název Beautiful Beasts."
+    "text": "Slovenská punkrocková kapela z Topoľčan založená v roce 2014. Původně používala název Beautiful Beasts. Projekt vznikl z iniciativy Harwyho; po koncertě v Topoľčanech v létě 2014 se ustálil v novém místním obsazení. Debutový album Gentlemen on Hunt vyšlo v roce 2015. V roce 2017 se sestava ustálila kolem Harwyho, Rasťa, Bora a Maya. Bandzone uvádí vydání S Krvou Bastarda (2020) a EP Dokonalý svet (2025). První koncert není v dostupném profilu přesně datován."
   },
-  "discography": [],
+  "first_concert": {
+    "date": null,
+    "period": "léto 2014",
+    "event_name": null,
+    "city": "Topoľčany",
+    "venue_id": null,
+    "note": "Profil zmiňuje koncert v Topoľčanech v létě 2014 jako milník změny sestavy, neprokazuje však, že šlo o úplně první koncert."
+  },
+  "members": [
+    {
+      "name": "Harwy",
+      "role": "kytara, zpěv",
+      "period": "od 2014",
+      "status": "current"
+    },
+    {
+      "name": "Rasťo",
+      "role": "bicí",
+      "period": "od 2015",
+      "status": "current"
+    },
+    {
+      "name": "Boro",
+      "role": "baskytara, vokály",
+      "period": "od 2017",
+      "status": "current"
+    },
+    {
+      "name": "Mayo",
+      "role": "sólová kytara",
+      "period": "od 2017",
+      "status": "current"
+    },
+    {
+      "name": "Feďo",
+      "role": "bicí",
+      "period": "2014–2015",
+      "status": "former"
+    },
+    {
+      "name": "Mišo",
+      "role": "kytara",
+      "period": "přibližně 2014–2017",
+      "status": "former"
+    }
+  ],
+  "discography": [
+    {
+      "year": 2015,
+      "title": "Gentlemen on hunt",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "S Krvou Bastarda",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2025,
+      "title": "Dokonalý svet (EP limitovaná edícia)",
+      "format": "EP",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://bandzone.cz/beautifulbastards",
-      "note": "Profil kapely dokládá název, punkrockový žánr, Topoľčany a informace o vydaných nahrávkách."
+      "note": "Profil kapely: historie 2014–2019, původní název, sestava, diskografie a město."
+    },
+    {
+      "url": "https://bandzone.cz/koncert/557847-bratislava-majestic-music-club-punkrock-on-the-road-tour-2026",
+      "note": "Doložení účasti Beautiful Bastards na bratislavské zastávce turné."
     }
   ],
   "email": null,
