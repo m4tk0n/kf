@@ -1,0 +1,95 @@
+[
+  {
+    "type": "event",
+    "key": "event-bella-fica-pod-lampou-2008-11-22-plzen",
+    "name": "Sex Deviants, Punk Floid, Kohout plaší smrt a Bella Fica",
+    "name_normalized": "sexdeviantspunkfloidkohoutplasismrtabellafica",
+    "event_type": "concert",
+    "date_from": "2008-11-22",
+    "date_to": "2008-11-22",
+    "time_start": "21:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-divadlo-pod-lampou-plzen",
+    "venue": "Divadlo pod lampou",
+    "address": null,
+    "postal_code": null,
+    "description": "Program Divadla pod lampou uvádí koncert od 21:00: Sex Deviants, Punk Floid, Kohout plaší smrt a hostující Bella Fica.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-sex-deviants",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      },
+      {
+        "band_key": "band-kohout-plasi-smrt",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.93,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-podlampu-2008-program",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "venue_event_program",
+    "checked_at": "2026-12-01",
+    "notes": "Předkoncertní program dokládá ohlášení, nikoli skutečné odehrání."
+  }
+]
