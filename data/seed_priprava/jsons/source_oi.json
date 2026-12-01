@@ -52,7 +52,7 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Retrospektiva popisuje koncert Oi Oi Hubert Macháně mezi Babaletem a MCH Bandem na festivalu v Ostrově 1984, neoficiální předkapelu Mopedu v klubu SSM Plamen na jaře 1985, další liberecké a přeloučské koncerty, derniéru 1986, vznik Oi Oi Hooligans, společný koncert s Krysou na jaře 1990, první koncert obnoveného Huberta s Třemi sestrami ve Vratislavicích a poslední koncert v červnu 1992 v Růžovém paloučku.",
+    "page_excerpt": "Retrospektiva popisuje koncert Oi Oi Hubert Macháně mezi Babaletem a MCH Bandem na festivalu v Ostrově 1984, neoficiální předkapelu Mopedu v klubu SSM Plamen na jaře 1985, další liberecké a přeloučské koncerty, derniéru 1986, vznik Oi Oi Hooligans, společný koncert s Krysou na jaře 1990, první koncert obnoveného Huberta s Třemi sestrami ve Vratislavicích a poslední koncert v červnu 1992 v Růžovém paloučku. Retrospektiva dále potvrzuje návrat Huberta Macháně na koncerty v letech 2000–2004: Summer Jam 2001, Antifest 2002 a 2004 a Průšovy kavárenské Vánoce 2003 v Paláci Akropolis.",
     "reliability": "medium",
     "links": [
       {
@@ -150,6 +150,36 @@
         "entity_type": "venue",
         "field_name": "name",
         "evidence": "Zdroj označuje místo posledního koncertu v červnu 1992 jako hospodu Růžový palouček."
+      },
+      {
+        "entity_key": "event-hubert-machane-summer-jam-2001-rc-golet",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí CD Summer Jam 2001 jako záznam z koncertu v RC Golet v Liberci."
+      },
+      {
+        "entity_key": "event-hubert-machane-antifest-svojsice-2002-08-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí vystoupení Huberta Macháně po kapelách Vibrators a Angelic Upstarts na Antifestu 2002."
+      },
+      {
+        "entity_key": "event-hubert-machane-prusovy-kavarenske-vanoce-2003",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí vystoupení Huberta Macháně s Třemi sestrami na Průšových kavárenských Vánocích 2003 v Paláci Akropolis."
+      },
+      {
+        "entity_key": "event-antifest-svojsice-2004-08-06-07",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí vystoupení Huberta Macháně po GBH na Antifestu 2004 ve Svojšicích."
+      },
+      {
+        "entity_key": "venue-palac-akropolis-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí Palác Akropolis jako místo Průšových kavárenských Vánoc 2003."
       }
     ]
   }
