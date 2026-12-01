@@ -1,5 +1,14 @@
 # Artist Network – pracovní checkpoint
 
+## Aktuální pokračování – Znouzectnost (1. 12. 2026)
+
+- Výchozí kapela: Znouzectnost (ZNC), Plzeň, založena 1986; zakládající sestava Caine, Déma, Golda a Jožžin. Kořeny přes Kuličkové ložisko a Zastávku Mileč.
+- Zpracován výběr koncertní chronologie 1986–1988: první veřejné vystoupení v klubu OKO (26.11.1986), I. Hodokvas (5.9.1987), Božkov (29.9.1987), Oko a Koterov (listopad 1987), Dasnice (únor 1988), Opatov (11.6.1988), Dýšina, Sokolka u Plas, Karlovy Vary, městské kolo Rockfestu 1988 a nahrávání Happy Xmas v Sboru Karla Farského.
+- Hloubka 3: Znouzectnost → punkový koncert Opatov 11.6.1988 → Masomlejn → již evidovaný Rockový kolotoč, Mladá Garda, Bratislava 11.4.1987.
+- Přidány minimální profily dalších doložených účinkujících a tři fyzická místa: VŠ klub OKO, KD Šeříkovka a Sbor Karla Farského. U neurčitých lokalit Božkov, Opatov, Dasnice a dalších nebylo vymyšleno konkrétní venue.
+- Otevřené: úplný line-up Opatova a prvního Oka; další koncerty 1988; rozpor v datu posledního koncertu sestavy s Jožžinem (25. vs 29.9.1987). Produkční import zakázán.
+
+
 ## Aktuální pokračování – Zastávka Mileč (1. 12. 2026)
 
 - Aktivní výchozí kapela: Zastávka Mileč (Plzeň, punk, 1983–1984). Základní sestavu tvořili Déma, Jožžin a Bowí.
