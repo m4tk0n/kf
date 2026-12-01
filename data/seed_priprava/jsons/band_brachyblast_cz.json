@@ -30,7 +30,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-iq60-tranovice-showcase-unknown-year"
+      "event-iq60-tranovice-showcase-unknown-year",
+      "event-radegast-ostrava-druzba-unknown-date"
     ],
     "sources": [
       {
@@ -48,6 +49,16 @@
         "supports": [
           "name",
           "city",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-radegast-ct-klec-druzba",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "description",
           "event_ids"
         ]
       }
