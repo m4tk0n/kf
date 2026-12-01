@@ -9,7 +9,8 @@
     "city": "Příbram",
     "city_id": null,
     "genres": [
-      "punk"
+      "punk",
+      "Oi! punk"
     ],
     "genre": "punk",
     "genre_id": null,
@@ -30,7 +31,11 @@
     ],
     "formed": 1999,
     "members": [],
-    "discography": [],
+    "discography": [
+      "Krvavá svoboda (2004)",
+      "...slepé vítězství (2005)",
+      "Rouhání (2010)"
+    ],
     "event_ids": [],
     "sources": [
       {
@@ -51,6 +56,7 @@
           "city",
           "formed",
           "description",
+          "genres",
           "discography"
         ]
       }
