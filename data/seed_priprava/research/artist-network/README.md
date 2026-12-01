@@ -1049,3 +1049,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Čajovna ve Vtelně není automaticky sloučena s později uváděnou Čajovnou Óm; historická identita a přesná adresa zůstávají otevřené.
 - Hrana 1: Do řady! → jednotlivé eventy. Hrana 2: event → venue + doložený celý line-up. Koncertní historie nově objevených spoluúčinkujících se dále nerozvíjí.
 - Produkční import zakázán.
+
+
+### Do řady! – koncerty 1999 (1. 12. 2026)
+
+- **11. 6. 1999 – Hrob, Praha:** archiv odehraných koncertů Totálního nasazení uvádí Do řady! a Peshatu jako další účinkující. Zapsán celý line-up Totální nasazení + Do řady! + Peshata, event `event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11`, venue `venue-hrob-praha`.
+- **1. 10. 1999 – Industry, Praha:** tentýž archiv uvádí Do řady! a No Feeling. Zapsán line-up Totální nasazení + Do řady! + No Feeling, event `event-do-rady-totalni-nasazeni-praha-industry-1999-10-01`, venue `venue-industry-praha`.
+- Obě položky jsou v sekci odehraných koncertů, proto mají `event_status: occurred`. Založeny minimální profily Peshata a No Feeling; jejich další koncertní historie se nerozšiřuje.
+- U Hrobu ani Industry nebyla bezpečně ověřena přesná adresa pro rok 1999, proto zůstává prázdná. Pozdější adresa Industry55 Vinohradská 40 není bez dalšího důkazu přenesena do záznamu z roku 1999.
+- Hrana 1: Do řady! → koncert. Hrana 2: koncert → venue a celý line-up. Produkční import zakázán.
