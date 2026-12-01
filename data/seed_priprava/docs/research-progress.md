@@ -1037,3 +1037,13 @@ Aktuální počty po dávce: **279 kapel, 147 akcí, 120 míst, 363 zdrojů**.
 - Produkční import neproveden.
 
 Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
+
+
+## Bon Pari – historická vazba na E!E (2026-12-01)
+
+- **Bon Pari → E!E:** ČT Bigbít, Punk.cz a regionální zpráva potvrzují, že vystupování Bon Pari bylo hlavním impulsem ke vzniku příbramské punkové kapely E!E na podzim 1987. Existující profil E!E byl doplněn o původní sestavu a vazbu na Bon Pari.
+- **Koncertní premiéra E!E:** zapsán event `event-ee-premiere-podarilu-1988-01-pribram` v hospodě U Podařilů v Příbrami. ČT Bigbít a Punk.cz uvádějí leden 1988, Zprávy Příbram léto 1988; přesný den a datum zůstávají null do ověření.
+- **Místo:** přidáno historické venue `venue-hospoda-u-podarilu-pribram` na náměstí T. G. Masaryka. Městský zpravodaj lokalizuje historický hotel/hostinec U Podařilů na západní frontě náměstí; číslo popisné není doloženo.
+- Cesta hloubky 3: Bon Pari → E!E (historický vliv) → koncertní premiéra E!E → Hospoda U Podařilů. Žádný produkční import.
+- Další úkol: ověřit leden vs. léto 1988 a projít koncertní historii Bon Pari 1983–1986 včetně dvojkoncertů Na Chmelnici a v Gongu.
+- Po dávce: **294 kapel, 160 akcí, 124 míst, 376 zdrojů**.
