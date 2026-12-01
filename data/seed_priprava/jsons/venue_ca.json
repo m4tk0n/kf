@@ -1,0 +1,44 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-cajovna-vtelno",
+    "name": "Čajovna",
+    "name_normalized": "cajovna",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Vtelno u Mostu",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Čajovna ve Vtelně u Mostu, uváděná jako místo koncertu Houby a Do řady! dne 10. 10. 1998.",
+    "operator": null,
+    "venue_type": "tea_house",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "source-do-rady-houba-archive-1998",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-houba-archive-1998",
+        "role": "historical_event_source",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Archiv koncertů uvádí pouze název Čajovna. Pozdější zdroje zmiňují ve Vtelně také Čajovnu Óm, ale bez přímého důkazu není tato historická položka automaticky sloučena s pozdějším názvem ani adresou."
+  }
+]
