@@ -1228,3 +1228,13 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Celkem je nyní dokončeno **102 z 141 profilů**: ID 00001–00060 a 00100–00141.
 - Zbývá prověřit **39 profilů: ID 00061–00099**.
 - Další pokračování od **ID 00061**. Změny jsou pouze v seed přípravě, produkční import neproběhl.
+
+
+## Dokončení kompletního auditu všech profilů kapel (1. 12. 2026)
+
+- Dokončen audit **141/141 profilů** uvedených v `data/seed_priprava/jsons/_index_band.json`.
+- Každý profil byl samostatně zkontrolován proti veřejným zdrojům. Podle dostupnosti byly doplněny a opraveny biografie, původ a lokalita, žánry, období činnosti, sestavy v textu, diskografie, oficiální weby, sociální a streamovací profily, veřejné kontakty a zdroje.
+- Neověřené údaje nebyly doplňovány odhadem. U kapel, u nichž nebyla veřejná diskografie, kontakt, aktuální sestava nebo přesné město dohledatelné, zůstávají tyto položky prázdné nebo je omezení vysvětleno v popisu.
+- Opraveny chybějící profilové soubory v indexu pro Pražský výběr (00058), Altın Gün (00081), Vrbovskí víťazi (00086), Drť (00089), Veľká Potreba (00092) a Zohra – Afghan Women's Orchestra (00094). Odstraněny duplicitní neindexované varianty názvů souborů.
+- Závěrečná kontrola GitHub stromu: **141 položek v indexu, 141 souborů kapel, 0 chybějících indexových souborů a 0 neindexovaných souborů**.
+- Všechny změny zůstávají v `data/seed_priprava/`. Produkční import ani nasazení do produkce nebylo provedeno.
