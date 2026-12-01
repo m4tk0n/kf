@@ -291,7 +291,7 @@
         "evidence": "Reportáž uvádí závěrečnou kapelu Druhá směna kovošrotu."
       }
     ],
-    "notes": "Rok vydání/reportáže a přesné datum akce nejsou z OCR bezpečně určitelné. ČT uvádí Třanovice také v koncertní sezóně IQ:60 roku 1983; nelze potvrdit, zda jde o tutéž přehlídku."
+    "notes": "Voknoviny 1988/04 přinášejí reportáž o hudební přehlídce v Třanovicích na začátku října, ale neuvádějí rok konání. Nelze ji ztotožnit s prvním minifestivalem z roku 1982; akademická práce dokumentuje samostatné ročníky 1982, 1983, 1985 a 1986, ale přesné přiřazení reportáže k jednomu z nich není doloženo."
   },
   {
     "type": "source",
@@ -388,5 +388,59 @@
       }
     ],
     "notes": "Sekundární místní katalog; aktuální adresa sama o sobě nedokazuje historickou adresu v roce 2019."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-pamet-naroda-kiss",
+    "url": "https://www.pametnaroda.cz/cs/kiss-radomir-1962",
+    "url_hash": null,
+    "domain": "pamětnároda.cz",
+    "title": "Radomír Kiss – Paměť národa: životopis a fotogalerie",
+    "source_type": "oral_history_and_photo_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Životopis uvádí, že Radomír Kiss pořádal v letech 1982 a 1983 hudební festivaly na statku své babičky v Třanovicích. Fotogalerie označuje IQ60 jako kapelu, která vystoupila na festivalu v Třanovicích (1982).",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-iq60-tranovice-festival-1982",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Popisek fotografie v galerii výslovně označuje IQ60 za kapelu, která vystoupila na festivalu v Třanovicích v roce 1982."
+      },
+      {
+        "entity_key": "event-iq60-tranovice-festival-1982",
+        "entity_type": "event",
+        "field_name": "description",
+        "evidence": "Životopis uvádí festivaly na statku babičky Radomíra Kisse v Třanovicích v letech 1982 a 1983."
+      }
+    ],
+    "notes": "Fotografický archiv pamětníka zveřejněný Post Bellum. Jednotlivé popisky fotografií jiných kapel mohou mít časové nesrovnalosti oproti akademické práci; pro tento event je použita pouze přímá popiska IQ60."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-karvinsko-thesis",
+    "url": "https://theses.cz/id/pk6zk0/Dolezal_Jakub_Hudebni_scena_na_Karvinsku.txt#page=32",
+    "url_hash": null,
+    "domain": "theses.cz",
+    "title": "Jakub Doležal: Česká hudební scéna na Karvinsku v období normalizace",
+    "source_type": "academic_thesis",
+    "published_at": "2016-04-04",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Bakalářská práce popisuje třanovický minifestival pořádaný Radkem Kissem a Jiřím Fiedorem: první ročník v roce 1982 na statku, další v roce 1983, třetí po roční pauze v kulturním domě a poslední ročník v roce 1986.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-iq60-tranovice-festival-1982",
+        "entity_type": "event",
+        "field_name": "description",
+        "evidence": "Práce uvádí první ročník v roce 1982, konaný na statku v Třanovicích, s přibližně 250 návštěvníky."
+      }
+    ],
+    "notes": "Bakalářská práce Univerzity Palackého, kapitola 6.3, strany 31–32. Popisuje časovou posloupnost ročníků minifestivalu, nikoli konkrétní účast IQ:60."
   }
 ]
