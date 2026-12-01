@@ -52,7 +52,18 @@
     "band-synove-vycepu": "band_ot.json",
     "band-degradace": "band_ot.json",
     "band-doctor-pp": "band_ot.json",
-    "band-tri-sestry": "band_ot.json"
+    "band-tri-sestry": "band_ot.json",
+    "band-nauzea-orchestra": "band_np.json",
+    "band-gloster-69": "band_np.json",
+    "band-bermudsej-kvadr": "band_np.json",
+    "band-yamaha-oriental": "band_np.json",
+    "band-zavis": "band_np.json",
+    "band-tygroo": "band_np.json",
+    "band-hello-marcel": "band_np.json",
+    "band-rv-4": "band_np.json",
+    "band-1flfsoap": "band_np.json",
+    "band-frequency-illusion": "band_np.json",
+    "band-the-queues": "band_np.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -73,7 +84,8 @@
     "event-houba-vision-days-nezfales-2026-01-23-usti": "event_2026_ho.json",
     "event-punkaci-na-snehu-fest-v-2026-03-14-jihlava": "event_2026_pu.json",
     "event-spuntqane-vision-days-houba-2026-04-18-nova-role": "event_2026_sp.json",
-    "event-tri-sestry-41-let-open-air-2026-05-22-praha": "event_2026_ts.json"
+    "event-tri-sestry-41-let-open-air-2026-05-22-praha": "event_2026_ts.json",
+    "event-neco-jako-punk-do-police-2026-06-05-police": "event_2026_np.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -91,7 +103,8 @@
     "venue-dum-kultury-usti": "venue_du.json",
     "venue-delnicky-dum-jihlava": "venue_de.json",
     "venue-kulturni-dum-nova-role": "venue_kd.json",
-    "venue-a-park-ledarny-branik": "venue_ab.json"
+    "venue-a-park-ledarny-branik": "venue_ab.json",
+    "venue-zamek-police": "venue_zp.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -185,6 +198,11 @@
     "source-tri-sestry-official-band": "source_ot.json",
     "source-a-park-ledarny-official-event": "source_ab.json",
     "source-a-park-ledarny-goout-profile": "source_ab.json",
-    "source-tri-sestry-41-openair-official-recap": "source_vi.json"
+    "source-tri-sestry-41-openair-official-recap": "source_vi.json",
+    "source-neco-jako-punk-do-police-official": "source_np.json",
+    "source-neco-jako-punk-do-police-smsticket": "source_np.json",
+    "source-neco-jako-punk-do-police-darkzin": "source_np.json",
+    "source-zamek-police-darkzin-venue": "source_np.json",
+    "source-neco-jako-punk-do-police-prokulturu": "source_np.json"
   }
 }
