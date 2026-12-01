@@ -31,7 +31,9 @@
     "youtube_url": null,
     "bandcamp_url": null,
     "spotify_url": null,
-    "aliases": [],
+    "aliases": [
+      "Michael's Uncle"
+    ],
     "formed": null,
     "members": [],
     "classification": "unclassified",
@@ -43,6 +45,14 @@
         "key": "source-rockfest-88-ustr-poster",
         "role": "historical_event_lineup",
         "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-rock-bilance-88-scriptum-zine",
+        "role": "contemporary_event_report",
+        "supports": [
+          "alias",
           "event_participation"
         ]
       }
