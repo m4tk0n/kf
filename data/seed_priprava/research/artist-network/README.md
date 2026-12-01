@@ -13,7 +13,9 @@
 - První úloha: kompletní koncertní historie Vision Days za období 2020–2026.
 - První zdroje: oficiální historie https://www.visiondays.cz/historie_kapely, archiv Darkzin https://www.darkzin.cz/shlednute-kapely/vision-days/ a setlist.fm https://www.setlist.fm/setlists/vision-days-43f7abcf.html.
 - Založen profil `band-vision-days-cz` a zdroje `source-vision-days-darkzin` a `source-vision-days-official-history`. Index a zdrojové vazby byly ověřeny.
-- Hloubka 0: zatím nebyla ověřena žádná konkrétní event vazba. Další krok: první kandidátní koncert z 17. 4. 2020, následně chronologicky pokračovat celým archivem.
+- První kandidátní event: Pirates of the Pubs, Revock a Vision Days, 17. 4. 2020, Sklep music bar, Pelhřimov. Detail Darkzin uvádí 19:00, Tylovu 836 a tři účinkující, ale stránka je předkoncertní; odehrání není potvrzeno.
+- Venue kandidát: Sklep music bar, Tylova 836, Pelhřimov; Darkzin uvádí ukončení provozu v roce 2022 a GPS. Ověřit historickou identitu a stav akce.
+- Hloubka 0: žádná event vazba zatím není potvrzena. Další krok: dohledat post-event potvrzení nebo zrušení koncertu 17. 4. 2020; pak chronologicky pokračovat celým archivem.
 - Historické větve v tomto souboru zůstávají zachovány jako poznámky, nikoli jako aktivní pokračování.
 ---
 
