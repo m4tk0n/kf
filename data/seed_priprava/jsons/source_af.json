@@ -1,0 +1,107 @@
+[
+  {
+    "type": "source",
+    "key": "source-antifest-2002-freedland",
+    "url": "https://www.freedland.cz/diar/2002.htm",
+    "url_hash": null,
+    "domain": "freedland.cz",
+    "title": "Přehledný kalendář letních festivalů 2002 – Free'd'land",
+    "source_type": "historical_festival_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Přehled uvádí Anti-Society Fest ve Svojšicích u Přelouče 2.–4. 8. 2002 a zveřejňuje páteční a sobotní line-up po 20 kapelách.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-antifest-svojsice-2002-08-02",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Přehled uvádí festival 2.–4. srpna 2002."
+      },
+      {
+        "entity_key": "event-hubert-machane-antifest-svojsice-2002-08-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Stránka vypisuje páteční a sobotní program po 20 účinkujících."
+      },
+      {
+        "entity_key": "venue-antifest-svojsice",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Festival je lokalizován do Svojšic u Přelouče."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-antifest-2002-rajce",
+    "url": "https://www.rajce.idnes.cz/ftwpraha/album/antifest-no-8-svojsice-02",
+    "url_hash": null,
+    "domain": "rajce.idnes.cz",
+    "title": "Antifest No. 8 – Svojšice 2002 – fotografické album FTWPRAHA",
+    "source_type": "festival_photo_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Popis alba uvádí Antifest No. 8 ve Svojšicích 2.–3. 8. 2002 a jmenuje Bradavice, Nátěrovou hmotu a Huberta Macháně; album obsahuje 17 fotografií.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-antifest-svojsice-2002-08-02",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Název a popis alba uvádí 2.–3. srpna 2002."
+      },
+      {
+        "entity_key": "band-bradavice-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Bradavice jsou výslovně uvedeny v popisu fotografického alba."
+      },
+      {
+        "entity_key": "band-naterova-hmota-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Nátěrová hmota je výslovně uvedena v popisu fotografického alba."
+      },
+      {
+        "entity_key": "band-oi-oi-hubert-machane-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Hubert Macháně jsou výslovně uvedeni v popisu fotografického alba."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-antifest-2002-zona-a",
+    "url": "https://www.zonaa.sk/koncerty.html",
+    "url_hash": null,
+    "domain": "zonaa.sk",
+    "title": "Zóna A – oficiální archiv koncertů",
+    "source_type": "official_band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální archiv Zóny A uvádí 3. 8. 2002 vystoupení v Svojšicích na Antifestu No. VIII; to se rozchází s přehledem Free'd'land, který Zónu A zařazuje do pátečního programu 2. 8.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-antifest-svojsice-2002-08-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Oficiální koncertní archiv Zóny A potvrzuje účast na Antifestu No. VIII dne 3. 8. 2002."
+      },
+      {
+        "entity_key": "band-zona-a-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Archiv kapely uvádí Svojšice, Antifest No. VIII."
+      }
+    ]
+  }
+]
