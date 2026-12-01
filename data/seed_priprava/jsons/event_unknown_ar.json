@@ -1,0 +1,83 @@
+[
+  {
+    "type": "event",
+    "key": "event-armavir-first-show-jindrichuv-hradec-unknown",
+    "name": "První vystoupení Armaviru – Jindřichův Hradec",
+    "name_normalized": "prvni vystoupeni armaviru jindrichuv hradec",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "year": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Jindřichův Hradec",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Historická práce uvádí, že Armavir vystoupil poprvé v Jindřichově Hradci a po tomto vystoupení byla jeho činnost znovu zakázána. Přesný den, rok a konkrétní místo nejsou bezpečně určeny.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-armavir-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "academic_historical_study",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-novodur-ujep-thesis",
+        "role": "academic_historical_study",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-telex-punkcz-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-novodur-oef-history",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Rok záměrně není doplněn: UJEP klade Armavir přibližně dva roky po roce 1985; Punk.cz uvádí rok 1988; Obscene Extreme rok 1986. Všechny tři prameny se shodují, že Armavir následoval po Novoduru a předcházel Telexu. Místo v Jindřichově Hradci není identifikováno."
+  }
+]
