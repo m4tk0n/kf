@@ -874,3 +874,15 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno pět míst: Pláž Frymburk, Výstaviště Praha Holešovice, Areál Kutilka, Letní kino Žatec a Korunní pevnůstka Olomouc. U Baníckého jarmoku zůstává venue null, protože detail neuvádí konkrétní prostor.
 - U vícedenních festivalů jsou uloženi pouze jmenovitě uvedení interpreti; u Brod 1995, Dočesné, Baníckého jarmoku a Rock in Olomouc zdroj naznačuje další účinkující, takže sestavy nejsou úplné.
 - Všech šest event_status unknown, účasti announced; bez post-event důkazů nelze tvrdit, že se všechny sety odehrály. Žádný produkční import.
+
+
+## Hrdinové nové fronty – Punk Picnic 15 a historická větev (2026-12-01)
+
+- Aktivní výzkum byl na pokyn uživatele přepnut z Horkýže Slíže na HNF (Hrdinové nové fronty). Větev Horkýže Slíže se dále nerozšiřuje.
+- Založen profil Hrdinové nové fronty: punková kapela z Jihlavy, původní období 1985–1988, původní sestava Petr „Biafra“ Štěpán, Pavel „Naci“ Štěpán a Leoš „Kosťa“ Kostelecký. Profil a historické milníky dokládá Česká televize / Bigbít; Bandzone slouží jako doplňkový profil.
+- Přidán event PUNK PICNIC 15 (6. 8. 2022), Kulturní areál Kamenité, Vyšní Lhoty. PUNKGEN post-event report potvrzuje skutečné vystoupení HNF, Davové psychózy, Šanov 1 a Hasiaci prístroj; Darkzin archiv místa uvádí šestici včetně Nekultúry a AQVA SILENTIA.
+- Účasti Nekultúra a AQVA SILENTIA zůstávají announced, protože je zatím dokládá pouze archivní line-up. Časy HNF ani začátek celé akce nejsou doloženy a zůstávají null.
+- Přidáno místo Kulturní areál Kamenité, Vyšní Lhoty 159; GPS převzata z Darkzin a čeká na ověření proti oficiálnímu zdroji.
+- Nově 6 kapelních profilů, 1 event, 1 venue a 4 zdroje. Počty po zápisu: 250 kapel, 129 akcí, 113 míst, 314 zdrojů. Všechny entity pending. Produkční import zakázán.
+- Další úlohy: historické koncerty HNF 1985–1988 (Zborná, Rockfest, Rock bilance 88, Ostrava), další koncerty po návratu v roce 2022 a návaznost přes členy na XIII. století.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://bandzone.cz/hnf ; https://www.punkgen.sk/reporty.php?id=740 ; https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/ .
