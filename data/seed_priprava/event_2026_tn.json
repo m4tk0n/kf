@@ -1,0 +1,103 @@
+[
+  {
+    "type": "event",
+    "key": "event-totalaci-vision-days-2026-07-30-brno",
+    "name": "Totáči & Vision Days open air na Melodce",
+    "name_normalized": "totacivisiondaysopenairnamelodce",
+    "event_type": "concert",
+    "date_from": "2026-07-30",
+    "date_to": "2026-07-30",
+    "time_start": "18:00:00",
+    "time_end": "22:00:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "venue_key": "venue-melodka-na-strelaku-open-air-brno",
+    "venue": "Melodka na Střeláku – venkovní scéna",
+    "address": "Pisárecká 525/7a, 603 00 Brno",
+    "postal_code": "60300",
+    "description": "Společný open-air koncert před klubem Melodka na Střeláku. Program: Totální nasazení 19:00–20:15, Vision Days 20:45–22:00.",
+    "official_url": "https://bandzone.cz/koncert/562181-2026-07-30-totaci-melodka",
+    "organizer": "Sváťa - TN",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": "https://www.smsticket.cz/vstupenky/70833-totalni-nasazeni-a-vision-days-open-air-na-melodce-melodka-na-strelaku-brno",
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-30",
+        "time_play": "19:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-totalaci-vision-days-melodka-bandzone-event"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-07-30",
+        "time_play": "20:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-totalaci-vision-days-melodka-bandzone-event"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.98,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-totalaci-vision-days-melodka-bandzone-event",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "bands.time_play",
+          "venue",
+          "address",
+          "ticket_url"
+        ]
+      },
+      {
+        "key": "source-totalaci-vision-days-melodka-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-melodka-strelak-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "postal_code"
+        ]
+      },
+      {
+        "key": "source-melodka-strelak-openair-official-info",
+        "role": "official_venue_report",
+        "supports": [
+          "venue",
+          "venue_type"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_official_venue_profile",
+    "checked_at": "2026-12-01",
+    "notes": "Bandzone uvádí open-air před Melodkou na Střeláku a přesné časy obou setů. Darkzin používá starší adresu Melodky Pisárecká 270/9; aktuální oficiální web klubu potvrzuje Pisárecká 525/7a. Nezávislý report ani fotografie potvrzující skutečné odehrání nebyly nalezeny; event_status zůstává unknown a obě účasti announced."
+  }
+]
