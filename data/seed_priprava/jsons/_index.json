@@ -747,6 +747,14 @@
     "band-nvu-cz": {
       "type": "band",
       "file": "band_nvu_cz.json"
+    },
+    "band-peshata-unknown": {
+      "type": "band",
+      "file": "band_peshata_unknown.json"
+    },
+    "band-no-feeling-unknown": {
+      "type": "band",
+      "file": "band_no-feeling_unknown.json"
     }
   },
   "events": {
@@ -1177,6 +1185,14 @@
     "event-do-rady-houba-vtelno-cajovna-1998-10-10": {
       "type": "event",
       "file": "event_1998_do.json"
+    },
+    "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11": {
+      "type": "event",
+      "file": "event_1999_do.json"
+    },
+    "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01": {
+      "type": "event",
+      "file": "event_1999_do.json"
     }
   },
   "venues": {
@@ -1335,6 +1351,14 @@
     "venue-cajovna-vtelno": {
       "type": "venue",
       "file": "venue_ca.json"
+    },
+    "venue-hrob-praha": {
+      "type": "venue",
+      "file": "venue_hb.json"
+    },
+    "venue-industry-praha": {
+      "type": "venue",
+      "file": "venue_in.json"
     }
   },
   "tours": {
@@ -1933,6 +1957,10 @@
       "file": "source_do.json"
     },
     "source-nvu-bandzone": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-totalni-nasazeni-archive": {
       "type": "source",
       "file": "source_do.json"
     }
