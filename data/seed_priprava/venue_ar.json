@@ -107,5 +107,72 @@
     ],
     "verification_level": "event_listing",
     "notes": "Adresa převzata z detailu akce Darkzin; samostatné potvrzení provozovatelem zatím neprovedeno."
+  },
+  {
+    "type": "venue",
+    "key": "venue-areal-pod-lipami-letohrad-kuncice",
+    "name": "Areál Pod lipami",
+    "name_normalized": "arealpodlipami",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Letohrad-Kunčice",
+    "address": null,
+    "postal_code": null,
+    "latitude": 50.0244253,
+    "longitude": 16.5206789,
+    "website": "https://kuncice.eu/",
+    "website_domain": "kuncice.eu",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní sportovní a kulturní areál v části Kunčice města Letohrad; koná se zde festival Kunčický Kravál.",
+    "operator": "SDH Kunčice",
+    "venue_type": "open_air_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-certuf-2026-kuncicky-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "event_history"
+        ]
+      },
+      {
+        "key": "source-certuf-2026-kuncicky-darkzin",
+        "role": "venue_archive",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude",
+          "event_history"
+        ]
+      },
+      {
+        "key": "source-certuf-2026-kuncicky-tourism",
+        "role": "regional_venue_directory",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "venue_archive_and_regional_tourism_directory",
+    "notes": "Jde o areál v Letohradu-Kunčicích; neslučovat s fotbalovým hřištěm TJ Sokol v Kunčicích pod Ondřejníkem."
   }
 ]
