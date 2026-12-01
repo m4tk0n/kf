@@ -1169,3 +1169,12 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Festival 1982 není slučován s přehlídkou popsanou ve Voknovinách 1988/04. Její přesný rok zůstává neznámý; akademická chronologie pomáhá odlišit více ročníků, ale reportáž zatím nelze bezpečně přiřadit.
 - Popisky fotografií dalších kapel v galerii se v některých případech rozcházejí s akademickou chronologií; do line-upu 1982 jsou proto zařazeny pouze IQ:60.
 - Aktuální katalog po zápisu: **16 kapel, 15 akcí, 7 míst, 0 turné, 35 zdrojů**. Produkční import neproveden.
+
+
+## Oprava rozdělení event souborů podle známého roku (2026-12-01)
+
+- Opraveno chybné zařazení historických akcí IQ:60 do `event_unknown_iq.json`. U Létorocků a třanovického minifestivalu je doložen rok 1982; u Valné hromady, Ostravy-Radvanic a Hnojníku je doložen rok 1983, i když přesný den nebo měsíc není znám.
+- Záznamy byly rozděleny do `event_1982_iq.json` (2 akce) a `event_1983_iq.json` (3 akce). Do obou ročních skupin bylo přidáno pole `year`; přesná data zůstávají `date_from:null` a `date_to:null`, kde nejsou doložena.
+- `event_unknown_iq.json` nyní obsahuje pouze třanovickou přehlídku z Voknovin, u které není bezpečně znám ani rok.
+- Závazná metodika v `install/seed_research/README.md`, kapitola 10, byla zpřesněna: soubor se řadí podle doloženého roku konání, ne podle toho, zda je znám přesný den. Pole `year` nese známý rok, zatímco neznámé přesné datum zůstává null.
+- `_index.json` byl přemapován na nové soubory. Produkční import neproveden.
