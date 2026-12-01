@@ -27,6 +27,42 @@
     "band-znouzectnost-cz": {
       "type": "band",
       "file": "band_znouzectnost_cz.json"
+    },
+    "band-iq-60-cz": {
+      "type": "band",
+      "file": "band_iq-60_cz.json"
+    },
+    "band-krach-cz": {
+      "type": "band",
+      "file": "band_krach_cz.json"
+    },
+    "band-triry-chlostni-pepicek-cz": {
+      "type": "band",
+      "file": "band_triry-chlostni-pepicek_cz.json"
+    },
+    "band-radegast-cz": {
+      "type": "band",
+      "file": "band_radegast_cz.json"
+    },
+    "band-pbk-blues-cz": {
+      "type": "band",
+      "file": "band_pbk-blues_cz.json"
+    },
+    "band-brachyblast-cz": {
+      "type": "band",
+      "file": "band_brachyblast_cz.json"
+    },
+    "band-pbk-i-cz": {
+      "type": "band",
+      "file": "band_pbk-i_cz.json"
+    },
+    "band-adolf-morgenstern-cz": {
+      "type": "band",
+      "file": "band_adolf-morgenstern_cz.json"
+    },
+    "band-druha-smena-kovosrotu-cz": {
+      "type": "band",
+      "file": "band_druha-smena-kovosrotu_cz.json"
     }
   },
   "events": {
@@ -57,6 +93,26 @@
     "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26": {
       "type": "event",
       "file": "event_2014_bo.json"
+    },
+    "event-iq60-letorocky-zilina-1982-12": {
+      "type": "event",
+      "file": "event_unknown_iq.json"
+    },
+    "event-iq60-valna-hromada-praha-1983-02": {
+      "type": "event",
+      "file": "event_unknown_iq.json"
+    },
+    "event-iq60-ostrava-radvanice-1983": {
+      "type": "event",
+      "file": "event_unknown_iq.json"
+    },
+    "event-iq60-hnojnik-1983": {
+      "type": "event",
+      "file": "event_unknown_iq.json"
+    },
+    "event-iq60-tranovice-showcase-unknown-year": {
+      "type": "event",
+      "file": "event_unknown_iq.json"
     }
   },
   "venues": {
@@ -71,6 +127,14 @@
     "venue-divadlo-pod-lampou-plzen": {
       "type": "venue",
       "file": "venue_pl.json"
+    },
+    "venue-vsd-zilina": {
+      "type": "venue",
+      "file": "venue_iq.json"
+    },
+    "venue-kulturni-dum-tranovice": {
+      "type": "venue",
+      "file": "venue_iq.json"
     }
   },
   "tours": {},
@@ -170,6 +234,30 @@
     "source-divadlo-pod-lampou-official": {
       "type": "source",
       "file": "source_bo.json"
+    },
+    "source-iq60-ct-profile": {
+      "type": "source",
+      "file": "source_iq.json"
+    },
+    "source-iq60-ostravan-interview": {
+      "type": "source",
+      "file": "source_iq.json"
+    },
+    "source-iq60-bandzone-profile": {
+      "type": "source",
+      "file": "source_iq.json"
+    },
+    "source-iq60-czechblade-interview": {
+      "type": "source",
+      "file": "source_iq.json"
+    },
+    "source-iq60-ct-rytmicka-mladez": {
+      "type": "source",
+      "file": "source_iq.json"
+    },
+    "source-iq60-voknoviny-tranovice": {
+      "type": "source",
+      "file": "source_iq.json"
     }
   }
 }
