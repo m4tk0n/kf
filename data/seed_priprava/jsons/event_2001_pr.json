@@ -96,6 +96,17 @@
           "bands",
           "event_status"
         ]
+      },
+      {
+        "source_key": "source-houba-historical-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
       }
     ],
     "notes": "Lineup podle historie akcí pořadatele Cecek Records."
