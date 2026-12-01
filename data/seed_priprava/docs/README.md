@@ -959,7 +959,7 @@ Závazná pravidla identity záznamů, mapování na produkční ID, zachování
 
 ## Průběžný stav výzkumu a obnovení po výpadku
 
-Aktuální úloha, právě prohledávané dotazy a URL, průběžné výsledky, poslední uložené soubory, commit a přesný další krok se povinně zapisují do [živého checkpointu a deníku výzkumu](research-progress.md). Po každém ověřeném zdroji, profilu, účasti nebo vazbě se výsledek ihned ukládá do JSON katalogu a indexu a současně se aktualizuje checkpoint. Větší neuložené dávky nejsou povoleny. Při ztrátě spojení se pokračuje od posledního potvrzeného GitHub commitu podle tohoto deníku; dokončené hledání se bez nového důvodu neopakuje.
+Aktuální úloha, právě prohledávané dotazy a URL, průběžné výsledky, poslední uložené soubory, commit a přesný další krok se povinně zapisují do [živého checkpointu a deníku výzkumu](research-progress.md). Po každém ověřeném zdroji, profilu, účasti nebo vazbě se výsledek ihned ukládá do JSON katalogu; následně se přegeneruje `_index.json`, provede kontrola a `_status.json` se uloží až jako poslední soubor jednotky. Větší neuložené dávky nejsou povoleny. Při ztrátě spojení se pokračuje od posledního potvrzeného GitHub commitu podle tohoto deníku; dokončené hledání se bez nového důvodu neopakuje.
 
 
 ## SQL jako základ datového modelu a rozšířené identifikátory
@@ -976,13 +976,13 @@ Každý profil kapely má vždy klíče `website_url`, `facebook_url`, `phone` a
 
 Základní SQL pole: `name`, `name_normalized`, `country_code`, `city`, `address`, `postal_code`, `latitude`, `longitude`, `website`, `facebook_url`, `confidence`, `status`, `matched_venue_id`; migrace doplňuje ověřování webu a Facebooku.
 
-Každé místo má vždy klíče `phone`, `web_url` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `logo_url`, `instagram_url`, `description`, `operator`, `venue_type`, `capacity`, `opened_year`, `closed_year`. `web_url` se při mapování převádí na SQL pole `website`. Historické adresy jsou samostatná fyzická místa. Období provozu na adrese se uvede jen s důkazem. GPS se nikdy neodvozuje ze středu města.
+Každé místo má vždy klíče `phone`, `website_url` a `email`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `logo_url`, `instagram_url`, `description`, `operator`, `venue_type`, `capacity`, `opened_year`, `closed_year`. `website_url` se při mapování převádí na SQL pole `website`. Historické adresy jsou samostatná fyzická místa. Období provozu na adrese se uvede jen s důkazem. GPS se nikdy neodvozuje ze středu města.
 
 ### Akce – mapování na `seed_events` a `seed_event_bands`
 
 Základní SQL pole akce: `name`, `event_type`, `date_from`, `date_to`, `time_start`, `country_code`, `city`, `venue_id`, `description`, `official_url`, `confidence`, `status`, `matched_event_id`. Vazba na místo se v pracovním JSON zapisuje přes stabilní `venue_key`, nikdy odhadnutým číselným ID.
 
-Každá akce má vždy klíče `facebook_url`, `web_url`, `email` a `phone`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `organizer`, `promoter`, `ticket_url`, `flyer_url`, `image_url`, `address`, `postal_code`. `web_url` se při mapování převádí na SQL pole `official_url`. Každá položka `bands[]` nese `band_key`, roli, pořadí, den a doložený čas vystoupení; odpovídá vazbě `seed_event_bands` (`role`, `sort_order`, `time_play`). Časy začátku a konce vystoupení lze ponechat jako rozšíření JSON, protože SQL zatím obsahuje pouze `time_play`.
+Každá akce má vždy klíče `facebook_url`, `website_url`, `email` a `phone`; pokud údaj není známý, hodnota je `null`. Dále se podle dostupnosti ukládají `organizer`, `promoter`, `ticket_url`, `flyer_url`, `image_url`, `address`, `postal_code`. `website_url` se při mapování převádí na SQL pole `official_url`. Každá položka `bands[]` nese `band_key`, roli, pořadí, den a doložený čas vystoupení; odpovídá vazbě `seed_event_bands` (`role`, `sort_order`, `time_play`). Časy začátku a konce vystoupení lze ponechat jako rozšíření JSON, protože SQL zatím obsahuje pouze `time_play`.
 
 ### Zdroje a důkazní vazby
 
