@@ -1,0 +1,1531 @@
+[
+  {
+    "type": "event",
+    "key": "event-umrti-sida-fest-2015-02-07-plzen",
+    "name": "Úmrtí Sida fest",
+    "name_normalized": "umrtisidafest",
+    "event_type": "festival",
+    "date_from": "2015-02-07",
+    "date_to": "2015-02-08",
+    "time_start": "16:00:00",
+    "time_end": "02:00:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-hospoda-pod-kopcem-plzen",
+    "venue": "Hospoda Pod Kopcem",
+    "address": null,
+    "postal_code": null,
+    "description": "Úmrtí Sida fest v plzeňském Božkově. Program 7.2.2015: Degradace, E!E, Sex Deviants, Čertůf punk, Sex Pistols Experience, S.A.S., Conflict, Inseminační stanice; po půlnoci 8.2. Hasiaci prístroj a P.U.M.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-degradace",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2015-02-07",
+        "time_play": "16:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2015-02-07",
+        "time_play": "17:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-sex-deviants",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2015-02-07",
+        "time_play": "18:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2015-02-07",
+        "time_play": "19:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-sex-pistols-experience",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2015-02-07",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2015-02-07",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-conflict",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2015-02-07",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-inseminacni-stanice",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2015-02-07",
+        "time_play": "23:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-hasiaci-pristroj",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2015-02-08",
+        "time_play": "00:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      },
+      {
+        "band_key": "band-pum",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2015-02-08",
+        "time_play": "01:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2015-umrti-sida-plzenskahudba"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2015-umrti-sida-plzenskahudba",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_program_with_times",
+    "notes": "Čertůf punk má doložený čas 19:00. Event pokračuje po půlnoci do 8.2.; časy jsou převzaty z Plzeňské hudby.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-umrti-sida-fest-2018-02-03-plzen",
+    "name": "Úmrtí Sida fest 2018",
+    "name_normalized": "umrtisidafest2018",
+    "event_type": "festival",
+    "date_from": "2018-02-03",
+    "date_to": "2018-02-03",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-hospoda-pod-kopcem-plzen",
+    "venue": "Hospoda Pod Kopcem",
+    "address": null,
+    "postal_code": null,
+    "description": "Punkový mejdan v hospodě Pod Kopcem v Plzni-Božkově. Reportáž potvrzuje skutečné vystoupení deseti kapel; původně avizované Plexis a Apple Juice nakonec nehrály.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-az-naprsi-a-uschne",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-cela-pro-klarku",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-krwavy-koleno",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-zatrest",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-muerti",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-gauneri",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-hasiaci-pristroj",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2018-02-03",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-certuf-2018-umrti-sida-report"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report",
+    "notes": "Post-event report uvádí skutečně deset účinkujících. Plexis a Apple Juice byly avizovány, ale nevystoupily, proto nejsou v line-upu.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-jak-to-bylo-jak-to-je-2009-06-26-svitavy",
+    "name": "Jak to bylo… (aneb 21 let v chaosu)",
+    "name_normalized": "jaktobyloaneb21letvchaosu",
+    "event_type": "concert",
+    "date_from": "2009-06-26",
+    "date_to": "2009-06-26",
+    "time_start": "19:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Svitavy",
+    "venue_key": null,
+    "venue": "Náměstí Míru",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert k 21 letům svitavské kapely Čertůf punk v rámci Svitavských letních slavností. Program: Kenton, Magnetik a Čertůf punk.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-kenton",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2009-06-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2009-svitavy-calendar"
+        ]
+      },
+      {
+        "band_key": "band-magnetik",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2009-06-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2009-svitavy-calendar"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2009-06-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2009-svitavy-calendar"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2009-svitavy-calendar",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "municipal_event_program",
+    "notes": "Městský program uvádí datum, začátek 19:00 a Náměstí Míru. Náměstí nebylo zakládáno jako venue, protože není doložena konkrétní scéna ani přesné místo na náměstí.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-punk-hc-koncert-2025-04-11-zabreh",
+    "name": "Punk/HC koncert: Našrot + Čertůf punk + Myši v savu + Punkce + Ztracená generace",
+    "name_normalized": "punkhckoncertnasrotcertufpunkmysivsavupunkceztracenagenerace",
+    "event_type": "concert",
+    "date_from": "2025-04-11",
+    "date_to": "2025-04-11",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Zábřeh",
+    "venue_key": null,
+    "venue": "Klub Ve Zdi",
+    "address": null,
+    "postal_code": null,
+    "description": "Punk/HC koncert v Zábřehu s kapelami Našrot, Čertůf punk, Myši v savu, Punkce a Ztracená generace.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-nasrot",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2025-04-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-zabreh-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2025-04-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-zabreh-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-mysi-v-savu",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2025-04-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-zabreh-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-punkce",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2025-04-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-zabreh-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ztracena-generace",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2025-04-11",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-zabreh-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2025-zabreh-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "band_archive_event_listing",
+    "notes": "Bandzone archiv kapely uvádí datum, město, klub a program. Přesná adresa Klubu Ve Zdi zatím nebyla ověřena.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-ciro-fest-2025-04-25-praha",
+    "name": "Číro Fest 2025 (vol. 13)",
+    "name_normalized": "cirofest2025vol13",
+    "event_type": "festival",
+    "date_from": "2025-04-25",
+    "date_to": "2025-04-26",
+    "time_start": "14:00:00",
+    "time_end": "01:00:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "venue_key": "venue-modra-vopice-praha",
+    "venue": "Modrá Vopice",
+    "address": "K Žižkovu 1, Praha",
+    "postal_code": null,
+    "description": "Třináctý ročník open-air Číro Festu v areálu Modré Vopice. Program 24 kapel ve dvou dnech; Čertůf punk vystoupil v sobotu 26.4. ve 22:00.",
+    "official_url": "https://www.modravopice.eu",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-lepsi-stavy",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-emergency-brake",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-reckless",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-kohout-plasi-smrt",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-dukla-vozovna",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-apple-juice",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-budweis-drunken-bastards",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-rumble-ansamble",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2025-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ravachol",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ruined-floor",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-soulet",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vrata-hosek",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-muerti",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-pum",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 19,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 20,
+        "day": "2025-04-26",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vhs",
+        "role": "performer",
+        "sort_order": 21,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-nizka-uroven",
+        "role": "performer",
+        "sort_order": 22,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-takhle-vole",
+        "role": "performer",
+        "sort_order": 23,
+        "day": "2025-04-26",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-ciro-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2025-ciro-ct",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "multiple_event_listings_and_daily_schedule",
+    "notes": "ČT kulturní přehled a GoOut potvrzují festival a 24 účinkujících; Bandzone uvádí denní line-up a hrací čas Čertůf punk 26.4. ve 22:00. Uvedeno 23 jmen, poslední další účinkující není identifikován.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-klobucke-punkovani-2-2025-10-25-valasske-klobouky",
+    "name": "Klobucké Punkování 2",
+    "name_normalized": "klobuckepunkovani2",
+    "event_type": "concert",
+    "date_from": "2025-10-25",
+    "date_to": "2025-10-25",
+    "time_start": "19:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Valašské Klobouky",
+    "venue_key": "venue-kd-klobucan-valasske-klobouky",
+    "venue": "KD Klobučan",
+    "address": "Masarykovo náměstí 942, Valašské Klobouky",
+    "postal_code": null,
+    "description": "Punkový večer s Volantem, Zputnikem, RozpoRem, Čertůf punk a Uhol Dopadu.",
+    "official_url": "https://www.kdklobucan.cz/",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2025-10-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-klobucke-sms"
+        ]
+      },
+      {
+        "band_key": "band-zputnik",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2025-10-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-klobucke-sms"
+        ]
+      },
+      {
+        "band_key": "band-rozpor",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2025-10-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-klobucke-sms"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2025-10-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-klobucke-sms"
+        ]
+      },
+      {
+        "band_key": "band-uhol-dopadu",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2025-10-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2025-klobucke-sms"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2025-klobucke-sms",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "ticketing_and_archive",
+    "notes": "SMS Ticket a Darkzin potvrzují datum, místo a program; městský zpravodaj rovněž propagoval akci.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-detonator-punk-fest-12-2026-04-18-frydek-mistek",
+    "name": "Detonator punk fest 12",
+    "name_normalized": "detonatorpunkfest12",
+    "event_type": "festival",
+    "date_from": "2026-04-18",
+    "date_to": "2026-04-18",
+    "time_start": "17:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frýdek-Místek",
+    "venue_key": "venue-zkusebna-art-club-frydek-mistek",
+    "venue": "Zkušebna Art Club",
+    "address": "Heydukova 85, Frýdek, 738 01, Frýdek-Místek",
+    "postal_code": null,
+    "description": "Festival s kapelami Do řady!, Čertůf punk, !V.V.Ú., Vysoké napětí, Zputnik, Jediná možnosť a Otrávená generace.",
+    "official_url": "https://www.zkusebna.club/",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      },
+      {
+        "band_key": "band-zputnik",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      },
+      {
+        "band_key": "band-jedina-moznost",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      },
+      {
+        "band_key": "band-otravena-generace",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-04-18",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-detonator-ct"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-detonator-ct",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "cultural_calendar_with_full_lineup",
+    "notes": "",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-punkplugged-acoustic-fest-2026-06-12-ujezd-u-prelouce",
+    "name": "Punkplugged Acoustic Fest",
+    "name_normalized": "punkpluggedacousticfest",
+    "event_type": "festival",
+    "date_from": "2026-06-12",
+    "date_to": "2026-06-13",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Újezd u Přelouče",
+    "venue_key": null,
+    "venue": "Letní parket",
+    "address": null,
+    "postal_code": null,
+    "description": "Akustický punkový festival s Čertůf punk, SPS, E!E, !V.V.Ú., Punk Floid, Dukla Vozovna, S.A.S., Driák a Volant.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-dukla-vozovna",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-sas",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-06-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-punkplugged-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-punkplugged-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail",
+    "notes": "Bandzone uvádí místo pouze jako letní parket v Újezdě u Přelouče; bez dostatečné identifikace a adresy nebylo založeno venue.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-zatrest-fest-vo5-2026-06-20-chomoutov",
+    "name": "Zatrest Fest vo.5",
+    "name_normalized": "zatrestfestvo5",
+    "event_type": "festival",
+    "date_from": "2026-06-20",
+    "date_to": "2026-06-20",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Chomoutov",
+    "venue_key": null,
+    "venue": "Fotbalové hřiště",
+    "address": null,
+    "postal_code": null,
+    "description": "Pátý ročník punkového festivalu pořádaného kapelou Zatrest. Program: Čertůf punk, Už Jsme Doma, Punk Floid, Do řady!, Funkce šroubu, N.V.Ú., Buřinky II, 3045 mámTě rád Maruško, Inkoust Pana Boučka a Koupím Si Kulomet.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-uz-jsme-doma",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-do-rady",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-funkce-sroubu",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-nvu",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-burinky-ii",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-3045-mamte-rad-marusko",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-inkoust-pana-boucka",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-koupim-si-kulomet",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-06-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-zatrest-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-zatrest-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail",
+    "notes": "Místo je uvedeno jen jako fotbalové hřiště v Chomoutově; bez konkrétní adresy nebylo založeno venue.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-krasfest-2026-09-05-sloup",
+    "name": "Krasfest 2026",
+    "name_normalized": "krasfest2026",
+    "event_type": "festival",
+    "date_from": "2026-09-05",
+    "date_to": "2026-09-05",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Sloup",
+    "venue_key": null,
+    "venue": "Koupaliště",
+    "address": null,
+    "postal_code": null,
+    "description": "Šestý ročník festivalu v Moravském krasu. Program: Čertůf punk, E!E, !V.V.Ú. a Gate Crasher.",
+    "official_url": "https://www.krasfest.cz/",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-gate-crasher",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-krasfest-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail",
+    "notes": "Bandzone uvádí místo pouze jako koupaliště ve Sloupu; venue nebylo zakládáno bez ověření konkrétního areálu a adresy.",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-certuf-tdo-kudla-antikoncepce-2026-10-03-znojmo",
+    "name": "Čertůf punk + T.D.O. + Kudla v Zádech + Antikoncepce",
+    "name_normalized": "certufpunktdokudlavzadechantikoncepce",
+    "event_type": "concert",
+    "date_from": "2026-10-03",
+    "date_to": "2026-10-04",
+    "time_start": "21:00:00",
+    "time_end": "00:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Znojmo",
+    "venue_key": null,
+    "venue": "Jakub Tauber",
+    "address": "Pražská 1599/19, Znojmo",
+    "postal_code": null,
+    "description": "Čtyři punkové kapely: Antikoncepce, T.D.O., Čertůf punk a Kudla v Zádech. Klub se otevíral v 19:00; Čertůf punk hrál 23:05–23:55.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-antikoncepce",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-03",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-tdo",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-03",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-10-03",
+        "time_play": "23:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-kudla-v-zadech",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-10-04",
+        "time_play": "00:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-znojmo-vikendo"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-znojmo-vikendo",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_with_set_times",
+    "notes": "Vikendo označuje místo „Jakub Tauber“, což může být jméno pořadatele/provozovatele; event proto zatím nemá venue_key. Po půlnoci hraje Kudla v Zádech.",
+    "checked_at": "2026-12-01"
+  }
+]
