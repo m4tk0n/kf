@@ -35,7 +35,8 @@
       "event-houba-volant-leniwiec-praha-mlejn-2004-06-04",
       "event-houba-utulek-fest-usti-habrak-2005-06-17",
       "event-houba-josef-maranek-leniwiec-hb-effect-2006-03-10",
-      "event-houba-leniwiec-neprijaty-hovor-harrachov-2006-03-11"
+      "event-houba-leniwiec-neprijaty-hovor-harrachov-2006-03-11",
+      "event-otovicky-punk-la-sahula-otovice-2023-03-04"
     ],
     "sources": [
       {
@@ -44,6 +45,13 @@
         "supports": [
           "name",
           "country",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-otovicky-punk-2023-broumovsko",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
           "event_ids"
         ]
       }
