@@ -1,0 +1,53 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-15-minut-music-club-olomouc",
+    "name": "15 Minut Music Club",
+    "name_normalized": "15 minut music club",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Olomouc",
+    "address": "Komenského 31",
+    "postal_code": "779 00",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "http://15minutclub.cz/",
+    "facebook_url": null,
+    "phone": "+420 581 045 665",
+    "email": "produkce15minut@gmail.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Olomouci. Vznikl v roce 2006 v suterénu Tereziánské zbrojnice a v roce 2009 se přestěhoval na Komenského 31. V září 2010 zde proběhl koncert Večer legend s Hubertem Macháně, Ex-Tip a The Frustrators.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": 300,
+    "opened_year": 2006,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_report_and_venue_directory",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-15-minut-history-soundczech",
+        "role": "venue_history_and_address",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "opened_year",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-report-svornost",
+        "role": "post_event_report",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "notes": "Současná adresa Komenského 31 je doložena pro prostory po přestěhování v roce 2009; první umístění v Tereziánské zbrojnici je samostatná historická lokace, zatím bez přesné adresy."
+  }
+]
