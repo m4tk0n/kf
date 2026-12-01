@@ -1,0 +1,114 @@
+[
+  {
+    "type": "event",
+    "key": "event-radegast-prostejov-cechovice-1990",
+    "name": "Radegast a další kapely – Sokolovna Čechovice",
+    "name_normalized": "radegast a dalsi kapely – sokolovna cechovice",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": "16:00:00",
+    "time_end": null,
+    "city": "Prostějov – Čechovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-sokolovna-cechovice-prostejov",
+    "address": null,
+    "postal_code": null,
+    "description": "Dobový program uvádí koncert v Sokolovně v Prostějově-Čechovicích od 16:00 s Radegastem a dalšími kapelami.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-radegast-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-zemezluc-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-czechcore-srk-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-presovves-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-adm-cz",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-elektricka-svine-cz",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_event_listing",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-voknoviny-1990",
+        "role": "contemporary_event_listing",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "time_start",
+          "venue_key",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Voknoviny 15/1990 z 20. 4. 1990 uvádějí tento program v květnovém kalendáři, ale OCR a sazba neumožňují bezpečně přiřadit konkrétní den. Datum proto zůstává null; účasti jsou announced. Přepis názvu „Přesovves“ je nejistý a čeká na kontrolu originálního tisku.",
+    "year": 1990
+  }
+]
