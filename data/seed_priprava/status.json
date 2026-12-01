@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Zastávka Mileč – koncertní síť 1983–1984, rozšíření do hloubky 3",
+  "current_batch": "Znouzectnost – historická koncertní síť 1986–1988, hloubka 3",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -13,16 +13,17 @@
       "band-bulac",
       "band-drtimosaz",
       "band-hrdinove-nove-fronty",
-      "band-zastavka-milec"
+      "band-zastavka-milec",
+      "band-znouzectnost"
     ],
     "depth_limit": 10,
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 279,
-    "events": 147,
-    "venues": 120,
-    "sources": 363
+    "bands": 294,
+    "events": 159,
+    "venues": 123,
+    "sources": 372
   },
   "completed_paths": [
     {
@@ -1575,6 +1576,112 @@
         "band-bon-pari",
         "event-beat-salon-1983"
       ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-first-show-1986-11-26-plzen-oko"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-hodokvas-1987-09-05-bozkov"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-bozkov-1987-09-29"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-oko-1987-11-18"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-koterov-1987-11-21"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-dasnice-1988-02-20"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-opatov-1988-06-11-praha"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-dysina-plzen-zije-1988-06-18"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-sokolka-1988-07-16"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-karlovy-vary-mklub-1988-10-07"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-rockfest-city-plzen-1988-10-23"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 1,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-happy-xmas-recording-1988-12-17"
+      ]
+    },
+    {
+      "root": "band-znouzectnost",
+      "depth": 3,
+      "path": [
+        "band-znouzectnost",
+        "event-znc-opatov-1988-06-11-praha",
+        "band-masomlejn",
+        "event-rockovy-kolotoc-1987-04-11-bratislava"
+      ]
     }
   ],
   "integrity": {
@@ -2294,6 +2401,30 @@
       "depth": 3,
       "status": "open",
       "description": "Dohledat přesný den, místo konání a úplný program Beat Salonu 1983. Zatím je potvrzeno pořadí Moped (1.), Společenství Bédy Foltýna (2.) a Bon Pari (3.); ČT datuje vítězství Mopedu do prosince 1983."
+    },
+    {
+      "key": "verify-znc-opatov-1988-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat úplný line-up punkové akce v klubu Opatov 11.6.1988 a přesnou identitu/adresu klubu. Kapelní archiv uvádí ZNC, Helmutovu stříkačku, OPM, F.A.S., Do řady! a Masomlejn; F.A.S. má samostatný live záznam ze stejného data a místa."
+    },
+    {
+      "key": "expand-znc-1988-concert-history",
+      "depth": 1,
+      "status": "open",
+      "description": "Pokračovat dalšími koncerty Znouzectnosti z oficiální chronologie 1988: Studna, Ucho, KD Bílá Hora, Lipí u Manětína, Letkov, Božkov, Rockfest 1988, SPŠE Slovany a další. Ověřit místa a úplné line-upy, neduplikovat již zapsané akce."
+    },
+    {
+      "key": "verify-znc-first-show-1986-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesný úplný line-up prvního koncertu Znouzectnosti v klubu Oko 26.11.1986; archiv uvádí OPM, Tančírnu a PVC, další prameny zmiňují Odysseu jako zvukaře, nikoli nutně účinkující."
+    },
+    {
+      "key": "verify-znc-jozzin-last-concert-date",
+      "depth": 1,
+      "status": "open",
+      "description": "Oficiální stručná historie uvádí poslední vystoupení sestavy s Jožžinem 25.9.1987, koncertní chronologie však uvádí Božkov 29.9.1987 a tragickou událost po koncertě. Ověřit rozpor v datu."
     }
   ],
   "notes": [
@@ -2346,6 +2477,7 @@
     "Festival Бджола-88 / Vítr přeměn v Dněpropetrovsku dále nezávisle potvrzuje rozhovor Petra Štěpána pro iDNES: HNF zde v roce 1988 vystoupili v obrovské zaplněné sportovní hale. Do eventu doplněn pouze obecný textový údaj sportovní hala; konkrétní venue a adresa zůstávají null.",
     "Přidán samostatný kandidátní event „Vzpomínání na Sida Viciouse“ ve Zborné: historický článek Punk.cz uvádí 1. února a účast HNF, ale neuvádí rok, fyzické místo ani další line-up. Datum zůstává null a je otevřena úloha k dohledání původního textu Vokno a přesného roku. Event není sloučen s premiérou HNF 2.11.1985.",
     "K akci „Vzpomínání na Sida Viciouse“ doplněna bibliografická identifikace původního článku ve Voknu č. 11/1986 (podzim 1986), s. 37–41. Rok 1986 je nyní pravděpodobný, ale neprokázaný; event date zůstává null.",
-    "Větev Zastávka Mileč rozšířena do hloubky 3: založen profil plzeňské punkové kapely (1983–1984), zapsána její předkapelní vazba na Bon Pari a derniéra na punkové svatbě ve Slunečné (září 1984). Přes Bon Pari byla síť rozšířena na Beat Salon 1983 s pořadím Moped, Společenství Bédy Foltýna a Bon Pari. Přesná data a místa koncertů Zastávky zůstávají otevřená; nebyly vytvořeny duplicitní eventy pro dvě nedostatečně rozlišená předskakování. Žádné venue nebylo založeno bez ověřené fyzické identity. Produkční import zakázán."
+    "Větev Zastávka Mileč rozšířena do hloubky 3: založen profil plzeňské punkové kapely (1983–1984), zapsána její předkapelní vazba na Bon Pari a derniéra na punkové svatbě ve Slunečné (září 1984). Přes Bon Pari byla síť rozšířena na Beat Salon 1983 s pořadím Moped, Společenství Bédy Foltýna a Bon Pari. Přesná data a místa koncertů Zastávky zůstávají otevřená; nebyly vytvořeny duplicitní eventy pro dvě nedostatečně rozlišená předskakování. Žádné venue nebylo založeno bez ověřené fyzické identity. Produkční import zakázán.",
+    "Větev Znouzectnost rozšířena přes oficiální koncertní chronologii 1986–1988: založen první veřejný koncert v Oko (26.11.1986), I. Hodokvas a další koncerty v Božkově/Plzni (1987), Opatov (11.6.1988), Dýšina, Sokolka u Plas, Karlovy Vary, Rockfest 1988 a živé nahrávání Happy Xmas v Sboru Karla Farského. Přidány doložené line-upy a minimální profily dalších účinkujících. Třetí hrana: Znouzectnost → Opatov 11.6.1988 → Masomlejn → Rockový kolotoč 11.4.1987 (již existující event). Založena místa VŠ klub OKO, KD Šeříkovka a Sbor Karla Farského; u neurčitých míst se venue nevymýšlí. Otevřen rozpor v datu posledního koncertu Jožžina (25. vs 29.9.1987). Produkční import zakázán."
   ]
 }
