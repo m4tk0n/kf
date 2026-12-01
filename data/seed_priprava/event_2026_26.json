@@ -2665,5 +2665,650 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-stupavar-brewing-punk-2026-03-20-bratislava",
+    "name": "Stupavar Brewing Punk",
+    "name_normalized": "stupavarbrewingpunk",
+    "event_type": "concert",
+    "date_from": "2026-03-20",
+    "date_to": "2026-03-20",
+    "time_start": "18:00:00",
+    "time_end": null,
+    "city": "Bratislava",
+    "venue_key": "venue-nova-cvernovka-bratislava",
+    "venue": "Nová Cvernovka",
+    "address": "Račianska 78, 831 02 Bratislava",
+    "description": "Oficiální program Novej Cvernovky a TicketLIVE uvádějí čtyři kapely a začátek v 18:00. Akce je v ticketingu označena jako proběhlá, nezávislý post-event report nebyl nalezen.",
+    "official_url": "https://novacvernovka.eu/program/stupavar-brewing-punk",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-svablast",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-zputnik",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-stupavar-2026-nova-cvernovka",
+        "role": "official_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-stupavar-2026-ticketlive",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-nova-cvernovka-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Oficiální program Novej Cvernovky a TicketLIVE uvádějí čtyři kapely a začátek v 18:00. Akce je v ticketingu označena jako proběhlá, nezávislý post-event report nebyl nalezen.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-soya-fest-2026-06-06-lesonice",
+    "name": "Soya fest! 2026",
+    "name_normalized": "soyafest2026",
+    "event_type": "festival",
+    "date_from": "2026-06-06",
+    "date_to": "2026-06-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Lesonice u Moravského Krumlova",
+    "venue_key": "venue-soyahaus-lesonice",
+    "venue": "SoyaHaus",
+    "address": null,
+    "description": "Bandzone novinka kapely avizuje Soya fest dne 6. 6. 2026; Darkzin potvrzuje akci a venue SoyaHaus. Kompletní line-up a čas nejsou doloženy.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-dimenzia-x-2026-soya-bandzone",
+          "source-soya-fest-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-dimenzia-x-2026-soya-bandzone",
+        "role": "band_official_event_announcement",
+        "supports": [
+          "date_from",
+          "bands",
+          "city"
+        ]
+      },
+      {
+        "key": "source-soya-fest-2026-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-soyahaus-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Bandzone novinka kapely avizuje Soya fest dne 6. 6. 2026; Darkzin potvrzuje akci a venue SoyaHaus. Kompletní line-up a čas nejsou doloženy.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-mdc-barackca-dimenzia-x-2026-05-14-kosice",
+    "name": "M.D.C. [USA], Barackca [HU], Dimenzia X [SK]",
+    "name_normalized": "mdcusabarackcahudimenziaxsk",
+    "event_type": "concert",
+    "date_from": "2026-05-14",
+    "date_to": "2026-05-14",
+    "time_start": "18:00:00",
+    "time_end": "22:00:00",
+    "city": "Košice",
+    "venue_key": "venue-collosseum-club-kosice",
+    "venue": "Collosseum Club",
+    "address": "Vrátna 639/70, 040 01 Košice",
+    "description": "Oficiální program Collosseum: otevření 18:00, Dimenzia X 19:00–19:45, Barackca 20:00–20:45 a M.D.C. 21:00–22:00.",
+    "official_url": "https://collosseum.sk/2026/02/11/m-d-c-usa-barackca-hu/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-14",
+        "time_play": "19:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-mdc-2026-collosseum"
+        ]
+      },
+      {
+        "band_key": "band-barackca",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-14",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-mdc-2026-collosseum"
+        ]
+      },
+      {
+        "band_key": "band-mdc-millions-of-dead-cops",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-14",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-mdc-2026-collosseum"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-mdc-2026-collosseum",
+        "role": "official_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "bands.time_play",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-collosseum-visitkosice",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Oficiální program Collosseum: otevření 18:00, Dimenzia X 19:00–19:45, Barackca 20:00–20:45 a M.D.C. 21:00–22:00.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-benefit-pre-vlka-2026-11-06-roznava",
+    "name": "Benefit pre Vlka – VBPS, My o vlkoch, Dimenzia X",
+    "name_normalized": "benefitprevlkavbpsmyovlkochdimenziax",
+    "event_type": "concert",
+    "date_from": "2026-11-06",
+    "date_to": "2026-11-06",
+    "time_start": "18:00:00",
+    "time_end": null,
+    "city": "Rožňava",
+    "venue_key": "venue-kc-klastor-roznava",
+    "venue": "KC Kláštor",
+    "address": "Betliarska 74/2, 048 01 Rožňava",
+    "description": "Oficiální program KC Kláštor uvádí benefiční koncert-besedu od 18:00; účinkují Vydrapená Bužírka Punk System, Dimenzia X a My o vlkoch.",
+    "official_url": "https://kcklastor.sk/event/benefit-pre-vlka",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-vbps",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-vbps-2026-klastor"
+        ]
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-11-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-vbps-2026-klastor"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-11-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-vbps-2026-klastor"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-vbps-2026-klastor",
+        "role": "official_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-klastor-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Oficiální program KC Kláštor uvádí benefiční koncert-besedu od 18:00; účinkují Vydrapená Bužírka Punk System, Dimenzia X a My o vlkoch.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-benefit-pre-vlka-2026-11-07-kosice",
+    "name": "Benefit pre VLKa – Dimenzia X, My o vlkoch a Causa Motiva",
+    "name_normalized": "benefitprevlkadimenziaxmyovlkochacausamotiva",
+    "event_type": "concert",
+    "date_from": "2026-11-07",
+    "date_to": "2026-11-07",
+    "time_start": "18:00:00",
+    "time_end": null,
+    "city": "Košice",
+    "venue_key": "venue-collosseum-club-kosice",
+    "venue": "Collosseum Club",
+    "address": "Vrátna 639/70, 040 01 Košice",
+    "description": "PUNKGEN fotogalerie z 7. 11. 2026 obsahuje fotografie všech tří kapel v Collosseum; skutečné konání akce je potvrzeno.",
+    "official_url": "https://corobime.sk/udalost/benefit-pre-vlka-dimenzia-x-my-o-vlkoch-a-causa-motiva-2026-4744eef4848a",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-causa-motiva",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-07",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-benefit-vlka-2026-corobime",
+          "source-benefit-vlka-2026-punkgen"
+        ]
+      },
+      {
+        "band_key": "band-my-o-vlkoch",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-11-07",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-benefit-vlka-2026-corobime",
+          "source-benefit-vlka-2026-punkgen"
+        ]
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-11-07",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-benefit-vlka-2026-corobime",
+          "source-benefit-vlka-2026-punkgen"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "sources": [
+      {
+        "key": "source-benefit-vlka-2026-corobime",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-benefit-vlka-2026-punkgen",
+        "role": "post_event_photo_report",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-collosseum-visitkosice",
+        "role": "official_venue_profile",
+        "supports": [
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "PUNKGEN fotogalerie z 7. 11. 2026 obsahuje fotografie všech tří kapel v Collosseum; skutečné konání akce je potvrzeno.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-metla-fest-6-2026-08-15-dubnany",
+    "name": "Metla fest 6.",
+    "name_normalized": "metlafest6",
+    "event_type": "festival",
+    "date_from": "2026-08-15",
+    "date_to": "2026-08-15",
+    "time_start": "15:00:00",
+    "time_end": null,
+    "city": "Dubňany",
+    "venue_key": "venue-prirodni-areal-dubnany",
+    "venue": "Přírodní areál Dubňany",
+    "address": "Hodonínská 1680, 696 03 Dubňany",
+    "description": "Programové zdroje se rozcházejí: SMS Ticket uvádí MÄRNØ, zatímco RegionHodonínsko/Kdykde uvádějí Slavenkust. Obě varianty jsou zachovány jako announced, nikoli jako potvrzené sety. Adresní zdroje se také liší: Hodonínská 1680 vs Sportovní 1766; místní kalendáře používají Hodonínskou 1680. Event_status unknown.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-total-chaos",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-malignant-tumour",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-anti-anti-anti",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-marno",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-godnoise",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-glejt",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-catastrofy",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-disfigured-corpse",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-smsticket",
+          "source-metla-fest-2026-regionhodoninsko"
+        ]
+      },
+      {
+        "band_key": "band-slavenkust",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-08-15",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-metla-fest-2026-regionhodoninsko",
+          "source-metla-fest-2026-kdykde"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-metla-fest-2026-smsticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-metla-fest-2026-regionhodoninsko",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-metla-fest-2026-kdykde",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Programové zdroje se rozcházejí: SMS Ticket uvádí MÄRNØ, zatímco RegionHodonínsko/Kdykde uvádějí Slavenkust. Obě varianty jsou zachovány jako announced, nikoli jako potvrzené sety. Adresní zdroje se také liší: Hodonínská 1680 vs Sportovní 1766; místní kalendáře používají Hodonínskou 1680. Event_status unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
