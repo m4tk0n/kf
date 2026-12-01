@@ -93,7 +93,7 @@ data/seed_priprava/
 
 ### 4.3 Rozdělení katalogových souborů
 
-Záznamy se ukládají podle prvních dvou písmen normalizovaného názvu entity. U kapel, míst, turné a zdrojů se používá abecední skupina; **akce se navíc povinně rozdělují podle kalendářního roku začátku akce**.
+Místa, turné a zdroje se ukládají podle prvních dvou písmen normalizovaného názvu entity; kapely používají samostatné pojmenování podle normalizovaného názvu a ISO2 země. **Akce se povinně rozdělují podle kalendářního roku začátku akce**.
 
 - **Kapely:** `band_<nazev>_<iso2>.json`, například `band_the-fialky_cz.json` nebo `band_vision-days_cz.json`. Název se zapisuje jako čitelný slug normalizovaného jména: malá písmena, bez diakritiky, mezery a oddělovače se převedou na pomlčky, odstraní se interpunkce. `iso2` je malé ISO 3166-1 alpha-2 `country_code` kapely. Pokud již existuje soubor se stejným normalizovaným názvem i stejným ISO2, další dostane pořadové rozlišení před kódem země: `band_<nazev>-2_<iso2>.json`, dále `-3`, `-4` atd. Pořadí se přiděluje podle již obsazených názvů souborů; existující soubor se nepřepisuje ani neslučuje automaticky. Stejný název kapely v jiné zemi má jiný ISO2 a tedy samostatný soubor.
 - Akce: `event_<YYYY>_<písmena>.json`, například `event_2004_dp.json`, `event_2008_pu.json`.
