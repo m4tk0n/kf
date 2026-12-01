@@ -1,35 +1,271 @@
 {
   "type": "band",
   "id": "00003",
+  "key": "band-totalni-nasazeni-cz",
   "identity_id": "00003",
   "name": "Totální nasazení",
+  "aliases": [],
   "city": "Slaný",
   "country": "CZ",
+  "formed": 1990,
   "genres": [
     "punk rock",
-    "punk'n'roll"
+    "punk-metal"
   ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
     {
       "type": "official",
       "url": "https://totaci.cz/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/totalni.nasazeni"
+    },
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/totalninasazeni"
     }
   ],
+  "logo_url": null,
   "description": {
     "period": "1990-",
-    "text": "Česká punkrocková kapela ze Slaného. Oficiální web uvádí působení od roku 1990."
+    "text": "Česká punkrocková kapela ze Slaného, která vznikla roku 1990 po rozpadu školní punk-metalové skupiny Dehöt. Z původní sestavy Dehöt pokračovali Martin Janda, Svatopluk Šváb a Pavel Pospíšil (Pípa), kteří přijali nový název Totální nasazení. Aktuální oficiální sestavu tvoří Sváťa (baskytara, zpěv), P. P. Cvok / Pavel Pešata (kytara, zpěv) a Martin Semrád (bicí). Historické první vystoupení pod názvem Totální nasazení nebylo v použitých zdrojích přesně určeno."
   },
-  "discography": [],
+  "first_concert": {
+    "date": null,
+    "period": null,
+    "event_name": null,
+    "city": "Slaný",
+    "venue_id": null,
+    "note": "Oficiální historie popisuje vznik z Dehöt, ale neuvádí přesné datum ani místo prvního koncertu pod názvem Totální nasazení."
+  },
+  "members": [
+    {
+      "name": "Svatopluk Šváb (Sváťa)",
+      "role": "baskytara, zpěv",
+      "period": "od 1990",
+      "status": "current"
+    },
+    {
+      "name": "Pavel Pešata (P. P. Cvok)",
+      "role": "kytara, zpěv",
+      "period": "současná sestava",
+      "status": "current"
+    },
+    {
+      "name": "Martin Semrád",
+      "role": "bicí",
+      "period": "současná sestava",
+      "status": "current"
+    },
+    {
+      "name": "Martin Janda",
+      "role": "kytara, zpěv",
+      "period": "1990–1992",
+      "status": "former"
+    },
+    {
+      "name": "Pavel Pospíšil (Pípa)",
+      "role": "bicí",
+      "period": "1990–2008",
+      "status": "former"
+    },
+    {
+      "name": "Honza Orthober",
+      "role": "kytara",
+      "period": "1992–1994",
+      "status": "former"
+    },
+    {
+      "name": "Michel Coolman",
+      "role": "kytara",
+      "period": "2003–2004",
+      "status": "former"
+    },
+    {
+      "name": "Jan Šulgan (Šukec)",
+      "role": "kytara, zpěv",
+      "period": "2005–2008",
+      "status": "former"
+    },
+    {
+      "name": "Karel Máša (Karloss)",
+      "role": "kytara, zpěv",
+      "period": "2014–2022",
+      "status": "former"
+    },
+    {
+      "name": "Petr Žák (Franky)",
+      "role": "bicí",
+      "period": "2008–2024",
+      "status": "former"
+    }
+  ],
+  "discography": [
+    {
+      "year": 1992,
+      "title": "Dneska má svátek Marie",
+      "format": "MC",
+      "reissue": false
+    },
+    {
+      "year": 1993,
+      "title": "Bätmäni",
+      "format": "MC",
+      "reissue": false
+    },
+    {
+      "year": 1994,
+      "title": "Totální nasazení",
+      "format": "MC",
+      "reissue": false
+    },
+    {
+      "year": 1996,
+      "title": "Stínohry",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 1997,
+      "title": "Pocta době",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 1998,
+      "title": "…souhlasíš se vším?",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2000,
+      "title": "Spreyopithecus chaluhensis",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2002,
+      "title": "Crabalaganja",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2003,
+      "title": "Delta Force – Živák z Delty",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2005,
+      "title": "Když mrvy na šichtu táhnou",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2006,
+      "title": "Tak mi to PUČ!",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2007,
+      "title": "Krokodýl Ghandee",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2009,
+      "title": "Charóne, ty si nás převez…",
+      "format": "DVD",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "Best on 1990–2010",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Crazy Story",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Unplugged Unpunked Live Divadlo Slaný 2010",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2013,
+      "title": "Oceloví ptáci",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2014,
+      "title": "Zbytečnákapela.cz",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "25 let Černobílý svět",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "Unplugged Divadlo Slaný",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2016,
+      "title": "Live Rock Café 2015",
+      "format": "DVD",
+      "reissue": false
+    },
+    {
+      "year": 2019,
+      "title": "Kazoo Or Die!",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2023,
+      "title": "Totální nasazení v Lucerně",
+      "format": "CD/DVD",
+      "reissue": false
+    },
+    {
+      "year": 2026,
+      "title": "Gerontosaurus senilis",
+      "format": "CD",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
-      "url": "https://totaci.cz/",
-      "note": "Oficiální web uvádí punk rock a rok 1990."
+      "url": "https://totaci.cz/kapela",
+      "note": "Oficiální historie kapely, původ v Dehöt, současná a bývalá sestava."
+    },
+    {
+      "url": "https://totaci.cz/diskografie",
+      "note": "Oficiální diskografie včetně roků, formátů a vydavatelství."
+    },
+    {
+      "url": "https://totaci.cz/kontakty",
+      "note": "Oficiální kontaktní údaje kapely a managementu."
     },
     {
       "url": "https://totaci.cz/2026",
-      "note": "Oficiální novinky potvrzují společné turné s The Fialky a Nežfaleš, jedenáct zastávek a supporty."
+      "note": "Oficiální novinky a informace o turné 2026."
     }
   ],
-  "email": null,
-  "phone": null
+  "email": "swabians@volny.cz",
+  "phone": "+420 603 528 373"
 }
