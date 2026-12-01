@@ -1022,5 +1022,41 @@
         "evidence": "Rozhovor potvrzuje identitu Martíčka jako Martina Noska a Majkla jako Michaela Noska a doplňuje původ názvu."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-historical-concert-archive",
+    "url": "https://archiv.houba.info/koncerty.php?odehrane=ano",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – historický archiv odehraných koncertů",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Historický archiv kapely uvádí odehrané koncerty včetně data, města, místa a dalších účinkujících. V záznamech z let 1999 a 2001 dokládá účast Houby na festivalu v Kamenné u Jihlavy (19. 6. 1999) a na koncertu v Babicích u Havlíčkova Brodu (20. 10. 2001).",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-prawda-kamenna-u-jihlavy-1999-06-19",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv odehraných koncertů uvádí Houba mezi účinkujícími festivalu 19. 6. 1999 v Kamenné u Jihlavy."
+      },
+      {
+        "entity_key": "event-prawda-babice-u-pacienta-2001-10-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv odehraných koncertů uvádí Houba mezi účinkujícími koncertu 20. 10. 2001 v Babicích u Havlíčkova Brodu."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Historický koncertní archiv dokládá další účasti kapely Houba."
+      }
+    ],
+    "notes": "Archivní textové řádky zkracují některé názvy dalších kapel; při importu se doplňují pouze názvy, které lze samostatně bezpečně rozpoznat."
   }
 ]
