@@ -32,7 +32,9 @@
       "event-houba-brajgl-volant-praha-mlejn-2005-06-03",
       "event-houba-utulek-fest-usti-habrak-2005-06-17",
       "event-houba-ns-brajgl-punk-floid-aurora-hb-roxor-2005-12-10",
-      "event-houba-brajgl-vnitrni-faktor-kladno-sklipk-2006-04-07"
+      "event-houba-brajgl-vnitrni-faktor-kladno-sklipk-2006-04-07",
+      "event-houba-exnito-brajgl-chomutov-kotelna-2007-11-17",
+      "event-houba-bella-fica-brajgl-zpraku-rumburk-rc-sklep-2007-12-15"
     ],
     "sources": [
       {
@@ -42,6 +44,20 @@
           "name",
           "event_ids",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-chomutov-kotelna-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-rumburk-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
