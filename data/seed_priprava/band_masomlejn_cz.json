@@ -1,0 +1,88 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-masomlejn",
+    "name": "Masomlejn",
+    "aliases": [],
+    "country": "CZ",
+    "city": "Havířov",
+    "genres": [
+      "punk",
+      "alternative rock",
+      "hardcore punk"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1986,
+    "members": [
+      {
+        "name": "Martin Lukáš",
+        "instruments": [
+          "kytara",
+          "zpěv"
+        ]
+      },
+      {
+        "name": "Jiří Prokš",
+        "nickname": "Bobeš",
+        "instruments": [
+          "baskytara"
+        ]
+      },
+      {
+        "name": "Jiří Tibitanzl",
+        "nickname": "Ryba",
+        "instruments": [
+          "saxofon"
+        ],
+        "notes": "Dlouhodobě vypomáhal; jinak působil jako baskytarista PbK Blues."
+      },
+      {
+        "name": "Michal Lang",
+        "instruments": [
+          "bicí"
+        ]
+      },
+      {
+        "name": "Dana Kalous",
+        "instruments": [
+          "zpěv"
+        ]
+      }
+    ],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-ct-masomlejn",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "founder",
+          "members",
+          "genres",
+          "history"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ostravan-masomlejn",
+        "role": "band_history",
+        "supports": [
+          "activity",
+          "comeback",
+          "lineup_context"
+        ]
+      }
+    ],
+    "notes": "Havířovská kapela založená Martinem Lukášem v roce 1986. Česká televize uvádí původní sestavu včetně Jiřího Prokše, Michala Langa, Dany Kalous a Jiřího Tibitanzla. V prosinci 1988 vystoupila s HNF a Buřinkami II v ostravském Žaláku.",
+    "confidence": "high",
+    "status": "pending",
+    "event_ids": [
+      "event-hnf-derniere-zalak-1988-12-11"
+    ],
+    "facebook_url": null,
+    "web_url": null,
+    "email": null
+  }
+]
