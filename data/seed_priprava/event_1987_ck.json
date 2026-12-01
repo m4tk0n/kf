@@ -1,0 +1,215 @@
+[
+  {
+    "type": "event",
+    "key": "event-certovo-kolo-1987-10-26-bratislava",
+    "name": "Čertovo kolo",
+    "name_normalized": "certovokolo",
+    "event_type": "festival",
+    "date_from": "1987-10-26",
+    "date_to": "1987-10-26",
+    "time_start": null,
+    "time_end": null,
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "venue_key": "venue-sportova-hala-pasienky-bratislava",
+    "venue": "Športová hala Pasienky",
+    "address": "Trnavská cesta 29, 831 04 Bratislava, Slovakia",
+    "postal_code": "83104",
+    "description": "Jednodenní festival v bratislavské sportovní hale Pasienky. Dobový report popisuje pořadí vystoupení Krokobandu, HNF, Zóny A, Bez ladu a skladu, Krásných nových strojů, Cimentu, Tublatanky, PVO (Psích vojáků), Z kopce, Dunaje a Laury a jejích tygrů.",
+    "official_url": null,
+    "organizer": "MG Klub",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-krokoband",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report",
+          "source-hnf-certovo-kolo-zona-a"
+        ]
+      },
+      {
+        "band_key": "band-zona-a",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report",
+          "source-hnf-certovo-kolo-zona-a"
+        ]
+      },
+      {
+        "band_key": "band-bez-ladu-a-skladu",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report",
+          "source-hnf-certovo-kolo-zona-a"
+        ]
+      },
+      {
+        "band_key": "band-krasne-nove-stroje",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report"
+        ]
+      },
+      {
+        "band_key": "band-ciment",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report"
+        ]
+      },
+      {
+        "band_key": "band-tublatanka",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report",
+          "source-hnf-certovo-kolo-zona-a"
+        ]
+      },
+      {
+        "band_key": "band-psi-vojaci",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report",
+          "source-hnf-certovo-kolo-zona-a"
+        ]
+      },
+      {
+        "band_key": "band-z-kopce",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report"
+        ]
+      },
+      {
+        "band_key": "band-dunaj",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report"
+        ]
+      },
+      {
+        "band_key": "band-laura-a-jeji-tygri",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "1987-10-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-certovo-kolo-zp-report"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.99,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-certovo-kolo-zp-report",
+        "role": "contemporary_fanzine_event_report",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status",
+          "organizer"
+        ]
+      },
+      {
+        "key": "source-hnf-certovo-kolo-fragment-review",
+        "role": "contemporary_magazine_review",
+        "supports": [
+          "name",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-certovo-kolo-zona-a",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-hnf-pasienky-address",
+        "role": "official_venue_register",
+        "supports": [
+          "venue",
+          "address",
+          "postal_code"
+        ]
+      },
+      {
+        "key": "source-hnf-pasienky-architecture",
+        "role": "architectural_venue_history",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "contemporary_fanzine_report_and_independent_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Přesné datum, místo, pořadí a všech 11 účinkujících uvádí dobový report v Západočeském průseru. Koncertní archiv Zóny A nezávisle potvrzuje datum a část line-upu. PVO je dobové krycí označení Psích vojáků (Psí vojáci osobně), nikoli samostatná kapela; vazba je proto vedena na band-psi-vojaci. Pořadí je převzato z dobové reportáže. Nejde o úplný program festivalu v jiných dnech; akce je jednodenní."
+  }
+]
