@@ -587,6 +587,78 @@
     "band-the-frustrators-cz": {
       "type": "band",
       "file": "band_the-frustrators_cz.json"
+    },
+    "band-muerti-cz": {
+      "type": "band",
+      "file": "band_muerti_cz.json"
+    },
+    "band-exnito-cz": {
+      "type": "band",
+      "file": "band_exnito_cz.json"
+    },
+    "band-dezinfekce-cz": {
+      "type": "band",
+      "file": "band_dezinfekce_cz.json"
+    },
+    "band-z-niceho-nic-cz": {
+      "type": "band",
+      "file": "band_z-niceho-nic_cz.json"
+    },
+    "band-na-hadry-cz": {
+      "type": "band",
+      "file": "band_na-hadry_cz.json"
+    },
+    "band-ebony-cz": {
+      "type": "band",
+      "file": "band_ebony_cz.json"
+    },
+    "band-when-it-rains-cz": {
+      "type": "band",
+      "file": "band_when-it-rains_cz.json"
+    },
+    "band-no-disorder-cz": {
+      "type": "band",
+      "file": "band_no-disorder_cz.json"
+    },
+    "band-jana-uriel-kratochvilova-cz": {
+      "type": "band",
+      "file": "band_jana-uriel-kratochvilova_cz.json"
+    },
+    "band-delikvence-11-cz": {
+      "type": "band",
+      "file": "band_delikvence-11_cz.json"
+    },
+    "band-herdek-filek-cz": {
+      "type": "band",
+      "file": "band_herdek-filek_cz.json"
+    },
+    "band-final-flag-unknown": {
+      "type": "band",
+      "file": "band_final-flag_unknown.json"
+    },
+    "band-indian-nightmare-de": {
+      "type": "band",
+      "file": "band_indian-nightmare_de.json"
+    },
+    "band-mar-de-rabia-unknown": {
+      "type": "band",
+      "file": "band_mar-de-rabia_unknown.json"
+    },
+    "band-scandal-unknown": {
+      "type": "band",
+      "file": "band_scandal_unknown.json"
+    },
+    "band-fleas-and-lice-nl": {
+      "type": "band",
+      "file": "band_fleas-and-lice_nl.json"
+    },
+    "band-warhead-unknown": {
+      "type": "band",
+      "file": "band_warhead_unknown.json"
+    },
+    "band-oi-polloi-gb": {
+      "type": "band",
+      "file": "band_oi-polloi_gb.json"
     }
   },
   "events": {
@@ -925,6 +997,34 @@
     "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18": {
       "type": "event",
       "file": "event_2010_vk.json"
+    },
+    "event-novodur-volenice-1986-03-15-cancelled": {
+      "type": "event",
+      "file": "event_1986_te.json"
+    },
+    "event-telex-prague-competition-1989-10": {
+      "type": "event",
+      "file": "event_1989_te.json"
+    },
+    "event-telex-novodur-katovice-1996-08-31": {
+      "type": "event",
+      "file": "event_1996_te.json"
+    },
+    "event-telex-muerti-exnito-strakonice-2012-07-06": {
+      "type": "event",
+      "file": "event_2012_te.json"
+    },
+    "event-telex-dezinfekce-z-niceho-nic-dk-slavie-2012-09-15": {
+      "type": "event",
+      "file": "event_2012_te.json"
+    },
+    "event-rockovy-fest-strakonice-2016-09-03": {
+      "type": "event",
+      "file": "event_2016_ro.json"
+    },
+    "event-obscene-extreme-punk-as-fuck-2019-07-03": {
+      "type": "event",
+      "file": "event_2019_ob.json"
     }
   },
   "venues": {
@@ -1027,6 +1127,26 @@
     "venue-15-minut-music-club-olomouc": {
       "type": "venue",
       "file": "venue_15.json"
+    },
+    "venue-kulturni-dum-katovice": {
+      "type": "venue",
+      "file": "venue_ku.json"
+    },
+    "venue-letni-kino-strakonice": {
+      "type": "venue",
+      "file": "venue_le.json"
+    },
+    "venue-dk-slavie-ceske-budejovice": {
+      "type": "venue",
+      "file": "venue_dk.json"
+    },
+    "venue-ii-hradni-nadvori-strakonice": {
+      "type": "venue",
+      "file": "venue_ii.json"
+    },
+    "venue-trutnov-battlefield": {
+      "type": "venue",
+      "file": "venue_tr.json"
     }
   },
   "tours": {
@@ -1467,6 +1587,58 @@
     "source-frustrators-bandzone": {
       "type": "source",
       "file": "source_15.json"
+    },
+    "source-telex-punkcz-interview": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-czechmusic-profile": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-projektpunk-profile": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-volenice-1986-listy": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-katovice-1996-metalbreath": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-fobiazine-2012": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-strakonice-bulletin-2012": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-punkcz-2012-reunion": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-punkcz-slavie-2012": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-rockfest-2016-bulletin": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-rockfest-2016-hudebni-knihovna": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-oef-2019-schedule": {
+      "type": "source",
+      "file": "source_te.json"
+    },
+    "source-telex-oef-2019-video": {
+      "type": "source",
+      "file": "source_te.json"
     }
   }
 }
