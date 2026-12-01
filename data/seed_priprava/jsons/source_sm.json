@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-smrt-mladeho-sebevraha-punkcz",
+    "url": "https://www.punk.cz/index.asp?menu=3&pgf0=0&record=8552&tot0=45",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Smrt mladého sebevraha – Punk.cz",
+    "source_type": "band_profile_and_concert_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Historie uvádí založení v květnu 1987, první zkoušku 6. 6. 1987 ve Valašském Meziříčí, první vystoupení 27. 6. 1987 na Antirockfestu v Oskavě a sestavu Jindřich Spilka, Roman Morocz, Jiří Fiala a Jiří Čierňava.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-smrt-mladeho-sebevraha-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Punk.cz uvádí založení kapely v květnu 1987."
+      },
+      {
+        "entity_key": "band-smrt-mladeho-sebevraha-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "Punk.cz uvádí první sestavu Jindřicha Spilky, Romana Morocze, Jiřího Fialy a Jiřího Čierňavy."
+      },
+      {
+        "entity_key": "event-antirockfest-oskava-libina-1987-06-27",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Punk.cz uvádí první vystoupení 27. června 1987 na Antirockfestu v Oskavě."
+      },
+      {
+        "entity_key": "event-antirockfest-oskava-libina-1987-06-27",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Punk.cz potvrzuje první vystoupení Smrt mladého sebevraha na Antirockfestu."
+      }
+    ]
+  }
+]
