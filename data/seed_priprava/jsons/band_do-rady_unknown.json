@@ -65,7 +65,18 @@
       "event-track-brack-open-air-bilina-2013-06-15",
       "event-do-rady-ponorka-litvinov-2014-10-04",
       "event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10",
-      "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31"
+      "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+      "event-do-rady-mucha-cargo-gallery-praha-2016-01-22",
+      "event-do-rady-karlovy-vary-irska-2016-02-27",
+      "event-do-rady-stars-are-so-far-music-sklep-2016-03-12",
+      "event-do-rady-sas-pankrac-2016-09-10",
+      "event-do-rady-tour-most-vv-rock-bar-2016-10-07",
+      "event-do-rady-30let-cross-club-praha-2017-10-05",
+      "event-do-rady-vyvrhells-tynec-u-klatov-2018-03-17",
+      "event-do-rady-sas-pankrac-2018-09-15",
+      "event-do-rady-zputnik-bozak-teplice-2018-09-21",
+      "event-umrti-sida-fest-plzen-bilej-medved-2019-02-02",
+      "event-do-rady-sas-pankrac-2019-12-14"
     ],
     "sources": [
       {
@@ -304,6 +315,83 @@
       {
         "source_key": "source-do-rady-hvjezda-2015-zitteplice",
         "role": "concert_archive_or_venue_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-cargo-2016-bandzone",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-radiator-2016",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-sas-pankrac-2016",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-legalizace-most-2016",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-punk-night-cross-2017",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-punk-night-cross-2017-atlas",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-sas-2018-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-legalizace-2018-bandzone",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-sas",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-sas-pankrac-2019",
+        "role": "concert_archive_or_event_lineup",
         "supports": [
           "event_ids"
         ]
