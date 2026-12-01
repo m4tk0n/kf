@@ -438,7 +438,7 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
-- Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu, source a relation. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
+- Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu a její pole `sources[]` s URL a konkrétní poznámkou. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
 - Po každé malé ucelené jednotce práce ulož změněné datové JSON soubory a aktualizuj odpovídající typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`. Při přidělení nového číselného ID aktualizuj také `_counters.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
 - Po uložení ověř, že příslušný typový index odkazuje na správné soubory, ID jsou jedinečná, čítače odpovídají přiděleným ID a všechny vazby a povinná pole jsou konzistentní. Zdroje ověř přímo v souborech `source_*.json`.
 - Společný `_index.json` ani `_status.json` nejsou součástí aktuálního katalogu a nesmějí se vytvářet. Stav práce a přesný další krok zapisuj do `docs/research-progress.md`.
@@ -465,7 +465,7 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `band/` – profily kapel; indexuje je `_index_band.json`.
 - `event/` – koncerty a festivaly; každý kalendářní rok má vlastní index `_index_event_YYYY.json`.
 - `venue/` – fyzická místa; indexuje je `_index_venue.json`.
-- `source_*.json` – zdroje a jejich důkazní vazby; aktuálně bez samostatného source indexu.
+- Zdroje – jsou součástí jednotlivých entit v poli `sources[]`; samostatné source soubory ani source index se nepoužívají.
 - `_counters.json` – číselné řady ID pro band, venue, tour a event.
 
 ### 10.0.1 Formát pomocných souborů
@@ -475,7 +475,7 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `_index_venue.json`: `type: "venue_index"`, pole `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `venue/`.
 - `_counters.json`: číselné čítače `band`, `venue`, `tour` a `event`. Před přidělením ID vždy načti aktuální hodnotu; ID nepřiděluj podle odhadu počtu záznamů.
 - Cesty v indexech jsou relativní ke kořeni `jsons/`. Každé ID se smí v rámci příslušného typu vyskytovat pouze jednou.
-- Zdroje vyhledávej podle jejich stabilních klíčů v `source_*.json`; nevytvářej `_index_source.json`, dokud nebude takový soubor zaveden v datové struktuře.
+- Zdroje kontroluj přímo v poli `sources[]` u dotčených entit; nevytvářej samostatné source soubory ani source index.
 - Společný `_index.json` a `_status.json` se nepoužívají.
 
 ### 10.0.2 Ukládání a kontrola
@@ -759,7 +759,7 @@ V JSON se navíc ukládají podle dostupnosti: `organizer`, `promoter`, `faceboo
 
 ### Zdroje a důkazní vazby
 
-Záznam `source` odpovídá `seed_sources`: konkrétní `url`, `url_hash` (při importu), `domain`, `title`, `source_type`, `published_at`, `accessed_at`, `http_status`, `content_hash`, `page_excerpt`, `reliability`. Vazby zdroje na entity a konkrétní pole odpovídají `seed_source_links` (`field_name`, `evidence`). Každý důležitý údaj musí být dohledatelný přes `sources[]` a přesné `supports[]`.
+V aktuálním JSON katalogu se zdroje ukládají přímo do pole `sources[]` u entity; každá položka obsahuje konkrétní `url` a `note`, která popisuje, co zdroj dokládá. Při budoucím samostatném SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek. Výzkum nevytváří samostatné source JSON soubory.
 
 ### Povinná úplnost profilů
 
