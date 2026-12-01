@@ -1,0 +1,162 @@
+[
+  {
+    "type": "event",
+    "key": "event-prawda-barrak-music-hrad-ostrava-2021-07-03",
+    "name": "Punk!!! – Barrák Music Hrad 2021",
+    "name_normalized": "punk barrak music hrad 2021",
+    "event_type": "festival",
+    "date_from": "2021-07-03",
+    "date_to": "2021-07-03",
+    "year": 2021,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrava",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Slezskoostravský hrad, Hradní 1/10",
+    "postal_code": null,
+    "description": "Punkový festival na Slezskoostravském hradě. Prawda byla nasazena jako náhradní zahraniční kapela po zrušení účasti The Exploited a Discharge.",
+    "website_url": "https://www.barrakmusichrad.cz/program/punk-2021",
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-supertesla-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "13:00–13:45",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": "14:15–14:50",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-vision-days-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": "15:20–16:00",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-saints-sinners-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": "16:30–17:10",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-ga-ga-zielone-zabki-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": "17:40–18:20",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-prawda-unknown",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": "18:50–19:30",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zemezluc-cz",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": "20:00–20:45",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-konflikt-unknown",
+        "role": "performer",
+        "sort_order": 8,
+        "day": null,
+        "time_play": "21:15–22:00",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-the-analogs-unknown",
+        "role": "performer",
+        "sort_order": 9,
+        "day": null,
+        "time_play": "22:30–23:15",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-malomocnost-prazdnoty-unknown",
+        "role": "performer",
+        "sort_order": 10,
+        "day": null,
+        "time_play": "23:45–00:30",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_festival_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prawda-barrak-2021",
+        "role": "official_festival_program",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-prawda-barrak-2021-press",
+        "role": "contemporary_press_coverage",
+        "supports": [
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Použit je konečný program po změnách: The Exploited a Discharge byli zrušeni; Prawda a Zeměžluč byli náhradními kapelami. Časy odpovídají zveřejněnému harmonogramu pořadatele."
+  }
+]
