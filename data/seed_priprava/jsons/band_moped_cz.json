@@ -1,0 +1,62 @@
+[
+  {
+    "type": "band",
+    "key": "band-moped-cz",
+    "name": "Moped",
+    "name_normalized": "moped",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Beroun",
+    "city_id": null,
+    "genres": [
+      "new wave",
+      "post-punk"
+    ],
+    "genre": "new wave",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Berounská novovlnná skupina aktivní od roku 1983. V letech 1984–1986 v ní působil Vilém Čok; sestavu v roce 1985 tvořili Vojtěch Hubinger, Stanislav Šmeral a Vilém Čok. Na jaře 1985 vystoupila v libereckém klubu SSM Plamen, kde jí Oi Oi Hubert Macháně neoficiálně dělali předkapelu.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": 1983,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-oi-oi-hubert-machane-liberec-plamen-1985-spring"
+    ],
+    "sources": [
+      {
+        "source_key": "source-moped-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "retrospective_band_history",
+        "supports": [
+          "event_ids",
+          "description"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Moped je podpůrný účinkující v event seedu, nikoli prioritní punková kapela."
+  }
+]
