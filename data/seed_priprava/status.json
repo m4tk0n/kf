@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "IQ:60 – historická a současná koncertní síť, hloubka 2",
+  "current_batch": "Čertůf punk – historická a současná koncertní síť",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -20,10 +20,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 304,
-    "events": 164,
-    "venues": 124,
-    "sources": 396
+    "bands": 344,
+    "events": 175,
+    "venues": 125,
+    "sources": 414
   },
   "completed_paths": [
     {
@@ -1755,6 +1755,56 @@
         "band-vision-days"
       ],
       "notes": "Punkdistrofest Vol. II propojuje IQ:60 s dalšími českými punkovými kapelami; video z 24.11.2026 potvrzuje vystoupení IQ:60."
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-umrti-sida-fest-2018-02-03-plzen",
+        "band-ee"
+      ],
+      "notes": "Úmrtí Sida fest v Plzni 2018 propojuje Čertůf punk s E!E a dalšími punkovými kapelami; report potvrzuje odehrání."
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-ciro-fest-2025-04-25-praha",
+        "band-vision-days"
+      ],
+      "notes": "Číro Fest 2025 propojuje Čertůf punk s širokou českou punkovou scénou; denní program uvádí Čertůf punk 26.4. ve 22:00."
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-klobucke-punkovani-2-2025-10-25-valasske-klobouky",
+        "band-volant"
+      ],
+      "notes": "Klobucké Punkování 2 propojuje Čertůf punk, Volant, Zputnik a dvě slovenské kapely."
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-detonator-punk-fest-12-2026-04-18-frydek-mistek",
+        "band-do-rady"
+      ],
+      "notes": "Detonator punk fest 12 propojuje Čertůf punk se šesti dalšími punkovými kapelami; kompletní line-up uvádí kulturní přehled ČT."
+    },
+    {
+      "root": "band-certuf-punk",
+      "depth": 2,
+      "path": [
+        "band-certuf-punk",
+        "event-zatrest-fest-vo5-2026-06-20-chomoutov",
+        "band-uz-jsme-doma"
+      ],
+      "notes": "Zatrest Fest vo.5 propojuje Čertůf punk s Už Jsme Doma, Punk Floid, Do řady! a dalšími kapelami."
     }
   ],
   "integrity": {
@@ -2564,6 +2614,36 @@
       "depth": 1,
       "status": "open",
       "description": "Doplnit zbývající koncerty IQ:60 z Bandzone archivu 2026, ověřit kompletní line-upy, místa a skutečné odehrání; již zpracované akce 3.10. Rock Hill a 10.10. Punkdistrofest Vol. II neduplikovat."
+    },
+    {
+      "key": "expand-certuf-punk-bandzone-archive-2006-2027",
+      "depth": 1,
+      "status": "open",
+      "description": "Projít archiv koncertů Čertůf punk na Bandzone pro roky 2006–2027 a detailně zpracovat všechny akce, které ještě nejsou v seedu. Již zpracované akce 7.2.2015, 3.2.2018, 11.4.2025, 25.–26.4.2025, 25.10.2025 a vybrané akce 2026 neopakovat."
+    },
+    {
+      "key": "verify-certuf-punk-early-concerts-1988-1990",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat konkrétní koncerty Čertůf punk v letech 1988–1990, první vystoupení, tehdejší hospodu/zkušebnu a původní sestavu včetně půjčovaných bubeníků."
+    },
+    {
+      "key": "verify-certuf-punk-2009-venue-stage",
+      "depth": 1,
+      "status": "open",
+      "description": "Ověřit přesnou scénu a polohu pódia koncertu Jak to bylo… (aneb 21 let v chaosu) dne 26.6.2009 na Náměstí Míru ve Svitavách; zatím není vytvořeno samostatné venue."
+    },
+    {
+      "key": "verify-certuf-punk-znojmo-2026-venue",
+      "depth": 1,
+      "status": "open",
+      "description": "Ověřit, zda „Jakub Tauber“ na adrese Pražská 1599/19 ve Znojmě označuje provozovnu/klub nebo pořadatele; teprve poté případně vytvořit venue."
+    },
+    {
+      "key": "verify-certuf-punk-2026-outdoor-venues",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesné fyzické areály a adresy letního parketu v Újezdě u Přelouče, fotbalového hřiště v Chomoutově a koupaliště ve Sloupu; venue nebyla založena pouze podle obecného názvu."
     }
   ],
   "notes": [
