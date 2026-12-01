@@ -1,0 +1,68 @@
+[
+  {
+    "type": "band",
+    "key": "band-bon-pari-cz",
+    "name": "Bon Pari",
+    "name_normalized": "bon pari",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Příbram",
+    "city_id": null,
+    "genres": [
+      "new wave"
+    ],
+    "genre": "new wave",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Příbramská kapela na pomezí nové vlny a punku.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": "http://bandzone.cz/bonpari",
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [],
+    "sources": [
+      {
+        "source_key": "source-bon-pari-projektpunk",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-ct",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-punkcz",
+        "role": "directory_profile",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "bandzone_url"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Zdroje se rozcházejí v roce založení (1981/1982); formed zůstává null do vyřešení."
+  }
+]
