@@ -40,5 +40,47 @@
       }
     ],
     "notes": "Přesná historická adresa ani současný stav prostoru nejsou v použitém plakátu uvedeny."
+  },
+  {
+    "type": "venue",
+    "key": "venue-palac-akropolis-praha",
+    "name": "Palác Akropolis",
+    "name_normalized": "palac akropolis",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://www.palacakropolis.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Pražský kulturní a koncertní prostor, kde Hubert Macháně a Tři sestry vystoupili na Průšových kavárenských Vánocích v roce 2003.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_event_listing",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přesná adresa se doplní až po ověření proti historickému místu konání akce."
   }
 ]
