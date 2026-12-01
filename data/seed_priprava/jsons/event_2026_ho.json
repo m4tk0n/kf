@@ -1,0 +1,74 @@
+[
+  {
+    "type": "event",
+    "key": "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21",
+    "name": "Houba + Jet8 – Prostor I4I5",
+    "name_normalized": "houba jet8 prostor i4i5",
+    "event_type": "concert",
+    "date_from": "2026-11-21",
+    "date_to": "2026-11-21",
+    "year": 2026,
+    "time_start": "19:00",
+    "time_end": null,
+    "city": "Strakonice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Na Ostrově 1415, Strakonice",
+    "postal_code": null,
+    "description": "Koncert Houby a Jet8 v Prostoru I4I5. Doors 19:00, Houba 20:00, Jet8 21:15.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "20:00",
+        "time_start": "20:00",
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-jet8-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": "21:15",
+        "time_start": "21:15",
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "event_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-jet8-strakonice-2026-ct",
+        "role": "event_program",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands",
+          "time_start",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí a časy vystoupení jsou převzaty z programového přehledu."
+  }
+]
