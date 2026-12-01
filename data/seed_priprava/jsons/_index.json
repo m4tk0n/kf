@@ -659,6 +659,34 @@
     "band-oi-polloi-gb": {
       "type": "band",
       "file": "band_oi-polloi_gb.json"
+    },
+    "band-kriticka-situace-unknown": {
+      "type": "band",
+      "file": "band_kr_unknown.json"
+    },
+    "band-lord-alex-unknown": {
+      "type": "band",
+      "file": "band_lo_unknown.json"
+    },
+    "band-sanov-1-unknown": {
+      "type": "band",
+      "file": "band_sa_unknown.json"
+    },
+    "band-modre-tanky-unknown": {
+      "type": "band",
+      "file": "band_mo_unknown.json"
+    },
+    "band-mlade-rozlety-unknown": {
+      "type": "band",
+      "file": "band_ml_unknown.json"
+    },
+    "band-michaels-uncle-unknown": {
+      "type": "band",
+      "file": "band_mi_unknown.json"
+    },
+    "band-spray-unknown": {
+      "type": "band",
+      "file": "band_sp_unknown.json"
     }
   },
   "events": {
@@ -1025,6 +1053,10 @@
     "event-obscene-extreme-punk-as-fuck-2019-07-03": {
       "type": "event",
       "file": "event_2019_ob.json"
+    },
+    "event-punkeden-zofin-1989-10-06": {
+      "type": "event",
+      "file": "event_1989_pu.json"
     }
   },
   "venues": {
@@ -1147,6 +1179,10 @@
     "venue-trutnov-battlefield": {
       "type": "venue",
       "file": "venue_tr.json"
+    },
+    "venue-palac-zofin-praha": {
+      "type": "venue",
+      "file": "venue_zo.json"
     }
   },
   "tours": {
@@ -1659,6 +1695,26 @@
     "source-do-rady-frontman-2026": {
       "type": "source",
       "file": "source_do.json"
+    },
+    "source-punkeden-nasrot-history": {
+      "type": "source",
+      "file": "source_pu.json"
+    },
+    "source-punkeden-melodie-1990": {
+      "type": "source",
+      "file": "source_pu.json"
+    },
+    "source-punkeden-ireport": {
+      "type": "source",
+      "file": "source_pu.json"
+    },
+    "source-punkeden-nm-study": {
+      "type": "source",
+      "file": "source_pu.json"
+    },
+    "source-punkeden-zofin-official-venue": {
+      "type": "source",
+      "file": "source_pu.json"
     }
   }
 }
