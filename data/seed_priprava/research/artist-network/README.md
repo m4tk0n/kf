@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: Rockfest ’88 – Tvrdé jádro, 1. 4. 1988, Malý sál Paláce kultury, Praha; předchozí jednotka Punk Picnic 15 (6. 8. 2022) zůstává propojena.
+- Poslední uložená jednotka: Rock Bilance ’88, 4. 12. 1988, Lucerna – Velký sál, Praha; jde o poslední koncert HNF podle dobové recenze. Předchozí jednotky Rockfest ’88 a Punk Picnic 15 zůstávají propojené.
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: zpracovat Rock Bilance 88 v Lucerně 4. 12. 1988, dohledat Zbornou 1985, potvrdit účasti ostatních kapel Rockfestu a pokračovat přes členy do XIII. století.
+- Další kroky: ověřit přesné datum Rock Bilance 88 (fanzinové záhlaví 3.12. vs archivy 4.12.), dohledat Zbornou 1985, potvrdit účasti ostatních kapel Rockfestu, ověřit nové kapely z posledního koncertu a pokračovat přes členy do XIII. století.
 - Žádný produkční import.
 
 
@@ -308,4 +308,5 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Podrobnosti, zdroje a přesné stavy účastí jsou v `docs/research-progress.md` a `status.json`.
 
 - Další rozšíření HNF: Rockfest ’88 – Tvrdé jádro (1. 4. 1988) přidal šest minimálních profilů účinkujících, 1 event, 1 historické venue a 3 zdroje. Účast HNF confirmed, ostatní kapely announced.
-- Po dávce Rockfest ’88: 256 kapel, 130 akcí, 114 míst, 317 zdrojů podle `index.json`.
+- Rock Bilance ’88 (4. 12. 1988) přidala 5 minimálních profilů, 1 event, 1 samostatné historické venue a 2 zdroje. Dobová recenze potvrzuje poslední koncert HNF; datum je zatím v rozporu se záhlavím vydání fanzinu.
+- Po dávce Rock Bilance: 261 kapel, 131 akcí, 115 míst, 319 zdrojů podle `index.json`.
