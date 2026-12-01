@@ -1,0 +1,105 @@
+[
+  {
+    "type": "event",
+    "key": "event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30",
+    "name": "Oi! scéna pod Prístavným mostom – Bratislava",
+    "name_normalized": "oi! scena pod pristavnym mostom – bratislava",
+    "event_type": "concert",
+    "date_from": "2001-06-30",
+    "date_to": "2001-06-30",
+    "year": 2001,
+    "time_start": null,
+    "time_end": null,
+    "city": "Bratislava",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": "venue-garaze-pod-pristavnym-mostom-bratislava",
+    "address": "Pod Prístavným mostom, Bratislava",
+    "postal_code": null,
+    "description": "Oi! scéna pod Prístavným mostom – Bratislava. Účinkující podle archivního programu: Postoi, Úkryt, Menzes, P.P., RozpoR.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-postoi-sk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-ukryt-sk",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-menzes-sk",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-pp-sk",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-rozpor-sk",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "completed",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_band_announcement_and_event_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-rozpor-official-bio",
+        "role": "official_band_biography",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "time_start",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Oficiální biografie popisuje první koncert RozpoRu s novým zpěvákem Rumunem a úplný line-up pěti kapel."
+  }
+]
