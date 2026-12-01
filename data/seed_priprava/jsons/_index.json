@@ -1859,6 +1859,18 @@
     "band-station-beggars-unknown": {
       "type": "band",
       "file": "band_2026_do-rady_unknown.json"
+    },
+    "band-in-public-ill-cz": {
+      "type": "band",
+      "file": "band_in-public-ill_cz.json"
+    },
+    "band-pod-stolem-cz": {
+      "type": "band",
+      "file": "band_pod-stolem_cz.json"
+    },
+    "band-jet8-cz": {
+      "type": "band",
+      "file": "band_jet8_cz.json"
     }
   },
   "events": {
@@ -4765,6 +4777,10 @@
     "event-do-rady-huhac-chomutov-2026-12-11": {
       "type": "event",
       "file": "event_2026_dr.json"
+    },
+    "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20": {
+      "type": "event",
+      "file": "event_2027_ho.json"
     }
   },
   "venues": {
@@ -5015,6 +5031,10 @@
     "venue-baronka-litomerice": {
       "type": "venue",
       "file": "venue_2020-2024_do-rady.json"
+    },
+    "venue-prostor-i4i5-strakonice": {
+      "type": "venue",
+      "file": "venue_houba_2026.json"
     }
   },
   "tours": {
@@ -6559,50 +6579,42 @@
     "source-do-rady-huhac-2026-vikendo": {
       "type": "source",
       "file": "source_do.json"
+    },
+    "source-houba-historical-concert-archive": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-plzen-matrix-2002": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-in-public-ill-bandzone": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-pod-stolem-band-profile": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-jet8-strakonice-2026-ct": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-jet8-soundczech-profile": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-rescheduled-strakonice-2027": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-prostor-i4i5-official": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-strakonice-2027-official-event": {
+      "type": "source",
+      "file": "source_do.json"
     }
-  },
-  "source-houba-historical-concert-archive": {
-    "type": "source",
-    "file": "source_do.json"
-  },
-  "band-in-public-ill-cz": {
-    "type": "band",
-    "file": "band_in-public-ill_cz.json"
-  },
-  "band-pod-stolem-cz": {
-    "type": "band",
-    "file": "band_pod-stolem_cz.json"
-  },
-  "event-houba-plzen-rc-matrix-2002-03-09": {
-    "type": "event",
-    "file": "event_2002_ho.json"
-  },
-  "source-houba-review-plzen-matrix-2002": {
-    "type": "source",
-    "file": "source_do.json"
-  },
-  "source-in-public-ill-bandzone": {
-    "type": "source",
-    "file": "source_do.json"
-  },
-  "source-pod-stolem-band-profile": {
-    "type": "source",
-    "file": "source_do.json"
-  },
-  "band-jet8-cz": {
-    "type": "band",
-    "file": "band_jet8_cz.json"
-  },
-  "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21": {
-    "type": "event",
-    "file": "event_2026_ho.json"
-  },
-  "source-houba-jet8-strakonice-2026-ct": {
-    "type": "source",
-    "file": "source_do.json"
-  },
-  "source-jet8-soundczech-profile": {
-    "type": "source",
-    "file": "source_do.json"
   }
 }
