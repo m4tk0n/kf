@@ -1,0 +1,147 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-prirodni-areal-dubnany",
+    "name": "Přírodní areál Dubňany",
+    "name_normalized": "prirodniarealdubnany",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Dubňany",
+    "address": "Hodonínská 1680, 696 03 Dubňany",
+    "postal_code": "696 03",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní areál pro kulturní a festivalové akce v Dubňanech.",
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-metla-fest-2026-smsticket",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-metla-fest-2026-kultura365",
+        "role": "event_listing",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Festivaly.eu uvádí alternativní adresu Sportovní 1766; místní kalendáře Kdykde a RegionHodonínsko používají Hodonínskou 1680."
+  },
+  {
+    "type": "venue",
+    "key": "venue-prirodni-amfiteatr-loket",
+    "name": "Přírodní amfiteátr Loket nad Ohří",
+    "name_normalized": "prirodniamfiteatrloket",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Loket",
+    "address": "T. G. Masaryka 595, 357 33 Loket, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "amphitheatre",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-loket-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  },
+  {
+    "type": "venue",
+    "key": "venue-prirodni-amfiteatr-konopiste",
+    "name": "Přírodní amfiteátr Konopiště",
+    "name_normalized": "prirodniamfiteatrkonopiste",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Benešov",
+    "address": "Konopiště, 256 01 Benešov, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "amphitheatre",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-konopiste-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  }
+]
