@@ -8,10 +8,10 @@ Patří sem:
 - záznamy míst: `venue_*.json`
 - zdroje a důkazy: `source_*.json`
 - společný soubor turné: `tour.json`
-- mapovací index: `index.json`
-- stav výzkumu a kontrolní metadata: `status.json`
+- mapovací index: `_index.json`
+- stav výzkumu a kontrolní metadata: `_status.json`
 
-Všechny cesty v `index.json` musí odkazovat na soubory v tomto adresáři. Vzory s příponou `.json.example` zůstávají v `../example/` a nejsou aktivními daty.
+Všechny cesty v `_index.json` musí odkazovat na soubory v tomto adresáři. Vzory s příponou `.json.example` zůstávají v `../example/` a nejsou aktivními daty.
 
 Dodržuj závazná pravidla v `install/seed_research/README.md`. Každá entita musí mít úplnou sadu polí podle svého vzoru; neznámé hodnoty ponechávej jako `null`, prázdné pole nebo prázdné pole seznamu podle typu. Každý doložený údaj musí mít odpovídající zdroj.
 
