@@ -872,3 +872,11 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založeny profily Tři sestry (prioritní CZ punk), Krysa (západoněmecká emigrantská skupina, podpůrný profil) a krátkodobých Oi Oi Hooligans, které po rozpadu první sestavy založil Tomáš Hájíček s kytaristou Pavlem Zadražilem. U Hooligans nejsou zatím doloženy samostatné koncerty.
 - Přidány tři eventy, dvě venue a tři zdroje. Přesné dny, konkrétní univerzita a adresy hospod zůstávají neznámé; žádné nebyly domýšleny. Produkční import neproveden.
 - Další krok: prohloubit větev Oi Oi Hooligans a Tři sestry, ověřit koncerty a sestavy 1989–1992, identifikovat Růžový palouček a historickou Pivovarskou restauraci. Následně prověřit koncertní záznamy Krysy a její vazby na německý underground.
+
+
+## Oi Oi Hooligans → Krucipüsk – personální návaznost (2026-12-01)
+
+- Punk.cz potvrzuje, že Tomáš Hájíček po rozpadu první sestavy Huberta Macháně založil krátkodobé Oi Oi Hooligans, v nichž hrál na kytaru Pavel Zadražil. Projekt skončil kvůli nástupu členů na vojenskou službu.
+- Oficiální historie Krucipüsku a CzechMusic potvrzují vznik liberecké kapely na přelomu 1990/1991 vstupem Tomáše Hájíčka do thrashmetalové skupiny Veteš. V původní sestavě Krucipüsku byl také Pavel Zadražil, který předtím hrál v Oi Oi Hooligans.
+- Založeny profily Krucipüsk (prioritní hardcore/crossover) a podpůrné Veteš (thrash metal, unclassified). Doplněny personální vazby Krucipüsku na Huberta Macháně a Oi Oi Hooligans. Nejsou domýšleny žádné koncerty Krucipüsku ani Veteše; zatím jsou doloženy pouze jejich vznik a sestava.
+- Další krok: prozkoumat první koncerty Krucipüsku v letech 1991–1993, vazby na Veteš a další liberecké kapely; ověřit, zda Oi Oi Hooligans odehráli alespoň jeden doložitelný koncert před zánikem.
