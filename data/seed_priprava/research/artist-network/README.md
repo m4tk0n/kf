@@ -236,3 +236,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přes Godnoise přidán Metla fest 6 (15. 8., Dubňany). Aktualizovaný performer list SMS Ticket a RegionHodonínsko/Kultura365 uvádějí Slavenkust; pouze starší textový popis SMS Ticketu zmiňuje MÄRNØ. Adresa se rozchází mezi Hodonínskou 1680 a Sportovní 1766.
 - Nově doplněny profily Slobodná Európa, Švablast, Barackca, M.D.C., VBPS, My o vlkoch, Causa Motiva, Catastrofy, Malignant Tumour, Anti Anti Anti, Disfigured Corpse, Glejt a Slavenkust. Nová místa: Nová Cvernovka, Collosseum Club, KC Kláštor, Přírodní areál Dubňany a SoyaHaus.
 - Otevřeny další průchody pro Slobodná Európa, My o vlkoch, Glejt a VBPS; pokračovat v archivech Dimenzia X/Godnoise a ověřit Soya fest a Metla fest. Žádný produkční import.
+
+
+## My o vlkoch – osm dalších koncertů 2026 (1. 12. 2026)
+
+- Z PUNKGEN kalendáře doplněny koncerty 17. 4. (Garáže pod Prístavným mostom, Bratislava), 18. 4. (Sibiř, Brno), 1. 5. (Collosseum, Košice), 29. 5. (Klub 263, Prešov), 5. 6. (Bosorka, Banská Bystrica), 6. 6. (SF Mini, Olomouc), 11. 9. (Chata Hrešná, Košice-Kavečany) a 30. 10. (Fiesta bar, Snina). Benefit pre VLKa 7. 11. byl již v seedu.
+- Přidáno 32 účinkujících vazeb, 20 kapelních záznamů a sedm míst. U nových kapel bez ověřených profilů zůstává classification unclassified; Pivnica je doložena jako SK hardcore-punk.
+- Všech osm nových akcí má event_status unknown, protože kalendářní listing není potvrzením odehrání. Otevřen post-event ověřovací úkol; další větev vede na Pivnica.
+- Žádný produkční import.
