@@ -886,7 +886,7 @@
     },
     "band-deratizeri-unknown": {
       "type": "band",
-      "file": "band_prawda_lineups_unknown.json"
+      "file": "band_deratizeri_unknown.json"
     },
     "band-kujooni-unknown": {
       "type": "band",
@@ -1275,6 +1275,18 @@
     "band-svine-unknown": {
       "type": "band",
       "file": "band_svine_unknown.json"
+    },
+    "band-face-of-dali-unknown": {
+      "type": "band",
+      "file": "band_face-of-dali_unknown.json"
+    },
+    "band-snad-unknown": {
+      "type": "band",
+      "file": "band_snad_unknown.json"
+    },
+    "band-zpraku-unknown": {
+      "type": "band",
+      "file": "band_zpraku_unknown.json"
     }
   },
   "events": {
@@ -3769,6 +3781,14 @@
     "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21": {
       "type": "event",
       "file": "event_2026_ho.json"
+    },
+    "event-houba-face-of-dali-deratizeri-snad-slany-2003-06-14": {
+      "type": "event",
+      "file": "event_2003_ho.json"
+    },
+    "event-houba-volant-sex-deviants-zpraku-nvu-ustek-2003-06-14": {
+      "type": "event",
+      "file": "event_2003_ho.json"
     }
   },
   "venues": {
@@ -4985,6 +5005,10 @@
       "file": "source_do.json"
     },
     "source-houba-review-klopotnica-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-slany-ustek-fest-2003": {
       "type": "source",
       "file": "source_do.json"
     }
