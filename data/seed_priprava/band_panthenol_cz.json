@@ -1,0 +1,73 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-panthenol",
+    "name": "Panthenol",
+    "country": "CZ",
+    "city": "Tišnov",
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1990,
+    "members": [],
+    "discography": [
+      {
+        "year": 2015,
+        "title": "Můj svět",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2018,
+        "title": "Mám pocit",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2021,
+        "title": "Svobodu všem",
+        "format": "EP",
+        "reissue": false
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-hnf-panthenol-official",
+        "role": "official_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre",
+          "history",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-hnf-panthenol-bandzone-2019",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_2019-02-09"
+        ]
+      },
+      {
+        "source_key": "source-hnf-havirov-chronicle-2019",
+        "role": "event_lineup",
+        "supports": [
+          "event_2019-02-09"
+        ]
+      }
+    ],
+    "notes": "Punk-rocková kapela z Tišnova, založená roku 1990. Po první etapě činnosti a pauze se vrátila na podzim 2012; první vystoupení po návratu odehrála 12. 1. 2013. Vydala CD Můj svět (2015), CD Mám pocit (2018) a EP Svobodu všem (2021). Identita účinkujícího na benefičním koncertu ve Stolárně 9. 2. 2019 je potvrzena shodným záznamem v jejím vlastním koncertním archivu Bandzone.",
+    "status": "pending",
+    "confidence": "high",
+    "event_ids": [
+      "event-rock-and-roll-v-srdci-stolarna-2019-02-09"
+    ],
+    "facebook_url": null,
+    "web_url": null,
+    "email": null
+  }
+]
