@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-dk-slavie-ceske-budejovice",
+    "name": "DK Slavie",
+    "name_normalized": "dk slavie",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "České Budějovice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo uvedené v pozvánce na koncert Telexu 15. 9. 2012; odehrání není potvrzeno.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-telex-punkcz-slavie-2012",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "venue_type"
+        ]
+      }
+    ],
+    "notes": "Adresa a GPS nejsou v použitých zdrojích doloženy."
+  }
+]
