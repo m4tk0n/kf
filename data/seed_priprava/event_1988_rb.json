@@ -1,0 +1,65 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-hnf-rockova-bilance-88-1988-12-04",
+    "name": "Rocková bilance 88",
+    "type": "concert",
+    "date_from": "1988-12-04",
+    "date_to": "1988-12-04",
+    "time_start": null,
+    "city": "Praha",
+    "country": "CZ",
+    "venue_key": "venue-palac-lucerna-praha",
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-zona-a",
+        "verification": "announced",
+        "role": "performer",
+        "sort_order": 2
+      },
+      {
+        "band_key": "band-majkluv-strycek",
+        "verification": "announced",
+        "role": "performer",
+        "sort_order": 3
+      }
+    ],
+    "event_status": "completed_confirmed_by_witness_and_concert_archive",
+    "status": "pending",
+    "lineup_note": "Pavel Štěpán v Paměti národa potvrzuje vystoupení HNF na Rockové bilanci 1988 v Lucerně. Archiv Zóny A uvádí datum 4. 12. 1988 a HNF i Majklův strýček jako další účinkující; Zóna A je vedena jako archivní položka, nikoli jako nezávislé potvrzení skutečného odehrání.",
+    "sources": [
+      {
+        "source_key": "source-hnf-memory-nations-rockbilance",
+        "role": "oral_history",
+        "supports": [
+          "HNF_performance",
+          "venue_key",
+          "event_year"
+        ]
+      },
+      {
+        "source_key": "source-hnf-zona-a-rockbilance-88",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "HNF_performance",
+          "other_listed_performers"
+        ]
+      }
+    ],
+    "verification_level": "oral_history_and_concert_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Přesný sál Lucerny není uveden. Biafra na této akci oznámil konec HNF; následující derniéra v Ostravě je samostatná událost a zatím není doplněna.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
