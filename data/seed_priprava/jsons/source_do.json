@@ -1556,5 +1556,63 @@
         "evidence": "Dobová recenze člena Houby popisuje oba odehrané koncerty."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-beroun-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=243",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Beroun, Pivovar Berounský Medvěd (2. 5. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí SAS, Houba, Sex Deviants a Spínací špendlík v Berouně 2. 5. 2003.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-sas-sex-deviants-spinaci-spendlik-beroun-2003-05-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí všechny čtyři kapely a pořadí."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-louny-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=241",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Louny, Sklípek (9. 5. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí Zpraku!, Houba a Leniwiec; Rose Means Rose nedorazili.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-zpraku-leniwiec-louny-2003-05-09",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí pořadí tří vystupujících a potvrzuje, že Rose Means Rose nedorazili."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
   }
 ]
