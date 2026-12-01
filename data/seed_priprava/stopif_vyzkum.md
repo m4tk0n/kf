@@ -119,3 +119,54 @@ Punk Riot vol. IV propojuje Antikoncepci s Ilegality a Retarders. Včelín 19. 1
 - https://bandzone.cz/koncert/561549-2026-07-03-_123701-bratislava
 - https://bandzone.cz/koncert/560612-2026-06-06-_123701-martin
 - https://bandzone.cz/koncert/409400-martin-vcelin-music-bar-dr-pako-proti-srsti-the-blots-dph-dk
+
+
+## Třetí úroveň – další propojení přes archiv Včelína
+
+Nově vytvořené profily:
+- Sitňan – band ID 00119
+- ŠHT (Šľak Ho Traf) – band ID 00120
+- Agata – band ID 00121
+- not-RAM – band ID 00122
+- Slovenská Klobása – band ID 00123
+- Pexeso – band ID 00124
+
+Nové akce:
+- 19. 10. 2024 – Sitňan + Brmbolce + ŠHT + Agata + not-RAM, Včelín music bar, Martin – event ID 00022.
+- 5. 4. 2025 – Slovenská Klobása + Brmbolce + Pexeso, Včelín music bar, Martin – event ID 00023.
+
+Obě akce mají vazby na všechny uvedené profily a na venue ID 00006. Vstupné a časy nebyly doplněny, protože je archivní přehled neuvádí.
+
+### Ověřené profily a další vazby
+- Sitňan: punk-rock, Žiar nad Hronom, vznik 1992, alba Pevne veríme a Nemravné závislosti.
+- ŠHT: punková kapela ze Žiaru nad Hronom, vznik 1995 pod názvem Šľak Ho Traf; alba Hosanna (2003) a Niečo sa musí stať... (2011).
+- Agata: punk-rock ze Žiaru nad Hronom. Bandzone v hlavičce někdy zobrazuje Banskou Bystrici, ale bio uvádí Žiar nad Hronom; profil proto používá Žiar a rozpor zaznamenává.
+- not-RAM: pop-punk z Martina; samostatný profil je doložen Bandzone a životopisem Jána Martona, který kapelu uvádí jako svůj hudební projekt.
+- Slovenská Klobása: Bratislava, vznik 1993, návraty k činnosti 2006–2008 a 2020.
+- Pexeso: punk z Lučence, historie od 1997; profil uvádí, že od roku 2007 již kapela nehrála. Vystoupení ve Včelíně 5. 4. 2025 je doloženo archivem klubu.
+
+### Členové Stopif – potvrzené veřejné profily
+- Marekbartak: Bandzone uvádí jako aktuální kapelu Stopif, nástroj bicí.
+- 11_medium: Bandzone uvádí jako aktuální kapelu Stopif, kytara a zpěv; jeho profil eviduje pořadatelské události 2021–2022 (Coffee Masacre, Žakoviny, Ohy fest a další).
+- mara vlk: Bandzone uvádí aktuální kapely Bumbala a Stopif.
+- petr polcik punk: uvádí členství v Bumbale a aktuální působení ve Stopif.
+- Sokol: Bandzone uvádí jako aktuální kapelu Stopif, baskytara a zpěv.
+
+### Dosud nerozřešená akce
+- 4. 11. 2023 – archiv Včelína uvádí „Kohout Plaší Smrt – Stopif + Samotá + Kapitán“, Martin. Bandzone archiv Kohouta plaší smrt uvádí stejný večer a sestavu Stopif, Kapitán a Samota. Zatím nevytvářím profily „Samotá/Samota“ ani „Kapitán“, protože nalezený profil Kapitán (Zlín, alternative-grunge) není bezpečně totožný s interpretem uvedeným u akce a profil Samota (Praha) rovněž neodpovídá jasně slovenskému koncertnímu kontextu. Akce čeká na rozlišení identit.
+
+## Zdroje třetí úrovně
+- https://vcelinmusicbar.sk/odohrane
+- https://bandzone.cz/sitnan
+- https://bandzone.cz/sht
+- https://bandzone.cz/agata?at=info
+- https://bandzone.cz/kapely/mesto-martin.html?p=6
+- https://www.litcentrum.sk/author/93990/section/author-curriculum
+- https://bandzone.cz/slovenskaklobasa?at=info
+- https://bandzone.cz/pexeso?at=info
+- https://bandzone.cz/fan/marekbartak
+- https://bandzone.cz/fan/lukasvess
+- https://bandzone.cz/fan/maravlk
+- https://bandzone.cz/fan/petrpolcikpunk
+- https://bandzone.cz/fan/thrallum
+- https://bandzone.cz/kohoutplasismrt?at=gig&gy=2023
