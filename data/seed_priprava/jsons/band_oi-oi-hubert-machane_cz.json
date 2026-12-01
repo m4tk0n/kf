@@ -63,7 +63,8 @@
       "event-oi-oi-hubert-machane-liberec-dormitories-1986",
       "event-hubert-machane-krysa-liberec-university-canteen-1990-spring",
       "event-hubert-machane-tri-sestry-vratislavice-1990-winter",
-      "event-hubert-machane-ruzovy-paloucek-liberec-1992-06"
+      "event-hubert-machane-ruzovy-paloucek-liberec-1992-06",
+      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992"
     ],
     "sources": [
       {
@@ -105,6 +106,20 @@
         "role": "later_band_connection",
         "supports": [
           "notes"
+        ]
+      },
+      {
+        "source_key": "source-tul-liberec-vetes-krucipusk-interview",
+        "role": "academic_oral_history",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-krucipusk-pribeh-heavy-metalu",
+        "role": "retrospective_band_history",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
