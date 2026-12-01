@@ -133,5 +133,162 @@
     "verification_level": "historical_poster_and_artist_history",
     "checked_at": "2026-12-01",
     "notes": "Záznam zachycuje samostatný program scény Tvrdé jádro 1. 4. 1988, nikoli celý třídenní Rockfest. Čas 17:00 je začátek denního programu uvedený na plakátu; časy jednotlivých setů nejsou doloženy. VZ zůstává identitně nevyřešeno. Programový plakát dokládá ohlášení ostatních šesti kapel; jejich skutečné odehrání zatím není potvrzeno nezávislým post-event pramenem."
+  },
+  {
+    "type": "event",
+    "key": "event-rock-bilance-88-1988-12-04-praha",
+    "name": "Rock Bilance ’88",
+    "name_normalized": "rockbilance88",
+    "event_type": "concert",
+    "date_from": "1988-12-04",
+    "date_to": "1988-12-04",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "venue_key": "venue-lucerna-velky-sal-praha",
+    "venue": "Lucerna – Velký sál",
+    "address": null,
+    "postal_code": null,
+    "description": "Historický koncert Rock Bilance ’88 v Lucerně. Dobová recenze popisuje vystoupení Zóny A, HNF a dalších šesti kapel; u HNF jde podle recenze o jejich poslední koncert.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-mch-band",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine"
+        ]
+      },
+      {
+        "band_key": "band-echt",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine"
+        ]
+      },
+      {
+        "band_key": "band-psi-vojaci",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine"
+        ]
+      },
+      {
+        "band_key": "band-egypt",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine"
+        ]
+      },
+      {
+        "band_key": "band-krasne-nove-stroje",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine"
+        ]
+      },
+      {
+        "band_key": "band-zona-a",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine",
+          "source-rock-bilance-88-zona-a-archive"
+        ]
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine",
+          "source-rock-bilance-88-zona-a-archive",
+          "source-rock-bilance-88-concertarchives"
+        ]
+      },
+      {
+        "band_key": "band-majkluv-strycek",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "1988-12-04",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-rock-bilance-88-scriptum-zine",
+          "source-rock-bilance-88-concertarchives"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-rock-bilance-88-scriptum-zine",
+        "role": "contemporary_event_report",
+        "supports": [
+          "name",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-rock-bilance-88-zona-a-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-rock-bilance-88-concertarchives",
+        "role": "concert_archive",
+        "supports": [
+          "date_from",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "contemporary_report_and_two_concert_archives",
+    "checked_at": "2026-12-01",
+    "notes": "Dobová recenze v časopise Za 2 piva má záhlaví 3.12.88; datum koncertu 4.12.1988 potvrzují archiv Zona A a Concert Archives. Line-up zahrnuje všechny kapely jmenovitě popsané recenzí, nemusí však být kompletní. Časy vystoupení nejsou doloženy. HNF zde podle dobového reportu odehráli poslední koncert."
   }
 ]
