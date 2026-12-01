@@ -27,7 +27,8 @@
     "email": null,
     "logo_url": null,
     "aliases": [
-      "Rytmus 84"
+      "Rytmus 84",
+      "Fíkus"
     ],
     "formed": 1983,
     "members": [],
@@ -41,7 +42,8 @@
     ],
     "event_ids": [
       "event-slepe-strevo-beatova-liga-valmez-1983",
-      "event-slepe-strevo-dolni-becva-1984"
+      "event-slepe-strevo-dolni-becva-1984",
+      "event-koroze-praha-lysolaje-1983"
     ],
     "sources": [
       {
@@ -81,6 +83,14 @@
           "discography",
           "description",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-valmez-oblibeny-chronology",
+        "role": "retrospective_band_history",
+        "supports": [
+          "aliases",
+          "event_ids"
         ]
       }
     ],
