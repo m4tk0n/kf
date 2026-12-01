@@ -929,3 +929,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Přidány zdroje source-barvy-leta-2005-ireport, source-barvy-leta-2005-radio-prague, source-barvy-leta-2005-musicphoto a source-dzban-address-dinolive. Všech 23 vazeb line-upu a vazba event–venue jsou ověřeny proti indexu.
 - Katalog po zápisu: **145 kapel, 83 akcí, 24 míst, 1 turné a 103 zdrojů**. Produkční import neproveden.
 - Další krok: pokračovat koncertní historií Huberta Macháně v letech **2006–2010**, hledat dobové programy, fotogalerie a archivy pořadatelů; paralelně rozvinout nové prioritní české a slovenské kapely z line-upů Antifestu 2002 a Barvy léta 2005.
+
+## Hubert Macháně – Večer legend s Ex-Tipem, Olomouc 2010 (2026-12-01)
+
+- Založen koncert **Večer legend – Hubert Macháně + Ex-Tip**, 18. 9. 2010, 20:00, 15 Minut Music Club, Olomouc. Pozvánka Punk.cz z 13. 9. uvádí Hubert Macháně, Ex-Tip a předkapelu The Frustrators; report Svornost z 20. 9. potvrzuje uskutečnění koncertu.
+- Post-event report dokládá pořadí **The Frustrators → Hubert Macháně → Extip** a popisuje průběh vystoupení Huberta Macháně. Event je proto označen jako occurred, nikoli pouze announced.
+- Založeno venue **15 Minut Music Club**, Komenského 31, Olomouc. SoundCzech uvádí vznik klubu v roce 2006 v suterénu Tereziánské zbrojnice a přestěhování na Komenského 31 v roce 2009; report z roku 2010 potvrzuje, že klub byl již přestěhován.
+- Založen profil **Ex-Tip** jako prioritní slovenská punkrocková kapela z Bratislavy, s kořeny v projektu Tip roku 1979. Zdroje se rozcházejí, zda se název Ex-Tip ustálil v roce 1981 nebo 1982; rozpor je ponechán v poznámce. Založen podpůrný profil The Frustrators (Olomouc, surf rock'n'roll).
+- Přidány zdroje source-hubert-machane-2010-punkcz, source-hubert-machane-2010-report-svornost, source-ex-tip-punkcz-profile, source-15-minut-history-soundczech a source-frustrators-bandzone. Všechny tři kapely jsou propojeny s eventem a venue.
+- Katalog po zápisu: **147 kapel, 84 akcí, 25 míst, 1 turné a 108 zdrojů**. Produkční import neproveden.
+- Další krok: dohledat koncerty Huberta Macháně 2006–2009; následně rozvinout Ex-Tip jako samostatný prioritní slovenský punkový kořen do hloubky 10 a propojit jej s ranou bratislavskou scénou a Zónou A.
