@@ -210,12 +210,12 @@ Tím se síť rozšiřuje nejen od kapel, ale také od akcí, klubů, festivalů
 Při každém zpracování konkrétní kapely se současně provede její diskografický a koncertně-vazební průchod. Hloubka se vždy počítá samostatně od kapely, která je právě předmětem výzkumu; nesmí se používat jediná globální hloubka celé propojené sítě jako důvod k zastavení.
 
 - **Diskografie:** prověř všechna dohledatelná a ověřitelná vydání podle části 10.6.
-- **Koncertní síť:** od každé právě zkoumané kapely postupuj až do **5 doložených hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
-- Každá nově objevená česká nebo slovenská prioritní kapela, která je zařazena do výzkumné fronty, se stává novým samostatným výchozím bodem a získává vlastní limit 5 hran od svého profilu. Její hloubka se tedy nezačíná odečítat od vzdálenosti původní kořenové kapely.
+- **Koncertní síť:** od každé právě zkoumané kapely postupuj až do **10 doložených hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
+- Každá nově objevená česká nebo slovenská prioritní kapela, která je zařazena do výzkumné fronty, se stává novým samostatným výchozím bodem a získává vlastní limit 10 hran od svého profilu. Její hloubka se tedy nezačíná odečítat od vzdálenosti původní kořenové kapely.
 - Procházej vazby **kapela → akce/festival → další účinkující kapela → její akce**, ale také **akce → místo → další relevantní akce** a související festivalové/pořadatelské vazby. Při přechodu na další prioritní kapelu vždy založ samostatnou hloubkovou větev.
 - U každé nalezené akce ověř celý dostupný line-up, datum, místo a stav; založ nebo doplň všechny doložené vazby. U festivalu projdi celý doložený program, nejen vystoupení výchozí kapely.
 - Nové entity, zdroje a vazby zapisuj průběžně podle části 9.5. Existující záznamy doplňuj; duplicity nevytvářej. Neověřené údaje ani vazby neodhaduj.
-- Pět hran je maximální rozsah od každé samostatně zkoumané kapely. Po dosažení páté hrany se tato konkrétní větev dále nerozšiřuje; neznamená to však zastavení jiné kapely, která má vlastní větev s limitem pěti hran.
+- Deset hran je maximální rozsah od každé samostatně zkoumané prioritní kapely. Po dosažení desáté hrany se tato konkrétní větev dále nerozšiřuje; neznamená to však zastavení jiné kapely, která má vlastní větev s limitem deseti hran.
 - Zahraniční kapely zapsané pouze jako účinkující nedostávají vlastní koncertní větev. Jejich historii nerozvíjej, pokud to nové zadání výslovně nepovolí.
 - Diskografie je souběžná část práce a do počtu koncertních hran se nezapočítává.
 
@@ -429,13 +429,13 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
 - Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu, source a relation. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
-- Po každé malé ucelené jednotce práce ukládej změněné datové JSON soubory a poté `_index.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
+- Po každé malé ucelené jednotce práce ukládej změněné datové JSON soubory a poté `__index.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
 - Po uložení datových souborů a `_index.json` ověř, že všechny změny existují, že `_index.json` odkazuje na správné soubory a že jsou vazby a povinná pole konzistentní.
-- **`_status.json` ukládej vždy až jako poslední soubor celé jednotky** – teprve po úspěšném uložení a ověření všech datových JSON souborů a `_index.json`. Je to závěrečná tečka a potvrzení dokončené jednotky. Nikdy jej neukládej průběžně ani před ostatními soubory. Pokud ověření selže, `_status.json` neaktualizuj; poslední potvrzený stav tak zůstane jasným bodem obnovy.
+- **`__status.json` ukládej vždy až jako poslední soubor celé jednotky** – teprve po úspěšném uložení a ověření všech datových JSON souborů a `_index.json`. Je to závěrečná tečka a potvrzení dokončené jednotky. Nikdy jej neukládej průběžně ani před ostatními soubory. Pokud ověření selže, `_status.json` neaktualizuj; poslední potvrzený stav tak zůstane jasným bodem obnovy.
 - Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
 - Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
 - Historii checkpointů nemaž; přidávej nové záznamy. Aktuální stav úlohy lze aktualizovat, ale starší výsledky a důkazy se zachovávají.
-- Při obnovení nejprve načti `research-progress.md`, `_index.json` a soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
+- Při obnovení nejprve načti `research-progress.md`, `_index.json` a datové soubory poslední jednotky v `data/seed_priprava/jsons/`. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
 - Pokud dojde ke konfliktu mezi deníkem a uloženými JSON daty, za pravdivý považuj katalog a oprav checkpoint. Nevymýšlej chybějící obsah.
 - Nesmí zůstat větší neulošená dávka výsledků. Poslední potvrzený GitHub commit musí vždy obsahovat vše potřebné k obnovení práce.
 
@@ -450,7 +450,7 @@ Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu
 
 ## 10. Struktura JSON souborů a pravidla zápisu
 
-Všechny datové soubory se ukládají přímo do jednoho adresáře \`data/seed_priprava/\`. Nevytvářejí se podadresáře pro kapely, akce, místa, turné ani zdroje. Typ záznamu určuje prefix názvu souboru. **Kapely používají čitelný slug normalizovaného názvu a ISO 3166-1 alpha-2 kód země; akce mají povinné rozdělení podle roku \`date_from\`; všechna turné se ukládají společně do jediného souboru \`tour.json\`.**
+Všechny aktivní datové JSON soubory se ukládají výhradně do \`data/seed_priprava/jsons/\`. Podadresáře podle typu entity se nevytvářejí. Dokumentace, deník a vzory zůstávají mimo tento katalogový adresář. Typ záznamu určuje prefix názvu souboru. **Kapely používají čitelný slug normalizovaného názvu a ISO 3166-1 alpha-2 kód země; akce mají povinné rozdělení podle roku \`date_from\`; všechna turné se ukládají společně do jediného souboru \`tour.json\`.**
 
 Příklady názvů souborů:
 
@@ -460,13 +460,13 @@ Příklady názvů souborů:
 - \`tour.json\` – jediný centrální soubor všech turné;
 - \`source_ab.json\` – zdroje.
 
-Všechny tyto soubory leží vedle sebe v \`data/seed_priprava/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné skupiny. Každý objekt má stabilní jedinečný identifikátor. U akcí se používá přesný vzor \`event_{rok yyyy}_{první dvě písmena názvu}.json\`: rok je čtyřmístný rok z \`date_from\`, prefix jsou první dva znaky normalizovaného \`name\`. Například „Punk Island vol. 7“ s datem v roce 2008 patří do \`event_2008_pu.json\`. Pokud \`date_from\` není známé, použije se dočasně \`event_unknown_{prefix}.json\`; po doložení roku se záznam přesune. Pokud název nemá použitelné znaky, použije se stabilní ID.
+Všechny tyto aktivní soubory leží vedle sebe v \`data/seed_priprava/jsons/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné skupiny. Každý objekt má stabilní jedinečný identifikátor. U akcí se používá přesný vzor \`event_{rok yyyy}_{první dvě písmena názvu}.json\`: rok je čtyřmístný rok z \`date_from\`, prefix jsou první dva znaky normalizovaného \`name\`. Například „Punk Island vol. 7“ s datem v roce 2008 patří do \`event_2008_pu.json\`. Pokud \`date_from\` není známé, použije se dočasně \`event_unknown_{prefix}.json\`; po doložení roku se záznam přesune. Pokud název nemá použitelné znaky, použije se stabilní ID.
 
-Místa a zdroje se nadále dělí abecedně. Kapely používají vzor \`band_<nazev-slug>_<iso2>.json\`; slug tvoří malá písmena bez diakritiky, mezery a oddělovače se mění na pomlčky a interpunkce se odstraňuje. Při shodném slugu i ISO2 se před kód země přidá pořadové rozlišení \`-2\`, \`-3\` atd. Stejný název v jiné zemi má vlastní soubor podle ISO2. Turné se nikdy nedělí: všechna jsou v \`tour.json\`. Při překročení doporučené velikosti ostatních souborů se použije pokračovací soubor, například \`event_2008_pu_2.json\`, ve stejném adresáři. \`index.json\` v témže adresáři mapuje každé ID na přesný název souboru; každé \`tour_id\` se mapuje na \`tour.json\`. \`status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
+Místa a zdroje se nadále dělí abecedně. Kapely používají vzor \`band_<nazev-slug>_<iso2>.json\`; slug tvoří malá písmena bez diakritiky, mezery a oddělovače se mění na pomlčky a interpunkce se odstraňuje. Při shodném slugu i ISO2 se před kód země přidá pořadové rozlišení \`-2\`, \`-3\` atd. Stejný název v jiné zemi má vlastní soubor podle ISO2. Turné se nikdy nedělí: všechna jsou v \`tour.json\`. Při překročení doporučené velikosti ostatních souborů se použije pokračovací soubor, například \`event_2008_pu_2.json\`, ve stejném adresáři. \`_index.json\` v témže adresáři mapuje každé ID na přesný název souboru; každé \`tour_id\` se mapuje na \`tour.json\`. \`_status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
 
 ### 10.1 Záznam turné
 
-Všechna turné jsou uložena jako JSON pole objektů v jediném souboru `data/seed_priprava/tour.json`. Každý objekt obsahuje tyto údaje:
+Všechna turné jsou uložena jako JSON pole objektů v jediném souboru `data/seed_priprava/jsons/tour.json`. Každý objekt obsahuje tyto údaje:
 
 - `tour_id` – stabilní a jedinečný identifikátor turné;
 - `name` – společný doložený název turné;
