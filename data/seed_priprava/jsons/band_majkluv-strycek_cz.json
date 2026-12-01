@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-radegast-rockfest-1988-04-01"
+      "event-radegast-rockfest-1988-04-01",
+      "event-punkeden-zofin-1989-10-06"
     ],
     "sources": [
       {
@@ -36,6 +37,27 @@
         "role": "contemporary_event_listing",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nasrot-history",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_festival_lineup",
+        "supports": [
           "event_ids"
         ]
       }
