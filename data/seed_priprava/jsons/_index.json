@@ -179,6 +179,10 @@
     "band-mnaga-a-zdorp-cz": {
       "type": "band",
       "file": "band_mnaga-a-zdorp_cz.json"
+    },
+    "band-smrt-mladeho-sebevraha-cz": {
+      "type": "band",
+      "file": "band_smrt-mladeho-sebevraha_cz.json"
     }
   },
   "events": {
@@ -357,6 +361,10 @@
     "event-mnaga-valassky-spalicek-1987": {
       "type": "event",
       "file": "event_1987_mn.json"
+    },
+    "event-antirockfest-oskava-libina-1987-06-27": {
+      "type": "event",
+      "file": "event_1987_an.json"
     }
   },
   "venues": {
@@ -411,6 +419,10 @@
     "venue-zizkovske-divadlo-praha": {
       "type": "venue",
       "file": "venue_zi.json"
+    },
+    "venue-statek-janka-soldana-oskava": {
+      "type": "venue",
+      "file": "venue_st.json"
     }
   },
   "tours": {},
@@ -678,6 +690,18 @@
     "source-rockfest-ct-history": {
       "type": "source",
       "file": "source_ro.json"
+    },
+    "source-antirockfest-ct-article": {
+      "type": "source",
+      "file": "source_an.json"
+    },
+    "source-antirockfest-pamet-naroda": {
+      "type": "source",
+      "file": "source_an.json"
+    },
+    "source-smrt-mladeho-sebevraha-punkcz": {
+      "type": "source",
+      "file": "source_sm.json"
     }
   }
 }
