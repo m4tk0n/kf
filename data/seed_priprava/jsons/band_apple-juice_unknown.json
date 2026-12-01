@@ -30,7 +30,8 @@
     "event_ids": [
       "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
       "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
-      "event-do-rady-20-let-bilina-2007-09-01"
+      "event-do-rady-20-let-bilina-2007-09-01",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
     ],
     "sources": [
       {
@@ -51,6 +52,62 @@
       {
         "source_key": "source-do-rady-20let-punkcz-2007",
         "role": "contemporary_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-novinky-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-plexis-archive-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-bandzone",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-nasrot",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zputnik",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zatrest",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-znouzectnost",
+        "role": "event_lineup_or_concert_archive",
         "supports": [
           "event_ids"
         ]
