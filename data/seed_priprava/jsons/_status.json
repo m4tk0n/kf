@@ -1,12 +1,12 @@
 {
   "updated_at": "2026-12-01",
   "state": "in_progress",
-  "active_root": "band-koroze-cz",
-  "active_task": "VALMEZ-KOROZE-KNOROVO",
+  "active_root": "band-oi-oi-hubert-machane-cz",
+  "active_task": "OSTROV-1984-OI-OI-HUBERT-MACHANE",
   "max_depth": 10,
   "current_depth": 2,
-  "last_completed_unit": "Rozšířena větev Koroze: doložená přehlídka v Praze-Lysolajích 1983 s pěti kapelami a festival v Ostrově nad Ohří na podzim 1984; doplněny aliasy Knorovo/Knorrovo těleso a kompilace Veselý hřbitov 1995. Založeny tři unclassified profily brněnských kapel, aktualizovány vazby Slepého střeva. Produkční import neproveden.",
-  "next_step": "Dohledat fyzická místa a přesnější data přehlídky v Praze-Lysolajích 1983 a festivalu v Ostrově nad Ohří 1984; ověřit, zda se Knorovo/Knorrovo těleso objevuje pod tímto názvem na dalších akcích. Poté rozvinout personální vazby Martina Knora na Slepé střevo, Happyend a Mňágu a Žďorp a pokračovat přes další valmezské projekty.",
+  "last_completed_unit": "Zpřesněn podzimní festival v Ostrově nad Ohří na 6. 10. 1984 podle oficiálního archivu MCH Bandu; doplněn Kulturní dům, MCH Band (pod krycím názvem Alfred Startka) a prioritní punková kapela Oi Oi Hubert Macháně. Propojení Koroze a Oi Oi s konkrétním datem je označeno jako výzkumné spojení podle shody města a sezóny; line-up není úplný.",
+  "next_step": "Ověřit, zda se nahrávka Podchodem vchod – Live Ostrov 1984 vztahuje ke stejné přehlídce 6. 10. 1984, dohledat další účinkující a přesnou identitu kulturního domu. Poté rozvinout desetih ranou větev Oi Oi Hubert Macháně a ostrovské přehlídky 1983–1985; následně se vrátit k dalším valmezským vazbám Koroze, Slepého střeva a Happyendu.",
   "production_import": false,
   "active_roots": [
     "band-bon-pari-cz",
@@ -25,7 +25,8 @@
     "band-happyend-cz",
     "band-koroze-cz",
     "band-mnaga-a-zdorp-cz",
-    "band-smrt-mladeho-sebevraha-cz"
+    "band-smrt-mladeho-sebevraha-cz",
+    "band-oi-oi-hubert-machane-cz"
   ],
   "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny. Nově zapsán nedatovaný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba; rok a přesná identita venue zůstávají neznámé. Masomlejn (band-masomlejn-cz) byl objeven přes personální vazby Radegastu a přidán mezi aktivní kořeny; vlastní desetih raná větev bude následovat po dokončení Radegastu. ČT Bigbít nově doložil městské koncerty Radegastu v letech 1985 a 1987; M-klub ve Valmezu je evidován jako samostatné historické venue, nikoli jako neověřené místo koncertu."
 }
