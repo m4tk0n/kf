@@ -1004,3 +1004,10 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Otevřena úloha k dohledání původního článku Vokno, roku, sálu a úplného programu.
 - Po dávce: **275 kapel, 144 akcí, 120 míst, 354 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Zdroj: https://www.punk.cz/index.asp?menu=623&record=9696 .
+
+
+### Bibliografické upřesnění – Vokno 11/1986 (2026-12-01)
+
+- Původní článek Václava Žufana „Punk made in Czechoslovakia? Punk v Čechách? Žije dál nebo je tu po smrti?“ byl bibliograficky identifikován ve Voknu č. 11/1986, s. 37–41; číslo vyšlo na podzim 1986. To naznačuje, že akce „Vzpomínání na Sida Viciouse“ 1. února ve Zborné mohla proběhnout 1.2.1986. Původní text však rok akce výslovně neuvádí, proto event date zůstává null a rok se neukládá jako potvrzený.
+- Aktuální počty: **275 kapel, 144 akcí, 120 míst, 355 zdrojů**. Produkční import zakázán.
+- Zdroje: https://scriptum.cz/cs/periodika/vokno ; https://files.scriptum.cz/scriptum/pomucky/kudlackova_vybrane-samizd-casop-1979-89_txt.pdf#page=25 .
