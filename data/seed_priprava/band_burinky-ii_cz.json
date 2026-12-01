@@ -1,0 +1,92 @@
+[
+  {
+    "record_type": "band",
+    "key": "band-burinky-ii",
+    "name": "Buřinky II",
+    "aliases": [
+      "Knedlík vzor 58"
+    ],
+    "country": "CZ",
+    "city": "Ostrava",
+    "genres": [
+      "punk",
+      "pub rock"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "formed": 1987,
+    "members": [
+      {
+        "name": "Filip Čeporan",
+        "instruments": [
+          "bicí",
+          "zpěv"
+        ]
+      },
+      {
+        "name": "Libor Smejkal",
+        "nickname": "Smejčí",
+        "instruments": [
+          "kytara",
+          "zpěv"
+        ]
+      },
+      {
+        "name": "David Shorf",
+        "nickname": "Šorf",
+        "instruments": [
+          "baskytara",
+          "zpěv"
+        ]
+      },
+      {
+        "name": "Vratislav Narovec",
+        "nickname": "Trap",
+        "instruments": [
+          "kytara",
+          "zpěv"
+        ]
+      },
+      {
+        "name": "Rosťa Petřík",
+        "instruments": [
+          "zpěv"
+        ],
+        "notes": "Přijat před prvním koncertem v prosinci 1988."
+      }
+    ],
+    "discography": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-burinky2-official",
+        "role": "official_band_history",
+        "supports": [
+          "name",
+          "aliases",
+          "formed",
+          "city",
+          "genres",
+          "original_members",
+          "first_concert",
+          "later_history"
+        ]
+      },
+      {
+        "source_key": "source-hnf-patriot-zalak",
+        "role": "event_history",
+        "supports": [
+          "first_concert_at_Zalak",
+          "HNF_and_Masomlejn_shared_event"
+        ]
+      }
+    ],
+    "notes": "Ostravská skupina vznikla koncem roku 1987 jako Knedlík vzor 58. Před prvním koncertem v Žaláku v prosinci 1988 přijala zpěváka Rosťu Petříka a přejmenovala se na Buřinky II.",
+    "confidence": "high",
+    "status": "pending",
+    "event_ids": [
+      "event-hnf-derniere-zalak-1988-12-11"
+    ],
+    "facebook_url": null,
+    "web_url": "https://www.burinky2.cz/",
+    "email": null
+  }
+]
