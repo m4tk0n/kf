@@ -1058,3 +1058,10 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Obě položky jsou v sekci odehraných koncertů, proto mají `event_status: occurred`. Založeny minimální profily Peshata a No Feeling; jejich další koncertní historie se nerozšiřuje.
 - U Hrobu ani Industry nebyla bezpečně ověřena přesná adresa pro rok 1999, proto zůstává prázdná. Pozdější adresa Industry55 Vinohradská 40 není bez dalšího důkazu přenesena do záznamu z roku 1999.
 - Hrana 1: Do řady! → koncert. Hrana 2: koncert → venue a celý line-up. Produkční import zakázán.
+
+
+### Doplnění starších položek z archivu Totálního nasazení (1. 12. 2026)
+
+- **10. 1. 1997 – Plzeň, Klub C:** archiv odehraných koncertů uvádí Do řady! a Jaksi Taksi. Zapsán celý line-up Totální nasazení + Do řady! + Jaksi Taksi. Plzeňský dobový tisk z května 1998 identifikuje rockový klub C jako „Céčko“; adresa není doložena.
+- **12. 9. 1998 – Lom u Litvínova:** archiv uvádí open-air festival na fotbalovém hřišti s Do řady! a No Feeling. Zapsán line-up Totální nasazení + Do řady! + No Feeling. Konkrétní hřiště není identifikováno, proto event nemá venue_key.
+- Obě položky pocházejí ze sekce odehraných koncertů Totálního nasazení a mají `event_status: occurred`.
