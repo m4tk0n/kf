@@ -13,7 +13,98 @@
     "content_hash": null,
     "page_excerpt": "Kapela vznikla v máji 1999; prvý koncert 2. 10. 1999 v garážovom komplexe na Pionierskej ulici v Bratislave; druhé vystúpenie 26. 11. 1999 v DK Dúbravka. Biografia dokumentuje zmeny zostavy, históriu, koncertné míľniky a prvý koncert s Rumunom 30. 6. 2001 v garážach pod Prístavným mostom.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "event-rozpor-first-concert-pionierska-bratislava-1999-10-02",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci První koncert RozpoR – garáže Pionierská dne 1999-10-02."
+      },
+      {
+        "entity_key": "event-rozpor-first-concert-pionierska-bratislava-1999-10-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR."
+      },
+      {
+        "entity_key": "venue-garaze-pionierska-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-garaze-pionierska-bratislava."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-first-concert-pionierska-bratislava-1999-10-02."
+      },
+      {
+        "entity_key": "event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Oi! scéna pod Prístavným mostom – Bratislava dne 2001-06-30."
+      },
+      {
+        "entity_key": "event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: Postoi, Úkryt, Menzes, P.P., RozpoR."
+      },
+      {
+        "entity_key": "venue-garaze-pod-pristavnym-mostom-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-garaze-pod-pristavnym-mostom-bratislava."
+      },
+      {
+        "entity_key": "band-postoi-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30."
+      },
+      {
+        "entity_key": "band-ukryt-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30."
+      },
+      {
+        "entity_key": "band-menzes-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30."
+      },
+      {
+        "entity_key": "band-pp-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30."
+      },
+      {
+        "entity_key": "event-rozpor-first-concert-pionierska-bratislava-1999-10-02",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oficiální biografie uvádí koncert 1999-10-02 v Bratislavě."
+      },
+      {
+        "entity_key": "venue-garaze-pionierska-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Biografie uvádí místo venue-garaze-pionierska-bratislava."
+      },
+      {
+        "entity_key": "event-rozpor-postoi-ukryt-garaze-pristavnym-mostom-2001-06-30",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oficiální biografie uvádí koncert 2001-06-30 v Bratislavě."
+      },
+      {
+        "entity_key": "venue-garaze-pod-pristavnym-mostom-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Biografie uvádí místo venue-garaze-pod-pristavnym-mostom-bratislava."
+      }
+    ],
     "notes": null
   },
   {
@@ -98,7 +189,242 @@
     "content_hash": null,
     "page_excerpt": "Oficiálne oznámenie uvádza deväť zastávok turné v termínoch 2. 2., 3. 2., 1. 3., 2. 3., 26. 4., 27. 4., 3. 5., 4. 5. a 25. 5. 2024; spoločný line-up RozpoR, MÄRNØ a Distax.",
     "reliability": "high",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-veseli-2024-02-02",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Veselí nad Moravou dne 2024-02-02."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-veseli-2024-02-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-zarazicka-hospoda-veseli",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-zarazicka-hospoda-veseli."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-make-moravia-great-again-veseli-2024-02-02."
+      },
+      {
+        "entity_key": "band-distax-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-make-moravia-great-again-veseli-2024-02-02."
+      },
+      {
+        "entity_key": "band-marno-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-make-moravia-great-again-veseli-2024-02-02."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-znojmo-2024-02-03",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Znojmo dne 2024-02-03."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-znojmo-2024-02-03",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-gogo-klub-znojmo",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-gogo-klub-znojmo."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-zdar-2024-03-01",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Žďár nad Sázavou dne 2024-03-01."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-zdar-2024-03-01",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-hanuman-zdar",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-hanuman-zdar."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-bohuslavice-2024-03-02",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Bohuslavice nad Metují dne 2024-03-02."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-bohuslavice-2024-03-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-noise-bar-bohuslavice",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-noise-bar-bohuslavice."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-brno-2024-04-26",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Brno dne 2024-04-26."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-brno-2024-04-26",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-vegalite-brno",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-vegalite-brno."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-breclav-2024-04-27",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Břeclav dne 2024-04-27."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-breclav-2024-04-27",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-kafe-piksla-breclav",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-kafe-piksla-breclav."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-orlova-2024-05-03",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Orlová dne 2024-05-03."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-orlova-2024-05-03",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-futra-orlova",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-futra-orlova."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-liberec-2024-05-04",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Liberec dne 2024-05-04."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-liberec-2024-05-04",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-azyl-pivni-bar-liberec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-azyl-pivni-bar-liberec."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-bratislava-2024-05-25",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Make Moravia Great Again 2024 – Bratislava dne 2024-05-25."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-bratislava-2024-05-25",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Distax, MÄRNØ."
+      },
+      {
+        "entity_key": "venue-pink-whale-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-pink-whale-bratislava."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-veseli-2024-02-02",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-znojmo-2024-02-03",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-zdar-2024-03-01",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-bohuslavice-2024-03-02",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-brno-2024-04-26",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-breclav-2024-04-27",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-orlova-2024-05-03",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-liberec-2024-05-04",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      },
+      {
+        "entity_key": "event-rozpor-make-moravia-great-again-bratislava-2024-05-25",
+        "entity_type": "event",
+        "field_name": "event_ids",
+        "evidence": "Oficiální oznámení turné uvádí tuto zastávku a společný line-up."
+      }
+    ],
     "notes": null
   },
   {
@@ -149,7 +475,80 @@
     "content_hash": null,
     "page_excerpt": "Report potvrzuje konání akce 13. 2. 2026 v Kabinetu múz, úplný program Wargame, Mental Tension, Adacta a RozpoR včetně časů.",
     "reliability": "medium",
-    "links": [],
+    "links": [
+      {
+        "entity_key": "event-rozpor-adacta-kabinet-muz-brno-2026-02-13",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Zdroj uvádí akci Rozpor & Adacta – Brno 2026 dne 2026-02-13."
+      },
+      {
+        "entity_key": "event-rozpor-adacta-kabinet-muz-brno-2026-02-13",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí line-up: RozpoR, Adacta, Mental Tension, Wargame."
+      },
+      {
+        "entity_key": "venue-kabinet-muz-brno",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí místo konání venue-kabinet-muz-brno."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-adacta-kabinet-muz-brno-2026-02-13."
+      },
+      {
+        "entity_key": "band-adacta-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-adacta-kabinet-muz-brno-2026-02-13."
+      },
+      {
+        "entity_key": "band-mental-tension-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-adacta-kabinet-muz-brno-2026-02-13."
+      },
+      {
+        "entity_key": "band-wargame-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu akce event-rozpor-adacta-kabinet-muz-brno-2026-02-13."
+      },
+      {
+        "entity_key": "event-rozpor-adacta-kabinet-muz-brno-2026-02-13",
+        "entity_type": "event",
+        "field_name": "event_status",
+        "evidence": "Report po akci potvrzuje její konání 13. 2. 2026 a celý program."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report uvádí účinkující v programu."
+      },
+      {
+        "entity_key": "band-adacta-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report uvádí účinkující v programu."
+      },
+      {
+        "entity_key": "band-mental-tension-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report uvádí účinkující v programu."
+      },
+      {
+        "entity_key": "band-wargame-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report uvádí účinkující v programu."
+      }
+    ],
     "notes": null
   },
   {
