@@ -880,3 +880,11 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Oficiální historie Krucipüsku a CzechMusic potvrzují vznik liberecké kapely na přelomu 1990/1991 vstupem Tomáše Hájíčka do thrashmetalové skupiny Veteš. V původní sestavě Krucipüsku byl také Pavel Zadražil, který předtím hrál v Oi Oi Hooligans.
 - Založeny profily Krucipüsk (prioritní hardcore/crossover) a podpůrné Veteš (thrash metal, unclassified). Doplněny personální vazby Krucipüsku na Huberta Macháně a Oi Oi Hooligans. Nejsou domýšleny žádné koncerty Krucipüsku ani Veteše; zatím jsou doloženy pouze jejich vznik a sestava.
 - Další krok: prozkoumat první koncerty Krucipüsku v letech 1991–1993, vazby na Veteš a další liberecké kapely; ověřit, zda Oi Oi Hooligans odehráli alespoň jeden doložitelný koncert před zánikem.
+
+
+## Krucipüsk / Veteš – společný koncert v Klubu Ládví (1992) (2026-12-01)
+
+- Rozhovor s Petrem Slavíkem v bakalářské práci TUL potvrzuje společný koncert v Ládví s pořadím Hubert Macháně, Tři sestry a Krucipüsk. Retrospektiva Příběh heavy metalu jej datuje do roku 1992 a identifikuje místo jako Klub Ládví v Praze 8. Založen event s rokem 1992, bez vymyšleného dne, a historické venue Klub Ládví bez neověřené adresy.
+- Stejný rozhovor doplňuje Veteš: aktivní od roku 1990, sestava Pavel Zadražil, Petr Slavík, Jan Zrůst a Michal Bubák; dvě dema natočená v rozhlase v Ústí nad Labem; předskakování libereckému Neru a vystoupení na festivalu ve Starém Kolíně. Přesná data a místa těchto dvou typů akcí nejsou doložena, proto nebyly vytvořeny samostatné eventy.
+- Doplněny vazby Krucipüsk–Hubert Macháně–Tři sestry a aktualizován profil Veteše. Záznamy koncertů v Ládví mají dva nezávislé retrospektivní podklady (rozhovor a historii kapely); line-up je potvrzen, přesný den zůstává neznámý.
+- Další krok: dohledat konkrétní datum koncertu v Ládví a další rané koncerty Krucipüsku 1991–1993; rozpracovat turné s Debustrolem a Kabátem z roku 1993, ověřit účast Veteše na festivalu ve Starém Kolíně a další liberecké vazby.
