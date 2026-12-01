@@ -1,0 +1,48 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-stare-kluziste-breznice",
+    "name": "Staré kluziště Březnice",
+    "name_normalized": "starekluzistebreznice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Březnice",
+    "address": "Sadová, 262 72 Březnice",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-soukromey-breznice-venue",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "venue_profile_or_event_listing",
+    "notes": "Areál Rockfestu Březnice; oficiální kontakt uvádí Staré kluziště v ulici Sadová."
+  }
+]
