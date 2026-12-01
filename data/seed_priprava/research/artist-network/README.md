@@ -633,3 +633,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - U Panthenolu doplněna diskografie: Můj svět (2015, CD), Mám pocit (2018, CD), Svobodu všem (2021, EP). Panthenol a Vixlaivant jsou novými prioritními CZ kapelami a dostávají vlastní samostatné pětih rané větve.
 - U Sorefingers je podle kroniky města doložen vznik kolem roku 2010; kapela zůstává mimo punkovou prioritu a její profil se zatím dále nerozvíjí.
 - Aktuální počty: **26 kapel, 13 akcí, 9 míst, 0 turné, 65 zdrojů**. Produkční import neproveden.
+
+
+## Rekurzivní větev – Panthenol / návratový koncert (1. 12. 2026)
+
+- Zapsán první koncert Panthenolu po obnovení činnosti: **12. 1. 2013, 19:00, Kavárna U Kina, Tišnov**. Šlo o soukromou akci „Sami sobě“ a oslavu 40. narozenin kytaristy Aleše Havránka.
+- Post-event report Metal-Line potvrzuje program Panthenol + Pátá ruka; rozhovor s Alešem Havránkem nezávisle potvrzuje, že šlo o první koncert po téměř dvacetileté pauze.
+- Založeno historické venue Kavárna U Kina na adrese Brněnská 152, Tišnov podle reportu a místního katalogu. Založen profil Páté ruky.
+- Nový event je první hranou samostatné větve Panthenolu. Další krok: projít jeho koncertní archiv 2013–2026, rozšířit line-upy, místa a související kapely.
+- Aktuální počty: **27 kapel, 14 akcí, 10 míst, 0 turné, 68 zdrojů**. Produkční import neproveden.
