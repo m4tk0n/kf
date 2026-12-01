@@ -1,0 +1,85 @@
+{
+  "record_type": "event",
+  "key": "event-festival-mrtvych-kapel-dehylov-2003-07-04",
+  "name": "Festival mrtvých kapel",
+  "type": "festival",
+  "date_from": "2003-07-04",
+  "date_to": "2003-07-04",
+  "time_start": null,
+  "city": "Děhylov",
+  "country": "CZ",
+  "venue_key": "venue-tenisak-dehylov",
+  "bands": [
+    {
+      "band_key": "band-burinky-ii",
+      "verification": "confirmed",
+      "role": "performer",
+      "sort_order": 1
+    },
+    {
+      "band_key": "band-marxova-tchyne",
+      "verification": "confirmed",
+      "role": "performer",
+      "sort_order": 2
+    },
+    {
+      "band_key": "band-uspech-historic-2003",
+      "verification": "confirmed",
+      "role": "performer",
+      "sort_order": 3
+    },
+    {
+      "band_key": "band-hazard-ostrava",
+      "verification": "confirmed",
+      "role": "performer",
+      "sort_order": 4
+    },
+    {
+      "band_key": "band-vabank-historic-2003",
+      "verification": "confirmed",
+      "role": "performer",
+      "sort_order": 5
+    }
+  ],
+  "event_status": "held",
+  "status": "pending",
+  "lineup_note": "Oficiální historie Buřinek II uvádí Festival mrtvých kapel 4. 7. 2003 na Tenisáku v Děhylově s Buřinkami II, Marxovou tchýní, Úspěchem, Hazardem a Vabankem. Profil kapely Hazard tutéž vzpomínkovou akci v roce 2003 označuje jako „Noc mrtvých kapel“ a potvrzuje účast Buřinek II, Marxovy tchýně a Vabanku; název akce a úplnost line-upu se proto zachovávají podle podrobnějšího oficiálního zdroje Buřinek II.",
+  "sources": [
+    {
+      "source_key": "source-hnf-burinky2-official",
+      "role": "official_band_history",
+      "supports": [
+        "event_date",
+        "event_name",
+        "venue_name_and_city",
+        "complete_lineup"
+      ]
+    },
+    {
+      "source_key": "source-hnf-hazard-bandzone",
+      "role": "band_history_and_event_memory",
+      "supports": [
+        "event_in_2003",
+        "alternate_event_name_Noc_mrtvych_kapel",
+        "Hazard_participation",
+        "Burinky_II_Marxova_Tchyne_Vabank_participation"
+      ]
+    },
+    {
+      "source_key": "source-hnf-tenisak-dehylov",
+      "role": "official_venue_profile",
+      "supports": [
+        "venue_name",
+        "venue_address",
+        "venue_history"
+      ]
+    }
+  ],
+  "verification_level": "official_band_history_with_independent_participant_memory",
+  "checked_at": "2026-12-01",
+  "notes": "Historická akce je potvrzena retrospektivním popisem účastnické kapely. Přesný čas začátku nebyl dohledán.",
+  "facebook_url": null,
+  "web_url": null,
+  "email": null,
+  "phone": null
+}
