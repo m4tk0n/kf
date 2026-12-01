@@ -30,7 +30,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-houba-vision-days-volant-kuncina-kd-2007-11-24"
+      "event-houba-vision-days-volant-kuncina-kd-2007-11-24",
+      "event-do-rady-20-let-bilina-2007-09-01"
     ],
     "sources": [
       {
@@ -57,6 +58,27 @@
       {
         "source_key": "source-houba-review-kuncina-2007",
         "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-novinky-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-plexis-archive-2007",
+        "role": "event_lineup_or_concert_archive",
         "supports": [
           "event_ids"
         ]
