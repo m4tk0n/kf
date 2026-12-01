@@ -5710,7 +5710,7 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1992,
     "members": [],
     "classification": "priority_cz_sk_punk",
     "confidence": 0.9,
@@ -5737,6 +5737,18 @@
           "city",
           "genre",
           "formed"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed",
+          "event_archive"
         ]
       }
     ],
