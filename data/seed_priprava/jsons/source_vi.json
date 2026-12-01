@@ -1,0 +1,92 @@
+[
+  {
+    "type": "source",
+    "key": "source-vision-days-darkzin",
+    "url": "https://www.darkzin.cz/shlednute-kapely/vision-days/",
+    "url_hash": null,
+    "domain": "darkzin.cz",
+    "title": "Vision Days – profil a archiv událostí",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí Česko, vznik 1990, žánr Ska punk a původ v Brněnci; obsahuje archiv událostí kapely.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Profil je nadepsán Vision Days."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "country_code",
+        "evidence": "Profil uvádí stát Česko."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Profil uvádí, že skupina pochází z obce Brněnec."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Profil uvádí žánr Ska punk."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Profil uvádí rok vzniku 1990."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil popisuje Vision Days jako českou ska-punkovou kapelu z Brněnce."
+      }
+    ],
+    "notes": "Stejný profil obsahuje archiv koncertů 2020–2026; jednotlivé akce budou ověřovány samostatně."
+  },
+  {
+    "type": "source",
+    "key": "source-vision-days-official-history",
+    "url": "https://www.visiondays.cz/historie_kapely",
+    "url_hash": null,
+    "domain": "visiondays.cz",
+    "title": "Vision Days – oficiální historie kapely",
+    "source_type": "official_website",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální historie obsahuje samostatné ročníkové přehledy 2020–2025 a uvádí kontakt kapely.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "website_url",
+        "evidence": "Jde o stránku v oficiální doméně kapely visiondays.cz."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "email",
+        "evidence": "Oficiální stránka uvádí kontaktní e-mail vision.days@email.cz."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "phone",
+        "evidence": "Oficiální stránka uvádí telefon +420 604 579 351."
+      }
+    ],
+    "notes": "Oficiální ročníkové texty popisují koncertní aktivitu a turné; nejsou samy o sobě úplným seznamem jednotlivých koncertů."
+  }
+]
