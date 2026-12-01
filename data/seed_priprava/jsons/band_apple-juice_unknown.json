@@ -28,7 +28,9 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
+      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+      "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+      "event-do-rady-20-let-bilina-2007-09-01"
     ],
     "sources": [
       {
@@ -36,6 +38,20 @@
         "role": "contemporary_event_listing",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-bilinsky-zpravodaj-2006",
+        "role": "contemporary_event_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "contemporary_festival_lineup",
+        "supports": [
           "event_ids"
         ]
       }
