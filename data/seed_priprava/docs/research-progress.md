@@ -1,3 +1,12 @@
+
+## 2026-12-01 – Bella Fica: koncertní síť a diskografie
+
+- Založen profil Bella Fica (Ústí nad Labem; vznik říjen 2005; aktivita přibližně 2006–2010) a ověřena diskografie: **Nešahej mi na štěstí (CD, 2007)**. Bandzone uvádí 97 koncertů celkem, ale veřejný seznam koncertů se nepodařilo plně načíst.
+- Zapsáno 8 akcí: Punk’n’Clash fest NO.1 (26. 1. 2007), Božák Teplice (5. 5. 2007), Rumburk (15. 12. 2007), Mlejn Praha (8. 2. 2008), 5. Knyttlojc open air (10. 5. 2008), Divadlo pod lampou (22. 11. 2008), U Knyttlů na zahradě (8. 5. 2009) a benefiční festival Strašov (20. 6. 2009).
+- Přidáno 10 profilů účinkujících, 4 fyzická místa a 18 zdrojů. U akcí bez potvrzeného výsledku zůstává stav unknown a účasti announced. Místa Rumburk, Knyttlojc a Strašov nebyla domýšlena.
+- Čtyři tříhranné cesty vedou přes Vision Days, Punk Floid, Houba a Duklu Vozovnu. Otevřeno: rozpor line-upu Punk’n’Clash, identita místa v Rumburku, venue Knyttlojc a post-event potvrzení Strašova.
+- Produkční import zakázán.
+
 # K&F – živý stav a deník rekurzivního výzkumu
 
 > **Tento soubor je povinný bod obnovení práce.** Zapisuje se sem, co se právě zkoumá, jaké dotazy a zdroje se používají, co už bylo ověřeno, co bylo skutečně uloženo a jaký je přesný další krok. Při výpadku spojení se pokračuje podle posledního uloženého checkpointu, nikoli podle paměti konverzace.
@@ -16,8 +25,8 @@ Při zpracování každé kapely se současně prověřuje její diskografie a k
 |---|---|
 | Aktualizováno | 2026-12-01 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
-| Aktivní výzkumná větev | **AQVA SILENTIA – historická koncertní síť 1996–2026; tři hrany dokončeny, pokračování od hloubky 4 otevřeno.** |
-| Stav právě probíhajícího hledání | **AQVA SILENTIA: přidáno 9 eventů, 17 kapelních profilů, 7 venue a 16 zdrojů; tříhranné cesty ověřeny a zapsány.** |
+| Aktivní výzkumná větev | **Bella Fica – historická koncertní síť 2005–2010; tři hrany rozpracovány, pokračování od hloubky 4 otevřeno.** |
+| Stav právě probíhajícího hledání | **Bella Fica: přidáno 8 eventů, 10 kapelních profilů, 4 venue a 18 zdrojů; čtyři tříhranné cesty zapsány.** |
 | Aktuální počty v katalogu | 368 kapel, 186 eventů, 134 venue, 443 zdrojů. |
 | Priorita | Pokračovat od AQVA SILENTIA na hloubku 4; souběžně zůstávají otevřené větve ostatních prioritních kapel. |
 | Další krok | U AQVA SILENTIA ověřit set na Punk Picnic 15 a skutečné konání koncertu v Rock Hillu 14.11.2026; poté pokračovat hloubkou 4. |
