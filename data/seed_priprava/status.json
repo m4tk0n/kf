@@ -18,9 +18,9 @@
   },
   "counts": {
     "bands": 86,
-    "events": 24,
-    "venues": 21,
-    "sources": 127
+    "events": 25,
+    "venues": 22,
+    "sources": 131
   },
   "completed_paths": [
     {
@@ -173,6 +173,15 @@
         "band-vision-days",
         "event-vilagos-fest-vol-3-2026-08-15-bystrice",
         "band-bez-sance"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-totalaci-vision-days-2026-07-30-brno",
+        "band-totalni-nasazeni"
       ]
     }
   ],
@@ -489,7 +498,7 @@
       "key": "expand-vision-days-remaining-2026-archive",
       "depth": 3,
       "status": "open",
-      "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 30.7. Totáči & Vision Days; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
+      "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
     },
     {
       "key": "verify-neco-jako-punk-do-police-held-and-vision-days",
@@ -578,6 +587,7 @@
     "Přidán Rock for JK Manětín 2026 (vol. 17), 20. 6. 2026, s osmi kapelami a časy z Bandzone. Následný report QAP z 21. 6. potvrzuje skutečné vystoupení všech osmi. Přidáno místo Areál u Kulturního domu Manětín; přesná adresa zůstává neznámá.",
     "Přidán Motákfest 2026 (vol. 14), 12.–13. 6. v Třeběticích, s kompletním oficiálním programem 17 kapel a časy. Oficiální pořadatel potvrdil konání 16. 6. 2026. Sobotní program pokračuje po půlnoci do 14. 6.; oficiální lineup má u soboty zjevně chybný údaj 12.6., opraven podle rozsahu festivalu a obecní fotogalerie. Přidáno venue se souřadnicemi z oficiálního webu a 14 nových kapelních entit; všechny zůstávají pending.",
     "Přidán Punk Fest Hnačov 26. 6. 2026. Nezávislý report s fotografiemi potvrzuje konání, všech pět kapel a pořadí vystoupení. Dva předkoncertní zdroje uvádějí rozdílné časy, proto jsou časy setů ponechány null. Venue je vedeno jako konkrétní Pergola U dvou přátel v areálu ATC Hnačov, odděleně od celého kempu.",
-    "Přidán Világoš fest vol. 3 (15.–16. 8. 2026) v Zámeckém parku Bystřice nad Úhlavou. Uloženo všech sedm účinkujících a časy z jízdního řádu; tři nové prioritní CZ kapely Žádnej Stres, Fiasko a Bez Šance dostaly samostatné úlohy. Oficiální web zámku ověřuje adresu a GPS parku. Skutečné odehrání jednotlivých setů nebylo doloženo, proto event_status zůstává unknown a účasti announced."
+    "Přidán Világoš fest vol. 3 (15.–16. 8. 2026) v Zámeckém parku Bystřice nad Úhlavou. Uloženo všech sedm účinkujících a časy z jízdního řádu; tři nové prioritní CZ kapely Žádnej Stres, Fiasko a Bez Šance dostaly samostatné úlohy. Oficiální web zámku ověřuje adresu a GPS parku. Skutečné odehrání jednotlivých setů nebylo doloženo, proto event_status zůstává unknown a účasti announced.",
+    "Přidán open-air koncert Totáči & Vision Days na Melodce 30. 7. 2026. Bandzone uvádí oba sety (Totální nasazení 19:00–20:15, Vision Days 20:45–22:00). Místo je vedeno jako samostatná venkovní scéna Melodky na Střeláku; aktuální adresu Pisárecká 525/7a potvrzuje oficiální web klubu. Darkzin uvádí starší adresu, která nebyla převzata. Skutečné odehrání není nezávisle doloženo, event_status unknown."
   ]
 }
