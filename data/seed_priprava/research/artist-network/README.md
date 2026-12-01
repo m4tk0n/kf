@@ -467,3 +467,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 - V archivech byly nalezeny dva další kandidátní festivalové výskyty mimo dosud zpracované záznamy: **Punk Fest XV** (1.–2. 7. 2022, areál pod Chlístovskou skálou; zveřejněný program uvádí Čertůf punk 1. 7. ve 21:00) a **Fest Pod Parou 2022** (28.–30. 7. 2022, Na Bojišti, Trutnov; oficiální pořadatel potvrzuje zařazení Čertůf punk do line-upu).
 - Tyto dva kandidáty zatím nepřidávám do event seedu: je třeba nejprve projít finální harmonogram, úplný program, konkrétní fyzická místa a ověřit, zda nejde o již existující eventy pod jiným názvem. Otevřen úkol `expand-certuf-punk-2022-festival-appearances`.
+
+
+## Diskografie kapel – datový formát (2026-12-01)
+
+- Diskografie se nově ukládá do samostatných souborů `discography_{band-key}.json`, vždy jeden soubor pro jednu kapelu.
+- Položka obsahuje pouze `year`, `title`, `format` a `reissue`; reedice je samostatné vydání s `reissue: true`.
+- V `index.json` je pro tento účel mapa `discographies` (klíč kapely → soubor). Soubor se zakládá až při prvním ověřeném vydání.
+- Zdroje diskografie se evidují obvyklým způsobem v registru zdrojů a u profilu kapely; do položek diskografie se další metadata nepřidávají.
+- Produkční import zůstává zakázán.
