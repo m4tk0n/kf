@@ -252,3 +252,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - U klubových koncertů s Chiki Liki Tu-a jsou propojeny obě kapely. Slížovica má line-up rozšířený o Dr. Zetor a Symfobia podle Hellmagazine; Marcel Ihnačák je kuchařský host a není uložen jako kapela.
 - Přidáno 10 kapelních profilů, osm míst a 27 vazeb kapela–akce. Horkýže Slíže a Polemic jsou prioritní CZ/SK punk/ska větve.
 - Všech osm nových akcí má event_status unknown. Další průchod Slobodná Európa pokračuje zbývajícími podzimními a vánočními koncerty. Žádný produkční import.
+
+
+## Slobodná Európa – dokončení koncertního seznamu 2026 (1. 12. 2026)
+
+- Přidáno 9 akcí: 22.8. Koľaj 22 Poprad, 30.10. Stromoradie Prešov, 31.10. RC Mlyn Vrútky, 12.11. Sakura Zvolen, 13.11. Majestic Bratislava, 14.11. Lucerna Praha, 24.12. Randal Bratislava, 26.12. Collosseum Košice a 27.12. Smer Klub 77 Žilina.
+- Koľaj 22 je nová lokalita na Murgašově 19 po požáru a přesunu v roce 2026; stará lokalita u železnice je samostatný historický prostor.
+- Propojen Garage & Tony Ducháček a přidán jeho profil. Vánoční koncerty 24.–27.12. jsou k 1.12. budoucí a mají event_status unknown.
+- Všech 17 nalezených akcí Slobodné Európy je v seedu. Otevřen post-event ověřovací úkol. Žádný produkční import.
