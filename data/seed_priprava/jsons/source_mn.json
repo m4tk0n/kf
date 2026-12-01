@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-mnaga-ct-profile",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2641-mnaga-a-zdorp/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Mňága a Žďorp – Česká televize, Bigbít",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí vznik skupiny v květnu 1987 z bývalých členů Slepého střeva a první vystoupení na Valašském špalíčku o měsíc později; uvádí tehdejší sestavu.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-mnaga-a-zdorp-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "ČT uvádí vznik v květnu 1987."
+      },
+      {
+        "entity_key": "band-mnaga-a-zdorp-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "ČT uvádí první sestavu Petra Fialy, Ivo Chmelaře, Radka Odstrčila, Karla Mikuše, Lukáše Filipa a Jarka Pernického."
+      },
+      {
+        "entity_key": "event-mnaga-valassky-spalicek-1987",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT uvádí první vystoupení Mňágy a Žďorp na Valašském špalíčku v červnu 1987."
+      },
+      {
+        "entity_key": "event-mnaga-valassky-spalicek-1987",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "ČT uvádí první vystoupení měsíc po založení v květnu 1987, tedy v červnu 1987."
+      }
+    ]
+  }
+]
