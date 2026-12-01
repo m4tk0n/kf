@@ -1207,3 +1207,18 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Prohledání archivů zatím nepřineslo přesné koncertní termíny Radegastu ve Valmezu a Havířově 1985 ani v Pardubicích, Havířově a Brně 1987; ČT potvrzuje pouze města a roky. Nejsou vytvářeny domyšlené eventy.
 - Katalog po zápisu: **36 kapel, 21 akcí, 10 míst, 46 zdrojů, 0 turné**. Index a cesty nových souborů ověřeny; produkční import neproveden.
 - Další krok: pokračovat ověřením ostravského krajského Rockfestu 1987 a dalších ročníků 1988–1989; dohledat přesnější doklady ke Staré Lysé, Valmezu a Havířovu 1985 a k pražskému KD Novodvorská v prosinci 1989.
+
+
+## Rekurzivní větev Radegast → Masomlejn (2026-12-01)
+
+- Česká televize potvrzuje, že Masomlejn založil Martin Lukáš v Havířově v roce 1986. V sestavě hráli Jiří „Bobeš“ Prokš a Dana Kalous, kteří předtím působili v Radegastu. Masomlejn je popsán jako crazy punk s krátkými údernými skladbami, ironií a scénickými skeči; jde o novou samostatnou prioritní CZ punkovou větev.
+- Založen profil `band-masomlejn-cz` v `band_masomlejn_cz.json`, včetně doložené diskografie. Neověřené formáty vydání zůstávají null.
+- Zapsány čtyři samostatné koncertní akce:
+  - **Mixuláš 1986**, S-klub Olomouc – koncertní premiéra Masomlejnu na konci roku 1986;
+  - **Branky u Valašského Meziříčí 1986** – dochované video z koncertu;
+  - **Havířov, duben 1987** – jediný koncert kapely v rodném městě v letech 1986–1988;
+  - **Ostravské krajské kolo Rockfestu 1989** – ČT uvádí dochované video celého koncertu.
+- Založeno venue `venue-s-klub-olomouc` v `venue_sk.json`. Historické zdroje potvrzují identitu S-klubu a jeho přehlídky Mixuláš; adresa z aktuálního oficiálního kontaktu nebyla bezpečně ověřena pro rok 1986, proto zůstává null.
+- Přidány tři zdroje do `source_masomlejn.json` (ČT Bigbít – profil kapely; studie UPOL o olomoucké scéně; ČT – Z Valmezu na Hanou). U eventů s neznámým dnem zůstává `date_from` null a doložený rok je v poli `year`.
+- Katalog po zápisu: **37 kapel, 25 akcí, 11 míst, 49 zdrojů, 0 turné**. Ověřeny všechny indexové cesty, zdrojové vazby a zpětné vazby Masomlejn → eventy. Produkční import neproveden.
+- Další krok: dokončit otevřené koncertní stopy Radegastu 1985–1993; Masomlejn je zařazen mezi samostatné kořeny s vlastním limitem 10 hran a bude rozpracován po dokončení aktivní větve Radegast.
