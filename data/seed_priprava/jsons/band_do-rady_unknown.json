@@ -173,6 +173,14 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-do-rady-strilek-history",
+        "role": "historical_band_profile",
+        "supports": [
+          "event_ids",
+          "members"
+        ]
       }
     ],
     "confidence": null,
