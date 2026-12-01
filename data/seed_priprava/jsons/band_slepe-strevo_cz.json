@@ -14,8 +14,8 @@
     ],
     "genre": "alternative",
     "genre_id": null,
-    "classification": "priority_cz_sk_punk",
-    "description": "Alternativní a undergroundová skupina založená Petrem „Fili“ Fialou ve Valašském Meziříčí v roce 1983. První sestavu tvořili Petr Fiala, Jarek „Malý bidlo“ Odstrčil, Hynek Hulík, Ivo Chmelař a Karel Mikuš; později se přidali Broňa Volfová a další muzikanti. Veřejně debutovala v létě 1983 na Beatové lize v maskách a s provokativními improvizacemi. V roce 1984 vystoupila v Dolní Bečvě; v dubnu a květnu 1985 natočila repertoár na kazetu Nečum a tleskej. Kapela skončila v roce 1986. V některých obdobích používala krycí název Rytmus 84.",
+    "classification": "unclassified",
+    "description": "Alternativní a undergroundová skupina založená Petrem „Fili“ Fialou ve Valašském Meziříčí v roce 1983. První sestavu tvořili Petr Fiala, Jarek „Malý bidlo“ Odstrčil, Hynek Hulík, Ivo Chmelař a Karel Mikuš; později se přidali Broňa Volfová a další muzikanti. Veřejně debutovala v červnu 1983 na přehlídce Beatová liga v maskách a s provokativními improvizacemi. V roce 1984 vystoupila na jediné doložené akci v Dolní Bečvě; od roku 1984 hrála především na undergroundových akcích. V dubnu a květnu 1985 natočila repertoár na kazetu Nečum a tleskej. Kapela skončila po nahrávání, její činnost je v ČT datována do roku 1986. V některých obdobích používala krycí názvy Fíkus a Rytmus 84.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -52,7 +52,8 @@
           "country",
           "city",
           "formed",
-          "description"
+          "description",
+          "event_ids"
         ]
       },
       {
@@ -60,6 +61,7 @@
         "role": "oral_history_interview",
         "supports": [
           "description",
+          "event_ids",
           "event_ids"
         ]
       },
@@ -77,6 +79,7 @@
         "supports": [
           "event_ids",
           "discography",
+          "description",
           "description"
         ]
       }
