@@ -448,11 +448,11 @@ Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu
 
 ## 10. Struktura JSON souborů a pravidla zápisu
 
-Všechny datové soubory se ukládají přímo do jednoho adresáře \`data/seed_priprava/\`. Nevytvářejí se podadresáře pro kapely, akce, místa, turné ani zdroje. Typ záznamu určuje prefix názvu souboru a abecední skupinu určují první dvě písmena normalizovaného názvu entity. **Akce mají navíc povinné rozdělení podle roku \`date_from\`; turné jsou výjimkou a všechna se ukládají společně do jediného souboru \`tour.json\`.**
+Všechny datové soubory se ukládají přímo do jednoho adresáře \`data/seed_priprava/\`. Nevytvářejí se podadresáře pro kapely, akce, místa, turné ani zdroje. Typ záznamu určuje prefix názvu souboru. **Kapely používají čitelný slug normalizovaného názvu a ISO 3166-1 alpha-2 kód země; akce mají povinné rozdělení podle roku \`date_from\`; všechna turné se ukládají společně do jediného souboru \`tour.json\`.**
 
 Příklady názvů souborů:
 
-- \`band_ab.json\`, \`band_zp.json\` – kapely;
+- \`band_hrdinove-nove-fronty_cz.json\`, \`band_the-fialky_cz.json\` – kapely podle slug názvu a ISO2 země;
 - \`event_2004_dp.json\`, \`event_2008_pu.json\` – akce a festivaly;
 - \`venue_ab.json\` – místa konání;
 - \`tour.json\` – jediný centrální soubor všech turné;
@@ -460,7 +460,7 @@ Příklady názvů souborů:
 
 Všechny tyto soubory leží vedle sebe v \`data/seed_priprava/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné skupiny. Každý objekt má stabilní jedinečný identifikátor. U akcí se používá přesný vzor \`event_{rok yyyy}_{první dvě písmena názvu}.json\`: rok je čtyřmístný rok z \`date_from\`, prefix jsou první dva znaky normalizovaného \`name\`. Například „Punk Island vol. 7“ s datem v roce 2008 patří do \`event_2008_pu.json\`. Pokud \`date_from\` není známé, použije se dočasně \`event_unknown_{prefix}.json\`; po doložení roku se záznam přesune. Pokud název nemá použitelné znaky, použije se stabilní ID.
 
-U kapel, míst a zdrojů zůstává dosavadní abecední dělení. Turné se nikdy nedělí do abecedních ani pokračovacích souborů: všechna jsou v \`tour.json\`. Při překročení doporučené velikosti ostatních souborů se použije pokračovací soubor, například \`event_2008_pu_2.json\`, ve stejném adresáři. \`index.json\` v témže adresáři mapuje každé ID na přesný název souboru; každé \`tour_id\` se mapuje na \`tour.json\`. \`status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
+Místa a zdroje se nadále dělí abecedně. Kapely používají vzor \`band_<nazev-slug>_<iso2>.json\`; slug tvoří malá písmena bez diakritiky, mezery a oddělovače se mění na pomlčky a interpunkce se odstraňuje. Při shodném slugu i ISO2 se před kód země přidá pořadové rozlišení \`-2\`, \`-3\` atd. Stejný název v jiné zemi má vlastní soubor podle ISO2. Turné se nikdy nedělí: všechna jsou v \`tour.json\`. Při překročení doporučené velikosti ostatních souborů se použije pokračovací soubor, například \`event_2008_pu_2.json\`, ve stejném adresáři. \`index.json\` v témže adresáři mapuje každé ID na přesný název souboru; každé \`tour_id\` se mapuje na \`tour.json\`. \`status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
 
 ### 10.1 Záznam turné
 
@@ -519,6 +519,7 @@ Záznam kapely má obsahovat podle dostupných a ověřených informací:
 - \`genres\`, pouze ověřené žánry;
 - \`classification\`;
 - \`sources\` s rolí a konkrétními údaji, které zdroj podporuje;
+- \`discography\` – pole ověřených vydání přímo v profilu kapely;
 - \`notes\` pro nevysvětlené okolnosti.
 
 Kapela nalezená pouze v line-upu se přesto zapíše. Neznámá země nebo žánr zůstává neznámá; taková kapela dostane \`unclassified\`, dokud nebude ověřena.
