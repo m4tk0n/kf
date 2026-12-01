@@ -380,5 +380,129 @@
       }
     ],
     "notes": "Účast Dezinfekce je doložena programem nebo koncertním archivem, nikoli samostatným post-event reportem; attendance_status proto zůstává announced."
+  },
+  {
+    "type": "event",
+    "key": "event-decultivate-lilixelbe-dezinfekce-vymenik1-ceske-budejovice-2025-06-05",
+    "name": "Decultivate // LilixElbe // Dezinfekce",
+    "name_normalized": "decultivate lilixelbe dezinfekce",
+    "event_type": "concert",
+    "date_from": "2025-06-05",
+    "date_to": "2025-06-05",
+    "year": 2025,
+    "time_start": "19:00",
+    "time_end": null,
+    "city": "České Budějovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "J. Opletala 842, České Budějovice, Czechia",
+    "postal_code": null,
+    "description": "Koncertní akce. Lineup: Decultivate, LilixElbe, Dezinfekce.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": "200 Kč",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "event_detail_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-decultivate-lilixelbe-2025-darkzin",
+        "role": "event_detail_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "time_start",
+          "bands",
+          "price"
+        ]
+      }
+    ],
+    "notes": "Archivní detail akce uvádí Dezinfekci v line-upu. Bez samostatného post-event reportu je attendance_status ponecháno jako announced."
+  },
+  {
+    "type": "event",
+    "key": "event-punk-rock-show-listopad-pod-hodinama-kolin-2025-11-29",
+    "name": "Punk Rock Show listopad 2025",
+    "name_normalized": "punk rock show listopad 2025",
+    "event_type": "concert",
+    "date_from": "2025-11-29",
+    "date_to": "2025-11-29",
+    "year": 2025,
+    "time_start": "19:00",
+    "time_end": null,
+    "city": "Kolín",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Legerova 68, Kolín, Czechia",
+    "postal_code": null,
+    "description": "Koncertní akce. Lineup: Dezinfekce, Skorup/A, Sex Deviants, Blank Out, Spots, Kal'i Cipa, Sladkobol.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": "300 Kč",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "event_detail_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-punk-rock-show-kolin-2025-darkzin",
+        "role": "event_detail_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "time_start",
+          "bands",
+          "price"
+        ]
+      }
+    ],
+    "notes": "Archivní detail akce uvádí Dezinfekci v line-upu. Bez samostatného post-event reportu je attendance_status ponecháno jako announced."
   }
 ]
