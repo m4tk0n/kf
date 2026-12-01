@@ -1376,5 +1376,34 @@
         "evidence": "Člen kapely popisuje odehraný koncert."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-hb-vagon-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=239",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Havlíčkův Brod, klub Vagon (12. 4. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze uvádí koncert 12. 4. 2003 v klubu Vagon v Havlíčkově Brodě. Pravděpodobné pořadí bylo PSP z Kutné Hory, Houba, Aurora a Sunscreen. Houba měla hrát přibližně v 18:00; Aurora hrála před Sunscreen.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-houba-psp-aurora-sunscreen-hb-vagon-2003-04-12",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze jmenuje všechny čtyři kapely, ale pořadí PSP/Houba výslovně formuluje jako nejisté."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
   }
 ]
