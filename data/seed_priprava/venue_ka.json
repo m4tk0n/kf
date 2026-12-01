@@ -1,0 +1,35 @@
+[
+  {
+    "record_type": "venue",
+    "key": "venue-kavarna-u-kina-tisnov",
+    "name": "Kavárna U Kina (historické místo)",
+    "city": "Tišnov",
+    "country": "CZ",
+    "address": "Brněnská 152, 666 01 Tišnov",
+    "sources": [
+      {
+        "source_key": "source-hnf-panthenol-comeback-report-2013",
+        "role": "post_event_report",
+        "supports": [
+          "venue_name",
+          "Tišnov_location"
+        ]
+      },
+      {
+        "source_key": "source-hnf-kavarna-u-kina-tisnov",
+        "role": "venue_directory",
+        "supports": [
+          "venue_name",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_local_business_directory",
+    "checked_at": "2026-12-01",
+    "notes": "Kavárna U Kina uvedená v reportu z koncertu 12. 1. 2013. Historická adresa Brněnská 152 je doložena katalogem Tišnovska. Přesný současný provoz na této adrese nebyl ověřován.",
+    "status": "pending",
+    "phone": null,
+    "web_url": null,
+    "email": null
+  }
+]
