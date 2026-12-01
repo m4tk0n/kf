@@ -753,3 +753,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Nové historické zdroje jsou v `source_radegast.json`; místa Palác kultury – Malý sál, prostor mezi bloky B/C kolejí VŠCHT a Sokolovna Čechovice jsou vedena pouze jako `event_listing_only`, bez neověřených adres.
 - Otevřené: Valmez a Havířov 1985; Pardubice, Havířov a Brno 1987; přesné datum a line-up ostravského krajského kola Rockfestu; koncert KD Novodvorská v prosinci 1989 je zatím jen komentář na Bandzone; další koncerty 1989–1993. Ověřit, zda Stará Lysá 7. 9. a 4. 10. 1985 označují jednu nebo dvě akce.
 - Aktuální katalog: **35 kapel, 20 akcí, 10 míst, 45 zdrojů, 0 turné**. Produkční import zakázán.
+
+
+## Radegast – další koncertní vazba: Ostrava, restaurace Družba (2026-12-01)
+
+- Česká televize v historickém profilu Klece uvádí společný koncert kapel **Klec, Radegast, IQ:60 a Brachyblast** v ostravské restauraci Družba. Organizátorem byl Vlastimil Dlabaja; po akci byl předvolán k výslechu StB.
+- Založen nedatovaný event `event-radegast-ostrava-druzba-unknown-date`. Rok, přesný den a konkrétní fyzická identita restaurace zůstávají neznámé, venue proto není přiřazeno.
+- Doplněn profil Klec jako unclassified a zpětné vazby účastníků.
+- Stará Lysá: Plexis archiv uvádí 7. 9. 1985; Bandzone Radegastu potvrzuje živý záznam ze Staré Lysé 1985 s FPB a Plexis; Fobiazine uvádí 4. 10. 1985 a čtyři kapely. Konflikt dat zůstává otevřený.
+- Aktuální katalog: **36 kapel, 21 akcí, 10 míst, 46 zdrojů, 0 turné**. Produkční import zakázán.
