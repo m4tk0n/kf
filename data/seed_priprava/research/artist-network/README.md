@@ -1000,3 +1000,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Archivní program sám o sobě neprokazuje, že se vystoupení skutečně uskutečnila; eventy proto mají `event_status: scheduled` a účastníci `attendance_status: scheduled`.
 - Hrana 1: Do řady! → koncertní událost. Hrana 2: koncertní událost → venue + další účinkující. Limit 2 hran zachován.
 - Produkční import zakázán.
+
+
+## Novodur – samostatný historický profil (1. 12. 2026)
+
+- Založen samostatný profil **Novodur** (`band-novodur-cz`), nikoli pouze alias Telexu. Kapela ze Strakonic působila přibližně **1984–1986**.
+- Původní sestava podle rozhovoru s Karlem Boušou: Karel Bouša (zpěv), Martin Horský (baskytara), Miloš Vondráček (bicí), Jiří Král (kytara) a Pavel Ouředník (kytara).
+- Následná posloupnost názvů: **Novodur → Armavir → Telex**. Novodur má v profilu strojově vedenou vazbu na nástupnický profil `band-telex-cz`; profil Telexu má reciproční odkaz na Novodur.
+- Časová osa není zcela jednotná: Bouša uvádí zákaz Novoduru v roce 1985; diplomová práce Radka Rákose popisuje zásah při vystoupení Novoduru ve Volenicích roku 1986 a následný zákaz, návrat jako Armavir přibližně v roce 1987; Obscene Extreme klade Armavir již do roku 1986 a Telex o několik měsíců později; CzechMusic uvádí přejmenování na Telex v roce 1986. Profil proto používá přibližné období 1984–1986 a rozpor výslovně zachovává.
+- Již existující zrušená akce ve Volenicích 15. 3. 1986 byla opravena: účinkující je nyní Novodur, nikoli pozdější Telex. Akce zůstává označena jako zrušená; nevznikla nová duplicitní událost.
+- Zdroje: rozhovor Karla Bouši na Punk.cz; CzechMusic Database; diplomová práce UJEP (2017), s. 55–56; historický profil Obscene Extreme. Produkční import zakázán.
