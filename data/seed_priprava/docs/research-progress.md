@@ -654,3 +654,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Skutečné odehrání Vision Days je potvrzeno oficiálním videem kapely https://www.youtube.com/watch?v=v1TNv3X-gIs (zveřejněno 28. 6. 2026, celý koncert z 22. 5.).
 - Čtyři nové zdroje byly uloženy do `source_vi.json`, připojeny k profilu `band-vision-days` a zaindexovány. Počet zdrojů v katalogu nyní činí 81. Event ani venue zatím nebyly vytvořeny; před zápisem se doplní kompletní profily účinkujících a ověří se deduplikace.
 - Další krok: založit samostatný dvoudenní event s line-upem rozděleným podle dne, časem vystoupení Vision Days 17:05, místem A-Park Ledárny Braník a všemi třinácti účinkujícími; poté pokračovat přes Něco jako Punk do Police a další archivní položky.
+
+
+## Tři sestry 41 let Open Air 2026 – event zapsán (1. 12. 2026)
+
+- Vytvořen samostatný event `event-tri-sestry-41-let-open-air-2026-05-22-praha`, 22.–23. 5. 2026, event_status `held`, se všemi 13 kapelami oficiálního programu a denním rozdělením.
+- Pátek: Bratislavské Dievčatá 14:00, Driák 15:00, Nežfaleš 16:00, Vision Days 17:05–17:50, Totální nasazení 18:10, The Fialky 19:20, SPS 20:30. Sobota: MZH 13:00, Synové výčepu 14:10, Degradace 15:30, Doctor P.P. 16:50, E!E 18:10, Tři sestry 19:45. Časy podle oficiálního programu pořadatele.
+- Vytvořeno venue `venue-a-park-ledarny-branik`; adresa ulice Ledařská, 147 00 Praha 4 – Braník. Číslo popisné a GPS zůstávají null, protože nebyly spolehlivě ověřeny.
+- Přidáno osm nových kapelních entit (Bratislavské Dievčatá, Totální nasazení, SPS, MZH, Synové výčepu, Degradace, Doctor P.P., Tři sestry) a jejich zdroje. U všech zůstává status pending.
+- Vision Days má participation_status `performed`, doloženo oficiálním celým koncertem; ostatní účinkující mají status `announced`, protože samotný oficiální program nepotvrzuje individuální odehrání.
+- Rozpor: profil Bratislavské Dievčatá uvádí v seznamu festivalových vystoupení také Zaseklý stroje; konečný oficiální pořadatelský program je neuvádí. Zaseklý stroje proto nejsou součástí potvrzeného line-upu.
+- Založeny nové úlohy pro koncertní historii prioritních nově objevených CZ/SK punkových kapel. Další na původní větvi Vision Days jsou termíny od 6. 6. do 14. 11. 2026.
