@@ -8,7 +8,7 @@
 - **Dokončená pracovní jednotka:** PUNKROCK ON THE ROAD – TOUR 2026
 - **Klíč turné:** `tour-punkrock-on-the-road-2026`
 - **ID turné:** `00001`
-- **Stav:** vytvořeno a zapsáno do seed databáze; ověřit indexy a obousměrné vazby před navazující prací
+- **Stav:** vytvořeno, zapsáno a ověřeno; typové indexy mají jedinečná ID a všech 11 zastávek má správné `tour_id`, `venue_id` a vazby na kapely
 - **Rozsah:** 11 samostatných zastávek od 14. 2. do 17. 4. 2026
 - **Hlavní kapely:** The Fialky, Totální nasazení, Nežfaleš
 - **Další doložení účinkující:** Deratizéři, Dilemma In Cinema, Beautiful Bastards; Peshata pouze na plzeňské zastávce
@@ -20,7 +20,9 @@
 
 - Soubor turné: `data/seed_priprava/jsons/_tour.json`
 - Turné má ID `00001` a obsahuje chronologicky seřazené event ID `00002` až `00012`.
-- Každý z 11 event profilů má jako první pole `tour_id: "00001"`.
+- Každý z 11 event profilů má jako první pole `tour_id: "00001"`; původní Brněnecfest `00001` má `tour_id: null`.
+- Audit všech 11 nových event profilů potvrdil shodu ID, `tour_id`, `venue_id` a všech ID účinkujících.
+- Typové indexy kapel, míst a akcí byly zkontrolovány: 8 / 12 / 12 jedinečných ID, bez duplicit.
 - Každá zastávka je samostatný event; místo, sestava, pořadí a časy jsou pouze v event profilu.
 
 | ID eventu | Datum | Město | Venue ID |
@@ -102,7 +104,7 @@ Používají se pouze oddělené typové indexy:
 
 - U části venue je GPS ponecháno jako `null`; doplnit pouze po ověření konkrétního prostoru.
 - U nově založených kapel je diskografie prázdná, pokud nebyla v této jednotce samostatně ověřena. Při dalším průchodu profily doplnit, nikoli domýšlet.
-- Zkontrolovat úplnost všech 11 profilů a obousměrnou integritu `_tour.json` ↔ `event.tour_id` ↔ event index.
+- Při budoucí změně turné znovu ověřit obousměrnou integritu `_tour.json` ↔ `event.tour_id` ↔ event index.
 - Názvy a sestavy zastávek jsou doloženy jednotlivými stránkami Bandzone; hlavní trojice kapel je potvrzena oficiálními stránkami The Fialky, Totálního nasazení, Nežfaleš a SMS Ticket.
 
 ## Další konkrétní krok
