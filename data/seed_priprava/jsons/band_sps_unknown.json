@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
+      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+      "event-punkeden-zofin-1989-10-06"
     ],
     "sources": [
       {
@@ -38,11 +39,25 @@
           "name",
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": null
+    "notes": " Na Punkedenu 6. 10. 1989 je dobovou recenzí SPS rozepsáno jako „Sníž. prac. schopnost“; toto rozvedení názvu se zde zachovává jako pramenná poznámka, nikoli jako nový samostatný profil."
   }
 ]
