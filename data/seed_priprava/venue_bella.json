@@ -1,0 +1,234 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-effect-music-club-havlickuv-brod",
+    "name": "EFFECT music club",
+    "name_normalized": "effectmusicclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Havlíčkův Brod",
+    "address": "Dolní 3088, 580 01 Havlíčkův Brod",
+    "postal_code": "58001",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://effectmusic.cz/",
+    "website_domain": "effectmusic.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v centru Havlíčkova Brodu; místo konání Punk’n’Clash festu NO.1 dne 26. 1. 2007.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.92,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "website"
+        ]
+      },
+      {
+        "key": "source-bella-fica-effect-punknclash-detail",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_profile_and_event_program",
+    "notes": "Oficiální web uvádí adresu provozovatele Dolní 3088; přesné umístění vstupu klubu nebylo samostatně ověřeno."
+  },
+  {
+    "type": "venue",
+    "key": "venue-bozak-teplice",
+    "name": "Club Božák",
+    "name_normalized": "clubbozak",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Teplice",
+    "address": "Antonína Sochora, 415 01 Teplice",
+    "postal_code": "41501",
+    "latitude": null,
+    "longitude": null,
+    "website": "http://www.bozak.cz/",
+    "website_domain": "bozak.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 417 577 455",
+    "email": "frank@bozak.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub Božák v Teplicích; 5. 5. 2007 zde podle archivů In Public Ill a Punk Floid vystoupili Bella Fica, Tryskáči, Punk Floid a In Public Ill.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": 2001,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-bozak-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "website",
+          "phone",
+          "email",
+          "opened_year"
+        ]
+      },
+      {
+        "key": "source-bella-fica-inpublicill-bozak-2007",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "venue_profile_and_band_concert_archives",
+    "notes": "Zdroj uvádí ulici bez čísla popisného; číslo nebylo doplněno."
+  },
+  {
+    "type": "venue",
+    "key": "venue-mlejn-praha-stodulky",
+    "name": "Kulturní dům Mlejn",
+    "name_normalized": "kulturnidummlejn",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Kovářova 1615/4, 155 00 Praha 13 – Stodůlky",
+    "postal_code": "15500",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.mlejn.cz/",
+    "website_domain": "mlejn.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní dům Mlejn ve Stodůlkách, kde se 8. 2. 2008 konal koncert Volantu, Houby a Bella Fica. Budova byla v roce 2009 rekonstruována a znovu otevřena v říjnu 2010; jde o tutéž fyzickou lokaci.",
+    "operator": "KD Mlejn, z.ú.",
+    "venue_type": "cultural_center_music_club",
+    "capacity": null,
+    "opened_year": 1988,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-mlejn-official-address",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "website"
+        ]
+      },
+      {
+        "key": "source-bella-fica-mlejn-history",
+        "role": "venue_history",
+        "supports": [
+          "name",
+          "opened_year",
+          "description"
+        ]
+      },
+      {
+        "key": "source-bella-fica-volant-2008-archive",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_profile_and_historical_venue_record",
+    "notes": "Historický koncert před rekonstrukcí; adresa odpovídá dnešnímu kulturnímu domu."
+  },
+  {
+    "type": "venue",
+    "key": "venue-divadlo-pod-lampou-plzen",
+    "name": "Divadlo pod lampou",
+    "name_normalized": "divadlopodlampou",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": "Havířská 933/11, 301 00 Plzeň",
+    "postal_code": "30100",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.podlampou.cz/",
+    "website_domain": "podlampou.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Plzni na Jižním Předměstí; program na 22. 11. 2008 uvádí koncert Sex Deviants, Punk Floid, Kohout plaší smrt a Bella Fica.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": 280,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-podlampu-city-profile",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "venue_type",
+          "capacity"
+        ]
+      },
+      {
+        "key": "source-bella-fica-podlampu-2008-program",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "city_venue_profile_and_event_program",
+    "notes": "Adresa Havířská 933/11 je ověřena z evidence provozovatele; městský kulturní katalog uvádí Havířská 11."
+  }
+]
