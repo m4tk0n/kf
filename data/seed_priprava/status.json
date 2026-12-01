@@ -2,15 +2,15 @@
   "updated_at": "2026-12-01",
   "state": "in_progress",
   "counts": {
-    "bands": 14,
-    "events": 6,
-    "venues": 4,
+    "bands": 19,
+    "events": 9,
+    "venues": 6,
     "tours": 0,
-    "sources": 41
+    "sources": 50
   },
   "active_research": {
     "root_band_key": "band-hrdinove-nove-fronty",
-    "current_depth": 2,
+    "current_depth": 4,
     "max_depth": 5
   },
   "completed": [
@@ -24,7 +24,8 @@
     "Doplněn Rockfest ’88 – Tvrdé jádro (1. 4. 1988) včetně sedmičlenného programu a historického místa Palác kultury – Malý sál.",
     "Doplněna Rocková bilance 88 (4. 12. 1988) v Lucerně; HNF potvrzeni svědectvím Pavla Štěpána, další účinkující propojeni podle koncertního archivu.",
     "Doplněna derniéra HNF v ostravském Žaláku 11. 12. 1988 včetně kompletního programu HNF, Masomlejn a Buřinky II; založeny profily obou nově propojených kapel a historické místo Žalák.",
-    "Doplněny historické popisy Masomlejnu a Buřinek II včetně vzniku, sestav, prvních koncertů a doložených etap činnosti; rozpor v pramenech k prvnímu koncertu Masomlejnu je výslovně zachován."
+    "Doplněny historické popisy Masomlejnu a Buřinek II včetně vzniku, sestav, prvních koncertů a doložených etap činnosti; rozpor v pramenech k prvnímu koncertu Masomlejnu je výslovně zachován.",
+    "Rozšířena větev Buřinky II do hloubky 4: druhý koncert v Dolní Lhotě (jaro 1989) s MCH Bandem, vzpomínková akce Smejči forever (9. 11. 2019) a návrat Buřinek II v Barráku (25. 1. 2025); doplněna místa a profily účinkujících."
   ],
   "open_tasks": [
     "Dohledat fyzický sál a kompletní line-up přehlídky punkových skupin ve Zborné 2. 11. 1985.",
@@ -38,7 +39,10 @@
     "Dohledat další samostatné koncerty HNF 1985–1988; nepřekračovat 5 hran a neotvírat koncertní historii nových účinkujících.",
     "Ověřit přesný den a úplný program Rockfestu ’87; dosavadní datum 24. 4. 1987 je doloženo jen popisem archivní nahrávky, proto zatím není založen event.",
     "Rozřešit rozpor v prameni ČT k prvnímu koncertu Masomlejnu: video z Bránek u Valašského Meziříčí (1986) versus textová koncertní premiéra na Mixuláši v S-klubu (konec 1986).",
-    "Dohledat přesná data, programy a místa dalších koncertů Masomlejnu (zejména Branky, Mixuláš, Rockfest 1988/1989 a Live 89) a Buřinek II / Buřinek III (Dolní Lhota 1989, Marcel Club 1998, Festival mrtvých kapel 2003, 10 let bez Filipa 2016 a návrat 2025)."
+    "Dohledat přesný den a fyzické místo druhého koncertu Buřinek II s MCH Bandem v Dolní Lhotě na jaře 1989.",
+    "Dohledat přesnou adresu restaurace U Pošty / U Pavlíka v Ostravě-Třebovicích a případný další post-event záznam Smejči forever.",
+    "Ověřit skutečné odehrání všech setů na koncertu Buřinky II / IQ:60 / Marxova tchýně v Barráku 25. 1. 2025; aktuální archivy potvrzují program, nikoli samostatný report.",
+    "Pokračovat v rozpracování IQ:60 a Marxovy tchýně v rámci zbývající hloubky 5; další nové CZ/SK prioritní kapely rozvíjet pouze v limitu 5 hran."
   ],
-  "notes": "Datová vrstva seed_priprava byla před tímto sběrem vyčištěna. Tento profil a registr zdrojů jsou novým začátkem; staré počty z historického deníku nejsou aktuálními počty katalogu. Rozsah aktuálního výzkumu je výslovně omezen na maximálně 2 hrany od výchozí kapely; toto omezení přepisuje starší poznámky o hloubce 10. Hrana 1 = kapela–akce, hrana 2 = akce–další kapely/místo. Za druhou hranou se další koncertní historie nově nalezených kapel nerozšiřuje. Nově propojeny Rockfest ’88 – Tvrdé jádro a Rocková bilance 88. Hrana 1 = HNF–akce; hrana 2 = line-up a místo. Nové kapely zůstávají minimálními profily a jejich koncertní historie se nerozšiřuje. Uživatel dne 2026-12-01 změnil maximální hloubku aktivní větve HNF z 2 na 5 hran. Hloubka 1–2 zůstává prioritní; hrany 3–5 se rozšiřují jen přes doložené vazby. Nově nalezené CZ/SK kapely lze zařadit do fronty v rámci pětihranné sítě, zahraniční kapely se samostatně nerozvíjejí. Žádný produkční import. Nově zapsána poslední koncertní událost HNF v Žaláku 11. 12. 1988. Hrana 1: HNF–event; hrana 2: Masomlejn, Buřinky II a venue Žalák. Obě kapely zařazeny k dalšímu průzkumu v rámci limitu pěti hran. Doplněny historické popisy Masomlejnu a Buřinek II; první koncert Masomlejnu zůstává rozporný podle dvou údajů v témže archivu ČT, proto nebyl vytvořen nový event. Hloubka aktivní větve zůstává 2; další koncerty kapel z druhé hrany budou tvořit hranu 3."
+  "notes": "Aktivní kořen výzkumu: Hrdinové nové fronty (HNF). Maximální hloubka je 5 doložených hran; aktuálně dosažená hloubka sítě je 4. Hrany 1–2 jsou prioritní, hrany 3–5 se rozšiřují přes ověřené vazby. Nově nalezené CZ/SK prioritní kapely se mohou dále rozvíjet pouze tehdy, pokud zůstávají do pěti hran od HNF. Zahraniční kapely se evidují jen jako účinkující doložených akcí. Všechny výsledky patří výhradně do data/seed_priprava; produkční import je zakázán. Neznámá data, prostory a neověřené odehrání se nesmí domýšlet."
 }
