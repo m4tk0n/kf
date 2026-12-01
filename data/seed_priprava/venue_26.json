@@ -3530,5 +3530,247 @@
     ],
     "verification_level": "band_concert_archive",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-letiste-letnany-praha",
+    "name": "Letiště Letňany",
+    "name_normalized": "letisteletnany",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Hůlkova 35, Praha 9, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Letiště Letňany, festivalový areál Pražského Majálesu.",
+    "operator": null,
+    "venue_type": "festival_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-prazsky-majales-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; bez samostatného ověření provozovatelem."
+  },
+  {
+    "type": "venue",
+    "key": "venue-bvv-brno",
+    "name": "BVV – Brněnské výstaviště",
+    "name_normalized": "bvvbrnenskevystaviste",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Výstaviště 405/1, 603 00 Brno, Czechia",
+    "postal_code": "603 00",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.bvv.cz/",
+    "website_domain": "bvv.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Výstaviště Brno, areál konání Brněnského Majálesu 2026.",
+    "operator": "Veletrhy Brno, a.s.",
+    "venue_type": "exhibition_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-brnensky-majales-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-brnensky-majales-2026-bvv",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_profile_and_event_listing",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-dolni-oblast-vitkovice-ostrava",
+    "name": "Dolní oblast Vítkovice",
+    "name_normalized": "dolnioblastvitkovice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": "Ruská 2993, 703 00 Ostrava, Czechia",
+    "postal_code": "703 00",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.dolnivitkovice.cz/",
+    "website_domain": "dolnivitkovice.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Průmyslový a kulturní areál v Ostravě; místo Ostravského Majálesu 2026.",
+    "operator": null,
+    "venue_type": "festival_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.97,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-ostravsky-majales-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Konkrétní scéna uvnitř areálu není uvedena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-sterkac-otrokovice",
+    "name": "Štěrkáč Otrokovice",
+    "name_normalized": "sterkacotrokovice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Otrokovice",
+    "address": "tř. Tomáše Bati 1834, 765 02 Otrokovice, Czechia",
+    "postal_code": "765 02",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rekreační areál u vodní plochy Štěrkáč; místo Lážo Plážo Festu.",
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-lazo-plazo-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-tj-sokol-kuncice-pod-ondrejnikem",
+    "name": "Fotbalové hřiště TJ Sokol Kunčice pod Ondřejníkem",
+    "name_normalized": "fotbalovehristetjsokolkuncicepodondrejnikem",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Kunčice pod Ondřejníkem",
+    "address": "Kunčice pod Ondřejníkem 759, 739 13 Kunčice pod Ondřejníkem, Czechia",
+    "postal_code": "739 13",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.kuncicepo.cz/tj-sokol",
+    "website_domain": "kuncicepo.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Fotbalové hřiště TJ Sokol, kde se konal Ogar Fest 2026.",
+    "operator": "TJ Sokol Kunčice pod Ondřejníkem",
+    "venue_type": "sports_ground_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.92,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-ogar-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-ogar-fest-2026-ct",
+        "role": "event_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": null
   }
 ]
