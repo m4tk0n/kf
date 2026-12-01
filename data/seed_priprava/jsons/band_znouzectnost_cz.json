@@ -33,7 +33,8 @@
     "discography": [],
     "event_ids": [
       "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
-      "event-antifest-svojsice-2004-08-06-07"
+      "event-antifest-svojsice-2004-08-06-07",
+      "event-hubert-machane-antifest-svojsice-2002-08-02"
     ],
     "sources": [
       {
@@ -57,6 +58,13 @@
       {
         "source_key": "source-antifest-2004-musicphoto",
         "role": "festival_photo_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2002-freedland",
+        "role": "historical_festival_program",
         "supports": [
           "event_ids"
         ]
