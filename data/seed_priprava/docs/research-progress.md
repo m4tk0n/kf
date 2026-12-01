@@ -736,3 +736,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - **Upside Down!cz Fest no.2 – 17. 10., Litomyšl:** 10 kapel; městský kalendář uvádí 9 a neuvádí Upside Down!cz, ticketing jej zahrnuje. Venue Music Club Kotelna, Kpt. Jaroše 1129.
 - **Krásný Volant fest 2026 – 14. 11., Pardubice:** osm kapel; bez individuálních časů. Venue ABC Klub, Štolbova 2665.
 - Všech šest eventů zůstává `event_status: unknown`; účasti `announced`, dokud nebude dohledán post-event důkaz. Nové kapely bez ověřené identity a žánru jsou `unclassified`.
+
+
+## Punkáči deťom 2026 – propojení Vision Days / Proti Směru (2026-12-01)
+
+- Přidán event `event-punkaci-detom-15-2026-08-27-opatovce`, 27.–29. 8. 2026 (hudební program do 00:00 dne 30. 8.), Kemping Rybníky Opatovce, Slovensko.
+- Uloženo 41 kapelních vystoupení ze dvou souběžných scén; program zahrnuje Vision Days, Proti Směru, Tragedis, !V.V.Ú., Upside Down!cz, The Fialky, Nežfaleš, Punk Floid, Driák, Štamgasti a další. Stará Puška má dva sety (16:50 a 18:10); v relaci je vedena jednou a druhý set popsán v poznámce.
+- Oficiální web po festivalu uvádí, že 15. ročník se vydařil a děkuje návštěvníkům, proto `event_status: held`. Individuální účasti zůstávají `announced`.
+- Venue má GPS 48.8598185, 17.9666783 z profilu místa; přesná uliční adresa není potvrzena.
+- Doplněny profily Proti Směru (Opava, punk-rock, vznik 2001), Upside Down!cz (Litomyšl, punk-rock, vznik 2014), Tragedis (Jindřichův Hradec, folk-punk/punk-rock, vznik 2008) a !V.V.Ú. (punk'n'roll); všechny čtyři jsou priority CZ/SK punk.
+- Otevřeny další úlohy pro hloubku 4 Proti Směru a hloubku 3 Tragedis, !V.V.Ú. a Upside Down!cz.
+- Zdroje: https://punkacidetom.sk/program/ ; https://punkacidetom.sk/ ; https://www.darkzin.cz/mista-slovensko/kemping-rybniky-opatovce/ ; https://www.protismeru.wtf/ ; https://bandzone.cz/protismeru?at=gig&gy=2026 ; https://tragedis.cz/v2/modules/all/all.php ; https://www.lodherov.cz/zivot-v-obci/spolky-a-sdruzeni/punkrockova-kapela-tragedis/ ; https://www.veveucka.cz/ ; https://www.upsidedownpunk.cz/ .
