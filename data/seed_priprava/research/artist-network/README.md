@@ -1,12 +1,14 @@
 # Artist Network – historický přehled propojené koncertní sítě
 
-> **Aktuální začátek výzkumu (1. 12. 2026):** prioritní starší české kapely jsou Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985) a Soukromey pozemek (Příbram, 1999). Začíná se od prvního hledání těchto kapel; žádná starší nedokončená větev není automaticky aktivní.
+> **Aktuální indexovací pravidla:** aktivní katalog používá `_index_band.json`, samostatné `_index_event_YYYY.json`, `_index_venue.json` a `_counters.json`. Profily jsou v podadresářích `band/`, `event/`, `venue/`; zdroje v kořenových `source_*.json`. Společný `_index.json` ani `_status.json` se nepoužívají. Jejich výskyty v níže uvedených starších záznamech jsou pouze historické.
+
+> **Aktuální výzkumná větev (1. 12. 2026):** Hrdinové nové fronty (HNF) – tříhranná cesta přes Rockfest 87, F.P.B. a Punkový parník 1985. Výsledky jsou zatím výzkumnými poznámkami; před dalším katalogovým zápisem je nutné použít aktuální číselné ID a příslušné typové indexy.
 >
-> **Pořadí práce:** Bon Pari → HNF → Soukromey pozemek; IQ:60 je nově přidaný historický kořen. Pořadí vyjadřuje historickou prioritu, nikoli jistotu roku založení Bon Pari (zdroje uvádějí 1980/1981/1982).
+> **Navazující pořadí:** po dokončení tříhranné cesty HNF pokračovat podle otevřených úkolů a doložených vazeb; Bon Pari, Soukromey pozemek a IQ:60 zůstávají dalšími historickými kořeny.
 >
-> **Aktuální pracovní omezení (1. 12. 2026):** do odvolání pracovat nejvýše do 2 doložených hran od právě zkoumané výchozí kapely. Tímto dočasným pokynem se pro aktivní výzkum přebíjí obecný limit 10 hran uvedený v metodice; historické záznamy o dřívějším rozsahu zůstávají beze změny.
+> **Hloubka výzkumu:** uživatel pro aktuální větev HNF výslovně zadal přesně 3 hrany. Obecná metodika projektu dovoluje až 10 hran; konkrétní zadání větve má přednost.
 >
-> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Aktuální katalog podle `_index.json` obsahuje 165 kapel, 91 akcí, 30 míst, 121 zdrojů a 1 turné. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
+> **Aktivní katalog:** počty a cesty kapel se čtou z `_index_band.json`, akcí z odpovídajících `_index_event_YYYY.json`, míst z `_index_venue.json`; další číselná ID určuje `_counters.json`. Zdroje se dohledávají v `source_*.json`. Neindexované soubory se nepovažují za platné katalogové záznamy. Produkční import je zakázán.
 
 ## Bon Pari – doložené koncerty v Praze 1984 (1. 12. 2026)
 
@@ -104,14 +106,14 @@ Repozitář: `m4tk0n/kf`, větev `main`
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
 - Po smazání předchozích JSON katalogů jsou dříve zpracované koncerty HNF z let 1985–1988 a návratu v roce 2022 zachovány pouze jako výzkumné poznámky v `docs/research-progress.md`. Nejsou zatím obnoveny jako katalogové entity a před zápisem se znovu ověří.
 - Nově založen profil `band-hrdinove-nove-fronty` v `band_hrdinove-nove-fronty_cz.json`, včetně původní sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého, comebackového baskytaristy Mirka Palečka a 20 položek diskografie přímo v profilu. Zapsán první koncert ve Zborné 2. 11. 1985, koncert 10 let punku 4. 10. 1986 a návratový PUNK PICNIC 15 dne 6. 8. 2022 včetně místa Kulturní areál Kamenité a šesti profilů účinkujících.
-- Zdroje profilu jsou v `source_hn.json`; `_index.json` a `_status.json` byly znovu vytvořeny a ověřeny. Aktuální stav: 6 kapel, 3 akce, 1 místo, 0 turné, 30 zdrojů.
+- Předchozí zápis HNF vytvořil soubory v kořeni `jsons/` a společný `_index.json`; tato podoba neodpovídá aktuální struktuře katalogu a nesmí se považovat za platně zaindexovaná data. Při dalším zápisu se musí profily, eventy a místa uložit do příslušných podadresářů s novými ID podle `_counters.json` a doplnit typové indexy.
 - Další kroky: znovu zpracovat koncertní historii HNF 1985–1988; ověřit koncerty po návratu v roce 2021–2022; doplňovat kompletní line-upy, místa a další kapely; pokračovat rekurzivně do hloubky 10 hran.
 - Žádný produkční import.
 
 
 ## Aktuální stav seedu
 
-Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kapel, míst, zdrojů a turné se zjišťuje přímým přepočtem z JSON souborů v `data/seed_priprava/jsons/` a kontrolou `_index.json`. Produkční import je zakázán.
+Počty entit se nezapisují ručně do checkpointu. Kapely, akce a místa se ověřují proti příslušným typovým indexům; číselné řady proti `_counters.json`. Zdroje se kontrolují přímo v souborech `source_*.json`. Neindexované soubory nejsou součástí aktivního katalogu. Produkční import je zakázán.
 
 ## Poslední dávky – Volant 2026
 
