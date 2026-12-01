@@ -23,6 +23,10 @@
     "band-garaz-cz": {
       "type": "band",
       "file": "band_garaz_cz.json"
+    },
+    "band-znouzectnost-cz": {
+      "type": "band",
+      "file": "band_znouzectnost_cz.json"
     }
   },
   "events": {
@@ -49,6 +53,10 @@
     "event-bon-pari-junior-klub-1986-09-27": {
       "type": "event",
       "file": "event_1986_bo.json"
+    },
+    "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26": {
+      "type": "event",
+      "file": "event_2014_bo.json"
     }
   },
   "venues": {
@@ -59,6 +67,10 @@
     "venue-obvodni-kulturni-dum-gong-praha": {
       "type": "venue",
       "file": "venue_go.json"
+    },
+    "venue-divadlo-pod-lampou-plzen": {
+      "type": "venue",
+      "file": "venue_pl.json"
     }
   },
   "tours": {},
@@ -144,6 +156,18 @@
       "file": "source_bo.json"
     },
     "source-bon-pari-junior-klub-program-1986": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-znc-connection-ct": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-znc-pilsen-2014": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-divadlo-pod-lampou-official": {
       "type": "source",
       "file": "source_bo.json"
     }
