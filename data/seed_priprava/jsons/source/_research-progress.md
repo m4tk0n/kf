@@ -26,13 +26,15 @@ Po dokončení kontroly aktivní větve pokračovat v tomto pořadí:
 2. Soukromey pozemek — `band-soukromey-pozemek-cz`
 3. IQ:60 — `band-iq-60-cz`
 
-## Rozsah výzkumu
+## Závazná pravidla výzkumu
+
+1. **Hloubka:** od každé právě zkoumané výchozí kapely prozkoumej nejvýše 3 hrany. Hloubka se počítá po jednotlivých doložených vazbách; nově nalezená kapela se může stát samostatným kořenem vlastní větve s vlastním limitem 3 hran.
+2. **Vazby:** průběžně dohledávej, ověřuj a zapisuj všechny relevantní doložené vazby mezi kapelami, koncerty, festivaly, pořadateli a místy. Záznam entity bez příslušných vazeb nestačí.
+3. **Úplný profil kapely ihned:** každá nově nalezená kapela musí být ihned založena jako úplný profil podle předepsaného datového schématu. Vyplň všechny údaje, které lze v daném okamžiku doložit, a připoj všechny známé vazby a zdroje. Nezakládej pouze minimální ani provizorní profily.
+4. **Průběžné doplňování:** pokud některé informace nejsou při prvním průchodu dohledatelné, nevymýšlej je. Ponech je prázdné nebo jako `null` podle schématu, eviduj je jako otevřené body a aktivně je doplňuj při dalších průchodech.
+5. **Průběžný zápis:** nové kapely, místa, akce, zdroje a jejich vzájemné vazby zapisuj rovnou do seed struktury a příslušných indexů.
 
 - Zahrnutí: Česká republika a Slovensko (CZ/SK).
-- Maximální hloubka: 3 hrany od každé právě zkoumané kapely; nově nalezená kapela je samostatným kořenem vlastní větve.
-- Každá nově nalezená kapela dostane ihned úplný profil v předepsané struktuře a všechny v danou chvíli dohledatelné údaje a vazby. Nezakládat pouze minimální profily.
-- Nezjištěné údaje ponechat jako null/prázdné dle schématu, zaznamenat jako otevřené a aktivně je doplňovat při dalších průchodech větve.
-- Nové kapely, místa, akce a vazby zapisovat průběžně do seed struktury.
 - Přednostně ověřovat existující záznamy a doplňovat je; nezakládat duplicity.
 - Produkční import: **zakázán**.
 - Změny produkčních dat: **zakázány**.
