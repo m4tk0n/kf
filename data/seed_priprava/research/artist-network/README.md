@@ -955,3 +955,15 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založeno 18 podpůrných profilů účinkujících z line-upů 2012, 2016 a 2019, 7 eventů, 5 venue a 13 zdrojů. Všechna data zůstávají pending; neověřené adresy, dny a časy nejsou domýšleny.
 - **Další krok:** projít koncertní historii Novoduru/Armaviru/Telexu 1984–1995, identifikovat místa živých nahrávek České Budějovice a Praha 1989, dohledat další koncerty 1996–2005 a personální větev L.D. Totenkopf. Pokračovat nejvýše do hloubky 2 hran od Telexu; dále již nerozvíjet třetí a další úroveň.
 - Produkční import neproveden.
+
+
+## Aktuální pokračování – Do řady! (1. 12. 2026)
+
+- Aktivní výchozí kapela: **Do řady!**, česká punková skupina založená v roce 1987, historicky Bílina–Praha; profil `band_do-rady_unknown.json` byl identifikován a doplněn namísto založení duplicity. Zůstává stabilní klíč `band-do-rady-unknown` kvůli existující vazbě na festival Barvy léta 2005.
+- Doplněny ověřené údaje o původu, žánru, oficiálním webu, Bandzone, Facebooku a diskografii 1991–2026; přidáno pět zdrojů v `source_do.json`.
+- Existující akce Barvy léta / Tři sestry XX let Open Air (20.–21. 5. 2005, koupaliště Džbán) již obsahuje Do řady! v line-upu prvního dne; profil již neplete tuto kapelu s Hubertem Macháněm z druhého dne. Akce nebyla duplikována.
+- ČT Bigbít a rozhovor Vladimíra Volmana dále dokládají historické koncertní stopy: první vystoupení v Národním domě v Praze (listopad 1987), Frühlingfest v Berlíně (jaro 1988), Jarocin 1988, Punkeden na Žofíně (říjen 1989) a turné Stage Diving 89 s The Crime Gang Bang. U těchto stop zatím chybí přesná data nebo samostatně ověřené eventové detaily.
+- **Hloubka 1:** Do řady! → Barvy léta 2005. **Hloubka 2:** venue koupaliště Džbán a ostatní účinkující festivalu jsou již v existujícím eventu; další koncertní historii těchto kapel nerozvíjet.
+- Nově nalezený kandidát Punkeden má rozpor v datu: dobová recenze Melodie reprodukovaná archivem Našrot uvádí 6. 10. 1989, retrospektivní článek iREPORT uvádí 5. 10. 1989. Do ověření primárního programu zůstává datum otevřené. Line-up se mezi prameny mírně liší; nepřepisovat bez doložení.
+- Další krok: dokončit nejvýše 2 hrany od Do řady! přes Punkeden, případně další doložené eventy; u každého projít pouze venue a celý line-up. Nepokračovat do koncertní historie nově objevených kapel.
+- Produkční import zakázán.
