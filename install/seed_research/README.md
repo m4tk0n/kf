@@ -177,6 +177,8 @@ Toto je povinný krok u každé akce, která vstupuje do seedu.
 3. U vícedenní akce rozlišuj účinkující podle dne a případně pódia. Nepřenášej automaticky kapelu z jednoho dne do jiného.
 4. U každé uvedené kapely ověř, zda již existuje v registru. Použij normalizaci názvu a kontrolu identity; samotná shoda textu nestačí.
 5. Novou kapelu založ jako samostatnou entitu a připoj ji k akci.
+   - **Profil musí být založen ihned v úplné struktuře daného typu, nikoli jako minimální zástupný profil.** Při prvním zápisu aktivně dohledávej všechny dostupné údaje: identitu a aliasy, původ, město, žánry, období činnosti, historii, sestavu, diskografii, oficiální web a sociální profily, kontakty, logo a související zdroje. Vyplň vše, co lze doložit, a připoj všechny známé vazby.
+   - Pokud některý údaj při prvním průchodu nelze zjistit, ponech jej jako `null` nebo prázdnou hodnotu podle datového formátu; nevymýšlej jej. Zapiš chybějící údaj jako otevřený bod a při dalších průchodech větve jej aktivně doplň. Profil se tedy založí kompletní strukturou ihned a obsahově se průběžně doplňuje.
 6. Zemi a žánr doplň pouze po ověření. Neznámé hodnoty ponech prázdné a klasifikaci nastav na \`unclassified\`.
 7. U české/slovenské kapely ověř, zda patří do prioritního okruhu. Pokud ano, zařaď ji do fronty samostatného výzkumu koncertní historie.
 8. U kapely mimo prioritní okruh ji ponech jako účinkující; její další historii automaticky nerozšiřuj.
@@ -230,12 +232,12 @@ Tím se síť rozšiřuje nejen od kapel, ale také od akcí, klubů, festivalů
 Při každém zpracování konkrétní kapely se současně provede její diskografický a koncertně-vazební průchod. Hloubka se vždy počítá samostatně od kapely, která je právě předmětem výzkumu; nesmí se používat jediná globální hloubka celé propojené sítě jako důvod k zastavení.
 
 - **Diskografie:** prověř všechna dohledatelná a ověřitelná vydání podle části 10.6.
-- **Koncertní síť:** od každé právě zkoumané kapely postupuj až do **10 doložených hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
-- Každá nově objevená česká nebo slovenská prioritní kapela, která je zařazena do výzkumné fronty, se stává novým samostatným výchozím bodem a získává vlastní limit 10 hran od svého profilu. Její hloubka se tedy nezačíná odečítat od vzdálenosti původní kořenové kapely.
+- **Koncertní síť:** od každé právě zkoumané kapely postupuj maximálně do **3 doložených hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
+- Každá nově objevená česká nebo slovenská prioritní kapela, která je zařazena do výzkumné fronty, se stává novým samostatným výchozím bodem a získává vlastní limit 3 hran od svého profilu. Její hloubka se tedy nezačíná odečítat od vzdálenosti původní kořenové kapely.
 - Procházej vazby **kapela → akce/festival → další účinkující kapela → její akce**, ale také **akce → místo → další relevantní akce** a související festivalové/pořadatelské vazby. Při přechodu na další prioritní kapelu vždy založ samostatnou hloubkovou větev.
 - U každé nalezené akce ověř celý dostupný line-up, datum, místo a stav; založ nebo doplň všechny doložené vazby. U festivalu projdi celý doložený program, nejen vystoupení výchozí kapely.
 - Nové entity, zdroje a vazby zapisuj průběžně podle části 9.5. Existující záznamy doplňuj; duplicity nevytvářej. Neověřené údaje ani vazby neodhaduj.
-- Deset hran je maximální rozsah od každé samostatně zkoumané prioritní kapely. Po dosažení desáté hrany se tato konkrétní větev dále nerozšiřuje; neznamená to však zastavení jiné kapely, která má vlastní větev s limitem deseti hran.
+- Tři hrany jsou maximální rozsah od každé samostatně zkoumané prioritní kapely. Po dosažení třetí hrany se tato konkrétní větev dále nerozšiřuje; nově nalezená kapela však dostává vlastní úplný profil a vlastní samostatnou větev s limitem tří hran.
 - Zahraniční kapely zapsané pouze jako účinkující nedostávají vlastní koncertní větev. Jejich historii nerozvíjej, pokud to nové zadání výslovně nepovolí.
 - Diskografie je souběžná část práce a do počtu koncertních hran se nezapočítává.
 
@@ -810,8 +812,8 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 ## Autoritativní stav výzkumu – jediný checkpoint
 
 - Jediným zdrojem aktuálního stavu, aktivní větve, posledního dokončeného kroku a dalšího kroku je `data/seed_priprava/jsons/source/_research-progress.md`.
-- Před každým pokračováním výzkumu tento JSON načti jako první stavový dokument. Starší `data/seed_priprava/docs/research-progress.md` se již nepoužívá jako zdroj aktuálního stavu; je pouze archivem historických poznámek.
-- `data/seed_priprava/research/artist-network/README.md` je podpůrný archiv detailních rešerší, nikoli autoritativní checkpoint. Pokud se jeho stavová hlavička liší od JSON checkpointu, platí JSON.
+- Před každým pokračováním výzkumu tento Markdown načti jako první stavový dokument. Starší `data/seed_priprava/docs/research-progress.md` se již nepoužívá jako zdroj aktuálního stavu; je pouze archivem historických poznámek.
+- `data/seed_priprava/research/artist-network/README.md` je podpůrný archiv detailních rešerší, nikoli autoritativní checkpoint. Pokud se jeho stavová hlavička liší od Markdown checkpointu, platí Markdown.
 - Po každé ucelené jednotce aktualizuj `_research-progress.md`: aktivní větev, dosaženou hloubku, provedené zápisy, otevřené rozpory a jediný konkrétní další krok. Neponechávej paralelní aktuální stav v Markdownu.
 - Tento soubor je řídicí checkpoint, nikoli běžný důkazní zdroj; neeviduje se jako položka mapy `sources` v `_index.json`.
 

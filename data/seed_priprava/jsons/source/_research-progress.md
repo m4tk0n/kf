@@ -9,6 +9,7 @@
 - **Klíč kořene:** `band-hrdinove-nove-fronty-cz`
 - **Aktuální úkol:** HNF – Rockfest 87 → F.P.B. → Punkový parník 1985
 - **Požadovaná maximální hloubka:** 3 hrany
+- **Pravidlo nových kapel:** ihned založit úplný profil včetně všech známých údajů a vazeb; chybějící údaje evidovat a průběžně doplňovat
 - **Stav větve:** kontrola úplnosti katalogových zápisů před pokračováním
 
 ## Kde navázat
@@ -28,7 +29,9 @@ Po dokončení kontroly aktivní větve pokračovat v tomto pořadí:
 ## Rozsah výzkumu
 
 - Zahrnutí: Česká republika a Slovensko (CZ/SK).
-- Maximální hloubka: 3 hrany od kořenové entity.
+- Maximální hloubka: 3 hrany od každé právě zkoumané kapely; nově nalezená kapela je samostatným kořenem vlastní větve.
+- Každá nově nalezená kapela dostane ihned úplný profil v předepsané struktuře a všechny v danou chvíli dohledatelné údaje a vazby. Nezakládat pouze minimální profily.
+- Nezjištěné údaje ponechat jako null/prázdné dle schématu, zaznamenat jako otevřené a aktivně je doplňovat při dalších průchodech větve.
 - Nové kapely, místa, akce a vazby zapisovat průběžně do seed struktury.
 - Přednostně ověřovat existující záznamy a doplňovat je; nezakládat duplicity.
 - Produkční import: **zakázán**.
