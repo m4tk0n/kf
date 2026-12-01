@@ -429,9 +429,9 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
 - Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu, source a relation. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
-- Po každé malé ucelené jednotce práce ukládej změněné datové JSON soubory a poté `__index.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
+- Po každé malé ucelené jednotce práce ukládej změněné datové JSON soubory a poté `_index.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
 - Po uložení datových souborů a `_index.json` ověř, že všechny změny existují, že `_index.json` odkazuje na správné soubory a že jsou vazby a povinná pole konzistentní.
-- **`__status.json` ukládej vždy až jako poslední soubor celé jednotky** – teprve po úspěšném uložení a ověření všech datových JSON souborů a `_index.json`. Je to závěrečná tečka a potvrzení dokončené jednotky. Nikdy jej neukládej průběžně ani před ostatními soubory. Pokud ověření selže, `_status.json` neaktualizuj; poslední potvrzený stav tak zůstane jasným bodem obnovy.
+- **`_status.json` ukládej vždy až jako poslední soubor celé jednotky** – teprve po úspěšném uložení a ověření všech datových JSON souborů a `_index.json`. Je to závěrečná tečka a potvrzení dokončené jednotky. Nikdy jej neukládej průběžně ani před ostatními soubory. Pokud ověření selže, `_status.json` neaktualizuj; poslední potvrzený stav tak zůstane jasným bodem obnovy.
 - Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
 - Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
 - Historii checkpointů nemaž; přidávej nové záznamy. Aktuální stav úlohy lze aktualizovat, ale starší výsledky a důkazy se zachovávají.
