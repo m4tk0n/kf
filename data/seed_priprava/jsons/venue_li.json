@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-lidovy-dum-zizkov",
+    "name": "Lidový dům Žižkov",
+    "name_normalized": "lidovy dum zizkov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Roháčova 132/15",
+    "postal_code": "130 00",
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický společenský dům na Žižkově. Objekt původně fungoval jako hostinec U Bílého beránka; od roku 1924 nesl název Lidový dům. Strilek Records jej uvádí jako místo prvního koncertu kapely Do řady! dne 14. 11. 1987; ČT Bigbít pro tento koncert uvádí odlišné označení Národní dům v Praze.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": 1924,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_band_profile_and_architectural_register",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-lidovy-dum-zizkov-archmap",
+        "role": "architectural_historical_register",
+        "supports": [
+          "name",
+          "address",
+          "city",
+          "description",
+          "opened_year"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-strilek-history",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "V okolí se nachází také samostatný Národní dům na adrese Bořivojova 1216/53. ČT Bigbít používá pro první koncert Do řady! označení Národní dům, zatímco Strilek Records uvádí Lidový dům na Žižkově. Zatím je přiřazení eventu k Lidovému domu středně jisté; přesný prostor by bylo vhodné potvrdit dobovým programem nebo pamětníkem."
+  }
+]
