@@ -1,23 +1,26 @@
 # Artist Network – historický přehled propojené koncertní sítě
 
-> **Aktuální začátek nového výzkumu (1. 12. 2026):** původní kořen je **Vision Days** (`band-vision-days-cz`). Začíná se úplně prvním vyhledáváním koncertů za roky 2020–2026, nikoli pokračováním kterékoli historické větve níže.
+> **Aktuální začátek výzkumu (1. 12. 2026):** prioritní starší české kapely jsou Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985) a Soukromey pozemek (Příbram, 1999). Začíná se od prvního hledání těchto kapel; žádná starší nedokončená větev není automaticky aktivní.
 >
-> **Žádná „poslední nedokončená větev“ není stanovena.** Všechny níže uvedené záznamy jsou archivní kontext a nesmějí být považovány za aktuální frontu ani jako důvod opakovat staré pořadí.
+> **Pořadí práce:** Bon Pari → HNF → Soukromey pozemek. Pořadí vyjadřuje historickou prioritu, nikoli jistotu roku založení Bon Pari (zdroje uvádějí 1980/1981/1982).
 >
 > **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
 >
-> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje nově založený profil Vision Days, dva zdroje, `_index.json` a `_status.json`. Nové výsledky se ukládají průběžně. Produkční import je zakázán.
+> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily tří prioritních kapel a jejich zdroje, `_index.json` a `_status.json`. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
 
-## Nový výchozí kořen – Vision Days (1. 12. 2026)
+## První výzkumný průchod – Bon Pari
 
-- První úloha: kompletní koncertní historie Vision Days za období 2020–2026.
-- První zdroje: oficiální historie https://www.visiondays.cz/historie_kapely, archiv Darkzin https://www.darkzin.cz/shlednute-kapely/vision-days/ a setlist.fm https://www.setlist.fm/setlists/vision-days-43f7abcf.html.
-- Založen profil `band-vision-days-cz` a zdroje `source-vision-days-darkzin` a `source-vision-days-official-history`. Index a zdrojové vazby byly ověřeny.
-- První kandidátní event: Pirates of the Pubs, Revock a Vision Days, 17. 4. 2020, Sklep music bar, Pelhřimov. Detail Darkzin uvádí 19:00, Tylovu 836 a tři účinkující, ale stránka je předkoncertní; odehrání není potvrzeno.
-- Venue kandidát: Sklep music bar, Tylova 836, Pelhřimov; Darkzin uvádí ukončení provozu v roce 2022 a GPS. Ověřit historickou identitu a stav akce.
-- Hloubka 0: žádná event vazba zatím není potvrzena. Další krok: dohledat post-event potvrzení nebo zrušení koncertu 17. 4. 2020; pak chronologicky pokračovat celým archivem.
-- Historické větve v tomto souboru zůstávají zachovány jako poznámky, nikoli jako aktivní pokračování.
----
+- Bon Pari: Příbram, nová vlna/punk. Česká televize popisuje koncertní aktivitu v letech 1983–1984 v klubech Na Chmelnici a Gong i po republice a účast ve finále Beat Salonu 1983. Přesná data jednotlivých koncertů zatím nejsou ověřena.
+- ProjektPunk eviduje dochované živé nahrávky 1985 a 1986 a další live záznamy, včetně Bohuslavic 2001. To je výzkumná stopa, nikoli automaticky přesný koncertní event.
+- Fobiazine uvádí konkrétní koncert Bon Pari 27. 6. 2020 ve Volyni a zároveň rok založení 1981. Jde o kandidáta pro pozdější eventovou větev.
+- Zdroje se rozcházejí v počátku kapely: 1980 (Hudební knihovna), 1981 (Punk.cz, CzechMusic, Fobiazine) a 1982 (ČT, ProjektPunk). Pole `formed` proto zůstává null, dokud nebude rozpor vyřešen.
+- Další krok: dohledat konkrétní data a místa koncertů Bon Pari 1983–1986; zvlášť prověřit Na Chmelnici, Gong a Beat Salon 1983. Teprve poté zakládat eventy a venue.
+
+## Další prioritní kořeny
+
+- **HNF:** vznik 1985 v Jihlavě, původní období 1985–1988; existuje konkrétní koncertní stopa v Brně v únoru 1988 a Rockfest 1987. Návrat po roce 2020 ověřit odděleně.
+- **Soukromey pozemek:** Příbram, vznik únor 1999; výzkum koncertní historie 1999–2026. Předchozí nalezené větve se znovu ověřují a nejsou automaticky považovány za potvrzené.
+
 
 ## Aktuální pokračování – Soukromey pozemek (1. 12. 2026)
 
