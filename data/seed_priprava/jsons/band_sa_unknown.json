@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-punkeden-zofin-1989-10-06"
+      "event-punkeden-zofin-1989-10-06",
+      "event-do-rady-fruehlingsfest-berlin-1988-04-22-23"
     ],
     "sources": [
       {
@@ -44,6 +45,20 @@
         "role": "historical_festival_lineup",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fruehlingsfest-archive",
+        "role": "historical_concert_source",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fruehlingsfest-interview",
+        "role": "historical_concert_source",
+        "supports": [
           "event_ids"
         ]
       }
