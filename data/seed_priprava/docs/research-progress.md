@@ -1093,3 +1093,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Do `index.json` přidána mapa `discographies`, zatím prázdná. Žádné prázdné soubory ani neověřené diskografie se nezakládají.
 - Výzkum diskografie je nově součástí průchodu každou kapelou. Zdroje se vedou standardně u profilu kapely a v registru zdrojů, nikoli jako další pole položky.
 - Produkční import neproveden.
+
+
+## Aqva Silentia – diskografie (2026-12-01)
+
+- Kapela již existovala jako `band-aqva-silentia` v `band_hr.json`; duplicitní profil nebyl vytvořen.
+- Vytvořen `data/seed_priprava/discography_aqva-silentia.json` s pěti položkami: 1997 `Po nás potopa` MC; 1998 `Úděl Kassandry` MC; 1999 `Úděl Kassandry` CD (reedice); 2003 `Doba zrcadlová` CD; 2006 `Otočte mapy` CD.
+- 1999 CD vydání je doloženo textem kapely jako CD-ROM v roce následujícím po MC vydání z roku 1998. Remaster v roce 2003 nebyl bez důkazu nového vydání zapsán jako samostatná reedice.
+- Přidány zdroje `source-aqva-punkcz-discography`, `source-aqva-metalopolis-doba-zrcadlova` a `source-aqva-fobia-otocte-mapy`; profil kapely je propojen s těmito zdroji. `index.json` obsahuje mapování diskografie.
+- Změněné soubory: `band_hr.json`, `source_hr.json`, `index.json`, `status.json`, `research/artist-network/README.md`, `docs/research-progress.md` a nový `discography_aqva-silentia.json`.
+- Produkční import neproveden.
