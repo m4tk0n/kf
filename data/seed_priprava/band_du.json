@@ -67,5 +67,59 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "band",
+    "key": "band-dunaj",
+    "name": "Dunaj",
+    "name_normalized": "dunaj",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": "Kapela Dunaj doložená na festivalu Čertovo kolo v Bratislavě 26. 10. 1987. Další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.82,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hnf-certovo-kolo-zp-report",
+        "role": "contemporary_fanzine_event_report",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Zatím založeno z doložené účasti na Čertově kole 26.10.1987. Neověřená pole zůstávají null; profil rozšířit až po nalezení samostatných kapelních zdrojů."
   }
 ]
