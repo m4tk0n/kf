@@ -3266,7 +3266,15 @@
       "event-davova-psychoza-kolaj-22-2025-10-31",
       "event-davova-psychoza-music-club-zluty-pes-2025-11-07",
       "event-davova-psychoza-noise-bar-2025-11-16",
-      "event-davova-psychoza-pankahyttn-2025-11-21"
+      "event-davova-psychoza-pankahyttn-2025-11-21",
+      "event-davova-psychoza-klub-semafor-2009-08-29",
+      "event-davova-psychoza-randal-club-2009-09-05",
+      "event-davova-psychoza-koloseum-2009-09-11",
+      "event-davova-psychoza-holicstvo-2009-09-12",
+      "event-davova-psychoza-marley-2009-09-13",
+      "event-davova-psychoza-smerr-2009-09-14",
+      "event-davova-psychoza-diwadlo-2009-09-18",
+      "event-davova-psychoza-art-klub-2009-09-19"
     ],
     "sources": [
       {
@@ -3430,6 +3438,13 @@
       },
       {
         "source_key": "source-davova-events-1988-kultura",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2009-stop-uran-tour",
         "role": "concert_archive",
         "supports": [
           "events"
