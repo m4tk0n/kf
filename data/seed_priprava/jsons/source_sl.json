@@ -1,0 +1,124 @@
+[
+  {
+    "type": "source",
+    "key": "source-slepe-strevo-ct-profile",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2639-slepe-strevo/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Slepé střevo – Česká televize, Bigbít",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí vznik v roce 1983 ve Valašském Meziříčí, zakladatele Petra Fialu a sestavu kapely.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-slepe-strevo-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT identifikuje Slepé střevo jako skupinu z Valašského Meziříčí."
+      },
+      {
+        "entity_key": "band-slepe-strevo-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "ČT uvádí založení Petrem Fialou v roce 1983."
+      },
+      {
+        "entity_key": "band-slepe-strevo-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "ČT uvádí první sestavu Petra Fialy, Jarka Odstrčila, Hynka Hulíka, Ivo Chmelaře, Karla Mikuše a později Broňu Volfovou."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-slepe-strevo-pamet-naroda",
+    "url": "https://www.pametnaroda.cz/cs/fiala-petr-20260511-0",
+    "url_hash": null,
+    "domain": "pamětnárodа.cz",
+    "title": "Petr Fiala – Paměť národa",
+    "source_type": "oral_history_interview",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Petr Fiala vzpomíná na veřejné vystoupení Slepého střeva v létě 1983 na Beatové lize ve Valašském Meziříčí; uvádí také krycí název Rytmus 84.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-slepe-strevo-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Petr Fiala popisuje první veřejné vystoupení na Beatové lize v létě 1983 a krycí název Rytmus 84."
+      },
+      {
+        "entity_key": "event-slepe-strevo-beatova-liga-valmez-1983",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "Petr Fiala uvádí veřejné vystoupení Slepého střeva v létě 1983 na Beatové lize ve Valašském Meziříčí."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-slepe-strevo-czechmusic",
+    "url": "https://w.czechmusic.net/band.php?id=2004-Slepe-strevo",
+    "url_hash": null,
+    "domain": "czechmusic.net",
+    "title": "Slepé střevo – CzechMusic",
+    "source_type": "band_profile_and_discography",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí aktivitu 1983–1986, členy včetně pozdějších změn a nahrávku Nečum a tleskej z roku 1985.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-slepe-strevo-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "CzechMusic uvádí členy a časová období jejich působení."
+      },
+      {
+        "entity_key": "band-slepe-strevo-cz",
+        "entity_type": "band",
+        "field_name": "discography",
+        "evidence": "CzechMusic uvádí Nečum a tleskej, Rytmická mládež 1985."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-slepe-strevo-vsezvest",
+    "url": "https://www.woodcraft.cz/files/infostudna/casopisy/vsezvest/download/rocnik_2004/08.pdf#page=27",
+    "url_hash": null,
+    "domain": "woodcraft.cz",
+    "title": "Hudební rubrika – Všezvěst 8/2004",
+    "source_type": "retrospective_band_history",
+    "published_at": "2004",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Retrospektiva uvádí první koncert Slepého střeva v červnu 1983 na Beatové lize, jediný koncert v Dolní Bečvě v roce 1984 a nahrání repertoáru na kazetu Nečum a tleskej v dubnu a květnu 1985.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-slepe-strevo-beatova-liga-valmez-1983",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Retrospektiva uvádí první koncert Slepého střeva na Beatové lize ve Valašském Meziříčí v červnu 1983."
+      },
+      {
+        "entity_key": "event-slepe-strevo-dolni-becva-1984",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "Retrospektiva uvádí jediný koncert kapely v roce 1984 v Dolní Bečvě."
+      }
+    ]
+  }
+]
