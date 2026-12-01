@@ -55,6 +55,16 @@
           "venue_key",
           "bands"
         ]
+      },
+      {
+        "source_key": "source-bon-pari-junior-klub-program-1984-official",
+        "role": "official_venue_archive",
+        "supports": [
+          "date_from",
+          "time_start",
+          "venue_key",
+          "bands"
+        ]
       }
     ],
     "notes": "Archivní program Junior klubu uvádí Bon Pari dne 23. 3. v 19:30. Záznam programu sám o sobě nepotvrzuje, zda se koncert skutečně uskutečnil."
@@ -75,7 +85,7 @@
     "venue_key": "venue-junior-klub-na-chmelnici-praha",
     "address": null,
     "postal_code": null,
-    "description": "Archivní program uvádí dvě uvedení stejného programu: v 15:00 a v 19:00. Čas je proto ponechán null, protože nejde o jediný začátek akce.",
+    "description": "Archiv Junior klubu uvádí dvě uvedení stejného programu: v 14:00 a 18:00. Čas je proto ponechán null, protože nejde o jediný začátek akce.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -144,6 +154,16 @@
           "venue_key",
           "bands",
           "event_status"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-junior-klub-program-1984-official",
+        "role": "official_venue_archive",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands",
+          "description"
         ]
       }
     ],
