@@ -951,5 +951,380 @@
     ],
     "verification_level": "event_listing_and_venue_profile",
     "notes": "Přesná adresa a GPS nebyly nalezeny."
+  },
+  {
+    "type": "venue",
+    "key": "venue-garaze-pristavny-most-bratislava",
+    "name": "Garáže pod Prístavným mostom",
+    "name_normalized": "garazepristavnymost",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Prístavná 9, 821 09 Bratislava",
+    "postal_code": "821 09",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "DIY prostor v řadové zástavbě garáží, využívaný pro undergroundové punkové a hardcore koncerty.",
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-garaze-pristavny-most-citylife",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-sibir-brno",
+    "name": "Sibiř",
+    "name_normalized": "sibirbrno",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Dukelská třída 123/50, 614 00 Brno",
+    "postal_code": "614 00",
+    "latitude": 49.2116116,
+    "longitude": 16.6341111,
+    "website": "https://biosibir.cz/",
+    "website_domain": "biosibir.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Nezávislé kulturní a komunitní centrum v bývalém kině Bio Sibiř.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-sibir-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-263-presov",
+    "name": "Klub 263",
+    "name_normalized": "klub263presov",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Prešov",
+    "address": "Hlavná 62A, 080 01 Prešov",
+    "postal_code": "080 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub na Hlavné ulici v Prešově.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-263-pub-vamosout",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-bosorka-banska-bystrica",
+    "name": "Bosorka",
+    "name_normalized": "bosorkabanskabystrica",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Banská Bystrica",
+    "address": "Horná 4, 974 01 Banská Bystrica",
+    "postal_code": "974 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "DIY pub a koncertní prostor pro punk, metal a hardcore.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-bosorka-goout",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-sf-mini-olomouc",
+    "name": "SF Mini",
+    "name_normalized": "sfminiolomouc",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Olomouc",
+    "address": "Brněnská 110/49, 779 00 Olomouc",
+    "postal_code": "779 00",
+    "latitude": 49.5772637,
+    "longitude": 17.2393083,
+    "website": "https://sfmini.musicforliberation.com/",
+    "website_domain": "sfmini.musicforliberation.com",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Autonomní DIY prostor punkové undergroundové a skate scény.",
+    "operator": null,
+    "venue_type": "diy_venue",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-sf-mini-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-chata-hresna-kosice",
+    "name": "Chata Hrešná",
+    "name_normalized": "chatahresna",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Košice",
+    "address": "Hrešná 218, 040 01 Košice",
+    "postal_code": "040 01",
+    "latitude": 48.7799838,
+    "longitude": 21.188254,
+    "website": "https://chatahresna.sk/",
+    "website_domain": "chatahresna.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Horská chata v Kavečanech nad Košicemi; hostí také kulturní akce.",
+    "operator": null,
+    "venue_type": "mountain_chalet",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-chata-hresna-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-fiesta-bar-snina",
+    "name": "Fiesta Coffee & Cocktail Bar",
+    "name_normalized": "fiestabarsnina",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Snina",
+    "address": "Študentská 4058, 069 01 Snina",
+    "postal_code": "069 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Coffee & cocktail bar v Snině, který pořádá také punkové a metalové koncerty.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-my-o-vlkoch-2026-fiesta-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-fiesta-snina-ticketlive",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
   }
 ]
