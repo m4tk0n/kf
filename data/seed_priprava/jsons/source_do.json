@@ -740,5 +740,71 @@
         "evidence": "Profil identifikuje N.V.Ú. jako punkrockovou kapelu z Hradce Králové."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-totalni-nasazeni-archive",
+    "url": "https://totaci.cz/koncerty",
+    "url_hash": null,
+    "domain": "totaci.cz",
+    "title": "Totální nasazení – archiv odehraných koncertů",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv odehraných koncertů uvádí 11. 6. 1999 Praha – Hrob – Do řady, Peshata a 1. 10. 1999 Praha – Industry – Do řady!, No Feeling. Archivní seznam je veden jako odehrané koncerty kapely Totální nasazení.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Položka 203 uvádí 11.06.1999 / Praha / Hrob / Do řady, Peshata."
+      },
+      {
+        "entity_key": "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Položka 216 uvádí 01.10.1999 / Praha / Industry / Do řady!, No Feeling."
+      },
+      {
+        "entity_key": "band-totalni-nasazeni-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Archiv je archivem odehraných koncertů kapely Totální nasazení; uvedené další kapely jsou spoluúčinkující."
+      },
+      {
+        "entity_key": "band-do-rady-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Do řady! je uvedena v programu obou termínů."
+      },
+      {
+        "entity_key": "band-peshata-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Peshata je uvedena jako spoluúčinkující 11. 6. 1999."
+      },
+      {
+        "entity_key": "band-no-feeling-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "No Feeling je uvedena jako spoluúčinkující 1. 10. 1999."
+      },
+      {
+        "entity_key": "venue-hrob-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archiv uvádí Hrob jako místo konání koncertu 11. 6. 1999."
+      },
+      {
+        "entity_key": "venue-industry-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archiv uvádí Industry jako místo konání koncertu 1. 10. 1999."
+      }
+    ],
+    "notes": "Sekce archivu je výslovně označena jako odehrané koncerty. Totální nasazení je hlavní kapelou archivu, Do řady! a další uvedené kapely jsou doplněny do line-upu."
   }
 ]
