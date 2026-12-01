@@ -1,0 +1,122 @@
+[
+  {
+    "type": "source",
+    "key": "source-zemezluc-official-concerts",
+    "url": "https://www.zemezluc.cz/koncerty.php",
+    "url_hash": null,
+    "domain": "zemezluc.cz",
+    "title": "Zeměžluč – koncerty",
+    "source_type": "official_band_activity_and_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web kapely uvádí koncertní programy pro roky 2023 až 2026, včetně řady českých, slovenských a polských zastávek; potvrzuje pokračující koncertní činnost.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Oficiální koncertní archiv obsahuje plánované koncerty kapely i pro rok 2026."
+      }
+    ],
+    "notes": "Oficiální koncertní archiv kapely."
+  },
+  {
+    "type": "source",
+    "key": "source-zemezluc-ct-bigbit",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Zeměžluč – Česká televize, Bigbít",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí vznik skupiny v Brně v říjnu nebo listopadu 1986, zakladatele Pavla Zachovala, Romana Kubíka a Tomáše Bělku, příchod Martina Malečka v únoru 1987 a koncertní premiéru v červnu 1988 v klubu Křenová.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Česká televize datuje vznik kapely do října nebo listopadu 1986."
+      },
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil dokládá brněnský původ, punkový styl a ranou historii kapely."
+      }
+    ],
+    "notes": "Historický profil České televize."
+  },
+  {
+    "type": "source",
+    "key": "source-zemezluc-bandzone-profile",
+    "url": "https://bandzone.cz/zemezluc?at=info",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Zeměžluč – Bandzone",
+    "source_type": "band_profile_and_discography",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí brněnský původ, aktivitu od roku 1986, současnou sestavu Šoty (zpěv, basa), Barmy (kytara, zpěv), Vive (bicí, zpěv) a historii personálních změn i alb MMXX a Kolik a komu?.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "bandzone_url",
+        "evidence": "Oficiální profil kapely na Bandzone."
+      },
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "Profil kapely uvádí sestavu Šoty, Barmy a Vive včetně nástrojů."
+      },
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil obsahuje historii kapely a diskografické údaje."
+      }
+    ],
+    "notes": "Profil kapely spravovaný na Bandzone."
+  },
+  {
+    "type": "source",
+    "key": "source-zemezluc-goout-profile",
+    "url": "https://goout.net/cs/zemezluc/pzagt/",
+    "url_hash": null,
+    "domain": "goout.net",
+    "title": "Zeměžluč – GoOut",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil potvrzuje brněnský původ, založení v roce 1986 a aktuální trojčlennou sestavu Šoty (zpěv, basa), Barmy (kytara, zpěv) a Vive (bicí, zpěv).",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Profil uvádí založení kapely v roce 1986."
+      },
+      {
+        "entity_key": "band-zemezluc-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "Profil uvádí aktuální sestavu kapely."
+      }
+    ],
+    "notes": "Nezávislý profil s aktuální sestavou."
+  }
+]
