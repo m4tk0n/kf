@@ -665,3 +665,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Vision Days má participation_status `performed`, doloženo oficiálním celým koncertem; ostatní účinkující mají status `announced`, protože samotný oficiální program nepotvrzuje individuální odehrání.
 - Rozpor: profil Bratislavské Dievčatá uvádí v seznamu festivalových vystoupení také Zaseklý stroje; konečný oficiální pořadatelský program je neuvádí. Zaseklý stroje proto nejsou součástí potvrzeného line-upu.
 - Založeny nové úlohy pro koncertní historii prioritních nově objevených CZ/SK punkových kapel. Další na původní větvi Vision Days jsou termíny od 6. 6. do 14. 11. 2026.
+
+
+## Něco jako Punk do Police 2026 – kandidát zpracován (1. 12. 2026)
+
+- Založen event `event-neco-jako-punk-do-police-2026-06-05-police`, 5.–6. 6. 2026, místo `venue-zamek-police`.
+- Konečný program pořadatele https://dopolice.cz/ uvádí 12 kapel: pátek Nauzea Orchestra, Gloster 69, Bermudskéj Kvádr, Yamaha Oriental; sobota Volant, Záviš, Tygroo, Hello Marcel, RV-4, 1flfsoap, Frequency Illusion a The Queues.
+- Vision Days jsou uvedeni v SMS Ticket, Darkzin (archivní stav 21. 5.) a předkoncertním článku Pro kulturu, ale chybí v konečném programu pořadatele. Zůstávají proto v eventu jako `announced`; účast není označena jako performed.
+- Přidáno 11 nových kapelních entit s klasifikací `unclassified`; zatím jsou doloženy pouze jako účinkující a jejich původ/žánr zůstává nevyplněn.
+- Venue Zámek Police má adresu Police 1, 675 34 Police a GPS převzaté z profilu místa. Akce probíhala v prostoru zámecké galerie (Galerky), ale není doložena jako samostatná venue.
+- Event_status zůstává `unknown`: datum je minulé, ale nebyl nalezen nezávislý report/fotografie potvrzující skutečné konání. Založena samostatná ověřovací úloha.
