@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Vision Days 2026 – Punkáči deťom 15 a navazující archiv Proti Směru",
+  "current_batch": "Proti Směru 2026 – sedm archivních akcí a navazující line-upy",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 149,
-    "events": 32,
-    "venues": 29,
-    "sources": 162
+    "bands": 154,
+    "events": 39,
+    "venues": 34,
+    "sources": 179
   },
   "completed_paths": [
     {
@@ -263,6 +263,50 @@
         "band-vision-days",
         "event-punkaci-detom-15-2026-08-27-opatovce",
         "band-upside-down-cz"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 4,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-detom-15-2026-08-27-opatovce",
+        "band-proti-smeru",
+        "event-proti-smeru-stamgasti-nove-korzo-2026-05-16-ruzomberok",
+        "band-dimenzia-x"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 4,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-detom-15-2026-08-27-opatovce",
+        "band-proti-smeru",
+        "event-proti-smeru-stamgasti-nove-korzo-2026-05-16-ruzomberok",
+        "band-ataraxia-ruzomberok"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 4,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-detom-15-2026-08-27-opatovce",
+        "band-proti-smeru",
+        "event-proti-smeru-stamgasti-nove-korzo-2026-05-16-ruzomberok",
+        "band-godnoise"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 4,
+      "path": [
+        "band-vision-days",
+        "event-punkaci-detom-15-2026-08-27-opatovce",
+        "band-proti-smeru",
+        "event-trenchtown-gangsters-party-vol-9-2026-05-08-trencin",
+        "band-skampararas"
       ]
     }
   ],
@@ -660,12 +704,6 @@
       "description": "Dohledat post-event reporty/fotografie pro Běh Žatecké 11, Brněnecfest, Bez Šance Fest XII, Valník 2026, Upside Down!cz Fest no.2 a Krásný Volant fest; do té doby ponechat event_status unknown."
     },
     {
-      "key": "expand-proti-smeru-depth4",
-      "depth": 4,
-      "status": "open",
-      "description": "Rozšířit archiv Proti Směru 2026 z Bandzone: 9.1. Boys Are Back in Town; 24.1. Punks and Skins United vol.11; 8.5. Trenchtown Gangsters Party; 16.5. Nové Korzo; 18.6. Za Koule Punk Fest; 19.6. SOS Fest XI; 8.8. Soběpunk vol.I; ověřit line-upy, místa a skutečné odehrání. Bez Šance Fest XII, Upside Down!cz Fest no.2 a Punkáči deťom jsou již v katalogu."
-    },
-    {
       "key": "expand-tragedis-depth3",
       "depth": 3,
       "status": "open",
@@ -682,6 +720,30 @@
       "depth": 3,
       "status": "open",
       "description": "Prohledat koncertní archiv Upside Down!cz a navázat přes další CZ/SK punkové akce."
+    },
+    {
+      "key": "expand-dimenzia-x-depth5",
+      "depth": 5,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Dimenzia X (Bratislava, punk) a navázat přes další relevantní CZ/SK punkové akce."
+    },
+    {
+      "key": "expand-godnoise-depth5",
+      "depth": 5,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Godnoise (Topoľčany, hardcore) a navázat přes další relevantní CZ/SK hardcore/punk akce."
+    },
+    {
+      "key": "verify-proti-smeru-2026-events-held-and-lineups",
+      "depth": 3,
+      "status": "open",
+      "description": "Dohledat post-event reporty/fotografie a doplnit úplné line-upy sedmi akcí z archivu Proti Směru: BOYS ARE BACK IN TOWN, Punks and skins united vol.11, Trenchtown gangsters party vol.9, Všetci za jedného, Za Koule Punk Fest, SOS FEST XI a Soběpunk vol.I."
+    },
+    {
+      "key": "verify-proti-smeru-2026-venues",
+      "depth": 3,
+      "status": "open",
+      "description": "Dohledat konkrétní místa u Punks and skins united vol.11 (Brno) a SOS FEST VOL. XI (Jeseník); zatím je doloženo pouze město."
     }
   ],
   "notes": [
@@ -708,6 +770,7 @@
     "Přidán open-air koncert Totáči & Vision Days na Melodce 30. 7. 2026. Bandzone uvádí oba sety (Totální nasazení 19:00–20:15, Vision Days 20:45–22:00). Místo je vedeno jako samostatná venkovní scéna Melodky na Střeláku; aktuální adresu Pisárecká 525/7a potvrzuje oficiální web klubu. Darkzin uvádí starší adresu, která nebyla převzata. Skutečné odehrání není nezávisle doloženo, event_status unknown.",
     "Po zápisu Világoš festu a koncertu Totáči & Vision Days byla provedena cílená kontrola nových eventů, venue a source vazeb: všech 9 event-band odkazů, 2 venue reference a všechny nové source reference se vyřešily; bez nalezených problémů. Starší již zpracované položky Motákfest, Rock for JK Manětín a Punk Fest Hnačov byly odstraněny z popisu zbývající větve Vision Days.",
     "Přidáno šest akcí z archivu Vision Days 2026: Běh Žatecké 11, Brněnecfest XXV, Bez Šance Fest XII, Valník No. 27, Upside Down!cz Fest no.2 a Krásný Volant fest. Uloženy line-upy, časy kde byly publikovány, šest venue a zdroje. Brněnecfest má konflikt dvou verzí harmonogramu; Upside Down má rozpor ohledně účasti kapely Upside Down!cz. Všechny event_status zůstávají unknown, účasti announced. Produkční import zakázán.",
-    "Přidán Punkáči deťom 2026 (vol.15), 27.–29. 8. v Kemping Rybníky Opatovce. Oficiální rozpis obsahuje 40 kapelních vystoupení napříč dvěma scénami; oficiální web po festivalu potvrzuje, že ročník proběhl. Účasti zůstávají announced, protože poděkování neověřuje individuální sety. Profily Proti Směru, Tragedis, !V.V.Ú. a Upside Down!cz byly doplněny z oficiálních zdrojů a označeny jako priority CZ/SK punk. Z archivu Proti Směru 2026 otevřena navazující hloubka 4."
+    "Přidán Punkáči deťom 2026 (vol.15), 27.–29. 8. v Kemping Rybníky Opatovce. Oficiální rozpis obsahuje 40 kapelních vystoupení napříč dvěma scénami; oficiální web po festivalu potvrzuje, že ročník proběhl. Účasti zůstávají announced, protože poděkování neověřuje individuální sety. Profily Proti Směru, Tragedis, !V.V.Ú. a Upside Down!cz byly doplněny z oficiálních zdrojů a označeny jako priority CZ/SK punk. Z archivu Proti Směru 2026 otevřena navazující hloubka 4.",
+    "Z archivu Proti Směru bylo zpracováno sedm dosud nezařazených akcí roku 2026. Uloženy BOYS ARE BACK IN TOWN, Punks and skins united vol.11, Trenchtown gangsters party vol.9, Všetci za jedného, Za Koule Punk Fest, SOS FEST XI a Soběpunk vol.I. Bez Šance Fest XII, Punkáči deťom a Upside Down!cz Fest již v katalogu byly a nebyly duplikovány. Nově propojeno 27 účinkujících; doplněny čtyři profily, z nichž Dimenzia X a Godnoise jsou prioritní CZ/SK punk/hardcore. Přidáno pět míst; Brno u Punks and skins a Jeseník u SOS Fest zůstávají bez venue. Všechny nové event_status zůstávají unknown a účasti announced. Produkční import zakázán."
   ]
 }
