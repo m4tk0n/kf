@@ -444,3 +444,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - U tří venkovních akcí zůstává venue nevyplněno, protože zdroje uvádějí pouze obecný „letní parket“, „fotbalové hřiště“ a „koupaliště“. U znojemského koncertu je nejasné, zda „Jakub Tauber“ označuje místo nebo pořadatele. Žádné místo nebylo domyšleno.
 - Založeny minimální profily dalších účinkujících, aby line-upy byly propojené; neověřené údaje zůstávají null a všechny nové entity pending.
 - Aktuální počty: **344 kapel, 175 akcí, 125 míst, 414 zdrojů**. Produkční import neproveden.
+
+
+## Čertůf punk – Buco slaví 50!!! (2026-12-01)
+
+- Doplněn koncert **Buco slaví 50!!!** (1. 8. 2026, 19:00) v brněnském Unleaded Coffee. Detail Bandzone potvrzuje line-up Bloody Mary, Čertůf punk a Kudla v zádech; oficiální web klubu ověřuje Hybešovu ulici a profil místa Bandzone přesné číslo 437/46 a kapacitu 200 osob.
+- Založen profil **Bloody Mary** (Brno, punk-rock'n'roll) podle Bandzone. Jde o novou prioritní českou punkovou větev k samostatnému průchodu koncertní historií.
+- Nový event, venue a band jsou `pending`; event_status zůstává `unknown`, protože nebyl nalezen post-event důkaz. Přidány tři zdroje. Produkční import neproveden.
+- Další otevřená větev Čertůf punk: detailně projít **Kunčický Kravál č. 23 (7. 8. 2026)**; ověřit úplný program, rozlišit duplicitní záznam festivalu v archivu Bandzone a navázat na další CZ/SK prioritní účinkující.
