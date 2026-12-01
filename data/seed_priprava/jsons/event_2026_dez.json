@@ -1,0 +1,80 @@
+[
+  {
+    "type": "event",
+    "key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+    "name": "Festa De La Pohoda vol. XXVIII",
+    "name_normalized": "festa de la pohoda vol xxviii",
+    "event_type": "festival",
+    "date_from": "2026-07-25",
+    "date_to": "2026-07-25",
+    "year": 2026,
+    "time_start": "18:15",
+    "time_end": null,
+    "city": "Vodňany",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Sokolská louka, Vodňany, Czechia",
+    "postal_code": null,
+    "description": "28. ročník jihočeského hardcore/punkového festivalu. Dezinfekce byla v programu uvedena na 18:15. Další zveřejněný lineup: Adacta, Malignant Tumour, Svině!, Aso-Naga, Blank Out, Galanti, Kibera, Nä, Lucifer Efekt, Skørup/a a Lidské zdroje.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": "700 Kč",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": "18:15",
+        "time_start": "18:15",
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "secondary_event_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-festa-pohoda-2026-fobiazine",
+        "role": "festival_program",
+        "supports": [
+          "date_from",
+          "bands",
+          "time_start"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-festa-pohoda-2026-rocklina",
+        "role": "event_listing_and_lineup",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "time_start"
+        ]
+      }
+    ],
+    "notes": "Darkzin řadí akci do archivu proběhlých událostí; Fobiazine a Rocklina dokládají ohlášený program a čas vystoupení. Samostatný post-event report potvrzující skutečné odehrání setu nebyl nalezen. Úplný festivalový lineup je zachycen v popisu; v relačním seznamu kapel je zatím propojena pouze Dezinfekce."
+  }
+]
