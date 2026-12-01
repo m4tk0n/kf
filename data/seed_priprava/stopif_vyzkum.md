@@ -78,3 +78,44 @@ U obou akcí jsou zapsané vazby event–band přes ID kapel a event–venue př
 ## Další postup
 
 Pokračovat po úrovních od Stopif a účinkujících: doplnit další doložené koncerty, vytvořit chybějící profily všech účinkujících, připojit event–band a event–venue vazby a potom pokračovat přes členy, pořadatele, vedlejší projekty a kapely z dalších line-upů. U každé nové vazby ověřit identitu a zdroj; neznámé údaje ponechat prázdné.
+
+## Druhá úroveň – další profily a akce zapsané
+
+- Ilegality – band ID 00115
+- Retarders – band ID 00116
+- Katalizator – band ID 00117
+- The Blots – band ID 00118
+- Piksla, Břeclav – venue ID 00005
+- Včelín music bar, Martin – venue ID 00006
+- Punk Riot vol. IV, 5. 12. 2026 – event ID 00020
+- Katalizator, Brmbolce a The Blots ve Včelíně, 19. 12. 2026 – event ID 00021
+
+Punk Riot vol. IV propojuje Antikoncepci s Ilegality a Retarders. Včelín 19. 12. propojuje Brmbolce s Katalizator a The Blots. Všechny event–band a event–venue vazby jsou zapsané přes ID.
+
+## Další objevené vazby k pokračování
+
+- Katalizator: 21. 11. 2026 Kocka Musicbar (Načo Názov, Odpad); 14. 11. 2026 Vrútky (Konflikt SK); 18. 4. 2026 Turčianska Skackanica Vol. I; 15. 5. 2026 Poprad; 3. 7. 2026 Bratislava.
+- The Blots: 6. 6. 2026 Martin (Výstraha); historicky 23. 4. 2016 Včelín (Dr. Pako, Proti Srsti, DPH DK).
+- Retarders: archiv Bandzone uvádí koncerty v Hodoníně 31. 8. 2024 (Punkové garáže) a 27. 7. 2024 (Terasa DK) a další vazby přes DIE.
+- Ilegality: starší diskografie a další koncertní vazby jsou k dohledání přes Bandzone; aktuální nejbližší doložený koncert v tomto výzkumu je Punk Riot vol. IV.
+- Brmbolce: Včelínský program 19. 12. 2026 má rozpor v line-upu: Bandzone uvádí Katalizator, Brmbolce a The Blots; Kulthund uvádí pět kapel včetně Chaos v rytme a Megsemisites. Do eventu jsou zatím zapsáni pouze tři interpreti z Bandzone záznamu; další dva se nemají přidávat bez ověření stejného finálního programu.
+
+## Zdroje druhé úrovně
+
+- https://bandzone.cz/ilegality
+- https://goout.net/sk/ilegality/pzsouqf/
+- https://bandzone.cz/retarders
+- https://bandzone.cz/retarders?at=news
+- https://vikendo.cz/events/punk-riot-vol-iv
+- https://bandzone.cz/koncert/563234-2026-12-05-ilegality-piksla
+- https://bandzone.cz/_123701
+- https://bandzone.cz/theblots
+- https://bandzone.cz/koncert/563760-2026-12-19-_123701-vcelin-music-bar
+- https://kulthund.sk/podujatie/vianocna-punkovica-vo-vceline-21116
+- https://bandzone.cz/koncert/563700-2026-11-21-_123701-kocka-musicbar
+- https://bandzone.cz/koncert/563862-2026-11-14-_123701-vrutky
+- https://bandzone.cz/koncert/560565-2026-04-18-_123701-martin
+- https://bandzone.cz/koncert/561115-2026-05-15-_123701-poprad
+- https://bandzone.cz/koncert/561549-2026-07-03-_123701-bratislava
+- https://bandzone.cz/koncert/560612-2026-06-06-_123701-martin
+- https://bandzone.cz/koncert/409400-martin-vcelin-music-bar-dr-pako-proti-srsti-the-blots-dph-dk
