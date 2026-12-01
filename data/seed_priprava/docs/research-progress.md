@@ -1047,3 +1047,15 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Cesta hloubky 3: Bon Pari → E!E (historický vliv) → koncertní premiéra E!E → Hospoda U Podařilů. Žádný produkční import.
 - Další úkol: ověřit leden vs. léto 1988 a projít koncertní historii Bon Pari 1983–1986 včetně dvojkoncertů Na Chmelnici a v Gongu.
 - Po dávce: **294 kapel, 160 akcí, 124 míst, 376 zdrojů**.
+
+
+## Radegast – havířovská hardcore-punková síť (2026-12-01)
+
+- Radegast (Havířov, 1981–1993) doplněn podle ČT Bigbít a CzechMusic; žánr hardcore punk, členové a časové souvislosti.
+- Přidány profily Klec, IQ:60, Krach, Brachyblast a Hlavy 2000.
+- Přidán historický koncert Klec, Radegast, IQ:60 a Brachyblast v ostravské restauraci Družba. Datum i přesná adresa zůstávají null; žádné venue nebylo založeno.
+- Radegast na Rockfestu ’88 – Tvrdé jádro 1. 4. 1988 potvrzen jako skutečný účinkující podle ČT Bigbít; existující event byl aktualizován, nikoli duplikován.
+- Personální síť: Milan Jonšta (Hlavy 2000, Krach, Radegast), Jaroslav Sonnek (IQ:60/Radegast), Jiří Prokš a Dana Kalous (Radegast/Masomlejn), Jiří Pavlica (Klec/Radegast).
+- Hloubka 3 doložena přes společný koncert Družba a přes program Rockfestu ’88; další větev přes Masomlejn je personální, nikoli samostatný event.
+- Otevřeno: Družba datum/adresa, krajské kolo Rockfestu Ostrava 1987, koncertní data 1985–1989.
+- Po dávce: **299 kapel, 161 akcí, 124 míst, 382 zdrojů**. Produkční import zakázán.
