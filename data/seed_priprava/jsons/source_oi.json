@@ -52,7 +52,7 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Retrospektiva popisuje pozvání na podzimní festival v Ostrově nad Ohří v roce 1984, kde Oi Oi Hubert Macháně hráli mezi Babaletem a MCH Bandem; na jaře 1985 hráli neoficiálně jako předkapela Mopedu v klubu SSM Plamen v Liberci. Po změně baskytaristy v létě 1985 odehráli dvě vystoupení v Liberci a jedno v Přelouči.",
+    "page_excerpt": "Retrospektiva popisuje koncert Oi Oi Hubert Macháně mezi Babaletem a MCH Bandem na festivalu v Ostrově 1984, neoficiální předkapelu Mopedu v klubu SSM Plamen na jaře 1985, další liberecké a přeloučské koncerty, derniéru 1986, vznik Oi Oi Hooligans, společný koncert s Krysou na jaře 1990, první koncert obnoveného Huberta s Třemi sestrami ve Vratislavicích a poslední koncert v červnu 1992 v Růžovém paloučku.",
     "reliability": "medium",
     "links": [
       {
@@ -102,6 +102,54 @@
         "entity_type": "event",
         "field_name": "year",
         "evidence": "Zdroj popisuje ukončení této sestavy v létě 1986; ČT Bigbít přesněji uvádí derniéru na kolejích na podzim 1986."
+      },
+      {
+        "entity_key": "band-krysa-de",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí emigrantskou kapelu Krysa vedenou Martinem Schlegerem a Michalem Kubíčkem."
+      },
+      {
+        "entity_key": "band-tri-sestry-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí Tři sestry jako předkapelu prvního koncertu obnoveného Huberta Macháně."
+      },
+      {
+        "entity_key": "band-oi-oi-hooligans-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí, že Tomáš Hájíček po rozpadu sestavy založil Oi Oi Hooligans."
+      },
+      {
+        "entity_key": "event-hubert-machane-krysa-liberec-university-canteen-1990-spring",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj potvrzuje společný koncert Hubert Macháně a Krysy v menze vysoké školy v Liberci na jaře 1990."
+      },
+      {
+        "entity_key": "event-hubert-machane-tri-sestry-vratislavice-1990-winter",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj potvrzuje první koncert obnoveného Huberta Macháně v zimě 1990 ve Vratislavicích s Třemi sestrami jako předkapelou."
+      },
+      {
+        "entity_key": "event-hubert-machane-ruzovy-paloucek-liberec-1992-06",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí poslední koncert v červnu 1992 v hospodě Růžový palouček v Liberci."
+      },
+      {
+        "entity_key": "venue-pivovarska-restaurace-vratislavice",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj označuje místo prvního koncertu obnoveného Huberta Macháně jako pivovarskou restauraci ve Vratislavicích."
+      },
+      {
+        "entity_key": "venue-hospoda-ruzovy-paloucek-liberec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj označuje místo posledního koncertu v červnu 1992 jako hospodu Růžový palouček."
       }
     ]
   }
