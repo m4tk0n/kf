@@ -583,3 +583,10 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Zpracován koncert **Buřinky II – znovuzrození v Barráku** (25. 1. 2025, 19:00), Barrák Music Club, Ostrava. Archiv klubu uvádí Buřinky II, IQ:60 a Marxovu tchýni; Bandzone archiv IQ:60 uvádí stejný koncert. Skutečné odehrání všech setů zůstává `unknown`, účasti `announced`, dokud nebude nalezen post-event důkaz. Založeno venue Barrák s oficiální adresou a profily IQ:60 a Marxovy tchýně.
 - Aktuální počty: **18 kapel, 9 akcí, 6 míst, 0 turné, 50 zdrojů**. Aktivní hloubka je 4 z maximálních 5. Všechny záznamy zůstávají pending. Produkční import neproveden.
 - Otevřeno: přesné datum a prostor koncertu v Dolní Lhotě 1989; adresa U Pošty; post-event potvrzení Barráku 2025; další koncertní síť IQ:60 a Marxovy tchýně v rámci zbývající hrany.
+
+
+## Buřinky II + IQ:60 – Stolárna Havířov (2025-05-23)
+
+- Doplněn koncert **Buřinky II + IQ:60**, 23. 5. 2025 od 19:00, **Stolárna Club Havířov**. Koncertní archiv IQ:60 a archiv Darkzin uvádějí stejný termín, místo a program.
+- Založeno venue Stolárna s adresou Lašská 19, 736 01 Havířov – Město podle oficiálního webu. Obě účasti zůstávají `announced` a `event_status` `unknown`, protože nebyl nalezen samostatný post-event report.
+- Aktuální počty: **18 kapel, 10 akcí, 7 míst, 0 turné, 52 zdrojů**. Aktivní hloubka zůstává 4 z maximálních 5; produkční import neproveden.
