@@ -51,5 +51,51 @@
     ],
     "verification_level": "event_listing_only",
     "notes": "Bandzone používá název Letní parket; report popisuje sportovní areál/fotbalové hřiště D.B.H. v Žerovicích. Přesná adresa ani totožnost areálu nebyla ověřena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-letni-kino-hradek-rokycany",
+    "name": "Letní kino Hrádek",
+    "name_normalized": "letnikinohradek",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Hrádek",
+    "address": "K Divadlu 176, 338 42 Hrádek",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "summer_cinema",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-soukromey-hradek-venue",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "venue_profile_or_event_listing",
+    "notes": "Jde o Hrádek u Rokycan; městský profil uvádí adresu K Divadlu 176."
   }
 ]
