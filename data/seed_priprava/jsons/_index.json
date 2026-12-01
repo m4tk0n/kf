@@ -143,6 +143,10 @@
     "band-klec-cz": {
       "type": "band",
       "file": "band_klec_cz.json"
+    },
+    "band-masomlejn-cz": {
+      "type": "band",
+      "file": "band_masomlejn_cz.json"
     }
   },
   "events": {
@@ -229,6 +233,22 @@
     "event-radegast-ostrava-druzba-unknown-date": {
       "type": "event",
       "file": "event_unknown_ko.json"
+    },
+    "event-masomlejn-mixulas-1986": {
+      "type": "event",
+      "file": "event_1986_mi.json"
+    },
+    "event-masomlejn-branky-1986": {
+      "type": "event",
+      "file": "event_1986_ko.json"
+    },
+    "event-masomlejn-havirov-1987": {
+      "type": "event",
+      "file": "event_1987_ko.json"
+    },
+    "event-masomlejn-rockfest-ostrava-1989": {
+      "type": "event",
+      "file": "event_1989_ro.json"
     }
   },
   "venues": {
@@ -271,6 +291,10 @@
     "venue-sokolovna-cechovice-prostejov": {
       "type": "venue",
       "file": "venue_so.json"
+    },
+    "venue-s-klub-olomouc": {
+      "type": "venue",
+      "file": "venue_sk.json"
     }
   },
   "tours": {},
@@ -458,6 +482,18 @@
     "source-radegast-ct-klec-druzba": {
       "type": "source",
       "file": "source_radegast.json"
+    },
+    "source-masomlejn-ct-profile": {
+      "type": "source",
+      "file": "source_masomlejn.json"
+    },
+    "source-masomlejn-musicologica-upol": {
+      "type": "source",
+      "file": "source_masomlejn.json"
+    },
+    "source-masomlejn-ct-scene": {
+      "type": "source",
+      "file": "source_masomlejn.json"
     }
   }
 }
