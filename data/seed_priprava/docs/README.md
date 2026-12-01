@@ -1036,3 +1036,8 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Přidány minimální profily T.D.O., 111. Pivní peruť, STOPIF, Koblych a I.Z.S. Neznámé údaje zůstávají null. I.Z.S. se automaticky neslučuje s Inseminační stanicí.
 - Event je historical jako minulá akce v archivu; účast jednotlivých kapel zůstává listed, nikoli independently performed.
 - Produkční import zakázán.
+
+
+### Členové kapel
+
+Informace o současných i bývalých členech, jejich nástrojích a období působení se zapisují pouze do `description.text`. Samostatné pole `members` se v profilech kapel nevytváří.
