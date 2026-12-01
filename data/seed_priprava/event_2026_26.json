@@ -6820,5 +6820,713 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-02-19-pardubice",
+    "name": "Horkýže Slíže – Pardubice 2026",
+    "name_normalized": "horkyzeslizepardubice2026",
+    "event_type": "concert",
+    "date_from": "2026-02-19",
+    "date_to": "2026-02-19",
+    "time_start": null,
+    "time_end": null,
+    "city": "Pardubice",
+    "venue_key": "venue-zluty-pes-pardubice",
+    "venue": "Žlutý pes",
+    "address": "Ke Koupališti 62, Pardubice",
+    "description": "Horkýže Slíže – Pardubice 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-02-19",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-pardubice-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-pardubice-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-02-20-sumperk",
+    "name": "Horkýže Slíže – Šumperk 2026",
+    "name_normalized": "horkyzeslizesumperk2026",
+    "event_type": "concert",
+    "date_from": "2026-02-20",
+    "date_to": "2026-02-20",
+    "time_start": null,
+    "time_end": null,
+    "city": "Šumperk",
+    "venue_key": "venue-dum-kultury-sumperk",
+    "venue": "Dům kultury Šumperk",
+    "address": "Fialova 3, Šumperk",
+    "description": "Horkýže Slíže – Šumperk 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-02-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-sumperk-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-sumperk-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-02-21-olomouc",
+    "name": "Horkýže Slíže – Olomouc 2026",
+    "name_normalized": "horkyzeslizeolomouc2026",
+    "event_type": "concert",
+    "date_from": "2026-02-21",
+    "date_to": "2026-02-21",
+    "time_start": null,
+    "time_end": null,
+    "city": "Olomouc",
+    "venue_key": "venue-sklub-olomouc",
+    "venue": "Sklub",
+    "address": "17. listopadu 43, Olomouc",
+    "description": "Horkýže Slíže – Olomouc 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-02-21",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-olomouc-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-olomouc-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-06-pisek",
+    "name": "Horkýže Slíže – Písek 2026",
+    "name_normalized": "horkyzeslizepisek2026",
+    "event_type": "concert",
+    "date_from": "2026-03-06",
+    "date_to": "2026-03-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Písek",
+    "venue_key": "venue-kulturni-dum-pisek",
+    "venue": "Kulturní Dům Písek",
+    "address": "nábř. 1. máje 1605, Písek",
+    "description": "Horkýže Slíže – Písek 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-pisek-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-pisek-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-07-tabor",
+    "name": "Horkýže Slíže – Tábor 2026",
+    "name_normalized": "horkyzeslizetabor2026",
+    "event_type": "concert",
+    "date_from": "2026-03-07",
+    "date_to": "2026-03-07",
+    "time_start": null,
+    "time_end": null,
+    "city": "Tábor",
+    "venue_key": "venue-hotel-palcat-tabor",
+    "venue": "Hotel Palcát",
+    "address": "9. května 2471, Tábor",
+    "description": "Horkýže Slíže – Tábor 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-07",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-tabor-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-tabor-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-12-praha",
+    "name": "Horkýže Slíže – Praha 2026",
+    "name_normalized": "horkyzeslizepraha2026",
+    "event_type": "concert",
+    "date_from": "2026-03-12",
+    "date_to": "2026-03-12",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "venue_key": "venue-lucerna-music-bar-praha",
+    "venue": "Lucerna Music Bar",
+    "address": "Vodičkova 704/3, Praha",
+    "description": "Horkýže Slíže – Praha 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-praha-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-praha-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-13-marianske-lazne",
+    "name": "Horkýže Slíže – Mariánské Lázně 2026",
+    "name_normalized": "horkyzeslizemarianske-lazne2026",
+    "event_type": "concert",
+    "date_from": "2026-03-13",
+    "date_to": "2026-03-13",
+    "time_start": null,
+    "time_end": null,
+    "city": "Mariánské Lázně",
+    "venue_key": "venue-club-na-rampe-marianske-lazne",
+    "venue": "Club Na Rampě (D-Club)",
+    "address": "Kollárova 707/7, Mariánské Lázně",
+    "description": "Horkýže Slíže – Mariánské Lázně 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-13",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-marianske-lazne-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-marianske-lazne-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-14-horovice",
+    "name": "Horkýže Slíže – Hořovice 2026",
+    "name_normalized": "horkyzeslizehorovice2026",
+    "event_type": "concert",
+    "date_from": "2026-03-14",
+    "date_to": "2026-03-14",
+    "time_start": null,
+    "time_end": null,
+    "city": "Hořovice",
+    "venue_key": "venue-spolecensky-dum-horovice",
+    "venue": "Společenský dům Hořovice",
+    "address": "Nádražní 606, Hořovice",
+    "description": "Horkýže Slíže – Hořovice 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-horovice-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-horovice-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-20-frystak",
+    "name": "Horkýže Slíže – Fryšták 2026",
+    "name_normalized": "horkyzeslizefrystak2026",
+    "event_type": "concert",
+    "date_from": "2026-03-20",
+    "date_to": "2026-03-20",
+    "time_start": null,
+    "time_end": null,
+    "city": "Fryšták",
+    "venue_key": "venue-kulturni-dum-frystak",
+    "venue": "Kulturní dům Fryšták",
+    "address": "Holešovská 166, Fryšták",
+    "description": "Horkýže Slíže – Fryšták 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-frystak-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-frystak-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-21-studenka",
+    "name": "Horkýže Slíže – Studénka 2026",
+    "name_normalized": "horkyzeslizestudenka2026",
+    "event_type": "concert",
+    "date_from": "2026-03-21",
+    "date_to": "2026-03-21",
+    "time_start": null,
+    "time_end": null,
+    "city": "Studénka",
+    "venue_key": "venue-delnicky-dum-studenka",
+    "venue": "Dělnický dům Studénka",
+    "address": "2. května 7, Studénka",
+    "description": "Horkýže Slíže – Studénka 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-21",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-studenka-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-studenka-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-27-teplice",
+    "name": "Horkýže Slíže – Teplice 2026",
+    "name_normalized": "horkyzeslizeteplice2026",
+    "event_type": "concert",
+    "date_from": "2026-03-27",
+    "date_to": "2026-03-27",
+    "time_start": null,
+    "time_end": null,
+    "city": "Teplice",
+    "venue_key": "venue-knak-teplice",
+    "venue": "KNAK",
+    "address": "Rooseveltovo nám. 265/3, Teplice",
+    "description": "Horkýže Slíže – Teplice 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-27",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-teplice-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-teplice-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-slize-2026-03-28-kadan",
+    "name": "Horkýže Slíže – Kadaň 2026",
+    "name_normalized": "horkyzeslizekadan2026",
+    "event_type": "concert",
+    "date_from": "2026-03-28",
+    "date_to": "2026-03-28",
+    "time_start": null,
+    "time_end": null,
+    "city": "Kadaň",
+    "venue_key": "venue-kulturni-dum-orfeum-kadan",
+    "venue": "Kulturní dům Orfeum",
+    "address": "J. Švermy 824, Kadaň",
+    "description": "Horkýže Slíže – Kadaň 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-28",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-kadan-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-kadan-2026-darkzin",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": "Datum, místo a účinkující doloženy samostatnou kartou koncertu v archivu Darkzin. Čas a post-event potvrzení nejsou uvedeny.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
