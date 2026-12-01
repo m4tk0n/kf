@@ -46,7 +46,8 @@
       "event-telex-muerti-exnito-strakonice-2012-07-06",
       "event-telex-dezinfekce-z-niceho-nic-dk-slavie-2012-09-15",
       "event-rockovy-fest-strakonice-2016-09-03",
-      "event-obscene-extreme-punk-as-fuck-2019-07-03"
+      "event-obscene-extreme-punk-as-fuck-2019-07-03",
+      "event-punkeden-zofin-1989-10-06"
     ],
     "sources": [
       {
@@ -245,6 +246,34 @@
           "event_ids",
           "description",
           "discography"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nasrot-history",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nm-study",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
