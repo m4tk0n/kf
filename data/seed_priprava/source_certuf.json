@@ -286,5 +286,50 @@
     "page_excerpt": "3.10.2026, Znojmo, Jakub Tauber, Pražská 1599/19; Čertůf punk hraje 23:05–23:55, s T.D.O., Kudla v Zádech a Antikoncepcí.",
     "reliability": "medium",
     "notes": "Zdroj byl použit pouze pro údaje a vazby uvedené v excerptu."
+  },
+  {
+    "type": "source",
+    "key": "source-certuf-2026-buco-bandzone",
+    "url": "https://bandzone.cz/koncert/559660-brno-unleaded-coffee-buco-slavi-50",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Buco slaví 50!!! – Bandzone",
+    "source_type": "event_detail_and_lineup",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "page_excerpt": "1.8.2026 od 19:00 v Unleaded Coffee, Brno; vystupují Bloody Mary, Čertůf punk a Kudla v zádech.",
+    "reliability": "medium",
+    "notes": "Detail akce uvádí konkrétní line-up a místo; neprokazuje, že koncert skutečně proběhl."
+  },
+  {
+    "type": "source",
+    "key": "source-certuf-bloodymary-bandzone-profile",
+    "url": "https://bandzone.cz/bloodymary",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Bloody Mary – Bandzone",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "page_excerpt": "Profil označuje Bloody Mary jako punk-rock'n'rollovou kapelu z Brna.",
+    "reliability": "medium",
+    "notes": "Použito pro identitu, město a žánr kapely; další koncertní historie zatím neprozkoumána."
+  },
+  {
+    "type": "source",
+    "key": "source-certuf-unleaded-official",
+    "url": "https://unleadedcoffee.cz/kontakt",
+    "url_hash": null,
+    "domain": "unleadedcoffee.cz",
+    "title": "Unleaded Coffee – kontakt",
+    "source_type": "official_venue_website",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "page_excerpt": "Oficiální kontaktní stránka uvádí adresu Hybešova 46, Brno; Bandzone doplňuje přesné číslo Hybešova 437/46 a kapacitu 200 osob.",
+    "reliability": "high",
+    "notes": "Adresa a identita místa jsou ověřeny kombinací oficiálního webu a profilu místa na Bandzone."
   }
 ]
