@@ -231,6 +231,10 @@
     "band-vetes-cz": {
       "type": "band",
       "file": "band_vetes_cz.json"
+    },
+    "band-kreator-de": {
+      "type": "band",
+      "file": "band_kreator_de.json"
     }
   },
   "events": {
@@ -457,6 +461,94 @@
     "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992": {
       "type": "event",
       "file": "event_unknown_hu.json"
+    },
+    "event-kreator-krucipusk-liberec-1993-05-19": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-chomutov-1993-05-20": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-kladno-1993-05-21": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-decin-1993-05-22": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-zlin-1993-06-05": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-cheb-1993-06-09": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-plzen-1993-06-10": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-mirotice-1993-06-11": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-pisek-1993-06-12": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-ceske-budejovice-1993-06-14": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-brno-1993-06-15": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-bratislava-1993-06-16": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-pardubice-1993-06-22": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-nova-paka-1993-06-24": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-ceska-lipa-1993-07-09": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-litomerice-1993-07-10": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-pelhrimov-1993-07-13": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-moravske-budejovice-1993-07-14": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-jihlava-1993-07-15": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-ceske-budejovice-1993-07-16": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-plzen-1993-07-17": {
+      "type": "event",
+      "file": "event_1993_kr.json"
+    },
+    "event-kreator-krucipusk-hradec-kralove-1993-08-16": {
+      "type": "event",
+      "file": "event_1993_kr.json"
     }
   },
   "venues": {
@@ -541,7 +633,12 @@
       "file": "venue_kl.json"
     }
   },
-  "tours": {},
+  "tours": {
+    "tour-kreator-krucipusk-1993-part-1": {
+      "type": "tour",
+      "file": "tour.json"
+    }
+  },
   "sources": {
     "source-vision-days-darkzin": {
       "type": "source",
@@ -894,6 +991,14 @@
     "source-krucipusk-pribeh-heavy-metalu": {
       "type": "source",
       "file": "source_kr.json"
+    },
+    "source-metalbreath-kreator-krucipusk-tour-1993": {
+      "type": "source",
+      "file": "source_me.json"
+    },
+    "source-kreator-munzinger-profile": {
+      "type": "source",
+      "file": "source_me.json"
     }
   }
 }
