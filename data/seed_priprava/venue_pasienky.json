@@ -1,0 +1,59 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-sportova-hala-pasienky-bratislava",
+    "name": "Športová hala Pasienky",
+    "name_normalized": "sportovahalapasienky",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Trnavská cesta 29, 831 04 Bratislava, Slovakia",
+    "postal_code": "83104",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Bratislavská sportovní hala Pasienky, místo festivalu Čertovo kolo 26. 10. 1987. Hala byla realizována v roce 1962; v současnosti je známa také jako Gopass Aréna.",
+    "operator": null,
+    "venue_type": "sports_hall",
+    "capacity": null,
+    "opened_year": 1962,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hnf-pasienky-address",
+        "role": "official_venue_register",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code"
+        ]
+      },
+      {
+        "key": "source-hnf-pasienky-architecture",
+        "role": "architectural_venue_history",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "opened_year"
+        ]
+      }
+    ],
+    "verification_level": "official_city_register_and_architecture_register",
+    "notes": "Historický název používaný pro koncert v roce 1987. Současné komerční označení Gopass Aréna není použito jako název historického záznamu."
+  }
+]
