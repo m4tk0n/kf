@@ -1,3 +1,6 @@
+// Aktivní název souboru: event_<rok>_<prefix>.json
+// Rok je čtyřmístný rok z date_from; prefix jsou první dva znaky normalizovaného name.
+// Příklad: event_2026_pu.json. Pokud date_from není známé: event_unknown_<prefix>.json. Po doložení roku soubor přejmenuj.
 [
   {
     "type": "event",
