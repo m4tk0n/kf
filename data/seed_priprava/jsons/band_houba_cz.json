@@ -229,7 +229,11 @@
       "event-houba-zabili-mi-zolvie-kamenia-gora-2006-02-11",
       "event-houba-storm-zpraku-rockcafe-praha-2006-02-10",
       "event-houba-vhs-vysoke-napeti-tass-nova-paka-2006-04-08",
-      "event-houba-mardi-volant-nvu-vpr-pardubice-2006-04-15"
+      "event-houba-mardi-volant-nvu-vpr-pardubice-2006-04-15",
+      "event-houba-kulturni-zrizenost-nvu-policka-divadelni-klub-2007-04-14",
+      "event-houba-skrýchov-kd-2007-04-28",
+      "event-houba-dukla-punk-floid-ledec-sokolovna-2007-04-28",
+      "event-houba-like-fool-chrudim-zuzzy-2007-05-18"
     ],
     "sources": [
       {
@@ -296,6 +300,34 @@
         "supports": [
           "description",
           "members"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-policka-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-skrychov-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-ledec-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-chrudim-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
