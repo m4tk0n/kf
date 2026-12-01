@@ -1029,3 +1029,11 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Rozpor s ČT Bigbít zůstává: ČT pro první koncert uvádí „Národní dům v Praze“. Na Žižkově existují dva odlišné objekty – Lidový dům v Roháčově 132/15 a Národní dům v Bořivojově 1216/53. Event je prozatím propojen s konkrétněji uvedeným Lidovým domem podle Strilek Records, ale má střední jistotu a poznámka zachovává rozpor. Přesný prostor je otevřen k dalšímu ověření.
 - Event byl opraven z typu festival na koncert a dostal datum 14. 11. 1987. Hrana 1: Do řady! → první koncert. Hrana 2: koncert → Lidový dům Žižkov.
 - Produkční import zakázán.
+
+
+### Stage Diving 89 – kontrola dalších zastávek (1. 12. 2026)
+
+- Prohledány varianty názvu turné `Stage Diving 89`, `Stage Diving '89`, kombinace `Do řady!` + `The Crime Gang Bang`, české i anglické dotazy na koncerty a Junior klub.
+- Ve veřejně dohledatelných zdrojích nebyla nalezena další konkrétní zastávka s datem a místem. Jedinou konkrétně doloženou položkou zůstává Junior klub Na Chmelnici 1. 12. 1989 (program 17:30 a 20:30). Další zastávky se nezakládají odhadem.
+- Strilek Records potvrzuje existenci oficiálního turné, ale další termíny ani místa neuvádí. Program Junior klubu je nadále veden jako scheduled, protože zatím nebyl nalezen nezávislý primární doklad skutečného odehrání.
+- Další výzkum větve Do řady!: pokračovat v hledání samostatných koncertů mimo Stage Diving 89, zejména období 1990–2005; nepřekračovat 2 hrany od výchozí kapely.
