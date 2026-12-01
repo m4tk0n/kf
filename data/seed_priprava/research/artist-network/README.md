@@ -1176,3 +1176,16 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Vytvorených **38 minimálnych profilov** spoluúčinkujúcich, **20 profilov venues** a **42 zdrojových záznamov**. Existujúce profily Zputnik, Volant, Čertůf Punk, V.V.Ú., Načo názov, Just Wär, The Peacemakers, Vysoké Napětí a Sistem Error dostali recipročné event_ids a zdrojové väzby. Každý event odkazuje na všetky doložené kapely, venue a zdroje; source records majú spätné hrany na event, kapely a miesto.
 - Kontrola konzistencie: 26/26 eventov má správny súbor v `_index.json`; všetky kapely, venues a zdroje v eventoch majú indexované záznamy; profil RozpoRu obsahuje presne 26 event_ids. Pri poslednej kontrole boli zistené a opravené dve chýbajúce indexové položky pre novembrové koncerty. Produkčný import neprebehol.
 - **Otvorené pokračovanie vetvy RozpoR:** doplniť úplné line-upy a eventy z archívov 2020–2023; doplniť ďalšie samostatné akcie 2024 mimo turné; overiť festivalové stopy Pohoda 2026, DIY Fest 2026 a Trnava 2026, kde sú line-upy neúplné alebo je uvedené „a ďalší“; doplniť koncerty medzi rokmi 2002–2023, ktoré oficiálna biografia spomína bez úplných dátumov a lineupov; následne rozširovať väzby spoluúčinkujúcich a miest podľa všeobecnej metodiky do hĺbky až 10 hrán. Neúplné festivalové záznamy neboli vytvorené ako hotové eventy. Produkčný import zakázaný.
+
+
+## Samostatná úloha – kompletace všech profilů kapel (1. 12. 2026)
+
+Rozsah této úlohy je výhradně **všech 141 profilů uvedených v data/seed_priprava/jsons/_index_band.json**. Nejde o rozšiřování koncertní sítě. Každý profil se musí samostatně prověřit proti veřejným zdrojům: identita, původ, město, žánry, období činnosti, biografický popis a sestava v textu, diskografie, oficiální web, sociální sítě, streaming, kontakty, logo a zdroje. Neověřené údaje zůstávají prázdné; shodné názvy se nesmějí slučovat bez ověření identity. Již dříve upravený profil se nepovažuje za zkontrolovaný, dokud neprojde úplným auditem.
+
+- Celkový rozsah: **141 profilů** podle _index_band.json.
+- V tomto průchodu prověřeno: **7 profilů** (ID 00100–00106).
+- Aktualizováno: **6 profilů** – Acidez (00100), Banda (00101), Malomocnost prázdnoty (00102), Falešný obvinění (00103), Svoloč (00104), Průser (00106).
+- Zputnik (00105): dohledány dvě veřejné stopy ke stejnojmenným českým punkovým kapelám s rozdílným obdobím a žánrovým popisem. Identita zatím není bezpečně rozlišena, proto nebyly přeneseny kontakty ani biografie a profil zůstává otevřený.
+- Zbývá prověřit **134 profilů**. Dříve upravené profily (např. Houba, HNF, Inseminační stanice, Driák, Nežfaleš, P.U.M., E!E a Totální nasazení) se započítají až po novém úplném auditu.
+- Poslední dokončená položka: **Průser (00106)**. Pokračovat od **Zputnik (00105)** – nejprve vyřešit identitu, poté navázat ID 00107.
+- Změny jsou ukládány přímo do existujících souborů v data/seed_priprava/jsons/band/; produkční import je zakázán.
