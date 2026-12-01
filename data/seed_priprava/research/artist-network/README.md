@@ -1010,3 +1010,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Časová osa není zcela jednotná: Bouša uvádí zákaz Novoduru v roce 1985; diplomová práce Radka Rákose popisuje zásah při vystoupení Novoduru ve Volenicích roku 1986 a následný zákaz, návrat jako Armavir přibližně v roce 1987; Obscene Extreme klade Armavir již do roku 1986 a Telex o několik měsíců později; CzechMusic uvádí přejmenování na Telex v roce 1986. Profil proto používá přibližné období 1984–1986 a rozpor výslovně zachovává.
 - Již existující zrušená akce ve Volenicích 15. 3. 1986 byla opravena: účinkující je nyní Novodur, nikoli pozdější Telex. Akce zůstává označena jako zrušená; nevznikla nová duplicitní událost.
 - Zdroje: rozhovor Karla Bouši na Punk.cz; CzechMusic Database; diplomová práce UJEP (2017), s. 55–56; historický profil Obscene Extreme. Produkční import zakázán.
+
+
+## Armavir – samostatný profil historické etapy (1. 12. 2026)
+
+- Založen samostatný profil **Armavir** (`band-armavir-cz`), protože skupina pod tímto názvem prokazatelně veřejně vystoupila. Armavir již není pouze alias Telexu.
+- Řetězec samostatných profilů je nyní **Novodur → Armavir → Telex**. Vazby jsou obousměrné: Novodur odkazuje na Armavir, Armavir na oba sousední názvy a Telex odkazuje zpět na Armavir; Novodur zůstává uveden jako dřívější historický název Telexu.
+- Armavir se vrátil na scénu po zákazu Novoduru. Diplomová práce Radka Rákose uvádí první vystoupení v Jindřichově Hradci a zákaz po tomto vystoupení; Punk.cz uvádí rok 1988; Obscene Extreme rok 1986; diplomová práce časově naznačuje přibližně rok 1987. Přesné datum proto zůstává neznámé.
+- Založena nedatovaná událost `event-armavir-first-show-jindrichuv-hradec-unknown`, město Jindřichův Hradec, bez domyšleného venue. Vystoupení je označeno jako uskutečněné, protože akademický zdroj výslovně píše o prvním vystoupení; přesné datum a místo zůstávají null.
+- Sestava Armaviru zatím není vyplněna: prameny se liší v personálních změnách (Punk.cz uvádí změnu bubeníka, rozhovor Karla Bouši změny kytaristů). Jména se nepřebírají odhadem.
+- Odstraněn alias Armavir z profilu Telexu. Aktualizovány profily Novoduru a Telexu, index, zdroje a metodika výzkumu. Produkční import zakázán.
