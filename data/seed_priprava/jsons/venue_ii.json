@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-ii-hradni-nadvori-strakonice",
+    "name": "II. hradní nádvoří – Strakonický hrad",
+    "name_normalized": "ii. hradní nádvoří – strakonický hrad",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Strakonice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání 1. Rockového festu dne 3. 9. 2016.",
+    "operator": null,
+    "venue_type": "outdoor_stage",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-telex-rockfest-2016-bulletin",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "venue_type"
+        ]
+      }
+    ],
+    "notes": "Adresa a GPS nejsou v použitých zdrojích doloženy."
+  }
+]
