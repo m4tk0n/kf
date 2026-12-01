@@ -1,3 +1,13 @@
+## Aktuální pokračování – Bella Fica (1. 12. 2026)
+
+- Výchozí kapela: **Bella Fica**, Ústí nad Labem; vznik na začátku října 2005, punk, aktivita přibližně 2006–2010. Bandzone eviduje 97 koncertů, ale veřejný seznam koncertů se nepodařilo načíst.
+- Diskografie: `discography_bella-fica.json` – Nešahej mi na štěstí (2007, CD). Čtyři jednotlivé nahrávky z profilu Bandzone nebyly chybně považovány za čtyři samostatná alba.
+- Zapsáno 8 akcí: Punk’n’Clash fest NO.1 (26. 1. 2007), Božák Teplice (5. 5. 2007), Rumburk (15. 12. 2007), Mlejn Praha (8. 2. 2008), 5. Knyttlojc open air (10. 5. 2008), Divadlo pod lampou (22. 11. 2008), U Knyttlů na zahradě (8. 5. 2009) a benefiční festival Strašov (20. 6. 2009).
+- Přidáno 10 profilů účinkujících, 4 samostatná fyzická místa a 18 zdrojů. U Punk’n’Clash se liší dva archivní line-upy; u Rumburku se liší název prostoru RC Sklep / Hudební klub Netopýr. Nejasná místa Žatec a Strašov zůstala bez venue.
+- Hloubka 3: Bella Fica → Punk’n’Clash → Vision Days → další akce Vision Days; Bella Fica → Božák → Punk Floid → další akce Punk Floid; Bella Fica → Mlejn → Houba → další akce Houby; Bella Fica → benefiční festival Strašov → Dukla Vozovna → další akce Dukly Vozovny.
+- Otevřeno: koncertní archiv Bella Fica do hloubky 4, rozpor line-upu Punk’n’Clash, místo koncertu v Rumburku, fyzická místa Knyttlojc a Strašov a post-event potvrzení Strašova.
+- Produkční import zakázán.
+
 ## Aktuální pokračování – AQVA SILENTIA (1. 12. 2026)
 
 - Výchozí kapela: **AQVA SILENTIA**, Ostrava / Frýdek-Místek, punk-rock; kořeny 1991, první oficiální zkouška 17. 11. 1995.
