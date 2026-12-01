@@ -203,6 +203,10 @@
     "band-oi-oi-hubert-machane-cz": {
       "type": "band",
       "file": "band_oi-oi-hubert-machane_cz.json"
+    },
+    "band-babalet-cz": {
+      "type": "band",
+      "file": "band_babalet_cz.json"
     }
   },
   "events": {
@@ -399,6 +403,10 @@
       "file": "event_unknown_pr.json"
     },
     "event-koroze-ostrov-nad-ohri-1984": {
+      "type": "event",
+      "file": "event_unknown_ko.json"
+    },
+    "event-oi-oi-hubert-machane-ostrov-1984-10-06": {
       "type": "event",
       "file": "event_1984_pr.json"
     }
@@ -778,6 +786,14 @@
     "source-oi-oi-hubert-machane-punkcz": {
       "type": "source",
       "file": "source_oi.json"
+    },
+    "source-babalet-ct-profile": {
+      "type": "source",
+      "file": "source_ba.json"
+    },
+    "source-babalet-reggae-history": {
+      "type": "source",
+      "file": "source_ba.json"
     }
   }
 }
