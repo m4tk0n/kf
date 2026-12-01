@@ -17,7 +17,7 @@
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": "Venkovní amfiteátr v areálu Kyselka v Bílině. Dobový program Voknoviny č. 25 jej uvádí jako místo akce Czech'n'Roll! dne 25. 8. 1990.",
+    "description": "Venkovní amfiteátr v areálu Kyselka v Bílině. Dobový program Voknoviny č. 25 jej uvádí jako místo akce Czech'n'Roll! dne 25. 8. 1990; Bílinský zpravodaj v roce 2006 uvádí Letní amfiteátr Kyselka, koncert 20 let Do řady! v roce 2007 a festivaly Do řady! Open Air v letech 2011 a 2012.",
     "operator": null,
     "venue_type": "open_air",
     "capacity": null,
@@ -37,6 +37,38 @@
           "city",
           "address",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-bilinsky-zpravodaj-2006",
+        "role": "contemporary_event_program",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "contemporary_event_program",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "contemporary_event_program",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "contemporary_event_program",
+        "supports": [
+          "name",
+          "city"
         ]
       }
     ],
