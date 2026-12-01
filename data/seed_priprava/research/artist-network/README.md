@@ -919,3 +919,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Přidány zdroje `source-antifest-2002-freedland`, `source-antifest-2002-rajce`, `source-antifest-2002-zona-a`, `source-rc-golet-history-novaves` a `source-rc-golet-address-bandzone`. Ověřeno, že všech 40 vazeb line-upu míří na existující profily.
 - Katalog po zápisu: **128 kapel, 82 akcí, 23 míst, 1 turné a 99 zdrojů**. Produkční import neproveden.
 - Další krok: založit a rozpracovat doložené vystoupení Huberta Macháně na **Barvy léta / Tři sestry XX let Open Air, Praha-Džbán, 21. 5. 2005**; ověřit úplný program obou dnů, místo konání a vazby na Tři sestry a další účinkující. Poté pokračovat koncertní historií Huberta Macháně 2005–2010.
+
+## Hubert Macháně – Barvy léta / Tři sestry XX let Open Air 2005 (2026-12-01)
+
+- Založen event **Tři sestry XX let Open Air / Barvy léta 2005 – Džbán**, 20.–21. 5. 2005, na koupališti Džbán v Praze. iREPORT uvádí denní program a výslovně řadí Huberta Macháně do soboty 21. 5.; Radio Prague nezávisle potvrzuje vystoupení Huberta Macháně a další sobotní účinkující.
+- Line-up obsahuje **23 účinkujících**: 9 pátečních a 14 sobotních. Propojeny existující profily NVÚ, Totální nasazení, Visací zámek, Hubert Macháně, E!E a Tři sestry; založeno 17 nových podpůrných profilů.
+- Fotogalerie Musicphoto potvrzuje oba festivalové dny a doplňuje sobotní **Zvlášňý školu**, která není uvedena v textových programech iREPORT a Radio Prague. Tento rozdíl je zaznamenán; profil Zvlášňý školy je založen jako účinkující doložený fotogalerií.
+- Založeno venue **Koupaliště Džbán – festivalový areál**. Historické zdroje potvrzují místo konání; současná kontaktní adresa areálu je Nad Lávkou 847, 160 00 Praha 6. Přesná poloha tehdejšího pódia není doložena a nebyla domýšlena.
+- Přidány zdroje source-barvy-leta-2005-ireport, source-barvy-leta-2005-radio-prague, source-barvy-leta-2005-musicphoto a source-dzban-address-dinolive. Všech 23 vazeb line-upu a vazba event–venue jsou ověřeny proti indexu.
+- Katalog po zápisu: **145 kapel, 83 akcí, 24 míst, 1 turné a 103 zdrojů**. Produkční import neproveden.
+- Další krok: pokračovat koncertní historií Huberta Macháně v letech **2006–2010**, hledat dobové programy, fotogalerie a archivy pořadatelů; paralelně rozvinout nové prioritní české a slovenské kapely z line-upů Antifestu 2002 a Barvy léta 2005.
