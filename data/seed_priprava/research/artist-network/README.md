@@ -4,7 +4,7 @@
 >
 > **Pořadí práce:** Bon Pari → HNF → Soukromey pozemek; IQ:60 je nově přidaný historický kořen. Pořadí vyjadřuje historickou prioritu, nikoli jistotu roku založení Bon Pari (zdroje uvádějí 1980/1981/1982).
 >
-> **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
+> **Aktuální pracovní omezení (1. 12. 2026):** do odvolání pracovat nejvýše do 2 doložených hran od právě zkoumané výchozí kapely. Tímto dočasným pokynem se pro aktivní výzkum přebíjí obecný limit 10 hran uvedený v metodice; historické záznamy o dřívějším rozsahu zůstávají beze změny.
 >
 > **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Aktuální katalog podle `_index.json` obsahuje 165 kapel, 91 akcí, 30 míst, 121 zdrojů a 1 turné. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
 
@@ -953,5 +953,5 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Pro 1. Rockový fest 3. 9. 2016 na II. hradním nádvoří ve Strakonicích byl zapsán úplný program osmi účinkujících. Městský zpravodaj uvádí začátek 16:30, předfestivalový článek 17:30; rozpor je zachován a odehrání zatím není post-event zdrojem potvrzeno.
 - Pro Obscene Extreme / Punk As Fuck Fest 3. 7. 2019 v Trutnově byl zapsán program dne včetně Telexu 2019. Oficiální video potvrzuje vystoupení Telexu; účast ostatních kapel zůstává doložena programem.
 - Založeno 18 podpůrných profilů účinkujících z line-upů 2012, 2016 a 2019, 7 eventů, 5 venue a 13 zdrojů. Všechna data zůstávají pending; neověřené adresy, dny a časy nejsou domýšleny.
-- **Další krok:** projít koncertní historii Novoduru/Armaviru/Telexu 1984–1995, identifikovat místa živých nahrávek České Budějovice a Praha 1989, dohledat další koncerty 1996–2005 a personální větev L.D. Totenkopf. Pokračovat do hloubky 10.
+- **Další krok:** projít koncertní historii Novoduru/Armaviru/Telexu 1984–1995, identifikovat místa živých nahrávek České Budějovice a Praha 1989, dohledat další koncerty 1996–2005 a personální větev L.D. Totenkopf. Pokračovat nejvýše do hloubky 2 hran od Telexu; dále již nerozvíjet třetí a další úroveň.
 - Produkční import neproveden.
