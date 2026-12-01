@@ -1358,3 +1358,10 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 
 - **11. 12. 2026 – Tradiční punkrock koncert v Huháči, Chomutov.** Vikendo uvádí kompletní line-up Do řady!, Legalizace a Station Beggars a adresu Huháč, 28. října 1068/13. Založen event event-do-rady-huhac-chomutov-2026-12-11 se stavem scheduled; přesný čas začátku není uveden. Doplněna ověřená adresa již existujícího venue Huháč a minimální profil Station Beggars.
 - Dvě rozporné nabídky na 12. 12. 2026 (Plzeň vs. Teplice) zůstávají pending bez eventu. Nebyla provedena domnělá deduplikace ani vybrána jedna varianta bez potvrzení pořadatele.
+
+
+### Kontrola konzistence větve Do řady! – 1. 12. 2026
+
+- Zkontrolováno 33 event záznamů v letech 2006–2026: všechny event klíče ukazují na správný soubor v _index.json, všechny band_key mají indexovaný profil, všechny source_key existují v source_do.json i indexu a všechny nenulové venue_key mají indexované místo.
+- V těchto eventech je 172 vazeb event–kapela. U oznámených, ale individuálně nepotvrzených vystoupení zůstává attendance_status scheduled; zrušená akce 28. 9. 2024 je cancelled; budoucí koncert 11. 12. 2026 je scheduled.
+- Větev má 171 zdrojových záznamů včetně otevřených stop a rozporných budoucích listingů. Produkční import nebyl proveden.
