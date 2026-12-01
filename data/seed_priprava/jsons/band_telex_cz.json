@@ -15,7 +15,7 @@
     "genre": "punk",
     "genre_id": null,
     "classification": "priority_cz_sk_punk",
-    "description": "Strakonická punková a hardcore punková kapela s kořeny v projektu Novodur (přibližně 1984). Během zákazů vystupovala také pod názvem Armavir; následně jako Telex. Po přestávkách se vrátila na pódia v letech 1996, 2002, 2012 a později.",
+    "description": "Strakonická punková a hardcore punková kapela navazující na historickou skupinu Novodur (samostatný profil: band-novodur-cz) přes přechodnou etapu Armavir. Telex se ustavil po zákazu předchozích názvů; po přestávkách se vrátil na pódia v letech 1996, 2002, 2012 a později.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -27,7 +27,6 @@
     "email": null,
     "logo_url": null,
     "aliases": [
-      "Novodur",
       "Armavir",
       "TELEX 2019"
     ],
@@ -40,7 +39,6 @@
     ],
     "event_ids": [
       "event-antifest-svojsice-2004-08-06-07",
-      "event-novodur-volenice-1986-03-15-cancelled",
       "event-telex-prague-competition-1989-10",
       "event-telex-novodur-katovice-1996-08-31",
       "event-telex-muerti-exnito-strakonice-2012-07-06",
@@ -275,11 +273,28 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-novodur-ujep-thesis",
+        "role": "academic_historical_study",
+        "supports": [
+          "description",
+          "aliases"
+        ]
+      },
+      {
+        "source_key": "source-novodur-oef-history",
+        "role": "historical_band_profile",
+        "supports": [
+          "description",
+          "aliases"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Chronologie názvů se rozchází: rozhovor Karla Boušy uvádí zákaz Novoduru v roce 1985 a dočasné přejmenování na Armavir; CzechMusic uvádí přejmenování na Telex v roce 1986; Punk.cz a OEF popisují návrat Armaviru v roce 1988 a vznik Telexu o několik měsíců později. Novodur a Armavir jsou historické názvy/etapy jedné kapely. Rok 1984 se vztahuje ke kořenovému projektu Novodur. Datace dema Řeznickej krám se liší (1987/1989). Event Antifest 2004 zůstává zachován."
+    "notes": "Chronologie názvů se rozchází: rozhovor Karla Boušy uvádí zákaz Novoduru v roce 1985 a dočasné přejmenování na Armavir; CzechMusic uvádí přejmenování na Telex v roce 1986; Punk.cz a OEF popisují návrat Armaviru v roce 1988 a vznik Telexu o několik měsíců později. Novodur a Armavir jsou historické názvy/etapy jedné kapely. Rok 1984 se vztahuje ke kořenovému projektu Novodur. Datace dema Řeznickej krám se liší (1987/1989). Event Antifest 2004 zůstává zachován.",
+    "predecessor_band_key": "band-novodur-cz"
   }
 ]
