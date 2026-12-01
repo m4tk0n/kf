@@ -1,0 +1,144 @@
+[
+  {
+    "type": "event",
+    "key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2025-07-26",
+    "name": "Festa De La Pohoda 2025",
+    "name_normalized": "festa de la pohoda 2025",
+    "event_type": "festival",
+    "date_from": "2025-07-26",
+    "date_to": "2025-07-26",
+    "year": 2025,
+    "time_start": null,
+    "time_end": null,
+    "city": "Vodňany",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Sokolská louka, Vodňany, Czechia",
+    "postal_code": null,
+    "description": "Hardcore/punkový festival na Sokolské louce. Program zahrnoval AM (PL), Dezinfekci, Entrapped, Fuck That Noise!, Lahar, Morous, My Own Voice (IT), Svině!, Turn Against (IT) a VoŠuKa.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "festival_program_and_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-festa-2025-fobiazine",
+        "role": "festival_program",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-festa-2025-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "event_status",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Fobiazine dokládá zveřejněný program a účast Dezinfekce; Darkzin eviduje akci v archivu. Přesný čas vystoupení nebyl nalezen."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+    "name": "EXTREME NORDIC MEETING! 2025 (vol. 4)",
+    "name_normalized": "extreme nordic meeting 2025 vol 4",
+    "event_type": "concert",
+    "date_from": "2025-07-05",
+    "date_to": "2025-07-05",
+    "year": 2025,
+    "time_start": "18:30",
+    "time_end": null,
+    "city": "Liberec",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Azyl Pivní bar, Liberec, Czechia",
+    "postal_code": null,
+    "description": "Hardcore/punkový večer. Program: Death in Your Yard, ForestxTrump, Dezinfekce, Six Score a Heliodor. Dveře 18:30; Dezinfekce měla plánovaný set 21:30–22:00.",
+    "website_url": "https://azyl-pivnibar.cz/",
+    "phone": null,
+    "email": null,
+    "price": "300 Kč",
+    "organizer": "Azyl – pivní bar",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": "21:30",
+        "time_start": "21:30",
+        "time_end": "22:00",
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "organizer_event_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-extreme-nordic-2025-zivyliberec",
+        "role": "organizer_event_program",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "time_start",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-extreme-nordic-2025-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "event_status",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Program pořadatele uvádí plánovaný set Dezinfekce 21:30–22:00. Darkzin akci uvádí v archivu. Přesné odehrání setu není samostatně doloženo."
+  }
+]
