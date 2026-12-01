@@ -1134,3 +1134,12 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Založeno místo Kulturní areál Kamenité včetně adresy a GPS. Vedle HNF vzniklo pět minimálních profilů kapel z line-upu; jejich historie a diskografie čekají na samostatné zpracování.
 - Aktuální katalog: 6 kapel, 3 akce, 1 místo, 0 turné, 30 zdrojů. Kontrola ověřila jedinečnost všech ID, všechny mapy indexu a všechny zdrojové vazby.
 - Další krok: pokračovat koncertní historií HNF 1985–1988, poté dalšími koncerty po návratu a rekurzí přes kompletní line-upy do hloubky 10 hran. Žádný produkční import.
+
+## Bon Pari – rozšíření přes Znouzectnost (2026-12-01)
+
+- ČT Bigbít potvrzuje historický vliv Bon Pari na vznik plzeňské Znouzectnosti; tato inspirační vazba je odlišena od koncertního/personálního vztahu.
+- Založen profil `band-znouzectnost-cz` jako nové prioritní CZ punkové kapely. Její koncertní síť má vlastní hloubku až 10 hran.
+- Z archivu Plzeňská hudba nalezen společný koncert Bon Pari + Znouzectnost dne 26. 12. 2014 v Divadle pod lampou v Plzni, začátek 20:30. Založen event `event-bon-pari-znc-divadlo-pod-lampou-2014-12-26`; bez nezávislého potvrzení odehrání zůstává event_status unknown a obě účasti announced.
+- Založeno venue `venue-divadlo-pod-lampou-plzen`, adresa Havířská 11, Plzeň; oficiální web dokládá adresu a vznik klubu v roce 1990.
+- Beat Salon 1983: dohledán rozhovor s Karlem Šůchou, který potvrzuje druhé místo Společenství Bédy Foltýna za Mopedem. Přesné datum a fyzické místo soutěže zůstávají nedoloženy; event nebyl založen.
+- Další krok: samostatný průchod Znouzectnosti a dohledání primárního archivu Beat Salonu, poté návrat k dalším koncertním stopám Bon Pari.
