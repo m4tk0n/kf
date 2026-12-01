@@ -107,7 +107,7 @@ Adresář obsahuje dvě vrstvy indexace, které se vzájemně doplňují:
 - **Akce:** nové záznamy ukládej do `jsons/event/`; ID přiděl z `_counters.json`, záznam přidej do odpovídajícího `_index_event_YYYY.json` podle roku a do mapy `events` v `_index.json`.
 - **Místa:** nové profily ukládej do `jsons/venue/`; ID přiděl z `_counters.json`, aktualizuj `_index_venue.json` a mapu `venues` v `_index.json`.
 - **Zdroje:** ukládej jako samostatné soubory `source_*.json` v kořeni `jsons/`; jejich stabilní klíče a cesty eviduj v mapě `sources` v `_index.json`.
-- **Turné:** eviduj v mapě `tours` v `_index.json` a používej číselnou řadu `tour` v `_counters.json`, pokud záznam odpovídá aktuálnímu schématu turné.
+- **Turné:** každý profil ukládej samostatně do `jsons/tour/tour_<slug>_<id>.json`; přiděl číselné ID z `_counters.json` a cestu se stabilním klíčem eviduj v mapě `tours` v `_index.json`. Strukturu zastávek upravuje `docs/tour.md`.
 - Starší kořenové soubory kapel, akcí a míst nemaž ani automaticky nepřesouvej. Zachovej jejich klíče a cesty v `_index.json`, dokud nebude provedena samostatná migrace.
 
 ### 4.4 Velikost souborů a indexy
@@ -123,11 +123,11 @@ Adresář obsahuje dvě vrstvy indexace, které se vzájemně doplňují:
 
 ### 4.5 Formát záznamů a vazby
 
-- Každý objekt kapely, akce a místa používá stabilní číselné `id`; turné používá vlastní stabilní identifikátor podle aktuálního schématu.
+- Každý objekt kapely, akce, místa i turné používá stabilní číselné `id` přidělené z příslušného čítače.
 - Kapela obsahuje profilové údaje, členy, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Diskografie se neukládá do samostatných souborů.
 - Event obsahuje datum nebo rozsah, město, zemi, stav, venue ID, účinkující, časy vystoupení a zdroje, pokud jsou doložené.
 - Venue obsahuje název, město, stát, adresu, GPS, kontakty a zdroje; neověřené hodnoty zůstávají `null`.
-- Tour obsahuje stabilní `tour_id`, společný `name`, nepovinné `url` a pole `stops` se stabilními `key` eventů. Všechna turné jsou v jediném `tour.json`.
+- Tour je samostatný profil v `jsons/tour/tour_<slug>_<id>.json`. Pole `stops[]` obsahuje objekty pouze s `event_id`; datum, název, místo a účinkující se načítají z profilu eventu. Podrobná pravidla a ukázka jsou v `docs/tour.md`.
 - Každá položka `sources[]` obsahuje konkrétní `url` a `note`, která vysvětluje, co zdroj dokládá. Důkazní vazba se eviduje u entity, kterou zdroj podporuje.
 - Zpětné vazby (například event IDs u kapely) se udržují konzistentní s primárními vazbami. Po každé dávce se ověří obě strany vztahu.
 - Jeden zdroj může dokládat více záznamů; jeho URL a poznámku lze uvést v `sources[]` u každé relevantní entity.
