@@ -1,3 +1,6 @@
+// Aktivní název souboru: tour.json
+// Existuje právě jeden společný soubor pro všechna turné; nikdy jej neděl ani nevytvářej tour_<slug>.json.
+// Obsahuje JSON pole turné; každé tour_id se v index.json mapuje na tour.json.
 [
   {
     "tour_id": "tour-example-2026",
