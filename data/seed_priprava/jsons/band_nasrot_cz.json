@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-antifest-svojsice-2004-08-06-07"
+      "event-antifest-svojsice-2004-08-06-07",
+      "event-punkeden-zofin-1989-10-06"
     ],
     "sources": [
       {
@@ -43,6 +44,34 @@
       {
         "source_key": "source-antifest-2004-musicphoto",
         "role": "festival_photo_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nasrot-history",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nm-study",
+        "role": "historical_festival_lineup",
         "supports": [
           "event_ids"
         ]
