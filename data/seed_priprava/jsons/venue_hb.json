@@ -1,0 +1,44 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-hrob-praha",
+    "name": "Hrob",
+    "name_normalized": "hrob",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Pražský klub Hrob, uváděný jako místo koncertu Totálního nasazení, Do řady! a Peshaty dne 11. 6. 1999.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "medium",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "band_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-totalni-nasazeni-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Koncertní archiv Totálního nasazení uvádí pouze Hrob a Prahu. Jiné dobové zdroje používají označení klub Hrob nebo RC Hrob, ale přesná adresa není doložena."
+  }
+]
