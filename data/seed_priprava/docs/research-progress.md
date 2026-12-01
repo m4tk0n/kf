@@ -1059,3 +1059,15 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Hloubka 3 doložena přes společný koncert Družba a přes program Rockfestu ’88; další větev přes Masomlejn je personální, nikoli samostatný event.
 - Otevřeno: Družba datum/adresa, krajské kolo Rockfestu Ostrava 1987, koncertní data 1985–1989.
 - Po dávce: **299 kapel, 161 akcí, 124 míst, 383 zdrojů**. Produkční import zakázán.
+
+
+## IQ:60 – koncertní síť a návrat (2026-12-01)
+
+- Opraven profil IQ:60 podle ČT Bigbít a přímého rozhovoru se Semišem. Kapela vznikla na přelomu 1981/82, první sestava skončila v roce 1984, obnovená sestava působila v letech 1987–1988 a další návrat inicioval Zrzek v roce 2015.
+- Historické koncertní body: Létorocky v Žilině (prosinec 1982; s Krach a Třírychlostním Pepíčkem), Valná hromada v Praze (únor 1983; IQ:60 spontánně zahráli několik skladeb, další den na jiném místě nebyli vpuštěni), koncertní sezóna 1983 (Praha-Strašnice, Ostrava-Radvanice, Hnojník, Třanovice) a obnovená sestava 1987–1988 (Havířov, Třanovice, Ostrava, Janovice u Frýdku-Místku). Všechny nedatované uzly mají otevřené ověřovací úkoly.
+- Voknoviny 1988 přinášejí dobovou reportáž z přehlídky v Třanovicích na začátku října v místním kulturním domě; vystoupili Radegast, PBK & Blues, IQ:60 a Brachyblast. Rok konání není uveden, proto nebyl odhadnut.
+- Přidán event 18.9.2021 v Rock Hill music clubu: Inseminační stanice, IQ:60 a Mletý Standard. Archiv Bandzone jej uvádí jako proběhlý koncert, ale bez samostatného post-event dokladu zůstává event_status unknown.
+- Přidán koncert IQ:60 – 44 let (3.10.2026, Rock Hill music club, Ostrava) s Mletým Standardem a The Thinners; Bandzone a Bandsintown potvrzují datum a program.
+- Přidán Punkdistrofest Vol. II (10.10.2026, Modrá Vopice, Praha), kompletní program 11 kapel. Video IQ:60 z 24.11.2026 potvrzuje jejich vystoupení; ostatní účasti zůstávají announced.
+- Nové profily: Mletý Standard, The Thinners (PL), Posilový autobus, Rumble Ansamble a Zvýšený riziko. Všechny nové entity pending.
+- Po dávce: **304 kapel, 164 akcí, 124 míst, 396 zdrojů**. Produkční import neproveden.
