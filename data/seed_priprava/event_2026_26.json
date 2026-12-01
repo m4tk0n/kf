@@ -7528,5 +7528,1497 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-hradecky-majales-2026-04-25",
+    "name": "Hradecký Majáles 2026 (vol. 18)",
+    "name_normalized": "hradeckymajales2026vol18",
+    "event_type": "festival",
+    "date_from": "2026-04-25",
+    "date_to": "2026-04-25",
+    "time_start": null,
+    "time_end": null,
+    "city": "Hradec Králové",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "description": "18. ročník; line-up obsahuje 18 jmen uvedených v katalogu Darkzin a oficiálním přehledu Majálesů. Konkrétní venue není v detailu Darkzin doložena; setlist.fm uvádí Pivovarskou Flošnu, ale bez nezávislého potvrzení není venue propojena.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-calin",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ben-cristovao",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-sara-rikas",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-stein27",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-mikolas",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ptk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ca-hanova-bulhar",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-grey256",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-similivlife",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kojo",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-g1nter",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kontrafakt",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-chinaski",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-david-koller",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-jiri-korn",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-martina-partlova",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-04-25",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-04-25",
+        "time_play": "21:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-hradecky-majales-darkzin",
+          "source-horkyze-2026-prazsky-majales-darkzin",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-hradecky-majales-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-majales-2026-official-artist-rider",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_program",
+    "notes": "Akce je v minulosti, ale samostatný post-event doklad skutečného odehrání nebyl v této fázi ověřen; účasti zůstávají announced. 18. ročník; line-up obsahuje 18 jmen uvedených v katalogu Darkzin a oficiálním přehledu Majálesů. Konkrétní venue není v detailu Darkzin doložena; setlist.fm uvádí Pivovarskou Flošnu, ale bez nezávislého potvrzení není venue propojena.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-prazsky-majales-2026-05-01",
+    "name": "Pražský Majáles 2026 (vol. 20)",
+    "name_normalized": "prazskymajales2026vol20",
+    "event_type": "festival",
+    "date_from": "2026-05-01",
+    "date_to": "2026-05-01",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "venue_key": "venue-letiste-letnany-praha",
+    "venue": "Letiště Letňany",
+    "address": "Hůlkova 35, Praha, Czechia",
+    "description": "Oficiální přehled Majálesů a Darkzin potvrzují Horkýže Slíže a další účinkující; seznam je shodný s dalšími majálesovými zastávkami.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-calin",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ben-cristovao",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-sara-rikas",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-stein27",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-mikolas",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ptk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ca-hanova-bulhar",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-grey256",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-similivlife",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kojo",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-g1nter",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kontrafakt",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-chinaski",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-david-koller",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-jiri-korn",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-martina-partlova",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-05-01",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-prazsky-majales-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-prazsky-majales-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-majales-2026-official-artist-rider",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_program",
+    "notes": "Akce je v minulosti, ale samostatný post-event doklad skutečného odehrání nebyl v této fázi ověřen; účasti zůstávají announced. Oficiální přehled Majálesů a Darkzin potvrzují Horkýže Slíže a další účinkující; seznam je shodný s dalšími majálesovými zastávkami.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-brnensky-majales-2026-05-08",
+    "name": "Brněnský Majáles 2026 (vol. 21)",
+    "name_normalized": "brnenskymajales2026vol21",
+    "event_type": "festival",
+    "date_from": "2026-05-08",
+    "date_to": "2026-05-08",
+    "time_start": "13:00:00",
+    "time_end": null,
+    "city": "Brno",
+    "venue_key": "venue-bvv-brno",
+    "venue": "BVV – Brněnské výstaviště",
+    "address": "Výstaviště 405/1, 603 00 Brno, Czechia",
+    "description": "BVV zveřejnilo harmonogram tří scén; Horkýže Slíže jsou na hlavní stage ve 23:05. Ostatní stage jsou v programu také, ale kompletní rozpis všech umělců zůstává podle oficiálního rideru Majálesů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-calin",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-ben-cristovao",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-sara-rikas",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-stein27",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-mikolas",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-ptk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-ca-hanova-bulhar",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-grey256",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-similivlife",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-kojo",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-g1nter",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-kontrafakt",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-chinaski",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-david-koller",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-jiri-korn",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-martina-partlova",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-05-08",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-05-08",
+        "time_play": "23:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-brnensky-majales-darkzin",
+          "source-brnensky-majales-2026-bvv"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-brnensky-majales-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-brnensky-majales-2026-bvv",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_program",
+    "notes": "Akce je v minulosti, ale samostatný post-event doklad skutečného odehrání nebyl v této fázi ověřen; účasti zůstávají announced. BVV zveřejnilo harmonogram tří scén; Horkýže Slíže jsou na hlavní stage ve 23:05. Ostatní stage jsou v programu také, ale kompletní rozpis všech umělců zůstává podle oficiálního rideru Majálesů.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-ostravsky-majales-2026-05-16",
+    "name": "Ostravský Majáles 2026 (vol. 4)",
+    "name_normalized": "ostravskymajales2026vol4",
+    "event_type": "festival",
+    "date_from": "2026-05-16",
+    "date_to": "2026-05-16",
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrava",
+    "venue_key": "venue-dolni-oblast-vitkovice-ostrava",
+    "venue": "Dolní oblast Vítkovice",
+    "address": "Ruská 2993, Ostrava, Czechia",
+    "description": "Hlavní den festivalu v Dolní oblasti Vítkovice. Oficiální seznam Majálesů a Darkzin uvádějí stejnou sestavu 18 interpretů.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-calin",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ben-cristovao",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-sara-rikas",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-stein27",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-mikolas",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ptk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-ca-hanova-bulhar",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-grey256",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-similivlife",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kojo",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-g1nter",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kontrafakt",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-chinaski",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-david-koller",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-jiri-korn",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-martina-partlova",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-majales-2026-official-artist-rider",
+          "source-horkyze-2026-ostravsky-majales-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-ostravsky-majales-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-majales-2026-official-artist-rider",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_program",
+    "notes": "Akce je v minulosti, ale samostatný post-event doklad skutečného odehrání nebyl v této fázi ověřen; účasti zůstávají announced. Hlavní den festivalu v Dolní oblasti Vítkovice. Oficiální seznam Majálesů a Darkzin uvádějí stejnou sestavu 18 interpretů.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-lazo-plazo-fest-2026-06-12-otrokovice",
+    "name": "Lážo Plážo Fest 2026 (vol. 7)",
+    "name_normalized": "lazoplazofest2026vol7",
+    "event_type": "festival",
+    "date_from": "2026-06-12",
+    "date_to": "2026-06-13",
+    "time_start": "15:00:00",
+    "time_end": null,
+    "city": "Otrokovice",
+    "venue_key": "venue-sterkac-otrokovice",
+    "venue": "Štěrkáč Otrokovice",
+    "address": "tř. Tomáše Bati 1834, 765 02 Otrokovice, Czechia",
+    "description": "Dvanáct hudebních účinkujících. Páteční program: IAM OSKAR, Desmod, Vypsaná fiXa, Chinaski a Horkýže Slíže; sobotní: Malalata, Wohnout, Adam Ďurica, Heľenine Oči, Divokej Bill, Mirai a Trautenberk. Časy podle harmonogramu zveřejněného v IN ZLIN.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-iam-oskar",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-12",
+        "time_play": "16:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-desmod",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-12",
+        "time_play": "17:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-12",
+        "time_play": "19:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-chinaski",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-12",
+        "time_play": "20:55:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-12",
+        "time_play": "22:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-wohnout",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-13",
+        "time_play": "14:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-adam-durica",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-13",
+        "time_play": "16:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-helenine-oci",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-13",
+        "time_play": "17:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-divokej-bill",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-06-13",
+        "time_play": "19:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-mirai",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-06-13",
+        "time_play": "21:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-trautenberk",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-06-13",
+        "time_play": "22:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      },
+      {
+        "band_key": "band-malalata",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-06-13",
+        "time_play": "13:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-lazo-plazo-darkzin",
+          "source-lazo-plazo-2026-schedule"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-lazo-plazo-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-lazo-plazo-2026-schedule",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_program",
+    "notes": "Akce je v minulosti, ale samostatný post-event doklad skutečného odehrání nebyl v této fázi ověřen; účasti zůstávají announced. Dvanáct hudebních účinkujících. Páteční program: IAM OSKAR, Desmod, Vypsaná fiXa, Chinaski a Horkýže Slíže; sobotní: Malalata, Wohnout, Adam Ďurica, Heľenine Oči, Divokej Bill, Mirai a Trautenberk. Časy podle harmonogramu zveřejněného v IN ZLIN.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-ogar-fest-2026-09-19-kuncice-pod-ondrejnikem",
+    "name": "Ogar Fest 2026 (vol. 3)",
+    "name_normalized": "ogarfest2026vol3",
+    "event_type": "festival",
+    "date_from": "2026-09-19",
+    "date_to": "2026-09-19",
+    "time_start": "13:00:00",
+    "time_end": "23:00:00",
+    "city": "Kunčice pod Ondřejníkem",
+    "venue_key": "venue-tj-sokol-kuncice-pod-ondrejnikem",
+    "venue": "Fotbalové hřiště TJ Sokol Kunčice pod Ondřejníkem",
+    "address": "Kunčice pod Ondřejníkem 759, 739 13 Kunčice pod Ondřejníkem, Czechia",
+    "description": "Oficiální program uvádí pět vystoupení hlavní stage; Česká televize potvrzuje datum a místo festivalu.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-mixle-v-piksle",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-19",
+        "time_play": "14:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-ogar-fest-2026-official-program",
+          "source-ogar-fest-2026-ct"
+        ]
+      },
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-19",
+        "time_play": "16:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-ogar-fest-2026-official-program",
+          "source-ogar-fest-2026-ct"
+        ]
+      },
+      {
+        "band_key": "band-vypsana-fixa",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-19",
+        "time_play": "18:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-ogar-fest-2026-official-program",
+          "source-ogar-fest-2026-ct"
+        ]
+      },
+      {
+        "band_key": "band-visaci-zamek",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-19",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-ogar-fest-2026-official-program",
+          "source-ogar-fest-2026-ct"
+        ]
+      },
+      {
+        "band_key": "band-fredy-krasty",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-09-19",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-ogar-fest-2026-official-program",
+          "source-ogar-fest-2026-ct"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-ogar-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-ogar-fest-2026-official-program",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-ogar-fest-2026-ct",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_program",
+    "notes": "Akce je v minulosti, ale samostatný post-event doklad skutečného odehrání nebyl v této fázi ověřen; účasti zůstávají announced. Oficiální program uvádí pět vystoupení hlavní stage; Česká televize potvrzuje datum a místo festivalu.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
