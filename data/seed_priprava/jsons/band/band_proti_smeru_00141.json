@@ -10,27 +10,64 @@
   ],
   "urls": [
     {
-      "type": "bandzone",
-      "url": "https://bandzone.cz/protismeru"
+      "type": "website",
+      "url": "https://www.protismeru.wtf/"
     },
     {
-      "type": "official",
-      "url": "https://www.protismeru.wtf/"
+      "type": "bandzone",
+      "url": "https://bandzone.cz/protismeru"
     }
   ],
   "description": {
     "period": "2001–",
-    "text": "Punk-rocková kapela z Opavy, založená v roce 2001."
+    "text": "Punkrocková kapela z Opavy, založená v roce 2001. První sestavu tvořili Mahoni (bicí), Ivoš (kytara) a Bárt (zpěv); první koncert odehrála v lednu 2002 se Zeměžlučí v opavském Jamu. Debutové CD Skins Punks & Rebels nahrála v roce 2003. V roce 2005 vydala sedm nových skladeb jako split CD s Degradací, v roce 2007 album V každém z nás a v roce 2010 album Na cestách. V roce 2025 vydala LP Clockwork Generace 2000. Současnou sestavu podle oficiálního webu tvoří Béďa (kytara, zpěv), Petras (baskytara), Bárt (hlavní zpěv), Standa (bicí, zpěv) a Ivo (kytara, zpěv)."
   },
-  "discography": [],
-  "sources": [
+  "discography": [
     {
-      "url": "https://bandzone.cz/protismeru",
-      "note": "Profil kapely potvrzuje město Opava, žánr punk-rock a vznik v roce 2001."
+      "year": 2003,
+      "title": "Skins Punks & Rebels",
+      "format": "ALBUM",
+      "reissue": false
     },
     {
-      "url": "https://www.protismeru.wtf/",
-      "note": "Oficiální web kapely."
+      "year": 2005,
+      "title": "Split CD Proti Směru / Degradace",
+      "format": "SPLIT",
+      "reissue": false
+    },
+    {
+      "year": 2007,
+      "title": "V každém z nás",
+      "format": "ALBUM",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "Na cestách",
+      "format": "ALBUM",
+      "reissue": false
+    },
+    {
+      "year": 2025,
+      "title": "Clockwork Generace 2000",
+      "format": "LP",
+      "reissue": false
     }
-  ]
+  ],
+  "sources": [
+    {
+      "url": "https://www.protismeru.wtf/",
+      "note": "Oficiální web: současná sestava, koncerty, logo, merch a LP Clockwork Generace 2000 (2025); veřejný e-mail a telefon."
+    },
+    {
+      "url": "https://csmusic.cz/skup-992-proti-smeru",
+      "note": "Historie kapely: vznik v Opavě 2001, první koncert 2002, alba Skins Punks & Rebels (2003), split s Degradací (2005), V každém z nás (2007) a Na cestách (2010)."
+    },
+    {
+      "url": "https://bandzone.cz/protismeru",
+      "note": "Profil kapely a další koncertní informace."
+    }
+  ],
+  "email": "protismeru@seznam.cz",
+  "phone": "+420732876145"
 }
