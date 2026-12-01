@@ -406,3 +406,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Cesta do hloubky 3: Bon Pari → E!E (historický vliv) → koncertní premiéra E!E → Hospoda U Podařilů.
 - Otevřeno: ověřit přesný termín premiéry E!E; pokračovat v koncertním archivu Bon Pari 1983–1986, zejména dvojkoncertech Na Chmelnici a v Gongu.
 - Aktuální počty: **294 kapel, 160 akcí, 124 míst, 376 zdrojů**. Všechny nové a doplněné záznamy zůstávají pending. Produkční import zakázán.
+
+
+## Radegast – havířovská hardcore-punková síť (2026-12-01)
+
+- Doplněn existující profil **Radegast**: Havířov, 1981–1993, hardcore punk, základní sestavy a personální vazby. Hlavním pramenem je ČT Bigbít; sestavu a diskografii doplňuje CzechMusic.
+- Založeny profily **Klec, IQ:60, Krach, Brachyblast a Hlavy 2000**. Jde o kapely přímo propojené členy nebo společnými koncerty; neúplné údaje zůstávají null.
+- Přidán historický event společného koncertu **Klec – Radegast – IQ:60 – Brachyblast** v ostravské restauraci Družba. ČT Bigbít potvrzuje účinkující i pořadatele (Klec), ale datum a přesná adresa nejsou známy. Venue proto nebylo založeno.
+- U již existujícího eventu **Rockfest ’88 – Tvrdé jádro (1. 4. 1988, Palác kultury – Malý sál)** změněna účast Radegastu z announced na confirmed podle ČT Bigbít, která potvrzuje skutečné vystoupení a jeho pořadí jako první kapely.
+- Další doložená personální větev: Jiří Prokš a Dana Kalous z Radegastu přešli v roce 1986 do Masomlejnu. Jiří Pavlica (ex-Klec) nastoupil do Radegastu na podzim 1988.
+- Otevřeno: datum a přesná restaurace Družba; ostravské krajské kolo Rockfestu v prosinci 1987; konkrétní data koncertů 1985–1989.
+- Aktuální počty: **299 kapel, 161 akcí, 124 míst, 382 zdrojů**. Všechny entity pending. Produkční import zakázán.
