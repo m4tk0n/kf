@@ -6,7 +6,16 @@
 >
 > **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
 >
-> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily tří prioritních kapel a jejich zdroje, `_index.json` a `_status.json`. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
+> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Po dávce Bon Pari 1984 je v indexu 6 kapel, 3 akce, 2 místa a 19 zdrojů. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
+
+## Bon Pari – doložené koncerty v Praze 1984 (1. 12. 2026)
+
+- 23. 3. 1984, 19:30 – Bon Pari, Junior klub Na Chmelnici. Archivní program; odehrání zatím nepotvrzeno.
+- 8. 4. 1984 – Garáž + Bon Pari + A 64, Junior klub Na Chmelnici. Program uvádí dvě uvedení (15:00 a 19:00); archiv A 64 potvrzuje první koncert A 64 a úspěšné odehrání.
+- 23. 10. 1984 – Bon Pari, Gong. Dobový INFOCH uvádí datum a místo u živého záznamu „Live / Nic moc“; event zůstává kandidátem, protože není znám úplný program.
+- Historická místa: Junior klub Na Chmelnici, Koněvova 219 (adresa platná 12/1980–12/1995); Obvodní kulturní dům Gong, Sokolovská 969/191.
+- Přidány profily A 64 a Garáž. Garáž zůstává unclassified, protože zatím máme pouze důkaz účasti v programu.
+- Další krok: přesný termín/místo finále Beat Salonu 1983, další pražské koncerty 1983–1986, identifikace živých nahrávek 1985/1986 a Bohuslavice 2001.
 
 ## První výzkumný průchod – Bon Pari
 
