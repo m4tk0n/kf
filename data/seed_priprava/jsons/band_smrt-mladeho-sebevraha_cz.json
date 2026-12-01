@@ -1,0 +1,74 @@
+[
+  {
+    "type": "band",
+    "key": "band-smrt-mladeho-sebevraha-cz",
+    "name": "Smrt mladého sebevraha",
+    "name_normalized": "smrt mladeho sebevraha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Valašské Meziříčí",
+    "city_id": null,
+    "genres": [
+      "hardcore punk",
+      "post-punk"
+    ],
+    "genre": "hardcore punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Punková kapela z Valašského Meziříčí založená v květnu 1987 Petrem Fialou a Jindřichem Spilkou. První sestavu tvořili Jindřich Spilka (zpěv), Roman „Čert“ Morocz (kytara), Jiří Fiala (baskytara) a Jiří Čierňava (bicí). První zkoušku absolvovala 6. června 1987 a první koncert odehrála 27. června 1987 na Antirockfestu v Oskavě. Hudebně kombinovala dravý hardcore s temnějšími postpunkovými prvky. Dochovaná nahrávka Veselý hřbitov je spojena s historií skupiny.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "SMS"
+    ],
+    "formed": 1987,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-antirockfest-oskava-libina-1987-06-27"
+    ],
+    "sources": [
+      {
+        "source_key": "source-smrt-mladeho-sebevraha-punkcz",
+        "role": "band_profile_and_concert_history",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "members",
+          "genre",
+          "description",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-happyend-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "formed",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-valmez-ct-article",
+        "role": "historical_scene_article",
+        "supports": [
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Punk.cz uvádí první koncert přesně 27. 6. 1987 na Antirockfestu v Oskavě. ČT potvrzuje založení Petra Fialy a Jindřicha Spilky po jejich seznámení v psychiatrické klinice; diskografie a přesná data nahrávky Veselý hřbitov vyžadují další ověření."
+  }
+]
