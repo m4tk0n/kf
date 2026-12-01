@@ -192,3 +192,10 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Zámecký park má ověřenou adresu a GPS z oficiálního webu zámku; přesné pódium v parku není doloženo.
 - Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced a stav eventu unknown.
 - Další krok: pokračovat zbývajícími akcemi archivu Vision Days a novými prioritními kapelami. Produkční import zakázán.
+
+
+## Další event – Totáči & Vision Days na Melodce (1. 12. 2026)
+
+- Přidán open-air koncert 30. 7. 2026 na venkovní scéně Melodky na Střeláku; propojeny Totální nasazení a Vision Days, včetně časů setů.
+- Aktuální adresa je ověřena oficiálním webem klubu; starší adresa z Darkzinu nebyla převzata.
+- Skutečné odehrání zůstává neověřené. Produkční import zakázán.
