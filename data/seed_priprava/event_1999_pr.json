@@ -1,0 +1,59 @@
+[
+  {
+    "type": "event",
+    "key": "event-soukromey-pozemek-first-concert-1999-04-15",
+    "name": "První koncert Soukromey pozemek",
+    "name_normalized": "prvnikoncertsoukromeypozemek",
+    "event_type": "concert",
+    "date_from": "1999-04-15",
+    "date_to": "1999-04-15",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": null,
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Punk.cz uvádí první koncert kapely na 15. 4. 1999. Místo konání ani město zdroj neuvádí.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-soukromey-pozemek",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1999-04-15",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-punkcz-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.88,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-soukromey-punkcz-profile",
+        "role": "band_profile",
+        "supports": [
+          "date_from",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "historical_band_profile",
+    "checked_at": "2026-12-01",
+    "notes": "Město a fyzické místo zůstávají prázdné; nejsou odvozovány pouze z domovského města kapely."
+  }
+]
