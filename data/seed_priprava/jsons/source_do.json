@@ -1643,5 +1643,34 @@
         "evidence": "Recenze člena Houby popisuje odehraný koncert."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-libochovice-fest-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=247",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Fest for Rock Pigs 2003, Libochovice (9. 8. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí účinkujících na Fest for Rock Pigs 2003 v Libochovicích: Brajgl, Yellow Leaf, No Sympathy, Houba, Härnleita, Chalcosma Caucasus, Sex Deviants, Podivná formace, Mongrel, Ratwaster a Kokote Minute. Houba hrála jako čtvrtá přibližně v 16:00. Model 77 nedorazili.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-fest-for-rock-pigs-libochovice-2003-08-09",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí účinkující v pořadí, čas Houby a kapelu, která nedorazila."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Člen kapely popisuje odehraný festival."
+      }
+    ]
   }
 ]
