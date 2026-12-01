@@ -3960,8 +3960,8 @@
     "genre": "hardcore punk",
     "genre_id": null,
     "description": null,
-    "website": "https://www.mdc-punk.com/",
-    "website_domain": "mdc-punk.com",
+    "website": "https://www.mdcpunkofficial.com/",
+    "website_domain": "mdcpunkofficial.com",
     "website_verification_status": "verified",
     "website_verified_at": "2026-12-01",
     "facebook_url": null,
@@ -3993,6 +3993,14 @@
         "supports": [
           "name",
           "country",
+          "genre",
+          "formed"
+        ]
+      },
+      {
+        "key": "source-mdc-2026-collosseum",
+        "role": "official_event_listing",
+        "supports": [
           "genre",
           "formed"
         ]
@@ -4237,9 +4245,9 @@
     "city": "Ostrava",
     "city_id": null,
     "genres": [
-      "crust metal"
+      "crust punk"
     ],
-    "genre": "crust metal",
+    "genre": "crust punk",
     "genre_id": null,
     "description": null,
     "website": "https://www.malignanttumour.com/",
