@@ -1,0 +1,58 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-klub-zalak-ostrava",
+    "name": "Klub Žalák",
+    "name_normalized": "klubzalak",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": "Přemyslovců 38/503, 709 00 Ostrava, Czechia",
+    "postal_code": "70900",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický ostravský rockový klub v sále hostince Žalák v Mariánských Horách; rockové koncerty se zde konaly od roku 1986. HNF zde odehráli poslední koncert 11. 12. 1988.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": 1986,
+    "closed_year": null,
+    "confidence": 0.93,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hnf-zalak-patriot-report",
+        "role": "historical_venue_history",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "opened_year",
+          "event_history"
+        ]
+      },
+      {
+        "key": "source-hnf-zalak-address",
+        "role": "venue_address",
+        "supports": [
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "historical_venue_report_and_address_listing",
+    "notes": "Jde o konkrétní sál hostince Žalák, nikoli obecně o dnešní podnik se stejným názvem. Historické období rockového klubu doloženo od roku 1986; datum ukončení provozu klubu není doloženo."
+  }
+]
