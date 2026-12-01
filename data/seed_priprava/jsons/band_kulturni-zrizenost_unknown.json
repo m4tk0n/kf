@@ -6,16 +6,19 @@
     "name_normalized": "kulturni zrizenost",
     "country": "Czechia",
     "country_code": "CZ",
-    "city": null,
+    "city": "Třemošnice",
     "city_id": null,
-    "genres": [],
+    "genres": [
+      "punk-rock'n'roll",
+      "grunge-punk"
+    ],
     "genre": null,
     "genre_id": null,
     "classification": "unclassified",
-    "description": "Kapela doložená v line-upu koncertu Houby v Poličce 14. 4. 2007.",
-    "website_url": null,
+    "description": "Česká punk-rock'n'rollová kapela z Třemošnice. Založena v roce 2001, aktivně koncertuje od roku 2003; v raném období hrála pohoda-punk, později se její styl posouval ke grunge-punku. V roce 2007 hrála s Houbou v Poličce.",
+    "website_url": "https://www.zrizenost.cz/",
     "facebook_url": null,
-    "bandzone_url": null,
+    "bandzone_url": "https://bandzone.cz/kulturnizrizenost",
     "instagram_url": null,
     "youtube_url": null,
     "bandcamp_url": null,
@@ -24,7 +27,7 @@
     "email": null,
     "logo_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 2001,
     "members": [],
     "discography": [],
     "event_ids": [
@@ -39,11 +42,23 @@
           "event_ids",
           "description"
         ]
+      },
+      {
+        "source_key": "source-kulturni-zrizenost-bandzone",
+        "role": "official_band_profile",
+        "supports": [
+          "city",
+          "description",
+          "formed",
+          "genres",
+          "website_url",
+          "bandzone_url"
+        ]
       }
     ],
     "confidence": "high",
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Samostatný profil založen pouze na výslovné zmínce v dobovém reportu Houby; další biografické údaje nejsou ověřeny."
+    "notes": "Bandzone uvádí založení v roce 2001 a aktivní působení od 2003; biografie popisuje změnu stylu v letech 2006–2007."
   }
 ]
