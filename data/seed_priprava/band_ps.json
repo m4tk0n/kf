@@ -31,7 +31,11 @@
     "youtube_url": null,
     "bandcamp_url": null,
     "spotify_url": null,
-    "aliases": [],
+    "aliases": [
+      "PVO",
+      "P.V.O.",
+      "Psí vojáci osobně"
+    ],
     "formed": null,
     "members": [],
     "classification": "unclassified",
@@ -45,8 +49,16 @@
         "supports": [
           "event_participation"
         ]
+      },
+      {
+        "key": "source-hnf-certovo-kolo-zp-report",
+        "role": "contemporary_fanzine_event_report",
+        "supports": [
+          "event_participation",
+          "alias"
+        ]
       }
     ],
-    "notes": "Zatím doloženo dobovou recenzí Rock Bilance ’88; původ, žánr a samostatná identita vyžadují další ověření."
+    "notes": "Zatím doloženo dobovou recenzí Rock Bilance ’88; původ, žánr a samostatná identita vyžadují další ověření. Na Čertově kole 26.10.1987 vystupovali pod oficiálním krycím označením P.V.O. (Psí vojáci osobně); nejde o samostatnou kapelu."
   }
 ]
