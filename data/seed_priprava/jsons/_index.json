@@ -754,7 +754,7 @@
     },
     "band-tass-unknown": {
       "type": "band",
-      "file": "band_prawda_lineups_unknown.json"
+      "file": "band_tass-unknown.json"
     },
     "band-zly-batole-unknown": {
       "type": "band",
@@ -1487,6 +1487,18 @@
     "band-storm-cz": {
       "type": "band",
       "file": "band_storm-cz.json"
+    },
+    "band-vhs-unknown": {
+      "type": "band",
+      "file": "band_vhs-unknown.json"
+    },
+    "band-vpr-unknown": {
+      "type": "band",
+      "file": "band_vpr-unknown.json"
+    },
+    "band-mardi-unknown": {
+      "type": "band",
+      "file": "band_mardi-unknown.json"
     }
   },
   "events": {
@@ -4165,6 +4177,14 @@
     "event-houba-storm-zpraku-rockcafe-praha-2006-02-10": {
       "type": "event",
       "file": "event_2006_ho.json"
+    },
+    "event-houba-vhs-vysoke-napeti-tass-nova-paka-2006-04-08": {
+      "type": "event",
+      "file": "event_2006_ho.json"
+    },
+    "event-houba-mardi-volant-nvu-vpr-pardubice-2006-04-15": {
+      "type": "event",
+      "file": "event_2006_ho.json"
     }
   },
   "venues": {
@@ -5557,6 +5577,14 @@
       "file": "source_do.json"
     },
     "source-houba-review-rockcafe-2006": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-nova-paka-2006": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-pardubice-2006": {
       "type": "source",
       "file": "source_do.json"
     }
