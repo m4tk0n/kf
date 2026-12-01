@@ -274,12 +274,20 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-do-rady-zputnik-bozak-teplice-2018-09-21"
+      "event-do-rady-zputnik-bozak-teplice-2018-09-21",
+      "event-rozpor-tattooed-bois-litvinov-2025-02-15"
     ],
     "sources": [
       {
         "source_key": "source-do-rady-legalizace-2018-bandzone",
         "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-event-2025-02-15",
+        "role": "event_lineup",
         "supports": [
           "event_ids"
         ]
