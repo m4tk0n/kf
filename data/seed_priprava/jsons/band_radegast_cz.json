@@ -1,0 +1,66 @@
+[
+  {
+    "type": "band",
+    "key": "band-radegast-cz",
+    "name": "Radegast",
+    "name_normalized": "radegast",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Havířov",
+    "city_id": null,
+    "genres": [
+      "hardcore punk"
+    ],
+    "genre": "hardcore punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Havířovská hardcore-punková kapela z okruhu Rytmické mládeže; Jaroslav „Semiš“ Sonnek z IQ:60 se podílel na jejím vzniku a hudebně s ní spolupracoval.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-iq60-tranovice-showcase-unknown-year"
+    ],
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-rytmicka-mladez",
+        "role": "historical_scene_profile",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-iq60-czechblade-interview",
+        "role": "oral_history_interview",
+        "supports": [
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-iq60-voknoviny-tranovice",
+        "role": "contemporary_report",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": null
+  }
+]
