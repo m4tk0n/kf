@@ -704,3 +704,15 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Předprodej SMS Ticket a Darkzin uvádějí jeden časový rozpis; Bandzone uvádí jiný. Report sety potvrzuje, ale časy neuvádí; všechny `time_play` proto zůstávají null.
 - Venue je vedeno jako samostatná `Pergola U dvou přátel (ATC Hnačov)`, nikoli jako celý Autokemp Hnačov. Přesná adresa a GPS pergoly nejsou doloženy.
 - Přidán profil Znouzectnost (Plzeň, punk-rock, od 1986) s oficiálním zdrojem; zařazen do prioritní větve hloubky 3.
+
+
+## Világoš fest vol. 3 – Vision Days 2026 (2026-12-01)
+
+- Přidán event `event-vilagos-fest-vol-3-2026-08-15-bystrice`, 15.–16. 8. 2026, Zámecký park Bystřice nad Úhlavou. Program uvádí sedm kapel: KT Bandits, Žádnej Stres, Fiasko, Byt číslo 4, Vision Days, E!E a Bez Šance.
+- Jízdní řád Vikendo uvádí časy 15:00, 16:30, 18:00, 19:30, 21:00, 22:30 a 00:00; půlnoční set Bez Šance je veden na 16. 8. 2026.
+- Nové profily: Žádnej Stres (Třemošnice, ska-punk), Fiasko (Klatovy, punk-rock) a Bez Šance (Police nad Metují, punk). Všechny tři jsou `priority_cz_sk_punk` a mají otevřené úlohy koncertní historie od hloubky 3.
+- Venue `Zámecký park Bystřice nad Úhlavou` má adresu Bystřice nad Úhlavou 1, 340 22 Nýrsko a GPS 49.307452, 13.153460 z oficiálního webu zámku. Přesná poloha festivalového pódia v parku není doložena.
+- Zdroje se shodují na datu, místě a účinkujících; nezávislé potvrzení skutečného odehrání nebylo nalezeno. `event_status` zůstává `unknown`, všechny účasti `announced`.
+- Změněné soubory: `band_vl.json`, `event_2026_vl.json`, `venue_vl.json`, `source_vl.json`, `band_vi.json`, `band_ee.json`, `band_mf.json`, `band_kt.json`, `index.json`, `status.json`, `docs/research-progress.md`, `research/artist-network/README.md`.
+- Zdroje: https://www.jsmezplzne.cz/eventdetail.aspx?id=215872 ; https://vikendo.cz/events/vilagos-fest-vol-3-2026 ; https://goout.net/cs/vilagos-vol-3/szdmkfy/ ; https://www.zamekbystricenaduhlavou.cz/navsteva/ ; https://bandzone.cz/zadnejstres ; https://www.punk.cz/index.asp?menu=602&record=5536 ; https://kapelafiasko.cz/ ; https://bandzone.cz/fiaskorock ; https://www.bezsance.com/ .
+- Další krok: prohledat archivy Žádnej Stres, Fiasko a Bez Šance; pokračovat zbytkem archivu Vision Days 2026.
