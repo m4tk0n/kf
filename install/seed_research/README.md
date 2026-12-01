@@ -450,7 +450,7 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
 - Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu a její pole `sources[]` s URL a konkrétní poznámkou. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
 - Po každé malé ucelené jednotce práce ulož změněné datové JSON soubory a aktualizuj společný `_index.json` i odpovídající typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`. Při přidělení nového číselného ID aktualizuj také `_counters.json`; po ověření jednotky aktualizuj `_status.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
-- Po uložení ověř, že `_index.json` i příslušný typový index odkazují na správné soubory, klíče a ID jsou jedinečné, čítače odpovídají přiděleným ID a všechny vazby a povinná pole jsou konzistentní. Zdroje ověř v samostatných souborech `source_*.json` a v mapě `sources` společného indexu.
+- Po uložení ověř, že `_index.json` i příslušný typový index odkazují na správné soubory, klíče a ID jsou jedinečné, čítače odpovídají přiděleným ID a všechny vazby a povinná pole jsou konzistentní. Zdroje ověř v samostatných souborech `source/source_*.json` a v mapě `sources` společného indexu.
 - `_index.json` je společný registr textových klíčů a cest; `_status.json` je stavový checkpoint výzkumu. Oba soubory jsou součástí katalogu a musí se udržovat. Podrobný deník a přesný další krok zapisuj také do `docs/research-progress.md`.
 - Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
 - Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
@@ -475,7 +475,7 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `band/` – profily kapel; indexuje je `_index_band.json`.
 - `event/` – koncerty a festivaly; každý kalendářní rok má vlastní index `_index_event_YYYY.json`.
 - `venue/` – fyzická místa; indexuje je `_index_venue.json`.
-- Zdroje – samostatné soubory `source_*.json` v kořeni `jsons/`; jejich stabilní klíče a cesty eviduje mapa `sources` v `_index.json`.
+- Zdroje – samostatné soubory `source_*.json` v adresáři `jsons/source/`; jejich stabilní klíče a cesty eviduje mapa `sources` v `_index.json`.
 - `_counters.json` – číselné řady ID pro band, venue, tour a event.
 
 ### 10.0.1 Formát pomocných souborů
@@ -485,7 +485,7 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `_index_venue.json`: `type: "venue_index"`, pole `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `venue/`.
 - `_counters.json`: číselné čítače `band`, `venue`, `tour` a `event`. Před přidělením ID vždy načti aktuální hodnotu; ID nepřiděluj podle odhadu počtu záznamů.
 - Cesty v indexech jsou relativní ke kořeni `jsons/`. Každé ID se smí v rámci příslušného typu vyskytovat pouze jednou.
-- Zdroje kontroluj v samostatných souborech `source_*.json` a ověř jejich klíče/cesty v mapě `sources` souboru `_index.json`.
+- Zdroje kontroluj v samostatných souborech `source/source_*.json` a ověř jejich klíče/cesty v mapě `sources` souboru `_index.json`.
 - Společný `_index.json` a `_status.json` jsou povinné pomocné soubory katalogu; `_index.json` se aktualizuje spolu s typovými indexy a `_status.json` po ověření pracovní jednotky.
 
 ### 10.0.2 Centrální typové indexy – autoritativní registry
@@ -789,7 +789,7 @@ V JSON se navíc ukládají podle dostupnosti: `organizer`, `promoter`, `faceboo
 
 ### Zdroje a důkazní vazby
 
-V aktuálním JSON katalogu se zdroje ukládají přímo do pole `sources[]` u entity; každá položka obsahuje konkrétní `url` a `note`, která popisuje, co zdroj dokládá. Při budoucím samostatném SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek. Výzkum nevytváří samostatné source JSON soubory.
+Každý zdroj se ukládá jako samostatný záznam do `data/seed_priprava/jsons/source/` v souboru `source_*.json`. Záznamy zdrojů jsou evidovány v mapě `sources` společného `jsons/_index.json`; hodnota mapy obsahuje relativní cestu `source/source_*.json`. Entity si současně ponechávají vlastní pole `sources[]` jako seznam důkazních odkazů na konkrétní URL a poznámku, co zdroj dokládá. Samostatný source profil je centrální evidencí zdroje, zatímco `sources[]` u entity vyjadřuje, které zdroje podporují její údaje a vazby. Při budoucím SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek.
 
 ### Povinná úplnost profilů
 

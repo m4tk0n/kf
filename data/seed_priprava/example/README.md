@@ -37,7 +37,7 @@ Slug je čitelná normalizovaná část názvu bez diakritiky; stabilní ID se p
 
 ## Zdroje, vazby a bezpečnost
 
-Zdroje se zapisují přímo do `sources[]` příslušného záznamu. Každý zdroj musí mít konkrétní URL a poznámku popisující, které údaje nebo vazby skutečně dokládá. Obecná domovská stránka se nepoužívá, pokud existuje konkrétnější stránka.
+Každý zdroj má samostatný profil v `jsons/source/source_*.json`; jeho klíč a relativní cesta jsou uvedeny v mapě `sources` společného `jsons/_index.json`. Entita zároveň obsahuje `sources[]` s konkrétní důkazní URL a poznámkou, které údaje nebo vazby zdroj dokládá. Obecná domovská stránka se nepoužívá, pokud existuje konkrétnější stránka.
 
 Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce–kapela přes `bands[].id`. ID musí odpovídat existujícím záznamům. Nepropojuj entity jen podle podobnosti názvu, města nebo data.
 
