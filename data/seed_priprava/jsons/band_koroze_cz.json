@@ -14,7 +14,7 @@
     "genre": "punk",
     "genre_id": null,
     "classification": "priority_cz_sk_punk",
-    "description": "Valmezská punková kapela z první poloviny 80. let, kterou ČT Bigbít charakterizuje jako „do punku hozenou“. V článku o místní scéně je uvedeno, že později vystupovala pod názvem Knorrovo těleso. Přesný rok vzniku, sestava, diskografie a konkrétní koncerty zatím nejsou v použitých zdrojích doloženy.",
+    "description": "Valmezská punková kapela z první poloviny 80. let, kterou ČT Bigbít charakterizuje jako „do punku hozenou“. Retrospektiva uvádí její účast na neoficiální přehlídce v Praze-Lysolajích v roce 1983 a na festivalu v Ostrově nad Ohří na podzim 1984. V roce 1984 změnila název na Knorovo těleso (ČT uvádí pravopis Knorrovo těleso) a následně se rozpadla. Skladbu Ostří hoši nahrál Martin Knor v roce 1995 na kompilaci Veselý hřbitov; nejde o doklad obnovení původní kapely.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -26,12 +26,23 @@
     "email": null,
     "logo_url": null,
     "aliases": [
-      "Knorrovo těleso"
+      "Knorrovo těleso",
+      "Knorovo těleso"
     ],
     "formed": null,
     "members": [],
-    "discography": [],
-    "event_ids": [],
+    "discography": [
+      {
+        "year": 1995,
+        "title": "Veselý hřbitov",
+        "format": null,
+        "reissue": false
+      }
+    ],
+    "event_ids": [
+      "event-koroze-praha-lysolaje-1983",
+      "event-koroze-ostrov-nad-ohri-1984"
+    ],
     "sources": [
       {
         "source_key": "source-valmez-ct-article",
@@ -43,11 +54,21 @@
           "description",
           "aliases"
         ]
+      },
+      {
+        "source_key": "source-valmez-oblibeny-chronology",
+        "role": "retrospective_band_history",
+        "supports": [
+          "aliases",
+          "discography",
+          "event_ids",
+          "description"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Založeno na přímém přehledu ČT; identita a časové vymezení pozdějšího názvu Knorrovo těleso budou dále ověřeny."
+    "notes": "ČT Bigbít potvrzuje valmezský původ, punkové zaměření a pozdější název Knorrovo těleso. Retrospektiva Oblíbený.cz používá variantu Knorovo těleso, uvádí koncerty v Praze-Lysolajích (1983) a Ostrově nad Ohří (podzim 1984), následný rozpad a nahrání skladby Ostří hoši Martinem Knorem na kompilaci Veselý hřbitov (1995). Pravopisná varianta názvu je zachována jako alias; přesný rok vzniku a sestava zůstávají neověřené."
   }
 ]
