@@ -1,0 +1,1102 @@
+[
+  {
+    "type": "event",
+    "key": "event-znc-first-show-1986-11-26-plzen-oko",
+    "name": "První veřejné vystoupení Znouzectnosti",
+    "name_normalized": "prvniverejnevystoupeniznouzectnosti",
+    "event_type": "concert",
+    "date_from": "1986-11-26",
+    "date_to": "1986-11-26",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-vs-klub-oko-plzen",
+    "venue": "VŠ klub OKO",
+    "address": null,
+    "postal_code": null,
+    "description": "První veřejné vystoupení Znouzectnosti na přehlídce mladých talentů. Kapelní archiv uvádí vedle ZNC také OPM, Tančírnu a PVC; dobový retrospektivní popis uvádí zvukaře Václava Běhavého z Odyssey.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1986-11-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-opm",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1986-11-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-tancirna",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1986-11-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-pvc",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1986-11-26",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "key": "source-znc-oko-1986-plzensky-denik",
+        "role": "independent_historical_confirmation",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-rock-pop-10-years-history",
+        "role": "independent_historical_confirmation",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_independent_source",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-hodokvas-1987-09-05-bozkov",
+    "name": "I. Hodokvas – Historický hodokvas",
+    "name_normalized": "ihodokvashistorickyhodokvas",
+    "event_type": "concert",
+    "date_from": "1987-09-05",
+    "date_to": "1987-09-05",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň-Božkov",
+    "venue_key": "",
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Znouzectnost vystoupila společně s Bradavicí na I. Hodokvasu v Božkově, v lokalitě Pod kopcem. Přesný název sálu či fyzického prostoru není doložen.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1987-09-05",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-bradavice",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-09-05",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-rock-pop-10-years-history",
+        "role": "independent_historical_confirmation",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_independent_source",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-bozkov-1987-09-29",
+    "name": "Znouzectnost – Božkov Pod kopcem",
+    "name_normalized": "znouzectnostbozkovpodkopcem",
+    "event_type": "concert",
+    "date_from": "1987-09-29",
+    "date_to": "1987-09-29",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň-Božkov",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Návrat Znouzectnosti na místo konání I. Hodokvasu. Archiv uvádí OPM jako další účinkující; po koncertě tragicky zemřel bubeník Jožžin.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1987-09-29",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-opm",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-09-29",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-oko-1987-11-18",
+    "name": "Znouzectnost – klub OKO",
+    "name_normalized": "znouzectnostkluboko",
+    "event_type": "concert",
+    "date_from": "1987-11-18",
+    "date_to": "1987-11-18",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-vs-klub-oko-plzen",
+    "venue": "klub OKO",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Znouzectnosti v klubu OKO společně s Minstrelem, OPM a Ložiskem.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1987-11-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-minstrel",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-11-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-opm",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1987-11-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-lozisko",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1987-11-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-koterov-1987-11-21",
+    "name": "The Great Big Beat Swindle",
+    "name_normalized": "thegreatbigbeatswindle",
+    "event_type": "concert",
+    "date_from": "1987-11-21",
+    "date_to": "1987-11-21",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň-Koterov",
+    "venue_key": null,
+    "venue": "KD",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Znouzectnosti v Koterově v kulturním domě; další účinkující Minstrel, OPM a Ložisko.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1987-11-21",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-minstrel",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1987-11-21",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-opm",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1987-11-21",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-lozisko",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1987-11-21",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-dasnice-1988-02-20",
+    "name": "Znouzectnost – Dasnice",
+    "name_normalized": "znouzectnostdasnice",
+    "event_type": "concert",
+    "date_from": "1988-02-20",
+    "date_to": "1988-02-20",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Dasnice",
+    "venue_key": null,
+    "venue": "hospoda",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v hospodě v Dasnicích; další účinkující Luncheonbeat, Beatové družstvo a Ložisko. Přesný název hospody není znám.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-02-20",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-luncheonbeat",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1988-02-20",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-beatove-druzstvo",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1988-02-20",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-lozisko",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1988-02-20",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-opatov-1988-06-11-praha",
+    "name": "Punkový koncert Opatov",
+    "name_normalized": "punkovykoncertopatov",
+    "event_type": "concert",
+    "date_from": "1988-06-11",
+    "date_to": "1988-06-11",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "venue_key": null,
+    "venue": "klub Opatov",
+    "address": null,
+    "postal_code": null,
+    "description": "Znouzectnost vystoupila na punkové akci v klubu Opatov společně s Helmutovou stříkačkou, OPM, F.A.S., Do řady! a Masomlejnem. Účast F.A.S. a přesné datum potvrzuje také katalog živé nahrávky Live Praha.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-06-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-helmutova-strikacka",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1988-06-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-opm",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1988-06-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-fas",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1988-06-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-do-rady",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "1988-06-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-masomlejn",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "1988-06-11",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-fas-live-opatov-1988",
+        "role": "independent_historical_confirmation",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_independent_source",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-dysina-plzen-zije-1988-06-18",
+    "name": "Plzeň žije! – Dýšina",
+    "name_normalized": "plzenzijedysina",
+    "event_type": "concert",
+    "date_from": "1988-06-18",
+    "date_to": "1988-06-18",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Dýšina",
+    "venue_key": null,
+    "venue": "hospoda",
+    "address": null,
+    "postal_code": null,
+    "description": "Nahrávaný koncert Znouzectnosti v Dýšině. Archiv uvádí další účinkující Po čtyřech, Gigantickou pauzu, Ložisko a Velký žert.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-06-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-po-ctyrech",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1988-06-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-giganticka-pauza",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1988-06-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-lozisko",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "1988-06-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-velky-zert",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "1988-06-18",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-sokolka-1988-07-16",
+    "name": "Znouzectnost – Sokolka u Plas",
+    "name_normalized": "znouzectnostsokolkauplas",
+    "event_type": "concert",
+    "date_from": "1988-07-16",
+    "date_to": "1988-07-16",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Sokolka u Plas",
+    "venue_key": null,
+    "venue": "soukromá zahrada",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert na soukromé zahradě. Znouzectnost hrála v sestavě s Bowím a Goldou; Déma chyběl. Dalšími účinkujícími byli Šanov 1 a Beatové družstvo.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-07-16",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-sanov-1",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1988-07-16",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-beatove-druzstvo",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1988-07-16",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-karlovy-vary-mklub-1988-10-07",
+    "name": "Znouzectnost – M-klub Karlovy Vary",
+    "name_normalized": "znouzectnostmklubkarlovyvary",
+    "event_type": "concert",
+    "date_from": "1988-10-07",
+    "date_to": "1988-10-07",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Karlovy Vary",
+    "venue_key": null,
+    "venue": "M-klub",
+    "address": null,
+    "postal_code": null,
+    "description": "Dochovaný kompletní audiovizuální záznam koncertu Znouzectnosti; ten večer hrály také Ložisko a Gigantická pauza.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-10-07",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-lozisko",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "1988-10-07",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      },
+      {
+        "band_key": "band-giganticka-pauza",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "1988-10-07",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-karlovy-vary-live-1988",
+        "role": "independent_historical_confirmation",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-ct-bigbit-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_independent_source",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-rockfest-city-plzen-1988-10-23",
+    "name": "Rockfest 1988 – městské kolo Plzeň",
+    "name_normalized": "rockfest1988mestskekoloplzen",
+    "event_type": "concert",
+    "date_from": "1988-10-23",
+    "date_to": "1988-10-23",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-kd-serikovka-plzen",
+    "venue": "KD Šeříkovka",
+    "address": null,
+    "postal_code": null,
+    "description": "Městské kolo Rockfestu 1988 v KD Šeříkovka. Znouzectnost se podle ČT umístila na třetím místě. Kapelní archiv uvádí 22 kapel, ale úplný line-up není v tomto prameni vypsán.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-10-23",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-ct-bigbit-profile",
+        "role": "independent_historical_confirmation",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-znc-sbor-karla-farskeho-venue",
+        "role": "official_venue_history",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_independent_source",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  },
+  {
+    "type": "event",
+    "key": "event-znc-happy-xmas-recording-1988-12-17",
+    "name": "Happy Xmas – živé nahrávání",
+    "name_normalized": "happyxmaszivenahravani",
+    "event_type": "concert",
+    "date_from": "1988-12-17",
+    "date_to": "1988-12-17",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-sbor-karla-farskeho-plzen",
+    "venue": "Sbor Karla Farského",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní nahrávání druhého dema Happy Xmas v kostele Sboru Karla Farského. Poprvé zde se Znouzectností vystoupila zpěvačka Ema.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1988-12-17",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-znc-official-concert-chronology-1986-1989"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-znc-official-concert-chronology-1986-1989",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Datum a účast Znouzectnosti vycházejí z oficiální koncertní chronologie kapely. Neúplný line-up nebo neurčitý název místa zůstává výslovně neúplný; neznámé údaje nejsou odhadovány."
+  }
+]
