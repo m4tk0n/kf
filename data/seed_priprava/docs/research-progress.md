@@ -695,3 +695,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Oficiální zpráva pořadatele z 16.6. děkuje návštěvníkům a potvrzuje konání festivalu. Individuální odehrání kapel není tímto potvrzeno, proto participation_status zůstává `announced`.
 - Přidáno venue `Sportovní areál Třebětice u Dačic`; GPS je převzata z oficiálního webu Motákfestu.
 - Přidáno 14 nových kapelních entit. Ověřené profily doplněny pro Warning Vision, Zputnik, Vítkovo kvarteto, Kohout plaší smrt a Byt číslo 4; ostatní zůstávají unclassified do ověření.
+
+
+## Punk Fest Hnačov 2026 – ověřený event (1. 12. 2026)
+
+- Založen event `event-punk-fest-hnacov-2026-06-26-hnacov`, 26. 6. 2026, event_status `held`.
+- Nezávislý report Luďka Blovského s fotografiemi potvrzuje všech pět kapel a pořadí: Znouzectnost, Totální nasazení, Vision Days, Volant, KT Bandits.
+- Předprodej SMS Ticket a Darkzin uvádějí jeden časový rozpis; Bandzone uvádí jiný. Report sety potvrzuje, ale časy neuvádí; všechny `time_play` proto zůstávají null.
+- Venue je vedeno jako samostatná `Pergola U dvou přátel (ATC Hnačov)`, nikoli jako celý Autokemp Hnačov. Přesná adresa a GPS pergoly nejsou doloženy.
+- Přidán profil Znouzectnost (Plzeň, punk-rock, od 1986) s oficiálním zdrojem; zařazen do prioritní větve hloubky 3.
