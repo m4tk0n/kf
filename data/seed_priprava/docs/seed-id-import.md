@@ -55,7 +55,7 @@ Po vytvoření se `key` nemění při:
 
 Změna samotné identity entity nebo oprava chybně vytvořeného ID je výjimečná řízená migrace. Musí se aktualizovat všechny reference, index a historie změny. Při sloučení duplicit se zvolí jedno kanonické ID, všechny reference se převedou na něj a původní ID se zaznamená jako alias/zrušený identifikátor. Zrušené ID se nikdy znovu nepoužije pro jinou entitu.
 
-Název entity není identifikátor. `index.json` pouze mapuje `key` na typ a přesný soubor; zdrojem identity zůstává samotný katalogový záznam.
+Název entity není identifikátor. `_index.json` pouze mapuje `key` na typ a přesný soubor; zdrojem identity zůstává samotný katalogový záznam.
 
 ## 3. Které produkční tabulky budou mít `seed_id`
 
@@ -115,7 +115,7 @@ Zdroje a jejich pracovní metadata zůstávají v přípravném katalogu. Do pro
 
 Import musí nejprve vytvořit koncové entity a teprve poté vazby:
 
-1. Načíst a validovat `index.json` a příslušné katalogové soubory.
+1. Načíst a validovat `_index.json` a příslušné katalogové soubory.
 2. Ověřit syntaxi JSON, jedinečnost všech `key`, správný typ souborů, platnost referencí, zdroje a stav schválení.
 3. Vyřešit shody s již existujícími produkčními řádky. Automatické propojení je povoleno pouze přes již existující jednoznačné `seed_id`; shoda názvu nestačí.
 4. Vložit nebo aktualizovat venues a uložit mapování `venue.key → venues.id`.
@@ -169,7 +169,7 @@ Bez samostatného návrhu se neimportují:
 - interní poznámky o hledání, dotazech a neúspěšných pokusech;
 - kandidáti bez požadovaného ověření a schválení;
 - zdrojová metadata a pracovní evidence zdrojů;
-- `index.json` a `status.json`.
+- `_index.json` a `_status.json`.
 
 Přenášejí se pouze schválené katalogové údaje a vazby, které mají odpovídající místo v produkčním schématu.
 
@@ -189,3 +189,10 @@ Import je zakázán, dokud nejsou splněny všechny podmínky:
 - [ ] Výsledné vazby a protokol importu jsou ověřeny.
 
 **Dokud nejsou splněny tyto podmínky a uživatel výslovně neschválí samostatnou implementaci a import, produkční import zůstává zakázán.**
+
+
+## Aktuální umístění a stav přípravného katalogu
+
+Aktivní katalogové JSON soubory, `_index.json` a `_status.json` patří výhradně do `data/seed_priprava/jsons/`. Vzory `.json.example` v `example/` nejsou importovatelná data. Při kontrole dokumentace 1. 12. 2026 obsahoval adresář `jsons/` pouze své README; aktivní katalog tedy zatím není obnoven a neexistují aktuální počty entit. Historické počty v denících nejsou podkladem pro import.
+
+Pořadí budoucího uložení: datové JSON → `_index.json` → kontrola → `_status.json` jako poslední soubor. Tento dokument ani samotná existence stabilních ID import nepovolují.
