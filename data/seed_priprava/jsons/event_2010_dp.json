@@ -1,0 +1,62 @@
+[
+  {
+    "type": "event",
+    "key": "event-davova-psychoza-mighty-sounds-2010-07-16",
+    "name": "Mighty Sounds 2010",
+    "name_normalized": "mighty-sounds-2010",
+    "event_type": "festival",
+    "date_from": "2010-07-16",
+    "date_to": "2010-07-18",
+    "year": 2010,
+    "time_start": null,
+    "time_end": null,
+    "city": "Tábor",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-davova-psychoza-sk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-davova-events-concertarchives",
+        "role": "historical_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Historický koncert uvedený v dostupném koncertním archivu. Přesná účast kapely není doložena povýkonovým reportem; attendance_status zůstává announced."
+  }
+]
