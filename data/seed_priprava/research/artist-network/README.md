@@ -91,3 +91,8 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 - Nová místa: Rock Hill music club, Kulturní dům Mírovka a Plzeňská Formanka. U Kulturního domu Mírovka je ověření zatím pouze event_listing_only.
 - Další krok: rozpracovat zbytek archivu Drtimosaz (Kravál v Tachovský, PUNKOVÝ ŽNĚ vol.3, Festival na ulici 2026 a Podzimní bouře), archiv Vision Days a koncertní historii Stamp Out System včetně Běhu Žatecké 11. Poté pokračovat přes koncertní archivy nových CZ/SK kapel do hloubky 10 hran.
 - `data/seed_priprava/docs/research-progress.md` je aktuální živý checkpoint. Všechny změny zůstávají v seed přípravě; **produkční import je zakázán**.
+
+
+### PUNK FEST Mírovka – zpřesnění profilů účinkujících (2026-12-01)
+
+Přímý detail Bandzone potvrzuje: Odpad – Martin (SK), punk-rock; P.V.A. – Plzeň, punk-rock; Stará Pešatová – Tábor, punk-rock; Atomová Mihule – Žďár nad Sázavou, alternative-progressive; Kudla v zádech – Boskovice, punk. Opraven údaj Odpad: dříve uvažované město Žilina se nepoužívá, protože přímý detail akce uvádí Martin. Všechna tato pole jsou doložena zdrojem `source-punk-fest-mirovka-bandzone-event`; ostatní minimální údaje zůstávají null.

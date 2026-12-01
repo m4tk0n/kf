@@ -614,3 +614,8 @@ Aktuální počty: 23 kapel, 11 akcí, 9 míst, 44 zdrojů.
 - Další krok: prohledat koncertní archivy nově objevených kapel a další akce Drtimosaz; hloubka výzkumu 10 hran, produkční import zakázán.
 
 Aktuální počty: 28 kapel, 12 akcí, 10 míst, 47 zdrojů.
+
+
+### PUNK FEST Mírovka – zpřesnění profilů účinkujících (2026-12-01)
+
+Přímý detail Bandzone potvrzuje: Odpad – Martin (SK), punk-rock; P.V.A. – Plzeň, punk-rock; Stará Pešatová – Tábor, punk-rock; Atomová Mihule – Žďár nad Sázavou, alternative-progressive; Kudla v zádech – Boskovice, punk. Opraven údaj Odpad: dříve uvažované město Žilina se nepoužívá, protože přímý detail akce uvádí Martin. Všechna tato pole jsou doložena zdrojem `source-punk-fest-mirovka-bandzone-event`; ostatní minimální údaje zůstávají null.
