@@ -962,3 +962,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidán profil Admirál Bob a propojení na předchozí působení Petra Štěpána (Admirál Bob) a Pavla Štěpána s Leošem Kosteleckým (Sidol). Vylízaný palice jsou evidováni jako jednorázový předchůdný název tria, nikoli samostatná trvalá kapela.
 - Po dávce: **274 kapel, 138 akcí, 119 míst, 347 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Zdroje: https://www.pametnaroda.cz/cs/stepan-pavel-20170216-0 ; https://www.pribehynasichsoused.cz/media/Pavel-%C5%A0t%C4%9Bp%C3%A1n-%C5%BEivotopis.pdf ; https://www.punk.cz/index.asp?menu=3&record=10574 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ .
+
+
+## Hrdinové nové fronty – Drahovce, listopad 1987 (2026-12-01)
+
+- Přidán event `event-hnf-drahovce-dom-kultury-1987-11-unknown`: koncert Zóny A a HNF v Domě kultury v Drahovcích. Koncertní archiv Zóny A uvádí `??.11.1987`, takže přesný den zůstává null.
+- Název Dom kultúry je převzat z archivu; venue_key a adresa zůstávají null, dokud nebude ověřena historická identita sálu.
+- Po dávce: **274 kapel, 139 akcí, 119 míst, 348 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Zdroj: https://www.zonaa.sk/koncerty.html .
