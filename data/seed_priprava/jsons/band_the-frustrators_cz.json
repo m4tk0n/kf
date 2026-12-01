@@ -1,0 +1,62 @@
+[
+  {
+    "type": "band",
+    "key": "band-the-frustrators-cz",
+    "name": "The Frustrators",
+    "name_normalized": "the frustrators",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Olomouc",
+    "city_id": null,
+    "genres": [
+      "surf rock'n'roll"
+    ],
+    "genre": "surf rock'n'roll",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Olomoucká surf rock'n'rollová kapela. Vystoupila jako první na koncertu Večer legend v Olomouci 18. 9. 2010 před Hubertem Macháně a Ex-Tip.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": "https://bandzone.cz/thefrustrators",
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "Frustrators"
+    ],
+    "formed": 2007,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18"
+    ],
+    "sources": [
+      {
+        "source_key": "source-frustrators-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-report-svornost",
+        "role": "post_event_report",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Bandzone uvádí vznik v srpnu 2007 a styl surf rock'n'roll. V dobovém oznámení je kapela označena The Frustrators; report používá stejné jméno."
+  }
+]
