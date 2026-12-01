@@ -1440,5 +1440,512 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-punkaci-detom-15-2026-08-27-opatovce",
+    "name": "Punkáči deťom 2026 (vol. 15)",
+    "name_normalized": "punkacidetom2026vol15",
+    "event_type": "festival",
+    "date_from": "2026-08-27",
+    "date_to": "2026-08-30",
+    "time_start": "15:20:00",
+    "time_end": "00:00:00",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Opatovce",
+    "venue_key": "venue-kemping-rybniky-opatovce",
+    "venue": "Kemping Rybníky Opatovce",
+    "address": "Opatovce, Slovakia",
+    "postal_code": null,
+    "description": "Patnáctý ročník benefičního punkového festivalu 27.–29. 8. 2026. Hudební program probíhal souběžně na Punk for Children Stage a United Stage. Poslední hudební set končí o půlnoci na 30. 8.; řečníci a DJ afterparty nejsou vedení jako kapely.",
+    "official_url": "https://punkacidetom.sk/",
+    "organizer": "Punkáči deťom",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-me-against-all",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-27",
+        "time_play": "15:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-true-reason",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-27",
+        "time_play": "16:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-grobiani",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-08-27",
+        "time_play": "17:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-punkreas",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-08-27",
+        "time_play": "18:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-bilbo-marhule",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-08-27",
+        "time_play": "18:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-dafy-and-the-rafters",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-08-27",
+        "time_play": "19:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-hoten-toten",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-08-27",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-springless",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-08-27",
+        "time_play": "20:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-total-chaos",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-08-27",
+        "time_play": "21:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-bratislavske-dievcata",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-08-27",
+        "time_play": "22:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-the-rumkicks",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-08-27",
+        "time_play": "23:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ska-petarda",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-08-28",
+        "time_play": "00:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-agata",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-08-28",
+        "time_play": "12:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-cybo",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-08-28",
+        "time_play": "13:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-marno",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-08-28",
+        "time_play": "14:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-upside-down-cz",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-08-28",
+        "time_play": "15:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-covers-for-lovers",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-08-28",
+        "time_play": "16:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-sitnan",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-08-28",
+        "time_play": "17:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-rror",
+        "role": "performer",
+        "sort_order": 19,
+        "day": "2026-08-28",
+        "time_play": "18:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 20,
+        "day": "2026-08-28",
+        "time_play": "18:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 21,
+        "day": "2026-08-28",
+        "time_play": "19:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 22,
+        "day": "2026-08-28",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-curlies",
+        "role": "performer",
+        "sort_order": 23,
+        "day": "2026-08-28",
+        "time_play": "20:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-the-fialky",
+        "role": "performer",
+        "sort_order": 24,
+        "day": "2026-08-28",
+        "time_play": "21:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-fail-together",
+        "role": "performer",
+        "sort_order": 25,
+        "day": "2026-08-28",
+        "time_play": "22:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 26,
+        "day": "2026-08-28",
+        "time_play": "23:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-zotrwacnost",
+        "role": "performer",
+        "sort_order": 27,
+        "day": "2026-08-29",
+        "time_play": "12:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-mental-tension",
+        "role": "performer",
+        "sort_order": 28,
+        "day": "2026-08-29",
+        "time_play": "13:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-crossczech",
+        "role": "performer",
+        "sort_order": 29,
+        "day": "2026-08-29",
+        "time_play": "14:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-stamgasti",
+        "role": "performer",
+        "sort_order": 30,
+        "day": "2026-08-29",
+        "time_play": "15:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 31,
+        "day": "2026-08-29",
+        "time_play": "16:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-stara-puska",
+        "role": "performer",
+        "sort_order": 32,
+        "day": "2026-08-29",
+        "time_play": "16:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-tragedis",
+        "role": "performer",
+        "sort_order": 33,
+        "day": "2026-08-29",
+        "time_play": "17:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-saints-and-sinners",
+        "role": "performer",
+        "sort_order": 34,
+        "day": "2026-08-29",
+        "time_play": "18:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-supertesla",
+        "role": "performer",
+        "sort_order": 35,
+        "day": "2026-08-29",
+        "time_play": "19:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-booze-and-glory",
+        "role": "performer",
+        "sort_order": 36,
+        "day": "2026-08-29",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 37,
+        "day": "2026-08-29",
+        "time_play": "20:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-perkele",
+        "role": "performer",
+        "sort_order": 38,
+        "day": "2026-08-29",
+        "time_play": "21:35:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-plus-minus",
+        "role": "performer",
+        "sort_order": 39,
+        "day": "2026-08-29",
+        "time_play": "22:35:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-green-monster",
+        "role": "performer",
+        "sort_order": 40,
+        "day": "2026-08-29",
+        "time_play": "23:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-punkaci-detom-2026-official-program"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.99,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-punkaci-detom-2026-official-program",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "bands",
+          "bands.day",
+          "bands.time_play",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-punkaci-detom-2026-official-postevent",
+        "role": "official_post_event_report",
+        "supports": [
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-punkaci-detom-2026-venue",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "city",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "official_event_program_and_official_post_event_confirmation_and_venue_profile",
+    "checked_at": "2026-12-01",
+    "notes": "Festival se konal, potvrzuje oficiální poděkování pořadatele. Program má dvě souběžné stage; časy jsou převzaty z oficiálního rozpisu. Stará Puška měla dva sety na United Stage (16:50 a 18:10); v line-upu je vedena jednou s prvním časem a druhý set je uveden zde v poznámce. Individuální odehrání všech kapel není post-event zdrojem potvrzeno, proto participation_status zůstává announced."
   }
 ]
