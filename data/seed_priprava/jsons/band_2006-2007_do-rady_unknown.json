@@ -144,7 +144,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-do-rady-20-let-bilina-2007-09-01"
+      "event-do-rady-20-let-bilina-2007-09-01",
+      "event-umrti-sida-fest-plzen-bilej-medved-2019-02-02"
     ],
     "sources": [
       {
@@ -160,6 +161,20 @@
         "role": "contemporary_event_listing",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-sas",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
           "event_ids"
         ]
       }
@@ -341,7 +356,8 @@
       "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12",
       "event-do-rady-ponorka-litvinov-2014-10-04",
       "event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10",
-      "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31"
+      "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+      "event-do-rady-zputnik-bozak-teplice-2018-09-21"
     ],
     "sources": [
       {
@@ -385,6 +401,13 @@
       {
         "source_key": "source-do-rady-hvjezda-2015-legalizace",
         "role": "concert_archive_or_venue_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-legalizace-2018-bandzone",
+        "role": "concert_archive_or_event_lineup",
         "supports": [
           "event_ids"
         ]
