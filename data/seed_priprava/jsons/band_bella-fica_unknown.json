@@ -1,0 +1,84 @@
+[
+  {
+    "type": "band",
+    "key": "band-bella-fica-unknown",
+    "name": "Bella Fica",
+    "name_normalized": "bella fica",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Ústí nad Labem",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Punková kapela z Ústí nad Labem, která působila na scéně přibližně v letech 2006–2010. Bandzone uvádí dema a nahrávky Hlava na stole (2006), Ptáci, Masky a Strach (2007).",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": "https://bandzone.cz/bellafica",
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": 2006,
+    "members": [],
+    "discography": [
+      {
+        "title": "Hlava na stole",
+        "year": 2006,
+        "format": "demo"
+      },
+      {
+        "title": "Ptáci",
+        "year": 2007,
+        "format": "release"
+      },
+      {
+        "title": "Masky",
+        "year": 2007,
+        "format": "release"
+      },
+      {
+        "title": "Strach",
+        "year": 2007,
+        "format": "release"
+      }
+    ],
+    "event_ids": [
+      "event-houba-bella-fica-brajgl-zpraku-rumburk-rc-sklep-2007-12-15"
+    ],
+    "sources": [
+      {
+        "source_key": "source-houba-review-rumburk-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-bella-fica-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "country",
+          "city",
+          "genres",
+          "formed",
+          "description",
+          "bandzone_url",
+          "discography"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Bandzone uvádí činnost kapely v letech 2006 až 2010."
+  }
+]
