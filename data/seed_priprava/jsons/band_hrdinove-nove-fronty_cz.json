@@ -1,0 +1,74 @@
+[
+  {
+    "type": "band",
+    "key": "band-hrdinove-nove-fronty-cz",
+    "name": "Hrdinové nové fronty",
+    "name_normalized": "hrdinove nove fronty",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Jihlavská punková kapela známá také pod zkratkou HNF; původní činnost 1985–1988.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": "https://bandzone.cz/hnf",
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "HNF",
+      "H.N.F."
+    ],
+    "formed": 1985,
+    "members": [],
+    "discography": [],
+    "event_ids": [],
+    "sources": [
+      {
+        "source_key": "source-hnf-ct",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "description",
+          "members"
+        ]
+      },
+      {
+        "source_key": "source-hnf-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "bandzone_url"
+        ]
+      },
+      {
+        "source_key": "source-hnf-punkcz",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "description"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "CzechMusic Database uvádí návrat po roce 2020; návratová sestava a jednotlivé koncerty se ověří samostatně."
+  }
+]
