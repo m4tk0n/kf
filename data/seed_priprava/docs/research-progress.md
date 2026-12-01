@@ -1,3 +1,24 @@
+# K&F – živý stav a deník rekurzivního výzkumu
+
+## Aktuální checkpoint – Soukromey pozemek (1. 12. 2026)
+
+- **Právě prohledávám:** diskografii a koncertní síť příbramské punkové/Oi! kapely Soukromey pozemek (vznik únor 1999); prohledány profily a vybrané koncertní archivy 2019–2026.
+- **Uloženo:** profil kapely, 3 CD alba (2004, 2005, 2010), 21 akcí od prvního koncertu 15. 4. 1999 do 18. 7. 2026, 16 profilů kapel, 10 fyzických míst, 29 zdrojů a 2 nadřazená turné (2023 a 2024).
+- **Hloubka 3:** čtyři cesty propojují Soukromey pozemek přes akce 2022–2024 s kapelami S.A.S. a Stamp Out System a jejich dalšími akcemi v roce 2026.
+- **Nejistoty:** druhý záznam koncertu 18. 2. 2023 ve Strakonicích může být duplicitní; set na Hrádeckém Letňáku 18. 7. 2026 nemá post-event potvrzení; u prvního koncertu 1999 není známo město ani místo.
+- **Další krok:** projít zbytek archivu 251 koncertů, doplnit rok 2019–2020, benefiční koncert 2023, zbývající položky 2024, Zelesa fest 2025 a další akce 2026; pokračovat od hloubky 4.
+- **Produkční import:** zakázán.
+
+## 2026-12-01 – Soukromey pozemek: uložená první dávka
+
+- Zapsáno 21 akcí: první koncert 1999, 20 let 2019, dvě akce v Bunggrru 2022, šest akcí 2023, devět akcí 2024 a dvě akce 2026.
+- Zapsány samostatné zastávky turné Soukromey pozemek & Zaseklý stroje Tour 2023 (5 zastávek) a Zaseklý stroje & Soukromey pozemek Tour 2024 (5 zastávek); turné jsou v centrálním tour.json, bez kopírování údajů eventů.
+- Doplněno 16 kapelních profilů včetně Zaseklých strojů, Flašky visočini, Delikvence, Stále nič, Zbytkáče a dalších účinkujících.
+- Doplněno 10 fyzických míst včetně Bunggrru, PB Bowling Chmelnice, Auto DA FÉ, Habeš Club, Rockle, Starého kluziště Březnice, Bowling Fialky, Hospody U Datla, Letního kina Hrádek a Klubu Dole.
+- Diskografie: Krvavá svoboda... (2004, CD), ...slepé vítězství (2005, CD), Rouhání (2010, CD).
+- Čtyři tříhranné cesty vedou přes S.A.S. a Stamp Out System k dalším akcím v roce 2026.
+- Otevřeno: možné duplicitní záznamy Habeš 18. 2. 2023, zbytek archivů 2019–2026 a post-event potvrzení Hrádeckého Letňáku.
+- Produkční import zakázán.
 
 ## 2026-12-01 – Bella Fica: koncertní síť a diskografie
 
@@ -6,24 +27,6 @@
 - Přidáno 10 profilů účinkujících, 4 fyzická místa a 18 zdrojů. U akcí bez potvrzeného výsledku zůstává stav unknown a účasti announced. Místa Rumburk, Knyttlojc a Strašov nebyla domýšlena.
 - Čtyři tříhranné cesty vedou přes Vision Days, Punk Floid, Houba a Duklu Vozovnu. Otevřeno: rozpor line-upu Punk’n’Clash, identita místa v Rumburku, venue Knyttlojc a post-event potvrzení Strašova.
 - Produkční import zakázán.
-
-# K&F – živý stav a deník rekurzivního výzkumu
-
-## 2026-12-01 – Soukromey pozemek: checkpoint před zápisem dat
-
-- **Právě prohledávám:** diskografii a koncertní síť příbramské punkové kapely Soukromey pozemek (vznik únor 1999); dotazy: Bandzone profil a koncertní archivy 2019–2026, Punk.cz profil, Příbram.cz report 20. výročí, archivy kapel spoluúčinkujících.
-- **Otevřené zdroje:** https://bandzone.cz/soukromeypozemek ; https://bandzone.cz/soukromeypozemek?at=gig&gy=2023 ; https://bandzone.cz/soukromeypozemek?at=gig&gy=2024 ; https://www.pribram.cz/clanek/narozeniny-kapely-soukromey-pozemek-naplnily-bunggrr-k-prasknuti/12783/ ; https://bandzone.cz/sps?at=gig&gy=2019 ; https://bandzone.cz/nastrojsnahy?at=gig&gy=2022 ; https://www.spots.cz/tourdates/4-4-2026-pribram-chmelnice/
-- **Dosud ověřeno:** vznik 1999, Příbram, žánr punk/Oi!, 3 CD alba (2004, 2005, 2010); první koncert 15. 4. 1999; doložené akce 8. 2. 2019, 10. 5. 2019, 1. 11. 2019, 29. 11. 2019, 25. 12. 2019, 7. 2. 2020, 29. 1. 2022, 19. 3. 2022, 5. 2. 2022, 7 akcí v roce 2023, 8 akcí v roce 2024, Zelesa fest 2025 a 4 akce v roce 2026.
-- **Důležitá omezení:** 18. 2. 2023 se v archivu objevují dva záznamy téhož dne v Habeši; Zelesa fest 25 má v archivech neúplný line-up a nejasné fyzické místo; u akcí 2026 bez reportu zůstává stav unknown a účast announced.
-- **Další krok:** vytvořit profil a diskografii, zapsat zdroje, akce, kapely a ověřená místa po ročníkových souborech; přidat 2024 tour do centrálního tour.json; poté aktualizovat index, status, deník a artist-network README.
-- **Produkční import:** zakázán.
-
-
-
-> **Tento soubor je povinný bod obnovení práce.** Zapisuje se sem, co se právě zkoumá, jaké dotazy a zdroje se používají, co už bylo ověřeno, co bylo skutečně uloženo a jaký je přesný další krok. Při výpadku spojení se pokračuje podle posledního uloženého checkpointu, nikoli podle paměti konverzace.
-
-**Pravidlo:** žádný nově ověřený údaj, zdroj ani vazba nesmí zůstat pouze v konverzaci nebo v dočasných poznámkách. Nejdříve se uloží do seed JSON souboru a indexu, současně se aktualizuje tento checkpoint; až potom se pokračuje dalším hledáním.
-
 ### Platný rozsah každé kapelní dávky (2026-12-01)
 
 Při zpracování každé kapely se současně prověřuje její diskografie a koncertní síť do hloubky 3 hran. Zahrnuje to celý dohledaný line-up akcí/festivalů, další prioritní kapely, jejich relevantní koncertní vazby a propojení na místa a další akce. Tři hrany se počítají jako doložené vztahy mezi entitami; diskografie se do hloubky nepočítá. Celková rekurzivní síť může pokračovat až do 10 hran, pokud zůstávají relevantní navazující větve. Nové záznamy a vazby se ukládají průběžně, bez duplicit a bez produkčního importu.
