@@ -687,6 +687,38 @@
     "band-spray-unknown": {
       "type": "band",
       "file": "band_sp_unknown.json"
+    },
+    "band-opm-unknown": {
+      "type": "band",
+      "file": "band_op_unknown.json"
+    },
+    "band-total-im-arsch-unknown": {
+      "type": "band",
+      "file": "band_to_unknown.json"
+    },
+    "band-horschix-ankel-unknown": {
+      "type": "band",
+      "file": "band_ho_unknown.json"
+    },
+    "band-reaktion-unknown": {
+      "type": "band",
+      "file": "band_re_unknown.json"
+    },
+    "band-spermacombo-unknown": {
+      "type": "band",
+      "file": "band_spermacombo_unknown.json"
+    },
+    "band-wartburgs-fur-walter-unknown": {
+      "type": "band",
+      "file": "band_wa_unknown.json"
+    },
+    "band-reasors-exzess-unknown": {
+      "type": "band",
+      "file": "band_reasors-exzess_unknown.json"
+    },
+    "band-fanatische-frisore-unknown": {
+      "type": "band",
+      "file": "band_fa_unknown.json"
     }
   },
   "events": {
@@ -1057,6 +1089,18 @@
     "event-punkeden-zofin-1989-10-06": {
       "type": "event",
       "file": "event_1989_pu.json"
+    },
+    "event-do-rady-first-concert-prague-1987-11": {
+      "type": "event",
+      "file": "event_1987_na.json"
+    },
+    "event-do-rady-fruehlingsfest-berlin-1988-04-22-23": {
+      "type": "event",
+      "file": "event_1988_fr.json"
+    },
+    "event-do-rady-jarocin-1988-08-03-06": {
+      "type": "event",
+      "file": "event_1988_ja.json"
     }
   },
   "venues": {
@@ -1183,6 +1227,10 @@
     "venue-palac-zofin-praha": {
       "type": "venue",
       "file": "venue_zo.json"
+    },
+    "venue-erloeserkirche-berlin": {
+      "type": "venue",
+      "file": "venue_er.json"
     }
   },
   "tours": {
@@ -1715,6 +1763,26 @@
     "source-punkeden-zofin-official-venue": {
       "type": "source",
       "file": "source_pu.json"
+    },
+    "source-do-rady-fruehlingsfest-archive": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-fruehlingsfest-interview": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-fruehlingsfest-venue": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-jarocin-memory": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-jarocin-program": {
+      "type": "source",
+      "file": "source_do.json"
     }
   }
 }
