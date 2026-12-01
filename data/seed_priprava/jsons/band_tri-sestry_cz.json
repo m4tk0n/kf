@@ -1,0 +1,60 @@
+[
+  {
+    "type": "band",
+    "key": "band-tri-sestry-cz",
+    "name": "Tři sestry",
+    "name_normalized": "tri sestry",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Pražská punková skupina založená v roce 1985. V zimě 1990 vystoupila jako předkapela obnoveného Huberta Macháně na koncertě v pivovarské restauraci ve Vratislavicích.",
+    "website_url": "https://www.trisestry.cz/",
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": 1985,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-hubert-machane-tri-sestry-vratislavice-1990-winter"
+    ],
+    "sources": [
+      {
+        "source_key": "source-tri-sestry-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "genre"
+        ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "retrospective_band_history",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "ČT Bigbít uvádí vznik skupiny v roce 1985 a pražský původ. Koncert ve Vratislavicích je doložen retrospektivním vyprávěním Huberta Macháně."
+  }
+]
