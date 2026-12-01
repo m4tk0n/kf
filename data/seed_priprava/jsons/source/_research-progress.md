@@ -139,7 +139,7 @@ Na výslovný pokyn byl proveden úplný kontrolní průchod diskografiemi všec
 | Kapela | ID | Položek po auditu |
 |---|---:|---:|
 | The Fialky | 00002 | 33 |
-| Totální nasazení | 00003 | 43 |
+| Totální nasazení | 00003 | 44 |
 | Nežfaleš | 00004 | 26 |
 | Deratizéři | 00005 | 15 |
 | Dilemma In Cinema | 00006 | 12 |
