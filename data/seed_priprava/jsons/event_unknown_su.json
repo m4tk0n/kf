@@ -1,0 +1,63 @@
+[
+  {
+    "type": "event",
+    "key": "event-hubert-machane-summer-jam-2001-rc-golet",
+    "name": "Summer Jam 2001 – RC Golet Liberec",
+    "name_normalized": "summer jam 2001 rc golet liberec",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "year": 2001,
+    "time_start": null,
+    "time_end": null,
+    "city": "Liberec",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-rc-golet-liberec",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Huberta Macháně v libereckém RC Golet v roce 2001, jehož záznam vyšel na CD Summer Jam 2001 Live. Přesné datum není doloženo.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "retrospective_live_recording",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-hubert-machane-summerjam2001",
+        "role": "retrospective_live_recording",
+        "supports": [
+          "year",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Název CD a klub jsou doloženy retrospektivní diskografií; den koncertu není uveden."
+  }
+]
