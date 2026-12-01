@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-houba-utulek-fest-usti-habrak-2005-06-17"
+      "event-houba-utulek-fest-usti-habrak-2005-06-17",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
     ],
     "sources": [
       {
@@ -38,6 +39,48 @@
           "name",
           "event_ids",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-bandzone",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-nasrot",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zputnik",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zatrest",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-znouzectnost",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
