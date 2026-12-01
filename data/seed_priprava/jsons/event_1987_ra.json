@@ -1,0 +1,64 @@
+[
+  {
+    "type": "event",
+    "key": "event-radegast-rockfest-ostrava-1987",
+    "name": "Rockfest – ostravské krajské kolo 1987",
+    "name_normalized": "rockfest – ostravske krajske kolo 1987",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrava",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Radegast se v prosinci 1987 zúčastnil ostravského krajského kola Rockfestu a získal postup do celostátního finále.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-radegast-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_band_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "bands",
+          "description",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Přesný den, konkrétní prostor a úplný program krajského kola nejsou v použitém zdroji uvedeny.",
+    "year": 1987
+  }
+]
