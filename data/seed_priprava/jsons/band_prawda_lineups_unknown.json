@@ -3030,18 +3030,21 @@
     "key": "band-davova-psychoza-unknown",
     "name": "Davová Psychóza",
     "name_normalized": "davova psychoza",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Bratislava",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk",
+      "hardcore punk"
+    ],
+    "genre": "punk",
     "genre_id": null,
-    "classification": "unclassified",
-    "description": null,
-    "website_url": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Slovenská punková a hardcore-punková kapela z Bratislavy, založená na jeseň 1987 bývalými členmi skupín Kota 22 a Ditruvit. Prvý koncert odohrala v lete 1988 v bratislavskom Muko klube spolu s Lord Alex a Mladé Rozlety. V roku 1989 nahrala prvé demo v štúdiu Opus, ktoré nikdy oficiálne nevyšlo. Debutový album Antropofóbia vyšiel v roku 1991, nasledovali Svet žaluje (1993), Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019). Kapela koncertovala po Československu, Rakúsku, Nemecku, Holandsku a ďalších krajinách. Po odchode speváka Jana Kassa do Austrálie v roku 2006 koncertovala len príležitostne; v roku 2025 absolvovala klubové turné po Slovensku, Česku a Rakúsku.",
+    "website_url": "http://davovapsychoza.punks.sk/",
     "facebook_url": null,
-    "bandzone_url": null,
+    "bandzone_url": "https://bandzone.cz/davovapsychoza",
     "instagram_url": null,
     "youtube_url": null,
     "bandcamp_url": null,
@@ -3050,17 +3053,207 @@
     "email": null,
     "logo_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1987,
     "members": [],
-    "discography": [],
+    "discography": [
+      {
+        "title": "Demo (Opus Studio)",
+        "year": 1989,
+        "type": "demo",
+        "format": [
+          "demo tape"
+        ],
+        "label": null,
+        "notes": "Prvé demo nahrané v októbri 1989; nikdy oficiálne nevydané."
+      },
+      {
+        "title": "Antropofóbia",
+        "year": 1991,
+        "type": "studio_album",
+        "format": [
+          "LP",
+          "CD",
+          "MC"
+        ],
+        "label": "Opus"
+      },
+      {
+        "title": "Svet žaluje",
+        "year": 1993,
+        "type": "studio_album",
+        "format": [
+          "LP",
+          "CD",
+          "MC"
+        ],
+        "label": "Davová Psychóza",
+        "notes": "Vlastná produkcia kapely. Kapelová biografia uvádza vydanie v decembri 1992, katalógy a Bandzone uvádzajú rok 1993; v diskografii je ponechaný katalógový rok 1993."
+      },
+      {
+        "title": "Kríza vedomia",
+        "year": 1998,
+        "type": "studio_album",
+        "format": [
+          "CD",
+          "LP"
+        ],
+        "label": "Masaryk's",
+        "notes": "Vydavateľská reedícia na CD a LP vyšla v roku 2012."
+      },
+      {
+        "title": "Zeměžluč / Davová psychóza",
+        "year": 2001,
+        "type": "split_EP",
+        "format": [
+          "7-inch EP"
+        ],
+        "label": "Papagájův hlasatel Records",
+        "notes": "Čtyři skladby Davovej Psychózy nahrané v januári 2001, vydané na spoločnom nosiči so Zeměžlučou."
+      },
+      {
+        "title": "Nakŕmte prežratých",
+        "year": 2004,
+        "type": "studio_album",
+        "format": [
+          "CD"
+        ],
+        "label": "Echo 77 Records"
+      },
+      {
+        "title": "1988–2003",
+        "year": 2004,
+        "type": "video_release",
+        "format": [
+          "DVD"
+        ],
+        "label": "Echo 77 Records",
+        "notes": "DVD k 15. výročiu kapely; obsahuje koncertné záznamy starej aj vtedajšej zostavy."
+      },
+      {
+        "title": "Greatest Shit Live",
+        "year": 2008,
+        "type": "live_compilation",
+        "format": [
+          "CD"
+        ],
+        "label": "DUNA"
+      },
+      {
+        "title": "Pakáreň – Antropofóbia",
+        "year": 2009,
+        "type": "reissue_compilation",
+        "format": [
+          "CD"
+        ],
+        "label": "Opus",
+        "notes": "Spoločné reedované vydanie Slobodnej Európy a Davovej Psychózy; nie nové štúdiové album."
+      },
+      {
+        "title": "Svet žaluje",
+        "year": 1999,
+        "type": "reissue",
+        "format": [
+          "CD"
+        ],
+        "label": null,
+        "notes": "Katalógové údaje uvádzajú samostatné reedované vydanie; presné vydavateľské údaje zatiaľ nie sú spoľahlivo potvrdené."
+      },
+      {
+        "title": "Davová Psychóza / Zeměžluč",
+        "year": 2014,
+        "type": "split_album",
+        "format": [
+          "LP"
+        ],
+        "label": "Papagájův hlasatel Records",
+        "notes": "Nový spoločný split LP; päť skladieb každej kapely. Odlišné vydanie od split EP z roku 2001."
+      },
+      {
+        "title": "Emancipácia",
+        "year": 2019,
+        "type": "studio_album",
+        "format": [
+          "LP",
+          "CD",
+          "digital"
+        ],
+        "label": "Papagájův hlasatel Records",
+        "notes": "Vydané 3. 11. 2019; desať skladieb."
+      },
+      {
+        "title": "Veselé dni pokrytecké",
+        "year": 1997,
+        "type": "unreleased_recording",
+        "format": [
+          "radio recording"
+        ],
+        "label": null,
+        "notes": "Vianočná skladba nahraná v roku 1997 a odvysielaná iba v rádiu Ragtime; nejde o komerčne vydané album alebo singel."
+      }
+    ],
     "event_ids": [
       "event-prawda-fest-pod-parou-trutnov-2022-07-28"
     ],
-    "sources": [],
-    "confidence": null,
+    "sources": [
+      {
+        "source_key": "source-davova-psychoza-bandzone",
+        "role": "band_profile_and_biography",
+        "supports": [
+          "formed",
+          "discography",
+          "members"
+        ]
+      },
+      {
+        "source_key": "source-davova-psychoza-czechmusic",
+        "role": "band_database",
+        "supports": [
+          "formed",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-davova-psychoza-bandcamp-emancipacia",
+        "role": "label_release",
+        "supports": [
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-davova-psychoza-musicbase",
+        "role": "discography_database",
+        "supports": [
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-davova-psychoza-phr-2015",
+        "role": "label_news",
+        "supports": [
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-davova-psychoza-tour-2025",
+        "role": "tour_and_current_lineup",
+        "supports": [
+          "members"
+        ]
+      },
+      {
+        "source_key": "source-davova-psychoza-history-hudbask",
+        "role": "band_history_and_live_review",
+        "supports": [
+          "description",
+          "discography"
+        ]
+      }
+    ],
+    "confidence": "high",
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Záznam založen pouze pro propojení doložené sestavy Prawda; samostatná identifikace a profil kapely zatím nejsou ověřeny."
+    "notes": "Aktuálna zostava doložená pri turné 2025: Jano Kassa – spev; Marcel Duchoň – gitara; Roman „Hulo“ Hulín – basgitara; Tibor „Cibi“ Adamec – bicie. Historické obsadenie: Roman Hlobeň „Klinec“ – basa (1987–1994); Martin Šebeň – bicie a ďalšie nástroje (1987–1998); Marcel Duchoň – gitara (od 1987); Ján Kassa – spev (od 1988); Rasťo Gore – basa (od 1995); Jakub Minárik – bicie (1998–2002); Tibor Adamec „Cibi“ – bicie (od 2002); Roman Hulín „Hulo“ – basa (od 2002). Členovia sú uvedení v poznámke, pretože seed zatiaľ nemá potvrdenú jednotnú štruktúru objektov members. V roku 1997 kapela nahrala skladbu Veselé dni pokrytecké, odvysielanú iba v rádiu Ragtime. Zachované pôvodné ID kapely a väzba na event Prawda / Pod Parou 2022."
   },
   {
     "type": "band",
