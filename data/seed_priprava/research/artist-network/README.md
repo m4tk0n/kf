@@ -122,3 +122,11 @@ Aktuální počty: 37 kapel, 15 akcí, 12 míst, 63 zdrojů.
 - Další krok: zpracovat zbývajících 13 položek archivu Vision Days z roku 2026, vždy ověřit účast v detailu akce a uložit kompletní line-up.
 
 Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
+
+
+## Pokračování – Vision Days (1. 12. 2026)
+
+- Oficiální kalendář Vision Days byl znovu projit; jako další konkrétní akce byl ověřen festival Tři sestry 41 let Open Air (22.–23. 5. 2026).
+- Potvrzen čas Vision Days 17:05–17:50 z oficiálního programu a skutečné odehrání oficiálním videem kapely.
+- Čtyři zdroje byly uloženy a připojeny k profilu kapely. Další krok: vytvořit festivalový event včetně všech 13 účinkujících a místa; následně zpracovat Něco jako Punk do Police a další koncerty.
+- Produkční import zůstává zakázán.
