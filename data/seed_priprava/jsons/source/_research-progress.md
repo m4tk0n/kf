@@ -183,7 +183,7 @@ Všechny změny zůstávají pouze v `data/seed_priprava/`; produkční import n
 
 ### Zdroje a kontrola
 
-- Nový source profil: `jsons/source/source_tour_edges_2026.json`; obsahuje 17 záznamů událostí a míst s vazbami na eventy, venues, kapely a turné.
+- Nový source profil: `jsons/source/source_tour_edges_2026.json`; obsahuje 18 záznamů událostí a míst s vazbami na eventy, venues, kapely a turné.
 - Aktualizovány `_tour.json`, `_index_event_2026.json`, `_index_venue.json`, `_counters.json` a tento checkpoint.
 - Hloubka větve Deratizéři → zastávka DERATIZAČNÍ ZOO TOUR → další zastávky stejného turné je nejvýše 3 hrany. Dál se z těchto zastávek nepokračuje bez založení samostatné větve od nové prioritní kapely.
 - MACHI 50 je propojeno s již existujícími profily čtyř kapel; jeho další vazby jsou otevřenou větví.
