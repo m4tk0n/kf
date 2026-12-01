@@ -34,7 +34,10 @@
     "event_ids": [
       "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
       "event-antifest-svojsice-2004-08-06-07",
-      "event-hubert-machane-antifest-svojsice-2002-08-02"
+      "event-hubert-machane-antifest-svojsice-2002-08-02",
+      "event-do-rady-20-let-bilina-2007-09-01",
+      "event-do-rady-zputnik-znc-bilina-kd-fontana-2011-04-15",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
     ],
     "sources": [
       {
@@ -65,6 +68,83 @@
       {
         "source_key": "source-antifest-2002-freedland",
         "role": "historical_festival_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-novinky-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-plexis-archive-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fontana-2011-zputnik",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fontana-2011-znouzectnost",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-bandzone",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-nasrot",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zputnik",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-zatrest",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-znouzectnost",
+        "role": "event_lineup_or_concert_archive",
         "supports": [
           "event_ids"
         ]
