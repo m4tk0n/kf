@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-hubert-machane-antifest-svojsice-2002-08-02"
+      "event-hubert-machane-antifest-svojsice-2002-08-02",
+      "event-umrti-sida-fest-plzen-bilej-medved-2019-02-02"
     ],
     "sources": [
       {
@@ -44,6 +45,20 @@
         "role": "festival_photo_archive",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-sas",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
           "event_ids"
         ]
       }
