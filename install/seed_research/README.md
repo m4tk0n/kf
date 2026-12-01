@@ -779,7 +779,7 @@ Při každém zápisu se vychází z aktuálního výzkumného SQL schématu v `
 
 Základní SQL pole: `name`, `name_normalized`, `country_code`, `city_id`, `city`, `genre_id`, `genre`, `description`, `website`, `facebook_url`, `bandzone_url`, `confidence`, `status`, `matched_band_id`. Migrace `003_seed_identity_verification.sql` doplňuje ověřovací stav a datum ověření webu, Facebooku a Bandzone.
 
-V JSON se navíc drží podle dostupnosti: `phone`, `email`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`, `members[]`. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
+V JSON se navíc drží podle dostupnosti: `phone`, `email`, `logo_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `spotify_url`, `aliases[]`, `formed`. Informace o současných i bývalých členech patří výhradně do souvislého textu `description.text`; samostatné pole `members` se nevytváří. Město a země se ukládají samostatně; `country_code` je ISO 3166-1 alpha-2. `city_id` a `genre_id` zůstávají null, dokud nejsou spolehlivě namapované na číselníky.
 
 ### Místo – mapování na `seed_venues`
 
@@ -808,7 +808,7 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - První koncert kapely je samostatný důležitý údaj. Pokud je známé datum, místo a program, propojí se s odpovídajícím event záznamem. Pokud je doloženo jen přibližné období nebo město, popiš přesně tuto míru jistoty a nevytvářej falešně přesné datum ani venue.
 - Rozlišuj první koncert kapely vůbec, první veřejné vystoupení, koncertní premiéru konkrétní sestavy a první koncert po obnovení činnosti. Nezaměňuj je.
 - Každé tvrzení v historickém popisu musí mít zdroj v poli `sources` profilu kapely; zdroje musí uvádět, které údaje podporují.
-- Strukturovaná data (např. `formed`, `city`, `members`, `event_ids`) zůstávají samostatně. Popis je doplňuje, nenahrazuje je.
+- Strukturovaná data (např. `formed`, `city`, `event_ids`) zůstávají samostatně. Informace o členech se zapisují pouze do `description.text`, nikoli do samostatného pole.
 - Pokud současný datový formát kapely nemá samostatné pole `description`, použij existující pole `notes`; nepřidávej nové klíče bez kontroly a sjednocení formátu.
 - Tato pravidla platí pro každou kapelu v síti, včetně nově objevených CZ/SK kapel v rozsahu aktivní hloubky. U zahraničních kapel zapsaných pouze jako účinkující se historie samostatně nerozvíjí.
 
