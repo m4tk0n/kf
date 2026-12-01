@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-radegast-majales-pardubice-1990-05-01"
+      "event-radegast-majales-pardubice-1990-05-01",
+      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
     ],
     "sources": [
       {
@@ -36,6 +37,13 @@
         "role": "contemporary_event_listing",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-barvy-leta-2005-radio-prague",
+        "role": "contemporary_event_report",
+        "supports": [
           "event_ids"
         ]
       }
