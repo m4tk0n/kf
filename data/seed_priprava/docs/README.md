@@ -15,7 +15,7 @@ Cílem je vybudovat propojenou, deduplikovanou a doložitelnou síť kapel, konc
 - Sdílená akce má jedno event ID, i když se objeví v archivech více kapel.
 - Historické fyzické adresy míst jsou samostatná místa, pokud jde o odlišné prostory.
 - Výzkum pokračuje rekurzivně až do hloubky 10 hran od příslušného kořene.
-- **Aktuální prioritní kořeny a pořadí práce** jsou vedeny v `research/artist-network/README.md`; aktivní konkrétní větev je vždy určena polem `active_root` v `jsons/_status.json`. Nové zadání může otevřít samostatný kořen, aniž by se tím měnil historický stav ostatních větví.
+- **Aktuální prioritní kořeny a pořadí práce** jsou vedeny v `research/artist-network/README.md` a živém checkpointu `docs/research-progress.md`. Nové zadání může otevřít samostatný kořen, aniž by se tím měnil historický stav ostatních větví.
 
 ## 2. Rozsah výzkumu
 
@@ -81,7 +81,6 @@ data/seed_priprava/
 │   │   └── <YYYY-MM-DD>_<slug>_<id>.json
 │   ├── venue/
 │   │   └── venue_*_<id>.json
-│   ├── source_*.json
 │   ├── _index_band.json
 │   ├── _index_event_YYYY.json
 │   ├── _index_venue.json
@@ -94,7 +93,7 @@ data/seed_priprava/
 - `band/`, `event/` a `venue/` obsahují vlastní katalogové záznamy.
 - Pomocné indexy nejsou nahrazeny jedním společným indexem: kapely mají `_index_band.json`, místa `_index_venue.json` a akce samostatný `_index_event_YYYY.json` pro každý rok.
 - `_counters.json` uchovává číselné řady ID pro `band`, `venue`, `tour` a `event`.
-- Zdroje jsou uloženy v kořenových souborech `source_*.json`; v aktuální struktuře není samostatný `_index_source.json`.
+- Zdroje jsou součástí jednotlivých entit v poli `sources[]` (typicky objekt s `url` a `note`); samostatné soubory ani source index se v aktuální struktuře nepoužívají.
 - Soubor `_status.json` ani společný `_index.json` nejsou součástí aktuálního indexovacího systému.
 - Starší odkazy na společný index v historických denících popisují předchozí způsob práce, nikoli současnou strukturu.
 - Produkční databáze a produkční import jsou mimo tento katalog.
@@ -104,7 +103,7 @@ data/seed_priprava/
 - **Kapely:** ukládají se do `jsons/band/`. Každý profil má stabilní číselné ID a vlastní soubor; přesnou cestu určuje položka v `_index_band.json`.
 - **Akce:** ukládají se do `jsons/event/`. Soubor obsahuje datum, normalizovaný název a stabilní číselné ID. Akce se indexují podle roku v samostatných souborech `_index_event_YYYY.json`.
 - **Místa:** ukládají se do `jsons/venue/`; přesnou cestu a číselné ID určuje `_index_venue.json`.
-- **Zdroje:** ukládají se do kořenových souborů `source_*.json`, rozdělených podle zavedené skupinové konvence. Zdrojové reference se ověřují přímo podle stabilního source ID v těchto souborech.
+- **Zdroje:** ukládají se přímo do pole `sources[]` u kapely, akce nebo místa. Každá položka obsahuje URL a poznámku, co konkrétně dokládá; stejný zdroj se může objevit u více entit.
 - **Turné:** používají vlastní záznamy a číselnou řadu `tour` v `_counters.json`. Před zápisem ověř aktuální soubory a existující konvenci; nevytvářej nový index bez opory v adresáři.
 - Každý datový záznam musí mít stabilní ID podle aktuálního schématu daného typu. Neznámé hodnoty zůstávají null nebo prázdné podle schématu.
  
@@ -117,27 +116,27 @@ data/seed_priprava/
 - `_counters.json` je zdrojem dalšího číselného ID. Před založením záznamu načti čítač příslušného typu; ID nepřiděluj odhadem ani podle počtu položek.
 - Po změně záznamu aktualizuj odpovídající typový index. Při založení nového záznamu aktualizuj také příslušný čítač. U akcí aktualizuj pouze index jejich roku.
 - Cesty v indexech musí ukazovat na existující soubory a každé ID musí být jedinečné v rámci typu.
-- Zdroje se kontrolují vyhledáním source ID v souborech `source_*.json`; nevytvářej pro ně neexistující index.
+- Zdroje se kontrolují přímo v poli `sources[]` u každé dotčené entity; nehledej samostatné source ID ani nevytvářej source index.
  
 ### 4.5 Formát záznamů a vazby
 
-- Každý objekt kapely, akce, místa a zdroje musí mít stabilní `key`; turné používá stabilní `tour_id`.
+- Každý objekt kapely, akce a místa používá stabilní číselné `id`; turné používá vlastní stabilní identifikátor podle aktuálního schématu.
 - Kapela obsahuje profilové údaje, členy, diskografii v poli `discography` a vazby na eventy/zdroje podle jednotného schématu. Diskografie se neukládá do samostatných souborů.
 - Event obsahuje datum nebo rozsah, město, zemi, stav, venue ID, účinkující, časy vystoupení a zdroje, pokud jsou doložené.
 - Venue obsahuje název, město, stát, adresu, GPS, kontakty a zdroje; neověřené hodnoty zůstávají `null`.
 - Tour obsahuje stabilní `tour_id`, společný `name`, nepovinné `url` a pole `stops` se stabilními `key` eventů. Všechna turné jsou v jediném `tour.json`.
-- Source obsahuje `url`, typ, datum kontroly a pole `links[]`; každá vazba uvádí `entity_key`, `entity_type`, `field_name` a konkrétní `evidence`.
+- Každá položka `sources[]` obsahuje konkrétní `url` a `note`, která vysvětluje, co zdroj dokládá. Důkazní vazba se eviduje u entity, kterou zdroj podporuje.
 - Zpětné vazby (například event IDs u kapely) se udržují konzistentní s primárními vazbami. Po každé dávce se ověří obě strany vztahu.
-- Jeden zdroj může dokládat více záznamů; zdroj se neduplikuje jen kvůli tomu, že je použit u více entit.
+- Jeden zdroj může dokládat více záznamů; jeho URL a poznámku lze uvést v `sources[]` u každé relevantní entity.
 
 ### 4.6 Pravidla práce se soubory
 
 1. Načti `_counters.json` a příslušný typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`.
-2. Ověř, zda záznam již neexistuje; u zdrojů projdi odpovídající soubory `source_*.json`.
+2. Ověř, zda záznam již neexistuje; u zdrojů projdi `sources[]` v dotčených profilech, akcích a místech.
 3. Aktualizuj existující záznam nebo založ nový soubor ve správném podadresáři podle zavedeného názvosloví a schématu.
 4. Aktualizuj všechny dotčené obousměrné vazby.
 5. Ulož datový soubor a následně odpovídající typový index; při novém ID aktualizuj také `_counters.json`.
-6. Ověř jedinečnost ID, všechny reference, zdroje, povinná pole a existenci cest v indexech.
+6. Ověř jedinečnost ID, všechny reference, položky `sources[]`, povinná pole a existenci cest v indexech.
 7. Aktualizuj průběžný deník `research-progress.md` a ulož změny do GitHubu po malých ověřitelných jednotkách.
 8. Nezaváděj společný `_index.json`, `_status.json` ani nový typ indexu, pokud jej aktuální adresář a schéma nepoužívají.
 9. Do produkce se nic neimportuje. SQL pending se připravuje až samostatně z ověřených souborů a pouze pro instalační seed.
@@ -153,14 +152,14 @@ data/seed_priprava/
 
 Po každé výzkumné dávce zkontrolovat:
 
-- jedinečnost všech band/event/venue/tour/source ID;
+- jedinečnost číselných ID kapel, akcí a míst; jedinečnost ID turné podle jeho schématu;
 - neexistenci duplicit stejné fyzické akce nebo místa;
 - platnost všech odkazů mezi entitami;
 - existenci zdrojů u nových údajů a vazeb;
 - konzistenci zpětných vazeb;
 - správné stavy `pending`, `announced`, `cancelled` nebo jiný definovaný stav;
 - správné rozlišení festivalových ročníků, dnů a turné;
-- velikost každého souboru a správnost `_index.json`;
+- velikost každého souboru a správnost typových indexů `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json`;
 - skutečnost, že se nezměnila produkční databáze ani produkční katalog.
 
 Chybějící venue, lineup nebo čas se nesmí automaticky doplnit odhadem. Kontrola integrity má chybu nebo mezeru nahlásit, nikoli ji maskovat.
