@@ -16,7 +16,7 @@
     "venue_key": "venue-antifest-svojsice",
     "address": null,
     "postal_code": null,
-    "description": "Dvoudenní Antifest ve Svojšicích 6.–7. srpna 2004. Normalizován celý program Leniwiec a doplněn Záviš z fotogalerie; fotodokumentace potvrzuje páteční účast Huberta Macháně a GBH a sobotní účast Znouzectnosti. U dalších kapel je den ponechán neznámý, pokud jej fotogalerie jednoznačně neuvádí.",
+    "description": "Dvoudenní Antifest ve Svojšicích 6.–7. srpna 2004. Normalizován celý program Leniwiec a doplněni účinkující z fotogalerie; line-up obsahuje 44 kapel. Fotodokumentace rozlišuje páteční a sobotní část, u dalších kapel je den ponechán neznámý.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -457,6 +457,16 @@
         "time_start": null,
         "time_end": null,
         "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-no-side-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
       }
     ],
     "event_status": "occurred",
@@ -494,6 +504,6 @@
         ]
       }
     ],
-    "notes": "Line-up obsahuje 43 účinkujících. U kapel, které fotogalerie rozlišuje, je uveden pátek 6. 8. (day=1) nebo sobota 7. 8. (day=2); u ostatních je den null. Časy vystoupení ani pořadí kapel nejsou v použitých zdrojích doloženy. Leniwiec uvádí celý program; Musicphoto potvrzuje fotograficky doložené účasti."
+    "notes": "Line-up obsahuje 44 účinkujících. U 18 kapel fotogalerie rozlišuje pátek 6. 8. (day=1), u 17 sobotu 7. 8. (day=2); u 9 dalších je den null. Časy vystoupení ani pořadí kapel nejsou v použitých zdrojích doloženy. Leniwiec uvádí úplný program; Musicphoto potvrzuje fotograficky doložené účasti."
   }
 ]
