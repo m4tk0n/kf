@@ -2,20 +2,20 @@
   {
     "type": "event",
     "key": "event-do-rady-first-concert-prague-1987-11",
-    "name": "První koncert Do řady! – Národní dům Praha (listopad 1987)",
-    "name_normalized": "prvni koncert do rady narodni dum praha listopad 1987",
-    "event_type": "festival",
-    "date_from": null,
-    "date_to": null,
+    "name": "První koncert Do řady! – Lidový dům Žižkov, 14. 11. 1987",
+    "name_normalized": "prvni koncert do rady lidovy dum zizkov 1987",
+    "event_type": "concert",
+    "date_from": "1987-11-14",
+    "date_to": "1987-11-14",
     "time_start": null,
     "time_end": null,
     "city": "Praha",
     "country": "Czechia",
     "country_code": "CZ",
-    "venue_key": null,
+    "venue_key": "venue-lidovy-dum-zizkov",
     "address": null,
     "postal_code": null,
-    "description": "První vystoupení kapely Do řady! se podle profilu České televize uskutečnilo v listopadu 1987 v Národním domě v Praze. Kapela odehrála přibližně šest vlastních skladeb a jednu coververzi Siouxsie & The Banshees.",
+    "description": "První koncert Do řady! se podle historického profilu Strilek Records uskutečnil 14. 11. 1987 v Lidovém domě na Žižkově v Praze. Kapela měla na repertoáru šest skladeb a coververzi Siouxsie. Česká televize uvádí první koncert v listopadu 1987 v pražském Národním domě; rozpor v označení prostoru je zachován v poznámce.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -42,25 +42,35 @@
     "confidence": "medium",
     "status": "pending",
     "matched_event_id": null,
-    "verification_level": "historical_source",
+    "verification_level": "historical_band_profile_and_venue_identification",
     "checked_at": "2026-12-01",
     "sources": [
       {
-        "source_key": "source-do-rady-ct-bigbit",
-        "role": "historical_event_source",
+        "source_key": "source-do-rady-strilek-history",
+        "role": "historical_band_profile",
         "supports": [
           "name",
           "date_from",
-          "date_to",
           "city",
           "venue_key",
           "bands",
-          "event_status",
-          "description"
+          "description",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-ct-bigbit",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "description",
+          "event_status"
         ]
       }
     ],
-    "notes": "Přesný den, konkrétní Národní dům (Praha má více historických objektů s tímto názvem) a další účinkující nejsou doloženi. Venue proto není přiřazeno; není možné rozhodnout mezi konkrétními Národními domy.",
+    "notes": "Strilek Records uvádí přesný den 14. 11. 1987 a místo Lidový dům na Žižkově. ČT Bigbít potvrzuje listopad 1987, ale místo označuje jako Národní dům v Praze. Na Žižkově existují dva odlišné objekty: Lidový dům, Roháčova 132/15, a Národní dům, Bořivojova 1216/53. Prozatím je jako místo použito konkrétnější tvrzení Strilek Records; rozpor zůstává výslovně zaznamenán a venue má střední jistotu.",
     "year": 1987
   }
 ]
