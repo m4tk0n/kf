@@ -1,0 +1,65 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-a-park-ledarny-branik",
+    "name": "A-park Ledárny Braník",
+    "name_normalized": "aparkledarnybranik",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Ledařská, 147 00 Praha 4 – Braník",
+    "postal_code": "14700",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní festivalový areál A-park v prostoru Branických ledáren v pražském Braníku.",
+    "operator": null,
+    "venue_type": "outdoor_venue",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.93,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-a-park-ledarny-official-event",
+        "role": "official_event_venue_information",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-a-park-ledarny-goout-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code"
+        ]
+      },
+      {
+        "key": "source-tri-sestry-41-openair-official-program",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "official_event_and_venue_profile",
+    "notes": "Přesné číslo popisné ani GPS nebyly spolehlivě ověřeny; adresa je ponechána na úrovni ulice."
+  }
+]
