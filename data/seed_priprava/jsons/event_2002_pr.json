@@ -89,5 +89,137 @@
       }
     ],
     "notes": "Archiv odehraných koncertů Houby uvádí 27. 9. 2002, Třebíč, KD Borovina a v poli dalších účinkujících JT, Prawda, Lef. Zkratky JT a Lef ponechány přesně podle zdroje; jejich identita není ověřena."
+  },
+  {
+    "type": "event",
+    "key": "event-prawda-rock-na-valniku-slany-2002-08-31",
+    "name": "Rock na Valníku 2002",
+    "name_normalized": "rock na valniku 2002",
+    "event_type": "festival",
+    "date_from": "2002-08-31",
+    "date_to": "2002-08-31",
+    "year": 2002,
+    "time_start": null,
+    "time_end": null,
+    "city": "Slaný",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Letní kino Slaný",
+    "postal_code": null,
+    "description": "Třetí ročník festivalu Rock na Valníku. Ročenka města Slaný uvádí Prawdu jako jednu ze čtyř zahraničních skupin.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": "RSC Čechie Slaný",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-sanov-1-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-n-v-u-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-jaksi-taksi-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-totalni-nasazeni-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-cizsmaskandur-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-prawda-unknown",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-cancelled-unknown",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-plus-minus-unknown",
+        "role": "performer",
+        "sort_order": 8,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "municipal_historical_chronicle",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prawda-rock-valnik-2002",
+        "role": "municipal_historical_chronicle",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Ročenka města Slaný uvádí 31. 8. 2002 třetí ročník festivalu v areálu letního kina. Výslovně jmenuje čtyři zahraniční skupiny: Cizsmaskandur, Prawda, Cancelled a Plus minus; mezi českými skupinami uvádí Šanov 1, N.V.Ú., Jaksi taksi a Totální nasazení. Jde o doloženou část lineup, nikoli úplný seznam."
   }
 ]
