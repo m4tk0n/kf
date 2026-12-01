@@ -139,6 +139,10 @@
     "band-elektricka-svine-cz": {
       "type": "band",
       "file": "band_elektricka-svine_cz.json"
+    },
+    "band-klec-cz": {
+      "type": "band",
+      "file": "band_klec_cz.json"
     }
   },
   "events": {
@@ -221,6 +225,10 @@
     "event-radegast-prostejov-cechovice-1990": {
       "type": "event",
       "file": "event_1990_ra.json"
+    },
+    "event-radegast-ostrava-druzba-unknown-date": {
+      "type": "event",
+      "file": "event_unknown_ko.json"
     }
   },
   "venues": {
@@ -444,6 +452,10 @@
       "file": "source_radegast.json"
     },
     "source-radegast-voknoviny-1990": {
+      "type": "source",
+      "file": "source_radegast.json"
+    },
+    "source-radegast-ct-klec-druzba": {
       "type": "source",
       "file": "source_radegast.json"
     }
