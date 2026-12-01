@@ -1140,3 +1140,9 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - **Otevřené stopy bez založení eventu:** Do řady! má video z Fest Pod Parou 2022 (29. 7. 2022), ale katalog uvádí 48 kapel a kompletní line-up nebyl přepsán; video z Izerbejdzan Punk Eko Festu v Pobiedně (25. 8. 2023) potvrzuje vystoupení, ale chybí kompletní line-up a přesné místo. Obě stopy jsou uloženy jako zdroje, nikoli jako neúplné eventy.
 - **Konflikt pro 12. 12. 2026:** jeden listing uvádí Punková třicítka v Hospoda Tachovská v Plzni od 16:00 se sedmi kapelami; druhý uvádí Punk & Oi! Advent v Bartholomeus v Teplicích od 17:00 s devíti kapelami. Do řady! figuruje v obou, což je časově i geograficky rozporné. Oba zdroje jsou uložené jako pending; event zatím nebyl založen.
 - Další krok: vyřešit 2026 termín, dohledat úplný line-up pro Fest Pod Parou 2022 a Izerbejdzan 2023, poté pokračovat 2025–2026 a vrátit se k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve zůstává 2 hrany.
+
+
+### Do řady! – budoucí koncert 11. 12. 2026 (doplněno 1. 12. 2026)
+
+- **11. 12. 2026 – Tradiční punkrock koncert v Huháči, Chomutov.** Vikendo uvádí kompletní line-up Do řady!, Legalizace a Station Beggars a adresu Huháč, 28. října 1068/13. Založen event event-do-rady-huhac-chomutov-2026-12-11 se stavem scheduled; přesný čas začátku není uveden. Doplněna ověřená adresa již existujícího venue Huháč a minimální profil Station Beggars.
+- Dvě rozporné nabídky na 12. 12. 2026 (Plzeň vs. Teplice) zůstávají pending bez eventu. Nebyla provedena domnělá deduplikace ani vybrána jedna varianta bez potvrzení pořadatele.
