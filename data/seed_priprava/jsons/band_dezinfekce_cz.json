@@ -13,8 +13,8 @@
     ],
     "genre": "hardcore punk",
     "genre_id": null,
-    "classification": "unclassified",
-    "description": "Účinkující doložený v programu akce event-telex-dezinfekce-z-niceho-nic-dk-slavie-2012-09-15; další profilové údaje nejsou ověřeny.",
+    "classification": "priority_cz_sk_punk",
+    "description": "Českobudějovická hardcore-punková kapela založená na podzim 1991. Hraje rychlý, tvrdý hardcore punk s českými texty; kapela zůstává aktivní a vydává vlastní nahrávky.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -26,7 +26,7 @@
     "email": null,
     "logo_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1991,
     "members": [],
     "discography": [],
     "event_ids": [
@@ -34,17 +34,55 @@
     ],
     "sources": [
       {
-        "source_key": "source-telex-punkcz-slavie-2012",
-        "role": "event_program",
+        "source_key": "source-dezinfekce-bandzone-profile",
+        "role": "official_band_profile",
         "supports": [
           "name",
+          "city",
+          "country",
+          "genre",
+          "formed",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-bandcamp",
+        "role": "official_band_profile",
+        "supports": [
+          "formed",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-darkzin",
+        "role": "concert_archive_and_band_profile",
+        "supports": [
+          "formed",
           "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-czechblade-2015",
+        "role": "historical_profile_and_discography",
+        "supports": [
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-dezinfekce-fobiazine-2011",
+        "role": "historical_profile",
+        "supports": [
+          "formed",
+          "members",
+          "discography"
         ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Podpůrný profil založený pro úplný line-up; další koncertní historie se nerozvíjí bez samostatného prioritního zařazení."
+    "notes": "Historický profil potvrzuje založení na podzim 1991 v Českých Budějovicích. V roce 2015 odešel po šestnácti letech bubeník Flashka a nahradil jej Lukáš. Bandcamp uvádí současnou sestavu v původním zápisu: pufffy/karel-g,voc; maxeek-bg,voc; lou.cass-dr. Bez dalšího ověření nejsou přezdívky a nástrojové role rozdělovány na samostatné osoby. Koncertní archiv Darkzin obsahuje řadu dalších kandidátních akcí, včetně Slovenska; ty je nutné samostatně ověřit a propojit s existujícími eventy. Zachována původní vazba na ohlášený koncert Telexu v DK Slavie 15. 9. 2012."
   }
 ]
