@@ -199,3 +199,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidán open-air koncert 30. 7. 2026 na venkovní scéně Melodky na Střeláku; propojeny Totální nasazení a Vision Days, včetně časů setů.
 - Aktuální adresa je ověřena oficiálním webem klubu; starší adresa z Darkzinu nebyla převzata.
 - Skutečné odehrání zůstává neověřené. Produkční import zakázán.
+
+
+## Vision Days 2026 – šest nových eventů (1. 12. 2026)
+
+- Běh žatecké 11° (6. 6., Žatecký pivovar) – Stamp Out System, Falešný Hulič, RattenWut, Vision Days.
+- Brněnecfest XXV (4. 7., areál hasičského hřiště za teplárnou) – kompletní line-up a rozpor dvou harmonogramů uložen; otevřen úkol k vyřešení.
+- Bez Šance Fest XII (24.–25. 7., Hospůdka U Pavla, Zděřina) – 18 kapel a časy.
+- Valník No. 27 (21.–22. 8., Letní kino Slaný) – 28 kapel a oficiální časy setů.
+- Upside Down!cz Fest no.2 (17. 10., Music Club Kotelna) – 10 účinkujících; rozpor městského kalendáře a ticketingu ohledně Upside Down!cz zaznamenán.
+- Krásný Volant fest 2026 (14. 11., ABC Klub Pardubice) – osm účinkujících.
+- Všech šest eventů má `event_status: unknown`; bez post-event důkazů jsou účasti `announced`. Nové neověřené profily jsou `unclassified`. Produkční import zakázán.
