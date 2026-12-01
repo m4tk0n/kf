@@ -762,3 +762,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Doplněn profil Klec jako unclassified a zpětné vazby účastníků.
 - Stará Lysá: Plexis archiv uvádí 7. 9. 1985; Bandzone Radegastu potvrzuje živý záznam ze Staré Lysé 1985 s FPB a Plexis; Fobiazine uvádí 4. 10. 1985 a čtyři kapely. Konflikt dat zůstává otevřený.
 - Aktuální katalog: **36 kapel, 21 akcí, 10 míst, 46 zdrojů, 0 turné**. Produkční import zakázán.
+
+
+## Rekurzivní propojení Radegast → Masomlejn (2026-12-01)
+
+- Jiří „Bobeš“ Prokš a Dana Kalous působili v Radegastu a následně v havířovském Masomlejnu; ČT uvádí založení Masomlejnu Martinem Lukášem v roce 1986 a žánrové zařazení crazy punk.
+- Masomlejn byl přidán jako samostatný prioritní kořen `band-masomlejn-cz`.
+- Zapsány akce Mixuláš 1986 (S-klub Olomouc), Branky u Valmezu 1986, Havířov duben 1987 a ostravské krajské kolo Rockfestu 1989. Přesná data a místa zůstávají null tam, kde je zdroje neuvádějí.
+- Venue S-klub je samostatné místo; historická adresa pro rok 1986 není ověřena.
+- Katalog: **37 kapel, 25 akcí, 11 míst, 49 zdrojů, 0 turné**. Produkční import zakázán.
