@@ -823,5 +823,195 @@
       }
     ],
     "notes": "Recenze uvádí, že Volant nedorazil, Yellow Leaf mělo poruchu auta a No Sympathy nemohli hrát; tyto kapely proto nejsou v lineupu."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-face-of-dali-deratizeri-snad-slany-2003-06-14",
+    "name": "Face of Dalí + Deratizéři + Houba + SNAD – letní kino",
+    "name_normalized": "face of dal deratiz i houba snad letn kino",
+    "event_type": "concert",
+    "date_from": "2003-06-14",
+    "date_to": "2003-06-14",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Slaný",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v letním kině ve Slaném. V pořadí vystoupili Face of Dalí, Deratizéři, Houba a SNAD.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-face-of-dali-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-deratizeri-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-snad-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-slany-ustek-fest-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí všech čtyř kapel potvrzuje dobová recenze."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-volant-sex-deviants-zpraku-nvu-ustek-2003-06-14",
+    "name": "Volant + Houba + Sex Deviants + Zpraku! + N.V.Ú. – Kulturák",
+    "name_normalized": "volant houba sex deviants zpraku n v kultur k",
+    "event_type": "concert",
+    "date_from": "2003-06-14",
+    "date_to": "2003-06-14",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Úštěk",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Kulturáku v Úštěku. V pořadí vystoupili Volant, Houba, Sex Deviants, Zpraku! a N.V.Ú. Hřebík z No Sympathy si s Houbou ještě zahrál po jejím setu.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-volant-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sex-deviants-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zpraku-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-nvu-cz",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-slany-ustek-fest-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Dobová recenze potvrzuje pořadí kapel; Hřebík z No Sympathy je zmíněn jako host při společném hraní s Houbou, nikoli jako samostatný koncert No Sympathy."
   }
 ]
