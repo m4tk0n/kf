@@ -1,77 +1,119 @@
 # K&F – aktuální stav rekurzivního výzkumu
 
-> **Jediný autoritativní checkpoint.** Při každém pokračování výzkumu nejprve načti tento soubor. Starší stavové záznamy v jiných dokumentech nejsou zdrojem aktuálního stavu.
+> **Jediný autoritativní checkpoint.** Při každém pokračování výzkumu nejprve načti tento soubor. Ostatní výzkumné dokumenty jsou podpůrný archiv, nikoli aktuální stav.
 
 ## Základní údaje
 
-- **Aktualizováno:** 1. 12. 2026
-- **Aktivní větev:** Hrdinové nové fronty (HNF)
-- **Klíč kořene:** `band-hrdinove-nove-fronty-cz`
-- **Aktuální úkol:** HNF – Rockfest 87 → F.P.B. → Punkový parník 1985
-- **Požadovaná maximální hloubka:** 3 hrany
-- **Pravidlo nových kapel:** ihned založit úplný profil včetně všech známých údajů a vazeb; chybějící údaje evidovat a průběžně doplňovat
-- **Stav větve:** kontrola úplnosti katalogových zápisů před pokračováním
+- **Aktualizováno:** 2. 12. 2026
+- **Dokončená pracovní jednotka:** PUNKROCK ON THE ROAD – TOUR 2026
+- **Klíč turné:** `tour-punkrock-on-the-road-2026`
+- **ID turné:** `00001`
+- **Stav:** vytvořeno a zapsáno do seed databáze; ověřit indexy a obousměrné vazby před navazující prací
+- **Rozsah:** 11 samostatných zastávek od 14. 2. do 17. 4. 2026
+- **Hlavní kapely:** The Fialky, Totální nasazení, Nežfaleš
+- **Další doložení účinkující:** Deratizéři, Dilemma In Cinema, Beautiful Bastards; Peshata pouze na plzeňské zastávce
+- **Produkční import:** zakázán; produkční data nebyla měněna
 
-## Kde navázat
+## Zapsaná data
 
-Tříhranná výzkumná cesta byla dříve označena jako zpracovaná. Není však potvrzeno, že všechny její výsledky byly úplně zapsány do katalogu. Než se začne další větev, ověř u HNF propojení na Rockfest 87, F.P.B. a Punkový parník 1985.
+### Turné a zastávky
 
-**Nejbližší konkrétní krok:** porovnat doložené hrany této větve s existujícími profily kapel, akcí a míst, jejich vztahy, zdrojovými profily a indexy. Doplnit pouze chybějící ověřené údaje. Již hotové rešerše neopakovat.
+- Soubor turné: `data/seed_priprava/jsons/_tour.json`
+- Turné má ID `00001` a obsahuje chronologicky seřazené event ID `00002` až `00012`.
+- Každý z 11 event profilů má jako první pole `tour_id: "00001"`.
+- Každá zastávka je samostatný event; místo, sestava, pořadí a časy jsou pouze v event profilu.
 
-## Další kořeny ve frontě
+| ID eventu | Datum | Město | Venue ID |
+|---|---|---|---|
+| 00002 | 2026-02-14 | Plzeň | 00002 |
+| 00003 | 2026-02-27 | Volyně | 00003 |
+| 00004 | 2026-03-13 | Teplice | 00004 |
+| 00005 | 2026-03-14 | Bratislava | 00005 |
+| 00006 | 2026-03-20 | České Budějovice | 00006 |
+| 00007 | 2026-03-21 | Praha | 00007 |
+| 00008 | 2026-03-27 | Zlín | 00008 |
+| 00009 | 2026-03-28 | Brno | 00009 |
+| 00010 | 2026-04-10 | Pardubice | 00010 |
+| 00011 | 2026-04-11 | Liberec | 00011 |
+| 00012 | 2026-04-17 | Karlovy Vary | 00012 |
 
-Po dokončení kontroly aktivní větve pokračovat v tomto pořadí:
+### Nové profily kapel
 
-1. Bon Pari — `band-bon-pari-cz`
-2. Soukromey pozemek — `band-soukromey-pozemek-cz`
-3. IQ:60 — `band-iq-60-cz`
+- `band_00002` The Fialky
+- `band_00003` Totální nasazení
+- `band_00004` Nežfaleš
+- `band_00005` Deratizéři
+- `band_00006` Dilemma In Cinema
+- `band_00007` Beautiful Bastards
+- `band_00008` Peshata
 
-## Závazná pravidla výzkumu
+### Nová místa
 
-1. **Hloubka:** od každé právě zkoumané výchozí kapely prozkoumej nejvýše 3 hrany. Hloubka se počítá po jednotlivých doložených vazbách; nově nalezená kapela se může stát samostatným kořenem vlastní větve s vlastním limitem 3 hran.
-2. **Vazby:** průběžně dohledávej, ověřuj a zapisuj všechny relevantní doložené vazby mezi kapelami, koncerty, festivaly, pořadateli a místy. Záznam entity bez příslušných vazeb nestačí.
-3. **Úplný profil kapely ihned:** každá nově nalezená kapela musí být ihned založena jako úplný profil podle předepsaného datového schématu. Vyplň všechny údaje, které lze v daném okamžiku doložit, a připoj všechny známé vazby a zdroje. Nezakládej pouze minimální ani provizorní profily.
-4. **Průběžné doplňování:** pokud některé informace nejsou při prvním průchodu dohledatelné, nevymýšlej je. Ponech je prázdné nebo jako `null` podle schématu, eviduj je jako otevřené body a aktivně je doplňuj při dalších průchodech.
-5. **Průběžný zápis:** nové kapely, místa, akce, zdroje a jejich vzájemné vazby zapisuj rovnou do seed struktury a příslušných indexů.
+- `venue_00002` Hala Depo 2015, Plzeň
+- `venue_00003` Sál Na Nové, Volyně
+- `venue_00004` Dům kultury Teplice
+- `venue_00005` Majestic Music Club, Bratislava
+- `venue_00006` KD Vltava, České Budějovice
+- `venue_00007` MeetFactory, Praha
+- `venue_00008` Masters of Rock Café, Zlín
+- `venue_00009` První Patro, Brno
+- `venue_00010` ABC klub, Pardubice
+- `venue_00011` Dům kultury Liberec
+- `venue_00012` Lidový Dům Stará Role, Karlovy Vary
 
-- Zahrnutí: Česká republika a Slovensko (CZ/SK).
-- Přednostně ověřovat existující záznamy a doplňovat je; nezakládat duplicity.
-- Produkční import: **zakázán**.
-- Změny produkčních dat: **zakázány**.
+### Zdroje
 
-## Umístění dat a indexů
+Nové samostatné source profily:
+- `jsons/source/source_ba.json` – 11 detailních stránek zastávek na Bandzone
+- `jsons/source/source_th.json` – oficiální oznámení a koncertní archiv The Fialky
+- `jsons/source/source_ne.json` – oficiální zpráva Nežfaleš po turné
+- `jsons/source/source_to.json` – oficiální novinky Totálního nasazení
+- `jsons/source/source_sm.json` – skupina předprodejů SMS Ticket
 
-Všechny cesty jsou relativní ke kořeni repozitáře:
+Každý nový event, band a venue má vlastní `sources[]` s URL a vysvětlením, co zdroj dokládá. Zdrojové profily mají vazby v poli `links[]`.
 
-- **Seed JSON:** `data/seed_priprava/jsons/`
-- **Společný index:** `data/seed_priprava/jsons/_index.json`
-- **Centrální index kapel:** `data/seed_priprava/jsons/_index_band.json`
-- **Centrální index míst:** `data/seed_priprava/jsons/_index_venue.json`
-- **Centrální indexy akcí:** `data/seed_priprava/jsons/_index_event_YYYY.json`
-- **Čítače ID:** `data/seed_priprava/jsons/_counters.json`
-- **Stav katalogu:** `data/seed_priprava/jsons/_status.json`
-- **Profily zdrojů:** `data/seed_priprava/jsons/source/`
+## Aktuální katalog a čítače
 
-Tento checkpoint je řídicí dokument, nikoli důkazní zdroj. Nezapisuje se do mapy `sources` v `_index.json`.
+Po dokončení této jednotky:
 
-## Kontrolní upozornění
+- Kapely: 8 profilů, poslední ID `00008`
+- Místa: 12 profilů, poslední ID `00012`
+- Akce 2026: 12 profilů, poslední ID `00012`
+- Turné: 1 položka, poslední ID `00001`
 
-- Po dřívějším mazání profilů mohou typové indexy obsahovat odkazy na neexistující soubory. Před dalším zápisem zkontroluj integritu indexů vůči profilům. Bez auditu nic automaticky nemaž ani nepřepisuj.
-- Čítače ID mohou být vyšší než počet aktuálních profilů, protože zachovávají historicky přidělené řady. Nikdy je nesnižuj podle počtu souborů.
-- Před přidělením nového ID vždy načti odpovídající hodnotu z `_counters.json`. Čítač aktualizuj ve stejné změnové dávce jako profil a oba příslušné indexy.
-- Po každém zápisu ověř jedinečnost ID, návaznost čítače a obousměrnou integritu indexů.
+Autoritativní čítače v `jsons/_counters.json`:
+```json
+{
+  "band": 8,
+  "venue": 12,
+  "tour": 1,
+  "event": 12
+}
+```
 
-## Postup při každém pokračování
+Používají se pouze oddělené typové indexy:
+- `jsons/_index_band.json`
+- `jsons/_index_venue.json`
+- `jsons/_index_event_YYYY.json`
 
-1. Načti tento soubor a pokračuj od uvedeného konkrétního kroku.
-2. Načti závaznou metodiku `install/seed_research/README.md`.
-3. `data/seed_priprava/research/artist-network/README.md` používej pouze jako podpůrný archiv detailních rešerší; jeho starší stavové hlavičky nejsou autoritativní.
-4. Před každým zápisem načti společný index, příslušný typový index, `_counters.json` a relevantní profily.
-5. Každý nový důkazní zdroj ulož jako samostatný profil do `jsons/source/`, zaregistruj jej v mapě `sources` v `_index.json` a připoj jej k entitám, které dokládá.
-6. Nové entity a vztahy zapisuj průběžně. Po každé dokončené výzkumné jednotce aktualizuj tento checkpoint: stav větve, hotové kroky, otevřené otázky a následující konkrétní krok.
-7. Dodržuj maximálně 3 hrany a neprováděj žádný import ani změny v produkci.
+**Společný `_index.json` se nevytváří ani nepoužívá.** Turné nemá samostatný typový index; všechna turné jsou v jediném `jsons/_tour.json`. Zdroje jsou v samostatných profilech a jejich důkazní vazby jsou v `sources[]` entit.
 
-## Historie checkpointu
+## Otevřené body po této jednotce
 
-- Předchozí Markdown deník `data/seed_priprava/docs/research-progress.md` byl nahrazen tímto souborem a odstraněn.
-- Poslední potvrzený výchozí commit před zavedením tohoto checkpointu: `ad428eed42d0f8e728863c22f087fdc0a20e347d`.
+- U části venue je GPS ponecháno jako `null`; doplnit pouze po ověření konkrétního prostoru.
+- U nově založených kapel je diskografie prázdná, pokud nebyla v této jednotce samostatně ověřena. Při dalším průchodu profily doplnit, nikoli domýšlet.
+- Zkontrolovat úplnost všech 11 profilů a obousměrnou integritu `_tour.json` ↔ `event.tour_id` ↔ event index.
+- Názvy a sestavy zastávek jsou doloženy jednotlivými stránkami Bandzone; hlavní trojice kapel je potvrzena oficiálními stránkami The Fialky, Totálního nasazení, Nežfaleš a SMS Ticket.
+
+## Další konkrétní krok
+
+Po kontrole integrity pokračovat v dříve rozpracované větvi **Hrdinové nové fronty (HNF)**: auditovat doloženou cestu HNF → Rockfest 87 → F.P.B. → Punkový parník 1985 proti skutečně existujícím profilům a doplňovat pouze chybějící ověřené záznamy. Maximální hloubka zůstává 3 hrany. Historické poznámky jsou v `data/seed_priprava/research/artist-network/README.md`; tento checkpoint je jediný zdroj aktuálního stavu.
+
+## Pravidla pokračování
+
+1. Před novým zápisem načti tento checkpoint, příslušný typový index, čítače a relevantní profily.
+2. Zachovej stávající ID; nové ID přiděluj výhradně podle `_counters.json`.
+3. Každou novou kapelu, akci, místo a zdroj ihned zapiš do existující struktury seed a připoj doložené vazby.
+4. U každé zastávky turné musí souhlasit ID v `_tour.json` a `tour_id` v event profilu.
+5. Nepoužívej společný index, nevytvářej paralelní JSON úložiště a nic neimportuj do produkce.
+6. Po každé dokončené pracovní jednotce aktualizuj tento checkpoint s přesným stavem a dalším konkrétním krokem.
