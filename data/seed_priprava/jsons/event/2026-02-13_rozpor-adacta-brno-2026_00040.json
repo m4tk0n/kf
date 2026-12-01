@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "id": "00040",
+  "name": "Rozpor & Adacta – Brno 2026",
+  "date": "2026-02-13",
+  "city": "Brno",
+  "country": "CZ",
+  "venue_id": "00008",
+  "price": null,
+  "bands": [
+    {
+      "id": "00001",
+      "order": 4
+    }
+  ],
+  "tour_id": null,
+  "description": {
+    "period": null,
+    "text": "Koncert RozpoR, Adacta, Mental Tension a Wargame. Začátek akce 20:00, předprodej 300 Kč. RozpoR vystoupili podle zveřejněného programu ve 23:15; ostatní účinkující zatím nejsou propojeni s profily v seed."
+  },
+  "urls": [
+    {
+      "type": "event_report",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/rozpor-adacta-brno-2026/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/rozpor-adacta-brno-2026/",
+      "note": "Potvrzuje datum, místo, adresu, lineup, začátek, předprodej a pořadí vystoupení."
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/klubove-akce/rozpor-adacta-brno-2026-report/",
+      "note": "Report potvrzuje lineup a čas vystoupení Rozpor 23:15."
+    }
+  ]
+}
