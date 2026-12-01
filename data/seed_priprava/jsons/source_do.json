@@ -1214,5 +1214,109 @@
         "evidence": "Recenze je dobovým svědectvím člena Houby o odehraném koncertu."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-metropunk5-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=231",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze Metro Punk 5 (17. 5. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze pořadatele potvrzuje koncert Metro Punk 5 v RC Metro v Ústí nad Labem a kompletní pořadí šesti kapel: Vysoké Napětí, No side, Houba, Volant, N.V.Ú. a Rude Guerilla.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-metropunk-5-usti-metro-2003-05-17",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze jmenuje všech šest kapel a popisuje jejich pořadí."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Houba je v recenzi uvedena jako třetí vystupující."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-marianske-lazne-2003",
+    "url": "https://www.houba.info/clanek/marianske-lazne-rc-morrison/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Houba – Mariánské Lázně, RC Morrison (24. 5. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web kapely uvádí pořadí pěti kapel: Taras Bullba, Houba, In Public Ill, Sex Deviants a Já Ještě Nevim; Houba hrála přibližně ve 21:30.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-taras-bullba-marianske-lazne-rc-morrison-2003-05-24",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Článek uvádí datum, místo, všech pět kapel a jejich pořadí."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Článek je dobovou recenzí člena kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-taras-bullba-bandzone",
+    "url": "https://bandzone.cz/tarasbullba?at=info",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Taras Bullba – Bandzone profil",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Bandzone uvádí Taras Bullba jako DIY hardcore/punkovou kapelu ze západních Čech, aktivní od roku 2001.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-taras-bullba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil dokládá město, žánr a rok zahájení činnosti."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-ja-jeste-nevim-bandzone",
+    "url": "https://bandzone.cz/jajestenevim",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Já Ještě Nevim – Bandzone profil",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Bandzone uvádí Já Ještě Nevim jako punkrockovou kapelu z Toužimi.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-ja-jeste-nevim-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil dokládá název, žánr a město."
+      }
+    ]
   }
 ]
