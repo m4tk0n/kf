@@ -45,7 +45,7 @@ U obou akcí jsou zapsané vazby event–band přes ID kapel a event–venue př
 ### Brmbolce
 - 16. 11. 2024 – Old School Punk, Piváreň Nové Korzo, Ružomberok.
 - 23. 3. 2024 – Výročný koncert P.V.A. + Tri Groše + Brmbolce + Bez Šance, Včelín, Martin.
-- 15. 3. 2025 – Slovenská Klobása + Brmbolce + Pexeso, Včelín, Martin.
+- 5. 4. 2025 – Slovenská Klobása + Brmbolce + Pexeso, Včelín, Martin.
 - 19. 12. 2026 – Katalizator + Brmbolce + The Blots, Včelín, Martin.
 
 ### Personální/boční projekty
@@ -205,3 +205,37 @@ U těchto akcí je třeba nejprve ověřit identitu všech kapel a případná e
 - https://bandzone.cz/koncert/525282-martin-kupalisko-fest-2022-martin
 - https://bandzone.cz/koncert/10015-martin-fbc-klub-brmbolce-odpad-zotrwacnost-vt-marvin
 - https://www.mestohudby.cz/calendar/all/list/2026-01-01?sd=01&sm=11&sy=2025
+
+
+## Pátá úroveň – ověřené profily z dalších koncertů Včelína
+
+Nově vytvořené profily:
+- Zeměžluč – band ID 00129, Brno, punk-hardcore, vznik 1986.
+- Indiánská rezervace – band ID 00130, Hrádek u Rokycan, punk, vznik 2011.
+- Sektor 20,0 – band ID 00131, Žilina, punk/hardcore/metal, vznik 2012.
+- Cliftons – band ID 00132, Spišská Nová Ves, punk, vznik 1996.
+- Chaos v Rytme – band ID 00133, Martin, punk-hardcore, vznik 2022.
+
+Profily byly založeny na základě vlastních Bandzone profilů kapel a/nebo nezávislých zdrojů. Nové záznamy jsou přidány do indexu kapel; čítač kapel je 133.
+
+### Další ověřené koncertní vazby – zatím bez event zápisu
+
+- 2. 3. 2024 – Včelín archiv potvrzuje Zeměžluč, Indiánskou rezervaci, Zero Tolerance a Sektor 20,0. Profily Zeměžluč, Indiánská rezervace a Sektor 20,0 jsou nově zapsány. Zero Tolerance zatím nemá bezpečně identifikovaný profil, proto event nevytvářím bez úplné sady ID.
+- 14. 2. 2026 – Včelín archiv potvrzuje Ilegality, Brmbolce, Strestanec a Cliftons. Cliftons je nově zapsán jako ID 00132. Identita Strestanec zatím není bezpečně ověřena, proto event nevytvářím.
+- 7. 3. 2026 – Včelín archiv potvrzuje Barikády z popelnic, Katalyzátor a Chaos v rytme. Chaos v Rytme je nově zapsán jako ID 00133. Není zatím potvrzeno, zda Katalyzátor je totožný s již existujícím profilem Katalizator ID 00117; Barikády z popelnic také nemají ověřený profil. Event zatím nevytvářím.
+- 9. 12. 2023 – Včelín archiv potvrzuje Driák, Pexeso, Blots a Unity. Driák (ID 00005) a Pexeso (ID 00124) existují. Není zatím bezpečně potvrzeno, zda „Blots“ znamená The Blots ID 00118, a identita Unity nebyla ověřena. Event zatím nevytvářím.
+- 25. 3. 2023 – Nežfaleš, Houba, Samota a Brmbolce. Samota zůstává nejednoznačná; event čeká na rozlišení identity.
+
+### Zdroje páté úrovně
+- https://vcelinmusicbar.sk/odohrane
+- https://bandzone.cz/zemezluc?at=info
+- https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+- https://bandzone.cz/ir?at=info
+- https://plzenskahudba.cz/kapely.php?detail=2781
+- https://bandzone.cz/sektor20?at=info
+- https://www.zilinak.sk/clanky/31815/kysucan-znamy-z-talentovej-sou-vydal-so-svojou-kapelou-punkovu-piesen-o-vianociach
+- https://bandzone.cz/cliftons?at=info
+- https://bandzone.cz/cliftons?at=postList
+- https://www.databazapunku.sk/kapitola-c/
+- https://bandzone.cz/chaosvrytme?at=info
+
