@@ -36,7 +36,8 @@
       "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11",
       "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01",
       "event-houba-totalni-nasazeni-volant-zlin-2005-05-06",
-      "event-houba-volant-totalni-nasazeni-spinaci-usti-corso-2005-10-22"
+      "event-houba-volant-totalni-nasazeni-spinaci-usti-corso-2005-10-22",
+      "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11"
     ],
     "sources": [
       {
@@ -65,6 +66,13 @@
       {
         "source_key": "source-do-rady-totalni-nasazeni-archive",
         "role": "band_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-bilinsky-zpravodaj-2006",
+        "role": "contemporary_event_program",
         "supports": [
           "event_ids"
         ]
