@@ -620,6 +620,16 @@ Diskografie se ukládá přímo do pole `discography` uvnitř JSON souboru pří
 - `format` – typ nosiče nebo média, například `LP`, `EP`, `SP`, `MC`, `CD`, `VHS`, `DVD`, `FILM`, `DIGITAL` nebo jiný doložený typ;
 - `reissue` – boolean: `true` pro reedici, `false` pro původní vydání.
 
+Povinný rozsah kontroly diskografie u každé kapely:
+1. Projdi kompletní diskografii na oficiálním webu kapely, ne pouze nejnovější alba.
+2. Zkontroluj také profily kapely na Bandzone, Bandcampu a streamovacích službách a katalogy vydavatelů nebo distributorů (např. Supraphonline); použij je k doplnění vydání, která oficiální web neuvádí.
+3. Zahrň alba, EP, singly, dema, živé nahrávky, kompilace a samostatné rarity, pokud je lze doložit jako vydání kapely. Nezapisuj jednotlivé skladby z cizích kompilací jako samostatná alba.
+4. Prověř různé nosiče a reedice. Stejný titul může mít více položek, pokud se liší rok vydání nebo formát; reedice musí mít `reissue: true`.
+5. U každé položky ověř rok a formát. Pokud rok nebo nosič nelze doložit, položku nezapisuj s domyšlenou hodnotou; zaznamenej ji jako otevřený bod.
+6. Před označením profilu za hotový porovnej výsledný seznam s každým nalezeným katalogem a zkontroluj, že žádná dohledaná položka nechybí a žádná položka není duplicitní.
+7. Do `sources[]` profilu připoj všechny zdroje, které diskografii dokládají, a do samostatného source profilu zapiš vazbu na pole `discography`.
+8. Při každém dalším výzkumném průchodu znovu prověř nové vydání od poslední kontroly; existující diskografie se nesmí považovat za úplnou jen proto, že už není prázdná.
+
 Příklad:
 
 ```json
