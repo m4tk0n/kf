@@ -165,7 +165,9 @@
       "event-zputnik-rozpor-kamina-praha-2026-03-14",
       "event-rozpor-mejdan-poulicni-zvere-ostrava-2026-02-14",
       "event-rozpor-adacta-kabinet-muz-brno-2026-02-13",
-      "event-rozpor-mikulas-benefit-klub-luc-trencin-2026-12-05"
+      "event-rozpor-mikulas-benefit-klub-luc-trencin-2026-12-05",
+      "event-rozpor-koncert-pre-vlka-lucenec-2026-11-27",
+      "event-rozpor-koncert-pre-vlka-svidnik-2026-11-28"
     ],
     "sources": [
       {
@@ -455,6 +457,20 @@
         "role": "official_album_page",
         "supports": [
           "discography"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-official-concerts-2026",
+        "role": "official_and_calendar_concert_listing",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "official_and_calendar_concert_listing",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
