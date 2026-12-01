@@ -1,3 +1,14 @@
+## Aktuální pokračování – AQVA SILENTIA (1. 12. 2026)
+
+- Výchozí kapela: **AQVA SILENTIA**, Ostrava / Frýdek-Místek, punk-rock; kořeny 1991, první oficiální zkouška 17. 11. 1995.
+- Diskografie je již uložena v `discography_aqva-silentia.json`: pět ověřených vydání; neduplikována.
+- Doplněno 9 koncertních eventů: první koncert ve Wagoonu (9. 2. 1996), dvě zastávky výročního turné 2010, derniéra v Chlívě (13. 11. 2010), 20. výročí v Barráku (14. 11. 2015), Rock Depo (18. 9. 2020), Cidre Punk Fest vol. 5 (16. 7. 2022), Rock Bike Fest (23. 7. 2022) a inzerovaný koncert v Rock Hillu (14. 11. 2026).
+- **Hloubka 3:** AQVA SILENTIA → Cidre Punk Fest vol. 5 → Volant → Klobucké Punkování 2; dále AQVA SILENTIA → Rock Bike Fest → Degradace → derniéra v Chlívě. U Degradace v Chlívě a Volantu v Chlívě zůstávají účasti announced.
+- Cidre Punk Fest i Rock Bike Fest potvrzují post-event reporty a celé line-upy; koncert v Barráku 2015 potvrzuje následná zpráva kapely. U koncertů doložených pouze pozvánkou zůstává stav unknown/announced.
+- Přidáno 17 profilů účinkujících, 7 samostatných fyzických míst a 16 zdrojů. Tři dřívější zdroje diskografie byly doplněny do indexu.
+- Otevřeno: ověřit, zda AQVA skutečně odehrála set na Punk Picnic 15; dohledat post-event potvrzení Rock Hillu 14. 11. 2026; pokračovat od hloubky 4.
+- Produkční import zakázán.
+
 # Artist Network – pracovní checkpoint
 
 ## Aktuální pokračování – Znouzectnost (1. 12. 2026)
