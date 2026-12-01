@@ -1,0 +1,118 @@
+[
+  {
+    "type": "source",
+    "key": "source-barvy-leta-2005-ireport",
+    "url": "https://www.ireport.cz/1137-sestry-pijou-na-exx",
+    "url_hash": null,
+    "domain": "ireport.cz",
+    "title": "Sestry pijou na eXX – iREPORT",
+    "source_type": "contemporary_event_listing",
+    "published_at": "2009-04-17",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek uvádí Tři sestry XX let Open Air / Barvy léta 20.–21. 5. 2005 na koupališti Džbán, denní program a vystoupení Huberta Macháně v sobotu 21. 5.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Článek uvádí termín 20.–21. května 2005."
+      },
+      {
+        "entity_key": "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Sobota 21. 5. uvádí Huberta Macháně a další účinkující."
+      },
+      {
+        "entity_key": "venue-koupaliste-dzban-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Článek lokalizuje festival na koupaliště Džbán."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-barvy-leta-2005-radio-prague",
+    "url": "https://cesky.radio.cz/node/8099190/o-poradu",
+    "url_hash": null,
+    "domain": "radio.cz",
+    "title": "Na Džbánu začíná festival Barvy léta – Radio Prague International",
+    "source_type": "contemporary_event_report",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Zpráva popisuje dvoudenní Barvy léta na pražském koupališti Džbán, potvrzuje sobotní vystoupení Huberta Macháně a vypisuje účinkující včetně Nestel Postel, Dukla Vozovna, MZH, DeBill Heads, Prohrála v kartách, Lety Mimo, Doctor P.P., E!E, Jaroslava Uhlíře, Tří sester, Divokého Billa a Wohnoutu.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Radio Prague výslovně jmenuje Huberta Macháně a sobotní účinkující."
+      },
+      {
+        "entity_key": "venue-koupaliste-dzban-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zpráva lokalizuje festival na koupaliště Džbán."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-barvy-leta-2005-musicphoto",
+    "url": "https://musicphoto.cz/index.php?id=23&kategorie=festival",
+    "url_hash": null,
+    "domain": "musicphoto.cz",
+    "title": "Barvy léta 2005 – fotogalerie pátek a sobota",
+    "source_type": "festival_photo_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Fotogalerie rozděluje Barvy léta na pátek 20. 5. a sobotu 21. 5. 2005. Sobotní fotografie uvádějí také Zvlášňý školu, která není ve zveřejněném textovém programu iReportu ani Radio Prague.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Fotogalerie potvrzuje účinkující a rozlišuje páteční a sobotní program."
+      },
+      {
+        "entity_key": "band-zvlasny-skola-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Fotogalerie výslovně uvádí Zvlášňý školu mezi sobotními účinkujícími."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-dzban-address-dinolive",
+    "url": "https://dinolive.cz/kontakt/",
+    "url_hash": null,
+    "domain": "dinolive.cz",
+    "title": "DinoLive – kontakt a adresa areálu koupaliště Džbán",
+    "source_type": "current_venue_address",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální kontaktní stránka provozovatele uvádí adresu Areál koupaliště Džbán, Nad Lávkou 847, 160 00 Praha 6.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-koupaliste-dzban-praha",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Oficiální kontaktní stránka uvádí adresu areálu koupaliště Džbán."
+      }
+    ]
+  }
+]
