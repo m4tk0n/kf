@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "HNF – historická koncertní síť a živý návrat 2022",
+  "current_batch": "HNF – historická koncertní síť 1985–1988 a živý návrat 2022",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -18,10 +18,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 250,
-    "events": 129,
-    "venues": 113,
-    "sources": 314
+    "bands": 256,
+    "events": 130,
+    "venues": 114,
+    "sources": 317
   },
   "completed_paths": [
     {
@@ -1411,6 +1411,22 @@
         "band-horkyze-slize",
         "event-horkyze-slize-2026-03-28-kadan"
       ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-punk-picnic-15-2022-08-06-vysni-lhoty"
+      ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-rockfest-88-tvrde-jadro-1988-04-01-praha"
+      ]
     }
   ],
   "integrity": {
@@ -1932,6 +1948,48 @@
       "depth": 1,
       "status": "open",
       "description": "Najít nezávislé potvrzení skutečného vystoupení Nekultúra a AQVA SILENTIA na Punk Picnic 15; do té doby ponechat účasti announced."
+    },
+    {
+      "key": "expand-hnf-rock-bilance-88-1988-12-04",
+      "depth": 1,
+      "status": "open",
+      "description": "Zpracovat Rock Bilance ’88 v Lucerně 4. 12. 1988: dohledat kompletní line-up, místo/sál, pořadatele a nezávislý post-event důkaz; HNF a další účinkující propojit bez duplicit."
+    },
+    {
+      "key": "verify-hnf-zborna-1985-event",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesný termín, místo a celý program koncertu Zborná 1985, na jehož záznamu se podle České televize podíleli HNF."
+    },
+    {
+      "key": "verify-rockfest-88-lineup-performance",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat post-event důkazy skutečného vystoupení ostatních kapel scény Tvrdé jádro Rockfestu ’88; do té doby ponechat jejich účasti announced."
+    },
+    {
+      "key": "resolve-vz-band-identity",
+      "depth": 2,
+      "status": "open",
+      "description": "Jednoznačně identifikovat kapelu VZ uvedenou na programu Tvrdé jádro Rockfestu ’88; do té doby nerozšiřovat její historii."
+    },
+    {
+      "key": "verify-fpb-profile-and-history",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit identitu, původ a punkový žánr F.P.B. z Rockfestu ’88 a následně dohledat relevantní koncertní historii."
+    },
+    {
+      "key": "verify-radegast-profile-and-history",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit identitu, původ a žánr Radegastu z Rockfestu ’88 a dohledat relevantní českou koncertní historii."
+    },
+    {
+      "key": "verify-zona-a-profile-and-history",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit profil slovenské kapely Zona A a dohledat relevantní koncertní historii; koncertní archiv již naznačuje Rock Bilance 88 s HNF."
     }
   ],
   "notes": [
@@ -1970,6 +2028,7 @@
     "Prohloubena větev Horkýže Slíže – šest festivalových akcí 25.4.–19.9.2026: Hradecký, Pražský, Brněnský a Ostravský Majáles, Lážo Plážo Fest a Ogar Fest. Přidány kompletní doložené sestavy majálesů (18 účinkujících) a program Lážo Plážo (12 účinkujících s časy) a Ogar Fest (5 účinkujících s časy). U Hradeckého Majálesu není venue doložena v detailu akce, proto zůstává null. U všech event_status unknown a účasti announced. Nové profily performerů bez samostatného ověření jsou unclassified. Produkční import zakázán.",
     "Z archivu Horkýže Slíže doplněno 14 festivalových akcí série Rock in: České Budějovice, Jaroměř, Jihlava, Loket, Ostrava, Moravský Krumlov, Kačina, Pardubice, Protivín, Chomutov, Ústí nad Labem, Slavkov, Rohozec a Konopiště. Z každého detailu převzaty pouze jmenovitě uvedené kapely; text „a další“ znamená neúplný line-up. Přidány tři minimální profily Traktor, Dymytry a Koblížci! a 13 nových míst (Dolní oblast Vítkovice již existovala). Všechny event_status unknown a účasti announced. Produkční import zakázán.",
     "Doplněno dalších šest akcí z archivu Horkýže Slíže: 4. Frymburské kulturní léto (25.7., Horkýže Slíže + Morčata na útěku), Prague Open Air (28.7., Horkýže Slíže), Brod 1995 (22.8., deset jmenovitých interpretů), Dočesná/69. Žatecké slavnosti (4.–5.9., šest jmen), Banícky jarmok (4.–6.9., osm jmen) a Rock in Olomouc (12.9., pět jmen). Přidáno pět míst; Banícky jarmok zůstává bez konkrétní venue. Nové kapely bez samostatného ověření zůstávají unclassified. Všechny event_status unknown a účasti announced. Produkční import zakázán.",
-    "Přepnuta aktivní výzkumná větev na HNF podle pokynu uživatele; Horkýže Slíže se dále nerozšiřují. Založen profil Hrdinové nové fronty a minimální profily všech šesti účinkujících Punk Picnic 15. Přidán event PUNK PICNIC 15 (6.8.2022) v Kulturním areálu Kamenité, Vyšní Lhoty, s post-event reportem PUNKGEN a archivem místa. HNF, Šanov 1, Hasiaci prístroj a Davová psychóza mají doloženou účast reportem; Nekultúra a AQVA SILENTIA zůstávají announced. Produkční import zakázán."
+    "Přepnuta aktivní výzkumná větev na HNF podle pokynu uživatele; Horkýže Slíže se dále nerozšiřují. Založen profil Hrdinové nové fronty a minimální profily všech šesti účinkujících Punk Picnic 15. Přidán event PUNK PICNIC 15 (6.8.2022) v Kulturním areálu Kamenité, Vyšní Lhoty, s post-event reportem PUNKGEN a archivem místa. HNF, Šanov 1, Hasiaci prístroj a Davová psychóza mají doloženou účast reportem; Nekultúra a AQVA SILENTIA zůstávají announced. Produkční import zakázán.",
+    "Prohloubena historická větev HNF o Rockfest ’88 – Tvrdé jádro (1.4.1988) v Malém sále Paláce kultury. Archivní plakát ÚSTR dokládá sedm kapel a začátek programu v 17:00; Česká televize nezávisle potvrzuje vystoupení HNF. Účast HNF je confirmed, ostatních šest kapel zatím announced. Přidáno šest minimálních profilů účinkujících, historické venue a tři zdroje. Otevřena další větev Rock Bilance 88 (4.12.1988) podle koncertního archivu Zona A. Produkční import zakázán."
   ]
 }
