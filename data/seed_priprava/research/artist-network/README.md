@@ -908,3 +908,14 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Zapsán dvoudenní **Antifest 2004** ve Svojšicích (6.–7. 8.) s úplným normalizovaným line-upem **44 účinkujících**. Fotogalerie rozlišuje 18 kapel v pátek a 17 v sobotu; u 9 dalších je den ponechán neznámý. Časy ani pořadí vystoupení nejsou doloženy.
 - Pro Antifest 2004 bylo založeno 41 nových podpůrných profilů kapel z ČR i zahraničí; již existující profily Huberta Macháně, GBH a Znouzectnosti byly propojeny s festivalem. Doplněna venue RC Golet, Antifest – areál Svojšice a Palác Akropolis a diskografie Summer Jam 2001 Live.
 - Záznamy jsou v seed přípravě, nikoli v produkci. Další krok: ověřit konkrétní místa a časy, obohatit minimální profily účinkujících Antifestu 2004 a pokračovat dalšími koncerty Huberta Macháně v letech 2000–2005.
+
+
+## Hubert Macháně – Antifest No. VIII 2002 a ověření RC Golet (2026-12-01)
+
+- Opraven záznam **Antifestu 2002**: dobový přehled Free'd'land uvádí festival ve Svojšicích 2.–4. 8. 2002 a zveřejňuje páteční a sobotní program po 20 kapelách. Event nyní pokrývá celý doložený festivalový rozsah; nedělní line-up nebyl v použitém přehledu zveřejněn.
+- Line-up rozšířen ze 3 na **40 účinkujících**. Založeno 25 nových podpůrných profilů, ostatní kapely propojeny s již existujícími profily. U kapel mimo doložené dny zůstávají denní údaje nevyplněné.
+- Fotogalerie FTWPRAHA potvrzuje účast Bradavic, Nátěrové hmoty a Huberta Macháně a uvádí fotografický rozsah 2.–3. 8. 2002. Oficiální archiv Zóny A potvrzuje její účast 3. 8., ale Free'd'land ji řadí do pátečního programu 2. 8.; rozpor je zaznamenán a den Zóny A zůstává null.
+- **RC Golet:** obecní zdroj potvrzuje, že současný Bunkr Rock Club sídlí v prostorách někdejšího Casta a Goletu. Profil Bandzone uvádí adresu nám. Tržní 876/11, 460 01 Liberec a popisuje Bunkr jako bývalý RC Golet. Adresa byla doplněna k historickému venue; přesné období provozu pod názvem RC Golet zůstává neznámé.
+- Přidány zdroje `source-antifest-2002-freedland`, `source-antifest-2002-rajce`, `source-antifest-2002-zona-a`, `source-rc-golet-history-novaves` a `source-rc-golet-address-bandzone`. Ověřeno, že všech 40 vazeb line-upu míří na existující profily.
+- Katalog po zápisu: **128 kapel, 82 akcí, 23 míst, 1 turné a 99 zdrojů**. Produkční import neproveden.
+- Další krok: založit a rozpracovat doložené vystoupení Huberta Macháně na **Barvy léta / Tři sestry XX let Open Air, Praha-Džbán, 21. 5. 2005**; ověřit úplný program obou dnů, místo konání a vazby na Tři sestry a další účinkující. Poté pokračovat koncertní historií Huberta Macháně 2005–2010.
