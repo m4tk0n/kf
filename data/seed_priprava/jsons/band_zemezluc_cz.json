@@ -4,18 +4,18 @@
     "key": "band-zemezluc-cz",
     "name": "Zeměžluč",
     "name_normalized": "zemezluc",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Brno",
     "city_id": null,
     "genres": [],
     "genre": null,
     "genre_id": null,
-    "classification": "unclassified",
-    "description": null,
-    "website_url": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Brněnská punková až hardcore-punková kapela založená na podzim 1986. Zakládající sestavu tvořili Pavel „Šoty“ Zachoval, Roman Kubík a Tomáš Bělka; v únoru 1987 se připojil bubeník Martin „Malcev“ Maleček. První koncert odehrála 17. června 1988 v brněnském klubu Křenka společně se S.R.K. a Insanií. Kapela zůstává aktivní a koncertuje i v roce 2026. Mezi zásadní alba patří Fajn, bezva, prima (1990), Z extrému do extrému (1997), Systém kanibal (2003), Hledání (2011), Kolik a komu? (2019) a MMXX (2021).",
+    "website_url": "https://www.zemezluc.cz/",
     "facebook_url": null,
-    "bandzone_url": null,
+    "bandzone_url": "https://bandzone.cz/zemezluc",
     "instagram_url": null,
     "youtube_url": null,
     "bandcamp_url": null,
@@ -24,7 +24,7 @@
     "email": null,
     "logo_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1986,
     "members": [],
     "discography": [],
     "event_ids": [
@@ -46,11 +46,43 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-zemezluc-official-concerts",
+        "role": "official_band_activity_and_concert_archive",
+        "supports": [
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-zemezluc-ct-bigbit",
+        "role": "historical_band_profile",
+        "supports": [
+          "formed",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-zemezluc-bandzone-profile",
+        "role": "band_profile_and_discography",
+        "supports": [
+          "bandzone_url",
+          "members",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-zemezluc-goout-profile",
+        "role": "band_profile",
+        "supports": [
+          "formed",
+          "members"
+        ]
       }
     ],
-    "confidence": null,
+    "confidence": "high",
     "status": "pending",
     "matched_band_id": null,
-    "notes": null
+    "notes": "Aktuální sestava podle profilu kapely na Bandzone a GoOut: Pavel „Šoty“ Zachoval – zpěv, baskytara; Barmy – kytara, zpěv; Vive – bicí, zpěv. Členy zatím neukládám do strukturovaného pole members, protože v aktuálním seedu není potvrzen jednotný formát položek. Zachována původní ID obou koncertních vazeb. Diskografie v popisu je výběrová, nikoli úplný soupis všech EP, splitů a živých nahrávek."
   }
 ]
