@@ -3482,5 +3482,162 @@
         "evidence": "Kapela je uvedena v line-upu dobového reportu."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-ricany-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=450",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu v Říčanech, Maka Bar (3. 11. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Report popisuje pořadí Brajgl → Zikkurat → Houba → zakázanÝovoce a poznamenává, že sestava Zikkuratu kromě zpěváka nebyla tvořena původními členy.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-brajgl-zikkurat-zakazany-ovoce-ricany-maka-bar-2007-11-03",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový report výslovně popisuje pořadí vystoupení."
+      },
+      {
+        "entity_key": "band-zikkurat-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Report identifikuje účinkující Zikkurat a upozorňuje na odlišnou sestavu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-mezimesti-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=447",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze MeziFestu v Meziměstí (23. 11. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální archiv Houby eviduje recenzi koncertu v Meziměstí, KD Slavie, 23. 11. 2007. Dobový program potvrzuje festival MeziFest a jeho účinkující.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-mezi-fest-mezimesti-kd-slavie-2007-11-23",
+        "entity_type": "event",
+        "field_name": "event_status",
+        "evidence": "Oficiální archiv kapely obsahuje recenzi koncertu z tohoto data."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-mezifest-broumovsky-zpravodaj-2007",
+    "url": "https://eldok.svkhk.cz/out/Broumovsky_zpravodaj/Broumovsky_zpravodaj_2007/Broumovsky_zpravodaj_2007_11.pdf#page=17",
+    "url_hash": null,
+    "domain": "eldok.svkhk.cz",
+    "title": "Broumovský zpravodaj – program MeziFestu, listopad 2007",
+    "source_type": "contemporary_event_program",
+    "published_at": "2007-11-01",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Program MeziFestu 23. 11. 2007 v restauraci Slávie uvádí N.V.Ú., Nátěrovou hmotu, Houba, V.A.S., Mizérii, 4-Akordy, Bleeder, Mc Shady a DJ S.I.R.K.Y.; začátek v 16:00, vstup 130 Kč a VIP 100 Kč.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-mezi-fest-mezimesti-kd-slavie-2007-11-23",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový veřejný program akce."
+      },
+      {
+        "entity_key": "band-naterova-hmota-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela nebo hudební projekt je uveden v dobovém programu."
+      },
+      {
+        "entity_key": "band-vas-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela nebo hudební projekt je uveden v dobovém programu."
+      },
+      {
+        "entity_key": "band-mizerie-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela nebo hudební projekt je uveden v dobovém programu."
+      },
+      {
+        "entity_key": "band-4-akordy-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela nebo hudební projekt je uveden v dobovém programu."
+      },
+      {
+        "entity_key": "band-bleeder-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela nebo hudební projekt je uveden v dobovém programu."
+      },
+      {
+        "entity_key": "band-mc-shady-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela nebo hudební projekt je uveden v dobovém programu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-zikkurat-history-ct",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/61-zikkurat/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Česká televize – Zikkurat, historie kapely",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Historie uvádí vznik pražské skupiny Zikkurat v roce 1978 a původní sestavu Jiří Křivka, Tomáš Havrda a Vilém Čok.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-zikkurat-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historie skupiny na webu České televize."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-zakazany-ovoce-official-history",
+    "url": "https://www.zakazanyovoce.cz/kapela/",
+    "url_hash": null,
+    "domain": "zakazanyovoce.cz",
+    "title": "zakázanÝovoce – oficiální historie kapely",
+    "source_type": "official_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální historie kapely popisuje aktivity v roce 2007, včetně koncertů a změn sestavy; punkrocková kapela vznikla v roce 2005.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-zakazany-ovoce-unknown",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Oficiální historie uvádí založení v roce 2005."
+      }
+    ]
   }
 ]
