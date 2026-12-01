@@ -1,0 +1,64 @@
+[
+  {
+    "type": "event",
+    "key": "event-masomlejn-havirov-1987",
+    "name": "Koncert Masomlejn v Havířově",
+    "name_normalized": "koncert masomlejn v havirove",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Havířov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Jediné vystoupení Masomlejnu v rodném Havířově v dubnu 1987.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-masomlejn-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_band_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-masomlejn-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "bands",
+          "description",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "ČT uvádí pouze měsíc a rok; přesný den a venue nejsou známy.",
+    "year": 1987
+  }
+]
