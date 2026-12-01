@@ -790,3 +790,18 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno 32 vazeb kapela–akce, 20 minimálních kapelních profilů a sedm venue. Pivnica je doložena jako slovenská hardcore-punková kapela z Banské Bystrice; ostatní nové profily bez vlastního ověření zůstávají unclassified.
 - Všech osm nových event_status zůstává unknown; archivní listing sám o sobě nepotvrzuje skutečné odehrání. Otevřen úkol pro post-event ověření a další průchod kapelou Pivnica. Žádný produkční import.
 - Zdroje: https://www.punkgen.sk/koncerty.php?year=2026 ; https://bandzone.cz/koncert/562761-2026-10-30-decis-fiesta-bar ; https://cloud.citylife.sk/miesto/koncerty-na-garazach-garaze-pod-pristavnym-mostom-bratislava ; https://collaborate.darkzin.cz/kluby-cesko/sibir/ ; https://vamosout.com/sk/presov/nightlife/263-pub/ ; https://goout.net/sk/bosorka/vzcaae/ ; https://www.darkzin.cz/mista-cesko/sf-mini/ ; https://chatahresna.sk/ ; https://www.ticketlive.sk/sk/venue/fiesta-bar-snina .
+
+
+## Slobodná Európa – koncertní větev 2026, hloubka 4 (2026-12-01)
+
+- **17. 7. – PINK WHALE, Bratislava:** Slobodná Európa + Chiki Liki Tu-a; 18:30. Plovoucí kulturní prostor na Nábreží arm. gen. L. Svobodu.
+- **18. 7. – Smer Klub 77, Žilina:** Slobodná Európa + Chiki Liki Tu-a; přesný čas v archivu neuveden.
+- **14. 8. – Amfiteáter Banská Štiavnica:** Slobodná Európa + Chiki Liki Tu-a; 18:30.
+- **21. 8. – Záhrada CNK, Banská Bystrica:** Slobodná Európa + Chiki Liki Tu-a; 18:30 podle městského kulturního programu.
+- **28. 8. – Slížovica 2026, Agrokomplex Nitra:** začátek 12:00. Darkzin uvádí Horkýže Slíže, Soulfly, Korpiklaani, Ivan Mládek Banjo Band, Vidiek, SPS, Slobodná Európa, Catastrofy, Lanaya, Polemic a Totální nasazení; Hellmagazine doplňuje Dr. Zetor a Symfobia. Marcel Ihnačák je kuchařský host, ne kapelní záznam.
+- **16. 10. – Melodka Brno:** Slobodná Európa + Chiki Liki Tu-a; 19:45 (doors 19:00).
+- **17. 10. – Barrák Music Club Ostrava:** Slobodná Európa + Chiki Liki Tu-a; 19:45 (doors 19:00).
+- **23. 10. – Klub Mír Uherské Hradiště:** Slobodná Európa + Chiki Liki Tu-a; 19:45 (doors 19:00).
+- Přidáno 26 účinkujících vazeb, 10 profilů a osm míst. Nové prioritní CZ/SK větve: Horkýže Slíže (punk-rock) a Polemic (ska, Bratislava). Všechny nové event_status zůstávají unknown; TicketLIVE označení „proběhlo“ není samo o sobě post-event potvrzením.
+- Další otevřená část archivu: Koľaj 22 Poprad, Stromoradie Prešov, RC Mlyn Vrútky, Sakura Zvolen, Majestic Bratislava, Lucerna Praha a vánoční turné 24.–27. 12. Žádný produkční import.
+- Zdroje: https://www.darkzin.cz/archiv-probehlych-akci/slobodna-europa-chiki-liki-tu-a-bratislava-2026/ ; https://www.darkzin.cz/archiv-probehlych-akci/slobodna-europa-chiki-liki-tu-a-zilina-2026/ ; https://www.ajdnes.sk/slobodna-europa--chiki-liki-tu-a/banska-stiavnica/157356 ; https://www.bystricoviny.sk/wp-content/uploads/2026/06/Banskobystricke-kulturne-leto-Program-Jun-Jul-August-September-2026.pdf#page=1 ; https://www.darkzin.cz/archiv-probehlych-akci/slizovica-2026/ ; https://www.hellmagazine.eu/horkyze-slize-okrstia-novy-album-priamo-na-slizovici-do-nitry-mieri-soulfly-aj-korpiklaani/ ; https://www.ticketlive.cz/cs/event/slobodna-europa-chiki-liki-tu-a-brno-16-10-2026 ; https://www.ticketlive.cz/cs/event/slobodna-europa-chiki-liki-tu-a-ostrava-17-10-2026 ; https://www.ticketlive.cz/cs/event/slobodna-europa-chiki-liki-tu-a-uherske-hradiste-23-10-2026 .
