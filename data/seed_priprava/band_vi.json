@@ -126,5 +126,128 @@
       }
     ],
     "notes": "Darkzin uvádí vznik v roce 1990, GoOut v roce 1993; rok vzniku proto zůstává nevyplněn do dalšího ověření. Oficiální koncertní kalendář a archivní zdroje byly znovu projity 1. 12. 2026; potvrzena účast na Tři sestry 41 let Open Air 22. 5. 2026, včetně času 17:05–17:50. Skutečné odehrání potvrzuje oficiální video kapely."
+  },
+  {
+    "type": "band",
+    "key": "band-visaci-zamek",
+    "name": "Visací zámek",
+    "name_normalized": "visacizamek",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.62,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-brnenecfest-2026-punkfloid-program",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-kdykam-program",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-darkzin-archive",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Zatím ověřena pouze účast v programu konkrétní akce; identita, původ a žánr vyžadují samostatné ověření."
+  },
+  {
+    "type": "band",
+    "key": "band-vidiek",
+    "name": "Vidiek",
+    "name_normalized": "vidiek",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Rovinka",
+    "city_id": null,
+    "genres": [
+      "pop rock"
+    ],
+    "genre": "pop rock",
+    "genre_id": null,
+    "description": null,
+    "website": "https://www.skupinavidiek.sk/",
+    "website_domain": "skupinavidiek.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1987,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.9,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-vidiek-official",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed"
+        ]
+      }
+    ],
+    "notes": "Slovenská kapela vznikla v roce 1987 v Rovince u Bratislavy."
   }
 ]
