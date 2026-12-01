@@ -1,0 +1,53 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-s-klub-olomouc",
+    "name": "S-klub",
+    "name_normalized": "s klub",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Olomouc",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Olomouci, ve kterém se od 80. let konaly přehlídky Mixuláš a Vlnobytí. Česká televize uvádí koncertní premiéru Masomlejnu na Mixuláši na konci roku 1986.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_listing_only",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-masomlejn-musicologica-upol",
+        "role": "academic_historical_research",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-masomlejn-ct-scene",
+        "role": "historical_scene_article",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Oficiální současný web uvádí adresu 17. listopadu 43, Olomouc; tato adresa nebyla v použitých historických pramenech nezávisle potvrzena pro rok 1986, proto zůstává address null."
+  }
+]
