@@ -39,7 +39,29 @@
       }
     ],
     "event_ids": [
-      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992"
+      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
+      "event-kreator-krucipusk-liberec-1993-05-19",
+      "event-kreator-krucipusk-chomutov-1993-05-20",
+      "event-kreator-krucipusk-kladno-1993-05-21",
+      "event-kreator-krucipusk-decin-1993-05-22",
+      "event-kreator-krucipusk-zlin-1993-06-05",
+      "event-kreator-krucipusk-cheb-1993-06-09",
+      "event-kreator-krucipusk-plzen-1993-06-10",
+      "event-kreator-krucipusk-mirotice-1993-06-11",
+      "event-kreator-krucipusk-pisek-1993-06-12",
+      "event-kreator-krucipusk-ceske-budejovice-1993-06-14",
+      "event-kreator-krucipusk-brno-1993-06-15",
+      "event-kreator-krucipusk-bratislava-1993-06-16",
+      "event-kreator-krucipusk-pardubice-1993-06-22",
+      "event-kreator-krucipusk-nova-paka-1993-06-24",
+      "event-kreator-krucipusk-ceska-lipa-1993-07-09",
+      "event-kreator-krucipusk-litomerice-1993-07-10",
+      "event-kreator-krucipusk-pelhrimov-1993-07-13",
+      "event-kreator-krucipusk-moravske-budejovice-1993-07-14",
+      "event-kreator-krucipusk-jihlava-1993-07-15",
+      "event-kreator-krucipusk-ceske-budejovice-1993-07-16",
+      "event-kreator-krucipusk-plzen-1993-07-17",
+      "event-kreator-krucipusk-hradec-kralove-1993-08-16"
     ],
     "sources": [
       {
@@ -73,6 +95,13 @@
       {
         "source_key": "source-krucipusk-pribeh-heavy-metalu",
         "role": "retrospective_band_history",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-metalbreath-kreator-krucipusk-tour-1993",
+        "role": "contemporary_tour_flyer",
         "supports": [
           "event_ids"
         ]
