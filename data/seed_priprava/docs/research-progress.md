@@ -16,11 +16,11 @@ Při zpracování každé kapely se současně prověřuje její diskografie a k
 |---|---|
 | Aktualizováno | 2026-12-01 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
-| Aktivní výzkumná větev | **Rekurzivní síť 2026 – Volant, Punk Floid, Dukla Vozovna, S.A.S., T.B.N., E!E a Stamp Out System.** |
-| Stav právě probíhajícího hledání | **Dokončeny další 3 hrany od S.A.S., T.B.N., E!E a Stamp Out System. Přidáno 6 eventů, 6 kapel, 5 venue a 22 zdrojů.** |
-| Aktuální počty v katalogu | 13 kapel, 8 eventů, 7 venue, 34 zdrojů. |
-| Priorita | Pokračovat od nově objevených prioritních kapel na hloubku 4 a dále; prohledat koncertní archivy Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System. |
-| Další krok | Rozšířit archiv E!E a S.A.S. po dalších akcích 2026; u každé akce ověřit úplný program, venue a skutečné odehrání. |
+| Aktivní výzkumná větev | **AQVA SILENTIA – historická koncertní síť 1996–2026; tři hrany dokončeny, pokračování od hloubky 4 otevřeno.** |
+| Stav právě probíhajícího hledání | **AQVA SILENTIA: přidáno 9 eventů, 17 kapelních profilů, 7 venue a 16 zdrojů; tříhranné cesty ověřeny a zapsány.** |
+| Aktuální počty v katalogu | 368 kapel, 186 eventů, 134 venue, 443 zdrojů. |
+| Priorita | Pokračovat od AQVA SILENTIA na hloubku 4; souběžně zůstávají otevřené větve ostatních prioritních kapel. |
+| Další krok | U AQVA SILENTIA ověřit set na Punk Picnic 15 a skutečné konání koncertu v Rock Hillu 14.11.2026; poté pokračovat hloubkou 4. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
@@ -29,18 +29,18 @@ Aktuální katalog je po resetu JSON znovu vytvářen přímo v `data/seed_pripr
 
 ### Právě prohledávám
 
-- **Výchozí kapely:** S.A.S., T.B.N., E!E a Stamp Out System.
-- **Dokončené tříhranné cesty:**
-  - S.A.S. → Den horníků na Lazarce → T.B.N. → VYVRHELLS V PARLÁČI.
-  - T.B.N. → Den horníků na Lazarce → S.A.S. → VYVRHELLS V PARLÁČI.
-  - E!E → E!E & Vision Days v Jindřichově Hradci → Vision Days → E!E & Vision Days v Litoměřicích.
-  - Stamp Out System → Vyvrhell Fest 7. 2. → S.A.S. → Den horníků na Lazarce.
-- **Nové kapely:** Vision Days, Nýřaňanka, Inseminační stanice, Einhorn Krieger, Bulač a Drtimosaz.
-- **Nová místa:** Lucky Pery, Baronka, Hospoda Na Lazarce, Parlament Club a Restaurace Peronka.
-- **Nevyřešené rozpory:** Lucky Pery – rozdílné adresy Rezkova 256 a 9. května 256/II; VYVRHELLS V PARLÁČI – oznámený začátek 19:00 proti výpisu Bandzone 20:00.
-- **Neověřené skutečné odehrání:** E!E & Vision Days 6. 2. a 13. 2.; VYVRHELLS V PARLÁČI 12. 9.
-- **Další kandidáti:** další koncerty E!E z oficiálního kalendáře; další koncerty S.A.S. a T.B.N. z archivů; koncertní historie nově objevených prioritních kapel.
+- **Výchozí kapela:** AQVA SILENTIA (Ostrava / Frýdek-Místek, punk-rock, vznik 1991).
+- **Diskografie:** již uložená v `discography_aqva-silentia.json`; pět ověřených vydání, tři zdroje.
+- **Dokončený koncertní rozsah:** 9 nových eventů od prvního koncertu 9.2.1996 po oznámenou akci Rock Hill 14.11.2026.
+- **Tříhranné cesty:**
+  - AQVA SILENTIA → Cidre Punk Fest vol. 5 (2022) → Volant → Klobucké Punkování 2 (2025).
+  - AQVA SILENTIA → Rock Bike Fest (2022) → Degradace → derniéra AQVA v Chlívě (2010; účast Degradace zůstává announced).
+  - AQVA SILENTIA → derniéra v Chlívě (2010) → Volant → Klobucké Punkování 2 (2025; účast Volantu v Chlívě zůstává announced).
+- **Nové kapely:** Zeměžluč, Bumbala, Neznalost Neomlouvá, Spínací špendlík, Criminal Mind, Mad Pigs, Malomocnost prázdnoty, AttackCo, Kůrovec, Čich Feny, Piknik, Ty Zmrde!, Problems!, Critical Acclaim, Hell Paso, Bikkinyshop a Nomura.
+- **Nová místa:** Klub Wagoon, historická Melodka na Kounicově, Sokolík, Chlív, Rock Depo, Areál Moštárny a areál koupaliště Hukvaldy.
+- **Otevřené ověření:** skutečný set AQVA na Punk Picnic 15; post-event potvrzení Rock Hillu 14.11.2026; pokračování koncertní historie od hloubky 4.
 - **Produkční import:** zakázán.
+
 
 ---
 
@@ -1107,3 +1107,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Přidány zdroje `source-aqva-punkcz-discography`, `source-aqva-metalopolis-doba-zrcadlova` a `source-aqva-fobia-otocte-mapy`; profil kapely je propojen s těmito zdroji. `index.json` obsahuje mapování diskografie.
 - Změněné soubory: `band_hr.json`, `source_hr.json`, `index.json`, `status.json`, `research/artist-network/README.md`, `docs/research-progress.md` a nový `discography_aqva-silentia.json`.
 - Produkční import neproveden.
+
+
+## AQVA SILENTIA – koncertní síť do hloubky 3 (2026-12-01)
+
+- Doplněn profil kapely: Ostrava, punk-rock, kořeny 1991; první oficiální zkouška 17.11.1995 a první koncert 9.2.1996 ve Wagoonu v Novém Jičíně jako předkapela Znouzectnosti.
+- Založeno 9 eventů: první koncert 1996; dvě zastávky 15 LET PROTI ZKÁZE TOUR 2010 (Melodka a Sokolík); derniéra v Chlívě 13.11.2010; 20. výročí v Barráku 14.11.2015; Rock Depo 18.9.2020; Cidre Punk Fest vol. 5 (16.7.2022); Rock Bike Fest (23.7.2022, set AQVA 18:50–19:40); a inzerovaný Rock Hill 14.11.2026.
+- Cidre Punk Fest a Rock Bike Fest mají post-event potvrzení a kompletní line-upy; koncert v Barráku 2015 potvrzuje následná zpráva kapely. Ostatní předkoncertní záznamy zůstávají announced/unknown. Punk Picnic 15 zůstává u AQVA announced, protože report její set výslovně nepopisuje.
+- Přidáno 17 nových profilů účinkujících, 7 samostatných fyzických míst a 16 zdrojů. Tři zdroje již uložené diskografie AQVA byly doplněny do mapy `index.sources`.
+- Ověřené tříhranné cesty vedou přes Volant a Degradaci; u dvou historických hostujících vazeb zůstává účast announced.
+- Otevřeny úlohy pro ověření AQVA na Punk Picnic 15, post-event potvrzení Rock Hillu a pokračování od hloubky 4. Produkční import neproveden.
