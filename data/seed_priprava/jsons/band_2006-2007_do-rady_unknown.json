@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11"
+      "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
     ],
     "sources": [
       {
@@ -36,6 +37,13 @@
         "role": "contemporary_event_listing",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "contemporary_festival_schedule",
+        "supports": [
           "event_ids"
         ]
       }
