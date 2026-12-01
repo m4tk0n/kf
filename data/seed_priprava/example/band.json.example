@@ -1,0 +1,43 @@
+[
+  {
+    "type": "band",
+    "key": "band-example-name-cz",
+    "name": "Příklad kapely",
+    "name_normalized": "priklad kapely",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": null,
+    "website": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [],
+    "sources": [
+      {
+        "source_key": "source-example",
+        "role": "official_profile",
+        "supports": ["name", "country_code", "website"]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": null
+  }
+]
