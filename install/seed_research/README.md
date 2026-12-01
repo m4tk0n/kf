@@ -215,7 +215,7 @@ Při každém zpracování konkrétní kapely se současně provede její diskog
 - Procházej vazby **kapela → akce/festival → další účinkující kapela → její akce**, ale také **akce → místo → další relevantní akce** a související festivalové/pořadatelské vazby. Při přechodu na další prioritní kapelu vždy založ samostatnou hloubkovou větev.
 - U každé nalezené akce ověř celý dostupný line-up, datum, místo a stav; založ nebo doplň všechny doložené vazby. U festivalu projdi celý doložený program, nejen vystoupení výchozí kapely.
 - Nové entity, zdroje a vazby zapisuj průběžně podle části 9.5. Existující záznamy doplňuj; duplicity nevytvářej. Neověřené údaje ani vazby neodhaduj.
-- Pět hran je maximální rozsah od každé samostatně zkoumané kapely. Po dosažení páté hrany se tato konkrétní větev dále nerozšiřuje; neznamená to však zastavení jiné kapely, která má vlastní pětih ranou větev.
+- Pět hran je maximální rozsah od každé samostatně zkoumané kapely. Po dosažení páté hrany se tato konkrétní větev dále nerozšiřuje; neznamená to však zastavení jiné kapely, která má vlastní větev s limitem pěti hran.
 - Zahraniční kapely zapsané pouze jako účinkující nedostávají vlastní koncertní větev. Jejich historii nerozvíjej, pokud to nové zadání výslovně nepovolí.
 - Diskografie je souběžná část práce a do počtu koncertních hran se nezapočítává.
 
