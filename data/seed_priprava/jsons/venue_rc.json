@@ -7,8 +7,8 @@
     "country": "Czechia",
     "country_code": "CZ",
     "city": "Liberec",
-    "address": null,
-    "postal_code": null,
+    "address": "nám. Tržní 876/11",
+    "postal_code": "460 01",
     "latitude": null,
     "longitude": null,
     "website_url": null,
@@ -17,7 +17,7 @@
     "email": null,
     "logo_url": null,
     "instagram_url": null,
-    "description": "Liberecký rockový klub RC Golet, ve kterém byl v roce 2001 zaznamenán koncert Huberta Macháně vydaný na CD Summer Jam 2001 Live. Přesná adresa není doložena.",
+    "description": "Historický liberecký klub RC Golet, později přejmenovaný na Casta Club a následně obnovený jako Bunkr Rock Club ve stejném prostoru. Adresa současného Bunkr Rock Clubu je nám. Tržní 876/11, 460 01 Liberec; obecní zdroj potvrzuje návaznost prostoru na někdejší Golet, přesné období provozu pod názvem RC Golet není doloženo.",
     "operator": null,
     "venue_type": "music_club",
     "capacity": null,
@@ -37,8 +37,24 @@
           "city",
           "description"
         ]
+      },
+      {
+        "source_key": "source-rc-golet-history-novaves",
+        "role": "historical_venue_identity",
+        "supports": [
+          "name",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-rc-golet-address-bandzone",
+        "role": "current_address_of_same_site",
+        "supports": [
+          "address",
+          "postal_code"
+        ]
       }
     ],
-    "notes": "Zdroj potvrzuje název klubu a město; přesná adresa nebyla ověřena."
+    "notes": "Adresa je doložena pro současný Bunkr Rock Club; obecní zdroj potvrzuje, že klub sídlí v prostorách bývalého Casta a Goletu. Přesná časová období názvů RC Golet/Casta Club nejsou doložena."
   }
 ]
