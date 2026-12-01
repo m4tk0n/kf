@@ -404,9 +404,18 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-prawda-fest-pod-parou-moravska-trebova-2007-08-17"
+      "event-prawda-fest-pod-parou-moravska-trebova-2007-08-17",
+      "event-rozpor-trenchtown-gangsters-party-trencin-2025-03-15"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "source_key": "source-rozpor-event-2025-03-15",
+        "role": "event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
@@ -2167,7 +2176,8 @@
     "event_ids": [
       "event-prawda-fest-pod-parou-vyskov-2020-08-13",
       "event-prawda-fest-pod-parou-trutnov-2022-07-28",
-      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03",
+      "event-rozpor-klobucke-punkovani-valasske-klobouky-2025-10-25"
     ],
     "sources": [
       {
@@ -2208,6 +2218,13 @@
       {
         "source_key": "source-do-rady-open-air-2011-znouzectnost",
         "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-event-2025-10-25",
+        "role": "event_lineup",
         "supports": [
           "event_ids"
         ]
@@ -3799,9 +3816,18 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-prawda-fest-pod-parou-trutnov-2022-07-28"
+      "event-prawda-fest-pod-parou-trutnov-2022-07-28",
+      "event-rozpor-tattooed-bois-litvinov-2025-02-15"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "source_key": "source-rozpor-event-2025-02-15",
+        "role": "event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
@@ -4115,7 +4141,9 @@
       "event-do-rady-plexis-zihle-kd-2011-10-22",
       "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12",
       "event-do-rady-vyvrhells-tynec-u-klatov-2018-03-17",
-      "event-do-rady-zputnik-bozak-teplice-2018-09-21"
+      "event-do-rady-zputnik-bozak-teplice-2018-09-21",
+      "event-rozpor-klobucke-punkovani-valasske-klobouky-2025-10-25",
+      "event-zputnik-rozpor-kamina-praha-2026-03-14"
     ],
     "sources": [
       {
@@ -4226,6 +4254,20 @@
       {
         "source_key": "source-do-rady-legalizace-2018-bandzone",
         "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-event-2025-10-25",
+        "role": "event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-event-2026-03-14",
+        "role": "event_lineup",
         "supports": [
           "event_ids"
         ]
