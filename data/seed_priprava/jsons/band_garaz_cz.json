@@ -28,7 +28,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-bon-pari-junior-klub-1984-04-08"
+      "event-bon-pari-junior-klub-1984-04-08",
+      "event-radegast-majales-pardubice-1990-05-01"
     ],
     "sources": [
       {
@@ -36,6 +37,13 @@
         "role": "concert_lineup",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-radegast-voknoviny-1990",
+        "role": "contemporary_event_listing",
+        "supports": [
           "event_ids"
         ]
       }
