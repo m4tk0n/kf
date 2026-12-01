@@ -278,7 +278,22 @@
     "band-zastavka-milec": "band_zm.json",
     "band-bon-pari": "band_bp.json",
     "band-moped": "band_mp.json",
-    "band-spolecenstvi-bedy-foltyna": "band_sbf.json"
+    "band-spolecenstvi-bedy-foltyna": "band_sbf.json",
+    "band-opm": "band_zn_history.json",
+    "band-tancirna": "band_zn_history.json",
+    "band-pvc": "band_zn_history.json",
+    "band-bradavice": "band_zn_history.json",
+    "band-minstrel": "band_zn_history.json",
+    "band-kulickove-lozisko": "band_zn_history.json",
+    "band-luncheonbeat": "band_zn_history.json",
+    "band-beatove-druzstvo": "band_zn_history.json",
+    "band-giganticka-pauza": "band_zn_history.json",
+    "band-helmutova-strikacka": "band_zn_history.json",
+    "band-fas": "band_zn_history.json",
+    "band-do-rady": "band_zn_history.json",
+    "band-po-ctyrech": "band_zn_history.json",
+    "band-velky-zert": "band_zn_history.json",
+    "band-lozisko": "band_zn_history.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -427,7 +442,19 @@
     "event-hnf-sid-vicious-memorial-zborna-unknown-year": "event_zborna_sv.json",
     "event-zastavka-milec-bon-pari-support-unknown": "event_1984_zm.json",
     "event-zastavka-milec-punk-wedding-slunecna-1984-09": "event_1984_zm.json",
-    "event-beat-salon-1983": "event_1983_bs.json"
+    "event-beat-salon-1983": "event_1983_bs.json",
+    "event-znc-first-show-1986-11-26-plzen-oko": "event_zn_86_88.json",
+    "event-znc-hodokvas-1987-09-05-bozkov": "event_zn_86_88.json",
+    "event-znc-bozkov-1987-09-29": "event_zn_86_88.json",
+    "event-znc-oko-1987-11-18": "event_zn_86_88.json",
+    "event-znc-koterov-1987-11-21": "event_zn_86_88.json",
+    "event-znc-dasnice-1988-02-20": "event_zn_86_88.json",
+    "event-znc-opatov-1988-06-11-praha": "event_zn_86_88.json",
+    "event-znc-dysina-plzen-zije-1988-06-18": "event_zn_86_88.json",
+    "event-znc-sokolka-1988-07-16": "event_zn_86_88.json",
+    "event-znc-karlovy-vary-mklub-1988-10-07": "event_zn_86_88.json",
+    "event-znc-rockfest-city-plzen-1988-10-23": "event_zn_86_88.json",
+    "event-znc-happy-xmas-recording-1988-12-17": "event_zn_86_88.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -549,7 +576,10 @@
     "venue-palac-kultury-praha": "venue_pk.json",
     "venue-mlada-garda-bratislava": "venue_mlada_garda.json",
     "venue-sportova-hala-pasienky-bratislava": "venue_pasienky.json",
-    "venue-lidovy-dum-musilka-brno": "venue_musilka.json"
+    "venue-lidovy-dum-musilka-brno": "venue_musilka.json",
+    "venue-vs-klub-oko-plzen": "venue_zn_history.json",
+    "venue-kd-serikovka-plzen": "venue_zn_history.json",
+    "venue-sbor-karla-farskeho-plzen": "venue_zn_history.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -914,6 +944,15 @@
     "source-bon-pari-ct-bigbit": "source_zm.json",
     "source-bon-pari-punkcz-profile": "source_zm.json",
     "source-moped-ct-bigbit": "source_zm.json",
-    "source-spolecenstvi-bedy-foltyna-muzikus-interview": "source_zm.json"
+    "source-spolecenstvi-bedy-foltyna-muzikus-interview": "source_zm.json",
+    "source-znc-official-concert-chronology-1986-1989": "source_zn_history.json",
+    "source-znc-official-history": "source_zn_history.json",
+    "source-znc-ct-bigbit-profile": "source_zn_history.json",
+    "source-znc-oko-1986-plzensky-denik": "source_zn_history.json",
+    "source-znc-rock-pop-10-years-history": "source_zn_history.json",
+    "source-znc-fas-live-opatov-1988": "source_zn_history.json",
+    "source-znc-karlovy-vary-live-1988": "source_zn_history.json",
+    "source-znc-sbor-karla-farskeho-venue": "source_zn_history.json",
+    "source-znc-serikovka-venue": "source_zn_history.json"
   }
 }
