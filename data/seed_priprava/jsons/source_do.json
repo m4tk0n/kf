@@ -3110,5 +3110,63 @@
         "evidence": "Report uvádí Sonic Boom Foundation z Berlína."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-slaný-jihlava-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=436",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze Invalidního festivalu ve Slaném a koncertu v Jihlavě (15. 6. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Houba popisuje vystoupení na Invalidním festivalu ve Slaném a následný přesun do Jihlavy. V Jihlavě před Houbou vystoupili Kohout plaší smrt.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-invalidni-festival-slany-2007-06-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report potvrzuje vystoupení Houby ve Slaném."
+      },
+      {
+        "entity_key": "event-kohout-plasi-smrt-houba-jihlava-edgar-2007-06-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report potvrzuje Kohout plaší smrt před Houbou v Jihlavě."
+      },
+      {
+        "entity_key": "band-kohout-plasi-smrt-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela Kohout plaší smrt hrála před Houbou v Jihlavě."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-kohout-plasi-smrt-official",
+    "url": "https://kohoutplasismrt.cz/about/",
+    "url_hash": null,
+    "domain": "kohoutplasismrt.cz",
+    "title": "Kohout plaší smrt – oficiální historie kapely",
+    "source_type": "official_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Kapela vznikla v roce 1996 v Liberci; oficiální historie uvádí dema a alba od roku 1997 do roku 2013 a další vývoj kapely.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-kohout-plasi-smrt-unknown",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Oficiální historie kapely."
+      }
+    ]
   }
 ]
