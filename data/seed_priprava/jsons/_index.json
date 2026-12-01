@@ -719,6 +719,10 @@
     "band-fanatische-frisore-unknown": {
       "type": "band",
       "file": "band_fa_unknown.json"
+    },
+    "band-the-crime-gang-bang-it": {
+      "type": "band",
+      "file": "band_the-crime-gang-bang_it.json"
     }
   },
   "events": {
@@ -1101,6 +1105,22 @@
     "event-do-rady-jarocin-1988-08-03-06": {
       "type": "event",
       "file": "event_1988_ja.json"
+    },
+    "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-1730": {
+      "type": "event",
+      "file": "event_1989_dr.json"
+    },
+    "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-2030": {
+      "type": "event",
+      "file": "event_1989_dr.json"
+    },
+    "event-stage-diving-89-junior-klub-1989-12-01-1730": {
+      "type": "event",
+      "file": "event_1989_dr.json"
+    },
+    "event-stage-diving-89-junior-klub-1989-12-01-2030": {
+      "type": "event",
+      "file": "event_1989_dr.json"
     }
   },
   "venues": {
@@ -1781,6 +1801,14 @@
       "file": "source_do.json"
     },
     "source-do-rady-jarocin-program": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-junior-klub-1989-schedule": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-junior-klub-history-academic": {
       "type": "source",
       "file": "source_do.json"
     }
