@@ -537,3 +537,19 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - **Rockfest ’87:** nalezena nahrávka HNF označená Live in Rockfest 87; popis nahrávky uvádí Palác kultury a datum 24. 4. 1987, ale přesný den zatím není nezávisle potvrzen. Záznam proto zatím nevytvářím a nechávám jej jako otevřenou úlohu.
 - Aktualizovány index, profily HNF, registr zdrojů a stav. Všechny nové entity zůstávají pending. Produkční import neproveden.
 - Aktuální počty v seed katalogu: **12 kapel, 5 akcí, 3 místa, 0 turné, 35 zdrojů**.
+
+
+## Změna rozsahu aktivní větve HNF – maximálně 5 hran (2026-12-01)
+
+Toto pravidlo nahrazuje předchozí omezení HNF na 2 hrany a starší obecné pokyny pro 10 hran. Uživatel schválil maximální hloubku **5 hran**.
+
+- Aktivní kořen zůstává **Hrdinové nové fronty (HNF)**.
+- Hrana je jeden doložený vztah mezi dvěma entitami (např. kapela–akce, akce–místo, akce–další kapela, kapela–turné, turné–zastávka).
+- Hrany 1–2 zůstávají prioritní a musí být důkladně ověřené; hrany 3–5 rozšiřují síť pouze přes konkrétně doložené vztahy.
+- Každá nová relevantní akce se prověří na celý dostupný line-up a místo. Nové CZ/SK kapely se evidují a jejich koncertní síť lze dále rozvíjet, pokud se stále nachází do pěti hran od HNF.
+- Zahraniční kapely lze zapsat jako účinkující doložené akce, ale jejich samostatnou koncertní historii nerozvíjet.
+- Neopakovat existující entity; doplňovat stávající záznamy, zdroje a vazby. Neověřené účasti zůstávají označené jako announced/unknown.
+- Po dosažení páté hrany se další větev nerozšiřuje. Nezakládat šestou hranu.
+- Všechny výsledky zůstávají v `data/seed_priprava/`; produkční import je zakázán.
+
+Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadní záznamy se nemění ani nemažou.
