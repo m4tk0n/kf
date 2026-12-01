@@ -1,0 +1,70 @@
+[
+  {
+    "type": "event",
+    "key": "event-hnf-premiere-zborna-1985-11-02-jihlava",
+    "name": "Přehlídka punkových skupin – premiéra HNF",
+    "name_normalized": "prehlidkapunkovychskupinhnfzborna",
+    "event_type": "concert",
+    "date_from": "1985-11-02",
+    "date_to": "1985-11-02",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "První oficiální vystoupení Hrdinů nové fronty na přehlídce punkových skupin ve Zborné, místní části Jihlavy. Přesný fyzický sál ani další účinkující zatím nejsou doloženi.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "1985-11-02",
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-zborna-idnes",
+          "source-hnf-ct-bigbit-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.98,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-zborna-idnes",
+        "role": "artist_history_interview",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hnf-ct-bigbit-profile",
+        "role": "band_history_and_archival_recording",
+        "supports": [
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "artist_interview_and_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "iDNES uvádí přesné datum 2.11.1985 a místo Zborná. ČT Bigbít nezávisle uvádí dochovaný záznam „Zborná 1985“ jako koncert několika skupin, na němž účinkovali také HNF. Konkrétní sál a úplný line-up zůstávají neznámé; žádné místo ani další kapely se nedoplňují odhadem."
+  }
+]
