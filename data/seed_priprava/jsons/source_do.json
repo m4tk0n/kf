@@ -3639,5 +3639,87 @@
         "evidence": "Oficiální historie uvádí založení v roce 2005."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-praha-mlejn-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=451",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu Anyway + Houba + Punk Floid v Praze (7. 9. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Report potvrzuje pořadí Anyway → Houba → Punk Floid; Anyway je označena jako spřátelená kapela z Běloruska.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-anyway-punk-floid-praha-mlejn-2007-09-07",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový report výslovně popisuje pořadí vystoupení."
+      },
+      {
+        "entity_key": "band-anyway-by-unknown",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Report označuje Anyway jako kapelu z Běloruska."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-tour-slovakia-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=438",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – report z koncertní cesty Havlíčkův Brod, Prešov a Žilina (27.–29. 9. 2007)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Report potvrzuje koncert Houby v Termesivech 27. 9., v Prešově 28. 9. (Houba hrála druhá) a v Žilině 29. 9. s pořadím Nebezpečie Pádu → Proti Srsti → Sakumprásk → Houba. Fast Food v Termesivech nevystoupil.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-ples-radio-brod-termesivy-kd-2007-09-27",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report potvrzuje koncert v Termesivech a výslovně uvádí, že Fast Food odjel jinam."
+      },
+      {
+        "entity_key": "event-houba-presov-bunker-2007-09-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report potvrzuje Houba jako druhou kapelu v Prešově."
+      },
+      {
+        "entity_key": "event-houba-nebezpecie-padu-proti-srsti-sakumprask-zilina-kozel-pub-2007-09-29",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report uvádí přesné pořadí kapel v Žilině."
+      },
+      {
+        "entity_key": "band-nebezpecie-padu-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je jmenována v reportu koncertu v Žilině."
+      },
+      {
+        "entity_key": "band-proti-srsti-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je jmenována v reportu koncertu v Žilině."
+      },
+      {
+        "entity_key": "band-sakumprask-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je jmenována v reportu koncertu v Žilině."
+      }
+    ]
   }
 ]
