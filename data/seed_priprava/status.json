@@ -24,10 +24,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 378,
-    "events": 194,
-    "venues": 138,
-    "sources": 461
+    "bands": 394,
+    "events": 215,
+    "venues": 148,
+    "sources": 490
   },
   "completed_paths": [
     {
@@ -1900,6 +1900,46 @@
         "band-dukla-vozovna",
         "event-vyvrhell-fest-2026-02-07-plzen"
       ]
+    },
+    {
+      "root": "band-soukromey-pozemek",
+      "depth": 3,
+      "path": [
+        "band-soukromey-pozemek",
+        "event-radyho-narozeninovey-vejplach-2023-01-28-lhota-u-pribrame",
+        "band-sas",
+        "event-den-horniku-na-lazarce-2026-08-29-nyrany"
+      ]
+    },
+    {
+      "root": "band-soukromey-pozemek",
+      "depth": 3,
+      "path": [
+        "band-soukromey-pozemek",
+        "event-pankovy-narozky-2022-01-29-lhota-u-pribrame",
+        "band-sas",
+        "event-den-horniku-na-lazarce-2026-08-29-nyrany"
+      ]
+    },
+    {
+      "root": "band-soukromey-pozemek",
+      "depth": 3,
+      "path": [
+        "band-soukromey-pozemek",
+        "event-soukromey-zasekly-tour-2023-02-11-kladno",
+        "band-stamp-out-system",
+        "event-beh-zatecke-11-2026-06-06-zatec"
+      ]
+    },
+    {
+      "root": "band-soukromey-pozemek",
+      "depth": 3,
+      "path": [
+        "band-soukromey-pozemek",
+        "event-soukromey-pozemek-25-let-fest-2024-06-15-breznice",
+        "band-stamp-out-system",
+        "event-beh-zatecke-11-2026-06-06-zatec"
+      ]
     }
   ],
   "integrity": {
@@ -2829,6 +2869,42 @@
       "depth": 1,
       "status": "open",
       "description": "Dohledat fyzické místo a kompletní line-up Zelesa fest 25 (23.–25. 5. 2025, Švastalova Lhota)."
+    },
+    {
+      "key": "complete-soukromey-2019-2020-archives",
+      "depth": 4,
+      "status": "open",
+      "description": "Dohledat a zpracovat zbývající koncerty z archivů 2019 a 2020, zejména 10. 5., 1. 11., 29. 11. a 25. 12. 2019 a 7. 2. 2020."
+    },
+    {
+      "key": "expand-soukromey-2023-benefit-lineup",
+      "depth": 4,
+      "status": "open",
+      "description": "Zpracovat Benefiční koncert 18. 3. 2023 v Modré Vopici včetně kompletního line-upu a dalších vazeb."
+    },
+    {
+      "key": "complete-soukromey-2024-archive",
+      "depth": 4,
+      "status": "open",
+      "description": "Doplnit zbývající koncerty z archivu 2024, zejména Vinyl-Punx 5. 10. a KrušnohorpunkOi! fest 19. 10. 2024."
+    },
+    {
+      "key": "verify-soukromey-zelesa-fest-2025",
+      "depth": 4,
+      "status": "open",
+      "description": "Dohledat kompletní line-up a přesné fyzické místo Zelesa fest 25 (23.–25. 5. 2025, Švastalova Lhota)."
+    },
+    {
+      "key": "verify-soukromey-2026-aug-sep",
+      "depth": 4,
+      "status": "open",
+      "description": "Ověřit post-event stav a úplný program akcí Lázeňští punkáči 1. 8. 2026 a Álejfest Vol. III 12. 9. 2026."
+    },
+    {
+      "key": "verify-soukromey-2026-letnak-held",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat post-event potvrzení skutečného odehrání Hrádeckého Letňáku 18. 7. 2026 a setu Soukromey pozemek."
     }
   ],
   "notes": [
