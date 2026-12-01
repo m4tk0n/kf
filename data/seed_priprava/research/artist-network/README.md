@@ -831,3 +831,14 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Bandzone i Punk.cz potvrzují další koncert SMS v červnu 1989 v hostinci Na Pile v Olomouci; u mikrofonu byl hostující Ivoš Kachtík. Založen samostatný event s rokem 1989 a měsícem uvedeným v popisu, bez vymyšleného dne, a historické venue Hostinec Na Pile bez neověřené adresy.
 - Přidány tři zdroje (Bandzone, Crumpit, Supraphonline), rozšířen profil SMS a aktualizovány eventové vazby. Indexové vazby kapela–event, event–venue a entity–zdroj ověřeny. Produkční import neproveden.
 - Další krok: rozpracovat Antirockfest 1986 jako samostatný ročník podle svědectví Jana Soldána, archivu Našrot a Paměti národa; následně dohledat úplný line-up ročníku 1987 a koncertní vazby Koroze/Knorrovo těleso, Happyendu, Velkého Plytkoše a dalších valmezských projektů.
+
+
+## Koroze / Knorovo těleso – první doložené koncertní vazby (2026-12-01)
+
+- Retrospektiva Oblíbený.cz doplňuje dosud prázdnou koncertní historii Koroze: v roce 1983 vystoupila na neoficiální přehlídce v Praze-Lysolajích společně se Slepým střevem (pod krycím názvem Fíkus) a brněnskými skupinami Ještě jsme se nedohodli, Nukleus a Pro pocit jistoty. Založen event bez domyšleného dne a fyzického venue; celý doložený line-up byl rozveden do samostatných profilů.
+- Stejná retrospektiva uvádí vystoupení Koroze na festivalu v Ostrově nad Ohří na podzim 1984, po němž kapela změnila název na Knorovo těleso a následně se rozpadla. Založen druhý event s rokem 1984, bez vymyšleného data, názvu festivalu nebo venue.
+- ČT Bigbít používá variantu názvu **Knorrovo těleso**, retrospektiva Oblíbený.cz variantu **Knorovo těleso**. Obě podoby jsou zachovány jako aliasy jedné kapely; nebyl založen duplicitní profil.
+- Doplněn také údaj, že Martin Knor v roce 1995 nahrál skladbu Ostří hoši na kompilaci Veselý hřbitov. Není to vydání původní kapely ani důkaz jejího obnovení.
+- Rozšířeny profily Koroze a Slepého střeva, založeny tři nové unclassified profily brněnských účinkujících a přidán retrospektivní zdroj. Indexové vazby kapela–event a event–line-up ověřeny. Produkční import neproveden.
+- Paralelní kontrola Antirockfestu 1986: svědectví Jana Soldána, archiv Našrot a profily ČT potvrzují ročník na statku Janka Soldána a účast MCH Bandu, Orchestru Bissext, Hally Belly, Posádkové hudby Marného Slávy a Křečových žil; zdroje se rozcházejí v měsíci (červen vs. červenec). Tento ročník zatím nebyl přidán do hlavního event seedu, protože v doloženém programu nebyla potvrzena česká/slovenská prioritní punková kapela podle aktuální metodiky. Zůstává výzkumným kandidátem, nevyřazenou stopou.
+- Další krok: pokračovat přes Koroze/Knorrovo těleso a jejich vazby na Martina Knora, Slepé střevo a Happyend; dohledat konkrétní prostor přehlídky v Lysolajích a festivalu v Ostrově nad Ohří. Poté rozvinout další valmezské projekty a samostatně vyhodnotit program Antirockfestu 1986–1987.
