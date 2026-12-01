@@ -1,0 +1,85 @@
+[
+  {
+    "type": "band",
+    "key": "band-zastavka-milec",
+    "name": "Zastávka Mileč",
+    "name_normalized": "zastavkamilec",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Plzeňská punková kapela působící v letech 1983–1984. Předchůdce části hudebníků pozdější Znouzectnosti.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/zastavkamilec",
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "M.P. Provoz"
+    ],
+    "formed": "1983",
+    "members": [
+      "Petr Škabrada „Déma“ (kytara, zpěv)",
+      "Rudolf Procházka „Jožžin“ (bicí, zpěv)",
+      "Daniel Nakládal „Bowí“ (baskytara)"
+    ],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-zastavka-milec-ct-bigbit",
+        "role": "band_profile_and_history",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "formed",
+          "members",
+          "aliases"
+        ]
+      },
+      {
+        "key": "source-zastavka-milec-postbellum-2026",
+        "role": "artist_interview",
+        "supports": [
+          "name",
+          "formed",
+          "members",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-zastavka-milec-znc-archive",
+        "role": "band_member_retrospective_and_recording_archive",
+        "supports": [
+          "name",
+          "members",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "ČT uvádí období 1983–1984. Změna názvu na M.P. Provoz je doložena Punk.cz; není jisté, zda šlo o oficiální přejmenování nebo jen krátkodobé krycí označení."
+  }
+]
