@@ -1,0 +1,43 @@
+[
+  {
+    "record_type": "venue",
+    "key": "venue-palac-lucerna-praha",
+    "name": "Palác Lucerna",
+    "city": "Praha",
+    "country": "CZ",
+    "address": "Štěpánská 61, 116 02 Praha 1",
+    "sources": [
+      {
+        "source_key": "source-hnf-lucerna-address",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address"
+        ]
+      },
+      {
+        "source_key": "source-hnf-memory-nations-rockbilance",
+        "role": "event_venue",
+        "supports": [
+          "Rockova_bilance_88_location"
+        ]
+      },
+      {
+        "source_key": "source-hnf-zona-a-rockbilance-88",
+        "role": "event_venue",
+        "supports": [
+          "Rockova_bilance_88_location"
+        ]
+      }
+    ],
+    "verification_level": "historical_event_reference_and_official_address",
+    "checked_at": "2026-12-01",
+    "notes": "Historické místo koncertu Rocková bilance 88. Prameny identifikují Palác Lucerna; konkrétní sál není doložen, proto není upřesňován.",
+    "status": "pending",
+    "phone": null,
+    "web_url": null,
+    "email": null
+  }
+]
