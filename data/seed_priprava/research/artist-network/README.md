@@ -140,3 +140,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Oficiální pořadatel potvrzuje konání festivalu; skutečné vystoupení Vision Days potvrzuje oficiální video.
 - Rozpor u Bratislavské Dievčatá vs. pořadatelský program: jejich vlastní stránka uvádí navíc Zaseklý stroje, oficiální program nikoliv. Zaseklý stroje zatím nejsou přidány do potvrzeného line-upu.
 - Produkční import neproveden.
+
+
+## Další uzel – Něco jako Punk do Police 2026 (1. 12. 2026)
+
+- Přidán event 5.–6. 6. 2026 v Zámku Police u Jemnice a místo Zámek Police.
+- Konečný oficiální program pořadatele obsahuje 12 kapel. Vision Days jsou v předprodeji a předkoncertních archivech, ale nejsou na konečném webu pořadatele; účast zůstává sporná.
+- Přidáno 11 nových účinkujících s klasifikací `unclassified`, protože jejich původ a žánr nebyly ověřeny.
+- Event_status ponechán `unknown`, dokud nebude nalezen doklad skutečného konání. Produkční import neproveden.
