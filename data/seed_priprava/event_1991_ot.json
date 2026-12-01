@@ -1,0 +1,64 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-marxova-tchyne-rockhill-opening-1991-10-04",
+    "name": "Otevření klubu Rock Hill",
+    "type": "concert",
+    "date_from": "1991-10-04",
+    "date_to": "1991-10-04",
+    "time_start": null,
+    "city": "Ostrava",
+    "country": "CZ",
+    "venue_key": "venue-rock-hill-hulvacky-kopec",
+    "bands": [
+      {
+        "band_key": "band-marxova-tchyne",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-marcel-woodman-historic-1991",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 2
+      },
+      {
+        "band_key": "band-katka-a-jeji-pistolnici",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 3
+      }
+    ],
+    "event_status": "held",
+    "status": "pending",
+    "lineup_note": "Encyklopedie dějin města Ostravy a historické kalendárium města potvrzují, že klub Rock Hill byl otevřen 4. 10. 1991 koncertem Marxovy tchýně, Marcela Woodmana a Katky a jejích pistolníků. Označení účinkujícího je ponecháno jako Marcel Woodman; bez dalšího zdroje není automaticky sloučeno s entitou Rock & Roll Band Marcela Woodmana.",
+    "sources": [
+      {
+        "source_key": "source-hnf-ostrava-encyclopedia-rockhill",
+        "role": "municipal_historical_record",
+        "supports": [
+          "event_date",
+          "event_name",
+          "venue_name_and_location",
+          "complete_lineup"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ostravan-rockhill",
+        "role": "participant_interview",
+        "supports": [
+          "Marxova_Tchyne_performance_at_Rock_Hill_1991-10-04",
+          "historical_venue_identity"
+        ]
+      }
+    ],
+    "verification_level": "municipal_encyclopedia_and_local_interview",
+    "checked_at": "2026-12-01",
+    "notes": "Historický Rock Hill na Hulváckém kopci je veden jako samostatné venue; neslučovat s pozdějším klubem, který převzal stejné jméno v jiné lokalitě.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
