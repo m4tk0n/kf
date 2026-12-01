@@ -1,0 +1,145 @@
+[
+  {
+    "type": "band",
+    "key": "band-iq-60-cz",
+    "name": "IQ:60",
+    "name_normalized": "iq 60",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Havířov",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "punk'n'roll"
+    ],
+    "genre": "punk'n'roll",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Havířovská punk'n'rollová kapela založená na přelomu let 1981/1982. Původní etapa 1981–1984, obnovená sestava 1987–1988 a návrat od roku 2015.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "IQ 60",
+      "IQ60",
+      "I Q:60"
+    ],
+    "formed": null,
+    "members": [],
+    "discography": [
+      {
+        "year": 1983,
+        "title": "Nahrávky 1983",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1987,
+        "title": "Bohemia Punk Vol. 1",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1988,
+        "title": "Mini-demo",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1989,
+        "title": "Rytmická mládež 009",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1990,
+        "title": "Nechte nás bejt (Rytmická mládež 012)",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 2001,
+        "title": "Punk'n'roll",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2022,
+        "title": "Pivo není voda",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2024,
+        "title": "Strach",
+        "format": null,
+        "reissue": false
+      }
+    ],
+    "event_ids": [
+      "event-iq60-letorocky-zilina-1982-12",
+      "event-iq60-valna-hromada-praha-1983-02",
+      "event-iq60-ostrava-radvanice-1983",
+      "event-iq60-hnojnik-1983",
+      "event-iq60-tranovice-showcase-unknown-year"
+    ],
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-iq60-ostravan-interview",
+        "role": "oral_history_interview",
+        "supports": [
+          "formed",
+          "description",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-iq60-bandzone-profile",
+        "role": "band_profile_and_discography",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "bandzone_url",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-iq60-czechblade-interview",
+        "role": "oral_history_interview",
+        "supports": [
+          "description",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-iq60-ct-rytmicka-mladez",
+        "role": "historical_scene_profile",
+        "supports": [
+          "description"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Vznik je uváděn jako přelom 1981/1982; přesný rok proto zůstává null. Původní sestava: Jaroslav „Semiš“ Sonnek, Pavel „Eskimo“ Kaniok, Modrák a Mouka. Obnovená sestava od roku 1982: Semiš, Miroslav „Zrzek“ Staněk, Horymír „Cripple“ Kuchta a Pavel „Doktor“ Hrnčíř; v letech 1987–1988 změněná sestava. Další návrat inicioval Zrzek v roce 2015. U vydání Punk'n'roll se zdroje rozcházejí: ČT uvádí CD 2001, Bandzone 2000 a Czech Blade v profilu zmiňuje 2020; seed zatím používá 2001 podle ČT a rozpor ponechává otevřený. Formáty starších kazet/kompilací nejsou v dostupných zdrojích jednoznačně uvedeny a zůstávají null."
+  }
+]
