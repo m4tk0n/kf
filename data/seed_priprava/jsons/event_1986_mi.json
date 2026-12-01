@@ -1,0 +1,88 @@
+[
+  {
+    "type": "event",
+    "key": "event-masomlejn-mixulas-1986",
+    "name": "Mixuláš 1986 – Masomlejn",
+    "name_normalized": "mixulas 1986 masomlejn",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Olomouc",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-s-klub-olomouc",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní premiéra Masomlejnu na přehlídce Mixuláš v olomouckém S-klubu na konci roku 1986.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-masomlejn-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_band_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-masomlejn-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "bands",
+          "description",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-masomlejn-musicologica-upol",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "bands",
+          "description",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-masomlejn-ct-scene",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "year",
+          "city",
+          "bands",
+          "description",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Přesný den a kompletní line-up nejsou doloženy; evidována je pouze potvrzená účast Masomlejnu.",
+    "year": 1986
+  }
+]
