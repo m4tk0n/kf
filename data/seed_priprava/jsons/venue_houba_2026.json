@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-prostor-i4i5-strakonice",
+    "name": "Prostor I4I5",
+    "name_normalized": "prostor i4i5",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Strakonice",
+    "address": "Na Ostrově 1415",
+    "postal_code": "386 01",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://prostor1415.cz/",
+    "facebook_url": null,
+    "phone": null,
+    "email": "prostor1415@email.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní a kulturní sál v přízemí objektu bývalé textilky Fezko, nyní prezentovaného jako Ostrov 1415. Prostor I4I5 vybudoval spolek Sunshine Cabaret od roku 2018; od roku 2026 jej provozuje Ostrov 1415 z.s.",
+    "operator": "Ostrov 1415 z.s.",
+    "venue_type": "cultural_space",
+    "capacity": null,
+    "opened_year": 2018,
+    "closed_year": null,
+    "confidence": "high",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_venue_website",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prostor-i4i5-official",
+        "role": "official_venue_website",
+        "supports": [
+          "name",
+          "address",
+          "website_url",
+          "operator",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Prostor I4I5 je konkrétní sál, nikoli celý objekt Ostrov 1415. Oficiální web uvádí jeho provoz od roku 2018; provozovatel se v roce 2026 změnil."
+  }
+]
