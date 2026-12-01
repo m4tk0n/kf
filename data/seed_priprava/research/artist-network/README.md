@@ -50,16 +50,16 @@
 
 
 Aktualizováno: 2026-12-01  
-Větev: **Zastávka Mileč → Bon Pari → Beat Salon 1983 (hloubka 3); předchozí větev HNF zůstává uložená níže**  
+Větev: **Hrdinové nové fronty – nový katalogový začátek, diskografie a následně koncertní síť**  
 Repozitář: `m4tk0n/kf`, větev `main`
 
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: festival Бджола-88 / Vítr přeměn v Dněpropetrovsku (1988), na němž HNF podle svědectví Pavla Štěpána vystoupili dvakrát; přesné datum, venue a kompletní line-up nejsou známy. Nově jsou také samostatně evidovány koncertní premiéry programů Válka (duben 1986) a Obyčejní hrdinové (březen 1987), obě bez přesného dne a místa. Dříve doplněné jednotky zahrnují Live Brno-Musilka, Drahovce, Henčov, Bratislavu 1987, Zbornou 1985, Rockfesty, Rock Bilanci, Žalák a Punk Picnic 15 (2022).
-- PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
-- Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: dohledat kompletní line-up, datum a venue festivalu Бджола-88; konkrétní koncerty HNF v Pístově a Jíříně; přesný den a místo premiér Války a Obyčejných hrdinů; další zastávky šňůry 1987; přesné datum Live Brno-Musilka; historické místo Drahovic a Henčova; sál a úplný line-up Zborné; místo a program 10 let punku; ověřit Sidol, Admirál Bob, Partu Brusiče Karhana, Frantu Mast, Masomlejn, Buřinky II a Modré Tanky.
+- Po smazání předchozích JSON katalogů jsou dříve zpracované koncerty HNF z let 1985–1988 a návratu v roce 2022 zachovány pouze jako výzkumné poznámky v `docs/research-progress.md`. Nejsou zatím obnoveny jako katalogové entity a před zápisem se znovu ověří.
+- Nově založen profil `band-hrdinove-nove-fronty` v `band_hrdinove-nove-fronty_cz.json`, včetně původní sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého, comebackového baskytaristy Mirka Palečka a 18 položek diskografie přímo v profilu.
+- Zdroje profilu jsou v `source_hn.json`; `index.json` a `status.json` byly znovu vytvořeny a ověřeny. Aktuální stav: 1 kapela, 0 akcí, 0 míst, 0 turné, 15 zdrojů.
+- Další kroky: znovu zpracovat koncertní historii HNF 1985–1988; ověřit koncerty po návratu v roce 2021–2022; doplňovat kompletní line-upy, místa a další kapely; pokračovat rekurzivně do hloubky 10 hran.
 - Žádný produkční import.
 
 
