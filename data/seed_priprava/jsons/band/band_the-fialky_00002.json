@@ -1,39 +1,252 @@
 {
   "type": "band",
   "id": "00002",
+  "key": "band-the-fialky-cz",
   "identity_id": "00002",
   "name": "The Fialky",
+  "aliases": [],
   "city": "Praha",
   "country": "CZ",
+  "formed": 2000,
   "genres": [
     "punk",
-    "punk rock"
+    "punk rock",
+    "punk 77"
   ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
     {
       "type": "official",
       "url": "https://thefialky.cz/"
     },
     {
+      "type": "facebook",
+      "url": "https://www.facebook.com/thefialky"
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/thefialky/"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "type": "spotify",
+      "url": "https://open.spotify.com/artist/"
+    },
+    {
       "type": "bandzone",
       "url": "https://bandzone.cz/thefialky"
     }
   ],
+  "logo_url": null,
   "description": {
     "period": "2000-",
-    "text": "Pražská punková kapela hrající punk ve stylu 77; podle vlastního profilu působí od roku 2000. Bandzone uvádí sestavu Kečup, Tom, Ota a Marcel Green."
+    "text": "Pražská punkrocková kapela inspirovaná první vlnou punku 77. Oficiální bandstory datuje založení na 2. 2. 2000; u zrodu stáli Kečup a Ota. Tom se přidal v říjnu 2001 (jinde na stránce členů je uveden říjen 2001; starší profil Bandzone uváděl říjen 2002), Marcel Green v srpnu 2008. Kečup byl původně hlavním zpěvákem, od roku 2007 převzal hlavní vokál Tom. Aktuální sestava: Kečup (hlas, kytara), Ota (baskytara), Tom (hlas, bicí), Green (hlas, kytara). První koncert není v použitých oficiálních podkladech přesně identifikován."
   },
-  "discography": [],
-  "sources": [
+  "first_concert": {
+    "date": null,
+    "period": null,
+    "event_name": null,
+    "city": null,
+    "venue_id": null,
+    "note": "V použitých oficiálních biografických zdrojích nebylo datum prvního koncertu doloženo."
+  },
+  "members": [
     {
-      "url": "https://thefialky.cz/punkrock-on-the-road-tour-2026/",
-      "note": "Oficiální oznámení společného jarního turné s Totálním nasazením a Nežfaleš."
+      "name": "Kečup",
+      "role": "hlas, kytara",
+      "period": "od 2000",
+      "status": "current"
     },
     {
-      "url": "https://bandzone.cz/thefialky",
-      "note": "Profil kapely: Praha, punk 77, působení od roku 2000 a uvedená sestava."
+      "name": "Ota",
+      "role": "baskytara",
+      "period": "od 2000",
+      "status": "current"
+    },
+    {
+      "name": "Tom",
+      "role": "hlas, bicí",
+      "period": "od 2001",
+      "status": "current"
+    },
+    {
+      "name": "Marcel Green",
+      "role": "hlas, kytara",
+      "period": "od 2008",
+      "status": "current"
+    },
+    {
+      "name": "Miky Vole",
+      "role": "bicí, později zpěv",
+      "period": "2000–2002",
+      "status": "former"
+    },
+    {
+      "name": "Mára Stejskal",
+      "role": "baskytara",
+      "period": "2000–2002",
+      "status": "former"
+    },
+    {
+      "name": "Volfík",
+      "role": "kytara",
+      "period": "2006–2007",
+      "status": "former"
+    },
+    {
+      "name": "Daniel Danny Šedivý",
+      "role": "kytara",
+      "period": "2007–2008",
+      "status": "former"
     }
   ],
-  "email": null,
-  "phone": null
+  "discography": [
+    {
+      "year": 2026,
+      "title": "United (20 years)",
+      "format": "VINYL",
+      "reissue": false
+    },
+    {
+      "year": 2025,
+      "title": "Vykřičníky !!!!",
+      "format": "VINYL",
+      "reissue": false
+    },
+    {
+      "year": 2025,
+      "title": "Vykřičníky !!!!",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2024,
+      "title": "Punks Not Dead",
+      "format": "FLEXI",
+      "reissue": false
+    },
+    {
+      "year": 2023,
+      "title": "Chuligáni II.",
+      "format": "7INCH",
+      "reissue": false
+    },
+    {
+      "year": 2021,
+      "title": "Starý demáče",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "Punk rock story",
+      "format": "DIGITAL",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "Bez proudu",
+      "format": "EP",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "Punk rock rádio",
+      "format": "VINYL",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "Punk rock rádio",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Je ti to málo",
+      "format": "VINYL",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Je ti to málo",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "Stínadla (EP bonus 15 let)",
+      "format": "7INCH",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "15 let co krok to punkrock!",
+      "format": "VINYL",
+      "reissue": false
+    },
+    {
+      "year": 2013,
+      "title": "No School!",
+      "format": "7INCH",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Kapitán77",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "7 EP",
+      "format": "7INCH",
+      "reissue": false
+    },
+    {
+      "year": 2008,
+      "title": "Šance",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2007,
+      "title": "Průser",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2002,
+      "title": "Demo CD 2002–2006",
+      "format": "CD",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://thefialky.cz/bandstory/",
+      "note": "Oficiální bandstory: vznik 2. 2. 2000, původ kapely a historické milníky."
+    },
+    {
+      "url": "https://thefialky.cz/members/",
+      "note": "Oficiální přehled současných a bývalých členů, nástrojů a období působení."
+    },
+    {
+      "url": "https://thefialky.cz/diskografie/",
+      "note": "Oficiální kompletní přehled vydaných nahrávek, roků a formátů."
+    },
+    {
+      "url": "https://thefialky.cz/kontakt/",
+      "note": "Oficiální bookingový kontakt, telefon a odkazy na sociální sítě a další profily."
+    },
+    {
+      "url": "https://thefialky.cz/punkrock-on-the-road-tour-2026/",
+      "note": "Oficiální oznámení společného turné 2026."
+    }
+  ],
+  "email": "band@thefialky.cz",
+  "phone": "+420 728 161 611"
 }
