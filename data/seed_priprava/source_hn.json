@@ -907,5 +907,43 @@
       "venue_key",
       "lineup"
     ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-stolarna-official",
+    "name": "Stolárna Club Havířov – kontakt",
+    "url": "https://stolarnaclub.cz/kontakt.php",
+    "domain": "stolarnaclub.cz",
+    "title": "Kontakt – Stolárna Club Havířov",
+    "source_type": "official_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "high",
+    "supports": [
+      "venue_name",
+      "city",
+      "address",
+      "website",
+      "phone",
+      "email"
+    ]
+  },
+  {
+    "record_type": "source",
+    "key": "source-hnf-darkzin-stolarna-2025",
+    "name": "Darkzin – archiv Stolárna Club Havířov",
+    "url": "https://collaborate.darkzin.cz/kluby-cesko/stolarna-club-havirov/",
+    "domain": "darkzin.cz",
+    "title": "Stolárna Club Havířov – archiv akcí",
+    "source_type": "venue_event_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "reliability": "medium",
+    "supports": [
+      "event_2025-05-23",
+      "Buřinky_II_and_IQ60_lineup",
+      "venue_name",
+      "city"
+    ]
   }
 ]
