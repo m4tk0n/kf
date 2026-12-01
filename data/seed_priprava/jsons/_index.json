@@ -195,6 +195,14 @@
     "band-pro-pocit-jistoty-cz": {
       "type": "band",
       "file": "band_pr.json"
+    },
+    "band-mch-band-cz": {
+      "type": "band",
+      "file": "band_mch-band_cz.json"
+    },
+    "band-oi-oi-hubert-machane-cz": {
+      "type": "band",
+      "file": "band_oi-oi-hubert-machane_cz.json"
     }
   },
   "events": {
@@ -392,7 +400,7 @@
     },
     "event-koroze-ostrov-nad-ohri-1984": {
       "type": "event",
-      "file": "event_unknown_ko.json"
+      "file": "event_1984_pr.json"
     }
   },
   "venues": {
@@ -455,6 +463,10 @@
     "venue-hostinec-na-pile-olomouc": {
       "type": "venue",
       "file": "venue_ho.json"
+    },
+    "venue-kulturni-dum-ostrov-nad-ohri": {
+      "type": "venue",
+      "file": "venue_ku.json"
     }
   },
   "tours": {},
@@ -750,6 +762,22 @@
     "source-valmez-oblibeny-chronology": {
       "type": "source",
       "file": "source_va.json"
+    },
+    "source-mch-band-official-archive": {
+      "type": "source",
+      "file": "source_mi.json"
+    },
+    "source-mch-band-ct-profile": {
+      "type": "source",
+      "file": "source_mi.json"
+    },
+    "source-oi-oi-hubert-machane-ct": {
+      "type": "source",
+      "file": "source_oi.json"
+    },
+    "source-oi-oi-hubert-machane-punkcz": {
+      "type": "source",
+      "file": "source_oi.json"
     }
   }
 }
