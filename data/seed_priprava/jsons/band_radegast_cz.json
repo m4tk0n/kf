@@ -14,7 +14,7 @@
     "genre": "hardcore punk",
     "genre_id": null,
     "classification": "priority_cz_sk_punk",
-    "description": "Havířovská hardcore-punková kapela z okruhu Rytmické mládeže; Jaroslav „Semiš“ Sonnek z IQ:60 se podílel na jejím vzniku a hudebně s ní spolupracoval.",
+    "description": "Havířovská hardcore-punková kapela a jedna z průkopnických skupin českého hardcoru. Vznikla kolem roku 1981 jako projekt Milana „Afoně“ Jonšty, Jaroslava „Semiše“ Sonnka a Miroslava „Zrzka“ Staňka; zpočátku zkoušela bez veřejných koncertů. Pevnější sestavu získala kolem roku 1984, v roce 1985 začala koncertovat, v roce 1986 se na čas odmlčela a od roku 1987 znovu vystupovala. V roce 1993 ukončila činnost.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -25,12 +25,86 @@
     "phone": null,
     "email": null,
     "logo_url": null,
-    "aliases": [],
-    "formed": null,
+    "aliases": [
+      "Raděgast"
+    ],
+    "formed": 1981,
     "members": [],
-    "discography": [],
+    "discography": [
+      {
+        "year": 1986,
+        "title": "Demo",
+        "format": "MC",
+        "reissue": false
+      },
+      {
+        "year": 1986,
+        "title": "Klec / Radegast",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1986,
+        "title": "Bohemia Punk Vol. 1",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1987,
+        "title": "Razie",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1989,
+        "title": "Demo 2",
+        "format": "MC",
+        "reissue": false
+      },
+      {
+        "year": 1989,
+        "title": "Live In Rockfest ’88",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1990,
+        "title": "Nikomu nevěř (Studio + Live)",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1991,
+        "title": "Radegast + Skimmed Live",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1991,
+        "title": "HARDCORE (Fuck Off, Major Labels!!!!)",
+        "format": null,
+        "reissue": false
+      },
+      {
+        "year": 1992,
+        "title": "Otrávená generace",
+        "format": "LP",
+        "reissue": false
+      },
+      {
+        "year": 2021,
+        "title": "Demos 86/89",
+        "format": "LP",
+        "reissue": false
+      }
+    ],
     "event_ids": [
-      "event-iq60-tranovice-showcase-unknown-year"
+      "event-iq60-tranovice-showcase-unknown-year",
+      "event-radegast-stara-lysa-1985",
+      "event-radegast-rockfest-ostrava-1987",
+      "event-radegast-rockfest-1988-04-01",
+      "event-radegast-majales-pardubice-1990-05-01",
+      "event-radegast-prostejov-cechovice-1990"
     ],
     "sources": [
       {
@@ -56,11 +130,71 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-radegast-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "formed",
+          "city",
+          "genre",
+          "description",
+          "members",
+          "discography",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-radegast-czechmusic",
+        "role": "band_profile_and_discography",
+        "supports": [
+          "formed",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-radegast-bandzone",
+        "role": "band_profile_and_archive",
+        "supports": [
+          "name",
+          "city",
+          "genre",
+          "description",
+          "members",
+          "discography",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-radegast-christiania",
+        "role": "historical_scene_essay",
+        "supports": [
+          "formed",
+          "description",
+          "members"
+        ]
+      },
+      {
+        "source_key": "source-radegast-karvinsko-thesis",
+        "role": "academic_historical_research",
+        "supports": [
+          "formed",
+          "genre"
+        ]
+      },
+      {
+        "source_key": "source-radegast-magazin-uni",
+        "role": "oral_history_and_scene_essay",
+        "supports": [
+          "description",
+          "members"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": null
+    "notes": "Zdroje se rozcházejí v datování vzniku: ČT, CzechMusic, Bandzone a Christiania uvádějí rok 1981, bakalářská práce Jakuba Doležala přibližně rok 1983. Rok 1981 je použit jako počátek neformálního projektu; veřejné koncertování je podle ČT doloženo až od roku 1985. První sestava: Milan Jonšta (zpěv/kytara), Jaroslav „Semiš“ Sonnek (bicí), Miroslav „Zrzek“ Staněk (baskytara). Pozdější členové: Jiří „Bobeš“ Prokš (baskytara), Pavel „Eskimo“ Kaniok (bicí), Dana Kalousová (zpěv), Josef Jano (bicí), Jiří „Ďábel“ Pavlica (bicí). ČT a Bandzone popisují změny sestav; přesné členství v jednotlivých krátkých obdobích se může lišit podle zdroje. U koncertu ve Staré Lysé 1985 je rozpor v datu 7. 9. vs. 4. 10.; event ponechává přesný den null. Bandzone komentář návštěvníka uvádí koncert v KD Novodvorská v prosinci 1989, zatím pouze jako neověřenou stopu. U diskografie jsou formáty doplněny jen tam, kde jsou výslovně doloženy; kompilace bez jasného nosiče mají format null."
   }
 ]
