@@ -15,6 +15,6 @@ Všechny cesty v `_index.json` musí odkazovat na soubory v tomto adresáři. Po
 
 Dodržuj závazná pravidla v `install/seed_research/README.md`. Každá entita musí mít úplnou sadu polí podle svého vzoru; neznámé hodnoty ponechávej jako `null`, prázdné pole nebo prázdné pole seznamu podle typu. Každý doložený údaj musí mít odpovídající zdroj.
 
-Aktuální katalog (1. 12. 2026) obsahuje podle `_index.json` 7 kapel, 7 akcí, 3 místa, 0 turné a 24 zdrojů. Přesný obsah se vždy ověřuje načtením indexu a odpovídajících JSON souborů; historické počty v denících nejsou zdrojem aktuálního stavu.
+Aktuální katalog (1. 12. 2026) obsahuje podle `_index.json` 16 kapel, 12 akcí, 5 míst, 0 turné a 30 zdrojů. Přesný obsah se vždy ověřuje načtením indexu a odpovídajících JSON souborů; historické počty v denících nejsou zdrojem aktuálního stavu.
 
 Produkční data se neupravují a žádný import do produkce se neprovádí bez samostatného výslovného pokynu.
