@@ -830,3 +830,21 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Nově 20 akcí a 18 míst. Názvy míst a města jsou ověřené archivem kapely a tour listingem; přesné adresy zatím zůstávají null a budou doplněny samostatným průchodem. Lucerna Music Bar je již existující venue.
 - Všech 20 event_status zůstává unknown; tour listing sám o sobě nepotvrzuje skutečné odehrání. Další otevřená práce: jarní a letní festivalová vystoupení Horkýže Slíže a koncertní archiv Cocotte Minute. Žádný produkční import.
 - Zdroje: https://www.darkzin.cz/shlednute-kapely/horkyze-slize/ ; https://vikendo.cz/events/horkyze-slize-carovne-tour-2026-most ; https://xticket.sk/koncert-festival/2576-horkyze-slize-carovne-tour-2026---praha---lucerna-music-bar---3112026 ; https://xticket.sk/koncert-festival/2577-horkyze-slize-carovne-tour-2026---praha---lucerna-music-bar---4112026 ; https://www.cocotteminute.org/index.html ; https://www.rockbikefest.cz/archiv/archiv-rock-bike-fest-2019/kapely-2019/cocotte-minute/ .
+
+
+## Horkýže Slíže – 12 samostatných jarních koncertů 2026 (2026-12-01)
+
+- 19. 2. Pardubice – Žlutý pes, Ke Koupališti 62.
+- 20. 2. Šumperk – Dům kultury Šumperk, Fialova 3.
+- 21. 2. Olomouc – Sklub, 17. listopadu 43.
+- 6. 3. Písek – Kulturní Dům Písek, nábř. 1. máje 1605.
+- 7. 3. Tábor – Hotel Palcát, 9. května 2471.
+- 12. 3. Praha – Lucerna Music Bar, Vodičkova 704/3.
+- 13. 3. Mariánské Lázně – Club Na Rampě (D-Club), Kollárova 707/7.
+- 14. 3. Hořovice – Společenský dům, Nádražní 606.
+- 20. 3. Fryšták – Kulturní dům, Holešovská 166.
+- 21. 3. Studénka – Dělnický dům, 2. května 7.
+- 27. 3. Teplice – KNAK, Rooseveltovo nám. 265/3.
+- 28. 3. Kadaň – Kulturní dům Orfeum, J. Švermy 824.
+- Všech 12 koncertů má jednu doloženou kapelu Horkýže Slíže; přesné začátky ani post-event potvrzení archiv neuvádí. Všechny event_status unknown. Přidáno 12 detailních zdrojů a 11 nových venue; Lucerna byla již v seedu.
+- Profil Horkýže Slíže doplněn o původ Nitra, punk-rock a vznik 1992 z jejich kapelního profilu Darkzin. Další otevřená větev: festivalová vystoupení 25.4.–19.9.2026. Žádný produkční import.
