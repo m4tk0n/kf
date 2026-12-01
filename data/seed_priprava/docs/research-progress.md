@@ -1178,3 +1178,20 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - `event_unknown_iq.json` nyní obsahuje pouze třanovickou přehlídku z Voknovin, u které není bezpečně znám ani rok.
 - Závazná metodika v `install/seed_research/README.md`, kapitola 10, byla zpřesněna: soubor se řadí podle doloženého roku konání, ne podle toho, zda je znám přesný den. Pole `year` nese známý rok, zatímco neznámé přesné datum zůstává null.
 - `_index.json` byl přemapován na nové soubory. Produkční import neproveden.
+
+
+## Radegast – profil, diskografie a koncertní síť (2026-12-01)
+
+- Aktivní větev: **Radegast (Havířov, hardcore punk)**. Zkontrolovány profily a historické zdroje ČT Bigbít, CzechMusic, Bandzone, Christiania, bakalářská práce UPOL, článek Jiřího Prokše v magazínu Uni, archiv Plexis, Fobiazine, plakát Rockfestu ’88 a Voknoviny 15/1990.
+- Profil kapely doplněn: vznik 1981 jako počátek neformálního projektu, původní trojice Milan „Afoň“ Jonšta, Jaroslav „Semiš“ Sonnek a Miroslav „Zrzek“ Staněk; pozdější členové Jiří „Bobeš“ Prokš, Pavel „Eskimo“ Kaniok, Dana Kalousová, Josef Jano a Jiří „Ďábel“ Pavlica. Veřejné koncertování doloženo od roku 1985, přestávka 1986–1987, konec 1993.
+- Rozpor ve vzniku zůstává zachován: ČT, CzechMusic, Bandzone a Christiania uvádějí 1981; akademická práce Jakuba Doležala uvádí přibližně 1983. Profil používá 1981 jako vznik neformálního projektu a rozdíl vysvětluje v poznámce.
+- Diskografie doplněna o ověřené demos, kompilace a živá vydání 1986–2021. Formát je vyplněn jen u vydání, kde je doložen; ostatní formáty zůstávají null.
+- Založeny nové eventy: Stará Lysá 1985 (datum v rozporu 7. 9. vs. 4. 10.; ponechán pouze rok), ostravské krajské kolo Rockfestu 1987, Rockfest ’88 – Tvrdé jádro (1. 4. 1988, Malý sál Paláce kultury), Majáles VŠCHT Pardubice (1. 5. 1990) a koncert v Sokolovně Čechovice (rok 1990, 16:00; přesný den není z OCR jistý).
+- Rockfest ’88 má úplný program Tvrdé jádro: Radegast, FPB, Majklův strýček, VZ, Zóna A, HNF a Už jsme doma. Pouze účast Radegastu je potvrzena i historickým profilem ČT; ostatní účasti zůstávají announced podle plakátu.
+- Majáles VŠCHT má v dobovém programu uvedeny Gun Dreams, Bokomaru, Fleret, Bez ladu a skladu, Petr Lulka, Garáž, Visací zámek, Radegast a Hudbu Praha; dále Divadlo Sklep. Divadlo Sklep je nehudební účinkující, proto není vedeno jako kapela. Všechny účasti jsou zatím announced.
+- Sokolovna Čechovice: Voknoviny uvádějí Radegast, Zeměžluč, Czechcore S. R. K., Přesovves, A. D. M. a Elektrickou svini. OCR přepis „Přesovves“ zůstává neověřený. Účasti jsou announced a přesný den není přiřazen.
+- Založeno 19 minimálních profilů účinkujících nalezených v line-upech; jejich země a žánry zůstávají unclassified, dokud nebudou samostatně ověřeny. Doplněna tři místa v úrovni event_listing_only bez domýšlení adres.
+- Přidáno 10 zdrojů do `source_radegast.json`; Radegast je propojen s pěti novými eventy a s dříve evidovanou přehlídkou v Třanovicích.
+- Otevřené stopy: koncerty Radegastu ve Valmezu a Havířově v roce 1985; Pardubice, Havířov a Brno v roce 1987; přesné datum ostravského krajského Rockfestu; prosincový koncert 1989 v KD Novodvorská (zatím pouze komentář návštěvníka Bandzone); další koncerty 1989–1993. Článek Jiřího Prokše zmiňuje také Dělnický dům, Zámeček a havířovská Rocková pódia, ale zatím bez přesného datování konkrétních akcí.
+- Aktuální katalog po zápisu: **35 kapel, 20 akcí, 10 míst, 45 zdrojů, 0 turné**. `_index.json` aktualizován. Produkční import neproveden.
+- Další krok: pokračovat koncertní historií Radegastu 1985–1993, prioritně ověřit Starou Lysou (zda jde o jednu či dvě akce), koncerty 1985 ve Valmezu/Havířově a ročníky Rockfestu 1987–1989; poté dohledat úplné programy a skutečné odehrání květnových akcí 1990.
