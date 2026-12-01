@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "id": "00025",
+  "name": "Výročný koncert – P.V.A. + Tri Groše + Brmbolce + Bez Šance",
+  "date": "2024-03-23",
+  "city": "Martin",
+  "country": "SK",
+  "venue_id": "00006",
+  "price": null,
+  "bands": [
+    {
+      "id": "00066",
+      "order": 1
+    },
+    {
+      "id": "00125",
+      "order": 2
+    },
+    {
+      "id": "00110",
+      "order": 3
+    },
+    {
+      "id": "00020",
+      "order": 4
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Výroční koncert ve Včelín music bar v Martině. Archiv klubu uvádí účinkující P.V.A., Tri Groše, Brmbolce a Bez Šance. Časy vystoupení a vstupné nejsou v archivním přehledu uvedeny."
+  },
+  "urls": [
+    {
+      "type": "venue_archive",
+      "url": "https://vcelinmusicbar.sk/odohrane"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vcelinmusicbar.sk/odohrane",
+      "note": "Archiv Včelína uvádí datum 23. 3. 2024, název akce a všechny čtyři kapely."
+    },
+    {
+      "url": "https://bandzone.cz/trigrose",
+      "note": "Profil Tri Groše."
+    },
+    {
+      "url": "https://bandzone.cz/brmbolce?at=info",
+      "note": "Profil Brmbolce."
+    }
+  ]
+}
