@@ -5468,5 +5468,1357 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-09-vala-sk-klobouky",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Valašské Klobouky",
+    "name_normalized": "horkyzeslizecarovnetour2026valasskeklobouky",
+    "event_type": "concert",
+    "date_from": "2026-10-09",
+    "date_to": "2026-10-09",
+    "time_start": null,
+    "time_end": null,
+    "city": "Valašské Klobouky",
+    "venue_key": "venue-kd-klobucan-valasske-klobouky",
+    "venue": "Kulturní dům Klobučan",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Valašské Klobouky",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-09",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-10-drnovice",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Drnovice",
+    "name_normalized": "horkyzeslizecarovnetour2026drnovice",
+    "event_type": "concert",
+    "date_from": "2026-10-10",
+    "date_to": "2026-10-10",
+    "time_start": null,
+    "time_end": null,
+    "city": "Drnovice",
+    "venue_key": "venue-kulturni-dum-drnovice",
+    "venue": "Kulturní dům Drnovice",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Drnovice",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-10",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-14-brno",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Brno",
+    "name_normalized": "horkyzeslizecarovnetour2026brno",
+    "event_type": "concert",
+    "date_from": "2026-10-14",
+    "date_to": "2026-10-14",
+    "time_start": null,
+    "time_end": null,
+    "city": "Brno",
+    "venue_key": "venue-sono-centrum-brno",
+    "venue": "SONO centrum",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Brno",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-16-jablonec-nad-nisou",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Jablonec nad Nisou",
+    "name_normalized": "horkyzeslizecarovnetour2026jablonecnadnisou",
+    "event_type": "concert",
+    "date_from": "2026-10-16",
+    "date_to": "2026-10-16",
+    "time_start": null,
+    "time_end": null,
+    "city": "Jablonec nad Nisou",
+    "venue_key": "venue-stage-klub-jablonec",
+    "venue": "STAGE klub",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Jablonec nad Nisou",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-17-kol-n",
+    "name": "Horkýže Slíže & Cocotte Minute – Kolín 2026",
+    "name_normalized": "horkyzeslizecocotteminutekolin2026",
+    "event_type": "concert",
+    "date_from": "2026-10-17",
+    "date_to": "2026-10-17",
+    "time_start": null,
+    "time_end": null,
+    "city": "Kolín",
+    "venue_key": "venue-msd-kolin",
+    "venue": "Městský společenský dům v Kolíně",
+    "address": null,
+    "description": "Horkýže Slíže & Cocotte Minute – Kolín 2026",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-cocotte-minute",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive",
+          "source-cocotte-minute-official"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Darkzin uvádí Horkýže Slíže & Cocotte Minute v Městském společenském domě v Kolíně.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-23-karlovy-vary",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Karlovy Vary",
+    "name_normalized": "horkyzeslizecarovnetour2026karlovyvary",
+    "event_type": "concert",
+    "date_from": "2026-10-23",
+    "date_to": "2026-10-23",
+    "time_start": null,
+    "time_end": null,
+    "city": "Karlovy Vary",
+    "venue_key": "venue-lidovy-dum-stara-role",
+    "venue": "Lidový dům Stará Role",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Karlovy Vary",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-23",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-24-kralupy-nad-vltavou",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Kralupy nad Vltavou",
+    "name_normalized": "horkyzeslizecarovnetour2026kralupynadvltavou",
+    "event_type": "concert",
+    "date_from": "2026-10-24",
+    "date_to": "2026-10-24",
+    "time_start": null,
+    "time_end": null,
+    "city": "Kralupy nad Vltavou",
+    "venue_key": "venue-kass-vltava-kralupy",
+    "venue": "Kulturní a společenské středisko VLTAVA",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Kralupy nad Vltavou",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-24",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-27-velk-b-te-",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Velká Bíteš",
+    "name_normalized": "horkyzeslizecarovnetour2026velkabites",
+    "event_type": "concert",
+    "date_from": "2026-10-27",
+    "date_to": "2026-10-27",
+    "time_start": null,
+    "time_end": null,
+    "city": "Velká Bíteš",
+    "venue_key": "venue-kulturni-dum-velka-bites",
+    "venue": "Kulturní dům Velká Bíteš",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Velká Bíteš",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-27",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-29-ostrava",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Ostrava",
+    "name_normalized": "horkyzeslizecarovnetour2026ostrava",
+    "event_type": "concert",
+    "date_from": "2026-10-29",
+    "date_to": "2026-10-29",
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrava",
+    "venue_key": "venue-garage-club-ostrava",
+    "venue": "Garage Club",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Ostrava",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-29",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-30-doln-bene-ov",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Dolní Benešov",
+    "name_normalized": "horkyzeslizecarovnetour2026dolnibenesov",
+    "event_type": "concert",
+    "date_from": "2026-10-30",
+    "date_to": "2026-10-30",
+    "time_start": null,
+    "time_end": null,
+    "city": "Dolní Benešov",
+    "venue_key": "venue-kulturni-dum-dolni-benesov",
+    "venue": "Kulturní dům Dolní Benešov",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Dolní Benešov",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-30",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-10-31-boskovice",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Boskovice",
+    "name_normalized": "horkyzeslizecarovnetour2026boskovice",
+    "event_type": "concert",
+    "date_from": "2026-10-31",
+    "date_to": "2026-10-31",
+    "time_start": null,
+    "time_end": null,
+    "city": "Boskovice",
+    "venue_key": "venue-sokolovna-boskovice",
+    "venue": "Sokolovna Boskovice",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Boskovice",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-31",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-03-praha",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Praha",
+    "name_normalized": "horkyzeslizecarovnetour2026praha",
+    "event_type": "concert",
+    "date_from": "2026-11-03",
+    "date_to": "2026-11-03",
+    "time_start": "21:00:00",
+    "time_end": null,
+    "city": "Praha",
+    "venue_key": "venue-lucerna-music-bar-praha",
+    "venue": "Lucerna Music Bar",
+    "address": "Vodičkova 36, 110 00 Praha 1",
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Praha",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-03",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-praha-3nov-xticket"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-praha-3nov-xticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "XTicket uvádí začátek 21:00 a otevření 19:30.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-04-praha",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Praha",
+    "name_normalized": "horkyzeslizecarovnetour2026praha",
+    "event_type": "concert",
+    "date_from": "2026-11-04",
+    "date_to": "2026-11-04",
+    "time_start": "21:00:00",
+    "time_end": null,
+    "city": "Praha",
+    "venue_key": "venue-lucerna-music-bar-praha",
+    "venue": "Lucerna Music Bar",
+    "address": "Vodičkova 36, 110 00 Praha 1",
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Praha",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-04",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-praha-4nov-xticket"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-praha-4nov-xticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "XTicket uvádí začátek 21:00 a otevření 19:30.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-06-bozkov",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Bozkov",
+    "name_normalized": "horkyzeslizecarovnetour2026bozkov",
+    "event_type": "concert",
+    "date_from": "2026-11-06",
+    "date_to": "2026-11-06",
+    "time_start": null,
+    "time_end": null,
+    "city": "Bozkov",
+    "venue_key": "venue-sokolovna-bozkov",
+    "venue": "Sokolovna Bozkov",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Bozkov",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-07-most",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Most",
+    "name_normalized": "horkyzeslizecarovnetour2026most",
+    "event_type": "concert",
+    "date_from": "2026-11-07",
+    "date_to": "2026-11-07",
+    "time_start": null,
+    "time_end": null,
+    "city": "Most",
+    "venue_key": "venue-music-arena-novy-obzor-most",
+    "venue": "Music aréna Nový Obzor",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Most",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-07",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-12-ko-ice",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Košice",
+    "name_normalized": "horkyzeslizecarovnetour2026kosice",
+    "event_type": "concert",
+    "date_from": "2026-11-12",
+    "date_to": "2026-11-12",
+    "time_start": null,
+    "time_end": null,
+    "city": "Košice",
+    "venue_key": "venue-spolocensky-pavilon-kosice",
+    "venue": "Spoločenský pavilón",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Košice",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-12",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-14-da-ice",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Dačice",
+    "name_normalized": "horkyzeslizecarovnetour2026dacice",
+    "event_type": "concert",
+    "date_from": "2026-11-14",
+    "date_to": "2026-11-14",
+    "time_start": null,
+    "time_end": null,
+    "city": "Dačice",
+    "venue_key": "venue-kd-beseda-dacice",
+    "venue": "Kulturní dům Beseda Dačice",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Dačice",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-20--ilina",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Žilina",
+    "name_normalized": "horkyzeslizecarovnetour2026zilina",
+    "event_type": "concert",
+    "date_from": "2026-11-20",
+    "date_to": "2026-11-20",
+    "time_start": null,
+    "time_end": null,
+    "city": "Žilina",
+    "venue_key": "venue-event-house-zilina",
+    "venue": "Event House",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Žilina",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-21-bansk-bystrica",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Banská Bystrica",
+    "name_normalized": "horkyzeslizecarovnetour2026banskabystrica",
+    "event_type": "concert",
+    "date_from": "2026-11-21",
+    "date_to": "2026-11-21",
+    "time_start": null,
+    "time_end": null,
+    "city": "Banská Bystrica",
+    "venue_key": "venue-ministry-of-fun-banska-bystrica",
+    "venue": "Ministry of Fun",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Banská Bystrica",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-21",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-horkyze-carovne-tour-2026-11-27-bratislava",
+    "name": "Horkýže Slíže – Čarovné tour 2026 – Bratislava",
+    "name_normalized": "horkyzeslizecarovnetour2026bratislava",
+    "event_type": "concert",
+    "date_from": "2026-11-27",
+    "date_to": "2026-11-27",
+    "time_start": null,
+    "time_end": null,
+    "city": "Bratislava",
+    "venue_key": "venue-peugeot-arena-bratislava",
+    "venue": "Peugeot Aréna",
+    "address": null,
+    "description": "Horkýže Slíže – Čarovné tour 2026 – Bratislava",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-horkyze-slize",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-27",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-horkyze-2026-darkzin-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-vikendo-tour",
+        "role": "event_tour_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_tour_listing",
+    "notes": "Termín a venue doloženy archivem Horkýže Slíže a seznamem Čarovné tour; přesný začátek a případní další hosté nejsou ověřeni.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
