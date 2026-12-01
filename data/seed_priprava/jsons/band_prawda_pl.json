@@ -33,7 +33,8 @@
       "event-prawda-houba-trebic-kd-borovina-2002-09-27",
       "event-prawda-fest-pod-parou-moravska-trebova-2007-08-17",
       "event-prawda-rock-na-valniku-slany-2007-08-30",
-      "event-prawda-barrak-music-hrad-ostrava-2021-07-03"
+      "event-prawda-barrak-music-hrad-ostrava-2021-07-03",
+      "event-prawda-rock-na-valniku-slany-2002-08-31"
     ],
     "sources": [
       {
@@ -89,6 +90,13 @@
       {
         "source_key": "source-prawda-barrak-2021-press",
         "role": "contemporary_press_coverage",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-rock-valnik-2002",
+        "role": "municipal_historical_chronicle",
         "supports": [
           "event_ids"
         ]
