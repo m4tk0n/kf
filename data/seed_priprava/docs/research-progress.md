@@ -1195,3 +1195,15 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Otevřené stopy: koncerty Radegastu ve Valmezu a Havířově v roce 1985; Pardubice, Havířov a Brno v roce 1987; přesné datum ostravského krajského Rockfestu; prosincový koncert 1989 v KD Novodvorská (zatím pouze komentář návštěvníka Bandzone); další koncerty 1989–1993. Článek Jiřího Prokše zmiňuje také Dělnický dům, Zámeček a havířovská Rocková pódia, ale zatím bez přesného datování konkrétních akcí.
 - Aktuální katalog po zápisu: **35 kapel, 20 akcí, 10 míst, 45 zdrojů, 0 turné**. `_index.json` aktualizován. Produkční import neproveden.
 - Další krok: pokračovat koncertní historií Radegastu 1985–1993, prioritně ověřit Starou Lysou (zda jde o jednu či dvě akce), koncerty 1985 ve Valmezu/Havířově a ročníky Rockfestu 1987–1989; poté dohledat úplné programy a skutečné odehrání květnových akcí 1990.
+
+
+## Radegast – ostravská Družba a kontrola Staré Lysé (2026-12-01)
+
+- Znovu prověřen rozpor data koncertu ve Staré Lysé. Archiv Plexis uvádí 7. 9. 1985 a Bandzone Radegastu nezávisle potvrzuje živý záznam „V.A. – Stará Lysá (1985)“ se společnou účastí FPB a Plexis. Fobiazine nadále uvádí 4. 10. 1985 a sestavu Plexis P.M., FPB, Mrtvý miminka a Radegast. Bandzone potvrzuje rok a vazbu, nikoli konkrétní den; rozpor 7. 9. / 4. 10. proto zůstává otevřený a event nebyl rozdělen.
+- V profilu České televize ke kapele Klec nalezen další konkrétní koncert: Klec, Radegast, IQ:60 a Brachyblast vystoupili v restauraci Družba v Ostravě. Pořadatel Vlastimil Dlabaja koncert zorganizoval pod hlavičkou SSM a následně byl předvolán k výslechu StB. Zdroj neuvádí rok ani přesné datum.
+- Založen event `event-radegast-ostrava-druzba-unknown-date` v `event_unknown_ko.json`. Účasti čtyř kapel jsou confirmed a event occurred podle historického profilu ČT. Rok, datum a konkrétní fyzická identita restaurace zůstávají neznámé; `venue_key` je proto null.
+- Založen profil kapely Klec (`band-klec-cz`, `band_klec_cz.json`) jako unclassified; její žánr a přesný rok založení nebyly z dostupného pramene bezpečně určeny. Doplněny zpětné vazby eventu u Radegastu, IQ:60 a Brachyblastu.
+- Nový zdroj `source-radegast-ct-klec-druzba` odkazuje na historický profil ČT: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2683-klec-p-o-k-krach/
+- Prohledání archivů zatím nepřineslo přesné koncertní termíny Radegastu ve Valmezu a Havířově 1985 ani v Pardubicích, Havířově a Brně 1987; ČT potvrzuje pouze města a roky. Nejsou vytvářeny domyšlené eventy.
+- Katalog po zápisu: **36 kapel, 21 akcí, 10 míst, 46 zdrojů, 0 turné**. Index a cesty nových souborů ověřeny; produkční import neproveden.
+- Další krok: pokračovat ověřením ostravského krajského Rockfestu 1987 a dalších ročníků 1988–1989; dohledat přesnější doklady ke Staré Lysé, Valmezu a Havířovu 1985 a k pražskému KD Novodvorská v prosinci 1989.
