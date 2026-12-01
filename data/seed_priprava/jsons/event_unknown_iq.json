@@ -1,0 +1,382 @@
+[
+  {
+    "type": "event",
+    "key": "event-iq60-letorocky-zilina-1982-12",
+    "name": "IQ:60, Krach a Třírychlostní Pepíček – Létorocky",
+    "name_normalized": "iq60 krach a triryrychlostni pepicek letorocky",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Žilina",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": "venue-vsd-zilina",
+    "address": null,
+    "postal_code": null,
+    "description": "Prosinec 1982; přesný den není doložen. Premiéra obnovené sestavy IQ:60 na akci Létorocky.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-krach-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-triry-chlostni-pepicek-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "ČT potvrzuje vystoupení IQ:60 s Krachem a Třírychlostním Pepíčkem. Přesné datum a konkrétní sál v areálu VŠD nejsou známy."
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-valna-hromada-praha-1983-02",
+    "name": "IQ:60 – Valná hromada v Praze",
+    "name_normalized": "iq60 valna hromada v praze",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Únor 1983; IQ:60 se podle vzpomínky Jaroslava Sonnka dostali na pódium mezi vystupující a zahráli několik skladeb.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "oral_history",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ostravan-interview",
+        "role": "oral_history_interview",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přímá vzpomínka člena kapely. Přesný den, konkrétní pražské místo a úplný oficiální program nejsou doloženy; následující den na jiné lokaci už kapela nebyla vpuštěna."
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-ostrava-radvanice-1983",
+    "name": "IQ:60 – koncert v Ostravě-Radvanicích",
+    "name_normalized": "iq60 koncert ostrava radvanice",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ostrava",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní sezóna 1983; ČT uvádí Ostravu-Radvanice, přesné datum a prostor nejsou známy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Místo je upřesněno na Radvanice podle ČT; konkrétní venue ani další účinkující nejsou doloženi."
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-hnojnik-1983",
+    "name": "IQ:60 – undergroundová akce v Hnojníku",
+    "name_normalized": "iq60 undergroundova akce hnojnik",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Hnojník",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní sezóna 1983; undergroundovou akci následně rozehnali příslušníci Veřejné bezpečnosti.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_profile",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "ČT potvrzuje účast IQ:60 a zásah VB, ale neuvádí přesné datum, objekt ani další program."
+  },
+  {
+    "type": "event",
+    "key": "event-iq60-tranovice-showcase-unknown-year",
+    "name": "Hudební přehlídka v Třanovicích – Radegast, PBK & Blues, IQ:60 a další",
+    "name_normalized": "hudebni prehlidka tranovice radegast pbk blues iq60",
+    "event_type": "festival",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Třanovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-kulturni-dum-tranovice",
+    "address": null,
+    "postal_code": null,
+    "description": "Dobová reportáž popisuje začátek října a přehlídku v místním kulturním domě. ČT uvádí Třanovice také v koncertní sezóně IQ:60 roku 1983; rok této konkrétní přehlídky však není potvrzen.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-pbk-i-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-adolf-morgenstern-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-radegast-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-pbk-blues-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-iq-60-cz",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-brachyblast-cz",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-druha-smena-kovosrotu-cz",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-voknoviny-tranovice",
+        "role": "contemporary_report",
+        "supports": [
+          "name",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Rok a přesný den nejsou v reportáži uvedeny. Nelze potvrdit, zda jde o koncert v Třanovicích z roku 1983 zmíněný ČT; záznam proto zůstává s neznámým datem a rokem. Úplný line-up podle reportáže je zachován v pořadí vystoupení."
+  }
+]
