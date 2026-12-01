@@ -32,7 +32,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26"
+      "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
+      "event-antifest-svojsice-2004-08-06-07"
     ],
     "sources": [
       {
@@ -49,6 +50,13 @@
       {
         "source_key": "source-bon-pari-znc-pilsen-2014",
         "role": "concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2004-musicphoto",
+        "role": "festival_photo_archive",
         "supports": [
           "event_ids"
         ]
