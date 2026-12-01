@@ -436,5 +436,137 @@
       }
     ],
     "notes": "Předkoncertní event listing."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-festa-2025-fobiazine",
+    "url": "https://www.fobiazine.net/article/14328/festa-de-la-pohoda-xxvii-info",
+    "url_hash": null,
+    "domain": "fobiazine.net",
+    "title": "Festa De La Pohoda XXVII – info – Fobiazine",
+    "source_type": "festival_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Program festivalu 26. 7. 2025 na Sokolské louce ve Vodňanech uvádí Dezinfekci mezi účinkujícími.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2025-07-26",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Pozvánka uvádí 26. 7. 2025."
+      },
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2025-07-26",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dezinfekce je uvedena v programu festivalu."
+      }
+    ],
+    "notes": "Festivalový program zveřejněný před akcí."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-festa-2025-darkzin",
+    "url": "https://www.darkzin.cz/festivaly-cesko/festa-de-la-pohoda/",
+    "url_hash": null,
+    "domain": "darkzin.cz",
+    "title": "Festa De La Pohoda – archiv ročníků",
+    "source_type": "festival_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv festivalu uvádí ročník Festa De La Pohoda 2025 na 26. 7. 2025 na Sokolské louce ve Vodňanech.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2025-07-26",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí termín 26. 7. 2025."
+      },
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2025-07-26",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "Archiv uvádí Vodňany a Sokolskou louku."
+      }
+    ],
+    "notes": "Sekundární archiv ročníků festivalu."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-extreme-nordic-2025-zivyliberec",
+    "url": "https://zivyliberec.cz/akce/21709",
+    "url_hash": null,
+    "domain": "zivyliberec.cz",
+    "title": "EXTREME NORDIC MEETING vol.4 – Živá kultura Liberec",
+    "source_type": "organizer_event_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Akce 5. 7. 2025 v Azyl Pivním baru; dveře 18:30; Dezinfekce má plánovaný set 21:30–22:00. Další kapely: Death in Your Yard, ForestxTrump, Six Score a Heliodor.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Stránka uvádí datum 5. 7. 2025."
+      },
+      {
+        "entity_key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+        "entity_type": "event",
+        "field_name": "address",
+        "evidence": "Pořadatelem je Azyl – pivní bar v Liberci."
+      },
+      {
+        "entity_key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Program uvádí plánovaný set Dezinfekce 21:30–22:00."
+      },
+      {
+        "entity_key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dezinfekce je uvedena v line-upu."
+      }
+    ],
+    "notes": "Detailní program pořadatele; časy jsou označené jako orientační."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-extreme-nordic-2025-darkzin",
+    "url": "https://www.darkzin.cz/shlednute-kapely/dezinfekce/",
+    "url_hash": null,
+    "domain": "darkzin.cz",
+    "title": "Dezinfekce – koncertní archiv Darkzin",
+    "source_type": "concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil kapely uvádí EXTREME NORDIC MEETING! 2025 (vol.4), 5. 7. 2025, Azyl Pivní bar, Liberec, v koncertním archivu.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí 5. 7. 2025."
+      },
+      {
+        "entity_key": "event-dezinfekce-extreme-nordic-meeting-azyl-liberec-2025-07-05",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Akce je uvedena v koncertním archivu kapely."
+      }
+    ],
+    "notes": "Sekundární koncertní archiv."
   }
 ]
