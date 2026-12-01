@@ -1,3 +1,13 @@
+# Artist Network – historický přehled propojené koncertní sítě
+
+> **Aktuální stav katalogu (ověřeno 1. 12. 2026):** aktivní adresář `data/seed_priprava/jsons/` obsahuje pouze `README.md`; nejsou v něm katalogová JSON data, `_index.json` ani `_status.json`. Počty a soubory popsané níže jsou historické výsledky výzkumu, nikoli současný obsah katalogu.
+>
+> **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Zápisy o limitech 2 a 5 hran níže dokumentují dřívější změny zadání a jsou překonané.
+>
+> **Další postup:** před novým výzkumem porovnat tento přehled s `docs/research-progress.md` a určit poslední nedokončenou větev. Záznamy se nesmějí opakovat ani obnovovat odhadem. Aktivní JSON patří pouze do `jsons/`; `_index.json` se ukládá po datech a `_status.json` až po úspěšné kontrole jako poslední soubor. Produkční import je zakázán.
+
+---
+
 ## Aktuální pokračování – Soukromey pozemek (1. 12. 2026)
 
 - Výchozí kapela: **Soukromey pozemek**, Příbram; vznik únor 1999, punk/Oi!, Bandzone eviduje 251 koncertů.
@@ -11,7 +21,7 @@
 ## Aktuální pokračování – Bella Fica (1. 12. 2026)
 
 - Výchozí kapela: **Bella Fica**, Ústí nad Labem; vznik na začátku října 2005, punk, aktivita přibližně 2006–2010. Bandzone eviduje 97 koncertů, ale veřejný seznam koncertů se nepodařilo načíst.
-- Diskografie: `discography_bella-fica.json` – Nešahej mi na štěstí (2007, CD). Čtyři jednotlivé nahrávky z profilu Bandzone nebyly chybně považovány za čtyři samostatná alba.
+- Diskografie: polem `discography` přímo v profilu kapely – Nešahej mi na štěstí (2007, CD). Čtyři jednotlivé nahrávky z profilu Bandzone nebyly chybně považovány za čtyři samostatná alba.
 - Zapsáno 8 akcí: Punk’n’Clash fest NO.1 (26. 1. 2007), Božák Teplice (5. 5. 2007), Rumburk (15. 12. 2007), Mlejn Praha (8. 2. 2008), 5. Knyttlojc open air (10. 5. 2008), Divadlo pod lampou (22. 11. 2008), U Knyttlů na zahradě (8. 5. 2009) a benefiční festival Strašov (20. 6. 2009).
 - Přidáno 10 profilů účinkujících, 4 samostatná fyzická místa a 18 zdrojů. U Punk’n’Clash se liší dva archivní line-upy; u Rumburku se liší název prostoru RC Sklep / Hudební klub Netopýr. Nejasná místa Žatec a Strašov zůstala bez venue.
 - Hloubka 3: Bella Fica → Punk’n’Clash → Vision Days → další akce Vision Days; Bella Fica → Božák → Punk Floid → další akce Punk Floid; Bella Fica → Mlejn → Houba → další akce Houby; Bella Fica → benefiční festival Strašov → Dukla Vozovna → další akce Dukly Vozovny.
@@ -21,7 +31,7 @@
 ## Aktuální pokračování – AQVA SILENTIA (1. 12. 2026)
 
 - Výchozí kapela: **AQVA SILENTIA**, Ostrava / Frýdek-Místek, punk-rock; kořeny 1991, první oficiální zkouška 17. 11. 1995.
-- Diskografie je již uložena v `discography_aqva-silentia.json`: pět ověřených vydání; neduplikována.
+- Diskografie je již uložena v polem `discography` přímo v profilu kapely: pět ověřených vydání; neduplikována.
 - Doplněno 9 koncertních eventů: první koncert ve Wagoonu (9. 2. 1996), dvě zastávky výročního turné 2010, derniéra v Chlívě (13. 11. 2010), 20. výročí v Barráku (14. 11. 2015), Rock Depo (18. 9. 2020), Cidre Punk Fest vol. 5 (16. 7. 2022), Rock Bike Fest (23. 7. 2022) a inzerovaný koncert v Rock Hillu (14. 11. 2026).
 - **Hloubka 3:** AQVA SILENTIA → Cidre Punk Fest vol. 5 → Volant → Klobucké Punkování 2; dále AQVA SILENTIA → Rock Bike Fest → Degradace → derniéra v Chlívě. U Degradace v Chlívě a Volantu v Chlívě zůstávají účasti announced.
 - Cidre Punk Fest i Rock Bike Fest potvrzují post-event reporty a celé line-upy; koncert v Barráku 2015 potvrzuje následná zpráva kapely. U koncertů doložených pouze pozvánkou zůstává stav unknown/announced.
@@ -29,7 +39,7 @@
 - Otevřeno: ověřit, zda AQVA skutečně odehrála set na Punk Picnic 15; dohledat post-event potvrzení Rock Hillu 14. 11. 2026; pokračovat od hloubky 4.
 - Produkční import zakázán.
 
-# Artist Network – pracovní checkpoint
+## Archivní pracovní checkpoint
 
 ## Aktuální pokračování – Znouzectnost (1. 12. 2026)
 
@@ -58,14 +68,14 @@ Repozitář: `m4tk0n/kf`, větev `main`
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
 - Po smazání předchozích JSON katalogů jsou dříve zpracované koncerty HNF z let 1985–1988 a návratu v roce 2022 zachovány pouze jako výzkumné poznámky v `docs/research-progress.md`. Nejsou zatím obnoveny jako katalogové entity a před zápisem se znovu ověří.
 - Nově založen profil `band-hrdinove-nove-fronty` v `band_hrdinove-nove-fronty_cz.json`, včetně původní sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého, comebackového baskytaristy Mirka Palečka a 20 položek diskografie přímo v profilu. Zapsán první koncert ve Zborné 2. 11. 1985, koncert 10 let punku 4. 10. 1986 a návratový PUNK PICNIC 15 dne 6. 8. 2022 včetně místa Kulturní areál Kamenité a šesti profilů účinkujících.
-- Zdroje profilu jsou v `source_hn.json`; `index.json` a `status.json` byly znovu vytvořeny a ověřeny. Aktuální stav: 6 kapel, 3 akce, 1 místo, 0 turné, 30 zdrojů.
+- Zdroje profilu jsou v `source_hn.json`; `_index.json` a `_status.json` byly znovu vytvořeny a ověřeny. Aktuální stav: 6 kapel, 3 akce, 1 místo, 0 turné, 30 zdrojů.
 - Další kroky: znovu zpracovat koncertní historii HNF 1985–1988; ověřit koncerty po návratu v roce 2021–2022; doplňovat kompletní line-upy, místa a další kapely; pokračovat rekurzivně do hloubky 10 hran.
 - Žádný produkční import.
 
 
 ## Aktuální stav seedu
 
-Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kapel, míst, zdrojů a turné se zjišťuje přímým přepočtem z JSON souborů v `data/seed_priprava/` a kontrolou `index.json`. Produkční import je zakázán.
+Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kapel, míst, zdrojů a turné se zjišťuje přímým přepočtem z JSON souborů v `data/seed_priprava/jsons/` a kontrolou `_index.json`. Produkční import je zakázán.
 
 ## Poslední dávky – Volant 2026
 
@@ -129,7 +139,7 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 
 - Opraveno chybné zařazení: `event_2026_tf.json` nyní obsahuje pouze 25 eventů s klíči začínajícími `event-thefialky-`.
 - 11 eventů PUNKROCK ON THE ROAD bylo přesunuto do `event_2026_pu.json`; Starák Fest 2026 do `event_2026_st.json`.
-- Ověřeno: všechny tři soubory mají správné cesty v `index.json`; osm omylem vytvořených souborů `event_2018_tf.json` až `event_2025_tf.json` bylo odstraněno a jejich indexové záznamy vyčištěny.
+- Ověřeno: všechny tři soubory mají správné cesty v `_index.json`; osm omylem vytvořených souborů `event_2018_tf.json` až `event_2025_tf.json` bylo odstraněno a jejich indexové záznamy vyčištěny.
 - Odstraněn také nepoužitý zdroj `source-thefialky-concert-archive-2018-2025` a jeho vazba z profilu kapely. Archivní roky 2018–2025 nebyly do seedu zapsány.
 - Produkční import nebyl proveden.
 
@@ -143,7 +153,7 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 
 ## Aktuální checkpoint – 1. 12. 2026
 
-- Katalog seed přípravy: **45 kapel, 18 akcí, 15 míst, 77 zdrojů**. Aktuální přesné počty a index jsou v `data/seed_priprava/status.json` a ``data/seed_priprava/index.json`.
+- Katalog seed přípravy: **45 kapel, 18 akcí, 15 míst, 77 zdrojů**. Aktuální přesné počty a index jsou v `data/seed_priprava/jsons/_status.json` a ``data/seed_priprava/jsons/_index.json`.
 - Rekurzivní hloubka: **10 hran**; pokračuje se od větví Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System a navazuje se přes nově nalezené kapely.
 - Nově uložené akce: Po nás potopa vol.3 (17. 4., Rock Hill music club), STENLY FEST (13. 6., Plzeňská Formanka), HARDCORE PUNK FEST (15. 8., Rock Hill music club) a plánovaný PUNK FEST Mírovka (18. 12., Kulturní dům Mírovka).
 - Nové profily z této dávky: Zákaz konzumace, Štolwerk Děhylov, Antivirus, Khatano, Odpad, P.V.A., Stará Pešatová, Atomová Mihule, Kudla v zádech, Mladej bordel, Amores Perros, Chuť, Ci5 Plzeň, Cerberos a Od nás zázrak nečekej.
@@ -352,14 +362,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 ## Výzkumné počty po dávce HNF (1. 12. 2026)
 
-- 250 kapel, 129 akcí, 113 míst, 314 zdrojů podle aktualizovaného `index.json`.
+- 250 kapel, 129 akcí, 113 míst, 314 zdrojů podle aktualizovaného `_index.json`.
 - Nové soubory: `band_hr.json`, `event_2022_pu.json`, `source_hr.json`; doplněno `venue_ku.json`.
-- Podrobnosti, zdroje a přesné stavy účastí jsou v `docs/research-progress.md` a `status.json`.
+- Podrobnosti, zdroje a přesné stavy účastí jsou v `docs/research-progress.md` a `_status.json`.
 
 - Další rozšíření HNF: Rockfest ’88 – Tvrdé jádro (1. 4. 1988) přidal šest minimálních profilů účinkujících, 1 event, 1 historické venue a 3 zdroje. Účast HNF confirmed, ostatní kapely announced.
 - Rock Bilance ’88 (4. 12. 1988) přidala 5 minimálních profilů, 1 event, 1 samostatné historické venue a 2 zdroje. Dobová recenze popisuje oznámení konce původní činnosti HNF; skutečně poslední vystoupení následovalo v Žaláku 11. 12. 1988.
 - Poslední koncert HNF v Žaláku přidal 2 minimální profily účinkujících, 1 event, 1 historické venue a 3 zdroje. Založeno na reportu Magazínu Patriot a rozhovoru s Petrem Štěpánem.
-- Po dávce Rock Bilance: 261 kapel, 131 akcí, 115 míst, 319 zdrojů podle `index.json`.
+- Po dávce Rock Bilance: 261 kapel, 131 akcí, 115 míst, 319 zdrojů podle `_index.json`.
 - Po doplnění skutečně posledního koncertu HNF: 263 kapel, 132 akcí, 116 míst, 322 zdrojů.
 
 - Návaznost HNF → XIII. století: doplněn existující profil následnické kapely, společné členství Petra a Pavla Štěpánových a pět zdrojů. Rok vzniku zůstává null kvůli rozporům 1989/1990/1991. Již existující Valník No. 27 zůstává bez duplicity.
@@ -373,7 +383,7 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - **24.–26. 4. 1987 – Rockfest ’87:** zapsán festival v Paláci kultury v Praze. HNF jsou doloženi koncertní nahrávkou „Punk a pogo / Live in Rockfest 87“; popis nahrávky uvádí set 24. 4., ale den není potvrzen primárním programem. Fotogalerie z akce zachycuje také FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A; nejde o úplný line-up. Zapsáno jako `event-rockfest-87-1987-04-24-26-praha`.
 - Přidán záznam celé budovy Paláce kultury, samostatně od již evidovaného Malého sálu. Přidán minimální profil Modrých Tanků; identita zůstává k ověření.
 - U živého návratu na Punk Picnic 15 (6. 8. 2022) doplněn baskytarista Mirek Paleček. Návrat HNF v roce 2021 byl studiový, nikoli doložený koncertní comeback. Ve veřejně dohledaných zdrojích nebyl nalezen další živý koncert po Punk Picnic 15.
-- Aktuální počty z `index.json`: **264 kapel, 135 akcí, 117 míst, 335 zdrojů**. Všechny entity zůstávají pending. Produkční import zakázán.
+- Aktuální počty z `_index.json`: **264 kapel, 135 akcí, 117 míst, 335 zdrojů**. Všechny entity zůstávají pending. Produkční import zakázán.
 - Otevřené úlohy: přesný sál a úplný program Zborné; lokalizace akce 10 let punku; koncertní šňůra a premiéra Obyčejných hrdinů 1987; Live Brno-Musilka 1988; ověření Modrých Tanků.
 
 
@@ -502,7 +512,7 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 ## Diskografie kapel – aktuální datový formát (2026-12-01)
 
-- Diskografie se ukládá přímo do pole `discography` v JSON souboru příslušné kapely; samostatné soubory `discography_*.json` se nevytvářejí.
+- Diskografie se ukládá přímo do pole `discography` v JSON souboru příslušné kapely; samostatné soubory polem `discography` přímo v profilu kapely se nevytvářejí.
 - Položka obsahuje pouze `year`, `title`, `format` a `reissue`; reedice je samostatné vydání s `reissue: true`.
 - Zdroje diskografie se evidují obvyklým způsobem v registru zdrojů a u profilu kapely; do položek diskografie se další metadata nepřidávají.
 - Předchozí pokus se samostatnými soubory diskografie je překonán. Staré záznamy diskografií AQVA SILENTIA a dalších kapel nebyly po vyčištění katalogu obnoveny; budou znovu zapsány do příslušných profilů při dalším výzkumu.
@@ -511,7 +521,7 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 ## Aqva Silentia – diskografie (2026-12-01)
 
-- Doplněna diskografie již evidované kapely `band-aqva-silentia` do `discography_aqva-silentia.json`.
+- Doplněna diskografie již evidované kapely `band-aqva-silentia` do polem `discography` přímo v profilu kapely.
 - Zapsáno pět doložených vydání: `Po nás potopa` (1997, MC), `Úděl Kassandry` (1998, MC), jeho CD vydání (1999, reedice), `Doba zrcadlová` (2003, CD) a `Otočte mapy` (2006, CD).
 - Roky a nosiče prvních tří alb dokládá dobová recenze Metalopolis; rok a nosič posledního alba dobová recenze Fobia zine. Kapelní profil na Punk.cz výslovně uvádí u `Úděl Kassandry` MC v září 1998 a CD-ROM v následujícím roce.
 - Reedice `Úděl Kassandry` je proto samostatná položka 1999 / CD / `reissue: true`. Remaster z roku 2003 není veden jako samostatná reedice, protože zdroj dokládá remastering, nikoli nové vydání na nosiči.
@@ -523,7 +533,7 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Hrana 1: výchozí kapela → konkrétní akce.
 - Hrana 2: akce → další doložení účinkující a fyzické místo konání.
 - Nově nalezené kapely na druhé hraně se zapíší a propojí, ale jejich vlastní koncertní historie se v této větvi již neotevírá.
-- Aktuální výchozí kapelou podle status.json zůstává **Hrdinové nové fronty (HNF)**. PUNK PICNIC 15 (6. 8. 2022) je již propojen s HNF, dalšími pěti účinkujícími a Kulturním areálem Kamenité; čtyři účasti potvrzuje post-event report, dvě zůstávají pouze announced.
+- Aktuální výchozí kapelou podle _status.json zůstává **Hrdinové nové fronty (HNF)**. PUNK PICNIC 15 (6. 8. 2022) je již propojen s HNF, dalšími pěti účinkujícími a Kulturním areálem Kamenité; čtyři účasti potvrzuje post-event report, dvě zůstávají pouze announced.
 - Kontrola koncertu HNF ve Zborné (2. 11. 1985) nepřinesla spolehlivě identifikované další kapely ani konkrétní sál. Nic se proto nedoplňuje odhadem.
 - Změna je pouze v pracovním rozsahu. Produkční import zůstává zakázán.
 
@@ -550,7 +560,7 @@ Toto pravidlo nahrazuje předchozí omezení HNF na 2 hrany a starší obecné p
 - Zahraniční kapely lze zapsat jako účinkující doložené akce, ale jejich samostatnou koncertní historii nerozvíjet.
 - Neopakovat existující entity; doplňovat stávající záznamy, zdroje a vazby. Neověřené účasti zůstávají označené jako announced/unknown.
 - Po dosažení páté hrany se další větev nerozšiřuje. Nezakládat šestou hranu.
-- Všechny výsledky zůstávají v `data/seed_priprava/`; produkční import je zakázán.
+- Všechny výsledky zůstávají v `data/seed_priprava/jsons/`; produkční import je zakázán.
 
 Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadní záznamy se nemění ani nemažou.
 
@@ -630,7 +640,7 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Zapsán benefiční koncert **Rock and Roll v srdci – benefiční koncert pro Dalibora**, 9. 2. 2019, 19:00, Stolárna Club Havířov.
 - Kompletní line-up IQ:60, Vixlaivant, Sorefingers a Panthenol potvrzuje kronika města Havířova; shodný termín, místo a program uvádějí také koncertní archivy Bandzone IQ:60 a Panthenolu.
 - Založeny profily Vixlaivant (Havířov, rock-punk), Sorefingers (Havířov, rock-grunge) a Panthenol (Tišnov, punk-rock). Pravopis Vixlaivant je sjednocen podle vlastního profilu kapely; varianta Vixlajvant v městské kronice je zachována jako pramenná odchylka.
-- U Panthenolu doplněna diskografie: Můj svět (2015, CD), Mám pocit (2018, CD), Svobodu všem (2021, EP). Panthenol a Vixlaivant jsou novými prioritními CZ kapelami a dostávají vlastní samostatné pětih rané větve.
+- U Panthenolu doplněna diskografie: Můj svět (2015, CD), Mám pocit (2018, CD), Svobodu všem (2021, EP). Panthenol a Vixlaivant jsou novými prioritními CZ kapelami a dostávají vlastní samostatné desetih rané větve.
 - U Sorefingers je podle kroniky města doložen vznik kolem roku 2010; kapela zůstává mimo punkovou prioritu a její profil se zatím dále nerozvíjí.
 - Aktuální počty: **26 kapel, 13 akcí, 9 míst, 0 turné, 65 zdrojů**. Produkční import neproveden.
 
@@ -646,11 +656,11 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 
 ## Kontrola a oprava vazeb v seed katalogu (2026-12-01)
 
-- Provedena kontrola všech 14 eventů, 27 indexovaných kapel, 10 míst, 68 zdrojů a mapování `index.json`.
+- Provedena kontrola všech 14 eventů, 27 indexovaných kapel, 10 míst, 68 zdrojů a mapování `_index.json`.
 - Všechny existující `bands[].band_key`, `venue_key` a `sources[].source_key` v eventech míří na existující záznamy. Odkazy na zdroje v profilech kapel a míst jsou v registru zdrojů.
 - Opraveny chybějící zpětné vazby `event_ids`: HNF → derniéra v Žaláku (11. 12. 1988); Šanov 1, Aqva Silentia, Davová Psychóza, Hasiaci prístroj a Nekultura → PUNK PICNIC 15 (6. 8. 2022). U Nekultury a Aqva Silentia zůstává účast `announced`; doplnění identifikátoru akce nemění stupeň potvrzení účasti.
 - Všechny existující `event_ids` nyní odpovídají skutečným položkám `bands[]` v eventech; nebyla změněna žádná potvrzená/ohlášená účast ani stav akce.
 - Zjištěn neindexovaný soubor `undefined` s pracovním profilem Houba. Soubor používal nekompatibilní `sources[].key` místo `source_key` a odkazoval na zdroje, které v registru nebyly. Kandidát nebyl automaticky připojen k eventu: archiv Houby uvádí 28. 10. 2006 „Neziskovky neziskovkám II“, zatímco archiv Punk Floid a Bandzone uvádějí „III“. Rozpor je ponechán jako otevřený výzkumný úkol, bez vymyšlené venue nebo vazby.
 - Podklady k otevřenému kandidátu: https://archiv.houba.info/koncerty.php?odehrane=ano ; https://www.punkfloid.com/2006-archiv-koncertu ; https://bandzone.cz/punkfloid?at=gig&cd=1&gy=2006 .
-- Neindexovaný soubor `undefined` byl odstraněn z katalogové složky; informace potřebné k jeho bezpečnému obnovení jsou zachovány v tomto checkpointu a v `status.json`.
-- Počty indexovaných entit zůstávají 27 kapel, 14 akcí, 10 míst, 0 turné a 68 zdrojů. `index.json` zůstává beze změny, protože všechny katalogové entity jsou v něm již správně uvedeny. Produkční import nebyl proveden.
+- Neindexovaný soubor `undefined` byl odstraněn z katalogové složky; informace potřebné k jeho bezpečnému obnovení jsou zachovány v tomto checkpointu a v `_status.json`.
+- Počty indexovaných entit zůstávají 27 kapel, 14 akcí, 10 míst, 0 turné a 68 zdrojů. `_index.json` zůstává beze změny, protože všechny katalogové entity jsou v něm již správně uvedeny. Produkční import nebyl proveden.
