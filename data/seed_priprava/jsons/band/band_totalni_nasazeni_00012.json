@@ -12,12 +12,12 @@
     "punk metal"
   ],
   "website": "https://totaci.cz/",
-  "facebook_url": null,
+  "facebook_url": "https://www.facebook.com/totaci",
   "bandzone_url": "https://bandzone.cz/totaci",
-  "instagram_url": null,
+  "instagram_url": "https://www.instagram.com/totalninasazeni",
   "youtube_url": null,
   "bandcamp_url": null,
-  "spotify_url": null,
+  "spotify_url": "https://open.spotify.com/artist/28B7Oh3NiOx2PCCAo7wcGL",
   "phone": "+420 603 528 373",
   "email": "swabians@volny.cz",
   "logo_url": null,
@@ -30,68 +30,18 @@
     {
       "type": "bandzone",
       "url": "https://bandzone.cz/totaci"
-    }
-  ],
-  "members": [
-    {
-      "name": "Svatopluk „Sváťa“ Šváb",
-      "instrument": "baskytara, zpěv",
-      "period": "1990–",
-      "status": "current"
     },
     {
-      "name": "Pavel „P. P. Cvok“ Pešata",
-      "instrument": "kytara, zpěv",
-      "period": "1992–2013; 2018–",
-      "status": "current"
+      "type": "facebook",
+      "url": "https://www.facebook.com/totaci"
     },
     {
-      "name": "Martin Semrád",
-      "instrument": "bicí",
-      "period": "2025–",
-      "status": "current"
+      "type": "instagram",
+      "url": "https://www.instagram.com/totalninasazeni"
     },
     {
-      "name": "Martin Janda",
-      "instrument": "kytara, zpěv",
-      "period": "1990–1992",
-      "status": "former"
-    },
-    {
-      "name": "Pavel „Pípa“ Pospíšil",
-      "instrument": "bicí",
-      "period": "1990–2008",
-      "status": "former"
-    },
-    {
-      "name": "Jan Orthober",
-      "instrument": "kytara",
-      "period": "1992–1994",
-      "status": "former"
-    },
-    {
-      "name": "Michel Coolman",
-      "instrument": "kytara",
-      "period": "2003–2004",
-      "status": "former"
-    },
-    {
-      "name": "Jan „Šukec“ Šulgan",
-      "instrument": "kytara, zpěv",
-      "period": "2005–2008",
-      "status": "former"
-    },
-    {
-      "name": "Karel „Karloss“ Máša",
-      "instrument": "kytara, zpěv",
-      "period": "2014–2022",
-      "status": "former"
-    },
-    {
-      "name": "Petr „Franky“ Žák",
-      "instrument": "bicí",
-      "period": "2008–2024",
-      "status": "former"
+      "type": "spotify",
+      "url": "https://open.spotify.com/artist/28B7Oh3NiOx2PCCAo7wcGL"
     }
   ],
   "description": {
@@ -126,19 +76,19 @@
     {
       "year": 1996,
       "title": "Stínohry",
-      "format": "CD",
+      "format": "CD/MC",
       "reissue": false
     },
     {
       "year": 1997,
       "title": "Pocta době",
-      "format": "CD",
+      "format": "CD/MC",
       "reissue": false
     },
     {
       "year": 1998,
       "title": "..souhlasíš se vším?",
-      "format": "CD",
+      "format": "CD/MC",
       "reissue": false
     },
     {
@@ -150,19 +100,19 @@
     {
       "year": 2000,
       "title": "Spreyopithecus chaluhensis",
-      "format": "CD",
+      "format": "CD/MC",
       "reissue": false
     },
     {
       "year": 2002,
       "title": "Crabalaganja",
-      "format": "CD",
+      "format": "CD/MC",
       "reissue": false
     },
     {
       "year": 2003,
       "title": "Delta Force – Živák z Delty",
-      "format": "CD",
+      "format": "CD/MC",
       "reissue": false
     },
     {
@@ -173,7 +123,7 @@
     },
     {
       "year": 2006,
-      "title": "Tak mi to PUČ!",
+      "title": "Best of TOTÁLNÍ NASAZENÍ – Tak mi to PUČ!",
       "format": "CD",
       "reissue": false
     },
@@ -227,32 +177,20 @@
     },
     {
       "year": 2015,
-      "title": "25 let Černobílý svět",
+      "title": "Unplugged Divadlo Slaný",
       "format": "CD",
       "reissue": false
     },
     {
       "year": 2015,
+      "title": "25 let Černobílý svět",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2016,
       "title": "Live Rock Café 2015",
       "format": "DVD",
-      "reissue": false
-    },
-    {
-      "year": 2019,
-      "title": "Kazoo or die!",
-      "format": "CD",
-      "reissue": false
-    },
-    {
-      "year": 2023,
-      "title": "Totální nasazení v Lucerně",
-      "format": "CD/DVD",
-      "reissue": false
-    },
-    {
-      "year": 2026,
-      "title": "Gerontosaurus senilis",
-      "format": "CD",
       "reissue": false
     },
     {
@@ -275,13 +213,19 @@
     },
     {
       "year": 2019,
+      "title": "Kazoo Or Die!",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2019,
       "title": "Crabalaganja",
       "format": "LP",
       "reissue": true
     },
     {
       "year": 2019,
-      "title": "Kazoo or die!",
+      "title": "Kazoo Or Die!",
       "format": "LP",
       "reissue": true
     },
@@ -300,6 +244,12 @@
     {
       "year": 2023,
       "title": "Totální nasazení v Lucerně",
+      "format": "CD/DVD",
+      "reissue": false
+    },
+    {
+      "year": 2023,
+      "title": "Totální nasazení v Lucerně",
       "format": "LP",
       "reissue": true
     },
@@ -312,8 +262,14 @@
     {
       "year": 2026,
       "title": "Gerontosaurus senilis",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2026,
+      "title": "Gerontosaurus senilis",
       "format": "LP",
-      "reissue": true
+      "reissue": false
     }
   ],
   "sources": [
@@ -348,11 +304,29 @@
     {
       "url": "https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5465&tot0=185",
       "note": "Punk.cz: nezávislý profil kapely, vznik 1990, město Slaný a starší sestava."
+    },
+    {
+      "url": "https://totaci.cz/kontakty",
+      "note": "Oficiální kontaktní stránka: kapelní kontakt Svatopluk Šváb, telefon a e-mail; management/booking ForFUN Agency, e-mail a telefon."
+    },
+    {
+      "url": "https://www.forfunagency.cz/kapely/totalni-nasazeni",
+      "note": "Oficiální booking a management: potvrzení původu ze Slaného, současné sestavy a alba Gerontosaurus senilis; bookingový kontakt."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=c99aeq9uj_4",
+      "note": "Oficiální YouTube kanál kapely a popis videa odkazující na oficiální Facebook /totaci a Instagram /totalninasazeni; propagace alba Gerontosaurus senilis."
+    },
+    {
+      "url": "https://open.spotify.com/artist/28B7Oh3NiOx2PCCAo7wcGL",
+      "note": "Oficiální profil interpreta na Spotify; ověření identity a dostupného katalogu."
     }
   ],
   "notes": [
     "Oficiální web uvádí založení na přelomu listopadu a prosince 1990; jiné zdroje zjednodušeně uvádějí podzim 1990. Pole formed proto zachycuje pouze rok 1990.",
     "Oficiální historie uvádí první etapu kapely Dehöt a předchozí pokusy o hraní, ale první veřejný koncert Totálního nasazení není v použitých zdrojích jednoznačně datován.",
-    "Na oficiálním webu je uvedeno LP vydání Když mrvy na šichtu táhnou v roce 2027; protože jde k 1. 12. 2026 o budoucí vydání, není zatím zařazeno mezi uskutečněná vydání."
+    "Oficiální diskografie uvádí LP Když mrvy na šichtu táhnou na rok 2027; k 1. 12. 2026 jde o budoucí vydání, proto není zařazeno mezi vydaná alba.",
+    "Současná i historická sestava je záměrně uvedena pouze v textovém popisku; samostatné pole members se nepoužívá.",
+    "Booking a management zajišťuje ForFUN Agency; kapelní kontakt zůstává uveden v polích phone a email."
   ]
 }
