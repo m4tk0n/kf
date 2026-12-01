@@ -42,5 +42,48 @@
       }
     ],
     "notes": "Prostor I4I5 je konkrétní sál, nikoli celý objekt Ostrov 1415. Oficiální web uvádí jeho provoz od roku 2018; provozovatel se v roce 2026 změnil."
+  },
+  {
+    "type": "venue",
+    "key": "venue-biograffs-decin",
+    "name": "Biograffs",
+    "name_normalized": "biograffs",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Děčín",
+    "address": "Teplická 348/44",
+    "postal_code": "405 02",
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub a koncertní prostor v Děčíně. Pro koncert 5. 12. 2026 Bandzone uvádí hlavní sál a kapacitu 100 míst.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": 100,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": "high",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "venue_profile_and_event_listing",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-biograffs-decin-bandzone-2026",
+        "role": "venue_profile_and_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "capacity"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí klub Biograffs na adrese Teplická 348/44, 405 02 Děčín. Další akustická místnost „hrášek“ je součástí programu, ale bez samostatného názvu venue."
   }
 ]
