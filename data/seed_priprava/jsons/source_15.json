@@ -1,0 +1,183 @@
+[
+  {
+    "type": "source",
+    "key": "source-hubert-machane-2010-punkcz",
+    "url": "https://www.punk.cz/index.asp?menu=3&record=11989",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Koncert pro pamětníky – Hubert Macháně + Ex-Tip",
+    "source_type": "event_announcement",
+    "published_at": "2010-09-13",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Pozvánka uvádí koncert v sobotu 18. 9. 2010 v klubu 15 minut v Olomouci, začátek ve 20:00, účinkující Hubert Macháně a Ex-Tip a předkapelu The Frustrators.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Pozvánka uvádí sobotu 18. 9. 2010."
+      },
+      {
+        "entity_key": "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Pozvánka jmenuje Hubert Macháně, Ex-Tip a The Frustrators."
+      },
+      {
+        "entity_key": "venue-15-minut-music-club-olomouc",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Pozvánka uvádí klub 15 minut v Olomouci."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-hubert-machane-2010-report-svornost",
+    "url": "https://www.svornost.com/vecer-legend-%E2%80%93-18-zari-2010-olomouc/",
+    "url_hash": null,
+    "domain": "svornost.com",
+    "title": "Večer legend – 18. září 2010, Olomouc",
+    "source_type": "post_event_report",
+    "published_at": "2010-09-20",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Report z 20. 9. 2010 potvrzuje, že koncert proběhl v Olomouci v klubu 15 minut. Uvádí pořadí The Frustrators, Hubert Macháně a slovenský Extip.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report popisuje vystoupení všech tří kapel a jejich pořadí."
+      },
+      {
+        "entity_key": "venue-15-minut-music-club-olomouc",
+        "entity_type": "venue",
+        "field_name": "event_ids",
+        "evidence": "Autor navštívil koncert v klubu 15 minut v Olomouci."
+      },
+      {
+        "entity_key": "band-ex-tip-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report označuje kapelu jako slovenskou Extip."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-ex-tip-punkcz-profile",
+    "url": "https://www.punk.cz/index.asp?menu=3&record=11343",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Nová stará doba s Ex-tipem",
+    "source_type": "band_history_and_interview",
+    "published_at": "2010-05-21",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Punk.cz představuje Ex-Tip jako bratislavskou punkrockovou legendu s kořeny v roce 1979.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-ex-tip-sk",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Článek uvádí jméno Ex-Tip."
+      },
+      {
+        "entity_key": "band-ex-tip-sk",
+        "entity_type": "band",
+        "field_name": "country",
+        "evidence": "Článek označuje kapelu jako bratislavskou."
+      },
+      {
+        "entity_key": "band-ex-tip-sk",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Článek uvádí kořeny v roce 1979."
+      },
+      {
+        "entity_key": "band-ex-tip-sk",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Článek označuje kapelu jako punkrockovou."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-15-minut-history-soundczech",
+    "url": "https://www.czechmusicoffice.cz/cs/adresar-old/515-15-minut-music-club",
+    "url_hash": null,
+    "domain": "czechmusicoffice.cz",
+    "title": "15 Minut Music Club – adresář SoundCzech",
+    "source_type": "venue_directory_and_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Adresář uvádí vznik klubu v roce 2006 v suterénu Tereziánské zbrojnice, přestěhování v roce 2009 na Komenského 31 v Olomouci a kontaktní údaje.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-15-minut-music-club-olomouc",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Adresář uvádí Komenského 31, Olomouc 779 00."
+      },
+      {
+        "entity_key": "venue-15-minut-music-club-olomouc",
+        "entity_type": "venue",
+        "field_name": "opened_year",
+        "evidence": "Adresář uvádí vznik klubu v roce 2006 a přestěhování v roce 2009."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-frustrators-bandzone",
+    "url": "https://bandzone.cz/thefrustrators",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "The Frustrators – profil kapely Bandzone",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Bandzone uvádí The Frustrators jako olomouckou surf rock'n'rollovou kapelu, vznik v srpnu 2007.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-the-frustrators-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Profil používá jméno The Frustrators."
+      },
+      {
+        "entity_key": "band-the-frustrators-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Profil uvádí Olomouc."
+      },
+      {
+        "entity_key": "band-the-frustrators-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Profil uvádí vznik v srpnu 2007."
+      },
+      {
+        "entity_key": "band-the-frustrators-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Profil uvádí styl surf rock'n'roll."
+      }
+    ]
+  }
+]
