@@ -40,5 +40,48 @@
       }
     ],
     "notes": "Adresa a rok konkrétní přehlídky nejsou doloženy."
+  },
+  {
+    "type": "venue",
+    "key": "venue-kulturni-dum-ostrov-nad-ohri",
+    "name": "Kulturní dům Ostrov nad Ohří",
+    "name_normalized": "kulturni dum ostrov nad ohri",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Ostrov nad Ohří",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní dům v Ostrově nad Ohří, ve kterém se 6. října 1984 konala přehlídka rockových skupin. Přesná adresa a současná identita budovy zatím nejsou ověřeny.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-mch-band-official-archive",
+        "role": "official_concert_archive",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "venue_type"
+        ]
+      }
+    ],
+    "notes": "V archivu MCH Bandu je uvedeno pouze označení Kulturní dům; bez adresy nelze bezpečně určit současný objekt."
   }
 ]
