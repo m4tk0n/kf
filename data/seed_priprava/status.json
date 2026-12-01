@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 83,
-    "events": 23,
-    "venues": 20,
-    "sources": 118
+    "bands": 86,
+    "events": 24,
+    "venues": 21,
+    "sources": 127
   },
   "completed_paths": [
     {
@@ -462,7 +462,7 @@
       "key": "expand-vision-days-remaining-2026-archive",
       "depth": 3,
       "status": "open",
-      "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 30.7. Totáči & Vision Days; 15.8. Világoš fest; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
+      "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 30.7. Totáči & Vision Days; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
     },
     {
       "key": "verify-neco-jako-punk-do-police-held-and-vision-days",
@@ -511,6 +511,24 @@
       "depth": 3,
       "status": "open",
       "description": "Prohledat koncertní archiv Znouzectnosti a navázat přes další relevantní české a slovenské punkové akce; nově objevena v line-upu Punk Fest Hnačov 2026."
+    },
+    {
+      "key": "expand-zadnej-stres-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Žádnej Stres a navázat přes další relevantní CZ/SK punkové akce; nově objeven v line-upu Világoš fest vol. 3 2026."
+    },
+    {
+      "key": "expand-fiasko-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Fiaska a navázat přes další relevantní CZ/SK punkové akce; nově objeveno v line-upu Világoš fest vol. 3 2026."
+    },
+    {
+      "key": "expand-bez-sance-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Bez Šance a navázat přes další relevantní CZ/SK punkové akce; nově objeveno v line-upu Világoš fest vol. 3 2026."
     }
   ],
   "notes": [
@@ -532,6 +550,7 @@
     "Přidán kandidátní festival Něco jako Punk do Police 5.–6. 6. 2026 v Zámku Police. Konečný program pořadatele uvádí 12 kapel; Vision Days jsou pouze v předprodejním/archivním seznamu a nejsou v konečném programu, proto zůstávají announced a účast není potvrzena. Event_status unknown, dokud nebude dohledán report/fotografie potvrzující konání.",
     "Přidán Rock for JK Manětín 2026 (vol. 17), 20. 6. 2026, s osmi kapelami a časy z Bandzone. Následný report QAP z 21. 6. potvrzuje skutečné vystoupení všech osmi. Přidáno místo Areál u Kulturního domu Manětín; přesná adresa zůstává neznámá.",
     "Přidán Motákfest 2026 (vol. 14), 12.–13. 6. v Třeběticích, s kompletním oficiálním programem 17 kapel a časy. Oficiální pořadatel potvrdil konání 16. 6. 2026. Sobotní program pokračuje po půlnoci do 14. 6.; oficiální lineup má u soboty zjevně chybný údaj 12.6., opraven podle rozsahu festivalu a obecní fotogalerie. Přidáno venue se souřadnicemi z oficiálního webu a 14 nových kapelních entit; všechny zůstávají pending.",
-    "Přidán Punk Fest Hnačov 26. 6. 2026. Nezávislý report s fotografiemi potvrzuje konání, všech pět kapel a pořadí vystoupení. Dva předkoncertní zdroje uvádějí rozdílné časy, proto jsou časy setů ponechány null. Venue je vedeno jako konkrétní Pergola U dvou přátel v areálu ATC Hnačov, odděleně od celého kempu."
+    "Přidán Punk Fest Hnačov 26. 6. 2026. Nezávislý report s fotografiemi potvrzuje konání, všech pět kapel a pořadí vystoupení. Dva předkoncertní zdroje uvádějí rozdílné časy, proto jsou časy setů ponechány null. Venue je vedeno jako konkrétní Pergola U dvou přátel v areálu ATC Hnačov, odděleně od celého kempu.",
+    "Přidán Világoš fest vol. 3 (15.–16. 8. 2026) v Zámeckém parku Bystřice nad Úhlavou. Uloženo všech sedm účinkujících a časy z jízdního řádu; tři nové prioritní CZ kapely Žádnej Stres, Fiasko a Bez Šance dostaly samostatné úlohy. Oficiální web zámku ověřuje adresu a GPS parku. Skutečné odehrání jednotlivých setů nebylo doloženo, proto event_status zůstává unknown a účasti announced."
   ]
 }
