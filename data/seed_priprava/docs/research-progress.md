@@ -953,3 +953,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Po dávce: **270 kapel, 137 akcí, 119 míst, 344 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
 - Otevřené úlohy: koncertní šňůra HNF 1987 (včetně listopadových Drahovic), premiéra Obyčejných hrdinů, Live Brno-Musilka 1988, přesný sál a úplný program Zborné 1985, místo koncertu 10 let punku a identita Modrých Tanků.
 - Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.youtube.com/watch?v=uVoCQH2BbeI ; https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-3f9a1d7.html ; https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23 ; https://files.scriptum.cz/scriptum/fragment_k/fragment-k_1988_1_ocr.pdf#page=91 ; https://garda.sk/ ; https://zastupitelstvo.bratislava.sk/data/att/51710.pdf ; https://register-architektury.sk/objekt/126-sportova-hala-pasienky .
+
+
+## Hrdinové nové fronty – předchůdné vystoupení Vylízaných palic v Henčově (2026-12-01)
+
+- Přidán event `event-hnf-vylizany-palice-hencov-1985`: festival v Henčově u Jihlavy v létě 1985, na kterém stejné trio později známé jako HNF vystoupilo jednorázově pod názvem Vylízaný palice. Paměť národa a Příběhy našich sousedů uvádějí léto 1985; ČT Bigbít uvádí září 1985. Přesný den a sál nejsou známy, proto `date_from`, `date_to` a venue zůstávají null.
+- Dobová reportáž Punk Maglajz uvádí program Sidol, Parta Brusiče Karhana, Franta Mast a závěrečné dvě skladby Vylízaných palic. Přidány profily těchto tří kapel.
+- Přidán profil Admirál Bob a propojení na předchozí působení Petra Štěpána (Admirál Bob) a Pavla Štěpána s Leošem Kosteleckým (Sidol). Vylízaný palice jsou evidováni jako jednorázový předchůdný název tria, nikoli samostatná trvalá kapela.
+- Po dávce: **274 kapel, 138 akcí, 119 míst, 347 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Zdroje: https://www.pametnaroda.cz/cs/stepan-pavel-20170216-0 ; https://www.pribehynasichsoused.cz/media/Pavel-%C5%A0t%C4%9Bp%C3%A1n-%C5%BEivotopis.pdf ; https://www.punk.cz/index.asp?menu=3&record=10574 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ .
