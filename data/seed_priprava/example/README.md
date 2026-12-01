@@ -1,18 +1,37 @@
 # Příklady struktury seed JSON
 
-Tyto soubory jsou pouze vzory. Přípona `.json.example` je záměrná: nejde o datové záznamy a nesmí se importovat ani načítat jako aktivní seed.
+Soubory `band_priklad_00001.json.example`, `venue_priklad_00001.json.example` a `event_2026-07-04_priklad_00001.json.example` jsou vzory aktuální struktury záznamů. Jejich struktura a názvy polí vycházejí přímo z reálných pracovních záznamů s ID `00001`:
 
-Aktuální pravidla pojmenování:
-- Kapela: `band_<nazev-slug>_<iso2>.json` (např. `band_hrdinove-nove-fronty_cz.json`).
-- Akce: `event_<rok>_<prefix>.json`, kde rok vychází z `date_from` a prefix jsou první dva znaky normalizovaného názvu (např. `event_2026_pu.json`). Bez známého roku `event_unknown_<prefix>.json`.
-- Místo: `venue_<abecedni-skupina>.json`.
-- Zdroj: `source_<abecedni-skupina>.json`.
-- Turné: vždy jediný soubor `tour.json`; všechna turné jsou objekty v jednom JSON poli. Zastávky jsou samostatné eventy a `stops` obsahuje jejich stabilní `key`, nikoli kopie údajů.
+- `jsons/band/band_rozpor_00001.json` – vzor kapely;
+- `jsons/venue/venue_areal_hasicskeho_hriste_vitka_00001.json` – vzor místa;
+- `jsons/event/2026-07-04_brnenecfest-xxv-aneb-punkovej-klystyr_00001.json` – vzor akce.
 
-Každý datový soubor obsahuje JSON pole objektů stejného typu. Ukázky níže obsahují jeden objekt. Zachovávej kompletní sadu polí daného typu i tehdy, když hodnota není známá (použij `null`, `[]` nebo prázdný řetězec podle typu pole). Nikdy nevymýšlej hodnoty ani vazby.
+## Formát záznamů
 
-Všechny aktivní JSON datové soubory patří výhradně do `data/seed_priprava/jsons/`, nikoli do tohoto adresáře. Vzory `.json.example` nejsou aktivní záznamy, nejsou součástí indexu a nesmějí být importovány. `_index.json` mapuje každé stabilní ID na přesný soubor v `jsons/`; `_status.json` obsahuje pouze stav výzkumu a kontrolní metadata a také patří do `jsons/`. Ukládá se vždy až jako poslední, po uložení a ověření datových JSON souborů a `_index.json`. Produkční import je zakázán, dokud nebude samostatně schválen.
+Každý soubor obsahuje jeden JSON objekt, nikoli pole objektů. Zachovávej přesnou strukturu a názvy polí podle příslušného vzoru. Volitelné hodnoty bez ověřeného údaje ponechávej jako `null`, prázdné pole používej pouze tam, kde to odpovídá typu pole. Nevytvářej pole, která ve vzoru nejsou, ani nepřeváděj stávající pole na jiný název nebo typ.
 
-Diskografie je vždy pole `discography` přímo v profilu kapely; samostatné soubory `discography_*.json` se nevytvářejí. Každý profil používá stabilní `key`; zdroje propojují entity přes `links[]` a `entity_key`.
+- **Kapela:** `type`, `id`, `identity_id`, `name`, `city`, `country`, `genres[]`, `urls[]`, `description`, `discography[]`, `sources[]`, `email`, `phone`.
+- **Místo:** `type`, `id`, `name`, `city`, `country`, `address`, `gps`, `urls[]`, `description`, `sources[]`.
+- **Akce:** `type`, `id`, `name`, `date`, `city`, `country`, `venue_id`, `price`, `bands[]`, `description`, `urls[]`, `sources[]`.
 
-Přednost mají závazná pravidla v `install/seed_research/README.md`.
+Objekt `description` má pole `period` a `text`. Položky `urls[]` mají `type` a `url`. Položky `sources[]` mají `url` a `note`. Diskografie kapely je přímo v `discography[]`; každá položka zachovává strukturu podle vzoru kapely. Program akce je v `bands[]`; každá položka propojuje kapelu přes její `id` a může obsahovat pořadí a doložené časy vystoupení.
+
+## Názvy aktivních souborů
+
+Přípona `.json.example` označuje pouze vzor. Aktivní datové záznamy patří do `data/seed_priprava/jsons/` a používají následující podobu názvů, odvozenou od skutečných souborů:
+
+- Kapela: `band_<slug>_<id>.json`, například `band_rozpor_00001.json`.
+- Místo: `venue_<slug>_<id>.json`, například `venue_areal_hasicskeho_hriste_vitka_00001.json`.
+- Akce: `<datum>_<slug>_<id>.json`, například `2026-07-04_brnenecfest-xxv-aneb-punkovej-klystyr_00001.json`.
+
+Slug je čitelná normalizovaná část názvu bez diakritiky; stabilní ID se přiděluje podle aktuální evidence a nesmí se svévolně měnit. Název souboru musí odpovídat typu záznamu, jeho názvu, datu (u akce) a ID uvnitř JSON.
+
+## Zdroje, vazby a bezpečnost
+
+Zdroje se zapisují přímo do `sources[]` příslušného záznamu. Každý zdroj musí mít konkrétní URL a poznámku popisující, které údaje nebo vazby skutečně dokládá. Obecná domovská stránka se nepoužívá, pokud existuje konkrétnější stránka.
+
+Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce–kapela přes `bands[].id`. ID musí odpovídat existujícím záznamům. Nepropojuj entity jen podle podobnosti názvu, města nebo data.
+
+Přípona `.json.example` znamená, že soubor není aktivním záznamem a nesmí být načítán ani importován jako seed. Aktivní záznamy jsou pouze v adresáři `jsons/`. Pracovní seed se nikdy automaticky neimportuje do produkce.
+
+Tyto tři vzory vycházejí z reálných záznamů; jejich konkrétní obsah je pouze ukázkový. Při výzkumu se zapisují výhradně ověřené údaje, zachovávají se existující ID a vazby a nic se nedoplňuje odhadem.
