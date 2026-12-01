@@ -29,7 +29,8 @@
     "discography": [],
     "event_ids": [
       "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01",
-      "event-do-rady-totalni-nasazeni-lom-1998-09-12"
+      "event-do-rady-totalni-nasazeni-lom-1998-09-12",
+      "event-do-rady-20-let-bilina-2007-09-01"
     ],
     "sources": [
       {
@@ -37,6 +38,27 @@
         "role": "band_concert_archive",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-novinky-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-20let-plexis-archive-2007",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
           "event_ids"
         ]
       }
