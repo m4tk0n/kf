@@ -172,5 +172,77 @@
       }
     ],
     "notes": "Dobová koncertní pozvánka a profilový odstavec."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-festa-pohoda-2026-fobiazine",
+    "url": "https://www.fobiazine.net/article/14801/festa-de-la-pohoda-vol-xxviii-info",
+    "url_hash": null,
+    "domain": "fobiazine.net",
+    "title": "Festa De La Pohoda vol. XXVIII – info – Fobiazine",
+    "source_type": "festival_program",
+    "published_at": "2026-07-20",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Program festivalu 25. 7. 2026 na Sokolské louce ve Vodňanech uvádí Dezinfekci v line-upu a její plánovaný čas 18:15.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Článek uvádí datum festivalu 25. 7. 2026."
+      },
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Line-up festivalu výslovně uvádí DEZINFEKCE."
+      },
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Program uvádí plánovaný čas vystoupení Dezinfekce 18:15."
+      }
+    ],
+    "notes": "Předkoncertní program; potvrzuje ohlášenou účast a plánovaný čas, nikoli samostatně skutečné odehrání."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-festa-pohoda-2026-rocklina",
+    "url": "https://rocklina.cz/actions/35929-festa-de-la-pohoda-2026",
+    "url_hash": null,
+    "domain": "rocklina.cz",
+    "title": "Festa De La Pohoda 2026 – Rocklina",
+    "source_type": "event_listing_and_lineup",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Záznam uvádí 28. ročník festivalu na Sokolské louce ve Vodňanech dne 25. 7. 2026, Dezinfekci v line-upu a čas vystoupení 18:15.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Záznam uvádí datum 2026-07-25."
+      },
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dezinfekce je uvedena v seznamu účinkujících."
+      },
+      {
+        "entity_key": "event-dezinfekce-festa-de-la-pohoda-vodnany-2026-07-25",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Program uvádí plánovaný čas 18:15."
+      }
+    ],
+    "notes": "Sekundární přehled akcí s kompletním časovým programem."
   }
 ]
