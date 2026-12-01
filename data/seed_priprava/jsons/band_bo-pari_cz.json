@@ -58,6 +58,20 @@
           "genre",
           "bandzone_url"
         ]
+      },
+      {
+        "source_key": "source-bon-pari-ct-history",
+        "role": "concert_history",
+        "supports": [
+          "name"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-fobiazine",
+        "role": "concert_review",
+        "supports": [
+          "formed"
+        ]
       }
     ],
     "confidence": null,
