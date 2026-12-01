@@ -178,7 +178,7 @@ Základní cyklus:
 - Každou novou CZ/SK prioritní kapelu zařadit do fronty dalšího průzkumu.
 - U každého nového místa ověřit identitu, adresu a historii; při změně adresy vést samostatné fyzické místo.
 - Přes pořadatele, festivaly a kluby hledat další relevantní akce.
-- Hloubka se počítá od konkrétního kořene; maximem je 10 hran. Větve se nesmějí zaměňovat ani ztratit.
+- Hloubka se počítá od konkrétního kořene; aktuální maximum je 3 doložené hrany. Větve se nesmějí zaměňovat ani ztratit.
 - Průběžně zaznamenávat, co bylo prohledáno, co se našlo a co zůstává otevřené, aby se práce neopakovala.
 
 ## 7. Festivaly, turné a zvláštní případy
@@ -266,7 +266,7 @@ Tato pracovní větev rozšiřuje seed K&F přes koncertní archivy výchozích 
 - Nově objevená místa jsou doplněna do `venues.json`; přesné adresy se nevyplňují bez samostatného ověření.
 - U neúplných sestav se používá `named_co_performers_only`; kompletní sestava se označuje pouze tam, kde ji zdroj skutečně uvádí.
 - Jedna kapela může být nalezena přes více kořenů; entity se deduplikují podle stabilního ID.
-- Hloubka průzkumu je až 10 hran od výchozích kapel; počet záznamů v jedné vrstvě není omezen.
+- Hloubka průzkumu je maximálně 3 doložené hrany od každého samostatného prioritního kořene; počet záznamů v jedné vrstvě není omezen.
 
 ## Průběžný stav k 30. 11. 2026
 - 163 záznamů akcí napříč kapelními archivy, 161 unikátních ID akcí (sdílené akce zahrnují Subzero, koncert Davové Psychózy + My o Vlkoch 31. 10. 2025 a Benefit pre VLKa 7. 11. 2026).
@@ -945,7 +945,7 @@ U každého doplněného kontaktu, adresy a GPS uvést zdroj v příslušném `s
 Dokumentace je rozdělena podle účelu:
 
 - `docs/README.md` – pravidla datového modelu, struktury a kontroly.
-- `docs/research-progress.md` – živý checkpoint a chronologický deník výzkumu.
+- `jsons/source/_research-progress.md` – jediný autoritativní checkpoint a stav dalšího kroku; `docs/research-progress.md` je historický archiv.
 - `docs/seed-id-import.md` – kontrakt stabilních ID a budoucího importu.
 - `research/artist-network/README.md` – pracovní přehled propojené sítě a navazujících větví.
 - `example/README.md` a `jsons/README.md` – pravidla vzorů a aktivního katalogového adresáře.
