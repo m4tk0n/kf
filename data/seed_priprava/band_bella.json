@@ -1,0 +1,590 @@
+[
+  {
+    "type": "band",
+    "key": "band-bella-fica",
+    "name": "Bella Fica",
+    "name_normalized": "bellafica",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ústí nad Labem",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Česká punková kapela z Ústí nad Labem. Vznikla na začátku října 2005, na scéně působila přibližně v letech 2006–2010. V původní sestavě hráli Marťas (bicí), Kamila (kytara), Vercha (zpěv), TereSKA! (saxofon/zpěv); později Verchu vystřídala Míša na kytaře a zpěvu. Debutové CD Nešahej mi na štěstí vyšlo v roce 2007 u Papagájova Hlasatele.",
+    "website": "https://www.bellafica.cz/",
+    "website_domain": "bellafica.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/bellafica",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "2005",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.98,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "website",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-bella-fica-punkcz-interview",
+        "role": "band_interview",
+        "supports": [
+          "formed",
+          "members",
+          "description",
+          "discography"
+        ]
+      },
+      {
+        "key": "source-bella-fica-punkgen-debut",
+        "role": "music_news",
+        "supports": [
+          "formed",
+          "city",
+          "genres",
+          "discography"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí období 2006–2010. Punk.cz rozhovor upřesňuje vznik na začátek října 2005 a změnu sestavy."
+  },
+  {
+    "type": "band",
+    "key": "band-in-public-ill",
+    "name": "In Public Ill",
+    "name_normalized": "inpublicill",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Strašice",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": "Česká saxopunková kapela ze Strašic u Rokycan.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/inpublicill",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.94,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-in-public-ill-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genres"
+        ]
+      },
+      {
+        "key": "source-bella-fica-inpublicill-bozak-2007",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-tryskaci",
+    "name": "Tryskáči",
+    "name_normalized": "tryskaci",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.68,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-inpublicill-bozak-2007",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-bella-fica-punkfloid-bozak-2007",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-punkhart",
+    "name": "PunkHart",
+    "name_normalized": "punkhart",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Zasová",
+    "city_id": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.84,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-punknclash-detail",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-bella-fica-effect-punknclash-archive",
+        "role": "official_event_archive",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-zabi-majer",
+    "name": "Žabí Majer",
+    "name_normalized": "zabimajer",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.82,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-punknclash-detail",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-100-percent",
+    "name": "100%",
+    "name_normalized": "100",
+    "country": "GB",
+    "country_code": "GB",
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "punk-crossover"
+    ],
+    "genre": "punk-crossover",
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.75,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-punknclash-detail",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "country",
+          "genres",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-bella-fica-effect-punknclash-archive",
+        "role": "official_event_archive",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-the-ritchie-success",
+    "name": "The Ritchie Success",
+    "name_normalized": "theritchiesuccess",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "punk-disco"
+    ],
+    "genre": "punk-disco",
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.68,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-punknclash-detail",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "genres",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Program uvádí původ „USA-CH“; význam zkratky není jednoznačný, země proto zůstává nevyplněna."
+  },
+  {
+    "type": "band",
+    "key": "band-absolute-zero",
+    "name": "Absolute Zero",
+    "name_normalized": "absolutezero",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "city_id": null,
+    "genres": [
+      "ganjametal"
+    ],
+    "genre": "ganjametal",
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.76,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-punknclash-archive",
+        "role": "official_event_archive",
+        "supports": [
+          "name",
+          "city",
+          "genres",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-brajgl",
+    "name": "Brajgl",
+    "name_normalized": "brajgl",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.72,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-houba-rumburk-2007",
+        "role": "post_event_report",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-zpraku",
+    "name": "Zpraku!",
+    "name_normalized": "zpraku",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": "Účinkující doložený v programu koncertu; další profilové údaje zatím nejsou ověřeny.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.72,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-houba-rumburk-2007",
+        "role": "post_event_report",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  }
+]
