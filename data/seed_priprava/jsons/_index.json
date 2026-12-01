@@ -207,6 +207,10 @@
     "band-babalet-cz": {
       "type": "band",
       "file": "band_babalet_cz.json"
+    },
+    "band-moped-cz": {
+      "type": "band",
+      "file": "band_moped_cz.json"
     }
   },
   "events": {
@@ -409,6 +413,14 @@
     "event-oi-oi-hubert-machane-ostrov-1984-10-06": {
       "type": "event",
       "file": "event_1984_pr.json"
+    },
+    "event-oi-oi-hubert-machane-liberec-plamen-1985-spring": {
+      "type": "event",
+      "file": "event_unknown_oi.json"
+    },
+    "event-oi-oi-hubert-machane-liberec-dormitories-1986": {
+      "type": "event",
+      "file": "event_unknown_oi.json"
     }
   },
   "venues": {
@@ -475,6 +487,10 @@
     "venue-kulturni-dum-ostrov-nad-ohri": {
       "type": "venue",
       "file": "venue_ku.json"
+    },
+    "venue-klub-mladeze-ssm-plamen-liberec": {
+      "type": "venue",
+      "file": "venue_kl.json"
     }
   },
   "tours": {},
@@ -794,6 +810,14 @@
     "source-babalet-reggae-history": {
       "type": "source",
       "file": "source_ba.json"
+    },
+    "source-moped-ct-profile": {
+      "type": "source",
+      "file": "source_mo.json"
+    },
+    "source-klub-plamen-tul-thesis": {
+      "type": "source",
+      "file": "source_kl.json"
     }
   }
 }
