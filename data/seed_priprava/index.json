@@ -367,7 +367,17 @@
     "band-critical-acclaim": "band_hr.json",
     "band-hell-paso": "band_hr.json",
     "band-bikkinyshop": "band_hr.json",
-    "band-nomura": "band_hr.json"
+    "band-nomura": "band_hr.json",
+    "band-bella-fica": "band_bella.json",
+    "band-in-public-ill": "band_bella.json",
+    "band-tryskaci": "band_bella.json",
+    "band-punkhart": "band_bella.json",
+    "band-zabi-majer": "band_bella.json",
+    "band-100-percent": "band_bella.json",
+    "band-the-ritchie-success": "band_bella.json",
+    "band-absolute-zero": "band_bella.json",
+    "band-brajgl": "band_bella.json",
+    "band-zpraku": "band_bella.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -555,7 +565,15 @@
     "event-aqva-silentia-rock-depo-2020-09-18-velke-mezirici": "event_aqva.json",
     "event-cidre-punk-fest-vol-5-2022-07-16-ujezd-u-chanovic": "event_aqva.json",
     "event-rock-bike-fest-2022-07-23-hukvaldy": "event_aqva.json",
-    "event-aqva-silentia-znouzectnost-rock-hill-2026-11-14-ostrava": "event_aqva.json"
+    "event-aqva-silentia-znouzectnost-rock-hill-2026-11-14-ostrava": "event_aqva.json",
+    "event-bella-fica-punknclash-2007-01-26-havlickuv-brod": "event_bella.json",
+    "event-bella-fica-bozak-2007-05-05-teplice": "event_bella.json",
+    "event-bella-fica-rumburk-2007-12-15": "event_bella.json",
+    "event-bella-fica-mlejn-2008-02-08-praha": "event_bella.json",
+    "event-knyttlojc-open-air-5-2008-05-10-zatec": "event_bella.json",
+    "event-bella-fica-pod-lampou-2008-11-22-plzen": "event_bella.json",
+    "event-knyttlojc-garden-fest-2009-05-08-zatec": "event_bella.json",
+    "event-beneficni-festival-2009-06-20-strasov": "event_bella.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -691,7 +709,11 @@
     "venue-chliv-ostrava": "venue_aqva.json",
     "venue-rock-depo-velke-mezirici": "venue_aqva.json",
     "venue-mostarna-ujezd-u-chanovic": "venue_aqva.json",
-    "venue-koupaliste-hukvaldy-rockbikefest": "venue_aqva.json"
+    "venue-koupaliste-hukvaldy-rockbikefest": "venue_aqva.json",
+    "venue-effect-music-club-havlickuv-brod": "venue_bella.json",
+    "venue-bozak-teplice": "venue_bella.json",
+    "venue-mlejn-praha-stodulky": "venue_bella.json",
+    "venue-divadlo-pod-lampou-plzen": "venue_bella.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -1136,9 +1158,28 @@
     "source-melodka-kounicova-history": "source_hr.json",
     "source-aqva-punkcz-discography": "source_hr.json",
     "source-aqva-metalopolis-doba-zrcadlova": "source_hr.json",
-    "source-aqva-fobia-otocte-mapy": "source_hr.json"
+    "source-aqva-fobia-otocte-mapy": "source_hr.json",
+    "source-bella-fica-bandzone-profile": "source_bella.json",
+    "source-bella-fica-punkcz-interview": "source_bella.json",
+    "source-bella-fica-punkgen-debut": "source_bella.json",
+    "source-bella-fica-effect-punknclash-detail": "source_bella.json",
+    "source-bella-fica-effect-punknclash-archive": "source_bella.json",
+    "source-in-public-ill-bandzone-profile": "source_bella.json",
+    "source-bella-fica-inpublicill-bozak-2007": "source_bella.json",
+    "source-bella-fica-punkfloid-bozak-2007": "source_bella.json",
+    "source-bella-fica-houba-rumburk-2007": "source_bella.json",
+    "source-bella-fica-houba-concert-archive": "source_bella.json",
+    "source-bella-fica-volant-2008-archive": "source_bella.json",
+    "source-bella-fica-volant-2009-archive": "source_bella.json",
+    "source-bella-fica-podlampu-2008-program": "source_bella.json",
+    "source-bella-fica-mlejn-official-address": "source_bella.json",
+    "source-bella-fica-mlejn-history": "source_bella.json",
+    "source-bella-fica-bozak-profile": "source_bella.json",
+    "source-bella-fica-effect-official": "source_bella.json",
+    "source-bella-fica-podlampu-city-profile": "source_bella.json"
   },
   "discographies": {
-    "band-aqva-silentia": "discography_aqva-silentia.json"
+    "band-aqva-silentia": "discography_aqva-silentia.json",
+    "band-bella-fica": "discography_bella-fica.json"
   }
 }
