@@ -218,3 +218,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Propojeny Vision Days, Proti Směru, Tragedis, !V.V.Ú., Upside Down!cz a další účinkující. Profily čtyř prioritních kapel byly doplněny z oficiálních zdrojů.
 - Nová větev: `band-proti-smeru` → koncertní archiv 2026 (12 záznamů) → další koncerty a festivaly; navazující úloha hloubky 4.
 - Individuální odehrání setů zůstává announced; status festivalu jako celku held. Produkční import zakázán.
+
+
+## Proti Směru – sedm archivních akcí 2026 (1. 12. 2026)
+
+- Dokončeno prvotní zpracování sedmi zbývajících koncertních záznamů Proti Směru: BOYS ARE BACK IN TOWN (9. 1., Lidový dům Opava), Punks and skins united vol.11 (24. 1., Brno), Trenchtown gangsters party vol.9 (8. 5., Klub Lúč), Všetci za jedného, jeden za všetkých (16. 5., Nové Korzo), Za Koule Punk Fest (18. 6., Modrá Vopice), SOS FEST XI (19. 6., Jeseník) a Soběpunk vol. I (8. 8., Plovárna Soběslav).
+- Uloženo 27 kapelních vazeb a pět venue. U Punks and skins united a SOS Fest není konkrétní prostor doložen; venue_key zůstává null. U Trenchtown byla doplněna úplnější sestava z AJdnes oproti kratšímu Bandzone záznamu. U Nového Korza má městský kalendář pět kapel, Bandzone pouze dvě.
+- Nové profily: Dimenzia X (Bratislava, punk, vznik 1991) a Godnoise (Topoľčany, hardcore, historie od konce 2004) jsou prioritní CZ/SK větve. Skampararas a Ataraxia zůstávají unclassified do ověření identity.
+- Klub Lúč je veden na současné adrese Mierové námestie 17 od října 2023. Plovárna Soběslav má městskou adresu Na Petříně; GPS je pouze orientační bod areálu.
+- Všech sedm event_status zůstává unknown; účasti announced. Otevřené úlohy: ověřit konání a line-upy, dohledat venue pro Brno/Jeseník a pokračovat archivy Dimenzia X a Godnoise. Žádný produkční import.
