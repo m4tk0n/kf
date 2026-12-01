@@ -242,7 +242,10 @@
       "event-houba-vision-days-volant-kuncina-kd-2007-11-24",
       "event-houba-nvu-nova-paka-kd-2007-11-24",
       "event-houba-hodne-podne-peshata-skrychov-kd-2007-12-14",
-      "event-houba-bella-fica-brajgl-zpraku-rumburk-rc-sklep-2007-12-15"
+      "event-houba-bella-fica-brajgl-zpraku-rumburk-rc-sklep-2007-12-15",
+      "event-houba-no-sympathy-exnito-libochovice-barbar-2007-11-16",
+      "event-kohout-plasi-smrt-houba-praha-matrix-2007-12-08",
+      "event-houba-sex-deviants-delusion-rokycany-kasino-2007-12-08"
     ],
     "sources": [
       {
@@ -390,6 +393,20 @@
       },
       {
         "source_key": "source-houba-review-rumburk-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-libochovice-barbar-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-matrix-rokycany-2007",
         "role": "contemporary_band_review",
         "supports": [
           "event_ids"
