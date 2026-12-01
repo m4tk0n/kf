@@ -72,8 +72,8 @@ data/seed_priprava/
 │   └── README.md
 ├── index.json
 ├── status.json
-├── band_ab.json
-├── band_zp.json
+├── band_the-fialky_cz.json
+├── band_vision-days_cz.json
 ├── event_ab.json
 ├── event_zp.json
 ├── venue_ab.json
@@ -87,7 +87,7 @@ data/seed_priprava/
 - `index.json` mapuje každé stabilní ID na typ záznamu a relativní cestu k souboru.
 - `status.json` obsahuje stav přípravy, počty, poslední kontrolu integrity a frontu otevřených úkolů. Není kopií katalogových záznamů.
 - Všechny soubory `band_*.json`, `event_*.json`, `venue_*.json`, `tour_*.json` a `source_*.json` leží vedle sebe přímo v tomto adresáři.
-- Předpona určuje typ záznamu; dvoupísmenná přípona určuje abecední skupinu podle názvu entity.
+- Předpona určuje typ záznamu. Soubory kapel se nově pojmenovávají podle normalizovaného názvu a ISO 3166-1 alpha-2 kódu země; ostatní typy se nadále řídí pravidly níže.
 - Každá entita existuje právě jednou. Event se nekopíruje do souborů jednotlivých kapel.
 - Výzkumné větve se vedou přes stejné katalogové záznamy a úkoly v `status.json`; nesmí vznikat paralelní katalog.
 
@@ -95,7 +95,7 @@ data/seed_priprava/
 
 Záznamy se ukládají podle prvních dvou písmen normalizovaného názvu entity. U kapel, míst, turné a zdrojů se používá abecední skupina; **akce se navíc povinně rozdělují podle kalendářního roku začátku akce**.
 
-- Kapely: `band_<písmena>.json`, například `band_ab.json`, `band_zp.json`.
+- **Kapely:** `band_<nazev>_<iso2>.json`, například `band_the-fialky_cz.json` nebo `band_vision-days_cz.json`. Název se zapisuje jako čitelný slug normalizovaného jména: malá písmena, bez diakritiky, mezery a oddělovače se převedou na pomlčky, odstraní se interpunkce. `iso2` je malé ISO 3166-1 alpha-2 `country_code` kapely. Pokud již existuje soubor se stejným normalizovaným názvem i stejným ISO2, další dostane pořadové rozlišení před kódem země: `band_<nazev>-2_<iso2>.json`, dále `-3`, `-4` atd. Pořadí se přiděluje podle již obsazených názvů souborů; existující soubor se nepřepisuje ani neslučuje automaticky. Stejný název kapely v jiné zemi má jiný ISO2 a tedy samostatný soubor.
 - Akce: `event_<YYYY>_<písmena>.json`, například `event_2004_dp.json`, `event_2008_pu.json`.
 - Místa: `venue_<písmena>.json`.
 - Turné: `tour_<písmena>.json`.
@@ -103,9 +103,9 @@ Záznamy se ukládají podle prvních dvou písmen normalizovaného názvu entit
 
 U akcí se rok bere z `date_from` a prefix z prvních dvou znaků normalizovaného `name`. Například „Punk Island vol. 7“ → `punkislandvol7` → `event_2008_pu.json`. Pokud název nemá žádný použitelný znak, použije se stabilní ID; pokud `date_from` není známé, použije se zvláštní pracovní soubor `event_unknown_<písmena>.json` a po zjištění roku se záznam přesune. Akce s rozsahem přes dva kalendářní roky patří podle roku `date_from` pouze do jednoho souboru.
 
-Normalizace názvu: převést na malá písmena, odstranit diakritiku, mezery, interpunkci a všechny znaky kromě písmen a číslic; použít první dva zbývající znaky. Pokud zůstane jediný znak, použít jeden znak; pokud nezůstane žádný, použít stabilní ID.
+Normalizace pro abecední skupiny ostatních typů: převést na malá písmena, odstranit diakritiku, mezery, interpunkci a všechny znaky kromě písmen a číslic; použít první dva zbývající znaky. Pokud zůstane jediný znak, použít jeden znak; pokud nezůstane žádný, použít stabilní ID. Pro kapely platí samostatné pojmenování čitelným slugem uvedené výše.
 
-Příklad pro kapely: „Žlutý pes“ → `zlutypes` → `band_zl.json`. Příklad pro akce: „Punk Island vol. 7“ s `date_from=2008-07-18` → `event_2008_pu.json`.
+Příklad pro kapely: „The Fialky“ (CZ) → `the-fialky` → `band_the-fialky_cz.json`; druhý samostatný záznam se stejným normalizovaným názvem v CZ → `band_the-fialky-2_cz.json`. Příklad pro akce: „Punk Island vol. 7“ s `date_from=2008-07-18` → `event_2008_pu.json`.
 
 Každý soubor obsahuje JSON pole objektů stejného typu a skupiny. U akcí musí všechny záznamy sdílet stejný rok `date_from` a stejný dvoupísmenný prefix názvu. Při překročení doporučené velikosti se použije pokračovací soubor, například `event_2008_pu_2.json`; přesné cesty všech ID se aktualizují v indexu.
 
@@ -113,7 +113,7 @@ Každý soubor obsahuje JSON pole objektů stejného typu a skupiny. U akcí mus
 
 - Cílová velikost jednoho souboru je přibližně **50–100 KB**.
 - **150 KB je maximální doporučená velikost**. Při přiblížení k limitu se založí pokračovací soubor pro stejnou abecední skupinu.
-- Názvy souborů jsou stabilní podle typu a abecední skupiny; nepoužívá se číslování celého katalogu.
+- Názvy souborů jsou stabilní podle typu a identifikace entity; u kapel se používá normalizovaný název + ISO2 a případný pořadový suffix při kolizi, u ostatních typů platí jejich abecední skupina; nepoužívá se číslování celého katalogu.
 - Existující ID se aktualizuje v souboru určeném jeho aktuální abecední skupinou. Při opravě názvu, která změní skupinu, se záznam přesune do odpovídajícího souboru a současně se aktualizuje index; ID zůstává stejné.
 - Při mazání nebo sloučení duplicit se aktualizují všechny vazby a index.
 - Při přeuspořádání nebo rozdělení souborů se současně přegeneruje `index.json` a provede kontrola všech referencí.
