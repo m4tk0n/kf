@@ -1,0 +1,366 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-wagoon-novy-jicin",
+    "name": "Klub Wagoon",
+    "name_normalized": "klubwagoon",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Nový Jičín",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický klub v Novém Jičíně; Bandzone uvádí, že zde AQVA SILENTIA odehrála svůj první koncert 9. 2. 1996 jako předkapela Znouzectnosti.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.82,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-bandzone-profile",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_archive",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-melodka-kounicova-brno",
+    "name": "Hudební klub Melodka – Kounicova",
+    "name_normalized": "hudebniklubmelodkakounicova",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Kounicova 20, 602 00 Brno",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický fyzický prostor Hudebního klubu Melodka na Kounicově ulici. Melodka zde působila do konce roku 2023; jde o samostatné místo od pozdějších prostor na Palackého třídě a Pisárecké.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": 1929,
+    "closed_year": 2023,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-melodka-2010",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-melodka-kounicova-history",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_history_and_event_listing",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-sokolik-frydek-mistek",
+    "name": "Klub Sokolík",
+    "name_normalized": "klubsokolik",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frýdek-Místek",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Klub Sokolík ve Frýdku-Místku, uvedený jako místo koncertu AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR dne 24. 4. 2010.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.82,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-sokolik-2010",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_archive",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-chliv-ostrava",
+    "name": "Klub Chlív",
+    "name_normalized": "klubchliv",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Ostravský klub Chlív, kde se 13. 11. 2010 uskutečnila derniéra AQVA SILENTIA. Přesná historická adresa nebyla v použitých pramenech ověřena.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.82,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-chliv-2010",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_archive",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-rock-depo-velke-mezirici",
+    "name": "Rock Depo",
+    "name_normalized": "rockdepo",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Velké Meziříčí",
+    "address": "Novosady 1132/36, 594 01 Velké Meziříčí",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub/bar Rock Depo ve Velkém Meziříčí; místo koncertu Aqua Silentia, Kůrovec a Čich Feny dne 18. 9. 2020.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-rockdepo-2020",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-aqva-rockdepo-venue",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_directory",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-mostarna-ujezd-u-chanovic",
+    "name": "Areál Moštárny",
+    "name_normalized": "arealmostarny",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Újezd u Chanovic",
+    "address": "Újezd u Chanovic, Česko",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Areál Moštárny v Újezdě u Chanovic, kde se 16. 7. 2022 konal Cidre Punk Fest vol. 5. Přesná uliční adresa není doložena.",
+    "operator": null,
+    "venue_type": "open_air_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-cidre-punkfest-2022-report",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-cidre-punkfest-2022-poster",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_contemporary_poster",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-koupaliste-hukvaldy-rockbikefest",
+    "name": "Areál koupaliště Hukvaldy – Hospůdka na Koupališti",
+    "name_normalized": "arealkoupalistehukvaldyhospudkanakoupalisti",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Hukvaldy",
+    "address": "Dolní Sklenov, 739 46 Hukvaldy, Česko",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Areál koupaliště v Hukvaldech včetně Hospůdky na Koupališti; místo konání Rock Bike Festu 23. 7. 2022.",
+    "operator": null,
+    "venue_type": "open_air_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-rockbikefest-2022-summary",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-rockbikefest-2022-timetable",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-rockbikefest-hukvaldy-venue",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_organizer_report_and_venue_profile",
+    "notes": null
+  }
+]
