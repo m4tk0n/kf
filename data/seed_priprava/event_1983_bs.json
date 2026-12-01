@@ -1,0 +1,96 @@
+[
+  {
+    "type": "event",
+    "key": "event-beat-salon-1983",
+    "name": "Beat Salon 1983",
+    "name_normalized": "beatsalon1983",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": null,
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Celostátní soutěž amatérských kapel. Moped zvítězil, Společenství Bédy Foltýna skončilo druhé a Bon Pari třetí. Česká televize datuje vítězství Mopedu do prosince 1983; přesný den a místo konání nebyly v použitých pramenech zjištěny.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-moped",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-moped-ct-bigbit"
+        ]
+      },
+      {
+        "band_key": "band-spolecenstvi-bedy-foltyna",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-spolecenstvi-bedy-foltyna-muzikus-interview"
+        ]
+      },
+      {
+        "band_key": "band-bon-pari",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-bon-pari-ct-bigbit"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-moped-ct-bigbit",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-spolecenstvi-bedy-foltyna-muzikus-interview",
+        "role": "artist_interview",
+        "supports": [
+          "bands"
+        ]
+      },
+      {
+        "key": "source-bon-pari-ct-bigbit",
+        "role": "band_history",
+        "supports": [
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "multiple_artist_histories",
+    "checked_at": "2026-12-01",
+    "notes": "Pořadí kapel se opírá o tři nezávislé profily/rozhovory: Moped vítěz, Společenství Bédy Foltýna druhé, Bon Pari třetí. Datum zůstává bez přesného dne; místo a město nejsou doloženy."
+  }
+]
