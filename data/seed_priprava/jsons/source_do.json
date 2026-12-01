@@ -3418,5 +3418,69 @@
         "evidence": "Profil kapely na Bandzone."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-libochovice-barbar-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=445",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu Libochovice (2007-11-16)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "No Sympathy vystoupili před Houbou a jihočeští ExniTo! zahráli po Houbě. Koncert navštívilo přibližně 100 lidí.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-no-sympathy-exnito-libochovice-barbar-2007-11-16",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový report Houby popisuje koncert a pořadí vystupujících."
+      },
+      {
+        "entity_key": "band-no-sympathy-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu dobového reportu."
+      },
+      {
+        "entity_key": "band-exnito-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu dobového reportu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-matrix-rokycany-2007",
+    "url": "https://archiv.houba.info/recenze.php?recenze=455",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu Praha (2007-12-08)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "V rámci oslav pěti let Nežfaleš zahájili večer Kohout plaší smrt a po nich vystoupila Houba. Houba hrála přibližně 45 minut.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-kohout-plasi-smrt-houba-praha-matrix-2007-12-08",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový report Houby popisuje koncert a pořadí vystupujících."
+      },
+      {
+        "entity_key": "band-kohout-plasi-smrt-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v line-upu dobového reportu."
+      }
+    ]
   }
 ]
