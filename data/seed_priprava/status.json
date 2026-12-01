@@ -19,9 +19,9 @@
   },
   "counts": {
     "bands": 274,
-    "events": 139,
-    "venues": 119,
-    "sources": 348
+    "events": 140,
+    "venues": 120,
+    "sources": 349
   },
   "completed_paths": [
     {
@@ -1499,6 +1499,14 @@
         "band-hrdinove-nove-fronty",
         "event-hnf-drahovce-dom-kultury-1987-11-unknown"
       ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-hnf-live-brno-musilka-1988"
+      ]
     }
   ],
   "integrity": {
@@ -2145,7 +2153,7 @@
       "key": "verify-hnf-live-brno-musilka-1988",
       "depth": 1,
       "status": "open",
-      "description": "Dohledat datum a kompletní line-up koncertu záznamu Live Brno-Musilka (1988), ověřit historickou identitu a adresu Musilky v Brně-Husovicích."
+      "description": "Dohledat přesný den a případný další line-up koncertní nahrávky HNF Live Brno-Musilka (1988). Místo je nyní propojeno na Lidový dům Musilka, Musilova 2, Brno-Husovice; datum zůstává neznámé."
     },
     {
       "key": "verify-hnf-vylizany-palice-1985",
@@ -2216,6 +2224,7 @@
     "HNF historická větev rozšířena o první oficiální vystoupení ve Zborné 2.11.1985 (datum a místo doloženo iDNES; venue a další line-up neznámé), koncert 10 let punku 4.10.1986 (kapelní historie; město/venue/line-up neznámé) a Rockfest ’87 24.–26.4.1987 (Palác kultury, HNF set na archivní nahrávce; fotogalerie dále dokládá FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A). Přidán samostatný záznam celé budovy Paláce kultury, odlišený od Malého sálu, a minimální profil Modrých Tanků. U HNF doplněn Mirek Paleček jako baskytarista živého návratu 2022. Veřejný průchod návratem po roce 2021: studiový reunion 2021, jediný doložený živý koncert po rozpadu Punk Picnic 15 (6.8.2022). Otevřeny konkrétní úkoly pro koncertní šňůru 1987, premiéru Obyčejných hrdinů, Musilku 1988 a Vylízané palice 1985. Produkční import zakázán.",
     "HNF 1987 větev dále rozšířena o Rockový kolotoč (11.4.1987, Mladá Garda, Bratislava; HNF, Zóna A, Masomlejn) a Čertovo kolo (26.10.1987, Športová hala Pasienky, Bratislava; dobový report uvádí pořadí a 11 účinkujících). Přidána dvě historická místa, pět nových kapelních profilů a indexováno dříve existující neindexované Krokoband. PVO je potvrzeno jako oficiální krycí označení Psích vojáků, nikoli samostatná kapela; alias doplněn do profilu Psích vojáků. Produkční import zakázán.",
     "Doplněno předcházející jednorázové vystoupení Vylízaných palic na festivalu v Henčově v létě 1985. Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů potvrzuje Henčov a vznik tria; ČT Bigbít klade předpremiéru do září 1985; reportáž Punk Maglajz zachycuje program Sidol, Parta Brusiče Karhana, Franta Mast a závěrečné dvě skladby Vylízaných palic. Přesné datum a fyzické místo zůstávají null. Přidány profily Sidol, Admirál Bob, Parta Brusiče Karhana a Franta Mast; HNF je propojeno s předchozími kapelami členů. Produkční import zakázán.",
-    "Přidán částečně datovaný koncert Zóny A a HNF v Domě kultury v Drahovcích, listopad 1987. Archiv Zóny A potvrzuje město, název místa a HNF, ale přesný den neuvádí; date_from/date_to i venue_key zůstávají null. Úkol ověřit den a historickou identitu sálu zůstává otevřen."
+    "Přidán částečně datovaný koncert Zóny A a HNF v Domě kultury v Drahovcích, listopad 1987. Archiv Zóny A potvrzuje město, název místa a HNF, ale přesný den neuvádí; date_from/date_to i venue_key zůstávají null. Úkol ověřit den a historickou identitu sálu zůstává otevřen.",
+    "Přidán event HNF – Live Brno-Musilka (1988) na základě katalogu dochovaných nahrávek ČT Bigbít. Vytvořen historický venue Lidový dům Musilka, Musilova 2, Brno-Husovice; odlišen od adresy sídla KS Omega Musilova 2a. Přesné datum koncertu zůstává null a úkol k jeho dohledání je otevřen."
   ]
 }
