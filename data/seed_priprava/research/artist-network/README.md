@@ -526,3 +526,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Aktuální výchozí kapelou podle status.json zůstává **Hrdinové nové fronty (HNF)**. PUNK PICNIC 15 (6. 8. 2022) je již propojen s HNF, dalšími pěti účinkujícími a Kulturním areálem Kamenité; čtyři účasti potvrzuje post-event report, dvě zůstávají pouze announced.
 - Kontrola koncertu HNF ve Zborné (2. 11. 1985) nepřinesla spolehlivě identifikované další kapely ani konkrétní sál. Nic se proto nedoplňuje odhadem.
 - Změna je pouze v pracovním rozsahu. Produkční import zůstává zakázán.
+
+
+## HNF – Rockfest ’88 a Rocková bilance 88 (2026-12-01)
+
+- Přidán samostatný event **Rockfest ’88 – Tvrdé jádro**, 1. 4. 1988 od 17:00, Malý sál Paláce kultury v Praze. Dobový plakát reprodukovaný v publikaci ÚSTR uvádí sedm účinkujících: Radegast, FPB, Majklův strýček, Visací zámek (na plakátu zkratka VZ), Zóna A, HNF a Už jsme doma. ČT Bigbít nezávisle potvrzuje vystoupení HNF na Rockfestu 1988. Účast HNF je confirmed; ostatní kapely zůstávají announced podle programu.
+- Založeno historické místo **Palác kultury – Malý sál**. Adresa 5. května 1640/65 je ověřena u dnešního právního nástupce Paláce kultury; konkrétní sál je identifikován dobovým programem.
+- Přidán event **Rocková bilance 88** (4. 12. 1988) v Paláci Lucerna. Pavel Štěpán v Paměti národa potvrzuje vystoupení HNF a identifikuje Lucernu; archiv Zóny A uvádí přesné datum a další účinkující Majklův strýček a Zónu A. Konkrétní sál Lucerny není doložen.
+- Založeno historické venue **Palác Lucerna** na adrese Štěpánská 61, Praha 1. Přidány minimální profily účinkujících Radegast, FPB, Majklův strýček, Visací zámek, Zóna A a Už jsme doma; jejich další koncertní historie se v této dvouhranné větvi neotevírá.
+- **Rockfest ’87:** nalezena nahrávka HNF označená Live in Rockfest 87; popis nahrávky uvádí Palác kultury a datum 24. 4. 1987, ale přesný den zatím není nezávisle potvrzen. Záznam proto zatím nevytvářím a nechávám jej jako otevřenou úlohu.
+- Aktualizovány index, profily HNF, registr zdrojů a stav. Všechny nové entity zůstávají pending. Produkční import neproveden.
+- Aktuální počty v seed katalogu: **12 kapel, 5 akcí, 3 místa, 0 turné, 35 zdrojů**.
