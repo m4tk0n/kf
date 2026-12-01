@@ -1,0 +1,45 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-trutnov-battlefield",
+    "name": "Trutnov Battlefield",
+    "name_normalized": "trutnov battlefield",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Trutnov",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Festivalový areál Obscene Extreme, kde se 3. 7. 2019 konal Punk As Fuck Fest.",
+    "operator": null,
+    "venue_type": "festival_site",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-telex-oef-2019-schedule",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "venue_type"
+        ]
+      }
+    ],
+    "notes": "Adresa a GPS nejsou v použitých zdrojích doloženy."
+  }
+]
