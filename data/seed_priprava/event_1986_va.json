@@ -1,0 +1,60 @@
+[
+  {
+    "type": "event",
+    "key": "event-hnf-valka-live-premiere-1986-04-unknown",
+    "name": "HNF – koncertní premiéra programu Válka",
+    "name_normalized": "hnfvalkapremiera",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": null,
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní premiéra přibližně pětadvacetipísňového programu Válka proběhla podle historického profilu České televize v dubnu 1986. Přesný den, město, místo konání a další účinkující nejsou doloženi.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-hnf-ct-bigbit-profile"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.9,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-hnf-ct-bigbit-profile",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "date_from",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "national_broadcaster_band_history_month_only",
+    "checked_at": "2026-12-01",
+    "notes": "ČT Bigbít uvádí koncertní premiéru programu Válka v dubnu 1986, ale bez konkrétního dne, města a místa. Date_from/date_to zůstávají null; měsíc je zaznamenán pouze v popisu a v názvu klíče."
+  }
+]
