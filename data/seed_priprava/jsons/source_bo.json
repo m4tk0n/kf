@@ -1,146 +1,182 @@
 [
   {
     "type": "source",
-    "key": "source-bon-pari-projektpunk",
-    "url": "https://www.projektpunk.cz/online/Bon-Pari",
+    "key": "source-bon-pari-chmelnice-program-1984",
+    "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=33",
     "url_hash": null,
-    "domain": "projektpunk.cz",
-    "title": "Bon Pari – Encyklopedie československé alternativní scény",
-    "source_type": "historical_profile",
+    "domain": "dspace.cuni.cz",
+    "title": "Junior klub Na Chmelnici – program 1984, soupis akcí v bakalářské práci",
+    "source_type": "historical_event_archive",
     "published_at": null,
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Profil uvádí Bon Pari v období 1982–2008 v Příbrami a dochované demo a živé nahrávky z let 1984–2001.",
+    "page_excerpt": "Program uvádí Bon Pari 23. 3. v 19:30 a 8. 4. společně s Garáží a A 64, opakovaně v 15:00 a 19:00.",
     "reliability": "high",
     "links": [
       {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
+        "entity_key": "event-bon-pari-junior-klub-1984-03-23",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archivní program uvádí Bon Pari 23. 3. a čas 19:30."
+      },
+      {
+        "entity_key": "event-bon-pari-junior-klub-1984-04-08",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Program uvádí Garáž + Bon Pari + A 64 dne 8. 4. v 15:00 a 19:00."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
         "field_name": "name",
-        "evidence": "Profil je nadepsán Bon Pari."
-      },
-      {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
-        "field_name": "city",
-        "evidence": "Profil uvádí Příbram."
+        "evidence": "Dokument je soupisem programu Junior klubu Na Chmelnici."
       }
     ],
-    "notes": "Rok 1982 je v rozporu s jinými zdroji uvádějícími 1981."
+    "notes": "Bakalářská práce obsahuje soupis kulturních akcí klubu. U 23. 3. je doloženo uvedení v programu; skutečné odehrání není samostatně potvrzeno."
   },
   {
     "type": "source",
-    "key": "source-bon-pari-ct",
-    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2628-bon-pari/",
+    "key": "source-bon-pari-a64-1984",
+    "url": "https://punk.divocina.org/a-64/",
     "url_hash": null,
-    "domain": "ceskatelevize.cz",
-    "title": "Bon Pari – Česká televize, Bigbít",
-    "source_type": "historical_profile",
-    "published_at": null,
-    "accessed_at": "2026-12-01",
-    "http_status": null,
-    "content_hash": null,
-    "page_excerpt": "Historie uvádí Příbram a období od roku 1982; popisuje vznik z okruhu kapely Colorit.",
-    "reliability": "high",
-    "links": [
-      {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
-        "field_name": "city",
-        "evidence": "Česká televize uvádí Příbram."
-      },
-      {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
-        "field_name": "description",
-        "evidence": "ČT popisuje vznik Bon Pari z části členů Coloritu."
-      }
-    ],
-    "notes": "Stránka uvádí aktivitu od roku 1982; jiné zdroje uvádějí 1981."
-  },
-  {
-    "type": "source",
-    "key": "source-bon-pari-punkcz",
-    "url": "https://www.punk.cz/index.asp?menu=602&record=5544",
-    "url_hash": null,
-    "domain": "punk.cz",
-    "title": "Bon Pari – Punk.cz",
-    "source_type": "band_directory",
-    "published_at": null,
-    "accessed_at": "2026-12-01",
-    "http_status": null,
-    "content_hash": null,
-    "page_excerpt": "Profil uvádí založení 1981, styl punk/new wave, město Příbram a odkaz na Bandzone.",
-    "reliability": "high",
-    "links": [
-      {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
-        "field_name": "formed",
-        "evidence": "Punk.cz uvádí založení v roce 1981."
-      },
-      {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
-        "field_name": "genre",
-        "evidence": "Punk.cz uvádí styl punk – nová vlna."
-      },
-      {
-        "entity_key": "band-bon-pari-cz",
-        "entity_type": "band",
-        "field_name": "bandzone_url",
-        "evidence": "Profil uvádí odkaz http://bandzone.cz/bonpari."
-      }
-    ],
-    "notes": "Rok založení je v rozporu s ČT a ProjektPunk."
-  },
-  {
-    "type": "source",
-    "key": "source-bon-pari-ct-history",
-    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2628-bon-pari/",
-    "url_hash": null,
-    "domain": "ceskatelevize.cz",
-    "title": "Bon Pari – koncertní historie, Česká televize Bigbít",
+    "domain": "punk.divocina.org",
+    "title": "A 64 – koncertní historie a první koncert",
     "source_type": "concert_history",
     "published_at": null,
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Česká televize uvádí, že Bon Pari v letech 1983–1984 vystupovali v klubech v Praze i po celé republice, včetně dvojkoncertů Na Chmelnici a v Gongu; v roce 1983 se dostali do finále Beat Salonu a skončili třetí.",
+    "page_excerpt": "Archiv uvádí, že první koncert A 64 se konal 8. dubna v klubu Na Chmelnici společně s Bon Pari a Garáží; profil uvádí období 1983–1984 a Prahu.",
     "reliability": "high",
     "links": [
       {
-        "entity_key": "band-bon-pari-cz",
+        "entity_key": "event-bon-pari-junior-klub-1984-04-08",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv A 64 uvádí první koncert 8. dubna v klubu Na Chmelnici."
+      },
+      {
+        "entity_key": "event-bon-pari-junior-klub-1984-04-08",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Text výslovně jmenuje Bon Pari, Garáž a A 64."
+      },
+      {
+        "entity_key": "band-a-64-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Profil A 64 je datován 1983–1984 a lokalizován do Prahy."
+      },
+      {
+        "entity_key": "band-garaz-cz",
         "entity_type": "band",
         "field_name": "name",
-        "evidence": "Koncertní historie je výslovně přiřazena Bon Pari."
+        "evidence": "Garáž je uvedena jako spoluúčinkující kapela."
       }
     ],
-    "notes": "Důležitý rozcestník k dohledání jednotlivých akcí. Nezakládá konkrétní eventy bez přesných dat."
+    "notes": "Nezávislé retrospektivní potvrzení programu a první koncertní účasti A 64."
   },
   {
     "type": "source",
-    "key": "source-bon-pari-fobiazine",
-    "url": "https://www.fobiazine.net/article/11989/bon-pari",
+    "key": "source-bon-pari-infoch-gong-1984",
+    "url": "https://www.vons.cz/data/pdf/infoch/INFOCH_07_1987.pdf#page=24",
     "url_hash": null,
-    "domain": "fobiazine.net",
-    "title": "Bon Pari – Fobiazine",
-    "source_type": "concert_review",
-    "published_at": "2020-06-27",
+    "domain": "vons.cz",
+    "title": "INFOCH 7/1987 – katalogizace nahrávky Bon Pari Live / Nic moc",
+    "source_type": "contemporary_press_archive",
+    "published_at": "1987-07-01",
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Text o koncertě 27. 6. 2020 ve Volyni uvádí, že Bon Pari založil v roce 1981 baskytarista Honza Suk s bubeníkem Petrem Davidem a popisuje jejich koncertní historii.",
+    "page_excerpt": "Seznam nahrávek uvádí BON PARI – Live/Nic moc, nahrávka 2×22:30, datum 23.10.84, místo Gong.",
     "reliability": "high",
     "links": [
       {
+        "entity_key": "event-bon-pari-gong-1984-10-23",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "INFOCH uvádí u záznamu Bon Pari datum 23.10.84."
+      },
+      {
+        "entity_key": "event-bon-pari-gong-1984-10-23",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Stejný řádek uvádí místo Gong."
+      },
+      {
         "entity_key": "band-bon-pari-cz",
         "entity_type": "band",
-        "field_name": "formed",
-        "evidence": "Článek uvádí založení kapely v roce 1981 Honzou Sukem a Petrem Davidem."
+        "field_name": "event_ids",
+        "evidence": "Záznam je výslovně připsán Bon Pari."
       }
     ],
-    "notes": "Další zdroj uvádějící rok 1981; je v rozporu s obdobím 1982 uváděným ČT a ProjektPunk. Koncert 27. 6. 2020 je konkrétní pozdější event kandidát."
+    "notes": "Dobový katalog nahrávek. Dokládá datum a místo živého záznamu, nikoli celý line-up."
+  },
+  {
+    "type": "source",
+    "key": "source-junior-klub-history",
+    "url": "https://www.palacakropolis.cz/work/22923?no=98",
+    "url_hash": null,
+    "domain": "palacakropolis.cz",
+    "title": "Junior klub Na Chmelnici – archiv projektu Paláce Akropolis",
+    "source_type": "official_venue_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv uvádí adresu Koněvova 219, Praha 3, a působení Junior klubu Na Chmelnici od prosince 1980 do konce prosince 1995.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Archiv uvádí adresu Koněvova 219, Praha 3."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "opened_year",
+        "evidence": "Působení na žižkovské adrese začalo v prosinci 1980."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "closed_year",
+        "evidence": "Působení na původní adrese skončilo v prosinci 1995."
+      }
+    ],
+    "notes": "Oficiální archivní projekt současného Paláce Akropolis."
+  },
+  {
+    "type": "source",
+    "key": "source-gong-history",
+    "url": "https://www.theatre-architecture.eu/cs/internetove-muzeum/?theatreId=2347",
+    "url_hash": null,
+    "domain": "theatre-architecture.eu",
+    "title": "Divadlo Gong – historie budovy",
+    "source_type": "venue_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Databáze uvádí budovu kulturního domu Gong na adrese Sokolovská 191, Praha 9; dnešní Divadlo Gong sídlí v objektu postaveném v 50. letech.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "venue-obvodni-kulturni-dum-gong-praha",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Databáze uvádí Sokolovská 191, Praha 9."
+      },
+      {
+        "entity_key": "venue-obvodni-kulturni-dum-gong-praha",
+        "entity_type": "venue",
+        "field_name": "venue_type",
+        "evidence": "Popisuje objekt jako budovu kulturního domu."
+      }
+    ],
+    "notes": "Adresa je uvedena v současném číslování Sokolovská 969/191; přesná historická podoba názvu prostoru v roce 1984 zůstává k ověření."
   }
 ]
