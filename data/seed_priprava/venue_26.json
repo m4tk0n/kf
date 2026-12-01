@@ -1,0 +1,361 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-zatecky-pivovar",
+    "name": "Žatecký pivovar",
+    "name_normalized": "zateckypivovar",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Žatec",
+    "address": "Žižkovo náměstí 81, 438 01 Žatec",
+    "postal_code": "43801",
+    "latitude": 50.332216,
+    "longitude": 13.541853,
+    "website": "https://sedmyschod.com/",
+    "website_domain": "sedmyschod.com",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 736 425 259",
+    "email": "eisertova@sedmyschod.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Areál Žateckého pivovaru na Žižkově náměstí, kde se konal běh Žatecké 11° s navazujícím hudebním programem.",
+    "operator": "Sedmý schod s.r.o.",
+    "venue_type": "brewery_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-beh-zatecke-11-2026-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-beh-zatecke-11-2026-vikendo",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "address"
+        ]
+      },
+      {
+        "key": "source-beh-zatecke-11-2026-zatecky-pivovar",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website",
+          "phone",
+          "email"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_official_venue_profile",
+    "notes": "GPS je orientační bod adresy pivovaru, nikoli samostatně zaměřené pódium."
+  },
+  {
+    "type": "venue",
+    "key": "venue-areal-hasicskeho-hriste-za-teplarnou",
+    "name": "Areál hasičského hřiště za teplárnou",
+    "name_normalized": "arealhasicskehohristezateplarnou",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brněnec",
+    "address": "Podlesí 9, 569 04 Brněnec",
+    "postal_code": "56904",
+    "latitude": 49.6331037,
+    "longitude": 16.5168888,
+    "website": "https://www.brnenecfest.cz/",
+    "website_domain": "brnenecfest.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Konkrétní areál hasičského hřiště za teplárnou, který Darkzin eviduje jako místo Brněnecfestu; festivalový web naviguje návštěvníky přes Mlýn Brněnec.",
+    "operator": null,
+    "venue_type": "outdoor_festival_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-brnenecfest-2026-darkzin-archive",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-venue-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-official-transport",
+        "role": "official_event_information",
+        "supports": [
+          "description"
+        ]
+      }
+    ],
+    "verification_level": "event_archive_and_venue_profile_and_official_event_information",
+    "notes": "Promogogo uvádí jinou adresu Areál firmy Composite Components, Brněnec 55. Nejsou sloučeny bez důkazu totožnosti. GPS Mlýna Brněnec není použita jako GPS pódia."
+  },
+  {
+    "type": "venue",
+    "key": "venue-hospudka-u-pavla-zderina",
+    "name": "Hospůdka U Pavla",
+    "name_normalized": "hospudkaupavla",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Police nad Metují",
+    "address": "Žděřina 390, 549 54 Police nad Metují",
+    "postal_code": "54954",
+    "latitude": 50.5264927,
+    "longitude": 16.2199838,
+    "website": "https://www.facebook.com/ZderinaHospudka",
+    "website_domain": "facebook.com",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/ZderinaHospudka",
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 608 003 298",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hospůdka v chatové oblasti Zděřina, kde se pravidelně koná Bez Šance Fest.",
+    "operator": null,
+    "venue_type": "pub_outdoor_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bez-sance-fest-xii-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-bez-sance-fest-xii-2026-venue",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude"
+        ]
+      },
+      {
+        "key": "source-hospudka-u-pavla-firmycz",
+        "role": "business_profile",
+        "supports": [
+          "address",
+          "phone"
+        ]
+      }
+    ],
+    "verification_level": "event_archive_and_venue_profile_and_business_profile",
+    "notes": "Darkzin uvádí lokalitu Zděřina a GPS; Firmy.cz doplňuje adresní číslo 390."
+  },
+  {
+    "type": "venue",
+    "key": "venue-letni-kino-slany",
+    "name": "Letní kino Slaný",
+    "name_normalized": "letnikinoslany",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Slaný",
+    "address": "Politických vězňů 1493/9, 274 01 Slaný",
+    "postal_code": "27401",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://kultura.slansko.cz/",
+    "website_domain": "kultura.slansko.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 602 508 702",
+    "email": "divadlo.slany@seznam.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní areál letního kina ve Slaném, tradiční dějiště festivalu Valník.",
+    "operator": "Kulturní zařízení města Slaného",
+    "venue_type": "open_air_cinema",
+    "capacity": 3000,
+    "opened_year": "1959",
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-valnik-2026-official-homepage",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-valnik-venue-slany-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "phone",
+          "email",
+          "operator",
+          "capacity",
+          "opened_year"
+        ]
+      }
+    ],
+    "verification_level": "official_event_information_and_official_venue_profile",
+    "notes": "Kapacita až 3000 osob včetně stojících diváků podle oficiálního profilu areálu."
+  },
+  {
+    "type": "venue",
+    "key": "venue-music-club-kotelna-litomysl",
+    "name": "Music Club Kotelna",
+    "name_normalized": "musicclubkotelna",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Litomyšl",
+    "address": "Kpt. Jaroše 1129, 570 01 Litomyšl",
+    "postal_code": "57001",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.mckotelna.cz/",
+    "website_domain": "mckotelna.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 776 278 519",
+    "email": "info@mckotelna.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Litomyšli, prostor festivalu Upside Down!cz Fest no.2.",
+    "operator": "Kotelna z.s.",
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": "1994",
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-upside-down-fest-no2-litomysl-calendar",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-upside-down-fest-no2-venue-kotelna",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "phone",
+          "email",
+          "website",
+          "operator"
+        ]
+      }
+    ],
+    "verification_level": "official_city_listing_and_official_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-abc-klub-pardubice",
+    "name": "ABC Klub",
+    "name_normalized": "abcklub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "address": "Štolbova 2665, 530 02 Pardubice",
+    "postal_code": "53002",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.abcklub.cz/",
+    "website_domain": "abcklub.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 777 270 328",
+    "email": "david@abcklub.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v Pardubicích, každoroční místo festivalu Krásný Volant fest.",
+    "operator": "Rype s.r.o.",
+    "venue_type": "music_club",
+    "capacity": 1200,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-krasny-volant-fest-2026-smsticket",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-krasny-volant-fest-2026-abc-klub",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "phone",
+          "email",
+          "website",
+          "operator",
+          "capacity"
+        ]
+      }
+    ],
+    "verification_level": "ticketing_listing_and_official_venue_profile",
+    "notes": "Oficiální web uvádí maximální kapacitu 1200 osob při hudební party."
+  }
+]
