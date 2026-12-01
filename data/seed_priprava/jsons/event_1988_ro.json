@@ -1,0 +1,133 @@
+[
+  {
+    "type": "event",
+    "key": "event-radegast-rockfest-1988-04-01",
+    "name": "Rockfest ’88 – Tvrdé jádro",
+    "name_normalized": "rockfest ’88 – tvrde jadro",
+    "event_type": "festival",
+    "date_from": "1988-04-01",
+    "date_to": "1988-04-01",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-palac-kultury-praha",
+    "address": null,
+    "postal_code": null,
+    "description": "Program Tvrdé jádro v Malém sále Paláce kultury v rámci Rockfestu ’88. Festival probíhal 1.–3. dubna 1988 v Paláci kultury a Lucerně.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-radegast-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-fpb-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-majkluv-strycek-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-vz-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zona-a-cz",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-hrdinove-nove-fronty-cz",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-uz-jsme-doma-cz",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "festival_poster_and_historical_profile",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-rockfest88-poster",
+        "role": "festival_poster",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-radegast-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "bands",
+          "description",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Plakát potvrzuje program a datum. ČT potvrzuje, že Radegast v punkovém večeru Tvrdé jádro vystoupil jako první kapela. Časy jednotlivých setů nejsou doloženy.",
+    "year": 1988
+  }
+]
