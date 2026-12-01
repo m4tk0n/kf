@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 53,
-    "events": 19,
-    "venues": 16,
-    "sources": 92
+    "bands": 64,
+    "events": 20,
+    "venues": 17,
+    "sources": 97
   },
   "completed_paths": [
     {
@@ -463,6 +463,12 @@
       "depth": 3,
       "status": "open",
       "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 30.7. Totáči & Vision Days; 15.8. Világoš fest; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
+    },
+    {
+      "key": "verify-neco-jako-punk-do-police-held-and-vision-days",
+      "depth": 1,
+      "status": "open",
+      "description": "Najít report, fotografie nebo vyjádření pořadatele potvrzující skutečné konání festivalu 5.–6. 6. 2026 a vyřešit rozpor, zda Vision Days skutečně vystoupili; konečný program dopolice.cz je neuvádí, SMS Ticket a Darkzin ano."
     }
   ],
   "notes": [
@@ -480,6 +486,7 @@
     "Festival na ulici 2026 (14.–22. 8.) zůstává otevřenou úlohou, protože program zahrnuje osm scén a 142 vystoupení; nebyl vytvořen neúplný festivalový event.",
     "Z archivu Vision Days byly zpracovány koncerty 23. 1. (Dům kultury Ústí), 14.–15. 3. (Punkáči na sněhu fest V.) a 18. 4. (KD Nová Role), vždy s úplným line-upem a časy, pokud je zdroj uvádí.",
     "Darkzin uvádí vznik Vision Days 1990, GoOut 1993; formed zůstává null kvůli rozporu.",
-    "Přidán festival Tři sestry 41 let Open Air 22.–23. 5. 2026 v A-parku Ledárny Braník: kompletní oficiální program 13 kapel, denní rozdělení a časy; Vision Days skutečně odehráli set 17:05–17:50 potvrzený oficiálním videem. Vytvořeno nové venue a osm nových kapelních profilů; všechny entity pending. U Bratislavské Dievčatá existuje odlišný seznam festivalových vystoupení se Zaseklý stroje, pořadatelský program tuto kapelu neuvádí; nezahrnuta do potvrzeného line-upu."
+    "Přidán festival Tři sestry 41 let Open Air 22.–23. 5. 2026 v A-parku Ledárny Braník: kompletní oficiální program 13 kapel, denní rozdělení a časy; Vision Days skutečně odehráli set 17:05–17:50 potvrzený oficiálním videem. Vytvořeno nové venue a osm nových kapelních profilů; všechny entity pending. U Bratislavské Dievčatá existuje odlišný seznam festivalových vystoupení se Zaseklý stroje, pořadatelský program tuto kapelu neuvádí; nezahrnuta do potvrzeného line-upu.",
+    "Přidán kandidátní festival Něco jako Punk do Police 5.–6. 6. 2026 v Zámku Police. Konečný program pořadatele uvádí 12 kapel; Vision Days jsou pouze v předprodejním/archivním seznamu a nejsou v konečném programu, proto zůstávají announced a účast není potvrzena. Event_status unknown, dokud nebude dohledán report/fotografie potvrzující konání."
   ]
 }
