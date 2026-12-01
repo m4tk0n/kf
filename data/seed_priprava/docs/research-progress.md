@@ -10,6 +10,19 @@
 - **Ukládání:** aktivní JSON pouze v `jsons/`; datové JSON → `_index.json` → kontrola → `_status.json` jako poslední soubor ukládací jednotky.
 - **Produkční import:** zakázán. Produkční data se nemění.
 
+## Bon Pari – první přesně datované pražské koncerty (1. 12. 2026)
+
+- Dohledán program Junior klubu Na Chmelnici z roku 1984 v soupisu akcí bakalářské práce. Uvádí Bon Pari 23. 3. 1984 v 19:30 a dne 8. 4. 1984 program Garáž + Bon Pari + A 64 ve dvou uvedeních, v 15:00 a 19:00.
+- Nezávislý archiv A 64 potvrzuje, že 8. 4. 1984 šlo o první koncert A 64 v klubu Na Chmelnici společně s Bon Pari a Garáží; text hodnotí vystoupení jako úspěšné. Účasti všech tří kapel jsou proto u tohoto eventu confirmed. U 23. 3. zůstává účast pouze announced, protože je doložen program, nikoli odehrání.
+- Dobový INFOCH 7/1987 v katalogu nahrávek uvádí Bon Pari – „Live / Nic moc“, nahrávka 23. 10. 1984, místo Gong. Založen kandidátní event; úplný program ani přesný rozsah veřejné akce zatím nejsou známy.
+- Založeny historické venues Junior klub Na Chmelnici (Koněvova 219, Praha 3; působení na adrese 12/1980–12/1995) a Obvodní kulturní dům Gong (Sokolovská 969/191, Praha 9). U obou jsou odděleny historické zdroje od současné adresní evidence.
+- Založeny profily A 64 (punk rock, Praha, 1983–1984) a Garáž. U Garáže je zatím pouze doložen název účinkující kapely; původ a žánr zůstávají neklasifikované.
+- Nové eventy: `event-bon-pari-junior-klub-1984-03-23`, `event-bon-pari-junior-klub-1984-04-08`, `event-bon-pari-gong-1984-10-23`. Nové profily: `band-a-64-cz`, `band-garaz-cz`. Nová místa: `venue-junior-klub-na-chmelnici-praha`, `venue-obvodni-kulturni-dum-gong-praha`.
+- Aktualizovány `band_bo-pari_cz.json`, `source_bo.json` a `_index.json`; přidány příslušné band/event/venue/source JSON soubory. Kontrola ověřila jedinečnost nových klíčů, indexové cesty, všechny zdrojové odkazy, všechny vazby event–band a event–venue. Produkční import neproveden.
+- Další krok: dohledat přesný termín a místo finále Beat Salonu 1983; prověřit další koncerty Bon Pari na Chmelnici a v Gongu v letech 1983–1986; identifikovat záznamy Live 1985/1986 a Bohuslavice 2001; poté event ve Volyni 27. 6. 2020.
+
+---
+
 ### První vyhledávací zdroje
 
 - Bon Pari: https://www.projektpunk.cz/online/Bon-Pari ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2628-bon-pari/ ; https://www.punk.cz/index.asp?menu=602&record=5544
