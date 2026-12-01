@@ -34,7 +34,8 @@
       "event-hubert-machane-tri-sestry-vratislavice-1990-winter",
       "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
       "event-hubert-machane-prusovy-kavarenske-vanoce-2003",
-      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
+      "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
+      "event-punkeden-zofin-1989-10-06"
     ],
     "sources": [
       {
@@ -71,6 +72,34 @@
       {
         "source_key": "source-barvy-leta-2005-radio-prague",
         "role": "contemporary_event_report",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nasrot-history",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-melodie-1990",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-ireport",
+        "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-punkeden-nm-study",
+        "role": "historical_festival_lineup",
         "supports": [
           "event_ids"
         ]
