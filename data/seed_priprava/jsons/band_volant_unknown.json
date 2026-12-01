@@ -38,7 +38,8 @@
       "event-houba-totalni-nasazeni-volant-zlin-2005-05-06",
       "event-houba-volant-totalni-nasazeni-spinaci-usti-corso-2005-10-22",
       "event-houba-nemistne-navrhy-volant-vnitrni-faktor-kladno-2005-11-25",
-      "event-houba-mardi-volant-nvu-vpr-pardubice-2006-04-15"
+      "event-houba-mardi-volant-nvu-vpr-pardubice-2006-04-15",
+      "event-houba-vision-days-volant-kuncina-kd-2007-11-24"
     ],
     "sources": [
       {
@@ -46,6 +47,13 @@
         "role": "contemporary_event_listing",
         "supports": [
           "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-kuncina-2007",
+        "role": "contemporary_band_review",
+        "supports": [
           "event_ids"
         ]
       }
