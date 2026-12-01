@@ -1,0 +1,93 @@
+[
+  {
+    "type": "event",
+    "key": "event-prawda-houba-trebic-kd-borovina-2002-09-27",
+    "name": "Houba + Prawda + JT + Lef – KD Borovina",
+    "name_normalized": "houba prawda jt lef kd borovina",
+    "event_type": "concert",
+    "date_from": "2002-09-27",
+    "date_to": "2002-09-27",
+    "year": 2002,
+    "time_start": null,
+    "time_end": null,
+    "city": "Třebíč",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v KD Borovina v Třebíči. Archiv Houby uvádí Prawdu mezi účinkujícími a čas vystoupení Houby přibližně 0:30.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-jt-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-prawda-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-lef-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "band_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-prawda-trebic-2002",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Archiv odehraných koncertů Houby uvádí 27. 9. 2002, Třebíč, KD Borovina a v poli dalších účinkujících JT, Prawda, Lef. Zkratky JT a Lef ponechány přesně podle zdroje; jejich identita není ověřena."
+  }
+]
