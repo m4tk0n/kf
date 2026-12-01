@@ -2005,9 +2005,18 @@
     "discography": [],
     "event_ids": [
       "event-prawda-cecek-39-birthday-havlickuv-brod-2018-06-02",
-      "event-prawda-ska-punk-night-vrchlabi-2022-09-02"
+      "event-prawda-ska-punk-night-vrchlabi-2022-09-02",
+      "event-a-bude-hur-do-rady-klub-007-praha-2022-11-25"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "source_key": "source-do-rady-a-bude-hur-2022-goout",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
@@ -3829,9 +3838,18 @@
     "event_ids": [
       "event-prawda-fest-pod-parou-trutnov-2022-07-28",
       "event-prawda-ska-punk-night-vrchlabi-2022-09-02",
-      "event-prawda-fogo-fest-lesnice-2026-05-16"
+      "event-prawda-fogo-fest-lesnice-2026-05-16",
+      "event-driak-do-rady-legalizace-ponikla-2024-07-13"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "source_key": "source-do-rady-2024-legalizace-bandzone",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
