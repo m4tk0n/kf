@@ -364,10 +364,23 @@
           "2CD_format",
           "tracklist"
         ]
+      },
+      {
+        "source_key": "source-hnf-punk-schrott-archive",
+        "role": "event_history",
+        "supports": [
+          "1986-10-04_event",
+          "end_of_valka_program"
+        ]
       }
     ],
     "notes": "Původní sestava působila v letech 1985–1988. V roce 2021 se Petr a Pavel Štěpánovi vrátili ke studiovému nahrávání HNF s baskytaristou Mirkem „Paldou“ Palečkem místo původního Leoše Kosteleckého. Veřejný koncertní návrat je doložen na Punk Picnic 15 v roce 2022. Diskografie zahrnuje původní dema, posmrtná vydání, kompilace, reedice i comebackové nahrávky; u každé položky je uveden konkrétní rok a nosič.",
     "confidence": "high",
-    "status": "pending"
+    "status": "pending",
+    "event_ids": [
+      "event-hnf-premiere-zborna-1985-11-02-jihlava",
+      "event-punk-picnic-15-vysni-lhoty-2022-08-06",
+      "event-hnf-10-let-punku-1986-10-04"
+    ]
   }
 ]

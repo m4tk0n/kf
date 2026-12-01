@@ -1,0 +1,46 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-hnf-10-let-punku-1986-10-04",
+    "name": "10 let punku",
+    "type": "concert",
+    "date_from": "1986-10-04",
+    "date_to": "1986-10-04",
+    "country": "CZ",
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "verification": "confirmed",
+        "role": "performer"
+      }
+    ],
+    "event_status": "completed_confirmed_by_historical_band_document",
+    "status": "pending",
+    "lineup_note": "HNF jsou potvrzeni jako účinkující. Další kapely nejsou v dostupném historickém záznamu bezpečně identifikovány.",
+    "sources": [
+      {
+        "source_key": "source-hnf-punk-schrott-archive",
+        "role": "historical_band_document",
+        "supports": [
+          "date_from",
+          "event_name",
+          "HNF_performance",
+          "last_performance_of_valka_program"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ct-bigbit",
+        "role": "historical_band_archive",
+        "supports": [
+          "event_name",
+          "event_year",
+          "video_documentation",
+          "HNF_performance"
+        ]
+      }
+    ],
+    "verification_level": "historical_band_document_and_independent_archive",
+    "checked_at": "2026-12-01",
+    "notes": "HNF zde 4. 10. 1986 naposledy uvedli program Válka. Dochovaly se dva patnáctiminutové filmy. Město a fyzické místo konání nejsou v ověřených zdrojích výslovně uvedeny, proto zůstávají prázdné."
+  }
+]
