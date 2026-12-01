@@ -235,6 +235,18 @@
     "band-kreator-de": {
       "type": "band",
       "file": "band_kreator_de.json"
+    },
+    "band-vibrators-gb": {
+      "type": "band",
+      "file": "band_vibrators_gb.json"
+    },
+    "band-angelic-upstarts-gb": {
+      "type": "band",
+      "file": "band_angelic-upstarts_gb.json"
+    },
+    "band-gbh-gb": {
+      "type": "band",
+      "file": "band_gbh_gb.json"
     }
   },
   "events": {
@@ -549,6 +561,22 @@
     "event-kreator-krucipusk-hradec-kralove-1993-08-16": {
       "type": "event",
       "file": "event_1993_kr.json"
+    },
+    "event-hubert-machane-summer-jam-2001-rc-golet": {
+      "type": "event",
+      "file": "event_unknown_su.json"
+    },
+    "event-hubert-machane-antifest-svojsice-2002-08-02": {
+      "type": "event",
+      "file": "event_2002_an.json"
+    },
+    "event-hubert-machane-prusovy-kavarenske-vanoce-2003": {
+      "type": "event",
+      "file": "event_unknown_pr.json"
+    },
+    "event-antifest-svojsice-2004-08-06-07": {
+      "type": "event",
+      "file": "event_2004_an.json"
     }
   },
   "venues": {
@@ -631,6 +659,18 @@
     "venue-klub-ladvi-praha": {
       "type": "venue",
       "file": "venue_kl.json"
+    },
+    "venue-antifest-svojsice": {
+      "type": "venue",
+      "file": "venue_an.json"
+    },
+    "venue-rc-golet-liberec": {
+      "type": "venue",
+      "file": "venue_rc.json"
+    },
+    "venue-palac-akropolis-praha": {
+      "type": "venue",
+      "file": "venue_pa.json"
     }
   },
   "tours": {
@@ -999,6 +1039,22 @@
     "source-kreator-munzinger-profile": {
       "type": "source",
       "file": "source_me.json"
+    },
+    "source-antifest-2002-plexis": {
+      "type": "source",
+      "file": "source_an.json"
+    },
+    "source-antifest-2004-leniwiec": {
+      "type": "source",
+      "file": "source_le.json"
+    },
+    "source-antifest-2004-musicphoto": {
+      "type": "source",
+      "file": "source_mu.json"
+    },
+    "source-hubert-machane-summerjam2001": {
+      "type": "source",
+      "file": "source_di.json"
     }
   }
 }
