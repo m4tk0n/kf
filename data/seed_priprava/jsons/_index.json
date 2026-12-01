@@ -38,7 +38,7 @@
     },
     "band-triry-chlostni-pepicek-cz": {
       "type": "band",
-      "file": "band_triry-chlostni-pepicek_cz.json"
+      "file": "band_triryrychlostni-pepicek_cz.json"
     },
     "band-radegast-cz": {
       "type": "band",
@@ -151,6 +151,14 @@
     "band-stredne-rychle-sipy-cz": {
       "type": "band",
       "file": "band_stredne-rychle-sipy_cz.json"
+    },
+    "band-slepe-strevo-cz": {
+      "type": "band",
+      "file": "band_slepe-strevo_cz.json"
+    },
+    "band-kmochova-paralyza-cz": {
+      "type": "band",
+      "file": "band_kmochova-paralyza_cz.json"
     }
   },
   "events": {
@@ -273,6 +281,42 @@
     "event-radegast-brno-1987": {
       "type": "event",
       "file": "event_1987_ko.json"
+    },
+    "event-triryrychlostni-pepicek-havirov-1982-08": {
+      "type": "event",
+      "file": "event_1982_tr.json"
+    },
+    "event-triryrychlostni-pepicek-valna-hromada-1982": {
+      "type": "event",
+      "file": "event_1982_tr.json"
+    },
+    "event-triryrychlostni-pepicek-praha-1983-a": {
+      "type": "event",
+      "file": "event_1983_tr.json"
+    },
+    "event-triryrychlostni-pepicek-praha-1983-b": {
+      "type": "event",
+      "file": "event_1983_tr.json"
+    },
+    "event-slepe-strevo-beatova-liga-valmez-1983": {
+      "type": "event",
+      "file": "event_1983_sl.json"
+    },
+    "event-slepe-strevo-dolni-becva-1984": {
+      "type": "event",
+      "file": "event_1984_sl.json"
+    },
+    "event-kmochova-paralyza-verovany-1989": {
+      "type": "event",
+      "file": "event_1989_km.json"
+    },
+    "event-kmochova-paralyza-tovacov-1989-04": {
+      "type": "event",
+      "file": "event_1989_km.json"
+    },
+    "event-kmochova-paralyza-mosty-unknown": {
+      "type": "event",
+      "file": "event_unknown_km.json"
     }
   },
   "venues": {
@@ -538,6 +582,34 @@
     "source-stredne-rychle-sipy-razie86": {
       "type": "source",
       "file": "source_st.json"
+    },
+    "source-triryrychlostni-pepicek-ct-profile": {
+      "type": "source",
+      "file": "source_tr.json"
+    },
+    "source-slepe-strevo-ct-profile": {
+      "type": "source",
+      "file": "source_sl.json"
+    },
+    "source-slepe-strevo-pamet-naroda": {
+      "type": "source",
+      "file": "source_sl.json"
+    },
+    "source-slepe-strevo-czechmusic": {
+      "type": "source",
+      "file": "source_sl.json"
+    },
+    "source-slepe-strevo-vsezvest": {
+      "type": "source",
+      "file": "source_sl.json"
+    },
+    "source-kmochova-paralyza-3odboj": {
+      "type": "source",
+      "file": "source_km.json"
+    },
+    "source-kmochova-paralyza-projektpunk-tovacov": {
+      "type": "source",
+      "file": "source_km.json"
     }
   }
 }
