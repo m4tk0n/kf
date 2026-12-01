@@ -1,0 +1,56 @@
+[
+  {
+    "type": "band",
+    "key": "band-the-pauki-ru",
+    "name": "The Pauki",
+    "name_normalized": "the pauki",
+    "country": "Russia",
+    "country_code": "RU",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená v programu Antifestu 2004 ve Svojšicích (RU); další biografické údaje nejsou v použitých pramenech ověřeny.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-antifest-svojsice-2004-08-06-07"
+    ],
+    "sources": [
+      {
+        "source_key": "source-antifest-2004-leniwiec",
+        "role": "festival_program",
+        "supports": [
+          "name",
+          "country",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-antifest-2004-musicphoto",
+        "role": "festival_photo_archive",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Fotogalerie řadí kapelu na sobotu 7. 8. 2004."
+  }
+]
