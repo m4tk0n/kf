@@ -276,3 +276,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno 11 míst s ověřenými adresami z jednotlivých karet Darkzin; Lucerna Music Bar již existoval. Všechny akce mají event_status unknown a účast announced.
 - Profil Horkýže Slíže doplněn o vznik 1992, původ Nitra a žánr punk-rock.
 - Otevřeno pokračování přes festivalové koncerty Horkýže Slíže 25.4.–19.9.2026. Žádný produkční import.
+
+
+## Horkýže Slíže – festivalová větev 2026 (1. 12. 2026)
+
+- Přidány čtyři majálesové akce 25.4., 1.5., 8.5. a 16.5.2026. U všech je uloženo 18 účinkujících podle oficiálního seznamu Majálesů a detailů Darkzin. Hradec Králové nemá doložené konkrétní místo; venue zůstává null. Praha = Letiště Letňany, Brno = BVV, Ostrava = Dolní oblast Vítkovice.
+- Brněnský Majáles: BVV potvrzuje Horkýže Slíže ve 23:05 a zveřejňuje harmonogram tří scén.
+- Lážo Plážo Fest 12.–13.6. má 12 účinkujících s časy a rozdělením na dny podle harmonogramu IN ZLIN. Ogar Fest 19.9. má pět účinkujících a časy podle oficiálního programu; Česká televize potvrzuje datum a místo.
+- Šest nových eventů, pět nových venue a 25 nových minimálních profilů performerů; všichni noví účinkující bez samostatného ověření identity/žánru zůstávají unclassified. Všechny event_status unknown a účasti announced. Další průchod Horkýže Slíže má zpracovat zbývající festivaly a rozšířit Rock in sérii. Žádný produkční import.
