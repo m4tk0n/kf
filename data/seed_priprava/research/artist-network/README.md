@@ -1095,3 +1095,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Rozpor v datu: archiv Dilated uvádí 8. 6. 2013, ale dobové oznámení, Festivaly.eu, AtlasČeska a koncertní archiv F.A.King uvádějí 15. 6. 2013. Event proto používá 15. 6. a rozpor je zaznamenán v poznámce. Časy jednotlivých vystoupení nejsou doloženy; všechny účasti zůstávají scheduled.
 - Index, zdroje, event a všechny profily jsou propojeny. Produkční import neproveden.
 - Další krok: pokračovat dalšími ročníky Track Brack / Bořeň Mysteria a dohledat případné koncerty Do řady! na festivalech 2014–2016; poté se vrátit k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve Do řady! zůstává omezena na 2 hrany.
+
+
+### Do řady! – koncerty 2014–2015 (doplněno 1. 12. 2026)
+
+- **4. 10. 2014 – Ponorka, Litvínov, 20:00.** Archiv klubu Ponorka uvádí Do řady!, Zero Zero a Legalizaci. Založen event event-do-rady-ponorka-litvinov-2014-10-04 a venue venue-ponorka-litvinov.
+- **10. 4. 2015 – RockPUBlica, Slaný.** Archiv proběhlých koncertů Legalizace uvádí akci s Do řady!, Legalizací, Propan-Butan a dalšími; v seznamu účinkujících jsou Do řady!, Propan-Butan a Bezstarost. Založen event event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10 a venue venue-rockpubblica-slany. Protože Legalizace je uvedena v názvu, ale chybí ve výslovném seznamu účinkujících, její attendance_status zůstává scheduled; úplnost programu není potvrzena.
+- **31. 10. 2015 – Klub Hvjezda, Teplice.** Dobový článek Žít Teplice z 26. 10. oznamuje Do řady! + Zero Zero + překvapení; archiv Legalizace potvrzuje minulou koncertní položku a dva známé účinkující. Založen event event-do-rady-zero-zero-hvjezda-teplice-2015-10-31 a venue venue-hvjezda-teplice. Neidentifikované překvapení není domýšleno ani zapisováno jako kapela.
+- Doplněny minimální profily Propan-Butan a Bezstarost a reciproční event_ids u Do řady!, Zero Zero a Legalizace. Všechny tři akce mají zdroje, venue a vazby v indexu. Produkční import neproveden.
+- Další krok: prohledat koncertní archivy Do řady! a spoluúčinkujících 2016–2020; poté se vrátit k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve zůstává 2 hrany.
