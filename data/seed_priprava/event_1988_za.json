@@ -1,0 +1,84 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-hnf-derniere-zalak-1988-12-11",
+    "name": "HNF – poslední koncert v Žaláku",
+    "type": "concert",
+    "date_from": "1988-12-11",
+    "date_to": "1988-12-11",
+    "time_start": null,
+    "city": "Ostrava",
+    "country": "CZ",
+    "venue_key": "venue-zalak-ostrava",
+    "bands": [
+      {
+        "band_key": "band-hrdinove-nove-fronty",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-masomlejn",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 2
+      },
+      {
+        "band_key": "band-burinky-ii",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 3
+      }
+    ],
+    "event_status": "completed_historical_post_event_report",
+    "status": "pending",
+    "lineup_note": "Magazín Patriot uvádí, že 11. 12. 1988 hráli v Žaláku HNF, Masomlejn a Buřinky II. Historie Buřinek II nezávisle potvrzuje, že šlo o jejich první koncert a že vystoupili jako předskokani Masomlejnu a HNF.",
+    "sources": [
+      {
+        "source_key": "source-hnf-patriot-zalak",
+        "role": "historical_event_report",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "complete_lineup",
+          "HNF_last_concert",
+          "Buřinky_II_first_concert"
+        ]
+      },
+      {
+        "source_key": "source-hnf-idnes-last-show",
+        "role": "artist_retrospective_interview",
+        "supports": [
+          "HNF_last_concert",
+          "venue_key",
+          "event_after_Rockova_bilance",
+          "recording_context"
+        ]
+      },
+      {
+        "source_key": "source-hnf-burinky2-official",
+        "role": "performer_band_history",
+        "supports": [
+          "date_month",
+          "venue_key",
+          "Buřinky_II_first_concert",
+          "Masomlejn_and_HNF_lineup"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ct-masomlejn",
+        "role": "performer_band_profile",
+        "supports": [
+          "Masomlejn_identity"
+        ]
+      }
+    ],
+    "verification_level": "post_event_local_history_and_band_history",
+    "checked_at": "2026-12-01",
+    "notes": "Poslední koncert HNF následoval přibližně dva týdny po Rockové bilanci 88. Petr Štěpán v rozhovoru iDNES potvrzuje, že Lucerna nebyla posledním koncertem a že následoval ostravský Žalák; rozhovor uvádí pravděpodobný záznam z 11. 12. 1988. Magazín Patriot uvádí tento den přímo a kompletní sestavu večera. Buřinky II potvrzují svůj první koncert v prosinci 1988, před Masomlejnem a HNF.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
