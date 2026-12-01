@@ -1,0 +1,44 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-rc-golet-liberec",
+    "name": "RC Golet",
+    "name_normalized": "rc golet",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Liberec",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Liberecký rockový klub RC Golet, ve kterém byl v roce 2001 zaznamenán koncert Huberta Macháně vydaný na CD Summer Jam 2001 Live. Přesná adresa není doložena.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "retrospective_live_recording",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-hubert-machane-summerjam2001",
+        "role": "retrospective_live_recording",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Zdroj potvrzuje název klubu a město; přesná adresa nebyla ověřena."
+  }
+]
