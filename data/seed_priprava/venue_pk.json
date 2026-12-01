@@ -1,0 +1,37 @@
+[
+  {
+    "record_type": "venue",
+    "key": "venue-palac-kultury-maly-sal-praha",
+    "name": "Palác kultury – Malý sál",
+    "city": "Praha",
+    "country": "CZ",
+    "address": "5. května 1640/65, Praha 4",
+    "sources": [
+      {
+        "source_key": "source-hnf-praguecc-palace-address",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "address"
+        ]
+      },
+      {
+        "source_key": "source-hnf-ustrcr-rockfest-88",
+        "role": "event_venue",
+        "supports": [
+          "Malý sál",
+          "Rockfest_88_location"
+        ]
+      }
+    ],
+    "verification_level": "historical_event_reference_and_official_address",
+    "checked_at": "2026-12-01",
+    "notes": "Konkrétní sál uvedený v programu scény Tvrdé jádro dne 1. 4. 1988. Adresa areálu je ověřena u právního nástupce Paláce kultury; historické označení prostoru je převzato z dobového plakátu.",
+    "status": "pending",
+    "phone": null,
+    "web_url": null,
+    "email": null
+  }
+]
