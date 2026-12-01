@@ -725,3 +725,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Darkzin uvádí starší adresu Pisárecká 270/9; tato varianta nebyla použita, protože oficiální aktuální kontakt klubu uvádí 525/7a.
 - Bez nezávislého reportu zůstává `event_status` unknown a obě účasti announced.
 - Zdroje: https://bandzone.cz/koncert/562181-2026-07-30-totaci-melodka ; https://collaborate.darkzin.cz/archiv-probehlych-akci/totalni-nasazeni-vision-days-brno-2026/ ; https://melodka.cz/kontakt/ ; https://www.melodka.cz/aktualita/16-11-2025-melodka-zije-zije-zije .
+
+
+## Vision Days 2026 – šest nových akcí (2026-12-01)
+
+- **Běh žatecké 11° – 6. 6., Žatec:** čtyři účinkující Stamp Out System, Falešný Hulič, RattenWut a Vision Days; Bandzone uvádí koncertní blok 16:30–23:00, Vikendo živou hudbu od 17:00. Venue Žatecký pivovar, Žižkovo náměstí 81.
+- **Brněnecfest XXV – 4. 7., Brněnec:** 18 kapel podle Punk Floid/Kdykám/Darkzin a alternativně uvedený Volant. Rozpor harmonogramů: VHS/Inseminační stanice a Houba/Volant mají rozdílné uvedení. Venue Areál hasičského hřiště za teplárnou, Podlesí 9; navigační bod festivalu Mlýn Brněnec nebyl zaměněn za GPS pódia.
+- **Bez Šance Fest XII – 24.–25. 7., Police nad Metují:** 18 kapel včetně časů; poslední set začíná 00:10 dne 26. 7. Venue Hospůdka U Pavla, Žděřina 390.
+- **Valník No. 27 – 21.–22. 8., Slaný:** oficiální program 28 kapel; poslední set pokračuje do 23. 8. Venue Letní kino Slaný, Politických vězňů 1493/9.
+- **Upside Down!cz Fest no.2 – 17. 10., Litomyšl:** 10 kapel; městský kalendář uvádí 9 a neuvádí Upside Down!cz, ticketing jej zahrnuje. Venue Music Club Kotelna, Kpt. Jaroše 1129.
+- **Krásný Volant fest 2026 – 14. 11., Pardubice:** osm kapel; bez individuálních časů. Venue ABC Klub, Štolbova 2665.
+- Všech šest eventů zůstává `event_status: unknown`; účasti `announced`, dokud nebude dohledán post-event důkaz. Nové kapely bez ověřené identity a žánru jsou `unclassified`.
