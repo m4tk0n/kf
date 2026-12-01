@@ -29,9 +29,18 @@
     "discography": [],
     "event_ids": [
       "event-houba-taras-bullba-marianske-lazne-rc-morrison-2003-05-24",
-      "event-houba-vhs-vysoke-napeti-tass-nova-paka-2006-04-08"
+      "event-houba-vhs-vysoke-napeti-tass-nova-paka-2006-04-08",
+      "event-rozpor-mejdan-poulicni-zvere-ostrava-2026-02-14"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "source_key": "source-rozpor-event-2026-02-14",
+        "role": "event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
