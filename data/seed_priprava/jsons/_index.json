@@ -1871,6 +1871,14 @@
     "band-jet8-cz": {
       "type": "band",
       "file": "band_jet8_cz.json"
+    },
+    "band-hot-pants-cz": {
+      "type": "band",
+      "file": "band_2026_ho_support.json"
+    },
+    "band-dcradio-cz": {
+      "type": "band",
+      "file": "band_2026_ho_support.json"
     }
   },
   "events": {
@@ -4781,6 +4789,10 @@
     "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20": {
       "type": "event",
       "file": "event_2027_ho.json"
+    },
+    "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05": {
+      "type": "event",
+      "file": "event_2026_ho.json"
     }
   },
   "venues": {
@@ -5039,6 +5051,10 @@
     "venue-roxor-havlickuv-brod": {
       "type": "venue",
       "file": "venue_roxor_hb.json"
+    },
+    "venue-biograffs-decin": {
+      "type": "venue",
+      "file": "venue_houba_2026.json"
     }
   },
   "tours": {
@@ -6617,6 +6633,18 @@
       "file": "source_do.json"
     },
     "source-houba-strakonice-2027-official-event": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-biograffs-dec-2026-official": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-biograffs-decin-bandzone-2026": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-biograffs-dec-2026-vikendo": {
       "type": "source",
       "file": "source_do.json"
     }
