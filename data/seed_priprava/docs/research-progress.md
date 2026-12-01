@@ -1,22 +1,26 @@
 # K&F – živý stav a deník rekurzivního výzkumu
 
-## Aktuální checkpoint – obnova katalogu a dokumentace (1. 12. 2026)
+## Aktuální checkpoint – nový začátek od původního kořene Vision Days (1. 12. 2026)
 
-- **Ověřený stav repozitáře:** v `data/seed_priprava/jsons/` je pouze `README.md`. Aktivní katalogové soubory, `_index.json` ani `_status.json` v repozitáři nyní nejsou.
-- **Aktuální počty:** nelze je určit. Všechny počty uvedené v níže uvedených starších zápisech jsou historické snapshoty, nikoli současný stav katalogu.
-- **Příklady:** soubory `.json.example` v `example/` jsou pouze vzory a nejsou aktivními záznamy.
-- **Aktivní výzkumná větev:** zatím neurčena. Historické checkpointy si odporují (Soukromey pozemek, AQVA SILENTIA, HNF a další větve) a bez aktivního indexu nelze bezpečně určit, která z nich byla poslední rozpracovaná. Před obnovením výzkumu je nutné porovnat chronologii tohoto deníku a `research/artist-network/README.md`; nesmí se hádat ani opakovat dokončená práce.
-- **Platná hloubka:** až **10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely**. Starší limity 2, 3 a 5 hran v historických zápisech jsou překonané.
+- **Výchozí kořen:** Vision Days (`band-vision-days-cz`), původní vstupní bod výzkumu K&F.
+- **Rozsah prvního průchodu:** koncertní historie Vision Days za roky 2020–2026; poté rekurze přes kompletní line-upy, místa, pořadatele, festivaly a další české/slovenské prioritní kapely až do 10 doložených hran od každého kořene.
+- **Žádná poslední větev se nehledá ani nepovažuje za aktivní.** Starší kapitoly tohoto deníku a artist-network jsou pouze historické poznámky. Nejsou zadáním k pokračování a nesmějí určovat pořadí nového výzkumu.
+- **První vyhledávací průchod:** oficiální web Vision Days, archiv Darkzin a setlist.fm. Darkzin poskytuje chronologický archiv koncertů 2020–2026; oficiální historie shrnuje ročníkovou aktivitu a turné; setlist.fm má jen omezený počet setlistových záznamů.
+- **První uložená jednotka:** profil Vision Days a dva zdroje v `jsons/`; vazby zdrojů a `_index.json` byly ověřeny. Hloubka koncertní sítě je zatím 0, protože dosud nebyl založen a ověřen žádný event.
+- **Právě prohledávám:** první úplný průchod archivem Darkzin od nejstaršího kandidátního data v roce 2020. Každý záznam se ověřuje samostatně; zrušené akce se nesmějí zaměnit za odehrané.
+- **Platná hloubka:** až **10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely**.
 - **Ukládání:** aktivní JSON patří výhradně do `jsons/`. Pořadí ukládání je datové JSON → `_index.json` → kontrola konzistence → `_status.json` jako poslední soubor. Při chybě kontroly se `_status.json` nemění.
-- **Deník:** tento soubor se aktualizuje průběžně; není náhradou katalogu ani `_status.json`.
 - **Produkční import:** zakázán. Produkční data se nemění.
 
-### Nejbližší nutný krok
+### První vyhledávací dotazy a zdroje
 
-Nejprve rekonstruovat poslední nedokončenou výzkumnou větev porovnáním historických záznamů, potom obnovit pouze doložené entity a vazby do `jsons/`, bez duplicit. Teprve po vytvoření a kontrole katalogu se zapíše nový `_index.json` a jako poslední `_status.json`.
+- Dotaz: `Vision Days koncerty archiv 2020 2021 2022 2023 2024 2025 2026`.
+- Archiv kapely na Darkzin: https://www.darkzin.cz/shlednute-kapely/vision-days/
+- Oficiální historie: https://www.visiondays.cz/historie_kapely
+- Setlistový archiv: https://www.setlist.fm/setlists/vision-days-43f7abcf.html
+- První kandidátní období 2020 obsahuje i zrušené akce; ty se budou ověřovat jako samostatné záznamy se správným stavem. Další krok je rozpracovat nejstarší kandidátní datum 17. 4. 2020 a postupovat chronologicky.
 
 ---
-
 ## Historické checkpointy a průběh výzkumu
 
 Následující záznamy zachovávají výsledky dřívějších průchodů. Jejich tehdejší počty, hloubky a cesty souborů nejsou automaticky aktuální. Hloubky 2/3/5 jsou historické; nyní platí limit 10 hran od každé samostatné prioritní kapely.
