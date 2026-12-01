@@ -579,6 +579,14 @@
     "band-zvlasny-skola-unknown": {
       "type": "band",
       "file": "band_zvlasny-skola_unknown.json"
+    },
+    "band-ex-tip-sk": {
+      "type": "band",
+      "file": "band_ex-tip_sk.json"
+    },
+    "band-the-frustrators-cz": {
+      "type": "band",
+      "file": "band_the-frustrators_cz.json"
     }
   },
   "events": {
@@ -1011,6 +1019,10 @@
     "venue-koupaliste-dzban-praha": {
       "type": "venue",
       "file": "venue_dzban.json"
+    },
+    "venue-15-minut-music-club-olomouc": {
+      "type": "venue",
+      "file": "venue_15.json"
     }
   },
   "tours": {
@@ -1431,6 +1443,26 @@
     "source-dzban-address-dinolive": {
       "type": "source",
       "file": "source_bl.json"
+    },
+    "source-hubert-machane-2010-punkcz": {
+      "type": "source",
+      "file": "source_15.json"
+    },
+    "source-hubert-machane-2010-report-svornost": {
+      "type": "source",
+      "file": "source_15.json"
+    },
+    "source-ex-tip-punkcz-profile": {
+      "type": "source",
+      "file": "source_15.json"
+    },
+    "source-15-minut-history-soundczech": {
+      "type": "source",
+      "file": "source_15.json"
+    },
+    "source-frustrators-bandzone": {
+      "type": "source",
+      "file": "source_15.json"
     }
   }
 }
