@@ -166,3 +166,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Opraven zjevný překlep data u sobotního programu (na stránce pořadatele je uvedeno 12.6., správně 13.6.).
 - Přidáno venue se souřadnicemi z oficiálního webu a 14 nových kapelních profilů; dvě prioritní punkové kapely dostaly vlastní úlohy dalšího výzkumu.
 - Produkční import neproveden.
+
+
+## Další uzel – Punk Fest Hnačov 2026 (1. 12. 2026)
+
+- Přidán event 26. 6. 2026, skutečné konání i pět vystoupení potvrzuje fotografický report.
+- Časové rozpisy Bandzone a SMS Ticket/Darkzin jsou v rozporu; bez ověření konkrétních časů zůstávají time_play null.
+- Jako venue zapsána konkrétní Pergola U dvou přátel v areálu ATC Hnačov, odděleně od celého kempu.
+- Přidán prioritní profil Znouzectnost a otevřena úloha další koncertní historie.
+- Produkční import neproveden.
