@@ -1,4 +1,7 @@
-# K&F – živý stav a deník rekurzivního výzkumu
+# K&F – archivní deník rekurzivního výzkumu
+
+> **ARCHIV – NEPOUŽÍVAT JAKO ZDROJ AKTUÁLNÍHO STAVU.** Autoritativní checkpoint je nyní `data/seed_priprava/jsons/source/_research-progress.json`. Tento soubor zůstává pouze historickým archivem; nepokračuj podle jeho starých sekcí „aktuální checkpoint“, „právě prohledávám“ ani starších dalších kroků.
+
 
 > **Aktuální katalogové pomocné soubory:** společný `_index.json` (stabilní textové klíče a cesty), typové indexy `_index_band.json`, `_index_event_YYYY.json`, `_index_venue.json` (číselná ID), `_counters.json` (číselné řady), `_status.json` (aktivní výzkumný stav) a samostatné zdrojové soubory `source_*.json`. Všechny jsou uloženy v `data/seed_priprava/jsons/`.
 

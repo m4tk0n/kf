@@ -1,5 +1,7 @@
 # Artist Network – historický přehled propojené koncertní sítě
 
+> **Stav výzkumu:** Tento soubor je pouze podpůrný archiv historických rešerší. Autoritativní aktuální stav a další krok jsou výhradně v `../../jsons/source/_research-progress.json`. Starší stavové hlavičky níže mohou být historické; při rozporu vždy platí JSON checkpoint.
+
 > **Aktuální indexovací pravidla:** katalog používá společný `_index.json` (textové klíče a cesty), typové indexy `_index_band.json`, `_index_event_YYYY.json`, `_index_venue.json` (číselná ID), čítače `_counters.json` a stavový soubor `_status.json`. Zdroje jsou samostatné soubory `source_*.json` evidované v mapě `sources` společného indexu. Nové číslované profily patří do `band/`, `event/` a `venue/`; starší kořenové soubory se nemažou ani automaticky nepřesouvají.
 
 > **Aktuální výzkumná větev (1. 12. 2026):** Hrdinové nové fronty (HNF) – tříhranná cesta přes Rockfest 87, F.P.B. a Punkový parník 1985. Výsledky jsou zatím výzkumnými poznámkami; před dalším katalogovým zápisem je nutné použít aktuální číselné ID a příslušné typové indexy.
