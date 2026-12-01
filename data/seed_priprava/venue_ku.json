@@ -53,5 +53,62 @@
     ],
     "verification_level": "event_listing_only",
     "notes": "Identita a adresa jsou doloženy kulturními/eventovými přehledy, nikoli oficiálním profilem provozovatele."
+  },
+  {
+    "type": "venue",
+    "key": "venue-kulturni-areal-kamenite",
+    "name": "Kulturní areál Kamenité",
+    "name_normalized": "kulturniarealkamenite",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Vyšní Lhoty",
+    "address": "Vyšní Lhoty 159",
+    "postal_code": null,
+    "latitude": 49.645172,
+    "longitude": 18.4813359,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní areál ve Vyšních Lhotách; doložen jako místo konání Punk Picnic 15 dne 6. 8. 2022.",
+    "operator": null,
+    "venue_type": "open_air_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.91,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punk-picnic-15-darkzin-venue-archive",
+        "role": "venue_archive",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "latitude",
+          "longitude",
+          "event_history"
+        ]
+      },
+      {
+        "key": "source-punk-picnic-15-punkgen-report",
+        "role": "event_report",
+        "supports": [
+          "city",
+          "event_history"
+        ]
+      }
+    ],
+    "verification_level": "venue_archive",
+    "notes": "Adresa a GPS pocházejí z Darkzin; před případným importem je ověřit proti oficiálnímu zdroji obce nebo provozovatele."
   }
 ]
