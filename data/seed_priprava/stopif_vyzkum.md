@@ -320,3 +320,28 @@ Ověření identity:
 - https://bandzone.cz/_123188
 - https://bandzone.cz/koncert/558692-ruzomberok-nove-korzo-katalizator-punkreas-zlocin-a-dalsi
 
+
+
+## Devátá úroveň – vyřešení koncertu 14. 2. 2026
+
+Nový profil:
+- Stres tanec – band ID 00139, České Budějovice, emo-hardcore.
+- Bandzone profil kapely uvádí České Budějovice a žánr emo-hardcore; v novince z roku 2025 kapela oznamuje split s Retroprotestem.
+
+Nová akce:
+- 14. 2. 2026 – Ilegality + Brmbolce + Stres tanec + Cliftons, Včelín music bar, Martin – event ID 00030.
+- Oficiální archiv Včelína zapisuje třetí kapelu jako „Strestanec“. Nezávislý kalendář Capeet uvádí pro stejnou akci „Stres Tanec (CZ)“. To odpovídá českobudějovické kapele Stres tanec z Bandzone.
+- Pořadí účinkujících: Ilegality 00115, Brmbolce 00110, Stres tanec 00139, Cliftons 00132. Místo venue ID 00006.
+- Cena ani časy vystoupení nejsou doložené, proto zůstávají neuvedené.
+
+### Zdroje deváté úrovně
+- https://vcelinmusicbar.sk/odohrane
+- https://capeet.com/gigs_list_SK_2026.html
+- https://bandzone.cz/_117082?at=info
+- https://bandzone.cz/_117082?at=dashboard&vc=2
+
+Poznámka k podobnému názvu: záznam „Stresotanec“ z 28. 9. 2024 zatím automaticky neslučuji s profilem Stres tanec. U starší akce je třeba ověřit, zda jde o stejnou českou kapelu; samotná podobnost názvu nestačí.
+
+### Aktuální nevyřešené koncerty
+- 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce: identita „Samota“ není ověřena. Nalezený Bandzone profil Samota z Prahy hraje alternative rock a není potvrzeno, že jde o účinkující z Včelína.
+- 4. 11. 2023 – Stopif + Samotá + Kapitán: identita Samotá a Kapitán není bezpečně ověřena. Profil Kapitán ze Zlína je alternative-grunge, ale není potvrzeno, že jde o účinkujícího z této punkové akce.
