@@ -151,5 +151,797 @@
     "reliability": "medium",
     "links": [],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2025-10-25",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/klobucke-punkovani-2025-vol-2-/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Klobucké Punkování 2025 (vol. 2) – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2025-10-25; Kulturní dům Klobučan, Valašské Klobouky; line-up: Volant, Zputnik, RozpoR, Čertůf Punk, Uhol Dopadu; začátek 20:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-klobucke-punkovani-valasske-klobouky-2025-10-25",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2025-10-25; Kulturní dům Klobučan, Valašské Klobouky; line-up: Volant, Zputnik, RozpoR, Čertůf Punk, Uhol Dopadu; začátek 20:00."
+      },
+      {
+        "entity_key": "event-rozpor-klobucke-punkovani-valasske-klobouky-2025-10-25",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: Volant, Zputnik, RozpoR, Čertůf Punk, Uhol Dopadu"
+      },
+      {
+        "entity_key": "venue-kulturni-dum-klobucan",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Masarykovo náměstí 942, Valašské Klobouky"
+      },
+      {
+        "entity_key": "band-volant-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Volant je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-zputnik-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Zputnik je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-certuf-punk-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Čertůf Punk je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-uhol-dopadu-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Uhol Dopadu je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2025-10-24",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/mecheche-vol-9-2025-/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Mecheche vol. 9 (2025) – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2025-10-24; Bar Bosorka, Banská Bystrica; line-up: RozpoR, Lutra, Sistem Error, Fajrоnt; začátek 19:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-mecheche-banska-bystrica-2025-10-24",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2025-10-24; Bar Bosorka, Banská Bystrica; line-up: RozpoR, Lutra, Sistem Error, Fajrоnt; začátek 19:00."
+      },
+      {
+        "entity_key": "event-rozpor-mecheche-banska-bystrica-2025-10-24",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Lutra, Sistem Error, Fajrоnt"
+      },
+      {
+        "entity_key": "venue-bar-bosorka-banska-bystrica",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Horná 4, Banská Bystrica"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-lutra-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Lutra je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-sistem-error-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Sistem Error je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-fajront-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Fajrоnt je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2025-05-07",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/solidrones-fundraiser-rozpor-adacta-beton-kanal/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Solidrones Fundraiser ROZPOR | ADACTA | BETON | KANÁL – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2025-05-07; PINK WHALE, Bratislava; line-up: RozpoR, Adacta, Beton, Kanál; začátek 18:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-solidrones-pink-whale-bratislava-2025-05-07",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2025-05-07; PINK WHALE, Bratislava; line-up: RozpoR, Adacta, Beton, Kanál; začátek 18:00."
+      },
+      {
+        "entity_key": "event-rozpor-solidrones-pink-whale-bratislava-2025-05-07",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Adacta, Beton, Kanál"
+      },
+      {
+        "entity_key": "venue-pink-whale-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Dvořákovo nábrežie, Bratislava"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-adacta-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Adacta je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-beton-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Beton je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-kanal-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kanál je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2025-03-15",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/trenchtown-gangsters-party-vol-5-2025-/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Trenchtown gangsters párty vol. 5 (2025) – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2025-03-15; Klub Lúč, Trenčín; line-up: Ginnungagap, V.V.Ú., RozpoR, Načo názov, Skampararas; začátek 20:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-trenchtown-gangsters-party-trencin-2025-03-15",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2025-03-15; Klub Lúč, Trenčín; line-up: Ginnungagap, V.V.Ú., RozpoR, Načo názov, Skampararas; začátek 20:00."
+      },
+      {
+        "entity_key": "event-rozpor-trenchtown-gangsters-party-trencin-2025-03-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: Ginnungagap, V.V.Ú., RozpoR, Načo názov, Skampararas"
+      },
+      {
+        "entity_key": "venue-klub-luc-trencin",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Kniežaťa Pribinu 197, Trenčín"
+      },
+      {
+        "entity_key": "band-ginnungagap-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Ginnungagap je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-v-v-u-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "V.V.Ú. je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-naco-nazov-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Načo názov je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-skampararas-pl",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Skampararas je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2025-02-15",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/tattooed-boi-s-punk-hc-party-2025/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Tattooed BOi!s Punk HC Party 2025 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2025-02-15; Hudební klub Ponorka, Litvínov; line-up: RozpoR, Just Wär, Aculeos, The Peacemakers; začátek 18:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-tattooed-bois-litvinov-2025-02-15",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2025-02-15; Hudební klub Ponorka, Litvínov; line-up: RozpoR, Just Wär, Aculeos, The Peacemakers; začátek 18:00."
+      },
+      {
+        "entity_key": "event-rozpor-tattooed-bois-litvinov-2025-02-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Just Wär, Aculeos, The Peacemakers"
+      },
+      {
+        "entity_key": "venue-ponorka-litvinov",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Podkrušnohorská 1720, Litvínov"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-just-war-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Just Wär je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-aculeos-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Aculeos je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-the-peacemakers-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "The Peacemakers je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2025-02-14",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/rozpor-sk-bohuslavice-nad-metuji-2025/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Rozpor (SK) – Bohuslavice nad Metují 2025 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2025-02-14; NOISE Bar, Bohuslavice nad Metují; line-up: Leptospirosy, Aso-Naga, Rozruch, RozpoR; začátek 19:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-noise-bar-bohuslavice-2025-02-14",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2025-02-14; NOISE Bar, Bohuslavice nad Metují; line-up: Leptospirosy, Aso-Naga, Rozruch, RozpoR; začátek 19:00."
+      },
+      {
+        "entity_key": "event-rozpor-noise-bar-bohuslavice-2025-02-14",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: Leptospirosy, Aso-Naga, Rozruch, RozpoR"
+      },
+      {
+        "entity_key": "venue-noise-bar-bohuslavice",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Bohuslavice 201, Bohuslavice nad Metují"
+      },
+      {
+        "entity_key": "band-leptospirosy-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Leptospirosy je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-aso-naga-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Aso-Naga je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-rozruch-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Rozruch je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-09-04",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/hluk-4-2026-/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "HLUK #4 (2026) – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-09-04; Garáže Bratislava, Bratislava; line-up: RozpoR, Munícia, Švablast, Right to Kill; začátek 18:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-hluk-4-garaze-bratislava-2026-09-04",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-09-04; Garáže Bratislava, Bratislava; line-up: RozpoR, Munícia, Švablast, Right to Kill; začátek 18:00."
+      },
+      {
+        "entity_key": "event-rozpor-hluk-4-garaze-bratislava-2026-09-04",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Munícia, Švablast, Right to Kill"
+      },
+      {
+        "entity_key": "venue-garaze-pod-pristavnym-mostom-bratislava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Pod prístavným mostom / Prístavná 9, Bratislava"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-municia-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Munícia je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-svablast-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Švablast je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-right-to-kill-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Right to Kill je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-08-29",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/17-let-azylu-aneb-mejdan-roku-v-azylaku/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "17 let Azylu aneb Mejdan roku v Azyláku – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-08-29; Azyl Pivní Bar, Liberec; line-up: RozpoR, Interpunkce, Léthé, Kibera, ZVLN, Nummer Zwei; začátek 18:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-17-let-azylu-liberec-2026-08-29",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-08-29; Azyl Pivní Bar, Liberec; line-up: RozpoR, Interpunkce, Léthé, Kibera, ZVLN, Nummer Zwei; začátek 18:00."
+      },
+      {
+        "entity_key": "event-rozpor-17-let-azylu-liberec-2026-08-29",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Interpunkce, Léthé, Kibera, ZVLN, Nummer Zwei"
+      },
+      {
+        "entity_key": "venue-azyl-pivni-bar-liberec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Široká 302, Liberec"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-interpunkce-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Interpunkce je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-lethe-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Léthé je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-kibera-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kibera je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-zvln-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "ZVLN je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-nummer-zwei-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Nummer Zwei je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-04-10",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/pivnica-rozpor-na-zvolen-2026/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Pivnica & Rozpor & Nä – Zvolen 2026 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-04-10; BarBar Zvolen, Zvolen; line-up: Pivnica, RozpoR, Nä; začátek 20:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-pivnica-na-zvolen-2026-04-10",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-04-10; BarBar Zvolen, Zvolen; line-up: Pivnica, RozpoR, Nä; začátek 20:00."
+      },
+      {
+        "entity_key": "event-rozpor-pivnica-na-zvolen-2026-04-10",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: Pivnica, RozpoR, Nä"
+      },
+      {
+        "entity_key": "venue-barbar-zvolen",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Námestie SNP 36, Zvolen"
+      },
+      {
+        "entity_key": "band-pivnica-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Pivnica je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-nae-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Nä je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-03-14",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/zputnik-rozpor-praha-2026/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Zputnik & Rozpor – Praha 2026 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-03-14; Kamina boat, Praha; line-up: Zputnik, RozpoR; začátek 19:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-zputnik-rozpor-kamina-praha-2026-03-14",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-03-14; Kamina boat, Praha; line-up: Zputnik, RozpoR; začátek 19:00."
+      },
+      {
+        "entity_key": "event-zputnik-rozpor-kamina-praha-2026-03-14",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: Zputnik, RozpoR"
+      },
+      {
+        "entity_key": "venue-kamina-boat-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Dvořákovo nábřeží, přístaviště č. 16, Praha"
+      },
+      {
+        "entity_key": "band-zputnik-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Zputnik je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-02-14",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/mejdan-poulicni-zvere-2026/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Mejdan Pouliční Zvěře 2026 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-02-14; Rock Hill music club, Ostrava; line-up: RozpoR, F.O.S.GEN., Vysoké Napětí; začátek 18:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-mejdan-poulicni-zvere-ostrava-2026-02-14",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-02-14; Rock Hill music club, Ostrava; line-up: RozpoR, F.O.S.GEN., Vysoké Napětí; začátek 18:00."
+      },
+      {
+        "entity_key": "event-rozpor-mejdan-poulicni-zvere-ostrava-2026-02-14",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, F.O.S.GEN., Vysoké Napětí"
+      },
+      {
+        "entity_key": "venue-rock-hill-ostrava",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: 28. října, Ostrava"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-fosgen-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "F.O.S.GEN. je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-vysoke-napeti-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Vysoké Napětí je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-02-13",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/rozpor-adacta-brno-2026/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Rozpor & Adacta – Brno 2026 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-02-13; Kabinet múz, Brno; line-up: RozpoR, Adacta, Mental Tension, Wargame; začátek 20:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-adacta-kabinet-muz-brno-2026-02-13",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-02-13; Kabinet múz, Brno; line-up: RozpoR, Adacta, Mental Tension, Wargame; začátek 20:00."
+      },
+      {
+        "entity_key": "event-rozpor-adacta-kabinet-muz-brno-2026-02-13",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Adacta, Mental Tension, Wargame"
+      },
+      {
+        "entity_key": "venue-kabinet-muz-brno",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Sukova 49/4, Brno"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-adacta-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Adacta je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-mental-tension-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Mental Tension je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-wargame-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Wargame je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-rozpor-event-2026-12-05",
+    "url": "https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-ultras-lvov-2026/",
+    "url_hash": null,
+    "domain": "buyer-api.darkzin.cz",
+    "title": "(ZRUŠENO) Mikulášsky benefit pre ultras Ľvov 2026 – archiv akce",
+    "source_type": "event_archive_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2026-12-05; Klub Lúč, Trenčín; line-up: RozpoR, Adacta, Crossczech, Munícia, Remdik, Kompromitacja; začátek 19:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-rozpor-mikulas-benefit-klub-luc-trencin-2026-12-05",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "2026-12-05; Klub Lúč, Trenčín; line-up: RozpoR, Adacta, Crossczech, Munícia, Remdik, Kompromitacja; začátek 19:00."
+      },
+      {
+        "entity_key": "event-rozpor-mikulas-benefit-klub-luc-trencin-2026-12-05",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní stránka vypisuje kompletní line-up: RozpoR, Adacta, Crossczech, Munícia, Remdik, Kompromitacja"
+      },
+      {
+        "entity_key": "venue-klub-luc-trencin",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka uvádí venue: Kniežaťa Pribinu 197, Trenčín"
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "RozpoR je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-adacta-sk",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Adacta je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-crossczech-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Crossczech je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-municia-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Munícia je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-remdik-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Remdik je uveden(a) v line-upu akce."
+      },
+      {
+        "entity_key": "band-kompromitacja-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kompromitacja je uveden(a) v line-upu akce."
+      }
+    ],
+    "notes": null
   }
 ]
