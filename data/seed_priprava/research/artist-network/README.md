@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: HNF – Live Brno-Musilka (1988), Lidový dům Musilka, Brno; přesný den není znám. Dalšími jednotkami jsou koncert Zóny A a HNF v Drahovcích (listopad 1987), předchůdné vystoupení Vylízaných palic v Henčově (léto 1985), Čertovo kolo (26. 10. 1987), Rockový kolotoč (11. 4. 1987), Zborná (2. 11. 1985), 10 let punku (4. 10. 1986), Rockfest ’87/’88, Rock Bilance ’88, derniéra v Žaláku a živý návrat Punk Picnic 15 (2022).
+- Poslední uložená jednotka: festival Бджола-88 / Vítr přeměn v Dněpropetrovsku (1988), na němž HNF podle svědectví Pavla Štěpána vystoupili dvakrát; přesné datum, venue a kompletní line-up nejsou známy. Nově jsou také samostatně evidovány koncertní premiéry programů Válka (duben 1986) a Obyčejní hrdinové (březen 1987), obě bez přesného dne a místa. Dříve doplněné jednotky zahrnují Live Brno-Musilka, Drahovce, Henčov, Bratislavu 1987, Zbornou 1985, Rockfesty, Rock Bilanci, Žalák a Punk Picnic 15 (2022).
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: dohledat přesný den Live Brno-Musilka 1988; den a historický sál Drahovic; přesný den a sál Henčova; sál a celý line-up Zborné 1985; místo a program koncertu 10 let punku 1986; další koncertní zastávky HNF 1987 a premiéru Obyčejných hrdinů; ověřit Sidol, Admirál Bob, Partu Brusiče Karhana, Frantu Mast, Masomlejn, Buřinky II a Modré Tanky.
+- Další kroky: dohledat kompletní line-up, datum a venue festivalu Бджола-88; konkrétní koncerty HNF v Pístově a Jíříně; přesný den a místo premiér Války a Obyčejných hrdinů; další zastávky šňůry 1987; přesné datum Live Brno-Musilka; historické místo Drahovic a Henčova; sál a úplný line-up Zborné; místo a program 10 let punku; ověřit Sidol, Admirál Bob, Partu Brusiče Karhana, Frantu Mast, Masomlejn, Buřinky II a Modré Tanky.
 - Žádný produkční import.
 
 
@@ -360,3 +360,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidán historický venue `venue-lidovy-dum-musilka-brno` na adrese Musilova 2, Brno-Husovice. Oficiální KS Omega rozlišuje Lidový dům Musilka na Musilova 2 od sídla organizace na Musilova 2a; seed používá adresu kulturního domu, nikoli kanceláře.
 - Otevřený úkol: dohledat přesný den a případný další line-up nahrávky.
 - Aktuální počty: **274 kapel, 140 akcí, 120 míst, 349 zdrojů**. Všechny entity pending. Produkční import zakázán.
+
+
+## HNF – další historické uzly: Válka, Obyčejní hrdinové a Dněpropetrovsk (2026-12-01)
+
+- **Duben 1986 – koncertní premiéra programu Válka:** ČT Bigbít výslovně uvádí, že HNF poprvé živě představili program Válka v dubnu 1986. Přidán samostatný event `event-hnf-valka-live-premiere-1986-04-unknown`; přesný den, město a venue zůstávají null.
+- **Březen 1987 – premiéra programu Obyčejní hrdinové:** Punk Schrott a ČT Bigbít potvrzují premiéru v březnu 1987. Punk Schrott uvádí přibližně 250 posluchačů v sále s kapacitou 100. Přidán event `event-hnf-obycejni-hrdinove-premiere-1987-03-unknown`; přesný den, město a venue zůstávají null. Event je oddělen od pozdějšího vystoupení na Rockfestu ’87.
+- **1988 – Бджола-88 / Vítr přeměn, Dněpropetrovsk:** Pavel Štěpán v novém svědectví pro Paměť národa uvádí, že HNF na festivalu Vítr přeměn vystoupili dvakrát a získali ocenění za energii. Organizátor Valerij Ljubčenko v retrospektivním článku ZN.ua potvrzuje, že jeho druhý mezinárodní festival Бджола-88 nesl také název Ветер перемен. Přidán event `event-hnf-bdzola-88-dnepropetrovsk-unknown`; přesný den, fyzické venue a line-up zůstávají null.
+- **Henčov 1985 – oprava line-upu:** ČT potvrzuje koncertní premiéru Závodničky 5 v Henčově a její další koncerty ve Zborné a Pístově. Založen profil `band-zavodnicka-5`. Podle Pavla Štěpána byl Sidol na Henčov původně pozván, ale Bedřich Musil nedorazil a Petr Štěpán jej pro tento večer zastoupil v sestavě Vylízaný palice; Sidol proto změněn z confirmed na announced. Doplněna původní sestava Sidolu: Pavel Štěpán, Leoš Kostelecký a Bedřich Musil.
+- Nově otevřené větve: dohledat úplný program a místo festivalu Бджола-88; samostatné koncerty HNF v Pístově a Jíříně; přesné údaje k oběma premiérám programů.
+- Aktuální počty: **275 kapel, 143 akcí, 120 míst, 352 zdrojů**. Všechny entity pending. Produkční import zakázán.
