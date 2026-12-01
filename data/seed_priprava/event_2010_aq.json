@@ -1,0 +1,354 @@
+[
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-15-let-proti-zkaze-2010-04-10-brno",
+    "name": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+    "name_normalized": "aqva silentia 15 let proti zkaze tour 2010 brno",
+    "event_type": "concert",
+    "date_from": "2010-04-10",
+    "date_to": "2010-04-10",
+    "time_start": "20:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "venue_key": "venue-melodka-kounicova-brno",
+    "venue": "Hudební klub Melodka – Kounicova",
+    "address": "Kounicova 20, 602 00 Brno",
+    "postal_code": null,
+    "description": "Zastávka výročního turné AQVA SILENTIA v historickém prostoru Melodky na Kounicově; oznámený program zahrnoval Zeměžluč, Vysoké napětí a Bumbalu.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      },
+      {
+        "band_key": "band-zemezluc",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      },
+      {
+        "band_key": "band-bumbala",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-melodka-2010"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.88,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-melodka-2010",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-melodka-kounicova-history",
+        "role": "venue_history",
+        "supports": [
+          "venue",
+          "address",
+          "historical_location"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement_and_official_venue_history",
+    "checked_at": "2026-12-01",
+    "notes": "Předkoncertní pozvánka; skutečné odehrání jednotlivých setů nebylo nalezeno."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-15-let-proti-zkaze-2010-04-24-frydek-mistek",
+    "name": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+    "name_normalized": "aqva silentia 15 let proti zkaze tour 2010 frydek mistek",
+    "event_type": "concert",
+    "date_from": "2010-04-24",
+    "date_to": "2010-04-24",
+    "time_start": "19:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Frýdek-Místek",
+    "venue_key": "venue-sokolik-frydek-mistek",
+    "venue": "Klub Sokolík",
+    "address": null,
+    "postal_code": null,
+    "description": "Zastávka výročního turné AQVA SILENTIA v klubu Sokolík. Oznámený program uvádí Neznalost Neomlouvá, Spínací špendlík, Vision Days a Vysoké napětí; jako možné anglické překvapení se v diskusi objevuje Criminal Mind.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-neznalost-neomlouva",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-spinaci-spendlik",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      },
+      {
+        "band_key": "band-criminal-mind-uk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-sokolik-2010"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.86,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-sokolik-2010",
+        "role": "event_listing_and_discussion",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement",
+    "checked_at": "2026-12-01",
+    "notes": "Criminal Mind je uveden pouze jako možné překvapení; jeho skutečný příjezd není doložen."
+  },
+  {
+    "type": "event",
+    "key": "event-aqva-silentia-last-concert-2010-11-13-ostrava",
+    "name": "AQVA SILENTIA – poslední koncert",
+    "name_normalized": "aqva silentia posledni koncert chliv 2010",
+    "event_type": "concert",
+    "date_from": "2010-11-13",
+    "date_to": "2010-11-13",
+    "time_start": "17:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "venue_key": "venue-chliv-ostrava",
+    "venue": "Klub Chlív",
+    "address": null,
+    "postal_code": null,
+    "description": "Derniéra původní koncertní činnosti AQVA SILENTIA v ostravském klubu Chlív. Oznámený program zahrnoval hosty Hasiaci prístroj, Zeměžluč, Volant, Mad Pigs, Degradace a Vysoké napětí.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-aqva-silentia",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-aqva-chliv-2010",
+          "source-aqva-barrak-2015-announcement"
+        ]
+      },
+      {
+        "band_key": "band-hasiaci-pristroj",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-zemezluc",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-mad-pigs",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-degradace",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      },
+      {
+        "band_key": "band-vysoke-napeti",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-aqva-chliv-2010"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-aqva-chliv-2010",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-aqva-barrak-2015-announcement",
+        "role": "retrospective_event_reference",
+        "supports": [
+          "last_concert",
+          "event_date"
+        ]
+      }
+    ],
+    "verification_level": "event_announcement_and_later_retrospective",
+    "checked_at": "2026-12-01",
+    "notes": "Datum posledního vystoupení kapely je znovu uvedeno v retrospektivním článku z roku 2015. Předkoncertní zdroj potvrzuje hosty v programu, nikoli jejich jednotlivé odehrané sety."
+  }
+]
