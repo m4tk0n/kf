@@ -51,7 +51,9 @@
       "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-1730",
       "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-2030",
       "event-stage-diving-89-junior-klub-1989-12-01-1730",
-      "event-stage-diving-89-junior-klub-1989-12-01-2030"
+      "event-stage-diving-89-junior-klub-1989-12-01-2030",
+      "event-do-rady-totalni-nasazeni-praha-hrob-1999-06-11",
+      "event-do-rady-totalni-nasazeni-praha-industry-1999-10-01"
     ],
     "sources": [
       {
@@ -180,6 +182,13 @@
         "supports": [
           "event_ids",
           "members"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-totalni-nasazeni-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
