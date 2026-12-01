@@ -284,3 +284,10 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Brněnský Majáles: BVV potvrzuje Horkýže Slíže ve 23:05 a zveřejňuje harmonogram tří scén.
 - Lážo Plážo Fest 12.–13.6. má 12 účinkujících s časy a rozdělením na dny podle harmonogramu IN ZLIN. Ogar Fest 19.9. má pět účinkujících a časy podle oficiálního programu; Česká televize potvrzuje datum a místo.
 - Šest nových eventů, pět nových venue a 25 nových minimálních profilů performerů; všichni noví účinkující bez samostatného ověření identity/žánru zůstávají unclassified. Všechny event_status unknown a účasti announced. Další průchod Horkýže Slíže má zpracovat zbývající festivaly a rozšířit Rock in sérii. Žádný produkční import.
+
+
+## Horkýže Slíže – série Rock in 2026 (1. 12. 2026)
+
+- Z archivu kapely a detailů Darkzin přidáno 14 festivalových akcí od 23.5. do 22.8.2026: České Budějovice, Jaroměř, Jihlava, Loket, Ostrava, Moravský Krumlov, Kačina, Pardubice, Protivín, Chomutov, Ústí nad Labem, Slavkov, Rohozec a Konopiště.
+- Uloženy jen kapely jmenovitě uvedené na detailech; stránky výslovně doplňují „a další“, takže line-upy zůstávají neúplné. Přidáno 13 míst a profily Traktor, Dymytry a Koblížci! (unclassified).
+- Všechny akce mají event_status unknown a účasti announced. Další krok: doplnit zbylé festivaly Horkýže Slíže 2026 mimo sérii Rock in a ověřit úplné line-upy a skutečné konání. Žádný produkční import.
