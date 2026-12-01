@@ -1,0 +1,781 @@
+[
+  {
+    "type": "event",
+    "key": "event-bella-fica-punknclash-2007-01-26-havlickuv-brod",
+    "name": "Punk’n’Clash fest NO.1",
+    "name_normalized": "punknclashfestno1",
+    "event_type": "festival",
+    "date_from": "2007-01-26",
+    "date_to": "2007-01-26",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Havlíčkův Brod",
+    "venue_key": "venue-effect-music-club-havlickuv-brod",
+    "venue": "EFFECT music club",
+    "address": null,
+    "postal_code": null,
+    "description": "Punk’n’Clash fest NO.1 v EFFECT music clubu. Dva archivní prameny uvádějí rozdílné časy začátku (18:00 a 18:30) a částečně odlišný line-up; v seznamu jsou zachováni všichni doložení účinkující jako ohlášení.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-the-ritchie-success",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail"
+        ]
+      },
+      {
+        "band_key": "band-plus-minus",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail",
+          "source-bella-fica-effect-punknclash-archive"
+        ]
+      },
+      {
+        "band_key": "band-100-percent",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail",
+          "source-bella-fica-effect-punknclash-archive"
+        ]
+      },
+      {
+        "band_key": "band-punkhart",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail",
+          "source-bella-fica-effect-punknclash-archive"
+        ]
+      },
+      {
+        "band_key": "band-zabi-majer",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail",
+          "source-bella-fica-effect-punknclash-archive"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-detail",
+          "source-bella-fica-effect-punknclash-archive"
+        ]
+      },
+      {
+        "band_key": "band-absolute-zero",
+        "role": "performer",
+        "sort_order": 8,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-effect-punknclash-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.89,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-effect-punknclash-detail",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-bella-fica-effect-punknclash-archive",
+        "role": "official_event_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "two_conflicting_official_event_program_versions",
+    "checked_at": "2026-12-01",
+    "notes": "Detail akce uvádí The Ritchie Success a Žabí Majer a začátek 18:30; archiv klubu uvádí Absolute Zero a začátek 18:00. Žádná varianta nebyla svévolně upřednostněna."
+  },
+  {
+    "type": "event",
+    "key": "event-bella-fica-bozak-2007-05-05-teplice",
+    "name": "Bella Fica, In Public Ill, Tryskáči a Punk Floid",
+    "name_normalized": "bellaficainpublicilltryskaciapunkfloid",
+    "event_type": "concert",
+    "date_from": "2007-05-05",
+    "date_to": "2007-05-05",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Teplice",
+    "venue_key": "venue-bozak-teplice",
+    "venue": "Club Božák",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v teplickém klubu Božák. Archiv In Public Ill i archiv Punk Floid shodně uvádějí In Public Ill, Bella Fica, Tryskáči a Punk Floid.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-in-public-ill",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007",
+          "source-bella-fica-punkfloid-bozak-2007"
+        ]
+      },
+      {
+        "band_key": "band-tryskaci",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007",
+          "source-bella-fica-punkfloid-bozak-2007"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-inpublicill-bozak-2007",
+          "source-bella-fica-punkfloid-bozak-2007"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.96,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-inpublicill-bozak-2007",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-bella-fica-punkfloid-bozak-2007",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "two_independent_band_concert_archives",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-bella-fica-rumburk-2007-12-15",
+    "name": "Bella Fica, Brajgl, Zpraku! a Houba",
+    "name_normalized": "bellaficabrajglzprakuahouba",
+    "event_type": "concert",
+    "date_from": "2007-12-15",
+    "date_to": "2007-12-15",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Rumburk",
+    "venue_key": null,
+    "venue": "RC Sklep / Hudební klub Netopýr",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Rumburku. Retrospektivní report Houby potvrzuje Bella Fica, Brajgl, Zpraku! a Houba; Bella Fica vystoupila jako první. Report místo označuje RC Sklep, koncertní archiv Houby uvádí Hudební klub Netopýr.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      },
+      {
+        "band_key": "band-brajgl",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      },
+      {
+        "band_key": "band-zpraku",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-rumburk-2007"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-houba-rumburk-2007",
+        "role": "post_event_report",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-bella-fica-houba-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Venue nebylo založeno: rozpor RC Sklep vs. Hudební klub Netopýr zatím neumožňuje bezpečně určit fyzický prostor."
+  },
+  {
+    "type": "event",
+    "key": "event-bella-fica-mlejn-2008-02-08-praha",
+    "name": "Volant, Houba a Bella Fica – Mlejn",
+    "name_normalized": "volanthoubaabellaficamlejn",
+    "event_type": "concert",
+    "date_from": "2008-02-08",
+    "date_to": "2008-02-08",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "venue_key": "venue-mlejn-praha-stodulky",
+    "venue": "Kulturní dům Mlejn",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Volantu, Houby a Bella Fica v pražském kulturním domě Mlejn ve Stodůlkách; doloženo archivy Houby a Volantu.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-volant-2008-archive"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-concert-archive"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-volant-2008-archive",
+          "source-bella-fica-houba-concert-archive"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-volant-2008-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-bella-fica-houba-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "two_band_concert_archives",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-knyttlojc-open-air-5-2008-05-10-zatec",
+    "name": "5. Knyttlojc open air",
+    "name_normalized": "5knyttlojcopenair",
+    "event_type": "concert",
+    "date_from": "2008-05-10",
+    "date_to": "2008-05-10",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Žatec",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Pátý ročník Knyttlojc open air v Žatci. Archiv Houby uvádí Bella Fica a další účinkující; fyzické místo a úplný line-up nejsou doloženy.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-concert-archive"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-concert-archive"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.84,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-houba-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_partial_lineup",
+    "checked_at": "2026-12-01",
+    "notes": "Zdroj uvádí lokaci jako Žatec TBA; nebylo vytvořeno venue."
+  },
+  {
+    "type": "event",
+    "key": "event-bella-fica-pod-lampou-2008-11-22-plzen",
+    "name": "Sex Deviants, Punk Floid, Kohout plaší smrt a Bella Fica",
+    "name_normalized": "sexdeviantspunkfloidkohoutplasismrtabellafica",
+    "event_type": "concert",
+    "date_from": "2008-11-22",
+    "date_to": "2008-11-22",
+    "time_start": "21:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-divadlo-pod-lampou-plzen",
+    "venue": "Divadlo pod lampou",
+    "address": null,
+    "postal_code": null,
+    "description": "Program Divadla pod lampou uvádí koncert od 21:00: Sex Deviants, Punk Floid, Kohout plaší smrt a hostující Bella Fica.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-sex-deviants",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      },
+      {
+        "band_key": "band-kohout-plasi-smrt",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-podlampu-2008-program"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.93,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-podlampu-2008-program",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "venue_event_program",
+    "checked_at": "2026-12-01",
+    "notes": "Předkoncertní program dokládá ohlášení, nikoli skutečné odehrání."
+  },
+  {
+    "type": "event",
+    "key": "event-knyttlojc-garden-fest-2009-05-08-zatec",
+    "name": "U Knyttlů na zahradě fest",
+    "name_normalized": "uknyttlunazahradefest",
+    "event_type": "festival",
+    "date_from": "2009-05-08",
+    "date_to": "2009-05-08",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Žatec",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncertní festival U Knyttlů na zahradě v Žatci. Archiv Houby uvádí Bella Fica a další účinkující; úplný program ani přesné fyzické místo nejsou doloženy.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-concert-archive"
+        ]
+      },
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-bella-fica-houba-concert-archive"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.83,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-houba-concert-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_partial_lineup",
+    "checked_at": "2026-12-01",
+    "notes": "Archiv uvádí „U Knyttlů na zahradě“, bez adresy nebo identifikace konkrétního areálu; venue nebylo založeno."
+  },
+  {
+    "type": "event",
+    "key": "event-beneficni-festival-2009-06-20-strasov",
+    "name": "Benefiční festival ve Strašově",
+    "name_normalized": "beneficnifestivalvestrasove",
+    "event_type": "festival",
+    "date_from": "2009-06-20",
+    "date_to": "2009-06-20",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Strašov",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Benefiční festival v letním areálu ve Strašově u Přelouče. Archiv Volantu uvádí Bella Fica, Vision Days, Duklu Vozovnu a další; Volant měl vystoupit 23:00–24:00. Úplný program a potvrzení skutečného odehrání chybí.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bella-fica",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-volant-2009-archive"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-volant-2009-archive"
+        ]
+      },
+      {
+        "band_key": "band-dukla-vozovna",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-volant-2009-archive"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-bella-fica-volant-2009-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.81,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-bella-fica-volant-2009-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_announcement",
+    "checked_at": "2026-12-01",
+    "notes": "Volantův archiv uvádí čas vlastního setu 23:00–24:00; tento čas nebyl zaměněn za začátek akce. Fyzické venue nebylo určeno."
+  }
+]
