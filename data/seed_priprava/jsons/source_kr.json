@@ -109,5 +109,46 @@
         "evidence": "CzechMusic popisuje přechod Tomáše Hájíčka z Huberta Macháně do Veteše a sestavu."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-krucipusk-pribeh-heavy-metalu",
+    "url": "https://www.pribehheavymetalu.cz/bkrucipusk.htm",
+    "url_hash": null,
+    "domain": "pribehheavymetalu.cz",
+    "title": "Krucipüsk – Příběh heavy metalu",
+    "source_type": "retrospective_band_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Retrospektiva popisuje zlomové vystoupení v roce 1992 v pražském Klubu Ládví, kde hráli Hubert Macháně a nově vzniklý Krucipüsk; Hubert po konfliktu s publikem odehrál jen několik skladeb.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "Zdroj datuje zlomové vystoupení do roku 1992."
+      },
+      {
+        "entity_key": "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Zdroj uvádí Klub Ládví v Praze 8."
+      },
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Krucipüsk se účastnil vystoupení v Klubu Ládví."
+      },
+      {
+        "entity_key": "band-oi-oi-hubert-machane-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Hubert Macháně odehráli na akci několik skladeb a předčasně ukončili vystoupení."
+      }
+    ]
   }
 ]
