@@ -1,0 +1,86 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-vsd-zilina",
+    "name": "Vysoká škola dopravy (VŠD)",
+    "name_normalized": "vysoka skola dopravy",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "city": "Žilina",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Vysokoškolský areál v Žilině; ČT uvádí akci Létorocky v prosinci 1982 na VŠD.",
+    "operator": null,
+    "venue_type": "educational_institution",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_listing_only",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-ct-profile",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Konkrétní budova ani sál nejsou známy; záznam představuje pouze úroveň prostoru doloženou historickým zdrojem."
+  },
+  {
+    "type": "venue",
+    "key": "venue-kulturni-dum-tranovice",
+    "name": "Kulturní dům Třanovice",
+    "name_normalized": "kulturni dum tranovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Třanovice",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místní kulturní dům, v němž se podle dobové reportáže konala hudební přehlídka na začátku října.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "event_listing_only",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-iq60-voknoviny-tranovice",
+        "role": "contemporary_event_report",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Adresa a rok konkrétní přehlídky nejsou doloženy."
+  }
+]
