@@ -2824,20 +2824,21 @@
         ]
       },
       {
-        "key": "source-soya-fest-2026-darkzin",
-        "role": "event_listing",
+        "key": "source-soyahaus-darkzin",
+        "role": "venue_profile",
         "supports": [
-          "name",
-          "date_from",
-          "venue"
+          "venue",
+          "city"
         ]
       },
       {
         "key": "source-soyahaus-darkzin",
         "role": "venue_profile",
         "supports": [
+          "date_from",
           "venue",
-          "city"
+          "city",
+          "event_archive"
         ]
       }
     ],
@@ -3120,6 +3121,16 @@
         "supports": [
           "address"
         ]
+      },
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
       }
     ],
     "verification_level": "event_listing_and_band_profile_sources",
@@ -3150,7 +3161,7 @@
     "venue_key": "venue-prirodni-areal-dubnany",
     "venue": "Přírodní areál Dubňany",
     "address": "Hodonínská 1680, 696 03 Dubňany",
-    "description": "Programové zdroje se rozcházejí: SMS Ticket uvádí MÄRNØ, zatímco RegionHodonínsko/Kdykde uvádějí Slavenkust. Obě varianty jsou zachovány jako announced, nikoli jako potvrzené sety. Adresní zdroje se také liší: Hodonínská 1680 vs Sportovní 1766; místní kalendáře používají Hodonínskou 1680. Event_status unknown.",
+    "description": "Aktuální performer list SMS Ticket a RegionHodonínsko/Kultura365 uvádějí Slavenkust. Textový popis SMS Ticketu stále obsahuje MÄRNØ, ale MÄRNØ chybí v aktualizovaném seznamu účinkujících; proto není evidováno jako účinkující. Adresa je Hodonínská 1680 podle Kultura365; Festivaly.eu uvádí alternativní Sportovní 1766. Event_status unknown.",
     "official_url": null,
     "organizer": null,
     "ticket_url": null,
@@ -3189,17 +3200,6 @@
         "sources": [
           "source-metla-fest-2026-smsticket",
           "source-metla-fest-2026-regionhodoninsko"
-        ]
-      },
-      {
-        "band_key": "band-marno",
-        "role": "performer",
-        "sort_order": 4,
-        "day": "2026-08-15",
-        "time_play": null,
-        "participation_status": "announced",
-        "sources": [
-          "source-metla-fest-2026-smsticket"
         ]
       },
       {
@@ -3286,19 +3286,18 @@
         ]
       },
       {
-        "key": "source-metla-fest-2026-kdykde",
+        "key": "source-metla-fest-2026-kultura365",
         "role": "event_listing",
         "supports": [
           "date_from",
-          "time_start",
-          "bands",
           "venue",
-          "address"
+          "address",
+          "bands"
         ]
       }
     ],
     "verification_level": "event_listing_and_band_profile_sources",
-    "notes": "Programové zdroje se rozcházejí: SMS Ticket uvádí MÄRNØ, zatímco RegionHodonínsko/Kdykde uvádějí Slavenkust. Obě varianty jsou zachovány jako announced, nikoli jako potvrzené sety. Adresní zdroje se také liší: Hodonínská 1680 vs Sportovní 1766; místní kalendáře používají Hodonínskou 1680. Event_status unknown.",
+    "notes": "Aktuální performer list SMS Ticket a RegionHodonínsko/Kultura365 uvádějí Slavenkust. Textový popis SMS Ticketu stále obsahuje MÄRNØ, ale MÄRNØ chybí v aktualizovaném seznamu účinkujících; proto není evidováno jako účinkující. Adresa je Hodonínská 1680 podle Kultura365; Festivaly.eu uvádí alternativní Sportovní 1766. Event_status unknown.",
     "country": "CZ",
     "country_code": "CZ",
     "postal_code": null,
