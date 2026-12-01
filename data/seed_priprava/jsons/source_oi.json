@@ -1,0 +1,72 @@
+[
+  {
+    "type": "source",
+    "key": "source-oi-oi-hubert-machane-ct",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2615-oi-oi-hubert-machane/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Oi Oi Hubert Macháně – Česká televize, Bigbít",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "ČT uvádí punkovou kapelu z Liberce, vznik kolem roku 1983, původní trio Ivan Macháček, Mirek Macháček a Tomáš Hájíček a vystoupení na festivalu v Ostrově nad Ohří v roce 1984.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-oi-oi-hubert-machane-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "ČT datuje vznik skupiny přibližně do roku 1983."
+      },
+      {
+        "entity_key": "band-oi-oi-hubert-machane-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "ČT uvádí Liberec jako domovské město."
+      },
+      {
+        "entity_key": "band-oi-oi-hubert-machane-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "ČT označuje Oi Oi Hubert Macháně za punkovou kapelu."
+      },
+      {
+        "entity_key": "event-koroze-ostrov-nad-ohri-1984",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT potvrzuje vystoupení kapely na festivalu v Ostrově nad Ohří v roce 1984."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-oi-oi-hubert-machane-punkcz",
+    "url": "https://www.punk.cz/index.asp?menu=602&record=10721",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Hubert Macháně – Punk.cz",
+    "source_type": "retrospective_band_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Retrospektiva kapely popisuje pozvání na podzimní festival v Ostrově nad Ohří v roce 1984 a tehdejší sestavu Tomáš, Váňa a Míra.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-oi-oi-hubert-machane-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Zdroj popisuje vznik a sestavu skupiny v období 1983–1984."
+      },
+      {
+        "entity_key": "event-koroze-ostrov-nad-ohri-1984",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj popisuje pozvání na podzimní festival v Ostrově nad Ohří v roce 1984."
+      }
+    ]
+  }
+]
