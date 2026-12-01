@@ -18,10 +18,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 274,
-    "events": 140,
+    "bands": 275,
+    "events": 143,
     "venues": 120,
-    "sources": 349
+    "sources": 352
   },
   "completed_paths": [
     {
@@ -1507,6 +1507,39 @@
         "band-hrdinove-nove-fronty",
         "event-hnf-live-brno-musilka-1988"
       ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-hnf-bdzola-88-dnepropetrovsk-unknown"
+      ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-hnf-valka-live-premiere-1986-04-unknown"
+      ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-hnf-obycejni-hrdinove-premiere-1987-03-unknown"
+      ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 2,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-hnf-vylizany-palice-hencov-1985",
+        "band-zavodnicka-5"
+      ]
     }
   ],
   "integrity": {
@@ -2009,7 +2042,7 @@
       "key": "expand-hnf-historical-concerts-1985-1988",
       "depth": 1,
       "status": "open",
-      "description": "Dále projít historickou koncertní síť HNF 1985–1988: ověřit úplné line-upy Zborné 2.11.1985, 10 let punku 4.10.1986, Rockfestů 87/88; dohledat koncertní šňůru 1987, premiéru Obyčejných hrdinů, listopadové Drahovce a Live Brno-Musilka 1988."
+      "description": "Dále projít historickou síť HNF 1985–1988. Nově doplněna koncertní premiéra programu Válka (duben 1986; den/místo neznámé), premiéra Obyčejných hrdinů (březen 1987; den/místo neznámé) a festival Бджола-88 / Vítr přeměn v Dněpropetrovsku (1988; HNF zde hráli dvakrát). Zbývá rozkrýt Zbornou, Pístov, Jířín, koncertní šňůru 1987, kompletní line-upy a přesné termíny."
     },
     {
       "key": "expand-hnf-live-return-2022",
@@ -2141,13 +2174,13 @@
       "key": "verify-hnf-1987-obycejni-hrdinove-premiere",
       "depth": 1,
       "status": "open",
-      "description": "Dohledat přesné datum, město, venue a line-up premiéry programu Obyčejní hrdinové v březnu 1987; kapelní historie uvádí publikum cca 250 lidí."
+      "description": "Event premiéry programu Obyčejní hrdinové v březnu 1987 je již zapsán s HNF confirmed. Dohledat přesný den, město, fyzický sál a další účinkující; kapelní historie uvádí publikum cca 250 lidí v sále pro 100."
     },
     {
       "key": "expand-hnf-1987-tour-stops",
       "depth": 1,
       "status": "open",
-      "description": "Rozklíčovat zbývající koncertní šňůru HNF po premiéře Obyčejných hrdinů: doloženy Rockový kolotoč v Bratislavě 11.4.1987 a Čertovo kolo v Bratislavě 26.10.1987; kapelní historie uvádí také Bratislavu, Brno, Prahu, Jihlavu a Znojmo. Dohledat další samostatná data, venues a line-upy."
+      "description": "Rozklíčovat zbývající koncertní šňůru HNF po premiéře Obyčejných hrdinů: doloženy Rockový kolotoč v Bratislavě 11.4.1987 a Čertovo kolo v Bratislavě 26.10.1987; kapelní historie uvádí Bratislavu, Brno, Prahu, Jihlavu a Znojmo. Dohledat další samostatná data, venues a line-upy."
     },
     {
       "key": "verify-hnf-live-brno-musilka-1988",
@@ -2159,7 +2192,7 @@
       "key": "verify-hnf-vylizany-palice-1985",
       "depth": 1,
       "status": "open",
-      "description": "Dohledat přesný den a konkrétní místo festivalu v Henčově v létě 1985; již potvrzeno jednorázové vystoupení tria pod názvem Vylízaný palice a základní program Sidol, Parta Brusiče Karhana, Franta Mast."
+      "description": "Dohledat přesný den a konkrétní místo festivalu v Henčově v roce 1985; svědectví Pavla Štěpána a historické prameny potvrzují jednorázové vystoupení Vylízaných palic, ale rozcházejí se v rámcovém datování léto/září."
     },
     {
       "key": "verify-modry-tanky-identity",
@@ -2177,7 +2210,31 @@
       "key": "verify-hnf-hencov-supporting-bands",
       "depth": 2,
       "status": "open",
-      "description": "Dohledat samostatnou historii, přesné identity a další koncerty kapel Sidol, Admirál Bob, Parta Brusiče Karhana a Franta Mast; ověřit vazby členů Sidolu a Admirála Boba na vznik HNF."
+      "description": "Doplněna Závodnička 5 (její koncertní premiéra v Henčově 1985 potvrzena ČT); Sidol byl původně pozván, ale Bedřich Musil nedorazil, takže jeho účast je pouze announced. Zbývá dohledat samostatnou historii a další koncerty Sidolu, Admirála Boba, Party Brusiče Karhana a Franty Masta."
+    },
+    {
+      "key": "verify-hnf-bdzola-88-program-and-venue",
+      "depth": 2,
+      "status": "open",
+      "description": "Dohledat přesné datum, fyzické místo a kompletní line-up festivalu Бджола-88 / Vítr přeměn v Dněpropetrovsku (1988), na němž HNF podle Pavla Štěpána vystoupili dvakrát. Organizátor potvrzuje název a mezinárodní charakter festivalu."
+    },
+    {
+      "key": "expand-hnf-pistov-concert-history",
+      "depth": 2,
+      "status": "open",
+      "description": "Projít historické koncerty HNF v Pístově. Paměť národa potvrzuje, že HNF zde pořádali koncerty; ČT uvádí také koncertní historii Závodničky 5 v Pístově. Dohledat konkrétní data, sály, line-upy a zdroje."
+    },
+    {
+      "key": "expand-hnf-jirin-concert-history",
+      "depth": 2,
+      "status": "open",
+      "description": "Projít historické koncerty HNF v Jíříně. Paměť národa potvrzuje, že HNF zde pořádali koncerty; dohledat konkrétní data, fyzická místa, line-upy a zdroje."
+    },
+    {
+      "key": "verify-hnf-valka-premiere-1986-location",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesný den, místo a případné další účinkující koncertní premiéry programu Válka v dubnu 1986. Česká televize potvrzuje premiéru v dubnu, ale bez konkrétního dne a lokality."
     }
   ],
   "notes": [
@@ -2225,6 +2282,7 @@
     "HNF 1987 větev dále rozšířena o Rockový kolotoč (11.4.1987, Mladá Garda, Bratislava; HNF, Zóna A, Masomlejn) a Čertovo kolo (26.10.1987, Športová hala Pasienky, Bratislava; dobový report uvádí pořadí a 11 účinkujících). Přidána dvě historická místa, pět nových kapelních profilů a indexováno dříve existující neindexované Krokoband. PVO je potvrzeno jako oficiální krycí označení Psích vojáků, nikoli samostatná kapela; alias doplněn do profilu Psích vojáků. Produkční import zakázán.",
     "Doplněno předcházející jednorázové vystoupení Vylízaných palic na festivalu v Henčově v létě 1985. Pavel Štěpán v Paměti národa a projektu Příběhy našich sousedů potvrzuje Henčov a vznik tria; ČT Bigbít klade předpremiéru do září 1985; reportáž Punk Maglajz zachycuje program Sidol, Parta Brusiče Karhana, Franta Mast a závěrečné dvě skladby Vylízaných palic. Přesné datum a fyzické místo zůstávají null. Přidány profily Sidol, Admirál Bob, Parta Brusiče Karhana a Franta Mast; HNF je propojeno s předchozími kapelami členů. Produkční import zakázán.",
     "Přidán částečně datovaný koncert Zóny A a HNF v Domě kultury v Drahovcích, listopad 1987. Archiv Zóny A potvrzuje město, název místa a HNF, ale přesný den neuvádí; date_from/date_to i venue_key zůstávají null. Úkol ověřit den a historickou identitu sálu zůstává otevřen.",
-    "Přidán event HNF – Live Brno-Musilka (1988) na základě katalogu dochovaných nahrávek ČT Bigbít. Vytvořen historický venue Lidový dům Musilka, Musilova 2, Brno-Husovice; odlišen od adresy sídla KS Omega Musilova 2a. Přesné datum koncertu zůstává null a úkol k jeho dohledání je otevřen."
+    "Přidán event HNF – Live Brno-Musilka (1988) na základě katalogu dochovaných nahrávek ČT Bigbít. Vytvořen historický venue Lidový dům Musilka, Musilova 2, Brno-Husovice; odlišen od adresy sídla KS Omega Musilova 2a. Přesné datum koncertu zůstává null a úkol k jeho dohledání je otevřen.",
+    "HNF výzkum rozšířen podle nového svědectví Pavla Štěpána v Paměti národa: přidán festival Бджола-88 / Vítr přeměn v Dněpropetrovsku (1988), kde HNF hráli dvakrát; pořadatel Valerij Ljubčenko potvrzuje festival a alternativní název, ale datum, místo a program zůstávají otevřené. Doplněny částečně datované eventy koncertní premiéry programu Válka (duben 1986) a Obyčejní hrdinové (březen 1987), bez domýšlení dne nebo sálu. V Henčově je doplněna Závodnička 5 jako potvrzený účinkující a Sidol změněn na announced, protože Bedřich Musil podle svědectví nedorazil. Profil Závodničky 5 založen jako unclassified; doplněna původní sestava Sidolu. Nové otevřené větve: Pístov, Jířín a úplný program festivalu Бджола-88. Produkční import zakázán."
   ]
 }
