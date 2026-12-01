@@ -286,5 +286,155 @@
       }
     ],
     "notes": "Sekundární archivní detail akce; samostatný report z průběhu koncertu nebyl dohledán."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-ferdinand-2026-pivovar",
+    "url": "https://www.pivovarferdinand.cz/index.asp?menu=1271&record=6508",
+    "url_hash": null,
+    "domain": "pivovarferdinand.cz",
+    "title": "Punk Rock For Ferdinand – Pivovar Ferdinand",
+    "source_type": "official_organizer_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální stránka pivovaru uvádí 12. ročník festivalu v sobotu 20. června a mezi kapelami Dezinfekci; pivovar otevírá ve 14:00.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-punkrock-for-ferdinand-benesov-2026-06-20",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Pořadatel uvádí sobotu 20. června 2026."
+      },
+      {
+        "entity_key": "event-dezinfekce-punkrock-for-ferdinand-benesov-2026-06-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dezinfekce je uvedena v oficiálním seznamu kapel."
+      }
+    ],
+    "notes": "Oficiální pořadatel; stránka uvádí 12. ročník, zatímco Darkzin označuje akci jako vol. 13. Ročník je proto v popisu záměrně vynechán."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-ferdinand-2026-darkzin",
+    "url": "https://www.darkzin.cz/archiv-probehlych-akci/punkrock-for-ferdinand-2026-vol-13-/",
+    "url_hash": null,
+    "domain": "darkzin.cz",
+    "title": "Punkrock for Ferdinand 2026 (vol. 13) – Darkzin",
+    "source_type": "event_archive",
+    "published_at": "2026-03-07",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Akce 20. 6. 2026 v Pivovaru Ferdinand, Táborská 306, Benešov; začátek 14:00; lineup Punk Floid, RV4, VT Marvin, Driák, Blank Out, Dezinfekce a Reckless.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-punkrock-for-ferdinand-benesov-2026-06-20",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí 20. 6. 2026."
+      },
+      {
+        "entity_key": "event-dezinfekce-punkrock-for-ferdinand-benesov-2026-06-20",
+        "entity_type": "event",
+        "field_name": "address",
+        "evidence": "Archiv uvádí Pivovar Ferdinand, Táborská 306, Benešov."
+      },
+      {
+        "entity_key": "event-dezinfekce-punkrock-for-ferdinand-benesov-2026-06-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dezinfekce je v line-upu."
+      },
+      {
+        "entity_key": "event-dezinfekce-punkrock-for-ferdinand-benesov-2026-06-20",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Archiv uvádí začátek akce 14:00."
+      }
+    ],
+    "notes": "Sekundární archiv; přesný čas setu Dezinfekce není uveden."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-dznfkc-2026-fobiazine",
+    "url": "https://www.fobiazine.net/news_detail/22714/oslava-35-let-dezinfekce-uz-tuto-sobotu-v-ceskych-budejovicich",
+    "url_hash": null,
+    "domain": "fobiazine.net",
+    "title": "Oslava 35 let DEZINFEKCE už tuto sobotu v Českých Budějovicích – Fobiazine",
+    "source_type": "band_announcement",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oznámení oslavy 35 let Dezinfekce dne 28. 11. 2026 v Rockle Clubu v Českých Budějovicích; začátek 19:00; lineup Dezinfekce, Innoxia Corpora, Skorup/a, Lickspit a Autonoé.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oznámení uvádí sobotu 28. 11. 2026."
+      },
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Začátek je uveden v 19:00."
+      },
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Oznámení uvádí pět účinkujících včetně Dezinfekce."
+      }
+    ],
+    "notes": "Předkoncertní oznámení; neprokazuje samo o sobě skutečné odehrání."
+  },
+  {
+    "type": "source",
+    "key": "source-dezinfekce-dznfkc-2026-czechcore",
+    "url": "https://www.czechcore.cz/DEZINFEKCE-%2A-SKORUP-A-%2A-INNOXIA-CORPORA-%2A-LICKSPIT-%2A-AUTONOE-DZNFKC-XXXV-let-P7046810.html",
+    "url_hash": null,
+    "domain": "czechcore.cz",
+    "title": "DZNFKC – XXXV let – Czechcore",
+    "source_type": "event_listing",
+    "published_at": "2026-10-07",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Pozvánka na 28. 11. 2026 od 19:00 v Rockle Clubu s kapelami Dezinfekce, Skorup/a, Innoxia Corpora, Lickspit a Autonoé.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Czechcore uvádí začátek 28. 11. 2026."
+      },
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "address",
+        "evidence": "Akce je uvedena v Rockle Clubu."
+      },
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Začátek v 19:00."
+      },
+      {
+        "entity_key": "event-dezinfekce-dznfkc-35-let-rockle-ceske-budejovice-2026-11-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Seznam kapel obsahuje Dezinfekci a čtyři další účinkující."
+      }
+    ],
+    "notes": "Předkoncertní event listing."
   }
 ]
