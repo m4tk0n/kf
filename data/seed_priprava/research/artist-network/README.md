@@ -898,3 +898,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založen podpůrný profil německého Kreatoru a přidán dobový zdroj plakátu. Všechny eventy jsou označeny jako oznámené/plánované, nikoli jako nezávisle potvrzené odehrané koncerty. Turné je propojeno pouze přes pole `stops` v `tour.json`; eventy nemají zpětný odkaz na turné.
 - Oficiální historie Krucipüsku navíc uvádí samostatné turné s Debustrolem a Kabátem v roce 1993. Jde o další, oddělenou tour stopu bez doloženého společného názvu a zastávek; zatím není založen nadřazený záznam ani eventy.
 - Další krok: dohledat fyzická venue a potvrzení uskutečnění 22 zastávek, vyřešit dva vynechané řádky plakátu a samostatně prozkoumat turné s Debustrolem a Kabátem.
+
+
+## Hubert Macháně – návraty na koncertní pódia 2001–2004 (2026-12-01)
+
+- Doplněn koncert **Summer Jam 2001 Live** v RC Golet v Liberci; diskografický zdroj potvrzuje záznam z roku 2001 a konkrétní klub, přesný den není doložen.
+- Zapsán **Antifest 2002** ve Svojšicích dne 2. 8. 2002. Hubert Macháně hráli po britských kapelách Vibrators a Angelic Upstarts; založeny jejich podpůrné profily a historické festivalové venue.
+- Zapsány **Průšovy kavárenské Vánoce 2003** v Paláci Akropolis, kde Hubert Macháně vystoupili s Třemi sestrami. Přesný den není doložen.
+- Zapsán dvoudenní **Antifest 2004** ve Svojšicích (6.–7. 8.). Fotogalerie potvrzuje Huberta Macháně a GBH v pátek a Znouzectnost v sobotu. Program Leniwiec obsahuje dalších přibližně čtyřicet účinkujících; jejich profily a vazby zatím nejsou všechny normalizovány, proto je event výslovně označen jako částečný.
+- Přidána venue RC Golet, Antifest – areál Svojšice a Palác Akropolis; doplněna diskografie Summer Jam 2001 Live. Záznamy jsou v seed přípravě, nikoli v produkci.
+- Další krok: doplnit všechny zbývající kapely z programu Antifestu 2004, rozdělit jejich vystoupení podle dnů podle fotogalerie a dohledat přesnější místa konání. Poté pokračovat dalšími koncerty Huberta Macháně v letech 2000–2005.
