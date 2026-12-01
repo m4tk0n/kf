@@ -1316,3 +1316,20 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - **31. 10. 2015 – Klub Hvjezda, Teplice.** Dobový článek Žít Teplice z 26. 10. oznamuje Do řady! + Zero Zero + překvapení; archiv Legalizace potvrzuje minulou koncertní položku a dva známé účinkující. Založen event event-do-rady-zero-zero-hvjezda-teplice-2015-10-31 a venue venue-hvjezda-teplice. Neidentifikované překvapení není domýšleno ani zapisováno jako kapela.
 - Doplněny minimální profily Propan-Butan a Bezstarost a reciproční event_ids u Do řady!, Zero Zero a Legalizace. Všechny tři akce mají zdroje, venue a vazby v indexu. Produkční import neproveden.
 - Další krok: prohledat koncertní archivy Do řady! a spoluúčinkujících 2016–2020; poté se vrátit k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve zůstává 2 hrany.
+
+
+### Do řady! – koncerty a festivaly 2016–2019 (doplněno 1. 12. 2026)
+
+- **22. 1. 2016 – Mucha do řady!, Cargo Gallery, Praha, 20:30.** Bandzone koncertní stránka potvrzuje Do řady! a Muchu. Založen event event-do-rady-mucha-cargo-gallery-praha-2016-01-22 a venue venue-cargo-gallery-praha.
+- **27. 2. 2016 – Karlovy Vary, Hudební klub Irská & Restaurace Racek, 20:00–02:00.** Archiv Radiator uvádí samostatný koncert Do řady!; založen event event-do-rady-karlovy-vary-irska-2016-02-27 a venue venue-irska-racek-karlovy-vary.
+- **12. 3. 2016 – Music Sklep, Spálené Poříčí, 20:35–02:00.** Archiv Radiator uvádí Do řady! a Stars Are So Far. Založen event event-do-rady-stars-are-so-far-music-sklep-2016-03-12 a venue venue-music-sklep-spalene-porici.
+- **10. 9. 2016 – Pankrác u Nýřan, 19:00.** Archiv S.A.S. uvádí Absolutní všechno, Do řady!, Pirates of the Pubs, S.A.S. a T.B.N. Zdroj uvádí jen obecný hostinec, proto event nemá venue_key.
+- **7. 10. 2016 – Do Řady tour, V+V Rock bar, Most, 19:00–00:00.** Archiv Legalizace uvádí samostatný koncert Do řady!; založen event a venue.
+- **5. 10. 2017 – Punk Night, Cross Club, Praha.** Výroční zpráva Cross Clubu a říjnový program AtlasČeska potvrzují koncert k 30 letům Do řady! s kompletním line-upem Do řady!, Urgent Fury, Až Naprší a Uschne a Flaška Visočini. Založen event a venue Cross Club.
+- **17. 3. 2018 – Benefiční Vyvrhells párty pro Kubíka, U Malátů, Týnec u Klatov, 17:00.** Archiv S.A.S. uvádí šest kapel: Bijolit, Do řady!, Košutka Hills, NHT, S.A.S. a Zputnik.
+- **15. 9. 2018 – Pankrác u Nýřan, 20:00.** Archiv S.A.S. uvádí Do řady!, Hakmak, S.A.S., Speichelbroiss a VPV. Venue není samostatně identifikováno.
+- **21. 9. 2018 – MC Božák, Teplice, 20:00–02:00.** Archiv proběhlých koncertů Legalizace uvádí Do řady!, Zputnik, Legalizaci a The Peacemakers; založen event a venue.
+- **2.–3. 2. 2019 – Úmrtí Sida Fest, Bílej Medvěd, Plzeň, od 16:00.** Archiv S.A.S. uvádí devět účinkujících: 999, Presumpce neviny, Bradavice, VPV, Falešný Obvinění, Znouzectnost, Do řady!, Stamp Out System a Trest Smrti. Plzeňská hudba potvrzuje proběhlý festival a místo.
+- **14. 12. 2019 – Pankrác u Nýřan, 20:00.** Archiv S.A.S. uvádí Do řady!, N.V.Ú., P.V.A., S.A.S. a T.B.N. Venue zůstává nepropojeno, protože zdroj uvádí pouze obecné označení hostinec.
+- Doplněno 18 minimálních profilů spoluúčinkujících, 8 historických venues a reciproční vazby event–band; existující profily Do řady!, S.A.S., Zputniku, Legalizace, N.V.Ú. a dalších byly doplněny o event_ids. Indexové cesty pro roky 2016–2019 byly ověřeny a opraveny. Produkční import neproveden.
+- Další krok: pokračovat koncertními archivy Do řady! v letech 2020–2026 a následně se vrátit k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve zůstává 2 hrany.
