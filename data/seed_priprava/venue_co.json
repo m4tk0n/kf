@@ -1,0 +1,63 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-collosseum-club-kosice",
+    "name": "Collosseum Club",
+    "name_normalized": "collosseumclubkosice",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Košice",
+    "address": "Vrátna 639/70, 040 01 Košice",
+    "postal_code": "040 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://collosseum.sk/",
+    "website_domain": "collosseum.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební a koncertní klub na Dominikánském náměstí v Košicích.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-mdc-2026-collosseum",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-benefit-vlka-2026-corobime",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-collosseum-visitkosice",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  }
+]

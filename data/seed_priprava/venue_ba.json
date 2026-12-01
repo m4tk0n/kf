@@ -56,5 +56,58 @@
     ],
     "verification_level": "address_verified",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-barrak-music-club-ostrava",
+    "name": "Barrák Music Club",
+    "name_normalized": "barrakmusicclub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Ostrava",
+    "address": "Fügnerova 595/1, 702 00 Ostrava",
+    "postal_code": "702 00",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.barrak-club.cz/",
+    "website_domain": "barrak-club.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v Ostravě.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-barrak-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-barrak-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
   }
 ]

@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-fiesta-bar-snina",
+    "name": "Fiesta Coffee & Cocktail Bar",
+    "name_normalized": "fiestabarsnina",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Snina",
+    "address": "Študentská 4058, 069 01 Snina",
+    "postal_code": "069 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Coffee & cocktail bar v Snině, který pořádá také punkové a metalové koncerty.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-my-o-vlkoch-2026-fiesta-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-fiesta-snina-ticketlive",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  }
+]

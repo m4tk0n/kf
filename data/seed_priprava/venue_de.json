@@ -44,5 +44,51 @@
     ],
     "verification_level": "event_listing_only",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-delnicky-dum-studenka",
+    "name": "Dělnický dům Studénka",
+    "name_normalized": "delnickydumstudenka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Studénka",
+    "address": "2. května 7, Studénka",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "cultural_hall",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-studenka-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": null
   }
 ]
