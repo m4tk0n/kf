@@ -45,5 +45,61 @@
     ],
     "verification_level": "event_listing_and_official_website",
     "notes": "Adresa a oficiální web potvrzeny kulturním přehledem ČT."
+  },
+  {
+    "type": "venue",
+    "key": "venue-unleaded-coffee-brno",
+    "name": "Unleaded Coffee",
+    "name_normalized": "unleadedcoffee",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Hybešova 437/46, 602 00 Brno-střed-Staré Brno",
+    "postal_code": "60200",
+    "latitude": 49.1897446,
+    "longitude": 16.5995386,
+    "website": "https://unleadedcoffee.cz/",
+    "website_domain": "unleadedcoffee.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 737 240 475",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Motobar a hudební klub v Brně na Hybešově ulici; pořádá koncerty a kulturní akce.",
+    "operator": "Unleaded coffee s.r.o.",
+    "venue_type": "music_club",
+    "capacity": 200,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-certuf-unleaded-official",
+        "role": "official_venue_website",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "website"
+        ]
+      },
+      {
+        "key": "source-certuf-2026-buco-bandzone",
+        "role": "venue_event_listing",
+        "supports": [
+          "name",
+          "address",
+          "event_history"
+        ]
+      }
+    ],
+    "verification_level": "official_website_and_venue_profile",
+    "notes": "Oficiální web uvádí Hybešova 46; přesnou adresu 437/46 a kapacitu potvrzuje profil místa na Bandzone."
   }
 ]
