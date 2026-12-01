@@ -1614,5 +1614,34 @@
         "evidence": "Recenze člena Houby popisuje odehraný koncert."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-vilnius-virpesys-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=270",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Vilnius, klub Virpesys (17. 7. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze Míši potvrzuje koncert Houby 17. 7. 2003 v klubu Virpesys ve Vilniusu. Houba pravděpodobně hrála první, po ní vystoupily finské kapely Hero Dishonest a Echo Is Your Love.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-hero-dishonest-echo-is-your-love-vilnius-virpesys-2003-07-17",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí datum, klub, město, všechny tři kapely a pravděpodobné pořadí."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze člena Houby popisuje odehraný koncert."
+      }
+    ]
   }
 ]
