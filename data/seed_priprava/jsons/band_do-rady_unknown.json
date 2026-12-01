@@ -4,18 +4,21 @@
     "key": "band-do-rady-unknown",
     "name": "Do řady!",
     "name_normalized": "do rady",
-    "country": null,
-    "country_code": null,
-    "city": null,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Bílina",
     "city_id": null,
-    "genres": [],
-    "genre": null,
+    "genres": [
+      "punk",
+      "punk rock"
+    ],
+    "genre": "punk rock",
     "genre_id": null,
-    "classification": "unclassified",
-    "description": "Účinkující na festivalu Barvy léta / Tři sestry XX let Open Air v Praze-Džbáně v roce 2005. Země původu, žánr a další biografické údaje nejsou v použitých pramenech ověřeny.",
-    "website_url": null,
-    "facebook_url": null,
-    "bandzone_url": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Česká punková kapela založená v roce 1987 Vladimírem Volmanem po rozpadu V3S. Vznikla mezi Prahou a Bílinou; od léta 1989 působila v Podkrušnohoří. Její raný styl bývá označován jako skunx, kombinující punk 77 a oi!/street punk.",
+    "website_url": "http://www.dorady.cz/",
+    "facebook_url": "https://www.facebook.com/",
+    "bandzone_url": "https://bandzone.cz/dorady",
     "instagram_url": null,
     "youtube_url": null,
     "bandcamp_url": null,
@@ -23,26 +26,80 @@
     "phone": null,
     "email": null,
     "logo_url": null,
-    "aliases": [],
-    "formed": null,
+    "aliases": [
+      "Do Rady",
+      "Do Řady"
+    ],
+    "formed": 1987,
     "members": [],
-    "discography": [],
+    "discography": [
+      "Join the Army?! (1991, LP)",
+      "Amnestie (1995)",
+      "Vojenský 3-nápravový speciál (2002)",
+      "Neber to osobně... (2005)",
+      "XX Live DVD+CD (2009)",
+      "3v1 (2010, split se Šanov 1 a Čertůf punk)",
+      "Myslím to upřímně (2014)",
+      "Vidím to nadějně! (2026)"
+    ],
     "event_ids": [
       "event-hubert-machane-barvy-leta-dzban-2005-05-20-21"
     ],
     "sources": [
       {
-        "source_key": "source-barvy-leta-2005-radio-prague",
-        "role": "contemporary_event_listing",
+        "source_key": "source-do-rady-ct-bigbit",
+        "role": "historical_profile",
+        "supports": [
+          "formed",
+          "city",
+          "genre",
+          "members",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-bandzone",
+        "role": "official_band_profile",
         "supports": [
           "name",
+          "city",
+          "genre",
+          "formed",
+          "bandzone_url",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-bandzone-history",
+        "role": "band_interview",
+        "supports": [
+          "formed",
+          "members",
+          "discography",
           "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-radio-wave",
+        "role": "radio_interview",
+        "supports": [
+          "formed",
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-frontman-2026",
+        "role": "album_review",
+        "supports": [
+          "discography",
+          "genre"
         ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": null
+    "notes": "Profil byl převzat z dřívějšího účinkujícího záznamu band-do-rady-unknown a nyní identifikován jako česká punková kapela Do řady! z Bíliny. Založení 1987 potvrzuje ČT Bigbít i profil kapely. ČT Bigbít popisuje první koncert v listopadu 1987 v Národním domě v Praze, Frühlingfest v Berlíně na jaře 1988, vystoupení na Jarocin 1988, Punkeden na Žofíně v říjnu 1989 a turné Stage Diving 89 s The Crime Gang Bang. U prvních koncertů nejsou doložena přesná data; město nebo festival bez potvrzeného konkrétního prostoru se nepřevádí na venue. Bandzone uvádí současné působiště Bílina a diskografii včetně alba Vidím to nadějně! (2026). V existujícím eventu Barvy léta 2005 je Do řady! uvedena v prvním dni programu; dřívější popisek profilu, který spojoval kapelu s druhým dnem a Hubertem Macháně, byl nepřesný a byl nahrazen."
   }
 ]
