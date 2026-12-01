@@ -2977,5 +2977,74 @@
         "evidence": "Dobová recenze člena Houby potvrzuje odehrání koncertu."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-kulturni-zrizenost-bandzone",
+    "url": "https://bandzone.cz/kulturnizrizenost?at=info",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Kulturní zřízenost – profil kapely a historie",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí kapelu z Třemošnice, založení v roce 2001, aktivní působení od roku 2003 a styl pohoda-punk; biografie popisuje pozdější posun ke grunge-punku.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-kulturni-zrizenost-unknown",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Bandzone profil a biografie kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-like-fool-official-bio",
+    "url": "https://www.likefool.cz/bio",
+    "url_hash": null,
+    "domain": "likefool.cz",
+    "title": "Like Fool – oficiální biografie",
+    "source_type": "official_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální biografie uvádí Hodonín, vznik na podzim 1994, styl Fool Core a turné s Waltari, Insanií, Arakainem a Dark Gamballe; kapela předskakovala Anthrax.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-like-fool-unknown",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Oficiální biografie kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-like-fool-bandzone",
+    "url": "https://bandzone.cz/likefool",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Like Fool – Bandzone profil",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí Hodonín, crossover-metalový styl a vznik kapely na jaře 1995.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-like-fool-unknown",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Bandzone profil kapely."
+      }
+    ]
   }
 ]
