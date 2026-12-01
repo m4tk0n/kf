@@ -233,6 +233,6 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 - Z archivu a dalších potvrzených programů Dimenzia X doplněny Stupavar Brewing Punk (20. 3.), Soya fest! (6. 6.), M.D.C./Barackca/Dimenzia X (14. 5.), Benefit pre Vlka v KC Kláštor (6. 11.) a Benefit pre VLKa v Collosseum (7. 11.). Punkáči deťom už v seedu byl, nebyl znovu založen.
 - PUNKGEN fotogalerie z 7. 11. potvrzuje skutečné konání a fotografie všech tří kapel; ostatní nové event_status zůstávají unknown.
-- Přes Godnoise přidán Metla fest 6 (15. 8., Dubňany). Programové zdroje se rozcházejí v účinkujícím MÄRNØ vs Slavenkust a v adrese místa Hodonínská 1680 vs Sportovní 1766; obě varianty jsou poznamenány, účasti zůstávají announced.
+- Přes Godnoise přidán Metla fest 6 (15. 8., Dubňany). Aktualizovaný performer list SMS Ticket a RegionHodonínsko/Kultura365 uvádějí Slavenkust; pouze starší textový popis SMS Ticketu zmiňuje MÄRNØ. Adresa se rozchází mezi Hodonínskou 1680 a Sportovní 1766.
 - Nově doplněny profily Slobodná Európa, Švablast, Barackca, M.D.C., VBPS, My o vlkoch, Causa Motiva, Catastrofy, Malignant Tumour, Anti Anti Anti, Disfigured Corpse, Glejt a Slavenkust. Nová místa: Nová Cvernovka, Collosseum Club, KC Kláštor, Přírodní areál Dubňany a SoyaHaus.
 - Otevřeny další průchody pro Slobodná Európa, My o vlkoch, Glejt a VBPS; pokračovat v archivech Dimenzia X/Godnoise a ověřit Soya fest a Metla fest. Žádný produkční import.
