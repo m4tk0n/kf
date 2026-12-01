@@ -65,28 +65,45 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Oficiální historie obsahuje samostatné ročníkové přehledy 2020–2025 a uvádí kontakt kapely.",
+    "page_excerpt": "Oficiální historie obsahuje samostatné ročníkové přehledy 2020–2025; tato stránka sama nedokládá kontaktní údaje.",
+    "reliability": "high",
+    "links": [],
+    "notes": "Oficiální ročníkové texty popisují koncertní aktivitu a turné; nejsou samy o sobě úplným seznamem jednotlivých koncertů."
+  },
+  {
+    "type": "source",
+    "key": "source-vision-days-official-contact",
+    "url": "https://www.visiondays.cz/",
+    "url_hash": null,
+    "domain": "visiondays.cz",
+    "title": "Vision Days – oficiální web a kontakt",
+    "source_type": "official_website",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web uvádí kontaktní e-mail vision.days@email.cz a telefon +420 604 579 351.",
     "reliability": "high",
     "links": [
       {
         "entity_key": "band-vision-days-cz",
         "entity_type": "band",
         "field_name": "website_url",
-        "evidence": "Jde o stránku v oficiální doméně kapely visiondays.cz."
+        "evidence": "Oficiální web kapely je na doméně visiondays.cz."
       },
       {
         "entity_key": "band-vision-days-cz",
         "entity_type": "band",
         "field_name": "email",
-        "evidence": "Oficiální stránka uvádí kontaktní e-mail vision.days@email.cz."
+        "evidence": "Oficiální web uvádí vision.days@email.cz."
       },
       {
         "entity_key": "band-vision-days-cz",
         "entity_type": "band",
         "field_name": "phone",
-        "evidence": "Oficiální stránka uvádí telefon +420 604 579 351."
+        "evidence": "Oficiální web uvádí +420 604 579 351."
       }
     ],
-    "notes": "Oficiální ročníkové texty popisují koncertní aktivitu a turné; nejsou samy o sobě úplným seznamem jednotlivých koncertů."
+    "notes": "Kontaktní údaje jsou doloženy domovskou stránkou, nikoli samostatnou stránkou historie kapely."
   }
 ]
