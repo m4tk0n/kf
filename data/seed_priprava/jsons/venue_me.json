@@ -1,0 +1,78 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-melodka-brno",
+    "name": "Melodka",
+    "name_normalized": "melodka",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Pisárecká 525/7a",
+    "postal_code": "603 00",
+    "latitude": 49.1913998,
+    "longitude": 16.5649554,
+    "website_url": "https://www.melodka.cz/",
+    "facebook_url": null,
+    "phone": "+420 733 669 731",
+    "email": "melodka.produkce@gmail.com",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub Melodka, původně hudební vinárna Melodie založená v roce 1929. Současné působiště je v areálu bývalého brněnského Střeláku na adrese Pisárecká 525/7a; klub zde znovu otevřel v březnu 2026. Historická působiště: Kounicova 20 (v budově stadionu Sokola Brno I; klub zde působil od roku 1929 do 30. 12. 2023, tedy přibližně 94 let); Palackého třída 148 (dočasné prostory v bývalé Bavorské pivnici, od 12. 1. 2024 do 31. 10. 2025, přibližně 1 rok a 10 měsíců).",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": 350,
+    "opened_year": 1929,
+    "closed_year": null,
+    "confidence": "high",
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "official_club_history_current_contact_and_historical_sources",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-melodka-official-history",
+        "role": "official_venue_history",
+        "supports": [
+          "name",
+          "opened_year",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-melodka-official-contact",
+        "role": "official_current_contact",
+        "supports": [
+          "address",
+          "postal_code",
+          "phone",
+          "email",
+          "website_url"
+        ]
+      },
+      {
+        "source_key": "source-melodka-palackeho-opening-kultino",
+        "role": "historical_venue_period",
+        "supports": [
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-melodka-palackeho-closing-official",
+        "role": "historical_venue_period",
+        "supports": [
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-melodka-address-history-darkzin",
+        "role": "historical_venue_period_and_capacity",
+        "supports": [
+          "description",
+          "capacity"
+        ]
+      }
+    ],
+    "notes": "V seedu je jeden záznam klubu Melodka s aktuální adresou. Starší adresy a délky působení jsou uvedeny v popisu; nejsou vedeny jako samostatná místa. Současnou adresu přebíráme z oficiálního webu klubu (Pisárecká 525/7a); Darkzin uvádí pro stejný areál odlišné číslování Pisárecká 270/9, proto jej nepoužíváme jako aktuální adresu.",
+    "event_ids": []
+  }
+]
