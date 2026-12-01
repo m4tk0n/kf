@@ -253,7 +253,8 @@
       "event-houba-presov-bunker-2007-09-28",
       "event-houba-nebezpecie-padu-proti-srsti-sakumprask-zilina-kozel-pub-2007-09-29",
       "event-do-rady-20-let-bilina-2007-09-01",
-      "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20"
+      "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20",
+      "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05"
     ],
     "sources": [
       {
@@ -479,6 +480,13 @@
       {
         "source_key": "source-houba-strakonice-2027-official-event",
         "role": "official_event_and_reschedule_notice",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-biograffs-dec-2026-official",
+        "role": "official_band_concert_archive",
         "supports": [
           "event_ids"
         ]
