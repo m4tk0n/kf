@@ -642,3 +642,15 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založeno historické venue Kavárna U Kina na adrese Brněnská 152, Tišnov podle reportu a místního katalogu. Založen profil Páté ruky.
 - Nový event je první hranou samostatné větve Panthenolu. Další krok: projít jeho koncertní archiv 2013–2026, rozšířit line-upy, místa a související kapely.
 - Aktuální počty: **27 kapel, 14 akcí, 10 míst, 0 turné, 68 zdrojů**. Produkční import neproveden.
+
+
+## Kontrola a oprava vazeb v seed katalogu (2026-12-01)
+
+- Provedena kontrola všech 14 eventů, 27 indexovaných kapel, 10 míst, 68 zdrojů a mapování `index.json`.
+- Všechny existující `bands[].band_key`, `venue_key` a `sources[].source_key` v eventech míří na existující záznamy. Odkazy na zdroje v profilech kapel a míst jsou v registru zdrojů.
+- Opraveny chybějící zpětné vazby `event_ids`: HNF → derniéra v Žaláku (11. 12. 1988); Aqva Silentia, Davová Psychóza, Hasiaci prístroj a Nekultura → PUNK PICNIC 15 (6. 8. 2022). U Nekultury a Aqva Silentia zůstává účast `announced`; doplnění identifikátoru akce nemění stupeň potvrzení účasti.
+- Všechny existující `event_ids` nyní odpovídají skutečným položkám `bands[]` v eventech; nebyla změněna žádná potvrzená/ohlášená účast ani stav akce.
+- Zjištěn neindexovaný soubor `undefined` s pracovním profilem Houba. Soubor používal nekompatibilní `sources[].key` místo `source_key` a odkazoval na zdroje, které v registru nebyly. Kandidát nebyl automaticky připojen k eventu: archiv Houby uvádí 28. 10. 2006 „Neziskovky neziskovkám II“, zatímco archiv Punk Floid a Bandzone uvádějí „III“. Rozpor je ponechán jako otevřený výzkumný úkol, bez vymyšlené venue nebo vazby.
+- Podklady k otevřenému kandidátu: https://archiv.houba.info/koncerty.php?odehrane=ano ; https://www.punkfloid.com/2006-archiv-koncertu ; https://bandzone.cz/punkfloid?at=gig&cd=1&gy=2006 .
+- Neindexovaný soubor `undefined` byl odstraněn z katalogové složky; informace potřebné k jeho bezpečnému obnovení jsou zachovány v tomto checkpointu a v `status.json`.
+- Počty indexovaných entit zůstávají 27 kapel, 14 akcí, 10 míst, 0 turné a 68 zdrojů. `index.json` zůstává beze změny, protože všechny katalogové entity jsou v něm již správně uvedeny. Produkční import nebyl proveden.
