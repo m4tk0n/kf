@@ -1,0 +1,101 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-amfiteater-banska-stiavnica",
+    "name": "Amfiteáter Banská Štiavnica",
+    "name_normalized": "amfiteaterbanskastiavnica",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Banská Štiavnica",
+    "address": "Novozámocká 1789/20/A, Banská Štiavnica",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní amfiteátr pod Novým zámkem, pořádá koncerty a festivaly.",
+    "operator": null,
+    "venue_type": "amphitheater",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-banska-stiavnica-2026-ajdnes",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-amfiteater-goout",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-amfiteatr-jihlava",
+    "name": "Amfiteátr Jihlava",
+    "name_normalized": "amfiteatrjihlava",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "address": "Březinovy sady, 586 01 Jihlava, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce Rock in 2026 podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "amphitheatre",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-rockin-jihlava-2026",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; další ověření provozovatelem zatím neprovedeno."
+  }
+]

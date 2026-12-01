@@ -1,0 +1,111 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-areal-hasicskeho-hriste-za-teplarnou",
+    "name": "Areál hasičského hřiště za teplárnou",
+    "name_normalized": "arealhasicskehohristezateplarnou",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brněnec",
+    "address": "Podlesí 9, 569 04 Brněnec",
+    "postal_code": "56904",
+    "latitude": 49.6331037,
+    "longitude": 16.5168888,
+    "website": "https://www.brnenecfest.cz/",
+    "website_domain": "brnenecfest.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Konkrétní areál hasičského hřiště za teplárnou, který Darkzin eviduje jako místo Brněnecfestu; festivalový web naviguje návštěvníky přes Mlýn Brněnec.",
+    "operator": null,
+    "venue_type": "outdoor_festival_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-brnenecfest-2026-darkzin-archive",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-venue-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-official-transport",
+        "role": "official_event_information",
+        "supports": [
+          "description"
+        ]
+      }
+    ],
+    "verification_level": "event_archive_and_venue_profile_and_official_event_information",
+    "notes": "Promogogo uvádí jinou adresu Areál firmy Composite Components, Brněnec 55. Nejsou sloučeny bez důkazu totožnosti. GPS Mlýna Brněnec není použita jako GPS pódia."
+  },
+  {
+    "type": "venue",
+    "key": "venue-areal-kutilka-cesky-brod",
+    "name": "Areál Kutilka",
+    "name_normalized": "arealkutilka",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Český Brod",
+    "address": "Na Kutilce, 282 01 Český Brod, Czechia",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Místo konání koncertní akce podle detailu Darkzin.",
+    "operator": null,
+    "venue_type": "sports_ground_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-brod-1995-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": "Adresa převzata z detailu akce Darkzin; samostatné potvrzení provozovatelem zatím neprovedeno."
+  }
+]

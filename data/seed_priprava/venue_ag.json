@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-agrokomplex-nitra",
+    "name": "Agrokomplex Nitra",
+    "name_normalized": "agrokomplexnitra",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Nitra",
+    "address": "Výstavná 4, 949 01 Nitra",
+    "postal_code": "949 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://agrokomplex.sk/",
+    "website_domain": "agrokomplex.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Národní výstaviště a rozsáhlý venkovní areál využívaný pro festivaly.",
+    "operator": null,
+    "venue_type": "exhibition_grounds",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slizovica-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-agrokomplex-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  }
+]

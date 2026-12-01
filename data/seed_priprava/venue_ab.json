@@ -61,5 +61,62 @@
     ],
     "verification_level": "official_event_and_venue_profile",
     "notes": "Přesné číslo popisné ani GPS nebyly spolehlivě ověřeny; adresa je ponechána na úrovni ulice."
+  },
+  {
+    "type": "venue",
+    "key": "venue-abc-klub-pardubice",
+    "name": "ABC Klub",
+    "name_normalized": "abcklub",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Pardubice",
+    "address": "Štolbova 2665, 530 02 Pardubice",
+    "postal_code": "53002",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.abcklub.cz/",
+    "website_domain": "abcklub.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 777 270 328",
+    "email": "david@abcklub.cz",
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v Pardubicích, každoroční místo festivalu Krásný Volant fest.",
+    "operator": "Rype s.r.o.",
+    "venue_type": "music_club",
+    "capacity": 1200,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.98,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-krasny-volant-fest-2026-smsticket",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-krasny-volant-fest-2026-abc-klub",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "phone",
+          "email",
+          "website",
+          "operator",
+          "capacity"
+        ]
+      }
+    ],
+    "verification_level": "ticketing_listing_and_official_venue_profile",
+    "notes": "Oficiální web uvádí maximální kapacitu 1200 osob při hudební party."
   }
 ]
