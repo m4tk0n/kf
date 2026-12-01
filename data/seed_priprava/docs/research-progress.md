@@ -930,3 +930,15 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno pět zdrojů. Otevřen úkol pro úplný průchod koncertního archivu XIII. století 2026, s důrazem na kontrolu existujících eventů a doplnění pouze chybějících vazeb.
 - Po dávce: 263 kapel, 132 akcí, 116 míst, 327 zdrojů. Produkční import zakázán.
 - Zdroje: https://goout.net/cs/xiii-stoleti/pzmmkgb/ ; https://www.darkzin.cz/shlednute-kapely/xiii-stoleti/ ; https://www.idnes.cz/kultura/hudba/xiii-stoleti-hrdinove-nove-fronty-petr-stepan.A220628_103026_hudba_jgo ; https://www.czechmusic.net/artist.php?id=2646-Pavel-Stepan&lang=CZ .
+
+
+## Hrdinové nové fronty – Zborná, 10 let punku a Rockfest ’87 (2026-12-01)
+
+- **2. 11. 1985 – Přehlídka punkových skupin, Zborná u Jihlavy:** potvrzeno jako první oficiální vystoupení HNF. Datum a místo uvádí iDNES v rozhovoru s Petrem Štěpánem; ČT Bigbít eviduje dochovaný záznam „Zborná 1985“ s HNF. Fyzický sál a další účinkující zůstávají neznámí. Přidán event `event-hnf-premiere-zborna-1985-11-02-jihlava`.
+- **4. 10. 1986 – 10 let punku:** kapelní historie Punk Schrott uvádí, že HNF zde naposledy uvedli program Válka. Město, místo a další line-up nejsou doloženy; ponecháno null. Přidán event `event-hnf-10-let-punku-1986-10-04`.
+- **24.–26. 4. 1987 – Rockfest ’87:** přidán samostatný vícedenní festival v Paláci kultury v Praze. PHR a archivní live záznam potvrzují vystoupení HNF; popis nahrávky uvádí 24. 4. jako den setu, ale není potvrzen primárním programem. Fotogalerie Punk.cz zachycuje také FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A; program není úplný. Přidán event `event-rockfest-87-1987-04-24-26-praha`.
+- Přidán samostatný záznam budovy Paláce kultury (`venue-palac-kultury-praha`), odlišený od již existujícího Malého sálu, a minimální profil Modrých Tanků (`band-modry-tanky`). Identita Modrých Tanků zůstává neověřená.
+- U Punk Picnic 15 (6. 8. 2022) doplněn Mirek Paleček jako baskytarista živého návratu HNF. Návrat 2021 byl studiovým projektem, nikoli doloženým veřejným koncertem. Ve veřejně dohledaných zdrojích nebyl nalezen další živý koncert HNF po Punk Picnic 15.
+- Po dávce: **264 kapel, 135 akcí, 117 míst, 335 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Otevřené úlohy: dohledat sál a kompletní line-up Zborné; určit místo akce 10 let punku; rozklíčovat koncertní šňůru HNF 1987 a premiéru Obyčejných hrdinů; dohledat datum a line-up Live Brno-Musilka 1988; ověřit identitu Modrých Tanků.
+- Zdroje: https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv ; https://www.punk.cz/index.asp?menu=3&record=10272 ; https://www.punk.cz/index.asp?menu=1852&record=7972 ; https://www.dvorana-rakovnik.cz/z-historie-bigbitu-na-rakovnicku-61.html ; https://www.punkrock.cz/hrdinove-nove-fronty---punk-a-pogo-rockfest-87/ ; https://www.youtube.com/watch?v=31ngZv_biJo ; https://www.praguecc.cz/ .
