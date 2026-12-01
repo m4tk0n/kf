@@ -1065,3 +1065,10 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - **10. 1. 1997 – Plzeň, Klub C:** archiv odehraných koncertů uvádí Do řady! a Jaksi Taksi. Zapsán celý line-up Totální nasazení + Do řady! + Jaksi Taksi. Plzeňský dobový tisk z května 1998 identifikuje rockový klub C jako „Céčko“; adresa není doložena.
 - **12. 9. 1998 – Lom u Litvínova:** archiv uvádí open-air festival na fotbalovém hřišti s Do řady! a No Feeling. Zapsán line-up Totální nasazení + Do řady! + No Feeling. Konkrétní hřiště není identifikováno, proto event nemá venue_key.
 - Obě položky pocházejí ze sekce odehraných koncertů Totálního nasazení a mají `event_status: occurred`.
+
+
+### První průchod koncertní historií 2000–2005 (1. 12. 2026)
+
+- Provedeno cílené vyhledávání přímých zmínek o koncertech Do řady! po jednotlivých letech 2000, 2001, 2002, 2003, 2004 a 2005, včetně dotazů na Bandzone a doménu dorady.cz.
+- V tomto průchodu nebyla nalezena další konkrétní akce s ověřitelným datem, místem a line-upem. Nejde o důkaz, že kapela v daném období nekoncertovala; jde pouze o výsledek prohledaných veřejných zdrojů.
+- Další krok: dohledat primární programy, plakáty, fotografie a rozhovory pro roky 2000–2005; poté doplnit dosud neprozkoumaná období 1993–1996 a 2006–2007. Zachovat limit dvou hran.
