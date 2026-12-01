@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 45,
-    "events": 18,
-    "venues": 15,
-    "sources": 81
+    "bands": 53,
+    "events": 19,
+    "venues": 16,
+    "sources": 91
   },
   "completed_paths": [
     {
@@ -417,10 +417,52 @@
       "description": "Prohledat koncertní archiv The Fialky a navazující punkové akce."
     },
     {
+      "key": "expand-bratislavske-dievcata-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Bratislavské Dievčatá a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
+      "key": "expand-totalni-nasazeni-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Totální nasazení a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
+      "key": "expand-sps-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv SPS a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
+      "key": "expand-mzh-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv MZH a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
+      "key": "expand-synove-vycepu-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Synové výčepu a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
+      "key": "expand-degradace-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Degradace a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
+      "key": "expand-tri-sestry-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Tři sestry a navázat přes další relevantní české a slovenské akce; nově objeveno v line-upu Tři sestry 41 let Open Air 2026."
+    },
+    {
       "key": "expand-vision-days-remaining-2026-archive",
       "depth": 3,
       "status": "open",
-      "description": "Pokračovat ve zbývajícím archivu Vision Days 2026. Nově ověřena účast na Tři sestry 41 let Open Air (22.–23. 5., celý line-up a čas Vision Days 17:05–17:50, skutečné odehrání potvrzeno oficiálním videem); zdroje uloženy. Následuje založení eventu a venue a poté další termíny."
+      "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 12.–14.6. Moták; 20.6. Rock for JK Manětín; 26.6. Punk Fest Hnačov; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 30.7. Totáči & Vision Days; 15.8. Világoš fest; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
     }
   ],
   "notes": [
@@ -437,6 +479,7 @@
     "Přidány tři další akce z archivu Drtimosaz: Kravál v Tachovský 31. 1., PUNKOVÝ ŽNĚ vol.3 9. 5. a Podzimní bouře 14. 11. 2026. U Punkových žní Bandzone uvádí devět kapel, report potvrzuje osm; Bijolit zůstává announced. U Podzimní bouře Bandzone uvádí čtyři kapely, report potvrzuje tři; Bijolit zůstává announced.",
     "Festival na ulici 2026 (14.–22. 8.) zůstává otevřenou úlohou, protože program zahrnuje osm scén a 142 vystoupení; nebyl vytvořen neúplný festivalový event.",
     "Z archivu Vision Days byly zpracovány koncerty 23. 1. (Dům kultury Ústí), 14.–15. 3. (Punkáči na sněhu fest V.) a 18. 4. (KD Nová Role), vždy s úplným line-upem a časy, pokud je zdroj uvádí.",
-    "Darkzin uvádí vznik Vision Days 1990, GoOut 1993; formed zůstává null kvůli rozporu."
+    "Darkzin uvádí vznik Vision Days 1990, GoOut 1993; formed zůstává null kvůli rozporu.",
+    "Přidán festival Tři sestry 41 let Open Air 22.–23. 5. 2026 v A-parku Ledárny Braník: kompletní oficiální program 13 kapel, denní rozdělení a časy; Vision Days skutečně odehráli set 17:05–17:50 potvrzený oficiálním videem. Vytvořeno nové venue a osm nových kapelních profilů; všechny entity pending. U Bratislavské Dievčatá existuje odlišný seznam festivalových vystoupení se Zaseklý stroje, pořadatelský program tuto kapelu neuvádí; nezahrnuta do potvrzeného line-upu."
   ]
 }
