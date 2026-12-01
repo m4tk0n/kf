@@ -157,3 +157,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přidáno venue Areál u Kulturního domu Manětín; adresa/GPS ponechány neznámé.
 - Přidány čtyři nové kapely a otevřeny úlohy jejich další koncertní historie.
 - Produkční import neproveden.
+
+
+## Další uzel – Motákfest 2026 (1. 12. 2026)
+
+- Přidán dvoudenní event 12.–13. 6. 2026 v oficiálně uvedeném sportovním areálu Třebětice u Dačic, 17 kapel, kompletní program a časy.
+- Oficiální pořadatel potvrdil konání festivalu 16. 6. 2026; jednotlivá vystoupení zůstávají announced.
+- Opraven zjevný překlep data u sobotního programu (na stránce pořadatele je uvedeno 12.6., správně 13.6.).
+- Přidáno venue se souřadnicemi z oficiálního webu a 14 nových kapelních profilů; dvě prioritní punkové kapely dostaly vlastní úlohy dalšího výzkumu.
+- Produkční import neproveden.
