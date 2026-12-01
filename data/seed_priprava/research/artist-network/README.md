@@ -715,3 +715,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založeno venue Divadlo pod lampou, Havířská 11, Plzeň; oficiální web potvrzuje adresu a vznik hudebního klubu v roce 1990.
 - Beat Salon 1983: stále potvrzeno pouze pořadí Moped, Společenství Bédy Foltýna, Bon Pari; přesný termín a místo se nepodařilo doložit. Rozhovor s Karlem Šůchou nezávisle potvrzuje, že Společenství Bédy Foltýna skončilo druhé za Mopedem.
 - Otevřeno: dohledat úplný archiv Beat Salonu, post-event potvrzení koncertu 2014, rozpracovat samostatnou koncertní historii Znouzectnosti a pokračovat přes vazby na další příbramské/plzeňské kapely.
+
+
+## IQ:60 – koncertní návrat, dvojkoncert 2019
+
+- Z archivu Bandzone byly doplněny dva samostatné eventy dne **12. 10. 2019**: odpolední vystoupení na oslavách 50. výročí Gymnázia Komenského v Havířově (16:15–17:00) a večerní **Sokolík Rockfest 2019** ve Frýdku-Místku (od 18:00).
+- Následná reportáž na profilu kapely potvrzuje odehrání obou koncertů; u Sokolíku popisuje set IQ:60. Účasti jsou confirmed, eventy occurred.
+- Založena místa Gymnázium Komenského Havířov (adresa z oficiálního webu) a Klub Sokolík (adresa z místního katalogu; historická adresa v roce 2019 zatím není nezávisle potvrzena).
+- Line-up Sokolík Rockfestu zůstává částečný, protože použité zdroje neuvádějí úplný program. U školní oslavy není doložen další hudební program ani konkrétní sál.
+- Katalog: **16 kapel, 14 akcí, 7 míst, 0 turné, 33 zdrojů**. Produkční import neproveden.
