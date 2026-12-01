@@ -3,18 +3,71 @@
   "id": "00023",
   "identity_id": "00023",
   "name": "SPS",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "full_name": "Snížená pracovní schopnost",
+  "city": "Praha",
+  "country": "CZ",
+  "genres": [
+    "punk"
+  ],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://sps.litvinoff.cz/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/spspunk/"
+    }
+  ],
   "description": {
-    "period": null,
-    "text": "Profil založen na základě uvedení kapely v programu Brněnecfestu XXVI (2027). Další biografické údaje zatím nejsou ověřeny."
+    "period": "1988-",
+    "text": "Pražská punková skupina založená v roce 1988 bývalými členy kapely Defekt. Zkratka SPS znamená Snížená pracovní schopnost. Zakládajícím a dlouhodobým členem je kytarista a zpěvák Zdeněk „Krkavec“ Růžička. Současná sestava podle oficiálního webu: Zdeněk Růžička (kytara, zpěv), Jan Sklenář (basa, zpěv), Petr Čepelák a Marek Vácha."
   },
+  "discography": [
+    {
+      "year": 1989,
+      "title": "Odplata",
+      "type": "demo"
+    },
+    {
+      "year": 1992,
+      "title": "Jsme v hajzlu",
+      "type": "studio_album"
+    },
+    {
+      "year": 1993,
+      "title": "Podivný dědictví",
+      "type": "studio_album"
+    },
+    {
+      "year": 1995,
+      "title": "God Save The President",
+      "type": "studio_album"
+    },
+    {
+      "year": 2005,
+      "title": "Před popravčí četou",
+      "type": "studio_album"
+    },
+    {
+      "year": 2008,
+      "title": "Století chaosu",
+      "type": "studio_album"
+    },
+    {
+      "year": 2011,
+      "title": "Útěk z reality",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://collaborate.darkzin.cz/seznam-novych-akci/brnenecfest-xxvi-aneb-punkovej-klystyr-2027/",
-      "note": "Program Brněnecfestu XXVI z 12. 11. 2026 potvrzuje účast kapely."
+      "url": "https://sps.litvinoff.cz/_kapela.html",
+      "note": "Oficiální historie SPS od roku 1988, význam zkratky, personální vývoj a aktuální sestava."
+    },
+    {
+      "url": "https://www.hudebniknihovna.cz/sps.html",
+      "note": "Profil kapely, původ v Praze, žánr, význam zkratky a diskografie."
     }
   ]
 }

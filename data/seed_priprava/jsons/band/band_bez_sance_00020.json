@@ -3,18 +3,72 @@
   "id": "00020",
   "identity_id": "00020",
   "name": "Bez Šance",
-  "city": null,
-  "country": null,
-  "genres": [],
-  "urls": [],
+  "city": "Police nad Metují",
+  "country": "CZ",
+  "genres": [
+    "punk",
+    "punk'n'roll"
+  ],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.bezsance.com/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/bezsancepunk/"
+    }
+  ],
   "description": {
-    "period": null,
-    "text": "Profil založen na základě účasti na Brněnecfestu 2026. Další biografické údaje zatím nejsou ověřeny."
+    "period": "2014-",
+    "text": "Česká punková kapela z Police nad Metují, založená v roce 2014. Sama svůj styl označuje jako punk’n’roll. Zakládající sestavu tvořili Ondřej Hornych (baskytara, zpěv), Petr Samuel Zuda (zpěv, kytara) a Jan Dostál (bicí); v roce 2023 se přidal Petr Michal (kytara, zpěv)."
   },
+  "discography": [
+    {
+      "year": 2017,
+      "title": "To je boj!",
+      "type": "studio_album"
+    },
+    {
+      "year": 2019,
+      "title": "Končíš kámo",
+      "type": "studio_album"
+    },
+    {
+      "year": 2021,
+      "title": "Ra-dost",
+      "type": "studio_album"
+    },
+    {
+      "year": 2023,
+      "title": "Zdrhnout",
+      "type": "studio_album"
+    },
+    {
+      "year": 2024,
+      "title": "Výběr mezi spodinou – nové písně",
+      "type": "compilation"
+    },
+    {
+      "year": 2025,
+      "title": "Terapie",
+      "type": "studio_album"
+    },
+    {
+      "year": 2026,
+      "title": "Akční nabídka",
+      "type": "studio_album"
+    },
+    {
+      "year": 2026,
+      "title": "Bez Šance",
+      "type": "studio_album"
+    }
+  ],
   "sources": [
     {
-      "url": "https://www.lacultura.cz/brnenecfest-xxv-jubilejni-rocnik-punkoveho-festivalu-opet-rozbouri-brnenec/tiskova-zprava/",
-      "note": "Tisková zpráva k Brněnecfestu XXV; potvrzuje účast kapely a program festivalu 4. 7. 2026."
+      "url": "https://www.bezsance.com/",
+      "note": "Oficiální web: původ v Police nad Metují, rok vzniku, sestava, styl a přehled alb i nových skladeb."
     }
   ]
 }
