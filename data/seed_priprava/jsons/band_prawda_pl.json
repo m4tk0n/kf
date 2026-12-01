@@ -28,75 +28,137 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-hubert-machane-antifest-svojsice-2002-08-02",
-      "event-prawda-kamenna-u-jihlavy-1999-06-19",
-      "event-prawda-houba-trebic-kd-borovina-2002-09-27",
-      "event-prawda-fest-pod-parou-moravska-trebova-2007-08-17",
-      "event-prawda-rock-na-valniku-slany-2007-08-30",
+      "event-prawda-babice-u-pacienta-2001-10-20",
       "event-prawda-barrak-music-hrad-ostrava-2021-07-03",
-      "event-prawda-rock-na-valniku-slany-2002-08-31"
+      "event-prawda-cecek-39-birthday-havlickuv-brod-2018-06-02",
+      "event-prawda-fest-pod-parou-moravska-trebova-2007-08-17",
+      "event-prawda-fest-pod-parou-trutnov-2022-07-28",
+      "event-prawda-fest-pod-parou-vyskov-2020-08-13",
+      "event-prawda-fogo-fest-lesnice-2026-05-16",
+      "event-prawda-houba-trebic-kd-borovina-2002-09-27",
+      "event-prawda-kamenna-u-jihlavy-1999-06-19",
+      "event-prawda-rock-na-valniku-slany-2002-08-31",
+      "event-prawda-rock-na-valniku-slany-2007-08-30",
+      "event-prawda-roxor-havlickuv-brod-2002-09-28",
+      "event-prawda-ska-punk-night-vrchlabi-2022-09-02",
+      "event-prawda-vagon-havlickuv-brod-1999-04-08"
     ],
     "sources": [
       {
         "source_key": "source-antifest-2002-freedland",
-        "role": "historical_festival_program",
+        "role": "historical_event_research",
         "supports": [
-          "name",
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-kamenna-1999",
-        "role": "band_concert_archive",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-trebic-2002",
-        "role": "band_concert_archive",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-podparou-2007",
-        "role": "historical_festival_program",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-podparou-2007-ctk",
-        "role": "contemporary_press_coverage",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-rock-valnik-2007",
-        "role": "contemporary_festival_program",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-barrak-2021",
-        "role": "official_festival_program",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-barrak-2021-press",
-        "role": "contemporary_press_coverage",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
       },
       {
         "source_key": "source-prawda-rock-valnik-2002",
-        "role": "municipal_historical_chronicle",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-cecek-history",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-trebic-review-2002",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-cecek-birthday-2018",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-podparou-2020-bandzone",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-podparou-2020-report",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-podparou-2022",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-ska-punk-night-2022",
+        "role": "historical_event_research",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-fogo-2026",
+        "role": "historical_event_research",
         "supports": [
           "event_ids"
         ]
@@ -105,6 +167,6 @@
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Identita odpovídá polské kapele Prawda z Wrocławi. Doložená vystoupení v ČR: Kamenná u Jihlavy (1999), Třebíč – KD Borovina (2002), Antifest Svojšice (2002), Fest Pod Parou (2007), Rock na Valníku (2007) a Barrák Music Hrad Ostrava (2021). Údaj o vystoupení na Pod Parou 2020/2022 byl odstraněn, protože nebyl ověřen."
+    "notes": "Doložená vystoupení v ČR: Havlíčkův Brod (1999), Kamenná u Jihlavy (1999), Babice u Havlíčkova Brodu (2001), Antifest Svojšice (2002), Rock na Valníku Slaný (2002 a 2007), Třebíč (2002), Havlíčkův Brod (2002), Fest Pod Parou (2007, 2020 a 2022), Cecek 39. Birthday Fest (2018), Barrák Music Hrad Ostrava (2021), Ska Punk Night Vrchlabí (2022) a FO.GO Fest Lesnice (2026). Zatím nebylo nalezeno spolehlivé potvrzení vystoupení na Slovensku. Dříve uvedený rok 2008 pro Pod Parou je chybný; Prawda tam doloženě hrála v roce 2007."
   }
 ]
