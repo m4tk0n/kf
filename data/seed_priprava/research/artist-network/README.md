@@ -1121,3 +1121,22 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - **14. 12. 2019 – Pankrác u Nýřan, 20:00.** Archiv S.A.S. uvádí Do řady!, N.V.Ú., P.V.A., S.A.S. a T.B.N. Venue zůstává nepropojeno, protože zdroj uvádí pouze obecné označení hostinec.
 - Doplněno 18 minimálních profilů spoluúčinkujících, 8 historických venues a reciproční vazby event–band; existující profily Do řady!, S.A.S., Zputniku, Legalizace, N.V.Ú. a dalších byly doplněny o event_ids. Indexové cesty pro roky 2016–2019 byly ověřeny a opraveny. Produkční import neproveden.
 - Další krok: pokračovat koncertními archivy Do řady! v letech 2020–2026 a následně se vrátit k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve zůstává 2 hrany.
+
+
+### Do řady! – koncerty a festivaly 2020–2024 + otevřené stopy 2022–2026 (doplněno 1. 12. 2026)
+
+- **4. 3. 2020 – The Vibrators + Do řady!, Klub 007 Strahov, Praha, 19:30.** Archiv označuje koncert za proběhlý; založen event se dvěma účinkujícími a venue Klub 007 Strahov.
+- **25. 11. 2022 – A bude hůř + Do řady!, Klub 007 Strahov, Praha, 19:00.** GoOut uvádí oba účinkující a přesné místo; založen event.
+- **21. 1. 2023 – Do řady! + Legalizace + Smötli Crüe, Hvjezda, Teplice.** Archiv Legalizace potvrzuje tři kapely.
+- **4. 3. 2023 – První Otovický punk, La Sahula, Otovice, 20:00.** Dobové oznámení potvrzuje kompletní line-up !V.V.Ú., Do řady! a Leniwiec.
+- **25. 3. 2023 – Legalizace + Do řady! + Chyba 404, Klub Máčko, Karlovy Vary, 19:00–00:00.** Archiv Legalizace potvrzuje line-up a čas.
+- **17. 6. 2023 – Miki Rock Fest, Horní Jiřetín, 13:00–23:55.** Festivaly.eu uvádí Motorband, Do řady!, Deathonar, Doupov, Legalizaci, Libido Challenge, PLÁN TO KILL, Player a Poppy Seed Grinder. Archiv Legalizace uvádí místo Player kapely Extaze a Fatal Punishment. V seed je zachována sjednocená množina 11 jmen a všem účastem zůstává scheduled; rozpor není rozhodnut domněnkou.
+- **13. 7. 2024 – Driák + Do řady! + Legalizace, Poniklá.** Archiv Legalizace potvrzuje tři kapely; konkrétní prostor není uveden, proto venue_key zůstává null.
+- **30. 11. 2024 – O 5 Do Řady na Hvjezdě, Teplice, 19:00–07:00.** Archiv Legalizace uvádí samostatný koncert Do řady! v již existujícím klubu Hvjezda.
+- **13. 12. 2024 – Vánoční punk, Huháč, Chomutov, 20:00–23:55.** Line-up Do řady!, Niobe a Ztráta Času.
+- **28. 12. 2024 – Berlin Blackouts + Do řady!, Baronka, Litoměřice.** Archiv Legalizace a klubový archiv potvrzují datum, místo a oba účinkující.
+- **28. 9. 2024 – Erstausgabe + Do řady! + MZH, Klub 007 Strahov, Praha.** Založen také zrušený event; stav je cancelled a účasti jsou cancelled, nikoli odehrané.
+- Doplněno 17 minimálních profilů spoluúčinkujících, 6 venues, reciproční vazby event–band a zdrojové vazby. Index cest pro roky 2020, 2022, 2023 a 2024 byl ověřen. Produkční import neproveden.
+- **Otevřené stopy bez založení eventu:** Do řady! má video z Fest Pod Parou 2022 (29. 7. 2022), ale katalog uvádí 48 kapel a kompletní line-up nebyl přepsán; video z Izerbejdzan Punk Eko Festu v Pobiedně (25. 8. 2023) potvrzuje vystoupení, ale chybí kompletní line-up a přesné místo. Obě stopy jsou uloženy jako zdroje, nikoli jako neúplné eventy.
+- **Konflikt pro 12. 12. 2026:** jeden listing uvádí Punková třicítka v Hospoda Tachovská v Plzni od 16:00 se sedmi kapelami; druhý uvádí Punk & Oi! Advent v Bartholomeus v Teplicích od 17:00 s devíti kapelami. Do řady! figuruje v obou, což je časově i geograficky rozporné. Oba zdroje jsou uložené jako pending; event zatím nebyl založen.
+- Další krok: vyřešit 2026 termín, dohledat úplný line-up pro Fest Pod Parou 2022 a Izerbejdzan 2023, poté pokračovat 2025–2026 a vrátit se k otevřeným rokům 2000–2005 a 1993–1996. Hloubka větve zůstává 2 hrany.
