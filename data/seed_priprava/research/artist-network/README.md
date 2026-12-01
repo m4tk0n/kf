@@ -476,3 +476,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - V `index.json` je pro tento účel mapa `discographies` (klíč kapely → soubor). Soubor se zakládá až při prvním ověřeném vydání.
 - Zdroje diskografie se evidují obvyklým způsobem v registru zdrojů a u profilu kapely; do položek diskografie se další metadata nepřidávají.
 - Produkční import zůstává zakázán.
+
+
+## Aqva Silentia – diskografie (2026-12-01)
+
+- Doplněna diskografie již evidované kapely `band-aqva-silentia` do `discography_aqva-silentia.json`.
+- Zapsáno pět doložených vydání: `Po nás potopa` (1997, MC), `Úděl Kassandry` (1998, MC), jeho CD vydání (1999, reedice), `Doba zrcadlová` (2003, CD) a `Otočte mapy` (2006, CD).
+- Roky a nosiče prvních tří alb dokládá dobová recenze Metalopolis; rok a nosič posledního alba dobová recenze Fobia zine. Kapelní profil na Punk.cz výslovně uvádí u `Úděl Kassandry` MC v září 1998 a CD-ROM v následujícím roce.
+- Reedice `Úděl Kassandry` je proto samostatná položka 1999 / CD / `reissue: true`. Remaster z roku 2003 není veden jako samostatná reedice, protože zdroj dokládá remastering, nikoli nové vydání na nosiči.
+- Přidány tři zdroje, indexována diskografie. Produkční import neproveden.
