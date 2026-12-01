@@ -1234,3 +1234,12 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Zdroj `source-radegast-ct-rytmicka-mladez` přidán do `source_radegast.json`.
 - Katalog po zápisu: **37 kapel, 30 akcí, 12 míst, 50 zdrojů, 0 turné**. Ověřeny indexové cesty, nové eventy, zpětné vazby Radegast → eventy a zdroje. Produkční import neproveden.
 - Další krok: dohledat konkrétní datum a úplný program ostravského krajského Rockfestu 1987; ověřit stopu KD Novodvorská v prosinci 1989; hledat další doložené koncerty Radegastu 1988–1993. Následně rozvinout nově objevené větve havířovsko-valmezské sítě (Katafalk, Středně rychlé šípy, Piráti klidných vod, Kmochova paralýza, Slepé střevo a další) do hloubky až 10 hran.
+
+## Radegast – Třanovice a otevřená stopa Rockfestu 1987 (2026-12-01)
+
+- Znovu prověřena dobová reportáž „Severní Morava taky žije“ ve Voknovinách 1988/04. Popisuje začátek října v Třanovicích, koncert od 19:00 v místním kulturním domě a pořadí sedmi kapel: PbK I, Adolf Morgenstern, Radegast, PBK & Blues, IQ:60, Brachyblast a Druhá směna kovošrotu.
+- Existující event `event-iq60-tranovice-showcase-unknown-year` byl doplněn o čas začátku 19:00 a celý doložený line-up; žádná duplicitní akce nevznikla. Rok zůstává null: bibliografický katalog řadí Voknoviny 4/1988 do ledna 1988, takže říjen 1987 je pravděpodobný, ale reportáž rok výslovně neuvádí. Přesný den také není doložen.
+- Nově prověřena fotogalerie Punk.cz „Rockfest – Palác kultury – Praha – 1987“. Popisek řadí fotografii Radegastu mezi snímky z pražského Rockfestu 1987. ČT však popisuje ostravské krajské kolo v prosinci 1987 a postup do pražského finále v dubnu 1988. Rozpor není vyřešen; přidán zdroj `source-radegast-punkcz-rockfest-1987` pouze jako otevřená stopa, nový event nebyl založen.
+- Přesné datum a úplný program ostravského krajského kola Rockfestu 1987 se nepodařilo dohledat. KD Novodvorská v prosinci 1989 zůstává jedinou neověřenou vzpomínkou návštěvníka Bandzone. Pro roky 1991–1993 nebyl nalezen další konkrétní koncertní termín; diskografie a existence kapely do roku 1993 samy o sobě konkrétní koncert nedokládají.
+- Aktuální katalog po zápisu: **37 kapel, 30 akcí, 12 míst, 51 zdrojů, 0 turné**. Index zdrojů aktualizován; produkční import neproveden.
+- Další krok: rozplést chronologii pražského Rockfestu 1987 versus ostravské krajské kolo; hledat dobové programy/ohlasy ostravského kola, ověřit KD Novodvorská a pokračovat po koncertních archivech 1988–1993. Poté rozvinout další havířovsko-valmezské kapely do hloubky 10 hran.
