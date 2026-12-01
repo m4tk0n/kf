@@ -62,5 +62,142 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "band",
+    "key": "band-vbps",
+    "name": "Vydrapená Bužírka Punk System",
+    "name_normalized": "vydrapenabuzirkapunksystem",
+    "country": "SK",
+    "country_code": "SK",
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.9,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-vbps-chvm",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "genre"
+        ]
+      }
+    ],
+    "notes": "Slovenský punkový projekt Michala Kaščáka; v programu KC Kláštor uveden také jako VBPS."
+  },
+  {
+    "type": "band",
+    "key": "band-vypsana-fixa",
+    "name": "Vypsaná fiXa",
+    "name_normalized": "vypsanafixa",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.68,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-majales-2026-official-artist-rider",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-hradecky-majales-darkzin",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-prazsky-majales-darkzin",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-brnensky-majales-darkzin",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-ostravsky-majales-darkzin",
+        "role": "event_lineup",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Zatím doložena účast v programu konkrétní akce; původ, samostatná identita a žánr nebyly v této větvi samostatně ověřeny."
   }
 ]
