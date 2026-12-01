@@ -1,0 +1,148 @@
+[
+  {
+    "type": "event",
+    "key": "event-oi-oi-hubert-machane-liberec-plamen-1985-spring",
+    "name": "Oi Oi Hubert Macháně – Klub mládeže SSM Plamen",
+    "name_normalized": "oi oi hubert machane klub mladeze ssm plamen",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "year": 1985,
+    "time_start": null,
+    "time_end": null,
+    "city": "Liberec",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-klub-mladeze-ssm-plamen-liberec",
+    "address": null,
+    "postal_code": null,
+    "description": "Na jaře 1985 vystoupil Moped v klubu SSM Plamen v Liberci; Oi Oi Hubert Macháně mu neoficiálně dělali předkapelu. Přesné datum není doloženo.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-moped-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_concert_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "retrospective_band_history",
+        "supports": [
+          "year",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-klub-plamen-tul-thesis",
+        "role": "historical_venue_research",
+        "supports": [
+          "venue_key",
+          "city"
+        ]
+      },
+      {
+        "source_key": "source-moped-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Zdroj uvádí jaro 1985, nikoli konkrétní den. Oi Oi Hubert Macháně hráli neoficiálně jako předkapela Mopedu; venue je identifikováno jako klub SSM Plamen."
+  },
+  {
+    "type": "event",
+    "key": "event-oi-oi-hubert-machane-liberec-dormitories-1986",
+    "name": "Oi Oi Hubert Macháně – derniéra na libereckých kolejích",
+    "name_normalized": "oi oi hubert machane derniéra liberecke koleje",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "year": 1986,
+    "time_start": null,
+    "time_end": null,
+    "city": "Liberec",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Derniéra první sestavy Oi Oi Hubert Macháně na libereckých kolejích na podzim 1986. Přesné datum ani konkrétní kolejní budova nejsou doloženy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_concert_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-oi-oi-hubert-machane-ct",
+        "role": "historical_band_profile",
+        "supports": [
+          "year",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "ČT Bigbít datuje derniéru na podzim 1986 na libereckých kolejích. Punk.cz uvádí konec sestavy v létě 1986; konkrétní den a přesný objekt nejsou ověřeny."
+  }
+]
