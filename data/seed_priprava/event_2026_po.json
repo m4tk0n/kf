@@ -103,5 +103,125 @@
     "verification_level": "bandzone_event_detail_and_artist_archive",
     "checked_at": "2026-12-01",
     "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-podzimni-boure-2026-11-14-plzen",
+    "name": "Podzimní bouře",
+    "name_normalized": "podzimniboure",
+    "event_type": "concert",
+    "date_from": "2026-11-14",
+    "date_to": "2026-11-14",
+    "time_start": "19:00:00",
+    "time_end": "23:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-hospoda-pod-kopcem-plzen",
+    "venue": "Hospoda Pod Kopcem",
+    "address": "Božkovské náměstí 101/18, Plzeň",
+    "postal_code": null,
+    "description": "Bandzone program místa uvádí Drtimosaz, Bijolit, Vypitý Lahváče a Pod stolem. Report popisuje tři vystupující: Vypitý Lahváče, Drtimosaz a Pod stolem; Bijolit je proto ponechán jako oznámený, nikoli potvrzeně odehraný.",
+    "official_url": null,
+    "organizer": "Danuška",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-drtimosaz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-drtimosaz-bandzone-archive-2026",
+          "source-podzimni-boure-report"
+        ]
+      },
+      {
+        "band_key": "band-bijolit",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-podzimni-boure-bandzone-listing",
+          "source-bijolit-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-vypity-lahvace",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-podzimni-boure-bandzone-listing",
+          "source-vypity-lahvace-bandzone-profile",
+          "source-podzimni-boure-report"
+        ]
+      },
+      {
+        "band_key": "band-pod-stolem",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-podzimni-boure-bandzone-listing",
+          "source-pod-stolem-bandzone-profile",
+          "source-podzimni-boure-report"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-podzimni-boure-report",
+        "role": "event_report",
+        "supports": [
+          "name",
+          "date_from",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-podzimni-boure-bandzone-listing",
+        "role": "venue_event_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-drtimosaz-bandzone-archive-2026",
+        "role": "artist_concert_archive",
+        "supports": [
+          "date_from",
+          "venue",
+          "event_status",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "event_report_and_bandzone_archives",
+    "checked_at": "2026-12-01",
+    "notes": "Rozpor v line-upu: report potvrzuje tři kapely, Bandzone program místa uvádí navíc Bijolit. Účast Bijolitu není nezávisle potvrzena."
   }
 ]

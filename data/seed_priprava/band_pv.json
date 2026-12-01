@@ -5,7 +5,7 @@
     "name": "P.V.A.",
     "name_normalized": "pva",
     "country": "CZ",
-    "country_code": null,
+    "country_code": "CZ",
     "city": "Plzeň",
     "city_id": null,
     "genres": [
@@ -13,7 +13,7 @@
     ],
     "genre": "punk-rock",
     "genre_id": null,
-    "description": null,
+    "description": "Plzeňská tříčlenná punk-rocková kapela.",
     "website": null,
     "website_domain": null,
     "website_verification_status": "unverified",
@@ -21,9 +21,9 @@
     "facebook_url": null,
     "facebook_verification_status": "unverified",
     "facebook_verified_at": null,
-    "bandzone_url": null,
-    "bandzone_verification_status": "unverified",
-    "bandzone_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/pva",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
     "phone": null,
     "phones": [],
     "email": null,
@@ -34,10 +34,10 @@
     "bandcamp_url": null,
     "spotify_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": "1994",
     "members": [],
     "classification": "priority_cz_sk_punk",
-    "confidence": 0.65,
+    "confidence": 0.93,
     "matched_band_id": null,
     "status": "pending",
     "sources": [
@@ -46,6 +46,25 @@
         "role": "event_lineup",
         "supports": [
           "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-pva-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-punkovy-zne-report",
+        "role": "event_report",
+        "supports": [
+          "formed",
           "event_participation"
         ]
       }

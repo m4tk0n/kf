@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Ověření profilů účinkujících PUNK FEST Mírovka",
+  "current_batch": "Drtimosaz – Kravál v Tachovský, PUNKOVÝ ŽNĚ vol.3 a Podzimní bouře",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 28,
-    "events": 12,
-    "venues": 10,
-    "sources": 47
+    "bands": 37,
+    "events": 15,
+    "venues": 12,
+    "sources": 63
   },
   "completed_paths": [
     {
@@ -94,6 +94,32 @@
         "band-drtimosaz",
         "event-stenly-fest-2026-06-13-plzen"
       ]
+    },
+    {
+      "root": "band-drtimosaz",
+      "depth": 2,
+      "path": [
+        "band-drtimosaz",
+        "event-punkovy-zne-vol-3-2026-05-09-zerovice",
+        "band-pva"
+      ]
+    },
+    {
+      "root": "band-drtimosaz",
+      "depth": 2,
+      "path": [
+        "band-drtimosaz",
+        "event-podzimni-boure-2026-11-14-plzen",
+        "band-bijolit"
+      ]
+    },
+    {
+      "root": "band-drtimosaz",
+      "depth": 1,
+      "path": [
+        "band-drtimosaz",
+        "event-kraval-v-tachovsky-2026-01-31-plzen"
+      ]
     }
   ],
   "integrity": {
@@ -133,7 +159,7 @@
       "key": "expand-drtimosaz-depth4",
       "depth": 4,
       "status": "open",
-      "description": "Prohledat koncertní archiv Drtimosaz a navázat přes relevantní akce."
+      "description": "Zbývá kompletně zpracovat Festival na ulici 2026; ostatní dohledané položky archivu Drtimosaz 2026 byly zpracovány nebo mají samostatné ověřovací úkoly."
     },
     {
       "key": "expand-stamp-out-system-depth4",
@@ -254,6 +280,66 @@
       "depth": 3,
       "status": "open",
       "description": "Prohledat koncertní archiv Od nás zázrak nečekej."
+    },
+    {
+      "key": "expand-indianska-rezervace-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Indiánské rezervace a další relevantní punkové akce."
+    },
+    {
+      "key": "expand-falesny-obvineni-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Falešný Obvinění a další relevantní punkové akce."
+    },
+    {
+      "key": "expand-bijolit-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Bijolitu a další relevantní punkové akce."
+    },
+    {
+      "key": "expand-svagruv-punk-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Švagrův Punk a další relevantní punkové akce."
+    },
+    {
+      "key": "expand-kt-bandits-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv KT Bandits a další relevantní punkové akce."
+    },
+    {
+      "key": "expand-dbh-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv D.B.H a další relevantní punkové akce."
+    },
+    {
+      "key": "expand-pod-stolem-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Pod stolem a další relevantní punkové akce."
+    },
+    {
+      "key": "process-festival-na-ulici-2026-full-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Zpracovat Festival na ulici 2026 jako vícedenní festival 14.–22. 8. se všemi scénami a kompletním programem; propojit Drtimosaz a S.A.S. a zařadit všechny účinkující."
+    },
+    {
+      "key": "verify-kraval-v-tachovsky-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat detail akce Kravál v Tachovský 31. 1. 2026 a ověřit úplný line-up; zatím je doložen archiv Drtimosaz a Od nás zázrak nečekej."
+    },
+    {
+      "key": "verify-podzimni-boure-bijolit",
+      "depth": 1,
+      "status": "open",
+      "description": "Ověřit, zda Bijolit skutečně vystoupil na Podzimní bouři 14. 11. 2026; Bandzone jej uvádí, report popisuje pouze tři jiné kapely."
     }
   ],
   "notes": [
@@ -266,6 +352,8 @@
     "S.A.S. má samostatné přímé zdroje pro zprávu po Dni horníků, archiv koncertů a oznámení VYVRHELLS V PARLÁČI.",
     "Přidán event Po nás potopa vol.3 17. 4. 2026; Bandzone uvádí účinkující Zákaz konzumace, Bulač a Štolwerk Děhylov. Rock Hill music club má ověřenou adresu 28. října 258/296.",
     "Přidán HARDCORE PUNK FEST 15. 8. 2026 v Rock Hill music clubu; Bandzone uvádí Antivirus (Brazílie), Khatano, Zákaz konzumace a Bulač. Khatano je metal-hardcore, proto zůstává unclassified.",
-    "Profily Odpad, P.V.A., Stará Pešatová, Atomová Mihule a Kudla v zádech byly doplněny podle přímého detailu Bandzone PUNK FEST Mírovka; Odpad je podle detailu z Martina (SK), nikoli z Žiliny."
+    "Profily Odpad, P.V.A., Stará Pešatová, Atomová Mihule a Kudla v zádech byly doplněny podle přímého detailu Bandzone PUNK FEST Mírovka; Odpad je podle detailu z Martina (SK), nikoli z Žiliny.",
+    "Přidány tři další akce z archivu Drtimosaz: Kravál v Tachovský 31. 1., PUNKOVÝ ŽNĚ vol.3 9. 5. a Podzimní bouře 14. 11. 2026. U Punkových žní Bandzone uvádí devět kapel, report potvrzuje osm; Bijolit zůstává announced. U Podzimní bouře Bandzone uvádí čtyři kapely, report potvrzuje tři; Bijolit zůstává announced.",
+    "Festival na ulici 2026 (14.–22. 8.) zůstává otevřenou úlohou, protože program zahrnuje osm scén a 142 vystoupení; nebyl vytvořen neúplný festivalový event."
   ]
 }

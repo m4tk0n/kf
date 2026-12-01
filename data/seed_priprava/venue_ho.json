@@ -111,5 +111,60 @@
     ],
     "verification_level": "address_verified",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-hospoda-tachovska-plzen",
+    "name": "Hospoda Tachovská",
+    "name_normalized": "hospodatachovska",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "address": "Tachovská 2189, 323 00 Plzeň",
+    "postal_code": "32300",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=100057476408409",
+    "facebook_verification_status": "verified",
+    "facebook_verified_at": "2026-12-01",
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hospoda a koncertní místo v plzeňském Bolevci.",
+    "operator": null,
+    "venue_type": "pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hospoda-tachovska-stagezone-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-hospoda-tachovska-plzenskahudba-profile",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "facebook_url"
+        ]
+      }
+    ],
+    "verification_level": "address_verified",
+    "notes": "Stagezone uvádí Tachovská 2189; katalog Firmy.cz uvádí odlišné čp. 2341/10. Použitá adresa je převzata ze Stagezone a plzeňských hudebních katalogů; rozpor je ponechán v poznámce."
   }
 ]

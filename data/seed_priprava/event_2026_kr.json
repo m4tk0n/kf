@@ -1,0 +1,84 @@
+[
+  {
+    "type": "event",
+    "key": "event-kraval-v-tachovsky-2026-01-31-plzen",
+    "name": "Kravál v Tachovský",
+    "name_normalized": "kravalvtachovsky",
+    "event_type": "concert",
+    "date_from": "2026-01-31",
+    "date_to": "2026-01-31",
+    "time_start": "20:00:00",
+    "time_end": "23:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "venue_key": "venue-hospoda-tachovska-plzen",
+    "venue": "Hospoda Tachovská",
+    "address": "Tachovská 2189, 323 00 Plzeň",
+    "postal_code": "32300",
+    "description": "Archiv Drtimosaz uvádí akci mezi odehranými koncerty; řádek akce uvádí Od nás zázrak nečekej. Úplný line-up nebyl dohledán.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-drtimosaz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      },
+      {
+        "band_key": "band-od-nas-zazrak-necekej",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-drtimosaz-bandzone-archive-2026"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.84,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-drtimosaz-bandzone-archive-2026",
+        "role": "artist_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-hospoda-tachovska-stagezone-profile",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "address",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "artist_archive_listing_only",
+    "checked_at": "2026-12-01",
+    "notes": "Detail akce nebyl nalezen. Drtimosaz je doložena svým archivem odehraných koncertů; řádek uvádí Od nás zázrak nečekej. Line-up může být neúplný."
+  }
+]

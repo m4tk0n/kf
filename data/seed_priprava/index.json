@@ -27,7 +27,16 @@
     "band-chut": "band_ch.json",
     "band-ci5-plzen": "band_ci.json",
     "band-cerberos": "band_ce.json",
-    "band-od-nas-zazrak-necekej": "band_od.json"
+    "band-od-nas-zazrak-necekej": "band_od.json",
+    "band-indianska-rezervace": "band_in.json",
+    "band-falesny-obvineni": "band_fa.json",
+    "band-bijolit": "band_bi.json",
+    "band-svagruv-punk": "band_sv.json",
+    "band-kt-bandits": "band_kt.json",
+    "band-dbh": "band_db.json",
+    "band-ctyrlistek": "band_ct.json",
+    "band-vypity-lahvace": "band_vy.json",
+    "band-pod-stolem": "band_po.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -41,7 +50,10 @@
     "event-po-nas-potopa-vol-3-2026-04-17-ostrava": "event_2026_po.json",
     "event-hardcore-punk-fest-2026-08-15-ostrava": "event_2026_ha.json",
     "event-punk-fest-mirovka-2026-12-18-havlickuv-brod": "event_2026_pu.json",
-    "event-stenly-fest-2026-06-13-plzen": "event_2026_st.json"
+    "event-stenly-fest-2026-06-13-plzen": "event_2026_st.json",
+    "event-punkovy-zne-vol-3-2026-05-09-zerovice": "event_2026_pu.json",
+    "event-podzimni-boure-2026-11-14-plzen": "event_2026_po.json",
+    "event-kraval-v-tachovsky-2026-01-31-plzen": "event_2026_kr.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -53,7 +65,9 @@
     "venue-restaurace-peronka-stribro": "venue_re.json",
     "venue-rock-hill-music-club-ostrava": "venue_ro.json",
     "venue-kulturni-dum-mirovka": "venue_ku.json",
-    "venue-plzenska-formanka-plzen": "venue_pl.json"
+    "venue-plzenska-formanka-plzen": "venue_pl.json",
+    "venue-letni-parket-zerovice": "venue_le.json",
+    "venue-hospoda-tachovska-plzen": "venue_ho.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -102,6 +116,22 @@
     "source-punk-fest-mirovka-darkzin": "source_ku.json",
     "source-stenly-fest-bandzone-event": "source_st.json",
     "source-drtimosaz-bandzone-archive-2026": "source_dr.json",
-    "source-plzenska-formanka-official": "source_pl.json"
+    "source-plzenska-formanka-official": "source_pl.json",
+    "source-punkovy-zne-bandzone-event": "source_pu.json",
+    "source-punkovy-zne-report": "source_pu.json",
+    "source-indianska-rezervace-bandzone-profile": "source_in.json",
+    "source-falesny-obvineni-bandzone-profile": "source_fa.json",
+    "source-bijolit-bandzone-profile": "source_bi.json",
+    "source-svagruv-punk-bandzone-profile": "source_sv.json",
+    "source-kt-bandits-bandzone-profile": "source_kt.json",
+    "source-dbh-bandzone-profile": "source_db.json",
+    "source-ctyrlistek-bandzone-profile": "source_ct.json",
+    "source-pva-bandzone-profile": "source_pv.json",
+    "source-podzimni-boure-report": "source_po.json",
+    "source-podzimni-boure-bandzone-listing": "source_po.json",
+    "source-pod-stolem-bandzone-profile": "source_po.json",
+    "source-vypity-lahvace-bandzone-profile": "source_vy.json",
+    "source-hospoda-tachovska-stagezone-profile": "source_ho.json",
+    "source-hospoda-tachovska-plzenskahudba-profile": "source_ho.json"
   }
 }

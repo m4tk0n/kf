@@ -1,0 +1,68 @@
+[
+  {
+    "type": "band",
+    "key": "band-pod-stolem",
+    "name": "Pod stolem",
+    "name_normalized": "podstolem",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Plzeň",
+    "city_id": null,
+    "genres": [
+      "punk-rock"
+    ],
+    "genre": "punk-rock",
+    "genre_id": null,
+    "description": null,
+    "website": "http://www.podstolem.cz/",
+    "website_domain": "www.podstolem.cz",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/podstolem.cz/",
+    "facebook_verification_status": "verified",
+    "facebook_verified_at": "2026-12-01",
+    "bandzone_url": "https://bandzone.cz/podstolem",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "1992",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.9,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-pod-stolem-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "city",
+          "country",
+          "genres",
+          "website",
+          "facebook_url",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-podzimni-boure-report",
+        "role": "event_report",
+        "supports": [
+          "event_participation",
+          "formed"
+        ]
+      }
+    ],
+    "notes": null
+  }
+]

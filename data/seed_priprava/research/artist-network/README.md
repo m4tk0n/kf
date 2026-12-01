@@ -84,7 +84,7 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 
 ## Aktuální checkpoint – 1. 12. 2026
 
-- Katalog seed přípravy: **28 kapel, 12 akcí, 10 míst, 47 zdrojů**. Aktuální přesné počty a index jsou v `data/seed_priprava/status.json` a ``data/seed_priprava/index.json`.
+- Katalog seed přípravy: **37 kapel, 15 akcí, 12 míst, 63 zdrojů**. Aktuální přesné počty a index jsou v `data/seed_priprava/status.json` a ``data/seed_priprava/index.json`.
 - Rekurzivní hloubka: **10 hran**; pokračuje se od větví Vision Days, Inseminační stanice, Bulač, Drtimosaz a Stamp Out System a navazuje se přes nově nalezené kapely.
 - Nově uložené akce: Po nás potopa vol.3 (17. 4., Rock Hill music club), STENLY FEST (13. 6., Plzeňská Formanka), HARDCORE PUNK FEST (15. 8., Rock Hill music club) a plánovaný PUNK FEST Mírovka (18. 12., Kulturní dům Mírovka).
 - Nové profily z této dávky: Zákaz konzumace, Štolwerk Děhylov, Antivirus, Khatano, Odpad, P.V.A., Stará Pešatová, Atomová Mihule, Kudla v zádech, Mladej bordel, Amores Perros, Chuť, Ci5 Plzeň, Cerberos a Od nás zázrak nečekej.
@@ -96,3 +96,16 @@ Počty entit se nezapisují ručně do checkpointu. Aktuální počet akcí, kap
 ### PUNK FEST Mírovka – zpřesnění profilů účinkujících (2026-12-01)
 
 Přímý detail Bandzone potvrzuje: Odpad – Martin (SK), punk-rock; P.V.A. – Plzeň, punk-rock; Stará Pešatová – Tábor, punk-rock; Atomová Mihule – Žďár nad Sázavou, alternative-progressive; Kudla v zádech – Boskovice, punk. Opraven údaj Odpad: dříve uvažované město Žilina se nepoužívá, protože přímý detail akce uvádí Martin. Všechna tato pole jsou doložena zdrojem `source-punk-fest-mirovka-bandzone-event`; ostatní minimální údaje zůstávají null.
+
+
+## Drtimosaz – další archivní akce 2026 (2026-12-01)
+
+- **31. 1. 2026 – Kravál v Tachovský**, Hospoda Tachovská, Plzeň, 20:00–23:55. Archiv Drtimosaz jej řadí mezi odehrané koncerty; řádek akce uvádí Od nás zázrak nečekej. Detail akce nebyl nalezen, proto je line-up označen jako možná neúplný. Venue má adresu Tachovská 2189, 323 00 Plzeň; katalogy se rozcházejí v čísle popisném, proto je rozpor zaznamenán.
+- **9. 5. 2026 – PUNKOVÝ ŽNĚ vol.3**, Letní parket, Žerovice. Bandzone detail uvádí devět účinkujících: Indiánská rezervace, Falešný Obvinění, Drtimosaz, Bijolit, P.V.A., Švagrův Punk, KT Bandits, D.B.H a Čtyrlístek. Report potvrzuje osm odehraných kapel, Bijolit nezmiňuje; Bijolit je proto pouze announced. Místo je ponecháno jako Letní parket s úrovní event_listing_only; report jej popisuje jako fotbalové hřiště/sportovní areál D.B.H., přesná adresa není doložena.
+- **14. 11. 2026 – Podzimní bouře**, Hospoda Pod Kopcem, Plzeň, 19:00–23:55. Report potvrzuje uskutečnění a tři kapely: Vypitý Lahváče, Drtimosaz a Pod stolem. Bandzone program místa uvádí navíc Bijolit; jeho účast není nezávisle potvrzena a je označena announced.
+- Doplněny profily Indiánská rezervace (Plzeň, punk, 2011), Falešný Obvinění (Kladno, punk-rock), Bijolit (Klatovy, punk), Švagrův Punk (Písek, punk-hardcore, 2020), KT Bandits (Klatovy, HC/punk, 2022), D.B.H (punk-rock), Čtyrlístek (Plzeň, big-beat), Vypitý Lahváče (Toužim, šanson-metal, 1995) a Pod stolem (Plzeň, punk-rock, 1992). P.V.A. byl doplněn o profil, město, žánr a rok vzniku 1994.
+- Založena venue Letní parket Žerovice (event_listing_only) a Hospoda Tachovská, Plzeň. U Tachovské zůstává v poznámce rozpor adresních katalogů (Tachovská 2189 vs. 2341/10); použitá adresa je převzata ze Stagezone a plzeňských hudebních katalogů.
+- **Festival na ulici 2026** (14.–22. 8.) nebyl zatím zapsán jako neúplný event. Jeho program zahrnuje osm scén a PlzeňskéKapely uvádějí 142 vystoupení; Drtimosaz i S.A.S. hráli na scéně U Ježíška 16. 8. Další krok je uložit celý program festivalu, všechny účinkující a odpovídající scény/místa.
+- Další ověřovací úkoly: detailní line-up Kraválu v Tachovský a skutečná účast Bijolitu na Podzimní bouři.
+
+Aktuální počty: 37 kapel, 15 akcí, 12 míst, 63 zdrojů.

@@ -157,5 +157,178 @@
     "verification_level": "organizer_announcement_and_event_listing",
     "checked_at": "2026-12-01",
     "notes": "Pořadí kapel se mezi pořadatelským kalendářem Cecek a detailem Bandzone liší; sort_order přebírám z detailu Bandzone."
+  },
+  {
+    "type": "event",
+    "key": "event-punkovy-zne-vol-3-2026-05-09-zerovice",
+    "name": "PUNKOVÝ ŽNĚ vol.3",
+    "name_normalized": "punkovyznevol3",
+    "event_type": "festival",
+    "date_from": "2026-05-09",
+    "date_to": "2026-05-09",
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Žerovice",
+    "venue_key": "venue-letni-parket-zerovice",
+    "venue": "Letní parket",
+    "address": null,
+    "postal_code": null,
+    "description": "Bandzone detail uvádí devět účinkujících. Report z akce popisuje osm odehraných kapel: D.B.H, Indiánská rezervace, Drtimosaz, P.V.A., Švagrův punk, Falešný Obvinění, KT Bandits a Čtyřlístek. Bijolit je uveden pouze v detailu Bandzone, jeho odehrání není reportem potvrzeno.",
+    "official_url": null,
+    "organizer": "Sucháč – Indiánská rezervace",
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-indianska-rezervace",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-indianska-rezervace-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-falesny-obvineni",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-falesny-obvineni-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-drtimosaz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-drtimosaz-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-bijolit",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-bijolit-bandzone-profile"
+        ]
+      },
+      {
+        "band_key": "band-pva",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-pva-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-svagruv-punk",
+        "role": "performer",
+        "sort_order": 6,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-svagruv-punk-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-kt-bandits",
+        "role": "performer",
+        "sort_order": 7,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-kt-bandits-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-dbh",
+        "role": "performer",
+        "sort_order": 8,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-dbh-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      },
+      {
+        "band_key": "band-ctyrlistek",
+        "role": "performer",
+        "sort_order": 9,
+        "day": null,
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-punkovy-zne-bandzone-event",
+          "source-ctyrlistek-bandzone-profile",
+          "source-punkovy-zne-report"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-punkovy-zne-bandzone-event",
+        "role": "event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-punkovy-zne-report",
+        "role": "event_report",
+        "supports": [
+          "event_status",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail_and_event_report",
+    "checked_at": "2026-12-01",
+    "notes": "Bandzone uvádí devět kapel včetně Bijolitu; nezávislý report uvádí osm odehraných kapel a Bijolit nezmiňuje. Bijolit je proto označen pouze jako announced. Report místo popisuje jako sportovní areál/fotbalové hřiště D.B.H., Bandzone jako Letní parket."
   }
 ]
