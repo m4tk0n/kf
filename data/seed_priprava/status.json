@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Znouzectnost – historická koncertní síť 1986–1988, hloubka 3",
+  "current_batch": "Bon Pari – historické propojení na E!E a koncertní premiéra v Příbrami, hloubka 3",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -21,9 +21,9 @@
   },
   "counts": {
     "bands": 294,
-    "events": 159,
-    "venues": 123,
-    "sources": 372
+    "events": 160,
+    "venues": 124,
+    "sources": 376
   },
   "completed_paths": [
     {
@@ -1682,6 +1682,18 @@
         "band-masomlejn",
         "event-rockovy-kolotoc-1987-04-11-bratislava"
       ]
+    },
+    {
+      "root": "band-bon-pari",
+      "depth": 3,
+      "path": [
+        "band-bon-pari",
+        "band-ee",
+        "event-ee-premiere-podarilu-1988-01-pribram",
+        "venue-hospoda-u-podarilu-pribram"
+      ],
+      "path_type": "historical_influence_then_concert_and_venue",
+      "notes": "Bon Pari je doložen jako hlavní inspirace vzniku E!E; E!E má doloženou koncertní premiéru v hospodě U Podařilů. Datum se rozchází leden/léto 1988."
     }
   ],
   "integrity": {
@@ -2425,6 +2437,18 @@
       "depth": 1,
       "status": "open",
       "description": "Oficiální stručná historie uvádí poslední vystoupení sestavy s Jožžinem 25.9.1987, koncertní chronologie však uvádí Božkov 29.9.1987 a tragickou událost po koncertě. Ověřit rozpor v datu."
+    },
+    {
+      "key": "verify-ee-podarilu-premiere-date",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit přesný den a rozpor v datu koncertní premiéry E!E v hospodě U Podařilů: ČT Bigbít a Punk.cz uvádějí leden 1988, regionální článek Zprávy Příbram uvádí léto 1988."
+    },
+    {
+      "key": "expand-bon-pari-1983-1986-concert-archive",
+      "depth": 1,
+      "status": "open",
+      "description": "Pokračovat koncertní historií Bon Pari 1983–1986. ČT Bigbít potvrzuje dvojkoncerty Na Chmelnici a v Gongu a vystupování po celé republice; dohledat konkrétní data, místa, line-upy a případné další akce. Nedělat duplicitní eventy bez rozlišení."
     }
   ],
   "notes": [
@@ -2478,6 +2502,7 @@
     "Přidán samostatný kandidátní event „Vzpomínání na Sida Viciouse“ ve Zborné: historický článek Punk.cz uvádí 1. února a účast HNF, ale neuvádí rok, fyzické místo ani další line-up. Datum zůstává null a je otevřena úloha k dohledání původního textu Vokno a přesného roku. Event není sloučen s premiérou HNF 2.11.1985.",
     "K akci „Vzpomínání na Sida Viciouse“ doplněna bibliografická identifikace původního článku ve Voknu č. 11/1986 (podzim 1986), s. 37–41. Rok 1986 je nyní pravděpodobný, ale neprokázaný; event date zůstává null.",
     "Větev Zastávka Mileč rozšířena do hloubky 3: založen profil plzeňské punkové kapely (1983–1984), zapsána její předkapelní vazba na Bon Pari a derniéra na punkové svatbě ve Slunečné (září 1984). Přes Bon Pari byla síť rozšířena na Beat Salon 1983 s pořadím Moped, Společenství Bédy Foltýna a Bon Pari. Přesná data a místa koncertů Zastávky zůstávají otevřená; nebyly vytvořeny duplicitní eventy pro dvě nedostatečně rozlišená předskakování. Žádné venue nebylo založeno bez ověřené fyzické identity. Produkční import zakázán.",
-    "Větev Znouzectnost rozšířena přes oficiální koncertní chronologii 1986–1988: založen první veřejný koncert v Oko (26.11.1986), I. Hodokvas a další koncerty v Božkově/Plzni (1987), Opatov (11.6.1988), Dýšina, Sokolka u Plas, Karlovy Vary, Rockfest 1988 a živé nahrávání Happy Xmas v Sboru Karla Farského. Přidány doložené line-upy a minimální profily dalších účinkujících. Třetí hrana: Znouzectnost → Opatov 11.6.1988 → Masomlejn → Rockový kolotoč 11.4.1987 (již existující event). Založena místa VŠ klub OKO, KD Šeříkovka a Sbor Karla Farského; u neurčitých míst se venue nevymýšlí. Otevřen rozpor v datu posledního koncertu Jožžina (25. vs 29.9.1987). Produkční import zakázán."
+    "Větev Znouzectnost rozšířena přes oficiální koncertní chronologii 1986–1988: založen první veřejný koncert v Oko (26.11.1986), I. Hodokvas a další koncerty v Božkově/Plzni (1987), Opatov (11.6.1988), Dýšina, Sokolka u Plas, Karlovy Vary, Rockfest 1988 a živé nahrávání Happy Xmas v Sboru Karla Farského. Přidány doložené line-upy a minimální profily dalších účinkujících. Třetí hrana: Znouzectnost → Opatov 11.6.1988 → Masomlejn → Rockový kolotoč 11.4.1987 (již existující event). Založena místa VŠ klub OKO, KD Šeříkovka a Sbor Karla Farského; u neurčitých míst se venue nevymýšlí. Otevřen rozpor v datu posledního koncertu Jožžina (25. vs 29.9.1987). Produkční import zakázán.",
+    "Bon Pari: doplněna přímá historická vazba na vznik E!E. Přidán event koncertní premiéry E!E v hospodě U Podařilů a historické venue na náměstí T. G. Masaryka v Příbrami. Datum premiéry je sporné (leden vs. léto 1988), proto zůstává date_from null. Všechny entity pending; produkční import neproveden."
   ]
 }
