@@ -1020,3 +1020,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založena nedatovaná událost `event-armavir-first-show-jindrichuv-hradec-unknown`, město Jindřichův Hradec, bez domyšleného venue. Vystoupení je označeno jako uskutečněné, protože akademický zdroj výslovně píše o prvním vystoupení; přesné datum a místo zůstávají null.
 - Sestava Armaviru zatím není vyplněna: prameny se liší v personálních změnách (Punk.cz uvádí změnu bubeníka, rozhovor Karla Bouši změny kytaristů). Jména se nepřebírají odhadem.
 - Odstraněn alias Armavir z profilu Telexu. Aktualizovány profily Novoduru a Telexu, index, zdroje a metodika výzkumu. Produkční import zakázán.
+
+
+### První koncert Do řady! – doplnění data a místa (1. 12. 2026)
+
+- Nový zdroj Strilek Records uvádí přesné datum **14. 11. 1987** a místo **Lidový dům na Žižkově**. Tím je doplněno datum dříve evidované pouze jako listopad 1987.
+- Založen profil venue `venue-lidovy-dum-zizkov`, adresa Roháčova 132/15, Praha. Atlas české architektury potvrzuje identitu budovy a historický název Lidový dům od roku 1924.
+- Rozpor s ČT Bigbít zůstává: ČT pro první koncert uvádí „Národní dům v Praze“. Na Žižkově existují dva odlišné objekty – Lidový dům v Roháčově 132/15 a Národní dům v Bořivojově 1216/53. Event je prozatím propojen s konkrétněji uvedeným Lidovým domem podle Strilek Records, ale má střední jistotu a poznámka zachovává rozpor. Přesný prostor je otevřen k dalšímu ověření.
+- Event byl opraven z typu festival na koncert a dostal datum 14. 11. 1987. Hrana 1: Do řady! → první koncert. Hrana 2: koncert → Lidový dům Žižkov.
+- Produkční import zakázán.
