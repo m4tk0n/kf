@@ -5,8 +5,8 @@
   "active_task": "RADEGAST-HISTORICAL-CONCERT-NETWORK",
   "max_depth": 10,
   "current_depth": 2,
-  "last_completed_unit": "Radegast: doplněn profil, sestavy a diskografie; přidáno 10 historických zdrojů, 5 eventů (Stará Lysá 1985, ostravský Rockfest 1987, Rockfest ’88, Majáles Pardubice 1990, Sokolovna Čechovice 1990), 3 místa a profily 19 účinkujících. Ověřeny indexové cesty a všechny vazby; produkční import neproveden.",
-  "next_step": "Pokračovat koncertní historií Radegastu 1985–1993: ověřit, zda Stará Lysá 7. 9. a 4. 10. 1985 označují jednu nebo dvě akce; dohledat konkrétní koncerty ve Valmezu a Havířově 1985, Pardubicích/Havířově/Brně 1987 a úplný program ostravského krajského Rockfestu. Poté projít Rockfest 1988–1989, prověřit koncert v KD Novodvorská v prosinci 1989 (zatím pouze komentář Bandzone) a další koncerty 1990–1993; potvrdit odehrání květnových akcí 1990 a ověřit nejasný přepis „Přesovves“.",
+  "last_completed_unit": "Radegast: doplněn nedatovaný koncert Klec, Radegast, IQ:60 a Brachyblast v restauraci Družba v Ostravě; založen profil Klec, nový zdroj a zpětné vazby. Stará Lysá: potvrzen rok 1985 a společná účast FPB/Plexis/Radegast, rozpor dat 7. 9. vs. 4. 10. zůstává otevřený. Katalog 36 kapel, 21 akcí, 10 míst, 46 zdrojů; index a vazby ověřeny.",
+  "next_step": "Pokračovat ověřením ostravského krajského Rockfestu 1987 a dalších ročníků 1988–1989; dohledat přesnější doklady ke Staré Lysé, Valmezu a Havířovu 1985 a k pražskému KD Novodvorská v prosinci 1989. Poté pokračovat koncertní historií Radegastu 1990–1993 a ověřit květnové programy 1990.",
   "production_import": false,
   "active_roots": [
     "band-bon-pari-cz",
@@ -16,5 +16,5 @@
     "band-radegast-cz",
     "band-brachyblast-cz"
   ],
-  "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny."
+  "note": "Vision Days zůstává neaktivním profilem mimo aktuální priority. Aktuální katalog a počty jsou v _index.json; produkční import je zakázán. Opravena cesta souboru Bon Pari: band_bo-pari_cz.json → band_bon-pari_cz.json; ID a obsah entity beze změny. Opraveno abecední dělení venue souborů podle prvních dvou písmen normalizovaného názvu místa; indexové cesty aktualizovány a původní chybné skupinové soubory odstraněny. Nově zapsán nedatovaný koncert Klec/Radegast/IQ:60/Brachyblast v ostravské restauraci Družba; rok a přesná identita venue zůstávají neznámé."
 }
