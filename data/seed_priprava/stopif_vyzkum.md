@@ -293,3 +293,30 @@ Všechny čtyři vazby event–band jsou zapsané přes ID: Driák 00005, Pexeso
 - 14. 2. 2026 – Ilegality + Brmbolce + Strestanec + Cliftons: identita Strestanec není dosud bezpečně ověřena.
 - 25. 3. 2023 – Nežfaleš + Houba + Samota + Brmbolce: identita Samota zůstává nejednoznačná.
 - 4. 11. 2023 – Stopif + Samotá + Kapitán: identity Samotá/Samota a Kapitán zůstávají nejednoznačné.
+
+
+## Osmá úroveň – další koncert Včelína a nové profily
+
+Nové profily:
+- Pankhart – band ID 00137, Šurany, punk-rock. Profil Bandzone a rozhovor s bubeníkem potvrzují kapelu; další koncertní zdroj potvrzuje původ v Šuranech.
+- Zločin – band ID 00138, Liptovský Mikuláš, hardcore-punk. Bandzone uvádí čtyři demo skladby zveřejněné v roce 2025.
+
+Nová akce:
+- 14. 3. 2026 – Sitňan + ŠHT + Pankhart + Zločin, Včelín music bar, Martin – event ID 00029.
+- Začátek akce 19:00, vstupné 8 EUR. Čas 19:00 není vydáván za čas vystoupení jednotlivých kapel.
+- Vazby na profily: Sitňan 00119, ŠHT 00120, Pankhart 00137, Zločin 00138; místo venue ID 00006.
+
+Ověření identity:
+- Pankhart je kapela ze Šuran, ne jiná stejnojmenná skupina.
+- Zločin je hardcore-punk z Liptovského Mikuláše; profil je doložen Bandzone a koncertním záznamem z Ružomberka.
+- Archiv Včelína, kalendář Capeet a záznam Hapsy shodně uvádějí koncert 14. 3. 2026 a jeho sestavu. Hapsy navíc uvádí začátek v 19:00 a vstupné 8 EUR.
+
+### Zdroje osmé úrovně
+- https://vcelinmusicbar.sk/odohrane
+- https://capeet.com/gigs_list_SK_2026.html
+- https://hapsy.co/es/e/koncert-vo-vceline-10
+- https://bandzone.cz/pankhart?at=info&cd=1
+- https://www.angelusfest.com/rozhovory/244-rozhovor-s-peťom-bubenikom-kapely-pankhart
+- https://bandzone.cz/_123188
+- https://bandzone.cz/koncert/558692-ruzomberok-nove-korzo-katalizator-punkreas-zlocin-a-dalsi
+
