@@ -1,0 +1,75 @@
+[
+  {
+    "type": "band",
+    "key": "band-stredne-rychle-sipy-cz",
+    "name": "Středně rychlé šípy",
+    "name_normalized": "stredne rychle sipy",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Havířov",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Havířovská punková kapela z okruhu hospody Tiskárna, působící v letech 1985–1986. Sestavu tvořili Luboš „Hubert“ Niesner (zpěv), Oldřich „Medvídek“ Juran (baskytara; zároveň Klec), Kláda (kytara) a Pavel „Mladý Ďábel“ Pavlica (bicí). V září 1986 pořídil Jiří „Bobeš“ Prokš (Radegast, Masomlejn) jejich sedmipísňovou nahrávku; doprovodné sbory nazpívali členové Radegastu a Klece. Po nahrávání se kapela rozešla.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": 1985,
+    "members": [],
+    "discography": [
+      {
+        "year": 2021,
+        "title": "Razie 86",
+        "format": "LP",
+        "reissue": false
+      }
+    ],
+    "event_ids": [],
+    "sources": [
+      {
+        "source_key": "source-stredne-rychle-sipy-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "genre",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-stredne-rychle-sipy-razie86",
+        "role": "compilation_track_listing",
+        "supports": [
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-radegast-magazin-uni",
+        "role": "oral_history_and_scene_essay",
+        "supports": [
+          "name",
+          "description",
+          "notes"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Článek Jiřího Prokše v magazínu Uni zmiňuje, že snad proběhl koncert v havířovském Dělnickém domě s kapelami včetně Středně rychlých šípů. Formulace je nejistá a nedokládá konkrétní akci ani účast této kapely; event ani venue proto zatím nejsou založeny. Kompilace Razie 86 byla poprvé oficiálně vydána na LP v roce 2021."
+  }
+]
