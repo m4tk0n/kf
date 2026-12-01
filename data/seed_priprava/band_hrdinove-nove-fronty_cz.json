@@ -372,15 +372,38 @@
           "1986-10-04_event",
           "end_of_valka_program"
         ]
+      },
+      {
+        "source_key": "source-hnf-ustrcr-rockfest-88",
+        "role": "event_history",
+        "supports": [
+          "1988-04-01_Rockfest_Tvrde_jadro"
+        ]
+      },
+      {
+        "source_key": "source-hnf-memory-nations-rockbilance",
+        "role": "event_history",
+        "supports": [
+          "1988-12_Rockova_bilance"
+        ]
+      },
+      {
+        "source_key": "source-hnf-zona-a-rockbilance-88",
+        "role": "event_history",
+        "supports": [
+          "1988-12-04_Rockova_bilance"
+        ]
       }
     ],
-    "notes": "Původní sestava působila v letech 1985–1988. V roce 2021 se Petr a Pavel Štěpánovi vrátili ke studiovému nahrávání HNF s baskytaristou Mirkem „Paldou“ Palečkem místo původního Leoše Kosteleckého. Veřejný koncertní návrat je doložen na Punk Picnic 15 v roce 2022. Diskografie zahrnuje původní dema, posmrtná vydání, kompilace, reedice i comebackové nahrávky; u každé položky je uveden konkrétní rok a nosič.",
+    "notes": "Původní sestava působila v letech 1985–1988. V roce 2021 se Petr a Pavel Štěpánovi vrátili ke studiovému nahrávání HNF s baskytaristou Mirkem „Paldou“ Palečkem místo původního Leoše Kosteleckého. Veřejný koncertní návrat je doložen na Punk Picnic 15 v roce 2022. Diskografie zahrnuje původní dema, posmrtná vydání, kompilace, reedice i comebackové nahrávky; u každé položky je uveden konkrétní rok a nosič. Doplněny doložené akce Rockfest ’88 – Tvrdé jádro (1. 4. 1988) a Rocková bilance 88 (4. 12. 1988).",
     "confidence": "high",
     "status": "pending",
     "event_ids": [
       "event-hnf-premiere-zborna-1985-11-02-jihlava",
       "event-punk-picnic-15-vysni-lhoty-2022-08-06",
-      "event-hnf-10-let-punku-1986-10-04"
+      "event-hnf-10-let-punku-1986-10-04",
+      "event-hnf-rockfest-88-tvrde-jadro-1988-04-01",
+      "event-hnf-rockova-bilance-88-1988-12-04"
     ],
     "facebook_url": null,
     "web_url": null,
