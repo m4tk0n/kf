@@ -242,5 +242,98 @@
     "status": "pending",
     "matched_event_id": null,
     "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-krasfest-2026-09-05-sloup",
+    "name": "Krasfest 2026",
+    "name_normalized": "krasfest2026",
+    "event_type": "festival",
+    "date_from": "2026-09-05",
+    "date_to": "2026-09-05",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Sloup",
+    "venue_key": null,
+    "venue": "Koupaliště",
+    "address": null,
+    "postal_code": null,
+    "description": "Šestý ročník festivalu v Moravském krasu. Program: Čertůf punk, E!E, !V.V.Ú. a Gate Crasher.",
+    "official_url": "https://www.krasfest.cz/",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-certuf-punk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-gate-crasher",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-09-05",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-certuf-2026-krasfest-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-certuf-2026-krasfest-bandzone",
+        "role": "event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "city",
+          "venue",
+          "bands"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail",
+    "notes": "Bandzone uvádí místo pouze jako koupaliště ve Sloupu; venue nebylo zakládáno bez ověření konkrétního areálu a adresy.",
+    "checked_at": "2026-12-01"
   }
 ]
