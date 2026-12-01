@@ -256,5 +256,257 @@
       }
     ],
     "notes": "Městská ročenka shrnuje roky 2001–2002; datum akce je uvedeno v kalendáriu roku 2002."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-cecek-history",
+    "url": "https://www.cecek.com/main.php3?id=2",
+    "url_hash": null,
+    "domain": "cecek.com",
+    "title": "Cecek Records – historie akcí",
+    "source_type": "historical_promoter_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Historie akcí uvádí: 8. 4. 1999 Vagon Havlíčkův Brod – Prawda, P.S.P., Nasty Monkeys; 19. 6. 1999 Kamenná u Jihlavy – Prawda, Zdravej Punk, Zeměžluč, Totální Nasazení, Houba, TASS, Biblbroxx, Zlý Batole, Primitiv Plebs, CI 5; 20. 10. 2001 U Pacienta Babice – Prawda, Totální Nasazení, Co-Ca, Houba, S.N.B.; 28. 9. 2002 Roxor Havlíčkův Brod – Prawda, Innoxia Corpora, Status Praesents, Aqva Silentia, D.A.D.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-prawda-vagon-havlickuv-brod-1999-04-08",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv Cecek Records uvádí Prawdu a celý konkrétně vypsaný lineup u data akce."
+      },
+      {
+        "entity_key": "event-prawda-babice-u-pacienta-2001-10-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv Cecek Records uvádí Prawdu a celý konkrétně vypsaný lineup u data akce."
+      },
+      {
+        "entity_key": "event-prawda-roxor-havlickuv-brod-2002-09-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv Cecek Records uvádí Prawdu a celý konkrétně vypsaný lineup u data akce."
+      },
+      {
+        "entity_key": "event-prawda-kamenna-u-jihlavy-1999-06-19",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv Cecek Records doplňuje Biblbroxx do lineup 19. 6. 1999."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda (PL) je uvedena v historii akcí pořadatele."
+      }
+    ],
+    "notes": "Archiv pořadatele Cecek Records; data a line-upy jsou přepsány z historického seznamu akcí."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-trebic-review-2002",
+    "url": "https://archiv.houba.info/recenze.php?recenze=200",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Kuře punk-pao (MC, 2000), report koncertu 27. 9. 2002",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Report uvádí 27. 9. 2002 – Martíček, Třebíč, KD Borovina; sestavu Prawda, Left for Dead z Anglie, Jaksi Taksi, Ilegality a další. Houba přijela ve 23 hodin a hrála poslední přibližně ve 2 ráno.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-prawda-houba-trebic-kd-borovina-2002-09-27",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Report výslovně jmenuje Prawdu, Left for Dead, Jaksi Taksi a Ilegality."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je výslovně jmenována v sestavě."
+      }
+    ],
+    "notes": "Dobový report přímo od kapely Houba."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-cecek-birthday-2018",
+    "url": "https://bandzone.cz/jzlf?at=gig&gy=2018",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Jablko Znetvořené Lidským Faktorem – koncertní archiv 2018",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2. 6. 2018 Cecek 39. Birthday Fest, Klub Oko, Havlíčkův Brod: Muerti, Prawda (PL), A bude hůř, Bez Šance, Žirafička.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-prawda-cecek-39-birthday-havlickuv-brod-2018-06-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí Prawdu v lineup festivalu."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je výslovně uvedena v programu."
+      }
+    ],
+    "notes": "Archiv koncertů kapely J.Z.L.F."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-podparou-2020-bandzone",
+    "url": "https://bandzone.cz/koncert/507297-vyskov-letiste-vyskov-fest-pod-parou-2020",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Fest Pod Parou 2020 – Bandzone",
+    "source_type": "festival_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Festival 13.–15. 8. 2020, letiště Vyškov; zveřejněný seznam účinkujících zahrnuje Prawdu (PL) a další české i zahraniční kapely.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-prawda-fest-pod-parou-vyskov-2020-08-13",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivovaný program uvádí Prawdu a souhrnný seznam kapel festivalu."
+      }
+    ],
+    "notes": "Programová stránka uvádí souhrnný lineup, nikoli spolehlivý rozpis jednotlivých dnů."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-podparou-2020-report",
+    "url": "https://www.fakker.cz/clanek/15213/pod-parou-e-e-horkyze-slize-polemic-the-fialky-vyskov-15-8-2020-fotogalerie/",
+    "url_hash": null,
+    "domain": "fakker.cz",
+    "title": "FOTO: Pod Parou is not dead!!! (den III.)",
+    "source_type": "contemporary_festival_report",
+    "published_at": "2020-08-20",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Report z posledního dne festivalu uvádí, že na pódiu vystoupila polská Prawda; vedle ní také Copycats, Upside Down, Reggay, Heebie Jeebies, Už jsme doma, Sex Deviants, Dimenzia X, E!E, The Fialky, Polemic, Horkýže Slíže a Ilegality.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-prawda-fest-pod-parou-vyskov-2020-08-13",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový report výslovně potvrzuje vystoupení Prawdy poslední den festivalu."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Report uvádí, že Prawda vystoupila 15. 8. 2020."
+      }
+    ],
+    "notes": "Dobový report po skončení festivalu, potvrzuje skutečnou účast Prawdy."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-podparou-2022",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2021-vol-19-/",
+    "url_hash": null,
+    "domain": "collaborate.darkzin.cz",
+    "title": "Fest Pod Parou 2021 + 2022 (vol. 19) – archiv",
+    "source_type": "historical_festival_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv uvádí 28.–30. 7. 2022, Bojiště Trutnov, a lineup festivalu včetně Prawdy; uvádí také, že ročník byl z roku 2021 odložen kvůli epidemii na rok 2022.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-prawda-fest-pod-parou-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí Prawdu v seznamu kapel festivalu."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je uvedena v programu ročníku 2022."
+      }
+    ],
+    "notes": "Lineup přepsán z archivovaného seznamu kapel."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-ska-punk-night-2022",
+    "url": "https://bandzone.cz/nezfales?at=gig&gy=2022",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Nežfaleš – koncertní archiv 2022",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2.–3. 9. 2022 Ska Punk Night vol. 4, Pivnice Kufr, Vrchlabí; lineup uvádí SPS, E!E, Dukla Vozovna, The Fialky, Nežfaleš, Berlin Blackout, Prawda, Driák, Bez Šance, Zimna Wojna, Žádnej Stres, VHS PUNK, A bude hůř, Peshata, Myšlenkový Pochod a další tři kapely.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-prawda-ska-punk-night-vrchlabi-2022-09-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv koncertů uvádí Prawdu v sestavě akce."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je výslovně uvedena v lineup."
+      }
+    ],
+    "notes": "Seznam kapel v archivu je částečně zkrácen formulací „a 3 další“."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-fogo-2026",
+    "url": "https://www.lesnice.cz/modules/file_storage/download.php?file=a03c56f5%7C203",
+    "url_hash": null,
+    "domain": "lesnice.cz",
+    "title": "Zpravodaj obce Lesnice – program FO.GO Fest 2026",
+    "source_type": "municipal_event_program",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Místní zpravodaj uvádí FO.GO Fest 16. 5. 2026 v Lesnici a plakát s kapelou Prawda (Polsko) a dalšími punkovými skupinami.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-prawda-fogo-fest-lesnice-2026-05-16",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Plakát ve zpravodaji uvádí Prawdu v lineup festivalu."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je výslovně uvedena v programu."
+      }
+    ],
+    "notes": "Oficiální místní zpravodaj obce Lesnice."
   }
 ]
