@@ -1058,4 +1058,4 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Personální síť: Milan Jonšta (Hlavy 2000, Krach, Radegast), Jaroslav Sonnek (IQ:60/Radegast), Jiří Prokš a Dana Kalous (Radegast/Masomlejn), Jiří Pavlica (Klec/Radegast).
 - Hloubka 3 doložena přes společný koncert Družba a přes program Rockfestu ’88; další větev přes Masomlejn je personální, nikoli samostatný event.
 - Otevřeno: Družba datum/adresa, krajské kolo Rockfestu Ostrava 1987, koncertní data 1985–1989.
-- Po dávce: **299 kapel, 161 akcí, 124 míst, 382 zdrojů**. Produkční import zakázán.
+- Po dávce: **299 kapel, 161 akcí, 124 míst, 383 zdrojů**. Produkční import zakázán.
