@@ -1,0 +1,76 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-panthenol-comeback-tisnov-2013-01-12",
+    "name": "Panthenol – návratový koncert (Sami sobě)",
+    "type": "concert",
+    "date_from": "2013-01-12",
+    "date_to": "2013-01-12",
+    "time_start": "19:00",
+    "city": "Tišnov",
+    "country": "CZ",
+    "venue_key": "venue-kavarna-u-kina-tisnov",
+    "bands": [
+      {
+        "band_key": "band-panthenol",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-pata-ruka",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 2
+      }
+    ],
+    "event_status": "held",
+    "status": "pending",
+    "lineup_note": "Post-event report Metal-Line z 14. 1. 2013 uvádí soukromou akci Panthenol + Pátá ruka v sobotu 12. 1. 2013 od 19:00 v Kavárně U Kina v Tišnově. Rozhovor s kytaristou Panthenolu potvrzuje, že šlo o první koncert po téměř dvacetileté pauze a o návrat kapely k hraní.",
+    "sources": [
+      {
+        "source_key": "source-hnf-panthenol-comeback-report-2013",
+        "role": "post_event_report",
+        "supports": [
+          "event_date",
+          "time_start",
+          "venue_key",
+          "complete_lineup",
+          "private_event",
+          "Panthenol_comeback_performance"
+        ]
+      },
+      {
+        "source_key": "source-hnf-panthenol-official",
+        "role": "official_band_history",
+        "supports": [
+          "first_comeback_concert_2013-01-12"
+        ]
+      },
+      {
+        "source_key": "source-hnf-kavarna-u-kina-tisnov",
+        "role": "venue_directory",
+        "supports": [
+          "venue_name",
+          "historical_address"
+        ]
+      },
+      {
+        "source_key": "source-hnf-pata-ruka-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "Pata_ruka_name",
+          "city_Tisnov",
+          "genre_rock_rocknroll"
+        ]
+      }
+    ],
+    "verification_level": "post_event_report_and_band_history",
+    "checked_at": "2026-12-01",
+    "notes": "Soukromá akce „Sami sobě“ u příležitosti 40. narozenin kytaristy Aleše Havránka. Report označuje koncert jako premiéru obnoveného Panthenolu po dlouhé pauze.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
