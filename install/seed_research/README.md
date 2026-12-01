@@ -541,13 +541,16 @@ Pravidla:
 - `id` je stabilní číselné ID turné přidělené z čítače `tour` v `_counters.json`; nikdy jej neodvozuj z počtu položek ani neměň při úpravě názvu.
 - `name` je doložený společný název turné.
 - `stops` je pole číselných ID samostatných eventů. Každé ID musí odkazovat na existující event v příslušném ročním indexu `_index_event_YYYY.json`.
+- Každý event profil musí mít na nejvyšší úrovni jako první pole `tour_id`. Hodnota je `null`, pokud event není součástí turné, jinak ID turné jako řetězec ve stejném formátu jako ostatní ID.
+- Vazba je povinně obousměrná: ID eventu v `stops[]` musí odpovídat jeho `tour_id` a každé neprázdné `tour_id` musí odkazovat na turné, jehož `stops[]` obsahuje ID daného eventu.
+- Jeden event může být součástí nejvýše jednoho turné. Při přidání, odebrání nebo přesunu zastávky aktualizuj `_tour.json` i `tour_id` v dotčených event profilech v jedné změnové dávce.
 - Do položky turné ani do `stops` nepřidávej datum, název koncertu, město, místo, line-up, časy, zdroje ani jiné kopie údajů. Všechny podrobnosti zastávky se načítají z profilu eventu.
 - Každá zastávka zůstává plnohodnotným samostatným eventem; hosté, předkapely, pořadí účinkujících a časy se evidují u konkrétního eventu.
 - Zastávky řaď chronologicky podle dat v event profilech. U neznámých dat zachovej pouze doložené pořadí; nic neodhaduj.
 - Jedno event ID se v rámci stejného turné nesmí opakovat.
 - Turné založ pouze tehdy, když společné turné dokládá kapela nebo pořadatel. Podobné názvy koncertů nebo opakování kapely ve více městech samy o sobě nestačí.
 - `_tour.json` není součástí mapy `tours` v `_index.json` a nezavádí se samostatný typový index turné. Čítač `tour` zůstává autoritativním zdrojem dalších ID.
-- Při každé změně aktualizuj `_tour.json` a případně `_counters.json` v jedné změnové dávce. Ověř jedinečnost ID turné, existenci všech event ID a nepřítomnost duplicitních zastávek.
+- Při každé změně aktualizuj `_tour.json`, `tour_id` v dotčených event profilech a případně `_counters.json` v jedné změnové dávce. Ověř jedinečnost ID turné, existenci všech event ID, nepřítomnost duplicitních zastávek a obousměrnou shodu `tour_id` ↔ `stops`.
 - Neprováděj automatickou migraci existujících turné bez samostatného auditu a kontroly zachování jejich vazeb.
 
 ### 10.2 Obecná pravidla

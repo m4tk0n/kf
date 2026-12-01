@@ -21,7 +21,7 @@ U kapely platí:
 - Při nejistotě identity profily neslučuj a ponech samostatná `identity_id` do ověření.
 
 - **Místo:** `type`, `id`, `name`, `city`, `country`, `address`, `gps`, `urls[]`, `description`, `sources[]`.
-- **Akce:** `type`, `id`, `name`, `date`, `city`, `country`, `venue_id`, `price`, `bands[]`, `description`, `urls[]`, `sources[]`.
+- **Akce:** `tour_id`, `type`, `id`, `name`, `date`, `city`, `country`, `venue_id`, `price`, `bands[]`, `description`, `urls[]`, `sources[]`. `tour_id` je první pole objektu; obsahuje `null`, pokud akce není součástí turné, jinak ID turné jako řetězec.
 - **Turné:** položka v jediném souboru `jsons/_tour.json`; každá položka obsahuje pouze `id`, `name` a `stops[]`, kde jsou přímo číselná ID samostatných eventů.
 
 Objekt `description` má pole `period` a `text`. Položky `urls[]` mají `type` a `url`. Položky `sources[]` mají `url` a `note`. Diskografie kapely je přímo v `discography[]`; každá položka zachovává strukturu podle vzoru kapely. Program akce je v `bands[]`; každá položka propojuje kapelu přes její `id` a může obsahovat pořadí a doložené časy vystoupení.
@@ -41,7 +41,7 @@ Slug je čitelná normalizovaná část názvu bez diakritiky; stabilní ID se p
 
 Každý zdroj má samostatný profil v `jsons/source/source_*.json`; jeho klíč a relativní cesta jsou uvedeny v mapě `sources` společného `jsons/_index.json`. Entita zároveň obsahuje `sources[]` s konkrétní důkazní URL a poznámkou, které údaje nebo vazby zdroj dokládá. Obecná domovská stránka se nepoužívá, pokud existuje konkrétnější stránka.
 
-Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce–kapela přes `bands[].id`. Vazba turné–zastávka je vedena přímo číselnými ID v poli `stops[]` souboru `_tour.json`. Datum, název, místo a účinkující se v turné neduplikují, ale čtou se z profilu eventu. ID musí odpovídat existujícím záznamům. Nepropojuj entity jen podle podobnosti názvu, města nebo data.
+Vazba akce–místo je v aktuálním vzoru vedena přes `venue_id`; vazba akce–kapela přes `bands[].id`. Vazba turné–zastávka je vedena obousměrně: ID eventu je v poli `stops[]` souboru `_tour.json` a event profil obsahuje na prvním místě `tour_id` (ID turné, nebo `null`). Obě strany musí přesně souhlasit; jeden event může patřit nejvýše do jednoho turné. Datum, název, místo a účinkující se v turné neduplikují, ale čtou se z profilu eventu. ID musí odpovídat existujícím záznamům. Nepropojuj entity jen podle podobnosti názvu, města nebo data.
 
 Přípona `.json.example` znamená, že soubor není aktivním záznamem a nesmí být načítán ani importován jako seed. Aktivní záznamy jsou pouze v adresáři `jsons/`. Pracovní seed se nikdy automaticky neimportuje do produkce.
 
