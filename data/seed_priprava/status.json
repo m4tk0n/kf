@@ -760,19 +760,6 @@
         "event-my-o-vlkoch-decisi-2026-10-30-snina",
         "band-nic-smiesznego"
       ]
-    },
-    {
-      "root": "band-vision-days",
-      "depth": 6,
-      "path": [
-        "band-vision-days",
-        "event-punkaci-detom-15-2026-08-27-opatovce",
-        "band-dimenzia-x",
-        "event-benefit-pre-vlka-2026-11-06-roznava",
-        "band-my-o-vlkoch",
-        "event-my-o-vlkoch-decisi-2026-10-30-snina",
-        "band-pivnica"
-      ]
     }
   ],
   "integrity": {
@@ -786,6 +773,7 @@
       "all_band_references_resolve": true,
       "all_venue_references_resolve": true,
       "all_source_references_resolve": true,
+      "no_duplicate_event_source_refs": true,
       "no_production_import": true
     }
   },
