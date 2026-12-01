@@ -1,0 +1,73 @@
+[
+  {
+    "type": "event",
+    "key": "event-soukromey-zasekly-tour-2024-02-10-ceske-budejovice",
+    "name": "ZASEKLÝ STROJE & SOUKROMEY POZEMEK V ČESKÝCH BUDĚJOVICÍCH! TOUR 2024",
+    "name_normalized": "zaseklystrojesoukromeypozemekvceskychbudejovicichtour2024",
+    "event_type": "concert",
+    "date_from": "2024-02-10",
+    "date_to": "2024-02-10",
+    "time_start": "20:00:00",
+    "time_end": "23:30:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "České Budějovice",
+    "venue_key": "venue-rockle-klub-ceske-budejovice",
+    "venue": "Rockle Klub",
+    "address": null,
+    "postal_code": null,
+    "description": "Českobudějovická zastávka společného turné.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zasekly-stroje",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2024-02-10",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-tour24-ceske-budejovice"
+        ]
+      },
+      {
+        "band_key": "band-soukromey-pozemek",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2024-02-10",
+        "time_play": null,
+        "participation_status": "performed",
+        "sources": [
+          "source-soukromey-tour24-ceske-budejovice"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.97,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-soukromey-tour24-ceske-budejovice",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "city",
+          "venue",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "verification_level": "detail-event-page",
+    "checked_at": "2026-12-01",
+    "notes": null
+  }
+]
