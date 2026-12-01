@@ -1399,6 +1399,22 @@
     "band-selfish-unknown": {
       "type": "band",
       "file": "band_selfish-unknown.json"
+    },
+    "band-ldk-unknown": {
+      "type": "band",
+      "file": "band_ldk-unknown.json"
+    },
+    "band-kohouti-unknown": {
+      "type": "band",
+      "file": "band_kohouti-unknown.json"
+    },
+    "band-joy-unknown": {
+      "type": "band",
+      "file": "band_joy-unknown.json"
+    },
+    "band-editor-sk": {
+      "type": "band",
+      "file": "band_editor-sk.json"
     }
   },
   "events": {
@@ -3981,6 +3997,30 @@
     "event-houba-selfish-ine-kafe-praha-futurum-2004-12-21": {
       "type": "event",
       "file": "event_2004_ho.json"
+    },
+    "event-houba-brajgl-volant-praha-mlejn-2005-06-03": {
+      "type": "event",
+      "file": "event_2005_ho.json"
+    },
+    "event-houba-zpraku-volant-vtelno-2005-04-22": {
+      "type": "event",
+      "file": "event_2005_ho.json"
+    },
+    "event-houba-ldk-kohouti-ricany-2005-04-23": {
+      "type": "event",
+      "file": "event_2005_ho.json"
+    },
+    "event-houba-totalni-nasazeni-volant-zlin-2005-05-06": {
+      "type": "event",
+      "file": "event_2005_ho.json"
+    },
+    "event-houba-joy-slany-altanek-2005-06-18": {
+      "type": "event",
+      "file": "event_2005_ho.json"
+    },
+    "event-houba-in-public-ill-editor-rude-guerilla-praha-2005-06-18": {
+      "type": "event",
+      "file": "event_2005_ho.json"
     }
   },
   "venues": {
@@ -5281,6 +5321,26 @@
       "file": "source_do.json"
     },
     "source-houba-review-praha-futurum-2004": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-mlejn-june-2005": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-vtelno-april-2005": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-ricany-2005": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-zlin-2005": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-dvojakce-2005": {
       "type": "source",
       "file": "source_do.json"
     }
