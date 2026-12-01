@@ -16,7 +16,7 @@
     "genre": "hardcore",
     "genre_id": null,
     "classification": "priority_cz_sk_punk",
-    "description": "Liberecká hardcore/crossover kapela vzniklá na přelomu let 1990 a 1991. Vznikla vstupem zpěváka a bubeníka Tomáše Hájíčka, dříve z Huberta Macháně a Oi Oi Hooligans, do thrashmetalové skupiny Veteš. První sestavu tvořili Tomáš Hájíček, kytarista Pavel Zadražil, baskytarista Petr Slavík a bubeník Jan Zrůst; později se přidal druhý kytarista Petr Paulus. Debutové album Ratata vyšlo v roce 1992.",
+    "description": "Liberecká hardcore/crossover kapela vzniklá na přelomu let 1990 a 1991. Vznikla vstupem zpěváka a bubeníka Tomáše Hájíčka, dříve z Huberta Macháně a Oi Oi Hooligans, do thrashmetalové skupiny Veteš. První sestavu tvořili Tomáš Hájíček, kytarista Pavel Zadražil, baskytarista Petr Slavík a bubeník Jan Zrůst; později se přidal druhý kytarista Petr Paulus. Debutové album Ratata vyšlo v roce 1992. V roce 1992 vystoupil v pražském Klubu Ládví společně s Hubertem Macháně a Třemi sestrami.",
     "website_url": "https://krucipusk.cz/",
     "facebook_url": null,
     "bandzone_url": null,
@@ -38,7 +38,9 @@
         "reissue": false
       }
     ],
-    "event_ids": [],
+    "event_ids": [
+      "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992"
+    ],
     "sources": [
       {
         "source_key": "source-krucipusk-official-history",
@@ -59,6 +61,20 @@
           "city",
           "formed",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-tul-liberec-vetes-krucipusk-interview",
+        "role": "academic_oral_history",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-krucipusk-pribeh-heavy-metalu",
+        "role": "retrospective_band_history",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
