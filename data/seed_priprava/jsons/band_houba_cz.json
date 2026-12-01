@@ -237,7 +237,12 @@
       "event-houba-no-sympathy-lovosice-osmicka-2007-04-30",
       "event-houba-sonic-boom-foundation-chomutov-cumbajspil-2007-08-31",
       "event-houba-invalidni-festival-slany-2007-06-15",
-      "event-kohout-plasi-smrt-houba-jihlava-edgar-2007-06-15"
+      "event-kohout-plasi-smrt-houba-jihlava-edgar-2007-06-15",
+      "event-houba-exnito-brajgl-chomutov-kotelna-2007-11-17",
+      "event-houba-vision-days-volant-kuncina-kd-2007-11-24",
+      "event-houba-nvu-nova-paka-kd-2007-11-24",
+      "event-houba-hodne-podne-peshata-skrychov-kd-2007-12-14",
+      "event-houba-bella-fica-brajgl-zpraku-rumburk-rc-sklep-2007-12-15"
     ],
     "sources": [
       {
@@ -350,6 +355,41 @@
       },
       {
         "source_key": "source-houba-review-slaný-jihlava-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-chomutov-kotelna-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-kuncina-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-nova-paka-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-skrychov-december-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-rumburk-2007",
         "role": "contemporary_band_review",
         "supports": [
           "event_ids"
