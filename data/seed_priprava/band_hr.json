@@ -90,9 +90,25 @@
           "last_concert",
           "event_participation"
         ]
+      },
+      {
+        "key": "source-xiii-idnes-amulethistory",
+        "role": "successor_band_history",
+        "supports": [
+          "related_band",
+          "members"
+        ]
+      },
+      {
+        "key": "source-xiii-czechmusic-pavel",
+        "role": "shared_member_profile",
+        "supports": [
+          "members",
+          "related_band"
+        ]
       }
     ],
-    "notes": "Česká televize uvádí původní sestavu a období činnosti 1985–1988. Poslední vystoupení původní sestavy se uskutečnilo 11. 12. 1988 v ostravském klubu Žalák; následné vystoupení na Punk Picnic 15 v roce 2022 je samostatný pozdější živý návrat, nikoli důkaz trvalého obnovení kapely."
+    "notes": "Česká televize uvádí původní sestavu a období činnosti 1985–1988. Poslední vystoupení původní sestavy se uskutečnilo 11. 12. 1988 v ostravském klubu Žalák; následné vystoupení na Punk Picnic 15 v roce 2022 je samostatný pozdější živý návrat, nikoli důkaz trvalého obnovení kapely. Návaznost na XIII. století je doložena přes společné členy Petra a Pavla Štěpánovy; XIII. století vzniklo na troskách HNF. Profil následnické kapely je veden samostatně jako band-xiii-stoleti."
   },
   {
     "type": "band",
