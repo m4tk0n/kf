@@ -1,0 +1,122 @@
+[
+  {
+    "type": "source",
+    "key": "source-masomlejn-ct-profile",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Masomlejn – Česká televize, Bigbít",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí vznik Masomlejnu v Havířově v roce 1986, členy včetně Jiřího Prokše a Dany Kalous, koncertní historii, Mixuláš 1986, Branky 1986, Havířov duben 1987 a ostravský krajský Rockfest 1989.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "ČT uvádí založení Masomlejnu v Havířově v roce 1986."
+      },
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "members",
+        "evidence": "ČT uvádí Jiřího Prokše a Danu Kalous mezi členy Masomlejnu; oba předtím působili v Radegastu."
+      },
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "ČT charakterizuje hudbu Masomlejnu jako crazy punk."
+      },
+      {
+        "entity_key": "event-masomlejn-mixulas-1986",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT uvádí koncertní premiéru Masomlejnu na Mixuláši v S-klubu na konci roku 1986."
+      },
+      {
+        "entity_key": "event-masomlejn-branky-1986",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT uvádí video z koncertu Masomlejnu v Brankách u Valmezu z roku 1986."
+      },
+      {
+        "entity_key": "event-masomlejn-havirov-1987",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT uvádí jediné vystoupení Masomlejnu v Havířově v dubnu 1987."
+      },
+      {
+        "entity_key": "event-masomlejn-rockfest-ostrava-1989",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT uvádí video z celého koncertu krajského kola Rockfestu v Ostravě v roce 1989."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-masomlejn-musicologica-upol",
+    "url": "https://musicologica.upol.cz/pdfs/mus/2012/01/02.pdf#page=6",
+    "url_hash": null,
+    "domain": "musicologica.upol.cz",
+    "title": "Vývoj rockové a alternativní hudební scény v Olomouci 1960–2010",
+    "source_type": "academic_historical_research",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Studie uvádí tradici hudebních přehlídek Mixuláš v olomouckém S-klubu a řadí Masomlejn mezi vystupující soubory.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-s-klub-olomouc",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Studie popisuje olomoucký S-klub jako místo pravidelných hudebních přehlídek."
+      },
+      {
+        "entity_key": "event-masomlejn-mixulas-1986",
+        "entity_type": "event",
+        "field_name": "name",
+        "evidence": "Studie uvádí Masomlejn mezi soubory vystupujícími na přehlídkách Mixuláš v S-klubu."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-masomlejn-ct-scene",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/clanky/205-z-valmezu-na-hanu/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Z Valmezu na Hanou – Česká televize, Bigbít",
+    "source_type": "historical_scene_article",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek popisuje olomoucký S-klub a přehlídky Mixuláš pořádané od roku 1986.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-s-klub-olomouc",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "ČT popisuje olomoucký S-klub a jeho hudební program."
+      },
+      {
+        "entity_key": "event-masomlejn-mixulas-1986",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "ČT uvádí pořádání Mixuláše v S-klubu od roku 1986."
+      }
+    ],
+    "notes": null
+  }
+]
