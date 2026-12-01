@@ -439,13 +439,13 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
 - Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu a její pole `sources[]` s URL a konkrétní poznámkou. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
-- Po každé malé ucelené jednotce práce ulož změněné datové JSON soubory a aktualizuj odpovídající typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`. Při přidělení nového číselného ID aktualizuj také `_counters.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
-- Po uložení ověř, že příslušný typový index odkazuje na správné soubory, ID jsou jedinečná, čítače odpovídají přiděleným ID a všechny vazby a povinná pole jsou konzistentní. Zdroje ověř přímo v souborech `source_*.json`.
-- Společný `_index.json` ani `_status.json` nejsou součástí aktuálního katalogu a nesmějí se vytvářet. Stav práce a přesný další krok zapisuj do `docs/research-progress.md`.
+- Po každé malé ucelené jednotce práce ulož změněné datové JSON soubory a aktualizuj společný `_index.json` i odpovídající typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`. Při přidělení nového číselného ID aktualizuj také `_counters.json`; po ověření jednotky aktualizuj `_status.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
+- Po uložení ověř, že `_index.json` i příslušný typový index odkazují na správné soubory, klíče a ID jsou jedinečné, čítače odpovídají přiděleným ID a všechny vazby a povinná pole jsou konzistentní. Zdroje ověř v samostatných souborech `source_*.json` a v mapě `sources` společného indexu.
+- `_index.json` je společný registr textových klíčů a cest; `_status.json` je stavový checkpoint výzkumu. Oba soubory jsou součástí katalogu a musí se udržovat. Podrobný deník a přesný další krok zapisuj také do `docs/research-progress.md`.
 - Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
 - Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
 - Historii checkpointů nemaž; přidávej nové záznamy. Aktuální stav úlohy lze aktualizovat, ale starší výsledky a důkazy se zachovávají.
-- Při obnovení nejprve načti `research-progress.md`, všechny aktuální pomocné soubory v `jsons/` (`_index_band.json`, všechny `_index_event_YYYY.json`, `_index_venue.json`, `_counters.json`) a datové soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
+- Při obnovení nejprve načti `research-progress.md` a všechny pomocné soubory v `jsons/` (`_index.json`, `_index_band.json`, všechny `_index_event_YYYY.json`, `_index_venue.json`, `_counters.json`, `_status.json`) a datové soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
 - Pokud dojde ke konfliktu mezi deníkem a uloženými JSON daty, za pravdivý považuj katalog a oprav checkpoint. Nevymýšlej chybějící obsah.
 - Nesmí zůstat větší neulošená dávka výsledků. Poslední potvrzený GitHub commit musí vždy obsahovat vše potřebné k obnovení práce.
 
@@ -465,7 +465,7 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `band/` – profily kapel; indexuje je `_index_band.json`.
 - `event/` – koncerty a festivaly; každý kalendářní rok má vlastní index `_index_event_YYYY.json`.
 - `venue/` – fyzická místa; indexuje je `_index_venue.json`.
-- Zdroje – jsou součástí jednotlivých entit v poli `sources[]`; samostatné source soubory ani source index se nepoužívají.
+- Zdroje – samostatné soubory `source_*.json` v kořeni `jsons/`; jejich stabilní klíče a cesty eviduje mapa `sources` v `_index.json`.
 - `_counters.json` – číselné řady ID pro band, venue, tour a event.
 
 ### 10.0.1 Formát pomocných souborů
@@ -475,12 +475,12 @@ Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adres
 - `_index_venue.json`: `type: "venue_index"`, pole `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `venue/`.
 - `_counters.json`: číselné čítače `band`, `venue`, `tour` a `event`. Před přidělením ID vždy načti aktuální hodnotu; ID nepřiděluj podle odhadu počtu záznamů.
 - Cesty v indexech jsou relativní ke kořeni `jsons/`. Každé ID se smí v rámci příslušného typu vyskytovat pouze jednou.
-- Zdroje kontroluj přímo v poli `sources[]` u dotčených entit; nevytvářej samostatné source soubory ani source index.
-- Společný `_index.json` a `_status.json` se nepoužívají.
+- Zdroje kontroluj v samostatných souborech `source_*.json` a ověř jejich klíče/cesty v mapě `sources` souboru `_index.json`.
+- Společný `_index.json` a `_status.json` jsou povinné pomocné soubory katalogu; `_index.json` se aktualizuje spolu s typovými indexy a `_status.json` po ověření pracovní jednotky.
 
 ### 10.0.2 Ukládání a kontrola
 
-Po každé malé jednotce práce ulož změněné datové soubory a následně aktualizuj odpovídající typový index. Při novém ID aktualizuj také `_counters.json`. Ověř cesty, jedinečnost ID, source reference, vazby event–band a event–venue i reciproční vazby. Průběžný checkpoint zapisuj do `data/seed_priprava/docs/research-progress.md`. Historické deníkové zmínky o společném indexu nejsou návodem pro nové zápisy.
+Po každé malé jednotce práce ulož změněné datové soubory a aktualizuj společný `_index.json` i odpovídající typový index. Při novém číselném ID aktualizuj také `_counters.json`; po ověření jednotky aktualizuj `_status.json`. Ověř cesty, jedinečnost klíčů a ID, source reference, vazby event–band a event–venue i reciproční vazby. Průběžný checkpoint zapisuj do `data/seed_priprava/docs/research-progress.md`.
 
 ### 10.1 Záznam turné
 
