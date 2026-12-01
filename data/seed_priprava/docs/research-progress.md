@@ -9,6 +9,17 @@
 
 # K&F – živý stav a deník rekurzivního výzkumu
 
+## 2026-12-01 – Soukromey pozemek: checkpoint před zápisem dat
+
+- **Právě prohledávám:** diskografii a koncertní síť příbramské punkové kapely Soukromey pozemek (vznik únor 1999); dotazy: Bandzone profil a koncertní archivy 2019–2026, Punk.cz profil, Příbram.cz report 20. výročí, archivy kapel spoluúčinkujících.
+- **Otevřené zdroje:** https://bandzone.cz/soukromeypozemek ; https://bandzone.cz/soukromeypozemek?at=gig&gy=2023 ; https://bandzone.cz/soukromeypozemek?at=gig&gy=2024 ; https://www.pribram.cz/clanek/narozeniny-kapely-soukromey-pozemek-naplnily-bunggrr-k-prasknuti/12783/ ; https://bandzone.cz/sps?at=gig&gy=2019 ; https://bandzone.cz/nastrojsnahy?at=gig&gy=2022 ; https://www.spots.cz/tourdates/4-4-2026-pribram-chmelnice/
+- **Dosud ověřeno:** vznik 1999, Příbram, žánr punk/Oi!, 3 CD alba (2004, 2005, 2010); první koncert 15. 4. 1999; doložené akce 8. 2. 2019, 10. 5. 2019, 1. 11. 2019, 29. 11. 2019, 25. 12. 2019, 7. 2. 2020, 29. 1. 2022, 19. 3. 2022, 5. 2. 2022, 7 akcí v roce 2023, 8 akcí v roce 2024, Zelesa fest 2025 a 4 akce v roce 2026.
+- **Důležitá omezení:** 18. 2. 2023 se v archivu objevují dva záznamy téhož dne v Habeši; Zelesa fest 25 má v archivech neúplný line-up a nejasné fyzické místo; u akcí 2026 bez reportu zůstává stav unknown a účast announced.
+- **Další krok:** vytvořit profil a diskografii, zapsat zdroje, akce, kapely a ověřená místa po ročníkových souborech; přidat 2024 tour do centrálního tour.json; poté aktualizovat index, status, deník a artist-network README.
+- **Produkční import:** zakázán.
+
+
+
 > **Tento soubor je povinný bod obnovení práce.** Zapisuje se sem, co se právě zkoumá, jaké dotazy a zdroje se používají, co už bylo ověřeno, co bylo skutečně uloženo a jaký je přesný další krok. Při výpadku spojení se pokračuje podle posledního uloženého checkpointu, nikoli podle paměti konverzace.
 
 **Pravidlo:** žádný nově ověřený údaj, zdroj ani vazba nesmí zůstat pouze v konverzaci nebo v dočasných poznámkách. Nejdříve se uloží do seed JSON souboru a indexu, současně se aktualizuje tento checkpoint; až potom se pokračuje dalším hledáním.
@@ -25,11 +36,11 @@ Při zpracování každé kapely se současně prověřuje její diskografie a k
 |---|---|
 | Aktualizováno | 2026-12-01 |
 | Repozitář / větev | `m4tk0n/kf` / `main` |
-| Aktivní výzkumná větev | **Bella Fica – historická koncertní síť 2005–2010; tři hrany rozpracovány, pokračování od hloubky 4 otevřeno.** |
-| Stav právě probíhajícího hledání | **Bella Fica: přidáno 8 eventů, 10 kapelních profilů, 4 venue a 18 zdrojů; čtyři tříhranné cesty zapsány.** |
-| Aktuální počty v katalogu | 368 kapel, 186 eventů, 134 venue, 443 zdrojů. |
-| Priorita | Pokračovat od AQVA SILENTIA na hloubku 4; souběžně zůstávají otevřené větve ostatních prioritních kapel. |
-| Další krok | U AQVA SILENTIA ověřit set na Punk Picnic 15 a skutečné konání koncertu v Rock Hillu 14.11.2026; poté pokračovat hloubkou 4. |
+| Aktivní výzkumná větev | **Soukromey pozemek – diskografie a koncertní síť 1999–2026; první dávka do hloubky 3.** |
+| Stav právě probíhajícího hledání | **Soukromey pozemek: ověřeno 3 CD, první koncert a průřez archivy 2019–2026; připraven zápis první koncertní dávky.** |
+| Aktuální počty v katalogu | 378 kapel, 194 eventů, 138 venue, 461 zdrojů. |
+| Priorita | Pokračovat Soukromey pozemek od hloubky 4; souběžně zůstávají otevřené ostatní prioritní větve. |
+| Další krok | Zapsat koncertní síť Soukromey pozemek, poté pokračovat hloubkou 4. |
 | Produkční import | Zakázán. |
 
 ### Důležitá poznámka k obnovení
