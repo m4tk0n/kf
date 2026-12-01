@@ -862,3 +862,13 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Punk.cz dále uvádí dvě další vystoupení v Liberci a jedno v Přelouči v létě 1985 po příchodu baskytaristy Martina Týmy. Bez konkrétních dat, názvů akcí a venue nebyly vytvářeny fiktivní samostatné eventy. Koncert na Na Chmelnici byl na poslední chvíli zrušen a není veden jako uskutečněná akce.
 - Doplněna diskografie Oi Oi Hubert Macháně: živé nahrávky Ostrov nad Ohří 84, Live in Reichenberg a Oi! Oi! Hubert Macháně – A 64 – FPB (1985) a LP Zazdili nám WC (1991). Přidán podpůrný profil Moped a jeho vazba na koncert v Plamenu.
 - Další krok: dohledat konkrétní data a místa dvou libereckých a jednoho přeloučského koncertu v létě 1985; ověřit, zda živá nahrávka Oi! Oi! Hubert Macháně – A 64 – FPB představuje samostatnou akci s A 64 a FPB; pokračovat přes Oi Oi Hooligans a obnovenou sestavu Hubert Macháně 1989–1992.
+
+
+## Hubert Macháně – obnovení 1990 a poslední koncert 1992 (2026-12-01)
+
+- Punk.cz potvrzuje společný koncert obnoveného Huberta Macháně s emigrantskou skupinou Krysa v menze vysoké školy v Liberci na jaře 1990. Založen event bez fyzického venue, protože konkrétní univerzita ani sál nejsou určeny.
+- První koncert obnovené sestavy proběhl v zimě 1990 v pivovarské restauraci ve Vratislavicích; předkapelou byly Tři sestry. Založen event a samostatné historické venue Pivovarská restaurace Vratislavice. Místopisný zdroj potvrzuje historický podnik, přesná adresa však není doložena.
+- Poslední koncert Hubert Macháně proběhl v červnu 1992 v liberecké hospodě Růžový palouček. Založen event i samostatné historické venue bez neověřené adresy.
+- Založeny profily Tři sestry (prioritní CZ punk), Krysa (západoněmecká emigrantská skupina, podpůrný profil) a krátkodobých Oi Oi Hooligans, které po rozpadu první sestavy založil Tomáš Hájíček s kytaristou Pavlem Zadražilem. U Hooligans nejsou zatím doloženy samostatné koncerty.
+- Přidány tři eventy, dvě venue a tři zdroje. Přesné dny, konkrétní univerzita a adresy hospod zůstávají neznámé; žádné nebyly domýšleny. Produkční import neproveden.
+- Další krok: prohloubit větev Oi Oi Hooligans a Tři sestry, ověřit koncerty a sestavy 1989–1992, identifikovat Růžový palouček a historickou Pivovarskou restauraci. Následně prověřit koncertní záznamy Krysy a její vazby na německý underground.
