@@ -657,5 +657,181 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-rozpor-koncert-pre-vlka-lucenec-2026-11-27",
+    "name": "Koncert pre VLKa – Lučenec",
+    "name_normalized": "koncert pre vlka – lučenec",
+    "event_type": "concert",
+    "date_from": "2026-11-27",
+    "date_to": "2026-11-27",
+    "year": 2026,
+    "time_start": null,
+    "time_end": null,
+    "city": "Lučenec",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": "venue-slimak-pub-lucenec",
+    "address": "Begova 15, Lučenec",
+    "postal_code": null,
+    "description": "Benefiční koncert pro VLKa. Oznámený line-up: RozpoR, Veľkosklad, Prievan.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-rozpor-sk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-velkosklad-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-prievan-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      }
+    ],
+    "event_status": "completed",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_band_listing_and_concert_calendar",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-rozpor-official-concerts-2026",
+        "role": "official_band_concert_listing",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Line-up a místo jsou uvedeny na aktuální oficiální koncertní stránce a potvrzeny nezávislým kalendářem; samotné odehrání vystoupení není samostatně doloženo reportem."
+  },
+  {
+    "type": "event",
+    "key": "event-rozpor-koncert-pre-vlka-svidnik-2026-11-28",
+    "name": "Koncert pre VLKa – Svidník",
+    "name_normalized": "koncert pre vlka – svidník",
+    "event_type": "concert",
+    "date_from": "2026-11-28",
+    "date_to": "2026-11-28",
+    "year": 2026,
+    "time_start": null,
+    "time_end": null,
+    "city": "Svidník",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "venue_key": "venue-klub-holicstvo-svidnik",
+    "address": null,
+    "postal_code": null,
+    "description": "Benefiční koncert pro VLKa. Oznámený line-up: RozpoR, Sistem Error, Nazi Tampons.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-rozpor-sk",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-sistem-error-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-nazi-tampons-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      }
+    ],
+    "event_status": "completed",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "official_band_listing_and_concert_calendar",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-rozpor-official-concerts-2026",
+        "role": "official_band_concert_listing",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-rozpor-capeet-2026-november",
+        "role": "concert_calendar",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Starší cache domovské stránky RozpoRu uváděla pro 28. 11. 2026 Collosseum Košice. Aktuální oficiální koncertní stránka a nezávislý koncertní kalendář se shodují na Klubu Holičstvo ve Svidníku; starší údaj je považován za zastaralý. Samotné odehrání vystoupení není samostatně doloženo reportem."
   }
 ]
