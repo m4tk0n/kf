@@ -44,7 +44,8 @@
       "event-telex-dezinfekce-z-niceho-nic-dk-slavie-2012-09-15",
       "event-rockovy-fest-strakonice-2016-09-03",
       "event-obscene-extreme-punk-as-fuck-2019-07-03",
-      "event-punkeden-zofin-1989-10-06"
+      "event-punkeden-zofin-1989-10-06",
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
     ],
     "sources": [
       {
@@ -273,6 +274,34 @@
         "supports": [
           "description",
           "aliases"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-legalizace",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-plexis",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-zona-a",
+        "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
