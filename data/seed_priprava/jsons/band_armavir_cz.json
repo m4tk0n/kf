@@ -1,0 +1,76 @@
+{
+  "type": "band",
+  "key": "band-armavir-cz",
+  "name": "Armavir",
+  "name_normalized": "armavir",
+  "country": "Czechia",
+  "country_code": "CZ",
+  "city": "Strakonice",
+  "city_id": null,
+  "genres": [
+    "punk rock"
+  ],
+  "genre": "punk rock",
+  "genre_id": null,
+  "classification": "priority_cz_sk_punk",
+  "description": "Strakonická punkrocková kapela z přechodné etapy vývoje Novoduru a Telexu. Pod názvem Armavir se skupina vrátila na scénu po zákazu Novoduru; podle historických pramenů odehrála první vystoupení v Jindřichově Hradci, po němž byla znovu zakázána. Následně pokračovala pod názvem Telex. Doba působení není přesně sjednocena: zdroje uvádějí roky 1986, přibližně 1987 a 1988.",
+  "website_url": null,
+  "facebook_url": null,
+  "bandzone_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "phone": null,
+  "email": null,
+  "logo_url": null,
+  "aliases": [],
+  "formed": null,
+  "members": [],
+  "discography": [],
+  "event_ids": [
+    "event-armavir-first-show-jindrichuv-hradec-unknown"
+  ],
+  "predecessor_band_key": "band-novodur-cz",
+  "successor_band_key": "band-telex-cz",
+  "sources": [
+    {
+      "source_key": "source-novodur-ujep-thesis",
+      "role": "academic_historical_study",
+      "supports": [
+        "name",
+        "city",
+        "description",
+        "event_ids",
+        "predecessor_band_key",
+        "successor_band_key"
+      ]
+    },
+    {
+      "source_key": "source-telex-punkcz-profile",
+      "role": "historical_band_profile",
+      "supports": [
+        "name",
+        "city",
+        "description",
+        "predecessor_band_key",
+        "successor_band_key"
+      ]
+    },
+    {
+      "source_key": "source-novodur-oef-history",
+      "role": "historical_band_profile",
+      "supports": [
+        "name",
+        "city",
+        "description",
+        "predecessor_band_key",
+        "successor_band_key"
+      ]
+    }
+  ],
+  "confidence": null,
+  "status": "pending",
+  "matched_band_id": null,
+  "notes": "Samostatný profil je založen proto, že kapela pod názvem Armavir prokazatelně vystoupila, nejméně na prvním koncertě v Jindřichově Hradci. Přesná chronologie se rozchází: diplomová práce Radka Rákose uvádí návrat přibližně dva roky po roce 1985 (tedy zhruba 1987) a zákaz po prvním vystoupení v Jindřichově Hradci; profil na Punk.cz uvádí rok 1988 a změnu pouze bubeníka; Obscene Extreme uvádí rok 1986. Sestava proto není doplňována odhadem. Odkazy na předchůdce Novodur a nástupce Telex zachovávají návaznost názvů."
+}
