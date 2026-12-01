@@ -1149,3 +1149,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Založeno venue `venue-divadlo-pod-lampou-plzen`, adresa Havířská 11, Plzeň; oficiální web dokládá adresu a vznik klubu v roce 1990.
 - Beat Salon 1983: dohledán rozhovor s Karlem Šůchou, který potvrzuje druhé místo Společenství Bédy Foltýna za Mopedem. Přesné datum a fyzické místo soutěže zůstávají nedoloženy; event nebyl založen.
 - Další krok: samostatný průchod Znouzectnosti a dohledání primárního archivu Beat Salonu, poté návrat k dalším koncertním stopám Bon Pari.
+
+
+## IQ:60 – dvojkoncert 12. října 2019 (2026-12-01)
+
+- Bandzone archiv koncertů IQ:60 pro rok 2019 uvádí dva samostatné koncerty 12. 10. 2019: oslavy 50. výročí Gymnázia Komenského v Havířově (16:15–17:00) a Sokolík Rockfest ve Frýdku-Místku (od 18:00).
+- Následná koncertní reportáž zveřejněná na profilu IQ:60 potvrzuje skutečné odehrání obou vystoupení; u Sokolíku popisuje odehraný set. Obě účasti a oba eventy jsou proto označeny jako confirmed/occurred.
+- Založeny dva samostatné eventy a dvě místa. Adresu gymnázia potvrzuje oficiální kontakt školy; adresu Sokolíku uvádí místní katalog Info-Frýdek, proto je místo označeno jako directory_identity_and_address a historická adresa zůstává poznámkou neověřená.
+- Úplný program Sokolík Rockfestu nebyl dohledán; eviduje se pouze potvrzený účinkující IQ:60 a výslovně neúplný line-up. U školní oslavy nejsou doloženy další účinkující ani konkrétní místnost/pódium.
+- Aktuální katalog po zápisu: **16 kapel, 14 akcí, 7 míst, 0 turné, 33 zdrojů**. Produkční import neproveden.
+- Další krok: dohledat konkrétní koncerty obnovené sestavy IQ:60 v letech 1987–1988 a pokračovat po jednotlivých ročních archivech Bandzone 2015–2026; u každé akce doplnit celý program, místo a post-event potvrzení.
