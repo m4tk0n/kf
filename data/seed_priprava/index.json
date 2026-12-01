@@ -260,7 +260,9 @@
     "band-echt": "band_ec.json",
     "band-psi-vojaci": "band_ps.json",
     "band-egypt": "band_eg.json",
-    "band-krasne-nove-stroje": "band_kr.json"
+    "band-krasne-nove-stroje": "band_kr.json",
+    "band-masomlejn": "band_ma.json",
+    "band-burinky-ii": "band_bu.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -393,7 +395,8 @@
     "event-rock-in-olomouc-2026-09-12-olomouc": "event_2026_26.json",
     "event-punk-picnic-15-2022-08-06-vysni-lhoty": "event_2022_pu.json",
     "event-rockfest-88-tvrde-jadro-1988-04-01-praha": "event_1988_ro.json",
-    "event-rock-bilance-88-1988-12-04-praha": "event_1988_ro.json"
+    "event-rock-bilance-88-1988-12-04-praha": "event_1988_ro.json",
+    "event-hnf-last-concert-zalak-1988-12-11-ostrava": "event_1988_hn.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -510,7 +513,8 @@
     "venue-korunni-pevnustka-olomouc": "venue_26.json",
     "venue-kulturni-areal-kamenite": "venue_ku.json",
     "venue-palac-kultury-maly-sal-praha": "venue_pa.json",
-    "venue-lucerna-velky-sal-praha": "venue_lu.json"
+    "venue-lucerna-velky-sal-praha": "venue_lu.json",
+    "venue-klub-zalak-ostrava": "venue_za.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -831,6 +835,9 @@
     "source-rockfest-88-ct-hnf-history": "source_ro.json",
     "source-rock-bilance-88-zona-a-archive": "source_ro.json",
     "source-rock-bilance-88-scriptum-zine": "source_ro.json",
-    "source-rock-bilance-88-concertarchives": "source_ro.json"
+    "source-rock-bilance-88-concertarchives": "source_ro.json",
+    "source-hnf-zalak-patriot-report": "source_za.json",
+    "source-hnf-zalak-idnes-interview": "source_za.json",
+    "source-hnf-zalak-address": "source_za.json"
   }
 }
