@@ -222,5 +222,95 @@
       }
     ],
     "notes": "Punk.cz uvádí červen 1992, Liberec a hospodu Růžový palouček; den a adresa nejsou uvedeny."
+  },
+  {
+    "type": "event",
+    "key": "event-hubert-machane-tri-sestry-krucipusk-ladvi-1992",
+    "name": "Hubert Macháně, Tři sestry a Krucipüsk – Klub Ládví",
+    "name_normalized": "hubert machane tri sestry krucipusk klub ladvi",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "year": 1992,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-klub-ladvi-praha",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v pražském Klubu Ládví, na kterém vystoupili Hubert Macháně, Tři sestry a nově vzniklý Krucipüsk. Hubert Macháně byli hlavní kapelou; podle retrospektivy po několika skladbách kvůli konfliktu s publikem předčasně ukončili vystoupení. Přesný den není doložen.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-tri-sestry-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-krucipusk-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_concert_report",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-tul-liberec-vetes-krucipusk-interview",
+        "role": "academic_oral_history",
+        "supports": [
+          "year",
+          "city",
+          "bands"
+        ]
+      },
+      {
+        "source_key": "source-krucipusk-pribeh-heavy-metalu",
+        "role": "retrospective_band_history",
+        "supports": [
+          "year",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "TUL interview independently confirms the three-band line-up; Příběh heavy metalu identifies the year 1992 and Klub Ládví. Exact date is not reported."
   }
 ]
