@@ -1,0 +1,111 @@
+[
+  {
+    "record_type": "event",
+    "key": "event-rock-and-roll-v-srdci-stolarna-2019-02-09",
+    "name": "Rock and Roll v srdci – benefiční koncert pro Dalibora",
+    "type": "concert",
+    "date_from": "2019-02-09",
+    "date_to": "2019-02-09",
+    "time_start": "19:00",
+    "city": "Havířov",
+    "country": "CZ",
+    "venue_key": "venue-stolarna-havirov",
+    "bands": [
+      {
+        "band_key": "band-iq-60",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 1
+      },
+      {
+        "band_key": "band-vixlaivant",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 2
+      },
+      {
+        "band_key": "band-sorefingers",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 3
+      },
+      {
+        "band_key": "band-panthenol",
+        "verification": "confirmed",
+        "role": "performer",
+        "sort_order": 4
+      }
+    ],
+    "event_status": "held",
+    "status": "pending",
+    "lineup_note": "Kronika města Havířova uvádí 9. 2. 2019 ve Stolárna clubu benefiční koncert pro malého Dalibora a všechny čtyři havířovské kapely Vixlajvant, Sorefingers, Panthenol a IQ:60. Koncertní archivy Bandzone IQ:60 a Panthenolu uvádějí stejnou akci, datum, místo i čas 19:00 a potvrzují totožné obsazení. Panthenol je identifikován jako kapela z Tišnova podle vlastního profilu; název Vixlajvant je sjednocen podle vlastního profilu kapely, přestože kronika používá variantu Vixlajvant.",
+    "sources": [
+      {
+        "source_key": "source-hnf-havirov-chronicle-2019",
+        "role": "municipal_chronicle",
+        "supports": [
+          "event_date",
+          "event_name",
+          "venue_key",
+          "complete_lineup"
+        ]
+      },
+      {
+        "source_key": "source-hnf-iq60-bandzone-2019",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_date",
+          "time_start",
+          "venue_key",
+          "lineup_IQ60_Vixlaivant_Sorefingers_Panthenol"
+        ]
+      },
+      {
+        "source_key": "source-hnf-panthenol-bandzone-2019",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_date",
+          "time_start",
+          "venue_key",
+          "lineup_IQ60_Vixlaivant_Sorefingers"
+        ]
+      },
+      {
+        "source_key": "source-hnf-vixlaivant-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "band_name",
+          "city",
+          "genre"
+        ]
+      },
+      {
+        "source_key": "source-hnf-sorefingers-bandzone",
+        "role": "band_profile",
+        "supports": [
+          "band_name",
+          "city",
+          "genre"
+        ]
+      },
+      {
+        "source_key": "source-hnf-panthenol-official",
+        "role": "official_band_profile",
+        "supports": [
+          "band_name",
+          "origin_Tisnov",
+          "formed_1990",
+          "genre",
+          "history"
+        ]
+      }
+    ],
+    "verification_level": "municipal_chronicle_and_two_band_concert_archives",
+    "checked_at": "2026-12-01",
+    "notes": "Akce je vedena jako odehraná podle městské kroniky a archivů účinkujících. Čas 19:00 je čas uvedený v koncertních archivech Bandzone.",
+    "facebook_url": null,
+    "web_url": null,
+    "email": null,
+    "phone": null
+  }
+]
