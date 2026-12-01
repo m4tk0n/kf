@@ -367,3 +367,32 @@ Nová akce:
 - https://www.protismeru.wtf/
 - https://unleadedcoffee.cz/
 
+
+
+## PUNKS AND SKINS UNITED – doplnění svazků 6 a 8–14
+
+Do seed byly doplněny samostatné eventy série:
+- vol. 6 – 11. 1. 2025, Unleaded Coffee, Brno, event ID 00032.
+- vol. 8 – 1. 11. 2025, historická Melodka na Palackého třídě, Brno, event ID 00033.
+- vol. 9 – 27. 9. 2025, Unleaded Coffee, Brno, event ID 00034.
+- vol. 10 – 10. 1. 2026, Unleaded Coffee, Brno, event ID 00035.
+- vol. 11 – 24. 1. 2026, Unleaded Coffee, Brno, event ID 00036.
+- vol. 12 – 19. 9. 2026, Unleaded Coffee / O P B U, Brno, event ID 00037.
+- vol. 13 – 9. 1. 2027, Unleaded Coffee, Brno, event ID 00038.
+- vol. 14 – 3. 4. 2027, Unleaded Coffee, Brno, event ID 00039.
+
+Vol. 5 je již evidován jako event ID 00031. Vol. 7 se nepodařilo dohledat v ověřitelných zdrojích; nebyl vytvořen domyšlený záznam.
+
+Nové místo:
+- Melodka – Palackého třída 148, Brno, venue ID 00007. Jde o historickou fyzickou adresu, oddělenou od dalších působišť klubu. Melodka se sem přestěhovala v lednu 2024 a provoz zde ukončila na podzim 2025.
+
+U všech svazků jsou uvedeny známé sestavy v popisu. Do vazeb event–band jsou připojeny pouze kapely, pro které už existuje ověřený profil v seed. Chybějící profily a neúplné sestavy nejsou nahrazeny odhady:
+- vol. 6: Cenzura a Jednota Kolín bez profilu
+- vol. 8: Evil Conduct a Pilsner Oiquell bez profilu
+- vol. 9 a 10: lineup se nepodařilo doložit
+- vol. 11: Bratislavské Dievčatá a Plesnivý Fazole bez profilu
+- vol. 12: The Pride, Diverze a T.B.N. bez profilu
+- vol. 13: Jednota Kolín a VPV bez profilu
+- vol. 14: Tim Steinfort sólo není kapela; čtvrtý účinkující je TBA
+
+U vol. 12 a 13 jsou ceny předprodeje uvedeny pouze v popisu, nikoli v poli price, které v seed označuje cenu na místě. Vol. 7 zůstává otevřeným bodem k dalšímu výzkumu.
