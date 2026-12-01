@@ -724,3 +724,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Založena místa Gymnázium Komenského Havířov (adresa z oficiálního webu) a Klub Sokolík (adresa z místního katalogu; historická adresa v roce 2019 zatím není nezávisle potvrzena).
 - Line-up Sokolík Rockfestu zůstává částečný, protože použité zdroje neuvádějí úplný program. U školní oslavy není doložen další hudební program ani konkrétní sál.
 - Katalog: **16 kapel, 14 akcí, 7 míst, 0 turné, 33 zdrojů**. Produkční import neproveden.
+
+
+## IQ:60 – Třanovice 1982: samostatný festivalový ročník
+
+- Paměť národa uvádí v popisku fotografie IQ60 jako účinkující na festivalu v Třanovicích v roce **1982**. Životopis Radomíra Kisse potvrzuje pořádání festivalů na statku jeho babičky v letech 1982 a 1983.
+- Akademická práce Jakuba Doležala potvrzuje první ročník v roce 1982 na statku (cca 250 návštěvníků), další ročník 1983, třetí po roční pauze v kulturním domě a poslední ročník 1986.
+- Založen samostatný event event-iq60-tranovice-festival-1982, s potvrzenou účastí IQ:60. Přesné datum a fyzické místo/usedlost nejsou známy, proto zůstává venue null.
+- Tato akce není sloučena s pozdější přehlídkou popsanou ve Voknovinách 1988/04; její rok není bezpečně přiřazen k některému ročníku.
+- Katalog: **16 kapel, 15 akcí, 7 míst, 0 turné, 35 zdrojů**. Produkční import neproveden.
