@@ -1,0 +1,189 @@
+[
+  {
+    "type": "event",
+    "key": "event-upside-down-cz-fest-no-2-2026-10-17-litomysl",
+    "name": "Upside Down!cz Fest no.2",
+    "name_normalized": "upsidedownczfestno22026",
+    "event_type": "festival",
+    "date_from": "2026-10-17",
+    "date_to": "2026-10-17",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "city": "Litomyšl",
+    "venue_key": "venue-music-club-kotelna-litomysl",
+    "venue": "Music Club Kotelna",
+    "address": "Kpt. Jaroše 1129, 570 01 Litomyšl",
+    "description": "Druhý ročník punkového festivalu. Městský kalendář uvádí devět účinkujících; ticketing doplňuje Upside Down!cz jako desátou kapelu.",
+    "official_url": "https://www.mckotelna.cz/",
+    "organizer": "Radovan Lněnička",
+    "ticket_url": "https://www.smsticket.cz/vstupenky/68137-upside-down-cz-fest-no-2-mc-kotelna-litomysl-znouzectnost-vision-days",
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-upside-down-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-tragedis",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-existence-nove-doby",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-sex-deviants",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-izs",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-upside-down-fest-no2-litomysl-calendar",
+        "role": "official_city_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-upside-down-fest-no2-smsticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-upside-down-fest-no2-venue-kotelna",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_city_listing_and_ticketing_listing_and_official_venue_profile",
+    "notes": "Městský kalendář neuvádí Upside Down!cz, SMS Ticket ano. Zachováno všech deset jmen a rozpor popsán. Set times nejsou doloženy.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "570 01",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]

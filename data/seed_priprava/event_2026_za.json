@@ -1,0 +1,170 @@
+[
+  {
+    "type": "event",
+    "key": "event-za-koule-punk-fest-2026-06-18-praha",
+    "name": "Za Koule Punk Fest 2026",
+    "name_normalized": "zakoulepunkfest2026",
+    "event_type": "festival",
+    "date_from": "2026-06-18",
+    "date_to": "2026-06-18",
+    "time_start": "15:30:00",
+    "time_end": "23:55:00",
+    "city": "Praha",
+    "venue_key": "venue-modra-vopice-praha",
+    "venue": "Modrá Vopice",
+    "address": "K Žižkovu 381/1, 190 00 Praha 9",
+    "description": "Osm účinkujících a časy podle Kdykám/Vikendo; Proti Směru 23:00. Kdykám označuje akci jako proběhlou, ale bez nezávislého post-event důkazu zůstává event_status unknown.",
+    "official_url": null,
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-kohout-plasi-smrt",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-18",
+        "time_play": "15:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-bez-sance",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-18",
+        "time_play": "16:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-18",
+        "time_play": "17:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-18",
+        "time_play": "18:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-the-fialky",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-18",
+        "time_play": "19:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-za-koule-bandzone",
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-18",
+        "time_play": "21:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-18",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      },
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-18",
+        "time_play": "23:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-za-koule-bandzone",
+          "source-za-koule-2026-kdykam",
+          "source-za-koule-2026-vikendo"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-za-koule-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-za-koule-2026-kdykam",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-za-koule-2026-vikendo",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "bands.time_play",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Osm účinkujících a časy podle Kdykám/Vikendo; Proti Směru 23:00. Kdykám označuje akci jako proběhlou, ale bez nezávislého post-event důkazu zůstává event_status unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]

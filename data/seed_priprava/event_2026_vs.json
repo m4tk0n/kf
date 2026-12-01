@@ -1,0 +1,118 @@
+[
+  {
+    "type": "event",
+    "key": "event-proti-smeru-stamgasti-nove-korzo-2026-05-16-ruzomberok",
+    "name": "Všetci za jedného, jeden za všetkých",
+    "name_normalized": "vsetcizajednehojedenzavsetkych",
+    "event_type": "concert",
+    "date_from": "2026-05-16",
+    "date_to": "2026-05-16",
+    "time_start": "18:00:00",
+    "time_end": "23:55:00",
+    "city": "Ružomberok",
+    "venue_key": "venue-nove-korzo-ruzomberok",
+    "venue": "Piváreň Nové Korzo",
+    "address": "Panská 1, 034 01 Ružomberok",
+    "description": "Městský kalendář uvádí pět účinkujících a začátek v 18:00; Bandzone uvádí dvě kapely a čas 20:00. Individuální časy setů nejsou doloženy.",
+    "official_url": "https://www.ruzomberok.sk/podujatia/vsetci-za-jedneho-jeden-za-vsetkych/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-bandzone",
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-stamgasti",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-bandzone",
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-ataraxia-ruzomberok",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      },
+      {
+        "band_key": "band-godnoise",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-05-16",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-proti-smeru-2026-nove-korzo-city"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-bandzone",
+        "role": "band_official_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "official_city_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive_and_event_listing",
+    "notes": "Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced. Městský kalendář uvádí pět účinkujících a začátek v 18:00; Bandzone uvádí dvě kapely a čas 20:00. Individuální časy setů nejsou doloženy.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]

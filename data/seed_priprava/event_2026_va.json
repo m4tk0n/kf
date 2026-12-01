@@ -1,0 +1,386 @@
+[
+  {
+    "type": "event",
+    "key": "event-valnik-27-2026-08-21-slany",
+    "name": "Valník No. 27 – Slánský open air festival",
+    "name_normalized": "valnikno272026",
+    "event_type": "festival",
+    "date_from": "2026-08-21",
+    "date_to": "2026-08-23",
+    "time_start": "10:00:00",
+    "time_end": "01:00:00",
+    "city": "Slaný",
+    "venue_key": "venue-letni-kino-slany",
+    "venue": "Letní kino Slaný",
+    "address": "Politických vězňů 1493/9, 274 01 Slaný",
+    "description": "27. ročník dvoudenního festivalu. Oficiální harmonogram obsahuje 14 vystoupení v pátek 21. 8. a 14 v sobotu 22. 8.; poslední set končí 23. 8. v 01:00.",
+    "official_url": "https://valnik.cz/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-svoloc",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-21",
+        "time_play": "10:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-svindl",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-21",
+        "time_play": "11:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-wotaznik",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-08-21",
+        "time_play": "12:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-snad",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-08-21",
+        "time_play": "13:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-pum",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-08-21",
+        "time_play": "14:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-covers-for-lovers",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-08-21",
+        "time_play": "15:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-08-21",
+        "time_play": "16:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-08-21",
+        "time_play": "17:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-deratizeri",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-08-21",
+        "time_play": "18:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-08-21",
+        "time_play": "19:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-krucipusk",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-08-21",
+        "time_play": "20:25:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-xiii-stoleti",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-08-21",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-08-21",
+        "time_play": "23:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-08-22",
+        "time_play": "00:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-008",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-08-22",
+        "time_play": "10:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-wosa",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-08-22",
+        "time_play": "10:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-zputnik",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-08-22",
+        "time_play": "11:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-08-22",
+        "time_play": "12:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 19,
+        "day": "2026-08-22",
+        "time_play": "13:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 20,
+        "day": "2026-08-22",
+        "time_play": "14:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 21,
+        "day": "2026-08-22",
+        "time_play": "15:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-schodiste",
+        "role": "performer",
+        "sort_order": 22,
+        "day": "2026-08-22",
+        "time_play": "16:55:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ivan-mladek-banjo-band",
+        "role": "performer",
+        "sort_order": 23,
+        "day": "2026-08-22",
+        "time_play": "18:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ivan-hlas-trio",
+        "role": "performer",
+        "sort_order": 24,
+        "day": "2026-08-22",
+        "time_play": "19:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-sto-zvirat",
+        "role": "performer",
+        "sort_order": 25,
+        "day": "2026-08-22",
+        "time_play": "20:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-zakazany-ovoce",
+        "role": "performer",
+        "sort_order": 26,
+        "day": "2026-08-22",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-svihadlo",
+        "role": "performer",
+        "sort_order": 27,
+        "day": "2026-08-22",
+        "time_play": "23:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-dilemma-in-cinema",
+        "role": "performer",
+        "sort_order": 28,
+        "day": "2026-08-23",
+        "time_play": "00:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-valnik-2026-official-program",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "bands",
+          "bands.day",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-valnik-2026-official-homepage",
+        "role": "official_event_information",
+        "supports": [
+          "date_from",
+          "date_to",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-valnik-2026-local-report",
+        "role": "local_media_event_preview",
+        "supports": [
+          "date_from",
+          "date_to",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-valnik-venue-slany-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_program_and_official_venue_profile",
+    "notes": "Oficiální program uvádí 21.–22. 8.; set Dilemma in Cinema 00:15–01:00 končí 23. 8. Bez nezávislého post-event reportu zůstává event_status unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "274 01",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]

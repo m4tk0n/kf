@@ -141,5 +141,119 @@
     "verification_level": "event_detail_and_artist_archive",
     "checked_at": "2026-12-01",
     "notes": "Pořadí 3 je sólo vystoupení Miloše Novotného 15:40–16:40; není vloženo jako kapela, ale zůstává v úplném programu v description."
+  },
+  {
+    "type": "event",
+    "key": "event-stupavar-brewing-punk-2026-03-20-bratislava",
+    "name": "Stupavar Brewing Punk",
+    "name_normalized": "stupavarbrewingpunk",
+    "event_type": "concert",
+    "date_from": "2026-03-20",
+    "date_to": "2026-03-20",
+    "time_start": "18:00:00",
+    "time_end": null,
+    "city": "Bratislava",
+    "venue_key": "venue-nova-cvernovka-bratislava",
+    "venue": "Nová Cvernovka",
+    "address": "Račianska 78, 831 02 Bratislava",
+    "description": "Oficiální program Novej Cvernovky a TicketLIVE uvádějí čtyři kapely a začátek v 18:00. Akce je v ticketingu označena jako proběhlá, nezávislý post-event report nebyl nalezen.",
+    "official_url": "https://novacvernovka.eu/program/stupavar-brewing-punk",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-slobodna-europa",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-dimenzia-x",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-svablast",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      },
+      {
+        "band_key": "band-zputnik",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-03-20",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-stupavar-2026-nova-cvernovka",
+          "source-stupavar-2026-ticketlive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-stupavar-2026-nova-cvernovka",
+        "role": "official_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-stupavar-2026-ticketlive",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-nova-cvernovka-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_band_profile_sources",
+    "notes": "Oficiální program Novej Cvernovky a TicketLIVE uvádějí čtyři kapely a začátek v 18:00. Akce je v ticketingu označena jako proběhlá, nezávislý post-event report nebyl nalezen.",
+    "country": "SK",
+    "country_code": "SK",
+    "postal_code": null,
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
