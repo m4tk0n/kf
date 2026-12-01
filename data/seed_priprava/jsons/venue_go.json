@@ -7,7 +7,7 @@
     "country": "Czechia",
     "country_code": "CZ",
     "city": "Praha",
-    "address": "Sokolovská 969, Praha 9, Czechia",
+    "address": "Sokolovská 969/191, Praha 9, Czechia",
     "postal_code": null,
     "latitude": null,
     "longitude": null,
@@ -38,6 +38,13 @@
           "city",
           "venue_type",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-gong-official-contact",
+        "role": "official_current_contact",
+        "supports": [
+          "address"
         ]
       }
     ],
