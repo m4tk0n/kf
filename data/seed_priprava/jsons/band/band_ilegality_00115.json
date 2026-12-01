@@ -7,37 +7,62 @@
   "country": "SK",
   "genres": [
     "punk",
-    "hardcore"
+    "hardcore punk"
   ],
   "urls": [
     {
       "type": "bandzone",
       "url": "https://bandzone.cz/ilegality"
+    },
+    {
+      "type": "bandcamp",
+      "url": "https://papagajuvhlasatelrecords.bandcamp.com/album/v-etci-ber"
     }
   ],
   "description": {
     "period": "1998-",
-    "text": "Slovenská punk-hardcoreová kapela z Bratislavy, podle profilu GoOut založená v roce 1998. Debutové album Všetci berú vyšlo v roce 2000. Bandzone uvádí mimo jiné skladby Veríme v peniaze (2017), Rock and roll star (2017), Každý deň (2014) a starší skladby z let 2008–2010."
+    "text": "Slovenská punková kapela, jejíž historie začala v roce 1998. Debutový materiál Všetci berú nahrála v březnu 2000 a vydal jej Papagájův Hlasatel Records nejprve na MC. V roce 2003 vyšlo album Kto je kto; v únoru 2015 následovalo In money we trust. Historický text uvádí původní zakládající okruh kolem Boženy a bývalých členů Ostrov P a L.S. Bandzone aktuálně uvádí Bratislavu."
   },
   "discography": [
     {
       "year": 2000,
       "title": "Všetci berú",
-      "type": "studio_album"
+      "format": "ALBUM",
+      "reissue": false
+    },
+    {
+      "year": 2003,
+      "title": "Kto je kto",
+      "format": "ALBUM",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "In money we trust",
+      "format": "ALBUM",
+      "reissue": false
     }
   ],
   "sources": [
     {
       "url": "https://bandzone.cz/ilegality",
-      "note": "Profil kapely, lokalita, žánr a přehled skladeb."
+      "note": "Aktuální profil kapely: Bratislava, punk/hardcore, koncertní archiv a skladby z let 2008–2017."
     },
     {
       "url": "https://goout.net/sk/ilegality/pzsouqf/",
-      "note": "Historie kapely: založení 1998 a debutové album Všetci berú (2000)."
+      "note": "Profil uvádí založení v roce 1998 a debutové album Všetci berú z roku 2000."
     },
     {
-      "url": "https://bandzone.cz/koncert/563234-2026-12-05-ilegality-piksla",
-      "note": "Účast na Punk Riot vol. IV."
+      "url": "https://papagajuvhlasatelrecords.bandcamp.com/album/v-etci-ber",
+      "note": "Vydavatelská stránka PHR potvrzuje album Všetci berú a datum vydání 1. 1. 2000."
+    },
+    {
+      "url": "https://www.punkgen.sk/clanky.php?name=pozvanka_na_jediny_koncert_oi_polloi_na_sk2012",
+      "note": "Historický článek popisuje vznik kapely na jaře 1998, zakládající sestavu a nahrání debutu v březnu 2000."
+    },
+    {
+      "url": "https://pisnicky-akordy.cz/ilegality",
+      "note": "Přehled diskografie uvádí alba Všetci berú (2000), Kto je kto (2003) a In money we trust (2015)."
     }
   ]
 }
