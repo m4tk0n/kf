@@ -235,7 +235,9 @@
       "event-houba-dukla-punk-floid-ledec-sokolovna-2007-04-28",
       "event-houba-like-fool-chrudim-zuzzy-2007-05-18",
       "event-houba-no-sympathy-lovosice-osmicka-2007-04-30",
-      "event-houba-sonic-boom-foundation-chomutov-cumbajspil-2007-08-31"
+      "event-houba-sonic-boom-foundation-chomutov-cumbajspil-2007-08-31",
+      "event-houba-invalidni-festival-slany-2007-06-15",
+      "event-kohout-plasi-smrt-houba-jihlava-edgar-2007-06-15"
     ],
     "sources": [
       {
@@ -341,6 +343,13 @@
       },
       {
         "source_key": "source-houba-review-chomutov-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-slaný-jihlava-2007",
         "role": "contemporary_band_review",
         "supports": [
           "event_ids"
