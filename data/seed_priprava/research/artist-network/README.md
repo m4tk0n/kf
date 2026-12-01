@@ -452,3 +452,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Založen profil **Bloody Mary** (Brno, punk-rock'n'roll) podle Bandzone. Jde o novou prioritní českou punkovou větev k samostatnému průchodu koncertní historií.
 - Nový event, venue a band jsou `pending`; event_status zůstává `unknown`, protože nebyl nalezen post-event důkaz. Přidány tři zdroje. Produkční import neproveden.
 - Další otevřená větev Čertůf punk: detailně projít **Kunčický Kravál č. 23 (7. 8. 2026)**; ověřit úplný program, rozlišit duplicitní záznam festivalu v archivu Bandzone a navázat na další CZ/SK prioritní účinkující.
+
+
+## Čertůf punk – Kunčický Kravál 2026 (2026-12-01)
+
+- Přidán **Kunčický Kravál 2026 (vol. 23)**, 7. 8. 2026, 16:00–23:55, v areálu **Pod lipami, Letohrad-Kunčice**. Bandzone a Darkzin potvrzují úplný line-up 11 kapel. Oficiální archivy Iné Kafe a E!E potvrzují časy jejich vystoupení 21:00 a 23:00.
+- Založen samostatný venue **Areál Pod lipami** se souřadnicemi z Darkzin a identifikací lokality přes regionální turistický portál. Je odlišen od Fotbalového hřiště TJ Sokol Kunčice pod Ondřejníkem.
+- Doplněny minimální profily Ty Syčáci, Queens of Everything, frankie & the deadbeats, Stone Leek, Reflections of Karma a DiscoBalls. Queens of Everything je ověřena jako pražská punk-rock'n'rollová kapela a dostává vlastní prioritní větev; ostatní zůstávají unclassified, dokud nebude ověřena jejich identita/žánr.
+- Skutečné odehrání festivalu ani jednotlivých setů není doloženo post-event zdrojem; event_status zůstává unknown a účasti announced. Všechny nové entity pending. Produkční import neproveden.
+- Další větve: koncertní archiv Bloody Mary a Queens of Everything; otevřen úkol pro post-event potvrzení Kunčického Kraválu.
