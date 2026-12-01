@@ -1,0 +1,48 @@
+[
+  {
+    "type": "source",
+    "key": "source-aurora-official-biography",
+    "url": "https://aurora.hu/biografia/",
+    "url_hash": null,
+    "domain": "aurora.hu",
+    "title": "Aurora – Biografia",
+    "source_type": "official_band_website",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální biografie uvádí založení kapely Aurora v roce 1983 a její původ v maďarském punkovém prostředí; kapela pochází z Győru.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-aurora-hu",
+        "entity_type": "band",
+        "field_name": "country",
+        "evidence": "Oficiální biografie kapely popisuje její založení a působení v Maďarsku; další oficiální a nezávislé profily identifikují Győr."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-aurora-fruehlingsfest-1988",
+    "url": "https://tapeattack.blogspot.com/2010/01/",
+    "url_hash": null,
+    "domain": "tapeattack.blogspot.com",
+    "title": "Frühlingsfest Alösa 22/23.04.1988 – videoarchiv",
+    "source_type": "historical_video_archive",
+    "published_at": "2010-01-05",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Popis archivního videa z Frühlingsfestu 22.–23. 4. 1988 výslovně identifikuje vystupující kapelu jako „Aurora (Ungarn)“ – Aurora (Maďarsko).",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-aurora-hu",
+        "entity_type": "band",
+        "field_name": "country",
+        "evidence": "Archivní popis videa označuje kapelu na záznamu z Frühlingsfestu jako Aurora (Ungarn)."
+      }
+    ]
+  }
+]
