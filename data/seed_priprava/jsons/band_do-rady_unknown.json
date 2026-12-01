@@ -57,7 +57,11 @@
       "event-do-rady-totalni-nasazeni-plzen-klub-c-1997-01-10",
       "event-do-rady-totalni-nasazeni-lom-1998-09-12",
       "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
-      "event-do-rady-20-let-bilina-2007-09-01"
+      "event-do-rady-20-let-bilina-2007-09-01",
+      "event-do-rady-zputnik-znc-bilina-kd-fontana-2011-04-15",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03",
+      "event-do-rady-plexis-zihle-kd-2011-10-22",
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
     ],
     "sources": [
       {
@@ -219,6 +223,34 @@
       {
         "source_key": "source-do-rady-20let-novinky-2007",
         "role": "contemporary_event_announcement",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "concert_archive_or_event_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fontana-2011-zputnik",
+        "role": "concert_archive_or_event_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-zihle-2011-zputnik",
+        "role": "concert_archive_or_event_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "concert_archive_or_event_program",
         "supports": [
           "event_ids"
         ]
