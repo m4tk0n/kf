@@ -1,0 +1,166 @@
+[
+  {
+    "type": "band",
+    "key": "band-plexis-cz",
+    "name": "Plexis",
+    "name_normalized": "plexis",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genres": [
+      "punk",
+      "punk rock",
+      "hardcore punk"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "classification": "priority_cz_sk_punk",
+    "description": "Pražská punková skupina založená kolem Petra „Sida“ Hoška v roce 1984. První sestavu tvořili Hošek, Áda Vitáček, Marek Sibřina a Martin Bíňovec; od roku 1985 pokračovali Hošek a Vitáček s baskytaristou Pavlem Brožem. Plexis vystoupili na hudebním parníku Vltava 6. července 1985. Po přestávce se skupina vrátila v roce 1988 a později prošla několika personálními i stylovými změnami. Aktivní koncertní období skončilo úmrtím Petra Hoška v lednu 2023.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": "https://bandzone.cz/plexis",
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [
+      "Plexis P.M.",
+      "Plexis PM"
+    ],
+    "formed": 1984,
+    "members": [
+      {
+        "name": "Petr „Sid“ Hošek",
+        "role": "zpěv, kytara",
+        "period": "1984–2022"
+      },
+      {
+        "name": "Áda Vitáček",
+        "role": "bicí",
+        "period": "1984–1985; 1988–1992"
+      },
+      {
+        "name": "Marek Sibřina",
+        "role": "baskytara",
+        "period": "1984–1985"
+      },
+      {
+        "name": "Martin Bíňovec",
+        "role": "kytara",
+        "period": "1984–1985"
+      },
+      {
+        "name": "Pavel Brož",
+        "role": "baskytara",
+        "period": "1985–1990"
+      }
+    ],
+    "discography": [
+      {
+        "year": 1989,
+        "title": "Demo 1989",
+        "format": "MC",
+        "reissue": false
+      },
+      {
+        "year": 1990,
+        "title": "Půlnoční rebel",
+        "format": "LP",
+        "reissue": false
+      },
+      {
+        "year": 1992,
+        "title": "White Killer",
+        "format": "LP",
+        "reissue": false
+      },
+      {
+        "year": 1993,
+        "title": "III.",
+        "format": "LP",
+        "reissue": false
+      },
+      {
+        "year": 1998,
+        "title": "To",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2000,
+        "title": "Už mi to kroutí nohy",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2007,
+        "title": "Best of 1984–2007",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2011,
+        "title": "Vohul to!",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2017,
+        "title": "Kašpar v nesnázích",
+        "format": "CD",
+        "reissue": false
+      },
+      {
+        "year": 2023,
+        "title": "Live 1985",
+        "format": "LP",
+        "reissue": false
+      }
+    ],
+    "event_ids": [
+      "event-punkovy-parnik-vltava-praha-1985-07-06"
+    ],
+    "sources": [
+      {
+        "source_key": "source-ct-plexis",
+        "role": "historical_profile",
+        "supports": [
+          "formed",
+          "city",
+          "members",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-czechmusic-plexis",
+        "role": "discography_and_members",
+        "supports": [
+          "members",
+          "discography"
+        ]
+      },
+      {
+        "source_key": "source-fobiazine-parnik",
+        "role": "concert_history",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-plexis-archive",
+        "role": "concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": "high_for_historical_profile",
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Oficiální web nebyl při tomto průchodu ověřen; bandzone_url odkazuje na profil kapely. Diskografie zahrnuje doložená vydání."
+  }
+]
