@@ -148,3 +148,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Konečný oficiální program pořadatele obsahuje 12 kapel. Vision Days jsou v předprodeji a předkoncertních archivech, ale nejsou na konečném webu pořadatele; účast zůstává sporná.
 - Přidáno 11 nových účinkujících s klasifikací `unclassified`, protože jejich původ a žánr nebyly ověřeny.
 - Event_status ponechán `unknown`, dokud nebude nalezen doklad skutečného konání. Produkční import neproveden.
+
+
+## Další uzel – Rock for JK Manětín 2026 (1. 12. 2026)
+
+- Přidán event 20. 6. 2026 s kompletním osmipoložkovým line-upem a časy vystoupení.
+- Report QAP z 21. 6. potvrzuje skutečné odehrání a obsahuje fotogalerii.
+- Přidáno venue Areál u Kulturního domu Manětín; adresa/GPS ponechány neznámé.
+- Přidány čtyři nové kapely a otevřeny úlohy jejich další koncertní historie.
+- Produkční import neproveden.
