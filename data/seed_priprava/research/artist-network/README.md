@@ -1,11 +1,20 @@
 # Artist Network – historický přehled propojené koncertní sítě
 
-> **Aktuální stav katalogu (ověřeno 1. 12. 2026):** aktivní adresář `data/seed_priprava/jsons/` obsahuje pouze `README.md`; nejsou v něm katalogová JSON data, `_index.json` ani `_status.json`. Počty a soubory popsané níže jsou historické výsledky výzkumu, nikoli současný obsah katalogu.
+> **Aktuální začátek nového výzkumu (1. 12. 2026):** původní kořen je **Vision Days** (`band-vision-days-cz`). Začíná se úplně prvním vyhledáváním koncertů za roky 2020–2026, nikoli pokračováním kterékoli historické větve níže.
 >
-> **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Zápisy o limitech 2 a 5 hran níže dokumentují dřívější změny zadání a jsou překonané.
+> **Žádná „poslední nedokončená větev“ není stanovena.** Všechny níže uvedené záznamy jsou archivní kontext a nesmějí být považovány za aktuální frontu ani jako důvod opakovat staré pořadí.
 >
-> **Další postup:** před novým výzkumem porovnat tento přehled s `docs/research-progress.md` a určit poslední nedokončenou větev. Záznamy se nesmějí opakovat ani obnovovat odhadem. Aktivní JSON patří pouze do `jsons/`; `_index.json` se ukládá po datech a `_status.json` až po úspěšné kontrole jako poslední soubor. Produkční import je zakázán.
+> **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
+>
+> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje nově založený profil Vision Days, dva zdroje, `_index.json` a `_status.json`. Nové výsledky se ukládají průběžně. Produkční import je zakázán.
 
+## Nový výchozí kořen – Vision Days (1. 12. 2026)
+
+- První úloha: kompletní koncertní historie Vision Days za období 2020–2026.
+- První zdroje: oficiální historie https://www.visiondays.cz/historie_kapely, archiv Darkzin https://www.darkzin.cz/shlednute-kapely/vision-days/ a setlist.fm https://www.setlist.fm/setlists/vision-days-43f7abcf.html.
+- Založen profil `band-vision-days-cz` a zdroje `source-vision-days-darkzin` a `source-vision-days-official-history`. Index a zdrojové vazby byly ověřeny.
+- Hloubka 0: zatím nebyla ověřena žádná konkrétní event vazba. Další krok: první kandidátní koncert z 17. 4. 2020, následně chronologicky pokračovat celým archivem.
+- Historické větve v tomto souboru zůstávají zachovány jako poznámky, nikoli jako aktivní pokračování.
 ---
 
 ## Aktuální pokračování – Soukromey pozemek (1. 12. 2026)
