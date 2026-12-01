@@ -6,7 +6,7 @@
 >
 > **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
 >
-> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Po dávce Bon Pari 1984 je v indexu 6 kapel, 3 akce, 2 místa a 19 zdrojů. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
+> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Aktuální katalog podle `_index.json` obsahuje 16 kapel, 12 akcí, 5 míst, 30 zdrojů a 0 turné. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
 
 ## Bon Pari – doložené koncerty v Praze 1984 (1. 12. 2026)
 
