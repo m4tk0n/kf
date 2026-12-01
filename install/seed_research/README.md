@@ -809,10 +809,10 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 
 ## Autoritativní stav výzkumu – jediný checkpoint
 
-- Jediným zdrojem aktuálního stavu, aktivní větve, posledního dokončeného kroku a dalšího kroku je `data/seed_priprava/jsons/source/_research-progress.json`.
+- Jediným zdrojem aktuálního stavu, aktivní větve, posledního dokončeného kroku a dalšího kroku je `data/seed_priprava/jsons/source/_research-progress.md`.
 - Před každým pokračováním výzkumu tento JSON načti jako první stavový dokument. Starší `data/seed_priprava/docs/research-progress.md` se již nepoužívá jako zdroj aktuálního stavu; je pouze archivem historických poznámek.
 - `data/seed_priprava/research/artist-network/README.md` je podpůrný archiv detailních rešerší, nikoli autoritativní checkpoint. Pokud se jeho stavová hlavička liší od JSON checkpointu, platí JSON.
-- Po každé ucelené jednotce aktualizuj `_research-progress.json`: aktivní větev, dosaženou hloubku, provedené zápisy, otevřené rozpory a jediný konkrétní další krok. Neponechávej paralelní aktuální stav v Markdownu.
+- Po každé ucelené jednotce aktualizuj `_research-progress.md`: aktivní větev, dosaženou hloubku, provedené zápisy, otevřené rozpory a jediný konkrétní další krok. Neponechávej paralelní aktuální stav v Markdownu.
 - Tento soubor je řídicí checkpoint, nikoli běžný důkazní zdroj; neeviduje se jako položka mapy `sources` v `_index.json`.
 
 ## Autoritativní čítače ID – _counters.json

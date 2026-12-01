@@ -65,6 +65,6 @@ Při tvorbě nebo úpravě profilu vycházej z odpovídajícího souboru `.json.
 
 ## Autoritativní stav výzkumu a čítače
 
-Jediným zdrojem aktuálního checkpointu je `jsons/source/_research-progress.json`. Při pokračování výzkumu načti tento JSON; `docs/research-progress.md` je pouze archiv a `research/artist-network/README.md` podpůrný archiv rešerší. Rozpory rozhoduje JSON checkpoint. Tento řídicí soubor není běžný důkazní zdroj a nezapisuje se do mapy `sources` v `_index.json`.
+Jediným zdrojem aktuálního checkpointu je `jsons/source/_research-progress.md`. Při pokračování výzkumu načti tento JSON; `docs/research-progress.md` je pouze archiv a `research/artist-network/README.md` podpůrný archiv rešerší. Rozpory rozhoduje JSON checkpoint. Tento řídicí soubor není běžný důkazní zdroj a nezapisuje se do mapy `sources` v `_index.json`.
 
 `jsons/_counters.json` je autoritativní evidence dalších ID. Před každým novým profilem načti příslušný čítač; neodvozuj ID z počtu souborů. Čítač aktualizuj současně s profilem a oběma indexy. Po zápisu ověř jedinečnost ID a návaznost čítače. Při nesouladu nejprve proveď audit a nikdy čítač nesnižuj odhadem.
