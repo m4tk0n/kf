@@ -49,7 +49,7 @@
 - `band_00007` Beautiful Bastards
 - `band_00008` Peshata
 
-Všechny profily kapel `00002–00008` byly následně doplněny do úplné struktury: stabilní `key`, `identity_id`, aliasy, město a země, rok vzniku, žánry a klasifikace, oficiální a další ověřené URL, logo (null, pokud nebylo ověřeno), historie, první koncert, současní a bývalí členové, diskografie, kontakty a zdroje. Neznámé údaje zůstávají null nebo prázdné.
+Všechny profily kapel `00002–00008` byly následně doplněny do úplné struktury: stabilní `key`, `identity_id`, aliasy, město a země, rok vzniku, žánry a klasifikace, oficiální a další ověřené URL, logo (null, pokud nebylo ověřeno), historie, první koncert, informace o současných a bývalých členech pouze v `description.text`, diskografie, kontakty a zdroje. Neznámé údaje zůstávají null nebo prázdné.
 
 ### Nová místa
 
@@ -124,3 +124,10 @@ Profily kapel 00002–00008 a jejich 23 source záznamů byly zkontrolovány: po
 4. U každé zastávky turné musí souhlasit ID v `_tour.json` a `tour_id` v event profilu.
 5. Nepoužívej společný index, nevytvářej paralelní JSON úložiště a nic neimportuj do produkce.
 6. Po každé dokončené pracovní jednotce aktualizuj tento checkpoint s přesným stavem a dalším konkrétním krokem.
+
+
+## Upřesnění struktury profilů kapel
+
+- Samostatné pole `members` se nepoužívá a nesmí se vytvářet.
+- Informace o současných i bývalých členech, nástrojích a obdobích působení patří výhradně do `description.text`.
+- Profily kapel `00002–00008` byly převedeny: údaje z původního pole `members` byly začleněny do popisu a pole odstraněno.
