@@ -247,7 +247,11 @@
       "event-kohout-plasi-smrt-houba-praha-matrix-2007-12-08",
       "event-houba-sex-deviants-delusion-rokycany-kasino-2007-12-08",
       "event-houba-brajgl-zikkurat-zakazany-ovoce-ricany-maka-bar-2007-11-03",
-      "event-houba-mezi-fest-mezimesti-kd-slavie-2007-11-23"
+      "event-houba-mezi-fest-mezimesti-kd-slavie-2007-11-23",
+      "event-houba-anyway-punk-floid-praha-mlejn-2007-09-07",
+      "event-houba-ples-radio-brod-termesivy-kd-2007-09-27",
+      "event-houba-presov-bunker-2007-09-28",
+      "event-houba-nebezpecie-padu-proti-srsti-sakumprask-zilina-kozel-pub-2007-09-29"
     ],
     "sources": [
       {
@@ -423,6 +427,20 @@
       },
       {
         "source_key": "source-houba-review-mezimesti-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-praha-mlejn-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-tour-slovakia-2007",
         "role": "contemporary_band_review",
         "supports": [
           "event_ids"
