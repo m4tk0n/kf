@@ -444,10 +444,6 @@
       "type": "band",
       "file": "band_los-paraliticos_unknown.json"
     },
-    "band-aurora-unknown": {
-      "type": "band",
-      "file": "band_aurora_unknown.json"
-    },
     "band-skunk-unknown": {
       "type": "band",
       "file": "band_skunk_unknown.json"
@@ -1215,6 +1211,10 @@
     "band-peshata-cz": {
       "type": "band",
       "file": "band_peshata_cz.json"
+    },
+    "band-aurora-hu": {
+      "type": "band",
+      "file": "band_aurora_hu.json"
     }
   },
   "events": {
@@ -2567,6 +2567,14 @@
     "source-peshata-official": {
       "type": "source",
       "file": "source_peshata.json"
+    },
+    "source-aurora-official-biography": {
+      "type": "source",
+      "file": "source_aurora.json"
+    },
+    "source-aurora-fruehlingsfest-1988": {
+      "type": "source",
+      "file": "source_aurora.json"
     }
   }
 }
