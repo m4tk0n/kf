@@ -15,7 +15,7 @@ Cílem je vybudovat propojenou, deduplikovanou a doložitelnou síť kapel, konc
 - Sdílená akce má jedno event ID, i když se objeví v archivech více kapel.
 - Historické fyzické adresy míst jsou samostatná místa, pokud jde o odlišné prostory.
 - Výzkum pokračuje rekurzivně až do hloubky 10 hran od příslušného kořene.
-- **Výchozí kořen nového výzkumu je Vision Days**; začíná se od prvního vyhledávání koncertů za roky 2020–2026, nikoli od historicky poslední větve.
+- **Aktuální prioritní kořeny a pořadí práce** jsou vedeny v `research/artist-network/README.md`; aktivní konkrétní větev je vždy určena polem `active_root` v `jsons/_status.json`. Nové zadání může otevřít samostatný kořen, aniž by se tím měnil historický stav ostatních větví.
 
 ## 2. Rozsah výzkumu
 
