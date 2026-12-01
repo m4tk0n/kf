@@ -1318,5 +1318,63 @@
         "evidence": "Profil dokládá název, žánr a město."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-chotovice-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=229",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Chotovický punkfest, Chotovice (26. 4. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje tři účinkující v pořadí K.P.L. (slovenská kapela), Houba a Rude Guerilla v kulturním domě v Chotovících u Nového Boru.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-chotovice-kd-2003-04-26",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí všechny tři kapely a pořadí vystoupení."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Houba je v recenzi uvedena jako druhá vystupující."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-strakonice-2003",
+    "url": "https://archiv.houba.info/recenze.php?recenze=242",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – Strakonice, RC Kashe (10. 5. 2003)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze potvrzuje pořadí In Public Ill, Houba a Leniwiec v RC Kashe ve Strakonicích. In Public Ill začali přibližně ve 21:30, Houba hrála druhá a po ní Leniwiec.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-in-public-ill-leniwiec-strakonice-2003-05-10",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze jmenuje všechny tři kapely, pořadí a přibližný čas začátku první kapely."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Člen kapely popisuje odehraný koncert."
+      }
+    ]
   }
 ]
