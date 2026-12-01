@@ -3546,5 +3546,236 @@
       }
     ],
     "notes": "Bandzone detail akce Punks and skins united vol.11 uvádí Plesnivý Fazole jako punk-rock z Karlových Varů; samostatný profil nebyl dohledán."
+  },
+  {
+    "type": "band",
+    "key": "band-skampararas",
+    "name": "Skampararas",
+    "name_normalized": "skampararas",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.65,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-trenchtown-2026-ajdnes",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Účast v programu Trenchtown gangsters party vol. 9 je uvedena na AJdnes; samostatná identita, původ a žánr nebyly ověřeny."
+  },
+  {
+    "type": "band",
+    "key": "band-dimenzia-x",
+    "name": "Dimenzia X",
+    "name_normalized": "dimenziax",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/dimenziax",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 1991,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.9,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "event_lineup",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-dimenzia-x-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed",
+          "bandzone_url"
+        ]
+      }
+    ],
+    "notes": "Původ, punkový žánr a rok vzniku 1991 jsou doloženy profilem Bandzone a Bandcampem."
+  },
+  {
+    "type": "band",
+    "key": "band-ataraxia-ruzomberok",
+    "name": "Ataraxia",
+    "name_normalized": "ataraxiaruzomberok",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Ružomberok",
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.65,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation",
+          "city"
+        ]
+      }
+    ],
+    "notes": "Městský program uvádí Ataraxia z Ružomberka; bez jednoznačného ověření identity není profil sloučen s jinými kapelami stejného jména."
+  },
+  {
+    "type": "band",
+    "key": "band-godnoise",
+    "name": "Godnoise",
+    "name_normalized": "godnoise",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Topoľčany",
+    "city_id": null,
+    "genres": [
+      "hardcore"
+    ],
+    "genre": "hardcore",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/godnoise",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": 2004,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.9,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "event_lineup",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-godnoise-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "formed",
+          "bandzone_url"
+        ]
+      }
+    ],
+    "notes": "Bandzone uvádí hardcore-hardcore / Topoľčany a historii od konce roku 2004; přesný den vzniku není doložen."
   }
 ]
