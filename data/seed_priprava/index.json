@@ -298,7 +298,12 @@
     "band-iq60": "band_ra_network.json",
     "band-krach": "band_ra_network.json",
     "band-brachyblast": "band_ra_network.json",
-    "band-hlavy-2000": "band_ra_network.json"
+    "band-hlavy-2000": "band_ra_network.json",
+    "band-mlety-standard": "band_iq60_network.json",
+    "band-the-thinners": "band_iq60_network.json",
+    "band-posilovy-autobus": "band_iq60_network.json",
+    "band-rumble-ansamble": "band_iq60_network.json",
+    "band-zvyseny-riziko": "band_iq60_network.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -461,7 +466,10 @@
     "event-znc-rockfest-city-plzen-1988-10-23": "event_zn_86_88.json",
     "event-znc-happy-xmas-recording-1988-12-17": "event_zn_86_88.json",
     "event-ee-premiere-podarilu-1988-01-pribram": "event_1988_bp.json",
-    "event-radegast-klec-iq60-brachyblast-druzba-ostrava-unknown": "event_ra.json"
+    "event-radegast-klec-iq60-brachyblast-druzba-ostrava-unknown": "event_ra.json",
+    "event-inseminacni-stanice-iq60-mlety-standard-rock-hill-2021-09-18-ostrava": "event_iq60.json",
+    "event-iq60-44-let-rock-hill-2026-10-03-ostrava": "event_iq60.json",
+    "event-punkdistrofest-vol-ii-2026-10-10-praha": "event_iq60.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -972,6 +980,19 @@
     "source-iq60-ct-bigbit": "source_ra.json",
     "source-masomlejn-ct-bigbit": "source_ra.json",
     "source-radegast-magazinuni-hlavy2000": "source_ra.json",
-    "source-radegast-druzba-event": "source_ra.json"
+    "source-radegast-druzba-event": "source_ra.json",
+    "source-iq60-ostravan-interview": "source_iq60.json",
+    "source-iq60-bandzone-profile": "source_iq60.json",
+    "source-iq60-voknoviny-1988": "source_iq60.json",
+    "source-iq60-bandzone-2021": "source_iq60.json",
+    "source-iq60-44-let-bandzone": "source_iq60.json",
+    "source-iq60-44-let-bandsintown": "source_iq60.json",
+    "source-iq60-punkdistrofest-hapsy": "source_iq60.json",
+    "source-iq60-punkdistrofest-darkzin": "source_iq60.json",
+    "source-iq60-punkdistrofest-video": "source_iq60.json",
+    "source-iq60-mlety-standard-official": "source_iq60.json",
+    "source-iq60-the-thinners-profile": "source_iq60.json",
+    "source-iq60-rumble-ansamble-profile": "source_iq60.json",
+    "source-iq60-punkdistrofest-guide": "source_iq60.json"
   }
 }
