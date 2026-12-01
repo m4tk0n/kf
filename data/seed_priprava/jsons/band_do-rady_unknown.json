@@ -44,7 +44,10 @@
     ],
     "event_ids": [
       "event-hubert-machane-barvy-leta-dzban-2005-05-20-21",
-      "event-punkeden-zofin-1989-10-06"
+      "event-punkeden-zofin-1989-10-06",
+      "event-do-rady-first-concert-prague-1987-11",
+      "event-do-rady-fruehlingsfest-berlin-1988-04-22-23",
+      "event-do-rady-jarocin-1988-08-03-06"
     ],
     "sources": [
       {
@@ -121,6 +124,41 @@
       {
         "source_key": "source-punkeden-nm-study",
         "role": "historical_festival_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fruehlingsfest-archive",
+        "role": "historical_concert_source",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fruehlingsfest-interview",
+        "role": "historical_concert_source",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-fruehlingsfest-venue",
+        "role": "historical_concert_source",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-jarocin-memory",
+        "role": "historical_concert_source",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-jarocin-program",
+        "role": "historical_concert_source",
         "supports": [
           "event_ids"
         ]
