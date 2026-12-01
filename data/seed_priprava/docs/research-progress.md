@@ -741,7 +741,7 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 ## Punkáči deťom 2026 – propojení Vision Days / Proti Směru (2026-12-01)
 
 - Přidán event `event-punkaci-detom-15-2026-08-27-opatovce`, 27.–29. 8. 2026 (hudební program do 00:00 dne 30. 8.), Kemping Rybníky Opatovce, Slovensko.
-- Uloženo 41 kapelních vystoupení ze dvou souběžných scén; program zahrnuje Vision Days, Proti Směru, Tragedis, !V.V.Ú., Upside Down!cz, The Fialky, Nežfaleš, Punk Floid, Driák, Štamgasti a další. Stará Puška má dva sety (16:50 a 18:10); v relaci je vedena jednou a druhý set popsán v poznámce.
+- Uloženo 40 kapelních vystoupení ze dvou souběžných scén; program zahrnuje Vision Days, Proti Směru, Tragedis, !V.V.Ú., Upside Down!cz, The Fialky, Nežfaleš, Punk Floid, Driák, Štamgasti a další. Stará Puška má dva sety (16:50 a 18:10); v relaci je vedena jednou a druhý set popsán v poznámce.
 - Oficiální web po festivalu uvádí, že 15. ročník se vydařil a děkuje návštěvníkům, proto `event_status: held`. Individuální účasti zůstávají `announced`.
 - Venue má GPS 48.8598185, 17.9666783 z profilu místa; přesná uliční adresa není potvrzena.
 - Doplněny profily Proti Směru (Opava, punk-rock, vznik 2001), Upside Down!cz (Litomyšl, punk-rock, vznik 2014), Tragedis (Jindřichův Hradec, folk-punk/punk-rock, vznik 2008) a !V.V.Ú. (punk'n'roll); všechny čtyři jsou priority CZ/SK punk.
