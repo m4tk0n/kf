@@ -167,6 +167,18 @@
     "band-pirati-klidnych-vod-cz": {
       "type": "band",
       "file": "band_pirati-klidnych-vod_cz.json"
+    },
+    "band-happyend-cz": {
+      "type": "band",
+      "file": "band_happyend_cz.json"
+    },
+    "band-koroze-cz": {
+      "type": "band",
+      "file": "band_koroze_cz.json"
+    },
+    "band-mnaga-a-zdorp-cz": {
+      "type": "band",
+      "file": "band_mnaga-a-zdorp_cz.json"
     }
   },
   "events": {
@@ -325,6 +337,26 @@
     "event-kmochova-paralyza-mosty-unknown": {
       "type": "event",
       "file": "event_unknown_km.json"
+    },
+    "event-happyend-first-concert-valmez-unknown": {
+      "type": "event",
+      "file": "event_unknown_ha.json"
+    },
+    "event-happyend-rockfest-1986": {
+      "type": "event",
+      "file": "event_1986_ha.json"
+    },
+    "event-happyend-rockfest-1987": {
+      "type": "event",
+      "file": "event_1987_ha.json"
+    },
+    "event-happyend-delta-ostrava-1987": {
+      "type": "event",
+      "file": "event_1987_ha.json"
+    },
+    "event-mnaga-valassky-spalicek-1987": {
+      "type": "event",
+      "file": "event_1987_mn.json"
     }
   },
   "venues": {
@@ -375,6 +407,10 @@
     "venue-m-klub-valasske-mezirici": {
       "type": "venue",
       "file": "venue_mk.json"
+    },
+    "venue-zizkovske-divadlo-praha": {
+      "type": "venue",
+      "file": "venue_zi.json"
     }
   },
   "tours": {},
@@ -618,6 +654,30 @@
     "source-kmochova-paralyza-projektpunk-tovacov": {
       "type": "source",
       "file": "source_km.json"
+    },
+    "source-triryrychlostni-pepicek-magazin-uni": {
+      "type": "source",
+      "file": "source_tr.json"
+    },
+    "source-zizkovske-divadlo-history": {
+      "type": "source",
+      "file": "source_zi.json"
+    },
+    "source-happyend-ct-profile": {
+      "type": "source",
+      "file": "source_he.json"
+    },
+    "source-valmez-ct-article": {
+      "type": "source",
+      "file": "source_va.json"
+    },
+    "source-mnaga-ct-profile": {
+      "type": "source",
+      "file": "source_mn.json"
+    },
+    "source-rockfest-ct-history": {
+      "type": "source",
+      "file": "source_ro.json"
     }
   }
 }
