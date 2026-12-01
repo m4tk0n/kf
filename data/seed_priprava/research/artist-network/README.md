@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: skutečně poslední koncert HNF v klubu Žalák, Ostrava, 11. 12. 1988. Rock Bilance ’88 v Lucerně (4. 12.) byla předchozím koncertem, na kterém HNF oznámili konec. Rockfest ’88 a Punk Picnic 15 zůstávají propojené.
+- Poslední uložená jednotka: Rockfest ’87 (24.–26. 4. 1987), Palác kultury, Praha; nově doplněna také premiéra HNF ve Zborné (2. 11. 1985) a koncert 10 let punku (4. 10. 1986). Pozdější chronologie zůstává propojena přes Rockfest ’88, Rock Bilanci ’88, derniéru v Žaláku a živý návrat Punk Picnic 15 (2022).
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: ověřit přesné datum Rock Bilance 88 (fanzinové záhlaví 3.12. vs archivy 4.12.), dohledat Zbornou 1985, potvrdit účasti ostatních kapel Rockfestu, ověřit Masomlejn a Buřinky II a projít koncertní archiv XIII. století 2026.
+- Další kroky: dohledat sál a celý line-up Zborné 1985; ověřit místo a program koncertu 10 let punku 1986; rozklíčovat koncertní šňůru HNF 1987, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988; ověřit Masomlejn, Buřinky II a Modré Tanky.
 - Žádný produkční import.
 
 
@@ -315,3 +315,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 
 - Návaznost HNF → XIII. století: doplněn existující profil následnické kapely, společné členství Petra a Pavla Štěpánových a pět zdrojů. Rok vzniku zůstává null kvůli rozporům 1989/1990/1991. Již existující Valník No. 27 zůstává bez duplicity.
 - Aktuální počty po rozšíření profilu XIII. století: 263 kapel, 132 akcí, 116 míst, 327 zdrojů.
+
+
+## HNF – historická větev rozšířena (2026-12-01)
+
+- **2. 11. 1985 – Zborná u Jihlavy:** potvrzeno jako první oficiální vystoupení HNF na přehlídce punkových skupin. Datum a místo uvádí iDNES v rozhovoru s Petrem Štěpánem; ČT Bigbít eviduje zvukový záznam „Zborná 1985“ s HNF. Konkrétní sál a ostatní účinkující nejsou zatím známí. Zapsáno jako `event-hnf-premiere-zborna-1985-11-02-jihlava`.
+- **4. 10. 1986 – 10 let punku:** kapelní historie Punk Schrott uvádí poslední uvedení programu Válka. Město, místo a další účinkující nejsou doloženi; ponecháno null. Zapsáno jako `event-hnf-10-let-punku-1986-10-04`.
+- **24.–26. 4. 1987 – Rockfest ’87:** zapsán festival v Paláci kultury v Praze. HNF jsou doloženi koncertní nahrávkou „Punk a pogo / Live in Rockfest 87“; popis nahrávky uvádí set 24. 4., ale den není potvrzen primárním programem. Fotogalerie z akce zachycuje také FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A; nejde o úplný line-up. Zapsáno jako `event-rockfest-87-1987-04-24-26-praha`.
+- Přidán záznam celé budovy Paláce kultury, samostatně od již evidovaného Malého sálu. Přidán minimální profil Modrých Tanků; identita zůstává k ověření.
+- U živého návratu na Punk Picnic 15 (6. 8. 2022) doplněn baskytarista Mirek Paleček. Návrat HNF v roce 2021 byl studiový, nikoli doložený koncertní comeback. Ve veřejně dohledaných zdrojích nebyl nalezen další živý koncert po Punk Picnic 15.
+- Aktuální počty z `index.json`: **264 kapel, 135 akcí, 117 míst, 335 zdrojů**. Všechny entity zůstávají pending. Produkční import zakázán.
+- Otevřené úlohy: přesný sál a úplný program Zborné; lokalizace akce 10 let punku; koncertní šňůra a premiéra Obyčejných hrdinů 1987; Live Brno-Musilka 1988; ověření Modrých Tanků.
