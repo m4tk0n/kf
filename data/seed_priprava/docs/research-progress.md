@@ -848,3 +848,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - 28. 3. Kadaň – Kulturní dům Orfeum, J. Švermy 824.
 - Všech 12 koncertů má jednu doloženou kapelu Horkýže Slíže; přesné začátky ani post-event potvrzení archiv neuvádí. Všechny event_status unknown. Přidáno 12 detailních zdrojů a 11 nových venue; Lucerna byla již v seedu.
 - Profil Horkýže Slíže doplněn o původ Nitra, punk-rock a vznik 1992 z jejich kapelního profilu Darkzin. Další otevřená větev: festivalová vystoupení 25.4.–19.9.2026. Žádný produkční import.
+
+
+## Horkýže Slíže – festivalová větev 2026, první dávka (1. 12. 2026)
+
+- Přidány čtyři zastávky Majálesů: Hradec Králové (25. 4.), Praha (1. 5.), Brno (8. 5.) a Ostrava (16. 5.). Každá akce má 18 účinkujících z doloženého společného seznamu; Brněnský Majáles má navíc čas Horkýže Slíže 23:05 z harmonogramu BVV.
+- Přidán Lážo Plážo Fest (12.–13. 6., Štěrkáč Otrokovice) s 12 účinkujícími a časy podle zveřejněného harmonogramu.
+- Přidán Ogar Fest (19. 9., fotbalové hřiště TJ Sokol Kunčice pod Ondřejníkem) s pěti účinkujícími a časy hlavní stage podle oficiálního programu.
+- Hradecký Majáles nemá v detailu Darkzin potvrzené konkrétní venue; zůstává bez vazby na místo. Ostatní místa mají adresu z event listingu nebo oficiálního zdroje.
+- Všech šest event_status zůstává unknown a účasti announced; bez post-event potvrzení nelze plánovaný program považovat za skutečně odehraný. Nové profily performerů bez samostatného ověření jsou unclassified.
+- Zdroje: https://www.majales.cz/artist/ ; https://www.bvv.cz/pronajmy/aktuality/vystaviste-rozezni-brnensky-majales ; https://www.inzlin.info/downloads/inZlin_duben_2026.pdf#page=51 ; https://ogarfest.cz/program-ogarfest/ ; https://art.ceskatelevize.cz/kulturni-prehled/ogar-fest-aneb-september-fest-po-nasimu-2026/0DtDC ; jednotlivé detailní stránky Darkzin jsou zapsány v source_26.json.
