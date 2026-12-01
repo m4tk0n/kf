@@ -1,0 +1,394 @@
+[
+  {
+    "type": "event",
+    "key": "event-driak-do-rady-legalizace-ponikla-2024-07-13",
+    "name": "Driák + Do řady! + Legalizace – Poniklá",
+    "name_normalized": "driak + do rady! + legalizace – ponikla",
+    "event_type": "concert",
+    "date_from": "2024-07-13",
+    "date_to": "2024-07-13",
+    "year": 2024,
+    "time_start": null,
+    "time_end": null,
+    "city": "Poniklá",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Driák, Do řady! a Legalizace v Poniklé; archiv neuvádí konkrétní prostor.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-driak-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-legalizace-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-2024-legalizace-bandzone",
+        "role": "concert_archive_or_announcement",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "multiple_contemporary_sources_or_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Koncertní archiv neuvádí konkrétní venue; venue_key zůstává null."
+  },
+  {
+    "type": "event",
+    "key": "event-do-rady-hvjezda-teplice-2024-11-30",
+    "name": "O 5 Do Řady na Hvjezdě",
+    "name_normalized": "o 5 do rady na hvjezde",
+    "event_type": "concert",
+    "date_from": "2024-11-30",
+    "date_to": "2024-12-01",
+    "year": 2024,
+    "time_start": "19:00",
+    "time_end": "07:00",
+    "city": "Teplice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-hvjezda-teplice",
+    "address": null,
+    "postal_code": null,
+    "description": "Samostatný koncert Do řady! v klubu Hvjezda v Teplicích.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-2024-legalizace-bandzone",
+        "role": "concert_archive_or_announcement",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "multiple_contemporary_sources_or_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-vanocni-punk-huhac-chomutov-2024-12-13",
+    "name": "Vánoční punk s Do řady! a hosté – Huháč",
+    "name_normalized": "vanocni punk s do rady! a hoste – huhac",
+    "event_type": "concert",
+    "date_from": "2024-12-13",
+    "date_to": "2024-12-13",
+    "year": 2024,
+    "time_start": "20:00",
+    "time_end": "23:55",
+    "city": "Chomutov",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-huhac-chomutov",
+    "address": null,
+    "postal_code": null,
+    "description": "Vánoční punkový koncert Do řady!, Niobe a Ztráta Času v baru Huháč v Chomutově.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-niobe-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-ztrata-casu-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-2024-legalizace-bandzone",
+        "role": "concert_archive_or_announcement",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "multiple_contemporary_sources_or_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-berlin-blackouts-do-rady-baronka-litomerice-2024-12-28",
+    "name": "Berlin Blackouts + Do řady! – Baronka",
+    "name_normalized": "berlin blackouts + do rady! – baronka",
+    "event_type": "concert",
+    "date_from": "2024-12-28",
+    "date_to": "2024-12-28",
+    "year": 2024,
+    "time_start": null,
+    "time_end": null,
+    "city": "Litoměřice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-baronka-litomerice",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Berlin Blackouts a Do řady! v klubu Baronka v Litoměřicích.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-berlin-blackouts-de",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-2024-legalizace-bandzone",
+        "role": "concert_archive_or_announcement",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-baronka-2024-darkzin",
+        "role": "concert_archive_or_announcement",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "multiple_contemporary_sources_or_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": null
+  },
+  {
+    "type": "event",
+    "key": "event-erstausgabe-do-rady-mzh-klub-007-praha-2024-09-28",
+    "name": "Erstausgabe + Do řady! + MZH – Klub 007 Strahov",
+    "name_normalized": "erstausgabe + do rady! + mzh – klub 007 strahov",
+    "event_type": "concert",
+    "date_from": "2024-09-28",
+    "date_to": "2024-09-28",
+    "year": 2024,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-klub-007-strahov",
+    "address": null,
+    "postal_code": null,
+    "description": "Oznámený koncert Erstausgabe, Do řady! a MZH v Klubu 007 Strahov, který byl následně zrušen.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-erstausgabe-de",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "cancelled"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "cancelled"
+      },
+      {
+        "band_key": "band-mzh-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "cancelled"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-007-2024-cancelled-bandzone",
+        "role": "concert_archive_or_announcement",
+        "supports": [
+          "date_from",
+          "date_to",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "event_status": "cancelled",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "multiple_contemporary_sources_or_band_archive",
+    "checked_at": "2026-12-01",
+    "notes": "Akce byla zrušena; žádná kapela není vedena jako odehraná."
+  }
+]
