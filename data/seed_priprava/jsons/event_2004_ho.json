@@ -413,5 +413,420 @@
       }
     ],
     "notes": "Koncert v RC Mlejn. První hráli Zpraku!, následovala Houba a poté Volant."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-zpraku-storm-chrudim-zuzzy-2004-12-17",
+    "name": "Houba + Zpraku! + Storm – Zuzzy bar / Rklub",
+    "name_normalized": "houba zpraku storm zuzzy bar rklub",
+    "event_type": "concert",
+    "date_from": "2004-12-17",
+    "date_to": "2004-12-17",
+    "year": 2004,
+    "time_start": null,
+    "time_end": null,
+    "city": "Chrudim",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Chrudimi. Po neidentifikované první kapele vystoupila Houba, následovala Zpraku! a poslední hráli Storm.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-zpraku-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-storm-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-chrudim-dec-2004",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "První kapela není v recenzi pojmenována; lineup obsahuje pouze doložené názvy."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-rose-means-rose-hraczki-horkyze-usti-corso-2004-11-18",
+    "name": "Rose Means Rose + Houba + Hraczki + Horkýže Slíže – KD Corso",
+    "name_normalized": "rose means rose houba hraczki hork e sl e kd corso",
+    "event_type": "concert",
+    "date_from": "2004-11-18",
+    "date_to": "2004-11-18",
+    "year": 2004,
+    "time_start": null,
+    "time_end": null,
+    "city": "Ústí nad Labem",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v KD Corso v Krásném Březně. V pořadí vystoupili Rose Means Rose, Houba, Hraczki a Horkýže Slíže.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-rose-means-rose-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-hraczki-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-horkyze-slize-sk",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-corso-2004",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Houba měla původně nevystoupit kvůli odjezdu bubeníka, nakonec ale hrála."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-punk-floid-koniec-swiata-proti-smeru-opava-2004-10-30",
+    "name": "Punk Floid + Houba + Koniec Świata + Proti Směru – RC Aqualung",
+    "name_normalized": "punk floid houba koniec wiata proti sm ru rc aqualung",
+    "event_type": "concert",
+    "date_from": "2004-10-30",
+    "date_to": "2004-10-30",
+    "year": 2004,
+    "time_start": null,
+    "time_end": null,
+    "city": "Opava",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v RC Aqualung v Opavě. V pořadí vystoupili Punk Floid, Houba, Koniec Świata a Proti Směru.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-punk-floid-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-koniec-swiata-pl",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-proti-smeru-unknown",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-opava-2004",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí všech čtyř kapel uvádí dobová recenze."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-punk-floid-koniec-swiata-zabreh-2004-10-29",
+    "name": "Punk Floid + Houba + Koniec Świata – RC VeZdi",
+    "name_normalized": "punk floid houba koniec wiata rc vezdi",
+    "event_type": "concert",
+    "date_from": "2004-10-29",
+    "date_to": "2004-10-29",
+    "year": 2004,
+    "time_start": null,
+    "time_end": null,
+    "city": "Zábřeh na Moravě",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v RC VeZdi v Zábřehu na Moravě. V pořadí vystoupili Punk Floid, Houba a Koniec Świata.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-punk-floid-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-koniec-swiata-pl",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-zabreh-2004",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí tří kapel výslovně uvádí dobová recenze."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-volant-lomnice-aion-2004-10-22",
+    "name": "Houba + Volant – Aion Music Club",
+    "name_normalized": "houba volant aion music club",
+    "event_type": "concert",
+    "date_from": "2004-10-22",
+    "date_to": "2004-10-22",
+    "year": 2004,
+    "time_start": null,
+    "time_end": null,
+    "city": "Lomnice nad Popelkou",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v Aion Music Clubu. Houba začala přibližně ve 21:30 a po ní vystoupil Volant.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": "21:30",
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-volant-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-lomnice-2004",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Recenze uvádí začátek koncertu v 21:30 a výslovně potvrzuje, že Volant hrál po Houbě."
   }
 ]
