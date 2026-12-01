@@ -1,3 +1,6 @@
+// Aktivní název souboru: band_<nazev-slug>_<iso2>.json
+// Slug: malá písmena bez diakritiky, mezery/oddělovače na pomlčky, interpunkci odstranit.
+// Příklad: band_hrdinove-nove-fronty_cz.json. Při kolizi stejného slugu a ISO2 použij -2, -3 před ISO2.
 [
   {
     "type": "band",
