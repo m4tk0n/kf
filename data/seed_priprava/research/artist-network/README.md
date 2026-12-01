@@ -516,3 +516,13 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Roky a nosiče prvních tří alb dokládá dobová recenze Metalopolis; rok a nosič posledního alba dobová recenze Fobia zine. Kapelní profil na Punk.cz výslovně uvádí u `Úděl Kassandry` MC v září 1998 a CD-ROM v následujícím roce.
 - Reedice `Úděl Kassandry` je proto samostatná položka 1999 / CD / `reissue: true`. Remaster z roku 2003 není veden jako samostatná reedice, protože zdroj dokládá remastering, nikoli nové vydání na nosiči.
 - Přidány tři zdroje, indexována diskografie. Produkční import neproveden.
+
+## Změna rozsahu výzkumu – maximálně 2 hrany (2026-12-01)
+
+- Na základě aktuálního pokynu je další výzkum omezen na **2 hrany od výchozí kapely**. Toto pravidlo nahrazuje starší instrukce v tomto checkpointu a starší texty požadující hloubku 10.
+- Hrana 1: výchozí kapela → konkrétní akce.
+- Hrana 2: akce → další doložení účinkující a fyzické místo konání.
+- Nově nalezené kapely na druhé hraně se zapíší a propojí, ale jejich vlastní koncertní historie se v této větvi již neotevírá.
+- Aktuální výchozí kapelou podle status.json zůstává **Hrdinové nové fronty (HNF)**. PUNK PICNIC 15 (6. 8. 2022) je již propojen s HNF, dalšími pěti účinkujícími a Kulturním areálem Kamenité; čtyři účasti potvrzuje post-event report, dvě zůstávají pouze announced.
+- Kontrola koncertu HNF ve Zborné (2. 11. 1985) nepřinesla spolehlivě identifikované další kapely ani konkrétní sál. Nic se proto nedoplňuje odhadem.
+- Změna je pouze v pracovním rozsahu. Produkční import zůstává zakázán.
