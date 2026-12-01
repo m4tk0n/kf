@@ -886,3 +886,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Nově 6 kapelních profilů, 1 event, 1 venue a 4 zdroje. Počty po zápisu: 250 kapel, 129 akcí, 113 míst, 314 zdrojů. Všechny entity pending. Produkční import zakázán.
 - Další úlohy: historické koncerty HNF 1985–1988 (Zborná, Rockfest, Rock bilance 88, Ostrava), další koncerty po návratu v roce 2022 a návaznost přes členy na XIII. století.
 - Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://bandzone.cz/hnf ; https://www.punkgen.sk/reporty.php?id=740 ; https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/ .
+
+
+## Hrdinové nové fronty – Rockfest ’88 (2026-12-01)
+
+- Přidán samostatný event **Rockfest ’88 – Tvrdé jádro**, 1. 4. 1988, Malý sál Paláce kultury, Praha. Jde o konkrétní páteční scénu, nikoli celý třídenní festival.
+- Archivní plakát reprodukovaný v publikaci ÚSTR uvádí začátek programu v 17:00 a sedm účinkujících: Radegast, F.P.B., Majklův strýček, VZ, Zona A, HNF a Už jsme doma. Česká televize nezávisle potvrzuje vystoupení HNF na Rockfestu 1988.
+- Účast HNF je confirmed; ostatních šest kapel je zatím announced, protože samotný plakát dokládá program, nikoli skutečné odehrání každého setu. Časy jednotlivých vystoupení zůstávají null. Identita VZ je nevyřešena.
+- Přidáno šest minimálních profilů účinkujících a samostatný historický záznam místa **Palác kultury – Malý sál**. Adresa a GPS místa zůstávají null.
+- Koncertní archiv Zona A navíc uvádí Rock Bilance 88 v Lucerně dne 4. 12. 1988 s HNF; tato akce zatím zůstává otevřenou úlohou k samostatnému zpracování.
+- Po této dávce: 256 kapel, 130 akcí, 114 míst, 317 zdrojů. Všechny entity pending. Produkční import zakázán.
+- Zdroje: https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.zonaa.sk/koncerty.html .
