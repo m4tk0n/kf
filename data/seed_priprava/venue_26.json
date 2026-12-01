@@ -412,5 +412,270 @@
     ],
     "verification_level": "official_event_program_and_venue_profile",
     "notes": "Darkzin uvádí lokalitu Opatovce a GPS 48.8598185, 17.9666783; přesná uliční adresa festivalové brány nebyla potvrzena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-lidovy-dum-opava",
+    "name": "Lidový dům Opava",
+    "name_normalized": "lidovydumopava",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Opava",
+    "address": "Otická 10, 746 01 Opava",
+    "postal_code": "746 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://lidovydum.webnode.cz/",
+    "website_domain": "lidovydum.webnode.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Restaurace a společenský prostor v Opavě, který pořádá také koncerty.",
+    "operator": null,
+    "venue_type": "cultural_hall",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-boys-are-back-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-lidovy-dum-opava-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Oficiální web uvádí Otická 10; jiné katalogy rozepisují Otická 1711/10."
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-luc-trencin",
+    "name": "Klub Lúč",
+    "name_normalized": "klubluctrencin",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Trenčín",
+    "address": "Mierové námestie 17, 911 01 Trenčín",
+    "postal_code": "911 01",
+    "latitude": 48.8953809,
+    "longitude": 18.0418757,
+    "website": "https://www.klubluc.sk/",
+    "website_domain": "klubluc.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Nezávislé kulturní centrum v bývalém Domě obuvi; na této adrese od října 2023.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-trenchtown-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-klub-luc-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      },
+      {
+        "key": "source-klub-luc-history",
+        "role": "official_venue_history",
+        "supports": [
+          "venue_history"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Starší Mierové námestie 19 a kino Hviezda jsou předchozí působiště."
+  },
+  {
+    "type": "venue",
+    "key": "venue-nove-korzo-ruzomberok",
+    "name": "Piváreň Nové Korzo",
+    "name_normalized": "pivaren-nove-korzo-ruzomberok",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Ružomberok",
+    "address": "Panská 1, 034 01 Ružomberok",
+    "postal_code": "034 01",
+    "latitude": 49.08133,
+    "longitude": 19.30562,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Piváreň Nové Korzo, prostor pro koncerty a kulturní akce.",
+    "operator": null,
+    "venue_type": "pub",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      },
+      {
+        "key": "source-proti-smeru-2026-nove-korzo-city",
+        "role": "official_city_event_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-modra-vopice-praha",
+    "name": "Modrá Vopice",
+    "name_normalized": "modravopice",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "K Žižkovu 381/1, 190 00 Praha 9",
+    "postal_code": "190 00",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Pražský hudební klub; detail Bandzone uvádí adresu K Žižkovu 381/1.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-za-koule-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Kdykám uvádí odlišnou adresní variantu Spojovací 306/12; zachována adresa z detailu Bandzone."
+  },
+  {
+    "type": "venue",
+    "key": "venue-plovarna-sobeslav",
+    "name": "Plovárna Soběslav",
+    "name_normalized": "plovarnasobeslav",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Soběslav",
+    "address": "Na Petříně, 392 01 Soběslav",
+    "postal_code": "392 01",
+    "latitude": 49.252344,
+    "longitude": 14.7136586,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Plovárna v areálu kempu na Na Petříně; městský web potvrzuje lokalitu a orientační GPS bod.",
+    "operator": null,
+    "venue_type": "swimming_pool_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-sobepunk-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-plovarna-sobeslav-city",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Souřadnice jsou městský bod Plovárny, nikoli přesná poloha koncertního pódia."
   }
 ]
