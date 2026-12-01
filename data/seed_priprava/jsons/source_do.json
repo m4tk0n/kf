@@ -3721,5 +3721,40 @@
         "evidence": "Kapela je jmenována v reportu koncertu v Žilině."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-official-archive-september-2007",
+    "url": "https://archiv.houba.info/koncerty.php?odehrane=ano",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – oficiální archiv koncertů, září 2007",
+    "source_type": "official_band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální archiv uvádí 7. 9. Praha Mlejn, 27. 9. Termesivy, 28. 9. Prešov s Nezhodou a ZoPsaH a 29. 9. Žilinu s kapelami Sakumprásk a Proti Srsti.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-presov-bunker-2007-09-28",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archivní záznam uvádí Nezhodu a ZoPsaH u koncertu v Prešově."
+      },
+      {
+        "entity_key": "band-nezhoda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v oficiálním archivu koncertů."
+      },
+      {
+        "entity_key": "band-zopsah-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Kapela je uvedena v oficiálním archivu koncertů."
+      }
+    ]
   }
 ]
