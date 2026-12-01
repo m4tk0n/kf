@@ -803,8 +803,50 @@
         "entity_type": "venue",
         "field_name": "name",
         "evidence": "Archiv uvádí Industry jako místo konání koncertu 1. 10. 1999."
+      },
+      {
+        "entity_key": "event-do-rady-totalni-nasazeni-plzen-klub-c-1997-01-10",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Položka 69 uvádí 10.01.1997 / Plzeň / C / Do řady!, Jaksi taksi."
+      },
+      {
+        "entity_key": "event-do-rady-totalni-nasazeni-lom-1998-09-12",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Položka 162 uvádí 12.09.1998 / Lom u Litvínova / fotbalové hřiště open air fest / Do řady!, No Feeling."
+      },
+      {
+        "entity_key": "venue-klub-c-plzen",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archiv uvádí Plzeň / C pro termín 10. 1. 1997."
       }
     ],
     "notes": "Sekce archivu je výslovně označena jako odehrané koncerty. Totální nasazení je hlavní kapelou archivu, Do řady! a další uvedené kapely jsou doplněny do line-upu."
+  },
+  {
+    "type": "source",
+    "key": "source-plzen-klub-c-press-1998",
+    "url": "https://old.visaci.cz/cs/tisk/zminky-o-visacim-zamku-v-tisku-deniky-casaky-visaci-zamek-vystoupi-v-cecku",
+    "url_hash": null,
+    "domain": "old.visaci.cz",
+    "title": "Plzeňský deník – Visací zámek vystoupí v Céčku",
+    "source_type": "contemporary_press",
+    "published_at": "1998-05-13",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek z 13. 5. 1998 výslovně označuje provozovnu jako rockový klub C a mluví o plzeňském Céčku.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-klub-c-plzen",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Článek uvádí rockový klub C v Plzni, známý jako Céčko."
+      }
+    ],
+    "notes": "Zdroj identifikuje plzeňský klub C, nikoli jeho přesnou adresu."
   }
 ]
