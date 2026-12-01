@@ -227,3 +227,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Nové profily: Dimenzia X (Bratislava, punk, vznik 1991) a Godnoise (Topoľčany, hardcore, historie od konce 2004) jsou prioritní CZ/SK větve. Plesnivý Fazole je evidován jako unclassified (Bandzone uvádí punk-rock/Karlovy Vary); Skampararas a Ataraxia zůstávají unclassified do ověření identity.
 - Klub Lúč je veden na současné adrese Mierové námestie 17 od října 2023. Plovárna Soběslav má městskou adresu Na Petříně; GPS je pouze orientační bod areálu.
 - Všech sedm event_status zůstává unknown; účasti announced. Otevřené úlohy: ověřit konání a line-upy, dohledat venue pro Brno/Jeseník a pokračovat archivy Dimenzia X a Godnoise. Žádný produkční import.
+
+
+## Dimenzia X / Godnoise – další koncertní síť 2026 (1. 12. 2026)
+
+- Z archivu a dalších potvrzených programů Dimenzia X doplněny Stupavar Brewing Punk (20. 3.), Soya fest! (6. 6.), M.D.C./Barackca/Dimenzia X (14. 5.), Benefit pre Vlka v KC Kláštor (6. 11.) a Benefit pre VLKa v Collosseum (7. 11.). Punkáči deťom už v seedu byl, nebyl znovu založen.
+- PUNKGEN fotogalerie z 7. 11. potvrzuje skutečné konání a fotografie všech tří kapel; ostatní nové event_status zůstávají unknown.
+- Přes Godnoise přidán Metla fest 6 (15. 8., Dubňany). Programové zdroje se rozcházejí v účinkujícím MÄRNØ vs Slavenkust a v adrese místa Hodonínská 1680 vs Sportovní 1766; obě varianty jsou poznamenány, účasti zůstávají announced.
+- Nově doplněny profily Slobodná Európa, Švablast, Barackca, M.D.C., VBPS, My o vlkoch, Causa Motiva, Catastrofy, Malignant Tumour, Anti Anti Anti, Disfigured Corpse, Glejt a Slavenkust. Nová místa: Nová Cvernovka, Collosseum Club, KC Kláštor, Přírodní areál Dubňany a SoyaHaus.
+- Otevřeny další průchody pro Slobodná Európa, My o vlkoch, Glejt a VBPS; pokračovat v archivech Dimenzia X/Godnoise a ověřit Soya fest a Metla fest. Žádný produkční import.
