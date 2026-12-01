@@ -33,7 +33,8 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21"
+      "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21",
+      "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20"
     ],
     "sources": [
       {
@@ -45,6 +46,20 @@
           "genre",
           "formed",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-houba-rescheduled-strakonice-2027",
+        "role": "official_event_and_reschedule_notice",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-houba-strakonice-2027-official-event",
+        "role": "official_event_and_reschedule_notice",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
