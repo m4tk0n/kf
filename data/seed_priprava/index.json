@@ -44,7 +44,15 @@
     "band-pum": "band_pu.json",
     "band-izs": "band_iz.json",
     "band-spuntqane": "band_sp.json",
-    "band-the-fialky": "band_th.json"
+    "band-the-fialky": "band_th.json",
+    "band-bratislavske-dievcata": "band_ot.json",
+    "band-totalni-nasazeni": "band_ot.json",
+    "band-sps": "band_ot.json",
+    "band-mzh": "band_ot.json",
+    "band-synove-vycepu": "band_ot.json",
+    "band-degradace": "band_ot.json",
+    "band-doctor-pp": "band_ot.json",
+    "band-tri-sestry": "band_ot.json"
   },
   "events": {
     "event-volant-30-let-2026-01-22-praha": "event_2026_vo.json",
@@ -64,7 +72,8 @@
     "event-kraval-v-tachovsky-2026-01-31-plzen": "event_2026_kr.json",
     "event-houba-vision-days-nezfales-2026-01-23-usti": "event_2026_ho.json",
     "event-punkaci-na-snehu-fest-v-2026-03-14-jihlava": "event_2026_pu.json",
-    "event-spuntqane-vision-days-houba-2026-04-18-nova-role": "event_2026_sp.json"
+    "event-spuntqane-vision-days-houba-2026-04-18-nova-role": "event_2026_sp.json",
+    "event-tri-sestry-41-let-open-air-2026-05-22-praha": "event_2026_ts.json"
   },
   "venues": {
     "venue-lucerna-music-bar-praha": "venue_lu.json",
@@ -81,7 +90,8 @@
     "venue-hospoda-tachovska-plzen": "venue_ho.json",
     "venue-dum-kultury-usti": "venue_du.json",
     "venue-delnicky-dum-jihlava": "venue_de.json",
-    "venue-kulturni-dum-nova-role": "venue_kd.json"
+    "venue-kulturni-dum-nova-role": "venue_kd.json",
+    "venue-a-park-ledarny-branik": "venue_ab.json"
   },
   "sources": {
     "source-bandzone-event-2026-01-22": "source_vo.json",
@@ -164,6 +174,16 @@
     "source-vision-days-official-concert-calendar": "source_vi.json",
     "source-tri-sestry-41-openair-official-program": "source_vi.json",
     "source-tri-sestry-41-openair-darkzin-event": "source_vi.json",
-    "source-vision-days-tri-sestry-live-video": "source_vi.json"
+    "source-vision-days-tri-sestry-live-video": "source_vi.json",
+    "source-bratislavske-dievcaty-official": "source_ot.json",
+    "source-totalni-nasazeni-official": "source_ot.json",
+    "source-sps-official": "source_ot.json",
+    "source-mzh-official": "source_ot.json",
+    "source-synove-vycepu-official": "source_ot.json",
+    "source-degradace-stagezone-profile": "source_ot.json",
+    "source-doctor-pp-official": "source_ot.json",
+    "source-tri-sestry-official-band": "source_ot.json",
+    "source-a-park-ledarny-official-event": "source_ab.json",
+    "source-a-park-ledarny-goout-profile": "source_ab.json"
   }
 }
