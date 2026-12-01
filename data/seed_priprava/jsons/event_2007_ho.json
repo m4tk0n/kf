@@ -428,5 +428,135 @@
       }
     ],
     "notes": "Pořadí Houba → Sonic Boom Foundation je potvrzeno reportem. Jiří Schmitzer je sólový písničkář, nikoli kapela, proto není přidán do vazeb bands. WWW podle reportu nevystoupili."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-invalidni-festival-slany-2007-06-15",
+    "name": "Invalidní festival – Slaný",
+    "name_normalized": "invalidni festival slany",
+    "event_type": "festival",
+    "date_from": "2007-06-15",
+    "date_to": "2007-06-15",
+    "year": 2007,
+    "time_start": null,
+    "time_end": null,
+    "city": "Slaný",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Houba vystoupila na Invalidním festivalu ve Slaném. Report uvádí, že hrála přibližně dvě hodiny po začátku akce; další kapely nejsou v reportu jmenovány.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-slaný-jihlava-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Report uvádí, že Houba po vystoupení odjela do Jihlavy; line-up ostatních účinkujících ve Slaném není z tohoto zdroje doložen."
+  },
+  {
+    "type": "event",
+    "key": "event-kohout-plasi-smrt-houba-jihlava-edgar-2007-06-15",
+    "name": "Kohout plaší smrt + Houba – Edgar",
+    "name_normalized": "kohout plasi smrt houba edgar",
+    "event_type": "concert",
+    "date_from": "2007-06-15",
+    "date_to": "2007-06-15",
+    "year": 2007,
+    "time_start": null,
+    "time_end": null,
+    "city": "Jihlava",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Po koncertu na Invalidním festivalu ve Slaném Houba přejela do Jihlavy. Kohout plaší smrt vystoupili před Houbou; kapela Kohout Houbu vítala slovy, že musí rychle na pódium, jinak jim tam Houba vleze.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-kohout-plasi-smrt-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-slaný-jihlava-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přesné pořadí Kohout plaší smrt → Houba je popsáno přímo v dobovém reportu."
   }
 ]
