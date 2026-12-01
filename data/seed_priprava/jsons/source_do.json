@@ -5322,5 +5322,110 @@
         "evidence": "Listing uvádí kompletní line-up Do řady!, Legalizace a Station Beggars."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-rescheduled-strakonice-2027",
+    "url": "https://www.houba.info/clanek/pozor-presun-koncertu-ve-strakonicich-na-20-3-2027/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Přesun koncertu ve Strakonicích na 20. 3. 2027 – Houba",
+    "source_type": "official_band_announcement",
+    "published_at": "2026-11-21",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web Houby oznamuje, že koncert plánovaný na 21. 11. 2026 ve Strakonicích se ze zdravotních a časových důvodů přesouvá na nový termín 20. 3. 2027. Kapela děkuje Prostoru 1415 za vstřícnost a Jet8 za přijetí přesunu.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-jet8-strakonice-prostor-i4i5-2026-11-21",
+        "entity_type": "event",
+        "field_name": "event_status",
+        "evidence": "Kapela výslovně oznamuje přesun původního termínu 21. 11. 2026."
+      },
+      {
+        "entity_key": "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Nový termín je výslovně uveden jako 20. 3. 2027."
+      },
+      {
+        "entity_key": "band-jet8-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Oznámení výslovně děkuje kapele Jet8 za přijetí přesunu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-prostor-i4i5-official",
+    "url": "https://prostor1415.cz/",
+    "url_hash": null,
+    "domain": "prostor1415.cz",
+    "title": "Prostor 1415 – oficiální web",
+    "source_type": "official_venue_website",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální web uvádí Prostor I4I5 jako sál v přízemí objektu bývalé textilky Fezko, nyní prezentovaného jako Ostrov 1415. Kontaktní adresa Prostor 1415 je Na Ostrově 1415, Strakonice 386 01; provozovatelem je Ostrov 1415 z.s.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "venue-prostor-i4i5-strakonice",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Oficiální web rozlišuje sál Prostor I4I5 v objektu Ostrov 1415."
+      },
+      {
+        "entity_key": "venue-prostor-i4i5-strakonice",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Oficiální kontaktní adresa je Na Ostrově 1415, Strakonice 386 01."
+      },
+      {
+        "entity_key": "venue-prostor-i4i5-strakonice",
+        "entity_type": "venue",
+        "field_name": "operator",
+        "evidence": "Web uvádí spolek Ostrov 1415 z.s."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-strakonice-2027-official-event",
+    "url": "https://www.houba.info/koncerty/20261107-strakonice-komunitko-1415/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Strakonice – Prostor I4I5 2027 – Houba",
+    "source_type": "official_band_event_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální koncertní stránka Houby uvádí datum 20. 3. 2027, místo Strakonice / Prostor I4I5 a skupinu Jet8.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oficiální stránka uvádí 20/03/2027."
+      },
+      {
+        "entity_key": "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Oficiální stránka uvádí Strakonice / Prostor I4I5."
+      },
+      {
+        "entity_key": "event-houba-jet8-strakonice-prostor-i4i5-2027-03-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Stránka na oficiálním webu Houby uvádí Jet8 jako spoluúčinkující."
+      }
+    ]
   }
 ]
