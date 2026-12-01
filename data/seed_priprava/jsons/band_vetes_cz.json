@@ -14,7 +14,7 @@
     "genre": "thrash metal",
     "genre_id": null,
     "classification": "unclassified",
-    "description": "Liberecká thrashmetalová skupina, do níž na přelomu let 1990 a 1991 vstoupil zpěvák a bubeník Tomáš Hájíček z Huberta Macháně. Z tohoto spojení vznikl Krucipüsk; v původní sestavě Veteše hráli Pavel Zadražil (kytara), Petr Slavík (baskytara) a Jan Zrůst (bicí).",
+    "description": "Liberecká thrashmetalová skupina, aktivní od roku 1990. Sestavu tvořili Pavel Zadražil (kytara), Petr Slavík (baskytara), Jan Zrůst (bicí) a zpěvák Michal Bubák. Kapela hrála skladby Metalliky a Slayer i vlastní tvorbu, natočila dvě dema ve studiu Českého rozhlasu v Ústí nad Labem a vystupovala jako předkapela libereckému Neru i na festivalu ve Starém Kolíně. V roce 1991 již Veteš neexistovala a Tomáš Hájíček vstoupil do jejího hudebního okruhu, z něhož vznikl Krucipüsk.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -26,7 +26,7 @@
     "email": null,
     "logo_url": null,
     "aliases": [],
-    "formed": null,
+    "formed": 1990,
     "members": [],
     "discography": [],
     "event_ids": [],
@@ -40,11 +40,20 @@
           "genre",
           "description"
         ]
+      },
+      {
+        "source_key": "source-tul-liberec-vetes-krucipusk-interview",
+        "role": "academic_oral_history",
+        "supports": [
+          "formed",
+          "description",
+          "notes"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Profil je podpůrný a zůstává unclassified; další samostatná historie ani koncerty zatím nejsou ověřeny."
+    "notes": "Údaje o sestavě, dvou demech, předskakování Neru a festivalu ve Starém Kolíně pocházejí z rozhovoru s Petrem Slavíkem v bakalářské práci TUL. Konkrétní data a místa těchto vystoupení zatím nejsou ověřena; žádné eventy nebyly vytvořeny."
   }
 ]
