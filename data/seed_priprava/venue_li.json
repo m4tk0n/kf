@@ -104,5 +104,64 @@
     ],
     "verification_level": "band_concert_archive_and_tour_listing",
     "notes": "Název místa a město jsou doloženy koncertním archivem; přesná adresa zatím nebyla ověřena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-lidovy-dum-musilka-brno",
+    "name": "Lidový dům Musilka",
+    "name_normalized": "lidovydummusilka",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Musilova 2, 614 00 Brno-Husovice, Czechia",
+    "postal_code": "61400",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.ksomega.cz/",
+    "website_domain": "ksomega.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Lidový dům Musilka v Brně-Husovicích, kulturní sál pořádaný Kulturním střediskem Omega. Česká televize uvádí koncertní nahrávku HNF „Live Brno-Musilka“ z roku 1988; přesné datum koncertu není známo.",
+    "operator": "Kulturní středisko Omega, příspěvková organizace",
+    "venue_type": "cultural_centre",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.93,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hnf-musilka-ksomega-profile",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "address",
+          "postal_code",
+          "website",
+          "operator",
+          "venue_type"
+        ]
+      },
+      {
+        "key": "source-hnf-ct-bigbit-profile",
+        "role": "historical_concert_recording_catalogue",
+        "supports": [
+          "name",
+          "city",
+          "event_history"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_profile_and_ct_historical_recording_catalogue",
+    "notes": "Pozor na záměnu s kancelářskou adresou KS Omega na Musilova 2a. Záznam se vztahuje k Lidovému domu Musilka na Musilova 2; historický koncert HNF je doložen pouze názvem nahrávky z roku 1988."
   }
 ]
