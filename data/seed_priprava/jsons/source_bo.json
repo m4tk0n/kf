@@ -346,5 +346,83 @@
       }
     ],
     "notes": "Aktuální adresa budovy; historickou identitu kulturního domu Gong podporuje samostatný historický zdroj."
+  },
+  {
+    "type": "source",
+    "key": "source-bon-pari-junior-klub-program-1984-official",
+    "url": "https://www.zizkovsobe.cz/work/29698?hc_index=11&no=98",
+    "url_hash": null,
+    "domain": "zizkovsobe.cz",
+    "title": "Junior klub – oficiální archiv programu 1984",
+    "source_type": "official_venue_event_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální archiv uvádí Bon Pari 23. 3. 1984 v 19:30 a 8. 4. 1984 s Garáží a A 64 ve 14:00 a 18:00.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-bon-pari-junior-klub-1984-03-23",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archivní seznam Junior klubu uvádí Bon Pari dne 23. 3. 1984 v 19:30."
+      },
+      {
+        "entity_key": "event-bon-pari-junior-klub-1984-04-08",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archivní seznam uvádí dne 8. 4. 1984 program Garáž + Bon Pari + A 64 ve 14:00 a 18:00."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Stránka je oficiálním archivem programu Junior klubu."
+      }
+    ],
+    "notes": "Přímý archiv pořadatele má přednost před sekundárním soupisem v akademické práci. Rozdíl v časech 8. 4. oproti sekundárnímu soupisu (15:00 a 19:00) je zaznamenán; pro seed použity časy oficiálního archivu."
+  },
+  {
+    "type": "source",
+    "key": "source-bon-pari-junior-klub-program-1986",
+    "url": "https://www.zizkovsobe.cz/work/29698?hc_index=9&no=98",
+    "url_hash": null,
+    "domain": "zizkovsobe.cz",
+    "title": "Junior klub – oficiální archiv programu 1986",
+    "source_type": "official_venue_event_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv uvádí Bon Pari 27. 4. 1986 v 16:00 a 19:00, 23. 5. 1986 v 19:30 v rámci Květné hudební přehlídky a 27. 9. 1986 v 16:00 a 19:00.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-bon-pari-junior-klub-1986-04-27",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv Junior klubu uvádí Bon Pari dne 1986-04-27 v programu; Archiv Junior klubu uvádí dvě uvedení: 16:00 a 19:00."
+      },
+      {
+        "entity_key": "event-bon-pari-kvetna-prehlidka-1986-05-23",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv Junior klubu uvádí Bon Pari dne 1986-05-23 v programu; Archiv uvádí Bon Pari jako součást Květné hudební přehlídky."
+      },
+      {
+        "entity_key": "event-bon-pari-junior-klub-1986-09-27",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv Junior klubu uvádí Bon Pari dne 1986-09-27 v programu; Archiv Junior klubu uvádí dvě uvedení: 16:00 a 19:00."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archivní stránka patří projektu Junior klub 1981–1995."
+      }
+    ],
+    "notes": "Oficiální archiv programu Junior klubu. Programové záznamy samy o sobě nepotvrzují skutečné odehrání koncertů."
   }
 ]
