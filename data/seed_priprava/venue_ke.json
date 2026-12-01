@@ -1,0 +1,57 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-kemping-rybniky-opatovce",
+    "name": "Kemping Rybníky Opatovce",
+    "name_normalized": "kempingrybnikyopatovce",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Opatovce",
+    "address": "Opatovce, Slovakia",
+    "postal_code": null,
+    "latitude": 48.8598185,
+    "longitude": 17.9666783,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kemping pri rybníkoch v Opatovciach pri Trenčíne; dejisko benefičného festivalu Punkáči deťom.",
+    "operator": null,
+    "venue_type": "campsite_festival_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.96,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkaci-detom-2026-official-program",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-punkaci-detom-2026-venue",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude"
+        ]
+      }
+    ],
+    "verification_level": "official_event_program_and_venue_profile",
+    "notes": "Darkzin uvádí lokalitu Opatovce a GPS 48.8598185, 17.9666783; přesná uliční adresa festivalové brány nebyla potvrzena."
+  }
+]

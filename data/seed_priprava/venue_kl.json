@@ -89,5 +89,171 @@
     ],
     "verification_level": "event_listing",
     "notes": "Přesná adresa nebyla v dostupném detailu akce uvedena."
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-luc-trencin",
+    "name": "Klub Lúč",
+    "name_normalized": "klubluctrencin",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Trenčín",
+    "address": "Mierové námestie 17, 911 01 Trenčín",
+    "postal_code": "911 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.klubluc.sk/",
+    "website_domain": "klubluc.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Nezávislé kulturní centrum v bývalém Domě obuvi; na této adrese od října 2023.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-proti-smeru-2026-trenchtown-bandzone",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-klub-luc-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      },
+      {
+        "key": "source-klub-luc-history",
+        "role": "official_venue_history",
+        "supports": [
+          "venue_history"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Starší Mierové námestie 19 a kino Hviezda jsou předchozí působiště."
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-263-presov",
+    "name": "Klub 263",
+    "name_normalized": "klub263presov",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Prešov",
+    "address": "Hlavná 62A, 080 01 Prešov",
+    "postal_code": "080 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub na Hlavné ulici v Prešově.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-punkgen-calendar-2026",
+        "role": "concert_calendar",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-263-pub-vamosout",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "concert_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-mir-uherske-hradiste",
+    "name": "Klub Mír",
+    "name_normalized": "klubmiruherskehradiste",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Uherské Hradiště",
+    "address": "Náměstí Míru 765, 686 01 Uherské Hradiště",
+    "postal_code": "686 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.klubmir.cz/",
+    "website_domain": "klubmir.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní klub v centru Uherského Hradiště, v provozu od roku 1991.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-klub-mir-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-klub-mir-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
   }
 ]

@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-tj-sokol-kuncice-pod-ondrejnikem",
+    "name": "Fotbalové hřiště TJ Sokol Kunčice pod Ondřejníkem",
+    "name_normalized": "fotbalovehristetjsokolkuncicepodondrejnikem",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Kunčice pod Ondřejníkem",
+    "address": "Kunčice pod Ondřejníkem 759, 739 13 Kunčice pod Ondřejníkem, Czechia",
+    "postal_code": "739 13",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.kuncicepo.cz/tj-sokol",
+    "website_domain": "kuncicepo.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Fotbalové hřiště TJ Sokol, kde se konal Ogar Fest 2026.",
+    "operator": "TJ Sokol Kunčice pod Ondřejníkem",
+    "venue_type": "sports_ground_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.92,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-2026-ogar-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-ogar-fest-2026-ct",
+        "role": "event_listing",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing",
+    "notes": null
+  }
+]

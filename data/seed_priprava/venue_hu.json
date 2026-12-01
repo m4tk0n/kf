@@ -1,0 +1,55 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-melodka-brno",
+    "name": "Hudební klub Melodka",
+    "name_normalized": "melodkabrno",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "address": "Pisárecká 525/7a, 603 00 Brno",
+    "postal_code": "603 00",
+    "latitude": 49.1913998,
+    "longitude": 16.5649554,
+    "website": "https://www.melodka.cz/",
+    "website_domain": "melodka.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub v Brně, od roku 2026 v prostoru Pisárecká; předchozí prostory na Kounicově a Palackého třídě jsou samostatné historické adresy.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-melodka-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-melodka-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Darkzin uvádí alternativní adresní zápis Pisárecká 270/9; oficiální web klubu uvádí Pisárecká 525/7a."
+  }
+]

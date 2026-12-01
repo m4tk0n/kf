@@ -212,5 +212,114 @@
     ],
     "verification_level": "venue_profile_or_event_listing",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-hospudka-u-pavla-zderina",
+    "name": "Hospůdka U Pavla",
+    "name_normalized": "hospudkaupavla",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Police nad Metují",
+    "address": "Žděřina 390, 549 54 Police nad Metují",
+    "postal_code": "54954",
+    "latitude": 50.5264927,
+    "longitude": 16.2199838,
+    "website": "https://www.facebook.com/ZderinaHospudka",
+    "website_domain": "facebook.com",
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": "https://www.facebook.com/ZderinaHospudka",
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": "+420 608 003 298",
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hospůdka v chatové oblasti Zděřina, kde se pravidelně koná Bez Šance Fest.",
+    "operator": null,
+    "venue_type": "pub_outdoor_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bez-sance-fest-xii-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      },
+      {
+        "key": "source-bez-sance-fest-xii-2026-venue",
+        "role": "venue_profile",
+        "supports": [
+          "name",
+          "city",
+          "latitude",
+          "longitude"
+        ]
+      },
+      {
+        "key": "source-hospudka-u-pavla-firmycz",
+        "role": "business_profile",
+        "supports": [
+          "address",
+          "phone"
+        ]
+      }
+    ],
+    "verification_level": "event_archive_and_venue_profile_and_business_profile",
+    "notes": "Darkzin uvádí lokalitu Zděřina a GPS; Firmy.cz doplňuje adresní číslo 390."
+  },
+  {
+    "type": "venue",
+    "key": "venue-hotel-palcat-tabor",
+    "name": "Hotel Palcát",
+    "name_normalized": "hotelpalcat",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Tábor",
+    "address": "9. května 2471, Tábor",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": null,
+    "operator": null,
+    "venue_type": "hotel",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-horkyze-tabor-2026-darkzin",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "band_concert_archive",
+    "notes": null
   }
 ]
