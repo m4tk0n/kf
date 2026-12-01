@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Vision Days – první část archivu 2026",
+  "current_batch": "Vision Days – archiv 2026: Běh Žatecké 11, Brněnecfest, Bez Šance Fest, Valník, Upside Down!cz Fest, Krásný Volant fest",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 86,
-    "events": 25,
-    "venues": 22,
-    "sources": 131
+    "bands": 122,
+    "events": 31,
+    "venues": 28,
+    "sources": 153
   },
   "completed_paths": [
     {
@@ -182,6 +182,60 @@
         "band-vision-days",
         "event-totalaci-vision-days-2026-07-30-brno",
         "band-totalni-nasazeni"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-beh-zatecke-11-2026-06-06-zatec",
+        "band-stamp-out-system"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-brnenecfest-xxv-2026-07-04-brnenec",
+        "band-vhs"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-bez-sance-fest-xii-2026-07-24-police",
+        "band-spittle"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-valnik-27-2026-08-21-slany",
+        "band-svoloc"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-upside-down-cz-fest-no-2-2026-10-17-litomysl",
+        "band-upside-down-cz"
+      ]
+    },
+    {
+      "root": "band-vision-days",
+      "depth": 2,
+      "path": [
+        "band-vision-days",
+        "event-krasny-volant-fest-2026-11-14-pardubice",
+        "band-volant"
       ]
     }
   ],
@@ -498,7 +552,7 @@
       "key": "expand-vision-days-remaining-2026-archive",
       "depth": 3,
       "status": "open",
-      "description": "Pokračovat dalšími dosud nezpracovanými koncerty z archivu Vision Days 2026: 6.6. Běh Žatecké 11; 4.7. Brněnecfest; 24.7. Bez Šance Fest; 21.–23.8. Valník; 17.10. Upside Down!cz fest; 14.11. Krásný Volant fest. Ověřit úplné line-upy, místa a skutečné odehrání."
+      "description": "Prověřit další kandidáty z archivu Vision Days 2026 mimo právě zpracované akce; doplnit potvrzení skutečného odehrání a pokračovat přes nově objevené prioritní kapely."
     },
     {
       "key": "verify-neco-jako-punk-do-police-held-and-vision-days",
@@ -565,6 +619,18 @@
       "depth": 3,
       "status": "open",
       "description": "Prohledat koncertní archiv Bez Šance a navázat přes další relevantní CZ/SK punkové akce; nově objeveno v line-upu Világoš fest vol. 3 2026."
+    },
+    {
+      "key": "resolve-brnenecfest-2026-lineup-conflict",
+      "depth": 1,
+      "status": "open",
+      "description": "Ověřit rozpor Brněnecfest 2026: Punk Floid/Kdykám/Darkzin uvádějí VHS 08:55, Inseminační stanici 12:40 a Houba 15:45; Promogogo uvádí Inseminační stanici 08:55, VHS 12:40 a Volant 15:45. Dohledat pořadatelský finální program nebo post-event report."
+    },
+    {
+      "key": "verify-vision-days-2026-event-held-statuses",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat post-event reporty/fotografie pro Běh Žatecké 11, Brněnecfest, Bez Šance Fest XII, Valník 2026, Upside Down!cz Fest no.2 a Krásný Volant fest; do té doby ponechat event_status unknown."
     }
   ],
   "notes": [
@@ -589,6 +655,7 @@
     "Přidán Punk Fest Hnačov 26. 6. 2026. Nezávislý report s fotografiemi potvrzuje konání, všech pět kapel a pořadí vystoupení. Dva předkoncertní zdroje uvádějí rozdílné časy, proto jsou časy setů ponechány null. Venue je vedeno jako konkrétní Pergola U dvou přátel v areálu ATC Hnačov, odděleně od celého kempu.",
     "Přidán Világoš fest vol. 3 (15.–16. 8. 2026) v Zámeckém parku Bystřice nad Úhlavou. Uloženo všech sedm účinkujících a časy z jízdního řádu; tři nové prioritní CZ kapely Žádnej Stres, Fiasko a Bez Šance dostaly samostatné úlohy. Oficiální web zámku ověřuje adresu a GPS parku. Skutečné odehrání jednotlivých setů nebylo doloženo, proto event_status zůstává unknown a účasti announced.",
     "Přidán open-air koncert Totáči & Vision Days na Melodce 30. 7. 2026. Bandzone uvádí oba sety (Totální nasazení 19:00–20:15, Vision Days 20:45–22:00). Místo je vedeno jako samostatná venkovní scéna Melodky na Střeláku; aktuální adresu Pisárecká 525/7a potvrzuje oficiální web klubu. Darkzin uvádí starší adresu, která nebyla převzata. Skutečné odehrání není nezávisle doloženo, event_status unknown.",
-    "Po zápisu Világoš festu a koncertu Totáči & Vision Days byla provedena cílená kontrola nových eventů, venue a source vazeb: všech 9 event-band odkazů, 2 venue reference a všechny nové source reference se vyřešily; bez nalezených problémů. Starší již zpracované položky Motákfest, Rock for JK Manětín a Punk Fest Hnačov byly odstraněny z popisu zbývající větve Vision Days."
+    "Po zápisu Világoš festu a koncertu Totáči & Vision Days byla provedena cílená kontrola nových eventů, venue a source vazeb: všech 9 event-band odkazů, 2 venue reference a všechny nové source reference se vyřešily; bez nalezených problémů. Starší již zpracované položky Motákfest, Rock for JK Manětín a Punk Fest Hnačov byly odstraněny z popisu zbývající větve Vision Days.",
+    "Přidáno šest akcí z archivu Vision Days 2026: Běh Žatecké 11, Brněnecfest XXV, Bez Šance Fest XII, Valník No. 27, Upside Down!cz Fest no.2 a Krásný Volant fest. Uloženy line-upy, časy kde byly publikovány, šest venue a zdroje. Brněnecfest má konflikt dvou verzí harmonogramu; Upside Down má rozpor ohledně účasti kapely Upside Down!cz. Všechny event_status zůstávají unknown, účasti announced. Produkční import zakázán."
   ]
 }
