@@ -1,0 +1,46 @@
+[
+  {
+    "type": "venue",
+    "key": "venue-m-klub-valasske-mezirici",
+    "name": "M-klub",
+    "name_normalized": "m klub",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Valašské Meziříčí",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub ve Valašském Meziříčí, ve kterém se podle České televize v 80. letech hrálo každý týden a konaly se také poslechové pořady. Klub byl důležitou součástí místní alternativní a rockové scény.",
+    "operator": "Milan Kuchyňka (historický vedoucí klubu)",
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_scene_article",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-radegast-ct-rytmicka-mladez",
+        "role": "historical_scene_article",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "operator",
+          "venue_type"
+        ]
+      }
+    ],
+    "notes": "Přesná historická adresa a období provozu nejsou v použitém zdroji uvedeny. Nepřiřazovat k současné adrese bez samostatného ověření."
+  }
+]
