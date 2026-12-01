@@ -1,0 +1,98 @@
+[
+  {
+    "type": "source",
+    "key": "source-bon-pari-projektpunk",
+    "url": "https://www.projektpunk.cz/online/Bon-Pari",
+    "url_hash": null,
+    "domain": "projektpunk.cz",
+    "title": "Bon Pari – Encyklopedie československé alternativní scény",
+    "source_type": "historical_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí Bon Pari v období 1982–2008 v Příbrami a dochované demo a živé nahrávky z let 1984–2001.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Profil je nadepsán Bon Pari."
+      },
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Profil uvádí Příbram."
+      }
+    ],
+    "notes": "Rok 1982 je v rozporu s jinými zdroji uvádějícími 1981."
+  },
+  {
+    "type": "source",
+    "key": "source-bon-pari-ct",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2628-bon-pari/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Bon Pari – Česká televize, Bigbít",
+    "source_type": "historical_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Historie uvádí Příbram a období od roku 1982; popisuje vznik z okruhu kapely Colorit.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Česká televize uvádí Příbram."
+      },
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT popisuje vznik Bon Pari z části členů Coloritu."
+      }
+    ],
+    "notes": "Stránka uvádí aktivitu od roku 1982; jiné zdroje uvádějí 1981."
+  },
+  {
+    "type": "source",
+    "key": "source-bon-pari-punkcz",
+    "url": "https://www.punk.cz/index.asp?menu=602&record=5544",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Bon Pari – Punk.cz",
+    "source_type": "band_directory",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí založení 1981, styl punk/new wave, město Příbram a odkaz na Bandzone.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Punk.cz uvádí založení v roce 1981."
+      },
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Punk.cz uvádí styl punk – nová vlna."
+      },
+      {
+        "entity_key": "band-bon-pari-cz",
+        "entity_type": "band",
+        "field_name": "bandzone_url",
+        "evidence": "Profil uvádí odkaz http://bandzone.cz/bonpari."
+      }
+    ],
+    "notes": "Rok založení je v rozporu s ČT a ProjektPunk."
+  }
+]
