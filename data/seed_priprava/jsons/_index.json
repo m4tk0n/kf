@@ -1235,6 +1235,14 @@
     "band-kpl-unknown": {
       "type": "band",
       "file": "band_kpl_unknown.json"
+    },
+    "band-psp-unknown": {
+      "type": "band",
+      "file": "band_psp_unknown.json"
+    },
+    "band-sunscreen-hu": {
+      "type": "band",
+      "file": "band_sunscreen_hu.json"
     }
   },
   "events": {
@@ -3701,6 +3709,10 @@
     "event-houba-in-public-ill-leniwiec-strakonice-2003-05-10": {
       "type": "event",
       "file": "event_2003_ho.json"
+    },
+    "event-houba-psp-aurora-sunscreen-hb-vagon-2003-04-12": {
+      "type": "event",
+      "file": "event_2003_ho.json"
     }
   },
   "venues": {
@@ -4897,6 +4909,10 @@
       "file": "source_do.json"
     },
     "source-houba-review-strakonice-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-hb-vagon-2003": {
       "type": "source",
       "file": "source_do.json"
     }
