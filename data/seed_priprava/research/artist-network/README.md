@@ -7,10 +7,10 @@ Repozitář: `m4tk0n/kf`, větev `main`
 ## Aktuální pokračování – Hrdinové nové fronty (1. 12. 2026)
 
 - Aktivní větev je HNF; Horkýže Slíže se dále nerozšiřuje.
-- Poslední uložená jednotka: koncert Zóny A a HNF v Domě kultury v Drahovcích, listopad 1987 (přesný den neznámý). Dalšími jednotkami jsou předchůdné vystoupení Vylízaných palic v Henčově v létě 1985, Čertovo kolo (26. 10. 1987), Rockový kolotoč (11. 4. 1987), Zborná (2. 11. 1985), 10 let punku (4. 10. 1986), Rockfest ’87/’88, Rock Bilance ’88, derniéra v Žaláku a živý návrat Punk Picnic 15 (2022).
+- Poslední uložená jednotka: HNF – Live Brno-Musilka (1988), Lidový dům Musilka, Brno; přesný den není znám. Dalšími jednotkami jsou koncert Zóny A a HNF v Drahovcích (listopad 1987), předchůdné vystoupení Vylízaných palic v Henčově (léto 1985), Čertovo kolo (26. 10. 1987), Rockový kolotoč (11. 4. 1987), Zborná (2. 11. 1985), 10 let punku (4. 10. 1986), Rockfest ’87/’88, Rock Bilance ’88, derniéra v Žaláku a živý návrat Punk Picnic 15 (2022).
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: dohledat přesný den a historický sál Drahovic; přesný den a sál Henčova; sál a celý line-up Zborné 1985; místo a program koncertu 10 let punku 1986; rozklíčovat další koncertní zastávky HNF 1987, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988; ověřit Sidol, Admirál Bob, Partu Brusiče Karhana, Frantu Mast, Masomlejn, Buřinky II a Modré Tanky.
+- Další kroky: dohledat přesný den Live Brno-Musilka 1988; den a historický sál Drahovic; přesný den a sál Henčova; sál a celý line-up Zborné 1985; místo a program koncertu 10 let punku 1986; další koncertní zastávky HNF 1987 a premiéru Obyčejných hrdinů; ověřit Sidol, Admirál Bob, Partu Brusiče Karhana, Frantu Mast, Masomlejn, Buřinky II a Modré Tanky.
 - Žádný produkční import.
 
 
@@ -352,3 +352,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Přesný den zůstává null a venue_key je null; nebyl dosazen žádný odhadovaný den ani neověřená adresa. Název sálu je uložen pouze jako text převzatý z archivu.
 - Otevřený úkol: ověřit přesný den a historickou identitu sálu.
 - Po dávce: **274 kapel, 139 akcí, 119 míst, 348 zdrojů**. Všechny entity pending. Produkční import zakázán.
+
+
+## HNF – Live Brno-Musilka (1988)
+
+- Přidán event `event-hnf-live-brno-musilka-1988` na základě katalogu dochovaných nahrávek ČT Bigbít. Jde o koncert HNF v Brně v roce 1988; přesné datum není uvedeno, proto `date_from` a `date_to` zůstávají null.
+- Přidán historický venue `venue-lidovy-dum-musilka-brno` na adrese Musilova 2, Brno-Husovice. Oficiální KS Omega rozlišuje Lidový dům Musilka na Musilova 2 od sídla organizace na Musilova 2a; seed používá adresu kulturního domu, nikoli kanceláře.
+- Otevřený úkol: dohledat přesný den a případný další line-up nahrávky.
+- Aktuální počty: **274 kapel, 140 akcí, 120 míst, 349 zdrojů**. Všechny entity pending. Produkční import zakázán.
