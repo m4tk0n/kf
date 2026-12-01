@@ -312,12 +312,30 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-do-rady-20-let-bilina-2007-09-01"
+      "event-do-rady-20-let-bilina-2007-09-01",
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03",
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
     ],
     "sources": [
       {
         "source_key": "source-do-rady-20let-punkcz-2007",
         "role": "contemporary_event_listing",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "contemporary_event_lineup",
         "supports": [
           "name",
           "event_ids"
@@ -376,5 +394,281 @@
     "status": "pending",
     "matched_band_id": null,
     "notes": "V původním indexu byl klíč band-sanov-1-unknown přiřazen k souboru, který jej ve skutečnosti neobsahoval. Záznam je nyní uložen v samostatném profilu v této dávce."
+  },
+  {
+    "type": "band",
+    "key": "band-del-moe-de",
+    "name": "Del Moe",
+    "name_normalized": "del moe",
+    "country": "Germany",
+    "country_code": "DE",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Německá kapela uvedená ve finálním programu festivalu Do řady! Open Air v Bílině dne 3. 9. 2011.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pro doložení účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
+  },
+  {
+    "type": "band",
+    "key": "band-cheeky-bastards-unknown",
+    "name": "Cheeky Bastards",
+    "name_normalized": "cheeky bastards",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená ve finálním programu festivalu Do řady! Open Air v Bílině dne 3. 9. 2011. Další identita není ověřena.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pro doložení účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
+  },
+  {
+    "type": "band",
+    "key": "band-whitworthuv-zavit-unknown",
+    "name": "Whitworthův závit",
+    "name_normalized": "whitworthuv zavit",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená ve finálním programu festivalu Do řady! Open Air v Bílině dne 3. 9. 2011. Další identita není ověřena.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-open-air-bilina-kyselka-2011-09-03"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-open-air-2011-punkcz",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pro doložení účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
+  },
+  {
+    "type": "band",
+    "key": "band-razorquillz-de",
+    "name": "Razorquillz",
+    "name_normalized": "razorquillz",
+    "country": "Germany",
+    "country_code": "DE",
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Německá kapela uvedená v časovém programu festivalu 25 let Do řady! Open Air v Bílině dne 12. 5. 2012.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pro doložení účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
+  },
+  {
+    "type": "band",
+    "key": "band-the-chancers-unknown",
+    "name": "The Chancers",
+    "name_normalized": "the chancers",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená v časovém programu festivalu 25 let Do řady! Open Air v Bílině dne 12. 5. 2012. Další identita není ověřena.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-open-air-2012-bandzone",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pro doložení účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
+  },
+  {
+    "type": "band",
+    "key": "band-remember-the-heroes-unknown",
+    "name": "Remember The Heroes",
+    "name_normalized": "remember the heroes",
+    "country": null,
+    "country_code": null,
+    "city": null,
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Kapela uvedená v archivních programech festivalu Do řady! Open Air v Bílině dne 12. 5. 2012. Přesný status vystoupení není ověřen.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-open-air-2012-legalizace",
+        "role": "contemporary_event_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Minimální profil vytvořen pro doložení účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
   }
 ]
