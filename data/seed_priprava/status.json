@@ -18,10 +18,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 264,
-    "events": 135,
-    "venues": 117,
-    "sources": 335
+    "bands": 270,
+    "events": 137,
+    "venues": 119,
+    "sources": 344
   },
   "completed_paths": [
     {
@@ -1467,6 +1467,22 @@
         "band-hrdinove-nove-fronty",
         "event-rockfest-87-1987-04-24-26-praha"
       ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-rockovy-kolotoc-1987-04-11-bratislava"
+      ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-certovo-kolo-1987-10-26-bratislava"
+      ]
     }
   ],
   "integrity": {
@@ -1969,7 +1985,7 @@
       "key": "expand-hnf-historical-concerts-1985-1988",
       "depth": 1,
       "status": "open",
-      "description": "Dále projít historickou koncertní síť HNF 1985–1988: ověřit úplné line-upy Zborné 2.11.1985, 10 let punku 4.10.1986 a Rockfestu 87, dohledat konkrétní data a místa koncertní šňůry 1987, premiéru Obyčejných hrdinů a Live Brno-Musilka 1988."
+      "description": "Dále projít historickou koncertní síť HNF 1985–1988: ověřit úplné line-upy Zborné 2.11.1985, 10 let punku 4.10.1986, Rockfestů 87/88; dohledat koncertní šňůru 1987, premiéru Obyčejných hrdinů, listopadové Drahovce a Live Brno-Musilka 1988."
     },
     {
       "key": "expand-hnf-live-return-2022",
@@ -2107,7 +2123,7 @@
       "key": "expand-hnf-1987-tour-stops",
       "depth": 1,
       "status": "open",
-      "description": "Rozklíčovat koncertní šňůru HNF po premiéře Obyčejných hrdinů v Bratislavě, Brně, Praze, Jihlavě a Znojmě; dohledat samostatná data, venues, program a dobové zdroje."
+      "description": "Rozklíčovat zbývající koncertní šňůru HNF po premiéře Obyčejných hrdinů: doloženy Rockový kolotoč v Bratislavě 11.4.1987 a Čertovo kolo v Bratislavě 26.10.1987; kapelní historie uvádí také Bratislavu, Brno, Prahu, Jihlavu a Znojmo. Dohledat další samostatná data, venues a line-upy."
     },
     {
       "key": "verify-hnf-live-brno-musilka-1988",
@@ -2126,6 +2142,12 @@
       "depth": 2,
       "status": "open",
       "description": "Ověřit, zda Modrý Tanky z fotografického archivu Rockfestu 1987 představují samostatnou kapelu; zjistit původ, žánr a další identifikační údaje."
+    },
+    {
+      "key": "verify-hnf-drahovce-1987-date",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesné datum, fyzické místo a line-up koncertu HNF v Domě kultury v Drahovcích v listopadu 1987; koncertní archiv Zóny A uvádí pouze ?? .11.1987 a HNF jako další kapelu."
     }
   ],
   "notes": [
@@ -2169,6 +2191,7 @@
     "Přidán Rock Bilance ’88 (4.12.1988) v Lucerna – Velký sál jako samostatná historická akce. Dobová recenze v Za 2 piva popisuje skutečné sety MCH Band, Echt, Psí vojáci, Egypt, Krásné nové stroje, Zona A, HNF a Michael's Uncle; u HNF označuje koncert za poslední. Přesné datum 4.12. potvrzuje archiv Zona A a Concert Archives, ale záhlaví fanzinu nese 3.12.88, proto zůstává datum otevřené k primárnímu ověření. Majklův strýček a Michael's Uncle jsou vedeny jako jeden profil. Přidáno pět nových kapelních profilů, jedno venue a dva zdroje. Produkční import zakázán.",
     "Oprava chronologie: Rock Bilance ’88 v Lucerně 4.12.1988 nebyla posledním odehraným koncertem HNF, kapela zde pouze oznámila konec původní činnosti. Skutečný poslední koncert proběhl 11.12.1988 v klubu Žalák v Ostravě. Přidán event s potvrzeným line-upem HNF, Masomlejn a Buřinky II; datum a sestavu dokládá Magazín Patriot, rozhovor s Petrem Štěpánem potvrzuje poslední vystoupení a přibližné datum. Přidáno historické venue s adresou Přemyslovců 38/503 a dva minimální profily účinkujících. Opraven popis Rock Bilance. Produkční import zakázán.",
     "Prohloubena větev HNF přes následnickou kapelu XIII. století. Existující minimální profil band-xiii-stoleti byl doplněn o Jihlavu, gothic rock a společné členy Petr a Pavel Štěpánovi; vznik na troskách HNF doložuje iDNES. Rok vzniku zůstává null kvůli rozporům 1989/1990/1991. Přidáno pět zdrojů. V seedu už existuje XIII. století v line-upu Valník No. 27; další koncertní archiv 2026 je otevřen k průchodu bez duplicit. Produkční import zakázán.",
-    "HNF historická větev rozšířena o první oficiální vystoupení ve Zborné 2.11.1985 (datum a místo doloženo iDNES; venue a další line-up neznámé), koncert 10 let punku 4.10.1986 (kapelní historie; město/venue/line-up neznámé) a Rockfest ’87 24.–26.4.1987 (Palác kultury, HNF set na archivní nahrávce; fotogalerie dále dokládá FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A). Přidán samostatný záznam celé budovy Paláce kultury, odlišený od Malého sálu, a minimální profil Modrých Tanků. U HNF doplněn Mirek Paleček jako baskytarista živého návratu 2022. Veřejný průchod návratem po roce 2021: studiový reunion 2021, jediný doložený živý koncert po rozpadu Punk Picnic 15 (6.8.2022). Otevřeny konkrétní úkoly pro koncertní šňůru 1987, premiéru Obyčejných hrdinů, Musilku 1988 a Vylízané palice 1985. Produkční import zakázán."
+    "HNF historická větev rozšířena o první oficiální vystoupení ve Zborné 2.11.1985 (datum a místo doloženo iDNES; venue a další line-up neznámé), koncert 10 let punku 4.10.1986 (kapelní historie; město/venue/line-up neznámé) a Rockfest ’87 24.–26.4.1987 (Palác kultury, HNF set na archivní nahrávce; fotogalerie dále dokládá FPB, Majklův strýček, Modré Tanky, Radegast a Zónu A). Přidán samostatný záznam celé budovy Paláce kultury, odlišený od Malého sálu, a minimální profil Modrých Tanků. U HNF doplněn Mirek Paleček jako baskytarista živého návratu 2022. Veřejný průchod návratem po roce 2021: studiový reunion 2021, jediný doložený živý koncert po rozpadu Punk Picnic 15 (6.8.2022). Otevřeny konkrétní úkoly pro koncertní šňůru 1987, premiéru Obyčejných hrdinů, Musilku 1988 a Vylízané palice 1985. Produkční import zakázán.",
+    "HNF 1987 větev dále rozšířena o Rockový kolotoč (11.4.1987, Mladá Garda, Bratislava; HNF, Zóna A, Masomlejn) a Čertovo kolo (26.10.1987, Športová hala Pasienky, Bratislava; dobový report uvádí pořadí a 11 účinkujících). Přidána dvě historická místa, pět nových kapelních profilů a indexováno dříve existující neindexované Krokoband. PVO je potvrzeno jako oficiální krycí označení Psích vojáků, nikoli samostatná kapela; alias doplněn do profilu Psích vojáků. Produkční import zakázán."
   ]
 }
