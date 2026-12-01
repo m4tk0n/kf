@@ -80,8 +80,37 @@
           "city",
           "genres"
         ]
+      },
+      {
+        "key": "source-vision-days-official-concert-calendar",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "event_participation",
+          "concert_history"
+        ]
+      },
+      {
+        "key": "source-tri-sestry-41-openair-official-program",
+        "role": "official_event_program",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-tri-sestry-41-openair-darkzin-event",
+        "role": "event_archive",
+        "supports": [
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-vision-days-tri-sestry-live-video",
+        "role": "artist_live_video",
+        "supports": [
+          "event_participation"
+        ]
       }
     ],
-    "notes": "Darkzin uvádí vznik v roce 1990, GoOut v roce 1993; rok vzniku proto zůstává nevyplněn do dalšího ověření."
+    "notes": "Darkzin uvádí vznik v roce 1990, GoOut v roce 1993; rok vzniku proto zůstává nevyplněn do dalšího ověření. Oficiální koncertní kalendář a archivní zdroje byly znovu projity 1. 12. 2026; potvrzena účast na Tři sestry 41 let Open Air 22. 5. 2026, včetně času 17:05–17:50. Skutečné odehrání potvrzuje oficiální video kapely."
   }
 ]
