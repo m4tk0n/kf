@@ -17,10 +17,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 68,
-    "events": 21,
-    "venues": 18,
-    "sources": 104
+    "bands": 82,
+    "events": 22,
+    "venues": 19,
+    "sources": 112
   },
   "completed_paths": [
     {
@@ -493,6 +493,18 @@
       "depth": 3,
       "status": "open",
       "description": "Prověřit koncertní historii a další relevantní CZ/SK akce kapely Protheus; nově objevena v line-upu Rock for JK Manětín 2026."
+    },
+    {
+      "key": "expand-kohout-plasi-smrt-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Kohout plaší smrt a navázat přes další relevantní CZ/SK punkové akce; nově objeveno v line-upu Motákfest 2026."
+    },
+    {
+      "key": "expand-byt-cislo-4-depth3",
+      "depth": 3,
+      "status": "open",
+      "description": "Prohledat koncertní archiv Byt číslo 4 a navázat přes další relevantní CZ/SK punkové akce; nově objeveno v line-upu Motákfest 2026."
     }
   ],
   "notes": [
@@ -512,6 +524,7 @@
     "Darkzin uvádí vznik Vision Days 1990, GoOut 1993; formed zůstává null kvůli rozporu.",
     "Přidán festival Tři sestry 41 let Open Air 22.–23. 5. 2026 v A-parku Ledárny Braník: kompletní oficiální program 13 kapel, denní rozdělení a časy; Vision Days skutečně odehráli set 17:05–17:50 potvrzený oficiálním videem. Vytvořeno nové venue a osm nových kapelních profilů; všechny entity pending. U Bratislavské Dievčatá existuje odlišný seznam festivalových vystoupení se Zaseklý stroje, pořadatelský program tuto kapelu neuvádí; nezahrnuta do potvrzeného line-upu.",
     "Přidán kandidátní festival Něco jako Punk do Police 5.–6. 6. 2026 v Zámku Police. Konečný program pořadatele uvádí 12 kapel; Vision Days jsou pouze v předprodejním/archivním seznamu a nejsou v konečném programu, proto zůstávají announced a účast není potvrzena. Event_status unknown, dokud nebude dohledán report/fotografie potvrzující konání.",
-    "Přidán Rock for JK Manětín 2026 (vol. 17), 20. 6. 2026, s osmi kapelami a časy z Bandzone. Následný report QAP z 21. 6. potvrzuje skutečné vystoupení všech osmi. Přidáno místo Areál u Kulturního domu Manětín; přesná adresa zůstává neznámá."
+    "Přidán Rock for JK Manětín 2026 (vol. 17), 20. 6. 2026, s osmi kapelami a časy z Bandzone. Následný report QAP z 21. 6. potvrzuje skutečné vystoupení všech osmi. Přidáno místo Areál u Kulturního domu Manětín; přesná adresa zůstává neznámá.",
+    "Přidán Motákfest 2026 (vol. 14), 12.–13. 6. v Třeběticích, s kompletním oficiálním programem 17 kapel a časy. Oficiální pořadatel potvrdil konání 16. 6. 2026. Sobotní program pokračuje po půlnoci do 14. 6.; oficiální lineup má u soboty zjevně chybný údaj 12.6., opraven podle rozsahu festivalu a obecní fotogalerie. Přidáno venue se souřadnicemi z oficiálního webu a 14 nových kapelních entit; všechny zůstávají pending."
   ]
 }
