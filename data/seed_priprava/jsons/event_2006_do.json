@@ -1,1 +1,105 @@
-[]
+[
+  {
+    "type": "event",
+    "key": "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+    "name": "Koncert Punk – Do řady! + Apple Juice + Zero-Zero + Totální nasazení + Hudr Banden",
+    "name_normalized": "koncert punk do rady apple juice zero zero totalni nasazeni hudr banden",
+    "event_type": "concert",
+    "date_from": "2006-08-11",
+    "date_to": "2006-08-11",
+    "year": 2006,
+    "time_start": "18:00",
+    "time_end": null,
+    "city": "Bílina",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-amfiteatr-kyselka-bilina",
+    "address": null,
+    "postal_code": null,
+    "description": "Dobový městský program oznámil punkový koncert v Letním amfiteátru Kyselka. Uvedl pět kapel: Do řady!, Apple Juice, Zero-Zero, Totální nasazení a Hudr Banden. Program dokládá plánovanou akci, nikoli její následné uskutečnění.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": "60 Kč v předprodeji / 90 Kč na místě",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-apple-juice-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-zero-zero-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-totalni-nasazeni-cz",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      },
+      {
+        "band_key": "band-hudr-banden-unknown",
+        "role": "performer",
+        "sort_order": 5,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "scheduled"
+      }
+    ],
+    "event_status": "scheduled",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_event_program",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-bilinsky-zpravodaj-2006",
+        "role": "contemporary_event_program",
+        "supports": [
+          "date_from",
+          "time_start",
+          "city",
+          "venue_key",
+          "bands",
+          "price",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Jde o dobový plán kulturních akcí zveřejněný 3. 8. 2006. Není zatím nalezen post-event report, proto je event i účast všech kapel ponechána jako scheduled. Název HU-DR BANDEN z přelomu řádků programu je přepsán jako Hudr Banden; identita kapely zůstává neověřená."
+  }
+]
