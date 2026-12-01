@@ -328,5 +328,53 @@
     "status": "pending",
     "matched_band_id": null,
     "notes": "Minimální profil vytvořen pro zachycení doložené účasti v konkrétním programu. Další identita ani koncertní historie se bez samostatných důkazů nedoplňuje."
+  },
+  {
+    "type": "band",
+    "key": "band-sanov-1-unknown",
+    "name": "Šanov 1",
+    "name_normalized": "sanov 1",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "punk"
+    ],
+    "genre": "punk",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Česká punková kapela uvedená v dobovém programu výročního festivalu 20 let Do řady! v Bílině dne 1. 9. 2007. Profil je zde založen pro opravu chybějící indexové vazby; další biografie se v této větvi nerozvíjí.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-do-rady-20-let-bilina-2007-09-01"
+    ],
+    "sources": [
+      {
+        "source_key": "source-do-rady-20let-punkcz-2007",
+        "role": "contemporary_festival_lineup",
+        "supports": [
+          "name",
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "V původním indexu byl klíč band-sanov-1-unknown přiřazen k souboru, který jej ve skutečnosti neobsahoval. Záznam je nyní uložen v samostatném profilu v této dávce."
   }
 ]
