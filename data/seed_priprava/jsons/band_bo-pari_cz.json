@@ -29,7 +29,11 @@
     "formed": null,
     "members": [],
     "discography": [],
-    "event_ids": [],
+    "event_ids": [
+      "event-bon-pari-junior-klub-1984-03-23",
+      "event-bon-pari-junior-klub-1984-04-08",
+      "event-bon-pari-gong-1984-10-23"
+    ],
     "sources": [
       {
         "source_key": "source-bon-pari-projektpunk",
@@ -72,11 +76,32 @@
         "supports": [
           "formed"
         ]
+      },
+      {
+        "source_key": "source-bon-pari-chmelnice-program-1984",
+        "role": "concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-a64-1984",
+        "role": "concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-infoch-gong-1984",
+        "role": "live_recording",
+        "supports": [
+          "event_ids"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Zdroje se rozcházejí v roce založení (1981/1982); formed zůstává null do vyřešení."
+    "notes": "Zdroje se rozcházejí v roce založení (1980/1981/1982); formed zůstává null. Archivní program dokládá koncerty 23. 3. a 8. 4. 1984 v Junior klubu Na Chmelnici; INFOCH dokládá živou nahrávku Live/Nic moc z Gongu dne 23. 10. 1984."
   }
 ]
