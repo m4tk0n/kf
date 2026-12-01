@@ -103,5 +103,60 @@
     ],
     "verification_level": "venue_profile_or_event_listing",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-rock-depo-velke-mezirici",
+    "name": "Rock Depo",
+    "name_normalized": "rockdepo",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Velké Meziříčí",
+    "address": "Novosady 1132/36, 594 01 Velké Meziříčí",
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub/bar Rock Depo ve Velkém Meziříčí; místo koncertu Aqua Silentia, Kůrovec a Čich Feny dne 18. 9. 2020.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.9,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-aqva-rockdepo-2020",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      },
+      {
+        "key": "source-aqva-rockdepo-venue",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_directory",
+    "notes": null
   }
 ]
