@@ -2128,5 +2128,68 @@
       }
     ],
     "notes": "Minimální profil založený kvůli doloženému programu koncertu. Identita, sestava a další údaje čekají na samostatné ověření."
+  },
+  {
+    "type": "band",
+    "key": "band-bloody-mary",
+    "name": "Bloody Mary",
+    "name_normalized": "bloodymary",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Brno",
+    "city_id": null,
+    "genres": [
+      "punk-rock'n'roll"
+    ],
+    "genre": "punk-rock'n'roll",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/bloodymary",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.96,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-certuf-bloodymary-bandzone-profile",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre",
+          "bandzone_url"
+        ]
+      },
+      {
+        "key": "source-certuf-2026-buco-bandzone",
+        "role": "event_lineup",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Kapela z Brna; samostatný průchod její koncertní historií je nově otevřen jako další prioritní větev."
   }
 ]
