@@ -3,21 +3,24 @@
   "id": "00106",
   "identity_id": "00106",
   "name": "Průser",
-  "city": null,
+  "city": "Bohušovice nad Ohří",
   "country": "CZ",
-  "genres": [
-    "punk rock"
+  "genres": ["punk rock"],
+  "urls": [
+    {"type": "bandzone", "url": "https://bandzone.cz/proosaires"}
   ],
-  "urls": [],
   "description": {
-    "period": null,
-    "text": "Česká punkrocková skupina uváděná v programech Brněnecfestu."
+    "period": "2014-",
+    "text": "Punkrocková kapela z Bohušovic nad Ohří. Podle vlastního profilu začala zkoušet na jaře 2014. Bandzone eviduje pět samostatných singlů z roku 2017: Podpantoflák, Nepij sám!, Sai-Chonga!, Testosteroňák a Punkáč."
   },
-  "discography": [],
+  "discography": [
+    {"year": 2017, "title": "Podpantoflák", "format": "DIGITAL", "reissue": false},
+    {"year": 2017, "title": "Nepij sám!", "format": "DIGITAL", "reissue": false},
+    {"year": 2017, "title": "Sai-Chonga!", "format": "DIGITAL", "reissue": false},
+    {"year": 2017, "title": "Testosteroňák", "format": "DIGITAL", "reissue": false},
+    {"year": 2017, "title": "Punkáč", "format": "DIGITAL", "reissue": false}
+  ],
   "sources": [
-    {
-      "url": "https://www.darkzin.cz/festivaly-cesko/brnenecfest/",
-      "note": "Archiv Brněnecfestu potvrzuje účast kapely v historických ročnících; biografické údaje jsou zapsány pouze v rozsahu ověřených informací."
-    }
+    {"url": "https://bandzone.cz/proosaires", "note": "Profil kapely potvrzuje Bohušovice nad Ohří, punk rock, začátek zkoušení na jaře 2014 a pět samostatných singlů z roku 2017."}
   ]
 }
