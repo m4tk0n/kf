@@ -372,5 +372,96 @@
       }
     ],
     "notes": "Dobová recenze potvrzuje pořadí kapel a přibližný začátek vystoupení In Public Ill."
+  },
+  {
+    "type": "event",
+    "key": "event-houba-psp-aurora-sunscreen-hb-vagon-2003-04-12",
+    "name": "PSP + Houba + Aurora + Sunscreen – klub Vagon",
+    "name_normalized": "psp houba aurora sunscreen klub vagon",
+    "event_type": "concert",
+    "date_from": "2003-04-12",
+    "date_to": "2003-04-12",
+    "year": 2003,
+    "time_start": null,
+    "time_end": null,
+    "city": "Havlíčkův Brod",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert v klubu Vagon. Dobová recenze uvádí v pořadí pravděpodobně PSP z Kutné Hory, Houba, Aurora a Sunscreen; Houba měla hrát přibližně v 18:00.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-psp-unknown",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-houba-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-aurora-hu",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sunscreen-hu",
+        "role": "performer",
+        "sort_order": 4,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "contemporary_band_review",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-houba-review-hb-vagon-2003",
+        "role": "contemporary_band_review",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Pořadí PSP a Houby je v recenzi formulováno nejistě ('tuším', 'myslím'); Aurora a Sunscreen jsou potvrzeny jako následující kapely. Houba měla hrát kolem 18:00."
   }
 ]
