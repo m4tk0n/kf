@@ -18,10 +18,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 256,
-    "events": 130,
-    "venues": 114,
-    "sources": 317
+    "bands": 261,
+    "events": 131,
+    "venues": 115,
+    "sources": 319
   },
   "completed_paths": [
     {
@@ -1427,6 +1427,14 @@
         "band-hrdinove-nove-fronty",
         "event-rockfest-88-tvrde-jadro-1988-04-01-praha"
       ]
+    },
+    {
+      "root": "band-hrdinove-nove-fronty",
+      "depth": 1,
+      "path": [
+        "band-hrdinove-nove-fronty",
+        "event-rock-bilance-88-1988-12-04-praha"
+      ]
     }
   ],
   "integrity": {
@@ -1952,7 +1960,7 @@
     {
       "key": "expand-hnf-rock-bilance-88-1988-12-04",
       "depth": 1,
-      "status": "open",
+      "status": "completed",
       "description": "Zpracovat Rock Bilance ’88 v Lucerně 4. 12. 1988: dohledat kompletní line-up, místo/sál, pořadatele a nezávislý post-event důkaz; HNF a další účinkující propojit bez duplicit."
     },
     {
@@ -1990,6 +1998,48 @@
       "depth": 2,
       "status": "open",
       "description": "Ověřit profil slovenské kapely Zona A a dohledat relevantní koncertní historii; koncertní archiv již naznačuje Rock Bilance 88 s HNF."
+    },
+    {
+      "key": "verify-rock-bilance-88-date-and-hall",
+      "depth": 1,
+      "status": "open",
+      "description": "Dále ověřit rozpor mezi záhlavím dobového fanzinu 3.12.88 a datem koncertu 4.12.1988 z archivů Zona A a Concert Archives; dohledat primární plakát a potvrdit Velký sál Lucerny."
+    },
+    {
+      "key": "verify-mch-band-identity",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit identitu, původ a žánr MCH Bandu z Rock Bilance ’88; propojit pouze po jednoznačné identifikaci."
+    },
+    {
+      "key": "verify-echt-band-identity",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit identitu kapely Echt z dobové recenze Rock Bilance ’88; nerozšiřovat historii bez rozlišení od stejně pojmenovaných interpretů."
+    },
+    {
+      "key": "verify-egypt-band-identity",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit identitu a původ kapely Egypt uvedené v dobové recenzi Rock Bilance ’88."
+    },
+    {
+      "key": "verify-krasne-nove-stroje-identity",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit profil Krásné nové stroje z dobové recenze a následně dohledat relevantní koncertní vazby."
+    },
+    {
+      "key": "verify-psi-vojaci-profile",
+      "depth": 2,
+      "status": "open",
+      "description": "Ověřit profil Psích vojáků, jejich vazbu na Rock Bilance ’88 a další relevantní koncertní historii."
+    },
+    {
+      "key": "expand-hnf-final-concert-connections",
+      "depth": 2,
+      "status": "open",
+      "description": "Prohloubit síť přes kapely, které vystoupily na posledním koncertu HNF (Zona A, Psí vojáci, MCH Band, Echt, Egypt, Krásné nové stroje a Majklův strýček); u prioritních CZ/SK punkových kapel dohledat další společné akce."
     }
   ],
   "notes": [
@@ -2029,6 +2079,7 @@
     "Z archivu Horkýže Slíže doplněno 14 festivalových akcí série Rock in: České Budějovice, Jaroměř, Jihlava, Loket, Ostrava, Moravský Krumlov, Kačina, Pardubice, Protivín, Chomutov, Ústí nad Labem, Slavkov, Rohozec a Konopiště. Z každého detailu převzaty pouze jmenovitě uvedené kapely; text „a další“ znamená neúplný line-up. Přidány tři minimální profily Traktor, Dymytry a Koblížci! a 13 nových míst (Dolní oblast Vítkovice již existovala). Všechny event_status unknown a účasti announced. Produkční import zakázán.",
     "Doplněno dalších šest akcí z archivu Horkýže Slíže: 4. Frymburské kulturní léto (25.7., Horkýže Slíže + Morčata na útěku), Prague Open Air (28.7., Horkýže Slíže), Brod 1995 (22.8., deset jmenovitých interpretů), Dočesná/69. Žatecké slavnosti (4.–5.9., šest jmen), Banícky jarmok (4.–6.9., osm jmen) a Rock in Olomouc (12.9., pět jmen). Přidáno pět míst; Banícky jarmok zůstává bez konkrétní venue. Nové kapely bez samostatného ověření zůstávají unclassified. Všechny event_status unknown a účasti announced. Produkční import zakázán.",
     "Přepnuta aktivní výzkumná větev na HNF podle pokynu uživatele; Horkýže Slíže se dále nerozšiřují. Založen profil Hrdinové nové fronty a minimální profily všech šesti účinkujících Punk Picnic 15. Přidán event PUNK PICNIC 15 (6.8.2022) v Kulturním areálu Kamenité, Vyšní Lhoty, s post-event reportem PUNKGEN a archivem místa. HNF, Šanov 1, Hasiaci prístroj a Davová psychóza mají doloženou účast reportem; Nekultúra a AQVA SILENTIA zůstávají announced. Produkční import zakázán.",
-    "Prohloubena historická větev HNF o Rockfest ’88 – Tvrdé jádro (1.4.1988) v Malém sále Paláce kultury. Archivní plakát ÚSTR dokládá sedm kapel a začátek programu v 17:00; Česká televize nezávisle potvrzuje vystoupení HNF. Účast HNF je confirmed, ostatních šest kapel zatím announced. Přidáno šest minimálních profilů účinkujících, historické venue a tři zdroje. Otevřena další větev Rock Bilance 88 (4.12.1988) podle koncertního archivu Zona A. Produkční import zakázán."
+    "Prohloubena historická větev HNF o Rockfest ’88 – Tvrdé jádro (1.4.1988) v Malém sále Paláce kultury. Archivní plakát ÚSTR dokládá sedm kapel a začátek programu v 17:00; Česká televize nezávisle potvrzuje vystoupení HNF. Účast HNF je confirmed, ostatních šest kapel zatím announced. Přidáno šest minimálních profilů účinkujících, historické venue a tři zdroje. Otevřena další větev Rock Bilance 88 (4.12.1988) podle koncertního archivu Zona A. Produkční import zakázán.",
+    "Přidán Rock Bilance ’88 (4.12.1988) v Lucerna – Velký sál jako samostatná historická akce. Dobová recenze v Za 2 piva popisuje skutečné sety MCH Band, Echt, Psí vojáci, Egypt, Krásné nové stroje, Zona A, HNF a Michael's Uncle; u HNF označuje koncert za poslední. Přesné datum 4.12. potvrzuje archiv Zona A a Concert Archives, ale záhlaví fanzinu nese 3.12.88, proto zůstává datum otevřené k primárnímu ověření. Majklův strýček a Michael's Uncle jsou vedeny jako jeden profil. Přidáno pět nových kapelních profilů, jedno venue a dva zdroje. Produkční import zakázán."
   ]
 }
