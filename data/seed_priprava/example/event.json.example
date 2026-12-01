@@ -1,0 +1,53 @@
+[
+  {
+    "type": "event",
+    "key": "event-example-name-2026-06-20",
+    "name": "Příklad koncertu",
+    "name_normalized": "priklad koncertu",
+    "event_type": "concert",
+    "date_from": "2026-06-20",
+    "date_to": "2026-06-20",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-example",
+    "address": null,
+    "postal_code": null,
+    "description": null,
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-example-name-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "candidate",
+    "checked_at": null,
+    "sources": [
+      {
+        "source_key": "source-example",
+        "role": "event_listing",
+        "supports": ["name", "date_from", "bands"]
+      }
+    ],
+    "notes": null
+  }
+]
