@@ -4,6 +4,10 @@
 
 **Pravidlo:** žádný nově ověřený údaj, zdroj ani vazba nesmí zůstat pouze v konverzaci nebo v dočasných poznámkách. Nejdříve se uloží do seed JSON souboru a indexu, současně se aktualizuje tento checkpoint; až potom se pokračuje dalším hledáním.
 
+### Platný rozsah každé kapelní dávky (2026-12-01)
+
+Při zpracování každé kapely se současně prověřuje její diskografie a koncertní síť do hloubky 3 hran. Zahrnuje to celý dohledaný line-up akcí/festivalů, další prioritní kapely, jejich relevantní koncertní vazby a propojení na místa a další akce. Tři hrany se počítají jako doložené vztahy mezi entitami; diskografie se do hloubky nepočítá. Celková rekurzivní síť může pokračovat až do 10 hran, pokud zůstávají relevantní navazující větve. Nové záznamy a vazby se ukládají průběžně, bez duplicit a bez produkčního importu.
+
 ---
 
 ## 1. Aktuální checkpoint
