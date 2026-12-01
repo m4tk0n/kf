@@ -806,7 +806,7 @@
     },
     "band-spinaci-spendlik-unknown": {
       "type": "band",
-      "file": "band_prawda_lineups_unknown.json"
+      "file": "band_spinaci-spendlik_unknown.json"
     },
     "band-vycurat-a-spat-unknown": {
       "type": "band",
@@ -1287,6 +1287,10 @@
     "band-zpraku-unknown": {
       "type": "band",
       "file": "band_zpraku_unknown.json"
+    },
+    "band-sas-unknown": {
+      "type": "band",
+      "file": "band_sas_unknown.json"
     }
   },
   "events": {
@@ -3789,6 +3793,14 @@
     "event-houba-volant-sex-deviants-zpraku-nvu-ustek-2003-06-14": {
       "type": "event",
       "file": "event_2003_ho.json"
+    },
+    "event-houba-sas-sex-deviants-spinaci-spendlik-beroun-2003-05-02": {
+      "type": "event",
+      "file": "event_2003_ho.json"
+    },
+    "event-houba-zpraku-leniwiec-louny-2003-05-09": {
+      "type": "event",
+      "file": "event_2003_ho.json"
     }
   },
   "venues": {
@@ -5009,6 +5021,14 @@
       "file": "source_do.json"
     },
     "source-houba-review-slany-ustek-fest-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-beroun-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-louny-2003": {
       "type": "source",
       "file": "source_do.json"
     }
