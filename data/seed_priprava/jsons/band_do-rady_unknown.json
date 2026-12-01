@@ -47,7 +47,11 @@
       "event-punkeden-zofin-1989-10-06",
       "event-do-rady-first-concert-prague-1987-11",
       "event-do-rady-fruehlingsfest-berlin-1988-04-22-23",
-      "event-do-rady-jarocin-1988-08-03-06"
+      "event-do-rady-jarocin-1988-08-03-06",
+      "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-1730",
+      "event-do-rady-majkluv-strycek-junior-klub-1989-11-03-2030",
+      "event-stage-diving-89-junior-klub-1989-12-01-1730",
+      "event-stage-diving-89-junior-klub-1989-12-01-2030"
     ],
     "sources": [
       {
@@ -159,6 +163,13 @@
       {
         "source_key": "source-do-rady-jarocin-program",
         "role": "historical_concert_source",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-junior-klub-1989-schedule",
+        "role": "official_venue_archive_program",
         "supports": [
           "event_ids"
         ]
