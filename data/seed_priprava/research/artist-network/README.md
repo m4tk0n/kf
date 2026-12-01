@@ -6,7 +6,7 @@
 >
 > **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
 >
-> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Aktuální katalog podle `_index.json` obsahuje 16 kapel, 12 akcí, 5 míst, 30 zdrojů a 0 turné. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
+> **Aktivní katalog:** `data/seed_priprava/jsons/` obsahuje profily prioritních kapel, nově objevené účinkující, akce, místa, zdroje, `_index.json` a `_status.json`. Aktuální katalog podle `_index.json` obsahuje 35 kapel, 20 akcí, 10 míst, 45 zdrojů a 0 turné. Vision Days zůstává jako neaktivní profil z předchozího omylu; není součástí aktuální priority. Produkční import je zakázán.
 
 ## Bon Pari – doložené koncerty v Praze 1984 (1. 12. 2026)
 
@@ -740,3 +740,16 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Akce s doloženým rokem 1982 jsou nyní v `event_1982_iq.json`; akce s doloženým rokem 1983 v `event_1983_iq.json`, i když přesný den není znám. Neznámé přesné datum se zapisuje jako `date_from:null` a `date_to:null`, doložený rok do pole `year`.
 - `event_unknown_iq.json` zůstává pouze pro třanovickou přehlídku z Voknovin, u níž není doložen ani rok.
 - Metodika kapitoly 10 byla upravena, aby se soubory třídily podle známého roku konání, nikoli podle úplnosti data.
+
+
+## Radegast – historický profil a první koncertní síť (1. 12. 2026)
+
+- **Radegast (Havířov)**: profil doplněn podle ČT Bigbít, CzechMusic, Bandzone, Christiania a dalších historických pramenů. Činnost 1981–1993; neformální počátek 1981, pevnější sestava kolem 1984, veřejné koncerty od 1985, přestávka 1986–1987. Akademická práce uvádí vznik kolem 1983, rozpor je ponechán v poznámce.
+- Sestavy: Milan Jonšta, Jaroslav „Semiš“ Sonnek, Miroslav „Zrzek“ Staněk; později Jiří „Bobeš“ Prokš, Pavel „Eskimo“ Kaniok, Dana Kalousová, Josef Jano a Jiří „Ďábel“ Pavlica.
+- Diskografie rozšířena o dema 1986/1989, živé nahrávky a kompilace, Otrávenou generaci (1992) a Demos 86/89 (2021). Neověřené formáty zůstávají null.
+- Zapsané akce: Stará Lysá 1985 (rozpor data 7. 9. / 4. 10.), ostravské krajské kolo Rockfestu 1987, Rockfest ’88 – Tvrdé jádro 1. 4. 1988, Majáles VŠCHT Pardubice 1. 5. 1990 a Sokolovna Čechovice (1990, přesný den neznámý). Všechny záznamy zůstávají pending; plánované účasti 1990 jsou announced.
+- Rockfest ’88 má line-up Radegast, FPB, Majklův strýček, VZ, Zóna A, HNF a Už jsme doma; pouze účast Radegastu je potvrzena i historickým profilem ČT.
+- Květnový program Voknovin 1990 rozšířil síť o Gun Dreams, Bokomaru, Fleret, Bez ladu a skladu, Petra Lulku, Garáž, Visací zámek, Hudbu Praha, Zeměžluč, Czechcore S. R. K., Přesovves, A. D. M. a Elektrickou svini. Nové profily jsou zatím unclassified, dokud nebude ověřena jejich samostatná identita a žánr.
+- Nové historické zdroje jsou v `source_radegast.json`; místa Palác kultury – Malý sál, prostor mezi bloky B/C kolejí VŠCHT a Sokolovna Čechovice jsou vedena pouze jako `event_listing_only`, bez neověřených adres.
+- Otevřené: Valmez a Havířov 1985; Pardubice, Havířov a Brno 1987; přesné datum a line-up ostravského krajského kola Rockfestu; koncert KD Novodvorská v prosinci 1989 je zatím jen komentář na Bandzone; další koncerty 1989–1993. Ověřit, zda Stará Lysá 7. 9. a 4. 10. 1985 označují jednu nebo dvě akce.
+- Aktuální katalog: **35 kapel, 20 akcí, 10 míst, 45 zdrojů, 0 turné**. Produkční import zakázán.
