@@ -1185,5 +1185,34 @@
         "evidence": "Profil dokládá město, žánr a rok vzniku kapely."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-review-chrudim-rclub-2002",
+    "url": "https://archiv.houba.info/recenze.php?recenze=179",
+    "url_hash": null,
+    "domain": "archiv.houba.info",
+    "title": "Houba – recenze koncertu v Chrudimi, R-club (7. 6. 2002)",
+    "source_type": "contemporary_band_review",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Dobová recenze Martíčka potvrzuje koncert Houby 7. 6. 2002 v R-clubu v Chrudimi. Houba hrála první, druhé vystoupilo N.V.Ú. a poslední Jaksi Taksi.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-nvu-jaksi-taksi-chrudim-r-club-2002-06-07",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Recenze uvádí datum, místo a všechny tři kapely včetně pořadí vystoupení."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Recenze je dobovým svědectvím člena Houby o odehraném koncertu."
+      }
+    ]
   }
 ]
