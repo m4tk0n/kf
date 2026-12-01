@@ -15,10 +15,40 @@
     "band-soukromey-pozemek-cz": {
       "type": "band",
       "file": "band_soukromey-pozemek_cz.json"
+    },
+    "band-a-64-cz": {
+      "type": "band",
+      "file": "band_a-64_cz.json"
+    },
+    "band-garaz-cz": {
+      "type": "band",
+      "file": "band_garaz_cz.json"
     }
   },
-  "events": {},
-  "venues": {},
+  "events": {
+    "event-bon-pari-junior-klub-1984-03-23": {
+      "type": "event",
+      "file": "event_1984_bo.json"
+    },
+    "event-bon-pari-junior-klub-1984-04-08": {
+      "type": "event",
+      "file": "event_1984_bo.json"
+    },
+    "event-bon-pari-gong-1984-10-23": {
+      "type": "event",
+      "file": "event_1984_bo.json"
+    }
+  },
+  "venues": {
+    "venue-junior-klub-na-chmelnici-praha": {
+      "type": "venue",
+      "file": "venue_ju.json"
+    },
+    "venue-obvodni-kulturni-dum-gong-praha": {
+      "type": "venue",
+      "file": "venue_go.json"
+    }
+  },
   "tours": {},
   "sources": {
     "source-vision-days-darkzin": {
@@ -70,6 +100,26 @@
       "file": "source_bo.json"
     },
     "source-bon-pari-fobiazine": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-chmelnice-program-1984": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-a64-1984": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-bon-pari-infoch-gong-1984": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-junior-klub-history": {
+      "type": "source",
+      "file": "source_bo.json"
+    },
+    "source-gong-history": {
       "type": "source",
       "file": "source_bo.json"
     }
