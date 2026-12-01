@@ -1,35 +1,186 @@
 {
   "type": "band",
   "id": "00008",
+  "key": "band-peshata-cz",
   "identity_id": "00008",
   "name": "Peshata",
+  "aliases": [],
   "city": "Tábor",
   "country": "CZ",
+  "formed": 1997,
   "genres": [
     "punk rock",
-    "ska punk"
+    "ska punk",
+    "zoopunk"
   ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
+    {
+      "type": "official",
+      "url": "https://www.peshata.cz/cz/kapela"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/"
+    },
     {
       "type": "bandzone",
       "url": "https://bandzone.cz/peshata"
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/"
     }
   ],
+  "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Kapela z Tábora uváděná v hudebním profilu jako punkrocková; v programu plzeňské zastávky turné je označena jako ska-punková."
+    "period": "1997-",
+    "text": "Jihočeská kapela z Tábora vznikla na jaře 1997 jako krátkodobě zamýšlený projekt s cílem natočit demo. Nečekaný ohlas vedl k pokračování kapely. Základní tvůrčí trojici tvořili Martin Mareda (kytara), Petr Bína (zpěv) a Láďa Benák (bicí); pro první demo Ze života zvířat se připojili Roman Mašát (zpěv) a Mirek Trpák (basa). První živé vystoupení proběhlo v létě 1997 na festivalu Stádlecký rockový most. Kapela rozvinula melodický punk rock s veselými texty o zvířatech a prvky ska a dechovými aranžemi, styl označovaný jako zoopunk. Po personálních změnách a období omezeného koncertování se kapela vrátila k pravidelnému hraní; v roce 2006 nastoupil zpěvák Tomáš Blažek. Bandzone uvádí sestavu Martin Peshata, Bláža, Tomáš von Peshata a Kuba Kubánec."
   },
-  "discography": [],
+  "first_concert": {
+    "date": null,
+    "period": "léto 1997",
+    "event_name": "Stádlecký rockový most",
+    "city": null,
+    "venue_id": null,
+    "note": "Oficiální historie uvádí první živé vystoupení v létě 1997 na festivalu Stádlecký rockový most; přesné datum ani místo konání nebylo z této stránky potvrzeno."
+  },
+  "members": [
+    {
+      "name": "Martin Mareda",
+      "role": "kytara",
+      "period": "zakládající sestava 1997",
+      "status": "founding"
+    },
+    {
+      "name": "Petr Bína",
+      "role": "zpěv",
+      "period": "zakládající sestava 1997",
+      "status": "founding"
+    },
+    {
+      "name": "Láďa Benák",
+      "role": "bicí",
+      "period": "zakládající sestava 1997",
+      "status": "founding"
+    },
+    {
+      "name": "Roman Mašát",
+      "role": "zpěv",
+      "period": "první demo 1997–2000",
+      "status": "former"
+    },
+    {
+      "name": "Mirek Trpák",
+      "role": "baskytara",
+      "period": "první demo 1997–2000",
+      "status": "former"
+    },
+    {
+      "name": "Rosťa Gálik",
+      "role": "kytara",
+      "period": "od 1998 do 2000",
+      "status": "former"
+    },
+    {
+      "name": "Tomáš Blažek (Bláža)",
+      "role": "zpěv",
+      "period": "od 2006",
+      "status": "current"
+    },
+    {
+      "name": "Martin Peshata",
+      "role": "kytara, doprovodný zpěv",
+      "period": "aktuální profil Bandzone",
+      "status": "current"
+    },
+    {
+      "name": "Tomáš von Peshata",
+      "role": "doprovodný zpěv, trubka/křídlovka",
+      "period": "aktuální profil Bandzone",
+      "status": "current"
+    },
+    {
+      "name": "Kuba Kubánec",
+      "role": "pozoun, doprovodný zpěv",
+      "period": "aktuální profil Bandzone",
+      "status": "current"
+    }
+  ],
+  "discography": [
+    {
+      "year": 1997,
+      "title": "Ze života zvířat",
+      "format": "DEMO",
+      "reissue": false
+    },
+    {
+      "year": 1998,
+      "title": "Zvířátka nemohou zasadit kouzelný strom",
+      "format": "DEMO",
+      "reissue": false
+    },
+    {
+      "year": 2000,
+      "title": "Děti ze stanice ZOO",
+      "format": "DEMO",
+      "reissue": false
+    },
+    {
+      "year": null,
+      "title": "Pěkná šlamastyka",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": null,
+      "title": "Hra na doktora",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "Svět za sifonem",
+      "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": null,
+      "title": "Anarchy in the ZOO",
+      "format": "CD",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
-      "url": "https://bandzone.cz/peshata",
-      "note": "Profil kapely dokládá název, žánrové zařazení a město Tábor."
+      "url": "https://www.peshata.cz/cz/kapela",
+      "note": "Oficiální historie: vznik na jaře 1997, původní sestava, první koncert v létě 1997, vývoj stylu a personální změny."
+    },
+    {
+      "url": "https://www.peshata.cz/cz/alba",
+      "note": "Oficiální seznam alb a odkazy na jednotlivá vydání."
+    },
+    {
+      "url": "https://www.peshata.cz/cz/alba/ze-zivota-zvirat",
+      "note": "Oficiální detail prvního dema z roku 1997, nahrávání a autoři."
+    },
+    {
+      "url": "https://www.peshata.cz/cz/alba/zviratka-nemohou-zasadit-kouzelny-strom",
+      "note": "Oficiální detail dema z roku 1998 a nahrávací údaje."
+    },
+    {
+      "url": "https://bandzone.cz/peshata?at=info&cd=1",
+      "note": "Profil kapely: aktuálně uvedení členové, žánrové zařazení a biografie."
     },
     {
       "url": "https://bandzone.cz/koncert/557844-plzen-hala-depo-punkrock-on-the-road-tour-2026",
-      "note": "Program plzeňské zastávky uvádí Peshatu jako závěrečnou účinkující kapelu."
+      "note": "Doložení účasti Peshaty na plzeňské zastávce turné."
     }
   ],
-  "email": null,
-  "phone": null
+  "email": "maredis@volny.cz",
+  "phone": "+420 777 650 782"
 }
