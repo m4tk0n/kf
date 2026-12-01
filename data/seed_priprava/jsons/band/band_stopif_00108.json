@@ -5,25 +5,69 @@
   "name": "Stopif",
   "city": "Brno",
   "country": "CZ",
-  "genres": ["punk hardcore"],
+  "genres": [
+    "punk hardcore"
+  ],
   "urls": [
-    {"type": "bandzone", "url": "https://bandzone.cz/stopif?at=info"},
-    {"type": "facebook", "url": "https://www.facebook.com/profile.php?id=61553939165114"}
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/stopif?at=info"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/profile.php?id=61553939165114"
+    },
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/artist/stopif/1620169510"
+    }
   ],
   "description": {
     "period": null,
-    "text": "Punk-hardcoreová kapela z Brna. Bandzone uvádí skladby Elita národa, 10 ran rýčem, Banánová republika, Motýlek, Cesta, Španělskej ptáček a Corvus Corax. Kapela oznámila alba 10 ran rýčem (2021) a Corvus Corax (2023). Profil Bandzone uvádí členy Marekbartak (bicí), 11_medium (kytara, zpěv), mara vlk (kytara, zpěv), petr polcik punk (zpěv, triangl, harmonika) a Sokol (baskytara, zpěv). Oficiální videoklipy z let 2021–2022 dokládají tehdejší sestavu Marek „Žako“ Barták, Marek „Vlk“ Vlček, Lukáš „Luke“ Veselý, Tibor „Sokol“ Mikula a Petr „Polcik“ Polcar. Personální vazba na Bumbalu je doložena profily členů Bandzone: mara vlk uvádí Bumbalu i Stopif; profil petr polcik punk výslovně uvádí, že je členem Bumbaly."
+    "text": "Punk-hardcoreová kapela z Brna. Bandzone uvádí sestavu Marekbartak (bicí), 11_medium (kytara, zpěv), mara vlk (kytara, zpěv), petr polcik punk (zpěv, triangl, harmonika) a Sokol (baskytara, zpěv). Oficiální videoklipy z let 2021–2022 dokládají tehdejší sestavu Marek „Žako“ Barták, Marek „Vlk“ Vlček, Lukáš „Luke“ Veselý, Tibor „Sokol“ Mikula a Petr „Polcik“ Polcar. Kapela vydala alba 10 ran rýčem (2021) a Corvus Corax (2022)."
   },
   "discography": [
-    {"year": 2021, "title": "10 ran rýčem", "type": "studio_album"},
-    {"year": 2023, "title": "Corvus Corax", "type": "studio_album"}
+    {
+      "year": 2021,
+      "title": "10 ran rýčem",
+      "format": "ALBUM",
+      "reissue": false
+    },
+    {
+      "year": 2022,
+      "title": "Corvus Corax",
+      "format": "ALBUM",
+      "reissue": false
+    }
   ],
   "sources": [
-    {"url": "https://bandzone.cz/stopif?at=info", "note": "Profil kapely, žánr, město, skladby a členové."},
-    {"url": "https://bandzone.cz/stopif?at=news", "note": "Novinky potvrzují alba 10 ran rýčem (2021) a Corvus Corax (2023)."},
-    {"url": "https://bandzone.cz/stopif/video/75925-stopif-elita-naroda-oficialni-videoklip-2021-4k.html", "note": "Oficiální videoklip z roku 2021 uvádí tehdejší sestavu."},
-    {"url": "https://bandzone.cz/stopif/video/80204-stopif-donna-della-morte-oficialni-videoklip-2022-4k.html", "note": "Oficiální videoklip z roku 2022 uvádí tehdejší sestavu."},
-    {"url": "https://bandzone.cz/fan/maravlk", "note": "Profil mara vlk uvádí Bumbalu a Stopif mezi kapelami."},
-    {"url": "https://bandzone.cz/fan/petrpolcikpunk", "note": "Profil výslovně potvrzuje členství v Bumbale a vazbu na Stopif."}
+    {
+      "url": "https://bandzone.cz/stopif?at=info",
+      "note": "Profil kapely, Brno, punk-hardcore, členové a skladby."
+    },
+    {
+      "url": "https://bandzone.cz/stopif?at=news",
+      "note": "Novinky kapely potvrzují vydání alba 10 ran rýčem v dubnu 2021 a alba Corvus Corax v lednu 2023 (vydání katalogizováno jako 2022)."
+    },
+    {
+      "url": "https://bandzone.cz/stopif/video/75925-stopif-elita-naroda-oficialni-videoklip-2021-4k.html",
+      "note": "Oficiální videoklip z roku 2021 uvádí tehdejší sestavu."
+    },
+    {
+      "url": "https://bandzone.cz/stopif/video/80204-stopif-donna-della-morte-oficialni-videoklip-2022-4k.html",
+      "note": "Oficiální videoklip z roku 2022 uvádí tehdejší sestavu."
+    },
+    {
+      "url": "https://music.apple.com/us/artist/stopif/1620169510",
+      "note": "Apple Music uvádí alba 10 ran rýčem (2021) a Corvus Corax (2022)."
+    },
+    {
+      "url": "https://bandzone.cz/fan/maravlk",
+      "note": "Profil mara vlk uvádí Bumbalu a Stopif mezi kapelami."
+    },
+    {
+      "url": "https://bandzone.cz/fan/petrpolcikpunk",
+      "note": "Profil výslovně potvrzuje členství v Bumbale a vazbu na Stopif."
+    }
   ]
 }
