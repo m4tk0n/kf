@@ -207,15 +207,16 @@ Tím se síť rozšiřuje nejen od kapel, ale také od akcí, klubů, festivalů
 
 ### Výchozí hloubka při zpracování každé kapely
 
-Při každém zpracování konkrétní kapely se současně provede její diskografický a koncertně-vazební průchod. Nejde tedy pouze o samostatné dohledání diskografie nebo seznamu koncertů.
+Při každém zpracování konkrétní kapely se současně provede její diskografický a koncertně-vazební průchod. Hloubka se vždy počítá samostatně od kapely, která je právě předmětem výzkumu; nesmí se používat jediná globální hloubka celé propojené sítě jako důvod k zastavení.
 
 - **Diskografie:** prověř všechna dohledatelná a ověřitelná vydání podle části 10.6.
-- **Koncertní síť:** od výchozí kapely postupuj standardně nejméně do hloubky **3 hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
-- Procházej vazby **kapela → akce/festival → další účinkující kapela → její akce**, ale také **akce → místo → další relevantní akce** a související festivalové/pořadatelské vazby.
+- **Koncertní síť:** od každé právě zkoumané kapely postupuj až do **5 doložených hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
+- Každá nově objevená česká nebo slovenská prioritní kapela, která je zařazena do výzkumné fronty, se stává novým samostatným výchozím bodem a získává vlastní limit 5 hran od svého profilu. Její hloubka se tedy nezačíná odečítat od vzdálenosti původní kořenové kapely.
+- Procházej vazby **kapela → akce/festival → další účinkující kapela → její akce**, ale také **akce → místo → další relevantní akce** a související festivalové/pořadatelské vazby. Při přechodu na další prioritní kapelu vždy založ samostatnou hloubkovou větev.
 - U každé nalezené akce ověř celý dostupný line-up, datum, místo a stav; založ nebo doplň všechny doložené vazby. U festivalu projdi celý doložený program, nejen vystoupení výchozí kapely.
-- Nově nalezené české a slovenské prioritní kapely se v rámci této dávky rozpracují stejným způsobem do tří hran od jejich vlastního profilu. Tím se při zpracování jedné kapely rozšíří i navazující síť, nikoli pouze její přímé koncerty.
 - Nové entity, zdroje a vazby zapisuj průběžně podle části 9.5. Existující záznamy doplňuj; duplicity nevytvářej. Neověřené údaje ani vazby neodhaduj.
-- Tři hrany jsou standardní rozsah jedné kapelní dávky, nikoli pevný limit. Vždy platí konkrétní limit schválený uživatelem a uložený v aktivním statusu. Pro aktuální větev HNF je závazné maximum 5 hran; starší pokyn pokračovat až do 10 hran se pro tuto větev nepoužije.
+- Pět hran je maximální rozsah od každé samostatně zkoumané kapely. Po dosažení páté hrany se tato konkrétní větev dále nerozšiřuje; neznamená to však zastavení jiné kapely, která má vlastní pětih ranou větev.
+- Zahraniční kapely zapsané pouze jako účinkující nedostávají vlastní koncertní větev. Jejich historii nerozvíjej, pokud to nové zadání výslovně nepovolí.
 - Diskografie je souběžná část práce a do počtu koncertních hran se nezapočítává.
 
 ## 5. Festivaly, vícedenní akce a turné
