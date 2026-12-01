@@ -1,0 +1,62 @@
+[
+  {
+    "type": "event",
+    "key": "event-slepe-strevo-dolni-becva-1984",
+    "name": "Slepé střevo – koncert v Dolní Bečvě",
+    "name_normalized": "slepe strevo koncert v dolni becve",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Dolní Bečva",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Retrospektivní zdroj uvádí jediný koncert kapely v roce 1984 v Dolní Bečvě; vystoupení dopadlo neslavně. Přesný den a prostor nejsou doloženy.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-slepe-strevo-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "retrospective_historical_source",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-slepe-strevo-vsezvest",
+        "role": "historical_source",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "notes": null,
+    "year": 1984
+  }
+]
