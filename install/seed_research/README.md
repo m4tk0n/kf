@@ -95,6 +95,10 @@ U každé výchozí kapely:
    - \`unclassified\` – původ nebo žánr není dostatečně ověřen, případně jde o kapelu mimo prioritní okruh, která byla nalezena v programu.
 8. Pokud je kapela prioritní, založ úlohu pro dohledání její koncertní historie v určeném časovém rozsahu.
 
+
+
+U každé nově zkoumané kapely se zároveň prověří její vydaná diskografie. Zapisují se pouze ověřená vydání; diskografie je samostatný soubor `discography_{band-key}.json` a její přesný formát je definován v části 10.6.
+
 ### Krok 2 – vyhledání koncertní historie kapely
 
 Hledání se nesmí omezit na jediný web, vyhledávač, profil ani seznam předem známých klubů.
@@ -535,7 +539,45 @@ Záznam místa má obsahovat podle dostupných a ověřených informací:
 
 Místo převzaté pouze z programu akce může zůstat v registru s úrovní \`event_listing_only\`. Tato úroveň nesmí být zaměňována za ověřenou identitu nebo adresu.
 
-### 10.6 Konzistence vazeb
+### 10.6 Diskografie kapely
+
+Diskografie se ukládá odděleně od profilu kapely, do souboru `discography_{band-key}.json` přímo v `data/seed_priprava/`. Jeden soubor patří právě jedné kapele; její identitu určuje stabilní `band-key` v názvu souboru a mapování v `index.json`. Soubor obsahuje JSON pole položek a každá položka má pouze tato pole:
+
+- `year` – rok vydání jako čtyřmístné číslo;
+- `title` – název vydání;
+- `format` – typ nosiče nebo média, například `LP`, `EP`, `SP`, `MC`, `CD`, `VHS`, `DVD`, `FILM`, `DIGITAL` nebo jiný doložený typ;
+- `reissue` – boolean: `true` pro reedici, `false` pro původní vydání.
+
+Příklad:
+
+```json
+[
+  {
+    "year": 1994,
+    "title": "Název alba",
+    "format": "CD",
+    "reissue": false
+  },
+  {
+    "year": 2008,
+    "title": "Název alba",
+    "format": "LP",
+    "reissue": true
+  }
+]
+```
+
+Pravidla:
+- Nevkládat do položek další pole, například kapelu, vydavatelství, katalogové číslo, URL ani poznámku. Vazbu na kapelu určuje soubor a index.
+- Každé odlišné vydání nebo reedice je samostatná položka.
+- Reedice se označí `reissue: true`; pokud není doloženo, že jde o reedici, nesmí se tak označit odhadem.
+- Rok je rok konkrétního vydání, nikoli automaticky rok nahrání nebo původního vydání.
+- Neznámý rok se nedoplňuje odhadem; položka se zapíše až po ověření roku.
+- Stejný titul na různých nosičích může být více položek, pokud jde o doložená samostatná vydání.
+- Před zápisem se kontrolují duplicity v daném souboru.
+- Zdroje dokládající diskografii se evidují standardním způsobem v registru zdrojů a připojí se k profilu kapely s podporou `discography`; položky diskografie zůstávají přesně čtyřpolové.
+
+### 10.7 Konzistence vazeb
 
 - Každá kapela uvedená v event souboru \`event_*.json\` musí existovat jako entita v odpovídajícím \`band_*.json\` nebo být jednoznačně určena k vytvoření.
 - Každé venue použité u eventu musí odpovídat záznamu v odpovídajícím \`venue_*.json\`, pokud je možné místo identifikovat.
