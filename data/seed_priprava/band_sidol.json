@@ -1,0 +1,74 @@
+[
+  {
+    "type": "band",
+    "key": "band-sidol",
+    "name": "Sidol",
+    "name_normalized": "sidol",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "city_id": null,
+    "genres": [],
+    "genre": "new wave",
+    "genre_id": null,
+    "description": "Jihlavská novovlnná kapela, v níž před vznikem HNF působili Pavel Štěpán a Leoš Kostelecký. V létě 1985 měla vystoupit na festivalu v Henčově; kvůli nepřítomnosti kytaristy vznikla jednorázová sestava Vylízaný palice.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hnf-ct-bigbit-profile",
+        "role": "historical_band_or_event_source",
+        "supports": [
+          "name",
+          "city",
+          "event_participation",
+          "related_band"
+        ]
+      },
+      {
+        "key": "source-hnf-hencov-pamet-naroda",
+        "role": "historical_band_or_event_source",
+        "supports": [
+          "name",
+          "city",
+          "event_participation",
+          "related_band"
+        ]
+      },
+      {
+        "key": "source-hnf-hencov-pribehy-sousedu",
+        "role": "historical_band_or_event_source",
+        "supports": [
+          "name",
+          "city",
+          "event_participation",
+          "related_band"
+        ]
+      }
+    ],
+    "notes": "Profil založen z historických pramenů k festivalu v Henčově a vzniku HNF. Neověřená pole zůstávají null; další koncertní historii a přesnou identitu ověřit před rozšířením."
+  }
+]
