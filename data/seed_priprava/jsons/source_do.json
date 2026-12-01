@@ -4480,5 +4480,145 @@
         "evidence": "Archiv potvrzuje F.A.King v souvislosti s festivalem."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-ponorka-2014-club-archive",
+    "url": "https://www.ponorka-litvinov.cz/lonske-snehy/2014-2/rijen-2014/",
+    "url_hash": null,
+    "domain": "ponorka-litvinov.cz",
+    "title": "Říjen 2014 – Ponorka Litvínov",
+    "source_type": "venue_program_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv programu klubu Ponorka uvádí v sobotu 4. 10. koncert Do řady! + Zero Zero + Legalizace v Ponorce, Litvínov; začátek ve 20:00.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-ponorka-litvinov-2014-10-04",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv klubu uvádí sobotu 4. října 2014."
+      },
+      {
+        "entity_key": "event-do-rady-ponorka-litvinov-2014-10-04",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Archiv uvádí odplutí ve 20:00."
+      },
+      {
+        "entity_key": "event-do-rady-ponorka-litvinov-2014-10-04",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Program výslovně jmenuje Do řady!, Zero Zero a Legalizaci."
+      },
+      {
+        "entity_key": "event-do-rady-ponorka-litvinov-2014-10-04",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Program uvádí klub Ponorka v Litvínově."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-rockpubblica-2015-bandzone",
+    "url": "https://bandzone.cz/legalizace?at=gig&gy=2015",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Legalizace – archiv koncertů 2015",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv proběhlých koncertů Legalizace uvádí 10. 4. 2015 v Slaném koncert s Do řady!, Legalizací, Propan-Butan a dalšími; v seznamu účinkujících jsou Do řady!, Propan-Butan a Bezstarost.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí pátek 10. dubna 2015."
+      },
+      {
+        "entity_key": "event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Název a seznam účinkujících uvádějí Do řady!, Legalizaci, Propan-Butan a Bezstarost."
+      },
+      {
+        "entity_key": "event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí klub RockPUBlica ve Slaném."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-hvjezda-2015-zitteplice",
+    "url": "https://www.zitteplice.cz/klub-hvjezda-zve-na-koncerty-i-party/",
+    "url_hash": null,
+    "domain": "zitteplice.cz",
+    "title": "Klub Hvjezda zve na koncerty i párty – Žít Teplice",
+    "source_type": "contemporary_event_announcement",
+    "published_at": "2015-10-26",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek z 26. 10. 2015 oznamuje na 31. 10. koncert Do řady + Zero Zero + překvapení v teplickém klubu Hvjezda.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Článek uvádí 31. 10. 2015."
+      },
+      {
+        "entity_key": "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Článek uvádí teplický klub Hvjezda."
+      },
+      {
+        "entity_key": "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Článek uvádí Do řady, Zero Zero a neidentifikované překvapení."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-hvjezda-2015-legalizace",
+    "url": "https://bandzone.cz/legalizace?at=gig&gy=2015",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Legalizace – archiv koncertů 2015",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv proběhlých koncertů Legalizace uvádí 31. 10. 2015 v Teplicích, klubu Hvjezda, akci Do řady!, Legalizace a Zero Zero; seznam kapel výslovně uvádí Do řady! a Zero Zero.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí 31. 10. 2015."
+      },
+      {
+        "entity_key": "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv proběhlých koncertů uvádí Do řady! a Zero Zero."
+      }
+    ]
   }
 ]
