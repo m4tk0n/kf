@@ -6241,5 +6241,77 @@
       }
     ],
     "notes": "Pražská undergroundová rocková kapela založená v roce 1979; frontman Tony Ducháček."
+  },
+  {
+    "type": "band",
+    "key": "band-cocotte-minute",
+    "name": "Cocotte Minute",
+    "name_normalized": "cocotteminute",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genres": [
+      "crossover"
+    ],
+    "genre": "crossover",
+    "genre_id": null,
+    "description": null,
+    "website": "https://www.cocotteminute.org/",
+    "website_domain": "cocotteminute.org",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": "https://bandzone.cz/cocotteminute",
+    "bandzone_verification_status": "verified",
+    "bandzone_verified_at": "2026-12-01",
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "Cocotte Minute"
+    ],
+    "formed": null,
+    "members": [],
+    "classification": "unclassified",
+    "confidence": 0.94,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-cocotte-minute-official",
+        "role": "official_band_profile",
+        "supports": [
+          "name",
+          "website"
+        ]
+      },
+      {
+        "key": "source-cocotte-minute-rockbike",
+        "role": "band_profile",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "genre"
+        ]
+      },
+      {
+        "key": "source-horkyze-2026-darkzin-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Česká crossoverová kapela z Prahy; potvrzená účast na koncertě Horkýže Slíže & Cocotte Minute v Kolíně 17.10.2026."
   }
 ]
