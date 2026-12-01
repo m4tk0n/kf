@@ -1011,3 +1011,15 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Původní článek Václava Žufana „Punk made in Czechoslovakia? Punk v Čechách? Žije dál nebo je tu po smrti?“ byl bibliograficky identifikován ve Voknu č. 11/1986, s. 37–41; číslo vyšlo na podzim 1986. To naznačuje, že akce „Vzpomínání na Sida Viciouse“ 1. února ve Zborné mohla proběhnout 1.2.1986. Původní text však rok akce výslovně neuvádí, proto event date zůstává null a rok se neukládá jako potvrzený.
 - Aktuální počty: **275 kapel, 144 akcí, 120 míst, 355 zdrojů**. Produkční import zakázán.
 - Zdroje: https://scriptum.cz/cs/periodika/vokno ; https://files.scriptum.cz/scriptum/pomucky/kudlackova_vybrane-samizd-casop-1979-89_txt.pdf#page=25 .
+
+
+## Zastávka Mileč – koncertní síť do hloubky 3 (1. 12. 2026)
+
+- Založen profil **Zastávka Mileč** (Plzeň, punk, 1983–1984) podle ČT Bigbít a rozhovoru s Petrem Škabradou. Sestava: Déma (Petr Škabrada), Jožžin (Rudolf Procházka), Bowí (Daniel Nakládal). Přejmenování na M.P. Provoz je uvedeno jako doložená varianta, ale jeho přesný status zůstává poznámkou.
+- Založen profil **Bon Pari** (Příbram, punk/new wave) a propojen se Zastávkou Mileč jako její předkapelou. Pamětnická vzpomínka Honzy Suka popisuje zaplněný sál v neidentifikované jihočeské vesnici; Punk.cz navíc uvádí Mládežnický klub za Prahou. Není prokázáno, zda jde o jeden, nebo dva koncerty, proto je uložen pouze jeden nerozlišený event.
+- Přidán event **Punková svatba ve Slunečné – derniéra Zastávky Mileč**. ČT potvrzuje září 1984 a obec Slunečná u České Lípy; přesný den, objekt a další účinkující zůstávají neznámí.
+- Přes Bon Pari rozšířena síť na **Beat Salon 1983**: Moped zvítězil, Společenství Bédy Foltýna skončilo druhé a Bon Pari třetí. Založeny minimální profily Mopedu a Společenství Bédy Foltýna, bez dalšího rozšiřování jejich koncertní historie.
+- Nové otevřené úlohy: rozlišit obě předskakování Bon Pari a dohledat jejich data/místa; identifikovat sál punkové svatby; dohledat přesný termín, místo a celý program Beat Salonu 1983.
+- Žádné venue nebylo založeno bez doložené fyzické identity. Všechny nové entity zůstávají pending. Produkční import neproveden.
+
+Aktuální počty po dávce: **279 kapel, 147 akcí, 120 míst, 363 zdrojů**.
