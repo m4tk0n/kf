@@ -1291,6 +1291,14 @@
     "band-sas-unknown": {
       "type": "band",
       "file": "band_sas_unknown.json"
+    },
+    "band-hero-dishonest-fi": {
+      "type": "band",
+      "file": "band_hero-dishonest-fi.json"
+    },
+    "band-echo-is-your-love-fi": {
+      "type": "band",
+      "file": "band_echo-is-your-love-fi.json"
     }
   },
   "events": {
@@ -3801,6 +3809,10 @@
     "event-houba-zpraku-leniwiec-louny-2003-05-09": {
       "type": "event",
       "file": "event_2003_ho.json"
+    },
+    "event-houba-hero-dishonest-echo-is-your-love-vilnius-virpesys-2003-07-17": {
+      "type": "event",
+      "file": "event_2003_ho.json"
     }
   },
   "venues": {
@@ -5029,6 +5041,10 @@
       "file": "source_do.json"
     },
     "source-houba-review-louny-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-vilnius-virpesys-2003": {
       "type": "source",
       "file": "source_do.json"
     }
