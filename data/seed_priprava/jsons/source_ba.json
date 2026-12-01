@@ -1,0 +1,66 @@
+[
+  {
+    "type": "source",
+    "key": "source-babalet-ct-profile",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1283-babalet/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Babalet – Česká televize, Bigbít",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "ČT uvádí vznik skupiny v Praze v roce 1984, zakladatele Aleše Drvotu a první sestavu včetně Ivana Pavlů, Karla Babuljaka, Jiřího Charypara, Jana Šimka a Jiřího Šímy.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-babalet-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT uvádí vznik a historii pražské skupiny Babalet od roku 1984."
+      },
+      {
+        "entity_key": "band-babalet-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "ČT uvádí Prahu jako domovské město Babaletu."
+      },
+      {
+        "entity_key": "band-babalet-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT popisuje první sestavu a původ skupiny."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-babalet-reggae-history",
+    "url": "https://reggae.cz/reggae-university/babalet/",
+    "url_hash": null,
+    "domain": "reggae.cz",
+    "title": "Babalet – Reggae.cz",
+    "source_type": "retrospective_concert_history",
+    "published_at": "2024-10-20",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Retrospektiva uvádí první koncert Babaletu 10. 6. 1984 v KS Opatov a následný festival 6. 10. 1984 v Ostrově nad Ohří.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-babalet-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Babalet vystoupil na festivalu v Ostrově nad Ohří 6. 10. 1984."
+      },
+      {
+        "entity_key": "event-oi-oi-hubert-machane-ostrov-1984-10-06",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj výslovně uvádí účast Babaletu na ostrovském festivalu 6. 10. 1984."
+      }
+    ]
+  }
+]
