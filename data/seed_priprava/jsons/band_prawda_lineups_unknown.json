@@ -3192,7 +3192,62 @@
       }
     ],
     "event_ids": [
-      "event-prawda-fest-pod-parou-trutnov-2022-07-28"
+      "event-prawda-fest-pod-parou-trutnov-2022-07-28",
+      "event-davova-psychoza-majak-pub-2013-07-26",
+      "event-davova-psychoza-smerr-music-club-2013-08-28",
+      "event-davova-psychoza-klub-77-2017-05-03",
+      "event-davova-psychoza-nova-pekaren-2017-05-04",
+      "event-davova-psychoza-billiard-bar-2017-05-05",
+      "event-davova-psychoza-hudebni-klub-nautilus-2017-05-06",
+      "event-davova-psychoza-randal-club-2017-05-08",
+      "event-davova-psychoza-klub-007-strahov-2017-05-11",
+      "event-davova-psychoza-music-club-kalikovak-2017-05-12",
+      "event-davova-psychoza-r-klub-2017-05-13",
+      "event-davova-psychoza-klub-luc-2017-05-16",
+      "event-davova-psychoza-music-club-modra-vopice-2017-05-17",
+      "event-davova-psychoza-baronka-club-2017-05-19",
+      "event-davova-psychoza-ut-connewitz-2017-05-20",
+      "event-davova-psychoza-artklub-2017-05-24",
+      "event-davova-psychoza-klub-kolecko-2017-05-25",
+      "event-davova-psychoza-dk-zsr-2017-05-26",
+      "event-davova-psychoza-collosseum-club-2017-05-27",
+      "event-davova-psychoza-fuga-2017-05-31",
+      "event-davova-psychoza-melodka-2017-06-01",
+      "event-davova-psychoza-barrak-music-club-2017-06-02",
+      "event-davova-psychoza-randal-club-2017-06-03",
+      "event-davova-psychoza-garaze-pod-pristavnym-mostom-2019-08-01",
+      "event-davova-psychoza-areal-pred-penzionom-zakovic-2019-08-02",
+      "event-davova-psychoza-park-kastiela-strazky-2019-08-03",
+      "event-davova-psychoza-kuncice-2019-08-09",
+      "event-davova-psychoza-camping-2019-08-10",
+      "event-davova-psychoza-music-club-modra-vopice-2019-08-15",
+      "event-davova-psychoza-letiste-marchanice-2019-08-16",
+      "event-davova-psychoza-dom-kultury-2019-08-17",
+      "event-davova-psychoza-slimak-pub-2019-08-23",
+      "event-davova-psychoza-areal-minigolfu-2019-08-24",
+      "event-davova-psychoza-agrokomplex-2019-08-28",
+      "event-davova-psychoza-letisko-2019-08-29",
+      "event-davova-psychoza-rakwa-club-vonkajsi-priestor-2019-08-30",
+      "event-davova-psychoza-kolotocovo-pub-letna-terasa-2019-08-31",
+      "event-davova-psychoza-klub-77-2019-09-04",
+      "event-davova-psychoza-stromoradie-2019-09-05",
+      "event-davova-psychoza-smer-klub-77-2019-09-06",
+      "event-davova-psychoza-randal-club-2019-09-07",
+      "event-davova-psychoza-zahrada-cnk-2025-11-01",
+      "event-davova-psychoza-klub-007-strahov-2025-11-06",
+      "event-davova-psychoza-pink-whale-2025-11-13",
+      "event-davova-psychoza-divadlo-pod-lampou-2025-11-14",
+      "event-davova-psychoza-auto-da-fe-2025-11-15",
+      "event-davova-psychoza-kabinet-muz-2025-11-17",
+      "event-davova-psychoza-klub-luc-2025-11-20",
+      "event-davova-psychoza-moment-club-2025-11-22",
+      "event-davova-psychoza-collosseum-club-2025-11-28",
+      "event-davova-psychoza-smer-klub-77-2025-11-29",
+      "event-davova-psychoza-randal-club-2025-12-02",
+      "event-davova-psychoza-randal-club-2025-12-03",
+      "event-davova-psychoza-futurum-music-bar-2025-12-04",
+      "event-davova-psychoza-vratnice-2025-12-05",
+      "event-davova-psychoza-hudebni-club-nautilus-2025-12-06"
     ],
     "sources": [
       {
@@ -3247,6 +3302,90 @@
         "supports": [
           "description",
           "discography"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2013-interview",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2013-bandzone-tzb",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2017-ahudba",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2017-csmusic",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2019-hudbask",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-festivalyeu",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-punkgen",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-ticketlive",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-klub007",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-plzen",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-kabinet",
+        "role": "concert_archive",
+        "supports": [
+          "events"
+        ]
+      },
+      {
+        "source_key": "source-davova-events-2025-roznov",
+        "role": "concert_archive",
+        "supports": [
+          "events"
         ]
       }
     ],
