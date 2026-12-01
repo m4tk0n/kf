@@ -4352,5 +4352,133 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-track-brack-2013-festivaly-eu",
+    "url": "https://festivaly.eu/track-brack-open-air-bilina-2013",
+    "url_hash": null,
+    "domain": "festivaly.eu",
+    "title": "Track Brack Open Air Bílina 2013 – Festivaly.eu",
+    "source_type": "festival_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv označuje festival jako proběhlý 15. 6. 2013 v Letním amfiteátru Na Kyselce v Bílině a uvádí úplný 21členný line-up včetně Do řady!. ",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí sobotu 15. června 2013."
+      },
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí Letní amfiteátr Na Kyselce, Bílina."
+      },
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv vypisuje kompletní 21členný line-up."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-track-brack-2013-atlas-ceska",
+    "url": "https://www.atlasceska.cz/kalendar-akci/track-brack-open-air-bilina-77162",
+    "url_hash": null,
+    "domain": "atlasceska.cz",
+    "title": "Track Brack Open Air – Bílina – AtlasČeska",
+    "source_type": "festival_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Katalog uvádí 15. 6. 2013 v Bílině a vypisuje kapely festivalu včetně Do řady!, F.A.King, Faces Are Fiction, Sapiens a zahraničních projektů.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Katalog uvádí datum 15. 6. 2013."
+      },
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Katalog poskytuje druhý seznam účinkujících."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-track-brack-2013-e-region",
+    "url": "https://www.e-region.cz/magazin/29042013-festival-track-brack-v-biline-zdarma",
+    "url_hash": null,
+    "domain": "e-region.cz",
+    "title": "Festival Track Brack v Bílině zdarma – e-region.cz",
+    "source_type": "contemporary_event_announcement",
+    "published_at": "2013-04-29",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Dobové oznámení z 29. 4. 2013 uvádí festival 15. 6. 2013 v Letním amfiteátru Kyselka, dobrovolné vstupné, dvě scény a část programu včetně Do řady!, Sapiens, F.A.King, Anger Inside a Faces Are Fiction.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Dobové oznámení uvádí sobotu 15. června 2013."
+      },
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Oznámení uvádí Letní amfiteátr Kyselka v Bílině."
+      },
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Oznámení vyjmenovává část účinkujících a zmiňuje další kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-track-brack-2013-faking",
+    "url": "https://bandzone.cz/faking?at=news&cd=1&np=5",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "F.A.King – archiv koncertů 2013",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Koncertní archiv F.A.King uvádí 15. 6. 2013 Track Brack Open Air, Letní amfiteátr, Bílina.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv kapely uvádí vystoupení 15. 6. 2013."
+      },
+      {
+        "entity_key": "event-track-brack-open-air-bilina-2013-06-15",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv potvrzuje F.A.King v souvislosti s festivalem."
+      }
+    ]
   }
 ]
