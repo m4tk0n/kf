@@ -2,11 +2,11 @@
   {
     "type": "event",
     "key": "event-triryrychlostni-pepicek-praha-1983-a",
-    "name": "Třírychlostní Pepíček – pražské vystoupení (1)",
-    "name_normalized": "trirychlostni pepicek prazske vystoupeni 1",
+    "name": "Třírychlostní Pepíček – koncert v Čáslavské",
+    "name_normalized": "triryrychlostni pepicek koncert caslavska",
     "event_type": "concert",
-    "date_from": null,
-    "date_to": null,
+    "date_from": "1983-02-25",
+    "date_to": "1983-02-25",
     "time_start": null,
     "time_end": null,
     "city": "Praha",
@@ -15,7 +15,7 @@
     "venue_key": null,
     "address": null,
     "postal_code": null,
-    "description": "Jedno ze dvou vystoupení skupiny v Praze v roce 1983. Konkrétní datum, prostor a identita této zastávky nejsou doloženy.",
+    "description": "Koncert 25. února 1983 v Čáslavské, který Petr Randula označuje za jednu ze tří pražských koncertních produkcí skupiny. Přesná identita prostoru označeného jako Čáslavská není doložena.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -55,28 +55,37 @@
           "description",
           "year"
         ]
+      },
+      {
+        "source_key": "source-triryrychlostni-pepicek-magazin-uni",
+        "role": "oral_history_interview",
+        "supports": [
+          "date_from",
+          "city",
+          "description"
+        ]
       }
     ],
-    "notes": null,
+    "notes": "ČT uvádí dvě vystoupení v Praze v roce 1983, zatímco přímá vzpomínka Petra Randuly v magazínu Uni rozlišuje tři koncerty: jeden 25. 2. a dvojkoncert 26. 2. 1983.",
     "year": 1983
   },
   {
     "type": "event",
     "key": "event-triryrychlostni-pepicek-praha-1983-b",
-    "name": "Třírychlostní Pepíček – pražské vystoupení (2)",
-    "name_normalized": "trirychlostni pepicek prazske vystoupeni 2",
+    "name": "Třírychlostní Pepíček – dvojkoncert v Žižkovském divadle",
+    "name_normalized": "triryrychlostni pepicek dvojkoncert zizkovske divadlo",
     "event_type": "concert",
-    "date_from": null,
-    "date_to": null,
+    "date_from": "1983-02-26",
+    "date_to": "1983-02-26",
     "time_start": null,
     "time_end": null,
     "city": "Praha",
     "country": "Czechia",
     "country_code": "CZ",
-    "venue_key": null,
+    "venue_key": "venue-zizkovske-divadlo-praha",
     "address": null,
     "postal_code": null,
-    "description": "Druhé ze dvou vystoupení skupiny v Praze v roce 1983. Konkrétní datum a prostor nejsou doloženy; dochovaný němý 8mm záznam z parníku Jazzové sekce z roku 1983 nelze bez dalšího zdroje bezpečně přiřadit k této zastávce.",
+    "description": "Dvojkoncert 26. února 1983 v Žižkovském divadle. Dvě koncertní produkce téhož dne jsou v rámci jednoho eventu zachyceny jako dvojkoncert.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -116,9 +125,19 @@
           "description",
           "year"
         ]
+      },
+      {
+        "source_key": "source-triryrychlostni-pepicek-magazin-uni",
+        "role": "oral_history_interview",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "city",
+          "description"
+        ]
       }
     ],
-    "notes": null,
+    "notes": "ČT uvádí dvě vystoupení v Praze v roce 1983, zatímco přímá vzpomínka Petra Randuly v magazínu Uni rozlišuje tři koncerty: jeden 25. 2. a dvojkoncert 26. 2. 1983.",
     "year": 1983
   }
 ]
