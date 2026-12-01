@@ -744,3 +744,14 @@ Záznam `source` odpovídá `seed_sources`: konkrétní `url`, `url_hash` (při 
 ### Povinná úplnost profilů
 
 Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když některé hodnoty zůstávají null nebo prázdná pole. Při každém průchodu se aktivně dohledává oficiální web, Facebook, další sociální profily, telefon/e-mail, město, země, logo a popis; u míst také adresa, GPS a provozovatel; u akcí oficiální stránka, pořadatel, předprodej, flyer a celý line-up. Každá nalezená hodnota musí mít zdroj, který ji skutečně podporuje. Ověření URL se vede odděleně od pouhé existence odkazu. Neznámá hodnota je null; prázdný profil není důvodem sloupce vynechat. Pole navíc nesmí měnit význam SQL polí ani se vydávat za produkční sloupce.
+
+## Profil kapely – stručná historie a první koncert
+
+- Profil kapely může obsahovat také souvislý stručný popis její historie, nejen strukturovaná pole.
+- V popisu uváděj, pokud jsou doloženy: kdy a kde kapela vznikla, zakládající sestavu nebo okolnosti vzniku, žánrový vývoj, přerušení a obnovení činnosti a další důležité historické milníky.
+- První koncert kapely je samostatný důležitý údaj. Pokud je známé datum, místo a program, propojí se s odpovídajícím event záznamem. Pokud je doloženo jen přibližné období nebo město, popiš přesně tuto míru jistoty a nevytvářej falešně přesné datum ani venue.
+- Rozlišuj první koncert kapely vůbec, první veřejné vystoupení, koncertní premiéru konkrétní sestavy a první koncert po obnovení činnosti. Nezaměňuj je.
+- Každé tvrzení v historickém popisu musí mít zdroj v poli `sources` profilu kapely; zdroje musí uvádět, které údaje podporují.
+- Strukturovaná data (např. `formed`, `city`, `members`, `event_ids`) zůstávají samostatně. Popis je doplňuje, nenahrazuje je.
+- Pokud současný datový formát kapely nemá samostatné pole `description`, použij existující pole `notes`; nepřidávej nové klíče bez kontroly a sjednocení formátu.
+- Tato pravidla platí pro každou kapelu v síti, včetně nově objevených CZ/SK kapel v rozsahu aktivní hloubky. U zahraničních kapel zapsaných pouze jako účinkující se historie samostatně nerozvíjí.
