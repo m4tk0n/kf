@@ -1,0 +1,83 @@
+[
+  {
+    "type": "event",
+    "key": "event-do-rady-totalni-nasazeni-plzen-klub-c-1997-01-10",
+    "name": "Totální nasazení + Do řady! + Jaksi Taksi – Klub C",
+    "name_normalized": "totální nasazení + do řady! + jaksi taksi – klub c",
+    "event_type": "concert",
+    "date_from": "1997-01-10",
+    "date_to": "1997-01-10",
+    "year": 1997,
+    "time_start": null,
+    "time_end": null,
+    "city": "Plzeň",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-klub-c-plzen",
+    "address": null,
+    "postal_code": null,
+    "description": "Koncert Totálního nasazení, Do řady! a Jaksi Taksi v plzeňském klubu C dne 10. 1. 1997.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-totalni-nasazeni-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-do-rady-unknown",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-jaksi-taksi-unknown",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "high",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "band_concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-do-rady-totalni-nasazeni-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Archiv Totálního nasazení uvádí termín v sekci odehraných koncertů. Sloupec za názvem místa uvádí další účinkující; Totální nasazení je propojeno jako hlavní kapela archivu. "
+  }
+]
