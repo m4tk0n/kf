@@ -1752,5 +1752,323 @@
     ],
     "verification_level": "event_listing_and_venue_profile",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-kolaj-22-poprad",
+    "name": "Koľaj 22",
+    "name_normalized": "kolaj22",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Poprad",
+    "address": "Murgašova 19, 058 01 Poprad",
+    "postal_code": "058 01",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Nezávislé komunitní kulturní centrum v Popradu; po požáru v roce 2025 obnovilo činnost v novém prostoru na Murgašově ulici.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-poprad-2026-ajdnes",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-kolaj22-poprad-2026-venue",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-stromoradie-presov",
+    "name": "Stromoradie",
+    "name_normalized": "stromoradie",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Prešov",
+    "address": "Konštantínova 8337/7A, 080 01 Prešov",
+    "postal_code": "080 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.stromoradie.sk/",
+    "website_domain": "stromoradie.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Koncertní a kulturní prostor v Prešově.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-presov-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-stromoradie-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-rc-mlyn-vrutky",
+    "name": "RC Mlyn Vrútky",
+    "name_normalized": "rcmlynvrutky",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Vrútky",
+    "address": "Matušovičovský rad 5652, 038 61 Vrútky",
+    "postal_code": "038 61",
+    "latitude": 49.1133424,
+    "longitude": 18.9177737,
+    "website": "https://rcmlyn.sk/",
+    "website_domain": "rcmlyn.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rockový klub, restaurace a bar ve Vrútkách.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-vrutky-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-rc-mlyn-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-sakura-klub-zvolen",
+    "name": "Sakura Klub",
+    "name_normalized": "sakuraklub",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Zvolen",
+    "address": "Ľ. Štúra 3, 960 01 Zvolen",
+    "postal_code": "960 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://sakuraklub.sk/",
+    "website_domain": "sakuraklub.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební klub ve Zvolenu.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-zvolen-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-sakura-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-majestic-music-club-bratislava",
+    "name": "Majestic Music Club",
+    "name_normalized": "majesticmusicclub",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Karpatská 2, 811 05 Bratislava",
+    "postal_code": "811 05",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://majestic.sk/",
+    "website_domain": "majestic.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Velký koncertní klub v Bratislavě na křižovatce Karpatské a Šancové ulice.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-bratislava-2026-majestic",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-majestic-official-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-randal-club-bratislava",
+    "name": "Randal Club",
+    "name_normalized": "randalclub",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Karpatská 2, 811 05 Bratislava",
+    "postal_code": "811 05",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Rockový klub v budově YMCA, v těsné blízkosti Majestic Music Clubu.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-slobodna-randal-2026-ticketlive",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-randal-citylife-venue",
+        "role": "venue_profile",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
   }
 ]
