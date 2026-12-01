@@ -50,5 +50,58 @@
       }
     ],
     "notes": "Adresa a provozovatel podle místního katalogu Info-Frýdek; přesná historická podoba sálu ani adresa v roce 2019 nebyly nezávisle ověřeny."
+  },
+  {
+    "type": "venue",
+    "key": "venue-klub-mladeze-ssm-plamen-liberec",
+    "name": "Klub mládeže SSM Plamen",
+    "name_normalized": "klub mladeze ssm plamen",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Liberec",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": null,
+    "facebook_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Historický liberecký klub mládeže SSM Plamen, který od roku 1976 provozoval pravidelný kulturní program a hostil rockové i folkové interprety. Činnost klubu skončila v červnu 1990. Na jaře 1985 zde Oi Oi Hubert Macháně neoficiálně vystoupili jako předkapela Mopedu.",
+    "operator": null,
+    "venue_type": "music_club",
+    "capacity": null,
+    "opened_year": 1968,
+    "closed_year": 1990,
+    "confidence": null,
+    "status": "pending",
+    "matched_venue_id": null,
+    "verification_level": "historical_venue_research",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-klub-plamen-tul-thesis",
+        "role": "historical_venue_research",
+        "supports": [
+          "name",
+          "city",
+          "description",
+          "opened_year",
+          "closed_year"
+        ]
+      },
+      {
+        "source_key": "source-oi-oi-hubert-machane-punkcz",
+        "role": "historical_event_listing",
+        "supports": [
+          "name",
+          "city",
+          "description"
+        ]
+      }
+    ],
+    "notes": "Přesná historická adresa a současná identita objektu nejsou v použitých zdrojích doloženy."
   }
 ]
