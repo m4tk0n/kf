@@ -1159,3 +1159,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Úplný program Sokolík Rockfestu nebyl dohledán; eviduje se pouze potvrzený účinkující IQ:60 a výslovně neúplný line-up. U školní oslavy nejsou doloženy další účinkující ani konkrétní místnost/pódium.
 - Aktuální katalog po zápisu: **16 kapel, 14 akcí, 7 míst, 0 turné, 33 zdrojů**. Produkční import neproveden.
 - Další krok: dohledat konkrétní koncerty obnovené sestavy IQ:60 v letech 1987–1988 a pokračovat po jednotlivých ročních archivech Bandzone 2015–2026; u každé akce doplnit celý program, místo a post-event potvrzení.
+
+
+## IQ:60 – festival v Třanovicích 1982 doložen fotografií (2026-12-01)
+
+- Paměť národa v galerii Radomíra Kisse uvádí popisek fotografie „IQ60, kapela, která vystupovala na festivalu v Třanovicích (1982)“. Životopis pamětníka uvádí, že v letech 1982 a 1983 pořádal hudební festivaly na statku své babičky v Třanovicích.
+- Bakalářská práce Jakuba Doležala (UPOL, 2016, kap. 6.3, s. 31–32) potvrzuje první ročník v roce 1982 na statku, přibližně 250 návštěvníků; dále ročník 1983, třetí ročník po roční pauze v kulturním domě a poslední ročník v roce 1986.
+- Založen samostatný event **Minifestival v Třanovicích 1982** s potvrzenou účastí IQ:60. Přesný den/měsíc a identita konkrétní usedlosti zůstávají neznámé; venue proto není vytvořeno.
+- Festival 1982 není slučován s přehlídkou popsanou ve Voknovinách 1988/04. Její přesný rok zůstává neznámý; akademická chronologie pomáhá odlišit více ročníků, ale reportáž zatím nelze bezpečně přiřadit.
+- Popisky fotografií dalších kapel v galerii se v některých případech rozcházejí s akademickou chronologií; do line-upu 1982 jsou proto zařazeny pouze IQ:60.
+- Aktuální katalog po zápisu: **16 kapel, 15 akcí, 7 míst, 0 turné, 35 zdrojů**. Produkční import neproveden.
