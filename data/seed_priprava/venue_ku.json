@@ -566,5 +566,68 @@
     ],
     "verification_level": "band_concert_archive",
     "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-mlejn-praha-stodulky",
+    "name": "Kulturní dům Mlejn",
+    "name_normalized": "kulturnidummlejn",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Praha",
+    "address": "Kovářova 1615/4, 155 00 Praha 13 – Stodůlky",
+    "postal_code": "15500",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://www.mlejn.cz/",
+    "website_domain": "mlejn.cz",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní dům Mlejn ve Stodůlkách, kde se 8. 2. 2008 konal koncert Volantu, Houby a Bella Fica. Budova byla v roce 2009 rekonstruována a znovu otevřena v říjnu 2010; jde o tutéž fyzickou lokaci.",
+    "operator": "KD Mlejn, z.ú.",
+    "venue_type": "cultural_center_music_club",
+    "capacity": null,
+    "opened_year": 1988,
+    "closed_year": null,
+    "confidence": 0.95,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-bella-fica-mlejn-official-address",
+        "role": "official_venue_profile",
+        "supports": [
+          "name",
+          "address",
+          "website"
+        ]
+      },
+      {
+        "key": "source-bella-fica-mlejn-history",
+        "role": "venue_history",
+        "supports": [
+          "name",
+          "opened_year",
+          "description"
+        ]
+      },
+      {
+        "key": "source-bella-fica-volant-2008-archive",
+        "role": "event_venue_listing",
+        "supports": [
+          "name",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "official_venue_profile_and_historical_venue_record",
+    "notes": "Historický koncert před rekonstrukcí; adresa odpovídá dnešnímu kulturnímu domu."
   }
 ]
