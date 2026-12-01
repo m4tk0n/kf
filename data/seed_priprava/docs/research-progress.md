@@ -897,3 +897,14 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Koncertní archiv Zona A navíc uvádí Rock Bilance 88 v Lucerně dne 4. 12. 1988 s HNF; tato akce zatím zůstává otevřenou úlohou k samostatnému zpracování.
 - Po této dávce: 256 kapel, 130 akcí, 114 míst, 317 zdrojů. Všechny entity pending. Produkční import zakázán.
 - Zdroje: https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.zonaa.sk/koncerty.html .
+
+
+## Hrdinové nové fronty – Rock Bilance ’88 a poslední koncert (2026-12-01)
+
+- Přidán event **Rock Bilance ’88**, 4. 12. 1988, Lucerna – Velký sál, Praha. Záznam je oddělen od Lucerna Music Baru; jde o historický velký sál Paláce Lucerna.
+- Dobová recenze ve fanzinu Za 2 piva popisuje skutečné vystoupení MCH Bandu, Echtu, Psích vojáků, Egypta, Krásných nových strojů, Zóny A, HNF a Michael's Uncle. U HNF výslovně označuje vystoupení za jejich poslední koncert.
+- Přesné datum 4. 12. 1988 uvádí archiv Zona A a Concert Archives. Záhlaví dobového fanzinu nese 3. 12. 1988; může jít o datum vydání čísla, nikoli koncertu. Rozpor zůstává otevřen k ověření primárním plakátem.
+- Majklův strýček a Michael's Uncle jsou vedeny jako jeden profil s aliasem, nikoli jako dvě kapely. Přidáno pět nových minimálních profilů: MCH Band, Echt, Psí vojáci, Egypt a Krásné nové stroje. Line-up nemusí být kompletní; jsou uvedeny všechny kapely jmenovitě popsané recenzí.
+- Přidáno historické venue Lucerna – Velký sál, oddělené od Lucerna Music Baru. Přidány dva zdroje.
+- Po dávce: 261 kapel, 131 akcí, 115 míst, 319 zdrojů. Všechny entity pending. Produkční import zakázán.
+- Zdroje: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf#page=4 ; https://www.zonaa.sk/koncerty.html ; https://www.concertarchives.org/bands/michael-s-uncle .
