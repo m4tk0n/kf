@@ -3168,5 +3168,34 @@
         "evidence": "Oficiální historie kapely."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-no-sympathy-bandzone",
+    "url": "https://bandzone.cz/nosympathy",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "No Sympathy – Bandzone profil",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Profil označuje No Sympathy jako punk-hardcore, uvádí oficiální web nosympathy.houba.info a komentář z 16. 5. 2020 potvrzuje, že zpěv zajišťují Hřebík (Tom77) a Martíček z Houby; novinka z roku 2017 zmiňuje koncert v roce 2018.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-no-sympathy-unknown",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Bandzone profil kapely a komentář člena."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Komentář potvrzuje personální propojení No Sympathy s členy Houby."
+      }
+    ]
   }
 ]
