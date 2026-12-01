@@ -2260,5 +2260,29 @@
       }
     ],
     "notes": "Nezávislý kalendář potvrzuje obě sestavy i správné místo druhé akce."
+  },
+  {
+    "type": "source",
+    "key": "source-slimak-pub-goout",
+    "url": "https://goout.net/en/slimak-pub/vzdglg/",
+    "url_hash": null,
+    "domain": "goout.net",
+    "title": "Slimák Pub – venue profile",
+    "source_type": "venue_directory",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "GoOut uvádí Slimák Pub na adrese Begova 23/15, Lučenec.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "venue-slimak-pub-lucenec",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "GoOut uvádí adresu Begova 23/15, Lučenec."
+      }
+    ],
+    "notes": "Festivaly.eu a některé starší záznamy uvádějí zkráceně Begova 15; plná adresa Begova 23/15 je použita podle GoOut."
   }
 ]
