@@ -11,6 +11,15 @@ Soubory `band_priklad_00001.json.example`, `venue_priklad_00001.json.example` a 
 Každý soubor obsahuje jeden JSON objekt, nikoli pole objektů. Zachovávej přesnou strukturu a názvy polí podle příslušného vzoru. Volitelné hodnoty bez ověřeného údaje ponechávej jako `null`, prázdné pole používej pouze tam, kde to odpovídá typu pole. Nevytvářej pole, která ve vzoru nejsou, ani nepřeváděj stávající pole na jiný název nebo typ.
 
 - **Kapela:** `type`, `id`, `identity_id`, `name`, `city`, `country`, `genres[]`, `urls[]`, `description`, `discography[]`, `sources[]`, `email`, `phone`.
+
+U kapely platí:
+
+- `id` je jedinečné ID konkrétního profilu.
+- `identity_id` je společné ID doložené identity napříč samostatnými profily historických názvů téže kapely. Při doloženém přejmenování mají profily vlastní `id`, ale stejné `identity_id`.
+- Pokud neexistuje doložený další profil téže kapely, `identity_id` se rovná `id`.
+- Pouhá personální návaznost nebo sdílení členů nestačí ke sdílení identity. Nová kapela založená odchodem části členů má vlastní identitu, pokud není doloženo, že jde o pokračování původní kapely.
+- Při nejistotě identity profily neslučuj a ponech samostatná `identity_id` do ověření.
+
 - **Místo:** `type`, `id`, `name`, `city`, `country`, `address`, `gps`, `urls[]`, `description`, `sources[]`.
 - **Akce:** `type`, `id`, `name`, `date`, `city`, `country`, `venue_id`, `price`, `bands[]`, `description`, `urls[]`, `sources[]`.
 

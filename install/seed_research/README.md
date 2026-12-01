@@ -51,6 +51,16 @@ Každý záznam musí být dohledatelný ke zdroji. Každá vazba musí být dol
 ### 3.1 Entity
 
 - **Band (kapela):** samostatná hudební skupina nebo interpret. Název je zobrazovaný název, nikoli spolehlivý identifikátor.
+
+### Identita kapely – pole `id` a `identity_id`
+
+- `id` jednoznačně identifikuje konkrétní profil kapely. Každý samostatný profil historického názvu má vlastní `id`.
+- `identity_id` označuje společnou identitu kapely napříč samostatnými profily, pokud je doložená kontinuita téže kapely, například při oficiálním přejmenování. Profily různých historických názvů zůstávají samostatnými záznamy, ale mohou sdílet stejné `identity_id`.
+- Pokud profil nemá doloženou návaznost na jiný profil, nastav `identity_id` na stejnou hodnotu jako vlastní `id`.
+- Sdílení členů, personální návaznost, podobný název, stejný žánr ani podobný hudební styl samy o sobě nedokládají totožnost. Pokud část členů odejde a založí novou kapelu, jde o novou identitu, pokud zdroje výslovně nedokládají pokračování původní kapely.
+- Při změně názvu nebo jiné doložené kontinuitě ponech každému historickému profilu jeho vlastní stabilní `id` a nastav společné `identity_id`. Propojení předchůdce a nástupce se navíc eviduje přes `predecessor_band_key` a `successor_band_key` podle pravidel výše; `identity_id` tyto historické vazby nenahrazuje.
+- Identitu nikdy neslučuj pouze podle shody názvu. Pokud kontinuita není spolehlivě doložena, ponech profily s oddělenými `identity_id` a založ úlohu k ověření.
+
 - **Event (akce):** konkrétní koncert, festival, samostatná festivalová část nebo zastávka turné v konkrétním termínu a místě.
 - **Venue (místo):** konkrétní fyzický prostor nebo areál, ve kterém se akce koná. Název města nebo neurčitý údaj typu „Praha“ není venue.
 - **Tour (turné):** nadřazený celek spojující více konkrétních zastávek. Turné není náhradou jednotlivých eventů.
