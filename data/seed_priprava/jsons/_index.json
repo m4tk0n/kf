@@ -1231,6 +1231,10 @@
     "band-rude-guerilla-unknown": {
       "type": "band",
       "file": "band_rude-guerilla_unknown.json"
+    },
+    "band-kpl-unknown": {
+      "type": "band",
+      "file": "band_kpl_unknown.json"
     }
   },
   "events": {
@@ -3689,6 +3693,14 @@
     "event-houba-taras-bullba-marianske-lazne-rc-morrison-2003-05-24": {
       "type": "event",
       "file": "event_2003_ho.json"
+    },
+    "event-houba-chotovice-kd-2003-04-26": {
+      "type": "event",
+      "file": "event_2003_ho.json"
+    },
+    "event-houba-in-public-ill-leniwiec-strakonice-2003-05-10": {
+      "type": "event",
+      "file": "event_2003_ho.json"
     }
   },
   "venues": {
@@ -4877,6 +4889,14 @@
       "file": "source_do.json"
     },
     "source-ja-jeste-nevim-bandzone": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-chotovice-2003": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-strakonice-2003": {
       "type": "source",
       "file": "source_do.json"
     }
