@@ -205,6 +205,19 @@ Tím se síť rozšiřuje nejen od kapel, ale také od akcí, klubů, festivalů
 - Výzkumná větev je pro daný rozsah vyčerpaná až tehdy, když nejsou žádné neprozkoumané prioritní kapely, relevantní kandidátní akce, neúplné line-upy ani otevřené úlohy na místa a zdroje.
 - „Nic dalšího se nepodařilo najít“ znamená pouze výsledek konkrétního zaznamenaného hledání. Neznamená to důkaz, že další koncerty neexistují.
 
+### Výchozí hloubka při zpracování každé kapely
+
+Při každém zpracování konkrétní kapely se současně provede její diskografický a koncertně-vazební průchod. Nejde tedy pouze o samostatné dohledání diskografie nebo seznamu koncertů.
+
+- **Diskografie:** prověř všechna dohledatelná a ověřitelná vydání podle části 10.6.
+- **Koncertní síť:** od výchozí kapely postupuj standardně nejméně do hloubky **3 hran**. Hloubka se počítá jako počet doložených vztahů mezi entitami, nikoli počet kliknutí nebo zdrojů.
+- Procházej vazby **kapela → akce/festival → další účinkující kapela → její akce**, ale také **akce → místo → další relevantní akce** a související festivalové/pořadatelské vazby.
+- U každé nalezené akce ověř celý dostupný line-up, datum, místo a stav; založ nebo doplň všechny doložené vazby. U festivalu projdi celý doložený program, nejen vystoupení výchozí kapely.
+- Nově nalezené české a slovenské prioritní kapely se v rámci této dávky rozpracují stejným způsobem do tří hran od jejich vlastního profilu. Tím se při zpracování jedné kapely rozšíří i navazující síť, nikoli pouze její přímé koncerty.
+- Nové entity, zdroje a vazby zapisuj průběžně podle části 9.5. Existující záznamy doplňuj; duplicity nevytvářej. Neověřené údaje ani vazby neodhaduj.
+- Tři hrany jsou standardní rozsah jedné kapelní dávky. Pokud navazující větev zůstává relevantní a existují další otevřené uzly, pokračuj v celkové rekurzivní síti až do hloubky 10 hran podle hlavního zadání. Hloubka 3 tedy není důvodem k zastavení celé výzkumné větve.
+- Diskografie je souběžná část práce a do počtu koncertních hran se nezapočítává.
+
 ## 5. Festivaly, vícedenní akce a turné
 
 ### 5.1 Festivalové ročníky
