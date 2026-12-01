@@ -4095,7 +4095,9 @@
       "event-do-rady-zputnik-znc-bilina-kd-fontana-2011-04-15",
       "event-do-rady-open-air-bilina-kyselka-2011-09-03",
       "event-do-rady-plexis-zihle-kd-2011-10-22",
-      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12",
+      "event-do-rady-vyvrhells-tynec-u-klatov-2018-03-17",
+      "event-do-rady-zputnik-bozak-teplice-2018-09-21"
     ],
     "sources": [
       {
@@ -4195,6 +4197,20 @@
         "supports": [
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-do-rady-sas-2018-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-legalizace-2018-bandzone",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
       }
     ],
     "confidence": null,
@@ -4268,9 +4284,33 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-prawda-fest-pod-parou-trutnov-2022-07-28"
+      "event-prawda-fest-pod-parou-trutnov-2022-07-28",
+      "event-do-rady-sas-pankrac-2018-09-15",
+      "event-umrti-sida-fest-plzen-bilej-medved-2019-02-02"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "source_key": "source-do-rady-sas-2018-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-sas",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-umrti-sida-2019-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
