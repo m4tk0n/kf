@@ -1,0 +1,146 @@
+[
+  {
+    "type": "event",
+    "key": "event-zastavka-milec-bon-pari-support-unknown",
+    "name": "Bon Pari – Zastávka Mileč jako předkapela",
+    "name_normalized": "bonparizastavkamilecpredkapela",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": null,
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Nedatované společné vystoupení příbramských Bon Pari a plzeňské Zastávky Mileč, která hrála jako předkapela. Pamětnická vzpomínka Honzy Suka popisuje zaplněný sál v nejmenované jihočeské vesnici; jiný retrospektivní přehled zmiňuje také Mládežnický klub za Prahou. Zdroje neumožňují určit, zda jde o stejný koncert, ani přesnou lokalitu.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bon-pari",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-zastavka-milec-znc-archive"
+        ]
+      },
+      {
+        "band_key": "band-zastavka-milec",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-zastavka-milec-znc-archive",
+          "source-zastavka-milec-postbellum-2026"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.86,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-zastavka-milec-znc-archive",
+        "role": "band_member_retrospective",
+        "supports": [
+          "bands",
+          "event_status",
+          "description"
+        ]
+      },
+      {
+        "key": "source-zastavka-milec-postbellum-2026",
+        "role": "artist_interview",
+        "supports": [
+          "bands",
+          "event_status"
+        ]
+      },
+      {
+        "key": "source-zastavka-milec-punkcz-history",
+        "role": "regional_scene_history",
+        "supports": [
+          "bands",
+          "description"
+        ]
+      }
+    ],
+    "verification_level": "retrospective_band_member_account",
+    "checked_at": "2026-12-01",
+    "notes": "Zdroje potvrzují spoluúčinkování, ale neumožňují bezpečně rozlišit dvě předskakování na dva samostatné eventy. Záznam reprezentuje jeden identifikovatelný koncertní uzel; další vystoupení zůstává k dohledání."
+  },
+  {
+    "type": "event",
+    "key": "event-zastavka-milec-punk-wedding-slunecna-1984-09",
+    "name": "Punková svatba ve Slunečné – derniéra Zastávky Mileč",
+    "name_normalized": "punkovasvatbaveslunecne",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Slunečná u České Lípy",
+    "venue_key": null,
+    "venue": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Derniérové vystoupení Zastávky Mileč na punkové svatbě ve Slunečné u České Lípy v září 1984. Přesný den, konkrétní objekt a další účinkující nejsou doloženi.",
+    "official_url": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-zastavka-milec",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "participation_status": "confirmed",
+        "sources": [
+          "source-zastavka-milec-ct-bigbit"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.94,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-zastavka-milec-ct-bigbit",
+        "role": "band_history",
+        "supports": [
+          "name",
+          "city",
+          "bands",
+          "event_status",
+          "description"
+        ]
+      }
+    ],
+    "verification_level": "historical_band_profile",
+    "checked_at": "2026-12-01",
+    "notes": "ČT uvádí pouze měsíc a rok a obec Slunečná u České Lípy. Datum ani konkrétní svatební sál se nedoplňují odhadem."
+  }
+]
