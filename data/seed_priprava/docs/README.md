@@ -233,7 +233,7 @@ Nový katalog se začal znovu plnit 1. 12. 2026. Aktuálně obsahuje:
 - 15 záznamů zdrojů v `source_hn.json`;
 - centrální `index.json` a `status.json`.
 
-Aktuální počty po první obnovené dávce HNF jsou 6 kapel, 2 akce, 1 místo, 0 turné a 27 zdrojů. HNF má 18 položek diskografie přímo ve svém profilu. Zapsán je první oficiální koncert HNF ve Zborné (2. 11. 1985) a návratový koncert na PUNK PICNIC 15 (6. 8. 2022). U druhé akce jsou čtyři účasti potvrzeny post-event reportem a dvě zůstávají pouze announced podle archivu místa.
+Aktuální počty po první obnovené dávce HNF jsou 6 kapel, 2 akce, 1 místo, 0 turné a 29 zdrojů. HNF má 20 položek diskografie přímo ve svém profilu. Zapsán je první oficiální koncert HNF ve Zborné (2. 11. 1985) a návratový koncert na PUNK PICNIC 15 (6. 8. 2022). U druhé akce jsou čtyři účasti potvrzeny post-event reportem a dvě zůstávají pouze announced podle archivu místa.
 
 Další práce pokračuje koncertní historií HNF 1985–1988 a ověřováním dalších koncertů po návratu. Pět dalších profilů vzniklo kvůli line-upu PUNK PICNIC 15; jejich samostatný výzkum historie a diskografie je otevřený. Nesmí se obnovit starý model kapelních a ročních JSON kopií.
 

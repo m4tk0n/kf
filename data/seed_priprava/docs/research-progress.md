@@ -1146,10 +1146,10 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 
 - Po vyčištění všech JSON souborů byl výzkum HNF zahájen znovu podle aktuálního datového modelu.
 - Vytvořen `band_hrdinove-nove-fronty_cz.json` se stabilním klíčem `band-hrdinove-nove-fronty`, profilem, původní i comebackovou sestavou a diskografií vloženou přímo do profilu.
-- Diskografie obsahuje 18 ověřených vydání včetně původních demokazet, posmrtných kompilací, reedicí a nahrávek po návratu v letech 2021–2025.
-- Vytvořen `source_hn.json` s 15 zdroji, aktualizovány `index.json` a `status.json`. Kontrola potvrdila všechny vazby profilu na zdroje a všechny mapy zdrojů v indexu.
+- Diskografie obsahuje 20 ověřených vydání včetně původních demokazet, posmrtných kompilací, reedicí a nahrávek po návratu v letech 2021–2025.
+- Vytvořen `source_hn.json` s 29 zdroji, aktualizovány `index.json` a `status.json`. Kontrola potvrdila všechny vazby profilu na zdroje a všechny mapy zdrojů v indexu.
 - Zapsány dva eventy: první oficiální koncert HNF na přehlídce punkových skupin ve Zborné 2. 11. 1985 a návratový koncert PUNK PICNIC 15 ve Vyšních Lhotách 6. 8. 2022.
 - U PUNK PICNIC 15 je archivem místa doložen kompletní šestikapelový program; post-event report potvrzuje Šanov 1, Hasiaci prístroj, HNF a Davovou Psychózu. Nekultura a Aqva Silentia zůstávají announced.
 - Založeno místo Kulturní areál Kamenité včetně adresy a GPS. Vedle HNF vzniklo pět minimálních profilů kapel z line-upu; jejich historie a diskografie čekají na samostatné zpracování.
-- Aktuální katalog: 6 kapel, 2 akce, 1 místo, 0 turné, 27 zdrojů. Kontrola ověřila jedinečnost všech ID, všechny mapy indexu a všechny zdrojové vazby.
+- Aktuální katalog: 6 kapel, 2 akce, 1 místo, 0 turné, 29 zdrojů. Kontrola ověřila jedinečnost všech ID, všechny mapy indexu a všechny zdrojové vazby.
 - Další krok: pokračovat koncertní historií HNF 1985–1988, poté dalšími koncerty po návratu a rekurzí přes kompletní line-upy do hloubky 10 hran. Žádný produkční import.
