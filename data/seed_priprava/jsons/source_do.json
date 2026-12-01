@@ -5433,5 +5433,104 @@
         "evidence": "Stránka na oficiálním webu Houby uvádí Jet8 jako spoluúčinkující."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-biograffs-dec-2026-official",
+    "url": "https://www.houba.info/koncerty/",
+    "url_hash": null,
+    "domain": "houba.info",
+    "title": "Houba – oficiální koncertní archiv",
+    "source_type": "official_band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oficiální koncertní archiv Houby uvádí 5. 12. 2026 koncert v Děčíně v klubu Biograffs.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv uvádí termín 05/12/2026."
+      },
+      {
+        "entity_key": "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí Děčín – Biograffs."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Oficiální archiv uvádí koncert Houby 5. 12. 2026."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-biograffs-decin-bandzone-2026",
+    "url": "https://bandzone.cz/koncert/563905-2026-12-05-hotpants-biograffs",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "S čerty nejsou žerty – Biograffs, 5. 12. 2026",
+    "source_type": "event_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Bandzone uvádí sobotu 5. 12. 2026, klub Biograffs, Teplická 348/44, Děčín, a úplný hlavní line-up HOT PANTS, DCRadio a Houba.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Bandzone uvádí sobotu 5. prosince 2026."
+      },
+      {
+        "entity_key": "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Stránka vypisuje HOT PANTS, DCRadio a Houba."
+      },
+      {
+        "entity_key": "venue-biograffs-decin",
+        "entity_type": "venue",
+        "field_name": "address",
+        "evidence": "Bandzone uvádí Biograffs na Teplické 348/44, Děčín."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-houba-biograffs-dec-2026-vikendo",
+    "url": "https://vikendo.cz/events/5-12-koncert-v-bio-aneb-s-certy-nejsou-zerty",
+    "url_hash": null,
+    "domain": "vikendo.cz",
+    "title": "5.12. Koncert v Bio aneb s čerty nejsou žerty",
+    "source_type": "event_announcement",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Oznámení popisuje večer v Biograffu se dvěma scénami, hlavní punkovou scénou a akustickou místností. Na hlavní scéně jsou uvedeny Houba, HOT PANTS a DCRadio. Vstup na místě od 18:00.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Oznámení vypisuje Houba, HOT PANTS a DCRadio na hlavní scéně."
+      },
+      {
+        "entity_key": "event-houba-hot-pants-dcradio-decin-biograffs-2026-12-05",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Oznámení uvádí vstup na místě od 18:00, nikoli přesný začátek vystoupení."
+      }
+    ]
   }
 ]
