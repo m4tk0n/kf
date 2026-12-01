@@ -1,7 +1,7 @@
 # Artist Network – pracovní checkpoint
 
-Aktualizováno: 2026-11-30  
-Větev: **The Fialky 2026 → úplný archiv koncertů → line-upy, místa a rekurze**  
+Aktualizováno: 2026-12-01  
+Větev: **Vision Days 2026 → archiv koncertů → line-upy, místa a rekurze**  
 Repozitář: `m4tk0n/kf`, větev `main`
 
 ## Aktuální stav seedu
@@ -175,3 +175,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Jako venue zapsána konkrétní Pergola U dvou přátel v areálu ATC Hnačov, odděleně od celého kempu.
 - Přidán prioritní profil Znouzectnost a otevřena úloha další koncertní historie.
 - Produkční import neproveden.
+
+
+## Pokračování – Vision Days 2026 (1. 12. 2026)
+
+- Přidán Világoš fest vol. 3 (15.–16. 8. 2026) v Zámeckém parku Bystřice nad Úhlavou; kompletní seznam sedmi kapel a jízdní řád jsou uloženy v `event_2026_vl.json`.
+- Nově propojeny kapely Žádnej Stres, Fiasko a Bez Šance; jejich koncertní historie je zařazena do otevřených úloh.
+- Zámecký park má ověřenou adresu a GPS z oficiálního webu zámku; přesné pódium v parku není doloženo.
+- Skutečné odehrání není nezávisle potvrzeno; účasti zůstávají announced a stav eventu unknown.
+- Další krok: pokračovat zbývajícími akcemi archivu Vision Days a novými prioritními kapelami. Produkční import zakázán.
