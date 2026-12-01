@@ -33,5 +33,81 @@
         "evidence": "Článek popisuje Michala Kubíčka alias Ole Ost-block jako vedoucí postavu skupiny."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-krucipusk-official-history",
+    "url": "https://krucipusk.cz/bio/",
+    "url_hash": null,
+    "domain": "krucipusk.cz",
+    "title": "Krucipüsk – oficiální historie",
+    "source_type": "official_band_history",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Oficiální historie uvádí vznik Krucipüsku v Liberci v letech 1990/91 vstupem Tomáše Hájíčka do thrashmetalové skupiny Veteš; původní sestavu tvořili Pavel Zadražil, Petr Slavík a Jan Zrůst.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Oficiální historie datuje vznik do let 1990/91."
+      },
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "Oficiální historie uvádí vznik v Liberci."
+      },
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Oficiální historie uvádí přechod Tomáše Hájíčka do Veteše a první sestavu Krucipüsku."
+      },
+      {
+        "entity_key": "band-vetes-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Oficiální historie jmenuje Veteš jako původní thrashmetalovou skupinu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-krucipusk-czechmusic",
+    "url": "https://www.czechmusic.net/band.php?id=120-Krucipusk&lang=CZ",
+    "url_hash": null,
+    "domain": "czechmusic.net",
+    "title": "Krucipüsk – CzechMusic Database",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "CzechMusic uvádí vznik Krucipüsku v Liberci na přelomu 1990/1991, přechod Tomáše Hájíčka z Huberta Macháně do Veteše a původní sestavu včetně Pavla Zadražila.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "CzechMusic uvádí aktivitu od roku 1991."
+      },
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "city",
+        "evidence": "CzechMusic označuje Krucipüsk za libereckou kapelu."
+      },
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "CzechMusic popisuje přechod Tomáše Hájíčka z Huberta Macháně do Veteše a sestavu."
+      }
+    ]
   }
 ]
