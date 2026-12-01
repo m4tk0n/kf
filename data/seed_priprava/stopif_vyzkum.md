@@ -396,3 +396,23 @@ U všech svazků jsou uvedeny známé sestavy v popisu. Do vazeb event–band js
 - vol. 14: Tim Steinfort sólo není kapela; čtvrtý účinkující je TBA
 
 U vol. 12 a 13 jsou ceny předprodeje uvedeny pouze v popisu, nikoli v poli price, které v seed označuje cenu na místě. Vol. 7 zůstává otevřeným bodem k dalšímu výzkumu.
+
+
+## RozpoR – pět koncertů v roce 2026
+
+Existující profil RozpoR (band ID 00001) byl ověřen a znovu použit, nový duplicitní profil nebyl vytvořen. Kapela pochází z Bratislavy, vznikla v květnu 1999 a hraje oi!, hardcore a punk.
+
+Doplněné koncerty:
+- 13. 2. 2026 – Rozpor & Adacta – Brno 2026, Kabinet múz, Brno, event ID 00040. Line-up: Wargame, Mental Tension, Adacta, RozpoR; RozpoR podle programu ve 23:15.
+- 14. 3. 2026 – Zputnik & Rozpor – Praha 2026, Kamina boat, Praha, event ID 00041. Zputnik a RozpoR; RozpoR ve 22:15.
+- 1. 5. 2026 – Rozpor – Plzeň 2026, Divadlo pod Lampou, Plzeň, event ID 00042. Začátek 20:00.
+- 2. 5. 2026 – DIY FEST 2026, CESTA – Ctiborův mlýn, Tábor, event ID 00043. RozpoR na Stodola stage 20:45–21:45.
+- 10. 7. 2026 – Pohoda 2026, Letisko Trenčín, již existující event ID 00004. Doplněna vazba na RozpoR; oficiální program uvádí 2:30 na EUrópa Stage.
+
+Nově založená místa:
+- Kabinet múz, Brno – venue ID 00008.
+- Kamina boat, Praha – venue ID 00009.
+- Divadlo pod Lampou, Plzeň – venue ID 00010.
+- CESTA – Ctiborův mlýn, Tábor – venue ID 00011.
+
+Do vazeb event–band jsou přidány pouze existující profily RozpoR a Zputnik. Ostatní kapely uvedené v sestavách zůstávají v popisu, dokud nebudou samostatně ověřeny a doplněny do seed.
