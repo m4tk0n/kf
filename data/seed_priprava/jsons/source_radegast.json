@@ -448,5 +448,47 @@
       }
     ],
     "notes": "Zdroj neuvádí rok ani přesné datum akce. Identita konkrétní restaurace Družba v Ostravě zůstává nevyřešena."
+  },
+  {
+    "type": "source",
+    "key": "source-radegast-ct-rytmicka-mladez",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/203-havirovsko-valmezska-rytmicka-mladez/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Havířovsko-valmezská Rytmická mládež – Česká televize, Bigbít",
+    "source_type": "historical_scene_article",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Článek popisuje havířovsko-valmezskou punk-hardcoreovou síť kolem Jiřího Prokše a vydavatelství Rytmická mládež. Uvádí Radegast, Brachyblast, Katafalk, Masomlejn, Třírychlostní Pepíček, IQ:60, Středně rychlé šípy, Klec, Piráti klidných vod, Kmochovu paralýzu a valmezské kapely. Potvrzuje existenci M-klubu ve Valašském Meziříčí.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT řadí Radegast do havířovské punk-hardcoreové scény propojené Jiřím Prokšem a Rytmickou mládeží."
+      },
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT jmenuje Masomlejn mezi havířovskými kapelami."
+      },
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT uvádí IQ:60 mezi punkovými skupinami havířovské scény."
+      },
+      {
+        "entity_key": "venue-m-klub-valasske-mezirici",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "ČT výslovně identifikuje M-klub ve Valašském Meziříčí jako hudební klub s pravidelným týdenním programem."
+      }
+    ],
+    "notes": "Článek je přehledovým zdrojem k síti kapel a scéně, nikoli dokladem konkrétního koncertu Radegastu v M-klubu."
   }
 ]
