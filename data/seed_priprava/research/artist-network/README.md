@@ -10,7 +10,7 @@ Repozitář: `m4tk0n/kf`, větev `main`
 - Poslední uložená jednotka: skutečně poslední koncert HNF v klubu Žalák, Ostrava, 11. 12. 1988. Rock Bilance ’88 v Lucerně (4. 12.) byla předchozím koncertem, na kterém HNF oznámili konec. Rockfest ’88 a Punk Picnic 15 zůstávají propojené.
 - PUNKGEN report potvrzuje živé vystoupení HNF a další sety; Darkzin archiv místa uvádí kompletní šestici účinkujících. Nekultúra a AQVA SILENTIA zůstávají announced do nezávislého potvrzení.
 - Založen profil HNF s původem Jihlava, punkovým žánrem, obdobím 1985–1988 a původní sestavou. Doplněna historická scéna Rockfestu ’88 se sedmi kapelami a samostatným záznamem Malého sálu Paláce kultury. Všechny nové entity zůstávají pending.
-- Další kroky: ověřit přesné datum Rock Bilance 88 (fanzinové záhlaví 3.12. vs archivy 4.12.), dohledat Zbornou 1985, potvrdit účasti ostatních kapel Rockfestu, ověřit Masomlejn a Buřinky II a pokračovat přes členy do XIII. století.
+- Další kroky: ověřit přesné datum Rock Bilance 88 (fanzinové záhlaví 3.12. vs archivy 4.12.), dohledat Zbornou 1985, potvrdit účasti ostatních kapel Rockfestu, ověřit Masomlejn a Buřinky II a projít koncertní archiv XIII. století 2026.
 - Žádný produkční import.
 
 
@@ -312,3 +312,6 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Poslední koncert HNF v Žaláku přidal 2 minimální profily účinkujících, 1 event, 1 historické venue a 3 zdroje. Založeno na reportu Magazínu Patriot a rozhovoru s Petrem Štěpánem.
 - Po dávce Rock Bilance: 261 kapel, 131 akcí, 115 míst, 319 zdrojů podle `index.json`.
 - Po doplnění skutečně posledního koncertu HNF: 263 kapel, 132 akcí, 116 míst, 322 zdrojů.
+
+- Návaznost HNF → XIII. století: doplněn existující profil následnické kapely, společné členství Petra a Pavla Štěpánových a pět zdrojů. Rok vzniku zůstává null kvůli rozporům 1989/1990/1991. Již existující Valník No. 27 zůstává bez duplicity.
+- Aktuální počty po rozšíření profilu XIII. století: 263 kapel, 132 akcí, 116 míst, 327 zdrojů.
