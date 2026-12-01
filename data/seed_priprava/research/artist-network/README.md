@@ -1219,3 +1219,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Spolu s dříve dokončenými ID **00100–00141** je nyní úplně prověřeno **67 z 141 profilů**.
 - Zbývá prověřit **74 profilů: ID 00026–00099**.
 - Další pokračování od **ID 00026**. Všechny zápisy jsou v `data/seed_priprava/jsons/band/`; produkční import neproběhl.
+
+
+### Průběžný audit všech profilů – aktualizace 1. 12. 2026
+
+- Dokončeny a po zápisu ověřeny profily ID **00026–00060**. Rozšířeny diskografie, biografie, sestavy a veřejné kontakty podle ověřitelných zdrojů.
+- V indexu byla nalezena chybějící fyzická položka `band/band_prazsky_vyber_00058.json`; profil Pražského výběru byl vytvořen z doložených historických zdrojů a následně znovu načten.
+- Celkem je nyní dokončeno **102 z 141 profilů**: ID 00001–00060 a 00100–00141.
+- Zbývá prověřit **39 profilů: ID 00061–00099**.
+- Další pokračování od **ID 00061**. Změny jsou pouze v seed přípravě, produkční import neproběhl.
