@@ -29,7 +29,8 @@
     "discography": [],
     "event_ids": [
       "event-houba-exnito-stepson-dozivoti-drachkov-2004-11-12",
-      "event-houba-exnito-budejovice-velbloud-2006-01-21"
+      "event-houba-exnito-budejovice-velbloud-2006-01-21",
+      "event-houba-exnito-brajgl-chomutov-kotelna-2007-11-17"
     ],
     "sources": [
       {
@@ -39,6 +40,13 @@
           "name",
           "event_ids",
           "description"
+        ]
+      },
+      {
+        "source_key": "source-houba-review-chomutov-kotelna-2007",
+        "role": "contemporary_band_review",
+        "supports": [
+          "event_ids"
         ]
       }
     ],
