@@ -677,5 +677,278 @@
     ],
     "verification_level": "event_listing_and_venue_profile",
     "notes": "Souřadnice jsou městský bod Plovárny, nikoli přesná poloha koncertního pódia."
+  },
+  {
+    "type": "venue",
+    "key": "venue-nova-cvernovka-bratislava",
+    "name": "Nová Cvernovka",
+    "name_normalized": "novacvernovka",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Bratislava",
+    "address": "Račianska 78, 831 02 Bratislava",
+    "postal_code": "831 02",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://novacvernovka.eu/",
+    "website_domain": "novacvernovka.eu",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kreativní a kulturní centrum v areálu bývalé chemické školy; pořádá koncerty a festivaly.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-stupavar-2026-nova-cvernovka",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-nova-cvernovka-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-collosseum-club-kosice",
+    "name": "Collosseum Club",
+    "name_normalized": "collosseumclubkosice",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Košice",
+    "address": "Vrátna 639/70, 040 01 Košice",
+    "postal_code": "040 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://collosseum.sk/",
+    "website_domain": "collosseum.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Hudební a koncertní klub na Dominikánském náměstí v Košicích.",
+    "operator": null,
+    "venue_type": "club",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-mdc-2026-collosseum",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-benefit-vlka-2026-corobime",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-collosseum-visitkosice",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-kc-klastor-roznava",
+    "name": "KC Kláštor",
+    "name_normalized": "kcklastor",
+    "country": "SK",
+    "country_code": "SK",
+    "city": "Rožňava",
+    "address": "Betliarska 74/2, 048 01 Rožňava",
+    "postal_code": "048 01",
+    "latitude": null,
+    "longitude": null,
+    "website": "https://kcklastor.sk/",
+    "website_domain": "kcklastor.sk",
+    "website_verification_status": "verified",
+    "website_verified_at": "2026-12-01",
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Kulturní centrum a komunitní prostor v Rožňavě.",
+    "operator": null,
+    "venue_type": "cultural_center",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-vbps-2026-klastor",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-klastor-contact",
+        "role": "official_venue_profile",
+        "supports": [
+          "address",
+          "website"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": null
+  },
+  {
+    "type": "venue",
+    "key": "venue-prirodni-areal-dubnany",
+    "name": "Přírodní areál Dubňany",
+    "name_normalized": "prirodniarealdubnany",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Dubňany",
+    "address": "Hodonínská 1680, 696 03 Dubňany",
+    "postal_code": "696 03",
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Venkovní areál pro kulturní a festivalové akce v Dubňanech.",
+    "operator": null,
+    "venue_type": "outdoor_event_area",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-metla-fest-2026-smsticket",
+        "role": "event_venue_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-metla-fest-2026-kdykde",
+        "role": "event_listing",
+        "supports": [
+          "address",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Festivaly.eu uvádí alternativní adresu Sportovní 1766; místní kalendáře Kdykde a RegionHodonínsko používají Hodonínskou 1680."
+  },
+  {
+    "type": "venue",
+    "key": "venue-soyahaus-lesonice",
+    "name": "SoyaHaus",
+    "name_normalized": "soyahaus",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Lesonice u Moravského Krumlova",
+    "address": null,
+    "postal_code": null,
+    "latitude": null,
+    "longitude": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "instagram_url": null,
+    "description": "Prostor pro pořádání koncertů a menších kulturních akcí v Lesonicích u Moravského Krumlova.",
+    "operator": null,
+    "venue_type": "cultural_venue",
+    "capacity": null,
+    "opened_year": null,
+    "closed_year": null,
+    "confidence": 0.94,
+    "matched_venue_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-soya-fest-2026-darkzin",
+        "role": "event_listing",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      },
+      {
+        "key": "source-soyahaus-darkzin",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "city"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_venue_profile",
+    "notes": "Přesná adresa a GPS nebyly nalezeny."
   }
 ]
