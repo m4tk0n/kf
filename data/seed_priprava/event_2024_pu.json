@@ -42,7 +42,7 @@
         "sort_order": 2,
         "day": "2024-09-28",
         "time_play": null,
-        "participation_status": "performed",
+        "participation_status": "announced",
         "sources": [
           "source-soukromey-punkmetal-2024"
         ]
@@ -53,7 +53,7 @@
         "sort_order": 3,
         "day": "2024-09-28",
         "time_play": null,
-        "participation_status": "performed",
+        "participation_status": "announced",
         "sources": [
           "source-soukromey-punkmetal-2024"
         ]
@@ -86,6 +86,15 @@
           "venue",
           "bands",
           "event_status"
+        ]
+      },
+      {
+        "key": "source-soukromey-bandzone-2024-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "event_status",
+          "band_participation"
         ]
       }
     ],
@@ -125,7 +134,7 @@
         "sort_order": 1,
         "day": "2024-11-02",
         "time_play": null,
-        "participation_status": "performed",
+        "participation_status": "announced",
         "sources": [
           "source-soukromey-punkudatla-2024"
         ]
@@ -170,6 +179,15 @@
           "bands",
           "event_status"
         ]
+      },
+      {
+        "key": "source-soukromey-bandzone-2024-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "event_status",
+          "band_participation"
+        ]
       }
     ],
     "verification_level": "detail-event-page",
@@ -181,7 +199,7 @@
     "key": "event-punk-no-iii-2024-12-14-chomutov",
     "name": "Punk No III.",
     "name_normalized": "punknoiii",
-    "event_type": "festival",
+    "event_type": "concert",
     "date_from": "2024-12-14",
     "date_to": "2024-12-15",
     "time_start": null,
@@ -241,7 +259,7 @@
         "sort_order": 4,
         "day": "2024-12-14",
         "time_play": null,
-        "participation_status": "announced",
+        "participation_status": "performed",
         "sources": [
           "source-soukromey-punkno3-2024"
         ]
@@ -284,6 +302,15 @@
           "venue",
           "bands",
           "event_status"
+        ]
+      },
+      {
+        "key": "source-soukromey-bandzone-2024-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "event_status",
+          "band_participation"
         ]
       }
     ],
