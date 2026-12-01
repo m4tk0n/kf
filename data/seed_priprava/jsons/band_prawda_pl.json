@@ -12,7 +12,7 @@
     "genre": null,
     "genre_id": null,
     "classification": "unclassified",
-    "description": "Polská punkrocková kapela z Wrocławi, založená v roce 1994. Vystoupila na Fest Pod Parou 2020; v programu ročníku 2022 je rovněž uvedena.",
+    "description": "Polská punkrocková kapela z Wrocławi, založená v roce 1994.",
     "website_url": null,
     "facebook_url": null,
     "bandzone_url": null,
@@ -28,7 +28,12 @@
     "members": [],
     "discography": [],
     "event_ids": [
-      "event-hubert-machane-antifest-svojsice-2002-08-02"
+      "event-hubert-machane-antifest-svojsice-2002-08-02",
+      "event-prawda-kamenna-u-jihlavy-1999-06-19",
+      "event-prawda-houba-trebic-kd-borovina-2002-09-27",
+      "event-prawda-fest-pod-parou-moravska-trebova-2007-08-17",
+      "event-prawda-rock-na-valniku-slany-2007-08-30",
+      "event-prawda-barrak-music-hrad-ostrava-2021-07-03"
     ],
     "sources": [
       {
@@ -38,11 +43,60 @@
           "name",
           "event_ids"
         ]
+      },
+      {
+        "source_key": "source-prawda-kamenna-1999",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-trebic-2002",
+        "role": "band_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-podparou-2007",
+        "role": "historical_festival_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-podparou-2007-ctk",
+        "role": "contemporary_press_coverage",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-rock-valnik-2007",
+        "role": "contemporary_festival_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-barrak-2021",
+        "role": "official_festival_program",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-prawda-barrak-2021-press",
+        "role": "contemporary_press_coverage",
+        "supports": [
+          "event_ids"
+        ]
       }
     ],
     "confidence": null,
     "status": "pending",
     "matched_band_id": null,
-    "notes": "Identita odpovídá polské kapele Prawda (Wrocław), nikoli neurčené kapele stejného jména. Fest Pod Parou 2020: vystoupení 15. 8. 2020; lineup 2022 uvádí PRAWDA. Zdroje: https://bandzone.cz/koncert/507297-vyskov-letiste-vyskov-fest-pod-parou-2020 ; https://www.youtube.com/watch?v=Lrn5Od9PvzQ ; https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2021-vol-19-/"
+    "notes": "Identita odpovídá polské kapele Prawda z Wrocławi. Doložená vystoupení v ČR: Kamenná u Jihlavy (1999), Třebíč – KD Borovina (2002), Antifest Svojšice (2002), Fest Pod Parou (2007), Rock na Valníku (2007) a Barrák Music Hrad Ostrava (2021). Údaj o vystoupení na Pod Parou 2020/2022 byl odstraněn, protože nebyl ověřen."
   }
 ]
