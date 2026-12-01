@@ -1,0 +1,284 @@
+[
+  {
+    "type": "source",
+    "key": "source-iq60-ct-profile",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2684-iq-60/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "IQ:60 – Česká televize, Bigbít",
+    "source_type": "historical_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil popisuje obě původní etapy IQ:60, sestavy, koncerty 1982–1988 a dochované nahrávky.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT uvádí kapelu IQ:60 a její původ v Havířově."
+      },
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "ČT uvádí koncertní stopy v Žilině, Praze, Ostravě-Radvanicích, Hnojníku a Třanovicích."
+      },
+      {
+        "entity_key": "event-iq60-letorocky-zilina-1982-12",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "ČT uvádí premiéru sestavy IQ:60 na Létorockách s Krachem a Třírychlostním Pepíčkem."
+      },
+      {
+        "entity_key": "event-iq60-ostrava-radvanice-1983",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "ČT řadí Ostravu-Radvanice mezi koncertní místa IQ:60 v roce 1983."
+      },
+      {
+        "entity_key": "event-iq60-hnojnik-1983",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "ČT uvádí vystoupení IQ:60 na undergroundové akci v Hnojníku v roce 1983."
+      },
+      {
+        "entity_key": "event-iq60-tranovice-showcase-unknown-year",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "ČT uvádí Třanovice v koncertní sezóně 1983."
+      },
+      {
+        "entity_key": "band-krach-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT spojuje Pavla Eskima Kanioka s pozdější kapelou Krach."
+      },
+      {
+        "entity_key": "band-triry-chlostni-pepicek-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT uvádí Třírychlostní Pepíček v programu Létorocků."
+      }
+    ],
+    "notes": "Základní historický zdroj. ČT uvádí některé koncerty jen městem a rokem; přesné datum ani venue nebyly doplněny odhadem."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-ostravan-interview",
+    "url": "https://www.ostravan.cz/68258/z-nekterych-akci-jsme-museli-utect-zadnim-vchodem-aby-nas-policajti-neposbirali-vzpomina-semis-z-punkove-skupiny-iq60/",
+    "url_hash": null,
+    "domain": "ostravan.cz",
+    "title": "Rozhovor se Semišem o IQ:60 – Ostravan",
+    "source_type": "oral_history_interview",
+    "published_at": "2020-11-02",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Jaroslav Sonnek vzpomíná na únorovou Valnou hromadu v Praze, spontánní vstup IQ:60 na pódium a rozpad v roce 1984.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "formed",
+        "evidence": "Semiš uvádí vznik kapely v období 1981/1982."
+      },
+      {
+        "entity_key": "event-iq60-valna-hromada-praha-1983-02",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Semiš popisuje, že IQ:60 na pražské Valné hromadě zahráli několik skladeb."
+      }
+    ],
+    "notes": "Přímá vzpomínka člena kapely. Přesný den a konkrétní pražský prostor nejsou uvedeny."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-bandzone-profile",
+    "url": "https://bandzone.cz/iq60?at=info",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "IQ:60 – profil kapely a diskografie na Bandzone",
+    "source_type": "band_profile_and_discography",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Profil uvádí Havířov, punk'n'roll, comeback v roce 2015, personální změny a vydání Pivo není voda a další nahrávky.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Profil identifikuje IQ:60 a její původ v Havířově."
+      },
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "genre",
+        "evidence": "Kapela je na profilu zařazena jako punk."
+      },
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "discography",
+        "evidence": "Profil uvádí vydání Pivo není voda a Strach."
+      }
+    ],
+    "notes": "Profil je průběžně aktualizovaný; u historických údajů je porovnán s ČT a rozhovory."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-czechblade-interview",
+    "url": "https://www.czechblade.cz/clanek/6206/iq-60-rock-n-roll-na-mliku-neudelas/",
+    "url_hash": null,
+    "domain": "czechblade.cz",
+    "title": "IQ:60 – Rock n roll na mlíku neuděláš, Czech Blade",
+    "source_type": "oral_history_interview",
+    "published_at": "2022-04-28",
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Rozhovor se Semišem potvrzuje vztahy IQ:60 a Radegastu, návrat v roce 1987 a rozdíly v datování některých nahrávek.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Semiš popisuje návrat IQ:60 v roce 1987 a důvody ukončení činnosti."
+      },
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Semiš popisuje spolupráci s Milanem Jonštou při vzniku Radegastu."
+      },
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "discography",
+        "evidence": "Rozhovor potvrzuje vydání Pivo není voda v roce 2022 a připravované album."
+      }
+    ],
+    "notes": "Přímé svědectví Jaroslava Sonnka. Bandzone uvádí Punk'n'roll jako rok 2000, ČT jako CD 2001; rozpor je ponechán v poznámce profilu."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-ct-rytmicka-mladez",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/clanky/203-havirovsko-valmezska-rytmicka-mladez/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Havířovsko-valmezská Rytmická mládež – ČT Bigbít",
+    "source_type": "historical_scene_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "ČT popisuje havířovskou síť kapel kolem Rytmické mládeže, včetně Radegastu, Brachyblastu, Třírychlostního Pepíčka, IQ:60 a hospody Tiskárna.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "band-iq-60-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "ČT zasazuje IQ:60 do havířovské punkové komunity."
+      },
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT uvádí Radegast mezi havířovskými hardcoreovými kapelami."
+      },
+      {
+        "entity_key": "band-brachyblast-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT uvádí Brachyblast mezi havířovskými hardcoreovými kapelami."
+      },
+      {
+        "entity_key": "band-triry-chlostni-pepicek-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "ČT identifikuje Třírychlostní Pepíček jako projekt Jiřího Prokše."
+      }
+    ],
+    "notes": "Zdroj mapuje místní scénu a personální/projektové vazby; sám o sobě nedokládá koncertní účast na konkrétní akci."
+  },
+  {
+    "type": "source",
+    "key": "source-iq60-voknoviny-tranovice",
+    "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_04_ocr.pdf#page=3",
+    "url_hash": null,
+    "domain": "scriptum.cz",
+    "title": "Voknoviny – reportáž z hudební přehlídky v Třanovicích",
+    "source_type": "contemporary_report",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Dobová reportáž popisuje začátek října v Třanovicích a pořadí sedmi kapel včetně IQ:60; přesný rok přehlídky není doložen.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-iq60-tranovice-showcase-unknown-year",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Reportáž popisuje pořadí PbK I, Adolf Morgenstern, Radegast, PBK & Blues, IQ 60, Brachyblast a Druhá směna kovošrotu."
+      },
+      {
+        "entity_key": "event-iq60-tranovice-showcase-unknown-year",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Reportáž uvádí začátek října, ale neuvádí rok ani přesný den."
+      },
+      {
+        "entity_key": "venue-kulturni-dum-tranovice",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Reportáž výslovně uvádí, že přehlídka se konala v místním kulturním domě."
+      },
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Reportáž uvádí Radegast jako třetí kapelu."
+      },
+      {
+        "entity_key": "band-pbk-blues-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Reportáž uvádí bluesovou kapelu PBK & Blues z Havířova."
+      },
+      {
+        "entity_key": "band-brachyblast-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Reportáž uvádí Brachyblast po vystoupení IQ:60."
+      },
+      {
+        "entity_key": "band-pbk-i-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Reportáž uvádí experimentální kapelu PbK I jako první účinkující."
+      },
+      {
+        "entity_key": "band-adolf-morgenstern-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Reportáž uvádí kapelu Adolf Morgenstern z Dolních Kounic."
+      },
+      {
+        "entity_key": "band-druha-smena-kovosrotu-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Reportáž uvádí závěrečnou kapelu Druhá směna kovošrotu."
+      }
+    ],
+    "notes": "Rok vydání/reportáže a přesné datum akce nejsou z OCR bezpečně určitelné. ČT uvádí Třanovice také v koncertní sezóně IQ:60 roku 1983; nelze potvrdit, zda jde o tutéž přehlídku."
+  }
+]
