@@ -2519,8 +2519,10 @@
         "role": "event_listing",
         "supports": [
           "date_from",
+          "time_start",
           "bands",
-          "bands.time_play"
+          "bands.time_play",
+          "venue"
         ]
       }
     ],
