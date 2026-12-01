@@ -80,5 +80,167 @@
     "verification_level": "artist_archive_listing_only",
     "checked_at": "2026-12-01",
     "notes": "Detail akce nebyl nalezen. Drtimosaz je doložena svým archivem odehraných koncertů; řádek uvádí Od nás zázrak nečekej. Line-up může být neúplný."
+  },
+  {
+    "type": "event",
+    "key": "event-krasny-volant-fest-2026-11-14-pardubice",
+    "name": "Krásný Volant fest 2026",
+    "name_normalized": "krasnyvolantfest2026",
+    "event_type": "festival",
+    "date_from": "2026-11-14",
+    "date_to": "2026-11-14",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "city": "Pardubice",
+    "venue_key": "venue-abc-klub-pardubice",
+    "venue": "ABC Klub",
+    "address": "Štolbova 2665, 530 02 Pardubice",
+    "description": "Tradiční festival pořádaný skupinou Volant. Zveřejněný line-up obsahuje osm účinkujících; jednotlivé časy setů nejsou doloženy.",
+    "official_url": "https://www.volant.cz/konc_main.php?year=2026",
+    "organizer": "Volant",
+    "ticket_url": "https://www.smsticket.cz/vstupenky/73350-krasny-volant-fest-2026-abc-klub-pardubice-totalni-nasazeni-punk-floid",
+    "bands": [
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-stara-puska",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-ymo-mihai",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-vpr",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-krasny-volant-fest-2026-smsticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-krasny-volant-fest-2026-volant-archive",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-krasny-volant-fest-2026-abc-klub",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_ticketing_listing_and_official_venue_profile",
+    "notes": "Osm účinkujících je uvedeno na SMS Ticket; oficiální archiv Volantu potvrzuje akci a část sestavy. Set times ani post-event report nejsou doloženy.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "530 02",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
   }
 ]
