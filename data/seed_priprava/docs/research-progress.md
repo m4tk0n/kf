@@ -996,3 +996,11 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Rozhovor Petra Štěpána pro iDNES nezávisle potvrzuje koncert HNF v Dněpropetrovsku v roce 1988 a upřesňuje, že se konal v obrovské zaplněné sportovní hale. Do eventu `event-hnf-bdzola-88-dnepropetrovsk-unknown` doplněn obecný textový údaj `Sportovní hala (název nezjištěn)`; venue_key a adresa zůstávají null, protože konkrétní objekt nebyl identifikován.
 - Aktuální počty: **275 kapel, 143 akcí, 120 míst, 353 zdrojů**. Produkční import zakázán.
 - Zdroj: https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv .
+
+
+### Doplnění – Zborná, „Vzpomínání na Sida Viciouse“ (2026-12-01)
+
+- Historický článek Punk.cz uvádí účast HNF na akci „Vzpomínání na Sida Viciouse“ dne 1. února ve Zborné u Jihlavy. Rok není uveden. Přidán samostatný event `event-hnf-sid-vicious-memorial-zborna-unknown-year`, oddělený od premiéry HNF 2.11.1985; přesné datum, venue a line-up zůstávají neznámé.
+- Otevřena úloha k dohledání původního článku Vokno, roku, sálu a úplného programu.
+- Po dávce: **275 kapel, 144 akcí, 120 míst, 354 zdrojů** podle `index.json`. Všechny entity pending. Produkční import zakázán.
+- Zdroj: https://www.punk.cz/index.asp?menu=623&record=9696 .
