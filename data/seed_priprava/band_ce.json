@@ -57,5 +57,66 @@
       }
     ],
     "notes": "Použit profil Cerberos big-beat-rock / Plzeň; odlišný profil Cerberos heavy-rock je jiná kapela."
+  },
+  {
+    "type": "band",
+    "key": "band-cerny-kone",
+    "name": "Černý koně",
+    "name_normalized": "cernykone",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": null,
+    "city_id": null,
+    "genres": [
+      "folk punk"
+    ],
+    "genre": "folk punk",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": null,
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.78,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-soukromey-pribram-20let-report",
+        "role": "post_event_report",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      },
+      {
+        "key": "source-soukromey-20let-bandzone-event",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Report Příbram.cz je popisuje jako folk/punkband; město není doloženo."
   }
 ]
