@@ -1,0 +1,157 @@
+[
+  {
+    "type": "event",
+    "key": "event-rock-for-jk-manetin-2026-06-20-manetin",
+    "name": "Rock for JK Manětín 2026 (vol. 17)",
+    "name_normalized": "rockforjkmanetin2026vol17",
+    "event_type": "festival",
+    "date_from": "2026-06-20",
+    "date_to": "2026-06-20",
+    "time_start": "13:00:00",
+    "time_end": "23:55:00",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Manětín",
+    "venue_key": "venue-areal-kd-manetin",
+    "venue": "Areál u Kulturního domu Manětín",
+    "address": null,
+    "postal_code": null,
+    "description": "XVII. ročník jednodenního rockového a punkového festivalu v areálu u kulturního domu v Manětíně. Line-up: Artur, E!E, Status Praesents, Totální nasazení, Vision Days, Alkehol, Protheus a SPS.",
+    "official_url": "https://bandzone.cz/koncert/561545-manetin-kd-manetin-rock-for-jk-manetin-2026",
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": "https://goout.net/",
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-artur-manetin",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-20",
+        "time_play": "13:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-20",
+        "time_play": "14:30:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-status-praesents",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-20",
+        "time_play": "16:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-20",
+        "time_play": "17:30:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-06-20",
+        "time_play": "19:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-alkehol",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-06-20",
+        "time_play": "20:30:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-protheus",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-06-20",
+        "time_play": "22:00:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-06-20",
+        "time_play": "23:30:00",
+        "participation_status": "performed",
+        "sources": [
+          "source-rock-for-jk-manetin-bandzone-event",
+          "source-rock-for-jk-manetin-report-qap"
+        ]
+      }
+    ],
+    "event_status": "held",
+    "confidence": 0.98,
+    "status": "pending",
+    "matched_event_id": null,
+    "sources": [
+      {
+        "key": "source-rock-for-jk-manetin-bandzone-event",
+        "role": "event_detail",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "city",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-rock-for-jk-manetin-report-qap",
+        "role": "event_report",
+        "supports": [
+          "event_status",
+          "bands",
+          "venue"
+        ]
+      }
+    ],
+    "verification_level": "bandzone_event_detail_and_independent_event_report",
+    "checked_at": "2026-12-01",
+    "notes": "Line-up a časy podle detailu Bandzone; skutečné odehrání všech osmi kapel potvrzuje následný report s fotogalerií QAP z 21. 6. 2026. Report popisuje místo jako areál u kulturního domu, proto venue není vedeno jako vnitřní sál."
+  }
+]
