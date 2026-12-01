@@ -11,7 +11,8 @@
   "active_research": {
     "root_band_key": "band-hrdinove-nove-fronty",
     "current_depth": 4,
-    "max_depth": 5
+    "max_depth": 5,
+    "depth_mode": "per_researched_band"
   },
   "completed": [
     "Založen základní profil Hrdinové nové fronty.",
@@ -43,8 +44,8 @@
     "Dohledat přesný den a fyzické místo druhého koncertu Buřinek II s MCH Bandem v Dolní Lhotě na jaře 1989.",
     "Dohledat přesnou adresu restaurace U Pošty / U Pavlíka v Ostravě-Třebovicích a případný další post-event záznam Smejči forever.",
     "Ověřit skutečné odehrání všech setů na koncertu Buřinky II / IQ:60 / Marxova tchýně v Barráku 25. 1. 2025; aktuální archivy potvrzují program, nikoli samostatný report.",
-    "Pokračovat v rozpracování IQ:60 a Marxovy tchýně v rámci zbývající hloubky 5; další nové CZ/SK prioritní kapely rozvíjet pouze v limitu 5 hran.",
+    "Samostatně rozpracovat IQ:60 a Marxovu tchýni až do 5 doložených hran od každé z těchto kapel; stejně postupovat u každé další nově zařazené CZ/SK prioritní kapely.",
     "Ověřit skutečné odehrání koncertu Buřinky II + IQ:60 ve Stolárně 23. 5. 2025 post-event zdrojem; archivní záznamy zatím dokládají program a termín."
   ],
-  "notes": "Aktivní kořen výzkumu: Hrdinové nové fronty (HNF). Maximální hloubka je 5 doložených hran; aktuálně dosažená hloubka sítě je 4. Hrany 1–2 jsou prioritní, hrany 3–5 se rozšiřují přes ověřené vazby. Nově nalezené CZ/SK prioritní kapely se mohou dále rozvíjet pouze tehdy, pokud zůstávají do pěti hran od HNF. Zahraniční kapely se evidují jen jako účinkující doložených akcí. Všechny výsledky patří výhradně do data/seed_priprava; produkční import je zakázán. Neznámá data, prostory a neověřené odehrání se nesmí domýšlet."
+  "notes": "Hloubka se počítá samostatně od každé právě zkoumané kapely. Každá nově zařazená CZ/SK prioritní kapela dostává vlastní limit 5 doložených hran; current_depth popisuje pouze větev od kořene HNF a nesmí blokovat jiné kapelní větve. Hrany se sledují po konkrétních doložených vztazích. Zahraniční kapely se evidují jen jako účinkující doložených akcí. Všechny výsledky patří výhradně do data/seed_priprava; produkční import je zakázán. Neznámá data, prostory a neověřené odehrání se nesmí domýšlet."
 }
