@@ -326,7 +326,7 @@
     },
     "band-nasrot-cz": {
       "type": "band",
-      "file": "band_nasrot_cz.json"
+      "file": "band_nasrot-cz.json"
     },
     "band-sitnan-cz": {
       "type": "band",
@@ -1415,6 +1415,30 @@
     "band-editor-sk": {
       "type": "band",
       "file": "band_editor-sk.json"
+    },
+    "band-parkovani-take-vzadu-unknown": {
+      "type": "band",
+      "file": "band_parkovani-take-vzadu-unknown.json"
+    },
+    "band-fs-unknown": {
+      "type": "band",
+      "file": "band_fs-unknown.json"
+    },
+    "band-pepa-nos-unknown": {
+      "type": "band",
+      "file": "band_pepa-nos-unknown.json"
+    },
+    "band-laura-a-jeji-tygri-cz": {
+      "type": "band",
+      "file": "band_laura-a-jeji-tygri-cz.json"
+    },
+    "band-tygr-gang-unknown": {
+      "type": "band",
+      "file": "band_tygr-gang-unknown.json"
+    },
+    "band-houpaci-kone-cz": {
+      "type": "band",
+      "file": "band_houpaci-kone-cz.json"
     }
   },
   "events": {
@@ -4021,6 +4045,10 @@
     "event-houba-in-public-ill-editor-rude-guerilla-praha-2005-06-18": {
       "type": "event",
       "file": "event_2005_ho.json"
+    },
+    "event-houba-utulek-fest-usti-habrak-2005-06-17": {
+      "type": "event",
+      "file": "event_2005_ho.json"
     }
   },
   "venues": {
@@ -5341,6 +5369,10 @@
       "file": "source_do.json"
     },
     "source-houba-review-dvojakce-2005": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-houba-review-utulek-fest-2005": {
       "type": "source",
       "file": "source_do.json"
     }
