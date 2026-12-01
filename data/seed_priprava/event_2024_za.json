@@ -31,7 +31,7 @@
         "sort_order": 1,
         "day": "2024-02-10",
         "time_play": null,
-        "participation_status": "performed",
+        "participation_status": "announced",
         "sources": [
           "source-soukromey-tour24-ceske-budejovice"
         ]
@@ -63,6 +63,15 @@
           "venue",
           "bands",
           "event_status"
+        ]
+      },
+      {
+        "key": "source-soukromey-bandzone-2024-archive",
+        "role": "band_concert_archive",
+        "supports": [
+          "date_from",
+          "event_status",
+          "band_participation"
         ]
       }
     ],
