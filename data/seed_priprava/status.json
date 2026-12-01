@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-01",
   "research_state": "in_progress",
-  "current_batch": "Radegast – havířovská hardcore-punková síť, hloubka 3",
+  "current_batch": "IQ:60 – historická a současná koncertní síť, hloubka 2",
   "scope": {
     "root_band_keys": [
       "band-sas",
@@ -20,10 +20,10 @@
     "depth_definition": "Band–Event = 1 hrana; Event–Band = 2 hrana; Band–Event = 3 hrana. Vazby Event–Venue jsou navíc."
   },
   "counts": {
-    "bands": 299,
-    "events": 161,
+    "bands": 304,
+    "events": 164,
     "venues": 124,
-    "sources": 383
+    "sources": 396
   },
   "completed_paths": [
     {
@@ -1725,6 +1725,36 @@
       ],
       "path_type": "member_overlap",
       "notes": "Jiří Prokš a Dana Kalous přešli v roce 1986 z Radegastu do Masomlejnu; personální vazba je přímá a doložená."
+    },
+    {
+      "root": "band-iq60",
+      "depth": 2,
+      "path": [
+        "band-iq60",
+        "event-inseminacni-stanice-iq60-mlety-standard-rock-hill-2021-09-18-ostrava",
+        "band-inseminacni-stanice"
+      ],
+      "notes": "Bandzone archiv dokládá společný koncert IQ:60, Inseminační stanice a Mletého Standardu v Rock Hill music clubu 18.9.2021; skutečné odehrání zatím bez post-event potvrzení."
+    },
+    {
+      "root": "band-iq60",
+      "depth": 2,
+      "path": [
+        "band-iq60",
+        "event-iq60-44-let-rock-hill-2026-10-03-ostrava",
+        "band-the-thinners"
+      ],
+      "notes": "Koncert k 44. výročí IQ:60 propojuje kapelu s Mletým Standardem a polskými The Thinners; program potvrzují dva eventové katalogy."
+    },
+    {
+      "root": "band-iq60",
+      "depth": 2,
+      "path": [
+        "band-iq60",
+        "event-punkdistrofest-vol-ii-2026-10-10-praha",
+        "band-vision-days"
+      ],
+      "notes": "Punkdistrofest Vol. II propojuje IQ:60 s dalšími českými punkovými kapelami; video z 24.11.2026 potvrzuje vystoupení IQ:60."
     }
   ],
   "integrity": {
@@ -2498,6 +2528,42 @@
       "depth": 2,
       "status": "open",
       "description": "Dohledat přesný den, místo a celý program ostravského krajského kola Rockfestu v prosinci 1987, na němž Radegast získal postup do pražského finále."
+    },
+    {
+      "key": "expand-iq60-historical-concerts",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesná data, fyzická místa a úplné programy historických koncertů IQ:60. Doloženy Létorocky v Žilině (prosinec 1982), Valná hromada v Praze (únor 1983), další koncerty 1983 v Praze-Strašnicích, Ostravě-Radvanicích, Hnojníku a Třanovicích, koncerty 1987–1988 v Havířově, Třanovicích, Ostravě a Janovicích u Frýdku-Místku."
+    },
+    {
+      "key": "verify-iq60-letorocky-1982",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesný den, konkrétní sál VŠD v Žilině a úplný program akce Létorocky v prosinci 1982; ČT Bigbít potvrzuje IQ:60, Krach a Třírychlostní Pepíček."
+    },
+    {
+      "key": "verify-iq60-valna-hromada-1983",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat přesný den, pražské místo a program Valné hromady v únoru 1983, kde IQ:60 neplánovaně odehráli několik skladeb; následující den se na opakování akce na jiném místě nedostali."
+    },
+    {
+      "key": "verify-iq60-tranovice-historical-event",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat rok a přesný den hudební přehlídky v Třanovicích popsané ve Voknovinách 1988. Report uvádí začátek října, kulturní dům a vystoupení Radegastu, PBK & Blues, IQ:60 a Brachyblastu; rok konání není uveden."
+    },
+    {
+      "key": "verify-iq60-1987-1988-lineup",
+      "depth": 1,
+      "status": "open",
+      "description": "Dohledat konkrétní data a místa koncertů IQ:60 v období obnovené činnosti 1987–1988; ČT Bigbít uvádí Havířov, Třanovice, Ostravu a Janovice u Frýdku-Místku. Ověřit i přesný termín ukončení činnosti v červenci 1988."
+    },
+    {
+      "key": "expand-iq60-2026-archive",
+      "depth": 1,
+      "status": "open",
+      "description": "Doplnit zbývající koncerty IQ:60 z Bandzone archivu 2026, ověřit kompletní line-upy, místa a skutečné odehrání; již zpracované akce 3.10. Rock Hill a 10.10. Punkdistrofest Vol. II neduplikovat."
     }
   ],
   "notes": [
