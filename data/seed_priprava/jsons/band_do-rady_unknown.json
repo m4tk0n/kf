@@ -87,7 +87,8 @@
       "event-do-rady-hvjezda-teplice-2024-11-30",
       "event-vanocni-punk-huhac-chomutov-2024-12-13",
       "event-berlin-blackouts-do-rady-baronka-litomerice-2024-12-28",
-      "event-erstausgabe-do-rady-mzh-klub-007-praha-2024-09-28"
+      "event-erstausgabe-do-rady-mzh-klub-007-praha-2024-09-28",
+      "event-do-rady-huhac-chomutov-2026-12-11"
     ],
     "sources": [
       {
@@ -487,6 +488,13 @@
       {
         "source_key": "source-do-rady-2026-punk-oi-advent-punkrockers",
         "role": "pending_concert_or_live_performance_lead",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-huhac-2026-vikendo",
+        "role": "upcoming_event_listing",
         "supports": [
           "event_ids"
         ]
