@@ -439,13 +439,13 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
 - Jakmile ověříš údaj, vytvoř nebo doplň odpovídající JSON entitu, source a relation. **Nečekej na dokončení celé kapely, akce, festivalu ani větve.**
-- Po každé malé ucelené jednotce práce ukládej změněné datové JSON soubory a poté `_index.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
-- Po uložení datových souborů a `_index.json` ověř, že všechny změny existují, že `_index.json` odkazuje na správné soubory a že jsou vazby a povinná pole konzistentní.
-- **`_status.json` ukládej vždy až jako poslední soubor celé jednotky** – teprve po úspěšném uložení a ověření všech datových JSON souborů a `_index.json`. Je to závěrečná tečka a potvrzení dokončené jednotky. Nikdy jej neukládej průběžně ani před ostatními soubory. Pokud ověření selže, `_status.json` neaktualizuj; poslední potvrzený stav tak zůstane jasným bodem obnovy.
+- Po každé malé ucelené jednotce práce ulož změněné datové JSON soubory a aktualizuj odpovídající typový index: `_index_band.json`, `_index_venue.json` nebo `_index_event_YYYY.json`. Při přidělení nového číselného ID aktualizuj také `_counters.json`. Vhodná jednotka je jeden zdroj, jeden profil, jedna účast nebo jedna opravená vazba.
+- Po uložení ověř, že příslušný typový index odkazuje na správné soubory, ID jsou jedinečná, čítače odpovídají přiděleným ID a všechny vazby a povinná pole jsou konzistentní. Zdroje ověř přímo v souborech `source_*.json`.
+- Společný `_index.json` ani `_status.json` nejsou součástí aktuálního katalogu a nesmějí se vytvářet. Stav práce a přesný další krok zapisuj do `docs/research-progress.md`.
 - Do deníku u každé jednotky zapiš datum/čas, úlohu, dotaz, přímé URL, výsledek, dotčené entity a jejich `key`, změněné soubory, commit SHA, otevřené otázky a přesný následující krok.
 - Neúspěšné vyhledávání a technické chyby zapisuj odděleně. Nedostupná stránka nebo selhání vyhledávače neznamená, že údaj neexistuje.
 - Historii checkpointů nemaž; přidávej nové záznamy. Aktuální stav úlohy lze aktualizovat, ale starší výsledky a důkazy se zachovávají.
-- Při obnovení nejprve načti `research-progress.md`, `_index.json` a datové soubory poslední jednotky v `data/seed_priprava/jsons/`. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
+- Při obnovení nejprve načti `research-progress.md`, všechny aktuální pomocné soubory v `jsons/` (`_index_band.json`, všechny `_index_event_YYYY.json`, `_index_venue.json`, `_counters.json`) a datové soubory poslední jednotky. Pokračuj přesně dalším uvedeným dotazem; dokončené hledání neopakuj bez nového důvodu.
 - Pokud dojde ke konfliktu mezi deníkem a uloženými JSON daty, za pravdivý považuj katalog a oprav checkpoint. Nevymýšlej chybějící obsah.
 - Nesmí zůstat větší neulošená dávka výsledků. Poslední potvrzený GitHub commit musí vždy obsahovat vše potřebné k obnovení práce.
 
@@ -460,19 +460,27 @@ Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu
 
 ## 10. Struktura JSON souborů a pravidla zápisu
 
-Všechny aktivní datové JSON soubory se ukládají výhradně do \`data/seed_priprava/jsons/\`. Podadresáře podle typu entity se nevytvářejí. Dokumentace, deník a vzory zůstávají mimo tento katalogový adresář. Typ záznamu určuje prefix názvu souboru. **Kapely používají čitelný slug normalizovaného názvu a ISO 3166-1 alpha-2 kód země; akce mají povinné rozdělení podle doloženého roku konání; všechna turné se ukládají společně do jediného souboru \`tour.json\`.**
+Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adresáře pro kapely, akce a místa. Pomocné indexy a čítače jsou uloženy přímo v kořeni tohoto adresáře.
 
-Příklady názvů souborů:
+- `band/` – profily kapel; indexuje je `_index_band.json`.
+- `event/` – koncerty a festivaly; každý kalendářní rok má vlastní index `_index_event_YYYY.json`.
+- `venue/` – fyzická místa; indexuje je `_index_venue.json`.
+- `source_*.json` – zdroje a jejich důkazní vazby; aktuálně bez samostatného source indexu.
+- `_counters.json` – číselné řady ID pro band, venue, tour a event.
 
-- \`band_hrdinove-nove-fronty_cz.json\`, \`band_the-fialky_cz.json\` – kapely podle slug názvu a ISO2 země;
-- \`event_2004_dp.json\`, \`event_2008_pu.json\` – akce a festivaly;
-- \`venue_ab.json\` – místa konání;
-- \`tour.json\` – jediný centrální soubor všech turné;
-- \`source_ab.json\` – zdroje.
+### 10.0.1 Formát pomocných souborů
 
-Všechny tyto aktivní soubory leží vedle sebe v \`data/seed_priprava/jsons/\`. Každý soubor obsahuje JSON pole objektů stejného typu a stejné skupiny. Každý objekt má stabilní jedinečný identifikátor. U akcí se používá přesný vzor \`event_{rok yyyy}_{první dvě písmena názvu}.json\`: rok je doložený kalendářní rok konání, i když přesný den nebo měsíc není znám. Prefix jsou první dva znaky normalizovaného \`name\`. Například „Punk Island vol. 7“ s datem v roce 2008 patří do \`event_2008_pu.json\`. Pokud je znám pouze rok, zapíše se do samostatného pole \`year\` (čtyřmístné číslo), zatímco \`date_from\` a \`date_to\` zůstanou \`null\`, dokud není doloženo přesné datum. Taková akce patří do ročního souboru \`event_{rok}_{prefix}.json\`, nikoli do \`event_unknown_{prefix}.json\`. Soubor \`event_unknown_{prefix}.json\` se používá pouze tehdy, když není znám ani rok konání. Po doložení roku se záznam přesune do odpovídajícího ročního souboru. Pokud název nemá použitelné znaky, použije se stabilní ID.
+- `_index_band.json`: `type: "band_index"`, pole `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `band/`.
+- `_index_event_YYYY.json`: `type: "event_index"`, `year` a `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `event/`. Rok v názvu indexu i jeho poli `year` musí souhlasit s rokem akce.
+- `_index_venue.json`: `type: "venue_index"`, pole `items[]`; každá položka obsahuje `id` a relativní cestu `file` do `venue/`.
+- `_counters.json`: číselné čítače `band`, `venue`, `tour` a `event`. Před přidělením ID vždy načti aktuální hodnotu; ID nepřiděluj podle odhadu počtu záznamů.
+- Cesty v indexech jsou relativní ke kořeni `jsons/`. Každé ID se smí v rámci příslušného typu vyskytovat pouze jednou.
+- Zdroje vyhledávej podle jejich stabilních klíčů v `source_*.json`; nevytvářej `_index_source.json`, dokud nebude takový soubor zaveden v datové struktuře.
+- Společný `_index.json` a `_status.json` se nepoužívají.
 
-Místa a zdroje se nadále dělí abecedně. Kapely používají vzor \`band_<nazev-slug>_<iso2>.json\`; slug tvoří malá písmena bez diakritiky, mezery a oddělovače se mění na pomlčky a interpunkce se odstraňuje. Při shodném slugu i ISO2 se před kód země přidá pořadové rozlišení \`-2\`, \`-3\` atd. Stejný název v jiné zemi má vlastní soubor podle ISO2. Turné se nikdy nedělí: všechna jsou v \`tour.json\`. Při překročení doporučené velikosti ostatních souborů se použije pokračovací soubor, například \`event_2008_pu_2.json\`, ve stejném adresáři. \`_index.json\` v témže adresáři mapuje každé ID na přesný název souboru; každé \`tour_id\` se mapuje na \`tour.json\`. \`_status.json\` uchovává stav výzkumu a kontrolní metadata, nikoli kopie entit.
+### 10.0.2 Ukládání a kontrola
+
+Po každé malé jednotce práce ulož změněné datové soubory a následně aktualizuj odpovídající typový index. Při novém ID aktualizuj také `_counters.json`. Ověř cesty, jedinečnost ID, source reference, vazby event–band a event–venue i reciproční vazby. Průběžný checkpoint zapisuj do `data/seed_priprava/docs/research-progress.md`. Historické deníkové zmínky o společném indexu nejsou návodem pro nové zápisy.
 
 ### 10.1 Záznam turné
 
@@ -502,9 +510,9 @@ Příklad struktury:
 Pravidla:
 
 - `stops` obsahuje pouze ID eventů, nikdy kopie jejich názvů, dat, míst, line-upů ani časů.
-- Každé ID v `stops` musí existovat v `_index.json` a odkazovat na záznam typu `event`.
+- Každé ID v `stops` musí existovat v příslušném ročním indexu `_index_event_YYYY.json` a odkazovat na záznam typu `event`.
 - Pořadí ID v `stops` odpovídá chronologii zastávek podle data eventů.
-- Každé `tour_id` musí být jedinečné a v `_index.json` se mapuje na soubor `tour.json`.
+- Každé `tour_id` musí být jedinečné a jeho číselná řada musí odpovídat čítači `tour` v `_counters.json`; konkrétní umístění záznamu ověř podle aktuální struktury turné.
 - Zastávka zůstává plnohodnotným samostatným eventem, i když je součástí turné.
 - Nevytvářej zpětný odkaz z eventu na turné, pokud pro něj nebude samostatně schválené datové pravidlo.
 - Turné založ pouze tehdy, když společné turné dokládá kapela nebo pořadatel. Podobné názvy koncertů samy o sobě nestačí.
