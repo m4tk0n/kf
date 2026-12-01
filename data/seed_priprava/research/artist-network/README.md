@@ -2,7 +2,7 @@
 
 > **Aktuální začátek výzkumu (1. 12. 2026):** prioritní starší české kapely jsou Bon Pari (Příbram, začátek 80. let), Hrdinové nové fronty / HNF (Jihlava, 1985) a Soukromey pozemek (Příbram, 1999). Začíná se od prvního hledání těchto kapel; žádná starší nedokončená větev není automaticky aktivní.
 >
-> **Pořadí práce:** Bon Pari → HNF → Soukromey pozemek. Pořadí vyjadřuje historickou prioritu, nikoli jistotu roku založení Bon Pari (zdroje uvádějí 1980/1981/1982).
+> **Pořadí práce:** Bon Pari → HNF → Soukromey pozemek; IQ:60 je nově přidaný historický kořen. Pořadí vyjadřuje historickou prioritu, nikoli jistotu roku založení Bon Pari (zdroje uvádějí 1980/1981/1982).
 >
 > **Platná hloubka:** až 10 doložených hran od každé samostatně zkoumané české/slovenské prioritní kapely. Starší limity 2 a 5 hran jsou překonané.
 >
@@ -508,6 +508,12 @@ Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
 - Aktuální počty: **304 kapel, 164 akcí, 124 míst, 396 zdrojů**.
 
 
+- Do aktuálního seed katalogu znovu zapsán profil `band-iq-60-cz` včetně osmi doložených diskografických položek; vznik 1981/82 zůstává `formed:null`, protože zdroje uvádějí přelom dvou let. Rozpor u vydání `Punk'n'roll` (ČT 2001, Bandzone 2000, Czech Blade 2020) je výslovně zachován.
+- Založeny historické eventy Létorocky v Žilině (prosinec 1982), Valná hromada v Praze (únor 1983), koncert v Ostravě-Radvanicích a undergroundová akce v Hnojníku (oba 1983) a přehlídka v Třanovicích s neznámým rokem.
+- U Třanovic zachován celý doložený line-up v pořadí vystoupení: PbK I, Adolf Morgenstern, Radegast, PBK & Blues, IQ:60, Brachyblast a Druhá směna kovošrotu. Reportáž potvrzuje místní kulturní dům, ale ne rok ani přesný den.
+- Založeny profily dalších účinkujících Krach, Třírychlostní Pepíček, Radegast, PBK & Blues, Brachyblast, PbK I, Adolf Morgenstern a Druhá směna kovošrotu. Žánr/původ zůstává unclassified tam, kde není doložen.
+- Založena místa VŠD Žilina a Kulturní dům Třanovice pouze na úrovni `event_listing_only`; adresy ani konkrétní sály nebyly domýšleny.
+- Další úkol: ověřit, zda třanovická přehlídka z Voknovin odpovídá koncertu IQ:60 v Třanovicích z roku 1983; dohledat přesná data a místa koncertů 1987–1988; doplnit archiv Bandzone 2015–2026 a potvrdit novodobé eventy post-event zdroji.
 ## Čertůf punk – svitavská punková síť (2026-12-01)
 
 - Založen profil **Čertůf punk**: Svitavy, vznik 1988, punk. Historie a sestavy ověřeny především u vydavatelství Střílek Records a CzechMusic. Původní sestava: Fifi (zpěv), Čabas (basa), Blondýn (kytara), zpočátku půjčovaní bubeníci; v roce 1989 nastoupil Ludwig, později Samba. Po odchodu Fifi v listopadu 2005 nastoupil Kočka ze Sněžný Slepoty a kapela obnovila činnost v květnu 2006.
