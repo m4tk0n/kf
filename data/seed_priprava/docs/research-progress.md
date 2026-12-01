@@ -645,3 +645,12 @@ Aktuální počty: 37 kapel, 15 akcí, 12 míst, 63 zdrojů.
 - Další krok: zpracovat zbývajících 13 položek archivu Vision Days z roku 2026, vždy ověřit účast v detailu akce a uložit kompletní line-up.
 
 Aktuální počty: 45 kapel, 18 akcí, 15 míst, 77 zdrojů.
+
+
+## Vision Days – další ověřená jednotka (2026-12-01)
+
+- Prošel jsem oficiální koncertní kalendář kapely: https://www.visiondays.cz/koncerty. Kalendář slouží jako kontrolní archiv pro zbývající koncerty 2026 a aktuální plánované koncerty.
+- Ověřen **Tři sestry 41 let Open Air**, 22.–23. 5. 2026, A-Park Ledárny Braník, Praha. Oficiální program pořadatele https://trisestryopenair.cz/?q=program uvádí v pátek Vision Days 17:05–17:50 a dalších šest pátečních interpretů; sobotní program obsahuje dalších šest interpretů. Sekundární archiv https://collaborate.darkzin.cz/archiv-probehlych-akci/tri-sestry-41-let-open-air-2026/ uvádí adresu Ledařská 5 a potvrzuje kompletní třináctičlenný line-up.
+- Skutečné odehrání Vision Days je potvrzeno oficiálním videem kapely https://www.youtube.com/watch?v=v1TNv3X-gIs (zveřejněno 28. 6. 2026, celý koncert z 22. 5.).
+- Čtyři nové zdroje byly uloženy do `source_vi.json`, připojeny k profilu `band-vision-days` a zaindexovány. Počet zdrojů v katalogu nyní činí 81. Event ani venue zatím nebyly vytvořeny; před zápisem se doplní kompletní profily účinkujících a ověří se deduplikace.
+- Další krok: založit samostatný dvoudenní event s line-upem rozděleným podle dne, časem vystoupení Vision Days 17:05, místem A-Park Ledárny Braník a všemi třinácti účinkujícími; poté pokračovat přes Něco jako Punk do Police a další archivní položky.
