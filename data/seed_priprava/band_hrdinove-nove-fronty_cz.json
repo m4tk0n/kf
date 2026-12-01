@@ -130,7 +130,7 @@
         "year": 2008,
         "title": "Na barikádách z popelnic 1985–1988",
         "format": "3CD",
-        "reissue": false
+        "reissue": true
       },
       {
         "year": 2015,
@@ -190,6 +190,18 @@
         "year": 2025,
         "title": "Nová Drákulomania",
         "format": "LP",
+        "reissue": true
+      },
+      {
+        "year": 2008,
+        "title": "Nová drákulománia & Hororový věk",
+        "format": "CD",
+        "reissue": true
+      },
+      {
+        "year": 2023,
+        "title": "Dům na demolici / Hororový věk",
+        "format": "2CD",
         "reissue": true
       }
     ],
@@ -333,6 +345,24 @@
         "supports": [
           "comeback_lineup",
           "Mirek_Palecek_role"
+        ]
+      },
+      {
+        "source_key": "source-hnf-supraphonline-nova-horor-2008",
+        "role": "discography",
+        "supports": [
+          "2008_release",
+          "format",
+          "tracklist"
+        ]
+      },
+      {
+        "source_key": "source-hnf-filmnadvd-dum-horor-2cd",
+        "role": "discography",
+        "supports": [
+          "2023_release",
+          "2CD_format",
+          "tracklist"
         ]
       }
     ],
