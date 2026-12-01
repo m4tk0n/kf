@@ -1,0 +1,72 @@
+[
+  {
+    "type": "event",
+    "key": "event-bon-pari-znc-divadlo-pod-lampou-2014-12-26",
+    "name": "Bon Pari a Znouzectnost – koncert v Divadle pod lampou",
+    "name_normalized": "bon pari a znouzectnost koncert v divadle pod lampou",
+    "event_type": "concert",
+    "date_from": "2014-12-26",
+    "date_to": "2014-12-26",
+    "time_start": "20:30:00",
+    "time_end": null,
+    "city": "Plzeň",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-divadlo-pod-lampou-plzen",
+    "address": null,
+    "postal_code": null,
+    "description": null,
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bon-pari-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-znouzectnost-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "concert_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-bon-pari-znc-pilsen-2014",
+        "role": "concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue_key",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Koncertní archiv uvádí Bon Pari a Znouzectnost dne 26.12.2014 v Divadle pod lampou, začátek 20:30. Bez nezávislého post-event dokladu zůstávají účasti announced a skutečné odehrání unknown."
+  }
+]
