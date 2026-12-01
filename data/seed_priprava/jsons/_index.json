@@ -1855,6 +1855,10 @@
     "band-mzh-cz": {
       "type": "band",
       "file": "band_2020-2024_do-rady_unknown.json"
+    },
+    "band-station-beggars-unknown": {
+      "type": "band",
+      "file": "band_2026_do-rady_unknown.json"
     }
   },
   "events": {
@@ -4757,6 +4761,10 @@
     "event-erstausgabe-do-rady-mzh-klub-007-praha-2024-09-28": {
       "type": "event",
       "file": "event_2024_dr.json"
+    },
+    "event-do-rady-huhac-chomutov-2026-12-11": {
+      "type": "event",
+      "file": "event_2026_dr.json"
     }
   },
   "venues": {
@@ -6545,6 +6553,10 @@
       "file": "source_do.json"
     },
     "source-do-rady-2026-punk-oi-advent-punkrockers": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-huhac-2026-vikendo": {
       "type": "source",
       "file": "source_do.json"
     }
