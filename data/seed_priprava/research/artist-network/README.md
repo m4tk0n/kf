@@ -1,3 +1,13 @@
+## Aktuální pokračování – Soukromey pozemek (1. 12. 2026)
+
+- Výchozí kapela: **Soukromey pozemek**, Příbram; vznik únor 1999, punk/Oi!, Bandzone eviduje 251 koncertů.
+- Diskografie: discography_soukromey-pozemek.json – Krvavá svoboda... (2004, CD), ...slepé vítězství (2005, CD), Rouhání (2010, CD).
+- Zapsáno 21 akcí od prvního koncertu 15. 4. 1999 po Hrádeckej LETŇÁK 18. 7. 2026. Doplněno 16 kapelních profilů, 10 fyzických míst a 29 zdrojů.
+- Zapsána dvě turné do tour.json: Soukromey pozemek & Zaseklý stroje Tour 2023 (5 zastávek) a Zaseklý stroje & Soukromey pozemek Tour 2024 (5 zastávek).
+- **Hloubka 3:** Soukromey pozemek → Radyho narozeninovey vejplach 2023 → S.A.S. → Den horníků na Lazárce 2026; dále přes Pankový narožky 2022 → S.A.S. → Den horníků; přes turné 2023 a 25 let FEST 2024 → Stamp Out System → Běh žatecké 11° 2026.
+- **Otevřeno:** zbytek archivu 2019–2026, benefiční koncert 18. 3. 2023, Vinyl-Punx a KrušnohorpunkOi! fest 2024, Zelesa fest 2025, další akce 2026, možná duplicita Habeš 18. 2. 2023 a potvrzení Hrádeckého Letňáku.
+- Produkční import zakázán.
+
 ## Aktuální pokračování – Bella Fica (1. 12. 2026)
 
 - Výchozí kapela: **Bella Fica**, Ústí nad Labem; vznik na začátku října 2005, punk, aktivita přibližně 2006–2010. Bandzone eviduje 97 koncertů, ale veřejný seznam koncertů se nepodařilo načíst.
