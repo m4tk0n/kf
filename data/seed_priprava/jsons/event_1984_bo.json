@@ -1,0 +1,212 @@
+[
+  {
+    "type": "event",
+    "key": "event-bon-pari-junior-klub-1984-03-23",
+    "name": "Bon Pari – koncert v Junior klubu Na Chmelnici",
+    "name_normalized": "bon pari koncert v junior klubu na chmelnici",
+    "event_type": "concert",
+    "date_from": "1984-03-23",
+    "date_to": "1984-03-23",
+    "time_start": "19:30:00",
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-junior-klub-na-chmelnici-praha",
+    "address": null,
+    "postal_code": null,
+    "description": null,
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bon-pari-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      }
+    ],
+    "event_status": "unknown",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "candidate",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-bon-pari-chmelnice-program-1984",
+        "role": "archived_program",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue_key",
+          "bands"
+        ]
+      }
+    ],
+    "notes": "Archivní program Junior klubu uvádí Bon Pari dne 23. 3. v 19:30. Záznam programu sám o sobě nepotvrzuje, zda se koncert skutečně uskutečnil."
+  },
+  {
+    "type": "event",
+    "key": "event-bon-pari-junior-klub-1984-04-08",
+    "name": "Bon Pari, Garáž a A 64 – koncert v Junior klubu Na Chmelnici",
+    "name_normalized": "bon pari garaz a a 64 koncert v junior klubu na chmelnici",
+    "event_type": "concert",
+    "date_from": "1984-04-08",
+    "date_to": "1984-04-08",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-junior-klub-na-chmelnici-praha",
+    "address": null,
+    "postal_code": null,
+    "description": "Archivní program uvádí dvě uvedení stejného programu: v 15:00 a v 19:00. Čas je proto ponechán null, protože nejde o jediný začátek akce.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-garaz-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-bon-pari-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-a-64-cz",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "verified",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-bon-pari-chmelnice-program-1984",
+        "role": "archived_program",
+        "supports": [
+          "name",
+          "date_from",
+          "venue_key",
+          "bands",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-bon-pari-a64-1984",
+        "role": "post_event_history",
+        "supports": [
+          "date_from",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Punk.divocina označuje 8. 4. jako první koncert A 64 a popisuje jej jako úspěšný; program a sestavu potvrzuje také archivní ferman Junior klubu."
+  },
+  {
+    "type": "event",
+    "key": "event-bon-pari-gong-1984-10-23",
+    "name": "Bon Pari – živý záznam Live / Nic moc v Gongu",
+    "name_normalized": "bon pari zivy zaznam live nic moc v gongu",
+    "event_type": "concert",
+    "date_from": "1984-10-23",
+    "date_to": "1984-10-23",
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-obvodni-kulturni-dum-gong-praha",
+    "address": null,
+    "postal_code": null,
+    "description": "Datum a místo jsou uvedeny u živého záznamu Bon Pari „Live / Nic moc“ v INFOCH 7/1987.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-bon-pari-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "candidate",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-bon-pari-infoch-gong-1984",
+        "role": "contemporary_recording_reference",
+        "supports": [
+          "name",
+          "date_from",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Zdroj identifikuje datum a prostor u živého záznamu; není zatím doložen celý program ani zda šlo o samostatný veřejný koncert, proto zůstává úroveň ověření candidate."
+  }
+]
