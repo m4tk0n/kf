@@ -1,0 +1,1444 @@
+[
+  {
+    "type": "event",
+    "key": "event-beh-zatecke-11-2026-06-06-zatec",
+    "name": "Běh žatecké 11° – XVIII. ročník",
+    "name_normalized": "behzatecke11xviiirocnik2026",
+    "event_type": "concert",
+    "date_from": "2026-06-06",
+    "date_to": "2026-06-06",
+    "time_start": "10:00:00",
+    "time_end": "23:00:00",
+    "city": "Žatec",
+    "venue_key": "venue-zatecky-pivovar",
+    "venue": "Žatecký pivovar",
+    "address": "Žižkovo náměstí 81, 438 01 Žatec",
+    "description": "Osmnáctý ročník běhu s večerním hudebním programem. Bandzone uvádí koncertní blok 16:30–23:00; Vikendo živou hudbu od 17:00.",
+    "official_url": "https://www.behzatecke11.cz/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-stamp-out-system",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-beh-zatecke-11-2026-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-falesny-hulic",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-beh-zatecke-11-2026-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-rattenwut",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-beh-zatecke-11-2026-bandzone"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-06-06",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-beh-zatecke-11-2026-bandzone"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-beh-zatecke-11-2026-bandzone",
+        "role": "event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-beh-zatecke-11-2026-vikendo",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "time_start",
+          "venue",
+          "description"
+        ]
+      },
+      {
+        "key": "source-beh-zatecke-11-2026-zatecky-pivovar",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "event_listing_and_official_venue_profile",
+    "notes": "Časy jednotlivých setů nejsou doloženy; skutečné odehrání není potvrzeno.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "438 01",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-brnenecfest-xxv-2026-07-04-brnenec",
+    "name": "Brněnecfest XXV aneb Punkovej klystýr",
+    "name_normalized": "brnenecfestxxvanebpunkovejklystyr2026",
+    "event_type": "festival",
+    "date_from": "2026-07-04",
+    "date_to": "2026-07-05",
+    "time_start": "08:55:00",
+    "time_end": "03:45:00",
+    "city": "Brněnec",
+    "venue_key": "venue-areal-hasicskeho-hriste-za-teplarnou",
+    "venue": "Areál hasičského hřiště za teplárnou",
+    "address": "Podlesí 9, 569 04 Brněnec",
+    "description": "25. ročník punkového open-air festivalu. Hlavní harmonogram podle Punk Floid/Kdykám/Darkzin má 18 kapel; Promogogo zveřejnilo alternativní pořadí a navíc Volant.",
+    "official_url": "https://www.brnenecfest.cz/",
+    "organizer": null,
+    "ticket_url": "https://www.smsticket.cz/vstupenky/61921-brnenecfest-xxv-aneb-punkovej-klystyr-brnenec-brnenec-los-fastidios-visaci-zamek-totalni-nasazeni",
+    "bands": [
+      {
+        "band_key": "band-vhs",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-04",
+        "time_play": "08:55:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-07-04",
+        "time_play": "09:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-tragedis",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-07-04",
+        "time_play": "10:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-07-04",
+        "time_play": "11:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-inseminacni-stanice",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-07-04",
+        "time_play": "12:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-pum",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-07-04",
+        "time_play": "13:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-07-04",
+        "time_play": "14:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-07-04",
+        "time_play": "15:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-07-04",
+        "time_play": "16:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-07-04",
+        "time_play": "17:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-the-fialky",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-07-04",
+        "time_play": "18:55:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-07-04",
+        "time_play": "20:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-visaci-zamek",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-07-04",
+        "time_play": "21:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-los-fastidios",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-07-04",
+        "time_play": "22:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-dukla-vozovna",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-07-04",
+        "time_play": "23:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-07-05",
+        "time_play": "00:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-bez-sance",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-07-05",
+        "time_play": "01:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-zadnej-stres",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-07-05",
+        "time_play": "02:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-punkfloid-program",
+          "source-brnenecfest-2026-kdykam-program",
+          "source-brnenecfest-2026-darkzin-archive"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 19,
+        "day": "2026-07-04",
+        "time_play": "15:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-brnenecfest-2026-promogogo-variant"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-brnenecfest-2026-punkfloid-program",
+        "role": "band_official_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "time_end",
+          "bands",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-kdykam-program",
+        "role": "event_listing",
+        "supports": [
+          "date_from",
+          "bands",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-darkzin-archive",
+        "role": "event_archive",
+        "supports": [
+          "date_from",
+          "venue",
+          "address",
+          "bands",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-promogogo-variant",
+        "role": "conflicting_event_listing",
+        "supports": [
+          "bands",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-brnenecfest-2026-official-transport",
+        "role": "official_event_information",
+        "supports": [
+          "venue",
+          "description"
+        ]
+      }
+    ],
+    "verification_level": "multiple_event_listings_and_official_event_information",
+    "notes": "Punk Floid/Kdykám/Darkzin uvádějí VHS 08:55, Inseminační stanici 12:40 a Houba 15:45; Promogogo uvádí Inseminační stanici 08:55, VHS 12:40 a Volant 15:45 místo Houby. Zachován hlavní harmonogram shodné trojice zdrojů a Volant jako alternativně uvedený účinkující. Event_status unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "569 04",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-bez-sance-fest-xii-2026-07-24-police",
+    "name": "Bez Šance Fest XII. 2026",
+    "name_normalized": "bezsancefestxii2026",
+    "event_type": "festival",
+    "date_from": "2026-07-24",
+    "date_to": "2026-07-26",
+    "time_start": "17:30:00",
+    "time_end": null,
+    "city": "Police nad Metují",
+    "venue_key": "venue-hospudka-u-pavla-zderina",
+    "venue": "Hospůdka U Pavla",
+    "address": "Žděřina 390, 549 54 Police nad Metují",
+    "description": "Dvanáctý ročník dvoudenního punkového festivalu v chatové oblasti Zděřina. Pátek šest kapel, sobota dvanáct; poslední set začíná po půlnoci 26. 7.",
+    "official_url": "https://www.bezsance.com/",
+    "organizer": "Bez Šance",
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-spittle",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-07-24",
+        "time_play": "17:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-07-24",
+        "time_play": "18:35:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-pum",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-07-24",
+        "time_play": "19:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-07-24",
+        "time_play": "20:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-07-24",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-bez-sance",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-07-24",
+        "time_play": "23:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-klika-vod-hajzlu",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-07-25",
+        "time_play": "12:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-kohout-plasi-smrt",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-07-25",
+        "time_play": "13:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-habilis",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-07-25",
+        "time_play": "14:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-fiasko",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-07-25",
+        "time_play": "15:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-vpv",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-07-25",
+        "time_play": "16:20:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-stamgasti",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-07-25",
+        "time_play": "17:25:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-m3ta",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-07-25",
+        "time_play": "18:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-07-25",
+        "time_play": "19:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-the-fialky",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-07-25",
+        "time_play": "20:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-tragedis",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-07-25",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-07-25",
+        "time_play": "23:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      },
+      {
+        "band_key": "band-upside-down-cz",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-07-26",
+        "time_play": "00:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-bez-sance-fest-xii-2026-darkzin"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-bez-sance-fest-xii-2026-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "time_start",
+          "bands",
+          "bands.day",
+          "bands.time_play",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-bez-sance-fest-xii-2026-venue",
+        "role": "venue_profile",
+        "supports": [
+          "venue",
+          "city",
+          "latitude",
+          "longitude"
+        ]
+      },
+      {
+        "key": "source-hospudka-u-pavla-firmycz",
+        "role": "business_profile",
+        "supports": [
+          "venue",
+          "address",
+          "phone"
+        ]
+      }
+    ],
+    "verification_level": "event_archive_and_venue_profile",
+    "notes": "Line-up z archivu Darkzin. Jiné starší oznámení na webu Bez Šance se týká jiného ročníku. Bez post-event reportu zůstává stav unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "549 54",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-valnik-27-2026-08-21-slany",
+    "name": "Valník No. 27 – Slánský open air festival",
+    "name_normalized": "valnikno272026",
+    "event_type": "festival",
+    "date_from": "2026-08-21",
+    "date_to": "2026-08-23",
+    "time_start": "10:00:00",
+    "time_end": "01:00:00",
+    "city": "Slaný",
+    "venue_key": "venue-letni-kino-slany",
+    "venue": "Letní kino Slaný",
+    "address": "Politických vězňů 1493/9, 274 01 Slaný",
+    "description": "27. ročník dvoudenního festivalu. Oficiální harmonogram obsahuje 14 vystoupení v pátek 21. 8. a 14 v sobotu 22. 8.; poslední set končí 23. 8. v 01:00.",
+    "official_url": "https://valnik.cz/",
+    "organizer": null,
+    "ticket_url": null,
+    "bands": [
+      {
+        "band_key": "band-svoloc",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-08-21",
+        "time_play": "10:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-svindl",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-08-21",
+        "time_play": "11:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-wotaznik",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-08-21",
+        "time_play": "12:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-snad",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-08-21",
+        "time_play": "13:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-pum",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-08-21",
+        "time_play": "14:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-covers-for-lovers",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-08-21",
+        "time_play": "15:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-08-21",
+        "time_play": "16:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ee",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-08-21",
+        "time_play": "17:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-deratizeri",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-08-21",
+        "time_play": "18:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-08-21",
+        "time_play": "19:05:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-krucipusk",
+        "role": "performer",
+        "sort_order": 11,
+        "day": "2026-08-21",
+        "time_play": "20:25:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-xiii-stoleti",
+        "role": "performer",
+        "sort_order": 12,
+        "day": "2026-08-21",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-sps",
+        "role": "performer",
+        "sort_order": 13,
+        "day": "2026-08-21",
+        "time_play": "23:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 14,
+        "day": "2026-08-22",
+        "time_play": "00:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-008",
+        "role": "performer",
+        "sort_order": 15,
+        "day": "2026-08-22",
+        "time_play": "10:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-wosa",
+        "role": "performer",
+        "sort_order": 16,
+        "day": "2026-08-22",
+        "time_play": "10:50:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-zputnik",
+        "role": "performer",
+        "sort_order": 17,
+        "day": "2026-08-22",
+        "time_play": "11:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-houba",
+        "role": "performer",
+        "sort_order": 18,
+        "day": "2026-08-22",
+        "time_play": "12:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 19,
+        "day": "2026-08-22",
+        "time_play": "13:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 20,
+        "day": "2026-08-22",
+        "time_play": "14:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 21,
+        "day": "2026-08-22",
+        "time_play": "15:40:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-schodiste",
+        "role": "performer",
+        "sort_order": 22,
+        "day": "2026-08-22",
+        "time_play": "16:55:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ivan-mladek-banjo-band",
+        "role": "performer",
+        "sort_order": 23,
+        "day": "2026-08-22",
+        "time_play": "18:10:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-ivan-hlas-trio",
+        "role": "performer",
+        "sort_order": 24,
+        "day": "2026-08-22",
+        "time_play": "19:30:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-sto-zvirat",
+        "role": "performer",
+        "sort_order": 25,
+        "day": "2026-08-22",
+        "time_play": "20:45:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-zakazany-ovoce",
+        "role": "performer",
+        "sort_order": 26,
+        "day": "2026-08-22",
+        "time_play": "22:00:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-svihadlo",
+        "role": "performer",
+        "sort_order": 27,
+        "day": "2026-08-22",
+        "time_play": "23:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      },
+      {
+        "band_key": "band-dilemma-in-cinema",
+        "role": "performer",
+        "sort_order": 28,
+        "day": "2026-08-23",
+        "time_play": "00:15:00",
+        "participation_status": "announced",
+        "sources": [
+          "source-valnik-2026-official-program"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-valnik-2026-official-program",
+        "role": "official_event_program",
+        "supports": [
+          "name",
+          "date_from",
+          "date_to",
+          "bands",
+          "bands.day",
+          "bands.time_play"
+        ]
+      },
+      {
+        "key": "source-valnik-2026-official-homepage",
+        "role": "official_event_information",
+        "supports": [
+          "date_from",
+          "date_to",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-valnik-2026-local-report",
+        "role": "local_media_event_preview",
+        "supports": [
+          "date_from",
+          "date_to",
+          "bands",
+          "venue"
+        ]
+      },
+      {
+        "key": "source-valnik-venue-slany-official",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_event_program_and_official_venue_profile",
+    "notes": "Oficiální program uvádí 21.–22. 8.; set Dilemma in Cinema 00:15–01:00 končí 23. 8. Bez nezávislého post-event reportu zůstává event_status unknown.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "274 01",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-upside-down-cz-fest-no-2-2026-10-17-litomysl",
+    "name": "Upside Down!cz Fest no.2",
+    "name_normalized": "upsidedownczfestno22026",
+    "event_type": "festival",
+    "date_from": "2026-10-17",
+    "date_to": "2026-10-17",
+    "time_start": "12:00:00",
+    "time_end": null,
+    "city": "Litomyšl",
+    "venue_key": "venue-music-club-kotelna-litomysl",
+    "venue": "Music Club Kotelna",
+    "address": "Kpt. Jaroše 1129, 570 01 Litomyšl",
+    "description": "Druhý ročník punkového festivalu. Městský kalendář uvádí devět účinkujících; ticketing doplňuje Upside Down!cz jako desátou kapelu.",
+    "official_url": "https://www.mckotelna.cz/",
+    "organizer": "Radovan Lněnička",
+    "ticket_url": "https://www.smsticket.cz/vstupenky/68137-upside-down-cz-fest-no-2-mc-kotelna-litomysl-znouzectnost-vision-days",
+    "bands": [
+      {
+        "band_key": "band-znouzectnost",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-upside-down-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-proti-smeru",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-tragedis",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-vvu",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-nezfales",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-existence-nove-doby",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-sex-deviants",
+        "role": "performer",
+        "sort_order": 9,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      },
+      {
+        "band_key": "band-izs",
+        "role": "performer",
+        "sort_order": 10,
+        "day": "2026-10-17",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-upside-down-fest-no2-litomysl-calendar",
+          "source-upside-down-fest-no2-smsticket"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-upside-down-fest-no2-litomysl-calendar",
+        "role": "official_city_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-upside-down-fest-no2-smsticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-upside-down-fest-no2-venue-kotelna",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_city_listing_and_ticketing_listing_and_official_venue_profile",
+    "notes": "Městský kalendář neuvádí Upside Down!cz, SMS Ticket ano. Zachováno všech deset jmen a rozpor popsán. Set times nejsou doloženy.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "570 01",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  },
+  {
+    "type": "event",
+    "key": "event-krasny-volant-fest-2026-11-14-pardubice",
+    "name": "Krásný Volant fest 2026",
+    "name_normalized": "krasnyvolantfest2026",
+    "event_type": "festival",
+    "date_from": "2026-11-14",
+    "date_to": "2026-11-14",
+    "time_start": "16:00:00",
+    "time_end": null,
+    "city": "Pardubice",
+    "venue_key": "venue-abc-klub-pardubice",
+    "venue": "ABC Klub",
+    "address": "Štolbova 2665, 530 02 Pardubice",
+    "description": "Tradiční festival pořádaný skupinou Volant. Zveřejněný line-up obsahuje osm účinkujících; jednotlivé časy setů nejsou doloženy.",
+    "official_url": "https://www.volant.cz/konc_main.php?year=2026",
+    "organizer": "Volant",
+    "ticket_url": "https://www.smsticket.cz/vstupenky/73350-krasny-volant-fest-2026-abc-klub-pardubice-totalni-nasazeni-punk-floid",
+    "bands": [
+      {
+        "band_key": "band-volant",
+        "role": "performer",
+        "sort_order": 1,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-totalni-nasazeni",
+        "role": "performer",
+        "sort_order": 2,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-stara-puska",
+        "role": "performer",
+        "sort_order": 3,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-punk-floid",
+        "role": "performer",
+        "sort_order": 4,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-driak",
+        "role": "performer",
+        "sort_order": 5,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-vision-days",
+        "role": "performer",
+        "sort_order": 6,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-ymo-mihai",
+        "role": "performer",
+        "sort_order": 7,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      },
+      {
+        "band_key": "band-vpr",
+        "role": "performer",
+        "sort_order": 8,
+        "day": "2026-11-14",
+        "time_play": null,
+        "participation_status": "announced",
+        "sources": [
+          "source-krasny-volant-fest-2026-smsticket",
+          "source-krasny-volant-fest-2026-volant-archive"
+        ]
+      }
+    ],
+    "event_status": "unknown",
+    "sources": [
+      {
+        "key": "source-krasny-volant-fest-2026-smsticket",
+        "role": "ticketing_event_listing",
+        "supports": [
+          "name",
+          "date_from",
+          "time_start",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-krasny-volant-fest-2026-volant-archive",
+        "role": "official_band_concert_archive",
+        "supports": [
+          "name",
+          "date_from",
+          "venue",
+          "bands"
+        ]
+      },
+      {
+        "key": "source-krasny-volant-fest-2026-abc-klub",
+        "role": "official_venue_profile",
+        "supports": [
+          "venue",
+          "address"
+        ]
+      }
+    ],
+    "verification_level": "official_band_archive_and_ticketing_listing_and_official_venue_profile",
+    "notes": "Osm účinkujících je uvedeno na SMS Ticket; oficiální archiv Volantu potvrzuje akci a část sestavy. Set times ani post-event report nejsou doloženy.",
+    "country": "CZ",
+    "country_code": "CZ",
+    "postal_code": "530 02",
+    "promoter": null,
+    "facebook_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "confidence": 0.95,
+    "status": "pending",
+    "matched_event_id": null,
+    "checked_at": "2026-12-01"
+  }
+]
