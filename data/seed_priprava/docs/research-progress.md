@@ -1274,3 +1274,13 @@ Aktuální počty po dávce: **294 kapel, 159 akcí, 123 míst, 372 zdrojů**.
 - Přidány zdroje `source_he.json`, `source_va.json`, `source_mn.json`, `source_ro.json`, `source_an.json`, `source_sm.json`; rozšířeny `source_tr.json` a `source_sl.json`. Přidány profily Happyend, Koroze, Mňága a Žďorp a Smrt mladého sebevraha; nová venue Žižkovské divadlo a Statek Janka Soldána.
 - Katalog po zápisu: **46 kapel, 45 akcí, 14 míst, 69 zdrojů, 0 turné**. Všechny nové entity a vazby jsou zařazeny do indexu. Produkční import neproveden.
 - Další krok: rozvinout Smrt mladého sebevraha přes demo Veselý hřbitov a další koncerty; dohledat konkrétní programy Antirockfestu 1986–1987; prověřit Korozi/Knorrovo těleso, Happyend a další valmezské projekty (Velký Plytkoš, Minimální orchestr, Betula Pendula, Ciment). Poté pokračovat koncertní historií Mňágy a Žďorp a vrátit se k otevřeným stopám Radegastu.
+
+
+## Telex / Novodur / Armavir – první koncertní síť (1. 12. 2026)
+
+- Rozšířen existující profil `band-telex-cz` z účinkujícího na Antifestu 2004 na prioritní strakonickou punk/hardcore kapelu. Zachována jedna entita s aliasy Novodur, Armavir a TELEX 2019; názvové a časové rozpory jsou popsány v profilu.
+- Založena zrušená akce Novoduru ve Volenicích 15. 3. 1986 (zákaz přibližně 2,5 hodiny před začátkem), retrospektivní pražská soutěž v říjnu 1989 bez přesného dne a místa a potvrzený koncert Telex/Novodur 31. 8. 1996 v KD Katovice.
+- Založen koncert 6. 7. 2012 v Letním kině Strakonice (Telex, Muerti, Exni!to; Telex potvrzen post-event reportem) a oznámený koncert 15. 9. 2012 v DK Slavie (Telex, Dezinfekce, Z ničeho nic, Na Hadry; odehrání zatím nepotvrzeno).
+- Založen 1. Rockový fest Strakonice 3. 9. 2016 s osmi účinkujícími; čas 16:30 vs. 17:30 zůstává sporný. Založen den Punk As Fuck Festu / Obscene Extreme 3. 7. 2019 v Trutnově s deseti kapelami; oficiální video potvrzuje Telex.
+- Přidáno 18 podpůrných profilů účinkujících, 7 eventů, 5 fyzických míst (včetně doplnění KD Katovice do existujícího venue souboru) a 13 zdrojů. `_index.json`, zpětné vazby kapely–akce a aktivní checkpoint byly aktualizovány. Produkční import neproveden.
+- Hloubka zatím 3 hrany. Další krok: koncerty Novoduru/Armaviru/Telexu 1984–1995, identifikace míst živých záznamů České Budějovice a Praha 1989, další koncerty 1996–2005 a personální větev L.D. Totenkopf; následně pokračovat do hloubky 10.
