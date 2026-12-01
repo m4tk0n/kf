@@ -1,0 +1,93 @@
+[
+  {
+    "type": "event",
+    "key": "event-hubert-machane-koncert-pro-pametniky-olomouc-2010-09-18",
+    "name": "Večer legend – Hubert Macháně + Ex-Tip",
+    "name_normalized": "vecer legend hubert machane ex tip",
+    "event_type": "concert",
+    "date_from": "2010-09-18",
+    "date_to": null,
+    "year": 2010,
+    "time_start": "20:00",
+    "time_end": null,
+    "city": "Olomouc",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": "venue-15-minut-music-club-olomouc",
+    "address": "Komenského 31",
+    "postal_code": "779 00",
+    "description": "Koncert Večer legend v klubu 15 Minut Music Club v Olomouci. Dobová pozvánka uvádí začátek ve 20:00 a kapely Hubert Macháně, Ex-Tip a předkapelu The Frustrators. Následný report z 20. 9. 2010 potvrzuje odehrání a pořadí The Frustrators → Hubert Macháně → Extip.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": 100,
+    "organizer": null,
+    "promoter": "Kokeš",
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-the-frustrators-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": 2,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-ex-tip-sk",
+        "role": "performer",
+        "sort_order": 3,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "source_key": "source-hubert-machane-2010-punkcz",
+        "role": "event_announcement",
+        "supports": [
+          "date_from",
+          "time_start",
+          "bands",
+          "venue_key",
+          "price"
+        ]
+      },
+      {
+        "source_key": "source-hubert-machane-2010-report-svornost",
+        "role": "post_event_report",
+        "supports": [
+          "event_status",
+          "bands",
+          "venue_key",
+          "city"
+        ]
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "announcement_and_post_event_report",
+    "checked_at": "2026-12-01",
+    "notes": "Pozvánka Punk.cz z 13. 9. 2010 uvádí začátek ve 20:00, vstupné 100 Kč, předkapelu The Frustrators a dvojici Hubert Macháně + Ex-Tip. Report Svornost zveřejněný 20. 9. 2010 potvrzuje, že se koncert uskutečnil, a popisuje pořadí vystoupení: The Frustrators, po cca 45 minutách Hubert Macháně, následně Extip. Report uvádí, že klub byl přestěhován; SoundCzech potvrzuje přesun 15 Minut Music Clubu na Komenského 31 v roce 2009."
+  }
+]
