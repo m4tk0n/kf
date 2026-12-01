@@ -229,5 +229,78 @@
       }
     ],
     "notes": "Údaje nad rámec doložených koncertních pramenů nebyly domýšleny."
+  },
+  {
+    "type": "band",
+    "key": "band-zavodnicka-5",
+    "name": "Závodnička 5",
+    "name_normalized": "zavodnicka5",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Jihlava",
+    "city_id": null,
+    "genres": [],
+    "genre": null,
+    "genre_id": null,
+    "description": "Jihlavská undergroundová kapela (také Z 5), která vznikla v roce 1985 po rozpadu seskupení Definitivní šlus. První sestava Michal Neuhöffer, Libor Němec, Petr Dundáček, Aleš Koutný a Libor Pařízek. Koncertní premiéru měla na akci v Henčově v roce 1985; následovaly koncerty ve Zborné a Pístově. HNF a Závodnička 5 se pohybovaly ve stejné jihlavské undergroundové scéně.",
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [
+      "Z 5",
+      "Závodnička pětka"
+    ],
+    "formed": 1985,
+    "members": [
+      "Michal Neuhöffer",
+      "Libor „Faš“ Němec",
+      "Petr „Dundy“ Dundáček",
+      "Aleš „Robert“ Koutný",
+      "Libor „Řehoř“ Pařízek"
+    ],
+    "classification": "unclassified",
+    "confidence": 0.97,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-hnf-zavodnicka5-ct-profile",
+        "role": "band_profile_and_history",
+        "supports": [
+          "name",
+          "country",
+          "city",
+          "formed",
+          "members",
+          "event_participation",
+          "related_band"
+        ]
+      },
+      {
+        "key": "source-hnf-memoryofnations-pavel-2026",
+        "role": "oral_history_and_scene_history",
+        "supports": [
+          "event_participation",
+          "related_band"
+        ]
+      }
+    ],
+    "notes": "Žánr zůstává null a klasifikace unclassified; profil slouží k doložení historické vazby na HNF a jihlavskou undergroundovou scénu. Samostatná koncertní historie se nerozšiřuje, dokud nebude ověřeno zařazení do prioritního žánrového rozsahu."
   }
 ]
