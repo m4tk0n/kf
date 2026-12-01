@@ -1,0 +1,60 @@
+[
+  {
+    "type": "band",
+    "key": "band-babalet-cz",
+    "name": "Babalet",
+    "name_normalized": "babalet",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Praha",
+    "city_id": null,
+    "genres": [
+      "reggae",
+      "rock"
+    ],
+    "genre": "reggae",
+    "genre_id": null,
+    "classification": "unclassified",
+    "description": "Pražská skupina založená v roce 1984 po odchodu Aleše Drvoty a bubeníka Ivana Pavlů z Omnibusu. První sestavu tvořili Aleš Drvota (zpěv), Ivan Pavlů (bicí), Karel Babuljak (klávesy), Jiří Charypar (kytara), Jan Šimek (baskytara) a Jiří Šíma (saxofon). První podoba skupiny byla tvrdší a rockovější, reggae tvořilo přibližně polovinu repertoáru; jednoznačné zaměření na reggae přišlo až po personální změně v roce 1985.",
+    "website_url": null,
+    "facebook_url": null,
+    "bandzone_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "phone": null,
+    "email": null,
+    "logo_url": null,
+    "aliases": [],
+    "formed": 1984,
+    "members": [],
+    "discography": [],
+    "event_ids": [
+      "event-oi-oi-hubert-machane-ostrov-1984-10-06"
+    ],
+    "sources": [
+      {
+        "source_key": "source-babalet-ct-profile",
+        "role": "historical_band_profile",
+        "supports": [
+          "name",
+          "city",
+          "formed",
+          "description"
+        ]
+      },
+      {
+        "source_key": "source-babalet-reggae-history",
+        "role": "retrospective_concert_history",
+        "supports": [
+          "event_ids"
+        ]
+      }
+    ],
+    "confidence": null,
+    "status": "pending",
+    "matched_band_id": null,
+    "notes": "Babalet je podpůrný účinkující v event seedu, nikoli prioritní punková kapela. Reggae.cz uvádí vystoupení 6. 10. 1984 v Ostrově nad Ohří."
+  }
+]
