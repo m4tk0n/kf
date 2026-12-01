@@ -700,3 +700,12 @@ Aktuální stav při změně limitu: `current_depth=2`, `max_depth=5`. Dosavadn�
 - Podklady k otevřenému kandidátu: https://archiv.houba.info/koncerty.php?odehrane=ano ; https://www.punkfloid.com/2006-archiv-koncertu ; https://bandzone.cz/punkfloid?at=gig&cd=1&gy=2006 .
 - Neindexovaný soubor `undefined` byl odstraněn z katalogové složky; informace potřebné k jeho bezpečnému obnovení jsou zachovány v tomto checkpointu a v `_status.json`.
 - Počty indexovaných entit zůstávají 27 kapel, 14 akcí, 10 míst, 0 turné a 68 zdrojů. `_index.json` zůstává beze změny, protože všechny katalogové entity jsou v něm již správně uvedeny. Produkční import nebyl proveden.
+
+## Bon Pari – vazba na Znouzectnost a společný koncert 2014 (1. 12. 2026)
+
+- ČT Bigbít výslovně uvádí, že Bon Pari ovlivnili vznik plzeňské Znouzectnosti a že se Znouzectnost k Bon Pari hlásí. Jde o historickou inspirační vazbu, nikoli o personální propojení.
+- Založen samostatný profil Znouzectnosti jako prioritní české punkové kapely; její další koncertní historie je novou samostatnou větví.
+- Plzeňská hudba uvádí společný koncert Bon Pari a Znouzectnosti dne 26. 12. 2014 v Divadle pod lampou, začátek 20:30. Založen event s oběma kapelami a venue. Bez post-event dokladu zůstávají účasti announced a event_status unknown.
+- Založeno venue Divadlo pod lampou, Havířská 11, Plzeň; oficiální web potvrzuje adresu a vznik hudebního klubu v roce 1990.
+- Beat Salon 1983: stále potvrzeno pouze pořadí Moped, Společenství Bédy Foltýna, Bon Pari; přesný termín a místo se nepodařilo doložit. Rozhovor s Karlem Šůchou nezávisle potvrzuje, že Společenství Bédy Foltýna skončilo druhé za Mopedem.
+- Otevřeno: dohledat úplný archiv Beat Salonu, post-event potvrzení koncertu 2014, rozpracovat samostatnou koncertní historii Znouzectnosti a pokračovat přes vazby na další příbramské/plzeňské kapely.
