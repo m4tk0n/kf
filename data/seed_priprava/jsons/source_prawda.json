@@ -508,5 +508,35 @@
       }
     ],
     "notes": "Oficiální místní zpravodaj obce Lesnice."
+  },
+  {
+    "type": "source",
+    "key": "source-prawda-fogo-2026-kdykam",
+    "url": "https://kdykam.com/cs/event/413/",
+    "url_hash": null,
+    "domain": "kdykam.com",
+    "title": "FO.GO Fest 2026 – KdyKam",
+    "source_type": "event_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Archiv označuje FO.GO Fest 2026 jako proběhlou akci 16. 5. 2026 v Lesnici a uvádí lineup SPS, RV-4, Driák, Vision Days, Prawda, Tragedis, Nežfaleš, P.U.M., V.P.V., Bermůdskej Kvádr a EXNI!TO.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-prawda-fogo-fest-lesnice-2026-05-16",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí Prawdu v lineup již proběhlé akce."
+      },
+      {
+        "entity_key": "band-prawda-unknown",
+        "entity_type": "band",
+        "field_name": "event_ids",
+        "evidence": "Prawda je uvedena v lineup FO.GO Festu."
+      }
+    ],
+    "notes": "Archiv akce potvrzuje, že festival proběhl 16. 5. 2026."
   }
 ]
