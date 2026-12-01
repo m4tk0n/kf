@@ -1,0 +1,59 @@
+[
+  {
+    "type": "event",
+    "key": "event-telex-prague-competition-1989-10",
+    "name": "Punková soutěž – Praha (říjen 1989)",
+    "name_normalized": "punková soutěž – praha (říjen 1989)",
+    "event_type": "concert",
+    "date_from": null,
+    "date_to": null,
+    "time_start": null,
+    "time_end": null,
+    "city": "Praha",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": null,
+    "postal_code": null,
+    "description": "Retrospektiva uvádí Telex na blíže neurčené soutěži v Praze v říjnu 1989; kapela vyhrála divácké hlasování a postoupila do dalšího kola.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-telex-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": null,
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "historical_source",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-telex-fobiazine-2012",
+        "role": "event_source",
+        "supports": [
+          "date_from",
+          "city",
+          "venue_key",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "",
+    "year": null
+  }
+]
