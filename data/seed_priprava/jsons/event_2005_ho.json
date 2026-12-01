@@ -933,7 +933,7 @@
     "city": "Havlíčkův Brod",
     "country": "Czechia",
     "country_code": "CZ",
-    "venue_key": null,
+    "venue_key": "venue-roxor-havlickuv-brod",
     "address": null,
     "postal_code": null,
     "description": "Koncert v Roxoru. Vystoupili No Sympathy, Brajgl, jedna v recenzi nepojmenovaná kapela, Punk Floid, Aurora a Houba. Houba hrála poslední.",
@@ -971,7 +971,7 @@
       {
         "band_key": "band-punk-floid-unknown",
         "role": "performer",
-        "sort_order": 3,
+        "sort_order": 4,
         "day": null,
         "time_play": null,
         "time_start": null,
@@ -981,7 +981,7 @@
       {
         "band_key": "band-aurora-hu",
         "role": "performer",
-        "sort_order": 4,
+        "sort_order": 5,
         "day": null,
         "time_play": null,
         "time_start": null,
@@ -991,7 +991,7 @@
       {
         "band_key": "band-houba-cz",
         "role": "performer",
-        "sort_order": 5,
+        "sort_order": 6,
         "day": null,
         "time_play": null,
         "time_start": null,
@@ -1018,6 +1018,6 @@
         ]
       }
     ],
-    "notes": "Jedna kapela mezi Brajglem a Punk Floid není v recenzi identifikována a není proto vedena jako samostatný záznam."
+    "notes": "Dobová recenze potvrzuje pořadí No Sympathy, Brajgl, nepojmenovaná kapela, Punk Floid, Aurora a Houba. Neznámá kapela zůstává bez profilu a její místo je zachováno mezerou v sort_order (3); název nelze z recenze zjistit. Venue Roxor je vedeno jako event_listing_only bez neověřené adresy."
   }
 ]
