@@ -16,7 +16,7 @@
     "venue_key": "venue-antifest-svojsice",
     "address": null,
     "postal_code": null,
-    "description": "Dvoudenní Antifest ve Svojšicích 6.–7. srpna 2004. Fotodokumentace potvrzuje Huberta Macháně a GBH v pátek 6. 8. a Znouzectnost v sobotu 7. 8. Retrospektivní program Leniwiec uvádí další účinkující, kteří zatím nejsou všichni normalizováni do samostatných profilů.",
+    "description": "Dvoudenní Antifest ve Svojšicích 6.–7. srpna 2004. Normalizován celý program Leniwiec a doplněn Záviš z fotogalerie; fotodokumentace potvrzuje páteční účast Huberta Macháně a GBH a sobotní účast Znouzectnosti. U dalších kapel je den ponechán neznámý, pokud jej fotogalerie jednoznačně neuvádí.",
     "website_url": null,
     "phone": null,
     "email": null,
@@ -29,7 +29,87 @@
     "image_url": null,
     "bands": [
       {
-        "band_key": "band-oi-oi-hubert-machane-cz",
+        "band_key": "band-zatrest-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-operace-artaban-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-amanita-muscaria-pl",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-partyzani-feat-j-z-l-f-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-speichelbroiss-de",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-lousy-de",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-m-d-m-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-turbo-acs-us",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-naterova-hmota-cz",
         "role": "performer",
         "sort_order": null,
         "day": 1,
@@ -49,10 +129,330 @@
         "attendance_status": "confirmed"
       },
       {
+        "band_key": "band-beerzone-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-muellstation-de",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-leniwiec-pl",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-mad-pigs-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-rada-smrada-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-benjaming-band-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-e-e-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-princovia-sk",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-church-of-confidence-de",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-totalni-nasazeni-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-nasrot-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-sitnan-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-heebie-jeebies-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-barseros-de",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-wlochaty-pl",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-rock-n-roll-gang-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-the-pauki-ru",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-n-v-u-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-she-male-trouble-de",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-green-monster-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-the-crack-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-argy-bargy-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-last-resort-gb",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-red-insect-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-sex-deviants-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-ht-sk",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-gauneri-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-antidote-nl",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-telex-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
         "band_key": "band-znouzectnost-cz",
         "role": "performer",
         "sort_order": null,
         "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-charge-69-fr",
+        "role": "performer",
+        "sort_order": null,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "announced"
+      },
+      {
+        "band_key": "band-zavis-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 2,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      },
+      {
+        "band_key": "band-oi-oi-hubert-machane-cz",
+        "role": "performer",
+        "sort_order": null,
+        "day": 1,
         "time_play": null,
         "time_start": null,
         "time_end": null,
@@ -94,6 +494,6 @@
         ]
       }
     ],
-    "notes": "Leniwiec uvádí rozsáhlý program: Zatrest, Operace Artaban, Amanita Muscaria, Partyzáni feat J.Z.L.F., Speichelbroiss, Lousy, M.D.M., Turbo ACS, Nátěrová hmota, GBH, Beerzone, Müellstation, Leniwiec, Mad Pigs, Ráďa Smráďa, Benjaming Band, E!E, Princovia, Church of Confidence, Totální nasazení, Našrot, Sitňan, Heebie-Jeebies, Barseros, Włochaty, Rock n’ Roll Gang, The Pauki, N.V.Ú., She-Male Trouble, Green Monster, The Crack, Argy Bargy, Last Resort, Red Insect, Sex Deviants, HT, Gauneři, Antidote, Telex a Charge 69. Musicphoto navíc uvádí Záviše. Line-up je v tomto eventu záměrně částečný; další profily a vazby budou doplněny v následujícím průchodu."
+    "notes": "Line-up obsahuje 43 účinkujících. U kapel, které fotogalerie rozlišuje, je uveden pátek 6. 8. (day=1) nebo sobota 7. 8. (day=2); u ostatních je den null. Časy vystoupení ani pořadí kapel nejsou v použitých zdrojích doloženy. Leniwiec uvádí celý program; Musicphoto potvrzuje fotograficky doložené účasti."
   }
 ]
