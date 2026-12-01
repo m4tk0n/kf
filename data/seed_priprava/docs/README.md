@@ -225,11 +225,17 @@ Základní cyklus:
 
 ## 9. Aktuální stav po vyčištění JSON
 
-Dne 30. 11. 2026 bylo na žádost uživatele odstraněno všech 115 JSON souborů z `data/seed_priprava/`. README dokumentace byla ponechána. Produkční data nebyla změněna.
+Dne 30. 11. 2026 bylo na žádost uživatele odstraněno všech 115 tehdejších JSON souborů z `data/seed_priprava/`. README dokumentace a historické výzkumné poznámky zůstaly zachovány. Produkční data nebyla změněna.
 
-Toto odstranění znamená nový začátek datové vrstvy. Historické výzkumné poznámky a rozhodnutí jsou zachovány v tomto dokumentu, ale původní JSON katalogy a pracovní archivy již nejsou dostupné. Žádné počty z historických kontrol se proto nesmějí považovat za aktuální počet záznamů v nově budovaném seedu.
+Nový katalog se začal znovu plnit 1. 12. 2026. Aktuálně obsahuje:
+- 1 profil kapely: `band_hrdinove-nove-fronty_cz.json`;
+- diskografii HNF uloženou přímo v profilu kapely (18 doložených vydání);
+- 15 záznamů zdrojů v `source_hn.json`;
+- centrální `index.json` a `status.json`.
 
-Před novým sběrem se musí založit cílová struktura podle kapitoly 4. Nejprve se vytvoří prázdné katalogové soubory a jejich index/status, poté se budou nové nebo znovu ověřené záznamy zapisovat přímo do správného katalogu. Nesmí se obnovit starý model kapelních a ročních JSON kopií.
+Aktuální počty jsou 1 kapela, 0 akcí, 0 míst, 0 turné a 15 zdrojů. Historické eventy HNF popsané v deníku níže zatím nejsou obnoveny jako JSON entity; před opětovným zápisem se každý ověří proti zdrojům a deduplikuje. Staré počty z historických kontrol nejsou aktuálními počty katalogu.
+
+Další práce pokračuje od profilu HNF a jeho koncertní historie. Nesmí se obnovit starý model kapelních a ročních JSON kopií.
 
 ### Historický snapshot před odstraněním
 
