@@ -3756,5 +3756,151 @@
         "evidence": "Kapela je uvedena v oficiálním archivu koncertů."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-bilinsky-zpravodaj-2006",
+    "url": "https://www.bilina.cz/filemanager/files/331797.pdf#page=8",
+    "url_hash": null,
+    "domain": "bilina.cz",
+    "title": "Bílinský zpravodaj – plán kulturních akcí na srpen 2006",
+    "source_type": "contemporary_event_program",
+    "published_at": "2006-08-03",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Program na srpen 2006 uvádí v pátek 11. 8. od 18:00 koncert Punk v Letním amfiteátru Kyselka v Bílině. Vyjmenovává Do řady!, Apple Juice, Zero-Zero, Totální nasazení a Hudr Banden. Vstupné 60 Kč v předprodeji a 90 Kč na místě.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Dobový městský program uvádí pátek 11. srpna 2006."
+      },
+      {
+        "entity_key": "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Program uvádí začátek v 18:00."
+      },
+      {
+        "entity_key": "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Program uvádí Letní amfiteátr Kyselka, Bílina."
+      },
+      {
+        "entity_key": "event-do-rady-punk-koncert-bilina-kyselka-2006-08-11",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Program vyjmenovává všech pět kapel."
+      },
+      {
+        "entity_key": "venue-amfiteatr-kyselka-bilina",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Program výslovně pojmenovává Letní amfiteátr Kyselka."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-20let-novinky-2007",
+    "url": "https://www.novinky.cz/clanek/kultura-punkova-kapela-do-rady-oslavi-dvacetiny-s-anglickymi-999-40168577",
+    "url_hash": null,
+    "domain": "novinky.cz",
+    "title": "Punková kapela Do řady oslaví dvacetiny s anglickými 999 – Novinky",
+    "source_type": "contemporary_event_announcement",
+    "published_at": "2007-08-28",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Článek oznamuje oslavu 20 let kapely Do řady! dne 1. 9. 2007 v areálu letního kina v Bílině a velký koncert s osmnácti kapelami; jmenuje 999, Plexis, Šanov a slovenské Ex-Tip a Konflikt.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Článek uvádí datum 1. září 2007."
+      },
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "city",
+        "evidence": "Článek uvádí areál letního kina v Bílině."
+      },
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Článek potvrzuje osmnáct účinkujících a jmenuje 999, Plexis, Šanov, Ex-Tip a Konflikt."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-20let-punkcz-2007",
+    "url": "https://www.punk.cz/index.asp?menu=1548",
+    "url_hash": null,
+    "domain": "punk.cz",
+    "title": "Diskusní příspěvek s programem 20 let Do řady! – Punk.cz",
+    "source_type": "contemporary_flyer_or_forum_listing",
+    "published_at": "2007-08-05",
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Příspěvek z 5. 8. 2007 přepisuje program akce 20 Let Do Řady! dne 1. 9. 2007 od 13:00 v Bílině. Uvádí 18 kapel: 999, Aurora, Konflikt, Ex Tip, Plexis, N.V.Ú., Šanov 1, Do Řady!, Houba, Znouzectnost, Vision Days, Zatrest, Apple Juice, The Hysterics, Pod Stolem, Orangecap, Legalizace a No Feeling.",
+    "reliability": "medium",
+    "links": [
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "time_start",
+        "evidence": "Dobový příspěvek uvádí začátek ve 13:00."
+      },
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Dobový příspěvek přepisuje kompletní osmnáctičlenný line-up."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-do-rady-20let-plexis-archive-2007",
+    "url": "https://plexis.ic.cz/koncerty.htm",
+    "url_hash": null,
+    "domain": "plexis.ic.cz",
+    "title": "Plexis – archiv koncertů, rok 2007",
+    "source_type": "band_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-01",
+    "http_status": 200,
+    "content_hash": null,
+    "page_excerpt": "Archiv Plexis uvádí 1. 9. 2007 Bílina, amfiteátr – 20 let Do řady!, s Do řady!, Znouzectnost a Apple Juice.",
+    "reliability": "high",
+    "links": [
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv Plexis uvádí koncert 1. 9. 2007."
+      },
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "venue_key",
+        "evidence": "Archiv uvádí Bílina, amfiteátr."
+      },
+      {
+        "entity_key": "event-do-rady-20-let-bilina-2007-09-01",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí Do řady!, Znouzectnost a Apple Juice."
+      }
+    ]
   }
 ]
