@@ -302,5 +302,57 @@
       }
     ],
     "notes": "Žánr zůstává null a klasifikace unclassified; profil slouží k doložení historické vazby na HNF a jihlavskou undergroundovou scénu. Samostatná koncertní historie se nerozšiřuje, dokud nebude ověřeno zařazení do prioritního žánrového rozsahu."
+  },
+  {
+    "type": "band",
+    "key": "band-zatrest",
+    "name": "Zatrest",
+    "name_normalized": "zatrest",
+    "country": "CZ",
+    "country_code": "CZ",
+    "city": "Olomouc",
+    "city_id": null,
+    "genres": [
+      "punk rock"
+    ],
+    "genre": "punk rock",
+    "genre_id": null,
+    "description": null,
+    "website": null,
+    "website_domain": null,
+    "website_verification_status": "unverified",
+    "website_verified_at": null,
+    "facebook_url": null,
+    "facebook_verification_status": "unverified",
+    "facebook_verified_at": null,
+    "bandzone_url": null,
+    "bandzone_verification_status": "unverified",
+    "bandzone_verified_at": null,
+    "phone": null,
+    "phones": [],
+    "email": null,
+    "emails": [],
+    "logo_url": null,
+    "instagram_url": null,
+    "youtube_url": null,
+    "bandcamp_url": null,
+    "spotify_url": null,
+    "aliases": [],
+    "formed": "1995",
+    "members": [],
+    "classification": "priority_cz_sk_punk",
+    "confidence": 0.76,
+    "matched_band_id": null,
+    "status": "pending",
+    "sources": [
+      {
+        "key": "source-certuf-2018-umrti-sida-report",
+        "role": "event_lineup",
+        "supports": [
+          "event_participation"
+        ]
+      }
+    ],
+    "notes": "Minimální profil založený kvůli doloženému programu koncertu. Identita, sestava a další údaje čekají na samostatné ověření."
   }
 ]
