@@ -52,7 +52,7 @@
     "accessed_at": "2026-12-01",
     "http_status": null,
     "content_hash": null,
-    "page_excerpt": "Retrospektiva kapely popisuje pozvání na podzimní festival v Ostrově nad Ohří v roce 1984 a tehdejší sestavu Tomáš, Váňa a Míra.",
+    "page_excerpt": "Retrospektiva popisuje pozvání na podzimní festival v Ostrově nad Ohří v roce 1984, kde Oi Oi Hubert Macháně hráli mezi Babaletem a MCH Bandem; na jaře 1985 hráli neoficiálně jako předkapela Mopedu v klubu SSM Plamen v Liberci. Po změně baskytaristy v létě 1985 odehráli dvě vystoupení v Liberci a jedno v Přelouči.",
     "reliability": "medium",
     "links": [
       {
@@ -78,6 +78,30 @@
         "entity_type": "band",
         "field_name": "name",
         "evidence": "Retrospektiva výslovně jmenuje Babalet jako účinkující před Oi Oi Hubert Macháně."
+      },
+      {
+        "entity_key": "event-oi-oi-hubert-machane-liberec-plamen-1985-spring",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Zdroj uvádí, že Oi Oi Hubert Macháně na jaře 1985 neoficiálně hráli jako předkapela Mopedu v klubu SSM Plamen v Liberci."
+      },
+      {
+        "entity_key": "band-moped-cz",
+        "entity_type": "band",
+        "field_name": "name",
+        "evidence": "Zdroj uvádí Moped jako kapelu, které Oi Oi Hubert Macháně dělali neoficiální předkapelu."
+      },
+      {
+        "entity_key": "venue-klub-mladeze-ssm-plamen-liberec",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Zdroj označuje místo koncertu jako klub SSM Plamen v Liberci."
+      },
+      {
+        "entity_key": "event-oi-oi-hubert-machane-liberec-dormitories-1986",
+        "entity_type": "event",
+        "field_name": "year",
+        "evidence": "Zdroj popisuje ukončení této sestavy v létě 1986; ČT Bigbít přesněji uvádí derniéru na kolejích na podzim 1986."
       }
     ]
   }
