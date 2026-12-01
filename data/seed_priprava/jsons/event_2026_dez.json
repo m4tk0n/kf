@@ -76,5 +76,67 @@
       }
     ],
     "notes": "Darkzin řadí akci do archivu proběhlých událostí; Fobiazine a Rocklina dokládají ohlášený program a čas vystoupení. Samostatný post-event report potvrzující skutečné odehrání setu nebyl nalezen. Úplný festivalový lineup je zachycen v popisu; v relačním seznamu kapel je zatím propojena pouze Dezinfekce."
+  },
+  {
+    "type": "event",
+    "key": "event-dezinfekce-boost-stezk-autonoe-rockle-ceske-budejovice-2026-04-24",
+    "name": "Dezinfekce + Boost + Stezk + Autonoé – Rockle Klub",
+    "name_normalized": "dezinfekce boost stezk autonoe rockle klub",
+    "event_type": "concert",
+    "date_from": "2026-04-24",
+    "date_to": "2026-04-24",
+    "year": 2026,
+    "time_start": "19:00",
+    "time_end": null,
+    "city": "České Budějovice",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "venue_key": null,
+    "address": "Na Sadech 18, České Budějovice, Czechia",
+    "postal_code": null,
+    "description": "Hardcore / hardcore-punk / crust koncert. Archivní záznam uvádí kapely Dezinfekce, Boost, Stezk a Autonoé.",
+    "website_url": null,
+    "phone": null,
+    "email": null,
+    "price": null,
+    "organizer": null,
+    "promoter": null,
+    "facebook_url": null,
+    "ticket_url": null,
+    "flyer_url": null,
+    "image_url": null,
+    "bands": [
+      {
+        "band_key": "band-dezinfekce-cz",
+        "role": "performer",
+        "sort_order": 1,
+        "day": null,
+        "time_play": null,
+        "time_start": null,
+        "time_end": null,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "event_status": "occurred",
+    "confidence": "medium",
+    "status": "pending",
+    "matched_event_id": null,
+    "verification_level": "secondary_event_archive",
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "source_key": "source-dezinfekce-rockle-2026-04-24-darkzin",
+        "role": "event_archive",
+        "supports": [
+          "date_from",
+          "city",
+          "address",
+          "time_start",
+          "bands",
+          "event_status"
+        ]
+      }
+    ],
+    "notes": "Účast Dezinfekce je uvedena v archivním detailu akce. Ostatní účinkující jsou zachyceni v popisu; zatím nejsou propojeni s jejich samostatnými seed záznamy."
   }
 ]
