@@ -1707,6 +1707,14 @@
     "band-fuzz-orchestra-it": {
       "type": "band",
       "file": "band_track-brack_2013_unknown.json"
+    },
+    "band-propan-butan-unknown": {
+      "type": "band",
+      "file": "band_2014-2015_do-rady_unknown.json"
+    },
+    "band-bezstarost-unknown": {
+      "type": "band",
+      "file": "band_2014-2015_do-rady_unknown.json"
     }
   },
   "events": {
@@ -4509,6 +4517,18 @@
     "event-track-brack-open-air-bilina-2013-06-15": {
       "type": "event",
       "file": "event_2013_dr.json"
+    },
+    "event-do-rady-ponorka-litvinov-2014-10-04": {
+      "type": "event",
+      "file": "event_2014_dr.json"
+    },
+    "event-do-rady-legalizace-propan-butan-rockpubblica-slany-2015-04-10": {
+      "type": "event",
+      "file": "event_2015_dr.json"
+    },
+    "event-do-rady-zero-zero-hvjezda-teplice-2015-10-31": {
+      "type": "event",
+      "file": "event_2015_dr.json"
     }
   },
   "venues": {
@@ -4691,6 +4711,18 @@
     "venue-kulturni-dum-zihle": {
       "type": "venue",
       "file": "venue_2011_do-rady.json"
+    },
+    "venue-ponorka-litvinov": {
+      "type": "venue",
+      "file": "venue_2014-2015_do-rady.json"
+    },
+    "venue-rockpubblica-slany": {
+      "type": "venue",
+      "file": "venue_2014-2015_do-rady.json"
+    },
+    "venue-hvjezda-teplice": {
+      "type": "venue",
+      "file": "venue_2014-2015_do-rady.json"
     }
   },
   "tours": {
@@ -6121,6 +6153,22 @@
       "file": "source_do.json"
     },
     "source-track-brack-2013-faking": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-ponorka-2014-club-archive": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-rockpubblica-2015-bandzone": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-hvjezda-2015-zitteplice": {
+      "type": "source",
+      "file": "source_do.json"
+    },
+    "source-do-rady-hvjezda-2015-legalizace": {
       "type": "source",
       "file": "source_do.json"
     }
