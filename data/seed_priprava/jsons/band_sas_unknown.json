@@ -30,7 +30,11 @@
     "event_ids": [
       "event-houba-sas-sex-deviants-spinaci-spendlik-beroun-2003-05-02",
       "event-do-rady-open-air-bilina-kyselka-2011-09-03",
-      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12"
+      "event-do-rady-25-let-open-air-bilina-kyselka-2012-05-12",
+      "event-do-rady-sas-pankrac-2016-09-10",
+      "event-do-rady-vyvrhells-tynec-u-klatov-2018-03-17",
+      "event-do-rady-sas-pankrac-2018-09-15",
+      "event-do-rady-sas-pankrac-2019-12-14"
     ],
     "sources": [
       {
@@ -109,6 +113,27 @@
       {
         "source_key": "source-do-rady-open-air-2012-zona-a",
         "role": "event_lineup_or_concert_archive",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-sas-pankrac-2016",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-sas-2018-plzenskahudba",
+        "role": "concert_archive_or_event_lineup",
+        "supports": [
+          "event_ids"
+        ]
+      },
+      {
+        "source_key": "source-do-rady-sas-pankrac-2019",
+        "role": "concert_archive_or_event_lineup",
         "supports": [
           "event_ids"
         ]
