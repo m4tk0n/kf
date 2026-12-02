@@ -1,0 +1,97 @@
+{
+  "type": "event",
+  "id": "00168",
+  "tour_id": null,
+  "key": "event-vzdor-fest-xii-hostasovice",
+  "name": "Vzdor Fest XII.",
+  "event_type": "festival",
+  "date": "2026-08-14",
+  "date_from": "2026-08-14",
+  "date_to": "2026-08-15",
+  "city": "Hostašovice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00116",
+  "venue_key": "venue-vyletiste-u-zrzavky-hostasovice",
+  "price": null,
+  "time_start": "18:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "sobota",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-08-14 – 2026-08-15",
+    "text": "Benefiční DIY hardcore/punk festival 14.–15. 8. 2026 u Pramene Zrzávky. F.O.S.GEN. je uveden v sobotním programu mezi ohlášenými kapelami. Zdroje potvrzují pozvání a zařazení do programu, nikoli samostatně odehraný set."
+  },
+  "urls": [
+    {
+      "type": "event",
+      "url": "https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich",
+      "role": "secondary",
+      "note": "Fobiazine uvádí dvoudenní festival, sobotní line-up a F.O.S.GEN.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/560754-hostasovice-vyletiste-u-zrzavky-vzdor-fest-xii",
+      "role": "secondary",
+      "note": "Bandzone: datum 14.–15. 8. 2026, Výletiště u Zrzávky, kompletní program včetně F.O.S.GEN.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    },
+    {
+      "url": "https://www.czechcore.cz/Vzdor-Fest-XII.-P7046172.html",
+      "role": "secondary",
+      "note": "Czechcore potvrzuje termín, místo a F.O.S.GEN. v oznámeném programu.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/vzdor-fest-xii-2026-/",
+      "role": "secondary",
+      "note": "Archivní přehled uvádí termín, místo a F.O.S.GEN. mezi kapelami.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "announced_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+  ]
+}
