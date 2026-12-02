@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 482 | `00484` |
-| Místa | 79 | `00079` |
-| Akce 2010–2013 | 13 | `00112` |
+| Kapely | 489 | `00491` |
+| Místa | 82 | `00082` |
+| Akce 2010–2017 | 18 | `00117` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=484`, `venue=79`, `event=112`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=491`, `venue=82`, `event=117`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -817,6 +817,20 @@ Doplněno pět koncertů:
 - `00111` – 3. 5. 2013, Divadlo pod lampou, Plzeň; Adolpho, Inseminační stanice, P.V.A., Ucházím; 20:00, vstupné 100 Kč.
 - `00112` – 26. 10. 2013, Vinárna pod věží, Horažďovice; Děti chaosu, Kohout plaší smrt, P.V.A., Taras Bullba; 20:00, vstupné 60 Kč.
 
-Doplněno pět kapelních profilů `00480`–`00484` a místo Vinárna pod věží `00079`. Roční indexy: `_index_event_2012.json` a `_index_event_2013.json`. Source profil: `source_pva_archive_concerts_2012_2013.json`.
+Doplněno pět kapelních profilů `00480`–`00484` a místo Vinárna pod věží `00079`, Kalikovák `00080`, Pivnice Husovka `00081`, Černý orel `00082`. Roční indexy: `_index_event_2012.json` a `_index_event_2013.json`. Source profil: `source_pva_archive_concerts_2012_2013.json`.
 
 Další krok: koncerty P.V.A. 2016–2024 a poté kontrola úplnosti festivalového archivu 2010–2024.
+
+
+### Archiv P.V.A. – koncerty 2016–2017
+
+Doplněno pět koncertů:
+- `00113` – 29. 6. 2016, Kalikovák, Plzeň; Dominik Kotyza, P.V.A., Positive Mind, Znouzectnost, Zoey; 20:00, vstupné 120 Kč; křest CD P.V.A.
+- `00114` – 21. 10. 2016, Pivnice Husovka, Plzeň; Adult Misery, Budulínek, Dukla Vozovna, P.V.A., Rambanbám, Volant; 20:00; Plzeňská noc.
+- `00115` – 25. 11. 2016, Černý orel, Horažďovice; Adolpho, Dominik Kotyza, P.V.A.; 20:00; vstupné dobrovolné.
+- `00116` – 10. 2. 2017, Divadlo pod lampou, Plzeň; Kohout plaší smrt, Leniwiec, P.V.A.; 20:00; předprodej 120 Kč / na místě 150 Kč.
+- `00117` – 6. 10. 2017, Divadlo pod lampou, Plzeň; Adolpho, P.V.A., Rough Religion, Sisus Ralsis; 20:00, vstupné 90 Kč.
+
+Doplněno 7 profilů `00485`–`00491` a tři místa `00080`–`00082`; profily Budulínek `00468` a Sisus Ralsis `00463` doplněny o ověřený žánr a původ. Volant je propojen přes podrobnější profil `00252`. Roční indexy `_index_event_2016.json` a `_index_event_2017.json`. Source profil: `source_pva_archive_concerts_2016_2017.json`. Kontrola potvrdila všechny kapelní a venue reference.
+
+Další krok: koncerty P.V.A. 2018–2024.
