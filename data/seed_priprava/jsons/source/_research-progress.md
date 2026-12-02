@@ -1201,3 +1201,13 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Event `00163` Davová psychóza + F.O.S.GEN., 7. 11. 2025, Žlutý pes Pardubice, nyní obsahuje vazbu na Davovou psychózu `00250` a Fosgen `00514`.
 - Zdroj Punkgen: https://punkgen.sk/koncerty.php?year=2025. Vazby zůstávají announced; programový archiv nepotvrzuje samostatně odehrání obou setů.
 - V indexu existuje starší duplicitní profil Davové psychózy `00063`; nebyl automaticky sloučen. Profil `00250` byl zvolen pro vazbu, protože obsahuje oficiální web a novější zdroje. Deduplikace zůstává otevřená.
+
+## Aktualizovaný stav po post-event potvrzení Vzdor Fest XII (2. 12. 2026)
+
+- `00168` Vzdor Fest XII je `occurred`; oficiální aktualita See You In Hell z 31. 8. 2026 potvrzuje jejich vlastní vystoupení (`00564` = `confirmed_performed`). F.O.S.GEN. `00514` zůstává `announced`, protože individuální důkaz jeho setu nebyl nalezen.
+- Starší informační program festivalu uváděl také MENTAL TENSION `00579` a THE BASTARD `00580`; novější denní rozpis je vynechal. Záznamy zůstávají announced bez dne, nikoli potvrzené odehrané.
+- Event `00163` nyní propojuje Davovou psychózu `00250` a F.O.S.GEN. `00514`; duplicitní profil Davové psychózy `00063` nebyl bez samostatného rozhodnutí sloučen.
+- Aktuální počty: **574 kapel**, **123 míst**, **176 akcí**, **2 turné**. Poslední ID: band `00580`, venue `00123`, event `00176`, tour `00002`. Čítače a `_status.json` souhlasí; indexy bez duplicit.
+- Aktivní kořen Fosgen `00514`, maximální hloubka 3 hrany. Produkční import neproveden.
+
+**Další krok:** najít individuální post-event důkaz setu F.O.S.GEN. na Vzdor Fest XII, zejména ve fotografiích V. Bednarze; pokud se nepodaří, pokračovat dohledáním prvního koncertu současné kapely v roce 2023 a koncertů z roku 2024.
