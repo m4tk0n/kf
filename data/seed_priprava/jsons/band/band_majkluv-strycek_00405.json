@@ -30,10 +30,17 @@
   "logo_url": null,
   "description": {
     "period": "od 1987",
-    "text": "Pražská skupina, která vznikla z původně novoromantického Souboru tradičního popu. Zpočátku hrála temný post-punk, později patřila k průkopníkům českého hardcore. V rané sestavě působili Petr Stanko, Ivan Klein, Jaroslav Stuchlý, Amrit Sen, Jan Jukl a Petr Hošek. Později skupina používala také anglickou podobu názvu Michael's Uncle a přechodnou zkratku M.O.; tato návaznost je zatím vedena jako název/alias a bude samostatně prověřena podle dobových koncertních dokladů. Účast Majklova strýčka je doložena na Rockfestu 1987 v Paláci kultury, Rockfestu 1988 na scéně Tvrdé jádro a Rockové bilanci 88 v Lucerně."
+    "text": "Pražská skupina, která vznikla z původně novoromantického Souboru tradičního popu. Zpočátku hrála temný post-punk, později patřila k průkopníkům českého hardcore. V rané sestavě působili Petr Stanko, Ivan Klein, Jaroslav Stuchlý, Amrit Sen, Jan Jukl a Petr Hošek. Později skupina používala také anglickou podobu názvu Michael's Uncle a přechodnou zkratku M.O.; tato návaznost je zatím vedena jako název/alias a bude samostatně prověřena podle dobových koncertních dokladů. Účast Majklova strýčka je doložena na Rockfestu 1987 v Paláci kultury, Rockfestu 1988 na scéně Tvrdé jádro a Rockové bilanci 88 v Lucerně. V březnu 1988 skupina vystoupila v brněnském klubu Rubín; dochovaný záznam jedenácti skladeb vyšel jako LP Live Brno 1988 dne 24. 4. 2022 u PHR Records. V roce 1988 jsou doložena také vystoupení v pražském klubu U Zlatého melouna (26. 3.) a na letní scéně PKOJF (24. 6.). Záznam StB pouze oznamuje plánovaný koncert ve smíchovském Futuru na 23. 11. 1988; uskutečnění není ověřeno."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 2022,
+      "title": "Live Brno 1988",
+      "format": "LP",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://www.czechmusic.net/band.php?id=560-Majkluv-strycek",
@@ -64,6 +71,32 @@
         "description",
         "concert_history"
       ]
+    },
+    {
+      "url": "https://www.supraphonline.cz/album/687047-live-brno-1988",
+      "note": "Katalog PHR Records/Supraphonline: LP Live Brno 1988, vydání 24. 4. 2022; původní koncert v klubu Rubín v Brně v březnu 1988.",
+      "role": "primary",
+      "supports": [
+        "discography",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.fobiazine.net/article/12789/michael-s-uncle-live-brno-1988",
+      "note": "Recenze potvrzuje březnový koncert v Rubínu, sestavu a hostující dechovou sekci Už jsme doma a Extempore.",
+      "role": "primary",
+      "supports": [
+        "concert_history",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.academia.edu/44448355/%C4%8Cesk%C3%A1_nov%C3%A1_vlna_v_rockov%C3%A9_hudb%C4%9B_a_politika_p%C5%99estavby_1986_1989",
+      "note": "Odborná studie cituje hlášení StB o vystoupeních 26. 3. 1988 U Zlatého melouna a 24. 6. 1988 na letní scéně PKOJF; pro 23. 11. 1988 dokládá pouze plánovaný koncert ve Futuru.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
     }
   ],
   "country_code": "CZ",
@@ -83,6 +116,7 @@
   "verification_level": "medium",
   "checked_at": "2026-12-02",
   "notes": [
-    "Diskografie je průběžná; do discography jsou ponechána pouze vydání s doloženým rokem a nosičem. Otevřené položky se doplní po ověření katalogů."
+    "Diskografie je průběžná; do discography jsou ponechána pouze vydání s doloženým rokem a nosičem. Otevřené položky se doplní po ověření katalogů.",
+    "Koncert ve Futuru 23. 11. 1988 je zatím pouze plánovaný; nelze jej označit za odehraný."
   ]
 }
