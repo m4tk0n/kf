@@ -1,0 +1,44 @@
+{
+  "type": "venue",
+  "id": "00231",
+  "key": "venue-fotbalove-hriste-u-erpetu-praha-cz",
+  "name": "Fotbalové hřiště u Erpetu (Erpet Smíchov)",
+  "city": "Praha",
+  "country": "CZ",
+  "address": "Strakonická 510/6, 150 00 Praha 5, Česko",
+  "gps": "50.0643164, 14.4109658",
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://trisestryopenair.cz/?q=aktualne-archiv"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.prahasportovni.cz/sportoviste/fotbalove-hriste-sk-smichov"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Travnaté fotbalové hřiště u Erpetu na pražském Smíchově, využité pro Tři sestry 37 let Open Air 2022. Pořadatel uvádí nové místo jako fotbalové hřiště u Erpetu; sportovní katalog uvádí hřiště SK Smíchov na Strakonické 510/6."
+  },
+  "sources": [
+    {
+      "url": "https://trisestryopenair.cz/?q=aktualne-archiv",
+      "note": "Oficiální pořadatel uvádí pro Tři sestry 37 let Open Air 2022 nové místo – fotbalové hřiště u Erpetu na Smíchově.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "url": "https://www.prahasportovni.cz/sportoviste/fotbalove-hriste-sk-smichov",
+      "note": "Praha sportovní uvádí fotbalové hřiště SK Smíchov, Strakonická 510/6, Praha 5; popisuje využití hřiště také Erpet Golf Centrem.",
+      "role": "secondary",
+      "supports": [
+        "address",
+        "gps"
+      ]
+    }
+  ]
+}
