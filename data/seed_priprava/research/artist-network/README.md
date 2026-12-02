@@ -2695,3 +2695,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oficiální program uvádí vstupné 150/200 Kč; pořadatel 31. 7. 2024 zveřejnil poděkování účastníkům, čímž potvrzuje konání akce. Archiv kapely uvádí XIII. století, ale individuální odehrání zůstává announced.
 - Text programu je v obrázku, jeho obsah není dostupný v extrakci; neověřený line-up se nedoplňuje.
 - Čítače: band 898, venue 184, event 280, tour 5. Produkční import neproveden.
+
+
+## XIII. století – Festival malých pivovarů Jihlavska 2024 (2. 12. 2026)
+
+- Event `00281`: **Festival malých pivovarů Jihlavska 2024**, 20. 7. 2024 od 14:00, areál za zdravotním střediskem, Luka nad Jihlavou. Oficiální kalendář městyse uvádí vstupné 100 Kč a pět kapel: Jurič Pařil, Withface, Hairy Groupies, ExPáni a XIII. století.
+- Založeny event-only profily Jurič Pařil `00899`, Withface `00900` a ExPáni `00901`; znovu použity existující profily Hairy Groupies a XIII. století. Všech pět účastí zůstává announced bez post-event potvrzení.
+- Čítače: band 901, venue 184, event 281, tour 5. Produkční import neproveden.
