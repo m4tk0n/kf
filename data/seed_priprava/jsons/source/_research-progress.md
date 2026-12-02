@@ -1587,3 +1587,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Event status occurred; oba účinkující confirmed_performed. Čas a vstupné nebyly uvedeny.
 - Použity existující profily E!E `00074`, SPS `00024` a venue `00129`; žádná nová entita.
 - Source profil: `source_ee_sps_pisek_2022.json`. Produkční import neproveden.
+
+
+## E!E v Ponorce – Litvínov (2. 12. 2026)
+
+- Event `00233`: E!E v Ponorce, 29. 4. 2022, Hudební klub Ponorka, Litvínov (`00149`), začátek 20:00.
+- Archiv proběhlých koncertů E!E potvrzuje datum, místo, vlastní vystoupení a jméno dalšího účinkujícího George. E!E je confirmed_performed; George zůstává announced.
+- Nové venue `00149`: Hudební klub Ponorka, Podkrušnohorská 1720, 436 06 Litvínov, otevřen 12. 6. 2010; oficiální web a Citadela potvrzují, že jde o samostatný klub v podzemí komplexu.
+- Nový event-only profil `00780` George: identita a původ nejsou ověřeny; další historie se nerozšiřuje.
+- Source profil: `source_ee_ponorka_litvinov_2022.json`. Produkční import neproveden.
