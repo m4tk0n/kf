@@ -1,0 +1,89 @@
+{
+  "type": "event",
+  "id": "00262",
+  "key": "event-xiii-stoleti-interitus-serikova-plzen-2023-10-06",
+  "name": "XIII. století + Interitus – Plzeň 2023",
+  "event_type": "concert",
+  "date": "2023-10-06",
+  "date_from": "2023-10-06",
+  "date_to": "2023-10-06",
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00172",
+  "venue_key": "venue-kulturni-dum-serikova-plzen-cz",
+  "price": "410–490 Kč",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-10-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00816",
+      "band_key": "band-interitus-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-10-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Koncert XIII. století a plzeňské symphonic-metalové skupiny Interitus v KD Šeříková. Plzeňská hudba uvádí začátek ve 20:00 a cenu 410–490 Kč; místní kulturní přehled potvrzuje oba účinkující. Bez post-event dokladu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://www.plzenskahudba.cz/mista.php?detail=21"
+    },
+    {
+      "type": "local_listing",
+      "url": "https://www.plzen.cz/kulturni_tipy_co_prinese_prvni_rijnovy_vikend"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.plzenskahudba.cz/mista.php?detail=21",
+      "note": "Archiv Šeříkovky uvádí Interitus a XIII. století 6. 10. 2023 v 20:00, vstupné 410–490 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.plzen.cz/kulturni_tipy_co_prinese_prvni_rijnovy_vikend",
+      "note": "Místní kulturní přehled potvrzuje koncert XIII. století a Interitus v KD Šeříková.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "local_event_archive_and_culture_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Obě účasti zůstávají announced; nebyl nalezen individuální post-event doklad."
+  ]
+}
