@@ -2648,3 +2648,17 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidáno místo `00222`, event `00353`, 36 nových profilů účinkujících `01014–01050` (ID `01037` je vynecháno, protože Dog Eat Dog již existuje jako `00696`), source `source_plexis_concert_branch_2022_part10.json`; Acid Row `00996` doplněno z event-only na profil s ověřeným původem, rokem vzniku a žánrem.
 - Čítače: band 1050, venue 222, event 353, tour 5. Produkční import neproveden.
 - Další krok: dohledat post-event potvrzení Plexis a prověřit další koncerty Plexis v roce 2022; hloubka větve max. 3 hrany.
+
+
+## Plexis – Barrák Music Hrad a Footfest 2022 (2.–16. 7. 2022)
+
+- Event `00354`: PUNK!!! - Barrák Music Hrad 2022, Slezskoostravský hrad `00223`, Ostrava, 2.–3. 7. 2022, oficiální začátek 13:00, vstupné 900 Kč / 990 Kč online.
+- Oficiální pořadatel uvádí Plexis v line-upu a odkazuje přímo na Bandzone Plexis. GoOut u stejného festivalu uvádí Plexisovjanka. Rozpor je zachován; do akce je podle primárního zdroje připojeno Plexis `00408`, nikoli samostatný profil Plexisovjanka `00588`.
+- Line-up Barrák: The Exploited, GBH, Discharge, Stage Bottles, Podwórkowi Chuligani, Plexis, V.V.Ú., Bezlad, The Fialky, Do řady!, Bulbulators, Just Wär, The Neunikneš, Backfliping dog, The Bodybag, Copycats, Chráněná dílna.
+- Event `00355`: Footfest 2020 + 2021 + 2022 (vol. 16), fotbalové hřiště Želeč u Tábora `00224`, 15.–16. 7. 2022, start 15:00, 850 Kč (2 dny) / 550 Kč (1 den).
+- Line-up Footfestu je sjednocením dvou zdrojů: archiv Darkzin uvádí 24 jmen, Festivaly.eu dalších šest položek včetně Plexis. Zapsáno 30 unikátních účinkujících; zdrojový rozdíl zůstává v popisu.
+- Individuální gigografie Festivaly.eu řadí Footfest 2022 mezi minulé koncerty Plexis; účast `00408` je proto `confirmed_performed`, ale konkrétní den setu není znám. Ostatní účasti zůstávají announced.
+- Přidáno 14 profilů `01051–01064`, dvě místa `00223–00224`, dva eventy `00354–00355` a source `source_plexis_concert_branch_2022_part11.json`.
+- Upřesněno: Fest Pod Parou 2022 již obsahuje potvrzený set Plexis 28. 7. 2022 ve 23:20 na Stage A; Basinfirefest zůstává pouze announced kvůli rozporu v line-upu.
+- Čítače: band 1064, venue 224, event 355, tour 5. Produkční import neproveden.
+- Další krok: pokračovat říjnovými a listopadovými koncerty Plexis 2022 (Havlíčkův Brod, Teplice, Děčín, Kladno, Jablonec, Sadov, Vrhaveč, Jablunkov a Frýdek-Místek).
