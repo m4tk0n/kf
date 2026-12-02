@@ -1,0 +1,187 @@
+{
+  "type": "event",
+  "id": "00294",
+  "key": "event-bikers-fest-2025-cesky-krumlov",
+  "name": "Biker’s Fest 2025 (vol. 3)",
+  "event_type": "festival",
+  "date": "2025-06-13",
+  "date_from": "2025-06-13",
+  "date_to": "2025-06-15",
+  "city": "Český Krumlov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00188",
+  "venue_key": "venue-louka-pod-dubikem-cesky-krumlov-cz",
+  "price": "800 Kč (předprodej, 2 dny) / 1000 Kč (na místě, 2 dny) / 600 Kč (na místě, 1 den)",
+  "time_start": null,
+  "bands": [
+    {
+      "id": "00923",
+      "band_key": "band-blamage-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00924",
+      "band_key": "band-siax-ad-event-only",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00925",
+      "band_key": "band-fata-morgana-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00926",
+      "band_key": "band-krypton-protivin-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00927",
+      "band_key": "band-judas-priest-revival-event-only",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00928",
+      "band_key": "band-metallica-czech-tribute-band-event-only",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 7,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00929",
+      "band_key": "band-iron-maiden-revival-event-only",
+      "role": "performer",
+      "order": 8,
+      "sort_order": 8,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Třetí ročník rock/metalového Biker’s Festu v Českém Krumlově na louce pod Dubíkem. Archivní profil uvádí termín 13.–14. 6. 2025 a line-up Blamage, Siax A.D., XIII. století, Fata Morgana, Krypton, Judas Priest revival, Metallica Czech Tribute Band, Iron Maiden revival a další. Jihočeský turistický portál a Motorkáři.cz uvádějí festivalový rozsah 13.–15. 6. 2025; rozdíl v koncovém datu je zachován. Časy ani denní rozdělení setů nebyly nalezeny."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/biker%E2%80%99s-fest-2025-vol-3-/"
+    },
+    {
+      "type": "local_tourism_calendar",
+      "url": "https://www.jiznicechy.cz/kalendar/12362-biker-s-fest-3-rocnik-rockoveho-festivalu"
+    },
+    {
+      "type": "official_festival",
+      "url": "https://bikersfest.cz/o-festivalu/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/biker%E2%80%99s-fest-2025-vol-3-/",
+      "note": "Archivní detail uvádí 13.–14. 6. 2025, louku pod Dubíkem v Českém Krumlově, vstupné a osm jmenovaných účinkujících včetně XIII. století; seznam končí „a další“.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_key",
+        "bands",
+        "price"
+      ]
+    },
+    {
+      "url": "https://www.jiznicechy.cz/kalendar/12362-biker-s-fest-3-rocnik-rockoveho-festivalu",
+      "note": "Jihočeský turistický portál uvádí třetí ročník 13.–15. 6. 2025 a lokaci pod Dubíkem se souřadnicemi.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_key"
+      ]
+    },
+    {
+      "url": "https://www.motorkari.cz/motoakce/akce/?aid=15644",
+      "note": "Motorkáři.cz uvádí Biker’s Fest vol.3 13.–15. 6. 2025, Český Krumlov a vstupné 800 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "price"
+      ]
+    },
+    {
+      "url": "https://bikersfest.cz/o-festivalu/",
+      "note": "Oficiální pořadatel popisuje historii festivalu a jeho umístění na Dubíku v Českém Krumlově.",
+      "role": "primary",
+      "supports": [
+        "venue_key",
+        "description"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "event_archive_and_local_tourism_calendar",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Archivní detail uvádí konec 14. 6., zatímco Jihočeský turistický portál a Motorkáři.cz uvádějí 15. 6.; event range 13.–15. 6. zachovává širší potvrzené rozpětí.",
+    "Archivní seznam kapel je neúplný („a další“); jsou uvedeni pouze konkrétně jmenovaní interpreti, bez domýšlení dalších.",
+    "Denní přiřazení a časy jednotlivých setů nebyly doloženy; všechny položky mají day/time null.",
+    "Všechny účasti zůstávají announced bez individuálního post-event potvrzení."
+  ]
+}
