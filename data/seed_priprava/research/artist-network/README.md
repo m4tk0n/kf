@@ -3094,3 +3094,15 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Archivní detail uvádí vstupné 300 Kč předprodej / 350 Kč na místě a celý harmonogram: Tragedis `00013` 20:00–21:00, SPS `00024` 21:20–22:20, Nežfaleš `00004` 22:40–23:40, Supertesla `00625` 23:55–00:50.
 - Jde o třetí hranu Plexis → Tři sestry 37 let Open Air 2022 → SPS → tato zastávka. Účasti jsou announced; archivní listing s časy není nezávislým potvrzením odehrání.
 - Přidán source `source_plexis_concert_branch_2022_part15.json`. Čítače: band 1089, venue 235, event 370. Produkční import neproveden.
+
+
+## SPS – „30 let jsme v hajzlu“ tour 2022 (2. 12. 2026)
+
+- Zapsáno celé turné jako `00006` se 14 samostatnými zastávkami: `00371` Liberec (7. 10.), `00372` Ostrava (8. 10.), `00373` Plzeň (14. 10.), `00374` Praha (21. 10.), `00375` Aš (22. 10.), `00376` Bratislava (28. 10.), `00370` Brno (29. 10.), `00377` Litoměřice (18. 11.), `00378` České Budějovice (19. 11.), `00379` Klatovy (25. 11.), `00380` Jindřichův Hradec (26. 11.), `00381` Pec pod Sněžkou (3. 12.), `00382` Karlovy Vary (9. 12.) a `00383` Teplice (16. 12.).
+- Oficiální web SPS zveřejnil všech 14 plánovaných termínů v říjnovém a listopadovo-prosincovém rozpisu a 15. 12. 2022 potvrdil, že kapela odehrála 14 koncertů. Archiv koncertů SPS uvádí stejné zastávky jako proběhlé; všechny eventy jsou proto `occurred` a SPS má `confirmed_performed`.
+- U plzeňské zastávky `00373` je potvrzen také S.N.A.D. `00032`. Zpětná reportáž potvrzuje koncert 14. 10. 2022 v Bílej Medvěd. Darkzin listing uvádí Klub Watt; rozpor je zaznamenán, použito místo potvrzené oficiálním rozpisem a reportáží.
+- U teplické zastávky `00383` je zachována změna termínu: oficiální oznámení z 31. 10. uvádělo 10. 12., archiv proběhlých akcí eviduje skutečný termín 16. 12. 2022. Založen je pouze jeden event.
+- Nová místa `00236–00241`: Bílej Medvěd, Rock Café, Cihellna, Baronka, KlonDike music club a KNAK. U nových míst nebyly bez spolehlivého zdroje doplňovány adresy ani GPS.
+- Přidán source `source_sps_30-let-jsme-v-hajzlu-tour-2022.json`; rozšířen profil SPS `00024`; event `00370` doplněn o `tour_id: 00006`; aktualizovány `_tour.json`, `_index_event_2022.json`, `_index_venue.json` a `_counters.json`.
+- Čítače: band 1089, venue 241, event 383, tour 6. Produkční import neproveden.
+- Další krok: pokračovat samostatnou koncertní větví SPS; prověřit Ska Punk Night 2022 (2.–3. 9., Pivnice Kufr, Vrchlabí) a další koncertní vazby, neopakovat již zapsané zastávky turné.
