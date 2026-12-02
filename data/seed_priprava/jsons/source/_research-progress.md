@@ -2521,3 +2521,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - **The Locos (00840)**: změněno z `announced` na `confirmed_performed`. Individuální gigografie Songkick uvádí Fest Pod Parou 2022 jako minulý koncert kapely 28.–30. 7. 2022 v Na Bojišti, Trutnov. Zdroj: https://www.songkick.com/artists/199854-locos/gigography.
 - Jde o sekundární koncertní archiv konkrétní kapely; nepoužívá se pouze předfestivalový lineup. Tímto důkazem je stav The Locos potvrzen.
 - Stav eventu `00198`: **44 confirmed_performed, 1 not_performed, 20 announced**. Ročník 2021 zůstává uzavřený.
+
+
+## Fest Pod Parou 2022 – další archivní kontrola (2. 12. 2026)
+
+- Prohledány individuální Bandzone archivy 2022 pro Veselí Koníci, Hannibal Lecter, Flashback a N.V.Ú.; žádný z těchto profilů v načteném archivu neobsahuje záznam Fest Pod Parou 2022. Samotná absence záznamu není důkazem neúčasti, proto zůstávají `announced`.
+- U Záviše prověřen profil Kultura.cz; uvádí životopis a diskografii, ale sekce archivu akcí hlásí 0 akcí. Bez potvrzení festivalu.
+- U Ga-Ga Zielone Żabki prověřen Concert Archives; v roce 2022 uvádí koncerty 30. 4. v Kołobrzegu a 24. 9. v Rotterdamu, nikoli Trutnov. Jde o neúplný sekundární archiv, proto se neoznačuje `not_performed`.
+- U Izerbejdżanu nalezen oficiální článek polské vězeňské služby o koncertu 12. 11. 2022 v Zarębě; nepotvrzuje ani nevyvrací festival 28.–30. 7.
+- U Stará Puška prohlédnut oficiální web; uvádí sólového interpreta a současný seznam koncertů, nikoli archiv roku 2022. Bez důkazu.
+- U The Locos byl naopak nalezen individuální gigový archiv Songkick, který potvrzuje Fest Pod Parou 2022; tento záznam je již zohledněn jako `confirmed_performed`.
+- Žádný další stav se nemění. Event `00198` zůstává na **44 confirmed_performed, 1 not_performed, 20 announced**. Nepřítomnost v neúplném koncertním archivu není automaticky považována za zrušení vystoupení.
