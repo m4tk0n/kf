@@ -1946,3 +1946,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Aktuální kontrola eventu 00198: 20 confirmed_performed, 1 not_performed (Muerti), 31 announced z 52 položek.
 - Zdroje: https://collaborate.darkzin.cz/shlednute-kapely/ignite/; https://collaborate.darkzin.cz/shlednute-kapely/rv-4/; https://collaborate.darkzin.cz/shlednute-kapely/the-varukers/; https://bandzone.cz/starepusky?at=gig&gy=2022.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – potvrzení Just Wär (2. 12. 2026)
+
+- Individuální archiv „Shlédnuté kapely“ na Darkzin uvádí u Just Wär (00623) Fest Pod Parou 2021 + 2022 (vol. 19), 28.–30. 7. 2022, na Bojišti v Trutnově. Účast byla změněna na confirmed_performed; zdroj doplněn do profilu i eventu.
+- Jde o post-event archiv konkrétní kapely, bez doložení přesného času setu.
+- Stav eventu 00198: 22 confirmed_performed, 1 not_performed (Muerti), 29 announced z 52 položek.
+- Zdroj: https://collaborate.darkzin.cz/shlednute-kapely/just-war/.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
