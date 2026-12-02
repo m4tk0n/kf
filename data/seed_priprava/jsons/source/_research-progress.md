@@ -1150,3 +1150,9 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Továrna na Absolutno a Duše zůstávají v popisu eventu bez band vazby: první projekt se nepodařilo bezpečně identifikovat, druhý má příliš obecný název. Nevytvářet profily pouze odhadem.
 - Bandzone má dva dílčí záznamy stejného data a místa: Jelen Fest VIII (Osliz, Aso-Naga, RV4, Roztrhlej Dedáč) a Jelenfest (J.T.N.). Jsou použity jako podpůrné zdroje, nikoli jako důvod k založení duplicitních eventů.
 - Zdroje: https://www.mestomimon.cz/modules/file_storage/download.php?file=06765610%7C4013&inline=1#page=23; https://bandzone.cz/koncert/560965-2026-05-23-osliz-hospoda-u-jelena-jelenfest; https://bandzone.cz/koncert/560368-2026-05-23-jtn-hospoda-u-jelena-jelenfest.
+
+### Punk Rock Night – doplnění profilu The Peacemakers (event 00165)
+
+- Bandzone potvrzuje The Peacemakers jako punk-rockovou kapelu z Teplic a uvádí její sestavu i vydané singly z roku 2022: https://bandzone.cz/thepeacemakers.
+- Profil `00557` byl vytvořen a propojen s eventem `00165` jako announced.
+- Nátěrová Hmota zůstává v textu programu jako účinkující, ale bez samostatného band profilu; zatím nebyl nalezen dostatečně spolehlivý identifikační profil.
