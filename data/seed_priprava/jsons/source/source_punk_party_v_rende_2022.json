@@ -1,0 +1,37 @@
+[
+  {
+    "type": "source",
+    "key": "source-punk-party-v-rende-2022",
+    "url": "https://bandzone.cz/koncert/523885-roudnice-nad-labem-club-renda-punk-party-v-rende",
+    "domain": "bandzone.cz",
+    "title": "Punk Party v Rendě",
+    "source_type": "official_event_detail",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punk-party-v-rende-2022-club-renda-roudnice",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;times;price",
+        "evidence": "Detail Bandzone uvádí 12.–13. 11. 2022, Club Renda, E!E, 20:00–00:55 a vstupné 200/250 Kč."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí E!E jako vystupující kapelu."
+      },
+      {
+        "entity_key": "venue-club-renda-roudnice-nad-labem-cz",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail koncertu uvádí Club Renda, Rvačov 136, Roudnice nad Labem."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  }
+]
