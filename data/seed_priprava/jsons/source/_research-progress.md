@@ -1171,3 +1171,15 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Vytvořeno 17 profilů účinkujících `00562–00578`; existující Rozruch `00069` a Fosgen `00514` propojeny bez duplikace. Profily zahraničních účinkujících jsou označeny `foreign_performer`; nejasný původ u How Long? a Geldshit zůstává null/unclassified.
 - Každá vazba nese `day` pátek/sobota a `status=announced`. Zdroj: https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich.
 - Festivalový program dokládá plánovanou sestavu, nikoli odehrání každého setu; post-event potvrzení zůstává otevřené.
+
+## Aktuální checkpoint po doplnění Vzdor Fest XII (2. 12. 2026)
+
+- Aktivní kořen: Fosgen / F.O.S.GEN. `00514`, maximální hloubka 3 hrany. Navazující kapela Haters `00538` zůstává zaznamenána jako samostatná větev v rámci síťového průchodu.
+- Event `00168` má nyní všech 19 kapel včetně denního rozdělení: pátek 8, sobota 11. Nově založené profily `00562–00578`; existující Rozruch `00069` a Fosgen `00514` propojeny.
+- U eventů `00164–00169` byly doplněny ověřené CZ/SK a zahraniční účinkující tam, kde existují dostatečné identifikační podklady. Neidentifikované položky zůstávají v popisu bez vymyšlených profilů.
+- Post-event účast Fosgenu na StreetPárty `00171` a Punk Night `00172` zůstává neověřená; obě vazby jsou `announced`. Event `00170` zůstává jediným potvrzeným vystoupením z protestního happeningu.
+- Chronologická validace Band–Event a rozlišení `event_status` vs. `bands[].status` jsou nyní součástí `install/seed_research/README.md`.
+- Aktuální indexované počty: **572 kapel**, **123 míst**, **176 akcí**, **2 turné**. Poslední ID: band `00578`, venue `00123`, event `00176`, tour `00002`. `_index_band`, `_index_venue`, `_index_event_2025` a `_index_event_2026` byly zkontrolovány; duplicity ID nenalezeny.
+- Čítače `_counters.json`: band `00578`, venue `00123`, event `00176`, tour `00002`. `_status.json` souhlasí. Produkční import neproveden.
+
+**Jediný další krok:** dohledat post-event fotky, reporty nebo přímé potvrzení účasti Fosgenu na Vzdor Fest XII (event `00168`) a případně aktualizovat konkrétní vazbu; bez takového důkazu ponechat `announced`. Následně pokračovat přesným prvním koncertem 2023 a koncerty 2024.
