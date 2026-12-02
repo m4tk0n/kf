@@ -1527,3 +1527,11 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 
 - Úplný report z 18.–19. 7. 2003 popisuje areál na okraji Dobrohoště za hrází, v záplavovém území jednoho z dunajských ramen. Přístup vedl částečně asfaltovou a částečně nezpevněnou cestou. U fotbalového hřiště stálo pódium; podél cesty byly vstupní kontrola, parkoviště, sociální zázemí, stánky a občerstvení; stanová plocha ležela za hřištěm.
 - Tento historický popis byl doplněn do existujícího venue 00037 a eventu 00044. Přesná adresa ani GPS z reportu nevyplývají, proto zůstávají nevyplněné. První kapela v pátek začala kolem poledne, ale její název reportér neznal; line-up zůstává 24/38.
+
+
+## Punk Island II. 2003 – line-up doplněný podle komunitně sdíleného plakátu (2. 12. 2026)
+
+- OCR přepis dochovaného plakátu z komunitní skupiny Databáza slovenského punku rozšířil event `00044` z 24 na 31 propojených kapel.
+- Připojeny existující profily B.S.C. `00147`, Punkreas `00121`, Tri groše `00139` a S.P.S. `00024`; založeny profily Naša Vec `00260`, Happy Cocks `00261` a Druhá L!ga `00262` (alias Dedo Jozef podle Databázy slovenského punku).
+- Nejednoznačné OCR zápisy zůstávají nevyřešenými kandidáty; nebyly automaticky slučovány s podobně pojmenovanými kapelami. Facebookový příspěvek nebylo možné přímo načíst, proto se zdrojová poznámka výslovně odkazuje na uživatelem dodaný přepis.
+- Sedm z historického odhadu 38 účinkujících zůstává neidentifikovaných. Nově přidaným kapelám nebyl přiřazen den, protože jej přepis plakátu neuvádí.
