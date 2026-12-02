@@ -603,14 +603,16 @@ Název JSON souboru akce v adresáři `jsons/event/` musí začínat nejpřesně
 
 - `YYYY-MM-DD_...` – známý rok, měsíc i přesný den.
 - `YYYY-MM-xx_...` – známý rok a měsíc, přesný den není znám.
-- `YYYY_...` – známý pouze rok; měsíc ani den nejsou doloženy.
-- `unknown_...` – není doložen ani rok konání.
+- `YYYY-xx-xx_...` – známý pouze rok; měsíc ani den nejsou doloženy.
+- `unknown-xx-xx_...` – není doložen ani rok konání.
+
+Každý název musí mít vždy tři datumové části oddělené pomlčkou. Neznámý měsíc nebo den se zapisuje jako `xx`; části data se nikdy nevynechávají.
 
 Příklady:
 - `2026-12-24_nazev-akce_00123.json`
 - `2026-12-xx_nazev-akce_00123.json`
-- `2026_nazev-akce_00123.json`
-- `unknown_nazev-akce_00123.json`
+- `2026-xx-xx_nazev-akce_00123.json`
+- `unknown-xx-xx_nazev-akce_00123.json`
 
 Toto pravidlo určuje pouze pojmenování souboru. V JSON profilu ponech `date_from` a `date_to` podle skutečně doložené přesnosti: neznámý den nebo měsíc se nesmí doplňovat; neznámé datumové hodnoty zůstávají `null`. Pokud je znám pouze rok, zachovej jej v odpovídajícím poli podle aktuálního datového formátu. Rok v názvu souboru a v ročním event indexu musí odpovídat doloženému roku; akce bez známého roku patří do indexu určeného aktuální metodikou pro neznámý rok.
 
