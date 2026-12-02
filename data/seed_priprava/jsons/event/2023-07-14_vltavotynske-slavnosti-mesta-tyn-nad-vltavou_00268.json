@@ -1,0 +1,178 @@
+{
+  "type": "event",
+  "id": "00268",
+  "key": "event-vltavotynske-slavnosti-mesta-2023-tyn-nad-vltavou",
+  "name": "Vltavotýnské slavnosti města 2023",
+  "event_type": "festival",
+  "date": "2023-07-14",
+  "date_from": "2023-07-14",
+  "date_to": "2023-07-15",
+  "city": "Týn nad Vltavou",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00175",
+  "venue_key": "venue-namesti-miru-tyn-nad-vltavou-cz",
+  "price": "150 Kč",
+  "time_start": "17:55",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00842",
+      "band_key": "band-claymore-event-only",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-07-14",
+      "time_start": "18:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00843",
+      "band_key": "band-sto-zvirat-event-only",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-07-14",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00844",
+      "band_key": "band-flam-event-only",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2023-07-14",
+      "time_start": "22:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00845",
+      "band_key": "band-olympic-revival-event-only",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2023-07-15",
+      "time_start": "15:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00846",
+      "band_key": "band-milan-peroutka-perute-event-only",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2023-07-15",
+      "time_start": "17:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": "2023-07-15",
+      "time_start": "19:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00847",
+      "band_key": "band-michal-hruza-kapela-hruzy-event-only",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 7,
+      "day": "2023-07-15",
+      "time_start": "21:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00848",
+      "band_key": "band-the-people-event-only",
+      "role": "performer",
+      "order": 8,
+      "sort_order": 8,
+      "day": "2023-07-15",
+      "time_start": "23:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Dvoudenní městské slavnosti na náměstí Míru v Týně nad Vltavou. Oficiální kalendář města uvádí hlavní program obou dnů včetně přesných začátků osmi vystoupení; následný městský report potvrzuje, že se na pódiu vystřídali všichni uvedení účinkující včetně XIII. století. Doprovodné akce v archivním textu označené datem 16. 7. 2022 nejsou součástí ročníku 2023 a do line-upu nebyly převzaty."
+  },
+  "urls": [
+    {
+      "type": "official_city_calendar",
+      "url": "https://www.tynnadvltavou.cz/kalendar/1282-vltavotynske-slavnosti-mesta-2023"
+    },
+    {
+      "type": "post_event_city_report",
+      "url": "https://www.tnv.cz/assets/File.ashx?id_dokumenty=25443&id_org=17212#page=5"
+    },
+    {
+      "type": "event_archive",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/vltavotynske-slavnosti-mesta-2023/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.tynnadvltavou.cz/kalendar/1282-vltavotynske-slavnosti-mesta-2023",
+      "note": "Oficiální kalendář města potvrzuje termín 14.–15. 7. 2023, místo náměstí Míru, vstupné a hlavní program obou dnů včetně časů osmi účinkujících.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_key",
+        "time_start",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.tnv.cz/assets/File.ashx?id_dokumenty=25443&id_org=17212#page=5",
+      "note": "Následný městský měsíčník potvrzuje uskutečnění 18. ročníku a výslovně uvádí, že na pódiu vystoupili mimo jiné XIII. století, Sto zvířat, Claymore, Flám, Olympic revival, Milan Peroutka, Michal Hrůza a The People.",
+      "role": "primary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/vltavotynske-slavnosti-mesta-2023/",
+      "note": "Archiv akce uvádí celý hlavní program včetně rozlišení dnů a časů; oddělené doprovodné akce jsou v témže textu chybně označeny datem 16. 7. 2022 a nebyly přeneseny do programu roku 2023.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_city_calendar_and_post_event_city_report",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Časy jsou časy začátků jednotlivých vystoupení podle oficiálního kalendáře; konce setů nebyly uvedeny.",
+    "Páteční program: Claymore, Sto zvířat, Flám. Sobotní program: Olympic revival, Milan Peroutka & Perutě, XIII. století, Michal Hrůza a kapela Hrůzy, The People.",
+    "V archivním popisu se pod hlavním programem nachází blok doprovodných akcí označený 16. 7. 2022; jde o předchozí ročník, nikoli line-up 2023."
+  ]
+}
