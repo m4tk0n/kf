@@ -465,7 +465,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - **2006:** koncertní archiv Punkgen a dobové oznámení potvrzují 21.–22. 7.; Punkgen fotogalerie uvádí 14.–15. 7. Event 00041 používá 21.–22. 7. podle koncertního programu a oznámení, alternativní datum je zachováno jako rozpor.
 - **2007:** Ticketportal uvádí hlavní program 20.–21. 7., ale otevření festivalových bran již 19. 7. ve 12:00. Event 00040 má období 19.–21. 7. a hlavní koncertní datum 20.–21. 7.
 - **2008:** Punkgen fotogalerie uvádí 17.–18. 7.; Punkgen koncertní archiv, Punk Portal a archiv The Fialky potvrzují program 18.–19. 7. Event 00039 zachycuje širší rozpětí 17.–19. 7. a uvádí hlavní program 18.–19. 7. Čas The Fialky je rovněž rozporný: jejich archiv uvádí 12:00, festivalový program 12:55–13:30.
-- Neúplné line-upy: 2002 pouze 3 potvrzená jména, 2003 14, 2004 29 z avizovaných 40. Další výzkum má přednostně hledat dobové plakáty, programy a archivní stránky k těmto třem ročníkům.
+- Neúplné line-upy: 2002 má 8 potvrzených jmen z 27, 2003 má 19 doložených jmen z odhadovaných 38, 2004 má 29 z avizovaných 40. Další výzkum má přednostně hledat dobové plakáty, programy a archivní stránky k těmto třem ročníkům.
 
 
 ## Punk Island 2003 – doplnění předfestivalového článku (2. 12. 2026)
