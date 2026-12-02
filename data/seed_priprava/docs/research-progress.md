@@ -81,3 +81,8 @@ Doplněn také profil Ošklid `00422` jako spoluinterpreta split alba Z kopce/O�
 Otevřena samostatná větev P.V.A. s limitem 3 hran. Zpracovány dva doložené festivaly roku 2026: PUNKOVÝ ŽNĚ vol.3 (event 00087, Letní parket Žerovice 00061) a Něcobraní 2026 (event 00088, Hostinec Pod Kopcem 00062). Založeno 13 profilů souvisejících hudebních účinkujících 00425–00437, oba kompletní hudební line-upy jsou propojené s P.V.A. Aktualizován profil P.V.A. o doloženou sestavu a vydání 2016, 2020 a 2021. Zdroje jsou v `source_pva_concert_branch_2026.json`; produkční import neproveden.
 
 Další úloha: projít archiv P.V.A. na Plzeňské hudbě – koncerty a festivaly 2010–2026 – a pokračovat třetí hranou přes nově nalezené prioritní kapely.
+
+
+### Třetí hrana přes Drtimosaz
+
+P.V.A. → PUNKOVÝ ŽNĚ vol.3 → Drtimosaz → koncert Festival na ulici 2026 – Drtimosaz dne 16. 8. 2026, 19:00–20:00, Náplavka U Ježíška, Plzeň (event 00089, venue 00063). Profil Drtimosaz rozšířen o vznik v lednu 2004, historii sestavy a devět vydání z let 2004–2024 podle Bandzone. Městský kulturní katalog potvrzuje Náplavku U Ježíška jako prostor pro koncerty a festivaly. Hloubka větve zůstává přesně do tří hran.
