@@ -1613,3 +1613,6 @@ První koncertní uzel tvoří Rockfest 1987 v Paláci kultury v Praze. Archivn�
 Navazující cesta vede přes společného účinkujícího F.P.B. k akci Punkový parník 6. 7. 1985 v Praze. Paměť národa uvádí F.P.B., Plexis a Už jsme doma, dále Jogurt BB; Hluchý telefon byl na pozvánce, ale kvůli zásahu StB nedorazil. HNF na parníku nevystupovali. Graf: `HNF → Rockfest 1987 → F.P.B. → Punkový parník 1985` (max. 3 hrany).
 
 Založeny jsou profily HNF `00402` a F.P.B. `00403` včetně samostatných zdrojových profilů. Eventy Rockfest 1987 a Punkový parník budou založeny po ověření úplného dochovaného programu, přesnější identifikaci míst a kontrole duplicit. Neznámé datum Rockfestu zůstává neznámé; produkční import neproveden.
+
+
+Doplňující fronta koncertních uzlů HNF: `Zborná 1985` (víceskupinový záznam), Rockfest 1988 – „Tvrdé jádro“ dne 1. 4. 1988 v Malém sále Paláce kultury, Rocková bilance 88 v Lucerně (prosinec 1988), poslední koncert v ostravském klubu Žalák (bez přesného dne) a `Live Brno-Musilka` (1988). Záznam `Reálný punk kontra reálný hnůj – Live in Pakul '87` zůstává samostatnou nevyřešenou položkou; neslučovat jej automaticky s Rockfestem 1987. Tyto uzly čekají na eventové profily a kontrolu duplicit.
