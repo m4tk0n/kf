@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** audit diskografií devíti kapel z Upside Down!cz Fest a založení dvou koncertních větví od I.Z.S. a Driáku.
+- **Dokončená pracovní jednotka:** první průchod diskografiemi devíti kapel z Upside Down!cz Fest a založení dvou koncertních větví od I.Z.S. a Driáku.
 - **Aktivní větev:** I.Z.S. → koncertní přehled 2026; poslední zapsaná akce v této větvi je Punkáči na sněhu fest V. (event 00020).
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
@@ -26,7 +26,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Poslední dokončená jednotka
 
-### Audit diskografií devíti kapel z Upside Down!cz Fest
+### První průchod diskografiemi devíti kapel z Upside Down!cz Fest
 
 - Znouzectnost: doplněny reedice Odrhovaček (1997) a Obludného Neználka (1999), živé demo Happy X-mas a kompilace; předchůdčí demo Zastávka Mileč (1984) bylo vyňato z diskografie ZNC.
 - Upside Down!cz: doplněno digitální re-vydání To je můj punk! (2022).
@@ -176,7 +176,7 @@ Pokračovat úplným auditem diskografií a profilů devíti nových prioritníc
 
 ## Rekurzivní pokračování – audit diskografií a dvě nové koncertní větve (2. 12. 2026)
 
-### Dokončený audit devíti kapel z Upside Down!cz Fest
+### První průchod diskografiemi devíti kapel z Upside Down!cz Fest
 - Znouzectnost: doplněny CD reedice Odrhovaček (1997) a Obludného Neználka (1999), živé demo Happy X-mas, kompilace Znouzectnost uvádí své hosty; předchůdčí demo Zastávka Mileč (1984) bylo vyňato z diskografie ZNC, protože předchází vzniku Znouzectnosti.
 - Upside Down!cz: doplněno digitální re-vydání To je můj punk! (2022), původní CD z roku 2015 zachováno.
 - Vision Days: opraven rok vydání Na háku na 2006 podle oficiálního seznamu CD; doplněna video vydání Brněnecfest 5–11 a DVD Živák z Brněnecfestu; upřesněny formáty live CD a split CD.
@@ -186,7 +186,7 @@ Pokračovat úplným auditem diskografií a profilů devíti nových prioritníc
 - Existence nové doby: potvrzeno šest alb 2003–2018.
 - Sex Deviants: opraven katalog na demo Nečum (1998) a šest studiových alb; odstraněna chybná položka Punkémon (2020) a nesprávná položka Známý interpret (2014), doplněno eponymní album Sex Deviants (2014).
 - I.Z.S.: diskografie rozšířena na pět singlů (2025–2026), vznik ponechán jako přelom 2024/2025 bez falešně přesného roku; první koncert 14. 3. 2025 v klubu OKO v Havlíčkově Brodě.
-- Přidán samostatný source profil `source_discography_upside_down_bands_2026.json`; profily mají zdroje přímo v `sources[]`. Otevřené katalogové rozpory a neověřené položky zůstávají výslovně označeny.
+- Přidán samostatný source profil `source_discography_upside_down_bands_2026.json`; profily mají zdroje přímo v `sources[]`. Jde o první auditní průchod, nikoli definitivní uzavření všech diskografií; otevřené katalogové rozpory a neověřené položky zůstávají výslovně označeny.
 
 ### Větev I.Z.S. → Punkáči na sněhu fest V.
 - I.Z.S. jako výchozí kapela: doložený koncert 14. 3. 2026 v Jihlavě.
