@@ -476,3 +476,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Opraveno také počítání neúplného ročníku 2004: 29 doložených z 40 znamená 11 chybějících, nikoli 12.
 - Aktuální čítače po této dávce: 257 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
 - Další konkrétní krok: dohledat úplný program 38 kapel ročníku 2003; následně hledat další jména ročníků 2002 a 2004.
+
+
+## Punk Island 2004 – personální hrana Konflikt ↔ Galadriel (2. 12. 2026)
+
+- V dobovém reportu Metalopolis z Punk Islandu vol. 3 (16.–17. 7. 2004) je u vystoupení Konfliktu uveden nový kytarista Tomáš, označený jako kmenový člen doommetalové Galadriel. Zpráva Šamorínčan z 12. 10. 2020 identifikuje hudebníka jako Tomáše „Tomax“ Gábriše a potvrzuje jeho působení v Konfliktu v letech 2004–2005 i návrat do kapely v roce 2020.
+- Založen profil související, nikoli punkové kapely Galadriel (00258): Bratislava, Slovensko, vznik 1995, gothic/doom metal. Doplněna základní diskografie a zdroje k historii. Galadriel není přidána do line-upu Punk Islandu; jde výhradně o personální vazbu přes Tomaxe Gábriše.
+- Profil Konflikt 00059, event Punk Island vol. 3 00043 a zdrojový profil source_punk_island_2004.json byly doplněny o tuto hranu. V souladu se schématem nebylo vytvořeno přímé pole Band–Band; společná osoba je popsána v obou profilech a propojena přes důkazní source links[].
+- Čítače: 258 kapel, 37 míst, 45 akcí celkem, 2 turné. Line-up ročníku 2004 zůstává 29/40; tato rešerše nepřidává dalšího účinkujícího. Produkční import neproveden.
+- Další krok: pokračovat v hledání úplného programu Punk Islandu 2003 (19/38), neznámých účinkujících ročníku 2002 (8/27) a zbývajících 11 jmen ročníku 2004.
