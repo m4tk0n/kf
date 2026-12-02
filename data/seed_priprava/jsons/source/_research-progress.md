@@ -1834,3 +1834,17 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - M3ta (`00596`) má nově ověřenou identitu: Třebíz, vznik jaro 2012, pop/punk; zařazena mezi prioritní CZ/SK punkové kapely.
 - Dvě další kapely z reklamního tvrzení „13 kapel“ se stále nepodařilo identifikovat; do programu se nedoplňují odhadem.
 - Další rozšiřování této větve je omezeno hloubkou 3; další úkoly zůstávají v rámci ročníku 2022 a následného uzavření Brněnecfestu.
+
+
+## DETONATOR PUNK FEST 2021 (No. 8) – Frýdek-Místek (2. 12. 2026)
+
+- Založen event `00257` DETONATOR PUNK FEST 2021 (No. 8), skutečný termín 15.–16. 4. 2022, Zkušebna Art Club, Frýdek-Místek.
+- Založeno venue `00169` Zkušebna Art Club, Heydukova 85, 738 01 Frýdek-Místek, GPS 49.69091, 18.3417508.
+- Detail Bandzone a archiv Darkzin obsahují kompletní dvoudenní program: 20 kapel s časy (10 v pátek, 10 v sobotu) a Garlands navíc v seznamu účinkujících bez časového slotu.
+- Individuální archivy proběhlých koncertů potvrzují vystoupení šesti kapel: Tragedis, IQ:60, Zeměžluč, !V.V.Ú., Vision Days a P.U.M. Ostatní položky jsou zatím pouze `announced`.
+- Založeno devět event-only profilů: Mletý Standard (`00801`), The Neunikneš (`00802`), Raise Your Middle Finger (`00803`), Positive (`00804`), Dáša Fon Fľaša (`00805`), Zlomená Játra (`00806`), Nitrocel (`00807`), Hobití Noha (`00808`) a Garlands (`00809`).
+- Opraven alias existujícího profilu BackFlippingDog (`00559`) o podoby „Backfliping Dog“ a „Backfliping Dog (BFD)“ z programu.
+- Positive z Frýdku-Místku (`00804`) je odlišný profil od Positive Mind (`00486`). U Zlomené Játry je rozpor lokality: program uvádí Opavu, Bandzone profil Prahu; město proto zůstává prázdné.
+- Hloubka větve: Tragedis → Detonator Punk Fest → účinkující kapely / Zkušebna Art Club. Další hrany za třetí úroveň nerozvíjet.
+- Zdroje: `https://bandzone.cz/koncert/522502-frydek-mistek-zkusebna-art-detonator-punk-fest`; `https://www.darkzin.cz/archiv-probehlych-akci/detonator-punk-fest-2021-no-8-/`; `https://collaborate.darkzin.cz/kluby-cesko/zkusebna-art-club/`.
+- Produkční import neproveden; rok 2021 nezačínat.
