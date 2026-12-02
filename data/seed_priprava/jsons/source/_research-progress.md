@@ -514,3 +514,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Popis eventu 00044 byl opraven tak, aby uváděl všech 20 současně propojených jmen, vysvětloval výběrový charakter článku Vasárnap a zachovával rozpor v datu Punkgen.
 - Odhad 38 kapel zůstává orientační; proti 20 jmenovitě doloženým účinkujícím zůstává **18 neidentifikovaných**. Čítače zůstávají **258 kapel, 37 míst, 45 akcí, 2 turné**. Žádný nový profil ani vazba nebyly založeny. Produkční import neproveden.
 - Další krok: hledat úplný archivní program 2003, zejména archivní kopii původního reportu Punk Portálu nebo starý web Punk Islandu/Konfliktu; poté pokračovat otevřenými line-upy 2002 (8/27) a 2004 (29/40).
+
+
+## Punk Island 2003 – účast DPH a Odpad potvrzená fotogalerií (2. 12. 2026)
+
+- Otevřena konkrétní fotogalerie Punkgen „25.7.2003 PUNK ISLAND II. – Dobrohosť“ (album 206). Pět fotografií nese popisky DPH, Konflikt a Odpad; DPH a Odpad jsou tak doloženými účinkujícími, Konflikt byl v eventu již evidován.
+- Do eventu 00044 byly doplněny existující profily DPH 00135 a Odpad 00136. Oba profily dostaly zdrojovou vazbu na konkrétní album Punkgen a zdrojový profil source_punk_island_2003.json byl rozšířen o samostatné vazby k oběma kapelám. Žádný nový profil nebyl vytvořen.
+- Album uvádí datum 25. 7. 2003. To je nadále v rozporu s Setlist.fm, Punk Portálem, dobovým oznámením Vasárnap a koncertními archivy, které potvrzují 18.–19. 7. 2003. Fotografie dokazují účast kapel na Punk Island II, ale neumožňují určit, zda 25. 7. je chybné datum, datum zveřejnění či další samostatný termín. Rozpor zůstává otevřený; datum eventu nebylo změněno.
+- Aktuální stav ročníku 2003: **23 doložených jmen z historického odhadu 38; 15 jmen zůstává neidentifikovaných**. Čítače zůstávají 258 kapel, 37 míst, 45 akcí a 2 turné. Produkční import neproveden.
+- Další krok: dohledat, zda lze z fotografií/archivu potvrdit přesný termín a další kapely; poté pokračovat otevřenými line-upy Punk Island 2002 (8/27) a 2004 (29/40).
