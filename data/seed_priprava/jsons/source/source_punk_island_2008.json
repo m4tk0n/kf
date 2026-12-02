@@ -195,5 +195,34 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Pořadí kapel převzato z dobového archivního výpisu. Záznam BSC a některé zahraniční názvy zůstávají s minimálním profilem kvůli nedostatečným biografickým údajům."
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2008-punkportal-program",
+    "url": "https://www.punkportal.hu/article.php?id=823",
+    "domain": "punkportal.hu",
+    "title": "Punk Island vol. 7 – dobový program a časy",
+    "source_type": "historical_festival_program",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-7-dobrohost-2008",
+        "entity_type": "event",
+        "field_name": "date;bands;times;price",
+        "evidence": "Dobový program potvrzuje 18.–19. 7. 2008, Dobrohošť, 38 účinkujících, pořadí a přesné časy setů obou dnů a vstupné 500/590/350 SKK."
+      },
+      {
+        "entity_key": "band-clockwork-rebels-cz",
+        "entity_type": "band",
+        "field_name": "city;genre;concert_history",
+        "evidence": "Program a profil Last.fm identifikují Clockwork Rebels jako pražskou streetpunkovou kapelu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2008-07-18",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Článek má chybný letopočet 2007 v popiscích dnů, ale správnou hlavičku 18.–19. 7. 2008. Datum potvrzují nezávislé archivy The Fialky a Slobodné Európy."
   }
 ]
