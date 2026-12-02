@@ -1,0 +1,49 @@
+{
+  "type": "venue",
+  "id": "00191",
+  "key": "venue-lesopark-osmicka-lovosice-cz",
+  "name": "Lesopark Osmička",
+  "aliases": [
+    "Lesopark Osmička Lovosice"
+  ],
+  "city": "Lovosice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Zámecká, Lovosice, Česko",
+  "gps": {
+    "lat": 50.5181355,
+    "long": 14.050702
+  },
+  "venue_type": "park / open-air festival area",
+  "description": {
+    "period": null,
+    "text": "Městský lesopark v Lovosicích, využívaný také pro venkovní koncerty a festivaly. V profilu místa je uvedena adresa Zámecká a GPS 50.5181355, 14.050702."
+  },
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/mista-cesko/lesopark-osmicka/",
+      "note": "Profil místa uvádí Lesopark Osmička, Zámeckou ulici v Lovosicích a GPS 50.5181355, 14.050702; eviduje zde Altros Rockfest 2025.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "address",
+        "gps"
+      ]
+    },
+    {
+      "url": "https://www.cklovos.cz/aktuality/altros-rockfest-oslavil-%C4%8Dtvrt-stolet%C3%AD-obrovskou-%C3%BA%C4%8Dast%C3%AD",
+      "note": "Oficiální pořadatel potvrzuje konání 25. ročníku Altros Rockfestu v Lovosicích 18.–19. 7. 2025.",
+      "role": "primary",
+      "supports": [
+        "identity"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "organizer_and_venue_profile",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "GPS a adresa jsou převzaty z profilu Lesoparku Osmička; pořadatel potvrzuje Lovosice, nikoli přesnější adresní bod."
+  ]
+}
