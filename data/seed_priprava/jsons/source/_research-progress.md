@@ -1674,3 +1674,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Oficiální historie Petrovice festu potvrzuje, že ročník 2022 byl sedmý a vystoupily Tři Sestry a Visací Zámek; archiv akce doplňuje E!E a MZH i kompletní harmonogram.
 - Nové venue `00159`: Tréninkové hřiště SK Petrovice, Petrovice u Sedlčan 197, 262 55 Petrovice, GPS 49.552621, 14.336261; oficiální web festivalu.
 - Event je samostatný festival, není součástí turné `00004`. Produkční import neproveden.
+
+
+## E!E a Slobodná Európa – Hrad Špilberk (2. 12. 2026)
+
+- Event `00244`: E!E a Slobodná Európa, 11. 8. 2022, Hrad Špilberk – hlavní nádvoří, Brno (`00160`). Detail Bandzone potvrzuje obě kapely, datum a adresu Špilberk 210/1.
+- E!E je confirmed_performed podle archivu proběhlých koncertů; Slobodná Európa zatím announced. Čas a vstupné nebyly uvedeny.
+- Nové venue `00160`: Hrad Špilberk – hlavní nádvoří; samostatný koncertní prostor v areálu hradu, nikoli celý hrad.
+- Source profil: `source_ee_slobodna_europa_spilberk_2022.json`. Produkční import neproveden.
