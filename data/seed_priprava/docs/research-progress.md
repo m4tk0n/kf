@@ -70,7 +70,7 @@ Rockfest 87 (event `00063`) byl doplněn o laureáty z reportáže ČT24 z 26. 4
 
 Rockfest 88 (event `00064`) je nyní veden jako festivalový celek 1.–3. 4. 1988 v Paláci kultury a Lucerně. Zachovaný program Tvrdé jádro z Malého sálu 1. 4. od 17:00 je uložen v `stage_programs`. Tři sestry a Masomlejn jsou potvrzeni jako účastníci festivalu, ale jejich scéna není známa; F.P.B., Majklův strýček a Už jsme doma jsou zatím pouze uvedeni na plakátu bez nezávislého potvrzení odehrání.
 
-Aktuální počty indexovaných záznamů: 419 kapel (poslední ID 00421), 59 míst (poslední ID 00059), 82 akcí (poslední ID 00082), 2 turné. Produkční import neproveden.
+Aktuální počty indexovaných záznamů: 419 kapel (poslední ID 00421), 60 míst (poslední ID 00060), 83 akcí (poslední ID 00083), 2 turné. Produkční import neproveden.
 
 
 Doplněn také profil Ošklid `00422` jako spoluinterpreta split alba Z kopce/Ošklid: Ještě pořád tady je naděje II (1992). Samostatná historie Ošklidu zatím není ověřena. Celkem 420 kapel, poslední ID 00422.
