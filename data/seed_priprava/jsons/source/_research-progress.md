@@ -17,11 +17,11 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 511 | `00513` |
-| Místa | 100 | `00100` |
+| Místa | 101 | `00101` |
 | Akce | 135 | `00146` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=513`, `venue=100`, `event=146`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=513`, `venue=101`, `event=146`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
