@@ -851,3 +851,18 @@ Doplněno osm koncertů:
 Doplněno 10 profilů `00492`–`00501` a sedm míst `00083`–`00089`. Roční indexy `_index_event_2018.json` a `_index_event_2019.json`; source profil `source_pva_archive_concerts_2018_2019.json`. Kontrola potvrdila všechny kapelní a venue reference.
 
 Další krok: koncerty P.V.A. 2020–2024.
+
+
+### P.V.A. → Nízká úroveň – koncertní archiv 2020, pokračování (2. 12. 2026)
+
+V hloubce 3 byly z archivu Nízké úrovně zapsány čtyři další odehrané koncerty:
+- Event 00139 – 20. 6. 2020, Myslivna, Hradec u Stoda, 19:00: Nízká úroveň, S.A.S., T.B.N. Potvrzeno archivy Nízké úrovně, S.A.S. a místa Myslivna.
+- Event 00140 – 31. 7. 2020, Košutka, házenkářské hřiště, Plzeň, 19:00, vstup zdarma: Nízká úroveň. Potvrzeno archivem kapely a archivem místa.
+- Event 00141 – 21. 8. 2020, Sportkemp, Kralovice, 20:00: Chuť, Nízká úroveň. Potvrzeno archivy obou kapel a místa.
+- Event 00142 – 20. 9. 2020, Kavárna U Ježíška, Plzeň, 18:00, vstup zdarma: Nízká úroveň. Potvrzeno archivem kapely a archivem místa.
+
+Nová místa: Myslivna 00094, Košutka – házenkářské hřiště 00095, Sportkemp 00096 a Kavárna U Ježíška 00097. Přesné adresy nebyly v použitých zdrojích doloženy a zůstávají null. Všechny kapely měly existující profily; doplněny jejich zdrojové vazby. Source profil: `source_pva_branch_nizka-uroven_2020.json`. Aktualizovány indexy eventů 2020 a míst, čítače a aktivní checkpoint. Indexované počty: 505 kapel, 97 míst, 131 akcí, 2 turné; poslední ID eventu 00142, venue 00097. Produkční import neproveden; záznamy pending.
+
+Otevřené: archiv Nízké úrovně dále uvádí koncerty 7. 3., 3. 7., 24. 7. a 25. 7. 2020. Termín 14. 8. 2020 je nejednoznačný: archiv Nízké úrovně uvádí Easy Riders + Nízká úroveň v Hospůdce U Jána od 18:00, zatímco event 00127 eviduje P.V.A. + Důležitou in Formaci v Depu 2015 od 19:00. Zatím se nevytváří druhý event ani nemění event 00127; nejprve je nutné ověřit, zda šlo o dvě samostatná vystoupení.
+
+Další krok: dokončit zbylé koncerty Nízké úrovně z roku 2020 (7. 3., 3. 7., 24. 7. a 25. 7.), prověřit kolizi 14. 8., pokračovat archivem 2021–2024 a poté projít festivalové seznamy P.V.A. 2010–2024.
