@@ -563,3 +563,16 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Aktuální známý line-up: **31/38**, sedm jmen stále neidentifikovaných; přesné denní rozdělení nových jmen z plakátu není známo. Den u nově přidaných záznamů proto zůstává null.
 - Čítač kapel opraven na `262`, index rozšířen o `00260`–`00262`. Produkční import nebyl proveden.
 - Další krok: získat čitelný originál plakátu nebo jeho vyšší rozlišení, vyřešit poškozené názvy a pokračovat v dohledávání zbývajících účinkujících ročníků Punk Island 2002–2004.
+
+
+## Punk Island II. 2003 – úplný plakátový program a denní rozdělení (2. 12. 2026)
+
+- Uživatel poskytl přepis plakátu s nadpisem 18.–19. 7. 2003. Plakát uvádí **19 kapel v pátek a 19 v sobotu, celkem 38 jmen**. Denní rozdělení je nyní zapsáno přímo u každého účinkujícího v eventu `00044`.
+- Páteční program: Cenzúra, Dedo Jozef, Fatálny Problém, Odpad, WC (I), Happy Cocks, Anti Smart (A), Suffocate, Operace Artaban, Rómeó Vérzik, Argies, Scrapy, Auróra, Zóna A, N.V.Ú., Speichelbroiss, Načo Názov, Lecsa-Punk a Revolt (H).
+- Sobotní program: SPOTS, B.S.C., Skeptic Eleptic, Naša Vec, Tri groše, Totální nasazení, Barackca, Horkýže Slíže, AnalOGH, Ex-Tip, Frustkiller, S.P.S., Mensen, Konflikt, Dritte Wahl, Davová Psychóza, Cool Head Clan, Volant a Punkreas.
+- Propojeno 38 plakátových jmen. Použity existující profily včetně Načo Názov `00130`, AnalOGH `00224` a Lecsa-Punk `00124`; Dedo Jozef je identifikován jako Druhá L!ga `00262` podle Databázy slovenského punku. Předchozí duplicitní profil Lecsa-Punk `00259` byl odstraněn a jeho indexová položka vyřazena; správným dlouhodobým profilem je existující `00124`.
+- Založeno šest nových profilů: Fatálny Problém `00263`, Operace Artaban `00264`, SPOTS `00265`, WC `00266`, Anti Smart `00267` a Revolt `00268`. U WC, Anti Smart a Revolt jsou biografické údaje omezeny na název a zemi uvedenou na plakátu; zůstávají neklasifikované, dokud nebude ověřena jejich identita.
+- Předchozí OCR kandidáti „Názon“, „Analong“ a „Lecsápunk Revolt“ jsou nyní rozlišeni: plakát uvádí Načo Názov, Analohg (odpovídá existujícímu AnalOGH) a dvě samostatné položky Lescapunk a Revolt. „Dedo Jozef“ je páteční položka; „Revolt“ je samostatná maďarská kapela. Staré OCR kandidáty Patllnk Problém, Shart, Sorota Spots a nečitelný český název nebylo možné z tohoto přepisu potvrdit a nejsou do line-upu přidány.
+- Plakát uvádí vstupné 500 SKK na oba dny, sobotní jednodenní vstup 300 SKK a pivo 20 SKK. Cena vstupného je zapsána v eventu.
+- Zůstávají denní rozpory mezi plakátem a dalšími prameny u Auróry, Speichelbroiss a Zóny A; plakátové rozdělení je zachováno jako samostatný důkaz, nikoli přepsáno přes starší zdroje. Punkgen fotografie nadále zachycují DPH, které na plakátu uvedeno není; účast/role DPH zůstává oddělenou otevřenou otázkou a DPH není započítáno do 38 plakátových položek.
+- Čítač kapel je nyní `268` (ID 00259 bylo vyřazeno jako duplicitní profil, čítač zůstává monotónní). Event obsahuje 38 plakátových kapel; počet míst 37, akcí 45 a turné 2. Produkční import neproveden.
