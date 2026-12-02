@@ -297,3 +297,11 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nové místo: venue-klub-007-strahov-cz, ID 00026. Nová akce: event-funkce-sroubu-galanti-2026-02-14, ID 00026.
 - Aktualizovány typové indexy a čítače: kapely 87, místa 26, akce 2026 26, turné 2. Produkční import neproveden.
 - Další konkrétní krok: zpracovat 10. 4. 2026 Loud Undrground v Hospůdce U Datla (Funkce šroubu, KAKKTUS, Commodore 64) a 16. 5. 2026 Eger Fest v Bohušovicích nad Ohří; následně navázat přes další účinkující do hloubky 3.
+
+
+## Funkce šroubu – Loud Undrground, Blatná (2. 12. 2026)
+
+- Zapsána akce Loud Undrground, 10. 4. 2026, Hospoda U Datla, Nádražní 633, Blatná; začátek 20:50. Kompletní line-up: Funkce šroubu, KAKKTUS a Commodore 64.
+- Nové profily KAKKTUS (00088, Šternberk, punk-rock'n'roll) a Commodore 64 (00089, Strakonice, hardcore punk, vznik 2013); nové místo Hospoda U Datla (00027); event 00027.
+- Typové indexy a čítače aktualizovány: 89 kapel, 27 míst, 27 akcí 2026, 2 turné. Žádný produkční import.
+- Další krok: Eger Fest 16. 5. 2026 v Bohušovicích nad Ohří, potom God Save the Chaos 13. 6. 2026 ve Střelských Hošticích.
