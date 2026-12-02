@@ -2662,3 +2662,22 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Upřesněno: Fest Pod Parou 2022 již obsahuje potvrzený set Plexis 28. 7. 2022 ve 23:20 na Stage A; Basinfirefest zůstává pouze announced kvůli rozporu v line-upu.
 - Čítače: band 1064, venue 224, event 355, tour 5. Produkční import neproveden.
 - Další krok: pokračovat říjnovými a listopadovými koncerty Plexis 2022 (Havlíčkův Brod, Teplice, Děčín, Kladno, Jablonec, Sadov, Vrhaveč, Jablunkov a Frýdek-Místek).
+
+
+## Plexis – září až listopad 2022
+
+- Fabrika Punk Fest Open Air 2022 (3. 9., MC Fabrika, České Budějovice) již existoval jako event `00346`; ověřeno, že obsahuje Plexis, Exni!To, Klauni a No More Hiroshima. Čas zahájení má rozpor 17:30 vs. 18:00; zachován v eventu.
+- Nově zapsány eventy:
+  - `00356` – 1. 10., PLEXIS - Havlíčkův Brod 2022, klub OKO, 20:00, 250 Kč; line-up Plexis, Baron a Veselí Bratři, Hakmak, Čich feny, Zrůdný Allen.
+  - `00357` – 22. 10., PLEXIS - Teplice 2022, HVJEZDA, 20:00; Plexis, The Peacemakers.
+  - `00358` – 27. 10., PLEXIS - Děčín 2022, Le Garage Noir, 22:00, 250 Kč; Plexis, Nízká úroveň, Brajgl.
+  - `00359` – 28. 10., PUNKROCK LIVE, Auto Da Fé Kladno, 20:00, 180 Kč; Plexis, Nízká úroveň, Ruined Floor.
+  - `00360` – 29. 10., Halloweenské Mozkobraní, Woko klub Jablonec nad Nisou, 18:00, 250 Kč; Lorelai, Heel Turn, Beyond the Styx, Krang, Plexis.
+  - `00361` – 5. 11., Plexis / Plesnivý Fazole / Nízká úroveň, Klub Sadov, 20:00.
+  - `00362` – 11. 11., Plexis / Biolit / Nízká úroveň, Restaurace U Hošků Vrhaveč, 20:00.
+  - `00363` – 18. 11., PLEXIS - Jablunkov 2022, Southock Rock Café, 20:00; archivní detail uvádí Plexis a „a další“, další kapely nejsou domýšleny.
+  - `00364` – 19. 11., Plexis + Proti Směru, Zkušebna Art Club Frýdek-Místek, 20:00, 200 Kč.
+- Nové event-only profily: Baron a Veselí Bratři `01065`, Zrůdný Allen `01066`, Brajgl `01067`, Ruined Floor `01068`, Lorelai `01069`, Heel Turn `01070`, Beyond the Styx `01071`, Biolit `01072`.
+- Nová místa: Le Garage Noir `00225`, Auto Da Fé `00226`, Woko klub `00227`, Klub Sadov `00228`, Restaurace U Hošků `00229`, Southock Rock Café `00230`. Ostatní místa již existovala.
+- Všechny nové koncertní účasti zůstávají announced; nebyl doplněn žádný nepodložený post-event status.
+- Čítače: band 1072, venue 230, event 364, tour 5. Produkční import neproveden.
