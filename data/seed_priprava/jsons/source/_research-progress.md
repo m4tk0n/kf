@@ -1296,13 +1296,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Po přidání eventu `00177` proběhlo další cílené hledání variant Fosgen / F.O.S.GEN., „Pudink“, „The Punkavec“ a kombinací s roky 2023–2024, Prahou a Pískem. Ve veřejně indexovaných výsledcích nebyl nalezen další konkrétní datovaný koncertní listing.
 - Profilový medailonek Pudinka v dostupném digitálním výtisku The Punkavec potvrzuje jeho spojení s F.O.S.GEN., ale neobsahuje v indexovaném výřezu datum prvního koncertu. Plný výtisk se přes webový nástroj nepodařilo otevřít; nelze z něj proto doplňovat datum ani místo.
 - Fotogalerie Fobiazine k Vzdor Fest XII je odkazována z článku, ale přímý obrazový soubor se nepodařilo načíst; individuální set Fosgenu zůstává nepotvrzen.
-- Další krok zůstává získat přímý přístup k archivům oficiálního profilu kapely a plnému obsahu The Punkavec, nikoli vytvářet odhadované eventy.
+- Tato rešerše F.O.S.GEN. zůstává archivní; aktivní výzkumný kořen je Staré pušky `00049`.
 
 
 ### Staré pušky – festivaly 2024/2025 a koncert 17. 1. 2025 (2. 12. 2026)
 
 - Event `00186`: Staré pušky festival 2024 (vol.1), 12.–13. 7. 2024, Hlučínská Štěrkovna. Zapsán program 14 kapel včetně Starých pušek, The Fialky, Nežfaleš, Bratislavských Dievčat, Princovia, !V.V.Ú., Degradace, sólové Staré Pušky, Zatrest, Štamgastů, Ramones Bratislava, Dafy and the Rafters, Copycats a Žádný Ostych. SAK Hlučín potvrzuje uskutečnění festivalu; individuální sety zůstávají announced.
-- Event `00187`: Staré pušky festival 2025 (vol.2), 11.–12. 7. 2025, Hlučínské jezero – Terasa / Hlučínská Štěrkovna. Zapsán 12členný program podle městského archivu a regionálního článku: Staré Pušky, Nežfaleš, Extip, Bratislavské Dievčatá, Frankie & The Deadbeats, Štamgasti, Jednota Kolín, Upside Down!cz, Sex Deviants, Bez Šance, Princovia a Stará Puška. Nežfaleš má potvrzené odehrání 12. 7.; ostatní sety zůstávají announced.
+- Event `00187`: Staré pušky festival 2025 (vol.2), 11.–12. 7. 2025, Hlučínské jezero – Terasa / Hlučínská Štěrkovna. Zapsán 12členný program podle regionálního článku Deníku; oficiální SAK potvrzuje termín a místo: Staré Pušky, Nežfaleš, Extip, Bratislavské Dievčatá, Frankie & The Deadbeats, Štamgasti, Jednota Kolín, Upside Down!cz, Sex Deviants, Bez Šance, Princovia a Stará Puška. Nežfaleš má potvrzené odehrání 12. 7.; ostatní sety zůstávají announced.
 - Event `00188`: Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ, 17. 1. 2025, Národní dům, Ústí nad Labem. Bandzone uvádí sety Tragedis 19:00, V.T. Marvin 20:00, Houba 21:00, Totální nasazení 22:30 a Staré pušky 23:30. Zdroje dokládají program před akcí; event_status zůstává unknown.
 - Nové kapely: Ramones Bratislava `00583` (punk, SK), Copycats `00584` a Žádný Ostych `00585` (obě unclassified, identita zatím nedostatečná), Frankie & The Deadbeats `00586` (country, Praha; unclassified v K&F). Nové místo `00132` Národní dům, Ústí nad Labem; adresa zůstává null.
 - Zdrojový profil: `source_stare-pusky-festivals-2024-2025.json`. Aktualizovány band/venue/event indexy, čítače a `_status.json`. Produkční import neproveden.
@@ -1310,3 +1310,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 
 
 - **Kontrola zdrojové záměny:** stránka `hlucin770.cz/probehle-akce/` s programem The Fialky, Houba, Driák, V.V.Ú. a dalšími patří ke třetímu ročníku Staré pušky festivalu 2026, nikoli k ročníku 2025. Byla odstraněna z důkazů eventu `00187`; ročník 2025 stojí na oficiální stránce SAK, předakčním článku Deníku a post-event archivu Nežfaleš.
+
+
+### Staré pušky – Brněnecfest XXIV 2025 (2. 12. 2026)
+
+- Event `00189`: Brněnecfest XXIV aneb Punkovej Klystýr, 5.–6. 7. 2025, areál hasičského hřiště Vitka / Composite Components, Brněnec. Bandzone uvádí 19 kapel s časy od 08:55 do 04:20; Staré pušky mají set 12:35–13:35. The Fialky ve svém archivu odehraných koncertů potvrzují festival a uvádějí Staré pušky i vlastní set od 00:30.
+- Rozpor v programu: Bandzone uvádí VHS v 08:55, zatímco archiv Darkzin místo VHS uvádí Muerti a neuvádí jejich čas. Obě varianty jsou zachovány jako announced; není doloženo, zda šlo o změnu programu.
+- Nové profily: Vysoké Napětí `00587` (Vsetín, punk/ska-punk), Plexisovjanka `00588` (samostatný vzpomínkový projekt od Plexis) a Muerti `00589` (Jablonec nad Nisou, street punk/Oi!). U Plexisovjanky je zachováno oddělení od původní kapely Plexis `00408`.
+- Zdroje: Bandzone detail s rozpisem, archivní program Darkzin a post-event archiv The Fialky. Aktualizovány indexy, čítače a `_status.json`; produkční import neproveden.
+- Další krok: ověřit účast a program Slánského Valníku 22.–24. 8. 2025 a další samostatné koncerty Starých pušek; poté projít archiv 2024 mimo festival.
