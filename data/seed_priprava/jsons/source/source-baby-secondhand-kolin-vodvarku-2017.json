@@ -1,0 +1,66 @@
+[
+  {
+    "type": "source",
+    "key": "source-baby-secondhand-kolin-vodvarku-2017-listing",
+    "url": "https://bandzone.cz/jednotakolin?at=gig&cd=1&gy=2017",
+    "domain": "bandzone.cz",
+    "title": "Jednota Kolín – archiv koncertů 2017",
+    "source_type": "concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "21.10.2017 18:00 – Šraňky ještě nespadly! – Kolín, Klub U Vodvárků – Blikající miminko, Baby Secondhand, Prasákův Gauč, Poison Sweets.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-sranky-jeste-nespadly-baby-secondhand-u-vodvarku-kolin-2017-10-21",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí datum, čas, venue a čtyři kapely."
+      },
+      {
+        "entity_key": "band-baby-secondhand-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Baby Secondhand je uveden v koncertním seznamu."
+      }
+    ],
+    "notes": "Záznam dokládá uvedení v programu, nikoli sám o sobě skutečné odehrání."
+  },
+  {
+    "type": "source",
+    "key": "source-baby-secondhand-kolin-vodvarku-2017-report",
+    "url": "https://www.svoboda.info/galerie/party/priznivci-punku-si-prisli-na-sve-u-vodvarku/",
+    "domain": "svoboda.info",
+    "title": "Příznivci punku si přišli na své U Vodvárků",
+    "source_type": "post_event_report_and_photo_gallery",
+    "published_at": "2017-10-22",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Kapely Blikající miminko a Prasákův gauč zahrály v kolínském klubu U Vodvárků v sobotu 21. října. Akci jsme navštívili s redakčním objektivem.",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-sranky-jeste-nespadly-baby-secondhand-u-vodvarku-kolin-2017-10-21",
+        "entity_type": "event",
+        "field_name": "event_status",
+        "evidence": "Zpětná fotoreportáž potvrzuje konání akce 21.10.2017."
+      },
+      {
+        "entity_key": "band-blikajici-miminko-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Výslovně potvrzuje vystoupení Blikajícího miminka."
+      },
+      {
+        "entity_key": "band-prasakuv-gauc-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Výslovně potvrzuje vystoupení Prasákova Gauče."
+      }
+    ],
+    "notes": "Zpětná reportáž nezmiňuje Baby Secondhand ani Poison Sweets, proto jejich účast nepotvrzuje."
+  }
+]
