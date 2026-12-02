@@ -1,0 +1,79 @@
+{
+  "type": "event",
+  "id": "00364",
+  "tour_id": null,
+  "key": "event-00364-plexis-proti-smeru-frydek-mistek-2022-11-19",
+  "name": "PLEXIS + PROTI SMĚRU - Frýdek-Místek",
+  "event_type": "concert",
+  "date": "2022-11-19",
+  "date_from": "2022-11-19",
+  "date_to": "2022-11-19",
+  "city": "Frýdek-Místek",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00169",
+  "venue_key": null,
+  "price": "200 Kč",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-11-19",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00012",
+      "band_key": "band-proti-smeru",
+      "name": "Proti Směru",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-11-19",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-11-19",
+    "text": "Koncert Plexis v Frýdek-Místek dne 2022-11-19. Archivní detail uvádí místo, začátek 20:00 a line-up. Konkrétní odehrání jednotlivých setů není tímto archivním listingem nezávisle potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-proti-smeru-frydek-mistek/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-proti-smeru-frydek-mistek/",
+      "note": "Archivní detail uvádí datum 2022-11-19, místo konání, line-up a vstupné 200 Kč; začátek 20:00.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
