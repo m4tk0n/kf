@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-plexis-sps-tour-brno-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "SPS – 30 let jsme v hajzlu tour – Brno, Melodka (29. 10. 2022)",
+    "source_type": "archived_event_listing",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-sps-30-let-jsme-v-hajzlu-tour-brno-2022-10-29",
+        "entity_type": "event",
+        "field_name": "date;venue;price;bands;performance_times",
+        "evidence": "Archivní detail obsahuje datum, místo, vstupné, všechny čtyři účinkující a harmonogram setů."
+      },
+      {
+        "entity_key": "band-sps-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "SPS je hlavní účinkující zastávky turné 30 let jsme v hajzlu."
+      },
+      {
+        "entity_key": "band-tragedis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Tragedis zahajuje koncert ve 20:00."
+      },
+      {
+        "entity_key": "band-nezfales-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Nežfaleš vystupuje ve 22:40."
+      },
+      {
+        "entity_key": "band-supertesla-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Supertesla uzavírá program od 23:55."
+      }
+    ]
+  }
+]
