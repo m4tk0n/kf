@@ -1965,5 +1965,5 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00175`: Klobouk GRIND/PUNK Birthday Party, Klub Rockle, České Budějovice, 25. 4. 2026; Haters, Alien fucker, Carnal Diafragma, Legalizace music, Flaška visočini. Venue `00122`.
 - Event `00176`: 20 let v Kriminále…, Na Střelnici, Uničov, 20. 11. 2026; Haters, Kriminalität, Šrouby, Ravage of Age. Venue `00123`.
 - Nové profily účinkujících `00542–00549`; neověřené údaje zůstávají null/unclassified.
-- Akce jsou vedeny jako occurred podle archivních listingů, vazby účinkujících však zůstávají announced do post-event ověření.
+- Eventy 00174 a 00176 zůstávají announced bez potvrzení konání; 00175 je occurred podle výslovného údaje Kdykde. Vazby účinkujících zůstávají announced do post-event ověření.
 - Indexy a čítače ověřeny bez duplicit; produkční import neproveden.
