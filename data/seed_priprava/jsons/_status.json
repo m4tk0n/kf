@@ -2,20 +2,20 @@
   "schema_version": 1,
   "updated_at": "2026-12-02",
   "active_branch": {
-    "root_entity_type": "event",
-    "root_entity_id": "00198",
-    "root_entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
-    "root_entity_name": "Fest Pod Parou 2022 – dokončení ověření celého ročníku",
+    "root_entity_type": "band",
+    "root_entity_id": "00606",
+    "root_entity_key": "band-baby-secondhand-cz",
+    "root_entity_name": "Baby Secondhand – koncertní historie 2012–2024",
     "max_depth": 3,
-    "last_completed": "Doplněny profily Riot Chaos, Zkrat, Flashback a Biblbroxx; identita Zkratu v roce 2022 zůstává otevřená kvůli profilu ukončení činnosti z roku 2010. Potvrzeno vystoupení Inkoustu Pana Boučka. Event 00198: 41 confirmed_performed, 1 not_performed, 23 announced."
+    "last_completed": "Založeny čtyři eventy z let 2014–2015. Vystoupení 17. 7. 2014 potvrzeno městskou kronikou; tři další záznamy zůstávají announced."
   },
   "counts": {
     "bands": 971,
     "last_band_id": "00971",
-    "venues": 195,
-    "last_venue_id": "00195",
-    "events": 307,
-    "last_event_id": "00307",
+    "venues": 197,
+    "last_venue_id": "00197",
+    "events": 311,
+    "last_event_id": "00311",
     "tours": 5,
     "last_tour_id": "00005"
   },
@@ -23,12 +23,10 @@
   "open_questions": [
     "Fest Pod Parou 2022: pokračovat ověřováním zbývajících 23 oznámených účastí. Plakát ani oznámení samy o sobě nestačí; ročník 2021 nezačínat, dokud nebude uzavřen rok 2022.",
     "Fest Pod Parou 2022: zbývá prověřit další oznámené účasti a přímé post-event důkazy; do té doby zůstávají announced. Ročník 2021 nezačínat, dokud nebude uzavřen celý ročník 2022.",
-    "Baby Secondhand: dohledat přesné datum a místo prvního koncertu; rok vzniku 2012 není automaticky datem prvního vystoupení.",
-    "Baby Secondhand: SOS Fest vol. IX (21.–22. 6. 2024) – doplnit profily a vazby ostatních účinkujících ze tří scén; ověřit post-event potvrzení skutečného vystoupení Baby Secondhand.",
-    "Baby Secondhand: koncertní archivy 2019–2022 vynechat podle pokynu kvůli covidovému období; neobnovovat automaticky oznámené koncerty 2020/2021.",
-    "Baby Secondhand: ověřit úplnou diskografii proti oficiálnímu Bandzone profilu a rozdílnému katalogovému roku alba V Zrcadlech (2020 vs 2021).",
-    "Baby Secondhand: ověřit oficiální web, sociální profily a veřejné kontakty; Bandzone je hlavní doložený profil.",
-    "Holba Rock na grilu 2025 (event 00305): aftermovie potvrzuje 17 účinkujících a XIII. století, ale přesné časy setů nejsou dostupné. Kurtizány z 25. Avenue jsou pouze v zastaralém předběžném archivu, nikoli v Bandzone finálním seznamu ani aftermovie; zatím nezakládat vazbu."
+    "Holba Rock na grilu 2025 (event 00305): aftermovie potvrzuje 17 účinkujících a XIII. století, ale přesné časy setů nejsou dostupné. Kurtizány z 25. Avenue jsou pouze v zastaralém předběžném archivu, nikoli v Bandzone finálním seznamu ani aftermovie; zatím nezakládat vazbu.",
+    "Baby Secondhand: dohledat první koncert, přesné datum a místo vystoupení s The Adicts a koncertní archivy 2012–2013.",
+    "Baby Secondhand: prověřit koncerty 2016–2018 včetně existujících eventů 00304–00306; 2019–2022 vynechat podle covidového pokynu.",
+    "Baby Secondhand: ověřit úplnou diskografii, oficiální web a veřejné kontakty; doplnit post-event důkazy k oznámeným koncertům 2014 a 2015."
   ],
-  "next_step": "Pokračovat u dalších dosud oznámených účinkujících Festu Pod Parou 2022 a hledat přímé post-event důkazy. Prioritně Záviš, Call the Cops, Censorshit, The Locos a Stará Puška; u Zkratu vyřešit identitu. Status měnit pouze na základě kapelního archivu odehraných koncertů, fotoreportu, videa nebo jiného věrohodného dokladu. Ročník 2021 nezačínat před uzavřením celého ročníku 2022. Hloubka maximálně 3, bez produkčního importu."
+  "next_step": "Pokračovat v koncertní historii Baby Secondhand od roku 2012. Neopakovat již zapsané koncerty 2014-05-17, 2014-07-17, 2014-10-25, 2015-04-24 a 2016-04-16; ověřit první koncert a vystoupení s The Adicts. Roky 2019–2022 vynechat dle pokynu. Hloubka maximálně 3, vše pending, bez produkčního importu."
 }
