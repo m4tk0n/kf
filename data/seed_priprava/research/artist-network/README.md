@@ -3042,3 +3042,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zapsáno celkem 53 kapelních vazeb. U 52 kapel je den převzat z oficiálního rozpisu; samotný rozpis nedokládá skutečné odehrání setů.
 - Přidáno venue `00222`, event `00353`, 36 nových kapelních profilů `01014–01050` s vynechaným ID `01037` (Dog Eat Dog je již evidováno jako `00696`), source profil `source_plexis_concert_branch_2022_part10.json`. Acid Row `00996` rozšířeno z event-only profilu na ověřený profil.
 - Čítače: band 1050, venue 222, event 353. Produkční import neproveden.
+
+
+## Plexis – Barrák Music Hrad a Footfest 2022
+
+- Event `00354`: PUNK!!! - Barrák Music Hrad 2022, Slezskoostravský hrad `00223`, Ostrava, 2.–3. 7. 2022; oficiální pořadatel uvádí Plexis, GoOut uvádí Plexisovjanka. Rozpor ponechán, bez sloučení identit.
+- Event `00355`: Footfest 2020 + 2021 + 2022 (vol. 16), fotbalové hřiště Želeč u Tábora `00224`, 15.–16. 7. 2022; 30 jmenovaných kapel sjednocených z archivu Darkzin a Festivaly.eu.
+- Plexis na Footfestu změněno na confirmed_performed podle individuální gigografie Festivaly.eu; přesný den setu neznámý.
+- Fest Pod Parou 2022: Plexis confirmed_performed 28. 7. 2022 ve 23:20, Stage A.
+- Přidáno 14 profilů `01051–01064`, venue `00223–00224`, eventy `00354–00355` a source `source_plexis_concert_branch_2022_part11.json`.
+- Čítače: band 1064, venue 224, event 355. Produkční import neproveden.
