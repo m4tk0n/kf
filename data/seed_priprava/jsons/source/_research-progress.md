@@ -1093,3 +1093,13 @@ Produkční import neproveden.
 ### Dodatečné post-event potvrzení protestu proti SPD
 
 Anarchistická revue Existence 1/2026, s. 4: https://www.afed.cz/download/Existence_1_2026.pdf#page=4 – článek potvrzuje, že Fosgen uskutečnil protestní hudební happening na trávníku opodál pódia během projevu Tomia Okamury a cituje prohlášení kapely F.O.S.GEN. Tím je účast na eventu 00170 potvrzena i nezávislým post-event textem; vazba zůstává confirmed_performed. Záznam eventu i profil kapely doplněny o tento zdroj.
+
+
+### Zpracování dalších tří koncertů Haters (2. 12. 2026)
+
+- `00174` – 14. 3. 2026, Punk & hardcore v klubu Ve Zdi, Zábřeh; Ztracená generace `00542`, Punkce `00543`, Existence nové doby `00015`, Haters `00538`. Venue `00121`, Havlíčkova 523, Zábřeh. Zdroj Bandzone.
+- `00175` – 25. 4. 2026, Klobouk GRIND/PUNK Birthday Party, Klub Rockle, České Budějovice; Alien fucker `00544`, Carnal Diafragma `00545`, Haters `00538`, Legalizace music `00546`, Flaška visočini `00506`. Venue `00122`, Na Sadech 18. Zdroj Kdykde; listing označuje akci za proběhlou.
+- `00176` – 20. 11. 2026, 20 let v Kriminále…, Na Střelnici, Uničov; Kriminalität `00547`, Šrouby `00548`, Haters `00538`, Ravage of Age `00549`. Venue `00123`, Městský park, Sadová 519. Zdroj Bandzone.
+- Profily nových účinkujících `00542–00549` vytvořeny; tam, kde listing neposkytuje ověřitelný původ nebo další identifikační údaje, zůstávají pole nevyplněná a profil je označen jako unclassified/event_listing_only.
+- Eventy jsou vedeny jako occurred podle archivních listingů, ale vazby kapel jsou `announced`; bez post-event zdroje nelze tvrdit, že každý účinkující skutečně nastoupil.
+- Index band má 543 jedinečných záznamů, venue 123, event 2026 index 51; duplicity ID nebyly zjištěny. Čítače: band 00549, venue 00123, event 00176. Produkční import neproveden.
