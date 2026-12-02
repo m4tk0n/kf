@@ -678,6 +678,12 @@
         "entity_type": "venue",
         "field_name": "event_history",
         "evidence": "Zdroj spojuje Brněnecfest 2019 s areálem v Brněnci."
+      },
+      {
+        "entity_key": "event-brnenecfest-2007-viii-brnenec-2007-06-30",
+        "entity_type": "event",
+        "field_name": "event_history",
+        "evidence": "Oficiální turistický portál potvrzuje hlavní program Brněnecfestu 30. 6. 2007."
       }
     ],
     "url_hash": null,
@@ -2302,6 +2308,30 @@
         "entity_type": "venue",
         "field_name": "event_history",
         "evidence": "Zdroj spojuje Brněnecfest 2008 s areálem v Brněnci."
+      },
+      {
+        "entity_key": "event-brnenecfest-2004-v-brnenec-2004-07-03",
+        "entity_type": "event",
+        "field_name": "event_history",
+        "evidence": "Oficiální historie Vision Days dokládá ročník Brněnecfestu 2004 a jeho pořadatelskou historii."
+      },
+      {
+        "entity_key": "event-brnenecfest-2005-vi-brnenec-2005-07-02",
+        "entity_type": "event",
+        "field_name": "event_history",
+        "evidence": "Oficiální historie Vision Days dokládá ročník Brněnecfestu 2005 a jeho pořadatelskou historii."
+      },
+      {
+        "entity_key": "event-brnenecfest-2006-vii-brnenec-2006-07-01",
+        "entity_type": "event",
+        "field_name": "event_history",
+        "evidence": "Oficiální historie Vision Days dokládá ročník Brněnecfestu 2006 a jeho pořadatelskou historii."
+      },
+      {
+        "entity_key": "event-brnenecfest-2007-viii-brnenec-2007-06-30",
+        "entity_type": "event",
+        "field_name": "event_history",
+        "evidence": "Oficiální historie Vision Days dokládá ročník Brněnecfestu 2007 a jeho pořadatelskou historii."
       }
     ],
     "url_hash": null,
@@ -2309,7 +2339,7 @@
     "accessed_at": "2026-12-02",
     "http_status": null,
     "content_hash": null,
-    "notes": "Oficiální historie kapely dokládá 1. ročník Brněnecfestu v roce 2000, pátý ročník v roce 2004, šestý v roce 2005, sedmý v roce 2006 a osmý v roce 2007. Přesná data a line-up ročníků 2000–2003 se z tohoto zdroje nedají určit; nejsou proto založeny jako samostatné eventy."
+    "notes": "Oficiální historie Vision Days uvádí první ročník Brněnecfestu v roce 2000, pátý ročník v roce 2004, šestý v roce 2005, sedmý v roce 2006 a osmý v roce 2007. Přesná data a line-up ročníků 2000–2003 se z tohoto zdroje nedají určit; nejsou proto založeny jako samostatné eventy."
   },
   {
     "type": "source",
@@ -2490,6 +2520,36 @@
         "entity_type": "event",
         "field_name": "date;venue;bands",
         "evidence": "Zdroj dokládá Brněnecfest 2005 a údaje popsané v event profilu."
+      },
+      {
+        "entity_key": "event-brnenecfest-2007-viii-brnenec-2007-06-30",
+        "entity_type": "event",
+        "field_name": "event_history",
+        "evidence": "Koncertní archiv Totálního nasazení uvádí Brněnec open-air fest 30. 6. 2007."
+      },
+      {
+        "entity_key": "band-totalni-nasazeni-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Totální nasazení je uvedeno v programu Brněnecfestu VIII 2007."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv Totálního nasazení uvádí E!E v programu Brněnecfestu VI 2005."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv Totálního nasazení uvádí Houba v programu Brněnecfestu VI 2005."
+      },
+      {
+        "entity_key": "band-certuf-punk-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv Totálního nasazení uvádí Čertůf punk v programu Brněnecfestu VI 2005."
       }
     ],
     "url_hash": null,
@@ -2635,6 +2695,12 @@
         "entity_type": "band",
         "field_name": "concert_history",
         "evidence": "Kapela je uvedena v souvislosti s Brněnecfestem 2007; zdroj dokládá programové zařazení, nikoli automaticky skutečné odehrání."
+      },
+      {
+        "entity_key": "band-mzh-unknown",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv V.A.S. uvádí M.Z.H. v souvislosti s Brněnec Festem 29. 6. 2007."
       }
     ],
     "url_hash": null,
