@@ -2760,3 +2760,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Všechny tři účasti zůstávají announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://www.smsticket.cz/vstupenky/52188-xiii-stoleti-pacess-bara-basikova-letni-kino-spilberk-brno; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-pacess-bara-basikova-brno-2025/; https://www.narodni-divadlo.cz/cs/profil/bara-basikova-1604213; https://www.czechdeathfest.cz/en/bands/pacess-27-en.
 - Čítače: band 911, venue 186, event 293, tour 5. Produkční import neproveden.
 - Další krok: Kamenité Čas rock fest 2025 (30.–31. 5.) s úplným rozpisem obou dnů.
+
+
+## XIII. století – Kamenité Čas rock fest 2025 (30.–31. 5. 2025)
+
+- Založen event `00292`: **Kamenité Čas rock fest 2025**, 30.–31. 5. 2025, Kulturní areál Kamenité ve Vyšních Lhotách; nové venue `00187`, Vyšní Lhoty 159, GPS 49.645172, 18.4813359.
+- Ticketstream zveřejňuje kompletní rozpis 15 kapel ve dvou dnech. Pátek 30. 5.: O.S.G. 15:00–15:40, YBCA 16:00–16:40, Penzistor 17:00–18:00, Metal Factory 18:30–19:30, Protheus 20:00–21:00, Komunál 21:30–22:00, Krucipüsk 23:00–00:00. Sobota 31. 5.: Fishing Strip 13:30–14:10, Luxusní Garáž 14:30–15:10, Witch Hammer 15:30–16:30, XIII. století 17:00–18:00, Abraxas 18:30–19:30, Metalinda 20:00–21:00, Lautr 21:30–22:30, De Bill Heads 23:00–00:00.
+- Založeny profily `00912` Krucipüsk, `00913` Abraxas, `00914` Komunál, `00915` Metalinda, `00916` Penzistor, `00917` De Bill Heads, `00918` Metal Factory, `00919` Witch Hammer a event-only `00920` YBCA, `00921` Luxusní Garáž, `00922` O.S.G. Existující profily XIII. století `00810`, Protheus `00607`, Fishing Strip `00131` a Lautr `00817` byly znovu použity.
+- Všech 15 účastí zůstává announced; individuální post-event potvrzení nebylo nalezeno. U Luxusní Garáž Ticketstream používá v harmonogramu variantu „Luxusní Garážen“; archiv festivalu a seznam potvrzených kapel uvádí „Luxusní Garáž“.
+- Zdroje: https://www.ticketstream.cz/akce/kamenite-cas-rock-fest-2025-181242; https://www.nasekultura.cz/kamenite-cas-rock-fest-2025/; profily kapel: https://krucipusk.cz/bio/, https://abraxas.cz/biografie/, https://www.badysfest.cz/kapely/komunal, https://www.metalinda.sk/, https://www.rockpalace.cz/rozhovory/penzistor, https://www.debillheads.cz/diskografie/, https://www.metal-factory.cz/, https://www.witchhammer.cz/historie.php.
+- Čítače: band 922, venue 187, event max ID 00293, tour 5. Produkční import neproveden.
+- Další krok: Biker’s Fest 2025, 13.–14. 6. 2025, louka pod Dubíkem, Český Krumlov.
