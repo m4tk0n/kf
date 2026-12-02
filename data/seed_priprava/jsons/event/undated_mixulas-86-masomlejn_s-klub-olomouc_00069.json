@@ -15,7 +15,13 @@
       "id": "00410",
       "order": 1,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-masomlejn-cz",
+      "role": "performer",
+      "sort_order": 1,
+      "day": null,
+      "time_play": null,
+      "status": "confirmed_performed"
     }
   ],
   "description": {
@@ -31,7 +37,40 @@
   "sources": [
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
-      "note": "Česká televize uvádí koncertní premiéru Masomlejnu na konci roku 1986 na akci Mixuláš v olomouckém S-klubu."
+      "note": "Česká televize uvádí koncertní premiéru Masomlejnu na konci roku 1986 na akci Mixuláš v olomouckém S-klubu.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "city",
+        "bands",
+        "venue_key"
+      ]
     }
-  ]
+  ],
+  "key": "event-mixulas-86-masomlejn",
+  "event_type": "concert",
+  "date_from": null,
+  "date_to": null,
+  "venue_key": "venue-s-klub-olomouc-cz",
+  "country_code": "CZ",
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "medium",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Přesný den není doložen.",
+    "ČT současně uvádí video z „1. koncertu“ v Brankách; pořadí obou záznamů zůstává nevyřešené."
+  ],
+  "facebook_url": null,
+  "website_url": null,
+  "email": null,
+  "phone": null,
+  "organizer": null,
+  "promoter": null,
+  "ticket_url": null,
+  "flyer_url": null,
+  "image_url": null,
+  "address": null,
+  "postal_code": null
 }
