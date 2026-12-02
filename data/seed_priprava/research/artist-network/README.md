@@ -1950,3 +1950,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oficiální program uvádí Scheiss Böhmen 00536, Sharp 00537 (neidentifikovaný), Haters 00538, 111. Pivní Peruť 00078, Cripplekorps 00539, Fosgen 00514 a DJ Hrubián. DJ není veden jako kapela.
 - Účast F.O.S.GEN. je announced; odehrání setu nebylo potvrzeno post-event zdrojem.
 - Hloubka větve 3 hrany; produkční import neproveden.
+
+### Navazující větev Haters (2. 12. 2026)
+
+- Haters `00538` nalezené v line-upu Cross Clubu je novým CZ/SK punkovým kořenem pro navazující výzkum.
+- Event `00173`: Nesvatý Valentýn v Bajkazylu, 14. 2. 2026, byl výslovně zrušen; zachován jako cancelled event s Haters, Crushing Caspars `00540` a Johnny Stalk `00541` v oznámeném programu.
+- Bajkazyl je existující venue `00113`; neduplikováno.
+- Další kandidátní koncerty Haters z 14. 3., 25. 4. a 20. 11. 2026 jsou zaznamenány v hlavním research progressu a čekají na kompletní zpracování lineupů a míst.
+- Hloubka výzkumu zůstává maximálně 3 hrany. Produkční import neproveden.
