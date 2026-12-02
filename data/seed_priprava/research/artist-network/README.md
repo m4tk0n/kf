@@ -1412,7 +1412,7 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 ## Původní Punk Island – vol. 2 (2003)
 
 - Zapsán event **Punk Island vol. 2**, 18.–19. 7. 2003, Dobrohošť (event 00044, venue 00037). Zóna A potvrzuje 18. 7., Totální nasazení 19. 7. a Setlist.fm oba dny.
-- Doloženo 14 účinkujících; nově profily 00245–00252. Produkční import neproveden.
+- Doloženo 14 účinkujících z koncertních archivů; nově profily 00245–00252. Předfestivalový článek Vasárnap (4. 7. 2003) navíc uvádí Cool Head Clan, Argies, Scrapy, Skeptic Eleptic a Ex-Tip; připojeno dalších pět účinkujících, tři nové zahraniční profily 00255–00257, Extip a Scrapy využívají existující profily. Nyní je doloženo 19 jmen z avizovaných 38 kapel. Produkční import neproveden.
 - Čítače: 252 kapel, 37 míst, 44 akcí celkem. Další na řadě: první ročník 2002.
 
 
@@ -1434,7 +1434,7 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - **2006:** koncertní archiv Punkgen a dobové oznámení potvrzují 21.–22. 7.; Punkgen fotogalerie uvádí 14.–15. 7. Event 00041 používá 21.–22. 7. podle koncertního programu a oznámení, alternativní datum je zachováno jako rozpor.
 - **2007:** Ticketportal uvádí hlavní program 20.–21. 7., ale otevření festivalových bran již 19. 7. ve 12:00. Event 00040 má období 19.–21. 7. a hlavní koncertní datum 20.–21. 7.
 - **2008:** Punkgen fotogalerie uvádí 17.–18. 7.; Punkgen koncertní archiv, Punk Portal a archiv The Fialky potvrzují program 18.–19. 7. Event 00039 zachycuje širší rozpětí 17.–19. 7. a uvádí hlavní program 18.–19. 7. Čas The Fialky je rovněž rozporný: jejich archiv uvádí 12:00, festivalový program 12:55–13:30.
-- Neúplné line-upy: 2002 má potvrzených 8 jmen z celkových 27 kapel; 2003 má 14 doložených jmen; 2004 má 29 doložených jmen z avizovaných 40. Další výzkum má přednostně hledat kompletní dobový program prvního ročníku 2002 a zbývajících 11 jmen ročníku 2004; u 2003 pokračovat jen při nalezení nového konkrétního pramene.
+- Neúplné line-upy: 2002 má potvrzených 8 jmen z celkových 27 kapel; 2003 má 19 doložených jmen; 2004 má 29 doložených jmen z avizovaných 40. Další výzkum má přednostně hledat kompletní dobový program prvního ročníku 2002 a zbývajících 11 jmen ročníku 2004; u 2003 pokračovat hledáním úplného programu 38 kapel.
 
 
 ## Punk Island 2002 – doplnění dobového reportu (2. 12. 2026)
@@ -1445,3 +1445,14 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Venue 00037 bylo rozšířeno na období 2002–2008: dobový článek potvrzuje fotbalové hřiště v Doborgazu již v roce 2002. Přesná adresa a GPS zůstávají null.
 - Zdroj `source_punk_island_2002.json` doplněn o Új Szó a vazby na event i osm jmenovaných kapel. Celkový počet kapel 254. Kompletní line-up 27 kapel zůstává otevřený; zbývá dohledat 19 nejmenovaných účinkujících.
 - Další krok: hledat dobový plakát nebo archivní program 2002; poté doplnit chybějících 11 jmen ročníku 2004. Produkční import neproveden.
+
+
+## Punk Island vol. 2 – doplnění předfestivalového článku (2. 12. 2026)
+
+- Vasárnap zveřejnil 4. 7. 2003 článek „Doborgazi underground“ k festivalu 18.–19. 7. 2003. Potvrzuje opakování akce v Doborgazu a výslovně jmenuje Auróru, N.V.Ú., Konflikt, Rómeó Vérzik, Cool Head Clan, Davovou Psychózu, Ex-Tip, Argies, Scrapy, Speichelbroiss a Skeptic Eleptic. Autor upozorňuje, že jde pouze o výběr účinkujících, nikoli kompletní seznam.
+- Event 00044 doplněn o pět nových vazeb: Cool Head Clan (00256), Argies (00255), Scrapy (00208 – existující profil), Skeptic Eleptic (00257) a Ex-Tip (alias existujícího profilu Extip 00168). Žádné duplicity identity nebyly založeny.
+- Nové zahraniční profily v minimálním rozsahu: Argies (Argentina, Rosario, od 1984), Cool Head Clan (Maďarsko, od 1999) a Skeptic Eleptic (Rakousko, St. Pölten, 1999–2010). Ověření identity Skeptic Eleptic podporuje také profil FM4; varianta Sceptic Eleptic z roku 2002 zůstává aliasem.
+- Pro ročník 2003 je nyní propojeno 19 jmen z historického odhadu 38 kapel. Setlist.fm, oficiální archivy Zóny A a Totálního nasazení a předfestivalový článek Vasárnap se vzájemně doplňují; přesný úplný line-up není k dispozici.
+- Zdroj `source_punk_island_2003.json` rozšířen o samostatný záznam Vasárnap a vazby na event, venue i jmenované kapely. Profily Extip 00168 a Scrapy 00208 doplněny o důkazní odkaz.
+- Čítač kapel zvýšen na 257; eventů 45, míst 37, turné 2. Produkční import neproveden.
+- Další krok: hledat úplný archivní program 2003 (38 kapel); paralelně pokračovat v hledání plakátu prvního ročníku 2002 a 11 dosud nedoložených jmen Punk Island vol. 3 (2004).
