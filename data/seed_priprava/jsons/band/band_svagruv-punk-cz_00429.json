@@ -8,16 +8,21 @@
   "city": "Písek",
   "country": "CZ",
   "country_code": "CZ",
-  "formed": null,
+  "formed": 2020,
   "genres": [
     "punk hardcore"
   ],
   "classification": "priority_cz_sk_punk",
-  "urls": [],
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/svagruvpunk"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": "doloženo v programu 2026",
-    "text": "Hudební interpret uvedený v programu akce PUNKOVÝ ŽNĚ vol.3. Samostatná historie, vznik a diskografie zatím nebyly v této pracovní jednotce ověřeny."
+    "period": "2020-",
+    "text": "Písecká punk-hardcore kapela vzniklá během covidové krize v roce 2020. Podle vlastního profilu Bandzone začala veřejně vystupovat po zhruba roce zkoušení; první akci odehrála v roce 2021 na Štaníkově štandu a následně přijala nabídku vystoupit jako náhradník na 13. ročníku Bernfestu. Uvedená sestava: Asid (zpěv), Ketchup (kytara), Grudkin (baskytara) a Burcos (bicí)."
   },
   "first_concert": null,
   "discography": [],
@@ -32,13 +37,32 @@
         "genres",
         "classification"
       ]
+    },
+    {
+      "url": "https://bandzone.cz/svagruvpunk?at=info&cd=1",
+      "role": "primary",
+      "note": "Vlastní profil kapely potvrzuje vznik v roce 2020, první veřejné vystoupení v roce 2021, náhradní účast na Bernfestu a sestavu Asid, Ketchup, Grudkin a Burcos.",
+      "supports": [
+        "formed",
+        "description",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/svagruvpunk?at=gig&cd=1",
+      "role": "primary",
+      "note": "Archiv koncertů kapely dokládá její aktivní koncertní historii; 6. 12. 2024 v Papíráku je potvrzena v programu z archivu pořadatele.",
+      "supports": [
+        "concert_history"
+      ]
     }
   ],
   "status": "pending",
-  "confidence": 0.72,
-  "verification_level": "event_listing_only",
+  "confidence": 0.88,
+  "verification_level": "official_band_profile",
   "checked_at": "2026-12-02",
   "notes": [
-    "Profil založen jako účinkující na doložené akci; samostatná historie a diskografie čekají na průzkum."
+    "Švagrův Punk je nová prioritní větev objevená v line-upu Fosgen 00514; vlastní koncertní historie se má rozvíjet samostatně po dokončení aktuálního průchodu Fosgenem."
   ]
 }
