@@ -1909,3 +1909,8 @@ Další krok: pokračovat koncerty Nízké úrovně v letech 2022–2024 a festi
 - Punkgen archiv 2024 byl prohledán, F.O.S.GEN. se v dostupném obsahu nevyskytuje. To nevylučuje koncerty mimo tento archiv.
 - Další krok: najít post-event potvrzení u kandidátů, první koncert 2023, další koncerty 2024 a úplné podklady k The Punkavec č. 2 a č. 10.
 - Hloubka větve: 2 hrany. Produkční import neproveden.
+
+
+### Zápis pozvaných koncertů F.O.S.GEN. (2. 12. 2026)
+
+Na základě pravidla potvrzeného uživatelem se akce ukládají už na základě pozvání / zveřejněného programu. Není nutné čekat na potvrzení, že kapela skutečně nastoupila. Eventy 00163–00169 jsou proto založené a F.O.S.GEN. je v jejich vazbě veden jako `announced`; nikoli jako `confirmed_performed`. Pokud se později ověří, že kapela nenastoupila, doplní se to do popisu konkrétního eventu. Záznamy míst 00111–00117 jsou také vytvořené. Podrobné zdroje a popisy jsou v `jsons/source/_research-progress.md` a v jednotlivých eventech.
