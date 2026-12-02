@@ -2281,3 +2281,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Filmová premiéra Světec z pekla II v 17:00 je zaznamenána jako předprogram, nikoli jako kapela/event v tomto line-upu.
 - Zdroje: https://www.dko.cz/program/31-gothic-iglau-2024-xiii-stoleti-jerusalem-projekt-xiii; https://chaoticon.cz/2025/05/14/premiera-svetce-z-pekla-2-plny-sal-slzy-smich-a-standing-ovation/; https://chaoticon.cz/uvod/galerie/.
 - Čítače: band 902, venue 184, event 282, tour 5. Produkční import neproveden.
+
+
+## XIII. století – koncerty druhé poloviny roku 2024 (25. 10.–21. 12. 2024)
+
+- Event `00283`: Liberec, Bunkr club, 25. 10. 2024 od 19:00, vstupné 450 Kč (1. vlna). Zachována existující venue `00016`. Detail akce uvádí adresu nám. Tržní 876/11, zatímco profil venue uvádí Tržní náměstí 1385/8; rozpor je otevřený, nová venue nebyla založena.
+- Event `00284`: XIII. STOLETÍ – Brno, Metro Music Bar, původní termín 2. 11. 2024 od 20:30, vstupné 300/400 Kč. Oficiální program klubu výslovně uvádí **přeloženo pro nemoc na 19. 4. 2025**. Event je označen postponed, nikoli odehraný.
+- Event `00285`: Ostrava, Klub Barrák, 7. 11. 2024 od 20:00, vstupné 450 Kč. Zachována existující venue `00098`.
+- Event `00286`: **Winter Solstice Eve 2024**, Majestic Music Club, Bratislava, 21. 12. 2024. Oficiální stránka klubu uvádí začátek 19:00 a hlavní trojici XIII. století, Orkrist, Galadriel. Detailní harmonogram Hapsy doplňuje Talebringer a sety: 18:30–18:55 Talebringer, 19:20–20:00 Galadriel, 20:25–21:20 Orkrist, 21:40–23:10 XIII. století. Všechny účasti zůstávají announced bez individuálního post-event potvrzení.
+- Založeny plné profily slovenských kapel Orkrist `00903` (vznik 2000, comeback 2018, diskografie 2002/2003/2020/2023) a Talebringer `00904` (vznik 2021, Bratislava, melodic/folk/power metal). Existující Galadriel `00258` znovu použita.
+- Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-liberec-2024/; https://www.metromusic.cz/program/?mesic=11&rok=2024&zobrazeni=dlazdice; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ostrava-2024/; https://majestic.sk/event-detail/65acf90ba2ec3d032c9aa958/?lang=sk_SK; https://hapsy.co/e/winter-solstice-eve; profily Orkrist: https://www.ever-metal.com/2024/09/25/emqs-with-orkrist/, https://www.angelusfest.com/rozhovory/46-rozhovor-s-cromom-z-kapely-orkrist; Talebringer: https://www.bandsintown.com/e/108799112-talebringer-at-randal-club, https://www.metal-archives.com/bands/Talebringer/3540579609.
+- Čítače: band 904, venue 184, event 286, tour 5. Produkční import neproveden.
+- Další krok: dokončit audit koncertního archivu XIII. století za rok 2024 a prověřit případné další termíny; poté navázat rokem 2025, nejprve náhradním termínem Brno 19. 4. 2025.
