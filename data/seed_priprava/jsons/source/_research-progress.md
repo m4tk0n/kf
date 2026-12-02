@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Rekonstrukce Punk Island vol. 1 (2002) z dobového reportu Új Szó; denní zařazení pěti kapel a zdrojové vazby doplněny. Punk Island vol. 2 (2003) má úplný plakátový program 38 kapel.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Punk Island vol. 1 (2002) – pokračovat v dohledávání zbývajících 19 účinkujících z dobově uváděných 27; osm kapel je jmenovitě doloženo. Poté pokračovat ročníkem 2004 (29 jmen z avizovaných 40) a prověřit vazby obnoveného festivalu 2025–2026.
+- **Aktivní větev:** Punk Island vol. 1 (2002) → Zóna A → Pohoda 2002 (Trenčín, 20. 7. 2002). Doložena návazná akce s účastí Zóny A a Slobodné Európy; event a historické venue čekají na založení po zpracování kompletního programu. Paralelně zůstává otevřeno 19 neidentifikovaných jmen z Punk Islandu 2002.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat v rekonstrukci **Punk Island vol. 1 (19.–20. 7. 2002)**: prohledat další dobové archivy, koncertní historie osmi již doložených kapel a dostupné záznamy pořadatele; nepřipojovat Prosecturu bez přímého dokladu vystoupení. Následně otevřít Punk Island vol. 3 (2004), kde zbývá dohledat 11 z avizovaných 40 kapel.
+Založit samostatný event **Pohoda 2002 (19.–20. 7. 2002, Trenčín)** a historické venue „Areál Pod Sokolicami + Výstavisko TMM“ po zpracování úplného více-scénového programu z oficiálního archivu. Následně pokračovat dalšími doloženými koncertními vazbami Zóny A a Slobodné Európy do hloubky 3 hran; poté se vrátit k 19 neidentifikovaným kapelám Punk Islandu 2002 a ročníku 2004.
 
 
 ## Pravidla pokračování
