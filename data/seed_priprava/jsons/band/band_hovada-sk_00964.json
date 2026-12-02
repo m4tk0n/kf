@@ -1,0 +1,65 @@
+{
+  "type": "band",
+  "id": "00964",
+  "key": "band-hovada-sk",
+  "identity_id": "00964",
+  "name": "Hovädá.sk",
+  "aliases": [],
+  "city": "Nitra",
+  "country": "SK",
+  "country_code": "SK",
+  "formed": null,
+  "genres": [
+    "comedy punk rock",
+    "punk rock"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://hovada.sk/"
+    }
+  ],
+  "website_url": "https://hovada.sk/",
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Pětičlenná slovenská comedy-punkrocková kapela z Nitry. Oficiální web uvádí členy Doxa, Sandokan, Filipko, Kečup a Marek; Bandzone dokládá koncertní a nahrávací aktivitu nejpozději od roku 2010."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://hovada.sk/",
+      "note": "Pětičlenná slovenská comedy-punkrocková kapela z Nitry. Oficiální web uvádí členy Doxa, Sandokan, Filipko, Kečup a Marek; Bandzone dokládá koncertní a nahrávací aktivitu nejpozději od roku 2010.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "genres",
+        "formed"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/554519-opava-stribrne-jezero-holba-rock-na-grilu-2025",
+      "note": "Bandzone uvádí Hovädá.sk v programu Holba Rock na grilu 2025.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iawNG7VfNtE",
+      "note": "Oficiální aftermovie Radio Čas Rock uvádí Hovädá.sk mezi kapelami, které na festivalu skutečně hrály.",
+      "role": "primary",
+      "supports": [
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "artist_profile_and_official_festival_aftermovie",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
