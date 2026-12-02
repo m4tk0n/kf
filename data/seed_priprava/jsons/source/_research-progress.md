@@ -5,8 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** I.Z.S. → Čmoudfest X. (11. 7. 2026, Sopřeč), včetně úplného ověření plakátu, eventu, místa a tří nových profilů účinkujících.
-- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je Kravínfest 1. 8. 2026, Chválkov. Profily 00059–00071 a vazby z jejich samostatného výzkumu zůstávají dalšími paralelními kořeny.
+- **Dokončená pracovní jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), včetně úplného 22kapelového programu, přesných časů, místa a 11 nových profilů.
+- **Předchozí jednotka:** I.Z.S. → Čmoudfest X. (11. 7. 2026, Sopřeč), event 00024.
+- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je Lesní punk 22. 8. 2026. Paralelní kořeny: nové profily 00059–00085 a jejich doložené historické vazby.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -15,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 74 | `00074` |
-| Místa | 24 | `00024` |
-| Akce 2026 | 24 | `00024` |
+| Kapely | 85 | `00085` |
+| Místa | 25 | `00025` |
+| Akce 2026 | 25 | `00025` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=74`, `venue=24`, `event=24`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=85`, `venue=25`, `event=25`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -72,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat v koncertní větvi I.Z.S. akcí **1. 8. 2026 – Chválkov – Kravínfest**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
+Pokračovat v koncertní větvi I.Z.S. akcí **22. 8. 2026 – Lesní punk**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
 
 
 ## Pravidla pokračování
@@ -269,3 +270,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Založen event 00024 a venue 00024. Venue je veden jako venkovní letní parket v areálu pohostinství; GPS převzata z katalogu místa a popsána jako lokalizace areálu, nikoli přesné zaměření pódia.
 - Zdroje v `source_izs_cmoudfest_2026.json` (8 záznamů). Programové účasti jsou vedeny podle oficiálního plakátu; samostatný post-event report potvrzující skutečné odehrání všech setů nebyl nalezen. Časy jednotlivých vystoupení zůstávají null.
 - Hloubka větve I.Z.S. → Čmoudfest → další kapely = 2 hrany. Nové prioritní kapely V.P.R., E!E a VHS mohou být samostatnými kořeny, ale jejich koncertní historie se rozvíjí v oddělených větvích. Produkční import neproveden.
+
+
+## I.Z.S. → Kravín Fest 2026 – 10. ročník (2. 12. 2026)
+
+- Ověřen dvoudenní festival **Kravín Fest 2026**, 31. 7.–1. 8. 2026, areál Kravín Fest na okraji Chválkova u Kamenice nad Lipou. Oficiální pořadatel uvádí areál zemědělského objektu; sekundární eventový přehled uvádí adresu Chválkov 41, 394 93 Mnich. GPS není doložena.
+- Oficiální program pořadatele potvrzuje 22 účinkujících a přesné časy: pátek Born2Drill, J.Z.L.F., Bratislavské Dievčatá, E!E, The Fialky, The Cloverhearts, Zeměžluč, Jet8 a 111. Pivní Peruť; sobota Psychohlína, Nízká Úroveň, Punk Floid, Nežfaleš, Volant, Driák, Tragedis, !V.V.Ú., Vision Days, Rumkicks, Total Chaos, The Mistakes a I.Z.S. Závěrečný set I.Z.S. je na oficiální stránce uveden v sobotním programu 00:45–01:45; čas po půlnoci je převzat bez vlastní korekce data.
+- Starší předběžná verze uváděla Totální nasazení; organizátoři 3. 6. 2026 oznámili jeho odpadnutí a náhradu !V.V.Ú. Aktuální oficiální program obsahuje !V.V.Ú. a Totální nasazení neuvádí.
+- Založeno 11 nových profilů: Born2Drill (00075), Jablko znetvořené lidským faktorem/J.Z.L.F. (00076), Jet8 (00077), 111. Pivní peruť (00078), Psychohlína (00079), Nízká Úroveň (00080), The Cloverhearts (00081), Rumkicks (00082), Total Chaos (00083), The Mistakes (00084) a historický Funus Band (00085). Funus Band a JZLF mají samostatná ID, ale sdílejí identity_id 00076 podle doložené kontinuity. Born2Drill a 111. Pivní peruť jsou propojeny přes baskytaristu Honzu Šinákla; Jet8, Nízká Úroveň a Born2Drill jsou české prioritní kapely, další koncertní historie se rozvíjí pouze jako samostatné kořeny.
+- Event 00025 a venue 00025 jsou zapsány. Event obsahuje všech 22 kapel, pořadí a časy setů; u festivalu je zachován dvoudenní rozsah v description.period. Zdrojový profil `source_izs_kravin_fest_2026.json` obsahuje 8 záznamů a důkazní vazby na všech 22 účinkujících, event a venue.
+- Hloubka větve I.Z.S. → Kravín Fest → J.Z.L.F. → Funus Band = 3 hrany. Z dalších kapel v line-upu se nepokračuje v rámci stejné větve; nové prioritní kapely mají vlastní kořeny. Produkční import neproveden.
