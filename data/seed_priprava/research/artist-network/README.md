@@ -2649,3 +2649,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Založeny event-only profily Deloraine `00879`, Povodí Ohře `00880`, Foggy Dude `00881` a Colectiv `00882`; stávající profily dalších čtyř účinkujících byly znovu použity.
 - Všech osm účastí zůstává announced bez individuálního post-event potvrzení. Čas vstupu 14:00 (CS MUSIC) a začátek 15:00 (Festivaly.eu) nejsou zaměňovány.
 - Aktuální čítače: band 882, venue 180, event 273, tour 5. Produkční import neproveden.
+
+
+## XIII. století – Tolenstein fest 2023 (2. 12. 2026)
+
+- Event `00274`: **Tolenstein fest 2023**, 16. 9. 2023, zřícenina hradu Dalečín. Následný report Rocksound potvrzuje všech pět vystoupení: Embrace the Darkness, Interitus, Surma, XIII. století a Rammstein revival. Všech pět účastí je confirmed_performed.
+- Program: 17:30 Embrace the Darkness; 19:00 Interitus; 20:30 Surma; 22:00 XIII. století; 23:40 Rammstein revival (končí 00:40 dne 17. 9.).
+- Venue `00181` je pojmenována **Zřícenina hradu Dalečín**; „Tolenstein“ zůstává alias, protože zdroje se rozcházejí v historické doloženosti tohoto označení.
+- Založeny event-only profily Embrace the Darkness `00883`, Surma `00884` a Rammstein revival `00885`; existující profily Interitus `00816` a XIII. století `00810` byly rozšířeny o post-event zdroj.
+- Aktuální čítače: band 885, venue 181, event 274, tour 5. Produkční import neproveden.
