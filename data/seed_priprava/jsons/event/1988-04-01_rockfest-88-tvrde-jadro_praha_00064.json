@@ -15,43 +15,85 @@
       "id": "00404",
       "order": 1,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-radegast-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00403",
       "order": 2,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-fpb-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "listed_as_planned"
     },
     {
       "id": "00405",
       "order": 3,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-majkluv-strycek-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "listed_as_planned"
     },
     {
       "id": "00406",
       "order": 4,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-visaci-zamek-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00185",
       "order": 5,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-zona-a-sk",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00402",
       "order": 6,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-hrdinove-nove-fronty-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00407",
       "order": 7,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-uz-jsme-doma-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_play": null,
+      "status": "listed_as_planned"
     }
   ],
   "description": {
@@ -71,11 +113,51 @@
   "sources": [
     {
       "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176",
-      "note": "Archivní plakát: Rockfest 88 se konal 1.–3. 4. 1988 v Paláci kultury a Lucerně; program 1. 4. od 17:00 v Malém sále na scéně Tvrdé jádro uvádí Radegast, FPB, Majklův strýček, VZ, Zónu A, HNF a Už jsme doma."
+      "note": "Archivní plakát: Rockfest 88 se konal 1.–3. 4. 1988 v Paláci kultury a Lucerně; program 1. 4. od 17:00 v Malém sále na scéně Tvrdé jádro uvádí Radegast, FPB, Majklův strýček, VZ, Zónu A, HNF a Už jsme doma.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "bands",
+        "venue_key"
+      ]
     },
     {
       "url": "https://www.zonaa.sk/koncerty.html",
-      "note": "Oficiální koncertní archiv Zóny A uvádí 1. 4. 1988 v Paláci kultury Rockfest a mezi spoluúčinkujícími výslovně Visací zámek, Tři sestry a HNF; potvrzuje identifikaci zkratky VZ."
+      "note": "Oficiální koncertní archiv Zóny A uvádí 1. 4. 1988 v Paláci kultury Rockfest a mezi spoluúčinkujícími výslovně Visací zámek, Tři sestry a HNF; potvrzuje identifikaci zkratky VZ.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "bands",
+        "venue_key"
+      ]
     }
-  ]
+  ],
+  "key": "event-rockfest-88-tvrde-jadro",
+  "event_type": "festival",
+  "date_from": "1988-04-01",
+  "date_to": "1988-04-01",
+  "venue_key": "venue-palac-kultury-maly-sal-praha-cz",
+  "country_code": "CZ",
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.75,
+  "verification_level": "partial",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Jde pouze o program scény Tvrdé jádro, nikoli celý třídenní festival.",
+    "U F.P.B., Majklova strýčka a Už jsme doma je doloženo zveřejnění v programu, nikoli nezávislý záznam odehrání."
+  ],
+  "facebook_url": null,
+  "website_url": null,
+  "email": null,
+  "phone": null,
+  "organizer": null,
+  "promoter": null,
+  "ticket_url": null,
+  "flyer_url": null,
+  "image_url": null,
+  "address": null,
+  "postal_code": null
 }
