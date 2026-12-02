@@ -1432,3 +1432,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Opravené rozpory: V3SKA je v archivním katalogu, ale bez setového času; Polemic je ve finálním programu, ale chybí v katalogu 66; Houba má rozdílný čas konce; finální plakát a roční zpráva se rozcházejí v zařazení Straightline a Swallow's Rose; u Rogers není z dostupných zdrojů určena scéna.
 - Čítač kapel `738`, typový index obsahuje `732` profilů (šest starších ID je v indexu vynecháno; žádné z nich nebylo znovu použito). Produkční import neproveden.
 - Další krok: navázat koncertní historií prioritních CZ/SK kapel z line-upu do hloubky 3 hran; nejprve prověřit profily Catastrofy, Vision Days, SPS, Nežfaleš, Fast Food Orchestra, Hentai Corporation, Cheers!, V3SKA, Staré pušky a dalších CZ/SK účinkujících.
+
+
+## Catastrofy – identita, biografia a diskografia (2. 12. 2026)
+
+- Aktivní kořen: Catastrofy `00716` (`band-catastrofy-sk`), Slovensko, Bratislava, thrash metal, vznik 2005. Vlastní Bandzone historie uvádí původní pracovní název Bastards a přejmenování v létě 2005; první koncert koncem června 2006 bez přesného dne a místa.
+- Doplněn kompletní profil kapely včetně oficiálních profilů, biografie, ověřených členů v popisu a 18 vydání 2007–2026. Zdrojový profil `source_catastrofy_network_2026.json` obsahuje 7 záznamů.
+- První koncert zůstává bez přesného data/venue; Bastards není samostatný profil, protože veřejné vystoupení pod tímto názvem nebylo doloženo.
+- Klasifikace zůstává `unclassified`: metodika nemá samostatný kód pro metalové priority, ale Catastrofy spadá do geografického a žánrového rozsahu.
+- Mighty Sounds 2023 (`00199`) zůstává announced; individuální post-event potvrzení Catastrofy zatím chybí.
+- Festivaly.eu eviduje 33 uskutečněných koncertů/podujatí; jde o index kandidátů, nikoli samostatný důkaz účasti.
+- Produkční import neproveden.
+- Další krok: ověřit a zpracovat 9 zastávek turné „20 rokov apokalypsy“ (28. 3.–17. 5. 2025), včetně kompletních účinkujících, venues a post-event potvrzení; následně turné Catastrofy & ČAD 2024 a další koncertní síť.
