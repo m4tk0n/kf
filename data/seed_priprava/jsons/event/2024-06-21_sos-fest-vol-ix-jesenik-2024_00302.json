@@ -1,0 +1,79 @@
+{
+  "type": "event",
+  "id": "00302",
+  "tour_id": null,
+  "key": "sos-fest-vol-ix-jesenik-2024",
+  "name": "SOS Fest vol. IX",
+  "event_type": "concert",
+  "date": "2024-06-21",
+  "date_from": "2024-06-21",
+  "date_to": "2024-06-21",
+  "city": "Jeseník",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00194",
+  "venue_key": "venue-areal-woox-moravolen-jesenik",
+  "price": null,
+  "time_start": "17:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2024-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2024-06-21",
+    "text": "SOS Fest vol. IX, vícestupňový open-air. Oficiální obecní a kulturní zdroje uvádějí Baby Secondhand na hlavní scéně a kompletní line-up hlavní, MKZ a akustické scény. Nové kapely na programu budou založeny v samostatném profilu po ověření; tento event zatím ukládá jen ověřenou vazbu na Baby Secondhand."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://obecostruzna.cz/obec/p108-sos-fest-vol-ix"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://www.mkzjes.cz/sos-fest-vol.-ix/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://obecostruzna.cz/obec/p108-sos-fest-vol-ix",
+      "note": "Obecní stránka potvrzuje termín 21.–22. 6. 2024, areál WooX, hlavní scénu včetně Baby Secondhand a program ostatních scén.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.mkzjes.cz/sos-fest-vol.-ix/",
+      "note": "Oficiální stránka MKZ Jeseník potvrzuje program a Baby Secondhand na hlavní scéně.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "municipal_and_organizer_listing",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
