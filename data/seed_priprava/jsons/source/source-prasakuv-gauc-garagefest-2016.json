@@ -1,0 +1,37 @@
+[
+  {
+    "type": "source",
+    "key": "source-prasakuv-gauc-garagefest-2016",
+    "url": "https://bandzone.cz/rv4?at=gig&gy=2016",
+    "domain": "bandzone.cz",
+    "title": "RV4 – archiv proběhlých koncertů 2016",
+    "source_type": "band_past_gig_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "2016-11-19 – Garagefest Kolín; line-up zahrnuje the Oxx, Blank Out, Kazisvět, KriminalRoman, VPV, Ficken Leben, Komplex Viny, Bermudskéj Kvádr a Prasákův Gauč.",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-garagefest-prasakuv-gauc-kolin-2016-11-19",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Archiv proběhlých koncertů uvádí datum 19. 11. 2016."
+      },
+      {
+        "entity_key": "band-prasakuv-gauc-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Prasákův Gauč je uveden v line-upu festivalu."
+      },
+      {
+        "entity_key": "venue-garagefest-kolin-cz",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Archiv označuje místo jako Garagefest Kolín."
+      }
+    ],
+    "notes": "Archiv minulých koncertů potvrzuje zařazení akce do historie; konkrétní vystoupení kapely nebylo nezávisle doloženo."
+  }
+]
