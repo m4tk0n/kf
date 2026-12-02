@@ -927,3 +927,27 @@ Další krok: pokračovat koncertní historií Nízké úrovně v letech 2021–
 - Event i nový profil zůstávají `pending`. Produkční import neproveden.
 
 Další krok: pokračovat archivními a oficiálními koncertními zdroji Starých pušek v letech 2024–2025; zvlášť rozpracovat potvrzené zastávky STARÝ NEŽ tour 2025 a úplný program Staré pušky festivalu 2025.
+
+### P.V.A. → Nízká úroveň – koncertní archiv 2021 (2. 12. 2026)
+
+Z archivu Nízké úrovně bylo ověřeno 11 koncertních záznamů roku 2021. Deset dosud neevidovaných akcí bylo založeno jako eventy `00153`–`00162`; koncert 21. 8. 2021 v U Pardála již existoval jako event `00129`, proto byl pouze doplněn nezávislý zdroj z archivu Nízké úrovně.
+
+Nové eventy:
+- `00153` – 11. 6. 2021, Pod parou, Malesice, 19:30, vstupné dobrovolné; Nízká úroveň.
+- `00154` – 26. 6. 2021, U Pardála, Rokycany, 16:30; Budulínek, E!E, Nízká úroveň, Sex Deviants, Strakator.
+- `00155` – 2. 7. 2021, Myslivna, Hradec u Stoda, 19:00; Nízká úroveň, T.B.N.
+- `00156` – 24. 7. 2021, letní kino, Hrádek u Rokycan, 17:00, vstupné 100 Kč; Nízká úroveň, Píchlá duše, Sex Deviants, Volant.
+- `00157` – 13. 8. 2021, Hospůdka U Vodníka, Tachov, 17:00, vstupné 180/250 Kč; Nirvana tribute - In The Name Of Cobain, Nízká úroveň, The New Morning.
+- `00158` – 10. 9. 2021, Pod parou, Malesice, 19:30; Civilní obrana, Nízká úroveň.
+- `00159` – 25. 9. 2021, kulturní dům, Volduchy, 16:00; benefiční Koncert pro Natálku vol.2 s osmi kapelami.
+- `00160` – 15. 10. 2021, Stodola Music Club & Bowling, Přeštice, 21:00; Civilní obrana, Nízká úroveň.
+- `00161` – 5. 11. 2021, Na Střelnici, Rokycany, 19:00, vstupné 130 Kč; Do Konce?, Futro, Nízká úroveň.
+- `00162` – 6. 11. 2021, Penzion u Laury, Rabštejn nad Střelou, 20:00; Nízká úroveň.
+
+Stávající event `00129` z 21. 8. 2021 zůstává jediným záznamem koncertu Kullt Sklla, Nízké úrovně, P.V.A. a Zputnik v U Pardála. Byl doplněn o druhý zdroj; duplicita nevznikla.
+
+Nové kapely: Strakator `00525`, Píchlá duše `00526`, Nirvana tribute - In The Name Of Cobain `00527`, The New Morning `00528`, Civilní obrana `00529`, Crossed Fingers `00530`, Don´t panic `00531`, Stamp Out System `00532`, Futro `00533`. Nová místa: Pod parou, Malesice `00105`; Hospůdka U Vodníka, Tachov `00106`; kulturní dům, Volduchy `00107`; Stodola Music Club & Bowling, Přeštice `00108`; Na Střelnici, Rokycany `00109`; Penzion u Laury, Rabštejn nad Střelou `00110`. Přesné adresy/GPS nebyly ověřeny a zůstávají null.
+
+Volant je propojen na stávající profil `00252`; v databázi zůstává starší duplicitní profil `00058`, ale nový záznam ani sloučení nebylo provedeno. Všechny nové koncerty a místa jsou propojeny přes zdrojový profil `source_pva_branch_nizka-uroven_2021.json`. Aktualizovány indexy, čítače a profily. Indexované počty: 527 kapel, 110 míst, 150 akcí a 2 turné; čítače posledních ID: band `00533`, venue `00110`, event `00162`, tour `00002`. Produkční import neproveden.
+
+Další krok: pokračovat koncerty Nízké úrovně v letech 2022–2024 a festivalovými sestavami 2021–2024. Při dalším průchodu ověřit, zda existující duplicita profilu Volant `00058` / `00252` vyžaduje sloučení, a samostatné prioritní kapely z třetí hrany zařadit do fronty po dokončení větve P.V.A.
