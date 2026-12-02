@@ -1,0 +1,83 @@
+[
+  {
+    "type": "source",
+    "key": "source-blikajici-miminko-festak-na-tvrzi-2018",
+    "url": "https://bandzone.cz/blikajicimiminko/video/62705-blikajici-miminko-zase-znova.html",
+    "domain": "bandzone.cz",
+    "title": "Blikající miminko – Zase znova, živé vystoupení na Fesťáku na tvrzi",
+    "source_type": "band_live_video",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Živé vystoupení – Fesťák na tvrzi 2018, Nebovidská tvrz, Nebovidy, 25.8.2018.",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-festak-na-tvrzi-blikajici-miminko-nebovidy-2018-08-25",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Video vlastního profilu kapely potvrzuje její vystoupení na festivalu 25. 8. 2018."
+      },
+      {
+        "entity_key": "band-blikajici-miminko-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Kapela zveřejnila živý záznam z festivalu."
+      }
+    ],
+    "notes": "Přímý kapelní záznam vystoupení."
+  },
+  {
+    "type": "source",
+    "key": "source-festak-na-tvrzi-2018-official-and-report",
+    "url": "https://www.nebovidskatvrz.cz/nt/index.asp?ID=59&TYPE=AKCE",
+    "domain": "nebovidskatvrz.cz",
+    "title": "Nebovidská tvrz – Fesťák na tvrzi 2018",
+    "source_type": "official_venue_event_page",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "25.8.2018 16:30 | Fesťák na tvrzi; čtvrtý ročník, 12 hudebních vystoupení, hlavní hvězda Tichá dohoda.",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-festak-na-tvrzi-blikajici-miminko-nebovidy-2018-08-25",
+        "entity_type": "event",
+        "field_name": "date_from",
+        "evidence": "Oficiální stránka potvrzuje datum a čas festivalu."
+      },
+      {
+        "entity_key": "venue-nebovidska-tvrz-nebovidy-cz",
+        "entity_type": "venue",
+        "field_name": "name",
+        "evidence": "Oficiální stránka uvádí Nebovidskou tvrz jako místo konání."
+      }
+    ],
+    "notes": "Oficiální program pořadatele."
+  },
+  {
+    "type": "source",
+    "key": "source-festak-na-tvrzi-2018-post-event-report",
+    "url": "https://www.svoboda.info/galerie/party/foto_festak-na-tvrzi-vzdal-hold-polabskemu-punku/",
+    "domain": "svoboda.info",
+    "title": "Foto: Fesťák na tvrzi vzdal hold polabskému punku",
+    "source_type": "post_event_report_and_photo_gallery",
+    "published_at": "2018-08-26",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Již 4. ročník Fesťáku na tvrzi hostila Nebovidská tvrz v sobotu 25. srpna. Akci jsme navštívili s redakčním objektivem.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-festak-na-tvrzi-blikajici-miminko-nebovidy-2018-08-25",
+        "entity_type": "event",
+        "field_name": "event_status",
+        "evidence": "Fotoreportáž potvrzuje skutečné konání festivalu."
+      }
+    ],
+    "notes": "Zpětná fotoreportáž potvrzuje uskutečnění festivalu, neuvádí kompletní line-up."
+  }
+]
