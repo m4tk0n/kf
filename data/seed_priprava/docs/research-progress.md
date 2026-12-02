@@ -346,3 +346,13 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Kontrolní rešerše dalších termínů zatím nepřinesla nový nezávislý post-event důkaz pro Sokolík 4. 11. 2016, Buben 3. 3. 2017 ani Klub Art 4. 3. 2017. Tyto akce zůstávají v oznámeném stavu.
 - Potvrzeno, že 19. 2. 2016 Klub Art Opava je doložen oficiální Hláskou města včetně času 20:00 a akustického hostování Sidneyho; event `00318` již tento zdroj obsahuje a zůstává `announced` bez důkazu odehrání.
 - Další krok: pokračovat hledáním koncertů a zpětných potvrzení pro roky 2015–2018; roky 2019–2022 vynechat dle covidového pokynu.
+
+
+### 2. 12. 2026 – Baby Secondhand – další kontrola archivů 2015–2018
+
+- Znovu prověřen oficiální profil Baby Secondhand na Bandzone včetně sekce koncertů. Profil uvádí 56 koncertů celkem, ale veřejná stránka neposkytuje jejich úplný seznam; tento počet proto nelze převést na jednotlivé eventy bez dalších zdrojů.
+- Potvrzeny již evidované akce: 24. 4. 2015 KD Horní Újezd (obecní zpravodaj); 19. 4. 2015 Joy Run (městská kronika); 16. 4. 2016, 22. 4. 2017 a 28. 10. 2017 (archiv Plzeňské hudby); 3. 2. 2018 Barrák (archiv klubu).
+- K termínu 7. 5. 2018 Modrá Vopice byl znovu nalezen pouze dobový měsíční program Pražského magazínu: Baby Secondhand + UpsideDown.cz, Kabaret Punk Rock Tour, 20:00. Nebyl nalezen zpětný report, fotografie ani nezávislý záznam odehrání. Event 00324 proto zůstává announced/listed.
+- Nový samostatný koncertní event nebyl nalezen. Žádné existující záznamy nebyly smazány ani změněny na odehrané bez důkazu.
+- Zdroje: https://bandzone.cz/babysecondhand?at=gig ; https://www.horniujezd.cz/file.php?nid=11043&oid=4323345 ; https://www.opava-city.cz/files/cz/mesto-urad/o-meste/kroniky/seznam-existujicich-kronik/kronika_2015.pdf ; https://plzenskahudba.cz/kapely.php?detail=6075 ; https://www.barrak-club.cz/en/history/2018 ; https://prazsky-magazin.cz/kultura/program-hudebniho-klubu-modra-vopice-kveten-2018/
+- Další krok: pokračovat ověřováním post-event důkazů pro oznámené termíny a dohledáváním koncertů 2015–2018; roky 2019–2022 vynechat dle pokynu.
