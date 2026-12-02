@@ -2106,3 +2106,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aftermovie používá skladbu sólového projektu Stará Puška `00025`, nikoli skupiny Staré pušky `00049`.
 - Nové místo `00136`, profily `00608`–`00642`, zdrojový profil `source_stare-pusky_punkaci-detom-2023.json`. Produkční import neproveden.
 - Další krok: ověřit přesný den/čas setu Starých pušek a další individuální post-event potvrzení.
+
+
+## Staré pušky – Tři sestry 38 let Open Air 2023 (2. 12. 2026)
+
+- `00196` Tři sestry 38 let Open Air 2023, 26.–27. 5. 2023, A-park Ledárny Braník, Praha, venue `00137`.
+- Zapsáno 11 doložených účinkujících; post-event reporty potvrzují odehrání všech. Staré pušky hrály v pátek přibližně od 17:30.
+- Nové plné profily `00643`–`00647` a venue `00137`; šest zdrojů. Produkční import neproveden.
+- Další krok: Mighty Sounds 2023, Punkrock Beach Party 2023 a Fest Pod Parou 2023; hloubka nejvýše 3 hrany.
