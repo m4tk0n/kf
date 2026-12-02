@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky `00049` → Fest Pod Parou 2023 (`00197`), doplněno venue na Bojišti Trutnov `00138`; potvrzen set Starých pušek 29. 7. 2023 14:45–15:30. Všech 37 účinkujících je propojeno; u 36 z nich zbývá individuálně ověřit odehrání.
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → Fest Pod Parou 2022 (`00198`), Bojiště Trutnov `00138`; finální harmonogram propojuje 52 setů na dvou pódiích. Všechna vystoupení jsou zatím announced, individuální odehrání se bude ověřovat.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Staré pušky `00049` → Fest Pod Parou 2023, maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
+- **Aktivní větev:** Staré pušky `00049` → Fest Pod Parou 2022 (`00198`), maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 661 | `00667` |
+| Kapely | 680 | `00686` |
 | Místa | 138 | `00138` |
-| Akce | 197 | `00197` |
+| Akce | 198 | `00198` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=667`, `venue=138`, `event=197`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=686`, `venue=138`, `event=198`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1393,3 +1393,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Oficiální finální programový plakát: `https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png`. Zobrazuje 63 setů na dvou stage během tří dnů.
 - Z aktivních nových kořenů jsou v programu Censorshit (`00651`, 29. 7. 2022, Stage B, 20:30) a Streetmachine (`00652`, 30. 7. 2022, Stage A, 16:45). Zpracování eventu 2022 ještě nezačalo; nejprve je nutné deduplikovat všech 63 účinkujících proti `_index_band.json` a dohledat post-event potvrzení.
 - Další krok po této rešerši: založit event FPP 2022, propojit existující profily, doplnit chybějící profily a zachovat stage + časy. ID eventu zatím nepřidělovat; aktuální event čítač zůstává `197`.
+
+
+## Staré pušky → Fest Pod Parou 2022 (2. 12. 2026)
+
+- Event `00198`: Fest Pod Parou 2022 (XIX. ročník), 28.–30. 7. 2022, areál na Bojišti, Trutnov (`00138`).
+- Rozhodujícím pramenem je finální oficiální harmonogram zveřejněný 30. 6. 2022: [programový obrázek](https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png), [stránka harmonogramu](https://podparou.cz/novinky/detail/id/2377). Obsahuje 52 setů na Stage A a Stage B; plakát uvádí začátky, nikoli délky setů.
+- Pořadatel 25. 6. 2022 výslovně oznámil, že BillyBio a Thalidomide vypadli; v konečném line-upu proto nejsou.
+- Všech 52 účinkujících má profil a vazbu na event; nově doplněné profily `00668`–`00686`: Veselí Koníci, Prawda, Acidez, Ignite, Stále Nič, Out of Control, Svoloč, Tass, Ga-Ga Zielone Żabki, Deez Nuts, Perkele, The Varukers, Breakout, Čertůf Punk, Zkrat, Flashback, Biblbroxx, Izerbejdžan a Adam Bomb.
+- Časy po půlnoci jsou přiřazeny ke skutečnému kalendářnímu datu: Dukla Vozovna 29. 7.; Breakout a Čertůf Punk 30. 7. V JSON je navíc zachováno pódium `stage`.
+- Všech 52 vazeb zůstává `announced`; program dokládá plán, nikoli individuální odehrání. Další krok je dohledat post-event zprávy a kapelní archivy, prioritně pro Staré pušky, Censorshit a Streetmachine.
+- Profily Out of Control, Prawda, Breakout a Izerbejdžan zůstávají `unclassified` kvůli nejednoznačné identitě nebo nedostatku spolehlivých biografických údajů.
+- Produkční import neproveden.
