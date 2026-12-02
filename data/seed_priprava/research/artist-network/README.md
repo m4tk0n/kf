@@ -6,7 +6,7 @@
 
 > **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 s osmi eventy `00178`–`00185`, turné `00003` a sedm nových míst. Maximální hloubka této větve je 3 hrany.
 >
- > **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`: ověřit účast a celý program Brněnecfestu 5. 7. 2025, Slánského Valníku 22.–24. 8. 2025 a dalších samostatných koncertů; poté projít archiv 2024 mimo festival.
+ > **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`: ověřit účast a program Slánského Valníku 22.–24. 8. 2025 a další samostatné koncerty; poté projít archiv 2024 mimo festival.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2057,3 +2057,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Další krok: ověřit Brněnecfest 5. 7. 2025, Slánský Valník 22.–24. 8. 2025 a další koncerty Starých pušek v roce 2025; následně doplnit archiv 2024 mimo festival.
 
 - **Kontrola zdrojové záměny:** `hlucin770.cz/probehle-akce/` s programem The Fialky, Houba a Driák patří k ročníku 2026, nikoli 2025; pro event `00187` byl zdroj odstraněn.
+
+
+## Staré pušky – Brněnecfest XXIV 2025 (2. 12. 2026)
+
+- `00189` Brněnecfest XXIV, 5.–6. 7. 2025, areál hasičského hřiště Vitka / Composite Components, Brněnec. Bandzone uvádí 19 kapel s přesnými časy; Staré pušky 12:35–13:35. Post-event archiv The Fialky potvrzuje festival a uvádí Staré pušky i vlastní set The Fialky.
+- Darkzin má alternativní variantu programu: Muerti místo VHS; rozdíl je zachován a nevyhodnocuje se jako potvrzená změna.
+- Nové profily `00587` Vysoké Napětí, `00588` Plexisovjanka a `00589` Muerti. Plexisovjanka je oddělená identita od Plexis `00408`.
+- Další krok: Slánský Valník 22.–24. 8. 2025 a další koncerty Starých pušek v roce 2025; poté archiv 2024 mimo festival.
