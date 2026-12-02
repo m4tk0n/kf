@@ -2343,3 +2343,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Finální oficiální harmonogram obsahuje 52 setů. Širší seznam Darkzin uvádí více jmen, ale obsahuje i účinkující mimo finální rozpis; pro přesné sloty a stav konečného programu zůstává rozhodující oficiální harmonogram. Nezaměňovat 52 setů s širším archivním seznamem.
 - Zdroje: `https://bandzone.cz/dorady/video/79628-do-rady-fest-pod-parou-2022.html`; `https://festivaly.eu/sk/interpreti/inseminacni-stanice/2161/uskutocnene-akcie`; `https://collaborate.darkzin.cz/shlednute-kapely/driak/`; `https://festivaly.eu/interpreti/streetmachine/226533/uskutecnene-akce`; `https://festivaly.eu/en/artists/zemezluc/2171/gigography`; oficiální harmonogram `https://podparou.cz/novinky/detail/id/2377`.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – Muerti odvoláno, Volant potvrzen (2. 12. 2026)
+
+- Pořadatel zveřejnil 27. 7. 2022 ve 23:04 zprávu „X-CORE“, v níž výslovně oznamuje, že musí omluvit kapelu MUERTI ze zdravotních důvodů. Jde o přímé potvrzení, že Muerti (00589) nenastoupilo; vazba zůstává zachována v programu a stav účasti je změněn na not_performed.
+- Oficiální archiv Volantu uvádí 30. 7. 2022 Trutnov – letní kino – Pod Parou fest a konkrétní čas 21:30 na Stage B. Účast Volantu (00058) změněna na confirmed_performed; jeho profil doplněn o oficiální archiv.
+- Stav Festu Pod Parou 2022 (00198): 6 z 52 vystoupení potvrzeno jako odehraná, 1 doloženě neodehrané (Muerti) a 45 stále pouze oznámených / bez individuálního post-event potvrzení.
+- Staré pušky (00049) a Censorshit (00651) zůstávají neověřené. U Starých pušek se nepodařilo najít odpovídající záznam v jejich dohledané gigografii; Censorshit je doložen v programu, nikoli dosud post-event důkazem.
+- Zdroje: pořadatel – https://podparou.cz/novinky/detail/id/2382 (27. 7. 2022, 23:04); oficiální archiv Volantu – https://www.volant.cz/html/archiv.php?rok=&ukaz=koncerty; konečný harmonogram – https://podparou.cz/novinky/detail/id/2377.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
