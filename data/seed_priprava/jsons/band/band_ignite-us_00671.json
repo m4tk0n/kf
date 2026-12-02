@@ -4,18 +4,24 @@
   "identity_id": "00671",
   "name": "Ignite",
   "aliases": [],
-  "city": null,
+  "city": "Orange County",
   "country": "US",
-  "formed": null,
+  "formed": 1993,
   "genres": [
-    "melodic hardcore"
+    "melodic hardcore",
+    "hardcore punk"
   ],
   "classification": "unclassified",
-  "urls": [],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://ignitebandofficial.com/about/"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Americká melodická hardcorepunková kapela uvedená v programu Festu Pod Parou 2022. Profil je zatím omezen na potvrzenou identitu účinkujícího; další biografické údaje nebyly v tomto průchodu ověřeny."
+    "period": "1993-",
+    "text": "Americká melodická hardcorepunková kapela z Orange County v Kalifornii, založená v roce 1993. Je známá agresivním, ale melodickým zvukem a sociálně a politicky angažovanými texty."
   },
   "first_concert": null,
   "discography": [],
@@ -23,11 +29,19 @@
     {
       "url": "https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png",
       "note": "Oficiální finální harmonogram Festu Pod Parou 2022 uvádí interpreta v programu a určuje den a čas vystoupení."
+    },
+    {
+      "url": "https://ignitebandofficial.com/about/",
+      "note": "Oficiální web uvádí původ v Orange County, vznik v roce 1993 a melodický hardcore zvuk."
+    },
+    {
+      "url": "https://www.allmusic.com/artist/ignite-mn0000770112",
+      "note": "AllMusic potvrzuje vznik v Orange County roku 1993 a žánry hardcore punk a alternativní rock."
     }
   ],
   "status": "pending",
-  "confidence": 0.65,
-  "verification_level": "festival_program_only",
+  "confidence": 0.95,
+  "verification_level": "official_band_bio_and_music_reference",
   "checked_at": "2026-12-02",
   "notes": [
     "Profil založen pouze na festivalovém programu; identitu nebo další údaje je třeba ověřit."
