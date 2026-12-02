@@ -1,0 +1,65 @@
+{
+  "type": "event",
+  "id": "00347",
+  "tour_id": null,
+  "key": "event-plexis-cesky-krumlov-club-museum-2022-07-02",
+  "name": "Plexis – Český Krumlov 2022",
+  "event_type": "concert",
+  "date": "2022-07-02",
+  "date_from": "2022-07-02",
+  "date_to": "2022-07-02",
+  "city": "Český Krumlov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00216",
+  "venue_key": null,
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-07-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-07-02",
+    "text": "Koncert Plexis v Club Museum Czech underground v Českém Krumlově. Archivní detail uvádí začátek ve 20:00 a adresu Chvalšinská 243. Odehrání setu zatím není nezávisle potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-cesky-krumlov-2022/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-cesky-krumlov-2022/",
+      "note": "Archivní detail uvádí datum 2. 7. 2022, Club Museum Czech underground, Chvalšinská 243, Český Krumlov, začátek 20:00 a Plexis.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Konkrétní odehrání setu zatím není nezávisle doloženo."
+  ]
+}
