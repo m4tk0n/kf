@@ -213,3 +213,13 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Zdrojové záznamy: `source-baby-secondhand-first-concert-barrak-2014.json` a `source-baby-secondhand-adicts-barrak-2014.json`.
 - Aktualizovány typové indexy kapel a eventů 2014, čítače a aktivní checkpoint. Stav katalogu: 973 kapel, 197 míst, 313 akcí, 5 turné. Produkční import neproveden.
 - Další krok: pokračovat koncertní historií od debutu a procházet koncerty 2014–2018; roky 2019–2022 se vynechávají dle pokynu.
+
+
+## 2. 12. 2026 – Baby Secondhand – koncert v Barráku 3. 2. 2018
+
+- Oficiální archiv Barrák Music Clubu potvrzuje 3. 2. 2018 v 19:00 koncert Erar Ešus, Baby Secondhand a Cocaine Party.
+- Založen event `00314` – Punk-Rockové narozeniny, Barrák Ostrava. Skutečné odehrání potvrzuje také vlastní historie Erar Ešus, která uvádí více než 150 platících návštěvníků, a živé video „ERAR EŠUS LIVE (Ostrava – Barrák 3.2.2018)“.
+- Založeny profily Erar Ešus `00974` a Cocaine Party `00975`; oba účinkující mají zdrojově podloženou historii a diskografii. Baby Secondhand používá profil `00606`, venue Barrák `00098`.
+- Přidán zdroj `source-baby-secondhand-barrak-2018.json`; aktualizovány index kapel, event index 2018, čítače, profil Baby Secondhand a aktivní checkpoint.
+- Stav katalogu: 975 kapel, 197 míst, 314 akcí, 5 turné. Produkční import neproveden.
+- Další krok: pokračovat roky 2015–2016; dohledat přesný termín Tattoo Session Silesia 2016 a další potvrzené koncerty. Roky 2019–2022 vynechat.
