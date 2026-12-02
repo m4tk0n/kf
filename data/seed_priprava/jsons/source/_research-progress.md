@@ -505,3 +505,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Hloubka: Zhoda Náhod → Punk Island 2006 → ostatní kapely = 2 hrany; Zhoda Náhod → personální historie → D.P.H. / Cenzúra = nejvýše 2 doložené hrany. Intoxicate zůstává pouze neověřenou identifikační stopou.
 - Čítače beze změny: 258 kapel, 37 míst, 45 akcí, 2 turné. Žádná nová kapela ani akce nebyla založena. Produkční import neproveden.
 - Další krok: vrátit se k neúplnému line-upu Punk Island vol. 2 (2003), nyní 20/38 doložených jmen; hledat další dobové programy a koncertní archivy, přičemž každou nalezenou kapelu deduplikovat proti _index_band.json.
+
+
+## Punk Island 2003 – kontrola maďarského archivu a sjednocení počtu (2. 12. 2026)
+
+- Event 00044 byl znovu porovnán s typovým indexem kapel a jeho skutečným seznamem účinkujících. Obsahuje **20 doložených kapel**; starší formulace 14/38 a 19/38 v předchozích průběžných zápisech zachycují dřívější stav před doplněním kapel a nejsou aktuálním počtem.
+- Prověřen index Punk Portálu (`https://www.punkportal.hu/articlesall.php?toa=k`), který eviduje report z Punk Islandu 18.–19. 7. 2003. Otevřený index ale nezpřístupňuje text reportu ani program; nelze z něj vyvodit další účinkující. Záznam je pouze evidencí neúspěšně dohledané obsahové stopy, nikoli důkazem line-upu.
+- Popis eventu 00044 byl opraven tak, aby uváděl všech 20 současně propojených jmen, vysvětloval výběrový charakter článku Vasárnap a zachovával rozpor v datu Punkgen.
+- Odhad 38 kapel zůstává orientační; proti 20 jmenovitě doloženým účinkujícím zůstává **18 neidentifikovaných**. Čítače zůstávají **258 kapel, 37 míst, 45 akcí, 2 turné**. Žádný nový profil ani vazba nebyly založeny. Produkční import neproveden.
+- Další krok: hledat úplný archivní program 2003, zejména archivní kopii původního reportu Punk Portálu nebo starý web Punk Islandu/Konfliktu; poté pokračovat otevřenými line-upy 2002 (8/27) a 2004 (29/40).
