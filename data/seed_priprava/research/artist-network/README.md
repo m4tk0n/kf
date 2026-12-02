@@ -2447,3 +2447,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Staré pušky: Festivaly.eu v seznamu odehraných koncertů za rok 2022 uvádí 8. 4., 19.–20. 8. a 12. 11., nikoli Fest Pod Parou. Jde o neúplný negativní doklad, nikoli potvrzení neúčasti. Darkzin souhrnný seznam uvádí odlišný text „STARÁ PUŠKA“; bez potvrzení identity jej nelze ztotožnit s kapelou Staré pušky (00049).
 - Zdroje: https://www.punkfloid.com/koncerty; https://podparou.cz/novinky/detail/id/2368; https://bandzone.cz/koncert/526601-trutnov-na-bojisti-fest-pod-parou; https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events; https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2021-vol-19-/.
 - Počet účastí v eventu 00198 se nemění: 22 confirmed_performed, 1 not_performed (Muerti), 29 announced. Produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – retrospektivní potvrzení Bez Šance (2. 12. 2026)
+
+- Vlastní historie kapely Bez Šance na Bandzone v oddílu 2022 výslovně uvádí Fest Pod Parou mezi festivaly, které kapela během druhé poloviny jara a celého léta odehrála. Jde o retrospektivní vyjádření kapely, které posiluje již uložené potvrzení účasti 00031.
+- Zdroj byl přidán do profilu Bez Šance i eventu 00198. Počet stavů se nemění: 22 confirmed_performed, 1 not_performed, 29 announced.
+- Zdroj: https://bandzone.cz/bezsance?at=info.
+- Produkční import neproveden.
