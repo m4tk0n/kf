@@ -5,8 +5,8 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** první průchod diskografiemi devíti kapel z Upside Down!cz Fest, dvě koncertní větve od I.Z.S. a Driáku a následné zpracování Číro Festu 2026 a Underground Festivalu Sobíňov.
-- **Aktivní větev:** I.Z.S. → koncertní přehled 2026; poslední zapsaná akce v této větvi je Underground Festival 2026 (vol. 3) (event 00023).
+- **Dokončená pracovní jednotka:** založení 13 požadovaných kapelních profilů 00059–00071, kontrola existujícího Sex Deviants 00016 a propojení doložených vazeb.
+- **Aktivní větev:** nové profily 00059–00071; další výzkum pokračuje přes doložené vazby Konflikt–Totální nasazení, Davová psychóza–Zeměžluč a programy Číro Festu 2025.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -15,12 +15,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 48 | `00048` |
+| Kapely | 71 | `00071` |
 | Místa | 23 | `00023` |
 | Akce 2026 | 23 | `00023` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=48`, `venue=23`, `event=23`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=71`, `venue=23`, `event=23`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
