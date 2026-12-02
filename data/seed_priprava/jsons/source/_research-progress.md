@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 1987 (Praha, Palác kultury; doložená fotografická galerie a živá nahrávka) → F.P.B. `00403` (společný účastník Rockfestu 1987) → Punkový parník 6. 7. 1985 (Praha; koncert F.P.B., Plexis a Už jsme doma). HNF na Punkovém parníku nevystupovali; propojení vede přes F.P.B. Další krok: založit a ověřit event Rockfest 1987, doplnit profily spoluúčinkujících a diskografie; poté založit Punkový parník včetně celého dochovaného programu a místního průběhu.
+- **Aktivní větev:** HNF `00402` → Rockfest 1988 – Tvrdé jádro `00064` → Radegast `00404`, F.P.B. `00403`, Majklův strýček `00405`, Visací zámek `00406`, Zóna A `00185`, Už jsme doma `00407`; souběžně HNF → Rockfest 1987 `00063` → F.P.B. → Punkový parník `00062` a HNF → Rockfest 1988 → Už jsme doma → Punkový parník. Hloubka maximálně 3 hrany. Další krok: třetí hrana přes Radegast, Majklův strýček, Visací zámek, Masomlejn a Buřinky II – dohledat jejich konkrétní koncerty a místa; současně ověřit úplný program Rockfestu 1987 a oddělený záznam Live in Pakul '87.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 401 | `00401` |
-| Místa | 49 | `00049` |
+| Kapely | 411 | `00411` |
+| Místa | 53 | `00053` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=401`, `venue=49`, `event=60`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=411`, `venue=53`, `event=67`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -661,13 +661,33 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Kontrola indexů a vazeb: band 401, venue 49, event 60, tour 2. Produkční import neproveden.
 
 
-## Nová větev HNF – zahájení (2. 12. 2026)
 
-- Kořen větve: Hrdinové nové fronty (HNF), nový profil `00402`, klíč `band-hrdinove-nove-fronty-cz`. Profil a zdrojový profil `source_hnf_band_profile.json` byly založeny v seed databázi. Přes společný Rockfest 1987 je doložena F.P.B.; její úplný profil `00403` a zdrojový profil `source_fpb_band_profile.json` jsou rovněž založeny. Čítač kapel je nyní 403.
-- Základní identita ověřena: Jihlava, vznik 1985, původní sestava Petr „Biafra“ Štěpán, Pavel „Naci“ Štěpán a Leoš „Kosťa“ Kostelecký; hlavní období 1985–1988. Předpremiérové vystoupení pod názvem Vylízaný palice v září 1985 je odlišeno od prvních koncertů pod názvem HNF, které Česká televize klade do listopadu 1985.
-- První doložený koncertní uzel: Rockfest 1987, Palác kultury Praha. Archivní galerie Punk.cz obsahuje snímky HNF a zároveň popisky F.P.B., Majklův strýček, Modrý Tanky, Radegast a Zóna A. Zatím jde o doložené účastníky fotografické galerie, nikoli o kompletní line-up festivalu; den a čas vystoupení HNF nejsou ověřeny.
-- Záznam HNF z Rockfestu 1987 vyšel jako `Punk a pogo. Live in Rockfest 87` (PHR Records, LP 2023); jeho katalogový tracklist je propojen v profilu HNF. Diskografie dále obsahuje doložené demosnímky, živé nahrávky a kompilace podle České televize a CzechMusic Database. Úplnost katalogu zůstává otevřená.
-- Další dohledané koncertní/archivní uzly HNF, které je nutné převést do samostatných eventů nebo doložit jako záznamy: `Zborná 1985` (víceskupinový koncertní záznam, HNF jsou mezi účinkujícími); Rockfest 1988 – program „Tvrdé jádro“ dne 1. 4. 1988 v Malém sále Paláce kultury; Rocková bilance 88 v pražské Lucerně v prosinci 1988; následná derniéra v ostravském klubu Žalák (přesný den neznámý); `Live Brno-Musilka` (1988, koncertní nahrávka). Záznam `Koncerty` (1988) zachycuje koncerty „Tvrdého jádra“ na Rockfestu 88. Přesné datum a místo položky `Reálný punk kontra reálný hnůj – Live in Pakul '87` se zatím nesmějí automaticky sloučit s Rockfestem 1987 jen podle zkratky Pakul.
-- Navazující hrana přes společného účinkujícího F.P.B.: Punkový parník dne 6. 7. 1985 v Praze. Paměť národa dokládá vystoupení F.P.B., Plexis a Už jsme doma; dále tři skladby odehrál Jogurt BB. Na oficiální pozvánce byl Hluchý telefon, ale kvůli zásahu StB nedorazil. HNF na této akci doloženi nejsou.
-- Dosavadní grafická cesta: `HNF → Rockfest 1987 → F.P.B. → Punkový parník 6. 7. 1985`. Tři hrany od kořene; žádné další koncertní větve nově nalezených kapel se bez samostatného kořene nerozšiřují.
-- Zatím nebyly vytvořeny eventy Rockfest 1987 ani Punkový parník. Před jejich založením se dokončí identifikace celého dochovaného programu, historického místa/areálu a duplicit; neznámé datum Rockfestu se nebude nahrazovat odhadem. HNF profil je uložen, produkční import neproveden.
+## HNF – rozšíření koncertní sítě a katalogových vazeb (2. 12. 2026)
+
+### Nové koncertní eventy
+- `00061` **Přehlídka punkových skupin – Zborná**, 2. 11. 1985. První koncert HNF; přesné venue a další účinkující nejsou doloženi, proto `venue_id:null`.
+- `00062` **Punkový parník**, 6. 7. 1985, Praha. Potvrzený program: F.P.B. `00403`, Už jsme doma `00407`, Plexis `00408`, Jogurt BB `00409`. Hluchý telefon byl na pozvánce, ale nedorazil. Akce začala na parníku a pokračovala u přístaviště v Braníku; konkrétní loď ani přesná adresa přístaviště nejsou potvrzeny, venue zůstává null. HNF zde nevystupovali.
+- `00063` **Rockfest 87**, 24.–26. 4. 1987, Palác kultury Praha, venue `00050`. Fotografický archiv potvrzuje HNF, F.P.B., Majklův strýček, Modrý tanky `00057`, Radegast `00404` a Zónu A `00185`; jde o doložený výběr fotograficky zachycených kapel, nikoli úplný program.
+- `00064` **Rockfest 88 – Tvrdé jádro**, 1. 4. 1988 od 17:00, Malý sál Paláce kultury, venue `00053`. Archivní plakát potvrzuje Radegast, F.P.B., Majklův strýček, VZ, Zónu A, HNF a Už jsme doma. Zkratka VZ je ztotožněna s Visacím zámkem podle oficiálního archivu Zóny A. Záznam zachycuje konkrétní scénu, ne celý třídenní festival.
+- `00065` **Rocková bilance 88**, 4. 12. 1988, Velký sál Lucerny, venue `00051`. Zóna A, HNF a Majklův strýček jsou doloženou částí programu; úplný line-up není znám.
+- `00066` **Poslední koncert HNF – Žalák**, 11. 12. 1988, Ostrava, venue `00052`. HNF, Masomlejn `00410` a Buřinky II `00411`; Buřinky II zde odehrály první koncert.
+- `00067` **HNF – Live Brno-Musilka**, koncertní záznam datovaný rokem 1988, Brno, existující venue Kulturní dům Musilka `00041`. Přesný den zůstává null.
+
+### Nové kapely a místa
+- Kapely `00404`–`00411`: Radegast, Majklův strýček, Visací zámek, Už jsme doma, Plexis, Jogurt BB, Masomlejn a Buřinky II. U posledních tří zůstává profil unclassified, dokud nebude ověřena širší identita a historie.
+- Místa `00050`–`00053`: Palác kultury, Lucerna – Velký sál, Klub Žalák (vedlejší sál hostince) a Palác kultury – Malý sál. Malý sál a celý Palác kultury jsou odděleny, protože dobový plakát výslovně rozlišuje konkrétní prostor.
+- Source profily: `source_hnf_concert_events.json` a `source_hnf_related_band_profiles.json`. U všech nových profilů jsou vyplněny zdroje a důkazní poznámky.
+
+### Otevřené otázky
+- Kompletní program Rockfestu 1987: archivní stránka má obrazový program; zatím není ověřen úplný přepis ani konkrétní den setu HNF.
+- `Reálný punk kontra reálný hnůj – Live in Pakul '87`: samostatný koncertní záznam; datum a přesná identita místa nejsou doloženy. Neslučovat automaticky s Rockfestem 1987.
+- Punkový parník: přesný název parníku a přesná adresa přístaviště v Braníku zůstávají neověřené.
+- Zborná: úplný program a konkrétní prostor zatím neznámé.
+- Třetí hrana se nyní rozšíří přes Radegast, Majklův strýček, Visací zámek, Masomlejn a Buřinky II; zahraniční koncerty těchto CZ/SK kapel se budou evidovat podle metodiky, samostatné koncertní historie zahraničních kapel se nerozšiřují.
+
+### Kontrola katalogu
+- Kapely: 411, poslední ID `00411`.
+- Místa: 53, poslední ID `00053`.
+- Akce: 67, poslední ID `00067`; nové typové indexy `_index_event_1985.json`, `_index_event_1987.json`, `_index_event_1988.json`.
+- Čítače: `band=411`, `venue=53`, `event=67`, `tour=2`.
+- Produkční import neproveden; změny zůstávají v `data/seed_priprava/`.
