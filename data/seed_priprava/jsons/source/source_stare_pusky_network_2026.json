@@ -202,5 +202,46 @@
     "http_status": null,
     "content_hash": null,
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-stare-pusky-band-origins",
+    "url": "https://bandzone.cz/starepusky?at=info",
+    "domain": "bandzone.cz",
+    "title": "Staré Pušky – bio a historické kořeny",
+    "source_type": "band_profile",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-stare-pusky-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil výslovně popisuje Staré pušky jako allstar seskupení postavené z pilířů Degradace, Proti směru a Naarden."
+      },
+      {
+        "entity_key": "band-degradace-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Degradace je uvedena jako jeden z hudebních základů Starých pušek."
+      },
+      {
+        "entity_key": "band-proti-smeru-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Proti směru je uvedeno jako jeden z hudebních základů Starých pušek."
+      },
+      {
+        "entity_key": "band-naarden-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Naarden je uveden jako jeden z hudebních základů Starých pušek."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Tento zdroj dokládá hudební kořeny, nikoli totožnost nebo sloučení kapel."
   }
 ]
