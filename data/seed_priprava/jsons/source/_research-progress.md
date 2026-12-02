@@ -2001,6 +2001,17 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - **Zputnik** (`00128`): individuální archiv Darkzin „Shlédnuté kapely“ uvádí Fest Pod Parou 2022 mezi odehranými akcemi. Slot: 30. 7. 2022, 13:30, Stage B.
 - Všechny tři účasti byly změněny na `confirmed_performed`; důkazy byly doplněny do profilů kapel a eventu `00198`. Pro každou kapelu byl založen samostatný source profil.
 - **Oprava počtů:** kontrolní přepočet kompletního pole `bands[]` po zápisu dává **25 confirmed_performed, 1 not_performed a 26 announced** (celkem 52). Předchozí checkpoint uváděl 23/1/28; tento součet neodpovídal aktuálním stavům v event JSON a byl opraven.
-- Staré pušky (`00049`) a Censorshit (`00651`) zůstávají `announced`. Jejich programové zařazení je doloženo, ale zatím nebyl nalezen individuální post-event důkaz. Nevyvozovat neúčast z chybějící položky v externí gigografii.
+- Censorshit (`00651`) zůstává `announced`: programové zařazení je doloženo, individuální post-event důkaz zatím chybí. Původní vazba eventu na Staré pušky (`00049`) byla následně opravena – oficiální pořadatel uvádí sólový projekt Stará Puška (`00025`), nikoli celou kapelu Staré pušky.
 - Zdroje: https://ostravskymajales2023.darkzin.cz/shlednute-kapely/bermudskej-kvadr/; https://festivaly.eu/pl/artysci/tass/2112; https://collaborate.darkzin.cz/shlednute-kapely/zputnik/; https://podparou.cz/novinky/detail/id/2377.
 - Další krok: pokračovat ověřováním zbývajících 26 účastí `announced` v eventu `00198`, přednostně Staré pušky a Censorshit. Rok 2021 nezačínat, dokud nebude rok 2022 uzavřen; produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – oprava identity účinkujícího Stará Puška (2. 12. 2026)
+
+- Oficiální oznámení pořadatele z 23. 6. 2022 „CALL THE COPS, STARÁ PUŠKA, NAŠROT, ROZTRHLEJ DEDÁČ NA FPP 2022“ výslovně popisuje „Starou Pušku“ jako akustické vystoupení se Šponym, členem skupiny Staré pušky, a repertoár tvořený písněmi Starých pušek i sólového alba *Maminko, vzbuďte mě, až bude vidět moře*.
+- To není vystoupení celé kapely **Staré pušky** (`00049`). Event `00198` byl opraven: původní účast `00049` byla nahrazena sólovým projektem **Stará puška** (`00025`, key `band-stara-puska-cz`).
+- Status setu zůstává `announced`: oznámení potvrzuje plánovaný program, nikoli odehrání. Čas zůstává podle finálního harmonogramu 29. 7. 2022, 11:55, Stage A.
+- Zdroj byl přidán do profilu Stará puška, eventu `00198` a samostatného source profilu `source_stara-puska_fest_pod_parou_2022.json`.
+- Tato oprava nemění celkový počet setů ani jejich stavy: **25 confirmed_performed, 1 not_performed, 26 announced**.
+- Zdroj: https://www.podparou.cz/index.php/novinky/detail/id/2375.
+- Další krok: pokračovat post-event kontrolou zbývajících oznámených účastí eventu `00198`, prioritně Censorshit (`00651`) a dalších kapel bez individuálního potvrzení. Rok 2021 nezačínat; produkční import neproveden.
