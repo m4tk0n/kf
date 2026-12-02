@@ -1420,3 +1420,9 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 
 - Zapsán event **Punk Island vol. 1**, 19. 7. 2002, Dobrohošť (event 00045, venue 00037). Zóna A potvrzuje Zónu A, Konflikt a Auróru; úplný line-up není zatím doložen.
 - Čítače: 252 kapel, 37 míst, 45 akcí celkem. Produkční import neproveden.
+
+
+### Doplnění Punk Island 2004 – Le Lindows
+
+- Předfestivalové oznámení Vasárnap jmenuje navíc polskou kapelu Le Lindows; profil 00253 a vazba na event 00043 byly doplněny. Ročník 2004 má nyní 29 doložených kapel z avizovaných 40.
+- Celkový počet kapel v seedu: 253.
