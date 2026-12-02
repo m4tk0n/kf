@@ -2412,3 +2412,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://trebicsky.denik.cz/volny-cas/tipy-na-vikend-letni-kino-traktromanie-vlaky-pout-nohejbal-20250717.html; https://www.dojihlavy.cz/akce/festival-malych-pivovaru-jihlavska-2025; https://www.darkzin.cz/archiv-probehlych-akci/festival-malych-pivovaru-jihlavska/; https://jihlavska.drbna.cz/kultura/28827-tipy-na-vikend-v-jihlave-bude-jelen-v-lukach-minipivovary-a-v-simanove-veterani.html.
 - Čítače: band 955, venue 191, event 298, tour 5. Produkční import neproveden.
 - Další krok: Holba Rock na grilu 2025, 25.–26. 7., letiště Opava–Kylešovice.
+
+
+## Baby Secondhand – Plzeň, Divadlo pod lampou (16. 4. 2016)
+
+- Založen event `00304`: **Baby Secondhand, S.V.Z. a The Jokers – Plzeň 2016**, 16. 4. 2016 od 21:00, Divadlo pod lampou (existující venue `00013`). Vstupné 100 Kč předprodej / 120 Kč na místě.
+- Plzeňská hudba uvádí akci v archivu „Odehrané koncerty“ a jmenuje kompletní program: Baby Secondhand, S.V.Z. a The Jokers. Stejný záznam je uveden také v archivu místa Divadlo pod lampou. Všechny tři účasti jsou confirmed_performed.
+- Založeny profily `00956` S.V.Z. (Klatovy, punk; vznik a diskografie zatím neověřeny) a `00957` The Jokers (Plzeň, punk rock; vznik a diskografie zatím neověřeny). Baby Secondhand `00606` a Divadlo pod lampou `00013` znovu použity.
+- Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181; https://plzenskahudba.cz/mista.php?detail=15; https://plzenskahudba.cz/kapely.php?detail=326; https://plzenskahudba.cz/kapely.php?detail=225; https://bandzone.cz/svz; https://bandzone.cz/thejokers.
+- Čítače: band 957, venue 194, event 304, tour 5. Produkční import neproveden.
+- Další krok: pokračovat dvěma koncerty Baby Secondhand v roce 2017 (22. 4. a 28. 10.) v Divadle pod lampou; ověřit úplné line-upy, případné další zdroje a deduplikovat proti event indexu 2017.
