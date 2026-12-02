@@ -2332,3 +2332,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nejpravděpodobnější je, že Průser po odkladech na festivalu 25.–26. 6. 2022 nevystoupil; možnou náhradou mohly být The Fialky. Přímý doklad, že šlo právě o náhradu za Průser, ale chybí, a proto to není zapisováno jako jistý fakt.
 - Vazba Průser (`00759`) – Brněnecfest XXI (`00202`) zůstává zachována se stavem `announced`, nikoli `confirmed_performed`. V popisu akce je nově uvedeno, že post-event důkazy jeho set nepodporují. Počet potvrzených vystoupení se bez doložení úplného a jednoznačného seznamu nemění.
 - Identita bohušovického Průseru zůstává oddělena od stejnojmenné kapely z Litvínova. Produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – potvrzení pěti vystoupení (2. 12. 2026)
+
+- Individuálně potvrzeno 5 z 52 setů finálního harmonogramu: Inseminační stanice (29. 7., Stage A 13:50), Do řady! (29. 7., živé video), Driák (29. 7., Stage A 12:55), Streetmachine (29. 7., Stage A 16:45) a Zeměžluč (29. 7., Stage A 17:45).
+- Do řady! dokládá přímé kapelní živé video Bandzone „Do řady! - Fest Pod Parou 2022“, datované 29. 7. 2022. U Inseminační stanice a Streetmachine byly použity jejich archivy uskutečněných koncertů Festivaly.eu; u Zeměžluči gigografie Festivaly.eu; u Driáku archiv proběhlých akcí Darkzin. Časy a stage přebíráme z konečného oficiálního harmonogramu pořadatele.
+- Účasti těchto pěti kapel byly změněny na `confirmed_performed`; v jejich profilech jsou přidány příslušné zdroje. Zbývajících 47 účastí zůstává `announced`, protože pro ně nebyl v tomto průchodu nalezen individuální post-event důkaz.
+- Staré pušky, Censorshit a Muerti zůstávají mezi prioritními otevřenými položkami; jejich uvedení v programu ani na oficiálním plakátu není samo o sobě potvrzením odehrání.
+- Finální oficiální harmonogram obsahuje 52 setů. Širší seznam Darkzin uvádí více jmen, ale obsahuje i účinkující mimo finální rozpis; pro přesné sloty a stav konečného programu zůstává rozhodující oficiální harmonogram. Nezaměňovat 52 setů s širším archivním seznamem.
+- Zdroje: `https://bandzone.cz/dorady/video/79628-do-rady-fest-pod-parou-2022.html`; `https://festivaly.eu/sk/interpreti/inseminacni-stanice/2161/uskutocnene-akcie`; `https://collaborate.darkzin.cz/shlednute-kapely/driak/`; `https://festivaly.eu/interpreti/streetmachine/226533/uskutecnene-akce`; `https://festivaly.eu/en/artists/zemezluc/2171/gigography`; oficiální harmonogram `https://podparou.cz/novinky/detail/id/2377`.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
