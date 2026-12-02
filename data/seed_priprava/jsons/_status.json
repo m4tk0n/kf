@@ -3,20 +3,20 @@
   "updated_at": "2026-12-02",
   "active_branch": {
     "root_entity_type": "band",
-    "root_entity_id": "00061",
-    "root_entity_key": "band-pva-cz",
-    "root_entity_name": "P.V.A.",
-    "max_depth": 3,
-    "last_completed": "P.V.A. 00061 → event 00129 (21. 8. 2021, U Pardála) → Nízká úroveň 00080 → events 00139–00142 (20. 6.–20. 9. 2020): Myslivna, Košutka, Sportkemp a Kavárna U Ježíška. Čtyři koncerty mají úplný doložený line-up a čas, potvrzené archivy kapely a míst; nové venue profily 00094–00097 byly založeny.",
-    "next_step": "Pokračovat třetí hranou přes archiv Nízké úrovně: zpracovat dosud nezapsané koncerty 7. 3., 3. 7., 24. 7. a 25. 7. 2020, vyřešit souběh záznamu 14. 8. 2020 (Hospůdka U Jána 18:00 versus event 00127 Depo 2015 19:00), poté 2021–2024 a festivalové programy P.V.A. 2010–2024. Před zápisem deduplikovat podle data, místa a line-upu."
+    "root_entity_id": "00514",
+    "root_entity_key": "band-fosgen-cz",
+    "root_entity_name": "F.O.S.GEN.",
+    "max_depth": 2,
+    "last_completed": "Založen a zaindexován profil F.O.S.GEN. 00514; ověřen zápis názvu, Praha a punkové zařazení. Diskografie, sestava a vznik zůstávají otevřené.",
+    "next_step": "Pokračovat koncertní historií F.O.S.GEN. 2025–2026. Prověřit a deduplikovat konkrétní kandidáty: 15. 11. 2025 Hospoda Brouk (Praha); 21. 2. 2026 Bajkazyl (Hradec Králové); 7. 5. 2026 Cross Club (Praha); 23. 5. 2026 JelenFest / U Jelena (Mimoň); 5. 6. 2026 Narozeninoví Marvini (Praha-Motol); 7. 8. 2026 Jump or Die Fest (Hostinec Skokan, Prostřední Bečva); 15. 8. 2026 Vzdor Fest (Výletiště u Zrzávky, Hostašovice); 6. 11. 2026 Last Fuck Off System Generator Party (F O S GEN, Ostrava). U každé akce ověř úplný line-up a skutečné odehrání; max. 2 hrany, tedy dále nerozvíjet koncertní historii dalších kapel."
   },
   "counts": {
-    "bands": 505,
-    "last_band_id": "00507",
-    "venues": 97,
-    "last_venue_id": "00097",
-    "events": 131,
-    "last_event_id": "00142",
+    "bands": 514,
+    "last_band_id": "00514",
+    "venues": 101,
+    "last_venue_id": "00101",
+    "events": 146,
+    "last_event_id": "00146",
     "tours": 2,
     "last_tour_id": "00002"
   },
@@ -43,6 +43,9 @@
     "P.V.A.: archiv Plzeňské hudby uvádí sedm koncertů v roce 2025; byly převedeny do eventů 00090–00096. Festivaly Raven Fest 2025, Měcholupské dunění 2025 a Setkání pod rokycanskou věží 2025 čekají na ověření detailních programů.",
     "P.V.A.: další festivalové záznamy z let 2010–2024 (Babí léto V., Enjoy fest, Měchfest, Old school, Nepomucké pivní slavnosti, Borský pank, Cidre Punk Fest, Měchfest 13 a Něcobraní 2023) vyžadují kontrolu detailních programů a duplicit.",
     "P.V.A. / Nízká úroveň: koncert 14. 8. 2020 je v archivu Nízké úrovně uveden v Hospůdce U Jána v 18:00, zatímco event 00127 uvádí P.V.A. a Důležitou in Formaci v Depu 2015 v 19:00. Prověřit, zda šlo o dvě skutečné souběžné akce, nebo o chybu v jednom archivu; bez dalšího důkazu nevytvářet druhý event ani nepřepisovat event 00127.",
-    "P.V.A. / Nízká úroveň: koncerty 7. 3., 3. 7., 24. 7. a 25. 7. 2020 z archivu Nízké úrovně čekají na zápis a kontrolu úplných profilů účinkujících."
+    "P.V.A. / Nízká úroveň: koncerty 7. 3., 3. 7., 24. 7. a 25. 7. 2020 z archivu Nízké úrovně čekají na zápis a kontrolu úplných profilů účinkujících.",
+    "F.O.S.GEN. 00514: rok založení, přesná sestava, úplná diskografie a první koncert nejsou ověřeny.",
+    "F.O.S.GEN.: ověřit, zda historický výskyt názvu Fosgen/Der Sos Fosgen v tisku 80. let označuje tutéž kapelu; zatím profily neslučovat.",
+    "F.O.S.GEN.: koncertní kandidáti 2025–2026 čekají na post-event potvrzení a úplné programy."
   ]
 }
