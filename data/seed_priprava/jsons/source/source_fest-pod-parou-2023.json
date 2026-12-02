@@ -1,0 +1,118 @@
+[
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-atlasceska",
+    "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+    "domain": "atlasceska.cz",
+    "title": "Fest Pod Parou 2023 – detail akce a program",
+    "source_type": "event_program_listing",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2023-trutnov-2023-07-27",
+        "entity_type": "event",
+        "field_name": "date_from;date_to;venue;bands;day;time_play",
+        "evidence": "Stránka uvádí 27.–29. 7. 2023, areál Bojiště a kompletní třídenní rozpis 37 účinkujících včetně časů setů."
+      },
+      {
+        "entity_key": "venue-na-bojisti-trutnov-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;address",
+        "evidence": "Detail akce uvádí areál Bojiště v Trutnově."
+      },
+      {
+        "entity_key": "band-stare-pusky-cz",
+        "entity_type": "band",
+        "field_name": "event_participation;time_play",
+        "evidence": "Rozpis uvádí Staré Pušky 29. 7. 2023 od 14:45 do 15:30."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Obsahuje úplný programový rozpis, ale jde o sekundární kalendář akce."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-darkzin",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2023-vol-20/",
+    "domain": "collaborate.darkzin.cz",
+    "title": "FEST POD PAROU 2023 (vol. 20) – archiv akce",
+    "source_type": "festival_archive_listing",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2023-trutnov-2023-07-27",
+        "entity_type": "event",
+        "field_name": "date_from;date_to;venue;time_start;bands",
+        "evidence": "Archiv uvádí 27.–29. 7. 2023, na Bojišti Trutnov, začátek 12:00 a seznam 37 kapel."
+      },
+      {
+        "entity_key": "venue-na-bojisti-trutnov-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;address",
+        "evidence": "Archiv uvádí místo na Bojišti, Trutnov, Královédvorská 90."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2023-07-27",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Jméno Starých pušek je uvedeno s překlepem „STERÉ PUŠKY“."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-festivalyeu-stare-pusky",
+    "url": "https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events",
+    "domain": "festivaly.eu",
+    "title": "Staré Pušky – archiv odehraných koncertů",
+    "source_type": "played_events_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2023-trutnov-2023-07-27",
+        "entity_type": "event",
+        "field_name": "event_status;date;venue;bands",
+        "evidence": "Archiv odehraných koncertů kapely uvádí Fest Pod Parou 2023, 27.–29. 7. 2023, Bojiště Trutnov."
+      },
+      {
+        "entity_key": "band-stare-pusky-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Fest Pod Parou 2023 je uveden v sekci odehraných koncertů Starých pušek."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Neposkytuje čas vystoupení; čas setu pochází z programového rozpisu AtlasČeska."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-bojiste-venue",
+    "url": "https://www.bojistetrutnov.cz/pronajem",
+    "domain": "bojistetrutnov.cz",
+    "title": "Bojiště Trutnov – pronájem a historie areálu",
+    "source_type": "official_venue_profile",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "venue-na-bojisti-trutnov-cz",
+        "entity_type": "venue",
+        "field_name": "name;venue_type;description;operator",
+        "evidence": "Oficiální provozovatel popisuje areál Bojiště jako venkovní kulturní prostor a rozlišuje samostatnou část Backstage."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Kontaktní adresa provozovatele 536 není zaměněna s adresou festivalového areálu 90."
+  }
+]
