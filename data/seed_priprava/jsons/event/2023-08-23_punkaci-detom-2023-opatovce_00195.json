@@ -178,11 +178,11 @@
       "role": "performer",
       "order": 14,
       "sort_order": null,
-      "day": null,
+      "day": "2023-08-26",
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00004",
@@ -206,7 +206,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00619",
@@ -254,7 +254,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00313",
@@ -350,7 +350,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00622",
@@ -667,7 +667,7 @@
   ],
   "description": {
     "period": "2023-08-23/2023-08-26",
-    "text": "Dvanáctý ročník benefičního festivalu Punkáči deťom, který se po čtyřech ročnících na letišti Trenčín vrátil do kempu Rybníky Opatovce. Festival proběhl 23.–26. 8. 2023 na dvou pódiích; pořadatel a regionální turistický portál uvádějí více než 60 účinkujících. Do seed line-upu je zapsáno 54 jmen doložených archivem Darkzin a profilem GoOut; nejde o úplný seznam všech vystupujících. Darkzin uvádí, že The Baboon Show z programu odpadli. Festivaly.eu vede akci v archivu odehraných koncertů Starých pušek; Nežfaleš potvrzuje vlastní set 26. 8. a další post-event archivy uvádějí Degradaci a Bratislavské Dievčatá. Přesný den a čas setu Starých pušek nebyly nalezeny. Aftermovie z října 2023 potvrzuje uskutečnění festivalu, ale jeho zvuková stopa připisuje skladbu „Naše firma“ sólovému projektu Stará puška, nikoli skupině Staré pušky; nepoužívá se proto jako důkaz jejich vystoupení."
+    "text": "Dvanáctý ročník benefičního festivalu Punkáči deťom, který se po čtyřech ročnících na letišti Trenčín vrátil do kempu Rybníky Opatovce. Festival proběhl 23.–26. 8. 2023 na dvou pódiích; pořadatel a regionální turistický portál uvádějí více než 60 účinkujících. Do seed line-upu je zapsáno 54 jmen doložených archivem Darkzin a profilem GoOut; nejde o úplný seznam všech vystupujících. Darkzin uvádí, že The Baboon Show z programu odpadli. Festivaly.eu vede akci v archivu odehraných koncertů Starých pušek; Nežfaleš potvrzuje vlastní set 26. 8. a další post-event archivy uvádějí Degradaci, Bratislavské Dievčatá, Vision Days, Driák a Karpinu; oficiální archiv Totálního nasazení potvrzuje jejich set 26. 8. Přesný den a čas setu Starých pušek nebyly nalezeny. Aftermovie z října 2023 potvrzuje uskutečnění festivalu, ale jeho zvuková stopa připisuje skladbu „Naše firma“ sólovému projektu Stará puška, nikoli skupině Staré pušky; nepoužívá se proto jako důkaz jejich vystoupení."
   },
   "urls": [
     {
@@ -744,6 +744,42 @@
         "bands",
         "event_description"
       ]
+    },
+    {
+      "url": "https://totaci.cz/koncerty",
+      "note": "Oficiální koncertní archiv v sekci odehraných koncertů uvádí 26. 8. 2023, Trenčín (SK), camping Opatovce – Punkáči děťom.",
+      "role": "primary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/vision-days/",
+      "note": "Archiv koncertní historie Vision Days uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce.",
+      "role": "secondary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/driak/",
+      "note": "Archiv koncertní historie Driáku uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce.",
+      "role": "secondary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://festivaly.eu/interpreti/karpina/2424/uskutecnen-akce",
+      "note": "Gigografie Karpiny uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Opatovce – Rybníky Farma Ryby.",
+      "role": "secondary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -755,8 +791,10 @@
     "Staré pušky: confirmed_performed podle archivu odehraných koncertů Festivaly.eu; přesný den a čas setu nedoložen.",
     "Nežfaleš: confirmed_performed; oficiální archiv kapely uvádí 26. 8. 2023, bez času setu.",
     "Degradace a Bratislavské Dievčatá: confirmed_performed podle jejich záznamů v archivech odehraných koncertů Festivaly.eu.",
-    "Ostatní účinkující: announced, protože v této rešerši nebylo nalezeno individuální post-event potvrzení jejich setů.",
     "The Baboon Show je v archivu Darkzin výslovně uveden jako odpadlá kapela; není zahrnut do line-upu.",
-    "Aftermovie používá skladbu sólového projektu Stará Puška; tato stopa nebyla zaměněna za koncert skupiny Staré pušky 00049."
+    "Aftermovie používá skladbu sólového projektu Stará Puška; tato stopa nebyla zaměněna za koncert skupiny Staré pušky 00049.",
+    "Totální nasazení a Nežfaleš: potvrzené odehrání 26. 8. 2023 z oficiálních archivů kapel; čas setu není uveden.",
+    "Vision Days, Driák, Karpina, Degradace a Bratislavské Dievčatá: confirmed_performed podle archivů odehraných akcí/gigografií; konkrétní den a čas jejich setů nejsou doloženy.",
+    "Zbývajících 46 účinkujících zůstává announced; individuální post-event důkaz nebyl nalezen."
   ]
 }
