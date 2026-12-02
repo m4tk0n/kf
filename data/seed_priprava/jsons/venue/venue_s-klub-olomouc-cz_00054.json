@@ -4,7 +4,7 @@
   "name": "S-klub Olomouc",
   "city": "Olomouc",
   "country": "CZ",
-  "address": "17. listopadu 1126/43, 779 00 Olomouc, Česko",
+  "address": null,
   "gps": null,
   "urls": [
     {
@@ -19,11 +19,44 @@
   "sources": [
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
-      "note": "Česká televize potvrzuje vystoupení Masomlejnu na akci Mixuláš v olomouckém S-klubu na konci roku 1986."
+      "note": "Česká televize potvrzuje vystoupení Masomlejnu na akci Mixuláš v olomouckém S-klubu na konci roku 1986.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
     },
     {
       "url": "https://www.s-klub.cz/",
-      "note": "Oficiální web S-klubu uvádí současnou adresu 17. listopadu 43, Olomouc; neprokazuje samostatně historickou adresu v roce 1986."
+      "note": "Oficiální web S-klubu uvádí současnou adresu 17. listopadu 43, Olomouc; neprokazuje samostatně historickou adresu v roce 1986.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
     }
+  ],
+  "key": "venue-s-klub-olomouc-cz",
+  "country_code": "CZ",
+  "website_url": "https://www.s-klub.cz/",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "operator": null,
+  "venue_type": null,
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.65,
+  "verification_level": "event_listing_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Oficiální web současného S-klubu uvádí adresu 17. listopadu 43, ale její totožnost s historickým S-klubem na Mixuláši 1986 nebyla ověřena; adresa proto není připsána historickému místu."
   ]
 }
