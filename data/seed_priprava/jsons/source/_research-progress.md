@@ -1606,3 +1606,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Opraven chybný odkaz na Znouzectnost: správný profil je `00009` (`band-znouzectnost-cz`), nikoli `00011` (Vision Days). V indexu existuje i duplicitní profil Znouzectnosti `00244`; pro event byl zvolen starší profil `00009` s více zdroji, duplicita zůstává k auditu.
 - Event status occurred; všech pět účastí confirmed_performed.
 - Source profil: `source_punkrock_hrebikarna_2022.json`. Produkční import neproveden.
+
+
+## Koupák fest 2022 – Strašice (2. 12. 2026)
+
+- Event `00235`: Koupák fest 2022, 18.–19. 6. 2022, Areál Koupák, Strašice (`00151`). Detail Bandzone uvádí 10 účinkujících: Našrot, V.T. Marvin, Apple Juice, Sex Deviants, E!E, Bradavice, Drunken Rabbits, N.V.Ú., Rambanbám a Petr a písně.
+- E!E je confirmed_performed díky archivu proběhlých koncertů; ostatní účasti zatím announced. Časy setů nejsou doloženy.
+- Nové venue `00151`: Areál Koupák, Strašice; přesná uliční adresa a GPS nebyly nalezeny, proto zůstává pouze lokalizační adresa bez souřadnic.
+- Nové profily `00781` Našrot (Havlíčkův Brod, hardcore-crossover; prioritní), `00782` Drunken Rabbits a `00783` Petr a písně (event-only, unclassified).
+- Source profil: `source_koupak_fest_2022_strasice.json`. Produkční import neproveden.
