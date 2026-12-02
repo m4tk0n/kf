@@ -1318,3 +1318,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Lesní Punk 2026: 22.–23. 8. 2026, Pecova usedlost, Vrbětice 17, 350 Kč. Bandzone uvádí devět účinkujících: The Rawers Garage Raw, Barkas, I.Z.S., Nechápadla, Vigor, PPB – Prášek proti Blbosti, P.L.H., Sicherhatesystem a Cyrax (IT). Oficiální archiv pořadatele dokládá areál i GPS.
 - Profily: The Rawers 00090, Barkas 00091, Nechápadla 00092, Vigor 00093, PPB 00094, P.L.H. 00095, Sicherhatesystem 00096 a Cyrax 00097; I.Z.S. 00017. Vigor má nevyřešenou identitu vůči historické ostravské kapele, Cyrax je zahraniční progressive metal.
 - Venue Pecova usedlost 00028 a event Lesní Punk 00028. Při opravě byly odstraněny duplicitní ID 00086–00093, která kolidovala se staršími profily; indexy a čítače jsou nyní synchronizované. Stav: 97 kapel, 28 míst, 28 akcí 2026, 2 turné. Produkční import neproveden.
+
+
+## I.Z.S. → Lesní Punk → Nechápadla → Nechápadla fest (2. 12. 2026)
+
+- Třetí hrana ověřena přes Nechápadla fest 2026, 11.–12. 4. 2026, Sokolovna Chotěboř. Bandzone uvádí deset kapel a vstupné 500 Kč v předprodeji / 600 Kč na místě.
+- Zapsáno sedm nových profilů 00098–00104: Banda, Agtergat, Kanárci, Pivo Zdarma!, Pozor Mamut, Fousatej Had a Hellraisers (acoustic covers) HK. Stávající profily Psychohlína, Bermudskej Kvádr a Nechápadla byly znovu použity. Rozpor Fousatej Had/Hat zachován.
+- Sokolovna Chotěboř 00029, event Nechápadla fest 2026 00029. Zdrojový profil `source_nechapadla_fest_2026.json`. Celkový stav: 104 kapel, 29 míst, 29 akcí 2026, 2 turné. Produkční import neproveden.
