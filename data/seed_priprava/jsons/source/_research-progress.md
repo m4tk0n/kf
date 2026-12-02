@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – nově potvrzeno vystoupení slovenské kapely Konflikt (`00059`) oficiálním živým videem z Trutnova. Aktuální stav festivalu: 23 confirmed_performed, 1 not_performed, 28 announced z 52 položek.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – nově potvrzeno vystoupení slovenské kapely Konflikt (`00059`) oficiálním živým videem z Trutnova. Aktuální stav festivalu po opětovném přepočtu: 25 confirmed_performed, 1 not_performed, 26 announced z 52 položek.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -1992,3 +1992,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Prioritní kontrola Censorshit (`00651`) nepřinesla nový post-event důkaz. Oficiální oznámení pořadatele z 6. 5. 2022 a archivní line-up potvrzují pouze plánované zařazení; stav zůstává `announced`. Totéž platí pro Staré pušky (`00049`): dostupné gigografie Festivaly.eu jejich vystoupení na festivalu neuvádějí, ale tato absence není důkazem neúčasti.
 - Zdroje: https://www.youtube.com/watch?v=DvERzWZ8jBo (oficiální kanál Konflikt); https://podparou.cz/novinky/detail/id/2377 (finální harmonogram); https://podparou.cz/novinky/detail/id/2368 (předfestivalové oznámení Censorshit); https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events (archiv Starých pušek).
 - Další krok: pokračovat post-event kontrolou zbývajících 28 oznámených účastí eventu `00198`, prioritně Staré pušky a Censorshit, bez změny statusu bez přímého důkazu. Rok 2021 nezačínat; produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – další potvrzené účasti (2. 12. 2026)
+
+- **Bermudskéj Kvádr** (`00036`): individuální archiv Darkzin „Reporty z událostí“ uvádí Fest Pod Parou 2022 mezi odehranými akcemi kapely. Potvrzený slot podle oficiálního harmonogramu: 29. 7. 2022, 23:30, Stage B.
+- **Tass** (`00675`): gigografie Festivaly.eu v sekci uskutečněných koncertů uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Trutnov. Slot: 29. 7. 2022, 14:30, Stage B.
+- **Zputnik** (`00128`): individuální archiv Darkzin „Shlédnuté kapely“ uvádí Fest Pod Parou 2022 mezi odehranými akcemi. Slot: 30. 7. 2022, 13:30, Stage B.
+- Všechny tři účasti byly změněny na `confirmed_performed`; důkazy byly doplněny do profilů kapel a eventu `00198`. Pro každou kapelu byl založen samostatný source profil.
+- **Oprava počtů:** kontrolní přepočet kompletního pole `bands[]` po zápisu dává **25 confirmed_performed, 1 not_performed a 26 announced** (celkem 52). Předchozí checkpoint uváděl 23/1/28; tento součet neodpovídal aktuálním stavům v event JSON a byl opraven.
+- Staré pušky (`00049`) a Censorshit (`00651`) zůstávají `announced`. Jejich programové zařazení je doloženo, ale zatím nebyl nalezen individuální post-event důkaz. Nevyvozovat neúčast z chybějící položky v externí gigografii.
+- Zdroje: https://ostravskymajales2023.darkzin.cz/shlednute-kapely/bermudskej-kvadr/; https://festivaly.eu/pl/artysci/tass/2112; https://collaborate.darkzin.cz/shlednute-kapely/zputnik/; https://podparou.cz/novinky/detail/id/2377.
+- Další krok: pokračovat ověřováním zbývajících 26 účastí `announced` v eventu `00198`, přednostně Staré pušky a Censorshit. Rok 2021 nezačínat, dokud nebude rok 2022 uzavřen; produkční import neproveden.
