@@ -1,0 +1,75 @@
+{
+  "type": "event",
+  "id": "00170",
+  "tour_id": null,
+  "key": "event-hudbou-proti-spd-fosgen-2025-09-18-praha-jizni-mesto",
+  "name": "Hudbou proti SPD – protestní happening s Fosgenem",
+  "event_type": "concert",
+  "date": "2025-09-18",
+  "date_from": "2025-09-18",
+  "date_to": "2025-09-18",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00118",
+  "venue_key": "venue-praha-jizni-mesto-jarmark-spd-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2025-09-18",
+    "text": "Protestní hudební happening kapely Fosgen během předvolebního jarmarku SPD na Jižním Městě. Reportáž Anarchistické federace z 24. 9. 2025 popisuje průběh vystoupení a následný policejní zásah; cituje také prohlášení kapely podepsané F.O.S.GEN. Přesné místo na trávníku ani čas samotného vystoupení nejsou doloženy."
+  },
+  "urls": [
+    {
+      "type": "event",
+      "url": "https://www.afed.cz/text/8530/hudbou-proti-spd?lang=czech"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.afed.cz/text/8530/hudbou-proti-spd?lang=czech",
+      "role": "secondary",
+      "note": "Post-event report publikovaný 24. 9. 2025 potvrzuje vystoupení kapely Fosgen 18. 9. 2025 na Jižním Městě, popisuje happening a cituje prohlášení podepsané F.O.S.GEN.",
+      "supports": [
+        "date",
+        "bands",
+        "event_status",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.radekrozvoral.cz/",
+      "role": "primary",
+      "note": "Oficiální harmonogram Českých jarmarků SPD uvádí 18. 9. 2025 roh ulic Bajkonurská a Opatovská naproti stanici metra Háje; jarmark 13:00–18:00. Čas jarmarku není časem koncertního setu.",
+      "supports": [
+        "date",
+        "city",
+        "venue"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "post_event_report",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "První konkrétní doložené vystoupení současné pražské identity po vzniku na přelomu 2022/2023; nelze z něj vyvozovat, že šlo o úplně první koncert kapely.",
+    "Přesné umístění trávníku v rámci lokality a čas setu nejsou známy."
+  ]
+}
