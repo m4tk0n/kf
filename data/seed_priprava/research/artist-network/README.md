@@ -2658,3 +2658,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Venue `00181` je pojmenována **Zřícenina hradu Dalečín**; „Tolenstein“ zůstává alias, protože zdroje se rozcházejí v historické doloženosti tohoto označení.
 - Založeny event-only profily Embrace the Darkness `00883`, Surma `00884` a Rammstein revival `00885`; existující profily Interitus `00816` a XIII. století `00810` byly rozšířeny o post-event zdroj.
 - Aktuální čítače: band 885, venue 181, event 274, tour 5. Produkční import neproveden.
+
+
+## Uzavření roku 2023 a pokračování 2024 (2. 12. 2026)
+
+- Auditována existující vystoupení XIII. století `00263` Svitavy, `00264` Ostrava Garage, `00265` Futurum a `00266` Prague Death Mass. U prvních tří zůstává účast announced bez nového post-event důkazu; Prague Death Mass má částečné potvrzení v reportu.
+- Event `00275`: XIII. Století – České Budějovice 2024, 3. 2. 2024, MC Fabrika, 20:00. Starší termín 2. 12. 2023 nebyl duplicitně založen; podle dřívějšího ověření byl přesunut na únor 2024. Účast zůstává announced.
+- Čítače: band 885, venue 181, event 275, tour 5. Produkční import neproveden.
