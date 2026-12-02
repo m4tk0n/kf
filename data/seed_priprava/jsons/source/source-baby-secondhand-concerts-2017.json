@@ -1,0 +1,61 @@
+{
+  "type": "source",
+  "key": "source-baby-secondhand-concerts-2017-plzen",
+  "url": "https://ww.plzenskahudba.cz/kapely.php?detail=6181",
+  "domain": "plzenskahudba.cz",
+  "title": "Baby Secondhand – odehrané koncerty 2017 (Plzeňská hudba)",
+  "source_type": "regional_played_concert_archive",
+  "reliability": "secondary",
+  "links": [
+    {
+      "entity_key": "event-baby-secondhand-plzen-2017-04-22-plzen",
+      "entity_type": "event",
+      "field_name": "identity",
+      "evidence": "Archiv odehraných koncertů uvádí koncert 22. 4. 2017 v Divadle pod lampou."
+    },
+    {
+      "entity_key": "event-baby-secondhand-plzen-2017-10-28-plzen",
+      "entity_type": "event",
+      "field_name": "identity",
+      "evidence": "Archiv odehraných koncertů uvádí koncert 28. 10. 2017 v Divadle pod lampou."
+    },
+    {
+      "entity_key": "band-baby-secondhand-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Plzeňská hudba uvádí účast kapely Baby Secondhand na jednom z koncertů 22. 4. nebo 28. 10. 2017."
+    },
+    {
+      "entity_key": "band-nezfales-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Plzeňská hudba uvádí účast kapely Nežfaleš na jednom z koncertů 22. 4. nebo 28. 10. 2017."
+    },
+    {
+      "entity_key": "band-the-jokers-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Plzeňská hudba uvádí účast kapely The Jokers na jednom z koncertů 22. 4. nebo 28. 10. 2017."
+    },
+    {
+      "entity_key": "band-cheers-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Plzeňská hudba uvádí účast kapely Cheers! na jednom z koncertů 22. 4. nebo 28. 10. 2017."
+    },
+    {
+      "entity_key": "band-tragedis-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Plzeňská hudba uvádí účast kapely Tragedis na jednom z koncertů 22. 4. nebo 28. 10. 2017."
+    },
+    {
+      "entity_key": "venue-divadlo-pod-lampou",
+      "entity_type": "venue",
+      "field_name": "identity",
+      "evidence": "Obě akce se konaly v Divadle pod lampou v Plzni."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Dva koncerty jsou vedeny jako odehrané v archivu Plzeňské hudby a potvrzeny také archivem místa."
+}
