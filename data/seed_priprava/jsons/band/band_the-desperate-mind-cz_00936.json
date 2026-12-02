@@ -1,0 +1,95 @@
+{
+  "type": "band",
+  "id": "00936",
+  "key": "band-the-desperate-mind-cz",
+  "identity_id": "00936",
+  "name": "The Desperate Mind",
+  "aliases": [],
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2011,
+  "genres": [
+    "punk rock",
+    "emo",
+    "melodic hardcore"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/desperatemind"
+    },
+    {
+      "type": "profile",
+      "url": "https://thedesperatemind.bandcamp.com/"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "2011–současnost",
+    "text": "Čtyřčlenná punk-rocková a melodic-hardcore kapela z Brna, založená v roce 2011 Martinem J. Polákem a přáteli ze střední školy. Sestavu tvoří Martin J. Polák, Filip Buršík, Lucas Shishowski a Winc Janeček. Vydala EP Symptoms of the Ignition a False Flag a alba Amassed Sickness, All Walls Will Fall a Scars (2024)."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 2014,
+      "title": "Symptoms of the Ignition",
+      "format": "EP",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "Amassed Sickness",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2016,
+      "title": "False Flag",
+      "format": "EP",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "All Walls Will Fall",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2024,
+      "title": "Scars",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/desperatemind",
+      "note": "Bandzone uvádí Brno, vznik 2011, sestavu a diskografii.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://thedesperatemind.bandcamp.com/",
+      "note": "Bandcamp uvádí diskografii včetně Scars 2024, All Walls Will Fall 2020 a False Flag EP.",
+      "role": "primary",
+      "supports": [
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen v návaznosti na KilianGang Kemp 2025; účast v tomto festivalu zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
