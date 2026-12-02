@@ -2161,3 +2161,16 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Produkční import neproveden.
 
 - Další rozpor v programu: finální plakát řadí Straightline 24. 6. 15:10–16:00 a Swallow's Rose 25. 6. 00:10–01:00; pozdější roční zpráva uvádí Swallow's Rose 24. 6. 15:10–16:00 a Straightline vynechává. Seed používá finální plakát podle metodiky a rozdíl zachovává.
+
+
+## Catastrofy – identita, biografia a diskografia (2. 12. 2026)
+
+- Pokračovanie siete z Mighty Sounds 2023: Catastrofy `00716` je slovenská kapela z Bratislavy, aktívna od roku 2005, žáner thrash metal. Identitu potvrdzujú vlastná história na Bandzone a Encyclopaedia Metallum.
+- Kapela vznikla v júni 2005 pod pracovným názvom Bastards a ešte v lete 2005 sa premenovala na Catastrofy. Keďže prvý koncert sa podľa kapely uskutočnil až koncom júna 2006, nie je doložená verejná koncertná etapa pod názvom Bastards; nezakladá sa samostatný profil ani alias.
+- Prvý koncert je známy iba približne (koniec júna 2006), bez presného dňa a miesta; `first_concert` preto zostáva null.
+- Doplnené mesto Bratislava, rok vzniku 2005, žáner thrash metal, oficiálne profily a história zostavy. Klasifikácia zostáva `unclassified`, pretože metodika zatiaľ nedefinuje samostatný kód prioritnej metalovej kapely; kapela však patrí do geografického a žánrového rozsahu výskumu.
+- Doplnených 18 overených vydaní z rokov 2007–2026 vrátane dem, EP, singlov, splitu, štúdiových a živých albumov.
+- Vytvorený zdrojový profil `source_catastrofy_network_2026.json` so 7 zdrojmi. Mighty Sounds 2023 zostáva v evente `00199` so stavom účasti announced, pretože zatiaľ chýba individuálny post-event dôkaz.
+- Koncertný archív Festivaly.eu uvádza 33 uskutočnených podujatí; používa sa iba ako register kandidátov, nie ako jediný dôkaz. Darkzin a ďalšie zdroje poskytujú ďalšie české a slovenské koncertné stopy.
+- Produkčný import neprebehol.
+- Ďalší krok: spracovať doložené turné „20 rokov apokalypsy“ (9 zastávok, marec–máj 2025), overiť každú zastávku a jej účinkujúcich/post-event stav; potom pokračovať turné Catastrofy & ČAD 2024 a festivalovými/klubovými koncertmi z archívu do hĺbky najviac 3 hrán.
