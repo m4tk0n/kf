@@ -159,5 +159,51 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Archívny záznam sa nepovažuje za jediný dôkaz konkrétnej účasti."
+  },
+  {
+    "type": "source",
+    "key": "source-catastrofy-youtube",
+    "url": "https://www.youtube.com/@catastrofymetal",
+    "domain": "youtube.com",
+    "title": "Catastrofy – oficiálny YouTube Artist Channel",
+    "source_type": "official_artist_channel",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-catastrofy-sk",
+        "entity_type": "band",
+        "field_name": "urls",
+        "evidence": "Oficiálny kanál kapely a jeho popis prepájajú Facebook, Instagram, Spotify, Bandcamp a Bandzone."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-catastrofy-darkzin-profile",
+    "url": "https://buyer-api.darkzin.cz/shlednute-kapely/catastrofy/",
+    "domain": "darkzin.cz",
+    "title": "Catastrofy – profil na Darkzin",
+    "source_type": "music_database",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-catastrofy-sk",
+        "entity_type": "band",
+        "field_name": "city;country;formed;genres;concert_history",
+        "evidence": "Profil uvádza Slovensko, Bratislavu, vznik 2005, thrash metal a vybrané české koncertné záznamy."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
   }
 ]
