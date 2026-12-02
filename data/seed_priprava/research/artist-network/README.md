@@ -2223,3 +2223,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Bez šance (`00031`) – `confirmed_performed`; oficiální historie kapely uvádí, že v létě 2022 odehrála festivaly včetně Brněnec Festu.
 - Celkem je potvrzeno 18 z 19 programových účastí. Jedinou otevřenou položkou je Průser (`00759`), u něhož je třeba ověřit identitu i skutečné odehrání. Neslučovat stejnojmenné kapely bez důkazu.
 - Zdroje uloženy do eventu `00202`; produkční import neproveden. Rok 2021 nezačínat.
+
+
+## Brněnecfest XXI 2022 – identifikační prověření Průser (2. 12. 2026)
+
+- Jediná stále nepotvrzená položka je Průser (`00759`), plánovaný podle harmonogramu Darkzin na 02:20–03:10.
+- Byly nalezeny nejméně dva odlišné veřejné profily stejného jména: (a) Průser punk-rock / Litvínov, Bandzone profil uvádí vznik v roce 1993 a repertoár z let 1993–1996; (b) Průser / Bohušovice nad Ohří, Bandzone profil uvádí začátek zkoušení na jaře 2014. Bez důkazu je neslučovat.
+- Darkzin archiv Vagonu eviduje 5. 2. 2022 koncert „VISION DAYS + DRIÁK + PRůSER“ v Praze. Je to stopa, že Průser vystupoval v koncertním okruhu těchto kapel, ale neprokazuje Brněnecfest a sama o sobě neidentifikuje festivalový Průser.
+- Festivaly.eu uvádí Průser v lineup Brněnecfestu 2022; Darkzin archiv uvádí časový slot. To potvrzuje pozvání / plánovaný program, nikoli skutečné odehrání. Stav proto zůstává `announced`.
+- Zdroje: Bandzone Průser Litvínov (`https://bandzone.cz/pruser?at=info`), Bandzone Průser Bohušovice (`https://bandzone.cz/proosaires`), Darkzin Vagon (`https://collaborate.darkzin.cz/kluby-cesko/vagon/`).
+- Další krok: hledat fotografie, reportáž, video, příspěvek kapely nebo pořadatele z noci 25./26. 6. 2022, který jmenuje Průser a ideálně uvádí sestavu či město. Neprovádět automatické sloučení.
+- Rok 2021 nezačínat; produkční import neproveden.
