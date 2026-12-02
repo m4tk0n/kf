@@ -1386,3 +1386,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **Punk Island vol. 6**, 20.–21. 7. 2007, Dobrohošť (event 00040, venue 00037). Ticketportal potvrzuje šestý ročník, ceny a 182 kapel z 15 zemí v dosavadní historii. Dobový program uvádí 38 kapel a časy.
 - Nové profily 00160–00184; existující profily účinkujících byly doplněny. Extip je veden jako jedna identita s historickým aliasem Ex-Tip.
 - Čítače: 184 kapel, 37 míst, 40 akcí celkem. Další na řadě: 2006, 2005, 2004 a 2003.
+
+
+## Původní Punk Island – vol. 5 (2006)
+
+- Zapsán event **Punk Island vol. 5**, 21.–22. 7. 2006, Dobrohošť (event 00041, venue 00037). Line-up obsahuje 36 kapel rozdělených na pátek a sobotu, ceny 350/500/590 SKK.
+- Nové profily 00185–00206; existující profily účinkujících rozšířeny o festivalovou vazbu. Zahraniční kapely zůstávají v minimálním rozsahu.
+- Čítače: 206 kapel, 37 míst, 41 akcí celkem. Další na řadě: 2005, 2004 a 2003.
