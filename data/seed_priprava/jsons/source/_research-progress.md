@@ -1163,3 +1163,11 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Event `00167` Narozeninoví Marvini v Motole: vytvořen profil V.T. Marvin `00561` (Praha/Břevnov, punk rock, vznik 1990) a propojen s F.O.S.GEN. Zdroje: https://bandzone.cz/vtmarvin; https://www.mightysounds.cz/kapela/v-t-marvin; https://hapsy.co/e/narozeninovi-marvini-v.
 - Event `00169` Last Fuck Off System Generator Party: doplněny vazby Duck `00534`, BackFlippingDog `00559` (hardcore, Horní Bečva) a Deafect `00560` (Praha). BackFlippingDog a Deafect jsou zatím pouze event_listing_only podle pořadatelského zdroje https://vikendo.cz/events/last-fuck-off-system-generator-party; další identifikace a historie se nesmí domýšlet.
 - Všechny nově přidané vazby zůstávají announced; programové listingy neprokazují odehrání jednotlivých setů.
+
+### Vzdor Fest XII – kompletní line-up a denní rozdělení (event 00168)
+
+- Fobiazine zveřejňuje páteční program: LAGOS, HORY, SEE YOU IN HELL, ITAI, AGNOSY, MOB 47, GARGULEC, THE PAU.
+- Sobotní program: ROZRUCH, RANA, SEDEM MINÚT STRACHU, LIFE DISAPPOINTMENT, ANTINORM, HOW LONG?, ZŁE OKO, BRATAKUS, GELDSHIT, FAUL TECHNICZNY a F.O.S.GEN.
+- Vytvořeno 17 profilů účinkujících `00562–00578`; existující Rozruch `00069` a Fosgen `00514` propojeny bez duplikace. Profily zahraničních účinkujících jsou označeny `foreign_performer`; nejasný původ u How Long? a Geldshit zůstává null/unclassified.
+- Každá vazba nese `day` pátek/sobota a `status=announced`. Zdroj: https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich.
+- Festivalový program dokládá plánovanou sestavu, nikoli odehrání každého setu; post-event potvrzení zůstává otevřené.
