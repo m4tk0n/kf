@@ -1048,5 +1048,47 @@
         "evidence": "Článek uvádí, že kluby 001, 011 a 007 byly studentskými kluby v suterénech strahovských kolejí a vznikly jako studentská iniciativa v roce 1969."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-radegast-concerts-1985",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/",
+    "domain": "ceskatelevize.cz",
+    "title": "Radegast – první koncerty po návratu bubeníka v roce 1985",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "concert_history;description",
+        "evidence": "ČT uvádí koncerty Radegastu ve Valašském Meziříčí, Havířově a Staré Lysé po návratu bubeníka na jaře 1985."
+      },
+      {
+        "entity_key": "event-radegast-koncert-valasske-mezirici-1985",
+        "entity_type": "event",
+        "field_name": "period;city;bands",
+        "evidence": "Potvrzuje koncert Radegastu ve Valašském Meziříčí v roce 1985."
+      },
+      {
+        "entity_key": "event-radegast-koncert-havirov-1985",
+        "entity_type": "event",
+        "field_name": "period;city;bands",
+        "evidence": "Potvrzuje koncert Radegastu v Havířově v roce 1985."
+      },
+      {
+        "entity_key": "event-radegast-koncert-stara-lysa-1985",
+        "entity_type": "event",
+        "field_name": "period;city;bands",
+        "evidence": "Potvrzuje koncert Radegastu ve Staré Lysé v roce 1985."
+      }
+    ]
   }
 ]
