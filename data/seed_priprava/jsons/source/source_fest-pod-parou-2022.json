@@ -758,5 +758,120 @@
     "http_status": 200,
     "content_hash": null,
     "notes": "Kapelní archiv odehraných koncertů je přímým post-event dokladem."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-riot-chaos",
+    "url": "https://podparou.cz/novinky/detail/id/2374",
+    "domain": "podparou.cz",
+    "title": "Oficiální oznámení – Biblbroxx, Riot Chaos, Zputnik, Stále Nič, Ga-Ga Zielone Żabki a Flashback",
+    "source_type": "official_band_announcement",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;participant_profiles",
+        "evidence": "Pořadatel uvádí Riot Chaos jako mladou anarchopunkovou kapelu; vznik kolem 2019 je pouze přibližný."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Pořadatel uvádí Riot Chaos jako mladou anarchopunkovou kapelu; vznik kolem 2019 je pouze přibližný."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-zkrat-bandzone",
+    "url": "https://bandzone.cz/zkrat?at=info",
+    "domain": "bandzone.cz",
+    "title": "Zkrat – profil a historie kapely",
+    "source_type": "band_profile",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;participant_profiles",
+        "evidence": "Profil uvádí vznik 2006, první koncert 2007, demo 2008 a zprávu o ukončení činnosti 2010; totožnost účinkujícího Zkratu 2022 je otevřená."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Profil uvádí vznik 2006, první koncert 2007, demo 2008 a zprávu o ukončení činnosti 2010; totožnost účinkujícího Zkratu 2022 je otevřená."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-flashback-album",
+    "url": "https://bandzone.cz/flashbackhkhc/album/92889-first-class-ticket-to-resurrection.html",
+    "domain": "bandzone.cz",
+    "title": "Flashback – First Class Ticket To Resurrection",
+    "source_type": "album_detail",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;participant_profiles",
+        "evidence": "Detail alba uvádí datum vydání 22. 2. 2019."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Detail alba uvádí datum vydání 22. 2. 2019."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-biblbroxx-profile",
+    "url": "https://bandzone.cz/biblbroxx?at=info&cd=1",
+    "domain": "bandzone.cz",
+    "title": "Biblbroxx – historie a diskografie",
+    "source_type": "band_profile",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;participant_profiles",
+        "evidence": "Kapelní profil uvádí živou kazetu Super príma muzika a alba Mějte se fajn (2006) a Ještě se točí (2010)."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Kapelní profil uvádí živou kazetu Super príma muzika a alba Mějte se fajn (2006) a Ještě se točí (2010)."
+  },
+  {
+    "type": "source",
+    "key": "source-biblbroxx-supraphon-mejte-se-fajn",
+    "url": "https://www.supraphonline.cz/album/544168-mejte-se-fajn",
+    "domain": "supraphonline.cz",
+    "title": "Biblbroxx – Mějte se fajn",
+    "source_type": "album_catalog",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;participant_profiles",
+        "evidence": "Katalog popisuje Mějte se fajn jako debutové album brněnské punkové kapely Biblbroxx."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Katalog popisuje Mějte se fajn jako debutové album brněnské punkové kapely Biblbroxx."
   }
 ]
