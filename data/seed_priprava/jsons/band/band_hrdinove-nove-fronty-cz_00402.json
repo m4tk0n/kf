@@ -35,9 +35,14 @@
   "logo_url": null,
   "description": {
     "period": "1985–1988",
-    "text": "Jihlavská punková skupina založená na sklonku roku 1985 Petrem „Biafrou“ Štěpánem (zpěv, kytara), Pavlem „Nacim“ Štěpánem (bicí) a Leošem „Kosťou“ Kosteleckým (baskytara). Její předpremiérové krátké vystoupení proběhlo v září 1985 ještě pod názvem Vylízaný palice; první koncerty pod názvem Hrdinové nové fronty následovaly podle České televize v listopadu 1985. V červnu 1986 nahrála demo Válka, jehož živá premiéra proběhla v dubnu 1986. V roce 1987 hrála mimo jiné na Rockfestu v pražském Paláci kultury; dobová fotografie/archivní galerie Punk.cz dokumentuje na stejné akci také F.P.B., Majklův strýček, Modrý Tanky, Radegast a Zónu A. V prosinci 1988 Biafra na Rockové bilanci v pražské Lucerně oznámil konec HNF; následovala derniéra v ostravském klubu Žalák. Česká televize popisuje původní sestavu jako stabilní a uvádí, že téměř veškerou hudbu a texty tvořil Petr Štěpán. Pozdější CzechMusic Database zmiňuje návrat po roce 2020, ale bez dostatečně přesného doložení současné sestavy a koncertní kontinuity není tato informace použita k určení aktuálního statusu kapely. Diskografie níže zachycuje doložené demokazety, živé záznamy a kompilace uvedené v České televizi, CzechMusic Database a u vydavatelů; úplnost katalogu zůstává otevřená."
+    "text": "Jihlavská punková skupina založená na sklonku roku 1985 Petrem „Biafrou“ Štěpánem (zpěv, kytara), Pavlem „Nacim“ Štěpánem (bicí) a Leošem „Kosťou“ Kosteleckým (baskytara). Její předpremiérové krátké vystoupení proběhlo v září 1985 ještě pod názvem Vylízaný palice; první veřejné vystoupení pod názvem Hrdinové nové fronty proběhlo 2. 11. 1985 na přehlídce punkových skupin ve Zborné u Jihlavy; Česká televize obecně uvádí první koncerty v listopadu 1985. V červnu 1986 nahrála demo Válka, jehož živá premiéra proběhla v dubnu 1986. V roce 1987 hrála mimo jiné na Rockfestu v pražském Paláci kultury; dobová fotografie/archivní galerie Punk.cz dokumentuje na stejné akci také F.P.B., Majklův strýček, Modrý Tanky, Radegast a Zónu A. V prosinci 1988 Biafra na Rockové bilanci v pražské Lucerně oznámil konec HNF; následovala derniéra v ostravském klubu Žalák. Česká televize popisuje původní sestavu jako stabilní a uvádí, že téměř veškerou hudbu a texty tvořil Petr Štěpán. Pozdější CzechMusic Database zmiňuje návrat po roce 2020, ale bez dostatečně přesného doložení současné sestavy a koncertní kontinuity není tato informace použita k určení aktuálního statusu kapely. Diskografie níže zachycuje doložené demokazety, živé záznamy a kompilace uvedené v České televizi, CzechMusic Database a u vydavatelů; úplnost katalogu zůstává otevřená. Přesný program Rockfestu 88 potvrzuje vystoupení 1. 4. 1988 v Malém sále Paláce kultury na scéně Tvrdé jádro. HNF se dále účastnili Rockové bilance 88 dne 4. 12. 1988 ve Velkém sále Lucerny; poslední koncert odehráli 11. 12. 1988 v ostravském Žaláku s Masomlejnem a Buřinkami II. Dochovaný záznam Live Brno-Musilka je datován rokem 1988, přesný den není znám."
   },
-  "first_concert": null,
+  "first_concert": {
+    "date": "1985-11-02",
+    "city": "Zborná (Jihlava)",
+    "country": "CZ",
+    "event_id": "00061"
+  },
   "discography": [
     {
       "year": 1985,
@@ -239,6 +244,26 @@
     {
       "url": "https://www.hudebniknihovna.cz/to-svet-se-posral-hrdinove-nove-fronty-jsou-stale-aktualni-.html",
       "note": "Hudební knihovna: komplet To svět se posral, raritní nahrávky, poslední koncert a původní sestava."
+    },
+    {
+      "url": "https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv",
+      "note": "Rozhovor s Petrem Štěpánem potvrzuje první vystoupení HNF 2. 11. 1985 na přehlídce ve Zborné."
+    },
+    {
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176",
+      "note": "Archivní plakát potvrzuje program Tvrdé jádro na Rockfestu 88 dne 1. 4. 1988 v Malém sále Paláce kultury."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Oficiální koncertní archiv Zóny A potvrzuje účast HNF na Rockfestu 88 a Rockové bilanci 88 dne 4. 12. 1988 v Lucerně."
+    },
+    {
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+      "note": "Magazín Patriot potvrzuje poslední koncert HNF 11. 12. 1988 v Žaláku s Masomlejnem a Buřinkami II."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "note": "Česká televize uvádí koncertní nahrávku Live Brno-Musilka (1988), přesný den koncertu neuvádí."
     }
   ]
 }
