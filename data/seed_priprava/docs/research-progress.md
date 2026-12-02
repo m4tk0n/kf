@@ -464,3 +464,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Založeno místo Městský společenský dům v Kolíně 00210; adresa Zámecká 109, 280 02 Kolín a GPS 50.0287654, 15.2007854.
 - Založen event 00337 a source soubor source-prasakuv-gauc-noty-na-pomoc-2017.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2017, index míst a čítače.
 - Počet kapel 981, míst 210, akcí 337, turné 5. Produkční import neproveden.
+
+
+### 2. 12. 2026 – Oznámený Mikulášský punkový večírek 2017
+
+- Nový event 00338: Mikulášský punkový večírek, 2. 12. 2017, Bar Pod hodinami, Kolín.
+- Dobová zpráva Svoboda.info z 8. 11. 2017 oznamuje plánované vystoupení Blikajícího miminka a Prasákova Gauče; jako hosty uvádí Paragraf 2017 a Družbu. Event je založen jako announced, účasti obou propojených kapel mají status listed.
+- Zpětné potvrzení konání akce ani jednotlivých vystoupení nebylo nalezeno. Akce se proto nesmí započítat jako odehraný koncert.
+- Použito existující místo Bar Pod hodinami 00204. Aktualizovány profily Prasákův Gauč 00981 a Blikající miminko 00980, index eventů 2017 a source soubor source-prasakuv-gauc-mikulassky-punkovy-vecirek-2017.json.
+- Počet kapel 981, míst 210, akcí 338, turné 5. Produkční import neproveden.
