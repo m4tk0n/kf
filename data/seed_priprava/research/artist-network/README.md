@@ -1842,3 +1842,23 @@ Nové místo: Rock Hill (historický klub) `00101`. Přesná dnešní adresa a G
 C5 se nepodařilo jednoznačně identifikovat a „Pogo“ zůstává názvem akce v Žaláku, nikoli novým místem. Bez data nevzniká další event. Source profil: `source_burinky-ii_rockhill-c5-pogo.json` (4 zdroje). Aktualizován profil Buřinek II, index míst a čítač. Produkční import neproveden.
 
 Další krok: dohledat identitu C5 a případné plakáty či vzpomínky na akci Pogo v Žaláku; ověřit, zda existují datované koncerty Buřinek II v původním Rockhillu v období 1991–1992.
+
+
+### P.V.A. → Nízká úroveň – dokončení koncertního archivu 2020 (2. 12. 2026)
+
+Doplněno pět dosud neevidovaných odehraných koncertů z archivu Nízké úrovně a křížově ověřených archivů dalších účinkujících nebo míst:
+- Event `00147` – 7. 3. 2020, Club Mrtvej kostelník, Plzeň, 20:00, vstupné 150 Kč; Easy Riders a Nízká úroveň.
+- Event `00148` – 3. 7. 2020, Depo 2015, Plzeň, 19:00; Nízká úroveň a Pesopír.
+- Event `00149` – 24. 7. 2020, parket pod hradem, Vlčtejn, 18:00; Inekafe, Nízká úroveň a SP-25.
+- Event `00150` – 25. 7. 2020, letní kino, Hrádek u Rokycan, 17:00, vstup zdarma; Důležitá in Formace, Nízká úroveň, P.U.M. a Soukromey pozemek.
+- Event `00151` – 14. 8. 2020, Hospůdka U Jána, Plzeň, 18:00; Easy Riders a Nízká úroveň.
+
+Kolize 14. 8. 2020 je vyřešena jako dvě samostatné akce: event `00127` zůstává koncertem P.V.A. a Důležité in Formace v Depu 2015 od 19:00; nový event `00151` je koncert Easy Riders a Nízké úrovně v Hospůdce U Jána od 18:00. Obě akce mají odlišné místo i line-up a Hospůdka U Jána má samostatný archiv, který druhý koncert potvrzuje. Event `00127` nebyl měněn.
+
+Nové profily kapel: Easy Riders `00514`, Pesopír `00515`, Inekafe `00516`, SP-25 `00517` a Soukromey pozemek `00518`. U SP-25 je zachována doložená návaznost na název Septic People; Inekafe je slovenská prioritní punková kapela, Soukromey pozemek česká prioritní punková kapela. Jejich samostatné koncertní historie se v této třetí hraně dále nerozvíjejí.
+
+Nová místa: Parket pod hradem, Vlčtejn `00102`; Letní kino, Hrádek u Rokycan `00103`; Hospůdka U Jána, Plzeň `00104`. U všech zůstává přesná adresa/GPS null, protože nebyla ověřena.
+
+Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 516 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00518, venue 00104, event 00151, tour 00002. Produkční import neproveden.
+
+Další krok: pokračovat koncertní historií Nízké úrovně v letech 2021–2024, deduplikovat ji proti existujícím eventům 00126–00151 a následně prověřit festivalové archivy P.V.A. 2010–2024. Nové prioritní kořeny Inekafe a Soukromey pozemek zařadit do fronty po dokončení této větve.
