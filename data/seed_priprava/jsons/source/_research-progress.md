@@ -951,3 +951,21 @@ Nové kapely: Strakator `00525`, Píchlá duše `00526`, Nirvana tribute - In Th
 Volant je propojen na stávající profil `00252`; v databázi zůstává starší duplicitní profil `00058`, ale nový záznam ani sloučení nebylo provedeno. Všechny nové koncerty a místa jsou propojeny přes zdrojový profil `source_pva_branch_nizka-uroven_2021.json`. Aktualizovány indexy, čítače a profily. Indexované počty: 527 kapel, 110 míst, 150 akcí a 2 turné; čítače posledních ID: band `00533`, venue `00110`, event `00162`, tour `00002`. Produkční import neproveden.
 
 Další krok: pokračovat koncerty Nízké úrovně v letech 2022–2024 a festivalovými sestavami 2021–2024. Při dalším průchodu ověřit, zda existující duplicita profilu Volant `00058` / `00252` vyžaduje sloučení, a samostatné prioritní kapely z třetí hrany zařadit do fronty po dokončení větve P.V.A.
+
+
+## F.O.S.GEN. / Fosgen – doplňující historická identita (2. 12. 2026)
+
+Při pokračování výzkumu pražské kapely Fosgen `00514` byl nalezen samostatný historický polský soubor **SOS Fosgen / Der Sos Fosgen z Otwocku**. Oficiální Powiatowy Młodzieżowy Dom Kultury v Otwocku uvádí, že skupina je s městem spojena od svého vzniku v roce 1984; v prosinci 2026 se vrací na scénu PMDK po jedenáctileté přestávce. Polský historický index uvádí varianty „SOS Fosgen aka Der Sos Fosgen (Otwock)“ a archiv raritních punkových nahrávek eviduje „DER SOS FOSGEN – demo 86 Jarocin tape“.
+
+Zásadní dobový doklad: `Mašurkovské podzemné 1–87` v reportáži z Jarocinu uvádí vystoupení DER SOS FOSGEN a výslovně dodává „ani nevím jak se líbila pražskému jmenovci“. Tato formulace potvrzuje, že autoři v roce 1987 rozlišovali kapelu DER SOS FOSGEN od dalšího pražského jmenovce. Identita tohoto pražského souboru není v článku určena.
+
+Závěr pro deduplikaci: (1) SOS Fosgen / Der Sos Fosgen, Otwock, založený 1984, je samostatná historická polská kapela; (2) dobový pražský jmenovec z 80. let je zatím neidentifikovaná samostatná stopa; (3) současný pražský Fosgen / F.O.S.GEN. `00514` vznikl podle uživatelského podkladu na přelomu 2022/2023. Tyto identity se neslučují. Polská kapela nebyla založena jako samostatný CZ/SK seed profil, protože je mimo geografický rozsah hlavního katalogu; její důkazní odkazy jsou připojeny k poznámkám a source profilu `source_fosgen_profile.json`.
+
+Zdroje:
+- https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=6 – dobová zmínka o Der Sos Fosgen a pražském jmenovci.
+- https://pmdk-otwock.pl/ – oficiální informace o SOS Fosgen, Otwock, vznik 1984.
+- https://www.przegladotwocki.pl/wydarzenie/1653,koncert-zespolu-sos-fosgen-w-pmdk-w-otwocku – potvrzení vazby na Otwock od roku 1984.
+- https://punkoirarerecording.net/ – archivní stopa demo 86 Jarocin tape.
+- https://independentzambrow.blogspot.com/2026/07/index-zespoow-o-o-p-q-r-s-s.html – polský index názvových variant a města Otwock.
+
+Další krok: pokusit se identifikovat pražského jmenovce z 80. let v českých dobových fanzinech a koncertních soupisech; samostatně dohledat první koncerty současného F.O.S.GEN. z roku 2023 a skeny/obsah čísel 2 a 10 fanzinu The Punkavec. Hloubka větve F.O.S.GEN. zůstává nejvýše 2 hrany. Produkční import neproveden.
