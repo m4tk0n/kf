@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "id": "00234",
+  "key": "venue-mostarna-ujezd-u-chanovic-cz",
+  "name": "Moštárna Újezd u Chanovic",
+  "city": "Chanovice",
+  "country": "CZ",
+  "address": "Újezd u Chanovic 47, Chanovice, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/cidre-punk-fest-2022/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Moštárna v Újezdu u Chanovic, kde se konal Cidre punk fest 2022."
+  },
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/cidre-punk-fest-2022/",
+      "note": "Archivní detail uvádí Moštárnu Újezd u Chanovic, Újezd u Chanovic 47.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
