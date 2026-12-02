@@ -2473,3 +2473,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Skutečné odehrání potvrzuje následný report Sanctuary a živé vydání Amulet Live (Hudební knihovna). XIII. století je v `bands[]` uvedeno jednou; dva samostatné sety jsou popsány v detailu eventu.
 - Založeno venue `00170` DKO Jihlava a event-only profil `00811` Výsměch?; bez doložení identity se Výsměch? dále nerozšiřuje.
 - Další krok: dokončit archiv XIII. století za rok 2023, pak 2024 a 2025. Roky 2019–2022 se vynechávají. Produkční import zakázán.
+
+
+## XIII. století – další koncerty roku 2023 (2. 12. 2026)
+
+- Event `00259`: **XIII. století + The Nosferatu**, 4. 3. 2023, Palác Akropolis, Praha. GoOut a výroční zpráva Paláce Akropolis potvrzují program a termín; bez post-event dokladu zůstávají obě účasti `announced`.
+- Event `00260`: **XIII. století – Brno 2023**, 8. 4. 2023, Metro Music Bar. Kalendář Music Friendly City uvádí koncert ve 20:30 a Darkzin jej vede v archivu; bez post-event dokladu zůstává účast `announced`.
+- Event `00261`: **Ultima Thule Bohemiae 2023**, 27. 5. 2023, nádvoří hradu Kašperk. Oficiální web Panychidy uvádí celý line-up; výroční zpráva hradu potvrzuje 300 návštěvníků a vyprodání, Fobiazine popisuje sety všech čtyř kapel. Účasti XIII. století, Panychidy, Atlantean Kodex a Bohemyst jsou `confirmed_performed`.
+- Založeny profily `00812` Panychida, `00813` Atlantean Kodex, `00814` Bohemyst a `00815` The Nosferatu; zahraniční The Nosferatu a Atlantean Kodex zůstávají pouze účinkujícími českých akcí. Založeno venue `00171` Hrad Kašperk – nádvoří a source profil `source-ultima-thule-bohemiae-2023-kasperk`.
+- Při zápisu se rozlišuje oznámený program od doloženého odehrání; archivní listing sám o sobě nestačí ke stavu `confirmed_performed`. Další kandidáti roku 2023 zůstávají ve frontě k ověření.
+- Hloubka nejvýše 3 hrany, roky 2019–2022 vynechat, produkční import neproveden.
