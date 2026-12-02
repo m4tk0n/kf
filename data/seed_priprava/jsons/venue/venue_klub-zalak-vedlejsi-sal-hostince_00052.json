@@ -19,7 +19,31 @@
   "sources": [
     {
       "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
-      "note": "Magazín Patriot: historie rockového sálu v Žaláku, jeho vznik v roce 1986, adresa Přemyslovců 503 a konec koncertní činnosti v květnu 1991; uvádí HNF, Masomlejn a Buřinky II dne 11. 12. 1988."
+      "note": "Magazín Patriot: historie rockového sálu v Žaláku, jeho vznik v roce 1986, adresa Přemyslovců 503 a konec koncertní činnosti v květnu 1991; uvádí HNF, Masomlejn a Buřinky II dne 11. 12. 1988.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
     }
-  ]
+  ],
+  "key": "venue-zalak-ostrava-cz",
+  "country_code": "CZ",
+  "website_url": null,
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "operator": null,
+  "venue_type": null,
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "medium",
+  "checked_at": "2026-12-02",
+  "notes": []
 }
