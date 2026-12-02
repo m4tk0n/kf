@@ -1,0 +1,43 @@
+{
+  "type": "source",
+  "key": "source-baby-secondhand-divadlo-pod-lampou-2016-04-16",
+  "url": "https://ww.plzenskahudba.cz/kapely.php?detail=6181",
+  "domain": "plzenskahudba.cz",
+  "title": "Baby Secondhand – odehrané koncerty (Plzeňská hudba)",
+  "source_type": "regional_played_concert_archive",
+  "reliability": "secondary",
+  "links": [
+    {
+      "entity_key": "event-baby-secondhand-svz-the-jokers-plzen-2016-04-16",
+      "entity_type": "event",
+      "field_name": "identity",
+      "evidence": "Archiv odehraných koncertů uvádí koncert 16. 4. 2016 v Divadle pod lampou."
+    },
+    {
+      "entity_key": "band-baby-secondhand-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Baby Secondhand je uvedena mezi třemi účinkujícími."
+    },
+    {
+      "entity_key": "band-svz-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "S.V.Z. je uvedena mezi třemi účinkujícími."
+    },
+    {
+      "entity_key": "band-the-jokers-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "The Jokers jsou uvedeni mezi třemi účinkujícími."
+    },
+    {
+      "entity_key": "venue-divadlo-pod-lampou",
+      "entity_type": "venue",
+      "field_name": "identity",
+      "evidence": "Archiv místa uvádí Divadlo pod lampou, Plzeň."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Druhý nezávislý záznam téhož koncertu je v archivu místa Divadlo pod lampou."
+}
