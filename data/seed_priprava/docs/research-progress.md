@@ -307,3 +307,8 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - `00314` – 3. 2. 2018, Barrák Ostrava: již existující event; oficiální archiv Barráku a historie/video Erar Ešus potvrzují uskutečnění a line-up Erar Ešus, Baby Secondhand, Cocaine Party.
 - `00324` – 7. 5. 2018, Music Club Modrá Vopice, Praha: klubový květnový program přetištěný Pražským magazínem uvádí Kabaret Punk Rock Tour – Baby Secondhand + UpsideDown.cz ve 20:00. Zpětné potvrzení odehrání zatím chybí.
 - Nové eventy `00323` a `00324` jsou `announced`; účast kapel `listed`. Žádný z nich není označen jako odehraný. Aktualizovány index 2018, čítač, profil Baby Secondhand, `_status.json` a tento deník. Počet akcí v seed indexu nyní 324; počet kapel a míst se nemění. Produkční import neproveden.
+
+
+### Doplňující rešerše roku 2018
+
+Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vopice) proběhla další kontrola katalogu Plzeňská hudba, Bandzone, Festivaly.eu a veřejně indexovaných programů klubů. Nebyl nalezen další konkrétní koncert Baby Secondhand v roce 2018. Tento výsledek není důkazem, že kapela jinde nehrála; pouze se nepodařilo dohledat další veřejný záznam. Zatím evidujeme tři termíny v roce 2018: dva oznámené (2. 2. a 7. 5.) a jeden potvrzený jako odehraný (3. 2. Barrák). Další krok: kontrola archivů a post-event důkazů pro roky 2015–2017. Roky 2019–2022 zůstávají vynechány dle pokynu.
