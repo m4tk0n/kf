@@ -29,7 +29,7 @@
   "logo_url": null,
   "description": {
     "period": "1994-; sporadické reunion koncerty",
-    "text": "Plzeňská punkrocková kapela, první zkouška v lednu 1994. Zkratka P.V.A. byla původně vykládána jako Pod Vlivem Alkoholu; první kazeta z roku 1995 vyšla pod názvem Prasata Vyšší Autority. Po rozpadu původní sestavy v roce 2003 se vrátila ke vzpomínkovým koncertům od roku 2009 a v závěru roku 2014 vznikla nová sestava. Historické obsazení 1995–2002: Majkl (kytara/zpěv), Sméťa/Davidek (basa), Blaggies (bicí). Vydání: Prasata Vyšší Autority (1995 MC), Poruchy vitální aktivity (1998 MC; CD reedice 2012) a Tvař se významně (nahráno 2003, vydáno MC/CD)."
+    "text": "Plzeňská punkrocková kapela, první zkouška v lednu 1994. Zkratka P.V.A. byla původně vykládána jako Pod Vlivem Alkoholu; první kazeta z roku 1995 vyšla pod názvem Prasata Vyšší Autority. Po rozpadu původní sestavy v roce 2003 se vrátila ke vzpomínkovým koncertům od roku 2009 a v závěru roku 2014 vznikla nová sestava. Historické obsazení 1995–2002: Majkl (kytara/zpěv), Sméťa/Davidek (basa), Blaggies (bicí). Vydání: Prasata Vyšší Autority (1995 MC), Poruchy vitální aktivity (1998 MC; CD reedice 2012) a Tvař se významně (nahráno 2003, vydáno MC/CD). Aktuální profil Bandzone uvádí sestavu Majkl, Kochy a bubeník Přemek. Pozdější doložená vydání zahrnují Masopust s P.V.A. (2016), 25 let Prasat Vyšší Autority (2020) a Pět Vohranejch Akordů (2021). V koncertním archivu Plzeňské hudby jsou doloženy koncerty a festivaly v letech 2010–2026; v této jednotce byly zpracovány PUNKOVÝ ŽNĚ vol.3 (9. 5. 2026) a Něcobraní 2026 (20. 6. 2026)."
   },
   "first_concert": null,
   "discography": [
@@ -56,6 +56,24 @@
       "title": "Tvař se významně",
       "format": "MC/CD",
       "reissue": false
+    },
+    {
+      "year": 2016,
+      "title": "Masopust s P.V.A.",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2020,
+      "title": "25 let Prasat Vyšší Autority",
+      "format": "live album / re-recording",
+      "reissue": false
+    },
+    {
+      "year": 2021,
+      "title": "Pět Vohranejch Akordů",
+      "format": "album",
+      "reissue": false
     }
   ],
   "sources": [
@@ -70,6 +88,40 @@
     {
       "url": "https://goout.net/cs/pva/pznkk/",
       "note": "Žánrové a historické shrnutí."
+    },
+    {
+      "url": "https://bandzone.cz/pva",
+      "note": "Aktuálně uváděná sestava Majkl, Kochy a Přemek; alba Masopust s P.V.A. (2016), 25 let Prasat Vyšší Autority (2020) a Pět Vohranejch Akordů (2021).",
+      "role": "secondary",
+      "supports": [
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://www.plzenskahudba.cz/kapely.php?detail=962",
+      "note": "Archiv odehraných koncertů P.V.A. 2010–2026 a seznam festivalů; konkrétní zpracované akce jsou doloženy také vlastními programovými zdroji.",
+      "role": "secondary",
+      "supports": [
+        "description",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/560081-zerovice-letni-parket-punkovy-zne-vol-3",
+      "note": "P.V.A. vystoupila na PUNKOVÝCH ŽNÍCH vol.3 dne 9. 5. 2026 v Žerovicích.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://akce.plzen.eu/akce/necobrani-2026-1776694174/",
+      "note": "P.V.A. vystoupila na Něcobraní 2026 dne 20. 6. 2026 v Hostinci Pod Kopcem v Plzni-Božkově.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
     }
   ]
 }
