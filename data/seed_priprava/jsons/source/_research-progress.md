@@ -1009,3 +1009,20 @@ Další krok: pokusit se identifikovat pražského jmenovce z 80. let v českýc
 - Prioritně dohledat fotoreporty, videa, příspěvky pořadatelů a kapely po 7. 11. 2025, 15. 11. 2025, 21. 2. 2026, 23. 5. 2026, 5. 6. 2026, 14.–15. 8. 2026 a 6. 11. 2026.
 - Dále vyhledat první koncert 2023, The Punkavec č. 2 (Mládí vřed) a č. 10 (rozhovor s Pudinkem), a další koncertní stopy z let 2023–2024. V roce 2024 nebyl v Punkgen archivu nalezen záznam, ale hledání není uzavřeno.
 - Hloubka větve zůstává 2 hrany; neprohlubovat koncertní historii ostatních kapel z line-upů. Produkční import neproveden.
+
+
+### Korekce evidence modelu a zápis pozvaných akcí (2. 12. 2026)
+
+Na základě uživatelského upřesnění se koncertní pozvánky a veřejně oznámené programové účasti ukládají jako eventy i tehdy, když zatím není ověřeno, zda kapela skutečně nastoupila. Nevyžaduje se post-event potvrzení pro samotné založení eventu. Vazba kapely je označena `announced`, nikoli `confirmed_performed`. Pokud se později ověří, že kapela nenastoupila, doplní se tato informace výslovně do `description.text` příslušného eventu a opraví se stav vazby. Předchozí poznámka v této větvi, že eventy zatím nebyly vytvořeny, je tímto nahrazena.
+
+**Založené eventy:**
+
+- `00163` – 7. 11. 2025, Davová psychóza + F.O.S.GEN., Žlutý pes, Pardubice.
+- `00164` – 15. 11. 2025, Fuck Off System Generator Tour, Hospoda Brouk, Praha.
+- `00165` – 21. 2. 2026, Punk Rock Night, Bajkazyl, Hradec Králové.
+- `00166` – 23. 5. 2026, JelenFest Open Air 2026, areál hostince U Jelena, Mimoň.
+- `00167` – 5. 6. 2026, Narozeninoví Marvini v Motole, areál u restaurace Železná Panna, Praha.
+- `00168` – 14.–15. 8. 2026, Vzdor Fest XII., Výletiště u Zrzávky, Hostašovice; F.O.S.GEN. je v sobotním programu.
+- `00169` – 6. 11. 2026, Last Fuck Off System Generator Party, prostor F O S GEN, Ostrava.
+
+Ke každé akci byl vytvořen samostatný venue záznam `00111`–`00117`. Aktualizovány roční event indexy 2025/2026, venue index, čítače a `_status.json`. U všech sedmi eventů je `event_status: announced` a vazba kapely `status: announced`; neznamená to potvrzené odehrání. U 5. 6. 2026 pozvánka pořadatele výslovně uvádí, že F.O.S.GEN. bude hrát společně s V.T. Marvin. U ostatních jde o zveřejněné programy/listingy. Produkční import neproveden.
