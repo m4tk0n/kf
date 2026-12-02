@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 131 | `00131` |
-| Místa | 36 | `00036` |
+| Kapely | 159 | `00159` |
+| Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=131`, `venue=36`, `event=38`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=159`, `venue=37`, `event=39`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -384,4 +384,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zapsán event **00038 Cestujúci Punk Island F(w)est – Bratislava**, 19. 12. 2025, MMC (existující venue 00005). TicketLIVE potvrzuje program: Zputnik 18:00, Hrubý Domáci Produkt 18:50, zakázanÝovoce 19:45, Auróra 20:45, Konflikt 22:00, Načo Názov 23:25, Fishing Strip 00:25.
 - Nové profily: Zputnik **00128**, zakázanÝovoce **00129**, Načo Názov **00130**, Fishing Strip **00131**. Profily jsou doplněny o biografie, dostupnou diskografii a koncertní vazbu na event 00038. Stávající profily HDP 00120, Auróra 00122 a Konflikt 00059 mají také doplněnou vazbu.
 - Vytvořen ročníkový index `jsons/_index_event_2025.json` a zdrojový profil `source_punk_island_2025.json`.
-- Aktuální čítače: **131 kapel, 36 míst, 38 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
+- Aktuální čítače: **159 kapel, 37 míst, 39 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
+
+
+## Původní Punk Island – ročník 2008 (2. 12. 2026)
+
+- Zapsán historický event **Punk Island 2008**, 18.–19. 7. 2008, Dobrohošť, event **00039**, venue **00037**. Archiv Punkgen uvádí vstupné 500 / 590 SKK a line-up **38 kapel**; všechny položky jsou propojeny s profily.
+- Nově vytvořeno 28 profilů **00132–00159**: Polemic, HT, HétköznaPICSAlódások, DPH, Odpad, Sitňan, Ska-Pécs, Tri Groše, Devil Street 13, Gauneři, Barackca, Clockwork Rebels, Psycho Killers, Fegyelmező Részleg, Werglův Pjos, BSC, Grobiani, Zotrwačnosť, Cenzúra, Vyčůrat a spát, Last Voice, Street Spirit, Prípad pre Samantu, Antivirus, Škandál, Editor, 17 a Anti-Nowhere League. Existující profily účinkujících byly doplněny o historickou koncertní vazbu.
+- Zahraniční kapely jsou vedeny jen v minimálním rozsahu podle pravidla pro zahraniční účastníky. U méně dohledatelných názvů BSC a Clockwork Rebels zůstávají město a další biografické údaje neověřené; nedošlo k automatickému slučování jmen.
+- Zdrojový soubor `source_punk_island_2008.json`; ročníkový index `jsons/_index_event_2008.json`. Čítače: **159 kapel, 37 míst, 39 akcí celkem**.
+- Další ročník k rekonstrukci: Punk Island vol. 6 (20.–21. 7. 2007), poté vol. 5 (2006), vol. 4 (2005), vol. 3 (2004) a starší ročníky 2003. Zároveň je nutné dohledat program 2008 u názvů BSC a Clockwork Rebels.
