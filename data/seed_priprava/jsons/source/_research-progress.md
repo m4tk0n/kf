@@ -457,3 +457,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Obnovená série: **Cestujúci Punk Island F(w)est – Bratislava 19. 12. 2025** (event 00038); **Cestujúci Punk Island vol. 2 – Košice 24. 1. 2026** (event 00035); **Cestujúci Punk Island vol. 2 – Banská Bystrica 14. 3. 2026** (event 00037); **Cestujúci Punk Island vol. 2 – Bratislava 18. 12. 2026** (event 00036). U bratislavské akce 2026 bylo pořadí a časy opraveny podle TicketLIVE.
 - Zdroje po ročnících: `source_punk_island_2002.json` až `source_punk_island_2008.json`, dále `source_punk_island_2025.json` a `source_punk_island_2026.json`.
 - Aktuální čítače po doplnění Le Lindows: **253 kapel, 37 míst, 45 akcí celkem, 2 turné**. Produkční import nebyl proveden.
+
+
+### Otevřené historické nesrovnalosti – Punk Island
+
+- **2003:** Zóna A, Totální nasazení a Setlist.fm potvrzují 18.–19. 7.; Punkgen fotogalerie má popisek 25. 7. 2003. Hlavní event zůstává 18.–19. 7., neshoda je zaznamenána v eventu 00044 a zdroji.
+- **2006:** koncertní archiv Punkgen a dobové oznámení potvrzují 21.–22. 7.; Punkgen fotogalerie uvádí 14.–15. 7. Event 00041 používá 21.–22. 7. podle koncertního programu a oznámení, alternativní datum je zachováno jako rozpor.
+- **2007:** Ticketportal uvádí hlavní program 20.–21. 7., ale otevření festivalových bran již 19. 7. ve 12:00. Event 00040 má období 19.–21. 7. a hlavní koncertní datum 20.–21. 7.
+- **2008:** Punkgen fotogalerie uvádí 17.–18. 7.; Punkgen koncertní archiv, Punk Portal a archiv The Fialky potvrzují program 18.–19. 7. Event 00039 zachycuje širší rozpětí 17.–19. 7. a uvádí hlavní program 18.–19. 7. Čas The Fialky je rovněž rozporný: jejich archiv uvádí 12:00, festivalový program 12:55–13:30.
+- Neúplné line-upy: 2002 pouze 3 potvrzená jména, 2003 14, 2004 29 z avizovaných 40. Další výzkum má přednostně hledat dobové plakáty, programy a archivní stránky k těmto třem ročníkům.
