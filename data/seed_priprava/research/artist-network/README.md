@@ -1485,3 +1485,11 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Hloubka: Zhoda Náhod → Punk Island 2006 → ostatní kapely = 2 hrany; Zhoda Náhod → personální historie → D.P.H. / Cenzúra = nejvýše 2 doložené hrany. Intoxicate zůstává pouze neověřenou identifikační stopou.
 - Čítače beze změny: 258 kapel, 37 míst, 45 akcí, 2 turné. Žádná nová kapela ani akce nebyla založena. Produkční import neproveden.
 - Další krok: vrátit se k neúplnému line-upu Punk Island vol. 2 (2003), nyní 20/38 doložených jmen; hledat další dobové programy a koncertní archivy, přičemž každou nalezenou kapelu deduplikovat proti _index_band.json.
+
+
+## Punk Island 2003 – kontrola maďarského archivu a oprava souhrnu (2. 12. 2026)
+
+- Skutečný event 00044 obsahuje **20 propojených účinkujících**. Starší archivní odstavec uvádějící 19/38 je historický stav před doplněním Cenzúry; aktuální počet je 20/38.
+- Punk Portál eviduje v seznamu článků report „2003. VII. 18-19. – Doborgaz – Punk Island“, avšak indexová stránka neotevírá obsah reportu. Žádné nové kapely z tohoto odkazu nebylo možné bezpečně potvrdit, proto se nezapisuje nová vazba.
+- Popis eventu 00044 byl synchronizován s 20 existujícími účinkujícími a uvádí 18 zatím neidentifikovaných jmen z historického odhadu 38. Čítače beze změny: 258 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
+- Další krok: najít obsah původního reportu nebo archivní festivalový program; poté pokračovat neúplnými ročníky 2002 a 2004.
