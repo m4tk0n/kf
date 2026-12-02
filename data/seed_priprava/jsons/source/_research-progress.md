@@ -1,119 +1,79 @@
 # K&F – aktuální stav rekurzivního výzkumu
 
-> **Jediný autoritativní checkpoint.** Při každém pokračování výzkumu nejprve načti tento soubor. Ostatní výzkumné dokumenty jsou podpůrný archiv, nikoli aktuální stav.
+> **Jediný autoritativní checkpoint.** Při každém pokračování načti tento soubor jako první stavový dokument. `research/artist-network/README.md` je pouze podpůrný archiv.
 
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** PUNKROCK ON THE ROAD – TOUR 2026 – první rozšíření hran do dalších akcí
-- **Klíč turné:** `tour-punkrock-on-the-road-2026`
-- **ID turné:** `00001`
-- **Stav:** původní turné zůstává ověřeno; doplněna navazující síť pěti zastávek DERATIZAČNÍ ZOO TOUR 2026 a samostatná akce MACHI 50
-- **Rozsah:** 11 samostatných zastávek od 14. 2. do 17. 4. 2026
-- **Hlavní kapely:** The Fialky, Totální nasazení, Nežfaleš
-- **Další doložení účinkující:** Deratizéři, Dilemma In Cinema, Beautiful Bastards; Peshata pouze na plzeňské zastávce
-- **Produkční import:** zakázán; produkční data nebyla měněna
-
-## Zapsaná data
-
-### Turné a zastávky
-
-- Soubor turné: `data/seed_priprava/jsons/_tour.json`
-- Turné má ID `00001` a obsahuje chronologicky seřazené event ID `00002` až `00012`.
-- Každý z 11 event profilů má jako první pole `tour_id: "00001"`; původní Brněnecfest `00001` má `tour_id: null`.
-- Audit všech 11 nových event profilů potvrdil shodu ID, `tour_id`, `venue_id` a všech ID účinkujících.
-- Typové indexy kapel, míst a akcí byly zkontrolovány: 8 / 12 / 12 jedinečných ID, bez duplicit.
-- Každá zastávka je samostatný event; místo, sestava, pořadí a časy jsou pouze v event profilu.
-
-| ID eventu | Datum | Město | Venue ID |
-|---|---|---|---|
-| 00002 | 2026-02-14 | Plzeň | 00002 |
-| 00003 | 2026-02-27 | Volyně | 00003 |
-| 00004 | 2026-03-13 | Teplice | 00004 |
-| 00005 | 2026-03-14 | Bratislava | 00005 |
-| 00006 | 2026-03-20 | České Budějovice | 00006 |
-| 00007 | 2026-03-21 | Praha | 00007 |
-| 00008 | 2026-03-27 | Zlín | 00008 |
-| 00009 | 2026-03-28 | Brno | 00009 |
-| 00010 | 2026-04-10 | Pardubice | 00010 |
-| 00011 | 2026-04-11 | Liberec | 00011 |
-| 00012 | 2026-04-17 | Karlovy Vary | 00012 |
-
-### Nové profily kapel
-
-- `band_00002` The Fialky
-- `band_00003` Totální nasazení
-- `band_00004` Nežfaleš
-- `band_00005` Deratizéři
-- `band_00006` Dilemma In Cinema
-- `band_00007` Beautiful Bastards
-- `band_00008` Peshata
-
-Všechny profily kapel `00002–00008` byly následně doplněny do úplné struktury: stabilní `key`, `identity_id`, aliasy, město a země, rok vzniku, žánry a klasifikace, oficiální a další ověřené URL, logo (null, pokud nebylo ověřeno), historie, první koncert, informace o současných a bývalých členech pouze v `description.text`, úplná ověřená diskografie, kontakty a zdroje. Neznámé údaje zůstávají null nebo prázdné.
-
-### Nová místa
-
-- `venue_00002` Hala Depo 2015, Plzeň
-- `venue_00003` Sál Na Nové, Volyně
-- `venue_00004` Dům kultury Teplice
-- `venue_00005` Majestic Music Club, Bratislava
-- `venue_00006` KD Vltava, České Budějovice
-- `venue_00007` MeetFactory, Praha
-- `venue_00008` Masters of Rock Café, Zlín
-- `venue_00009` První Patro, Brno
-- `venue_00010` ABC klub, Pardubice
-- `venue_00011` Dům kultury Liberec
-- `venue_00012` Lidový Dům Stará Role, Karlovy Vary
-
-### Zdroje
-
-Nové samostatné source profily:
-- `jsons/source/source_ba.json` – 11 detailních stránek zastávek na Bandzone
-- `jsons/source/source_th.json` – oficiální oznámení a koncertní archiv The Fialky
-- `jsons/source/source_ne.json` – oficiální zpráva Nežfaleš po turné
-- `jsons/source/source_to.json` – oficiální novinky Totálního nasazení
-- `jsons/source/source_sm.json` – skupina předprodejů SMS Ticket
-- `jsons/source/source_band_profiles.json` – 23 samostatných důkazních záznamů k úplným profilům sedmi kapel
-
-Každý nový event, band a venue má vlastní `sources[]` s URL a vysvětlením, co zdroj dokládá. Zdrojové profily mají vazby v poli `links[]`.
+- **Dokončená pracovní jednotka:** audit diskografií devíti kapel z Upside Down!cz Fest a založení dvou koncertních větví od I.Z.S. a Driáku.
+- **Aktivní větev:** I.Z.S. → koncertní přehled 2026; poslední zapsaná akce v této větvi je Punkáči na sněhu fest V. (event 00020).
+- **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
+- **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
+- **Produkční import:** zakázán; produkční data nebyla měněna.
 
 ## Aktuální katalog a čítače
 
-Po dokončení této jednotky:
+| Typ | Počet | Poslední ID |
+|---|---:|---:|
+| Kapely | 23 | `00023` |
+| Místa | 21 | `00021` |
+| Akce 2026 | 21 | `00021` |
+| Turné | 2 | `00002` |
 
-- Kapely: 8 profilů, poslední ID `00008`
-- Místa: 18 profilů, poslední ID `00018`
-- Akce 2026: 18 profilů, poslední ID `00018`
-- Turné: 2 položky, poslední ID `00002`
+Autoritativní čítače v `jsons/_counters.json`: `band=23`, `venue=21`, `event=21`, `tour=2`.
 
-Autoritativní čítače v `jsons/_counters.json`:
-```json
-{
-  "band": 8,
-  "venue": 18,
-  "tour": 2,
-  "event": 18
-}
-```
+Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
-Používají se pouze oddělené typové indexy:
-- `jsons/_index_band.json`
-- `jsons/_index_venue.json`
-- `jsons/_index_event_YYYY.json`
+## Poslední dokončená jednotka
 
-**Společný `_index.json` se nevytváří ani nepoužívá.** Turné nemá samostatný typový index; všechna turné jsou v jediném `jsons/_tour.json`. Zdroje jsou v samostatných profilech a jejich důkazní vazby jsou v `sources[]` entit.
+### Audit diskografií devíti kapel z Upside Down!cz Fest
 
-## Otevřené body po této jednotce
+- Znouzectnost: doplněny reedice Odrhovaček (1997) a Obludného Neználka (1999), živé demo Happy X-mas a kompilace; předchůdčí demo Zastávka Mileč (1984) bylo vyňato z diskografie ZNC.
+- Upside Down!cz: doplněno digitální re-vydání To je můj punk! (2022).
+- Vision Days: opraven rok Na háku na 2006; doplněna video vydání Brněnecfest 5–11 a DVD Živák z Brněnecfestu.
+- Proti Směru: tři doložená vydání potvrzena; úplnost katalogu zůstává otevřená.
+- Tragedis: doplněn vznik 4. 4. 2008 v Lodhéřově, první vystoupení v létě 2008 a samostatné singly 2015–2021.
+- !V.V.Ú.: doplněno debutové album na CD i LP (2023).
+- Existence nové doby: potvrzeno šest alb z let 2003–2018.
+- Sex Deviants: opraven katalog na demo Nečum (1998) a šest studiových alb; odstraněny chybné položky.
+- I.Z.S.: doplněno pět singlů z let 2025–2026 a první koncert 14. 3. 2025; rok vzniku zůstává jako přelom 2024/2025.
 
-- U části venue je GPS ponecháno jako `null`; doplnit pouze po ověření konkrétního prostoru.
-- U The Fialky existuje rozpor v oficiálních podkladech ohledně příchodu Toma (říjen 2001 vs. říjen 2002); obě varianty jsou zachovány.
-- U Deratizérů Bandzone uvádí současná jména členů bez nástrojů; historická sestava z oficiálního archivu je oddělena a není vydávána za aktuální.
-- Při budoucí změně turné znovu ověřit obousměrnou integritu `_tour.json` ↔ `event.tour_id` ↔ event index.
-- Názvy a sestavy zastávek jsou doloženy jednotlivými stránkami Bandzone; hlavní trojice kapel je potvrzena oficiálními stránkami The Fialky, Totálního nasazení, Nežfaleš a SMS Ticket.
+### Větev I.Z.S. → Punkáči na sněhu fest V.
+
+- Event `00020`: 14. 3. 2026, Jihlava; line-up I.Z.S., Punk Floid, Vision Days, Houba, Driák a P.U.M.
+- Venue `00020`: D-Club Jihlava, Žižkova 1696/15; samostatný klub uvnitř budovy Dělnického domu.
+- Nové profily kapel `00018`–`00021`: Punk Floid, Houba, Driák, P.U.M.
+- Pořadí a časy setů 18:00–23:00 převzaty z detailu Bandzone; otevření 17:00, akce skončila po půlnoci.
+- Source profil: `source_izs_concert_branch_2026.json` (19 záznamů).
+
+### Samostatná větev Driák → Punks and skins united vol.11
+
+- Event `00021`: 24. 1. 2026, Brno; line-up Proti Směru, Driák, Bratislavské Dievčatá a Plesnivý Fazole.
+- Venue `00021`: Unleaded Coffee, Hybešova 46, Brno.
+- Nové profily kapel `00022`–`00023`: Bratislavské Dievčatá (SK) a Plesnivý Fazole (CZ).
+- Bandzone uvádí čas 19:00–23:55, archiv pořadatele na AllEvents 18:00; rozpor je zachován.
+- Source profil: `source_driak_punks_skins_2026.json` (12 záznamů).
+
+### Ověření
+
+- Indexy: 23 kapel, 21 míst a 21 akcí; ID jsou jedinečná.
+- Obě nové akce odkazují na existující profily všech účinkujících a na existující venue.
+- Zdrojové profily jsou uloženy samostatně a entity mají odpovídající `sources[]`.
+- Produkční import nebyl proveden.
+
+## Otevřené body
+
+- Proti Směru: dohledat úplnější katalog a ověřit, zda existují další vydání.
+- Houba: prověřit nejasnou položku „Různé“ (2018) a úplnost singlů 2025–2026.
+- Znouzectnost: ověřit fyzický nosič kompilace „Znouzectnost uvádí své hosty na vlnách rádia Bla Bla Plus“.
+- I.Z.S.: přesný rok vzniku není doložen přesněji než přelom 2024/2025.
+- Punks and skins united vol.11: začátek 18:00 vs. 19:00; místo je podpořeno archivem pořadatele a oficiálním webem klubu, nikoli detailem Bandzone.
+- U dalších akcí I.Z.S. je nutné ověřit kompletní line-up a přesné místo; samotný přehled kapely nestačí k založení eventu.
 
 ## Další konkrétní krok
 
-Další konkrétní krok: z větve MACHI 50 → Nežfaleš → Upside Down!cz Fest no.2 (17. 10. 2026, Litomyšl, Music club Kotelna) ověřit kompletní line-up a profily všech českých/slovenských kapel; festival uvádí Znouzectnost, Vision Days, Proti Směru, Tragedis, V.V.Ú., Nežfaleš, Existence nové doby, Sex Deviants a I.Z.S. Poté navázat na doložené listopadové koncerty Nežfaleš s Houbou. Zdroje pro otevřenou rešerši: https://www.nezfales.cz/shows/upside-down-fest-2026/ a https://hajenka-budislav.litomysl.cz/kalendar_akci/2026_10_17_upside_down_cz_fest_no_2. Festivalový event zatím nebyl založen, protože je nutné nejprve ověřit a propojit celý line-up. DERATIZAČNÍ ZOO TOUR 2026 je zpracováno jako pět doložených zastávek; z těchto eventů se dále nepokračuje nad třetí hranou. Každá nově nalezená prioritní kapela případně dostane samostatnou výchozí větev s limitem tří hran.
+Pokračovat v koncertní větvi I.Z.S. dalším doloženým koncertem: **25. 4. 2026 – Praha – Čírofest**. Ověřit oficiální/pořadatelský zdroj, kompletní line-up, místo, pořadí a časy; zkontrolovat duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 23. 5. Sobíňov – Underground festival 3; 11. 7. Sopřeč – Čmoudfest; 1. 8. Chválkov – Kravínfest; 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
+
 
 ## Pravidla pokračování
 
@@ -210,7 +170,7 @@ Všechny změny zůstávají pouze v `data/seed_priprava/`; produkční import n
 - U Proti Směru doplnit úplnou historii z oficiálního historického videa a diskografii.
 - Ověřit oficiální zobrazovaný název prostoru (Music Club Kotelna / MC Kotelna).
 
-## Další konkrétní krok
+### Historický další krok (splněn v navazující jednotce)
 Pokračovat úplným auditem diskografií a profilů devíti nových prioritních kapel. Poté založit samostatné koncertní výzkumné větve podle limitu tří hran. Následně navázat na doložené koncerty Nežfaleš s Houbou: 3. 10. 2026 Liberec – Bunkr; 6. 11. 2026 Znojmo – Gogo; 7. 11. 2026 Praha – Rock Café. Před zápisem ověřit duplicity v indexech.
 
 
@@ -247,5 +207,5 @@ Pokračovat úplným auditem diskografií a profilů devíti nových prioritníc
 - Nové počty: band 23, venue 21, event 21, tour 2.
 - Produkční import nebyl proveden.
 
-## Další konkrétní krok
+### Historický návrh dalšího kroku (nahrazen novým checkpointem)
 Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 25. 4. Praha – Čírofest; 23. 5. Sobíňov – Underground festival 3; 11. 7. Sopřeč – Čmoudfest; 1. 8. Chválkov – Kravínfest; 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival. U každé akce ověřit úplný line-up, místo, pořadí a časy; před zápisem prověřit duplicity. Alternativní otevřené větve: koncertní archivy Punk Floid, Houba, Driák a P.U.M. Nové kapely z právě založených eventů dále nerozvíjet v původních větvích, pokud by to překročilo tři hrany.
