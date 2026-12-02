@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 87 `00063` → laureáti Buty `00338`, Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417`, Precedens `00418`; Hudba Praha `00417` → první koncert Na Chmelnici `00080`, Laura a její tygři `00414` → první koncert Most `00079`, Precedens `00418` → první koncert `00081` a záznam koncertu v Brně `00082`; fotograficky doloženi také F.P.B. `00403`, Majklův strýček `00405`, Modrý tanky `00057`, Radegast `00404` a Zóna A `00185`. HNF → Rockfest 88 `00064` → Tři sestry `00419`, Radegast `00404`, Masomlejn `00410`, Visací zámek `00406`, Už jsme doma `00407`, Majklův strýček `00405`; třetí hrany pokračují přes jednotlivé kapely k eventům `00072`–`00078`. Další větev: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: dohledat konkrétní koncerty laureátů Rockfestu 87, ověřit úplný festivalový program a samostatný záznam Live in Pakul '87.
+- **Aktivní větev:** HNF `00402` → Rockfest 87 `00063` → laureáti Buty `00338`, Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417`, Precedens `00418`; Hudba Praha `00417` → první koncert Na Chmelnici `00080`, Laura a její tygři `00414` → první koncert Most `00079`, Precedens `00418` → první koncert `00081` a záznam koncertu v Brně `00082`; fotograficky doloženi také F.P.B. `00403`, Majklův strýček `00405`, Modrý tanky `00057`, Radegast `00404` a Zóna A `00185`. HNF → Rockfest 88 `00064` → Tři sestry `00419` → první oficiální koncert Klub 001 `00083`, Radegast `00404`, Masomlejn `00410`, Visací zámek `00406`, Už jsme doma `00407`, Majklův strýček `00405`; třetí hrany pokračují přes jednotlivé kapely k eventům `00072`–`00078`. Další větev: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: dohledat konkrétní koncerty laureátů Rockfestu 87, ověřit úplný festivalový program a samostatný záznam Live in Pakul '87.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,8 +16,8 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 420 | `00422` |
-| Místa | 59 | `00059` |
+| Kapely | 422 | `00424` |
+| Místa | 60 | `00060` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
@@ -726,3 +726,6 @@ Další třetí hrany koncertní historie: Laura a její tygři `00414` → prvn
 
 
 Precedens `00418`: vedle prvního koncertu v dubnu 1982 (`00081`) je doložen také koncert v Brně v prosinci 1982 (`00082`), z něhož se zachovaly nahrávky nejstarších písní; ty vyšly v kompletním CD vydání Co nám zbejvá v roce 2013.
+
+
+Tři sestry `00419` → první oficiální koncert v Klubu 001 na Strahově na jaře 1986 (`00083`); soukromý večírek Hollywood I v létě 1985 není veřejným koncertem. Založena venue Klub 001 Strahov `00060`, odlišná od Klubu 007. Přes Tři sestry jsou na třetí hraně doplněny předchozí kapely/projekty Spálená Tlumivka `00423` a Traktor `00424`.
