@@ -2464,3 +2464,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Doložena nástupnická/personální vazba HNF → XIII. století: nová skupina vznikla roku 1990 z HNF a pokračovali v ní bratři Petr a Pavel Štěpánovi. Kapely zůstávají samostatnými entitami.
 - Založen profil XIII. století `00810`; vazba `successor_band` je uvedena v obou profilech. Hloubka výzkumu nejvýše 3 hrany, produkční import zakázán.
 - Další krok: od roku 2023 prověřit koncertní archiv XIII. století, nejprve ročníky 2023–2025; z každé akce doplnit doložený line-up a místo, bez automatického přebírání neověřených účastí.
+
+
+## XIII. století – první koncertní větev po covidové pauze (2. 12. 2026)
+
+- Event `00258`: **XIII. století – 30 let Amuletu**, 29. 4. 2023, DKO Jihlava, Tolstého 1455/2.
+- Rocksound uvádí časový program: 20:00–20:45 XIII. století v původní sestavě, 21:00–21:30 Výsměch?, 22:00–23:15 XIII. století v tehdejší sestavě. Film Světec z pekla se promítal 17:00–19:00 v divadelním sále.
+- Skutečné odehrání potvrzuje následný report Sanctuary a živé vydání Amulet Live (Hudební knihovna). XIII. století je v `bands[]` uvedeno jednou; dva samostatné sety jsou popsány v detailu eventu.
+- Založeno venue `00170` DKO Jihlava a event-only profil `00811` Výsměch?; bez doložení identity se Výsměch? dále nerozšiřuje.
+- Další krok: dokončit archiv XIII. století za rok 2023, pak 2024 a 2025. Roky 2019–2022 se vynechávají. Produkční import zakázán.
