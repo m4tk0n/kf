@@ -1712,3 +1712,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Bandzone detail uvádí Tři Sestry, E!E, Doctor PP a Nízkou úroveň. E!E je confirmed_performed podle archivu proběhlých koncertů; ostatní účasti jsou zatím announced.
 - Použita existující venue `00158` Stadion u Erpetu Smíchov, protože jde o stejný fyzický areál jako open-air akce 20.–21. 5. 2022; adresa je doložena u květnové akce.
 - Event status occurred; čas a vstupné nebyly doloženy. Produkční import neproveden.
+
+
+## E!E, Vysoké Napětí a VPV – Bařice-Velké Těšany (2. 12. 2026)
+
+- Event `00252`: E!E, Vysoké Napětí a VPV, 4. 11. 2022, Beseda, Bařice-Velké Těšany (`00165`). Detail Bandzone a archiv E!E potvrzují datum, místo a tři kapely.
+- E!E je confirmed_performed; Vysoké Napětí a VPV zatím announced. Čas a vstupné nebyly uvedeny.
+- Nové venue `00165`: Beseda, Bařice-Velké Těšany; přesná budova, ulice a GPS nejsou potvrzeny. Není zatím slučována s obecním kulturním domem.
+- Source profil: `source_ee_vysoke_napeti_vpv_beseda_2022.json`. Produkční import neproveden.
