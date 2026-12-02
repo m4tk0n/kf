@@ -58,7 +58,7 @@ Každý záznam musí být dohledatelný ke zdroji. Každá vazba musí být dol
 - `identity_id` označuje společnou identitu kapely napříč samostatnými profily, pokud je doložená kontinuita téže kapely, například při oficiálním přejmenování. Profily různých historických názvů zůstávají samostatnými záznamy, ale mohou sdílet stejné `identity_id`.
 - Pokud profil nemá doloženou návaznost na jiný profil, nastav `identity_id` na stejnou hodnotu jako vlastní `id`.
 - Sdílení členů, personální návaznost, podobný název, stejný žánr ani podobný hudební styl samy o sobě nedokládají totožnost. Pokud část členů odejde a založí novou kapelu, jde o novou identitu, pokud zdroje výslovně nedokládají pokračování původní kapely.
-- Při změně názvu nebo jiné doložené kontinuitě ponech každému historickému profilu jeho vlastní stabilní `id` a nastav společné `identity_id`. Propojení předchůdce a nástupce se navíc eviduje přes `predecessor_band_key` a `successor_band_key` podle pravidel výše; `identity_id` tyto historické vazby nenahrazuje.
+- Při změně názvu nebo jiné doložené kontinuitě ponech každému historickému profilu jeho vlastní stabilní `id` a nastav společné `identity_id`. Přímá strukturovaná vazba Band–Band není v aktuálním SQL modelu definována; nevytvářej proto pole `predecessor_band_key` ani `successor_band_key`. Historickou nebo personální návaznost popiš v `description.text`, dolož ji v `sources[]` obou profilů a v příslušném source profilu připoj důkazní `links[]` k oběma kapelám.
 - Identitu nikdy neslučuj pouze podle shody názvu. Pokud kontinuita není spolehlivě doložena, ponech profily s oddělenými `identity_id` a založ úlohu k ověření.
 
 - **Event (akce):** konkrétní koncert, festival, samostatná festivalová část nebo zastávka turné v konkrétním termínu a místě.
@@ -73,7 +73,7 @@ Každý záznam musí být dohledatelný ke zdroji. Každá vazba musí být dol
 
 - Každá doložená kapela, která pod určitým názvem skutečně veřejně vystupovala, musí mít vlastní záznam v registru kapel – i když šlo o krátkou etapu, zákaz činnosti, přechodný název nebo skupinu se stejnými členy jako její předchůdce či nástupce.
 - Takový název se nesmí ponechat pouze jako alias v profilu pozdější kapely. Alias lze použít pro pravopisné varianty a nedoložené/nepoužívané varianty, nikoli jako náhradu samostatného profilu doložené koncertní etapy.
-- V profilu se uvede přibližné nebo přesné období, sestava pouze v rozsahu doloženém zdroji, okolnosti změny názvu a odkazy na předchůdce i nástupce. Vztahy se ukládají obousměrně přes `predecessor_band_key` a `successor_band_key`.
+- V profilu se uvede přibližné nebo přesné období, sestava pouze v rozsahu doloženém zdroji a okolnosti změny názvu. Historická návaznost na jinou kapelu se popíše v `description.text`; důkazy se uvedou v `sources[]` obou profilů a ve společném source profilu se propojí přes `links[]` na obě kapely. Nevytvářej samostatná pole pro přímou vazbu Band–Band, protože je aktuální SQL schéma nedefinuje.
 - Každá doložená koncertní etapa se propojí s akcemi pod názvem, pod kterým kapela vystupovala. Pokud je doloženo vystoupení, ale nikoli datum nebo venue, lze založit nedatovanou událost s `date_from: null`, neznámým místem a přesným vysvětlením v poznámce. Datum ani místo se nesmějí domýšlet.
 - Při více přejmenováních se vede řetězec samostatných entit (např. Novodur → Armavir → Telex), nikoli jedna entita s dlouhým seznamem aliasů. Rozpory ve zdrojích se zachovají v popisu a poznámkách.
 
