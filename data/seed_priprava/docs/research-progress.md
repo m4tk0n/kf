@@ -398,3 +398,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Založen event 00329, venue U Vodvárků 00202 již existovalo. Přidán source profil source-prasakuv-gauc-lednova-zizen-2018.json; aktualizovány event index 2018, profil Prasákův Gauč 00981 a profil Blikající miminko 00980.
 - Čítač akcí nyní 329; počet kapel 981, míst 203, turné 5. Produkční import neproveden.
 - Třetí hrana přes Prasákův Gauč: Baby Secondhand → event 00327 → Prasákův Gauč 00981 → event 00329.
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – koncerty 2016 a 2017
+
+- Event 00330: Prasákův Gauč, Bar Pod hodinami (bývalý One Way), Kolín, 15. 7. 2016. Zpětná fotoreportáž Svoboda.info z 16. 7. 2016 výslovně potvrzuje koncert a návštěvu redakčního fotografa. Založeno místo 00204; přesná adresa nebyla v reportáži uvedena a nebyla domýšlena.
+- Event 00331: TPCA Beat festival 2017, Kmochův ostrov, Kolín, 22. 7. 2017. Zpětná fotoreportáž z 24. 7. 2017 potvrzuje konání festivalu a vítězství Prasákova Gauče v soutěži osmi regionálních kapel. Archiv pořadatele Toyota potvrzuje amfiteátr Kmochova ostrova jako místo konání. Založeno místo 00205; GPS není v použitých zdrojích ověřeno.
+- Oba eventy mají stav occurred a účast Prasákova Gauče confirmed_performed. Založeny source soubory a aktualizován profil Prasákův Gauč 00981, indexy eventů 2016/2017, index míst a čítače.
+- Počet kapel zůstává 981; míst 205; akcí 331; turné 5. Produkční import neproveden.
+- Třetí hrana přes Prasákův Gauč nyní zahrnuje eventy 00329 (Lednová žízeň 2018), 00330 (Bar Pod hodinami 2016) a 00331 (TPCA Beat festival 2017).
