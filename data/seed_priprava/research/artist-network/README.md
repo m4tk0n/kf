@@ -1242,3 +1242,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Opraveny chybějící profilové soubory v indexu pro Pražský výběr (00058), Altın Gün (00081), Vrbovskí víťazi (00086), Drť (00089), Veľká Potreba (00092) a Zohra – Afghan Women's Orchestra (00094). Odstraněny duplicitní neindexované varianty názvů souborů.
 - Závěrečná kontrola GitHub stromu: **141 položek v indexu, 141 souborů kapel, 0 chybějících indexových souborů a 0 neindexovaných souborů**.
 - Všechny změny zůstávají v `data/seed_priprava/`. Produkční import ani nasazení do produkce nebylo provedeno.
+
+
+### Stará puška a Staré pušky – samostatné profily (2. 12. 2026)
+
+- Aktualizován existující profil **Stará puška (00025)**: veřejný oficiální web potvrzuje samostatný sólový projekt, debutové album *Maminko, vzbuďte mě, až bude vidět moře* (2020), LP *Děkuji, jsem syt!* (2024), sólové recitály a vystupování s multiinstrumentalistou Šponym. Původ, konkrétní město a přesný žánrový štítek zůstávají neuzavřené; profil proto zůstává `unclassified`. Shoda názvu u festivalových listingů sama o sobě nedokládá totožnost interpreta.
+- Založen nový profil **Staré pušky (00049)**: česká severomoravská punkrocková skupina. Oficiální web datuje historii na konec roku 2010; Bandzone uvádí starší neformální počátky kolem roku 2005 a tvorbu/nahrávání na přelomu 2009/2010. Rozpor je zachován v popisu, nikoli svévolně sloučen do jediného data vzniku. Ověřena sestava Petr „Sydney“ Matěj, Martin „Bart“ Hájek, Stanislav Hanák a Zdeněk „Špony“ Šponar; domovské město zůstává prázdné, protože členové pocházeli z více měst.
+- Doplněna ověřená diskografie Starých pušek: *Sladkých 11* (2010), *Stálo to za to* (2014) a *Zlatá kolekce 2010–2021* (3×LP). U sólového projektu Stará puška evidována alba z let 2020 a 2024.
+- Použité zdroje: oficiální profily `starepusky.cz/starepusky/` a `starepusky.cz/starapuska/`, Bandzone, Mighty Sounds, CS Music a rozhovor Jakuba Malovaného. Samostatné koncertní vazby nebyly vytvářeny bez kontroly konkrétní identity a doložení účasti.
+- Profily a index byly zapsány do `data/seed_priprava/jsons/band/` a `_index_band.json`. **Produkční import ani nasazení neproběhly.**
