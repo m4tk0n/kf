@@ -4,7 +4,7 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** F.O.S.GEN. `00514`; založen ověřený profil, potvrzen event `00170` a založeny oznámené eventy `00163`–`00169`. Maximální hloubka této větve je 3 hrany. Podrobný checkpoint je v `../../jsons/source/_research-progress.md` a aktivní stav v `../../jsons/_status.json`.
+> **Aktuální výzkumná větev (2. 12. 2026):** F.O.S.GEN. `00514`; doplněn potvrzený event `00177` z 6. 12. 2024 v Papíráku, Písek, včetně line-upu. Maximální hloubka této větve je 3 hrany. Podrobný checkpoint je v `../../jsons/source/_research-progress.md` a aktivní stav v `../../jsons/_status.json`.
 >
 > **Navazující pořadí:** po dokončení tříhranné cesty HNF pokračovat podle otevřených úkolů a doložených vazeb; Bon Pari, Soukromey pozemek a IQ:60 zůstávají dalšími historickými kořeny.
 >
@@ -2038,3 +2038,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Archiv hlavního města Prahy eviduje Sbírku soudobé dokumentace do roku 1989, jejíž součástí jsou plakáty, letáky a další drobné tisky. Konkrétní jednotky s hudebními oznámeními zatím nebyly identifikovány. Zdroj: https://www.proark.cz/index.html?mid=158.
 - Nové vyhledávání variant Fosgen / F.O.S.GEN nepřineslo další přímý identifikátor. Pražský jmenovec z MP 1/87 zůstává neidentifikovaný; nevzniká profil, event ani venue. Nesmí být sloučen s polským SOS Fosgen 00581, současnou pražskou kapelou 00514 ani Jindřichem Svobodou.
 - Další krok: systematicky prohledat plné OCR Voknovin 1987–1989, následně oba skeny Attack a Sračku 1988–1990; poté zjistit archivní signatury pražských koncertních letáků v AHMP pro roky 1986–1989. Produkční import neproveden.
+
+## Fosgen – benefiční koncert I Ježíšek má číro, Písek 6. 12. 2024
+
+- Event `00177`: benefiční punkový koncert v Papíráku, Písek, začátek 18:45. Oficiální archiv Dětského domova Písek potvrzuje konání a výtěžek 17 010 Kč; pozvánka uvádí TOSH!, 3,14 JUICY, FOSGEN a Švagrův Punk.
+- Nové venue `00124` Papírák, U Vodárny, Písek. Nový profil `00582` 3,14 JUICY zůstává `unclassified`; obecní listy 2023 uvádějí dvoučlennou kapelu a frontmana Mitina.
+- Aktualizovány profily F.O.S.GEN. `00514`, TOSH! `00107` a Švagrův Punk `00429`. Švagrův Punk je nová prioritní větev.
+- Konání akce je potvrzeno, účast jednotlivých kapel zůstává `announced`.
+- Produkční import neproveden.
