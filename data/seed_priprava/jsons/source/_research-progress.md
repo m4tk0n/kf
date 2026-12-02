@@ -1051,3 +1051,27 @@ Další kontrola kandidátních akcí zatím nepřinesla druhé dostatečně př
 K The Punkavec: oficiální shop The Fialky nabízí produkt „The PUNKAVEC“ a výslovně jej označuje jako tištěný fanzine, ale veřejná produktová stránka neuvádí číslo ani obsah. Čísla 2 a 10 a jejich obsah (rubrika Mládí vřed / rozhovor s Pudinkem) proto zůstávají neověřené; digitální kopie nebyla nalezena. Přesné datum a venue prvního koncertu v roce 2023 se rovněž nepodařilo veřejně doložit; v profilu zůstává pouze rok 2023 z dodaného podkladu.
 
 Závěr: event `00163` z 18. 9. 2025 je zatím jediné nové vystoupení F.O.S.GEN. v této větvi, které má přímou post-event reportáž potvrzující skutečné odehrání. Ostatní kandidáty ponechat mimo event index do získání přímějšího potvrzení.
+
+
+## F.O.S.GEN. – oprava indexů a StreetPárty 2026 (2. 12. 2026)
+
+### Oprava kolize identifikátorů
+
+Při kontrole skutečného stavu repozitáře se zjistilo, že dřívější zápis protestního happeningu z 18. 9. 2025 omylem použil ID již přidělená akci Davová psychóza + F.O.S.GEN. v Žlutém psu a venue Žlutý pes. Původní záznamy 00163 (Žlutý pes) a 00111 (Žlutý pes) zůstávají beze změny. Protestní happening má nyní samostatný event 00170 a dočasná venue samostatné ID 00118; roční event index 2025 a index venue byly opraveny tak, aby každé ID bylo jedinečné.
+
+### Nová oznámená akce
+
+- 00171 – 10. 4. 2026, StreetPárty – protestní koncert na Náměstí Míru, Praha; oznámený program: Duck 00534, Noize Fucktory 00535, F.O.S.GEN. 00514.
+- Venue 00119 – Náměstí Míru, Praha. Konkrétní část náměstí ani poloha pódia nejsou doloženy.
+- Zdroj: https://www.parlamentnilisty.cz/arena/monitor/Pochod-pro-zivot-Na-rodice-s-kocky-si-muze-pockat-Antifa-i-Oganesjan-789729 – článek publikovaný 10. 4. 2026 v 15:06 uvádí StreetPárty na Náměstí Míru v pátek 10. 4. a cituje oznámení koncertu tří projektů. Jde o oznámený program, nikoli potvrzení odehrání jednotlivých setů.
+- Duck 00534: pražský český anarchistický raggamuffinový projekt; zdroje https://raggaduck.bandcamp.com/album/anarcho-ragga a https://www.youtube.com/@Raggaduckcz. Ověřené digitální album Anarcho ragga (2024).
+- Noize Fucktory 00535: pražský electro-punkový projekt založený na podzim 2024; medailonek https://anarchistbookfair.cz/afterparty a profil https://www.instagram.com/noizefxcktory.
+- Vazby všech tří účinkujících jsou announced. U žádného z nich nebylo ověřeno skutečné odehrání.
+
+### Rozsah a další práce
+
+Hloubka větve F.O.S.GEN. je nastavena na nejvýše 3 doložené hrany podle aktuálního zadání. Pro každou vazbu Band–Event se povinně kontroluje chronologie identity; současný pražský Fosgen 00514 (vznik na přelomu 2022/2023, první koncerty od roku 2023) nesmí být spojován s akcemi před rokem 2023. Pravidla časové kontroly a evidence oznámených akcí byla doplněna do install/seed_research/README.md.
+
+Aktualizovány profily, typové indexy, roční event index 2025/2026, index venue, čítače a _status.json. Produkční import neproveden.
+
+Další krok: dohledat první přesný koncert současného Fosgenu v roce 2023, koncerty 2024, bibliografické údaje a obsah The Punkavec č. 2 a č. 10; následně post-event důkazy k oznámeným akcím 2025–2026. V rámci hloubky 3 pokračovat přes celé line-upy, další akce stejných míst a doložené vazby festivalů/pořadatelů.
