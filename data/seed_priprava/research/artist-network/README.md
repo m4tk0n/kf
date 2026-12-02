@@ -1980,3 +1980,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nové profily `00562–00578`; existující Rozruch `00069` a Fosgen `00514` propojeny bez duplikace.
 - Všechny účasti jsou `announced`; Fobiazine a další programové listingy potvrzují program, nikoli odehrání každého setu.
 - Hloubka větve 3 hrany. Produkční import neproveden.
+
+### Post-event potvrzení Vzdor Fest XII a další propojení (2. 12. 2026)
+
+- Event `00168` je potvrzen jako uskutečněný. Oficiální web See You In Hell 31. 8. 2026 děkuje pořadateli a publiku; jejich set `00564` je `confirmed_performed`.
+- F.O.S.GEN. `00514` zůstává `announced`; individuální potvrzení jeho vystoupení nebylo nalezeno.
+- Starší Fobiazine info uvádí navíc Mental Tension `00579` a The Bastard `00580`, novější denní rozpis je vynechává. Obě vazby zachovány jako dříve oznámené bez dne.
+- Event `00163` propojen s Davovou psychózou `00250`; starší duplicitní profil `00063` zůstává nesloučen.
+- Aktuální stav podle checkpointu: 574 kapel, 123 míst, 176 akcí, 2 turné. Hloubka 3 hrany; produkční import neproveden.
