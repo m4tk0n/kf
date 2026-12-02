@@ -248,7 +248,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage B",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00106",
@@ -482,7 +482,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage B",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00680",
@@ -846,6 +846,30 @@
       "role": "primary",
       "supports": [
         "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://ostravskymajales2023.darkzin.cz/shlednute-kapely/bermudskej-kvadr/",
+      "note": "Individuální archiv Darkzin „Reporty z událostí“ uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, na Bojišti v Trutnově mezi odehranými akcemi kapely. Finální harmonogram pořadatele uvádí set 2022-07-29 v 23:30 na Stage B.",
+      "role": "post_event_band_gigography",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://festivaly.eu/pl/artysci/tass/2112",
+      "note": "Gigografie Festivaly.eu v sekci „Zorganizowane koncerty“ uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Bojiště Trutnov jako uskutečněný koncert kapely. Finální harmonogram pořadatele uvádí set 2022-07-29 v 14:30 na Stage B.",
+      "role": "post_event_band_gigography",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/zputnik/",
+      "note": "Individuální archiv Darkzin „Shlédnuté kapely“ uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, na Bojišti v Trutnově mezi odehranými akcemi kapely. Finální harmonogram pořadatele uvádí set 2022-07-30 v 13:30 na Stage B.",
+      "role": "post_event_band_gigography",
+      "supports": [
         "bands"
       ]
     }
