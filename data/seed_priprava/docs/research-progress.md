@@ -111,3 +111,8 @@ Doplněno pět koncertů P.V.A. z let 2012–2013 (eventy `00108`–`00112`) s l
 ## 2. 12. 2026 – P.V.A. – koncerty 2016–2017
 
 Doplněno pět koncertů P.V.A. z let 2016–2017 (eventy `00113`–`00117`), sedm kapelních profilů `00485`–`00491` a tři místa `00080`–`00082`. Profily Budulínek a Sisus Ralsis rozšířeny o žánr a původ. Vytvořeny roční event indexy 2016 a 2017. Kontrola potvrdila všechny vazby na existující kapely a místa. Produkční import neproveden.
+
+
+## 2. 12. 2026 – P.V.A. – koncerty 2018–2019
+
+Doplněno osm koncertů P.V.A. z let 2018–2019 (eventy `00118`–`00125`) s line-upy, místy, začátky a vstupným, pokud bylo uvedeno. Založeno deset profilů účinkujících `00492`–`00501` a sedm míst `00083`–`00089`. Vytvořeny roční event indexy 2018 a 2019; kontrola potvrdila všechny vazby na kapely a místa. Produkční import neproveden.
