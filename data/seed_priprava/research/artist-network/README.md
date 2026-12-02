@@ -2559,3 +2559,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální event `00198`: 65 setů; 33 `confirmed_performed`, 1 `not_performed` (Muerti), 31 `announced`. Davová psychóza je vedena přes profil `00063`; duplicitní profil `00250` nebyl sloučen.
 - Další krok: post-event ověřování 31 zbývajících oznámených účastí, prioritně Censorshit, Záviš, Los Fastidios a UK Subs. Rok 2021 nezačínat; produkční import neproveden.
 - Zdroje: https://festivaly.eu/sk/interpreti/davova-psychoza/2421/uskutocnene-akcie; https://festivaly.eu/interpreti/bloodsucking-zombies-from-outer-space/2918/uskutecnene-akce; https://festivaly.eu/es/artistas/the-twinkles/86956.
+
+
+## Fest Pod Parou 2022 – potvrzení VHS živým videem (2. 12. 2026)
+
+- Oficiální YouTube kanál VHS (`00073`) zveřejnil 2. 3. 2024 video „VHS Pod parou 2022“ s popisem „Záznam z festivalu Pod parou Trutnov 2022“; přímý post-event audiovizuální doklad.
+- Účast VHS změněna na `confirmed_performed`; slot podle plakátu: 30. 7. 2022, 18:30, Stage B. Zdroj doplněn do profilu a eventu; založen `source_vhs_live_pod_parou_2022.json`.
+- Aktuální event `00198`: 65 setů; 34 `confirmed_performed`, 1 `not_performed` (Muerti), 30 `announced`. Produkční import neproveden.
+- Další krok: post-event ověřování 30 zbývajících oznámených účastí, prioritně Censorshit, Záviš, Los Fastidios a UK Subs. Rok 2021 nezačínat.
+- Zdroj: https://www.youtube.com/watch?v=XECg2JvIcU8.
