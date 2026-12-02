@@ -1,7 +1,7 @@
 {
   "type": "source",
   "key": "source-fosgen-profile",
-  "title": "F.O.S.GEN. – profil a identita kapely",
+  "title": "Fosgen / F.O.S.GEN. – identita, žánr a aktivismus",
   "urls": [
     {
       "url": "https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich",
@@ -41,7 +41,31 @@
       "supports": [
         "official_profile_url"
       ]
+    },
+    {
+      "url": "https://cdnc.heyzine.com/files/uploaded/v3/6fa1c1dc27004943feece0f7bd059d29ddb241f4.pdf#page=22",
+      "supports": [
+        "genres",
+        "lineup_context",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.afed.cz/download/Existence_1_2026.pdf#page=4",
+      "supports": [
+        "activity",
+        "political_positions",
+        "description"
+      ]
+    },
+    {
+      "url": "https://vikendo.cz/events/last-fuck-off-system-generator-party",
+      "supports": [
+        "activity",
+        "description",
+        "concert_history"
+      ]
     }
   ],
-  "notes": "První ověřovací jednotka nové větve F.O.S.GEN. 00514. Zdroje potvrzují zápisy F.O.S.GEN./Fosgen, Prahu a punkovou klasifikaci. Kontinuita se starším historickým Fosgenem z 80. let není doložena. Diskografie, sestava a přesný vznik zůstávají otevřené."
+  "notes": "Opravená identifikace: Fosgen, F.O.S.GEN. a F O S GEN jsou zápisy téže současné pražské kapely; Fuck Off System Generator je rozvinutí názvu. Profil charakterizuje extreme environmental anarcho punk / street punk s hardcore a thrash metalovými prvky a antifašistickým, ekologickým a protisystémovým zaměřením. V září 2025 doložen protestní happening během akce SPD. Konkrétní koncerty a místa se evidují až po ověření každé akce samostatně."
 }
