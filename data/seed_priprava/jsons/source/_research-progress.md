@@ -2681,3 +2681,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová místa: Le Garage Noir `00225`, Auto Da Fé `00226`, Woko klub `00227`, Klub Sadov `00228`, Restaurace U Hošků `00229`, Southock Rock Café `00230`. Ostatní místa již existovala.
 - Všechny nové koncertní účasti zůstávají announced; nebyl doplněn žádný nepodložený post-event status.
 - Čítače: band 1072, venue 230, event 364, tour 5. Produkční import neproveden.
+
+
+## Plexis – Tři sestry 37 let Open Air 2022 (20.–21. 5. 2022)
+
+- Zapsán event `00365`: Tři sestry 37 let - Open Air 2022, fotbalové hřiště u Erpetu `00231`, Erpet Smíchov, Praha, 20.–21. 5. 2022.
+- Oficiální archiv pořadatele a Ticketstream uvádějí Plexis v programu. Konkrétní den ani čas setu Plexis není doložen; účast zůstává announced.
+- Line-up zahrnuje Tři sestry `00419`, E!E `00074`, SPS `00024`, Doctor P.P. `00592`, The Varukers `00679`, Plexis `00408`, MZH `00644`, Apple Juice `00067`, Pirates Of The Pubs `00643`, Iné Kafe `00522`, Ešus `00793` a Zputnik `00128`.
+- Oficiální pořadatel 21. 5. oznámil zdravotní indispozici frontmana Pirates Of The Pubs a jejich náhradu Zputnikem; Pirates jsou v eventu `not_performed` pro 21. 5., Zputnik `announced`. Ešus zahájil sobotní program v 13:10.
+- Místo `00231` bylo ověřeno jako fotbalové hřiště u Erpetu / fotbalové hřiště SK Smíchov, Strakonická 510/6; GPS 50.0643164, 14.4109658.
+- Přidán source `source_plexis_concert_branch_2022_part13.json`. Čítače: band 1072, venue 231, event 365. Produkční import neproveden.
