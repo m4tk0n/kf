@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 119 | `00119` |
-| Místa | 33 | `00033` |
-| Akce 2026 | 34 | `00034` |
+| Kapely | 124 | `00124` |
+| Místa | 35 | `00035` |
+| Akce 2026 | 36 | `00036` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=117`, `venue=33`, `event=34`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=124`, `venue=35`, `event=36`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -358,3 +358,14 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zpřesněny vazby: Petr „Sydney“ Matěj působil v Degradaci do roku 2010 a po odchodu založil Staré pušky; Martin „Bart“ Hájek byl zakládajícím členem Proti směru a později působil ve Starých puškách. Starší rozhovor Degradace potvrzuje také hostování bubeníka Standy z Jeseníku; jeho totožnost s členem Naardenu není doložena.
 - Do `source_stare_pusky_network_2026.json` přidán samostatný source záznam pro historické kořeny. Profil Proti směru 00012 a Staré pušky 00049 mají vzájemně odpovídající důkazní odkazy. Kapely zůstávají samostatnými identitami.
 - Nový počet kapel: **119**; místa 33, akce 2026 34, turné 2. Produkční import neproveden.
+
+
+## Punk Island – obnovený festival, ročníky 2026 (2. 12. 2026)
+
+- Rozlišena původní festivalová řada Punk Island v Dobrohošti a obnovená klubová podoba **Cestujúci Punk Island Fest**. Návrat po 17 letech byl oznámen pro 19. 12. 2025 (MMC Bratislava) a 24. 1. 2026 (Collosseum Košice); obnovení souvisí s 35. výročím kapely Konflikt a pořadatelskou historií frontmana Jury.
+- Založeny a zapsány dvě akce roku 2026: **00035 Cestujúci Punk Island Fe(a)st – Košice**, 24. 1. 2026, venue 00034; **00036 Cestujúci Punk Island vol. 2 – Bratislava**, 18. 12. 2026, venue 00035. Košický program: Hrubý Domáci Produkt, Punkreas, Auróra, Konflikt. Bratislavský program: The Trousers, P.U.M, Hrubý Domáci Produkt, Punkreas, Konflikt, !V.V.Ú., Lecsa-Punk; uloženy publikované časy setů.
+- Nové kompletní profily: Hrubý Domáci Produkt **00120** (SK, prioritní), Punkreas **00121** (SK, prioritní), Auróra **00122** (HU, zahraniční účinkující), The Trousers **00123** (HU, garage/hard rock, unclassified), Lecsa-Punk **00124** (HU, zahraniční hardcore-punkový účinkující). Existující profily Konflikt 00059, P.U.M 00021 a !V.V.Ú. 00014 byly doplněny o festivalové vazby.
+- Nová místa: Collosseum Club Košice **00034** a Randal Club Bratislava **00035**. Zdrojový soubor `source_punk_island_2026.json` obsahuje ticketingové, pořadatelské a venue zdroje.
+- Předběžné obecné oznámení zmiňuje také Načo Názov, ZakázanÝovoce, Zputnik a Fishing Strip, ale jejich rozdělení mezi Bratislavu 2025 a Košice 2026 nebylo v košickém konkrétním programu potvrzeno. Nepřipojovat je automaticky k eventu 00035; prověřit samostatně při zápisu ročníku 2025.
+- Původní festivalové ročníky: doložený vol. 3 (16.–17. 7. 2004), vol. 4 (22.–23. 7. 2005), vol. 5 (21.–22. 7. 2006), vol. 6 (20.–21. 7. 2007) a poslední ročník 18.–19. 7. 2008. Rok 2003 je evidován v timeline setlist.fm jako starší edice, ale zatím chybí dostatečně ověřený kompletní program. Následující výzkumná dávka: 2025 Bratislava + historické ročníky 2003–2008, vždy s úplným line-upem a profily kapel.
+- Čítače po zápisu: **124 kapel, 35 míst, 36 akcí 2026, 2 turné**. Opraven dřívější nesoulad čítače kapel 117 proti 119 položkám indexu. Produkční import neproveden.
