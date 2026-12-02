@@ -191,3 +191,15 @@ Otevřené koncertní kandidáty: 15. 11. 2025 Hospoda Brouk (Praha); 21. 2. 202
 Doplněn profil `00514` o uživatelský podklad: vznik na přelomu let 2022/2023 v Praze, první koncerty a záznamy v roce 2023, zakladatel a zpěvák Dominik „Pudink“ Sikora, DIY způsob fungování a personální obměny na postu kytaristy. Doplněny žánrové a ideové souvislosti: extreme environmental anarcho punk / street punk, hardcore a thrash metalové prvky, antifašismus a environmentální témata.
 
 Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „Mládí vřed“, a číslo 10, rozhovor se zpěvákem Pudinkem. Přímé skeny, bibliografické údaje a přesné citace zatím nebyly dohledány; tato fakta jsou proto v profilu označena jako uživatelský podklad, nikoli nezávisle ověřená. Environmentální projekty Dominika Sikory v Indonésii a ochrana mořských želv zůstávají samostatným bodem k ověření. Přesné datum prvního koncertu, venue, sestava v jednotlivých obdobích a diskografie zůstávají otevřené. Produkční import neproveden.
+
+
+## 2. 12. 2026 – Baby Secondhand – koncerty 2014–2015
+
+- Zkontrolován existující profil Baby Secondhand `00606`; nebyl založen duplicitní profil. Profil rozšířen o nové zdroje a historické poznámky.
+- Založeny eventy `00308` (17. 5. 2014, Klub Art, Opava), `00309` (17. 7. 2014, Opavské kulturní léto, Dolní náměstí), `00310` (25. 10. 2014, Klub Art, Opava) a `00311` (24. 4. 2015, KD Horní Újezd).
+- Event `00309` má stav `occurred` a účast Baby Secondhand `confirmed_performed`, protože vystoupení potvrzuje dobový program i retrospektivní kronika města Opavy.
+- Eventy `00308`, `00310` a `00311` zůstávají `announced` / `listed`: použité zdroje dokládají dobové oznámení, nikoli nezávislé zpětné potvrzení odehrání.
+- Založena místa `00196` Dolní náměstí – koncertní prostor, Opava, a `00197` Kulturní dům Horní Újezd. Klub Art používá existující místo `00192`.
+- Aktualizovány `_index_event_2014.json`, `_index_event_2015.json`, `_index_venue.json`, `_counters.json` a `_status.json`. Přidán zdrojový soubor `source-baby-secondhand-concerts-2014-2015.json`.
+- Nový stav katalogu: 971 kapel, 197 míst, 311 akcí, 5 turné. Produkční import neproveden.
+- Další krok: dohledat první koncert, přesné datum a místo vystoupení s The Adicts a další koncerty 2012–2013. Roky 2019–2022 se podle pokynu vynechávají.
