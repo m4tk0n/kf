@@ -2,7 +2,7 @@
   "type": "event",
   "id": "00182",
   "tour_id": "00003",
-  "key": "event-stary-nez-tour-2025-2025-11-21-jihlava",
+  "key": "event-stary-nez-tour-jihlava-2025-11-21",
   "name": "STARÝ NEŽ tour 2025 – Jihlava",
   "event_type": "concert",
   "date": "2025-11-21",
@@ -12,7 +12,7 @@
   "country": "CZ",
   "country_code": "CZ",
   "venue_id": "00020",
-  "venue_key": "venue-d-club-jihlava",
+  "venue_key": "venue-d-club-jihlava-cz",
   "price": null,
   "time_start": null,
   "time_end": null,
@@ -63,6 +63,14 @@
         "venue_key",
         "bands",
         "event_status"
+      ]
+    },
+    {
+      "url": "https://delnak.cz/d-club",
+      "note": "Zdroj potvrzuje identitu prostoru a jeho adresu; místo odpovídá názvu klubu uvedenému u zastávky v oficiálním archivu Nežfaleš.",
+      "role": "primary",
+      "supports": [
+        "venue_key"
       ]
     }
   ],
