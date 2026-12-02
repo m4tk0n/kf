@@ -1694,3 +1694,8 @@ Aktuální počty indexovaných záznamů: 422 kapel (poslední ID 00424), 60 m�
 - Nová místa: Letní parket Žerovice `00061`; Hostinec Pod Kopcem `00062`.
 - Profil P.V.A. doplněn o sestavu Majkl, Kochy, Přemek a vydání 2016, 2020 a 2021 podle Bandzone.
 - Další krok: zpracovat zbytek koncertního archivu Plzeňské hudby (2010–2026), deduplikovat festivaly a koncerty a dohledat celé line-upy a venues.
+
+
+### Třetí hrana – Drtimosaz
+
+P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Drtimosaz `00427` → Festival na ulici 2026 – Drtimosaz `00089`, 16. 8. 2026, 19:00–20:00, Náplavka U Ježíška `00063`, Plzeň. Profil Drtimosaz doplněn o historii a diskografii 2004–2024.
