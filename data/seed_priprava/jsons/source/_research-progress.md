@@ -2293,3 +2293,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-liberec-2024/; https://www.metromusic.cz/program/?mesic=11&rok=2024&zobrazeni=dlazdice; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ostrava-2024/; https://majestic.sk/event-detail/65acf90ba2ec3d032c9aa958/?lang=sk_SK; https://hapsy.co/e/winter-solstice-eve; profily Orkrist: https://www.ever-metal.com/2024/09/25/emqs-with-orkrist/, https://www.angelusfest.com/rozhovory/46-rozhovor-s-cromom-z-kapely-orkrist; Talebringer: https://www.bandsintown.com/e/108799112-talebringer-at-randal-club, https://www.metal-archives.com/bands/Talebringer/3540579609.
 - Čítače: band 904, venue 184, event 286, tour 5. Produkční import neproveden.
 - Další krok: dokončit audit koncertního archivu XIII. století za rok 2024 a prověřit případné další termíny; poté navázat rokem 2025, nejprve náhradním termínem Brno 19. 4. 2025.
+
+
+## XIII. století – Gregory Fest 2024, Brno-Řečkovice (14. 6. 2024)
+
+- Doplněn chybějící event `00287`: **Gregory Fest 2024**, 14. 6. 2024, Amfiteátr Starý pivovar Řečkovice; nové venue `00185` (Palackého náměstí 2050/9a, GPS 49.2518004, 16.5810805).
+- Oficiální pořadatel zveřejnil kompletní šestipoložkový program: Mutanti hledaj východisko 18:00, Mucha 19:00, Gaia Mesiah 20:10, Waltari 21:30, XIII. století 22:50, Redzed 24:00. Areál se otevíral v 17:00. Redzedův čas 24:00 je veden jako 15. 6. 00:00.
+- Založeny profily `00905` Waltari (FI), `00906` Redzed (CZ), `00907` Mucha (CZ) a `00908` Mutanti hledaj východisko (CZ). Existující Gaia Mesiah `00788` a XIII. století `00810` znovu použity a doplněny o zdroj.
+- Všech šest účastí zůstává announced; individuální post-event potvrzení nebylo nalezeno. Zdroje: https://gregorymanagement.cz/project/gregoryfest-2024/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/gregory-fest-2024/; https://www.mestohudby.cz/zpravodajstvi/gregoryfest-2024-monkey-business-j-a-r-a-dalsi.
+- Čítače: band 908, venue 185, event 287, tour 5. Produkční import neproveden.
