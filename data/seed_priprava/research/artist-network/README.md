@@ -1343,3 +1343,9 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Programové seznamy se rozcházejí: městský archiv, Darkzin a pozdější archiv The Fialky uvádějí odlišná jména (např. Dafy and the Rafters / The Rafters, Jirka Drtil / Pavel Kejba Matěj a další). Varianty zůstávají oddělené, dokud nebude ověřena jejich totožnost.
 - Třetí hrana: Dafy and the Rafters → **Springless + Louty + Dafy and the Rafters**, 30. 10. 2026, Klub 007 Strahov (event 00034, existující venue 00026). Nové profily Springless 00112, Dafy and the Rafters 00113, Prinz von Sternberg 00114, Jiří Drtil 00115, Jarek Murin 00116 a Louty 00117.
 - Zdrojový profil: `source_stare_pusky_network_2026.json`. Čítače: 117 kapel, 33 míst, 34 akcí 2026, 2 turné. Produkční import neproveden.
+
+
+## Historické kořeny Starých pušek – doplnění (2. 12. 2026)
+
+- Založeny profily Naarden 00118 (Jeseník, alternative punk, dobový doklad 2006) a Degradace 00119 (Ostrava, od 1999). Degradace je spojena se Starými puškami přes odchod Sydneyho v roce 2010; Proti směru přes člena Barta. Naarden je potvrzen jako hudební kořen, ale přímá personální vazba zatím není ověřena.
+- Zdroje dokazují historické vazby, nikoli společnou identitu; žádné profily nebyly sloučeny. Počet kapel 119.
