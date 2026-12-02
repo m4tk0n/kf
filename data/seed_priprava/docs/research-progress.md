@@ -407,3 +407,11 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Oba eventy mají stav occurred a účast Prasákova Gauče confirmed_performed. Založeny source soubory a aktualizován profil Prasákův Gauč 00981, indexy eventů 2016/2017, index míst a čítače.
 - Počet kapel zůstává 981; míst 205; akcí 331; turné 5. Produkční import neproveden.
 - Třetí hrana přes Prasákův Gauč nyní zahrnuje eventy 00329 (Lednová žízeň 2018), 00330 (Bar Pod hodinami 2016) a 00331 (TPCA Beat festival 2017).
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – Sbírka pro Aleška 2018
+
+- Event 00332: charitativní akce Sbírka pro Aleška, 18. 8. 2018, Přístav U Dvou Vorvaňů, Veltruby.
+- Zpětná fotoreportáž Svoboda.info z 19. 8. 2018 potvrzuje konání akce v sobotu 18. 8. a uvádí večerní koncerty Rehab, Merlin a Prasákův Gauč. Účast Prasákova Gauče je potvrzena; ostatní dvě kapely jsou uvedeny v popisu, bez profilového rozvíjení v této punkové větvi.
+- Založeno místo Přístav U Dvou Vorvaňů 00206; přesná adresa a GPS nebyly v použitém zdroji doloženy. Založen event 00332 a zdrojový soubor source-prasakuv-gauc-sbirka-pro-aleska-2018.json. Aktualizovány profil Prasákův Gauč 00981, index míst, index eventů 2018 a čítače.
+- Počet kapel 981, míst 206, akcí 332, turné 5. Produkční import neproveden.
