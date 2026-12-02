@@ -4,7 +4,7 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Hrdinové nové fronty (HNF) – založeny eventy Zborná 1985, Punkový parník 1985, Rockfest 87, Rockfest 88 – Tvrdé jádro, Rocková bilance 88, poslední koncert v Žaláku a Live Brno-Musilka. Větve se propojují přes F.P.B., Už jsme doma, Radegast, Majklův strýček, Visací zámek a další kapely; aktuální stav je v `../../jsons/source/_research-progress.md`.
+> **Aktuální výzkumná větev (2. 12. 2026):** P.V.A. `00061` – zpracovány festivaly PUNKOVÝ ŽNĚ vol.3 `00087` a Něcobraní 2026 `00088`; připojeno 13 souvisejících hudebních profilů `00425`–`00437`. Podrobný aktuální stav a další krok jsou v `../../jsons/source/_research-progress.md`. Předchozí větev HNF `00402` je pozastavena, její data zůstávají zachována.
 >
 > **Navazující pořadí:** po dokončení tříhranné cesty HNF pokračovat podle otevřených úkolů a doložených vazeb; Bon Pari, Soukromey pozemek a IQ:60 zůstávají dalšími historickými kořeny.
 >
@@ -1685,3 +1685,12 @@ Aktuální počty indexovaných záznamů: 422 kapel (poslední ID 00424), 60 m�
 Radegast `00404` má doplněny tři koncerty z roku 1985: Valašské Meziříčí (`00084`), Havířov (`00085`) a Stará Lysá (`00086`). ČT BIGBÍT potvrzuje města, přesné dny a venue neuvádí.
 
 Aktuální počty indexovaných záznamů: 422 kapel (poslední ID 00424), 60 míst (poslední ID 00060), 86 akcí (poslední ID 00086), 2 turné. Produkční import neproveden.
+
+
+## P.V.A. – první koncertní vazby 2026 (2. 12. 2026)
+
+- P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3, 9. 5. 2026, Žerovice (`00087`) → osm dalších hudebních účinkujících `00425`–`00432`.
+- P.V.A. `00061` → Něcobraní 2026, 20. 6. 2026, Hostinec Pod Kopcem, Plzeň-Božkov (`00088`) → pět dalších hudebních účinkujících `00433`–`00437`.
+- Nová místa: Letní parket Žerovice `00061`; Hostinec Pod Kopcem `00062`.
+- Profil P.V.A. doplněn o sestavu Majkl, Kochy, Přemek a vydání 2016, 2020 a 2021 podle Bandzone.
+- Další krok: zpracovat zbytek koncertního archivu Plzeňské hudby (2010–2026), deduplikovat festivaly a koncerty a dohledat celé line-upy a venues.
