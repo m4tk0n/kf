@@ -113,7 +113,7 @@ Používají se pouze oddělené typové indexy:
 
 ## Další konkrétní krok
 
-Pokračovat v rozšiřování hran z nových akcí a účastníků: z MACHI 50 prověřit další koncertní vazby Nežfaleš a Totálního nasazení a z míst ověřit další relevantní akce. DERATIZAČNÍ ZOO TOUR 2026 je zpracováno jako pět doložených zastávek; z těchto eventů se dále nepokračuje nad třetí hranou. Každá nově nalezená prioritní kapela případně dostane samostatnou výchozí větev s limitem tří hran.
+Další konkrétní krok: z větve MACHI 50 → Nežfaleš → Upside Down!cz Fest no.2 (17. 10. 2026, Litomyšl, Music club Kotelna) ověřit kompletní line-up a profily všech českých/slovenských kapel; festival uvádí Znouzectnost, Vision Days, Proti Směru, Tragedis, V.V.Ú., Nežfaleš, Existence nové doby, Sex Deviants a I.Z.S. Poté navázat na doložené listopadové koncerty Nežfaleš s Houbou. Zdroje pro otevřenou rešerši: https://www.nezfales.cz/shows/upside-down-fest-2026/ a https://hajenka-budislav.litomysl.cz/kalendar_akci/2026_10_17_upside_down_cz_fest_no_2. Festivalový event zatím nebyl založen, protože je nutné nejprve ověřit a propojit celý line-up. DERATIZAČNÍ ZOO TOUR 2026 je zpracováno jako pět doložených zastávek; z těchto eventů se dále nepokračuje nad třetí hranou. Každá nově nalezená prioritní kapela případně dostane samostatnou výchozí větev s limitem tří hran.
 
 ## Pravidla pokračování
 
