@@ -7,7 +7,7 @@
   "aliases": [],
   "city": "Jindřichův Hradec",
   "country": "CZ",
-  "formed": null,
+  "formed": 2008,
   "genres": [
     "folk punk",
     "punk rock"
@@ -25,10 +25,17 @@
   ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Jihočeská folk-punková kapela z Jindřichova Hradce. Oficiální web ji popisuje jako punk-rockovou skupinu působící déle než patnáct let. Přesný rok vzniku a úplná historická sestava nebyly zatím bezpečně potvrzeny."
+    "period": "2008-",
+    "text": "Jihočeská folk-punková kapela z Jindřichova Hradce. Podle Hudební knihovny vznikla 4. 4. 2008 v Lodhéřově a v létě 2008 odehrála první veřejné vystoupení v místním kulturním domě. Oficiální web ji popisuje jako folk-punkovou skupinu působící v klubech a na festivalech v ČR i zahraničí."
   },
-  "first_concert": null,
+  "first_concert": {
+    "date": null,
+    "period": "léto 2008",
+    "event_name": null,
+    "city": "Lodhéřov",
+    "venue_id": null,
+    "note": "První veřejné vystoupení v místním kulturním domě; přesný den ani konkrétní sál nejsou doloženy."
+  },
   "discography": [
     {
       "year": 2010,
@@ -40,6 +47,30 @@
       "year": 2013,
       "title": "Za tím si stůj",
       "format": "CD",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "Poselství",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2016,
+      "title": "Když punkáči stárnou",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Commedia Dellarte",
+      "format": "SINGLE",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Den blbec",
+      "format": "SINGLE",
       "reissue": false
     },
     {
@@ -67,38 +98,24 @@
       "reissue": false
     },
     {
-      "year": 2022,
-      "title": "Poštovní známka",
-      "format": "SINGLE",
-      "reissue": false
-    },
-    {
-      "year": 2023,
-      "title": "Hádanka",
-      "format": "SINGLE",
-      "reissue": false
-    },
-    {
       "year": 2023,
       "title": "Periferie",
       "format": "CD",
-      "reissue": false
-    },
-    {
-      "year": 2023,
-      "title": "15 y.o.",
-      "format": "SINGLE",
       "reissue": false
     }
   ],
   "sources": [
     {
       "url": "https://tragedis.cz/v2/modules/all/all.php",
-      "note": "Oficiální web, žánr a katalog alb a singlů."
+      "note": "Oficiální katalog alb a tracklistů."
     },
     {
-      "url": "https://www.stagezone.cz/kapely/tragedis",
-      "note": "Doplňující katalog vydání."
+      "url": "https://bandzone.cz/tragedis?at=postList&np=1",
+      "note": "Samostatné singly a jejich roky; rozlišení singlů od skladeb z alb."
+    },
+    {
+      "url": "https://www.hudebniknihovna.cz/tragedis.html",
+      "note": "Vznik 4. 4. 2008 v Lodhéřově a první veřejné vystoupení v létě 2008."
     }
   ]
 }
