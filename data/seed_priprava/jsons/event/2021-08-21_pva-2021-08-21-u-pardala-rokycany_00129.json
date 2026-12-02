@@ -90,6 +90,18 @@
         "price",
         "bands"
       ]
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=4413",
+      "role": "secondary",
+      "note": "Archiv Nízké úrovně nezávisle potvrzuje 21. 8. 2021 line-up Kullt Sklla, Nízká úroveň, P.V.A. a Zputnik, místo U Pardála a začátek 17:00.",
+      "supports": [
+        "date",
+        "time_start",
+        "city",
+        "venue_key",
+        "bands"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -98,6 +110,7 @@
   "verification_level": "secondary_archive",
   "checked_at": "2026-12-02",
   "notes": [
-    "Archivní zdroj řadí záznam mezi odehrané koncerty."
+    "Archivní zdroj řadí záznam mezi odehrané koncerty.",
+    "Archiv Nízké úrovně potvrzuje tentýž záznam; nový duplicitní event nebyl vytvořen."
   ]
 }
