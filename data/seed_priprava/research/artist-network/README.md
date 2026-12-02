@@ -1958,3 +1958,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Bajkazyl je existující venue `00113`; neduplikováno.
 - Další kandidátní koncerty Haters z 14. 3., 25. 4. a 20. 11. 2026 jsou zaznamenány v hlavním research progressu a čekají na kompletní zpracování lineupů a míst.
 - Hloubka výzkumu zůstává maximálně 3 hrany. Produkční import neproveden.
+
+### Haters – další koncertní vazby (2. 12. 2026)
+
+- Event `00174`: Punk & hardcore v klubu Ve Zdi, Zábřeh, 14. 3. 2026; Haters, Ztracená generace, Punkce, Existence nové doby. Venue `00121`.
+- Event `00175`: Klobouk GRIND/PUNK Birthday Party, Klub Rockle, České Budějovice, 25. 4. 2026; Haters, Alien fucker, Carnal Diafragma, Legalizace music, Flaška visočini. Venue `00122`.
+- Event `00176`: 20 let v Kriminále…, Na Střelnici, Uničov, 20. 11. 2026; Haters, Kriminalität, Šrouby, Ravage of Age. Venue `00123`.
+- Nové profily účinkujících `00542–00549`; neověřené údaje zůstávají null/unclassified.
+- Akce jsou vedeny jako occurred podle archivních listingů, vazby účinkujících však zůstávají announced do post-event ověření.
+- Indexy a čítače ověřeny bez duplicit; produkční import neproveden.
