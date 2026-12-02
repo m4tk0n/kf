@@ -35,7 +35,7 @@
   ],
   "description": {
     "period": null,
-    "text": "Hudební program Tattoo Session Silesia 2016 v kostele sv. Václava v Opavě. Organizátor v pozvánce z 19. 8. 2016 avizoval vystoupení Baby Secondhand v sobotu v podvečer. Ročník se konal 7.–8. 10. 2016; sobotní termín připadá na 8. 10. Čas vystoupení není doložen."
+    "text": "Hudební program Tattoo Session Silesia 2016 v kostele sv. Václava v Opavě. Organizátor v pozvánce z 19. 8. 2016 avizoval vystoupení Baby Secondhand v sobotu v podvečer. Ročník se konal 7.–8. 10. 2016; sobotní termín připadá na 8. 10. Čas vystoupení není doložen. Další samostatná stránka pořadatele „Kabaret punk-rock v kostele“ rovněž představuje kapelu v programu ročníku 2016; ani ta však není zpětným potvrzením odehraného setu. Proto zůstává stav announced."
   },
   "urls": [
     {
@@ -45,6 +45,10 @@
     {
       "type": "event_date_reference",
       "url": "https://www.tattoomania.cz/bekus-art-style-s-r-o-c74.htm"
+    },
+    {
+      "type": "organizer_article",
+      "url": "https://www.tattoo-silesia.com/kabaret-punk-rock-v-kostele/"
     }
   ],
   "sources": [
@@ -64,6 +68,16 @@
       "supports": [
         "date_from",
         "venue_key"
+      ]
+    },
+    {
+      "url": "https://www.tattoo-silesia.com/kabaret-punk-rock-v-kostele/",
+      "note": "Samostatná stránka pořadatele s názvem „Kabaret punk-rock v kostele“ představuje Baby Secondhand jako součást hudebního programu Tattoo Session 2016. Jde o pozvánku/představení kapely před akcí, nikoli o zpětný report potvrzující odehrání.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "description",
+        "event_status"
       ]
     }
   ],
