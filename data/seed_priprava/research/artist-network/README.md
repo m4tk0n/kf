@@ -2829,3 +2829,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: https://trebicsky.denik.cz/volny-cas/tipy-na-vikend-letni-kino-traktromanie-vlaky-pout-nohejbal-20250717.html; https://www.dojihlavy.cz/akce/festival-malych-pivovaru-jihlavska-2025; https://www.jihlavska.drbna.cz/kultura/28827-tipy-na-vikend-v-jihlave-bude-jelen-v-lukach-minipivovary-a-v-simanove-veterani.html; https://www.vlukach.cz/akce.php?akid=416&coid=&den=7&kdeid=&kdoid=&mes=5&rok=2025&vps=2.
 - Čítače: band 955, venue 191, event 298, tour 5. Produkční import neproveden.
 - Další krok: Holba Rock na grilu 2025 (25.–26. 7.), následně Brutal Assault, Rockové sady a GOTHIC IGLAU.
+
+
+## XIII. století – Festival malých pivovarů Jihlavska 2025 (19. 7. 2025)
+
+- Event `00298`: **Festival malých pivovarů Jihlavska 2025**, 19. 7. 2025 od 14:00, areál za zdravotním střediskem, Luka nad Jihlavou; existující venue `00176` (náměstí 9. května 675, GPS 49.37259601922739, 15.701608270262989). Vstupné 150 Kč.
+- Třebíčský deník uvádí pět účinkujících: KISS Czech Company, Morava, Pefr Jam, Vigo a XIII. století. XIII. století vystoupilo od 20:00; následující video-report „Na Festivalu minipivovarů v Lukách zahrálo XIII. století“ potvrzuje skutečné odehrání. Ostatní čtyři účasti zůstávají announced bez individuálního post-event důkazu.
+- Znovu použity profily XIII. století `00810`, Vigo `00850` a Morava `00851`; založeny plné profily KISS Czech Company `00954` a Pefr Jam `00955`. Profil Vigo zůstává pod existujícím ID/key; nebyl přejmenován ani odstraněn.
+- Zdroje: https://trebicsky.denik.cz/volny-cas/tipy-na-vikend-letni-kino-traktromanie-vlaky-pout-nohejbal-20250717.html; https://www.dojihlavy.cz/akce/festival-malych-pivovaru-jihlavska-2025; https://www.darkzin.cz/archiv-probehlych-akci/festival-malych-pivovaru-jihlavska/; https://jihlavska.drbna.cz/kultura/28827-tipy-na-vikend-v-jihlave-bude-jelen-v-lukach-minipivovary-a-v-simanove-veterani.html.
+- Čítače: band 955, venue 191, event 298, tour 5. Produkční import neproveden.
+- Další krok: Holba Rock na grilu 2025, 25.–26. 7., letiště Opava–Kylešovice.
