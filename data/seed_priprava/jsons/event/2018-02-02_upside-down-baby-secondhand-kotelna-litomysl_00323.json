@@ -1,0 +1,80 @@
+{
+  "type": "event",
+  "id": "00323",
+  "key": "event-upside-down-baby-secondhand-kotelna-litomysl-2018-02-02",
+  "name": "Upside Down!cz + Baby Secondhand – Music Club Kotelna",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2018-02-02",
+  "date_from": "2018-02-02",
+  "date_to": "2018-02-02",
+  "city": "Litomyšl",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00019",
+  "venue_key": "venue-music-club-kotelna",
+  "price": "130 Kč",
+  "time_start": "20:00",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00010",
+      "band_key": "band-upside-down-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2018-02-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2018-02-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Koncert kapel Upside Down!cz a Baby Secondhand s následnou afterparty s DJ Saurusem. Oficiální městský měsíční program Litomyšle uvádí 2. 2. 2018 ve 20:00 v Music Clubu Kotelna a vstupné 130 Kč. Zpětné potvrzení skutečného odehrání koncertu nebylo zatím nalezeno."
+  },
+  "urls": [
+    {
+      "type": "municipal_calendar",
+      "url": "https://www.litomysl.cz/soubor/1517476508407_lilie_2018_02.pdf#page=13"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.litomysl.cz/soubor/1517476508407_lilie_2018_02.pdf#page=13",
+      "note": "Oficiální měsíčník města Litomyšle, únor 2018, uvádí 2. 2. ve 20:00 koncert Upside Down!cz + Baby Secondhand v Music Clubu Kotelna, vstupné 130 Kč.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_city_calendar",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Městský program dokládá plánovanou akci, nikoli její uskutečnění. Event i účast obou kapel zůstávají announced/listed, dokud nebude nalezen post-event důkaz."
+  ]
+}
