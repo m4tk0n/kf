@@ -1089,3 +1089,7 @@ Další nalezené kandidátní akce Haters, které je nutné dále zpracovat vč
 - 14. 2. 2026 – zrušená akce v Bajkazylu již uložena jako event 00173.
 
 Produkční import neproveden.
+
+### Dodatečné post-event potvrzení protestu proti SPD
+
+Anarchistická revue Existence 1/2026, s. 4: https://www.afed.cz/download/Existence_1_2026.pdf#page=4 – článek potvrzuje, že Fosgen uskutečnil protestní hudební happening na trávníku opodál pódia během projevu Tomia Okamury a cituje prohlášení kapely F.O.S.GEN. Tím je účast na eventu 00170 potvrzena i nezávislým post-event textem; vazba zůstává confirmed_performed. Záznam eventu i profil kapely doplněny o tento zdroj.
