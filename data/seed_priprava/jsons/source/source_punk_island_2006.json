@@ -266,5 +266,28 @@
     "http_status": null,
     "content_hash": null,
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2006-punkgen-photos",
+    "url": "https://punkgen.sk/fotky.php?year=2006",
+    "domain": "punkgen.sk",
+    "title": "Punkgen – fotogalerie 2006",
+    "source_type": "historical_photo_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-5-dobrohost-2006",
+        "entity_type": "event",
+        "field_name": "date;venue",
+        "evidence": "Fotogalerie označuje Punk Island V. jako 14.–15. 7. 2006, což je v rozporu s koncertním archivem a dobovým programem 21.–22. 7. 2006."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Datum fotografie není přijato jako datum eventu bez dalšího potvrzení."
   }
 ]
