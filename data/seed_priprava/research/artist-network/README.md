@@ -2455,3 +2455,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroj byl přidán do profilu Bez Šance i eventu 00198. Počet stavů se nemění: 22 confirmed_performed, 1 not_performed, 29 announced.
 - Zdroj: https://bandzone.cz/bezsance?at=info.
 - Produkční import neproveden.
+
+
+## HNF – pravidlo covidového období a návaznost XIII. století (2. 12. 2026)
+
+- Na výslovný pokyn se koncertní roky 2019–2022 vynechávají; nezakládat z nich koncertní eventy ani doplňovat účasti. Důvodem je covidové období a rušené/přesouvané koncerty.
+- Pokračovat historickou sítí HNF 1985–1988 a následně samostatnou koncertní historií XIII. století od roku 2023.
+- Doložena nástupnická/personální vazba HNF → XIII. století: nová skupina vznikla roku 1990 z HNF a pokračovali v ní bratři Petr a Pavel Štěpánovi. Kapely zůstávají samostatnými entitami.
+- Založen profil XIII. století `00810`; vazba `successor_band` je uvedena v obou profilech. Hloubka výzkumu nejvýše 3 hrany, produkční import zakázán.
+- Další krok: od roku 2023 prověřit koncertní archiv XIII. století, nejprve ročníky 2023–2025; z každé akce doplnit doložený line-up a místo, bez automatického přebírání neověřených účastí.
