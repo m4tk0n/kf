@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Buřinky II `00411` → Marcel Club / Hospoda Na hřišti `00146`, Ostrava-Třebovice, rok 1998; přesné datum není doloženo. Předchozí dokončená akce: Festival/Noc mrtvých kapel `00145` (4. 7. 2003, Tenisák, Děhylov).
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → koncert Staré pušky, Krang a Dafy and the Rafters, 15. 2. 2025, Barrák Music Club, Ostrava, event `00152`.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Buřinky II `00411` → koncert v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích (1998; datum a přesná adresa neznámé), poté koncertní body v Rockhillu, C5 a Žaláku (Pogo). Dokončené akce: `00143`, `00144` a `00145`; noví účinkující třetí hrany `00508`–`00513` se v této větvi dále nerozvíjejí.
+- **Aktivní větev:** Staré pušky `00049` → koncertní historie před rokem 2026 a navazující účinkující, maximálně 3 hrany. Buřinky II `00411` a P.V.A. `00061` zůstávají v pozastavených větvích; jejich otevřené úkoly jsou zachovány.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 511 | `00513` |
-| Místa | 101 | `00101` |
-| Akce | 135 | `00146` |
+| Kapely | 519 | `00519` |
+| Místa | 104 | `00104` |
+| Akce | 140 | `00152` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=513`, `venue=101`, `event=146`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=519`, `venue=104`, `event=152`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -913,3 +913,15 @@ Nová místa: Parket pod hradem, Vlčtejn `00102`; Letní kino, Hrádek u Rokyca
 Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 516 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00518, venue 00104, event 00151, tour 00002. Produkční import neproveden.
 
 Další krok: pokračovat koncertní historií Nízké úrovně v letech 2021–2024, deduplikovat ji proti existujícím eventům 00126–00151 a následně prověřit festivalové archivy P.V.A. 2010–2024. Nové prioritní kořeny Inekafe a Soukromey pozemek zařadit do fronty po dokončení této větve.
+
+
+## Staré pušky 00049 → Barrák Music Club, 15. 2. 2025 (2. 12. 2026)
+
+- Z oficiálního archivu Barrák Music Clubu doplněn koncert **Staré pušky, Krang, Dafy and the Rafters**, sobota 15. 2. 2025, začátek 19:00, Barrák Music Club, Ostrava.
+- Nový event `00152`, roční index `_index_event_2025.json`; použita existující venue Barrák Music Club `00098`.
+- Nový úplný profil Krang `00519`: česká čtyřčlenná skatepunková kapela z Valašska, vznik 2015, členové Dan, Henny, Stanley a Gabo; doplněna čtyři studiová alba 2015–2024. Dafy and the Rafters `00113` a Staré pušky `00049` zůstávají existujícími profily.
+- Source profil `source_stare_pusky_network_2026.json` rozšířen o archiv Barráku a profil Krang na SoundCzech. Aktualizovány profily Starých pušek a Dafy and the Rafters, oba typové indexy a čítače.
+- Hloubka: Staré pušky → koncert → Krang / Dafy and the Rafters (3 hrany). Historie těchto účinkujících se v této větvi dále nerozvíjí.
+- Event i nový profil zůstávají `pending`. Produkční import neproveden.
+
+Další krok: pokračovat archivními a oficiálními koncertními zdroji Starých pušek v letech 2024–2025; zvlášť rozpracovat potvrzené zastávky STARÝ NEŽ tour 2025 a úplný program Staré pušky festivalu 2025.
