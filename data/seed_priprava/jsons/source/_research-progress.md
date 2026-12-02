@@ -1229,3 +1229,12 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Dobová reportáž Mašurkovské podzemné 1/87 výslovně zmiňuje pražského jmenovce Der Sos Fosgen. Polská kapela a pražský jmenovec jsou proto samostatné historické identity; pražský jmenovec zůstává neidentifikován: https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=6.
 - Profil `00581` není propojen s žádnou událostí a není sloučen se současnou pražskou F.O.S.GEN. `00514`. Polská koncertní historie se dále nerozšiřuje, protože je mimo geografický rozsah CZ/SK seedu.
 - Aktuální počet kapel: 575; poslední ID `00581`. Produkční import neproveden.
+
+
+### Rešerše pražského jmenovce Fosgen z roku 1987 (2. 12. 2026)
+
+- Znovu otevřen historický odkaz z `Mašurkovské podzemné 1/87`. OCR na s. 6 (PDF strana s reportáží „Jak bylo letos v Jarocinu“) ukazuje, že text popisuje polský festival Jarocin 5. 8. 1987 a vystoupení polské kapely DER SOS FOSGEN. Věta „ani nevím jak se líbila pražskému jmenovci“ je autorská poznámka k existenci jmenovce v Praze; neobsahuje jeho plný název, členy, adresu, koncert ani výslovné potvrzení, že šlo o samostatnou kapelu.
+- Veřejné vyhledávání variant Fosgen / FOSGEN s Prahou, českým punkem a roky 1986–1988 nepřineslo další nezávislý záznam, který by šlo bezpečně přiřadit pražskému jmenovci. Zatím proto nezakládám další band profil ani koncertní vazby.
+- Nalezen samostatný, ale zjevně jiný výskyt přezdívky Fosgen: historie kapely Našrot vzpomíná na Jindřicha Svobodu, přezdívaného Fosgen, jako na kamaráda havlíčkobrodské undergroundové scény, který navštěvoval koncerty Křečových žil a Našrotu. Zdroj neříká, že šlo o pražského jmenovce, ani že byl členem kapely; neztotožňovat jej s hledaným subjektem.
+- Zdroje: https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=6 ; https://www.nasrot.cz/page/historie-2012-2014/s61.aspx ; https://www.nasrot.cz/tisk/30-let-nasrot-vagabundi-v-kozenejch-bundach-nezkraceny-rozhovor-pro-headliner-brezen-2018/s31n1294.aspx
+- Stav identity: polský SOS Fosgen `00581` a současný F.O.S.GEN. `00514` zůstávají oddělené; pražský jmenovec z roku 1987 zůstává neidentifikovaný. Další krok: hledat v dalších číslech samizdatových fanzinů a dobových soupisech pražských kapel; prioritně ověřit, zda jmenovec byl kapela, nebo přezdívka jednotlivce.
