@@ -232,5 +232,101 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-funkce-loud-undrground-2026",
+    "url": "https://bandzone.cz/koncert/560388-2026-04-10-funkcesroubu-hospoda-u-datla",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Loud Undrground – Blatná 10. 4. 2026",
+    "source_type": "event_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-funkce-sroubu-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Funkce šroubu vystupuje 10. 4. 2026 v Blatné s KAKKTUS a Commodore 64."
+      },
+      {
+        "entity_key": "band-kakktus-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "KAKKTUS je uveden v line-upu koncertu."
+      },
+      {
+        "entity_key": "band-commodore-64-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Commodore 64 je uveden v line-upu koncertu."
+      },
+      {
+        "entity_key": "venue-hospoda-u-datla-blatna",
+        "entity_type": "venue",
+        "field_name": "name;address",
+        "evidence": "Listing uvádí Hospodu U Datla, Nádražní 633, Blatná."
+      },
+      {
+        "entity_key": "event-loud-undrground-blatna-2026-04-10",
+        "entity_type": "event",
+        "field_name": "date;time_start;bands;venue",
+        "evidence": "Detail akce potvrzuje datum, čas, line-up a místo."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-kakktus-bandzone",
+    "url": "https://bandzone.cz/kakktus",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "KAKKTUS – Bandzone",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-kakktus-cz",
+        "entity_type": "band",
+        "field_name": "name;city;genres;description",
+        "evidence": "Profil kapely uvádí Šternberk, punk-rock'n'roll a zveřejněnou diskografii."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-commodore64-bandzone",
+    "url": "https://bandzone.cz/commodore64",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Commodore 64 – Bandzone",
+    "source_type": "band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-commodore-64-cz",
+        "entity_type": "band",
+        "field_name": "name;city;genres;description",
+        "evidence": "Profil uvádí Strakonice, hardcore punk, založení 2013 a původ členů."
+      }
+    ],
+    "notes": null
   }
 ]
