@@ -2391,3 +2391,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://www.jiripetrak.cz/cs/altros-rockfest-2025-25-rocnik-1979/; https://www.cklovos.cz/aktuality/altros-rockfest-oslavil-%C4%8Dtvrt-stolet%C3%AD-obrovskou-%C3%BA%C4%8Dast%C3%AD; https://www.darkzin.cz/archiv-probehlych-akci/altros-rockfest-2025-vol-25-/; https://neuroll.cz/gigs/?played=1; https://dnesek.lovosice.com/wp-content/archiv/2025/2507.pdf#page=13.
 - Čítače: band 953, venue 191, event 297, tour 5. Produkční import neproveden.
 - Další krok: Festival malých pivovarů Jihlavska 19. 7. 2025.
+
+
+## XIII. století – Festival malých pivovarů Jihlavska 2025 (19. 7. 2025)
+
+- Založen event `00298`: **Festival malých pivovarů Jihlavska 2025**, 19. 7. 2025 od 14:00, areál za zdravotním střediskem v Lukách nad Jihlavou; znovu použita venue `00176` a její GPS 49.37259601922739, 15.701608270262989.
+- Předakční program Třebíčského deníku uvádí pět kapel: KISS Czech Company, Morava, Pefr Jam, Vigo a XIII. století. XIII. století mělo vystoupit od 20:00; vstupné 150 Kč. Kalendář DoJihlavy potvrzuje začátek ve 14:00 a místo.
+- Následný video-report Třebíčského deníku výslovně uvádí „Na Festivalu minipivovarů v Lukách zahrálo XIII. století“ a potvrzuje jeho vystoupení. XIII. století je confirmed_performed; ostatní čtyři účasti zůstávají announced.
+- Založeny profily `00954` KISS Czech Company (Vysočina, vznik 2000, název od 2004) a `00955` Pefr Jam (Třebíč, vznik 2012). Existující profily `00850` Vigo (Jihlava, vznik 1998) a `00851` Morava (Třebíč, vznik 1987) znovu použity a propojeny s akcí; XIII. století `00810` znovu použito.
+- Zdroje: https://trebicsky.denik.cz/volny-cas/tipy-na-vikend-letni-kino-traktromanie-vlaky-pout-nohejbal-20250717.html; https://www.dojihlavy.cz/akce/festival-malych-pivovaru-jihlavska-2025; https://www.jihlavska.drbna.cz/kultura/28827-tipy-na-vikend-v-jihlave-bude-jelen-v-lukach-minipivovary-a-v-simanove-veterani.html; https://www.vlukach.cz/akce.php?akid=416&coid=&den=7&kdeid=&kdoid=&mes=5&rok=2025&vps=2.
+- Čítače: band 955, venue 191, event 298, tour 5. Produkční import neproveden.
+- Další krok: Holba Rock na grilu 2025 (25.–26. 7.), následně Brutal Assault, Rockové sady a GOTHIC IGLAU.
