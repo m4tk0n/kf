@@ -137,7 +137,7 @@ Doplněno osm koncertů P.V.A. z let 2018–2019 (eventy `00118`–`00125`) s li
 - Event 00137, key event-do-konce-dulezita-in-formace-nizka-uroven-2020-02-15-tene: jsons/event/2020-02-15_do-konce-dulezita-in-formace-nizka-uroven_00137.json.
 - Source: jsons/source/source_pva_branch_dulezita-in-formace_2020.json.
 - Aktualizovány typové indexy kapel, míst a eventů 2020 a čítače.
-- Čítače po uložení: 507 kapel, 93 míst, 137 akcí, 2 turné.
+- Indexované počty po uložení: 505 kapelních profilů, 93 míst, 126 akcí, 2 turné. Nejvyšší přidělená ID: band 00507, venue 00093, event 00137. Čítače ID řad v _counters.json: 507 / 93 / 137 / 2.
 - Produkční import neproveden; nové záznamy pending.
 
 ### Další přesný krok
