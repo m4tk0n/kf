@@ -475,5 +475,28 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Časový rozpor mezi archivem kapely a programem festivalu."
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2008-punkgen-photos",
+    "url": "https://punkgen.sk/fotky.php?year=2008",
+    "domain": "punkgen.sk",
+    "title": "Punkgen – fotogalerie 2008",
+    "source_type": "historical_photo_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-7-dobrohost-2008",
+        "entity_type": "event",
+        "field_name": "date;venue",
+        "evidence": "Fotogalerie označuje Punk Island VII. jako 17.–18. 7. 2008; dobový program Punk Portálu a archiv The Fialky uvádějí 18.–19. 7. a 19. 7."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Datumová neshoda zůstává otevřená."
   }
 ]
