@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 27 confirmed_performed, 1 not_performed, 37 announced z 65 setů.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 29 confirmed_performed, 1 not_performed, 35 announced z 65 setů.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -2028,3 +2028,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Kontrolní validace: 65 eventových vazeb, žádné duplicitní ID v `bands[]`, všechny odkazy na kapely existují v `_index_band.json`, pořadí `order` je souvislé 1–65. Čítače: band 841, venue 173, event 266, tour 5.
 - Censorshit (`00651`) i ostatní dosud neověřené účasti zůstávají `announced`; samotný oficiální plakát potvrzuje plánovaný program, nikoli odehrání. Další krok: pokračovat post-event kontrolou zbývajících 37 účastí `announced`, prioritně Censorshit. Rok 2021 nezačínat; produkční import neproveden.
 - Zdroje: https://podparou.cz/novinky/detail/id/2377; https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png; https://collaborate.darkzin.cz/shlednute-kapely/barbar-punk/; https://www.darkzin.cz/shlednute-kapely/totalni-nasazeni/.
+
+
+## Fest Pod Parou 2022 – další dvě potvrzené účasti (2. 12. 2026)
+
+- Vlastní archivy proběhlých koncertů Bandzone za rok 2022 uvádějí Fest podparou 2022 v Trutnově u **Bloody Mary** (`00443`) a **Malomocnosti Prázdnoty** (`00053`). Obě účasti byly změněny na `confirmed_performed`.
+- Přesné sloty podle oficiálního plakátu: Bloody Mary 29. 7. 2022, 12:50, Stage A; Malomocnost Prázdnoty v pátečním festivalovém programu 29. 7. 2022, 00:40, Stage A. Čas po půlnoci zůstává přiřazen k festivalovému dni označenému na plakátu.
+- Zdroje byly doplněny do obou profilů i eventu `00198`; založeny source profily `source_bloody-mary_fest_pod_parou_2022.json` a `source_malomocnost-prazdnoty_fest_pod_parou_2022.json`.
+- Aktuální kontrolní součet eventu: **29 confirmed_performed, 1 not_performed (Muerti), 35 announced z 65 setů**.
+- Další krok: pokračovat post-event kontrolou zbývajících 35 oznámených účastí, prioritně Censorshit (`00651`) a dále Záviš, Našrot a další nově doplněné páteční Stage A kapely. Rok 2021 nezačínat; produkční import neproveden.
+- Zdroje: https://bandzone.cz/bloodymary?at=gig&cd=1&gy=2022; https://bandzone.cz/malomocnostprazdnoty?at=gig&gy=2022.
