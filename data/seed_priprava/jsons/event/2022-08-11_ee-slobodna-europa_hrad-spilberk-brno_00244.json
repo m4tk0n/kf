@@ -1,0 +1,88 @@
+{
+  "type": "event",
+  "id": "00244",
+  "tour_id": null,
+  "key": "event-ee-slobodna-europa-hrad-spilberk-brno-2022-08-11",
+  "name": "E!E a Slobodná Európa – Hrad Špilberk",
+  "event_type": "concert",
+  "date": "2022-08-11",
+  "date_from": "2022-08-11",
+  "date_to": "2022-08-11",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00160",
+  "venue_key": "venue-hrad-spilberk-hlavni-nadvori-brno-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-08-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00051",
+      "band_key": "band-slobodna-europa-sk",
+      "name": "Slobodná Európa",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-08-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-08-11",
+    "text": "Koncert E!E a Slobodné Európy na hlavním nádvoří hradu Špilberk v Brně. Detail Bandzone uvádí datum, místo a obě kapely; čas a vstupné nebyly uvedeny."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/527850-2022-08-11-ee-hrad-spilberk-hlavni-nadvori"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/527850-2022-08-11-ee-hrad-spilberk-hlavni-nadvori",
+      "note": "Detail koncertu uvádí 11. 8. 2022, Hrad Špilberk – hlavní nádvoří v Brně a účinkující E!E a Slobodná Európa.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022",
+      "note": "Archiv proběhlých koncertů E!E uvádí 11. 8. 2022 v Brně, Hrad Špilberk – hlavní nádvoří.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_bandzone_event_detail_and_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E je confirmed_performed; Slobodná Európa je zatím announced podle detailu koncertu. Čas a vstupné nejsou doloženy."
+  ]
+}
