@@ -3062,3 +3062,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nová místa `00225–00230`: Le Garage Noir, Auto Da Fé, Woko klub, Klub Sadov, Restaurace U Hošků, Southock Rock Café.
 - Všechny nové účasti zůstávají announced, bez nezávislého potvrzení odehraných setů.
 - Čítače: band 1072, venue 230, event 364. Produkční import neproveden.
+
+
+## Plexis – Tři sestry 37 let Open Air 2022
+
+- Event `00365`: Tři sestry 37 let - Open Air 2022, fotbalové hřiště u Erpetu `00231`, Praha, 20.–21. 5. 2022.
+- Oficiální pořadatel a Ticketstream uvádějí Plexis v programu; konkrétní den setu zůstává neznámý, účast announced.
+- Pořadatel 21. 5. oznámil náhradu Pirates Of The Pubs kapelou Zputnik; Pirates not_performed, Zputnik announced. Ešus zahájil sobotní program v 13:10.
+- Čítače: band 1072, venue 231, event 365. Produkční import neproveden.
