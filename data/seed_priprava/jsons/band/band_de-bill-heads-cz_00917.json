@@ -1,0 +1,94 @@
+{
+  "type": "band",
+  "id": "00917",
+  "key": "band-de-bill-heads-cz",
+  "identity_id": "00917",
+  "name": "De Bill Heads",
+  "aliases": [],
+  "city": "Turnov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1996,
+  "genres": [
+    "pub rock",
+    "hard rock",
+    "rock"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://www.czechmusic.net/band.php?id=1746-De-Bill-Heads&lang=CZ"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.debillheads.cz/diskografie/"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1996–současnost",
+    "text": "Turnovská pubrocková kapela aktivní od roku 1996. Její repertoár stojí na přímočarém rocku, českých textech a nadhledu. Vydala alba Kalíme, Perpetuum De Bille, Na plný kule!, Mockba Nostra a Superhero."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 1996,
+      "title": "Kalíme",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2001,
+      "title": "Perpetuum De Bille",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2006,
+      "title": "Na plný kule!",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "Mockba Nostra",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2021,
+      "title": "Superhero",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.czechmusic.net/band.php?id=1746-De-Bill-Heads&lang=CZ",
+      "note": "CzechMusic uvádí vznik 1996 v Turnově, sestavu a první čtyři alba.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://www.debillheads.cz/diskografie/",
+      "note": "Oficiální diskografie obsahuje alba Kalíme, Perpetuum De Bille, Na plný kule, Mockba Nostra a Superhero.",
+      "role": "primary",
+      "supports": [
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen a rozšířen v návaznosti na Kamenité Čas rock fest 2025. Účast v tomto festivalu zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
