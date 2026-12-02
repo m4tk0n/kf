@@ -2216,3 +2216,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroj: https://www.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ceske-budejovice-2024/; oficiální identita a adresa klubu: https://www.mcfabrika.cz/.
 - Čítače: band 885, venue 181, event 275, tour 5. Produkční import neproveden.
 - Další krok: koncertní kandidáti XIII. století v roce 2024, začít 8. 3. Havlíčkův Brod.
+
+
+## XIII. století – klub OKO, Havlíčkův Brod (8. 3. 2024)
+
+- Založen event `00276`: **XIII. Století – Havlíčkův Brod 2024**, 8. 3. 2024 ve 20:00, klub OKO, Smetanovo nám. 30; venue `00182`.
+- Archivní detail uvádí tři účinkující: XIII. století, Výsměch? a Alvaréz Peréz. Vstupné 350 Kč předprodej / 400 Kč na místě. Časy jednotlivých setů nejsou uvedeny.
+- Existující profil Výsměch? `00811` byl znovu použit (zdroj v textu uvádí Výsměch bez otazníku); nový event-only profil `00886` založen pro Alvaréz Peréz.
+- Všechny tři účasti zůstávají announced; post-event report nebyl nalezen. Zdroje: https://www.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-havlickuv-brod-2024/; https://www.kluboko.cz/.
+- Čítače: band 886, venue 182, event 276, tour 5. Produkční import neproveden.
+- Další krok: Palác Akropolis, Praha, 23. 3. 2024.
