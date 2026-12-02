@@ -2495,3 +2495,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Kontrolní součet eventu `00198`: **41 confirmed_performed, 1 not_performed, 23 announced z 65 setů**. Žádné entity nebyly smazány ani sloučeny; žádné nové ID nebylo rezervováno. Produkční import neproveden.
 - Další krok: pokračovat zbývajícími oznámenými účinkujícími ročníku 2022, prioritně Záviš, Call the Cops, Censorshit, The Locos, Stará Puška a Zkrat (ověřit identitu); ročník 2021 nezačínat před uzavřením roku 2022.
 - Zdroje: https://podparou.cz/novinky/detail/id/2374; https://bandzone.cz/riotchaos; https://bandzone.cz/zkrat?at=info; https://bandzone.cz/flashbackhkhc/album/92889-first-class-ticket-to-resurrection.html; https://bandzone.cz/biblbroxx?at=info&cd=1; https://www.supraphonline.cz/album/544168-mejte-se-fajn; https://www.fajtfest.com/news/559-flashback-hkhc; https://archiwum.mors.ug.edu.pl/media/aktualnosci/50793/analogs_ga-ga_zielone_zabki_farben_lehre_w_uchu_28_listopada.
+
+
+## Fest Pod Parou 2022 – další ověřovací průchod účastí (2. 12. 2026)
+
+- **Perkele (00678)**: změněno z `announced` na `confirmed_performed`. Retrospektivní koncertní archiv Festivaly.eu, sekce „Verwirklichte Konzerte“, uvádí Fest Pod Parou 2022 v Trutnově 28.–30. 7. 2022 mezi odehranými koncerty kapely. Zdroj: https://festivaly.eu/de/interpreten/perkele/3576/gespielt-events. Jde o nezávislý sekundární gigography zdroj, nikoli pouze předfestivalový program.
+- Znovu prověřeny dostupné Bandzone archivy Veselí Koníci, N.V.Ú., Riot Chaos, Zkrat, Svoloč, Hannibal Lecter, Censorshit, Biblbroxx a Flashback; v načtených archivech nebyl nalezen záznam Fest Pod Parou 2022. Jejich stav zůstává `announced`.
+- U Call the Cops prověřen Concert Archives; dostupný záznam uvádí až vystoupení Pod Parou 29. 7. 2023, nikoli 2022. Pro ročník 2022 tedy nejde o důkaz.
+- Doplňkově dohledáno oficiální video Konfliktu z Trutnova 1. 8. 2022 (`https://www.youtube.com/watch?v=DvERzWZ8jBo`), které potvrzuje jejich účast; Konflikt už byl veden jako `confirmed_performed`, proto se stav nemění. Video Do řady! z 21. 8. 2022 bylo rovněž už zohledněno.
+- Stav eventu `00198`: **42 confirmed_performed, 1 not_performed, 22 announced**. Ročník 2021 zůstává uzavřený, dokud nebude 2022 dokončen.
