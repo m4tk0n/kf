@@ -1923,3 +1923,19 @@ Bylo dohledáno post-event potvrzení konkrétního vystoupení současné praž
 Založen event `00163` – „Hudbou proti SPD – protestní happening s Fosgenem“, datum 18. 9. 2025, Praha 11 – Jižní Město, bez odhadovaného času vystoupení. Nová dočasná venue `00111` – „Trávník u předvolebního jarmarku SPD“, adresa lokality roh Bajkonurské a Opatovské; přesné místo trávníku v rámci lokality není známo. Aktualizován profil kapely `00514` o přesné datum a potvrzenou koncertní vazbu. Vytvořen source profil `source_fosgen_hudbou-proti-spd-2025.json`.
 
 Tím je doloženo první konkrétní vystoupení této větve po období vzniku 2022/2023; nejde však o potvrzení, že šlo o úplně první koncert kapely. Otevřené zůstávají ostatní kandidátní koncerty 2025–2026, přesné datum prvního koncertu 2023, koncerty 2024 a bibliografické údaje k The Punkavec č. 2 a č. 10. Produkční import neproveden.
+
+
+### Fosgen / F.O.S.GEN. – prověření dalších kandidátů a fanzinu (2. 12. 2026)
+
+Další kontrola kandidátních akcí zatím nepřinesla druhé dostatečně přímé potvrzení vystoupení F.O.S.GEN., ale zpřesnila stav důkazů:
+- `7. 11. 2025 – Žlutý pes, Pardubice`: TicketLive označuje koncert Davové Psychózy jako „Již proběhlo“ a uvádí začátek 20:00; městský program Pardubic potvrzuje koncert ve Žlutém psu; Punkgen uvádí F.O.S.GEN. v line-upu. Zatím však chybí post-event doklad konkrétního setu F.O.S.GEN.; event se nezakládal.
+- `15. 11. 2025 – Hospoda Brouk, Praha`: Bandzone uvádí F.O.S.GEN. v programu od 19:45 do 20:15, ale stránka zůstává pouze oznámením koncertu bez post-event potvrzení.
+- `21. 2. 2026 – Bajkazyl, Hradec Králové`: Darkzin uvádí datum, začátek 20:00 a sestavu Nátěrová hmota, The Peacemakers a F.O.S.GEN.; obsah stránky je datován k 8. 2. 2026, tedy před akcí.
+- `23. 5. 2026 – JelenFest, Mimoň`: Mimoňský zpravodaj z května 2026 uvádí F.O.S.GEN. mezi kapelami programu; jde o předakční oznámení.
+- `5. 6. 2026 – Narozeninoví Marvini, Motol`: dohledán programový záznam, nikoli post-event potvrzení.
+- `14.–15. 8. 2026 – Vzdor Fest XII, Hostašovice`: Fobia, Czechcore, Bandzone a další programové stránky uvádějí F.O.S.GEN. v sestavě. Report SEE YOU IN HELL z 31. 8. 2026 potvrzuje, že festival proběhl, ale neuvádí konkrétně set F.O.S.GEN.; event proto zůstává nepotvrzený.
+- `6. 11. 2026 – Last Fuck Off System Generator Party, Ostrava`: dohledané stránky jsou pouze pozvánky/programové záznamy; post-event report nebo fotodokumentace setu nebyly nalezeny.
+
+K The Punkavec: oficiální shop The Fialky nabízí produkt „The PUNKAVEC“ a výslovně jej označuje jako tištěný fanzine, ale veřejná produktová stránka neuvádí číslo ani obsah. Čísla 2 a 10 a jejich obsah (rubrika Mládí vřed / rozhovor s Pudinkem) proto zůstávají neověřené; digitální kopie nebyla nalezena. Přesné datum a venue prvního koncertu v roce 2023 se rovněž nepodařilo veřejně doložit; v profilu zůstává pouze rok 2023 z dodaného podkladu.
+
+Závěr: event `00163` z 18. 9. 2025 je zatím jediné nové vystoupení F.O.S.GEN. v této větvi, které má přímou post-event reportáž potvrzující skutečné odehrání. Ostatní kandidáty ponechat mimo event index do získání přímějšího potvrzení.
