@@ -366,3 +366,14 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181 ; https://plzenskahudba.cz/mista.php?detail=15 ; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/hlaska_2_2016_final.pdf ; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf ; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_11_hlaska.pdf ; https://prazsky-magazin.cz/zpravodajstvi-prazske/praha/page/2/
 - Nový event ani profil nevznikl; existující záznamy nebyly mazány ani měněny. Počty zůstávají 979 kapel, 201 míst, 326 akcí a 5 turné. Produkční import neproveden.
 - Další krok: pokračovat v hledání dosud nedohledaných koncertů Baby Secondhand 2015–2018 a archivních fotografií/reportů k oznámeným termínům. Roky 2019–2022 vynechat dle pokynu.
+
+
+## 2. 12. 2026 – Baby Secondhand – Kolín, U Vodvárků 21. 10. 2017
+
+- Nový event 00327: „Šraňky ještě nespadly!“, 21. 10. 2017 od 18:00, klub U Vodvárků, Kolín. Bandzone archiv kapely Jednota Kolín uvádí line-up Blikající miminko, Baby Secondhand, Prasákův Gauč a Poison Sweets.
+- Zpětná fotoreportáž Svoboda.info z 22. 10. 2017 potvrzuje, že se akce v sobotu 21. 10. konala; výslovně ale uvádí pouze vystoupení Blikajícího miminka a Prasákova Gauče. Proto je event occurred, tyto dvě kapely mají confirmed_performed, Baby Secondhand zůstává pouze listed. Poison Sweets jsou uvedeni pouze v koncertním seznamu a nejsou potvrzeni reportáží; profil zatím nebyl založen.
+- Založeny plné profily Blikající miminko 00980 a Prasákův Gauč 00981. Blikající miminko: vznik 1996, přerušení činnosti 2004, obnovení 2005, demo Pokuston (2007), další návrat po pauze doložen v letech 2016–2018. Prasákův Gauč: vznik 2013, alba Kluci z Kolína (2016), Je to romantika... (2018), to snad není pravda.... (2021), Lásky pytel (2025) a tři rané singly z roku 2015.
+- Založeno místo U Vodvárků 00202; ověřena adresa Veltrubská 330, 280 02 Kolín a GPS 50.0337, 15.203417.
+- Zdroje: https://bandzone.cz/jednotakolin?at=gig&cd=1&gy=2017 ; https://www.svoboda.info/galerie/party/priznivci-punku-si-prisli-na-sve-u-vodvarku/ ; https://www.darkzin.cz/kluby-cesko/u-vodvarku/ ; https://bandzone.cz/blikajicimiminko ; https://www.punk.cz/index.asp?menu=602&record=5123 ; https://bandzone.cz/prasakuvgauc
+- Aktualizovány profily Baby Secondhand, Blikající miminko a Prasákův Gauč, event 00327, venue 00202, zdrojový soubor, indexy kapel/míst/eventů 2017 a čítače. Nové počty: 981 kapel, 202 míst, 327 akcí, 5 turné. Produkční import neproveden.
+- Otevřený bod: ověřit, zda Baby Secondhand na akci skutečně vystoupili; zpětný článek je nezmiňuje. Dále rozvíjet třetí hranu pouze v rozsahu koncertní historie těchto dvou nově založených kapel.
