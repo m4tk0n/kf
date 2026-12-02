@@ -86,3 +86,8 @@ Další úloha: projít archiv P.V.A. na Plzeňské hudbě – koncerty a festiv
 ### Třetí hrana přes Drtimosaz
 
 P.V.A. → PUNKOVÝ ŽNĚ vol.3 → Drtimosaz → koncert Festival na ulici 2026 – Drtimosaz dne 16. 8. 2026, 19:00–20:00, Náplavka U Ježíška, Plzeň (event 00089, venue 00063). Profil Drtimosaz rozšířen o vznik v lednu 2004, historii sestavy a devět vydání z let 2004–2024 podle Bandzone. Městský kulturní katalog potvrzuje Náplavku U Ježíška jako prostor pro koncerty a festivaly. Hloubka větve zůstává přesně do tří hran.
+
+
+## 2. 12. 2026 – P.V.A. – archiv koncertů 2025
+
+Z profilu P.V.A. na Plzeňské hudbě bylo převzato sedm odehraných koncertů v roce 2025: 25. 1. Loza; 1. 3. Restaurace V Háji; 25. 4. U Šípků; 16. 5. Falcon Club; 20. 6. Pijavice koupaliště; 13. 12. URBEX Club; 20. 12. Nostalgická putyka Bonn. Všechny eventy mají doložený začátek a kompletní line-up dle archivního přehledu. Založeno 12 profilů účinkujících `00438`–`00449` a 7 míst `00064`–`00070`. Source profil `source_pva_archive_concerts_2025.json`. Produkční import neproveden.
