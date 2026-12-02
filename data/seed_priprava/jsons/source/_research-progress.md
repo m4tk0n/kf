@@ -1515,3 +1515,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová kapela `00767`: BOX, Trenčín, SK; Bandzone profil dokládá žánr rock'n'roll a diskografii 2015–2019. Zařazena mezi prioritní CZ/SK punkové kapely.
 - U event ID byla zjištěna nekonzistence: předchozí `_counters.json` uváděl `event:220`, ale v indexu 2026 již existoval event `00221`. Po vytvoření eventu `00222` je čítač opraven na 222. Čítače venue a band jsou nyní 143 a 767.
 - Source profil: `source_happy_punk_8_2022.json`. Produkční import neproveden.
+
+
+## Punkový večírek 16 a Melodka – Punk Floid 2022 (2. 12. 2026)
+
+- Event `00223`: Punkový večírek 16, 15. 10. 2022, areál Na Bojišti, Trutnov (`00138`). Oficiální stránka Punk Floid uvádí N.V.Ú., Punk Floid, Houba, Volant, Dukla Vozovna, VHS, Zaseklý stroje a Anti Anti Anti; archiv Volantu doplňuje čas vlastního setu 17:30 a název 16. ročníku. Všechny účasti zatím announced.
+- Nové profily `00768` Zaseklý stroje (Příbram, CZ, thrash-punk; prioritní) a `00769` Anti Anti Anti (Köln, DE, thrash-punk; event-only rozsah pro zahraniční kapelu).
+- Event `00224`: Punk Floid + Volant, 27. 10. 2022, Melodka Brno (`00127`). Dveře 19:00, Punk Floid 20:30, Volant 21:45, vstupné 200 Kč.
+- Oba eventy mají samostatné source profily. Produkční import neproveden.
+- Další krok: pokračovat dalšími kandidáty z roku 2022; rok 2021 zůstává blokovaný do úplného uzavření 2022.
