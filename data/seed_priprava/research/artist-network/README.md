@@ -2281,3 +2281,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: `https://bandzone.cz/koncert/521751-2022-05-21-m3ta-park-u-reky`; `https://www.darkzin.cz/festivaly-cesko/eger-fest/`; `https://collaborate.darkzin.cz/mista-cesko/park-u-reky-ohre/`; archiv Nežfaleš `https://www.nezfales.cz/odehrane-koncerty/`.
 - Otevřeno: dohledat dvě chybějící kapely z avizovaných 13 a případné další post-event důkazy; Brněnecfest Průser má identitu potvrzenou jako bohušovická kapela, ale skutečné odehrání zůstává announced.
 - Produkční import neproveden; rok 2021 nezačínat.
+
+
+## Eger Fest 2021+2022 – kontrola skutečného odehrání (2. 12. 2026)
+
+- U akce `00256` je po kontrole individuálních archivů potvrzeno odehrání pěti kapel: Tragedis, Vision Days, Exorcizphobia, Nežfaleš a P.U.M.
+- Šest dalších účastí zůstává `announced`: M3ta, Konfront, Bez Šance, Průser (Bohušovice), Toxic Pancreas a Paragraf 219. Detail akce potvrzuje jejich zařazení do line-upu, nikoli jejich skutečné vystoupení.
+- M3ta (`00596`) má nově ověřenou identitu: Třebíz, vznik jaro 2012, pop/punk; zařazena mezi prioritní CZ/SK punkové kapely.
+- Dvě další kapely z reklamního tvrzení „13 kapel“ se stále nepodařilo identifikovat; do programu se nedoplňují odhadem.
+- Další rozšiřování této větve je omezeno hloubkou 3; další úkoly zůstávají v rámci ročníku 2022 a následného uzavření Brněnecfestu.
