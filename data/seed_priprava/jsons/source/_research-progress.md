@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 33 confirmed_performed, 1 not_performed, 31 announced z 65 setů.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 34 confirmed_performed, 1 not_performed, 30 announced z 65 setů.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -2058,3 +2058,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Aktuální kontrolní součet eventu: **33 confirmed_performed, 1 not_performed (Muerti), 31 announced z 65 setů**. Davová psychóza je vedena přes profil `00063`; duplicitní profil `00250` zůstává otevřený a nebyl sloučen.
 - Další krok: pokračovat post-event kontrolou zbývajících 31 oznámených účastí, prioritně Censorshit (`00651`), Záviš (`00026`), Los Fastidios (`00613`) a UK Subs (`00608`). Rok 2021 nezačínat; produkční import neproveden.
 - Zdroje: https://festivaly.eu/sk/interpreti/davova-psychoza/2421/uskutocnene-akcie; https://festivaly.eu/interpreti/bloodsucking-zombies-from-outer-space/2918/uskutecnene-akce; https://festivaly.eu/es/artistas/the-twinkles/86956.
+
+
+## Fest Pod Parou 2022 – potvrzení VHS živým videem (2. 12. 2026)
+
+- Oficiální YouTube kanál kapely VHS (`00073`) zveřejnil 2. 3. 2024 video „VHS Pod parou 2022“ s popisem „Záznam z festivalu Pod parou Trutnov 2022“. Jde o přímý post-event audiovizuální doklad skutečného vystoupení.
+- Účast VHS v eventu `00198` byla změněna na `confirmed_performed`; slot podle oficiálního plakátu: 30. 7. 2022, 18:30, Stage B. Zdroj byl doplněn do profilu kapely i eventu; založen source profil `source_vhs_live_pod_parou_2022.json`.
+- Aktuální kontrolní součet eventu: **34 confirmed_performed, 1 not_performed (Muerti), 30 announced z 65 setů**.
+- Další krok: pokračovat post-event kontrolou zbývajících 30 oznámených účastí, prioritně Censorshit (`00651`), Záviš (`00026`), Los Fastidios (`00613`) a UK Subs (`00608`). Rok 2021 nezačínat; produkční import neproveden.
+- Zdroj: https://www.youtube.com/watch?v=XECg2JvIcU8.
