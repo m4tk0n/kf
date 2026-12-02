@@ -3,37 +3,80 @@
   "id": "00897",
   "key": "band-projekt-xiii-videomapping-event-only",
   "identity_id": "00897",
-  "name": "Projekt XIII (videomapping)",
-  "aliases": [],
-  "city": null,
+  "name": "Projekt XIII",
+  "aliases": [
+    "Projekt XIII (videomappingová show)"
+  ],
+  "city": "Praha",
   "country": "CZ",
   "formed": null,
-  "genres": [],
-  "classification": "event_only",
+  "genres": [
+    "gothic rock",
+    "post-punk"
+  ],
+  "classification": "related_artist",
   "urls": [
     {
-      "type": "event_program",
-      "url": "https://www.festiky.cz/tloskov-fest-2024/"
+      "type": "profile",
+      "url": "https://bandzone.cz/problemxpil"
+    },
+    {
+      "type": "official_event",
+      "url": "https://www.dko.cz/program/31-gothic-iglau-2024-xiii-stoleti-jerusalem-projekt-xiii"
+    },
+    {
+      "type": "interview",
+      "url": "https://www.rockpalace.cz/rozhovory/projekt-xiii-predstavi-dark-energy-v-jeskyni"
     }
   ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Profil interpreta založen pro program Tloskov Festu 2024 (vol.2) dne 25. 5. 2024. Samostatná identifikační historie, původ, sestava, žánr a diskografie nebyly v této výzkumné jednotce ověřeny."
+    "period": "2022–současnost",
+    "text": "Česká gothic-rocková kapela kolem zpěváka Matěje Lipského, založená muzikanty z několika známých českých skupin. Vychází z britského gothic rocku a punku; sestavu tvoří mimo jiné Ivo Traxmandl, Tomáš Kašpar, Daniel Kroft, Petr Maliňák a Martin Jandourek. Debutovala albem Ad Radices Tergum a v roce 2023 vydala Dark Energy. Součástí některých koncertů je rozsáhlý videomapping, který je vizuální složkou vystoupení kapely, nikoli samostatným interpretem."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 2022,
+      "title": "Ad Radices Tergum",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2023,
+      "title": "Dark Energy",
+      "format": "album",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
+      "url": "https://bandzone.cz/problemxpil",
+      "note": "Profil Bandzone identifikuje Projekt XIII jako gothic-rockovou kapelu z Prahy a uvádí skladby z alb Ad Radices Tergum a Dark Energy."
+    },
+    {
+      "url": "https://www.dko.cz/program/31-gothic-iglau-2024-xiii-stoleti-jerusalem-projekt-xiii",
+      "note": "Oficiální DKO popisuje Projekt XIII jako gothic-rockovou kapelu třetí generace, uvádí album Dark Energy a sestavu."
+    },
+    {
+      "url": "https://www.rockpalace.cz/rozhovory/projekt-xiii-predstavi-dark-energy-v-jeskyni",
+      "note": "Rozhovor s Matějem Lipským vysvětluje, že videomapping je součástí koncertní show kapely Projekt XIII."
+    },
+    {
+      "url": "https://www.fobiazine.net/article/13523/projekt-xiii-dark-energy",
+      "note": "Recenze potvrzuje vydání Dark Energy v roce 2023 a koncertní vystoupení Projekt XIII s videomappingem."
+    },
+    {
       "url": "https://www.festiky.cz/tloskov-fest-2024/",
-      "note": "Programový rozpis Tloskov Festu 2024 uvádí Projekt XIII (videomapping) v časovém programu."
+      "note": "Program Tloskov Festu 2024 uvádí Projekt XIII v 23:00; rozhovor s Matějem Lipským potvrzuje, že jeho videomapping je součástí show kapely."
     }
   ],
   "status": "pending",
-  "confidence": 0.92,
-  "verification_level": "detailed_festival_program",
+  "confidence": 0.98,
+  "verification_level": "official_venue_profile_bandzone_and_artist_interview",
   "checked_at": "2026-12-02",
   "notes": [
-    "Jde o videomappingovou show, nikoli o kapelu XIII. století; identita je vedena odděleně."
+    "Profil 00897 byl původně vytvořen jako event-only položka 'Projekt XIII (videomapping)'. Ověření oficiálním DKO, Bandzone a rozhovorem s Matějem Lipským prokázalo, že jde o skutečnou gothic-rockovou kapelu Projekt XIII a videomapping je součástí její koncertní show. ID 00897 a původní key byly zachovány; nic nebylo smazáno.",
+    "Projekt XIII není totožný s kapelou XIII. století (profil 00810)."
   ]
 }
