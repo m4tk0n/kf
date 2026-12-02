@@ -2002,3 +2002,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Mašurkovské podzemné 1/87 (reportáž z Jarocinu 5. 8. 1987) zmiňuje polský DER SOS FOSGEN a dodává „ani nevím jak se líbila pražskému jmenovci“. Zmínka dokládá pražského jmenovce, ale neurčuje, zda šlo o kapelu nebo osobu, a neuvádí žádné další identifikátory.
 - Nebyl nalezen druhý nezávislý dobový zdroj pro pražský Fosgen. Samostatná vzpomínka na Jindřicha Svobodu přezdívaného Fosgen v historii Našrotu není dostatečná k identifikaci s pražským jmenovcem.
 - Nevytvářen profil ani koncertní záznam. Záměrně se nepřiřazuje k polskému SOS Fosgen `00581` ani současné pražské F.O.S.GEN. `00514`.
+
+
+### Pražský jmenovec Fosgen – rozšíření rešerše fanzinových archivů (2. 12. 2026)
+
+- Katalog Scriptum potvrzuje, že Mašurkovské podzemné vycházelo v letech 1987–1989 a obsahovalo koncertní/festivalové reportáže, recenze a zprávy o kapelách. Veřejný archiv Guerilla uvádí obsahy MP 2–5; v jejich zveřejněných obsahových soupisech se Fosgen neobjevuje. Nejde ale o úplnou textovou kontrolu všech stran, takže to není důkaz nepřítomnosti jména v samotných číslech.
+- Oslí uši byl samostatný punkový fanzin z Lipníku nad Bečvou (1989–1990, tři čísla); Scriptum zatím zpřístupňuje jen retrospektivu, ne kompletní čísla. Stránka Šotu nepřinesla konkrétní stopu k Fosgenu.
+- Přehledy ČT Bigbít a Český punk 2. poloviny 80. let uvádějí řadu dobových kapel, ale Fosgen mezi vyjmenovanými jmény není; jde o výběrové přehledy, nikoli úplné seznamy.
+- Rozlišeny další homonymní výskyty mimo hledanou pražskou identitu: jednočlenný industrial/mechanicore projekt Fosgen z Gliwic (od 1988) a polský hc/punk fanzin FOSGEN z Konina (1989). Nezakládat do CZ/SK seed větve a nespojovat s pražským jmenovcem.
+- Pražský jmenovec zůstává neidentifikovaný; profil ani koncertní vazba nevznikly. SOS Fosgen 00581 a současný F.O.S.GEN. 00514 zůstávají oddělené.
+- Další krok: získat úplné skeny MP 2–5 a čísla Oslích uší, poté prověřit dobové pražské koncertní letáky 1986–1989. Produkční import neproveden.
