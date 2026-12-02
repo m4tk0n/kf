@@ -328,3 +328,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Založen event `00326` se stavem `occurred`; zahraniční účinkující je uveden v popisu akce, bez samostatného profilu. Baby Secondhand je propojena existujícím profilem `00606`, venue Barrák existujícím místem `00098`.
 - Aktualizován index eventů 2016, čítač a stav výzkumu. Celkový čítač akcí je nyní 326; produkční import neproveden.
 - Další krok: pokračovat ověřováním dalších koncertů 2015–2018 a zpětných potvrzení již oznámených termínů. Roky 2019–2022 vynechat dle covidového pokynu.
+
+
+### 2. 12. 2026 – Baby Secondhand – kontrola Tattoo Session Silesia 2016
+
+- Znovu prověřeny dvě samostatné stránky pořadatele: archivní článek „Kabaret punk-rock v kostele“ (https://www.tattoo-silesia.com/kabaret-punk-rock-v-kostele/) a jeho archivní zařazení (https://www.tattoo-silesia.com/rubrika/kultura-v-opave/page/15/).
+- Oba texty představují Baby Secondhand jako součást hudebního programu ročníku 2016, ale jsou propagační/předakční; nebyl nalezen zpětný report, fotogalerie s potvrzením setu ani jiný nezávislý důkaz skutečného vystoupení.
+- Event `00316` zůstává proto `announced`, účast kapely `listed`. Doplněn přímý odkaz na samostatný článek pořadatele a přesnější popis důkazní situace. Žádný nový event ani profil nevznikl.
+- Pozor na jinou stránku pořadatele „Kapela Baby Secondhand zpátky na Tattoo Session Silesia“: její text se vztahuje k pozdějšímu ročníku po vydání alba z roku 2020; nesmí se zaměnit s akcí z 8. 10. 2016. Navazující Brno/Ostrava v roce 2020 byly podle dobového článku zrušeny.
+- Další krok: pokračovat post-event ověřováním oznámených koncertů 2016–2017 a hledáním dalších koncertů 2015–2018. Roky 2019–2022 se pro novou koncertní rešerši vynechávají podle pokynu.
