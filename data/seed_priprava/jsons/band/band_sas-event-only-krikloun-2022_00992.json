@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "id": "00992",
+  "key": "band-sas-event-only-krikloun-2022",
+  "identity_id": "00992",
+  "name": "S.A.S.",
+  "aliases": [],
+  "city": null,
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": null,
+  "genres": [],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/krikloun-fest-2022-vol-5-/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "S.A.S. je uvedena v programu KřikLoun FEST 18. 6. 2022. Bez přímého odkazu nebo dalších údajů ji nelze ztotožnit se starším profilem SAS 00219 ani s pozdějším profilem S.A.S. z Nýřan."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/krikloun-fest-2022-vol-5-/",
+      "note": "Archivní detail KřikLoun FEST 2022 uvádí S.A.S. v line-upu 18. 6. 2022; bez samostatného odkazu na profil.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.55,
+  "verification_level": "event_listing_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Event-only profil; nepřipojovat k jiným stejně pojmenovaným kapelám bez jednoznačného důkazu."
+  ]
+}
