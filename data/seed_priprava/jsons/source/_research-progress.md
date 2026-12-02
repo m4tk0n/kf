@@ -212,3 +212,40 @@ Všechny změny zůstávají pouze v `data/seed_priprava/`; produkční import n
 
 ## Další konkrétní krok
 Pokračovat úplným auditem diskografií a profilů devíti nových prioritních kapel. Poté založit samostatné koncertní výzkumné větve podle limitu tří hran. Následně navázat na doložené koncerty Nežfaleš s Houbou: 3. 10. 2026 Liberec – Bunkr; 6. 11. 2026 Znojmo – Gogo; 7. 11. 2026 Praha – Rock Café. Před zápisem ověřit duplicity v indexech.
+
+
+## Rekurzivní pokračování – audit diskografií a dvě nové koncertní větve (2. 12. 2026)
+
+### Dokončený audit devíti kapel z Upside Down!cz Fest
+- Znouzectnost: doplněny CD reedice Odrhovaček (1997) a Obludného Neználka (1999), živé demo Happy X-mas, kompilace Znouzectnost uvádí své hosty; předchůdčí demo Zastávka Mileč (1984) bylo vyňato z diskografie ZNC, protože předchází vzniku Znouzectnosti.
+- Upside Down!cz: doplněno digitální re-vydání To je můj punk! (2022), původní CD z roku 2015 zachováno.
+- Vision Days: opraven rok vydání Na háku na 2006 podle oficiálního seznamu CD; doplněna video vydání Brněnecfest 5–11 a DVD Živák z Brněnecfestu; upřesněny formáty live CD a split CD.
+- Proti Směru: znovu ověřena tři doložená vydání, další katalog zůstává otevřený.
+- Tragedis: doplněn vznik 4. 4. 2008 v Lodhéřově, první vystoupení v létě 2008 a doložené samostatné singly 2015–2021; skladby z alba Periferie nebyly duplicitně zapisovány jako singly.
+- !V.V.Ú.: doplněno vydání debutu ve formátu CD i LP (2023).
+- Existence nové doby: potvrzeno šest alb 2003–2018.
+- Sex Deviants: opraven katalog na demo Nečum (1998) a šest studiových alb; odstraněna chybná položka Punkémon (2020) a nesprávná položka Známý interpret (2014), doplněno eponymní album Sex Deviants (2014).
+- I.Z.S.: diskografie rozšířena na pět singlů (2025–2026), vznik ponechán jako přelom 2024/2025 bez falešně přesného roku; první koncert 14. 3. 2025 v klubu OKO v Havlíčkově Brodě.
+- Přidán samostatný source profil `source_discography_upside_down_bands_2026.json`; profily mají zdroje přímo v `sources[]`. Otevřené katalogové rozpory a neověřené položky zůstávají výslovně označeny.
+
+### Větev I.Z.S. → Punkáči na sněhu fest V.
+- I.Z.S. jako výchozí kapela: doložený koncert 14. 3. 2026 v Jihlavě.
+- Event ID `00020`: Punkáči na sněhu fest V., 14. 3. 2026, D-Club Jihlava; line-up I.Z.S., Punk Floid, Vision Days, Houba, Driák a P.U.M. Pořadí a časy setů 18:00–23:00 převzaty z detailu Bandzone; otevření 17:00, akce pokračovala do 02:00.
+- Venue ID `00020`: D-Club Jihlava, Žižkova 1696/15; odlišen jako samostatný hudební klub uvnitř budovy Dělnického domu.
+- Nové profily kapel: 00018 Punk Floid, 00019 Houba, 00020 Driák, 00021 P.U.M. Diskografie a profily doplněny z oficiálních katalogů a profilů kapel.
+- Source profil: `source_izs_concert_branch_2026.json` (19 záznamů).
+
+### Samostatná větev Driák → Punks and skins united vol.11
+- Event ID `00021`: Punks and skins united vol.11, 24. 1. 2026, Brno; čtyři účinkující: Proti Směru, Driák, Bratislavské Dievčatá a Plesnivý Fazole.
+- Venue ID `00021`: Unleaded Coffee, Hybešova 46, Brno. Umístění potvrzuje archiv pořadatele na AllEvents a oficiální web prostoru. Bandzone uvádí 19:00–23:55, AllEvents 18:00; časový rozpor je ponechán otevřený.
+- Nové profily: 00022 Bratislavské Dievčatá (SK), 00023 Plesnivý Fazole (CZ), včetně doložené diskografie a zdrojů.
+- Source profil: `source_driak_punks_skins_2026.json` (12 záznamů).
+- Větev je samostatně počítána od Driáku: Driák → event → další kapely; nepřekračuje hloubku 3.
+
+### Kontrola a čítače
+- Aktualizovány typové indexy kapel, míst a akcí, source profily a checkpoint.
+- Nové počty: band 23, venue 21, event 21, tour 2.
+- Produkční import nebyl proveden.
+
+## Další konkrétní krok
+Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 25. 4. Praha – Čírofest; 23. 5. Sobíňov – Underground festival 3; 11. 7. Sopřeč – Čmoudfest; 1. 8. Chválkov – Kravínfest; 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival. U každé akce ověřit úplný line-up, místo, pořadí a časy; před zápisem prověřit duplicity. Alternativní otevřené větve: koncertní archivy Punk Floid, Houba, Driák a P.U.M. Nové kapely z právě založených eventů dále nerozvíjet v původních větvích, pokud by to překročilo tři hrany.
