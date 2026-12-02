@@ -2012,3 +2012,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Rozlišeny další homonymní výskyty mimo hledanou pražskou identitu: jednočlenný industrial/mechanicore projekt Fosgen z Gliwic (od 1988) a polský hc/punk fanzin FOSGEN z Konina (1989). Nezakládat do CZ/SK seed větve a nespojovat s pražským jmenovcem.
 - Pražský jmenovec zůstává neidentifikovaný; profil ani koncertní vazba nevznikly. SOS Fosgen 00581 a současný F.O.S.GEN. 00514 zůstávají oddělené.
 - Další krok: získat úplné skeny MP 2–5 a čísla Oslích uší, poté prověřit dobové pražské koncertní letáky 1986–1989. Produkční import neproveden.
+
+
+### Pražský jmenovec Fosgen – další kontrola archivu MP (2. 12. 2026)
+
+- Veřejný archiv Mašurkovského podzemného na Guerilla.cz obsahuje navigaci pro čísla MP 0–25. Zkontrolovány dostupné obsahové stránky MP 7–12: obsahují hudební/festivalové reportáže z let 1989–1991, ale ve zveřejněných seznamech není Fosgen uveden. Jde pouze o kontrolu obsahů, nikoli kompletních skenů.
+- Stránky MP 6 a MP 13–15 nebyly přes webový nástroj dostupné; čísla 16–25 zůstávají k prověření. Kontakt redakce uvedený v archivu: masurky@seznam.cz. Zdroj: https://www.guerilla.cz/masurky/archiv-news.htm.
+- Historie Našrotu identifikuje Fosgen jako Jindřicha Svobodu, který je uveden mezi účastníky undergroundové „50 Party“ v Chrudimi roku 2013 a který od cca 1984 navštěvoval havlíčkobrodské undergroundové koncerty. Je to doložená osoba s přezdívkou Fosgen, nikoli však doložený pražský jmenovec z MP 1/87. Neztotožňovat je.
+- Pražský jmenovec zůstává neidentifikovaný. Bez profilu, eventu a venue; SOS Fosgen 00581 a současný F.O.S.GEN. 00514 zůstávají oddělené. Další krok: získat úplné skeny MP 1–6 a 13–25 a dobové pražské koncertní letáky. Produkční import neproveden.
