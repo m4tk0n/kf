@@ -1,0 +1,171 @@
+{
+  "type": "event",
+  "id": "00238",
+  "tour_id": null,
+  "key": "event-altros-rockfest-2022-roudnice-zamecka-zahrada",
+  "name": "Altros Rockfest 2022",
+  "event_type": "festival",
+  "date": "2022-07-08",
+  "date_from": "2022-07-08",
+  "date_to": "2022-07-09",
+  "city": "Roudnice nad Labem",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00154",
+  "venue_key": "venue-zamecka-zahrada-roudnice-nad-labem-cz",
+  "price": "250–450 Kč",
+  "time_start": "13:00",
+  "time_end": "23:59",
+  "bands": [
+    {
+      "id": "00788",
+      "band_key": "band-gaia-mesiah-unclassified",
+      "name": "Gaia Mesiah",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00789",
+      "band_key": "band-torr-unclassified",
+      "name": "Törr",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00595",
+      "band_key": "band-hentai-corporation-unknown",
+      "name": "Hentai Corporation",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00024",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00790",
+      "band_key": "band-fatal-punishment-unclassified",
+      "name": "Fatal Punishment",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00791",
+      "band_key": "band-steelfaith-unclassified",
+      "name": "Steelfaith",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 7,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00792",
+      "band_key": "band-dc-radio-unclassified",
+      "name": "DC Radio",
+      "role": "performer",
+      "order": 8,
+      "sort_order": 8,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-07-08/2022-07-09",
+    "text": "22. ročník rockového festivalu Altros Rockfest na letní scéně zámecké zahrady v Roudnici nad Labem. Program uvádí Gaia Mesiah, Törr, E!E, Hentai Corporation, SPS, Fatal Punishment, Steelfaith, DC Radio a další kapely. E!E je potvrzeno také v archivu proběhlých koncertů kapely."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://rocksound.cz/akce/altros-rockfest-2022-roudnice-nad-labem/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rocksound.cz/akce/altros-rockfest-2022-roudnice-nad-labem/",
+      "note": "Festivalový přehled uvádí 8. 7. 2022 13:00 až 9. 7. 2022 23:59, cenu 250–450 Kč, zámeckou zahradu a osm jmen účinkujících plus další.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_key",
+        "price",
+        "bands",
+        "time_start",
+        "time_end"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022",
+      "note": "Archiv proběhlých koncertů E!E uvádí 9. 7. 2022 v Roudnici nad Labem / Altros, čímž potvrzuje účast E!E na festivalu.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "festival_listing_and_band_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E je confirmed_performed; ostatní účasti zatím announced podle festivalového programu.",
+    "Programový přehled uvádí také další nejmenované kapely; úplný finální line-up je otevřený."
+  ]
+}
