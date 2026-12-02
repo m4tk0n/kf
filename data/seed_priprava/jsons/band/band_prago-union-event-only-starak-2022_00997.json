@@ -1,0 +1,48 @@
+{
+  "type": "band",
+  "id": "00997",
+  "key": "band-prago-union-event-only-starak-2022",
+  "identity_id": "00997",
+  "name": "Prago Union",
+  "aliases": [],
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": null,
+  "genres": [
+    "hip hop"
+  ],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/starak-fest-2022-vol-18-/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Prago Union je uvedeno v programu Starák Festu 2022. V této větvi je zachyceno pouze jako doprovodná festivalová vazba k Plexis; samostatný hudebně-biografický výzkum mimo punkový rozsah se neprovádí."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/starak-fest-2022-vol-18-/",
+      "note": "Archivní detail Starák Festu 2022 uvádí Prago Union v line-upu.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.65,
+  "verification_level": "event_listing_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Event-only v této výzkumné větvi; bez rozšiřování do nesouvisejícího žánrového výzkumu."
+  ]
+}
