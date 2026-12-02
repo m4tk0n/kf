@@ -1652,3 +1652,6 @@ Nové profily: Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, B
 Event `00064` byl upraven z pouhého programu Tvrdé jádro na festivalový celek Rockfest 88 (1.–3. 4. 1988, Palác kultury a Lucerna). V poli `stage_programs` zůstává samostatně zachován program Tvrdé jádro v Malém sále Paláce kultury dne 1. 4. od 17:00. Tři sestry a Masomlejn jsou potvrzeni jako účastníci festivalu, jejich konkrétní scéna není známa. F.P.B., Majklův strýček a Už jsme doma zůstávají pouze listed_as_planned, dokud nebude nalezen doklad odehrání.
 
 Počty indexovaných záznamů: 419 kapel, 57 míst, 78 akcí, 2 turné. Čítače posledních ID: band `00421`, venue `00057`, event `00078`. Produkční import neproveden.
+
+
+Třetí hrana přes záznam: Z kopce `00413` → split album *Ještě pořád tady je naděje II* (1992) → Ošklid `00422`. Ošklid je zatím doložen pouze jako spoluinterpret alba; jeho město, období činnosti a další samostatná tvorba zůstávají otevřené.
