@@ -1724,3 +1724,8 @@ Zapsáno pět koncertů `00108`–`00112`, pět profilů účinkujících `00480
 ### P.V.A. – koncertní archiv 2016–2017
 
 Zapsáno pět koncertů `00113`–`00117`, sedm profilů účinkujících `00485`–`00491` a tři místa `00080`–`00082`. Rozšířeny profily Budulínek `00468` a Sisus Ralsis `00463`. Další krok: koncerty 2018–2024.
+
+
+### P.V.A. – koncertní archiv 2018–2019
+
+Zapsáno osm koncertů `00118`–`00125`, deset profilů účinkujících `00492`–`00501` a sedm míst `00083`–`00089`. Další krok: koncerty P.V.A. 2020–2024.
