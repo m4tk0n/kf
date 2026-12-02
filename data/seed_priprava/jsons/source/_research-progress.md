@@ -1691,3 +1691,16 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00161`: Amfiteátr Březinovy sady Jihlava, Březinovy sady 4733/16, 586 01 Jihlava; aliasy Letní kino Jihlava a Letní kino Heulos jsou sloučeny do jedné fyzické lokace.
 - Event status occurred, E!E confirmed_performed; úplný line-up a časy zůstávají otevřené.
 - Source profil: `source_magmafest_jihlava_2022.json`. Produkční import neproveden.
+
+
+## Podzimní (mini)turnE!Ečko 2022 (2. 12. 2026)
+
+- Nové turné `00005`: Podzimní (mini)turnE!Ečko 2022, pět zastávek `00246`–`00250`.
+- `00246` – 15. 9. 2022, BassWood Republic, Náchod (`00162`), 18:00; E!E, The Fialky, Bez Šance, Nukleární Hovada, Dewdrop.
+- `00247` – 14. 10. 2022, 15 minut music club, Olomouc (`00163`); E!E, The Fialky, Zákaz vězdu. Tři duplicitní záznamy stejného dne a místa byly sloučeny do jediného eventu; třetí detail doplnil Zákaz vězdu.
+- `00248` – 15. 10. 2022, BassWood Republic, Náchod (`00162`); E!E, The Fialky, Bez Šance.
+- `00249` – 28. 10. 2022, mcFABRIKA, České Budějovice (`00015`); E!E, The Fialky.
+- `00250` – 29. 10. 2022, Pohoda, Sedlčany (`00164`); E!E, The Fialky, Zlomená čtrnáctka.
+- Nové prioritní profily `00794` Nukleární Hovada (Jičín, punk rock, 2007), `00796` Zákaz vězdu (Myslechovice, punk rock, 2002) a `00797` Zlomená čtrnáctka (Sedlčany, punk rock, 2012); `00795` Dewdrop je unclassified death-grind.
+- Nová místa `00162` BassWood Republic (historická, uzavřeno; Kladská 101, Náchod), `00163` 15 minut music club (Komenského 914/31, Olomouc), `00164` Pohoda (Havlíčkova 514, Sedlčany). mcFABRIKA zůstává existující venue `00015`.
+- E!E a The Fialky jsou confirmed_performed; další účasti jsou zatím announced podle detailů koncertů. Produkční import neproveden.
