@@ -25,7 +25,7 @@ Autoritativní čítače v `jsons/_counters.json`: `band=582`, `venue=124`, `eve
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
-## Poslední dokončená jednotka – Buřinky II → Marcel Club 1998
+## Starší dokončená jednotka – Buřinky II → Marcel Club 1998
 
 - Event `00146`: koncert Buřinek II v Marcel Clubu / Hospodě Na hřišti, Ostrava-Třebovice, rok 1998.
 - Přesné datum není v oficiální historii uvedeno; `date`, `date_from` a `date_to` zůstávají null.
@@ -101,7 +101,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Prověřit identitu a historické adresy klubů Rockhill a C5 a dohledat konkrétní akci „Pogo“ v Žaláku. U každého názvu nejprve ověřit, zda jde o samostatný fyzický prostor nebo alternativní název již evidovaného místa; následně dohledat datované koncerty Buřinek II a deduplikovat proti event indexům.
+Pokračovat aktivní větví Fosgen / F.O.S.GEN. `00514`: dohledat přesný první koncert z roku 2023, prověřit další koncerty roku 2024 nad rámec eventu `00177` a získat individuální post-event důkaz vystoupení na Vzdor Fest XII. Již provedené veřejné dotazy s variantami Fosgen / F.O.S.GEN., roky 2023–2024, Prahou, Pískem, názvem Pudink a Punkavcem nepřinesly další spolehlivý datovaný koncertní záznam. Jde pouze o negativní výsledek indexovaného webového hledání, nikoli důkaz, že další koncerty neexistovaly. Po dokončení této větve zařadit jako samostatný kořen prioritní kapelu Švagrův Punk `00429`; její profil byl rozšířen v návaznosti na event `00177`.
 
 ## Pravidla pokračování
 
@@ -1290,3 +1290,11 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Source profil `source_fosgen_pisek_2024.json`; aktualizovány band/event/venue indexy, čítače a `_status.json`. Produkční import neproveden.
 
 Další krok: dohledat konkrétní první koncert F.O.S.GEN. v roce 2023 a další koncerty 2024; následně hledat individuální potvrzení jejich setu na Vzdor Fest XII.
+
+
+### Průběžná kontrola koncertní historie F.O.S.GEN. 2023–2024 (2. 12. 2026)
+
+- Po přidání eventu `00177` proběhlo další cílené hledání variant Fosgen / F.O.S.GEN., „Pudink“, „The Punkavec“ a kombinací s roky 2023–2024, Prahou a Pískem. Ve veřejně indexovaných výsledcích nebyl nalezen další konkrétní datovaný koncertní listing.
+- Profilový medailonek Pudinka v dostupném digitálním výtisku The Punkavec potvrzuje jeho spojení s F.O.S.GEN., ale neobsahuje v indexovaném výřezu datum prvního koncertu. Plný výtisk se přes webový nástroj nepodařilo otevřít; nelze z něj proto doplňovat datum ani místo.
+- Fotogalerie Fobiazine k Vzdor Fest XII je odkazována z článku, ale přímý obrazový soubor se nepodařilo načíst; individuální set Fosgenu zůstává nepotvrzen.
+- Další krok zůstává získat přímý přístup k archivům oficiálního profilu kapely a plnému obsahu The Punkavec, nikoli vytvářet odhadované eventy.
