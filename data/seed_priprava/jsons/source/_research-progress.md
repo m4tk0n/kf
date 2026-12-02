@@ -1071,3 +1071,21 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 Dohledán rozhovor s redakcí The Punkavec publikovaný 26. 1. 2026 na https://muzika-komunika.blogspot.com/2026/01/punkavec-punkovy-fanzin-z-ciech.html. Redakce uvádí, že první číslo vyšlo v roce 2025, v lednu 2026 už vyšlo šest čísel a první číslo je dostupné k online prolistování. Rozhovor potvrzuje kontakt na redakci (Facebook a thepunkavec@centrum.cz), ale nedokládá obsah čísel 2 a 10 ani rozhovory s Fosgenem; tyto informace zůstávají zatím uživatelským podkladem. Přesné kopie čísel 2 a 10 je třeba získat od redakce nebo z fyzických výtisků.
 
 Další krok: dohledat fotky/report z Punk Night a ověřit, zda F.O.S.GEN. skutečně vystoupil; následně dohledat koncerty 2023–2024 a materiály The Punkavec č. 2 a č. 10.
+
+
+## Haters – samostatná navazující větev (2. 12. 2026)
+
+- Haters `00538` bylo nalezeno v line-upu Punk Night v Cross Clubu; jako CZ/SK hardcore-crust kapela je vedeno také jako samostatná větev.
+- `00173` – 14. 2. 2026, Nesvatý Valentýn v Bajkazylu, Hradec Králové; Crushing Caspars, Haters, Johnny Stalk. Bandzone uvádí stav Zrušeno, proto event_status=cancelled a všechny tři vazby zůstávají pouze announced.
+- Venue je již existující Bajkazyl Hradec Králové `00113`; neduplikováno.
+- Crushing Caspars `00540`: zahraniční účinkující z Rostocku (DE), Baltic Sea Hardcore; samostatná zahraniční koncertní historie se nerozvíjí.
+- Johnny Stalk `00541`: Heřmanův Městec, hardcore/thrash, vznik 2009; profil a diskografie ověřeny na Bandzone.
+- Zdroje: https://bandzone.cz/koncert/558832-2026-02-14-_113547-bajkazyl-hradec-kralove a https://bandzone.cz/johnnystalk.
+
+Další nalezené kandidátní akce Haters, které je nutné dále zpracovat včetně úplných lineupů a míst:
+- 14. 3. 2026 – Punk & hardcore v klubu Ve Zdi, Zábřeh; Haters, Ztracená generace, Punkce, Existence nové doby. Zdroj https://bandzone.cz/koncert/558745-zabreh-klub-ve-zdi-punk-hardcore-v-klubu-ve-zdi.
+- 25. 4. 2026 – Klobouk GRIND/PUNK Birthday Party, Klub Rockle, České Budějovice; Haters, Alien fucker, Carnal Diafragma, Legalizace music, Flaška visočini. Zdroj https://www.kdykde.cz/akce/klobouk-grind-punk-birthday-party/.
+- 20. 11. 2026 – 20 let v Kriminále…, Uničov / Na Střelnici; Haters, Kriminalität, Šrouby, Ravage of Age. Zdroj https://bandzone.cz/koncert/563061-2026-11-20-kriminalitat-4-unicov-na-strelnici.
+- 14. 2. 2026 – zrušená akce v Bajkazylu již uložena jako event 00173.
+
+Produkční import neproveden.
