@@ -1372,3 +1372,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **00038**, 19. 12. 2025, Majestic Music Club (venue 00005). Program: Zputnik 00128, Hrubý Domáci Produkt 00120, zakázanÝovoce 00129, Auróra 00122, Konflikt 00059, Načo Názov 00130, Fishing Strip 00131.
 - Nové profily 00128–00131; u všech doplněna biografie a dostupná diskografie, u každého také zdrojový doklad účasti. Zdroj `source_punk_island_2025.json`.
 - Celkový počet kapel 131; akcí celkem 38 (37 v roce 2026 a 1 v roce 2025). Produkční import neproveden.
+
+
+## Původní Punk Island – ročník 2008
+
+- Zapsán event **Punk Island 2008**, 18.–19. 7. 2008, Dobrohošť (event 00039, venue 00037). Punkgen uvádí 38 účinkujících a vstupné 500 / 590 SKK.
+- Nové profily 00132–00159; stávající profily účinkujících byly doplněny o vazbu. Zahraniční interpreti jsou vedeni v minimálním rozsahu; u BSC a Clockwork Rebels zůstává identita otevřená.
+- Aktuální čítače: 159 kapel, 37 míst, 39 akcí celkem. Další na řadě: 2007, 2006, 2005, 2004 a 2003.
