@@ -1,0 +1,146 @@
+{
+  "type": "event",
+  "id": "00219",
+  "tour_id": null,
+  "key": "event-fest-jak-pest-2022-zabreh-kulturni-dum",
+  "name": "Fest jak Pěst 2022",
+  "event_type": "festival",
+  "date": "2022-11-05",
+  "date_from": "2022-11-05",
+  "date_to": "2022-11-05",
+  "city": "Zábřeh",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00142",
+  "venue_key": "venue-kulturni-dum-zabreh-cz",
+  "price": "290 Kč v předprodeji / 350 Kč na místě",
+  "time_start": "17:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00035",
+      "band_key": "band-blank-out-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-11-05",
+      "time_start": "17:30",
+      "time_end": null,
+      "time_play": "17:30",
+      "status": "announced"
+    },
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-11-05",
+      "time_start": "18:30",
+      "time_end": null,
+      "time_play": "18:30",
+      "status": "announced"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-11-05",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": "20:00",
+      "status": "announced"
+    },
+    {
+      "id": "00018",
+      "band_key": "band-punk-floid-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-11-05",
+      "time_start": "21:00",
+      "time_end": null,
+      "time_play": "21:00",
+      "status": "announced"
+    },
+    {
+      "id": "00589",
+      "band_key": "band-muerti-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-11-05",
+      "time_start": "22:00",
+      "time_end": null,
+      "time_play": "22:00",
+      "status": "announced"
+    },
+    {
+      "id": "00216",
+      "band_key": "band-zatrest-cz",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": "2022-11-05",
+      "time_start": "23:00",
+      "time_end": null,
+      "time_play": "23:00",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-11-05",
+    "text": "Oficiální stránka Punk Floid a program Zábřežské kulturní uvádějí šest kapel a začátky setů. Akce se konala ve velkém sále Kulturního domu Zábřeh."
+  },
+  "urls": [
+    {
+      "type": "official_event_archive",
+      "url": "https://www.punkfloid.com/zabreh-fest-jak-pest"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punkfloid.com/zabreh-fest-jak-pest",
+      "note": "Oficiální stránka Punk Floid uvádí 5. 11. 2022 a line-up Blank Out, E!E, Volant, Punk Floid, Muerti a Zatrest včetně začátků setů.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_key",
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://lukavicenamorave.cz/download/57908",
+      "note": "Program kulturního domu uvádí Fest jak Pěst 5. 11. 2022 ve velkém sále, kapely Volant, E!E, Punk Floyd, Muerti, Blank Out a Zatrest a vstupné 290/350 Kč.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "price"
+      ]
+    },
+    {
+      "url": "https://smlouvy.gov.cz/smlouva/soubor/27463529/4102656844_Z%C3%A1b%C5%99e%C5%BEsk%C3%A1%20kulturn%C3%AD.pdf",
+      "note": "Smlouva Zábřežské kulturní potvrzuje konání hudebního festivalu punkových kapel 5. 11. 2022.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "event_type"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "official_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Program je doložen; individuální post-event potvrzení odehrání zatím chybí."
+  ]
+}
