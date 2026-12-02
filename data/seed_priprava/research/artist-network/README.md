@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (eventy `00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`) a Brněnecfest XXIV (`00189`). Maximální hloubka této větve je 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`) a Valník No. 26 (`00190`). Maximální hloubka této větve je 3 hrany.
 >
- > **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`: ověřit účast a program Slánského Valníku 22.–24. 8. 2025 a další samostatné koncerty; poté projít archiv 2024 mimo festival.
+ > **Navazující pořadí:** pokračovat archivem roku 2024 mimo festival Staré pušky: ověřit účast na Brněnecfestu 22. 6. 2024 a dalších konkrétních akcích; poté dohledat koncerty v letech 2023–2024.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2065,3 +2065,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Darkzin má alternativní variantu programu: Muerti místo VHS; rozdíl je zachován a nevyhodnocuje se jako potvrzená změna.
 - Nové profily `00587` Vysoké Napětí, `00588` Plexisovjanka a `00589` Muerti. Plexisovjanka je oddělená identita od Plexis `00408`.
 - Další krok: Slánský Valník 22.–24. 8. 2025 a další koncerty Starých pušek v roce 2025; poté archiv 2024 mimo festival.
+
+
+## Staré pušky – Slánský open air festival Valník No. 26 (2. 12. 2026)
+
+- `00190` Valník No. 26, 22.–23. 8. 2025, Letní kino Slaný; oficiální plakát obsahuje 29 účinkujících včetně Starých Pušek. Bez doložených denních rozpisů a časů setů.
+- Oficiální pořadatel potvrzuje proběhnutí festivalu a 1 907 návštěvníků. Archiv Nežfaleš potvrzuje jejich set 23. 8.; Staré Pušky zůstávají announced bez vlastního post-event důkazu.
+- Nové místo `00133` Letní kino Slaný a minimální profily účinkujících `00590`–`00602`; další identifikace těchto unclassified záznamů zůstává otevřená.
+- Další krok: koncerty Starých pušek v roce 2024 mimo festival, zejména Brněnecfest 22. 6. 2024.
