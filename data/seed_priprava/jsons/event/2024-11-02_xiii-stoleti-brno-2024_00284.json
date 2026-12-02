@@ -1,0 +1,65 @@
+{
+  "type": "event",
+  "id": "00284",
+  "key": "event-xiii-stoleti-brno-2024",
+  "name": "XIII. STOLETÍ – Brno 2024",
+  "event_type": "concert",
+  "date": "2024-11-02",
+  "date_from": "2024-11-02",
+  "date_to": "2024-11-02",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00017",
+  "venue_key": "venue-metro-music-bar",
+  "price": "300 Kč (předprodej – stání) / 400 Kč (předprodej – sezení)",
+  "time_start": "20:30",
+  "event_status": "postponed",
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2024-11-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "postponed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Původní program uvádí 2. 11. 2024 od 20:30. Oficiální program klubu výslovně označuje termín jako přeložený pro nemoc na 19. 4. 2025; Česká televize potvrzuje, že původní vstupenky zůstávají platné na nový termín. Původní listopadový event se proto eviduje jako přesunutý, nikoli odehraný."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://www.metromusic.cz/program/?mesic=11&rok=2024&zobrazeni=dlazdice"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.metromusic.cz/program/?mesic=11&rok=2024&zobrazeni=dlazdice",
+      "note": "Původní program uvádí 2. 11. 2024 od 20:30. Oficiální program klubu výslovně označuje termín jako přeložený pro nemoc na 19. 4. 2025; Česká televize potvrzuje, že původní vstupenky zůstávají platné na nový termín. Původní listopadový event se proto eviduje jako přesunutý, nikoli odehraný.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price",
+        "event_status"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_venue_program_and_reschedule_confirmation",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Koncert byl kvůli nemoci přesunut na 19. 4. 2025. Tento záznam zachycuje původní termín a nesmí být označen jako odehraný.",
+    "Samostatný event pro náhradní termín patří do roku 2025 a musí být deduplikován podle jeho vlastního data."
+  ]
+}
