@@ -1,0 +1,220 @@
+{
+  "type": "event",
+  "id": "00295",
+  "key": "event-zatrest-fest-2025-olomouc-chomoutov",
+  "name": "Zatrest Fest 2025 (vol. 4)",
+  "event_type": "festival",
+  "date": "2025-06-21",
+  "date_from": "2025-06-21",
+  "date_to": "2025-06-21",
+  "city": "Olomouc",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00189",
+  "venue_key": "venue-fotbalove-hriste-tj-sokol-chomoutov-olomouc-cz",
+  "price": "490 Kč (předprodej)",
+  "time_start": "13:00",
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2025-06-21",
+      "time_start": "19:15",
+      "time_end": null,
+      "time_play": "19:15",
+      "status": "announced"
+    },
+    {
+      "id": "00002",
+      "band_key": "band-the-fialky",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00011",
+      "band_key": "band-vision-days",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00013",
+      "band_key": "band-tragedis",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00589",
+      "band_key": "band-muerti-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00781",
+      "band_key": "band-nasrot-cz",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": "2025-06-21",
+      "time_start": "16:30",
+      "time_end": null,
+      "time_play": "cca 16:30",
+      "status": "announced"
+    },
+    {
+      "id": "00930",
+      "band_key": "band-gummy-pig-cz",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 7,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00078",
+      "band_key": "band-111-pivni-perut-cz",
+      "role": "performer",
+      "order": 8,
+      "sort_order": 8,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00931",
+      "band_key": "band-nemistne-navrhy-cz",
+      "role": "performer",
+      "order": 9,
+      "sort_order": 9,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00216",
+      "band_key": "band-zatrest-cz",
+      "role": "performer",
+      "order": 10,
+      "sort_order": 10,
+      "day": "2025-06-21",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Čtvrtý ročník jednodenního punk/rock/hardcore festivalu Zatrest Fest v Chomoutově u Olomouce, na fotbalovém hřišti TJ Sokol. Akce začíná ve 13:00, vstupné je 490 Kč. Zdroje uvádějí deset účinkujících: XIII. století, The Fialky, Vision Days, Tragedis, Muerti, Našrot, Gummy Pig, 111. pivní peruť, Nemístné návrhy a Zatrest. Fialky uvádějí set XIII. století v 19:15; Našrot zveřejnil změnu svého času na přibližně 16:30. U ostatních kapel nejsou časy setů doloženy."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/zatrest-fest-2025-vol-4-/"
+    },
+    {
+      "type": "ticketing_and_lineup",
+      "url": "https://goout.net/cs/zatrest-fest-2025/szuswnx/"
+    },
+    {
+      "type": "performer_schedule",
+      "url": "https://www.thefialky.cz/odehrane-koncerty/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/zatrest-fest-2025-vol-4-/",
+      "note": "Archivní detail uvádí datum 21. 6. 2025, začátek 13:00, fotbalové hřiště Chomutov (Olomouc), vstupné 490 Kč a devět kapel.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    },
+    {
+      "url": "https://goout.net/cs/zatrest-fest-2025/szuswnx/",
+      "note": "GoOut potvrzuje Olomouc, fotbalové hřiště TJ Sokol, adresu Dalimilova 45/81, začátek 13:00, vstupné 490 Kč a devět účinkujících.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    },
+    {
+      "url": "https://www.olomoucky.denik.cz/zpravy_region/zatrest-fest-olomouc-chomoutov-festival-punk-rock.html",
+      "note": "Olomoucký deník uvádí deset kapel a výslovně doplňuje Zatrest mezi účinkujícími; potvrzuje také Gummy Pig, Muerti, Našrot, Vision Days, Tragedis, Nemístné návrhy a 111. pivní peruť.",
+      "role": "secondary",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.thefialky.cz/odehrane-koncerty/",
+      "note": "Archiv odehraných koncertů The Fialky uvádí XIII. století v programu Zatrest Festu 21. 6. 2025 s časem 19:15.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://www.nasrot.cz/akce/koncerty/s35.aspx",
+      "note": "Oficiální koncertní přehled Našrot uvádí Zatrest Fest 21. 6. 2025 v Olomouci-Chomoutově a změnu setu na cca 16:30.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "time_start"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "event_archive_ticketing_press_and_performer_schedule",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Zdroje se rozcházejí v počtu kapel: Darkzin a GoOut uvádějí devět, Olomoucký deník deset a výslovně přidává kapelu Zatrest. Zatrest je proto uveden s poznámkou o rozdílu mezi zdroji.",
+    "Darkzin používá chybný/nejednoznačný název lokality „Chomutov-Olomouc“; GoOut a Bandzone potvrzují Chomoutov u Olomouce.",
+    "Časy XIII. století (19:15) a Našrot (cca 16:30) pocházejí z archivů samotných kapel; ostatní sety nemají doložené časy.",
+    "Všechny účasti zůstávají announced; individuální post-event důkaz odehrání nebyl nalezen."
+  ]
+}
