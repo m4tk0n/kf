@@ -1615,3 +1615,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00151`: Areál Koupák, Strašice; přesná uliční adresa a GPS nebyly nalezeny, proto zůstává pouze lokalizační adresa bez souřadnic.
 - Nové profily `00781` Našrot (Havlíčkův Brod, hardcore-crossover; prioritní), `00782` Drunken Rabbits a `00783` Petr a písně (event-only, unclassified).
 - Source profil: `source_koupak_fest_2022_strasice.json`. Produkční import neproveden.
+
+
+## E!E a Tragedis – Katovice (2. 12. 2026)
+
+- Event `00236`: E!E a Tragedis, 22. 7. 2022, Klubovna Kluziště Katovice (`00152`). Detail Bandzone potvrzuje oba účinkující, datum a místo; archiv proběhlých koncertů E!E potvrzuje účast E!E.
+- Nové venue `00152`: Klubovna Kluziště Katovice. Přesná ulice, GPS, čas a vstupné nebyly v dostupných zdrojích uvedeny, proto zůstávají null.
+- E!E je confirmed_performed; Tragedis zůstává announced.
+- Source profil: `source_ee_tragedis_katovice_2022.json`. Produkční import neproveden.
