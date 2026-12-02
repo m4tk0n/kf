@@ -356,3 +356,13 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Nový samostatný koncertní event nebyl nalezen. Žádné existující záznamy nebyly smazány ani změněny na odehrané bez důkazu.
 - Zdroje: https://bandzone.cz/babysecondhand?at=gig ; https://www.horniujezd.cz/file.php?nid=11043&oid=4323345 ; https://www.opava-city.cz/files/cz/mesto-urad/o-meste/kroniky/seznam-existujicich-kronik/kronika_2015.pdf ; https://plzenskahudba.cz/kapely.php?detail=6075 ; https://www.barrak-club.cz/en/history/2018 ; https://prazsky-magazin.cz/kultura/program-hudebniho-klubu-modra-vopice-kveten-2018/
 - Další krok: pokračovat ověřováním post-event důkazů pro oznámené termíny a dohledáváním koncertů 2015–2018; roky 2019–2022 vynechat dle pokynu.
+
+
+### 2. 12. 2026 – Baby Secondhand – další kontrola archivů a oznámených termínů
+
+- Opakovaně prověřeny termíny 4. 11. 2016 Sokolík, 3. 3. 2017 Buben, 4. 3. 2017 Klub Art a 7. 5. 2018 Modrá Vopice. Veřejně dohledatelné zdroje nadále dokládají pouze oznámení/plakát či měsíční program; nový nezávislý post-event důkaz nebyl nalezen. Všechny eventy zůstávají announced/listed.
+- Archiv Plzeňské hudby znovu potvrzuje tři již evidované odehrané koncerty: 16. 4. 2016, 22. 4. 2017 a 28. 10. 2017 v Divadle pod lampou. Záznam 22. 4. 2017 je současně uveden v archivu místa. Nejde o nové eventy.
+- Znovu ověřen program 19. 2. 2016 Klub Art Opava: Hláska města uvádí Baby Secondhand + Upside Down!cz + Sidneyho ze Starých Pušek v akustickém setu; zdroj potvrzuje plánování, nikoli odehrání.
+- Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181 ; https://plzenskahudba.cz/mista.php?detail=15 ; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/hlaska_2_2016_final.pdf ; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf ; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_11_hlaska.pdf ; https://prazsky-magazin.cz/zpravodajstvi-prazske/praha/page/2/
+- Nový event ani profil nevznikl; existující záznamy nebyly mazány ani měněny. Počty zůstávají 979 kapel, 201 míst, 326 akcí a 5 turné. Produkční import neproveden.
+- Další krok: pokračovat v hledání dosud nedohledaných koncertů Baby Secondhand 2015–2018 a archivních fotografií/reportů k oznámeným termínům. Roky 2019–2022 vynechat dle pokynu.
