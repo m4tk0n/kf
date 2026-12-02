@@ -59,6 +59,6 @@ Výchozí entita: Hrdinové nové fronty (HNF), ID 00402. Rekurzivní hloubka ne
 ### Stav katalogu
 - Kapely: 410 záznamů, poslední ID 00412.
 - Místa: 57 záznamů, poslední ID 00057.
-- Akce: 70 záznamů v indexech, poslední použité ID 00078.
+- Akce: 78 záznamů v indexech, poslední použité ID 00078.
 - Turné: 2 záznamy.
 - Produkční import: neproveden.
