@@ -969,3 +969,43 @@ Zdroje:
 - https://independentzambrow.blogspot.com/2026/07/index-zespoow-o-o-p-q-r-s-s.html – polský index názvových variant a města Otwock.
 
 Další krok: pokusit se identifikovat pražského jmenovce z 80. let v českých dobových fanzinech a koncertních soupisech; samostatně dohledat první koncerty současného F.O.S.GEN. z roku 2023 a skeny/obsah čísel 2 a 10 fanzinu The Punkavec. Hloubka větve F.O.S.GEN. zůstává nejvýše 2 hrany. Produkční import neproveden.
+
+
+## F.O.S.GEN. 00514 – koncertní historie od roku vzniku (2. 12. 2026)
+
+### Časová kontrola identity
+
+- Profil `00514` je současná pražská kapela vzniklá na přelomu 2022/2023; první koncerty jsou podle uživatelského podkladu z roku 2023.
+- **Tvrdá časová hranice:** žádná akce do 31. 12. 2022 nemůže být koncertem této identity. Historické výskyty Fosgen/Der Sos Fosgen z 80. let se nesmí připojit k profilu `00514`. Koncertní záznamy 2023+ vyžadují doloženou vazbu na současnou kapelu.
+- Prohledány koncertní archivy Punkgen 2024 a 2025, cílené dotazy na první koncert 2023, a kandidátní akce 2025–2026. V dostupném archivu Punkgen 2024 nebyl nalezen žádný záznam F.O.S.GEN.; to není důkaz, že kapela v roce 2024 nekoncertovala.
+
+### Nově dohledané koncertní kandidáty
+
+1. **7. 11. 2025 – Žlutý pes, Pardubice:** Punkgen uvádí Davovou psychózu a F.O.S.GEN. jako program koncertu. Zatím jde o koncertní listing; nebylo nalezeno post-event potvrzení odehrání ani úplný časový program. Venue zatím nevytvářet bez dalšího ověření detailu a adresy.
+2. **15. 11. 2025 – Hospoda Brouk, Praha:** Bandzone uvádí F.O.S.GEN. 19:45–20:15 v programu s Fogi & S. P., Antistress, Interpunkce a Riot Chaos; popis uvádí zimní tour a novou sestavu. Listing potvrzuje plánovaný program, nikoli samostatně skutečné odehrání.
+3. **21. 2. 2026 – Bajkazyl, Hradec Králové:** Bandzone a Darkzin uvádějí F.O.S.GEN. v programu společně s Nátěrovou Hmotou a The Peacemakers, začátek 20:00; adresa Československé armády 216/41. Dva nezávislé programové zdroje, ale zatím bez post-event reportu.
+4. **23. 5. 2026 – JelenFest Open Air, areál hostince U Jelena, Mimoň:** městský zpravodajský dokument uvádí datum, začátek 14:00, F.O.S.GEN. a další programové kapely J.T.N, ASO-NAGA, Továrna na Absolutno, RV-4, Duše, Roztrhlej děda a Osliz. Oznámený program, nikoli potvrzení odehrání.
+5. **5. 6. 2026 – Narozeninoví Marvini v Motole:** Hapsy přebírá facebookovou událost pořadatele V.T. Marvin; uvádí F.O.S.GEN. jako společně vystupující kapelu, 19:00, areál bývalého kempu u restaurace Železná Panna, Plzeňská 279, Praha 5. Zatím sekundární agregace původní události, bez post-event potvrzení.
+6. **14.–15. 8. 2026 – Vzdor Fest XII., Výletiště u Zrzávky, Hostašovice:** F.O.S.GEN. je v sobotním programu uvedena ve Fobiazine, Bandzone a Czechcore; celý vícedenní festivalový program obsahuje také další kapely. Více shodných programových zdrojů, ale post-event doklad konkrétního setu F.O.S.GEN. nebyl nalezen.
+7. **6. 11. 2026 – Last Fuck Off System Generator Party, F O S GEN, Ostrava:** Vikendo uvádí F.O.S.GEN. a Duck, BackFlippingDog a Deafect. Text oznamuje přestávku kapely minimálně na rok. Zatím listing akce; nezaměňovat název prostoru F O S GEN za ověřený název venue bez dalšího zjištění.
+
+### Zdroje nového průchodu
+
+- https://punkgen.sk/koncerty.php?year=2024 – archiv koncertů 2024; v dostupném obsahu nebyl F.O.S.GEN. nalezen.
+- https://punkgen.sk/koncerty.php?year=2025 – koncertní listing 7. 11. 2025 Pardubice.
+- https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour – listing 15. 11. 2025, čas setu a sestava.
+- https://bandzone.cz/koncert/558758-2026-02-21-thepeacemakers-bajkazyl-hradec-kralove – listing 21. 2. 2026, kompletní trojice kapel a místo.
+- https://www.darkzin.cz/archiv-probehlych-akci/punk-rock-night-hradec-kralove-2026/ – nezávislý soupis Punk Rock Night 2026.
+- https://www.mestomimon.cz/modules/file_storage/download.php?file=06765610%7C4013&inline=1#page=23 – městský dokument Mimoně s kompletním oznámeným programem JelenFestu 23. 5. 2026.
+- https://hapsy.co/e/narozeninovi-marvini-v – agregovaný záznam facebookové události pořadatele V.T. Marvin pro 5. 6. 2026.
+- https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich – kompletní oznámený program Vzdor Fest XII.
+- https://bandzone.cz/koncert/560754-hostasovice-vyletiste-u-zrzavky-vzdor-fest-xii – program, datum a venue Vzdor Fest XII.
+- https://www.czechcore.cz/Vzdor-Fest-XII.-P7046172.html – další nezávislé programové oznámení Vzdor Fest XII.
+- https://vikendo.cz/events/last-fuck-off-system-generator-party – listing 6. 11. 2026, jméno místa a oznámená přestávka.
+
+### Stav a další krok
+
+- Zatím nebyl vytvořen žádný nový event ani venue: dostupné zdroje potvrzují programy/listingy, ale ne vždy skutečné odehrání a u některých akcí není přesná identita fyzického prostoru jednoznačná. Kandidáty nezahazovat; po získání post-event dokladu založit event i s neznámými údaji, které nelze doložit.
+- Prioritně dohledat fotoreporty, videa, příspěvky pořadatelů a kapely po 7. 11. 2025, 15. 11. 2025, 21. 2. 2026, 23. 5. 2026, 5. 6. 2026, 14.–15. 8. 2026 a 6. 11. 2026.
+- Dále vyhledat první koncert 2023, The Punkavec č. 2 (Mládí vřed) a č. 10 (rozhovor s Pudinkem), a další koncertní stopy z let 2023–2024. V roce 2024 nebyl v Punkgen archivu nalezen záznam, ale hledání není uzavřeno.
+- Hloubka větve zůstává 2 hrany; neprohlubovat koncertní historii ostatních kapel z line-upů. Produkční import neproveden.
