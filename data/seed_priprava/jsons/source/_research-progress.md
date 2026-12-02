@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 88 – Tvrdé jádro `00064` → Radegast `00404`, F.P.B. `00403`, Majklův strýček `00405`, Visací zámek `00406`, Zóna A `00185`, Už jsme doma `00407`; HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: třetí hrana přes Radegast, Majklův strýček, Visací zámek a Už jsme doma – dohledat konkrétní koncerty a místa; současně ověřit úplný program Rockfestu 1987 a oddělený záznam Live in Pakul '87.
+- **Aktivní větev:** HNF `00402` → Rockfest 88 – Tvrdé jádro `00064` → Radegast `00404` → krajské kolo Rockfestu Ostrava 1987 `00072`; Visací zámek `00406` → první ostravský koncert v Žaláku `00073`; Už jsme doma `00407` → Koncert straněných skupin v Teplicích `00074`; Majklův strýček `00405` → Live Brno/Rubín `00075`, Zlatý meloun `00076`, PKOJF `00077`, plánovaný Futurum `00078`. Další třetí hrany: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: ověřit úplný program Rockfestu 1987, koncertní záznam Live in Pakul '87 a další doložené koncerty Radegastu, Majklova strýčka, Visacího zámku a Už jsme doma.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -17,11 +17,11 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 410 | `00412` |
-| Místa | 54 | `00054` |
+| Místa | 57 | `00057` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=412`, `venue=54`, `event=71`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=412`, `venue=57`, `event=78`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -701,3 +701,14 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nové místo 00054: S-klub Olomouc, současná adresa 17. listopadu 43. ČT potvrzuje koncert Masomlejnu na Mixuláši v S-klubu na konci 1986; historická adresa roku 1986 nebyla samostatně ověřena.
 - Nové indexy: _index_event_1986.json (eventy 00068–00069) a _index_event_1989.json (eventy 00070–00071). Čítače nyní band=412, venue=54, event=71, tour=2.
 - Třetí hrana je nyní doložena: HNF → Žalák 1988 → Masomlejn → Live 89 a HNF → Žalák 1988 → Buřinky II → Dolní Lhota 1989. Produkční import neproveden.
+
+## HNF – rozšíření třetí hrany přes Radegast, Visací zámek, Už jsme doma a Majklův strýček (2. 12. 2026)
+
+- Radegast `00404` → `00072` krajské kolo Rockfestu v Ostravě (prosinec 1987). ČT potvrzuje město, období a postup do pražského finále; přesný den, sál a další line-up nejsou známy.
+- Visací zámek `00406` → `00073` první ostravský koncert v klubu Žalák před Mikulášem 1988. Přesný den a další účinkující nejsou doloženi.
+- Už jsme doma `00407` → `00074` ilegální Koncert straněných skupin v Teplicích po Punkovém parníku 1985. UJD je doloženo jako pořadatel; účast jako vystupující kapely není potvrzena a proto je v eventu vedeno pouze v roli organizer.
+- Majklův strýček `00405` → `00075` koncert v brněnském klubu Rubín v březnu 1988, jehož záznam vyšel jako LP Live Brno 1988 (PHR Records, vydáno 24. 4. 2022). Hostující dechová sekce u skladby Světlo zahrnovala členy Už jsme doma a Extempore; obě kapely nejsou vedeny jako samostatní účinkující celého koncertu.
+- Majklův strýček → `00076` vystoupení U Zlatého melouna 26. 3. 1988 a → `00077` letní scéna PKOJF v Holešovicích 24. 6. 1988. Obě vystoupení jsou doložena citací hlášení StB v akademické studii.
+- Majklův strýček → `00078` plánovaný koncert ve smíchovském Futuru 23. 11. 1988. Záznam StB potvrzuje pouze plán; event_status je unknown a status účasti listed_as_planned. Není započítán jako odehraný koncert a venue není spojeno s dnešním Futurum Music Bar bez potvrzení identity prostoru.
+- Nová místa `00055`–`00057`: klub Rubín Brno, Zlatý meloun – klub v Michalské ulici a letní scéna PKOJF v Holešovicích. U Rubínu a PKOJF zůstává přesná adresa neznámá; u Zlatého melouna je ověřena pouze Michalská ulice bez čísla domu.
+- Nové eventy `00072`–`00078` jsou indexovány do let 1985, 1987 a 1988. Čítače nyní band=412, venue=57, event=78, tour=2. Produkční import neproveden.
