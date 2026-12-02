@@ -1142,3 +1142,11 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Fogi & S. P. je ponecháno jako textová položka v popisu; zdroj nedokládá, zda jde o jednu kapelu, nebo dvě samostatná vystoupení, proto nebyl vytvořen profil ani vazba.
 - Všechny vazby jsou `announced`; Bandzone dokládá plánovaný program a časy, nikoli samostatně odehrání každého setu.
 - Zdroj: https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour.
+
+### JelenFest VIII – úplný program z Mimoňského zpravodaje (event 00166)
+
+- Oficiální Mimoňský zpravodaj, květen 2026, s. 23, potvrzuje JelenFest Open Air v sobotu 23. 5. 2026 od 14:00 v areálu hostince U Jelena. Program uvádí J.T.N., ASO-NAGA, Továrnu na Absolutno, RV-4, Duši, F.O.S.GEN., Roztrhlého dědače a Osliz.
+- Propojeny profily J.T.N. – Já to nebyl `00555` (Stráž pod Ralskem, punk, vznik 1996), Aso-Naga `00554` (Krupka, hardcore punk), RV4 `00033` (Benešov, hardcore punk), Roztrhlej Dedáč `00556` (Slaný, rock punk) a Osliz `00553` (Mimoň, hardcore punk).
+- Továrna na Absolutno a Duše zůstávají v popisu eventu bez band vazby: první projekt se nepodařilo bezpečně identifikovat, druhý má příliš obecný název. Nevytvářet profily pouze odhadem.
+- Bandzone má dva dílčí záznamy stejného data a místa: Jelen Fest VIII (Osliz, Aso-Naga, RV4, Roztrhlej Dedáč) a Jelenfest (J.T.N.). Jsou použity jako podpůrné zdroje, nikoli jako důvod k založení duplicitních eventů.
+- Zdroje: https://www.mestomimon.cz/modules/file_storage/download.php?file=06765610%7C4013&inline=1#page=23; https://bandzone.cz/koncert/560965-2026-05-23-osliz-hospoda-u-jelena-jelenfest; https://bandzone.cz/koncert/560368-2026-05-23-jtn-hospoda-u-jelena-jelenfest.
