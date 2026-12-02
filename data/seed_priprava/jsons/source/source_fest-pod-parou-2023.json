@@ -25,6 +25,42 @@
         "entity_type": "band",
         "field_name": "event_participation;time_play",
         "evidence": "Rozpis uvádí Staré Pušky 29. 7. 2023 od 14:45 do 15:30."
+      },
+      {
+        "entity_key": "band-demophobia-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Program Festu Pod Parou 2023 uvádí Démophobia mezi účinkujícími; profil je založen v seed katalogu."
+      },
+      {
+        "entity_key": "band-barbar-punk-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Program Festu Pod Parou 2023 uvádí Barbar Punk mezi účinkujícími; profil je založen v seed katalogu."
+      },
+      {
+        "entity_key": "band-paragraf-219-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Program Festu Pod Parou 2023 uvádí Paragraf 219 mezi účinkujícími; profil je založen v seed katalogu."
+      },
+      {
+        "entity_key": "band-censorshit-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Program Festu Pod Parou 2023 uvádí Censorshit mezi účinkujícími; profil je založen v seed katalogu."
+      },
+      {
+        "entity_key": "band-streetmachine-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Program Festu Pod Parou 2023 uvádí Streetmachine mezi účinkujícími; profil je založen v seed katalogu."
+      },
+      {
+        "entity_key": "band-ostrov-p-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Program Festu Pod Parou 2023 uvádí Ostrov P mezi účinkujícími; profil je založen v seed katalogu."
       }
     ],
     "url_hash": null,
@@ -114,5 +150,149 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Kontaktní adresa provozovatele 536 není zaměněna s adresou festivalového areálu 90."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-czsk-bands",
+    "url": "https://www.podparou.cz/novinky/detail/id/2368",
+    "domain": "podparou.cz",
+    "title": "MALIGNANT TUMOUR, HANNIBAL LECTER, CENSORSHIT, RV4 a STREETMACHINE NA FPP 2022",
+    "source_type": "official_festival_band_profiles",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-censorshit-cz",
+        "entity_type": "band",
+        "field_name": "origin;formed;genres",
+        "evidence": "Oficiální pořadatel uvádí původ v Ostrově nad Ohří a styl kolem hardcore, metalu a rapu."
+      },
+      {
+        "entity_key": "band-streetmachine-cz",
+        "entity_type": "band",
+        "field_name": "origin;formed;genres;discography",
+        "evidence": "Oficiální pořadatel uvádí Pardubice, založení 1995, historii a vydání kapely."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Jde o starší ročník FPP 2022, zdroj je použit pouze pro profily kapel, nikoli pro program 2023."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-paragraf-219",
+    "url": "https://www.paragraf219.com/kapela.php?historie=6",
+    "domain": "paragraf219.com",
+    "title": "Paragraf 219 – vlastní historie kapely",
+    "source_type": "official_band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-paragraf-219-cz",
+        "entity_type": "band",
+        "field_name": "formed;genres;lineup;discography;concert_history",
+        "evidence": "Oficiální historie popisuje vznik v roce 2004, sestavy, alba a vystoupení na Festu Pod Parou."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Datování prvního koncertu je v rozporu s profilem Punk.cz."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-demophobia",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=148",
+    "domain": "plzenskahudba.cz",
+    "title": "Démophobia – profil a koncertní archiv",
+    "source_type": "band_profile_and_gig_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-demophobia-cz",
+        "entity_type": "band",
+        "field_name": "city;genres;concert_history",
+        "evidence": "Profil uvádí folk, Plzeň a archiv odehraných koncertů."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Projekt je veden samostatně od kapely Znouzectnost."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-barbar-punk",
+    "url": "https://www.hudebniknihovna.cz/barbar-punk.html",
+    "domain": "hudebniknihovna.cz",
+    "title": "Barbar Punk – profil skupiny",
+    "source_type": "band_profile",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-barbar-punk-cz",
+        "entity_type": "band",
+        "field_name": "formed;city;genres;discography",
+        "evidence": "Profil uvádí vznik 2007, Brno, punkrock s folkovými motivy a demo Juch! (2009)."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-censorshit",
+    "url": "https://bandzone.cz/censorshit?at=info",
+    "domain": "bandzone.cz",
+    "title": "Censorshit – O kapele",
+    "source_type": "band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-censorshit-cz",
+        "entity_type": "band",
+        "field_name": "formed;city;genres;first_concert;discography",
+        "evidence": "Vlastní historie uvádí vznik v lednu 1997 v Ostrově nad Ohří, první koncert 17. 5. 1997 a diskografii od dem z let 1997–2000 po album z roku 2021."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2023-streetmachine",
+    "url": "https://bandzone.cz/streetmachine?at=info",
+    "domain": "bandzone.cz",
+    "title": "Streetmachine – O kapele",
+    "source_type": "band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-streetmachine-cz",
+        "entity_type": "band",
+        "field_name": "formed;city;genres;discography",
+        "evidence": "Vlastní historie uvádí založení 1995 v Pardubicích, zakládající členy a alba Konec hry, Realita, Cena pravdy, Svět tě soudí a Ber nebo nech."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
   }
 ]
