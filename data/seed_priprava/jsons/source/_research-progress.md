@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Buřinky II `00411` → Barrák Music Club, Ostrava: 25. 1. 2025 (`00143`, line-up Buřinky II, IQ:60 `00508`, Marxova tchýně `00509`) a 20. 12. 2025 (`00144`, Buřinky II + Malignant Tumour `00510`). Dosažená hloubka 3 hrany; u eventu `00144` zůstává skutečné odehrání nepotvrzené.
+- **Dokončená pracovní jednotka:** Buřinky II `00411` → Festival/Noc mrtvých kapel `00145` (4. 7. 2003, Tenisák – areál TJ Sokol Děhylov); line-up Buřinky II, Marxova tchýně `00509`, Úspěch `00511`, Hazard `00512`, Vabank `00513`. Skutečné odehrání čtyř kapel potvrzuje archiv živých záznamů, Vabank dva retrospektivní profily.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Buřinky II `00411` → historické koncerty 1998 a 2003 a koncertní program v ostravských klubech Rockhill, C5 a Žalák (Pogo). Zpracované koncerty 2025: eventy `00143` a `00144`; nové účinkující IQ:60 `00508`, Marxova tchýně `00509` a Malignant Tumour `00510` jsou třetí hranou a dále se v této větvi nerozvíjejí. Následující úloha: Festival mrtvých kapel 4. 7. 2003 v Děhylově.
+- **Aktivní větev:** Buřinky II `00411` → koncert v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích (1998; datum a přesná adresa neznámé), poté koncertní body v Rockhillu, C5 a Žaláku (Pogo). Dokončené akce: `00143`, `00144` a `00145`; noví účinkující třetí hrany `00508`–`00513` se v této větvi dále nerozvíjejí.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,16 +16,26 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 508 | `00510` |
-| Místa | 98 | `00098` |
-| Akce | 133 | `00144` |
+| Kapely | 511 | `00513` |
+| Místa | 99 | `00099` |
+| Akce | 134 | `00145` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=510`, `venue=98`, `event=144`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=513`, `venue=99`, `event=145`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
-## Poslední dokončená jednotka – Buřinky II
+## Poslední dokončená jednotka – Buřinky II → Festival/Noc mrtvých kapel 2003
+
+- Event `00145`: 4. 7. 2003, Tenisák – areál TJ Sokol Děhylov, Děhylov; Buřinky II, Marxova tchýně, Úspěch, Hazard a Vabank.
+- Název se v primárních retrospektivních profilech liší: Buřinky II uvádějí „Festival mrtvých kapel“, Hazard „Noc mrtvých kapel“. Zachováno jako jedna akce.
+- PUNKWORLD archiv obsahuje živé záznamy Buřinek II, Marxovy tchýně, Úspěchu a Hazardu s datem a místem 4. 7. 2003. Vabank je potvrzen v line-upu dvěma retrospektivními kapelními profily, samostatný živý záznam nalezen nebyl.
+- Nové profily: Úspěch `00511`, Hazard `00512`, Vabank `00513`; nové venue Tenisák – areál TJ Sokol Děhylov `00099`.
+- Vabank zůstává s neúplně ověřenou identitou, bez města a žánru; nezaměňovat s jinými kapelami stejného jména.
+- Source profil: `source_burinky-ii_festival-mrtvych-2003.json` (7 zdrojů).
+- Produkční import neproveden.
+
+## Předchozí dokončená jednotka – koncerty Buřinek II v roce 2025
 
 - Event `00143`: 25. 1. 2025, Barrák Music Club, Ostrava, 19:00; Buřinky II, IQ:60 a Marxova tchýně. Ověřeno oficiálním archivem klubu, historií Buřinek II a archivem IQ:60.
 - Event `00144`: 20. 12. 2025, Barrák Music Club, Ostrava, 20:00; Buřinky II a Malignant Tumour. Oficiální program a oznámení potvrzují ohlášení akce, nikoli její uskutečnění.
@@ -83,7 +93,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat Festivalem mrtvých kapel 4. 7. 2003 na Tenisáku v Děhylově: ověřit přesnou identitu venue, celý line-up Marxova tchýně, Úspěch, Hazard a Vabank a porovnat všechny entity s indexy. Následně zpracovat koncert Buřinek II v Marcel Clubu (1998) a dohledat datované koncerty v Rockhillu, C5 a Žaláku (Pogo).
+Dohledat koncert Buřinek II v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích v roce 1998. Ověřit přesnou identitu místa a zda lze dohledat datum nebo dobový program. Poté prověřit koncertní body v Rockhillu, C5 a Žaláku (Pogo), bez odhadování dat.
 
 ## Pravidla pokračování
 
