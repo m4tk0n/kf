@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Rekonstrukce Punk Island vol. 1 (2002) doplněna o uživatelský přepis plakátu: 28 kapel, 14 v pátek a 14 v sobotu, vstupné 250/400 SKK a pivo 15 SKK. Dobový report Új Szó uvádí 27 kapel; rozpor je zachován. Sedm nových profilů založeno a 21 existujících profilů propojeno. Punk Island vol. 2 (2003) má úplný plakátový program 38 kapel.
+- **Dokončená pracovní jednotka:** Zóna A → Bažant Pohoda 2002 (Trenčín, 19.–20. 7. 2002): kompletní hudební program 122 účinkujících na šesti scénách, samostatný event `00046`, historické venue `00038`, zdrojové vazby a první doplnění biografií/diskografií. Předchozí jednotka: Punk Island vol. 1 (2002) – kompletní uživatelský přepis plakátu a deduplikace Mladých rozletů.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Zóna A → Pohoda 2002 (Trenčín, 20. 7. 2002). Doložena návazná akce s účastí Zóny A a Slobodné Európy; event a historické venue čekají na založení po zpracování kompletního programu. Punk Island vol. 1 (2002) má nyní kompletní uživatelem přepsaný plakátový program 28/28; počet 27 v dobovém reportu zůstává samostatným rozporným údajem.
+- **Aktivní větev:** Zóna A → Bažant Pohoda 2002 `00046` → další koncertní vazby Zóny A a Slobodné Európy do hloubky 3. Pohoda 2002 má kompletní program a historické venue `00038`; další krok je rozpracovat jejich doložené koncertní archivy.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 275 | `00275` |
-| Místa | 37 | `00037` |
+| Kapely | 394 | `00394` |
+| Místa | 38 | `00038` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=275`, `venue=37`, `event=45`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=394`, `venue=38`, `event=46`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat aktivní větví **Zóna A → Pohoda 2002**: zpracovat kompletní více-scénový hudební program oficiálního archivu, deduplikovat všechny účinkující, poté založit samostatný event a historické venue „Areál Pod Sokolicami + Výstavisko TMM“ v Trenčíně. Nezaměnit jej s letištním areálem používaným od roku 2004. Následně pokračovat dalšími doloženými koncertními vazbami Zóny A a Slobodné Európy do hloubky 3 hran; poté navázat otevřenými ročníky Punk Island 2004.
+Pokračovat koncertními archivy **Zóny A** a **Slobodné Európy**: hledat další doložené eventy, celé line-upy a fyzická místa až do třetí hrany od kořene. U každé nalezené akce ověřit, zda již není v seed indexu. Poté navázat prioritními českými a slovenskými punkovými kapelami z dalších ročníků Pohody a otevřeným ročníkem Punk Island 2004. Historický areál Pohody 2002 neslučovat s letištěm používaným od roku 2004.
 
 
 ## Pravidla pokračování
@@ -621,3 +621,15 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 
 - Profily `00056` a `00233` představovaly tutéž bratislavskou kapelu a měly shodný klíč. Jako kanonický byl zachován starší a již dříve evidovaný profil `00056`.
 - Event Punk Island vol. 3 (`00043`) byl přepojen z `00233` na `00056`. Do kanonického profilu byly sloučeny doplňující zdroje, první koncert a vydání z profilu `00233`; duplicitní soubor a indexová položka `00233` byly odstraněny. Čítač zůstává monotónní na `275`.
+
+
+## Bažant Pohoda 2002 – kompletní hudební program a venue (2. 12. 2026)
+
+- Vytvořen samostatný event `00046` **Bažant Pohoda 2002**, datum od 19. 7. 2002, rozsah 19.–20. 7. 2002, Trenčín, Slovensko. Oficiální archiv uvádí návštěvnost přibližně 20 000 osob denně.
+- Vytvořeno historické venue `00038` **Areál Pod Sokolicami + Výstavisko TMM**. Adresa a GPS zůstávají null. Oficiální historie potvrzuje využívání Pod Sokolicami do roku 2003, rozšíření scén na výstavisko a přesun festivalu na letiště v roce 2004. Historický areál není zaměněn s letištěm.
+- Zapsáno 122 hudebních účinkujících a jejich scény: Main stage 17, Blaupunkt stage 27, Durex stage 19, Kofola stage 23, Smint stage 18, Kenvelo stage 18. Denní rozdělení a časy archiv neuvádí, zůstávají prázdné. Program kina, literární čtení a doprovodné aktivity nejsou součástí hudebního line-upu.
+- „ČS.S.R. párty“ je zachováno jako označení party v programu, nikoli samostatná kapela; účinkující dvojicí je Vrťo&Ivo. Tři již existující profily Polemic `00132`, Slobodná Európa `00051` a Zóna A `00185` byly znovupoužity, nikoli duplikovány.
+- Vytvořeny profily účinkujících `00276`–`00394` (119 nových profilů); doplněny ověřené biografické a diskografické údaje u dostupných českých a slovenských kapel. U ostatních účinkujících zůstávají neověřené údaje null/empty, bez domýšlení.
+- Zdrojový profil `source_pohoda_2002.json` nyní obsahuje oficiální vazby na všech 122 účinkujících, event a venue; celkem 25 zdrojových záznamů. Indexy a čítače ověřeny: band 394, venue 38, event 46, tour 2. Event obsahuje 122 unikátních kapelních vazeb a všechny ID jsou v indexu.
+- Produkční import neproveden.
+- Další krok: pokračovat archivy Zóny A a Slobodné Európy do hloubky 3; poté navázat dalšími prioritními kapelami z festivalového programu a Punk Islandem 2004.
