@@ -1183,3 +1183,9 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Čítače `_counters.json`: band `00578`, venue `00123`, event `00176`, tour `00002`. `_status.json` souhlasí. Produkční import neproveden.
 
 **Jediný další krok:** dohledat post-event fotky, reporty nebo přímé potvrzení účasti Fosgenu na Vzdor Fest XII (event `00168`) a případně aktualizovat konkrétní vazbu; bez takového důkazu ponechat `announced`. Následně pokračovat přesným prvním koncertem 2023 a koncerty 2024.
+
+### Vzdor Fest XII – post-event potvrzení konání (event 00168)
+
+- Oficiální web See You In Hell zveřejnil 31. 8. 2026 poděkování: „VZDOR fest XII. byl excelentní“, poděkoval Arnoštu Vzdorovi za pozvání a návštěvníkům za podporu v kotli. Zdroj https://www.seeyouinhell.cz/novinky.html.
+- Event `00168` je proto nyní `event_status=occurred`. Vazba See You In Hell `00564` je `confirmed_performed`.
+- Tento zdroj nepotvrzuje individuálně vystoupení F.O.S.GEN.; jeho vazba `00514` zůstává `announced`. Stejně tak zůstávají announced ostatní kapely bez vlastního post-event důkazu.
