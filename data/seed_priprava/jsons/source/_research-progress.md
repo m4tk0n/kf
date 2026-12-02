@@ -1579,3 +1579,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Archiv proběhlých koncertů E!E potvrzuje datum, čas, název vystoupení a fyzické místo. „Na Kovárně“ zůstává součástí názvu vystoupení, nikoli samostatnou venue.
 - Nové venue `00148`: Palác Akropolis, Kubelíkova 1548/27, 130 00 Praha 3 – Žižkov; oficiální web a Prague City Tourism potvrzují adresu a historii budovy.
 - Event status occurred; source profil `source_ee_unplugged_palac_akropolis_2022.json`. Produkční import neproveden.
+
+
+## E!E a SPS – Divadlo Pod čarou, Písek (2. 12. 2026)
+
+- Event `00232`: E!E a SPS, 23. 4. 2022, Divadlo Pod čarou, Písek (`00129`). Detail koncertu Bandzone potvrzuje datum, obě kapely a adresu Tyršova 431/28, 397 01 Písek.
+- Event status occurred; oba účinkující confirmed_performed. Čas a vstupné nebyly uvedeny.
+- Použity existující profily E!E `00074`, SPS `00024` a venue `00129`; žádná nová entita.
+- Source profil: `source_ee_sps_pisek_2022.json`. Produkční import neproveden.
