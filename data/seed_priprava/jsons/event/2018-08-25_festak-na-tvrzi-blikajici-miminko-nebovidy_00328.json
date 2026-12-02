@@ -1,0 +1,96 @@
+{
+  "type": "event",
+  "id": "00328",
+  "key": "event-festak-na-tvrzi-blikajici-miminko-nebovidy-2018-08-25",
+  "name": "Fesťák na tvrzi 2018",
+  "event_type": "festival",
+  "tour_id": null,
+  "date": "2018-08-25",
+  "date_from": "2018-08-25",
+  "date_to": "2018-08-25",
+  "city": "Nebovidy",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00203",
+  "venue_key": "venue-nebovidska-tvrz-nebovidy-cz",
+  "price": null,
+  "time_start": "16:30",
+  "website_url": "https://www.nebovidskatvrz.cz/nt/index.asp?ID=59&TYPE=AKCE",
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00980",
+      "band_key": "band-blikajici-miminko-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2018-08-25",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Čtvrtý ročník Fesťáku na tvrzi v Nebovidech. Oficiální web pořadatele uvádí začátek v 16:30 a program 12 hudebních vystoupení, s hlavní hvězdou Tichou dohodou. Vystoupení Blikajícího miminka je doloženo jeho vlastním Bandzone videem „Zase znova“, které uvádí živé vystoupení 25. 8. 2018 na Fesťáku na tvrzi. Kompletní line-up festivalu se nepodařilo bezpečně rekonstruovat; evidováno je pouze potvrzené vystoupení Blikajícího miminka."
+  },
+  "urls": [
+    {
+      "type": "official_event",
+      "url": "https://www.nebovidskatvrz.cz/nt/index.asp?ID=59&TYPE=AKCE"
+    },
+    {
+      "type": "post_event_report",
+      "url": "https://www.svoboda.info/galerie/party/foto_festak-na-tvrzi-vzdal-hold-polabskemu-punku/"
+    },
+    {
+      "type": "band_live_video",
+      "url": "https://bandzone.cz/blikajicimiminko/video/62705-blikajici-miminko-zase-znova.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nebovidskatvrz.cz/nt/index.asp?ID=59&TYPE=AKCE",
+      "note": "Oficiální web Nebovidské tvrze uvádí Fesťák na tvrzi dne 25. 8. 2018 od 16:30 do 2:00, čtvrtý ročník, 12 hudebních vystoupení a Tichou dohodu jako hlavní hvězdu.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/blikajicimiminko/video/62705-blikajici-miminko-zase-znova.html",
+      "note": "Vlastní Bandzone profil Blikajícího miminka označuje video „Zase znova“ jako živé vystoupení z Fesťáku na tvrzi 2018, Nebovidská tvrz, Nebovidy, 25. 8. 2018.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "date_from",
+        "venue_key"
+      ]
+    },
+    {
+      "url": "https://www.svoboda.info/galerie/party/foto_festak-na-tvrzi-vzdal-hold-polabskemu-punku/",
+      "note": "Fotoreportáž z 26. 8. 2018 potvrzuje, že čtvrtý ročník festivalu proběhl na Nebovidské tvrzi v sobotu 25. 8. 2018.",
+      "role": "secondary",
+      "supports": [
+        "event_status",
+        "date_from",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_festival_archive_band_live_video_and_post_event_report",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Toto je třetí hrana větve: Baby Secondhand → event 00327 → Blikající miminko 00980 → Fesťák na tvrzi 2018.",
+    "Vazba Blikajícího miminka na festival je potvrzena jeho vlastním živým videem. Kompletní line-up se neuvádí, protože dostupné zdroje jej neobsahují."
+  ]
+}
