@@ -7,17 +7,17 @@
     "root_entity_key": "research-year-2022",
     "root_entity_name": "Ročníkový průchod 2022 – dokončení před rokem 2021",
     "max_depth": 3,
-    "last_completed": "Zahájen ročníkový průchod 2022. Nově zapsány eventy 00216, 00217, 00218, 00219, 00220 a 00222; nová místa 00142 a 00143; nová kapela BOX 00767. Rok 2022 zůstává otevřený a rok 2021 se nesmí začít."
+    "last_completed": "Brněnecfest XXI 2022 (event 00202) zkontrolován proti Darkzin, Festivaly.eu, Bandzone a oficiálnímu dokumentu Vision Days. Potvrzeno post-event videozáznamem 5 setů (The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty, Muerti); ostatních 14 účastí zůstává announced. Kompletní archivní harmonogram 19 setů zachován. Rok 2022 zůstává otevřený; rok 2021 nezačínat."
   },
   "counts": {
-    "bands": 761,
-    "last_band_id": "00767",
-    "venues": 143,
-    "last_venue_id": "00143",
-    "events": 229,
-    "last_event_id": "00222",
-    "tours": 3,
-    "last_tour_id": "00003"
+    "bands": 797,
+    "last_band_id": "00797",
+    "venues": 167,
+    "last_venue_id": "00167",
+    "events": 254,
+    "last_event_id": "00254",
+    "tours": 5,
+    "last_tour_id": "00005"
   },
   "production_import": false,
   "open_questions": [
@@ -68,7 +68,8 @@
     "Ročník 2022 není kompletní: `_index_event_2022.json` obsahuje 10 eventů, ale oficiální archivy prioritních kapel odhalují další dosud nezpracované koncerty a festivaly. Rok 2021 se nesmí začít, dokud nebude rok 2022 uzavřen.",
     "Punk Floid 2022: zpracovat Fesťák pro Ukrajinu 22. 3., Lucky Pery 2. 4., Punkovej večírek 15. 10. a Melodka 27. 10.; porovnat úplné line-upy a místa s dalšími kapelními archivy.",
     "Rok 2022: projít a deduplikovat oficiální archivy E!E, Vision Days, Driák, P.U.M., The Fialky, Volant, Houba, SPS, Totální nasazení, Nežfaleš, !V.V.Ú. a dalších prioritních CZ/SK kapel; doplnit všechny relevantní eventy a celé programy.",
-    "Fest Pod Parou 2022 a Brněnecfest XXI: ověřit úplnost finálních line-upů, individuální odehrání prioritních kapel a všechny fyzické vazby; existující eventy neslučovat ani neduplikovat."
+    "Fest Pod Parou 2022 a Brněnecfest XXI: ověřit úplnost finálních line-upů, individuální odehrání prioritních kapel a všechny fyzické vazby; existující eventy neslučovat ani neduplikovat.",
+    "Brněnecfest 2022: ověřit individuální post-event odehrání zbývajících 14 kapel; potvrzeno pouze 5 setů dokumentem Vision Days. Festivaly.eu uvádí 18 jmen, zatímco archiv Darkzin/Bandzone 19 včetně P.U.M.; zachovat rozdíl a dohledat, zda P.U.M. je vynechaný záznam nebo samostatná položka. Prověřit identitu Průser (event-only 00759) a potvrzení programu/účasti."
   ],
   "next_step": "Dokončit ročník 2022: projít oficiální koncertní archivy všech prioritních CZ/SK kapel, porovnat kandidáty s event indexem, doplnit úplné programy, místa, účasti a post-event potvrzení do hloubky nejvýše 3 hran. Teprve po uzavření roku 2022 pokračovat rokem 2021; stejný postup opakovat pro všechny starší ročníky."
 }
