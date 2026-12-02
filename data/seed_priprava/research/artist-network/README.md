@@ -1418,7 +1418,7 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 
 ## Původní Punk Island – vol. 1 (2002)
 
-- Zapsán event **Punk Island vol. 1**, 19. 7. 2002, Dobrohošť (event 00045, venue 00037). Zóna A potvrzuje Zónu A, Konflikt a Auróru; úplný line-up není zatím doložen.
+- Zapsán event **Punk Island vol. 1**, 19.–20. 7. 2002, Dobrohošť (event 00045, venue 00037). Dobový report Új Szó potvrzuje fotbalové hřiště v Doborgazu, přibližně 1 200 návštěvníků a 27 kapel; jmenovitě dokládá Zónu A, Auróru, N.V.Ú., Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller. Připojeno osm doložených kapel, založen profil Sodn Dan (00254); citace zpěváka Prosectury nebyla považována za důkaz jejího vystoupení.
 - Čítače: 252 kapel, 37 míst, 45 akcí celkem. Produkční import neproveden.
 
 
@@ -1434,4 +1434,14 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - **2006:** koncertní archiv Punkgen a dobové oznámení potvrzují 21.–22. 7.; Punkgen fotogalerie uvádí 14.–15. 7. Event 00041 používá 21.–22. 7. podle koncertního programu a oznámení, alternativní datum je zachováno jako rozpor.
 - **2007:** Ticketportal uvádí hlavní program 20.–21. 7., ale otevření festivalových bran již 19. 7. ve 12:00. Event 00040 má období 19.–21. 7. a hlavní koncertní datum 20.–21. 7.
 - **2008:** Punkgen fotogalerie uvádí 17.–18. 7.; Punkgen koncertní archiv, Punk Portal a archiv The Fialky potvrzují program 18.–19. 7. Event 00039 zachycuje širší rozpětí 17.–19. 7. a uvádí hlavní program 18.–19. 7. Čas The Fialky je rovněž rozporný: jejich archiv uvádí 12:00, festivalový program 12:55–13:30.
-- Neúplné line-upy: 2002 pouze 3 potvrzená jména, 2003 14, 2004 29 z avizovaných 40. Další výzkum má přednostně hledat dobové plakáty, programy a archivní stránky k těmto třem ročníkům.
+- Neúplné line-upy: 2002 má potvrzených 8 jmen z celkových 27 kapel; 2003 má 14 doložených jmen; 2004 má 29 doložených jmen z avizovaných 40. Další výzkum má přednostně hledat kompletní dobový program prvního ročníku 2002 a zbývajících 11 jmen ročníku 2004; u 2003 pokračovat jen při nalezení nového konkrétního pramene.
+
+
+## Punk Island 2002 – doplnění dobového reportu (2. 12. 2026)
+
+- Új Szó publikovalo 26. 7. 2002 report z prvního ročníku: dvoudenní festival 19.–20. 7. na fotbalovém hřišti v Doborgazu, přibližně 1 200 návštěvníků a celkem 27 účinkujících.
+- Jmenovitě jsou potvrzeni Zóna A, Auróra, N.V.Ú., Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller. Osm kapel bylo propojeno s eventem 00045; sedm profilů již existovalo, nově založen Sodn Dan 00254 (Slovinsko, Železniki; grindcore/hardcore punk, profil zahraničního účinkujícího).
+- Zpěvák Prosectury poskytl v reportu citaci; to není dostatečný důkaz, že kapela na festivalu vystoupila, proto nebyla připojena k line-upu.
+- Venue 00037 bylo rozšířeno na období 2002–2008: dobový článek potvrzuje fotbalové hřiště v Doborgazu již v roce 2002. Přesná adresa a GPS zůstávají null.
+- Zdroj `source_punk_island_2002.json` doplněn o Új Szó a vazby na event i osm jmenovaných kapel. Celkový počet kapel 254. Kompletní line-up 27 kapel zůstává otevřený; zbývá dohledat 19 nejmenovaných účinkujících.
+- Další krok: hledat dobový plakát nebo archivní program 2002; poté doplnit chybějících 11 jmen ročníku 2004. Produkční import neproveden.
