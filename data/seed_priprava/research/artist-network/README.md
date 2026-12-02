@@ -1967,3 +1967,9 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nové profily účinkujících `00542–00549`; neověřené údaje zůstávají null/unclassified.
 - Eventy 00174 a 00176 zůstávají announced bez potvrzení konání; 00175 je occurred podle výslovného údaje Kdykde. Vazby účinkujících zůstávají announced do post-event ověření.
 - Indexy a čítače ověřeny bez duplicit; produkční import neproveden.
+
+### The Punkavec – digitální výtisk s profilem Pudinka (2. 12. 2026)
+
+- Nalezen digitální výtisk The Punkavec: https://cdnc.heyzine.com/files/uploaded/v3/6fa1c1dc27004943feece0f7bd059d29ddb241f4.pdf.
+- Strana 22 uvádí Pudinka jako zpěváka F.O.S.GEN. a popisuje jeho a Blindinu dobrovolnickou práci na ochraně mořských želv, mangrovů a korálových útesů v Indonésii. Strana 39 uvádí redakční kredit The Punkavec.
+- Číslo vydání není v dostupném textovém výstupu jednoznačně určeno; nepřiřazovat automaticky k číslu 10 bez ověření obálky/tiráže. Veřejná kopie čísla 2 a sekce Mládí vřed zatím nenalezena.
