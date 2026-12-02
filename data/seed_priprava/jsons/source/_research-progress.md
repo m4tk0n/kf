@@ -1363,3 +1363,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Aftermovie používá skladbu „Naše firma“ projektu Stará Puška `00025`; nejde o důkaz vystoupení skupiny Staré pušky `00049`, projekty zůstávají oddělené.
 - Přidáno místo `00136`, 35 nových minimálních profilů `00608`–`00642`, source profil `source_stare-pusky_punkaci-detom-2023.json`; aktualizovány indexy a čítače. Produkční import neproveden.
 - Další krok: dohledat přesný den/čas setu Starých pušek a individuální post-event potvrzení dalších prioritních CZ/SK kapel; poté pokračovat zbývajícími festivalovými větvemi 2023.
+
+
+### Staré pušky – Tři sestry 38 let Open Air 2023 (2. 12. 2026)
+
+- Event `00196`: Tři sestry 38 let Open Air 2023, 26.–27. 5. 2023, A-park Ledárny Braník, Praha; venue `00137`.
+- Zapsáno 11 doložených účinkujících: Pirates of the Pubs, Totální nasazení, Staré pušky, SPS, The Toy Dolls, MZH, Synové výčepu, Doctor P.P., E!E, Vypsaná fiXa a Tři sestry. Post-event reporty potvrzují vystoupení všech jedenácti; Staré pušky hrály 26. 5. přibližně od 17:30.
+- Nové plné profily `00643`–`00647` a venue `00137`; šest zdrojů. Aktualizovány profily již existujících kapel, indexy a čítače. Produkční import neproveden.
+- Další krok: Mighty Sounds 2023, Punkrock Beach Party 2023 a Fest Pod Parou 2023; hloubka nejvýše 3 hrany.
