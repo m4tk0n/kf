@@ -1365,3 +1365,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Doplněna akce **Cestujúci Punk Island Stred**, 14. 3. 2026, Urban Spot 00036, event 00037. Line-up: Veľkosklad 00125, Hrubý Domáci Produkt 00120, Hasiaci Prístroj 00126, N.V.Ú. 00127, Konflikt 00059, The Trousers 00123 a Punkreas 00121.
 - Profily N.V.Ú. a !V.V.Ú. zůstávají oddělené; !V.V.Ú. vznikla po odchodu Štěpána Málka z N.V.Ú. v roce 2019.
 - Čítače po doplnění: 127 kapel, 36 míst, 37 akcí 2026. Zdrojové doklady v `source_punk_island_2026.json`.
+
+
+### Cestujúci Punk Island F(w)est – Bratislava 2025
+
+- Zapsán event **00038**, 19. 12. 2025, Majestic Music Club (venue 00005). Program: Zputnik 00128, Hrubý Domáci Produkt 00120, zakázanÝovoce 00129, Auróra 00122, Konflikt 00059, Načo Názov 00130, Fishing Strip 00131.
+- Nové profily 00128–00131; u všech doplněna biografie a dostupná diskografie, u každého také zdrojový doklad účasti. Zdroj `source_punk_island_2025.json`.
+- Celkový počet kapel 131; akcí celkem 38 (37 v roce 2026 a 1 v roce 2025). Produkční import neproveden.
