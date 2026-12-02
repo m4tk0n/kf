@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** I.Z.S. → Lesní Punk 2026 → Nechápadla → Nechápadla fest 2026; doložena třetí hrana a celý desetibandový program.
+- **Dokončená pracovní jednotka:** Stará Puška (sólový projekt Sydneyho) → GOD SAVE THE CHAOS fest 2026, Punk Rock Xmas vol. 19 a Střepy a střípky; propojeny tři akce a související kapely/místa.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je ověřit Distrofest II (10. 10. 2026, Praha), úplný program a konkrétní místo. Paralelní kořeny: nově evidované prioritní kapely 00090–00102.
+- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je ověřit Distrofest II (10. 10. 2026, Praha), úplný program a konkrétní místo. Stará Puška má zpracované tři doložené akce; otevřené zůstává další ověření sólových koncertů.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 104 | `00104` |
-| Místa | 29 | `00029` |
-| Akce 2026 | 29 | `00029` |
+| Kapely | 111 | `00111` |
+| Místa | 32 | `00032` |
+| Akce 2026 | 32 | `00032` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=104`, `venue=29`, `event=29`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=111`, `venue=32`, `event=32`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -326,3 +326,15 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nové místo Sokolovna Chotěboř 00029 a event Nechápadla fest 2026 00029. Zdrojový profil `source_nechapadla_fest_2026.json` obsahuje doložení akce, místa a všech deseti účastníků.
 - Aktualizované čítače: 104 kapel, 29 míst, 29 akcí 2026, 2 turné. Hloubka I.Z.S. → Lesní Punk → Nechápadla → Nechápadla fest = 3 hrany. Produkční import neproveden.
 - Další konkrétní krok: ověřit Distrofest II (10. 10. 2026, Praha) z koncertního archivu I.Z.S.; dohledat samostatný eventový zdroj, celý line-up a přesné místo. Pokud nebude doložen kompletní program, ponechat pouze výzkumný kandidát.
+
+
+## Stará Puška (sólový projekt Petra „Sydneyho“ Matěje) – koncertní vazby 2026 (2. 12. 2026)
+
+- Existující profil **Stará puška 00025** byl rozšířen; nový profil nebyl zakládán. Výzkum rozlišuje sólový projekt Stará Puška od skupiny Staré pušky 00049. Český rozhlas popisuje sólovou podobu jako komornější podobu skupiny; obě identity zůstávají oddělené a koncertní vazby se nepřenášejí automaticky.
+- Založeny tři doložené akce a místa:
+  - **GOD SAVE THE CHAOS fest volume 12**, 13.–14. 6. 2026, U potoka za kempem, Střelské Hoštice, 450 Kč; event 00030, venue 00030. Bandzone uvádí 10 účinkujících; aftermovie potvrzuje odehrání. Stará Puška má set 21:00 podle programu Darkzin. Propojeny také Funkce šroubu 00086, PPB 00094 a nové profily Modrý Pondělí 00105, Do řady! 00106, TOSH! 00107, Crow to Crow 00108, Krwawý Koleno 00109, Garage Rattlesnakes 00110 a zahraniční účastník Death in Your Yard (IL) 00111. U názvu Modrý Pondělí vs. Pondělníci je ponechán rozpor; čas 19:00 proto není přiřazen profilu Modrý Pondělí.
+  - **Střepy a střípky – Akustický Žižkov podruhé**, 13. 11. 2026, Hospůdka Nad Viktorkou, Praha; event 00032, venue 00032. Doložen sólový akustický program Sydneyho. Čas je nejednotný (19:00 vs. 20:00), proto zůstává null.
+  - **Punk Rock Xmas vol. 19**, 12. 12. 2026, Futurum Music Bar, Praha; event 00031, venue 00031. Oficiální klubový program uvádí set Staré Pušky 20:00–21:00, The Fialky 21:20–22:20, Nežfaleš 22:40–23:40 a Štamgasti 18:50–19:40; dveře 18:00. Vstupné 550 Kč je doloženo sekundárním archivem.
+- Aktualizovány profily Stará Puška 00025, Staré pušky 00049 (pouze vztah přes Sydneyho, nikoli sloučení), Funkce šroubu 00086, PPB 00094, The Fialky 00002, Nežfaleš 00004 a Štamgasti 00030. Zdroje jsou centralizovány v `source_stara_puska_2026.json`.
+- Čítače a indexy po zápisu: **111 kapel, 32 míst, 32 akcí 2026, 2 turné**. Všechny eventové vazby na profily a místa byly ověřeny proti typovým indexům. Produkční import neproveden.
+- Další konkrétní krok: pokračovat podle hlavní fronty I.Z.S. → Distrofest II (10. 10. 2026, Praha); u Staré Pušky následně dohledat další sólové koncerty pouze s potvrzením, že jde o Sydneyho sólový projekt, nikoli o kapelu Staré pušky.
