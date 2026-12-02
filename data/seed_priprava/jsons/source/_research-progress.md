@@ -1643,3 +1643,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové event-only profily `00788`–`00792`: Gaia Mesiah, Törr, Fatal Punishment, Steelfaith a DC Radio; jejich další historie se nerozšiřuje bez identifikačního ověření.
 - Úplný line-up zůstává otevřený, protože festivalový přehled uvádí také další nejmenované kapely.
 - Source profil: `source_altros_rockfest_2022.json`. Produkční import neproveden.
+
+
+## Tři sestry – Letní open air tour 2022 (2. 12. 2026)
+
+- Nové turné `00004`: Tři sestry – Letní open air tour 2022. Založen nadřazený záznam v `_tour.json`; první tři doložené zastávky jsou eventy `00239`–`00241`.
+- `00239` – 27. 5. 2022, Pardubický pivovar – Pernštejn, Pardubice (`00155`); E!E, Tři Sestry, MZH.
+- `00240` – 4. 6. 2022, Koupaliště a kemp Jablonné v Podještědí (`00156`); E!E, Tři Sestry, MZH.
+- `00241` – 10. 6. 2022, Amfiteátr Plaza, Plzeň (`00157`); E!E, Tři Sestry, MZH.
+- Nová místa `00155`–`00157` mají ověřené adresy/GPS a samostatné profily. U Jablonného je zaznamenán rozdílný zápis adresy Markvartice č. 21/22; ponechán katalogový zápis a ověřené GPS.
+- E!E je confirmed_performed podle archivu proběhlých koncertů; Tři Sestry a MZH zatím announced podle detailů koncertů. Časy setů nebyly uvedeny.
+- Turné je zatím částečné: další zastávky z roku 2022 budou dohledány a připojeny k témuž tour ID. Produkční import neproveden.
