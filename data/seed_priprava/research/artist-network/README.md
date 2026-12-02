@@ -1831,3 +1831,14 @@ Nové historické místo: Marcel Club / Hospoda Na hřišti `00100`. Současný 
 Source profil: `source_burinky-ii_marcel-club-1998.json` (2 zdroje). Aktualizován profil Buřinek II, index míst, nový index eventů 1998 a čítače. Event je doložený, ale s neznámým přesným datem. Produkční import neproveden.
 
 Další krok: prověřit identitu a historické adresy klubů Rockhill a C5 a dohledat konkrétní akci „Pogo“ v Žaláku, které oficiální historie Buřinek II zmiňuje bez dat.
+
+
+## Buřinky II → původní Rock Hill, C5 a Žalák/Pogo (2. 12. 2026)
+
+Česká televize v historii Buřinek II potvrzuje vystupování v klubech Rockhill a C5 a návrat do Žaláku na akci „Pogo“, ale neuvádí konkrétní data. Původní Rock Hill se podařilo identifikovat: podle Encyklopedie Ostravy fungoval na Hulváckém kopci od 4. 10. 1991 do 8. 6. 1992. Městský obvod Mariánské Hory uvádí, že sídlil v historickém hostinci č. p. 211 na ulici 28. října; budova později vyhořela. Současný Rock Hill Music Club je obnovený podnik v jiné budově o několik metrů dál a nesmí se s původním místem sloučit.
+
+Nové místo: Rock Hill (historický klub) `00101`. Přesná dnešní adresa a GPS zůstávají null; historické č. p. 211 je zaznamenáno pouze v popisu. Přestože Buřinky II v původním Rockhillu hrály, přesné datum ani počet koncertů nejsou doloženy, proto nebyl vytvořen konkrétní event.
+
+C5 se nepodařilo jednoznačně identifikovat a „Pogo“ zůstává názvem akce v Žaláku, nikoli novým místem. Bez data nevzniká další event. Source profil: `source_burinky-ii_rockhill-c5-pogo.json` (4 zdroje). Aktualizován profil Buřinek II, index míst a čítač. Produkční import neproveden.
+
+Další krok: dohledat identitu C5 a případné plakáty či vzpomínky na akci Pogo v Žaláku; ověřit, zda existují datované koncerty Buřinek II v původním Rockhillu v období 1991–1992.
