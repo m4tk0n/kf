@@ -1,0 +1,72 @@
+{
+  "type": "band",
+  "id": "01027",
+  "key": "band-satisfucktion-cz",
+  "identity_id": "01027",
+  "name": "Satisfucktion",
+  "aliases": [],
+  "city": "České Budějovice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1991,
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/"
+    },
+    {
+      "type": "official",
+      "url": "https://satisfucktion.cz/"
+    }
+  ],
+  "website_url": "https://satisfucktion.cz/",
+  "logo_url": null,
+  "description": {
+    "period": "1991–2026",
+    "text": "Satisfucktion je účinkující Basinfirefestu 2022. Profilové údaje jsou převzaty z uvedeného kapelního profilu a samostatných zdrojů; koncertní vazba na festival je doložena archivním programem."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+      "note": "Archivní line-up Basinfirefestu 2020 + 2021 + 2022 uvádí Satisfucktion mezi účinkujícími ročníku 23.–26. 6. 2022.",
+      "role": "secondary",
+      "supports": [
+        "event_participation"
+      ]
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=1813-Satisfvcktion&lang=CZ",
+      "note": "CzechMusic: založení 1991 ve Vyšším Brodě, pozdější působení v Českých Budějovicích, historie a diskografie.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "city",
+        "formed",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://satisfucktion.cz/",
+      "note": "Oficiální web kapely: sestava, diskografie a historie od roku 1991.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "secondary_profile_plus_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
