@@ -17,11 +17,11 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 435 | `00437` |
-| Místa | 62 | `00062` |
-| Akce 2026 | 39 | `00088` |
+| Místa | 63 | `00063` |
+| Akce 2026 | 40 | `00089` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=437`, `venue=62`, `event=88`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=437`, `venue=63`, `event=89`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -748,3 +748,6 @@ Výchozí kapela: P.V.A. `00061`, Plzeň, punk rock. Hloubka maximálně 3 hrany
 ### Další krok
 
 Projít celý archiv P.V.A. na Plzeňské hudbě (koncerty 2010–2026 a festivaly 2010–2026), ověřovat úplné programy, deduplikovat proti stávajícím ročním indexům, doplňovat profily účinkujících a samostatná fyzická místa. Následně otevřít třetí hranu přes nové prioritní punkové kapely. Produkční import neproveden.
+
+
+Třetí hrana P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Drtimosaz `00427` → Festival na ulici 2026 – Drtimosaz `00089` na Náplavce U Ježíška `00063` v Plzni (16. 8. 2026, 19:00–20:00). Profil Drtimosaz doplněn o vznik v lednu 2004, personální historii a devět vydání 2004–2024. Samostatný source profil rozšířen o Bandzone historii, koncert a městský profil venue.
