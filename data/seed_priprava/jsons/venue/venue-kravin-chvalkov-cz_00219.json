@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "id": "00219",
+  "name": "Kravín Chválkov",
+  "city": "Chválkov",
+  "country": "CZ",
+  "address": "Kravín, Chválkov, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/kravin-fest-2022-vol-6-/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Festivalový areál v Chválkově označovaný jako Kravín Chválkov. Archivní detail Kravín festu 2022 uvádí toto místo."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/kravin-fest-2022-vol-6-/",
+      "note": "Archivní detail uvádí Kravín Chválkov, obec Chválkov.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
