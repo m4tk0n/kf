@@ -1,0 +1,118 @@
+{
+  "type": "event",
+  "id": "00367",
+  "tour_id": null,
+  "key": "event-00367-kozy-fest-2022-vol-12-2022-08-06",
+  "name": "Kozy Fest 2022 (vol. 12)",
+  "event_type": "festival",
+  "date": "2022-08-06",
+  "date_from": "2022-08-06",
+  "date_to": "2022-08-06",
+  "city": "Kozárovice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00233",
+  "venue_key": null,
+  "price": "zdarma",
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00003",
+      "band_key": "band-totalni-nasazeni",
+      "name": "Totální nasazení",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-08-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00024",
+      "band_key": "band-sps",
+      "name": "SPS",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-08-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01082",
+      "band_key": "band-deliwery-event-only",
+      "name": "Deliwery",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-08-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00080",
+      "band_key": "band-nizka-uroven-cz",
+      "name": "Nízká úroveň",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-08-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01083",
+      "band_key": "band-brouci-na-zadech-event-only",
+      "name": "Brouci na zádech",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-08-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-08-06",
+    "text": "Festivalová akce s účastí Nízké úrovně dne 2022-08-06. Archivní detail uvádí datum 2022-08-06, místo a line-up, vstupné zdarma. Účasti zůstávají announced bez nezávislého post-event potvrzení."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/kozy-fest-2022/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/kozy-fest-2022/",
+      "note": "Archivní detail uvádí datum 2022-08-06, místo a line-up, vstupné zdarma.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
