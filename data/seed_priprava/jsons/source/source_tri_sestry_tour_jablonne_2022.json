@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-tri-sestry-tour-jablonne-2022",
+    "url": "https://bandzone.cz/koncert/526666-2022-06-04-ee-jablonne-v-podjestedi",
+    "domain": "bandzone.cz",
+    "title": "Koupaliště Jablonné v Podještědí",
+    "source_type": "official_event_detail",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-tri-sestry-open-air-tour-2022-jablonn-v-podje-t-d-",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Detail Bandzone uvádí 2022-06-04, Jablonné v Podještědí, místo a tři účinkující E!E, Tři Sestry a MZH."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv proběhlých koncertů E!E potvrzuje vystoupení na této zastávce."
+      },
+      {
+        "entity_key": "band-tri-sestry-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí Tři Sestry."
+      },
+      {
+        "entity_key": "band-mzh-unknown",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí MZH."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  }
+]
