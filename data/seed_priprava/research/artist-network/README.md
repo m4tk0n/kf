@@ -2246,3 +2246,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Opraven popis eventu tak, aby odpovídal skutečnému stavu 18/19; odstraněno zastaralé tvrzení, že P.U.M., VHS, Punk Floid a Bez šance jsou stále neověřené.
 - Zdroje: Punk Floid `https://www.punkfloid.com/brnenec-brnenec-fest`; E!E `https://www.eecka.eu/concerts/?year=2022`; SPS `https://sps.litvinoff.cz/_novinky.html`; Vision Days `https://www.youtube.com/watch?v=FcWnYGcb16A`.
 - Produkční import neproveden; rok 2021 nezačínat.
+
+
+## Brněnecfest 2022 – návazná koncertní větev Průser / Driák / Vision Days (2. 12. 2026)
+
+- V archivech proběhlých koncertů Driáku a Vision Days nalezena společná akce 12. 11. 2022 v Kutné Hoře: Driák, Vision Days, Průser, Svoloč a Malomocnost Prázdnoty.
+- Založen event `00255` (`2022-11-12_driak-vision-days-pruser-svoloc-malomocnost_kutna-hora_00255.json`). Datum, město a sestava jsou doloženy dvěma nezávislými kapelními archivy; přesný název akce a venue zůstávají neznámé, proto `venue_id: null`.
+- Založen samostatný event-only profil Průser `00798` pro Kutnou Horu. Není sloučen s Brněnecfest profilem Průser `00759`; podobné jméno a společný okruh kapel zatím nestačí k prokázání totožnosti.
+- Propojení v hloubce 3: Brněnecfest 2022 → Driák / Vision Days → koncert Kutná Hora 12. 11. 2022 → Průser / Svoloč / Malomocnost Prázdnoty.
+- Zdroje: `https://bandzone.cz/driak?at=gig&gy=2022&np=12`; `https://bandzone.cz/visiondays?at=gig&gy=2022`.
+- Další úkol: dohledat název akce a konkrétní místo v Kutné Hoře; ověřit, zda Průser 00798 může být totožný s Brněnec profilem 00759. Do vyřešení zachovat oddělené profily.
+- Rok 2021 nezačínat; produkční import neproveden.
