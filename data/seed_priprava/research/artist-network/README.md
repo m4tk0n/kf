@@ -1261,3 +1261,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - U Modrých tanků zachován doložený tvar názvu **Modrý tanky**. U kapel bez spolehlivě ověřeného města, aktuální sestavy nebo úplné diskografie nebyly údaje domýšleny.
 - Profily využívají oficiální weby, Bandzone, Českou televizi – Bigbít, Projekt Punk, Databázi punku, CS Music a další katalogové či rozhovorové zdroje. Vazby mezi Zastávkou Mileč a Znouzectností, stejně jako koncertní předskokanství Aqva Silentia před Znouzectností, jsou popsány ve zdrojích; nebyly vytvářeny neověřené samostatné koncertní záznamy.
 - Změny jsou uloženy výhradně v `data/seed_priprava/jsons/band/`, v `_index_band.json` a v tomto výzkumném README. **Produkční import ani nasazení neproběhly.**
+
+
+## Požadované profily a nové vazby (2. 12. 2026)
+
+- Přidány profily 00059–00071: Konflikt, Nekultúra, P.V.A., Šanov 1, Davová psychóza, nabosoposkle, Ztráta Času, Vráťa Hošek, Apple Juice, Takhle Vole, Rozruch!, Emergency Brake a Lepší Stavy.
+- Sex Deviants (00016) již existoval a nebyl duplikován.
+- Doložené vazby: Konflikt – Totální nasazení (společné výroční turné 2010); Davová psychóza – Zeměžluč (split EP 2001); Číro Fest 2025 propojuje Vráťu Hoška, Apple Juice, Lepší Stavy, Takhle Vole a Emergency Brake. Rozruch! se objevil na společné akci s Total Chaos a Nervou 24. 5. 2024 v Kabinetu MÚZ.
+- U Ztráty Času byla rozlišena chomutovská punk-ska kapela od stejnojmenné pražské metalové formace. Vráťa Hošek je veden odděleně od Vadného Hrošíka. Lepší Stavy mají otevřenou návaznost na pozdější název Stav ztráty.
+- Zdrojové profily jsou v jsons/source/source_requested_bands_2026.json; index kapel obsahuje 71 položek a čítač band byl synchronizován na 71. Produkční import nebyl proveden.
