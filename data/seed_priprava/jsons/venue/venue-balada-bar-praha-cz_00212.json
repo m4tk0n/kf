@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "id": "00212",
+  "name": "Balada Bar",
+  "city": "Praha",
+  "country": "CZ",
+  "address": "Pod Plynojemem 1274/5, Praha, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-v-balade/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Hudební bar v Praze. Archivní detail koncertu Plexis 19. 3. 2022 uvádí adresu Pod Plynojemem 1274/5."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-v-balade/",
+      "note": "Archivní detail uvádí Balada Bar, adresu Pod Plynojemem 1274/5, Prahu a začátek akce v 19:00.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
