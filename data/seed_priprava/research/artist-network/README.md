@@ -2641,3 +2641,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Venue `00179`: Dostihová dráha Slušovice, Dostihová 674, Slušovice. Rozlišena druhá edice 4. 8. od první edice 3. 6. 2023; nejde o stejný event.
 - Založeny profily Doga `00876`, Harlej `00877` a Morčata na útěku `00878`; XIII. století používá profil `00810`.
 - Aktuální čítače: band 878, venue 179, event 272, tour 5. Produkční import neproveden.
+
+
+## XIII. století – NB.FOOT.FEST 2023 (2. 12. 2026)
+
+- Event `00273`: **NB.FOOT.FEST 2023 (vol. 10)**, 19. 8. 2023, fotbalové hřiště Nová Bystřice, Na Zátiší 593. Festivaly.eu uvádí osm kapel včetně XIII. století; CS MUSIC uvádí sedm a Colectiv vynechává. Rozpor zůstává otevřený.
+- Založeny event-only profily Deloraine `00879`, Povodí Ohře `00880`, Foggy Dude `00881` a Colectiv `00882`; stávající profily dalších čtyř účinkujících byly znovu použity.
+- Všech osm účastí zůstává announced bez individuálního post-event potvrzení. Čas vstupu 14:00 (CS MUSIC) a začátek 15:00 (Festivaly.eu) nejsou zaměňovány.
+- Aktuální čítače: band 882, venue 180, event 273, tour 5. Produkční import neproveden.
