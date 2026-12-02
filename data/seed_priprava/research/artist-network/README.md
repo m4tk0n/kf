@@ -2687,3 +2687,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00278`: **XIII. Století – Kutná Hora 2024**, 27. 4. 2024 od 20:30, Česká 1. Oficiální program PB Production uvádí vstupné 400 Kč; Kutnohorské listy koncert avizovaly 22. 4. 2024.
 - Venue `00183`: Česká 1, Česká 983, Kutná Hora.
 - Účast XIII. století zůstává announced bez post-event potvrzení. Čítače: band 887, venue 183, event 278, tour 5. Produkční import neproveden.
+
+
+## Dny Ježka 2024 (15. 6. 2024)
+
+- Event `00280`: **Dny Ježka 2024**, 15. 6. 2024, pivovarská zahrada Pivovaru Ježek, Jihlava; znovu použita venue `00177`.
+- Oficiální program uvádí vstupné 150/200 Kč; pořadatel 31. 7. 2024 zveřejnil poděkování účastníkům, čímž potvrzuje konání akce. Archiv kapely uvádí XIII. století, ale individuální odehrání zůstává announced.
+- Text programu je v obrázku, jeho obsah není dostupný v extrakci; neověřený line-up se nedoplňuje.
+- Čítače: band 898, venue 184, event 280, tour 5. Produkční import neproveden.
