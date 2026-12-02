@@ -79,5 +79,58 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Historický zdroj pro provoz klubu kolem roku 2000."
+  },
+  {
+    "type": "source",
+    "key": "source-punkgen-princovia-davova-svidnik-2004",
+    "url": "https://www.punkgen.sk/reporty.php?id=3",
+    "domain": "punkgen.sk",
+    "title": "Princovia + Davová Psychóza – Svidník, Holíčstvo (4.–5. 3. 2004)",
+    "source_type": "eyewitness_concert_report",
+    "reliability": "eyewitness",
+    "links": [
+      {
+        "entity_key": "event-princovia-davova-psychosa-svidnik-2004-03-04",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;price;description",
+        "evidence": "Report popisuje koncert Princovia a Davovej Psychózy 4. 3. 2004, vstupné 70 SKK a pivo 25 SKK."
+      },
+      {
+        "entity_key": "event-princovia-davova-psychosa-svidnik-2004-03-05",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;price;description",
+        "evidence": "Report výslovně popisuje páteční opakování akce ve Svidníku 5. 3. 2004, Princovia kolem 22:00, Davová Psychóza ve 23:00 a vstupné 100 SKK."
+      },
+      {
+        "entity_key": "venue-holicstvo-svidnik",
+        "entity_type": "venue",
+        "field_name": "name;city;description",
+        "evidence": "Report uvádí Holíčstvo ve Svidníku jako místo koncertu."
+      },
+      {
+        "entity_key": "band-princovia-sk",
+        "entity_type": "band",
+        "field_name": "concert_history;description",
+        "evidence": "Report popisuje vystoupení Princovia v obou dnech a frontmana Leďa."
+      },
+      {
+        "entity_key": "band-davova-psychoza-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Davová Psychóza vystoupila po Princovia v obou dnech."
+      },
+      {
+        "entity_key": "band-brickfield-unknown",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Report označuje Leďa, frontmana Princovia, jako bývalého člena Brickfield; nejde o doklad vystoupení Brickfield na této akci."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Jeden report popisuje dva po sobě jdoucí koncerty. Záznam 5. 3. je odvozen z výslovného údaje o pátečním opakování po čtvrteční akci 4. 3.; obě data odpovídají kalendáři roku 2004."
   }
 ]
