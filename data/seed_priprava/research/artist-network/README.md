@@ -1400,3 +1400,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **Punk Island vol. 4**, 22.–23. 7. 2005, Dobrohošť (event 00042, venue 00037). Line-up obsahuje 40 kapel ve dvou dnech.
 - Nové profily 00207–00230; existující profily doplněny o koncertní vazbu. Baunkrupt je ověřena jako chybný přepis Bankrupt (HU).
 - Čítače: 230 kapel, 37 míst, 42 akcí celkem. Další na řadě: 2004 a 2003.
+
+
+## Původní Punk Island – vol. 3 (2004)
+
+- Zapsán event **Punk Island vol. 3**, 16.–17. 7. 2004, Dobrohošť (event 00043, venue 00037). Předfestivalové oznámení potvrzuje 40 kapel; dostupný report a další zdroje dokládají 28 jmen.
+- Nové profily 00231–00244; stávající profily účinkujících doplněny o vazbu. Zahraniční interpreti jsou vedeni v minimálním rozsahu.
+- Čítače: 244 kapel, 37 míst, 43 akcí celkem. Další na řadě: 2003; u 2004 zůstává otevřených 12 jmen.
