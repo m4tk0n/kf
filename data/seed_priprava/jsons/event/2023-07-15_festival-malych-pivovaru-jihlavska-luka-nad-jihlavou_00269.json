@@ -1,0 +1,135 @@
+{
+  "type": "event",
+  "id": "00269",
+  "key": "event-festival-malych-pivovaru-jihlavska-2023-luka-nad-jihlavou",
+  "name": "Festival malých pivovarů Jihlavska 2023",
+  "event_type": "festival",
+  "date": "2023-07-15",
+  "date_from": "2023-07-15",
+  "date_to": "2023-07-15",
+  "city": "Luka nad Jihlavou",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00176",
+  "venue_key": "venue-areal-za-zdravotnim-strediskem-luka-nad-jihlavou-cz",
+  "price": null,
+  "time_start": "14:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": null,
+      "day": "2023-07-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00849",
+      "band_key": "band-autobus-event-only",
+      "role": "performer",
+      "order": 2,
+      "sort_order": null,
+      "day": "2023-07-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00850",
+      "band_key": "band-vigo-event-only",
+      "role": "performer",
+      "order": 3,
+      "sort_order": null,
+      "day": "2023-07-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00851",
+      "band_key": "band-morava-event-only",
+      "role": "performer",
+      "order": 4,
+      "sort_order": null,
+      "day": "2023-07-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00852",
+      "band_key": "band-lu-a-dzigolos-event-only",
+      "role": "performer",
+      "order": 5,
+      "sort_order": null,
+      "day": "2023-07-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Jednodenní pivní a rockový festival za zdravotním střediskem v Lukách nad Jihlavou. Předakční programový článek Pelhřimovského deníku uvádí začátek ve 14:00 a pět kapel: XIII. století, Autobus, Vigo, Morava a Lu & džigolos. Konkrétní časy setů ani post-event potvrzení jednotlivých vystoupení nebyly nalezeny; všechny účasti proto zůstávají announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://pelhrimovsky.denik.cz/cestovani/kam-na-pelhrimovsku-tipy-na-vikend-orlik-hrackobrani-ozveny-2023071.html"
+    },
+    {
+      "type": "municipal_calendar",
+      "url": "https://www.vlukach.cz/akce.php?akid=143&all=1&coid=0&den=9&kdeid=0&kdoid=&mes=12&rok=2023&vps=2"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pelhrimovsky.denik.cz/cestovani/kam-na-pelhrimovsku-tipy-na-vikend-orlik-hrackobrani-ozveny-2023071.html",
+      "note": "Pelhřimovský deník v přehledu akcí na sobotu 15. 7. 2023 uvádí Festival malých pivovarů Jihlavska od 14:00 v Lukách nad Jihlavou za zdravotním střediskem a jmenuje pět kapel: XIII. Století, Autobus, Vigo, Morava a Lu & džigolos.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.vlukach.cz/akce.php?akid=143&all=1&coid=0&den=9&kdeid=0&kdoid=&mes=12&rok=2023&vps=2",
+      "note": "Kalendář městyse Luka nad Jihlavou uvádí Festival minipivovarů v sobotu 15. 7. 2023 od 14:00.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/festivaly-cesko/festival-malych-pivovaru-jihlavska/",
+      "note": "Archiv festivalu uvádí ročník 2023 dne 15. 7. 2023 v areálu za zdravotním střediskem v Lukách nad Jihlavou a identifikuje fyzické místo.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.95,
+  "verification_level": "municipal_calendar_regional_press_and_venue_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Programový článek je před akcí; všech pět účastí zůstává announced, dokud nebude nalezen post-event důkaz.",
+    "Pořadí jmen v článku není považováno za pořadí vystoupení; sort_order i časy setů zůstávají null."
+  ]
+}
