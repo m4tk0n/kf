@@ -21,7 +21,7 @@
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=252`, `venue=37`, `event=44`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=252`, `venue=37`, `event=45`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -384,7 +384,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zapsán event **00038 Cestujúci Punk Island F(w)est – Bratislava**, 19. 12. 2025, MMC (existující venue 00005). TicketLIVE potvrzuje program: Zputnik 18:00, Hrubý Domáci Produkt 18:50, zakázanÝovoce 19:45, Auróra 20:45, Konflikt 22:00, Načo Názov 23:25, Fishing Strip 00:25.
 - Nové profily: Zputnik **00128**, zakázanÝovoce **00129**, Načo Názov **00130**, Fishing Strip **00131**. Profily jsou doplněny o biografie, dostupnou diskografii a koncertní vazbu na event 00038. Stávající profily HDP 00120, Auróra 00122 a Konflikt 00059 mají také doplněnou vazbu.
 - Vytvořen ročníkový index `jsons/_index_event_2025.json` a zdrojový profil `source_punk_island_2025.json`.
-- Aktuální čítače: **252 kapel, 37 míst, 44 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
+- Aktuální čítače: **252 kapel, 37 míst, 45 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
 
 
 ## Původní Punk Island – ročník 2008 (2. 12. 2026)
@@ -436,3 +436,10 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Doloženo **14 účinkujících**: Auróra, Rómeó vérzik, Speichelbroiss, Suffocate, Barackca, Dritte Wahl, Frustkiller, Konflikt, Mensen, Zóna A, N.V.Ú., Davová Psychóza, Horkýže Slíže a Volant. Nové profily **00245–00252**: Rómeó vérzik, Suffocate, Dritte Wahl, Frustkiller, Mensen, Davová Psychóza, Horkýže Slíže a Volant. Existující profily účinkujících byly doplněny o vazby.
 - Zdroje `source_punk_island_2003.json`; ročníkový index `jsons/_index_event_2003.json`. Čítače: **252 kapel, 37 míst, 44 akcí celkem**.
 - Zbývá dohledat první ročník **Punk Island vol. 1 (2002)** a ověřit úplné line-upy 2003–2004; pro rok 2003 je nyní doloženo 14 jmen.
+
+
+## Původní Punk Island – vol. 1 (2002)
+
+- Zapsán event **Punk Island vol. 1**, 19. 7. 2002, Dobrohošť, event **00045**, venue **00037**. Oficiální koncertní archiv Zóny A potvrzuje Zónu A, Konflikt a Auróru. Úplný line-up ani vstupné se zatím nepodařilo dohledat; event proto obsahuje pouze tato tři potvrzená jména.
+- Nové profily nebyly potřeba; existující profily Zóna A 00185, Konflikt 00059 a Auróra 00122 byly doplněny o historickou vazbu.
+- Zdroj `source_punk_island_2002.json`; ročníkový index `jsons/_index_event_2002.json`. Čítače: **252 kapel, 37 míst, 45 akcí celkem**.
