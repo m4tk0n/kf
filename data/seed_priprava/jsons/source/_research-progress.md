@@ -1195,3 +1195,9 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Starší informační stránka Fobiazine https://www.fobiazine.net/article/14755/vzdor-fest-xii-info uvádí navíc MENTAL TENSION a THE BASTARD. Novější denní rozpis z 12. 8. 2026 https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich je již neuvádí. Profily `00579` a `00580` a vazby v eventu `00168` jsou proto zachovány jako dříve oznámené (`announced`), bez dne a bez potvrzení vystoupení.
 - How Long? `00574` bylo doplněno podle Darkzin: česká kapela, vznik 1995, crust core / d-beat, původ Ostrava, Karviná a Český Těšín. Zdroj https://buyer-api.darkzin.cz/shlednute-kapely/how-long-/.
 - Počet kapel po doplnění: 574; poslední ID `00580`. Ostatní indexy a entity zůstávají beze změny.
+
+### Davová psychóza – propojení eventu 00163
+
+- Event `00163` Davová psychóza + F.O.S.GEN., 7. 11. 2025, Žlutý pes Pardubice, nyní obsahuje vazbu na Davovou psychózu `00250` a Fosgen `00514`.
+- Zdroj Punkgen: https://punkgen.sk/koncerty.php?year=2025. Vazby zůstávají announced; programový archiv nepotvrzuje samostatně odehrání obou setů.
+- V indexu existuje starší duplicitní profil Davové psychózy `00063`; nebyl automaticky sloučen. Profil `00250` byl zvolen pro vazbu, protože obsahuje oficiální web a novější zdroje. Deduplikace zůstává otevřená.
