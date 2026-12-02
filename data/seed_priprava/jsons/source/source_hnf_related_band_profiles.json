@@ -346,5 +346,221 @@
     "content_hash": null,
     "page_excerpt": null,
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-radegast-rockfest-regional-1987",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/",
+    "domain": "ceskatelevize.cz",
+    "title": "Radegast – krajské kolo Rockfestu v Ostravě 1987",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Česká televize uvádí účast Radegastu v ostravském krajském kole Rockfestu v prosinci 1987."
+      },
+      {
+        "entity_key": "event-radegast-krajske-kolo-rockfest-ostrava-1987",
+        "entity_type": "event",
+        "field_name": "period;city;bands",
+        "evidence": "Zdroj potvrzuje Ostravu, prosinec 1987 a účast Radegastu; přesný den a venue neuvádí."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-visaci-zamek-prvni-ostrava-zalak",
+    "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+    "domain": "patriotmagazin.cz",
+    "title": "Visací zámek – první ostravský koncert v Žaláku",
+    "source_type": "historical_report",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-visaci-zamek-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Článek uvádí první ostravské vystoupení Visacího zámku v Žaláku před Mikulášem 1988."
+      },
+      {
+        "entity_key": "event-visaci-zamek-prvni-ostravsky-koncert-zalak-1988",
+        "entity_type": "event",
+        "field_name": "period;city;venue;bands",
+        "evidence": "Zdroj potvrzuje Ostravu, Žalák a období před Mikulášem 1988."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-uzjsmedoma-koncert-stranenych-skupin",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2617-uz-jsme-doma/",
+    "domain": "ceskatelevize.cz",
+    "title": "Už jsme doma – ilegální koncert straněných skupin v Teplicích",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-uz-jsme-doma-cz",
+        "entity_type": "band",
+        "field_name": "organizing_history",
+        "evidence": "Česká televize uvádí, že Už jsme doma po Punkovém parníku zorganizovali v Teplicích ilegální koncert straněných skupin."
+      },
+      {
+        "entity_key": "event-koncert-stranenych-skupin-teplice-1985",
+        "entity_type": "event",
+        "field_name": "period;city;organizer",
+        "evidence": "Zdroj potvrzuje organizátora a město Teplice, nikoli přesný den, venue nebo line-up."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-michaels-uncle-live-brno-1988",
+    "url": "https://www.supraphonline.cz/album/687047-live-brno-1988",
+    "domain": "supraphonline.cz",
+    "title": "Michael's Uncle – Live Brno 1988",
+    "source_type": "record_release_catalog",
+    "reliability": "primary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-majkluv-strycek-cz",
+        "entity_type": "band",
+        "field_name": "discography;concert_history",
+        "evidence": "Katalog PHR Records uvádí LP Live Brno 1988 vydané 24. 4. 2022 a původní koncert v klubu Rubín v Brně v březnu 1988."
+      },
+      {
+        "entity_key": "event-michaels-uncle-live-brno-rubin-1988",
+        "entity_type": "event",
+        "field_name": "period;city;venue;bands",
+        "evidence": "Zdroj potvrzuje Brno, klub Rubín, březen 1988 a vystoupení Michael's Uncle."
+      },
+      {
+        "entity_key": "venue-rubin-brno-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;description",
+        "evidence": "Katalog identifikuje klub Rubín v Brně."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-michaels-uncle-live-brno-review",
+    "url": "https://www.fobiazine.net/article/12789/michael-s-uncle-live-brno-1988",
+    "domain": "fobiazine.net",
+    "title": "Michael's Uncle – Live Brno 1988 (recenze)",
+    "source_type": "music_review",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "event-michaels-uncle-live-brno-rubin-1988",
+        "entity_type": "event",
+        "field_name": "bands;description",
+        "evidence": "Recenze potvrzuje březnový koncert v Rubínu a hostující dechovou sekci členů Už jsme doma a Extempore."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-michaels-uncle-stb-reports-1988",
+    "url": "https://www.academia.edu/44448355/%C4%8Cesk%C3%A1_nov%C3%A1_vlna_v_rockov%C3%A9_hudb%C4%9B_a_politika_p%C5%99estavby_1986_1989",
+    "domain": "academia.edu",
+    "title": "Česká nová vlna v rockové hudbě a politika přestavby 1986–1989",
+    "source_type": "academic_publication_citing_stb_reports",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "event-majkluv-strycek-zlaty-meloun-1988-03-26",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Studie cituje hlášení StB o koncertu Majklova strýčka 26. 3. 1988 U Zlatého melouna."
+      },
+      {
+        "entity_key": "event-michaels-uncle-pkojf-letni-scena-1988-06-24",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Studie cituje hlášení StB o vystoupení 24. 6. 1988 na letní scéně PKOJF v Holešovicích."
+      },
+      {
+        "entity_key": "event-majkluv-strycek-futurum-1988-11-23",
+        "entity_type": "event",
+        "field_name": "date;city;bands;event_status",
+        "evidence": "Studie cituje hlášení z 13. 11. 1988 o plánovaném koncertu 23. 11. 1988 ve smíchovském Futuru; neprokazuje, že se koncert uskutečnil."
+      },
+      {
+        "entity_key": "venue-zlaty-meloun-praha-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;description",
+        "evidence": "Studie identifikuje klub U Zlatého melouna v Praze."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-zlaty-meloun-klub-history",
+    "url": "https://skupinaklic.cz/historie/",
+    "domain": "skupinaklic.cz",
+    "title": "KLÍČ – historie klubového hraní v Zlatém melounu",
+    "source_type": "official_band_history",
+    "reliability": "primary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "venue-zlaty-meloun-praha-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;description",
+        "evidence": "Oficiální historie skupiny KLÍČ popisuje klenutý suterénní sál klubu Zlatý meloun v Michalské ulici a jeho klubové využití od roku 1987 do začátku 90. let."
+      }
+    ]
   }
 ]
