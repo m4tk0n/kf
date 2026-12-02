@@ -1557,3 +1557,13 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Kapela může běžně odehrát dva až tři koncerty za den a mezi místy se přesouvat autem. Více koncertů stejné kapely v jednom dni proto samo o sobě není podezřelé ani důvodem k pochybnostem.
 - U Zóny A není souběh záznamu Punk Islandu a dalšího koncertu téhož dne důvodem k pochybnostem. Zóna A zůstává v páteční sestavě podle plakátu. Odlišný sobotní soupis v archivu Totálního nasazení je pouze odchylka mezi prameny, nikoli důvod měnit plakátový den.
 - Event `00044` byl opraven: denní pole všech 38 kapel obsahují čisté datum podle plakátu; komentáře o rozdílných soupisech jsou pouze v popisu. Produkční import neproveden.
+
+
+## Punk Island vol. 1 – kontrola dobového reportu a denního programu (2. 12. 2026)
+
+- Znovu vytěžen dobový report Új Szó „Kinek kell ma egy sziget?“ z 26. 7. 2002. Potvrzuje dvoudenní festival 19.–20. 7. 2002 na fotbalovém hřišti v Doborgazu, přibližně 1 200 návštěvníků a 27 účinkujících.
+- Jmenovitě potvrzených osm kapel: Zóna A, Auróra, N.V.Ú., Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller. Článek výslovně řadí Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller k sobotnímu programu 20. 7.; u Zóny A, Auróry a N.V.Ú. konkrétní den jednoznačně nevyplývá. U pěti kapel bylo doplněno `bands[].day=2002-07-20`, u zbývajících zůstává den null.
+- Oficiální archiv Zóny A nezávisle potvrzuje 19. 7. 2002 Punk Island vol. 1 a uvádí Zónu A, Konflikt a Auróru. 
+- Citace Imre Norberta, zpěváka Prosectury, v reportu sama o sobě nedokládá vystoupení kapely; Prosectura nebyla do line-upu připojena.
+- Aktualizován event `00045`, source profil `source_punk_island_2002.json` a zdrojové vazby všech osmi již evidovaných kapel. Nové kapely ani místa nebyly založeny; nebyl nalezen další bezpečně identifikovatelný účinkující.
+- Otevřeno zůstává 19 jmen z dobově uváděných 27. Další krok: pokračovat přes koncertní archivy osmi potvrzených kapel a dobové zdroje pořadatele; poté ročník 2004. Produkční import neproveden.
