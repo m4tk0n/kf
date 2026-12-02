@@ -1,0 +1,77 @@
+{
+  "type": "event",
+  "id": "00218",
+  "tour_id": null,
+  "key": "event-punk-floid-volant-vagon-praha-2022-11-11",
+  "name": "Punk Floid + Volant",
+  "event_type": "concert",
+  "date": "2022-11-11",
+  "date_from": "2022-11-11",
+  "date_to": "2022-11-12",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00014",
+  "price": "200 Kč",
+  "time_start": "19:30",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00018",
+      "band_key": "band-punk-floid-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-11-11",
+      "time_start": "21:00",
+      "time_end": null,
+      "time_play": "21:00",
+      "status": "announced"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-11-11",
+      "time_start": "22:00",
+      "time_end": null,
+      "time_play": "22:00",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-11-11/2022-11-12",
+    "text": "Oficiální stránka Punk Floid uvádí koncert ve Vagonu na Národní třídě: dveře 19:30, Punk Floid 21:00, Volant 22:00 a afterparty od půlnoci."
+  },
+  "urls": [
+    {
+      "type": "official_event_archive",
+      "url": "https://www.punkfloid.com/praha-vagon"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punkfloid.com/praha-vagon",
+      "note": "Oficiální stránka Punk Floid uvádí 11. 11. 2022, Vagon Praha, vstupné 200 Kč a časy Punk Floid 21:00, Volant 22:00.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "price",
+        "bands",
+        "time_start"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.95,
+  "verification_level": "official_band_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Oficiální programový listing; skutečné odehrání zatím není samostatně potvrzeno."
+  ]
+}
