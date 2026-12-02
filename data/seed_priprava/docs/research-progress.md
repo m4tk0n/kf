@@ -203,3 +203,13 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Aktualizovány `_index_event_2014.json`, `_index_event_2015.json`, `_index_venue.json`, `_counters.json` a `_status.json`. Přidán zdrojový soubor `source-baby-secondhand-concerts-2014-2015.json`.
 - Nový stav katalogu: 971 kapel, 197 míst, 311 akcí, 5 turné. Produkční import neproveden.
 - Další krok: dohledat první koncert, přesné datum a místo vystoupení s The Adicts a další koncerty 2012–2013. Roky 2019–2022 se podle pokynu vynechávají.
+
+
+## 2. 12. 2026 – Baby Secondhand – debut a koncert s The Adicts (2014)
+
+- Oficiální archiv Barrák Music Clubu potvrzuje 14. 2. 2014 v 20:00 koncert Zóna A + Baby Secondhand a výslovně jej označuje jako exkluzivní premiéru Baby Secondhand v Ostravě. Založen event `00313`; první doložené veřejné vystoupení doplněno do profilu kapely `00606`.
+- Tentýž archiv potvrzuje 11. 4. 2014 v 19:00 line-up The Adicts (UK), Bulbulators (PL), Degradace a Baby Secondhand v Barráku. Založen event `00312`.
+- Založeny plné profily zahraničních účinkujících The Adicts `00972` a Bulbulators `00973`; jejich další koncertní síť se v této větvi nerozvíjí. Degradace `00119`, Zóna A `00185`, Baby Secondhand `00606` a venue Barrák `00098` již existovaly.
+- Zdrojové záznamy: `source-baby-secondhand-first-concert-barrak-2014.json` a `source-baby-secondhand-adicts-barrak-2014.json`.
+- Aktualizovány typové indexy kapel a eventů 2014, čítače a aktivní checkpoint. Stav katalogu: 973 kapel, 197 míst, 313 akcí, 5 turné. Produkční import neproveden.
+- Další krok: pokračovat koncertní historií od debutu a procházet koncerty 2014–2018; roky 2019–2022 se vynechávají dle pokynu.
