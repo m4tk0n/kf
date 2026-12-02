@@ -5,8 +5,8 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** založení 13 požadovaných kapelních profilů 00059–00071, kontrola existujícího Sex Deviants 00016 a propojení doložených vazeb.
-- **Aktivní větev:** nové profily 00059–00071; další výzkum pokračuje přes doložené vazby Konflikt–Totální nasazení, Davová psychóza–Zeměžluč a programy Číro Festu 2025.
+- **Dokončená pracovní jednotka:** I.Z.S. → Čmoudfest X. (11. 7. 2026, Sopřeč), včetně úplného ověření plakátu, eventu, místa a tří nových profilů účinkujících.
+- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je Kravínfest 1. 8. 2026, Chválkov. Profily 00059–00071 a vazby z jejich samostatného výzkumu zůstávají dalšími paralelními kořeny.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -15,12 +15,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 71 | `00071` |
-| Místa | 23 | `00023` |
-| Akce 2026 | 23 | `00023` |
+| Kapely | 74 | `00074` |
+| Místa | 24 | `00024` |
+| Akce 2026 | 24 | `00024` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=71`, `venue=23`, `event=23`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=74`, `venue=24`, `event=24`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -72,7 +72,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat v koncertní větvi I.Z.S. akcí **11. 7. 2026 – Sopřeč – Čmoudfest**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 1. 8. Chválkov – Kravínfest; 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
+Pokračovat v koncertní větvi I.Z.S. akcí **1. 8. 2026 – Chválkov – Kravínfest**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
 
 
 ## Pravidla pokračování
@@ -258,3 +258,14 @@ Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 2
 ## Další konkrétní krok
 
 Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní akce a festivaly, kde obě kapely vystoupily, a rozpracovat koncertní historii Davové psychózy do maximální hloubky 3 hran. Následně dokončit úplný line-up Číro Festu 2025 a založit event až po doplnění všech chybějících profilů a kontrole indexu 2025.
+
+
+## I.Z.S. → Čmoudfest X. (2. 12. 2026)
+
+- Ověřen event **Čmoudfest X.**, 11. 7. 2026 od 12:00, Areál pohostinství Sopřeč, Sopřeč 72, 533 16, vstupné 500 Kč; oficiální obecní web uvádí pořadatele Patrika Valoucha.
+- Oficiální plakát obce potvrzuje devět účinkujících: Punk Floid (00018), !V.V.Ú. (00014), Houba (00019), E!E (00074), Nežfaleš (00004), Žádnej stres (00028), V.P.R. (00072), Bez Šance (00031) a I.Z.S. (00017). CS MUSIC uvádí jen sedm jmen a vynechává !V.V.Ú. a I.Z.S.; jako primární zdroj byl použit plakát. Některé agregátory uváděly VHS, ale ta na oficiálním plakátu není.
+- U VHS byla navíc ověřena zásadní chronologická okolnost: zpěvák Adam Vitásek zemřel 28. 4. 2026 a kapela 29. 4. 2026 oznámila ukončení činnosti. Proto VHS není zapsána jako účinkující Čmoudfestu a případné předběžné listingy jsou označeny jako neaktuální/nepotvrzené.
+- Založeny nové profily V.P.R. (00072), VHS (00073) a E!E (00074); V.P.R. je propojena zdrojově s Volantem přes sdílené kytaristy, bez slučování identit. Doplněna ověřená diskografie VHS a E!E, u E!E zůstává další katalogový audit otevřený.
+- Založen event 00024 a venue 00024. Venue je veden jako venkovní letní parket v areálu pohostinství; GPS převzata z katalogu místa a popsána jako lokalizace areálu, nikoli přesné zaměření pódia.
+- Zdroje v `source_izs_cmoudfest_2026.json` (8 záznamů). Programové účasti jsou vedeny podle oficiálního plakátu; samostatný post-event report potvrzující skutečné odehrání všech setů nebyl nalezen. Časy jednotlivých vystoupení zůstávají null.
+- Hloubka větve I.Z.S. → Čmoudfest → další kapely = 2 hrany. Nové prioritní kapely V.P.R., E!E a VHS mohou být samostatnými kořeny, ale jejich koncertní historie se rozvíjí v oddělených větvích. Produkční import neproveden.
