@@ -289,3 +289,13 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - První konkrétní veřejné vystoupení v dosud nalezených pramenech zůstává 14. 2. 2014 v Barrák Music Clubu, pořadatelem označené jako ostravská premiéra Baby Secondhand. Formulace „ostravská premiéra“ neprokazuje, že kapela předtím nikde nehrála.
 - Rozhovor Fakker z 25. 7. 2017 potvrzuje, že Bart označil vystoupení s The Adicts za jeden z významných úspěchů; vazba je pokryta existujícím eventem `00312` z 11. 4. 2014.
 - Aktualizovány profil Baby Secondhand, `_status.json` a tento výzkumný deník. Počet entit se nemění: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
+
+
+## 2. 12. 2026 – Baby Secondhand – opakovaná kontrola oznámených koncertů 2016–2017
+
+- `00318` – 19. 2. 2016, Klub Art Opava: oficiální kulturní kalendář města uvádí Baby Secondhand + Upside Down!cz a speciálního hosta Sidneyho ze Starých Pušek v akustickém setu. Je to důkaz oznámení, nikoli odehrání.
+- `00319` – 4. 11. 2016, Sokolík Frýdek-Místek: PunkGen uvádí Black And Blue, Boy a Baby Secondhand ve 20:00; záznam odkazuje na plakát. Zpětný report nebo fotografie s potvrzením vystoupení nebyly nalezeny.
+- `00320` – 3. 3. 2017, Buben Praha: PunkGen uvádí Black And Blue, Baby Secondhand, Dezert of the Day a Vole! v 19:00; záznam odkazuje na plakát. Zpětný report nebo fotografie s potvrzením vystoupení nebyly nalezeny.
+- `00317` – 18. 11. 2017, Klub Art Opava: oficiální kulturní kalendář města uvádí koncert Baby Secondhand + Cheers! ve 20:00; dobová akční stránka CS MUSIC byla vložena 23. 10. 2017 a uvádí vstupné 100/130 Kč. Oba zdroje dokládají plánování a propagaci, nikoli samotné odehrání.
+- Všechny čtyři eventy zůstávají `event_status: announced` a účast kapel `listed`. Žádný nebyl převeden na odehraný koncert bez post-event důkazu.
+- Do profilu Baby Secondhand doplněny zdroje a vysvětlující poznámka; u eventu `00317` doplněna CS MUSIC akční stránka a zpřesněna poznámka o stavu důkazů. Aktualizovány `_status.json` a výzkumný deník. Počet entit beze změny: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
