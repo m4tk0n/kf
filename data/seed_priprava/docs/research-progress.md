@@ -444,3 +444,14 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Použito existující místo Garagefest – garážová kolonie, Kolín 00208; přesná adresa a GPS pro ročník 2016 nebyly ověřeny.
 - Založen event 00335 a source soubor source-prasakuv-gauc-garagefest-2016.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2016 a čítač akcí.
 - Počet kapel 981, míst 208, akcí 335, turné 5. Produkční import neproveden.
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – Na Baště, Veltruby 2016
+
+- Nový event 00336: koncert Prasákova Gauče a Los Utřinos, 27. 8. 2016, restaurace Na Baště, Veltruby.
+- Zpětná fotoreportáž Svoboda.info z 28. 8. 2016 výslovně potvrzuje vystoupení obou kapel a místo konání. Prasákův Gauč je confirmed_performed; Los Utřinos jsou uvedeni v popisu bez samostatného profilu v této větvi.
+- Založeno místo Restaurace Na Baště 00209; přesná adresa a GPS nebyly doloženy.
+- Založen event 00336 a source soubor source-prasakuv-gauc-na-baste-veltruby-2016.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2016, index míst a čítače.
+- Počet kapel 981, míst 209, akcí 336, turné 5. Produkční import neproveden.
+- Bandzone profil Prasákova Gauče zároveň potvrzuje, že jeho první vystoupení před lidmi proběhlo na podzim 2014 na narozeninách bubeníka Matěje po boku Blank Out a Kronos Combo; přesné datum ani místo zatím nejsou známy, proto nevzniká samostatný event.
+- Další otevřené body: přesný termín narozeninového prvního vystoupení; ověřit účast kapely na GarageFestu 2015 a 2016; pokračovat v koncertní historii 2015–2018.
