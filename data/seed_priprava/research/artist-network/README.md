@@ -2539,3 +2539,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální event `00198`: 65 setů; 29 `confirmed_performed`, 1 `not_performed` (Muerti), 35 `announced`. Produkční import neproveden.
 - Další krok: post-event ověřování 35 zbývajících oznámených účastí, prioritně Censorshit, Záviš a Našrot. Rok 2021 nezačínat.
 - Zdroje: https://bandzone.cz/bloodymary?at=gig&cd=1&gy=2022; https://bandzone.cz/malomocnostprazdnoty?at=gig&gy=2022.
+
+
+## Fest Pod Parou 2022 – potvrzení Našrot (2. 12. 2026)
+
+- Oficiální koncertní archiv Našrot výslovně uvádí 29. 7. 2022, Trutnov – Bojiště, Pod Parou, cca 14:40–15:35. Účast kapely `00781` byla změněna na `confirmed_performed`.
+- Zdroj doplněn do profilu a eventu; založen source profil `source_nasrot_fest_pod_parou_2022.json`. Slot podle plakátu: 14:40, Stage A.
+- Aktuální event `00198`: 65 setů; 30 `confirmed_performed`, 1 `not_performed` (Muerti), 34 `announced`. Produkční import neproveden.
+- Další krok: post-event ověřování 34 zbývajících oznámených účastí, prioritně Censorshit a Záviš. Rok 2021 nezačínat.
+- Zdroj: https://www.nasrot.cz/akce/koncerty/s35.aspx.
