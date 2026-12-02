@@ -1521,3 +1521,9 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Při opětovné kontrole řádku 435 oficiálního koncertního archivu Totálního nasazení bylo ověřeno, že archiv eviduje vlastní koncert kapely 19. 7. 2003 v Dobrohošti na Punk Islandu. Předchozí zápis chybně zachytil pouze seznam dalších uvedených kapel a opomenul samotné Totální nasazení.
 - Do eventu 00044 byla doplněna existující prioritní kapela Totální nasazení 00003 s dnem 19. 7. 2003. Profil kapely a source profil `source_punk_island_2003.json` dostaly odpovídající důkazní vazbu.
 - Aktuální počet účinkujících ročníku 2003 je **24 doložených kapel z historicky uváděných 38; 14 jmen zůstává neidentifikovaných**. Čítače: 259 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
+
+
+## Punk Island 2003 – prostorový popis areálu z reportu Pap Dávida (2. 12. 2026)
+
+- Úplný report z 18.–19. 7. 2003 popisuje areál na okraji Dobrohoště za hrází, v záplavovém území jednoho z dunajských ramen. Přístup vedl částečně asfaltovou a částečně nezpevněnou cestou. U fotbalového hřiště stálo pódium; podél cesty byly vstupní kontrola, parkoviště, sociální zázemí, stánky a občerstvení; stanová plocha ležela za hřištěm.
+- Tento historický popis byl doplněn do existujícího venue 00037 a eventu 00044. Přesná adresa ani GPS z reportu nevyplývají, proto zůstávají nevyplněné. První kapela v pátek začala kolem poledne, ale její název reportér neznal; line-up zůstává 24/38.
