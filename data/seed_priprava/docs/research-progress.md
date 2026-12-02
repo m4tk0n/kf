@@ -455,3 +455,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Počet kapel 981, míst 209, akcí 336, turné 5. Produkční import neproveden.
 - Bandzone profil Prasákova Gauče zároveň potvrzuje, že jeho první vystoupení před lidmi proběhlo na podzim 2014 na narozeninách bubeníka Matěje po boku Blank Out a Kronos Combo; přesné datum ani místo zatím nejsou známy, proto nevzniká samostatný event.
 - Další otevřené body: přesný termín narozeninového prvního vystoupení; ověřit účast kapely na GarageFestu 2015 a 2016; pokračovat v koncertní historii 2015–2018.
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – Noty na pomoc 2017
+
+- Nový event 00337: benefiční festival Noty na pomoc, 6. 5. 2017, Městský společenský dům v Kolíně.
+- Zpětná fotoreportáž Svoboda.info z 7. 5. 2017 potvrzuje uskutečnění festivalu a jmenuje čtyři účinkující: Prasákův Gauč, Insignie, Bach O. R. a Blikající miminko. Prasákův Gauč je confirmed_performed; ostatní kapely jsou uvedeny v popisu bez nových profilů v této větvi.
+- Založeno místo Městský společenský dům v Kolíně 00210; adresa Zámecká 109, 280 02 Kolín a GPS 50.0287654, 15.2007854.
+- Založen event 00337 a source soubor source-prasakuv-gauc-noty-na-pomoc-2017.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2017, index míst a čítače.
+- Počet kapel 981, míst 210, akcí 337, turné 5. Produkční import neproveden.
