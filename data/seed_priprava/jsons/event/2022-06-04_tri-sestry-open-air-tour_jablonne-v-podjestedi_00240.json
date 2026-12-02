@@ -1,0 +1,90 @@
+{
+  "type": "event",
+  "id": "00240",
+  "tour_id": "00004",
+  "key": "event-tri-sestry-open-air-tour-2022-jablonn-v-podje-t-d-",
+  "name": "Koupaliště Jablonné v Podještědí",
+  "event_type": "concert",
+  "date": "2022-06-04",
+  "date_from": "2022-06-04",
+  "date_to": "2022-06-04",
+  "city": "Jablonné v Podještědí",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00156",
+  "venue_key": "venue-koupaliste-jablonne-v-podjestedi-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-06-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00419",
+      "band_key": "band-tri-sestry-cz",
+      "name": "Tři Sestry",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-06-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00644",
+      "band_key": "band-mzh-unknown",
+      "name": "MZH",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-06-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-06-04",
+    "text": "Zastávka turné Tři sestry – Letní open air tour 2022. Bandzone uvádí E!E, Tři Sestry a MZH. Venue is verified by the Tři Sestry archive."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/526666-2022-06-04-ee-jablonne-v-podjestedi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/526666-2022-06-04-ee-jablonne-v-podjestedi",
+      "note": "Detail koncertu Bandzone uvádí datum 2022-06-04, místo Koupaliště Jablonné v Podještědí a účinkující E!E, Tři Sestry a MZH.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_bandzone_event_detail",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E je confirmed_performed z archivu proběhlých koncertů; Tři Sestry a MZH jsou zatím announced podle detailu koncertu."
+  ]
+}
