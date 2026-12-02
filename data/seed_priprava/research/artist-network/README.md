@@ -2596,3 +2596,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje doplněny do obou profilů a eventu; založeny source profily `source_ilegality_fest_pod_parou_2022.json` a `source_uliczny-opryszek_fest_pod_parou_2022.json`.
 - Kontrolní součet eventu `00198`: **39 confirmed_performed, 1 not_performed (Muerti), 25 announced z 65 setů**.
 - Výzkum pokračuje v ročníku 2022; ročník 2021 zůstává covidově odloženou edicí. Produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – fotografické potvrzení Acidez (2. 12. 2026)
+
+- **Acidez** (`00670`) potvrzeno identifikovatelnou fotografií na webu zkoncertu.cz. Fotografie je zařazena do sekce „Fest Pod Parou 2022“ a na pódiovém snímku je čitelný nápis ACIDEZ na kopáku.
+- Účast v eventu `00198` změněna na `confirmed_performed`; slot podle oficiálního harmonogramu 28. 7. 2022 v 19:40 na Stage A.
+- Zdroj doplněn do profilu Acidez a eventu; založen source profil `source_acidez_fest_pod_parou_2022.json`.
+- Kontrolní součet eventu `00198`: **40 confirmed_performed, 1 not_performed (Muerti), 24 announced z 65 setů**.
+- Fotografie: https://zkoncertu.cz/wp-content/uploads/2023/07/295820659_3487425798162049_9141645112420383331_n.jpg; kontext galerie: https://zkoncertu.cz/; harmonogram: https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png.
+- Výzkum pokračuje v ročníku 2022; ročník 2021 zůstává covidově odloženou edicí. Produkční import neproveden.
