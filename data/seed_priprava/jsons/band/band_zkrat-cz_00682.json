@@ -6,24 +6,38 @@
   "aliases": [],
   "city": "Plzeň",
   "country": "CZ",
-  "formed": null,
+  "formed": 2006,
   "genres": [
-    "progressive punk"
+    "progressive punk",
+    "rock"
   ],
   "classification": "priority_cz_sk_punk",
   "urls": [
     {
-      "type": "profile",
-      "url": "https://bandzone.cz/zkrat"
+      "type": "bandzone",
+      "url": "https://bandzone.cz/zkrat?at=info"
     }
   ],
   "logo_url": null,
   "description": {
     "period": null,
-    "text": "Plzeňská progressive-punková kapela. Bandzone uvádí profil kapely a zprávu o ukončení činnosti z roku 2010; přesný rok vzniku nebyl ověřen."
+    "text": "Plzeňská progressive-punková/rocková kapela Zkrat, jejíž oficiální vznik Bandzone historie klade na 14. 5. 2006. První veřejný koncert odehrála 29. 9. 2007 v Dolanech u Klatov. V roce 2008 vydala demo Z hovna byč a v roce 2010 singl Hymna DHC Plzeň. Profil obsahuje zprávu „ZKRAT končí“ z prosince 2010; totožnost účinkujícího Zkratu na Festu Pod Parou 2022 je proto nevyřešená, dokud nebude potvrzeno případné obnovení nebo totožnost kapely."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 2008,
+      "title": "Z hovna byč",
+      "format": "demo",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "Hymna DHC Plzeň",
+      "format": "single",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png",
@@ -32,6 +46,10 @@
     {
       "url": "https://bandzone.cz/zkrat",
       "note": "Zdroj použit pro ověření identity, původu nebo biografických údajů interpreta."
+    },
+    {
+      "url": "https://bandzone.cz/zkrat?at=info",
+      "note": "Oficiální profil uvádí vznik 14. 5. 2006, první koncert 29. 9. 2007, diskografii a zprávu o ukončení činnosti z roku 2010."
     }
   ],
   "status": "pending",
