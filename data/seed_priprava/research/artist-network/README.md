@@ -2702,3 +2702,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00281`: **Festival malých pivovarů Jihlavska 2024**, 20. 7. 2024 od 14:00, areál za zdravotním střediskem, Luka nad Jihlavou. Oficiální kalendář městyse uvádí vstupné 100 Kč a pět kapel: Jurič Pařil, Withface, Hairy Groupies, ExPáni a XIII. století.
 - Založeny event-only profily Jurič Pařil `00899`, Withface `00900` a ExPáni `00901`; znovu použity existující profily Hairy Groupies a XIII. století. Všech pět účastí zůstává announced bez post-event potvrzení.
 - Čítače: band 901, venue 184, event 281, tour 5. Produkční import neproveden.
+
+
+## Oprava identity Projekt XIII a GOTHIC IGLAU 2024 (2. 12. 2026)
+
+- Projekt XIII `00897` není pouhá videomappingová show: jde o samostatnou českou gothic-rockovou kapelu kolem Matěje Lipského. Videomapping je součástí jejího koncertního vystoupení. Profil byl rozšířen bez změny ID/key a v Tloskov Festu 2024 je nyní správně veden jako performer. Není totožný s XIII. století `00810`.
+- Event `00282`: **GOTHIC IGLAU 2024**, 19. 10. 2024, DKO Jihlava. Účinkující XIII. století, Jerusalem a Projekt XIII. Následný report a galerie potvrzují akci i vystoupení XIII. století; Jerusalem a Projekt XIII zůstávají announced.
+- Filmová premiéra Světec z pekla II v 17:00 je předprogram, nikoli kapela. Koncertní program začíná ve 20:00.
+- Čítače: band 902, venue 184, event 282, tour 5. Produkční import neproveden.
