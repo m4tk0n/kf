@@ -220,7 +220,9 @@ Pokračovat úplným auditem diskografií a profilů devíti nových prioritníc
 - I.Z.S. jako výchozí kapela: doložený koncert 14. 3. 2026 v Jihlavě.
 - Event ID `00020`: Punkáči na sněhu fest V., 14. 3. 2026, D-Club Jihlava; line-up I.Z.S., Punk Floid, Vision Days, Houba, Driák a P.U.M. Pořadí a časy setů 18:00–23:00 převzaty z detailu Bandzone; otevření 17:00, akce pokračovala do 02:00.
 - Venue ID `00020`: D-Club Jihlava, Žižkova 1696/15; odlišen jako samostatný hudební klub uvnitř budovy Dělnického domu.
-- Nové profily kapel: 00018 Punk Floid, 00019 Houba, 00020 Driák, 00021 P.U.M. Diskografie a profily doplněny z oficiálních katalogů a profilů kapel.
+- Při kontrole indexu byly zachovány již existující profily F.O.S.GEN. `00514` a Krang `00519`; nové profily proto dostaly ID `00520`–`00524`, aby nevznikly kolize.
+
+Nové profily kapel: 00018 Punk Floid, 00019 Houba, 00020 Driák, 00021 P.U.M. Diskografie a profily doplněny z oficiálních katalogů a profilů kapel.
 - Source profil: `source_izs_concert_branch_2026.json` (19 záznamů).
 
 ### Samostatná větev Driák → Punks and skins united vol.11
@@ -906,11 +908,11 @@ Doplněno pět dosud neevidovaných odehraných koncertů z archivu Nízké úro
 
 Kolize 14. 8. 2020 je vyřešena jako dvě samostatné akce: event `00127` zůstává koncertem P.V.A. a Důležité in Formace v Depu 2015 od 19:00; nový event `00151` je koncert Easy Riders a Nízké úrovně v Hospůdce U Jána od 18:00. Obě akce mají odlišné místo i line-up a Hospůdka U Jána má samostatný archiv, který druhý koncert potvrzuje. Event `00127` nebyl měněn.
 
-Nové profily kapel: Easy Riders `00515`, Pesopír `00516`, Inekafe `00517`, SP-25 `00518` a Soukromey pozemek `00519`. U SP-25 je zachována doložená návaznost na název Septic People; Inekafe je slovenská prioritní punková kapela, Soukromey pozemek česká prioritní punková kapela. Jejich samostatné koncertní historie se v této třetí hraně dále nerozvíjejí.
+Nové profily kapel: Easy Riders `00520`, Pesopír `00521`, Inekafe `00522`, SP-25 `00523` a Soukromey pozemek `00524`. U SP-25 je zachována doložená návaznost na název Septic People; Inekafe je slovenská prioritní punková kapela, Soukromey pozemek česká prioritní punková kapela. Jejich samostatné koncertní historie se v této třetí hraně dále nerozvíjejí.
 
 Nová místa: Parket pod hradem, Vlčtejn `00102`; Letní kino, Hrádek u Rokycan `00103`; Hospůdka U Jána, Plzeň `00104`. U všech zůstává přesná adresa/GPS null, protože nebyla ověřena.
 
-Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 517 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00519, venue 00104, event 00151, tour 00002. Produkční import neproveden.
+Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 518 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00524, venue 00104, event 00152, tour 00002. Produkční import neproveden.
 
 Další krok: pokračovat koncertní historií Nízké úrovně v letech 2021–2024, deduplikovat ji proti existujícím eventům 00126–00151 a následně prověřit festivalové archivy P.V.A. 2010–2024. Nové prioritní kořeny Inekafe a Soukromey pozemek zařadit do fronty po dokončení této větve.
 
