@@ -11,7 +11,7 @@
   "urls": [
     {
       "type": "event_source",
-      "url": "https://www.zlutypes.cz/"
+      "url": "https://punkgen.sk/koncerty.php?year=2025"
     }
   ],
   "description": {
@@ -20,9 +20,9 @@
   },
   "sources": [
     {
-      "url": "https://www.zlutypes.cz/",
+      "url": "https://punkgen.sk/koncerty.php?year=2025",
       "role": "secondary",
-      "note": "Koncertní prostor Žlutý pes v Pardubicích; Punkgen uvádí zde akci 7. 11. 2025.",
+      "note": "Punkgen uvádí 7. 11. 2025 Pardubice @ Žlutý pes; dokládá název prostoru a město pro koncertní listing.",
       "supports": [
         "name",
         "city",
