@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky `00049` → festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`) a Prasofest vol. 11 (`00191`); doplněny profily `00583`–`00607` a místa `00132`–`00133`.
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → Fest Pod Parou 2023 (`00197`), doplněno venue na Bojišti Trutnov `00138`; potvrzen set Starých pušek 29. 7. 2023 14:45–15:30. Zatím propojeno 17 z 37 účinkujících; 20 profilů a vazeb je rozpracováno.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Staré pušky `00049` → koncertní historie 2024–2025, festivaly Staré pušky 2024/2025 a další doložené návaznosti, maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
+- **Aktivní větev:** Staré pušky `00049` → Fest Pod Parou 2023, maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -21,7 +21,7 @@
 | Akce | 195 | `00195` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=642`, `venue=136`, `event=195`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=647`, `venue=138`, `event=197`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1371,3 +1371,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zapsáno 11 doložených účinkujících: Pirates of the Pubs, Totální nasazení, Staré pušky, SPS, The Toy Dolls, MZH, Synové výčepu, Doctor P.P., E!E, Vypsaná fiXa a Tři sestry. Post-event reporty potvrzují vystoupení všech jedenácti; Staré pušky hrály 26. 5. přibližně od 17:30.
 - Nové plné profily `00643`–`00647` a venue `00137`; šest zdrojů. Aktualizovány profily již existujících kapel, indexy a čítače. Produkční import neproveden.
 - Další krok: Mighty Sounds 2023, Punkrock Beach Party 2023 a Fest Pod Parou 2023; hloubka nejvýše 3 hrany.
+
+
+## Staré pušky → Fest Pod Parou 2023 (2. 12. 2026)
+
+- Event `00197`: Fest Pod Parou 2023 (20. ročník), 27.–29. 7. 2023, areál na Bojišti, Trutnov; venue `00138`.
+- AtlasČeska uvádí kompletní rozpis 37 kapel po dnech a časech. Staré Pušky mají set 29. 7. 2023 14:45–15:30. Archiv odehraných koncertů Festivaly.eu uvádí festival mezi odehranými koncerty Starých pušek, proto je jejich účast confirmed_performed.
+- Darkzin potvrzuje termín, místo, začátek akce 12:00 a seznam 37 kapel; u Starých pušek má překlep „Steré pušky“. Identifikace je podpořena samostatnou gigografií kapely.
+- Nové venue `00138` na Bojišti, Trutnov. Nesmí se zaměnit s existujícím venue Pod parou v Malesicích `00105`.
+- Z 37 účinkujících je zatím propojeno 17 již existujících profilů. Zbývajících 20 profilů a jejich event vazby jsou otevřené; event je označen jako částečně zpracovaný.
+- Zdrojový profil: `source_fest-pod-parou-2023.json`. Aktualizovány event a venue indexy, čítače, status a profil Starých pušek. Produkční import neproveden.
+- Další krok: dohledat a založit zbývajících 20 kapel v kompletní struktuře, připojit je k eventu a potom rozvíjet nové prioritní CZ/SK kořeny do hloubky nejvýše 3 hran.
