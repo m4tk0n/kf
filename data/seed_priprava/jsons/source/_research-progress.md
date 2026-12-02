@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky `00049` → STARÝ NEŽ tour 2025, osm zastávek 26. 9.–13. 12. 2025, eventy `00178`–`00185`, turné `00003`.
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → festivaly 2024 a 2025 (eventy `00186`, `00187`) a Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ (event `00188`); doplněny nové profily `00583`–`00586` a venue `00132`.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Staré pušky `00049` → koncertní historie 2024–2025, festivaly Staré pušky 2024/2025 a další doložené návaznosti, maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 576 | `00582` |
-| Místa | 131 | `00131` |
-| Akce | 185 | `00185` |
+| Kapely | 580 | `00586` |
+| Místa | 132 | `00132` |
+| Akce | 188 | `00188` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=582`, `venue=131`, `event=185`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=586`, `venue=132`, `event=188`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1288,7 +1288,7 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - U eventu je `event_status: occurred`, ale vazby všech čtyř kapel zůstávají `announced`: post-event zpráva potvrzuje uskutečnění benefice, nikoli individuálně odehrání každého setu.
 - Source profil `source_fosgen_pisek_2024.json`; aktualizovány band/event/venue indexy, čítače a `_status.json`. Produkční import neproveden.
 
-Další krok: dohledat konkrétní první koncert F.O.S.GEN. v roce 2023 a další koncerty 2024; následně hledat individuální potvrzení jejich setu na Vzdor Fest XII.
+Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – ověřit Brněnecfest 5. 7., Slánský Valník 22.–24. 8. a další samostatné koncerty; poté projít archiv 2024 mimo festival. Sólový projekt Stará Puška `00025` zůstává oddělený.
 
 
 ### Průběžná kontrola koncertní historie F.O.S.GEN. 2023–2024 (2. 12. 2026)
@@ -1297,3 +1297,13 @@ Další krok: dohledat konkrétní první koncert F.O.S.GEN. v roce 2023 a dalš
 - Profilový medailonek Pudinka v dostupném digitálním výtisku The Punkavec potvrzuje jeho spojení s F.O.S.GEN., ale neobsahuje v indexovaném výřezu datum prvního koncertu. Plný výtisk se přes webový nástroj nepodařilo otevřít; nelze z něj proto doplňovat datum ani místo.
 - Fotogalerie Fobiazine k Vzdor Fest XII je odkazována z článku, ale přímý obrazový soubor se nepodařilo načíst; individuální set Fosgenu zůstává nepotvrzen.
 - Další krok zůstává získat přímý přístup k archivům oficiálního profilu kapely a plnému obsahu The Punkavec, nikoli vytvářet odhadované eventy.
+
+
+### Staré pušky – festivaly 2024/2025 a koncert 17. 1. 2025 (2. 12. 2026)
+
+- Event `00186`: Staré pušky festival 2024 (vol.1), 12.–13. 7. 2024, Hlučínská Štěrkovna. Zapsán program 14 kapel včetně Starých pušek, The Fialky, Nežfaleš, Bratislavských Dievčat, Princovia, !V.V.Ú., Degradace, sólové Staré Pušky, Zatrest, Štamgastů, Ramones Bratislava, Dafy and the Rafters, Copycats a Žádný Ostych. SAK Hlučín potvrzuje uskutečnění festivalu; individuální sety zůstávají announced.
+- Event `00187`: Staré pušky festival 2025 (vol.2), 11.–12. 7. 2025, Hlučínské jezero – Terasa / Hlučínská Štěrkovna. Zapsán 12členný program podle městského archivu a regionálního článku: Staré Pušky, Nežfaleš, Extip, Bratislavské Dievčatá, Frankie & The Deadbeats, Štamgasti, Jednota Kolín, Upside Down!cz, Sex Deviants, Bez Šance, Princovia a Stará Puška. Nežfaleš má potvrzené odehrání 12. 7.; ostatní sety zůstávají announced.
+- Event `00188`: Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ, 17. 1. 2025, Národní dům, Ústí nad Labem. Bandzone uvádí sety Tragedis 19:00, V.T. Marvin 20:00, Houba 21:00, Totální nasazení 22:30 a Staré pušky 23:30. Zdroje dokládají program před akcí; event_status zůstává unknown.
+- Nové kapely: Ramones Bratislava `00583` (punk, SK), Copycats `00584` a Žádný Ostych `00585` (obě unclassified, identita zatím nedostatečná), Frankie & The Deadbeats `00586` (country, Praha; unclassified v K&F). Nové místo `00132` Národní dům, Ústí nad Labem; adresa zůstává null.
+- Zdrojový profil: `source_stare-pusky-festivals-2024-2025.json`. Aktualizovány band/venue/event indexy, čítače a `_status.json`. Produkční import neproveden.
+- Další krok: ověřit Staré pušky na Brněnecfestu 5. 7. 2025, Slánském Valníku 22.–24. 8. 2025 a další samostatné koncerty 2025; poté archiv 2024 mimo festival.
