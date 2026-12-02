@@ -2392,3 +2392,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální kontrola eventu 00198: 16 confirmed_performed, 1 not_performed a 35 announced z 52 položek.
 - Zdroje: https://collaborate.darkzin.cz/shlednute-kapely/plexis/; https://collaborate.darkzin.cz/shlednute-kapely/malignant-tumour/; https://collaborate.darkzin.cz/shlednute-kapely/znouzectnost/.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – potvrzení Bez Šance (2. 12. 2026)
+
+- Individuální archiv „Shlédnuté kapely“ na Darkzin uvádí u kapely Bez Šance (00031) Fest Pod Parou 2021 + 2022 (vol. 19), 28.–30. 7. 2022, na Bojišti v Trutnově. Účast byla změněna na confirmed_performed; zdroj doplněn do profilu i eventu.
+- Jde o post-event archiv konkrétní kapely, bez doložení přesného času setu.
+- Stav eventu 00198: 17 confirmed_performed, 1 not_performed (Muerti), 34 announced z 52 položek.
+- Zdroj: https://collaborate.darkzin.cz/shlednute-kapely/bez-sance/.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
