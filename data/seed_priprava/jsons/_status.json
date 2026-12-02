@@ -2,12 +2,12 @@
   "schema_version": 1,
   "updated_at": "2026-12-02",
   "active_branch": {
-    "root_entity_type": "year",
-    "root_entity_id": "2022",
-    "root_entity_key": "research-year-2022",
-    "root_entity_name": "Ročníkový průchod 2022 – dokončení před rokem 2021",
+    "root_entity_type": "band",
+    "root_entity_id": "00402",
+    "root_entity_key": "band-hrdinove-nove-fronty-cz",
+    "root_entity_name": "Hrdinové nové fronty (HNF) – historická síť a návaznost XIII. století",
     "max_depth": 3,
-    "last_completed": "Ročník 2022 – DETONATOR PUNK FEST 2021 (No. 8), Frýdek-Místek, 15.–16. 4. 2022. Event 00257 a venue 00169; 20 kapel s časy + Garlands bez slotu. Sedm vystoupení individuálně potvrzeno (Tragedis, The Neunikneš, IQ:60, Zeměžluč, !V.V.Ú., Vision Days, P.U.M.); zbývající účasti jsou announced. The Neunikneš má rozšířený profil o vznik 1989 / dřívější název OSM / obnovení 2002; oficiální fotogalerie potvrzuje set 15. 4. 2022."
+    "last_completed": "Zkontrolovány existující HNF eventy 1985–1988 (Zborná, Rockfest 87, Rockfest 88, Rocková bilance 88, Žalák a Live Brno-Musilka). Doplněna samostatná entita XIII. století (00810) a obousměrná vazba successor_band; ověřeno, že XIII. století vzniklo roku 1990 z HNF a pokračovali v něm bratři Petr a Pavel Štěpánovi. Období 2019–2022 je na výslovný pokyn vynecháno."
   },
   "counts": {
     "bands": 809,
@@ -73,7 +73,8 @@
     "Kutná Hora 12. 11. 2022 (event 00255): detail Bandzone identifikuje Průser jako starší kapelu z Litvínova (vznik 1993), odlišnou od bohušovického Průseru. Přesné venue akce není uvedeno; dohledat konkrétní prostor.",
     "Eger Fest 2021+2022 (event 00256): Bandzone detail uvádí 11 kapel, ale propagační text tvrdí 13. Dohledat dvě chybějící kapely a případné post-event doklady; nepřidávat neznámá jména odhadem.",
     "Eger Fest 2021+2022 (event 00256): line-up 11 jmen; individuálně potvrzeno odehrání 5 kapel (Tragedis, Vision Days, Exorcizphobia, Nežfaleš, P.U.M.). U M3ta, Konfront, Bez Šance, Průser (Bohušovice), Toxic Pancreas a Paragraf 219 je zatím jen programový listing, proto zůstávají announced. Propagační text uvádí 13 kapel, dvě další jména chybí.",
-    "DETONATOR PUNK FEST 2021 (No. 8), event 00257: ověřit post-event účast u zbývajících 14 položek (13 kapel z časového programu + Garlands bez slotu); sedm vystoupení již potvrzeno. U Zlomené Játry vyřešit rozpor města Opava/Praha, pokud se objeví spolehlivější zdroj."
+    "DETONATOR PUNK FEST 2021 (No. 8), event 00257: ověřit post-event účast u zbývajících 14 položek (13 kapel z časového programu + Garlands bez slotu); sedm vystoupení již potvrzeno. U Zlomené Játry vyřešit rozpor města Opava/Praha, pokud se objeví spolehlivější zdroj.",
+    "HNF: roky 2019–2022 se z výzkumu koncertů vynechávají na výslovný pokyn kvůli covidovému období; neobnovovat eventy ani účasti z těchto let."
   ],
-  "next_step": "Dokončit ročník 2022: projít oficiální koncertní archivy všech prioritních CZ/SK kapel, porovnat kandidáty s event indexem, doplnit úplné programy, místa, účasti a post-event potvrzení do hloubky nejvýše 3 hran. Teprve po uzavření roku 2022 pokračovat rokem 2021; stejný postup opakovat pro všechny starší ročníky."
+  "next_step": "Pokračovat koncertní sítí XIII. století od roku 2023 (2019–2022 vynechat), ověřovat jednotlivé akce, kompletní line-upy, místa a další kapely; hloubka nejvýše 3 hrany. Současně podle potřeby dokončit otevřené historické vazby HNF 1985–1988. Žádný produkční import."
 }
