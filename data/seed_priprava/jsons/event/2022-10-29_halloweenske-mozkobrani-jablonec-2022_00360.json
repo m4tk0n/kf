@@ -1,0 +1,118 @@
+{
+  "type": "event",
+  "id": "00360",
+  "tour_id": null,
+  "key": "event-00360-halloweenske-mozkobrani-2022-10-29",
+  "name": "Halloweenské Mozkobraní",
+  "event_type": "concert",
+  "date": "2022-10-29",
+  "date_from": "2022-10-29",
+  "date_to": "2022-10-29",
+  "city": "Jablonec nad Nisou",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00227",
+  "venue_key": null,
+  "price": "250 Kč",
+  "time_start": "18:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01069",
+      "band_key": "band-lorelai-event-only",
+      "name": "Lorelai",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01070",
+      "band_key": "band-heel-turn-event-only",
+      "name": "Heel Turn",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01071",
+      "band_key": "band-beyond-the-styx-event-only",
+      "name": "Beyond the Styx",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00519",
+      "band_key": "band-krang-cz",
+      "name": "Krang",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-10-29",
+    "text": "Koncert Plexis v Jablonec nad Nisou dne 2022-10-29. Archivní detail uvádí místo, začátek 18:00 a line-up. Konkrétní odehrání jednotlivých setů není tímto archivním listingem nezávisle potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/halloweenske-mozkobrani/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/halloweenske-mozkobrani/",
+      "note": "Archivní detail uvádí datum 2022-10-29, místo konání, line-up a vstupné 250 Kč; začátek 18:00.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
