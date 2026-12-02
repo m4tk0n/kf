@@ -1,0 +1,82 @@
+{
+  "type": "band",
+  "id": "00934",
+  "key": "band-panthenol-cz",
+  "identity_id": "00934",
+  "name": "Panthenol",
+  "aliases": [],
+  "city": "Tišnov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1990,
+  "genres": [
+    "punk rock",
+    "rock"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://www.kapela-panthenol.cz/kapela/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.kapela-panthenol.cz/"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1990–současnost",
+    "text": "Česká punk-rocková kapela z Tišnova, jejíž počátky spadají do roku 1990. Po čtyřleté první etapě a rozpadu v roce 1994 se původní členové vrátili ke zkoušení na podzim 2012; první koncert po obnovení odehráli 12. 1. 2013. Vydali EP a alba Můj svět, Mám pocit a Svobodu všem. V květnu 2024 zemřel zakládající bubeník Jára Pařil; kapela pokračuje s bubeníkem Michalem Pechem."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 2015,
+      "title": "Můj svět",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "Mám pocit",
+      "format": "EP",
+      "reissue": false
+    },
+    {
+      "year": 2018,
+      "title": "Svobodu všem",
+      "format": "EP",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.kapela-panthenol.cz/kapela/",
+      "note": "Oficiální historie uvádí vznik 1990, rozpad 1994, návrat 2012, první koncert 2013, sestavu a odchod zakladatele Járy Pařila v roce 2024.",
+      "role": "primary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://www.kapela-panthenol.cz/",
+      "note": "Oficiální web uvádí tři EP od roku 2014 a skladby kapely.",
+      "role": "primary",
+      "supports": [
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen v návaznosti na KilianGang Kemp 2025; účast v tomto festivalu zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
