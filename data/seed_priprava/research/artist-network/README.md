@@ -2205,3 +2205,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oficiální dokument Vision Days z 28. 12. 2024 dokládá skutečné vystoupení pěti kapel: The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty a Muerti. Jejich eventové vazby mají stav `confirmed_performed`; ostatních 14 zůstává `announced`.
 - Identita Průser `00759` zůstává event-only a neověřená. Další krok: individuálně ověřit zbývající účasti a identitu Průser. Rok 2022 zůstává otevřený; 2021 nezačínat.
 - Produkční import neproveden.
+
+
+## Brněnecfest XXI 2022 – další post-event ověření (2. 12. 2026)
+
+- Devět dalších účastí potvrzeno v samostatných archivních profilech minulých koncertů Darkzin: Tragedis, Driák, Totální nasazení, Vision Days, SPS, Acidez, E!E, Dukla Vozovna a Zputnik.
+- S pěti vystoupeními doloženými dokumentem Vision Days (The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty, Muerti) je potvrzeno 14/19 účastí.
+- P.U.M., VHS, Punk Floid, Průser a Bez šance zůstávají announced. Festivaly.eu uvádí 18 kapel bez P.U.M., archiv Darkzin 19 včetně P.U.M. Rozpor zůstává otevřen.
+- Další krok: dohledat individuální post-event důkazy zbývajících pěti a ověřit identitu Průser. Rok 2022 zůstává otevřen; 2021 nezačínat.
