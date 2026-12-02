@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Buřinky II `00411` → Festival/Noc mrtvých kapel `00145` (4. 7. 2003, Tenisák – areál TJ Sokol Děhylov); line-up Buřinky II, Marxova tchýně `00509`, Úspěch `00511`, Hazard `00512`, Vabank `00513`. Skutečné odehrání čtyř kapel potvrzuje archiv živých záznamů, Vabank dva retrospektivní profily.
+- **Dokončená pracovní jednotka:** Buřinky II `00411` → Marcel Club / Hospoda Na hřišti `00146`, Ostrava-Třebovice, rok 1998; přesné datum není doloženo. Předchozí dokončená akce: Festival/Noc mrtvých kapel `00145` (4. 7. 2003, Tenisák, Děhylov).
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Buřinky II `00411` → koncert v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích (1998; datum a přesná adresa neznámé), poté koncertní body v Rockhillu, C5 a Žaláku (Pogo). Dokončené akce: `00143`, `00144` a `00145`; noví účinkující třetí hrany `00508`–`00513` se v této větvi dále nerozvíjejí.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
@@ -17,15 +17,23 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 511 | `00513` |
-| Místa | 99 | `00099` |
-| Akce | 134 | `00145` |
+| Místa | 100 | `00100` |
+| Akce | 135 | `00146` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=513`, `venue=99`, `event=145`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=513`, `venue=100`, `event=146`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
-## Poslední dokončená jednotka – Buřinky II → Festival/Noc mrtvých kapel 2003
+## Poslední dokončená jednotka – Buřinky II → Marcel Club 1998
+
+- Event `00146`: koncert Buřinek II v Marcel Clubu / Hospodě Na hřišti, Ostrava-Třebovice, rok 1998.
+- Přesné datum není v oficiální historii uvedeno; `date`, `date_from` a `date_to` zůstávají null.
+- Nové historické místo `00100`: Marcel Club / Hospoda Na hřišti. Současná Hospůdka Na hřišti je na adrese Kochova 5539/6, ale její totožnost s provozovnou Marcel Clubu z roku 1998 není potvrzena; historická adresa proto zůstává null.
+- Source profil: `source_burinky-ii_marcel-club-1998.json`.
+- Produkční import neproveden.
+
+## Předchozí dokončená jednotka – Buřinky II → Festival/Noc mrtvých kapel 2003
 
 - Event `00145`: 4. 7. 2003, Tenisák – areál TJ Sokol Děhylov, Děhylov; Buřinky II, Marxova tchýně, Úspěch, Hazard a Vabank.
 - Název se v primárních retrospektivních profilech liší: Buřinky II uvádějí „Festival mrtvých kapel“, Hazard „Noc mrtvých kapel“. Zachováno jako jedna akce.
@@ -93,7 +101,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Dohledat koncert Buřinek II v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích v roce 1998. Ověřit přesnou identitu místa a zda lze dohledat datum nebo dobový program. Poté prověřit koncertní body v Rockhillu, C5 a Žaláku (Pogo), bez odhadování dat.
+Prověřit identitu a historické adresy klubů Rockhill a C5 a dohledat konkrétní akci „Pogo“ v Žaláku. U každého názvu nejprve ověřit, zda jde o samostatný fyzický prostor nebo alternativní název již evidovaného místa; následně dohledat datované koncerty Buřinek II a deduplikovat proti event indexům.
 
 ## Pravidla pokračování
 
