@@ -1,0 +1,120 @@
+{
+  "type": "event",
+  "id": "00291",
+  "key": "event-gothic-rock-koncert-2025-havlickuv-brod",
+  "name": "Gothic rock koncert 2025",
+  "event_type": "concert",
+  "date": "2025-03-15",
+  "date_from": "2025-03-15",
+  "date_to": "2025-03-15",
+  "city": "Havlíčkův Brod",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00182",
+  "venue_key": "venue-klub-oko-havlickuv-brod",
+  "price": "350 Kč (předprodej) / 400 Kč (na místě)",
+  "time_start": "19:00",
+  "bands": [
+    {
+      "id": "00811",
+      "band_key": "band-vy-smech-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2025-03-15",
+      "time_start": "20:00",
+      "time_end": "20:40",
+      "time_play": "20:00–20:40",
+      "status": "announced"
+    },
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2025-03-15",
+      "time_start": "21:00",
+      "time_end": "22:30",
+      "time_play": "21:00–22:30",
+      "status": "announced"
+    },
+    {
+      "id": "00909",
+      "band_key": "band-stoker-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2025-03-15",
+      "time_start": "23:00",
+      "time_end": "23:40",
+      "time_play": "23:00–23:40",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Gotický koncert v klubu OKO v Havlíčkově Brodě. Pořadatelský článek uvádí otevření/začátek večera v 19:00 a sety Výsměch? 20:00–20:40, XIII. století 21:00–22:30 a Stoker 23:00–23:40. Archivní detail uvádí začátek akce 20:00; rozdíl mezi otevřením/začátkem večera a začátkem prvního setu je zachován."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/gothic-rock-koncert-2025/"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://kluboofkatv.cz/havlickobrodske-oko-se-15-brezna-prenese-do-xiii-stoleti/"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://vysocina-news.cz/gothic-rock-koncert-a-xiii-stoleti-v-havlickove-brode/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/gothic-rock-koncert-2025/",
+      "note": "Detail uvádí 15. 3. 2025, klub OKO, tři kapely XIII. století, Výsměch? a Stoker, začátek 20:00 a vstupné 350/400 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    },
+    {
+      "url": "https://kluboofkatv.cz/havlickobrodske-oko-se-15-brezna-prenese-do-xiii-stoleti/",
+      "note": "Pořadatelský článek uvádí otevření/začátek večera v 19:00 a časy setů Výsměch? 20:00, XIII. století 21:00, Stoker 23:00.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    },
+    {
+      "url": "https://vysocina-news.cz/gothic-rock-koncert-a-xiii-stoleti-v-havlickove-brode/",
+      "note": "Předkoncertní článek potvrzuje tři kapely a časy 20:00, 21:00 a 23:00; vstupné 350/400 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "event_archive_and_local_press_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účast všech tří kapel zůstává announced; individuální post-event důkaz nebyl nalezen.",
+    "Archivní detail uvádí začátek 20:00, zatímco pořadatelský článek uvádí začátek večera 19:00 a první set 20:00. Zachován rozdíl typů času."
+  ]
+}
