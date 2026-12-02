@@ -27,7 +27,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "announced"
     },
     {
       "id": "00519",
@@ -39,7 +39,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "announced"
     },
     {
       "id": "00113",
@@ -51,12 +51,12 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "announced"
     }
   ],
   "description": {
     "period": "2025-02-15",
-    "text": "Koncert Starých pušek, Krang a Dafy and the Rafters v Barráku. Oficiální archiv klubu uvádí začátek v 19:00; samostatné časy setů nejsou doloženy."
+    "text": "Koncert Starých pušek, Krang a Dafy and the Rafters v Barráku. Oficiální archiv klubu uvádí začátek v 19:00; samostatné časy setů nejsou doloženy. Oficiální stránka potvrzuje zveřejnění programu, nikoli post-event uskutečnění ani individuální odehrání jednotlivých kapel."
   },
   "urls": [
     {
@@ -79,12 +79,13 @@
       ]
     }
   ],
-  "event_status": "occurred",
+  "event_status": "unknown",
   "status": "pending",
   "confidence": 0.97,
-  "verification_level": "official_venue_archive",
+  "verification_level": "official_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
-    "Větev Staré pušky 00049, hloubka 2; další kapely v line-upu představují třetí hranu. Historie klubu potvrzuje akci jako proběhlou."
+    "Větev Staré pušky 00049, hloubka 2; další kapely v line-upu představují třetí hranu. Historie klubu potvrzuje akci jako proběhlou.",
+    "Konání koncertu ani individuální účast kapel nejsou samostatně potvrzeny post-event zdrojem."
   ]
 }
