@@ -1,0 +1,107 @@
+{
+  "type": "event",
+  "id": "00370",
+  "tour_id": null,
+  "key": "event-sps-30-let-jsme-v-hajzlu-tour-brno-2022-10-29",
+  "name": "SPS - 30 let jsme v hajzlu tour - Brno",
+  "event_type": "concert",
+  "date": "2022-10-29",
+  "date_from": "2022-10-29",
+  "date_to": "2022-10-29",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00127",
+  "venue_key": null,
+  "price": "300 Kč předprodej / 350 Kč na místě",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00013",
+      "band_key": "band-tragedis-cz",
+      "name": "Tragedis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-29",
+      "time_start": "20:00",
+      "time_end": "21:00",
+      "time_play": "20:00",
+      "status": "announced"
+    },
+    {
+      "id": "00024",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-29",
+      "time_start": "21:20",
+      "time_end": "22:20",
+      "time_play": "21:20",
+      "status": "announced"
+    },
+    {
+      "id": "00004",
+      "band_key": "band-nezfales-cz",
+      "name": "Nežfaleš",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-10-29",
+      "time_start": "22:40",
+      "time_end": "23:40",
+      "time_play": "22:40",
+      "status": "announced"
+    },
+    {
+      "id": "00625",
+      "band_key": "band-supertesla-cz",
+      "name": "Supertesla",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-10-29",
+      "time_start": "23:55",
+      "time_end": "00:50",
+      "time_play": "23:55",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-10-29",
+    "text": "Zastávka turné SPS „30 let jsme v hajzlu“ v brněnské Melodce. Archivní detail uvádí začátek ve 20:00, vstupné 300 Kč v předprodeji / 350 Kč na místě a harmonogram Tragedis 20:00–21:00, SPS 21:20–22:20, Nežfaleš 22:40–23:40 a Supertesla 23:55–00:50. Akce je v koncertním archivu SPS a v archivu akce; post-event report potvrzující odehrání jednotlivých setů nebyl nalezen."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/",
+      "note": "Archivní detail uvádí datum 29. 10. 2022, Melodku Brno, začátek 20:00, cenu 300/350 Kč, čtyři kapely a časy jejich vystoupení.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "price",
+        "bands",
+        "performance_times"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "archived_event_listing_with_set_times",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Třetí hrana větve Plexis: Plexis → Tři sestry 37 let Open Air 2022 → SPS → tato zastávka SPS tour.",
+    "Programový listing dokládá plánované sety, nikoli nezávislé potvrzení jejich skutečného odehrání.",
+    "Melodka se používá pod existujícím venue ID 00127; její historická poloha v roce 2022 je popsána v profilu místa."
+  ]
+}
