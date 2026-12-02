@@ -174,5 +174,100 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Datumová neshoda zůstává otevřená."
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2003-vasarnap",
+    "url": "https://vasarnap.com/archivum/doborgazi-underground",
+    "domain": "vasarnap.com",
+    "title": "Doborgazi underground – předfestivalové oznámení Punk Island 2003",
+    "source_type": "historical_festival_announcement",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-2-dobrohost-2003",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Článek z 4. 7. 2003 potvrzuje návrat festivalu do Doborgazu 18.–19. 7. 2003 a jmenuje jedenáct účinkujících; jde o výběr z line-upu, nikoli úplný seznam."
+      },
+      {
+        "entity_key": "venue-punk-island-dobrohost",
+        "entity_type": "venue",
+        "field_name": "name;city",
+        "evidence": "Článek potvrzuje Doborgaz jako místo konání Punk Islandu."
+      },
+      {
+        "entity_key": "band-aurora-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Auróra je jmenována mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-nvu-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Nápravno-výchovný ústav (N.V.Ú.) je jmenován mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-konflikt-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Konflikt je jmenován mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-romeo-verzik-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Rómeo Vérzik je jmenován mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-cool-head-clan-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Cool Head Clan je jmenován mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-davova-psychoza-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Davová Psychóza je jmenována mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-extip-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Ex-Tip je uveden mezi účinkujícími; jde o historický alias profilu Extip."
+      },
+      {
+        "entity_key": "band-argies-ar",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Argies je jmenována mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-scrapy-de",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Scrapy je jmenována mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-speichelbroiss-de",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Speichelbroiss je jmenována mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-skeptic-eleptic-at",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Skeptic Eleptic je jmenována mezi účinkujícími."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2003-07-04",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Předfestivalový článek výslovně říká, že uvedená jména jsou jen špičkou ledovce; potvrzuje tedy účastníky, nikoli úplný line-up. Setlist.fm a další archivy dokládají další kapely."
   }
 ]
