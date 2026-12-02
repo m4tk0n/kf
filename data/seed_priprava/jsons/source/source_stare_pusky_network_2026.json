@@ -243,5 +243,75 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Tento zdroj dokládá hudební kořeny, nikoli totožnost nebo sloučení kapel."
+  },
+  {
+    "type": "source",
+    "key": "source-stare-pusky-barrak-2025-02-15",
+    "url": "https://www.barrak-club.cz/cz/historie/2025",
+    "domain": "barrak-club.cz",
+    "title": "Barrák Music Club – archiv programu 2025",
+    "source_type": "venue_event_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-stare-pusky-krang-dafy-barrak-2025-02-15",
+        "entity_type": "event",
+        "field_name": "date;time_start;venue;bands",
+        "evidence": "Oficiální archiv klubu uvádí koncert 15. 2. 2025 od 19:00 a celý line-up Staré pušky, Krang a Dafy and the Rafters."
+      },
+      {
+        "entity_key": "band-stare-pusky-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Staré pušky jsou uvedeny v programu koncertu."
+      },
+      {
+        "entity_key": "band-krang-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Krang jsou uvedeni v programu koncertu."
+      },
+      {
+        "entity_key": "band-dafy-and-the-rafters-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Dafy and the Rafters jsou uvedeni v programu koncertu."
+      },
+      {
+        "entity_key": "venue-barrak-music-club-ostrava-cz",
+        "entity_type": "venue",
+        "field_name": "concert_history",
+        "evidence": "Archiv dokládá konání akce v Barrák Music Clubu v Ostravě."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-krang-soundczech-profile",
+    "url": "https://www.soundczech.cz/cs/umelci/2432-krang",
+    "domain": "soundczech.cz",
+    "title": "SoundCzech – KRANG",
+    "source_type": "band_profile",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-krang-cz",
+        "entity_type": "band",
+        "field_name": "name;country;formed;genres;discography",
+        "evidence": "Profil uvádí čtyřčlennou punkrockovou kapelu z Valašska, vznik v roce 2015, členy a čtyři studiová alba."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
   }
 ]
