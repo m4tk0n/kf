@@ -51,7 +51,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00565",
@@ -248,7 +248,7 @@
   ],
   "description": {
     "period": "2026-08-14 – 2026-08-15",
-    "text": "Benefiční DIY hardcore/punk festival 14.–15. 8. 2026 u Pramene Zrzávky. F.O.S.GEN. je uveden v sobotním programu mezi ohlášenými kapelami. Zdroje potvrzují pozvání a zařazení do programu, nikoli samostatně odehraný set. Kompletní denní program podle Fobiazine: pátek – LAGOS, HORY, SEE YOU IN HELL, ITAI, AGNOSY, MOB 47, GARGULEC, THE PAU; sobota – ROZRUCH, RANA, SEDEM MINÚT STRACHU, LIFE DISAPPOINTMENT, ANTINORM, HOW LONG?, ZŁE OKO, BRATAKUS, GELDSHIT, FAUL TECHNICZNY a F.O.S.GEN."
+    "text": "Benefiční DIY hardcore/punk festival 14.–15. 8. 2026 u Pramene Zrzávky. F.O.S.GEN. je uveden v sobotním programu mezi ohlášenými kapelami. Zdroje potvrzují pozvání a zařazení do programu, nikoli samostatně odehraný set. Kompletní denní program podle Fobiazine: pátek – LAGOS, HORY, SEE YOU IN HELL, ITAI, AGNOSY, MOB 47, GARGULEC, THE PAU; sobota – ROZRUCH, RANA, SEDEM MINÚT STRACHU, LIFE DISAPPOINTMENT, ANTINORM, HOW LONG?, ZŁE OKO, BRATAKUS, GELDSHIT, FAUL TECHNICZNY a F.O.S.GEN. Post-event potvrzení: See You In Hell na svém oficiálním webu 31. 8. 2026 děkuje pořadateli za pozvání a publiku za podporu v kotli; potvrzuje, že festival proběhl a kapela vystoupila. Vazba See You In Hell je confirmed_performed. Pro F.O.S.GEN. individuální potvrzení setu zatím chybí a jeho vazba zůstává announced."
   },
   "urls": [
     {
@@ -301,15 +301,25 @@
         "venue",
         "announced_lineup"
       ]
+    },
+    {
+      "url": "https://www.seeyouinhell.cz/novinky.html",
+      "role": "official",
+      "note": "Oficiální web See You In Hell v aktualitě 31. 8. 2026 píše, že VZDOR fest XII. byl excelentní, děkuje Arnoštu Vzdorovi za pozvání a návštěvníkům za podporu v kotli; potvrzuje konání festivalu a vystoupení See You In Hell.",
+      "supports": [
+        "event_status",
+        "confirmed_performed_see_you_in_hell"
+      ]
     }
   ],
-  "event_status": "announced",
+  "event_status": "occurred",
   "status": "pending",
   "confidence": 0.9,
   "verification_level": "announced_program",
   "checked_at": "2026-12-02",
   "notes": [
     "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření.",
-    "Propojeno 17 nových účinkujících profilů 00562–00578 a existující Rozruch 00069; Fosgen 00514 zůstává sobotní kapelou. Všechny vazby mají status announced."
+    "Propojeno 17 nových účinkujících profilů 00562–00578 a existující Rozruch 00069; Fosgen 00514 zůstává sobotní kapelou. Všechny vazby mají status announced.",
+    "Festival jako celek je confirmed occurred. See You In Hell 00564 potvrzeno jako odehraná kapela; F.O.S.GEN. 00514 zůstává announced bez individuálního post-event dokladu."
   ]
 }
