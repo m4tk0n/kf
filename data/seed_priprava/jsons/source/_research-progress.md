@@ -21,7 +21,7 @@
 | Akce | 185 | `00185` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=582`, `venue=124`, `event=177`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=582`, `venue=131`, `event=185`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
