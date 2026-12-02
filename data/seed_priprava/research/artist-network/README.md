@@ -1465,3 +1465,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Profil Konflikt 00059, event Punk Island vol. 3 00043 a zdrojový profil source_punk_island_2004.json byly doplněny o tuto hranu. V souladu se schématem nebylo vytvořeno přímé pole Band–Band; společná osoba je popsána v obou profilech a propojena přes důkazní source links[].
 - Čítače: 258 kapel, 37 míst, 45 akcí celkem, 2 turné. Line-up ročníku 2004 zůstává 29/40; tato rešerše nepřidává dalšího účinkujícího. Produkční import neproveden.
 - Další krok: pokračovat v hledání úplného programu Punk Islandu 2003 (19/38), neznámých účinkujících ročníku 2002 (8/27) a zbývajících 11 jmen ročníku 2004.
+
+
+## Punk Island 2003 – Cenzúra a personální vazba na Zhoda Náhod (2. 12. 2026)
+
+- Oficiální historie Cenzúry na Bandzone výslovně potvrzuje, že Cenzúra zahajovala Punk Island vol. 2 v Dobrohošti v červenci 2003. Stejnou informaci uvádí historický profil na Punk.cz. Do eventu 00044 byla doplněna existující kapela Cenzúra 00150; nový profil nebyl zakládán.
+- Po doplnění Cenzúry je doloženo **20 účinkujících z historického odhadu 38**. Zdrojový profil `source_punk_island_2003.json` obsahuje samostatný primární záznam Bandzone s vazbou na event a kapelu. Profil Cenzúry i event mají doplněn důkazní odkaz.
+- Tentýž profil Cenzúry uvádí další personální hranu: v roce 2006 kapele na několika koncertech vypomáhal Dawyt z nitrianské kapely **Zhoda Náhod**, nejprve na baskytaru a později jako kytarista. Tato vazba byla doplněna do profilů Cenzúra 00150 a Zhoda Náhod 00204 a do `links[]` stejného source profilu. Přímé pole Band–Band nebylo vytvořeno.
+- Počet kapel se nemění: **258 kapel, 37 míst, 45 akcí, 2 turné**. Event 00044 nyní obsahuje 20 kapel. Produkční import neproveden.
+- Další krok: pokračovat v rekonstrukci chybějících jmen ročníků Punk Island 2003, 2002 a 2004; při průchodu Cenzúry samostatně prověřit koncertní archivy Zhoda Náhod, ale nepřekročit hloubku tří doložených hran.
