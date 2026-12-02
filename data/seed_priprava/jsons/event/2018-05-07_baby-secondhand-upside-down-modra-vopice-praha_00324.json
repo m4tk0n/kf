@@ -1,0 +1,79 @@
+{
+  "type": "event",
+  "id": "00324",
+  "key": "event-baby-secondhand-upside-down-modra-vopice-praha-2018-05-07",
+  "name": "Kabaret Punk Rock Tour – Baby Secondhand + UpsideDown.cz",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2018-05-07",
+  "date_from": "2018-05-07",
+  "date_to": "2018-05-07",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00022",
+  "venue_key": "venue-modra-vopice-praha",
+  "price": null,
+  "time_start": "20:00",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2018-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00010",
+      "band_key": "band-upside-down-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2018-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Pražský program klubu Modrá Vopice uvádí 7. 5. 2018 ve 20:00 Kabaret Punk Rock Tour s kapelami Baby Secondhand a UpsideDown.cz. Zpětné potvrzení skutečného odehrání koncertu nebylo zatím nalezeno."
+  },
+  "urls": [
+    {
+      "type": "club_program_reprint",
+      "url": "https://prazsky-magazin.cz/kultura/program-hudebniho-klubu-modra-vopice-kveten-2018/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://prazsky-magazin.cz/kultura/program-hudebniho-klubu-modra-vopice-kveten-2018/",
+      "note": "Článek přebírá květnový program klubu Modrá Vopice; uvádí 7. 5. 2018 ve 20:00 Kabaret Punk Rock Tour: Baby Secondhand a UpsideDown.cz.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "venue_program_reprint",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Zdroj je přetištěný program klubu, nikoli report po akci. Účast kapel zůstává listed; koncert není označen jako odehraný."
+  ]
+}
