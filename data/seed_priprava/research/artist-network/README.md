@@ -6,7 +6,7 @@
 
 > **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 s osmi eventy `00178`–`00185`, turné `00003` a sedm nových míst. Maximální hloubka této větve je 3 hrany.
 >
-> **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`, zejména úplným programem festivalu 2025, festivalem 2024 a koncerty 2024–2025; poté podle autoritativního checkpointu.
+ > **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`: ověřit účast a celý program Brněnecfestu 5. 7. 2025, Slánského Valníku 22.–24. 8. 2025 a dalších samostatných koncertů; poté projít archiv 2024 mimo festival.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
