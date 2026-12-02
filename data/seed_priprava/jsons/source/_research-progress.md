@@ -1801,3 +1801,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: `https://bandzone.cz/driak?at=gig&gy=2022&np=12`; `https://bandzone.cz/visiondays?at=gig&gy=2022`.
 - Další úkol: dohledat název akce a konkrétní místo v Kutné Hoře; ověřit, zda Průser 00798 může být totožný s Brněnec profilem 00759. Do vyřešení zachovat oddělené profily.
 - Rok 2021 nezačínat; produkční import neproveden.
+
+
+## Brněnecfest XXI 2022 – vyřešení identity Průser (2. 12. 2026)
+
+- Detail Bandzone Brněnecfestu XXI 25. 6. 2022 přímo odkazuje u účinkujícího Průser na profil `https://bandzone.cz/proosaires`, který uvádí Bohušovice nad Ohří a začátek zkoušení na jaře 2014. Festivalový Průser (`00759`) je tedy identifikován jako bohušovická kapela.
+- Detail koncertu 12. 11. 2022 v Kutné Hoře přímo odkazuje na jiný profil `https://bandzone.cz/pruser`, který uvádí Litvínov a vznik v roce 1993 z Dědičného krumpáče. Kutnohorský Průser (`00798`) je starší litvínovská kapela.
+- Jde o dvě samostatné kapely stejného jména. Profily zůstávají oddělené, každá má vlastní `identity_id`; nepřenášet diskografii ani historii jedné na druhou.
+- Brněnecfest: identita posledního účinkujícího je vyřešena, ale skutečné odehrání setu 02:20–03:10 dne 26. 6. 2022 není doloženo. Stav zůstává `announced`; festival má 18/19 potvrzených vystoupení.
+- Kutná Hora: Bandzone detail nazývá akci „Driák, Vision Days a Průser… v Kutná Hora“ a uvádí 12. 11. 2022; přesné venue chybí.
+- Zdroje: `https://bandzone.cz/koncert/510238-2022-06-25-_92800-areal-hasicskeho-hriste`; `https://bandzone.cz/proosaires`; `https://bandzone.cz/koncert/522831-2022-11-12-driak-kutna-hora`; `https://bandzone.cz/pruser`.
+- Další krok: hledat post-event důkaz skutečného vystoupení bohušovického Průseru na Brněnecfestu; dohledat konkrétní venue koncertu v Kutné Hoře. Rok 2021 nezačínat; produkční import neproveden.
