@@ -2188,3 +2188,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Všech osm účastí zůstává announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://www.csmusic.cz/action-32701-folk-metal-fest-%7C-kulturni-leto-2023-kurim; https://festivaly.eu/nb-foot-fest-2023; https://www.nbfootfest-official.cz/.
 - Čítače: band 882, venue 180, event 273, tour 5. Produkční import neproveden.
 - Další krok: Tolenstein fest 16. 9. 2023.
+
+
+## XIII. století – Tolenstein fest 2023 (16. 9. 2023)
+
+- Založen event `00274`: **Tolenstein fest 2023**, 16. 9. 2023, zřícenina hradu Dalečín; venue `00181`.
+- Následný report Rocksound z 1. 10. 2023 potvrzuje všech pět odehraných vystoupení: Embrace the Darkness, Interitus, Surma, XIII. století a Rammstein revival. Všechny účasti jsou `confirmed_performed`.
+- Program Motorkáři.cz uvádí časy: Embrace the Darkness 17:30–18:20, Interitus 19:00–19:50, Surma 20:30–21:20, XIII. století 22:00–23:00, Rammstein revival 23:40–00:40 (17. 9.).
+- Založeny event-only profily `00883` Embrace the Darkness, `00884` Surma a `00885` Rammstein revival; existující profily Interitus `00816` a XIII. století `00810` zachovány a doplněny o post-event zdroj.
+- Místo je vedeno jako **Zřícenina hradu Dalečín**. Označení Tolenstein je alias podle festivalu; zdroje se rozcházejí v historické doloženosti názvu, rozpor je zaznamenán.
+- Zdroje: https://rocksound.cz/2023/10/01/tolenstein-fest-2023-alternativni-festival-v-mystickem-prostredi/; https://www.motorkari.cz/motoakce/akce/?aid=14809; https://www.vysocina.eu/turisticke-cile/zricenina-hradu-dalecin; https://www.jednoustopouceskem.cz/listing/hrad-dalecin/.
+- Čítače: band 885, venue 181, event 274, tour 5. Produkční import neproveden.
+- Další krok: audit již existujících eventů 00263, 00264, 00265 a 00266; nepřidávat duplicity.
