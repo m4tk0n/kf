@@ -2532,3 +2532,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - U Stará Puška prohlédnut oficiální web; uvádí sólového interpreta a současný seznam koncertů, nikoli archiv roku 2022. Bez důkazu.
 - U The Locos byl naopak nalezen individuální gigový archiv Songkick, který potvrzuje Fest Pod Parou 2022; tento záznam je již zohledněn jako `confirmed_performed`.
 - Žádný další stav se nemění. Event `00198` zůstává na **44 confirmed_performed, 1 not_performed, 20 announced**. Nepřítomnost v neúplném koncertním archivu není automaticky považována za zrušení vystoupení.
+
+
+## Baby Secondhand → Prasákův Gauč – další potvrzený koncert (2. 12. 2026)
+
+- Doplněn event `00339`: **Punkový minifestival k poctě Františka Sahuly**, U Vodvárků, Kolín, 30. 3. 2018.
+- Zpětná fotoreportáž Svoboda.info publikovaná 31. 3. 2018 výslovně potvrzuje konání akce a všech šest vystupujících: Prasákův Gauč, Jednota Kolín, Driák, Inseminační stanice, Synové výčepu a Blikající miminko. Komentář pod článkem upozorňuje na původně neúplný soupis a výslovně doplňuje Driák.
+- Prasákův Gauč je v eventu `00339` veden jako `confirmed_performed`; event má `event_status: occurred`, venue je existující U Vodvárků (`00202`). Nové profily kapel ani venue nebyly potřeba.
+- Přidán zdroj `source-prasakuv-gauc-frantisek-sahula-2018.json`, doplněn profil kapely `00981`, index roku 2018 a čítač eventů.
+- GarageFest 2015 (`00334`) a Garagefest 2016 (`00335`) zůstávají bez změny: koncertní archivy potvrzují jejich uvedení v line-upu, nikoli nezávisle konkrétní odehrání setu Prasákova Gauče. Mikulášský večírek 2. 12. 2017 (`00338`) zůstává `announced/listed`.
+- Po zápisu: **981 kapel, 210 míst, 5 tour, 339 eventů**. Produkční import neproveden; žádné entity nebyly mazány.
+- Zdroje: https://www.svoboda.info/galerie/party/foto_pamatku-frantiska-sahuly-uctili-punkovym-minifestivalem/; https://bandzone.cz/driak?at=gig&gy=2018.
