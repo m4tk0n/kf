@@ -1,0 +1,179 @@
+{
+  "type": "event",
+  "id": "00223",
+  "tour_id": null,
+  "key": "event-punkovy-vecirek-16-2022-trutnov-na-bojisti",
+  "name": "Punkový večírek 16",
+  "event_type": "concert",
+  "date": "2022-10-15",
+  "date_from": "2022-10-15",
+  "date_to": "2022-10-15",
+  "city": "Trutnov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00138",
+  "venue_key": "venue-na-bojisti-trutnov-cz",
+  "price": "399 Kč v předprodeji / 450 Kč na místě",
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00127",
+      "band_key": "band-nvu-cz",
+      "name": "N.V.Ú.",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00018",
+      "band_key": "band-punk-floid-cz",
+      "name": "Punk Floid",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00019",
+      "band_key": "band-houba-cz",
+      "name": "Houba",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "name": "Volant",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-10-15",
+      "time_start": "17:30",
+      "time_end": null,
+      "time_play": "17:30",
+      "status": "announced"
+    },
+    {
+      "id": "00488",
+      "band_key": "band-dukla-vozovna-cz",
+      "name": "Dukla Vozovna",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00073",
+      "band_key": "band-vhs-cz",
+      "name": "VHS",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00768",
+      "band_key": "band-zasekly-stroje-cz",
+      "name": "Zaseklý stroje",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 7,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00769",
+      "band_key": "band-anti-anti-anti-de",
+      "name": "Anti Anti Anti",
+      "role": "performer",
+      "order": 8,
+      "sort_order": 8,
+      "day": "2022-10-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-10-15",
+    "text": "Oficiální archiv Punk Floid uvádí koncertní večírek na Bojišti v Trutnově a osm jmen účinkujících. Volant ve svém archivu uvádí začátek vlastního setu v 17:30. U dalších kapel nejsou časy doloženy."
+  },
+  "urls": [
+    {
+      "type": "official_event_archive",
+      "url": "https://www.punkfloid.com/tradicni-podzimni-punk-floid-volant-tour"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punkfloid.com/tradicni-podzimni-punk-floid-volant-tour",
+      "note": "Oficiální stránka Punk Floid uvádí 15. 10. 2022, Trutnov – Na Bojišti a osm účinkujících včetně Anti Anti Anti (DE).",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_key",
+        "bands",
+        "price"
+      ]
+    },
+    {
+      "url": "https://www.volant.cz/konc_main.php?year=2022",
+      "note": "Oficiální archiv Volantu uvádí 15. 10. 2022, Trutnov – Na Bojišti, Punkový večírek 16 a vlastní set od 17:30.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_key",
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://www.houba.info/koncerty/2022/",
+      "note": "Archiv koncertů Houby uvádí Trutnov – Na Bojišti dne 15. 10. 2022.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.96,
+  "verification_level": "official_band_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Program je doložen; skutečné odehrání jednotlivých kapel zatím nebylo potvrzeno post-event zdrojem."
+  ]
+}
