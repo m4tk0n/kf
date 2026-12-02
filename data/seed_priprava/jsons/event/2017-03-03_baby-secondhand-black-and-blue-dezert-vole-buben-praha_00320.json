@@ -1,0 +1,67 @@
+{
+  "type": "event",
+  "id": "00320",
+  "key": "event-black-and-blue-baby-secondhand-dezert-of-the-day-vole-buben-praha-2017-03-03",
+  "name": "Black and Blue + Baby Secondhand + Dezert of the Day + Vole! – Buben",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2017-03-03",
+  "date_from": "2017-03-03",
+  "date_to": "2017-03-03",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00201",
+  "venue_key": "venue-buben-praha-cz",
+  "price": null,
+  "time_start": "19:00",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "PunkGen uvádí koncert Black and Blue (CZ), Baby Secondhand (CZ), Dezert of the Day (CZ) a Vole! dne 3. 3. 2017 v 19:00 v pražském Bubnu. Ostatní účinkující zatím nejsou propojeni na samostatné profily kvůli nedokončené identifikaci."
+  },
+  "urls": [
+    {
+      "type": "concert_archive",
+      "url": "https://punkgen.sk/koncerty.php?year=2017"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "note": "PunkGen uvádí 3. 3. 2017 v 19:00 v pražském Bubnu line-up Black and Blue, Baby Secondhand, Dezert of the Day a Vole!.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.91,
+  "verification_level": "official_calendar_or_concert_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Dobový program/archiv dokládá plánované vystoupení, nikoli nezávislé zpětné potvrzení odehrání."
+  ]
+}
