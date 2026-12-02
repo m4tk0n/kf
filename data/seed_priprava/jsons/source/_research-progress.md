@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fosgen / F.O.S.GEN. `00514` → benefiční punkový koncert I Ježíšek má číro, 6. 12. 2024, Papírák, Písek, event `00177`; konání potvrzeno, individuální účast kapel zůstává announced.
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → STARÝ NEŽ tour 2025, osm zastávek 26. 9.–13. 12. 2025, eventy `00178`–`00185`, turné `00003`.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Fosgen / F.O.S.GEN. `00514` → koncertní historie od roku 2023, oznámené akce 2025–2026 a navazující účinkující, maximálně 3 hrany. Buřinky II `00411` a P.V.A. `00061` zůstávají v pozastavených větvích; jejich otevřené úkoly jsou zachovány.
+- **Aktivní větev:** Staré pušky `00049` → koncertní historie 2024–2025, festivaly Staré pušky 2024/2025 a další doložené návaznosti, maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -17,9 +17,9 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 576 | `00582` |
-| Místa | 124 | `00124` |
-| Akce | 177 | `00177` |
-| Turné | 2 | `00002` |
+| Místa | 131 | `00131` |
+| Akce | 185 | `00185` |
+| Turné | 3 | `00003` |
 
 Autoritativní čítače v `jsons/_counters.json`: `band=582`, `venue=124`, `event=177`, `tour=2`.
 
@@ -100,8 +100,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 - U dalších akcí I.Z.S. je nutné ověřit kompletní line-up a přesné místo; samotný přehled kapely nestačí k založení eventu.
 
 ## Další konkrétní krok
-
-Pokračovat aktivní větví Fosgen / F.O.S.GEN. `00514`: dohledat přesný první koncert z roku 2023, prověřit další koncerty roku 2024 nad rámec eventu `00177` a získat individuální post-event důkaz vystoupení na Vzdor Fest XII. Již provedené veřejné dotazy s variantami Fosgen / F.O.S.GEN., roky 2023–2024, Prahou, Pískem, názvem Pudink a Punkavcem nepřinesly další spolehlivý datovaný koncertní záznam. Jde pouze o negativní výsledek indexovaného webového hledání, nikoli důkaz, že další koncerty neexistovaly. Po dokončení této větve zařadit jako samostatný kořen prioritní kapelu Švagrův Punk `00429`; její profil byl rozšířen v návaznosti na event `00177`.
+Pokračovat koncertní historií Starých pušek `00049` mimo STARÝ NEŽ tour: ověřit úplný program Staré pušky festivalu 2025, zpracovat festival 2024 a dohledat další koncerty z archivů kapel a pořadatelů v letech 2024–2025. Zachovat oddělení skupiny Staré pušky a sólového projektu Stará Puška `00025`.
 
 ## Pravidla pokračování
 
