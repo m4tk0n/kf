@@ -1,0 +1,62 @@
+{
+  "type": "band",
+  "id": "01023",
+  "key": "band-asmodeus-cz",
+  "identity_id": "01023",
+  "name": "Asmodeus",
+  "aliases": [],
+  "city": "Klatovy",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1987,
+  "genres": [
+    "progressive metal",
+    "thrash metal"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.darkzin.cz/shlednute-kapely/asmodeus/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": "1987–2026",
+    "text": "Asmodeus je účinkující Basinfirefestu 2022. Profilové údaje jsou převzaty z uvedeného kapelního profilu a samostatných zdrojů; koncertní vazba na festival je doložena archivním programem."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+      "note": "Archivní line-up Basinfirefestu 2020 + 2021 + 2022 uvádí Asmodeus mezi účinkujícími ročníku 23.–26. 6. 2022.",
+      "role": "secondary",
+      "supports": [
+        "event_participation"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/asmodeus/",
+      "note": "Profil kapely uvádí identitu, původ, rok vzniku a žánr Asmodeus.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "city",
+        "country",
+        "formed",
+        "genres"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "secondary_profile_plus_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
