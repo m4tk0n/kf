@@ -7,11 +7,11 @@
     "root_entity_key": "band-stare-pusky-cz",
     "root_entity_name": "Staré pušky",
     "max_depth": 3,
-    "last_completed": "Mighty Sounds 2023: založen event 00199 a venue 00139; připojeno 13 existujících profilů, z toho 7 confirmed_performed podle post-event reportů. Staré pušky 00049 potvrzeny 25. 6. 2023, 13:45–14:30. Oficiální archiv uvádí 66 kapel; deduplikace a doplnění zbývajících účinkujících pokračuje. Produkční import neproveden."
+    "last_completed": "Mighty Sounds 2023: kompletní archivní lineup 66 kapel propojen, plus Polemic podle finálního programového PDF (67 vazeb); event 00199 a venue 00139. Opraven termín provozu na 23.–26. 6. 2023 a program podle oficiálního finálního harmonogramu. 28 kapel má post-event potvrzení z reportů iREPORT. Profily 00687–00738 doplněny pro 52 nových účinkujících. Produkční import neproveden."
   },
   "counts": {
-    "bands": 686,
-    "last_band_id": "00686",
+    "bands": 732,
+    "last_band_id": "00738",
     "venues": 139,
     "last_venue_id": "00139",
     "events": 199,
@@ -51,7 +51,10 @@
     "Ostrov P a Public Serpents mají neúplně ověřenou identitu; další koncertní vazby nezakládat bez potvrzení identity.",
     "Fest Pod Parou 2022: individuálně potvrdit odehrání 52 setů; prioritně Staré pušky, Censorshit, Streetmachine, Driák, Inseminační stanice, Do řady!, Muerti a Zeměžluč.",
     "Fest Pod Parou 2022: dořešit identitu Out of Control, Prawda, Breakout a Izerbejdžan; profily zůstávají unclassified.",
-    "Mighty Sounds 2023: event 00199 má zatím 13/66 kapel propojeno. Deduplikovat a doplnit zbývajících 53 účinkujících; zvlášť prověřit rozpor V3SKA (oficiální archivní lineup ji uvádí, dostupná roční zpráva neobsahuje její setový čas)."
+    "Mighty Sounds 2023: V3SKA je v archivním line-upu 66 kapel, ale chybí ve finálním rozpisu setů; den, stage a skutečné odehrání zůstávají neznámé.",
+    "Mighty Sounds 2023: oficiální finální programový PDF uvádí Polemic, ale kapela není v archivním katalogu 66 kapel. Zapsána jako 67. doložená programová vazba.",
+    "Mighty Sounds 2023: finální programový PDF uvádí Houba 13:10–14:10, roční zpráva uvádí pouze konec 13:50. V eventu je zachován čas z finálního plakátu a rozpor je zaznamenán.",
+    "Mighty Sounds 2023: zbylé programové vazby jsou oznámené, protože nebyl nalezen individuální post-event důkaz. 28 účastí je potvrzeno třemi reporty iREPORT."
   ],
-  "next_step": "Dokončit line-up Mighty Sounds 2023: deduplikovat všech 66 kapel z oficiální stránkované archivní stránky proti _index_band.json, doplnit chybějící plné profily a vazby v eventu 00199; převést další účasti na confirmed_performed jen podle post-event důkazů. Poté pokračovat Punkrock Beach Party 15. 7. 2023 a dalšími koncerty Starých pušek, hloubka nejvýše 3 hrany."
+  "next_step": "Pokračovat další prioritní CZ/SK kapelou nalezenou v úplném programu Mighty Sounds 2023; do hloubky 3 hran prověřit koncertní historii českých a slovenských účinkujících. Nejdříve doplnit samostatné biografické údaje a ověřit účast kapel, u nichž zatím zůstává pouze oznámený program."
 }
