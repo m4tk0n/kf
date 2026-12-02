@@ -1053,3 +1053,21 @@ Pro oznámené akce jsou založeny samostatné venue profily 00111–00117; prot
 - Zachovat rozlišení současné pražské kapely Fosgen / F.O.S.GEN. od zahraniční kapely FOSGENE.
 
 Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čítače: band 00533, venue 00118, event 00170, tour 00002. Produkční import neproveden.
+
+
+## F.O.S.GEN. – Punk Night v Cross Clubu (2. 12. 2026)
+
+- 00172 – 7. 5. 2026, Punk Night 18:00 & DNB DBear Night, Cross Club, Praha; program 18:00–05:00.
+- Venue 00120 – Cross Club, Plynární 1096/23, Praha 7, Česko; doloženo oficiálním programem klubu.
+- Oficiální program: https://www.crossclub.cz/cs/program/8517-punk-night-18-00-dnb-dbear-night/ – Scheiss Böhmen, Sharp, Haters, 111. Pivní Peruť, Cripplekorps, Fosgen a DJ Hrubián.
+- Nezávislé potvrzení oznámeného programu: https://ja.ra.co/events/2433212.
+- Nové profily: Scheiss Böhmen 00536 (Praha, vznik 2009, punk/Deutschpunk; album 2025), Sharp 00537 (neidentifikovaný stejnojmenný účinkující; provizorní unclassified profil), Haters 00538 (Šumperk, hardcore-crust), Cripplekorps 00539 (město původu ponecháno null kvůli rozporu Praha/Kostelec nad Černými lesy). 111. Pivní Peruť propojena na existující profil 00078.
+- DJ Hrubián je v popisu programu uveden jako DJ, nikoli jako kapela; samostatný band profil nebyl vytvořen.
+- Vazba F.O.S.GEN. na event 00172 má stav announced; post-event potvrzení konkrétního setu nebylo nalezeno.
+- Hloubka větve zůstává nejvýše 3 hrany. Produkční import neproveden.
+
+### The Punkavec – bibliografická stopa
+
+Dohledán rozhovor s redakcí The Punkavec publikovaný 26. 1. 2026 na https://muzika-komunika.blogspot.com/2026/01/punkavec-punkovy-fanzin-z-ciech.html. Redakce uvádí, že první číslo vyšlo v roce 2025, v lednu 2026 už vyšlo šest čísel a první číslo je dostupné k online prolistování. Rozhovor potvrzuje kontakt na redakci (Facebook a thepunkavec@centrum.cz), ale nedokládá obsah čísel 2 a 10 ani rozhovory s Fosgenem; tyto informace zůstávají zatím uživatelským podkladem. Přesné kopie čísel 2 a 10 je třeba získat od redakce nebo z fyzických výtisků.
+
+Další krok: dohledat fotky/report z Punk Night a ověřit, zda F.O.S.GEN. skutečně vystoupil; následně dohledat koncerty 2023–2024 a materiály The Punkavec č. 2 a č. 10.
