@@ -2665,3 +2665,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Auditována existující vystoupení XIII. století `00263` Svitavy, `00264` Ostrava Garage, `00265` Futurum a `00266` Prague Death Mass. U prvních tří zůstává účast announced bez nového post-event důkazu; Prague Death Mass má částečné potvrzení v reportu.
 - Event `00275`: XIII. Století – České Budějovice 2024, 3. 2. 2024, MC Fabrika, 20:00. Starší termín 2. 12. 2023 nebyl duplicitně založen; podle dřívějšího ověření byl přesunut na únor 2024. Účast zůstává announced.
 - Čítače: band 885, venue 181, event 275, tour 5. Produkční import neproveden.
+
+
+## XIII. století – klub OKO, Havlíčkův Brod (2. 12. 2026)
+
+- Event `00276`: **XIII. Století – Havlíčkův Brod 2024**, 8. 3. 2024 ve 20:00, klub OKO, Smetanovo nám. 30. Program uvádí XIII. století, Výsměch? a Alvaréz Peréz; vstupné 350/400 Kč.
+- Venue `00182`: klub OKO, Havlíčkův Brod, Smetanovo nám. 30.
+- Alvaréz Peréz dostal event-only profil `00886`; existující profil Výsměch? `00811` byl znovu použit, bez duplicity. Všechny účasti zůstávají announced bez post-event reportu.
+- Čítače: band 886, venue 182, event 276, tour 5. Produkční import neproveden.
