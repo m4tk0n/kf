@@ -1,0 +1,31 @@
+{
+  "type": "source",
+  "key": "source-stara-puska-fest-pod-parou-2022",
+  "url": "https://www.podparou.cz/index.php/novinky/detail/id/2375",
+  "domain": "podparou.cz",
+  "title": "Stará Puška – akustické vystoupení na Festu Pod Parou 2022",
+  "source_type": "official_artist_announcement",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+      "entity_type": "event",
+      "field_name": "bands",
+      "evidence": "Oficiální pořadatel uvádí Stará Puška jako účinkující a popisuje akustické vystoupení se Šponym."
+    },
+    {
+      "entity_key": "band-stara-puska-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Oznámení identifikuje sólový projekt Stará Puška a jeho repertoár."
+    },
+    {
+      "entity_key": "band-stare-pusky-cz",
+      "entity_type": "band",
+      "field_name": "related_performer",
+      "evidence": "Špony je výslovně označen jako člen skupiny Staré pušky; to je personální spojení, nikoli vystoupení celé skupiny."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Programové oznámení dokládá plánovanou účast, nikoli samo o sobě odehrání koncertu. Event 00198 proto zůstává u tohoto setu ve stavu announced."
+}
