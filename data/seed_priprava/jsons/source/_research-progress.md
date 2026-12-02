@@ -2245,3 +2245,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Účast zůstává announced; nebyl nalezen individuální post-event důkaz. Zdroje: https://www.pb-production.cz/program.php; https://kutnohorskelisty.cz/kultura/blues-cafe-hostil-koncert-vladivojny-la-chia-v-ceske-1-je-26-dubna-koncert-skupiny-torrax-a-o-den-pozdeji-skupiny-xiii-stoleti.
 - Čítače: band 887, venue 183, event 278, tour 5. Produkční import neproveden.
 - Další krok: Tloskov Fest 2024 (vol.2), 25. 5. 2024.
+
+
+## XIII. století – Dny Ježka 2024 (15. 6. 2024)
+
+- Založen event `00280`: **Dny Ježka 2024**, 15. 6. 2024, pivovarská zahrada Pivovaru Ježek, Jihlava; existující venue `00177` znovu použita.
+- Oficiální pořadatel potvrzuje datum a vstupné 150 Kč předprodej / 200 Kč na místě. Následný příspěvek z 31. 7. 2024 děkuje návštěvníkům a potvrzuje, že akce proběhla.
+- Archiv kapely uvádí XIII. století jako účinkující; jeho individuální odehrání zůstává announced, protože chybí přímý post-event důkaz. Programový plakát je zveřejněn jako obrázek, jeho text se nepodařilo získat, proto nejsou doplňováni další účinkující ani časy.
+- Zdroje: https://www.pivo-jezek.cz/program-dne-jezka-2024/; https://www.pivo-jezek.cz/category/dny-jezka/; https://www.darkzin.cz/shlednute-kapely/xiii-stoleti/.
+- Čítače: band 898, venue 184, event 280, tour 5. Produkční import neproveden.
+- Další krok: Festival malých pivovarů Jihlavska 2024, 20. 7. 2024.
