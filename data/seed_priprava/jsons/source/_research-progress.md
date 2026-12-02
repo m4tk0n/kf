@@ -1542,3 +1542,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00144`: Lucky Pery club, 9. května 256, 377 01 Jindřichův Hradec II, GPS 49.1537985, 14.9975952, kapacita přibližně 250. Adresu potvrzují Firmy.cz, GoOut a Darkzin; Bandzone uvádí alternativní adresní zápis Rezkova 256, který zůstává otevřený.
 - Časy ani vstupné nebyly v použitých zdrojích doloženy. Účasti zůstávají announced; post-event potvrzení chybí.
 - Source profil: `source_lucky_pery_2022.json`. Produkční import neproveden.
+
+
+## 35 let E!E – Junior Klub Příbram (2. 12. 2026)
+
+- Event `00227`: 35 let E!E, 7. 5. 2022, Junior Klub Příbram (`00145`), venkovní stage, začátek 14:00.
+- Dobová zpráva uvádí kompletní line-up: Přísun Povolen, Totální nasazení, The Fialky, Volant, SPS a E!E. Post-event report z 13. 11. 2022 potvrzuje, že se oslava uskutečnila a uvedené kapely vystoupily.
+- Známé časy: Přísun Povolen 14:00, Totální nasazení 15:30, The Fialky 16:45, SPS 19:45, E!E 20:30. Přesný čas Volantu nebyl doložen a zůstává null.
+- Nové venue `00145`: Junior Klub Příbram, Příbram VIII 39, 261 01 Příbram, CZ; událost proběhla na venkovní stage v areálu klubu.
+- Nová prioritní kapela `00778`: Přísun Povolen, Praha, CZ, punk-rock, vznik 2016.
+- Source profil: `source_35_let_ee_2022.json`. Produkční import neproveden.
