@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "id": "00215",
+  "name": "Party house Tenesse",
+  "city": "Humpolec",
+  "country": "CZ",
+  "address": "V Brance 1518, Humpolec, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-humpolec-2022/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Hudební prostor v Humpolci. Archivní detail koncertu Plexis 14. 5. 2022 uvádí adresu V Brance 1518."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-humpolec-2022/",
+      "note": "Archivní detail uvádí Party house Tenesse, adresu V Brance 1518, Humpolec.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
