@@ -1,0 +1,101 @@
+[
+  {
+    "type": "source",
+    "key": "source-plexis-melodka-2022",
+    "url": "https://rocksound.cz/akce/plexis-brno/",
+    "domain": "rocksound.cz",
+    "title": "Plexis – Brno, Melodka (12. 5. 2022)",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-plexis-na-melodce-brno-2022-05-12",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start;price",
+        "evidence": "Archiv akce uvádí koncert Plexis na Melodce 12. 5. 2022, support Pořád stejně a T-Bone, začátek 19:30 a vstupné 200 Kč."
+      },
+      {
+        "entity_key": "venue-melodka-brno-cz",
+        "entity_type": "venue",
+        "field_name": "historical_address",
+        "evidence": "Darkzin archivní detail téhož koncertu uvádí historickou adresu Kounicova 20/22."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden jako hlavní účinkující."
+      },
+      {
+        "entity_key": "band-porad-stejne-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Pořád stejně je uvedeno jako support."
+      },
+      {
+        "entity_key": "band-t-bone-event-only-melodka-2022",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "T-Bone je uveden jako support; totožnost zůstává neověřená."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-plexis-slash-bar-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-adhd-helmut-zkrat/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Plexis, ADHD Helmut a Zkrat – Slash bar (21. 5. 2022)",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-plexis-adhd-helmut-zkrat-slash-bar-2022-05-21",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start",
+        "evidence": "Archivní detail uvádí datum 21. 5. 2022, Slash bar, začátek 20:00 a tři účinkující."
+      },
+      {
+        "entity_key": "venue-slash-bar-karlovy-vary-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;city",
+        "evidence": "Archivní detail uvádí Slash bar na adrese S. K. Neumanna 345/2 v Karlových Varech."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden v programu akce."
+      },
+      {
+        "entity_key": "band-adhd-helmut-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "ADHD Helmut je uveden v programu akce."
+      },
+      {
+        "entity_key": "band-zkrat-event-only-2022",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Zkrat je uveden v programu; identita není propojena s jiným profilem stejného jména."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-adhd-helmut-profile",
+    "url": "https://bandzone.cz/adhdhelmut?at=info",
+    "domain": "bandzone.cz",
+    "title": "ADHD Helmut – profil kapely",
+    "source_type": "artist_profile",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-adhd-helmut-cz",
+        "entity_type": "band",
+        "field_name": "identity;formed;genres;description",
+        "evidence": "Profil potvrzuje původ v Hájku, vznik v dubnu 2017, přijetí názvu 19. 5. 2017 a garage-punk."
+      }
+    ]
+  }
+]
