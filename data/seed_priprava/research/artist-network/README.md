@@ -2483,3 +2483,16 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Založeny profily `00812` Panychida, `00813` Atlantean Kodex, `00814` Bohemyst a `00815` The Nosferatu; zahraniční The Nosferatu a Atlantean Kodex zůstávají pouze účinkujícími českých akcí. Založeno venue `00171` Hrad Kašperk – nádvoří a source profil `source-ultima-thule-bohemiae-2023-kasperk`.
 - Při zápisu se rozlišuje oznámený program od doloženého odehrání; archivní listing sám o sobě nestačí ke stavu `confirmed_performed`. Další kandidáti roku 2023 zůstávají ve frontě k ověření.
 - Hloubka nejvýše 3 hrany, roky 2019–2022 vynechat, produkční import neproveden.
+
+
+## XIII. století – pokračování archivu 2023 (2. 12. 2026)
+
+- Event `00262`: **XIII. století + Interitus**, 6. 10. 2023, KD Šeříková, Plzeň. Archiv Šeříkovky a místní kulturní přehled potvrzují datum, místo, účinkující a začátek ve 20:00; účasti zůstávají `announced` bez post-event dokladu.
+- Event `00263`: **XIII. století + Výsměch?**, 13. 10. 2023, Alternativní klub Tyjátr, Svitavy. SMS Ticket potvrzuje program a čas 20:00. Identita Výsměch? byla ověřena jako kapela z Poličky (vznik 1996, gothic/post-punk/new wave); profil `00811` byl rozšířen a přejmenován v indexu.
+- Event `00264`: **XIII. století + Lautr**, 21. 10. 2023, RnR Garage Martinov, Ostrava. Pořadatel Woodman Production uvádí XIII. století a Lautr jako předkapelu, začátek 20:00; účasti zůstávají `announced`.
+- Event `00265`: **XIII. století – Amulet exclusive, special guest Munroe**, 17. 11. 2023, Futurum Music Bar, Praha. Oficiální archiv klubu potvrzuje datum a čas 20:00; účasti zůstávají `announced`.
+- Event `00266`: **Prague Death Mass IV.**, 27.–28. 10. 2023, MeetFactory, Praha. Oficiální program obsahuje 21 kapel a kompletní časy. XIII. století vystoupilo 27. 10. 19:00–19:55, což potvrzuje report Echoes; Bohemyst je v programu 28. 10. 14:00–14:35, ale autor reportu jeho set neviděl. U Altars Ablaze, Mortuary Drape a The House rovněž zůstává stav `announced`; ostatní sety popisuje post-event report.
+- Založeny profily `00816` Interitus, `00817` Lautr, `00818` Munroe a `00819`–`00837` pro další účinkující Prague Death Mass IV. Vytvořena venue `00172` KD Šeříková a `00173` RnR Garage Martinov. Založen source profil `source-prague-death-mass-iv-2023`.
+- Oficiální kalendář MC Fabrika označuje koncert XIII. století z 2. 12. 2023 jako přesunutý na 3. 2. 2024. Pro rok 2023 proto nebyl založen event; únorový termín je úkolem pro průchod rokem 2024.
+- Zůstávají otevřené kandidáty 20. 5. CK Wiatrak Zabrze, 9.–10. 6. Dny Ježka, 14.–15. 7. Vltavotýnské slavnosti, 15. 7. Festival malých pivovarů Jihlavska, 29. 7. Ostrava v plamenech, 4. 8. SudRock Fest, 19. 8. NB.foot fest a 16. 9. Tolenstein fest.
+- Hloubka nejvýše 3 hrany; roky 2019–2022 vynechat; produkční import neproveden.
