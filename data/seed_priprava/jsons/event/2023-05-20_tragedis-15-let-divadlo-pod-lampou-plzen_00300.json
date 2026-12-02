@@ -1,0 +1,103 @@
+{
+  "type": "event",
+  "id": "00300",
+  "tour_id": null,
+  "key": "tragedis-15-let-divadlo-pod-lampou-plzen",
+  "name": "Tragedis – 15 let",
+  "event_type": "concert",
+  "date": "2023-05-20",
+  "date_from": "2023-05-20",
+  "date_to": "2023-05-20",
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00013",
+  "venue_key": "venue-divadlo-pod-lampou",
+  "price": null,
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00489",
+      "band_key": "band-rambanbam-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00013",
+      "band_key": "band-tragedis-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2023-05-20",
+    "text": "Koncert Tragedis k 15. výročí v Divadle pod lampou. Archiv Plzeňské hudby uvádí jako účinkující Baby Secondhand, Rambanbám a Tragedis a začátek v 19:00. Samostatný primární pořadatelský plakát nebyl dohledán."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6075"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://www.plzenskahudba.cz/kapely.php?detail=6181"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6075",
+      "note": "Archiv odehraných koncertů Tragedis uvádí 20. 5. 2023, Baby Secondhand, Rambanbám a Tragedis, Divadlo pod lampou, začátek 19:00.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.plzenskahudba.cz/kapely.php?detail=6181",
+      "note": "Archiv Baby Secondhand potvrzuje stejnou akci, datum, místo, line-up a čas.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.95,
+  "verification_level": "concert_archive",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
