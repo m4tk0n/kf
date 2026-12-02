@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Stará Puška (sólový projekt Sydneyho) → GOD SAVE THE CHAOS fest 2026, Punk Rock Xmas vol. 19 a Střepy a střípky; propojeny tři akce a související kapely/místa.
+- **Dokončená pracovní jednotka:** Staré pušky (skupina 00049) → Staré pušky festival 2026 a navazující koncertní vazba přes Dafy and the Rafters do 30. 10. 2026.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je ověřit Distrofest II (10. 10. 2026, Praha), úplný program a konkrétní místo. Stará Puška má zpracované tři doložené akce; otevřené zůstává další ověření sólových koncertů.
+- **Aktivní větev:** návrat k I.Z.S. → Distrofest II (10. 10. 2026, Praha); dohledat úplný program a konkrétní místo.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 111 | `00111` |
-| Místa | 32 | `00032` |
-| Akce 2026 | 32 | `00032` |
+| Kapely | 117 | `00117` |
+| Místa | 33 | `00033` |
+| Akce 2026 | 34 | `00034` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=111`, `venue=32`, `event=32`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=117`, `venue=33`, `event=34`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -338,3 +338,15 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Aktualizovány profily Stará Puška 00025, Staré pušky 00049 (pouze vztah přes Sydneyho, nikoli sloučení), Funkce šroubu 00086, PPB 00094, The Fialky 00002, Nežfaleš 00004 a Štamgasti 00030. Zdroje jsou centralizovány v `source_stara_puska_2026.json`.
 - Čítače a indexy po zápisu: **111 kapel, 32 míst, 32 akcí 2026, 2 turné**. Všechny eventové vazby na profily a místa byly ověřeny proti typovým indexům. Produkční import neproveden.
 - Další konkrétní krok: pokračovat podle hlavní fronty I.Z.S. → Distrofest II (10. 10. 2026, Praha); u Staré Pušky následně dohledat další sólové koncerty pouze s potvrzením, že jde o Sydneyho sólový projekt, nikoli o kapelu Staré pušky.
+
+
+## Staré pušky (skupina) → vlastní festival a navazující koncertní síť (2. 12. 2026)
+
+- Rozpracována výhradně skupina **Staré pušky 00049**; sólový projekt **Stará Puška 00025** zůstává samostatnou identitou. Oficiální profil skupiny potvrzuje, že jako celek vystoupila v roce 2026 pouze na vlastním festivalu v Hlučíně 10. 7.
+- Doloženy personální a historické vazby na **Degradaci**, **Proti směru** a **Naarden**: Sydney odešel z Degradace; Bart pochází z Proti směru; oficiální historie uvádí, že bubeníka Standu Sydney znal z dřívějšího hostování v Degradaci. Bandzone a Mighty Sounds uvádějí také Naarden jako součást hudebních kořenů.
+- Zapsán event **Staré pušky festival 2026 (vol. 3)**, 10.–11. 7. 2026, Hlučínská štěrkovna, event **00033**, venue **00033**. Line-up propojuje Staré pušky s The Fialky 00002, !V.V.Ú. 00014, Houbou 00019, Driákem 00020, Volantem 00058, Bratislavskými Dievčatami 00022, Švindlem 00034, Jednotou Kolín 00029 a sólovým projektem Stará Puška 00025; nové profily Springless 00112, Dafy and the Rafters 00113, Prinz von Sternberg 00114, Jiří Drtil 00115 a Jarek Murin 00116.
+- Programové zdroje se rozcházejí: předběžný Darkzin a městský přehled uvádějí Dafy and the Rafters a Jirku Drtila; následný archiv The Fialky uvádí varianty „The Rafters“, „Pavel Kejba Matěj“, „Hally Band“ a „Sirytil“. Tyto názvy nebyly bez důkazu sloučeny. The Fialky potvrzují set 11. 7. ve 22:20, Volant potvrzuje set 10. 7. ve 20:30.
+- Hloubka 3: **Staré pušky → Staré pušky festival 2026 → Dafy and the Rafters → Springless + Louty + Dafy and the Rafters**, 30. 10. 2026, Klub 007 Strahov. Založen event **00034**, využito existující venue **00026**; doplněny profily Springless 00112, Dafy and the Rafters 00113 a Louty 00117.
+- Nový source profil `source_stare_pusky_network_2026.json` obsahuje městské a festivalové zdroje, archiv The Fialky, koncertní archiv Volantu a detail navazujícího koncertu na 007.
+- Aktuální čítače po zápisu: **117 kapel, 33 míst, 34 akcí 2026, 2 turné**. Indexy a všechna použitá ID byla ověřena. Produkční import neproveden.
+- Další krok: návrat k hlavní frontě **I.Z.S. → Distrofest II (10. 10. 2026, Praha)**; u Starých pušek zůstávají otevřené další historické koncerty před rokem 2026 a ověření rozdílných festivalových line-upů.
