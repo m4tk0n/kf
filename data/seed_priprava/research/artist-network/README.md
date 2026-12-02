@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`), Prasofest vol. 11 (`00191`), Punkrock X-MAS! (`00192`) a Horkýže Slíže + Staré Pušky (`00193`). Maximální hloubka této větve je 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`), Prasofest vol. 11 (`00191`), Punkrock X-MAS! 2024 (`00192`), Horkýže Slíže + Staré Pušky (`00193`) a Punkrock X-MAS 2025 (`00194`). Maximální hloubka této větve je 3 hrany.
 >
- > **Navazující pořadí:** pokračovat dalšími samostatnými koncerty Starých pušek v roce 2024 mimo již zapsané akce; prověřit koncertní archivy kapely a pořadatelů, zejména období jaro–podzim 2024. Poté dohledat roky 2023–2024.
+ > **Navazující pořadí:** pokračovat koncertní historií Starých pušek v roce 2023: ověřit pět dohledaných festivalových vystoupení (Tři Sestry Open Air, Mighty Sounds, Punkrock Beach Party, Fest Pod Parou a Punkáči deťom), jejich místa a programy.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2090,3 +2090,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nová místa `00134` Storm Club Prague (uzavřen 2025) a `00135` Sál IPOS Jeseník.
 - Brněnecfest 22. 6. 2024 byl prověřen, ale Staré Pušky v dostupném programu nejsou; event nebyl vytvořen.
 - Další krok: další samostatné koncerty Starých pušek v roce 2024, poté 2023–2024.
+
+
+## Staré pušky – Punkrock X-MAS 2025 (2. 12. 2026)
+
+- `00194` Punkrock X-MAS 2025, 6. 12. 2025, Futurum Music Bar, Praha. Festivaly.eu uvádí The Fialky + Staré Pušky + další; archiv Nežfaleš potvrzuje uskutečnění a jejich vystoupení.
+- Staré Pušky zůstávají announced bez individuálního post-event potvrzení; line-up je neúplný.
+- Další krok: ověřit pět festivalových vystoupení Starých pušek v roce 2023.
