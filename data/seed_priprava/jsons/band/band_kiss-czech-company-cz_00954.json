@@ -1,0 +1,73 @@
+{
+  "type": "band",
+  "id": "00954",
+  "key": "band-kiss-czech-company-cz",
+  "identity_id": "00954",
+  "name": "KISS Czech Company",
+  "aliases": [],
+  "city": "Třebíč / Vysočina",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2000,
+  "genres": [
+    "hard rock",
+    "rock",
+    "tribute"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://kissczechcompany.cz/"
+    },
+    {
+      "type": "profile",
+      "url": "https://kissczechcompany.cz/kiss-revival-kapela/"
+    }
+  ],
+  "website_url": "https://kissczechcompany.cz/",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "bandzone_url": null,
+  "logo_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "city_id": null,
+  "genre_id": null,
+  "description": {
+    "period": "2000–současnost",
+    "text": "Česká KISS tribute kapela založená na Vysočině roku 2000. Od roku 2004 používá název KISS Czech Company; předcházelo mu několik přechodných názvů, například KISS Czech Diamond. Jejich vystoupení je koncipováno jako koncertní show s kostýmy, make-upem a repertoárem KISS."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://kissczechcompany.cz/",
+      "note": "Oficiální web uvádí vznik v roce 2000 na Vysočině, tribute zaměření a historii koncertní show.",
+      "role": "primary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "url": "https://kissczechcompany.cz/kiss-revival-kapela/",
+      "note": "Oficiální historie uvádí, že název KISS Czech Company se používá od roku 2004, po přechodných názvech včetně KISS Czech Diamond.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.96,
+  "verification_level": "official_band_profile_and_secondary_database",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
