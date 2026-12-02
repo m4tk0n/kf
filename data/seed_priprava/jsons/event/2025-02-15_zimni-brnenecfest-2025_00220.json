@@ -1,0 +1,132 @@
+{
+  "type": "event",
+  "id": "00220",
+  "key": "event-zimni-brnenecfest-2025-00220",
+  "name": "I. Zimní Brněnecfest 2025",
+  "event_type": "festival",
+  "date": "2025-02-15",
+  "date_from": "2025-02-15",
+  "date_to": "2025-02-16",
+  "city": "Svitavy",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00140",
+  "venue_key": "venue-tyjatr-klub-svitavy-cz",
+  "price": "390 Kč",
+  "time_start": "15:00",
+  "time_end": "01:00",
+  "bands": [
+    {
+      "id": "00765",
+      "band_key": "band-banda-sk-event-unknown-2025",
+      "role": "performer",
+      "order": 1,
+      "sort_order": null,
+      "day": "2025-02-15",
+      "time_start": "16:00",
+      "time_end": "17:30",
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00020",
+      "band_key": "band-driak-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": null,
+      "day": "2025-02-15",
+      "time_start": "17:30",
+      "time_end": "19:00",
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00004",
+      "band_key": "band-nezfales-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": null,
+      "day": "2025-02-15",
+      "time_start": "19:00",
+      "time_end": "20:30",
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": null,
+      "day": "2025-02-15",
+      "time_start": "20:30",
+      "time_end": "22:00",
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00011",
+      "band_key": "band-vision-days-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": null,
+      "day": "2025-02-15",
+      "time_start": "22:00",
+      "time_end": "23:30",
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00010",
+      "band_key": "band-upside-down-cz",
+      "role": "performer",
+      "order": 6,
+      "sort_order": null,
+      "day": "2025-02-15",
+      "time_start": "23:30",
+      "time_end": "01:00",
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2025-02-15/2025-02-16",
+    "text": "První zimní edice Brněnecfestu se konala 15. 2. 2025 v klubu Tyjátr ve Svitavách. Oficiální stránka klubu uvádí otevření v 15:00, první kapelu v 16:00, šest kapel a kompletní časy do 01:00."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://tyjatrklub.cz/akce/zimni-brnenecfest-1-rocnik/1500"
+    },
+    {
+      "type": "event_archive",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/zimni-brnenecfest-2025-vol-1-/"
+    },
+    {
+      "type": "event_archive",
+      "url": "https://festivaly.eu/zimni-brnenec-fest-2025"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://tyjatrklub.cz/akce/zimni-brnenecfest-1-rocnik/1500",
+      "note": "Hlavní programový zdroj pro zimní edici Brněnecfestu."
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/zimni-brnenecfest-2025-vol-1-/",
+      "note": "Doplňkový zdroj potvrzující program, datum a místo."
+    },
+    {
+      "url": "https://festivaly.eu/zimni-brnenec-fest-2025",
+      "note": "Doplňkový zdroj potvrzující program, datum a místo."
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_venue_or_ticket_source_and_lineup",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Zimní edice jsou evidovány jako samostatné eventy, nikoli jako číslované letní ročníky Brněnecfestu."
+  ]
+}
