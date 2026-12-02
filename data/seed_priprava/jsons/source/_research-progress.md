@@ -2265,3 +2265,19 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Všech pět účastí zůstává announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://luka22.cz/akce.php?akid=327; https://www.darkzin.cz/mista-cesko/areal-za-zdravotnim-strediskem/; https://www.darkzin.cz/festivaly-cesko/festival-malych-pivovaru-jihlavska/.
 - Čítače: band 901, venue 184, event 281, tour 5. Produkční import neproveden.
 - Další krok: audit dalších archivních koncertů XIII. století v druhé polovině 2024.
+
+
+## Oprava identity Projekt XIII (2. 12. 2026)
+
+- Profil `00897` byl původně vytvořen jako event-only položka „Projekt XIII (videomapping)“. Ověření oficiálním DKO, Bandzone a rozhovorem s frontmanem Matějem Lipským potvrdilo, že **Projekt XIII je samostatná gothic-rocková kapela** a videomapping je součástí její koncertní show.
+- Profil `00897` byl rozšířen na skutečnou kapelu; ID a key byly zachovány. V eventu `00279` Tloskov Fest 2024 byla role změněna z visual_show na performer. Není totožná s XIII. století (`00810`).
+- Zdroje: https://www.dko.cz/program/31-gothic-iglau-2024-xiii-stoleti-jerusalem-projekt-xiii; https://bandzone.cz/problemxpil; https://www.rockpalace.cz/rozhovory/projekt-xiii-predstavi-dark-energy-v-jeskyni; https://www.fobiazine.net/article/13523/projekt-xiii-dark-energy.
+
+## XIII. století – GOTHIC IGLAU 2024 (19. 10. 2024)
+
+- Založen event `00282`: **GOTHIC IGLAU 2024**, DKO Jihlava (venue `00170`), 19. 10. 2024 od 20:00. Program uvádí XIII. století, Jerusalem a Projekt XIII; vstupné 590 Kč předprodej / 690 Kč na místě.
+- Následný report Chaoticon potvrzuje proběhnutí festivalu a fotogalerie obsahuje fotografie XIII. století na GOTHIC IGLAU 2. Účast XIII. století je confirmed_performed; Jerusalem a Projekt XIII zůstávají announced bez individuálního post-event důkazu.
+- Založen event-only profil Jerusalem `00902`; Projekt XIII používá opravený existující profil `00897`.
+- Filmová premiéra Světec z pekla II v 17:00 je zaznamenána jako předprogram, nikoli jako kapela/event v tomto line-upu.
+- Zdroje: https://www.dko.cz/program/31-gothic-iglau-2024-xiii-stoleti-jerusalem-projekt-xiii; https://chaoticon.cz/2025/05/14/premiera-svetce-z-pekla-2-plny-sal-slzy-smich-a-standing-ovation/; https://chaoticon.cz/uvod/galerie/.
+- Čítače: band 902, venue 184, event 282, tour 5. Produkční import neproveden.
