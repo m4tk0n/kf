@@ -1704,3 +1704,8 @@ P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Drtimosaz `00427` → Festiv
 ### P.V.A. – koncertní archiv 2025
 
 Doplněno sedm koncertů z archivu Plzeňské hudby (eventy `00090`–`00096`) s doloženými line-upy a začátky; založeno 12 profilů účinkujících `00438`–`00449` a 7 míst `00064`–`00070`. Další krok: detailní programy festivalů Raven Fest 2025, Měcholupské dunění 2025 a Setkání pod rokycanskou věží 2025.
+
+
+### P.V.A. – koncerty a festivaly 2025
+
+Z archivu Plzeňské hudby bylo doplněno sedm koncertů `00090`–`00096` a tři festivaly `00097`–`00099`: Raven Fest 2025 (P.V.A. 26. 7. v 15:30), Měcholupské dunění (16. 8.) a Setkání pod rokycanskou věží (P.V.A. 20. 9. v 19:10). Doplněno 22 profilů účinkujících `00438`–`00471` a místa `00064`–`00073`. Další krok: starší koncerty P.V.A. 2010–2024.
