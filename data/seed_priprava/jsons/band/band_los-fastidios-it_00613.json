@@ -14,7 +14,7 @@
   "logo_url": null,
   "description": {
     "period": null,
-    "text": "Název Los Fastidios je uveden mezi účinkujícími festivalu Punkáči deťom 2023 v Opatovcích. Samostatné profilové údaje, žánr a původ nebyly v této pracovní jednotce dále ověřovány."
+    "text": "Název Los Fastidios je uveden mezi účinkujícími festivalu Punkáči deťom 2023 v Opatovcích. Samostatné profilové údaje, žánr a původ nebyly v této pracovní jednotce dále ověřovány. Post-event zdroj potvrzuje skutečné vystoupení na Festu Pod Parou 2022 v Trutnově: Video „Los Fastidios - Fest Pod Parou 2022“, zveřejněné 21. 8. 2022 kanálem HavranNB, zachycuje živé vystoupení kapely a je výslovně označeno názvem festivalu. Slot 29. 7. 2022 v 18:40 na Stage A podle oficiálního plakátu."
   },
   "first_concert": null,
   "discography": [],
@@ -38,13 +38,18 @@
     {
       "url": "https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png",
       "note": "Oficiální finální harmonogram pořadatele uvádí plánovaný set Los Fastidios na Festu Pod Parou 2022 v Trutnově; zdroj dokládá den, čas a pódium, nikoli sám o sobě odehrání."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Km1b2t25mUA",
+      "note": "Video „Los Fastidios - Fest Pod Parou 2022“, zveřejněné 21. 8. 2022 kanálem HavranNB, zachycuje živé vystoupení kapely a je výslovně označeno názvem festivalu. Slot 29. 7. 2022 v 18:40 na Stage A podle oficiálního plakátu."
     }
   ],
   "status": "pending",
-  "confidence": 0.72,
-  "verification_level": "event_listing_only",
+  "confidence": 0.9,
+  "verification_level": "post_event_evidence",
   "checked_at": "2026-12-02",
   "notes": [
-    "Založen minimální profil pouze kvůli doložené vazbě na program festivalu; žánr, město, vznik a diskografie zůstávají neověřené."
+    "Založen minimální profil pouze kvůli doložené vazbě na program festivalu; žánr, město, vznik a diskografie zůstávají neověřené.",
+    "Účast na Festu Pod Parou 2022 je potvrzena post-event zdrojem; přesný slot vychází z oficiálního finálního plakátu."
   ]
 }
