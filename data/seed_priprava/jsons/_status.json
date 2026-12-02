@@ -2,20 +2,20 @@
   "schema_version": 1,
   "updated_at": "2026-12-02",
   "active_branch": {
-    "root_entity_type": "event",
-    "root_entity_id": "00200",
-    "root_entity_key": "event-brnenecfest-2024-xxiii-brnenec-2024-06-22",
-    "root_entity_name": "Brněnecfest 2024–2026",
+    "root_entity_type": "year",
+    "root_entity_id": "2022",
+    "root_entity_key": "research-year-2022",
+    "root_entity_name": "Ročníkový průchod 2022 – dokončení před rokem 2021",
     "max_depth": 3,
-    "last_completed": "Založen event Brněnecfest XXIII 2024 (00200), doplněny existující ročníky XXIV 2025 (00189) a XXV 2026 (00001), opraveny chybné band ID vazby v 2026 a doplněn profil Jaksi Taksi (00739). Areál propojen přes existující venue 00001. Produkční import neproveden. Doplněn také event-only profil neidentifikované Banda 00740, oddělený od jmenovce z Chrudimi."
+    "last_completed": "Zahájen ročníkový průchod 2022. Nově zapsány eventy 00216, 00217, 00218, 00219, 00220 a 00222; nová místa 00142 a 00143; nová kapela BOX 00767. Rok 2022 zůstává otevřený a rok 2021 se nesmí začít."
   },
   "counts": {
-    "bands": 734,
-    "last_band_id": "00740",
-    "venues": 139,
-    "last_venue_id": "00139",
-    "events": 200,
-    "last_event_id": "00200",
+    "bands": 761,
+    "last_band_id": "00767",
+    "venues": 143,
+    "last_venue_id": "00143",
+    "events": 229,
+    "last_event_id": "00222",
     "tours": 3,
     "last_tour_id": "00003"
   },
@@ -64,7 +64,11 @@
     "Brněnecfest 2025: alternativní archivní program uvádí Muerti místo VHS; není doloženo, zda šlo o změnu, náhradu nebo chybu v jedné verzi. Obě položky zůstávají announced.",
     "Brněnecfest 2026: finální tisková zpráva z 16. 6. 2026 uvádí Inseminační stanici na 08:55, VHS na 12:40 a Volant v 15:45; archivní verze a archiv The Fialky uvádějí VHS na začátku a Houba v 15:45 bez Volantu. Programový rozpor zůstává otevřen.",
     "Brněnecfest 2024–2026: individuálně potvrzeno odehrání jen u kapel s konkrétním post-event archivem; ostatní účasti zůstávají announced, i když je festival jako celek potvrzen jako proběhlý.",
-    "Brněnecfest 2024: účinkující Banda je pouze jméno z programu; profil 00740 zůstává event-only a nesmí se sloučit s profilem Banda z Chrudimi 00098 bez důkazu identity."
+    "Brněnecfest 2024: účinkující Banda je pouze jméno z programu; profil 00740 zůstává event-only a nesmí se sloučit s profilem Banda z Chrudimi 00098 bez důkazu identity.",
+    "Ročník 2022 není kompletní: `_index_event_2022.json` obsahuje 10 eventů, ale oficiální archivy prioritních kapel odhalují další dosud nezpracované koncerty a festivaly. Rok 2021 se nesmí začít, dokud nebude rok 2022 uzavřen.",
+    "Punk Floid 2022: zpracovat Fesťák pro Ukrajinu 22. 3., Lucky Pery 2. 4., Punkovej večírek 15. 10. a Melodka 27. 10.; porovnat úplné line-upy a místa s dalšími kapelními archivy.",
+    "Rok 2022: projít a deduplikovat oficiální archivy E!E, Vision Days, Driák, P.U.M., The Fialky, Volant, Houba, SPS, Totální nasazení, Nežfaleš, !V.V.Ú. a dalších prioritních CZ/SK kapel; doplnit všechny relevantní eventy a celé programy.",
+    "Fest Pod Parou 2022 a Brněnecfest XXI: ověřit úplnost finálních line-upů, individuální odehrání prioritních kapel a všechny fyzické vazby; existující eventy neslučovat ani neduplikovat."
   ],
-  "next_step": "Dokončit individuální post-event ověření prioritních CZ kapel z Brněnecfestu 2024–2026 a jejich další koncertní vazby do hloubky nejvýše 3 hran; přednostně Jaksi Taksi (nový profil 00739), SPS, Nežfaleš, Vision Days, Driák, Inseminační stanice a E!E."
+  "next_step": "Dokončit ročník 2022: projít oficiální koncertní archivy všech prioritních CZ/SK kapel, porovnat kandidáty s event indexem, doplnit úplné programy, místa, účasti a post-event potvrzení do hloubky nejvýše 3 hran. Teprve po uzavření roku 2022 pokračovat rokem 2021; stejný postup opakovat pro všechny starší ročníky."
 }
