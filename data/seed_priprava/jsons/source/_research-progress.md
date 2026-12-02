@@ -5,9 +5,11 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky `00049` → Fest Pod Parou 2022 (`00198`), Bojiště Trutnov `00138`; finální harmonogram propojuje 52 setů na dvou pódiích. Všechna vystoupení jsou zatím announced, individuální odehrání se bude ověřovat.
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → Mighty Sounds 2023 (`00199`), Letiště Čápův dvůr `00139`; kompletní archivní lineup 66 kapel propojen, plus Polemic podle finálního programu (67 vazeb). 28 vystoupení potvrzeno post-event reporty iREPORT.
+
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Staré pušky `00049` → Fest Pod Parou 2022 (`00198`), maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
+- **Aktivní větev:** Staré pušky `00049` → Mighty Sounds 2023 (`00199`), maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
+
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +18,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 680 | `00686` |
+| Kapely | 732 | `00738` |
 | Místa | 138 | `00138` |
 | Akce | 198 | `00198` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=686`, `venue=138`, `event=198`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=738`, `venue=139`, `event=199`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1418,3 +1420,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Poznámka k dataci: oficiální roční zpráva uvádí provozní období do 26. 6. a warm-up 22. 6.; hlavní koncertní program a post-event reporty pokrývají 23.–25. 6. 2023. Warm-up není sloučen do hlavního festivalového eventu.
 - Produkční import neproveden.
 - Další krok: dokončit deduplikaci všech 66 kapel z oficiálního archivu, doplnit plné profily a propojení; poté Punkrock Beach Party 15. 7. 2023 a další koncertní síť Starých pušek do hloubky 3 hran.
+
+
+## Dokončená jednotka – Staré pušky → Mighty Sounds 2023 (2. 12. 2026)
+
+- Event `00199`, venue `00139` – Letiště Čápův dvůr, Tábor.
+- Oficiální archiv ročníku má 66 kapel na třech stránkách. Všechny profily jsou deduplikovány a propojeny s eventem; finální programový PDF navíc uvádí Polemic, proto event obsahuje 67 doložených kapelních vazeb (66 archivních + Polemic z finálního programu).
+- Program a časy jsou převzaty z oficiálního finálního PDF a zkontrolovány proti roční zprávě pořadatele. Festivalový provoz: 23.–26. 6. 2023; hlavní hudební program: 23.–25. 6.; warm-up 22. 6. je oddělený.
+- Nové profily `00687`–`00738`: 52 kapel, každá má samostatný profil, zemi původu z plakátu, důkazní zdroje a unclassified/event-only klasifikaci bez domýšlené biografie.
+- 28 kapel má individuální post-event potvrzení ve třech reportech iREPORT z 23., 24. a 25. 6. 2023. Ostatní vazby zůstávají announced.
+- Opravené rozpory: V3SKA je v archivním katalogu, ale bez setového času v dostupném finálním programu; Polemic je ve finálním programu, ale chybí v katalogu 66; Houba má rozdílně uvedený čas konce v plakátu a roční zprávě.
+- Čítač kapel `738`, typový index obsahuje `732` profilů (šest starších ID je v indexu vynecháno; žádné z nich nebylo znovu použito). Produkční import neproveden.
+- Další krok: navázat koncertní historií prioritních CZ/SK kapel z line-upu do hloubky 3 hran; nejprve prověřit profily Catastrofy, Vision Days, SPS, Nežfaleš, Fast Food Orchestra, Hentai Corporation, Cheers!, V3SKA, Staré pušky a dalších CZ/SK účinkujících.
