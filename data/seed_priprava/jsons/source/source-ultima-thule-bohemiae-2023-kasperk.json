@@ -1,0 +1,49 @@
+{
+  "type": "source",
+  "key": "source-ultima-thule-bohemiae-2023-kasperk",
+  "url": "https://www.kasperk.cz/files/e82bxa2c-hrad-kasperk-vyrocni-zprava-2023-final-compressed.pdf",
+  "domain": "kasperk.cz",
+  "title": "Výroční zpráva hradu Kašperk 2023 – Ultima Thule Bohemiae",
+  "source_type": "official_annual_report",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-ultima-thule-bohemiae-kasperk-2023-05-27",
+      "entity_type": "event",
+      "field_name": "date;venue;bands;event_status",
+      "evidence": "Výroční zpráva uvádí koncert 27. května na hradě Kašperk, čtyři účinkující, návštěvnost 300 osob a vyprodání."
+    },
+    {
+      "entity_key": "band-xiii-stoleti-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "XIII. století je uvedeno mezi účinkujícími koncertu 27. 5. 2023."
+    },
+    {
+      "entity_key": "band-panychida-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Panychida (v textu výroční zprávy s variantou Panichyda) je uvedena jako vystupující a pořadatelská kapela."
+    },
+    {
+      "entity_key": "band-atlantean-kodex-de",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Atlantean Kodex je uveden mezi účinkujícími koncertu."
+    },
+    {
+      "entity_key": "band-bohemyst-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Bohemyst je uveden mezi účinkujícími koncertu."
+    },
+    {
+      "entity_key": "venue-hrad-kasperk-cz",
+      "entity_type": "venue",
+      "field_name": "name;city;venue_type",
+      "evidence": "Zpráva lokalizuje koncert na hrad Kašperk u Kašperských Hor."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Primární post-event zdroj; podporuje uskutečnění akce a účast kapel."
+}
