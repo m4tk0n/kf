@@ -2720,3 +2720,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00286`: Winter Solstice Eve 2024, Bratislava, Majestic Music Club. Program: Talebringer 18:30–18:55, Galadriel 19:20–20:00, Orkrist 20:25–21:20, XIII. století 21:40–23:10. Oficiální klub uvádí začátek 19:00; harmonogram uvádí první set 18:30.
 - Založeny profily Orkrist `00903` a Talebringer `00904`; Galadriel `00258` a XIII. století `00810` znovu použity. Individuální odehrání účastí v Bratislavě zatím nepotvrzeno.
 - Čítače: band 904, venue 184, event 286, tour 5. Produkční import neproveden.
+
+
+## XIII. století – Gregory Fest 2024, Brno-Řečkovice (14. 6. 2024)
+
+- Doplněn chybějící event `00287`: **Gregory Fest 2024**, 14. 6. 2024, Amfiteátr Starý pivovar Řečkovice; nové venue `00185` (Palackého náměstí 2050/9a, GPS 49.2518004, 16.5810805).
+- Oficiální pořadatel zveřejnil kompletní šestipoložkový program: Mutanti hledaj východisko 18:00, Mucha 19:00, Gaia Mesiah 20:10, Waltari 21:30, XIII. století 22:50, Redzed 24:00. Areál se otevíral v 17:00. Redzedův čas 24:00 je veden jako 15. 6. 00:00.
+- Založeny profily `00905` Waltari (FI), `00906` Redzed (CZ), `00907` Mucha (CZ) a `00908` Mutanti hledaj východisko (CZ). Existující Gaia Mesiah `00788` a XIII. století `00810` znovu použity a doplněny o zdroj.
+- Všech šest účastí zůstává announced; individuální post-event potvrzení nebylo nalezeno. Zdroje: https://gregorymanagement.cz/project/gregoryfest-2024/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/gregory-fest-2024/; https://www.mestohudby.cz/zpravodajstvi/gregoryfest-2024-monkey-business-j-a-r-a-dalsi.
+- Čítače: band 908, venue 185, event 287, tour 5. Produkční import neproveden.
