@@ -280,3 +280,12 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Urban Robot je identifikován jako reggae/hip-hopové duo Mic-key Dreadalist + Raazyph, Bad Boyz jako opavská reggae/hip-hop crew; nejde o punkové kapely. Špek Band je v opavských zdrojích doložen již dříve, ale bez dostatečného rozlišení konkrétní sestavy. Proto nebyly zakládány nové profily mimo rozsah ani neověřené identity. Všechna jména zůstávají v popisu eventu.
 - Výrok Barta o významném koncertu s The Adicts odpovídá již existujícímu eventu `00312` z 11. 4. 2014 v Barráku; nový event nebyl duplicitně vytvořen.
 - Aktualizovány event `00315`, profil Baby Secondhand, `_status.json` a tento výzkumný deník. Počet entit se nemění: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
+
+
+## 2. 12. 2026 – Baby Secondhand – ověření počátků kapely 2012–2014
+
+- Znovu prověřeny webové archivy pro roky 2012 a 2013; nebyl nalezen konkrétní veřejný koncert Baby Secondhand z těchto let.
+- Bandzone a rozhovor Fakker potvrzují vznik/rozjezd v roce 2012, nejprve duo Bart + Béďa, následné rozšíření sestavy. Nejde ale o doklad konkrétního koncertu.
+- První konkrétní veřejné vystoupení v dosud nalezených pramenech zůstává 14. 2. 2014 v Barrák Music Clubu, pořadatelem označené jako ostravská premiéra Baby Secondhand. Formulace „ostravská premiéra“ neprokazuje, že kapela předtím nikde nehrála.
+- Rozhovor Fakker z 25. 7. 2017 potvrzuje, že Bart označil vystoupení s The Adicts za jeden z významných úspěchů; vazba je pokryta existujícím eventem `00312` z 11. 4. 2014.
+- Aktualizovány profil Baby Secondhand, `_status.json` a tento výzkumný deník. Počet entit se nemění: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
