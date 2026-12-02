@@ -305,3 +305,14 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nové profily KAKKTUS (00088, Šternberk, punk-rock'n'roll) a Commodore 64 (00089, Strakonice, hardcore punk, vznik 2013); nové místo Hospoda U Datla (00027); event 00027.
 - Typové indexy a čítače aktualizovány: 89 kapel, 27 míst, 27 akcí 2026, 2 turné. Žádný produkční import.
 - Další krok: Eger Fest 16. 5. 2026 v Bohušovicích nad Ohří, potom God Save the Chaos 13. 6. 2026 ve Střelských Hošticích.
+
+
+## I.Z.S. → Lesní Punk 2026 (2. 12. 2026; oprava ID)
+
+- Ověřen event **Lesní Punk 2026**, 22.–23. 8. 2026, Pecova usedlost, Vrbětice 17; vstupné 350 Kč. Bandzone uvádí kompletní devítičlenný line-up: The Rawers Garage Raw, Barkas, I.Z.S., Nechápadla, Vigor, PPB – Prášek proti Blbosti, P.L.H., Sicherhatesystem a Cyrax (IT). Časy setů nejsou zveřejněny.
+- Oficiální archiv pořadatele potvrzuje DIY charakter, tradici od roku 2007, místo na Pecově usedlosti u Dřeveše a adresu Vrbětice 17 včetně GPS. GPS je vedena jako poloha areálu, nikoli přesné zaměření pódia.
+- Založeno osm nových profilů: The Rawers (00090), Barkas (00091), Nechápadla (00092), Vigor (00093), PPB – Prášek proti Blbosti (00094), P.L.H. (00095), Sicherhatesystem (00096) a Cyrax (00097). I.Z.S. zůstává 00017. Vigor je unclassified a identita s historickou skupinou Aleše Bajgera není potvrzena; Cyrax je italský progresivní metal a je veden pouze jako zahraniční účinkující.
+- Při kontrole byla nalezena kolize: první zápis použil ID 00086–00093, která byla částečně obsazena Funkcí šroubu, Galanti, KAKKTUS a Commodore 64. Kolize byla opravena: osm profilů Lesního Punku má nyní ID 00090–00097; původní duplicitní soubory byly odstraněny. Event byl přečíslován na 00028 a venue Pecova usedlost na 00028; event nyní odkazuje na správné profily kapel i správné místo. Typové indexy a čítače jsou synchronizovány.
+- Aktuální čítače: 97 kapel, 28 míst, 28 akcí 2026, 2 turné. Zdrojový profil `source_izs_lesni_punk_2026.json` obsahuje event, místo, historii festivalu a identifikační důkazy. Produkční import neproveden.
+- Hloubka větve I.Z.S. → Lesní Punk → jednotlivé účinkující = 2 hrany; další rozvoj se vede přes samostatné prioritní kapely, bez automatického přidávání dalších koncertů zahraničního Cyrax.
+- Další konkrétní krok: ověřit I.Z.S. → Distrofest II. (10. 10. 2026, Praha) a úplný program i přesné místo; před zápisem prověřit, zda existuje event pod jiným názvem.
