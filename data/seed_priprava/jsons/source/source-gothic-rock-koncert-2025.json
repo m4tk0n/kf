@@ -1,0 +1,37 @@
+{
+  "type": "source",
+  "key": "source-gothic-rock-koncert-2025",
+  "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/gothic-rock-koncert-2025/",
+  "domain": "darkzin.cz",
+  "title": "Gothic rock koncert 2025 – archiv a program",
+  "source_type": "event_archive_and_program",
+  "reliability": "secondary",
+  "links": [
+    {
+      "entity_key": "event-gothic-rock-koncert-2025-havlickuv-brod",
+      "entity_type": "event",
+      "field_name": "bands",
+      "evidence": "Archiv a pořadatelský článek uvádějí XIII. století, Výsměch? a Stoker; článek uvádí začátky setů."
+    },
+    {
+      "entity_key": "band-xiii-stoleti-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Pořadatelský článek uvádí set XIII. století 21:00–22:30."
+    },
+    {
+      "entity_key": "band-vy-smech-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Pořadatelský článek uvádí set Výsměch? 20:00–20:40."
+    },
+    {
+      "entity_key": "band-stoker-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Pořadatelský článek uvádí set Stoker 23:00–23:40."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Rozpor začátku večera 19:00 a archivního údaje 20:00 je zachován jako rozdíl mezi otevřením večera a prvním setem."
+}
