@@ -319,3 +319,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - `00325` – 4. 3. 2017, Klub Art Opava: oficiální městský časopis Hláska 03/2017 uvádí ve 20:00 „BABY SECONDHAND + SVZ + LDGC“. Nový event je založen jako `announced`; městský program sám nepotvrzuje odehrání. Zkratka LDGC je ponechána přesně podle zdroje, bez samostatného profilu, protože identita není bezpečně ověřena.
 - Archiv Plzeňské hudby, profil Baby Secondhand v sekci „Odehrané koncerty“, potvrzuje 16. 4. 2016 (Baby Secondhand, S.V.Z., The Jokers), 22. 4. 2017 (Baby Secondhand, Nežfaleš, The Jokers) a 28. 10. 2017 (Baby Secondhand, Cheers!, Tragedis). Tyto tři eventy již v seed datech existují jako `occurred`; nové zdroje podporují jejich stav.
 - Aktualizován profil Baby Secondhand, index 2017, čítač, `_status.json` a výzkumný deník. Počet akcí v indexech nyní 325; kapely a místa beze změny. Produkční import neproveden.
+
+
+### 2. 12. 2026 – Baby Secondhand – koncert 20. 10. 2016 v Barráku
+
+- Nově ověřen koncert 20. 10. 2016 ve 20:00 v Barrák Music Clubu, Ostrava: Honest John Plain & The Greenowski’s (UK) + Baby Secondhand.
+- Primární zdroj: oficiální historický archiv Barráku (https://www.barrak-club.cz/en/history/2016), který uvádí tento line-up a čas.
+- Založen event `00326` se stavem `occurred`; zahraniční účinkující je uveden v popisu akce, bez samostatného profilu. Baby Secondhand je propojena existujícím profilem `00606`, venue Barrák existujícím místem `00098`.
+- Aktualizován index eventů 2016, čítač a stav výzkumu. Celkový čítač akcí je nyní 326; produkční import neproveden.
+- Další krok: pokračovat ověřováním dalších koncertů 2015–2018 a zpětných potvrzení již oznámených termínů. Roky 2019–2022 vynechat dle covidového pokynu.
