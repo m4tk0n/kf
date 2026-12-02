@@ -2624,3 +2624,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Morava `00851`: ověřena identita rockové skupiny založené 1987; doplněna historie, diskografie a koncertní archiv. Původní ID/key zachovány.
 - Event `00269` Festival malých pivovarů Jihlavska a jeho pět vazeb zůstávají beze změny; profily Vigo a Morava byly pouze rozšířeny, nic nebylo smazáno.
 - Aktuální čítače: band 865, venue 177, event 270, tour 5. Produkční import neproveden.
+
+
+## XIII. století – Ostrava v plamenech 2023 (2. 12. 2026)
+
+- Event `00271`: **Ostrava v plamenech 2023**, 29. 7. 2023, Dolní oblast Vítkovice, Ostrava. Oficiální pořadatel potvrzuje termín, místo a proběhnutí akce; GoOut uvádí 12 kapel a kompletní časy. XIII. století: 18:10. Sety po půlnoci (Godiva a Hot Sunday Blood) jsou datovány 30. 7.
+- Venue `00178`: Dolní oblast Vítkovice, Ruská 2993, Ostrava; GoOut používá upřesnění Důl Hlubina – Dolní oblast Vítkovice.
+- Založeno 10 event-only profilů `00866`–`00875`; existující XIII. století `00810` a Lautr `00817` zůstávají beze změny. Všech 12 účastí je announced; setlist.fm zachycuje jen část účinkujících a není důkazem odehrání všech setů.
+- Dny Ježka 2023 (`00270`) a Festival malých pivovarů Jihlavska (`00269`) jsou již v indexech. Profily Vigo `00850` a Morava `00851` byly ověřeny a rozšířeny bez změny ID/key.
+- Aktuální čítače: band 875, venue 178, event 271, tour 5. Produkční import neproveden.
