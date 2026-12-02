@@ -739,6 +739,18 @@
         "entity_type": "band",
         "field_name": "concert_history",
         "evidence": "Oficiální archiv Pohody 2002 uvádí Polemic v programu Main stage."
+      },
+      {
+        "entity_key": "event-bazant-pohoda-2002-trencin",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;description",
+        "evidence": "Oficiální archiv uvádí termín 19.–20. 7. 2002, lokalitu Pod Sokolicami + Výstavisko TMM a kompletní program šesti scén."
+      },
+      {
+        "entity_key": "venue-areal-pod-sokolicami-vystavisko-tmm-trencin",
+        "entity_type": "venue",
+        "field_name": "name;city;description",
+        "evidence": "Oficiální archiv uvádí kombinovaný festivalový areál Areál Pod Sokolicami + Výstavisko TMM v Trenčíně."
       }
     ],
     "url_hash": null,
@@ -762,6 +774,12 @@
         "entity_type": "band",
         "field_name": "concert_history",
         "evidence": "Oficiální koncertní archiv Zóny A uvádí 20. 7. 2002, Trenčín, festival Pohoda."
+      },
+      {
+        "entity_key": "event-bazant-pohoda-2002-trencin",
+        "entity_type": "event",
+        "field_name": "date;bands",
+        "evidence": "Archiv Zóny A potvrzuje Pohodu v Trenčíně dne 20. 7. 2002."
       }
     ],
     "url_hash": null,
@@ -791,6 +809,12 @@
         "entity_type": "band",
         "field_name": "concert_history",
         "evidence": "Dobový report uvádí, že po Slobodné Európě na pódiu vystoupila Zóna A; text popisuje druhý festivalový den."
+      },
+      {
+        "entity_key": "event-bazant-pohoda-2002-trencin",
+        "entity_type": "event",
+        "field_name": "date;bands",
+        "evidence": "Dobový report popisuje program druhého festivalového dne a pořadí vystoupení Slobodné Európy a Zóny A."
       }
     ],
     "url_hash": null,
@@ -1282,5 +1306,34 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Použito pro doplnění profilu účinkujícího festivalu Pohoda 2002."
+  },
+  {
+    "type": "source",
+    "key": "source-pohoda-history-sites",
+    "url": "https://www.pohodafestival.sk/sk/fotopohoda",
+    "domain": "pohodafestival.sk",
+    "title": "Pohoda – oficiální historie festivalových areálů",
+    "source_type": "official_festival_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-bazant-pohoda-2002-trencin",
+        "entity_type": "event",
+        "field_name": "venue;description",
+        "evidence": "Historie uvádí využívání areálu Pod Sokolicami do roku 2003 a rozšíření scén do prostor trenčianského výstaviska."
+      },
+      {
+        "entity_key": "venue-areal-pod-sokolicami-vystavisko-tmm-trencin",
+        "entity_type": "venue",
+        "field_name": "period;description",
+        "evidence": "Oficiální historie vymezuje Pod Sokolicami do roku 2003 a přesun festivalu na letiště v roce 2004."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Použito pro oddělení historického areálu Pohody od pozdějšího letištního areálu."
   }
 ]
