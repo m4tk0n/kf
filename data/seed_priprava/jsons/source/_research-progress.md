@@ -1736,3 +1736,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Detail Bandzone potvrzuje E!E, datum, místo, adresu Rvačov 136 a časy; E!E je confirmed_performed.
 - Nové venue `00167`: Club Renda, Rvačov 136, 413 01 Roudnice nad Labem, GPS 50.423559, 14.257469.
 - Source profil: `source_punk_party_v_rende_2022.json`. Produkční import neproveden.
+
+
+## Brněnecfest XXI 2022 – post-event ověření (2. 12. 2026)
+
+- Existující event `00202` zůstává jediným záznamem Brněnecfestu XXI; žádná duplicita nevznikla. Datum 25.–26. 6. 2022, areál hasičského hřiště za teplárnou / hasičské hřiště Vitka, Brněnec (`venue 00001`).
+- Archiv Darkzin uchovává 19 setů od 09:20 do 04:00. Festivaly.eu uvádí 18 kapel; Bandzone profily Vision Days, Zputnik, Totální nasazení a Malomocnost Prázdnoty potvrzují festivalový záznam, ale v agregovaném programu uvádějí jen část kapel. Rozpor 18 vs. 19, zejména P.U.M., zůstává otevřen.
+- Oficiální dokument Vision Days zveřejněný 28. 12. 2024 výslovně označuje záběry jako dokument Brněnecfest 2022 a uvádí po jedné písni od The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty a Muerti. U těchto pěti účastí změněn stav na `confirmed_performed`; dalších 14 zůstává `announced`.
+- Identita Průser v eventu (`00759`, `band-pruser-event-unknown`) zůstává neověřená; neslučovat s jinými kapelami stejného jména bez důkazu.
+- Zdroje: Darkzin (archivní program a časy), Festivaly.eu (datum a lineup 18), Bandzone (koncertní archiv účinkujících), oficiální Vision Days YouTube (post-event důkaz pěti setů), oficiální historie Vision Days (kapela uvádí, že 25. 6. pořádala Brněnecfest).
+- Další krok: dokončit individuální potvrzení zbývajících 14 účastí a identitu Průser; prověřit koncertní síť prioritních účinkujících v roce 2022 do hloubky nejvýše 3 hran. Ročník 2022 není uzavřen a rok 2021 se nesmí začít.
+- Produkční import neproveden.
