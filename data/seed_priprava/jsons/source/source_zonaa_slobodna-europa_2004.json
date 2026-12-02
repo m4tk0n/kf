@@ -1,0 +1,95 @@
+[
+  {
+    "type": "source",
+    "key": "source-zonaa-slobodna-europa-bradavice-2004",
+    "url": "https://www.zonaa.sk/koncerty.html",
+    "domain": "zonaa.sk",
+    "title": "Zóna A – koncertní archiv, 26. 11. 2004 Plzeň",
+    "source_type": "official_band_concert_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-zona-a-slobodna-europa-bradavice-plzen-2004",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Archiv uvádí koncert 26. 11. 2004 v Plzni, Divadlo Pod lampou, se Zónou A, Slobodnou Európou a Bradavicemi."
+      },
+      {
+        "entity_key": "venue-divadlo-pod-lampou",
+        "entity_type": "venue",
+        "field_name": "name;city",
+        "evidence": "Archiv umisťuje koncert do Divadla Pod lampou v Plzni."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Zóna A je uvedena jako hlavní účinkující."
+      },
+      {
+        "entity_key": "band-slobodna-europa-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Slobodná Európa je uvedena jako spoluúčinkující."
+      },
+      {
+        "entity_key": "band-bradavice-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Bradavice jsou uvedeny jako spoluúčinkující."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Jeden z deseti společných koncertů Zóny A a Slobodné Európy v říjnu–listopadu 2004; samostatný název turné není doložen."
+  },
+  {
+    "type": "source",
+    "key": "source-bradavice-plzen-profile",
+    "url": "https://bandzone.cz/bradavice?at=info",
+    "domain": "bandzone.cz",
+    "title": "Bradavice – profil Bandzone",
+    "source_type": "artist_profile",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-bradavice-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Profil uvádí punkovou skupinu z Plzně a historické údaje o vzniku a koncertní činnosti."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Doplňující biografický zdroj pro nově nalezeného účinkujícího."
+  },
+  {
+    "type": "source",
+    "key": "source-bradavice-plzen-music-catalogue",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=199",
+    "domain": "plzenskahudba.cz",
+    "title": "Bradavice – Plzeňská hudba",
+    "source_type": "regional_music_catalogue",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-bradavice-cz",
+        "entity_type": "band",
+        "field_name": "city;genres",
+        "evidence": "Regionální katalog řadí Bradavice mezi plzeňské punkové kapely."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Druhý profilový zdroj pro identitu a žánrové zařazení kapely."
+  }
+]
