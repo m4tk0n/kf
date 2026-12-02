@@ -46,7 +46,7 @@
     {
       "id": "00798",
       "band_key": "band-pruser-kutna-hora-2022-unknown",
-      "name": "Průser",
+      "name": "Průser (Litvínov)",
       "role": "performer",
       "order": 3,
       "sort_order": 3,
@@ -85,7 +85,7 @@
   ],
   "description": {
     "period": "2022-11-12",
-    "text": "Koncertní záznamy v archivech proběhlých koncertů Driáku a Vision Days uvádějí 12. 11. 2022 v Kutné Hoře společnou akci s interprety Driák, Vision Days, Průser, Svoloč a Malomocnost Prázdnoty. Přesný název akce, místo konání a čas se zatím nepodařilo dohledat. Průser je veden jako samostatný event-only profil 00798; nelze jej bez dalšího důkazu sloučit s jiným festivalovým profilem Průser 00759 z Brněnecfestu 2022."
+    "text": "Detail koncertu na Bandzone nese název „Driák, Vision Days a Průser… v Kutná Hora“, datum 12. 11. 2022 a přímo odkazuje na profily účinkujících: Driák, Vision Days, Průser (Litvínov), Svoloč a Malomocnost Prázdnoty. Přesné místo konání není uvedeno. Průser je samostatná kapela z Litvínova, založená 1993, a není totožný s Průserem z Bohušovic nad Ohří (profil 00759, zkoušení od jara 2014)."
   },
   "urls": [
     {
@@ -117,6 +117,10 @@
         "city",
         "bands"
       ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/522831-2022-11-12-driak-kutna-hora",
+      "note": "Detail koncertu v Kutné Hoře přímo propojuje účinkujícího Průser s profilem Průser / Litvínov. Název akce je „Driák, Vision Days a Průser… v Kutná Hora“; přesné venue není uvedeno."
     }
   ],
   "event_status": "occurred",
@@ -126,6 +130,7 @@
   "checked_at": "2026-12-02",
   "notes": [
     "Přesný venue ani název akce nebyly doloženy; venue_id zůstává null.",
-    "Průser 00798 je samostatný event-only profil pro tuto koncertní stopu. Neslučovat s Brněnecfest placeholderem 00759 bez ověření identity."
+    "Průser 00798 je samostatný event-only profil pro tuto koncertní stopu. Neslučovat s Brněnecfest placeholderem 00759 bez ověření identity.",
+    "Bandzone detail akce přímo odkazuje na profil Průser / Litvínov. Není totožný s bohušovickým Průserem 00759 z Brněnecfestu."
   ]
 }
