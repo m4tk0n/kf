@@ -1939,3 +1939,13 @@ Další kontrola kandidátních akcí zatím nepřinesla druhé dostatečně př
 K The Punkavec: oficiální shop The Fialky nabízí produkt „The PUNKAVEC“ a výslovně jej označuje jako tištěný fanzine, ale veřejná produktová stránka neuvádí číslo ani obsah. Čísla 2 a 10 a jejich obsah (rubrika Mládí vřed / rozhovor s Pudinkem) proto zůstávají neověřené; digitální kopie nebyla nalezena. Přesné datum a venue prvního koncertu v roce 2023 se rovněž nepodařilo veřejně doložit; v profilu zůstává pouze rok 2023 z dodaného podkladu.
 
 Závěr: event `00163` z 18. 9. 2025 je zatím jediné nové vystoupení F.O.S.GEN. v této větvi, které má přímou post-event reportáž potvrzující skutečné odehrání. Ostatní kandidáty ponechat mimo event index do získání přímějšího potvrzení.
+
+
+### Oprava indexů a StreetPárty 2026 (2. 12. 2026)
+
+- Opravená kolize ID: protestní happening 18. 9. 2025 je event 00170 a dočasná venue 00118; původní 00163 (Žlutý pes) a 00111 (Žlutý pes) zůstávají původním záznamům.
+- Nový event 00171 – StreetPárty na Náměstí Míru, Praha, 10. 4. 2026; oznámené kapely Duck 00534, Noize Fucktory 00535 a F.O.S.GEN. 00514.
+- Venue Náměstí Míru má ID 00119. Duck a Noize Fucktory mají samostatné profily a zdroje.
+- Všechny tři vazby na StreetPárty mají stav announced; žádné skutečné vystoupení nebylo tímto zdrojem potvrzeno.
+- Hloubka větve nastavena na 3 hrany. Metodika doplněna o tvrdou chronologickou kontrolu vazeb Band–Event a pravidlo, že veřejné oznámení stačí pro založení eventu.
+- Produkční import neproveden.
