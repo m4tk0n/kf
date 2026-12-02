@@ -2,13 +2,13 @@
   "type": "event",
   "id": "00064",
   "tour_id": null,
-  "name": "Rockfest 88 – Tvrdé jádro",
+  "name": "Rockfest 88",
   "date": "1988-04-01",
   "city": "Praha",
   "country": "CZ",
-  "venue_id": "00053",
+  "venue_id": "00050",
   "price": null,
-  "time_start": "17:00",
+  "time_start": null,
   "time_end": null,
   "bands": [
     {
@@ -21,7 +21,8 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "confirmed_performed",
+      "stage": "Tvrdé jádro"
     },
     {
       "id": "00403",
@@ -33,7 +34,8 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "listed_as_planned"
+      "status": "listed_as_planned",
+      "stage": "Tvrdé jádro"
     },
     {
       "id": "00405",
@@ -45,7 +47,8 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "listed_as_planned"
+      "status": "listed_as_planned",
+      "stage": "Tvrdé jádro"
     },
     {
       "id": "00406",
@@ -57,7 +60,8 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "confirmed_performed",
+      "stage": "Tvrdé jádro"
     },
     {
       "id": "00185",
@@ -69,7 +73,8 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "confirmed_performed",
+      "stage": "Tvrdé jádro"
     },
     {
       "id": "00402",
@@ -81,7 +86,8 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "confirmed_performed"
+      "status": "confirmed_performed",
+      "stage": "Tvrdé jádro"
     },
     {
       "id": "00407",
@@ -93,12 +99,39 @@
       "sort_order": null,
       "day": "1988-04-01",
       "time_play": null,
-      "status": "listed_as_planned"
+      "status": "listed_as_planned",
+      "stage": "Tvrdé jádro"
+    },
+    {
+      "id": "00419",
+      "band_key": "band-tri-sestry-cz",
+      "role": "performer",
+      "order": 8,
+      "sort_order": null,
+      "day": "1988-04-01",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed",
+      "stage": null
+    },
+    {
+      "id": "00410",
+      "band_key": "band-masomlejn-cz",
+      "role": "performer",
+      "order": 9,
+      "sort_order": null,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed",
+      "stage": null
     }
   ],
   "description": {
-    "period": null,
-    "text": "Konkrétní program festivalu Rockfest 88 pro scénu Tvrdé jádro v Malém sále Paláce kultury dne 1. 4. 1988 od 17:00. Archivní plakát uvádí Radegast, F.P.B., Majklův strýček, VZ, Zónu A, HNF a Už jsme doma. Zkratka VZ je ztotožněna s Visacím zámkem podle oficiálního koncertního archivu Zóny A, který u stejného data a místa výslovně uvádí Visací zámek. Pořadí kapel v profilu je pořadí přepisu plakátu, nikoli potvrzené pořadí setů. Jde o konkrétní scénický program, nikoli o kompletní program třídenního festivalu."
+    "period": "1.–3. 4. 1988",
+    "text": "Rockfest 88 proběhl 1.–3. dubna 1988 v pražském Paláci kultury a Lucerně. Dochovaný plakátový program scény Tvrdé jádro v Malém sále Paláce kultury dne 1. 4. od 17:00 uvádí Radegast, F.P.B., Majklův strýček, Visací zámek, Zónu A, HNF a Už jsme doma. Ne všechny položky plakátu mají nezávislé potvrzení odehrání: F.P.B., Majklův strýček a Už jsme doma zůstávají vedeny jako listed_as_planned. Archiv Zóny A potvrzuje na Rockfestu téhož dne také Tři sestry, ale neuvádí scénu. ČT potvrzuje účast Masomlejnu na Rockfestu 1988, jeho konkrétní den a scénu neuvádí. Festivalový line-up je proto částečný; stage u Tří sester a Masomlejnu zůstává neznámá."
   },
   "urls": [
     {
@@ -132,22 +165,55 @@
         "bands",
         "venue_key"
       ]
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Oficiální archiv Zóny A potvrzuje Rockfest v Paláci kultury dne 1. 4. 1988 a uvádí Tři sestry a Visací zámek mezi účinkujícími.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "bands",
+        "venue_key",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/",
+      "note": "ČT potvrzuje účast Radegastu na Rockfestu 88 v pražském Paláci kultury.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "bands",
+        "venue_key"
+      ]
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+      "note": "ČT uvádí účast Masomlejnu na pražském Rockfestu 1988; přesný den a scéna nejsou uvedeny.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "bands",
+        "description"
+      ]
     }
   ],
   "key": "event-rockfest-88-tvrde-jadro",
   "event_type": "festival",
   "date_from": "1988-04-01",
-  "date_to": "1988-04-01",
-  "venue_key": "venue-palac-kultury-maly-sal-praha-cz",
+  "date_to": "1988-04-03",
+  "venue_key": "venue-palac-kultury-praha-cz",
   "country_code": "CZ",
   "event_status": "occurred",
   "status": "pending",
-  "confidence": 0.75,
+  "confidence": 0.9,
   "verification_level": "partial",
   "checked_at": "2026-12-02",
   "notes": [
-    "Jde pouze o program scény Tvrdé jádro, nikoli celý třídenní festival.",
-    "U F.P.B., Majklova strýčka a Už jsme doma je doloženo zveřejnění v programu, nikoli nezávislý záznam odehrání."
+    "Plakátový program Tvrdé jádro uvádí sedm kapel; u F.P.B., Majklova strýčka a Už jsme doma není samostatně potvrzeno odehrání.",
+    "Tři sestry jsou potvrzeny na Rockfestu 88 dne 1. 4. archivem Zóny A, ale jejich scéna není uvedena.",
+    "Masomlejn je podle ČT potvrzeným účastníkem Rockfestu 1988, konkrétní den a scéna nejsou uvedeny.",
+    "Rockfest 88 využíval Palác kultury i Lucernu; hlavní venue je Palác kultury a Lucerna je vedena jako další venue festivalu."
   ],
   "facebook_url": null,
   "website_url": null,
@@ -159,5 +225,27 @@
   "flyer_url": null,
   "image_url": null,
   "address": null,
-  "postal_code": null
+  "postal_code": null,
+  "additional_venue_keys": [
+    "venue-lucerna-velky-sal-praha-cz"
+  ],
+  "stage_programs": [
+    {
+      "key": "program-rockfest88-tvrde-jadro",
+      "name": "Tvrdé jádro",
+      "date": "1988-04-01",
+      "time_start": "17:00",
+      "venue_id": "00053",
+      "venue_key": "venue-palac-kultury-maly-sal-praha-cz",
+      "band_keys": [
+        "band-radegast-cz",
+        "band-fpb-cz",
+        "band-majkluv-strycek-cz",
+        "band-visaci-zamek-cz",
+        "band-zona-a-sk",
+        "band-hrdinove-nove-fronty-cz",
+        "band-uz-jsme-doma-cz"
+      ]
+    }
+  ]
 }
