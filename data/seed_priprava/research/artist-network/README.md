@@ -2314,3 +2314,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - OSM zatím není založeno jako samostatný profil: zdroj potvrzuje dřívější název, ale dosud neprokazuje veřejné koncertování pod tímto jménem. OSM není přidáno do aliasů.
 - Zdroje: `https://neuniknes.net/fotogalerie/`; `https://bandzone.cz/theneuniknes`; `https://neuniknes.net/`.
 - Produkční import neproveden; rok 2021 nezačínat.
+
+
+## Brněnecfest XXI 2022 – upřesnění stavu Průser (2. 12. 2026)
+
+- Průser z Bohušovic nad Ohří (`00759`) byl oficiálně uveden v programu a na plakátech Brněnecfestu XXI (25. 6. 2022).
+- Dostupné záznamy po konání festivalu nedokládají s jistotou, zda kapela skutečně vystoupila, nebo zda došlo ke změně na poslední chvíli. Samotné uvedení v programu ani na plakátu není důkazem odehraného setu.
+- Identita účinkujícího je rozlišena od stejnojmenné starší kapely z Litvínova; to však nemění míru doložení účasti.
+- Účast proto zůstává `announced`, nikoli `confirmed_performed`. Brněnecfest 2022 má stále 18/19 individuálně potvrzených vystoupení.
+- Produkční import neproveden.
