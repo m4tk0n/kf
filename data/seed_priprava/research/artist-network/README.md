@@ -1279,3 +1279,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Nové profily: V.P.R. (00072), VHS (00073) a E!E (00074). VHS není v oficiálním line-upu a její koncertní činnost byla po úmrtí zpěváka Adama Vitáska v dubnu 2026 ukončena.
 - Zdrojový soubor `source_izs_cmoudfest_2026.json` obsahuje 8 zdrojů. Post-event potvrzení skutečného odehrání jednotlivých setů nebylo nalezeno; účasti jsou podle oficiálně zveřejněného programu.
 - Nové počty katalogu: 74 kapel, 24 venues, 24 eventů 2026, 2 turné. Hloubka I.Z.S. → event → účinkující = 2 hrany. Produkční import neproveden.
+
+
+## I.Z.S. → Kravín Fest 2026 – 10. ročník (2. 12. 2026)
+
+- Zapsán event 00025 (31. 7.–1. 8. 2026) a venue 00025: Kravín Chválkov – areál Kravín Fest. Oficiální web potvrzuje zemědělský areál na okraji Chválkova; adresa Chválkov 41, 394 93 Mnich je pouze sekundárně doložená, GPS zůstává null.
+- Oficiální pořadatel zveřejňuje kompletní 22kapelový line-up a přesné časy setů. Pátek: Born2Drill, J.Z.L.F., Bratislavské Dievčatá, E!E, The Fialky, The Cloverhearts, Zeměžluč, Jet8, 111. Pivní Peruť. Sobota: Psychohlína, Nízká Úroveň, Punk Floid, Nežfaleš, Volant, Driák, Tragedis, !V.V.Ú., Vision Days, Rumkicks, Total Chaos, The Mistakes, I.Z.S.
+- Předběžná verze line-upu obsahovala Totální nasazení, ale pořadatelé jej 3. 6. 2026 nahradili !V.V.Ú.; aktuální line-up byl přepsán podle oficiálního programu.
+- Nové profily 00075–00085: Born2Drill, Jablko znetvořené lidským faktorem, Jet8, 111. Pivní peruť, Psychohlína, Nízká Úroveň, The Cloverhearts, Rumkicks, Total Chaos, The Mistakes a Funus Band. Funus Band je historická etapa stejné identity jako JZLF (00076), ale má samostatný profil.
+- Zdrojový profil `source_izs_kravin_fest_2026.json` obsahuje osm zdrojů. Nové počty: 85 kapel, 25 míst, 25 eventů 2026, 2 turné. Hloubka I.Z.S. → festival → JZLF → Funus Band = 3. Produkční import neproveden.
