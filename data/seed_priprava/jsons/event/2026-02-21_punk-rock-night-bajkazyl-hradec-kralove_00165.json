@@ -28,11 +28,23 @@
       "time_end": null,
       "time_play": null,
       "status": "announced"
+    },
+    {
+      "id": "00557",
+      "band_key": "band-the-peacemakers-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
     }
   ],
   "description": {
     "period": "2026-02-21",
-    "text": "Program uvádí Nátěrovou Hmotu, The Peacemakers a F.O.S.GEN. od 20:00. F.O.S.GEN. je uložen jako ohlášený účinkující; zdroje dokládají pozvání a program, nikoli samostatně skutečné odehrání jeho setu."
+    "text": "Program uvádí Nátěrovou Hmotu, The Peacemakers a F.O.S.GEN. od 20:00. F.O.S.GEN. je uložen jako ohlášený účinkující; zdroje dokládají pozvání a program, nikoli samostatně skutečné odehrání jeho setu. The Peacemakers jsou ověřeni jako punk-rocková kapela z Teplic; jejich profil je propojen jako announced. Nátěrová Hmota zůstává uvedena v programu pouze textově, protože samostatný profil nebyl bezpečně dohledán."
   },
   "urls": [
     {
@@ -73,6 +85,16 @@
         "venue",
         "announced_lineup"
       ]
+    },
+    {
+      "url": "https://bandzone.cz/thepeacemakers",
+      "role": "official",
+      "note": "Oficiální profil The Peacemakers potvrzuje punk-rockovou kapelu z Teplic a její identitu.",
+      "supports": [
+        "band_identity",
+        "city",
+        "genres"
+      ]
     }
   ],
   "event_status": "announced",
@@ -81,6 +103,7 @@
   "verification_level": "announced_program",
   "checked_at": "2026-12-02",
   "notes": [
-    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření.",
+    "Propojen profil The Peacemakers 00557. Nátěrová Hmota zůstává textovou položkou bez profilu do ověření identity."
   ]
 }
