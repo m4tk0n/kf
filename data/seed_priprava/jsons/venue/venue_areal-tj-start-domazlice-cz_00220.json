@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "id": "00220",
+  "name": "Areál TJ Start Domažlice",
+  "city": "Domažlice",
+  "country": "CZ",
+  "address": "Waldhegerova 529, Domažlice, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/chodrockfest-2022/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Festivalový areál TJ Start v Domažlicích. Archivní detail Chodrockfestu 2022 uvádí adresu Waldhegerova 529."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/chodrockfest-2022/",
+      "note": "Archivní detail uvádí areál TJ Start Domažlice, adresu Waldhegerova 529.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
