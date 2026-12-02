@@ -1,0 +1,93 @@
+{
+  "type": "event",
+  "id": "00288",
+  "key": "event-xiii-stoleti-brno-2025",
+  "name": "XIII. Století – Brno 2025",
+  "event_type": "concert",
+  "date": "2025-04-19",
+  "date_from": "2025-04-19",
+  "date_to": "2025-04-19",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00017",
+  "venue_key": "venue-metro-music-bar",
+  "price": "300 Kč (stání) / 350 Kč (předprodej) / 400 Kč (sezení)",
+  "time_start": "20:30",
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2025-04-19",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Náhradní termín koncertu XIII. století v Metro Music Baru, který byl původně plánován na 2. 11. 2024 a přesunut pro nemoc na 19. 4. 2025. Oficiální program klubu uvádí začátek 20:30 a vstupné 300 Kč stání / 350 Kč / 400 Kč sezení. Původní termín 2. 11. 2024 zůstává samostatně evidován jako postponed."
+  },
+  "urls": [
+    {
+      "type": "official_venue_event_page",
+      "url": "https://www.metromusic.cz/program/xiii-stoleti-6/"
+    },
+    {
+      "type": "band_event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-brno-2025/"
+    },
+    {
+      "type": "city_event_calendar",
+      "url": "https://www.mestohudby.cz/calendar/metro-music-bar/event-26760"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.metromusic.cz/program/xiii-stoleti-6/",
+      "note": "Oficiální Metro Music Bar uvádí XIII. století 19. 4. 2025 od 20:30, vstupné 300/350/400 Kč.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-brno-2025/",
+      "note": "Archivní detail uvádí 19. 4. 2025, Metro Music Bar, Brno, začátek 20:30 a XIII. století.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://www.mestohudby.cz/calendar/metro-music-bar/event-26760",
+      "note": "Brno – město hudby uvádí koncert XIII. století 19. 4. 2025 ve 20:30 v Metro Music Baru.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "time_start"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_venue_program_and_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Jde o náhradní termín původní akce 2. 11. 2024, nikoli o druhý samostatný koncert navíc. Event 00284 zůstává postponed; tento event zachycuje skutečně plánované nové datum.",
+    "Individuální post-event důkaz odehrání 19. 4. 2025 zatím nebyl nalezen; účast XIII. století zůstává announced."
+  ]
+}
