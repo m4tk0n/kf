@@ -5,17 +5,24 @@
   "identity_id": "00462",
   "name": "Adolpho",
   "aliases": [],
-  "city": null,
+  "city": "Plzeň",
   "country": "CZ",
   "country_code": "CZ",
   "formed": null,
-  "genres": [],
+  "genres": [
+    "world music"
+  ],
   "classification": "unclassified",
-  "urls": [],
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/adolphosolo"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": "doloženo v programu festivalu 2025",
-    "text": "Hudební interpret uvedený v programu festivalu Setkání pod rokycanskou věží 2025. Použitý programový zdroj zatím nedokládá samostatně místo původu, žánr, historii, sestavu ani diskografii."
+    "period": "doloženo v katalogu Plzeňské hudby",
+    "text": "Hudební projekt Adolpho z Plzně, profil Plzeňské hudby jej žánrově řadí k world music. Archiv uvádí jeho koncert s P.V.A. a Taras Bullba 29. 1. 2011 ve Watt Music Clubu."
   },
   "first_concert": null,
   "discography": [],
@@ -26,6 +33,16 @@
       "role": "secondary",
       "supports": [
         "name",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.plzenskahudba.cz/kapely.php?detail=593",
+      "note": "Profil Plzeňské hudby uvádí world music, Plzeň a společný koncert s P.V.A. 29. 1. 2011.",
+      "role": "secondary",
+      "supports": [
+        "city",
+        "genres",
         "concert_history"
       ]
     }
