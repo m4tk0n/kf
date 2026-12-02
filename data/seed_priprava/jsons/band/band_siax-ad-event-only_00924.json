@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "id": "00924",
+  "key": "band-siax-ad-event-only",
+  "identity_id": "00924",
+  "name": "Siax A.D.",
+  "aliases": [],
+  "city": null,
+  "country": null,
+  "country_code": null,
+  "formed": null,
+  "genres": [],
+  "classification": "event_only",
+  "urls": [
+    {
+      "type": "event_program",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/biker%E2%80%99s-fest-2025-vol-3-/"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Profil založen podle archivního programu Biker’s Festu 2025, který uvádí Siax A.D. v line-upu. Dostupné zdroje zatím neposkytují dostatek ověřitelných údajů pro jistou identifikaci, původ, sestavu ani diskografii."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/biker%E2%80%99s-fest-2025-vol-3-/",
+      "note": "Archivní program Biker’s Festu 2025 uvádí Siax A.D. jako účinkující."
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "festival_program_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Event-only profil; další údaje budou doplněny až po ověření konkrétní identity."
+  ]
+}
