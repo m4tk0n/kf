@@ -1,0 +1,92 @@
+{
+  "type": "event",
+  "id": "00321",
+  "key": "event-davova-psychoza-baby-secondhand-antisocial-skills-barrak-ostrava-2017-06-02",
+  "name": "Davová Psychóza + Baby Secondhand + Antisocial Skills – Barrák",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2017-06-02",
+  "date_from": "2017-06-02",
+  "date_to": "2017-06-02",
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00098",
+  "venue_key": "venue-barrak-music-club-ostrava-cz",
+  "price": null,
+  "time_start": "20:00",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00250",
+      "band_key": "band-davova-psychoza-sk",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-06-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-06-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00976",
+      "band_key": "band-antisocial-skills-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2017-06-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Punkový koncert v Barráku. Oficiální historický archiv klubu uvádí 2. 6. 2017 ve 20:00 Davovou Psychózu, Baby Secondhand a Antisocial Skills."
+  },
+  "urls": [
+    {
+      "type": "official_venue_history",
+      "url": "https://www.barrak-club.cz/en/history/2017"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.barrak-club.cz/en/history/2017",
+      "note": "Oficiální historický archiv Barrák Music Clubu uvádí pátek 2. 6. 2017 ve 20:00 line-up Davová Psychóza, Baby Secondhand a Antisocial Skills.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_calendar_or_concert_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Oficiální historický archiv pořadatele uvádí koncert v minulosti; použit jako důkaz uskutečnění."
+  ]
+}
