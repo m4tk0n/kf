@@ -1,0 +1,77 @@
+{
+  "type": "event",
+  "id": "00275",
+  "key": "event-xiii-stoleti-ceske-budejovice-2024-mc-fabrika",
+  "name": "XIII. Století – České Budějovice 2024",
+  "event_type": "concert",
+  "date": "2024-02-03",
+  "date_from": "2024-02-03",
+  "date_to": "2024-02-03",
+  "city": "České Budějovice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00015",
+  "venue_key": null,
+  "price": "390 Kč (předprodej)",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2024-02-03",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Koncert XIII. století v MC Fabrika v Českých Budějovicích. Archivní listing uvádí 3. 2. 2024 od 20:00 a předprodej 390 Kč. Starší listing uváděl termín 2. 12. 2023; podle předchozího ověření v oficiálním kalendáři klubu byl koncert přesunut na únor 2024, proto není vytvářen samostatný event pro prosinec 2023."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ceske-budejovice-2024/"
+    },
+    {
+      "type": "venue_official_website",
+      "url": "https://www.mcfabrika.cz/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ceske-budejovice-2024/",
+      "note": "Detail archivního záznamu uvádí název XIII.Století – České Budějovice 2024, datum 3. 2. 2024, MC Fabrika, začátek 20:00 a vstupné 390 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_id",
+        "bands",
+        "price"
+      ]
+    },
+    {
+      "url": "https://www.mcfabrika.cz/",
+      "note": "Oficiální web klubu potvrzuje identitu a adresu MC Fabrika, Jeronýmova 6, České Budějovice.",
+      "role": "primary",
+      "supports": [
+        "venue_id"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "archived_event_listing_and_official_venue_identity",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Starší listing MC Fabrika/Darkzin uváděl 2. 12. 2023. Podle předchozího výzkumu v oficiálním kalendáři klubu byl termín přesunut na 3. 2. 2024; původní prosincové datum není založeno jako samostatný event.",
+    "Individuální post-event potvrzení vystoupení XIII. století zatím nebylo nalezeno; účast zůstává announced."
+  ]
+}
