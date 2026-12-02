@@ -1682,3 +1682,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - E!E je confirmed_performed podle archivu proběhlých koncertů; Slobodná Európa zatím announced. Čas a vstupné nebyly uvedeny.
 - Nové venue `00160`: Hrad Špilberk – hlavní nádvoří; samostatný koncertní prostor v areálu hradu, nikoli celý hrad.
 - Source profil: `source_ee_slobodna_europa_spilberk_2022.json`. Produkční import neproveden.
+
+
+## Magmafest 2022 – Jihlava (2. 12. 2026)
+
+- Event `00245`: Magmafest 2022, 12.–13. 8. 2022, Letní kino / Amfiteátr Březinovy sady Jihlava (`00161`).
+- Archiv festivalu potvrzuje termín a místo; archiv proběhlých koncertů E!E potvrzuje vystoupení E!E 12. 8. 2022. Ostatní line-up zatím není ověřen.
+- Nové venue `00161`: Amfiteátr Březinovy sady Jihlava, Březinovy sady 4733/16, 586 01 Jihlava; aliasy Letní kino Jihlava a Letní kino Heulos jsou sloučeny do jedné fyzické lokace.
+- Event status occurred, E!E confirmed_performed; úplný line-up a časy zůstávají otevřené.
+- Source profil: `source_magmafest_jihlava_2022.json`. Produkční import neproveden.
