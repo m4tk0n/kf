@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Fest Pod Parou 2022 (`00198`) na Bojišti Trutnov (`00138`). Finální program 52 setů je propojen; nové profily `00668`–`00686`. Maximální hloubka zůstává 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Mighty Sounds 2023 (`00199`) na Letišti Čápův dvůr v Táboře (`00139`). Připojeno 13 z 66 kapel; maximální hloubka zůstává 3 hrany.
 >
- > **Navazující pořadí:** individuálně ověřit odehrání kapel na Festu Pod Parou 2022; poté rozšířit koncertní historii prioritních CZ/SK kapel Censorshit, Streetmachine, Svoloč, Tass, Veselí Koníci, Čertůf Punk, Zkrat, Flashback a Biblbroxx do hloubky 3 hran.
+ > **Navazující pořadí:** dokončit deduplikaci všech 66 kapel Mighty Sounds 2023 a propojit chybějící profily; poté Punkrock Beach Party 15. 7. 2023 a další koncerty Starých pušek do hloubky 3 hran.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2135,3 +2135,16 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Pódium je zachováno v rozšiřujícím poli `bands[].stage`; sety po půlnoci jsou přiřazeny ke skutečnému kalendářnímu dni. Časy konce setů zůstávají null, protože plakát uvádí pouze začátky.
 - Otevřené identity: Out of Control, Prawda, Breakout a Izerbejdžan.
 - Další krok: post-event potvrzení prioritních CZ/SK účinkujících a následně jejich koncertní síť do hloubky 3 hran.
+
+
+## Staré pušky → Mighty Sounds 2023 (2. 12. 2026)
+
+- Event `00199`: Mighty Sounds 2023 (17. ročník), 23.–25. 6. 2023, Letiště Čápův dvůr, Tábor; venue `00139`.
+- Oficiální roční zpráva pořadatele obsahuje harmonogram po dnech a čtyřech scénách; oficiální archiv line-upu uvádí 66 kapel. Event je založen a zatím propojuje 13 již existujících profilů; zbývajících 53 účinkujících čeká na deduplikaci a doplnění.
+- Staré pušky `00049`: 25. 6. 2023, 13:45–14:30, Mighty Stage. iREPORT post-event report výslovně popisuje jejich vystoupení – stav `confirmed_performed`.
+- Další post-event potvrzení podle iREPORT: Houba `00019`, SPS `00024`, Nežfaleš `00004`, Fast Food Orchestra `00593`, Hentai Corporation `00595` a Paddy and the Rats `00610`. Ostatní aktuálně připojené profily zůstávají `announced`.
+- Připojené profily: Staré pušky, Houba, SPS, Vision Days, Nežfaleš, Fast Food Orchestra, Hentai Corporation, V3SKA, Cheers!, Ignite, Paddy and the Rats, Frankie and the Deadbeats a The Rocket Dogz.
+- Nová venue `00139`: Letiště Čápův dvůr. Oficiální Aeroklub uvádí Měšice 477, 391 56 Tábor a GPS 49.3960389, 14.7025822.
+- Poznámka k dataci: oficiální roční zpráva uvádí provozní období do 26. 6. a warm-up 22. 6.; hlavní koncertní program a post-event reporty pokrývají 23.–25. 6. 2023. Warm-up není sloučen do hlavního festivalového eventu.
+- Produkční import neproveden.
+- Další krok: dokončit deduplikaci všech 66 kapel z oficiálního archivu, doplnit plné profily a propojení; poté Punkrock Beach Party 15. 7. 2023 a další koncertní síť Starých pušek do hloubky 3 hran.
