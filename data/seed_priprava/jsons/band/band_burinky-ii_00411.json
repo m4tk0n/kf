@@ -5,13 +5,17 @@
   "identity_id": "00411",
   "name": "Buřinky II",
   "aliases": [
-    "Buřinky 2"
+    "Knedlík vzor 58"
   ],
-  "city": null,
-  "country": null,
-  "formed": null,
-  "genres": [],
-  "classification": "unclassified",
+  "city": "Ostrava",
+  "country": "CZ",
+  "formed": 1987,
+  "genres": [
+    "punk",
+    "pub rock",
+    "comedy punk"
+  ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
     {
       "type": "profile",
@@ -20,19 +24,41 @@
   ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Kapela doložená jako účinkující posledního koncertu Hrdinů nové fronty v ostravském klubu Žalák dne 11. 12. 1988; podle historického přehledu zde odehrála svůj první koncert. Dostupný zdroj zatím nedokládá další identifikační údaje, žánr ani diskografii, proto profil zůstává unclassified."
+    "period": "1987–1995; obnovení 2006–",
+    "text": "Ostravská recesistická punková kapela vznikla na konci roku 1987 pod názvem Knedlík vzor 58. Původní sestavu tvořili Filip Čeporan, Libor „Smejčí“ Smejkal, David „Šorf“ Shorf a Vratislav „Trap“ Narovec; hudebně míchala punk s pub rockem a humornými texty. Těsně před prvním koncertem v ostravském klubu Žalák v prosinci 1988 se přejmenovala na Buřinky II; před vystoupením byl přijat zpěvák Rosťa Petřík. První koncert se uskutečnil 11. 12. 1988 jako předskokani Masomlejnu a HNF. Druhý koncert proběhl na jaře 1989 v Dolní Lhotě. V roce 1989 vznikl videofilm Maybe…? a demo Mrtvot; na konci roku 1989 odešli David Shorf a Vratislav Narovec. Kapela se rozešla v roce 1995. Kolem roku 2006 se po personálních změnách přejmenovala na Buřinky III; tato veřejná historická identita má samostatný profil `00412` se sdíleným identity_id `00411`. Po obnovení koncertování v roce 2025 se vrátil název Buřinky II."
   },
   "first_concert": {
     "date": "1988-12-11",
     "city": "Ostrava",
-    "event_key": "event-hnf-posledni-koncert-zalak-1988"
+    "venue_id": "00052",
+    "event_id": "00066"
   },
-  "discography": [],
+  "discography": [
+    {
+      "year": 1989,
+      "title": "Mrtvot",
+      "format": "demo",
+      "reissue": false
+    },
+    {
+      "year": 1989,
+      "title": "Maybe…?",
+      "format": "video film",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
       "note": "Magazín Patriot uvádí Buřinky II mezi účinkujícími posledního koncertu HNF 11. 12. 1988 a popisuje jej jako první koncert Buřinky II."
+    },
+    {
+      "url": "https://www.burinky2.cz/",
+      "note": "Oficiální historie: vznik jako Knedlík vzor 58 na konci 1987, přejmenování na Buřinky II před premiérou v Žaláku, druhý koncert v Dolní Lhotě na jaře 1989, demo Mrtvot, film Maybe…?, změna na Buřinky III kolem 2006 a návrat názvu Buřinky II v roce 2025."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5549",
+      "note": "Punk.cz: historie Buřinek II, původní sestava, vznik 1987, první koncert v Žaláku v prosinci 1988, demo a film z roku 1989."
     }
   ]
 }
