@@ -2577,3 +2577,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Důkazy byly doplněny do obou kapelních profilů a eventu; založeny source profily `source_uk-subs_fest_pod_parou_2022.json` a `source_los-fastidios_fest_pod_parou_2022.json`.
 - Aktuální kontrolní součet: 36 confirmed_performed, 1 not_performed (Muerti), 28 announced z 65 setů.
 - Censorshit (`00651`) a Záviš (`00026`) zůstávají announced bez přímého post-event důkazu. Rok 2021 nezačínat; produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – potvrzení Breakout (2. 12. 2026)
+
+- **Breakout** (`00680`) nově potvrzen přímým živým videem „BREAKOUT - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022 kanálem HavranNB. Video výslovně identifikuje festival a zachycuje vystoupení kapely.
+- Účast v eventu `00198` změněna z `announced` na `confirmed_performed`; slot podle oficiálního finálního harmonogramu: 30. 7. 2022, 00:15, Stage A.
+- Zdroj doplněn do profilu kapely i eventu; založen source profil `source_breakout_fest_pod_parou_2022.json`. Identita a další biografické údaje kapely zůstávají neověřené.
+- Aktuální kontrolní součet eventu: **37 confirmed_performed, 1 not_performed (Muerti), 27 announced z 65 setů**.
+- Rok 2021 zůstává odloženou covidovou edicí; nepovažovat její původní lineup za uskutečněný. Výzkum pokračuje v ročníku 2022, produkční import neproveden.
+- Zdroj: https://www.youtube.com/watch?v=Mxw8_PFPVgM.
