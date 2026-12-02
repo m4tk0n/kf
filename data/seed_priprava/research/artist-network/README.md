@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** F.O.S.GEN. `00514`; doplněn potvrzený event `00177` z 6. 12. 2024 v Papíráku, Písek, včetně line-upu. Maximální hloubka této větve je 3 hrany. Podrobný checkpoint je v `../../jsons/source/_research-progress.md` a aktivní stav v `../../jsons/_status.json`.
+ > **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 s osmi eventy `00178`–`00185`, turné `00003` a sedm nových míst. Maximální hloubka této větve je 3 hrany.
 >
-> **Navazující pořadí:** nejprve dokončit aktivní tříhrannou větev F.O.S.GEN. `00514` (první koncert 2023, další koncerty 2024, potvrzení setu na Vzdor Fest XII); poté samostatně rozvinout prioritní novou větev Švagrův Punk `00429` a pokračovat podle autoritativního checkpointu.
+ > **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`, zejména úplným programem festivalu 2025, festivalem 2024 a koncerty 2024–2025; poté podle autoritativního checkpointu.
 >
 > **Hloubka výzkumu:** Pro aktivní větev F.O.S.GEN. platí limit nejvýše 3 doložené hrany. Starší větve si zachovávají vlastní zaznamenané limity.
 >
