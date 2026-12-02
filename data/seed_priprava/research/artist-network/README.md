@@ -1995,3 +1995,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Vznik a vazbu na Otwock potvrzuje PMDK Otwock; archiv nahrávek eviduje demo z roku 1986 určené pro Jarocin. Dobová reportáž Mašurkovské podzemné 1/87 uvádí Der Sos Fosgen a jeho pražského jmenovce.
 - Identita `00581` je zcela oddělena od současné pražské F.O.S.GEN. `00514`; pražský jmenovec z roku 1987 zůstává neidentifikovaný. Žádné sloučení ani koncertní vazby nebyly vytvořeny.
 - Profil slouží k rozlišení jmen. Polská koncertní historie se dále nerozšiřuje, protože leží mimo základní rozsah CZ/SK výzkumu. Produkční import neproveden.
+
+
+### Pražský jmenovec Fosgen – rešerše dobového dokladu (2. 12. 2026)
+
+- Mašurkovské podzemné 1/87 (reportáž z Jarocinu 5. 8. 1987) zmiňuje polský DER SOS FOSGEN a dodává „ani nevím jak se líbila pražskému jmenovci“. Zmínka dokládá pražského jmenovce, ale neurčuje, zda šlo o kapelu nebo osobu, a neuvádí žádné další identifikátory.
+- Nebyl nalezen druhý nezávislý dobový zdroj pro pražský Fosgen. Samostatná vzpomínka na Jindřicha Svobodu přezdívaného Fosgen v historii Našrotu není dostatečná k identifikaci s pražským jmenovcem.
+- Nevytvářen profil ani koncertní záznam. Záměrně se nepřiřazuje k polskému SOS Fosgen `00581` ani současné pražské F.O.S.GEN. `00514`.
