@@ -288,3 +288,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Doplněna diskografie včetně dema Dobrý den (1999), alb 2003/2005/2009/2017 a reedice 2023. Zdroje: CS MUSIC, Bandzone, Punk Dalik, Fobiazine, Darkzin a Supraphonline.
 - Otevřené vazby: Kašel (kytarista Bafalo a společný první koncert), Fléglův Syndrom (společný první koncert), Kroužek kolečko (Ymrich/Strachy). Historický název Incident vyžaduje ověření veřejného vystupování před založením samostatného profilu.
 - Další koncertní historie zůstává otevřená; Darkzin eviduje více koncertních kandidátů 2023–2027, které je nutné jednotlivě ověřit včetně celého line-upu a venue. Produkční import neproveden.
+
+
+## Funkce šroubu – koncertní propojení 14. 2. 2026 (2. 12. 2026)
+
+- Zapsána ověřená akce Funkce šroubu + Galanti, 14. 2. 2026, 19:00–22:00, Klub 007 Strahov, vstupné 300 Kč. Bandzone uvádí kompletní line-up dvou kapel; oficiální web klubu potvrzuje adresu Chaloupeckého 1903/6, Praha 6.
+- Nový profil Galanti: band-galanti-cz, ID 00087; Praha, shoegaze-violence. Rok vzniku a sestava zůstávají nevyplněné, protože nebyly ověřeny.
+- Nové místo: venue-klub-007-strahov-cz, ID 00026. Nová akce: event-funkce-sroubu-galanti-2026-02-14, ID 00026.
+- Aktualizovány typové indexy a čítače: kapely 87, místa 26, akce 2026 26, turné 2. Produkční import neproveden.
+- Další konkrétní krok: zpracovat 10. 4. 2026 Loud Undrground v Hospůdce U Datla (Funkce šroubu, KAKKTUS, Commodore 64) a 16. 5. 2026 Eger Fest v Bohušovicích nad Ohří; následně navázat přes další účinkující do hloubky 3.
