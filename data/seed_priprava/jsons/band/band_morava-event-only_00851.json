@@ -5,36 +5,142 @@
   "identity_id": "00851",
   "name": "Morava",
   "aliases": [],
-  "city": null,
-  "country": null,
-  "formed": null,
-  "genres": [],
-  "classification": "event_only",
+  "city": "Třebíč",
+  "country": "CZ",
+  "formed": 1987,
+  "genres": [
+    "rock",
+    "heavy metal"
+  ],
+  "classification": "related_artist",
   "urls": [
     {
-      "type": "event_listing",
-      "url": "https://pelhrimovsky.denik.cz/cestovani/kam-na-pelhrimovsku-tipy-na-vikend-orlik-hrackobrani-ozveny-2023071.html"
+      "type": "official_website",
+      "url": "https://www.morava-rock.cz/"
+    },
+    {
+      "type": "official_discography",
+      "url": "https://www.morava-rock.cz/discography.html"
+    },
+    {
+      "type": "official_gigography",
+      "url": "https://www.morava-rock.cz/tour_2023.html"
     }
   ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Profil založen pro oznámené vystoupení na Festivalu malých pivovarů Jihlavska 15. 7. 2023 v Lukách nad Jihlavou. Samostatná identifikační historie, původ, žánr, diskografie a další koncertní činnost nebyly v této pracovní jednotce samostatně ověřeny."
+    "period": "1987–současnost",
+    "text": "Rocková skupina z Vysočiny založená na jaře 1987. Její kořeny sahají ke skupině Laser, založené roku 1984; po zákazu veřejného vystupování a personálních změnách se hudebníci přesunuli do Třebíče a přijali název Morava. Oficiální historie popisuje rané soutěžní úspěchy, studiové nahrávky pro Československý rozhlas a debutové LP z roku 1992. Kapela nadále zveřejňuje koncertní archiv."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 1992,
+      "title": "Morava",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1995,
+      "title": "Umění doteků",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1996,
+      "title": "Kolo, rovno, ...",
+      "format": "live_album",
+      "reissue": false
+    },
+    {
+      "year": 1997,
+      "title": "Láska bolí",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1999,
+      "title": "Když závidí anděl",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2001,
+      "title": "Sedmnáct podob lásky",
+      "format": "compilation",
+      "reissue": false
+    },
+    {
+      "year": 2002,
+      "title": "Dolů k nebi",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2005,
+      "title": "Svět je nádherný",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2007,
+      "title": "DVD Morava",
+      "format": "video",
+      "reissue": false
+    },
+    {
+      "year": 2009,
+      "title": "Brána času",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2012,
+      "title": "XXV",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2018,
+      "title": "Černobílá",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2022,
+      "title": "Cesty života",
+      "format": "album",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
+      "url": "https://www.morava-rock.cz/history.html",
+      "note": "Oficiální historie: vznik skupiny Morava na jaře 1987, kořeny v kapele Laser (1984), přesun do Třebíče a další vývoj."
+    },
+    {
+      "url": "https://www.morava-rock.cz/discography.html",
+      "note": "Oficiální diskografie s vydáními 1992–2022."
+    },
+    {
+      "url": "https://www.morava-rock.cz/tour_2023.html",
+      "note": "Oficiální koncertní archiv uvádí Dny Ježka 10. 6. 2023 v Jihlavě a Festival malých pivovarů 15. 7. 2023 v Lukách nad Jihlavou."
+    },
+    {
+      "url": "https://www.smrcna.cz/image.php?height=875&nid=14814&oid=10072057&width=1237",
+      "note": "Programový plakát Dnů Ježka uvádí Moravu 10. 6. 2023 v 17:30 na Stage B."
+    },
+    {
       "url": "https://pelhrimovsky.denik.cz/cestovani/kam-na-pelhrimovsku-tipy-na-vikend-orlik-hrackobrani-ozveny-2023071.html",
-      "note": "Pelhřimovský deník uvádí interpreta v programu Festivalu malých pivovarů Jihlavska 15. 7. 2023."
+      "note": "Pelhřimovský deník uvádí Moravu v programu Festivalu malých pivovarů Jihlavska 15. 7. 2023."
     }
   ],
   "status": "pending",
-  "confidence": 0.9,
-  "verification_level": "regional_pre_event_listing",
+  "confidence": 0.98,
+  "verification_level": "official_band_history_discography_and_gigography",
   "checked_at": "2026-12-02",
   "notes": [
-    "Profil event-only; účast v eventu 00269 zůstává announced bez post-event potvrzení.",
-    "Bez samostatného ověření identity a původu nerozšiřovat koncertní historii."
+    "Profil 00851 byl původně založen jako event-only. Identita byla ověřena jako skupina Morava založená roku 1987; ID 00851 a key band-morava-event-only byly zachovány.",
+    "Účasti na Dnech Ježka 10. 6. 2023 a Festivalu malých pivovarů Jihlavska 15. 7. 2023 zůstávají announced; oficiální gigografie dokládá koncertní záznam, nikoli samostatný report skutečného odehrání."
   ]
 }
