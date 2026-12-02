@@ -1595,3 +1595,10 @@ Založen event `00046` **Bažant Pohoda 2002** a historické venue `00038` **Are
 ## Zóna A + Slobodná Európa – koncert v Plzni (26. 11. 2004)
 
 Oficiální archiv Zóny A uvádí koncert 26. 11. 2004 v Divadle Pod lampou v Plzni se Slobodnou Európou a Bradavicemi. Vytvořen event `00047`, využito existující venue `00013`; nový profil Bradavice `00395` (Plzeň, punk, počátky doložené od roku 1978). Aktualizovány profily Zóny A, Slobodné Európy a Divadla Pod lampou, vytvořen source profil `source_zonaa_slobodna-europa_2004.json`. Jde o jednu z deseti společných zastávek, které historie Zóny A uvádí pro říjen–listopad 2004; zbývá dalších devět. Bez doloženého názvu turné se turné entita nevytváří. Čítače: 395 kapel, 38 míst, 47 akcí, 2 turné. Produkční import neproveden.
+
+
+## Zóna A + Slobodná Európa – společné koncerty 2004 a větev Princovia
+
+Zpracováno všech deset společných koncertů Zóny A a Slobodné Európy z října–listopadu 2004 (`00047`–`00056`), včetně osmi nových historických venue `00039`–`00046`; Šaľa zůstává bez konkrétního místa. Založeny profily R.A.F. `00396`, KSS `00397`, V.P.N. `00398` a Šibenica `00399`. Samostatný název turné není doložen.
+
+Dále založen event `00057` – oslava 20. výročí Zóny A v Babylonu Bratislava s účastí Slobodné Európy, Extipu, Brickfield a Princovia; nové venue Babylon `00047` a profily Brickfield `00400`, Princovia `00401`. Větev Princovia pokračuje eventem `00058` – první koncert nové sestavy 19. 2. 2004 v pražském Vagonu (venue `00048`) a dvěma koncerty Princovia + Davová Psychóza 4.–5. 3. 2004 (`00059`–`00060`) v návaznosti na Punkgen report. U čtvrtečního koncertu je město a venue záměrně ponecháno null kvůli rozporu nadpisu a těla reportu; páteční opakování je jednoznačně ve Svidníku, Holíčstvo (venue `00049`). Čítače: 401 kapel, 49 míst, 60 akcí, 2 turné. Produkční import neproveden.
