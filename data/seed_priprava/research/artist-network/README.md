@@ -2268,3 +2268,16 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Kutná Hora: Bandzone detail nazývá akci „Driák, Vision Days a Průser… v Kutná Hora“ a uvádí 12. 11. 2022; přesné venue chybí.
 - Zdroje: `https://bandzone.cz/koncert/510238-2022-06-25-_92800-areal-hasicskeho-hriste`; `https://bandzone.cz/proosaires`; `https://bandzone.cz/koncert/522831-2022-11-12-driak-kutna-hora`; `https://bandzone.cz/pruser`.
 - Další krok: hledat post-event důkaz skutečného vystoupení bohušovického Průseru na Brněnecfestu; dohledat konkrétní venue koncertu v Kutné Hoře. Rok 2021 nezačínat; produkční import neproveden.
+
+
+## Eger Fest 2021+2022 – nová větev z Průseru (2. 12. 2026)
+
+- Založena akce `00256` Eger Fest 2021+2022, 21.–22. 5. 2022, Park u řeky Ohře, Bohušovice nad Ohří.
+- Založeno místo `00168` Park u řeky Ohře, Tylova 44, Bohušovice nad Ohří, GPS 50.4931323, 14.1567569.
+- Detail Bandzone uvádí 11 účinkujících: M3ta, Tragedis, Vision Days, Exorcizphobia, Nežfaleš, Konfront, P.U.M, Bez Šance, Průser (Bohušovice), Toxic Pancreas a Paragraf 219. Propagační text zmiňuje 13 kapel, ale dvě další jména nebyla nalezena; zůstává otevřeno.
+- Propojení hloubky 3: Brněnecfest 2022 → Průser (Bohušovice, `00759`) → Eger Fest 2021+2022 → dalších 10 kapel a místo Park u řeky Ohře.
+- Aktualizován profil M3ta (`00596`) – Třebíz, vznik 2012, pop/punk; přidány nové profily Exorcizphobia (`00799`) a Toxic Pancreas (`00800`) podle jejich Bandzone/official profilů.
+- Kapely jiných žánrů Exorcizphobia (thrash metal) a Toxic Pancreas (big-beat) jsou zařazeny pro úplnost line-upu; jejich další koncertní historie se v této prioritní punkové větvi nerozšiřuje.
+- Zdroje: `https://bandzone.cz/koncert/521751-2022-05-21-m3ta-park-u-reky`; `https://www.darkzin.cz/festivaly-cesko/eger-fest/`; `https://collaborate.darkzin.cz/mista-cesko/park-u-reky-ohre/`; archiv Nežfaleš `https://www.nezfales.cz/odehrane-koncerty/`.
+- Otevřeno: dohledat dvě chybějící kapely z avizovaných 13 a případné další post-event důkazy; Brněnecfest Průser má identitu potvrzenou jako bohušovická kapela, ale skutečné odehrání zůstává announced.
+- Produkční import neproveden; rok 2021 nezačínat.
