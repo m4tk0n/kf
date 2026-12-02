@@ -1,0 +1,100 @@
+{
+  "type": "event",
+  "id": "00226",
+  "tour_id": null,
+  "key": "event-punk-floid-tragedis-do-rady-lucky-pery-jindrichuv-hradec-2022-04-02",
+  "name": "Punk Floid + Tragedis + Do řady!",
+  "event_type": "concert",
+  "date": "2022-04-02",
+  "date_from": "2022-04-02",
+  "date_to": "2022-04-02",
+  "city": "Jindřichův Hradec",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00144",
+  "venue_key": "venue-lucky-pery-club-jindrichuv-hradec-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00018",
+      "band_key": "band-punk-floid-cz",
+      "name": "Punk Floid",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-04-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00013",
+      "band_key": "band-tragedis-cz",
+      "name": "Tragedis",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-04-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00106",
+      "band_key": "band-do-rady-cz",
+      "name": "Do řady!",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-04-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-04-02",
+    "text": "Koncert Punk Floid v klubu Lucky Pery v Jindřichově Hradci; oficiální archiv kapely uvádí jako další účinkující Tragedis a Do řady!."
+  },
+  "urls": [
+    {
+      "type": "official_event_archive",
+      "url": "https://www.punkfloid.com/jindrichuv-hradec-lucky-pery"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punkfloid.com/jindrichuv-hradec-lucky-pery",
+      "note": "Oficiální stránka Punk Floid uvádí 2. 4. 2022, Lucky Pery v Jindřichově Hradci a účinkující Tragedis a Do řady!.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/lucky-pery-club/",
+      "note": "Archiv Lucky Pery eviduje akci Tragedis, Punkfloid, Dořady! dne 2. 4. 2022 v tomto klubu.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.96,
+  "verification_level": "official_band_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Programový listing je doložen; individuální post-event potvrzení skutečného odehrání zatím chybí."
+  ]
+}
