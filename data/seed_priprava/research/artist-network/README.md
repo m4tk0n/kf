@@ -1419,7 +1419,7 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 ## Původní Punk Island – vol. 1 (2002)
 
 - Zapsán event **Punk Island vol. 1**, 19.–20. 7. 2002, Dobrohošť (event 00045, venue 00037). Dobový report Új Szó potvrzuje fotbalové hřiště v Doborgazu, přibližně 1 200 návštěvníků a 27 kapel; jmenovitě dokládá Zónu A, Auróru, N.V.Ú., Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller. Připojeno osm doložených kapel, založen profil Sodn Dan (00254); citace zpěváka Prosectury nebyla považována za důkaz jejího vystoupení.
-- Čítače: 252 kapel, 37 míst, 45 akcí celkem. Produkční import neproveden.
+- Čítače po následném doplnění Sodn Dan: 254 kapel, 37 míst, 45 akcí celkem. Produkční import neproveden.
 
 
 ### Doplnění Punk Island 2004 – Le Lindows
