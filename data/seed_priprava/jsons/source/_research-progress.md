@@ -21,7 +21,7 @@
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=252`, `venue=37`, `event=45`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=253`, `venue=37`, `event=45`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -384,7 +384,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zapsán event **00038 Cestujúci Punk Island F(w)est – Bratislava**, 19. 12. 2025, MMC (existující venue 00005). TicketLIVE potvrzuje program: Zputnik 18:00, Hrubý Domáci Produkt 18:50, zakázanÝovoce 19:45, Auróra 20:45, Konflikt 22:00, Načo Názov 23:25, Fishing Strip 00:25.
 - Nové profily: Zputnik **00128**, zakázanÝovoce **00129**, Načo Názov **00130**, Fishing Strip **00131**. Profily jsou doplněny o biografie, dostupnou diskografii a koncertní vazbu na event 00038. Stávající profily HDP 00120, Auróra 00122 a Konflikt 00059 mají také doplněnou vazbu.
 - Vytvořen ročníkový index `jsons/_index_event_2025.json` a zdrojový profil `source_punk_island_2025.json`.
-- Aktuální čítače: **252 kapel, 37 míst, 45 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
+- Aktuální čítače: **253 kapel, 37 míst, 45 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
 
 
 ## Původní Punk Island – ročník 2008 (2. 12. 2026)
@@ -425,7 +425,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 ## Původní Punk Island – vol. 3 (2004)
 
 - Zapsán event **Punk Island vol. 3**, 16.–17. 7. 2004, Dobrohošť, event **00043**, venue **00037**. Předfestivalové oznámení potvrzuje 40 kapel, vstupné 500 SKK za oba dny a 300 SKK za sobotu. Report Metalopolis jmenovitě popisuje páteční a sobotní vystupující; Setlist.fm doplňuje CPG, Regatta 69 a Up to Vegas.
-- Zatím je propojeno **28 doložených kapel**; kompletní seznam 40 jmen se nepodařilo dohledat, proto 12 účinkujících zůstává otevřených. Nové profily **00231–00244**: Svině!, Protest, Mladé Rozlety, Pexeso, Taumaturgia, Regatta 69, CPG, Up to Vegas, Karavana, De Lorains Stray Bullets, Soupshop, Mum is Trunk, Los Pogos a Znouzectnost. Existující profily účinkujících byly doplněny o vazbu.
+- Zatím je propojeno **29 doložených kapel**; kompletní seznam 40 jmen se nepodařilo dohledat, proto 12 účinkujících zůstává otevřených. Nové profily **00231–00244**: Svině!, Protest, Mladé Rozlety, Pexeso, Taumaturgia, Regatta 69, CPG, Up to Vegas, Karavana, De Lorains Stray Bullets, Soupshop, Mum is Trunk, Los Pogos a Znouzectnost. Existující profily účinkujících byly doplněny o vazbu.
 - Zdrojové soubory `source_punk_island_2004.json`; ročníkový index `jsons/_index_event_2004.json`. Čítače: **244 kapel, 37 míst, 43 akcí celkem**.
 - Další ročník k rekonstrukci: Punk Island 2003. U roku 2004 zůstává otevřený úplný line-up 40 kapel.
 
@@ -443,3 +443,8 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zapsán event **Punk Island vol. 1**, 19. 7. 2002, Dobrohošť, event **00045**, venue **00037**. Oficiální koncertní archiv Zóny A potvrzuje Zónu A, Konflikt a Auróru. Úplný line-up ani vstupné se zatím nepodařilo dohledat; event proto obsahuje pouze tato tři potvrzená jména.
 - Nové profily nebyly potřeba; existující profily Zóna A 00185, Konflikt 00059 a Auróra 00122 byly doplněny o historickou vazbu.
 - Zdroj `source_punk_island_2002.json`; ročníkový index `jsons/_index_event_2002.json`. Čítače: **252 kapel, 37 míst, 45 akcí celkem**.
+
+
+### Doplnění line-upu 2004 – Le Lindows (2. 12. 2026)
+
+- Předfestivalové oznámení Vasárnap jmenuje navíc polskou kapelu **Le Lindows**; vytvořen profil **00253** a přidán do eventu 00043. Počet jmenovitě doložených účinkujících ročníku 2004 se zvýšil na **29 z avizovaných 40**. Zbývá dohledat dalších 11 jmen.
