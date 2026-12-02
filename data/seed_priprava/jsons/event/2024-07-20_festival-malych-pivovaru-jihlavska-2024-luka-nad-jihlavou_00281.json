@@ -1,0 +1,132 @@
+{
+  "type": "event",
+  "id": "00281",
+  "key": "event-festival-malych-pivovaru-jihlavska-2024-luka-nad-jihlavou",
+  "name": "Festival malých pivovarů Jihlavska 2024",
+  "event_type": "festival",
+  "date": "2024-07-20",
+  "date_from": "2024-07-20",
+  "date_to": "2024-07-20",
+  "city": "Luka nad Jihlavou",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00176",
+  "venue_key": "venue-areal-za-zdravotnim-strediskem-luka-nad-jihlavou-cz",
+  "price": "100 Kč",
+  "time_start": "14:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00899",
+      "band_key": "band-juric-paril-event-only",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2024-07-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00900",
+      "band_key": "band-withface-event-only",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2024-07-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00853",
+      "band_key": "band-hairy-groupies-event-only",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2024-07-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00901",
+      "band_key": "band-expani-event-only",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2024-07-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2024-07-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Festival malých pivovarů Jihlavska 2024 v areálu za zdravotním střediskem v Lukách nad Jihlavou. Oficiální kalendář městyse uvádí začátek ve 14:00, vstupné 100 Kč a pět kapel: Jurič Pařil, Withface, Hairy Groupies, ExPáni a XIII. století. Časy jednotlivých setů nejsou uvedeny."
+  },
+  "urls": [
+    {
+      "type": "municipal_event_listing",
+      "url": "https://luka22.cz/akce.php?akid=327"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://www.darkzin.cz/mista-cesko/areal-za-zdravotnim-strediskem/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://luka22.cz/akce.php?akid=327",
+      "note": "Oficiální kalendář městyse Luka nad Jihlavou uvádí sobotu 20. 7. od 14:00, vstupné 100 Kč a pět kapel: Jurič Pařil, Withface, Hairy Groupies, ExPáni a XIII. století.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "price",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/mista-cesko/areal-za-zdravotnim-strediskem/",
+      "note": "Profil místa potvrzuje areál za zdravotním střediskem, adresu náměstí 9. května 675 a GPS.",
+      "role": "secondary",
+      "supports": [
+        "venue_key"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/festivaly-cesko/festival-malych-pivovaru-jihlavska/",
+      "note": "Archiv festivalu uvádí ročník 2024 dne 20. 7. 2024 v Lukách nad Jihlavou.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_municipal_calendar_and_festival_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Všech pět účastí zůstává announced; nebyl nalezen individuální post-event důkaz. Časy setů nejsou zveřejněny v textovém programu a nejsou odhadovány."
+  ]
+}
