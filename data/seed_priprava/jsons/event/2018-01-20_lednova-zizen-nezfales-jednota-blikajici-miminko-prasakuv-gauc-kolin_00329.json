@@ -1,0 +1,118 @@
+{
+  "type": "event",
+  "id": "00329",
+  "key": "event-lednova-zizen-nezfales-jednota-kolin-blikajici-miminko-prasakuv-gauc-u-vodvarku-2018-01-20",
+  "name": "Lednová žízeň – U Vodvárků, Kolín",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2018-01-20",
+  "date_from": "2018-01-20",
+  "date_to": "2018-01-20",
+  "city": "Kolín",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00202",
+  "venue_key": "venue-u-vodvarku-kolin-cz",
+  "price": null,
+  "time_start": null,
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00004",
+      "band_key": "band-nezfales-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2018-01-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00029",
+      "band_key": "band-jednota-kolin",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2018-01-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00980",
+      "band_key": "band-blikajici-miminko-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2018-01-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00981",
+      "band_key": "band-prasakuv-gauc-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2018-01-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Koncertní archiv The Fialky uvádí 20. 1. 2018 v Kolíně, v klubu U Vodvárků, akci Lednová žízeň s kapelami Nežfaleš, Jednota Kolín, Blikající miminko a Prasákův Gauč. Vlastní Bandzone profil Prasákova Gauče zveřejnil živý záznam „Čekání“ a výslovně jej popisuje jako vystoupení na akci Lednová Žízeň v pivnici U Vodvárků v Kolíně. Přímé potvrzení vystoupení je proto u Prasákova Gauče; ostatní účasti zůstávají listed podle archivního line-upu."
+  },
+  "urls": [
+    {
+      "type": "played_concert_archive",
+      "url": "https://thefialky.cz/odehrane-koncerty/"
+    },
+    {
+      "type": "band_live_video",
+      "url": "https://bandzone.cz/prasakuvgauc/video/59089-cekani-prasakuv-gauc.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://thefialky.cz/odehrane-koncerty/",
+      "note": "Archiv odehraných koncertů The Fialky uvádí v lednu 2018: 20. 1., Kolín/U Vodvárků, Lednová žízeň; Nežfaleš, Jednota Kolín, Blikající miminko a Prasákův Gauč.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/prasakuvgauc/video/59089-cekani-prasakuv-gauc.html",
+      "note": "Vlastní Bandzone profil Prasákova Gauče označuje video „Čekání“ jako živé vystoupení z 20. 1. 2018 na akci Lednová Žízeň v Kolínské pivnici U Vodvárků.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "band_live_video_and_played_concert_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Třetí hrana větve přes Prasákův Gauč 00981. Přímý živý záznam potvrzuje vystoupení Prasákova Gauče; u ostatních kapel zůstává stav listed podle archivu koncertů.",
+    "Přesný začátek akce není v použitých zdrojích uveden."
+  ]
+}
