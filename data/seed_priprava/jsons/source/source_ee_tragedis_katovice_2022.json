@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-ee-tragedis-katovice-2022",
+    "url": "https://bandzone.cz/koncert/526836-2022-07-22-ee-klubovna-kluziste-katovice",
+    "domain": "bandzone.cz",
+    "title": "E!E a Tragedis – Klubovna Kluziště Katovice",
+    "source_type": "official_event_detail",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-ee-tragedis-klubovna-kluziste-katovice-2022-07-22",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Detail Bandzone uvádí E!E a Tragedis v Klubovně Kluziště Katovice dne 22. 7. 2022."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí E!E jako vystupující kapelu."
+      },
+      {
+        "entity_key": "band-tragedis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí Tragedis jako vystupující kapelu."
+      },
+      {
+        "entity_key": "venue-klubovna-kluziste-katovice-cz",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail koncertu uvádí Klubovnu Kluziště Katovice."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Bandzone u místa neuvádí přesnou adresu."
+  }
+]
