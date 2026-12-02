@@ -48,81 +48,9 @@
       "reissue": false
     },
     {
-      "year": 1990,
-      "title": "Uprostřed slov",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1991,
-      "title": "Nemilovaný svět",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1991,
-      "title": "Globus sampler",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 1991,
-      "title": "Roll Over Teplice",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 1993,
-      "title": "Hollywood",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1995,
-      "title": "Pohádky ze Zapotřebí",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1996,
-      "title": "Jaro Peklo Podzim Zima",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1999,
-      "title": "Uši",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2003,
-      "title": "Rybí tuk",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2005,
-      "title": "20 letů",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
       "year": 2005,
       "title": "Tříska",
       "format": "EP",
-      "reissue": false
-    },
-    {
-      "year": 2005,
-      "title": "Indies Records 2004 & Best of 15 Years",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 2010,
-      "title": "Jeskyně",
-      "format": "album",
       "reissue": false
     },
     {
@@ -132,64 +60,71 @@
       "reissue": false
     },
     {
-      "year": 2012,
-      "title": "Pohádek ze Zapotřebí znovuudělání fortelné",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2015,
-      "title": "Tři křížky",
-      "format": "album",
-      "reissue": false
-    },
-    {
       "year": 2016,
       "title": "Parník 1985",
       "format": "EP",
-      "reissue": false
-    },
-    {
-      "year": 2017,
-      "title": "Sestřih bratřih",
-      "format": "live recording",
-      "reissue": false
-    },
-    {
-      "year": 2018,
-      "title": "Kry",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2019,
-      "title": "Pět ran do čepice aneb Písně Krysáků",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2020,
-      "title": "Moravské setkání",
-      "format": "album",
       "reissue": false
     }
   ],
   "sources": [
     {
       "url": "https://uzjsmedoma.com/historie/",
-      "note": "Oficiální historie: vznik v Teplicích roku 1985, hudební směřování a vývoj sestavy."
+      "note": "Oficiální historie: vznik v Teplicích roku 1985, hudební směřování a vývoj sestavy.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     },
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2617-uz-jsme-doma/",
-      "note": "Česká televize – BIGBÍT: premiéra na Punkovém parníku v létě 1985, původní sestava, příchod členů F.P.B. a koncertní historie."
+      "note": "Česká televize – BIGBÍT: premiéra na Punkovém parníku v létě 1985, původní sestava, příchod členů F.P.B. a koncertní historie.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     },
     {
       "url": "https://www.czechmusic.net/band.php?id=348-Uz-jsme-doma",
-      "note": "CzechMusic Database: sestavy a diskografie včetně kompilací, živých nahrávek a EP."
+      "note": "CzechMusic Database: sestavy a diskografie včetně kompilací, živých nahrávek a EP.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "discography"
+      ]
     },
     {
       "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176",
-      "note": "Plakát Rockfestu 88: Už jsme doma uvedeni v programu Tvrdé jádro 1. 4. 1988."
+      "note": "Plakát Rockfestu 88: Už jsme doma uvedeni v programu Tvrdé jádro 1. 4. 1988.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     }
+  ],
+  "country_code": "CZ",
+  "website_url": "https://uzjsmedoma.com/",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "bandzone_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "city_id": null,
+  "genre_id": null,
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "high",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Diskografie je průběžná; do discography jsou ponechána pouze vydání s doloženým rokem a nosičem. Otevřené položky se doplní po ověření katalogů."
   ]
 }
