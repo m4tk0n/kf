@@ -1585,3 +1585,8 @@ Uživatel doplnil přepis plakátu s 28 položkami, 14 v pátek 19. 7. a 14 v so
 ## Deduplikace Mladé rozlety (2. 12. 2026)
 
 Profily `00056` a `00233` byly potvrzeny jako duplicitní záznamy jedné bratislavské kapely. Zachován kanonický profil `00056`, do něj sloučeny zdroje, první koncert a diskografické položky z profilu `00233`; event Punk Island vol. 3 (`00043`) byl přepojen na `00056`, duplicitní soubor i indexová položka `00233` odstraněny. Čítač zůstává monotónní `275`.
+
+
+## Bažant Pohoda 2002 – dokončení více-scénového programu (2. 12. 2026)
+
+Založen event `00046` **Bažant Pohoda 2002** a historické venue `00038` **Areál Pod Sokolicami + Výstavisko TMM**. Kompletní oficiální hudební program má 122 účinkujících na šesti scénách: Main 17, Blaupunkt 27, Durex 19, Kofola 23, Smint 18 a Kenvelo 18. Denní rozdělení ani časy nejsou v oficiálním archivu uvedeny, proto zůstávají nevyplněné. „ČS.S.R. párty“ je kontext programu, nikoli samostatná kapela; evidováni jsou Vrťo&Ivo. Vytvořeno 119 nových profilů (`00276`–`00394`), znovu použity existující Polemic `00132`, Slobodná Európa `00051` a Zóna A `00185`. Historický areál je oddělen od letiště používaného od roku 2004. Source profil `source_pohoda_2002.json` obsahuje 25 záznamů a 124 oficiálních vazeb (122 účinkujících + event + venue). Čítače: 394 kapel, 38 míst, 46 akcí, 2 turné. Produkční import neproveden. Další krok: pokračovat koncertními archivy Zóny A a Slobodné Európy do hloubky 3.
