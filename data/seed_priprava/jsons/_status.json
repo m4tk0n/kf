@@ -3,20 +3,20 @@
   "updated_at": "2026-12-02",
   "active_branch": {
     "root_entity_type": "band",
-    "root_entity_id": "00402",
-    "root_entity_key": "band-hrdinove-nove-fronty-cz",
-    "root_entity_name": "Hrdinové nové fronty",
+    "root_entity_id": "00061",
+    "root_entity_key": "band-pva-cz",
+    "root_entity_name": "P.V.A.",
     "max_depth": 3,
-    "last_completed": "Rozšířen Rockfest 87 o laureáty podle ČT24; založeny související profily Z kopce, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha, Precedens, Tři sestry, Jasná Páka a Minimální orchestr. Rockfest 88 převeden na festivalový celek se samostatným programem Tvrdé jádro. Doplněn také Ošklid 00422 jako spoluinterpret split alba Z kopce/Ošklid (1992), třetí hrana přes Z kopce. Přidány první koncerty třetí hrany: Laura a její tygři v Mostě 15. 1. 1986 (00079), Hudba Praha v Junior klubu Na Chmelnici v květnu 1984 (00080), Precedens v dubnu 1982 (00081); založeny venue 00058 a 00059. Doplněn také brněnský koncert Precedens z prosince 1982 (00082) a jeho zachovaný záznam v CD reedici Co nám zbejvá z roku 2013. Přidán první oficiální koncert Tří sester na jaře 1986 v Klubu 001 (00083), nové místo 00060 a třetí hrana přes předchozí projekty Spálená Tlumivka 00423 a Traktor 00424. Doplněny tři koncertní záznamy Radegastu z roku 1985: Valašské Meziříčí 00084, Havířov 00085 a Stará Lysá 00086.",
-    "next_step": "Dohledat další konkrétní koncerty laureátů Rockfestu 87, zejména Z kopce, Titanic, Betula Pendula, Precedens a Tři sestry; prověřit koncertní historii Spálené Tlumivky a Traktoru. Ověřit úplný program Rockfestu 87 a samostatný záznam Live in Pakul '87."
+    "last_completed": "Z existujícího profilu P.V.A. 00061 byla otevřena samostatná větev. Zpracovány dva doložené festivaly roku 2026: PUNKOVÝ ŽNĚ vol.3 v Žerovicích (event 00087, venue 00061) a Něcobraní v Plzni-Božkově (event 00088, venue 00062). Doplněno 13 souvisejících hudebních profilů 00425–00437 a jejich vazby na oba programy. PVA profil rozšířen o současnou sestavu, doložené nahrávky 2016, 2020 a 2021 a koncertní odkazy. HNF větev zůstává v seedu beze změny a je pozastavena.",
+    "next_step": "Pokračovat archivem P.V.A. na Plzeňské hudbě: projít odehrané koncerty 2010–2026 a festivaly 2010–2026, kontrolovat duplicity v ročních event indexech, doplňovat celé line-upy, kapely a fyzická místa. Po zpracování prvních dvou festivalů navázat třetí hranou přes nové prioritní punkové kapely a jejich doložené koncerty. Nepřekročit 3 hrany od P.V.A."
   },
   "counts": {
-    "bands": 422,
-    "last_band_id": "00424",
-    "venues": 60,
-    "last_venue_id": "00060",
-    "events": 86,
-    "last_event_id": "00086",
+    "bands": 435,
+    "last_band_id": "00437",
+    "venues": 62,
+    "last_venue_id": "00062",
+    "events": 88,
+    "last_event_id": "00088",
     "tours": 2,
     "last_tour_id": "00002"
   },
@@ -36,6 +36,10 @@
     "Junior klub Na Chmelnici: historická adresa Koněvova 219 je ověřena; dnešní název ulice Hartigova.",
     "Ošklid: doložen pouze jako spoluinterpret split alba se Z kopce v roce 1992; samostatná historie, sestava a další nahrávky nejsou ověřeny.",
     "Tři sestry: první oficiální koncert v Klubu 001 je doložen pouze pro jaro 1986, přesný den není znám; soukromý večírek Hollywood I v létě 1985 není veřejný koncert.",
-    "Spálená Tlumivka a Traktor: existence a personální vazby na Tři sestry jsou doloženy, samostatné koncertní události zatím ne."
+    "Spálená Tlumivka a Traktor: existence a personální vazby na Tři sestry jsou doloženy, samostatné koncertní události zatím ne.",
+    "P.V.A.: Plzeňská hudba eviduje další odehrané koncerty v letech 2010–2026 a festivaly 2010–2026; zatím byly zpracovány pouze PUNKOVÝ ŽNĚ vol.3 a Něcobraní 2026.",
+    "P.V.A.: ověřit úplnost diskografie proti Bandzone (profil uvádí 45 vydání), CS Music a dalším katalogům; nově doplněná alba 2016, 2020 a 2021 jsou první potvrzená rozšíření.",
+    "Letní parket Žerovice: přesná adresa a fyzická identita areálu nejsou potvrzeny; ponecháno event_listing_only.",
+    "Něcobraní 2026: městský kalendář a Plzeňská hudba uvádějí stejnou akci; divadelní společnost DIPOLD je uvedena v popisu, nikoli mezi kapelami."
   ]
 }
