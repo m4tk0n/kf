@@ -1746,3 +1746,13 @@ Ověřeno proti profilu P.V.A. v Plzeňské hudbě: https://www.plzenskahudba.cz
 Aktuální čítače v _counters.json: 506 kapel, 92 míst, 136 akcí, 2 turné. Všechny záznamy zůstávají pending. Produkční import neproveden.
 
 Další krok: projít koncertní archivy účinkujících z eventů 00126–00136 v limitu tří hran, přednostně Důležitá in Formace a Nízká úroveň; potom samostatně zpracovat festivalové záznamy P.V.A. z let 2010–2024 a ověřit, které festivaly už mají eventové profily.
+
+### P.V.A. – třetí hrana přes Důležitou in Formaci (2. 12. 2026)
+
+Z eventu 00127 (P.V.A. + Důležitá in Formace, Depo 2015, 14. 8. 2020) pokračuje třetí hrana přes archiv Důležité in Formace. Zapsán event 00137: 15. 2. 2020, Podbrdská hospoda, Těně, Do Konce?, Důležitá in Formace a Nízká úroveň, začátek 20:00. Line-up, datum, místo a čas jsou křížově potvrzeny archivem Do Konce?, archivem Důležité in Formace a archivem samotného místa.
+
+Nový profil Do Konce? 00507 (Rokycany, punk rock) a místo Podbrdská hospoda 00093; přesná adresa zůstává neznámá. Důležitá in Formace 00498 a Nízká úroveň 00080 jsou znovu použity. Source profil source_pva_branch_dulezita-in-formace_2020.json obsahuje tři archivní důkazy a konkrétní vazby.
+
+Čítače: 507 kapel, 93 míst, 137 akcí, 2 turné. Všechny nové záznamy zůstávají pending. Produkční import neproveden.
+
+Další krok: pokračovat třetí hranou přes Nízkou úroveň 00080 z eventu 00129 (21. 8. 2021, U Pardála), prohledat její archivy koncertů 2020–2024 a deduplikovat proti existujícím eventům.
