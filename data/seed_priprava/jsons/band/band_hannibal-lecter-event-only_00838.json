@@ -5,28 +5,72 @@
   "identity_id": "00838",
   "name": "Hannibal Lecter",
   "aliases": [],
-  "city": null,
+  "city": "Kojetín",
   "country": "CZ",
-  "formed": null,
-  "genres": [],
-  "classification": "event_only",
+  "formed": 1997,
+  "genres": [
+    "nu-metal",
+    "hardcore"
+  ],
+  "classification": "unclassified",
   "urls": [
     {
-      "type": "event_listing",
-      "url": "https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png"
+      "type": "bandzone",
+      "url": "https://bandzone.cz/hanniballecter?at=info"
+    },
+    {
+      "type": "website",
+      "url": "http://hannibal-lecter.cz"
     }
   ],
   "logo_url": null,
   "description": {
     "period": null,
-    "text": "Profil založen pro doložené zařazení do oficiálního finálního harmonogramu Festu Pod Parou 2022 na Bojišti v Trutnově. Samostatná identifikační historie, původ, žánr a koncertní činnost nebyly v této výzkumné jednotce samostatně ověřeny."
+    "text": "Česká nu-metal/hardcore kapela z Kojetína, aktivní od roku 1997. První sestavu tvořili zpěvák a kytarista Lukáš, baskytarista Zed a bubeník David. Demo Departure from Normal nahrála v červnu 1998. Po rozpadu v roce 2002 se po dvouleté pauze obnovila; v roce 2006 vydala stejnojmenné CD, v roce 2009 In The Same Rings a v roce 2013 Avenue to Emptiness. V roce 2019 obnovila pětičlennou sestavu; zdroje uvádějí Matyho Buriánka (bicí) a Vojtu Knapa (kytara). Bandzone lokalizuje profil jako „Hell“, ale dobový tiskový zdroj a kontakt v profilu ukazují na Kojetín; lokalizace je proto opravena na Kojetín."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 1998,
+      "title": "Departure from Normal",
+      "format": "demo cassette",
+      "reissue": false
+    },
+    {
+      "year": 2006,
+      "title": "Hannibal Lecter",
+      "format": "studio album",
+      "reissue": false
+    },
+    {
+      "year": 2009,
+      "title": "In The Same Rings",
+      "format": "studio album",
+      "reissue": false
+    },
+    {
+      "year": 2013,
+      "title": "Avenue to Emptiness",
+      "format": "studio album",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png",
       "note": "Oficiální finální harmonogram pořadatele uvádí kapelu v programu Festu Pod Parou 2022; zdroj dokládá plánované zařazení a čas setu, nikoli jeho skutečné odehrání."
+    },
+    {
+      "url": "https://bandzone.cz/hanniballecter?at=info",
+      "note": "Kapelní profil uvádí vznik 1997, historii, diskografii, oficiální web a kontakt."
+    },
+    {
+      "url": "https://podparou.cz/novinky/detail/id/2368",
+      "note": "Pořadatel uvádí historii kapely od roku 1997 a její zařazení do programu FPP 2022."
+    },
+    {
+      "url": "https://metalbreath.cz/PDF/MB42.pdf#page=7",
+      "note": "Dobová recenze dema Departure From Normal (1998) označuje Hannibal Lecter jako kojetínské trio a uvádí dobový kontakt v Kojetíně."
     }
   ],
   "status": "pending",
