@@ -1729,3 +1729,20 @@ Zapsáno pět koncertů `00113`–`00117`, sedm profilů účinkujících `00485
 ### P.V.A. – koncertní archiv 2018–2019
 
 Zapsáno osm koncertů `00118`–`00125`, deset profilů účinkujících `00492`–`00501` a sedm míst `00083`–`00089`. Další krok: koncerty P.V.A. 2020–2024.
+
+
+### P.V.A. – koncertní archiv 2020–2024 (2. 12. 2026)
+
+Zpracována další část archivu Plzeňské hudby: 11 odehraných koncertů P.V.A. z let 2020–2024, eventy 00126–00136. Všechny mají zapsané datum, line-up, místo a začátek; tam, kde archiv údaj neuvádí, zůstává null. Propojena existující místa i profily kapel, nové profily vznikly jen pro dosud neevidované účinkující. Source profil source_pva_archive_concerts_2020_2024.json eviduje archivní URL a jednotlivé vazby na všech 11 akcí.
+
+- 2020: 11. 1. Divadlo pod lampou (25 let P.V.A., 20:00); 14. 8. Depo 2015 (Důležitá in Formace + P.V.A., 19:00).
+- 2021: 25. 6. Hostinec Pod Kopcem (P.V.A. + Taras Bullba, 19:30); 21. 8. U Pardála (Kullt Sklla, Nízká úroveň, P.V.A., Zputnik, 17:00); 27. 8. Zelenohorská pošta (Life Inside Out, P.V.A., Sex Deviants, 18:00); 15. 9. Truhlářská ulice (P.V.A. + Znouzectnost, 19:00).
+- 2022: 26. 3. Mashtal pub (P.V.A., Prášek proti blbosti, Taktika kyselejch hroznů, 19:00); 22. 4. Divadlo pod lampou (Kohout plaší smrt, P.V.A., Sex Deviants, 19:00).
+- 2023: 6. 1. Divadlo pod lampou (Flaška visočini, P.V.A., Rough Religion, 20:00); 29. 9. Divadlo pod lampou (Kohout plaší smrt, P.V.A., Sex Deviants, 19:00).
+- 2024: 21. 6. Hostinec Pod Kopcem (Cheers!, P.V.A., Purple Mango, 20:00).
+
+Ověřeno proti profilu P.V.A. v Plzeňské hudbě: https://www.plzenskahudba.cz/kapely.php?detail=962. Doplňková kontrola archivů účinkujících ukazuje další rozšiřitelné větve v hloubce 3: Důležitá in Formace (https://www.plzenskahudba.cz/kapely.php?detail=6265) a Nízká úroveň (https://www.plzenskahudba.cz/kapely.php?detail=4413). Zatím z těchto archivů nejsou do seed eventů přidávány další koncerty; je třeba projít konkrétní vazby a deduplikovat je proti existujícím eventům.
+
+Aktuální čítače v _counters.json: 506 kapel, 92 míst, 136 akcí, 2 turné. Všechny záznamy zůstávají pending. Produkční import neproveden.
+
+Další krok: projít koncertní archivy účinkujících z eventů 00126–00136 v limitu tří hran, přednostně Důležitá in Formace a Nízká úroveň; potom samostatně zpracovat festivalové záznamy P.V.A. z let 2010–2024 a ověřit, které festivaly už mají eventové profily.
