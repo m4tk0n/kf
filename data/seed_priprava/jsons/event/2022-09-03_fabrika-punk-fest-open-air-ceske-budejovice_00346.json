@@ -1,0 +1,145 @@
+{
+  "type": "event",
+  "id": "00346",
+  "tour_id": null,
+  "key": "event-fabrika-punk-fest-open-air-ceske-budejovice-2022-09-03",
+  "name": "Fabrika Punk Fest Open Air 2022",
+  "event_type": "festival",
+  "date": "2022-09-03",
+  "date_from": "2022-09-03",
+  "date_to": "2022-09-03",
+  "city": "České Budějovice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00015",
+  "venue_key": null,
+  "price": "350 Kč (předprodej)",
+  "time_start": "17:30",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-09-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00989",
+      "band_key": "band-exni-to-cz",
+      "name": "Exni!To",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-09-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00991",
+      "band_key": "band-klauni-cz",
+      "name": "Klauni",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-09-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00990",
+      "band_key": "band-no-more-hiroshima-cz",
+      "name": "No More Hiroshima",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-09-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-09-03",
+    "text": "Jednodenní punkový festival v MC Fabrika v Českých Budějovicích. Darkzin uvádí začátek akce v 17:30 a předprodej 350 Kč; ticketingový záznam uvádí začátek 18:00. Line-up tvoří Plexis, Exni!To, Klauni a No More Hiroshima. Rozdíl mezi uvedenými začátky je zachován jako nejistota; účasti jsou zatím announced."
+  },
+  "urls": [
+    {
+      "type": "ticketing",
+      "url": "https://xticket.cz/koncert-festival/894-fabrika-punk-fest-open-air-2022"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/fabrika-punk-fest-2022/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://xticket.cz/koncert-festival/894-fabrika-punk-fest-open-air-2022",
+      "note": "Ticketingový záznam uvádí 3. 9. 2022 v 18:00, MC Fabrika České Budějovice a line-up Plexis, Exni!To, Klauni a No More Hiroshima.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/fabrika-punk-fest-2022/",
+      "note": "Archivní detail uvádí 3. 9. 2022, MC Fabrika, Jeronýmova 6, začátek 17:30, line-up čtyř kapel a předprodej 350 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "price",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/exnito?at=info",
+      "note": "Profil Exni!To potvrzuje identitu kapely.",
+      "role": "primary",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/klauni",
+      "note": "Profil Klauni potvrzuje identitu kapely z Českých Budějovic.",
+      "role": "primary",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://nomorehiroshima.bandcamp.com/",
+      "note": "Bandcamp potvrzuje identitu No More Hiroshima ze Strakonic.",
+      "role": "primary",
+      "supports": [
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "ticketing_and_archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Čas zahájení se mezi zdroji liší (17:30 a 18:00); nepřevádět automaticky na přesný čas vystoupení Plexis.",
+    "Odehrání jednotlivých setů zatím není nezávisle potvrzeno."
+  ]
+}
