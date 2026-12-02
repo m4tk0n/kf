@@ -115,6 +115,54 @@
         "description",
         "concert_history"
       ]
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=6",
+      "role": "secondary",
+      "note": "Dobová reportáž z Jarocinu 1986/87 uvádí kapelu DER SOS FOSGEN a výslovně ji označuje jako skupinu s pražským jmenovcem. Jde o doklad existence historického názvu a současně varování před automatickým ztotožněním s pražskou skupinou; identita pražského jmenovce není v textu vysvětlena.",
+      "supports": [
+        "identity_disambiguation",
+        "historical_name"
+      ]
+    },
+    {
+      "url": "https://pmdk-otwock.pl/",
+      "role": "official",
+      "note": "Oficiální web Powiatowego Młodzieżowego Domu Kultury uvádí, že Sos Fosgen je spojen s Otwockem od vzniku v roce 1984; oznamuje návratový koncert 12. 12. 2026.",
+      "supports": [
+        "historical_name",
+        "origin",
+        "city"
+      ]
+    },
+    {
+      "url": "https://www.przegladotwocki.pl/wydarzenie/1653,koncert-zespolu-sos-fosgen-w-pmdk-w-otwocku",
+      "role": "secondary",
+      "note": "Článek PMDK potvrzuje, že Sos Fosgen je spojen s Otwockem od počátku, tedy od roku 1984; 12. 12. 2026 se vrací po jedenácti letech do PMDK.",
+      "supports": [
+        "historical_name",
+        "origin",
+        "city"
+      ]
+    },
+    {
+      "url": "https://punkoirarerecording.net/",
+      "role": "secondary",
+      "note": "Archiv raritních punkových nahrávek uvádí položku DER SOS FOSGEN – demo 86 Jarocin tape; podporuje existenci nahrávky, nikoli úplnou diskografii či přesnou sestavu.",
+      "supports": [
+        "historical_name",
+        "discography_context"
+      ]
+    },
+    {
+      "url": "https://independentzambrow.blogspot.com/2026/07/index-zespoow-o-o-p-q-r-s-s.html",
+      "role": "secondary",
+      "note": "Polský historický index uvádí SOS FOSGEN aka DER SOS FOSGEN (Otwock); jde o další identifikační stopu, kterou je vhodné ověřit proti dobovým zdrojům.",
+      "supports": [
+        "historical_name",
+        "city",
+        "aliases"
+      ]
     }
   ],
   "notes": [
@@ -124,7 +172,10 @@
     "Rok vzniku, kompletní sestava, úplná diskografie a přesný první koncert zůstávají otevřené.",
     "Údaje o vzniku na přelomu 2022/2023, prvních koncertech v roce 2023, zakladateli Dominiku „Pudinkovi“ Sikorovi a rozhovorech The Punkavec č. 2 a č. 10 byly dodány uživatelem; zatím nejsou podloženy veřejně dostupným přímým odkazem.",
     "Tvrzení o environmentálním aktivismu Dominika Sikory v Indonésii a projektech na ochranu mořských želv je výzkumný bod; osobní aktivity nepřevádět na samostatné entity bez zdrojů.",
-    "Změny sestavy na postu kytaristy jsou doložitelné pouze obecně; jména a časové úseky členů zůstávají neověřené."
+    "Změny sestavy na postu kytaristy jsou doložitelné pouze obecně; jména a časové úseky členů zůstávají neověřené.",
+    "Nový historický nález: SOS Fosgen / Der Sos Fosgen z Otwocku (Polsko) je doložen jako kapela vzniklá v roce 1984; nejde o současný pražský Fosgen založený podle uživatelského podkladu až 2022/2023.",
+    "Dobová reportáž Mašurkovské podzemné 1/87 píše o Der Sos Fosgen a výslovně zmiňuje jeho pražského jmenovce. To naznačuje, že v 80. letech existovala vedle otwocké kapely ještě samostatná pražská skupina stejného nebo podobného jména; její identita zatím není určena. Tyto historické entity neslučovat.",
+    "Polská kapela SOS Fosgen je mimo geografický rozsah hlavního CZ/SK koncertního seedu; zatím je vedena pouze jako důkazní stopa pro rozlišení jmen, bez založení samostatného band/event profilu."
   ],
   "lineup": [
     {
