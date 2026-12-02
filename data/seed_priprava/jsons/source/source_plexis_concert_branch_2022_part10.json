@@ -685,5 +685,112 @@
         "evidence": "Festivalový detail uvádí 23.–26. 6. 2022, Spálené Poříčí, časy 12:00–23:59 a ceny 900–2100 Kč."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-basinfirefest-2022-cancelled-lineup",
+    "url": "https://buyer-api.darkzin.cz/historie-festivalu/historie-basinfirefest/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Historie Basinfirefestu – line-up 2021+2022 a zrušená vystoupení",
+    "source_type": "festival_history_and_cancellations",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-basinfirefest-2020-2021-2022-spalene-porici-2022-06-23",
+        "entity_type": "event",
+        "field_name": "bands;cancellations",
+        "evidence": "Historie uvádí line-up 2021+2022 a 15 zrušených vystoupení; Ferat je v rozporu s oficiálním denním rozpisem."
+      },
+      {
+        "entity_key": "band-p-o-d-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "P.O.D. je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-steel-panther-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Steel Panther je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-haken-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Haken je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-unleash-the-archers-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Unleash the Archers je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-riverside-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Riverside je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-pipes-and-pints-unknown",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Pipes and Pints je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-krucipusk-cz",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Krucipüsk je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-walda-gang-cz",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Walda Gang je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-doga-cz",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Doga je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-kurtizany-z-25-avenue-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Kurtizány z 25. Avenue je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-steel-engraved-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Steel Engraved je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-bohemian-metal-rhapsody-cz",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Bohemian Metal Rhapsody je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-nvu-cz",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "N.V.Ú. je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-frozen-poppyhead-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Frozen Poppyhead je v historii festivalu výslovně uveden mezi zrušenými vystoupeními."
+      },
+      {
+        "entity_key": "band-ferat-event-only",
+        "entity_type": "band",
+        "field_name": "event_participation;status",
+        "evidence": "Historie uvádí Ferat jako zrušené vystoupení, zatímco oficiální rozpis 25. 5. 2022 jej uvádí ve čtvrtečním programu; rozpor není rozhodnut."
+      }
+    ]
   }
 ]
