@@ -1596,3 +1596,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00149`: Hudební klub Ponorka, Podkrušnohorská 1720, 436 06 Litvínov, otevřen 12. 6. 2010; oficiální web a Citadela potvrzují, že jde o samostatný klub v podzemí komplexu.
 - Nový event-only profil `00780` George: identita a původ nejsou ověřeny; další historie se nerozšiřuje.
 - Source profil: `source_ee_ponorka_litvinov_2022.json`. Produkční import neproveden.
+
+
+## Punkrock na Hřebíkárně – Chomutov (2. 12. 2026)
+
+- Event `00234`: Punkrock na Hřebíkárně 2022, 17. 6. 2022, areál Hřebíkárna, Chomutov (`00150`), 15:30–22:00.
+- Detail koncertu Bandzone uvádí kompletní line-up a časy: Dilemma in Cinema 16:15–17:00, Volant 17:30–18:15, Znouzectnost 18:45–19:30, Totální nasazení 20:00–20:45, E!E 21:15–22:00. Kronika města Chomutova potvrzuje, že se akce uskutečnila.
+- Nové venue `00150`: Hřebíkárna Chomutov, Bezručova 5877, 430 03 Chomutov; oficiální kontakt a městská kronika potvrzují adresu a kulturní využití areálu.
+- Opraven chybný odkaz na Znouzectnost: správný profil je `00009` (`band-znouzectnost-cz`), nikoli `00011` (Vision Days). V indexu existuje i duplicitní profil Znouzectnosti `00244`; pro event byl zvolen starší profil `00009` s více zdroji, duplicita zůstává k auditu.
+- Event status occurred; všech pět účastí confirmed_performed.
+- Source profil: `source_punkrock_hrebikarna_2022.json`. Produkční import neproveden.
