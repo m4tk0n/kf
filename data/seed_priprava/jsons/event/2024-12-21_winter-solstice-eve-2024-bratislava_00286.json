@@ -1,0 +1,101 @@
+{
+  "type": "event",
+  "id": "00286",
+  "key": "event-winter-solstice-eve-2024-bratislava",
+  "name": "Winter Solstice Eve 2024 – XIII. století, Orkrist, Galadriel, Talebringer",
+  "event_type": "concert",
+  "date": "2024-12-21",
+  "date_from": "2024-12-21",
+  "date_to": "2024-12-21",
+  "city": "Bratislava",
+  "country": "SK",
+  "country_code": "SK",
+  "venue_id": "00005",
+  "venue_key": "venue-majestic-music-club",
+  "price": "18 € (předprodej); studenti 10 € na místě",
+  "time_start": "19:00",
+  "event_status": "unknown",
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2024-12-21",
+      "time_start": "21:40",
+      "time_end": "23:10",
+      "time_play": "21:40–23:10",
+      "status": "announced"
+    },
+    {
+      "id": "00903",
+      "band_key": "band-orkrist-sk",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2024-12-21",
+      "time_start": "20:25",
+      "time_end": "21:20",
+      "time_play": "20:25–21:20",
+      "status": "announced"
+    },
+    {
+      "id": "00258",
+      "band_key": "band-galadriel-sk",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2024-12-21",
+      "time_start": "19:20",
+      "time_end": "20:00",
+      "time_play": "19:20–20:00",
+      "status": "announced"
+    },
+    {
+      "id": "00904",
+      "band_key": "band-talebringer-sk",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2024-12-21",
+      "time_start": "18:30",
+      "time_end": "18:55",
+      "time_play": "18:30–18:55",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Oficiální klubová stránka uvádí 21. 12. 2024 od 19:00 a hlavní účinkující XIII. století, Orkrist a Galadriel. Detailní návštěvnický program Hapsy uvádí doplněnou kapelu Talebringer a přesné časy setů: Talebringer 18:30–18:55, Galadriel 19:20–20:00, Orkrist 20:25–21:20, XIII. století 21:40–23:10. Oficiální čas začátku 19:00 a faktický začátek hudebního programu 18:30 jsou odlišné typy času."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://majestic.sk/event-detail/65acf90ba2ec3d032c9aa958/?lang=sk_SK"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://majestic.sk/event-detail/65acf90ba2ec3d032c9aa958/?lang=sk_SK",
+      "note": "Oficiální klubová stránka uvádí 21. 12. 2024 od 19:00 a hlavní účinkující XIII. století, Orkrist a Galadriel. Detailní návštěvnický program Hapsy uvádí doplněnou kapelu Talebringer a přesné časy setů: Talebringer 18:30–18:55, Galadriel 19:20–20:00, Orkrist 20:25–21:20, XIII. století 21:40–23:10. Oficiální čas začátku 19:00 a faktický začátek hudebního programu 18:30 jsou odlišné typy času.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price",
+        "event_status"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "detailed_event_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Oficiální klubová stránka potvrzuje hlavní trojici kapel; doplnění Talebringer a časový rozpis vycházejí z podrobného návštěvnického programu Hapsy.",
+    "Všechny čtyři účasti zůstávají announced; nebyl nalezen individuální post-event důkaz."
+  ]
+}
