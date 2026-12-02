@@ -1,0 +1,31 @@
+[
+  {
+    "type": "source",
+    "key": "source-plexis-october-november-2022",
+    "url": "https://buyer-api.darkzin.cz/shlednute-kapely/plexis/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Plexis – archiv událostí 2022",
+    "source_type": "artist_event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-00362-plexis-biolit-nizka-uroven-vrhavec-2022-11-11",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start;price",
+        "evidence": "Archivní detail uvádí koncert Plexis dne 2022-11-11 v Vrhaveč od 20:00."
+      },
+      {
+        "entity_key": "event-00363-plexis-jablunkov-2022-2022-11-18",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start;price",
+        "evidence": "Archivní detail uvádí koncert Plexis dne 2022-11-18 v Jablunkov od 20:00."
+      },
+      {
+        "entity_key": "event-00364-plexis-proti-smeru-frydek-mistek-2022-11-19",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start;price",
+        "evidence": "Archivní detail uvádí koncert Plexis dne 2022-11-19 v Frýdek-Místek od 20:00."
+      }
+    ]
+  }
+]
