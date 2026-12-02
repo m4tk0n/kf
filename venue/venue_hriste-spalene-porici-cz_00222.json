@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "id": "00222",
+  "name": "Hřiště Spálené Poříčí",
+  "city": "Spálené Poříčí",
+  "country": "CZ",
+  "address": "Spálené Poříčí 510, Spálené Poříčí, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Festivalový areál na hřišti ve Spáleném Poříčí. Archivní detail Basinfirefestu uvádí adresu Spálené Poříčí 510."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+      "note": "Archivní detail uvádí hřiště Spálené Poříčí, adresu Spálené Poříčí 510.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
