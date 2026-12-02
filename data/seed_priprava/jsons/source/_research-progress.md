@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 469 | `00471` |
-| Místa | 73 | `00073` |
-| Akce 2025 | 11 | `00099` |
+| Kapely | 477 | `00479` |
+| Místa | 78 | `00078` |
+| Akce 2010–2011 | 8 | `00107` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=471`, `venue=73`, `event=99`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=479`, `venue=78`, `event=107`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -789,3 +789,20 @@ Další krok: ověřit tři festivaly P.V.A. z roku 2025 – Raven Fest, Měchol
 Doplněno 22 profilů účinkujících `00450`–`00471` a 3 místa `00071`–`00073`. U Benjaming´s Clan byl vytvořen samostatný profil; neztotožňovat jej s Benjaming Band `00182`. U Znouzectnosti v koncertu `00093` je použita kanonická vazba na bohatší profil `00009` (`band-znouzectnost-cz`), nikoli stručný duplicitní profil `00244`. Source profily: `source_pva_archive_concerts_2025.json`, `source_pva_festivals_2025.json`.
 
 **Další krok:** starší koncerty P.V.A. 2010–2024, začít obdobím 2010–2013; následně festivaly 2010–2024.
+
+
+### Archiv P.V.A. – koncerty 2010–2011
+
+Zapsáno osm koncertů z archivu Plzeňské hudby:
+- `00100` – 11. 9. 2010, Areál ZŠ Podmostní, Plzeň; Adult Misery (AM), P.V.A., Taras Bullba; 20:00.
+- `00101` – 27. 10. 2010, Coffee shop, Nepomuk; P.V.A.; 21:00.
+- `00102` – 29. 1. 2011, Watt Music Club, Plzeň; Adolpho, Infuzze, P.V.A., Taras Bullba; 21:00.
+- `00103` – 23. 4. 2011, Watt Music Club, Plzeň; A bude hůř, Delusion, Košutka Hills, Oběti doby, P.V.A., Zputnik, Žádnej strach; 20:00.
+- `00104` – 27. 8. 2011, Skatepark Lipky, Horažďovice; Muerta Mente, P.V.A., Snail; 17:00; archivní poznámka Babí léto 6.
+- `00105` – 27. 9. 2011, U Mrože, Plzeň; P.V.A., Taras Bullba; 19:00.
+- `00106` – 1. 10. 2011, Divadlo pod lampou, Plzeň; P.V.A., SAS, Vyčůrat a spát; 21:00.
+- `00107` – 27. 10. 2011, Coffee shop, Nepomuk; P.V.A.; 21:00.
+
+Doplněno 8 profilů kapel `00472`–`00479` a 5 míst `00074`–`00078`. Profil Adolpho `00462` byl doplněn o world music a Plzeň podle jeho profilu v katalogu. **Žádnej strach** `00479` je samostatná kapela a nesmí být sloučena se **Žádnej stres** `00028`. Roční indexy: `_index_event_2010.json` a `_index_event_2011.json`. Source profil: `source_pva_archive_concerts_2010_2011.json`.
+
+Další krok: koncerty P.V.A. 2012–2013 (`7. 1. 2012`, `28. 4. 2012`, `12. 10. 2012`, `3. 5. 2013`, `26. 10. 2013`).
