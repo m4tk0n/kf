@@ -1,0 +1,80 @@
+{
+  "type": "event",
+  "id": "00331",
+  "key": "event-tpca-beat-festival-prasakuv-gauc-kolin-2017-07-22",
+  "name": "TPCA Beat festival 2017 – Kmochův ostrov, Kolín",
+  "event_type": "festival",
+  "tour_id": null,
+  "date": "2017-07-22",
+  "date_from": "2017-07-22",
+  "date_to": "2017-07-22",
+  "city": "Kolín",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00205",
+  "venue_key": "venue_kmochuv-ostrov-kolin-cz",
+  "price": null,
+  "time_start": null,
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00981",
+      "band_key": "band-prasakuv-gauc-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-07-22",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "TPCA Beat festival se konal v sobotu 22. 7. 2017 na Kmochově ostrově v Kolíně. Prasákův Gauč soutěžil mezi osmi regionálními kapelami a zvítězil. Zpětná fotoreportáž uvádí soutěž a vítěze; úplný seznam všech osmi soutěžících kapel nebyl v použitém zdroji uveden."
+  },
+  "urls": [
+    {
+      "type": "post_event_report",
+      "url": "https://www.svoboda.info/galerie/party/foto_tpca-beat-fest-objektivem-poucniho-fotografa/"
+    },
+    {
+      "type": "organizer_archive",
+      "url": "https://www.toyotacz.com/pro-region/nase-cile/page/24/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.svoboda.info/galerie/party/foto_tpca-beat-fest-objektivem-poucniho-fotografa/",
+      "note": "Fotoreportáž z 24. 7. 2017 uvádí, že TPCA Beat festival se konal v sobotu 22. 7. na Kmochově ostrově v Kolíně; Prasákův Gauč zvítězil v soutěži osmi regionálních kapel.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://www.toyotacz.com/pro-region/nase-cile/page/24/",
+      "note": "Archiv pořadatele Toyota potvrzuje TPCA Beat festival 2017 a umístění hlavního pódia v amfiteátru Kmochova ostrova v Kolíně.",
+      "role": "secondary",
+      "supports": [
+        "venue_key",
+        "event_type"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "post_event_report_and_organizer_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Prasákův Gauč je potvrzen jako soutěžící a vítěz regionální soutěže; přesný čas jeho vystoupení není znám."
+  ]
+}
