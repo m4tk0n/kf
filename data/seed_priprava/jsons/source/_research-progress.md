@@ -2691,3 +2691,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Oficiální pořadatel 21. 5. oznámil zdravotní indispozici frontmana Pirates Of The Pubs a jejich náhradu Zputnikem; Pirates jsou v eventu `not_performed` pro 21. 5., Zputnik `announced`. Ešus zahájil sobotní program v 13:10.
 - Místo `00231` bylo ověřeno jako fotbalové hřiště u Erpetu / fotbalové hřiště SK Smíchov, Strakonická 510/6; GPS 50.0643164, 14.4109658.
 - Přidán source `source_plexis_concert_branch_2022_part13.json`. Čítače: band 1072, venue 231, event 365. Produkční import neproveden.
+
+
+## Doplnění Basinfirefest 2022 – zrušená vystoupení
+
+- Ověřen samostatný historický přehled Basinfirefestu: vedle line-upu 2021+2022 uvádí 15 zrušených vystoupení.
+- Do eventu `00353` doplněno 14 zrušených kapel jako `not_performed`: P.O.D. `01073`, Steel Panther `01074`, Haken `01075`, Unleash the Archers `01076`, Riverside `01077`, Pipes and Pints `00744`, Krucipüsk `00912`, Walda Gang `00940`, Doga `00876`, Kurtizány z 25. Avenue `01078`, Steel Engraved `01079`, Bohemian Metal Rhapsody `00960`, N.V.Ú. `00127`, Frozen Poppyhead `01080`.
+- Ferat `01018` je rozporuplný: historie jej řadí mezi zrušené, oficiální jednodenní program z 25. 5. 2022 jej uvádí ve čtvrtečním programu. Stav ponechán `announced`, rozpor zaznamenán.
+- Plexis zůstává `announced`: historický line-up jej uvádí, oficiální denní rozpis nikoli. Není nalezen nezávislý doklad skutečného vystoupení.
+- Přidáno 8 event-only profilů `01073–01080` a source `source-basinfirefest-2022-cancelled-lineup`. Čítač kapel zvýšen na 1080. Produkční import neproveden.
