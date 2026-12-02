@@ -1,0 +1,118 @@
+{
+  "type": "event",
+  "id": "00366",
+  "tour_id": null,
+  "key": "event-00366-punk-loves-the-holiday-2022-vol-xv-2022-08-20",
+  "name": "Punk Loves The Holiday 2022 (vol. XV)",
+  "event_type": "festival",
+  "date": "2022-08-20",
+  "date_from": "2022-08-20",
+  "date_to": "2022-08-20",
+  "city": "Karlovy Vary",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00232",
+  "venue_key": null,
+  "price": "150 Kč",
+  "time_start": "16:30",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00011",
+      "band_key": "band-vision-days",
+      "name": "Vision Days",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-08-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00023",
+      "band_key": "band-plesnivy-fazole",
+      "name": "Plesnivý Fazole",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-08-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00080",
+      "band_key": "band-nizka-uroven-cz",
+      "name": "Nízká úroveň",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-08-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01081",
+      "band_key": "band-vypity-lahvace-event-only",
+      "name": "Vypitý Lahváče",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-08-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00768",
+      "band_key": "band-zasekly-stroje-cz",
+      "name": "Zaseklý stroje",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-08-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-08-20",
+    "text": "Festivalová akce s účastí Nízké úrovně dne 2022-08-20. Archivní detail uvádí datum 2022-08-20, místo a line-up, začátek 16:30, vstupné 150 Kč. Účasti zůstávají announced bez nezávislého post-event potvrzení."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punk-loves-the-holiday-2022-vol-xv-/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punk-loves-the-holiday-2022-vol-xv-/",
+      "note": "Archivní detail uvádí datum 2022-08-20, místo a line-up, začátek 16:30, vstupné 150 Kč.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
