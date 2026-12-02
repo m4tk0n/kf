@@ -3004,3 +3004,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Line-up obsahuje Plexis, Stamp Out System, Rumble Ansamble, Roztrhlej Dedáč, Nízká úroveň, Průser, Svoloč, Reckless, Do řady!, Vision Days a S.A.S.
 - Nové event-only profily: Rumble Ansamble `00995`, Průser `00994`, Reckless `00993`, S.A.S. `00992`; nepropojovat s homonymy bez důkazu.
 - Čítače: band 995, venue 217, event 348. Další koncertní větve: JamRock, Basinfirefest, Chodrockfest, Starák Fest, Kravín fest. Produkční import neproveden.
+
+
+## Plexis – Starák Fest 2022 (12.–13. 8. 2022)
+
+- Event `00349`: Starák Fest 2022 (vol. 18), Staré koupaliště – Radošovice `00218`, Říčany, 12.–13. 8. 2022.
+- Jmenované kapely včetně Plexis: Vypsaná fiXa, Prago Union, Zputnik, Move Breakers, Acid Row; další nejmenované kapely nejsou domýšleny.
+- Nové event-only profily: Prago Union `00997`, Move Breakers `00998`, Acid Row `00996`.
+- Čítače: band 998, venue 218, event 349. Další: Kravín fest, Chodrockfest, JamRock, Basinfirefest.
