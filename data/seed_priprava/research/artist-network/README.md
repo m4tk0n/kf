@@ -3026,3 +3026,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00351`: Chodrockfest 2022, areál TJ Start `00220`, Domažlice, 12.–13. 8. 2022; Plexis mezi 17 jmenovanými účinkujícími.
 - Nové event-only profily: Škwor `01004`, Dymytry `01005`, Jelen `01006`, Pokáč `01007`, Jakub Děkan `01008`, Xindl X `01009`, Prague Conspiracy `01010`, Lety Mimo `01011`, Sticx `01012`.
 - Čítače: band 1012, venue 220, event 351. Další: JamRock, Basinfirefest a koncertní archivy Plexis. Produkční import neproveden.
+
+
+## Plexis – JamRock 2021+2022 (9.–11. 6. 2022)
+
+- Event `00352`: JamRock 2021+2022 (vol. 14), Přírodní areál u letiště Žamberk `00221`, 9.–11. 6. 2022; Plexis a 12 punkových/souvisejících kapel.
+- Nový event-only profil Lety Mimo `01013`, oddělený od záznamu `01011` z Chodrockfestu.
+- Čítače: band 1013, venue 221, event 352. Další krok: Basinfirefest 2022.
