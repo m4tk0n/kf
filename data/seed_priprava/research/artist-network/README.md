@@ -1777,3 +1777,28 @@ V hloubce 3 byly z archivu Nízké úrovně zapsány čtyři další odehrané k
 Nová místa: Myslivna 00094, Košutka – házenkářské hřiště 00095, Sportkemp 00096 a Kavárna U Ježíška 00097. Přesné adresy nebyly v použitých zdrojích doloženy a zůstávají null. Všechny kapely měly existující profily; doplněny jejich zdrojové vazby. Source profil: `jsons/source/source_pva_branch_nizka-uroven_2020.json`. Aktualizovány indexy eventů 2020 a míst, čítače a aktivní checkpoint. Indexované počty: 505 kapel, 97 míst, 131 akcí, 2 turné; poslední ID eventu 00142, venue 00097. Produkční import neproveden; záznamy pending.
 
 Otevřené: archiv Nízké úrovně dále uvádí koncerty 7. 3., 3. 7., 24. 7. a 25. 7. 2020. Termín 14. 8. 2020 je nejednoznačný: archiv Nízké úrovně uvádí Easy Riders + Nízká úroveň v Hospůdce U Jána od 18:00, zatímco event 00127 eviduje P.V.A. + Důležitou in Formaci v Depu 2015 od 19:00. Zatím se nevytváří druhý event ani nemění event 00127; nejprve je nutné ověřit, zda šlo o dvě samostatná vystoupení.
+
+
+## Buřinky II – koncertní větev 2025 (2. 12. 2026)
+
+Výchozí kapela: Buřinky II `00411`. Při ověření oficiální historie byly nalezeny další koncertní body: Marcel Club (1998), Festival mrtvých kapel (4. 7. 2003, Děhylov), návrat názvu Buřinky II a koncert 25. 1. 2025 v Barráku. Z této dávky byly zatím do seed zapsány dva přesně datované koncerty z roku 2025:
+
+- Event `00143` – 25. 1. 2025, 19:00, Barrák Music Club, Ostrava. Line-up: Buřinky II `00411`, IQ:60 `00508`, Marxova tchýně `00509`. Datum, čas, místo a program potvrzuje oficiální archiv Barráku; oficiální historie Buřinek II navíc potvrzuje návrat na scénu a stejný line-up. Archiv IQ:60 doplňuje vstupné 250 Kč.
+- Event `00144` – 20. 12. 2025, 20:00, Barrák Music Club, Ostrava. Line-up: Buřinky II `00411`, Malignant Tumour `00510`. Program je doložen oficiálním archivem Barráku a oznámením na profilu Buřinek II. Samostatný doklad skutečného odehrání zatím nebyl nalezen; event je proto uložen s `event_status: unknown` a účastníci mají stav `announced`.
+
+Nové profily kapel:
+- IQ:60 `00508` – punk/punk'n'roll, Havířov; doložen Bandzone profilem a koncertním archivem.
+- Marxova tchýně `00509` – ostravský punk/psychopunk; historie ověřena rozhovorem s Ondřejem Trčálkem a Českým rozhlasem.
+- Malignant Tumour `00510` – ostravská kapela vzniklá na podzim 1991; žánrový vývoj od noisecore/grindcore ke crust'n'rollu doložen oficiální biografií.
+
+Nové místo: Barrák Music Club `00098`, Fügnerova 595/1, 702 00 Ostrava. Aktualizovány profily, typové indexy, čítače a source profil `source_burinky-ii_concert-branch_2025.json`. Profil Buřinky II byl současně opraven: odstraněna duplicitní věta o přejmenování, doplněna historie koncertů 1998 a 2003, oficiální web a demo Mrtvot (1990). Projektpunk eviduje další živé nahrávky, ale bez ověřeného nosiče nebyly vloženy do diskografie.
+
+Hloubka: Buřinky II → koncert → další účinkující (maximálně 3 hrany). Další koncertní historie nově založených účinkujících se v této větvi nerozšiřuje.
+
+Otevřené pokračování:
+- Festival mrtvých kapel, 4. 7. 2003, Tenisák, Děhylov – ověřit fyzickou identitu místa, celý line-up (Marxova tchýně, Úspěch, Hazard, Vabank) a duplicity.
+- Marcel Club / Hospoda Na hřišti, Ostrava-Třebovice – koncert Buřinek II v roce 1998; přesné datum a adresa nejsou doloženy.
+- Dohledat konkrétní data a akce v klubech Rockhill, C5 a Žalák (Pogo), které oficiální historie zmiňuje bez dat.
+- Ověřit, zda se koncert 20. 12. 2025 v Barráku skutečně uskutečnil.
+
+Aktuální indexované počty po této dávce: 508 kapel, 98 míst, 133 akcí, 2 turné. Nejvyšší ID: band `00510`, venue `00098`, event `00144`. Produkční import neproveden.
