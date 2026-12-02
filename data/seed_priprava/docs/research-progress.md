@@ -299,3 +299,11 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - `00317` – 18. 11. 2017, Klub Art Opava: oficiální kulturní kalendář města uvádí koncert Baby Secondhand + Cheers! ve 20:00; dobová akční stránka CS MUSIC byla vložena 23. 10. 2017 a uvádí vstupné 100/130 Kč. Oba zdroje dokládají plánování a propagaci, nikoli samotné odehrání.
 - Všechny čtyři eventy zůstávají `event_status: announced` a účast kapel `listed`. Žádný nebyl převeden na odehraný koncert bez post-event důkazu.
 - Do profilu Baby Secondhand doplněny zdroje a vysvětlující poznámka; u eventu `00317` doplněna CS MUSIC akční stránka a zpřesněna poznámka o stavu důkazů. Aktualizovány `_status.json` a výzkumný deník. Počet entit beze změny: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
+
+
+## 2. 12. 2026 – Baby Secondhand – doplnění koncertů 2018
+
+- `00323` – 2. 2. 2018, Music Club Kotelna, Litomyšl: oficiální měsíční program města uvádí Upside Down!cz + Baby Secondhand ve 20:00, vstupné 130 Kč a afterparty s DJ Saurusem. Jde o oznámení; odehrání zatím není potvrzeno.
+- `00314` – 3. 2. 2018, Barrák Ostrava: již existující event; oficiální archiv Barráku a historie/video Erar Ešus potvrzují uskutečnění a line-up Erar Ešus, Baby Secondhand, Cocaine Party.
+- `00324` – 7. 5. 2018, Music Club Modrá Vopice, Praha: klubový květnový program přetištěný Pražským magazínem uvádí Kabaret Punk Rock Tour – Baby Secondhand + UpsideDown.cz ve 20:00. Zpětné potvrzení odehrání zatím chybí.
+- Nové eventy `00323` a `00324` jsou `announced`; účast kapel `listed`. Žádný z nich není označen jako odehraný. Aktualizovány index 2018, čítač, profil Baby Secondhand, `_status.json` a tento deník. Počet akcí v seed indexu nyní 324; počet kapel a míst se nemění. Produkční import neproveden.
