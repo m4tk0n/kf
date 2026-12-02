@@ -1,0 +1,67 @@
+{
+  "type": "event",
+  "id": "00311",
+  "key": "event-baby-secondhand-kulturni-dum-horni-ujezd-2015-04-24",
+  "name": "Baby Secondhand – křest CD Upside Down-cz",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2015-04-24",
+  "date_from": "2015-04-24",
+  "date_to": "2015-04-24",
+  "city": "Horní Újezd",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00197",
+  "venue_key": "venue-kulturni-dum-horni-ujezd",
+  "price": null,
+  "time_start": null,
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2015-04-24",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Baby Secondhand byli oznámeni jako hosté rockového večírku a křtu debutového CD Upside Down-cz dne 24. 4. 2015 v KD Horní Újezd. Zpravodaj nedokládá zpětně uskutečnění."
+  },
+  "urls": [
+    {
+      "type": "municipal_program",
+      "url": "https://www.horniujezd.cz/file.php?nid=11043&oid=4323345#page=5"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.horniujezd.cz/file.php?nid=11043&oid=4323345#page=5",
+      "note": "Obecní zpravodaj oznamuje rockový večírek 24. 4. 2015 v KD Horní Újezd a uvádí Baby Secondhand jako hosty při křtu debutového CD Upside Down-cz; samotné odehrání není zpětně potvrzeno.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "official_municipal_program_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Pouze dobový program/oznámení; neprezentovat jako potvrzeně odehraný koncert."
+  ]
+}
