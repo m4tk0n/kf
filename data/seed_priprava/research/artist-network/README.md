@@ -3052,3 +3052,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Fest Pod Parou 2022: Plexis confirmed_performed 28. 7. 2022 ve 23:20, Stage A.
 - Přidáno 14 profilů `01051–01064`, venue `00223–00224`, eventy `00354–00355` a source `source_plexis_concert_branch_2022_part11.json`.
 - Čítače: band 1064, venue 224, event 355. Produkční import neproveden.
+
+
+## Plexis – září až listopad 2022
+
+- Fabrika Punk Fest Open Air 2022 (3. 9.) byl ověřen v existujícím eventu `00346`; Plexis již propojeno.
+- Doplněny eventy `00356–00364`: Havlíčkův Brod (1. 10.), Teplice (22. 10.), Děčín (27. 10.), Kladno (28. 10.), Jablonec nad Nisou (29. 10.), Sadov (5. 11.), Vrhaveč (11. 11.), Jablunkov (18. 11.) a Frýdek-Místek (19. 11.).
+- Nové event-only kapely `01065–01072`: Baron a Veselí Bratři, Zrůdný Allen, Brajgl, Ruined Floor, Lorelai, Heel Turn, Beyond the Styx, Biolit.
+- Nová místa `00225–00230`: Le Garage Noir, Auto Da Fé, Woko klub, Klub Sadov, Restaurace U Hošků, Southock Rock Café.
+- Všechny nové účasti zůstávají announced, bez nezávislého potvrzení odehraných setů.
+- Čítače: band 1072, venue 230, event 364. Produkční import neproveden.
