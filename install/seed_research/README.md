@@ -88,6 +88,22 @@ Vazba Band–Event se nesmí vytvořit jen proto, že kapela a akce mají stejn�
 
 Vazba Event–Venue se nesmí vytvořit jen podle města, názvu pořadatele nebo blízké adresy. Musí být doloženo, že se akce konala v daném prostoru.
 
+### Časová kontrola vazby Band–Event
+
+- Před vytvořením každé vazby Band–Event porovnej datum akce s doloženým obdobím existence kapely, rokem vzniku a údajem o prvním koncertu.
+- Pokud datum akce předchází nejčasnějšímu možnému vzniku dané identity, vazbu odmítni. U přibližného období vzniku používej nejčasnější doloženou/plausibilní hranici a nejistotu výslovně poznamenej; nevytvářej falešnou jistotu.
+- Pokud je znám pouze rok prvního koncertu, nepřipojuj ke kapele akce z předchozích let. Pokud je doloženo přesné datum prvního koncertu, žádná dřívější akce nesmí být přiřazena bez nového důkazu, že šlo o jinou fázi téže identity.
+- Shodný název, podobný žánr ani historická zmínka samy o sobě nedokládají kontinuitu. Historické kapely se stejným nebo podobným názvem musí zůstat oddělené, dokud není kontinuita prokázána.
+- Pokud je event doložen pro jiné účinkující, ponech jej v databázi; odmítni pouze chybnou vazbu konkrétní kapely.
+- Příklad: současný pražský Fosgen 00514 vznikl na přelomu 2022/2023 a první koncerty jsou uváděny od roku 2023. K této identitě proto nelze přiřadit koncerty před rokem 2023. Polský SOS Fosgen / Der Sos Fosgen z Otwocku a pražský jmenovec zmíněný v tisku roku 1987 jsou samostatné historické stopy.
+
+### Evidence oznámených akcí
+
+- Veřejně oznámená nebo pozvaná účast kapely v programu je dostatečný důvod pro založení eventu; nečeká se na post-event potvrzení skutečného vystoupení.
+- Vazba Band–Event má v takovém případě stav announced; event má odpovídající stav oznámené/plánované akce a úroveň ověření programového listingu.
+- Teprve post-event zdroj může změnit stav na potvrzené odehrání. Pokud se doloží, že kapela nenastoupila, ponech event a doplň tuto skutečnost do description; uprav pouze stav účasti kapely.
+- Pokud listing uvádí celý program, zapiš všechny dohledané účinkující a rozvíjej jejich profily a vazby v rámci povolené hloubky.
+
 ### 3.3 Stejná budova, různé prostory
 
 - Klub uvnitř kulturního domu, samostatný sál, hospoda nebo venkovní areál mohou být odlišná místa, i když sdílejí adresu nebo budovu.
