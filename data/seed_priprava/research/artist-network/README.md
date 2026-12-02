@@ -2323,3 +2323,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Identita účinkujícího je rozlišena od stejnojmenné starší kapely z Litvínova; to však nemění míru doložení účasti.
 - Účast proto zůstává `announced`, nikoli `confirmed_performed`. Brněnecfest 2022 má stále 18/19 individuálně potvrzených vystoupení.
 - Produkční import neproveden.
+
+
+## Brněnecfest XXI 2022 – vyhodnocení post-event stop Průser (2. 12. 2026)
+
+- Průser z Bohušovic nad Ohří (`00759`) byl uveden již na plakátech původního ročníku 2020, který byl následně přesunut na rok 2022. Samotný starý plakát tedy dokládá původní booking, nikoli konečnou účast v červnu 2022.
+- Chronologický dokument Vision Days, festivalové reporty a souhrnný seznam skutečně odehraných kapel vystoupení Průseru nedokládají. Dokument z ročníku 2022 naopak zachycuje The Fialky, které na starších plakátech chyběly.
+- Nejpravděpodobnější je, že Průser po odkladech na festivalu 25.–26. 6. 2022 nevystoupil; možnou náhradou mohly být The Fialky. Přímý doklad, že šlo právě o náhradu za Průser, ale chybí, a proto to není zapisováno jako jistý fakt.
+- Vazba Průser (`00759`) – Brněnecfest XXI (`00202`) zůstává zachována se stavem `announced`, nikoli `confirmed_performed`. V popisu akce je nově uvedeno, že post-event důkazy jeho set nepodporují. Počet potvrzených vystoupení se bez doložení úplného a jednoznačného seznamu nemění.
+- Identita bohušovického Průseru zůstává oddělena od stejnojmenné kapely z Litvínova. Produkční import neproveden.
