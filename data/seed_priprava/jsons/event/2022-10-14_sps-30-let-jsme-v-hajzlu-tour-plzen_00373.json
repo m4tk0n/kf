@@ -1,0 +1,100 @@
+{
+  "type": "event",
+  "id": "00373",
+  "tour_id": "00006",
+  "key": "event-sps-30-let-jsme-v-hajzlu-tour-plzen-2022-10-14",
+  "name": "SPS – 30 let jsme v hajzlu tour – Plzeň",
+  "event_type": "concert",
+  "date": "2022-10-14",
+  "date_from": "2022-10-14",
+  "date_to": "2022-10-14",
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00236",
+  "venue_key": null,
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00024",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00032",
+      "band_key": "band-s-n-a-d-cz",
+      "name": "S.N.A.D.",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-10-14",
+    "text": "Zastávka turné SPS „30 let jsme v hajzlu“ v Bílej Medvěd, Plzeň, dne 2022-10-14. Oficiální koncertní rozpis SPS uvádí datum a místo; archiv koncertů SPS eviduje zastávku v archivu proběhlých akcí. Zpětná reportáž z 17. 10. 2022 potvrzuje vystoupení SPS i předkapely S.N.A.D. v Bílej Medvěd. Darkzin archivní listing označuje místo jako Klub Watt; oficiální SPS rozpis a post-event report uvádějí Bílej Medvěd, proto je rozpor zachován a jako venue použito Bílej Medvěd."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://sps.litvinoff.cz/_novinky.html"
+    },
+    {
+      "type": "concert_archive",
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sps/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sps.litvinoff.cz/_novinky.html",
+      "note": "Oficiální web SPS uvádí koncertní termín 2022-10-14 v místě Bílej Medvěd, Plzeň.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sps/",
+      "note": "Archiv koncertů SPS řadí zastávku 2022-10-14, Plzeň, Bílej Medvěd mezi proběhlé akce kapely.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://www.plzenskekapely.cz/jsme-v-hajzlu-tour-sps-snad-bilej-medved-10-2022",
+      "note": "Zpětná reportáž z 17. 10. 2022 potvrzuje koncert SPS a S.N.A.D. v Bílej Medvěd dne 14. 10. 2022.",
+      "role": "secondary",
+      "supports": [
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "official_schedule_plus_post_event_report",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
