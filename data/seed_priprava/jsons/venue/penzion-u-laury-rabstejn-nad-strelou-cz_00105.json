@@ -1,0 +1,62 @@
+{
+  "type": "venue",
+  "id": "00105",
+  "key": "venue-penzion-u-laury-rabstejn-nad-strelou-cz",
+  "name": "Penzion u Laury",
+  "city": "Rabštejn nad Střelou",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": null,
+  "gps": null,
+  "urls": [
+    {
+      "type": "official_social",
+      "url": "https://cs-cz.facebook.com/ULauryRabstejn"
+    },
+    {
+      "type": "concert_archive",
+      "url": "https://plzenskahudba.cz/mista.php?detail=2477"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Penzion v Rabštejně nad Střelou s doloženým koncertním programem. Archiv místa potvrzuje 6. 11. 2021 koncert Nízké úrovně od 20:00. Přesná adresa není v použitých zdrojích uvedena."
+  },
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=2477",
+      "note": "Profil místa identifikuje Penzion u Laury v Rabštejně nad Střelou; archiv potvrzuje koncert Nízké úrovně 6. 11. 2021 od 20:00.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "concert_history",
+        "urls"
+      ]
+    },
+    {
+      "url": "https://cs-cz.facebook.com/ULauryRabstejn",
+      "note": "Profil místa je uveden jako webový kontakt v katalogu Plzeňské hudby.",
+      "role": "secondary",
+      "supports": [
+        "urls"
+      ]
+    }
+  ],
+  "website_url": null,
+  "facebook_url": "https://cs-cz.facebook.com/ULauryRabstejn",
+  "phone": null,
+  "email": null,
+  "operator": null,
+  "venue_type": "other",
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "secondary_venue_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Adresa a GPS nejsou v použitých zdrojích doloženy; nebyly odhadovány."
+  ]
+}
