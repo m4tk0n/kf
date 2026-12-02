@@ -1,0 +1,188 @@
+[
+  {
+    "type": "source",
+    "key": "source-nizka-uroven-archive-2020-06-20",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=4413",
+    "url_hash": null,
+    "domain": "plzenskahudba.cz",
+    "title": "Nízká úroveň – archiv koncertů, koncerty 2020 (část 1)",
+    "source_type": "artist_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "20. 6. 2020 Myslivna, Hradec u Stoda; 31. 7. 2020 Košutka, Plzeň; 21. 8. 2020 Sportkemp, Kralovice; 20. 9. 2020 Kavárna U Ježíška, Plzeň.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-nizka-uroven-sas-tbn-2020-06-20-myslivna",
+        "entity_type": "event",
+        "field_name": "date;time_start;venue_key;bands",
+        "evidence": "Archiv Nízké úrovně uvádí koncert 2020-06-20 s kompletním line-upem a místem."
+      },
+      {
+        "entity_key": "event-nizka-uroven-2020-07-31-kosutka",
+        "entity_type": "event",
+        "field_name": "date;time_start;venue_key;bands",
+        "evidence": "Archiv Nízké úrovně uvádí koncert 2020-07-31 s kompletním line-upem a místem."
+      },
+      {
+        "entity_key": "event-chut-nizka-uroven-2020-08-21-sportkemp",
+        "entity_type": "event",
+        "field_name": "date;time_start;venue_key;bands",
+        "evidence": "Archiv Nízké úrovně uvádí koncert 2020-08-21 s kompletním line-upem a místem."
+      },
+      {
+        "entity_key": "event-nizka-uroven-2020-09-20-kavarna-u-jeziska",
+        "entity_type": "event",
+        "field_name": "date;time_start;venue_key;bands",
+        "evidence": "Archiv Nízké úrovně uvádí koncert 2020-09-20 s kompletním line-upem a místem."
+      },
+      {
+        "entity_key": "venue-myslivna-hradec-u-stoda-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Archiv kapely uvádí koncert v místě Myslivna."
+      },
+      {
+        "entity_key": "venue-kosutka-hazenkarske-hriste-plzen-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Archiv kapely uvádí koncert v místě Košutka, házenkářské hřiště."
+      },
+      {
+        "entity_key": "venue-sportkemp-kralovice-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Archiv kapely uvádí koncert v místě Sportkemp."
+      },
+      {
+        "entity_key": "venue-kavarna-u-jeziska-plzen-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Archiv kapely uvádí koncert v místě Kavárna U Ježíška."
+      }
+    ],
+    "notes": "Čtyři samostatné akce zpracované v třetí hraně větve P.V.A.; každá byla porovnána s archivem příslušného místa a u 20. 6. a 21. 8. také s archivem další kapely."
+  },
+  {
+    "type": "source",
+    "key": "source-myslivna-archive-2020-06-20",
+    "url": "https://plzenskahudba.cz/mista.php?detail=1139",
+    "url_hash": null,
+    "domain": "plzenskahudba.cz",
+    "title": "Myslivna – koncertní archiv",
+    "source_type": "venue_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "20. 6. 2020 Nízká úroveň, S.A.S., T.B.N., Hradec u Stoda – Myslivna, 19:00.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-nizka-uroven-sas-tbn-2020-06-20-myslivna",
+        "entity_type": "event",
+        "field_name": "date;time_start;bands;venue_key",
+        "evidence": "Archiv Myslivny potvrzuje datum, celý line-up, místo a začátek."
+      },
+      {
+        "entity_key": "venue-myslivna-hradec-u-stoda-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Profil místa potvrzuje Myslivnu v Hradci u Stoda."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-kosutka-archive-2020-07-31",
+    "url": "https://plzenskahudba.cz/mista.php?detail=857",
+    "url_hash": null,
+    "domain": "plzenskahudba.cz",
+    "title": "Košutka, házenkářské hřiště – koncertní archiv",
+    "source_type": "venue_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "31. 7. 2020 Nízká úroveň, Plzeň – Košutka, házenkářské hřiště, 19:00, vstup zdarma.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-nizka-uroven-2020-07-31-kosutka",
+        "entity_type": "event",
+        "field_name": "date;time_start;bands;venue_key",
+        "evidence": "Archiv místa potvrzuje koncert Nízké úrovně."
+      },
+      {
+        "entity_key": "venue-kosutka-hazenkarske-hriste-plzen-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Profil potvrzuje samostatné místo Košutka, házenkářské hřiště."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-sportkemp-archive-2020-08-21",
+    "url": "https://plzenskahudba.cz/mista.php?detail=958",
+    "url_hash": null,
+    "domain": "plzenskahudba.cz",
+    "title": "Sportkemp – koncertní archiv",
+    "source_type": "venue_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "21. 8. 2020 Chuť, Nízká úroveň, Kralovice – Sportkemp, 20:00.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-chut-nizka-uroven-2020-08-21-sportkemp",
+        "entity_type": "event",
+        "field_name": "date;time_start;bands;venue_key",
+        "evidence": "Archiv místa potvrzuje datum, line-up a Sportkemp."
+      },
+      {
+        "entity_key": "venue-sportkemp-kralovice-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Profil potvrzuje Sportkemp v Kralovicích."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-kavarna-u-jeziska-archive-2020-09-20",
+    "url": "https://plzenskahudba.cz/mista.php?detail=3082",
+    "url_hash": null,
+    "domain": "plzenskahudba.cz",
+    "title": "Kavárna U Ježíška – koncertní archiv",
+    "source_type": "venue_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "20. 9. 2020 Nízká úroveň, Plzeň – Kavárna U Ježíška, 18:00, vstup zdarma.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-nizka-uroven-2020-09-20-kavarna-u-jeziska",
+        "entity_type": "event",
+        "field_name": "date;time_start;bands;venue_key",
+        "evidence": "Archiv místa potvrzuje koncert Nízké úrovně."
+      },
+      {
+        "entity_key": "venue-kavarna-u-jeziska-plzen-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;concert_history",
+        "evidence": "Profil potvrzuje Kavárnu U Ježíška v Plzni."
+      }
+    ],
+    "notes": null
+  }
+]
