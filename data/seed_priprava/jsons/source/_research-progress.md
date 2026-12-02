@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Zóna A → Bažant Pohoda 2002 (Trenčín, 19.–20. 7. 2002): kompletní hudební program 122 účinkujících na šesti scénách, samostatný event `00046`, historické venue `00038`, zdrojové vazby a první doplnění biografií/diskografií. Předchozí jednotka: Punk Island vol. 1 (2002) – kompletní uživatelský přepis plakátu a deduplikace Mladých rozletů.
+- **Dokončená pracovní jednotka:** Zóna A → Bažant Pohoda 2002 `00046` → Slobodná Európa → koncert Plzeň 26. 11. 2004 `00047` (hloubka 3). Vytvořen profil Bradavice `00395`; využito existující venue Divadlo pod lampou `00013`. Předchozí jednotka: kompletní 122kapelový program Pohody 2002 a venue `00038`.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Zóna A → Bažant Pohoda 2002 `00046` → další koncertní vazby Zóny A a Slobodné Európy do hloubky 3. Pohoda 2002 má kompletní program a historické venue `00038`; další krok je rozpracovat jejich doložené koncertní archivy.
+- **Aktivní větev:** Zóna A → Bažant Pohoda 2002 `00046` → Slobodná Európa → Plzeň 26. 11. 2004 `00047`. První doložená větev dosáhla tří hran. Oficiální archiv Zóny A uvádí deset společných koncertů se Slobodnou Európou v říjnu–listopadu 2004; zbývá zpracovat dalších devět zastávek.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 394 | `00394` |
+| Kapely | 395 | `00395` |
 | Místa | 38 | `00038` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=394`, `venue=38`, `event=46`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=395`, `venue=38`, `event=47`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat koncertními archivy **Zóny A** a **Slobodné Európy**: hledat další doložené eventy, celé line-upy a fyzická místa až do třetí hrany od kořene. U každé nalezené akce ověřit, zda již není v seed indexu. Poté navázat prioritními českými a slovenskými punkovými kapelami z dalších ročníků Pohody a otevřeným ročníkem Punk Island 2004. Historický areál Pohody 2002 neslučovat s letištěm používaným od roku 2004.
+Zpracovat zbývajících **devět společných koncertů Zóny A a Slobodné Európy** z října–listopadu 2004 podle oficiálního archivu. U každého ověřit venue, celý line-up a duplicity v indexech; samostatný tour záznam nevytvářet bez doloženého společného názvu. Poté pokračovat dalšími koncertními vazbami Zóny A a Slobodné Európy a navázat prioritními českými a slovenskými punkovými kapelami z Pohody a Punk Islandu 2004.
 
 
 ## Pravidla pokračování
@@ -633,3 +633,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zdrojový profil `source_pohoda_2002.json` nyní obsahuje oficiální vazby na všech 122 účinkujících, event a venue; celkem 25 zdrojových záznamů. Indexy a čítače ověřeny: band 394, venue 38, event 46, tour 2. Event obsahuje 122 unikátních kapelních vazeb a všechny ID jsou v indexu.
 - Produkční import neproveden.
 - Další krok: pokračovat archivy Zóny A a Slobodné Európy do hloubky 3; poté navázat dalšími prioritními kapelami z festivalového programu a Punk Islandem 2004.
+
+
+## Zóna A → Slobodná Európa → Plzeň (26. 11. 2004), hloubka 3
+
+- Z oficiálního koncertního archivu Zóny A vybrána zastávka 26. 11. 2004, Plzeň, Divadlo Pod lampou; line-up Zóna A `00185`, Slobodná Európa `00051`, Bradavice `00395`.
+- Vytvořen event `00047`; použito existující venue `00013` (Divadlo pod lampou, Havířská 11, Plzeň). Časy a vstupné zůstávají neznámé.
+- Vytvořen nový úplný profil Bradavice `00395`: plzeňská punková skupina, historické počátky 1978, původní sestava a zdroje Bandzone/Plzeňská hudba. Žádná doložená diskografie nebyla domýšlena.
+- Profily Zóny A a Slobodné Európy i venue byly propojeny s koncertem; vytvořen zdrojový profil `source_zonaa_slobodna-europa_2004.json`.
+- Oficiální archiv a historie Zóny A uvádí deset společných koncertů se Slobodnou Európou v říjnu–listopadu 2004. Tento event je jednou z deseti zastávek; zbývá zpracovat dalších devět. Bez doloženého názvu turné se nezakládá turné entita.
+- Kontrola potvrdila event `00047`, profil `00395`, indexy a všechny tři vazby na účinkující. Čítače: band 395, venue 38, event 47, tour 2. Produkční import neproveden.
