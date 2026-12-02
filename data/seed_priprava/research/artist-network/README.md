@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`) a Prasofest vol. 11 (`00191`). Maximální hloubka této větve je 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`), Prasofest vol. 11 (`00191`), Punkrock X-MAS! (`00192`) a Horkýže Slíže + Staré Pušky (`00193`). Maximální hloubka této větve je 3 hrany.
 >
- > **Navazující pořadí:** prověřit Punkrock Xmas 7. 12. 2024 a koncert Horkýže Slíže + Staré Pušky v Ostružné 15. 3. 2024, zejména ověřit přesná místa konání; poté dohledat další koncerty v letech 2023–2024.
+ > **Navazující pořadí:** pokračovat dalšími samostatnými koncerty Starých pušek v roce 2024 mimo již zapsané akce; prověřit koncertní archivy kapely a pořadatelů, zejména období jaro–podzim 2024. Poté dohledat roky 2023–2024.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2081,3 +2081,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zapsáno 12 účinkujících z fotoreportáže; Staré pušky, Zvlášňý škola a S.A.S. jsou potvrzeni post-event reportáží.
 - Nové minimální profily `00603`–`00607`: Zvlášňý škola, Poletíme?, Cocotte Minute, Baby Secondhand a Protheus.
 - Další krok: Punkrock Xmas 7. 12. 2024 a Horkýže Slíže + Staré Pušky v Ostružné 15. 3. 2024.
+
+
+## Staré pušky – další koncerty 2024 (2. 12. 2026)
+
+- `00192` Punkrock X-MAS! 2024, 7. 12. 2024, Storm Club Prague. Post-event archiv The Fialky uvádí Staré Pušky, Nežfaleš, Muerti, Proti Směru, Štamgasty a vlastní set The Fialky v 21:50.
+- `00193` Horkýže Slíže + Staré Pušky, 15. 3. 2024 od 19:30, Sál IPOS Jeseník; oficiální obecní kalendář a archiv odehraných koncertů potvrzují datum, místo i účast.
+- Nová místa `00134` Storm Club Prague (uzavřen 2025) a `00135` Sál IPOS Jeseník.
+- Brněnecfest 22. 6. 2024 byl prověřen, ale Staré Pušky v dostupném programu nejsou; event nebyl vytvořen.
+- Další krok: další samostatné koncerty Starých pušek v roce 2024, poté 2023–2024.
