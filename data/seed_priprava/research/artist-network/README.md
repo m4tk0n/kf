@@ -1659,4 +1659,14 @@ Třetí hrana přes záznam: Z kopce `00413` → split album *Ještě pořád ta
 
 ### Aktuální stav po větvi HNF
 
-420 indexovaných kapel (poslední ID `00422`), 57 míst (poslední ID `00057`), 78 akcí (poslední ID `00078`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
+420 indexovaných kapel (poslední ID `00422`), 59 míst (poslední ID `00059`), 81 akcí (poslední ID `00081`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
+
+
+## První koncerty laureátů Rockfestu 87 – třetí hrana (2. 12. 2026)
+
+- Laura a její tygři `00414`: první koncert 15. 1. 1986 v Mostě (`00079`). Konkrétní venue není potvrzena; Neprakta klub je doložen jako místo založení kapely, nikoli automaticky jako místo prvního koncertu.
+- Hudba Praha `00417`: první vystoupení v Junior klubu Na Chmelnici v květnu 1984 (`00080`). Založeno historické místo `00058`, adresa Koněvova 219, Praha 3, doložená oficiálním archivem Paláce Akropolis.
+- Precedens `00418`: první koncert v dubnu 1982 (`00081`); město ani venue nejsou doloženy.
+- Založeno místo `00059` Neprakta klub (historický), Most; přesná historická adresa není ověřena. Současný profil klubu na Zdeňka Fibicha 2832/46 není automaticky připsán historickému místu z roku 1985.
+
+Aktuální počty indexovaných záznamů: 420 kapel (poslední ID 00422), 59 míst (poslední ID 00059), 81 akcí (poslední ID 00081), 2 turné. Produkční import neproveden.
