@@ -151,5 +151,28 @@
     "http_status": null,
     "content_hash": null,
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2003-punkgen-photos",
+    "url": "https://punkgen.sk/fotky.php?year=2003",
+    "domain": "punkgen.sk",
+    "title": "Punkgen – fotogalerie 2003",
+    "source_type": "historical_photo_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-2-dobrohost-2003",
+        "entity_type": "event",
+        "field_name": "date;venue",
+        "evidence": "Fotogalerie uvádí 25. 7. 2003 Punk Island II, zatímco oficiální koncertní archivy Zóny A a Totálního nasazení a Setlist.fm uvádějí 18.–19. 7. 2003."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Datumová neshoda zůstává otevřená."
   }
 ]
