@@ -2597,3 +2597,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part5.json`; aktualizovány indexy, profil Plexis a čítače.
 - Čítače: band 995, venue 217, event 348, tour 5. Účasti zůstávají announced/unknown; produkční import neproveden.
 - Další krok: pokračovat chronologicky koncertními a festivalovými vazbami Plexis 2022, zejména JamRock, Basinfirefest, Chodrockfest, Starák Fest a Kravín fest.
+
+
+## Plexis – Starák Fest 2022 (12.–13. 8. 2022)
+
+- Zapsán event `00349`: Starák Fest 2022 (vol. 18), Staré koupaliště – Radošovice `00218`, Říčany, 12.–13. 8. 2022, vstupné 299 Kč.
+- Jmenované účinkující: Vypsaná fiXa `00646`, Prago Union `00997`, Plexis `00408`, Zputnik `00128`, Move Breakers `00998`, Acid Row `00996`. Archivní listing uvádí také další nejmenované kapely; nebyly domýšleny.
+- Prago Union, Move Breakers a Acid Row mají samostatné event-only profily; bez důkazu se neslučují s jinými profily ani se nerozšiřují mimo rozsah této punkové větve.
+- Přidán source profil `source_plexis_concert_branch_2022_part6.json`; aktualizovány indexy, profil Plexis a čítače.
+- Čítače: band 998, venue 218, event 349, tour 5. Konkrétní den setu Plexis a odehrání zůstávají neověřené.
+- Další krok: Kravín fest 2022 (5.–6. 8.) a Chodrockfest 2022 (12.–13. 8.); následně JamRock a Basinfirefest.
