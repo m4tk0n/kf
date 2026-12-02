@@ -2323,3 +2323,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Všech pět účastí v těchto třech akcích zůstává announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ceske-budejovice-2025/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ostrava-2025/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/gothic-rock-koncert-2025/; https://kluboofkatv.cz/havlickobrodske-oko-se-15-brezna-prenese-do-xiii-stoleti/; https://stoker.cz/; https://bandzone.cz/stoker?at=info.
 - Čítače: band 909, venue 185, event 291, tour 5. Produkční import neproveden.
 - Další krok: pokračovat dalšími archivními akcemi XIII. století v roce 2025 od Kamenité Čas rock festu 30.–31. 5. a koncertu na Špilberku 5. 6.
+
+
+## XIII. století – koncert Pačess & Bára Basiková na Špilberku (5. 6. 2025)
+
+- Založen event `00293`: **XIII. století + Pačess & Bára Basiková – Brno 2025**, 5. 6. 2025 od 18:00, Letní kino Špilberk; nové venue `00186` (Špilberk 210/1, Brno; GPS 49.1948461, 16.5993414). Jde o terasu/letní kino, nikoli hlavní nádvoří hradu Špilberk `00160`.
+- Předprodej uvádí vstupné 550 Kč a tři vystupující: XIII. století, Pačess a Bára Basiková. Text výslovně popisuje Báru jako zpěvačku a členku Pačess.
+- Založeny samostatné profily `00910` Pačess (projekt od 2004, alba 2011–2026) a `00911` Bára Basiková (samostatná zpěvačka s vazbami na Precedens, Stromboli a Pačess). Jejich identity nejsou sloučeny.
+- Všechny tři účasti zůstávají announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://www.smsticket.cz/vstupenky/52188-xiii-stoleti-pacess-bara-basikova-letni-kino-spilberk-brno; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-pacess-bara-basikova-brno-2025/; https://www.narodni-divadlo.cz/cs/profil/bara-basikova-1604213; https://www.czechdeathfest.cz/en/bands/pacess-27-en.
+- Čítače: band 911, venue 186, event 293, tour 5. Produkční import neproveden.
+- Další krok: Kamenité Čas rock fest 2025 (30.–31. 5.) s úplným rozpisem obou dnů.
