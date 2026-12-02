@@ -214,5 +214,89 @@
       }
     ],
     "notes": "Součástí programu byla také divadelní společnost DIPOLD; nejde o hudební kapelu a není vedena v bands[]."
+  },
+  {
+    "type": "source",
+    "key": "source-drtimosaz-bandzone-profile",
+    "url": "https://bandzone.cz/drtimosaz",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Drtimosaz – historie, sestava a diskografie",
+    "source_type": "band_profile_and_discography",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "secondary_or_primary_as_described",
+    "links": [
+      {
+        "entity_key": "band-drtimosaz-cz",
+        "entity_type": "band",
+        "field_name": "formed;description;discography",
+        "evidence": "Bandzone uvádí vznik v lednu 2004, návaznost na WART-Bradavice, změnu sestavy v roce 2023 a devět vydání 2004–2024."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-drtimosaz-festival-na-ulici-2026",
+    "url": "https://bandzone.cz/koncert/562124-2026-08-16-drtimosaz-u-jeziska",
+    "url_hash": null,
+    "domain": "bandzone.cz",
+    "title": "Festival na ulici 2026 – koncert Drtimosaz",
+    "source_type": "event_listing",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-festival-na-ulici-2026-drtimosaz-u-jeziska",
+        "entity_type": "event",
+        "field_name": "date;time_start;time_end;city;venue_key;bands",
+        "evidence": "Bandzone uvádí 16. 8. 2026, U Ježíška v Plzni, 19:00–20:00, zdarma a účast Drtimosaz."
+      },
+      {
+        "entity_key": "band-drtimosaz-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Drtimosaz je jediným uvedeným účinkujícím tohoto koncertního slotu."
+      },
+      {
+        "entity_key": "venue-naplavka-u-jeziska-plzen-cz",
+        "entity_type": "venue",
+        "field_name": "name;city",
+        "evidence": "Místo koncertu je uvedeno jako U Ježíška, Plzeň."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-naplavka-u-jeziska-venue",
+    "url": "https://kultura.plzen.eu/kulturni-infrastruktura/venkovni-prostor/naplavka-u-jeziska/",
+    "url_hash": null,
+    "domain": "kultura.plzen.eu",
+    "title": "Náplavka U Ježíška – městský kulturní katalog",
+    "source_type": "municipal_venue_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "venue-naplavka-u-jeziska-plzen-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;description;venue_type;capacity",
+        "evidence": "Městský katalog uvádí název Náplavka U Ježíška, lokalitu U Ježíška v Plzni, využití pro koncerty a festivaly a kapacitu 1 000 osob."
+      }
+    ],
+    "notes": null
   }
 ]
