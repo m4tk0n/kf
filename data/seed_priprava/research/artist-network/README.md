@@ -2529,3 +2529,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Davová psychóza je v eventu propojena s profilem `00063`; profil `00250` má shodný `key` a je veden jako otevřená duplicita bez automatického sloučení.
 - Další krok: post-event ověřování 37 zbývajících oznámených účastí, prioritně Censorshit. Rok 2021 nezačínat; produkční import neproveden.
 - Zdroje: https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png; https://podparou.cz/novinky/detail/id/2377; https://collaborate.darkzin.cz/shlednute-kapely/barbar-punk/; https://www.darkzin.cz/shlednute-kapely/totalni-nasazeni/.
+
+
+## Fest Pod Parou 2022 – další dvě potvrzené účasti (2. 12. 2026)
+
+- Vlastní archivy proběhlých koncertů Bandzone za rok 2022 uvádějí Fest podparou 2022 v Trutnově u Bloody Mary (`00443`) a Malomocnosti Prázdnoty (`00053`). Obě účasti byly změněny na `confirmed_performed`.
+- Sloty podle oficiálního plakátu: Bloody Mary 29. 7. 2022, 12:50, Stage A; Malomocnost Prázdnoty 29. 7. 2022, 00:40, Stage A (festivalový den pátek).
+- Zdroje byly doplněny do profilů a eventu; založeny source profily `source_bloody-mary_fest_pod_parou_2022.json` a `source_malomocnost-prazdnoty_fest_pod_parou_2022.json`.
+- Aktuální event `00198`: 65 setů; 29 `confirmed_performed`, 1 `not_performed` (Muerti), 35 `announced`. Produkční import neproveden.
+- Další krok: post-event ověřování 35 zbývajících oznámených účastí, prioritně Censorshit, Záviš a Našrot. Rok 2021 nezačínat.
+- Zdroje: https://bandzone.cz/bloodymary?at=gig&cd=1&gy=2022; https://bandzone.cz/malomocnostprazdnoty?at=gig&gy=2022.
