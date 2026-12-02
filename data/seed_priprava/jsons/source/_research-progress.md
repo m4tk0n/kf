@@ -2156,3 +2156,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://www.smrcna.cz/aktuality/jihlava-dny-jezka-96-1062023; https://www.pivo-jezek.cz/category/dny-jezka/; https://pivo-jezek.cz/kontakty/; https://www.radiobeat.cz/cs/178/18658/vigo/; https://www.morava-rock.cz/history.html; https://www.morava-rock.cz/discography.html; https://www.morava-rock.cz/tour_2023.html.
 - Čítače po aktualizaci: band 865, venue 177, event 270, tour 5. Produkční import neproveden.
 - Další krok: Ostrava v plamenech 29. 7. 2023.
+
+
+## XIII. století – Ostrava v plamenech 2023 (29. 7. 2023)
+
+- Založen event `00271`: **Ostrava v plamenech 2023**, 29. 7. 2023, Dolní oblast Vítkovice, Ostrava; venue `00178`.
+- Oficiální pořadatel potvrzuje datum, místo, začátek 12:00 a skutečnost, že akce proběhla. GoOut uvádí kompletní rozpis 12 kapel; XIII. století má slot 18:10. Godiva (00:10) a Hot Sunday Blood (01:15) jsou přiřazeny k 30. 7. 2023.
+- Založeno 10 event-only profilů `00866`–`00875`; existující profily XIII. století `00810` a Lautr `00817` zachovány. Setlist.fm eviduje záznamy jen pro část účinkujících; všech 12 účastí zůstává announced bez individuálního post-event potvrzení.
+- Zdroje: https://www.pragokoncert.com/cs/koncerty/2023-ostrava-v-plamenech; https://goout.net/cs/ostrava-v-plamenech-2023/szycufv/; https://www.setlist.fm/festival/2023/ostrava-v-plamenech-2023-4bd4076e.html.
+- Čítače: band 875, venue 178, event 271, tour 5. Produkční import neproveden.
+- Další krok: SudRock Fest 4. 8. 2023.
