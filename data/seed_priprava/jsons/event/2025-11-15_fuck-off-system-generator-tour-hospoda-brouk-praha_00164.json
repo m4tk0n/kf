@@ -18,18 +18,6 @@
   "time_end": null,
   "bands": [
     {
-      "id": "00514",
-      "band_key": "band-fosgen-cz",
-      "role": "performer",
-      "order": 1,
-      "sort_order": 1,
-      "day": null,
-      "time_start": null,
-      "time_end": null,
-      "time_play": null,
-      "status": "announced"
-    },
-    {
       "id": "00550",
       "band_key": "band-antistress-cz",
       "role": "performer",
@@ -42,8 +30,8 @@
       "status": "announced"
     },
     {
-      "id": "00551",
-      "band_key": "band-interpunkce-cz",
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
       "role": "performer",
       "order": 3,
       "sort_order": 3,
@@ -54,11 +42,23 @@
       "status": "announced"
     },
     {
-      "id": "00552",
-      "band_key": "band-riot-chaos-cz",
+      "id": "00551",
+      "band_key": "band-interpunkce-cz",
       "role": "performer",
       "order": 4,
       "sort_order": 4,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00552",
+      "band_key": "band-riot-chaos-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
       "day": null,
       "time_start": null,
       "time_end": null,
