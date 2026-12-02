@@ -1,0 +1,116 @@
+{
+  "type": "event",
+  "id": "00246",
+  "tour_id": "00005",
+  "key": "event-podzimni-mini-turneecko-2022-00246",
+  "name": "Podzimní (mini)turnE!Ečko 2022 – Náchod",
+  "event_type": "concert",
+  "date": "2022-09-15",
+  "date_from": "2022-09-15",
+  "date_to": "2022-09-15",
+  "city": "Náchod",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00162",
+  "venue_key": "venue-basswood-republic-nachod-cz",
+  "price": null,
+  "time_start": "18:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-09-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00002",
+      "band_key": "band-the-fialky-cz",
+      "name": "The Fialky",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-09-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00031",
+      "band_key": "band-bez-sance-cz",
+      "name": "Bez Šance",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-09-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00794",
+      "band_key": "band-nuklearni-hovada-cz",
+      "name": "Nukleární Hovada",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-09-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00795",
+      "band_key": "band-dewdrop-cz",
+      "name": "Dewdrop",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-09-15",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-09-15",
+    "text": "Zastávka podzimního (mini)turnE!Ečka 2022 v Náchod. Program a místo jsou doloženy archivem Bandzone; E!E a The Fialky jsou potvrzeny také v archivech odehraných koncertů."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/529799-2022-09-15-ee-uzavreno-basswood-republic"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/529799-2022-09-15-ee-uzavreno-basswood-republic",
+      "note": "Detail koncertu Bandzone uvádí 2022-09-15, Náchod, Podzimní (mini)turnE!Ečko 2022 – Náchod a účinkující E!E, The Fialky, Bez Šance, Nukleární Hovada, Dewdrop.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_bandzone_event_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E a The Fialky jsou confirmed_performed; další účasti jsou zatím announced podle detailu koncertu."
+  ]
+}
