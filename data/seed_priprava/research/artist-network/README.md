@@ -4,11 +4,11 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** P.V.A. `00061` – zpracovány festivaly PUNKOVÝ ŽNĚ vol.3 `00087` a Něcobraní 2026 `00088`; připojeno 13 souvisejících hudebních profilů `00425`–`00437`. Podrobný aktuální stav a další krok jsou v `../../jsons/source/_research-progress.md`. Předchozí větev HNF `00402` je pozastavena, její data zůstávají zachována.
+> **Aktuální výzkumná větev (2. 12. 2026):** F.O.S.GEN. `00514`; založen ověřený profil, otevřeno dohledávání koncertů 2025–2026. Maximální hloubka této větve je 2 hrany. Podrobný checkpoint je v `../../docs/research-progress.md` a `../../jsons/_status.json`.
 >
 > **Navazující pořadí:** po dokončení tříhranné cesty HNF pokračovat podle otevřených úkolů a doložených vazeb; Bon Pari, Soukromey pozemek a IQ:60 zůstávají dalšími historickými kořeny.
 >
-> **Hloubka výzkumu:** uživatel pro aktuální větev HNF výslovně zadal přesně 3 hrany. Obecná metodika projektu dovoluje až 10 hran; konkrétní zadání větve má přednost.
+> **Hloubka výzkumu:** Pro aktivní větev F.O.S.GEN. platí uživatelský limit 2 hrany; třetí úroveň se nerozvíjí. Starší větve si zachovávají vlastní zaznamenané limity.
 >
 > **Aktivní katalog:** typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní registry číselných ID pro svůj druh entity. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají přímo v souborech `source/*.json`; vazby na ně jsou v `sources[]` příslušných entit. Žádný společný `_index.json` ani souhrnný registr všech typů se nevytváří.
 
