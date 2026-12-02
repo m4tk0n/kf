@@ -2713,3 +2713,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová místa: Letní scéna pod Chebským mostem `00232`, fotbalové hřiště Kozárovice `00233`, Moštárna Újezd u Chanovic `00234`, Tábořiště u Karla `00235`.
 - Bastard `00856` byl doplněn z event-only na profil české kapely z Havířova (vznik 1993, heavy metal/hard rock) podle Darkzin; ID zachováno.
 - Čítače: band 1089, venue 235, event 369. Produkční import neproveden.
+
+
+## Plexis – třetí hrana přes SPS: Brno 29. 10. 2022
+
+- Z individuálního koncertního archivu SPS a detailu akce byla ověřena zastávka `00370` – SPS – 30 let jsme v hajzlu tour, Melodka Brno, 29. 10. 2022.
+- Line-up a časy: Tragedis 20:00–21:00, SPS 21:20–22:20, Nežfaleš 22:40–23:40, Supertesla 23:55–00:50. Vstupné 300 Kč předprodej / 350 Kč na místě.
+- Použito existující venue Melodka `00127`; nebyl založen duplicitní záznam místa.
+- Přidán source `source_plexis_concert_branch_2022_part15.json`; čítač event zvýšen na 370. Účasti zůstávají announced, produkční import neproveden.
+- Další dohledávání v rámci SPS větve: zbývá projít další archivní koncerty SPS 2022, především detailní programy a případné další prioritní společné kapely.
