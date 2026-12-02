@@ -1,0 +1,59 @@
+{
+  "type": "venue",
+  "id": "00181",
+  "key": "venue-hrad-dalecin-cz",
+  "name": "Zřícenina hradu Dalečín",
+  "aliases": [
+    "Hrad Dalečín",
+    "Tolenstein",
+    "Tollenstein"
+  ],
+  "city": "Dalečín",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Zřícenina hradu Dalečín, 592 41 Dalečín, Česko",
+  "gps": {
+    "lat": 49.59244,
+    "long": 16.2436731
+  },
+  "urls": [
+    {
+      "type": "regional_tourism",
+      "url": "https://www.vysocina.eu/turisticke-cile/zricenina-hradu-dalecin"
+    },
+    {
+      "type": "heritage_reference",
+      "url": "https://www.soupispamatek.cz/arl-kcz/cs/detail/?idx=kcz_un_auth%2A0006361"
+    }
+  ],
+  "website_url": "https://www.dalecin.cz/",
+  "description": {
+    "period": null,
+    "text": "Volně přístupná zřícenina gotického hradu v obci Dalečín nad řekou Svratkou. Tolenstein fest používá označení Tolenstein podle názvu festivalu; zdroje se rozcházejí v tom, zda je Tolenstein historicky doloženým názvem hradu, proto je v profilu ponechán jako alias s poznámkou."
+  },
+  "venue_type": "castle_ruins",
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "sources": [
+    {
+      "url": "https://www.vysocina.eu/turisticke-cile/zricenina-hradu-dalecin",
+      "note": "Regionální turistický portál Vysočina.eu popisuje zříceninu hradu Dalečín a uvádí Tolenstein jako německý název."
+    },
+    {
+      "url": "https://www.jednoustopouceskem.cz/listing/hrad-dalecin/",
+      "note": "Zdroj upozorňuje, že označení Tolenstein není historicky doloženo a objevuje se až v místopisných pracích 19. století."
+    },
+    {
+      "url": "https://rocksound.cz/2023/10/01/tolenstein-fest-2023-alternativni-festival-v-mystickem-prostredi/",
+      "note": "Report Tolenstein festu popisuje místo konání jako torzo gotického hradu Tolenstein v Dalečíně."
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "regional_tourism_and_post_event_report",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Název entity je veden jako Zřícenina hradu Dalečín; festivalový alias Tolenstein je zachován. Rozpor o historické doloženosti názvu není rozhodnut."
+  ]
+}
