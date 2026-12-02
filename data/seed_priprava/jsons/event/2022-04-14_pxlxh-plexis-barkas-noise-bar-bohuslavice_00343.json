@@ -1,0 +1,90 @@
+{
+  "type": "event",
+  "id": "00343",
+  "tour_id": null,
+  "key": "event-pxlxh-plexis-barkas-noise-bar-2022-04-14",
+  "name": "P×L×H, Plexis a Barkas",
+  "event_type": "concert",
+  "date": "2022-04-14",
+  "date_from": "2022-04-14",
+  "date_to": "2022-04-14",
+  "city": "Bohuslavice nad Metují",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00213",
+  "venue_key": null,
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00986",
+      "band_key": "band-pxlx-event-only-2022",
+      "name": "P×L×H",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-04-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-04-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00091",
+      "band_key": "band-barkas-cz",
+      "name": "Barkas",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-04-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-04-14",
+    "text": "Koncert P×L×H, Plexis a Barkas v NOISE Baru v Bohuslavicích nad Metují. Archivní detail uvádí všechny tři interprety a adresu Bohuslavice 201; čas začátku neuvádí. Odehrání setů zatím není nezávisle potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/p%C3%97l%C3%97h-plexis-a-barkas/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/p%C3%97l%C3%97h-plexis-a-barkas/",
+      "note": "Archivní detail uvádí datum 14. 4. 2022, NOISE Bar, adresu Bohuslavice 201 a line-up P×L×H, Plexis a Barkas.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Konkrétní odehrání jednotlivých setů zatím není nezávisle doloženo."
+  ]
+}
