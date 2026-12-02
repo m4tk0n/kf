@@ -4,11 +4,11 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** F.O.S.GEN. `00514`; založen ověřený profil, otevřeno dohledávání koncertů 2025–2026. Maximální hloubka této větve je 2 hrany. Podrobný checkpoint je v `../../docs/research-progress.md` a `../../jsons/_status.json`.
+> **Aktuální výzkumná větev (2. 12. 2026):** F.O.S.GEN. `00514`; založen ověřený profil, potvrzen event `00170` a založeny oznámené eventy `00163`–`00169`. Maximální hloubka této větve je 3 hrany. Podrobný checkpoint je v `../../jsons/source/_research-progress.md` a aktivní stav v `../../jsons/_status.json`.
 >
 > **Navazující pořadí:** po dokončení tříhranné cesty HNF pokračovat podle otevřených úkolů a doložených vazeb; Bon Pari, Soukromey pozemek a IQ:60 zůstávají dalšími historickými kořeny.
 >
-> **Hloubka výzkumu:** Pro aktivní větev F.O.S.GEN. platí uživatelský limit 2 hrany; třetí úroveň se nerozvíjí. Starší větve si zachovávají vlastní zaznamenané limity.
+> **Hloubka výzkumu:** Pro aktivní větev F.O.S.GEN. platí limit nejvýše 3 doložené hrany. Starší větve si zachovávají vlastní zaznamenané limity.
 >
 > **Aktivní katalog:** typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní registry číselných ID pro svůj druh entity. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají přímo v souborech `source/*.json`; vazby na ně jsou v `sources[]` příslušných entit. Žádný společný `_index.json` ani souhrnný registr všech typů se nevytváří.
 
@@ -1916,36 +1916,28 @@ Další krok: pokračovat koncerty Nízké úrovně v letech 2022–2024 a festi
 Na základě pravidla potvrzeného uživatelem se akce ukládají už na základě pozvání / zveřejněného programu. Není nutné čekat na potvrzení, že kapela skutečně nastoupila. Eventy 00163–00169 jsou proto založené a F.O.S.GEN. je v jejich vazbě veden jako `announced`; nikoli jako `confirmed_performed`. Pokud se později ověří, že kapela nenastoupila, doplní se to do popisu konkrétního eventu. Záznamy míst 00111–00117 jsou také vytvořené. Podrobné zdroje a popisy jsou v `jsons/source/_research-progress.md` a v jednotlivých eventech.
 
 
-### Fosgen / F.O.S.GEN. – potvrzené vystoupení Hudbou proti SPD (2. 12. 2026)
+### Fosgen / F.O.S.GEN. – aktuální stav větve (2. 12. 2026)
 
-Bylo dohledáno post-event potvrzení konkrétního vystoupení současné pražské kapely Fosgen / F.O.S.GEN. Anarchistická federace v reportáži publikované 24. 9. 2025 popisuje, že ve čtvrtek 18. 9. 2025 během předvolebního jarmarku SPD na Jižním Městě punková kapela Fosgen spustila protestní hudební happening na trávníku opodál, zatímco promlouval Tomio Okamura. Reportáž popisuje policejní zásah a cituje následné prohlášení kapely podepsané „F.O.S.GEN!“, čímž propojuje zápisy Fosgen a F.O.S.GEN. Oficiální harmonogram jarmarků SPD uvádí 18. 9. 2025 roh ulic Bajkonurská a Opatovská naproti stanici metra Háje, časový rámec 13:00–18:00.
+Kořen větve: kapela Fosgen / F.O.S.GEN. 00514. Maximální hloubka je 3 hrany. Oznámené koncerty se ukládají do seedu se stavem účasti announced; není nutné čekat na post-event potvrzení. Skutečné odehrání se následně ověřuje a stav účasti se aktualizuje.
 
-Založen event `00163` – „Hudbou proti SPD – protestní happening s Fosgenem“, datum 18. 9. 2025, Praha 11 – Jižní Město, bez odhadovaného času vystoupení. Nová dočasná venue `00111` – „Trávník u předvolebního jarmarku SPD“, adresa lokality roh Bajkonurské a Opatovské; přesné místo trávníku v rámci lokality není známo. Aktualizován profil kapely `00514` o přesné datum a potvrzenou koncertní vazbu. Vytvořen source profil `source_fosgen_hudbou-proti-spd-2025.json`.
+**Potvrzená odehraná akce**
+- Event 00170 – 18. 9. 2025, „Hudbou proti SPD – protestní happening s Fosgenem“, Praha 11 – Jižní Město, venue 00118. Reportáž Anarchistické federace z 24. 9. 2025 potvrzuje vystoupení Fosgenu a cituje prohlášení podepsané F.O.S.GEN.; oficiální harmonogram jarmarku upřesňuje roh ulic Bajkonurská a Opatovská naproti metru Háje. Přesný čas setu a přesný bod na trávníku nejsou doloženy.
 
-Tím je doloženo první konkrétní vystoupení této větve po období vzniku 2022/2023; nejde však o potvrzení, že šlo o úplně první koncert kapely. Otevřené zůstávají ostatní kandidátní koncerty 2025–2026, přesné datum prvního koncertu 2023, koncerty 2024 a bibliografické údaje k The Punkavec č. 2 a č. 10. Produkční import neproveden.
+**Oznámené akce uložené k dalšímu ověření**
+- 00163 – 7. 11. 2025, Davová psychóza + F.O.S.GEN., Žlutý pes, Pardubice. TicketLive označuje koncert jako proběhlý; Punkgen uvádí F.O.S.GEN. v line-upu. Přímé potvrzení konkrétního setu zatím chybí.
+- 00164 – 15. 11. 2025, Fuck Off System Generator Tour, Hospoda Brouk, Praha. Bandzone uvádí F.O.S.GEN. 19:45–20:15 a další účinkující Fogi & S. P., Antistress, Interpunkce a Riot Chaos.
+- 00165 – 21. 2. 2026, Punk Rock Night, Bajkazyl, Hradec Králové; Nátěrová hmota, The Peacemakers a F.O.S.GEN.
+- 00166 – 23. 5. 2026, JelenFest Open Air, Mimoň; F.O.S.GEN. v programu městského zpravodaje.
+- 00167 – 5. 6. 2026, Narozeninoví Marvini v Motole; pozvánka V.T. Marvin uvádí F.O.S.GEN. společně s pořadateli.
+- 00168 – 14.–15. 8. 2026, Vzdor Fest XII, Výletiště u Zrzávky, Hostašovice; F.O.S.GEN. v sobotním programu.
+- 00169 – 6. 11. 2026, Last Fuck Off System Generator Party, Ostrava; oznámený program Duck, BackFlippingDog, Deafect a F.O.S.GEN.
 
+Pro oznámené akce jsou založeny samostatné venue profily 00111–00117; protestní happening má dočasnou venue 00118. Eventy 00163–00169 zatím nemají kompletně strukturované všechny spoluúčinkující kapely. Další průchod má doplnit plné line-upy, časy a vazby na existující nebo nové profily kapel; nové kapely se zakládají pouze po ověření identity.
 
-### Fosgen / F.O.S.GEN. – prověření dalších kandidátů a fanzinu (2. 12. 2026)
+**Další otevřené úkoly**
+- Dohledat první přesný koncert současné kapely v roce 2023 a koncerty z roku 2024; profil zatím uvádí pouze rok 2023 podle dodaného podkladu.
+- Ověřit úplné line-upy a skutečnou účast F.O.S.GEN. u eventů 00163–00169; případné nenastoupení zaznamenat místo automatického potvrzení.
+- Získat bibliografické údaje a obsah The Punkavec č. 2 (rubrika Mládí vřed) a č. 10 (rozhovor s Pudinkem). Shop The Fialky potvrzuje tištěný fanzine, ale veřejná stránka neuvádí čísla ani obsah.
+- Zachovat rozlišení současné pražské kapely Fosgen / F.O.S.GEN. od zahraniční kapely FOSGENE.
 
-Další kontrola kandidátních akcí zatím nepřinesla druhé dostatečně přímé potvrzení vystoupení F.O.S.GEN., ale zpřesnila stav důkazů:
-- `7. 11. 2025 – Žlutý pes, Pardubice`: TicketLive označuje koncert Davové Psychózy jako „Již proběhlo“ a uvádí začátek 20:00; městský program Pardubic potvrzuje koncert ve Žlutém psu; Punkgen uvádí F.O.S.GEN. v line-upu. Zatím však chybí post-event doklad konkrétního setu F.O.S.GEN.; event se nezakládal.
-- `15. 11. 2025 – Hospoda Brouk, Praha`: Bandzone uvádí F.O.S.GEN. v programu od 19:45 do 20:15, ale stránka zůstává pouze oznámením koncertu bez post-event potvrzení.
-- `21. 2. 2026 – Bajkazyl, Hradec Králové`: Darkzin uvádí datum, začátek 20:00 a sestavu Nátěrová hmota, The Peacemakers a F.O.S.GEN.; obsah stránky je datován k 8. 2. 2026, tedy před akcí.
-- `23. 5. 2026 – JelenFest, Mimoň`: Mimoňský zpravodaj z května 2026 uvádí F.O.S.GEN. mezi kapelami programu; jde o předakční oznámení.
-- `5. 6. 2026 – Narozeninoví Marvini, Motol`: dohledán programový záznam, nikoli post-event potvrzení.
-- `14.–15. 8. 2026 – Vzdor Fest XII, Hostašovice`: Fobia, Czechcore, Bandzone a další programové stránky uvádějí F.O.S.GEN. v sestavě. Report SEE YOU IN HELL z 31. 8. 2026 potvrzuje, že festival proběhl, ale neuvádí konkrétně set F.O.S.GEN.; event proto zůstává nepotvrzený.
-- `6. 11. 2026 – Last Fuck Off System Generator Party, Ostrava`: dohledané stránky jsou pouze pozvánky/programové záznamy; post-event report nebo fotodokumentace setu nebyly nalezeny.
-
-K The Punkavec: oficiální shop The Fialky nabízí produkt „The PUNKAVEC“ a výslovně jej označuje jako tištěný fanzine, ale veřejná produktová stránka neuvádí číslo ani obsah. Čísla 2 a 10 a jejich obsah (rubrika Mládí vřed / rozhovor s Pudinkem) proto zůstávají neověřené; digitální kopie nebyla nalezena. Přesné datum a venue prvního koncertu v roce 2023 se rovněž nepodařilo veřejně doložit; v profilu zůstává pouze rok 2023 z dodaného podkladu.
-
-Závěr: event `00163` z 18. 9. 2025 je zatím jediné nové vystoupení F.O.S.GEN. v této větvi, které má přímou post-event reportáž potvrzující skutečné odehrání. Ostatní kandidáty ponechat mimo event index do získání přímějšího potvrzení.
-
-
-### Oprava indexů a StreetPárty 2026 (2. 12. 2026)
-
-- Opravená kolize ID: protestní happening 18. 9. 2025 je event 00170 a dočasná venue 00118; původní 00163 (Žlutý pes) a 00111 (Žlutý pes) zůstávají původním záznamům.
-- Nový event 00171 – StreetPárty na Náměstí Míru, Praha, 10. 4. 2026; oznámené kapely Duck 00534, Noize Fucktory 00535 a F.O.S.GEN. 00514.
-- Venue Náměstí Míru má ID 00119. Duck a Noize Fucktory mají samostatné profily a zdroje.
-- Všechny tři vazby na StreetPárty mají stav announced; žádné skutečné vystoupení nebylo tímto zdrojem potvrzeno.
-- Hloubka větve nastavena na 3 hrany. Metodika doplněna o tvrdou chronologickou kontrolu vazeb Band–Event a pravidlo, že veřejné oznámení stačí pro založení eventu.
-- Produkční import neproveden.
+Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čítače: band 00533, venue 00118, event 00170, tour 00002. Produkční import neproveden.
