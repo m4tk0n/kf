@@ -1502,3 +1502,15 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Album uvádí datum 25. 7. 2003. To je nadále v rozporu s Setlist.fm, Punk Portálem, dobovým oznámením Vasárnap a koncertními archivy, které potvrzují 18.–19. 7. 2003. Fotografie dokazují účast kapel na Punk Island II, ale neumožňují určit, zda 25. 7. je chybné datum, datum zveřejnění či další samostatný termín. Rozpor zůstává otevřený; datum eventu nebylo změněno.
 - Aktuální stav ročníku 2003: **22 doložených jmen z historického odhadu 38; 16 jmen zůstává neidentifikovaných**. Čítače zůstávají 258 kapel, 37 míst, 45 akcí a 2 turné. Produkční import neproveden.
 - Další krok: dohledat, zda lze z fotografií/archivu potvrdit přesný termín a další kapely; poté pokračovat otevřenými line-upy Punk Island 2002 (8/27) a 2004 (29/40).
+
+
+## Punk Island 2003 – rekonstrukce reportu Punk Portálu a denního programu (2. 12. 2026)
+
+- Otevřen celý dobový report Pap Dávida: https://www.punkportal.hu/article.php?id=142, publikovaný 9. 8. 2003. Článek popisuje 17. 7. jako nultý den příjezdu a táboření; vlastní hudební dny jsou 18. a 19. 7. Dne 20. 7. autor pouze popisuje odjezd a dopravu, nikoli další festivalový program.
+- Páteční report (18. 7.) výslovně zmiňuje Auróru a LecsaPUNK. Identita odpovídá maďarské kapele Lecsa-Punk (Bandcamp a oficiální YouTube uvádějí maďarskou hardcore-punkovou kapelu založenou 1993). Založen nový zahraniční profil Lecsa-Punk 00259 a propojen s eventem 00044. První kapelu pátečního programu autor zaznamenal kolem poledne, ale její název neznal; nevytváří se proto spekulativní profil.
+- Sobotní report (19. 7.) výslovně jmenuje Barackcu, Speichelbroiss, Konflikt, Cool Head Clan a Mensen. U Speichelbroiss vzniká rozpor: report ji řadí na sobotu, Setlist.fm na pátek. Rozpor je zapsán, den není sjednocen.
+- Další denní rozpory: report i Setlist.fm řadí Auróru na pátek, ale archiv Totálního nasazení ji uvádí v sobotním přehledu. Zóna A má vlastní archivní záznam 18. 7., zatímco archiv Totálního nasazení ji rovněž uvádí v soupisu sobotního programu. Tyto rozdíly jsou ponechány jako rozpory, nikoli řešeny odhadem.
+- Datum 25. 7. v titulku Punkgen galerie je nyní evidováno jako datum nahrání/umístění fotogalerie, nikoli jako další termín festivalu. Fotografie DPH, Konflikt a Odpad nadále dokládají účast těchto kapel; den vystoupení neurčují.
+- Event 00044 nyní obsahuje **23 propojených kapel**. Z toho některé mají doložený konkrétní den a některé pouze účast na ročníku. Historický odhad 38 účinkujících ponechává **15 zatím neidentifikovaných**. 17. 7. se eviduje jako nultý příjezdový den, nikoli jako doložený den koncertního programu.
+- Čítače po založení Lecsa-Punk: **259 kapel, 37 míst, 45 akcí, 2 turné**. Aktualizovány event 00044, source_punk_island_2003.json, nový profil kapely, index kapel, čítače a oba výzkumné dokumenty. Produkční import neproveden.
+- Další krok: prohledat report a navázané profily účinkujících pro další jména, zvláště maďarské kapely a neznámou páteční kapelu; poté dohledat úplný sobotní line-up. Otevřený report Incipitum se zatím nepodařilo načíst.
