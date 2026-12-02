@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky `00049` → festivaly 2024 a 2025 (eventy `00186`, `00187`) a Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ (event `00188`); doplněny nové profily `00583`–`00586` a venue `00132`.
+- **Dokončená pracovní jednotka:** Staré pušky `00049` → festivaly 2024/2025 (eventy `00186`, `00187`), Svět sám pro sebe ´25 (event `00188`) a Brněnecfest XXIV (event `00189`); doplněny nové profily `00583`–`00589` a venue `00132`.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Staré pušky `00049` → koncertní historie 2024–2025, festivaly Staré pušky 2024/2025 a další doložené návaznosti, maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 580 | `00586` |
+| Kapely | 583 | `00589` |
 | Místa | 132 | `00132` |
-| Akce | 188 | `00188` |
+| Akce | 189 | `00189` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=586`, `venue=132`, `event=188`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=589`, `venue=132`, `event=189`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1306,7 +1306,7 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Event `00188`: Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ, 17. 1. 2025, Národní dům, Ústí nad Labem. Bandzone uvádí sety Tragedis 19:00, V.T. Marvin 20:00, Houba 21:00, Totální nasazení 22:30 a Staré pušky 23:30. Zdroje dokládají program před akcí; event_status zůstává unknown.
 - Nové kapely: Ramones Bratislava `00583` (punk, SK), Copycats `00584` a Žádný Ostych `00585` (obě unclassified, identita zatím nedostatečná), Frankie & The Deadbeats `00586` (country, Praha; unclassified v K&F). Nové místo `00132` Národní dům, Ústí nad Labem; adresa zůstává null.
 - Zdrojový profil: `source_stare-pusky-festivals-2024-2025.json`. Aktualizovány band/venue/event indexy, čítače a `_status.json`. Produkční import neproveden.
-- Další krok: ověřit Staré pušky na Brněnecfestu 5. 7. 2025, Slánském Valníku 22.–24. 8. 2025 a další samostatné koncerty 2025; poté archiv 2024 mimo festival.
+- Další krok: ověřit účast a program Slánského Valníku 22.–24. 8. 2025 a další samostatné koncerty Starých pušek; poté projít archiv 2024 mimo festival.
 
 
 - **Kontrola zdrojové záměny:** stránka `hlucin770.cz/probehle-akce/` s programem The Fialky, Houba, Driák, V.V.Ú. a dalšími patří ke třetímu ročníku Staré pušky festivalu 2026, nikoli k ročníku 2025. Byla odstraněna z důkazů eventu `00187`; ročník 2025 stojí na oficiální stránce SAK, předakčním článku Deníku a post-event archivu Nežfaleš.
