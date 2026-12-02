@@ -106,3 +106,8 @@ Z archivu Plzeňské hudby doplněno osm odehraných koncertů P.V.A. z let 2010
 ## 2. 12. 2026 – P.V.A. – koncerty 2012–2013
 
 Doplněno pět koncertů P.V.A. z let 2012–2013 (eventy `00108`–`00112`) s line-upy, místy, začátky a vstupným, pokud bylo uvedeno. Založeno pět profilů kapel `00480`–`00484` a historické místo Vinárna pod věží `00079`. Vytvořeny roční event indexy 2012 a 2013. Kontrola potvrdila všechny vazby na existující kapely a místa. Produkční import neproveden.
+
+
+## 2. 12. 2026 – P.V.A. – koncerty 2016–2017
+
+Doplněno pět koncertů P.V.A. z let 2016–2017 (eventy `00113`–`00117`), sedm kapelních profilů `00485`–`00491` a tři místa `00080`–`00082`. Profily Budulínek a Sisus Ralsis rozšířeny o žánr a původ. Vytvořeny roční event indexy 2016 a 2017. Kontrola potvrdila všechny vazby na existující kapely a místa. Produkční import neproveden.
