@@ -1189,3 +1189,9 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Oficiální web See You In Hell zveřejnil 31. 8. 2026 poděkování: „VZDOR fest XII. byl excelentní“, poděkoval Arnoštu Vzdorovi za pozvání a návštěvníkům za podporu v kotli. Zdroj https://www.seeyouinhell.cz/novinky.html.
 - Event `00168` je proto nyní `event_status=occurred`. Vazba See You In Hell `00564` je `confirmed_performed`.
 - Tento zdroj nepotvrzuje individuálně vystoupení F.O.S.GEN.; jeho vazba `00514` zůstává `announced`. Stejně tak zůstávají announced ostatní kapely bez vlastního post-event důkazu.
+
+### Vzdor Fest XII – starší vs. novější program a doplnění profilu How Long?
+
+- Starší informační stránka Fobiazine https://www.fobiazine.net/article/14755/vzdor-fest-xii-info uvádí navíc MENTAL TENSION a THE BASTARD. Novější denní rozpis z 12. 8. 2026 https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich je již neuvádí. Profily `00579` a `00580` a vazby v eventu `00168` jsou proto zachovány jako dříve oznámené (`announced`), bez dne a bez potvrzení vystoupení.
+- How Long? `00574` bylo doplněno podle Darkzin: česká kapela, vznik 1995, crust core / d-beat, původ Ostrava, Karviná a Český Těšín. Zdroj https://buyer-api.darkzin.cz/shlednute-kapely/how-long-/.
+- Počet kapel po doplnění: 574; poslední ID `00580`. Ostatní indexy a entity zůstávají beze změny.
