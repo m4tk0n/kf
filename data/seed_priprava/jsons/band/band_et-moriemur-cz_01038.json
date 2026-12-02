@@ -1,0 +1,83 @@
+{
+  "type": "band",
+  "id": "01038",
+  "key": "band-et-moriemur-cz",
+  "identity_id": "01038",
+  "name": "Et Moriemur",
+  "aliases": [],
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2008,
+  "genres": [
+    "death metal",
+    "doom metal"
+  ],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://etmoriemur.com/home/?page_id=10"
+    },
+    {
+      "type": "profile",
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/et-moriemur/"
+    }
+  ],
+  "website_url": "https://etmoriemur.com/",
+  "logo_url": null,
+  "description": {
+    "period": "2008–2026",
+    "text": "Pražská death/doom metalová kapela založená v únoru 2008. V roce 2022 je uvedena v programu Basinfirefestu 23.–26. 6. ve Spáleném Poříčí; samostatný denní rozpis pořadatele ji řadí na neděli 26. 6. Účast je v této větvi evidována jako oznámená, bez nezávislého post-event potvrzení."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://etmoriemur.com/home/?page_id=10",
+      "note": "Oficiální historie kapely: založení v únoru 2008 v Praze, vznik sestavy a diskografie.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "city",
+        "formed",
+        "description"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/et-moriemur/",
+      "note": "Profil kapely uvádí Česko, Prahu, rok vzniku 2008 a žánr Death/Doom Metal.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "city",
+        "country",
+        "formed",
+        "genres"
+      ]
+    },
+    {
+      "url": "https://basin.cz/cs/a/29/jednodenni-vstupenky",
+      "note": "Oficiální rozpis nedělního programu Basinfirefestu uvádí Et Moriemur.",
+      "role": "primary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+      "note": "Archivní line-up Basinfirefestu uvádí Et Moriemur.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.85,
+  "verification_level": "official_profile_plus_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účast na Basinfirefestu 2022 je doložena programem; skutečné odehrání setu zatím není nezávisle potvrzeno."
+  ]
+}
