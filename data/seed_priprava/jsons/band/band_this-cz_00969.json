@@ -1,0 +1,65 @@
+{
+  "type": "band",
+  "id": "00969",
+  "key": "band-this-cz",
+  "identity_id": "00969",
+  "name": "TH!S",
+  "aliases": [],
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": null,
+  "genres": [
+    "root rock",
+    "stoner rock"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/thiscz?at=info&cd=1"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Pražsko-středočeská root-rocková kapela, která po období hraní coververzí začala tvořit vlastní skladby. Bandzone ji řadí do rocku a stoner rocku; název se zapisuje stylizovaně TH!S."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/thiscz?at=info&cd=1",
+      "note": "Pražsko-středočeská root-rocková kapela, která po období hraní coververzí začala tvořit vlastní skladby. Bandzone ji řadí do rocku a stoner rocku; název se zapisuje stylizovaně TH!S.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "genres",
+        "formed"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/554519-opava-stribrne-jezero-holba-rock-na-grilu-2025",
+      "note": "Bandzone uvádí TH!S v programu Holba Rock na grilu 2025.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iawNG7VfNtE",
+      "note": "Oficiální aftermovie Radio Čas Rock uvádí TH!S mezi kapelami, které na festivalu skutečně hrály.",
+      "role": "primary",
+      "supports": [
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "artist_profile_and_official_festival_aftermovie",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
