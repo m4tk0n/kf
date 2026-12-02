@@ -1659,7 +1659,7 @@ Třetí hrana přes záznam: Z kopce `00413` → split album *Ještě pořád ta
 
 ### Aktuální stav po větvi HNF
 
-420 indexovaných kapel (poslední ID `00422`), 59 míst (poslední ID `00059`), 81 akcí (poslední ID `00081`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
+420 indexovaných kapel (poslední ID `00422`), 59 míst (poslední ID `00059`), 82 akcí (poslední ID `00082`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
 
 
 ## První koncerty laureátů Rockfestu 87 – třetí hrana (2. 12. 2026)
@@ -1670,3 +1670,6 @@ Třetí hrana přes záznam: Z kopce `00413` → split album *Ještě pořád ta
 - Založeno místo `00059` Neprakta klub (historický), Most; přesná historická adresa není ověřena. Současný profil klubu na Zdeňka Fibicha 2832/46 není automaticky připsán historickému místu z roku 1985.
 
 Aktuální počty indexovaných záznamů: 420 kapel (poslední ID 00422), 59 míst (poslední ID 00059), 81 akcí (poslední ID 00081), 2 turné. Produkční import neproveden.
+
+
+Precedens `00418` má vedle prvního koncertu v dubnu 1982 také doložený brněnský koncert v prosinci 1982 (`00082`). Z něj se zachovaly nejstarší písně, které byly součástí kompletního CD vydání Co nám zbejvá z roku 2013.
