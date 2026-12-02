@@ -1633,3 +1633,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00153`: Pod Chlístovskou skalou, Chlístov; přesná uliční adresa a GPS nejsou uvedeny.
 - Nové profily `00784` Starts (DE, event-only), `00785` Human DogFood (FR, event-only), `00786` Projekt-X (Havlíčkův Brod, thrash metal) a `00787` HNF (event-only, identita neověřena).
 - Source profil: `source_xv_punk_fest_2022_chlistov.json`. Produkční import neproveden.
+
+
+## Altros Rockfest 2022 – Roudnice nad Labem (2. 12. 2026)
+
+- Event `00238`: Altros Rockfest 2022, 8.–9. 7. 2022, letní scéna Zámecké zahrady v Roudnici nad Labem (`00154`), 13:00–23:59, vstupné 250–450 Kč.
+- Festivalový přehled uvádí Gaia Mesiah, Törr, E!E, Hentai Corporation, SPS, Fatal Punishment, Steelfaith, DC Radio a další. E!E je potvrzeno v archivu proběhlých koncertů; ostatní účasti zatím announced.
+- Nové venue `00154`: Zámecká zahrada Roudnice nad Labem; přesná uliční adresa a GPS nejsou uvedeny.
+- Nové event-only profily `00788`–`00792`: Gaia Mesiah, Törr, Fatal Punishment, Steelfaith a DC Radio; jejich další historie se nerozšiřuje bez identifikačního ověření.
+- Úplný line-up zůstává otevřený, protože festivalový přehled uvádí také další nejmenované kapely.
+- Source profil: `source_altros_rockfest_2022.json`. Produkční import neproveden.
