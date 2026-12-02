@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 88 – Tvrdé jádro `00064` → Radegast `00404` → krajské kolo Rockfestu Ostrava 1987 `00072`; Visací zámek `00406` → první ostravský koncert v Žaláku `00073`; Už jsme doma `00407` → Koncert straněných skupin v Teplicích `00074`; Majklův strýček `00405` → Live Brno/Rubín `00075`, Zlatý meloun `00076`, PKOJF `00077`, plánovaný Futurum `00078`. Další třetí hrany: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: ověřit úplný program Rockfestu 1987, koncertní záznam Live in Pakul '87 a další doložené koncerty Radegastu, Majklova strýčka, Visacího zámku a Už jsme doma.
+- **Aktivní větev:** HNF `00402` → Rockfest 88 `00064` → Tři sestry `00419`, Radegast `00404` → krajské kolo Rockfestu Ostrava 1987 `00072`; Visací zámek `00406` → první ostravský koncert v Žaláku `00073`; Už jsme doma `00407` → Koncert straněných skupin v Teplicích `00074`; Majklův strýček `00405` → Live Brno/Rubín `00075`, Zlatý meloun `00076`, PKOJF `00077`, plánovaný Futurum `00078`. Další třetí hrany: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: ověřit úplný program Rockfestu 1987, koncertní záznam Live in Pakul '87 a další doložené koncerty Radegastu, Majklova strýčka, Visacího zámku a Už jsme doma.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,7 +16,7 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 410 | `00412` |
+| Kapely | 419 | `00421` |
 | Místa | 57 | `00057` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
@@ -712,3 +712,8 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Majklův strýček → `00078` plánovaný koncert ve smíchovském Futuru 23. 11. 1988. Záznam StB potvrzuje pouze plán; event_status je unknown a status účasti listed_as_planned. Není započítán jako odehraný koncert a venue není spojeno s dnešním Futurum Music Bar bez potvrzení identity prostoru.
 - Nová místa `00055`–`00057`: klub Rubín Brno, Zlatý meloun – klub v Michalské ulici a letní scéna PKOJF v Holešovicích. U Rubínu a PKOJF zůstává přesná adresa neznámá; u Zlatého melouna je ověřena pouze Michalská ulice bez čísla domu.
 - Nové eventy `00072`–`00078` jsou indexovány do let 1985, 1987 a 1988. Čítače nyní band=412, venue=57, event=78, tour=2. Produkční import neproveden.
+
+
+## Rockfest 87 – laureáti a další návazné profily (2. 12. 2026)
+
+ČT24 zveřejnila reportáž z posledního dne Rockfestu 1987 (26. 4. 1987) a jmenovala laureáty Buty, Z kopce, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha a Precedens. Tito účastníci byli doplněni do eventu 00063; přesný den a čas jejich setů zůstávají neznámé. Založeny profily Z kopce 00413, Laura a její tygři 00414, Titanic 00415, Betula Pendula 00416, Hudba Praha 00417, Precedens 00418, Tři sestry 00419, Jasná Páka 00420 a Minimální orchestr 00421. Hudba Praha a Jasná Páka sdílejí identity_id 00417; samostatné veřejné názvové etapy nejsou sloučeny. Minimální orchestr je třetí hranou přes Betula Pendula. Rockfest 88 (event 00064) byl rozšířen na festivalový celek 1.–3. 4. 1988; program Tvrdé jádro z Malého sálu 1. 4. v 17:00 je zachován v stage_programs. Tři sestry a Masomlejn jsou potvrzeni jako účastníci Rockfestu 88, ale jejich scéna není určena.
