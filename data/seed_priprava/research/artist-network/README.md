@@ -1802,3 +1802,21 @@ Otevřené pokračování:
 - Ověřit, zda se koncert 20. 12. 2025 v Barráku skutečně uskutečnil.
 
 Aktuální indexované počty po této dávce: 508 kapel, 98 míst, 133 akcí, 2 turné. Nejvyšší ID: band `00510`, venue `00098`, event `00144`. Produkční import neproveden.
+
+
+## Buřinky II → Festival/Noc mrtvých kapel 2003 (2. 12. 2026)
+
+Zpracována akce `00145` – 4. 7. 2003, Tenisák – areál TJ Sokol Děhylov, Děhylov. Oficiální historie Buřinek II používá název **Festival mrtvých kapel** a uvádí line-up Buřinky II `00411`, Marxova tchýně `00509`, Úspěch `00511`, Hazard `00512` a Vabank `00513`. Profil pořadatelské kapely Hazard používá název **Noc mrtvých kapel** a potvrzuje účast Buřinek II, Marxovy tchýně a Vabanku. Jde o jedinou akci, názvové varianty jsou zachovány v jednom eventu.
+
+Archiv PUNKWORLD zveřejněný 8. 7. 2013 obsahuje samostatné živé záznamy Buřinek II, Marxovy tchýně, Úspěchu a Hazardu označené 4. 7. 2003 Děhylov. Tím je doloženo skutečné odehrání nejméně těchto čtyř kapel. Vabank je doložen dvěma retrospektivními profily, samostatný živý záznam v tomto archivu nalezen nebyl.
+
+Nové profily:
+- Úspěch `00511` – ostravská death folk punk rocková kapela s frontmanem Rosťou Petříkem; propojení Petříka s Buřinkami II potvrzuje rozhovor Ostravan.
+- Hazard `00512` – rocková kapela z Hlučína, vznik 1988, ukončení činnosti 1998; profil kapely potvrzuje její pořadatelskou roli při Noci mrtvých kapel v roce 2003.
+- Vabank `00513` – účastník akce doložený oběma kapelními profily. Přesná identita zůstává otevřená; profil je záměrně bez města a žánru, aby nedošlo ke sloučení s jinými kapelami stejného jména. Česká televize zmiňuje historický kytarový Vabank na severomoravské scéně 80. let, ale totožnost s účastníkem akce není prokázána.
+
+Nové místo: Tenisák – areál TJ Sokol Děhylov `00099`, Ke Koupališti 161/14, 747 94 Děhylov. Oficiální web TJ Sokol potvrzuje tenisové kurty z roku 1985, budovu zázemí z roku 1989 a provoz hospůdky TENISÁK od roku 1995. Přesná část areálu využitá pro festival není doložena, proto se eviduje celý areál.
+
+Source profil: `source_burinky-ii_festival-mrtvych-2003.json` (7 zdrojů). Aktualizovány profily, indexy kapel, míst a eventů a čítače. Hloubka větve: Buřinky II → event 00145 → další účinkující (3 hrany); dále se jejich historie v této větvi nerozvíjí. Produkční import neproveden.
+
+Další krok: dohledat koncert Buřinek II v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích z roku 1998. Následně prověřit koncertní body v klubech Rockhill, C5 a Žalák (Pogo), pro které oficiální historie zatím neuvádí přesná data.
