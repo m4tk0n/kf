@@ -663,7 +663,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 
 ## Nová větev HNF – zahájení (2. 12. 2026)
 
-- Kořen větve: Hrdinové nové fronty (HNF), nový profil `00402`, klíč `band-hrdinove-nove-fronty-cz`. Profil a zdrojový profil `source_hnf_band_profile.json` byly založeny v seed databázi; čítač kapel je nyní 402.
+- Kořen větve: Hrdinové nové fronty (HNF), nový profil `00402`, klíč `band-hrdinove-nove-fronty-cz`. Profil a zdrojový profil `source_hnf_band_profile.json` byly založeny v seed databázi. Přes společný Rockfest 1987 je doložena F.P.B.; její úplný profil `00403` a zdrojový profil `source_fpb_band_profile.json` jsou rovněž založeny. Čítač kapel je nyní 403.
 - Základní identita ověřena: Jihlava, vznik 1985, původní sestava Petr „Biafra“ Štěpán, Pavel „Naci“ Štěpán a Leoš „Kosťa“ Kostelecký; hlavní období 1985–1988. Předpremiérové vystoupení pod názvem Vylízaný palice v září 1985 je odlišeno od prvních koncertů pod názvem HNF, které Česká televize klade do listopadu 1985.
 - První doložený koncertní uzel: Rockfest 1987, Palác kultury Praha. Archivní galerie Punk.cz obsahuje snímky HNF a zároveň popisky F.P.B., Majklův strýček, Modrý Tanky, Radegast a Zóna A. Zatím jde o doložené účastníky fotografické galerie, nikoli o kompletní line-up festivalu; den a čas vystoupení HNF nejsou ověřeny.
 - Záznam HNF z Rockfestu 1987 vyšel jako `Punk a pogo. Live in Rockfest 87` (PHR Records, LP 2023); jeho katalogový tracklist je propojen v profilu HNF. Diskografie dále obsahuje doložené demosnímky, živé nahrávky a kompilace podle České televize a CzechMusic Database. Úplnost katalogu zůstává otevřená.
