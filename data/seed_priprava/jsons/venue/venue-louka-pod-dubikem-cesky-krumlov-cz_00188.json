@@ -1,0 +1,72 @@
+{
+  "type": "venue",
+  "id": "00188",
+  "key": "venue-louka-pod-dubikem-cesky-krumlov-cz",
+  "name": "Louka pod Dubíkem",
+  "aliases": [
+    "Biker’s Fest – Na Dubíku",
+    "Dubík"
+  ],
+  "city": "Český Krumlov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Louka pod Dubíkem, 381 01 Český Krumlov, Česko",
+  "gps": {
+    "lat": 48.8049302,
+    "long": 14.3027894
+  },
+  "urls": [
+    {
+      "type": "venue_profile",
+      "url": "https://www.darkzin.cz/festivaly-cesko/biker%E2%80%99s-fest/"
+    },
+    {
+      "type": "official_festival",
+      "url": "https://bikersfest.cz/o-festivalu/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Venkovní louka pod kopcem Dubík v Českém Krumlově, nedaleko zámecké zahrady. Prostor je využíván pro Biker’s Fest a motorkářské akce; přesná adresa není stanovena, poloha je určena GPS 48.8049302, 14.3027894."
+  },
+  "venue_type": "outdoor_festival_grounds",
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/festivaly-cesko/biker%E2%80%99s-fest/",
+      "note": "Profil festivalu uvádí louku pod Dubíkem v Českém Krumlově a GPS 48.8049302, 14.3027894.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "gps"
+      ]
+    },
+    {
+      "url": "https://www.jiznicechy.cz/kalendar/12362-biker-s-fest-3-rocnik-rockoveho-festivalu",
+      "note": "Jihočeský turistický portál uvádí místo pod Dubíkem, Český Krumlov a souřadnice.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "address",
+        "gps"
+      ]
+    },
+    {
+      "url": "https://bikersfest.cz/o-festivalu/",
+      "note": "Oficiální pořadatel popisuje vznik festivalu v roce 2023 a umístění Na Dubíku v Českém Krumlově.",
+      "role": "primary",
+      "supports": [
+        "identity"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_festival_history_and_local_tourism_profile",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Místo je vedeno jako louka pod Dubíkem, nikoli jako Biker’s Bar Bohemia; bar je pořadatelská základna, nikoli vlastní festivalová louka."
+  ]
+}
