@@ -2633,3 +2633,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Založeno 10 event-only profilů `00866`–`00875`; existující XIII. století `00810` a Lautr `00817` zůstávají beze změny. Všech 12 účastí je announced; setlist.fm zachycuje jen část účinkujících a není důkazem odehrání všech setů.
 - Dny Ježka 2023 (`00270`) a Festival malých pivovarů Jihlavska (`00269`) jsou již v indexech. Profily Vigo `00850` a Morava `00851` byly ověřeny a rozšířeny bez změny ID/key.
 - Aktuální čítače: band 875, venue 178, event 271, tour 5. Produkční import neproveden.
+
+
+## XIII. století – SudRock Fest 2023 (vol. 2) (2. 12. 2026)
+
+- Event `00272`: **SudRock Fest 2023 (vol. 2)**, 4. 8. 2023 od 15:00, Dostihová dráha Slušovice. Festivaly.eu uvádí čtyři účinkující: Doga, Harlej, Morčata na útěku a XIII. století. Všechny účasti zůstávají announced bez individuálního post-event potvrzení.
+- Venue `00179`: Dostihová dráha Slušovice, Dostihová 674, Slušovice. Rozlišena druhá edice 4. 8. od první edice 3. 6. 2023; nejde o stejný event.
+- Založeny profily Doga `00876`, Harlej `00877` a Morčata na útěku `00878`; XIII. století používá profil `00810`.
+- Aktuální čítače: band 878, venue 179, event 272, tour 5. Produkční import neproveden.
