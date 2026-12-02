@@ -1,0 +1,37 @@
+{
+  "type": "source",
+  "key": "source-prague-death-mass-iv-2023",
+  "url": "https://meetfactory.cz/en/program/detail/prague-death-mass-iv",
+  "domain": "meetfactory.cz",
+  "title": "Obscure: Prague Death Mass IV. – MeetFactory 27.–28. 10. 2023",
+  "source_type": "official_event_program",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-prague-death-mass-iv-meetfactory-2023-10-27",
+      "entity_type": "event",
+      "field_name": "date;venue;lineup;times",
+      "evidence": "Oficiální program MeetFactory uvádí termín, místo, kompletní line-up 21 kapel a časy jednotlivých setů."
+    },
+    {
+      "entity_key": "band-xiii-stoleti-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "XIII. století je uvedeno v pátek 27. 10. 2023 v 19:00–19:55; post-event report potvrzuje jeho vystoupení."
+    },
+    {
+      "entity_key": "band-bohemyst-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Bohemyst je uveden v sobotu 28. 10. 2023 v 14:00–14:35; report autora uvádí, že jeho set neviděl, proto účast zůstává announced."
+    },
+    {
+      "entity_key": "venue-meetfactory",
+      "entity_type": "venue",
+      "field_name": "name;address",
+      "evidence": "MeetFactory je místem konání festivalu 27.–28. 10. 2023."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Oficiální line-up a harmonogram; post-event stav jednotlivých účastí je doplněn podle reportu Echoes."
+}
