@@ -2197,3 +2197,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zjištěna a opravena nekonzistence čítače: event `00221` již existoval v indexu 2026, přestože `_counters.json` ukazoval 220. Po přidání eventu `00222` je čítač opraven.
 - Produkční import neproveden.
 - Další krok: pokračovat výhradně rokem 2022, projít archivy prioritních CZ/SK kapel, porovnat každý kandidát s ročníkovým indexem a doplnit úplné programy, fyzická místa, post-event stavy a nové profily do hloubky nejvýše 3 hran. Rok 2021 nezačínat před uzavřením roku 2022.
+
+
+## Brněnecfest XXI 2022 – post-event ověření (2. 12. 2026)
+
+- Existující event `00202` obsahuje 19 setů z archivu Darkzin; Festivaly.eu uvádí 18 jmen. Rozpor v počtu účinkujících (zejména P.U.M.) zůstává otevřen.
+- Oficiální dokument Vision Days z 28. 12. 2024 dokládá skutečné vystoupení pěti kapel: The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty a Muerti. Jejich eventové vazby mají stav `confirmed_performed`; ostatních 14 zůstává `announced`.
+- Identita Průser `00759` zůstává event-only a neověřená. Další krok: individuálně ověřit zbývající účasti a identitu Průser. Rok 2022 zůstává otevřený; 2021 nezačínat.
+- Produkční import neproveden.
