@@ -4,24 +4,48 @@
   "key": "band-stara-puska-cz",
   "identity_id": "00025",
   "name": "Stará puška",
-  "aliases": [],
+  "aliases": [
+    "Stará Puška"
+  ],
   "city": null,
   "country": "CZ",
   "formed": null,
-  "genres": [],
+  "genres": [
+    "punk",
+    "rock",
+    "písničkářství"
+  ],
   "classification": "unclassified",
-  "urls": [],
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://starepusky.cz/starapuska/"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Kapela je doložena jako účinkující na Číro Festu 2026. Další biografické údaje, město, žánr a diskografie zatím nebyly spolehlivě ověřeny."
+    "period": "2020-",
+    "text": "Český sólový hudební projekt vystupující pod jménem Stará puška. Autor se podle oficiální biografie narodil v únoru 1983, od konce 90. let se věnuje kytaře a později zpěvu a vlastní tvorbě; první písně skládal po roce 2000 s vlivem punkové a skinheadské tvorby, později také rocku, country a šansonu. V prosinci 2020 vydal debutové sólové album Maminko, vzbuďte mě, až bude vidět moře; v červnu 2024 následovalo LP Děkuji, jsem syt!. Koncertuje sólově, případně s multiinstrumentalistou Šponym. Totožností účinkujícího označeného jako „Stará Puška“ v jednotlivých festivalových programech je třeba zabývat se případ od případu; samotná shoda názvu není důkazem."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 2020,
+      "title": "Maminko, vzbuďte mě, až bude vidět moře",
+      "format": "solo album",
+      "reissue": false
+    },
+    {
+      "year": 2024,
+      "title": "Děkuji, jsem syt!",
+      "format": "LP",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
-      "url": "https://goout.net/cs/ciro-fest-2026/szmwoay/",
-      "note": "Festivalový program uvádí kapelu mezi účinkujícími Číro Festu 2026."
+      "url": "https://starepusky.cz/starapuska/",
+      "note": "Oficiální profil sólového interpreta; biografie, hudební vlivy, sólová koncertní činnost a vydání alb v letech 2020 a 2024."
     }
   ]
 }
