@@ -596,6 +596,23 @@ Záznam kapely má obsahovat podle dostupných a ověřených informací:
 
 Kapela nalezená pouze v line-upu se přesto zapíše. Neznámá země nebo žánr zůstává neznámá; taková kapela dostane \`unclassified\`, dokud nebude ověřena.
 
+### 10.3.1 Uložení souborů kapel
+
+Profily kapel se ukládají do `data/seed_priprava/jsons/band/` a dále se třídí do podadresářů podle prvního znaku evidovaného názvu kapely.
+
+- Pro písmena se používají adresáře `a/` až `z/`.
+- Před určením adresáře se odstraní diakritika a název se převede na malá písmena.
+- Členy názvu jako `The`, `Die` nebo `Los` se neodstraňují; rozhoduje první znak skutečného názvu. Například `The Fialky` patří do `t/`.
+- Pokud název začíná číslicí, interpunkcí nebo jiným znakem než písmenem a–z po normalizaci, použije se adresář `#/`. Například `123 Punk` patří do `#/`.
+- Název souboru má formát `<ID>_<slug-nazvu>-<iso2>.json`, například `00024_sps-cz.json`.
+- ID je pětimístné a stabilní. Slug je ASCII, malými písmeny, bez diakritiky a s pomlčkami. ISO2 je malé dvoupísmenné označení ověřené země původu.
+- Prefix `band_` se v názvu souboru nepoužívá, protože typ entity určuje adresář.
+- Pokud země původu není ověřena, nesmí se vymyslet ISO2 ani použít falešný kód; záznam zůstane do ověření bez finálního názvu s ISO2.
+- Centrální index `jsons/_index_band.json` zůstává v kořeni `jsons/`. Hodnota `file` je relativní cesta od tohoto kořene, například `band/s/00024_sps-cz.json`.
+- Při každém přesunu nebo přejmenování profilu se současně aktualizuje cesta v indexu. Pole `id`, `identity_id` a identita kapely se nemění.
+
+Podrobný lokální popis a živý příklad existujícího plnohodnotného profilu jsou v `data/seed_priprava/jsons/band/README.md`; ukázkový reálný profil SPS je uložen jako `band/s/00024_sps-cz.json`.
+
 ### 10.4 Záznam akce
 
 Záznam akce má obsahovat podle dostupných a ověřených informací:
