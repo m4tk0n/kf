@@ -2987,3 +2987,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Hakmak má plný profil (Rohozná, 2008, hardcore-punk/metal/punk); Drunk Nun má profil s doloženým singlem Skate (2022).
 - T-Bone je ověřeno jako existující kapela ze Žďáru nad Sázavou (Bandzone odkaz v programu); event `00340` opraven z chybného event-only záznamu `00983` na kapelu `00046`. Záznam `00983` je ponechán mimo index jako auditní stopa, nikoli smazán.
 - Čítače: band 988, venue 215, event 345. Účasti zůstávají announced/unknown do post-event ověření; produkční import neproveden.
+
+
+## Plexis – léto 2022: Český Krumlov a Fabrika Punk Fest
+
+- Event `00347`: Plexis – Český Krumlov 2022, Club Museum Czech underground `00216`, 2. 7. 2022 od 20:00.
+- Event `00346`: Fabrika Punk Fest Open Air 2022, MC Fabrika `00015`, 3. 9. 2022; Plexis, Exni!To `00989`, Klauni `00991`, No More Hiroshima `00990`.
+- Exni!To má profil s historií a diskografií, No More Hiroshima profil s Demo 2017 a Near The End 2025, Klauni profil s doloženou lokalitou a žánrem.
+- Čítače: band 991, venue 216, event 347. Časy Fabrika Punk Festu se mezi zdroji liší 17:30/18:00; konkrétní set Plexis není určen.
+- Další: KřikLoun FEST, JamRock, Chodrockfest, Starák Fest a Kravín fest 2022. Produkční import neproveden.
