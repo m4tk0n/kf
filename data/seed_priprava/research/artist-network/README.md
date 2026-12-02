@@ -4,10 +4,10 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Mighty Sounds 2023 (`00199`) na Letišti Čápův dvůr v Táboře (`00139`). Připojeno 13 z 66 kapel; maximální hloubka zůstává 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Mighty Sounds 2023 (`00199`) na Letišti Čápův dvůr v Táboře (`00139`). Kompletní archivní lineup 66 kapel je propojen, plus Polemic podle finálního programu (67 vazeb); 28 vystoupení potvrzeno post-event reporty. Maximální hloubka zůstává 3 hrany.
 >
- > **Navazující pořadí:** dokončit deduplikaci všech 66 kapel Mighty Sounds 2023 a propojit chybějící profily; poté Punkrock Beach Party 15. 7. 2023 a další koncerty Starých pušek do hloubky 3 hran.
->
+ > **Navazující pořadí:** rozvíjet koncertní historii prioritních CZ/SK účinkujících Mighty Sounds 2023 do hloubky 3 hran; poté pokračovat Punkrock Beach Party 15. 7. 2023 a dalšími koncerty Starých pušek.
+
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
 > **Aktivní katalog:** typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní registry číselných ID pro svůj druh entity. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají přímo v souborech `source/*.json`; vazby na ně jsou v `sources[]` příslušných entit. Žádný společný `_index.json` ani souhrnný registr všech typů se nevytváří.
@@ -2148,3 +2148,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Poznámka k dataci: oficiální roční zpráva uvádí provozní období do 26. 6. a warm-up 22. 6.; hlavní koncertní program a post-event reporty pokrývají 23.–25. 6. 2023. Warm-up není sloučen do hlavního festivalového eventu.
 - Produkční import neproveden.
 - Další krok: dokončit deduplikaci všech 66 kapel z oficiálního archivu, doplnit plné profily a propojení; poté Punkrock Beach Party 15. 7. 2023 a další koncertní síť Starých pušek do hloubky 3 hran.
+
+
+## Staré pušky → Mighty Sounds 2023 – dokončení (2. 12. 2026)
+
+- Event `00199`: 23.–26. 6. 2023, Letiště Čápův dvůr, Tábor (`00139`). Hlavní hudební program probíhal 23.–25. 6.; warm-up 22. 6. je oddělený.
+- Oficiální archiv ročníku uvádí 66 kapel na třech stránkách. Všechny jsou deduplikovány a propojeny. Finální programový PDF navíc uvádí Polemic; event proto obsahuje 67 doložených kapelních vazeb (66 archivních + Polemic z finálního programu).
+- Program a časy převzaty z finálního oficiálního PDF a kontrolovány proti oficiální roční zprávě. Časy po půlnoci jsou přiřazeny ke skutečnému kalendářnímu dni.
+- Nové profily `00687`–`00738`: 52 kapel. U zahraničních účinkujících jsou založeny event-only profily bez nedoložené biografie.
+- 28 vystoupení má individuální post-event potvrzení ze tří reportů iREPORT (23.–25. 6. 2023); ostatní zůstávají announced.
+- Otevřené rozdíly: V3SKA je v archivním katalogu, ale bez času v rozpisu; Polemic je ve finálním PDF, ale ne v archivním katalogu 66; Houba má odlišně uvedený čas konce (plakát 14:10, roční zpráva 13:50).
+- Produkční import neproveden.
