@@ -2607,3 +2607,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part6.json`; aktualizovány indexy, profil Plexis a čítače.
 - Čítače: band 998, venue 218, event 349, tour 5. Konkrétní den setu Plexis a odehrání zůstávají neověřené.
 - Další krok: Kravín fest 2022 (5.–6. 8.) a Chodrockfest 2022 (12.–13. 8.); následně JamRock a Basinfirefest.
+
+
+## Plexis – Kravín fest 2022 (5.–6. 8. 2022)
+
+- Zapsán event `00350`: Kravín fest 2022 (vol. 6), Kravín Chválkov `00219`, 5.–6. 8. 2022, začátek 16:00, vstupné 600 Kč v předprodeji / 800 Kč na místě.
+- Line-up: Čich feny `00999`, E!E `00074`, Indiánská rezervace `00428`, Konflikt `00059`, Malomocnost Prázdnoty `00053`, Nežfaleš `00004`, Nízká úroveň `00080`, Plán to kill `01000`, Plexis `00408`, Psychohlína `00079`, The Fialky `00002`, The Revolt `01001`, Totální nasazení `00003`, Vision Days `00011`, !V.V.Ú. `00014`, Zputnik `00128`, Nukleární hovada `00794`, S.A.S. `01002`, Ejakulující kokos `01003`.
+- Nové event-only profily: Čich feny, Plán to kill, The Revolt, S.A.S. a Ejakulující kokos; žádný není sloučen s homonymem bez důkazu.
+- Přidán source profil `source_plexis_concert_branch_2022_part7.json`; aktualizovány indexy, profil Plexis a čítače.
+- Čítače: band 1003, venue 219, event 350, tour 5. Účasti a den vystoupení Plexis zůstávají announced/unknown.
+- Další krok: Chodrockfest 2022 (12.–13. 8.), poté JamRock a Basinfirefest.
