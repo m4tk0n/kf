@@ -1,0 +1,103 @@
+{
+  "type": "event",
+  "id": "00277",
+  "key": "event-xiii-stoleti-all-my-thorns-palac-akropolis-2024",
+  "name": "XIII. STOLETÍ + All My Thorns – Praha 2024",
+  "event_type": "concert",
+  "date": "2024-03-23",
+  "date_from": "2024-03-23",
+  "date_to": "2024-03-23",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00148",
+  "venue_key": "venue-palac-akropolis-praha-cz",
+  "price": "436 Kč (GoOut včetně poplatků) / 490 Kč (na místě)",
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2024-03-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00887",
+      "band_key": "band-all-my-thorns-event-only",
+      "role": "support",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2024-03-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Koncert XIII. století se speciálním hostem All My Thorns v Paláci Akropolis v Praze. Oficiální stránka klubu uvádí začátek v 19:00; Orbis Metallum uvádí 18:30 a ceny vstupenek 436 Kč s poplatky v předprodeji / 490 Kč na místě. Rozdíl v časech je zachován; jako začátek akce je použit oficiální čas 19:00."
+  },
+  "urls": [
+    {
+      "type": "official_venue_event_page",
+      "url": "https://www.palacakropolis.cz/?event_id=37550&lng=cs&page_id=33824"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://festivaly.eu/pl/xiii-stoleti-all-my-thorns-palac-akropolis-praha-2024"
+    },
+    {
+      "type": "event_forum_listing",
+      "url": "https://forum.metallum.cz/viewtopic.php?f=53&t=10416"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.palacakropolis.cz/?event_id=37550&lng=cs&page_id=33824",
+      "note": "Oficiální stránka Paláce Akropolis uvádí sobotu 23. 3. 2024, 19:00, Velký sál a XIII. STOLETÍ + SPECIAL GUEST All My Thorns.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://forum.metallum.cz/viewtopic.php?f=53&t=10416",
+      "note": "Orbis Metallum uvádí 23. 3. 2024 od 18:30, Palác Akropolis, cenu 436 Kč v předprodeji a 490 Kč na místě; doplňuje kontext obou kapel.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "bands",
+        "price"
+      ]
+    },
+    {
+      "url": "https://festivaly.eu/pl/xiii-stoleti-all-my-thorns-palac-akropolis-praha-2024",
+      "note": "Festivaly.eu uvádí koncert jako proběhlý 23. 3. 2024 ve 20:00 a oba účinkující.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_venue_event_page_and_two_listings",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Časový rozpor: oficiální Palác Akropolis uvádí 19:00; Orbis Metallum 18:30; Festivaly.eu 20:00. Event time_start používá oficiální 19:00, další údaje zůstávají zaznamenány.",
+    "Všechny účasti zůstávají announced; nebyl nalezen individuální post-event report ani přímý důkaz odehrání."
+  ]
+}
