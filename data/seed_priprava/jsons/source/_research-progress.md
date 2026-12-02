@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 206 | `00206` |
+| Kapely | 230 | `00230` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=206`, `venue=37`, `event=41`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=230`, `venue=37`, `event=42`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -384,7 +384,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zapsán event **00038 Cestujúci Punk Island F(w)est – Bratislava**, 19. 12. 2025, MMC (existující venue 00005). TicketLIVE potvrzuje program: Zputnik 18:00, Hrubý Domáci Produkt 18:50, zakázanÝovoce 19:45, Auróra 20:45, Konflikt 22:00, Načo Názov 23:25, Fishing Strip 00:25.
 - Nové profily: Zputnik **00128**, zakázanÝovoce **00129**, Načo Názov **00130**, Fishing Strip **00131**. Profily jsou doplněny o biografie, dostupnou diskografii a koncertní vazbu na event 00038. Stávající profily HDP 00120, Auróra 00122 a Konflikt 00059 mají také doplněnou vazbu.
 - Vytvořen ročníkový index `jsons/_index_event_2025.json` a zdrojový profil `source_punk_island_2025.json`.
-- Aktuální čítače: **206 kapel, 37 míst, 41 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
+- Aktuální čítače: **230 kapel, 37 míst, 42 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
 
 
 ## Původní Punk Island – ročník 2008 (2. 12. 2026)
@@ -411,3 +411,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zahraniční interpreti jsou vedeni v minimálním rozsahu. U The Eccos a Valium 77 zůstává země původu neověřena; Bumper je podle dobového článku německý Oi-punk, Yellow Spots a Katéter jsou maďarské, Tragic Vision německá kapela.
 - Zdroje `source_punk_island_2006.json`; ročníkový index `jsons/_index_event_2006.json`. Čítače: **206 kapel, 37 míst, 41 akcí celkem**.
 - Další ročník k rekonstrukci: Punk Island vol. 4 (2005), poté vol. 3 (2004) a starší ročník 2003.
+
+
+## Původní Punk Island – vol. 4 (2005)
+
+- Zapsán event **Punk Island vol. 4**, 22.–23. 7. 2005, Dobrohošť, event **00042**, venue **00037**. Punkgen uvádí kompletní line-up **40 kapel** ve dvou dnech; Punk Portál potvrzuje dobový program a národnosti části účinkujících.
+- Nové profily **00207–00230**: Karpina, Scrapy, The Vendetta, Uliczny Opryszek, Jan. feat UDSSR, Dance Trauma, Bankrupt (v Punkgenu chybně Baunkrupt), Švablast, A bude hůř, Zatrest, Obliterate, Lükopodium, SAS, Frontális Ütközés, Skampararas, Inerdzia, Akela, AnalOGH, Rockin' RockCats, S.N.T.!, Kundotkov Syndróm, Stanaz, Pancierové Muchy a Nikdy Viac. Existující profily účinkujících byly doplněny o koncertní vazbu.
+- Zahraniční kapely jsou vedeny minimálně podle pravidla K&F; u Bankrupt byla varianta „Baunkrupt“ ověřena jako chybný přepis téhož maďarského interpreta. U názvů Jan. feat UDSSR, SAS a některých slovenských undergroundových projektů zůstávají další biografické údaje omezené.
+- Zdroje `source_punk_island_2005.json`; ročníkový index `jsons/_index_event_2005.json`. Čítače: **230 kapel, 37 míst, 42 akcí celkem**.
+- Další ročník k rekonstrukci: Punk Island vol. 3 (16.–17. 7. 2004), následně starší ročník 2003.
