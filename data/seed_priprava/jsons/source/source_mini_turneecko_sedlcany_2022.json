@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-mini-turneecko-sedlcany-2022",
+    "url": "https://bandzone.cz/koncert/526854-2022-10-29-ee-pohoda",
+    "domain": "bandzone.cz",
+    "title": "(MINI)TURNE!EČKO 2022 – Sedlčany",
+    "source_type": "official_bandzone_event_detail",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-podzimni-mini-turneecko-2022-00250",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Bandzone uvádí 2022-10-29, Sedlčany, místo konání a line-up E!E, The Fialky, Zlomená čtrnáctka."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone uvádí E!E v programu této zastávky."
+      },
+      {
+        "entity_key": "band-the-fialky-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone uvádí The Fialky v programu této zastávky."
+      },
+      {
+        "entity_key": "band-zlomena-ctyrnactka-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone uvádí Zlomená čtrnáctka v programu této zastávky."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  }
+]
