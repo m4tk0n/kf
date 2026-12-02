@@ -2806,3 +2806,15 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: https://www.cklovos.cz/aktuality/altros-rockfest-oslavil-%C4%8Dtvrt-stolet%C3%AD-obrovskou-%C3%BA%C4%8Dast%C3%AD; https://www.jiripetrak.cz/cs/altros-rockfest-2025-25-rocnik-1979/; https://www.darkzin.cz/archiv-probehlych-akci/altros-rockfest-2025-vol-25-/; https://dnesek.lovosice.com/wp-content/archiv/2025/2507.pdf#page=13.
 - Čítače: band 953, venue 191, event 297, tour 5. Produkční import neproveden.
 - Další krok: Festival malých pivovarů Jihlavska 2025 (19. 7. 2025), poté Holba Rock na grilu, Brutal Assault, Rockové sady a GOTHIC IGLAU.
+
+
+## XIII. století – Altros Rockfest 2025 (18.–19. 7. 2025)
+
+- Event `00297`: **Altros Rockfest 2025 (vol. 25)**, 18.–19. 7. 2025, Lesopark Osmička, Lovosice; venue `00191`, GPS 50.5181355, 14.050702, adresa Zámecká.
+- Denní rozpis uvádí pátek 18. 7.: NeuRoll, Syncopation, Ravachol, Elvenpath, Nežfaleš, XIII. století, Punk Floid, Fatal Punishment, Unsolved Case. Sobota 19. 7.: Barbar Mamut, Tom77, The Excited, Louty, Šavlozubý ponožky, Totální nasazení, Youlie, Tydle Vidle, Mňága a Žďorp, Volant, Barbar Punk a Roztrhlej Dedáč. Přesné časy setů nejsou uvedeny.
+- Oficiální pořadatel CK Lovoš dne 6. 8. 2025 potvrzuje konání ročníku a jmenuje XIII. století mezi hlavními taháky; jeho účast je proto `confirmed_performed`. U ostatních kapel zůstává stav `announced` bez individuálního post-event důkazu.
+- Založeny profily `00943–00953`: NeuRoll, Syncopation, Ravachol, Elvenpath (DE), Unsolved Case, Barbar Mamut, Tom77, The Excited, Šavlozubý ponožky, Youlie a Tydle Vidle. Existující profily XIII. století `00810`, Nežfaleš `00004`, Punk Floid `00018`, Fatal Punishment `00790`, Louty `00117`, Totální nasazení `00003`, Mňága a Žďorp `00282`, Volant `00058`, Barbar Punk `00649` a Roztrhlej Dedáč `00556` znovu použity.
+- Předběžný městský seznam uvádí navíc Vráťu Hoška a Habilis, ale podrobný denní rozpis je neobsahuje; zůstávají otevřenými kandidáty bez vazby do eventu.
+- Zdroje: https://www.jiripetrak.cz/cs/altros-rockfest-2025-25-rocnik-1979/; https://www.cklovos.cz/aktuality/altros-rockfest-oslavil-%C4%8Dtvrt-stolet%C3%AD-obrovskou-%C3%BA%C4%8Dast%C3%AD; https://www.darkzin.cz/archiv-probehlych-akci/altros-rockfest-2025-vol-25-/; https://neuroll.cz/gigs/?played=1; https://dnesek.lovosice.com/wp-content/archiv/2025/2507.pdf#page=13.
+- Čítače: band 953, venue 191, event 297, tour 5. Produkční import neproveden.
+- Další krok: Festival malých pivovarů Jihlavska 19. 7. 2025.
