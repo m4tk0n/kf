@@ -7,16 +7,16 @@
     "root_entity_key": "band-pva-cz",
     "root_entity_name": "P.V.A.",
     "max_depth": 3,
-    "last_completed": "P.V.A. 00061 → event 00127 (14. 8. 2020, Depo 2015) → Důležitá in Formace 00498 → event 00137 (15. 2. 2020, Podbrdská hospoda, Těně). Nový event křížově potvrzen archivy Do Konce?, Důležité in Formace a profilu místa. Přidán profil Do Konce? 00507 a venue Podbrdská hospoda 00093. Hloubka 3 hrany. Kontrola typových indexů: 505 kapelních profilů, 93 míst, 126 akcí, 2 turné; nejvyšší přidělená ID 00507 / 00093 / 00137.",
-    "next_step": "Pokračovat třetí hranou přes Nízkou úroveň 00080: projít její odehrané koncerty z 2020–2024, deduplikovat proti eventům 00126–00137 a založit pouze doložené akce s úplným line-upem a místem. Poté prověřit festivalové seznamy P.V.A. 2010–2024. Hloubka maximálně 3 hrany."
+    "last_completed": "P.V.A. 00061 → event 00129 (21. 8. 2021, U Pardála) → Nízká úroveň 00080 → event 00138 (28. 10. 2023, U Pardála). Line-up Důležitá in Formace, Nízká úroveň, Plesnivý fazole a Wosa, začátek 18:30, vstupné 150 Kč; potvrzeno archivy obou kapel a místa. Event využívá existující profily všech kapel a venue, bez nových kapelních či místních ID.",
+    "next_step": "Pokračovat archivem Nízké úrovně v hloubce 3: zpracovat další doložené koncerty 2020–2024, zejména ty, které mají v kompletním line-upu českou/slovenskou prioritní kapelu; deduplikovat proti eventovým indexům. Poté projít festivalové seznamy P.V.A. 2010–2024."
   },
   "counts": {
     "bands": 505,
     "last_band_id": "00507",
     "venues": 93,
     "last_venue_id": "00093",
-    "events": 126,
-    "last_event_id": "00137",
+    "events": 127,
+    "last_event_id": "00138",
     "tours": 2,
     "last_tour_id": "00002"
   },
