@@ -889,5 +889,121 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Hudební stopa obsahuje skladbu Stará puška – Naše firma; jde o sólový projekt Stará Puška 00025, nikoli o důkaz vystoupení skupiny Staré pušky 00049."
+  },
+  {
+    "type": "source",
+    "key": "source-punkaci-detom-2023-00003",
+    "url": "https://totaci.cz/koncerty",
+    "domain": "totaci.cz",
+    "title": "Totální nasazení – oficiální archiv koncertů",
+    "source_type": "official_band_played_events",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punkaci-detom-2023-opatovce-2023-08-23",
+        "entity_type": "event",
+        "field_name": "bands;event_status",
+        "evidence": "Oficiální koncertní archiv v sekci odehraných koncertů uvádí 26. 8. 2023, Trenčín (SK), camping Opatovce – Punkáči děťom."
+      },
+      {
+        "entity_key": "band-totalni-nasazeni-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální koncertní archiv v sekci odehraných koncertů uvádí 26. 8. 2023, Trenčín (SK), camping Opatovce – Punkáči děťom."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-punkaci-detom-2023-00011",
+    "url": "https://collaborate.darkzin.cz/shlednute-kapely/vision-days/",
+    "domain": "collaborate.darkzin.cz",
+    "title": "Vision Days – archiv odehraných akcí",
+    "source_type": "played_events_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punkaci-detom-2023-opatovce-2023-08-23",
+        "entity_type": "event",
+        "field_name": "bands;event_status",
+        "evidence": "Archiv koncertní historie Vision Days uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce."
+      },
+      {
+        "entity_key": "band-vision-days-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv koncertní historie Vision Days uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-punkaci-detom-2023-00020",
+    "url": "https://collaborate.darkzin.cz/shlednute-kapely/driak/",
+    "domain": "collaborate.darkzin.cz",
+    "title": "Driák – archiv odehraných akcí",
+    "source_type": "played_events_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punkaci-detom-2023-opatovce-2023-08-23",
+        "entity_type": "event",
+        "field_name": "bands;event_status",
+        "evidence": "Archiv koncertní historie Driáku uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce."
+      },
+      {
+        "entity_key": "band-driak-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv koncertní historie Driáku uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-punkaci-detom-2023-00207",
+    "url": "https://festivaly.eu/interpreti/karpina/2424/uskutecnen-akce",
+    "domain": "festivaly.eu",
+    "title": "Karpina – uskutečněné koncerty",
+    "source_type": "played_events_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punkaci-detom-2023-opatovce-2023-08-23",
+        "entity_type": "event",
+        "field_name": "bands;event_status",
+        "evidence": "Gigografie Karpiny uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Opatovce – Rybníky Farma Ryby."
+      },
+      {
+        "entity_key": "band-karpina-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Gigografie Karpiny uvádí Punkáči deťom 2023, 23.–26. 8. 2023, Opatovce – Rybníky Farma Ryby."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
   }
 ]
