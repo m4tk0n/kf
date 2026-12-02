@@ -2996,3 +2996,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Exni!To má profil s historií a diskografií, No More Hiroshima profil s Demo 2017 a Near The End 2025, Klauni profil s doloženou lokalitou a žánrem.
 - Čítače: band 991, venue 216, event 347. Časy Fabrika Punk Festu se mezi zdroji liší 17:30/18:00; konkrétní set Plexis není určen.
 - Další: KřikLoun FEST, JamRock, Chodrockfest, Starák Fest a Kravín fest 2022. Produkční import neproveden.
+
+
+## Plexis – KřikLoun FEST 2022 (18. 6. 2022)
+
+- Event `00348`: KřikLoun FEST 2022 (vol. 5), Restaurace Stromovka `00217`, Louny, 18. 6. 2022, 12:00, 300 Kč.
+- Line-up obsahuje Plexis, Stamp Out System, Rumble Ansamble, Roztrhlej Dedáč, Nízká úroveň, Průser, Svoloč, Reckless, Do řady!, Vision Days a S.A.S.
+- Nové event-only profily: Rumble Ansamble `00995`, Průser `00994`, Reckless `00993`, S.A.S. `00992`; nepropojovat s homonymy bez důkazu.
+- Čítače: band 995, venue 217, event 348. Další koncertní větve: JamRock, Basinfirefest, Chodrockfest, Starák Fest, Kravín fest. Produkční import neproveden.
