@@ -2543,3 +2543,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - GarageFest 2015 (`00334`) a Garagefest 2016 (`00335`) zůstávají bez změny: koncertní archivy potvrzují jejich uvedení v line-upu, nikoli nezávisle konkrétní odehrání setu Prasákova Gauče. Mikulášský večírek 2. 12. 2017 (`00338`) zůstává `announced/listed`.
 - Po zápisu: **981 kapel, 210 míst, 5 tour, 339 eventů**. Produkční import neproveden; žádné entity nebyly mazány.
 - Zdroje: https://www.svoboda.info/galerie/party/foto_pamatku-frantiska-sahuly-uctili-punkovym-minifestivalem/; https://bandzone.cz/driak?at=gig&gy=2018.
+
+
+## Plexis – koncertní větev 2022, první dvě doložené akce (2. 12. 2026)
+
+- Výchozí profil: Plexis `00408`; samostatný projekt Plexisovjanka `00588` zůstává odlišnou identitou.
+- Zapsán event `00340`: Plexis na Melodce!, Brno, 12. 5. 2022, 19:30, 200 Kč; line-up Plexis, Pořád stejně (`00982`) a T-Bone (`00983`). Použita existující venue Melodka `00127`; doplněna historická adresa Kounicova 20/22. Odehrání setů zatím není nezávisle potvrzeno, status účastí zůstává announced.
+- Zapsán event `00341`: Plexis, ADHD Helmut a Zkrat, Slash bar, Karlovy Vary, 21. 5. 2022 od 20:00; nová venue `00211`. ADHD Helmut dostal plný profil `00984`; Zkrat je veden jako event-only `00985`, protože nelze bezpečně sloučit s plzeňským Zkratem `00682`, který ukončil činnost v roce 2010.
+- T-Bone `00983` je samostatný event-only profil; neslučovat se stávajícím T-Bone `00046` ze Žďáru nad Sázavou bez důkazu totožnosti.
+- Nový source profil: `source_plexis_concert_branch_2022.json`; aktualizovány profily Plexis, Melodka, indexy kapel/míst/akcí a čítače.
+- Čítače po zápisu: band 985, venue 211, event 341, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
+- Další krok: pokračovat dalšími archivními akcemi Plexis z roku 2022 v pořadí podle data; u každé doplnit kompletní line-up, místo, status odehrání a vazby do hloubky nejvýše 3 hran. Zvlášť prověřit 14. 4. Bohuslavice nad Metují, 23. 4. Stříbrná Skalice, 12.–13. 8. Chodrockfest a další termíny z archivu Plexis.
