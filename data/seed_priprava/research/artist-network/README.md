@@ -3086,3 +3086,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nové event-only profily `01081–01089`: Vypitý Lahváče, Deliwery, Brouci na zádech, Problems!, Ty Zmrde!, Piknik, Merlin, Vintage Wine, OnlyToo.
 - Nová místa `00232–00235`; Bastard `00856` doplněn na ověřený profil Havířov 1993, heavy metal/hard rock.
 - Čítače: band 1089, venue 235, event 369. Produkční import neproveden.
+
+
+## Plexis – třetí hrana přes SPS: Brno 29. 10. 2022
+
+- Event `00370`: SPS – 30 let jsme v hajzlu tour – Brno, Melodka `00127`, 29. 10. 2022, začátek 20:00.
+- Archivní detail uvádí vstupné 300 Kč předprodej / 350 Kč na místě a celý harmonogram: Tragedis `00013` 20:00–21:00, SPS `00024` 21:20–22:20, Nežfaleš `00004` 22:40–23:40, Supertesla `00625` 23:55–00:50.
+- Jde o třetí hranu Plexis → Tři sestry 37 let Open Air 2022 → SPS → tato zastávka. Účasti jsou announced; archivní listing s časy není nezávislým potvrzením odehrání.
+- Přidán source `source_plexis_concert_branch_2022_part15.json`. Čítače: band 1089, venue 235, event 370. Produkční import neproveden.
