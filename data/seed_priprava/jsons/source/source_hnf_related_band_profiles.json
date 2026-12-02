@@ -1,0 +1,189 @@
+[
+  {
+    "type": "source",
+    "key": "source-radegast-profile",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/",
+    "domain": "ceskatelevize.cz",
+    "title": "Radegast – BIGBÍT",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;genres;description;discography",
+        "evidence": "Česká televize dokumentuje vznik, sestavy, punk/hardcore styl, ročník Rockfestu a diskografii Radegastu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-radegast-czechmusic",
+    "url": "https://www.czechmusic.net/band.php?id=1937-Radegast",
+    "domain": "czechmusic.net",
+    "title": "Radegast – CzechMusic Database",
+    "source_type": "music_database",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "discography;description",
+        "evidence": "Databáze uvádí sestavy a vydání kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-majkluv-strycek-profile",
+    "url": "https://www.czechmusic.net/band.php?id=560-Majkluv-strycek",
+    "domain": "czechmusic.net",
+    "title": "Majklův strýček – CzechMusic Database",
+    "source_type": "music_database",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-majkluv-strycek-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;genres;description;discography",
+        "evidence": "Databáze uvádí vznik, pražský původ, vývoj k hardcore, personální obsazení a diskografii."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-visaci-official-history",
+    "url": "https://visaci.cz/page/historie",
+    "domain": "visaci.cz",
+    "title": "Visací zámek – oficiální historie",
+    "source_type": "official_band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-visaci-zamek-cz",
+        "entity_type": "band",
+        "field_name": "identity;formed;genres;description;discography",
+        "evidence": "Oficiální historie kapely popisuje vznik v roce 1982, rané koncerty, singl z roku 1988 a následnou diskografii."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-visaci-official-discography",
+    "url": "https://visaci.cz/albums",
+    "domain": "visaci.cz",
+    "title": "Visací zámek – oficiální diskografie",
+    "source_type": "official_discography",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-visaci-zamek-cz",
+        "entity_type": "band",
+        "field_name": "discography",
+        "evidence": "Oficiální diskografie uvádí katalog vydání kapely."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-uzjsmedoma-official",
+    "url": "https://uzjsmedoma.com/historie/",
+    "domain": "uzjsmedoma.com",
+    "title": "Už jsme doma – oficiální historie",
+    "source_type": "official_band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-uz-jsme-doma-cz",
+        "entity_type": "band",
+        "field_name": "identity;formed;genres;description",
+        "evidence": "Oficiální historie potvrzuje vznik v Teplicích v roce 1985 a pozdější příchod Miroslava Wanka a Romka Hanzlíka z F.P.B."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-uzjsmedoma-czechmusic",
+    "url": "https://www.czechmusic.net/band.php?id=348-Uz-jsme-doma",
+    "domain": "czechmusic.net",
+    "title": "Už jsme doma – CzechMusic Database",
+    "source_type": "music_database",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-uz-jsme-doma-cz",
+        "entity_type": "band",
+        "field_name": "discography;description",
+        "evidence": "Databáze uvádí historické sestavy a katalog alb, kompilací, živých nahrávek a EP."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-plexis-czechmusic",
+    "url": "https://www.czechmusic.net/band.php?id=561-Plexis",
+    "domain": "czechmusic.net",
+    "title": "Plexis – CzechMusic Database",
+    "source_type": "music_database",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;genres;description;discography",
+        "evidence": "Databáze uvádí období činnosti, sestavy a diskografii."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-jogurt-bb-pametnaroda",
+    "url": "https://magazin.pametnaroda.cz/pribehy/umelci/udelame-koncert-na-parniku-40letodslavneho-punkoveho-parniku-1985-2025",
+    "domain": "magazin.pametnaroda.cz",
+    "title": "Jogurt BB – účast na Punkovém parníku",
+    "source_type": "oral_history_and_archival_report",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-jogurt-bb-cz",
+        "entity_type": "band",
+        "field_name": "identity;concert_history",
+        "evidence": "Paměť národa uvádí, že Jogurt BB na Punkovém parníku odehrál tři skladby."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-masomlejn-zalak",
+    "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+    "domain": "patriotmagazin.cz",
+    "title": "Masomlejn – koncert v Žaláku",
+    "source_type": "historical_report",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Článek potvrzuje účast Masomlejnu na posledním koncertu HNF v Žaláku."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-burinky-ii-zalak",
+    "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+    "domain": "patriotmagazin.cz",
+    "title": "Buřinky II – první koncert v Žaláku",
+    "source_type": "historical_report",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-burinky-ii-cz",
+        "entity_type": "band",
+        "field_name": "concert_history;first_concert",
+        "evidence": "Článek potvrzuje první koncert Buřinky II v Žaláku dne 11. 12. 1988."
+      }
+    ]
+  }
+]
