@@ -1,0 +1,118 @@
+{
+  "type": "event",
+  "id": "00247",
+  "tour_id": "00005",
+  "key": "event-podzimni-mini-turneecko-2022-00247",
+  "name": "(MINI)TURNE!EČKO 2022 – Olomouc",
+  "event_type": "concert",
+  "date": "2022-10-14",
+  "date_from": "2022-10-14",
+  "date_to": "2022-10-14",
+  "city": "Olomouc",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00163",
+  "venue_key": "venue-15-minut-music-club-olomouc-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00002",
+      "band_key": "band-the-fialky-cz",
+      "name": "The Fialky",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00796",
+      "band_key": "band-zakaz-vezdu-cz",
+      "name": "Zákaz vězdu",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-10-14",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-10-14",
+    "text": "Zastávka podzimního (mini)turnE!Ečka 2022 v Olomouc. Program a místo jsou doloženy archivem Bandzone; E!E a The Fialky jsou potvrzeny také v archivech odehraných koncertů."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/526850-2022-10-14-ee-klub-15-minut"
+    },
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/530239-2022-10-14-ee-15-minut-music-club"
+    },
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/530240-2022-10-14-zakazvezdu-15-minut-music-club"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/526850-2022-10-14-ee-klub-15-minut",
+      "note": "Detail koncertu Bandzone uvádí 2022-10-14, Olomouc, (MINI)TURNE!EČKO 2022 – Olomouc a účinkující E!E, The Fialky, Zákaz vězdu.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/530239-2022-10-14-ee-15-minut-music-club",
+      "note": "Detail koncertu Bandzone uvádí 2022-10-14, Olomouc, (MINI)TURNE!EČKO 2022 – Olomouc a účinkující E!E, The Fialky, Zákaz vězdu.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/530240-2022-10-14-zakazvezdu-15-minut-music-club",
+      "note": "Detail koncertu Bandzone uvádí 2022-10-14, Olomouc, (MINI)TURNE!EČKO 2022 – Olomouc a účinkující E!E, The Fialky, Zákaz vězdu.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_bandzone_event_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E a The Fialky jsou confirmed_performed; další účasti jsou zatím announced podle detailu koncertu."
+  ]
+}
