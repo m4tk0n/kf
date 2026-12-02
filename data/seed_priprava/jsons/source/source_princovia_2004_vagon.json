@@ -1,0 +1,83 @@
+[
+  {
+    "type": "source",
+    "key": "source-princovia-vagon-first-concert-2004",
+    "url": "https://bandzone.cz/princovia?at=info",
+    "domain": "bandzone.cz",
+    "title": "Princovia – historie kapely, první koncert 19. 2. 2004",
+    "source_type": "artist_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-princovia-prvni-koncert-vagon-praha-2004",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;description",
+        "evidence": "Kapelní historie uvádí první koncert v nové trojčlenné sestavě 19. 2. 2004 v pražském klubu Vagon; Princovia vystoupili jako headliner."
+      },
+      {
+        "entity_key": "band-princovia-sk",
+        "entity_type": "band",
+        "field_name": "description;concert_history",
+        "evidence": "Historie potvrzuje obnovení činnosti na začátku roku 2004 a první koncert v nové sestavě."
+      },
+      {
+        "entity_key": "venue-vagon-praha",
+        "entity_type": "venue",
+        "field_name": "name;city",
+        "evidence": "Zdroj jmenuje pražský klub Vagon jako místo prvního koncertu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Primární kapelní historie pro konkrétní první koncert Princovia v nové sestavě."
+  },
+  {
+    "type": "source",
+    "key": "source-vagon-prague-address",
+    "url": "https://prague.eu/cs/objevujte/vagon-music-pub-club/",
+    "domain": "prague.eu",
+    "title": "Vagon Music Pub & Club – oficiální turistický portál Prahy",
+    "source_type": "official_venue_profile",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "venue-vagon-praha",
+        "entity_type": "venue",
+        "field_name": "address;description",
+        "evidence": "Oficiální turistický portál Prahy uvádí adresu Národní 25, 110 00 Praha 1."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Ověření adresy klubu."
+  },
+  {
+    "type": "source",
+    "key": "source-vagon-prague-history",
+    "url": "https://www.idnes.cz/zpravy/domaci/klub-vagon-na-narodni-tride-patri-rocku-i-kuzelkám.A001212_124901_praha_kultura_lin",
+    "domain": "idnes.cz",
+    "title": "Klub Vagon na Národní třídě patří rocku i kuželkám (12. 12. 2000)",
+    "source_type": "historical_venue_report",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "venue-vagon-praha",
+        "entity_type": "venue",
+        "field_name": "description;period",
+        "evidence": "Dobový článek popisuje klub Vagon v suterénu Paláce Metro a návrat k názvu Vagon po předchozím názvu Triffid."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2000-12-12",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Historický zdroj pro provoz klubu kolem roku 2000."
+  }
+]
