@@ -40,9 +40,9 @@
   "genre_id": null,
   "description": {
     "period": "1985–současnost",
-    "text": "Skupina vznikla koncem roku 1985 v Mostě v klubu Neprakta. Její zvuk propojuje funk, rock, jazzové prvky a energii nové vlny; zakladatelem a dlouhodobým kapelníkem je Karel Šůcha. Laura a její tygři patřili mezi laureáty Rockfestu 1987 podle televizní reportáže z posledního dne festivalu. Přesná data koncertů a úplná diskografie s nosiči čekají na další ověření."
+    "text": "Skupina vznikla koncem roku 1985 v Mostě v klubu Neprakta. Její zvuk propojuje funk, rock, jazzové prvky a energii nové vlny; zakladatelem a dlouhodobým kapelníkem je Karel Šůcha. Laura a její tygři patřili mezi laureáty Rockfestu 1987 podle televizní reportáže z posledního dne festivalu. Přesná data koncertů a úplná diskografie s nosiči čekají na další ověření. První koncert odehrála 15. 1. 1986 v Mostě; konkrétní venue tohoto vystoupení není v lexikografickém zdroji určena. Jako místo založení kapely je doložen Neprakta klub."
   },
-  "first_concert": null,
+  "first_concert": "1986-01-15",
   "discography": [
     {
       "year": 1988,
@@ -107,6 +107,16 @@
         "discography",
         "concert_history"
       ]
+    },
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000436&option=com_mdictionary&task=record.record_detail",
+      "note": "Český hudební slovník uvádí založení v mosteckém Neprakta klubu na konci roku 1985 a první koncert 15. 1. 1986 v Mostě.",
+      "role": "secondary",
+      "supports": [
+        "first_concert",
+        "concert_history",
+        "description"
+      ]
     }
   ],
   "status": "pending",
@@ -115,5 +125,12 @@
   "checked_at": "2026-12-02",
   "notes": [
     "Diskografie není kompletní; zatím je zařazeno pouze vydání s doloženým rokem a formátem."
+  ],
+  "related_venues": [
+    {
+      "venue_key": "venue-neprakta-klub-most-cz",
+      "role": "formation_location",
+      "note": "Kapela byla založena v Neprakta klubu na konci roku 1985; první koncert 15. 1. 1986 je doložen pouze pro město Most, nikoli pro konkrétní venue."
+    }
   ]
 }
