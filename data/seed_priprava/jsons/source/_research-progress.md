@@ -595,3 +595,11 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Citace Imre Norberta, zpěváka Prosectury, v reportu sama o sobě nedokládá vystoupení kapely; Prosectura nebyla do line-upu připojena.
 - Aktualizován event `00045`, source profil `source_punk_island_2002.json` a zdrojové vazby všech osmi již evidovaných kapel. Nové kapely ani místa nebyly založeny; nebyl nalezen další bezpečně identifikovatelný účinkující.
 - Otevřeno zůstává 19 jmen z dobově uváděných 27. Další krok: pokračovat přes koncertní archivy osmi potvrzených kapel a dobové zdroje pořadatele; poté ročník 2004. Produkční import neproveden.
+
+
+## Navazující koncertní větev Zóny A – Pohoda 2002 (2. 12. 2026)
+
+- Při kontrole oficiálního koncertního archivu Zóny A byla vedle Punk Islandu 19. 7. 2002 nalezena další samostatná akce: festival Pohoda v Trenčíně dne 20. 7. 2002.
+- Oficiální archiv Pohody 2002 uvádí Zónu A a Slobodnou Európu v programu Kofola stage; dobový report Frenky.sk potvrzuje pořadí vystoupení: nejprve Slobodná Európa, poté Zóna A. Oficiální archiv Zóny A samostatně potvrzuje její vystoupení 20. 7. 2002.
+- Aktualizovány profily Zóna A `00185` a Slobodná Európa `00051` a založen source profil `source_pohoda_2002.json`. Nový event ani venue zatím nebyly vytvořeny: je nutné převést kompletní více-scénový program z oficiálního archivu a samostatně ověřit identitu historického areálu Pod Sokolicami + Výstavisko TMM; festival se v roce 2004 přesunul na letiště, proto se areály nesmějí sloučit.
+- Další krok: založit samostatný event Pohoda 2002 a historické venue po kontrole kompletního programu a duplicity; následně pokračovat dalšími doloženými koncertními vazbami Zóny A a Slobodné Európy v rámci hloubky 3 hran.
