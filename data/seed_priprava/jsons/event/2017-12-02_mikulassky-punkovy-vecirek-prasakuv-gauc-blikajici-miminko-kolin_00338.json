@@ -1,0 +1,78 @@
+{
+  "type": "event",
+  "id": "00338",
+  "key": "event-mikulassky-punkovy-vecirek-prasakuv-gauc-pod-hodinami-kolin-2017-12-02",
+  "name": "Mikulášský punkový večírek – Bar Pod hodinami, Kolín",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2017-12-02",
+  "date_from": "2017-12-02",
+  "date_to": "2017-12-02",
+  "city": "Kolín",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00204",
+  "venue_key": "venue-bar-pod-hodinami-kolin-cz",
+  "price": null,
+  "time_start": null,
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00981",
+      "band_key": "band-prasakuv-gauc-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-12-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00980",
+      "band_key": "band-blikajici-miminko-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-12-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Mikulášský punkový večírek byl oznámen na sobotu 2. 12. 2017 v baru Pod hodinami v Kolíně. Dobová zpráva Svoboda.info z 8. 11. 2017 uvádí jako plánované účinkující místní kapely Blikající miminko a Prasákův Gauč a hosty Paragraf 2017 z Prahy a Družbu z Kralup nad Vltavou. Zpětné potvrzení konání a vystoupení jednotlivých kapel nebylo nalezeno; obě propojené kapely proto zůstávají pouze listed a event_status announced."
+  },
+  "urls": [
+    {
+      "type": "announcement",
+      "url": "https://www.svoboda.info/zpravy/kolin/na-mikulasskem-punkovem-vecirku-zahraji-prasakuv-gauc-nebo-blikajici-miminko/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.svoboda.info/zpravy/kolin/na-mikulasskem-punkovem-vecirku-zahraji-prasakuv-gauc-nebo-blikajici-miminko/",
+      "note": "Dobová zpráva z 8. 11. 2017 oznamuje punkový večírek na 2. 12. 2017 v baru Pod hodinami a jmenuje Blikající miminko, Prasákův Gauč, Paragraf 2017 a Družbu. Jde o předakční oznámení, nikoli potvrzení odehrání.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.92,
+  "verification_level": "pre_event_announcement",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Není doloženo, že se akce skutečně uskutečnila; nevykazovat jako odehraný koncert."
+  ]
+}
