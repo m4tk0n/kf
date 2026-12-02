@@ -312,3 +312,10 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 ### Doplňující rešerše roku 2018
 
 Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vopice) proběhla další kontrola katalogu Plzeňská hudba, Bandzone, Festivaly.eu a veřejně indexovaných programů klubů. Nebyl nalezen další konkrétní koncert Baby Secondhand v roce 2018. Tento výsledek není důkazem, že kapela jinde nehrála; pouze se nepodařilo dohledat další veřejný záznam. Zatím evidujeme tři termíny v roce 2018: dva oznámené (2. 2. a 7. 5.) a jeden potvrzený jako odehraný (3. 2. Barrák). Další krok: kontrola archivů a post-event důkazů pro roky 2015–2017. Roky 2019–2022 zůstávají vynechány dle pokynu.
+
+
+### 2. 12. 2026 – Baby Secondhand – další zjištění 2016–2017
+
+- `00325` – 4. 3. 2017, Klub Art Opava: oficiální městský časopis Hláska 03/2017 uvádí ve 20:00 „BABY SECONDHAND + SVZ + LDGC“. Nový event je založen jako `announced`; městský program sám nepotvrzuje odehrání. Zkratka LDGC je ponechána přesně podle zdroje, bez samostatného profilu, protože identita není bezpečně ověřena.
+- Archiv Plzeňské hudby, profil Baby Secondhand v sekci „Odehrané koncerty“, potvrzuje 16. 4. 2016 (Baby Secondhand, S.V.Z., The Jokers), 22. 4. 2017 (Baby Secondhand, Nežfaleš, The Jokers) a 28. 10. 2017 (Baby Secondhand, Cheers!, Tragedis). Tyto tři eventy již v seed datech existují jako `occurred`; nové zdroje podporují jejich stav.
+- Aktualizován profil Baby Secondhand, index 2017, čítač, `_status.json` a výzkumný deník. Počet akcí v indexech nyní 325; kapely a místa beze změny. Produkční import neproveden.
