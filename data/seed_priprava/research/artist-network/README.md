@@ -1305,3 +1305,9 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Potvrzeno a zapsáno propojení Funkce šroubu ↔ Galanti přes koncert 14. 2. 2026 v Klubu 007 Strahov, Praha (19:00–22:00, 300 Kč). Založen profil Galanti band-galanti-cz (ID 00087), místo venue-klub-007-strahov-cz (ID 00026) a event event-funkce-sroubu-galanti-2026-02-14 (ID 00026).
 - Oficiální kontakt klubu ověřuje adresu Koleje ČVUT, Blok 7, Chaloupeckého 1903/6, Praha 6. Galanti je vedena jako pražská shoegaze-violence kapela; vznik a sestava zůstávají neznámé.
 - Další větev k průzkumu: 10. 4. 2026 Loud Undrground (Hospoda U Datla, KAKKTUS, Commodore 64), 16. 5. 2026 Eger Fest (Bohušovice nad Ohří) a 13. 6. 2026 God Save the Chaos (Střelské Hoštice).
+
+
+## Funkce šroubu – Loud Undrground (10. 4. 2026)
+
+- Zapsána vazba Funkce šroubu – KAKKTUS – Commodore 64 na koncertě Loud Undrground 10. 4. 2026 v Hospůdce U Datla, Blatná (20:50). Adresa Nádražní 633 je doložena detailem koncertu Bandzone.
+- Založeny profily KAKKTUS (00088) a Commodore 64 (00089), venue Hospoda U Datla (00027) a event Loud Undrground (00027). Commodore 64: Strakonice, hardcore punk, vznik 2013. KAKKTUS: Šternberk, punk-rock'n'roll.
