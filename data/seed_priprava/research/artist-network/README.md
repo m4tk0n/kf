@@ -2979,3 +2979,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00344`: Plexis P.M. Na Marjánce, 23. 4. 2022; Restaurace Na Marjánce `00214`, Stříbrná Skalice. Plexis P.M. je propojeno s původním profilem Plexis `00408`.
 - Přidány tři eventy, tři místa, jeden event-only profil a source profil `source_plexis_concert_branch_2022_part2.json`.
 - Všechny účasti zůstávají announced/unknown do nalezení post-event důkazu. Další krok: Humpolec 14. 5. 2022. Hloubka nejvýše 3 hrany; produkční import neproveden.
+
+
+## Plexis – Humpolec 14. 5. 2022 (2. 12. 2026)
+
+- Event `00345`: Plexis, Drunk Nun `00987`, T-Bone `00046`, Hakmak `00988`; Party house Tenesse `00215`, Humpolec, začátek 20:00.
+- Hakmak má plný profil (Rohozná, 2008, hardcore-punk/metal/punk); Drunk Nun má profil s doloženým singlem Skate (2022).
+- T-Bone je ověřeno jako existující kapela ze Žďáru nad Sázavou (Bandzone odkaz v programu); event `00340` opraven z chybného event-only záznamu `00983` na kapelu `00046`. Záznam `00983` je ponechán mimo index jako auditní stopa, nikoli smazán.
+- Čítače: band 988, venue 215, event 345. Účasti zůstávají announced/unknown do post-event ověření; produkční import neproveden.
