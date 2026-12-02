@@ -1988,3 +1988,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Starší Fobiazine info uvádí navíc Mental Tension `00579` a The Bastard `00580`, novější denní rozpis je vynechává. Obě vazby zachovány jako dříve oznámené bez dne.
 - Event `00163` propojen s Davovou psychózou `00250`; starší duplicitní profil `00063` zůstává nesloučen.
 - Aktuální stav podle checkpointu: 574 kapel, 123 míst, 176 akcí, 2 turné. Hloubka 3 hrany; produkční import neproveden.
+
+### SOS Fosgen / Der Sos Fosgen – samostatná historická identita (2. 12. 2026)
+
+- Založen profil polské kapely SOS Fosgen z Otwocku: band `00581`, vznik 1984, alias Der Sos Fosgen.
+- Vznik a vazbu na Otwock potvrzuje PMDK Otwock; archiv nahrávek eviduje demo z roku 1986 určené pro Jarocin. Dobová reportáž Mašurkovské podzemné 1/87 uvádí Der Sos Fosgen a jeho pražského jmenovce.
+- Identita `00581` je zcela oddělena od současné pražské F.O.S.GEN. `00514`; pražský jmenovec z roku 1987 zůstává neidentifikovaný. Žádné sloučení ani koncertní vazby nebyly vytvořeny.
+- Profil slouží k rozlišení jmen. Polská koncertní historie se dále nerozšiřuje, protože leží mimo základní rozsah CZ/SK výzkumu. Produkční import neproveden.
