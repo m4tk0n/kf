@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat v koncertní větvi I.Z.S. akcí **22. 8. 2026 – Lesní punk**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
+Pokračovat v koncertní větvi I.Z.S. akcí **Distrofest II (10. 10. 2026, Praha)**. Ověřit samostatný eventový zdroj, úplný line-up, přesné místo a průběh akce; před zápisem prověřit duplicity v indexech. Další kandidát z archivu I.Z.S.: 23. 10. Havlíčkův Brod – Zimní underground festival.
 
 
 ## Pravidla pokračování
