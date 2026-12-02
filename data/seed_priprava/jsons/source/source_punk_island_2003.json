@@ -385,6 +385,12 @@
         "entity_type": "band",
         "field_name": "concert_history",
         "evidence": "Autor v sobotním reportu z 19. 7. výslovně popisuje vystoupení Mensen."
+      },
+      {
+        "entity_key": "venue-punk-island-dobrohost",
+        "entity_type": "venue",
+        "field_name": "description;location",
+        "evidence": "Svědecký report popisuje areál za hrází v záplavovém území jednoho z dunajských ramen na okraji Dobrohoště; pódium stálo u fotbalového hřiště. Popisuje také přístupovou cestu, parkoviště, občerstvení a stanovou plochu, ale neuvádí přesnou adresu ani GPS."
       }
     ],
     "url_hash": null,
@@ -392,6 +398,6 @@
     "accessed_at": "2026-12-02",
     "http_status": null,
     "content_hash": null,
-    "notes": "Prvotní svědecký report z festivalu. Dne 17. 7. autor přijel jako na nultý den, v pátek 18. 7. zmiňuje Auróru a LecsaPUNK; první kapela hrála kolem poledne, ale její název nezná. V sobotu 19. 7. jmenuje Barackcu, Speichelbroiss, Konflikt, Cool Head Clan a Mensen. U Speichelbroiss je rozpor se Setlist.fm (pátek). Report zmiňuje i odjezd 20. 7., nikoli další festivalový program."
+    "notes": "Prvotní svědecký report z festivalu. Dne 17. 7. autor přijel jako na nultý den, v pátek 18. 7. zmiňuje Auróru a LecsaPUNK; první kapela hrála kolem poledne, ale její název nezná. V sobotu 19. 7. jmenuje Barackcu, Speichelbroiss, Konflikt, Cool Head Clan a Mensen. U Speichelbroiss je rozpor se Setlist.fm (pátek). Report zmiňuje i odjezd 20. 7., nikoli další festivalový program. Autor dále podrobně popisuje tehdejší fyzické uspořádání areálu: záplavové území dunajského ramene za hrází, vstupní cestu, parkoviště, fotbalové hřiště s pódiem, občerstvení a stanovou plochu. Tyto podrobnosti byly přeneseny do popisu existujícího venue 00037; nejde o přesnou adresu ani GPS."
   }
 ]
