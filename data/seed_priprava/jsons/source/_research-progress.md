@@ -542,3 +542,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Při opětovné kontrole řádku 435 oficiálního koncertního archivu Totálního nasazení bylo ověřeno, že archiv eviduje vlastní koncert kapely 19. 7. 2003 v Dobrohošti na Punk Islandu. Předchozí zápis chybně zachytil pouze seznam dalších uvedených kapel a opomenul samotné Totální nasazení.
 - Do eventu 00044 byla doplněna existující prioritní kapela Totální nasazení 00003 s dnem 19. 7. 2003. Profil kapely a source profil `source_punk_island_2003.json` dostaly odpovídající důkazní vazbu.
 - Aktuální počet účinkujících ročníku 2003 je **24 doložených kapel z historicky uváděných 38; 14 jmen zůstává neidentifikovaných**. Čítače: 259 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
+
+
+## Punk Island 2003 – doplnění fyzického popisu areálu z úplného svědeckého reportu (2. 12. 2026)
+
+- Uživatel poskytl úplný text dobového reportu Pap Dávida z Punk Portálu (publikován 9. 8. 2003), který byl již evidován jako zdroj pro event 00044. Kontrola celého textu potvrdila dosavadní denní rozdělení: 17. 7. příjezdový/nultý den bez popsaného programu; 18. 7. páteční program, včetně Auróry a LecsaPUNK; 19. 7. sobotní program, včetně Barackcy, Speichelbroiss, Konfliktu, Cool Head Clanu a Mensen; 20. 7. odjezd.
+- Nový účinkující z reportu identifikován nebyl. První kapela začala v pátek kolem poledne, ale autor její název neznal. Její identita zůstává otevřená; žádný spekulativní profil nebyl vytvořen.
+- Nově vytěžena prostorová informace pro existující venue 00037: areál ležel za hrází v záplavovém území jednoho z dunajských ramen na okraji Dobrohoště. Pódium bylo u fotbalového hřiště; report popisuje také vstupní cestu, parkoviště, občerstvení a stánky, sociální zázemí a stanovou plochu za hřištěm. Údaj byl doplněn do profilu venue, eventu a vazeb zdrojového profilu source_punk_island_2003.json.
+- Report neobsahuje přesnou adresu ani GPS; tyto hodnoty zůstávají null. Popis zachycuje podobu areálu v roce 2003 a není vydáván za současný stav místa.
+- Line-up zůstává 24 doložených kapel z historického odhadu 38; 14 jmen neidentifikováno. Čítače: 259 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
+- Další krok: pokračovat v dohledávání neznámé páteční kapely a úplného programu ročníku 2003; poté otevřít další nedokončené ročníky Punk Islandu podle fronty výzkumu.
