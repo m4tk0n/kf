@@ -1625,3 +1625,12 @@ Byly založeny eventy `00061`–`00067`: první koncert HNF ve Zborné 2. 11. 19
 Nové profily kapel `00404`–`00411`: Radegast, Majklův strýček, Visací zámek, Už jsme doma, Plexis, Jogurt BB, Masomlejn a Buřinky II. Nová místa `00050`–`00053`: Palác kultury, Lucerna – Velký sál, Klub Žalák (vedlejší sál hostince) a Palác kultury – Malý sál. Source profily `source_hnf_concert_events.json` a `source_hnf_related_band_profiles.json` evidují konkrétní důkazní vazby. `Reálný punk kontra reálný hnůj – Live in Pakul '87` zůstává samostatným nevyřešeným záznamem a neslučuje se automaticky s Rockfestem 87.
 
 Aktuální čítače: 411 kapel, 53 míst, 67 akcí, 2 turné. Produkční import neproveden.
+
+
+## HNF – třetí hrana přes Masomlejn a Buřinky (2. 12. 2026)
+
+Masomlejn 00410 byl rozšířen podle profilu ČT BIGBÍT o vznik v Havířově v roce 1986, členy, styl, diskografii a koncertní vazby. Eventy: 00068 video koncertu v Brankách u Valmezu (1986, bez přesného dne), 00069 Mixuláš 86 v S-klubu Olomouc (konec 1986, bez přesného dne) a 00070 Live 89 (25. 4. 1989, místo neznámé). ČT označuje Mixuláš za koncertní premiéru, ale současně uvádí video z „1. koncertu“ v Brankách; oba záznamy jsou ponechány oddělené bez domýšlení pořadí.
+
+Buřinky II 00411 byly identifikovány jako ostravská kapela vzniklá koncem roku 1987 pod názvem Knedlík vzor 58. Před premiérou v Žaláku 11. 12. 1988 se přejmenovala na Buřinky II; druhý koncert proběhl na jaře 1989 v Dolní Lhotě (00071, přesné datum a venue neznámé). Historický název Buřinky III má samostatný profil 00412 se sdíleným identity_id=00411, protože kapela pod tímto názvem vystupovala přibližně v letech 2006–2025. Nové venue 00054 je S-klub Olomouc; adresa je současná, historická adresa z roku 1986 nebyla samostatně ověřena.
+
+Třetí hrana je doložena cestami HNF → Žalák 1988 → Masomlejn → Live 89 a HNF → Žalák 1988 → Buřinky II → Dolní Lhota 1989. Čítače: 410 kapel, 54 míst, 71 akcí, 2 turné. Produkční import neproveden.
