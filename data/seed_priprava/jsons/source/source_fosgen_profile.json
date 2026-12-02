@@ -1,0 +1,47 @@
+{
+  "type": "source",
+  "key": "source-fosgen-profile",
+  "title": "F.O.S.GEN. – profil a identita kapely",
+  "urls": [
+    {
+      "url": "https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "genres"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour",
+      "supports": [
+        "name",
+        "concert_history",
+        "lineup_change"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/558758-2026-02-21-thepeacemakers-bajkazyl-hradec-kralove",
+      "supports": [
+        "city",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.afed.cz/text/8530/hudbou-proti-spd?lang=czech",
+      "supports": [
+        "aliases",
+        "activity",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/share/18FjNAmjzH",
+      "supports": [
+        "official_profile_url"
+      ]
+    }
+  ],
+  "notes": "První ověřovací jednotka nové větve F.O.S.GEN. 00514. Zdroje potvrzují zápisy F.O.S.GEN./Fosgen, Prahu a punkovou klasifikaci. Kontinuita se starším historickým Fosgenem z 80. let není doložena. Diskografie, sestava a přesný vznik zůstávají otevřené."
+}
