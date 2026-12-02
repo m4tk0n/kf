@@ -1,0 +1,103 @@
+{
+  "type": "event",
+  "id": "00298",
+  "tour_id": null,
+  "key": "baby-secondhand-10-let-klub-art-opava",
+  "name": "Baby Secondhand – 10 let",
+  "event_type": "concert",
+  "date": "2023-03-03",
+  "date_from": "2023-03-03",
+  "date_to": "2023-03-03",
+  "city": "Opava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00192",
+  "venue_key": "venue-klub-art-opava-cz",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00119",
+      "band_key": "band-degradace-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00010",
+      "band_key": "band-upside-down-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2023-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2023-03-03",
+    "text": "Koncert k desátému výročí Baby Secondhand v Klubu Art. Městský kalendář a časopis Hláska uvádějí začátek ve 20:00; samostatný post-event report nebyl nalezen."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.opavskysvetkultury.cz/b-ezen-2023.html"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2023/hlaska-3-2023/hlaska_03_2023.pdf#page=26"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.opavskysvetkultury.cz/b-ezen-2023.html",
+      "note": "Kulturní kalendář města Opavy uvádí Baby Secondhand slaví 10 let, Klub Art, 20:00 dne 3. 3. 2023.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2023/hlaska-3-2023/hlaska_03_2023.pdf#page=26",
+      "note": "Městský časopis Hláska potvrzuje desetiletý koncert opavské punkové kapely Baby Secondhand v Klubu Art dne 3. března.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_city_listing",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
