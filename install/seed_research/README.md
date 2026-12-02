@@ -837,3 +837,12 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Před každým založením nové entity načti aktuální čítač příslušného typu. Nikdy neodvozuj další ID z počtu souborů, indexových položek ani odhadem.
 - Při založení entity aktualizuj čítač ve stejné změnové dávce jako profil, společný index a příslušný typový index.
 - Po zápisu ověř, že přidělené ID je jedinečné a čítač bezpečně ukazuje na další volné ID. Při nesouladu nejprve proveď audit; čítač nesnižuj ani nepřepisuj odhadem.
+
+
+## Plakát jako rozhodující pramen pro program a denní rozdělení
+
+- Pokud dochovaný plakát uvádí program festivalu po dnech, jeho seznam kapel a denní zařazení jsou rozhodující pro evidenci ohlášeného/plánovaného line-upu.
+- Všechny kapely uvedené na plakátu zůstávají v sestavě akce, i když jiný zdroj některou kapelu vynechává nebo uvádí jiný den. Pole `bands[].day` se řídí plakátem; odlišné soupisy jiných pramenů se případně popíší v `description.text` a nesmějí přepisovat plakátový den.
+- Pokud je doloženo pozdější zrušení, náhrada nebo neuskutečněné vystoupení, kapela se z plakátové sestavy neodstraňuje. Změna se zaznamená v popisu akce jako následná informace.
+- Koncerty jedné kapely na více místech během téhož dne jsou možné. Samotná shoda data ani více vystoupení není důvodem ke zpochybnění některé akce; prověřují se konkrétní časy a reálná možnost přesunu pouze tehdy, pokud jsou dostupné.
+- Rozdílný den v dalším soupisu je evidenční odchylka, nikoli automatický důkaz chyby plakátu.
