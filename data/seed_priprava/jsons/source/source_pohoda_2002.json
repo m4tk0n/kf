@@ -253,6 +253,30 @@
         "entity_type": "band",
         "field_name": "concert_history",
         "evidence": "Oficiální archiv Pohody 2002 uvádí účinkujícího v programu Blaupunkt stage."
+      },
+      {
+        "entity_key": "band-dzigi-dzabur-black-revolution-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální archiv Pohody 2002 uvádí projekt v programu Blaupunkt stage."
+      },
+      {
+        "entity_key": "band-antracit-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální archiv Pohody 2002 uvádí projekt v programu Blaupunkt stage."
+      },
+      {
+        "entity_key": "band-okna-vnimania-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální archiv Pohody 2002 uvádí projekt v programu Blaupunkt stage."
+      },
+      {
+        "entity_key": "band-vrto-ivo-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální archiv uvádí Vrťo&Ivo v rámci položky „ČS.S.R. párty“ v bloku Blaupunkt stage."
       }
     ],
     "url_hash": null,
@@ -566,5 +590,74 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Použito pro doplnění profilu účinkujícího festivalu Pohoda 2002."
+  },
+  {
+    "type": "source",
+    "key": "source-pohoda-2002-dzigi",
+    "url": "https://musicbrainz.org/release/fba48546-0a82-45f6-a8eb-66dd4965cb94",
+    "domain": "musicbrainz.org",
+    "title": "Projekty (2001) – tracklist",
+    "source_type": "historical_music_catalogue",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-dzigi-dzabur-black-revolution-sk",
+        "entity_type": "band",
+        "field_name": "description;discography",
+        "evidence": "Zdroj dokládá identitu a historický hudební projekt Dzigi Džabur & Black Revolution."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Použito pro rozlišení prešovských hudebních projektů uvedených v programu Pohody 2002."
+  },
+  {
+    "type": "source",
+    "key": "source-pohoda-2002-antracit",
+    "url": "https://www.tyzden.sk/kultura/17126/dejiny-povodnej-slovenskej-hudby/",
+    "domain": "tyzden.sk",
+    "title": "Prešovské hudobní projekty – Antracit",
+    "source_type": "historical_music_catalogue",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-antracit-sk",
+        "entity_type": "band",
+        "field_name": "description;discography",
+        "evidence": "Zdroj dokládá identitu a historický hudební projekt Antracit."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Použito pro rozlišení prešovských hudebních projektů uvedených v programu Pohody 2002."
+  },
+  {
+    "type": "source",
+    "key": "source-pohoda-2002-okna",
+    "url": "https://www.tyzden.sk/kultura/17126/dejiny-povodnej-slovenskej-hudby/",
+    "domain": "tyzden.sk",
+    "title": "Prešovské hudobní projekty – Okná vnímania",
+    "source_type": "historical_music_catalogue",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-okna-vnimania-sk",
+        "entity_type": "band",
+        "field_name": "description;discography",
+        "evidence": "Zdroj dokládá identitu a historický hudební projekt Okná vnímania."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Použito pro rozlišení prešovských hudebních projektů uvedených v programu Pohody 2002."
   }
 ]
