@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 489 | `00491` |
-| Místa | 82 | `00082` |
-| Akce 2010–2017 | 18 | `00117` |
+| Kapely | 499 | `00501` |
+| Místa | 89 | `00089` |
+| Akce 2010–2019 | 26 | `00125` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=491`, `venue=82`, `event=117`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=501`, `venue=89`, `event=125`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -817,7 +817,7 @@ Doplněno pět koncertů:
 - `00111` – 3. 5. 2013, Divadlo pod lampou, Plzeň; Adolpho, Inseminační stanice, P.V.A., Ucházím; 20:00, vstupné 100 Kč.
 - `00112` – 26. 10. 2013, Vinárna pod věží, Horažďovice; Děti chaosu, Kohout plaší smrt, P.V.A., Taras Bullba; 20:00, vstupné 60 Kč.
 
-Doplněno pět kapelních profilů `00480`–`00484` a místo Vinárna pod věží `00079`, Kalikovák `00080`, Pivnice Husovka `00081`, Černý orel `00082`. Roční indexy: `_index_event_2012.json` a `_index_event_2013.json`. Source profil: `source_pva_archive_concerts_2012_2013.json`.
+Doplněno pět kapelních profilů `00480`–`00484` a místo Vinárna pod věží `00079`, Kalikovák `00080`, Pivnice Husovka `00081`, Černý orel `00082`, Černý kafe `00083`, Pohoda Music Club `00084`, RH bar `00085`, Club Mrtvej kostelník `00086`, Music Club Carlos `00087`, Kulturní dům Hadačka `00088`, Hostinec Pankrác u Nýřan `00089`. Roční indexy: `_index_event_2012.json` a `_index_event_2013.json`. Source profil: `source_pva_archive_concerts_2012_2013.json`.
 
 Další krok: koncerty P.V.A. 2016–2024 a poté kontrola úplnosti festivalového archivu 2010–2024.
 
@@ -834,3 +834,20 @@ Doplněno pět koncertů:
 Doplněno 7 profilů `00485`–`00491` a tři místa `00080`–`00082`; profily Budulínek `00468` a Sisus Ralsis `00463` doplněny o ověřený žánr a původ. Volant je propojen přes podrobnější profil `00252`. Roční indexy `_index_event_2016.json` a `_index_event_2017.json`. Source profil: `source_pva_archive_concerts_2016_2017.json`. Kontrola potvrdila všechny kapelní a venue reference.
 
 Další krok: koncerty P.V.A. 2018–2024.
+
+
+### Archiv P.V.A. – koncerty 2018–2019
+
+Doplněno osm koncertů:
+- `00118` – 9. 3. 2018, Černý kafe, Horažďovice; Adolpho, P.V.A., Sisus Ralsis; 20:00, vstupné 80 Kč.
+- `00119` – 10. 3. 2018, Pohoda Music Club, Plzeň; Adolpho, P.V.A., Sisus Ralsis; 20:00.
+- `00120` – 21. 4. 2018, RH bar, Žihle; Adolpho, Dominik Kotyza, P.V.A., Ukulele Jack; 20:00.
+- `00121` – 21. 9. 2018, Pohoda Music Club, Plzeň; Dva gramy v mrazáku, Lister, P.V.A.; 18:00, vstupné dobrovolné.
+- `00122` – 15. 6. 2019, Club Mrtvej kostelník, Plzeň; P.V.A., Ramones Plzeň; 20:00.
+- `00123` – 12. 7. 2019, Music Club Carlos, Starý Plzenec; A.D.Z., P.V.A.; 18:00.
+- `00124` – 26. 10. 2019, Kulturní dům, Hadačka; Arbes, Morgiana Project, P.V.A.; 20:00.
+- `00125` – 14. 12. 2019, Hostinec, Pankrác u Nýřan; Do řady!, N.V.Ú., P.V.A., S.A.S., T.B.N.; 20:00.
+
+Doplněno 10 profilů `00492`–`00501` a sedm míst `00083`–`00089`. Roční indexy `_index_event_2018.json` a `_index_event_2019.json`; source profil `source_pva_archive_concerts_2018_2019.json`. Kontrola potvrdila všechny kapelní a venue reference.
+
+Další krok: koncerty P.V.A. 2020–2024.
