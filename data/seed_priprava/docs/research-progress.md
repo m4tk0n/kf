@@ -1,0 +1,64 @@
+# Výzkumný deník – K&F seed
+
+## 2. 12. 2026 – větev HNF
+
+Výchozí entita: Hrdinové nové fronty (HNF), ID 00402. Rekurzivní hloubka nejvýše 3 hrany. Všechna data zůstávají v `data/seed_priprava/`; produkční import neproveden.
+
+### Založené koncertní uzly
+- 00061 – Přehlídka punkových skupin, Zborná, 2. 11. 1985; první koncert HNF.
+- 00062 – Punkový parník, Praha, 6. 7. 1985; F.P.B., Už jsme doma, Plexis, Jogurt BB. Hluchý telefon nedorazil.
+- 00063 – Rockfest 87, Palác kultury Praha, 24.–26. 4. 1987; fotograficky doložený částečný line-up HNF, F.P.B., Majklův strýček, Modrý tanky, Radegast a Zóna A.
+- 00064 – Rockfest 88 – Tvrdé jádro, Malý sál Paláce kultury, 1. 4. 1988 od 17:00; plakátový program, část účasti je samostatně potvrzena.
+- 00065 – Rocková bilance 88, Velký sál Lucerny, 4. 12. 1988; částečně doložený line-up Zóna A, HNF, Majklův strýček.
+- 00066 – Poslední koncert HNF, Žalák Ostrava, 11. 12. 1988; HNF, Masomlejn, Buřinky II.
+- 00067 – HNF Live Brno-Musilka, 1988; přesný den není znám.
+- 00068 – Masomlejn, video koncertu v Brankách u Valmezu, 1986; den a prostor neznámé.
+- 00069 – Masomlejn, Mixuláš v S-klubu Olomouc, konec 1986; přesný den neznámý.
+- 00070 – Masomlejn Live 89, 25. 4. 1989; místo konkrétního záznamu neznámé.
+- 00071 – Druhý koncert Buřinky II, Dolní Lhota, jaro 1989; přesný den a venue neznámé.
+- 00072 – Radegast, krajské kolo Rockfestu v Ostravě, prosinec 1987; přesný den a venue neznámé.
+- 00073 – První ostravský koncert Visacího zámku v Žaláku, před Mikulášem 1988; přesný den neznámý.
+- 00074 – Koncert straněných skupin v Teplicích, 1985; Už jsme doma doloženo jako pořadatel, nikoli jako účinkující.
+- 00075 – Michael's Uncle Live Brno 1988, klub Rubín, březen 1988; LP vydáno 24. 4. 2022.
+- 00076 – Majklův strýček, U Zlatého melouna, 26. 3. 1988.
+- 00077 – Michael's Uncle, letní scéna PKOJF v Holešovicích, 24. 6. 1988.
+- 00078 – plánovaný koncert Majklova strýčka ve smíchovském Futuru, 23. 11. 1988; uskutečnění není potvrzeno.
+
+### Nové kapely
+- 00402 Hrdinové nové fronty
+- 00403 F.P.B.
+- 00404 Radegast
+- 00405 Majklův strýček / Michael's Uncle / M.O.
+- 00406 Visací zámek
+- 00407 Už jsme doma
+- 00408 Plexis
+- 00409 Jogurt BB
+- 00410 Masomlejn
+- 00411 Buřinky II (původní název Knedlík vzor 58)
+- 00412 Buřinky III (samostatný historický název, sdílené identity_id 00411)
+
+### Nová místa
+- 00050 Palác kultury (dnešní Kongresové centrum Praha)
+- 00051 Lucerna – Velký sál
+- 00052 Klub Žalák (vedlejší sál hostince)
+- 00053 Palác kultury – Malý sál
+- 00054 S-klub Olomouc (historická adresa neověřena)
+- 00055 Klub Rubín Brno (adresa neověřena)
+- 00056 Zlatý meloun – klub, Michalská ulice
+- 00057 PKOJF – letní scéna
+
+### Otevřené body
+- Kompletní line-up Rockfestu 1987 a přesné dny jednotlivých vystoupení.
+- Samostatný záznam HNF „Reálný punk kontra reálný hnůj – Live in Pakul '87“; datum a přesná venue neověřeny, neslučovat s Rockfestem 1987.
+- Přesný název parníku a přesná adresa přístaviště Punkového parníku.
+- Přesné venue přehlídky ve Zborné.
+- Nevyřešené pořadí video koncertu Masomlejnu v Brankách a koncertní premiéry na Mixuláši.
+- Plánovaný koncert Majklova strýčka ve Futuru 23. 11. 1988: výsledek neznámý.
+- Koncert straněných skupin v Teplicích: UJD je doloženo jako pořadatel, nikoli jako účinkující.
+
+### Stav katalogu
+- Kapely: 410 záznamů, poslední ID 00412.
+- Místa: 57 záznamů, poslední ID 00057.
+- Akce: 78 záznamů, poslední ID 00078.
+- Turné: 2 záznamy.
+- Produkční import: neproveden.
