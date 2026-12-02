@@ -1,0 +1,92 @@
+{
+  "type": "event",
+  "id": "00359",
+  "tour_id": null,
+  "key": "event-00359-punkrock-live-plexis-nizka-uroven-ruined-floor-2022-10-28",
+  "name": "PUNKROCK LIVE | Plexis, Nízká Úroveň, Ruined Floor",
+  "event_type": "concert",
+  "date": "2022-10-28",
+  "date_from": "2022-10-28",
+  "date_to": "2022-10-28",
+  "city": "Kladno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00226",
+  "venue_key": null,
+  "price": "180 Kč",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-28",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00080",
+      "band_key": "band-nizka-uroven-cz",
+      "name": "Nízká úroveň",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-28",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01068",
+      "band_key": "band-ruined-floor-event-only",
+      "name": "Ruined Floor",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-10-28",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-10-28",
+    "text": "Koncert Plexis v Kladno dne 2022-10-28. Archivní detail uvádí místo, začátek 20:00 a line-up. Konkrétní odehrání jednotlivých setů není tímto archivním listingem nezávisle potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/punkrock-live-plexis-nizka-uroven-ruined-floor/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/punkrock-live-plexis-nizka-uroven-ruined-floor/",
+      "note": "Archivní detail uvádí datum 2022-10-28, místo konání, line-up a vstupné 180 Kč; začátek 20:00.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
