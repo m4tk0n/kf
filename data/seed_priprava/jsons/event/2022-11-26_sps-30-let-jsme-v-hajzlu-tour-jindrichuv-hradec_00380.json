@@ -1,0 +1,77 @@
+{
+  "type": "event",
+  "id": "00380",
+  "tour_id": "00006",
+  "key": "event-sps-30-let-jsme-v-hajzlu-tour-jindrichuv-hradec-2022-11-26",
+  "name": "SPS – 30 let jsme v hajzlu tour – Jindřichův Hradec",
+  "event_type": "concert",
+  "date": "2022-11-26",
+  "date_from": "2022-11-26",
+  "date_to": "2022-11-26",
+  "city": "Jindřichův Hradec",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00144",
+  "venue_key": null,
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00024",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-11-26",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-11-26",
+    "text": "Zastávka turné SPS „30 let jsme v hajzlu“ v Lucky Pery club, Jindřichův Hradec, dne 2022-11-26. Oficiální koncertní rozpis SPS uvádí datum a místo; archiv koncertů SPS eviduje zastávku v archivu proběhlých akcí."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://sps.litvinoff.cz/_novinky.html"
+    },
+    {
+      "type": "concert_archive",
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sps/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sps.litvinoff.cz/_novinky.html",
+      "note": "Oficiální web SPS uvádí koncertní termín 2022-11-26 v místě Lucky Pery club, Jindřichův Hradec.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sps/",
+      "note": "Archiv koncertů SPS řadí zastávku 2022-11-26, Jindřichův Hradec, Lucky Pery club mezi proběhlé akce kapely.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "official_band_schedule_and_archived_gigography",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
