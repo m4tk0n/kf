@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 268 | `00268` |
+| Kapely | 275 | `00275` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=268`, `venue=37`, `event=45`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=275`, `venue=37`, `event=45`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -615,3 +615,9 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zdrojový profil `source_punk_island_2002.json` obsahuje samostatný záznam uživatelského přepisu plakátu a vazby na event i všech 28 kapel. U všech 21 již existujících účinkujících byly doplněny zdrojové poznámky; sedm nových profilů obsahuje úplnou strukturu a dostupné ověřené údaje.
 - Čítače: 275 kapel, 37 míst, 45 akcí, 2 turné. Event `00045` a venue `00037` zachovány. Produkční import neproveden.
 - Další krok: pokračovat aktivní větví Pohoda 2002 a kompletním více-scénovým programem, jak je uvedeno výše.
+
+
+## Deduplikace profilu Mladé rozlety (2. 12. 2026)
+
+- Profily `00056` a `00233` představovaly tutéž bratislavskou kapelu a měly shodný klíč. Jako kanonický byl zachován starší a již dříve evidovaný profil `00056`.
+- Event Punk Island vol. 3 (`00043`) byl přepojen z `00233` na `00056`. Do kanonického profilu byly sloučeny doplňující zdroje, první koncert a vydání z profilu `00233`; duplicitní soubor a indexová položka `00233` byly odstraněny. Čítač zůstává monotónní na `275`.
