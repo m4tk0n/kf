@@ -2606,3 +2606,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Kontrolní součet eventu `00198`: **40 confirmed_performed, 1 not_performed (Muerti), 24 announced z 65 setů**.
 - Fotografie: https://zkoncertu.cz/wp-content/uploads/2023/07/295820659_3487425798162049_9141645112420383331_n.jpg; kontext galerie: https://zkoncertu.cz/; harmonogram: https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png.
 - Výzkum pokračuje v ročníku 2022; ročník 2021 zůstává covidově odloženou edicí. Produkční import neproveden.
+
+
+## XIII. století – doplnění koncertní sítě 2023 (2. 12. 2026)
+
+- CK Wiatrak, Zabrze: event `00267`, 20. 5. 2023, 20:00; datumový rozpor 19./20. 5. v archivech je zachován, účast XIII. století zůstává announced. Venue `00174`.
+- Vltavotýnské slavnosti města: event `00268`, 14.–15. 7. 2023, náměstí Míru, Týn nad Vltavou; kompletní hlavní program osmi vystoupení, včetně časů, potvrzen následným městským reportem. Venue `00175`; sedm nových event-only profilů `00842`–`00848`.
+- Dny Ježka 2023 zůstávají nevyřešeným kandidátem: sekundární katalogy uvádějí XIII. století, ale dostupný oficiální program pivovaru a Ticketstream kapelu nepotvrzují. Event nebyl založen.
+- Aktuální autoritativní checkpoint: `jsons/source/_research-progress.md`; počty a stav v `jsons/_status.json`. Produkční import neproveden.
