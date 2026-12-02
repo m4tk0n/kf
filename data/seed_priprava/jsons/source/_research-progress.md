@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Rekonstrukce Punk Island vol. 1 (2002) doplněna o uživatelský přepis plakátu: 28 kapel, 14 v pátek a 14 v sobotu, vstupné 250/400 SKK a pivo 15 SKK. Dobový report Új Szó uvádí 27 kapel; rozpor je zachován. Sedm nových profilů založeno a 21 existujících profilů propojeno. Punk Island vol. 2 (2003) má úplný plakátový program 38 kapel.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Punk Island vol. 1 (2002) → Zóna A → Pohoda 2002 (Trenčín, 20. 7. 2002). Doložena návazná akce s účastí Zóny A a Slobodné Európy; event a historické venue čekají na založení po zpracování kompletního programu. Punk Island vol. 1 (2002) má nyní kompletní uživatelem přepsaný plakátový program 28/28; počet 27 v dobovém reportu zůstává samostatným rozporným údajem.
+- **Aktivní větev:** Zóna A → Pohoda 2002 (Trenčín, 20. 7. 2002). Doložena návazná akce s účastí Zóny A a Slobodné Európy; event a historické venue čekají na založení po zpracování kompletního programu. Punk Island vol. 1 (2002) má nyní kompletní uživatelem přepsaný plakátový program 28/28; počet 27 v dobovém reportu zůstává samostatným rozporným údajem.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
