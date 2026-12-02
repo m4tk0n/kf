@@ -1,0 +1,76 @@
+{
+  "type": "event",
+  "id": "00228",
+  "tour_id": null,
+  "key": "event-ee-nastroj-snahy-vagon-praha-2022-03-12",
+  "name": "E!E + Nástroj snahy",
+  "event_type": "concert",
+  "date": "2022-03-12",
+  "date_from": "2022-03-12",
+  "date_to": "2022-03-12",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00014",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-03-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00779",
+      "band_key": "band-nastroj-snahy-cz",
+      "name": "Nástroj snahy",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-03-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-03-12",
+    "text": "Oficiální koncertní archiv E!E uvádí vystoupení ve Vagonu v Praze s hostem Nástroj snahy. Čas a vstupné nejsou v archivu uvedeny."
+  },
+  "urls": [
+    {
+      "type": "official_band_archive",
+      "url": "https://www.eecka.eu/concerts/?year=2022"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.eecka.eu/concerts/?year=2022",
+      "note": "Oficiální koncertní archiv E!E uvádí 12. 3. 2022, Praha / Vagon a hosta Nástroj snahy.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "official_band_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Programový listing; post-event potvrzení a přesné časy zatím chybí."
+  ]
+}
