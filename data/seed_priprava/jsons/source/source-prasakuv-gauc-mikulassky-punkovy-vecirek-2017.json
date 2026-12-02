@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-prasakuv-gauc-mikulassky-punkovy-vecirek-2017",
+    "url": "https://www.svoboda.info/zpravy/kolin/na-mikulasskem-punkovem-vecirku-zahraji-prasakuv-gauc-nebo-blikajici-miminko/",
+    "domain": "svoboda.info",
+    "title": "Na mikulášském punkovém večírku zahrají Prasákův gauč nebo Blikající miminko",
+    "source_type": "pre_event_announcement",
+    "published_at": "2017-11-08",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Dne 2. prosince 2017 se bude v baru Pod hodinama konat punkový večírek. Zahrají místní Blikající miminko, stále se lepšící Prasákův gauč a hosté Paragraf 2017 z Prahy a Družba z Kralup nad Vltavou.",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-mikulassky-punkovy-vecirek-prasakuv-gauc-pod-hodinami-kolin-2017-12-02",
+        "entity_type": "event",
+        "field_name": "event_status",
+        "evidence": "Článek z 8. 11. 2017 oznamuje plánovanou akci na 2. 12. 2017; nepotvrzuje její uskutečnění."
+      },
+      {
+        "entity_key": "band-prasakuv-gauc-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Prasákův Gauč je uveden jako plánovaný účinkující."
+      },
+      {
+        "entity_key": "band-blikajici-miminko-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Blikající miminko je uvedeno jako plánovaný účinkující."
+      },
+      {
+        "entity_key": "venue-bar-pod-hodinami-kolin-cz",
+        "entity_type": "event_venue",
+        "field_name": "name",
+        "evidence": "Článek uvádí Bar Pod hodinami v Kolíně jako místo konání."
+      }
+    ],
+    "notes": "Předakční oznámení; bez zpětného potvrzení se akce ani účasti nesmějí označit jako occurred/confirmed_performed."
+  }
+]
