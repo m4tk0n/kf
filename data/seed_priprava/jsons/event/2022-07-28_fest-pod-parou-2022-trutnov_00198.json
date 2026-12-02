@@ -209,7 +209,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00674",
@@ -235,7 +235,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00675",
@@ -261,7 +261,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00009",
@@ -313,7 +313,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00033",
@@ -339,7 +339,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00031",
@@ -695,7 +695,7 @@
   ],
   "description": {
     "period": "2022-07-28/2022-07-30",
-    "text": "Devatenáctý ročník Festu Pod Parou se konal 28.–30. 7. 2022 v areálu na Bojišti v Trutnově. Finální oficiální harmonogram pořadatele uvádí 52 setů rozdělených mezi Stage A a Stage B. Plakát uvádí začátky vystoupení, nikoli délky setů, proto time_end zůstává null. Vystoupení po půlnoci jsou přiřazena ke skutečnému kalendářnímu datu (Dukla Vozovna 29. 7.; Breakout a Čertůf Punk 30. 7.). Oficiální oznámení z 25. 6. 2022 uvádí, že BillyBio a Thalidomide z programu vypadli; tito interpreti proto nejsou v konečném harmonogramu. Program dokládá plánovanou účast všech 52 interpretů, nikoli individuálně potvrzené odehrání."
+    "text": "Devatenáctý ročník Festu Pod Parou se konal 28.–30. 7. 2022 v areálu na Bojišti v Trutnově. Finální oficiální harmonogram pořadatele uvádí 52 setů rozdělených mezi Stage A a Stage B. Plakát uvádí začátky vystoupení, nikoli délky setů, proto time_end zůstává null. Vystoupení po půlnoci jsou přiřazena ke skutečnému kalendářnímu datu (Dukla Vozovna 29. 7.; Breakout a Čertůf Punk 30. 7.). Oficiální oznámení z 25. 6. 2022 uvádí, že BillyBio a Thalidomide z programu vypadli; tito interpreti proto nejsou v konečném harmonogramu. Finální program dokládá plánovanou účast všech 52 interpretů. Post-event evidence nyní individuálně potvrzuje pět setů: Inseminační stanice, Do řady!, Driák, Streetmachine a Zeměžluč; zbývajících 47 účastí zůstává announced."
   },
   "urls": [
     {
@@ -739,6 +739,26 @@
     {
       "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2021-vol-19-/",
       "note": "Sekundární archiv uvádí termín, místo a širší seznam účinkujících; liší se od finálního harmonogramu, proto je rozhodující oficiální časový rozpis."
+    },
+    {
+      "url": "https://festivaly.eu/sk/interpreti/inseminacni-stanice/2161/uskutocnene-akcie",
+      "note": "Archiv uskutečněných koncertů Inseminační stanice výslovně uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Bojiště Trutnov; finální harmonogram pořadatele uvádí set 29. 7. na Stage A ve 13:50."
+    },
+    {
+      "url": "https://bandzone.cz/dorady/video/79628-do-rady-fest-pod-parou-2022.html",
+      "note": "Kapelní Bandzone video je přímo označeno „Do řady! - Fest Pod Parou 2022“ a uvádí živé vystoupení 29. 7. 2022; jde o přímý post-event důkaz."
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/driak/",
+      "note": "Archiv proběhlých akcí profilu Driák uvádí FEST POD PAROU 2021 + 2022 (vol. 19), 28.–30. 7. 2022, na Bojišti v Trutnově; finální harmonogram pořadatele uvádí set 29. 7. na Stage A ve 12:55."
+    },
+    {
+      "url": "https://festivaly.eu/interpreti/streetmachine/226533/uskutecnene-akce",
+      "note": "Archiv uskutečněných koncertů Streetmachine výslovně uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Bojiště Trutnov; finální harmonogram pořadatele uvádí set 29. 7. na Stage A ve 16:45."
+    },
+    {
+      "url": "https://festivaly.eu/en/artists/zemezluc/2171/gigography",
+      "note": "Gigografie Zeměžluč uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Bojiště Trutnov jako uskutečněný koncert; finální harmonogram pořadatele uvádí set 29. 7. na Stage A v 17:45."
     }
   ],
   "event_status": "occurred",
@@ -748,8 +768,8 @@
   "checked_at": "2026-12-02",
   "notes": [
     "Konečný harmonogram pořadatele je rozhodující pro sestavu, den, pódium a začátky; starší širší seznamy mohou obsahovat odvolané interprety.",
-    "Všech 52 vazeb je zatím ve stavu announced; samostatné potvrzení odehrání každého setu z post-event zdroje zbývá dohledat.",
     "Původní ročník byl plánován na rok 2021 a odložen na 2022; event je evidován pod skutečným termínem konání 2022.",
-    "Jména Out of Control, Prawda, Breakout a Izerbejdžan vyžadují další kontrolu identity; profily jsou záměrně unclassified."
+    "Jména Out of Control, Prawda, Breakout a Izerbejdžan vyžadují další kontrolu identity; profily jsou záměrně unclassified.",
+    "Individuálně potvrzeno 5 z 52 vystoupení: Inseminační stanice, Do řady!, Driák, Streetmachine a Zeměžluč. Zbývajících 47 vazeb zůstává announced."
   ]
 }
