@@ -576,3 +576,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Plakát uvádí vstupné 500 SKK na oba dny, sobotní jednodenní vstup 300 SKK a pivo 20 SKK. Cena vstupného je zapsána v eventu.
 - Zůstávají denní rozpory mezi plakátem a dalšími prameny u Auróry, Speichelbroiss a Zóny A; plakátové rozdělení je zachováno jako samostatný důkaz, nikoli přepsáno přes starší zdroje. Punkgen fotografie nadále zachycují DPH, které na plakátu uvedeno není; účast/role DPH zůstává oddělenou otevřenou otázkou a DPH není započítáno do 38 plakátových položek.
 - Čítač kapel je nyní `268` (ID 00259 bylo vyřazeno jako duplicitní profil, čítač zůstává monotónní). Event obsahuje 38 plakátových kapel; počet míst 37, akcí 45 a turné 2. Produkční import neproveden.
+
+
+## Upřesnění pravidla plakátového programu a souběžných koncertů (2. 12. 2026)
+
+- Plakát je rozhodující pro evidenci ohlášené sestavy a denního rozdělení. Všechny jeho kapely zůstávají propojené; pole `bands[].day` odpovídá plakátu. Odlišné denní soupisy dalších pramenů patří pouze do popisu akce a plakátový den nepřepisují.
+- Později doložené zrušení, náhrada nebo neuskutečněné vystoupení se zaznamená v `description.text`; plakátová položka se nemaže.
+- Kapela může běžně odehrát dva až tři koncerty za den a mezi místy se přesouvat autem. Více koncertů stejné kapely v jednom dni proto samo o sobě není podezřelé ani důvodem k pochybnostem.
+- U Zóny A není souběh záznamu Punk Islandu a dalšího koncertu téhož dne důvodem k pochybnostem. Zóna A zůstává v páteční sestavě podle plakátu. Odlišný sobotní soupis v archivu Totálního nasazení je pouze odchylka mezi prameny, nikoli důvod měnit plakátový den.
+- Event `00044` byl opraven: denní pole všech 38 kapel obsahují čisté datum podle plakátu; komentáře o rozdílných soupisech jsou pouze v popisu. Produkční import neproveden.
