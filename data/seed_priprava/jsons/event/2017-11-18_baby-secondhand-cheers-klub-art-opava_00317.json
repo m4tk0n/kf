@@ -76,6 +76,16 @@
         "venue_key",
         "bands"
       ]
+    },
+    {
+      "url": "https://www.csmusic.cz/action-22408-baby-secondhand-opava",
+      "note": "Dobová akční stránka vložená 23. 10. 2017 uvádí Baby Secondhand + Cheers! dne 18. 11. 2017 v Klubu Art, vstup 100/130 Kč. Potvrzuje propagaci akce, nikoli sama o sobě její uskutečnění.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands"
+      ]
     }
   ],
   "event_status": "announced",
@@ -84,6 +94,7 @@
   "verification_level": "official_city_calendar_and_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
-    "Uskutečnění koncertu není zpětně potvrzeno; účast obou kapel zůstává listed."
+    "Uskutečnění koncertu není zpětně potvrzeno; účast obou kapel zůstává listed.",
+    "Při opakované kontrole oficiálního kulturního kalendáře Opavy a dobové akční stránky CS MUSIC je potvrzeno plánování a propagace koncertu. Nebyl nalezen report, fotografie ani následný příspěvek potvrzující odehrání; event_status proto zůstává announced a účast kapel listed."
   ]
 }
