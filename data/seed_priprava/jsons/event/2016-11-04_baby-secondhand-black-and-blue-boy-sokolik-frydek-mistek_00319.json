@@ -1,0 +1,67 @@
+{
+  "type": "event",
+  "id": "00319",
+  "key": "event-baby-secondhand-black-and-blue-boy-sokolik-frydek-mistek-2016-11-04",
+  "name": "Black and Blue + Boy + Baby Secondhand – Sokolík",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2016-11-04",
+  "date_from": "2016-11-04",
+  "date_to": "2016-11-04",
+  "city": "Frýdek-Místek",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00200",
+  "venue_key": "venue-sokolik-frydek-mistek-cz",
+  "price": null,
+  "time_start": "20:00",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2016-11-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "PunkGen uvádí koncert Black and Blue (CZ), Boy (CZ) a Baby Secondhand (CZ) dne 4. 11. 2016 ve 20:00 v Sokolíku ve Frýdku-Místku. Profily Black and Blue a Boy nejsou v této větvi propojeny kvůli nedostatečnému rozlišení identit."
+  },
+  "urls": [
+    {
+      "type": "concert_archive",
+      "url": "https://punkgen.sk/koncerty.php?year=2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://punkgen.sk/koncerty.php?year=2016",
+      "note": "PunkGen uvádí 4. 11. 2016 ve 20:00 ve Frýdku-Místku, Sokolík line-up Black and Blue, Boy a Baby Secondhand.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.91,
+  "verification_level": "official_calendar_or_concert_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Dobový program/archiv dokládá plánované vystoupení, nikoli nezávislé zpětné potvrzení odehrání."
+  ]
+}
