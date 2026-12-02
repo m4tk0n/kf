@@ -2,25 +2,26 @@
   "schema_version": 1,
   "updated_at": "2026-12-02",
   "active_branch": {
-    "root_entity_type": "band",
-    "root_entity_id": "00606",
-    "root_entity_key": "band-baby-secondhand-cz",
-    "root_entity_name": "Baby Secondhand – koncertní síť a úplný profil",
+    "root_entity_type": "event",
+    "root_entity_id": "00198",
+    "root_entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+    "root_entity_name": "Fest Pod Parou 2022 – dokončení ověření celého ročníku",
     "max_depth": 3,
-    "last_completed": "Dokončen první průchod koncertní historií Baby Secondhand za roky 2016–2017: event 00304 (16. 4. 2016), event 00305 (22. 4. 2017) a event 00306 (28. 10. 2017), všechny v Divadle pod lampou v Plzni. Všechny účasti confirmed_performed podle archivu odehraných koncertů Plzeňské hudby."
+    "last_completed": "Prověřeny další účasti Veselí Koníci, Roztrhlej Dedáč, Out Of Control, Svoloč a Hannibal Lecter; doplněny profily a zdroje, žádný status účasti nebyl změněn."
   },
   "counts": {
     "bands": 971,
     "last_band_id": "00971",
     "venues": 195,
     "last_venue_id": "00195",
-    "events": 307,
-    "last_event_id": "00307",
+    "events": 305,
+    "last_event_id": "00305",
     "tours": 5,
     "last_tour_id": "00005"
   },
   "production_import": false,
   "open_questions": [
+    "Fest Pod Parou 2022: zbývá prověřit další oznámené účasti a přímé post-event důkazy; do té doby zůstávají announced. Ročník 2021 nezačínat, dokud nebude uzavřen celý ročník 2022.",
     "Baby Secondhand: dohledat přesné datum a místo prvního koncertu; rok vzniku 2012 není automaticky datem prvního vystoupení.",
     "Baby Secondhand: SOS Fest vol. IX (21.–22. 6. 2024) – doplnit profily a vazby ostatních účinkujících ze tří scén; ověřit post-event potvrzení skutečného vystoupení Baby Secondhand.",
     "Baby Secondhand: koncertní archivy 2019–2022 vynechat podle pokynu kvůli covidovému období; neobnovovat automaticky oznámené koncerty 2020/2021.",
@@ -28,5 +29,5 @@
     "Baby Secondhand: ověřit oficiální web, sociální profily a veřejné kontakty; Bandzone je hlavní doložený profil.",
     "Holba Rock na grilu 2025 (event 00305): aftermovie potvrzuje 17 účinkujících a XIII. století, ale přesné časy setů nejsou dostupné. Kurtizány z 25. Avenue jsou pouze v zastaralém předběžném archivu, nikoli v Bandzone finálním seznamu ani aftermovie; zatím nezakládat vazbu."
   ],
-  "next_step": "Pokračovat koncerty Baby Secondhand v roce 2019 podle Plzeňské hudby: 30. 3. Falcon Club Klatovy; 27. 6. Za Koule Punk Fest, Modrá Vopice Praha; 13. 9. Music Club Drago, Kopřivnice; 6. 12. Divadlo pod lampou Plzeň; 7. 12. Storm Club Praha; 14. 12. Favál Brno. Deduplikovat a doplnit kompletní line-upy a místa. Roky 2020–2022 vynechat podle covidového pokynu. Hloubka maximálně 3, bez produkčního importu."
+  "next_step": "Pokračovat u dalších dosud oznámených účinkujících Festu Pod Parou 2022; hledat archivní záznamy kapel, fotografie, videa a reporty. Status měnit pouze při konkrétním post-event důkazu. Rok 2021 nezačínat před uzavřením celého ročníku 2022. Hloubka maximálně 3, bez produkčního importu."
 }
