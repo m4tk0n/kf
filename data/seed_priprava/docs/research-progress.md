@@ -242,3 +242,15 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Přidán zdroj `source-baby-secondhand-cheers-opava-2017.json`; aktualizovány event index 2017, čítač, profil Baby Secondhand a aktivní checkpoint.
 - Stav katalogu: 975 kapel, 199 míst, 317 akcí, 5 turné. Produkční import neproveden.
 - Další krok: prověřit další koncerty 2015–2017 a zpětně potvrdit oznámené termíny.
+
+
+## 2. 12. 2026 – Baby Secondhand – koncerty 2016–2017 (další nálezy)
+
+- Event `00318`: 19. 2. 2016, Klub Art Opava, Baby Secondhand + Upside Down!cz + speciální host Sidney (Staré Pušky) akusticky. Zdroj: oficiální kulturní kalendář města Opavy; stav `announced`.
+- Event `00319`: 4. 11. 2016, Sokolík, Frýdek-Místek, Black and Blue + Boy + Baby Secondhand. Zdroj: PunkGen 2016; stav `announced`, profily Black and Blue a Boy zatím nejsou spolehlivě rozlišeny.
+- Event `00320`: 3. 3. 2017, Buben, Praha, Black and Blue + Baby Secondhand + Dezert of the Day + Vole!. Zdroj: PunkGen 2017; stav `announced`, ostatní účinkující čekají na identifikaci.
+- Event `00321`: 2. 6. 2017, 20:00, Barrák Ostrava, Davová Psychóza + Baby Secondhand + Antisocial Skills. Oficiální archiv Barráku potvrzuje historický line-up; event má stav `occurred`.
+- Založen profil Antisocial Skills `00976`, propojen s existující Davovou Psychózou `00250`; duplicitní záznam Davové Psychózy `00063` nebyl použit. Založena místa Sokolík `00200` a Buben `00201`.
+- Přidán zdrojový soubor `source-baby-secondhand-concerts-2016-2017.json`; aktualizovány indexy kapel, míst a eventů 2016/2017, čítače, profil Baby Secondhand a checkpoint.
+- Stav katalogu: 976 kapel, 201 míst, 321 akcí, 5 turné. Produkční import neproveden.
+- Další krok: prověřit announced koncerty 2016–2017, identifikovat zbývající účinkující a dohledat koncerty 2012–2013.
