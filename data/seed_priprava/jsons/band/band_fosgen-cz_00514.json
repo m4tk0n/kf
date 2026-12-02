@@ -3,9 +3,10 @@
   "id": "00514",
   "key": "band-fosgen-cz",
   "identity_id": "00514",
-  "name": "F.O.S.GEN.",
+  "name": "Fosgen",
   "aliases": [
-    "Fosgen",
+    "F.O.S.GEN",
+    "F O S GEN",
     "F.o.s.gen",
     "Fuck Off System Generator"
   ],
@@ -13,7 +14,10 @@
   "country": "CZ",
   "formed": null,
   "genres": [
-    "punk"
+    "extreme environmental anarcho punk",
+    "street punk",
+    "hardcore punk",
+    "thrash metal"
   ],
   "classification": "priority_cz_sk_punk",
   "urls": [
@@ -24,8 +28,8 @@
   ],
   "logo_url": null,
   "description": {
-    "period": "nejpozději 2025–2026; další období činnosti neověřeno",
-    "text": "Pražská punková kapela vystupující pod zápisem F.O.S.GEN. a také Fosgen. Název Fuck Off System Generator je doložen názvem koncertní tour z listopadu 2025 a názvem rozlučkové party v listopadu 2026. V únoru 2026 byla v programu označena jako mladá punková kapela z Prahy; v srpnu 2026 byla uvedena jako punk z Prahy. Kapela oznámila přestávku na dobu neurčitou, minimálně na rok, nikoli ukončení činnosti. Zpráva o novější sestavě z listopadu 2025 potvrzuje změnu sestavy, konkrétní členové však nejsou doloženi. Neztotožňovat bez dalšího důkazu s historickým názvem Fosgen/Der Sos Fosgen z punkového tisku 80. let."
+    "period": "nejpozději 2025–2026; rok vzniku a úplné období činnosti neověřeno",
+    "text": "Česká punková kapela působící především v Praze. Název Fosgen se zapisuje také F.O.S.GEN. a F O S GEN; jde o zkratku Fuck Off System Generator. Kapela se charakterizuje jako extreme environmental street punk a hlásí se k anarcho punku a street punku; hudebně kombinuje agresivní punk s prvky hardcore a thrash metalu. Texty a veřejné postoje jsou antifašistické, ekologické, anarchistické a protisystémové. Vedle klubových koncertů se zapojuje do protestních happeningů, blokád a benefičních akcí. V září 2025 uskutečnila protestní hudební happening během akce SPD; událost zachytila anarchistická revue Existence. V listopadu 2025 oznámila novou sestavu. V listopadu 2026 uspořádala rozlučkovou party před přestávkou na dobu neurčitou, minimálně na rok; kapela výslovně uvedla, že nekončí."
   },
   "first_concert": null,
   "discography": [],
@@ -78,11 +82,42 @@
       "supports": [
         "urls"
       ]
+    },
+    {
+      "url": "https://cdnc.heyzine.com/files/uploaded/v3/6fa1c1dc27004943feece0f7bd059d29ddb241f4.pdf#page=22",
+      "role": "secondary",
+      "note": "Profilový medailonek identifikuje Pudinka jako zpěváka F.O.S.GEN. a popisuje jej jako 'extreme environmental street punk'; další osobu Blinda uvádí jako grafičku a tatérku. Zdroj podporuje charakteristiku kapely, nikoli kompletní sestavu.",
+      "supports": [
+        "genres",
+        "lineup_context",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.afed.cz/download/Existence_1_2026.pdf#page=4",
+      "role": "secondary",
+      "note": "Tištěná verze revue Existence popisuje protestní happening kapely Fosgen během projevu Tomia Okamury na akci SPD a cituje prohlášení podepsané F.O.S.GEN.",
+      "supports": [
+        "activity",
+        "political_positions",
+        "description"
+      ]
+    },
+    {
+      "url": "https://vikendo.cz/events/last-fuck-off-system-generator-party",
+      "role": "secondary",
+      "note": "Rozlučková party 6. 11. 2026 v Ostravě; popis výslovně uvádí, že F.O.S.GEN. nekončí, ale dává si pauzu na dobu neurčitou, minimálně rok.",
+      "supports": [
+        "activity",
+        "description",
+        "concert_history"
+      ]
     }
   ],
   "notes": [
-    "V indexu dosud nebyl nalezen profil Fosgen/F.O.S.GEN.; založen nový profil 00514.",
-    "Starší výskyt názvu Fosgen v punkovém tisku 80. let nebyl sloučen: kontinuita s dnešní F.O.S.GEN. není doložena.",
-    "Diskografie, sestava, rok založení a přesný první koncert zůstávají neověřené."
+    "Profil 00514 představuje současnou pražskou kapelu Fosgen; zápisy Fosgen, F.O.S.GEN. a F O S GEN jsou aliasy jedné identity.",
+    "Předchozí obecné označení pouze punk bylo zpřesněno podle medailonku kapely a její veřejné sebeprezentace.",
+    "Koncertní lokace Cross Club, Hospoda Brouk, Klub FAMU, Náměstí Míru, Brno, Ostrava/Rock Hill, Hradec Králové/Bajkazyl a Příbram jsou výzkumné směry; jednotlivé akce musí být doloženy samostatnými zdroji před založením eventů.",
+    "Rok vzniku, kompletní sestava, úplná diskografie a přesný první koncert zůstávají otevřené."
   ]
 }
