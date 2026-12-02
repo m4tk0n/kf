@@ -1379,3 +1379,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **Punk Island 2008**, 18.–19. 7. 2008, Dobrohošť (event 00039, venue 00037). Punkgen uvádí 38 účinkujících a vstupné 500 / 590 SKK.
 - Nové profily 00132–00159; stávající profily účinkujících byly doplněny o vazbu. Zahraniční interpreti jsou vedeni v minimálním rozsahu; u BSC a Clockwork Rebels zůstává identita otevřená.
 - Aktuální čítače: 159 kapel, 37 míst, 39 akcí celkem. Další na řadě: 2007, 2006, 2005, 2004 a 2003.
+
+
+## Původní Punk Island – vol. 6 (2007)
+
+- Zapsán event **Punk Island vol. 6**, 20.–21. 7. 2007, Dobrohošť (event 00040, venue 00037). Ticketportal potvrzuje šestý ročník, ceny a 182 kapel z 15 zemí v dosavadní historii. Dobový program uvádí 38 kapel a časy.
+- Nové profily 00160–00184; existující profily účinkujících byly doplněny. Extip je veden jako jedna identita s historickým aliasem Ex-Tip.
+- Čítače: 184 kapel, 37 míst, 40 akcí celkem. Další na řadě: 2006, 2005, 2004 a 2003.
