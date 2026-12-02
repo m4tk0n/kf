@@ -1,0 +1,49 @@
+[
+  {
+    "type": "source",
+    "key": "source-ee-vysoke-napeti-vpv-beseda-2022",
+    "url": "https://bandzone.cz/koncert/529167-2022-11-04-ee-beseda",
+    "domain": "bandzone.cz",
+    "title": "E!E, Vysoké Napětí a VPV v Beseda",
+    "source_type": "official_event_detail",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-ee-vysoke-napeti-vpv-beseda-barice-velke-tesany-2022-11-04",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Detail Bandzone uvádí 4. 11. 2022, Besedu v Bařicích-Velkých Těšanech a tři účinkující."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail a archiv proběhlých koncertů E!E potvrzují vystoupení E!E."
+      },
+      {
+        "entity_key": "band-vysoke-napeti-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí Vysoké Napětí."
+      },
+      {
+        "entity_key": "band-vpv-unknown",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu uvádí VPV."
+      },
+      {
+        "entity_key": "venue-beseda-barice-velke-tesany-cz",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail koncertu uvádí Besedu v Bařicích-Velkých Těšanech."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  }
+]
