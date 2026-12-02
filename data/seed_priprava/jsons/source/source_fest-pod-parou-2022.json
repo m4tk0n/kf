@@ -591,5 +591,143 @@
     "http_status": 200,
     "content_hash": null,
     "notes": "Sekundární programový zdroj. Nepoužívat jako důkaz skutečného odehrání; pro to je nutný post-event zdroj."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-veseli-konici",
+    "url": "https://podparou.cz/novinky/detail/id/2369",
+    "domain": "podparou.cz",
+    "title": "Oficiální oznámení – Inkoust Pana Boučka, Veselí Koníci, Dukla Vozovna, Driák, VHS a Bermudskej kvádr",
+    "source_type": "official_band_announcement",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;event_program",
+        "evidence": "Oficiální pořadatel popisuje historii Veselých Koníků a oznamuje jejich účast v programu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Oficiální pořadatel popisuje historii Veselých Koníků a oznamuje jejich účast v programu."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-roztrhlej-dedac",
+    "url": "https://podparou.cz/novinky/detail/id/2375",
+    "domain": "podparou.cz",
+    "title": "Oficiální oznámení – Call the Cops, Stará Puška, Našrot, Roztrhlej Dedáč",
+    "source_type": "official_band_announcement",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;event_program",
+        "evidence": "Pořadatel uvádí založení Roztrhlého Dedáče na konci roku 2014 ve Slaném a jeho zařazení do programu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Pořadatel uvádí založení Roztrhlého Dedáče na konci roku 2014 ve Slaném a jeho zařazení do programu."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-svoloc",
+    "url": "https://podparou.cz/novinky/detail/id/2376",
+    "domain": "podparou.cz",
+    "title": "Oficiální oznámení – Čertůf Punk, Vision Days, Nežfaleš, Do řady, Svoloč",
+    "source_type": "official_band_announcement",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;event_program",
+        "evidence": "Pořadatel zveřejňuje historii Svoloče a potvrzuje její plánované zařazení do programu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Pořadatel zveřejňuje historii Svoloče a potvrzuje její plánované zařazení do programu."
+  },
+  {
+    "type": "source",
+    "key": "source-fpp-2022-hannibal-lecter",
+    "url": "https://podparou.cz/novinky/detail/id/2368",
+    "domain": "podparou.cz",
+    "title": "Oficiální oznámení – Malignant Tumour, Hannibal Lecter, Censorshit, RV4 a Streetmachine",
+    "source_type": "official_band_announcement",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;event_program",
+        "evidence": "Pořadatel popisuje historii Hannibal Lecter od roku 1997 a oznamuje jeho účast."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Pořadatel popisuje historii Hannibal Lecter od roku 1997 a oznamuje jeho účast."
+  },
+  {
+    "type": "source",
+    "key": "source-hannibal-lecter-bandzone-profile",
+    "url": "https://bandzone.cz/hanniballecter?at=info",
+    "domain": "bandzone.cz",
+    "title": "Hannibal Lecter – profil kapely na Bandzone",
+    "source_type": "band_profile",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;event_program",
+        "evidence": "Uvádí vznik 1997, historii, vydání, web, Facebook a kontakt; v lokaci profilu je nekonzistentní údaj Hell."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Uvádí vznik 1997, historii, vydání, web, Facebook a kontakt; v lokaci profilu je nekonzistentní údaj Hell."
+  },
+  {
+    "type": "source",
+    "key": "source-hannibal-lecter-metalbreath-1998",
+    "url": "https://metalbreath.cz/PDF/MB42.pdf#page=7",
+    "domain": "metalbreath.cz",
+    "title": "Metal Breath č. 42 – recenze dema Departure From Normal",
+    "source_type": "music_press_review",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "lineup;event_program",
+        "evidence": "Dobová recenze z roku 1998 označuje kapelu jako kojetínské trio a uvádí kontakt v Kojetíně; podporuje lokalizaci profilu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Dobová recenze z roku 1998 označuje kapelu jako kojetínské trio a uvádí kontakt v Kojetíně; podporuje lokalizaci profilu."
   }
 ]
