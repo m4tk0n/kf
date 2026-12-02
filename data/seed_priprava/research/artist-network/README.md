@@ -1898,3 +1898,14 @@ Nové kapely: Strakator `00525`, Píchlá duše `00526`, Nirvana tribute - In Th
 Volant je propojen na stávající profil `00252`; v databázi zůstává starší duplicitní profil `00058`, ale nový záznam ani sloučení nebylo provedeno. Všechny nové koncerty a místa jsou propojeny přes zdrojový profil `source_pva_branch_nizka-uroven_2021.json`. Aktualizovány indexy, čítače a profily. Indexované počty: 527 kapel, 110 míst, 150 akcí a 2 turné; čítače posledních ID: band `00533`, venue `00110`, event `00162`, tour `00002`. Produkční import neproveden.
 
 Další krok: pokračovat koncerty Nízké úrovně v letech 2022–2024 a festivalovými sestavami 2021–2024. Při dalším průchodu ověřit, zda existující duplicita profilu Volant `00058` / `00252` vyžaduje sloučení, a samostatné prioritní kapely z třetí hrany zařadit do fronty po dokončení větve P.V.A.
+
+
+## F.O.S.GEN. – koncertní průchod 2025–2026 (2. 12. 2026)
+
+- Tvrdá časová hranice pro profil současné pražské kapely `00514`: vznik na přelomu 2022/2023; žádný koncert před tímto obdobím se k ní nesmí přiřadit.
+- Historické identity jsou oddělené: SOS Fosgen / Der Sos Fosgen z Otwocku (Polsko, 1984), neidentifikovaný pražský jmenovec zmíněný v dobovém tisku roku 1987 a současná kapela 00514. Bez důkazu kontinuity žádné slučování.
+- Nově dohledané koncertní kandidáty: 7. 11. 2025 Žlutý pes Pardubice; 15. 11. 2025 Hospoda Brouk Praha; 21. 2. 2026 Bajkazyl Hradec Králové; 23. 5. 2026 JelenFest Mimoň; 5. 6. 2026 Narozeninoví Marvini Motol; 14.–15. 8. 2026 Vzdor Fest XII Hostašovice; 6. 11. 2026 Last Fuck Off System Generator Party Ostrava.
+- U kandidátů zatím převládají programové listingy a oznámení; skutečné odehrání setu F.O.S.GEN. není samostatně potvrzeno post-event reportem. Zatím proto nebyly vytvořeny eventy ani venue; kandidáti jsou podrobně uloženi v `jsons/source/_research-progress.md`.
+- Punkgen archiv 2024 byl prohledán, F.O.S.GEN. se v dostupném obsahu nevyskytuje. To nevylučuje koncerty mimo tento archiv.
+- Další krok: najít post-event potvrzení u kandidátů, první koncert 2023, další koncerty 2024 a úplné podklady k The Punkavec č. 2 a č. 10.
+- Hloubka větve: 2 hrany. Produkční import neproveden.
