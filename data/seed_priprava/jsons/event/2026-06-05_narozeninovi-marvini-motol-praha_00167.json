@@ -28,6 +28,18 @@
       "time_end": null,
       "time_play": null,
       "status": "announced"
+    },
+    {
+      "id": "00561",
+      "band_key": "band-vt-marvin-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
     }
   ],
   "description": {
@@ -50,6 +62,15 @@
         "name",
         "venue",
         "announced_lineup"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/vtmarvin",
+      "role": "official",
+      "note": "Profil Bandzone uvádí vznik v roce 1990, punk-rockovou kapelu a současnou sestavu.",
+      "supports": [
+        "band_identity",
+        "lineup"
       ]
     }
   ],
