@@ -2961,3 +2961,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - U Stará Puška prohlédnut oficiální web; uvádí sólového interpreta a současný seznam koncertů, nikoli archiv roku 2022. Bez důkazu.
 - U The Locos byl naopak nalezen individuální gigový archiv Songkick, který potvrzuje Fest Pod Parou 2022; tento záznam je již zohledněn jako `confirmed_performed`.
 - Žádný další stav se nemění. Event `00198` zůstává na **44 confirmed_performed, 1 not_performed, 20 announced**. Nepřítomnost v neúplném koncertním archivu není automaticky považována za zrušení vystoupení.
+
+
+## Plexis – koncertní větev 2022 (2. 12. 2026)
+
+- Potvrzeno, že původní Plexis `00408` a Plexisovjanka `00588` jsou samostatné identity.
+- Event `00340`: Plexis na Melodce!, Brno, 12. 5. 2022; Plexis, Pořád stejně `00982`, T-Bone `00983`; venue Melodka `00127`, historická adresa Kounicova 20/22. Účasti zůstávají announced/unknown.
+- Event `00341`: Plexis, ADHD Helmut `00984`, Zkrat `00985`; Slash bar, Karlovy Vary, 21. 5. 2022. Zkrat `00985` se neslučuje s plzeňským profilem `00682`; T-Bone `00983` se neslučuje s profilem `00046`.
+- Přidáno nové místo `00211`, čtyři profily kapel `00982–00985` a source profil `source_plexis_concert_branch_2022.json`.
+- Další krok: pokračovat chronologicky dalšími archivními koncerty Plexis 2022; hloubka nejvýše 3 hrany. Produkční import neproveden.
