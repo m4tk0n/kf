@@ -2,7 +2,7 @@
   "type": "event",
   "id": "00184",
   "tour_id": "00003",
-  "key": "event-stary-nez-tour-2025-2025-12-12-jablonec-nad-nisou",
+  "key": "event-stary-nez-tour-jablonec-nad-nisou-2025-12-12",
   "name": "STARÝ NEŽ tour 2025 – Jablonec nad Nisou",
   "event_type": "concert",
   "date": "2025-12-12",
@@ -63,6 +63,14 @@
         "venue_key",
         "bands",
         "event_status"
+      ]
+    },
+    {
+      "url": "https://www.klubstage.cz/",
+      "note": "Zdroj potvrzuje identitu prostoru a jeho adresu; místo odpovídá názvu klubu uvedenému u zastávky v oficiálním archivu Nežfaleš.",
+      "role": "primary",
+      "supports": [
+        "venue_key"
       ]
     }
   ],
