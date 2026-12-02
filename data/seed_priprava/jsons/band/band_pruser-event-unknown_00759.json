@@ -14,7 +14,7 @@
   "logo_url": null,
   "description": {
     "period": null,
-    "text": "Archivní program Brněnecfestu 2022 a odloženého ročníku 2020/2021 uvádí kapelu Průser; identita není ověřena. Profil je omezen na konkrétní festivalové uvedení."
+    "text": "Archivní program Brněnecfestu 2022 a odloženého ročníku 2020/2021 uvádí kapelu Průser; identita není ověřena. Profil je omezen na konkrétní festivalové uvedení. Další samostatná koncertní stopa: archivy Driáku a Vision Days uvádějí 12. 11. 2022 v Kutné Hoře koncertní sestavu Driák, Vision Days, Průser, Svoloč a Malomocnost Prázdnoty. Protože identita Průseru není potvrzena, je tato druhá výskytová stopa vedena v samostatném event-only profilu 00798; profily 00759 a 00798 se neslučují."
   },
   "first_concert": null,
   "discography": [],
@@ -26,6 +26,10 @@
     {
       "url": "https://mautic.darkzin.cz/archiv-probehlych-akci/brnenecfest-xxi-aneb-punkovej-klystyr-2020/",
       "note": "Brněnecfest 2021: účinkující uveden v historickém programu."
+    },
+    {
+      "url": "https://bandzone.cz/driak?at=gig&gy=2022&np=12",
+      "note": "Jmenovec Průser je uveden v koncertním archivu Driáku pro Kutnou Horu 12. 11. 2022. Bez důkazu totožnosti se nezapojuje do profilu 00759."
     }
   ],
   "status": "pending",
@@ -33,6 +37,7 @@
   "verification_level": "event_listing_only",
   "checked_at": "2026-12-02",
   "notes": [
-    "Event-only profil; nepřisuzovat biografii ani slučovat jmenovce bez ověření identity."
+    "Event-only profil; nepřisuzovat biografii ani slučovat jmenovce bez ověření identity.",
+    "Existuje další výskyt názvu Průser v koncertním archivu Driáku a Vision Days (Kutná Hora, 12. 11. 2022); samostatný profil 00798, bez slučování."
   ]
 }
