@@ -1504,3 +1504,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Všech osm účinkujících má existující profily; použito existující venue `00022`.
 - Účasti zůstávají announced; chybí individuální post-event potvrzení.
 - Source profil: `source_za_koule_punk_fest_2022.json`. Produkční import neproveden.
+
+
+## Happy Punk 8! 2022 – Nové Mesto nad Váhom (2. 12. 2026)
+
+- Event `00222`: Happy Punk 8! (2020+2021+2022), 14.–15. 5. 2022, Klub Za Rampami, Nové Mesto nad Váhom (`00143`).
+- Oficiální program Punk Floid uvádí 10 kapel a kompletní harmonogram 14:00–01:00; poslední set BOX začíná po půlnoci 15. 5. Vstupné 13 €.
+- Retrospektiva kapely Skôr či Neskôr potvrzuje, že se akce uskutečnila; Skôr či Neskôr a Punk Floid jsou označeni confirmed_performed, ostatní kapely zatím announced.
+- Nové venue `00143`: Klub Za Rampami, Trenčianska 1189, 915 01 Nové Mesto nad Váhom, SK; provoz 2012–leden 2024. Historický záznam zůstává samostatný.
+- Nová kapela `00767`: BOX, Trenčín, SK; Bandzone profil dokládá žánr rock'n'roll a diskografii 2015–2019. Zařazena mezi prioritní CZ/SK punkové kapely.
+- U event ID byla zjištěna nekonzistence: předchozí `_counters.json` uváděl `event:220`, ale v indexu 2026 již existoval event `00221`. Po vytvoření eventu `00222` je čítač opraven na 222. Čítače venue a band jsou nyní 143 a 767.
+- Source profil: `source_happy_punk_8_2022.json`. Produkční import neproveden.
