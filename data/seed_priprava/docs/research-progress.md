@@ -101,3 +101,8 @@ Z archivu Plzeňské hudby doplněno sedm koncertů P.V.A. z roku 2025 (eventy `
 ## 2. 12. 2026 – P.V.A. – koncerty 2010–2011
 
 Z archivu Plzeňské hudby doplněno osm odehraných koncertů P.V.A. z let 2010–2011 (eventy `00100`–`00107`) s line-upy, místy a začátky. Přidáno osm kapelních profilů `00472`–`00479` a pět míst `00074`–`00078`; rozšířen profil Adolpho `00462`. Žádnej strach `00479` je oddělen od Žádnej stres `00028`. Vytvořeny roční event indexy 2010 a 2011. Produkční import neproveden.
+
+
+## 2. 12. 2026 – P.V.A. – koncerty 2012–2013
+
+Doplněno pět koncertů P.V.A. z let 2012–2013 (eventy `00108`–`00112`) s line-upy, místy, začátky a vstupným, pokud bylo uvedeno. Založeno pět profilů kapel `00480`–`00484` a historické místo Vinárna pod věží `00079`. Vytvořeny roční event indexy 2012 a 2013. Kontrola potvrdila všechny vazby na existující kapely a místa. Produkční import neproveden.
