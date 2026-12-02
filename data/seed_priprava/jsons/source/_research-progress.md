@@ -1259,3 +1259,11 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Nové vyhledávání přes přesné varianty „Fosgen“ + Praha + roky 1987/1988 a přes archivní doménu nepřineslo další identifikovatelnou kapelu z Prahy.
 - Stav: pražský jmenovec zůstává neidentifikovaný; nevytvořen band profil, event ani venue. SOS Fosgen 00581, současný F.O.S.GEN. 00514 a Jindřich Svoboda zůstávají oddělené identity/výskyty.
 - Další krok: získat úplné skeny MP 1–6 a 13–25 (zejména MP 6 a 13–15, jejichž obsahové stránky jsou nyní nedostupné), případně kontaktovat redakci přes masurky@seznam.cz; poté projít dobové pražské koncertní letáky a další samizdatové tituly. Produkční import neproveden.
+
+
+### Mašurkovské podzemné – pokračování kontroly archivních obsahů MP 16–25 (2. 12. 2026)
+
+- Dodatečně zkontrolovány dostupné obsahové stránky MP 16, 19, 21, 22, 23, 24 a 25. MP 16/93 obsahuje mimo jiné text o pražské kapele Terra Ignota, festivalové vzpomínky a koncert MP v Ostravě; MP 19 obsahuje rozsáhlou punkovou rubriku a texty o undergroundu; MP 21 zmiňuje mimo jiné pražskou kapelu Pod Černý vrch; MP 22 profil Bratří Karamazových; MP 23–25 převážně undergroundová interview, punkové a kulturní materiály. Ve zveřejněných obsazích těchto čísel není Fosgen uveden. Jde pouze o obsahové soupisy, nikoli kompletní prohledání stran.
+- Stránky MP 17, 18 a 20 nejsou dostupné přes webový nástroj; MP 13–15 také zůstávají nedostupné. Čísla MP 6 a úplné skeny všech čísel vyžadují přímý přístup k archivním kopiím.
+- Zdroje: https://www.guerilla.cz/masurky/masur16.htm ; https://www.guerilla.cz/masurky/masur19.htm ; https://www.guerilla.cz/masurky/masur21.htm ; https://www.guerilla.cz/masurky/masur22.htm ; https://www.guerilla.cz/masurky/masur23.htm ; https://www.guerilla.cz/masurky/masur24.htm ; https://www.guerilla.cz/masurky/masur25.htm.
+- Závěr: v dostupných obsahových seznamech MP 2–5, 7–12 a 16, 19, 21–25 se pražský Fosgen neobjevuje. To nevylučuje zmínku uvnitř plných textů nebo v nedostupných číslech. Identita pražského jmenovce z MP 1/87 zůstává nevyřešena; žádný nový profil, event ani venue nevzniká. Produkční import neproveden.
