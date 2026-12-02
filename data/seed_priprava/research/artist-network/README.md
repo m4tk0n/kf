@@ -2970,3 +2970,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00341`: Plexis, ADHD Helmut `00984`, Zkrat `00985`; Slash bar, Karlovy Vary, 21. 5. 2022. Zkrat `00985` se neslučuje s plzeňským profilem `00682`; T-Bone `00983` se neslučuje s profilem `00046`.
 - Přidáno nové místo `00211`, čtyři profily kapel `00982–00985` a source profil `source_plexis_concert_branch_2022.json`.
 - Další krok: pokračovat chronologicky dalšími archivními koncerty Plexis 2022; hloubka nejvýše 3 hrany. Produkční import neproveden.
+
+
+## Plexis – koncertní větev 2022, první polovina jara (2. 12. 2026)
+
+- Event `00342`: Plexis v Baladě, Praha, 19. 3. 2022; Balada Bar `00212`. Archivní detail uvádí Plexis a neurčité „a další“, další kapely nebyly domýšleny.
+- Event `00343`: P×L×H, Plexis a Barkas, 14. 4. 2022; NOISE Bar `00213`, Bohuslavice nad Metují; P×L×H má event-only profil `00986`.
+- Event `00344`: Plexis P.M. Na Marjánce, 23. 4. 2022; Restaurace Na Marjánce `00214`, Stříbrná Skalice. Plexis P.M. je propojeno s původním profilem Plexis `00408`.
+- Přidány tři eventy, tři místa, jeden event-only profil a source profil `source_plexis_concert_branch_2022_part2.json`.
+- Všechny účasti zůstávají announced/unknown do nalezení post-event důkazu. Další krok: Humpolec 14. 5. 2022. Hloubka nejvýše 3 hrany; produkční import neproveden.
