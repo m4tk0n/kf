@@ -7,7 +7,10 @@
   "country": "CZ",
   "country_code": "CZ",
   "address": "Královédvorská 90, 541 01 Trutnov, Česko",
-  "gps": null,
+  "gps": {
+    "lat": 50.5478325,
+    "long": 15.9103164
+  },
   "urls": [
     {
       "type": "official",
@@ -38,7 +41,7 @@
     },
     {
       "url": "https://www.ictrutnov.cz/areal-bojiste",
-      "note": "Oficiální turistický portál města popisuje Areál Bojiště jako kulturní areál pro koncerty a festivaly; uvádí GPS odlišné od Darkzin, proto GPS zůstává null.",
+      "note": "Oficiální turistický portál města popisuje Areál Bojiště jako kulturní areál pro koncerty a festivaly a uvádí GPS 50.5478325, 15.9103164; tyto oficiální souřadnice jsou převzaty do profilu.",
       "role": "primary",
       "supports": [
         "name",
@@ -48,7 +51,7 @@
     },
     {
       "url": "https://www.bojistetrutnov.cz/pronajem",
-      "note": "Oficiální provozovatel popisuje celý areál a samostatnou část Backstage; kontaktní adresa provozovatele je Královédvorská 536, nikoli adresa festivalového místa.",
+      "note": "Oficiální provozovatel popisuje areál a jeho samostatnou část Backstage, uvádí výstavbu areálu v letech 1957–1960 a provozovatele Bojiště s.r.o. od roku 2018. Sídlo provozovatele Na Záduší 165 není zaměněno s adresou festivalového areálu.",
       "role": "primary",
       "supports": [
         "venue_type",
@@ -58,21 +61,21 @@
     }
   ],
   "website_url": "https://www.bojistetrutnov.cz/",
-  "facebook_url": "https://www.facebook.com/BojisteTrutnov",
   "phone": "+420 776 251 814",
-  "email": "info@bojistetrutnov.cz",
+  "email": "romaano@bojistetrutnov.cz",
   "operator": "Bojiště s.r.o.",
   "venue_type": "open_air_venue",
   "capacity": null,
-  "opened_year": 1957,
+  "opened_year": null,
   "closed_year": null,
   "status": "pending",
   "confidence": 0.94,
   "verification_level": "official_venue_and_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
-    "Adresa Královédvorská 90 je uvedena u festivalového místa v Darkzin a AtlasČeska; oficiální provozovatel uvádí Královédvorská 536 jako kontaktní adresu provozovatele.",
-    "GPS se mezi městským turistickým portálem a katalogem Darkzin liší; GPS proto zůstává null.",
+    "Adresa Královédvorská 90 je uvedena u festivalového místa v Darkzin; oficiální web provozovatele uvádí sídlo firmy Na Záduší 165, což není adresa areálu.",
+    "Oficiální GPS městského turistického portálu je 50.5478325, 15.9103164; katalog Darkzin uvádí odlišné souřadnice, proto je použita oficiální městská poloha.",
+    "Areál byl budován v letech 1957–1960; rok 1957 není považován za přesný rok otevření.",
     "Neslučovat s dalšími samostatnými prostory uvnitř areálu, například Backstage."
   ]
 }
