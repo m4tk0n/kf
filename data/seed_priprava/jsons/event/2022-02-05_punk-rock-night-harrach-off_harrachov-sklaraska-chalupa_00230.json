@@ -1,0 +1,131 @@
+{
+  "type": "event",
+  "id": "00230",
+  "tour_id": null,
+  "key": "event-punk-rock-night-harrachov-2022-sklaraska-chalupa",
+  "name": "Punk Rock Night Harrach off",
+  "event_type": "concert",
+  "date": "2022-02-05",
+  "date_from": "2022-02-05",
+  "date_to": "2022-02-05",
+  "city": "Harrachov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00147",
+  "venue_key": "venue-sklarska-chalupa-harrachov-cz",
+  "price": null,
+  "time_start": "18:00",
+  "time_end": "23:55",
+  "bands": [
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "name": "Volant",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-02-05",
+      "time_start": "18:00",
+      "time_end": null,
+      "time_play": "18:00",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00668",
+      "band_key": "band-veseli-konici-cz",
+      "name": "Veselí Koníci",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-02-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-02-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00002",
+      "band_key": "band-the-fialky-cz",
+      "name": "The Fialky",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-02-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-02-05",
+    "text": "Koncertní večer Punk Rock Night Harrach off ve Sklářské chalupě v Harrachově. Archiv E!E uvádí E!E, Volant a Veselé Koníky; archiv The Fialky dokládá také jejich vystoupení ve stejný den a na stejném místě. Volant uvádí vlastní set od 18:00."
+  },
+  "urls": [
+    {
+      "type": "official_band_archive",
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022"
+    },
+    {
+      "type": "official_band_archive",
+      "url": "https://www.volant.cz/konc_main.php?year=2022"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022",
+      "note": "Archiv proběhlých koncertů E!E uvádí Punk Rock Night Harrach off dne 5. 2. 2022 ve Sklářské chalupě, účinkující Volant a Veselí Koníci a čas akce 20:00–23:55.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_end"
+      ]
+    },
+    {
+      "url": "https://www.volant.cz/konc_main.php?year=2022",
+      "note": "Oficiální archiv Volantu uvádí 5. 2. 2022 v Harrachově, Sklářské chalupě, hosty E!E a vlastní hraní od 18:00.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://thefialky.cz/odehrane-koncerty/",
+      "note": "Oficiální archiv odehraných koncertů The Fialky uvádí 5. 2. 2022, Harrachov / Sklářská chalupa.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "multiple_official_band_archives",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E a Volant uvádějí různé časy: archiv E!E čas akce 20:00–23:55, Volant svůj set od 18:00. Zachovány oba údaje bez domýšlení setů ostatních kapel.",
+    "The Fialky jsou doplněny z jejich vlastního archivu odehraných koncertů, i když archiv E!E jejich jméno v line-upu neuvádí."
+  ]
+}
