@@ -1,0 +1,62 @@
+{
+  "type": "band",
+  "id": "01049",
+  "key": "band-silent-stream-of-godless-elegy-cz",
+  "identity_id": "01049",
+  "name": "Silent Stream of Godless Elegy",
+  "aliases": [],
+  "city": "Hranice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1995,
+  "genres": [
+    "doom/death metal",
+    "doom/folk metal"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.darkzin.cz/shlednute-kapely/silent-stream-of-godless-elegy/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": "1995–2026",
+    "text": "Silent Stream of Godless Elegy je účinkující Basinfirefestu 2022. Profilové údaje jsou doloženy samostatným profilem kapely; účast v programu festivalu dokládá archivní listing."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+      "note": "Archivní line-up Basinfirefestu 2022 uvádí Silent Stream of Godless Elegy mezi účinkujícími.",
+      "role": "secondary",
+      "supports": [
+        "event_participation"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/silent-stream-of-godless-elegy/",
+      "note": "Profil kapely dokládá identitu, původ, rok vzniku a žánr Silent Stream of Godless Elegy.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "city",
+        "country",
+        "formed",
+        "genres"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "secondary_profile_plus_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
