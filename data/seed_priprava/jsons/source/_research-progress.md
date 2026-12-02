@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 184 | `00184` |
+| Kapely | 206 | `00206` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=184`, `venue=37`, `event=40`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=206`, `venue=37`, `event=41`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -384,7 +384,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Zapsán event **00038 Cestujúci Punk Island F(w)est – Bratislava**, 19. 12. 2025, MMC (existující venue 00005). TicketLIVE potvrzuje program: Zputnik 18:00, Hrubý Domáci Produkt 18:50, zakázanÝovoce 19:45, Auróra 20:45, Konflikt 22:00, Načo Názov 23:25, Fishing Strip 00:25.
 - Nové profily: Zputnik **00128**, zakázanÝovoce **00129**, Načo Názov **00130**, Fishing Strip **00131**. Profily jsou doplněny o biografie, dostupnou diskografii a koncertní vazbu na event 00038. Stávající profily HDP 00120, Auróra 00122 a Konflikt 00059 mají také doplněnou vazbu.
 - Vytvořen ročníkový index `jsons/_index_event_2025.json` a zdrojový profil `source_punk_island_2025.json`.
-- Aktuální čítače: **184 kapel, 37 míst, 40 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
+- Aktuální čítače: **206 kapel, 37 míst, 41 akcí celkem (37 akcí 2026 + 1 akce 2025), 2 turné**.
 
 
 ## Původní Punk Island – ročník 2008 (2. 12. 2026)
@@ -402,3 +402,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nové profily **00160–00184**: Trvalí Následky, Na pointu zabudnuté, Szakadék, No a Čo, Brambilla, Falošní Obvinení, The Kľemones, Noman's Band, Extip (v programu Ex-Tip), Titosbojs, Začiatok Konca, Speichelbroiss, Sham 69, Náhodný Wiskit, Fatal Error, Parasite, PDP, Hospital Bukra, Schlepphoden, Drek u Pest, Lay Out The Traps, Przeciw, Benjaming Band, Menace a Prosectura. Profily existujících účinkujících byly doplněny o historickou vazbu.
 - Zdroje: `source_punk_island_2007.json`; ročníkový index `jsons/_index_event_2007.json`. Čítače: **184 kapel, 37 míst, 40 akcí celkem**.
 - Další ročník k rekonstrukci: Punk Island vol. 5 (21.–22. 7. 2006), následně vol. 4 (2005), vol. 3 (2004) a ročník 2003.
+
+
+## Původní Punk Island – vol. 5 (2006)
+
+- Zapsán event **Punk Island vol. 5**, 21.–22. 7. 2006, Dobrohošť, event **00041**, venue **00037**. Dobový maďarský program potvrzuje pátý ročník, fotbalové hřiště Doborgaz, ceny 500 SKK předprodej / 590 SKK na místě / 350 SKK sobota a hlavní zahraniční účinkující. Punkgen uvádí kompletní line-up **36 kapel** ve dvou dnech.
+- Nové profily **00185–00206**: Zóna A, Awariat Nato, The Eccos, Red Insect, Yellow Spots, Digitus in Recto, Lord Alex, Bumper, ŠHT, Katéter, Pivnica, Brutal Polka, Imodium, Valium 77, Cadaveres, Ska2tonic, Tragic Vision, Dogma Inc., How?No!Cuc, Zhoda Náhod, Prikázaný Smer a Toy Dolls. Existující profily účinkujících byly doplněny o historickou vazbu.
+- Zahraniční interpreti jsou vedeni v minimálním rozsahu. U The Eccos a Valium 77 zůstává země původu neověřena; Bumper je podle dobového článku německý Oi-punk, Yellow Spots a Katéter jsou maďarské, Tragic Vision německá kapela.
+- Zdroje `source_punk_island_2006.json`; ročníkový index `jsons/_index_event_2006.json`. Čítače: **206 kapel, 37 míst, 41 akcí celkem**.
+- Další ročník k rekonstrukci: Punk Island vol. 4 (2005), poté vol. 3 (2004) a starší ročník 2003.
