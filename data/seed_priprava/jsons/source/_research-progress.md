@@ -2138,4 +2138,21 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Pozor na archivní stránku: její doprovodný program je označen datem 16. 7. 2022; tyto položky nebyly chybně přidány do line-upu roku 2023.
 - **Dny Ježka 2023 (9.–10. 6.) zůstávají nevyřešeným kandidátem:** Darkzin a agregátor festivaly.net spojují XIII. století s akcí, ale dostupné oficiální zdroje pivovaru a Ticketstream uvádějí jiné interprety (mimo jiné Morava, Jacker’s, Panoptiko, Limetall, Protheus, Anna K. a David Koller) a XIII. století v programu nepotvrzují. Event ani vazba XIII. století zatím nebyly založeny.
 - Aktualizovány typové indexy, čítače a tento checkpoint: band 848, venue 175, event 268, tour 5. Produkční import neproveden.
-- Další krok: vyřešit kandidáta Dny Ježka 2023; poté pokračovat Festivalem malých pivovarů Jihlavska 15. 7. 2023, Ostrava v plamenech 29. 7. 2023, SudRock Fest 4. 8. 2023, NB.foot fest 19. 8. 2023 a Tolenstein fest 16. 9. 2023.
+- Další krok: pokračovat Ostrava v plamenech 29. 7. 2023, SudRock Fest 4. 8. 2023, NB.foot fest 19. 8. 2023 a Tolenstein fest 16. 9. 2023.
+
+
+## XIII. století – Festival malých pivovarů Jihlavska 2023 (oprava profilu Vigo, 2. 12. 2026)
+
+- Event `00269` a venue `00176` zůstávají zachovány; všech pět programových účastí je announced, protože chybí individuální post-event potvrzení.
+- Profil `00850` **Vigo** byl doplněn z event-only na ověřenou jihlavskou hardrockovou kapelu založenou roku 1998. Identitu potvrzuje Rádio Beat, oficiální web a Bandzone; doplněna diskografie Zapomeň… (2007), Hra s osudem (2010), Pekelnej mejdan (2014) a Soumrak andělů (2019). ID `00850`, key i vazba v eventu `00269` zůstaly beze změny.
+- Profil `00851` **Morava** byl doplněn na základě oficiální historie, diskografie a koncertního archivu; vznik 1987, původní návaznost na Laser, přesun do Třebíče. ID a vazby zůstaly zachovány.
+
+## XIII. století – Dny Ježka 2023 (9.–10. 6. 2023)
+
+- Programový plakát potvrzuje XIII. století v sobotu 10. 6. 2023 v 16:40 na Stage A. Předchozí závěr, že oficiální zdroje účast nepotvrzují, byl chybný; plakát byl dohledán na webu obce Smrčná a pořadatel má vlastní archiv Dnů Ježka.
+- Založen event `00270` a venue `00177` Pivovar Ježek – pivovarský areál, Vrchlického 2084/2, Jihlava. Plakát uvádí kompletní časový program 17 vystoupení ve dvou dnech a na dvou scénách.
+- XIII. století je propojeno s existujícím profilem `00810`; Morava a Vigo jsou propojeny s ověřenými profily `00851` a `00850`. Pro dalších 13 interpretů byly založeny event-only profily `00853`–`00865` po kontrole indexu.
+- Všech 17 účastí zůstává `announced`; plakát potvrzuje plán, nikoli skutečné odehrání. Stage je zachována v poznámce eventu, protože samostatné pole stage datový model nemá.
+- Zdroje: https://www.smrcna.cz/aktuality/jihlava-dny-jezka-96-1062023; https://www.pivo-jezek.cz/category/dny-jezka/; https://pivo-jezek.cz/kontakty/; https://www.radiobeat.cz/cs/178/18658/vigo/; https://www.morava-rock.cz/history.html; https://www.morava-rock.cz/discography.html; https://www.morava-rock.cz/tour_2023.html.
+- Čítače po aktualizaci: band 865, venue 177, event 270, tour 5. Produkční import neproveden.
+- Další krok: Ostrava v plamenech 29. 7. 2023.
