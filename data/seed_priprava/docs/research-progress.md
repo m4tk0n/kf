@@ -96,3 +96,8 @@ Z profilu P.V.A. na Plzeňské hudbě bylo převzato sedm odehraných koncertů 
 ## 2. 12. 2026 – P.V.A. – koncerty a festivaly 2025
 
 Z archivu Plzeňské hudby doplněno sedm koncertů P.V.A. z roku 2025 (eventy `00090`–`00096`) a tři festivaly s detailním programem: Raven Fest 2025 (`00097`, P.V.A. 26. 7. v 15:30), Měcholupské dunění (`00098`, P.V.A. 16. 8.) a Setkání pod rokycanskou věží 2025 (`00099`, P.V.A. 20. 9. v 19:10). Založeno 22 profilů účinkujících `00438`–`00449` a `00450`–`00471` (včetně odděleného Benjaming´s Clan), 10 nových míst `00064`–`00073` celkem v této etapě. Všechny eventové vazby na kapely a místa byly ověřeny proti typovým indexům. Produkční import neproveden.
+
+
+## 2. 12. 2026 – P.V.A. – koncerty 2010–2011
+
+Z archivu Plzeňské hudby doplněno osm odehraných koncertů P.V.A. z let 2010–2011 (eventy `00100`–`00107`) s line-upy, místy a začátky. Přidáno osm kapelních profilů `00472`–`00479` a pět míst `00074`–`00078`; rozšířen profil Adolpho `00462`. Žádnej strach `00479` je oddělen od Žádnej stres `00028`. Vytvořeny roční event indexy 2010 a 2011. Produkční import neproveden.
