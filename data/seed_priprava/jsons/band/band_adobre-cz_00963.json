@@ -1,0 +1,64 @@
+{
+  "type": "band",
+  "id": "00963",
+  "key": "band-adobre-cz",
+  "identity_id": "00963",
+  "name": "Adobre",
+  "aliases": [],
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2007,
+  "genres": [
+    "avant-garde rock"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://www.ostravainfo.cz/cz/akce/hudba/186133-adobre-triguitosaus.html"
+    }
+  ],
+  "website_url": "https://www.ostravainfo.cz/cz/akce/hudba/186133-adobre-triguitosaus.html",
+  "logo_url": null,
+  "description": {
+    "period": "2007–současnost",
+    "text": "Ostravská rocková kapela založená počátkem roku 2007. Tvoří vlastní skladby s českými, filosoficky a duchovně laděnými texty; žánrově je popisována jako avantgardní rock."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://www.ostravainfo.cz/cz/akce/hudba/186133-adobre-triguitosaus.html",
+      "note": "Ostravská rocková kapela založená počátkem roku 2007. Tvoří vlastní skladby s českými, filosoficky a duchovně laděnými texty; žánrově je popisována jako avantgardní rock.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "genres",
+        "formed"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/554519-opava-stribrne-jezero-holba-rock-na-grilu-2025",
+      "note": "Bandzone uvádí Adobre v programu Holba Rock na grilu 2025.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iawNG7VfNtE",
+      "note": "Oficiální aftermovie Radio Čas Rock uvádí Adobre mezi kapelami, které na festivalu skutečně hrály.",
+      "role": "primary",
+      "supports": [
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "artist_profile_and_official_festival_aftermovie",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
