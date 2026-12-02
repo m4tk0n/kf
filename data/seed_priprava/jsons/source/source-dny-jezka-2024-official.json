@@ -1,0 +1,31 @@
+{
+  "type": "source",
+  "key": "source-dny-jezka-2024-official-program-and-thanks",
+  "url": "https://www.pivo-jezek.cz/program-dne-jezka-2024/",
+  "domain": "pivo-jezek.cz",
+  "title": "Dny Ježka 2024 – oficiální program a poděkování",
+  "source_type": "official_program_and_post_event_confirmation",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-dny-jezka-2024-jihlava",
+      "entity_type": "event",
+      "field_name": "identity",
+      "evidence": "Oficiální program uvádí termín 15. 6. 2024, pivovarskou zahradu a vstupné; navazující poděkování potvrzuje konání akce."
+    },
+    {
+      "entity_key": "venue-pivovar-jezek-jihlava-cz",
+      "entity_type": "venue",
+      "field_name": "identity",
+      "evidence": "Program uvádí pivovarskou zahradu Pivovaru Ježek v Jihlavě."
+    },
+    {
+      "entity_key": "band-xiii-stoleti-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Archiv kapely XIII. století uvádí Dny Ježka 2024 dne 15. 6. 2024; přímé potvrzení odehraného setu chybí."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Textový extraktor nezpřístupnil obsah programového plakátu v obrázku; line-up ani časy setů se proto nerozšiřují nad doložené údaje."
+}
