@@ -2226,3 +2226,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Všechny tři účasti zůstávají announced; post-event report nebyl nalezen. Zdroje: https://www.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-havlickuv-brod-2024/; https://www.kluboko.cz/.
 - Čítače: band 886, venue 182, event 276, tour 5. Produkční import neproveden.
 - Další krok: Palác Akropolis, Praha, 23. 3. 2024.
+
+
+## XIII. století + All My Thorns – Palác Akropolis, Praha (23. 3. 2024)
+
+- Založen event `00277`: **XIII. STOLETÍ + All My Thorns – Praha 2024**, Palác Akropolis (venue `00148`), 23. 3. 2024.
+- Oficiální pořadatel uvádí 19:00, Velký sál a All My Thorns jako speciálního hosta. Orbis Metallum uvádí 18:30; Festivaly.eu 20:00. Časový rozpor je zaznamenán, jako začátek je použit oficiální údaj 19:00.
+- Vstupné podle Orbis Metallum: 436 Kč v předprodeji s poplatky / 490 Kč na místě. Založen event-only profil britské gothic-rockové čtveřice All My Thorns `00887`.
+- Obě účasti zůstávají announced; post-event report nebyl nalezen. Zdroje: https://www.palacakropolis.cz/?event_id=37550&lng=cs&page_id=33824; https://forum.metallum.cz/viewtopic.php?f=53&t=10416; https://festivaly.eu/pl/xiii-stoleti-all-my-thorns-palac-akropolis-praha-2024.
+- Čítače: band 887, venue 182, event 277, tour 5. Produkční import neproveden.
+- Další krok: Kutná Hora, Česká 1, 27. 4. 2024.
