@@ -223,3 +223,12 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Přidán zdroj `source-baby-secondhand-barrak-2018.json`; aktualizovány index kapel, event index 2018, čítače, profil Baby Secondhand a aktivní checkpoint.
 - Stav katalogu: 975 kapel, 197 míst, 314 akcí, 5 turné. Produkční import neproveden.
 - Další krok: pokračovat roky 2015–2016; dohledat přesný termín Tattoo Session Silesia 2016 a další potvrzené koncerty. Roky 2019–2022 vynechat.
+
+
+## 2. 12. 2026 – Baby Secondhand – Joy Run 2015 a Tattoo Session Silesia 2016
+
+- Event `00315`: Joy Run, 19. 4. 2015, Městské sady Opava. Městská kronika retrospektivně potvrzuje hudební doprovod a výslovně jmenuje Baby Secondhand, Bad Boyz, Špek Band a Urban Robot. Baby Secondhand mají stav `confirmed_performed`; ostatní kapely zůstávají zatím jen v textovém popisu, protože identifikace/profily nebyly v této větvi dokončeny. Zpráva ZŠ ze dne 20. 4. 2015 potvrzuje konání akce.
+- Event `00316`: Tattoo Session Silesia, kostel sv. Václava, Opava, sobota 8. 10. 2016. Pořadatel 19. 8. 2016 avizoval Baby Secondhand na sobotní podvečer; ročník se konal 7.–8. 10. 2016. Záznam zůstává `announced` / `listed`, protože nezávislé zpětné potvrzení vystoupení ani přesný čas nebyly nalezeny.
+- Založena místa Městské sady Opava `00198` a Kostel sv. Václava `00199`; přidány source soubory `source-baby-secondhand-joy-run-2015.json` a `source-baby-secondhand-tattoo-session-2016.json`.
+- Aktualizovány indexy míst a eventů 2015/2016, čítače, profil Baby Secondhand a aktivní checkpoint. Stav katalogu: 975 kapel, 199 míst, 316 akcí, 5 turné. Produkční import neproveden.
+- Další krok: ověřit Tattoo Session 2016 zpětným dokladem a dohledat další koncerty 2015–2017; identifikovat další kapely uvedené na Joy Run.
