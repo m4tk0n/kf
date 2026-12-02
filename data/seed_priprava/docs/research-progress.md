@@ -62,3 +62,12 @@ Výchozí entita: Hrdinové nové fronty (HNF), ID 00402. Rekurzivní hloubka ne
 - Akce: 78 záznamů v indexech, poslední použité ID 00078.
 - Turné: 2 záznamy.
 - Produkční import: neproveden.
+
+
+## 2. 12. 2026 – Rockfest 87 laureáti a Rockfest 88
+
+Rockfest 87 (event `00063`) byl doplněn o laureáty z reportáže ČT24 z 26. 4. 1987: Buty, Z kopce, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha a Precedens. Založeny nové profily `00413`–`00418`. Založen také profil Tří sester `00419`, Jasné Páky `00420` a Minimálního orchestru `00421`; Hudba Praha a Jasná Páka sdílejí identity_id `00417`, Minimální orchestr je třetí hranou přes Betula Pendula.
+
+Rockfest 88 (event `00064`) je nyní veden jako festivalový celek 1.–3. 4. 1988 v Paláci kultury a Lucerně. Zachovaný program Tvrdé jádro z Malého sálu 1. 4. od 17:00 je uložen v `stage_programs`. Tři sestry a Masomlejn jsou potvrzeni jako účastníci festivalu, ale jejich scéna není známa; F.P.B., Majklův strýček a Už jsme doma jsou zatím pouze uvedeni na plakátu bez nezávislého potvrzení odehrání.
+
+Aktuální počty indexovaných záznamů: 419 kapel (poslední ID 00421), 57 míst (poslední ID 00057), 78 akcí (poslední ID 00078), 2 turné. Produkční import neproveden.
