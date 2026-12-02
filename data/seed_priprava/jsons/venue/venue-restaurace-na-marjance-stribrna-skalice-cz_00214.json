@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "id": "00214",
+  "name": "Restaurace Na Marjánce",
+  "city": "Stříbrná Skalice",
+  "country": "CZ",
+  "address": "K Marjánce 191, Stříbrná Skalice, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-p-m-na-marjance/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Restaurace a prostor pro koncerty ve Stříbrné Skalici. Archivní detail koncertu Plexis P.M. 23. 4. 2022 uvádí adresu K Marjánce 191."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-p-m-na-marjance/",
+      "note": "Archivní detail uvádí Restauraci Na Marjánce, adresu K Marjánce 191 a město Stříbrná Skalice.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
