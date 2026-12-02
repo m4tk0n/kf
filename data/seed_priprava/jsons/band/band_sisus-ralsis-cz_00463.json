@@ -5,17 +5,19 @@
   "identity_id": "00463",
   "name": "Sisus Ralsis",
   "aliases": [],
-  "city": null,
+  "city": "Praha",
   "country": "CZ",
   "country_code": "CZ",
   "formed": null,
-  "genres": [],
+  "genres": [
+    "punk"
+  ],
   "classification": "unclassified",
   "urls": [],
   "logo_url": null,
   "description": {
-    "period": "doloženo v programu festivalu 2025",
-    "text": "Hudební interpret uvedený v programu festivalu Setkání pod rokycanskou věží 2025. Použitý programový zdroj zatím nedokládá samostatně místo původu, žánr, historii, sestavu ani diskografii."
+    "period": "doloženo v katalogu Plzeňské hudby",
+    "text": "Punková kapela z Prahy. Profil Plzeňské hudby uvádí punk a Prahu; P.V.A. s ní vystoupila 6. 10. 2017 v Divadle pod lampou v Plzni."
   },
   "first_concert": null,
   "discography": [],
@@ -26,6 +28,16 @@
       "role": "secondary",
       "supports": [
         "name",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=7411",
+      "note": "Profil Plzeňské hudby uvádí punk a Prahu; společný koncert s P.V.A. 6. 10. 2017.",
+      "role": "secondary",
+      "supports": [
+        "city",
+        "genres",
         "concert_history"
       ]
     }
