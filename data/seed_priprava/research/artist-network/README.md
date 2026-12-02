@@ -2362,3 +2362,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Stav eventu 00198: 8 z 52 vystoupení potvrzeno jako odehraná, 1 doloženě neodehrané (Muerti) a 43 stále announced bez individuálního post-event potvrzení.
 - Zdroje: https://www.nezfales.cz/odehrane-koncerty/; https://festivaly.eu/fr/artistes/zatrest/2111/evenements-passes.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – další čtyři kapelní archivy (2. 12. 2026)
+
+- V sekci „Archiv proběhlých koncertů“ na Bandzone uvádějí Fest Pod Parou 2022 v Trutnově tyto kapely: Punk Floid (00018), Dukla Vozovna (00488), Zputnik (00128) a Kohout plaší smrt (00482). Jejich eventové vazby jsou změněny na confirmed_performed a zdroje přidány do profilů.
+- Jde o post-event archivní záznamy kapel za rok 2022; samostatný čas odehraného setu z těchto stránek nevyvozujeme.
+- Při porovnání kandidátů byly vyřazeny tři záměny: archivy Malomocnost Prázdnoty, Totální nasazení a Bloody Mary uvádějí festival, ale tyto kapely nejsou mezi 52 položkami aktuálního eventu 00198. Jejich zdroje proto nebyly připojeny k eventu ani jejich profily ponechány s touto vazbou.
+- Censorshit zůstává announced: oficiální pořadatel jej potvrdil v předfestivalovém line-up oznámení z 6. 5. 2022, ale zatím nebyl nalezen nezávislý post-event důkaz. Staré pušky zůstávají announced; jejich dohledaná gigografie uvádí jiné koncerty v létě 2022, nikoli tento festival.
+- Aktuální kontrolovaný stav eventu 00198: 12 confirmed_performed, 1 not_performed (Muerti) a 39 announced z celkových 52 položek.
+- Zdroje: https://bandzone.cz/punkfloid?at=gig&gy=2022; https://bandzone.cz/duklavozovna?at=gig&gy=2022; https://bandzone.cz/zputnik?at=gig&cd=1&gy=2022; https://bandzone.cz/kohoutplasismrt?at=gig&gy=2022; oficiální oznámení Censorshit https://podparou.cz/novinky/detail/id/2368; gigografie Starých pušek https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
