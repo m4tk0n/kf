@@ -1,0 +1,79 @@
+{
+  "type": "event",
+  "id": "00325",
+  "key": "event-baby-secondhand-svz-ldgc-klub-art-opava-2017-03-04",
+  "name": "Baby Secondhand + S.V.Z. + LDGC – Klub Art Opava",
+  "event_type": "concert",
+  "tour_id": null,
+  "date": "2017-03-04",
+  "date_from": "2017-03-04",
+  "date_to": "2017-03-04",
+  "city": "Opava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00192",
+  "venue_key": "venue-klub-art-opava",
+  "price": null,
+  "time_start": "20:00",
+  "website_url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf#page=24",
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "bands": [
+    {
+      "id": "00606",
+      "band_key": "band-baby-secondhand-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-03-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00956",
+      "band_key": "band-svz-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-03-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Program Klubu Art uvádí 4. 3. 2017 ve 20:00 koncert Baby Secondhand + SVZ + LDGC. Zkratka LDGC je v původním programu ponechána přesně takto; identita kapely nebyla bezpečně určena a samostatný profil proto nevzniká. Zpětné potvrzení odehrání koncertu zatím nebylo nalezeno."
+  },
+  "urls": [
+    {
+      "type": "official_city_calendar",
+      "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf#page=24"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf#page=24",
+      "note": "Oficiální městský časopis Hláska 03/2017, kulturní program Klubu Art, uvádí 4. 3. ve 20:00 Baby Secondhand + SVZ + LDGC.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_city_calendar",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Městský program dokládá plánovanou akci, nikoli její uskutečnění. Baby Secondhand a S.V.Z. jsou listed; LDGC zůstává uvedeno pouze v původním znění programu bez profilu, dokud nebude identita ověřena."
+  ]
+}
