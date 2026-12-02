@@ -2861,3 +2861,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181; https://plzenskahudba.cz/mista.php?detail=15; https://plzenskahudba.cz/kapely.php?detail=326; https://plzenskahudba.cz/kapely.php?detail=225; https://bandzone.cz/svz; https://bandzone.cz/thejokers.
 - Čítače: band 957, venue 194, event 304, tour 5. Produkční import neproveden.
 - Další krok: pokračovat dvěma koncerty Baby Secondhand v roce 2017 (22. 4. a 28. 10.) v Divadle pod lampou; ověřit úplné line-upy, případné další zdroje a deduplikovat proti event indexu 2017.
+
+
+## Baby Secondhand – koncerty Plzeň, Divadlo pod lampou (2017)
+
+- Event `00305`: **Baby Secondhand, Nežfaleš a The Jokers – Plzeň 2017**, 22. 4. 2017 od 20:00, Divadlo pod lampou. Vstupné 120 Kč předprodej / 150 Kč na místě.
+- Event `00306`: **Baby Secondhand, Cheers! a Tragedis – Plzeň 2017**, 28. 10. 2017 od 20:00, Divadlo pod lampou. Vstupné 100 Kč.
+- Obě akce jsou uvedeny v archivu „Odehrané koncerty“ profilu Baby Secondhand na Plzeňské hudbě a současně v archivu místa Divadlo pod lampou. Všechny účasti jsou confirmed_performed.
+- Znovu použity profily Baby Secondhand `00606`, Nežfaleš `00004`, The Jokers `00957`, Cheers! `00499`, Tragedis `00013` a venue Divadlo pod lampou `00013`. Nové profily nebyly potřeba.
+- Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181; https://plzenskahudba.cz/mista.php?detail=15; profily Cheers!: https://plzenskahudba.cz/kapely.php?detail=2343; Tragedis: https://plzenskahudba.cz/kapely.php?detail=6075.
+- Čítače: band 957, venue 194, event 306, tour 5. Produkční import neproveden.
+- Další krok: pokračovat koncerty Baby Secondhand v roce 2019 podle Plzeňské hudby: 30. 3. Falcon Club Klatovy; 27. 6. Za Koule Punk Fest, Modrá Vopice Praha; 13. 9. Music Club Drago, Kopřivnice; 6. 12. Divadlo pod lampou Plzeň; 7. 12. Storm Club Praha; 14. 12. Favál Brno. Deduplikovat a doplnit kompletní line-upy a místa.
