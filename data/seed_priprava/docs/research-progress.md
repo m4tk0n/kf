@@ -74,3 +74,10 @@ Aktuální počty indexovaných záznamů: 419 kapel (poslední ID 00421), 60 m�
 
 
 Doplněn také profil Ošklid `00422` jako spoluinterpreta split alba Z kopce/Ošklid: Ještě pořád tady je naděje II (1992). Samostatná historie Ošklidu zatím není ověřena. Celkem 420 kapel, poslední ID 00422.
+
+
+## 2. 12. 2026 – P.V.A. (ID 00061)
+
+Otevřena samostatná větev P.V.A. s limitem 3 hran. Zpracovány dva doložené festivaly roku 2026: PUNKOVÝ ŽNĚ vol.3 (event 00087, Letní parket Žerovice 00061) a Něcobraní 2026 (event 00088, Hostinec Pod Kopcem 00062). Založeno 13 profilů souvisejících hudebních účinkujících 00425–00437, oba kompletní hudební line-upy jsou propojené s P.V.A. Aktualizován profil P.V.A. o doloženou sestavu a vydání 2016, 2020 a 2021. Zdroje jsou v `source_pva_concert_branch_2026.json`; produkční import neproveden.
+
+Další úloha: projít archiv P.V.A. na Plzeňské hudbě – koncerty a festivaly 2010–2026 – a pokračovat třetí hranou přes nově nalezené prioritní kapely.
