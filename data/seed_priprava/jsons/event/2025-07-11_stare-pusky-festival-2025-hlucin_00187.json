@@ -163,7 +163,7 @@
   ],
   "description": {
     "period": "2025-07-11/2025-07-12",
-    "text": "Druhý ročník festivalu Staré pušky na Hlučínském jezeře / Hlučínské Štěrkovně. Oficiální pořadatel SAK Hlučín uvádí termín 11.–12. 7. 2025 a místo Hlučínské jezero – Terasa. Archiv města Hlučín řadí akci mezi proběhlé události a uvádí program 12 kapel; regionální přehled Deníku potvrzuje stejnou sestavu. Oficiální archiv Nežfaleš potvrzuje, že kapela na festivalu vystoupila 12. 7. 2025. U ostatních kapel zůstává individuální odehrání setu neověřené."
+    "text": "Druhý ročník festivalu Staré pušky na Hlučínském jezeře / Hlučínské Štěrkovně. Oficiální pořadatel SAK Hlučín uvádí termín 11.–12. 7. 2025 a místo Hlučínské jezero – Terasa. Regionální přehled Deníku uvádí program 12 kapel a začátky obou festivalových dnů. Oficiální archiv odehraných koncertů Nežfaleš potvrzuje, že kapela na festivalu vystoupila 12. 7. 2025. U ostatních kapel zůstává individuální odehrání setu neověřené. Páteční program začínal v 17:00 a sobotní v 15:30."
   },
   "urls": [
     {
@@ -188,16 +188,6 @@
       ]
     },
     {
-      "url": "https://www.hlucin770.cz/probehle-akce/",
-      "note": "Archiv proběhlých akcí města Hlučín uvádí festival mezi proběhlými událostmi a vypisuje jeho line-up.",
-      "role": "primary_post_event",
-      "supports": [
-        "event_status",
-        "bands",
-        "venue_id"
-      ]
-    },
-    {
       "url": "https://novojicinsky.denik.cz/volny-cas/tipy-na-vikend-pivni-zavody-pribor-narozeniny-hradu-stary-jicin-jakubcovice-hody-2025.html",
       "note": "Regionální přehled před akcí potvrzuje program 12 kapel, konání v pátek a sobotu a začátky hlavních festivalových dnů.",
       "role": "secondary_event_listing",
@@ -210,7 +200,7 @@
     },
     {
       "url": "https://www.nezfales.cz/odehrane-koncerty/",
-      "note": "Oficiální archiv odehraných koncertů Nežfaleš uvádí 12. 7. 2025 Hlučín, štěrkovna – Staré Pušky fest II; potvrzuje skutečné vystoupení Nežfaleš.",
+      "note": "Oficiální archiv odehraných koncertů Nežfaleš uvádí 12. 7. 2025 Hlučín, štěrkovna – Staré Pušky fest II; potvrzuje skutečné vystoupení Nežfaleš a uskutečnění festivalu.",
       "role": "primary_post_event",
       "supports": [
         "bands",
@@ -226,6 +216,7 @@
   "notes": [
     "Vazba Staré pušky 00049 → festival je druhá hrana; ostatní účinkující jsou třetí hrana.",
     "Nežfaleš má potvrzené odehrání 12. 7. 2025; ostatní účinkující zůstávají announced, protože samostatný post-event důkaz nebyl dohledán.",
-    "Line-up je převzat z městského archivu a regionálního článku; rozpis jednotlivých kapel na konkrétní den a časy setů nebyl doložen."
+    "Line-up je převzat z městského archivu a regionálního článku; rozpis jednotlivých kapel na konkrétní den a časy setů nebyl doložen.",
+    "Archiv hlucin770.cz s line-upem The Fialky, Houba, Driák atd. patří k třetímu ročníku festivalu 2026, nikoli k ročníku 2025; pro event 00187 se nepoužívá."
   ]
 }
