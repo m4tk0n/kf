@@ -1,0 +1,55 @@
+[
+  {
+    "type": "source",
+    "key": "source-petrovice-fest-2022",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/petrovice-fest-2022/",
+    "domain": "darkzin.cz",
+    "title": "Petrovice fest 2022 – archiv akce",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-petrovice-fest-2022-treninkove-hriste-sk-petrovice",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;times;price",
+        "evidence": "Archiv uvádí 18. 6. 2022, Tréninkové hřiště Petrovice, čtyři kapely, přesný harmonogram a vstupné."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv Petrovice festu 2022 potvrzuje vystoupení E!E v uvedeném čase."
+      },
+      {
+        "entity_key": "band-visaci-zamek-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv Petrovice festu 2022 potvrzuje vystoupení Visací Zámek v uvedeném čase."
+      },
+      {
+        "entity_key": "band-tri-sestry-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv Petrovice festu 2022 potvrzuje vystoupení Tři Sestry v uvedeném čase."
+      },
+      {
+        "entity_key": "band-mzh-unknown",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv Petrovice festu 2022 potvrzuje vystoupení MZH v uvedeném čase."
+      },
+      {
+        "entity_key": "venue-treninkove-hriste-sk-petrovice-petrovice-u-sedlcan-cz",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv a oficiální web uvádějí Tréninkové hřiště SK Petrovice jako místo festivalu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Oficiální festivalová historie potvrzuje 7. ročník 2022."
+  }
+]
