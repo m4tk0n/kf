@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 87 `00063` → laureáti Buty `00338`, Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417`, Precedens `00418`; fotograficky doloženi také F.P.B. `00403`, Majklův strýček `00405`, Modrý tanky `00057`, Radegast `00404` a Zóna A `00185`. HNF → Rockfest 88 `00064` → Tři sestry `00419`, Radegast `00404`, Masomlejn `00410`, Visací zámek `00406`, Už jsme doma `00407`, Majklův strýček `00405`; třetí hrany pokračují přes jednotlivé kapely k eventům `00072`–`00078`. Další větev: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: dohledat konkrétní koncerty laureátů Rockfestu 87, ověřit úplný festivalový program a samostatný záznam Live in Pakul '87.
+- **Aktivní větev:** HNF `00402` → Rockfest 87 `00063` → laureáti Buty `00338`, Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417`, Precedens `00418`; Hudba Praha `00417` → první koncert Na Chmelnici `00080`, Laura a její tygři `00414` → první koncert Most `00079`, Precedens `00418` → první koncert `00081`; fotograficky doloženi také F.P.B. `00403`, Majklův strýček `00405`, Modrý tanky `00057`, Radegast `00404` a Zóna A `00185`. HNF → Rockfest 88 `00064` → Tři sestry `00419`, Radegast `00404`, Masomlejn `00410`, Visací zámek `00406`, Už jsme doma `00407`, Majklův strýček `00405`; třetí hrany pokračují přes jednotlivé kapely k eventům `00072`–`00078`. Další větev: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: dohledat konkrétní koncerty laureátů Rockfestu 87, ověřit úplný festivalový program a samostatný záznam Live in Pakul '87.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -17,7 +17,7 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 420 | `00422` |
-| Místa | 57 | `00057` |
+| Místa | 59 | `00059` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
@@ -720,3 +720,6 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 
 
 Třetí hrana přes záznamy: Z kopce `00413` → split album Ještě pořád tady je naděje II (1992) → Ošklid `00422`. Ošklid je zatím veden pouze jako spoluinterpret alba; město, období činnosti a další samostatná tvorba nejsou ověřeny.
+
+
+Další třetí hrany koncertní historie: Laura a její tygři `00414` → první koncert v Mostě 15. 1. 1986 (`00079`); Hudba Praha `00417` → první vystoupení v Junior klubu Na Chmelnici v květnu 1984 (`00080`); Precedens `00418` → první koncert v dubnu 1982 (`00081`). Založena místa Junior klub Na Chmelnici `00058` (historická adresa Koněvova 219) a Neprakta klub `00059` (historická adresa zatím neověřena; první koncert Laury není automaticky přiřazen Nepraktě).
