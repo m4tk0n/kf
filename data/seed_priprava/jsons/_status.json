@@ -7,15 +7,15 @@
     "root_entity_key": "band-stare-pusky-cz",
     "root_entity_name": "Staré pušky",
     "max_depth": 3,
-    "last_completed": "Fest Pod Parou 2022: event 00198 založen z finálního oficiálního harmonogramu; propojeno všech 52 setů, včetně 19 nových profilů 00668–00686. Všechna vystoupení zůstávají announced do individuálního post-event potvrzení. Produkční import neproveden."
+    "last_completed": "Mighty Sounds 2023: založen event 00199 a venue 00139; připojeno 13 existujících profilů, z toho 7 confirmed_performed podle post-event reportů. Staré pušky 00049 potvrzeny 25. 6. 2023, 13:45–14:30. Oficiální archiv uvádí 66 kapel; deduplikace a doplnění zbývajících účinkujících pokračuje. Produkční import neproveden."
   },
   "counts": {
-    "bands": 680,
+    "bands": 686,
     "last_band_id": "00686",
-    "venues": 138,
-    "last_venue_id": "00138",
-    "events": 198,
-    "last_event_id": "00198",
+    "venues": 139,
+    "last_venue_id": "00139",
+    "events": 199,
+    "last_event_id": "00199",
     "tours": 3,
     "last_tour_id": "00003"
   },
@@ -50,7 +50,8 @@
     "Prioritní CZ/SK nové kořeny Démophobia, Barbar Punk, Paragraf 219, Censorshit a Streetmachine: dohledat koncertní historii a návazné kapely/místa do hloubky 3 hran.",
     "Ostrov P a Public Serpents mají neúplně ověřenou identitu; další koncertní vazby nezakládat bez potvrzení identity.",
     "Fest Pod Parou 2022: individuálně potvrdit odehrání 52 setů; prioritně Staré pušky, Censorshit, Streetmachine, Driák, Inseminační stanice, Do řady!, Muerti a Zeměžluč.",
-    "Fest Pod Parou 2022: dořešit identitu Out of Control, Prawda, Breakout a Izerbejdžan; profily zůstávají unclassified."
+    "Fest Pod Parou 2022: dořešit identitu Out of Control, Prawda, Breakout a Izerbejdžan; profily zůstávají unclassified.",
+    "Mighty Sounds 2023: event 00199 má zatím 13/66 kapel propojeno. Deduplikovat a doplnit zbývajících 53 účinkujících; zvlášť prověřit rozpor V3SKA (oficiální archivní lineup ji uvádí, dostupná roční zpráva neobsahuje její setový čas)."
   ],
-  "next_step": "Pokračovat festivalovou historií Starých pušek 2023 chronologicky: Mighty Sounds 23.–25. 6. 2023 (oficiální roční zpráva uvádí Staré pušky 25. 6. 13:45–14:30), poté Punkrock Beach Party 15. 7. 2023 a Fest Pod Parou 27.–29. 7. 2023 (Staré pušky 29. 7. 14:45–15:30). U Punkáči deťom 2023 zůstává přesný den/čas setu Starých pušek otevřen."
+  "next_step": "Dokončit line-up Mighty Sounds 2023: deduplikovat všech 66 kapel z oficiální stránkované archivní stránky proti _index_band.json, doplnit chybějící plné profily a vazby v eventu 00199; převést další účasti na confirmed_performed jen podle post-event důkazů. Poté pokračovat Punkrock Beach Party 15. 7. 2023 a dalšími koncerty Starých pušek, hloubka nejvýše 3 hrany."
 }
