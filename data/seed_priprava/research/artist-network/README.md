@@ -1699,3 +1699,8 @@ Aktuální počty indexovaných záznamů: 422 kapel (poslední ID 00424), 60 m�
 ### Třetí hrana – Drtimosaz
 
 P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Drtimosaz `00427` → Festival na ulici 2026 – Drtimosaz `00089`, 16. 8. 2026, 19:00–20:00, Náplavka U Ježíška `00063`, Plzeň. Profil Drtimosaz doplněn o historii a diskografii 2004–2024.
+
+
+### P.V.A. – koncertní archiv 2025
+
+Doplněno sedm koncertů z archivu Plzeňské hudby (eventy `00090`–`00096`) s doloženými line-upy a začátky; založeno 12 profilů účinkujících `00438`–`00449` a 7 míst `00064`–`00070`. Další krok: detailní programy festivalů Raven Fest 2025, Měcholupské dunění 2025 a Setkání pod rokycanskou věží 2025.
