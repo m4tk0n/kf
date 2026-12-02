@@ -2020,3 +2020,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Stránky MP 6 a MP 13–15 nebyly přes webový nástroj dostupné; čísla 16–25 zůstávají k prověření. Kontakt redakce uvedený v archivu: masurky@seznam.cz. Zdroj: https://www.guerilla.cz/masurky/archiv-news.htm.
 - Historie Našrotu identifikuje Fosgen jako Jindřicha Svobodu, který je uveden mezi účastníky undergroundové „50 Party“ v Chrudimi roku 2013 a který od cca 1984 navštěvoval havlíčkobrodské undergroundové koncerty. Je to doložená osoba s přezdívkou Fosgen, nikoli však doložený pražský jmenovec z MP 1/87. Neztotožňovat je.
 - Pražský jmenovec zůstává neidentifikovaný. Bez profilu, eventu a venue; SOS Fosgen 00581 a současný F.O.S.GEN. 00514 zůstávají oddělené. Další krok: získat úplné skeny MP 1–6 a 13–25 a dobové pražské koncertní letáky. Produkční import neproveden.
+
+
+### Mašurkovské podzemné – kontrola obsahů MP 16–25 (2. 12. 2026)
+
+- Z dostupných obsahových stránek zkontrolována čísla MP 16, 19, 21, 22, 23, 24 a 25. Obsahy uvádějí mimo jiné pražské kapely Terra Ignota a Pod Černý vrch, Bratry Karamazovy, punkové a undergroundové materiály, ale jméno Fosgen v seznamech není. Jde pouze o obsahové soupisy, nikoli kompletní textovou kontrolu čísel.
+- MP 17, 18 a 20 nebyly dostupné; stejně tak MP 6 a MP 13–15. Plné skeny všech čísel zůstávají k získání.
+- Dostupné obsahy MP 2–5, 7–12, 16, 19 a 21–25 zatím neuvádějí pražský Fosgen. Identita jmenovce z MP 1/87 zůstává nevyřešená; žádný profil ani koncertní záznam nevznikl. Produkční import neproveden.
