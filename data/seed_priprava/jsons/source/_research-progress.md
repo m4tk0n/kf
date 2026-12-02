@@ -1211,3 +1211,11 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Aktivní kořen Fosgen `00514`, maximální hloubka 3 hrany. Produkční import neproveden.
 
 **Další krok:** najít individuální post-event důkaz setu F.O.S.GEN. na Vzdor Fest XII, zejména ve fotografiích V. Bednarze; pokud se nepodaří, pokračovat dohledáním prvního koncertu současné kapely v roce 2023 a koncertů z roku 2024.
+
+### Negativní rešerše Fosgen 2023–2024 a fotogalerie Vzdor Fest
+
+- Prohledány veřejně indexované výsledky pro varianty Fosgen / F.O.S.GEN. / Fuck Off System Generator v kombinaci s roky 2023–2024 a místy Cross Club, Klub FAMU, Náměstí Míru, Brno, Ostrava, Příbram a Bajkazyl. Nebyl nalezen veřejně indexovaný koncertní záznam, který by šel bezpečně přiřadit současné pražské kapele `00514`.
+- Oficiální web See You In Hell odkazuje na fotogalerii Vzdor Fest XII od V. Bednarze, ale odkaz vede na Facebook album, které není přes dostupný prohlížeč přístupné. Zatím proto nelze z fotografií potvrdit konkrétní set F.O.S.GEN.
+- Tato negativní rešerše nevylučuje existenci příspěvků v neveřejných/nezindexovaných Facebook událostech nebo na osobních profilech. Rok prvního koncertu 2023 zůstává jen přibližným údajem z dodaného podkladu; přesné datum a místo se nepřidávají.
+
+**Další krok:** pokračovat v dohledávání primárních příspěvků kapely, pořadatelů a fotografů pro roky 2023–2024; u Vzdor Fest hledat veřejně dostupné reposty fotografií V. Bednarze nebo jiný přímý doklad setu F.O.S.GEN.
