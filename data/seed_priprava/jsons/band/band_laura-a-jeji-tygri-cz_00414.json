@@ -1,0 +1,82 @@
+{
+  "type": "band",
+  "id": "00414",
+  "key": "band-laura-a-jeji-tygri-cz",
+  "identity_id": "00414",
+  "name": "Laura a její tygři",
+  "aliases": [],
+  "city": "Most",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1985,
+  "genres": [
+    "funk rock",
+    "rock",
+    "new wave",
+    "punk"
+  ],
+  "classification": "other_related",
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://lauranet.cz/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.czechmusic.net/"
+    }
+  ],
+  "website_url": "https://lauranet.cz/",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "bandzone_url": null,
+  "logo_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "city_id": null,
+  "genre_id": null,
+  "description": {
+    "period": "1985–současnost",
+    "text": "Skupina vznikla koncem roku 1985 v Mostě v klubu Neprakta. Její zvuk propojuje funk, rock, jazzové prvky a energii nové vlny; zakladatelem a dlouhodobým kapelníkem je Karel Šůcha. Laura a její tygři patřili mezi laureáty Rockfestu 1987 podle televizní reportáže z posledního dne festivalu. Přesná data koncertů a úplná diskografie s nosiči čekají na další ověření."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 1988,
+      "title": "Žár trvá",
+      "format": "LP",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://lauranet.cz/",
+      "note": "Oficiální historie kapely: vznik v Mostě na konci roku 1985 v klubu Neprakta.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "city",
+        "formed",
+        "description"
+      ]
+    },
+    {
+      "url": "https://ct24.ceskatelevize.cz/kultura/1064431-rok-1987-rockfest-z-kopce-buty-a-laura-a-jeji-tygri",
+      "note": "ČT24: Laura a její tygři patřili mezi laureáty Rockfestu 1987.",
+      "supports": [
+        "concert_history"
+      ],
+      "role": "secondary"
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.85,
+  "verification_level": "medium",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Diskografie není kompletní; zatím je zařazeno pouze vydání s doloženým rokem a formátem."
+  ]
+}
