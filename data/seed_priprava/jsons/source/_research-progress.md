@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 447 | `00449` |
-| Místa | 70 | `00070` |
-| Akce 2025 | 8 | `00096` |
+| Kapely | 469 | `00471` |
+| Místa | 73 | `00073` |
+| Akce 2025 | 11 | `00099` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=449`, `venue=70`, `event=96`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=471`, `venue=73`, `event=99`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -768,3 +768,24 @@ Zdrojový archiv Plzeňské hudby potvrzuje sedm odehraných koncertů P.V.A. v 
 Založeno 12 nových profilů účinkujících `00438`–`00449` (Antabus, Arbes, Snail, Játro, Spheres, Bloody Mary, Bouchací šrouby, Johnny Service, Na ToSeRePes, Pouliční ponoški, Přestupková komise, Špuntqaně) a 7 venue `00064`–`00070`. U míst nebyly doplňovány adresy, které katalogový zdroj neuvádí. Source profil: `source_pva_archive_concerts_2025.json`. Archiv uvádí, že jde o odehrané koncerty; pořadatelství nepřisuzuje sám sobě.
 
 Další krok: ověřit tři festivaly P.V.A. z roku 2025 – Raven Fest, Měcholupské dunění a Setkání pod rokycanskou věží – přes detailní programy.
+
+
+### Archiv P.V.A. – koncerty a festivaly 2025
+
+**Odehrané koncerty** – založeny eventy `00090`–`00096`:
+- 25. 1. – Restaurace (Loza), Loza; Arbes, P.V.A., Snail; 20:00.
+- 1. 3. – Restaurace V Háji, Plzeň-Bílá Hora; Antabus, Bradavice, Játro, P.V.A., Spheres; 18:00.
+- 25. 4. – U Šípků, Horní Bělá; Antabus, Arbes, P.V.A.; 20:00.
+- 16. 5. – Falcon Club, Klatovy; Bijolit, P.V.A., Znouzectnost; 20:00.
+- 20. 6. – Pijavice koupaliště, Kaznějov; Antabus, Arbes, P.V.A.; 17:00.
+- 13. 12. – URBEX Club, Plzeň; Bloody Mary, Bouchací šrouby, Bradavice, D.B.H!, Johnny Service, Na ToSeRePes, P.V.A., Pouliční ponoški, Přestupková komise, Špuntqaně; 16:00.
+- 20. 12. – Nostalgická putyka Bonn, Plzeň-Zruč; Antabus, P.V.A.; 20:00.
+
+**Festivaly** – založeny eventy `00097`–`00099` podle detailních programů:
+- Raven Fest 2025, 24.–26. 7., Pivovar Raven, Plzeň; P.V.A. 26. 7. v 15:30; deset účinkujících.
+- Měcholupské dunění, 16.–17. 8., Pergola, Měcholupy; P.V.A. 16. 8.; pět účinkujících, set time neuveden, vstupné 300 Kč.
+- Setkání pod rokycanskou věží 2025, 19.–20. 9., U Pardála, Rokycany; P.V.A. 20. 9. v 19:10; jedenáct účinkujících.
+
+Doplněno 22 profilů účinkujících `00450`–`00471` a 3 místa `00071`–`00073`. U Benjaming´s Clan byl vytvořen samostatný profil; neztotožňovat jej s Benjaming Band `00182`. U Znouzectnosti v koncertu `00093` je použita kanonická vazba na bohatší profil `00009` (`band-znouzectnost-cz`), nikoli stručný duplicitní profil `00244`. Source profily: `source_pva_archive_concerts_2025.json`, `source_pva_festivals_2025.json`.
+
+**Další krok:** starší koncerty P.V.A. 2010–2024, začít obdobím 2010–2013; následně festivaly 2010–2024.
