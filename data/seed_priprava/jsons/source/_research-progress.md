@@ -232,3 +232,13 @@ Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 2
 - Nový source profil source_underground_sobinov_2026.json obsahuje šest zdrojů: RockShock, Metal-Line, CS MUSIC, Darkzin a koncertní archivy Bandzone I.Z.S. a Aggressive Tyrants.
 - Aktualizovány typové indexy a čítače. Aktuální počty: **48 kapel, 23 míst, 23 akcí 2026, 2 turné**.
 - Skutečné odehrání akce je doloženo jako festivalový termín v archivních katalozích; samostatné post-event potvrzení vystoupení I.Z.S. nebylo nalezeno. Účasti jsou proto evidovány podle zveřejněného programu, nikoli jako individuálně potvrzené odehrání. Produkční import nebyl proveden.
+
+## Doplnění historických důkazních vazeb – Zastávka Mileč a Znouzectnost (2. 12. 2026)
+
+- Ověřena personální a hudební návaznost: Déma a Jožžin ze Zastávky Mileč se podíleli na založení Znouzectnosti v roce 1986; Caine přišel z Kuličkového ložiska; Bowí působil v ZNC později v letech 1988–1989. Znouzectnost hrála také několik písní Zastávky Mileč.
+- Důkazy: profily Bigbítu České televize pro obě kapely, přehled „Plzeň a okolí“ a oficiální chronologie Znouzectnosti.
+- Do `jsons/source/source_band_profiles.json` byly doplněny čtyři samostatné source záznamy. Každý obsahuje důkazní `links[]` k oběma profilům kapel.
+- Oba profily kapel mají doplněné vzájemně odpovídající `sources[]` a zpřesněný historický popis. Samostatné profily a jejich `identity_id` zůstaly oddělené.
+- Přímá strukturovaná vazba Band–Band není v aktuálním SQL schématu definována. Nebyla přidána žádná pole `successor_band_key`, `predecessor_band_key` ani jiná nepodporovaná pole. Metodika `install/seed_research/README.md` byla opravena, aby odpovídala skutečnému SQL modelu.
+- Produkční import nebyl proveden.
+
