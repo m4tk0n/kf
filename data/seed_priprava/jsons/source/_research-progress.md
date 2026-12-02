@@ -2700,3 +2700,16 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Ferat `01018` je rozporuplný: historie jej řadí mezi zrušené, oficiální jednodenní program z 25. 5. 2022 jej uvádí ve čtvrtečním programu. Stav ponechán `announced`, rozpor zaznamenán.
 - Plexis zůstává `announced`: historický line-up jej uvádí, oficiální denní rozpis nikoli. Není nalezen nezávislý doklad skutečného vystoupení.
 - Přidáno 8 event-only profilů `01073–01080` a source `source-basinfirefest-2022-cancelled-lineup`. Čítač kapel zvýšen na 1080. Produkční import neproveden.
+
+
+## Třetí hrana – Nízká úroveň (2022)
+
+- Z profilu Nízké úrovně `00080` byly dohledány čtyři další akce mimo již propojené koncerty s Plexis:
+  - `00366` – Punk Loves The Holiday 2022 (vol. XV), letní scéna pod Chebským mostem, Karlovy Vary, 20. 8. 2022, 16:30, 150 Kč; Vision Days, Plesnivý Fazole, Nízká úroveň, Vypitý Lahváče, Zaseklý stroje.
+  - `00367` – Kozy Fest 2022 (vol. 12), fotbalové hřiště Kozárovice, 6. 8. 2022, zdarma; Totální nasazení, SPS, Deliwery, Nízká úroveň, Brouci na zádech.
+  - `00368` – Cidre punk fest 2022, Moštárna Újezd u Chanovic, 16. 7. 2022, 15:00; Volant, Aqva Silentia, Nízká úroveň, Problems!, Ty Zmrde!, Piknik.
+  - `00369` – River Fest 2022 (vol. 9), Tábořiště u Karla, Český Šternberk, 8. 7. 2022, 17:00; Merlin, Bastard, Vintage Wine, Nízká úroveň, OnlyToo.
+- Nové event-only profily: Vypitý Lahváče `01081`, Deliwery `01082`, Brouci na zádech `01083`, Problems! `01084`, Ty Zmrde! `01085`, Piknik `01086`, Merlin `01087`, Vintage Wine `01088`, OnlyToo `01089`.
+- Nová místa: Letní scéna pod Chebským mostem `00232`, fotbalové hřiště Kozárovice `00233`, Moštárna Újezd u Chanovic `00234`, Tábořiště u Karla `00235`.
+- Bastard `00856` byl doplněn z event-only na profil české kapely z Havířova (vznik 1993, heavy metal/hard rock) podle Darkzin; ID zachováno.
+- Čítače: band 1089, venue 235, event 369. Produkční import neproveden.
