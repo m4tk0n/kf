@@ -1,0 +1,43 @@
+{
+  "type": "source",
+  "key": "source-winter-solstice-eve-2024",
+  "url": "https://majestic.sk/event-detail/65acf90ba2ec3d032c9aa958/?lang=sk_SK",
+  "domain": "majestic.sk",
+  "title": "Winter Solstice Eve 2024 – oficiální klubový program",
+  "source_type": "event_program_and_archive_listing",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-winter-solstice-eve-2024-bratislava",
+      "entity_type": "event",
+      "field_name": "identity",
+      "evidence": "Oficiální stránka Majestic Music Clubu uvádí 21. 12. 2024 od 19:00, venue a hlavní účinkující XIII. století, Orkrist a Galadriel."
+    },
+    {
+      "entity_key": "venue-majestic-music-club",
+      "entity_type": "venue",
+      "field_name": "identity",
+      "evidence": "Oficiální klubová stránka potvrzuje Majestic Music Club, Karpatská 2, Bratislava."
+    },
+    {
+      "entity_key": "band-xiii-stoleti-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Oficiální program uvádí XIII. století jako hlavní hvězdu večera."
+    },
+    {
+      "entity_key": "band-orkrist-sk",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Oficiální program uvádí Orkrist."
+    },
+    {
+      "entity_key": "band-galadriel-sk",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Oficiální program uvádí Galadriel."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": ""
+}
