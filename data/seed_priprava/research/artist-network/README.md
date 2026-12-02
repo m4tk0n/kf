@@ -1714,3 +1714,8 @@ Z archivu Plzeňské hudby bylo doplněno sedm koncertů `00090`–`00096` a tř
 ### P.V.A. – koncertní archiv 2010–2011
 
 Zapsáno osm koncertů `00100`–`00107`, osm profilů účinkujících `00472`–`00479` a pět míst `00074`–`00078`. Adolpho `00462` doplněn o doložený původ a žánr. Žádnej strach je samostatný profil `00479`, odlišný od Žádnej stres `00028`. Další krok: koncerty 2012–2013.
+
+
+### P.V.A. – koncertní archiv 2012–2013
+
+Zapsáno pět koncertů `00108`–`00112`, pět profilů účinkujících `00480`–`00484` a historické místo Vinárna pod věží `00079`. Další krok: koncerty P.V.A. 2016–2024 a festivalový archiv 2010–2024.
