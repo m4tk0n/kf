@@ -1778,3 +1778,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: Bandzone Průser Litvínov (`https://bandzone.cz/pruser?at=info`), Bandzone Průser Bohušovice (`https://bandzone.cz/proosaires`), Darkzin Vagon (`https://collaborate.darkzin.cz/kluby-cesko/vagon/`).
 - Další krok: hledat fotografie, reportáž, video, příspěvek kapely nebo pořadatele z noci 25./26. 6. 2022, který jmenuje Průser a ideálně uvádí sestavu či město. Neprovádět automatické sloučení.
 - Rok 2021 nezačínat; produkční import neproveden.
+
+
+## Brněnecfest XXI 2022 – další primární zdroje a kontrola (2. 12. 2026)
+
+- Punk Floid (`00018`): potvrzeno vlastní stránkou kapely „BRNĚNEC – Brněnec Fest“, s datem 25. 6. 2022 a komentářem po vystoupení.
+- E!E (`00074`): oficiální koncertní archiv uvádí Brněnec fest 25. 6. 2022, 23:30–00:40. Tentýž den je uveden také Kouty fest 17:30–18:20; časový rozestup nevylučuje obě vystoupení.
+- SPS (`00024`): oficiální novinky SPS z 4. 6. 2022 uvádějí 25. 6. Rousínov – RousFest 16:45 a Brněnec – Punkfest 21:00. Dva koncerty jsou časově možné; Brněnec je výslovně uveden.
+- Vision Days (`00011`): nalezen celý oficiální záznam koncertu natočeného na Brněnec fest, zveřejněný 26. 6. 2022.
+- Po zapracování zdrojů je stav 18/19 potvrzených účastí. Jedinou otevřenou položkou je Průser (`00759`), plánovaný 02:20–03:10 dne 26. 6. 2022. Festivalový program prokazuje plánování, nikoli skutečné odehrání.
+- Opraven popis eventu tak, aby odpovídal skutečnému stavu 18/19; odstraněno zastaralé tvrzení, že P.U.M., VHS, Punk Floid a Bez šance jsou stále neověřené.
+- Zdroje: Punk Floid `https://www.punkfloid.com/brnenec-brnenec-fest`; E!E `https://www.eecka.eu/concerts/?year=2022`; SPS `https://sps.litvinoff.cz/_novinky.html`; Vision Days `https://www.youtube.com/watch?v=FcWnYGcb16A`.
+- Produkční import neproveden; rok 2021 nezačínat.
