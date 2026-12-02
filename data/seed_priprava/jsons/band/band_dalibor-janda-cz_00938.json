@@ -1,0 +1,111 @@
+{
+  "type": "band",
+  "id": "00938",
+  "key": "band-dalibor-janda-cz",
+  "identity_id": "00938",
+  "name": "Dalibor Janda",
+  "aliases": [],
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1977,
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://daliborjanda.cz/biografie/"
+    },
+    {
+      "type": "profile",
+      "url": "https://daliborjanda.cz/diskografie/"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1977–současnost",
+    "text": "Český zpěvák, skladatel a kytarista Dalibor Janda, narozený 21. 3. 1953 v Drahotuších u Hranic. Hudební dráhu zahájil v amatérské skupině Pacifik Souls, v roce 1977 se přestěhoval do Prahy a v roce 1978 založil skupinu Prototyp. Od roku 1980 vydával sólové nahrávky; jeho album Hurikán (1986) patří k zásadním titulům kariéry. Vydal 23 alb včetně kompilací."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 1986,
+      "title": "Hurikán",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1990,
+      "title": "Deset prstů pro život",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1992,
+      "title": "Kde jsi",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1994,
+      "title": "Všechno na Mars",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2001,
+      "title": "Někde v zemi nad zemí",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Já se přiznám",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2016,
+      "title": "Někde v zemi nad zemí",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2021,
+      "title": "Moment",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://daliborjanda.cz/biografie/",
+      "note": "Oficiální biografie uvádí narození, začátky s Pacifik Souls, vznik Prototypu, první sólové nahrávky a kariéru.",
+      "role": "primary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "url": "https://daliborjanda.cz/diskografie/",
+      "note": "Oficiální diskografie uvádí alba Moment (2021), Někde v zemi nad zemí (2016), Já se přiznám (2011) a další.",
+      "role": "primary",
+      "supports": [
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen v návaznosti na KilianGang Kemp 2025; účast v tomto festivalu zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
