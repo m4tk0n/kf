@@ -2255,3 +2255,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://www.pivo-jezek.cz/program-dne-jezka-2024/; https://www.pivo-jezek.cz/category/dny-jezka/; https://www.darkzin.cz/shlednute-kapely/xiii-stoleti/.
 - Čítače: band 898, venue 184, event 280, tour 5. Produkční import neproveden.
 - Další krok: Festival malých pivovarů Jihlavska 2024, 20. 7. 2024.
+
+
+## XIII. století – Festival malých pivovarů Jihlavska 2024 (20. 7. 2024)
+
+- Založen event `00281`: **Festival malých pivovarů Jihlavska 2024**, 20. 7. 2024 od 14:00, areál za zdravotním střediskem v Lukách nad Jihlavou; existující venue `00176` znovu použita.
+- Oficiální kalendář městyse Luka nad Jihlavou uvádí vstupné 100 Kč a pět kapel: Jurič Pařil, Withface, Hairy Groupies, ExPáni a XIII. století. Časy jednotlivých setů nejsou uvedeny.
+- Založeny event-only profily `00899` Jurič Pařil, `00900` Withface a `00901` ExPáni. Existující profily XIII. století `00810` a Hairy Groupies `00853` byly znovu použity a doplněny o zdroj.
+- Všech pět účastí zůstává announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://luka22.cz/akce.php?akid=327; https://www.darkzin.cz/mista-cesko/areal-za-zdravotnim-strediskem/; https://www.darkzin.cz/festivaly-cesko/festival-malych-pivovaru-jihlavska/.
+- Čítače: band 901, venue 184, event 281, tour 5. Produkční import neproveden.
+- Další krok: audit dalších archivních koncertů XIII. století v druhé polovině 2024.
