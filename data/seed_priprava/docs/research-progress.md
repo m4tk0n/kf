@@ -425,3 +425,13 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Založen event 00333 a source soubor source-prasakuv-gauc-f1-playland-2016.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2016, index míst a čítače.
 - Počet kapel 981, míst 207, akcí 333, turné 5. Produkční import neproveden.
 - Třetí hrana přes Prasákův Gauč nyní zahrnuje eventy 00329 (Lednová žízeň 2018), 00330 (Bar Pod hodinami 2016), 00331 (TPCA Beat festival 2017), 00332 (Sbírka pro Aleška 2018) a 00333 (F1-Playland 2016).
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – GarageFest 2015
+
+- Nový event 00334: GarageFest Kolín, 13. 6. 2015 od 13:00. Dva nezávislé archivy minulých koncertů na Bandzone (RV4 a Houba) uvádějí stejný festival, datum, místo i Prasákův Gauč v line-upu.
+- Festival je veden jako occurred na základě archivních záznamů minulých koncertů; účast Prasákova Gauče zůstává pouze listed, protože nebyl nalezen samostatný zpětný report nebo fotografie jeho konkrétního setu.
+- Založeno místo Garagefest – garážová kolonie, Kolín 00208; přesná adresa ročníku 2015 a GPS nebyly ověřeny. Současné umístění v Cihelně nelze bez důkazu zpětně přenést na ročník 2015.
+- Založen event 00334 a source soubor source-prasakuv-gauc-garagefest-2015.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2015, index míst a čítače.
+- Počet kapel 981, míst 208, akcí 334, turné 5. Produkční import neproveden.
+- Další otevřené body: přesný termín narozeninového prvního vystoupení Prasákova Gauče na podzim 2014; ověřit, zda kapela skutečně vystoupila na GarageFestu 2015.
