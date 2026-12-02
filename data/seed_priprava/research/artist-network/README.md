@@ -1288,3 +1288,13 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Předběžná verze line-upu obsahovala Totální nasazení, ale pořadatelé jej 3. 6. 2026 nahradili !V.V.Ú.; aktuální line-up byl přepsán podle oficiálního programu.
 - Nové profily 00075–00085: Born2Drill, Jablko znetvořené lidským faktorem, Jet8, 111. Pivní peruť, Psychohlína, Nízká Úroveň, The Cloverhearts, Rumkicks, Total Chaos, The Mistakes a Funus Band. Funus Band je historická etapa stejné identity jako JZLF (00076), ale má samostatný profil.
 - Zdrojový profil `source_izs_kravin_fest_2026.json` obsahuje osm zdrojů. Nové počty: 85 kapel, 25 míst, 25 eventů 2026, 2 turné. Hloubka I.Z.S. → festival → JZLF → Funus Band = 3. Produkční import neproveden.
+
+
+## Funkce šroubu – nový profil a historické vazby (2. 12. 2026)
+
+- Založen profil **Funkce šroubu (00086)**: česká hardcore-punková/punkrocková kapela z Blatné, vznik na jaře 1997. Profil obsahuje historii, ověřený první koncert 19. 9. 1997 ve staré škole v Buzicích, rané a pozdější personální změny a doloženou diskografii.
+- Zdroje potvrzují, že kapela vznikla pod názvem **Incident** a na jaře 1998 se přejmenovala na Funkci Šroubu. Incident zatím není veden jako samostatný profil: dostupné podklady popisují raný název, ale je třeba samostatně ověřit, zda pod ním proběhlo veřejné vystoupení, než se případně založí historická entita.
+- Historické personální vazby: kytarista Bafalo přišel z kapely **Kašel**; Ymrich alias Strachy byl spojen s **Kroužek kolečko**. Na prvním koncertě 19. 9. 1997 v Buzicích hrály také **Kašel** a **Fléglův Syndrom**. Tyto názvy jsou evidovány jako otevřené uzly k ověření a propojení; nebyly vytvářeny neověřené profily ani koncertní eventy.
+- Diskografie doplněna o demo *Dobrý den* (1999), šestipísňový singl (2002), alba *Nepřipadá vám někdy?* (2003), *Divim se divim...* (2005), *Čert ho vem* (2009), *Řev* (2017), kompilaci *Den přeslavný* (2009) a vinylovou reedici *Nepřipadá vám někdy?* (2023).
+- Bandzone a Darkzin dokládají další koncertní výskyty, například Hejbni Kostrou! Fest 2024 (Třebíč), Punkáči v Exilu 2023 (Ústí nad Labem), Riot over River 2023 (Praha) a akce v letech 2025–2027. Tyto položky zůstávají kandidáty pro samostatné ověření eventu, místa a kompletního line-upu; do event seedu zatím nebyly zapsány.
+- Zdroje jsou uloženy v `jsons/source/source_funkce_sroubu_2026.json`. Nový profil je 00086; index a čítač kapel synchronizovány na 86. Další krok větve: ověřit koncertní historii Funkce šroubu, zejména koncerty s Kašlem a Fléglovým Syndromem, a prověřit samostatný profil historického názvu Incident. Produkční import neproveden.
