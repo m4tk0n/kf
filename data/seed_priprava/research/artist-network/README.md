@@ -2046,3 +2046,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktualizovány profily F.O.S.GEN. `00514`, TOSH! `00107` a Švagrův Punk `00429`. Švagrův Punk je nová prioritní větev.
 - Konání akce je potvrzeno, účast jednotlivých kapel zůstává `announced`.
 - Produkční import neproveden.
+
+
+## Staré pušky – festivaly 2024/2025 a koncert 17. 1. 2025 (2. 12. 2026)
+
+- `00186` Staré pušky festival 2024 (vol.1), 12.–13. 7. 2024, Hlučínská Štěrkovna; dohledaný program 14 kapel. Uskutečnění potvrzuje výroční zpráva SAK Hlučín, jednotlivé sety zůstávají announced.
+- `00187` Staré pušky festival 2025 (vol.2), 11.–12. 7. 2025, Hlučínské jezero – Terasa / Hlučínská Štěrkovna; dohledaný program 12 kapel. Archiv města potvrzuje proběhnutí; Nežfaleš potvrzuje vlastní set 12. 7. 2025.
+- `00188` Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ, 17. 1. 2025, Národní dům, Ústí nad Labem; Bandzone uvádí časy setů pěti kapel včetně Starých pušek. Bez post-event důkazu zůstává event_status unknown.
+- Nové profily `00583` Ramones Bratislava, `00584` Copycats, `00585` Žádný Ostych, `00586` Frankie & The Deadbeats; nové místo `00132` Národní dům. Copycats a Žádný Ostych zůstávají unclassified kvůli nedostatku identifikačních údajů. Sólová Stará Puška `00025` je samostatná entita.
+- Další krok: ověřit Brněnecfest 5. 7. 2025, Slánský Valník 22.–24. 8. 2025 a další koncerty Starých pušek v roce 2025; následně doplnit archiv 2024 mimo festival.
