@@ -1,0 +1,134 @@
+{
+  "type": "event",
+  "id": "00349",
+  "tour_id": null,
+  "key": "event-starak-fest-2022-ricany-radosovice-2022-08-12",
+  "name": "Starák Fest 2022 (vol. 18)",
+  "event_type": "festival",
+  "date": "2022-08-12",
+  "date_from": "2022-08-12",
+  "date_to": "2022-08-13",
+  "city": "Říčany",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00218",
+  "venue_key": null,
+  "price": "299 Kč",
+  "time_start": "16:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00646",
+      "band_key": "band-vypsana-fixa-cz",
+      "name": "Vypsaná fiXa",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00997",
+      "band_key": "band-prago-union-event-only-starak-2022",
+      "name": "Prago Union",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00128",
+      "band_key": "band-zputnik-cz",
+      "name": "Zputnik",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00998",
+      "band_key": "band-move-breakers-event-only-starak-2022",
+      "name": "Move Breakers",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00996",
+      "band_key": "band-acid-row-event-only-starak-2022",
+      "name": "Acid Row",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-08-12/2022-08-13",
+    "text": "Dvoudenní Starák Fest (vol. 18) na Starém koupališti v Radošovicích u Říčan. Archivní detail uvádí začátek v 16:00, vstupné 299 Kč a mezi účinkujícími Vypsanou fiXu, Prago Union, Plexis, Zputnik, Move Breakers a Acid Row, dále další nejmenované kapely. Line-up v tomto záznamu zachycuje všechny výslovně jmenované interprety, nikoli neznámé položky „a další“."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/starak-fest-2022-vol-18-/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/starak-fest-2022-vol-18-/",
+      "note": "Archivní detail uvádí termín 12.–13. 8. 2022, Staré koupaliště – Radošovice, začátek 16:00, vstupné 299 Kč a jmenované účinkující.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Archivní zdroj uvádí také další nejmenované kapely; do line-upu nejsou domýšleny.",
+    "Konkrétní den vystoupení Plexis v rámci dvoudenního festivalu není doložen.",
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
