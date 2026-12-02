@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Rekonstrukce Punk Island vol. 1 (2002) z dobového reportu Új Szó; denní zařazení pěti kapel a zdrojové vazby doplněny. Punk Island vol. 2 (2003) má úplný plakátový program 38 kapel.
+- **Dokončená pracovní jednotka:** Rekonstrukce Punk Island vol. 1 (2002) doplněna o uživatelský přepis plakátu: 28 kapel, 14 v pátek a 14 v sobotu, vstupné 250/400 SKK a pivo 15 SKK. Dobový report Új Szó uvádí 27 kapel; rozpor je zachován. Sedm nových profilů založeno a 21 existujících profilů propojeno. Punk Island vol. 2 (2003) má úplný plakátový program 38 kapel.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Punk Island vol. 1 (2002) → Zóna A → Pohoda 2002 (Trenčín, 20. 7. 2002). Doložena návazná akce s účastí Zóny A a Slobodné Európy; event a historické venue čekají na založení po zpracování kompletního programu. Paralelně zůstává otevřeno 19 neidentifikovaných jmen z Punk Islandu 2002.
+- **Aktivní větev:** Punk Island vol. 1 (2002) → Zóna A → Pohoda 2002 (Trenčín, 20. 7. 2002). Doložena návazná akce s účastí Zóny A a Slobodné Európy; event a historické venue čekají na založení po zpracování kompletního programu. Punk Island vol. 1 (2002) má nyní kompletní uživatelem přepsaný plakátový program 28/28; počet 27 v dobovém reportu zůstává samostatným rozporným údajem.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Založit samostatný event **Pohoda 2002 (19.–20. 7. 2002, Trenčín)** a historické venue „Areál Pod Sokolicami + Výstavisko TMM“ po zpracování úplného více-scénového programu z oficiálního archivu. Následně pokračovat dalšími doloženými koncertními vazbami Zóny A a Slobodné Európy do hloubky 3 hran; poté se vrátit k 19 neidentifikovaným kapelám Punk Islandu 2002 a ročníku 2004.
+Pokračovat aktivní větví **Zóna A → Pohoda 2002**: zpracovat kompletní více-scénový hudební program oficiálního archivu, deduplikovat všechny účinkující, poté založit samostatný event a historické venue „Areál Pod Sokolicami + Výstavisko TMM“ v Trenčíně. Nezaměnit jej s letištním areálem používaným od roku 2004. Následně pokračovat dalšími doloženými koncertními vazbami Zóny A a Slobodné Európy do hloubky 3 hran; poté navázat otevřenými ročníky Punk Island 2004.
 
 
 ## Pravidla pokračování
@@ -603,3 +603,15 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Oficiální archiv Pohody 2002 uvádí Zónu A a Slobodnou Európu v programu Kofola stage; dobový report Frenky.sk potvrzuje pořadí vystoupení: nejprve Slobodná Európa, poté Zóna A. Oficiální archiv Zóny A samostatně potvrzuje její vystoupení 20. 7. 2002.
 - Aktualizovány profily Zóna A `00185` a Slobodná Európa `00051` a založen source profil `source_pohoda_2002.json`. Nový event ani venue zatím nebyly vytvořeny: je nutné převést kompletní více-scénový program z oficiálního archivu a samostatně ověřit identitu historického areálu Pod Sokolicami + Výstavisko TMM; festival se v roce 2004 přesunul na letiště, proto se areály nesmějí sloučit.
 - Další krok: založit samostatný event Pohoda 2002 a historické venue po kontrole kompletního programu a duplicity; následně pokračovat dalšími doloženými koncertními vazbami Zóny A a Slobodné Európy v rámci hloubky 3 hran.
+
+
+## Punk Island vol. 1 – úplný program z uživatelského přepisu plakátu (2. 12. 2026)
+
+- Uživatel dodal denní přepis plakátu pro 19.–20. 7. 2002. Obsahuje 28 kapel: 14 v pátek a 14 v sobotu. Plakátové rozdělení je uloženo v `event/2002-07-19_punk-island-vol-1_dobrohost_00045.json` v `bands[].day`; plakát je rozhodující pro ohlášený program.
+- Vstupné: 250 SKK na den, 400 SKK na oba dny; pivo 15 SKK. Cena vstupného je v poli `price`, cena piva v popisu akce.
+- Dobový report Új Szó z 26. 7. 2002 uvádí 27 účinkujících a jmenuje osm kapel; počet 27 versus 28 plakátových položek je zachován jako rozpor, nikoli sjednocen odhadem.
+- Připojeno 28 profilů. Nové profily: Pandana `00269`, Bez Identity `00270`, Disident `00271`, Plus Mínus `00272`, Wärters Schlechte `00273`, Toy Pištoľs `00274` a VERDIKT-P `00275`. Ostatní kapely byly propojeny s již existujícími profily; Prosectura `00184` je nyní zařazena podle plakátového přepisu, nikoli podle citace jejího zpěváka v reportu.
+- U Plus Mínus byl zachován slovenský původ (vznik v Bratislavě), přestože se kapela v daném období přesouvala do Prahy. VERDIKT-P je slovenská kapela z Nitry; písmeno P je součást názvu, nikoli označení Polska. Wärters Schlechte je německá kapela a její historická varianta názvu „Waerters Schlechte“ je doložena archivem Zóny A.
+- Zdrojový profil `source_punk_island_2002.json` obsahuje samostatný záznam uživatelského přepisu plakátu a vazby na event i všech 28 kapel. U všech 21 již existujících účinkujících byly doplněny zdrojové poznámky; sedm nových profilů obsahuje úplnou strukturu a dostupné ověřené údaje.
+- Čítače: 275 kapel, 37 míst, 45 akcí, 2 turné. Event `00045` a venue `00037` zachovány. Produkční import neproveden.
+- Další krok: pokračovat aktivní větví Pohoda 2002 a kompletním více-scénovým programem, jak je uvedeno výše.
