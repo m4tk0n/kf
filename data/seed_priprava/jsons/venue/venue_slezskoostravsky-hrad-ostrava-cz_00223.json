@@ -1,0 +1,45 @@
+{
+  "type": "venue",
+  "id": "00223",
+  "key": "venue-slezskoostravsky-hrad-ostrava-cz",
+  "name": "Slezskoostravský hrad",
+  "city": "Ostrava",
+  "country": "CZ",
+  "address": "Hradní 1/10, Ostrava, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.slezskoostravskyhrad.cz/"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://goout.net/cs/barrak-music-hrad-the-exploited%2Bgbh%2Bdalsi/szheldt/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Historický hradní areál v Ostravě, místo konání festivalu PUNK!!! v rámci Barrák music hrad 2022."
+  },
+  "sources": [
+    {
+      "url": "https://goout.net/cs/barrak-music-hrad-the-exploited%2Bgbh%2Bdalsi/szheldt/",
+      "note": "GoOut uvádí Slezskoostravský hrad, adresu Hradní 1/10, Ostrava.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    },
+    {
+      "url": "https://www.barrak-club.cz/en/program/905-punk-barrak-music-hrad-2022",
+      "note": "Oficiální pořadatel uvádí PUNK!!! - Barrák Music Hrad 2022 na Slezskoostravském hradě.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
