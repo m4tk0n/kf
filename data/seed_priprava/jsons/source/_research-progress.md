@@ -2200,3 +2200,19 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://rocksound.cz/2023/10/01/tolenstein-fest-2023-alternativni-festival-v-mystickem-prostredi/; https://www.motorkari.cz/motoakce/akce/?aid=14809; https://www.vysocina.eu/turisticke-cile/zricenina-hradu-dalecin; https://www.jednoustopouceskem.cz/listing/hrad-dalecin/.
 - Čítače: band 885, venue 181, event 274, tour 5. Produkční import neproveden.
 - Další krok: audit již existujících eventů 00263, 00264, 00265 a 00266; nepřidávat duplicity.
+
+
+## Uzavření koncertního průchodu XIII. století – rok 2023
+
+- Prověřeny existující eventy `00263` Svitavy 13. 10., `00264` Ostrava Garage 21. 10., `00265` Futurum 17. 11. a `00266` Prague Death Mass 27.–28. 10. 2023.
+- U eventů `00263`, `00264` a `00265` zůstávají účasti announced: nové vyhledávání nepřineslo individuální post-event důkaz; oficiální či archivní programy dokládají plánované termíny. Event `00266` již obsahuje post-event report, který potvrzuje XIII. století a většinu účinkujících; čtyři kapely zůstávají announced podle původní poznámky.
+- Další kandidáti z archivu kapely pro rok 2023 jsou v seedu nebo byly vyhodnoceny jako přesunuté; prosincový MC Fabrika 2. 12. 2023 nebyl založen jako samostatný event.
+
+## XIII. století – MC Fabrika, České Budějovice (3. 2. 2024)
+
+- Založen event `00275`: **XIII. Století – České Budějovice 2024**, MC Fabrika (venue `00015`), 3. 2. 2024 ve 20:00, vstupné 390 Kč předprodej.
+- Archivní detail MC Fabrika/Darkzin je aktualizován k 25. 12. 2023 a uvádí termín 3. 2. 2024. Starší záznam 2. 12. 2023 je podle předchozího ověření oficiálního kalendáře klubu přesunut na únor; nevytvářet duplicitní event v roce 2023.
+- Účast XIII. století zůstává announced, protože nebyl nalezen individuální post-event důkaz.
+- Zdroj: https://www.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ceske-budejovice-2024/; oficiální identita a adresa klubu: https://www.mcfabrika.cz/.
+- Čítače: band 885, venue 181, event 275, tour 5. Produkční import neproveden.
+- Další krok: koncertní kandidáti XIII. století v roce 2024, začít 8. 3. Havlíčkův Brod.
