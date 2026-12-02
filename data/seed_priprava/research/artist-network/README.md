@@ -2851,3 +2851,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oprava ID: event `00298` již náleží Festivalu malých pivovarů Jihlavska 2025, proto byl koncert Baby Secondhand 3. 3. 2023 přečíslován na `00303`. Číselné indexy a čítače jsou aktualizovány; čítače nyní band 955, venue 194, event 303, tour 5.
 - Další krok: dokončit archivní koncerty 2016–2019, pak rozpracovat ostatní účinkující SOS Festu 2024. Roky 2020–2022 vynechat podle zadání; žádný produkční import.
 - Zdroje: https://www.opavskysvetkultury.cz/b-ezen-2023.html; https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2023/hlaska-3-2023/hlaska_03_2023.pdf#page=26; https://www.mcfabrika.cz/akce/tragedis-baby-secondhand-a-rambanbam; https://plzenskahudba.cz/kapely.php?detail=6181; https://kcjitka.cz/akce/blackout-vol-3/; https://www.mkzjes.cz/sos-fest-vol.-ix/; https://obecostruzna.cz/obec/p108-sos-fest-vol-ix.
+
+
+## Baby Secondhand – Plzeň, Divadlo pod lampou (16. 4. 2016)
+
+- Založen event `00304`: **Baby Secondhand, S.V.Z. a The Jokers – Plzeň 2016**, 16. 4. 2016 od 21:00, Divadlo pod lampou (existující venue `00013`). Vstupné 100 Kč předprodej / 120 Kč na místě.
+- Plzeňská hudba uvádí akci v archivu „Odehrané koncerty“ a jmenuje kompletní program: Baby Secondhand, S.V.Z. a The Jokers. Stejný záznam je uveden také v archivu místa Divadlo pod lampou. Všechny tři účasti jsou confirmed_performed.
+- Založeny profily `00956` S.V.Z. (Klatovy, punk; vznik a diskografie zatím neověřeny) a `00957` The Jokers (Plzeň, punk rock; vznik a diskografie zatím neověřeny). Baby Secondhand `00606` a Divadlo pod lampou `00013` znovu použity.
+- Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181; https://plzenskahudba.cz/mista.php?detail=15; https://plzenskahudba.cz/kapely.php?detail=326; https://plzenskahudba.cz/kapely.php?detail=225; https://bandzone.cz/svz; https://bandzone.cz/thejokers.
+- Čítače: band 957, venue 194, event 304, tour 5. Produkční import neproveden.
+- Další krok: pokračovat dvěma koncerty Baby Secondhand v roce 2017 (22. 4. a 28. 10.) v Divadle pod lampou; ověřit úplné line-upy, případné další zdroje a deduplikovat proti event indexu 2017.
