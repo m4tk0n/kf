@@ -1623,3 +1623,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00152`: Klubovna Kluziště Katovice. Přesná ulice, GPS, čas a vstupné nebyly v dostupných zdrojích uvedeny, proto zůstávají null.
 - E!E je confirmed_performed; Tragedis zůstává announced.
 - Source profil: `source_ee_tragedis_katovice_2022.json`. Produkční import neproveden.
+
+
+## XV. Punk Fest – Chlístov (2. 12. 2026)
+
+- Event `00237`: XV. Punk Fest, 1.–2. 7. 2022, Pod Chlístovskou skalou, Chlístov u Havlíčkova Brodu (`00153`). Dvě položky Bandzone se stejným názvem a termínem byly sloučeny do jednoho festivalu.
+- Hlavní detail uvádí 15 účinkujících včetně Našrot, The Exploited, Los Fastidios, Starts, Human DogFood, PURGEN, SPS, Just War, HNF, Konflikt, VT Marvin, Totální nasazení, Zeměžluč, Aggressive Tyrants a E!E. Druhá položka doplňuje Projekt-X. Text uvádí i další nejmenované účinkující, takže line-up zatím není úplně uzavřen.
+- E!E je confirmed_performed podle archivu proběhlých koncertů; ostatní účasti zatím announced.
+- Nové venue `00153`: Pod Chlístovskou skalou, Chlístov; přesná uliční adresa a GPS nejsou uvedeny.
+- Nové profily `00784` Starts (DE, event-only), `00785` Human DogFood (FR, event-only), `00786` Projekt-X (Havlíčkův Brod, thrash metal) a `00787` HNF (event-only, identita neověřena).
+- Source profil: `source_xv_punk_fest_2022_chlistov.json`. Produkční import neproveden.
