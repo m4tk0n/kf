@@ -18,11 +18,23 @@
   "time_end": null,
   "bands": [
     {
-      "id": "00514",
-      "band_key": "band-fosgen-cz",
+      "id": "00250",
+      "band_key": "band-davova-psychoza-sk",
       "role": "performer",
       "order": 1,
       "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
       "day": null,
       "time_start": null,
       "time_end": null,
@@ -32,7 +44,7 @@
   ],
   "description": {
     "period": "2025-11-07",
-    "text": "Koncertní program uvádí Davovou psychózu a F.O.S.GEN. v pardubickém Žlutém psu. F.O.S.GEN. je uložen jako ohlášený/pozvaný účinkující; samostatné potvrzení skutečného vystoupení zatím není k dispozici."
+    "text": "Koncertní program uvádí Davovou psychózu a F.O.S.GEN. v pardubickém Žlutém psu. F.O.S.GEN. je uložen jako ohlášený/pozvaný účinkující; samostatné potvrzení skutečného vystoupení zatím není k dispozici. Programový archiv uvádí Davovou psychózu a F.O.S.GEN. jako účinkující. Davová psychóza je propojena na profil 00250, který obsahuje oficiální web a novější diskografické údaje; v seedu existuje také starší duplicitní profil 00063, jehož sloučení zůstává samostatným úkolem."
   },
   "urls": [
     {
@@ -59,6 +71,7 @@
   "verification_level": "announced_program",
   "checked_at": "2026-12-02",
   "notes": [
-    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření.",
+    "Davová psychóza propojena přes profil 00250; starší duplicitní profil 00063 nebyl automaticky sloučen. Vazba zůstává announced."
   ]
 }
