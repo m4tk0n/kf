@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "id": "01073",
+  "key": "band-p-o-d-event-only",
+  "identity_id": "01073",
+  "name": "P.O.D.",
+  "aliases": [],
+  "city": null,
+  "country": null,
+  "country_code": null,
+  "formed": null,
+  "genres": [],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/historie-festivalu/historie-basinfirefest/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Event-only profil interpreta P.O.D., uvedeného v historickém přehledu plánovaných účinkujících Basinfirefestu 2021+2022 a následně výslovně zařazeného mezi zrušená vystoupení. V této větvi nejsou domýšleny další identifikační údaje."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/historie-festivalu/historie-basinfirefest/",
+      "note": "Historie Basinfirefestu uvádí P.O.D. v seznamu zrušených vystoupení pro ročník 2021+2022.",
+      "role": "secondary",
+      "supports": [
+        "event_participation",
+        "cancellation"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.75,
+  "verification_level": "archived_cancellation_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Zrušené vystoupení – nepočítat jako odehraný koncert."
+  ]
+}
