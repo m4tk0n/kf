@@ -2312,3 +2312,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://www.metromusic.cz/program/xiii-stoleti-6/; https://www.mestohudby.cz/calendar/metro-music-bar/event-26760; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-brno-2025/.
 - Čítače: band 908, venue 185, event 288, tour 5. Produkční import neproveden.
 - Další krok: kompletní průchod koncertním archivem XIII. století za rok 2025.
+
+
+## XIII. století – koncerty únor/březen 2025 (22. 2.–15. 3. 2025)
+
+- Event `00289`: **XIII. Století – České Budějovice 2025**, 22. 2. 2025 od 19:30, MC Fabrika (venue `00015`), vstupné 490 Kč předprodej. Účast zůstává announced.
+- Event `00290`: **XIII. Století – Ostrava 2025**, 13. 3. 2025 od 20:00, Klub Barrák (venue `00098`), vstupné 450 Kč předprodej. Účast zůstává announced.
+- Event `00291`: **Gothic rock koncert 2025**, 15. 3. 2025, klub OKO (venue `00182`), line-up Výsměch?, XIII. století a Stoker. Pořadatelský článek uvádí večer od 19:00 a sety 20:00–20:40, 21:00–22:30 a 23:00–23:40; archivní detail uvádí začátek 20:00. Rozpor mezi otevřením/začátkem večera a prvním setem je zachován.
+- Založen profil Stoker `00909`: brněnská gothic-rocková kapela, vznik 2009, diskografie Stoker Demo (2011), Haunted (2017), The Hunger (2021). Existující profily Výsměch? `00811` a XIII. století `00810` znovu použity.
+- Všech pět účastí v těchto třech akcích zůstává announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ceske-budejovice-2025/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ostrava-2025/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/gothic-rock-koncert-2025/; https://kluboofkatv.cz/havlickobrodske-oko-se-15-brezna-prenese-do-xiii-stoleti/; https://stoker.cz/; https://bandzone.cz/stoker?at=info.
+- Čítače: band 909, venue 185, event 291, tour 5. Produkční import neproveden.
+- Další krok: pokračovat dalšími archivními akcemi XIII. století v roce 2025 od Kamenité Čas rock festu 30.–31. 5. a koncertu na Špilberku 5. 6.
