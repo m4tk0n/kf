@@ -2637,3 +2637,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part9.json`; aktualizovány indexy, profil Plexis a čítače.
 - Čítače: band 1013, venue 221, event 352, tour 5. Konkrétní den setu Plexis a post-event potvrzení zůstávají nedoloženy.
 - Další krok: Basinfirefest 2022 (23.–26. 6.) a následně další archivní koncerty Plexis.
+
+
+## Plexis – Basinfirefest 2022 (23.–26. 6. 2022)
+
+- Zapsán event `00353`: Basinfirefest 2020 + 2021 + 2022, hřiště Spálené Poříčí `00222`, Spálené Poříčí 510, 23.–26. 6. 2022, začátek 12:00.
+- Oficiální rozpis jednodenních vstupenek z 25. 5. 2022 rozděluje 52 kapel po dnech: čtvrtek Belphegor, Blind Guardian, Bohemyst, Booters, Cocotte Minute, Debustrol, Epica, Ferat, Frog Leap, S.A.S., Suicide Silence, Symphony X; pátek Annisokay, Asmodeus, E!E, Ektomorf, Exorcizphobia, Gaia Mesiah, Grave Digger, Hentai Corporation, Hypnos, Rotting Christ, Satisfucktion, Saxon, Stellaris, XIII. Století; sobota Acid Row, Čad, Death To All, Gutalax, Infected Rain, Locomotive, Malignant Tumour, Nahum, Rolo Tomassi, Silent Generation, Steve 'n' Seagulls, Tublatanka, Van Canto, Vltimas; neděle Dog Eat Dog, Et Moriemur, Heilung, InnerSphere, Jinjer, Moonspell, Obscura, Sodom, SPS, Silent Stream of Godless Elegy, Welicoruss, Záviš.
+- Historický archiv Darkzin a individuální gigografie Plexis uvádějí také Plexis, avšak oficiální denní rozpis pořadatele je neuvádí. Plexis je proto připojeno bez dne jako `announced`, nikoli confirmed_performed.
+- Celkem 53 vazeb Band–Event; u 52 kapel jsou přiřazeny dny podle oficiálního rozpisu, ale odehrání jednotlivých setů není tímto rozpisem potvrzeno.
+- Přidáno místo `00222`, event `00353`, 36 nových profilů účinkujících `01014–01050` (ID `01037` je vynecháno, protože Dog Eat Dog již existuje jako `00696`), source `source_plexis_concert_branch_2022_part10.json`; Acid Row `00996` doplněno z event-only na profil s ověřeným původem, rokem vzniku a žánrem.
+- Čítače: band 1050, venue 222, event 353, tour 5. Produkční import neproveden.
+- Další krok: dohledat post-event potvrzení Plexis a prověřit další koncerty Plexis v roce 2022; hloubka větve max. 3 hrany.
