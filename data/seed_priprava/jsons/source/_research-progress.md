@@ -1534,3 +1534,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Místo je existující Kulturní dům Zábřeh `00142`; žádná duplicita venue.
 - Stav eventu zůstává unknown, protože program a předkoncertní zprávy neprokazují skutečné odehrání.
 - Source profil: `source_festak_pro_ukrajinu_2022.json`. Produkční import neproveden.
+
+
+## Lucky Pery – Punk Floid, Tragedis a Do řady! (2. 12. 2026)
+
+- Event `00226`: Punk Floid + Tragedis + Do řady!, 2. 4. 2022, Lucky Pery club, Jindřichův Hradec (`00144`). Oficiální archiv Punk Floid a archiv Darkzin potvrzují datum, místo a všechny tři kapely.
+- Nové venue `00144`: Lucky Pery club, 9. května 256, 377 01 Jindřichův Hradec II, GPS 49.1537985, 14.9975952, kapacita přibližně 250. Adresu potvrzují Firmy.cz, GoOut a Darkzin; Bandzone uvádí alternativní adresní zápis Rezkova 256, který zůstává otevřený.
+- Časy ani vstupné nebyly v použitých zdrojích doloženy. Účasti zůstávají announced; post-event potvrzení chybí.
+- Source profil: `source_lucky_pery_2022.json`. Produkční import neproveden.
