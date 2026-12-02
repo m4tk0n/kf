@@ -39,5 +39,76 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Úplný line-up prvního ročníku se zatím nepodařilo dohledat; zapsána jsou pouze tři potvrzená jména."
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2002-ujszo",
+    "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+    "domain": "ujszo.com",
+    "title": "Kinek kell ma egy sziget? – report z I. Punk Islandu",
+    "source_type": "historical_event_report",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-1-dobrohost-2002",
+        "entity_type": "event",
+        "field_name": "date;period;venue;bands",
+        "evidence": "Dobový report potvrzuje dvoudenní festival 19.–20. 7. 2002 na fotbalovém hřišti v Doborgazu, přibližně 1 200 návštěvníků a 27 účinkujících; jmenovitě uvádí osm kapel."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Zóna A je jmenována mezi hlavními vystupujícími."
+      },
+      {
+        "entity_key": "band-aurora-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Auróra je jmenována mezi hlavními vystupujícími."
+      },
+      {
+        "entity_key": "band-nvu-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "N.V.Ú. je výslovně jmenována jako česká kapela, která na festivalu vystoupila."
+      },
+      {
+        "entity_key": "band-speichelbroiss-de",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Speichelbroiss je jmenována mezi kapelami sobotního programu."
+      },
+      {
+        "entity_key": "band-konflikt-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Konflikt je jmenován mezi kapelami sobotního programu."
+      },
+      {
+        "entity_key": "band-romeo-verzik-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Rómeo Vérzik je jmenována mezi kapelami sobotního programu."
+      },
+      {
+        "entity_key": "band-sodn-dan-si",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Sodn Dan je jmenován mezi kapelami sobotního programu."
+      },
+      {
+        "entity_key": "band-frustkiller-de",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Frustkiller je jmenována mezi kapelami sobotního programu."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2002-07-26",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Článek uvádí celkový počet 27 kapel, ale nejmenuje kompletní line-up. Prosektura je zastoupena citací jejího zpěváka; bez přímého potvrzení není připojena k eventu."
   }
 ]
