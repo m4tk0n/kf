@@ -155,7 +155,7 @@
   {
     "type": "source",
     "key": "source-punk-island-2003-punkgen-photos",
-    "url": "https://punkgen.sk/fotky.php?year=2003",
+    "url": "https://www.punkgen.sk/fotky.php?album=206",
     "domain": "punkgen.sk",
     "title": "Punkgen – fotogalerie 2003",
     "source_type": "historical_photo_archive",
@@ -166,6 +166,24 @@
         "entity_type": "event",
         "field_name": "date;venue",
         "evidence": "Fotogalerie uvádí 25. 7. 2003 Punk Island II, zatímco oficiální koncertní archivy Zóny A a Totálního nasazení a Setlist.fm uvádějí 18.–19. 7. 2003."
+      },
+      {
+        "entity_key": "band-dph-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Fotogalerie Punk Island II obsahuje fotografie výslovně popsané jako DPH; dokládá účast kapely na ročníku, ale neřeší rozpor v datu galerie."
+      },
+      {
+        "entity_key": "band-konflikt-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Fotogalerie Punk Island II obsahuje fotografii výslovně popsanou jako Konflikt."
+      },
+      {
+        "entity_key": "band-odpad-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Fotogalerie Punk Island II obsahuje fotografie výslovně popsané jako Odpad; dokládá účast kapely na ročníku, ale neřeší rozpor v datu galerie."
       }
     ],
     "url_hash": null,
@@ -173,7 +191,7 @@
     "accessed_at": "2026-12-02",
     "http_status": null,
     "content_hash": null,
-    "notes": "Datumová neshoda zůstává otevřená."
+    "notes": "Pět fotografií z alba má popisky DPH, Konflikt a Odpad. Tím se potvrzují tyto tři účinkující (Konflikt již byl evidován). Nadpis alba uvádí 25. 7. 2003, zatímco Setlist.fm, Punk Portál, předfestivalové oznámení a koncertní archivy potvrzují 18.–19. 7. 2003. Fotogalerie sama neumožňuje rozhodnout, zda je 25. 7. chybným datem, datem zveřejnění nebo dalším termínem."
   },
   {
     "type": "source",
