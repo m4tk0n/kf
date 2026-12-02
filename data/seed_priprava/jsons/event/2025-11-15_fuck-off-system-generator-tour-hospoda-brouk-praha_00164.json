@@ -1,0 +1,64 @@
+{
+  "type": "event",
+  "id": "00164",
+  "tour_id": null,
+  "key": "event-fuck-off-system-generator-tour-hospoda-brouk-praha",
+  "name": "Fuck Off System Generator Tour",
+  "event_type": "concert",
+  "date": "2025-11-15",
+  "date_from": "2025-11-15",
+  "date_to": "2025-11-15",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00112",
+  "venue_key": "venue-hospoda-brouk-praha",
+  "price": null,
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2025-11-15",
+    "text": "Koncertní listing uvádí F.O.S.GEN. v programu s Fogi & S. P., Antistress, Interpunkce a Riot Chaos; set F.O.S.GEN. je uveden 19:45–20:15. Kapela byla ohlášeným účinkujícím; skutečné odehrání setu zatím není samostatně potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event",
+      "url": "https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour",
+      "role": "secondary",
+      "note": "Detail akce uvádí datum, Hospodu Brouk, F.O.S.GEN. a set 19:45–20:15, další kapely a novou sestavu.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.85,
+  "verification_level": "announced_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+  ]
+}
