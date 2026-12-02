@@ -5,16 +5,24 @@
   "identity_id": "00596",
   "name": "M3ta",
   "aliases": [],
-  "city": null,
-  "country": null,
-  "formed": null,
-  "genres": [],
+  "city": "Třebíz",
+  "country": "CZ",
+  "formed": 2012,
+  "genres": [
+    "pop punk",
+    "punk"
+  ],
   "classification": "unclassified",
-  "urls": [],
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/m3ta"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Název M3ta je uveden na oficiálním plakátu 26. ročníku festivalu Valník 2025. Další identifikační a profilové údaje zatím nebyly v této výzkumné větvi doplňovány."
+    "period": "2012-",
+    "text": "Kapela M3ta z Třebíze, založená na jaře 2012. Bandzone historie uvádí první koncert po obnovení sestavy na konci července 2018 na domácím Let's GO festu; sestava od zimy 2021: Radim Křivánek, David Záruba, Honza Miženko a Ondřej Bednár. V programu Eger Festu 2021+2022 dne 21. 5. 2022 je uvedena jako účinkující."
   },
   "first_concert": null,
   "discography": [],
@@ -22,13 +30,21 @@
     {
       "url": "https://valnik.cz/slansky-open-air-festival-valnik-2025/",
       "note": "Oficiální plakát Valníku 2025 uvádí kapelu mezi účinkujícími."
+    },
+    {
+      "url": "https://bandzone.cz/m3ta",
+      "note": "Profil M3ta uvádí Třebíz, vznik na jaře 2012, historii sestavy a žánry pop/punk."
+    },
+    {
+      "url": "https://bandzone.cz/koncert/521751-2022-05-21-m3ta-park-u-reky",
+      "note": "Detail Eger Festu 2022 uvádí M3ta v line-upu 21.–22. 5. 2022."
     }
   ],
   "status": "pending",
-  "confidence": 0.55,
-  "verification_level": "event_listing_only",
+  "confidence": 0.93,
+  "verification_level": "bandzone_profile_and_event_detail",
   "checked_at": "2026-12-02",
   "notes": [
-    "Doložena pouze účast v programu Valník 2025; profilové údaje neodvozovat z názvu."
+    "Profil M3ta je nyní identifikován jako kapela z Třebíze; nejde o pouhý neidentifikovaný název z festivalového plakátu."
   ]
 }
