@@ -1,0 +1,159 @@
+{
+  "type": "event",
+  "id": "00227",
+  "tour_id": null,
+  "key": "event-ee-35-let-2022-pribram-junior-klub",
+  "name": "35 let E!E",
+  "event_type": "festival",
+  "date": "2022-05-07",
+  "date_from": "2022-05-07",
+  "date_to": "2022-05-07",
+  "city": "Příbram",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00145",
+  "venue_key": "venue-junior-klub-pribram-cz",
+  "price": null,
+  "time_start": "14:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00778",
+      "band_key": "band-prisun-povolen-cz",
+      "name": "Přísun Povolen",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-05-07",
+      "time_start": "14:00",
+      "time_end": null,
+      "time_play": "14:00",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00003",
+      "band_key": "band-totalni-nasazeni-cz",
+      "name": "Totální nasazení",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-05-07",
+      "time_start": "15:30",
+      "time_end": null,
+      "time_play": "15:30",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00002",
+      "band_key": "band-the-fialky-cz",
+      "name": "The Fialky",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-05-07",
+      "time_start": "16:45",
+      "time_end": null,
+      "time_play": "16:45",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "name": "Volant",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00024",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-05-07",
+      "time_start": "19:45",
+      "time_end": null,
+      "time_play": "19:45",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": "2022-05-07",
+      "time_start": "20:30",
+      "time_end": null,
+      "time_play": "20:30",
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-05-07",
+    "text": "Výroční venkovní koncert k 35 letům kapely E!E v Junior klubu Příbram. Dobový program uvádí šest kapel a začátek ve 14:00; post-event report potvrzuje, že festival proběhl a všechny uvedené kapely vystoupily. Přesné časy jsou doloženy pro Přísun Povolen, Totální nasazení, The Fialky, SPS a E!E; čas Volantu nebyl zjištěn."
+  },
+  "urls": [
+    {
+      "type": "event_report",
+      "url": "https://www.pribram.cz/clanek/punk-a-pogo-v-junioru-e-e-dnes-oslavi-35-let-od-zalozeni-kapely/23272/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pribram.cz/clanek/punk-a-pogo-v-junioru-e-e-dnes-oslavi-35-let-od-zalozeni-kapely/23272/",
+      "note": "Dobová zpráva z 7. 5. 2022 uvádí Junior klub, venkovní stage, kompletní sestavu šesti kapel, začátek ve 14:00 a časy prvních, prostředních a závěrečných setů.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_start"
+      ]
+    },
+    {
+      "url": "https://www.pribram.cz/clanek/veterani-ceskeho-punku-e-e-oslavi-35-let-v-junior-klubu/23059/",
+      "note": "Předkoncertní zpráva z 18. 4. 2022 potvrzuje termín, místo, pořadatele a hosty.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.pribram.cz/clanek/pribramsti-pankaci-dostali-naservirovano-nove-i-kdyz-mozna-posledni-hudebni-me-enu/25163/",
+      "note": "Post-event report z 13. 11. 2022 výslovně potvrzuje, že květnová oslava proběhla u Junior klubu a vystoupily SPS, Totální nasazení, Volant, The Fialky a Přísun Povolen.",
+      "role": "primary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.juniorklubpribram.cz/kontakt",
+      "note": "Oficiální kontakt klubu potvrzuje adresu Příbram VIII 39 a identitu místa.",
+      "role": "primary",
+      "supports": [
+        "venue_id",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "post_event_report_and_official_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Volant je v úplném line-upu potvrzen, ale přesný čas setu není doložen.",
+    "Akce proběhla na venkovní stage areálu Junior klubu; venue zůstává klub, nikoli nová samostatná entita."
+  ]
+}
