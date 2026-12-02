@@ -1786,6 +1786,8 @@ Výchozí kapela: Buřinky II `00411`. Při ověření oficiální historie byly
 - Event `00143` – 25. 1. 2025, 19:00, Barrák Music Club, Ostrava. Line-up: Buřinky II `00411`, IQ:60 `00508`, Marxova tchýně `00509`. Datum, čas, místo a program potvrzuje oficiální archiv Barráku; oficiální historie Buřinek II navíc potvrzuje návrat na scénu a stejný line-up. Archiv IQ:60 doplňuje vstupné 250 Kč.
 - Event `00144` – 20. 12. 2025, 20:00, Barrák Music Club, Ostrava. Line-up: Buřinky II `00411`, Malignant Tumour `00510`. Program je doložen oficiálním archivem Barráku a oznámením na profilu Buřinek II. Samostatný doklad skutečného odehrání zatím nebyl nalezen; event je proto uložen s `event_status: unknown` a účastníci mají stav `announced`.
 
+Při kontrole indexu byly zachovány již existující profily F.O.S.GEN. `00514` a Krang `00519`; nové profily proto dostaly ID `00520`–`00524`, aby nevznikly kolize.
+
 Nové profily kapel:
 - IQ:60 `00508` – punk/punk'n'roll, Havířov; doložen Bandzone profilem a koncertním archivem.
 - Marxova tchýně `00509` – ostravský punk/psychopunk; historie ověřena rozhovorem s Ondřejem Trčálkem a Českým rozhlasem.
@@ -1855,11 +1857,11 @@ Doplněno pět dosud neevidovaných odehraných koncertů z archivu Nízké úro
 
 Kolize 14. 8. 2020 je vyřešena jako dvě samostatné akce: event `00127` zůstává koncertem P.V.A. a Důležité in Formace v Depu 2015 od 19:00; nový event `00151` je koncert Easy Riders a Nízké úrovně v Hospůdce U Jána od 18:00. Obě akce mají odlišné místo i line-up a Hospůdka U Jána má samostatný archiv, který druhý koncert potvrzuje. Event `00127` nebyl měněn.
 
-Nové profily kapel: Easy Riders `00515`, Pesopír `00516`, Inekafe `00517`, SP-25 `00518` a Soukromey pozemek `00519`. U SP-25 je zachována doložená návaznost na název Septic People; Inekafe je slovenská prioritní punková kapela, Soukromey pozemek česká prioritní punková kapela. Jejich samostatné koncertní historie se v této třetí hraně dále nerozvíjejí.
+Nové profily kapel: Easy Riders `00520`, Pesopír `00521`, Inekafe `00522`, SP-25 `00523` a Soukromey pozemek `00524`. U SP-25 je zachována doložená návaznost na název Septic People; Inekafe je slovenská prioritní punková kapela, Soukromey pozemek česká prioritní punková kapela. Jejich samostatné koncertní historie se v této třetí hraně dále nerozvíjejí.
 
 Nová místa: Parket pod hradem, Vlčtejn `00102`; Letní kino, Hrádek u Rokycan `00103`; Hospůdka U Jána, Plzeň `00104`. U všech zůstává přesná adresa/GPS null, protože nebyla ověřena.
 
-Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 517 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00519, venue 00104, event 00151, tour 00002. Produkční import neproveden.
+Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 518 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00524, venue 00104, event 00152, tour 00002. Produkční import neproveden.
 
 Další krok: pokračovat koncertní historií Nízké úrovně v letech 2021–2024, deduplikovat ji proti existujícím eventům 00126–00151 a následně prověřit festivalové archivy P.V.A. 2010–2024. Nové prioritní kořeny Inekafe a Soukromey pozemek zařadit do fronty po dokončení této větve.
 
