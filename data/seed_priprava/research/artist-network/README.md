@@ -2373,3 +2373,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální kontrolovaný stav eventu 00198: 12 confirmed_performed, 1 not_performed (Muerti) a 39 announced z celkových 52 položek.
 - Zdroje: https://bandzone.cz/punkfloid?at=gig&gy=2022; https://bandzone.cz/duklavozovna?at=gig&gy=2022; https://bandzone.cz/zputnik?at=gig&cd=1&gy=2022; https://bandzone.cz/kohoutplasismrt?at=gig&gy=2022; oficiální oznámení Censorshit https://podparou.cz/novinky/detail/id/2368; gigografie Starých pušek https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – potvrzení Vision Days (2. 12. 2026)
+
+- Bandzone profil Vision Days má sekci „Archiv proběhlých koncertů“ a pro 30. 7. 2022 eviduje Fest Pod Parou v Trutnově, Na Bojišti. Účast kapely 00011 změněna na confirmed_performed; zdroj doplněn do profilu i eventu.
+- Jde o post-event archivní záznam kapely, nikoli o důkaz konkrétního času nebo délky setu.
+- Stav eventu 00198 po kontrole: 13 confirmed_performed, 1 not_performed (Muerti), 38 announced z celkových 52 položek.
+- Zdroj: https://bandzone.cz/visiondays?at=gig&gy=2022.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
