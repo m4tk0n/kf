@@ -1444,3 +1444,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Festivaly.eu eviduje 33 uskutečněných koncertů/podujatí; jde o index kandidátů, nikoli samostatný důkaz účasti.
 - Produkční import neproveden.
 - Další krok: ověřit a zpracovat 9 zastávek turné „20 rokov apokalypsy“ (28. 3.–17. 5. 2025), včetně kompletních účinkujících, venues a post-event potvrzení; následně turné Catastrofy & ČAD 2024 a další koncertní síť.
+
+## Brněnecfest XXIII–XXV (2024–2026)
+
+- Založen Brněnecfest XXIII, 22.–23. 6. 2024, nový event 00200; 19 účinkujících, časy 09:00–04:00, venue 00001. Vlastní archiv The Fialky potvrzuje festival a jejich set v 18:55; ostatní účasti zůstávají announced.
+- Doplněn Brněnecfest XXIV, 5.–6. 7. 2025, existující event 00189; zachováno 19 kapel v časovaném rozpisu a samostatná alternativní stopa Muerti bez času. The Fialky potvrzují festival a vlastní set v 00:30; Staré pušky jsou také potvrzeny post-event archivem.
+- Opraven Brněnecfest XXV, 4.–5. 7. 2026, existující event 00001: původní záznam měl chybně namapované band ID 00004–00021, které odkazovaly na jiné kapely. Vazby byly opraveny na kanonické profily podle indexu kapel; doplněno 18 časovaných účinkujících podle finální tiskové zprávy pořadatele a Houba jako nečasovaná alternativní programová stopa.
+- Programové rozpory zachovány: 2025 VHS vs. Muerti; 2026 Inseminační stanice/VHS a Volant/Houba. Finální tisková zpráva 2026 má přednost pro časovaný harmonogram; archiv The Fialky a starší Darkzin varianta jsou připojeny jako samostatné důkazy. Individuálně potvrzené odehrání se nepřenáší na celý line-up.
+- Doplněn profil Jaksi Taksi 00739 (Praha, punk rock; rok vzniku ponechán neznámý, pět ověřených alb). Využit existující profil Acidez 00670 a Banda 00098; další nové profily nebyly pro tyto ročníky nutné.
+- Všechny tři ročníky používají existující fyzické venue 00001; nevznikla duplicitní místa. Zdroje evidují varianty adres Nádražní 270, Podlesí 9 a Composite Components bez svévolného přepisování adresy.
+- Vytvořen zdrojový profil source_brnenecfest_2024_2026.json s 8 zdroji. Aktualizovány band profily o koncertní vazby, indexy, čítače a _status.json.
+- Aktuální čítače: band 739 (733 profilů v indexu), venue 139, event 200, tour 3. Produkční import neproveden.
+- Další krok: individuálně ověřovat post-event účasti a rozvíjet koncertní historii prioritních kapel z Brněnecfestu do hloubky nejvýše 3 hran; přednostně Jaksi Taksi, SPS, Nežfaleš, Vision Days, Driák, Inseminační stanice a E!E.
