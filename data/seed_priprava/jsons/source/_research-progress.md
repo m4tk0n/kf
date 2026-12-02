@@ -1052,7 +1052,7 @@ Pro oznámené akce jsou založeny samostatné venue profily 00111–00117; prot
 - Získat bibliografické údaje a obsah The Punkavec č. 2 (rubrika Mládí vřed) a č. 10 (rozhovor s Pudinkem). Shop The Fialky potvrzuje tištěný fanzine, ale veřejná stránka neuvádí čísla ani obsah.
 - Zachovat rozlišení současné pražské kapely Fosgen / F.O.S.GEN. od zahraniční kapely FOSGENE.
 
-Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čítače: band 00533, venue 00118, event 00170, tour 00002. Produkční import neproveden.
+Historické počty v této starší části jsou překonané; aktuální počty jsou uvedeny v posledním checkpointu níže.
 
 
 ## F.O.S.GEN. – Punk Night v Cross Clubu (2. 12. 2026)
@@ -1108,3 +1108,29 @@ Anarchistická revue Existence 1/2026, s. 4: https://www.afed.cz/download/Existe
 ### The Punkavec – dohledání digitálního výtisku
 
 Nalezen digitální výtisk: https://cdnc.heyzine.com/files/uploaded/v3/6fa1c1dc27004943feece0f7bd059d29ddb241f4.pdf. Strana 22 uvádí Pudinka jako zpěváka F.O.S.GEN. a popisuje jeho a Blindinu dobrovolnickou práci na ochraně mořských želv, mangrovů a korálových útesů v Indonésii; strana 39 obsahuje redakční kredit The Punkavec a kontakt thepunkavec@centrum.cz. Jde tedy o výtisk The Punkavec, ale číslo vydání není v dostupném textovém výstupu jednoznačně určeno. Nelze jej proto bez kontroly obálky/tiráže označit za číslo 10. Vyhledávání čísla 2 a sekce „Mládí vřed“ nepřineslo veřejně dostupnou kopii. Zdroj byl přidán do profilu Fosgenu jako podpůrný doklad zpěváka a environmentální činnosti.
+
+
+## Pokračování výzkumu – kontrola post-event zdrojů a metodiky (2. 12. 2026)
+
+**Aktivní kořen:** Fosgen / F.O.S.GEN. `00514`; maximální hloubka 3 hrany. Navazující větev Haters `00538` se zpracovává jako samostatný CZ/SK kořen v rámci třetí hrany. Produkční import neproveden.
+
+### Fosgen – post-event kontrola
+
+- StreetPárty 10. 4. 2026, event `00171`: dohledaný článek ParlamentníListy.cz publikovaný přímo v den akce potvrzuje oznámený program Duck, Noize Fucktory a F.O.S.GEN. na Náměstí Míru. Jde o před-event/denní oznámení, nikoli report po skončení; účast F.O.S.GEN. zůstává `announced`. Zdroj: https://www.parlamentnilisty.cz/arena/monitor/Pochod-pro-zivot-Na-rodice-s-kocarky-si-muze-pockat-Antifa-i-Oganesjan-789729.
+- Punk Night 7. 5. 2026, event `00172`: oficiální archiv Cross Clubu potvrzuje termín, celý program, začátek 18:00 a konec 05:00 dne 8. 5. 2026. Stránka je programový archiv, ne post-event report; účast F.O.S.GEN. zůstává `announced`. Zdroj: https://www.crossclub.cz/cs/program/8517-punk-night-18-00-dnb-dbear-night/.
+- Vyhledávání post-event reportů, fotografií a koncertních záznamů pro obě akce nepřineslo nezávislý doklad konkrétního odehraného setu ani nenastoupení. Stavy se proto nemění.
+- U Vzdor Fest XII `00168` existuje podrobný program Fobiazine a archivní záznam Darkzin; oba potvrzují F.O.S.GEN. v sobotním programu, nikoli individuální odehrání. Zdroje: https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich a https://www.darkzin.cz/archiv-probehlych-akci/vzdor-fest-xii-2026-.
+- U Last Fuck Off System Generator Party `00169` pořadatelský listing potvrzuje datum 6. 11. 2026, lineup a oznámenou nejméně roční pauzu; nejde o post-event report. Zdroj: https://vikendo.cz/events/last-fuck-off-system-generator-party.
+
+### Haters – kontrola konání akcí
+
+- `00175` Klobouk GRIND/PUNK Birthday Party, 25. 4. 2026: Kdykde označuje akci za proběhlou a Festivaly.eu ji uvádí mezi uskutečněnými koncerty Carnal Diafragma. Event je `occurred`; individuální set Haters zůstává `announced`. Doplněn zdroj https://festivaly.eu/interpreti/carnal-diafragma/278066/uskutecnene-akce.
+- `00174` (14. 3. 2026, Zábřeh) a `00176` (20. 11. 2026, Uničov): nalezené Bandzone stránky dokládají oznámený program, ale zatím ne nezávislý post-event výsledek; event i účast Haters zůstávají bez změny.
+
+### Chronologická metodika
+
+Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a prvního koncertu před vytvořením vazby Band–Event, oddělení historických identit a výslovné rozlišení `event_status` od `bands[].status`. Oznámený program stačí pro založení eventu; neznamená potvrzené vystoupení.
+
+**Aktuální počty podle `_status.json`:** 543 kapel (poslední ID 00549), 123 míst (00123), 176 akcí (00176), 2 turné. Čítače `_counters.json`: band 00549, venue 00123, event 00176, tour 00002. Typové indexy byly před zápisem zkontrolovány bez duplicitních ID.
+
+**Jediný další krok:** pokračovat v doplnění plných line-upů a třetí hrany u eventů Fosgenu 00163–00169 (nejprve existující profily kapel, potom pouze ověřené nové CZ/SK profily); paralelně dohledat první přesný koncert Fosgenu 2023/2024. Bez důkazu neměnit stav účasti.
