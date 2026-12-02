@@ -1,0 +1,45 @@
+{
+  "type": "band",
+  "id": "01071",
+  "key": "band-beyond-the-styx-event-only",
+  "identity_id": "01071",
+  "name": "Beyond the Styx",
+  "aliases": [],
+  "city": null,
+  "country": null,
+  "country_code": null,
+  "formed": null,
+  "genres": [],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/halloweenske-mozkobrani/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Event-only profil interpreta Beyond the Styx, uvedeného v archivním programu koncertu Plexis v roce 2022. Další identifikační údaje zatím nejsou ověřeny a nejsou domýšleny."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/halloweenske-mozkobrani/",
+      "note": "Archivní detail uvádí Beyond the Styx v line-upu koncertu Plexis.",
+      "role": "secondary",
+      "supports": [
+        "event_participation"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.55,
+  "verification_level": "event_listing_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Event-only profil; nepřipojovat k homonymům bez ověření."
+  ]
+}
