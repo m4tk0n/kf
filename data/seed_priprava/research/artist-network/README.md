@@ -1590,3 +1590,8 @@ Profily `00056` a `00233` byly potvrzeny jako duplicitní záznamy jedné bratis
 ## Bažant Pohoda 2002 – dokončení více-scénového programu (2. 12. 2026)
 
 Založen event `00046` **Bažant Pohoda 2002** a historické venue `00038` **Areál Pod Sokolicami + Výstavisko TMM**. Kompletní oficiální hudební program má 122 účinkujících na šesti scénách: Main 17, Blaupunkt 27, Durex 19, Kofola 23, Smint 18 a Kenvelo 18. Denní rozdělení ani časy nejsou v oficiálním archivu uvedeny, proto zůstávají nevyplněné. „ČS.S.R. párty“ je kontext programu, nikoli samostatná kapela; evidováni jsou Vrťo&Ivo. Vytvořeno 119 nových profilů (`00276`–`00394`), znovu použity existující Polemic `00132`, Slobodná Európa `00051` a Zóna A `00185`. Historický areál je oddělen od letiště používaného od roku 2004. Source profil `source_pohoda_2002.json` obsahuje 25 záznamů a 124 oficiálních vazeb (122 účinkujících + event + venue). Čítače: 394 kapel, 38 míst, 46 akcí, 2 turné. Produkční import neproveden. Další krok: pokračovat koncertními archivy Zóny A a Slobodné Európy do hloubky 3.
+
+
+## Zóna A + Slobodná Európa – koncert v Plzni (26. 11. 2004)
+
+Oficiální archiv Zóny A uvádí koncert 26. 11. 2004 v Divadle Pod lampou v Plzni se Slobodnou Európou a Bradavicemi. Vytvořen event `00047`, využito existující venue `00013`; nový profil Bradavice `00395` (Plzeň, punk, počátky doložené od roku 1978). Aktualizovány profily Zóny A, Slobodné Európy a Divadla Pod lampou, vytvořen source profil `source_zonaa_slobodna-europa_2004.json`. Jde o jednu z deseti společných zastávek, které historie Zóny A uvádí pro říjen–listopad 2004; zbývá dalších devět. Bez doloženého názvu turné se turné entita nevytváří. Čítače: 395 kapel, 38 míst, 47 akcí, 2 turné. Produkční import neproveden.
