@@ -1624,7 +1624,7 @@ Byly založeny eventy `00061`–`00067`: první koncert HNF ve Zborné 2. 11. 19
 
 Nové profily kapel `00404`–`00411`: Radegast, Majklův strýček, Visací zámek, Už jsme doma, Plexis, Jogurt BB, Masomlejn a Buřinky II. Nová místa `00050`–`00053`: Palác kultury, Lucerna – Velký sál, Klub Žalák (vedlejší sál hostince) a Palác kultury – Malý sál. Source profily `source_hnf_concert_events.json` a `source_hnf_related_band_profiles.json` evidují konkrétní důkazní vazby. `Reálný punk kontra reálný hnůj – Live in Pakul '87` zůstává samostatným nevyřešeným záznamem a neslučuje se automaticky s Rockfestem 87.
 
-Aktuální čítače: 411 kapel, 53 míst, 67 akcí, 2 turné. Produkční import neproveden.
+Aktuální počty indexovaných záznamů: 419 kapel (poslední ID 00421), 57 míst (poslední ID 00057), 78 akcí (poslední ID 00078), 2 turné. Produkční import neproveden.
 
 
 ## HNF – třetí hrana přes Masomlejn a Buřinky (2. 12. 2026)
@@ -1640,4 +1640,15 @@ Třetí hrana je doložena cestami HNF → Žalák 1988 → Masomlejn → Live 8
 
 Přes Rockfest 88 – Tvrdé jádro byly rozšířeny vazby na Radegast, Visací zámek, Už jsme doma a Majklův strýček. Nové eventy: `00072` krajské kolo Rockfestu v Ostravě (Radegast, prosinec 1987; přesný den a venue neznámé); `00073` první ostravský koncert Visacího zámku v Žaláku před Mikulášem 1988; `00074` Koncert straněných skupin v Teplicích po Punkovém parníku 1985 (Už jsme doma je doloženo jako pořadatel, nikoli jako účinkující); `00075` Michael's Uncle – Live Brno 1988 v klubu Rubín (březen 1988, vydání LP 24. 4. 2022); `00076` Majklův strýček v klubu U Zlatého melouna 26. 3. 1988; `00077` Michael's Uncle na letní scéně PKOJF 24. 6. 1988; `00078` plánovaný koncert ve smíchovském Futuru 23. 11. 1988, jehož uskutečnění není ověřeno.
 
-Nová místa `00055`–`00057`: Rubín Brno, Zlatý meloun – klub (Michalská) a letní scéna PKOJF. U Rubínu a PKOJF není doložena přesná adresa; u Zlatého melouna je známa pouze Michalská ulice. Počty indexovaných záznamů: 410 kapel (poslední ID 00412), 57 míst (poslední ID 00057), 78 akcí (poslední ID 00078), 2 turné. Produkční import neproveden.
+Nová místa `00055`–`00057`: Rubín Brno, Zlatý meloun – klub (Michalská) a letní scéna PKOJF. U Rubínu a PKOJF není doložena přesná adresa; u Zlatého melouna je známa pouze Michalská ulice. Počty indexovaných záznamů: 419 kapel (poslední ID 00421), 57 míst (poslední ID 00057), 78 akcí (poslední ID 00078), 2 turné. Produkční import neproveden.
+
+
+## Rockfest 87 – laureáti a Rockfest 88 – festivalový celek (2. 12. 2026)
+
+Event `00063` Rockfest 87 byl rozšířen o laureáty z televizní reportáže ČT24 z 26. 4. 1987: Buty `00338`, Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417` a Precedens `00418`. Přesný den a čas jejich setů nejsou doloženy; fotografický archiv dále potvrzuje HNF, F.P.B., Majklův strýček, Modré Tanky, Radegast a Zónu A.
+
+Nové profily: Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417`, Precedens `00418`, Tři sestry `00419`, Jasná Páka `00420` a Minimální orchestr `00421`. Hudba Praha a Jasná Páka sdílejí identity_id `00417`, protože jde o dvě veřejné názvové etapy navazující skupiny. Minimální orchestr je třetí hranou přes Betula Pendula; další koncertní větvení za tento limit se neprovádí.
+
+Event `00064` byl upraven z pouhého programu Tvrdé jádro na festivalový celek Rockfest 88 (1.–3. 4. 1988, Palác kultury a Lucerna). V poli `stage_programs` zůstává samostatně zachován program Tvrdé jádro v Malém sále Paláce kultury dne 1. 4. od 17:00. Tři sestry a Masomlejn jsou potvrzeni jako účastníci festivalu, jejich konkrétní scéna není známa. F.P.B., Majklův strýček a Už jsme doma zůstávají pouze listed_as_planned, dokud nebude nalezen doklad odehrání.
+
+Počty indexovaných záznamů: 419 kapel, 57 míst, 78 akcí, 2 turné. Čítače posledních ID: band `00421`, venue `00057`, event `00078`. Produkční import neproveden.
