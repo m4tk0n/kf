@@ -106,11 +106,11 @@
       "role": "performer",
       "order": 8,
       "sort_order": null,
-      "day": null,
+      "day": "2024-07-20",
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00024",
@@ -163,7 +163,7 @@
   ],
   "description": {
     "period": "2024-07-19/2024-07-20",
-    "text": "Jedenáctý ročník dvoudenního Prasofestu v koncertním areálu pod hradem Vlčtejn. Reportáž iREPORT z 20. 7. 2024 potvrzuje, že Staré pušky vystoupily v pátek 19. 7. po Zvlášňý škole a před závěrečným setem S.A.S.; reportáž uvádí začátek pátečního programu ve 21:00. Další program zahrnoval Totální nasazení, Poletíme?, Cocotte Minute, The Fialky, Baby Secondhand, SPS, V3SKA, Protheus a Zputnik. Přesné časy ostatních kapel nejsou doloženy."
+    "text": "Jedenáctý ročník dvoudenního Prasofestu v koncertním areálu pod hradem Vlčtejn. Reportáž iREPORT z 20. 7. 2024 potvrzuje, že Staré pušky vystoupily v pátek 19. 7. po Zvlášňý škole a před závěrečným setem S.A.S.; reportáž uvádí začátek pátečního programu ve 21:00. Další program zahrnoval Totální nasazení, Poletíme?, Cocotte Minute, The Fialky, Baby Secondhand, SPS, V3SKA, Protheus a Zputnik. Přesné časy ostatních kapel nejsou doloženy. Post-event reportáž iREPORT z 21. 7. 2024 výslovně uvádí, že Baby Secondhand v sobotu 20. 7. před setměním vystoupili po The Fialky a před SPS; jejich účast je proto confirmed_performed, přesný čas setu není doložen."
   },
   "urls": [
     {
@@ -207,6 +207,15 @@
         "date_to",
         "venue_key"
       ]
+    },
+    {
+      "url": "https://www.ireport.cz/fotoreporty/prasofest-zahajil-druhou-dekadu-privezl-protha-cocotte-minute-poletime-i-totalni-nasazeni",
+      "note": "Post-event reportáž z 21. 7. 2024 výslovně popisuje sobotní vystoupení Baby Secondhand před setměním, po The Fialky a před SPS.",
+      "role": "primary_post_event",
+      "supports": [
+        "bands",
+        "event_status"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -217,6 +226,7 @@
   "notes": [
     "Staré pušky, Zvlášňý škola a S.A.S. jsou potvrzeny post-event reportáží jako páteční účinkující; přesný set time Starých pušek není uveden.",
     "Program ostatních kapel je převzat z fotoreportáže; jejich individuální odehrání není samostatně potvrzeno.",
-    "Festival probíhal 19.–20. 7. 2024; druhý den začínal v 11:30, přesný čas konce není v tomto záznamu stanoven."
+    "Festival probíhal 19.–20. 7. 2024; druhý den začínal v 11:30, přesný čas konce není v tomto záznamu stanoven.",
+    "Baby Secondhand vystoupili v sobotu 20. 7. 2024 před setměním; čas vystoupení není uveden."
   ]
 }
