@@ -15,7 +15,13 @@
       "id": "00410",
       "order": 1,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-masomlejn-cz",
+      "role": "performer",
+      "sort_order": 1,
+      "day": null,
+      "time_play": null,
+      "status": "confirmed_performed"
     }
   ],
   "description": {
@@ -31,7 +37,39 @@
   "sources": [
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
-      "note": "Česká televize uvádí video z prvního koncertu v Brankách u Valašského Meziříčí (1986); současně uvádí koncertní premiéru v S-klubu na konci 1986, proto přesné pořadí záznamů zůstává nevyřešené."
+      "note": "Česká televize uvádí video z prvního koncertu v Brankách u Valašského Meziříčí (1986); současně uvádí koncertní premiéru v S-klubu na konci 1986, proto přesné pořadí záznamů zůstává nevyřešené.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "city",
+        "bands"
+      ]
     }
-  ]
+  ],
+  "key": "event-masomlejn-live-branky-1986",
+  "event_type": "concert",
+  "date_from": null,
+  "date_to": null,
+  "venue_key": null,
+  "country_code": "CZ",
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "medium",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Přesný den a prostor nejsou uvedeny.",
+    "ČT zároveň označuje Mixuláš v S-klubu za koncertní premiéru; pořadí obou záznamů zůstává nevyřešené."
+  ],
+  "facebook_url": null,
+  "website_url": null,
+  "email": null,
+  "phone": null,
+  "organizer": null,
+  "promoter": null,
+  "ticket_url": null,
+  "flyer_url": null,
+  "image_url": null,
+  "address": null,
+  "postal_code": null
 }
