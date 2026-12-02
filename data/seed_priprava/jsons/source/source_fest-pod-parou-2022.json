@@ -538,5 +538,58 @@
     "http_status": 200,
     "content_hash": null,
     "notes": "Nepoužívat k přidávání kapel, které nejsou ve finálním harmonogramu."
+  },
+  {
+    "type": "source",
+    "key": "source-fest-pod-parou-2022-bandzone-event",
+    "url": "https://bandzone.cz/koncert/526601-trutnov-na-bojisti-fest-pod-parou",
+    "domain": "bandzone.cz",
+    "title": "Fest Pod Parou – událost a účinkující",
+    "source_type": "secondary_event_listing",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+        "entity_type": "event",
+        "field_name": "event_listing;lineup",
+        "evidence": "Bandzone uvádí Fest Pod Parou na Bojišti v Trutnově, sobotu 30. 7. 2022, a seznam vystupujících. Popis výslovně řadí Záviše do pátečního programu."
+      },
+      {
+        "entity_key": "band-censorshit-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone event listing uvádí Censorshit v seznamu vystupujících; nedokládá samo o sobě skutečné odehrání."
+      },
+      {
+        "entity_key": "band-zavis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Popis Bandzone události výslovně zmiňuje Záviše mezi pátečními účinkujícími; jde o programový, nikoli post-event doklad."
+      },
+      {
+        "entity_key": "band-call-the-cops-it",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone event listing uvádí Call the Cops mezi vystupujícími; nedokládá samo o sobě skutečné odehrání."
+      },
+      {
+        "entity_key": "band-prawda-pl",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone event listing uvádí Prawda (PL) mezi vystupujícími; nedokládá samo o sobě skutečné odehrání."
+      },
+      {
+        "entity_key": "band-stale-nic-czsk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bandzone event listing uvádí Stále nič mezi vystupujícími; nedokládá samo o sobě skutečné odehrání."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": 200,
+    "content_hash": null,
+    "notes": "Sekundární programový zdroj. Nepoužívat jako důkaz skutečného odehrání; pro to je nutný post-event zdroj."
   }
 ]
