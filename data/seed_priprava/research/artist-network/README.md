@@ -1474,3 +1474,14 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Tentýž profil Cenzúry uvádí další personální hranu: v roce 2006 kapele na několika koncertech vypomáhal Dawyt z nitrianské kapely **Zhoda Náhod**, nejprve na baskytaru a později jako kytarista. Tato vazba byla doplněna do profilů Cenzúra 00150 a Zhoda Náhod 00204 a do `links[]` stejného source profilu. Přímé pole Band–Band nebylo vytvořeno.
 - Počet kapel se nemění: **258 kapel, 37 míst, 45 akcí, 2 turné**. Event 00044 nyní obsahuje 20 kapel. Produkční import neproveden.
 - Další krok: pokračovat v rekonstrukci chybějících jmen ročníků Punk Island 2003, 2002 a 2004; při průchodu Cenzúry samostatně prověřit koncertní archivy Zhoda Náhod, ale nepřekročit hloubku tří doložených hran.
+
+
+## Zhoda Náhod – personální a koncertní hrany (2. 12. 2026)
+
+- Profil Zhoda Náhod 00204 byl rozšířen z vlastního historického profilu kapely na personální síť. Článek Gregi.net z 13. 11. 2011 (kapelní historie) potvrzuje, že Horala před Zhoda Náhod působil v nitrianské punkové kapele D.P.H. jako baskytarista; D.P.H. má již existující profil 00135, který byl doplněn o zdrojovou vazbu.
+- Stejný článek uvádí, že Ešus před příchodem do Zhoda Náhod hrál na kytaru v punkové kapele Intoxicate. Samostatný profil Intoxicate zatím nebyl založen: nalezené výsledky neumožňují spolehlivě potvrdit, že jde o totožnou kapelu, a nikoli o stejně pojmenovaný zahraniční projekt. Jde o otevřenou identifikační úlohu, nikoli potvrzený katalogový uzel.
+- Zhoda Náhod je doložena také v sobotním programu Punk Islandu vol. 5 (21.–22. 7. 2006), event 00041, spolu s dalšími 35 kapelami. Vazba na event již existovala; doplněna byla explicitní hrana v source profilu source_punk_island_2006.json a odpovídající důkaz v profilu kapely.
+- Nový source profil source_zhoda_nahod_history_2011.json propojuje Zhoda Náhod a D.P.H. přes doloženou personální historii. Vazby Cenzúra ↔ Zhoda Náhod přes Dawyta zůstávají doložené samostatným profilem Cenzúry. Přímé neexistující schéma Band–Band nebylo přidáno.
+- Hloubka: Zhoda Náhod → Punk Island 2006 → ostatní kapely = 2 hrany; Zhoda Náhod → personální historie → D.P.H. / Cenzúra = nejvýše 2 doložené hrany. Intoxicate zůstává pouze neověřenou identifikační stopou.
+- Čítače beze změny: 258 kapel, 37 míst, 45 akcí, 2 turné. Žádná nová kapela ani akce nebyla založena. Produkční import neproveden.
+- Další krok: vrátit se k neúplnému line-upu Punk Island vol. 2 (2003), nyní 20/38 doložených jmen; hledat další dobové programy a koncertní archivy, přičemž každou nalezenou kapelu deduplikovat proti _index_band.json.
