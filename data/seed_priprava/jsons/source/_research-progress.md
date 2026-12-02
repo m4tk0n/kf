@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky (skupina 00049) → Staré pušky festival 2026 a navazující koncertní vazba přes Dafy and the Rafters do 30. 10. 2026.
+- **Dokončená pracovní jednotka:** Rekonstrukce všech známých ročníků Punk Islandu 2002–2008 a obnovených akcí 2025–2026; zapsány eventy 00038–00045 a nové profily kapel 00112–00253.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** návrat k I.Z.S. → Distrofest II (10. 10. 2026, Praha); dohledat úplný program a konkrétní místo.
+- **Aktivní větev:** doplnit chybějící účinkující historických ročníků Punk Island 2002–2004 (zejména 2002: pouze 3 potvrzená jména; 2003: 14; 2004: 29 z avizovaných 40), ověřit identity neúplných profilů a pokračovat ve vazbách obnoveného festivalu 2025–2026.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,7 +16,7 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 252 | `00252` |
+| Kapely | 253 | `00253` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
@@ -389,7 +389,7 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 
 ## Původní Punk Island – ročník 2008 (2. 12. 2026)
 
-- Zapsán historický event **Punk Island 2008**, 18.–19. 7. 2008, Dobrohošť, event **00039**, venue **00037**. Archiv Punkgen uvádí vstupné 500 / 590 SKK a line-up **38 kapel**; všechny položky jsou propojeny s profily.
+- Zapsán historický event **Punk Island vol. 7 (2008)**, 18.–19. 7. 2008, Dobrohošť, event **00039**, venue **00037**. Archiv Punkgen uvádí vstupné 500 / 590 SKK a line-up **38 kapel**; všechny položky jsou propojeny s profily.
 - Nově vytvořeno 28 profilů **00132–00159**: Polemic, HT, HétköznaPICSAlódások, DPH, Odpad, Sitňan, Ska-Pécs, Tri Groše, Devil Street 13, Gauneři, Barackca, Clockwork Rebels, Psycho Killers, Fegyelmező Részleg, Werglův Pjos, BSC, Grobiani, Zotrwačnosť, Cenzúra, Vyčůrat a spát, Last Voice, Street Spirit, Prípad pre Samantu, Antivirus, Škandál, Editor, 17 a Anti-Nowhere League. Existující profily účinkujících byly doplněny o historickou koncertní vazbu.
 - Zahraniční kapely jsou vedeny jen v minimálním rozsahu podle pravidla pro zahraniční účastníky. U méně dohledatelných názvů BSC a Clockwork Rebels zůstávají město a další biografické údaje neověřené; nedošlo k automatickému slučování jmen.
 - Zdrojový soubor `source_punk_island_2008.json`; ročníkový index `jsons/_index_event_2008.json`. Čítače: **159 kapel, 37 míst, 39 akcí celkem**.
@@ -448,3 +448,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 ### Doplnění line-upu 2004 – Le Lindows (2. 12. 2026)
 
 - Předfestivalové oznámení Vasárnap jmenuje navíc polskou kapelu **Le Lindows**; vytvořen profil **00253** a přidán do eventu 00043. Počet jmenovitě doložených účinkujících ročníku 2004 se zvýšil na **29 z avizovaných 40**. Zbývá dohledat dalších 11 jmen.
+
+
+## Souhrnná rekonstrukce série Punk Island
+
+- Původní ročníky jsou nyní zapsány jako samostatné eventy: **vol. 1 – 19. 7. 2002 (3 potvrzené kapely), vol. 2 – 18.–19. 7. 2003 (14), vol. 3 – 16.–17. 7. 2004 (29 z avizovaných 40), vol. 4 – 22.–23. 7. 2005 (40), vol. 5 – 21.–22. 7. 2006 (36), vol. 6 – 20.–21. 7. 2007 (38), vol. 7 – 18.–19. 7. 2008 (38). Všechny ročníky jsou v Dobrohošti a používají historické venue 00037.
+- Festival se po ročníku 2008 odmlčel; oznámení obnovení v roce 2025 výslovně uvádí návrat po 17 letech, tedy bez doložených ročníků 2009–2024.
+- Obnovená série: **Cestujúci Punk Island F(w)est – Bratislava 19. 12. 2025** (event 00038); **Cestujúci Punk Island vol. 2 – Košice 24. 1. 2026** (event 00035); **Cestujúci Punk Island vol. 2 – Banská Bystrica 14. 3. 2026** (event 00037); **Cestujúci Punk Island vol. 2 – Bratislava 18. 12. 2026** (event 00036). U bratislavské akce 2026 bylo pořadí a časy opraveny podle TicketLIVE.
+- Zdroje po ročnících: `source_punk_island_2002.json` až `source_punk_island_2008.json`, dále `source_punk_island_2025.json` a `source_punk_island_2026.json`.
+- Aktuální čítače po doplnění Le Lindows: **253 kapel, 37 míst, 45 akcí celkem, 2 turné**. Produkční import nebyl proveden.
