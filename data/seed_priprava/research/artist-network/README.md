@@ -4,7 +4,7 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (1. 12. 2026):** Hrdinové nové fronty (HNF) – tříhranná cesta přes Rockfest 87, F.P.B. a Punkový parník 1985. Výsledky jsou zatím výzkumnými poznámkami; před dalším katalogovým zápisem je nutné použít aktuální číselné ID a příslušné typové indexy.
+> **Aktuální výzkumná větev (2. 12. 2026):** Hrdinové nové fronty (HNF) – založeny eventy Zborná 1985, Punkový parník 1985, Rockfest 87, Rockfest 88 – Tvrdé jádro, Rocková bilance 88, poslední koncert v Žaláku a Live Brno-Musilka. Větve se propojují přes F.P.B., Už jsme doma, Radegast, Majklův strýček, Visací zámek a další kapely; aktuální stav je v `../../jsons/source/_research-progress.md`.
 >
 > **Navazující pořadí:** po dokončení tříhranné cesty HNF pokračovat podle otevřených úkolů a doložených vazeb; Bon Pari, Soukromey pozemek a IQ:60 zůstávají dalšími historickými kořeny.
 >
@@ -1616,3 +1616,12 @@ Založeny jsou profily HNF `00402` a F.P.B. `00403` včetně samostatných zdroj
 
 
 Doplňující fronta koncertních uzlů HNF: `Zborná 1985` (víceskupinový záznam), Rockfest 1988 – „Tvrdé jádro“ dne 1. 4. 1988 v Malém sále Paláce kultury, Rocková bilance 88 v Lucerně (prosinec 1988), poslední koncert v ostravském klubu Žalák (bez přesného dne) a `Live Brno-Musilka` (1988). Záznam `Reálný punk kontra reálný hnůj – Live in Pakul '87` zůstává samostatnou nevyřešenou položkou; neslučovat jej automaticky s Rockfestem 1987. Tyto uzly čekají na eventové profily a kontrolu duplicit.
+
+
+## HNF – aktualizace katalogové sítě (2. 12. 2026)
+
+Byly založeny eventy `00061`–`00067`: první koncert HNF ve Zborné 2. 11. 1985; Punkový parník 6. 7. 1985; Rockfest 87 (24.–26. 4. 1987); Rockfest 88 – Tvrdé jádro (1. 4. 1988); Rocková bilance 88 (4. 12. 1988); poslední koncert HNF v Žaláku (11. 12. 1988); a koncertní záznam Live Brno-Musilka (1988, přesný den neznámý). U Punkového parníku a Zborné zůstává venue null, protože přesné fyzické místo nelze potvrdit. Rockfest 87 má pouze částečný fotograficky doložený line-up; Rockfest 88 je zapsán jako konkrétní program scény Tvrdé jádro, nikoli celý třídenní festival.
+
+Nové profily kapel `00404`–`00411`: Radegast, Majklův strýček, Visací zámek, Už jsme doma, Plexis, Jogurt BB, Masomlejn a Buřinky II. Nová místa `00050`–`00053`: Palác kultury, Lucerna – Velký sál, Klub Žalák (vedlejší sál hostince) a Palác kultury – Malý sál. Source profily `source_hnf_concert_events.json` a `source_hnf_related_band_profiles.json` evidují konkrétní důkazní vazby. `Reálný punk kontra reálný hnůj – Live in Pakul '87` zůstává samostatným nevyřešeným záznamem a neslučuje se automaticky s Rockfestem 87.
+
+Aktuální čítače: 411 kapel, 53 míst, 67 akcí, 2 turné. Produkční import neproveden.
