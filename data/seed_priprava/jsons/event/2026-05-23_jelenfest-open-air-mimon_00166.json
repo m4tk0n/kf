@@ -1,0 +1,64 @@
+{
+  "type": "event",
+  "id": "00166",
+  "tour_id": null,
+  "key": "event-jelenfest-open-air-mimon",
+  "name": "JelenFest Open Air 2026",
+  "event_type": "concert",
+  "date": "2026-05-23",
+  "date_from": "2026-05-23",
+  "date_to": "2026-05-23",
+  "city": "Mimoň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00114",
+  "venue_key": "venue-areal-hostince-u-jelena-mimon",
+  "price": null,
+  "time_start": "14:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-05-23",
+    "text": "Osmý ročník JelenFestu v sobotu 23. 5. 2026 od 14:00 ve venkovním areálu hostince U Jelena. Městský zpravodaj uvádí F.O.S.GEN. mezi ohlášenými kapelami; skutečné odehrání setu není samostatně potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event",
+      "url": "https://www.mestomimon.cz/modules/file_storage/download.php?file=06765610%7C4013&inline=1#page=23"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mestomimon.cz/modules/file_storage/download.php?file=06765610%7C4013&inline=1#page=23",
+      "role": "secondary",
+      "note": "Městský zpravodaj Mimoně uvádí datum, čas, místo, pořadatele a F.O.S.GEN. v programu.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.85,
+  "verification_level": "announced_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+  ]
+}
