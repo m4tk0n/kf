@@ -1580,3 +1580,8 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 ## Punk Island vol. 1 (2002) – úplný plakátový program (2. 12. 2026)
 
 Uživatel doplnil přepis plakátu s 28 položkami, 14 v pátek 19. 7. a 14 v sobotu 20. 7. Event `00045` byl aktualizován včetně denních polí a vstupného 250 SKK/den nebo 400 SKK/oba dny; pivo stálo 15 SKK. Dobový report Új Szó uvádí 27 kapel, takže rozdíl 27 versus 28 je zachován. Připojeno všech 28 účinkujících: sedm nových profilů `00269`–`00275` (Pandana, Bez Identity, Disident, Plus Mínus, Wärters Schlechte, Toy Pištoľs, VERDIKT-P) a 21 již existujících profilů. Prosectura je zařazena podle plakátového přepisu. Zdrojový profil `source_punk_island_2002.json` obsahuje samostatný záznam uživatelského přepisu a vazby na event i všechna jména. Čítače: 275 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden. Další krok: zpracovat kompletní program Pohody 2002 a založit její samostatné historické venue.
+
+
+## Deduplikace Mladé rozlety (2. 12. 2026)
+
+Profily `00056` a `00233` byly potvrzeny jako duplicitní záznamy jedné bratislavské kapely. Zachován kanonický profil `00056`, do něj sloučeny zdroje, první koncert a diskografické položky z profilu `00233`; event Punk Island vol. 3 (`00043`) byl přepojen na `00056`, duplicitní soubor i indexová položka `00233` odstraněny. Čítač zůstává monotónní `275`.
