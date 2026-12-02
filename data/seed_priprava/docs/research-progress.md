@@ -415,3 +415,13 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Zpětná fotoreportáž Svoboda.info z 19. 8. 2018 potvrzuje konání akce v sobotu 18. 8. a uvádí večerní koncerty Rehab, Merlin a Prasákův Gauč. Účast Prasákova Gauče je potvrzena; ostatní dvě kapely jsou uvedeny v popisu, bez profilového rozvíjení v této punkové větvi.
 - Založeno místo Přístav U Dvou Vorvaňů 00206; přesná adresa a GPS nebyly v použitém zdroji doloženy. Založen event 00332 a zdrojový soubor source-prasakuv-gauc-sbirka-pro-aleska-2018.json. Aktualizovány profil Prasákův Gauč 00981, index míst, index eventů 2018 a čítače.
 - Počet kapel 981, míst 206, akcí 332, turné 5. Produkční import neproveden.
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – F1-Playland 2016
+
+- Nový event 00333: koncert Prasákova Gauče a Akustického tria, 5. 4. 2016, klub F1-Playland, Kolín.
+- Zpětná fotoreportáž Svoboda.info z 6. 4. 2016 výslovně potvrzuje konání koncertu v úterý 5. 4. 2016 a jmenuje obě kapely. Prasákův Gauč je propojen jako confirmed_performed; Akustické trio zůstává uvedeno v popisu bez samostatného profilu.
+- Založeno místo F1-Playland 00207; přesná adresa a GPS nejsou v použitém zdroji doloženy.
+- Založen event 00333 a source soubor source-prasakuv-gauc-f1-playland-2016.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2016, index míst a čítače.
+- Počet kapel 981, míst 207, akcí 333, turné 5. Produkční import neproveden.
+- Třetí hrana přes Prasákův Gauč nyní zahrnuje eventy 00329 (Lednová žízeň 2018), 00330 (Bar Pod hodinami 2016), 00331 (TPCA Beat festival 2017), 00332 (Sbírka pro Aleška 2018) a 00333 (F1-Playland 2016).
