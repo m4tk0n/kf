@@ -116,3 +116,29 @@ Doplněno pět koncertů P.V.A. z let 2016–2017 (eventy `00113`–`00117`), se
 ## 2. 12. 2026 – P.V.A. – koncerty 2018–2019
 
 Doplněno osm koncertů P.V.A. z let 2018–2019 (eventy `00118`–`00125`) s line-upy, místy, začátky a vstupným, pokud bylo uvedeno. Založeno deset profilů účinkujících `00492`–`00501` a sedm míst `00083`–`00089`. Vytvořeny roční event indexy 2018 a 2019; kontrola potvrdila všechny vazby na kapely a místa. Produkční import neproveden.
+
+## 2. 12. 2026 – P.V.A. → Důležitá in Formace → koncert 15. 2. 2020
+
+### Právě prohledávám / dokončená jednotka
+- Kořen: P.V.A. 00061.
+- Hrana 1: event 00127, 14. 8. 2020, Depo 2015, P.V.A. + Důležitá in Formace.
+- Hrana 2: Důležitá in Formace 00498.
+- Hrana 3: koncert 15. 2. 2020 v Podbrdské hospodě, Těně.
+
+### Dotazy a zdroje
+- Archiv Důležité in Formace: https://www.plzenskahudba.cz/kapely.php?detail=6265 – dokládá 15. 2. 2020, Do Konce?, Důležitou in Formaci, Nízkou úroveň, Těně, Podbrdskou hospodu a 20:00; profil uvádí punk rock a Rokycany.
+- Archiv Do Konce?: https://plzenskahudba.cz/kapely.php?detail=8703 – další profilový pohled potvrzuje shodný line-up, datum, místo a čas; profil uvádí punk rock a Rokycany.
+- Profil místa: https://www.plzenskahudba.cz/mista.php?detail=318 – potvrzuje Podbrdskou hospodu (Těně), web místa a archiv koncertů 2010–2020 včetně akce 15. 2. 2020.
+- Deduplikace: index eventů 2020 obsahoval pouze eventy 00126 a 00127; datum 15. 2. 2020 v něm nebylo. Index kapel neobsahoval profil Do Konce?; index míst neobsahoval Podbrdskou hospodu.
+
+### Uložené entity a soubory
+- Band 00507, key band-do-konce-cz: jsons/band/band_do-konce-cz_00507.json.
+- Venue 00093, key venue-podbrdska-hospoda-tene-cz: jsons/venue/venue_podbrdska-hospoda-tene-cz_00093.json. Adresa zůstává null, není ověřena.
+- Event 00137, key event-do-konce-dulezita-in-formace-nizka-uroven-2020-02-15-tene: jsons/event/2020-02-15_do-konce-dulezita-in-formace-nizka-uroven_00137.json.
+- Source: jsons/source/source_pva_branch_dulezita-in-formace_2020.json.
+- Aktualizovány typové indexy kapel, míst a eventů 2020 a čítače.
+- Čítače po uložení: 507 kapel, 93 míst, 137 akcí, 2 turné.
+- Produkční import neproveden; nové záznamy pending.
+
+### Další přesný krok
+Pokračovat archivem Nízké úrovně: https://plzenskahudba.cz/kapely.php?detail=4413 – pouze na třetí hraně z P.V.A. přes její již existující vazbu na event 00129 (21. 8. 2021, U Pardála). Procházet její eventy 2020–2024, kontrolovat datum/místo/program proti typovým indexům a nepřidávat samostatnou historii mimo tento rozsah větve.
