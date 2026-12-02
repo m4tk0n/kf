@@ -1311,3 +1311,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 
 - Zapsána vazba Funkce šroubu – KAKKTUS – Commodore 64 na koncertě Loud Undrground 10. 4. 2026 v Hospůdce U Datla, Blatná (20:50). Adresa Nádražní 633 je doložena detailem koncertu Bandzone.
 - Založeny profily KAKKTUS (00088) a Commodore 64 (00089), venue Hospoda U Datla (00027) a event Loud Undrground (00027). Commodore 64: Strakonice, hardcore punk, vznik 2013. KAKKTUS: Šternberk, punk-rock'n'roll.
+
+
+## I.Z.S. → Lesní Punk 2026 (2. 12. 2026)
+
+- Lesní Punk 2026: 22.–23. 8. 2026, Pecova usedlost, Vrbětice 17, 350 Kč. Bandzone uvádí devět účinkujících: The Rawers Garage Raw, Barkas, I.Z.S., Nechápadla, Vigor, PPB – Prášek proti Blbosti, P.L.H., Sicherhatesystem a Cyrax (IT). Oficiální archiv pořadatele dokládá areál i GPS.
+- Profily: The Rawers 00090, Barkas 00091, Nechápadla 00092, Vigor 00093, PPB 00094, P.L.H. 00095, Sicherhatesystem 00096 a Cyrax 00097; I.Z.S. 00017. Vigor má nevyřešenou identitu vůči historické ostravské kapele, Cyrax je zahraniční progressive metal.
+- Venue Pecova usedlost 00028 a event Lesní Punk 00028. Při opravě byly odstraněny duplicitní ID 00086–00093, která kolidovala se staršími profily; indexy a čítače jsou nyní synchronizované. Stav: 97 kapel, 28 míst, 28 akcí 2026, 2 turné. Produkční import neproveden.
