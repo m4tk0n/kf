@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "id": "01007",
+  "key": "pocak-event-only-chodrockfest-2022",
+  "identity_id": "01007",
+  "name": "Pokáč",
+  "aliases": [],
+  "city": null,
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": null,
+  "genres": [],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/chodrockfest-2022/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": null,
+    "text": "Event-only profil interpreta Pokáč uvedeného v programu Chodrockfestu 2022 (12.–13. 8. 2022) v Domažlicích. V této Plexis větvi je zachycena pouze festivalová vazba; další profilové údaje se doplní pouze při ověření identity."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/chodrockfest-2022/",
+      "note": "Archivní detail Chodrockfestu 2022 uvádí Pokáč v line-upu.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.55,
+  "verification_level": "event_listing_only",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Event-only profil pro festivalovou vazbu; neprovádět samostatný rekurzivní výzkum mimo punkový rozsah."
+  ]
+}
