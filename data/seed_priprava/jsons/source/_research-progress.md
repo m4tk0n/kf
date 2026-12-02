@@ -2617,3 +2617,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part7.json`; aktualizovány indexy, profil Plexis a čítače.
 - Čítače: band 1003, venue 219, event 350, tour 5. Účasti a den vystoupení Plexis zůstávají announced/unknown.
 - Další krok: Chodrockfest 2022 (12.–13. 8.), poté JamRock a Basinfirefest.
+
+
+## Plexis – Chodrockfest 2022 (12.–13. 8. 2022)
+
+- Zapsán event `00351`: Chodrockfest 2022, areál TJ Start `00220`, Domažlice, 12.–13. 8. 2022, cenové edice 550–850 Kč.
+- Jmenovaní účinkující: Harlej `00877`, Škwor `01004`, Dymytry `01005`, Traktor `00424`, Wohnout `00590`, Jelen `01006`, Pokáč `01007`, Jakub Děkan `01008`, Xindl X `01009`, Alkehol `00941`, Fast Food Orchestra `00593`, Komunál `00914`, Prague Conspiracy `01010`, Záviš `00026`, Lety Mimo `01011`, Sticx `01012`, Plexis `00408`.
+- Devět nových event-only profilů pro účinkující bez bezpečně ověřeného profilu; mimo punkovou větev se dále nerozvíjejí.
+- Přidán source profil `source_plexis_concert_branch_2022_part8.json`; aktualizovány indexy, profil Plexis a čítače.
+- Čítače: band 1012, venue 220, event 351, tour 5. Konkrétní den setu Plexis ani post-event potvrzení nejsou zatím doloženy.
+- Další krok: JamRock 2022 a Basinfirefest 2022; pokračovat i dalšími archivními koncerty Plexis z druhé poloviny roku.
