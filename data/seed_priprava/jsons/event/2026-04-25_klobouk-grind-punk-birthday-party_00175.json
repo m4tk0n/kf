@@ -86,6 +86,10 @@
     {
       "type": "event",
       "url": "https://www.kdykde.cz/akce/klobouk-grind-punk-birthday-party/"
+    },
+    {
+      "type": "secondary",
+      "url": "https://festivaly.eu/interpreti/carnal-diafragma/278066/uskutecnene-akce"
     }
   ],
   "sources": [
@@ -100,6 +104,16 @@
         "lineup",
         "time_start"
       ]
+    },
+    {
+      "url": "https://festivaly.eu/interpreti/carnal-diafragma/278066/uskutecnene-akce",
+      "role": "secondary",
+      "note": "Festivaly.eu řadí Klobouk GRIND/PUNK Birthday Party 25. 4. 2026 v Klubu Rockle mezi uskutečněné koncerty Carnal Diafragma; potvrzuje konání akce, nikoli samostatně odehrání setu Haters.",
+      "supports": [
+        "event_status",
+        "venue",
+        "date"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -108,6 +122,7 @@
   "verification_level": "archived_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
-    "Event je zachován jako proběhlá akce podle archivního kalendáře; jednotlivé vazby kapel zůstávají announced do získání post-event potvrzení."
+    "Event je zachován jako proběhlá akce podle archivního kalendáře; jednotlivé vazby kapel zůstávají announced do získání post-event potvrzení.",
+    "Konání akce je nezávisle podpořeno archivem uskutečněných koncertů Festivaly.eu; účast Haters jako odehraný set zůstává announced."
   ]
 }
