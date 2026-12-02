@@ -7,15 +7,15 @@
     "root_entity_key": "research-year-2022",
     "root_entity_name": "Ročníkový průchod 2022 – dokončení před rokem 2021",
     "max_depth": 3,
-    "last_completed": "Brněnecfest XXI 2022: 18/19 vystoupení potvrzeno. Identita posledního Průseru vyřešena: Bandzone detail Brněnecfestu přímo odkazuje na profil Průser / Bohušovice nad Ohří (zkoušení od jara 2014). Kutnohorský koncert 12. 11. 2022 odkazuje na odlišný profil Průser / Litvínov (vznik 1993); jde o dvě samostatné kapely stejného jména, profily 00759 a 00798 zůstávají oddělené. Nevyřešeno pouze skutečné odehrání setu Průser na Brněnecfestu a přesné venue v Kutné Hoře."
+    "last_completed": "Ročník 2022 – nová hloubková větev z Brněnecfestu přes Průser z Bohušovic na Eger Fest 2021+2022 (21.–22. 5. 2022). Založen event 00256 a venue 00168; do line-upu zapsáno 11 kapel z detailu Bandzone, dvě další avizované v textu zatím neznámé. Doplněny profily Exorcizphobia 00799 a Toxic Pancreas 00800, rozšířen M3ta 00596. Rok 2021 nezačínat."
   },
   "counts": {
-    "bands": 798,
-    "last_band_id": "00798",
-    "venues": 167,
-    "last_venue_id": "00167",
-    "events": 255,
-    "last_event_id": "00255",
+    "bands": 800,
+    "last_band_id": "00800",
+    "venues": 168,
+    "last_venue_id": "00168",
+    "events": 256,
+    "last_event_id": "00256",
     "tours": 5,
     "last_tour_id": "00005"
   },
@@ -70,7 +70,9 @@
     "Fest Pod Parou 2022 a Brněnecfest XXI: ověřit úplnost finálních line-upů, individuální odehrání prioritních kapel a všechny fyzické vazby; existující eventy neslučovat ani neduplikovat.",
     "Ročník 2022 není kompletní: aktuální _index_event_2022.json obsahuje 42 eventů. Je nutné projít všechny relevantní koncerty prioritních kapel, porovnat s indexem, doplnit chybějící eventy a uzavřít rok 2022 před zahájením roku 2021.",
     "Brněnecfest 2022: identita účinkujícího Průser je potvrzena jako kapela z Bohušovic nad Ohří (Bandzone profil proosaires, zkoušení od jara 2014), ale skutečné odehrání setu 02:20–03:10 dne 26. 6. 2022 stále není doloženo. Hledat post-event důkaz; stav announced.",
-    "Kutná Hora 12. 11. 2022 (event 00255): detail Bandzone identifikuje Průser jako starší kapelu z Litvínova (vznik 1993), odlišnou od bohušovického Průseru. Přesné venue akce není uvedeno; dohledat konkrétní prostor."
+    "Kutná Hora 12. 11. 2022 (event 00255): detail Bandzone identifikuje Průser jako starší kapelu z Litvínova (vznik 1993), odlišnou od bohušovického Průseru. Přesné venue akce není uvedeno; dohledat konkrétní prostor.",
+    "Eger Fest 2021+2022 (event 00256): Bandzone detail uvádí 11 kapel, ale propagační text tvrdí 13. Dohledat dvě chybějící kapely a případné post-event doklady; nepřidávat neznámá jména odhadem.",
+    "Brněnecfest 2022: identita Průseru potvrzena jako kapela z Bohušovic nad Ohří, ale skutečné odehrání setu 02:20–03:10 dne 26. 6. 2022 stále není doloženo."
   ],
   "next_step": "Dokončit ročník 2022: projít oficiální koncertní archivy všech prioritních CZ/SK kapel, porovnat kandidáty s event indexem, doplnit úplné programy, místa, účasti a post-event potvrzení do hloubky nejvýše 3 hran. Teprve po uzavření roku 2022 pokračovat rokem 2021; stejný postup opakovat pro všechny starší ročníky."
 }
