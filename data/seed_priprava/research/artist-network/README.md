@@ -2710,3 +2710,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00282`: **GOTHIC IGLAU 2024**, 19. 10. 2024, DKO Jihlava. Účinkující XIII. století, Jerusalem a Projekt XIII. Následný report a galerie potvrzují akci i vystoupení XIII. století; Jerusalem a Projekt XIII zůstávají announced.
 - Filmová premiéra Světec z pekla II v 17:00 je předprogram, nikoli kapela. Koncertní program začíná ve 20:00.
 - Čítače: band 902, venue 184, event 282, tour 5. Produkční import neproveden.
+
+
+## XIII. století – koncerty druhé poloviny roku 2024 (2. 12. 2026)
+
+- Event `00283`: Liberec, Bunkr club, 25. 10. 2024 od 19:00; vstupné 450 Kč. Zachována existující venue `00016`; rozpor adresy 876/11 vs. 1385/8 je otevřený.
+- Event `00284`: Brno, Metro Music Bar, původní termín 2. 11. 2024 od 20:30; oficiální klub uvádí přesun pro nemoc na 19. 4. 2025. Event je postponed, nikoli odehraný.
+- Event `00285`: Ostrava, Klub Barrák, 7. 11. 2024 od 20:00.
+- Event `00286`: Winter Solstice Eve 2024, Bratislava, Majestic Music Club. Program: Talebringer 18:30–18:55, Galadriel 19:20–20:00, Orkrist 20:25–21:20, XIII. století 21:40–23:10. Oficiální klub uvádí začátek 19:00; harmonogram uvádí první set 18:30.
+- Založeny profily Orkrist `00903` a Talebringer `00904`; Galadriel `00258` a XIII. století `00810` znovu použity. Individuální odehrání účastí v Bratislavě zatím nepotvrzeno.
+- Čítače: band 904, venue 184, event 286, tour 5. Produkční import neproveden.
