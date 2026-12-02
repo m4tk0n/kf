@@ -2680,3 +2680,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00277`: **XIII. STOLETÍ + All My Thorns**, 23. 3. 2024, Palác Akropolis, Praha. Oficiální pořadatel uvádí 19:00; Orbis Metallum 18:30 a Festivaly.eu 20:00. Rozpor zachován, použit oficiální čas.
 - All My Thorns je britská gothic-rocková čtveřice, event-only profil `00887`; XIII. století používá existující profil `00810`.
 - Obě účasti zůstávají announced bez post-event potvrzení. Čítače: band 887, venue 182, event 277, tour 5. Produkční import neproveden.
+
+
+## XIII. století – Česká 1, Kutná Hora (2. 12. 2026)
+
+- Event `00278`: **XIII. Století – Kutná Hora 2024**, 27. 4. 2024 od 20:30, Česká 1. Oficiální program PB Production uvádí vstupné 400 Kč; Kutnohorské listy koncert avizovaly 22. 4. 2024.
+- Venue `00183`: Česká 1, Česká 983, Kutná Hora.
+- Účast XIII. století zůstává announced bez post-event potvrzení. Čítače: band 887, venue 183, event 278, tour 5. Produkční import neproveden.
