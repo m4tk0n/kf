@@ -2117,3 +2117,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Kontrolní součet eventu `00198`: **40 confirmed_performed, 1 not_performed (Muerti), 24 announced z 65 setů**.
 - Fotografie: https://zkoncertu.cz/wp-content/uploads/2023/07/295820659_3487425798162049_9141645112420383331_n.jpg; kontext galerie: https://zkoncertu.cz/; harmonogram: https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png.
 - Výzkum pokračuje v ročníku 2022; ročník 2021 zůstává covidově odloženou edicí. Produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – kontrola fotodokumentace a navazujících archivů (2. 12. 2026)
+
+- Prohlédnuto 21 náhledových fotografií zkoncertu.cz spojených s fotodokumentací Festu Pod Parou 2022. Jediný snímek s jednoznačně čitelným označením další dosud neověřené kapely je Acidez; jeho účast byla potvrzena a zapsána samostatně. Další zobrazené fotografie bez čitelného názvu kapely nebo jednoznačného identifikátoru nebyly použity k potvrzení účasti.
+- Prověřeny také další koncertní archivy Bandzone (Vision Days, Zeměžluč, Totální nasazení, Bloody Mary, Punk Floid, Kohout plaší smrt). Jejich festivalové záznamy podporují již potvrzené účasti, ale samotný společný roster „a 41 dalších“ není důkazem odehrání každé uvedené kapely.
+- Nezměněné účasti zůstávají `announced`, pokud pro ně nebyl nalezen individuální post-event doklad. Samotná absence v neúplném koncertním archivu se nepovažuje za důkaz zrušení.
+- Aktuální kontrolní součet eventu `00198`: **40 confirmed_performed, 1 not_performed (Muerti), 24 announced z 65 setů**.
+- Další krok: pokračovat ověřováním 24 zbývajících položek, zejména Censorshit, Záviš, Call the Cops, Prawda a Stále Nič. Zohledňovat covidové rušení/přesuny v letech 2019–2022, ale nevyvozovat z pouhé absence, že konkrétní set byl zrušen. Rok 2021 nezačínat; produkční import neproveden.
