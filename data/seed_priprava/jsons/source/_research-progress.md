@@ -2627,3 +2627,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part8.json`; aktualizovány indexy, profil Plexis a čítače.
 - Čítače: band 1012, venue 220, event 351, tour 5. Konkrétní den setu Plexis ani post-event potvrzení nejsou zatím doloženy.
 - Další krok: JamRock 2022 a Basinfirefest 2022; pokračovat i dalšími archivními koncerty Plexis z druhé poloviny roku.
+
+
+## Plexis – JamRock 2021+2022 (9.–11. 6. 2022)
+
+- Zapsán event `00352`: JamRock 2021+2022 (vol. 14), Přírodní areál u letiště Žamberk `00221`, 9.–11. 6. 2022, start 12:00, vstupné 849–1 150 Kč.
+- Punkové a související kapely v záznamu: Totální nasazení `00003`, Vypsaná fiXa `00646`, Zakázaný ovoce `00129`, Alkehol `00941`, Komunál `00914`, Traktor `00424`, Trautenberk `00962`, Hakmak `00988`, E!E `00074`, Plexis `00408`, Lety Mimo `01013`, SPS `00024`, Kohout plaší smrt `00482`.
+- Lety Mimo má nový event-only profil `01013`, oddělený od záznamu `01011` z Chodrockfestu; bez ověření se neslučují.
+- Přidán source profil `source_plexis_concert_branch_2022_part9.json`; aktualizovány indexy, profil Plexis a čítače.
+- Čítače: band 1013, venue 221, event 352, tour 5. Konkrétní den setu Plexis a post-event potvrzení zůstávají nedoloženy.
+- Další krok: Basinfirefest 2022 (23.–26. 6.) a následně další archivní koncerty Plexis.
