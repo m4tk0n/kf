@@ -3019,3 +3019,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00350`: Kravín fest 2022 (vol. 6), Kravín Chválkov `00219`, 5.–6. 8. 2022, 19 jmenovaných kapel včetně Plexis.
 - Nové event-only profily: Čich feny `00999`, Plán to kill `01000`, The Revolt `01001`, S.A.S. `01002`, Ejakulující kokos `01003`.
 - Čítače: band 1003, venue 219, event 350. Další krok: Chodrockfest, JamRock, Basinfirefest. Produkční import neproveden.
+
+
+## Plexis – Chodrockfest 2022 (12.–13. 8. 2022)
+
+- Event `00351`: Chodrockfest 2022, areál TJ Start `00220`, Domažlice, 12.–13. 8. 2022; Plexis mezi 17 jmenovanými účinkujícími.
+- Nové event-only profily: Škwor `01004`, Dymytry `01005`, Jelen `01006`, Pokáč `01007`, Jakub Děkan `01008`, Xindl X `01009`, Prague Conspiracy `01010`, Lety Mimo `01011`, Sticx `01012`.
+- Čítače: band 1012, venue 220, event 351. Další: JamRock, Basinfirefest a koncertní archivy Plexis. Produkční import neproveden.
