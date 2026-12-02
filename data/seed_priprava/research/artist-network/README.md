@@ -4,11 +4,11 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
- > **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 s osmi eventy `00178`–`00185`, turné `00003` a sedm nových míst. Maximální hloubka této větve je 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 s osmi eventy `00178`–`00185`, turné `00003` a sedm nových míst. Maximální hloubka této větve je 3 hrany.
 >
- > **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`, zejména úplným programem festivalu 2025, festivalem 2024 a koncerty 2024–2025; poté podle autoritativního checkpointu.
+> **Navazující pořadí:** pokračovat koncertní historií Starých pušek `00049`, zejména úplným programem festivalu 2025, festivalem 2024 a koncerty 2024–2025; poté podle autoritativního checkpointu.
 >
-> **Hloubka výzkumu:** Pro aktivní větev F.O.S.GEN. platí limit nejvýše 3 doložené hrany. Starší větve si zachovávají vlastní zaznamenané limity.
+ > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
 > **Aktivní katalog:** typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní registry číselných ID pro svůj druh entity. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají přímo v souborech `source/*.json`; vazby na ně jsou v `sources[]` příslušných entit. Žádný společný `_index.json` ani souhrnný registr všech typů se nevytváří.
 
