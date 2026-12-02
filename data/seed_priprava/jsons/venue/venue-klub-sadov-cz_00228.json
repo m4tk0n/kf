@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "id": "00228",
+  "key": "venue-klub-sadov-cz",
+  "name": "Klub Sadov",
+  "city": "Sadov",
+  "country": "CZ",
+  "address": "Sadov 127, Sadov, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-plesnivy-fazole-nizka-uroven-sadov/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Koncertní klub v obci Sadov."
+  },
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-plesnivy-fazole-nizka-uroven-sadov/",
+      "note": "Archivní detail uvádí Klub Sadov, Sadov 127.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ]
+}
