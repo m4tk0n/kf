@@ -2410,3 +2410,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální kontrola eventu 00198: 20 confirmed_performed, 1 not_performed (Muerti), 31 announced z 52 položek.
 - Zdroje: https://collaborate.darkzin.cz/shlednute-kapely/rv-4/; https://collaborate.darkzin.cz/shlednute-kapely/the-varukers/.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – potvrzení Ignite, RV-4 a The Varukers (2. 12. 2026)
+
+- Individuální archivy „Shlédnuté kapely“ na Darkzin uvádějí Fest Pod Parou 2021 + 2022 (vol. 19), 28.–30. 7. 2022, na Bojišti v Trutnově u Ignite (00671), RV-4 (00033) a The Varukers (00679). Všechny tři účasti jsou změněny na confirmed_performed; zdroje doplněny do profilů kapel i eventu.
+- Jde o post-event záznamy v individuálních archivech kapel, nikoli o doklad přesného času setu.
+- U Starých pušek Bandzone archiv proběhlých koncertů za rok 2022 uvádí 13 koncertů, ale Fest Pod Parou mezi nimi není. Jde pouze o negativní stopu v neúplném koncertním archivu, nikoli o důkaz neúčasti; status proto zůstává announced. Censorshit je zatím doložen jen programem a předfestivalovým oznámením.
+- Aktuální kontrola eventu 00198: 20 confirmed_performed, 1 not_performed (Muerti), 31 announced z 52 položek.
+- Zdroje: https://collaborate.darkzin.cz/shlednute-kapely/ignite/; https://collaborate.darkzin.cz/shlednute-kapely/rv-4/; https://collaborate.darkzin.cz/shlednute-kapely/the-varukers/; https://bandzone.cz/starepusky?at=gig&gy=2022.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
