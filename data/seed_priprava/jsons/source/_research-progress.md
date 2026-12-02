@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 30 confirmed_performed, 1 not_performed, 34 announced z 65 setů.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 33 confirmed_performed, 1 not_performed, 31 announced z 65 setů.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -18,12 +18,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 837 | `00837` |
+| Kapely (položky indexu) | 835 | `00841` |
 | Místa | 173 | `00173` |
 | Akce | 266 | `00266` |
 | Turné | 5 | `00005` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=837`, `venue=173`, `event=266`, `tour=5`.
+Autoritativní čítače v `jsons/_counters.json`: `band=841`, `venue=173`, `event=266`, `tour=5`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -2047,3 +2047,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Aktuální kontrolní součet eventu: **30 confirmed_performed, 1 not_performed (Muerti), 34 announced z 65 setů**.
 - Další krok: pokračovat post-event kontrolou zbývajících 34 oznámených účastí, prioritně Censorshit (`00651`) a Záviš. Rok 2021 nezačínat; produkční import neproveden.
 - Zdroj: https://www.nasrot.cz/akce/koncerty/s35.aspx.
+
+
+## Fest Pod Parou 2022 – další tři post-event potvrzení (2. 12. 2026)
+
+- **Davová psychóza** (`00063`): Festivaly.eu v gigografii „Uskutočnené koncerty“ uvádí Fest Pod Parou 2022, Bojiště Trutnov, 28.–30. 7. 2022. Účast změněna na `confirmed_performed`; slot podle oficiálního plakátu 29. 7. 2022, 19:50, Stage A.
+- **Bloodsucking Zombies from Outer Space** (`00841`): Festivaly.eu v gigografii „Uskutečněné koncerty“ uvádí Fest Pod Parou 2022, Bojiště Trutnov, 28.–30. 7. 2022. Účast změněna na `confirmed_performed`; slot podle oficiálního plakátu 29. 7. 2022, 23:40, Stage A.
+- **The Twinkles** (`00839`): profil interpreta Festivaly.eu uvádí Fest Pod Parou 2022 v sekci „Conciertos celebrados“ (uskutečněné koncerty). Účast změněna na `confirmed_performed`; slot podle oficiálního plakátu 29. 7. 2022, 16:35, Stage A.
+- Zdroje byly doplněny do eventu `00198` a příslušných kapelních profilů; založeny source profily `source_davova-psychoza_fest_pod_parou_2022.json`, `source_bloodsucking-zombies-from-outer-space_fest_pod_parou_2022.json` a `source_the-twinkles_fest_pod_parou_2022.json`.
+- Aktuální kontrolní součet eventu: **33 confirmed_performed, 1 not_performed (Muerti), 31 announced z 65 setů**. Davová psychóza je vedena přes profil `00063`; duplicitní profil `00250` zůstává otevřený a nebyl sloučen.
+- Další krok: pokračovat post-event kontrolou zbývajících 31 oznámených účastí, prioritně Censorshit (`00651`), Záviš (`00026`), Los Fastidios (`00613`) a UK Subs (`00608`). Rok 2021 nezačínat; produkční import neproveden.
+- Zdroje: https://festivaly.eu/sk/interpreti/davova-psychoza/2421/uskutocnene-akcie; https://festivaly.eu/interpreti/bloodsucking-zombies-from-outer-space/2918/uskutecnene-akce; https://festivaly.eu/es/artistas/the-twinkles/86956.
