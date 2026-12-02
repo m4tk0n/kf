@@ -1747,3 +1747,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: Darkzin (archivní program a časy), Festivaly.eu (datum a lineup 18), Bandzone (koncertní archiv účinkujících), oficiální Vision Days YouTube (post-event důkaz pěti setů), oficiální historie Vision Days (kapela uvádí, že 25. 6. pořádala Brněnecfest).
 - Další krok: dokončit individuální potvrzení zbývajících 14 účastí a identitu Průser; prověřit koncertní síť prioritních účinkujících v roce 2022 do hloubky nejvýše 3 hran. Ročník 2022 není uzavřen a rok 2021 se nesmí začít.
 - Produkční import neproveden.
+
+
+## Brněnecfest XXI 2022 – další post-event ověření (2. 12. 2026)
+
+- Devět dalších účastí je potvrzeno samostatnými archivními profily kapel Darkzin, které uvádějí Brněnecfest XXI dne 25. 6. 2022 mezi minulými akcemi: Tragedis, Driák, Totální nasazení, Vision Days, SPS, Acidez, E!E, Dukla Vozovna a Zputnik.
+- Spolu s pěti kapelami doloženými přímo dokumentem Vision Days (The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty, Muerti) je nyní `confirmed_performed` 14 z 19 kapel.
+- Zbývajících pět: P.U.M., VHS, Punk Floid, Průser a Bez šance. Zůstávají `announced`; pouhý archivní program ani společný Bandzone listing nepovyšujeme na post-event důkaz.
+- Festivaly.eu stále uvádí 18 jmen a vynechává P.U.M.; Darkzinův archivní program uvádí 19 jmen. Rozpor zachovat.
+- Další krok: dohledat individuální post-event důkaz zbývajících pěti kapel a ověřit identitu Průser bez slučování jmenovců. Rok 2021 nezačínat.
+- Produkční import neproveden.
