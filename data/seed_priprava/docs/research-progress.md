@@ -232,3 +232,13 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Založena místa Městské sady Opava `00198` a Kostel sv. Václava `00199`; přidány source soubory `source-baby-secondhand-joy-run-2015.json` a `source-baby-secondhand-tattoo-session-2016.json`.
 - Aktualizovány indexy míst a eventů 2015/2016, čítače, profil Baby Secondhand a aktivní checkpoint. Stav katalogu: 975 kapel, 199 míst, 316 akcí, 5 turné. Produkční import neproveden.
 - Další krok: ověřit Tattoo Session 2016 zpětným dokladem a dohledat další koncerty 2015–2017; identifikovat další kapely uvedené na Joy Run.
+
+
+## 2. 12. 2026 – Baby Secondhand – Klub Art, 18. 11. 2017
+
+- Oficiální kulturní kalendář Opavy pro listopad 2017 uvádí 18. 11. v 20:00 v Klubu Art koncert Baby Secondhand + Cheers.
+- Založen event `00317`, navázán na existující profily Baby Secondhand `00606`, Cheers `00499` a venue Klub Art `00192`.
+- Záznam zůstává `announced` / `listed`: zatím nebyl nalezen nezávislý post-event doklad, který by potvrzoval skutečné odehrání.
+- Přidán zdroj `source-baby-secondhand-cheers-opava-2017.json`; aktualizovány event index 2017, čítač, profil Baby Secondhand a aktivní checkpoint.
+- Stav katalogu: 975 kapel, 199 míst, 317 akcí, 5 turné. Produkční import neproveden.
+- Další krok: prověřit další koncerty 2015–2017 a zpětně potvrdit oznámené termíny.
