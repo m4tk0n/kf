@@ -25,9 +25,16 @@
   "logo_url": null,
   "description": {
     "period": "1987-1990; 2001-2015",
-    "text": "Bratislavská punková skupina založená na jaře 1987. První sestavu tvořili Ján Krpelán (zpěv), Braňo „Špako“ Špaček a Peter Deák (kytary), Marek Gazdík (baskytara) a Martin Števko (bicí). Po personálních změnách se kapela v roce 1988 přejmenovala na Schizofréniu; původní jméno Mladé rozlety se vrátilo při obnovení skupiny na vzpomínkovém koncertě 29. listopadu 2001 v bratislavském klubu Elam. V obnovené sestavě hráli původní členové doplnění o Petera Devinského a Lojza Horníka; později Horníka vystřídal Peter Štenda. Období původní činnosti a pozdějšího návratu jsou v pramenech rozlišena, nikoli sloučena do nepřerušené aktivity."
+    "text": "Bratislavská punková skupina založená na jaře 1987. První sestavu tvořili Ján Krpelán (zpěv), Braňo „Špako“ Špaček a Peter Deák (kytary), Marek Gazdík (baskytara) a Martin Števko (bicí). Po personálních změnách se kapela v roce 1988 přejmenovala na Schizofréniu; původní jméno Mladé rozlety se vrátilo při obnovení skupiny na vzpomínkovém koncertě 29. listopadu 2001 v bratislavském klubu Elam. V obnovené sestavě hráli původní členové doplnění o Petera Devinského a Lojza Horníka; později Horníka vystřídal Peter Štenda. Období původní činnosti a pozdějšího návratu jsou v pramenech rozlišena, nikoli sloučena do nepřerušené aktivity. Vystoupila také na Punk Islandu vol. 3 dne 16. 7. 2004; stejný profil je propojen i s prvním ročníkem 2002."
   },
-  "first_concert": null,
+  "first_concert": {
+    "date": "1988-08-01",
+    "period": "srpen 1988",
+    "event_name": null,
+    "city": "Bratislava",
+    "venue_id": null,
+    "note": "Premiérový koncert ve VŠ klubu Konventná; přesný den není zcela jednotně doložen."
+  },
   "discography": [
     {
       "year": 1988,
@@ -46,6 +53,12 @@
       "title": "Live",
       "format": "live recording",
       "reissue": false
+    },
+    {
+      "year": 2001,
+      "title": "Live in Elam",
+      "format": "live album",
+      "reissue": false
     }
   ],
   "sources": [
@@ -60,6 +73,26 @@
     {
       "url": null,
       "note": "Uživatelem dodaný přepis plakátu Punk Island vol. 1 uvádí kapelu v sobotním programu 20. 7. 2002."
+    },
+    {
+      "url": "https://www.databazapunku.sk/kapela/mlade-rozlety/",
+      "note": "Rozsáhlá historie 1987–1990 a 2001–2015, Bratislava, sestavy, diskografie a návrat."
+    },
+    {
+      "url": "https://www.projektpunk.cz/online/Mlade-rozlety",
+      "note": "Encyklopedie československé alternativní scény potvrzuje roky 1987–1990 a nahrávky."
+    },
+    {
+      "url": "https://www.frenky.sk/clanok/506/peter_deak-mlade_rozlety_a_karpina.html",
+      "note": "Rozhovor s Petrem Deákem o Mladých rozletech a Karpině."
+    },
+    {
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "note": "Dobový report potvrzuje účast na Punk Islandu 16. 7. 2004."
+    },
+    {
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "note": "Vasárnap uvádí Mladé Rozlety v programu 2004."
     }
   ]
 }
