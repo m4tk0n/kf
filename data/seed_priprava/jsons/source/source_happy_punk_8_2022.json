@@ -1,0 +1,143 @@
+[
+  {
+    "type": "source",
+    "key": "source-happy-punk-8-2022-punkfloid",
+    "url": "https://www.punkfloid.com/nove-mesto-nad-vahom-sk-happy-punk-klub-za-rampami",
+    "domain": "punkfloid.com",
+    "title": "Happy Punk 8! – oficiální program",
+    "source_type": "official_event_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-happy-punk-8-2022-nove-mesto-nad-vahom-klub-za-rampami",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;times;price",
+        "evidence": "Oficiální stránka Punk Floid uvádí 14. 5. 2022, Klub Za Rampami, vstupné 13 €, deset kapel a přesný harmonogram."
+      },
+      {
+        "entity_key": "band-skor-ci-neskor-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Skôr či Neskôr v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-inseminacni-stanice-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Inseminační stanice v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-vvu-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí !V.V.Ú. v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-zputnik-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Zputnik v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-ilegality-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Ilegality v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-sitnan-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Sitňan v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-punk-floid-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Punk Floid v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-muerti-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Muerti v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-nekultura-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí Nekultúra v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "band-box-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiální program Happy Punk 8 uvádí BOX v harmonogramu 14.–15. 5. 2022."
+      },
+      {
+        "entity_key": "venue-klub-za-rampami-nove-mesto-nad-vahom-sk",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Oficiální program uvádí Klub Za Rampami v Novém Meste nad Váhom."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Program dokládá účastníky a časy; jednotlivé odehrání je potvrzeno jen u kapel s post-event důkazem."
+  },
+  {
+    "type": "source",
+    "key": "source-happy-punk-8-2022-skor-ci-neskor",
+    "url": "https://bandzone.cz/skorcineskor?at=info",
+    "domain": "bandzone.cz",
+    "title": "Skôr či Neskôr – retrospektiva kapely",
+    "source_type": "official_band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-happy-punk-8-2022-nove-mesto-nad-vahom-klub-za-rampami",
+        "entity_type": "event",
+        "field_name": "event_status;date;venue",
+        "evidence": "Kapela výslovně píše, že v květnu 2022 odehrála Happy Punk 8 v Novém Meste nad Váhom."
+      },
+      {
+        "entity_key": "band-skor-ci-neskor-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Retrospektiva kapely potvrzuje odehrání Happy Punk 8 v květnu 2022."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-klub-za-rampami-profile",
+    "url": "https://www.zarampami.sk/kontakt",
+    "domain": "zarampami.sk",
+    "title": "Klub Za Rampami – oficiální kontakt",
+    "source_type": "official_venue_profile",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "venue-klub-za-rampami-nove-mesto-nad-vahom-sk",
+        "entity_type": "venue",
+        "field_name": "name;city;country;address;urls",
+        "evidence": "Oficiální kontakt uvádí Klub Za Rampami, Trenčianska 1189, Nové Mesto nad Váhom, 915 01."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  }
+]
