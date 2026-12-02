@@ -3033,3 +3033,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Event `00352`: JamRock 2021+2022 (vol. 14), Přírodní areál u letiště Žamberk `00221`, 9.–11. 6. 2022; Plexis a 12 punkových/souvisejících kapel.
 - Nový event-only profil Lety Mimo `01013`, oddělený od záznamu `01011` z Chodrockfestu.
 - Čítače: band 1013, venue 221, event 352. Další krok: Basinfirefest 2022.
+
+
+## Plexis – Basinfirefest 2022 (23.–26. 6. 2022)
+
+- Event `00353`: Basinfirefest 2020 + 2021 + 2022, hřiště Spálené Poříčí `00222`, 23.–26. 6. 2022.
+- Oficiální rozpis pořadatele z 25. 5. 2022 uvádí 52 kapel po dnech; historický archiv Darkzin navíc uvádí Plexis, bez dne. Plexis proto zůstává `announced`, nikoli potvrzené odehrání.
+- Zapsáno celkem 53 kapelních vazeb. U 52 kapel je den převzat z oficiálního rozpisu; samotný rozpis nedokládá skutečné odehrání setů.
+- Přidáno venue `00222`, event `00353`, 36 nových kapelních profilů `01014–01050` s vynechaným ID `01037` (Dog Eat Dog je již evidováno jako `00696`), source profil `source_plexis_concert_branch_2022_part10.json`. Acid Row `00996` rozšířeno z event-only profilu na ověřený profil.
+- Čítače: band 1050, venue 222, event 353. Produkční import neproveden.
