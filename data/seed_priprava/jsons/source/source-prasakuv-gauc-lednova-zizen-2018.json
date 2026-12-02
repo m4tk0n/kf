@@ -1,0 +1,54 @@
+[
+  {
+    "type": "source",
+    "key": "source-prasakuv-gauc-lednova-zizen-2018-live-video",
+    "url": "https://bandzone.cz/prasakuvgauc/video/59089-cekani-prasakuv-gauc.html",
+    "domain": "bandzone.cz",
+    "title": "Prasákův Gauč – Čekání, živé vystoupení Lednová Žízeň 2018",
+    "source_type": "band_live_video",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "Živé vystoupení Vznik: 20.1.2018. Start sezony 2018 na akci Lednová Žízeň v Kolínské pivnici U Vodvárků.",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-lednova-zizen-nezfales-jednota-kolin-blikajici-miminko-prasakuv-gauc-u-vodvarku-2018-01-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Vlastní video kapely potvrzuje její vystoupení na Lednové Žízni 20. 1. 2018 v U Vodvárků."
+      },
+      {
+        "entity_key": "band-prasakuv-gauc-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Kapela zveřejnila živý záznam z této akce."
+      }
+    ],
+    "notes": "Přímý kapelní záznam vystoupení."
+  },
+  {
+    "type": "source",
+    "key": "source-lednova-zizen-2018-the-fialky-archive",
+    "url": "https://thefialky.cz/odehrane-koncerty/",
+    "domain": "thefialky.cz",
+    "title": "The Fialky – odehrané koncerty, leden 2018",
+    "source_type": "played_concert_archive",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": "So 20 Led 2018, Kolín/U Vodvárků, Lednová žízeň: Nežfaleš, Jednota Kolín, Blikající miminko, Prasákův Gauč.",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-lednova-zizen-nezfales-jednota-kolin-blikajici-miminko-prasakuv-gauc-u-vodvarku-2018-01-20",
+        "entity_type": "event",
+        "field_name": "bands",
+        "evidence": "Archiv uvádí datum, místo, název akce a čtyři kapely."
+      }
+    ],
+    "notes": "Archiv odehraných koncertů; samostatný živý videozáznam je k dispozici pro Prasákův Gauč."
+  }
+]
