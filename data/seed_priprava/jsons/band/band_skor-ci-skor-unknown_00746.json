@@ -1,20 +1,22 @@
 {
   "type": "band",
   "id": "00746",
-  "key": "band-skor-ci-skor-unknown",
+  "key": "band-skor-ci-neskor-sk",
   "identity_id": "00746",
-  "name": "Skôr či Skôr",
+  "name": "Skôr či Neskôr",
   "aliases": [],
-  "city": null,
-  "country": null,
-  "formed": null,
-  "genres": [],
-  "classification": "unclassified",
+  "city": "Bratislava",
+  "country": "SK",
+  "formed": 2015,
+  "genres": [
+    "punk rock"
+  ],
+  "classification": "priority_cz_sk_punk",
   "urls": [],
   "logo_url": null,
   "description": {
     "period": null,
-    "text": "Event-only profil účinkujícího pod názvem Skôr či Skôr; identita a původ nejsou v dostupném programu jednoznačně doloženy. Profil je omezen na doložené uvedení v programu a neslouží jako potvrzení dalších biografických údajů."
+    "text": "Slovenská punkrocková kapela Skôr či Neskôr z Bratislavy, uvedená v programu Brněnecfestu XVIII dne 1. 7. 2017. Bandzone profil uvádí první zkoušky v dubnu 2015 a první koncert v listopadu 2015."
   },
   "first_concert": null,
   "discography": [],
@@ -26,11 +28,15 @@
     {
       "url": "https://bandzone.cz/koncert/418787-2017-07-01-_79593-areal-pod-kominem",
       "note": "Brněnecfest 2017: účinkující uveden v historickém programu."
+    },
+    {
+      "url": "https://bandzone.cz/koncert/418787-2017-07-01-_79593-areal-pod-kominem",
+      "note": "Detail Brněnecfestu XVIII uvádí Skôr či Neskôr mezi vystupujícími a odkazuje na profil kapely z Bratislavy."
     }
   ],
   "status": "pending",
-  "confidence": 0.45,
-  "verification_level": "event_listing_only",
+  "confidence": 0.85,
+  "verification_level": "bandzone_profile_and_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
     "Event-only profil; další historii rozšiřovat až po jednoznačném ověření identity."
