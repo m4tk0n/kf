@@ -2673,3 +2673,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Venue `00182`: klub OKO, Havlíčkův Brod, Smetanovo nám. 30.
 - Alvaréz Peréz dostal event-only profil `00886`; existující profil Výsměch? `00811` byl znovu použit, bez duplicity. Všechny účasti zůstávají announced bez post-event reportu.
 - Čítače: band 886, venue 182, event 276, tour 5. Produkční import neproveden.
+
+
+## XIII. století + All My Thorns – Palác Akropolis (2. 12. 2026)
+
+- Event `00277`: **XIII. STOLETÍ + All My Thorns**, 23. 3. 2024, Palác Akropolis, Praha. Oficiální pořadatel uvádí 19:00; Orbis Metallum 18:30 a Festivaly.eu 20:00. Rozpor zachován, použit oficiální čas.
+- All My Thorns je britská gothic-rocková čtveřice, event-only profil `00887`; XIII. století používá existující profil `00810`.
+- Obě účasti zůstávají announced bez post-event potvrzení. Čítače: band 887, venue 182, event 277, tour 5. Produkční import neproveden.
