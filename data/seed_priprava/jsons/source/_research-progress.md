@@ -1665,3 +1665,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová prioritní kapela `00793`: Ešus, Kozojedy, CZ, punk rock; diskografie a další historie zůstávají otevřené.
 - Akce je samostatná výroční oslava, není součástí turné `00004`.
 - Source profil: `source_tri_sestry_37_let_open_air_2022.json`. Produkční import neproveden.
+
+
+## Petrovice fest 2022 – Petrovice u Sedlčan (2. 12. 2026)
+
+- Event `00243`: Petrovice fest 2022, 18.–19. 6. 2022, Tréninkové hřiště SK Petrovice (`00159`), začátek 16:00, vstupné 590 Kč v předprodeji.
+- Line-up a časy: E!E 18:00–18:50, Visací Zámek 19:30–20:45, Tři Sestry 21:30–23:30, MZH 00:00–00:50 (už 19. 6.). Všechny účasti confirmed_performed.
+- Oficiální historie Petrovice festu potvrzuje, že ročník 2022 byl sedmý a vystoupily Tři Sestry a Visací Zámek; archiv akce doplňuje E!E a MZH i kompletní harmonogram.
+- Nové venue `00159`: Tréninkové hřiště SK Petrovice, Petrovice u Sedlčan 197, 262 55 Petrovice, GPS 49.552621, 14.336261; oficiální web festivalu.
+- Event je samostatný festival, není součástí turné `00004`. Produkční import neproveden.
