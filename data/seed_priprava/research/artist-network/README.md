@@ -2180,7 +2180,7 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - 2024: Brněnecfest XXIII, 22.–23. 6. 2024, event 00200, venue 00001, 19 kapel. Kompletní rozpis z archivního programu; The Fialky mají post-event potvrzení vlastního setu v 18:55.
 - 2025: Brněnecfest XXIV, 5.–6. 7. 2025, existující event 00189, venue 00001, 19 časovaných kapel + alternativní nečasovaný záznam Muerti. The Fialky potvrzují vlastní set 00:30 a Staré pušky jsou potvrzeny post-event archivem. VHS vs. Muerti zůstává nevyřešená varianta programu.
 - 2026: Brněnecfest XXV, 4.–5. 7. 2026, existující event 00001, venue 00001. Opraveny chybné band ID vazby v původním eventu. Finální tisková zpráva pořadatele obsahuje 18 časovaných kapel; Houba je přidána bez času podle odlišné archivní varianty. The Fialky potvrzují vlastní set v 18:55. Rozpor Inseminační stanice/VHS a Volant/Houba je zachován.
-- Doplněn profil Jaksi Taksi 00739; využity existující profily kapel včetně Acidez 00670 a Banda 00098. Nové duplicitní venue nevzniklo; všechny ročníky jsou propojeny na existující areál 00001.
+- Doplněny profily Jaksi Taksi 00739 a event-only Banda 00740; Acidez 00670 je existující profil. Neidentifikovaná Banda není sloučena s jmenovcem z Chrudimi 00098. Nové duplicitní venue nevzniklo; všechny ročníky jsou propojeny na existující areál 00001.
 - Zdroje: source_brnenecfest_2024_2026.json (8 záznamů). Aktualizovány eventy, kapelní profily, indexy, čítače a checkpoint.
-- Katalog po zápisu: 733 kapelních profilů, 139 venue, 200 eventů, 3 tour. Produkční import neproběhl.
+- Katalog po zápisu: 734 kapelních profilů, 139 venue, 200 eventů, 3 tour. Produkční import neproběhl.
 - Další krok: ověřit individuální odehrání dalších prioritních kapel a rozvinout jejich koncertní síť do maximální hloubky 3 hran; začít Jaksi Taksi, SPS, Nežfaleš, Vision Days, Driák, Inseminační stanice a E!E.
