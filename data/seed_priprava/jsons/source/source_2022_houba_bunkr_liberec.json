@@ -1,0 +1,49 @@
+[
+  {
+    "type": "source",
+    "key": "source-houba-bunkr-liberec-2022",
+    "url": "https://www.houba.info/koncerty/20220415-liberec-bunkr/",
+    "domain": "houba.info",
+    "title": "Liberec Bunkr 2022 – koncertní archiv Houba",
+    "source_type": "official_band_event_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-houba-kohout-plasi-smrt-sex-deviants-liberec-bunkr-2022-04-15",
+        "entity_type": "event",
+        "field_name": "date;name;venue;bands",
+        "evidence": "Oficiální koncertní archiv Houby uvádí 15. 4. 2022, Liberec / Bunkr a skupiny Kohout plaší smrt a Sex Deviants."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Archiv Houby uvádí koncert kapely v Bunkru v Liberci dne 15. 4. 2022."
+      },
+      {
+        "entity_key": "band-kohout-plasi-smrt-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu Houby uvádí Kohout plaší smrt mezi skupinami."
+      },
+      {
+        "entity_key": "band-sex-deviants",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Detail koncertu Houby uvádí Sex Deviants mezi skupinami."
+      },
+      {
+        "entity_key": "venue-bunkr-music-club",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail koncertu uvádí místo Liberec / Bunkr."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Archivní listing nepotvrzuje samostatně uskutečnění koncertu; účasti zůstávají announced."
+  }
+]
