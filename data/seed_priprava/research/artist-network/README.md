@@ -2782,3 +2782,15 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/biker%E2%80%99s-fest-2025-vol-3-/; https://www.jiznicechy.cz/kalendar/12362-biker-s-fest-3-rocnik-rockoveho-festivalu; https://bikersfest.cz/o-festivalu/; https://www.blamage.cz/; https://www.kapelakrypton.cz/biografie/; https://www.fata-morgana.cz/.
 - Čítače: band 929, venue 188, event max ID 00294, tour 5. Produkční import neproveden.
 - Další krok: Zatrest fest 2025, 21. 6. 2025.
+
+
+## XIII. století – Zatrest Fest 2025, Chomoutov u Olomouce (21. 6. 2025)
+
+- Založen event `00295`: **Zatrest Fest 2025 (vol. 4)**, 21. 6. 2025 od 13:00, fotbalové hřiště TJ Sokol Chomoutov; nové venue `00189`, Dalimilova 45/81, Olomouc-Chomoutov, GPS 49.639899, 17.226934.
+- GoOut a Darkzin uvádějí devět kapel; Olomoucký deník a Bandzone doplňují Zatrest jako desátou. Line-up: XIII. století, The Fialky, Vision Days, Tragedis, Muerti, Našrot, Gummy Pig, 111. pivní peruť, Nemístné návrhy a Zatrest.
+- The Fialky uvádějí XIII. století v 19:15; oficiální archiv Našrot uvádí změnu setu na cca 16:30. Ostatní sety nemají ověřené časy.
+- Založeny profily `00930` Gummy Pig (historická HC/punk kapela z roku 1989, demo Yuppie! 1991, pozdější reunion) a `00931` Nemístné Návrhy (Kladno, surf/dance music). Existující profily XIII. století `00810`, The Fialky `00002`, Vision Days `00011`, Tragedis `00013`, Muerti `00589`, Našrot `00781`, 111. pivní peruť `00078` a Zatrest `00216` znovu použity.
+- Opravená lokalizace: „Chomutov-Olomouc“ v archivním záznamu je chybný/nejednoznačný zápis; GoOut a Bandzone potvrzují Chomoutov u Olomouce, adresu Dalimilova 45/81.
+- Všech deset účastí zůstává announced bez individuálního post-event potvrzení. Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/zatrest-fest-2025-vol-4-/; https://goout.net/cs/zatrest-fest-2025/szuswnx/; https://www.olomoucky.denik.cz/zpravy_region/zatrest-fest-olomouc-chomoutov-festival-punk-rock.html; https://www.thefialky.cz/odehrane-koncerty/; https://www.nasrot.cz/akce/koncerty/s35.aspx.
+- Čítače: band 931, venue 189, event max ID 00295, tour 5. Produkční import neproveden.
+- Další krok: KilianGang Kemp 2025, 10.–12. 7. 2025, rybník Olšovec, Jedovnice.
