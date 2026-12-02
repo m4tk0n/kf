@@ -1,0 +1,79 @@
+{
+  "type": "event",
+  "id": "00245",
+  "tour_id": null,
+  "key": "event-magmafest-2022-jihlava-amfiteatr-brezinovy-sady",
+  "name": "Magmafest 2022",
+  "event_type": "festival",
+  "date": "2022-08-12",
+  "date_from": "2022-08-12",
+  "date_to": "2022-08-13",
+  "city": "Jihlava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00161",
+  "venue_key": "venue-amfiteatr-brezinovy-sady-jihlava-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-08-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-08-12/2022-08-13",
+    "text": "Dvoudňový ročník festivalu Magmafest v Letním kině Jihlava. Archiv proběhlých koncertů E!E uvádí vystoupení E!E 12. 8. 2022; festivalový archiv potvrzuje termín 12.–13. 8. 2022 a místo Letní kino Jihlava. Kompletní line-up zatím nebyl dohledán."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022"
+    },
+    {
+      "type": "festival_archive",
+      "url": "https://festivaly.eu/en/%40magmafest"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022",
+      "note": "Archiv proběhlých koncertů E!E uvádí 12. 8. 2022, Magmafest, Jihlava / Letní kino.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://festivaly.eu/en/%40magmafest",
+      "note": "Archiv festivalu uvádí Magmafest 2022 ve dnech 12.–13. 8. 2022 v Letním kině Jihlava.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "band_archive_and_festival_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E je confirmed_performed; ostatní účinkující zatím nejsou ověřeni. Kompletní line-up a časy zůstávají otevřené."
+  ]
+}
