@@ -1,0 +1,79 @@
+{
+  "type": "event",
+  "id": "00357",
+  "tour_id": null,
+  "key": "event-00357-plexis-teplice-2022-2022-10-22",
+  "name": "PLEXIS - Teplice 2022",
+  "event_type": "concert",
+  "date": "2022-10-22",
+  "date_from": "2022-10-22",
+  "date_to": "2022-10-22",
+  "city": "Teplice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00128",
+  "venue_key": null,
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00408",
+      "band_key": "band-plexis-cz",
+      "name": "Plexis",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-22",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00557",
+      "band_key": "band-the-peacemakers-cz",
+      "name": "The Peacemakers",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-22",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-10-22",
+    "text": "Koncert Plexis v Teplice dne 2022-10-22. Archivní detail uvádí místo, začátek 20:00 a line-up. Konkrétní odehrání jednotlivých setů není tímto archivním listingem nezávisle potvrzeno."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-teplice-2022/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-teplice-2022/",
+      "note": "Archivní detail uvádí datum 2022-10-22, místo konání, line-up; začátek 20:00.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
