@@ -1334,3 +1334,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - GOD SAVE aftermovie potvrzuje skutečně odehrané vystoupení Staré Pušky a dalších kapel. Rozpor Modrý Pondělí vs. Pondělníci je otevřený; čas 19:00 nebyl přiřazen konkrétnímu profilu. Střepy a střípky má čas začátku nejednotný 19:00/20:00, proto zůstává null. Punk Rock Xmas má oficiální set Stará Puška 20:00–21:00.
 - Nové profily 00105–00111: Modrý Pondělí, Do řady!, TOSH!, Crow to Crow, Krwawý Koleno, Garage Rattlesnakes a Death in Your Yard (Izrael; pouze minimální účastnický záznam). Aktualizovány také existující profily Staré Pušky, Funkce šroubu, PPB, The Fialky, Nežfaleš a Štamgasti.
 - Zdrojový soubor `source_stara_puska_2026.json`. Celkový stav seedu: 111 kapel, 32 míst, 32 akcí 2026, 2 turné. Produkční import neproveden.
+
+
+## Staré pušky – skupina, festival a koncertní vazby (2. 12. 2026)
+
+- Skupina **Staré pušky 00049** je oddělena od sólového projektu **Stará Puška 00025**. Personální/historické vazby: Sydney → Degradace; Bart → Proti směru; Standa má podle oficiální historie Starých pušek dřívější hostování v Degradaci; Bandzone a Mighty Sounds uvádějí také Naarden jako součást hudebních kořenů.
+- Zapsán **Staré pušky festival 2026 (vol. 3)**, 10.–11. 7. 2026, Hlučínská štěrkovna (event 00033, venue 00033). Propojené kapely: The Fialky, Staré pušky, !V.V.Ú., Houba, Driák, Volant, Springless, Bratislavské Dievčatá, Švindl, Jednota Kolín, Dafy and the Rafters, Prinz von Sternberg, Jiří Drtil, Jarek Murin a samostatná Stará Puška.
+- Programové seznamy se rozcházejí: městský archiv, Darkzin a pozdější archiv The Fialky uvádějí odlišná jména (např. Dafy and the Rafters / The Rafters, Jirka Drtil / Pavel Kejba Matěj a další). Varianty zůstávají oddělené, dokud nebude ověřena jejich totožnost.
+- Třetí hrana: Dafy and the Rafters → **Springless + Louty + Dafy and the Rafters**, 30. 10. 2026, Klub 007 Strahov (event 00034, existující venue 00026). Nové profily Springless 00112, Dafy and the Rafters 00113, Prinz von Sternberg 00114, Jiří Drtil 00115, Jarek Murin 00116 a Louty 00117.
+- Zdrojový profil: `source_stare_pusky_network_2026.json`. Čítače: 117 kapel, 33 míst, 34 akcí 2026, 2 turné. Produkční import neproveden.
