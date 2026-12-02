@@ -1,0 +1,102 @@
+{
+  "type": "band",
+  "id": "00919",
+  "key": "band-witch-hammer-cz",
+  "identity_id": "00919",
+  "name": "Witch Hammer",
+  "aliases": [],
+  "city": "Jablunkov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1999,
+  "genres": [
+    "heavy metal",
+    "metal rock"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://www.witchhammer.cz/historie.php"
+    },
+    {
+      "type": "profile",
+      "url": "https://fakker.cz/clanek/17041/witch-hammer-slavi-25-let-na-scene/"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1999–současnost",
+    "text": "Česká heavy-metalová kapela z Jablunkova, založená 1. 9. 1999. Po počátečním hraní převzatých skladeb začala tvořit vlastní materiál. Její diskografie zahrnuje Price for the New World, Zodiac, Never Stop, D-Generace, Absolutno a Absolutno II: Coinspirace. V roce 2020 odešel bubeník Robert Mišun a vrátili se ke čtyřčlenné sestavě."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 2003,
+      "title": "Price for the New World",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2009,
+      "title": "Zodiac",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2012,
+      "title": "Never Stop",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2017,
+      "title": "D-Generace",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2021,
+      "title": "Absolutno",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2023,
+      "title": "Absolutno II: Coinspirace",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.witchhammer.cz/historie.php",
+      "note": "Oficiální historie uvádí vznik 1. 9. 1999 v Jablunkově, personální vývoj a diskografii.",
+      "role": "primary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://fakker.cz/clanek/17041/witch-hammer-slavi-25-let-na-scene/",
+      "note": "Tisková zpráva k 25 letům kapely potvrzuje vznik 1999 a šest řadových alb.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "description",
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen a rozšířen v návaznosti na Kamenité Čas rock fest 2025. Účast v tomto festivalu zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
