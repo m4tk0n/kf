@@ -18,11 +18,47 @@
   "time_end": null,
   "bands": [
     {
-      "id": "00514",
-      "band_key": "band-fosgen-cz",
+      "id": "00534",
+      "band_key": "band-duck-cz",
       "role": "performer",
       "order": 1,
       "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00559",
+      "band_key": "band-backflippingdog-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00560",
+      "band_key": "band-deafect-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
       "day": null,
       "time_start": null,
       "time_end": null,
@@ -32,7 +68,7 @@
   ],
   "description": {
     "period": "2026-11-06",
-    "text": "Rozlučková party F.O.S.GEN. před přestávkou na dobu neurčitou, minimálně na rok. Program uvádí Duck, BackFlippingDog (B.F.D.), Deafect a F.O.S.GEN. jako domácí kapelu. Záznam zachycuje ohlášené účinkující; pokud se později potvrdí, že F.O.S.GEN. nenastoupil, doplní se tato skutečnost do popisu."
+    "text": "Rozlučková party F.O.S.GEN. před přestávkou na dobu neurčitou, minimálně na rok. Program uvádí Duck, BackFlippingDog (B.F.D.), Deafect a F.O.S.GEN. jako domácí kapelu. Záznam zachycuje ohlášené účinkující; pokud se později potvrdí, že F.O.S.GEN. nenastoupil, doplní se tato skutečnost do popisu. Kompletní oznámený program pořadatele uvádí Duck (anarcho ragga, Praha), BackFlippingDog (hardcore, Horní Bečva), Deafect (Praha) a F.O.S.GEN. Propojeny ověřené/prozatímní profily Duck 00534, BackFlippingDog 00559 a Deafect 00560; poslední dva jsou event_listing_only a čekají na další nezávislé ověření."
   },
   "urls": [
     {
@@ -59,6 +95,7 @@
   "verification_level": "announced_program",
   "checked_at": "2026-12-02",
   "notes": [
-    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření.",
+    "Propojen Duck 00534, BackFlippingDog 00559 a Deafect 00560. BackFlippingDog a Deafect jsou zatím pouze event_listing_only; neodvozovat další historii bez ověření."
   ]
 }
