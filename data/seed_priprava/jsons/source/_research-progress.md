@@ -2126,3 +2126,16 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nezměněné účasti zůstávají `announced`, pokud pro ně nebyl nalezen individuální post-event doklad. Samotná absence v neúplném koncertním archivu se nepovažuje za důkaz zrušení.
 - Aktuální kontrolní součet eventu `00198`: **40 confirmed_performed, 1 not_performed (Muerti), 24 announced z 65 setů**.
 - Další krok: pokračovat ověřováním 24 zbývajících položek, zejména Censorshit, Záviš, Call the Cops, Prawda a Stále Nič. Zohledňovat covidové rušení/přesuny v letech 2019–2022, ale nevyvozovat z pouhé absence, že konkrétní set byl zrušen. Rok 2021 nezačínat; produkční import neproveden.
+
+
+## XIII. století – Vltavotýnské slavnosti města 2023 (14.–15. 7. 2023)
+
+- Založen event `00268`: **Vltavotýnské slavnosti města 2023**, 14.–15. 7. 2023, náměstí Míru, Týn nad Vltavou.
+- Založeno venue `00175`: Náměstí Míru, Týn nad Vltavou; adresa podle oficiálního městského kalendáře, souřadnice podle archivního záznamu místa.
+- Oficiální kalendář města uvádí kompletní hlavní program a časy: 14. 7. Claymore (18:00), Sto zvířat (20:00), Flám (22:00); 15. 7. Olympic revival (15:00), Milan Peroutka & Perutě (17:00), XIII. století (19:00), Michal Hrůza a kapela Hrůzy (21:00), The People (23:00).
+- Následný městský report potvrzuje, že se 18. ročník uskutečnil a na pódiu vystoupili uvedení interpreti včetně XIII. století. Všech osm účastí je proto `confirmed_performed`.
+- Založeno sedm nových event-only profilů `00842`–`00848`; XIII. století používá existující profil `00810`. Založen source profil `source-vltavotynske-slavnosti-2023`.
+- Pozor na archivní stránku: její doprovodný program je označen datem 16. 7. 2022; tyto položky nebyly chybně přidány do line-upu roku 2023.
+- **Dny Ježka 2023 (9.–10. 6.) zůstávají nevyřešeným kandidátem:** Darkzin a agregátor festivaly.net spojují XIII. století s akcí, ale dostupné oficiální zdroje pivovaru a Ticketstream uvádějí jiné interprety (mimo jiné Morava, Jacker’s, Panoptiko, Limetall, Protheus, Anna K. a David Koller) a XIII. století v programu nepotvrzují. Event ani vazba XIII. století zatím nebyly založeny.
+- Aktualizovány typové indexy, čítače a tento checkpoint: band 848, venue 175, event 268, tour 5. Produkční import neproveden.
+- Další krok: vyřešit kandidáta Dny Ježka 2023; poté pokračovat Festivalem malých pivovarů Jihlavska 15. 7. 2023, Ostrava v plamenech 29. 7. 2023, SudRock Fest 4. 8. 2023, NB.foot fest 19. 8. 2023 a Tolenstein fest 16. 9. 2023.
