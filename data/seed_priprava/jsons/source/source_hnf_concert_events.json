@@ -928,5 +928,125 @@
         "evidence": "Potvrzuje koncert Precedens v Brně v prosinci 1982 a dochovaný záznam nejstarších písní."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-tri-sestry-first-official-concert-1986",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2664-tri-sestry/",
+    "domain": "ceskatelevize.cz",
+    "title": "Tři sestry – první oficiální koncert v Klubu 001",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-tri-sestry-cz",
+        "entity_type": "band",
+        "field_name": "first_concert;concert_history",
+        "evidence": "ČT uvádí první oficiální koncert Tří sester na jaře 1986 v Klubu 001 na Strahově."
+      },
+      {
+        "entity_key": "event-tri-sestry-prvni-oficialni-koncert-1986",
+        "entity_type": "event",
+        "field_name": "period;city;venue_key;bands",
+        "evidence": "Potvrzuje jaro 1986, Prahu, Klub 001 a účast Tří sester."
+      },
+      {
+        "entity_key": "venue-klub-001-strahov-praha-cz",
+        "entity_type": "venue",
+        "field_name": "concert_history",
+        "evidence": "Klub 001 je doloženým místem prvního oficiálního koncertu Tří sester."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-tri-sestry-predecessor-projects",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2664-tri-sestry/",
+    "domain": "ceskatelevize.cz",
+    "title": "Tři sestry – Spálená Tlumivka a projekt Traktor",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-tri-sestry-cz",
+        "entity_type": "band",
+        "field_name": "related_bands;description",
+        "evidence": "ČT popisuje předchozí kapelu Spálená Tlumivka a projekt Traktor, v nichž působili budoucí členové Tří sester."
+      },
+      {
+        "entity_key": "band-spalena-tlumivka-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;description",
+        "evidence": "ČT uvádí Spálenou Tlumivku jako punk & reggae kapelu aktivní přibližně v letech 1982–1985."
+      },
+      {
+        "entity_key": "band-traktor-cz",
+        "entity_type": "band",
+        "field_name": "identity;description",
+        "evidence": "ČT zmiňuje příležitostná vystoupení projektu Traktor s budoucími členy Tří sester."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-klub001-address",
+    "url": "https://www.pragueout.cz/klub/kluby-praha/klub_001",
+    "domain": "pragueout.cz",
+    "title": "Klub 001 – adresa Vaníčkova 7, Strahov",
+    "source_type": "venue_listing",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "venue-klub-001-strahov-praha-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;address",
+        "evidence": "Katalog uvádí Vaníčkovu 7, Koleje Strahov, blok 01."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-klub001-strasov-history",
+    "url": "https://praguemonitor.com/culture/arts/20/10/2009/2009-10-23-central-europes-cbgb/",
+    "domain": "praguemonitor.com",
+    "title": "Strahovské kluby 001, 011 a 007 – historický kontext",
+    "source_type": "historical_report",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "venue-klub-001-strahov-praha-cz",
+        "entity_type": "venue",
+        "field_name": "period;description",
+        "evidence": "Článek uvádí, že kluby 001, 011 a 007 byly studentskými kluby v suterénech strahovských kolejí a vznikly jako studentská iniciativa v roce 1969."
+      }
+    ]
   }
 ]
