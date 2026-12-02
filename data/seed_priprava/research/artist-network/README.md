@@ -2438,3 +2438,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Stav eventu 00198: 22 confirmed_performed, 1 not_performed (Muerti), 29 announced z 52 položek.
 - Zdroj: https://collaborate.darkzin.cz/shlednute-kapely/vpv/.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – silnější primární doklad pro Punk Floid (2. 12. 2026)
+
+- Oficiální koncertní archiv Punk Floid výslovně uvádí „POD PAROU FEST“ dne 29. 7. 2022. Již potvrzená účast kapely 00018 tak nyní stojí také na primárním kapelním zdroji s konkrétním dnem, nejen na obecném ročníkovém archivu.
+- Censorshit: pořadatel jej zahrnul do oznámení line-upu 6. 5. 2022 a Bandzone událost jej uvádí mezi účinkujícími; zatím nebyl nalezen nezávislý post-event záznam ani fotoreport pro konkrétní vystoupení. Status zůstává announced.
+- Staré pušky: Festivaly.eu v seznamu odehraných koncertů za rok 2022 uvádí 8. 4., 19.–20. 8. a 12. 11., nikoli Fest Pod Parou. Jde o neúplný negativní doklad, nikoli potvrzení neúčasti. Darkzin souhrnný seznam uvádí odlišný text „STARÁ PUŠKA“; bez potvrzení identity jej nelze ztotožnit s kapelou Staré pušky (00049).
+- Zdroje: https://www.punkfloid.com/koncerty; https://podparou.cz/novinky/detail/id/2368; https://bandzone.cz/koncert/526601-trutnov-na-bojisti-fest-pod-parou; https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events; https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2021-vol-19-/.
+- Počet účastí v eventu 00198 se nemění: 22 confirmed_performed, 1 not_performed (Muerti), 29 announced. Produkční import neproveden.
