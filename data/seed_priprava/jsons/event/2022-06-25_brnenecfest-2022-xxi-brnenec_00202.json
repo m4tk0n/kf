@@ -74,7 +74,7 @@
       "time_start": "12:25",
       "time_end": "13:25",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00002",
@@ -86,7 +86,7 @@
       "time_start": "13:25",
       "time_end": "14:25",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00589",
@@ -98,7 +98,7 @@
       "time_start": "14:25",
       "time_end": "15:25",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00058",
@@ -110,7 +110,7 @@
       "time_start": "15:30",
       "time_end": "16:35",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00018",
@@ -134,7 +134,7 @@
       "time_start": "17:40",
       "time_end": "18:45",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00003",
@@ -247,7 +247,7 @@
   ],
   "description": {
     "period": "2022-06-25/2022-06-26",
-    "text": "Archivní program z 11. 11. 2021 obsahuje 19 kapel a úplný harmonogram 09:20–04:00. Festivaly.eu potvrzuje konání 25. 6. 2022."
+    "text": "Archivní program z 11. 11. 2021 obsahuje 19 kapel a úplný harmonogram 09:20–04:00. Festivaly.eu potvrzuje konání 25. 6. 2022. Post-event dokument Vision Days (28. 12. 2024) obsahuje záběry a po jedné písni od The Fialky, Volant, Inseminační stanice, Malomocnost prázdnoty a Muerti; jejich účast je proto potvrzena. Ostatní účasti zůstávají announced."
   },
   "urls": [
     {
@@ -257,6 +257,10 @@
     {
       "type": "secondary_listing",
       "url": "https://festivaly.eu/brnenecfest-2022"
+    },
+    {
+      "type": "post_event_video",
+      "url": "https://www.youtube.com/watch?v=XQRiF3U9x-g"
     }
   ],
   "sources": [
@@ -267,6 +271,10 @@
     {
       "url": "https://festivaly.eu/brnenecfest-2022",
       "note": "Doplňkový zdroj potvrzující datum, místo nebo program."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XQRiF3U9x-g",
+      "note": "Oficiální dokument Vision Days, zveřejněný 28. 12. 2024; popis výslovně označuje video jako druhou část dokumentu Brněnecfest 2022 a uvádí po jedné písni od The Fialky, Volant, Inseminační stanice, Malomocnost prázdnoty a Muerti. Přímý post-event důkaz vystoupení těchto pěti kapel."
     }
   ],
   "event_status": "occurred",
