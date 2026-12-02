@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Doplnění dobového reportu Punk Island 2002 a předfestivalového článku Punk Island 2003; eventy 00043–00045 a profily kapel aktualizovány, nové profily 00254–00257.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** doplnit chybějící účinkující historických ročníků Punk Island 2002–2004 (2002: 8 jmen z 27; 2003: 20 jmen z historického odhadu 38; 2004: 29 z avizovaných 40), ověřit identity neúplných profilů a pokračovat ve vazbách obnoveného festivalu 2025–2026.
+- **Aktivní větev:** doplnit chybějící účinkující historických ročníků Punk Island 2002–2004 (2002: 8 jmen z 27; 2003: 31 jmen z historického odhadu 38; 2004: 29 z avizovaných 40), ověřit identity neúplných profilů a pokračovat ve vazbách obnoveného festivalu 2025–2026.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 258 | `00258` |
+| Kapely | 262 | `00262` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=257`, `venue=37`, `event=45`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=262`, `venue=37`, `event=45`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -552,3 +552,14 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Report neobsahuje přesnou adresu ani GPS; tyto hodnoty zůstávají null. Popis zachycuje podobu areálu v roce 2003 a není vydáván za současný stav místa.
 - Line-up zůstává 24 doložených kapel z historického odhadu 38; 14 jmen neidentifikováno. Čítače: 259 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
 - Další krok: pokračovat v dohledávání neznámé páteční kapely a úplného programu ročníku 2003; poté otevřít další nedokončené ročníky Punk Islandu podle fronty výzkumu.
+
+
+## Punk Island II. 2003 – rozšíření line-upu podle dochovaného plakátu (2. 12. 2026)
+
+- Uživatel dodal OCR přepis dochovaného plakátu sdíleného v komunitní skupině Databáza slovenského punku. Facebookový příspěvek nebylo možné přímo načíst, proto je zdroj veden jako komunitně sdílený archivní plakát se sekundárně dodaným přepisem.
+- Event `00044` rozšířen z 24 na **31 propojených kapel**. Nově připojené existující profily: B.S.C. `00147`, Punkreas `00121`, Tri groše `00139`, S.P.S. `00024`. Nové profily: Naša Vec `00260`, Happy Cocks `00261`, Druhá L!ga `00262` (Databáza slovenského punku uvádí variantu Dedo Jozef).
+- Bandzone ověřuje identitu Naša Vec (Košice, vznik 1999, punk-hardcore) a Happy Cocks (Nitra, vznik 1999, punk rock). Databáza slovenského punku uvádí Druhá L!ga (Dedo Jozef) z Lučence. Nové profily jsou zapsány s minimem ověřených údajů.
+- Poškozené a nejednoznačné názvy „Patllnk Problém“, „Shart“, „Sorota Spots“, „Názon“, „Vérzik“, „Analong“, „Lecsápunk Revolt“ a české „...DNI (CZ)“ zůstávají kandidáty. Nebyly vytvořeny spekulativní profily ani vazby. „Gool Head Clan“ je pravděpodobně OCR varianta Cool Head Clan, který už je v eventu; „Analong“ může být AnalOGH `00224`, ale shoda zatím není potvrzena.
+- Aktuální známý line-up: **31/38**, sedm jmen stále neidentifikovaných; přesné denní rozdělení nových jmen z plakátu není známo. Den u nově přidaných záznamů proto zůstává null.
+- Čítač kapel opraven na `262`, index rozšířen o `00260`–`00262`. Produkční import nebyl proveden.
+- Další krok: získat čitelný originál plakátu nebo jeho vyšší rozlišení, vyřešit poškozené názvy a pokračovat v dohledávání zbývajících účinkujících ročníků Punk Island 2002–2004.
