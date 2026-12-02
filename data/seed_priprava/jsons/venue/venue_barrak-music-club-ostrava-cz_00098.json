@@ -1,0 +1,48 @@
+{
+  "type": "venue",
+  "id": "00098",
+  "key": "venue-barrak-music-club-ostrava-cz",
+  "name": "Barrák Music Club",
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Fügnerova 595/1, 702 00 Ostrava, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.barrak-club.cz/"
+    }
+  ],
+  "description": {
+    "period": "současný hudební klub",
+    "text": "Hudební klub v Ostravě-Přívozu. Oficiální web uvádí adresu Fügnerova 595/1, 702 00 Ostrava."
+  },
+  "sources": [
+    {
+      "url": "https://www.barrak-club.cz/cz/historie/2025",
+      "note": "Oficiální archiv programu Barráku uvádí koncerty Buřinek II 25. 1. a 20. 12. 2025 a v patičce adresu Fügnerova 595/1, Ostrava.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "city",
+        "address",
+        "concert_history"
+      ]
+    }
+  ],
+  "website_url": "https://www.barrak-club.cz/",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "operator": null,
+  "venue_type": "music_club",
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_venue_source",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
