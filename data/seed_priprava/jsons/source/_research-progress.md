@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 124 | `00124` |
-| Místa | 35 | `00035` |
-| Akce 2026 | 36 | `00036` |
+| Kapely | 127 | `00127` |
+| Místa | 36 | `00036` |
+| Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=124`, `venue=35`, `event=36`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=127`, `venue=36`, `event=37`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -368,4 +368,12 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nová místa: Collosseum Club Košice **00034** a Randal Club Bratislava **00035**. Zdrojový soubor `source_punk_island_2026.json` obsahuje ticketingové, pořadatelské a venue zdroje.
 - Předběžné obecné oznámení zmiňuje také Načo Názov, ZakázanÝovoce, Zputnik a Fishing Strip, ale jejich rozdělení mezi Bratislavu 2025 a Košice 2026 nebylo v košickém konkrétním programu potvrzeno. Nepřipojovat je automaticky k eventu 00035; prověřit samostatně při zápisu ročníku 2025.
 - Původní festivalové ročníky: doložený vol. 3 (16.–17. 7. 2004), vol. 4 (22.–23. 7. 2005), vol. 5 (21.–22. 7. 2006), vol. 6 (20.–21. 7. 2007) a poslední ročník 18.–19. 7. 2008. Rok 2003 je evidován v timeline setlist.fm jako starší edice, ale zatím chybí dostatečně ověřený kompletní program. Následující výzkumná dávka: 2025 Bratislava + historické ročníky 2003–2008, vždy s úplným line-upem a profily kapel.
-- Čítače po zápisu: **124 kapel, 35 míst, 36 akcí 2026, 2 turné**. Opraven dřívější nesoulad čítače kapel 117 proti 119 položkám indexu. Produkční import neproveden.
+- Čítače po zápisu: **127 kapel, 36 míst, 37 akcí 2026, 2 turné**. Opraven dřívější nesoulad čítače kapel 117 proti 119 položkám indexu. Produkční import neproveden.
+
+
+### Doplnění třetí zastávky Punk Island 2026 – Banská Bystrica (2. 12. 2026)
+
+- Po ověření kompletního programu byla doplněna třetí klubová zastávka obnoveného festivalu: **Cestujúci Punk Island Stred – Banská Bystrica**, 14. 3. 2026, event **00037**, venue **Urban Spot 00036**. TicketLIVE uvádí otevření 17:30 a sety Veľkosklad 18:00, Hrubý Domáci Produkt 19:00, Hasiaci Prístroj 20:10, N.V.Ú. 21:20, Konflikt 22:30, The Trousers 00:00 a Punkreas 01:10; Hapsy uvádí konec 02:00.
+- Nové profily: **Veľkosklad 00125**, **Hasiaci Prístroj 00126**, **N.V.Ú. 00127**. N.V.Ú. je odlišná kapela od !V.V.Ú. 00014; zdroje dokládají odchod Štěpána Málka z N.V.Ú. a vznik !V.V.Ú. v roce 2019.
+- Rozšířeny vazby profilů Veľkosklad, Hrubý Domáci Produkt, Hasiaci Prístroj, N.V.Ú., Konflikt, The Trousers a Punkreas. Zdrojové záznamy doplněny do `source_punk_island_2026.json`.
+- Nové čítače: **127 kapel, 36 míst, 37 akcí 2026, 2 turné**.
