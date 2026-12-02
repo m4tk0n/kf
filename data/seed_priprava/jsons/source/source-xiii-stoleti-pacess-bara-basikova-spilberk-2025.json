@@ -1,0 +1,43 @@
+{
+  "type": "source",
+  "key": "source-xiii-stoleti-pacess-bara-basikova-spilberk-2025",
+  "url": "https://www.smsticket.cz/vstupenky/52188-xiii-stoleti-pacess-bara-basikova-letni-kino-spilberk-brno",
+  "domain": "smsticket.cz",
+  "title": "XIII. století, Pačess & Bára Basiková – Letní kino Špilberk 5. 6. 2025",
+  "source_type": "ticketing_event_listing",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-xiii-stoleti-pacess-bara-basikova-spilberk-2025",
+      "entity_type": "event",
+      "field_name": "identity",
+      "evidence": "Předprodej uvádí datum 5. 6. 2025, začátek 18:00, Letní kino Špilberk, cenu 550 Kč a účinkující."
+    },
+    {
+      "entity_key": "venue-letni-kino-spilberk-brno-cz",
+      "entity_type": "venue",
+      "field_name": "identity",
+      "evidence": "Předprodej uvádí Letní kino Špilberk jako místo konání."
+    },
+    {
+      "entity_key": "band-xiii-stoleti-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Předprodej uvádí XIII. století jako účinkující."
+    },
+    {
+      "entity_key": "band-pacess-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Předprodej uvádí Pačess jako účinkující."
+    },
+    {
+      "entity_key": "band-bara-basikova-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Předprodej uvádí Báru Basikovou jako účinkující a vysvětluje její vystoupení v rámci Pačess."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Bára Basiková je evidována jako samostatná zpěvačka a současně členka Pačess; nejde o sloučení identit."
+}
