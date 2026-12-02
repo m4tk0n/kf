@@ -1571,3 +1571,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00147`: Sklářská chalupa, Harrachov 416, 512 46 Harrachov, GPS 50.7768258, 15.4217838; ověřeno oficiálním webem a katalogy.
 - Event je označen occurred na základě archivů odehraných koncertů kapel.
 - Source profil: `source_punk_rock_night_harrachov_2022.json`. Produkční import neproveden.
+
+
+## E!E unplugged – Palác Akropolis (2. 12. 2026)
+
+- Event `00231`: E!E unplugged – Na Kovárně, 13. 4. 2022, Klub Palác Akropolis, Praha (`00148`), začátek 19:00.
+- Archiv proběhlých koncertů E!E potvrzuje datum, čas, název vystoupení a fyzické místo. „Na Kovárně“ zůstává součástí názvu vystoupení, nikoli samostatnou venue.
+- Nové venue `00148`: Palác Akropolis, Kubelíkova 1548/27, 130 00 Praha 3 – Žižkov; oficiální web a Prague City Tourism potvrzují adresu a historii budovy.
+- Event status occurred; source profil `source_ee_unplugged_palac_akropolis_2022.json`. Produkční import neproveden.
