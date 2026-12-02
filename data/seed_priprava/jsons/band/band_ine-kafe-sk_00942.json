@@ -1,0 +1,111 @@
+{
+  "type": "band",
+  "id": "00942",
+  "key": "band-ine-kafe-sk",
+  "identity_id": "00942",
+  "name": "Iné Kafe",
+  "aliases": [],
+  "city": "Bratislava",
+  "country": "SK",
+  "country_code": "SK",
+  "formed": 1995,
+  "genres": [
+    "punk rock",
+    "pop punk"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://www.inekafe.sk/history"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.inekafe.sk/diskografia"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1995–současnost",
+    "text": "Slovenská neopunková kapela založená v Bratislavě v roce 1995. Zakládajícími členy byli Vratko Rohoň, Mário Chromý, Noro Komada a Rišo Barger. Po ukončení činnosti v roce 2006 se kapela v roce 2008 vrátila na koncertní pódia a v roce 2011 vydala nové album. Její diskografie zahrnuje alba Vitaj!, Čumil, Je tu niekto?, Príbeh, Bez udania dôvodu, Právo na šťastie, Nevhodný typ a Made in Czechoslovakia."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 1998,
+      "title": "Vitaj!",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 1999,
+      "title": "Čumil",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2000,
+      "title": "Je tu niekto?",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2001,
+      "title": "Príbeh",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2003,
+      "title": "Bez udania dôvodu",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2011,
+      "title": "Právo na šťastie",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2014,
+      "title": "Nevhodný typ",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2022,
+      "title": "Made in Czechoslovakia",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.inekafe.sk/history",
+      "note": "Oficiální historie uvádí vznik v Bratislavě 1995, zakládající členy, přerušení činnosti a návrat.",
+      "role": "primary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.inekafe.sk/diskografia",
+      "note": "Oficiální diskografie uvádí studiová alba a live záznamy.",
+      "role": "primary",
+      "supports": [
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen v návaznosti na KilianGang Kemp 2025; účast v tomto festivalu zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
