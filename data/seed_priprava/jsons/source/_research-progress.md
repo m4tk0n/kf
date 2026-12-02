@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
+- **Dokončená pracovní jednotka:** Buřinky II `00411` → Barrák Music Club, Ostrava: 25. 1. 2025 (`00143`, line-up Buřinky II, IQ:60 `00508`, Marxova tchýně `00509`) a 20. 12. 2025 (`00144`, Buřinky II + Malignant Tumour `00510`). Dosažená hloubka 3 hrany; u eventu `00144` zůstává skutečné odehrání nepotvrzené.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Bijolit `00425`, Falešný obvinění `00426`, Drtimosaz `00427`, Indiánská rezervace `00428`, Čtyřlístek `00432`, KT Bandits `00430`, D.B.H! `00431`, Švagrův punk `00429`; dále P.V.A. → Něcobraní 2026 `00088` → Zdeněk Bína `00433`, Faith Is More `00434`, Sebevrány `00435`, Brighter Days `00436`, Extensia `00437`. Místa: Letní parket Žerovice `00061`, Hostinec Pod Kopcem `00062`, Náplavka U Ježíška `00063`, Restaurace (Loza) `00064`, Restaurace V Háji `00065`, U Šípků `00066`, Falcon Club `00067`, Pijavice koupaliště `00068`, URBEX Club `00069`, Nostalgická putyka Bonn `00070`. Hloubka maximálně 3 hrany; HNF `00402` je pozastavena, její dosavadní záznamy zůstávají zachovány.
+- **Aktivní větev:** Buřinky II `00411` → historické koncerty 1998 a 2003 a koncertní program v ostravských klubech Rockhill, C5 a Žalák (Pogo). Zpracované koncerty 2025: eventy `00143` a `00144`; nové účinkující IQ:60 `00508`, Marxova tchýně `00509` a Malignant Tumour `00510` jsou třetí hranou a dále se v této větvi nerozvíjejí. Následující úloha: Festival mrtvých kapel 4. 7. 2003 v Děhylově.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,16 +16,26 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 499 | `00501` |
-| Místa | 89 | `00089` |
-| Akce 2010–2019 | 26 | `00125` |
+| Kapely | 508 | `00510` |
+| Místa | 98 | `00098` |
+| Akce | 133 | `00144` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=501`, `venue=89`, `event=125`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=510`, `venue=98`, `event=144`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
-## Poslední dokončená jednotka
+## Poslední dokončená jednotka – Buřinky II
+
+- Event `00143`: 25. 1. 2025, Barrák Music Club, Ostrava, 19:00; Buřinky II, IQ:60 a Marxova tchýně. Ověřeno oficiálním archivem klubu, historií Buřinek II a archivem IQ:60.
+- Event `00144`: 20. 12. 2025, Barrák Music Club, Ostrava, 20:00; Buřinky II a Malignant Tumour. Oficiální program a oznámení potvrzují ohlášení akce, nikoli její uskutečnění.
+- Nové profily: IQ:60 `00508`, Marxova tchýně `00509`, Malignant Tumour `00510`; nové venue Barrák Music Club `00098`.
+- Profil Buřinky II `00411` opraven a rozšířen; doplněno demo Mrtvot (1990), opraven duplicitní text a doplněny zdroje.
+- Source profil: `source_burinky-ii_concert-branch_2025.json`.
+- Otevřeno: Festival mrtvých kapel 4. 7. 2003, Marcel Club 1998, koncerty Rockhill/C5/Žalák a potvrzení odehrání akce 20. 12. 2025.
+- Produkční import neproveden.
+
+## Předchozí dokončená jednotka
 
 ### První průchod diskografiemi devíti kapel z Upside Down!cz Fest
 
@@ -73,8 +83,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat koncertními a festivalovými vazbami **Princovia** a **Davovej Psychózy** z roku 2004 (turné s Davovou Psychózou, Antifest, Punk Island) a ověřit celé line-upy, venues a duplicity. Následně otevřít samostatné tříhranné větve nových prioritních kapel R.A.F., KSS, V.P.N. a Šibenica; poté navázat Punk Islandem 2004.
-
+Pokračovat Festivalem mrtvých kapel 4. 7. 2003 na Tenisáku v Děhylově: ověřit přesnou identitu venue, celý line-up Marxova tchýně, Úspěch, Hazard a Vabank a porovnat všechny entity s indexy. Následně zpracovat koncert Buřinek II v Marcel Clubu (1998) a dohledat datované koncerty v Rockhillu, C5 a Žaláku (Pogo).
 
 ## Pravidla pokračování
 
