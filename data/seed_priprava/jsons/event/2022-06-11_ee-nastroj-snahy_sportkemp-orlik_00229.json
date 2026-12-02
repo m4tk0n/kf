@@ -1,0 +1,99 @@
+{
+  "type": "event",
+  "id": "00229",
+  "tour_id": null,
+  "key": "event-ee-nastroj-snahy-sportkemp-orlik-2022-06-11",
+  "name": "E!E + Nástroj snahy",
+  "event_type": "concert",
+  "date": "2022-06-11",
+  "date_from": "2022-06-11",
+  "date_to": "2022-06-12",
+  "city": "Kožlí",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00146",
+  "venue_key": "venue-sportkemp-orlik-velky-vir-cz",
+  "price": "250 Kč",
+  "time_start": "20:00",
+  "time_end": "00:00",
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-06-11",
+      "time_start": "20:00",
+      "time_end": "00:00",
+      "time_play": "20:00",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00779",
+      "band_key": "band-nastroj-snahy-cz",
+      "name": "Nástroj snahy",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-06-11",
+      "time_start": "20:00",
+      "time_end": "00:00",
+      "time_play": "20:00",
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-06-11/2022-06-12",
+    "text": "Společný koncert E!E a Nástroje snahy ve Sportkempu Orlík – Velký Vír. Archiv proběhlých koncertů Nástroje snahy uvádí začátek ve 20:00, konec o půlnoci a vstupné 250 Kč."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/nastrojsnahy?at=gig&gy=2022"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/nastrojsnahy?at=gig&gy=2022",
+      "note": "Archiv proběhlých koncertů Nástroje snahy uvádí E!E a Nástroj snahy ve Velkém Víru, Sportkemp-Orlík, 11. 6. 2022, 20:00–00:00, 250 Kč.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_start",
+        "time_end",
+        "price"
+      ]
+    },
+    {
+      "url": "https://www.eecka.eu/concerts/?year=2022",
+      "note": "Oficiální archiv E!E potvrzuje koncert 11. 6. 2022 ve Velkém Víru / Sportkempu Orlík.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.sportkemporlik.cz/",
+      "note": "Oficiální web místa potvrzuje Sportkemp Orlík ve Velkém Víru.",
+      "role": "primary",
+      "supports": [
+        "venue_id",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_band_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Archiv proběhlých koncertů potvrzuje uskutečnění akce; přesná adresa místa je v katalozích uvedena různými zápisy."
+  ]
+}
