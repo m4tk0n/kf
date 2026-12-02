@@ -2508,3 +2508,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Staré pušky (`00049`) a Censorshit (`00651`) zůstávají `announced`; zatím nebyl nalezen individuální post-event důkaz. Chybějící položka v externí gigografii sama o sobě neprokazuje neúčast.
 - Zdroje: https://ostravskymajales2023.darkzin.cz/shlednute-kapely/bermudskej-kvadr/; https://festivaly.eu/pl/artysci/tass/2112; https://collaborate.darkzin.cz/shlednute-kapely/zputnik/; https://podparou.cz/novinky/detail/id/2377.
 - Další krok: pokračovat ověřováním zbývajících účastí `announced` v eventu `00198`, přednostně Staré pušky a Censorshit. Rok 2021 nezačínat; produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – oprava identity účinkujícího Stará Puška (2. 12. 2026)
+
+- Oficiální oznámení pořadatele z 23. 6. 2022 popisuje „Starou Pušku“ jako akustické vystoupení se Šponym, členem skupiny Staré pušky, a s písněmi ze sólového alba *Maminko, vzbuďte mě, až bude vidět moře*.
+- Event `00198` byl opraven: původní chybná vazba na skupinu **Staré pušky** (`00049`) byla nahrazena sólovým projektem **Stará puška** (`00025`).
+- Set zůstává `announced`; oficiální oznámení dokládá plánovaný program, nikoli odehrání. Slot podle harmonogramu: 29. 7. 2022, 11:55, Stage A.
+- Zdroj: https://www.podparou.cz/index.php/novinky/detail/id/2375; samostatný source profil `source_stara-puska_fest_pod_parou_2022.json`.
+- Oprava nemění součty eventu: 25 confirmed_performed, 1 not_performed, 26 announced. Produkční import neproveden.
