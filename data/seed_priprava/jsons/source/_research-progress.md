@@ -2587,3 +2587,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part4.json`; aktualizovány indexy, profil Plexis a čítače.
 - Čítače: band 991, venue 216, event 347, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
 - Další krok: pokračovat dalšími archivními akcemi Plexis 2022; prověřit zejména KřikLoun FEST (18. 6.), JamRock (9.–11. 6.), Chodrockfest (12.–13. 8.), Starák Fest (12.–13. 8.) a Kravín fest (5.–6. 8.).
+
+
+## Plexis – KřikLoun FEST 2022 (18. 6. 2022)
+
+- Zapsán event `00348`: KřikLoun FEST 2022 (vol. 5), Restaurace Stromovka `00217`, Louny, 18. 6. 2022 od 12:00, vstupné 300 Kč.
+- Line-up: Stamp Out System `00532`, Rumble Ansamble `00995`, Roztrhlej Dedáč `00556`, Nízká úroveň `00080`, Průser `00994`, Svoloč `00674`, Reckless `00993`, Do řady! `00106`, Vision Days `00011`, Plexis `00408`, S.A.S. `00992`.
+- Pro S.A.S., Reckless, Průser a Rumble Ansamble jsou vytvořeny oddělené event-only profily; žádný z nich nebyl sloučen se stejně pojmenovaným profilem bez přímého důkazu. Konkrétně Průser 00994 není automaticky připojen k Bohušovicím 00759 ani Litvínovu 00798; Rumble Ansamble 00995 není sloučen s 00766.
+- Přidán source profil `source_plexis_concert_branch_2022_part5.json`; aktualizovány indexy, profil Plexis a čítače.
+- Čítače: band 995, venue 217, event 348, tour 5. Účasti zůstávají announced/unknown; produkční import neproveden.
+- Další krok: pokračovat chronologicky koncertními a festivalovými vazbami Plexis 2022, zejména JamRock, Basinfirefest, Chodrockfest, Starák Fest a Kravín fest.
