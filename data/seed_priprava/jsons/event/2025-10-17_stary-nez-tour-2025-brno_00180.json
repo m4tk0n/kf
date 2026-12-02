@@ -2,7 +2,7 @@
   "type": "event",
   "id": "00180",
   "tour_id": "00003",
-  "key": "event-stary-nez-tour-2025-2025-10-17-brno",
+  "key": "event-stary-nez-tour-brno-2025-10-17",
   "name": "STARÝ NEŽ tour 2025 – Brno",
   "event_type": "concert",
   "date": "2025-10-17",
@@ -72,6 +72,14 @@
       "supports": [
         "time_start",
         "bands"
+      ]
+    },
+    {
+      "url": "https://melodka.cz/kontakt/",
+      "note": "Zdroj potvrzuje identitu prostoru a jeho adresu; místo odpovídá názvu klubu uvedenému u zastávky v oficiálním archivu Nežfaleš.",
+      "role": "primary",
+      "supports": [
+        "venue_key"
       ]
     }
   ],
