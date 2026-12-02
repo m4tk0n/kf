@@ -1358,3 +1358,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Založeny nové profily všech pěti nových kapel a doplněny festivalové odkazy v profilech stávajících účinkujících. Zdroje v `source_punk_island_2026.json`.
 - Návratový festival navazuje na původní Punk Island, který se konal v Dobrohošti; historické ročníky 2004–2008 a neúplně doložený rok 2003 jsou zařazeny do další fáze výzkumu. První obnovená klubová zastávka se konala 19. 12. 2025 v MMC Bratislava.
 - Čítače: 124 kapel, 35 míst, 36 akcí 2026, 2 turné. Produkční import neproveden.
+
+
+### Třetí zastávka Cestujícího Punk Islandu 2026 – Banská Bystrica
+
+- Doplněna akce **Cestujúci Punk Island Stred**, 14. 3. 2026, Urban Spot 00036, event 00037. Line-up: Veľkosklad 00125, Hrubý Domáci Produkt 00120, Hasiaci Prístroj 00126, N.V.Ú. 00127, Konflikt 00059, The Trousers 00123 a Punkreas 00121.
+- Profily N.V.Ú. a !V.V.Ú. zůstávají oddělené; !V.V.Ú. vznikla po odchodu Štěpána Málka z N.V.Ú. v roce 2019.
+- Čítače po doplnění: 127 kapel, 36 míst, 37 akcí 2026. Zdrojové doklady v `source_punk_island_2026.json`.
