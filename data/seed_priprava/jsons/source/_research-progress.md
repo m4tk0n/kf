@@ -2096,3 +2096,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje doplněny do obou profilů a eventu; založeny source profily `source_ilegality_fest_pod_parou_2022.json` a `source_uliczny-opryszek_fest_pod_parou_2022.json`.
 - Kontrolní součet eventu `00198`: **39 confirmed_performed, 1 not_performed (Muerti), 25 announced z 65 setů**.
 - Výzkum pokračuje v ročníku 2022; ročník 2021 zůstává covidově odloženou edicí. Produkční import neproveden.
+
+
+## XIII. století – CK Wiatrak, Zabrze (20. 5. 2023)
+
+- Založen event `00267`: **XIII. století – Zabrze 2023**, datum 20. 5. 2023, CK Wiatrak, Zabrze (Polsko), začátek 20:00.
+- Založeno venue `00174`: CK Wiatrak, ul. Wolności 395, 41-806 Zabrze. Adresu potvrzuje oficiální kontaktní stránka klubu.
+- Programový listing KupBilecik a detail Student NEWS uvádějí 20. 5. 2023; souhrnný chronologický výpis Student NEWS uvádí 19. 5. Datumový rozpor je výslovně zachován, bez primárního dokladu pořadatele.
+- Jediným doloženým účinkujícím v dostupných programech je XIII. století (`00810`). Účast zůstává `announced`, protože nebyl nalezen nezávislý post-event doklad; event_status je `unknown`.
+- Založen source profil `source-xiii-stoleti-ck-wiatrak-zabrze-2023`; aktualizován profil kapely a typové indexy. Čítače: band 841, venue 174, event 267, tour 5.
+- Další krok: pokračovat chronologicky koncertními kandidáty XIII. století roku 2023: Dny Ježka (9.–10. 6.), Vltavotýnské slavnosti (14.–15. 7.), Festival malých pivovarů Jihlavska (15. 7.), Ostrava v plamenech (29. 7.), SudRock Fest (4. 8.), NB.foot fest (19. 8.) a Tolenstein fest (16. 9.).
+- Hloubka nejvýše 3 hrany; roky 2019–2022 u HNF zůstávají vynechány; produkční import neproveden.
