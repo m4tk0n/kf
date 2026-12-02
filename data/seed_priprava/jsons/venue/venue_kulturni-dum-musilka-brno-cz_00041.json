@@ -19,11 +19,42 @@
   "sources": [
     {
       "url": "https://www.ksomega.cz/pronajmy-a-vylepy/prostory",
-      "note": "Oficiální správce KS Omega uvádí Lidový dům Musilka na adrese Musilova 2, Brno-Husovice."
+      "note": "Oficiální správce KS Omega uvádí Lidový dům Musilka na adrese Musilova 2, Brno-Husovice.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
     },
     {
       "url": "https://www.zonaa.sk/koncerty.html",
-      "note": "Archiv Zóny A uvádí 12. 11. 2004 koncert v Kulturním domě Musilka."
+      "note": "Archiv Zóny A uvádí 12. 11. 2004 koncert v Kulturním domě Musilka.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
     }
-  ]
+  ],
+  "key": "venue-kulturni-dum-musilka-brno-cz",
+  "country_code": "CZ",
+  "website_url": "https://www.ksomega.cz/pronajmy-a-vylepy/prostory",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "operator": null,
+  "venue_type": null,
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "high",
+  "checked_at": "2026-12-02",
+  "notes": []
 }
