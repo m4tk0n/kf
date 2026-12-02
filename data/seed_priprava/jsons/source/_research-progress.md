@@ -1728,3 +1728,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Detail Bandzone potvrzuje datum, čas, místo, cenu a E!E.
 - Nové venue `00166`: PBbowling bar Na Chmelnici, Aloise Jiráska 264, 261 01 Příbram IV; podnik má dvě bowlingové dráhy, salonky a pořádá živé koncerty.
 - Event status occurred; E!E confirmed_performed. Produkční import neproveden.
+
+
+## Punk Party v Rendě – Roudnice nad Labem (2. 12. 2026)
+
+- Event `00254`: Punk Party v Rendě, 12.–13. 11. 2022, Club Renda, Roudnice nad Labem (`00167`), 20:00–00:55, vstupné 200 Kč v předprodeji / 250 Kč na místě.
+- Detail Bandzone potvrzuje E!E, datum, místo, adresu Rvačov 136 a časy; E!E je confirmed_performed.
+- Nové venue `00167`: Club Renda, Rvačov 136, 413 01 Roudnice nad Labem, GPS 50.423559, 14.257469.
+- Source profil: `source_punk_party_v_rende_2022.json`. Produkční import neproveden.
