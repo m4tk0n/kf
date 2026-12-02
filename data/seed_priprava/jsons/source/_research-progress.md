@@ -1987,7 +1987,7 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 
 - Oficiální YouTube kanál slovenské kapely **Konflikt** zveřejnil 1. 8. 2022 živé video „Konflikt - Vzor 1 |Live Show| (Trutnov-Fest pod Parou 2022)“. Název videa výslovně identifikuje festival i místo; jde o přímý post-event důkaz skutečného vystoupení.
 - Účast kapely `00059` v eventu `00198` byla změněna z `announced` na `confirmed_performed`. Finální harmonogram pořadatele uvádí plánovaný set 28. 7. 2022 ve 20:50 na Stage A; video samo přesný den ani čas nedokládá.
-- Video bylo přidáno do `sources[]` profilu Konfliktu i eventu. Založen samostatný source profil `source-konflikt-live-pod-parou-2022.json`.
+- Video bylo přidáno do `sources[]` profilu Konfliktu i eventu. Založen samostatný source profil `source_konflikt_live_pod_parou_2022.json`.
 - Aktuální stav eventu `00198`: **23 confirmed_performed, 1 not_performed (Muerti), 28 announced z 52 setů**.
 - Prioritní kontrola Censorshit (`00651`) nepřinesla nový post-event důkaz. Oficiální oznámení pořadatele z 6. 5. 2022 a archivní line-up potvrzují pouze plánované zařazení; stav zůstává `announced`. Totéž platí pro Staré pušky (`00049`): dostupné gigografie Festivaly.eu jejich vystoupení na festivalu neuvádějí, ale tato absence není důkazem neúčasti.
 - Zdroje: https://www.youtube.com/watch?v=DvERzWZ8jBo (oficiální kanál Konflikt); https://podparou.cz/novinky/detail/id/2377 (finální harmonogram); https://podparou.cz/novinky/detail/id/2368 (předfestivalové oznámení Censorshit); https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events (archiv Starých pušek).
