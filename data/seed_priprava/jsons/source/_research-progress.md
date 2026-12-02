@@ -18,10 +18,10 @@
 |---|---:|---:|
 | Kapely | 601 | `00607` |
 | Místa | 135 | `00135` |
-| Akce | 193 | `00193` |
+| Akce | 194 | `00194` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=607`, `venue=135`, `event=193`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=607`, `venue=135`, `event=194`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1306,7 +1306,7 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Event `00188`: Svět sám pro sebe ´25 / HOUBA 30 LET + HOSTÉ, 17. 1. 2025, Národní dům, Ústí nad Labem. Bandzone uvádí sety Tragedis 19:00, V.T. Marvin 20:00, Houba 21:00, Totální nasazení 22:30 a Staré pušky 23:30. Zdroje dokládají program před akcí; event_status zůstává unknown.
 - Nové kapely: Ramones Bratislava `00583` (punk, SK), Copycats `00584` a Žádný Ostych `00585` (obě unclassified, identita zatím nedostatečná), Frankie & The Deadbeats `00586` (country, Praha; unclassified v K&F). Nové místo `00132` Národní dům, Ústí nad Labem; adresa zůstává null.
 - Zdrojový profil: `source_stare-pusky-festivals-2024-2025.json`. Aktualizovány band/venue/event indexy, čítače a `_status.json`. Produkční import neproveden.
-- Další krok: pokračovat dalšími samostatnými koncerty Starých pušek v roce 2024 mimo již zapsané akce; prověřit koncertní archivy kapely a pořadatelů, zejména období jaro–podzim 2024. Poté dohledat roky 2023–2024.
+- Další krok: pokračovat koncertní historií Starých pušek v roce 2023: ověřit pět dohledaných festivalových vystoupení (Tři Sestry Open Air, Mighty Sounds, Punkrock Beach Party, Fest Pod Parou a Punkáči deťom), jejich místa a programy.
 
 
 - **Kontrola zdrojové záměny:** stránka `hlucin770.cz/probehle-akce/` s programem The Fialky, Houba, Driák, V.V.Ú. a dalšími patří ke třetímu ročníku Staré pušky festivalu 2026, nikoli k ročníku 2025. Byla odstraněna z důkazů eventu `00187`; ročník 2025 stojí na oficiální stránce SAK, předakčním článku Deníku a post-event archivu Nežfaleš.
@@ -1346,3 +1346,10 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová místa: `00134` Storm Club Prague (ukončil provoz na konci dubna 2025) a `00135` Sál IPOS Jeseník. Aktualizovány indexy, čítače a `_status.json`; produkční import neproveden.
 - Negativní kontrola: Brněnecfest 22. 6. 2024 byl prověřen, ale dostupný program Staré Pušky neuvádí; žádný event pro Staré Pušky proto nevznikl.
 - Další krok: pokračovat dalšími samostatnými koncerty Starých pušek v roce 2024; poté dohledat koncerty v letech 2023–2024.
+
+
+### Staré pušky – Punkrock X-MAS 2025 (2. 12. 2026)
+
+- Event `00194`: Punkrock X-MAS 2025, 6. 12. 2025, Futurum Music Bar, Praha. Festivaly.eu uvádí The Fialky + Staré Pušky + další; archiv Nežfaleš potvrzuje uskutečnění akce a jejich vlastní vystoupení.
+- Staré Pušky zůstávají announced, protože použitý post-event zdroj nepotvrzuje samostatně jejich odehrání; line-up je neúplný, další účinkující nejsou v použitém zdroji jmenováni.
+- Další krok: pět dohledaných festivalových vystoupení Starých pušek v roce 2023 – Tři Sestry Open Air, Mighty Sounds, Punkrock Beach Party, Fest Pod Parou a Punkáči deťom.
