@@ -2304,3 +2304,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Hloubka větve: Tragedis → Detonator Punk Fest → účinkující kapely / Zkušebna Art Club. Další hrany za třetí úroveň nerozvíjet.
 - Zdroje: `https://bandzone.cz/koncert/522502-frydek-mistek-zkusebna-art-detonator-punk-fest`; `https://www.darkzin.cz/archiv-probehlych-akci/detonator-punk-fest-2021-no-8-/`; `https://collaborate.darkzin.cz/kluby-cesko/zkusebna-art-club/`.
 - Produkční import neproveden; rok 2021 nezačínat.
+
+
+## DETONATOR PUNK FEST 2021 (No. 8) – potvrzení The Neunikneš (2. 12. 2026)
+
+- Oficiální fotogalerie The Neunikneš obsahuje samostatnou položku „Detonator Fest 2022“, uvádí Klub Zkušebna, Frýdek-Místek, datum 15. 4. 2022 a fotografku Weroniku Bersz-Letki. Jde o přímý post-event důkaz; účast kapely `00802` změněna na `confirmed_performed`.
+- Detonator má nyní individuálně potvrzených 7 vystoupení z 20 časovaných kapel + Garlands bez slotu. Zbývajících 14 položek zůstává `announced`.
+- Profil The Neunikneš (`00802`) rozšířen podle Bandzone a oficiálního webu: vznik 1989, Ostrava, punk-hardcore, původní název OSM, přestávka a obnovení 2002, dema Prázdnota / Čas je čas, album Bez problému a novější album Bez kontaktu.
+- OSM zatím není založeno jako samostatný profil: zdroj potvrzuje dřívější název, ale dosud neprokazuje veřejné koncertování pod tímto jménem. OSM není přidáno do aliasů.
+- Zdroje: `https://neuniknes.net/fotogalerie/`; `https://bandzone.cz/theneuniknes`; `https://neuniknes.net/`.
+- Produkční import neproveden; rok 2021 nezačínat.
