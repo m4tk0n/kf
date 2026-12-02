@@ -2575,3 +2575,15 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Oprava identity T-Bone: program Melodky i Humpolce odkazuje na Bandzone profil T-Bone (metal-rock / Žďár nad Sázavou), proto je event `00340` opraven na existující kapelu `00046`. Původní event-only záznam `00983` zůstává pouze jako auditní stopa se stavem `superseded_duplicate` a byl vyřazen z indexu.
 - Čítače: band 988, venue 215, event 345, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
 - Další krok: pokračovat dalšími archivními akcemi Plexis z roku 2022 po 14. 5.; zvlášť prověřit koncert 21. 5. v Karlových Varech, 18.–19. 11. v Jablunkově a Frýdku-Místku a letní festivalové záznamy.
+
+
+## Plexis – léto 2022: Český Krumlov a Fabrika Punk Fest (2. 12. 2026)
+
+- Event `00347`: Plexis – Český Krumlov 2022, Club Museum Czech underground `00216`, 2. 7. 2022 od 20:00. Samostatný koncertní listing, line-up obsahuje pouze Plexis.
+- Event `00346`: Fabrika Punk Fest Open Air 2022, MC Fabrika `00015`, České Budějovice, 3. 9. 2022. Line-up Plexis `00408`, Exni!To `00989`, Klauni `00991`, No More Hiroshima `00990`. Ticketing uvádí 18:00, Darkzin 17:30; rozdíl je zachován v poznámce, čas setu Plexis není znám.
+- Exni!To má plný profil: založení 23. 11. 1999, první koncert konec dubna 2000 v Mladošovicích, doložená diskografie 2003–2014.
+- No More Hiroshima: Strakonice, aktivní od 2017, chaos punk/hardcore, Demo 2017 a Near The End (2025).
+- Klauni: České Budějovice, rock'n'roll/hardcore rock'n'roll; rok vzniku a diskografie zatím nedoloženy.
+- Přidán source profil `source_plexis_concert_branch_2022_part4.json`; aktualizovány indexy, profil Plexis a čítače.
+- Čítače: band 991, venue 216, event 347, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
+- Další krok: pokračovat dalšími archivními akcemi Plexis 2022; prověřit zejména KřikLoun FEST (18. 6.), JamRock (9.–11. 6.), Chodrockfest (12.–13. 8.), Starák Fest (12.–13. 8.) a Kravín fest (5.–6. 8.).
