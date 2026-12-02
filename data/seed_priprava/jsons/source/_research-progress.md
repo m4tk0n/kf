@@ -1219,3 +1219,13 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Tato negativní rešerše nevylučuje existenci příspěvků v neveřejných/nezindexovaných Facebook událostech nebo na osobních profilech. Rok prvního koncertu 2023 zůstává jen přibližným údajem z dodaného podkladu; přesné datum a místo se nepřidávají.
 
 **Další krok:** pokračovat v dohledávání primárních příspěvků kapely, pořadatelů a fotografů pro roky 2023–2024; u Vzdor Fest hledat veřejně dostupné reposty fotografií V. Bednarze nebo jiný přímý doklad setu F.O.S.GEN.
+
+
+### Historický polský SOS Fosgen – samostatný profil (2. 12. 2026)
+
+- Vytvořen band profil `00581`, klíč `band-sos-fosgen-pl`, název SOS Fosgen, aliasy Der Sos Fosgen / DER SOS FOSGEN.
+- PMDK Otwock potvrzuje vznik v roce 1984 a spojení kapely s Otwockem; oznámený návratový koncert po jedenáctileté přestávce je plánován na 12. 12. 2026. Zdroj: https://pmdk-otwock.pl/ a https://www.przegladotwocki.pl/wydarzenie/1653,koncert-zespolu-sos-fosgen-w-pmdk-w-otwocku.
+- Archiv punkových nahrávek eviduje „DER SOS FOSGEN – demo 86 jarocin tape“: https://punkoirarerecording.net/.
+- Dobová reportáž Mašurkovské podzemné 1/87 výslovně zmiňuje pražského jmenovce Der Sos Fosgen. Polská kapela a pražský jmenovec jsou proto samostatné historické identity; pražský jmenovec zůstává neidentifikován: https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=6.
+- Profil `00581` není propojen s žádnou událostí a není sloučen se současnou pražskou F.O.S.GEN. `00514`. Polská koncertní historie se dále nerozšiřuje, protože je mimo geografický rozsah CZ/SK seedu.
+- Aktuální počet kapel: 575; poslední ID `00581`. Produkční import neproveden.
