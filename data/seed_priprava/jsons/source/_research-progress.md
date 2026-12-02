@@ -16,9 +16,9 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 636 | `00642` |
-| Místa | 136 | `00136` |
-| Akce | 195 | `00195` |
+| Kapely | 647 | `00653` |
+| Místa | 138 | `00138` |
+| Akce | 197 | `00197` |
 | Turné | 3 | `00003` |
 
 Autoritativní čítače v `jsons/_counters.json`: `band=653`, `venue=138`, `event=197`, `tour=3`.
