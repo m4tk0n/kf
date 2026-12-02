@@ -1704,3 +1704,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové prioritní profily `00794` Nukleární Hovada (Jičín, punk rock, 2007), `00796` Zákaz vězdu (Myslechovice, punk rock, 2002) a `00797` Zlomená čtrnáctka (Sedlčany, punk rock, 2012); `00795` Dewdrop je unclassified death-grind.
 - Nová místa `00162` BassWood Republic (historická, uzavřeno; Kladská 101, Náchod), `00163` 15 minut music club (Komenského 914/31, Olomouc), `00164` Pohoda (Havlíčkova 514, Sedlčany). mcFABRIKA zůstává existující venue `00015`.
 - E!E a The Fialky jsou confirmed_performed; další účasti jsou zatím announced podle detailů koncertů. Produkční import neproveden.
+
+
+## Open air 37 let Tři sestry / Braník – Erpet Smíchov (2. 12. 2026)
+
+- Event `00251`: Open air 37 let Tři sestry / Braník, 21. 4. 2022, Erpet Smíchov, Praha (`00158`).
+- Bandzone detail uvádí Tři Sestry, E!E, Doctor PP a Nízkou úroveň. E!E je confirmed_performed podle archivu proběhlých koncertů; ostatní účasti jsou zatím announced.
+- Použita existující venue `00158` Stadion u Erpetu Smíchov, protože jde o stejný fyzický areál jako open-air akce 20.–21. 5. 2022; adresa je doložena u květnové akce.
+- Event status occurred; čas a vstupné nebyly doloženy. Produkční import neproveden.
