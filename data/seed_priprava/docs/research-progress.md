@@ -388,3 +388,13 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Založené místo: Nebovidská tvrz, adresa Nebovidy 31, 280 02 Nebovidy, GPS 49.9916278, 15.2193417.
 - Aktualizovány profil Blikající miminko, event index 2018, venue index a čítače. Nové počty: 981 kapel, 203 míst, 328 akcí, 5 turné. Produkční import neproveden.
 - Třetí hrana větve nyní vede: Baby Secondhand → event 00327 (U Vodvárků 21. 10. 2017) → Blikající miminko 00980 → event 00328 (Fesťák na tvrzi 25. 8. 2018).
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč: Lednová žízeň 2018
+
+- Z profilu Prasákův Gauč 00981 nalezena další doložená akce: Lednová žízeň, 20. 1. 2018, U Vodvárků, Kolín.
+- Archiv odehraných koncertů The Fialky uvádí line-up Nežfaleš, Jednota Kolín, Blikající miminko a Prasákův Gauč.
+- Vlastní Bandzone video Prasákova Gauče „Čekání“ je výslovně označeno jako živé vystoupení z 20. 1. 2018 na Lednové Žízni v pivnici U Vodvárků. Prasákův Gauč má proto status confirmed_performed; ostatní účasti jsou vedeny jako listed podle archivu.
+- Založen event 00329, venue U Vodvárků 00202 již existovalo. Přidán source profil source-prasakuv-gauc-lednova-zizen-2018.json; aktualizovány event index 2018, profil Prasákův Gauč 00981 a profil Blikající miminko 00980.
+- Čítač akcí nyní 329; počet kapel 981, míst 203, turné 5. Produkční import neproveden.
+- Třetí hrana přes Prasákův Gauč: Baby Secondhand → event 00327 → Prasákův Gauč 00981 → event 00329.
