@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Doplnění dobového reportu Punk Island 2002 a předfestivalového článku Punk Island 2003; eventy 00043–00045 a profily kapel aktualizovány, nové profily 00254–00257.
+- **Dokončená pracovní jednotka:** Rekonstrukce Punk Island vol. 1 (2002) z dobového reportu Új Szó; denní zařazení pěti kapel a zdrojové vazby doplněny. Punk Island vol. 2 (2003) má úplný plakátový program 38 kapel.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** doplnit chybějící účinkující historických ročníků Punk Island 2002–2004 (2002: 8 jmen z 27; 2003: 31 jmen z historického odhadu 38; 2004: 29 z avizovaných 40), ověřit identity neúplných profilů a pokračovat ve vazbách obnoveného festivalu 2025–2026.
+- **Aktivní větev:** Punk Island vol. 1 (2002) – pokračovat v dohledávání zbývajících 19 účinkujících z dobově uváděných 27; osm kapel je jmenovitě doloženo. Poté pokračovat ročníkem 2004 (29 jmen z avizovaných 40) a prověřit vazby obnoveného festivalu 2025–2026.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 262 | `00262` |
+| Kapely | 268 | `00268` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=262`, `venue=37`, `event=45`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=268`, `venue=37`, `event=45`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat v koncertní větvi I.Z.S. akcí **Distrofest II (10. 10. 2026, Praha)**. Ověřit samostatný eventový zdroj, úplný line-up, přesné místo a průběh akce; před zápisem prověřit duplicity v indexech. Další kandidát z archivu I.Z.S.: 23. 10. Havlíčkův Brod – Zimní underground festival.
+Pokračovat v rekonstrukci **Punk Island vol. 1 (19.–20. 7. 2002)**: prohledat další dobové archivy, koncertní historie osmi již doložených kapel a dostupné záznamy pořadatele; nepřipojovat Prosecturu bez přímého dokladu vystoupení. Následně otevřít Punk Island vol. 3 (2004), kde zbývá dohledat 11 z avizovaných 40 kapel.
 
 
 ## Pravidla pokračování
@@ -585,3 +585,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Kapela může běžně odehrát dva až tři koncerty za den a mezi místy se přesouvat autem. Více koncertů stejné kapely v jednom dni proto samo o sobě není podezřelé ani důvodem k pochybnostem.
 - U Zóny A není souběh záznamu Punk Islandu a dalšího koncertu téhož dne důvodem k pochybnostem. Zóna A zůstává v páteční sestavě podle plakátu. Odlišný sobotní soupis v archivu Totálního nasazení je pouze odchylka mezi prameny, nikoli důvod měnit plakátový den.
 - Event `00044` byl opraven: denní pole všech 38 kapel obsahují čisté datum podle plakátu; komentáře o rozdílných soupisech jsou pouze v popisu. Produkční import neproveden.
+
+
+## Punk Island vol. 1 – kontrola dobového reportu a denního programu (2. 12. 2026)
+
+- Znovu vytěžen dobový report Új Szó „Kinek kell ma egy sziget?“ z 26. 7. 2002. Potvrzuje dvoudenní festival 19.–20. 7. 2002 na fotbalovém hřišti v Doborgazu, přibližně 1 200 návštěvníků a 27 účinkujících.
+- Jmenovitě potvrzených osm kapel: Zóna A, Auróra, N.V.Ú., Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller. Článek výslovně řadí Speichelbroiss, Konflikt, Rómeó Vérzik, Sodn Dan a Frustkiller k sobotnímu programu 20. 7.; u Zóny A, Auróry a N.V.Ú. konkrétní den jednoznačně nevyplývá. U pěti kapel bylo doplněno `bands[].day=2002-07-20`, u zbývajících zůstává den null.
+- Oficiální archiv Zóny A nezávisle potvrzuje 19. 7. 2002 Punk Island vol. 1 a uvádí Zónu A, Konflikt a Auróru. 
+- Citace Imre Norberta, zpěváka Prosectury, v reportu sama o sobě nedokládá vystoupení kapely; Prosectura nebyla do line-upu připojena.
+- Aktualizován event `00045`, source profil `source_punk_island_2002.json` a zdrojové vazby všech osmi již evidovaných kapel. Nové kapely ani místa nebyly založeny; nebyl nalezen další bezpečně identifikovatelný účinkující.
+- Otevřeno zůstává 19 jmen z dobově uváděných 27. Další krok: pokračovat přes koncertní archivy osmi potvrzených kapel a dobové zdroje pořadatele; poté ročník 2004. Produkční import neproveden.
