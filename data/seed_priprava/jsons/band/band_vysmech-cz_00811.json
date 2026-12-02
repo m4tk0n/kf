@@ -1,0 +1,65 @@
+{
+  "type": "band",
+  "id": "00811",
+  "key": "band-vysmech-cz",
+  "identity_id": "00811",
+  "name": "Výsměch?",
+  "aliases": [],
+  "city": "Polička",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1996,
+  "genres": [
+    "gothic rock",
+    "post-punk",
+    "new wave"
+  ],
+  "classification": "unclassified",
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.vysmech.com/"
+    },
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/vysmech"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/vysmech"
+    }
+  ],
+  "description": {
+    "period": "1996–",
+    "text": "Česká gothic/post-punk/new-wave kapela z Poličky. Bandzone uvádí první instrumentální koncert 6. 4. 1996 na Luckém vrchu; později kapela vystupovala na české dark scéně a vydala třetí album u Cecek Rekords na podzim 2015. Vystoupila s XIII. stoletím v DKO Jihlava 29. 4. 2023 a podle ticketingu také 13. 10. 2023 v Alternativním klubu Tyjátr ve Svitavách."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://rocksound.cz/akce/xiii-stoleti-30-let-amuletu-jihlava/",
+      "note": "Rocksound uvádí Výsměch? v programu koncertu 29. 4. 2023 v DKO Jihlava, 21:00–21:30.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/vysmech",
+      "note": "Profil kapely potvrzuje Poličku, gothic/post-punk/new wave, první koncert 6. 4. 1996 na Luckém vrchu a diskografické údaje."
+    },
+    {
+      "url": "https://www.smsticket.cz/vstupenky/29117-xiii-stoleti-vysmech-alternativni-klub-tyjatr-svitavy",
+      "note": "SMS Ticket potvrzuje účast Výsměch? z Poličky na koncertu s XIII. stoletím ve Svitavách 13. 10. 2023."
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.95,
+  "verification_level": "official_bandzone_profile_and_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Původní event-only profil byl doplněn po ověření identity na Bandzone; jméno s otazníkem je oficiální název kapely.",
+    "Neslučovat s jinými kapelami pouze podle podobného názvu."
+  ]
+}
