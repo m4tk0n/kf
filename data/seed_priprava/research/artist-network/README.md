@@ -1407,3 +1407,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **Punk Island vol. 3**, 16.–17. 7. 2004, Dobrohošť (event 00043, venue 00037). Předfestivalové oznámení potvrzuje 40 kapel; dostupný report a další zdroje dokládají 28 jmen.
 - Nové profily 00231–00244; stávající profily účinkujících doplněny o vazbu. Zahraniční interpreti jsou vedeni v minimálním rozsahu.
 - Čítače: 244 kapel, 37 míst, 43 akcí celkem. Další na řadě: 2003; u 2004 zůstává otevřených 12 jmen.
+
+
+## Původní Punk Island – vol. 2 (2003)
+
+- Zapsán event **Punk Island vol. 2**, 18.–19. 7. 2003, Dobrohošť (event 00044, venue 00037). Zóna A potvrzuje 18. 7., Totální nasazení 19. 7. a Setlist.fm oba dny.
+- Doloženo 14 účinkujících; nově profily 00245–00252. Produkční import neproveden.
+- Čítače: 252 kapel, 37 míst, 44 akcí celkem. Další na řadě: první ročník 2002.
