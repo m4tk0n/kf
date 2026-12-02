@@ -7,7 +7,10 @@
   "country": "SK",
   "country_code": "SK",
   "address": "Opatovce, Slovensko",
-  "gps": null,
+  "gps": {
+    "lat": 48.8598185,
+    "long": 17.9666783
+  },
   "urls": [
     {
       "type": "profile",
@@ -41,8 +44,8 @@
   "verification_level": "cross_checked_venue_and_event_sources",
   "checked_at": "2026-12-02",
   "notes": [
-    "Přesná poštovní adresa nebyla v použitých zdrojích doložena; související profil festivalu uvádí GPS 48.8598185, 17.9666783, ale souřadnice zatím nejsou přeneseny do strukturovaného pole.",
-    "Označení Farma Ryby je ponecháno jako alias areálu."
+    "Označení Farma Ryby je ponecháno jako alias areálu.",
+    "GPS 48.8598185, 17.9666783 převzato z profilu festivalu Darkzin; přesná poštovní adresa zůstává nedoložená."
   ],
   "aliases": [
     "Opatovce – Rybníky Farma Ryby",
