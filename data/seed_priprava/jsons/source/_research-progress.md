@@ -2554,3 +2554,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nový source profil: `source_plexis_concert_branch_2022.json`; aktualizovány profily Plexis, Melodka, indexy kapel/míst/akcí a čítače.
 - Čítače po zápisu: band 985, venue 211, event 341, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
 - Další krok: pokračovat dalšími archivními akcemi Plexis z roku 2022 v pořadí podle data; u každé doplnit kompletní line-up, místo, status odehrání a vazby do hloubky nejvýše 3 hran. Zvlášť prověřit 14. 4. Bohuslavice nad Metují, 23. 4. Stříbrná Skalice, 12.–13. 8. Chodrockfest a další termíny z archivu Plexis.
+
+
+## Plexis – koncertní větev 2022, další tři akce (2. 12. 2026)
+
+- Event `00342`: Plexis v Baladě, Praha, 19. 3. 2022 od 19:00; venue Balada Bar `00212`. Archivní detail uvádí „Plexis, a další“, další jména nejsou dostupná. Line-up zůstává výslovně neúplný a žádní účinkující nebyli domyšleni.
+- Event `00343`: P×L×H, Plexis a Barkas, 14. 4. 2022, NOISE Bar, Bohuslavice nad Metují; venue `00213`, event-only profil P×L×H `00986`, Barkas `00091`, Plexis `00408`.
+- Event `00344`: Plexis P.M. Na Marjánce, Stříbrná Skalice, 23. 4. 2022 od 20:00; venue Restaurace Na Marjánce `00214`. Název Plexis P.M. je připojen k profilu Plexis `00408`, nikoli k nové identitě.
+- U všech tří akcí jsou účasti zatím announced; zdroje jsou archivní listingy, nikoli nezávislé post-event důkazy.
+- Přidán source profil `source_plexis_concert_branch_2022_part2.json`; aktualizovány profil Plexis, indexy a čítače.
+- Čítače: band 986, venue 214, event 344, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
+- Další krok: pokračovat chronologicky koncertem Plexis v Humpolci 14. 5. 2022; prověřit celý line-up Drunk Nun, T-Bone a Hakmak a deduplikovat T-Bone proti event-only profilu `00983`.
