@@ -5,35 +5,51 @@
   "identity_id": "00798",
   "name": "Průser",
   "aliases": [],
-  "city": null,
+  "city": "Litvínov",
   "country": "CZ",
-  "formed": null,
-  "genres": [],
-  "classification": "unclassified",
-  "urls": [],
+  "formed": 1993,
+  "genres": [
+    "punk rock"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/pruser"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Event-only profil pro kapelu Průser uvedenou v archivech proběhlých koncertů u společné akce Driák + Vision Days + Průser + Svoloč + Malomocnost Prázdnoty dne 12. 11. 2022 v Kutné Hoře. Identita není ověřena. Profil se nesmí slučovat s jinými kapelami stejného jména bez přímého důkazu."
+    "period": "1993-2001",
+    "text": "Punkrocková kapela Průser z Litvínova, založená v roce 1993 z původního uskupení Dědičný krumpáč. Bandzone uvádí dema Průser s.r.o. a Zbav se toho a studiové album Krásnej novej svět (1996). Detail koncertu Driák + Vision Days + Průser + Svoloč + Malomocnost Prázdnoty v Kutné Hoře 12. 11. 2022 přímo odkazuje na tento litvínovský profil. Jde o jinou kapelu než Průser z Bohušovic nad Ohří, který začal zkoušet na jaře 2014; jejich odlišnost potvrzují dva samostatné Bandzone profily a přímé odkazy z příslušných eventů."
   },
   "first_concert": null,
   "discography": [],
   "sources": [
     {
+      "url": "https://bandzone.cz/koncert/522831-2022-11-12-driak-kutna-hora",
+      "note": "Detail koncertu 12. 11. 2022 v Kutné Hoře uvádí Průser a přímo odkazuje na profil Průser / Litvínov; účinkující: Driák, Vision Days, Průser, Svoloč a Malomocnost Prázdnoty."
+    },
+    {
+      "url": "https://bandzone.cz/pruser",
+      "note": "Profil Průser / Litvínov uvádí vznik v roce 1993 z původního uskupení Dědičný krumpáč, dvě dema a album Krásnej novej svět (1996)."
+    },
+    {
       "url": "https://bandzone.cz/driak?at=gig&gy=2022&np=12",
-      "note": "Archiv proběhlých koncertů Driáku uvádí Průser v programu akce v Kutné Hoře 12. 11. 2022."
+      "note": "Archiv proběhlých koncertů Driáku uvádí akci v Kutné Hoře dne 12. 11. 2022."
     },
     {
       "url": "https://bandzone.cz/visiondays?at=gig&gy=2022",
-      "note": "Archiv proběhlých koncertů Vision Days uvádí Průser v programu stejné akce v Kutné Hoře 12. 11. 2022."
+      "note": "Archiv proběhlých koncertů Vision Days potvrzuje stejnou akci v Kutné Hoře dne 12. 11. 2022."
     }
   ],
   "status": "pending",
-  "confidence": 0.65,
-  "verification_level": "event_listing_only",
+  "confidence": 0.97,
+  "verification_level": "bandzone_event_profile_match",
   "checked_at": "2026-12-02",
   "notes": [
-    "Samostatný event-only profil; nepřisuzovat biografii ani slučovat s profilem 00759 z Brněnecfestu 2022.",
-    "Přesné místo konání a identita kapely zůstávají neověřené."
+    "Identita potvrzena přímým odkazem z detailu koncertu 12. 11. 2022 na Bandzone profil Průser / Litvínov.",
+    "Jde o samostatnou kapelu oproti Průseru z Bohušovic nad Ohří (profil 00759); profily neslučovat.",
+    "Přesné venue koncertu v Kutné Hoře není na detailu Bandzone uvedeno."
   ]
 }
