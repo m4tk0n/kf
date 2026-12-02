@@ -4,11 +4,11 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Mighty Sounds 2023 (`00199`) na Letišti Čápův dvůr v Táboře (`00139`). Kompletní archivní lineup 66 kapel je propojen, plus Polemic podle finálního programu (67 vazeb); 28 vystoupení potvrzeno post-event reporty. Maximální hloubka zůstává 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** ročníkový průchod 2022. Rok 2022 musí být kompletně dokončen a zkontrolován, teprve poté se přejde na 2021; stejný postup se opakuje pro každý další starší rok. Žádný rok se nesmí přeskočit. Hloubka výzkumu zůstává nejvýše 3 hrany.
 >
- > **Navazující pořadí:** rozvíjet koncertní historii prioritních CZ/SK účinkujících Mighty Sounds 2023 do hloubky 3 hran; poté pokračovat Punkrock Beach Party 15. 7. 2023 a dalšími koncerty Starých pušek.
+> **Navazující pořadí:** dokončit všechny relevantní koncerty, festivaly, line-upy, kapely a místa roku 2022; následně 2021 a dále sestupně. Každý nový rok začíná až po uzavření předchozího.
 
-> **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
+> **Hloubka výzkumu:** Pro každý ročník platí limit nejvýše 3 doložené hrany. Historické profily kapel a míst zůstávají samostatné; žádné slučování bez důkazu.
 >
 > **Aktivní katalog:** typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` jsou samostatné autoritativní registry číselných ID pro svůj druh entity. `_counters.json` určuje další ID a `_status.json` aktivní výzkumnou větev a stav. Zdroje se dohledávají přímo v souborech `source/*.json`; vazby na ně jsou v `sources[]` příslušných entit. Žádný společný `_index.json` ani souhrnný registr všech typů se nevytváří.
 
@@ -2184,3 +2184,16 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: source_brnenecfest_2024_2026.json (8 záznamů). Aktualizovány eventy, kapelní profily, indexy, čítače a checkpoint.
 - Katalog po zápisu: 734 kapelních profilů, 139 venue, 200 eventů, 3 tour. Produkční import neproběhl.
 - Další krok: ověřit individuální odehrání dalších prioritních kapel a rozvinout jejich koncertní síť do maximální hloubky 3 hran; začít Jaksi Taksi, SPS, Nežfaleš, Vision Days, Driák, Inseminační stanice a E!E.
+
+
+## Ročníkový průchod 2022 – zahájení (2. 12. 2026)
+
+- Nové závazné pořadí: nejprve kompletní rok 2022, potom 2021 a stejným způsobem všechny starší ročníky. Dokud není 2022 uzavřen, nesmí se začít 2021.
+- Při zahájení měl `_index_event_2022.json` čtyři eventy. Nyní obsahuje deset eventů: původní záznamy a nové položky `00216`, `00217`, `00218`, `00219`, `00220`, `00222`.
+- Nově zapsáno: Houba + Kohout plaší smrt + Sex Deviants v Bunkru Liberec (15. 4.); Krásný Volant Fest v ABC Klubu Pardubice (19.–20. 11.); Punk Floid + Volant ve Vagonu Praha (11. 11.); Fest jak Pěst v Kulturním domě Zábřeh (5. 11.); Za koule punk fest v Modré Vopici (23. 6.); Happy Punk 8! v Klubu Za Rampami (14.–15. 5.).
+- Nová místa: Kulturní dům Zábřeh `00142` a historický Klub Za Rampami `00143` (provoz 2012–leden 2024). Nová prioritní kapela BOX `00767`, Trenčín, SK.
+- Oficiální archivy Punk Floid, Houba, E!E, Vision Days, Driák, P.U.M., The Fialky, Volant a další odhalují další nezpracované kandidáty. Další kandidáty z archivu Punk Floid: Fesťák pro Ukrajinu 22. 3., Lucky Pery 2. 4., Punkovej večírek 15. 10. a Melodka 27. 10. 2022.
+- U nově založených akcí se rozlišuje oznámený program od skutečného odehrání. Happy Punk 8! má post-event potvrzení; u ostatních nových akcí se stav účastí drží announced, dokud není nalezen individuální důkaz.
+- Zjištěna a opravena nekonzistence čítače: event `00221` již existoval v indexu 2026, přestože `_counters.json` ukazoval 220. Po přidání eventu `00222` je čítač opraven.
+- Produkční import neproveden.
+- Další krok: pokračovat výhradně rokem 2022, projít archivy prioritních CZ/SK kapel, porovnat každý kandidát s ročníkovým indexem a doplnit úplné programy, fyzická místa, post-event stavy a nové profily do hloubky nejvýše 3 hran. Rok 2021 nezačínat před uzavřením roku 2022.
