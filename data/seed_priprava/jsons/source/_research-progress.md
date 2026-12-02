@@ -1654,3 +1654,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová místa `00155`–`00157` mají ověřené adresy/GPS a samostatné profily. U Jablonného je zaznamenán rozdílný zápis adresy Markvartice č. 21/22; ponechán katalogový zápis a ověřené GPS.
 - E!E je confirmed_performed podle archivu proběhlých koncertů; Tři Sestry a MZH zatím announced podle detailů koncertů. Časy setů nebyly uvedeny.
 - Turné je zatím částečné: další zastávky z roku 2022 budou dohledány a připojeny k témuž tour ID. Produkční import neproveden.
+
+
+## Tři sestry 37 let open-air – Praha (2. 12. 2026)
+
+- Event `00242`: Tři sestry 37 let open-air, 20.–21. 5. 2022, Stadion u Erpetu Smíchov, Praha (`00158`).
+- Oficiální detail Bandzone uvádí adresu Strakonická 1235/19 a kompletní harmonogram 11 kapel ve dvou dnech: Apple Juice, Plexis, SPS, Inekafe, The Varukers, Ešus, Pirates of the Pubs, MZH, Doctor P.P., E!E a Tři Sestry.
+- E!E je confirmed_performed podle vlastního archivu; ostatní účasti zatím announced podle programu.
+- Nové venue `00158`: bývalé fotbalové hřiště u Erpetu na Smíchově, využité jako dočasný open-air areál pro výroční akci.
+- Nová prioritní kapela `00793`: Ešus, Kozojedy, CZ, punk rock; diskografie a další historie zůstávají otevřené.
+- Akce je samostatná výroční oslava, není součástí turné `00004`.
+- Source profil: `source_tri_sestry_37_let_open_air_2022.json`. Produkční import neproveden.
