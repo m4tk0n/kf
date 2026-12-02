@@ -38,7 +38,14 @@
     "text": "Pražská novovlnná a rocková skupina založená Martinem Němcem v roce 1982. Na Rockfestu 1987 patřila mezi laureáty podle závěrečné televizní reportáže. Oficiální historie uvádí rozsáhlou diskografii od alba Doba ledová; fyzické formáty jednotlivých vydání je třeba ještě ověřit, proto zde nejsou zapsány neověřené nosiče."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 2013,
+      "title": "Co nám zbejvá – kompletní vydání s koncertním bonusem",
+      "format": "CD",
+      "reissue": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.precedens.cz/historie",
@@ -57,6 +64,15 @@
         "concert_history"
       ],
       "role": "secondary"
+    },
+    {
+      "url": "https://www.idnes.cz/kultura/hudba/rany-precedens-komplet-cd.A131125_134333_hudba_ob",
+      "note": "iDNES: kompletní a koncertním bonusem doplněné vydání původně samizdatového debutu Co nám zbejvá vyšlo v roce 2013 na CD; obsahuje také záznam brněnského koncertu z prosince 1982.",
+      "role": "secondary",
+      "supports": [
+        "discography",
+        "concert_history"
+      ]
     }
   ],
   "status": "pending",
