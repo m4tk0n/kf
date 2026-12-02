@@ -2943,3 +2943,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - **Deez Nuts**: Concert Archives a Ents24 uvádějí v červenci 2022 jiné koncerty (Košice 6. 7., 2000Trees 6.–9. 7.) a březnové evropské turné bylo odloženo na 2023; žádný z těchto zdrojů nepotvrzuje Trutnov 28.–30. 7. 2022.
 - **Izerbejdżan**: oficiální polský vězeňský článek potvrzuje koncert kapely 12. 11. 2022 v Zarębě, nikoli Fest Pod Parou. Není to důkaz účasti na festivalu.
 - **Čertůf Punk** je nyní 43. potvrzeným účinkujícím; stav eventu `00198`: **43 confirmed_performed, 1 not_performed, 21 announced**. Ročník 2021 zůstává uzavřený.
+
+
+## Fest Pod Parou 2022 – další ověřovací průchod účastí (2. 12. 2026, třetí část)
+
+- **The Locos (00840)**: změněno z `announced` na `confirmed_performed`. Individuální gigografie Songkick uvádí Fest Pod Parou 2022 jako minulý koncert kapely 28.–30. 7. 2022 v Na Bojišti, Trutnov. Zdroj: https://www.songkick.com/artists/199854-locos/gigography.
+- Jde o sekundární koncertní archiv konkrétní kapely; nepoužívá se pouze předfestivalový lineup. Tímto důkazem je stav The Locos potvrzen.
+- Stav eventu `00198`: **44 confirmed_performed, 1 not_performed, 20 announced**. Ročník 2021 zůstává uzavřený.
