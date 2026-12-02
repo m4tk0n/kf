@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Zóna A → Bažant Pohoda 2002 `00046` → Slobodná Európa → koncert Plzeň 26. 11. 2004 `00047` (hloubka 3). Vytvořen profil Bradavice `00395`; využito existující venue Divadlo pod lampou `00013`. Předchozí jednotka: kompletní 122kapelový program Pohody 2002 a venue `00038`.
+- **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Zóna A → Bažant Pohoda 2002 `00046` → Slobodná Európa → Plzeň 26. 11. 2004 `00047`. První doložená větev dosáhla tří hran. Oficiální archiv Zóny A uvádí deset společných koncertů se Slobodnou Európou v říjnu–listopadu 2004; zbývá zpracovat dalších devět zastávek.
+- **Aktivní větev:** Zóna A – 20. výročí `00057` → Princovia `00401` → koncerty 19. 2. 2004 Vagon (`00058`) a 4.–5. 3. 2004 Princovia + Davová Psychóza (`00059`–`00060`). Další pokračování: rozvinout společné koncertní a festivalové vazby Princovia a Davovej Psychózy do třetí hrany, poté navázat dalšími prioritními punkovými kapelami z Pohody a Punk Islandu.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 395 | `00395` |
-| Místa | 38 | `00038` |
+| Kapely | 401 | `00401` |
+| Místa | 49 | `00049` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=395`, `venue=38`, `event=47`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=401`, `venue=49`, `event=60`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -73,7 +73,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Zpracovat zbývajících **devět společných koncertů Zóny A a Slobodné Európy** z října–listopadu 2004 podle oficiálního archivu. U každého ověřit venue, celý line-up a duplicity v indexech; samostatný tour záznam nevytvářet bez doloženého společného názvu. Poté pokračovat dalšími koncertními vazbami Zóny A a Slobodné Európy a navázat prioritními českými a slovenskými punkovými kapelami z Pohody a Punk Islandu 2004.
+Pokračovat koncertními a festivalovými vazbami **Princovia** a **Davovej Psychózy** z roku 2004 (turné s Davovou Psychózou, Antifest, Punk Island) a ověřit celé line-upy, venues a duplicity. Následně otevřít samostatné tříhranné větve nových prioritních kapel R.A.F., KSS, V.P.N. a Šibenica; poté navázat Punk Islandem 2004.
 
 
 ## Pravidla pokračování
@@ -643,3 +643,19 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Profily Zóny A a Slobodné Európy i venue byly propojeny s koncertem; vytvořen zdrojový profil `source_zonaa_slobodna-europa_2004.json`.
 - Oficiální archiv a historie Zóny A uvádí deset společných koncertů se Slobodnou Európou v říjnu–listopadu 2004. Tento event je jednou z deseti zastávek; zbývá zpracovat dalších devět. Bez doloženého názvu turné se nezakládá turné entita.
 - Kontrola potvrdila event `00047`, profil `00395`, indexy a všechny tři vazby na účinkující. Čítače: band 395, venue 38, event 47, tour 2. Produkční import neproveden.
+
+
+## Zóna A + Slobodná Európa – deset společných koncertů (říjen–listopad 2004)
+
+- Z oficiálního archivu Zóny A zpracováno všech deset uvedených společných koncertů se Slobodnou Európou: Plzeň 26. 11. (`00047`), Praha 27. 11. (`00048`), Zlín 13. 11. (`00049`), Brno 12. 11. (`00050`), Košice 30. 10. (`00051`), Banská Bystrica 29. 10. (`00052`), Poprad 16. 10. (`00053`), Žilina 15. 10. (`00054`), Nitra 2. 10. (`00055`) a Šaľa 1. 10. (`00056`).
+- Založeno osm historických venue `00039`–`00046`; pro Šaľu archiv neuvádí konkrétní místo, proto `venue_id=null`. Využito existující Divadlo Pod lampou `00013`.
+- Nové profily účinkujících: R.A.F. `00396`, KSS `00397`, V.P.N. `00398`, Šibenica `00399`. Existující profily podpůrných kapel a hlavních účinkujících byly propojeny se zdrojem.
+- Samostatný název společného turné není doložen; turné entita nebyla vytvořena. Zdrojový profil `source_zonaa_slobodna-europa_2004.json` obsahuje archivní a profilové vazby.
+
+## Zóna A – 20. výročí a větev Princovia (2004)
+
+- Event `00057`: oslava 20. výročí Zóny A s původními členy, 24. 9. 2004, Babylon Bratislava; line-up Zóna A `00185`, Slobodná Európa `00051`, Extip `00168` (v archivu Ex Tip), Brickfield `00400`, Princovia `00401`. Vytvořeno venue Babylon `00047`.
+- Princovia `00401` doložili první koncert nové trojčlenné sestavy 19. 2. 2004 v pražském Vagonu; vytvořen event `00058` a venue Vagon `00048`.
+- Punkgen report popisuje Princovia + Davová Psychóza ve dnech 4.–5. 3. 2004. Vytvořeny eventy `00059` a `00060` a venue Holíčstvo `00049` pro páteční opakování. U čtvrtečního eventu `00059` zůstává město i venue null: nadpis reportu uvádí Svidník/Holíčstvo, ale tělo textu označuje svidnické vystoupení jako páteční opakování a čtvrteční místo neupřesňuje.
+- Nové profily: Brickfield `00400` (identita zatím jen částečně doložena), Princovia `00401`. Existující profily Extip, Zóna A, Slobodná Európa a Davová Psychóza aktualizovány.
+- Kontrola indexů a vazeb: band 401, venue 49, event 60, tour 2. Produkční import neproveden.
