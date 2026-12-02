@@ -1709,3 +1709,8 @@ Doplněno sedm koncertů z archivu Plzeňské hudby (eventy `00090`–`00096`) s
 ### P.V.A. – koncerty a festivaly 2025
 
 Z archivu Plzeňské hudby bylo doplněno sedm koncertů `00090`–`00096` a tři festivaly `00097`–`00099`: Raven Fest 2025 (P.V.A. 26. 7. v 15:30), Měcholupské dunění (16. 8.) a Setkání pod rokycanskou věží (P.V.A. 20. 9. v 19:10). Doplněno 22 profilů účinkujících `00438`–`00471` a místa `00064`–`00073`. Další krok: starší koncerty P.V.A. 2010–2024.
+
+
+### P.V.A. – koncertní archiv 2010–2011
+
+Zapsáno osm koncertů `00100`–`00107`, osm profilů účinkujících `00472`–`00479` a pět míst `00074`–`00078`. Adolpho `00462` doplněn o doložený původ a žánr. Žádnej strach je samostatný profil `00479`, odlišný od Žádnej stres `00028`. Další krok: koncerty 2012–2013.
