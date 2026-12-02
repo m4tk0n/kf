@@ -39,7 +39,7 @@
   "genre_id": null,
   "description": {
     "period": "1985–současnost",
-    "text": "Pražská punk-rocková skupina založená v roce 1985. Její účast na Rockfestu 88 dne 1. 4. 1988 je uvedena v archivním koncertním přehledu Zóny A; přesná scéna není v tomto zdroji specifikována. Oficiální diskografie kapely uvádí studiová alba a dostupné formáty LP a CD. Tři sestry patří mezi dlouhodobě aktivní české punkové kapely."
+    "text": "Pražská punk-rocková skupina založená v roce 1985. Její účast na Rockfestu 88 dne 1. 4. 1988 je uvedena v archivním koncertním přehledu Zóny A; přesná scéna není v tomto zdroji specifikována. Oficiální diskografie kapely uvádí studiová alba a dostupné formáty LP a CD. Tři sestry patří mezi dlouhodobě aktivní české punkové kapely. Česká televize popisuje také předchozí kapelu Spálená Tlumivka (1982–1985), z jejíchž členů vzešla část zakladatelů Tří sester. První soukromé vystoupení Tří sester proběhlo v létě 1985 na domácím večírku Hollywood I; první oficiální koncert se uskutečnil na jaře 1986 v Klubu 001 na Strahově."
   },
   "first_concert": null,
   "discography": [
@@ -302,6 +302,24 @@
       "supports": [
         "concert_history"
       ]
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2664-tri-sestry/",
+      "note": "ČT BIGBÍT: předchůdce Spálená Tlumivka, projekt Traktor, soukromé vystoupení Hollywood I v létě 1985 a první oficiální koncert v Klubu 001 na jaře 1986.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/trisestry",
+      "note": "Bandzone uvádí první oficiální koncert Tří sester na jaře 1986 ve strahovském Klubu 001.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
     }
   ],
   "status": "pending",
@@ -310,5 +328,24 @@
   "checked_at": "2026-12-02",
   "notes": [
     "Oficiální katalog nabízí současné LP/CD formáty; u starších titulů je třeba při dalším průchodu ověřit, zda jde o původní vydání nebo reedice."
+  ],
+  "related_bands": [
+    {
+      "band_key": "band-spalena-tlumivka-cz",
+      "relation": "predecessor",
+      "note": "Část zakládajících členů Tří sester předtím působila ve Spálené Tlumivce."
+    },
+    {
+      "band_key": "band-traktor-cz",
+      "relation": "member_project",
+      "note": "Petr Jírovec, Ing. Magor a Hadr se příležitostně spojovali v projektu Traktor před ustavením Tří sester."
+    }
+  ],
+  "related_venues": [
+    {
+      "venue_key": "venue-klub-001-strahov-praha-cz",
+      "role": "first_official_concert",
+      "note": "První oficiální koncert na jaře 1986."
+    }
   ]
 }
