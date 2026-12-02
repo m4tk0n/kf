@@ -2177,3 +2177,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://festivaly.eu/sudrock-fest-2023-ii; https://www.darkzin.cz/mista-cesko/dostihova-draha-slusovice/; https://www.dogamusic.cz/; https://www.harlej.cz/historie-skupiny-1995-2009/; https://web.kurzy.cz/wiki/Mor%C4%8Data_na_%C3%BAt%C4%9Bku.
 - Čítače: band 878, venue 179, event 272, tour 5. Produkční import neproveden.
 - Další krok: NB.foot fest 19. 8. 2023.
+
+
+## XIII. století – NB.FOOT.FEST 2023 (19. 8. 2023)
+
+- Založen event `00273`: **NB.FOOT.FEST 2023 (vol. 10)**, 19. 8. 2023, fotbalové hřiště Nová Bystřice; venue `00180`.
+- Festivaly.eu uvádí osm interpretů: Bermudskéj Kvádr, Biblbroxx, Colectiv, Deloraine, Foggy Dude, Hannibal Lecter, Povodí Ohře a XIII. století. CS MUSIC uvádí sedm jmen a Colectiv vynechává; rozpor je zachován a Colectiv zůstává pouze oznámenou položkou.
+- CS MUSIC uvádí vstup od 14:00, Festivaly.eu začátek akce v 15:00; event používá 15:00, vstupní čas je zaznamenán jako rozpor.
+- Založeny event-only profily Deloraine `00879`, Povodí Ohře `00880`, Foggy Dude `00881` a Colectiv `00882`; existující profily XIII. století `00810`, Hannibal Lecter `00838`, Biblbroxx `00684` a Bermudskéj Kvádr `00036` zůstaly zachovány.
+- Všech osm účastí zůstává announced; individuální post-event důkaz nebyl nalezen. Zdroje: https://www.csmusic.cz/action-32701-folk-metal-fest-%7C-kulturni-leto-2023-kurim; https://festivaly.eu/nb-foot-fest-2023; https://www.nbfootfest-official.cz/.
+- Čítače: band 882, venue 180, event 273, tour 5. Produkční import neproveden.
+- Další krok: Tolenstein fest 16. 9. 2023.
