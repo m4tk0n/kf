@@ -736,5 +736,125 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-band-zastavka-milec-cz-01",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2668-zastavka-milec/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Zastávka Mileč – Bigbít, Česká televize",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-zastavka-milec-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historie Zastávky Mileč, její sestava a návaznost na vznik Znouzectnosti; Déma a Jožžin přešli do ZNC, Bowí se připojil později."
+      },
+      {
+        "entity_key": "band-znouzectnost-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historie Zastávky Mileč, její sestava a návaznost na vznik Znouzectnosti; Déma a Jožžin přešli do ZNC, Bowí se připojil později."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-band-znouzectnost-cz-01",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2625-znouzectnost-take-znc/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Znouzectnost – Bigbít, Česká televize",
+    "source_type": "historical_band_profile",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-zastavka-milec-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historie Znouzectnosti výslovně popisuje Zastávku Mileč jako její předchůdčí skupinu a uvádí členy, kteří přešli do ZNC."
+      },
+      {
+        "entity_key": "band-znouzectnost-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historie Znouzectnosti výslovně popisuje Zastávku Mileč jako její předchůdčí skupinu a uvádí členy, kteří přešli do ZNC."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-band-plzen-scene-history-01",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/184-plzen-a-okoli/",
+    "url_hash": null,
+    "domain": "ceskatelevize.cz",
+    "title": "Plzeň a okolí – Bigbít, Česká televize",
+    "source_type": "historical_scene_article",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-zastavka-milec-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historický přehled plzeňské scény popisuje Zastávku Mileč a uvádí, že Znouzectnost má své kořeny v této skupině."
+      },
+      {
+        "entity_key": "band-znouzectnost-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Historický přehled plzeňské scény popisuje Zastávku Mileč a uvádí, že Znouzectnost má své kořeny v této skupině."
+      }
+    ],
+    "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-band-znc-official-history-01",
+    "url": "https://www.znc.cz/archive/index/detail/id/165",
+    "url_hash": null,
+    "domain": "znc.cz",
+    "title": "Znouzectnost – oficiální archiv, stručná historie v datech",
+    "source_type": "official_band_history",
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-zastavka-milec-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Oficiální chronologie uvádí Zastávku Mileč mezi rozpadlými kapelami, z jejichž členů vznikla Znouzectnost, a uvádí i pozdější působení Bowího v ZNC."
+      },
+      {
+        "entity_key": "band-znouzectnost-cz",
+        "entity_type": "band",
+        "field_name": "description",
+        "evidence": "Oficiální chronologie uvádí Zastávku Mileč mezi rozpadlými kapelami, z jejichž členů vznikla Znouzectnost, a uvádí i pozdější působení Bowího v ZNC."
+      }
+    ],
+    "notes": null
   }
 ]
