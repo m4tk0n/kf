@@ -20,12 +20,20 @@
     {
       "type": "profile",
       "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1"
+    },
+    {
+      "type": "official",
+      "url": "https://www.burinky2.cz/"
+    },
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/burinky2"
     }
   ],
   "logo_url": null,
   "description": {
-    "period": "1987–1995; obnovení 2006–",
-    "text": "Ostravská recesistická punková kapela vznikla na konci roku 1987 pod původním názvem Knedlík vzor 58. Před prvním koncertem 11. 12. 1988 v ostravském klubu Žalák se přejmenovala na Buřinky II; první koncert tedy odehrála již pod názvem Buřinky II. Původní sestavu tvořili Filip Čeporan, Libor „Smejčí“ Smejkal, David „Šorf“ Shorf a Vratislav „Trap“ Narovec; hudebně míchala punk s pub rockem a humornými texty. Těsně před prvním koncertem v ostravském klubu Žalák v prosinci 1988 se přejmenovala na Buřinky II; před vystoupením byl přijat zpěvák Rosťa Petřík. První koncert se uskutečnil 11. 12. 1988 jako předskokani Masomlejnu a HNF. Druhý koncert proběhl na jaře 1989 v Dolní Lhotě. V roce 1989 vznikl videofilm Maybe…? a demo Mrtvot; na konci roku 1989 odešli David Shorf a Vratislav Narovec. Kapela se rozešla v roce 1995. Kolem roku 2006 se po personálních změnách přejmenovala na Buřinky III; tato veřejná historická identita má samostatný profil `00412` se sdíleným identity_id `00411`. Po obnovení koncertování v roce 2025 se vrátil název Buřinky II."
+    "period": "1987–1995; návrat názvu Buřinky II od 2025",
+    "text": "Ostravská recesistická punková kapela vznikla na konci roku 1987 pod původním názvem Knedlík vzor 58. Před prvním koncertem 11. 12. 1988 v ostravském klubu Žalák se přejmenovala na Buřinky II; první koncert tedy odehrála již pod názvem Buřinky II. Původní sestavu tvořili Filip Čeporan, Libor „Smejčí“ Smejkal, David „Šorf“ Shorf a Vratislav „Trap“ Narovec. Hudebně míchala punk s pub rockem a humornými texty. Po prvním koncertě byl přijat zpěvák Rosťa Petřík, který se představil na druhém koncertě v Dolní Lhotě na jaře 1989. V roce 1989 vznikl videofilm Maybe…? a demo Mrtvot; na konci roku 1989 odešli David Shorf a Vratislav Narovec. Kapela se rozešla v roce 1995, ale ještě odehrála koncert v Marcel Clubu v roce 1998 a vystoupila na Festivalu mrtvých kapel 4. 7. 2003 v Děhylově. Kolem roku 2006 se po zásadních personálních změnách obnovila pod názvem Buřinky III; tato historická etapa má samostatný profil 00412 se sdíleným identity_id 00411. Po obnovení koncertování 25. 1. 2025 se vrátil název Buřinky II."
   },
   "first_concert": {
     "date": "1988-12-11",
@@ -38,6 +46,12 @@
       "year": 1989,
       "title": "Maybe…?",
       "format": "FILM",
+      "reissue": false
+    },
+    {
+      "year": 1990,
+      "title": "Mrtvot",
+      "format": "DEMO",
       "reissue": false
     }
   ],
@@ -71,14 +85,36 @@
         "description",
         "concert_history"
       ]
+    },
+    {
+      "url": "https://www.projektpunk.cz/online/Burinky-II",
+      "note": "Encyklopedie dochovaných nahrávek uvádí Mrtvot (1990) a další živé nahrávky; potvrzuje také období 1987–1995 a Ostravu.",
+      "role": "secondary",
+      "supports": [
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/burinky2",
+      "note": "Profil kapely potvrzuje ostravský původ, punkový žánr, nahrávku Mrtvot a veřejný profil Buřinek II.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "genres",
+        "description",
+        "discography",
+        "website"
+      ]
     }
   ],
   "country_code": "CZ",
-  "website_url": null,
+  "website_url": "https://www.burinky2.cz/",
   "facebook_url": null,
   "phone": null,
   "email": null,
-  "bandzone_url": null,
+  "bandzone_url": "https://bandzone.cz/burinky2",
   "instagram_url": null,
   "youtube_url": null,
   "bandcamp_url": null,
@@ -90,6 +126,7 @@
   "verification_level": "medium",
   "checked_at": "2026-12-02",
   "notes": [
-    "Diskografie a úplnost profilu zůstávají otevřené; nezapisují se položky bez ověřeného roku i nosiče."
+    "Dochované živé nahrávky Live Ostrava (1988), Rockfest (1990), Live Vyšní Lhoty (1991), Live Ostrava (rok neurčen) a Live Vilímkovice (1995) eviduje Projektpunk.cz; zatím nejsou zařazeny do discography, protože není ověřen jejich vydaný nosič/formát.",
+    "Další koncertní body 1998 a 2003 jsou doloženy oficiální historií; podrobné vazby a programy zůstávají otevřené."
   ]
 }
