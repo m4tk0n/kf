@@ -1,0 +1,77 @@
+{
+  "type": "event",
+  "id": "00232",
+  "tour_id": null,
+  "key": "event-ee-sps-divadlo-pod-carou-pisek-2022-04-23",
+  "name": "E!E a SPS",
+  "event_type": "concert",
+  "date": "2022-04-23",
+  "date_from": "2022-04-23",
+  "date_to": "2022-04-23",
+  "city": "Písek",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00129",
+  "venue_key": "venue-divadlo-pod-carou-pisek",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-04-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00024",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-04-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-04-23",
+    "text": "Koncert E!E a SPS v Divadle Pod čarou v Písku. Detail koncertu na Bandzone uvádí oba účinkující, datum a přesnou adresu místa."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/525310-2022-04-23-ee-divadlo-pod-carou"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/525310-2022-04-23-ee-divadlo-pod-carou",
+      "note": "Detail koncertu Bandzone uvádí 23. 4. 2022, E!E a SPS, Divadlo Pod čarou, Tyršova 431/28, 397 01 Písek.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_band_archive_event_detail",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Bandzone detail koncertu a archiv proběhlých koncertů E!E potvrzují uskutečnění akce."
+  ]
+}
