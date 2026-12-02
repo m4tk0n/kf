@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Bijolit `00425`, Falešný obvinění `00426`, Drtimosaz `00427`, Indiánská rezervace `00428`, Čtyřlístek `00432`, KT Bandits `00430`, D.B.H! `00431`, Švagrův punk `00429`; dále P.V.A. → Něcobraní 2026 `00088` → Zdeněk Bína `00433`, Faith Is More `00434`, Sebevrány `00435`, Brighter Days `00436`, Extensia `00437`. Místa: Letní parket Žerovice `00061` a Hostinec Pod Kopcem `00062`. Hloubka maximálně 3 hrany; HNF `00402` je pozastavena, její dosavadní záznamy zůstávají zachovány.
+- **Aktivní větev:** P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Bijolit `00425`, Falešný obvinění `00426`, Drtimosaz `00427`, Indiánská rezervace `00428`, Čtyřlístek `00432`, KT Bandits `00430`, D.B.H! `00431`, Švagrův punk `00429`; dále P.V.A. → Něcobraní 2026 `00088` → Zdeněk Bína `00433`, Faith Is More `00434`, Sebevrány `00435`, Brighter Days `00436`, Extensia `00437`. Místa: Letní parket Žerovice `00061`, Hostinec Pod Kopcem `00062`, Náplavka U Ježíška `00063`, Restaurace (Loza) `00064`, Restaurace V Háji `00065`, U Šípků `00066`, Falcon Club `00067`, Pijavice koupaliště `00068`, URBEX Club `00069`, Nostalgická putyka Bonn `00070`. Hloubka maximálně 3 hrany; HNF `00402` je pozastavena, její dosavadní záznamy zůstávají zachovány.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 435 | `00437` |
-| Místa | 63 | `00063` |
-| Akce 2026 | 40 | `00089` |
+| Kapely | 447 | `00449` |
+| Místa | 70 | `00070` |
+| Akce 2025 | 8 | `00096` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=437`, `venue=63`, `event=89`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=449`, `venue=70`, `event=96`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -751,3 +751,20 @@ Projít celý archiv P.V.A. na Plzeňské hudbě (koncerty 2010–2026 a festiva
 
 
 Třetí hrana P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Drtimosaz `00427` → Festival na ulici 2026 – Drtimosaz `00089` na Náplavce U Ježíška `00063` v Plzni (16. 8. 2026, 19:00–20:00). Profil Drtimosaz doplněn o vznik v lednu 2004, personální historii a devět vydání 2004–2024. Samostatný source profil rozšířen o Bandzone historii, koncert a městský profil venue.
+
+
+### Archiv P.V.A. – odehrané koncerty 2025
+
+Zdrojový archiv Plzeňské hudby potvrzuje sedm odehraných koncertů P.V.A. v roce 2025; zapsány eventy `00090`–`00096`:
+
+- 25. 1. – Restaurace (Loza), Loza; Arbes, P.V.A., Snail; začátek 20:00.
+- 1. 3. – Restaurace V Háji, Plzeň-Bílá Hora; Antabus, Bradavice, Játro, P.V.A., Spheres; 18:00.
+- 25. 4. – U Šípků, Horní Bělá; Antabus, Arbes, P.V.A.; 20:00.
+- 16. 5. – Falcon Club, Klatovy; Bijolit, P.V.A., Znouzectnost; 20:00.
+- 20. 6. – Pijavice koupaliště, Kaznějov; Antabus, Arbes, P.V.A.; 17:00.
+- 13. 12. – URBEX Club, Plzeň; Bloody Mary, Bouchací šrouby, Bradavice, D.B.H!, Johnny Service, Na ToSeRePes, P.V.A., Pouliční ponoški, Přestupková komise, Špuntqaně; 16:00.
+- 20. 12. – Nostalgická putyka Bonn, Plzeň-Zruč; Antabus, P.V.A.; 20:00.
+
+Založeno 12 nových profilů účinkujících `00438`–`00449` (Antabus, Arbes, Snail, Játro, Spheres, Bloody Mary, Bouchací šrouby, Johnny Service, Na ToSeRePes, Pouliční ponoški, Přestupková komise, Špuntqaně) a 7 venue `00064`–`00070`. U míst nebyly doplňovány adresy, které katalogový zdroj neuvádí. Source profil: `source_pva_archive_concerts_2025.json`. Archiv uvádí, že jde o odehrané koncerty; pořadatelství nepřisuzuje sám sobě.
+
+Další krok: ověřit tři festivaly P.V.A. z roku 2025 – Raven Fest, Měcholupské dunění a Setkání pod rokycanskou věží – přes detailní programy.
