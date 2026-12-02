@@ -1602,3 +1602,14 @@ Oficiální archiv Zóny A uvádí koncert 26. 11. 2004 v Divadle Pod lampou v P
 Zpracováno všech deset společných koncertů Zóny A a Slobodné Európy z října–listopadu 2004 (`00047`–`00056`), včetně osmi nových historických venue `00039`–`00046`; Šaľa zůstává bez konkrétního místa. Založeny profily R.A.F. `00396`, KSS `00397`, V.P.N. `00398` a Šibenica `00399`. Samostatný název turné není doložen.
 
 Dále založen event `00057` – oslava 20. výročí Zóny A v Babylonu Bratislava s účastí Slobodné Európy, Extipu, Brickfield a Princovia; nové venue Babylon `00047` a profily Brickfield `00400`, Princovia `00401`. Větev Princovia pokračuje eventem `00058` – první koncert nové sestavy 19. 2. 2004 v pražském Vagonu (venue `00048`) a dvěma koncerty Princovia + Davová Psychóza 4.–5. 3. 2004 (`00059`–`00060`) v návaznosti na Punkgen report. U čtvrtečního koncertu je město a venue záměrně ponecháno null kvůli rozporu nadpisu a těla reportu; páteční opakování je jednoznačně ve Svidníku, Holíčstvo (venue `00049`). Čítače: 401 kapel, 49 míst, 60 akcí, 2 turné. Produkční import neproveden.
+
+
+## Větev HNF – zahájení (2. 12. 2026)
+
+Kořen: Hrdinové nové fronty (HNF), seed profil `00402`. Ověřená identita: Jihlava, vznik 1985, původní trio Petr „Biafra“ Štěpán, Pavel „Naci“ Štěpán a Leoš „Kosťa“ Kostelecký; hlavní období 1985–1988. Předpremiérové vystoupení pod názvem Vylízaný palice (září 1985) není zaměněno za první koncerty pod názvem HNF (listopad 1985).
+
+První koncertní uzel tvoří Rockfest 1987 v Paláci kultury v Praze. Archivní galerie Punk.cz zachycuje HNF a současně popisuje fotografie F.P.B., Majklova strýčka, Modrých Tanků, Radegastu a Zóny A. Jde o potvrzené účastníky fotografického archivu, nikoli o úplný program; přesný den vystoupení HNF zatím není znám. Živý záznam vyšel jako `Punk a pogo. Live in Rockfest 87` (PHR Records, LP 2023).
+
+Navazující cesta vede přes společného účinkujícího F.P.B. k akci Punkový parník 6. 7. 1985 v Praze. Paměť národa uvádí F.P.B., Plexis a Už jsme doma, dále Jogurt BB; Hluchý telefon byl na pozvánce, ale kvůli zásahu StB nedorazil. HNF na parníku nevystupovali. Graf: `HNF → Rockfest 1987 → F.P.B. → Punkový parník 1985` (max. 3 hrany).
+
+Zatím jsou založeny HNF profil `00402` a zdrojový profil `source_hnf_band_profile.json`. Eventy Rockfest 1987 a Punkový parník budou založeny po ověření úplného dochovaného programu, přesnější identifikaci míst a kontrole duplicit. Neznámé datum Rockfestu zůstává neznámé; produkční import neproveden.
