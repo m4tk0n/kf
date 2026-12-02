@@ -1820,3 +1820,14 @@ Nové místo: Tenisák – areál TJ Sokol Děhylov `00099`, Ke Koupališti 161/
 Source profil: `source_burinky-ii_festival-mrtvych-2003.json` (7 zdrojů). Aktualizovány profily, indexy kapel, míst a eventů a čítače. Hloubka větve: Buřinky II → event 00145 → další účinkující (3 hrany); dále se jejich historie v této větvi nerozvíjí. Produkční import neproveden.
 
 Další krok: dohledat koncert Buřinek II v Marcel Clubu / Hospodě Na hřišti v Ostravě-Třebovicích z roku 1998. Následně prověřit koncertní body v klubech Rockhill, C5 a Žalák (Pogo), pro které oficiální historie zatím neuvádí přesná data.
+
+
+## Buřinky II → Marcel Club / Hospoda Na hřišti 1998 (2. 12. 2026)
+
+Zapsán event `00146` – koncert Buřinek II v Marcel Clubu, též Hospodě Na hřišti, Ostrava-Třebovice, rok 1998. Jediným přímým pramenem koncertu je oficiální historie Buřinek II. Přesné datum není uvedeno, proto `date`, `date_from` a `date_to` zůstávají null a rok je uložen v `description.period`.
+
+Nové historické místo: Marcel Club / Hospoda Na hřišti `00100`. Současný web SK Slavie Třebovice potvrzuje Hospůdku Na hřišti v areálu klubu na Kochově 5539/6, ale není nezávisle doloženo, že jde o přesně stejné provozní prostory jako Marcel Club v roce 1998. Historická adresa proto zůstává null; současná adresa je uvedena pouze jako kandidát v poznámce a zdroji, nikoli jako ověřená adresa historického místa.
+
+Source profil: `source_burinky-ii_marcel-club-1998.json` (2 zdroje). Aktualizován profil Buřinek II, index míst, nový index eventů 1998 a čítače. Event je doložený, ale s neznámým přesným datem. Produkční import neproveden.
+
+Další krok: prověřit identitu a historické adresy klubů Rockhill a C5 a dohledat konkrétní akci „Pogo“ v Žaláku, které oficiální historie Buřinek II zmiňuje bez dat.
