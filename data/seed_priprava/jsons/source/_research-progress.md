@@ -8,7 +8,7 @@
 - **Dokončená pracovní jednotka:** Staré pušky `00049` → Mighty Sounds 2023 (`00199`), Letiště Čápův dvůr `00139`; kompletní archivní lineup 66 kapel propojen, plus Polemic podle finálního programu (67 vazeb). 28 vystoupení potvrzeno post-event reporty iREPORT.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Staré pušky `00049` → Mighty Sounds 2023 (`00199`), maximálně 3 hrany. Sólový projekt Stará Puška `00025` zůstává oddělený.
+- **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
 
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
@@ -102,7 +102,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 - U dalších akcí I.Z.S. je nutné ověřit kompletní line-up a přesné místo; samotný přehled kapely nestačí k založení eventu.
 
 ## Další konkrétní krok
-Pokračovat koncertní historií Starých pušek `00049` mimo STARÝ NEŽ tour: ověřit úplný program Staré pušky festivalu 2025, zpracovat festival 2024 a dohledat další koncerty z archivů kapel a pořadatelů v letech 2024–2025. Zachovat oddělení skupiny Staré pušky a sólového projektu Stará Puška `00025`.
+Pokračovat v úplném průchodu ročníkem 2022: projít oficiální koncertní archivy všech prioritních CZ/SK kapel, porovnat je s ročníkovým indexem, rozpracovat každý relevantní event včetně kompletního line-upu a místa, ověřit skutečné odehrání a rozvinout nové prioritní kapely a místa do hloubky nejvýše 3 hran. Rok 2021 nezačínat, dokud nebude 2022 kompletní.
 
 ## Pravidla pokračování
 
@@ -1456,3 +1456,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Vytvořen zdrojový profil source_brnenecfest_2024_2026.json s 8 zdroji. Aktualizovány band profily o koncertní vazby, indexy, čítače a _status.json.
 - Aktuální čítače: band 740 (734 profilů v indexu), venue 139, event 200, tour 3. Produkční import neproveden.
 - Další krok: individuálně ověřovat post-event účasti a rozvíjet koncertní historii prioritních kapel z Brněnecfestu do hloubky nejvýše 3 hran; přednostně Jaksi Taksi, SPS, Nežfaleš, Vision Days, Driák, Inseminační stanice a E!E.
+
+
+## Ročníkový průchod 2022 – zahájení (2. 12. 2026)
+
+- Na pokyn uživatele se výzkum nově řídí prioritou celých ročníků: nejprve kompletně 2022, poté 2021 a stejným způsobem všechny další starší roky. Žádná větev z novějšího ročníku nesmí přeskočit nedokončený rok.
+- Při zahájení obsahoval `_index_event_2022.json` čtyři eventy: `00132`, `00133`, `00198` a `00202`. To samo o sobě nedokládá úplnost ročníku.
+- Oficiální archivy Houby, E!E, The Fialky, !V.V.Ú. a Punk Floid odhalují další koncerty a festivaly 2022, které je nutné deduplikovat proti existujícím eventům a postupně zpracovat.
+- Nový kandidát `00216`: Houba + Kohout plaší smrt + Sex Deviants, 15. 4. 2022, Bunkr Music Club, Liberec. Založen podle oficiálního archivu Houby; všechny tři účasti zůstávají `announced`, protože samostatný post-event důkaz zatím chybí.
+- Použito existující venue `00016` a existující profily kapel `00019`, `00482`, `00016`; nové entity nebyly vytvořeny. Zdroj `source_2022_houba_bunkr_liberec.json` propojuje důkaz s eventem, kapelami a místem.
+- Další dohledané kandidáty z oficiálního archivu Houby (15. 4., 23. 4., 23.–24. 6., 22.–23. 7., 19.–20. 8., 26. 8., 23.–24. 9. a 15. 10. 2022) je nutné rozlišit podle úplného programu; samotné stránky Houby často uvádějí jen místo a kapely „festival“.
+- Produkční import neproveden.
