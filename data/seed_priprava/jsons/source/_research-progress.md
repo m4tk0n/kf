@@ -1467,3 +1467,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Použito existující venue `00016` a existující profily kapel `00019`, `00482`, `00016`; nové entity nebyly vytvořeny. Zdroj `source_2022_houba_bunkr_liberec.json` propojuje důkaz s eventem, kapelami a místem.
 - Další dohledané kandidáty z oficiálního archivu Houby (15. 4., 23. 4., 23.–24. 6., 22.–23. 7., 19.–20. 8., 26. 8., 23.–24. 9. a 15. 10. 2022) je nutné rozlišit podle úplného programu; samotné stránky Houby často uvádějí jen místo a kapely „festival“.
 - Produkční import neproveden.
+
+
+## Krásný Volant Fest 2022 – Punk Floid (2. 12. 2026)
+
+- Event `00217`: Krásný Volant Fest 2022, 19.–20. 11. 2022, ABC Klub Pardubice (`00010`).
+- Oficiální stránka Punk Floid uvádí kompletní line-up osmi účinkujících a harmonogram: V.P.R., Záviš, Tragedis, Peshata, Punk Floid, Volant, The Fialky a Žádnej stres. Poslední set 00:00–00:45 patří 20. 11.
+- Všech osm kapel je propojeno na existující profily; žádná nová kapela ani venue nebyla založena.
+- Účasti zůstávají `announced`, protože stránka je programový listing a individuální post-event potvrzení zatím chybí.
+- Source profil: `source_krasny_volant_fest_2022_punkfloid.json`. Produkční import neproveden.
+- Další krok: zpracovat další doložené akce z oficiálního archivu Punk Floid 2022 a porovnat je s archivy ostatních prioritních kapel.
