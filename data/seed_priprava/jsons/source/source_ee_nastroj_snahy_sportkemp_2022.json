@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-ee-nastroj-snahy-sportkemp-orlik-2022",
+    "url": "https://bandzone.cz/nastrojsnahy?at=gig&gy=2022",
+    "domain": "bandzone.cz",
+    "title": "Nástroj snahy – archiv odehraných koncertů 2022",
+    "source_type": "official_band_gig_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-ee-nastroj-snahy-sportkemp-orlik-2022-06-11",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;times;price;event_status",
+        "evidence": "Archiv proběhlých koncertů uvádí E!E a Nástroj snahy ve Sportkempu Orlík, 11. 6. 2022, 20:00–00:00, 250 Kč."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv Nástroje snahy uvádí společný koncert E!E a Nástroje snahy."
+      },
+      {
+        "entity_key": "band-nastroj-snahy-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv potvrzuje vlastní odehraný koncert Nástroje snahy."
+      },
+      {
+        "entity_key": "venue-sportkemp-orlik-velky-vir-cz",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv uvádí Sportkemp-Orlík ve Velkém Víru."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": null
+  }
+]
