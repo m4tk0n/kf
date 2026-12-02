@@ -1,0 +1,147 @@
+{
+  "type": "event",
+  "id": "00220",
+  "tour_id": null,
+  "key": "event-za-koule-punk-fest-2022-praha-modra-vopice",
+  "name": "Za koule punk fest 2022",
+  "event_type": "festival",
+  "date": "2022-06-23",
+  "date_from": "2022-06-23",
+  "date_to": "2022-06-23",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00022",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00018",
+      "band_key": "band-punk-floid-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00002",
+      "band_key": "band-the-fialky-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00019",
+      "band_key": "band-houba-cz",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00482",
+      "band_key": "band-kohout-plasi-smrt-cz",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 6,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00035",
+      "band_key": "band-blank-out-cz",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 7,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00625",
+      "band_key": "band-supertesla-cz",
+      "role": "performer",
+      "order": 8,
+      "sort_order": 8,
+      "day": "2022-06-23",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-06-23",
+    "text": "Oficiální archiv Punk Floid uvádí tradiční festival na konec školního roku v klubu Modrá Vopice a osm účinkujících. Přesné časy setů nejsou v dostupném programu uvedeny."
+  },
+  "urls": [
+    {
+      "type": "official_event_archive",
+      "url": "https://www.punkfloid.com/praha-za-koule-punk-fest-modra-vopice-1"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punkfloid.com/praha-za-koule-punk-fest-modra-vopice-1",
+      "note": "Oficiální stránka Punk Floid uvádí 23. 6. 2022, Music Club Modrá Vopice a osm účinkujících.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.95,
+  "verification_level": "official_band_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Programový listing dokládá ohlášenou účast; skutečné odehrání zatím není samostatně potvrzeno."
+  ]
+}
