@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 477 | `00479` |
-| Místa | 78 | `00078` |
-| Akce 2010–2011 | 8 | `00107` |
+| Kapely | 482 | `00484` |
+| Místa | 79 | `00079` |
+| Akce 2010–2013 | 13 | `00112` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=479`, `venue=78`, `event=107`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=484`, `venue=79`, `event=112`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -806,3 +806,17 @@ Zapsáno osm koncertů z archivu Plzeňské hudby:
 Doplněno 8 profilů kapel `00472`–`00479` a 5 míst `00074`–`00078`. Profil Adolpho `00462` byl doplněn o world music a Plzeň podle jeho profilu v katalogu. **Žádnej strach** `00479` je samostatná kapela a nesmí být sloučena se **Žádnej stres** `00028`. Roční indexy: `_index_event_2010.json` a `_index_event_2011.json`. Source profil: `source_pva_archive_concerts_2010_2011.json`.
 
 Další krok: koncerty P.V.A. 2012–2013 (`7. 1. 2012`, `28. 4. 2012`, `12. 10. 2012`, `3. 5. 2013`, `26. 10. 2013`).
+
+
+### Archiv P.V.A. – koncerty 2012–2013
+
+Doplněno pět koncertů:
+- `00108` – 7. 1. 2012, Watt Music Club, Plzeň; P.V.A., Vyčůrat a spát, Zputnik; 20:30.
+- `00109` – 28. 4. 2012, Watt Music Club, Plzeň; Inseminační stanice, P.V.A., Siláž, Sociální teror; 20:00, vstupné 80 Kč.
+- `00110` – 12. 10. 2012, Divadlo pod lampou, Plzeň; Kohout plaší smrt, P.V.A., Sociální teror, Žádnej strach; 20:00, vstupné 100 Kč.
+- `00111` – 3. 5. 2013, Divadlo pod lampou, Plzeň; Adolpho, Inseminační stanice, P.V.A., Ucházím; 20:00, vstupné 100 Kč.
+- `00112` – 26. 10. 2013, Vinárna pod věží, Horažďovice; Děti chaosu, Kohout plaší smrt, P.V.A., Taras Bullba; 20:00, vstupné 60 Kč.
+
+Doplněno pět kapelních profilů `00480`–`00484` a místo Vinárna pod věží `00079`. Roční indexy: `_index_event_2012.json` a `_index_event_2013.json`. Source profil: `source_pva_archive_concerts_2012_2013.json`.
+
+Další krok: koncerty P.V.A. 2016–2024 a poté kontrola úplnosti festivalového archivu 2010–2024.
