@@ -597,6 +597,25 @@ Záznam akce má obsahovat podle dostupných a ověřených informací:
 
 Line-up musí rozlišovat potvrzenou účast od pouhého ohlášení. Pokud program není kompletní, uveď tuto skutečnost v poznámce; chybějící účinkující nevymýšlej.
 
+#### Název souboru akce podle přesnosti data
+
+Název JSON souboru akce v adresáři `jsons/event/` musí začínat nejpřesnější doloženou částí data. Neznámé části data se v názvu nahrazují znakem `x`; nepoužívá se odhad ani náhradní datum.
+
+- `YYYY-MM-DD_...` – známý rok, měsíc i přesný den.
+- `YYYY-MM-xx_...` – známý rok a měsíc, přesný den není znám.
+- `YYYY_...` – známý pouze rok; měsíc ani den nejsou doloženy.
+- `unknown_...` – není doložen ani rok konání.
+
+Příklady:
+- `2026-12-24_nazev-akce_00123.json`
+- `2026-12-xx_nazev-akce_00123.json`
+- `2026_nazev-akce_00123.json`
+- `unknown_nazev-akce_00123.json`
+
+Toto pravidlo určuje pouze pojmenování souboru. V JSON profilu ponech `date_from` a `date_to` podle skutečně doložené přesnosti: neznámý den nebo měsíc se nesmí doplňovat; neznámé datumové hodnoty zůstávají `null`. Pokud je znám pouze rok, zachovej jej v odpovídajícím poli podle aktuálního datového formátu. Rok v názvu souboru a v ročním event indexu musí odpovídat doloženému roku; akce bez známého roku patří do indexu určeného aktuální metodikou pro neznámý rok.
+
+Při přejmenování existujícího souboru aktualizuj také cestu v příslušném indexu. Zachovej stabilní ID a `key`; neměň identitu záznamu jen kvůli opravě názvu souboru.
+
 ### 10.5 Záznam místa
 
 Záznam místa má obsahovat podle dostupných a ověřených informací:
