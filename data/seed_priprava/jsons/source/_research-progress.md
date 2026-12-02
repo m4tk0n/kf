@@ -1908,3 +1908,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Stav eventu 00198 po kontrole: 13 confirmed_performed, 1 not_performed (Muerti), 38 announced z celkových 52 položek.
 - Zdroj: https://bandzone.cz/visiondays?at=gig&gy=2022.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – další tři kapelní archivy Darkzin (2. 12. 2026)
+
+- Individuální archivy „Shlédnuté kapely“ na Darkzin uvádějí Fest Pod Parou 2021 + 2022 (vol. 19), 28.–30. 7. 2022, na Bojišti v Trutnově u kapel Plexis (00408), Malignant Tumour (00510) a Znouzectnost (00009). Vzhledem k tomu, že jde o post-event archiv konkrétní kapely, byly tyto tři účasti změněny na confirmed_performed; záznamy byly přidány do profilů i eventu.
+- Archivy nedokládají přesný čas setu. Samotný souhrnný seznam kapel festivalu Darkzin nadále nepoužíváme jako automatický důkaz odehrání.
+- Censorshit zůstává announced: dostupné zdroje potvrzují předfestivalové oznámení a program, nikoli nezávislý post-event záznam. Staré pušky zůstávají announced; jejich dohledaná gigografie festival neuvádí.
+- Aktuální kontrola eventu 00198: 16 confirmed_performed, 1 not_performed a 35 announced z 52 položek.
+- Zdroje: https://collaborate.darkzin.cz/shlednute-kapely/plexis/; https://collaborate.darkzin.cz/shlednute-kapely/malignant-tumour/; https://collaborate.darkzin.cz/shlednute-kapely/znouzectnost/.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
