@@ -2896,3 +2896,17 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Žádné entity nebyly smazány ani sloučeny; žádné nové ID nebylo rezervováno. Produkční import neproveden.
 - Další krok: pokračovat zbývajícími oznámenými účinkujícími ročníku 2022 a dohledávat přímé post-event důkazy. Ročník 2021 nezačínat, dokud nebude uzavřen celý ročník 2022.
 - Zdroje: https://podparou.cz/novinky/detail/id/2369; https://podparou.cz/novinky/detail/id/2375; https://podparou.cz/novinky/detail/id/2376; https://podparou.cz/novinky/detail/id/2368; https://bandzone.cz/veselikonici?at=info; https://bandzone.cz/svoloc?at=info; https://bandzone.cz/dedac; https://bandzone.cz/outofcontrol; https://bandzone.cz/hanniballecter?at=info; https://metalbreath.cz/PDF/MB42.pdf#page=7; https://bandzone.cz/koncert/526601-trutnov-na-bojisti-fest-pod-parou.
+
+
+## Fest Pod Parou 2022 – další kontrola a potvrzení Inkoustu Pana Boučka (2. 12. 2026)
+
+- V dalším průchodu byla kontrolována pětice Riot Chaos (`00552`), Zkrat (`00682`), Flashback (`00683`), Biblbroxx (`00684`) a Inkoust Pana Boučka (`00598`).
+- **Inkoust Pana Boučka je nově confirmed_performed**: vlastní archiv odehraných koncertů kapely Bandzone uvádí Fest Pod Parou v Trutnově 30. 7. 2022; oficiální harmonogram určuje 16:30 na Stage B. Profil doplněn: Mladá Boleslav, vznik 1984, punk rock, návrat po přestávce a album Historie (2019). Zdroje: https://bandzone.cz/inkoustpanaboucka?at=gig&gy=2022; https://bandzone.cz/inkoustpanaboucka?at=info; https://podparou.cz/novinky/detail/id/2369.
+- Riot Chaos: profil Bandzone potvrzuje punk / Peruc a oficiální pořadatel popisuje anarchopunkovou kapelu, ale nalezený materiál zatím neprokazuje odehrání festivalového setu.
+- Flashback: profil Bandzone potvrzuje hardcore kapelu z Hradce Králové, vznik projektu 2015 a název Flashback od 2016/2017; album First Class Ticket To Resurrection (2019). Pro tento festival nebyl nalezen individuální post-event doklad.
+- Biblbroxx: oficiální pořadatel uvádí vznik v Brně v roce 1995, old-school punk a diskografii; kapelní web má archiv odehraných akcí, ale zatím nalezený výpis nepokrývá ročník 2022. Účast proto zůstává announced.
+- Zkrat: zatím nebyl nalezen dostatečně spolehlivý kapelní archiv, který by doložil skutečné odehrání; status zůstává announced.
+- U těchto čtyř neověřených kapel se status nemění. Festivalové oznámení, plakát a obecný lineup nejsou důkazem odehrání.
+- Kontrolní součet eventu `00198`: **41 confirmed_performed, 1 not_performed, 23 announced z 65 setů**. Žádné entity nebyly smazány ani sloučeny; žádné nové ID nebylo rezervováno. Produkční import neproveden.
+- Další krok: pokračovat zbývajícími oznámenými účinkujícími ročníku 2022 a hledat přímé post-event důkazy; ročník 2021 nezačínat před uzavřením roku 2022.
+- Další zdroje: https://podparou.cz/novinky/detail/id/2374; https://bandzone.cz/riotchaos; https://bandzone.cz/flashbackhkhc?at=gig&gy=2022; https://bandzone.cz/biblbroxx; https://biblbroxx.webnode.cz/odehrane-akce/.
