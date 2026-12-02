@@ -1,0 +1,140 @@
+{
+  "type": "event",
+  "id": "00274",
+  "key": "event-tolenstein-fest-2023-dalecin",
+  "name": "Tolenstein fest 2023",
+  "event_type": "festival",
+  "date": "2023-09-16",
+  "date_from": "2023-09-16",
+  "date_to": "2023-09-17",
+  "city": "Dalečín",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00181",
+  "venue_key": "venue-hrad-dalecin-cz",
+  "price": "450 Kč",
+  "time_start": "16:00",
+  "time_end": "00:40",
+  "bands": [
+    {
+      "id": "00883",
+      "band_key": "band-embrace-the-darkness-event-only",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-09-16",
+      "time_start": "17:30",
+      "time_end": "18:20",
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00816",
+      "band_key": "band-interitus-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-09-16",
+      "time_start": "19:00",
+      "time_end": "19:50",
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00884",
+      "band_key": "band-surma-event-only",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2023-09-16",
+      "time_start": "20:30",
+      "time_end": "21:20",
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2023-09-16",
+      "time_start": "22:00",
+      "time_end": "23:00",
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00885",
+      "band_key": "band-rammstein-revival-event-only",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2023-09-16",
+      "time_start": "23:40",
+      "time_end": "00:40",
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Gothic-rock-metalový festival v areálu zříceniny hradu Dalečín, pořádaný 16. 9. 2023. Následný report Rocksound popisuje všech pět vystoupení a potvrzuje, že festival proběhl. Programový listing uvádí otevření areálu v 16:00 a přesné časy setů; poslední vystoupení Rammstein revival skončilo po půlnoci 17. 9."
+  },
+  "urls": [
+    {
+      "type": "post_event_report",
+      "url": "https://rocksound.cz/2023/10/01/tolenstein-fest-2023-alternativni-festival-v-mystickem-prostredi/"
+    },
+    {
+      "type": "event_schedule",
+      "url": "https://www.motorkari.cz/motoakce/akce/?aid=14809"
+    },
+    {
+      "type": "venue_reference",
+      "url": "https://www.vysocina.eu/turisticke-cile/zricenina-hradu-dalecin"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rocksound.cz/2023/10/01/tolenstein-fest-2023-alternativni-festival-v-mystickem-prostredi/",
+      "note": "Následný report z 1. 10. 2023 potvrzuje proběhnutí festivalu a výslovně popisuje všech pět vystoupení: Embrace the Darkness, Interitus, Surma, XIII. století a Rammstein revival.",
+      "role": "primary",
+      "supports": [
+        "event_status",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.motorkari.cz/motoakce/akce/?aid=14809",
+      "note": "Předakcový program uvádí 16. 9. 2023, začátek 16:00, vstupné 450 Kč a přesné časy pěti setů včetně Rammstein revival 23:40–00:40.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "time_start",
+        "time_end",
+        "bands",
+        "price"
+      ]
+    },
+    {
+      "url": "https://www.vysocina.eu/turisticke-cile/zricenina-hradu-dalecin",
+      "note": "Regionální turistický portál popisuje zříceninu hradu Dalečín a uvádí její německé pojmenování Tolenstein.",
+      "role": "secondary",
+      "supports": [
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "post_event_report_and_detailed_schedule",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Všech pět účastí je confirmed_performed díky následnému reportu Rocksound, který popisuje každé vystoupení.",
+    "Časový rozpis: otevření areálu 16:00; Embrace the Darkness 17:30–18:20; Interitus 19:00–19:50; Surma 20:30–21:20; XIII. století 22:00–23:00; Rammstein revival 23:40–00:40 (17. 9.).",
+    "Zřícenina je vedena jako Hrad Dalečín; historická přesnost názvu Tolenstein zůstává sporná a je zaznamenána v profilu venue."
+  ]
+}
