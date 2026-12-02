@@ -1,0 +1,66 @@
+{
+  "type": "band",
+  "id": "00968",
+  "key": "band-porta-inferi-cz",
+  "identity_id": "00968",
+  "name": "Porta Inferi",
+  "aliases": [],
+  "city": "Nový Jičín",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2009,
+  "genres": [
+    "modern metal",
+    "power metal",
+    "melodic death metal"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://portainferi.com/?page_id=27"
+    }
+  ],
+  "website_url": "https://portainferi.com/?page_id=27",
+  "logo_url": null,
+  "description": {
+    "period": "2009–současnost",
+    "text": "Metalová kapela z Nového Jičína, aktivní od roku 2009. Kombinuje modern metal, power metal a melodický death metal s elektronickými a symfonickými prvky. Oficiální profil uvádí čtyři studiová alba a více než 500 odehraných koncertů."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://portainferi.com/?page_id=27",
+      "note": "Metalová kapela z Nového Jičína, aktivní od roku 2009. Kombinuje modern metal, power metal a melodický death metal s elektronickými a symfonickými prvky. Oficiální profil uvádí čtyři studiová alba a více než 500 odehraných koncertů.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "genres",
+        "formed"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/554519-opava-stribrne-jezero-holba-rock-na-grilu-2025",
+      "note": "Bandzone uvádí Porta Inferi v programu Holba Rock na grilu 2025.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iawNG7VfNtE",
+      "note": "Oficiální aftermovie Radio Čas Rock uvádí Porta Inferi mezi kapelami, které na festivalu skutečně hrály.",
+      "role": "primary",
+      "supports": [
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "artist_profile_and_official_festival_aftermovie",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
