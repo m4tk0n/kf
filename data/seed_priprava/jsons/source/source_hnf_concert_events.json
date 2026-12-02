@@ -1,0 +1,288 @@
+[
+  {
+    "type": "source",
+    "key": "source-hnf-zborna-1985",
+    "url": "https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv",
+    "domain": "idnes.cz",
+    "title": "První koncert HNF ve Zborné – 2. 11. 1985",
+    "source_type": "historical_interview",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "concert_history;first_concert",
+        "evidence": "Petr Štěpán uvádí premiéru HNF 2. 11. 1985 na přehlídce punkových skupin ve Zborné."
+      },
+      {
+        "entity_key": "event-prehlidka-punkovych-skupin-zborna-1985",
+        "entity_type": "event",
+        "field_name": "date;city;bands",
+        "evidence": "Dokládá datum, místo a vystoupení HNF."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-hnf-rockfest-1987-photos",
+    "url": "https://www.punk.cz/index.asp?menu=1852&record=7972",
+    "domain": "punk.cz",
+    "title": "Rockfest – Palác kultury – Praha – 1987 (fotografický archiv)",
+    "source_type": "archival_photo_gallery",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-rockfest-87-praha",
+        "entity_type": "event",
+        "field_name": "bands;venue",
+        "evidence": "Fotografie a popisky identifikují HNF, F.P.B., Majklův strýček, Modrý Tanky, Radegast a Zónu A."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "HNF jsou v galerii samostatně označeni."
+      },
+      {
+        "entity_key": "band-fpb-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "F.P.B. je v galerii samostatně označena."
+      },
+      {
+        "entity_key": "band-majkluv-strycek-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Majklův strýček je v galerii samostatně označen."
+      },
+      {
+        "entity_key": "band-modry-tanky-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Modrý Tanky jsou v galerii samostatně označeny."
+      },
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Radegast je v galerii samostatně označen."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Zóna A je v galerii samostatně označena."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-rockfest-1988-poster",
+    "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176",
+    "domain": "ustrcr.cz",
+    "title": "Plakát festivalu Rockfest 88",
+    "source_type": "archival_poster",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-rockfest-88-tvrde-jadro",
+        "entity_type": "event",
+        "field_name": "date;time_start;venue;bands",
+        "evidence": "Plakát uvádí 1.–3. 4. 1988, 1. 4. od 17:00 v Malém sále Paláce kultury scénu Tvrdé jádro a sedm účinkujících: Radegast, FPB, Majklův strýček, VZ, Zóna A, HNF a Už jsme doma."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "HNF je uvedena v programu Tvrdé jádro 1. 4. 1988."
+      },
+      {
+        "entity_key": "band-radegast-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Radegast je uveden v programu Tvrdé jádro 1. 4. 1988."
+      },
+      {
+        "entity_key": "band-fpb-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "F.P.B. je uvedena v programu Tvrdé jádro 1. 4. 1988."
+      },
+      {
+        "entity_key": "band-majkluv-strycek-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Majklův strýček je uveden v programu Tvrdé jádro 1. 4. 1988."
+      },
+      {
+        "entity_key": "band-visaci-zamek-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Plakát uvádí zkratku VZ; identifikaci jako Visací zámek podporuje oficiální archiv Zóny A."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Zóna A je uvedena v programu Tvrdé jádro 1. 4. 1988."
+      },
+      {
+        "entity_key": "band-uz-jsme-doma-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Už jsme doma je uvedena v programu Tvrdé jádro 1. 4. 1988."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-hnf-rock-bilance-1988",
+    "url": "https://www.zonaa.sk/koncerty.html",
+    "domain": "zonaa.sk",
+    "title": "Koncertní archiv Zóny A – Rockbilance 1988",
+    "source_type": "official_band_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-rockova-bilance-88",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Archiv uvádí 4. 12. 1988 v Praze v Lucerně Rockbilanci a spoluúčinkující HNF a Majklův strýček."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "HNF jsou uvedeni jako spoluúčinkující Rockbilance 4. 12. 1988."
+      },
+      {
+        "entity_key": "band-majkluv-strycek-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Majklův strýček je uveden jako spoluúčinkující Rockbilance 4. 12. 1988."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-mch-rock-bilance-1988",
+    "url": "https://www.mchband.cz/archiv_koncerty.html",
+    "domain": "mchband.cz",
+    "title": "MCH Band – archiv koncertů",
+    "source_type": "official_artist_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-rockova-bilance-88",
+        "entity_type": "event",
+        "field_name": "date;venue",
+        "evidence": "Archiv MCH Bandu uvádí 4. 12. 1988 přehlídku Rocková bilance ve Velkém sále Lucerny."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-hnf-zalak-1988",
+    "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+    "domain": "patriotmagazin.cz",
+    "title": "Žalák – historie rockového klubu a poslední koncert HNF",
+    "source_type": "historical_report",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-hnf-posledni-koncert-zalak-1988",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Článek uvádí poslední koncert HNF 11. 12. 1988 v Žaláku s Masomlejnem a Buřinkami II."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Článek potvrzuje poslední koncert HNF 11. 12. 1988."
+      },
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Masomlejn je uveden mezi účinkujícími."
+      },
+      {
+        "entity_key": "band-burinky-ii-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Buřinky II jsou uvedeny jako účinkující a odehrály zde první koncert."
+      },
+      {
+        "entity_key": "venue-zalak-ostrava-cz",
+        "entity_type": "venue",
+        "field_name": "identity;address;history",
+        "evidence": "Článek popisuje klubový sál v hostinci Žalák v Mariánských Horách, adresu Přemyslovců 503 a historii sálu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-hnf-live-brno-musilka",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+    "domain": "ceskatelevize.cz",
+    "title": "HNF – BIGBÍT: koncertní záznamy",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-hnf-live-brno-musilka",
+        "entity_type": "event",
+        "field_name": "city;venue;bands",
+        "evidence": "Česká televize uvádí nahrávku Live Brno-Musilka z roku 1988; přesné datum koncertu neuvádí."
+      },
+      {
+        "entity_key": "band-hrdinove-nove-fronty-cz",
+        "entity_type": "band",
+        "field_name": "discography;concert_history",
+        "evidence": "ČT uvádí koncertní nahrávku Live Brno-Musilka (1988)."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-punkovy-parnik-1985",
+    "url": "https://magazin.pametnaroda.cz/pribehy/umelci/udelame-koncert-na-parniku-40letodslavneho-punkoveho-parniku-1985-2025",
+    "domain": "magazin.pametnaroda.cz",
+    "title": "Punkový parník – 6. 7. 1985",
+    "source_type": "oral_history_and_archival_report",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punkovy-parnik-1985",
+        "entity_type": "event",
+        "field_name": "date;city;bands;description",
+        "evidence": "Článek uvádí datum 6. 7. 1985, skutečné účinkující F.P.B., Už jsme doma, Plexis a Jogurt BB, nedorazivší Hluchý telefon a přesun koncertu do přístaviště v Braníku."
+      },
+      {
+        "entity_key": "band-fpb-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "F.P.B. vystoupila na Punkovém parníku."
+      },
+      {
+        "entity_key": "band-uz-jsme-doma-cz",
+        "entity_type": "band",
+        "field_name": "concert_history;first_concert",
+        "evidence": "Už jsme doma zde absolvovali koncertní premiéru."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Plexis vystoupili na Punkovém parníku."
+      },
+      {
+        "entity_key": "band-jogurt-bb-cz",
+        "entity_type": "band",
+        "field_name": "concert_history;first_concert",
+        "evidence": "Jogurt BB zahrál tři skladby."
+      }
+    ]
+  }
+]
