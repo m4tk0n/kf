@@ -1,0 +1,69 @@
+{
+  "type": "venue",
+  "id": "00186",
+  "key": "venue-letni-kino-spilberk-brno-cz",
+  "name": "Letní kino Špilberk",
+  "aliases": [
+    "Letní terasa Špilberk",
+    "Letní kino na Špilberku"
+  ],
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Špilberk 210/1, 602 00 Brno-střed, Česko",
+  "gps": {
+    "lat": 49.1948461,
+    "long": 16.5993414
+  },
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.letnikinospilberk.cz/informace"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://goout.net/cs/letni-kino-spilberk/vzdgwb/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Venkovní kulturní prostor na terase hradu Špilberk v Brně, využívaný pro letní kino i koncerty. Jde o samostatný prostor na hradě, odlišný od hlavního nádvoří hradu Špilberk vedeného ve venue profilu 00160."
+  },
+  "venue_type": "open_air_cinema_and_concert_terrace",
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "sources": [
+    {
+      "url": "https://www.letnikinospilberk.cz/informace",
+      "note": "Oficiální web provozovatele popisuje letní kino na terase hradu Špilberk a způsob přístupu.",
+      "role": "primary",
+      "supports": [
+        "identity"
+      ]
+    },
+    {
+      "url": "https://goout.net/cs/letni-kino-spilberk/vzdgwb/",
+      "note": "GoOut uvádí adresu Špilberk 210/1, Brno a provozovatele letního kina.",
+      "role": "secondary",
+      "supports": [
+        "address"
+      ]
+    },
+    {
+      "url": "https://www.kultura365.cz/kulturni-zarizeni.php?id=3416&nazev=letni-kino-hrad-spilberk-brno",
+      "note": "Profil kulturního místa uvádí GPS 49.19484610, 16.59934140.",
+      "role": "secondary",
+      "supports": [
+        "gps"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_venue_page_and_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Samostatná venue pro letní terasu/kino; nezaměňovat s hlavním nádvořím hradu Špilberk, venue 00160."
+  ]
+}
