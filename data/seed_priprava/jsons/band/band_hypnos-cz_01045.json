@@ -1,0 +1,61 @@
+{
+  "type": "band",
+  "id": "01045",
+  "key": "band-hypnos-cz",
+  "identity_id": "01045",
+  "name": "Hypnos",
+  "aliases": [],
+  "city": "Uherské Hradiště",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1999,
+  "genres": [
+    "death metal"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.darkzin.cz/shlednute-kapely/hypnos/"
+    }
+  ],
+  "website_url": null,
+  "logo_url": null,
+  "description": {
+    "period": "1999–2026",
+    "text": "Hypnos je účinkující Basinfirefestu 2022. Profilové údaje jsou doloženy samostatným profilem kapely; účast v programu festivalu dokládá archivní listing."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+      "note": "Archivní line-up Basinfirefestu 2022 uvádí Hypnos mezi účinkujícími.",
+      "role": "secondary",
+      "supports": [
+        "event_participation"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/hypnos/",
+      "note": "Profil kapely dokládá identitu, původ, rok vzniku a žánr Hypnos.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "city",
+        "country",
+        "formed",
+        "genres"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.8,
+  "verification_level": "secondary_profile_plus_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
