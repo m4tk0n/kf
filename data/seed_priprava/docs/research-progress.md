@@ -377,3 +377,14 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Zdroje: https://bandzone.cz/jednotakolin?at=gig&cd=1&gy=2017 ; https://www.svoboda.info/galerie/party/priznivci-punku-si-prisli-na-sve-u-vodvarku/ ; https://www.darkzin.cz/kluby-cesko/u-vodvarku/ ; https://bandzone.cz/blikajicimiminko ; https://www.punk.cz/index.asp?menu=602&record=5123 ; https://bandzone.cz/prasakuvgauc
 - Aktualizovány profily Baby Secondhand, Blikající miminko a Prasákův Gauč, event 00327, venue 00202, zdrojový soubor, indexy kapel/míst/eventů 2017 a čítače. Nové počty: 981 kapel, 202 míst, 327 akcí, 5 turné. Produkční import neproveden.
 - Otevřený bod: ověřit, zda Baby Secondhand na akci skutečně vystoupili; zpětný článek je nezmiňuje. Dále rozvíjet třetí hranu pouze v rozsahu koncertní historie těchto dvou nově založených kapel.
+
+
+### 2. 12. 2026 – Třetí hrana přes Blikající miminko: Fesťák na tvrzi 2018
+
+- Z profilu Blikající miminko 00980 nalezen a ověřen další koncertní uzel: Fesťák na tvrzi, 25. 8. 2018, Nebovidská tvrz, Nebovidy.
+- Vlastní Bandzone video „Zase znova“ výslovně označuje záznam jako živé vystoupení z Fesťáku na tvrzi 2018, Nebovidská tvrz, Nebovidy, 25. 8. 2018. Jde o přímé potvrzení vystoupení Blikajícího miminka.
+- Oficiální web pořadatele uvádí začátek 16:30, konec ve 2:00, čtvrtý ročník a 12 hudebních vystoupení; hlavní hvězdou byla Tichá dohoda. Zpětná fotoreportáž Svoboda.info z 26. 8. 2018 potvrzuje, že festival proběhl.
+- Založen event 00328, místo Nebovidská tvrz 00203 a source profil source-blikajici-miminko-festak-na-tvrzi-2018.json. Kompletní line-up nebyl v dostupných zdrojích rekonstruován; evidováno je pouze potvrzené vystoupení Blikajícího miminka.
+- Založené místo: Nebovidská tvrz, adresa Nebovidy 31, 280 02 Nebovidy, GPS 49.9916278, 15.2193417.
+- Aktualizovány profil Blikající miminko, event index 2018, venue index a čítače. Nové počty: 981 kapel, 203 míst, 328 akcí, 5 turné. Produkční import neproveden.
+- Třetí hrana větve nyní vede: Baby Secondhand → event 00327 (U Vodvárků 21. 10. 2017) → Blikající miminko 00980 → event 00328 (Fesťák na tvrzi 25. 8. 2018).
