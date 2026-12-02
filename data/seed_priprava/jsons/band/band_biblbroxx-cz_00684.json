@@ -8,22 +8,46 @@
   "country": "CZ",
   "formed": 1995,
   "genres": [
-    "old school punk"
+    "old school punk",
+    "punk rock"
   ],
   "classification": "priority_cz_sk_punk",
   "urls": [
     {
-      "type": "profile",
-      "url": "https://www.podparou.cz/novinky/detail/id/2374"
+      "type": "bandzone",
+      "url": "https://bandzone.cz/biblbroxx?at=info"
+    },
+    {
+      "type": "website",
+      "url": "https://biblbroxx.webnode.cz/"
     }
   ],
   "logo_url": null,
   "description": {
     "period": "1995-",
-    "text": "Brněnská old-school punková kapela založená v roce 1995. Od roku 1997 koncertuje na lokálních a středně velkých punkových a undergroundových akcích; pořadatel uvádí jednu kazetu a čtyři CD."
+    "text": "Brněnská old-school punková kapela založená v roce 1995. Od roku 1997 koncertuje na lokálních a středně velkých punkových a undergroundových akcích. Kapela uvádí živou kazetu Super príma muzika (záznam koncertu v Brně na Musilce, cca 1999), následné CD Super príma muzika (rozšířená verze živáku), album Mějte se fajn... (2006) a Ještě se točí (2010)."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 1999,
+      "title": "Super príma muzika",
+      "format": "live cassette",
+      "reissue": false
+    },
+    {
+      "year": 2006,
+      "title": "Mějte se fajn...",
+      "format": "studio album",
+      "reissue": false
+    },
+    {
+      "year": 2010,
+      "title": "Ještě se točí",
+      "format": "studio album",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png",
@@ -32,6 +56,18 @@
     {
       "url": "https://www.podparou.cz/novinky/detail/id/2374",
       "note": "Zdroj použit pro ověření identity, původu nebo biografických údajů interpreta."
+    },
+    {
+      "url": "https://podparou.cz/novinky/detail/id/2374",
+      "note": "Pořadatel uvádí vznik kapely v Brně v roce 1995, její koncertní aktivitu a jednu kazetu a čtyři CD."
+    },
+    {
+      "url": "https://bandzone.cz/biblbroxx?at=info&cd=1",
+      "note": "Kapelní profil uvádí historii nahrávek: živá kazeta Super príma muzika, CD Mějte se fajn (2006) a Ještě se točí (2010)."
+    },
+    {
+      "url": "https://www.supraphonline.cz/album/544168-mejte-se-fajn",
+      "note": "Katalog Supraphonline popisuje Mějte se fajn jako debutové album brněnské punkové kapely Biblbroxx."
     }
   ],
   "status": "pending",
