@@ -92,7 +92,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00059",
@@ -1161,6 +1161,23 @@
       "supports": [
         "bands"
       ]
+    },
+    {
+      "url": "https://zkoncertu.cz/wp-content/uploads/2023/07/295820659_3487425798162049_9141645112420383331_n.jpg",
+      "note": "Fotografie na webu zkoncertu.cz je zařazena pod označením „Fest Pod Parou 2022“; na fotografii je na kopáku čitelný nápis ACIDEZ a zachycené vystoupení kapely na pódiu. Jde o post-event fotografický důkaz účasti Acidez. Oficiální finální harmonogram určuje set 28. 7. 2022 v 19:40 na Stage A.",
+      "role": "post_event_identifiable_photo",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://zkoncertu.cz/",
+      "note": "Fotogalerie zkoncertu.cz řadí snímek do sekce „Fest Pod Parou 2022“; datum a denní zařazení snímku odpovídají festivalovému ročníku 28.–30. 7. 2022.",
+      "role": "photo_gallery_context",
+      "supports": [
+        "event",
+        "bands"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -1189,6 +1206,7 @@
     "Kontrolní součet po nových potvrzeních (2026-12-02): 36 confirmed_performed, 1 not_performed, 28 announced z 65 setů.",
     "Breakout (`00680`) nově potvrzen živým videem „BREAKOUT - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022 kanálem HavranNB; slot podle oficiálního harmonogramu 30. 7. 2022 v 00:15 na Stage A.",
     "Ilegality (`00045`) nově potvrzeni podle gigografie Festivaly.eu v oddílu uskutečněných koncertů a koncertního seznamu člena kapely, který uvádí 30. 7. 2022 Trutnov; slot 23:30 Stage B podle oficiálního harmonogramu.",
-    "Uliczny Opryszek (`00210`) nově potvrzen podle oficiálního koncertního archivu kapely, který eviduje odehraný koncert Trutnov – Pod Parou (2022); slot 30. 7. 2022 ve 22:30 Stage B podle oficiálního harmonogramu."
+    "Uliczny Opryszek (`00210`) nově potvrzen podle oficiálního koncertního archivu kapely, který eviduje odehraný koncert Trutnov – Pod Parou (2022); slot 30. 7. 2022 ve 22:30 Stage B podle oficiálního harmonogramu.",
+    "Acidez (`00670`) nově potvrzeno identifikovatelnou fotografií na webu zkoncertu.cz: v sekci „Fest Pod Parou 2022“ je zachycen pódiový výkon s čitelným nápisem ACIDEZ na kopáku. Slot podle oficiálního harmonogramu 28. 7. 2022 v 19:40 na Stage A."
   ]
 }
