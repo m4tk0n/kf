@@ -16,7 +16,7 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 419 | `00421` |
+| Kapely | 420 | `00422` |
 | Místa | 57 | `00057` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
@@ -717,3 +717,6 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 ## Rockfest 87 – laureáti a další návazné profily (2. 12. 2026)
 
 ČT24 zveřejnila reportáž z posledního dne Rockfestu 1987 (26. 4. 1987) a jmenovala laureáty Buty, Z kopce, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha a Precedens. Tito účastníci byli doplněni do eventu 00063; přesný den a čas jejich setů zůstávají neznámé. Založeny profily Z kopce 00413, Laura a její tygři 00414, Titanic 00415, Betula Pendula 00416, Hudba Praha 00417, Precedens 00418, Tři sestry 00419, Jasná Páka 00420 a Minimální orchestr 00421. Hudba Praha a Jasná Páka sdílejí identity_id 00417; samostatné veřejné názvové etapy nejsou sloučeny. Minimální orchestr je třetí hranou přes Betula Pendula. Rockfest 88 (event 00064) byl rozšířen na festivalový celek 1.–3. 4. 1988; program Tvrdé jádro z Malého sálu 1. 4. v 17:00 je zachován v stage_programs. Tři sestry a Masomlejn jsou potvrzeni jako účastníci Rockfestu 88, ale jejich scéna není určena.
+
+
+Třetí hrana přes záznamy: Z kopce `00413` → split album Ještě pořád tady je naděje II (1992) → Ošklid `00422`. Ošklid je zatím veden pouze jako spoluinterpret alba; město, období činnosti a další samostatná tvorba nejsou ověřeny.
