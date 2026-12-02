@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Staré pušky `00049` → Mighty Sounds 2023 (`00199`), Letiště Čápův dvůr `00139`; kompletní archivní lineup 66 kapel propojen, plus Polemic podle finálního programu (67 vazeb). 28 vystoupení potvrzeno post-event reporty iREPORT.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – nově potvrzeno vystoupení slovenské kapely Konflikt (`00059`) oficiálním živým videem z Trutnova. Aktuální stav festivalu: 23 confirmed_performed, 1 not_performed, 28 announced z 52 položek.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -18,12 +18,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 732 | `00738` |
-| Místa | 139 | `00139` |
-| Akce | 199 | `00199` |
-| Turné | 3 | `00003` |
+| Kapely | 837 | `00837` |
+| Místa | 173 | `00173` |
+| Akce | 266 | `00266` |
+| Turné | 5 | `00005` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=738`, `venue=139`, `event=199`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=837`, `venue=173`, `event=266`, `tour=5`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1981,3 +1981,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroj byl přidán do profilu Bez Šance i eventu 00198. Počet stavů se nemění: 22 confirmed_performed, 1 not_performed, 29 announced.
 - Zdroj: https://bandzone.cz/bezsance?at=info.
 - Produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – potvrzení Konflikt (2. 12. 2026)
+
+- Oficiální YouTube kanál slovenské kapely **Konflikt** zveřejnil 1. 8. 2022 živé video „Konflikt - Vzor 1 |Live Show| (Trutnov-Fest pod Parou 2022)“. Název videa výslovně identifikuje festival i místo; jde o přímý post-event důkaz skutečného vystoupení.
+- Účast kapely `00059` v eventu `00198` byla změněna z `announced` na `confirmed_performed`. Finální harmonogram pořadatele uvádí plánovaný set 28. 7. 2022 ve 20:50 na Stage A; video samo přesný den ani čas nedokládá.
+- Video bylo přidáno do `sources[]` profilu Konfliktu i eventu. Založen samostatný source profil `source-konflikt-live-pod-parou-2022.json`.
+- Aktuální stav eventu `00198`: **23 confirmed_performed, 1 not_performed (Muerti), 28 announced z 52 setů**.
+- Prioritní kontrola Censorshit (`00651`) nepřinesla nový post-event důkaz. Oficiální oznámení pořadatele z 6. 5. 2022 a archivní line-up potvrzují pouze plánované zařazení; stav zůstává `announced`. Totéž platí pro Staré pušky (`00049`): dostupné gigografie Festivaly.eu jejich vystoupení na festivalu neuvádějí, ale tato absence není důkazem neúčasti.
+- Zdroje: https://www.youtube.com/watch?v=DvERzWZ8jBo (oficiální kanál Konflikt); https://podparou.cz/novinky/detail/id/2377 (finální harmonogram); https://podparou.cz/novinky/detail/id/2368 (předfestivalové oznámení Censorshit); https://festivaly.eu/de/interpreten/stare-pusky/2228/gespielt-events (archiv Starých pušek).
+- Další krok: pokračovat post-event kontrolou zbývajících 28 oznámených účastí eventu `00198`, prioritně Staré pušky a Censorshit, bez změny statusu bez přímého důkazu. Rok 2021 nezačínat; produkční import neproveden.
