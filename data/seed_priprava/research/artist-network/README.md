@@ -1393,3 +1393,10 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **Punk Island vol. 5**, 21.–22. 7. 2006, Dobrohošť (event 00041, venue 00037). Line-up obsahuje 36 kapel rozdělených na pátek a sobotu, ceny 350/500/590 SKK.
 - Nové profily 00185–00206; existující profily účinkujících rozšířeny o festivalovou vazbu. Zahraniční kapely zůstávají v minimálním rozsahu.
 - Čítače: 206 kapel, 37 míst, 41 akcí celkem. Další na řadě: 2005, 2004 a 2003.
+
+
+## Původní Punk Island – vol. 4 (2005)
+
+- Zapsán event **Punk Island vol. 4**, 22.–23. 7. 2005, Dobrohošť (event 00042, venue 00037). Line-up obsahuje 40 kapel ve dvou dnech.
+- Nové profily 00207–00230; existující profily doplněny o koncertní vazbu. Baunkrupt je ověřena jako chybný přepis Bankrupt (HU).
+- Čítače: 230 kapel, 37 míst, 42 akcí celkem. Další na řadě: 2004 a 2003.
