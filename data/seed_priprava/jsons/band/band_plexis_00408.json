@@ -40,73 +40,7 @@
     {
       "year": 1989,
       "title": "Demo 1989",
-      "format": "cassette",
-      "reissue": false
-    },
-    {
-      "year": 1990,
-      "title": "Půlnoční rebel",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1990,
-      "title": "Akce Punk",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 1990,
-      "title": "Epidemie",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 1990,
-      "title": "Rebelie punk'n'oi",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 1992,
-      "title": "White Killer",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1993,
-      "title": "III",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 1998,
-      "title": "To",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2000,
-      "title": "Už mi to kroutí nohy",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2007,
-      "title": "Best of 25 let",
-      "format": "compilation",
-      "reissue": false
-    },
-    {
-      "year": 2011,
-      "title": "Vohul to!",
-      "format": "album",
-      "reissue": false
-    },
-    {
-      "year": 2017,
-      "title": "Kašpar v nesnázích",
-      "format": "album",
+      "format": "MC",
       "reissue": false
     },
     {
@@ -125,19 +59,62 @@
   "sources": [
     {
       "url": "https://www.czechmusic.net/band.php?id=561-Plexis",
-      "note": "CzechMusic Database: období činnosti, sestavy a diskografie Plexis."
+      "note": "CzechMusic Database: období činnosti, sestavy a diskografie Plexis.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "discography"
+      ]
     },
     {
       "url": "https://www.punk.cz/index.asp?menu=602&record=5349",
-      "note": "Punk.cz: historie kapely, původní název Plexis PM a raná sestava."
+      "note": "Punk.cz: historie kapely, původní název Plexis PM a raná sestava.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     },
     {
       "url": "https://www.sorfest.cz/plexis/",
-      "note": "Profil kapely a přehled studiových alb."
+      "note": "Profil kapely a přehled studiových alb.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     },
     {
       "url": "https://magazin.pametnaroda.cz/pribehy/umelci/udelame-koncert-na-parniku-40letodslavneho-punkoveho-parniku-1985-2025",
-      "note": "Paměť národa potvrzuje vystoupení Plexis na Punkovém parníku 6. 7. 1985."
+      "note": "Paměť národa potvrzuje vystoupení Plexis na Punkovém parníku 6. 7. 1985.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     }
+  ],
+  "country_code": "CZ",
+  "website_url": null,
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "bandzone_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "city_id": null,
+  "genre_id": null,
+  "status": "pending",
+  "confidence": 0.75,
+  "verification_level": "medium",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Diskografie je průběžná; do discography jsou ponechána pouze vydání s doloženým rokem a nosičem. Otevřené položky se doplní po ověření katalogů."
   ]
 }
