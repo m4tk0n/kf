@@ -535,3 +535,10 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Event 00044 nyní obsahuje **23 propojených kapel**. Z toho některé mají doložený konkrétní den a některé pouze účast na ročníku. Historický odhad 38 účinkujících ponechává **15 zatím neidentifikovaných**. 17. 7. se eviduje jako nultý příjezdový den, nikoli jako doložený den koncertního programu.
 - Čítače po založení Lecsa-Punk: **259 kapel, 37 míst, 45 akcí, 2 turné**. Aktualizovány event 00044, source_punk_island_2003.json, nový profil kapely, index kapel, čítače a oba výzkumné dokumenty. Produkční import neproveden.
 - Další krok: prohledat report a navázané profily účinkujících pro další jména, zvláště maďarské kapely a neznámou páteční kapelu; poté dohledat úplný sobotní line-up. Otevřený report Incipitum se zatím nepodařilo načíst.
+
+
+## Punk Island 2003 – doplnění Totálního nasazení jako účinkujícího (2. 12. 2026)
+
+- Při opětovné kontrole řádku 435 oficiálního koncertního archivu Totálního nasazení bylo ověřeno, že archiv eviduje vlastní koncert kapely 19. 7. 2003 v Dobrohošti na Punk Islandu. Předchozí zápis chybně zachytil pouze seznam dalších uvedených kapel a opomenul samotné Totální nasazení.
+- Do eventu 00044 byla doplněna existující prioritní kapela Totální nasazení 00003 s dnem 19. 7. 2003. Profil kapely a source profil `source_punk_island_2003.json` dostaly odpovídající důkazní vazbu.
+- Aktuální počet účinkujících ročníku 2003 je **24 doložených kapel z historicky uváděných 38; 14 jmen zůstává neidentifikovaných**. Čítače: 259 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
