@@ -1,0 +1,84 @@
+{
+  "type": "band",
+  "id": "00930",
+  "key": "band-gummy-pig-cz",
+  "identity_id": "00930",
+  "name": "Gummy Pig",
+  "aliases": [],
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1989,
+  "genres": [
+    "hardcore punk",
+    "punkcore"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/koncert/560077-2026-05-21-_116369-klub-007-strahov"
+    },
+    {
+      "type": "historical_profile",
+      "url": "https://www.punk.cz/index.asp?menu=1852"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1989–1993; pozdější příležitostné návraty",
+    "text": "Česká hardcore-punková kapela založená roku 1989 po rozpadu skupiny A.M.B. (Anti Melody Boys). Původní sestavu tvořili Jan Hladík (bicí), Jan Žalud (baskytara a zpěv), David Fišer (kytara) a Zákeřná Svině (zpěv). Kapela hrála energický punkcore, v roce 1991 nahrála demo Yuppie! a po několika letech ukončila původní činnost. V posledních letech se členové znovu scházejí k příležitostným vystoupením; na Zatrest Festu 2025 je uvedena v programu."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 1991,
+      "title": "Yuppie!",
+      "format": "demo",
+      "reissue": false
+    },
+    {
+      "year": 2026,
+      "title": "Rybí přechod",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punk.cz/index.asp?menu=1852",
+      "note": "Historický článek uvádí vznik Gummy Pig po rozpadu A.M.B., původní členy a styl punkcore.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.reportmag.cz/wp-content/uploads/2024/12/rockreport_92_03.pdf#page=13",
+      "note": "Článek z roku 1992 uvádí vznik v roce 1989, sestavu a demo Yuppie! nahrané v roce 1991.",
+      "role": "primary",
+      "supports": [
+        "formed",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/560077-2026-05-21-_116369-klub-007-strahov",
+      "note": "Profil současného reunionu uvádí původní tříletou aktivitu, návrat původní sestavy a LP Rybí přechod.",
+      "role": "secondary",
+      "supports": [
+        "description",
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "historical_press_and_reunion_profile",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Rok a okolnosti reunionu nejsou ve zdrojích přesně datovány; profil proto neuvádí přesný rok obnovení."
+  ]
+}
