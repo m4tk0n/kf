@@ -337,3 +337,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Event `00316` zůstává proto `announced`, účast kapely `listed`. Doplněn přímý odkaz na samostatný článek pořadatele a přesnější popis důkazní situace. Žádný nový event ani profil nevznikl.
 - Pozor na jinou stránku pořadatele „Kapela Baby Secondhand zpátky na Tattoo Session Silesia“: její text se vztahuje k pozdějšímu ročníku po vydání alba z roku 2020; nesmí se zaměnit s akcí z 8. 10. 2016. Navazující Brno/Ostrava v roce 2020 byly podle dobového článku zrušeny.
 - Další krok: pokračovat post-event ověřováním oznámených koncertů 2016–2017 a hledáním dalších koncertů 2015–2018. Roky 2019–2022 se pro novou koncertní rešerši vynechávají podle pokynu.
+
+
+### 2. 12. 2026 – Baby Secondhand – doplnění druhého zdroje k Barrák 2. 6. 2017
+
+- U již existujícího eventu `00321` (Davová Psychóza + Baby Secondhand + Antisocial Skills, Barrák Ostrava, 2. 6. 2017) doplněna dobová tisková zpráva k turné Davové Psychózy: https://hudba.zoznam.sk/spravy/20-04-2017-davova-psychoza-vyraza-za-fanusikmi-tri-dekady-na-scene-oslavi-velkolepym-turne/.
+- Zpráva potvrzuje plánovaný line-up a datum; odehrání nadále potvrzuje oficiální historický archiv Barráku. Event zůstává `occurred`, bez změny účastníků či data.
+- Kontrolní rešerše dalších termínů zatím nepřinesla nový nezávislý post-event důkaz pro Sokolík 4. 11. 2016, Buben 3. 3. 2017 ani Klub Art 4. 3. 2017. Tyto akce zůstávají v oznámeném stavu.
+- Potvrzeno, že 19. 2. 2016 Klub Art Opava je doložen oficiální Hláskou města včetně času 20:00 a akustického hostování Sidneyho; event `00318` již tento zdroj obsahuje a zůstává `announced` bez důkazu odehrání.
+- Další krok: pokračovat hledáním koncertů a zpětných potvrzení pro roky 2015–2018; roky 2019–2022 vynechat dle covidového pokynu.
