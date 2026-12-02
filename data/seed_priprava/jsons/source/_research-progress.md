@@ -1026,3 +1026,12 @@ Na základě uživatelského upřesnění se koncertní pozvánky a veřejně oz
 - `00169` – 6. 11. 2026, Last Fuck Off System Generator Party, prostor F O S GEN, Ostrava.
 
 Ke každé akci byl vytvořen samostatný venue záznam `00111`–`00117`. Aktualizovány roční event indexy 2025/2026, venue index, čítače a `_status.json`. U všech sedmi eventů je `event_status: announced` a vazba kapely `status: announced`; neznamená to potvrzené odehrání. U 5. 6. 2026 pozvánka pořadatele výslovně uvádí, že F.O.S.GEN. bude hrát společně s V.T. Marvin. U ostatních jde o zveřejněné programy/listingy. Produkční import neproveden.
+
+
+### Fosgen / F.O.S.GEN. – potvrzené vystoupení Hudbou proti SPD (2. 12. 2026)
+
+Bylo dohledáno post-event potvrzení konkrétního vystoupení současné pražské kapely Fosgen / F.O.S.GEN. Anarchistická federace v reportáži publikované 24. 9. 2025 popisuje, že ve čtvrtek 18. 9. 2025 během předvolebního jarmarku SPD na Jižním Městě punková kapela Fosgen spustila protestní hudební happening na trávníku opodál, zatímco promlouval Tomio Okamura. Reportáž popisuje policejní zásah a cituje následné prohlášení kapely podepsané „F.O.S.GEN!“, čímž propojuje zápisy Fosgen a F.O.S.GEN. Oficiální harmonogram jarmarků SPD uvádí 18. 9. 2025 roh ulic Bajkonurská a Opatovská naproti stanici metra Háje, časový rámec 13:00–18:00.
+
+Založen event `00163` – „Hudbou proti SPD – protestní happening s Fosgenem“, datum 18. 9. 2025, Praha 11 – Jižní Město, bez odhadovaného času vystoupení. Nová dočasná venue `00111` – „Trávník u předvolebního jarmarku SPD“, adresa lokality roh Bajkonurské a Opatovské; přesné místo trávníku v rámci lokality není známo. Aktualizován profil kapely `00514` o přesné datum a potvrzenou koncertní vazbu. Vytvořen source profil `source_fosgen_hudbou-proti-spd-2025.json`.
+
+Tím je doloženo první konkrétní vystoupení této větve po období vzniku 2022/2023; nejde však o potvrzení, že šlo o úplně první koncert kapely. Otevřené zůstávají ostatní kandidátní koncerty 2025–2026, přesné datum prvního koncertu 2023, koncerty 2024 a bibliografické údaje k The Punkavec č. 2 a č. 10. Produkční import neproveden.
