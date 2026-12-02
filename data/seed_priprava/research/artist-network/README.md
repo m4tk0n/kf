@@ -1349,3 +1349,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 
 - Založeny profily Naarden 00118 (Jeseník, alternative punk, dobový doklad 2006) a Degradace 00119 (Ostrava, od 1999). Degradace je spojena se Starými puškami přes odchod Sydneyho v roce 2010; Proti směru přes člena Barta. Naarden je potvrzen jako hudební kořen, ale přímá personální vazba zatím není ověřena.
 - Zdroje dokazují historické vazby, nikoli společnou identitu; žádné profily nebyly sloučeny. Počet kapel 119.
+
+
+## Punk Island – obnovená klubová řada 2026 (2. 12. 2026)
+
+- Zapsány akce **Cestujúci Punk Island Fe(a)st – Košice**, 24. 1. 2026 (event 00035, Collosseum Club 00034) a **Cestujúci Punk Island vol. 2 – Bratislava**, 18. 12. 2026 (event 00036, Randal Club 00035).
+- Košice: Hrubý Domáci Produkt 00120, Punkreas 00121, Auróra 00122, Konflikt 00059. Bratislava: The Trousers 00123, P.U.M 00021, Hrubý Domáci Produkt 00120, Punkreas 00121, Konflikt 00059, !V.V.Ú. 00014, Lecsa-Punk 00124.
+- Založeny nové profily všech pěti nových kapel a doplněny festivalové odkazy v profilech stávajících účinkujících. Zdroje v `source_punk_island_2026.json`.
+- Návratový festival navazuje na původní Punk Island, který se konal v Dobrohošti; historické ročníky 2004–2008 a neúplně doložený rok 2003 jsou zařazeny do další fáze výzkumu. První obnovená klubová zastávka se konala 19. 12. 2025 v MMC Bratislava.
+- Čítače: 124 kapel, 35 míst, 36 akcí 2026, 2 turné. Produkční import neproveden.
