@@ -1385,3 +1385,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 
 - Nové profily zahraničních účinkujících `00654`–`00667` doplněny a propojeny; Colah Colah je veden jako samostatný reggae artist, nikoli jako punková kapela. Ostrov P a Public Serpents zůstávají s neúplně ověřenou identitou.
 - Další krok: post-event ověřování účasti a rozšíření pěti nových prioritních CZ/SK kořenů (Démophobia, Barbar Punk, Paragraf 219, Censorshit, Streetmachine) do hloubky 3 hran.
+
+
+## Další objevená větev – Fest Pod Parou 2022
+
+- Oficiální pořadatel potvrzuje XIX. ročník na 28.–30. 7. 2022 v areálu Bojiště Trutnov; venue je již evidováno jako `00138`.
+- Oficiální finální programový plakát: `https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png`. Zobrazuje 63 setů na dvou stage během tří dnů.
+- Z aktivních nových kořenů jsou v programu Censorshit (`00651`, 29. 7. 2022, Stage B, 20:30) a Streetmachine (`00652`, 30. 7. 2022, Stage A, 16:45). Zpracování eventu 2022 ještě nezačalo; nejprve je nutné deduplikovat všech 63 účinkujících proti `_index_band.json` a dohledat post-event potvrzení.
+- Další krok po této rešerši: založit event FPP 2022, propojit existující profily, doplnit chybějící profily a zachovat stage + časy. ID eventu zatím nepřidělovat; aktuální event čítač zůstává `197`.
