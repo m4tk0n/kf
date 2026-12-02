@@ -2236,3 +2236,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Obě účasti zůstávají announced; post-event report nebyl nalezen. Zdroje: https://www.palacakropolis.cz/?event_id=37550&lng=cs&page_id=33824; https://forum.metallum.cz/viewtopic.php?f=53&t=10416; https://festivaly.eu/pl/xiii-stoleti-all-my-thorns-palac-akropolis-praha-2024.
 - Čítače: band 887, venue 182, event 277, tour 5. Produkční import neproveden.
 - Další krok: Kutná Hora, Česká 1, 27. 4. 2024.
+
+
+## XIII. století – Česká 1, Kutná Hora (27. 4. 2024)
+
+- Založen event `00278`: **XIII. Století – Kutná Hora 2024**, 27. 4. 2024 od 20:30, klub Česká 1; venue `00183`.
+- Oficiální program PB Production uvádí XIII. Století jako jediného účinkujícího a vstupné 400 Kč. Koncert avizují také Kutnohorské listy 22. 4. 2024.
+- Účast zůstává announced; nebyl nalezen individuální post-event důkaz. Zdroje: https://www.pb-production.cz/program.php; https://kutnohorskelisty.cz/kultura/blues-cafe-hostil-koncert-vladivojny-la-chia-v-ceske-1-je-26-dubna-koncert-skupiny-torrax-a-o-den-pozdeji-skupiny-xiii-stoleti.
+- Čítače: band 887, venue 183, event 278, tour 5. Produkční import neproveden.
+- Další krok: Tloskov Fest 2024 (vol.2), 25. 5. 2024.
