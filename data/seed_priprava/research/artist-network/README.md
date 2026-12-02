@@ -3078,3 +3078,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Ferat je v rozporu: historický přehled jej uvádí jako zrušeného, oficiální denní program 25. 5. 2022 jej uvádí ve čtvrtek. Stav ponechán announced.
 - Plexis je v historickém line-upu, ale není v oficiálním denním rozpisu; zůstává announced, bez potvrzení odehraného setu.
 - Přidáno 8 event-only profilů `01073–01080` a source profil pro seznam zrušených kapel. Čítač band 1080.
+
+
+## Třetí hrana – Nízká úroveň (2022)
+
+- Z profilu Nízké úrovně `00080` byly připojeny čtyři další eventy mimo koncerty s Plexis: River Fest `00369`, Cidre punk fest `00368`, Kozy Fest `00367`, Punk Loves The Holiday `00366`.
+- Nové event-only profily `01081–01089`: Vypitý Lahváče, Deliwery, Brouci na zádech, Problems!, Ty Zmrde!, Piknik, Merlin, Vintage Wine, OnlyToo.
+- Nová místa `00232–00235`; Bastard `00856` doplněn na ověřený profil Havířov 1993, heavy metal/hard rock.
+- Čítače: band 1089, venue 235, event 369. Produkční import neproveden.
