@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fosgen / F.O.S.GEN. `00514` → protestní happening 18. 9. 2025 na Jižním Městě, event `00170`, venue `00118`.
+- **Dokončená pracovní jednotka:** Fosgen / F.O.S.GEN. `00514` → benefiční punkový koncert I Ježíšek má číro, 6. 12. 2024, Papírák, Písek, event `00177`; konání potvrzeno, individuální účast kapel zůstává announced.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Fosgen / F.O.S.GEN. `00514` → koncertní historie od roku 2023, oznámené akce 2025–2026 a navazující účinkující, maximálně 3 hrany. Buřinky II `00411` a P.V.A. `00061` zůstávají v pozastavených větvích; jejich otevřené úkoly jsou zachovány.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 527 | `00533` |
-| Místa | 118 | `00118` |
-| Akce | 164 | `00170` |
+| Kapely | 576 | `00582` |
+| Místa | 124 | `00124` |
+| Akce | 177 | `00177` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=533`, `venue=118`, `event=170`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=582`, `venue=124`, `event=177`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1279,3 +1279,14 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Kontrolní vyhledávání variant „Fosgen“, „F.O.S.GEN“ a „pražský Fosgen“ v návaznosti na uvedené tituly nepřineslo další identifikátor, sestavu, koncert ani adresu. Nedostupnost OCR/PDF nebo absence výsledku ve webovém indexu není důkazem, že jméno v originálních číslech není.
 - Pražský jmenovec z *Mašurkovského podzemného* 1/87 zůstává neidentifikovaný. Nezakládá se band profil, event ani venue. Polský SOS Fosgen 00581, současný pražský F.O.S.GEN. 00514 a Jindřich Svoboda přezdívaný Fosgen zůstávají oddělené výskyty/identity.
 - Další krok: projít plné OCR Voknovin 1987–1989 (koncertní aktuality a rubriky s kontakty), následně získat a prohledat obě čísla Attack přes Scriptum/Archive.org, potom OCR čísla Sračky 1988–1990. Paralelně zjistit konkrétní signatury plakátové a letákové sbírky AHMP pro hudební akce 1986–1989. Produkční import neproveden.
+
+## Fosgen 00514 → I Ježíšek má číro, Písek 6. 12. 2024 (2. 12. 2026)
+
+- Doplněn event `00177`: benefiční punkový koncert I Ježíšek má číro v Papíráku, Písek. Oficiální archiv Dětského domova Písek potvrzuje uskutečnění koncertu, výtěžek 17 010 Kč a původní pozvánku s line-upem TOSH!, 3,14 JUICY, FOSGEN a Švagrův Punk; začátek 18:45.
+- Nové venue `00124`: Papírák, U Vodárny, 397 01 Písek; identita hudebního klubu a adresa ověřeny katalogem Kultura.cz.
+- Nový profil `00582`: 3,14 JUICY. Zatím `unclassified`; obecní listy z roku 2023 potvrzují dvoučlenné obsazení a frontmana Mitina, nikoli spolehlivý žánr nebo původ.
+- Doplněn profil TOSH! `00107` o vazbu na koncert. Profil Švagrův Punk `00429` rozšířen z vlastního Bandzone o vznik 2020, první veřejné vystoupení 2021 a sestavu. Švagrův Punk je prioritní CZ punková kapela a dostává vlastní kořenovou větev po dokončení Fosgena.
+- U eventu je `event_status: occurred`, ale vazby všech čtyř kapel zůstávají `announced`: post-event zpráva potvrzuje uskutečnění benefice, nikoli individuálně odehrání každého setu.
+- Source profil `source_fosgen_pisek_2024.json`; aktualizovány band/event/venue indexy, čítače a `_status.json`. Produkční import neproveden.
+
+Další krok: dohledat konkrétní první koncert F.O.S.GEN. v roce 2023 a další koncerty 2024; následně hledat individuální potvrzení jejich setu na Vzdor Fest XII.
