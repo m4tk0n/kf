@@ -235,10 +235,10 @@ Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 2
 
 ## Doplnění historických důkazních vazeb – Zastávka Mileč a Znouzectnost (2. 12. 2026)
 
-- Ověřena personální a hudební návaznost: Déma a Jožžin ze Zastávky Mileč se podíleli na založení Znouzectnosti v roce 1986; Caine přišel z Kuličkového ložiska; Bowí působil v ZNC později v letech 1988–1989. Znouzectnost hrála také několik písní Zastávky Mileč.
+- Opraveno zařazení identity podle potvrzené kontinuity: Zastávka Mileč je přímým předchůdcem Znouzectnosti, tedy předchozí etapou téže kapely. Profily zůstávají samostatné (`id` 00052 a 00009), ale sdílejí `identity_id` 00009. Caine přišel z Kuličkového ložiska; Bowí působil v ZNC později v letech 1988–1989. Znouzectnost hrála také několik písní Zastávky Mileč.
 - Důkazy: profily Bigbítu České televize pro obě kapely, přehled „Plzeň a okolí“ a oficiální chronologie Znouzectnosti.
 - Do `jsons/source/source_band_profiles.json` byly doplněny čtyři samostatné source záznamy. Každý obsahuje důkazní `links[]` k oběma profilům kapel.
-- Oba profily kapel mají doplněné vzájemně odpovídající `sources[]` a zpřesněný historický popis. Samostatné profily a jejich `identity_id` zůstaly oddělené.
+- Oba profily mají vzájemně odpovídající `sources[]` a zpřesněný historický popis. Samostatná `id` zůstala zachována; `identity_id` byl sjednocen na 00009, protože jde o dvě historické etapy jedné kapely.
 - Přímá strukturovaná vazba Band–Band není v aktuálním SQL schématu definována. Nebyla přidána žádná pole `successor_band_key`, `predecessor_band_key` ani jiná nepodporovaná pole. Metodika `install/seed_research/README.md` byla opravena, aby odpovídala skutečnému SQL modelu.
 - Produkční import nebyl proveden.
 
