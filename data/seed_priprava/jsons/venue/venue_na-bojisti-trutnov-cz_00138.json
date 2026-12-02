@@ -1,0 +1,78 @@
+{
+  "type": "venue",
+  "id": "00138",
+  "key": "venue-na-bojisti-trutnov-cz",
+  "name": "na Bojišti",
+  "city": "Trutnov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Královédvorská 90, 541 01 Trutnov, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.bojistetrutnov.cz/"
+    },
+    {
+      "type": "profile",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/na-bojisti/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Přírodní festivalový areál v Trutnově s amfiteátrem a letním kinem. Využívá se pro koncerty a vícedenní festivaly; Fest Pod Parou 2023 se zde konal 27.–29. 7. 2023. Konkrétní části areálu, například Backstage, se evidují odděleně, pokud je zdroj rozlišuje."
+  },
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/mista-cesko/na-bojisti/",
+      "note": "Profil místa uvádí název na Bojišti, adresu Královédvorská 90, Trutnov, GPS a přehled festivalových akcí.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "address",
+        "city",
+        "country",
+        "gps",
+        "venue_type"
+      ]
+    },
+    {
+      "url": "https://www.ictrutnov.cz/areal-bojiste",
+      "note": "Oficiální turistický portál města popisuje Areál Bojiště jako kulturní areál pro koncerty a festivaly; uvádí GPS odlišné od Darkzin, proto GPS zůstává null.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "venue_type",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.bojistetrutnov.cz/pronajem",
+      "note": "Oficiální provozovatel popisuje celý areál a samostatnou část Backstage; kontaktní adresa provozovatele je Královédvorská 536, nikoli adresa festivalového místa.",
+      "role": "primary",
+      "supports": [
+        "venue_type",
+        "description",
+        "operator"
+      ]
+    }
+  ],
+  "website_url": "https://www.bojistetrutnov.cz/",
+  "facebook_url": "https://www.facebook.com/BojisteTrutnov",
+  "phone": "+420 776 251 814",
+  "email": "info@bojistetrutnov.cz",
+  "operator": "Bojiště s.r.o.",
+  "venue_type": "open_air_venue",
+  "capacity": null,
+  "opened_year": 1957,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "official_venue_and_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Adresa Královédvorská 90 je uvedena u festivalového místa v Darkzin a AtlasČeska; oficiální provozovatel uvádí Královédvorská 536 jako kontaktní adresu provozovatele.",
+    "GPS se mezi městským turistickým portálem a katalogem Darkzin liší; GPS proto zůstává null.",
+    "Neslučovat s dalšími samostatnými prostory uvnitř areálu, například Backstage."
+  ]
+}
