@@ -271,3 +271,12 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Založen event `00322` se stavem `cancelled`; obě kapely mají účast `cancelled`. Není evidován jako odehraný koncert a nebylo založeno místo, protože přesný klub/venue není uveden.
 - Přidán zdroj `source-baby-secondhand-jesenik-cancelled-2015.json`; aktualizovány event index 2015, čítač, profil Baby Secondhand a checkpoint.
 - Stav katalogu: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
+
+
+## 2. 12. 2026 – Baby Secondhand – doplnění Joy Run 2015
+
+- K již existujícímu eventu `00315` (Joy Run, 19. 4. 2015, Městské sady Opava) doplněny dobové tiskové zprávy Sport.cz (17. 4. 2015) a Behej.com (14. 4. 2015). Oba zdroje uvádějí Baby Secondhand, Špek Band, Urban Robot a Bad Boyz v hudebním doprovodném programu.
+- Městská kronika Opavy nadále slouží jako zpětné potvrzení uskutečnění akce; přesný čas setu Baby Secondhand není doložen.
+- Urban Robot je identifikován jako reggae/hip-hopové duo Mic-key Dreadalist + Raazyph, Bad Boyz jako opavská reggae/hip-hop crew; nejde o punkové kapely. Špek Band je v opavských zdrojích doložen již dříve, ale bez dostatečného rozlišení konkrétní sestavy. Proto nebyly zakládány nové profily mimo rozsah ani neověřené identity. Všechna jména zůstávají v popisu eventu.
+- Výrok Barta o významném koncertu s The Adicts odpovídá již existujícímu eventu `00312` z 11. 4. 2014 v Barráku; nový event nebyl duplicitně vytvořen.
+- Aktualizovány event `00315`, profil Baby Secondhand, `_status.json` a tento výzkumný deník. Počet entit se nemění: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
