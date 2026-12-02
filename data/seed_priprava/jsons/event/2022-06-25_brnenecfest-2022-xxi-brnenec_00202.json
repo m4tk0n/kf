@@ -50,7 +50,7 @@
       "time_start": "10:45",
       "time_end": "11:35",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00073",
@@ -62,7 +62,7 @@
       "time_start": "11:35",
       "time_end": "12:25",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00050",
@@ -122,7 +122,7 @@
       "time_start": "16:35",
       "time_end": "17:40",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00053",
@@ -242,12 +242,12 @@
       "time_start": "03:10",
       "time_end": "04:00",
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     }
   ],
   "description": {
     "period": "2022-06-25/2022-06-26",
-    "text": "Archivní program z 11. 11. 2021 obsahuje 19 kapel a úplný harmonogram 09:20–04:00. Festivaly.eu potvrzuje konání 25. 6. 2022. Post-event dokument Vision Days (28. 12. 2024) obsahuje záběry a po jedné písni od The Fialky, Volant, Inseminační stanice, Malomocnost prázdnoty a Muerti; jejich účast je proto potvrzena. Ostatní účasti zůstávají announced. Další post-event potvrzení poskytují samostatné archivní profily kapel Darkzin: Tragedis, Driák, Totální nasazení, Vision Days, SPS, Acidez, E!E, Dukla Vozovna a Zputnik mají Brněnecfest 25. 6. 2022 uvedený mezi minulými akcemi. Tyto účasti jsou změněny na confirmed_performed. Nevyřešené zůstávají P.U.M., VHS, Punk Floid, Průser a Bez šance."
+    "text": "Archivní program z 11. 11. 2021 obsahuje 19 kapel a úplný harmonogram 09:20–04:00. Festivaly.eu potvrzuje konání 25. 6. 2022. Post-event dokument Vision Days (28. 12. 2024) obsahuje záběry a po jedné písni od The Fialky, Volant, Inseminační stanice, Malomocnost prázdnoty a Muerti; jejich účast je proto potvrzena. Ostatní účasti zůstávají announced. Další post-event potvrzení poskytují samostatné archivní profily kapel Darkzin: Tragedis, Driák, Totální nasazení, Vision Days, SPS, Acidez, E!E, Dukla Vozovna a Zputnik mají Brněnecfest 25. 6. 2022 uvedený mezi minulými akcemi. Tyto účasti jsou změněny na confirmed_performed. Nevyřešené zůstávají P.U.M., VHS, Punk Floid, Průser a Bez šance. Další čtyři skutečná vystoupení jsou doložena individuálními zdroji: P.U.M. a Punk Floid koncertními archivy Bandzone, VHS archivem uskutečněných koncertů Festivaly.eu a Bez šance vlastní oficiální historií kapely (výslovně uvádí Brněnec Fest mezi festivaly odehranými v létě 2022)."
   },
   "urls": [
     {
@@ -311,6 +311,22 @@
     {
       "url": "https://collaborate.darkzin.cz/shlednute-kapely/zputnik/",
       "note": "Artist archive lists Brněnecfest XXI on 25. 6. 2022 among Zputnik past events."
+    },
+    {
+      "url": "https://bandzone.cz/pum?at=gig&cd=1&gy=2022",
+      "note": "Bandzone gig archive for P.U.M. lists Brněnecfest XXI on 25 June 2022."
+    },
+    {
+      "url": "https://festivaly.eu/interpreti/vhs/2123/uskutecnene-akce",
+      "note": "Festivaly.eu performed-events archive for VHS lists Brněnecfest 2022 on 25 June 2022."
+    },
+    {
+      "url": "https://bandzone.cz/punkfloid?at=gig&gy=2022",
+      "note": "Bandzone gig archive for Punk Floid lists Brněnecfest XXI on 25 June 2022."
+    },
+    {
+      "url": "https://www.bezsance.com/o-nas/",
+      "note": "Official band history says the band played several summer festivals in 2022, explicitly including Brněnec Fest."
     }
   ],
   "event_status": "occurred",
