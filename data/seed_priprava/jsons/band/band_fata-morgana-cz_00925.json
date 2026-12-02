@@ -1,0 +1,117 @@
+{
+  "type": "band",
+  "id": "00925",
+  "key": "band-fata-morgana-cz",
+  "identity_id": "00925",
+  "name": "Fata Morgana",
+  "aliases": [],
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1986,
+  "genres": [
+    "heavy metal",
+    "black metal",
+    "horror metal"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://bandzone.cz/fatamorgana"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.metal-archives.com/bands/Fata_Morgana/47506"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.fata-morgana.cz/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.fobiazine.net/article/14873/fata-morgana-koreny-zla"
+    }
+  ],
+  "logo_url": null,
+  "description": {
+    "period": "1986–současnost",
+    "text": "Plzeňská heavy/blackmetalová kapela založená roku 1986 Danielem „Šakalem“ Švarcem. Její počátky sahají k místním projektům Komplex, Démon a Kobra; v raném období se proslavila hororovou estetikou a výraznou pódiovou prezentací. Po několika přerušeních pokračuje v činnosti a současný web používá označení heavy horror metal."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 2001,
+      "title": "Hroby se otvírají",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2003,
+      "title": "Spalovač mrtvol",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2015,
+      "title": "Devět bran",
+      "format": "album",
+      "reissue": false
+    },
+    {
+      "year": 2026,
+      "title": "Kořeny zla",
+      "format": "album",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/fatamorgana",
+      "note": "Bandzone uvádí vznik v roce 1986, Plzeň, historické názvy Komplex/Démon/Kobra a vývoj kapely.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "city",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://www.metal-archives.com/bands/Fata_Morgana/47506",
+      "note": "Metal Archives uvádí Plzeň, vznik 1986, období činnosti a žánry heavy/black metal.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "city",
+        "genres"
+      ]
+    },
+    {
+      "url": "https://www.fata-morgana.cz/",
+      "note": "Oficiální web označuje styl jako heavy horror metal a uvádí současnou sestavu.",
+      "role": "primary",
+      "supports": [
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.fobiazine.net/article/14873/fata-morgana-koreny-zla",
+      "note": "FobiaZine popisuje historii kapely a vydání Kořeny zla 2026.",
+      "role": "secondary",
+      "supports": [
+        "description",
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.97,
+  "verification_level": "artist_profile_and_discography_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Profil založen v návaznosti na Biker’s Fest 2025; festivalová účast zůstává announced bez individuálního post-event potvrzení."
+  ]
+}
