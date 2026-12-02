@@ -2,7 +2,7 @@
   "type": "event",
   "id": "00179",
   "tour_id": "00003",
-  "key": "event-stary-nez-tour-2025-2025-09-27-hradec-kralove",
+  "key": "event-stary-nez-tour-hradec-kralove-2025-09-27",
   "name": "STARÝ NEŽ tour 2025 – Hradec Králové",
   "event_type": "concert",
   "date": "2025-09-27",
@@ -63,6 +63,14 @@
         "venue_key",
         "bands",
         "event_status"
+      ]
+    },
+    {
+      "url": "https://cclucie.cz/contact/",
+      "note": "Zdroj potvrzuje identitu prostoru a jeho adresu; místo odpovídá názvu klubu uvedenému u zastávky v oficiálním archivu Nežfaleš.",
+      "role": "primary",
+      "supports": [
+        "venue_key"
       ]
     }
   ],
