@@ -1,0 +1,25 @@
+{
+  "type": "source",
+  "key": "source-nasrot-fest-pod-parou-2022",
+  "url": "https://www.nasrot.cz/akce/koncerty/s35.aspx",
+  "domain": "nasrot.cz",
+  "title": "Našrot – oficiální koncertní archiv",
+  "source_type": "official_band_gigography",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_key": "event-fest-pod-parou-2022-trutnov-2022-07-28",
+      "entity_type": "event",
+      "field_name": "bands",
+      "evidence": "Oficiální koncertní archiv Našrot uvádí 29. 7. 2022 Trutnov, Bojiště, Pod Parou a čas cca 14:40–15:35."
+    },
+    {
+      "entity_key": "band-nasrot-cz",
+      "entity_type": "band",
+      "field_name": "concert_history",
+      "evidence": "Vlastní koncertní archiv kapely potvrzuje odehrané vystoupení na festivalu."
+    }
+  ],
+  "accessed_at": "2026-12-02",
+  "notes": "Primární post-event zdroj kapely; oficiální plakát určuje plánovaný slot 14:40 na Stage A."
+}
