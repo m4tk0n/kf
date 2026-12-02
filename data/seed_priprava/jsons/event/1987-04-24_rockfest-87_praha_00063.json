@@ -16,37 +16,73 @@
       "id": "00402",
       "order": 1,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-hrdinove-nove-fronty-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1987-04-24",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00403",
       "order": 2,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-fpb-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1987-04-24",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00405",
       "order": 3,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-majkluv-strycek-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1987-04-24",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00057",
       "order": 4,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-modry-tanky-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1987-04-24",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00404",
       "order": 5,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-radegast-cz",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1987-04-24",
+      "time_play": null,
+      "status": "confirmed_performed"
     },
     {
       "id": "00185",
       "order": 6,
       "time_start": null,
-      "time_end": null
+      "time_end": null,
+      "band_key": "band-zona-a-sk",
+      "role": "performer",
+      "sort_order": null,
+      "day": "1987-04-24",
+      "time_play": null,
+      "status": "confirmed_performed"
     }
   ],
   "description": {
@@ -66,15 +102,61 @@
   "sources": [
     {
       "url": "https://www.punk.cz/index.asp?menu=1852&record=7972",
-      "note": "Archivní galerie Rockfestu 1987 v Paláci kultury identifikuje fotografie HNF, F.P.B., Majklova strýčka, Modrých Tanků, Radegastu a Zóny A."
+      "note": "Archivní galerie Rockfestu 1987 v Paláci kultury identifikuje fotografie HNF, F.P.B., Majklova strýčka, Modrých Tanků, Radegastu a Zóny A.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "bands",
+        "venue_key"
+      ]
     },
     {
       "url": "https://naos-be.zcu.cz/server/api/core/bitstreams/a7bbc326-8076-46a3-a47d-c56063979597/content#page=6",
-      "note": "Odborná studie MEMO 2019/2 odkazuje na program Rockfestu 87 dne 26. 4. 1987 a potvrzuje ročník festivalu v dubnu 1987."
+      "note": "Odborná studie MEMO 2019/2 odkazuje na program Rockfestu 87 dne 26. 4. 1987 a potvrzuje ročník festivalu v dubnu 1987.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "bands",
+        "venue_key"
+      ]
     },
     {
       "url": "https://www.punk.cz/index.asp?menu=1852&record=9388",
-      "note": "Punk.cz archivuje vstupenku a program Rockfestu 1987; program je obrazový a jeho úplný přepis zatím nebyl ověřen."
+      "note": "Punk.cz archivuje vstupenku a program Rockfestu 1987; program je obrazový a jeho úplný přepis zatím nebyl ověřen.",
+      "role": "primary",
+      "supports": [
+        "date_from",
+        "date_to",
+        "bands",
+        "venue_key"
+      ]
     }
-  ]
+  ],
+  "key": "event-rockfest-87-praha",
+  "event_type": "festival",
+  "date_from": "1987-04-24",
+  "venue_key": "venue-palac-kultury-praha-cz",
+  "country_code": "CZ",
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.75,
+  "verification_level": "partial",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Line-up je pouze částečný výběr fotograficky doložených kapel.",
+    "Den a čas jednotlivých vystoupení nejsou známy."
+  ],
+  "facebook_url": null,
+  "website_url": null,
+  "email": null,
+  "phone": null,
+  "organizer": null,
+  "promoter": null,
+  "ticket_url": null,
+  "flyer_url": null,
+  "image_url": null,
+  "address": null,
+  "postal_code": null
 }
