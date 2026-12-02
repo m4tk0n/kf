@@ -1720,3 +1720,11 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - E!E je confirmed_performed; Vysoké Napětí a VPV zatím announced. Čas a vstupné nebyly uvedeny.
 - Nové venue `00165`: Beseda, Bařice-Velké Těšany; přesná budova, ulice a GPS nejsou potvrzeny. Není zatím slučována s obecním kulturním domem.
 - Source profil: `source_ee_vysoke_napeti_vpv_beseda_2022.json`. Produkční import neproveden.
+
+
+## Křest alba E!E – PBbowling Na Chmelnici (2. 12. 2026)
+
+- Event `00253`: Křest nového alba E!E – Poslední Me!eNU, 11. 11. 2022, PBbowling bar Na Chmelnici, Příbram (`00166`), 20:00, vstupné 200 Kč.
+- Detail Bandzone potvrzuje datum, čas, místo, cenu a E!E.
+- Nové venue `00166`: PBbowling bar Na Chmelnici, Aloise Jiráska 264, 261 01 Příbram IV; podnik má dvě bowlingové dráhy, salonky a pořádá živé koncerty.
+- Event status occurred; E!E confirmed_performed. Produkční import neproveden.
