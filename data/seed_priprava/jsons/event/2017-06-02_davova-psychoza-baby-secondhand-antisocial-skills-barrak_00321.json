@@ -59,12 +59,16 @@
   ],
   "description": {
     "period": null,
-    "text": "Punkový koncert v Barráku. Oficiální historický archiv klubu uvádí 2. 6. 2017 ve 20:00 Davovou Psychózu, Baby Secondhand a Antisocial Skills."
+    "text": "Punkový koncert v Barráku. Oficiální historický archiv klubu uvádí 2. 6. 2017 ve 20:00 Davovou Psychózu, Baby Secondhand a Antisocial Skills. Line-up je navíc doložen dobovou tiskovou zprávou k turné Davové Psychózy; ta potvrzuje plánovaný program, zatímco uskutečnění potvrzuje archiv Barráku."
   },
   "urls": [
     {
       "type": "official_venue_history",
       "url": "https://www.barrak-club.cz/en/history/2017"
+    },
+    {
+      "type": "tour_announcement",
+      "url": "https://hudba.zoznam.sk/spravy/20-04-2017-davova-psychoza-vyraza-za-fanusikmi-tri-dekady-na-scene-oslavi-velkolepym-turne/"
     }
   ],
   "sources": [
@@ -78,6 +82,16 @@
         "venue_key",
         "bands",
         "event_status"
+      ]
+    },
+    {
+      "url": "https://hudba.zoznam.sk/spravy/20-04-2017-davova-psychoza-vyraza-za-fanusikmi-tri-dekady-na-scene-oslavi-velkolepym-turne/",
+      "note": "Dobová tisková zpráva k turné Davové Psychózy 30 rokov (1987–2017) uvádí 2. 6. 2017 v Ostravě, Barrák Music Clubu, Davovou Psychózu s Baby Secondhand a Antisocial Skills. Jde o předakční potvrzení plánovaného line-upu; odehrání nadále dokládá oficiální historický archiv Barráku.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands"
       ]
     }
   ],
