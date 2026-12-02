@@ -1156,3 +1156,10 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 - Bandzone potvrzuje The Peacemakers jako punk-rockovou kapelu z Teplic a uvádí její sestavu i vydané singly z roku 2022: https://bandzone.cz/thepeacemakers.
 - Profil `00557` byl vytvořen a propojen s eventem `00165` jako announced.
 - Nátěrová Hmota zůstává v textu programu jako účinkující, ale bez samostatného band profilu; zatím nebyl nalezen dostatečně spolehlivý identifikační profil.
+
+### Doplnění line-upů eventů 00165, 00167 a 00169
+
+- Event `00165` Punk Rock Night: vytvořen profil Nátěrová hmota `00558` (Hradec Králové, punk, vznik 1984) a propojen s F.O.S.GEN. a The Peacemakers `00557`. Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=5091; https://www.novinky.cz/clanek/kultura-u-hradce-konecne-zaznel-koncert-ktery-pred-40-lety-rozehnaly-obusky-40484463.
+- Event `00167` Narozeninoví Marvini v Motole: vytvořen profil V.T. Marvin `00561` (Praha/Břevnov, punk rock, vznik 1990) a propojen s F.O.S.GEN. Zdroje: https://bandzone.cz/vtmarvin; https://www.mightysounds.cz/kapela/v-t-marvin; https://hapsy.co/e/narozeninovi-marvini-v.
+- Event `00169` Last Fuck Off System Generator Party: doplněny vazby Duck `00534`, BackFlippingDog `00559` (hardcore, Horní Bečva) a Deafect `00560` (Praha). BackFlippingDog a Deafect jsou zatím pouze event_listing_only podle pořadatelského zdroje https://vikendo.cz/events/last-fuck-off-system-generator-party; další identifikace a historie se nesmí domýšlet.
+- Všechny nově přidané vazby zůstávají announced; programové listingy neprokazují odehrání jednotlivých setů.
