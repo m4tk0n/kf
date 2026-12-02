@@ -2910,3 +2910,17 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Kontrolní součet eventu `00198`: **41 confirmed_performed, 1 not_performed, 23 announced z 65 setů**. Žádné entity nebyly smazány ani sloučeny; žádné nové ID nebylo rezervováno. Produkční import neproveden.
 - Další krok: pokračovat zbývajícími oznámenými účinkujícími ročníku 2022 a hledat přímé post-event důkazy; ročník 2021 nezačínat před uzavřením roku 2022.
 - Další zdroje: https://podparou.cz/novinky/detail/id/2374; https://bandzone.cz/riotchaos; https://bandzone.cz/flashbackhkhc?at=gig&gy=2022; https://bandzone.cz/biblbroxx; https://biblbroxx.webnode.cz/odehrane-akce/.
+
+
+## Fest Pod Parou 2022 – další profily a otevřená identita Zkratu (2. 12. 2026)
+
+- Doplněny profily Riot Chaos (`00552`), Zkrat (`00682`), Flashback (`00683`) a Biblbroxx (`00684`).
+- Riot Chaos: punk/anarchopunk z Peruce; pořadatel v roce 2022 uvádí přibližně tříletou historii, proto přesný rok vzniku zůstává nevyplněn. Bandzone uvádí skladby Anarchie, Squaty a Barikády.
+- Zkrat: plzeňská progressive-punková/rocková kapela, vznik 14. 5. 2006, první koncert 29. 9. 2007 v Dolanech u Klatov, demo Z hovna byč (2008), singl Hymna DHC Plzeň (2010). Profil má zprávu „ZKRAT končí“ z prosince 2010. Totožnost účinkujícího Zkratu v programu FPP 2022 je proto otevřená; kapelu nelze bez dalšího důkazu považovat za obnovenou ani ji sloučit s jinou identitou.
+- Flashback: hradecký old-school hardcore projekt vznikl 2015 jako Up Standard, v roce 2016 přijal název Flashback; první koncert pod novým názvem koncem 2017; album First Class Ticket To Resurrection vydáno 22. 2. 2019.
+- Biblbroxx: Brno, vznik 1995; doplněna historie a nahrávky Super príma muzika (živá kazeta cca 1999), Mějte se fajn... (2006) a Ještě se točí (2010).
+- Ga-Ga Zielone Żabki zůstává zahraniční účinkující; její historii nerozvíjím do samostatné koncertní větve. Oficiální pořadatel potvrzuje původ v Jaworu a rok založení 1987.
+- U Riot Chaos, Zkrat, Flashback a Biblbroxx nebyl nalezen individuální post-event důkaz pro konkrétní set na FPP 2022; účasti zůstávají announced. Jedinou novou změnou stavu z tohoto průchodu je předchozí potvrzení Inkoustu Pana Boučka.
+- Kontrolní součet eventu `00198`: **41 confirmed_performed, 1 not_performed, 23 announced z 65 setů**. Žádné entity nebyly smazány ani sloučeny; žádné nové ID nebylo rezervováno. Produkční import neproveden.
+- Další krok: pokračovat zbývajícími oznámenými účinkujícími ročníku 2022, prioritně Záviš, Call the Cops, Censorshit, The Locos, Stará Puška a Zkrat (ověřit identitu); ročník 2021 nezačínat před uzavřením roku 2022.
+- Zdroje: https://podparou.cz/novinky/detail/id/2374; https://bandzone.cz/riotchaos; https://bandzone.cz/zkrat?at=info; https://bandzone.cz/flashbackhkhc/album/92889-first-class-ticket-to-resurrection.html; https://bandzone.cz/biblbroxx?at=info&cd=1; https://www.supraphonline.cz/album/544168-mejte-se-fajn; https://www.fajtfest.com/news/559-flashback-hkhc; https://archiwum.mors.ug.edu.pl/media/aktualnosci/50793/analogs_ga-ga_zielone_zabki_farben_lehre_w_uchu_28_listopada.
