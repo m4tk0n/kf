@@ -1,0 +1,78 @@
+[
+  {
+    "type": "source",
+    "key": "source-fabrika-punk-fest-open-air-2022",
+    "url": "https://xticket.cz/koncert-festival/894-fabrika-punk-fest-open-air-2022",
+    "domain": "xticket.cz",
+    "title": "Fabrika Punk Fest Open Air 2022",
+    "source_type": "ticketing_event",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-fabrika-punk-fest-open-air-ceske-budejovice-2022-09-03",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start",
+        "evidence": "Ticketing uvádí 3. 9. 2022 v 18:00, MC Fabrika a čtyři účinkující."
+      },
+      {
+        "entity_key": "venue-mc-fabrika-ceske-budejovice-cz",
+        "entity_type": "venue",
+        "field_name": "venue",
+        "evidence": "Akce se koná v MC Fabrika, České Budějovice."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden v line-upu."
+      },
+      {
+        "entity_key": "band-exni-to-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Exni!To je uvedeno v line-upu."
+      },
+      {
+        "entity_key": "band-klauni-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Klauni jsou uvedeni v line-upu."
+      },
+      {
+        "entity_key": "band-no-more-hiroshima-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "No More Hiroshima je uvedena v line-upu."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-plexis-cesky-krumlov-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-cesky-krumlov-2022/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Plexis – Český Krumlov 2022",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-plexis-cesky-krumlov-club-museum-2022-07-02",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start",
+        "evidence": "Archivní detail uvádí koncert Plexis 2. 7. 2022 v Club Museum Czech underground od 20:00."
+      },
+      {
+        "entity_key": "venue-club-museum-czech-underground-cesky-krumlov-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;city",
+        "evidence": "Archivní detail uvádí adresu Chvalšinská 243."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden jako jediný jmenovaný interpret."
+      }
+    ]
+  }
+]
