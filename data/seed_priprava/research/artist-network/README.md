@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`), Prasofest vol. 11 (`00191`), Punkrock X-MAS! 2024 (`00192`), Horkýže Slíže + Staré Pušky (`00193`), Punkrock X-MAS 2025 (`00194`) a Punkáči deťom 2023 (`00195`). Maximální hloubka této větve je 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Fest Pod Parou 2023 (`00197`) na Bojišti Trutnov (`00138`). Kompletní program 37 účinkujících je propojen; nové profily `00648`–`00667`. Maximální hloubka zůstává 3 hrany.
 >
- > **Navazující pořadí:** pokračovat koncertní historií Starých pušek v roce 2023: dohledat přesný den a čas setu Starých pušek na Punkáči deťom 2023 a individuální post-event potvrzení dalších prioritních CZ/SK kapel; poté dokončit zbývající festivalové větve 2023.
+ > **Navazující pořadí:** individuálně ověřit odehrání dalších 36 kapel na Festu Pod Parou 2023; poté rozšířit koncertní historii nových prioritních CZ/SK kapel Démophobia, Barbar Punk, Paragraf 219, Censorshit a Streetmachine do hloubky 3 hran. Následuje Fest Pod Parou 2022, jehož oficiální programový plakát již byl nalezen.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2114,3 +2114,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zapsáno 11 doložených účinkujících; post-event reporty potvrzují odehrání všech. Staré pušky hrály v pátek přibližně od 17:30.
 - Nové plné profily `00643`–`00647` a venue `00137`; šest zdrojů. Produkční import neproveden.
 - Další krok: Mighty Sounds 2023, Punkrock Beach Party 2023 a Fest Pod Parou 2023; hloubka nejvýše 3 hrany.
+
+
+## Staré pušky – Fest Pod Parou 2023 (2. 12. 2026)
+
+- Event `00197`: Fest Pod Parou 2023 (20. ročník), 27.–29. 7. 2023, areál na Bojišti, Trutnov; venue `00138`.
+- Program AtlasČeska a archiv Darkzin dohromady uvádějí všech 37 účinkujících a rozpis časů po dnech. Všech 37 kapel/artistů má nyní samostatný profil a vazbu v `bands[]` eventu.
+- Staré Pušky `00049`: 29. 7. 2023, 14:45–15:30. Festivaly.eu je uvádí v archivu odehraných koncertů, proto je jejich účast potvrzena. U ostatních 36 účinkujících zůstává stav announced, dokud nebude nalezen individuální post-event důkaz.
+- Nové profily `00648`–`00667`: Démophobia, Barbar Punk, Paragraf 219, Censorshit, Streetmachine, Ostrov P, G.B.H., Defused, The Ruffianz, Public Serpents, Mad Sin, Non Servium, Colah Colah, N.T.Ä., Blatoidea, Pestpocken, The Carburetors, The Exploited, Dummy Toys a Call the Cops. Colah Colah je sólový reggae artist; Ostrov P a Public Serpents mají neúplně ověřenou identitu.
+- Nové venue `00138` je samostatné místo na Bojišti v Trutnově; neslučovat s existujícím venue Pod parou v Malesicích `00105`.
+- Aktualizovány typové indexy, čítače, status, checkpoint a zdrojový profil `source_fest-pod-parou-2023.json`. Katalog má 661 kapel/artistů, 138 míst a 197 akcí; nejvyšší ID jsou 00667, 00138 a 00197. Produkční import neproveden.
+- Další větev: oficiální plakát XIX. ročníku FPP 28.–30. 7. 2022 na stejném Bojišti uvádí Censorshit a Streetmachine; navazující průzkum má propojit jejich další koncerty a program festivalu 2022.
