@@ -68,7 +68,7 @@
   ],
   "description": {
     "period": "2026-03-14",
-    "text": "Veřejně uvedený program akce Punk & hardcore v klubu Ve Zdi. Datum akce již uplynulo; dostupný listing potvrzuje plánovaný program, nikoli skutečné odehrání jednotlivých setů. Účast kapely Haters je proto vedena jako announced."
+    "text": "Veřejně uvedený program akce Punk & hardcore v klubu Ve Zdi. Klubový archiv Darkzin uvádí 14. 3. 2026 mezi archivními událostmi, takže konání akce je doloženo na úrovni venue; skutečné odehrání jednotlivých setů, včetně Haters, není samostatně potvrzeno. Vazby kapel proto zůstávají announced."
   },
   "urls": [
     {
@@ -88,15 +88,25 @@
         "lineup",
         "time_start"
       ]
+    },
+    {
+      "url": "https://post.darkzin.cz/kluby-cesko/klub-ve-zdi/",
+      "role": "secondary",
+      "note": "Archiv klubu Ve Zdi uvádí akci Punk a hardcore Ve Zdi 2026 dne 14. 3. 2026 v sekci Archiv události; potvrzuje konání akce na úrovni venue, nikoli jednotlivé sety.",
+      "supports": [
+        "date",
+        "venue",
+        "event_status"
+      ]
     }
   ],
-  "event_status": "announced",
+  "event_status": "occurred",
   "status": "pending",
   "confidence": 0.94,
   "verification_level": "archived_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
-    "Event je zachován jako proběhlá akce podle archivního kalendáře; jednotlivé vazby kapel zůstávají announced do získání post-event potvrzení.",
-    "Archivní listing potvrzuje plánovaný program, ale bez post-event zdroje nelze samostatně potvrdit, že se akce uskutečnila ani že Haters odehráli set."
+    "Archiv klubu Ve Zdi uvádí akci mezi minulými událostmi; event_status=occurred.",
+    "Jednotlivé vazby kapel včetně Haters zůstávají announced bez přímého post-event potvrzení setu."
   ]
 }
