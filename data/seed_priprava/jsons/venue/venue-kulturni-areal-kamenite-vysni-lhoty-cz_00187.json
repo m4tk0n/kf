@@ -1,0 +1,63 @@
+{
+  "type": "venue",
+  "id": "00187",
+  "key": "venue-kulturni-areal-kamenite-vysni-lhoty-cz",
+  "name": "Kulturní areál Kamenité",
+  "aliases": [
+    "Areál Kamenité",
+    "Kamenité"
+  ],
+  "city": "Vyšní Lhoty",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Vyšní Lhoty 159, 739 51 Vyšní Lhoty, Česko",
+  "gps": {
+    "lat": 49.645172,
+    "long": 18.4813359
+  },
+  "urls": [
+    {
+      "type": "venue_profile",
+      "url": "https://www.darkzin.cz/mista-cesko/kulturni-areal-kamenite/"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://www.ticketstream.cz/akce/kamenite-cas-rock-fest-2025-181242"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Kulturní a festivalový areál v obci Vyšní Lhoty pod Prašivou. V areálu se koná dvoudenní Kamenité Čas rock fest; profil místa uvádí adresu Vyšní Lhoty 159 a GPS 49.645172, 18.4813359."
+  },
+  "venue_type": "outdoor_festival_grounds",
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "sources": [
+    {
+      "url": "https://www.darkzin.cz/mista-cesko/kulturni-areal-kamenite/",
+      "note": "Profil místa uvádí adresu Vyšní Lhoty 159 a GPS 49.645172, 18.4813359.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "address",
+        "gps"
+      ]
+    },
+    {
+      "url": "https://www.ticketstream.cz/akce/kamenite-cas-rock-fest-2025-181242",
+      "note": "Ticketstream potvrzuje konání Kamenité Čas rock festu 30.–31. 5. 2025 v Areálu Kamenité a zveřejňuje harmonogram obou dnů.",
+      "role": "secondary",
+      "supports": [
+        "identity"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "venue_profile_and_festival_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Místo je vedeno jako Kulturní areál Kamenité; starší ročníky v jiných letech mohou mít jiné venue, například Přehradu Olešná."
+  ]
+}
