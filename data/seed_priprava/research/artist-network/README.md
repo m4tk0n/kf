@@ -2614,3 +2614,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Vltavotýnské slavnosti města: event `00268`, 14.–15. 7. 2023, náměstí Míru, Týn nad Vltavou; kompletní hlavní program osmi vystoupení, včetně časů, potvrzen následným městským reportem. Venue `00175`; sedm nových event-only profilů `00842`–`00848`.
 - Dny Ježka 2023 zůstávají nevyřešeným kandidátem: sekundární katalogy uvádějí XIII. století, ale dostupný oficiální program pivovaru a Ticketstream kapelu nepotvrzují. Event nebyl založen.
 - Aktuální autoritativní checkpoint: `jsons/source/_research-progress.md`; počty a stav v `jsons/_status.json`. Produkční import neproveden.
+
+
+## XIII. století – Dny Ježka 2023 a oprava profilů (2. 12. 2026)
+
+- Event `00270`: **Dny Ježka 2023**, 9.–10. 6. 2023, Pivovar Ježek, Jihlava. Programový plakát zveřejněný obcí Smrčná potvrzuje kompletní časový rozpis 17 vystoupení na Stage A a B. XIII. století: 10. 6. v 16:40, Stage A. Všech 17 účastí zůstává announced bez individuálního post-event důkazu.
+- Venue `00177`: Pivovar Ježek – pivovarský areál, Vrchlického 2084/2, Jihlava; adresa potvrzena oficiálním kontaktem pivovaru.
+- Vigo `00850`: ověřena identita jihlavské hardrockové kapely (vznik 1998); doplněna diskografie a oficiální zdroje. Původní ID/key zachovány.
+- Morava `00851`: ověřena identita rockové skupiny založené 1987; doplněna historie, diskografie a koncertní archiv. Původní ID/key zachovány.
+- Event `00269` Festival malých pivovarů Jihlavska a jeho pět vazeb zůstávají beze změny; profily Vigo a Morava byly pouze rozšířeny, nic nebylo smazáno.
+- Aktuální čítače: band 865, venue 177, event 270, tour 5. Produkční import neproveden.
