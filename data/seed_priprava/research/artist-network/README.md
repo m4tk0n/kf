@@ -1624,7 +1624,7 @@ Byly založeny eventy `00061`–`00067`: první koncert HNF ve Zborné 2. 11. 19
 
 Nové profily kapel `00404`–`00411`: Radegast, Majklův strýček, Visací zámek, Už jsme doma, Plexis, Jogurt BB, Masomlejn a Buřinky II. Nová místa `00050`–`00053`: Palác kultury, Lucerna – Velký sál, Klub Žalák (vedlejší sál hostince) a Palác kultury – Malý sál. Source profily `source_hnf_concert_events.json` a `source_hnf_related_band_profiles.json` evidují konkrétní důkazní vazby. `Reálný punk kontra reálný hnůj – Live in Pakul '87` zůstává samostatným nevyřešeným záznamem a neslučuje se automaticky s Rockfestem 87.
 
-Aktuální počty indexovaných záznamů: 419 kapel (poslední ID 00421), 57 míst (poslední ID 00057), 78 akcí (poslední ID 00078), 2 turné. Produkční import neproveden.
+Aktuální počty indexovaných záznamů: 420 kapel (poslední ID 00422), 57 míst (poslední ID 00057), 78 akcí (poslední ID 00078), 2 turné. Produkční import neproveden.
 
 
 ## HNF – třetí hrana přes Masomlejn a Buřinky (2. 12. 2026)
@@ -1651,7 +1651,12 @@ Nové profily: Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, B
 
 Event `00064` byl upraven z pouhého programu Tvrdé jádro na festivalový celek Rockfest 88 (1.–3. 4. 1988, Palác kultury a Lucerna). V poli `stage_programs` zůstává samostatně zachován program Tvrdé jádro v Malém sále Paláce kultury dne 1. 4. od 17:00. Tři sestry a Masomlejn jsou potvrzeni jako účastníci festivalu, jejich konkrétní scéna není známa. F.P.B., Majklův strýček a Už jsme doma zůstávají pouze listed_as_planned, dokud nebude nalezen doklad odehrání.
 
-Počty indexovaných záznamů: 419 kapel, 57 míst, 78 akcí, 2 turné. Čítače posledních ID: band `00421`, venue `00057`, event `00078`. Produkční import neproveden.
+Počty indexovaných záznamů: 420 kapel, 57 míst, 78 akcí, 2 turné. Čítače posledních ID: band `00421`, venue `00057`, event `00078`. Produkční import neproveden.
 
 
 Třetí hrana přes záznam: Z kopce `00413` → split album *Ještě pořád tady je naděje II* (1992) → Ošklid `00422`. Ošklid je zatím doložen pouze jako spoluinterpret alba; jeho město, období činnosti a další samostatná tvorba zůstávají otevřené.
+
+
+### Aktuální stav po větvi HNF
+
+420 indexovaných kapel (poslední ID `00422`), 57 míst (poslední ID `00057`), 78 akcí (poslední ID `00078`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
