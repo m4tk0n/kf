@@ -242,3 +242,19 @@ Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 2
 - Přímá strukturovaná vazba Band–Band není v aktuálním SQL schématu definována. Nebyla přidána žádná pole `successor_band_key`, `predecessor_band_key` ani jiná nepodporovaná pole. Metodika `install/seed_research/README.md` byla opravena, aby odpovídala skutečnému SQL modelu.
 - Produkční import nebyl proveden.
 
+
+
+## Profily požadovaných kapel a první kontrola vazeb (2. 12. 2026)
+
+- Založeno 13 nových profilů: 00059 Konflikt (SK), 00060 Nekultúra (SK), 00061 P.V.A. (CZ), 00062 Šanov 1 (CZ), 00063 Davová psychóza (SK), 00064 nabosoposkle (SK), 00065 Ztráta Času (CZ), 00066 Vráťa Hošek (CZ, sólový interpret), 00067 Apple Juice (CZ), 00068 Takhle Vole (CZ), 00069 Rozruch! (CZ), 00070 Emergency Brake (CZ) a 00071 Lepší Stavy (CZ).
+- Existující profil Sex Deviants (00016) byl ověřen a nebyl duplikován. Jeho diskografie již byla v předchozí jednotce auditována.
+- Doložené mezikapelní vazby: Konflikt ↔ Totální nasazení (společné 20. výročné turné 2010); Davová psychóza ↔ Zeměžluč (split EP 2001). Číro Fest 2025 spojuje v jednom line-upu Vráťu Hoška, Apple Juice, Lepší Stavy, Takhle Vole a Emergency Brake; oba festivalové přehledy jsou uloženy jako zdroje příslušných profilů.
+- Další dohledané koncertní propojení: Rozruch! + Total Chaos + Nerva, Kabinet MÚZ, 24. 5. 2024. Samostatný event zatím nebyl vytvořen; nejprve je nutné ověřit, zda jeho účastníci spadají do aktuálního seed rozsahu a doplnit chybějící profil Nerva.
+- Rozlišení identit: Ztráta Času z Chomutova (punk-ska) není totožná s pražskou metalovou formací Ztráta času. Vráťa Hošek je veden odděleně od doprovodné kapely Vadnej Hrošík. Lepší Stavy mají v roce 2021 doložený přechod k názvu Stav ztráty; samostatný profil této pozdější etapy zůstává otevřený.
+- Otevřené: úplná diskografie Nekultúry, P.V.A. po návrate v roce 2014, nabosoposkle a Takhle Vole; dohledat kompletní koncertní archivy nových prioritních kapel; doplnit samostatné profily Vadnej Hrošík, Stav ztráty a Nerva, pokud budou potvrzeny v rámci rozsahu.
+- Aktuální index kapel obsahuje 71 položek. Opraven také rozpor, kdy _index_band.json již obsahoval ID 00049–00058, ale _counters.json zůstával na 48; čítač band je nyní 71. Venue 23, event 23, tour 2.
+- Produkční import nebyl proveden; všechny změny zůstávají v data/seed_priprava/.
+
+## Další konkrétní krok
+
+Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní akce a festivaly, kde obě kapely vystoupily, a rozpracovat koncertní historii Davové psychózy do maximální hloubky 3 hran. Následně dokončit úplný line-up Číro Festu 2025 a založit event až po doplnění všech chybějících profilů a kontrole indexu 2025.
