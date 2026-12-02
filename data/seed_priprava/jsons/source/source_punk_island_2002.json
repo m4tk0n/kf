@@ -1,0 +1,43 @@
+[
+  {
+    "type": "source",
+    "key": "source-punk-island-2002-zona-a",
+    "url": "https://www.zonaa.sk/koncerty.html",
+    "domain": "zonaa.sk",
+    "title": "Zóna A – koncertní archiv 2002",
+    "source_type": "band_concert_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-1-dobrohost-2002",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Oficiální koncertní archiv uvádí 19. 7. 2002 v Dobrohošti Punk Island vol. 1 a jmenuje Zónu A, Konflikt a Auróru."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Zóna A potvrzuje vlastní vystoupení na prvním ročníku festivalu."
+      },
+      {
+        "entity_key": "band-konflikt-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Konflikt je uveden jako další účinkující."
+      },
+      {
+        "entity_key": "band-aurora-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Aurora je uvedena jako další účinkující."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Úplný line-up prvního ročníku se zatím nepodařilo dohledat; zapsána jsou pouze tři potvrzená jména."
+  }
+]
