@@ -21,6 +21,18 @@
   "phone": null,
   "bands": [
     {
+      "id": "00977",
+      "band_key": "band-black-and-blue-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
       "id": "00606",
       "band_key": "band-baby-secondhand-cz",
       "role": "performer",
@@ -31,11 +43,35 @@
       "time_end": null,
       "time_play": null,
       "status": "listed"
+    },
+    {
+      "id": "00978",
+      "band_key": "band-dezert-of-the-day-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2017-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
+      "id": "00979",
+      "band_key": "band-vole-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2017-03-03",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
     }
   ],
   "description": {
     "period": null,
-    "text": "PunkGen uvádí koncert Black and Blue (CZ), Baby Secondhand (CZ), Dezert of the Day (CZ) a Vole! dne 3. 3. 2017 v 19:00 v pražském Bubnu. Ostatní účinkující zatím nejsou propojeni na samostatné profily kvůli nedokončené identifikaci."
+    "text": "PunkGen uvádí koncert Black and Blue (CZ), Baby Secondhand (CZ), Dezert of the Day (CZ) a Vole! dne 3. 3. 2017 v 19:00 v pražském Bubnu. Všechny čtyři účinkující jsou nyní propojeni na samostatné profily."
   },
   "urls": [
     {
@@ -52,6 +88,30 @@
         "date_from",
         "time_start",
         "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/blackandblue",
+      "note": "Oficiální profil potvrzuje identitu Black And Blue z Frýdku-Místku.",
+      "role": "secondary",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/dezertoftheday?at=info",
+      "note": "Oficiální profil potvrzuje identitu Dezert of the Day z Prahy.",
+      "role": "secondary",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/vole/",
+      "note": "Katalog potvrzuje pražskou punk/hardcore kapelu Vole, vznik 2016; odpovídá označení VOLE! v koncertním archivu.",
+      "role": "secondary",
+      "supports": [
         "bands"
       ]
     }
