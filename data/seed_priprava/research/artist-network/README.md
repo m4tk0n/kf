@@ -1270,3 +1270,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Doložené vazby: Konflikt – Totální nasazení (společné výroční turné 2010); Davová psychóza – Zeměžluč (split EP 2001); Číro Fest 2025 propojuje Vráťu Hoška, Apple Juice, Lepší Stavy, Takhle Vole a Emergency Brake. Rozruch! se objevil na společné akci s Total Chaos a Nervou 24. 5. 2024 v Kabinetu MÚZ.
 - U Ztráty Času byla rozlišena chomutovská punk-ska kapela od stejnojmenné pražské metalové formace. Vráťa Hošek je veden odděleně od Vadného Hrošíka. Lepší Stavy mají otevřenou návaznost na pozdější název Stav ztráty.
 - Zdrojové profily jsou v jsons/source/source_requested_bands_2026.json; index kapel obsahuje 71 položek a čítač band byl synchronizován na 71. Produkční import nebyl proveden.
+
+
+## I.Z.S. → Čmoudfest X. (2. 12. 2026)
+
+- Zapsán event 00024: Čmoudfest X., 11. 7. 2026, Areál pohostinství Sopřeč; venue 00024.
+- Oficiální plakát obce potvrzuje devět kapel: Punk Floid, !V.V.Ú., Houba, E!E, Nežfaleš, Žádnej Stres, V.P.R., Bez Šance a I.Z.S. CS MUSIC uvádí pouze sedm; rozpor je zaznamenán a rozhoduje primární plakát.
+- Nové profily: V.P.R. (00072), VHS (00073) a E!E (00074). VHS není v oficiálním line-upu a její koncertní činnost byla po úmrtí zpěváka Adama Vitáska v dubnu 2026 ukončena.
+- Zdrojový soubor `source_izs_cmoudfest_2026.json` obsahuje 8 zdrojů. Post-event potvrzení skutečného odehrání jednotlivých setů nebylo nalezeno; účasti jsou podle oficiálně zveřejněného programu.
+- Nové počty katalogu: 74 kapel, 24 venues, 24 eventů 2026, 2 turné. Hloubka I.Z.S. → event → účinkující = 2 hrany. Produkční import neproveden.
