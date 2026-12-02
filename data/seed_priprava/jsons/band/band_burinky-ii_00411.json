@@ -36,29 +36,60 @@
   "discography": [
     {
       "year": 1989,
-      "title": "Mrtvot",
-      "format": "demo",
-      "reissue": false
-    },
-    {
-      "year": 1989,
       "title": "Maybe…?",
-      "format": "video film",
+      "format": "FILM",
       "reissue": false
     }
   ],
   "sources": [
     {
       "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
-      "note": "Magazín Patriot uvádí Buřinky II mezi účinkujícími posledního koncertu HNF 11. 12. 1988 a popisuje jej jako první koncert Buřinky II."
+      "note": "Magazín Patriot uvádí Buřinky II mezi účinkujícími posledního koncertu HNF 11. 12. 1988 a popisuje jej jako první koncert Buřinky II.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     },
     {
       "url": "https://www.burinky2.cz/",
-      "note": "Oficiální historie: vznik jako Knedlík vzor 58 na konci 1987, přejmenování na Buřinky II před premiérou v Žaláku, druhý koncert v Dolní Lhotě na jaře 1989, demo Mrtvot, film Maybe…?, změna na Buřinky III kolem 2006 a návrat názvu Buřinky II v roce 2025."
+      "note": "Oficiální historie: vznik jako Knedlík vzor 58 na konci 1987, přejmenování na Buřinky II před premiérou v Žaláku, druhý koncert v Dolní Lhotě na jaře 1989, demo Mrtvot, film Maybe…?, změna na Buřinky III kolem 2006 a návrat názvu Buřinky II v roce 2025.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     },
     {
       "url": "https://www.punk.cz/index.asp?menu=602&record=5549",
-      "note": "Punk.cz: historie Buřinek II, původní sestava, vznik 1987, první koncert v Žaláku v prosinci 1988, demo a film z roku 1989."
+      "note": "Punk.cz: historie Buřinek II, původní sestava, vznik 1987, první koncert v Žaláku v prosinci 1988, demo a film z roku 1989.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
     }
+  ],
+  "country_code": "CZ",
+  "website_url": null,
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "bandzone_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "city_id": null,
+  "genre_id": null,
+  "status": "pending",
+  "confidence": 0.75,
+  "verification_level": "medium",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Diskografie a úplnost profilu zůstávají otevřené; nezapisují se položky bez ověřeného roku i nosiče."
   ]
 }
