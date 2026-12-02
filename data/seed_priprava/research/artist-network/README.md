@@ -3070,3 +3070,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oficiální pořadatel a Ticketstream uvádějí Plexis v programu; konkrétní den setu zůstává neznámý, účast announced.
 - Pořadatel 21. 5. oznámil náhradu Pirates Of The Pubs kapelou Zputnik; Pirates not_performed, Zputnik announced. Ešus zahájil sobotní program v 13:10.
 - Čítače: band 1072, venue 231, event 365. Produkční import neproveden.
+
+
+## Basinfirefest 2022 – zrušené účasti
+
+- Historie festivalu uvádí 15 zrušených vystoupení. Do eventu `00353` doplněno 14 zrušených kapel jako `not_performed`: P.O.D., Steel Panther, Haken, Unleash the Archers, Riverside, Pipes and Pints, Krucipüsk, Walda Gang, Doga, Kurtizány z 25. Avenue, Steel Engraved, Bohemian Metal Rhapsody, N.V.Ú. a Frozen Poppyhead.
+- Ferat je v rozporu: historický přehled jej uvádí jako zrušeného, oficiální denní program 25. 5. 2022 jej uvádí ve čtvrtek. Stav ponechán announced.
+- Plexis je v historickém line-upu, ale není v oficiálním denním rozpisu; zůstává announced, bez potvrzení odehraného setu.
+- Přidáno 8 event-only profilů `01073–01080` a source profil pro seznam zrušených kapel. Čítač band 1080.
