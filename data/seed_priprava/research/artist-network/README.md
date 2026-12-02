@@ -1342,7 +1342,7 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán **Staré pušky festival 2026 (vol. 3)**, 10.–11. 7. 2026, Hlučínská štěrkovna (event 00033, venue 00033). Propojené kapely: The Fialky, Staré pušky, !V.V.Ú., Houba, Driák, Volant, Springless, Bratislavské Dievčatá, Švindl, Jednota Kolín, Dafy and the Rafters, Prinz von Sternberg, Jiří Drtil, Jarek Murin a samostatná Stará Puška.
 - Programové seznamy se rozcházejí: městský archiv, Darkzin a pozdější archiv The Fialky uvádějí odlišná jména (např. Dafy and the Rafters / The Rafters, Jirka Drtil / Pavel Kejba Matěj a další). Varianty zůstávají oddělené, dokud nebude ověřena jejich totožnost.
 - Třetí hrana: Dafy and the Rafters → **Springless + Louty + Dafy and the Rafters**, 30. 10. 2026, Klub 007 Strahov (event 00034, existující venue 00026). Nové profily Springless 00112, Dafy and the Rafters 00113, Prinz von Sternberg 00114, Jiří Drtil 00115, Jarek Murin 00116 a Louty 00117.
-- Zdrojový profil: `source_stare_pusky_network_2026.json`. Čítače: 117 kapel, 33 míst, 34 akcí 2026, 2 turné. Produkční import neproveden.
+- Zdrojový profil: `source_stare_pusky_network_2026.json`. Čítače: 119 kapel, 33 míst, 34 akcí 2026, 2 turné. Produkční import neproveden.
 
 
 ## Historické kořeny Starých pušek – doplnění (2. 12. 2026)
