@@ -1524,3 +1524,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Event `00224`: Punk Floid + Volant, 27. 10. 2022, Melodka Brno (`00127`). Dveře 19:00, Punk Floid 20:30, Volant 21:45, vstupné 200 Kč.
 - Oba eventy mají samostatné source profily. Produkční import neproveden.
 - Další krok: pokračovat dalšími kandidáty z roku 2022; rok 2021 zůstává blokovaný do úplného uzavření 2022.
+
+
+## Fesťák pro Ukrajinu 2022 – Zábřeh (2. 12. 2026)
+
+- Event `00225`: Fesťák pro Ukrajinu (alternativní název Koncert pro Ukrajinu), 22. 3. 2022, Kulturní dům Zábřeh (`00142`), 17:00–24:00, volitelné vstupné 100–400 Kč + dobrovolný příspěvek.
+- Městský zpravodaj Zábřehu uvádí úplný program: O5 a Radeček, Punk Floid, Vlny, Sioux, Atom, A.M.Úlet, Junior Big Band Zábřeh, DJs Wentoline a Hanyss.
+- Vytvořeno osm event-only profilů `00770`–`00777` pro účinkující bez ověřené identity/biografie; všechny zůstávají unclassified a jejich další koncertní historie se nesmí rozšiřovat bez identifikačního důkazu. Punk Floid používá existující profil `00018`.
+- Místo je existující Kulturní dům Zábřeh `00142`; žádná duplicita venue.
+- Stav eventu zůstává unknown, protože program a předkoncertní zprávy neprokazují skutečné odehrání.
+- Source profil: `source_festak_pro_ukrajinu_2022.json`. Produkční import neproveden.
