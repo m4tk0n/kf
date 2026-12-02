@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** Zóna A – 20. výročí `00057` → Princovia `00401` → koncerty 19. 2. 2004 Vagon (`00058`) a 4.–5. 3. 2004 Princovia + Davová Psychóza (`00059`–`00060`). Další pokračování: rozvinout společné koncertní a festivalové vazby Princovia a Davovej Psychózy do třetí hrany, poté navázat dalšími prioritními punkovými kapelami z Pohody a Punk Islandu.
+- **Aktivní větev:** HNF `00402` → Rockfest 1987 (Praha, Palác kultury; doložená fotografická galerie a živá nahrávka) → F.P.B. `00403` (společný účastník Rockfestu 1987) → Punkový parník 6. 7. 1985 (Praha; koncert F.P.B., Plexis a Už jsme doma). HNF na Punkovém parníku nevystupovali; propojení vede přes F.P.B. Další krok: založit a ověřit event Rockfest 1987, doplnit profily spoluúčinkujících a diskografie; poté založit Punkový parník včetně celého dochovaného programu a místního průběhu.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -659,3 +659,14 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Punkgen report popisuje Princovia + Davová Psychóza ve dnech 4.–5. 3. 2004. Vytvořeny eventy `00059` a `00060` a venue Holíčstvo `00049` pro páteční opakování. U čtvrtečního eventu `00059` zůstává město i venue null: nadpis reportu uvádí Svidník/Holíčstvo, ale tělo textu označuje svidnické vystoupení jako páteční opakování a čtvrteční místo neupřesňuje.
 - Nové profily: Brickfield `00400` (identita zatím jen částečně doložena), Princovia `00401`. Existující profily Extip, Zóna A, Slobodná Európa a Davová Psychóza aktualizovány.
 - Kontrola indexů a vazeb: band 401, venue 49, event 60, tour 2. Produkční import neproveden.
+
+
+## Nová větev HNF – zahájení (2. 12. 2026)
+
+- Kořen větve: Hrdinové nové fronty (HNF), nový profil `00402`, klíč `band-hrdinove-nove-fronty-cz`. Profil a zdrojový profil `source_hnf_band_profile.json` byly založeny v seed databázi; čítač kapel je nyní 402.
+- Základní identita ověřena: Jihlava, vznik 1985, původní sestava Petr „Biafra“ Štěpán, Pavel „Naci“ Štěpán a Leoš „Kosťa“ Kostelecký; hlavní období 1985–1988. Předpremiérové vystoupení pod názvem Vylízaný palice v září 1985 je odlišeno od prvních koncertů pod názvem HNF, které Česká televize klade do listopadu 1985.
+- První doložený koncertní uzel: Rockfest 1987, Palác kultury Praha. Archivní galerie Punk.cz obsahuje snímky HNF a zároveň popisky F.P.B., Majklův strýček, Modrý Tanky, Radegast a Zóna A. Zatím jde o doložené účastníky fotografické galerie, nikoli o kompletní line-up festivalu; den a čas vystoupení HNF nejsou ověřeny.
+- Záznam HNF z Rockfestu 1987 vyšel jako `Punk a pogo. Live in Rockfest 87` (PHR Records, LP 2023); jeho katalogový tracklist je propojen v profilu HNF. Diskografie dále obsahuje doložené demosnímky, živé nahrávky a kompilace podle České televize a CzechMusic Database. Úplnost katalogu zůstává otevřená.
+- Navazující hrana přes společného účinkujícího F.P.B.: Punkový parník dne 6. 7. 1985 v Praze. Paměť národa dokládá vystoupení F.P.B., Plexis a Už jsme doma; dále tři skladby odehrál Jogurt BB. Na oficiální pozvánce byl Hluchý telefon, ale kvůli zásahu StB nedorazil. HNF na této akci doloženi nejsou.
+- Dosavadní grafická cesta: `HNF → Rockfest 1987 → F.P.B. → Punkový parník 6. 7. 1985`. Tři hrany od kořene; žádné další koncertní větve nově nalezených kapel se bez samostatného kořene nerozšiřují.
+- Zatím nebyly vytvořeny eventy Rockfest 1987 ani Punkový parník. Před jejich založením se dokončí identifikace celého dochovaného programu, historického místa/areálu a duplicit; neznámé datum Rockfestu se nebude nahrazovat odhadem. HNF profil je uložen, produkční import neproveden.
