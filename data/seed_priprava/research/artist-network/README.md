@@ -1251,3 +1251,13 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Doplněna ověřená diskografie Starých pušek: *Sladkých 11* (2010), *Stálo to za to* (2014) a *Zlatá kolekce 2010–2021* (3×LP). U sólového projektu Stará puška evidována alba z let 2020 a 2024.
 - Použité zdroje: oficiální profily `starepusky.cz/starepusky/` a `starepusky.cz/starapuska/`, Bandzone, Mighty Sounds, CS Music a rozhovor Jakuba Malovaného. Samostatné koncertní vazby nebyly vytvářeny bez kontroly konkrétní identity a doložení účasti.
 - Profily a index byly zapsány do `data/seed_priprava/jsons/band/` a `_index_band.json`. **Produkční import ani nasazení neproběhly.**
+
+
+## Profily historických a současných punkových kapel (2. 12. 2026)
+
+- Rozšířen index z 49 na **58 profilů**. Nově založeny: Inseminační stanice (00050), Slobodná Európa (00051), Zastávka Mileč (00052), Malomocnost prázdnoty (00053), Aqva Silentia (00054), Zeměžluč (00055), Mladé rozlety (00056), Modrý tanky (00057) a Volant (00058).
+- Ověřeny a využity existující profily Znouzectnost (00009) a Driák (00020); Znouzectnost doplněna o aliasy ZNC/Znouze a historický zdroj k návaznosti na Zastávku Mileč. Driák již obsahoval ověřený profil s historií, sestavou a diskografií, proto nebyl duplicitně zakládán.
+- Zvláštní rozlišení identit a období: Zastávka Mileč je samostatná předchůdkyně Znouzectnosti (nikoli její alias); Mladé rozlety měly původní období 1987–1990 a obnovení 2001–2015, přičemž po personální změně v roce 1988 vystupovaly jako Schizofrénia; Malomocnost prázdnoty se po rozpadu v roce 1998 ještě vrátila na turné a pozdější jednotlivá vystoupení.
+- U Modrých tanků zachován doložený tvar názvu **Modrý tanky**. U kapel bez spolehlivě ověřeného města, aktuální sestavy nebo úplné diskografie nebyly údaje domýšleny.
+- Profily využívají oficiální weby, Bandzone, Českou televizi – Bigbít, Projekt Punk, Databázi punku, CS Music a další katalogové či rozhovorové zdroje. Vazby mezi Zastávkou Mileč a Znouzectností, stejně jako koncertní předskokanství Aqva Silentia před Znouzectností, jsou popsány ve zdrojích; nebyly vytvářeny neověřené samostatné koncertní záznamy.
+- Změny jsou uloženy výhradně v `data/seed_priprava/jsons/band/`, v `_index_band.json` a v tomto výzkumném README. **Produkční import ani nasazení neproběhly.**
