@@ -6,17 +6,17 @@
     "root_entity_id": "00514",
     "root_entity_key": "band-fosgen-cz",
     "root_entity_name": "Fosgen / F.O.S.GEN.",
-    "max_depth": 2,
-    "last_completed": "Potvrzeno první konkrétní odehrané vystoupení současné pražské kapely Fosgen / F.O.S.GEN.: protestní hudební happening 18. 9. 2025 na Jižním Městě v Praze, doložený post-event reportáží Anarchistické federace z 24. 9. 2025 a oficiálním harmonogramem jarmarku. Založen event 00163 a dočasná venue 00111; zápisy Fosgen a F.O.S.GEN. potvrzuje prohlášení kapely citované v reportáži.",
-    "next_step": "Pokračovat ověřením skutečného vystoupení F.O.S.GEN. u kandidátů. 7. 11. 2025 Žlutý pes Pardubice: TicketLive potvrzuje, že koncert Davové Psychózy již proběhl, Punkgen uvádí F.O.S.GEN. v line-upu, ale dosud chybí post-event potvrzení jejich konkrétního setu; event zatím nezakládat. Dále 15. 11. 2025 Hospoda Brouk Praha; 21. 2. 2026 Bajkazyl Hradec Králové; 23. 5. 2026 JelenFest Mimoň; 5. 6. 2026 Narozeninoví Marvini Motol; 14.–15. 8. 2026 Vzdor Fest XII Hostašovice; 6. 11. 2026 Last Fuck Off System Generator Party Ostrava. Současně dohledat první přesný koncert 2023, koncerty 2024 a bibliografické údaje/obsah The Punkavec č. 2 a č. 10. U Vzdor Festu je potvrzeno konání festivalu post-event reportem SEE YOU IN HELL, nikoli konkrétní set F.O.S.GEN. Nové eventy zakládat až po potvrzení odehrání; max. 2 hrany."
+    "max_depth": 3,
+    "last_completed": "Opraveny kolize indexů: protestní happening Fosgenu z 18. 9. 2025 má samostatné event ID 00170 a dočasná venue ID 00118; původní ID 00163 zůstává akci Davová psychóza + F.O.S.GEN. v Žlutém psu.",
+    "next_step": "Dohledat další koncertní stopy současného F.O.S.GEN. od roku 2023 a ověřit úplné line-upy/účasti v již uložených oznámených akcích. Nově nalezené oznámené akce ukládat bez čekání na post-event potvrzení; stav účasti vést jako announced. Rozvíjet vazby do hloubky nejvýše 3 hran od kapely 00514; časovou hranici vzniku kontrolovat u každé Band–Event vazby."
   },
   "counts": {
     "bands": 527,
     "last_band_id": "00533",
-    "venues": 111,
-    "last_venue_id": "00111",
-    "events": 163,
-    "last_event_id": "00163",
+    "venues": 118,
+    "last_venue_id": "00118",
+    "events": 164,
+    "last_event_id": "00170",
     "tours": 2,
     "last_tour_id": "00002"
   },
