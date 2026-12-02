@@ -284,5 +284,75 @@
         "evidence": "Jogurt BB zahrál tři skladby."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-masomlejn-bigbit",
+    "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+    "domain": "ceskatelevize.cz",
+    "title": "Masomlejn – BIGBÍT",
+    "source_type": "editorial_music_history",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-masomlejn-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;genres;description;discography",
+        "evidence": "Česká televize dokumentuje vznik Masomlejnu v Havířově v roce 1986, sestavu, styl, koncertní historii a dochované nahrávky."
+      },
+      {
+        "entity_key": "event-masomlejn-live-branky-1986",
+        "entity_type": "event",
+        "field_name": "date;city;bands",
+        "evidence": "ČT uvádí video z koncertu v Brankách u Valmezu z roku 1986."
+      },
+      {
+        "entity_key": "event-mixulas-86-masomlejn",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "ČT uvádí koncertní premiéru na akci Mixuláš v S-klubu Olomouc na konci roku 1986."
+      },
+      {
+        "entity_key": "event-masomlejn-live-89",
+        "entity_type": "event",
+        "field_name": "date;bands",
+        "evidence": "ČT uvádí nahrávku Live 89 s datem 25. 4. 1989; místo konkrétní nahrávky neuvádí."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-burinky2-official-history",
+    "url": "https://www.burinky2.cz/",
+    "domain": "burinky2.cz",
+    "title": "Buřinky II – oficiální historie a koncerty",
+    "source_type": "official_band_history",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-burinky-ii-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;genres;description;discography",
+        "evidence": "Oficiální historie uvádí vznik Knedlíku vzor 58 v Ostravě na konci roku 1987, přejmenování na Buřinky II před prvním koncertem v Žaláku, sestavy, diskografii a druhý koncert v Dolní Lhotě na jaře 1989."
+      },
+      {
+        "entity_key": "band-burinky-iii-cz",
+        "entity_type": "band",
+        "field_name": "identity;period;description",
+        "evidence": "Oficiální historie popisuje přejmenování na Buřinky III kolem roku 2006 a návrat názvu Buřinky II v roce 2025."
+      },
+      {
+        "entity_key": "event-druhy-koncert-burinky-ii-dolni-lhota",
+        "entity_type": "event",
+        "field_name": "period;city;bands",
+        "evidence": "Oficiální historie potvrzuje druhý koncert v Dolní Lhotě na jaře 1989."
+      },
+      {
+        "entity_key": "event-hnf-posledni-koncert-zalak-1988",
+        "entity_type": "event",
+        "field_name": "bands;description",
+        "evidence": "Oficiální historie potvrzuje premiéru Buřinek II v Žaláku jako předskokana Masomlejnu a HNF."
+      }
+    ]
   }
 ]
