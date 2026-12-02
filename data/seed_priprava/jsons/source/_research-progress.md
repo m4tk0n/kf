@@ -280,3 +280,11 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Založeno 11 nových profilů: Born2Drill (00075), Jablko znetvořené lidským faktorem/J.Z.L.F. (00076), Jet8 (00077), 111. Pivní peruť (00078), Psychohlína (00079), Nízká Úroveň (00080), The Cloverhearts (00081), Rumkicks (00082), Total Chaos (00083), The Mistakes (00084) a historický Funus Band (00085). Funus Band a JZLF mají samostatná ID, ale sdílejí identity_id 00076 podle doložené kontinuity. Born2Drill a 111. Pivní peruť jsou propojeny přes baskytaristu Honzu Šinákla; Jet8, Nízká Úroveň a Born2Drill jsou české prioritní kapely, další koncertní historie se rozvíjí pouze jako samostatné kořeny.
 - Event 00025 a venue 00025 jsou zapsány. Event obsahuje všech 22 kapel, pořadí a časy setů; u festivalu je zachován dvoudenní rozsah v description.period. Zdrojový profil `source_izs_kravin_fest_2026.json` obsahuje 8 záznamů a důkazní vazby na všech 22 účinkujících, event a venue.
 - Hloubka větve I.Z.S. → Kravín Fest → J.Z.L.F. → Funus Band = 3 hrany. Z dalších kapel v line-upu se nepokračuje v rámci stejné větve; nové prioritní kapely mají vlastní kořeny. Produkční import neproveden.
+
+
+## Funkce šroubu (2. 12. 2026)
+
+- Založen profil 00086 Funkce šroubu. Ověřeno: Blatná, vznik 1997, hardcore punk/punk rock, první koncert 19. 9. 1997 ve staré škole v Buzicích, původní název Incident a přejmenování na jaře 1998.
+- Doplněna diskografie včetně dema Dobrý den (1999), alb 2003/2005/2009/2017 a reedice 2023. Zdroje: CS MUSIC, Bandzone, Punk Dalik, Fobiazine, Darkzin a Supraphonline.
+- Otevřené vazby: Kašel (kytarista Bafalo a společný první koncert), Fléglův Syndrom (společný první koncert), Kroužek kolečko (Ymrich/Strachy). Historický název Incident vyžaduje ověření veřejného vystupování před založením samostatného profilu.
+- Další koncertní historie zůstává otevřená; Darkzin eviduje více koncertních kandidátů 2023–2027, které je nutné jednotlivě ověřit včetně celého line-upu a venue. Produkční import neproveden.
