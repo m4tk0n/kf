@@ -1552,3 +1552,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00145`: Junior Klub Příbram, Příbram VIII 39, 261 01 Příbram, CZ; událost proběhla na venkovní stage v areálu klubu.
 - Nová prioritní kapela `00778`: Přísun Povolen, Praha, CZ, punk-rock, vznik 2016.
 - Source profil: `source_35_let_ee_2022.json`. Produkční import neproveden.
+
+
+## E!E + Nástroj snahy – Vagon a Sportkemp Orlík (2. 12. 2026)
+
+- Event `00228`: E!E + Nástroj snahy, 12. 3. 2022, Vagon Praha (`00014`). Oficiální archiv E!E uvádí Nástroj snahy jako hosta; časy a vstupné nebyly dohledány. Stav účastí announced.
+- Event `00229`: E!E + Nástroj snahy, 11. 6. 2022, Sportkemp Orlík – Velký Vír (`00146`), 20:00–00:00, vstupné 250 Kč. Archiv proběhlých koncertů Nástroje snahy potvrzuje uskutečnění akce a oba účinkující.
+- Nová prioritní kapela `00779`: Nástroj snahy, Příbram, CZ, schoolpunk, vznik 1993; doplněna diskografie 27 položek podle Bandzone a oficiálního webu.
+- Nové venue `00146`: Sportkemp Orlík – Velký Vír, lokalita Kožlí; adresní katalogy používají různé zápisy, proto není doplněna přesná GPS.
+- Source profily: `source_ee_nastroj_snahy_vagon_2022.json` a `source_ee_nastroj_snahy_sportkemp_2022.json`. Produkční import neproveden.
