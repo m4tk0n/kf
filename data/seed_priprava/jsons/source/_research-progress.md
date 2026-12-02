@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 34 confirmed_performed, 1 not_performed, 30 announced z 65 setů.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav po ověření UK Subs a Los Fastidios: 36 confirmed_performed, 1 not_performed, 28 announced z 65 setů.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -2067,3 +2067,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Aktuální kontrolní součet eventu: **34 confirmed_performed, 1 not_performed (Muerti), 30 announced z 65 setů**.
 - Další krok: pokračovat post-event kontrolou zbývajících 30 oznámených účastí, prioritně Censorshit (`00651`), Záviš (`00026`), Los Fastidios (`00613`) a UK Subs (`00608`). Rok 2021 nezačínat; produkční import neproveden.
 - Zdroj: https://www.youtube.com/watch?v=XECg2JvIcU8.
+
+
+## Fest Pod Parou 2022 – potvrzení UK Subs a Los Fastidios (2. 12. 2026)
+
+- **UK Subs** (`00608`): recenze iREPORTu „Top 15 koncertních zážitků roku 2022“ popisuje autorův osobní zážitek z vystoupení UK Subs na festivalu Pod parou v Trutnově 29. 7. 2022. Účast změněna na `confirmed_performed`; slot podle oficiálního plakátu 21:05, Stage A.
+- **Los Fastidios** (`00613`): živé video „Los Fastidios - Fest Pod Parou 2022“, zveřejněné 21. 8. 2022 kanálem HavranNB, dokládá skutečné vystoupení. Účast změněna na `confirmed_performed`; slot podle oficiálního plakátu 29. 7. 2022 v 18:40, Stage A.
+- Zdroje byly přidány do eventu `00198` a obou kapelních profilů; založeny samostatné source profily `source_uk-subs_fest_pod_parou_2022.json` a `source_los-fastidios_fest_pod_parou_2022.json`.
+- Kontrolní součet eventu `00198`: **36 confirmed_performed, 1 not_performed (Muerti), 28 announced z 65 setů**.
+- Censorshit (`00651`) a Záviš (`00026`) zůstávají `announced`; zatím nebyl nalezen přímý post-event důkaz. Rok 2021 nezačínat; produkční import neproveden.
+- Zdroje: https://www.ireport.cz/clanky/style/top-15-koncertnich-zazitku-roku-2022-redakce-ireport-skveli-green-day-talentovana-dua-lipa-i-stromboli-v-lomu-velka-amerika; https://www.youtube.com/watch?v=Km1b2t25mUA; https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png.
