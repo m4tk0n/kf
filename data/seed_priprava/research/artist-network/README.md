@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Fest Pod Parou 2023 (`00197`) na Bojišti Trutnov (`00138`). Kompletní program 37 účinkujících je propojen; nové profily `00648`–`00667`. Maximální hloubka zůstává 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049` → Fest Pod Parou 2022 (`00198`) na Bojišti Trutnov (`00138`). Finální program 52 setů je propojen; nové profily `00668`–`00686`. Maximální hloubka zůstává 3 hrany.
 >
- > **Navazující pořadí:** individuálně ověřit odehrání dalších 36 kapel na Festu Pod Parou 2023; poté rozšířit koncertní historii nových prioritních CZ/SK kapel Démophobia, Barbar Punk, Paragraf 219, Censorshit a Streetmachine do hloubky 3 hran. Následuje Fest Pod Parou 2022, jehož oficiální programový plakát již byl nalezen.
+ > **Navazující pořadí:** individuálně ověřit odehrání kapel na Festu Pod Parou 2022; poté rozšířit koncertní historii prioritních CZ/SK kapel Censorshit, Streetmachine, Svoloč, Tass, Veselí Koníci, Čertůf Punk, Zkrat, Flashback a Biblbroxx do hloubky 3 hran.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2125,3 +2125,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Nové venue `00138` je samostatné místo na Bojišti v Trutnově; neslučovat s existujícím venue Pod parou v Malesicích `00105`.
 - Aktualizovány typové indexy, čítače, status, checkpoint a zdrojový profil `source_fest-pod-parou-2023.json`. Katalog má 661 kapel/artistů, 138 míst a 197 akcí; nejvyšší ID jsou 00667, 00138 a 00197. Produkční import neproveden.
 - Další větev: oficiální plakát XIX. ročníku FPP 28.–30. 7. 2022 na stejném Bojišti uvádí Censorshit a Streetmachine; navazující průzkum má propojit jejich další koncerty a program festivalu 2022.
+
+
+## Fest Pod Parou 2022 – finální harmonogram (2. 12. 2026)
+
+- Event `00198`, 28.–30. 7. 2022, Bojiště Trutnov (`00138`).
+- Finální harmonogram pořadatele z 30. 6. 2022 obsahuje 52 setů na Stage A/B. Starší lineup listy uvádějí širší seznam; pořadatel 25. 6. oznámil odchod BillyBio a Thalidomide, proto se pro vazby používá finální harmonogram.
+- Všech 52 účinkujících je propojeno. Nové profily `00668`–`00686`; u všech setů je zatím stav `announced` a čeká se na individuální post-event důkaz.
+- Pódium je zachováno v rozšiřujícím poli `bands[].stage`; sety po půlnoci jsou přiřazeny ke skutečnému kalendářnímu dni. Časy konce setů zůstávají null, protože plakát uvádí pouze začátky.
+- Otevřené identity: Out of Control, Prawda, Breakout a Izerbejdžan.
+- Další krok: post-event potvrzení prioritních CZ/SK účinkujících a následně jejich koncertní síť do hloubky 3 hran.
