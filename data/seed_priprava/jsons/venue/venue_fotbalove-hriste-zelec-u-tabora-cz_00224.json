@@ -1,0 +1,45 @@
+{
+  "type": "venue",
+  "id": "00224",
+  "key": "venue-fotbalove-hriste-zelec-u-tabora-cz",
+  "name": "Fotbalové hřiště Želeč u Tábora",
+  "city": "Želeč u Tábora",
+  "country": "CZ",
+  "address": "Fotbalové hřiště, Želeč u Tábora, Česko",
+  "gps": "49.3230626, 14.6536991",
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/footfest-2020-2021-vol-16-/"
+    },
+    {
+      "type": "profile",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/fotbalove-hriste-zelec-u-tabora/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Fotbalové hřiště v Želči u Tábora, kde se konal poslední ročník původního Footfestu v roce 2022."
+  },
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/mista-cesko/fotbalove-hriste-zelec-u-tabora/",
+      "note": "Profil místa uvádí fotbalové hřiště v Želči u Tábora a GPS 49.3230626, 14.6536991; eviduje Footfest 2022.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "gps"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/footfest-2020-2021-vol-16-/",
+      "note": "Archivní detail Footfestu uvádí fotbalové hřiště Želeč u Tábora.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
