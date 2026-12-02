@@ -1,34 +1,68 @@
 {
   "type": "band",
   "id": "00606",
-  "key": "band-baby-secondhand-unknown",
+  "key": "band-baby-secondhand-cz",
   "identity_id": "00606",
   "name": "Baby Secondhand",
-  "aliases": [],
-  "city": null,
-  "country": null,
-  "formed": null,
-  "genres": [],
-  "classification": "unclassified",
-  "urls": [],
+  "aliases": [
+    "Baby Second Hand"
+  ],
+  "city": "Opava",
+  "country": "CZ",
+  "formed": "2012",
+  "genres": [
+    "punk-rock",
+    "kabaret punk"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/babysecondhand"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/babysecondhand"
+    }
+  ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Název Baby Secondhand je uveden v programu Prasofestu 2024. Další identifikační a profilové údaje zatím nebyly v této výzkumné větvi doplňovány."
+    "period": "2012–nejméně 2024",
+    "text": "Opavská punk-rocková kapela založená Bartem (Bártem) v roce 2012 po přerušení činnosti Proti Směru. Hudebně vychází z melodického punk rocku a inspirací Ramones, Misfits, The Damned a Social Distortion; vlastní živou prezentaci označuje jako kabaret punk. Původní sestavu tvořili Bart, Béďa, Bekus a Luigi; v roce 2014 se členkami/členy koncertní sestavy stali také Zuzka (klávesy a doprovodný zpěv) a Had (doprovodný zpěv, tamburína, uvaděč). Luigi koncem roku 2014 odešel do zahraničí a nahradil jej kytarista Petr Šonaj. V roce 2019 odešla zpěvačka Zuzka a nastoupila Pája, která tvoří frontmanskou dvojici s Bartem. Zdeny Šponar ze Starých Pušek hostoval na saxofon v nahrávce „V Síti“. Baby Secondhand je samostatná kapela; personální a historická návaznost na Proti Směru neznamená totožnost kapel."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    "2014 - Střepy - CD",
+    "2017 - Jmelí - singl",
+    "2019 - To! - singl",
+    "2020 - V Zrcadlech - CD"
+  ],
   "sources": [
     {
+      "url": "https://bandzone.cz/babysecondhand?at=info",
+      "note": "Oficiální profil kapely: město Opava, žánr punk-rock, vznik v roce 2012, historie sestavy, změny členů, koncertní činnost a diskografie."
+    },
+    {
+      "url": "https://www.tattoo-silesia.com/kapela-baby-secondhand-zpatky-na-tattoo-session-silesia/",
+      "note": "Pořadatel Tattoo Session Silesia potvrzuje opavský původ, činnost od roku 2012, alba Střepy (2014) a V Zrcadlech (2020), zakladatele Barta, bubeníka Bekuse a zpěvačku Páju; kapela sama používá označení kabaret punk."
+    },
+    {
+      "url": "https://www.ostravan.cz/61839/medialni-dezinformace-jsou-velke-zlo-lide-jim-veri-a-stavaji-se-z-nich-ovce-rika-bart-z-kapely-baby-secondhand/",
+      "note": "Rozhovor s Bartem z 18. 1. 2020 popisuje vztah Baby Secondhand a Proti Směru jako samostatných kapel s odlišnými muzikanty; avizuje koncerty 28. 2. 2020 v S-klubu Olomouc a 21. 3. 2020 v Barráku Ostrava, jejich odehrání není tímto zdrojem potvrzeno."
+    },
+    {
       "url": "https://ludek.blovsky.cz/prasofest-vol-11-dva-dny-plne-muziky-a-skvele-atmosfery-19-a-20-7-2024",
-      "note": "Reportáž a fotoreportáž z Prasofestu 2024 uvádí kapelu mezi účinkujícími."
+      "note": "Post-event reportáž a fotogalerie potvrzuje vystoupení Baby Secondhand na Prasofestu 20. 7. 2024."
     }
   ],
   "status": "pending",
-  "confidence": 0.55,
-  "verification_level": "event_listing_only",
+  "confidence": 0.97,
+  "verification_level": "band_profile_and_post_event_sources",
   "checked_at": "2026-12-02",
   "notes": [
-    "Doložena účast v programu Prasofestu 2024; profilové údaje neodvozovat z názvu."
+    "Profil 00606 byl původně pouze event-only záznam z Prasofestu 2024; nyní je identita potvrzena jako opavská kapela založená roku 2012.",
+    "První koncert není určen přesným datem; rok založení 2012 není automaticky považován za datum prvního vystoupení.",
+    "Oficiální web mimo Bandzone a ověřené kontaktní údaje nebyly dohledány.",
+    "Dva koncerty avizované pro únor a březen 2020 jsou zatím pouze oznámené; vzhledem k následnému covidovému omezení nelze předpokládat, že proběhly."
   ]
 }
