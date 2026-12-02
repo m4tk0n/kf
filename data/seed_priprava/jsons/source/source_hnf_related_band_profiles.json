@@ -1132,5 +1132,155 @@
         "evidence": "Split album s Ošklidem, Panton, 1992; katalog uvádí LP, CD a MC."
       }
     ]
+  },
+  {
+    "type": "source",
+    "key": "source-laura-first-concert-1986",
+    "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000436&option=com_mdictionary&task=record.record_detail",
+    "domain": "slovnik.ceskyhudebnislovnik.cz",
+    "title": "Laura a její tygři – první koncert 15. 1. 1986",
+    "source_type": "music_lexicon",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-laura-a-jeji-tygri-cz",
+        "entity_type": "band",
+        "field_name": "first_concert;concert_history;description",
+        "evidence": "Lexikon uvádí první koncert skupiny 15. 1. 1986 v Mostě a založení v Neprakta klubu na konci roku 1985."
+      },
+      {
+        "entity_key": "event-laura-prvni-koncert-most-1986",
+        "entity_type": "event",
+        "field_name": "date_from;city;bands",
+        "evidence": "Potvrzuje datum 15. 1. 1986, město Most a první koncert Laury a jejích tygrů."
+      },
+      {
+        "entity_key": "venue-neprakta-klub-most-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;description",
+        "evidence": "Potvrzuje Neprakta klub v Mostě jako místo založení kapely; neříká, že se tam konal první koncert."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-hudba-praha-first-concert-1984",
+    "url": "https://news.headliner.cz/novinky/story-hudba-praha-zrozeni-hadky-i-budoucnost-jedne-legendy",
+    "domain": "news.headliner.cz",
+    "title": "Hudba Praha – první koncert v Junior klubu Na Chmelnici",
+    "source_type": "oral_history_interview",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-hudba-praha-cz",
+        "entity_type": "band",
+        "field_name": "first_concert;concert_history",
+        "evidence": "Rozhovor uvádí první vystoupení Hudby Praha v Junior klubu Na Chmelnici v květnu 1984."
+      },
+      {
+        "entity_key": "event-hudba-praha-prvni-koncert-na-chmelnici-1984",
+        "entity_type": "event",
+        "field_name": "period;city;venue_key;bands",
+        "evidence": "Potvrzuje období květen 1984, místo Junior klub Na Chmelnici a účast Hudby Praha."
+      },
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha-cz",
+        "entity_type": "venue",
+        "field_name": "concert_history",
+        "evidence": "Dokládá vystoupení Hudby Praha v tomto klubu v květnu 1984."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-precedens-first-concert-1982",
+    "url": "https://www.idnes.cz/kultura/hudba/rany-precedens-komplet-cd.A131125_134333_hudba_ob",
+    "domain": "idnes.cz",
+    "title": "Precedens – první koncert v dubnu 1982",
+    "source_type": "interview_and_music_history",
+    "reliability": "secondary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "band-precedens-cz",
+        "entity_type": "band",
+        "field_name": "first_concert;concert_history",
+        "evidence": "Článek uvádí první koncert Precedens v dubnu 1982."
+      },
+      {
+        "entity_key": "event-precedens-prvni-koncert-1982",
+        "entity_type": "event",
+        "field_name": "period;bands",
+        "evidence": "Potvrzuje měsíc duben a rok 1982; město ani venue neuvádí."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-junior-klub-na-chmelnici-official-history",
+    "url": "https://www.palacakropolis.cz/work/22923?no=98",
+    "domain": "palacakropolis.cz",
+    "title": "Junior klub Na Chmelnici – oficiální archiv",
+    "source_type": "official_venue_history",
+    "reliability": "primary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "venue-junior-klub-na-chmelnici-praha-cz",
+        "entity_type": "venue",
+        "field_name": "name;city;address;period;description",
+        "evidence": "Oficiální archiv uvádí adresu Koněvova 219, Praha 3, a provoz původní lokality od prosince 1980 do konce prosince 1995."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-neprakta-club-current-listing",
+    "url": "https://www.sas-most.cz/neprakta-klub/",
+    "domain": "sas-most.cz",
+    "title": "Neprakta klub – současný profil",
+    "source_type": "official_current_venue_listing",
+    "reliability": "primary",
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "page_excerpt": null,
+    "notes": null,
+    "links": [
+      {
+        "entity_key": "venue-neprakta-klub-most-cz",
+        "entity_type": "venue",
+        "field_name": "name;city",
+        "evidence": "Současný profil uvádí Neprakta klub v Mostě a adresu Zdeňka Fibicha 2832/46; totožnost s historickým klubem z roku 1985 není ověřena."
+      }
+    ]
   }
 ]
