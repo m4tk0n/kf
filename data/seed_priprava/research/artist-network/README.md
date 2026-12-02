@@ -2496,3 +2496,15 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oficiální kalendář MC Fabrika označuje koncert XIII. století z 2. 12. 2023 jako přesunutý na 3. 2. 2024. Pro rok 2023 proto nebyl založen event; únorový termín je úkolem pro průchod rokem 2024.
 - Zůstávají otevřené kandidáty 20. 5. CK Wiatrak Zabrze, 9.–10. 6. Dny Ježka, 14.–15. 7. Vltavotýnské slavnosti, 15. 7. Festival malých pivovarů Jihlavska, 29. 7. Ostrava v plamenech, 4. 8. SudRock Fest, 19. 8. NB.foot fest a 16. 9. Tolenstein fest.
 - Hloubka nejvýše 3 hrany; roky 2019–2022 vynechat; produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – další potvrzené účasti (2. 12. 2026)
+
+- **Bermudskéj Kvádr** (`00036`): individuální archiv Darkzin „Reporty z událostí“ uvádí Fest Pod Parou 2022 mezi odehranými akcemi kapely. Potvrzený slot podle oficiálního harmonogramu: 29. 7. 2022, 23:30, Stage B.
+- **Tass** (`00675`): gigografie Festivaly.eu v sekci uskutečněných koncertů uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Trutnov. Slot: 29. 7. 2022, 14:30, Stage B.
+- **Zputnik** (`00128`): individuální archiv Darkzin „Shlédnuté kapely“ uvádí Fest Pod Parou 2022 mezi odehranými akcemi. Slot: 30. 7. 2022, 13:30, Stage B.
+- Účasti byly změněny na `confirmed_performed`; důkazy byly doplněny do profilů kapel a eventu `00198`. Pro každou kapelu byl založen samostatný source profil.
+- Kontrolní přepočet kompletního pole `bands[]`: **25 confirmed_performed, 1 not_performed, 26 announced** (celkem 52). Tento součet nahrazuje starší neaktuální dílčí součty v předchozích poznámkách.
+- Staré pušky (`00049`) a Censorshit (`00651`) zůstávají `announced`; zatím nebyl nalezen individuální post-event důkaz. Chybějící položka v externí gigografii sama o sobě neprokazuje neúčast.
+- Zdroje: https://ostravskymajales2023.darkzin.cz/shlednute-kapely/bermudskej-kvadr/; https://festivaly.eu/pl/artysci/tass/2112; https://collaborate.darkzin.cz/shlednute-kapely/zputnik/; https://podparou.cz/novinky/detail/id/2377.
+- Další krok: pokračovat ověřováním zbývajících účastí `announced` v eventu `00198`, přednostně Staré pušky a Censorshit. Rok 2021 nezačínat; produkční import neproveden.
