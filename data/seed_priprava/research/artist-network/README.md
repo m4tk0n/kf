@@ -2729,3 +2729,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Založeny profily `00905` Waltari (FI), `00906` Redzed (CZ), `00907` Mucha (CZ) a `00908` Mutanti hledaj východisko (CZ). Existující Gaia Mesiah `00788` a XIII. století `00810` znovu použity a doplněny o zdroj.
 - Všech šest účastí zůstává announced; individuální post-event potvrzení nebylo nalezeno. Zdroje: https://gregorymanagement.cz/project/gregoryfest-2024/; https://buyer-api.darkzin.cz/archiv-probehlych-akci/gregory-fest-2024/; https://www.mestohudby.cz/zpravodajstvi/gregoryfest-2024-monkey-business-j-a-r-a-dalsi.
 - Čítače: band 908, venue 185, event 287, tour 5. Produkční import neproveden.
+
+
+## XIII. století – náhradní koncert Brno (19. 4. 2025)
+
+- Založen event `00288`: **XIII. Století – Brno 2025**, 19. 4. 2025 od 20:30, Metro Music Bar (existující venue `00017`). Vstupné 300 Kč stání / 350 Kč / 400 Kč sezení.
+- Jde o náhradní termín původního koncertu 2. 11. 2024, který Metro Music Bar výslovně přesunul pro nemoc. Event `00284` zůstává samostatně evidován jako postponed; nový termín je samostatný event `00288`.
+- Oficiální stránka klubu, GoOut/ČT a archivní detail Darkzin potvrzují datum, místo a začátek 20:30. Individuální post-event důkaz odehrání nebyl nalezen; účast XIII. století zůstává announced.
+- Zdroje: https://www.metromusic.cz/program/xiii-stoleti-6/; https://www.mestohudby.cz/calendar/metro-music-bar/event-26760; https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-brno-2025/.
+- Čítače: band 908, venue 185, event 288, tour 5. Produkční import neproveden.
+- Další krok: kompletní průchod koncertním archivem XIII. století za rok 2025.
