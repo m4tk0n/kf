@@ -263,3 +263,11 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Event `00320` má nyní kompletní line-up čtyř profilově propojených kapel: Black And Blue, Baby Secondhand, Dezert of the Day a Vole!.
 - Event `00319` má nyní propojené Black And Blue a Baby Secondhand; účinkující Boy zůstává bez profilu, protože nebyl jednoznačně rozlišen.
 - Aktualizovány index kapel, čítače, oba eventy, profil Baby Secondhand a checkpoint. Stav katalogu: 979 kapel, 201 míst, 321 akcí, 5 turné. Produkční import neproveden.
+
+
+## 2. 12. 2026 – Baby Secondhand – zrušený koncert v Jeseníku 2015
+
+- Bandzone archiv uvádí plánovaný koncert Baby Secondhand + Upside Down!cz v Jeseníku dne 6. 6. 2015 ve 21:20 a výslovně jej označuje `Zrušeno`.
+- Založen event `00322` se stavem `cancelled`; obě kapely mají účast `cancelled`. Není evidován jako odehraný koncert a nebylo založeno místo, protože přesný klub/venue není uveden.
+- Přidán zdroj `source-baby-secondhand-jesenik-cancelled-2015.json`; aktualizovány event index 2015, čítač, profil Baby Secondhand a checkpoint.
+- Stav katalogu: 979 kapel, 201 míst, 322 akcí, 5 turné. Produkční import neproveden.
