@@ -1,0 +1,65 @@
+{
+  "type": "band",
+  "id": "00966",
+  "key": "band-kapriola-cz",
+  "identity_id": "00966",
+  "name": "Kapriola",
+  "aliases": [],
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2001,
+  "genres": [
+    "rock metal",
+    "metal"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://kapriola.cz/"
+    }
+  ],
+  "website_url": "https://kapriola.cz/",
+  "logo_url": null,
+  "description": {
+    "period": "2001–současnost",
+    "text": "Moravská, původně čistě ženská rockmetalová kapela z Ostravy. Zformovala se kolem roku 2001 na ostravské konzervatoři; první demo vzniklo 2003 a debutové album I vrakoviště má svůj půvab vyšlo 2004. Následovala alba Monday (2009), Evoluce (2012), EGO (2013) a Na konci přijde začátek (2016)."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://kapriola.cz/",
+      "note": "Moravská, původně čistě ženská rockmetalová kapela z Ostravy. Zformovala se kolem roku 2001 na ostravské konzervatoři; první demo vzniklo 2003 a debutové album I vrakoviště má svůj půvab vyšlo 2004. Následovala alba Monday (2009), Evoluce (2012), EGO (2013) a Na konci přijde začátek (2016).",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "description",
+        "genres",
+        "formed"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/554519-opava-stribrne-jezero-holba-rock-na-grilu-2025",
+      "note": "Bandzone uvádí Kapriola v programu Holba Rock na grilu 2025.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iawNG7VfNtE",
+      "note": "Oficiální aftermovie Radio Čas Rock uvádí Kapriola mezi kapelami, které na festivalu skutečně hrály.",
+      "role": "primary",
+      "supports": [
+        "concert_history"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "artist_profile_and_official_festival_aftermovie",
+  "checked_at": "2026-12-02",
+  "notes": []
+}
