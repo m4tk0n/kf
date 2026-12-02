@@ -188,3 +188,27 @@ Všechny změny zůstávají pouze v `data/seed_priprava/`; produkční import n
 - Hloubka větve Deratizéři → zastávka DERATIZAČNÍ ZOO TOUR → další zastávky stejného turné je nejvýše 3 hrany. Dál se z těchto zastávek nepokračuje bez založení samostatné větve od nové prioritní kapely.
 - MACHI 50 je propojeno s již existujícími profily čtyř kapel; jeho další vazby jsou otevřenou větví.
 - Kontrola před zápisem: původní eventy 00001–00012, původní venue 00001–00012 a kapely 00001–00008 zachovány; nová ID navazují na čítače. Produkční import neproveden.
+
+
+## Upside Down!cz Fest no.2 – rozšíření z větve MACHI 50 (2. 12. 2026)
+
+- Ověřena akce 17. 10. 2026 od 12:00 v Music clubu Kotelna, Litomyšl; event ID `00019`, venue ID `00019`.
+- Místo: Kpt. Jaroše 1129, 570 01 Litomyšl; GPS podle regionálního turistického katalogu.
+- Vstupné: 500 Kč v předprodeji, 580 Kč na místě.
+- Městský kalendář a regionální turistický portál uvádějí devět kapel: Znouzectnost, Vision Days, Proti Směru, Tragedis, !V.V.Ú., Nežfaleš, Existence nové doby, Sex Deviants a I.Z.S. Informační centrum Litomyšl a další festivalové přehledy uvádějí také Upside Down!cz; v eventu je proto deset účinkujících a rozdíl zdrojů je zachován.
+- Nové profily: 00009 Znouzectnost, 00010 Upside Down!cz, 00011 Vision Days, 00012 Proti Směru, 00013 Tragedis, 00014 !V.V.Ú., 00015 Existence nové doby, 00016 Sex Deviants, 00017 I.Z.S. Nežfaleš je propojena se stávajícím profilem 00004.
+- Profily jsou založeny bez pole `members`; dostupné údaje o členech jsou v `description.text`. Diskografie obsahuje ověřené položky, ale některé katalogy vyžadují další audit.
+- Nový source profil: `jsons/source/source_upside_down_fest_2026.json` (18 záznamů).
+- Aktualizovány typové indexy kapel, míst a akcí, čítače a tento checkpoint. Nové čítače: band 17, venue 19, event 19, tour 2.
+- Hloubka větve MACHI 50 → Nežfaleš → Upside Down!cz Fest → další kapely nepřekračuje tři hrany. Nové prioritní kapely mohou být samostatnými výchozími body. Produkční import nebyl proveden.
+
+### Otevřené body
+- Provést úplný audit diskografií nových kapel; zejména I.Z.S., Proti Směru, !V.V.Ú. a Existence nové doby potřebují doplnit katalogy.
+- U Znouzectnosti ověřit reedice, další živé nahrávky a kompilace.
+- U Sex Deviants vyjasnit rozdíl v katalogových letech/počtu alb; Bandzone uvádí jedno demo a šest studiových alb, katalogy uvádějí další položky.
+- U Tragedis doplnit rok vzniku a historii sestavy.
+- U Proti Směru doplnit úplnou historii z oficiálního historického videa a diskografii.
+- Ověřit oficiální zobrazovaný název prostoru (Music Club Kotelna / MC Kotelna).
+
+## Další konkrétní krok
+Pokračovat úplným auditem diskografií a profilů devíti nových prioritních kapel. Poté založit samostatné koncertní výzkumné větve podle limitu tří hran. Následně navázat na doložené koncerty Nežfaleš s Houbou: 3. 10. 2026 Liberec – Bunkr; 6. 11. 2026 Znojmo – Gogo; 7. 11. 2026 Praha – Rock Café. Před zápisem ověřit duplicity v indexech.
