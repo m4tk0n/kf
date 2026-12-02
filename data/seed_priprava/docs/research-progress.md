@@ -254,3 +254,12 @@ Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „M
 - Přidán zdrojový soubor `source-baby-secondhand-concerts-2016-2017.json`; aktualizovány indexy kapel, míst a eventů 2016/2017, čítače, profil Baby Secondhand a checkpoint.
 - Stav katalogu: 976 kapel, 201 míst, 321 akcí, 5 turné. Produkční import neproveden.
 - Další krok: prověřit announced koncerty 2016–2017, identifikovat zbývající účinkující a dohledat koncerty 2012–2013.
+
+
+## 2. 12. 2026 – Baby Secondhand – dokončení line-upu Buben 2017 a Sokolík 2016
+
+- Identifikována a založena kapela Black And Blue `00977` (Frýdek-Místek, punk, aktivní od 2009; profil Bandzone uvádí sestavu a diskografii). Propojena s koncertem Sokolík 4. 11. 2016 (`00319`) a Buben 3. 3. 2017 (`00320`).
+- Identifikována a založena kapela Dezert of the Day `00978` (Praha, punk-rock; album Náš punk 2016 a Život je párty 2019) a Vole! `00979` (Praha, punk/hardcore, vznik 2016). Obě propojeny s eventem Buben 3. 3. 2017 (`00320`).
+- Event `00320` má nyní kompletní line-up čtyř profilově propojených kapel: Black And Blue, Baby Secondhand, Dezert of the Day a Vole!.
+- Event `00319` má nyní propojené Black And Blue a Baby Secondhand; účinkující Boy zůstává bez profilu, protože nebyl jednoznačně rozlišen.
+- Aktualizovány index kapel, čítače, oba eventy, profil Baby Secondhand a checkpoint. Stav katalogu: 979 kapel, 201 míst, 321 akcí, 5 turné. Produkční import neproveden.
