@@ -435,3 +435,12 @@ Po doplnění eventů `00323` (2. 2. Litomyšl) a `00324` (7. 5. Praha-Modrá Vo
 - Založen event 00334 a source soubor source-prasakuv-gauc-garagefest-2015.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2015, index míst a čítače.
 - Počet kapel 981, míst 208, akcí 334, turné 5. Produkční import neproveden.
 - Další otevřené body: přesný termín narozeninového prvního vystoupení Prasákova Gauče na podzim 2014; ověřit, zda kapela skutečně vystoupila na GarageFestu 2015.
+
+
+### 2. 12. 2026 – Třetí hrana přes Prasákův Gauč – Garagefest 2016
+
+- Nový event 00335: Garagefest Kolín, 19. 11. 2016. Archiv proběhlých koncertů RV4 uvádí festival, místo, datum a Prasákův Gauč v line-upu spolu s the Oxx, Blank Out, Kazisvět, KriminalRoman, VPV, Ficken Leben, Komplex Viny a Bermudským Kvá­drem.
+- Event je veden jako occurred na základě archivu minulých koncertů; účast Prasákova Gauče zůstává listed, protože nebyl nalezen samostatný zpětný report nebo fotografie jeho konkrétního setu.
+- Použito existující místo Garagefest – garážová kolonie, Kolín 00208; přesná adresa a GPS pro ročník 2016 nebyly ověřeny.
+- Založen event 00335 a source soubor source-prasakuv-gauc-garagefest-2016.json. Aktualizovány profil Prasákův Gauč 00981, index eventů 2016 a čítač akcí.
+- Počet kapel 981, míst 208, akcí 335, turné 5. Produkční import neproveden.
