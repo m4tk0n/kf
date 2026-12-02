@@ -2,7 +2,7 @@
   "type": "event",
   "id": "00185",
   "tour_id": "00003",
-  "key": "event-stary-nez-tour-2025-2025-12-13-jesenik",
+  "key": "event-stary-nez-tour-jesenik-2025-12-13",
   "name": "STARÝ NEŽ tour 2025 – Jeseník",
   "event_type": "concert",
   "date": "2025-12-13",
@@ -63,6 +63,14 @@
         "venue_key",
         "bands",
         "event_status"
+      ]
+    },
+    {
+      "url": "https://www.mlynice.eu/kontakt/",
+      "note": "Zdroj potvrzuje identitu prostoru a jeho adresu; místo odpovídá názvu klubu uvedenému u zastávky v oficiálním archivu Nežfaleš.",
+      "role": "primary",
+      "supports": [
+        "venue_key"
       ]
     }
   ],
