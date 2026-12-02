@@ -2,20 +2,20 @@
   "schema_version": 1,
   "updated_at": "2026-12-02",
   "active_branch": {
-    "root_entity_type": "band",
-    "root_entity_id": "00716",
-    "root_entity_key": "band-catastrofy-sk",
-    "root_entity_name": "Catastrofy",
+    "root_entity_type": "event",
+    "root_entity_id": "00200",
+    "root_entity_key": "event-brnenecfest-2024-xxiii-brnenec-2024-06-22",
+    "root_entity_name": "Brněnecfest 2024–2026",
     "max_depth": 3,
-    "last_completed": "Ověřena identita, původ, město, žánr, historie a diskografie Catastrofy; doplněn profil 00716 a zdrojový profil se 7 prameny. První koncert je znám pouze přibližně (konec června 2006), bez přesného dne a místa. Produkční import neproveden."
+    "last_completed": "Založen event Brněnecfest XXIII 2024 (00200), doplněny existující ročníky XXIV 2025 (00189) a XXV 2026 (00001), opraveny chybné band ID vazby v 2026 a doplněn profil Jaksi Taksi (00739). Areál propojen přes existující venue 00001. Produkční import neproveden."
   },
   "counts": {
-    "bands": 732,
-    "last_band_id": "00738",
+    "bands": 733,
+    "last_band_id": "00739",
     "venues": 139,
     "last_venue_id": "00139",
-    "events": 199,
-    "last_event_id": "00199",
+    "events": 200,
+    "last_event_id": "00200",
     "tours": 3,
     "last_tour_id": "00003"
   },
@@ -59,7 +59,11 @@
     "Mighty Sounds 2023: Rogers je ve finálním PDF uveden 23. 6. 17:15–18:05, ale scéna není v dostupném textovém výpisu určena a roční zpráva set neuvádí.",
     "Catastrofy 00716: přesný den a venue prvního koncertu na konci června 2006 nejsou doloženy.",
     "Catastrofy 00716: ověřit post-event účast na Mighty Sounds 2023; festivalový program dokládá plánované zařazení, nikoli odehrání.",
-    "Catastrofy 00716: turné 20 rokov apokalypsy (9 zastávek, 28. 3.–17. 5. 2025) – ověřit jednotlivé eventy, úplný program a skutečné odehrání."
+    "Catastrofy 00716: turné 20 rokov apokalypsy (9 zastávek, 28. 3.–17. 5. 2025) – ověřit jednotlivé eventy, úplný program a skutečné odehrání.",
+    "Brněnecfest 2024: Banda (band-banda-cz, Chrudim) je přiřazena podle Bandzone identity; ověřit, zda šlo o stejnou kapelu v úplném programu a zda má post-event důkaz.",
+    "Brněnecfest 2025: alternativní archivní program uvádí Muerti místo VHS; není doloženo, zda šlo o změnu, náhradu nebo chybu v jedné verzi. Obě položky zůstávají announced.",
+    "Brněnecfest 2026: finální tisková zpráva z 16. 6. 2026 uvádí Inseminační stanici na 08:55, VHS na 12:40 a Volant v 15:45; archivní verze a archiv The Fialky uvádějí VHS na začátku a Houba v 15:45 bez Volantu. Programový rozpor zůstává otevřen.",
+    "Brněnecfest 2024–2026: individuálně potvrzeno odehrání jen u kapel s konkrétním post-event archivem; ostatní účasti zůstávají announced, i když je festival jako celek potvrzen jako proběhlý."
   ],
-  "next_step": "Zpracovat devět zastávek doloženého turné Catastrofy 20 rokov apokalypsy 2025, ověřit venues, další účinkující a post-event důkazy; poté pokračovat turné Catastrofy & ČAD 2024 a další koncertní sítí do hloubky nejvýše 3 hran."
+  "next_step": "Dokončit individuální post-event ověření prioritních CZ kapel z Brněnecfestu 2024–2026 a jejich další koncertní vazby do hloubky nejvýše 3 hran; přednostně Jaksi Taksi (nový profil 00739), SPS, Nežfaleš, Vision Days, Driák, Inseminační stanice a E!E."
 }
