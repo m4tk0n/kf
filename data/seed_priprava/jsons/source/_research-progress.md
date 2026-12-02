@@ -1879,3 +1879,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Staré pušky (00049) a Censorshit (00651) zůstávají neověřené. U Starých pušek se nepodařilo najít odpovídající záznam v jejich dohledané gigografii; Censorshit je doložen v programu, nikoli dosud post-event důkazem.
 - Zdroje: pořadatel – https://podparou.cz/novinky/detail/id/2382 (27. 7. 2022, 23:04); oficiální archiv Volantu – https://www.volant.cz/html/archiv.php?rok=&ukaz=koncerty; konečný harmonogram – https://podparou.cz/novinky/detail/id/2377.
 - Produkční import neproveden; ročník 2022 zůstává otevřený.
+
+
+## Fest Pod Parou 2022 – další potvrzené sety (2. 12. 2026)
+
+- Oficiální seznam odehraných koncertů Nežfaleš uvádí 30. 7. 2022, Trutnov, Bojiště, Pod Parou 2022. Účast kapely 00004 je potvrzena jako confirmed_performed.
+- Gigografie Festivaly.eu v sekci uskutečněných koncertů uvádí Zatrest na Festu Pod Parou 2022, 28.–30. 7. 2022, Bojiště Trutnov. Účast kapely 00216 je potvrzena jako confirmed_performed.
+- Stav eventu 00198: 8 z 52 vystoupení potvrzeno jako odehraná, 1 doloženě neodehrané (Muerti) a 43 stále announced bez individuálního post-event potvrzení.
+- Zdroje: https://www.nezfales.cz/odehrane-koncerty/; https://festivaly.eu/fr/artistes/zatrest/2111/evenements-passes.
+- Produkční import neproveden; ročník 2022 zůstává otevřený.
