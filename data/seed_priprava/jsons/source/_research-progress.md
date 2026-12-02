@@ -1561,3 +1561,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nová prioritní kapela `00779`: Nástroj snahy, Příbram, CZ, schoolpunk, vznik 1993; doplněna diskografie 27 položek podle Bandzone a oficiálního webu.
 - Nové venue `00146`: Sportkemp Orlík – Velký Vír, lokalita Kožlí; adresní katalogy používají různé zápisy, proto není doplněna přesná GPS.
 - Source profily: `source_ee_nastroj_snahy_vagon_2022.json` a `source_ee_nastroj_snahy_sportkemp_2022.json`. Produkční import neproveden.
+
+
+## Punk Rock Night Harrach off – Harrachov (2. 12. 2026)
+
+- Event `00230`: Punk Rock Night Harrach off, 5. 2. 2022, Sklářská chalupa, Harrachov (`00147`).
+- Archivy E!E a Volantu uvádějí Volant, E!E a Veselé Koníky; oficiální archiv odehraných koncertů The Fialky uvádí stejný den a stejné místo. Line-up propojen se čtyřmi existujícími profily.
+- Volant uvádí vlastní set od 18:00; archiv E!E uvádí čas akce 20:00–23:55. Rozdílné údaje jsou zachovány jako samostatné důkazy.
+- Nové venue `00147`: Sklářská chalupa, Harrachov 416, 512 46 Harrachov, GPS 50.7768258, 15.4217838; ověřeno oficiálním webem a katalogy.
+- Event je označen occurred na základě archivů odehraných koncertů kapel.
+- Source profil: `source_punk_rock_night_harrachov_2022.json`. Produkční import neproveden.
