@@ -2,7 +2,7 @@
   "type": "band",
   "id": "00983",
   "key": "band-t-bone-event-only-melodka-2022",
-  "identity_id": "00983",
+  "identity_id": "00046",
   "name": "T-Bone",
   "aliases": [],
   "city": null,
@@ -21,7 +21,7 @@
   "logo_url": null,
   "description": {
     "period": null,
-    "text": "Event-only profil účinkujícího T-Bone uvedeného jako support koncertu Plexis na Melodce v Brně dne 12. 5. 2022. Totožnost není zatím ověřena. Neslučovat se stávajícím profilem T-Bone 00046 (Žďár nad Sázavou, metal/rock), protože dostupné zdroje neprokazují, že jde o stejnou kapelu."
+    "text": "Původně vytvořený event-only záznam T-Bone pro koncert Plexis na Melodce 12. 5. 2022. Následným ověřením bylo zjištěno, že program odkazuje na existující kapelu T-Bone ze Žďáru nad Sázavou, profil 00046. Tento soubor zůstává pouze jako auditní stopa a nesmí být používán jako samostatná kapela."
   },
   "first_concert": null,
   "discography": [],
@@ -36,11 +36,12 @@
       ]
     }
   ],
-  "status": "pending",
+  "status": "superseded_duplicate",
   "confidence": 0.55,
   "verification_level": "event_listing_only",
   "checked_at": "2026-12-02",
   "notes": [
-    "Identita neověřena; samostatný event-only profil kvůli kolizi názvu T-Bone."
+    "Identita neověřena; samostatný event-only profil kvůli kolizi názvu T-Bone.",
+    "Záznam byl nahrazen vazbou na band-t-bone-cz (00046); ponechán pouze kvůli dohledatelnosti, z indexu odstraněn."
   ]
 }
