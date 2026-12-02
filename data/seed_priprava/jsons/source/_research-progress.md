@@ -1495,3 +1495,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Nové venue `00142`: Kulturní dům Zábřeh, Československé armády 835/1, 789 01 Zábřeh; provozovatel Zábřežská kulturní, s.r.o. Adresa doložena dokumentem provozovatele.
 - Účasti zůstávají announced; programové zdroje zatím nedokládají individuální odehrání.
 - Source profil: `source_fest_jak_pest_2022_zabreh.json`. Produkční import neproveden.
+
+
+## Za koule punk fest 2022 – Praha (2. 12. 2026)
+
+- Event `00220`: Za koule punk fest 2022, 23. 6. 2022, Music Club Modrá Vopice, Praha (`00022`).
+- Oficiální stránka Punk Floid uvádí osm účinkujících: Punk Floid, The Fialky, E!E, Volant, Houba, Kohout plaší smrt, Blank Out a Supertesla. Přesné časy setů nejsou uvedeny.
+- Všech osm účinkujících má existující profily; použito existující venue `00022`.
+- Účasti zůstávají announced; chybí individuální post-event potvrzení.
+- Source profil: `source_za_koule_punk_fest_2022.json`. Produkční import neproveden.
