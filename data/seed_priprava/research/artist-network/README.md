@@ -2548,3 +2548,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální event `00198`: 65 setů; 30 `confirmed_performed`, 1 `not_performed` (Muerti), 34 `announced`. Produkční import neproveden.
 - Další krok: post-event ověřování 34 zbývajících oznámených účastí, prioritně Censorshit a Záviš. Rok 2021 nezačínat.
 - Zdroj: https://www.nasrot.cz/akce/koncerty/s35.aspx.
+
+
+## Fest Pod Parou 2022 – další tři post-event potvrzení (2. 12. 2026)
+
+- Davová psychóza (`00063`): Festivaly.eu v gigografii uskutečněných koncertů uvádí Fest Pod Parou 2022, Bojiště Trutnov, 28.–30. 7. 2022. Potvrzený slot podle oficiálního plakátu: 29. 7., 19:50, Stage A.
+- Bloodsucking Zombies from Outer Space (`00841`): Festivaly.eu v gigografii uskutečněných koncertů uvádí Fest Pod Parou 2022, Bojiště Trutnov, 28.–30. 7. 2022. Slot: 29. 7., 23:40, Stage A.
+- The Twinkles (`00839`): profil Festivaly.eu řadí Fest Pod Parou 2022 do sekce odehraných koncertů. Slot: 29. 7., 16:35, Stage A.
+- Účasti byly změněny na `confirmed_performed`; zdroje doplněny do eventu a kapelních profilů, založeny tři samostatné source profily.
+- Aktuální event `00198`: 65 setů; 33 `confirmed_performed`, 1 `not_performed` (Muerti), 31 `announced`. Davová psychóza je vedena přes profil `00063`; duplicitní profil `00250` nebyl sloučen.
+- Další krok: post-event ověřování 31 zbývajících oznámených účastí, prioritně Censorshit, Záviš, Los Fastidios a UK Subs. Rok 2021 nezačínat; produkční import neproveden.
+- Zdroje: https://festivaly.eu/sk/interpreti/davova-psychoza/2421/uskutocnene-akcie; https://festivaly.eu/interpreti/bloodsucking-zombies-from-outer-space/2918/uskutecnene-akce; https://festivaly.eu/es/artistas/the-twinkles/86956.
