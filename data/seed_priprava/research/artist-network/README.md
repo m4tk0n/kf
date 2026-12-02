@@ -4,9 +4,9 @@
 
 > **Aktuální indexovací pravidla:** katalog používá výhradně oddělené typové indexy `_index_band.json`, `_index_event_YYYY.json` a `_index_venue.json` (číselná ID). Žádný společný `_index.json` se nepoužívá. Čítače jsou v `_counters.json`; zdrojové profily jsou vedené samostatně v `source/` a jejich vazby jsou uvedené přímo u entit. Nové číslované profily patří do `band/`, `event/` a `venue/`.
 
-> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`) a Valník No. 26 (`00190`). Maximální hloubka této větve je 3 hrany.
+> **Aktuální výzkumná větev (2. 12. 2026):** Staré pušky `00049`; doplněno turné STARÝ NEŽ tour 2025 (`00178`–`00185`), festivaly 2024/2025 (`00186`, `00187`), Svět sám pro sebe ´25 (`00188`), Brněnecfest XXIV (`00189`), Valník No. 26 (`00190`) a Prasofest vol. 11 (`00191`). Maximální hloubka této větve je 3 hrany.
 >
- > **Navazující pořadí:** pokračovat archivem roku 2024 mimo festival Staré pušky: ověřit účast na Brněnecfestu 22. 6. 2024 a dalších konkrétních akcích; poté dohledat koncerty v letech 2023–2024.
+ > **Navazující pořadí:** prověřit Punkrock Xmas 7. 12. 2024 a koncert Horkýže Slíže + Staré Pušky v Ostružné 15. 3. 2024, zejména ověřit přesná místa konání; poté dohledat další koncerty v letech 2023–2024.
 >
 > **Hloubka výzkumu:** Pro aktivní větev Starých pušek platí limit nejvýše 3 doložené hrany; sólový projekt Stará Puška `00025` zůstává samostatný.
 >
@@ -2073,3 +2073,11 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Oficiální pořadatel potvrzuje proběhnutí festivalu a 1 907 návštěvníků. Archiv Nežfaleš potvrzuje jejich set 23. 8.; Staré Pušky zůstávají announced bez vlastního post-event důkazu.
 - Nové místo `00133` Letní kino Slaný a minimální profily účinkujících `00590`–`00602`; další identifikace těchto unclassified záznamů zůstává otevřená.
 - Další krok: koncerty Starých pušek v roce 2024 mimo festival, zejména Brněnecfest 22. 6. 2024.
+
+
+## Staré pušky – Prasofest vol. 11 (2. 12. 2026)
+
+- `00191` Prasofest vol. 11, 19.–20. 7. 2024, koncertní areál pod hradem Vlčtejn. iREPORT potvrzuje páteční vystoupení Starých pušek po Zvlášňý škole a před S.A.S.; program začínal v 21:00.
+- Zapsáno 12 účinkujících z fotoreportáže; Staré pušky, Zvlášňý škola a S.A.S. jsou potvrzeni post-event reportáží.
+- Nové minimální profily `00603`–`00607`: Zvlášňý škola, Poletíme?, Cocotte Minute, Baby Secondhand a Protheus.
+- Další krok: Punkrock Xmas 7. 12. 2024 a Horkýže Slíže + Staré Pušky v Ostružné 15. 3. 2024.
