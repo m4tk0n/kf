@@ -224,5 +224,34 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Článek má chybný letopočet 2007 v popiscích dnů, ale správnou hlavičku 18.–19. 7. 2008. Datum potvrzují nezávislé archivy The Fialky a Slobodné Európy."
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2008-the-fialky-archive",
+    "url": "https://thefialky.cz/koncerty-2000-2015/",
+    "domain": "thefialky.cz",
+    "title": "The Fialky – archiv koncertů 2000–2015",
+    "source_type": "band_concert_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-7-dobrohost-2008",
+        "entity_type": "event",
+        "field_name": "date;bands;times",
+        "evidence": "Archiv potvrzuje vystoupení The Fialky na Punk Island vol. 7 dne 19. 7. 2008 v 12:00; dobový festivalový program uvádí 12:55–13:30, rozpor je zaznamenán."
+      },
+      {
+        "entity_key": "band-the-fialky-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "The Fialky potvrzují účast na Punk Island vol. 7."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Časový rozpor mezi archivem kapely a programem festivalu."
   }
 ]
