@@ -1486,3 +1486,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Použity existující profily Punk Floid `00018`, Volant `00058` a venue `00014`. Druhý záznam Vagon `00048` má stejnou adresu; pro novou vazbu byl zvolen existující záznam s oficiálním názvem Vagon Music Pub & Club `00014`, duplicita zůstává k auditu.
 - Účasti zůstávají announced; chybí nezávislé post-event potvrzení.
 - Source profil: `source_punk_floid_volant_vagon_2022.json`. Produkční import neproveden.
+
+
+## Fest jak Pěst 2022 – Zábřeh (2. 12. 2026)
+
+- Event `00219`: Fest jak Pěst 2022, 5. 11. 2022, velký sál Kulturního domu Zábřeh (`00142`).
+- Oficiální stránka Punk Floid a program Zábřežské kulturní uvádějí šest kapel: Blank Out, E!E, Volant, Punk Floid, Muerti a Zatrest; doložené začátky setů 17:30–23:00 a vstupné 290/350 Kč.
+- Nové venue `00142`: Kulturní dům Zábřeh, Československé armády 835/1, 789 01 Zábřeh; provozovatel Zábřežská kulturní, s.r.o. Adresa doložena dokumentem provozovatele.
+- Účasti zůstávají announced; programové zdroje zatím nedokládají individuální odehrání.
+- Source profil: `source_fest_jak_pest_2022_zabreh.json`. Produkční import neproveden.
