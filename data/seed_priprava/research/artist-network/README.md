@@ -2517,3 +2517,15 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Set zůstává `announced`; oficiální oznámení dokládá plánovaný program, nikoli odehrání. Slot podle harmonogramu: 29. 7. 2022, 11:55, Stage A.
 - Zdroj: https://www.podparou.cz/index.php/novinky/detail/id/2375; samostatný source profil `source_stara-puska_fest_pod_parou_2022.json`.
 - Oprava nemění součty eventu: 25 confirmed_performed, 1 not_performed, 26 announced. Produkční import neproveden.
+
+
+## Fest Pod Parou 2022 – úplný program a oprava dnů (2. 12. 2026)
+
+- Při kontrole oficiálního finálního plakátu byla doplněna chybějící páteční Stage A (13 setů): Záviš, Bloody Mary, Barbar Punk, Našrot, Hannibal Lecter, The Twinkles, Totální nasazení, Los Fastidios, Davová psychóza, UK Subs, The Locos, BZFOs / Bloodsucking Zombies from Outer Space a Malomocnost Prázdnoty.
+- Opraveny festivalové dny 12 sobotních Stage A setů (Stará Puška, Driák, Inseminační stanice, Do řady!, Muerti, Streetmachine, Zeměžluč, Ga-Ga Zielone Żabki, N.V.Ú., Deez Nuts, Perkele a The Varukers) a Dukla Vozovna na čtvrteční festivalový den. `bands[].day` nyní respektuje denní označení na plakátu.
+- Barbar Punk (`00649`) a Totální nasazení (`00003`) mají post-event záznamy ve vlastních archivech Darkzin; jejich účasti byly změněny na `confirmed_performed`.
+- Nové event-only profily: Hannibal Lecter (`00838`), The Twinkles (`00839`), The Locos (`00840`), Bloodsucking Zombies from Outer Space (`00841`). Založen source profil oficiálního harmonogramu `source_fest_pod_parou_2022_official_final_timetable.json` a dva samostatné source profily pro nově potvrzené kapely.
+- Event `00198`: 65 setů; 27 `confirmed_performed`, 1 `not_performed` (Muerti), 37 `announced`. Index kapel a čítače aktualizovány; `band=841`. Kontrola: žádná duplicitní eventová ID, všechny reference na kapely existují v indexu, `order` 1–65.
+- Davová psychóza je v eventu propojena s profilem `00063`; profil `00250` má shodný `key` a je veden jako otevřená duplicita bez automatického sloučení.
+- Další krok: post-event ověřování 37 zbývajících oznámených účastí, prioritně Censorshit. Rok 2021 nezačínat; produkční import neproveden.
+- Zdroje: https://podparou.cz/data/2022/foto_interpreti_2022/LINEUP_oprava.png; https://podparou.cz/novinky/detail/id/2377; https://collaborate.darkzin.cz/shlednute-kapely/barbar-punk/; https://www.darkzin.cz/shlednute-kapely/totalni-nasazeni/.
