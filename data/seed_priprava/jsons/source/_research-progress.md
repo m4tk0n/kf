@@ -2166,3 +2166,14 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://www.pragokoncert.com/cs/koncerty/2023-ostrava-v-plamenech; https://goout.net/cs/ostrava-v-plamenech-2023/szycufv/; https://www.setlist.fm/festival/2023/ostrava-v-plamenech-2023-4bd4076e.html.
 - Čítače: band 875, venue 178, event 271, tour 5. Produkční import neproveden.
 - Další krok: SudRock Fest 4. 8. 2023.
+
+
+## XIII. století – SudRock Fest 2023 (vol. 2), 4. 8. 2023
+
+- Založen event `00272`: **SudRock Fest 2023 (vol. 2)**, 4. 8. 2023, Dostihová dráha Slušovice; venue `00179`.
+- Festivaly.eu uvádí začátek v 15:00 a čtyři účinkující: Doga, Harlej, Morčata na útěku a XIII. století. Všechny účasti zůstávají announced bez individuálního post-event potvrzení.
+- Důsledně rozlišeno od samostatné edice SudRock Fest 2023 (vol. 1), která se konala 3. 6. 2023 na stejném místě.
+- Založeny plnější profily Doga `00876`, Harlej `00877` a Morčata na útěku `00878`; XIII. století používá existující profil `00810`.
+- Zdroje: https://festivaly.eu/sudrock-fest-2023-ii; https://www.darkzin.cz/mista-cesko/dostihova-draha-slusovice/; https://www.dogamusic.cz/; https://www.harlej.cz/historie-skupiny-1995-2009/; https://web.kurzy.cz/wiki/Mor%C4%8Data_na_%C3%BAt%C4%9Bku.
+- Čítače: band 878, venue 179, event 272, tour 5. Produkční import neproveden.
+- Další krok: NB.foot fest 19. 8. 2023.
