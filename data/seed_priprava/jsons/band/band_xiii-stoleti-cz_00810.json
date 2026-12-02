@@ -1,0 +1,98 @@
+{
+  "type": "band",
+  "id": "00810",
+  "key": "band-xiii-stoleti-cz",
+  "identity_id": "00810",
+  "name": "XIII. století",
+  "aliases": [
+    "XIII.Století",
+    "XIII. STOLETÍ",
+    "13. století"
+  ],
+  "city": "Jihlava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 1990,
+  "genres": [
+    "gothic rock"
+  ],
+  "classification": "related_artist",
+  "urls": [
+    {
+      "type": "profile",
+      "url": "https://www.vysocina-news.cz/gothic-rock-koncert-a-xiii-stoleti-v-brode/"
+    },
+    {
+      "type": "profile",
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/xiii-stoleti/"
+    },
+    {
+      "type": "profile",
+      "url": "https://festivaly.eu/interpreti/xiii-stoleti/2045/uskutecnene-akce"
+    }
+  ],
+  "website_url": null,
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "bandzone_url": null,
+  "logo_url": null,
+  "instagram_url": null,
+  "youtube_url": null,
+  "bandcamp_url": null,
+  "spotify_url": null,
+  "city_id": null,
+  "genre_id": null,
+  "description": {
+    "period": "1990–současnost",
+    "text": "Jihlavská gothic-rocková skupina založená roku 1990 z někdejší punkové kapely Hrdinové nové fronty. Personální návaznost tvoří zejména bratři Petr a Pavel Štěpánovi, kteří po ukončení HNF pokračovali v novém hudebním projektu; XIII. století je samostatná kapela s odlišným žánrovým zaměřením a vlastní koncertní historií. Propojení s HNF je vedeno jako nástupnická/personální vazba, nikoli jako přejmenování nebo sloučení."
+  },
+  "first_concert": null,
+  "discography": [],
+  "sources": [
+    {
+      "url": "https://www.vysocina-news.cz/gothic-rock-koncert-a-xiii-stoleti-v-brode/",
+      "note": "Vysočina-news: XIII. století vzniklo roku 1990 z punkové kapely HNF; uvádí Petra a Pavla Štěpánovy v sestavě.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "formed",
+        "related_bands"
+      ]
+    },
+    {
+      "url": "https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty",
+      "note": "CzechMusic Database: po rozpadu HNF bratři Štěpánovi zakládají gothic-rockovou kapelu XIII. století.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "formed",
+        "related_bands"
+      ]
+    },
+    {
+      "url": "https://art.ceskatelevize.cz/kulturni-prehled/xiii-stoleti/0C7DG",
+      "note": "Kulturní přehled ČT popisuje XIII. století jako skupinu vzniklou v roce 1990 z punkové kapely HNF a uvádí Petra a Pavla Štěpánovy.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "formed",
+        "related_bands"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "cross_checked_secondary_sources",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Koncertní síť XIII. století bude rozšiřována samostatně od roku 2023; období 2019–2022 je z rozhodnutí výzkumu vynecháno."
+  ],
+  "related_bands": [
+    {
+      "band_key": "band-hrdinove-nove-fronty-cz",
+      "relation": "successor_band",
+      "note": "XIII. století vzniklo roku 1990 z HNF; bratři Petr a Pavel Štěpánovi přešli do nové skupiny. Nejde o totožnou kapelu ani přejmenování."
+    }
+  ]
+}
