@@ -2771,3 +2771,14 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Zdroje: https://www.ticketstream.cz/akce/kamenite-cas-rock-fest-2025-181242; https://www.nasekultura.cz/kamenite-cas-rock-fest-2025/; profily kapel: https://krucipusk.cz/bio/, https://abraxas.cz/biografie/, https://www.badysfest.cz/kapely/komunal, https://www.metalinda.sk/, https://www.rockpalace.cz/rozhovory/penzistor, https://www.debillheads.cz/diskografie/, https://www.metal-factory.cz/, https://www.witchhammer.cz/historie.php.
 - Čítače: band 922, venue 187, event max ID 00293, tour 5. Produkční import neproveden.
 - Další krok: Biker’s Fest 2025, 13.–14. 6. 2025, louka pod Dubíkem, Český Krumlov.
+
+
+## XIII. století – Biker’s Fest 2025 (13.–15. 6. 2025)
+
+- Založen event `00294`: **Biker’s Fest 2025 (vol. 3)**, louka pod Dubíkem, Český Krumlov; venue `00188`, GPS 48.8049302, 14.3027894.
+- Archivní profil uvádí 13.–14. 6. 2025, vstupné 800 Kč (předprodej, 2 dny) / 1000 Kč (na místě, 2 dny) / 600 Kč (1 den) a osm konkrétně jmenovaných účinkujících: Blamage, Siax A.D., XIII. století, Fata Morgana, Krypton, Judas Priest revival, Metallica Czech Tribute Band, Iron Maiden revival a další. Jihočeský turistický portál a Motorkáři.cz uvádějí rozsah festivalu 13.–15. 6.; rozdíl je zachován.
+- Založeny profily `00923` Blamage, `00924` Siax A.D. (event-only), `00925` Fata Morgana, `00926` Krypton z Protivína (odlišit od Kryptoru), `00927` Judas Priest revival (event-only), `00928` Metallica Czech Tribute Band (event-only), `00929` Iron Maiden revival (event-only). Existující XIII. století `00810` znovu použito.
+- Denní přiřazení a časy setů nejsou doloženy; všechny účasti zůstávají announced bez individuálního post-event potvrzení. Archivní seznam končí „a další“, proto nejsou doplňováni nejmenovaní účinkující.
+- Zdroje: https://buyer-api.darkzin.cz/archiv-probehlych-akci/biker%E2%80%99s-fest-2025-vol-3-/; https://www.jiznicechy.cz/kalendar/12362-biker-s-fest-3-rocnik-rockoveho-festivalu; https://bikersfest.cz/o-festivalu/; https://www.blamage.cz/; https://www.kapelakrypton.cz/biografie/; https://www.fata-morgana.cz/.
+- Čítače: band 929, venue 188, event max ID 00294, tour 5. Produkční import neproveden.
+- Další krok: Zatrest fest 2025, 21. 6. 2025.
