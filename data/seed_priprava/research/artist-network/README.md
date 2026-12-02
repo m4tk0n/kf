@@ -2568,3 +2568,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální event `00198`: 65 setů; 34 `confirmed_performed`, 1 `not_performed` (Muerti), 30 `announced`. Produkční import neproveden.
 - Další krok: post-event ověřování 30 zbývajících oznámených účastí, prioritně Censorshit, Záviš, Los Fastidios a UK Subs. Rok 2021 nezačínat.
 - Zdroj: https://www.youtube.com/watch?v=XECg2JvIcU8.
+
+
+## Fest Pod Parou 2022 – potvrzení UK Subs a Los Fastidios (2. 12. 2026)
+
+- **UK Subs** (`00608`): recenze iREPORTu „Top 15 koncertních zážitků roku 2022“ popisuje autorův osobní zážitek z vystoupení UK Subs na festivalu Pod parou v Trutnově 29. 7. 2022. Účast v eventu `00198` změněna na `confirmed_performed`; slot podle oficiálního plakátu 21:05, Stage A.
+- **Los Fastidios** (`00613`): živé video „Los Fastidios - Fest Pod Parou 2022“, zveřejněné 21. 8. 2022 kanálem HavranNB, dokládá skutečné vystoupení. Účast v eventu `00198` změněna na `confirmed_performed`; slot podle oficiálního plakátu 29. 7. 2022 v 18:40, Stage A.
+- Důkazy byly doplněny do obou kapelních profilů a eventu; založeny source profily `source_uk-subs_fest_pod_parou_2022.json` a `source_los-fastidios_fest_pod_parou_2022.json`.
+- Aktuální kontrolní součet: 36 confirmed_performed, 1 not_performed (Muerti), 28 announced z 65 setů.
+- Censorshit (`00651`) a Záviš (`00026`) zůstávají announced bez přímého post-event důkazu. Rok 2021 nezačínat; produkční import neproveden.
