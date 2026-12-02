@@ -1,0 +1,85 @@
+[
+  {
+    "type": "source",
+    "key": "source-plexis-basinfirefest-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/basinfirefest-2020/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Basinfirefest 2020 + 2021 + 2022",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-basinfirefest-2020-2021-2022-spalene-porici-2022-06-23",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start;price",
+        "evidence": "Archivní detail uvádí termín 23.–26. 6. 2022, areál Spálené Poříčí, start 12:00 a cenové edice."
+      },
+      {
+        "entity_key": "venue-hriste-spalene-porici-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;city",
+        "evidence": "Archivní detail uvádí hřiště Spálené Poříčí, adresu Spálené Poříčí 510."
+      },
+      {
+        "entity_key": "band-cocotte-minute-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Cocotte Minute je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-hentai-corporation-unknown",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Hentai Corporation je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-malignant-tumour-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Malignant Tumour je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-ee-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "E!E je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-sas-event-only-basinfirefest-2022",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "S.A.S. je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-acid-row-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Acid Row je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-cad-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "ČAD je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-sps-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "SPS je uveden v line-upu Basinfirefestu 2022."
+      },
+      {
+        "entity_key": "band-zavis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Záviš je uveden v line-upu Basinfirefestu 2022."
+      }
+    ]
+  }
+]
