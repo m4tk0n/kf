@@ -2159,3 +2159,5 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - 28 vystoupení má individuální post-event potvrzení ze tří reportů iREPORT (23.–25. 6. 2023); ostatní zůstávají announced.
 - Otevřené rozdíly: V3SKA je v archivním katalogu, ale bez času v rozpisu; Polemic je ve finálním PDF, ale ne v archivním katalogu 66; Houba má odlišně uvedený čas konce (plakát 14:10, roční zpráva 13:50).
 - Produkční import neproveden.
+
+- Další rozpor v programu: finální plakát řadí Straightline 24. 6. 15:10–16:00 a Swallow's Rose 25. 6. 00:10–01:00; pozdější roční zpráva uvádí Swallow's Rose 24. 6. 15:10–16:00 a Straightline vynechává. Seed používá finální plakát podle metodiky a rozdíl zachovává.
