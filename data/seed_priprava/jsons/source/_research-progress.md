@@ -2565,3 +2565,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Přidán source profil `source_plexis_concert_branch_2022_part2.json`; aktualizovány profil Plexis, indexy a čítače.
 - Čítače: band 986, venue 214, event 344, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
 - Další krok: pokračovat chronologicky koncertem Plexis v Humpolci 14. 5. 2022; prověřit celý line-up Drunk Nun, T-Bone a Hakmak a deduplikovat T-Bone proti event-only profilu `00983`.
+
+
+## Plexis – koncert v Humpolci, 14. 5. 2022 (2. 12. 2026)
+
+- Zapsán event `00345`: Plexis – Humpolec 2022, Party house Tenesse `00215`, line-up Plexis `00408`, Drunk Nun `00987`, T-Bone `00046`, Hakmak `00988`.
+- Hakmak dostal plný profil: Rohozná, vznik 2008, hardcore-punk/metal/punk, první vystoupení 1. Čeřínekfest, první demo 2008, LP 2011 a EP Čtyři v jednom (2014); přesné názvy prvních dvou vydání zůstávají nedoloženy.
+- Drunk Nun: Humpolec, punk/garage, singl Skate (2022); rok vzniku kapely není odvozován z data registrace Bandzone.
+- Oprava identity T-Bone: program Melodky i Humpolce odkazuje na Bandzone profil T-Bone (metal-rock / Žďár nad Sázavou), proto je event `00340` opraven na existující kapelu `00046`. Původní event-only záznam `00983` zůstává pouze jako auditní stopa se stavem `superseded_duplicate` a byl vyřazen z indexu.
+- Čítače: band 988, venue 215, event 345, tour 5. Produkční import neproveden; žádné entity nebyly mazány.
+- Další krok: pokračovat dalšími archivními akcemi Plexis z roku 2022 po 14. 5.; zvlášť prověřit koncert 21. 5. v Karlových Varech, 18.–19. 11. v Jablunkově a Frýdku-Místku a letní festivalové záznamy.
