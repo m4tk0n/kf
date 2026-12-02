@@ -21,6 +21,18 @@
   "phone": null,
   "bands": [
     {
+      "id": "00977",
+      "band_key": "band-black-and-blue-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2016-11-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "listed"
+    },
+    {
       "id": "00606",
       "band_key": "band-baby-secondhand-cz",
       "role": "performer",
@@ -35,7 +47,7 @@
   ],
   "description": {
     "period": null,
-    "text": "PunkGen uvádí koncert Black and Blue (CZ), Boy (CZ) a Baby Secondhand (CZ) dne 4. 11. 2016 ve 20:00 v Sokolíku ve Frýdku-Místku. Profily Black and Blue a Boy nejsou v této větvi propojeny kvůli nedostatečnému rozlišení identit."
+    "text": "PunkGen uvádí koncert Black and Blue (CZ), Boy (CZ) a Baby Secondhand (CZ) dne 4. 11. 2016 ve 20:00 v Sokolíku ve Frýdku-Místku. Profily Black and Blue a Boy nejsou v této větvi propojeny kvůli nedostatečnému rozlišení identit. Identita Black And Blue je nyní propojena s profilem 00977; účinkující Boy zůstává bez profilu, protože zatím nebyl jednoznačně rozlišen."
   },
   "urls": [
     {
@@ -52,6 +64,14 @@
         "date_from",
         "time_start",
         "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/blackandblue",
+      "note": "Profil potvrzuje, že Black And Blue je punková kapela z Frýdku-Místku; totožná identita je uvedena v PunkGen line-upu 4. 11. 2016.",
+      "role": "secondary",
+      "supports": [
         "bands"
       ]
     }
