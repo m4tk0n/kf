@@ -5,10 +5,10 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), včetně úplného 22kapelového programu, přesných časů, místa a 11 nových profilů.
-- **Předchozí jednotka:** I.Z.S. → Čmoudfest X. (11. 7. 2026, Sopřeč), event 00024.
-- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je Lesní punk 22. 8. 2026. Paralelní kořeny: nové profily 00059–00085 a jejich doložené historické vazby.
-- **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
+- **Dokončená pracovní jednotka:** I.Z.S. → Lesní Punk 2026 → Nechápadla → Nechápadla fest 2026; doložena třetí hrana a celý desetibandový program.
+- **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
+- **Aktivní větev:** I.Z.S. → koncertní archiv 2026; další krok je ověřit Distrofest II (10. 10. 2026, Praha), úplný program a konkrétní místo. Paralelní kořeny: nově evidované prioritní kapely 00090–00102.
+- **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
 
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 85 | `00085` |
-| Místa | 25 | `00025` |
-| Akce 2026 | 25 | `00025` |
+| Kapely | 104 | `00104` |
+| Místa | 29 | `00029` |
+| Akce 2026 | 29 | `00029` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=85`, `venue=25`, `event=25`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=104`, `venue=29`, `event=29`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -316,3 +316,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Aktuální čítače: 97 kapel, 28 míst, 28 akcí 2026, 2 turné. Zdrojový profil `source_izs_lesni_punk_2026.json` obsahuje event, místo, historii festivalu a identifikační důkazy. Produkční import neproveden.
 - Hloubka větve I.Z.S. → Lesní Punk → jednotlivé účinkující = 2 hrany; další rozvoj se vede přes samostatné prioritní kapely, bez automatického přidávání dalších koncertů zahraničního Cyrax.
 - Další konkrétní krok: ověřit I.Z.S. → Distrofest II. (10. 10. 2026, Praha) a úplný program i přesné místo; před zápisem prověřit, zda existuje event pod jiným názvem.
+
+
+## I.Z.S. → Nechápadla fest 2026 – třetí hrana (2. 12. 2026)
+
+- V rámci třetí hrany od I.Z.S. byla rozpracována kapela Nechápadla z line-upu Lesního Punku 2026 a její vlastní festival **Nechápadla fest 2026**, 11.–12. 4. 2026, Sokolovna Chotěboř. Bandzone potvrzuje deset účinkujících, místo a vstupné 500 Kč v předprodeji / 600 Kč na místě.
+- Line-up: Psychohlína (00079), Banda (00098), Fousatej Had (00103), Agtergat (00099), Kanárci (00100), Pivo Zdarma! (00101), Hellraisers (acoustic covers) HK (00104), Bermudskej Kvádr (00036), Pozor Mamut (00102) a Nechápadla (00092). U třetího jména je zachován rozpor „Fousatej Had“ v seznamu vs. „Fousatej Hat“ v popisu.
+- Nové profily: Banda 00098, Agtergat 00099, Kanárci 00100, Pivo Zdarma! 00101, Pozor Mamut 00102, Fousatej Had 00103 a Hellraisers (acoustic covers) HK 00104. U posledních dvou bez vlastního profilu zůstává klasifikace unclassified a informace minimální.
+- Nové místo Sokolovna Chotěboř 00029 a event Nechápadla fest 2026 00029. Zdrojový profil `source_nechapadla_fest_2026.json` obsahuje doložení akce, místa a všech deseti účastníků.
+- Aktualizované čítače: 104 kapel, 29 míst, 29 akcí 2026, 2 turné. Hloubka I.Z.S. → Lesní Punk → Nechápadla → Nechápadla fest = 3 hrany. Produkční import neproveden.
+- Další konkrétní krok: ověřit Distrofest II (10. 10. 2026, Praha) z koncertního archivu I.Z.S.; dohledat samostatný eventový zdroj, celý line-up a přesné místo. Pokud nebude doložen kompletní program, ponechat pouze výzkumný kandidát.
