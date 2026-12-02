@@ -1134,3 +1134,11 @@ Do `install/seed_research/README.md` doplněna povinná kontrola data vzniku a p
 **Aktuální počty podle `_status.json`:** 543 kapel (poslední ID 00549), 123 míst (00123), 176 akcí (00176), 2 turné. Čítače `_counters.json`: band 00549, venue 00123, event 00176, tour 00002. Typové indexy byly před zápisem zkontrolovány bez duplicitních ID.
 
 **Jediný další krok:** pokračovat v doplnění plných line-upů a třetí hrany u eventů Fosgenu 00163–00169 (nejprve existující profily kapel, potom pouze ověřené nové CZ/SK profily); paralelně dohledat první přesný koncert Fosgenu 2023/2024. Bez důkazu neměnit stav účasti.
+
+### Doplnění line-upu Fuck Off System Generator Tour – event 00164
+
+- Bandzone uvádí kompletní pořad večera a časy: Fogi & S. P. 18:00–18:45, Antistress 19:00–19:30, F.O.S.GEN. 19:45–20:15, Interpunkce 20:30–20:50 a Riot Chaos 21:05–21:40.
+- Založeny a propojeny profily Antistress `00550` (Praha, punk rock), Interpunkce `00551` (Praha, hardcore punk) a Riot Chaos `00552` (Peruc, punk).
+- Fogi & S. P. je ponecháno jako textová položka v popisu; zdroj nedokládá, zda jde o jednu kapelu, nebo dvě samostatná vystoupení, proto nebyl vytvořen profil ani vazba.
+- Všechny vazby jsou `announced`; Bandzone dokládá plánovaný program a časy, nikoli samostatně odehrání každého setu.
+- Zdroj: https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour.
