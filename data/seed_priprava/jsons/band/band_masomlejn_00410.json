@@ -7,9 +7,13 @@
   "aliases": [],
   "city": "Havířov",
   "country": "CZ",
-  "formed": null,
-  "genres": [],
-  "classification": "unclassified",
+  "formed": 1986,
+  "genres": [
+    "punk",
+    "hardcore punk",
+    "crazy punk"
+  ],
+  "classification": "priority_cz_sk_punk",
   "urls": [
     {
       "type": "profile",
@@ -18,15 +22,56 @@
   ],
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Havířovská skupina doložená jako účinkující posledního koncertu Hrdinů nové fronty v ostravském klubu Žalák dne 11. 12. 1988. Dostupný zdroj v této fázi potvrzuje pouze účast na konkrétní akci; žánr, vznik, sestava a další koncertní historie zůstávají neověřené."
+    "period": "1986–1990s (s přestávkami)",
+    "text": "Havířovskou skupinu založil roku 1986 kytarista a zpěvák Martin Lukáš; spolupracovali s ním baskytarista Jiří „Bobeš“ Prokš (Radegast), saxofonista Jiří „Ryba“ Tibitanzl, bubeník Michal Lang a zpěvačka Dana Kalous (ex-Radegast). Masomlejn patřil k tvrdé havířovské punkové scéně a kombinoval krátké rychlé punk/hardcore skladby s mluvenými skeči, absurdním humorem a kabaretní pódiovou prezentací. Koncertní historie zahrnuje videozáznam z Bránek u Valašského Meziříčí (1986), akci Mixuláš v olomouckém S-klubu na konci roku 1986, účast na pražských Rockfestech 1988 a 1989 a živou nahrávku Live 89 datovanou 25. 4. 1989. Česká televize označuje Mixuláš v S-klubu za koncertní premiéru, zároveň ale archivuje video z „1. koncertu“ v Brankách; tyto dva doklady se zatím nepodařilo časově uspořádat a nejsou sloučeny."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 1987,
+      "title": "Mixuláš 86",
+      "format": "live cassette",
+      "reissue": false
+    },
+    {
+      "year": 1987,
+      "title": "Bohemia Punk Vol. 1",
+      "format": "cassette compilation",
+      "reissue": false
+    },
+    {
+      "year": 1988,
+      "title": "Studio 1987–88",
+      "format": "demo cassette",
+      "reissue": false
+    },
+    {
+      "year": 1988,
+      "title": "Výhledově",
+      "format": "demo sampler",
+      "reissue": false
+    },
+    {
+      "year": 1989,
+      "title": "Live 89",
+      "format": "live recording",
+      "reissue": false
+    },
+    {
+      "year": 1989,
+      "title": "Stále stejné oběti – Always The Same Victims",
+      "format": "compilation",
+      "reissue": false
+    }
+  ],
   "sources": [
     {
       "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
       "note": "Magazín Patriot uvádí Masomlejn mezi účinkujícími posledního koncertu HNF v Žaláku 11. 12. 1988."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+      "note": "Česká televize – BIGBÍT: vznik 1986, sestava, koncertní premiéra na Mixuláši v S-klubu, video z Bránek u Valmezu, Rockfest 1988/1989 a katalog dochovaných nahrávek."
     }
   ]
 }
