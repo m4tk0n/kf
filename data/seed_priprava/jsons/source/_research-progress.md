@@ -1103,3 +1103,8 @@ Anarchistická revue Existence 1/2026, s. 4: https://www.afed.cz/download/Existe
 - Profily nových účinkujících `00542–00549` vytvořeny; tam, kde listing neposkytuje ověřitelný původ nebo další identifikační údaje, zůstávají pole nevyplněná a profil je označen jako unclassified/event_listing_only.
 - Eventy 00174 a 00176 jsou vedeny jako announced, protože chybí post-event potvrzení samotného konání; 00175 je occurred podle výslovného upozornění Kdykde, že akce již proběhla. Vazby kapel ve všech třech případech zůstávají `announced`; bez post-event zdroje nelze tvrdit, že Haters skutečně nastoupili.
 - Index band má 543 jedinečných záznamů, venue 123, event 2026 index 51; duplicity ID nebyly zjištěny. Čítače: band 00549, venue 00123, event 00176. Produkční import neproveden.
+
+
+### The Punkavec – dohledání digitálního výtisku
+
+Nalezen digitální výtisk: https://cdnc.heyzine.com/files/uploaded/v3/6fa1c1dc27004943feece0f7bd059d29ddb241f4.pdf. Strana 22 uvádí Pudinka jako zpěváka F.O.S.GEN. a popisuje jeho a Blindinu dobrovolnickou práci na ochraně mořských želv, mangrovů a korálových útesů v Indonésii; strana 39 obsahuje redakční kredit The Punkavec a kontakt thepunkavec@centrum.cz. Jde tedy o výtisk The Punkavec, ale číslo vydání není v dostupném textovém výstupu jednoznačně určeno. Nelze jej proto bez kontroly obálky/tiráže označit za číslo 10. Vyhledávání čísla 2 a sekce „Mládí vřed“ nepřineslo veřejně dostupnou kopii. Zdroj byl přidán do profilu Fosgenu jako podpůrný doklad zpěváka a environmentální činnosti.
