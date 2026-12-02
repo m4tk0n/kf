@@ -54,7 +54,7 @@
       "time_start": "16:00",
       "time_end": "16:45",
       "time_play": "16:00",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00559",
@@ -293,7 +293,7 @@
   ],
   "description": {
     "period": "2022-04-15/2022-04-16",
-    "text": "Dvoudenní návrat Detonator Festu po šestnácti letech, 15.–16. 4. 2022 v Zkušebně Art Club ve Frýdku-Místku. Historický název ročníku je v archivu Darkzin uveden jako DETONATOR PUNK FEST 2021 (No. 8), ačkoli se konal v roce 2022; Bandzone jej nazývá Detonator punk fest. Program obsahuje 20 časově rozvržených kapel (10 v pátek, 10 v sobotu) a Bandzone seznam účinkujících navíc uvádí Garlands bez časového slotu. Časy kapel jsou převzaty z detailního programu. Po posledním setu oba dny následovala punkotéka 00:00–04:00. Vystoupení je individuálně potvrzeno v archivech kapel Tragedis, IQ:60, Zeměžluč, !V.V.Ú., Vision Days a P.U.M.; u ostatních položek zůstává stav announced."
+    "text": "Dvoudenní návrat Detonator Festu po šestnácti letech, 15.–16. 4. 2022 v Zkušebně Art Club ve Frýdku-Místku. Historický název ročníku je v archivu Darkzin uveden jako DETONATOR PUNK FEST 2021 (No. 8), ačkoli se konal v roce 2022; Bandzone jej nazývá Detonator punk fest. Program obsahuje 20 časově rozvržených kapel (10 v pátek, 10 v sobotu) a Bandzone seznam účinkujících navíc uvádí Garlands bez časového slotu. Časy kapel jsou převzaty z detailního programu. Po posledním setu oba dny následovala punkotéka 00:00–04:00. Vystoupení je individuálně potvrzeno u sedmi kapel: Tragedis, The Neunikneš (oficiální fotogalerie z akce), IQ:60, Zeměžluč, !V.V.Ú., Vision Days a P.U.M.; u ostatních položek zůstává stav announced."
   },
   "urls": [
     {
@@ -395,6 +395,16 @@
       "supports": [
         "venue_id"
       ]
+    },
+    {
+      "url": "https://neuniknes.net/fotogalerie/",
+      "note": "Oficiální fotogalerie kapely The Neunikneš obsahuje samostatnou galerii „Detonator Fest 2022“, výslovně uvádí Klub Zkušebna, Frýdek-Místek a datum 15. 4. 2022; fotografie z akce pořídila Weronika Bersz-Letki. Přímý post-event důkaz účasti kapely.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "date_from",
+        "venue_id"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -406,6 +416,7 @@
     "20 kapel má v detailu akce přesný časový slot. Garlands je navíc v seznamu účinkujících, ale bez časového zařazení; proto zůstává announced.",
     "Program akce uvádí Zlomená Játra jako kapelu z Opavy, její profil Bandzone uvádí Prahu. Město v profilu zůstává null.",
     "Bandzone profil BackFlippingDog používá odlišnou grafickou podobu názvu oproti programu „Backfliping Dog (BFD)“; jde o přímý profilový odkaz z event detailu.",
-    "Positive z Frýdku-Místku (nový profil 00804) není totožný s Positive Mind (profil 00486)."
+    "Positive z Frýdku-Místku (nový profil 00804) není totožný s Positive Mind (profil 00486).",
+    "The Neunikneš (`00802`) – potvrzeno oficiální fotogalerií kapely s názvem „Detonator Fest 2022“, popisem místa a datem 15. 4. 2022."
   ]
 }
