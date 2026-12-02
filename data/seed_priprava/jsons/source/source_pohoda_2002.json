@@ -1,0 +1,83 @@
+[
+  {
+    "type": "source",
+    "key": "source-pohoda-2002-official",
+    "url": "https://www.pohodafestival.sk/en/fotopohoda/2002",
+    "domain": "pohodafestival.sk",
+    "title": "Pohoda festival 2002 – oficiální archiv",
+    "source_type": "official_festival_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální archiv ročníku Pohoda 2002 uvádí Zónu A v programu Kofola stage; festival se konal 19.–20. 7. 2002 v areálu Pod Sokolicami a na výstavišti TMM v Trenčíně."
+      },
+      {
+        "entity_key": "band-slobodna-europa-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální archiv ročníku Pohoda 2002 uvádí Slobodnou Európu v programu Kofola stage; festival se konal 19.–20. 7. 2002 v Trenčíně."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Oficiální archiv obsahuje kompletní program několika festivalových scén. Konkrétní sobotní účast Zóny A potvrzuje také její vlastní koncertní archiv a dobový report Frenky.sk."
+  },
+  {
+    "type": "source",
+    "key": "source-pohoda-2002-zona-a",
+    "url": "https://www.zonaa.sk/koncerty.html",
+    "domain": "zonaa.sk",
+    "title": "Zóna A – koncertní archiv 2002",
+    "source_type": "band_concert_archive",
+    "reliability": "primary",
+    "links": [
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Oficiální koncertní archiv Zóny A uvádí 20. 7. 2002, Trenčín, festival Pohoda."
+      }
+    ],
+    "url_hash": null,
+    "published_at": null,
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Samostatný záznam Zóny A potvrzuje vystoupení na Pohodě 20. 7. 2002."
+  },
+  {
+    "type": "source",
+    "key": "source-pohoda-2002-frenky-report",
+    "url": "https://frenky.sk/clanok/158/bazant_pohoda_2002.html",
+    "domain": "frenky.sk",
+    "title": "Bažant Pohoda 2002 – dobový report",
+    "source_type": "historical_event_report",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "band-slobodna-europa-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Dobový report z 20. 7. 2002 popisuje vystoupení Slobodné Európy a následné vystoupení Zóny A."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Dobový report uvádí, že po Slobodné Európě na pódiu vystoupila Zóna A; text popisuje druhý festivalový den."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2002-07-20",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Report uvádí, že Slobodná Európa vystoupila před Zónou A. Jde o přímé potvrzení sobotního vystoupení obou kapel."
+  }
+]
