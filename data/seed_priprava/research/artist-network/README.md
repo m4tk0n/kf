@@ -3012,3 +3012,10 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Jmenované kapely včetně Plexis: Vypsaná fiXa, Prago Union, Zputnik, Move Breakers, Acid Row; další nejmenované kapely nejsou domýšleny.
 - Nové event-only profily: Prago Union `00997`, Move Breakers `00998`, Acid Row `00996`.
 - Čítače: band 998, venue 218, event 349. Další: Kravín fest, Chodrockfest, JamRock, Basinfirefest.
+
+
+## Plexis – Kravín fest 2022 (5.–6. 8. 2022)
+
+- Event `00350`: Kravín fest 2022 (vol. 6), Kravín Chválkov `00219`, 5.–6. 8. 2022, 19 jmenovaných kapel včetně Plexis.
+- Nové event-only profily: Čich feny `00999`, Plán to kill `01000`, The Revolt `01001`, S.A.S. `01002`, Ejakulující kokos `01003`.
+- Čítače: band 1003, venue 219, event 350. Další krok: Chodrockfest, JamRock, Basinfirefest. Produkční import neproveden.
