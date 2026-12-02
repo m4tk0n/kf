@@ -23,15 +23,55 @@
   "sources": [
     {
       "url": "https://bandzone.cz/klub/futurum",
-      "note": "Profil místa Futurum, Praha, uvádí adresu Zborovská 82/7 a koncert Punkrock X-MAS vol. 19."
+      "note": "Profil místa Futurum, Praha, uvádí adresu Zborovská 82/7 a koncert Punkrock X-MAS vol. 19.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
     },
     {
       "url": "https://www.ticketportal.cz/event/Punk-Rock-Xmas-vol-19-The-Fialky-Stara-Puska-Nezfales-Stamgasti?idpartner=93KD",
-      "note": "Ticketportal potvrzuje Futurum Music Bar, Zborovská 82/7, Praha 5."
+      "note": "Ticketportal potvrzuje Futurum Music Bar, Zborovská 82/7, Praha 5.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
     },
     {
       "url": "https://futurum.musicbar.cz/",
-      "note": "Oficiální web klubu."
+      "note": "Oficiální web klubu.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
     }
+  ],
+  "key": "venue-futurum-music-bar-praha-cz",
+  "country_code": "CZ",
+  "website_url": "https://futurum.musicbar.cz/",
+  "facebook_url": null,
+  "phone": null,
+  "email": null,
+  "operator": null,
+  "venue_type": null,
+  "capacity": null,
+  "opened_year": null,
+  "closed_year": null,
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "high",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Historická účast Majklova strýčka ve Futuru je doložena jako plánovaná na 23. 11. 1988; výsledek koncertu není ověřen."
   ]
 }
