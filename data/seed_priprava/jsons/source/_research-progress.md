@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 1988 – Tvrdé jádro `00064` → Radegast `00404`, F.P.B. `00403`, Majklův strýček `00405`, Visací zámek `00406`, Zóna A `00185`, Už jsme doma `00407`; souběžně HNF → Rockfest 1987 `00063` → F.P.B. → Punkový parník `00062` a HNF → Rockfest 1988 → Už jsme doma → Punkový parník. Hloubka maximálně 3 hrany. Další krok: třetí hrana přes Radegast, Majklův strýček, Visací zámek, Masomlejn a Buřinky II – dohledat jejich konkrétní koncerty a místa; současně ověřit úplný program Rockfestu 1987 a oddělený záznam Live in Pakul '87.
+- **Aktivní větev:** HNF `00402` → Rockfest 88 – Tvrdé jádro `00064` → Radegast `00404`, F.P.B. `00403`, Majklův strýček `00405`, Visací zámek `00406`, Zóna A `00185`, Už jsme doma `00407`; HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: třetí hrana přes Radegast, Majklův strýček, Visací zámek a Už jsme doma – dohledat konkrétní koncerty a místa; současně ověřit úplný program Rockfestu 1987 a oddělený záznam Live in Pakul '87.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -17,11 +17,11 @@
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
 | Kapely | 409 | `00411` |
-| Místa | 53 | `00053` |
+| Místa | 54 | `00054` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=411`, `venue=53`, `event=67`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=412`, `venue=54`, `event=71`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -691,3 +691,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Akce: 67, poslední ID `00067`; nové typové indexy `_index_event_1985.json`, `_index_event_1987.json`, `_index_event_1988.json`.
 - Čítače: `band=411`, `venue=53`, `event=67`, `tour=2`.
 - Produkční import neproveden; změny zůstávají v `data/seed_priprava/`.
+
+## HNF – třetí hrana přes Masomlejn a Buřinky (2. 12. 2026)
+
+- Masomlejn 00410 byl doplněn z profilu České televize BIGBÍT: vznik v Havířově 1986, členové, styl crazy punk/hardcore, nahrávky a koncertní vazby. Zapsány samostatné záznamy 00068 (video koncertu v Brankách u Valmezu, 1986; den a prostor neznámé), 00069 (Mixuláš 86 v S-klubu Olomouc, konec 1986; přesný den neznámý) a 00070 (Live 89, 25. 4. 1989; město a venue zůstávají neznámé).
+- U Masomlejnu existuje nevyřešený rozpor v pořadí koncertních záznamů: ČT označuje Mixuláš v S-klubu za koncertní premiéru, zároveň ale archivuje video z „1. koncertu“ v Brankách. Obě události zůstávají oddělené; žádné pořadí není odhadnuto.
+- Buřinky II 00411 jsou nově doloženy jako ostravská kapela vzniklá na konci roku 1987 pod názvem Knedlík vzor 58. Před prvním koncertem 11. 12. 1988 v Žaláku se přejmenovaly na Buřinky II; před vystoupením přijaly zpěváka Rosťu Petříka. Druhý koncert se konal na jaře 1989 v Dolní Lhotě; event 00071 má datum null a období jaro 1989.
+- Historická etapa pod názvem Buřinky III má samostatný profil 00412, sdílené identity_id=00411. Oficiální web uvádí přejmenování kolem roku 2006, poslední koncert pro Libora Smejkala 9. 11. 2019 a návrat názvu Buřinky II po obnovení 25. 1. 2025.
+- Nové místo 00054: S-klub Olomouc, současná adresa 17. listopadu 43. ČT potvrzuje koncert Masomlejnu na Mixuláši v S-klubu na konci 1986; historická adresa roku 1986 nebyla samostatně ověřena.
+- Nové indexy: _index_event_1986.json (eventy 00068–00069) a _index_event_1989.json (eventy 00070–00071). Čítače nyní band=412, venue=54, event=71, tour=2.
+- Třetí hrana je nyní doložena: HNF → Žalák 1988 → Masomlejn → Live 89 a HNF → Žalák 1988 → Buřinky II → Dolní Lhota 1989. Produkční import neproveden.
