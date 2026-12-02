@@ -350,3 +350,11 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - Nový source profil `source_stare_pusky_network_2026.json` obsahuje městské a festivalové zdroje, archiv The Fialky, koncertní archiv Volantu a detail navazujícího koncertu na 007.
 - Aktuální čítače po zápisu: **117 kapel, 33 míst, 34 akcí 2026, 2 turné**. Indexy a všechna použitá ID byla ověřena. Produkční import neproveden.
 - Další krok: návrat k hlavní frontě **I.Z.S. → Distrofest II (10. 10. 2026, Praha)**; u Starých pušek zůstávají otevřené další historické koncerty před rokem 2026 a ověření rozdílných festivalových line-upů.
+
+
+### Doplnění původu Starých pušek – Degradace, Proti směru a Naarden (2. 12. 2026)
+
+- Doplněny nové profily **Naarden 00118** (historická alternativně punková kapela z Jeseníku) a **Degradace 00119** (Ostrava, vznik 1999; pod tímto názvem od 2001). Naarden je doložen dobovým koncertním plakátem z roku 2006; personální vazba na členy Starých pušek zůstává nepotvrzená.
+- Zpřesněny vazby: Petr „Sydney“ Matěj působil v Degradaci do roku 2010 a po odchodu založil Staré pušky; Martin „Bart“ Hájek byl zakládajícím členem Proti směru a později působil ve Starých puškách. Starší rozhovor Degradace potvrzuje také hostování bubeníka Standy z Jeseníku; jeho totožnost s členem Naardenu není doložena.
+- Do `source_stare_pusky_network_2026.json` přidán samostatný source záznam pro historické kořeny. Profil Proti směru 00012 a Staré pušky 00049 mají vzájemně odpovídající důkazní odkazy. Kapely zůstávají samostatnými identitami.
+- Nový počet kapel: **119**; místa 33, akce 2026 34, turné 2. Produkční import neproveden.
