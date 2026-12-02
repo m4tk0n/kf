@@ -1477,3 +1477,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Účasti zůstávají `announced`, protože stránka je programový listing a individuální post-event potvrzení zatím chybí.
 - Source profil: `source_krasny_volant_fest_2022_punkfloid.json`. Produkční import neproveden.
 - Další krok: zpracovat další doložené akce z oficiálního archivu Punk Floid 2022 a porovnat je s archivy ostatních prioritních kapel.
+
+
+## Punk Floid + Volant – Vagon Praha (2. 12. 2026)
+
+- Event `00218`: Punk Floid + Volant, 11. 11. 2022, Vagon Music Pub & Club, Praha (`00014`).
+- Oficiální stránka Punk Floid uvádí dveře 19:30, Punk Floid 21:00, Volant 22:00, vstupné 200 Kč a afterparty od půlnoci.
+- Použity existující profily Punk Floid `00018`, Volant `00058` a venue `00014`. Druhý záznam Vagon `00048` má stejnou adresu; pro novou vazbu byl zvolen existující záznam s oficiálním názvem Vagon Music Pub & Club `00014`, duplicita zůstává k auditu.
+- Účasti zůstávají announced; chybí nezávislé post-event potvrzení.
+- Source profil: `source_punk_floid_volant_vagon_2022.json`. Produkční import neproveden.
