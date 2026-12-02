@@ -5,7 +5,7 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 29 confirmed_performed, 1 not_performed, 35 announced z 65 setů.
+- **Dokončená pracovní jednotka:** Fest Pod Parou 2022 (`00198`) – doplněna úplná páteční Stage A podle oficiálního finálního plakátu, opraveny festivalové dny setů a nově potvrzeny Barbar Punk a Totální nasazení. Aktuální stav: 30 confirmed_performed, 1 not_performed, 34 announced z 65 setů.
 
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
 - **Aktivní větev:** Kompletní ročníkový průchod 2022; nepokračovat do roku 2021, dokud nebude rok 2022 uzavřen podle metodiky. Hloubka maximálně 3 hrany.
@@ -2038,3 +2038,12 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Aktuální kontrolní součet eventu: **29 confirmed_performed, 1 not_performed (Muerti), 35 announced z 65 setů**.
 - Další krok: pokračovat post-event kontrolou zbývajících 35 oznámených účastí, prioritně Censorshit (`00651`) a dále Záviš, Našrot a další nově doplněné páteční Stage A kapely. Rok 2021 nezačínat; produkční import neproveden.
 - Zdroje: https://bandzone.cz/bloodymary?at=gig&cd=1&gy=2022; https://bandzone.cz/malomocnostprazdnoty?at=gig&gy=2022.
+
+
+## Fest Pod Parou 2022 – potvrzení Našrot (2. 12. 2026)
+
+- Oficiální koncertní archiv kapely Našrot výslovně uvádí 29. 7. 2022, Trutnov – Bojiště, Pod Parou, přibližně 14:40–15:35. Účast kapely `00781` byla změněna na `confirmed_performed`.
+- Zdroj byl doplněn do profilu Našrot i eventu `00198`; založen source profil `source_nasrot_fest_pod_parou_2022.json`. Čas souhlasí s oficiálním plakátem: 14:40, Stage A.
+- Aktuální kontrolní součet eventu: **30 confirmed_performed, 1 not_performed (Muerti), 34 announced z 65 setů**.
+- Další krok: pokračovat post-event kontrolou zbývajících 34 oznámených účastí, prioritně Censorshit (`00651`) a Záviš. Rok 2021 nezačínat; produkční import neproveden.
+- Zdroj: https://www.nasrot.cz/akce/koncerty/s35.aspx.
