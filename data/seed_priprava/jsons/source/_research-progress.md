@@ -729,3 +729,6 @@ Precedens `00418`: vedle prvního koncertu v dubnu 1982 (`00081`) je doložen ta
 
 
 Tři sestry `00419` → první oficiální koncert v Klubu 001 na Strahově na jaře 1986 (`00083`); soukromý večírek Hollywood I v létě 1985 není veřejným koncertem. Založena venue Klub 001 Strahov `00060`, odlišná od Klubu 007. Přes Tři sestry jsou na třetí hraně doplněny předchozí kapely/projekty Spálená Tlumivka `00423` a Traktor `00424`.
+
+
+Radegast `00404` → koncerty v roce 1985: Valašské Meziříčí `00084`, Havířov `00085` a Stará Lysá `00086`. ČT BIGBÍT potvrzuje všechna tři města po návratu bubeníka na jaře 1985; přesné dny a venue nejsou uvedeny.
