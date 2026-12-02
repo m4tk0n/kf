@@ -5,9 +5,9 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** Rekonstrukce všech známých ročníků Punk Islandu 2002–2008 a obnovených akcí 2025–2026; zapsány eventy 00038–00045 a nové profily kapel 00112–00253.
+- **Dokončená pracovní jednotka:** Doplnění dobového reportu Punk Island 2002 a předfestivalového článku Punk Island 2003; eventy 00043–00045 a profily kapel aktualizovány, nové profily 00254–00257.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** doplnit chybějící účinkující historických ročníků Punk Island 2002–2004 (zejména 2002: pouze 3 potvrzená jména; 2003: 14; 2004: 29 z avizovaných 40), ověřit identity neúplných profilů a pokračovat ve vazbách obnoveného festivalu 2025–2026.
+- **Aktivní větev:** doplnit chybějící účinkující historických ročníků Punk Island 2002–2004 (2002: 8 jmen z 27; 2003: 19 jmen z historického odhadu 38; 2004: 29 z avizovaných 40), ověřit identity neúplných profilů a pokračovat ve vazbách obnoveného festivalu 2025–2026.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 253 | `00253` |
+| Kapely | 257 | `00257` |
 | Místa | 37 | `00037` |
 | Akce 2026 | 37 | `00037` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=253`, `venue=37`, `event=45`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=257`, `venue=37`, `event=45`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -466,3 +466,13 @@ Pokračovat přes vazbu Davová psychóza ↔ Zeměžluč: dohledat konkrétní 
 - **2007:** Ticketportal uvádí hlavní program 20.–21. 7., ale otevření festivalových bran již 19. 7. ve 12:00. Event 00040 má období 19.–21. 7. a hlavní koncertní datum 20.–21. 7.
 - **2008:** Punkgen fotogalerie uvádí 17.–18. 7.; Punkgen koncertní archiv, Punk Portal a archiv The Fialky potvrzují program 18.–19. 7. Event 00039 zachycuje širší rozpětí 17.–19. 7. a uvádí hlavní program 18.–19. 7. Čas The Fialky je rovněž rozporný: jejich archiv uvádí 12:00, festivalový program 12:55–13:30.
 - Neúplné line-upy: 2002 pouze 3 potvrzená jména, 2003 14, 2004 29 z avizovaných 40. Další výzkum má přednostně hledat dobové plakáty, programy a archivní stránky k těmto třem ročníkům.
+
+
+## Punk Island 2003 – doplnění předfestivalového článku (2. 12. 2026)
+
+- Vasárnap 4. 7. 2003 zveřejnil předfestivalový přehled „Doborgazi underground“ pro Punk Island 18.–19. 7. 2003. Jmenuje mimo jiné Cool Head Clan, Argies, Scrapy, Skeptic Eleptic a Ex-Tip; výslovně však upozorňuje, že jde pouze o výběr účinkujících.
+- Event 00044 doplněn o pět vazeb. Ex-Tip je alias již existujícího profilu Extip 00168; Scrapy používá existující profil 00208. Nové minimální zahraniční profily: Argies 00255, Cool Head Clan 00256 a Skeptic Eleptic 00257.
+- Celkový počet doložených jmen ročníku 2003 se zvýšil ze 14 na 19; z historicky uváděných 38 kapel zůstává 19 jmen neidentifikovaných. Nový source záznam je v `source_punk_island_2003.json`; profily Extip a Scrapy mají doplněn důkazní odkaz.
+- Opraveno také počítání neúplného ročníku 2004: 29 doložených z 40 znamená 11 chybějících, nikoli 12.
+- Aktuální čítače po této dávce: 257 kapel, 37 míst, 45 akcí, 2 turné. Produkční import neproveden.
+- Další konkrétní krok: dohledat úplný program 38 kapel ročníku 2003; následně hledat další jména ročníků 2002 a 2004.
