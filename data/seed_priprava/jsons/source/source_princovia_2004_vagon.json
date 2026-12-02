@@ -92,20 +92,20 @@
       {
         "entity_key": "event-princovia-davova-psychosa-svidnik-2004-03-04",
         "entity_type": "event",
-        "field_name": "date;venue;bands;price;description",
-        "evidence": "Report popisuje koncert Princovia a Davovej Psychózy 4. 3. 2004, vstupné 70 SKK a pivo 25 SKK."
+        "field_name": "date;bands;price;description",
+        "evidence": "Report popisuje čtvrteční koncert 4. 3. 2004 a uvádí vstupné 70 SKK a pivo 25 SKK; místo je v rozporu mezi nadpisem a tělem textu, proto není přiřazeno město ani venue."
       },
       {
         "entity_key": "event-princovia-davova-psychosa-svidnik-2004-03-05",
         "entity_type": "event",
         "field_name": "date;venue;bands;price;description",
-        "evidence": "Report výslovně popisuje páteční opakování akce ve Svidníku 5. 3. 2004, Princovia kolem 22:00, Davová Psychóza ve 23:00 a vstupné 100 SKK."
+        "evidence": "Report výslovně popisuje páteční opakování ve Svidníku, příjezd do Holíčstva kolem 20:30, Princovia přibližně 22:00, Davová Psychóza 23:00 a vstupné 100 SKK."
       },
       {
         "entity_key": "venue-holicstvo-svidnik",
         "entity_type": "venue",
         "field_name": "name;city;description",
-        "evidence": "Report uvádí Holíčstvo ve Svidníku jako místo koncertu."
+        "evidence": "Tělo reportu jednoznačně spojuje Holíčstvo se svidnickým pátečním opakováním koncertu 5. 3. 2004; nadpis uvádí stejný název místa také vedle data 4. 3., ale tělo textu je nejednoznačné."
       },
       {
         "entity_key": "band-princovia-sk",
@@ -131,6 +131,6 @@
     "accessed_at": "2026-12-02",
     "http_status": null,
     "content_hash": null,
-    "notes": "Jeden report popisuje dva po sobě jdoucí koncerty. Záznam 5. 3. je odvozen z výslovného údaje o pátečním opakování po čtvrteční akci 4. 3.; obě data odpovídají kalendáři roku 2004."
+    "notes": "Report popisuje dva po sobě jdoucí koncerty. Čtvrteční 4. 3. 2004 je evidován bez města a venue kvůli rozporu mezi nadpisem a textem. Páteční opakování 5. 3. 2004 je jednoznačně ve Svidníku, Holíčstvo."
   }
 ]
