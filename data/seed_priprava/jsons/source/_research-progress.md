@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 601 | `00607` |
-| Místa | 135 | `00135` |
-| Akce | 194 | `00194` |
+| Kapely | 636 | `00642` |
+| Místa | 136 | `00136` |
+| Akce | 195 | `00195` |
 | Turné | 3 | `00003` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=607`, `venue=135`, `event=194`, `tour=3`.
+Autoritativní čítače v `jsons/_counters.json`: `band=642`, `venue=136`, `event=195`, `tour=3`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -1353,3 +1353,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Event `00194`: Punkrock X-MAS 2025, 6. 12. 2025, Futurum Music Bar, Praha. Festivaly.eu uvádí The Fialky + Staré Pušky + další; archiv Nežfaleš potvrzuje uskutečnění akce a jejich vlastní vystoupení.
 - Staré Pušky zůstávají announced, protože použitý post-event zdroj nepotvrzuje samostatně jejich odehrání; line-up je neúplný, další účinkující nejsou v použitém zdroji jmenováni.
 - Další krok: pět dohledaných festivalových vystoupení Starých pušek v roce 2023 – Tři Sestry Open Air, Mighty Sounds, Punkrock Beach Party, Fest Pod Parou a Punkáči deťom.
+
+
+## Staré pušky → Punkáči deťom 2023 (2. 12. 2026)
+
+- Event `00195`: Punkáči deťom 2023, 23.–26. 8. 2023, Kemping Rybníky Opatovce, Opatovce (SK), venue `00136`. Dvanáctý ročník, dvě pódia, více než 60 účinkujících. TASR a Trenčín Region potvrzují termín a místo; aftermovie zveřejněné 9. 10. 2023 potvrzuje uskutečnění.
+- Line-up obsahuje 54 jmen doložených archivem Darkzin a GoOut; není vydáván za úplný, protože zdroje uvádějí více než 60 účinkujících. The Baboon Show odpadli a nejsou v line-upu.
+- Staré pušky `00049` jsou potvrzeny archivem odehraných koncertů Festivaly.eu; přesný den a čas setu nejsou uvedeny. Nežfaleš `00004` potvrzuje oficiální archiv na 26. 8. 2023. Degradace `00119` a Bratislavské Dievčatá `00022` jsou uvedeny v jejich gigografiích Festivaly.eu. Ostatní účastníci zůstávají announced bez individuálního post-event důkazu.
+- Aftermovie používá skladbu „Naše firma“ projektu Stará Puška `00025`; nejde o důkaz vystoupení skupiny Staré pušky `00049`, projekty zůstávají oddělené.
+- Přidáno místo `00136`, 35 nových minimálních profilů `00608`–`00642`, source profil `source_stare-pusky_punkaci-detom-2023.json`; aktualizovány indexy a čítače. Produkční import neproveden.
+- Další krok: dohledat přesný den/čas setu Starých pušek a individuální post-event potvrzení dalších prioritních CZ/SK kapel; poté pokračovat zbývajícími festivalovými větvemi 2023.
