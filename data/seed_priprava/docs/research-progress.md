@@ -184,3 +184,10 @@ Otevřena nová výzkumná větev F.O.S.GEN. s maximální hloubkou 2 hrany. Zal
 Zdroje: https://www.fobiazine.net/news_detail/22378/vzdor-fest-xii-uz-tento-vikend-v-hostasovicich ; https://bandzone.cz/koncert/557181-praha-hospoda-brouk-fuck-off-system-generator-tour ; https://bandzone.cz/koncert/558758-2026-02-21-thepeacemakers-bajkazyl-hradec-kralove ; https://www.afed.cz/text/8530/hudbou-proti-spd?lang=czech ; https://www.facebook.com/share/18FjNAmjzH .
 
 Otevřené koncertní kandidáty: 15. 11. 2025 Hospoda Brouk (Praha); 21. 2. 2026 Bajkazyl (Hradec Králové); 7. 5. 2026 Cross Club (Praha); 23. 5. 2026 JelenFest / U Jelena (Mimoň); 5. 6. 2026 Narozeninoví Marvini (Praha-Motol); 7. 8. 2026 Jump or Die Fest (Prostřední Bečva); 15. 8. 2026 Vzdor Fest (Hostašovice); 6. 11. 2026 Last Fuck Off System Generator Party (Ostrava). U všech je nutné deduplikovat a ověřit skutečné odehrání a úplný line-up. Historický výskyt názvu Fosgen v tisku 80. let zatím není ztotožněn s dnešní kapelou. Diskografie, rok založení a sestava zůstávají otevřené. Produkční import neproveden.
+
+
+## 2. 12. 2026 – F.O.S.GEN. – vznik a zakladatel
+
+Doplněn profil `00514` o uživatelský podklad: vznik na přelomu let 2022/2023 v Praze, první koncerty a záznamy v roce 2023, zakladatel a zpěvák Dominik „Pudink“ Sikora, DIY způsob fungování a personální obměny na postu kytaristy. Doplněny žánrové a ideové souvislosti: extreme environmental anarcho punk / street punk, hardcore a thrash metalové prvky, antifašismus a environmentální témata.
+
+Uživatel odkázal na rozhovory ve fanzinu The Punkavec: číslo 2, rubrika „Mládí vřed“, a číslo 10, rozhovor se zpěvákem Pudinkem. Přímé skeny, bibliografické údaje a přesné citace zatím nebyly dohledány; tato fakta jsou proto v profilu označena jako uživatelský podklad, nikoli nezávisle ověřená. Environmentální projekty Dominika Sikory v Indonésii a ochrana mořských želv zůstávají samostatným bodem k ověření. Přesné datum prvního koncertu, venue, sestava v jednotlivých obdobích a diskografie zůstávají otevřené. Produkční import neproveden.
