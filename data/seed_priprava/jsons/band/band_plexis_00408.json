@@ -28,12 +28,16 @@
     {
       "type": "profile",
       "url": "https://www.sorfest.cz/plexis/"
+    },
+    {
+      "type": "bandzone",
+      "url": "https://bandzone.cz/plexis?at=info"
     }
   ],
   "logo_url": null,
   "description": {
     "period": "1984–2022",
-    "text": "Pražská punková skupina založená kolem Petra „Sida“ Hoška roku 1984, zpočátku vystupující také jako Plexis PM. Ranou sestavu tvořili Petr Hošek, Áda Vitáček, Marek Sibřina a Martin Bíňovec. Vystoupila na Punkovém parníku 6. 7. 1985; Paměť národa výslovně potvrzuje vystoupení skupiny s Petrem Hoškem. Česká hudební databáze uvádí aktivitu 1984–2022 a proměny sestav. Diskografie obsahuje alba, demo, kompilace a pozdější živé vydání koncertního materiálu z roku 1985."
+    "text": "Pražská punková skupina založená kolem Petra „Sida“ Hoška roku 1984, zpočátku vystupující také jako Plexis PM. Ranou sestavu tvořili Petr Hošek, Áda Vitáček, Marek Sibřina a Martin Bíňovec. Vystoupila na Punkovém parníku 6. 7. 1985; Paměť národa výslovně potvrzuje vystoupení skupiny s Petrem Hoškem. Česká hudební databáze uvádí aktivitu 1984–2022 a proměny sestav. Diskografie obsahuje alba, demo, kompilace a pozdější živé vydání koncertního materiálu z roku 1985. V roce 2022 je Plexis uveden v archivních programech koncertů na Melodce v Brně (12. 5.) a ve Slash Baru v Karlových Varech (21. 5.); u obou zůstává konkrétní odehrání setu bez nezávislého post-event potvrzení. Další archivní listingy z roku 2022 jsou ve frontě k samostatnému zpracování."
   },
   "first_concert": null,
   "discography": [
@@ -112,6 +116,32 @@
     {
       "url": "https://collaborate.darkzin.cz/shlednute-kapely/plexis/",
       "note": "Darkzin – archiv „Shlédnuté kapely“ uvádí Fest Pod Parou 2021 + 2022 (vol. 19), 28.–30. 7. 2022, na Bojišti v Trutnově. Záznam je v archivu konkrétní kapely; bereme jej jako post-event evidenci účasti, nikoli doklad přesného času setu."
+    },
+    {
+      "url": "https://bandzone.cz/plexis?at=info",
+      "note": "Oficiální profil kapely uvádí historii, členy, změny sestav a koncertní chronologii od roku 1984.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "description",
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://rocksound.cz/akce/plexis-brno/",
+      "note": "Koncert Plexis na Melodce 12. 5. 2022, support Pořád stejně a T-Bone, čas a cena.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-adhd-helmut-zkrat/",
+      "note": "Koncert Plexis, ADHD Helmut a Zkrat ve Slash Baru v Karlových Varech 21. 5. 2022.",
+      "role": "secondary",
+      "supports": [
+        "concert_history"
+      ]
     }
   ],
   "country_code": "CZ",
@@ -131,6 +161,7 @@
   "verification_level": "medium",
   "checked_at": "2026-12-02",
   "notes": [
-    "Diskografie je průběžná; do discography jsou ponechána pouze vydání s doloženým rokem a nosičem. Otevřené položky se doplní po ověření katalogů."
+    "Diskografie je průběžná; do discography jsou ponechána pouze vydání s doloženým rokem a nosičem. Otevřené položky se doplní po ověření katalogů.",
+    "Plexisovjanka 00588 je samostatný vzpomínkový projekt a nesmí sdílet identity_id s Plexis 00408."
   ]
 }
