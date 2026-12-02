@@ -883,3 +883,10 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Pokud je doloženo pozdější zrušení, náhrada nebo neuskutečněné vystoupení, kapela se z plakátové sestavy neodstraňuje. Změna se zaznamená v popisu akce jako následná informace.
 - Koncerty jedné kapely na více místech během téhož dne jsou možné. Samotná shoda data ani více vystoupení není důvodem ke zpochybnění některé akce; prověřují se konkrétní časy a reálná možnost přesunu pouze tehdy, pokud jsou dostupné.
 - Rozdílný den v dalším soupisu je evidenční odchylka, nikoli automatický důkaz chyby plakátu.
+
+### Globální jedinečnost identifikátorů a kontrola indexů
+
+- ID kapel a venue musí být jedinečná v celém typu, nikoli pouze v jednom souboru nebo ročníku. ID eventu musí být jedinečné napříč všemi ročníkovými event indexy.
+- Před přidělením nového ID načti aktuální čítač i všechny relevantní indexy a ověř, že ID ještě není použito. Nikdy nepředpokládej, že čítač nebo `_status.json` je aktuální bez porovnání s indexy.
+- Při každém zápisu zkontroluj duplicity ID i cest, existenci cílových souborů a soulad mezi profilem, typovým indexem, ročním event indexem, čítačem a `_status.json`.
+- Po opravě kolize nikdy nepřepisuj existující entitu. Zachovej původní ID a konfliktní novou entitu přečísluj na nové globálně volné ID; oprav všechny indexy a reference.
