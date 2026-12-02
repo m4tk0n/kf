@@ -1,0 +1,66 @@
+{
+  "type": "event",
+  "id": "00253",
+  "tour_id": null,
+  "key": "event-ee-krest-alba-posledni-meenu-pbbowling-pribram-2022-11-11",
+  "name": "Křest nového alba E!E – Poslední Me!eNU",
+  "event_type": "concert",
+  "date": "2022-11-11",
+  "date_from": "2022-11-11",
+  "date_to": "2022-11-11",
+  "city": "Příbram",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00166",
+  "venue_key": "venue-pbbowling-na-chmelnici-pribram-cz",
+  "price": "200 Kč",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-11-11",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": "20:00",
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-11-11",
+    "text": "Křest nového alba E!E Poslední Me!eNU v PBbowling bar Na Chmelnici v Příbrami. Detail koncertu uvádí začátek ve 20:00 a vstupné 200 Kč."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/529109-pribram-pbbowling-na-chmelnici-krest-noveho-alba-e-e-posledni-me-enu"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/529109-pribram-pbbowling-na-chmelnici-krest-noveho-alba-e-e-posledni-me-enu",
+      "note": "Detail koncertu uvádí křest alba E!E Poslední Me!eNU, 11. 11. 2022 v 20:00, PBbowling na Chmelnici, Příbram, vstupné 200 Kč.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_bandzone_event_detail",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Archiv proběhlých koncertů E!E uvádí stejnou akci 11. 11. 2022."
+  ]
+}
