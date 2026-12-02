@@ -1,0 +1,63 @@
+{
+  "type": "event",
+  "id": "00290",
+  "key": "event-xiii-stoleti-ostrava-2025",
+  "name": "XIII. Století – Ostrava 2025",
+  "event_type": "concert",
+  "date": "2025-03-13",
+  "date_from": "2025-03-13",
+  "date_to": "2025-03-13",
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00098",
+  "venue_key": "venue-barrak-music-club-ostrava-cz",
+  "price": "450 Kč (předprodej)",
+  "time_start": "20:00",
+  "bands": [
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2025-03-13",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Samostatný koncert XIII. století. Detailní archivní listing uvádí datum, venue, začátek a vstupné."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ostrava-2025/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/xiii-stoleti-ostrava-2025/",
+      "note": "Detail uvádí 13. 3. 2025, Klub Barrák, začátek 20:00, vstupné 450 Kč a XIII. století.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "venue_key",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "detailed_event_archive_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účast XIII. století zůstává announced; individuální post-event důkaz nebyl nalezen."
+  ]
+}
