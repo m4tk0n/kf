@@ -2504,3 +2504,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - U Call the Cops prověřen Concert Archives; dostupný záznam uvádí až vystoupení Pod Parou 29. 7. 2023, nikoli 2022. Pro ročník 2022 tedy nejde o důkaz.
 - Doplňkově dohledáno oficiální video Konfliktu z Trutnova 1. 8. 2022 (`https://www.youtube.com/watch?v=DvERzWZ8jBo`), které potvrzuje jejich účast; Konflikt už byl veden jako `confirmed_performed`, proto se stav nemění. Video Do řady! z 21. 8. 2022 bylo rovněž už zohledněno.
 - Stav eventu `00198`: **42 confirmed_performed, 1 not_performed, 22 announced**. Ročník 2021 zůstává uzavřený, dokud nebude 2022 dokončen.
+
+
+## Fest Pod Parou 2022 – další ověřovací průchod účastí (2. 12. 2026, pokračování)
+
+- **Čertůf Punk (00681)**: změněno z `announced` na `confirmed_performed`. Video „Čertůf Punk – Zkurvenej den“, zveřejněné 7. 8. 2022, výslovně popisuje záznam jako vystoupení na Festu Pod Parou XIX v Trutnově 30. 7. 2022. Zdroj: https://www.youtube.com/watch?v=muejIiUZz-0.
+- Další cílené hledání videí a archivů pro Prawda, Stále Nič, Záviš, The Locos, Veselí Koníci, Roztrhlej Dedáč, Izerbejdżan, Adam Bomb a Ga-Ga Zielone Żabki nepřineslo přímý post-event důkaz. Jejich stav zůstává `announced`.
+- **Adam Bomb**: oficiální současný web uvádí aktuální tour dates 2026, nikoli historický archiv roku 2022; bez důkazu pro Trutnov.
+- **Deez Nuts**: Concert Archives a Ents24 uvádějí v červenci 2022 jiné koncerty (Košice 6. 7., 2000Trees 6.–9. 7.) a březnové evropské turné bylo odloženo na 2023; žádný z těchto zdrojů nepotvrzuje Trutnov 28.–30. 7. 2022.
+- **Izerbejdżan**: oficiální polský vězeňský článek potvrzuje koncert kapely 12. 11. 2022 v Zarębě, nikoli Fest Pod Parou. Není to důkaz účasti na festivalu.
+- **Čertůf Punk** je nyní 43. potvrzeným účinkujícím; stav eventu `00198`: **43 confirmed_performed, 1 not_performed, 21 announced**. Ročník 2021 zůstává uzavřený.
