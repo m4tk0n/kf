@@ -1756,3 +1756,12 @@ Nový profil Do Konce? 00507 (Rokycany, punk rock) a místo Podbrdská hospoda 0
 Indexované počty: 505 kapelních profilů, 93 míst, 126 akcí, 2 turné. Nejvyšší přidělená ID: band 00507, venue 00093, event 00137. Produkční import neproveden. Všechny nové záznamy zůstávají pending. Produkční import neproveden.
 
 Další krok: pokračovat třetí hranou přes Nízkou úroveň 00080 z eventu 00129 (21. 8. 2021, U Pardála), prohledat její archivy koncertů 2020–2024 a deduplikovat proti existujícím eventům.
+### P.V.A. – třetí hrana přes Nízkou úroveň (2. 12. 2026)
+
+Z eventu 00129 (P.V.A., Nízká úroveň, Kullt Sklla a Zputnik; 21. 8. 2021, U Pardála) pokračuje třetí hrana přes profil Nízké úrovně. Zapsán event 00138: 28. 10. 2023, U Pardála, Rokycany; Důležitá in Formace, Nízká úroveň, Plesnivý fazole a Wosa; začátek 18:30, vstupné 150 Kč. Akci nezávisle potvrzují archivy Nízké úrovně, Důležité in Formace a U Pardála.
+
+Všechny čtyři kapely i místo U Pardála 00073 již měly profily, proto nebyla založena žádná nová kapela ani venue. Source profil source_pva_branch_nizka-uroven_2023.json propojuje tři archivní důkazy. Event 00138 zůstává pending.
+
+Indexované počty: 505 kapelních profilů, 93 míst, 127 akcí, 2 turné. Nejvyšší přidělená ID: band 00507, venue 00093, event 00138. Produkční import neproveden.
+
+Další krok: pokračovat archivem Nízké úrovně v hloubce 3, zpracovat další doložené koncerty 2020–2024 a deduplikovat je proti existujícím eventům.
