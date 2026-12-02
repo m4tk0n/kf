@@ -1659,7 +1659,7 @@ Třetí hrana přes záznam: Z kopce `00413` → split album *Ještě pořád ta
 
 ### Aktuální stav po větvi HNF
 
-420 indexovaných kapel (poslední ID `00422`), 60 míst (poslední ID `00060`), 83 akcí (poslední ID `00083`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
+420 indexovaných kapel (poslední ID `00422`), 60 míst (poslední ID `00060`), 86 akcí (poslední ID `00086`) a 2 turné. Všechny nové a doplněné záznamy zůstávají pending. Produkční import neproveden.
 
 
 ## První koncerty laureátů Rockfestu 87 – třetí hrana (2. 12. 2026)
@@ -1680,3 +1680,8 @@ Precedens `00418` má vedle prvního koncertu v dubnu 1982 také doložený brn�
 Tři sestry `00419` odehrály první oficiální koncert na jaře 1986 v Klubu 001 na Strahově (`00083`). Soukromé vystoupení Hollywood I v létě 1985 není vedeno jako veřejný koncert. Založena historická venue Klub 001 Strahov `00060`, adresa Vaníčkova 7, blok 01; jde o jinou lokalitu než Klub 007. Na třetí hraně jsou doplněny předchozí projekty Spálená Tlumivka `00423` a Traktor `00424`; jejich samostatné koncerty zůstávají otevřené.
 
 Aktuální počty indexovaných záznamů: 422 kapel (poslední ID 00424), 60 míst (poslední ID 00060), 83 akcí (poslední ID 00083), 2 turné. Produkční import neproveden.
+
+
+Radegast `00404` má doplněny tři koncerty z roku 1985: Valašské Meziříčí (`00084`), Havířov (`00085`) a Stará Lysá (`00086`). ČT BIGBÍT potvrzuje města, přesné dny a venue neuvádí.
+
+Aktuální počty indexovaných záznamů: 422 kapel (poslední ID 00424), 60 míst (poslední ID 00060), 86 akcí (poslední ID 00086), 2 turné. Produkční import neproveden.
