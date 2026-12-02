@@ -1753,6 +1753,6 @@ Z eventu 00127 (P.V.A. + Důležitá in Formace, Depo 2015, 14. 8. 2020) pokrač
 
 Nový profil Do Konce? 00507 (Rokycany, punk rock) a místo Podbrdská hospoda 00093; přesná adresa zůstává neznámá. Důležitá in Formace 00498 a Nízká úroveň 00080 jsou znovu použity. Source profil source_pva_branch_dulezita-in-formace_2020.json obsahuje tři archivní důkazy a konkrétní vazby.
 
-Čítače: 507 kapel, 93 míst, 137 akcí, 2 turné. Všechny nové záznamy zůstávají pending. Produkční import neproveden.
+Indexované počty: 505 kapelních profilů, 93 míst, 126 akcí, 2 turné. Nejvyšší přidělená ID: band 00507, venue 00093, event 00137. Produkční import neproveden. Všechny nové záznamy zůstávají pending. Produkční import neproveden.
 
 Další krok: pokračovat třetí hranou přes Nízkou úroveň 00080 z eventu 00129 (21. 8. 2021, U Pardála), prohledat její archivy koncertů 2020–2024 a deduplikovat proti existujícím eventům.
