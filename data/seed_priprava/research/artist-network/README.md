@@ -1325,3 +1325,12 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Třetí hrana ověřena přes Nechápadla fest 2026, 11.–12. 4. 2026, Sokolovna Chotěboř. Bandzone uvádí deset kapel a vstupné 500 Kč v předprodeji / 600 Kč na místě.
 - Zapsáno sedm nových profilů 00098–00104: Banda, Agtergat, Kanárci, Pivo Zdarma!, Pozor Mamut, Fousatej Had a Hellraisers (acoustic covers) HK. Stávající profily Psychohlína, Bermudskej Kvádr a Nechápadla byly znovu použity. Rozpor Fousatej Had/Hat zachován.
 - Sokolovna Chotěboř 00029, event Nechápadla fest 2026 00029. Zdrojový profil `source_nechapadla_fest_2026.json`. Celkový stav: 104 kapel, 29 míst, 29 akcí 2026, 2 turné. Produkční import neproveden.
+
+
+## Stará Puška – sólový projekt a koncertní vazby 2026 (2. 12. 2026)
+
+- Existující profil Stará puška 00025 představuje sólový projekt Petra „Sydneyho“ Matěje. Staré pušky 00049 jsou samostatná kapela založená na konci roku 2010. Český rozhlas uvádí Starou pušku jako komornější podobu kapely; identity se neslučují a koncerty se přidělují podle konkrétního programu.
+- Zapsány tři eventy: GOD SAVE THE CHAOS fest volume 12 (13.–14. 6. 2026, U potoka za kempem, Střelské Hoštice, event/venue 00030), Střepy a střípky – Akustický Žižkov podruhé (13. 11. 2026, Hospůdka Nad Viktorkou, event/venue 00032) a Punk Rock Xmas vol. 19 (12. 12. 2026, Futurum Music Bar, event/venue 00031).
+- GOD SAVE aftermovie potvrzuje skutečně odehrané vystoupení Staré Pušky a dalších kapel. Rozpor Modrý Pondělí vs. Pondělníci je otevřený; čas 19:00 nebyl přiřazen konkrétnímu profilu. Střepy a střípky má čas začátku nejednotný 19:00/20:00, proto zůstává null. Punk Rock Xmas má oficiální set Stará Puška 20:00–21:00.
+- Nové profily 00105–00111: Modrý Pondělí, Do řady!, TOSH!, Crow to Crow, Krwawý Koleno, Garage Rattlesnakes a Death in Your Yard (Izrael; pouze minimální účastnický záznam). Aktualizovány také existující profily Staré Pušky, Funkce šroubu, PPB, The Fialky, Nežfaleš a Štamgasti.
+- Zdrojový soubor `source_stara_puska_2026.json`. Celkový stav seedu: 111 kapel, 32 míst, 32 akcí 2026, 2 turné. Produkční import neproveden.
