@@ -1,0 +1,90 @@
+{
+  "type": "event",
+  "id": "00239",
+  "tour_id": "00004",
+  "key": "event-tri-sestry-open-air-tour-2022-pardubice",
+  "name": "Pivovar Pernštejn",
+  "event_type": "concert",
+  "date": "2022-05-27",
+  "date_from": "2022-05-27",
+  "date_to": "2022-05-27",
+  "city": "Pardubice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00155",
+  "venue_key": "venue-pardubicky-pivovar-pardubice-cz",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-05-27",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00419",
+      "band_key": "band-tri-sestry-cz",
+      "name": "Tři Sestry",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-05-27",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00644",
+      "band_key": "band-mzh-unknown",
+      "name": "MZH",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-05-27",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-05-27",
+    "text": "Zastávka turné Tři sestry – Letní open air tour 2022. Bandzone uvádí E!E, Tři Sestry a MZH. "
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/526401-2022-05-27-ee-pivovar-pernstejn"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/526401-2022-05-27-ee-pivovar-pernstejn",
+      "note": "Detail koncertu Bandzone uvádí datum 2022-05-27, místo Pivovar Pernštejn a účinkující E!E, Tři Sestry a MZH.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_bandzone_event_detail",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "E!E je confirmed_performed z archivu proběhlých koncertů; Tři Sestry a MZH jsou zatím announced podle detailu koncertu."
+  ]
+}
