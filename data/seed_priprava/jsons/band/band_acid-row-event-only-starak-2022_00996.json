@@ -5,23 +5,30 @@
   "identity_id": "00996",
   "name": "Acid Row",
   "aliases": [],
-  "city": null,
+  "city": "Praha",
   "country": "CZ",
   "country_code": "CZ",
-  "formed": null,
-  "genres": [],
+  "formed": 2009,
+  "genres": [
+    "psychedelic doom rock",
+    "stoner rock"
+  ],
   "classification": "unclassified",
   "urls": [
     {
       "type": "event_listing",
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/starak-fest-2022-vol-18-/"
+    },
+    {
+      "type": "profile",
+      "url": "https://www.darkzin.cz/shlednute-kapely/acid-row/"
     }
   ],
   "website_url": null,
   "logo_url": null,
   "description": {
-    "period": null,
-    "text": "Event-only profil interpreta Acid Row uvedeného v line-upu Starák Festu 2022 (12.–13. 8. 2022) v Radošovicích. Bez samostatného odkazu v archivním detailu zatím nelze bezpečně určit další identifikační údaje."
+    "period": "2009–2026",
+    "text": "Česká kapela Acid Row z Prahy, založená roku 2009. Hraje psychedelic doom rock a stoner rock. V roce 2022 je uvedena v programu Starák Festu (12.–13. 8.) a Basinfirefestu (23.–26. 6.); oba záznamy jsou zatím vedeny jako oznámené účasti bez nezávislého potvrzení konkrétního setu."
   },
   "first_concert": null,
   "discography": [],
@@ -34,13 +41,25 @@
         "identity",
         "concert_history"
       ]
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/acid-row/",
+      "note": "Profil Acid Row: česká kapela z Prahy, vznik 2009, psychedelic doom rock / stoner rock.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "city",
+        "country",
+        "formed",
+        "genres"
+      ]
     }
   ],
   "status": "pending",
-  "confidence": 0.55,
-  "verification_level": "event_listing_only",
+  "confidence": 0.8,
+  "verification_level": "secondary_profile_plus_event_listing",
   "checked_at": "2026-12-02",
   "notes": [
-    "Event-only profil; nepřipojovat k jiným stejnojmenným interpretům bez ověření."
+    "Původní event-only záznam byl doplněn o ověřené údaje; identita 00996 se zachovává, protože jde o tutéž kapelu Acid Row."
   ]
 }
