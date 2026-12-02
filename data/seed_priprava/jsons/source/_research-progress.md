@@ -1405,3 +1405,16 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Všech 52 vazeb zůstává `announced`; program dokládá plán, nikoli individuální odehrání. Další krok je dohledat post-event zprávy a kapelní archivy, prioritně pro Staré pušky, Censorshit a Streetmachine.
 - Profily Out of Control, Prawda, Breakout a Izerbejdžan zůstávají `unclassified` kvůli nejednoznačné identitě nebo nedostatku spolehlivých biografických údajů.
 - Produkční import neproveden.
+
+
+### Staré pušky → Mighty Sounds 2023 (2. 12. 2026)
+
+- Event `00199`: Mighty Sounds 2023 (17. ročník), 23.–25. 6. 2023, Letiště Čápův dvůr, Tábor; nová venue `00139`.
+- Oficiální roční zpráva pořadatele obsahuje harmonogram po dnech a čtyřech scénách; oficiální archiv line-upu uvádí 66 kapel. Event je založen a zatím propojuje 13 již existujících profilů; zbývajících 53 účinkujících čeká na deduplikaci a doplnění.
+- Staré pušky `00049`: 25. 6. 2023, 13:45–14:30, Mighty Stage. iREPORT post-event report výslovně popisuje jejich vystoupení – stav `confirmed_performed`.
+- Další post-event potvrzení podle iREPORT: Houba `00019`, SPS `00024`, Nežfaleš `00004`, Fast Food Orchestra `00593`, Hentai Corporation `00595` a Paddy and the Rats `00610`. Ostatní aktuálně připojené profily zůstávají `announced`.
+- Připojené profily: Staré pušky, Houba, SPS, Vision Days, Nežfaleš, Fast Food Orchestra, Hentai Corporation, V3SKA, Cheers!, Ignite, Paddy and the Rats, Frankie and the Deadbeats a The Rocket Dogz.
+- Nová venue `00139`: Letiště Čápův dvůr. Oficiální Aeroklub uvádí Měšice 477, 391 56 Tábor a GPS 49.3960389, 14.7025822; festivalové reporty potvrzují využití letiště.
+- Poznámka k dataci: oficiální roční zpráva uvádí provozní období do 26. 6. a warm-up 22. 6.; hlavní koncertní program a post-event reporty pokrývají 23.–25. 6. 2023. Warm-up není sloučen do hlavního festivalového eventu.
+- Produkční import neproveden.
+- Další krok: dokončit deduplikaci všech 66 kapel z oficiálního archivu, doplnit plné profily a propojení; poté Punkrock Beach Party 15. 7. 2023 a další koncertní síť Starých pušek do hloubky 3 hran.
