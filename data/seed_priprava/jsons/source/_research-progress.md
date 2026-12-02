@@ -5,8 +5,8 @@
 ## Základní údaje
 
 - **Aktualizováno:** 2. 12. 2026
-- **Dokončená pracovní jednotka:** první průchod diskografiemi devíti kapel z Upside Down!cz Fest, dvě koncertní větve od I.Z.S. a Driáku a následné zpracování Číro Festu 2026.
-- **Aktivní větev:** I.Z.S. → koncertní přehled 2026; poslední zapsaná akce v této větvi je Číro Fest 2026 (event 00022).
+- **Dokončená pracovní jednotka:** první průchod diskografiemi devíti kapel z Upside Down!cz Fest, dvě koncertní větve od I.Z.S. a Driáku a následné zpracování Číro Festu 2026 a Underground Festivalu Sobíňov.
+- **Aktivní větev:** I.Z.S. → koncertní přehled 2026; poslední zapsaná akce v této větvi je Underground Festival 2026 (vol. 3) (event 00023).
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021) – založena a ověřena jako samostatný kořen.
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -15,12 +15,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 39 | `00039` |
-| Místa | 22 | `00022` |
-| Akce 2026 | 22 | `00022` |
+| Kapely | 48 | `00048` |
+| Místa | 23 | `00023` |
+| Akce 2026 | 23 | `00023` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=39`, `venue=22`, `event=22`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=48`, `venue=23`, `event=23`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -72,7 +72,7 @@ Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venu
 
 ## Další konkrétní krok
 
-Pokračovat v koncertní větvi I.Z.S. akcí **23. 5. 2026 – Sobíňov – Underground festival 3**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 11. 7. Sopřeč – Čmoudfest; 1. 8. Chválkov – Kravínfest; 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
+Pokračovat v koncertní větvi I.Z.S. akcí **11. 7. 2026 – Sopřeč – Čmoudfest**. Ověřit pořadatelský zdroj, kompletní line-up, přesné místo, průběh akce a časy; před zápisem prověřit duplicity v indexech. Další kandidáty z archivu I.Z.S. ponechat ve frontě: 1. 8. Chválkov – Kravínfest; 22. 8. Lesní punk; 10. 10. Praha – Distrofest II.; 23. 10. Havlíčkův Brod – Zimní underground festival.
 
 
 ## Pravidla pokračování
@@ -221,3 +221,14 @@ Pokračovat v koncertní větvi I.Z.S. podle potvrzeného přehledu roku 2026: 2
 - Nový source profil source_cirofest_2026.json obsahuje šest zdrojových záznamů: Bandzone I.Z.S., Česká televize, GoOut, Festivaly.eu, oficiální kontakt Modré Vopice a Městskou část Praha 9.
 - Aktualizovány _index_band.json, _index_venue.json, _index_event_2026.json a _counters.json. Aktuální počty: **39 kapel, 22 míst, 22 akcí 2026, 2 turné**.
 - Produkční import nebyl proveden. Všechny změny zůstávají v data/seed_priprava/.
+
+
+## I.Z.S. → Underground Festival Sobíňov 2026 (2. 12. 2026)
+
+- Ověřen třetí ročník **Underground Festival 2026 (vol. 3)**, 23. 5. 2026, Sobíňov. I.Z.S. uvádí akci ve svém koncertním přehledu. Mediální programy RockShock, Metal-Line a CS MUSIC uvádějí deset účinkujících a kompletní časy setů od 13:00 do 01:40; začátek akce je 12:00 a vstupné 350 Kč.
+- Line-up: I.Z.S., Michaela Šedivá, Donrvetr, Schrödingerova kočka, The Winter Sounds, 100na100, Ilegality, T-Bone, SešLOST a Aggressive Tyrants. Darkzinův archivní záznam uvádí pouze devět jmen a vynechává The Winter Sounds; pozdější přehledy CS MUSIC, RockShock a Metal-Line uvádějí všech deset. Rozpor je zachován, bez svévolného výběru jedné varianty.
+- Založen event **00023** (2026-05-23_underground-festival-sobinov_00023.json) a venue **00023** (venue_letni-parket-sobinov_00023.json). Místo je vedeno jako „Letní parket Sobíňov“ na úrovni event_listing_only; další zdroje používají obecné označení „Přírodní areál“. Přesná adresa ani GPS nejsou doložené, proto zůstávají null.
+- Nové profily kapel **00040–00048**: Michaela Šedivá, Donrvetr, Schrödingerova kočka, The Winter Sounds, 100na100, Ilegality (SK), T-Bone, SešLOST a Aggressive Tyrants. U českých a slovenských prioritních kapel bude následně nutné zvážit samostatné kořeny; zahraniční/nejednoznačný profil The Winter Sounds zůstává unclassified. Diskografie nových profilů zatím nebyla auditována.
+- Nový source profil source_underground_sobinov_2026.json obsahuje šest zdrojů: RockShock, Metal-Line, CS MUSIC, Darkzin a koncertní archivy Bandzone I.Z.S. a Aggressive Tyrants.
+- Aktualizovány typové indexy a čítače. Aktuální počty: **48 kapel, 23 míst, 23 akcí 2026, 2 turné**.
+- Skutečné odehrání akce je doloženo jako festivalový termín v archivních katalozích; samostatné post-event potvrzení vystoupení I.Z.S. nebylo nalezeno. Účasti jsou proto evidovány podle zveřejněného programu, nikoli jako individuálně potvrzené odehrání. Produkční import nebyl proveden.
