@@ -1,0 +1,101 @@
+[
+  {
+    "type": "source",
+    "key": "source-plexis-balada-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-v-balade/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Plexis v Baladě – Praha (19. 3. 2022)",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-plexis-v-balade-praha-2022-03-19",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start",
+        "evidence": "Archivní detail uvádí koncert Plexis 19. 3. 2022 v Balada Baru od 19:00; další účinkující nejmenuje."
+      },
+      {
+        "entity_key": "venue-balada-bar-praha-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;city",
+        "evidence": "Archivní detail uvádí Balada Bar a adresu Pod Plynojemem 1274/5."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden jako účinkující."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-plexis-noise-bar-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/p%C3%97l%C3%97h-plexis-a-barkas/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "P×L×H, Plexis a Barkas – Bohuslavice nad Metují (14. 4. 2022)",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-pxlxh-plexis-barkas-noise-bar-2022-04-14",
+        "entity_type": "event",
+        "field_name": "date;venue;bands",
+        "evidence": "Archivní detail uvádí datum, NOISE Bar a tři účinkující."
+      },
+      {
+        "entity_key": "venue-noise-bar-bohuslavice-nad-metuji-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;city",
+        "evidence": "Archivní detail uvádí NOISE Bar, Bohuslavice 201."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis je uveden v line-upu."
+      },
+      {
+        "entity_key": "band-barkas-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Barkas je uveden v line-upu."
+      },
+      {
+        "entity_key": "band-pxlxh-event-only-2022",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "P×L×H je uvedeno v line-upu; identita zůstává neověřená."
+      }
+    ]
+  },
+  {
+    "type": "source",
+    "key": "source-plexis-na-marjance-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-p-m-na-marjance/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Plexis P.M. Na Marjánce – Stříbrná Skalice (23. 4. 2022)",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-plexis-pm-na-marjance-stribrna-skalice-2022-04-23",
+        "entity_type": "event",
+        "field_name": "date;venue;bands;time_start",
+        "evidence": "Archivní detail uvádí datum, místo, adresu, začátek a interpreta Plexis P.M."
+      },
+      {
+        "entity_key": "venue-restaurace-na-marjance-stribrna-skalice-cz",
+        "entity_type": "venue",
+        "field_name": "name;address;city",
+        "evidence": "Archivní detail uvádí Restauraci Na Marjánce, K Marjánce 191."
+      },
+      {
+        "entity_key": "band-plexis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Plexis P.M. je varianta názvu původní kapely Plexis."
+      }
+    ]
+  }
+]
