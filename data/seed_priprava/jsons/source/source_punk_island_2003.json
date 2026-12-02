@@ -165,7 +165,7 @@
         "entity_key": "event-punk-island-vol-2-dobrohost-2003",
         "entity_type": "event",
         "field_name": "date;venue",
-        "evidence": "Fotogalerie uvádí 25. 7. 2003 Punk Island II, zatímco oficiální koncertní archivy Zóny A a Totálního nasazení a Setlist.fm uvádějí 18.–19. 7. 2003."
+        "evidence": "Fotogalerie nese datum 25. 7. 2003, které se vztahuje k umístění galerie na web, nikoli k termínu festivalu; festival se konal 18.–19. 7. 2003."
       },
       {
         "entity_key": "band-dph-sk",
@@ -191,7 +191,7 @@
     "accessed_at": "2026-12-02",
     "http_status": null,
     "content_hash": null,
-    "notes": "Pět fotografií z alba má popisky DPH, Konflikt a Odpad. Tím se potvrzují tyto tři účinkující (Konflikt již byl evidován). Nadpis alba uvádí 25. 7. 2003, zatímco Setlist.fm, Punk Portál, předfestivalové oznámení a koncertní archivy potvrzují 18.–19. 7. 2003. Fotogalerie sama neumožňuje rozhodnout, zda je 25. 7. chybným datem, datem zveřejnění nebo dalším termínem."
+    "notes": "Fotogalerie Punk Island II obsahuje fotografie popsané jako DPH, Konflikt a Odpad. Datum 25. 7. 2003 v titulku galerie je vedeno jako datum nahrání/umístění fotografií na web, nikoli datum konání festivalu; termín akce potvrzují dobový report a koncertní archivy na 18.–19. 7. 2003. Fotogalerie dokládá účast DPH a Odpad, ale ne jejich konkrétní den."
   },
   {
     "type": "source",
@@ -322,5 +322,70 @@
     "http_status": null,
     "content_hash": null,
     "notes": "Nezávisle podporuje účast Cenzúry; historický profil Punk.cz potvrzuje tentýž údaj."
+  },
+  {
+    "type": "source",
+    "key": "source-punk-island-2003-punkportal-report",
+    "url": "https://www.punkportal.hu/article.php?id=142",
+    "domain": "punkportal.hu",
+    "title": "2003. VII. 18-19. - Doborgaz (Dobrohošť - SK) - Punk Island",
+    "source_type": "firsthand_festival_report",
+    "reliability": "secondary",
+    "links": [
+      {
+        "entity_key": "event-punk-island-vol-2-dobrohost-2003",
+        "entity_type": "event",
+        "field_name": "date;bands",
+        "evidence": "Dobový report Pap Dávida popisuje nultý den 17. 7. a festivalové dny 18. a 19. 7. 2003."
+      },
+      {
+        "entity_key": "band-aurora-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v pátečním reportu z 18. 7. píše, že zmeškal začátek vystoupení Auróry."
+      },
+      {
+        "entity_key": "band-lecsa-punk-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v pátečním reportu z 18. 7. výslovně uvádí LecsaPUNK; identita odpovídá maďarské kapele Lecsa-Punk."
+      },
+      {
+        "entity_key": "band-barackca-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v sobotním reportu z 19. 7. výslovně popisuje vystoupení Barackcy."
+      },
+      {
+        "entity_key": "band-speichelbroiss-de",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v sobotním reportu z 19. 7. výslovně popisuje vystoupení Speichelbroiss; Setlist.fm ji naopak řadí k pátku."
+      },
+      {
+        "entity_key": "band-konflikt-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v sobotním reportu z 19. 7. výslovně popisuje vystoupení Konfliktu."
+      },
+      {
+        "entity_key": "band-cool-head-clan-hu",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v sobotním reportu z 19. 7. výslovně popisuje vystoupení Cool Head Clanu."
+      },
+      {
+        "entity_key": "band-mensen-no",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Autor v sobotním reportu z 19. 7. výslovně popisuje vystoupení Mensen."
+      }
+    ],
+    "url_hash": null,
+    "published_at": "2003-08-09",
+    "accessed_at": "2026-12-02",
+    "http_status": null,
+    "content_hash": null,
+    "notes": "Prvotní svědecký report z festivalu. Dne 17. 7. autor přijel jako na nultý den, v pátek 18. 7. zmiňuje Auróru a LecsaPUNK; první kapela hrála kolem poledne, ale její název nezná. V sobotu 19. 7. jmenuje Barackcu, Speichelbroiss, Konflikt, Cool Head Clan a Mensen. U Speichelbroiss je rozpor se Setlist.fm (pátek). Report zmiňuje i odjezd 20. 7., nikoli další festivalový program."
   }
 ]
