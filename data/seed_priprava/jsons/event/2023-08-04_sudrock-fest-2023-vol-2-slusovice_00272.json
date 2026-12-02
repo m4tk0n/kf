@@ -1,0 +1,112 @@
+{
+  "type": "event",
+  "id": "00272",
+  "key": "event-sudrock-fest-2023-vol-2-slusovice",
+  "name": "SudRock Fest 2023 (vol. 2)",
+  "event_type": "festival",
+  "date": "2023-08-04",
+  "date_from": "2023-08-04",
+  "date_to": "2023-08-04",
+  "city": "Slušovice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00179",
+  "venue_key": "venue-dostihova-draha-slusovice-cz",
+  "price": null,
+  "time_start": "15:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00876",
+      "band_key": "band-doga-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-08-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00877",
+      "band_key": "band-harlej-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-08-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00878",
+      "band_key": "band-morcata-na-uteku-cz",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2023-08-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00810",
+      "band_key": "band-xiii-stoleti-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2023-08-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Rockový festival SudRock Fest 2023 (vol. 2) na Dostihové dráze ve Slušovicích. Festivaly.eu uvádí datum 4. 8. 2023, začátek v 15:00 a čtyři účinkující: Doga, Harlej, Morčata na útěku a XIII. století. Nezaměňovat se samostatnou edicí SudRock Fest 2023 (vol. 1), která se konala 3. 6. 2023 na stejném místě."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://festivaly.eu/sudrock-fest-2023-ii"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://www.darkzin.cz/mista-cesko/dostihova-draha-slusovice/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://festivaly.eu/sudrock-fest-2023-ii",
+      "note": "Festivaly.eu uvádí SudRock Fest 2023 II. dne 4. 8. 2023 od 15:00 na Dostihové dráze Slušovice a jmenuje Doga, Harlej, Morčata na útěku a XIII. století.",
+      "role": "secondary",
+      "supports": [
+        "date_from",
+        "time_start",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/mista-cesko/dostihova-draha-slusovice/",
+      "note": "Profil místa potvrzuje Dostihovou dráhu Slušovice, adresu Dostihová 674 a GPS.",
+      "role": "secondary",
+      "supports": [
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.95,
+  "verification_level": "festival_listing_and_venue_profile",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Festivaly.eu uvádí již proběhlou akci, ale nebyl nalezen individuální post-event důkaz pro jednotlivé sety; všechny čtyři účasti zůstávají announced.",
+    "SudRock Fest 2023 měl dvě samostatné edice: vol.1 dne 3. 6. a vol.2 dne 4. 8. 2023. Tento event zachycuje pouze druhou edici."
+  ]
+}
