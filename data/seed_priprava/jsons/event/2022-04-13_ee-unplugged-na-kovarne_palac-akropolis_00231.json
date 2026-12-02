@@ -1,0 +1,65 @@
+{
+  "type": "event",
+  "id": "00231",
+  "tour_id": null,
+  "key": "event-ee-unplugged-na-kovarne-palac-akropolis-2022-04-13",
+  "name": "E!E unplugged – Na Kovárně",
+  "event_type": "concert",
+  "date": "2022-04-13",
+  "date_from": "2022-04-13",
+  "date_to": "2022-04-13",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00148",
+  "venue_key": "venue-palac-akropolis-praha-cz",
+  "price": null,
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-04-13",
+      "time_start": "19:00",
+      "time_end": null,
+      "time_play": "19:00",
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-04-13",
+    "text": "Akustické vystoupení E!E v Paláci Akropolis v Praze. Archiv proběhlých koncertů E!E uvádí název E!E unplugged – Na Kovárně a začátek v 19:00."
+  },
+  "urls": [
+    {
+      "type": "official_band_archive",
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/ee?at=gig&gy=2022",
+      "note": "Archiv proběhlých koncertů E!E uvádí 13. 4. 2022, E!E unplugged Na Kovárně, Klub Palác Akropolis, Praha, 19:00.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_start"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "official_band_gig_archive",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Archivní záznam rozlišuje název vystoupení Na Kovárně a fyzické místo Klub Palác Akropolis; samostatná venue Na Kovárně nebyla založena."
+  ]
+}
