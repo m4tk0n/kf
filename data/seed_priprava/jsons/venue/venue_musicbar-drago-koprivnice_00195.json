@@ -1,0 +1,71 @@
+{
+  "type": "venue",
+  "id": "00195",
+  "key": "venue-musicbar-drago-koprivnice",
+  "name": "MusicBar Drago",
+  "aliases": [
+    "Music Club Drago",
+    "MusiClub Drago"
+  ],
+  "city": "Kopřivnice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Smetanova 1121/2, 742 21 Kopřivnice, Česko",
+  "gps": {
+    "lat": 49.5897574,
+    "long": 18.1413903
+  },
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://www.mcdrago.eu/"
+    },
+    {
+      "type": "profile",
+      "url": "https://goout.net/cs/music-club-drago/vznetf/"
+    }
+  ],
+  "website_url": "https://www.mcdrago.eu/",
+  "venue_type": "music_club",
+  "description": {
+    "period": null,
+    "text": "Hudební cocktail bar s pravidelnou diskotékou a příležitostnými koncerty v Kopřivnici. V dobových programech se objevuje také varianta názvu Music Club Drago nebo MusiClub Drago."
+  },
+  "sources": [
+    {
+      "url": "https://goout.net/cs/music-club-drago/vznetf/",
+      "note": "GoOut uvádí Music Club Drago, adresu Smetanova 1121/2, Kopřivnice a oficiální web mcdrago.eu.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "address"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/musicbar-drago/",
+      "note": "Profil MusicBar Drago uvádí adresu Smetanova 1121/2, GPS 49.5897574, 18.1413903 a město Kopřivnice.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "address",
+        "gps"
+      ]
+    },
+    {
+      "url": "https://www.firmy.cz/detail/13152244-musicbar-drago-koprivnice.html",
+      "note": "Firemní katalog potvrzuje název MusicBar Drago a adresu Smetanova 1121/2.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "address"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.98,
+  "verification_level": "venue_profile_and_business_directory",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "The Fialky archiv označuje 13. 9. 2019 městem Nový Jičín, zatímco MusicBar Drago a Bandzone koncertní záznam uvádějí Kopřivnici; venue a adresa odpovídají Kopřivnici. Rozpor je zachován u eventu 00309."
+  ]
+}
