@@ -807,7 +807,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage B",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00679",
@@ -833,7 +833,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage B",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00680",
@@ -1145,6 +1145,22 @@
       "supports": [
         "bands"
       ]
+    },
+    {
+      "url": "https://festivaly.eu/interpreti/ilegality/2461",
+      "note": "Gigografie Festivaly.eu v oddílu „Uskutečněné koncerty“ výslovně uvádí Fest Pod Parou 2022, 28.–30. 7. 2022, Bojiště Trutnov. Samostatný koncertní seznam člena kapely Patrika Árendáse uvádí přesné datum 30. 7. 2022, Trutnov, Fest Pod Parou. Oficiální harmonogram určuje set 30. 7. 2022 ve 23:30 na Stage B.",
+      "role": "post_event_band_gigography",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.ulicznyopryszek.pl/opryszek/fusion_pages/index.php?page_id=3",
+      "note": "Oficiální koncertní archiv kapely uvádí v chronologickém seznamu odehraných koncertů položku č. 192 „Trutnov (CZECHY) POD PAROU (2022)“. Oficiální festivalový harmonogram určuje set 30. 7. 2022 ve 22:30 na Stage B.",
+      "role": "post_event_band_gigography",
+      "supports": [
+        "bands"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -1171,6 +1187,8 @@
     "UK Subs (`00608`) nově potvrzeni post-event recenzí iREPORTu, která popisuje skutečné vystoupení 29. 7. 2022 v Trutnově; slot podle oficiálního plakátu 21:05 Stage A.",
     "Los Fastidios (`00613`) nově potvrzeni živým videem „Los Fastidios - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022; slot podle oficiálního plakátu 29. 7. 2022 v 18:40 Stage A.",
     "Kontrolní součet po nových potvrzeních (2026-12-02): 36 confirmed_performed, 1 not_performed, 28 announced z 65 setů.",
-    "Breakout (`00680`) nově potvrzen živým videem „BREAKOUT - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022 kanálem HavranNB; slot podle oficiálního harmonogramu 30. 7. 2022 v 00:15 na Stage A."
+    "Breakout (`00680`) nově potvrzen živým videem „BREAKOUT - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022 kanálem HavranNB; slot podle oficiálního harmonogramu 30. 7. 2022 v 00:15 na Stage A.",
+    "Ilegality (`00045`) nově potvrzeni podle gigografie Festivaly.eu v oddílu uskutečněných koncertů a koncertního seznamu člena kapely, který uvádí 30. 7. 2022 Trutnov; slot 23:30 Stage B podle oficiálního harmonogramu.",
+    "Uliczny Opryszek (`00210`) nově potvrzen podle oficiálního koncertního archivu kapely, který eviduje odehraný koncert Trutnov – Pod Parou (2022); slot 30. 7. 2022 ve 22:30 Stage B podle oficiálního harmonogramu."
   ]
 }
