@@ -1862,3 +1862,12 @@ Nová místa: Parket pod hradem, Vlčtejn `00102`; Letní kino, Hrádek u Rokyca
 Source profil `source_pva_branch_nizka-uroven_2020.json` byl rozšířen o archivní stránky kapel a míst a vazby na všech pět nových eventů. Aktualizovány profily, typové indexy, čítače a tento checkpoint. Nové indexované počty: 516 kapel, 104 míst, 140 akcí a 2 turné; čítače posledních ID: band 00518, venue 00104, event 00151, tour 00002. Produkční import neproveden.
 
 Další krok: pokračovat koncertní historií Nízké úrovně v letech 2021–2024, deduplikovat ji proti existujícím eventům 00126–00151 a následně prověřit festivalové archivy P.V.A. 2010–2024. Nové prioritní kořeny Inekafe a Soukromey pozemek zařadit do fronty po dokončení této větve.
+
+
+## Staré pušky – koncertní historie 2025: Barrák Music Club (2. 12. 2026)
+
+- 15. 2. 2025, 19:00 – Staré pušky, Krang a Dafy and the Rafters, Barrák Music Club, Ostrava (`00152`).
+- Oficiální archiv klubu uvádí kompletní line-up a začátek 19:00. Použita existující venue `00098`.
+- Nový profil Krang `00519` doplněn z profilu SoundCzech a Mighty Sounds, včetně původu z Valašska, sestavy a čtyř alb.
+- Hloubka 3: Staré pušky → event `00152` → Krang / Dafy and the Rafters.
+- Produkční import neproveden. Další krok: projít ověřitelné zastávky STARÝ NEŽ tour 2025 a festival Staré pušky 2025.
