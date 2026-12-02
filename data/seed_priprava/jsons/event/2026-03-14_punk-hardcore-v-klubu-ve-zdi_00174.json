@@ -1,0 +1,101 @@
+{
+  "type": "event",
+  "id": "00174",
+  "tour_id": null,
+  "key": "event-punk-hardcore-ve-zdi-zabreh-2026-03-14",
+  "name": "Punk & hardcore v klubu Ve Zdi",
+  "event_type": "concert",
+  "date": "2026-03-14",
+  "date_from": "2026-03-14",
+  "date_to": "2026-03-14",
+  "city": "Zábřeh",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00121",
+  "venue_key": "venue-klub-ve-zdi-zabreh",
+  "price": 250,
+  "time_start": "19:00:00",
+  "time_end": "00:30:00",
+  "bands": [
+    {
+      "id": "00542",
+      "band_key": "band-ztracena-generace-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00543",
+      "band_key": "band-punkce-cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00015",
+      "band_key": "band-existence-nove-doby",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00538",
+      "band_key": "band-haters-cz",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-03-14",
+    "text": "Veřejně uvedený program akce Punk & hardcore v klubu Ve Zdi. Datum akce již uplynulo; dostupný listing potvrzuje plánovaný program, nikoli skutečné odehrání jednotlivých setů. Účast kapely Haters je proto vedena jako announced."
+  },
+  "urls": [
+    {
+      "type": "event",
+      "url": "https://bandzone.cz/koncert/558745-zabreh-klub-ve-zdi-punk-hardcore-v-klubu-ve-zdi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/558745-zabreh-klub-ve-zdi-punk-hardcore-v-klubu-ve-zdi",
+      "role": "secondary",
+      "note": "Bandzone uvádí datum 14. 3. 2026, 19:00–00:30, Klub Ve Zdi, cenu 250 Kč a line-up Ztracená generace, Punkce, Existence nové doby a Haters.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "lineup",
+        "time_start"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.94,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Event je zachován jako proběhlá akce podle archivního kalendáře; jednotlivé vazby kapel zůstávají announced do získání post-event potvrzení."
+  ]
+}
