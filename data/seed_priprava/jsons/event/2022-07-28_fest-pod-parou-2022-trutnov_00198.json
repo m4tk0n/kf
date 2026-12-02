@@ -365,7 +365,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00011",
@@ -417,7 +417,7 @@
       "time_end": null,
       "time_play": null,
       "stage": "Stage A",
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "00510",
@@ -864,7 +864,7 @@
   ],
   "description": {
     "period": "2022-07-28/2022-07-30",
-    "text": "Devatenáctý ročník Festu Pod Parou se konal 28.–30. 7. 2022 v areálu na Bojišti v Trutnově. Finální oficiální harmonogram pořadatele uvádí 65 setů rozdělených mezi Stage A a Stage B. Plakát uvádí začátky vystoupení, nikoli délky setů, proto time_end zůstává null. Pole bands[].day zachovává festivalový den označený na plakátu; sety po půlnoci zůstávají přiřazeny k příslušnému festivalovému dni, nikoli automaticky k následujícímu kalendářnímu datu. Oficiální oznámení z 25. 6. 2022 uvádí, že BillyBio a Thalidomide z programu vypadli; tito interpreti proto nejsou v konečném harmonogramu. Finální program dokládá plánovanou účast všech 65 interpretů. Post-event evidence nyní individuálně potvrzuje 34 vystoupení; 30 položek zůstává announced a Muerti je vedeno jako not_performed. Nově byly potvrzeny také účasti Barbar Punk a Totální nasazení podle jejich individuálních archivů odehraných koncertů. Následně, 27. 7. 2022 ve 23:04, pořadatel výslovně oznámil zrušení účasti Muerti ze zdravotních důvodů; kapela zůstává v historickém programu se stavem not_performed. Oficiální archiv Volantu potvrzuje odehrání setu 30. 7. ve 21:30 na Stage B. Další individuální post-event evidence potvrzuje Nežfaleš (oficiální archiv odehraných koncertů uvádí 30. 7. 2022, Trutnov, Bojiště) a Zatrest (gigografie Festivaly.eu jej uvádí mezi uskutečněnými koncerty festivalu 28.–30. 7. 2022). Další kapelní archivy Bandzone v sekci archiv proběhlých koncertů za rok 2022 evidují účast na Festu Pod Parou v Trutnově: Punk Floid, Malomocnost Prázdnoty, Totální nasazení, Bloody Mary, Dukla Vozovna, Zputnik a Kohout plaší smrt. Tyto záznamy potvrzují festivalovou účast, nikoli samostatně přesný čas setu. Vision Days jsou dále doloženy vlastním Bandzone archivem proběhlých koncertů za rok 2022, který uvádí Fest Pod Parou v Trutnově 30. 7. 2022. Darkzin v archivech „Shlédnuté kapely“ pro Plexis, Malignant Tumour a Znouzectnost uvádí Fest Pod Parou 2021 + 2022 v Trutnově (28.–30. 7. 2022); tyto tři účasti jsou vedeny jako confirmed_performed na základě kapelních post-event archivů. Bez Šance je dále doložena individuálním archivem „Shlédnuté kapely“ na Darkzin, který u kapely eviduje Fest Pod Parou 2021 + 2022 v Trutnově. Ignite je doložen individuálním archivem „Shlédnuté kapely“ na Darkzin, který uvádí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. RV-4 a The Varukers jsou doloženi vlastními individuálními archivy „Shlédnuté kapely“ na Darkzin, které uvádějí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. VPV je doložena individuálním archivem „Shlédnuté kapely“ na Darkzin, který uvádí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. Just Wär je doložena individuálním archivem „Shlédnuté kapely“ na Darkzin, který uvádí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. Účast Punk Floid má navíc přímé potvrzení v oficiálním koncertním archivu kapely, který uvádí POD PAROU FEST 29. 7. 2022. Účast Bez Šance je navíc potvrzena vlastní retrospektivní historií kapely na Bandzone, která v oddílu 2022 výslovně uvádí Fest Pod Parou mezi odehranými letními festivaly. Účast Konfliktu je navíc potvrzena živým videem zveřejněným na oficiálním YouTube kanálu kapely 1. 8. 2022 s názvem „Konflikt - Vzor 1 |Live Show| (Trutnov-Fest pod Parou 2022)“; plánovaný slot z finálního harmonogramu zůstává 28. 7. ve 20:50 na Stage A. Vlastní koncertní archivy Bandzone Bloody Mary a Malomocnosti Prázdnoty potvrzují jejich účast na festivalu; přesné sloty určuje oficiální plakát. Oficiální koncertní archiv Našrot navíc potvrzuje vystoupení 29. 7. přibližně 14:40–15:35. Post-event gigografie Festivaly.eu potvrzuje také účasti Davové psychózy a Bloodsucking Zombies from Outer Space. Festivaly.eu uvádí The Twinkles v seznamu uskutečněných koncertů na Festu Pod Parou 2022. Oficiální kanál VHS zveřejnil video „VHS Pod parou 2022“ s popisem, že jde o záznam z festivalu v Trutnově."
+    "text": "Devatenáctý ročník Festu Pod Parou se konal 28.–30. 7. 2022 v areálu na Bojišti v Trutnově. Finální oficiální harmonogram pořadatele uvádí 65 setů rozdělených mezi Stage A a Stage B. Plakát uvádí začátky vystoupení, nikoli délky setů, proto time_end zůstává null. Pole bands[].day zachovává festivalový den označený na plakátu; sety po půlnoci zůstávají přiřazeny k příslušnému festivalovému dni, nikoli automaticky k následujícímu kalendářnímu datu. Oficiální oznámení z 25. 6. 2022 uvádí, že BillyBio a Thalidomide z programu vypadli; tito interpreti proto nejsou v konečném harmonogramu. Finální program dokládá plánovanou účast všech 65 interpretů. Post-event evidence nyní individuálně potvrzuje 34 vystoupení; 30 položek zůstává announced a Muerti je vedeno jako not_performed. Nově byly potvrzeny také účasti Barbar Punk a Totální nasazení podle jejich individuálních archivů odehraných koncertů. Následně, 27. 7. 2022 ve 23:04, pořadatel výslovně oznámil zrušení účasti Muerti ze zdravotních důvodů; kapela zůstává v historickém programu se stavem not_performed. Oficiální archiv Volantu potvrzuje odehrání setu 30. 7. ve 21:30 na Stage B. Další individuální post-event evidence potvrzuje Nežfaleš (oficiální archiv odehraných koncertů uvádí 30. 7. 2022, Trutnov, Bojiště) a Zatrest (gigografie Festivaly.eu jej uvádí mezi uskutečněnými koncerty festivalu 28.–30. 7. 2022). Další kapelní archivy Bandzone v sekci archiv proběhlých koncertů za rok 2022 evidují účast na Festu Pod Parou v Trutnově: Punk Floid, Malomocnost Prázdnoty, Totální nasazení, Bloody Mary, Dukla Vozovna, Zputnik a Kohout plaší smrt. Tyto záznamy potvrzují festivalovou účast, nikoli samostatně přesný čas setu. Vision Days jsou dále doloženy vlastním Bandzone archivem proběhlých koncertů za rok 2022, který uvádí Fest Pod Parou v Trutnově 30. 7. 2022. Darkzin v archivech „Shlédnuté kapely“ pro Plexis, Malignant Tumour a Znouzectnost uvádí Fest Pod Parou 2021 + 2022 v Trutnově (28.–30. 7. 2022); tyto tři účasti jsou vedeny jako confirmed_performed na základě kapelních post-event archivů. Bez Šance je dále doložena individuálním archivem „Shlédnuté kapely“ na Darkzin, který u kapely eviduje Fest Pod Parou 2021 + 2022 v Trutnově. Ignite je doložen individuálním archivem „Shlédnuté kapely“ na Darkzin, který uvádí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. RV-4 a The Varukers jsou doloženi vlastními individuálními archivy „Shlédnuté kapely“ na Darkzin, které uvádějí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. VPV je doložena individuálním archivem „Shlédnuté kapely“ na Darkzin, který uvádí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. Just Wär je doložena individuálním archivem „Shlédnuté kapely“ na Darkzin, který uvádí Fest Pod Parou 2021 + 2022 v Trutnově 28.–30. 7. 2022. Účast Punk Floid má navíc přímé potvrzení v oficiálním koncertním archivu kapely, který uvádí POD PAROU FEST 29. 7. 2022. Účast Bez Šance je navíc potvrzena vlastní retrospektivní historií kapely na Bandzone, která v oddílu 2022 výslovně uvádí Fest Pod Parou mezi odehranými letními festivaly. Účast Konfliktu je navíc potvrzena živým videem zveřejněným na oficiálním YouTube kanálu kapely 1. 8. 2022 s názvem „Konflikt - Vzor 1 |Live Show| (Trutnov-Fest pod Parou 2022)“; plánovaný slot z finálního harmonogramu zůstává 28. 7. ve 20:50 na Stage A. Vlastní koncertní archivy Bandzone Bloody Mary a Malomocnosti Prázdnoty potvrzují jejich účast na festivalu; přesné sloty určuje oficiální plakát. Oficiální koncertní archiv Našrot navíc potvrzuje vystoupení 29. 7. přibližně 14:40–15:35. Post-event gigografie Festivaly.eu potvrzuje také účasti Davové psychózy a Bloodsucking Zombies from Outer Space. Festivaly.eu uvádí The Twinkles v seznamu uskutečněných koncertů na Festu Pod Parou 2022. Oficiální kanál VHS zveřejnil video „VHS Pod parou 2022“ s popisem, že jde o záznam z festivalu v Trutnově. UK Subs jsou nově potvrzeni retrospektivní recenzí iREPORTu, jejíž autor výslovně popisuje návštěvu jejich vystoupení na Pod parou 29. 7. 2022. Los Fastidios jsou nově potvrzeni živým videem „Los Fastidios - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022; přesné sloty obou kapel určuje oficiální finální plakát."
   },
   "urls": [
     {
@@ -1121,6 +1121,22 @@
       "supports": [
         "bands"
       ]
+    },
+    {
+      "url": "https://www.ireport.cz/clanky/style/top-15-koncertnich-zazitku-roku-2022-redakce-ireport-skveli-green-day-talentovana-dua-lipa-i-stromboli-v-lomu-velka-amerika",
+      "note": "Redakční retrospektiva iREPORTu „Top 15 koncertních zážitků roku 2022“ popisuje autorův zážitek z vystoupení UK Subs na festivalu Pod parou v Trutnově dne 29. 7. 2022. Jde o post-event svědectví účastníka; slot 21:05 Stage A podle oficiálního plakátu.",
+      "role": "post_event_firsthand_review",
+      "supports": [
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Km1b2t25mUA",
+      "note": "Video „Los Fastidios - Fest Pod Parou 2022“, zveřejněné 21. 8. 2022 kanálem HavranNB, zachycuje živé vystoupení kapely a je výslovně označeno názvem festivalu. Slot 29. 7. 2022 v 18:40 na Stage A podle oficiálního plakátu.",
+      "role": "post_event_live_video",
+      "supports": [
+        "bands"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -1143,6 +1159,9 @@
     "Našrot: oficiální kapelní archiv uvádí 29. 7. 2022 Trutnov, Bojiště, Pod Parou, cca 14:40–15:35; confirmed_performed.",
     "Davová psychóza (`00063`) a Bloodsucking Zombies from Outer Space (`00841`) byly potvrzeny podle gigografie Festivaly.eu v oddílu uskutečněných koncertů; přesné sloty určuje oficiální finální plakát. U Davové psychózy zůstává nevyřešená duplicitní identita profilu `00250`; automatické sloučení nebylo provedeno.",
     "The Twinkles (`00839`) nově potvrzeni podle profilu interpreta Festivaly.eu, kde je Fest Pod Parou 2022 uveden v sekci uskutečněných koncertů; přesný slot určuje oficiální plakát.",
-    "VHS (`00073`) nově potvrzeno přímým živým záznamem na oficiálním YouTube kanálu kapely, zveřejněným 2. 3. 2024 s popisem „Záznam z festivalu Pod parou Trutnov 2022“. Slot podle plakátu: 30. 7., 18:30, Stage B."
+    "VHS (`00073`) nově potvrzeno přímým živým záznamem na oficiálním YouTube kanálu kapely, zveřejněným 2. 3. 2024 s popisem „Záznam z festivalu Pod parou Trutnov 2022“. Slot podle plakátu: 30. 7., 18:30, Stage B.",
+    "UK Subs (`00608`) nově potvrzeni post-event recenzí iREPORTu, která popisuje skutečné vystoupení 29. 7. 2022 v Trutnově; slot podle oficiálního plakátu 21:05 Stage A.",
+    "Los Fastidios (`00613`) nově potvrzeni živým videem „Los Fastidios - Fest Pod Parou 2022“, zveřejněným 21. 8. 2022; slot podle oficiálního plakátu 29. 7. 2022 v 18:40 Stage A.",
+    "Kontrolní součet po nových potvrzeních (2026-12-02): 36 confirmed_performed, 1 not_performed, 28 announced z 65 setů."
   ]
 }
