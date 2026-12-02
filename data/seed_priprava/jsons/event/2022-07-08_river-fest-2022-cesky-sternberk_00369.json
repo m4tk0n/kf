@@ -1,0 +1,118 @@
+{
+  "type": "event",
+  "id": "00369",
+  "tour_id": null,
+  "key": "event-00369-river-fest-2022-vol-9-2022-07-08",
+  "name": "River Fest 2022 (vol. 9)",
+  "event_type": "festival",
+  "date": "2022-07-08",
+  "date_from": "2022-07-08",
+  "date_to": "2022-07-08",
+  "city": "Český Šternberk",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00235",
+  "venue_key": null,
+  "price": null,
+  "time_start": "17:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "01087",
+      "band_key": "band-merlin-event-only",
+      "name": "Merlin",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-07-08",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00856",
+      "band_key": "band-bastard-event-only",
+      "name": "Bastard",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-07-08",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01088",
+      "band_key": "band-vintage-wine-event-only",
+      "name": "Vintage Wine",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-07-08",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "00080",
+      "band_key": "band-nizka-uroven-cz",
+      "name": "Nízká úroveň",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-07-08",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "01089",
+      "band_key": "band-onlytoo-event-only",
+      "name": "OnlyToo",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-07-08",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2022-07-08",
+    "text": "Festivalová akce s účastí Nízké úrovně dne 2022-07-08. Archivní detail uvádí datum 2022-07-08, místo a line-up, začátek 17:00. Účasti zůstávají announced bez nezávislého post-event potvrzení."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/river-fest-2022-vol-9-/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/river-fest-2022-vol-9-/",
+      "note": "Archivní detail uvádí datum 2022-07-08, místo a line-up, začátek 17:00.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "time_start",
+        "price"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "pending",
+  "confidence": 0.9,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Účasti zůstávají announced do nezávislého post-event potvrzení."
+  ]
+}
