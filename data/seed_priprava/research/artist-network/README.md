@@ -1719,3 +1719,8 @@ Zapsáno osm koncertů `00100`–`00107`, osm profilů účinkujících `00472`�
 ### P.V.A. – koncertní archiv 2012–2013
 
 Zapsáno pět koncertů `00108`–`00112`, pět profilů účinkujících `00480`–`00484` a historické místo Vinárna pod věží `00079`. Další krok: koncerty P.V.A. 2016–2024 a festivalový archiv 2010–2024.
+
+
+### P.V.A. – koncertní archiv 2016–2017
+
+Zapsáno pět koncertů `00113`–`00117`, sedm profilů účinkujících `00485`–`00491` a tři místa `00080`–`00082`. Rozšířeny profily Budulínek `00468` a Sisus Ralsis `00463`. Další krok: koncerty 2018–2024.
