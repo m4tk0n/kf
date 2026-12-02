@@ -2587,3 +2587,12 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - Aktuální kontrolní součet eventu: **37 confirmed_performed, 1 not_performed (Muerti), 27 announced z 65 setů**.
 - Rok 2021 zůstává odloženou covidovou edicí; nepovažovat její původní lineup za uskutečněný. Výzkum pokračuje v ročníku 2022, produkční import neproveden.
 - Zdroj: https://www.youtube.com/watch?v=Mxw8_PFPVgM.
+
+
+## Fest Pod Parou 2022 – potvrzení Ilegality a Uliczny Opryszek (2. 12. 2026)
+
+- **Ilegality** (`00045`): gigografie Festivaly.eu v oddílu uskutečněných koncertů uvádí Fest Pod Parou 2022 v Trutnově; samostatný koncertní seznam člena kapely Patrika Árendáse uvádí přesné datum 30. 7. 2022. Set v eventu `00198` změněn na `confirmed_performed`; slot podle oficiálního harmonogramu 23:30, Stage B.
+- **Uliczny Opryszek** (`00210`): oficiální koncertní archiv kapely eviduje odehraný koncert č. 192 „Trutnov (CZECHY) POD PAROU (2022)“. Set změněn na `confirmed_performed`; slot podle oficiálního harmonogramu 30. 7. 2022 ve 22:30, Stage B.
+- Zdroje doplněny do obou profilů a eventu; založeny source profily `source_ilegality_fest_pod_parou_2022.json` a `source_uliczny-opryszek_fest_pod_parou_2022.json`.
+- Kontrolní součet eventu `00198`: **39 confirmed_performed, 1 not_performed (Muerti), 25 announced z 65 setů**.
+- Výzkum pokračuje v ročníku 2022; ročník 2021 zůstává covidově odloženou edicí. Produkční import neproveden.
