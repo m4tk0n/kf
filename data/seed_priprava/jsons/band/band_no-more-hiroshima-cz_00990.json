@@ -1,0 +1,94 @@
+{
+  "type": "band",
+  "id": "00990",
+  "key": "band-no-more-hiroshima-cz",
+  "identity_id": "00990",
+  "name": "No More Hiroshima",
+  "aliases": [
+    "NoMoreHiroshima"
+  ],
+  "city": "Strakonice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "formed": 2017,
+  "genres": [
+    "chaos punk",
+    "hardcore punk",
+    "street punk"
+  ],
+  "classification": "priority_cz_sk_punk",
+  "urls": [
+    {
+      "type": "bandcamp",
+      "url": "https://nomorehiroshima.bandcamp.com/"
+    }
+  ],
+  "website_url": null,
+  "facebook_url": "https://www.facebook.com/NMHPunx",
+  "logo_url": null,
+  "description": {
+    "period": "2017–",
+    "text": "Strakonická punk/hardcore kapela aktivní od roku 2017. Sama se označuje jako chaos punk; koncertní recenze popisuje punkcrustový a hardcore/crustový projev. Vydala Demo 2017 a nahrávku Near The End v květnu 2025. Bandzone uvádí, že kapela nemá vlastní profil; zdrojem hudebních vydání je Bandcamp."
+  },
+  "first_concert": null,
+  "discography": [
+    {
+      "year": 2017,
+      "title": "Demo 2017",
+      "format": "demo",
+      "reissue": false
+    },
+    {
+      "year": 2025,
+      "title": "Near The End",
+      "format": "EP",
+      "reissue": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://nomorehiroshima.bandcamp.com/track/we-are-no-more-hiroshima",
+      "note": "Bandcamp uvádí Demo 2017 vydané 22. 10. 2017 a profil kapely NoMoreHiroshima ze Strakonic.",
+      "role": "primary",
+      "supports": [
+        "identity",
+        "formed",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "url": "https://www.fobiazine.net/article/11448/no-more-hiroshima-conquestio-sobras-del-descontento",
+      "note": "Koncertní report z 28. 6. 2019 popisuje domácí kapelu No More Hiroshima ze Strakonic jako punkcrustovou.",
+      "role": "secondary",
+      "supports": [
+        "identity",
+        "genres"
+      ]
+    },
+    {
+      "url": "https://ludek.blovsky.cz/zaplneny-papirak-a-muzika-jako-remen-beneficni-festival-mel-skvelou-atmosferu-6-12-2025",
+      "note": "Profil v reportáži uvádí Strakonice, punk hardcore a vznik/aktivitu od roku 2017; report dokládá koncertní činnost.",
+      "role": "secondary",
+      "supports": [
+        "formed",
+        "genres"
+      ]
+    },
+    {
+      "url": "https://nomorehiroshima.bandcamp.com/",
+      "note": "Bandcamp discography uvádí Demo 2017 a Near The End (květen 2025).",
+      "role": "primary",
+      "supports": [
+        "discography"
+      ]
+    }
+  ],
+  "status": "pending",
+  "confidence": 0.93,
+  "verification_level": "artist_bandcamp_and_concert_reports",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Bandzone uvádí, že No More Hiroshima nemá vlastní profil; nezakládat vazby podle podobných názvů."
+  ]
+}
