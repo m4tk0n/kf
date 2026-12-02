@@ -142,3 +142,24 @@ Doplněno osm koncertů P.V.A. z let 2018–2019 (eventy `00118`–`00125`) s li
 
 ### Další přesný krok
 Pokračovat archivem Nízké úrovně: https://plzenskahudba.cz/kapely.php?detail=4413 – pouze na třetí hraně z P.V.A. přes její již existující vazbu na event 00129 (21. 8. 2021, U Pardála). Procházet její eventy 2020–2024, kontrolovat datum/místo/program proti typovým indexům a nepřidávat samostatnou historii mimo tento rozsah větve.
+## 2. 12. 2026 – P.V.A. → Nízká úroveň → koncert 28. 10. 2023
+
+### Právě prohledávám / dokončená jednotka
+- Kořen P.V.A. 00061 → event 00129 (21. 8. 2021, U Pardála) → Nízká úroveň 00080 → event 00138.
+- Event 28. 10. 2023 v U Pardála, Rokycany: Důležitá in Formace, Nízká úroveň, Plesnivý fazole, Wosa; začátek 18:30, vstupné 150 Kč.
+
+### Zdroje
+- Archiv Nízké úrovně: https://plzenskahudba.cz/kapely.php?detail=4413 – potvrzuje kompletní program, datum, místo, čas a vstupné.
+- Archiv Důležité in Formace: https://www.plzenskahudba.cz/kapely.php?detail=6265 – potvrzuje stejnou akci a kompletní line-up.
+- Archiv U Pardála: https://www.plzenskahudba.cz/mista.php?detail=1168 – potvrzuje datum, line-up a čas.
+- Deduplikace: index 2023 obsahoval pouze eventy 00134 a 00135; akce 28. 10. 2023 nebyla evidována. Všechny čtyři kapely a venue 00073 již měly profily.
+
+### Uložené soubory
+- Event 00138: jsons/event/2023-10-28_dulezita-in-formace-nizka-uroven-plesnivy-fazole-wosa_00138.json.
+- Source: jsons/source/source_pva_branch_nizka-uroven_2023.json.
+- Aktualizován index eventů 2023 a čítač eventů.
+- Indexované počty: 505 kapelních profilů, 93 míst, 127 akcí, 2 turné. Nejvyšší ID: band 00507, venue 00093, event 00138.
+- Produkční import neproveden; event zůstává pending.
+
+### Další krok
+Pokračovat archivem Nízké úrovně v rozsahu 2020–2024; kandidáti musí mít kompletní line-up, konkrétní místo a nesmějí duplikovat eventy 00126–00138.
