@@ -1,0 +1,64 @@
+{
+  "type": "event",
+  "id": "00169",
+  "tour_id": null,
+  "key": "event-last-fuck-off-system-generator-party-ostrava",
+  "name": "Last Fuck Off System Generator Party",
+  "event_type": "concert",
+  "date": "2026-11-06",
+  "date_from": "2026-11-06",
+  "date_to": "2026-11-06",
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00117",
+  "venue_key": "venue-f-o-s-gen-ostrava",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "00514",
+      "band_key": "band-fosgen-cz",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-11-06",
+    "text": "Rozlučková party F.O.S.GEN. před přestávkou na dobu neurčitou, minimálně na rok. Program uvádí Duck, BackFlippingDog (B.F.D.), Deafect a F.O.S.GEN. jako domácí kapelu. Záznam zachycuje ohlášené účinkující; pokud se později potvrdí, že F.O.S.GEN. nenastoupil, doplní se tato skutečnost do popisu."
+  },
+  "urls": [
+    {
+      "type": "event",
+      "url": "https://vikendo.cz/events/last-fuck-off-system-generator-party"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vikendo.cz/events/last-fuck-off-system-generator-party",
+      "role": "secondary",
+      "note": "Vikendo uvádí datum, prostor F O S GEN na adrese 28. října 258/296, line-up a oznámenou přestávku kapely.",
+      "supports": [
+        "date",
+        "name",
+        "venue",
+        "announced_lineup"
+      ]
+    }
+  ],
+  "event_status": "announced",
+  "status": "pending",
+  "confidence": 0.85,
+  "verification_level": "announced_program",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "F.O.S.GEN. je v tomto záznamu veden jako ohlášený/pozvaný účinkující. Nejde automaticky o potvrzení, že skutečně vystoupil. Případné nenastoupení doplnit do description po ověření."
+  ]
+}
