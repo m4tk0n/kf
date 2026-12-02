@@ -2422,3 +2422,13 @@ Další krok: pokračovat koncertní historií Starých pušek v roce 2025 – o
 - Zdroje: https://ww.plzenskahudba.cz/kapely.php?detail=6181; https://plzenskahudba.cz/mista.php?detail=15; https://plzenskahudba.cz/kapely.php?detail=326; https://plzenskahudba.cz/kapely.php?detail=225; https://bandzone.cz/svz; https://bandzone.cz/thejokers.
 - Čítače: band 957, venue 194, event 304, tour 5. Produkční import neproveden.
 - Další krok: pokračovat dvěma koncerty Baby Secondhand v roce 2017 (22. 4. a 28. 10.) v Divadle pod lampou; ověřit úplné line-upy, případné další zdroje a deduplikovat proti event indexu 2017.
+
+
+## Fest Pod Parou 2022 – další kontrola neověřených účastí (2. 12. 2026)
+
+- Zkontrolováno dalších pět dosud oznámených účastí: Censorshit (29. 7., 20:30, Stage B), Záviš (29. 7., 11:55, Stage A), Call the Cops (28. 7., 15:55, Stage A), Prawda (28. 7., 18:40, Stage A) a Stále Nič (29. 7., 11:30, Stage B).
+- Oficiální pořadatel potvrzuje zařazení Censorshit, Call the Cops a Záviše do programu; u Stále Nič zveřejnil profil kapely. Bandzone uvádí všech pět jmen v seznamu účinkujících a Záviše výslovně v pátečním programu. Tyto zdroje dokládají oznámený program, nikoli skutečné odehrání.
+- Prověřeny kapelní profily/archivy Bandzone, Darkzin, Festivaly.eu, Concert Archives a dostupné další výsledky. U žádné z pěti kapel nebyl nalezen individuální post-event důkaz přímo potvrzující vystoupení na tomto ročníku. U Censorshit je k dispozici kapelní Bandzone profil s diskografií a kontakty, ale bez přístupného archivu odehraných koncertů pro rok 2022. U Stále Nič byly dohledány jiné odehrané akce roku 2022, nikoli tento festival. U Prawdy se dostupná koncertní databáze zaměřuje na jiné roky; u Call the Cops nalezené koncertní archivy neprokazují účast v Trutnově 2022.
+- Do eventu 00198 a source profilu source_fest-pod-parou-2022.json přidán Bandzone event listing jako sekundární zdroj programu. Výslovně je označen jako nedostatečný pro potvrzení skutečného odehrání. Žádný status účasti nebyl změněn.
+- Kontrolní součet eventu zůstává **40 confirmed_performed, 1 not_performed, 24 announced z 65 setů**. Žádný event, kapela ani místo nebyly smazány nebo sloučeny; produkční import neproveden.
+- Další krok: pokračovat stejnou metodou u dalších neověřených účinkujících, prioritně Veselí Koníci, Roztrhlej Dedáč, Out Of Control, Svoloč a Hannibal Lecter. Rok 2021 nezačínat, dokud nebude uzavřen celý ročník 2022.
