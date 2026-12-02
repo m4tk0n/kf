@@ -1941,3 +1941,12 @@ Pro oznámené akce jsou založeny samostatné venue profily 00111–00117; prot
 - Zachovat rozlišení současné pražské kapely Fosgen / F.O.S.GEN. od zahraniční kapely FOSGENE.
 
 Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čítače: band 00533, venue 00118, event 00170, tour 00002. Produkční import neproveden.
+
+
+### Punk Night v Cross Clubu (2. 12. 2026)
+
+- Event 00172, 7. 5. 2026, Punk Night 18:00 & DNB DBear Night, Cross Club, Praha; začátek 18:00, konec programu 05:00.
+- Venue Cross Club 00120, Plynární 1096/23, Praha 7.
+- Oficiální program uvádí Scheiss Böhmen 00536, Sharp 00537 (neidentifikovaný), Haters 00538, 111. Pivní Peruť 00078, Cripplekorps 00539, Fosgen 00514 a DJ Hrubián. DJ není veden jako kapela.
+- Účast F.O.S.GEN. je announced; odehrání setu nebylo potvrzeno post-event zdrojem.
+- Hloubka větve 3 hrany; produkční import neproveden.
