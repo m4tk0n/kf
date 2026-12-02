@@ -7,7 +7,7 @@
 - **Aktualizováno:** 2. 12. 2026
 - **Dokončená pracovní jednotka:** Zóna A → Pohoda 2002 `00046` → Slobodná Európa → deset společných koncertů říjen–listopad 2004 (`00047`–`00056`); dále Zóna A – 20. výročí `00057` → Princovia → koncertní vazby 19. 2. a 4.–5. 3. 2004 (`00058`–`00060`). Větve dosáhly hloubky 3. Předchozí jednotka: kompletní program Pohody 2002.
 - **Předchozí jednotka:** I.Z.S. → Kravín Fest 2026 (31. 7.–1. 8. 2026, Chválkov), úplný 22kapelový program.
-- **Aktivní větev:** HNF `00402` → Rockfest 87 `00063` → laureáti Buty `00338`, Z kopce `00413`, Laura a její tygři `00414`, Titanic `00415`, Betula Pendula `00416`, Hudba Praha `00417`, Precedens `00418`; Hudba Praha `00417` → první koncert Na Chmelnici `00080`, Laura a její tygři `00414` → první koncert Most `00079`, Precedens `00418` → první koncert `00081` a záznam koncertu v Brně `00082`; fotograficky doloženi také F.P.B. `00403`, Majklův strýček `00405`, Modrý tanky `00057`, Radegast `00404` a Zóna A `00185`. HNF → Rockfest 88 `00064` → Tři sestry `00419` → první oficiální koncert Klub 001 `00083`, předchozí projekty Spálená Tlumivka `00423` a Traktor `00424`; další potvrzení účastníci Radegast `00404`, Masomlejn `00410`, Visací zámek `00406`, Už jsme doma `00407` a Majklův strýček `00405`. Třetí hrany pokračují přes koncerty a záznamy `00072`–`00083`; přes Z kopce `00413` vede split album k Ošklidu `00422`. Další větev: HNF → Žalák `00066` → Masomlejn `00410` → Live 89 `00070` a Buřinky II `00411` → Dolní Lhota `00071`. Hloubka maximálně 3 hrany. Další krok: dohledat konkrétní koncerty laureátů Rockfestu 87, ověřit úplný festivalový program a samostatný záznam Live in Pakul '87.
+- **Aktivní větev:** P.V.A. `00061` → PUNKOVÝ ŽNĚ vol.3 `00087` → Bijolit `00425`, Falešný obvinění `00426`, Drtimosaz `00427`, Indiánská rezervace `00428`, Čtyřlístek `00432`, KT Bandits `00430`, D.B.H! `00431`, Švagrův punk `00429`; dále P.V.A. → Něcobraní 2026 `00088` → Zdeněk Bína `00433`, Faith Is More `00434`, Sebevrány `00435`, Brighter Days `00436`, Extensia `00437`. Místa: Letní parket Žerovice `00061` a Hostinec Pod Kopcem `00062`. Hloubka maximálně 3 hrany; HNF `00402` je pozastavena, její dosavadní záznamy zůstávají zachovány.
 - **Druhá větev:** Driák → Punks and skins united vol.11 (event 00021).
 - **Hloubka:** maximálně 3 doložené hrany od každé samostatné prioritní kapely; nové prioritní kapely získávají vlastní kořen.
 - **Produkční import:** zakázán; produkční data nebyla měněna.
@@ -16,12 +16,12 @@
 
 | Typ | Počet | Poslední ID |
 |---|---:|---:|
-| Kapely | 422 | `00424` |
-| Místa | 60 | `00060` |
-| Akce 2026 | 37 | `00037` |
+| Kapely | 435 | `00437` |
+| Místa | 62 | `00062` |
+| Akce 2026 | 39 | `00088` |
 | Turné | 2 | `00002` |
 
-Autoritativní čítače v `jsons/_counters.json`: `band=412`, `venue=57`, `event=78`, `tour=2`.
+Autoritativní čítače v `jsons/_counters.json`: `band=437`, `venue=62`, `event=88`, `tour=2`.
 
 Používají se pouze oddělené typové indexy `_index_band.json`, `_index_venue.json`, `_index_event_YYYY.json`; turné zůstávají v jediném `_tour.json`. Společný index se nevytváří.
 
@@ -732,3 +732,19 @@ Tři sestry `00419` → první oficiální koncert v Klubu 001 na Strahově na j
 
 
 Radegast `00404` → koncerty v roce 1985: Valašské Meziříčí `00084`, Havířov `00085` a Stará Lysá `00086`. ČT BIGBÍT potvrzuje všechna tři města po návratu bubeníka na jaře 1985; přesné dny a venue nejsou uvedeny.
+
+
+## 2. 12. 2026 – větev P.V.A.
+
+Výchozí kapela: P.V.A. `00061`, Plzeň, punk rock. Hloubka maximálně 3 hrany. Předchozí aktivní větev HNF je pozastavena, její záznamy zůstávají zachovány.
+
+### Zpracované festivaly a propojení
+
+- **PUNKOVÝ ŽNĚ vol.3** – 9. 5. 2026, Letní parket Žerovice, event `00087`, venue `00061`. Program: Bijolit `00425`, P.V.A. `00061`, Drtimosaz `00427`, Falešný obvinění `00426`, Indiánská rezervace `00428`, Čtyřlístek `00432`, KT Bandits `00430`, D.B.H! `00431` a Švagrův punk `00429`. Bandzone uvádí žánry a domovská města kapel; Plzeňská hudba potvrzuje časový rámec 12:00–22:00.
+- **Něcobraní 2026** – 20. 6. 2026, Hostinec Pod Kopcem, Plzeň-Božkov, event `00088`, venue `00062`. Hudební program: Zdeněk Bína `00433`, Faith Is More `00434`, Sebevrány `00435`, Brighter Days `00436`, P.V.A. `00061` a Extensia `00437`. Městský kalendář uvádí začátek v 16:00, vstupné 399 Kč a adresu Božkovské náměstí 101/18. Divadelní společnost DIPOLD je zmíněna v popisu, nikoli v seznamu hudebních kapel.
+- Aktualizován profil P.V.A. o současnou sestavu uváděnou Bandzone (Majkl, Kochy, Přemek) a doložená vydání Masopust s P.V.A. (2016), 25 let Prasat Vyšší Autority (2020) a Pět Vohranejch Akordů (2021).
+- Nový zdrojový profil: `source_pva_concert_branch_2026.json`.
+
+### Další krok
+
+Projít celý archiv P.V.A. na Plzeňské hudbě (koncerty 2010–2026 a festivaly 2010–2026), ověřovat úplné programy, deduplikovat proti stávajícím ročním indexům, doplňovat profily účinkujících a samostatná fyzická místa. Následně otevřít třetí hranu přes nové prioritní punkové kapely. Produkční import neproveden.
