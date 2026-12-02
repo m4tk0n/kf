@@ -2213,3 +2213,13 @@ Aktuální indexované počty: 527 kapel, 118 míst, 164 akcí a 2 turné. Čít
 - S pěti vystoupeními doloženými dokumentem Vision Days (The Fialky, Volant, Inseminační stanice, Malomocnost Prázdnoty, Muerti) je potvrzeno 14/19 účastí.
 - P.U.M., VHS, Punk Floid, Průser a Bez šance zůstávají announced. Festivaly.eu uvádí 18 kapel bez P.U.M., archiv Darkzin 19 včetně P.U.M. Rozpor zůstává otevřen.
 - Další krok: dohledat individuální post-event důkazy zbývajících pěti a ověřit identitu Průser. Rok 2022 zůstává otevřen; 2021 nezačínat.
+
+
+## Brněnecfest XXI 2022 – potvrzení 4 dalších kapel (2. 12. 2026)
+
+- P.U.M. (`00021`) – `confirmed_performed`; individuální koncertní archiv Bandzone uvádí Brněnecfest XXI 25. 6. 2022.
+- VHS (`00073`) – `confirmed_performed`; archiv uskutečněných koncertů Festivaly.eu uvádí Brněnecfest 2022 dne 25. 6. 2022.
+- Punk Floid (`00018`) – `confirmed_performed`; individuální koncertní archiv Bandzone uvádí Brněnecfest XXI 25. 6. 2022.
+- Bez šance (`00031`) – `confirmed_performed`; oficiální historie kapely uvádí, že v létě 2022 odehrála festivaly včetně Brněnec Festu.
+- Celkem je potvrzeno 18 z 19 programových účastí. Jedinou otevřenou položkou je Průser (`00759`), u něhož je třeba ověřit identitu i skutečné odehrání. Neslučovat stejnojmenné kapely bez důkazu.
+- Zdroje uloženy do eventu `00202`; produkční import neproveden. Rok 2021 nezačínat.
