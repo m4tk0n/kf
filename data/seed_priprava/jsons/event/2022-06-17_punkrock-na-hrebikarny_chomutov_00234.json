@@ -1,0 +1,141 @@
+{
+  "type": "event",
+  "id": "00234",
+  "tour_id": null,
+  "key": "event-punkrock-na-hrebikarny-2022-chomutov",
+  "name": "Punkrock na Hřebíkárně 2022",
+  "alternate_names": [
+    "Punkrock na Hřebíkárně – Totální nasazení, ZNC, E!E a další"
+  ],
+  "event_type": "festival",
+  "date": "2022-06-17",
+  "date_from": "2022-06-17",
+  "date_to": "2022-06-17",
+  "city": "Chomutov",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "00150",
+  "venue_key": "venue-hrebikarna-chomutov-cz",
+  "price": null,
+  "time_start": "15:30",
+  "time_end": "22:00",
+  "bands": [
+    {
+      "id": "00006",
+      "band_key": "band-dilemma-in-cinema-cz",
+      "name": "Dilemma in Cinema",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-06-17",
+      "time_start": "16:15",
+      "time_end": "17:00",
+      "time_play": "16:15",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00058",
+      "band_key": "band-volant-cz",
+      "name": "Volant",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-06-17",
+      "time_start": "17:30",
+      "time_end": "18:15",
+      "time_play": "17:30",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00011",
+      "band_key": "band-znouzectnost-cz",
+      "name": "Znouzectnost",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-06-17",
+      "time_start": "18:45",
+      "time_end": "19:30",
+      "time_play": "18:45",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00003",
+      "band_key": "band-totalni-nasazeni-cz",
+      "name": "Totální nasazení",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-06-17",
+      "time_start": "20:00",
+      "time_end": "20:45",
+      "time_play": "20:00",
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "00074",
+      "band_key": "band-ee-cz",
+      "name": "E!E",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 5,
+      "day": "2022-06-17",
+      "time_start": "21:15",
+      "time_end": "22:00",
+      "time_play": "21:15",
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-06-17",
+    "text": "Festival Punkrock na Hřebíkárně v areálu Hřebíkárny v Chomutově v rámci akce Otevřeno Chomutov. Oficiální program uvádí pět kapel a přesný harmonogram 15:30–22:00; kronika města potvrzuje, že se akce uskutečnila."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/526828-chomutov-hrebikarna-punkrock-na-hrebikarne-totalni-nasazeni-znc-e-e-a-dalsi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/526828-chomutov-hrebikarna-punkrock-na-hrebikarne-totalni-nasazeni-znc-e-e-a-dalsi",
+      "note": "Detail koncertu uvádí 17. 6. 2022, Hřebíkárnu Bezručova, Chomutov, kompletní line-up pěti kapel a přesné časy setů.",
+      "role": "primary",
+      "supports": [
+        "date",
+        "venue_key",
+        "bands",
+        "time_start",
+        "time_end"
+      ]
+    },
+    {
+      "url": "https://mesto.chomutov.cz/sites/default/files/2024-12/KRONIKA%20M%C4%9ASTA%20CHOMUTOVA%202022.pdf#page=211",
+      "note": "Kronika města Chomutova potvrzuje, že spolek Hřebíkárna uspořádal PunkRock na Hřebíkárně 17. června 2022 a že vystoupily mimo jiné Totální nasazení, Znouzectnost a E!E.",
+      "role": "primary",
+      "supports": [
+        "event_status",
+        "date",
+        "venue_key",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.hrebikarna.cz/cs/kontakt?format=html",
+      "note": "Oficiální kontakt potvrzuje adresu areálu Bezručova 5877, 430 03 Chomutov.",
+      "role": "primary",
+      "supports": [
+        "venue_id",
+        "venue_key"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "pending",
+  "confidence": 0.99,
+  "verification_level": "official_event_detail_and_municipal_chronicle",
+  "checked_at": "2026-12-02",
+  "notes": [
+    "Post-event potvrzení z kroniky města; kompletní harmonogram z detailu koncertu Bandzone."
+  ]
+}
