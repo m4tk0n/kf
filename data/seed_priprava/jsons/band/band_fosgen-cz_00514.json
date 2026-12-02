@@ -163,6 +163,62 @@
         "city",
         "aliases"
       ]
+    },
+    {
+      "url": "https://punkgen.sk/koncerty.php?year=2025",
+      "role": "secondary",
+      "note": "Punkgen uvádí F.O.S.GEN. v programu koncertu Davové psychózy 7. 11. 2025 v Pardubicích, Žlutý pes. Zatím pouze listing, nikoli potvrzení odehrání.",
+      "supports": [
+        "concert_candidate"
+      ]
+    },
+    {
+      "url": "https://punkgen.sk/koncerty.php?year=2024",
+      "role": "secondary",
+      "note": "Kontrolní průchod dostupným archivem koncertů Punkgen za rok 2024; F.O.S.GEN. nebyl v načteném obsahu nalezen. Negativní výsledek se vztahuje pouze k tomuto archivu.",
+      "supports": [
+        "negative_search"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/punk-rock-night-hradec-kralove-2026/",
+      "role": "secondary",
+      "note": "Nezávislý archivní listing koncertu Punk Rock Night 21. 2. 2026 v Bajkazylu Hradec Králové; uvádí Nátěrovou Hmotu, The Peacemakers a F.O.S.GEN.",
+      "supports": [
+        "concert_candidate"
+      ]
+    },
+    {
+      "url": "https://www.mestomimon.cz/modules/file_storage/download.php?file=06765610%7C4013&inline=1#page=23",
+      "role": "secondary",
+      "note": "Městský dokument Mimoně oznamuje JelenFest Open Air 23. 5. 2026 v areálu hostince U Jelena; mezi kapelami uvádí F.O.S.GEN. a další účinkující. Oznámený program, nikoli potvrzení odehrání.",
+      "supports": [
+        "concert_candidate"
+      ]
+    },
+    {
+      "url": "https://hapsy.co/e/narozeninovi-marvini-v",
+      "role": "secondary",
+      "note": "Agregovaný záznam facebookové události pořadatele V.T. Marvin: Narozeninoví Marvini v Motole 5. 6. 2026, F.O.S.GEN. jako hostující kapela; místo u restaurace Železná Panna. Bez post-event potvrzení.",
+      "supports": [
+        "concert_candidate"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/koncert/560754-hostasovice-vyletiste-u-zrzavky-vzdor-fest-xii",
+      "role": "secondary",
+      "note": "Bandzone uvádí kompletní vícedenní program Vzdor Fest XII 14.–15. 8. 2026 a F.O.S.GEN. mezi účinkujícími; venue Výletiště u Zrzávky, Hostašovice.",
+      "supports": [
+        "concert_candidate"
+      ]
+    },
+    {
+      "url": "https://www.czechcore.cz/Vzdor-Fest-XII.-P7046172.html",
+      "role": "secondary",
+      "note": "Nezávislý programový listing Vzdor Fest XII 14.–15. 8. 2026 s F.O.S.GEN.; potvrzuje oznámení, nikoli samostatně odehraný set.",
+      "supports": [
+        "concert_candidate"
+      ]
     }
   ],
   "notes": [
@@ -175,7 +231,8 @@
     "Změny sestavy na postu kytaristy jsou doložitelné pouze obecně; jména a časové úseky členů zůstávají neověřené.",
     "Nový historický nález: SOS Fosgen / Der Sos Fosgen z Otwocku (Polsko) je doložen jako kapela vzniklá v roce 1984; nejde o současný pražský Fosgen založený podle uživatelského podkladu až 2022/2023.",
     "Dobová reportáž Mašurkovské podzemné 1/87 píše o Der Sos Fosgen a výslovně zmiňuje jeho pražského jmenovce. To naznačuje, že v 80. letech existovala vedle otwocké kapely ještě samostatná pražská skupina stejného nebo podobného jména; její identita zatím není určena. Tyto historické entity neslučovat.",
-    "Polská kapela SOS Fosgen je mimo geografický rozsah hlavního CZ/SK koncertního seedu; zatím je vedena pouze jako důkazní stopa pro rozlišení jmen, bez založení samostatného band/event profilu."
+    "Polská kapela SOS Fosgen je mimo geografický rozsah hlavního CZ/SK koncertního seedu; zatím je vedena pouze jako důkazní stopa pro rozlišení jmen, bez založení samostatného band/event profilu.",
+    "Koncertní průchod 2. 12. 2026: nalezeny další programové listingy pro 7. 11. 2025 Pardubice, 21. 2. 2026 Hradec Králové, 23. 5. 2026 Mimoň, 5. 6. 2026 Praha-Motol a 14.–15. 8. 2026 Hostašovice. Zatím jde o oznámené programy; skutečné odehrání F.O.S.GEN. nebylo samostatně potvrzeno post-event zdrojem. Nezakládat jako potvrzené odehrané koncerty bez dalšího důkazu."
   ],
   "lineup": [
     {
