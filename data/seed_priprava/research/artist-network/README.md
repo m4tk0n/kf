@@ -1414,3 +1414,9 @@ Tento stav nahrazuje předchozí průběžný součet z téhož dne:
 - Zapsán event **Punk Island vol. 2**, 18.–19. 7. 2003, Dobrohošť (event 00044, venue 00037). Zóna A potvrzuje 18. 7., Totální nasazení 19. 7. a Setlist.fm oba dny.
 - Doloženo 14 účinkujících; nově profily 00245–00252. Produkční import neproveden.
 - Čítače: 252 kapel, 37 míst, 44 akcí celkem. Další na řadě: první ročník 2002.
+
+
+## Původní Punk Island – vol. 1 (2002)
+
+- Zapsán event **Punk Island vol. 1**, 19. 7. 2002, Dobrohošť (event 00045, venue 00037). Zóna A potvrzuje Zónu A, Konflikt a Auróru; úplný line-up není zatím doložen.
+- Čítače: 252 kapel, 37 míst, 45 akcí celkem. Produkční import neproveden.
