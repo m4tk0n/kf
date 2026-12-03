@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "No More Hiroshima – koncertní archiv 2022–2023",
+  "url": "https://plzenskahudba.cz/kapely.php?detail=8910",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Regionální koncertní archiv uvádí odehrané koncerty No More Hiroshima včetně úplného line-upu 28. 12. 2022 v Divadle pod lampou a 20. 5. 2023 v Horažďovicích.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000016",
+      "fields": [
+        "date",
+        "venue_id",
+        "start_time",
+        "price",
+        "lineup",
+        "status"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000003",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000015",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ]
+}
