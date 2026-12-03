@@ -1,36 +1,37 @@
-/* Validator-only styles; loaded exclusively on /validator. */
-/* validator/validator.css – Seed Validator v0.1 */
-body.validator-page .main{max-width:1280px}
-.validator-tool{font-size:12px!important;line-height:1.45}
-.validator-back{display:inline-block;margin:0 0 8px;color:var(--muted)}
-
-.validator-head,.validator-control-head,.validator-results-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.validator-head h1{margin:0 0 5px}
-.validator-head .muted{white-space:nowrap}
-.validator-summary{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 9px}
-.validator-summary span{padding:3px 6px;border:1px solid var(--line);border-radius:5px;background:var(--surface)}
-.validator-summary b{font-variant-numeric:tabular-nums}
-.validator-controls{padding:7px;border:1px solid var(--line);border-radius:7px;background:var(--surface)}
-.validator-control-head{margin-bottom:5px;color:var(--muted)}
-.validator-actions{display:flex;gap:8px}
-.validator-link{padding:0;border:0;background:transparent;color:var(--concert);cursor:pointer}
-.validator-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
-.validator-check{display:flex;align-items:center;gap:5px;min-width:0;padding:2px 0;cursor:pointer}
-.validator-check input{width:13px;height:13px;margin:0;accent-color:var(--concert);flex:none}
-.validator-check span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.validator-check b{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
-.validator-results-head{margin:10px 0 5px}
-.validator-search{width:min(48%,190px);height:25px;padding:3px 6px;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--text);outline:none}
-.validator-search:focus{border-color:var(--concert)}
-.validator-table{font-size:12px}
-.validator-table th,.validator-table td{padding:4px 5px}
-.validator-table td:first-child{white-space:nowrap}
-.validator-table code{font-size:10px;overflow-wrap:anywhere;white-space:normal;color:#c5d5e8}
-.validator-severity{display:inline-block;padding:1px 4px;border:1px solid var(--line);border-radius:4px;white-space:nowrap}
+/* Validator-only compact overview. */
+body.validator-page .main{max-width:980px}
+.validator-tool{font-size:13px!important;line-height:1.45}
+.validator-back{display:inline-block;margin:0 0 7px;color:var(--muted)}
+.validator-head,.validator-overview-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.validator-head h1{margin:0 0 10px}
+.validator-head>.muted{white-space:nowrap;font-size:11px}
+.validator-type-select{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.validator-type-title{width:100%;font-weight:600}
+.validator-type-check{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.validator-type-check input{width:15px;height:15px;margin:0;accent-color:var(--concert)}
+.validator-type-check b{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.validator-overview-head{margin:14px 0 7px}
+.validator-overview-head .muted{font-size:11px}
+.validator-overview-list{display:flex;flex-direction:column;gap:5px}
+.validator-record{padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface)}
+.validator-record-main{display:flex;align-items:center;gap:8px;min-width:0}
+.validator-record-main strong{overflow-wrap:anywhere}
+.validator-record-type{flex:none;padding:2px 5px;border-radius:4px;background:var(--surface-2,var(--line));font-size:10px;color:var(--muted)}
+.validator-record-id{margin-left:auto;flex:none;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.validator-record-meta{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:4px;color:var(--muted);font-size:11px}
+.validator-record-meta code,.validator-issue-list code{overflow-wrap:anywhere;white-space:normal}
+.validator-empty-state{margin:0;padding:16px 10px;border:1px dashed var(--line);border-radius:7px;color:var(--muted);text-align:center}
+.validator-issues{margin-top:14px;border-top:1px solid var(--line);padding-top:9px}
+.validator-issues summary{cursor:pointer;font-weight:600}
+.validator-issues summary span{margin-left:5px;color:var(--muted);font-weight:400}
+.validator-issues>p{margin:8px 0;color:var(--muted)}
+.validator-issue-list{display:flex;flex-direction:column;gap:7px;margin:10px 0 0;padding:0;list-style:none}
+.validator-issue-list li{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:7px 9px;border:1px solid var(--line);border-radius:6px}
+.validator-issue-list small{color:var(--muted);font-size:10px}
+.validator-severity{display:inline-block;padding:1px 5px;border:1px solid var(--line);border-radius:4px;font-size:10px}
 .severity-critical{color:#ff806d;border-color:rgba(255,128,109,.45)}
 .severity-high{color:#ffb36b;border-color:rgba(255,179,107,.4)}
 .severity-medium{color:#e8d17c}
 .severity-low{color:var(--muted)}
-.validator-foot{margin-top:8px!important;font-size:10px!important}
-.validator-empty{padding:8px 0}
-@media(max-width:440px){.validator-checks{grid-template-columns:1fr}.validator-table th:nth-child(2),.validator-table td:nth-child(2){display:none}.validator-table th,.validator-table td{padding:4px 3px}.validator-search{width:46%}}
+.validator-foot{margin-top:9px!important;font-size:10px!important}
+@media(max-width:440px){.validator-type-select{gap:8px 13px}.validator-record{padding:7px}.validator-record-meta{gap:3px 8px}}

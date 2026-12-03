@@ -320,6 +320,19 @@ function kfv_scan(): array
         }
     }
 
+    $overview = [];
+    foreach ($records as $record) {
+        $data = $record['data'];
+        $overview[] = [
+            'type' => $record['type'],
+            'id' => $record['id'],
+            'name' => (string)($data['name'] ?? ''),
+            'date' => (string)($data['date_from'] ?? $data['date'] ?? ''),
+            'city' => (string)($data['city'] ?? ''),
+            'file' => $record['file'],
+        ];
+    }
+
     $counts = ['band' => count($entities['band']), 'venue' => count($entities['venue']), 'event' => count($entities['event'])];
     return [
         'issues' => $issues,
