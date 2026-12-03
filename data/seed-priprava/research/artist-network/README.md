@@ -33,7 +33,7 @@ Všech 14 zastávek je samostatně zapsáno a propojeno s turné `000001`. Každ
 | 000011 | 26. 11. 2022 | Jindřichův Hradec | Lucky Pery Club | S.P.S., No More Hiroshima |
 | 000012 | 3. 12. 2022 | Pec pod Sněžkou | Klub Klondike | Driák, S.P.S., VHS |
 | 000013 | 9. 12. 2022 | Karlovy Vary | Slash Bar | S.P.S. |
-| 000014 | 10. 12. 2022 | Teplice | KNAK | S.P.S. |
+| 000014 | 10. 12. 2022 | Teplice | KNAK | S.P.S. (čas neověřen) |
 
 Oficiální archiv S.P.S. potvrzuje všech 14 zastávek a rekapitulace z 15. 12. 2022 potvrzuje odehrání 14 koncertů. U šesti zastávek jsou v dostupných programových záznamech uvedeni pouze S.P.S.; úplnost těchto line-upů proto není potvrzena. U Ostravy je doložen anonymní „host“, jehož jméno se nepodařilo zjistit.
 
@@ -82,7 +82,7 @@ Založeno a doplněno všech 14 venue:
 
 ## Otevřené rozpory a neúplnosti
 1. **Line-upy:** U Liberec, Praha, Bratislava, Litoměřice, Karlovy Vary a Teplice je v dostupných programových záznamech uveden pouze S.P.S.; další účinkující nebyli potvrzeni. Ostrava uvádí anonymního hosta.
-2. **Teplice:** Oficiální archiv uvádí 10. 12. 2022, detail KNAK uvádí 16. 12. 2022. Zatím zapsáno podle oficiálního seznamu; druhý event nebyl vytvořen.
+2. **Teplice:** Oficiální archiv uvádí 10. 12. 2022, detail KNAK uvádí 16. 12. 2022. Zatím zapsáno podle oficiálního seznamu; druhý event nebyl vytvořen. Čas 20:00 z detailu s datem 16. 12. nebyl přenesen na event s datem 10. 12.
 3. **Melodka:** Současná adresa 525/7a, historická Kounicova 20/22; detail S.P.S. z 29. 10. 2022 uvádí Pisáreckou 270/9. Ověřit, zda šlo o dočasný prostor nebo chybu v archivu.
 4. **Bunkr:** Současná adresa podle turistického profilu města se liší od adresy v detailu koncertu 2022.
 5. **Bílej Medvěd:** Ověřit, zda Prokopova 336 a Prokopova 30 označují různé provozovny, nebo historický/nový údaj.
