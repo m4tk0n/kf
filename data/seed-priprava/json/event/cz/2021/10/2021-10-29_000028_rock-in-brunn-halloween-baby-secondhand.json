@@ -1,0 +1,105 @@
+{
+  "type": "event",
+  "id": "000028",
+  "key": "event-rock-in-brunn-halloween-baby-secondhand-brno-2021-10-29",
+  "tour_id": null,
+  "name": "Rock In Brünn Halloween",
+  "event_type": "concert",
+  "date": "2021-10-29",
+  "date_from": "2021-10-29",
+  "date_to": "2021-10-29",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000007",
+  "venue_key": "venue-melodka-brno",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000027",
+      "band_key": "band-garage-rattlesnakes-cz",
+      "name": "Garage Rattlesnakes",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000028",
+      "band_key": "band-the-desperate-mind-cz",
+      "name": "The Desperate Mind",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000008",
+      "band_key": "band-supertesla-cz",
+      "name": "Supertesla",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2021-10-29",
+    "text": "Rock'n'rollový Halloween na Melodce v Brně. Předkoncertní článek pořadatele uvádí čtyři české kapely: Baby Secondhand, Garage Rattlesnakes, The Desperate Mind a Superteslu; začátek ve 20:00. Zdroj je pozvánka z 27. 10. 2021, nikoli post-event report, proto jsou účasti vedeny jako announced."
+  },
+  "urls": [
+    {
+      "type": "promoter_preview",
+      "url": "https://needtohear.cz/domains/needtohear.cz/2021/10/27/rock-in-brunn-halloween-brno-melodka/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://needtohear.cz/domains/needtohear.cz/2021/10/27/rock-in-brunn-halloween-brno-melodka/",
+      "note": "Pozvánka pořadatele z 27. 10. 2021 uvádí datum 29. 10. 2021, Melodku, začátek ve 20:00 a všechny čtyři kapely.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "active",
+  "confidence": 0.98,
+  "verification_level": "promoter_preview_only",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Zatím nebyl nalezen post-event doklad skutečného odehrání."
+  ]
+}
