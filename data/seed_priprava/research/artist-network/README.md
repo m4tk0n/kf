@@ -295,7 +295,7 @@ Aktuální počty: 70 kapel, 28 míst, 42 akcí, 2 turné, 155 zdrojových zázn
 - Instagram: https://www.instagram.com/rozpor161/
 - Kontakt: rozpor@rozpor.sk, +421 903 129 822.
 - Profil a zdrojový záznam byly založeny v `data/seed-priprava/json/band/r/000071_sk_rozpor.json` a `data/seed-priprava/json/source/band/source-band-rozpor.json`.
-- První koncert: 2. 10. 1999 v garážovém komplexu na Pionierskej ulici v Bratislavě; prostor měl zkušebnu kapely St.Oi!. Další koncert následoval 26. 11. 1999 v DK Dúbravka. Přesná identita prvního garážového prostoru není zatím dostatečně doložena pro samostatný venue profil.
+- První koncert: 2. 10. 1999 v garážovém komplexu na Pionierskej ulici v Bratislavě; zapsán jako event `000044`. První koncert v profilu je `1999-10-02`. Prostor měl zkušebnu kapely St.Oi!, ale St.Oi! není vedena jako účinkující, protože to zdroj nepotvrzuje. Přesná identita prvního garážového prostoru není dostatečně doložena pro samostatný venue profil. Další koncert následoval 26. 11. 1999 v DK Dúbravka.
 - Historická sestava: zakládající Walter a Filip, dále Lupes a Datra. V červnu 2001 se přidal Rumun (Roman), který po odchodu Waltera zůstal zpěvákem. Po odchodu Lupese se v roce 2012 stal plnohodnotným členem Jazzy. GoOut uvádí sestavu Rumun, Filip, Datra a Jazzy; údaj je převzat z profilu třetí strany.
 - Oficiální diskografie uvádí osm nahrávek: *Nezabudneme!* (2000), *Ilegálna spravodlivosť* (2002), *Organizovaný punk* (2004), *RozpoR...su uchilny zido bolsevycky fetaci!!!* (2009), *V lete oi, v zime crust...* (2011), *Soundtrack out of the Box* (2014), *Radikálna ľudskosť* (2016) a *Hrubá sila* (2022).
 
@@ -339,8 +339,19 @@ Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kom
 - **Mental Tension**, ID `000073`: Trenčín, SK, hardcore punk/power violence, vznik 2016; *DEMO* (2016), *SPLIT W/ MEDICATION TIME* (2018), *SLON* (2018). Členové mají doloženou minulost v Beton, Boiling Point, Fyasko a Downstream.
 - **Kabinet Múz**, venue `000029`: Sukova 49/4, 602 00 Brno, GPS 49.1956153, 16.6125552.
 - Uloženy samostatné source záznamy pro Wargame, Mental Tension, Kabinet Múz a event. Aktualizovány indexy kapel SK/M a SK/W, míst CZ a akcí CZ/2026.
-- Aktuální čítače: 73 kapel, 29 míst, 43 akcí, 2 turné. Další ID: band `000074`, venue `000030`, event `000044`.
+- První koncert RozpoR 2. 10. 1999 je samostatný event `000044` v indexu SK/1999. Přesné místo není převedeno na venue, protože zdroj uvádí pouze garážový komplex na Pionierskej bez jednoznačné identifikace.
+- Aktuální čítače: 73 kapel, 29 míst, 44 akcí, 2 turné. Další ID: band `000074`, venue `000030`, event `000045`.
 
 #### Další postup
 
 Pokračovat rokem 2026 od nejnovějších koncertů RozpoR: HLUK #4 (4.9.), 17 let Azylu (29.8.), NIGHTMARE OR REALITY 18 (25.7.), Pohoda Festival (9.–11.7.), HLUK #3 (8.5.) a Zputnik & Rozpor (14.3.). Poté zpracovat rok 2025 a pokračovat rekurzí do hloubky 5 hran.
+
+
+#### První koncert RozpoR – Bratislava, 2. 10. 1999
+
+- **Event `000044` – První koncert RozpoR**, garážový komplex na Pionierskej ulici, Bratislava.
+- Oficiální biografie uvádí datum, lokalitu a že šlo o první koncert kapely. Zařazen je pouze RozpoR; St.Oi! měla ve stejném komplexu zkušebnu, ale zdroj nepotvrzuje její vystoupení.
+- Přesný název a adresa garážového prostoru nejsou doloženy. Venue ID proto nebylo vytvořeno a event má `venue_id: null`.
+- Profil RozpoR má nyní `first_concert: "1999-10-02"`; event je propojen s kapelou ID `000071`.
+- Zdroj: https://rozpor.sk/biografia/
+- Aktuální čítače: 73 kapel, 29 míst, 44 akcí, 2 turné. Další ID: band `000074`, venue `000030`, event `000045`.
