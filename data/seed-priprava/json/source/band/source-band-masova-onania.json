@@ -1,0 +1,27 @@
+[
+  {
+    "type": "source",
+    "key": "source-band-masova-onania-sk",
+    "url": "https://bandzone.cz/nekultura?at=info",
+    "domain": "bandzone.cz",
+    "title": "Masová Onania – historický název kapely, později Nekultúra",
+    "source_type": "band_profile",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "band-masova-onania-sk",
+        "entity_type": "band",
+        "field_name": "name;city;country;formed;genres;discography;description;identity_id",
+        "evidence": "Biografie uvádí vznik kapely v roce 2001 pod názvem Masová Onania a následné přejmenování na Nekultúra; diskografie eviduje split z roku 2000."
+      },
+      {
+        "entity_key": "band-nekultura-sk",
+        "entity_type": "band",
+        "field_name": "identity_id;description",
+        "evidence": "Stejná biografie potvrzuje přímé přejmenování na Nekultúra, proto obě historické názvové etapy sdílejí identity_id 000074."
+      }
+    ],
+    "notes": "Chronologický rozpor: biografie uvádí vznik 2001, diskografie split z roku 2000. Nevyřešeno."
+  }
+]
