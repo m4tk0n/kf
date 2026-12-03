@@ -1,0 +1,39 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-the-fialky-baby-secondhand-drago-2019-09-13",
+    "url": "https://bandzone.cz/thefialky?at=gig&gy=2019",
+    "domain": "bandzone.cz",
+    "title": "Archiv odehraných koncertů The Fialky – září 2019",
+    "source_type": "band_past_gig_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-the-fialky-baby-secondhand-musicbar-drago-koprivnice-2019-09-13",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands;event_status",
+        "evidence": "Archiv uvádí 13.9.2019 The Fialky & Baby Secondhand, Kopřivnice, MusicBar Drago, 19:00 a 200 Kč."
+      },
+      {
+        "entity_key": "band-the-fialky-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "The Fialky jsou uvedeny jako hlavní kapela koncertu."
+      },
+      {
+        "entity_key": "band-baby-secondhand-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Baby Secondhand jsou uvedeni jako účinkující v archivním záznamu."
+      },
+      {
+        "entity_key": "venue-musicbar-drago-koprivnice",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv označuje místo konání jako MusicBar Drago v Kopřivnici."
+      }
+    ],
+    "notes": "Bandzone profil The Fialky, archiv proběhlých koncertů za rok 2019. Samostatný report z akce zatím nedohledán."
+  }
+]
