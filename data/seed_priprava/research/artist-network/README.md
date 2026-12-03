@@ -198,3 +198,13 @@ Aktuální počty: 36 kapel, 22 míst, 34 akcí, 1 turné, 107 zdrojových zázn
 Hlavní zastávky turné jsou nyní zapsány pro Brno 11. 3., Litoměřice 18. 3., Litvínov 19. 3., Náchod 26. 3. a Havlíčkův Brod 1. 4. 2022. Mělník 19. 3. zůstává otevřenou kolizí a není evidován jako samostatná akce.
 
 Aktuální počty: 37 kapel, 23 míst, 35 akcí, 1 turné, 110 zdrojových záznamů. Další ID: band `000038`, venue `000024`, event `000036`, tour `000002`.
+
+
+### Konsolidace turné do jediného indexu
+
+- V `data/seed-priprava/json/index/indext.json` bylo založeno turné **Tak na co čekáš? Tour 2022**, ID `000002`.
+- Zastávky: eventy `000031` (Brno 11. 3.), `000032` (Litoměřice 18. 3.), `000033` (Litvínov 19. 3.), `000034` (Náchod 26. 3.) a `000035` (Havlíčkův Brod 1. 4.).
+- Všech pět eventů má `tour_id: "000002"`.
+- Samostatný soubor `/tour/_tour.json` nebyl vytvořen; turné jsou vedena pouze v `indext.json`.
+
+Aktuální počty: 37 kapel, 23 míst, 35 akcí, 2 turné, 110 zdrojových záznamů. Další ID: band `000038`, venue `000024`, event `000036`, tour `000003`.
