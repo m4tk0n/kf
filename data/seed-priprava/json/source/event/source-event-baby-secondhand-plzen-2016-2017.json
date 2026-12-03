@@ -1,0 +1,75 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-baby-secondhand-plzen-archive-2016-2017",
+    "url": "https://plzenskahudba.cz/kapely.php?detail=6181",
+    "domain": "plzenskahudba.cz",
+    "title": "Baby Secondhand – archiv odehraných koncertů",
+    "source_type": "concert_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-baby-secondhand-svz-the-jokers-plzen-2016-04-16",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Archiv uvádí koncert Baby Secondhand, S.V.Z. a The Jokers dne 16. 4. 2016 v Divadle pod lampou od 21:00, včetně vstupného."
+      },
+      {
+        "entity_key": "event-baby-secondhand-nezfales-the-jokers-plzen-2017-04-22",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Archiv uvádí koncert Baby Secondhand, Nežfaleš a The Jokers dne 22. 4. 2017 v Divadle pod lampou od 20:00, včetně vstupného."
+      },
+      {
+        "entity_key": "event-baby-secondhand-cheers-tragedis-plzen-2017-10-28",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Archiv uvádí koncert Baby Secondhand, Cheers! a Tragedis dne 28. 10. 2017 v Divadle pod lampou od 20:00, včetně vstupného."
+      },
+      {
+        "entity_key": "band-baby-secondhand-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Archiv eviduje tři odehrané koncerty Baby Secondhand v Plzni."
+      },
+      {
+        "entity_key": "band-svz-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "S.V.Z. je uvedena v programu koncertu 16. 4. 2016."
+      },
+      {
+        "entity_key": "band-the-jokers-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "The Jokers je uvedena v programech koncertů 16. 4. 2016 a 22. 4. 2017."
+      },
+      {
+        "entity_key": "band-cheers-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Cheers! je uvedena v programu koncertu 28. 10. 2017."
+      },
+      {
+        "entity_key": "band-nezfales-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Nežfaleš je uvedena v programu koncertu 22. 4. 2017."
+      },
+      {
+        "entity_key": "band-tragedis-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Tragedis je uvedena v programu koncertu 28. 10. 2017."
+      },
+      {
+        "entity_key": "venue-divadlo-pod-lampou-plzen",
+        "entity_type": "venue",
+        "field_name": "name;event_participation",
+        "evidence": "Archiv uvádí Divadlo pod lampou jako místo všech tří koncertů."
+      }
+    ],
+    "notes": "Archivní stránka řadí uvedené koncerty do sekce Odehrané koncerty. Záznamy proto dokládají odehrání lépe než pouhý plakát."
+  }
+]
