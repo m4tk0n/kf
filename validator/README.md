@@ -1,31 +1,32 @@
-# Validátor seed dat
+# Validátor seed dat K&F
 
-Kontrolní nástroj pouze pro čtení podle `README.md` seed úložiště (kap. 9). Nic nezapisuje, nepřejmenovává ani neimportuje.
+Validátor je součástí aplikace K&F. Stránka je dostupná přes uživatelské menu administrátora ID 2 na adrese `/validator`; přímá adresa `/validator/` používá stejnou autentizaci aplikace.
 
-## Struktura
+## Propojení s K&F
 
-```
-validator/
-├── index.php            stránka (hlavičky, načtení assetů s cache-busting)
-├── api.php              serverový sken seed adresáře (JSON, jen čtení, chráněno tokenem)
-├── config.php           cesta ke seed datům, token, limity
-├── templates/app.html   markup aplikace
-└── assets/
-    ├── validator.css    styly (kompaktní mobilní rozložení, světlý/tmavý režim)
-    └── js/
-        ├── core.js      pomocné funkce, stav, schémata typů, normalizace cest
-        ├── rules.js     run(): všechny kontroly
-        ├── ui.js        vykreslení, načítání složky, filtry
-        └── server.js    tlačítko Server (načtení přes api.php)
-```
+- Přihlášení a oprávnění zajišťuje společný K&F bootstrap a `seed_admin_guard()`.
+- API je pouze pro čtení a načítá JSON z `data/seed-priprava/`.
+- Nepoužívá samostatný přístupový token ani vlastní uživatelské účty.
+- CSS a JavaScript jsou v `validator/assets/` a používají `filemtime` pro cache-busting.
+- Katalog a ukázky jsou oddělené režimy. Ukázky v `json/_examples/` se nekontrolují jako ostrá data.
 
-## Použití
+## Bezpečnost a omezení
 
-1. Nahraj složku `validator/` na server s PHP 8.1+ (stačí i bez PHP, viz bod 3).
-2. Server režim: v `config.php` nastav `VALIDATOR_ROOT` a `VALIDATOR_TOKEN`, pak otevři `/validator/?token=TVŮJ_TOKEN`. Prázdný token = server režim je zamčený. Chceš-li použít přihlášení aplikace, uprav `validator_authorized()`.
-3. Bez serveru: tlačítkem Složka (nebo přetažením) načti `seed-priprava` či `json` přímo z počítače nebo telefonu; vše běží v prohlížeči.
-4. Režimy Katalog a Ukázky se nemíchají. Ukázky (`_examples`) se kontrolují jen strukturálně.
+Validátor nic nezapisuje, nepřejmenovává, nepřesouvá ani nemaže. Nemění ID, indexy, čítače ani `status.json` a neprovádí produkční import. Opravy pouze vypisuje jako nálezy s cestou, JSON cestou, kódem a doporučením.
 
-## Nové pravidlo
+API vrací pouze JSON soubory pod kořenem `data/seed-priprava/`. Symbolické odkazy, skryté cesty, soubory nad 2 MB a data nad celkový limit 64 MB jsou vynechány a uvedeny v seznamu přeskočených souborů.
 
-Přidej kontrolu do `run()` v `assets/js/rules.js` přes `add(rec, 'ERROR'|'WARNING'|'INFO', KÓD, jsonPath, popis, tip)`. Při změně datového modelu uprav nejdřív ukázky a README, potom schémata v `core.js` (`SP`, `IX`).
+## Rozložení
+
+- `index.php` – přímý vstup `/validator/`, předává požadavek do K&F route.
+- `controller.php` – připravuje neměnná data stránky.
+- `page.php` – obsah validátoru uvnitř společného layoutu K&F.
+- `api.php` – chráněné read-only API.
+- `config.php` – cesta k pracovnímu katalogu a limity.
+- `templates/app.html` – rozhraní.
+- `assets/js/` – schémata, kontroly, vykreslení a načítání serverových dat.
+- `assets/validator.css` – kompaktní responzivní styly.
+
+## Datový kontrakt
+
+Strukturu a povinná pole určuje `data/seed-priprava/README.md`, zejména kapitola 9, a soubory v `json/_examples/`. Při změně datového modelu se nejprve aktualizuje README a ukázky a následně schémata a kontroly validátoru.
