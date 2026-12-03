@@ -424,7 +424,7 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Kandidátní video RozpoR: https://www.youtube.com/watch?v=egBFcjFij-c – název uvádí celý koncert z Pohody 2026, ale původ a obsah je třeba nezávisle ověřit.
 - Event zatím obsahuje pouze vybrané CZ/SK kapely relevantní pro punk/rock/metalovou síť; **celý hudební line-up všech dnů a pódií je otevřený úkol**.
 - Zdroje: https://www.pohodafestival.sk/index.php/sk/artist/rozpor-2026 ; https://www.pohodafestival.sk/en/timeline/wednesday ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/news/pohoda-festival-2026-official-aftermovie ; https://www.protisedi.cz/reportaz-pohoda-2026/
-- Aktuální čítače v tomto checkpointu: 93 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000094`, venue `000033`, event `000049`.
+- Aktuální čítače v tomto checkpointu: 103 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000104`, venue `000033`, event `000049`.
 
 
 ### Další objev přes Pohodu – The Wilderness
@@ -438,8 +438,24 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 ### Pohoda 2026 – pokračování úplného line-upu
 
 - Oficiální páteční časová osa potvrzuje český elektronický projekt **Ventolin** (David Doubek) dne 10. 7. 2026 od 17:45 do 18:45 v Aréně Slovenskej sporiteľne. Založen profil `000093`, samostatný source záznam a aktualizován `indexb_cz_v.json` + event `000048`. Diskografie ověřena na oficiálním webu: *Mžitky* (2009), *Totem* (2012), *Playbour* (2015), *Supersonik / MC Supersonik Extended* (2015), *The Game YS ROTTYN* (2016), *Vitajte* (2017), *Dneska se vyčasilo* (2021), *MHD* (2023), *Všechno nejlepší* (2025). Účast zůstává announced.
-- Oficiální program dále odhaluje **Wychitawacs** – DJský projekt Mária Michny, nikoli kapelu. Jeho profil a zařazení do eventu je třeba zpracovat jako samostatného interpreta, ne jako skupinu.
+- Oficiální program dále odhaluje **Wychitawacs** – DJský projekt Mária Michny, nikoli kapelu. Byl zpracován jako samostatný profil interpreta `000094` a propojen s eventem.
 - **Flitre v rytme** je podle oficiálního profilu stand-up/dance comedy workshop Petry Polnišové a Laca Cmoreje, nikoli hudební vystoupení; nebude proto chybně zakládáno jako kapela.
-- Zatím zůstává k doplnění celý program dalších českých a slovenských hudebních účinkujících, zejména páteční a sobotní interpreti z oficiálních časových os. U každého se nejprve ověří, zda již má profil a zda jde o kapelu, sólový projekt nebo DJ.
+- Zatím zůstává k doplnění celý program dalších českých a slovenských hudebních účinkujících, zejména další sobotní a čtvrteční/páteční interpreti z oficiálních časových os. U každého se nejprve ověří, zda již má profil a zda jde o kapelu, sólový projekt nebo DJ.
 - Zdroje: https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/wychitawacs ; https://www.pohodafestival.sk/index.php/sk/artist/flitre-v-rytme-2026 ; https://www.ventolin.cz/music.html ; https://www.soundczech.cz/cs/umelci/54-ventolin ; https://bumbumsatori.org/artists/ventolin/
 - Aktivní větev RozpoR má maximální hloubku 5 hran. Produkční import nebyl proveden.
+
+### Pohoda 2026 – sobotní rozšíření a oprava identity Garage
+
+- Event `000048` nyní eviduje **21 interpretů** s konkrétními daty, časy a pódii podle oficiálních časových os.
+- Nově založené profily a vazby:
+  - `000098` David Koller (CZ; sólový interpret) – 11. 7., 16:30–17:30, Zlatý Bažant Stage.
+  - `000099` Medial Banana (SK) – 11. 7., 12:45–13:45, Orange Stage.
+  - `000100` Para (SK) – 11. 7., 20:00–21:15, Orange Stage.
+  - `000101` Longital (SK) – 11. 7., 19:00–20:00, EUrópa Stage.
+  - `000102` Chór vážskych muzikantov / CHVM (SK) – 11. 7., 22:45–23:45, Café Kušnierik.
+  - `000103` Gleb (SK; sólový rapper) – 11. 7., 20:15–21:15, Aréna Slovenskej sporiteľne.
+- U všech šesti interpretů byly vytvořeny profily, source záznamy a indexové vazby. Jejich účast zůstává `announced`, dokud není nalezen individuální post-event důkaz.
+- **Oprava Garage & Tony Ducháček (`000097`):** původní profil chybně tvrdil, že jde o samostatnou kapelu vzniklou v roce 1993 po rozdělení Garáže. Primární profil Pohody uvádí vznik skupiny na přelomu 70. a 80. let kolem Iva Pospíšila a příchod Tonyho Ducháčka v roce 1982. Profil, diskografie, source záznam i popis eventu byly opraveny; hypotéza o rozdělení v roce 1993 byla odstraněna.
+- Další sobotní položky k ověření a doplnění: Jana Kirschner & Robert Balzar Trio, Life Goes On: OLIVER TREEbute by B-Complex, Stroon, Vesnu, Akustika, Christina Mantis, MonoPlastic, Blue Mental, Krtko Bain, Duplex Komplex a další slovenské hudební projekty. U každé položky je nutné ověřit, zda jde o kapelu, sólový projekt, DJ nebo nehudební pořad.
+- Zdroje: https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/david-koller ; https://www.pohodafestival.sk/en/artist/medial-banana ; https://www.pohodafestival.sk/en/artist/para-2026 ; https://www.pohodafestival.sk/en/artist/longital ; https://www.pohodafestival.sk/en/artist/chor-vazskych-muzikantov ; https://www.pohodafestival.sk/en/artist/gleb-2026 ; https://www.davidkoller.cz/ ; https://medialbanana.com/music/ ; https://www.para.sk/ ; https://longital.com/ ; https://www.chvm.sk/ ; https://www.hudbas.sk/gleb
+- Aktuální stav: 103 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000104`, venue `000033`, event `000049`. Produkční import nebyl proveden.
