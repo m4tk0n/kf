@@ -86,14 +86,14 @@ U prioritních českých a slovenských kapel je třeba pokračovat koncertní h
 ## Otevřené úkoly – přímá větev Baby Secondhand
 
 1. **26. 11. 2021:** Baby Secondhand + Garage Rattlesnakes, Divadlo pod lampou. Festivaly.eu zobrazuje zvláštní status „Aufgelöst“; zjistit význam a ověřit konání.
-2. **23.–25. 7. 2021:** Bez Šance Fest VII, Hospůdka U Pavla, Žděřina, Police nad Metují. Festivalové datum a místo jsou potvrzeny; Festivaly.eu uvádí Baby Secondhand, ale zdroje se liší v rozsahu line-upu. Ověřit jejich účast a sjednotit kompletní program.
-3. **5.–7. 8. 2021:** Keltská Noc, Harrachov. Baby Secondhand jsou potvrzeni v line-upu a festivalový záznam účinkujících ukazuje pátek 6. 8. jako začátek záznamu; přesný čas setu Baby Secondhand zůstává neznámý. Doplnit úplný program. V této výzkumné větvi nezakládat profil Horkýže Slíže.
-4. **29. 10. 2021:** Rock In Brünn Halloween. Dohledat post-event potvrzení.
-5. **13. 9. 2019:** město Kopřivnice, čas 19:00 a místo MusicBar Drago jsou ověřeny; venue je zapsáno jako ID `000018` s adresou a GPS. Zbývá samostatné post-event potvrzení a vytvoření eventu.
-6. **27. 6. 2019:** Za Koule Punk Fest, Modrá Vopice, Praha. Line-up šesti kapel je potvrzen shodou archivů The Fialky, Houby a S.P.S.; dohledat samostatný post-event report a založit event až po doplnění profilů chybějících účinkujících a venue.
-7. **7. 12. 2019:** Kids and Heroes Punkrock X-Mas, Storm Club Praha. Ověřit, zda Baby Secondhand skutečně vystoupili.
-8. **28. 10. 2023:** Blackout Vol. 3, KC Jitka, Jindřichův Hradec. Ověřit úplný line-up a účast Baby Secondhand.
-9. **21. 6. 2024:** SOS Fest IX, areál WooX/Moravolen, Jeseník. Ověřit celý program a přesné festivalové místo.
+3. **23.–25. 7. 2021:** Bez Šance Fest VII, Hospůdka U Pavla, Žděřina, Police nad Metují. Festivalové datum a místo jsou potvrzeny; Festivaly.eu uvádí Baby Secondhand, ale zdroje se liší v rozsahu line-upu. Ověřit jejich účast a sjednotit kompletní program.
+4. **5.–7. 8. 2021:** Keltská Noc, Harrachov. Baby Secondhand jsou potvrzeni v line-upu a festivalový záznam účinkujících ukazuje pátek 6. 8. jako začátek záznamu; přesný čas setu Baby Secondhand zůstává neznámý. Doplnit úplný program. V této výzkumné větvi nezakládat profil Horkýže Slíže.
+5. **29. 10. 2021:** Rock In Brünn Halloween. Dohledat post-event potvrzení.
+6. **13. 9. 2019:** město Kopřivnice, čas 19:00 a vstupné 200 Kč jsou ověřeny; venue je zapsáno jako ID `000018` a event jako ID `000029`, propojen s profily The Fialky a Baby Secondhand. Zdroj: archiv odehraných koncertů The Fialky.
+7. **27. 6. 2019:** Za Koule Punk Fest, Modrá Vopice, Praha. Line-up šesti kapel je potvrzen shodou archivů The Fialky, Houby a S.P.S.; dohledat samostatný post-event report a založit event až po doplnění profilů chybějících účinkujících a venue.
+8. **7. 12. 2019:** Kids and Heroes Punkrock X-Mas, Storm Club Praha. Ověřit, zda Baby Secondhand skutečně vystoupili.
+9. **28. 10. 2023:** Blackout Vol. 3, KC Jitka, Jindřichův Hradec. Ověřit úplný line-up a účast Baby Secondhand.
+10. **21. 6. 2024:** SOS Fest IX, areál WooX/Moravolen, Jeseník. Ověřit celý program a přesné festivalové místo.
 10. Dokončit deduplikovaný průchod všech 56 koncertních záznamů Baby Secondhand na Bandzone proti Festivaly.eu, Plzeňské hudbě a archivům pořadatelů.
 
 ## Následná rekurze – hrana 3
@@ -104,7 +104,7 @@ Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní histori
 
 - Aktuální katalogové záznamy a indexy jsou v `data/seed-priprava/json/`.
 - Centrální stav je v `data/seed-priprava/status.json`; čítače v `data/seed-priprava/counters.json`.
-- Aktuální kontrolovaný stav: 28 kapel, 18 míst, 28 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000019`, event `000029`, tour `000002`.
+- Aktuální kontrolovaný stav: 28 kapel, 18 míst, 29 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000019`, event `000030`, tour `000002`.
 - Turné se indexují pouze v `json/index/indext.json`; samostatný `json/tour/_tour.json` se nepoužívá.
 - Tento archiv není katalogovým indexem, není zdrojovým důkazním záznamem a nevyvolává žádný produkční import.
 
