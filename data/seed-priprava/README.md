@@ -28,7 +28,7 @@ data/seed-priprava/
     │   │   └── <yyyy>/
     │   │       ├── 01/ ... 12/
     │   │       └── #/
-    │   └── #/
+    │       └── #/
     ├── index/
     │   ├── indext.json
     │   ├── indexb_<iso2>_<letter-or-#>.json
@@ -91,14 +91,14 @@ Adresářová struktura rozděluje akce podle země, roku a měsíce, aby se ani
 
 - známý rok a měsíc: `event/<iso2>/<yyyy>/<mm>/`;
 - známý rok, neznámý měsíc: `event/<iso2>/<yyyy>/#/`;
-- neznámý rok: `event/#/` (země konání je stále uvedena v datech JSON; pro neznámý rok se nepoužívá složka `unknown`).
+- neznámý rok: `event/<iso2>/#/` (pro neznámý rok se nepoužívá složka `unknown`).
 
 Název souboru je vždy `<date>_<id>_<slug>.json`. Příklady:
 - `event/cz/2022/10/2022-10-29_000000_sps-tour-brno.json`
 - `event/sk/2002/07/2002-07-20_000123_punk-island-vol-1.json`
 - `event/cz/1988/12/1988-12-xx_000124_nazev-akce.json`
 - `event/cz/1988/#/1988-xx-xx_000125_nazev-akce.json`
-- `event/#/xxxx-xx-xx_000126_nazev-akce.json`
+- `event/cz/#/xxxx-xx-xx_000126_nazev-akce.json`
 
 Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Měsíční adresář je dvoumístný (`01` až `12`). U vícedenní akce rozhoduje doložený měsíc a datum začátku. Země je zemí konání akce. Neznámý rok se ukládá do společného `event/#/`, nikoli do smyšlené země ani adresáře `unknown`.
 
@@ -193,7 +193,7 @@ Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce ak
 - U kapel se nevede pole `members`; všichni současní i bývalí členové, období členství, změny sestavy a související personální historie patří výhradně do pole `description`.
 - Diskografie patří přímo do profilu kapely; každá položka má `year`, `title`, `format`, `reissue`.
 - Stejná budova může obsahovat více samostatných venue. Klub a kulturní dům neslučovat bez důkazu, že jde o totožný prostor.
-- Stěhování klubu na jinou fyzickou adresu posuzovat podle identity prostoru a historických vazeb. Event se propojí s místem, kde se skutečně konal.
+- Při přestěhování téhož klubu na jinou fyzickou adresu zůstává venue jedním záznamem. Aktuální adresa patří do `address`; historické adresy a období výhradně do `description`, ve formátu `YYYY–YYYY, Ulice číslo` nebo `Od YYYY, Ulice číslo`. V těchto historických řádcích se město neuvádí, protože je v samostatném poli `city`. Přesun akce na fotbalové hřiště nebo jiné dočasné místo není přestěhováním venue; jde o samostatné místo konání eventu. Event se propojí s místem, kde se skutečně konal.
 - Každý event má samostatný profil; festivalové ročníky a zastávky turné se neslučují do jednoho záznamu.
 
 ### 6.1 Velikost a obsah JSON souborů
@@ -212,12 +212,13 @@ Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce ak
 
 Před každým zápisem:
 1. Načti tento README, `counters.json`, `status.json` a relevantní indexy.
-2. Vyhledej duplicity podle názvu, aliasů, identity, data, města, místa a již existujících vazeb.
-3. Ověř primární zdroje a dohledávej nezávislé potvrzení. Samotný snippet vyhledávače nestačí, pokud lze otevřít zdrojovou stránku.
-4. Přiděl ID až po potvrzení, že jde o novou entitu.
-5. Zapiš profil, source záznamy a všechny vazby; aktualizuj indexy a čítače v jedné konzistentní dávce.
-6. Zkontroluj JSON syntaxi, cesty, ID, duplicity, existenci odkazovaných entit, obousměrné vazby a podporu zdroji.
-7. Teprve poté aktualizuj `status.json` jako poslední soubor dávky.
+2. Při vytvoření každého nového souboru vždy vypiš uživateli jeho přesnou cestu a název relativně od `json/` (například `event/cz/2026/01/2026-01-15_000123_nazev.json`). Prefix `data/seed-priprava/` vynechávej, prefix `json/` vždy uváděj.
+3. Vyhledej duplicity podle názvu, aliasů, identity, data, města, místa a již existujících vazeb.
+4. Ověř primární zdroje a dohledávej nezávislé potvrzení. Samotný snippet vyhledávače nestačí, pokud lze otevřít zdrojovou stránku.
+5. Přiděl ID až po potvrzení, že jde o novou entitu.
+6. Zapiš profil, source záznamy a všechny vazby; aktualizuj indexy a čítače v jedné konzistentní dávce.
+7. Zkontroluj JSON syntaxi, cesty, ID, duplicity, existenci odkazovaných entit, obousměrné vazby a podporu zdroji.
+8. Teprve poté aktualizuj `status.json` jako poslední soubor dávky.
 
 Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity. Pokračuj podle posledního nedokončeného checkpointu, nic neopakuj a neukončuj větev, dokud nejsou zpracované relevantní návaznosti v rámci limitu.
 
