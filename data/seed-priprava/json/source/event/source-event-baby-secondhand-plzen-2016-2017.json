@@ -4,7 +4,7 @@
     "key": "source-event-baby-secondhand-plzen-archive-2016-2017",
     "url": "https://plzenskahudba.cz/kapely.php?detail=6181",
     "domain": "plzenskahudba.cz",
-    "title": "Baby Secondhand – archiv odehraných koncertů",
+    "title": "Baby Secondhand – archiv odehraných koncertů 2016–2019 a oznámený program 2023",
     "source_type": "concert_archive",
     "reliability": "secondary",
     "accessed_at": "2026-12-03",
@@ -68,8 +68,44 @@
         "entity_type": "venue",
         "field_name": "name;event_participation",
         "evidence": "Archiv uvádí Divadlo pod lampou jako místo všech tří koncertů."
+      },
+      {
+        "entity_key": "event-baby-secondhand-nezfales-klatovy-2019-03-30",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Archiv uvádí koncert Baby Secondhand a Nežfaleš dne 30. 3. 2019 ve Falcon Clubu v Klatovech od 20:00, vstupné 150 Kč."
+      },
+      {
+        "entity_key": "event-baby-secondhand-nezfales-the-fialky-plzen-2019-12-06",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Archiv uvádí koncert Baby Secondhand, Nežfaleš a The Fialky dne 6. 12. 2019 v Divadle pod lampou od 20:00, vstupné 200 Kč."
+      },
+      {
+        "entity_key": "event-tragedis-rambanbam-bonnie-baby-secondhand-plzen-2023-05-20",
+        "entity_type": "event",
+        "field_name": "date;venue;time_start;planned_bands",
+        "evidence": "Archiv stále uvádí původně plánovaný line-up Baby Secondhand, Rambanbám a Tragedis dne 20. 5. 2023 od 19:00 v Divadle pod lampou; pozdější post-event report upřesňuje, že Baby Secondhand nahradili Bonnie."
+      },
+      {
+        "entity_key": "band-the-fialky-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "The Fialky jsou uvedeny v programu koncertu Baby Secondhand + Nežfaleš dne 6. 12. 2019."
+      },
+      {
+        "entity_key": "band-rambanbam-cz",
+        "entity_type": "band",
+        "field_name": "planned_event_participation",
+        "evidence": "Rambanbám jsou uvedeni v původně plánovaném programu akce 20. 5. 2023."
+      },
+      {
+        "entity_key": "band-bonnie-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bonnie byli náhradní kapelou na akci 20. 5. 2023 podle post-event reportu."
       }
     ],
-    "notes": "Archivní stránka řadí uvedené koncerty do sekce Odehrané koncerty. Záznamy proto dokládají odehrání lépe než pouhý plakát."
+    "notes": "Archivní stránka řadí záznamy 2016–2019 do sekce Odehrané koncerty. U 20.5.2023 zachycuje původně oznámený line-up; skutečné obsazení upřesňuje post-event report, podle něhož Bonnie nahradili Baby Secondhand."
   }
 ]
