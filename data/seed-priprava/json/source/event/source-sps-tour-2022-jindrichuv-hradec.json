@@ -1,0 +1,33 @@
+[
+  {
+    "type": "source",
+    "key": "source-sps-tour-2022-jindrichuv-hradec",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-jindrichuv-hradec/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "S.P.S. – Turné Jsme v hajzlu 2022 – Jindřichův Hradec",
+    "source_type": "event_archive_or_report",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-jindrichuv-hradec-2022-11-26",
+        "entity_type": "event",
+        "field_name": "date;venue_id;bands",
+        "evidence": "Zastávka turné S.P.S. v Jindřichův Hradec dne 2022-11-26. Další doložení účinkující: No More Hiroshima; jejich profily a vazby budou doplněny samostatně."
+      },
+      {
+        "entity_key": "band-sps-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "S.P.S. je uvedena jako účinkující v Jindřichův Hradec."
+      },
+      {
+        "entity_key": "venue-lucky-pery-club-jindrichuv-hradec",
+        "entity_type": "venue",
+        "field_name": "name;city;address",
+        "evidence": "Místo konání je uvedeno jako Lucky Pery club, Jindřichův Hradec."
+      }
+    ],
+    "notes": null
+  }
+]
