@@ -1,0 +1,122 @@
+name: Sync validator from server to GitHub
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kf-validator-server-to-github
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Copy server validator to GitHub
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Install lftp and rsync
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lftp rsync
+
+      - name: Download only /validator/ from server
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_PORT: ${{ secrets.FTP_PORT }}
+          FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
+        run: |
+          set -euo pipefail
+          : "${FTP_SERVER:?Missing GitHub Secret FTP_SERVER}"
+          : "${FTP_USERNAME:?Missing GitHub Secret FTP_USERNAME}"
+          : "${FTP_PASSWORD:?Missing GitHub Secret FTP_PASSWORD}"
+          : "${FTP_REMOTE_DIR:?Missing GitHub Secret FTP_REMOTE_DIR}"
+
+          export FTP_PORT="${FTP_PORT:-21}"
+          mkdir -p /tmp/kf-validator-server
+
+          python3 - <<'PY'
+          import os
+
+          def q(value):
+              if "\\n" in value or "\\r" in value:
+                  raise SystemExit("FTP settings must not contain newlines")
+              return '"' + value.replace("\\\\", "\\\\\\\\").replace('"', '\\"') + '"'
+
+          root = os.environ["FTP_REMOTE_DIR"].rstrip("/")
+          remote = (root + "/validator/") if root else "/validator/"
+          commands = [
+              "set cmd:fail-exit yes",
+              "set net:max-retries 2",
+              "set net:timeout 30",
+              "set ftp:passive-mode yes",
+              "set ftp:list-options -a",
+              f"open -p {q(os.environ['FTP_PORT'])} {q(os.environ['FTP_SERVER'])}",
+              f"user {q(os.environ['FTP_USERNAME'])} {q(os.environ['FTP_PASSWORD'])}",
+              # Download only this directory. No FTP write/delete commands.
+              f"mirror --verbose --parallel=2 {q(remote)} {q('/tmp/kf-validator-server')}",
+              "bye",
+          ]
+          with open("/tmp/kf-validator-sync.lftp", "w", encoding="utf-8") as f:
+              f.write("\\n".join(commands) + "\\n")
+          PY
+
+          lftp -f /tmp/kf-validator-sync.lftp
+          rm -f /tmp/kf-validator-sync.lftp
+
+      - name: Replace only GitHub validator contents
+        run: |
+          set -euo pipefail
+          mkdir -p validator
+
+          # Synchronize contents exactly; the repository directory itself remains.
+          rsync -a --delete /tmp/kf-validator-server/ validator/
+
+          # Git cannot store an empty directory.
+          if [ -z "$(find validator -mindepth 1 -type f -print -quit)" ]; then
+            touch validator/.gitkeep
+          fi
+
+          git status --short -- validator/
+
+          if git diff --quiet -- validator/ && \
+             git diff --cached --quiet -- validator/; then
+            echo "Validator already matches the server."
+            exit 0
+          fi
+
+          git add -A -- validator/
+          if git diff --cached --quiet; then
+            echo "No validator changes to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync validator from live server"
+
+          # Rebase on latest main; never force-push.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              echo "::error::Validator sync conflicts with newer GitHub changes."
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Validator synchronized successfully."
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+
+          echo "::error::Could not push validator sync after five attempts."
+          exit 1
