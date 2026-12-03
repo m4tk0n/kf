@@ -38,7 +38,6 @@ data/seed-priprava/
     │   ├── indexv_<iso2>.json
     │   └── indexe_<iso2>_<yyyy>.json
     ├── source/
-    │   ├── band/
     │   ├── venue/
     │   └── event/
 ```
@@ -112,15 +111,9 @@ Do `stops[]` se ukládají pouze ID, nikoli kopie údajů o datu, městě, venue
 
 ### 3.5 Source
 
-Source soubory jsou rozdělené podle hlavní entity, kterou zdrojový soubor dokumentuje:
+Profilové `sources[]` jsou výchozí a dostačující evidence bibliografických odkazů: každá položka obsahuje `url` a konkrétní `note`. Pokud zdroj dokládá pouze údaje jedné kapely, venue nebo akce, patří pouze do `sources[]` příslušného profilu; samostatný source JSON se pro něj nevytváří.
 
-- `source/band/source-<slug>.json`
-- `source/venue/source-<slug>.json`
-- `source/event/source-<slug>.json`
-
-Source reference v profilu (`sources[]`) je výchozí a dostačující způsob evidence bibliografických odkazů. Každá položka obsahuje `url` a `note`; profil může mít libovolný počet těchto odkazů. **Pro jednotlivou kapelu, venue ani event se nevytváří samostatný source JSON pro každý odkaz ani pro každý zdroj dokládající pouze její vlastní pole.**
-
-Samostatný source JSON se vytváří pouze tehdy, když jeden důkazní dokument propojuje více entit nebo dokládá konkrétní vztah mezi nimi (například plakát spojující event, venue a několik kapel). Takový soubor obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`; každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a `fields[]`. Jeden source soubor se stejnou URL může přes `links[]` doložit více entit a vazeb a nesmí se kopírovat. Source JSON není povinným protějškem položky `sources[]` v profilu. Tím se počet souborů řídí počtem skutečně sdílených důkazů, nikoli počtem kapel nebo URL.
+Samostatný source JSON se ukládá pouze pro sdílený důkaz, který propojuje více entit nebo dokládá konkrétní vztah mezi nimi (například plakát či archivní záznam s akcí, místem a line-upem). Ukládá se jednou do `source/event/` nebo `source/venue/` podle hlavního kontextu důkazu. Obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`; každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a `fields[]`. Jeden sdílený source JSON může přes `links[]` doložit více kapel, venue a eventů. Profilové `sources[]` na něj mohou odkazovat, ale nikdy samy o sobě nezakládají povinnost vytvářet source JSON. Adresář `source/band/` se nepoužívá.
 
 ## 4. Indexy
 
@@ -235,7 +228,7 @@ Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity
 Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Všechny JSON soubory v `json/_examples/` jsou závaznou strukturální předlohou pro ostrá data i validator. Validator musí rozlišovat tyto typy:
 
 - `band/**`, `venue/**`, `event/**`: jednotlivé profily; povinný `type` odpovídající adresáři a šestimístné textové `id`.
-- `source/{band,event,venue}/**`: důkazní záznamy; `type` odpovídá hlavnímu typu zdroje, obsahují `title`, `url`, `domain`, `reliability`, `note` a `links[]`; nemají vlastní `id`.
+- `source/{event,venue}/**`: pouze sdílené důkazní záznamy propojující více entit; obsahují `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`; nemají vlastní `id`. Pro zdroj dokládající jedinou entitu se používá její profilové `sources[]`.
 - `index/indexb_*.json`, `index/indexv_*.json`, `index/indexe_*.json`: typové indexy s `type`, `items[]` a položkami `id` + `file`; event index navíc obsahuje `country_code` a číselný `year`.
 - `index/indext.json`: JSON pole turné; každá položka má pouze `id`, `name` a `stops[]`.
 
@@ -342,11 +335,11 @@ Datumové řetězce musí být skutečná kalendářní data. Pokud jsou známy 
 
 ### 9.6 Source – důkazní záznam
 
-Source soubor leží v `source/<band|venue|event>/source-<slug>.json`. Kořen je objekt a obsahuje:
+Sdílený source soubor leží v `source/<event|venue>/source-<slug>.json`. Kořen je objekt a obsahuje:
 
 | Klíč | Datový typ | Pravidlo |
 |---|---|---|
-| `type` | string | přesně `band`, `venue` nebo `event`; odpovídá složce |
+| `type` | string | přesně `band`, `venue` nebo `event`; označuje hlavní typ důkazu, nemusí odpovídat všem cílovým entitám |
 | `title` | string | neprázdný název zdroje |
 | `url` | string | absolutní HTTP(S) URL |
 | `domain` | string | doména odpovídající URL |
@@ -356,7 +349,7 @@ Source soubor leží v `source/<band|venue|event>/source-<slug>.json`. Kořen je
 
 Každá položka `links[]` má přesně `entity_type` (`band`, `venue` nebo `event`), `id` (šestimístný string) a `fields` (neprázdné pole názvů polí/vazeb, které zdroj podporuje). Zdroj může dokládat více entit; nevytváří se jeho kopie pro každou z nich. Typ cílové entity nemusí být stejný jako typ v kořenovém `type`, například eventový zdroj může doložit také kapelu a venue. Cílové ID se v ostrém katalogu musí dohledat v odpovídajícím katalogu.
 
-V `sources[]` uvnitř profilu je každá položka objekt s `url` a `note`. Jde o samostatnou bibliografickou evidenci a **nevyžaduje odpovídající source JSON soubor**. Pokud source JSON existuje, jeho `links[]` se kontrolují na existenci cílových entit; pokud odkazuje na jedinou entitu, její profil má obsahovat odpovídající URL v `sources[]`. Source JSON ale není povinný pro každý profilový odkaz.
+V `sources[]` uvnitř profilu je každá položka objekt s `url` a `note`. Jde o úplnou bibliografickou evidenci zdrojů dokládajících danou entitu a **nevyžaduje odpovídající source JSON soubor**. Sdílený source JSON se vytváří jen pro důkaz propojující více entit; jeho `links[]` se kontrolují na existenci všech cílových entit. Profily zapojených entit mají obsahovat odpovídající URL v `sources[]`, pokud z ní přebírají údaje.
 
 ### 9.7 Indexy a turné – přesné kontroly
 
@@ -394,7 +387,7 @@ V ostrém režimu validator provede alespoň tyto kontroly:
 5. **Vazby event–venue:** nenulové `venue_id` odkazuje na existující venue. Pokud je současně vyplněno `venue_name`, má odpovídat názvu odkazovaného místa; případný historický název/adresa se řeší v popisu a zdrojích, nikoli automatickým přepsáním.
 6. **Vazby event–band:** každé nenulové `lineup[].band_id` odkazuje na existující band. Opakované ID v jednom line-upu se hlásí jako duplicita, pokud není v datech výslovně zdůvodněno.
 7. **Vazby event–tour:** `tour_id` a `stops[]` jsou obousměrně konzistentní podle pravidel výše.
-8. **Vazby source:** každý source `links[]` cíl existuje; každá reference `sources[]` v profilu má odpovídající source záznam a source odkazuje zpět.
+8. **Vazby source:** každý source `links[]` cíl existuje; sdílený source odkazuje na všechny entity a jejich profily obsahují URL v `sources[]`, pokud z něj přebírají údaje. Samostatné profilové `sources[]` nepotřebují protějšek v `json/source/`.
 9. **Čítače:** kořenový `counters.json` obsahuje právě celočíselné nezáporné hodnoty `band`, `venue`, `event`, `tour`. Čítač je poslední přidělené ID jako celé číslo (např. `3` odpovídá ID `000003`); musí být alespoň tak vysoký jako nejvyšší přidělené ostré ID daného typu. Ukázková ID `000000` čítač neovlivňují. Čítač se automaticky nemění.
 10. **Checkpoint:** kořenový `status.json` je objekt s `schema_version` (kladné celé číslo), `updated_at` (datum `YYYY-MM-DD`), `workspace`, `active_branch`, `last_completed`, `next_step`, `counts`, `next_ids`, `production_import`, `notes`, `branches` a `open_questions`. `counts` obsahuje nezáporné celé počty `bands`, `venues`, `events`, `tours`, `sources`; `next_ids` obsahuje šestimístné řetězce pro `band`, `venue`, `event`, `tour`. `production_import` je boolean a v tomto pracovním režimu musí být `false`. `notes` a `open_questions` jsou pole textů. `branches` je pole objektů s `id`, `root` (objekt s `type`, `id`, `name`), `tour_id` (string nebo null), `status`, `requested_depth` (kladné celé číslo), `last_checkpoint`, `next_step` a `open_questions[]`. Validator kontroluje strukturu a datové typy, ale nesmí status sám aktualizovat ani tvrdit, že import proběhl.
 11. **Zdroje a důkazy:** každá položka `sources[]` a každý source `links[]` má neprázdné vysvětlení / seznam podporovaných polí. Validator kontroluje formát a interní propojení, nikoli sémantickou pravdivost obsahu webové stránky.
