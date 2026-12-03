@@ -1,0 +1,91 @@
+{
+  "type": "event",
+  "id": "000060",
+  "key": "event-the-plan-c-causa-motiva-dfl-roznava-2026-07-18",
+  "tour_id": null,
+  "name": "The Plan C + Causa Motiva + DℲ – KC Kláštor 2026",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2026-07-18",
+  "date_from": "2026-07-18",
+  "date_to": "2026-07-18",
+  "city": "Rožňava",
+  "country": "Slovensko",
+  "country_code": "SK",
+  "venue_id": "000041",
+  "venue_key": "venue-kc-klastor-roznava",
+  "time_start": "20:00",
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000240",
+      "band_key": "band-the-plan-c-sk",
+      "name": "The Plan C",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-07-18",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": null,
+      "stage": "KC Kláštor",
+      "status": "announced"
+    },
+    {
+      "id": "000251",
+      "band_key": "band-causa-motiva-sk",
+      "name": "Causa Motiva",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2026-07-18",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": null,
+      "stage": "KC Kláštor",
+      "status": "announced"
+    },
+    {
+      "id": "000252",
+      "band_key": "band-dfl-xx",
+      "name": "DℲ",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2026-07-18",
+      "time_start": "20:00",
+      "time_end": null,
+      "time_play": null,
+      "stage": "KC Kláštor",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-07-18",
+    "text": "Koncert The Plan C, Causa Motiva a DℲ v KC Kláštor v Rožňavě. Capeet uvádí všechny tři interprety a datum 18. 7. 2026; oficiální web KC Kláštor uvádí koncert The Plan C. U Causa Motiva a DℲ je proto účast převzata z koncertního kalendáře Capeet a zůstává announced, protože nebyl nalezen post-event report."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.capeet.com/gigs_list_SK_2026.html"
+    },
+    {
+      "type": "official_venue_program",
+      "url": "https://kcklastor.sk/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.capeet.com/gigs_list_SK_2026.html",
+      "note": "Koncertní kalendář uvádí 18. 7. 2026, The Plan C / Causa Motiva / DℲ a KC Kláštor v Rožňavě."
+    },
+    {
+      "url": "https://kcklastor.sk/",
+      "note": "Oficiální stránka místa potvrzuje KC Kláštor v Rožňavě a program The Plan C; další dvě jména jsou doložena kalendářem Capeet."
+    }
+  ],
+  "notes": [
+    "Line-up Causa Motiva a DℲ je převzat z Capeet; oficiální stránka místa uvádí přinejmenším The Plan C."
+  ]
+}

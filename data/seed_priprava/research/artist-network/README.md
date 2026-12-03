@@ -690,3 +690,24 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Aktuální dosažená hloubka: 4 hrany od RozpoR. Pátá hrana zůstává otevřená; další krok je dohledat další koncerty a spoluúčinkující nových českých/slovenských kapel. Zahraniční kapely se nerekurzují.
 - Zdroje: https://collaborate.darkzin.cz/seznam-novych-akci/adacta-remdik-tvoi-postoi-kosice-2026/ ; https://www.ticketlive.sk/sk/event/vydrapena-buzirka-punk-system-presov-03-12-2026 ; https://vstopnice.subart.si/sk/ ; https://www.fullmoonzine.cz/remdik-pakosten-rozruch-denim-29-august-7-5-2026-kabinet-muz-brno/ ; https://www.darkzin.cz/archiv-probehlych-akci/fotbal-proti-rasismu-2026-vol-18-/ ; https://post.darkzin.cz/festivaly/fotbal-proti-rasismu-2026-vol-18-report/ ; https://happeningnext.com/event/rumaska-the-plan-c-10okt%C3%B3ber-2026-eid3a0e5vmdnx ; https://www.ruzomberok.sk/podujatia/punk-night-rebels/
 - Čítače: 244 kapel/interpretů, 38 míst, 56 akcí, 353 zdrojů; další ID band `000245`, venue `000039`, event `000057`. Produkční import nebyl proveden.
+
+
+### RozpoR – dosažena hloubka 5 hran
+
+- Pátá hrana byla ověřena na pěti navazujících větvích:
+  - RozpoR → zrušený benefit 000049 → Remdik → koncert 000053 → Pakosteň → koncert 000057 (Subzero, Praha).
+  - RozpoR → zrušený benefit 000049 → Remdik → koncert 000053 → Rozruch → koncert 000058 (NOISE Bar, Bohuslavice nad Metují).
+  - RozpoR → zrušený benefit 000049 → Munícia → Punk Night Rebels 000056 → Zlobivý holky → Bajkazyl sabat 000059 (Kabinet Múz, Brno).
+  - RozpoR → nový benefit 000050 → Rumaska → koncert 000055 → The Plan C → koncert 000060 (KC Kláštor, Rožňava).
+  - RozpoR → nový benefit 000050 → Rumaska → koncert 000055 → The Plan C → koncert 000061 (Fläk Klubový pľac, Liptovský Mikuláš).
+- Event `000057`: Otras, Chevallier Skrog, Bahratal a Pakosteň – křest splitu Tschechen Schweine / Spevy Smutných Lotrov, Subzero Praha, 25. 9. 2026. Metalopolis fotogalerie potvrzuje odehrání všech čtyř kapel.
+- Event `000058`: The Vile, Zeměžluč, Out of Control a Rozruch – NOISE Bar, Bohuslavice nad Metují, 28. 8. 2026. Pozvánka uvádí všechny čtyři; pozdější archiv místa jen The Vile a Zeměžluč. Bez dokladu o zrušení zůstávají Out of Control a Rozruch announced.
+- Event `000059`: Bajkazyl sabat – Zaffer 9, Strachkvas, Zlobivý holky, Kabinet Múz Brno, 4. 9. 2026, začátek 19:00.
+- Event `000060`: The Plan C / Causa Motiva / DℲ, KC Kláštor Rožňava, 18. 7. 2026. Capeet uvádí všechny tři; oficiální web místa potvrzuje The Plan C. Ostatní dvě účasti zůstávají announced.
+- Event `000061`: NIE A, NIE B... – The Plan C, Odtál Potál 161, The Blots, Fläk Klubový pľac Liptovský Mikuláš, 21. 11. 2026, 20:00–23:59.
+- Nové profily `000245–000254`: Otras (SK), Chevallier Skrog (CZ), Bahratal (CZ), The Vile (GB), Zeměžluč (CZ), Strachkvas (CZ), Causa Motiva (SK), DℲ (XX – původ neověřen), Odtál Potál 161 (SK), The Blots (SK).
+- Oprava profilu `000221` Pakosteň: Radio Wave potvrzuje, že jde o pražskou českou kapelu založenou kolem roku 2020; její texty jsou často slovensky. Profil, soubor a index byly převedeny z SK na CZ, doplněna alba `Živý bič` (2021), `Tschechen Schweine` (split, 2026) a `Spevy smutných lotrov` (2026); opraveny eventové vazby.
+- Nová místa `000039–000042`: Subzero Praha (Nádražní 349/3), NOISE Bar Bohuslavice nad Metují (GPS 50.3143228, 16.0882193), KC Kláštor Rožňava (Betliarska 74/2) a Fläk Klubový pľac Liptovský Mikuláš (1. mája 709).
+- Dosažena hloubka 5; další výzkum může pokračovat po jiných větvích RozpoR, ale nesmí překročit 5 hran.
+- Zdroje: https://hapsy.co/es/e/otras-chevallier ; https://www.metalopolis.net/Gallery/269/PAKOSTEN-BAHRATAL-OTRAS-CHEVALLIER-SKROG-Praha-Subzero-25-zari-2026/ ; https://www.fobiazine.net/article/14869/tschechen-schweine-otras-chevallier-skrog-bahratal-pakosten ; https://vikendo.cz/events/the-vile-hc-punk-uk-s-cleny-varukers-broken-bones-discharge-a-dalsi-zemezluc-out-of-control-rozruch ; https://www.kabinetmuz.cz/program/2026-09-04-bajkazyl-slavi-narozky ; https://www.capeet.com/gigs_list_SK_2026.html ; https://www.mikulas.sk/kalendar-podujati/pl/sk/en/en/?event=17516 ; https://wave.rozhlas.cz/moje-zima-nikdy-nekonci-vzduchem-zasvihal-zivy-bic-kapely-pakosten-8756278
+- Čítače: 264 kapel/interpretů, 42 míst, 61 akcí, 372 zdrojů; další ID band `000255`, venue `000043`, event `000062`. Produkční import nebyl proveden.
