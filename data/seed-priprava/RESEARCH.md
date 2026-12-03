@@ -231,7 +231,7 @@ Checkpoint aktualizovat v `status.json` jako poslední soubor po dokončení a v
 ## 12. Zacházení se starým úložištěm a mazáním JSON
 
 - Nové autoritativní úložiště je `data/seed-priprava/`. Pravidla, metodika, checkpointy a nové výzkumné výsledky se od této chvíle zapisují sem.
-- Staré úložiště `data/seed_priprava/` je historický zdroj a může obsahovat katalogové záznamy, zdroje, vazby, indexy, čítače i rozpracované rešerše, které v novém úložišti dosud nejsou. Nesmí se považovat za bezcennou kopii.
+- Používá se výhradně úložiště `data/seed-priprava/`. Adresář `data/seed_priprava/` se nepoužívá a nesmí se znovu vytvářet.
 - Před odstraněním starých JSON se musí ověřit, že potřebné profily, eventy, venue, turné, vazby, source záznamy, indexy, čítače a výzkumné checkpointy byly buď bezpečně migrovány do nového úložiště, nebo uživatel výslovně rozhodl, že je nechce zachovat.
 - Mazání starých JSON je samostatná destruktivní operace. Samotné uložení této metodiky ani zahájení nové práce není souhlasem k mazání. Bez výslovného pokynu se nic ve starém úložišti nemaže, nepřesouvá ani nepřepisuje.
 - Před schváleným mazáním musí vzniknout kontrolní soupis dotčených cest a počtů, záloha nebo jiná uživatelem schválená možnost obnovy a porovnání migrovaných dat. Mazat lze až po předložení výsledku kontroly a potvrzení uživatelem.
