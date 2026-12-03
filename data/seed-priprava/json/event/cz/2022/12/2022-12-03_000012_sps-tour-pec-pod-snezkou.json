@@ -41,7 +41,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "000003",
@@ -54,12 +54,12 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     }
   ],
   "description": {
     "period": "2022-12-03",
-    "text": "Festivaly.eu uvádí line-up S.P.S., Driák a VHS a archivní stránka KlonDike dokládá stejnou trojici pro koncertní večer v Peci. U Driáku a VHS je zachován stav oznámené účasti, protože nebyl nalezen samostatný report potvrzující jejich odehrání."
+    "text": "Zastávka turné S.P.S. dne 2022-12-03 v Music Club Klondike. Účast Driáku a VHS je doložena archivem koncertů kapely Driák na Bandzone, který u data uvádí společný koncert Driák, VHS PUNK a S.P.S."
   },
   "urls": [
     {
@@ -92,9 +92,10 @@
   "event_status": "occurred",
   "status": "active",
   "confidence": 0.9,
-  "verification_level": "official_tour_listing_plus_archived_event_or_report",
+  "verification_level": "band_archive_plus_event_listing",
   "checked_at": "2026-12-03",
   "notes": [
-    "Festivaly.eu uvádí line-up S.P.S., Driák a VHS a archivní stránka KlonDike dokládá stejnou trojici pro koncertní večer v Peci. U Driáku a VHS je zachován stav oznámené účasti, protože nebyl nalezen samostatný report potvrzující jejich odehrání."
+    "Festivaly.eu uvádí line-up S.P.S., Driák a VHS a archivní stránka KlonDike dokládá stejnou trojici pro koncertní večer v Peci. U Driáku a VHS je zachován stav oznámené účasti, protože nebyl nalezen samostatný report potvrzující jejich odehrání.",
+    "Archiv koncertů kapely Driák na Bandzone uvádí 3.12.2022 v Klondike koncert Driák, VHS PUNK a SPS; účast Driáku a VHS proto vedena jako confirmed_performed."
   ]
 }
