@@ -6,7 +6,7 @@ Aktualizováno: 2026-12-03
 
 ## Aktivní výzkumná větev
 
-**RozpoR (Bratislava, SK)** – nově aktivní samostatná větev koncertní historie slovenské oi!/hardcore-punkové kapely a navazující sítě českých a slovenských kapel, akcí a míst. Maximální hloubka této větve: 5 hran. Předchozí větev Baby Secondhand zůstává archivována níže.
+**RozpoR (Bratislava, SK)** – nově aktivní samostatná větev koncertní historie slovenské oi!/hardcore-punkové kapely a navazující sítě českých a slovenských kapel, akcí a míst. Maximální hloubka této větve: 3 hrany. Předchozí větev Baby Secondhand zůstává archivována níže.
 
 ## Rozsah a pravidla
 
@@ -327,7 +327,7 @@ Následující akce jsou dohledané v archivech Darkzin, Festivaly.eu a na ofici
 
 ### Další krok
 
-Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kompletní line-up, místo a zdroje; u již existujících kapel použít jejich stabilní ID. Nové české a slovenské prioritní kapely z line-upů zařadit do rekurze do hloubky 5 hran.
+Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kompletní line-up, místo a zdroje; u již existujících kapel použít jejich stabilní ID. Nové české a slovenské prioritní kapely z line-upů zařadit do rekurze do hloubky 3 hran.
 
 
 ### První dokončená koncertní vazba – Kabinet Múz, Brno, 13. 2. 2026
@@ -369,7 +369,7 @@ Pokračovat rokem 2026 od nejnovějších koncertů RozpoR: HLUK #4 (4.9.), 17 l
 
 #### Další postup
 
-Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími koncerty a festivaly RozpoR z léta 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 5 hran.
+Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími koncerty a festivaly RozpoR z léta 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 3 hran.
 
 
 ### Třetí koncertní vazba – 17 let Azylu, Liberec, 29. 8. 2026
@@ -385,7 +385,7 @@ Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími ko
 
 #### Další postup
 
-Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohodou 2026, HLUK #3, DIY Festem a dalšími koncerty RozpoR z jara 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 5 hran.
+Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohodou 2026, HLUK #3, DIY Festem a dalšími koncerty RozpoR z jara 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 3 hran.
 
 
 ### Čtvrtá koncertní vazba – NIGHTMARE OR REALITY 18, Bratislava, 25. 7. 2026
