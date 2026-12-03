@@ -4,17 +4,22 @@
   "name": "Rock Café",
   "city": "Praha",
   "country": "CZ",
-  "address": null,
-  "gps": null,
+  "address": "Národní 116/20",
+  "gps": "50.0820111, 14.4184177",
   "phone": null,
   "website_url": null,
   "email": null,
-  "description": "Místo konání uvedené v oficiálním seznamu zastávek turné S.P.S. 2022. Adresa a další provozní údaje zatím nebyly nezávisle ověřeny.",
+  "description": "Místo konání uvedené v oficiálním seznamu zastávek turné S.P.S. 2022. Adresa a další provozní údaje zatím nebyly nezávisle ověřeny. Adresa a GPS podle profilu Rock Café; adresa souhlasí také s detailem koncertu SPS 21.10.2022.",
   "sources": [
     {
       "key": "sps-jsme-v-hajzlu-2022-official",
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv kapely uvádí toto místo jako zastávku turné."
+    },
+    {
+      "key": "venue-darkzin-rock-caf-profile",
+      "url": "https://buyer-api.darkzin.cz/kluby-cesko/rock-cafe/",
+      "note": "Adresa a GPS podle profilu Rock Café; adresa souhlasí také s detailem koncertu SPS 21.10.2022."
     }
   ]
 }
