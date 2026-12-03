@@ -211,3 +211,23 @@ Větev lze označit za dokončenou pouze tehdy, když:
 - nedošlo k produkčnímu importu.
 
 Checkpoint aktualizovat v `status.json` jako poslední soubor po dokončení a validaci dávky. Uvést kořenovou entitu, hloubku, poslední hotový krok, další přesný krok a otevřené otázky. Nepoužívat cron; běhy jsou ruční.
+
+## 11. Správa souběžných výzkumných větví a historie
+
+- Je povoleno vést více výzkumných větví současně. Každá větev má vlastní checkpoint, stav, seznam již prověřených kroků, otevřené otázky a přesně určený další krok.
+- Centrální evidence větví musí uvádět jejich identifikátor, kořenovou entitu/téma, stav (např. `active`, `paused`, `completed`), poslední checkpoint a návazný úkol.
+- Každá větev se zpracovává do maximální hloubky 3 hran podle této metodiky. Sdílené kapely, venue, eventy a source záznamy se ukládají pouze jednou; další větev na ně odkazuje existujícím ID.
+- Při pokračování se nejprve načte centrální přehled větví a checkpoint konkrétní větve. Již dokončené kroky se neopakují. Pokud uživatel řekne pouze „pokračuj“, naváže se na poslední nedokončenou větev a její uložený další krok.
+- Dokončená větev se nemaže. Označí se jako `completed`; její checkpoint, historie, zdroje a výsledky zůstávají zachované. Větev lze na výslovný pokyn znovu otevřít.
+- Přerušení běhu nesmí znamenat ztrátu výsledků: po každé ověřené dávce se uloží entity, vazby, zdroje a checkpoint. `status.json` se zapisuje jako poslední soubor dávky.
+- Výzkumné větve jsou datové pracovní jednotky, nikoli samostatné Git větve. Standardně se pracuje na Git větvi `main`, pokud uživatel neurčí jinak.
+
+## 12. Zacházení se starým úložištěm a mazáním JSON
+
+- Nové autoritativní úložiště je `data/seed-priprava/`. Pravidla, metodika, checkpointy a nové výzkumné výsledky se od této chvíle zapisují sem.
+- Staré úložiště `data/seed_priprava/` je historický zdroj a může obsahovat katalogové záznamy, zdroje, vazby, indexy, čítače i rozpracované rešerše, které v novém úložišti dosud nejsou. Nesmí se považovat za bezcennou kopii.
+- Před odstraněním starých JSON se musí ověřit, že potřebné profily, eventy, venue, turné, vazby, source záznamy, indexy, čítače a výzkumné checkpointy byly buď bezpečně migrovány do nového úložiště, nebo uživatel výslovně rozhodl, že je nechce zachovat.
+- Mazání starých JSON je samostatná destruktivní operace. Samotné uložení této metodiky ani zahájení nové práce není souhlasem k mazání. Bez výslovného pokynu se nic ve starém úložišti nemaže, nepřesouvá ani nepřepisuje.
+- Před schváleným mazáním musí vzniknout kontrolní soupis dotčených cest a počtů, záloha nebo jiná uživatelem schválená možnost obnovy a porovnání migrovaných dat. Mazat lze až po předložení výsledku kontroly a potvrzení uživatelem.
+- Produkční databáze zůstává mimo tento proces. Žádný seed JSON se automaticky neimportuje do produkce.
+
