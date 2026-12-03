@@ -13,7 +13,7 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Provedeno další cílené ověřování post-event účastí hostujících kapel. Nebyl nalezen nový nezávislý důkaz, který by opravňoval změnit announced na confirmed_performed; existující eventy ani vazby nebyly mazány ani slučovány.",
+    "last_checkpoint": "Prověřeny dostupné klubové archivy a cílené dotazy pro Litoměřice a Karlovy Vary. Obě zastávky jsou doložené, další účinkující nebyli ověřeni; nově nalezená adresa a GPS Baronky mají pouze sekundární katalogový původ.",
     "completed_steps": [
       "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
       "Zapsána první zastávka Liberec 7. 10. 2022.",
@@ -34,9 +34,10 @@
       "Potvrzeno odehrání Tragedis, Nežfaleš a Supertesly na Brně 29.10.2022 třemi nezávislými koncertními archivy; doplněny zdroje a upraveny vazby.",
       "Potvrzena odehraná účast Dafy and the Rafters na pražské zastávce 21.10.2022 propojením výroční zprávy Rock Café a kapelního oznámení; doplněny event, band a source záznamy.",
       "Porovnán archivní detail teplické akce s archivem programu KNAK; oba uvádějí 16.12.2022, ale pocházejí ze stejné databáze Darkzin. Rozpor s oficiálním oznámením S.P.S. 10.12. proto zůstává otevřený.",
-      "Opakovaně prověřeny nezávislé post-event zdroje pro Dafy and the Rafters (Ostrava 8.10. a Bratislava 28.10.), Eternal Fire (Aš 22.10.) a No More Hiroshima (Jindřichův Hradec 26.11.). Nalezené kapelní oznámení Dafy potvrzuje pouze plánované zastávky; článek k jejich výročnímu turné zmiňuje společné koncertování se S.P.S. obecně, nikoli konkrétní odehrání těchto dvou dat. Pro Aš byl znovu ověřen dobový přehled, který uvádí Eternal Fire jako předkapelu, ale bez post-event potvrzení. Pro Jindřichův Hradec byly prověřeny archivní záznamy klubu a koncertní přehledy No More Hiroshima; nezávislý doklad odehrání hosta nalezen nebyl. Stavy účastí proto zůstávají announced."
+      "Opakovaně prověřeny nezávislé post-event zdroje pro Dafy and the Rafters (Ostrava 8.10. a Bratislava 28.10.), Eternal Fire (Aš 22.10.) a No More Hiroshima (Jindřichův Hradec 26.11.). Nalezené kapelní oznámení Dafy potvrzuje pouze plánované zastávky; článek k jejich výročnímu turné zmiňuje společné koncertování se S.P.S. obecně, nikoli konkrétní odehrání těchto dvou dat. Pro Aš byl znovu ověřen dobový přehled, který uvádí Eternal Fire jako předkapelu, ale bez post-event potvrzení. Pro Jindřichův Hradec byly prověřeny archivní záznamy klubu a koncertní přehledy No More Hiroshima; nezávislý doklad odehrání hosta nalezen nebyl. Stavy účastí proto zůstávají announced.",
+      "Doplněno cílené hledání úplných line-upů zastávek Litoměřice 18.11.2022 (Baronka) a Karlovy Vary 9.12.2022 (Slash Bar). Oficiální archiv S.P.S. potvrzuje obě zastávky a klubové archivy potvrzují datum a místo, ale dostupné záznamy neuvádějí další účinkující. Vyhledávání přes názvy klubů, data a turné nepřineslo použitelný plakát ani post-event report; line-upy nad rámec S.P.S. zůstávají otevřené. U Baronky byl ověřen profil místa s adresou Lidická 72/14 a GPS 50.53591, 14.130479; údaj je zatím jen v externím katalogu Darkzin, neimportován do venue profilu."
     ],
-    "next_step": "Pokračovat rozšířením line-upů dosud neúplných zastávek: Litoměřice 18.11.2022 a Karlovy Vary 9.12.2022; hledat programy a dobové příspěvky klubů/kapel. Poté znovu prověřit nezávislý doklad data Teplice 10.12. vs 16.12.2022. Neopakovat již prověřené obecné dotazy k účastem Dafy, Eternal Fire a No More Hiroshima bez nového konkrétního vodítka.",
+    "next_step": "Dále ověřit přesné datum teplické zastávky 10.12. vs 16.12.2022 nezávislým zdrojem a dohledat primární adresy/GPS u venue, kde dosud chybí. Poté provést souhrnnou kontrolu všech 14 eventů a jejich zdrojových vazeb; otevřené line-upy zachovat bez domýšlení.",
     "open_questions": [
       "Teplice: oficiální archiv S.P.S. uvádí 10.12.2022; detail akce i archiv programu KNAK v Darkzin uvádějí 16.12.2022. Oba Darkzin záznamy pocházejí ze stejné databáze, takže nezávislé potvrzení skutečného data ani případného přesunu chybí. Event zůstává needs_review.",
       "Litoměřice 18.11.2022: archiv Baronky potvrzuje akci S.P.S., ale nezobrazuje další kapely; line-up nad rámec S.P.S. není ověřen.",
@@ -49,8 +50,8 @@
       "Pec pod Sněžkou: archiv koncertů Driáku na Bandzone potvrzuje společný koncert Driák, VHS PUNK a S.P.S. dne 3.12.2022; účast Driáku a VHS je nyní confirmed_performed."
     ]
   },
-  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: další cílené ověření účastí hostujících kapel bez nového post-event důkazu.",
-  "next_step": "Pokračovat rozšířením line-upů dosud neúplných zastávek: Litoměřice 18.11.2022 a Karlovy Vary 9.12.2022; hledat programy a dobové příspěvky klubů/kapel. Poté znovu prověřit nezávislý doklad data Teplice 10.12. vs 16.12.2022. Neopakovat již prověřené obecné dotazy k účastem Dafy, Eternal Fire a No More Hiroshima bez nového konkrétního vodítka.",
+  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: prověřeny dostupné archivy a line-upy Litoměřice/Karlovy Vary.",
+  "next_step": "Dále ověřit přesné datum teplické zastávky 10.12. vs 16.12.2022 nezávislým zdrojem a dohledat primární adresy/GPS u venue, kde dosud chybí. Poté provést souhrnnou kontrolu všech 14 eventů a jejich zdrojových vazeb; otevřené line-upy zachovat bez domýšlení.",
   "counts": {
     "bands": 12,
     "venues": 14,
