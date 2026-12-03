@@ -1,0 +1,167 @@
+{
+  "type": "event",
+  "id": "000030",
+  "key": "event-krest-alba-ra-dost-bez-sance-police-2021-06-12",
+  "tour_id": null,
+  "name": "Křest alba RA-DOST a 7 let Bez Šance",
+  "event_type": "concert",
+  "date": "2021-06-12",
+  "date_from": "2021-06-12",
+  "date_to": "2021-06-12",
+  "city": "Police nad Metují",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000019",
+  "venue_key": "venue-hospudka-u-pavla-zderina-police-nad-metuji",
+  "price": "220 Kč",
+  "time_start": "18:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000026",
+      "band_key": "band-houba-cz",
+      "name": "Houba",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2021-06-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2021-06-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000030",
+      "band_key": "band-blank-out-cz",
+      "name": "Blank Out",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2021-06-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000031",
+      "band_key": "band-svindl-cz",
+      "name": "Švindl",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2021-06-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000032",
+      "band_key": "band-aldo-raine-cz",
+      "name": "Aldo Raine",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 4,
+      "day": "2021-06-12",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2021-06-12",
+    "text": "Křest debutového alba RA-DOST a oslava 7 let kapely Bez Šance. Oficiální historie Bez Šance uvádí, že album vyšlo 1. 5. 2021 a bylo pokřtěno 12. 6. v Polici nad Metují; akce byla prvním koncertem kapely v roce 2021. V line-upu jsou uvedeni [Houba](https://bandzone.cz/houba), [Baby Secondhand](https://bandzone.cz/babysecondhand), [Blank Out](https://bandzone.cz/blankout), [Švindl](https://bandzone.cz/svindl) a [Aldo Raine](https://rainealdo.bandcamp.com/). Čas 18:00 a vstupné 220 Kč uvádějí archivy kapel. U Aldo Raine jde o pražskou indie-punkovou kapelu, nikoli stejnojmenný německý projekt."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/houba?at=gig&gy=2021&np=32"
+    },
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/bezsance?at=gig&cd=1&gy=2021"
+    },
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2021"
+    },
+    {
+      "type": "official_history",
+      "url": "https://www.bezsance.com/o-nas/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/houba?at=gig&gy=2021&np=32",
+      "note": "Archiv minulých koncertů Houby uvádí 12.6.2021, název akce, Hospůdku U Pavla, čas 18:00, vstupné 220 Kč a line-up Houba, Baby Secondhand, Blank Out, Švindl a ALDO RAINE.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "price",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/bezsance?at=gig&cd=1&gy=2021",
+      "note": "Archiv pořadatelské kapely Bez Šance potvrzuje stejnou akci, datum, místo, čas, vstupné a pět účinkujících.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "price",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2021",
+      "note": "Archiv Švindl nezávisle uvádí stejný termín a line-up; výpis obsahuje všechny účinkující kromě pořadí, které není považováno za pořadí vystoupení.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.bezsance.com/o-nas/",
+      "note": "Oficiální historie Bez Šance uvádí, že album RA-DOST vyšlo 1.5.2021, křest proběhl 12.6. v Polici a šlo o první koncert kapely v roce 2021.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "multiple_band_archives_and_official_band_history",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Zdroje se shodují na line-upu pěti kapel, datu, místě a čase 18:00; přesné časy jednotlivých setů nejsou doloženy.",
+    "U kapely Aldo Raine byla ověřena pražská indie-punková identita pomocí programu Cross Clubu a Rock Café; neztotožňovat se stejnojmenným německým projektem."
+  ]
+}
