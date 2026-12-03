@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "id": "000000",
+  "key": "example-venue-melodka-brno",
+  "name": "Melodka",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "address": "Pisárecká 525/7a, 603 00 Brno, Česko",
+  "gps": null,
+  "urls": [
+    {
+      "type": "official",
+      "url": "https://melodka.cz/kontakt/"
+    }
+  ],
+  "description": {
+    "period": null,
+    "text": "Hudební klub Melodka v Brně. Na konci roku 2023 se přestěhoval z Kounicovy ulice na současnou adresu v Pisárecké. Pro koncerty v roce 2022 je nutné respektovat historickou adresu Kounicova 20/22; aktuální a historická fyzická poloha se nesmějí zaměnit. Tento ukázkový profil demonstruje zachování historie stěhování."
+  },
+  "sources": [
+    {
+      "url": "https://melodka.cz/kontakt/",
+      "note": "Oficiální kontakt klubu dokládá současný název a adresu."
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/plexis-na-melodce-2022/",
+      "note": "Archivní záznam dokládá historickou adresu Kounicova 20/22 pro akci v roce 2022."
+    }
+  ],
+  "example_only": true
+}

@@ -226,6 +226,6 @@ Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity
 - Neprovádět produkční import, synchronizaci ani mazání produkčních dat.
 - Staré umístění `data/seed_priprava/` a starší dokumenty nemaž automaticky. Případné odstranění je samostatný krok až po ověření úplnosti nového úložiště a výslovném pokynu uživatele.
 
-## 9. Metodika
+## 9. Ukázkové soubory
 
-Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. V pracovním katalogu nejsou po resetu žádné historické ani ukázkové entity. První nová data se zakládají až na základě nového zadání a ověřených zdrojů.
+Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Vzorové profily jsou v `json/_examples/`. Jsou vytvořené z existujících doložených údajů (S.P.S., Melodka, zastávka SPS tour 29. 10. 2022), ale jejich ID `000000` a umístění pod `_examples` znamenají, že nejsou skutečnými záznamy. Ukázkový event záměrně demonstruje jednu vazbu Band–Event; při ostrém zápisu se musí doplnit celý doložený line-up.
