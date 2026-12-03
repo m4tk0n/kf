@@ -4,7 +4,7 @@ FI.filter(ok).forEach(f=>{const s=st[f.file]=st[f.file]||{ERROR:0,WARNING:0,INFO
 const wt=r=>{const s=st[r.path];return s?s.ERROR?'ERROR':s.WARNING?'WARNING':'INFO':'ok'};
 const all=RECS.slice();
 all.forEach(r=>{const b=bt[r.et]=bt[r.et]||{n:0,e:0};b.n++;if(wt(r)=='ERROR')b.e++});
-$('#tc').innerHTML=O.map(t=>{const b=bt[t]||{n:0,e:0};return`<label class=ch><input type=checkbox data-t=${t} ${ST.types.has(t)?'checked':''}><span>${TL[t]} ${b.n}${b.e?` <i class=ERROR>${b.e}</i>`:''}</span></label>`}).join('');
+$('#tc').innerHTML=O.map(t=>{const b=bt[t]||{n:0,e:0};return`<label class=ch><input type=checkbox data-t=${t} ${ST.types.has(t)?'checked':''}><span>${TL[t]}: ${b.n}${b.e?` * ${b.e}`:''}</span></label>`}).join('');
 const sc={};FI.forEach(f=>sc[f.sev]=(sc[f.sev]||0)+1);
 $('#sc').innerHTML=Object.keys(SV).map(s=>`<label class=pill><input type=checkbox data-s=${s} ${ST.sev.has(s)?'checked':''}><span class=${s}>${s[0]=='E'?'Ch':s[0]=='W'?'Var':'Inf'} ${sc[s]||0}</span></label>`).join('');
 const cc={};FI.forEach(f=>cc[f.code]=(cc[f.code]||0)+1);
