@@ -140,7 +140,8 @@ Venue je konkrétní fyzický prostor, nikoli město, pořadatel nebo obecná bu
 Turné se zakládá jen tehdy, když společný název a návaznost zastávek dokládá kapela, pořadatel nebo jiný důvěryhodný zdroj. Podobný název akcí nebo opakovaná účast kapely sama o sobě nestačí.
 
 - Každá zastávka je samostatný event.
-- Tour obsahuje pouze `id`, `name`, `stops[]` (ID eventů).
+- Evidence všech turné je vedena výhradně v `json/index/indext.json`; tento soubor obsahuje záznamy turné s poli `id`, `name`, `stops[]` (ID eventů).
+- Samostatný soubor `json/tour/_tour.json` se nepoužívá, nevytváří ani neudržuje. Data turné se v něm neduplikují.
 - Event obsahuje `tour_id`.
 - Vazba musí být obousměrná a event může patřit nejvýše do jednoho turné.
 - Zastávky řadit chronologicky podle doložených dat.
