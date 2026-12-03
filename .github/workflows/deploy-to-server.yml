@@ -10,14 +10,19 @@ on:
 permissions:
   contents: read
 
-# Serialize deployments. GitHub may coalesce pending runs, so every run below
-# reconciles the complete tracked file set from the latest main.
+# Tests and deployment run in one workflow, in order. Only one deploy can run
+# at a time; each run uses the latest main commit.
 concurrency:
   group: kf-github-to-server
   cancel-in-progress: false
 
 jobs:
+  integration-tests:
+    name: K&F integration tests
+    uses: ./.github/workflows/tests.yml
+
   deploy:
+    needs: integration-tests
     name: Reconcile live server with GitHub main
     runs-on: ubuntu-latest
     steps:
