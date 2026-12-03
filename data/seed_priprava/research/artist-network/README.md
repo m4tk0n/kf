@@ -176,3 +176,13 @@ Aktuální počty: 35 kapel, 20 míst, 32 akcí, 1 turné, 102 zdrojových zázn
 **Otevřený rozpor:** archiv Švindl na Bandzone uvádí pro 19. 3. 2022 Mělník / Starou mydlárnu, zatímco detailní stránka akce a archivy Bez Šance a Blank Out uvádějí Litvínov / Ponorku. Zapsán je pouze Litvínov; Mělník není považován za druhou potvrzenou akci, dokud nebude rozpor vyřešen.
 
 Aktuální počty: 35 kapel, 21 míst, 33 akcí, 1 turné, 104 zdrojových záznamů. Další ID: band `000036`, venue `000022`, event `000034`, tour `000002`.
+
+
+### Rekurze přes turné Tak na co čekáš? – Náchod
+
+- **Out of Control**, ID `000036`: hardcore-punková kapela z Hradce Králové, vznik 2015. Doložena dema *Why?* a *Violence* (2021), EP *Violence* (2022) a split LP *War Control / Out of Prison* s Prisoners of War (2023).
+- **Basswood Republic**, venue ID `000022`: historický klub na Kladské 101 v Náchodě, GPS 50.4221302, 16.1831465. Odlišit od pozdějšího El Passo na stejné adrese.
+- **26. 3. 2022 – Tak na co čekáš? Tour 2022 – Náchod**, event ID `000034`.
+- Line-up: Bez Šance, Blank Out, Švindl, Out of Control a Nasty Pack (DE). Dva nezávislé archivy (Out of Control a Švindl) se vzájemně doplňují; Nasty Pack je uveden pouze jako zahraniční účinkující bez rekurzivního profilu.
+
+Aktuální počty: 36 kapel, 22 míst, 34 akcí, 1 turné, 107 zdrojových záznamů. Další ID: band `000037`, venue `000023`, event `000035`, tour `000002`.
