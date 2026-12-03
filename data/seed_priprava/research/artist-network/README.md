@@ -208,3 +208,29 @@ Aktuální počty: 37 kapel, 23 míst, 35 akcí, 1 turné, 110 zdrojových zázn
 - Samostatný soubor `/tour/_tour.json` nebyl vytvořen; turné jsou vedena pouze v `indext.json`.
 
 Aktuální počty: 37 kapel, 23 míst, 35 akcí, 2 turné, 110 zdrojových záznamů. Další ID: band `000038`, venue `000024`, event `000036`, tour `000003`.
+
+
+### Rekurze přes PUNK ROCK SHOW a Moral Hangover – 3. 12. 2026
+
+#### Kolín – PUNK ROCK SHOW, 25. 3. 2022
+
+- **Event `000036`** – BAR Pod Hodinama, Legerova 68, Kolín; 19:00, vstupné 150 Kč.
+- Line-up: Nasty Pack (DE), Blank Out (`000030`), No More Hiroshima (`000006`), Moral Hangover (`000038`), Švindl (`000031`), Bez Šance (`000029`) a Tom77 (`000033`).
+- Archiv proběhlých akcí a archiv Švindl potvrzují datum, místo, čas, vstupné i program. Švindl není vypsán mezi ostatními kapelami v jeho vlastním Bandzone archivu, ale je implicitním účinkujícím jako vlastník archivu; úplný seznam potvrzuje Darkzin.
+- Původní termín 22. 1. 2022 byl kvůli epidemii přesunut na 25. 3. 2022.
+- **BAR Pod Hodinama**, venue `000024`: Legerova 68, 280 02 Kolín III, GPS 50.026382, 15.2002948.
+
+#### Nové profily kapel
+
+- `000038` **Moral Hangover** – Brno, hardcore punk. Bandzone profil je veden od března 2015; přesný rok založení zůstává neověřený. Doložena vydání *Co přijde dál* (demo 2015), *Split LP / Dis-k47* (2019), *4 way split* (rok zatím neověřen) a *Mizérie* (EP 2024).
+- `000039` **Tvoi! Postoi!** – Košice, SK, oi/punk, vznik 2018; album *Za všetkým si stoi!*.
+- `000040` **Altercation** – Praha, hardcore/chaos punk, aktivní od 2021; *Demo 2023*.
+- `000041` **Interpunkce** – Praha, hardcore punk; počátky kolem 2010, oficiální začátky a první koncert v roce 2015; ověřené nahrávky a splity z let 2016–2021.
+
+#### Další koncerty Moral Hangover
+
+- **16. 9. 2022 – Moral Hangover / Tvoi Postoi / Altercation**, Vegalité, Brno; event `000037`, začátek 19:00. Potvrzeno oficiální stránkou Vegalité a archivem Darkzin.
+- **5. 4. 2024 – Moral Hangover (křest EP Mizérie) + Interpunkce + Altercation + Industry (DE)**, Vegalité, Brno; event `000038`, začátek 20:00. Potvrzeno archivem proběhlých akcí Darkzin.
+- **Vegalité**, venue `000025`: Slovákova 10, 602 00 Brno, GPS 49.2004122, 16.6025456.
+
+Aktuální počty: 41 kapel, 25 míst, 38 akcí, 2 turné, 119 zdrojových záznamů. Další ID: band `000042`, venue `000026`, event `000039`, tour `000003`.
