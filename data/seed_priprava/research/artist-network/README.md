@@ -722,3 +722,15 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Nové profily `000255–000262`: Zputnik (CZ), Nä (SK), Včera bylo pozdě (CZ), 0100 (CZ), Ježíšovi pivo nelej (CZ/SK, původ nejednoznačný), Andrew McCubbin + Henry Hugo (AU), Repelent SS (CZ), Adolpho Tramp (CZ). Pivnica je propojena s již existujícím profilem `000058`.
 - Nová místa `000043–000046`: Kamina boat Praha (GPS 50.0934658, 14.4264247), BarBar Zvolen (GPS 48.577687, 19.1269247), 10BAR Trnava (GPS 48.381887, 17.582521) a CESTA – Ctiborův mlýn Tábor.
 - Čítače: 262 kapel/interpretů, 46 míst, 65 akcí, 370 zdrojových souborů; další ID band `000263`, venue `000047`, event `000066`. Produkční import nebyl proveden.
+
+
+### RozpoR – přímé koncerty 2025, další festivalové vazby
+
+- `000066` Winter Oi! Is Coming – 11. 1. 2025, 20:00, Futurum Music Bar Praha. Line-up: The Skinflicks (SK), The Analogs (PL), Berliner Weisse (DE), Začiatok konca (SK), RozpoR (SK).
+- `000067` RozpoR + Rozruch + ASO-NAGA + Leptospirosy – 14. 2. 2025, 19:30–23:30, NOISE Bar, Bohuslavice nad Metují.
+- `000068` Trenchtown gangsters párty vol. 5 – 15. 3. 2025, 19:00, Klub Lúč Trenčín. Line-up: Ginnungagap (CZ), V.V.Ú. (CZ), RozpoR (SK), Načo názov (SK), Skampararas (PL).
+- `000069` Solidrones Fundraiser – 7. 5. 2025, Pink Whale Bratislava. Line-up: RozpoR, Adacta, Beton, Kanál; Citylife označuje akci jako punk/hardcore a Betonův poslední koncert na Slovensku.
+- `000070` Alerta Alerta VII – 15.–16. 8. 2025, Wczasowa 49, Krzeczów, Polsko. Zapsán kompletní dvoudenní line-up a hodinový rozpis: Angstträger, Profesor Ulicy, Prorva, Lazy Class, Fate, Garbate Aniołki, Gestas, Bunkier, Rauss, Amunicja, RozpoR, Funeral Damage, Zerum, Schrottersburg, Deviated Instinct, Adacta a Autonoma Sound System (afterparty). Hapsy uvádí start 17:00, detailní rozpis začíná 16:00; zachovány jsou oba údaje.
+- Nové profily `000263–000288`: The Skinflicks, The Analogs, Berliner Weisse, Začiatok konca, ASO-NAGA, Ginnungagap, V.V.Ú., Načo názov, Skampararas, Beton, Kanál, Angstträger, Profesor Ulicy, Prorva, Lazy Class, Fate, Garbate Aniołki, Gestas, Bunkier, Rauss, Amunicja, Funeral Damage, Zerum, Schrottersburg, Deviated Instinct a Autonoma Sound System. U nejednoznačných zahraničních jmen je země vedena jako XX, bez domýšlení a bez rekurze.
+- Nová místa `000047–000049`: Futurum Music Bar Praha, Pink Whale Bratislava a Wczasowa 49 – Alerta Alerta, Krzeczów.
+- Čítače: 288 kapel/interpretů, 49 míst, 70 akcí, 404 zdrojových souborů; další ID band `000289`, venue `000050`, event `000071`. Produkční import nebyl proveden.

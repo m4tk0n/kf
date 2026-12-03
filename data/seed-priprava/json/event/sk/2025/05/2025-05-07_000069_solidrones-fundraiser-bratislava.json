@@ -1,0 +1,102 @@
+{
+  "type": "event",
+  "id": "000069",
+  "key": "event-solidrones-fundraiser-bratislava-2025-05-07",
+  "tour_id": null,
+  "name": "Solidrones Fundraiser – RozpoR + Adacta + Beton + Kanál",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2025-05-07",
+  "date_from": "2025-05-07",
+  "date_to": "2025-05-07",
+  "city": "Bratislava",
+  "country": "Slovensko",
+  "country_code": "SK",
+  "venue_id": "000048",
+  "venue_key": "venue-pink-whale-bratislava",
+  "time_start": "18:00",
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000071",
+      "band_key": "band-rozpor-sk",
+      "name": "RozpoR",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2025-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Pink Whale",
+      "status": "announced"
+    },
+    {
+      "id": "000053",
+      "band_key": "band-adacta-sk",
+      "name": "Adacta",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2025-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Pink Whale",
+      "status": "announced"
+    },
+    {
+      "id": "000272",
+      "band_key": "band-beton-sk",
+      "name": "Beton",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2025-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Pink Whale",
+      "status": "announced"
+    },
+    {
+      "id": "000273",
+      "band_key": "band-kanal-sk",
+      "name": "Kanál",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2025-05-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Pink Whale",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2025-05-07",
+    "text": "Benefiční koncert Solidrones Fundraiser v klubu Pink Whale v Bratislavě. Citylife uvádí punk/hardcore čtyřkombinaci RozpoR, Adacta, Beton a Kanál; Darkzin eviduje stejnou akci na Pink Whale 7. 5. 2025. Beton měl podle anotace odehrát poslední koncert na Slovensku. Bez post-event reportu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.citylife.sk/koncert/rozpor-bratislava"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://www.darkzin.cz/shlednute-kapely/beton/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.citylife.sk/koncert/rozpor-bratislava",
+      "note": "Citylife potvrzuje název, punk/hardcore charakter a čtyři kapely RozpoR, Adacta, Beton a Kanál."
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/beton/",
+      "note": "Archiv Beton potvrzuje datum 7. 5. 2025, Pink Whale Bratislava a označení akce jako posledního koncertu Beton na Slovensku."
+    }
+  ]
+}
