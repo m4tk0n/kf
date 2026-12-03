@@ -35,6 +35,7 @@ Roky 2019, 2020, 2021 a 2022 jsou součástí výzkumu a eventy z těchto let se
 - Nejasné datum, místo, line-up nebo skutečné konání ponechat jako neověřené či částečně známé a nejistotu popsat ve zdroji nebo poznámce. Nic nedoplňovat odhadem.
 - Pokud se údaj nepodaří ověřit v přiměřeném čase, zaznamenat dosavadní výsledek a otevřenou otázku a pokračovat dál. Nezasekávat výzkumnou větev dlouhým pátráním po jednotlivé nejasné akci.
 - Přednost mají doložené vazby mezi kapelami, akcemi, festivaly a místy; úplnost každého detailu z covidních let není podmínkou dokončení větve.
+- Nevyřešené nebo jen částečně ověřené eventy z těchto let ponechat v evidenci jako otevřené úkoly pro pozdější návrat. Zachovat jejich existující ID, dosavadní zdroje, známé údaje a přesný popis nejistoty; při návratu pokračovat ověřováním, nikoli zakládat duplicitní event.
 - U oznámené, přesunuté, zrušené a skutečně odehrané akce vždy zachovat rozdílné stavy. Zrušený event se nemaže, pokud je jeho oznámení doloženo; zaznamená se jeho zrušení nebo přesun.
 
 ### 2.3 Rozhodnutí o zařazení
