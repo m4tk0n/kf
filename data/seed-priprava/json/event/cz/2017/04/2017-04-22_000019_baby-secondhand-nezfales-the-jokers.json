@@ -1,0 +1,91 @@
+{
+  "type": "event",
+  "id": "000019",
+  "key": "event-baby-secondhand-nezfales-the-jokers-plzen-2017-04-22",
+  "tour_id": null,
+  "name": "Baby Secondhand, Nežfaleš, The Jokers",
+  "event_type": "concert",
+  "date": "2017-04-22",
+  "date_from": "2017-04-22",
+  "date_to": "2017-04-22",
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000016",
+  "venue_key": "venue-divadlo-pod-lampou-plzen",
+  "price": "120 Kč předprodej / 150 Kč na místě",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-04-22",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000004",
+      "band_key": "band-nezfales-cz",
+      "name": "Nežfaleš",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-04-22",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000019",
+      "band_key": "band-the-jokers-cz",
+      "name": "The Jokers",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2017-04-22",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2017-04-22",
+    "text": "Archiv Plzeňské hudby uvádí koncert Baby Secondhand, Nežfaleš a The Jokers v Divadle pod lampou od 20:00. Vstupné činilo 120 Kč v předprodeji a 150 Kč na místě."
+  },
+  "urls": [
+    {
+      "type": "concert_archive",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6181"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6181",
+      "note": "Archiv odehraných koncertů Baby Secondhand uvádí datum, celý line-up, místo, čas a vstupné.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "price",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.94,
+  "verification_level": "secondary_performed_concert_archive",
+  "checked_at": "2026-12-03",
+  "notes": []
+}
