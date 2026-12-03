@@ -77,15 +77,19 @@ U prioritních českých a slovenských kapel je třeba pokračovat koncertní h
 3. Dne 20. 5. 2023 Baby Secondhand nevystoupili; skutečnou náhradní kapelou byli Bonnie. Původní oznámený program se zachovává v poznámce a zdrojích.
 4. Rock In Brünn Halloween 29. 10. 2021 je zatím jen oznámený. Předkoncertní pozvánka sama neprokazuje konání.
 5. Historický Barrák na Havlíčkově nábřeží je odlišné fyzické místo od pozdějšího Barráku na Fügnerově.
+6. **13. 9. 2019 – The Fialky + Baby Secondhand:** archiv The Fialky na Bandzone uvádí Kopřivnici, MusicBar Drago a začátek v 19:00. Rozpor Kopřivnice/Nový Jičín je tím vyřešen ve prospěch Kopřivnice; přesnou adresu prostoru je ještě nutné ověřit.
+7. **27. 6. 2019 – Za Koule Punk Fest:** archivy The Fialky, Houby a S.P.S. shodně uvádějí Modrou Vopici v Praze a line-up The Fialky, S.P.S., Punk Floid, Houba, Volant, Baby Secondhand a Nevhodné loutky. Bandzone vede akci v archivech minulých koncertů těchto kapel; samostatný post-event report zatím dohledán nebyl.
+8. **23.–25. 7. 2021 – Bez Šance Fest VII:** Bandzone archiv The Fialky a Bez Šance uvádí festival od 23. 7. 17:00 do 25. 7. 2:00. Festivaly.eu uvádí Baby Secondhand v line-upu, ale Bandzone výpis jiného účinkujícího obsahuje jen část programu a neuvádí Baby Secondhand výslovně; účast proto zůstává k ověření. Line-upy zdrojů se liší rozsahem.
+9. **6. 8. 2021 – Keltská Noc:** Bandzone archiv The Fialky a dalších účinkujících zachycuje festivalový záznam začínající v pátek 6. 8. ve 14:00 a zahrnuje Baby Secondhand. Oficiální regionální přehled potvrzuje termín 5.–7. 8. a areál s GPS 50.7692831, 15.4276989. Čas 14:00 je začátek festivalového záznamu, nikoli potvrzený čas setu Baby Secondhand.
 
 ## Otevřené úkoly – přímá větev Baby Secondhand
 
 1. **26. 11. 2021:** Baby Secondhand + Garage Rattlesnakes, Divadlo pod lampou. Festivaly.eu zobrazuje zvláštní status „Aufgelöst“; zjistit význam a ověřit konání.
-2. **23.–24. 7. 2021:** Bez Šance Fest VII, Hospůdka U Pavla, Police nad Metují. Ověřit účast a celý program.
-3. **5.–7. 8. 2021:** Keltská Noc, Harrachov. Ověřit konkrétní den/čas Baby Secondhand a úplný program. V této výzkumné větvi nezakládat profil Horkýže Slíže.
+2. **23.–25. 7. 2021:** Bez Šance Fest VII, Hospůdka U Pavla, Žděřina, Police nad Metují. Festivalové datum a místo jsou potvrzeny; Festivaly.eu uvádí Baby Secondhand, ale zdroje se liší v rozsahu line-upu. Ověřit jejich účast a sjednotit kompletní program.
+3. **5.–7. 8. 2021:** Keltská Noc, Harrachov. Baby Secondhand jsou potvrzeni v line-upu a festivalový záznam účinkujících ukazuje pátek 6. 8. jako začátek záznamu; přesný čas setu Baby Secondhand zůstává neznámý. Doplnit úplný program. V této výzkumné větvi nezakládat profil Horkýže Slíže.
 4. **29. 10. 2021:** Rock In Brünn Halloween. Dohledat post-event potvrzení.
-5. **13. 9. 2019:** The Fialky + Baby Secondhand, Music Club Drago. Zdroje uvádějí rozdílně Nový Jičín/Kopřivnici; ověřit přesnou adresu a město.
-6. **27. 6. 2019:** Za Koule Punk Fest, Modrá Vopice, Praha. Ověřit úplný line-up a skutečné odehrání.
+5. **13. 9. 2019:** město je potvrzeno jako Kopřivnice a začátek v 19:00; ověřit přesnou adresu MusicBar Drago.
+6. **27. 6. 2019:** Za Koule Punk Fest, Modrá Vopice, Praha. Line-up šesti kapel je potvrzen shodou archivů The Fialky, Houby a S.P.S.; dohledat samostatný post-event report a založit event až po doplnění profilů chybějících účinkujících a venue.
 7. **7. 12. 2019:** Kids and Heroes Punkrock X-Mas, Storm Club Praha. Ověřit, zda Baby Secondhand skutečně vystoupili.
 8. **28. 10. 2023:** Blackout Vol. 3, KC Jitka, Jindřichův Hradec. Ověřit úplný line-up a účast Baby Secondhand.
 9. **21. 6. 2024:** SOS Fest IX, areál WooX/Moravolen, Jeseník. Ověřit celý program a přesné festivalové místo.
