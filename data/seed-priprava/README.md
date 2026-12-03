@@ -1,0 +1,178 @@
+# K&F – autoritativní seed úložiště
+
+Tento adresář je jediným pracovním domovem všech seed JSON dat, výzkumných zdrojů, indexů, čítačů a stavu výzkumu. Je zdrojem pravdy pro další výzkum a přípravu seedu. Starší umístění a dokumenty jsou pouze historické podklady; nesmějí být automaticky používány jako souběžný zdroj pravdy.
+
+**Produkční databáze se tímto úložištěm nemění. Import do produkce je zakázán, dokud nebude výslovně a samostatně schválen.**
+
+## 1. Struktura
+
+```text
+data/seed-priprava/
+├── README.md
+├── counters.json
+├── status.json
+└── json/
+    ├── band/
+    │   ├── #/
+    │   ├── a/ ... z/
+    ├── venue/
+    │   ├── cz/
+    │   ├── sk/
+    │   └── <iso2>/
+    ├── event/
+    │   ├── cz/
+    │   │   └── <yyyy>/
+    │   └── sk/
+    │       └── <yyyy>/
+    ├── index/
+    │   ├── indext.json
+    │   ├── indexb_<iso2>_<letter-or-#>.json
+    │   ├── indexv_<iso2>.json
+    │   └── indexe_<iso2>_<yyyy>.json
+    ├── source/
+    │   ├── band/
+    │   ├── venue/
+    │   └── event/
+    └── _examples/
+        ├── band/
+        ├── venue/
+        ├── event/
+        ├── tour/
+        ├── source/
+        └── index/
+```
+
+Ukázky jsou oddělené v `json/_examples/`. Nikdy se nezapočítávají do ostrých indexů, čítačů ani počtu entit.
+
+## 2. ID – jednotné pravidlo
+
+- Každá entita má ID jako řetězec přesně šesti číslic: `000001`, `000002`, …
+- Platí pro kapelu, venue, event, tour i jednotlivý source záznam.
+- `000000` je vyhrazeno výhradně pro ukázkové záznamy. Nikdy se nepřidělí skutečné entitě.
+- Číslování ostrých záznamů začíná od `000001`.
+- ID je jedinečné v rámci typu entity, stabilní a po přidělení se nikdy nemění.
+- ID se nepřiděluje podle počtu souborů ani odhadem. Vždy se načte příslušný čítač.
+- V JSON se ID ukládá jako text, nikoli jako číslo, aby se neztratily úvodní nuly.
+- Stejné číselné ID může existovat u různých typů entit, protože každý typ má vlastní čítač.
+
+## 3. Názvy a cesty souborů
+
+Všechny cesty níže jsou relativní ke kořeni `data/seed-priprava/json/`.
+
+### 3.1 Kapely
+
+`band/<letter-or-#>/<id>_<iso2>_<slug>.json`
+
+Příklady:
+- `band/s/000000_cz_sps.json`
+- `band/t/000123_cz_the-fialky.json`
+- `band/#/000124_sk_123-punk.json`
+
+Adresář určuje první znak zobrazovaného kanonického názvu po odstranění diakritiky a převodu na malá písmena. Členy názvu The/Die/Los neodstraňovat. Nealfabetický začátek patří do `#/`. ISO2 je ověřená země původu kapely, nikoli země aktuálního působení. Není-li země ověřena, nesmí se kód domýšlet; záznam zůstane v pracovním stavu bez falešného ISO2 a dostane úkol k ověření.
+
+### 3.2 Venue
+
+`venue/<iso2>/<id>_<slug>.json`
+
+Příklady:
+- `venue/cz/000000_melodka.json`
+- `venue/sk/000125_collosseum-club.json`
+
+ISO2 určuje zemi fyzického místa. Město a adresa jsou samostatná pole v JSON. Pokud zemi nelze doložit, nepoužívat smyšlený kód ani ji nezařazovat do nesprávné země.
+
+### 3.3 Event
+
+`event/<iso2>/<yyyy>/<date>_<id>_<slug>.json`
+
+Příklady:
+- `event/cz/2022/2022-10-29_000000_sps-tour-brno.json`
+- `event/sk/2002/2002-07-20_000123_punk-island-vol-1.json`
+- `event/cz/1988/1988-12-xx_000124_nazev-akce.json`
+- `event/cz/1988/1988-xx-xx_000125_nazev-akce.json`
+
+Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Adresář roku odpovídá doloženému roku začátku akce. U vícedenní akce rozhoduje datum začátku. Pokud není znám ani rok, použije se pracovní umístění `event/unknown/` a název `unknown-xx-xx_<id>_<slug>.json`; taková akce nebude vkládána do běžného ročního indexu, dokud rok nebude doložen. Země je zemí konání akce.
+
+### 3.4 Tour
+
+Všechna turné jsou v jediném souboru `index/indext.json`. Každé turné má šestimístné `id`, doložený `name` a pole `stops` obsahující ID samostatných eventů. Turné není náhradou eventů a nevytváří se jen podle podobných názvů nebo opakování kapely.
+
+Vazba je obousměrná:
+- event má `tour_id` (nebo `null`);
+- ID eventu musí být v `stops[]` odpovídajícího turné;
+- každý event smí patřit nejvýše do jednoho turné;
+- zastávky jsou seřazeny chronologicky podle doloženého data.
+
+Do `stops[]` se ukládají pouze ID, nikoli kopie údajů o datu, městě, venue nebo line-upu.
+
+### 3.5 Source
+
+Source soubory jsou rozdělené podle hlavní entity, kterou zdrojový soubor dokumentuje:
+
+- `source/band/source-<slug>.json`
+- `source/venue/source-<slug>.json`
+- `source/event/source-<slug>.json`
+
+Každý source záznam má vlastní šestimístné `id` a stabilní `key`. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s URL a vysvětlením, co dokládá.
+
+## 4. Indexy
+
+Indexy jsou autoritativní rozcestníky. Všechny cesty `file` jsou relativní ke kořeni `json/`.
+
+- `index/indexb_<iso2>_<letter>.json`: kapely dané země a počátečního písmene.
+- `index/indexb_<iso2>_#.json`: kapely dané země s nealfabetickým začátkem.
+- `index/indexv_<iso2>.json`: venue dané země.
+- `index/indexe_<iso2>_<yyyy>.json`: eventy dané země a roku.
+- `index/indext.json`: jediný registr turné včetně jejich zastávek.
+
+Index kapel a venue obsahuje `type` a `items[]`; každá položka obsahuje `id` a `file`. Event index navíc obsahuje `country_code` a `year`. Indexy nesmějí obsahovat ukázkové záznamy s ID `000000`.
+
+Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce aktualizovat jeho index. Každý profil musí být indexován právě jednou a každý indexovaný soubor musí existovat a mít shodné ID a typ. Neznámá země se nesmí zařadit pod CZ/SK jen kvůli městu nebo místu koncertu.
+
+## 5. counters.json a status.json
+
+`counters.json` je jediný zdroj dalších ID. Obsahuje čítače `band`, `venue`, `event`, `tour` a `source`. Čítač znamená poslední přidělené ostré ID; při prázdném katalogu je `0`. Při založení další entity se zvýší o jedna a výsledek se uloží jako šestimístný řetězec do entity. Demo ID `000000` čítač neovlivňuje.
+
+`status.json` uchovává stav a checkpoint výzkumu: aktivní větev, poslední dokončenou jednotku, další konkrétní krok, otevřené otázky, datum aktualizace, počty entit a potvrzení, že produkční import nebyl proveden. Aktualizuje se až po ověření a uložení celé pracovní dávky.
+
+## 6. Datová pravidla a kvalita
+
+- Zobrazované názvy zachovávat v původním správném zápisu a s diakritikou.
+- Neznámé hodnoty zapisovat jako `null`, prázdné pole nebo vynechané volitelné pole podle typu pole. Nikdy nevymýšlet náhradní hodnotu.
+- Zemi ukládat jako ISO 3166-1 alpha-2, pokud je ověřena.
+- URL musí vést na konkrétní stránku dokládající údaj; obecný web použít jen tehdy, pokud konkrétní stránka neexistuje.
+- Každý důležitý údaj a každá vazba musí mít důkaz. Zdroj musí skutečně podporovat uvedené pole nebo vazbu.
+- Rozlišovat ohlášenou účast od skutečně odehraného vystoupení. Plakát dokládá oznámený program, nikoli automaticky uskutečnění.
+- U eventu zapsat celý dohledaný program. Ukázkové soubory mohou být záměrně zkrácené, ale ostré eventy nesmějí vynechat doložené účinkující.
+- Kapely s doloženými historickými názvy a odlišnými etapami se vedou samostatně. `identity_id` sdílet pouze při doložené kontinuitě.
+- U kapel se nevede pole `members`; personální historie patří do souvislého textu `description.text`.
+- Diskografie patří přímo do profilu kapely; každá položka má `year`, `title`, `format`, `reissue`.
+- Stejná budova může obsahovat více samostatných venue. Klub a kulturní dům neslučovat bez důkazu, že jde o totožný prostor.
+- Stěhování klubu na jinou fyzickou adresu posuzovat podle identity prostoru a historických vazeb. Event se propojí s místem, kde se skutečně konal.
+- Každý event má samostatný profil; festivalové ročníky a zastávky turné se neslučují do jednoho záznamu.
+
+## 7. Povinný pracovní postup
+
+Před každým zápisem:
+1. Načti tento README, `counters.json`, `status.json` a relevantní indexy.
+2. Vyhledej duplicity podle názvu, aliasů, identity, data, města, místa a již existujících vazeb.
+3. Ověř primární zdroje a dohledávej nezávislé potvrzení. Samotný snippet vyhledávače nestačí, pokud lze otevřít zdrojovou stránku.
+4. Přiděl ID až po potvrzení, že jde o novou entitu.
+5. Zapiš profil, source záznamy a všechny vazby; aktualizuj indexy a čítače v jedné konzistentní dávce.
+6. Zkontroluj JSON syntaxi, cesty, ID, duplicity, existenci odkazovaných entit, obousměrné vazby a podporu zdroji.
+7. Teprve poté aktualizuj `status.json` jako poslední soubor dávky.
+
+Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity. Pokračuj podle posledního nedokončeného checkpointu, nic neopakuj a neukončuj větev, dokud nejsou zpracované relevantní návaznosti v rámci limitu.
+
+## 8. Výslovné zákazy
+
+- Nemazat ani nepřepisovat existující záznam jen proto, že se liší název nebo cesta; nejprve auditovat identitu, vazby a historii.
+- Neodstraňovat historické koncerty, kapely ani místa kvůli nejistotě; označit nejistotu a dohledat další důkazy.
+- Nevytvářet paralelní indexy, čítače nebo konkurenční zdroje pravdy.
+- Nepřidělovat ID `000000` skutečné entitě.
+- Nezapočítávat ukázky do katalogu.
+- Neprovádět produkční import, synchronizaci ani mazání produkčních dat.
+- Staré umístění `data/seed_priprava/` a starší dokumenty nemaž automaticky. Případné odstranění je samostatný krok až po ověření úplnosti nového úložiště a výslovném pokynu uživatele.
+
+## 9. Ukázkové soubory
+
+Vzorové profily jsou v `json/_examples/`. Jsou vytvořené z existujících doložených údajů (S.P.S., Melodka, zastávka SPS tour 29. 10. 2022), ale jejich ID `000000` a umístění pod `_examples` znamenají, že nejsou skutečnými záznamy. Ukázkový event záměrně demonstruje jednu vazbu Band–Event; při ostrém zápisu se musí doplnit celý doložený line-up.
