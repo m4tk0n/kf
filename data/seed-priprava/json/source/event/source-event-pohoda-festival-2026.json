@@ -1,0 +1,75 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-pohoda-festival-2026-trencin",
+    "url": "https://www.pohodafestival.sk/en/timeline/friday",
+    "domain": "pohodafestival.sk",
+    "title": "Pohoda Festival 2026 – oficiálny časový program",
+    "source_type": "festival_program",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-pohoda-festival-2026-trencin",
+        "entity_type": "event",
+        "field_name": "name;date_from;date_to;venue_id;bands;event_status",
+        "evidence": "Oficiálne časové programy pre štvrtok, piatok a sobotu a oficiálny profil RozpoR uvádzajú termín festivalu, miesto a program jednotlivých dní."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny profil Pohody uvádza RozpoR v piatok 10.7. o 02:30 na EUrópa Stage."
+      },
+      {
+        "entity_key": "band-slobodna-europa-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny štvrtkový program uvádza Slobodnú Európu 9.7. od 17:30 do 18:30."
+      },
+      {
+        "entity_key": "band-besna-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny štvrtkový program uvádza Besnu 9.7. od 16:15 do 17:15."
+      },
+      {
+        "entity_key": "band-hex-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny piatkový program uvádza Hex 10.7. od 15:15 do 16:15."
+      },
+      {
+        "entity_key": "band-dusan-vlk-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny piatkový program uvádza Dušana Vlka 10.7. od 20:15 do 21:15."
+      },
+      {
+        "entity_key": "band-vydrapena-buzirka-punk-system-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny profil účinkujúceho uvádza VBPS v programe Pohoda 2026."
+      },
+      {
+        "entity_key": "band-past-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny sobotný program uvádza P/\\ST 11.7. od 15:15 do 16:15."
+      },
+      {
+        "entity_key": "band-eduv-syn-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny profil účinkujúceho uvádza Edúv Syn v sobotu o 01:15 na Café Kušnierik."
+      },
+      {
+        "entity_key": "band-fvck-kvlt-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Oficiálny stredajší program uvádza vystúpenie Denis Bango hrá Fvck_Kvlt 8.7.2026 o 20:15."
+      }
+    ],
+    "notes": "Oficiálny aftermovie z 8.9.2026 potvrdzuje uskutočnenie festivalu ako celku. Konkrétne odohranie setu RozpoR zatiaľ nebolo spolehlivě potvrzeno; video z YouTube je pouze kandidátní důkaz."
+  }
+]
