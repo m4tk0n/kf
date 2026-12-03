@@ -6,17 +6,33 @@
   "city": "Klatovy",
   "country": "CZ",
   "country_code": "CZ",
-  "address": null,
-  "gps": null,
-  "urls": [],
+  "address": "Kpt. Jaroše 118, 339 01 Klatovy, Česko",
+  "gps": {
+    "lat": 49.3958076,
+    "lon": 13.2901687
+  },
+  "urls": [
+    {
+      "type": "website",
+      "url": "https://falconclub.cz/"
+    }
+  ],
   "description": {
     "period": null,
-    "text": "Hudební prostor uvedený jako místo zastávky turné S.P.S. dne 2022-11-25. Přesná adresa a GPS nebyly spolehlivě ověřeny."
+    "text": "Kulturní centrum Falcon v Klatovech. Adresa Kpt. Jaroše 118 a GPS jsou doloženy profilem klubu a jeho webem."
   },
   "sources": [
     {
       "url": "https://plzenskahudba.cz/mista.php?detail=2831",
       "note": "Zdroj dokládá Falcon Club v Klatovy jako místo zastávky turné."
+    },
+    {
+      "url": "https://falconclub.cz/",
+      "note": "Oficiální web uvádí adresu Kpt. Jaroše 118, Klatovy 33901."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/falcon-club-klatovy/",
+      "note": "Profil klubu uvádí adresu Kpt. Jaroše 118 a GPS 49.3958076, 13.2901687."
     }
   ]
 }
