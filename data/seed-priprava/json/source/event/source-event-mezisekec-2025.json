@@ -1,0 +1,51 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-mezisekec-2025-blansko",
+    "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/mezisekec-2025-vol-1-/",
+    "domain": "darkzin.cz",
+    "title": "MEZISEKEC 2025 (VOL.1) – 8. 11. 2025",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-mezisekec-2025-vol1-blansko-2025-11-08",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;price;bands;event_status",
+        "evidence": "Archiv uvádí datum 8.11.2025, Suterén Blansko, 20:00, 250 Kč a čtyři účinkující."
+      },
+      {
+        "entity_key": "venue-suteren-blansko",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv označuje Suterén Blansko, Smetanova 2359/6, jako místo konání."
+      },
+      {
+        "entity_key": "band-dissected-flesh-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Dissected Flesh je výslovně uvedena v line-upu."
+      },
+      {
+        "entity_key": "band-zampach-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Žampach je výslovně uveden v line-upu."
+      },
+      {
+        "entity_key": "band-leptospirosy-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Leptospirosy je výslovně uvedena v line-upu."
+      },
+      {
+        "entity_key": "band-moral-hangover-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Moral Hangover je výslovně uvedena v line-upu."
+      }
+    ],
+    "notes": "Bandcamp Moral Hangover nezávisle potvrzuje Blansko 8.11.2025."
+  }
+]
