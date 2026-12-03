@@ -734,3 +734,15 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Nové profily `000263–000288`: The Skinflicks, The Analogs, Berliner Weisse, Začiatok konca, ASO-NAGA, Ginnungagap, V.V.Ú., Načo názov, Skampararas, Beton, Kanál, Angstträger, Profesor Ulicy, Prorva, Lazy Class, Fate, Garbate Aniołki, Gestas, Bunkier, Rauss, Amunicja, Funeral Damage, Zerum, Schrottersburg, Deviated Instinct a Autonoma Sound System. U nejednoznačných zahraničních jmen je země vedena jako XX, bez domýšlení a bez rekurze.
 - Nová místa `000047–000049`: Futurum Music Bar Praha, Pink Whale Bratislava a Wczasowa 49 – Alerta Alerta, Krzeczów.
 - Čítače: 288 kapel/interpretů, 49 míst, 70 akcí, 404 zdrojových souborů; další ID band `000289`, venue `000050`, event `000071`. Produkční import nebyl proveden.
+
+
+### RozpoR – další podzimní vazby 2025
+
+- `000071` Mecheche v.9 – 24. 10. 2025, 19:00, Bosorka, Banská Bystrica. Line-up RozpoR, Lutra, Sistem Erorr, Fajront. Varianta „Sistem Error“ se v některých zdrojích objevuje s jedním „r“; profil zachovává podobu Erorr z programu a uvádí alias.
+- `000072` Klobucké Punkování II – 25. 10. 2025, KD Klobučan, Valašské Klobouky. Line-up Volant, Zputnik, RozpoR, Čertůf Punk, Uhol Dopadu. Oficiální město uvádí začátek 19:00, některé sekundární kalendáře 20:00.
+- `000073` Benefit pre Vlka – 21. 11. 2025, 19:30, Mariatchi Nitra. Line-up RozpoR, Remdik, 29. August. Hapsy uvádí 18:00; PUNKGEN 19:30, rozdíl je zachován.
+- `000074` Radikálne Ľudské Turné vol. 3 – 11.–14. 9. 2025, RozpoR + Paci Pac. Uloženo jako jediný event typu tour bez venue; oznámení popisuje osady na Spiši a Šariši, ale neuvádí úplný seznam zastávek. Samostatný `/tour/` soubor nevzniká.
+- Nové profily `000289–000295`: Lutra (XX – původ neověřen), Sistem Erorr (SK), Fajront (SK), Volant (CZ), Čertůf Punk (CZ), Uhol Dopadu (SK), Paci Pac (SK).
+- Nová místa `000050–000052`: Bosorka Banská Bystrica (Horná 4), KD Klobučan Valašské Klobouky (Masarykovo nám. 942) a Mariatchi Nitra (Mostná 35; GPS 48.3147246, 18.0859803).
+- Vianočný punk 2025 zatím nepřidán: Hapsy uvádí 12. 12. 2025 v 18:30, profil RozpoR 13. 12. 2025 v 19:00 a místo není spolehlivě potvrzeno. Nezakládám duplicitní ani domnělou akci.
+- Čítače: 295 kapel/interpretů, 52 míst, 74 akcí, 418 zdrojových souborů; další ID band `000296`, venue `000053`, event `000075`. Produkční import nebyl proveden.

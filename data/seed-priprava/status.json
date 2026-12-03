@@ -13,7 +13,7 @@
     "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
     "status": "active",
     "max_depth": 5,
-    "last_checkpoint": "Opraven odkaz na existující profil Rozruch (000222) v eventu 000067; kontrola vazeb dokončena.",
+    "last_checkpoint": "Doplněny čtyři koncertní/tour vazby RozpoR z podzimu 2025: Mecheche v.9 (000071), Klobucké Punkování II (000072), Benefit pre Vlka (000073) a Radikálne Ľudské Turné vol. 3 (000074). U turné nejsou domýšlena jednotlivá místa; zůstává jediný eventový soubor bez samostatného /tour/ souboru.",
     "completed_steps": [
       "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
       "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
@@ -68,24 +68,25 @@
       "Pátá hrana RozpoR sítě dosažena. Z hloubky 4 byly přidány koncerty hloubky 5: 000057 (Pakosteň), 000058 (Rozruch), 000059 (Zlobivý holky), 000060 a 000061 (The Plan C). Doplněny profily Otras, Chevallier Skrog, Bahratal, The Vile, Zeměžluč, Strachkvas, Causa Motiva, DℲ, Odtál Potál 161 a The Blots. Opravena identita Pakosteň: česká kapela z Prahy, nikoli slovenská; přemístěn profil a opraveny indexy i vazby.",
       "Doplněny čtyři další přímé koncertní vazby RozpoR z roku 2026: Zputnik & RozpoR (000062), Pivnica & RozpoR & Nä (000063), Rozpor – Trnava (000064) a DIY FEST 2026 (000065). Zapsány úplné hudební line-upy, set times a upozornění na zdravotně nejistou účast Repelent SS; nehudební divadlo a neurčené překvapení nebyly chybně založeny jako kapely.",
       "Doplněno pět dalších přímých koncertních vazeb RozpoR z roku 2025: Winter Oi! Is Coming (000066), NOISE Bar 14. 2. (000067), Trenchtown gangsters párty vol. 5 (000068), Solidrones Fundraiser (000069) a Alerta Alerta VII (000070). U Alerta Alerta zapsán kompletní dvoudenní line-up a rozpis; zahraniční kapely nejsou rekurzivně rozšiřovány.",
-      "Opraven odkaz na existující profil Rozruch (000222) v eventu 000067; kontrola vazeb dokončena."
+      "Opraven odkaz na existující profil Rozruch (000222) v eventu 000067; kontrola vazeb dokončena.",
+      "Doplněny čtyři koncertní/tour vazby RozpoR z podzimu 2025: Mecheche v.9 (000071), Klobucké Punkování II (000072), Benefit pre Vlka (000073) a Radikálne Ľudské Turné vol. 3 (000074). U turné nejsou domýšlena jednotlivá místa; zůstává jediný eventový soubor bez samostatného /tour/ souboru."
     ],
-    "next_step": "Pokračovat dalšími přímými koncerty RozpoR z roku 2025: Mecheche v.9, Klobucké Punkování II, Benefit pre VLKa, Vianočný punk a Radikálne Ľudské Turné. Poté rozšířit lokální spoluúčinkující (The Skinflicks, Začiatok konca, Ginnungagap, V.V.Ú., Načo názov, Kanál) nejvýše do 5 hran. Neopakovat eventy 000043–000070.",
+    "next_step": "Pokračovat dalšími přímými koncerty RozpoR z roku 2025, zejména Vianočný punk (ověřit rozpor data 12./13. 12. a místo) a Radikálne Ľudské Turné (dohledat jednotlivé zastávky). Následně rozšířit lokální spoluúčinkující Lutra, Sistem Erorr, Fajront, Volant, Čertůf Punk, Uhol Dopadu a Paci Pac nejvýše do 5 hran. Neopakovat eventy 000043–000074.",
     "depth_reached": 5
   },
-  "last_completed": "Opraven odkaz na existující profil Rozruch (000222) v eventu 000067; kontrola vazeb dokončena.",
-  "next_step": "Pokračovat dalšími přímými koncerty RozpoR z roku 2025: Mecheche v.9, Klobucké Punkování II, Benefit pre VLKa, Vianočný punk a Radikálne Ľudské Turné. Poté rozšířit lokální spoluúčinkující (The Skinflicks, Začiatok konca, Ginnungagap, V.V.Ú., Načo názov, Kanál) nejvýše do 5 hran. Neopakovat eventy 000043–000070.",
+  "last_completed": "Doplněny čtyři koncertní/tour vazby RozpoR z podzimu 2025: Mecheche v.9 (000071), Klobucké Punkování II (000072), Benefit pre Vlka (000073) a Radikálne Ľudské Turné vol. 3 (000074). U turné nejsou domýšlena jednotlivá místa; zůstává jediný eventový soubor bez samostatného /tour/ souboru.",
+  "next_step": "Pokračovat dalšími přímými koncerty RozpoR z roku 2025, zejména Vianočný punk (ověřit rozpor data 12./13. 12. a místo) a Radikálne Ľudské Turné (dohledat jednotlivé zastávky). Následně rozšířit lokální spoluúčinkující Lutra, Sistem Erorr, Fajront, Volant, Čertůf Punk, Uhol Dopadu a Paci Pac nejvýše do 5 hran. Neopakovat eventy 000043–000074.",
   "counts": {
-    "bands": 288,
-    "venues": 49,
-    "events": 70,
+    "bands": 295,
+    "venues": 52,
+    "events": 74,
     "tours": 2,
-    "sources": 404
+    "sources": 418
   },
   "next_ids": {
-    "band": "000289",
-    "venue": "000050",
-    "event": "000071",
+    "band": "000296",
+    "venue": "000053",
+    "event": "000075",
     "tour": "000003"
   },
   "production_import": false,
