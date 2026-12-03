@@ -573,3 +573,25 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Založeny samostatné zdrojové záznamy, aktualizovány indexy SK A/C/D/E/F/G/J/L/M/S/T a NL B. Všechny účasti zůstávají `announced`.
 - Zdroje: https://www.pohodafestival.sk/en/artist/bazzookas ; https://www.pohodafestival.sk/index.php/en/artist/funny-fellows ; https://www.pohodafestival.sk/sk/artist/mimoza-dj-set ; https://www.pohodafestival.sk/index.php/en/artist/lixx ; https://www.pohodafestival.sk/en/artist/circle ; https://www.pohodafestival.sk/en/artist/sju ; https://www.pohodafestival.sk/sk/artist/adonxs ; https://www.pohodafestival.sk/sk/artist/teplaren-kabaret ; https://www.pohodafestival.sk/sk/artist/eva-suskova-a-hostia-nesieme-pokoj-k-vam ; https://www.pohodafestival.sk/en/artist/cez-hory-a-doly-so-zus-karola-padiveho ; https://www.pohodafestival.sk/sk/artist/trencin-dolinecka ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-dj-mahatma ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-dabako-svet-je-krajsi-ked-sa-blysti ; https://www.pohodafestival.sk/sk/artist/pohoda-team-djs-dj-vondra ; https://www.pohodafestival.sk/index.php/en/artist/pohoda-teasm-djs-gabstronomy-selection-limited-edition-xxl ; https://www.pohodafestival.sk/index.php/en/artist/countdown-by-laci-strike
 - Aktuální čítače: 160 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000161`. Produkční import nebyl proveden.
+
+
+### Pohoda 2026 – zahraniční účinkující, část 1
+
+- Event `000048` rozšířen o 14 zahraničních účinkujících; jejich profily jsou evidenční, bez rekurzivního výzkumu zahraničních koncertních sítí.
+  - `000161` The Cure (GB) – 8. 7., 21:30–23:45, ESET Stage.
+  - `000162` The Twilight Sad (GB) – 8. 7., 19:00–19:45, ESET Stage.
+  - `000163` Just Mustard (IE) – 8. 7., 18:00–18:30, ESET Stage.
+  - `000164` IDLES (GB) – 9. 7., 19:45–21:00, Zlatý Bažant Stage; britský punk/post-punk z Bristolu.
+  - `000165` Gorillaz (GB) – 9. 7., 22:30–00:00, Zlatý Bažant Stage.
+  - `000166` Maruja (GB) – 9. 7., 18:45–19:45, Aréna Slovenskej sporiteľne.
+  - `000167` KOIKOI (RS) – 10. 7., 22:45–23:45, Café Kušnierik.
+  - `000168` Tramhaus (NL) – 10. 7., 20:15–21:15, Café Kušnierik; post-hardcore/punk z Rotterdamu.
+  - `000169` Turtle Island (JP) – 11. 7., 15:15–16:15, Orange Stage; japonský tribal punk orchestra.
+  - `000170` Kae Tempest (GB) – 11. 7., 17:45–18:45, Orange Stage.
+  - `000171` Boko Yout (SE) – 11. 7., 17:45–18:45, Aréna Slovenskej sporiteľne; Afro-Grunge/punk-funk.
+  - `000172` Yuki Chiba (JP) – 11. 7., 22:45–23:45, Aréna Slovenskej sporiteľne.
+  - `000173` LTJ Bukem (GB) – 12. 7., 01:15–02:30, Aréna Slovenskej sporiteľne.
+  - `000174` Luisa Almaguer (MX) – 11. 7., 16:30–17:30, EUrópa Stage.
+- Založeny source záznamy a indexy pro země GB, IE, RS, NL, JP, SE a MX. Zahraniční účinkující jsou pouze evidováni jako účastníci Pohody; rekurze se na ně nevztahuje. Všechny účasti zůstávají `announced`.
+- Zdroje: https://www.pohodafestival.sk/en/artist/the-cure ; https://www.pohodafestival.sk/en/artist/the-twilight-sad ; https://www.pohodafestival.sk/index.php/en/artist/just-mustard-2026 ; https://www.pohodafestival.sk/en/artist/idles ; https://www.pohodafestival.sk/en/artist/gorillaz ; https://www.pohodafestival.sk/en/artist/maruja ; https://www.pohodafestival.sk/sk/artist/koikoi ; https://www.pohodafestival.sk/sk/artist/tramhaus ; https://www.pohodafestival.sk/index.php/en/artist/turtle-island ; https://www.pohodafestival.sk/en/artist/kae-tempest ; https://www.pohodafestival.sk/en/artist/boko-yout ; https://www.pohodafestival.sk/en/artist/yuki-chiba ; https://www.pohodafestival.sk/en/artist/ltj-bukem ; https://www.pohodafestival.sk/index.php/en/artist/luisa-almaguer
+- Aktuální čítače: 174 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000175`. Produkční import nebyl proveden.
