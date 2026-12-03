@@ -1,3 +1,5 @@
+Budu se řídit vzorovými JSON soubory v `json/_examples/`; jejich struktura je závazným vzorem pro seed data i validator.
+
 # K&F – autoritativní seed úložiště
 
 Tento adresář je jediným pracovním domovem všech seed JSON dat, výzkumných zdrojů, indexů, čítačů a stavu výzkumu. Je zdrojem pravdy pro další výzkum a přípravu seedu. Starší umístění a dokumenty jsou pouze historické podklady; nesmějí být automaticky používány jako souběžný zdroj pravdy.
