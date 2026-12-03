@@ -26,8 +26,26 @@
         "entity_type": "venue",
         "field_name": "name;city",
         "evidence": "Místo konání je uvedeno jako Melodka v Brně."
+      },
+      {
+        "entity_key": "band-tragedis-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "SMS Ticket uvádí Tragedis v line-upu 29. 10. 2022."
+      },
+      {
+        "entity_key": "band-nezfales-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "SMS Ticket uvádí Nežfaleš v line-upu 29. 10. 2022."
+      },
+      {
+        "entity_key": "band-supertesla-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "SMS Ticket uvádí Supertesla v line-upu 29. 10. 2022."
       }
     ],
-    "notes": "Úplný line-up je doložen; profily dalších účinkujících se doplní samostatně."
+    "notes": "SMS Ticket uvádí úplný line-up Tragedis, S.P.S., Nežfaleš a Supertesla a časový rozpis setů; u dalších účinkujících než S.P.S. je doloženo oznámení."
   }
 ]
