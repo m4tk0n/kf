@@ -1,0 +1,75 @@
+{
+  "type": "event",
+  "id": "000014",
+  "key": "event-sps-tour-teplice-2022-12-16",
+  "tour_id": "000001",
+  "name": "S.P.S. – Turné Jsme v hajzlu 2022 – Teplice",
+  "event_type": "concert",
+  "date": "2022-12-16",
+  "date_from": "2022-12-16",
+  "date_to": "2022-12-16",
+  "city": "Teplice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000014",
+  "venue_key": "venue-knak-teplice",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000001",
+      "band_key": "band-sps-cz",
+      "name": "S.P.S.",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-12-16",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-12-16",
+    "text": "Zastávka turné S.P.S. v Teplice dne 2022-12-16."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-teplice/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-teplice/",
+      "note": "Zdroj dokládá datum, místo konání a účast S.P.S. v Teplice.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://sps.litvinoff.cz/_novinky.html",
+      "note": "Oficiální archiv řadí akci do turné; souhrn kapely potvrzuje 14 odehraných koncertů.",
+      "role": "primary",
+      "supports": [
+        "tour_id",
+        "date",
+        "city"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "needs_review",
+  "confidence": 0.78,
+  "verification_level": "official_listing_and_archived_event_detail_conflict",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Zastávka turné S.P.S. v Teplice dne 2022-12-16.",
+    "Oficiální archiv uvádí původně oznámený termín 10. 12. 2022, zatímco archivní detail odehrané akce uvádí 16. 12. 2022; přesun nebo chybný údaj zůstává nevyřešen."
+  ]
+}
