@@ -9,7 +9,7 @@ $severityLabels = ['critical' => 'Kritická', 'high' => 'Vysoká', 'medium' => '
 $severityOrder = ['critical' => 0, 'high' => 1, 'medium' => 2, 'low' => 3];
 usort($issues, static fn(array $a, array $b): int => ($severityOrder[$a['severity']] ?? 9) <=> ($severityOrder[$b['severity']] ?? 9));
 ?>
-<section class="card seed-tool validator-tool">
+<section class="card seed-tool validator-tool" data-seed-validator>
   <?php require __DIR__ . '/seed_nav.php'; ?>
   <div class="validator-head">
     <h1><?= e(t('seed.menu.validator')) ?> <span class="muted">v0.1</span></h1>
