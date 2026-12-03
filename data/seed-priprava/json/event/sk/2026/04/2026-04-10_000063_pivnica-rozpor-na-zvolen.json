@@ -1,0 +1,88 @@
+{
+  "type": "event",
+  "id": "000063",
+  "key": "event-pivnica-rozpor-na-zvolen-2026-04-10",
+  "tour_id": null,
+  "name": "Pivnica & Rozpor & Nä – Zvolen 2026",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2026-04-10",
+  "date_from": "2026-04-10",
+  "date_to": "2026-04-10",
+  "city": "Zvolen",
+  "country": "Slovensko",
+  "country_code": "SK",
+  "venue_id": "000044",
+  "venue_key": "venue-barbar-zvolen",
+  "time_start": "20:00",
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000058",
+      "band_key": "band-pivnica-sk",
+      "name": "Pivnica",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-04-10",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "BarBar Zvolen",
+      "status": "announced"
+    },
+    {
+      "id": "000071",
+      "band_key": "band-rozpor-sk",
+      "name": "RozpoR",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2026-04-10",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "BarBar Zvolen",
+      "status": "announced"
+    },
+    {
+      "id": "000256",
+      "band_key": "band-na-sk",
+      "name": "Nä",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2026-04-10",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "BarBar Zvolen",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-04-10",
+    "text": "Koncert Pivnica, RozpoR a Nä v BarBaru ve Zvolenu. PUNKGEN uvádí datum 10. 4. 2026, začátek 20:00 a kompletní line-up; profil místa potvrzuje adresu Námestie SNP 36. Bez post-event reportu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2026"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://buyer-api.darkzin.cz/mista-slovensko/barbar-zvolen/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punkgen.sk/koncerty.php?year=2026",
+      "note": "PUNKGEN uvádí 10. 4. 2026, 20:00, Zvolen @ Barbar a kapely RozpoR, Pivnica a Nä."
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/mista-slovensko/barbar-zvolen/",
+      "note": "Profil BarBaru potvrzuje adresu Námestie SNP 36 a GPS."
+    }
+  ]
+}

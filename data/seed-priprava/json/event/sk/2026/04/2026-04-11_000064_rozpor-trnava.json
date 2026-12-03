@@ -1,0 +1,60 @@
+{
+  "type": "event",
+  "id": "000064",
+  "key": "event-rozpor-trnava-2026-04-11",
+  "tour_id": null,
+  "name": "Rozpor – Trnava 2026",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2026-04-11",
+  "date_from": "2026-04-11",
+  "date_to": "2026-04-11",
+  "city": "Trnava",
+  "country": "Slovensko",
+  "country_code": "SK",
+  "venue_id": "000045",
+  "venue_key": "venue-10bar-trnava",
+  "time_start": null,
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000071",
+      "band_key": "band-rozpor-sk",
+      "name": "RozpoR",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-04-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "10BAR",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-04-11",
+    "text": "Samostatně evidovaný koncert RozpoR v 10BARu v Trnavě. Darkzin uvádí datum, adresu Šrobárova 670/10 a poznámku „a další...“, ale další účinkující ani přesný začátek nejsou v dostupném záznamu pojmenováni. Nejsou proto doplněna žádná domnělá jména."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/rozpor-trnava-2026/"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://www.darkzin.cz/kluby-slovensko/10bar/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/rozpor-trnava-2026/",
+      "note": "Archivní záznam potvrzuje 11. 4. 2026, 10BAR Trnava, adresu a účast RozpoR; další kapely nejsou vyjmenovány."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-slovensko/10bar/",
+      "note": "Profil místa potvrzuje adresu Šrobárova 670/10 a GPS 48.381887, 17.582521."
+    }
+  ]
+}

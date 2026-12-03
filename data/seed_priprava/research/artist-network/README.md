@@ -711,3 +711,14 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Dosažena hloubka 5; další výzkum může pokračovat po jiných větvích RozpoR, ale nesmí překročit 5 hran.
 - Zdroje: https://hapsy.co/es/e/otras-chevallier ; https://www.metalopolis.net/Gallery/269/PAKOSTEN-BAHRATAL-OTRAS-CHEVALLIER-SKROG-Praha-Subzero-25-zari-2026/ ; https://www.fobiazine.net/article/14869/tschechen-schweine-otras-chevallier-skrog-bahratal-pakosten ; https://vikendo.cz/events/the-vile-hc-punk-uk-s-cleny-varukers-broken-bones-discharge-a-dalsi-zemezluc-out-of-control-rozruch ; https://www.kabinetmuz.cz/program/2026-09-04-bajkazyl-slavi-narozky ; https://www.capeet.com/gigs_list_SK_2026.html ; https://www.mikulas.sk/kalendar-podujati/pl/sk/en/en/?event=17516 ; https://wave.rozhlas.cz/moje-zima-nikdy-nekonci-vzduchem-zasvihal-zivy-bic-kapely-pakosten-8756278
 - Čítače: 254 kapel/interpretů, 42 míst, 61 akcí, 354 zdrojových souborů; další ID band `000255`, venue `000043`, event `000062`. Produkční import nebyl proveden.
+
+
+### RozpoR – další přímé koncerty 2026
+
+- `000062` Zputnik & RozpoR – 14. 3. 2026, Kamina boat, Praha. Darkzin uvádí začátek 19:00; Festivaly.eu uvádí projekci Zputnik reels 20:15, Zputnik 21:00 a RozpoR 22:15.
+- `000063` Pivnica & RozpoR & Nä – 10. 4. 2026, 20:00, BarBar Zvolen. PUNKGEN potvrzuje všechny tři slovenské kapely.
+- `000064` Rozpor – Trnava – 11. 4. 2026, 10BAR Trnava. Archiv uvádí „a další...“, ale další jména ani přesný čas nejsou doloženy; nejsou domýšleny.
+- `000065` DIY FEST 2026 – 2.–3. 5. 2026, CESTA – Ctiborův mlýn, Tábor. Kompletní hudební line-up a časy: RozpoR, Včera bylo pozdě, 0100, Ježíšovi pivo nelej, Pakosteň, Andrew McCubbin + Henry Hugo, Repelent SS a Adolpho Tramp. Divadelní program není veden jako kapela. Repelent SS byl předem označen jako zdravotně nejistý; konečný stav nebyl ověřen. Adolpho Tramp má plánovaný slot po půlnoci 3. 5.
+- Nové profily `000255–000262`: Zputnik (CZ), Nä (SK), Včera bylo pozdě (CZ), 0100 (CZ), Ježíšovi pivo nelej (CZ/SK, původ nejednoznačný), Andrew McCubbin + Henry Hugo (AU), Repelent SS (CZ), Adolpho Tramp (CZ). Pivnica je propojena s již existujícím profilem `000058`.
+- Nová místa `000043–000046`: Kamina boat Praha (GPS 50.0934658, 14.4264247), BarBar Zvolen (GPS 48.577687, 19.1269247), 10BAR Trnava (GPS 48.381887, 17.582521) a CESTA – Ctiborův mlýn Tábor.
+- Čítače: 262 kapel/interpretů, 46 míst, 65 akcí, 370 zdrojových souborů; další ID band `000263`, venue `000047`, event `000066`. Produkční import nebyl proveden.

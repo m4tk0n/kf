@@ -1,0 +1,21 @@
+[
+  {
+    "type": "source",
+    "key": "source-band-zputnik-cz",
+    "url": "https://buyer-api.darkzin.cz/shlednute-kapely/zputnik/",
+    "domain": "darkzin.cz",
+    "title": "Zputnik – artist profile / event source",
+    "source_type": "artist_profile_or_event_listing",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "band-zputnik-cz",
+        "entity_type": "band",
+        "field_name": "name;country;genres;description;event_participation",
+        "evidence": "Zdroj potvrzuje identitu Zputnik a její účast nebo profilové údaje."
+      }
+    ],
+    "notes": "Profil je omezen na ověřitelné údaje."
+  }
+]
