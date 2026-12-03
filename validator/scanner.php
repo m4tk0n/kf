@@ -155,10 +155,11 @@ function kfv_scan(): array
             }
 
             if ($type === 'band') {
-                foreach (['name', 'country', 'genres', 'description', 'discography', 'sources'] as $field) {
+                foreach (['name', 'country', 'genres', 'description', 'sources'] as $field) {
                     if (kfv_empty($data[$field] ?? null)) kfv_add($issues, 'bands', $field === 'name' ? 'critical' : 'medium', $relative, $field, 'Kapela nemá vyplněné pole ' . $field . '.');
                 }
                 if (!is_array($data['genres'] ?? null)) kfv_add($issues, 'bands', 'high', $relative, 'genres', 'Žánry musí být pole.');
+                if (!is_array($data['discography'] ?? null)) kfv_add($issues, 'bands', 'high', $relative, 'discography', 'Diskografie musí být pole; prázdné pole je přípustné.');
                 if (!is_array($data['description'] ?? null) || empty($data['description']['text'])) kfv_add($issues, 'bands', 'high', $relative, 'description.text', 'Popis kapely musí obsahovat neprázdné description.text.');
             } elseif ($type === 'venue') {
                 foreach (['name', 'city', 'country', 'sources'] as $field) {
