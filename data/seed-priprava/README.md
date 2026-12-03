@@ -381,7 +381,6 @@ V `sources[]` uvnitř profilu je každá položka objekt s `url` a `note`. Její
 - každá zastávka musí odkazovat na existující event a jeho `tour_id` musí ukazovat zpět na ID turné;
 - každý event s vyplněným `tour_id` musí být uveden v odpovídajícím `stops[]`;
 - každý event může patřit nejvýše do jednoho turné; zastávky musí být chronologicky seřazené podle doloženého data;
-- žádný samostatný profil ani adresář `tour/` není součástí aktivního datového modelu. Historický soubor `json/_examples/tour/000000_sps-tour-2022.json` je zastaralý a nesmí být považován za platný vzor ani vstup registru. Při kontrole ukázek jej validator má označit jako deprecated fixture, nikoli podle něj odvozovat schema.
 
 ### 9.8 Globální kontroly pracovního katalogu
 
