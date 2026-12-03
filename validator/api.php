@@ -43,7 +43,7 @@ foreach ($iterator as $file) {
     }
 
     $relative = str_replace('\\', '/', substr($real, strlen($root) + 1));
-    if (preg_match('#(^|/)\\.#', $relative)) {
+    if (preg_match('#(^|/)\\.#', $relative) || preg_match('#(^|/)_examples(/|$)#', $relative)) {
         continue;
     }
 
