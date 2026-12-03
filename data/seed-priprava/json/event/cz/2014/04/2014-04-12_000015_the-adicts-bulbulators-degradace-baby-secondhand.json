@@ -1,0 +1,114 @@
+{
+  "type": "event",
+  "id": "000015",
+  "key": "event-the-adicts-bulbulators-degradace-baby-secondhand-ostrava-2014-04-12",
+  "tour_id": null,
+  "name": "The Adicts, Bulbulators, Degradace, Baby Secondhand",
+  "event_type": "concert",
+  "date": "2014-04-12",
+  "date_from": "2014-04-12",
+  "date_to": "2014-04-12",
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000015",
+  "venue_key": "venue-barrak-havlickovo-nabrezi-ostrava",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000016",
+      "band_key": "band-the-adicts-uk",
+      "name": "The Adicts",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2014-04-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000015",
+      "band_key": "band-bulbulators-pl",
+      "name": "Bulbulators",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2014-04-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000014",
+      "band_key": "band-degradace-cz",
+      "name": "Degradace",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2014-04-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2014-04-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2014-04-11",
+    "text": "Oficiální archiv klubu Barrák řadí program The Adicts (UK), Bulbulators (PL), Degradace a Baby Secondhand pod sobotu 12. 4. 2014 od 20:00. Samostatný post-event doklad skutečného odehrání zatím nebyl dohledán; stav účastí proto zůstává announced."
+  },
+  "urls": [
+    {
+      "type": "official_venue_archive",
+      "url": "https://www.barrak-club.cz/cz/historie/2014"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.barrak-club.cz/cz/historie/2014",
+      "note": "Oficiální historie klubu uvádí koncert v sobotu 12. 4. 2014 od 20:00 a program The Adicts, Bulbulators, Degradace, Baby Secondhand.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.csmusic.cz/action-22408-baby-secondhand-opava",
+      "note": "Doplňkový koncertní záznam potvrzuje Baby Secondhand jako účinkující a popisuje sestavu; uvádí datum 18. 11. 2017, nikoli tento event.",
+      "role": "secondary",
+      "supports": [
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "active",
+  "confidence": 0.95,
+  "verification_level": "official_venue_archive",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Oficiální archiv klubu dokládá zveřejněný program na 12. 4. 2014; samostatný post-event doklad skutečného odehrání zatím nebyl nalezen. Účasti kapel zůstávají ve stavu announced.",
+    "Historická adresa Barráku je vedena jako samostatné venue, nikoli jako současná provozovna na Fügnerově."
+  ]
+}
