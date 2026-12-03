@@ -1,0 +1,50 @@
+{
+  "id": "000003",
+  "type": "event",
+  "title": "S.P.S. – Jsme v hajzlu Tour 2022 – Plzeň",
+  "date": "2022-10-14",
+  "start_date": "2022-10-14",
+  "end_date": "2022-10-14",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000003",
+  "venue_name": "Bílej Medvěd",
+  "tour_id": "000001",
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000001",
+      "name": "S.P.S.",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": null,
+      "name": "S.N.A.D.",
+      "participation_status": "performed",
+      "billing": "support"
+    }
+  ],
+  "lineup_note": "S.N.A.D. a S.P.S. potvrzuje report z akce; další program není tímto zdrojem doložen.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "key": "sps-jsme-v-hajzlu-2022-official",
+      "url": "https://sps.litvinoff.cz/_novinky.html",
+      "note": "Oficiální archiv kapely: říjnové a listopadovo-prosincové zastávky turné; kapela 15.12.2022 potvrzuje dokončení turné a 14 odehraných koncertů."
+    },
+    {
+      "key": "sps-plzen-report-2022",
+      "url": "https://www.plzenskekapely.cz/fr/jsme-v-hajzlu-tour-sps-snad-bilej-medved-10-2022",
+      "note": "Dobový report potvrzuje odehrání koncertu 14.10.2022 v Bílem Medvědovi a účast S.N.A.D."
+    }
+  ]
+}
