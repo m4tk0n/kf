@@ -13,7 +13,7 @@
     "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
     "status": "active",
     "max_depth": 5,
-    "last_checkpoint": "Založen profil RozpoR (000071); přes první koncertní vazbu zapsány také Wargame (000072), Mental Tension (000073), venue Kabinet Múz (000029) a odehraný event 13.2.2026 (000043). Report potvrzuje celý line-up i časy Wargame a Mental Tension.",
+    "last_checkpoint": "Založen profil RozpoR (000071); zapsán a propojen první koncert 2.10.1999 v garážovém komplexu na Pionierskej (event 000044, bez samostatného venue profilu kvůli neurčené identitě prostoru). Přes první koncertní vazbu zapsány také Wargame (000072), Mental Tension (000073), Kabinet Múz (000029) a odehraný event 13.2.2026 (000043).",
     "completed_steps": [
       "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
       "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
@@ -24,7 +24,8 @@
       "Založen plný profil Mental Tension (000073, Trenčín, SK) s diskografií DEMO (2016), split 7-inch s Medication Time (2018) a SLON (2018).",
       "Založeno venue Kabinet Múz v Brně (000029), adresa Sukova 49/4 a GPS 49.1956153, 16.6125552.",
       "Zapsán odehraný koncert Rozpor & Adacta – Brno 2026 dne 13.2.2026 (event 000043), s kompletním line-upem Wargame, Mental Tension, Adacta a RozpoR. Report potvrzuje přibližně 140 návštěvníků, vstupné 300 Kč, start akce 20:00; Wargame začali skutečně ve 20:30, Mental Tension v 21:15. Adacta a RozpoR vystoupili, jejich skutečné časy nástupu nebyly potvrzeny.",
-      "Aktualizovány indexy slovenských kapel M a W, českých míst a českých akcí 2026; čítače nastaveny na band 73, venue 29, event 43."
+      "Aktualizovány indexy slovenských kapel M a W, českých míst a českých akcí 2026; čítače nastaveny na band 73, venue 29, event 43.",
+      "Zapsán první koncert RozpoR dne 2.10.1999 v garážovém komplexu na Pionierskej ulici v Bratislavě (event 000044); první_concert v profilu kapely propojen s datem. Přesná identita venue není doložena, St.Oi! není zahrnuta do line-upu, protože zdroj uvádí pouze její zkušebnu ve stejném komplexu."
     ],
     "next_step": "Pokračovat deduplikací koncertní historie RozpoR v roce 2026 od nejnovějších akcí: 4.9. HLUK #4, 29.8. 17 let Azylu, 25.7. Nightmare or Reality 18, 9.–11.7. Pohoda Festival, 8.5. HLUK #3 a 14.3. Zputnik & Rozpor. Poté zpracovat rok 2025 včetně akce v Bohuslavicích, Litvínově a Bratislavě; u každé akce ověřit úplný line-up, odehrání a venue a rekurzivně rozvíjet nové české/slovenské kapely do hloubky 5 hran."
   },
