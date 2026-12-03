@@ -1,0 +1,128 @@
+{
+  "type": "event",
+  "id": "000032",
+  "key": "event-tak-na-co-cekas-tour-litomerice-2022-03-18",
+  "tour_id": null,
+  "name": "Tak na co čekáš? Tour 2022 – Litoměřice",
+  "event_type": "concert",
+  "date": "2022-03-18",
+  "date_from": "2022-03-18",
+  "date_to": "2022-03-18",
+  "city": "Litoměřice",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000008",
+  "venue_key": "venue-baronka-litomerice",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000035",
+      "band_key": "band-bratislavske-dievcata-sk",
+      "name": "Bratislavské Dievčatá",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2022-03-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000029",
+      "band_key": "band-bez-sance-cz",
+      "name": "Bez Šance",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2022-03-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000030",
+      "band_key": "band-blank-out-cz",
+      "name": "Blank Out",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2022-03-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000031",
+      "band_key": "band-svindl-cz",
+      "name": "Švindl",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2022-03-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-03-18",
+    "text": "Litoměřická zastávka jarního turné Tak na co čekáš? Tour 2022. Archiv Švindl uvádí Bratislavské Dievčatá, Bez Šance a Blank Out; protože jde o archiv na profilu Švindl, je Švindl čtvrtým účinkujícím. Akce se konala v hudebním klubu Baronka. Dostupný archivní výpis neuvádí čas začátku ani vstupné."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2022"
+    },
+    {
+      "type": "official_band_history",
+      "url": "https://www.bezsance.com/o-nas/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2022",
+      "note": "Archiv minulých koncertů Švindl uvádí 18.3.2022, Baronku v Litoměřicích a další účinkující Bratislavské Dievčatá, Bez Šance a Blank Out; Švindl je účinkující kapela, jejíž archiv je zdrojem.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://www.bezsance.com/o-nas/",
+      "note": "Oficiální historie Bez Šance potvrzuje společné jarní turné 2022 s kapelami Švindl a Blank Out.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/baronka/",
+      "note": "Profil klubu potvrzuje Baronku v Litoměřicích a její adresu.",
+      "role": "secondary",
+      "supports": [
+        "venue_id"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.98,
+  "verification_level": "band_concert_archive_and_official_band_history",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Přesný čas začátku a vstupné nejsou doloženy.",
+    "Švindl je v line-upu implicitně zahrnut, protože záznam pochází z jeho archivu; seznam uvádí ostatní kapely."
+  ]
+}
