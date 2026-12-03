@@ -203,7 +203,7 @@ jobs:
               # contents have not changed since the last deployment checkpoint.
               tracked_paths = git("ls-files", "-z").decode(
                   "utf-8", "surrogateescape"
-              ).split("\\0")
+              ).split("\0")
               seed_json_paths = sorted(
                   p for p in tracked_paths
                   if p.startswith("data/seed-priprava/")
