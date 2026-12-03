@@ -1,0 +1,92 @@
+{
+  "type": "event",
+  "id": "000018",
+  "key": "event-baby-secondhand-svz-ldgc-opava-2017-03-04",
+  "tour_id": null,
+  "name": "Baby Secondhand, S.V.Z., L.D.G.C.",
+  "event_type": "concert",
+  "date": "2017-03-04",
+  "date_from": "2017-03-04",
+  "date_to": "2017-03-04",
+  "city": "Opava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000017",
+  "venue_key": "venue-klub-art-opava",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-03-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000018",
+      "band_key": "band-svz-cz",
+      "name": "S.V.Z.",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-03-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000021",
+      "band_key": "band-ldgc-cz",
+      "name": "L.D.G.C.",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2017-03-04",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2017-03-04",
+    "text": "Oficiální městský program Opavy v březnovém vydání Hlásky uvádí koncert Baby Secondhand + S.V.Z. + L.D.G.C. dne 4. 3. 2017 od 20:00 v Klubu Art. Zdroj dokládá oznámený program, nikoli samostatně skutečné odehrání."
+  },
+  "urls": [
+    {
+      "type": "official_city_program",
+      "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf#page=24"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf#page=24",
+      "note": "Oficiální městský program dokládá datum 4. 3. 2017, čas 20:00, Klub Art a celý oznámený line-up.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "unknown",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "official_city_program",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Účast je doložena oznámeným programem; post-event potvrzení zatím nebylo nalezeno."
+  ]
+}
