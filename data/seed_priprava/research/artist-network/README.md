@@ -655,3 +655,11 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - `000211` Emma-Jean Thackray (GB) – multiinstrumentalistka a producentka propojující jazz, grunge, funk a pop; pátek 10. 7., 19:00–20:00, EUrópa Stage. Alba `Yellow` (2021) a `Weirdo` (2025).
 - Založeny source záznamy, aktualizován index SK D a vytvořeny indexy DE M, CZ J a GB E. Počet profilů 211, zdrojů 306. Všechny účasti zůstávají `announced`.
 - Zdroje: https://www.pohodafestival.sk/en/artist/pohoda-drumatique30-mc-fava ; https://www.pohodafestival.sk/en/artist/jeste-jsme-se-nedohodli-koncert-pre-zogatku ; https://www.pohodafestival.sk/en/artist/fvck-kvlt-2026 ; https://www.pohodafestival.sk/en/artist/emma-jean-thackray
+
+
+### Oprava struktury profilů po rozšíření Pohody 2026
+
+- Zjištěno, že nové profily `000145–000211` byly omylem uloženy do složek podle země místo do existující struktury `json/band/<počáteční-písmeno>/`.
+- Všech `71` chybných umístění bylo opraveno přesunem blobů bez změny obsahu profilů; staré kopie v zemských složkách byly odstraněny.
+- Znovu sestaveno `89` indexů kapel ze skutečných souborů. Indexy nyní ukazují na relativní cesty `band/<letter>/<id>_<country>_<slug>.json`.
+- ID, počty kapel, zdrojů, akcí a míst se nemění. Žádný import do produkce.
