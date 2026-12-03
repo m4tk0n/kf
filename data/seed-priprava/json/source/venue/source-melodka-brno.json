@@ -1,0 +1,59 @@
+[
+  {
+    "type": "source",
+    "key": "source-melodka-official-history",
+    "url": "https://www.melodka.cz/o-klubu/",
+    "domain": "www.melodka.cz",
+    "title": "Melodka – historie klubu",
+    "source_type": "venue_profile_or_history",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-melodka-brno",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps;description",
+        "evidence": "Oficiální historie uvádí původní působiště v areálu stadionu na Kounicově a konec působení na tomto místě v roce 2023."
+      }
+    ],
+    "notes": "Zdroj použit pro lokalizaci nebo historii konkrétního venue."
+  },
+  {
+    "type": "source",
+    "key": "source-melodka-official-relocation",
+    "url": "https://www.melodka.cz/aktualita/13-04-2023-nechcem-ale-musime-se-stehovat",
+    "domain": "www.melodka.cz",
+    "title": "Nechcem, ale musíme se stěhovat – Melodka",
+    "source_type": "venue_profile_or_history",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-melodka-brno",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps;description",
+        "evidence": "Oficiální oznámení z 13.4.2023 uvádí, že klub v prosinci 2023 definitivně opustí dlouholeté prostory na Kounicově."
+      }
+    ],
+    "notes": "Zdroj použit pro lokalizaci nebo historii konkrétního venue."
+  },
+  {
+    "type": "source",
+    "key": "source-melodka-darkzin-current",
+    "url": "https://www.darkzin.cz/kluby-cesko/melodka/",
+    "domain": "www.darkzin.cz",
+    "title": "Melodka – profil klubu",
+    "source_type": "venue_profile_or_history",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-melodka-brno",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps;description",
+        "evidence": "Profil uvádí adresu Pisárecká 270/9, GPS 49.1913998, 16.5649554 a historické adresy Kounicova 685/20 do konce 2023 a Palackého třída 148 do listopadu 2025."
+      }
+    ],
+    "notes": "Zdroj použit pro lokalizaci nebo historii konkrétního venue."
+  }
+]
