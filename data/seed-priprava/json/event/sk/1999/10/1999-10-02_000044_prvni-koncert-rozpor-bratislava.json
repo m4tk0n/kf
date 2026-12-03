@@ -1,0 +1,67 @@
+{
+  "type": "event",
+  "id": "000044",
+  "key": "event-rozpor-first-concert-bratislava-1999-10-02",
+  "tour_id": null,
+  "name": "První koncert RozpoR",
+  "event_type": "concert",
+  "date": "1999-10-02",
+  "date_from": "1999-10-02",
+  "date_to": "1999-10-02",
+  "city": "Bratislava",
+  "country": "SK",
+  "country_code": "SK",
+  "venue_id": null,
+  "venue_key": null,
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000071",
+      "band_key": "band-rozpor-sk",
+      "name": "RozpoR",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "1999-10-02",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "1999-10-02",
+    "text": "První koncert kapely RozpoR se podle oficiální biografie uskutečnil 2.10.1999 v okrouhlém komplexu garáží na Pionierskej ulici v Bratislavě. V prostoru měla zkušebnu také kapela St.Oi!, ale zdroj nepotvrzuje, že by na této akci vystoupila; proto není vedena v line-upu. Přesná identita garážového prostoru ani jeho číslo popisné nejsou doloženy, samostatný profil venue proto nebyl vytvořen."
+  },
+  "urls": [
+    {
+      "type": "official_band_biography",
+      "url": "https://rozpor.sk/biografia/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rozpor.sk/biografia/",
+      "note": "Oficiální biografie výslovně uvádí první koncert RozpoR dne 2.10.1999 v okrouhlém komplexu garáží na Pionierskej ulici v Bratislavě.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "active",
+  "confidence": 0.98,
+  "verification_level": "official_band_biography",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "St.Oi! není zahrnuta jako účinkující: oficiální text pouze uvádí, že měla ve stejném komplexu zkušebnu.",
+    "Venue není samostatně založeno, protože přesná identita a adresa prostoru nejsou doloženy."
+  ]
+}
