@@ -88,6 +88,20 @@
       "status": "announced"
     },
     {
+      "id": "000094",
+      "band_key": "band-wychitawacs-sk",
+      "name": "Wychitawacs",
+      "role": "performer",
+      "order": 12,
+      "sort_order": 11,
+      "day": "2026-07-10",
+      "time_start": "05:00",
+      "time_end": "06:00",
+      "time_play": "05:00-06:00",
+      "stage": "Zlatý Bažant Stage",
+      "status": "announced"
+    },
+    {
       "id": "000087",
       "band_key": "band-hex-sk",
       "name": "Hex",
@@ -174,7 +188,7 @@
   ],
   "description": {
     "period": "2026-07-08/2026-07-11",
-    "text": "30. ročník festivalu Pohoda na letisku v Trenčíne. Festival mal samostatný extra deň 8.7.2026 a hlavný viacdňový program 9.–11.7.2026. Oficiálny program uvádza RozpoR v piatok 10.7. od 02:30 do 03:30 na EUrópa Stage. V rámci prvého priechodu line-upu boli prepojené slovenské a české kapely relevantné pre punk/rock/metalovú a príbuznú vetvu: FVCK_KVLT, Besna, Slobodná Európa, Hex, RozpoR, Dušan Vlk, Vydrapená Bužírka Punk System, P/\\ST a Edúv Syn. Zoznam kapiel v tomto zázname je zatiaľ čiastočný; ďalšie účinkujúce kapely a celý hudobný program zostávajú na doplnenie. Festival ako celok je potvrdený ako uskutočnený oficiálnym aftermovie a nezávislými reportmi. Samostatné odehranie setu RozpoR nie je zatiaľ nezávisle potvrdené: oficiálny časový program a setlist.fm uvádzajú plánovaný slot, objavilo sa aj video označené ako celý koncert, jeho obsah a pôvod však neboli spoľahlivo overené. Preto zostáva účast kapely v stave announced. Oficiálny program uvádza aj The Wilderness, samostatnú trnavskú DIY HC/punkovú kapelu Denisa Banga, v sobotu po polnoci 12.7. od 02:30 do 03:30 na EUrópa Stage. Projekt The Wilderness je samostatnou identitou od FVCK_KVLT. Oficiální páteční časová osa dále uvádí český elektronický projekt Ventolin (David Doubek) 10.7. od 17:45 do 18:45 v Aréně Slovenskej sporiteľne; profil kapely 000093 byl doplněn. Jeho účast je zatím announced, protože nebyl nalezen individuální post-event důkaz."
+    "text": "30. ročník festivalu Pohoda na letisku v Trenčíne. Festival mal samostatný extra deň 8.7.2026 a hlavný viacdňový program 9.–11.7.2026. Oficiálny program uvádza RozpoR v piatok 10.7. od 02:30 do 03:30 na EUrópa Stage. V rámci prvého priechodu line-upu boli prepojené slovenské a české kapely relevantné pre punk/rock/metalovú a príbuznú vetvu: FVCK_KVLT, Besna, Slobodná Európa, Hex, RozpoR, Dušan Vlk, Vydrapená Bužírka Punk System, P/\\ST a Edúv Syn. Zoznam kapiel v tomto zázname je zatiaľ čiastočný; ďalšie účinkujúce kapely a celý hudobný program zostávajú na doplnenie. Festival ako celok je potvrdený ako uskutočnený oficiálnym aftermovie a nezávislými reportmi. Samostatné odehranie setu RozpoR nie je zatiaľ nezávisle potvrdené: oficiálny časový program a setlist.fm uvádzajú plánovaný slot, objavilo sa aj video označené ako celý koncert, jeho obsah a pôvod však neboli spoľahlivo overené. Preto zostáva účast kapely v stave announced. Oficiálny program uvádza aj The Wilderness, samostatnú trnavskú DIY HC/punkovú kapelu Denisa Banga, v sobotu po polnoci 12.7. od 02:30 do 03:30 na EUrópa Stage. Projekt The Wilderness je samostatnou identitou od FVCK_KVLT. Oficiální páteční časová osa dále uvádí český elektronický projekt Ventolin (David Doubek) 10.7. od 17:45 do 18:45 v Aréně Slovenskej sporiteľne; profil kapely 000093 byl doplněn. Jeho účast je zatím announced, protože nebyl nalezen individuální post-event důkaz. Oficiální páteční časová osa uvádí také DJ Wychitawacs (Mário Michna) 10.7. od 05:00 do 06:00 na Zlatý Bažant Stage. Jde o sólového DJ, nikoli kapelu; profil interpreta 000094 byl založen samostatně. Účast zůstává announced."
   },
   "urls": [
     {
@@ -311,6 +325,15 @@
         "time_play",
         "stage"
       ]
+    },
+    {
+      "url": "https://www.pohodafestival.sk/en/artist/wychitawacs",
+      "note": "Oficiální profil identifikuje Wychitawacs jako DJský projekt Mária Michny a popisuje jeho působení.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "description"
+      ]
     }
   ],
   "event_status": "occurred",
@@ -324,6 +347,7 @@
     "RozpoR: plánovaný set 10.7.2026 02:30–03:30, EUrópa Stage. Video s označením Full show je kandidátsky zdroj, jeho obsah a pôvod treba overiť.",
     "Presná adresa a GPS letiska neboli potvrdené; venue má iba overený názov a mesto.",
     "The Wilderness je v časovej osi sobotného programu uvedená o 02:30–03:30; ide o kalendárny dátum 12.7.2026 po polnoci.",
-    "Ventolin: český elektronický projekt Davida Doubka, profil 000093; oficiální program potvrzuje slot 10.7. 17:45–18:45 v Aréně Slovenskej sporiteľne. Účast zůstává announced bez post-event potvrzení."
+    "Ventolin: český elektronický projekt Davida Doubka, profil 000093; oficiální program potvrzuje slot 10.7. 17:45–18:45 v Aréně Slovenskej sporiteľne. Účast zůstává announced bez post-event potvrzení.",
+    "Wychitawacs: DJ Mário Michna, pátek 10.7.2026 05:00–06:00, Zlatý Bažant Stage. Sólový DJský projekt, ne kapela; účast zůstává announced."
   ]
 }
