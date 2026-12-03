@@ -26,8 +26,14 @@
         "entity_type": "venue",
         "field_name": "name;city;address",
         "evidence": "Místo konání je uvedeno jako Lucky Pery club, Jindřichův Hradec."
+      },
+      {
+        "entity_key": "band-no-more-hiroshima-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "Archivní detail akce uvádí No More Hiroshima vedle S.P.S. v line-upu 26. 11. 2022."
       }
     ],
-    "notes": null
+    "notes": "Archivní detail uvádí No More Hiroshima jako dalšího účinkujícího; bez nezávislého post-event dokladu je jejich účast vedena jako oznámená."
   }
 ]
