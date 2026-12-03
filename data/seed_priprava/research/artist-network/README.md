@@ -405,3 +405,23 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Split *Masová onania / Problém* (2000) je přesunut do diskografie historického profilu. Chronologický rozpor mezi vznikem 2001 a vydáním 2000 zůstává otevřený; nic se nedopočítává.
 - U kapely Kibera byl odstraněn neověřený rok vzniku 2016; demo z roku 2016 dokládá aktivitu nejpozději od tohoto data, nikoli nutně založení kapely.
 - Aktuální čítače: 84 kapel, 31 míst, 47 akcí, 2 turné. Další ID: band `000085`, venue `000032`, event `000048`.
+
+
+### Pohoda Festival 2026 – první část zpracována
+
+- **Event `000048` – Pohoda Festival 2026**, 8.–11. 7. 2026, Letisko Trenčín, venue `000032`.
+- Oficiální festivalový profil potvrzuje RozpoR v pátek 10. 7. od **02:30 do 03:30 na EUrópa Stage**. Oficiální časové osy dále potvrzují účinkování:
+  - FVCK_KVLT – 8. 7., 20:15–21:00, ESET Stage
+  - Besna – 9. 7., 16:15–17:15, Aréna Slovenskej sporiteľne
+  - Slobodná Európa – 9. 7., 17:30–18:30, Zlatý Bažant Stage
+  - Hex – 10. 7., 15:15–16:15, Orange Stage
+  - Vydrapená Bužírka Punk System – 10. 7., 01:15–02:15, Café Kušnierik
+  - Dušan Vlk – 10. 7., 20:15–21:15, Aréna Slovenskej sporiteľne
+  - P/\\ST – 11. 7., 15:15–16:15, Aréna Slovenskej sporiteľne
+  - Edúv Syn – 11. 7., 01:15, Café Kušnierik
+- Nové profily: Slobodná Európa `000085`, Besna `000086`, Hex `000087`, P/\\ST `000088`, Dušan Vlk `000089`, Vydrapená Bužírka Punk System `000090`, FVCK_KVLT `000091`. Existující Edúv Syn `000068` a RozpoR `000071` byly propojeny.
+- Festival jako celek je potvrzen jako uskutečněný oficiálním aftermovie z 8. 9. 2026 a nezávislou reportáží z 13. 7. 2026. **Jednotlivé sety kapel zatím zůstávají announced**, dokud nebude dohledán post-event důkaz konkrétního vystoupení.
+- Kandidátní video RozpoR: https://www.youtube.com/watch?v=egBFcjFij-c – název uvádí celý koncert z Pohody 2026, ale původ a obsah je třeba nezávisle ověřit.
+- Event zatím obsahuje pouze vybrané CZ/SK kapely relevantní pro punk/rock/metalovou síť; **celý hudební line-up všech dnů a pódií je otevřený úkol**.
+- Zdroje: https://www.pohodafestival.sk/index.php/sk/artist/rozpor-2026 ; https://www.pohodafestival.sk/en/timeline/wednesday ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/news/pohoda-festival-2026-official-aftermovie ; https://www.protisedi.cz/reportaz-pohoda-2026/
+- Aktuální čítače: 91 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000092`, venue `000033`, event `000049`.
