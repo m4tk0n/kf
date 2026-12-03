@@ -14,8 +14,14 @@
         "entity_type": "band",
         "field_name": "name;aliases;city;country;formed;genres;discography;description",
         "evidence": "Profil dokládá Hlohovec, punk, historický název Masová Onania a nahrávky; doplňující seznam alb a roky jsou na stránce Bandzone a u prodejce Rukahore."
+      },
+      {
+        "entity_key": "band-masova-onania-sk",
+        "entity_type": "band",
+        "field_name": "name;city;country;formed;genres;discography;description;identity_id",
+        "evidence": "Tentýž zdroj popisuje veřejnou historickou etapu pod názvem Masová Onania před přejmenováním na Nekultúra; pro tuto etapu je veden samostatný profil ID 000084 se sdíleným identity_id 000074."
       }
     ],
-    "notes": "Roky některých starších alb se v různých částech Bandzone rozcházejí; profil ponechává doložené varianty v popisu."
+    "notes": "Historický název Masová Onania má samostatný profil ID 000084 se sdíleným identity_id 000074; nejde pouze o alias. Roky starších alb a chronologie vzniku zůstávají částečně rozporné."
   }
 ]
