@@ -12,7 +12,7 @@
     },
     "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
     "status": "active",
-    "max_depth": 5,
+    "max_depth": 3,
     "last_checkpoint": "Zapsány první koncerty RozpoR (1999), Rozpor & Adacta (13.2.2026), HLUK #4 (4.9.2026), 17 let Azylu (29.8.2026) a NIGHTMARE OR REALITY 18 (25.7.2026). Doplněny profily českých a slovenských kapel a dvou zahraničních účinkujících Crow Noise (MY) a Fatface (GR); foreign bands jsou evidovány bez další rekurze.",
     "completed_steps": [
       "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
@@ -37,12 +37,14 @@
       "Aktualizovány české indexy kapel K/L/N/Z, český index míst a index akcí CZ/2026; čítače nastaveny na band 81, venue 31, event 46.",
       "Založeny evidenční profily zahraničních účinkujících Crow Noise (000082, Malajsie) a Fatface (000083, Řecko); další rekurze do zahraničních kapel se neprovádí.",
       "Zapsán event NIGHTMARE OR REALITY 18 dne 25.7.2026 (000047) v Garážích Bratislava. Archiv potvrzuje začátek 18:30 a kompletní line-up Crow Noise (MAL), Right to Kill, Wargame a Fatface (GRE). Event je v archivech veden jako minulý, ale post-event report nebyl nalezen; všechny kapely zůstávají announced.",
-      "Aktualizovány indexy kapel MY/C a GR/F a index akcí SK/2026; čítače nastaveny na band 83, venue 31, event 47."
+      "Aktualizovány indexy kapel MY/C a GR/F a index akcí SK/2026; čítače nastaveny na band 83, venue 31, event 47.",
+      "Kontrola metodiky hloubky: aktivní větev RozpoR je nastavena na maximálně 3 doložené hrany podle aktuálního README. Starší větev Baby Secondhand si zachovává vlastní dřívější pokyn k 5 hranám.",
+      "Opraven stav eventů bez post-event důkazu: HLUK #4 a NIGHTMARE OR REALITY 18 zůstávají announced; jejich pozdější archivní zařazení samo o sobě nedokládá uskutečnění."
     ],
-    "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 5 hran."
+    "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran."
   },
   "last_completed": "Zapsán FFUD Fest vol. XV (Sereď, 8.–9.8.2025), doplněno 22 plných profilů kapel z line-upu a doloženy změny oproti původnímu programu. Výzkum pokračuje do hloubky 5 hran; produkční import neproveden.",
-  "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 5 hran.",
+  "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran.",
   "counts": {
     "bands": 70,
     "venues": 28,
