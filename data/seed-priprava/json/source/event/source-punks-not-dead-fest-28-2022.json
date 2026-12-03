@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "PuNk'S Not Dead Fest 28 (2022)",
+  "url": "https://www.darkzin.cz/archiv-probehlych-akci/punk-s-not-dead-fest-28-2022-/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Archiv akce uvádí datum, D club Jihlava, začátek, vstupné, kompletní skutečný program a změnu Tragedis → VPV.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000024",
+      "fields": [
+        "date",
+        "venue_id",
+        "start_time",
+        "price",
+        "lineup",
+        "status"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000006",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000007",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000021",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ]
+}
