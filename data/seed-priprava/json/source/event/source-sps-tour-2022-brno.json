@@ -1,0 +1,33 @@
+[
+  {
+    "type": "source",
+    "key": "source-sps-tour-2022-brno",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "S.P.S. – Turné Jsme v hajzlu 2022 – Brno",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-brno-2022-10-29",
+        "entity_type": "event",
+        "field_name": "date;venue_id;bands",
+        "evidence": "Archivní detail dokládá 29. 10. 2022, Melodku, začátek ve 20:00 a účast S.P.S.; line-up zahrnoval také Tragedis, Nežfaleš a Supertesla."
+      },
+      {
+        "entity_key": "band-sps-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "S.P.S. je uvedena jako účinkující."
+      },
+      {
+        "entity_key": "venue-melodka-brno",
+        "entity_type": "venue",
+        "field_name": "name;city",
+        "evidence": "Místo konání je uvedeno jako Melodka v Brně."
+      }
+    ],
+    "notes": "Úplný line-up je doložen; profily dalších účinkujících se doplní samostatně."
+  }
+]
