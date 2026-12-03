@@ -4,16 +4,20 @@
   "name": "Slash Bar",
   "city": "Karlovy Vary",
   "country": "CZ",
-  "address": null,
+  "address": "S. K. Neumanna 345/2, Karlovy Vary",
   "gps": null,
   "phone": null,
   "website_url": null,
   "email": null,
-  "description": "Místo je uvedeno v oficiálním archivu turné S.P.S. 2022. Přesná adresa a další údaje nejsou ověřeny.",
+  "description": "Hudební klub / koncertní místo. Adresa je doložena archivním detailem koncertu S.P.S. z roku 2022 nebo oficiálním profilem místa.",
   "sources": [
     {
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv uvádí 9. 12. 2022, Karlovy Vary a Slash Bar."
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-karlovy-vary/",
+      "note": "Archivní detail koncertu S.P.S. 9. 12. 2022 uvádí Slash Bar na adrese S. K. Neumanna 345/2, Karlovy Vary."
     }
   ]
 }
