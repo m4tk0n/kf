@@ -28,12 +28,14 @@ Každý uzel i každá hrana musí mít důkaz. Shoda názvu, města nebo data s
 
 ### 2.2 Covid období 2019–2022
 
-Při obecném vyhledávání koncertní historie se roky 2019–2022 dočasně vynechávají, protože pandemie vedla k rušení a přesouvání akcí. Výjimkou jsou:
-- výslovně zadané festivalové ročníky, turné nebo jednotlivé akce;
-- konkrétní historická větev, kterou uživatel výslovně určí;
-- ověřování již existujícího záznamu nebo vazby.
+Roky 2019, 2020, 2021 a 2022 jsou součástí výzkumu a eventy z těchto let se zapisují. Mají však nižší prioritu a přiměřeně nižší nároky na čas strávený dohledáváním, protože pandemie způsobila rušení, přesuny a nejasnosti v konání akcí.
 
-U oznámené, přesunuté, zrušené a skutečně odehrané akce je nutné zachovat rozdílné stavy. Zrušený event se nemaže, pokud je jeho oznámení doloženo; zaznamená se jeho zrušení nebo přesun.
+- Zapisovat dohledané a rozumně doložitelné koncerty, festivaly, line-upy a vazby na kapely a místa.
+- Pokud je účast doložena plakátem nebo oznámením, uložit ji jako plánovanou (`announced`); bez dalšího důkazu ji neoznačovat jako skutečně odehranou (`performed`).
+- Nejasné datum, místo, line-up nebo skutečné konání ponechat jako neověřené či částečně známé a nejistotu popsat ve zdroji nebo poznámce. Nic nedoplňovat odhadem.
+- Pokud se údaj nepodaří ověřit v přiměřeném čase, zaznamenat dosavadní výsledek a otevřenou otázku a pokračovat dál. Nezasekávat výzkumnou větev dlouhým pátráním po jednotlivé nejasné akci.
+- Přednost mají doložené vazby mezi kapelami, akcemi, festivaly a místy; úplnost každého detailu z covidních let není podmínkou dokončení větve.
+- U oznámené, přesunuté, zrušené a skutečně odehrané akce vždy zachovat rozdílné stavy. Zrušený event se nemaže, pokud je jeho oznámení doloženo; zaznamená se jeho zrušení nebo přesun.
 
 ### 2.3 Rozhodnutí o zařazení
 
