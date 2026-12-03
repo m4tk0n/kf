@@ -6,17 +6,29 @@
   "city": "Praha",
   "country": "CZ",
   "country_code": "CZ",
-  "address": "Národní 116/20, Praha, Česko",
-  "gps": null,
-  "urls": [],
+  "address": "Národní 116/20, 110 00 Praha 1, Česko",
+  "gps": {
+    "lat": 50.0820111,
+    "lon": 14.4184177
+  },
+  "urls": [
+    {
+      "type": "website",
+      "url": "https://www.rockcafe.cz/"
+    }
+  ],
   "description": {
     "period": null,
-    "text": "Hudební prostor uvedený jako místo zastávky turné S.P.S. dne 2022-10-21. Adresa je doložena archivním záznamem."
+    "text": "Hudební klub v centru Prahy na Národní třídě."
   },
   "sources": [
     {
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-praha/",
       "note": "Zdroj dokládá Rock Café jako místo zastávky S.P.S. v Praha dne 2022-10-21."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/rock-cafe/",
+      "note": "Profil klubu uvádí adresu Národní 116/20 a GPS 50.0820111, 14.4184177."
     }
   ]
 }
