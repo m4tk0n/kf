@@ -236,7 +236,7 @@ Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Všechny JSON soubor
 - `band/**`, `venue/**`, `event/**`: jednotlivé profily; povinný `type` odpovídající adresáři a šestimístné textové `id`.
 - `source/{band,event,venue}/**`: důkazní záznamy; `type` odpovídá hlavnímu typu zdroje, obsahují `title`, `url`, `domain`, `reliability`, `note` a `links[]`; nemají vlastní `id`.
 - `index/indexb_*.json`, `index/indexv_*.json`, `index/indexe_*.json`: typové indexy s `type`, `items[]` a položkami `id` + `file`; event index navíc obsahuje `country_code` a číselný `year`.
-- `index/indext.json`: JSON pole turné; každá položka má pouze `id`, `name` a `stops[]`. Samostatné soubory entit turné v adresáři `tour/` nejsou součástí aktuálního formátu.
+- `index/indext.json`: JSON pole turné; každá položka má pouze `id`, `name` a `stops[]`.
 
 Ukázkové profily používají ID `000000`, vyhrazené pouze ukázkám. Indexy používají platná nenulová ukázková ID a relativní cesty ve stejném formátu jako ostré indexy; indexové ukázky se nezapočítávají do ostrého katalogu a validator je kontroluje strukturálně, nikoli jako živé odkazy do ostrých dat. Ukázkový event obsahuje kompletní doložený line-up. V žádném JSON záznamu se nepoužívá `key`, `venue_key`, `band_key` ani `entity_key`; všechny vazby se vyjadřují výhradně šestimístnými ID. Struktura ukázek a ostrých souborů musí zůstat shodná.
 
