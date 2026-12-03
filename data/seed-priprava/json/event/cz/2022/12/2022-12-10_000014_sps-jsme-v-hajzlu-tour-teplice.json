@@ -34,6 +34,16 @@
       "key": "sps-jsme-v-hajzlu-2022-official",
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv kapely uvádí tuto zastávku; závěrečná zpráva kapely potvrzuje odehrání 14 koncertů turné."
+    },
+    {
+      "key": "sps-teplice-darkzin-2022",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-teplice/",
+      "note": "Detail KNAK uvádí 16.12.2022 a začátek 20:00; termín je v rozporu s oficiálním archivem."
     }
-  ]
+  ],
+  "date_conflict": {
+    "official_archive_date": "2022-12-10",
+    "secondary_event_detail_date": "2022-12-16",
+    "note": "Oficiální archiv S.P.S. uvádí 10.12.2022; detail Darkzin uvádí 16.12.2022, KNAK, začátek 20:00. Zatím zachován oficiální termín a nepřidává se duplicitní zastávka."
+  }
 }
