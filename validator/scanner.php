@@ -21,6 +21,7 @@ function kfv_empty(mixed $value): bool
 function kfv_date_valid(mixed $value): bool
 {
     if (!is_string($value)) return false;
+    if (preg_match('/^xxxx-xx-xx$/i', $value)) return true;
     if (preg_match('/^\d{4}-xx-xx$/i', $value)) return true;
     if (preg_match('/^(\d{4})-(\d{2})-xx$/i', $value, $m)) {
         return (int)$m[2] >= 1 && (int)$m[2] <= 12;
@@ -90,7 +91,7 @@ function kfv_scan(): array
 
             $records[] = ['type' => $type, 'id' => $id, 'file' => $relative, 'data' => $data];
             $filenameId = null;
-            if ($type === 'event' && preg_match('/^\d{4}-(?:\d{2}|xx)-(?:\d{2}|xx)_(\d{6})_/', basename($relative), $m)) {
+            if ($type === 'event' && preg_match('/^(?:\d{4}|xxxx)-(?:\d{2}|xx)-(?:\d{2}|xx)_(\d{6})_/', basename($relative), $m)) {
                 $filenameId = $m[1];
             } elseif (in_array($type, ['band', 'venue'], true) && preg_match('/^(\d{6})_/', basename($relative), $m)) {
                 $filenameId = $m[1];
