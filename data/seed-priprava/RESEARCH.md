@@ -235,12 +235,11 @@ Checkpoint aktualizovat v `status.json` jako poslední soubor po dokončení a v
 - Přerušení běhu nesmí znamenat ztrátu výsledků: po každé ověřené dávce se uloží entity, vazby, zdroje a checkpoint. `status.json` se zapisuje jako poslední soubor dávky.
 - Výzkumné větve jsou datové pracovní jednotky, nikoli samostatné Git větve. Standardně se pracuje na Git větvi `main`, pokud uživatel neurčí jinak.
 
-## 12. Zacházení se starým úložištěm a mazáním JSON
+## 12. Bezpečnost pracovního úložiště
 
-- Nové autoritativní úložiště je `data/seed-priprava/`. Pravidla, metodika, checkpointy a nové výzkumné výsledky se od této chvíle zapisují sem.
-- Používá se výhradně úložiště `data/seed-priprava/`.
-- Před odstraněním starých JSON se musí ověřit, že potřebné profily, eventy, venue, turné, vazby, source záznamy, indexy, čítače a výzkumné checkpointy byly buď bezpečně migrovány do nového úložiště, nebo uživatel výslovně rozhodl, že je nechce zachovat.
-- Mazání starých JSON je samostatná destruktivní operace. Samotné uložení této metodiky ani zahájení nové práce není souhlasem k mazání. Bez výslovného pokynu se nic ve starém úložišti nemaže, nepřesouvá ani nepřepisuje.
-- Před schváleným mazáním musí vzniknout kontrolní soupis dotčených cest a počtů, záloha nebo jiná uživatelem schválená možnost obnovy a porovnání migrovaných dat. Mazat lze až po předložení výsledku kontroly a potvrzení uživatelem.
+- Veškerý výzkum a všechny pracovní JSON záznamy se ukládají do `data/seed-priprava/` podle aktuální struktury v `README.md`.
+- Existující katalogové profily, source záznamy, indexy a čítače se nesmějí mazat ani přepisovat jen kvůli nejistotě, duplicitě nebo dokončení výzkumné větve.
+- Před každou změnou ověř identitu záznamu, jeho vazby, zdroje, indexové položky a přidělená ID.
+- Opravy prováděj jako konzistentní dávku. Po každé dávce ověř syntaxi JSON, vzájemné reference, indexy a čítače; `status.json` aktualizuj jako poslední.
+- Pracovní checkpoint lze upravit při pokračování větve, ale zachovej všechny dosud platné výsledky, otevřené otázky a konkrétní další krok.
 - Produkční databáze zůstává mimo tento proces. Žádný seed JSON se automaticky neimportuje do produkce.
-
