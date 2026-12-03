@@ -4,7 +4,7 @@
   "workspace": "data/seed-priprava",
   "active_branch": null,
   "last_completed": null,
-  "next_step": "Pracovní katalog byl uživatelem vymazán. Začít novou výzkumnou větev podle aktuální metodiky; před prvním zápisem zkontrolovat prázdné indexy a použít nové cesty kapel band/<iso2>/<letter-or-#>/<slug>_<id>.json. První ostrá ID začínají 000001.",
+  "next_step": "Veškerý předchozí výzkum, pracovní záznamy, zdrojové dávky a ukázkové entity byly odstraněny. Začít zcela novou větev pouze podle nového zadání; první ostrá ID začínají 000001.",
   "counts": {
     "bands": 0,
     "venues": 0,
@@ -20,9 +20,10 @@
   },
   "production_import": false,
   "notes": [
-    "Na pokyn uživatele byl pracovní katalog seed JSON resetován; dosavadní entity a source záznamy se nepovažují za existující.",
+    "Na výslovný pokyn uživatele byl kompletně resetován předchozí výzkum; žádné entity, zdrojové záznamy, rozpracované větve ani checkpointy se nepřebírají.",
+    "Odstraněny byly také staré výzkumné dávky install/seed_research/*.jsonl a všechny historické/ukázkové entity v json/_examples/.",
     "Čítače všech katalogových entit jsou vynulovány; první nové ID v každém typu bude 000001.",
-    "Indexy se znovu vytvoří až při založení prvních nových entit; prázdné/odstraněné indexy se nepředstírají jako existující.",
+    "Indexy se vytvoří až při založení prvních nových entit; prázdné/odstraněné indexy se nepředstírají jako existující.",
     "Evidence turné bude výhradně v json/index/indext.json; json/tour/_tour.json se nikdy nepoužije ani nevytvoří.",
     "Kapely se ukládají do json/band/<iso2>/<letter-or-#>/<slug>_<id>.json.",
     "Produkční import nebyl proveden a zůstává zakázán."

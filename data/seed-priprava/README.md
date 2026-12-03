@@ -39,16 +39,9 @@ data/seed-priprava/
     │   ├── band/
     │   ├── venue/
     │   └── event/
-    └── _examples/
-        ├── band/
-        ├── venue/
-        ├── event/
-        ├── tour/
-        ├── source/
-        └── index/
 ```
 
-Ukázky jsou oddělené v `json/_examples/`. Nikdy se nezapočítávají do ostrých indexů, čítačů ani počtu entit.
+Po resetu nezůstávají v pracovním úložišti žádné historické profily ani ukázkové entity. Datové formáty jsou popsány přímo v této metodice; první ostré záznamy začínají ID `000001`.
 
 ## 2. ID – jednotné pravidlo
 
@@ -233,6 +226,6 @@ Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity
 - Neprovádět produkční import, synchronizaci ani mazání produkčních dat.
 - Staré umístění `data/seed_priprava/` a starší dokumenty nemaž automaticky. Případné odstranění je samostatný krok až po ověření úplnosti nového úložiště a výslovném pokynu uživatele.
 
-## 9. Ukázkové soubory
+## 9. Metodika
 
-Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Vzorové profily jsou v `json/_examples/`. Jsou vytvořené z existujících doložených údajů (S.P.S., Melodka, zastávka SPS tour 29. 10. 2022), ale jejich ID `000000` a umístění pod `_examples` znamenají, že nejsou skutečnými záznamy. Ukázkový event záměrně demonstruje jednu vazbu Band–Event; při ostrém zápisu se musí doplnit celý doložený line-up.
+Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. V pracovním katalogu nejsou po resetu žádné historické ani ukázkové entity. První nová data se zakládají až na základě nového zadání a ověřených zdrojů.

@@ -27,7 +27,7 @@ Každý záznam musí být dohledatelný ke zdroji. Každá vazba musí být dol
 - U českých a slovenských prioritních kapel se dohledávají také jejich koncerty v zahraničí, včetně zahraničního místa konání.
 - Zahraniční kapely se evidují jako účinkující, pokud jsou doložené v programu zařazené české nebo slovenské akce/festivalu, případně v jiné výslovně zahrnuté akci.
 - Samostatná koncertní historie zahraničních kapel se v této výzkumné větvi nerozšiřuje.
-- Zahraniční místa se nově zařazují, pokud na nich vystoupila česká nebo slovenská kapela spadající do rozsahu výzkumu. Již doložená zahraniční místa z dřívějších větví se zachovávají.
+- Zahraniční místa se zařazují pouze na základě nově ověřených vazeb v aktuální výzkumné větvi. Po resetu se nepřebírají žádné entity ani výsledky z dřívějších větví.
 - Zahraniční kapela ani zahraniční místo se nezařadí jen proto, že se objevilo ve výsledcích vyhledávání. Musí existovat konkrétní vazba na akci v rozsahu výzkumu.
 
 ### 2.2 Žánrové priority
@@ -97,7 +97,7 @@ Vazba Event–Venue se nesmí vytvořit jen podle města, názvu pořadatele neb
 - Pokud je znám pouze rok prvního koncertu, nepřipojuj ke kapele akce z předchozích let. Pokud je doloženo přesné datum prvního koncertu, žádná dřívější akce nesmí být přiřazena bez nového důkazu, že šlo o jinou fázi téže identity.
 - Shodný název, podobný žánr ani historická zmínka samy o sobě nedokládají kontinuitu. Historické kapely se stejným nebo podobným názvem musí zůstat oddělené, dokud není kontinuita prokázána.
 - Pokud je event doložen pro jiné účinkující, ponech jej v databázi; odmítni pouze chybnou vazbu konkrétní kapely.
-- Příklad: současný pražský Fosgen 00514 vznikl na přelomu 2022/2023 a první koncerty jsou uváděny od roku 2023. K této identitě proto nelze přiřadit koncerty před rokem 2023. Polský SOS Fosgen / Der Sos Fosgen z Otwocku a pražský jmenovec zmíněný v tisku roku 1987 jsou samostatné historické stopy.
+- Příklad časové kontroly: pokud je u kapely doložen vznik nebo první koncert až v určitém roce, nelze k ní přiřadit eventy z předchozích let bez samostatného důkazu kontinuity jiné identity.
 
 ### Evidence oznámených akcí
 
