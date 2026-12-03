@@ -4,16 +4,20 @@
   "name": "MC Fabrika",
   "city": "České Budějovice",
   "country": "CZ",
-  "address": null,
+  "address": "Jeronýmova 6, 370 01 České Budějovice",
   "gps": null,
   "phone": null,
-  "website_url": null,
-  "email": null,
-  "description": "Název místa je uveden v oficiálním archivu turné S.P.S. 2022. Přesná adresa, provozovatel a případné historické změny zatím nejsou ověřeny.",
+  "website_url": "https://www.mcfabrika.cz/",
+  "email": "produkce@mcfabrika.cz",
+  "description": "Hudební klub / koncertní místo. Adresa je doložena archivním detailem koncertu nebo oficiálním profilem místa.",
   "sources": [
     {
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv S.P.S. uvádí 2022-11-19, České Budějovice a místo MC Fabrika jako zastávku turné."
+    },
+    {
+      "url": "https://www.mcfabrika.cz/",
+      "note": "Oficiální web MC Fabrika uvádí adresu Jeronýmova 6, České Budějovice a produkční e-mail."
     }
   ]
 }
