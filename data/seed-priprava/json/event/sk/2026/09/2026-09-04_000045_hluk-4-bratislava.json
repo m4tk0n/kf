@@ -85,7 +85,7 @@
   ],
   "description": {
     "period": "2026-09-04",
-    "text": "HLUK #4 se konal 4.9.2026 od 18:00 v prostoru Garáže Bratislava pod Prístavným mostem, Prístavná 9. Vstupné bylo podle přehledu Citylife 10 €. Zdroje se rozcházejí v druhé kapele programu: původní oznámení na Ajdnes uvádí RozpoR, Nekultúru, Zlobu a Right to Kill (https://www.ajdnes.sk/hluk-4--rozpor---nekultura---zloba---right-to-kill/bratislava/159257). Pozdější přehledy Citylife, Capeet a Hapsy uvádějí místo Nekultúry Muníciu (https://www.citylife.sk/koncert/hluk-koncerty-na-garazach; https://www.capeet.com/gigs_list_SK_2026.html; https://hapsy.co/o/rozpor-247). Hapsy zachovává v textu popisu původní zmínku o Nekultúře, ale název akce už obsahuje Muníciu. Zatím není dostupný post-event report ani jiný důkaz, který by určil, zda Nekultúra nakonec nevystoupila, zda Municia nastoupila jako náhrada, nebo zda obě kapely vystoupily. Důvod případné změny není doložen. Proto jsou obě varianty zachovány jako oznámené a žádná kapela není označena jako potvrzeně odehraná či neodehraná."
+    "text": "HLUK #4 byl oznámen na 4.9.2026 od 18:00 v prostoru Garáže Bratislava pod Prístavným mostem, Prístavná 9. Vstupné bylo podle přehledu Citylife 10 €. Zdroje se rozcházejí v druhé kapele programu: původní oznámení na Ajdnes uvádí RozpoR, Nekultúru, Zlobu a Right to Kill (https://www.ajdnes.sk/hluk-4--rozpor---nekultura---zloba---right-to-kill/bratislava/159257). Pozdější přehledy Citylife, Capeet a Hapsy uvádějí místo Nekultúry Muníciu (https://www.citylife.sk/koncert/hluk-koncerty-na-garazach; https://www.capeet.com/gigs_list_SK_2026.html; https://hapsy.co/o/rozpor-247). Hapsy zachovává v textu popisu původní zmínku o Nekultúře, ale název akce už obsahuje Muníciu. Zatím není dostupný post-event report ani jiný důkaz, který by určil, zda Nekultúra nakonec nevystoupila, zda Municia nastoupila jako náhrada, nebo zda obě kapely vystoupily. Důvod případné změny není doložen. Proto jsou obě varianty zachovány jako oznámené a žádná kapela není označena jako potvrzeně odehraná či neodehraná."
   },
   "urls": [
     {
@@ -165,15 +165,16 @@
       ]
     }
   ],
-  "event_status": "occurred",
+  "event_status": "announced",
   "status": "active",
   "confidence": 0.92,
-  "verification_level": "multi_source_event_archive_with_conflicting_lineups",
+  "verification_level": "multi_source_event_listing_with_conflicting_lineups_no_post_event_confirmation",
   "checked_at": "2026-12-03",
   "notes": [
     "Původní oznámení a pozdější archivy uvádějí odlišnou druhou kapelu: Nekultúra versus Municia.",
     "Důvod rozdílu, skutečný stav obou vystoupení a případná náhrada nejsou doloženy; obě vazby zůstávají announced.",
     "RozpoR, Zloba a Right to Kill jsou uvedeni ve všech dostupných variantách, ale bez post-event reportu nejsou jednotlivá vystoupení potvrzena.",
-    "Event je v archivech označen jako minulý; samotný program však nelze považovat za potvrzení odehrání jednotlivých kapel."
+    "Event je v archivech označen jako minulý; samotný program však nelze považovat za potvrzení odehrání jednotlivých kapel.",
+    "Event status zůstává announced: archivní záznamy po datu akce samy o sobě nedokládají její uskutečnění."
   ]
 }
