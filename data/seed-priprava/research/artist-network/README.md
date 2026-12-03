@@ -4,7 +4,7 @@
 - Root: S.P.S. – Jsme v hajzlu Tour 2022
 - Root band ID: `000001`
 - Tour ID: `000001`
-- Requested depth: 5 edges (one-time user-authorized extension of the default 3-edge methodology)
+- Requested depth: 3 edges
 - Status: active
 
 ## Completed
@@ -37,8 +37,8 @@
 - Verify ETERNAL FIRE identity, country and discography before assigning a band ID.
 - Resolve Plzeň venue conflict between Bílej Medvěd and Klub Watt.
 - Resolve Teplice date conflict (10 vs 16 December) without creating a duplicate unless a separate concert is proven.
-- Continue recursion through the newly discovered Czech/Slovak priority bands and their documented events/venues up to five edges.
+- Continue recursion through newly discovered Czech/Slovak priority bands and their documented events/venues up to three edges.
 - Check historical venue addresses for 2022 separately from current venue addresses.
 
 ## Next step
-Continue the 5-edge branch from newly discovered lineup participants and verify the remaining event programs. Keep all work under `data/seed-priprava/`; do not import anything into production.
+Continue the 3-edge branch from newly discovered lineup participants and verify the remaining event programs. Keep all work under `data/seed-priprava/`; do not import anything into production.
