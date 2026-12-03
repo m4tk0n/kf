@@ -23,13 +23,13 @@
       "billing": null
     },
     {
-      "band_id": null,
+      "band_id": "000002",
       "name": "S.N.A.D.",
       "participation_status": "performed",
       "billing": "support"
     }
   ],
-  "lineup_note": "S.N.A.D. a S.P.S. potvrzuje report z akce; další program není tímto zdrojem doložen.",
+  "lineup_note": "Dobový report potvrzuje odehrání S.N.A.D. a S.P.S.; úplný další program není doložen. Místo je sporné: report uvádí Bílej Medvěd, detail Darkzinu Klub Watt.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -45,6 +45,11 @@
       "key": "sps-plzen-report-2022",
       "url": "https://www.plzenskekapely.cz/fr/jsme-v-hajzlu-tour-sps-snad-bilej-medved-10-2022",
       "note": "Dobový report potvrzuje odehrání koncertu 14.10.2022 v Bílem Medvědovi a účast S.N.A.D."
+    },
+    {
+      "key": "sps-plzen-darkzin-venue-2022",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-plzen/",
+      "note": "Nezávislý detail uvádí Klub Watt, Americká 14; v rozporu s reportem Bílej Medvěd."
     }
   ]
 }
