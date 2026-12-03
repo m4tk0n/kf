@@ -25,6 +25,10 @@ $clearFilterSession = (string)($_GET['clear_filter_session'] ?? '') === '1';
 <script src="<?= e(asset('js/filters.js')) ?>" defer></script>
 <script src="<?= e(asset('js/app.js')) ?>" defer></script>
 <?php if (($path ?? '') === 'seed/test'): ?><script src="<?= e(asset('js/seed-test.js')) ?>" defer></script><?php endif; ?>
+<?php if (($path ?? '') === 'seed/validator'): ?>
+<link rel="stylesheet" href="<?= e(asset('css/validator.css')) ?>">
+<script src="<?= e(asset('js/validator.js')) ?>" defer></script>
+<?php endif; ?>
 <?php if ($isList): ?>
 <script src="<?= e(asset('js/list.js')) ?>" defer></script>
 <script src="<?= e(asset('js/pager.js')) ?>" defer></script>
