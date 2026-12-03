@@ -1,0 +1,142 @@
+{
+  "type": "event",
+  "id": "000039",
+  "key": "event-sonic-riot-stalin-letna-praha-2023-07-18",
+  "tour_id": null,
+  "name": "Sonic Riot",
+  "event_type": "concert",
+  "date": "2023-07-18",
+  "date_from": "2023-07-18",
+  "date_to": "2023-07-18",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000026",
+  "venue_key": "venue-stalin-letna-praha",
+  "price": null,
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": null,
+      "band_key": null,
+      "name": "Prime Regime",
+      "country": "CO",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2023-07-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": null,
+      "band_key": null,
+      "name": "Eastern Syndrome",
+      "country": "DE",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2023-07-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000038",
+      "band_key": "band-moral-hangover-cz",
+      "name": "Moral Hangover",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2023-07-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000042",
+      "band_key": "band-slavery-cz",
+      "name": "Slavery",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2023-07-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": null,
+      "band_key": null,
+      "name": "Ravedigger (Cirkus Alien)",
+      "role": "afterparty",
+      "order": 5,
+      "sort_order": 4,
+      "day": "2023-07-18",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2023-07-18",
+    "text": "Večer v duchu starého punku, crustu a hardcoru v kulturním centru Stalin Letná. Oficiální stránka uvádí koncertní program Prime Regime (Kolumbie), Eastern Syndrome (Berlín), Moral Hangover (Brno) a Slavery (Praha); po koncertní části následovala afterparty s Ravedigger (Cirkus Alien). Začátek byl v 19:00. Přesné časy setů ani vstupné nejsou doloženy."
+  },
+  "urls": [
+    {
+      "type": "official_event",
+      "url": "https://www.stalinletna.cz/events/sonic-riot"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://prague.eu/cs/objevujte/stalin-letna/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.stalinletna.cz/events/sonic-riot",
+      "note": "Oficiální stránka akce uvádí Sonic Riot dne 18.7.2023 od 19:00 v Praze 7 na Letné, line-up Prime Regime, Eastern Syndrome, Moral Hangover a Slavery a afterparty Ravedigger (Cirkus Alien).",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://prague.eu/cs/objevujte/stalin-letna/",
+      "note": "Prague City Tourism potvrzuje Stalin Letná jako venkovní kulturní centrum pod Metronomem v Letenských sadech, Praha 7.",
+      "role": "primary",
+      "supports": [
+        "venue_id"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/slavery",
+      "note": "Profil kapely potvrzuje pražský původ a crust-punkový žánr Slavery.",
+      "role": "secondary",
+      "supports": [
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "active",
+  "confidence": 0.98,
+  "verification_level": "official_venue_event_page",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Prime Regime (CO) a Eastern Syndrome (DE) jsou zahraniční účinkující; jejich koncertní historie se v této větvi nerekurzuje.",
+    "Ravedigger (Cirkus Alien) je uveden pouze jako afterparty, nikoli jako koncertní kapela.",
+    "Pořadí uvedené na stránce není potvrzeným pořadím vystoupení."
+  ]
+}
