@@ -3,7 +3,7 @@
   "id": "000001",
   "name": "S.P.S.",
   "short_name": "SPS",
-  "full_name": null,
+  "full_name": "Snížená pracovní schopnost",
   "aliases": [
     "SPS"
   ],
@@ -18,7 +18,7 @@
     "punk rock"
   ],
   "description": {
-    "text": "Pražská punková kapela založená v roce 1988. Původní sestavu tvořili Zdeněk Růžička (zpěv, kytara), Jiří Šebek (basa) a Karel Zelenka (bicí). V roce 1989 Zelenku vystřídal Vilda (Megawatt); v roce 1990 kapela vystupovala v sestavě Růžička, Kuba a Vilda. V roce 1991 se za bicí vrátil Karel Zelenka, později přišel druhý kytarista Jerry. Po rozpadu v návaznosti na personální změny se skupina v roce 2002 vrátila na festivalu v Trutnově v sestavě Růžička, Jerry, David Rieger a Dodo. V lednu 2004 přišli Skleník a Territory. Oficiální profil uvádí současnou sestavu: Zdeněk Růžička (kytara, zpěv; v kapele od 1988), Jan Sklenář (basa, zpěv; od 2003), Petr Čepelák (od 2020) a Marek Vácha (od 2023). Historie a personální vývoj jsou převzaty z oficiálního profilu; podrobnější role některých členů nejsou v něm uvedeny."
+    "text": "Pražská punková skupina založená v roce 1988 bývalými členy skupiny Defekt. Původní sestavu tvořili Zdeněk Růžička (zpěv, kytara), Jiří Šebek (basa) a Karel Zelenka (bicí). V roce 1989 K. Zelenku vystřídal Vilda Reiner (Megawatt); v roce 1990 kapela vystupovala v sestavě Růžička, Petr Kuba a Vilda. V roce 1991 se za bicí vrátil Karel Zelenka. V roce 1993 přišel druhý kytarista Jaromír Machek (Jerry/Nosferatu). Po vydání desky God Save the President a personálních změnách se kapela v roce 1995 rozpadla. V roce 2002 se vrátila na festivalu v Trutnově v sestavě Zdeněk Růžička, Jerry, David Rieger a Dodo. V lednu 2004 přišli Jan Sklenář (Skleník) a David Šrýtr (Territory). Další historické členy uvádějí hudební databáze: Aleš Mrštík, Petr Holeček a Petr Landsinger. Současný oficiální profil uvádí Zdeňka Růžičku (kytara, zpěv; od 1988), Jana Sklenáře (basa, zpěv; od 2003), Petra Čepeláka (od 2020) a Marka Váchu (od 2023). Rok nástupu Jana Sklenáře se v oficiálních podkladech liší: profil člena uvádí 2003, chronologický text historie leden 2004; rozpor je zachován."
   },
   "discography": [
     {
@@ -46,6 +46,12 @@
       "reissue": null
     },
     {
+      "year": 1993,
+      "title": "The Great Terasy Schweine",
+      "format": "EP",
+      "reissue": null
+    },
+    {
       "year": 1995,
       "title": "God Save the President",
       "format": "album",
@@ -59,7 +65,7 @@
     },
     {
       "year": 2003,
-      "title": "LIVE 2003",
+      "title": "Live 2003",
       "format": "live album",
       "reissue": null
     },
@@ -80,10 +86,16 @@
       "title": "Útěk z reality",
       "format": "album",
       "reissue": null
+    },
+    {
+      "year": 2020,
+      "title": "Adios, kamarádi pankáči",
+      "format": "album",
+      "reissue": null
     }
   ],
   "web_url": "https://sps.litvinoff.cz/",
-  "bandzone_url": null,
+  "bandzone_url": "https://bandzone.cz/sps",
   "spotify_url": null,
   "instagram_url": null,
   "youtube_url": null,
@@ -96,11 +108,23 @@
   "sources": [
     {
       "url": "https://sps.litvinoff.cz/_kapela.html",
-      "note": "Oficiální profil dokládá vznik, město původu, historický vývoj, uvedenou sestavu a diskografické položky."
+      "note": "Oficiální profil dokládá vznik, město původu, historický vývoj, členy aktuální sestavy a jejich roky nástupu."
     },
     {
-      "url": "https://sps.litvinoff.cz/_novinky.html",
-      "note": "Oficiální archiv dokládá účast S.P.S. na turné Jsme v hajzlu 2022 a jeho 14 odehraných koncertech."
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002761&task=record.record_detail",
+      "note": "Český hudební slovník potvrzuje plný název Snížená pracovní schopnost, vznik v Praze v roce 1988 a počátky kapely."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=1460-SPS",
+      "note": "Nezávislá databáze dokládá historické obsazení v jednotlivých obdobích a část diskografie."
+    },
+    {
+      "url": "https://www.projektpunk.cz/online/SPS",
+      "note": "Encyklopedie československé alternativní scény eviduje dochované nahrávky Odplata, Epidemie, Jsme v hajzlu, Podivný dědictví a God Save the President."
+    },
+    {
+      "url": "https://musicbrainz.org/artist/e169abba-9a9c-4a8f-8004-bf607ec9e2f1",
+      "note": "Hudební databáze dokládá pozdější vydání Adios, kamarádi pankáči (2020) a další diskografické položky."
     }
   ],
   "identity_id": "000001"
