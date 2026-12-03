@@ -198,6 +198,35 @@ jobs:
                   else:
                       uploads, deletions = parse_changes(deployed, target)
 
+              # Always reconcile the complete seed-preparation JSON set.
+              # This repairs files missing on the server even when their Git
+              # contents have not changed since the last deployment checkpoint.
+              tracked_paths = git("ls-files", "-z").decode(
+                  "utf-8", "surrogateescape"
+              ).split("\\0")
+              seed_json_paths = sorted(
+                  p for p in tracked_paths
+                  if p.startswith("data/seed-priprava/")
+                  and p.endswith(".json")
+                  and not is_excluded(p)
+              )
+              missing_or_different = []
+              for path in seed_json_paths:
+                  with open(path, "rb") as local:
+                      local_data = local.read()
+                  try:
+                      remote_data = read_remote(path)
+                  except ftplib.error_perm as exc:
+                      if not str(exc).startswith("550"):
+                          raise
+                      remote_data = None
+                  if remote_data != local_data:
+                      missing_or_different.append(path)
+
+              uploads = sorted(set(uploads) | set(missing_or_different))
+              print(f"Seed JSON files checked: {len(seed_json_paths)}")
+              print(f"Seed JSON files needing upload: {len(missing_or_different)}")
+
               print(f"Target commit: {target}")
               print(f"Files to upload: {len(uploads)}")
               print(f"Files to delete: {len(deletions)}")
