@@ -1,0 +1,107 @@
+{
+  "type": "event",
+  "id": "000038",
+  "key": "event-moral-hangover-mizerie-release-brno-2024-04-05",
+  "tour_id": null,
+  "name": "Moral Hangover – křest EP Mizérie + Interpunkce + Altercation + Industry",
+  "event_type": "concert",
+  "date": "2024-04-05",
+  "date_from": "2024-04-05",
+  "date_to": "2024-04-05",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000025",
+  "venue_key": "venue-vegalite-brno",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000038",
+      "band_key": "band-moral-hangover-cz",
+      "name": "Moral Hangover",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2024-04-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000041",
+      "band_key": "band-interpunkce-cz",
+      "name": "Interpunkce",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2024-04-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000040",
+      "band_key": "band-altercation-cz",
+      "name": "Altercation",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2024-04-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": null,
+      "band_key": null,
+      "name": "Industry",
+      "country": "DE",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2024-04-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2024-04-05",
+    "text": "Křest EP Mizérie brněnské hardcore-punkové kapely Moral Hangover ve Vegalité. Archiv proběhlých akcí uvádí 5.4.2024, začátek ve 20:00 a line-up Moral Hangover, Interpunkce, Altercation a Industry (DE). Industry je zahraniční účinkující a v této větvi se její koncertní historie nerozvíjí."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://post.darkzin.cz/archiv-probehlych-akci/moral-hangover-krest-ep-mizerie-interpunkce-altercation-industry-de-/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://post.darkzin.cz/archiv-probehlych-akci/moral-hangover-krest-ep-mizerie-interpunkce-altercation-industry-de-/",
+      "note": "Archiv proběhlých akcí uvádí 5.4.2024, Vegalité, Slovákova 10, Brno, začátek 20:00 a line-up Moral Hangover, Interpunkce, Altercation a Industry (DE).",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "time_start",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "active",
+  "confidence": 0.96,
+  "verification_level": "archived_event_listing",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Vstupné a přesné časy jednotlivých setů nejsou doloženy.",
+    "Industry (DE) se nerekurzuje."
+  ]
+}
