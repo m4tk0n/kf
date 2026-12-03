@@ -13,7 +13,7 @@
     "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
     "status": "active",
     "max_depth": 5,
-    "last_checkpoint": "RozpoR větev rozšířena na 4 hrany: nové koncerty 000051–000056 zachycují další akce kapel Remdik, Saprophyte, Rumaska, Munícia a dalších; přidány nové profily 000221–000244 a místa Collosseum, Stromoradie, Furmanka, Nové Korzo a Na Kuši. Zrušení VBPS & Saprophyte 3. 12. 2026 doloženo úrazem člena VBPS; nový termín se přesouvá do 2027, Saprophyte nebude součástí přesunuté akce. U Fotbal proti rasismu 2026 je Lakka označena jako odpadlá a Zlobivý holky uvedeny ve finálním programu.",
+    "last_checkpoint": "Pátá hrana RozpoR sítě dosažena. Z hloubky 4 byly přidány koncerty hloubky 5: 000057 (Pakosteň), 000058 (Rozruch), 000059 (Zlobivý holky), 000060 a 000061 (The Plan C). Doplněny profily Otras, Chevallier Skrog, Bahratal, The Vile, Zeměžluč, Strachkvas, Causa Motiva, DℲ, Odtál Potál 161 a The Blots. Opravena identita Pakosteň: česká kapela z Prahy, nikoli slovenská; přemístěn profil a opraveny indexy i vazby.",
     "completed_steps": [
       "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
       "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
@@ -64,24 +64,25 @@
       "Pohoda 2026 doplněna o MC FAVA (000208; host), Ještě jsme se nedohodli (000209; koncert pro Lenku Zogatovou), Denis Bango hrá Fvck_Kvlt (000210; samostatný klavírní koncert místo nesprávného obecného záznamu FVCK_KvLT) a Emma-Jean Thackray (000211).",
       "Strukturální oprava seedu: 71 nových profilů přesunuto z chybných složek podle země do požadovaných složek podle počátečního písmene; všech 89 indexů kapel znovu sestaveno z reálných profilových souborů. ID a počty beze změny.",
       "Přidány dvě trenčínské benefiční události na 5. 12. 2026 a profil místa Klub Lúč (000033). Původní Mikulášsky benefit pre ultras Ľvov (000049) je cancelled; důvod není v archivu uveden. Nový Mikulášsky benefit pre kamarátov z Ľvova (000050) je veden samostatně jako announced, se sedmičlennou sestavou. Přímá náhradní vazba není pořadatelem výslovně potvrzena; stejný termín a místo jsou doloženy profilem klubu.",
-      "Přidány dvě trenčínské benefiční události na 5. 12. 2026 a profil místa Klub Lúč (000033). Původní Mikulášsky benefit pre ultras Ľvov (000049) je cancelled; důvod není v archivu uveden. Nový Mikulášsky benefit pre kamarátov z Ľvova (000050) je veden samostatně jako announced, se sedmičlennou sestavou. Přímá náhradní vazba není pořadatelem výslovně potvrzena; stejný termín a místo jsou doloženy profilem klubu.",
-      "RozpoR větev rozšířena na 4 hrany: nové koncerty 000051–000056 zachycují další akce kapel Remdik, Saprophyte, Rumaska, Munícia a dalších; přidány nové profily 000221–000244 a místa Collosseum, Stromoradie, Furmanka, Nové Korzo a Na Kuši. Zrušení VBPS & Saprophyte 3. 12. 2026 doloženo úrazem člena VBPS; nový termín se přesouvá do 2027, Saprophyte nebude součástí přesunuté akce. U Fotbal proti rasismu 2026 je Lakka označena jako odpadlá a Zlobivý holky uvedeny ve finálním programu."
+      "RozpoR větev rozšířena na 4 hrany: nové koncerty 000051–000056 zachycují další akce kapel Remdik, Saprophyte, Rumaska, Munícia a dalších; přidány nové profily 000221–000244 a místa Collosseum, Stromoradie, Furmanka, Nové Korzo a Na Kuši. Zrušení VBPS & Saprophyte 3. 12. 2026 doloženo úrazem člena VBPS; nový termín se přesouvá do 2027, Saprophyte nebude součástí přesunuté akce. U Fotbal proti rasismu 2026 je Lakka označena jako odpadlá a Zlobivý holky uvedeny ve finálním programu.",
+      "Pátá hrana RozpoR sítě dosažena. Z hloubky 4 byly přidány koncerty hloubky 5: 000057 (Pakosteň), 000058 (Rozruch), 000059 (Zlobivý holky), 000060 a 000061 (The Plan C). Doplněny profily Otras, Chevallier Skrog, Bahratal, The Vile, Zeměžluč, Strachkvas, Causa Motiva, DℲ, Odtál Potál 161 a The Blots. Opravena identita Pakosteň: česká kapela z Prahy, nikoli slovenská; přemístěn profil a opraveny indexy i vazby."
     ],
-    "next_step": "Dokončit 5. hranu RozpoR sítě: pokračovat z hloubky 4 přes nové české/slovenské kapely Pakosteň, Rozruch, 29. August, The Plan C, Punkreas, RRor, Zločin, Temný Rudo, Zlobivý holky a další. Dohledat jejich další koncerty a co-kapely; zahraniční Plastika, PΞB, Drużyna, Beritan a Denim pouze evidovat bez rekurze. Neopakovat existující eventy."
+    "next_step": "Pokračovat dalšími větvemi RozpoR sítě, ale nepřekračovat hloubku 5. Rozšířit zejména Crossczech, Adacta, Munícia, Saprophyte, Rumaska, Punkreas, RRor a Zločin; vyhledat jejich další CZ/SK koncerty a místa. Neopakovat eventy 000043–000061 ani již evidované profily.",
+    "depth_reached": 5
   },
-  "last_completed": "RozpoR větev rozšířena na 4 hrany: nové koncerty 000051–000056 zachycují další akce kapel Remdik, Saprophyte, Rumaska, Munícia a dalších; přidány nové profily 000221–000244 a místa Collosseum, Stromoradie, Furmanka, Nové Korzo a Na Kuši. Zrušení VBPS & Saprophyte 3. 12. 2026 doloženo úrazem člena VBPS; nový termín se přesouvá do 2027, Saprophyte nebude součástí přesunuté akce. U Fotbal proti rasismu 2026 je Lakka označena jako odpadlá a Zlobivý holky uvedeny ve finálním programu.",
-  "next_step": "Dokončit 5. hranu RozpoR sítě: pokračovat z hloubky 4 přes nové české/slovenské kapely Pakosteň, Rozruch, 29. August, The Plan C, Punkreas, RRor, Zločin, Temný Rudo, Zlobivý holky a další. Dohledat jejich další koncerty a co-kapely; zahraniční Plastika, PΞB, Drużyna, Beritan a Denim pouze evidovat bez rekurze. Neopakovat existující eventy.",
+  "last_completed": "Pátá hrana RozpoR sítě dosažena. Z hloubky 4 byly přidány koncerty hloubky 5: 000057 (Pakosteň), 000058 (Rozruch), 000059 (Zlobivý holky), 000060 a 000061 (The Plan C). Doplněny profily Otras, Chevallier Skrog, Bahratal, The Vile, Zeměžluč, Strachkvas, Causa Motiva, DℲ, Odtál Potál 161 a The Blots. Opravena identita Pakosteň: česká kapela z Prahy, nikoli slovenská; přemístěn profil a opraveny indexy i vazby.",
+  "next_step": "Pokračovat dalšími větvemi RozpoR sítě, ale nepřekračovat hloubku 5. Rozšířit zejména Crossczech, Adacta, Munícia, Saprophyte, Rumaska, Punkreas, RRor a Zločin; vyhledat jejich další CZ/SK koncerty a místa. Neopakovat eventy 000043–000061 ani již evidované profily.",
   "counts": {
-    "bands": 244,
-    "venues": 38,
-    "events": 56,
+    "bands": 254,
+    "venues": 42,
+    "events": 61,
     "tours": 2,
-    "sources": 353
+    "sources": 354
   },
   "next_ids": {
-    "band": "000245",
-    "venue": "000039",
-    "event": "000057",
+    "band": "000255",
+    "venue": "000043",
+    "event": "000062",
     "tour": "000003"
   },
   "production_import": false,
