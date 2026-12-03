@@ -118,7 +118,7 @@ Source soubory jsou rozdělené podle hlavní entity, kterou zdrojový soubor do
 - `source/venue/source-<slug>.json`
 - `source/event/source-<slug>.json`
 
-Source záznam je objekt bez `id` a bez `key`; identifikuje jej umístění souboru a URL. Obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`. Každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a pole `fields[]`. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s `url` a `note`.
+Source záznam je objekt bez `id` a bez `key`; identifikuje jej umístění souboru a URL. Obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`. Každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a pole `fields[]`. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s `url` a `note`. Tyto reference mohou obsahovat více bibliografických URL; neznamenají povinnost vytvářet samostatný source JSON pro každou URL. Samostatný source soubor zakládej jen pro ucelený důkazní záznam, který potřebuje vlastní `title`, `reliability`, `note` a konkrétní `links[]`.
 
 ## 4. Indexy
 
