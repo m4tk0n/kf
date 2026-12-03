@@ -1,0 +1,45 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-moral-hangover-mizerie-release-2024",
+    "url": "https://post.darkzin.cz/archiv-probehlych-akci/moral-hangover-krest-ep-mizerie-interpunkce-altercation-industry-de-/",
+    "domain": "darkzin.cz",
+    "title": "Moral Hangover – křest EP Mizérie, 5. 4. 2024",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-moral-hangover-mizerie-release-brno-2024-04-05",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;bands;event_status",
+        "evidence": "Archiv uvádí datum, Vegalité, začátek 20:00 a čtyři účinkující."
+      },
+      {
+        "entity_key": "band-moral-hangover-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Moral Hangover je hlavní kapelou a pořadatelem křtu EP Mizérie."
+      },
+      {
+        "entity_key": "band-interpunkce-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Interpunkce je výslovně uvedena v line-upu."
+      },
+      {
+        "entity_key": "band-altercation-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Altercation je výslovně uvedena v line-upu."
+      },
+      {
+        "entity_key": "venue-vegalite-brno",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv uvádí Vegalité, Slovákova 10, Brno jako místo konání."
+      }
+    ],
+    "notes": "Industry (DE) je zahraniční účinkující; profil se v této větvi nezakládá."
+  }
+]
