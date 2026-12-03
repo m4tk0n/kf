@@ -239,3 +239,186 @@ Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Všechny JSON soubor
 - `index/indext.json`: JSON pole turné; každá položka má pouze `id`, `name` a `stops[]`. Samostatné soubory entit turné v adresáři `tour/` nejsou součástí aktuálního formátu.
 
 Ukázkové profily používají ID `000000`, vyhrazené pouze ukázkám. Indexy používají platná nenulová ukázková ID a relativní cesty ve stejném formátu jako ostré indexy; indexové ukázky se nezapočítávají do ostrého katalogu a validator je kontroluje strukturálně, nikoli jako živé odkazy do ostrých dat. Ukázkový event obsahuje kompletní doložený line-up. V žádném JSON záznamu se nepoužívá `key`, `venue_key`, `band_key` ani `entity_key`; všechny vazby se vyjadřují výhradně šestimístnými ID. Struktura ukázek a ostrých souborů musí zůstat shodná.
+
+### 9.1 Účel a režimy validatoru
+
+Validator má pracovat se dvěma oddělenými režimy:
+
+1. **Kontrola ukázkových souborů** – načte pouze `json/_examples/`, ověří syntaxi JSON, strukturu, datové typy, povinné klíče, povolené hodnoty, názvy souborů a lokální pravidla jednotlivých typů. Ukázky jsou testovací fixtures, nikoli součást katalogu. Jejich ID ani cesty se nesmějí započítat do ostrých statistik, čítačů nebo indexů.
+2. **Kontrola pracovního katalogu** – načte ostré soubory v `json/band/`, `json/venue/`, `json/event/`, `json/source/` a registry v `json/index/`; navíc načte kořenové `counters.json` a `status.json`. V tomto režimu provede i všechny globální kontroly odkazů, jedinečnosti, indexů, čítačů a vzájemných vazeb.
+
+Režimy neslučovat. Kontrola příkladů nesmí přidávat ani opravovat ostrá data. Validator je pouze kontrolní nástroj: nesmí automaticky přepisovat, přejmenovávat, přesouvat ani mazat JSON soubory, měnit ID, doplňovat odhadnuté hodnoty, aktualizovat čítače nebo importovat cokoli do produkce. Opravy vypíše jako konkrétní chyby s cestou, JSON cestou/klíčem a vysvětlením.
+
+### 9.2 Společná pravidla JSON
+
+- Každý soubor musí být validní UTF-8 JSON bez duplicitních názvů klíčů. Kořenový typ musí odpovídat typu souboru: profil/source/index je objekt; `index/indext.json` je pole objektů turné.
+- JSON nesmí obsahovat komentáře, trailing comma, neplatné escape sekvence ani další text před/za kořenovou hodnotou.
+- Klíče jsou case-sensitive. Validator nesmí potichu převádět názvy klíčů, typy hodnot ani formáty.
+- Pole `key`, `band_key`, `venue_key`, `event_key`, `tour_key` a `entity_key` jsou zakázaná všude včetně vnořených objektů a polí. Vazby používají výhradně ID.
+- ID je vždy řetězec přesně šesti číslic. Číselná hodnota, kratší řetězec, delší řetězec ani prázdná hodnota nejsou platné. `000000` je dovoleno jen v ukázkových profilech a ukázkových vazbách; v ostrém katalogu je zakázáno.
+- Validator má rozlišovat povinné klíče od hodnot, které smějí být `null`. Pokud je klíč součástí úplné struktury typu, nesmí být vynechán jen proto, že údaj není známý. `null` není totéž co prázdný řetězec, `[]` nebo chybějící klíč.
+- Neznámé nebo nepodporované klíče mají být ve výchozím přísném režimu hlášeny jako schema chyba. Pokud je třeba rozšířit datový model, nejprve se upraví example a tento README; validator se pak přizpůsobí novému kontraktu. Výjimkou mohou být pouze výslovně povolená rozšíření popsaná níže.
+
+### 9.3 Profil kapely – `type: "band"`
+
+Soubor leží v `band/<iso2>/<letter-or-#>/<id>_<slug>.json`. Kořen je objekt a obsahuje úplnou sadu těchto klíčů:
+
+| Klíč | Datový typ | Pravidlo |
+|---|---|---|
+| `type` | string | přesně `band` |
+| `id` | string | šestimístné ID |
+| `identity_id` | string | šestimístné ID identity |
+| `name` | string | neprázdný kanonický název |
+| `short_name` | string nebo null | krátký název |
+| `full_name` | string nebo null | plný název |
+| `aliases` | array of strings | aliasy bez prázdných položek a duplicit |
+| `country` | string nebo null | ISO 3166-1 alpha-2, v příkladu `CZ` |
+| `city` | string nebo null | město původu |
+| `formed_year` | integer nebo null | čtyřmístný rok |
+| `active_since` | integer nebo null | rok začátku aktuální doložené aktivity |
+| `end_year` | integer nebo null | rok definitivního ukončení |
+| `status` | string | `active`, `inactive`, `hiatus` nebo `disbanded` |
+| `genres` | array of strings | žánry |
+| `description` | object | obsahuje neprázdný nebo věcně doplnitelný textový klíč `text` |
+| `discography` | array of objects | každá položka má přesně `year`, `title`, `format`, `reissue` |
+| `web_url`, `bandzone_url`, `spotify_url`, `instagram_url`, `youtube_url`, `bandcamp_url`, `discogs_url`, `facebook_url` | string nebo null | URL profilu |
+| `email`, `phone`, `logo_url` | string nebo null | kontakt / URL loga |
+| `sources` | array of objects | každá položka obsahuje `url` a `note` |
+
+`identity_id` musí být přítomno i tehdy, když kapela nemá doloženou návaznost na jiný název; v takovém případě se rovná `id`. Validator kontroluje formát ID, ale nesmí sám rozhodovat o historické identitě kapely. Pole `members` je zakázané. Členové a historie sestavy patří do `description.text`.
+
+Roky musí být celé čtyřmístné hodnoty nebo `null`; pokud je `end_year` vyplněno, nesmí být dříve než `formed_year` ani `active_since`. Pro stav `disbanded` se očekává doložený konečný rok, pokud je znám; pro ostatní stavy není `end_year` automaticky dopočítáván. Validator má kontrolovat logické rozpory, ale nesmí odhadovat chybějící roky.
+
+Každá položka `discography[]` má právě čtyři klíče: `year` (integer), `title` (neprázdný string), `format` (string) a `reissue` (boolean). Duplicitní vydání se kontrolují alespoň kombinací roku, názvu, formátu a reedice.
+
+### 9.4 Profil venue – `type: "venue"`
+
+Soubor leží v `venue/<iso2>/<id>_<slug>.json`. Povinná úplná sada klíčů:
+
+| Klíč | Datový typ | Pravidlo |
+|---|---|---|
+| `type` | string | přesně `venue` |
+| `id` | string | šestimístné ID |
+| `name` | string | neprázdný název místa |
+| `city` | string nebo null | město |
+| `country` | string nebo null | ISO 3166-1 alpha-2 |
+| `address` | string nebo null | ověřená adresa |
+| `gps` | object nebo null | pokud je objekt, obsahuje číselné `latitude` a `longitude` |
+| `phone`, `website_url`, `email` | string nebo null | kontakt |
+| `description` | string nebo null | historie, provoz a historické adresy |
+| `sources` | array of objects | každá položka obsahuje `url` a `note` |
+
+Souřadnice musí být číselné a v rozsahu latitude -90 až 90 a longitude -180 až 180. Nesmí se přijmout textové souřadnice ani GPS odvozené od středu města. Validator kontroluje syntaxi a rozsahy, nikoli geografickou pravdivost adresy.
+
+### 9.5 Profil event – `type: "event"`
+
+Soubor leží v `event/<iso2>/<yyyy>/<mm>/<date>_<id>_<slug>.json`, případně ve složce `#` podle pravidel výše. Úplná sada klíčů:
+
+| Klíč | Datový typ | Pravidlo |
+|---|---|---|
+| `type` | string | přesně `event` |
+| `id` | string | šestimístné ID |
+| `title` | string | neprázdný název akce |
+| `date` | string nebo null | datum `YYYY-MM-DD`, pokud je přesně známo |
+| `start_date`, `end_date` | string nebo null | datum `YYYY-MM-DD`; u vícedenní akce začátek a konec |
+| `country` | string nebo null | ISO 3166-1 alpha-2 |
+| `city` | string nebo null | město konání |
+| `venue_id` | string nebo null | šestimístné ID venue |
+| `venue_name` | string nebo null | název místa jako čitelná informace |
+| `tour_id` | string nebo null | šestimístné ID turné |
+| `event_type` | string | typ akce, např. `concert` nebo `festival` |
+| `status` | string | stav akce, např. `performed` |
+| `start_time`, `end_time` | string nebo null | čas `HH:MM` |
+| `price` | string nebo null | původní text ceny |
+| `lineup` | array of objects | účinkující v doloženém pořadí |
+| `lineup_note` | string nebo null | vysvětlení programu a jeho doložení |
+| `website_url`, `facebook_url`, `email`, `phone`, `poster_url` | string nebo null | kontakty a odkazy |
+| `sources` | array of objects | každá položka obsahuje `url` a `note` |
+
+Každá položka `lineup[]` obsahuje `band_id` (šestimístný string nebo null), `name` (neprázdný string), `participation_status` (string) a `billing` (kladné celé číslo nebo null). Pořadí položek v poli je zachováno; pokud je `billing` vyplněno, nesmí být duplicitní v rámci stejného programu. `band_id: null` je přípustné, pokud kapela zatím nemá vlastní profil; její jméno se přesto zachová. Validator nesmí kapelu automaticky zakládat ani párovat pouze podle názvu.
+
+Datumové řetězce musí být skutečná kalendářní data. Pokud jsou známy `date` i `start_date`, musí souhlasit. `end_date` nesmí být před `start_date`. Čas má formát 24hodinového `HH:MM`. U neznámé části data se v hodnotě používá `null`, nikoli text `xx`; `xx` patří pouze do názvu souboru a cesty.
+
+### 9.6 Source – důkazní záznam
+
+Source soubor leží v `source/<band|venue|event>/source-<slug>.json`. Kořen je objekt a obsahuje:
+
+| Klíč | Datový typ | Pravidlo |
+|---|---|---|
+| `type` | string | přesně `band`, `venue` nebo `event`; odpovídá složce |
+| `title` | string | neprázdný název zdroje |
+| `url` | string | absolutní HTTP(S) URL |
+| `domain` | string | doména odpovídající URL |
+| `reliability` | string | `primary` nebo `secondary` |
+| `note` | string | konkrétně uvádí, co zdroj dokládá |
+| `links` | array of objects | jedna či více vazeb na doložené entity |
+
+Každá položka `links[]` má přesně `entity_type` (`band`, `venue` nebo `event`), `id` (šestimístný string) a `fields` (neprázdné pole názvů polí/vazeb, které zdroj podporuje). Zdroj může dokládat více entit; nevytváří se jeho kopie pro každou z nich. Typ cílové entity nemusí být stejný jako typ v kořenovém `type`, například eventový zdroj může doložit také kapelu a venue. Cílové ID se v ostrém katalogu musí dohledat v odpovídajícím katalogu.
+
+V `sources[]` uvnitř profilu je každá položka objekt s `url` a `note`. Její URL musí odpovídat některému samostatnému source souboru, který danou entitu uvádí v `links[]`; validator má tuto vazbu kontrolovat oběma směry. Pokud je v profilu zdrojový odkaz, ale neexistuje odpovídající source soubor nebo source neodkazuje zpět na dané ID, jde o chybu konzistence.
+
+### 9.7 Indexy a turné – přesné kontroly
+
+**Index kapel** `index/indexb_<iso2>_<letter-or-#>.json`:
+- kořenový objekt: `type: "band_index"`, `country_code` (dvoupísmenný kód velkými písmeny), `letter` (malé písmeno a–z nebo `#`), `items[]`;
+- každá položka má přesně `id` a `file`;
+- cílový profil musí být band, jeho `id` se musí shodovat a země i písmeno musí odpovídat indexu i umístění souboru.
+
+**Index venue** `index/indexv_<iso2>.json`:
+- kořenový objekt: `type: "venue_index"`, `country_code`, `items[]`;
+- každá položka má přesně `id` a `file`;
+- cílový profil musí být venue se shodným ID a zemí.
+
+**Index event** `index/indexe_<iso2>_<yyyy>.json`:
+- kořenový objekt: `type: "event_index"`, `country_code`, celočíselný `year`, `items[]`;
+- každá položka má přesně `id` a `file`;
+- cílový profil musí být event se shodným ID, zemí a rokem začátku akce; rok v názvu indexu, v poli `year`, v cestě a v datu souboru musí být konzistentní.
+
+**Registr turné** `index/indext.json`:
+- kořen je JSON pole, nikoli objekt;
+- každý objekt turné má přesně tři klíče: `id` (šestimístný string), `name` (neprázdný string), `stops` (pole šestimístných ID eventů);
+- ID turné jsou jedinečná, názvy a ID zastávek nesmějí být prázdné; zastávka se v jednom turné nesmí opakovat;
+- každá zastávka musí odkazovat na existující event a jeho `tour_id` musí ukazovat zpět na ID turné;
+- každý event s vyplněným `tour_id` musí být uveden v odpovídajícím `stops[]`;
+- každý event může patřit nejvýše do jednoho turné; zastávky musí být chronologicky seřazené podle doloženého data;
+- žádný samostatný profil ani adresář `tour/` není součástí aktivního datového modelu. Historický soubor `json/_examples/tour/000000_sps-tour-2022.json` je zastaralý a nesmí být považován za platný vzor ani vstup registru. Při kontrole ukázek jej validator má označit jako deprecated fixture, nikoli podle něj odvozovat schema.
+
+### 9.8 Globální kontroly pracovního katalogu
+
+V ostrém režimu validator provede alespoň tyto kontroly:
+
+1. **Úplnost a typy:** všechny profilové a source soubory odpovídají výše uvedeným klíčům a typům; žádné nepovolené klíče, zejména žádné varianty `key`.
+2. **ID:** ID je platné, jedinečné v rámci svého typu a nikdy není `000000`. Stejné ID u různých typů je povoleno.
+3. **Cesty:** název souboru, složky, ISO2, písmeno, měsíc, rok a slug odpovídají obsahu profilu. Cesty v indexech jsou relativní ke kořeni `json/`, nesmějí obsahovat absolutní cestu, `..` ani odkaz mimo pracovní adresář.
+4. **Indexy oběma směry:** každý profil kapely, venue a event je uveden právě v jednom správném typovém indexu; každá položka indexu vede na existující profil správného typu se shodným ID. Žádné duplicitní ID ani duplicitní cesty v rámci typu.
+5. **Vazby event–venue:** nenulové `venue_id` odkazuje na existující venue. Pokud je současně vyplněno `venue_name`, má odpovídat názvu odkazovaného místa; případný historický název/adresa se řeší v popisu a zdrojích, nikoli automatickým přepsáním.
+6. **Vazby event–band:** každé nenulové `lineup[].band_id` odkazuje na existující band. Opakované ID v jednom line-upu se hlásí jako duplicita, pokud není v datech výslovně zdůvodněno.
+7. **Vazby event–tour:** `tour_id` a `stops[]` jsou obousměrně konzistentní podle pravidel výše.
+8. **Vazby source:** každý source `links[]` cíl existuje; každá reference `sources[]` v profilu má odpovídající source záznam a source odkazuje zpět.
+9. **Čítače:** kořenový `counters.json` obsahuje nezáporné celočíselné hodnoty pro `band`, `venue`, `event`, `tour`; každý čítač je alespoň tak vysoký jako nejvyšší přidělené ostré ID daného typu. Čítač se automaticky nemění.
+10. **Checkpoint:** `status.json` musí být validní JSON objekt a nesmí uvádět, že proběhl produkční import, pokud k němu nedošlo. Validator má kontrolovat přítomnost dohodnutých stavových klíčů až podle aktuálního příkladu `status.json`; nemá si vymýšlet nové povinné názvy polí.
+11. **Zdroje a důkazy:** každá položka `sources[]` a každý source `links[]` má neprázdné vysvětlení / seznam podporovaných polí. Validator kontroluje formát a interní propojení, nikoli sémantickou pravdivost obsahu webové stránky.
+12. **Duplicitní entity:** hlásit podezřelé duplicity názvů, aliasů, URL, adres, dat a line-upů jako varování k lidskému posouzení. Nikdy automaticky neslučovat ani nemazat.
+
+### 9.9 Výstup validatoru
+
+Každý nález má obsahovat:
+- úroveň `ERROR`, `WARNING` nebo `INFO`;
+- relativní cestu souboru od `data/seed-priprava/`;
+- konkrétní JSON cestu, například `lineup[2].band_id` nebo `sources[0].url`;
+- kód chyby, například `INVALID_ID`, `MISSING_REQUIRED_FIELD`, `INDEX_TARGET_MISSING`, `BROKEN_EVENT_BAND_LINK`;
+- stručný popis očekávané a nalezené hodnoty;
+- návrh bezpečné ruční opravy, pokud je zřejmý.
+
+Na konci vypíše souhrn: počet kontrolovaných souborů podle typu, počet chyb, varování a informačních nálezů, seznam neindexovaných profilů, osiřelých indexových položek a nevyřešených vazeb. Výstup musí rozlišit chyby blokující validaci od varování vyžadujících lidskou kontrolu. Validator nesmí při chybě skončit bez souhrnu ani potichu přeskočit nečitelný soubor.
+
+### 9.10 Co validator nesmí dělat
+
+- Nesmí zapisovat do souborů, opravovat chyby automaticky ani generovat nové profily.
+- Nesmí měnit `counters.json`, `status.json`, indexy ani source záznamy.
+- Nesmí slučovat entity podle shody názvu, aliasu nebo URL.
+- Nesmí přidělovat nebo přečíslovávat ID.
+- Nesmí považovat ukázkové soubory za ostrá data ani je importovat.
+- Nesmí spouštět produkční import, synchronizaci serveru ani mazání dat.
+- Nesmí používat `key` ani jakoukoli variantu tohoto pole.
+
