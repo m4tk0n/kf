@@ -1,11 +1,11 @@
 /* rules.js – run(): parsování souborů a všechny kontroly (README kap. 9). Pouze čtení. */
 function run(){
 FI=[];RECS=[];R=[];
-const add=(r,sev,code,jp,msg,hint='')=>FI.push({sev,code,file:r?r.path:'(katalog)',jp,msg,hint,et:r?r.et:'other'});
+const add=(r,sev,code,jp,msg,hint='')=>FI.push({sev,code,file:r?r.path:'(server)',jp,msg,hint,et:r?r.et:'other'});
 const chk=(r,o,sp,b='')=>{const J=k=>b?b+'.'+k:k;
 for(const k in sp){if(!(k in o)){add(r,'ERROR','MISSING_REQUIRED_FIELD',J(k),'Chybí povinný klíč '+k+' (typ: '+D[sp[k]]+')','Doplň klíč, neznámá hodnota je null');continue}
 if(!T[sp[k]](o[k]))add(r,'ERROR','WRONG_TYPE',J(k),'Očekáváno: '+D[sp[k]]+', nalezeno: '+String(JSON.stringify(o[k])).slice(0,50))}
-for(const k in o)if(!(k in sp))add(r,'ERROR',k=='members'?'FORBIDDEN_KEY':'UNKNOWN_KEY',J(k),'Nepovolený klíč '+k,k=='members'?'Členy patří do description.text':'Odstraň klíč nebo uprav README a ukázky')};
+for(const k in o)if(!(k in sp))add(r,'ERROR',k=='members'?'FORBIDDEN_KEY':'UNKNOWN_KEY',J(k),'Nepovolený klíč '+k,k=='members'?'Členy patří do description.text':'Odstraň klíč nebo uprav datové schéma')};
 const forb=(r,o,b='')=>{if(o&&typeof o=='object')for(const k in o){const j=b?b+'.'+k:k;if(FORB.test(k))add(r,'ERROR','FORBIDDEN_KEY',j,'Zakázaný klíč '+k,'Vazby se vyjadřují jen ID');forb(r,o[k],j)}};
 const ents={band:{},venue:{},event:{}},srcs=[],idx=[],tours=[],byP={},cnt={},tmap={};
 for(const w of RAW){const s=w.rp.split('/');
