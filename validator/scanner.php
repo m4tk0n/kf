@@ -141,7 +141,6 @@ function kfv_scan(): array
 
     // Kontrola vazeb Event -> kapely / místo a chronologie.
     $eventBandIds = [];
-    $venueEventIds = [];
     foreach ($entities['event'] as $eventId => $entry) {
         $event = $entry['data'];
         $file = $entry['file'];
@@ -161,7 +160,6 @@ function kfv_scan(): array
             if (!isset($entities['venue'][$venueId])) {
                 kfv_add($issues, 'links', 'high', $file, 'venue_id', 'Odkaz na neexistující místo ID ' . $venueId . '.');
             } else {
-                $venueEventIds[$venueId][] = $eventId;
             }
         }
         $bands = $event['bands'] ?? [];
@@ -176,10 +174,6 @@ function kfv_scan(): array
             } else {
                 $eventBandIds[$bandId][] = $eventId;
             }
-        }
-        $tourId = trim((string)($event['tour_id'] ?? ''));
-        if ($tourId !== '' && !in_array($tourId, $tourIds ?? [], true)) {
-            // Tour IDs are checked after loading the sole indext.json file.
         }
     }
 
