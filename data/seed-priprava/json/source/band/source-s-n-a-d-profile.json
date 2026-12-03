@@ -1,0 +1,24 @@
+{
+  "key": "snad-band-profile",
+  "type": "band",
+  "title": "S.N.A.D. – profil a diskografie",
+  "url": "https://bandzone.cz/snad",
+  "domain": "bandzone.cz",
+  "reliability": "secondary",
+  "note": "Původ ve Pcherách, punkový žánr a rok vzniku 1997; diskografie doplněna z Bandzone a ČS Music.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000002",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    }
+  ]
+}
