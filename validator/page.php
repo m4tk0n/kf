@@ -1,5 +1,5 @@
 <?php
-// templates/seed_validator.php
+// validator/page.php
 /** @var array $validator */
 $validator = is_array($validator ?? null) ? $validator : [];
 $issues = (array)($validator['issues'] ?? []);
@@ -10,7 +10,7 @@ $severityOrder = ['critical' => 0, 'high' => 1, 'medium' => 2, 'low' => 3];
 usort($issues, static fn(array $a, array $b): int => ($severityOrder[$a['severity']] ?? 9) <=> ($severityOrder[$b['severity']] ?? 9));
 ?>
 <section class="card seed-tool validator-tool" data-seed-validator>
-  <?php require __DIR__ . '/seed_nav.php'; ?>
+  <?php require KF_ROOT . '/templates/seed_nav.php'; ?>
   <div class="validator-head">
     <h1><?= e(t('seed.menu.validator')) ?> <span class="muted">v0.1</span></h1>
     <span class="muted"><?= e((string)($validator['scanned_at'] ?? '')) ?></span>

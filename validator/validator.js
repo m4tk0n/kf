@@ -1,4 +1,4 @@
-// assets/js/validator.js – okamžité filtrování již načtených nálezů
+// validator/validator.js – okamžité filtrování již načtených nálezů
 (() => {
   const root = document.querySelector('[data-seed-validator]');
   if (!root) return;

@@ -1,5 +1,6 @@
 # Seed Validator v0.1
 
+- All validator-specific PHP, CSS and JavaScript files live only in `/validator/` (`controller.php`, `scanner.php`, `page.php`, `validator.css`, `validator.js`).
 - Entry point: the existing guarded route `/seed/validator`.
 - Access: only the real, active user with ID 2, enforced by `seed_admin_guard()`.
 - Data root: `data/seed-priprava/json/`.

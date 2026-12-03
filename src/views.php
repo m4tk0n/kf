@@ -17,7 +17,9 @@ function render(string $tpl, array $vars = []): string
     if (!preg_match('/^[a-z_]+$/', $tpl)) {
         throw new InvalidArgumentException('Neplatný název šablony.');
     }
-    $file = abs_path((string)cfg('paths.templates')) . '/' . $tpl . '.php';
+    $file = $tpl === 'seed_validator'
+        ? KF_ROOT . '/validator/page.php'
+        : abs_path((string)cfg('paths.templates')) . '/' . $tpl . '.php';
     if (!is_file($file)) {
         throw new RuntimeException('Šablona nenalezena: ' . $tpl);
     }
