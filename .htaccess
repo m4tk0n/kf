@@ -9,7 +9,7 @@ DirectoryIndex index.php index.html
   Header always set Expires "0"
 </IfModule>
 
-<FilesMatch "^(\.env|env\.example|config\.php|bootstrap\.php)$">
+<FilesMatch "^(\\.env|env\\.example|config\\.php|bootstrap\\.php)$">
   Require all denied
 </FilesMatch>
 
@@ -20,6 +20,8 @@ RewriteRule ^claude/api/ai/(sources|lookup|import|log|queue/(add|next|done|stats
 RewriteRule ^claude/api/seed/(next|log|source|result|done|status|retry-last)/?$ claude/index.php [QSA,L]
 
 RewriteRule ^debug/?$ index.php [L]
+# /validator je současně fyzický adresář s privátními soubory; vždy jej pošli do routeru.
+RewriteRule ^validator/?$ index.php [QSA,L]
 RewriteRule ^events/([0-9]+)/([a-z0-9-]+)/?$ index.php?event=$1&slug=$2 [QSA,L,NC]
 RewriteRule ^events/([0-9]+)/?$ index.php?event=$1 [QSA,L,NC]
 RewriteRule ^bands/([0-9]+)/([a-z0-9-]+)/?$ index.php?band=$1&slug=$2 [QSA,L,NC]
