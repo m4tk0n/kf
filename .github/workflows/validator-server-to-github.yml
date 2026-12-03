@@ -45,11 +45,12 @@ jobs:
 
           python3 - <<'PY'
           import os
+          import shlex
 
           def q(value):
-              if "\\n" in value or "\\r" in value:
+              if "\n" in value or "\r" in value:
                   raise SystemExit("FTP settings must not contain newlines")
-              return '"' + value.replace("\\\\", "\\\\\\\\").replace('"', '\\"') + '"'
+              return shlex.quote(value)
 
           root = os.environ["FTP_REMOTE_DIR"].rstrip("/")
           remote = (root + "/validator/") if root else "/validator/"
@@ -66,7 +67,7 @@ jobs:
               "bye",
           ]
           with open("/tmp/kf-validator-sync.lftp", "w", encoding="utf-8") as f:
-              f.write("\\n".join(commands) + "\\n")
+              f.write("\n".join(commands) + "\n")
           PY
 
           lftp -f /tmp/kf-validator-sync.lftp
