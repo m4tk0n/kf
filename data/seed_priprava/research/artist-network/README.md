@@ -269,3 +269,15 @@ Aktuální počty: 45 kapel, 26 míst, 40 akcí, 2 turné, 126 zdrojových zázn
 - **Suterén Blansko**, venue `000027`: Smetanova 2359/6, GPS 49.3602947, 16.6448851.
 
 Aktuální počty: 48 kapel, 27 míst, 41 akcí, 2 turné, 131 zdrojových záznamů. Další ID: band `000049`, venue `000028`, event `000042`, tour `000003`.
+
+
+### Rekurze přes FFUD Fest vol. XV – Sereď, 8.–9. 8. 2025
+
+- **Event `000042` – FFUD Fest vol. XV**, Camping Sereď, Starý most 3091/13, 926 01 Sereď, Slovensko; GPS 48.2921401, 17.7561003.
+- Oficiální festivalový web uvádí hlavní stage a dva stanové programy. Post-event report pořadatele potvrzuje skutečná vystoupení a konkrétní dny u řady kapel.
+- **22 nových profilů**: Lycanthrophy (`000049`), Needful Things (`000050`), Humanity Is Fun (`000051`), Antisocial Skills (`000052`), Adacta (`000053`), Jakubysko (`000054`), Radiation (`000055`), Rana (`000056`), My o vlkoch (`000057`), Pivnica (`000058`), Circular Saw (`000059`), RÅKVÄ (`000060`), Hors de Combat (`000061`), Hyacinth (`000062`), Decultivate (`000063`), Terminator X (`000064`), Sangre de Idiotas (`000065`), Mekenzy x Petrolej (`000066`), Hever (`000067`), Edúv Syn (`000068`), Buchty / Nouze (`000069`) a Controlled Existence (`000070`).
+- **Změna programu:** Controlled Existence byla původně ohlášena, ale odpadla; důvod není doložen. Nahradila ji rakouská kapela Six Score. V eventu je Controlled Existence zachována jako `cancelled`, Six Score jako skutečně vystupující náhrada. Profil Controlled Existence je propojen v popisu události.
+- **Neuzavřené účasti:** Moral Hangover a Tvoi! Postoi! jsou v oficiálním programu a Moral Hangover uvádí festival ve svém koncertním seznamu, ale report jejich set výslovně nepotvrzuje; obě účasti zůstávají `announced`. Stejně jsou zatím vedeny některé další kapely, které post-event report nezmiňuje.
+- Původní a finální program jsou zachovány odděleně: finální skutečné sety vycházejí z reportu, nikoli pouze z plakátu.
+
+Aktuální počty: 70 kapel, 28 míst, 42 akcí, 2 turné, 155 zdrojových záznamů. Další ID: band `000071`, venue `000029`, event `000043`, tour `000003`.
