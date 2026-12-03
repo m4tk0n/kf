@@ -124,7 +124,43 @@ Indexy jsou autoritativní rozcestníky. Všechny cesty `file` jsou relativní k
 - `index/indexe_<iso2>_<yyyy>.json`: eventy dané země a roku.
 - `index/indext.json`: jediný registr turné včetně jejich zastávek.
 
-Index kapel a venue obsahuje `type` a `items[]`; každá položka obsahuje `id` a `file`. Event index navíc obsahuje `country_code` a `year`. Indexy nesmějí obsahovat ukázkové záznamy s ID `000000`.
+Index kapel a venue obsahuje `type` a `items[]`; každá položka obsahuje `id` a `file`. Event index navíc obsahuje `country_code` a `year`. Indexové soubory používají následující tvar:
+
+```json
+{
+  "type": "band_index",
+  "country_code": "CZ",
+  "letter": "s",
+  "items": [
+    { "id": "000123", "file": "band/s/000123_cz_sps.json" }
+  ]
+}
+```
+
+```json
+{
+  "type": "venue_index",
+  "country_code": "CZ",
+  "items": [
+    { "id": "000045", "file": "venue/cz/000045_melodka.json" }
+  ]
+}
+```
+
+```json
+{
+  "type": "event_index",
+  "country_code": "CZ",
+  "year": 2026,
+  "items": [
+    { "id": "000078", "file": "event/cz/2026/2026-07-04_000078_brnenecfest.json" }
+  ]
+}
+```
+
+`index/indext.json` je JSON pole objektů turné ve formátu `id`, `name`, `stops`; neobsahuje další kopie údajů o zastávkách.
+
+Indexy nesmějí obsahovat ukázkové záznamy s ID `000000`.
 
 Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce aktualizovat jeho index. Každý profil musí být indexován právě jednou a každý indexovaný soubor musí existovat a mít shodné ID a typ. Neznámá země se nesmí zařadit pod CZ/SK jen kvůli městu nebo místu koncertu.
 
