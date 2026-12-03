@@ -172,9 +172,11 @@ Dotazy kombinovat s názvem kapely, variantami názvu, rokem, městem, venue, fe
 - `primary`: oficiální web kapely/pořadatele/venue/festivalu, původní plakát, oficiální archiv.
 - `secondary`: důvěryhodná média, hudební databáze, nezávislý archiv s konkrétním obsahem.
 - `tertiary`: agregátor nebo katalog, který může pomoci najít kandidáta, ale sám nemusí stačit k potvrzení sporného údaje.
-- Každý zdroj musí mít poznámku, co konkrétně dokládá.
-- U každého zdroje zaznamenat URL, doménu, název, typ, spolehlivost a vazby `links[]`.
-- Zdroj může dokládat více entit; nevytvářet jeho duplicitní kopie.
+- Každý bibliografický odkaz se zapisuje přímo do `sources[]` příslušného profilu jako `url` + konkrétní `note`; to je dostačující evidence pro zdroj dokládající pouze údaje dané entity.
+- **Nevytvářet source JSON pro každý odkaz, kapelu, venue ani event.** U kapely s deseti URL zůstane deset položek v jejím `sources[]`, nikoli deset dalších souborů.
+- Samostatný source JSON vytvářet pouze pro důkaz, který propojuje více entit nebo dokládá jejich konkrétní vztah (typicky plakát/event listing s eventem, místem a line-upem). V něm evidovat URL, doménu, název, typ, spolehlivost, poznámku a `links[]`.
+- Jeden sdílený source JSON může přes `links[]` doložit více kapel, venue a eventů; ukládá se pouze jednou a další profily na něj odkazují přes své `sources[]`.
+- Profilová reference `sources[]` nikdy sama o sobě nezakládá povinnost vytvořit source JSON. Source JSON také není náhradou bibliografických odkazů v profilech.
 - Výsledek vyhledávače nebo jeho snippet není náhradou otevřeného původního zdroje.
 - Pokud se zdroje rozcházejí, zachovat rozpor a popsat jej. Nevybrat svévolně jednu variantu.
 - Neúspěšné hledání není důkaz, že informace neexistuje.
