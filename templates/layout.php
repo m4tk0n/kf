@@ -7,6 +7,7 @@ $user = $user ?? auth_resolve();
 $menu = $menu ?? menu_items($user);
 $flash = $flash ?? flash_text();
 $isList = isset($view);
+$isValidator = in_array(($path ?? ''), ['validator', 'seed/validator'], true) || str_starts_with((string)($path ?? ''), 'validator/');
 $sessionReplaced = !empty(auth_store()['replaced']);
 $debugEnabled = kf_debug_enabled($user);
 $filterIdentity = $user !== null ? 'user:' . (int)$user['id'] : 'guest';
@@ -25,10 +26,14 @@ $clearFilterSession = (string)($_GET['clear_filter_session'] ?? '') === '1';
 <script src="<?= e(asset('js/filters.js')) ?>" defer></script>
 <script src="<?= e(asset('js/app.js')) ?>" defer></script>
 <?php if (($path ?? '') === 'seed/test'): ?><script src="<?= e(asset('js/seed-test.js')) ?>" defer></script><?php endif; ?>
-<?php // Load the dedicated validator assets only on its own route.
-if (in_array(($path ?? ''), ['validator', 'seed/validator'], true)): ?>
-<link rel="stylesheet" href="<?= e(url('validator/validator.css')) ?>?v=<?= (int)(@filemtime(KF_ROOT . '/validator/validator.css') ?: 0) ?>">
-<script src="<?= e(url('validator/validator.js')) ?>?v=<?= (int)(@filemtime(KF_ROOT . '/validator/validator.js') ?: 0) ?>" defer></script>
+<?php if ($isValidator):
+$validatorAsset = static fn(string $file): string => e(url('validator/assets/' . $file)) . '?v=' . (int)(@filemtime(KF_ROOT . '/validator/assets/' . $file) ?: 0);
+?>
+<link rel="stylesheet" href="<?= $validatorAsset('validator.css') ?>">
+<script src="<?= $validatorAsset('js/core.js') ?>" defer></script>
+<script src="<?= $validatorAsset('js/rules.js') ?>" defer></script>
+<script src="<?= $validatorAsset('js/ui.js') ?>" defer></script>
+<script src="<?= $validatorAsset('js/server.js') ?>" defer></script>
 <?php endif; ?>
 <?php if ($isList): ?>
 <script src="<?= e(asset('js/list.js')) ?>" defer></script>
@@ -48,7 +53,7 @@ if (in_array(($path ?? ''), ['validator', 'seed/validator'], true)): ?>
 <script src="<?= e(asset('js/lightbox.js')) ?>" defer></script>
 <?php endif; ?>
 </head>
-<body<?= ($path ?? '') === 'seed/test' ? ' class="seed-test-page"' : ((($path ?? '') === 'validator' || ($path ?? '') === 'seed/validator') ? ' class="validator-page"' : '') ?> data-home-url="<?= e(url('')) ?>" data-back-label="<?= e(t('common.back')) ?>" data-filter-identity="<?= e($filterIdentity) ?>"<?= $clearFilterSession ? ' data-clear-filter-session="1"' : '' ?><?= $flash && !$sessionReplaced ? ' data-flash-text="' . e($flash) . '"' : '' ?>>
+<body<?= ($path ?? '') === 'seed/test' ? ' class="seed-test-page"' : ($isValidator ? ' class="validator-page"' : '') ?> data-home-url="<?= e(url('')) ?>" data-back-label="<?= e(t('common.back')) ?>" data-filter-identity="<?= e($filterIdentity) ?>"<?= $clearFilterSession ? ' data-clear-filter-session="1"' : '' ?><?= $flash && !$sessionReplaced ? ' data-flash-text="' . e($flash) . '"' : '' ?>>
 <div class="head">
   <?php if (!empty($user['is_impersonating'])): ?>
   <div class="wrap simulation-banner"><span>Testovací profil: <strong><?= e((string)$user['display_name']) ?></strong></span><a href="<?= e(url('debug/users')) ?>">Přepnout profil</a></div>
@@ -77,7 +82,7 @@ if (in_array(($path ?? ''), ['validator', 'seed/validator'], true)): ?>
       </div>
     <?php endif; ?>
   </header>
-  <?php if (!in_array(($path ?? ''), ['validator', 'seed/validator'], true)): ?>
+  <?php if (!$isValidator): ?>
   <div class="wrap bar">
     <form class="bar-search" method="get" action="<?= e(url('')) ?>">
       <?php if ($favOn && $user !== null): ?><input type="hidden" name="fav" value="1"><?php endif; ?>
