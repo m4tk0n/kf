@@ -380,7 +380,7 @@ Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími ko
 - Post-event report potvrzuje sety Léthé, Kibera, RozpoR a Interpunkce; popisuje Léthé bez baskytaristky kvůli kolizi s dalšími projekty. ZVLN označuje jako poslední kapelu, jejíž set autor již osobně neviděl; provozovatel následně poděkoval pěti kapelám, které hrály. Z těchto dvou zdrojů je ZVLN vedena jako odehraná.
 - Původní program Vikendo uváděl šest kapel včetně Nummer Zwei. Post-event report Nummer Zwei nejmenuje a pořadatel děkuje pěti kapelám. Její neúčast je pravděpodobná, ale není výslovně potvrzena; důvod ani náhrada nejsou doloženy. Vazba Nummer Zwei proto zůstává `announced`, nikoli zrušená či nahrazená.
 - Pozor na shodu názvu Léthé: tento profil je emo-crustový projekt z Prahy/Liberec, nikoli starší rock-reggae kapela Léthé z roku 2007.
-- Zdroje: https://vikendo.cz/events/17-let-azylu-aneb-mejdan-roku-v-azylaku ; https://crum-pit.blogspot.com/ ; https://www.restaurants10.com/CZ/Liberec/579654755528867/Azyl-Pivni-Bar ; https://www.darkzin.cz/mista-cesko/azyl-pivni-bar/
+- Zdroje: https://vikendo.cz/events/17-let-azylu-aneb-mejdan-roku-v-azylaku ; https://crum-pit.blogspot.com/2026/09/17-let-pivniho-baru-azyl.html?m=1 ; https://www.restaurants10.com/CZ/Liberec/579654755528867/Azyl-Pivni-Bar ; https://www.darkzin.cz/mista-cesko/azyl-pivni-bar/
 - Aktuální čítače: 81 kapel, 31 míst, 46 akcí, 2 turné. Další ID: band `000082`, venue `000032`, event `000047`.
 
 #### Další postup
