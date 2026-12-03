@@ -1,0 +1,57 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-hluk-4-bratislava-2026",
+    "url": "https://www.ajdnes.sk/hluk-4--rozpor---nekultura---zloba---right-to-kill/bratislava/159257",
+    "domain": "ajdnes.sk",
+    "title": "HLUK #4 – původní oznámení",
+    "source_type": "event_listing",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-hluk-4-bratislava-2026-09-04",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;bands;event_status",
+        "evidence": "Původní oznámení uvádí 4.9.2026, začátek 18:00, Garáže pod Prístavným mostem a line-up RozpoR, Nekultúra, Zloba, Right to Kill."
+      },
+      {
+        "entity_key": "venue-garaze-bratislava",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Oznámení uvádí místo Pod prístavným mostom v Bratislavě."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "RozpoR je uveden v původním oznámení."
+      },
+      {
+        "entity_key": "band-nekultura-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Nekultúra je uvedena v původním oznámení; pozdější zdroje ji nahrazují Muníciou, ale důvod a skutečný stav nejsou doloženy."
+      },
+      {
+        "entity_key": "band-municia-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Municia je uvedena v pozdějších event listingech; skutečné vystoupení není potvrzeno."
+      },
+      {
+        "entity_key": "band-zloba-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Zloba je uvedena ve všech dostupných variantách line-upu."
+      },
+      {
+        "entity_key": "band-right-to-kill-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Right to Kill je uvedena ve všech dostupných variantách line-upu."
+      }
+    ],
+    "notes": "Pozdější zdroje: https://www.citylife.sk/koncert/hluk-koncerty-na-garazach ; https://www.capeet.com/gigs_list_SK_2026.html ; https://hapsy.co/o/rozpor-247. Rozpor mezi Nekultúrou a Muníciou není vyřešen."
+  }
+]
