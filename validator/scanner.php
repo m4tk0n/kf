@@ -128,8 +128,8 @@ function kfv_scan(): array
                         kfv_add($issues, 'bands', $field === 'name' ? 'critical' : 'medium', $relative, $field, 'Kapela nemá vyplněné pole ' . $field . '.');
                     }
                 }
-                if (empty($data['description']['text'])) {
-                    kfv_add($issues, 'bands', 'medium', $relative, 'description.text', 'Chybí text profilu kapely.');
+                if (!is_array($data['description'] ?? null) || empty($data['description']['text'])) {
+                    kfv_add($issues, 'bands', 'medium', $relative, 'description.text', 'Chybí text profilu kapely podle datového vzoru.');
                 }
             } elseif ($type === 'venue') {
                 foreach (['name', 'city', 'country_code', 'sources'] as $field) {
@@ -137,8 +137,8 @@ function kfv_scan(): array
                         kfv_add($issues, 'venues', $field === 'name' ? 'critical' : 'medium', $relative, $field, 'Místo nemá vyplněné pole ' . $field . '.');
                     }
                 }
-                if (empty($data['description']['text'])) {
-                    kfv_add($issues, 'venues', 'low', $relative, 'description.text', 'Chybí popis místa.');
+                if (!is_array($data['description'] ?? null) || empty($data['description']['text'])) {
+                    kfv_add($issues, 'venues', 'low', $relative, 'description.text', 'Chybí popis místa podle datového vzoru.');
                 }
             } else {
                 foreach (['name', 'date', 'city', 'country_code', 'venue_key', 'bands', 'sources'] as $field) {
@@ -147,7 +147,10 @@ function kfv_scan(): array
                     }
                 }
                 if (empty($data['venue_id'])) {
-                    kfv_add($issues, 'events', 'medium', $relative, 'venue_id', 'Akce nemá přiřazené konkrétní místo.');
+                    kfv_add($issues, 'events', 'medium', $relative, 'venue_id', 'Akce nemá přiřazené konkrétní místo ID.');
+                }
+                if (!is_array($data['description'] ?? null) || empty($data['description']['text'])) {
+                    kfv_add($issues, 'events', 'low', $relative, 'description.text', 'Akce nemá popis ve struktuře podle datového vzoru.');
                 }
             }
         } elseif ($top === 'index') {
