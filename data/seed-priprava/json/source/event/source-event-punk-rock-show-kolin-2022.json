@@ -1,0 +1,63 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-punk-rock-show-kolin-2022-03-25",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/punk-rock-show-kolin/",
+    "domain": "darkzin.cz",
+    "title": "PUNK ROCK SHOW – Kolín, 25. 3. 2022",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-punk-rock-show-kolin-2022-03-25",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;price;bands;event_status",
+        "evidence": "Detail proběhlé akce uvádí 25.3.2022, BAR Pod Hodinama, 19:00, 150 Kč, line-up sedmi kapel a přesun z 22.1.2022 kvůli epidemii."
+      },
+      {
+        "entity_key": "venue-bar-pod-hodinama-kolin",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail označuje BAR Pod Hodinama, Legerova 68, Kolín jako místo konání."
+      },
+      {
+        "entity_key": "band-blank-out-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Blank Out je výslovně uvedena v programu."
+      },
+      {
+        "entity_key": "band-no-more-hiroshima-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "No More Hiroshima je výslovně uvedena v programu."
+      },
+      {
+        "entity_key": "band-moral-hangover-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Moral Hangover je výslovně uvedena v programu."
+      },
+      {
+        "entity_key": "band-svindl-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Švindl je výslovně uveden v programu."
+      },
+      {
+        "entity_key": "band-bez-sance-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bez Šance je výslovně uvedena v programu."
+      },
+      {
+        "entity_key": "band-tom77-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Tom77 je výslovně uveden v programu."
+      }
+    ],
+    "notes": "Bandzone archiv Švindl nezávisle potvrzuje termín, místo, čas, cenu a účast ostatních šesti kapel; Švindl je implicitním účinkujícím vlastního archivu."
+  }
+]
