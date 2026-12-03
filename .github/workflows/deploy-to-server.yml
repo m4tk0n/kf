@@ -10,162 +10,250 @@ on:
 permissions:
   contents: read
 
+# All pushes share one deployment queue. Each run deploys the current main,
+# not a possibly outdated event commit.
 concurrency:
   group: kf-github-to-server
   cancel-in-progress: false
 
 jobs:
   deploy:
-    name: Deploy only changed files to the live server
+    name: Reconcile live server with GitHub main
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout main with history
+      - name: Checkout repository with complete history
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
-      - name: Verify this is a complete website checkout
+      - name: Select latest main and validate checkout
         run: |
           set -euo pipefail
-          if [ ! -f index.php ]; then
-            echo "Deployment stopped safely: index.php is missing from main."
-            echo "No FTP connection or server changes were made."
+          git fetch origin main --prune
+          git checkout --detach origin/main
+          test -f index.php || {
+            echo "Deployment stopped: index.php is missing."
             exit 1
-          fi
+          }
+          echo "Deploying $(git rev-parse HEAD)"
 
-      - name: Install lftp
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y lftp
-
-      - name: Deploy only added, modified and deleted files
+      - name: Deploy differences against last successful server sync
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           FTP_PORT: ${{ secrets.FTP_PORT }}
           FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
-          BEFORE_SHA: ${{ github.event.before }}
-          AFTER_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
           : "${FTP_SERVER:?Missing GitHub Secret FTP_SERVER}"
           : "${FTP_USERNAME:?Missing GitHub Secret FTP_USERNAME}"
           : "${FTP_PASSWORD:?Missing GitHub Secret FTP_PASSWORD}"
           : "${FTP_REMOTE_DIR:?Missing GitHub Secret FTP_REMOTE_DIR}"
-          export FTP_PORT="${FTP_PORT:-21}"
 
           python3 - <<'PY'
+          import ftplib
+          import hashlib
+          import io
           import os
           import posixpath
           import subprocess
+          import sys
+
+          host = os.environ["FTP_SERVER"]
+          username = os.environ["FTP_USERNAME"]
+          password = os.environ["FTP_PASSWORD"]
+          port = int(os.environ.get("FTP_PORT") or "21")
+          root = os.environ["FTP_REMOTE_DIR"].strip("/")
+          target = subprocess.check_output(
+              ["git", "rev-parse", "HEAD"], text=True
+          ).strip()
+          marker = ".kf-deploy-state.txt"
 
           excluded = (
-              ".git", ".github", ".env", "tests", "cache", "claude/worker", "claude/seed_worker",
+              ".git", ".github", ".env", "tests", "cache",
+              "claude/worker", "claude/seed_worker",
               "img", "uploads", "logs", "tmp", "ai-backups",
-              ".ftp-deploy-sync-state.json",
+              ".ftp-deploy-sync-state.json", marker,
           )
 
           def is_excluded(path):
-              return any(path == item or path.startswith(item + "/") for item in excluded)
+              return any(path == item or path.startswith(item + "/")
+                         for item in excluded)
 
-          def q(value):
-              if "\n" in value or "\r" in value:
-                  raise SystemExit("FTP paths and settings must not contain newlines")
-              return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+          def git(*args):
+              return subprocess.check_output(["git", *args])
 
-          before = os.environ["BEFORE_SHA"]
-          after = os.environ["AFTER_SHA"]
-          if not before or set(before) == {"0"}:
-              raise SystemExit("Cannot safely determine changed files: missing previous commit SHA")
+          def digest(data):
+              return hashlib.sha256(data).hexdigest()
 
-          raw = subprocess.check_output([
-              "git", "diff", "--name-status", "-z", "--find-renames",
-              before, after,
-          ])
-          fields = raw.decode("utf-8", errors="surrogateescape").split("\0")
-          remote_root = os.environ["FTP_REMOTE_DIR"].rstrip("/")
-          uploads = []
-          deletions = []
-          i = 0
+          ftp = ftplib.FTP()
+          ftp.connect(host, port, timeout=40)
+          ftp.login(username, password)
+          ftp.set_pasv(True)
+          if root:
+              ftp.cwd("/" + root)
 
-          while i < len(fields) and fields[i]:
-              status = fields[i]
-              i += 1
-              if status.startswith(("R", "C")):
-                  old_path, new_path = fields[i], fields[i + 1]
-                  i += 2
-                  if status.startswith("R") and not is_excluded(old_path):
-                      deletions.append(old_path)
-                  if not is_excluded(new_path):
-                      uploads.append(new_path)
-              else:
-                  path = fields[i]
-                  i += 1
-                  if is_excluded(path):
+          def read_remote(path):
+              chunks = []
+              ftp.retrbinary("RETR " + path, chunks.append)
+              return b"".join(chunks)
+
+          def ensure_dir(path):
+              if not path or path == ".":
+                  return
+              current = ""
+              for part in path.split("/"):
+                  if not part:
                       continue
-                  if status == "D":
-                      deletions.append(path)
+                  current = posixpath.join(current, part)
+                  try:
+                      ftp.mkd(current)
+                  except ftplib.error_perm as exc:
+                      # Existing directory is fine; any other failure is fatal.
+                      try:
+                          ftp.cwd(current)
+                          ftp.cwd("/" + root if root else "/")
+                      except ftplib.all_errors:
+                          raise RuntimeError(
+                              f"Cannot create/access remote directory {current}: {exc}"
+                          )
+
+          def parse_changes(base, head):
+              raw = git("diff", "--name-status", "-z", "--find-renames",
+                        base, head)
+              fields = raw.decode("utf-8", "surrogateescape").split("\0")
+              uploads, deletions = set(), set()
+              i = 0
+              while i < len(fields) and fields[i]:
+                  status = fields[i]
+                  i += 1
+                  if status.startswith(("R", "C")):
+                      old_path, new_path = fields[i], fields[i + 1]
+                      i += 2
+                      if status.startswith("R") and not is_excluded(old_path):
+                          deletions.add(old_path)
+                      if not is_excluded(new_path):
+                          uploads.add(new_path)
                   else:
-                      uploads.append(path)
+                      path = fields[i]
+                      i += 1
+                      if is_excluded(path):
+                          continue
+                      if status == "D":
+                          deletions.add(path)
+                      else:
+                          uploads.add(path)
+              return sorted(uploads), sorted(deletions)
 
-          # Keep ordering deterministic and avoid duplicate FTP operations.
-          uploads = sorted(set(uploads))
-          deletions = sorted(set(deletions))
+          try:
+              try:
+                  deployed = read_remote(marker).decode("ascii").strip()
+              except ftplib.error_perm:
+                  deployed = ""
 
-          commands = [
-              "set cmd:fail-exit yes",
-              "set net:max-retries 2",
-              "set net:timeout 30",
-              "set ftp:passive-mode yes",
-              f"open -p {q(os.environ['FTP_PORT'])} {q(os.environ['FTP_SERVER'])}",
-              f"user {q(os.environ['FTP_USERNAME'])} {q(os.environ['FTP_PASSWORD'])}",
-              f"rm -r -f {q(posixpath.join(remote_root, 'tests'))}",
-              f"rm -r -f {q(posixpath.join(remote_root, 'claude/worker'))}",
-          ]
+              if not deployed:
+                  # One-time baseline: the old workflow had no durable deploy
+                  # checkpoint, so a delta alone could never repair older misses.
+                  print("No server checkpoint: performing one full safe baseline sync.")
+                  all_paths = git("ls-files", "-z").decode(
+                      "utf-8", "surrogateescape"
+                  ).split("\0")
+                  uploads = sorted(p for p in all_paths if p and not is_excluded(p))
+                  deletions = []
+              else:
+                  if not subprocess.run(
+                      ["git", "cat-file", "-e", deployed + "^{commit}"],
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+                  ).returncode == 0:
+                      raise RuntimeError(
+                          "Server checkpoint commit is unavailable in repository history; "
+                          "refusing an unsafe partial deployment."
+                      )
 
-          # Git does not track empty directories. If a directory is absent from
-          # the checkout, remove its remote counterpart as part of synchronization.
-          if not os.path.exists("Install/seed_priprava"):
-              commands.append(f"rm -r -f {q(posixpath.join(remote_root, 'Install/seed_priprava'))}")
+                  if deployed == target:
+                      print("Server checkpoint already matches current main.")
+                      uploads, deletions = [], []
+                  elif subprocess.run(
+                      ["git", "merge-base", "--is-ancestor", target, deployed],
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+                  ).returncode == 0:
+                      print("This queued run is older than the server checkpoint; skipping.")
+                      uploads, deletions = [], []
+                      target = deployed
+                  elif subprocess.run(
+                      ["git", "merge-base", "--is-ancestor", deployed, target],
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+                  ).returncode != 0:
+                      raise RuntimeError(
+                          "GitHub main and server checkpoint have diverged. "
+                          "No files changed; manual reconciliation is required."
+                      )
+                  else:
+                      uploads, deletions = parse_changes(deployed, target)
 
-          for path in uploads:
-              remote_dir = posixpath.join(remote_root, posixpath.dirname(path))
-              remote_dir = remote_dir.rstrip("/")
-              commands.append(f"mkdir -p -f {q(remote_dir)}")
-              commands.append(f"put -O {q(remote_dir)} {q(path)}")
+              print(f"Target commit: {target}")
+              print(f"Files to upload: {len(uploads)}")
+              print(f"Files to delete: {len(deletions)}")
 
-          # Remote deletion is performed only for paths explicitly deleted in this Git commit.
-          # Collect their parent directories so empty directories left behind are removed too.
-          directories_to_check = set()
-          for path in deletions:
-              remote_path = posixpath.join(remote_root, path)
-              commands.append(f"rm -f {q(remote_path)}")
-              parent = posixpath.dirname(path)
-              while parent and parent != ".":
-                  if not is_excluded(parent):
-                      directories_to_check.add(parent)
-                  parent = posixpath.dirname(parent)
+              uploaded = 0
+              for path in uploads:
+                  if path.startswith("/") or ".." in path.split("/"):
+                      raise RuntimeError(f"Unsafe repository path: {path}")
+                  local = open(path, "rb")
+                  try:
+                      data = local.read()
+                  finally:
+                      local.close()
+                  parent = posixpath.dirname(path)
+                  ensure_dir(parent)
+                  ftp.storbinary("STOR " + path, io.BytesIO(data))
 
-          # Deepest directories first. rmdir only removes empty directories;
-          # non-empty directories (including ones with ignored/user data) remain untouched.
-          for directory in sorted(directories_to_check, key=lambda value: (value.count("/"), value), reverse=True):
-              remote_dir = posixpath.join(remote_root, directory)
-              commands.append(f"rmdir -f {q(remote_dir)}")
+                  # Verify actual remote bytes, not timestamps or file sizes.
+                  remote_data = read_remote(path)
+                  if digest(remote_data) != digest(data):
+                      raise RuntimeError(f"SHA-256 verification failed: {path}")
+                  uploaded += 1
+                  print(f"Uploaded and verified: {path}")
 
-          commands.append("bye")
-          with open("/tmp/kf-deploy.lftp", "w", encoding="utf-8") as f:
-              f.write("\n".join(commands) + "\n")
+              deleted = 0
+              for path in deletions:
+                  try:
+                      ftp.delete(path)
+                      deleted += 1
+                      print(f"Deleted: {path}")
+                  except ftplib.error_perm as exc:
+                      if not str(exc).startswith("550"):
+                          raise
+                      print(f"Already absent: {path}")
 
-          print(f"Files to upload: {len(uploads)}")
-          print(f"Files to delete on server: {len(deletions)}")
-          if not uploads and not deletions:
-              print("No deployable file changes in this commit.")
+              # Remove only empty parent directories; never recursively delete.
+              parents = set()
+              for path in deletions:
+                  parent = posixpath.dirname(path)
+                  while parent and parent != ".":
+                      if not is_excluded(parent):
+                          parents.add(parent)
+                      parent = posixpath.dirname(parent)
+              for directory in sorted(
+                  parents, key=lambda p: (p.count("/"), p), reverse=True
+              ):
+                  try:
+                      ftp.rmd(directory)
+                  except ftplib.error_perm:
+                      pass
+
+              # Commit the checkpoint only after every upload has been verified.
+              # Failed/partial runs keep the old checkpoint and retry all deltas.
+              ftp.storbinary("STOR " + marker, io.BytesIO(
+                  (target + "\n").encode("ascii")
+              ))
+              print(f"SUCCESS: {uploaded} uploaded, {deleted} deleted.")
+              print(f"Server checkpoint advanced to {target}")
+          finally:
+              try:
+                  ftp.quit()
+              except ftplib.all_errors:
+                  ftp.close()
           PY
-
-          if grep -qE '^(put|rm -f|rm -r -f) ' /tmp/kf-deploy.lftp; then
-            lftp -f /tmp/kf-deploy.lftp
-          else
-            echo "No website files changed; FTP was not contacted."
-          fi
-          rm -f /tmp/kf-deploy.lftp
