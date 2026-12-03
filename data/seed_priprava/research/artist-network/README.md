@@ -134,3 +134,24 @@ Na pokyn uživatele byla aktivní větev rozšířena z 3 na **5 hran**. Výchoz
 #### Další postup
 
 Dokončit přímé koncertní kandidáty Baby Secondhand z let 2019–2024 a poté rozvíjet koncertní archivy nových prioritních kapel do 5 hran. Nové kapely, akce a místa se zapisují jen při doložené vazbě; zahraniční účinkující se nerekurzují.
+
+
+### Rekurze přes Bez Šance – zastávka turné v Brně
+
+Po rozšíření na 5 hran byla otevřena samostatná hlubší větev přes kapelu Bez Šance.
+
+- `000033` **Tom77** – folk-punkový sólový projekt Tomáše Hřebíka; album *Přišel čas* (2012). Při nahrávání alba spolupracovali členové Houby.
+- `000034` **Beach Bum** – brněnsko-znojemská kapela založená v roce 2020, punk rock/alternativní rock; alba *T-Rex Goes on Holiday* (2022) a *Utopia* (2025).
+- `000020` **Bajkazyl Brno** – Dornych 2a, GPS 49.1910384, 16.6142138. Klub ukončil provoz 1. 6. 2022.
+- **11. 3. 2022 – Tak na co čekáš? Tour 2022 – Brno**, event ID `000031`, Bajkazyl. Archiv Švindl uvádí Bez Šance, Blank Out, Tom77 a Beach Bum; protože jde o archiv na profilu Švindl, je Švindl pátým účinkujícím. Oficiální historie Bez Šance potvrzuje společné turné s Blank Out a Švindl.
+
+Další ověřené zastávky turné čekají na zápis: 18. 3. Litoměřice (Baronka), 19. 3. Mělník (Stará mydlárna), 26. 3. Náchod (Basswood Republic) a 1. 4. Havlíčkův Brod (Klub Oko). Mimo hlavní trasu se prověřuje PUNK ROCK SHOW v Kolíně 25. 3. 2022.
+
+### Aktuální počty po rozšíření
+
+- Kapely: 34
+- Místa: 20
+- Události: 31
+- Turné: 1
+- Zdrojové záznamy: 100
+- Další ID: band `000035`, venue `000021`, event `000032`, tour `000002`.
