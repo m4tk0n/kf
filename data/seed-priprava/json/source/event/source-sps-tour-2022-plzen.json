@@ -26,8 +26,14 @@
         "entity_type": "venue",
         "field_name": "name;city;address",
         "evidence": "Zdroj uvádí Bílej Medvěd v Plzeň jako místo konání."
+      },
+      {
+        "entity_key": "band-snad-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "Report publikovaný 17. 10. 2022 potvrzuje vystoupení S.N.A.D. jako předkapely S.P.S. dne 14. 10. 2022 v Bílem Medvědovi."
       }
     ],
-    "notes": "Použito jako důkaz pro Bílej Medvěd; jiné agregované zobrazení uvádí Klub Watt."
+    "notes": "S.N.A.D. je potvrzená odehraná předkapela; report popisuje jejich vystoupení."
   }
 ]
