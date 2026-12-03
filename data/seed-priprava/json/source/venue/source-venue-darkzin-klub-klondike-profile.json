@@ -1,0 +1,21 @@
+{
+  "key": "venue-darkzin-klub-klondike-profile",
+  "type": "venue",
+  "title": "Klub Klondike – profil místa",
+  "url": "https://buyer-api.darkzin.cz/kluby-cesko/klondike-music-club/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Adresa a GPS podle profilu KlonDike music club; adresa souhlasí s detailem koncertu SPS 3.12.2022.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000012",
+      "fields": [
+        "name",
+        "address",
+        "gps",
+        "description"
+      ]
+    }
+  ]
+}
