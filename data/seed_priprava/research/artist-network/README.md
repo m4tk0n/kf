@@ -758,3 +758,14 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Nové profily `000296–000304`: Fire Your Boss (SK), Echomaniac (SK), Nekultura (SK), Driák (CZ), Štamgasti (CZ), Jednota Kolín (CZ), Synové výčepu (CZ), Diazepam (CZ), Výblitek (CZ). Profily Uhol Dopadu, Začiatok konca a !V.V.Ú. byly zároveň doplněny o ověřené údaje a diskografii.
 - Nová místa `000053–000056`: KC Hoffmann Žilina (Národná 18), Bike Kitchen – Cyklo Kuchyňa Bratislava (Tyršovo nábrežie), Divadlo pod lampou Plzeň (Havířská 11) a Falcon Club Klatovy (Kpt. Jaroše 118).
 - Čítače: 304 kapel/interpretů, 56 míst, 79 akcí, 436 zdrojových souborů; další ID band `000305`, venue `000057`, event `000080`. Produkční import nebyl proveden.
+
+
+### RozpoR – pátá hrana přes Synové výčepu, Diazepam a Driák
+
+- `000080` Synové výčepu – 27. 2. 2026, 20:00, Music Pub Club Všechromy, Všechromy 40, Strančice.
+- `000081` Punk & Film Turné 2025: SPS + Driák – 6. 12. 2025, 20:00, Music Club Klondike, Pec pod Sněžkou 139.
+- `000082` Diazepam + Scoff + Výblitek – 9. 5. 2025, 18:00, Rock Pub Bumerang, Plzeň, vstup 50 Kč.
+- `000083` Diazepam + KT Bandits + Výblitek – 17. 5. 2025, 20:00, Bar u Kylla, Plzeň.
+- Nové profily `000305–000307`: SPS (CZ), Scoff (CZ), KT Bandits (CZ). Profil Synové výčepu byl doplněn o historii a diskografii; profil Diazepam opraven na grunge/alternative rock podle regionálního profilu.
+- Nová místa `000057–000060`: Music Pub Club Všechromy, Music Club Klondike Pec pod Sněžkou, Rock Pub Bumerang Plzeň a Bar u Kylla Plzeň.
+- Čítače: 307 kapel/interpretů, 60 míst, 83 akcí, 447 zdrojových souborů; další ID band `000308`, venue `000061`, event `000084`. Produkční import nebyl proveden.

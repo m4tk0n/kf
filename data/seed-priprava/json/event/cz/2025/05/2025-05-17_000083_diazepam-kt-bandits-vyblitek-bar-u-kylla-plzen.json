@@ -1,0 +1,88 @@
+{
+  "type": "event",
+  "id": "000083",
+  "key": "event-diazepam-kt-bandits-vyblitek-plzen-2025-05-17",
+  "tour_id": null,
+  "name": "Diazepam + KT Bandits + Výblitek – Bar u Kylla",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2025-05-17",
+  "date_from": "2025-05-17",
+  "date_to": "2025-05-17",
+  "city": "Plzeň",
+  "country": "Česko",
+  "country_code": "CZ",
+  "venue_id": "000060",
+  "venue_key": "venue-bar-u-kylla-plzen",
+  "time_start": "20:00",
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000303",
+      "band_key": "band-diazepam-cz",
+      "name": "Diazepam",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2025-05-17",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Bar u Kylla",
+      "status": "announced"
+    },
+    {
+      "id": "000307",
+      "band_key": "band-kt-bandits-cz",
+      "name": "KT Bandits",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2025-05-17",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Bar u Kylla",
+      "status": "announced"
+    },
+    {
+      "id": "000304",
+      "band_key": "band-vyblitek-cz",
+      "name": "Výblitek",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2025-05-17",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Bar u Kylla",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2025-05-17",
+    "text": "Koncert Diazepam, KT Bandits a Výblitek v plzeňském Bar u Kylla. Plzeňská hudba potvrzuje datum 17. 5. 2025, začátek 20:00 a kompletní line-up; adresa místa je Resslova 17. Bez post-event reportu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=10493"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://plzenskahudba.cz/mista.php?detail=3051"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=10493",
+      "note": "Plzeňská hudba potvrzuje datum, čas a line-up Diazepam, KT Bandits a Výblitek."
+    },
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=3051",
+      "note": "Profil místa potvrzuje Bar u Kylla a jeho koncertní historii."
+    }
+  ]
+}

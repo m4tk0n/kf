@@ -1,0 +1,74 @@
+{
+  "type": "event",
+  "id": "000081",
+  "key": "event-punk-film-turne-sps-driak-pec-pod-snezkou-2025-12-06",
+  "tour_id": null,
+  "name": "Punk & Film Turné 2025: SPS + Driák",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2025-12-06",
+  "date_from": "2025-12-06",
+  "date_to": "2025-12-06",
+  "city": "Pec pod Sněžkou",
+  "country": "Česko",
+  "country_code": "CZ",
+  "venue_id": "000058",
+  "venue_key": "venue-music-club-klondike-pec-pod-snezkou",
+  "time_start": "20:00",
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000305",
+      "band_key": "band-sps-cz",
+      "name": "SPS",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2025-12-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Music Club Klondike",
+      "status": "announced"
+    },
+    {
+      "id": "000299",
+      "band_key": "band-driak-cz",
+      "name": "Driák",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2025-12-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Music Club Klondike",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2025-12-06",
+    "text": "Koncert Punk & Film Turné 2025 v Music Clubu Klondike v Peci pod Sněžkou. Festivaly.eu potvrzuje sobotu 6. 12. 2025, začátek 20:00, adresu Pec pod Sněžkou 139 a dvojici SPS + Driák. Bez post-event reportu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://festivaly.eu/punk-film-turne-2025-sps-driak-music-club-klondike-pec-pod-snezkou-2025"
+    },
+    {
+      "type": "band_event_listing",
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sps/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://festivaly.eu/punk-film-turne-2025-sps-driak-music-club-klondike-pec-pod-snezkou-2025",
+      "note": "Festivaly.eu potvrzuje datum, čas, místo, adresu a line-up SPS + Driák."
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/sps/",
+      "note": "Archiv SPS potvrzuje koncert 6. 12. 2025 v Klondike Music Clubu."
+    }
+  ]
+}

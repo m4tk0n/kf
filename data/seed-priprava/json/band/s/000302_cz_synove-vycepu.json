@@ -10,10 +10,11 @@
   "city": null,
   "country": "Česko",
   "country_code": "CZ",
-  "formed": null,
+  "formed": 1991,
   "genres": [
-    "punk rock",
-    "rock'n'roll"
+    "punk",
+    "rock",
+    "agro-punk"
   ],
   "classification": "unclassified",
   "urls": [
@@ -26,15 +27,66 @@
   "email": null,
   "phone": null,
   "description": {
-    "period": "",
-    "text": "Česká kapela uvedená v line-upu koncertu !V.V.Ú., Jednota Kolín a Synové výčepu v Divadle pod lampou v Plzni 11. 10. 2025."
+    "period": "1991-",
+    "text": "Česká punk-rocková kapela založená na začátku 90. let jako doprovodná skupina Franty Sahuly. Po jeho smrti v roce 2008 a pozdější etapě s Lou Fanánkem Hagenem se od roku 2013 profiluje jako samostatná agro-punková jednotka. V únoru 2026 odehrála samostatný koncert v Music Pub Clubu Všechromy."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 1992,
+      "title": "V továrně je dobře",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 1994,
+      "title": "Blues pro Hitchcocka",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 1996,
+      "title": "Živě",
+      "format": "live album",
+      "reissue": null
+    },
+    {
+      "year": 1996,
+      "title": "Kyvadlo a jáma",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 1998,
+      "title": "Hurá na měsíc",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 2007,
+      "title": "Chlapecká 4",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 2008,
+      "title": "Miluáju chána",
+      "format": "album",
+      "reissue": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.veveucka.cz/odehrane_akce",
       "note": "Profil založen na ověřených uměleckých a koncertních zdrojích; chybějící údaje nejsou domýšleny."
+    },
+    {
+      "url": "https://goout.net/cs/synove-vycepu/pzdhxtf/",
+      "note": "GoOut uvádí vznik na začátku 90. let jako doprovodná kapela Franty Sahuly a vývoj sestavy i diskografie."
+    },
+    {
+      "url": "https://www.synove-vycepu.cz/koncerty",
+      "note": "Oficiální kalendář kapely potvrzuje koncert ve Všechromech 27. 2. 2026."
     }
   ]
 }
