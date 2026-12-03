@@ -87,13 +87,6 @@ jobs:
           fi
 
           git status --short -- validator/
-
-          if git diff --quiet -- validator/ && \
-             git diff --cached --quiet -- validator/; then
-            echo "Validator already matches the server."
-            exit 0
-          fi
-
           git add -A -- validator/
           if git diff --cached --quiet; then
             echo "No validator changes to commit."
