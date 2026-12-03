@@ -340,7 +340,7 @@ Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kom
 - **Kabinet Múz**, venue `000029`: Sukova 49/4, 602 00 Brno, GPS 49.1956153, 16.6125552.
 - Uloženy samostatné source záznamy pro Wargame, Mental Tension, Kabinet Múz a event. Aktualizovány indexy kapel SK/M a SK/W, míst CZ a akcí CZ/2026.
 - První koncert RozpoR 2. 10. 1999 je samostatný event `000044` v indexu SK/1999. Přesné místo není převedeno na venue, protože zdroj uvádí pouze garážový komplex na Pionierskej bez jednoznačné identifikace.
-- Aktuální čítače: 73 kapel, 29 míst, 44 akcí, 2 turné. Další ID: band `000074`, venue `000030`, event `000045`.
+- Aktuální čítače: 77 kapel, 30 míst, 45 akcí, 2 turné. Další ID: band `000078`, venue `000031`, event `000046`.
 
 #### Další postup
 
@@ -354,4 +354,19 @@ Pokračovat rokem 2026 od nejnovějších koncertů RozpoR: HLUK #4 (4.9.), 17 l
 - Přesný název a adresa garážového prostoru nejsou doloženy. Venue ID proto nebylo vytvořeno a event má `venue_id: null`.
 - Profil RozpoR má nyní `first_concert: "1999-10-02"`; event je propojen s kapelou ID `000071`.
 - Zdroj: https://rozpor.sk/biografia/
-- Aktuální čítače: 73 kapel, 29 míst, 44 akcí, 2 turné. Další ID: band `000074`, venue `000030`, event `000045`.
+- Aktuální čítače: 77 kapel, 30 míst, 45 akcí, 2 turné. Další ID: band `000078`, venue `000031`, event `000046`.
+
+
+### Druhá koncertní vazba – HLUK #4, Bratislava, 4. 9. 2026
+
+- **Event `000045` – HLUK #4 2026**, Garáže Bratislava, Pod Prístavným mostom / Prístavná 9; začátek 18:00, vstupné 10 €.
+- **Venue `000030` – Garáže Bratislava**, GPS 48.141918, 17.1452567. DIY prostor pro punk/hardcore koncerty; Citylife uvádí koncertní tradici od poloviny 90. let.
+- Nové profily: **Nekultúra** (`000074`, Hlohovec, SK; dřívější název Masová Onania), **Municia** (`000075`, Bratislava, SK), **Right to Kill** (`000076`, Bratislava, SK; navazuje na Scared to Death) a **Zloba** (`000077`, Bratislava, SK; vznik jaro 2026, členové z Plesně).
+- Zásadní rozpor v line-upu: původní oznámení Ajdnes uvádí RozpoR, Nekultúru, Zlobu a Right to Kill. Pozdější záznamy Citylife, Capeet a Hapsy uvádějí místo Nekultúry Muníciu. Hapsy má v titulku Muníciu, ale v popisu zůstává původní text o Nekultúře.
+- Event je v archivech veden jako minulý, ale nebyl nalezen post-event report. Všech pět doložených vazeb (RozpoR, Nekultúra, Municia, Zloba, Right to Kill) je proto zatím uloženo jako `announced`; skutečné vystoupení jednotlivých kapel, důvod změny ani náhrada nejsou potvrzeny. Obě varianty line-upu zůstávají zachovány, žádná kapela nebyla odstraněna.
+- Zdroje: https://www.ajdnes.sk/hluk-4--rozpor---nekultura---zloba---right-to-kill/bratislava/159257 ; https://www.citylife.sk/koncert/hluk-koncerty-na-garazach ; https://www.capeet.com/gigs_list_SK_2026.html ; https://hapsy.co/o/rozpor-247 ; https://collaborate.darkzin.cz/mista-slovensko/garaze-bratislava/
+- Aktuální čítače: 77 kapel, 30 míst, 45 akcí, 2 turné. Další ID: band `000078`, venue `000031`, event `000046`.
+
+#### Další postup
+
+Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími koncerty a festivaly RozpoR z léta 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 5 hran.
