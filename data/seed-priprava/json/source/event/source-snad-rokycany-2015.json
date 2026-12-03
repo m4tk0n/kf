@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "S.N.A.D. – koncert s Indiánskou rezervací a Bezstarost",
+  "url": "https://www.plzenskekapely.cz/report-indianska-rezervace-s-n-a-d-a-bezstarost-v-rokycanech",
+  "domain": "plzenskekapely.cz",
+  "reliability": "secondary",
+  "note": "Post-event report potvrzuje skutečně odehraný koncert 30. 10. 2015 v U Pardála v Rokycanech a pořadí kapel Indiánská rezervace, S.N.A.D., Bezstarost; koncertní archiv doplňuje čas a vstupné.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000025",
+      "fields": [
+        "date",
+        "venue_id",
+        "start_time",
+        "price",
+        "lineup",
+        "status"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000002",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000017",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ]
+}
