@@ -69,7 +69,7 @@ return [
     'menu.seed_history' => 'Seed history',
     'seed.menu.log' => 'Log',
     'seed.menu.review' => 'Schvalování',
-    'seed.menu.validator' => 'Validator',
+    'seed.menu.validator' => 'Seed Validator',
     'seed.menu.db' => 'DB',
     'seed.menu.install' => 'Install',
     'seed.menu.test' => 'Test',
