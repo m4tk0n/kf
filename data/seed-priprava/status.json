@@ -13,38 +13,40 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Ověřena oficiální identita S.P.S., oficiální název turné a celkový počet 14 odehraných koncertů. Zapsána první zastávka 7. 10. 2022 v Liberci.",
+    "last_checkpoint": "Zapsáno všech 14 zastávek turné jako samostatné eventy, včetně 14 míst, zdrojů a vazeb na turné. Otevřený rozpor u Teplic 10. 12. vs 16. 12. 2022 a neúplné line-upy u části zastávek.",
     "completed_steps": [
-      "Načtena metodika a prázdné indexy nového úložiště.",
-      "Ověřen oficiální profil a historie S.P.S.",
-      "Ověřeno oficiální oznámení turné a souhrn 14 odehraných koncertů.",
-      "Zapsána první zastávka Liberec 7. 10. 2022 včetně místa a zdrojů."
+      "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
+      "Zapsána první zastávka Liberec 7. 10. 2022.",
+      "Zapsáno dalších 13 zastávek včetně Bratislavy; vytvořena venue, event a source data.",
+      "Vytvořeny české a slovenské event/venue indexy a doplněn registr turné."
     ],
-    "next_step": "Dohledat a zapsat zbývající zastávky turné včetně úplných line-upů a venue; zvlášť vyřešit rozpor Teplice 10. 12. vs 16. 12. 2022.",
+    "next_step": "Dohledat úplné line-upy a samostatné profily dalších doložených účinkujících; ověřit rozpor termínu Teplice a chybějící detaily venue.",
     "open_questions": [
-      "Úplnost line-upu jednotlivých zastávek zatím není ověřena.",
-      "Oficiální archiv uvádí Teplice 10. 12. 2022, Darkzin uvádí 16. 12. 2022.",
-      "Ověřit přesný stav každého vystoupení a případné přesuny."
+      "Teplice: oficiální archiv uvádí 10. 12. 2022, Darkzin detail odehrané akce uvádí 16. 12. 2022; potvrdit přesun nebo chybu.",
+      "U části eventů je potvrzena účast S.P.S., ale úplný line-up zatím není ověřen.",
+      "Další účinkující doložení ze zdrojů: S.N.A.D., Eternal Fire, Tragedis, Nežfaleš, Supertesla, Zaseklý Stroje, No More Hiroshima, VHS a Driák; profily a vazby zatím nejsou vytvořeny.",
+      "U některých venue chybí přesná adresa a GPS."
     ]
   },
-  "last_completed": null,
-  "next_step": "Pokračovat další zastávkou turné Jsme v hajzlu 2022 – Ostrava 8. 10. 2022.",
+  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: všech 14 zastávek zapsáno.",
+  "next_step": "Doplnit profily a vazby dalších doložených účinkujících a ověřit otevřené rozpory.",
   "counts": {
     "bands": 1,
-    "venues": 1,
-    "events": 1,
+    "venues": 14,
+    "events": 14,
     "tours": 1,
-    "sources": 4
+    "sources": 17
   },
   "next_ids": {
     "band": "000002",
-    "venue": "000002",
-    "event": "000002",
+    "venue": "000015",
+    "event": "000015",
     "tour": "000002"
   },
   "production_import": false,
   "notes": [
-    "Nové úložiště je jediným zdrojem pravdy; žádná data nebyla importována do produkce.",
-    "Line-upy, které nejsou ve zdrojích doložené, se nesmějí domýšlet."
+    "Autoritativní úložiště je data/seed-priprava.",
+    "Do produkce nebylo nic importováno.",
+    "Teplice jsou vedeny k datu archivního detailu 16. 12.; původně oznámené datum 10. 12. zůstává zaznamenáno jako rozpor."
   ]
 }
