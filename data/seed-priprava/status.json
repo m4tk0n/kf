@@ -13,7 +13,7 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Doplněny adresy a GPS u dalších čtyř venue a adresa Cihellny; Melodka má popsanou historickou posloupnost provozoven. Z 14 venue zbývá bez GPS pouze Cihellna; Bílej Medvěd má nevyřešený rozdíl adres Prokopova 336 vs. Prokopova 30. Další krok je kontrola integrity celého katalogu.",
+    "last_checkpoint": "Ověřeno, že index/indext.json a tour/_tour.json obsahovaly identické záznamy turné. Redundantní tour/_tour.json odstraněn; jediným souborem s evidencí turné zůstává index/indext.json. Vazby eventů přes tour_id a seznam zastávek v indext.json zůstávají zachovány.",
     "completed_steps": [
       "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
       "Zapsána první zastávka Liberec 7. 10. 2022.",
@@ -39,7 +39,8 @@
       "Prověřen rozpor data teplické zastávky. Oficiální seznam S.P.S. zveřejněný 31.10.2022 uvádí 10.12.2022; archiv odehraných koncertů S.P.S. i archiv programu KNAK uvádějí 16.12.2022. Oba pozdější záznamy jsou z databáze Darkzin, proto nejde o nezávislé potvrzení. Nebyl nalezen přímý doklad přesunu ani primární post-event zdroj; event zůstává needs_review s datem 16.12.2022 podle archivního detailu. U venue KNAK doplněna adresa Rooseveltovo náměstí 265/3, Teplice a GPS 50.63912, 13.805404; souřadnice nezávisle odpovídají koncertnímu katalogu KoncertyBrno. Přidány tři zdrojové záznamy pro profil venue.",
       "Doplněna adresa a GPS KNAK Teplice: Rooseveltovo náměstí 265/3, 415 03 Teplice; 50.63912, 13.805404. Adresa odpovídá Firmy.cz, GPS je potvrzena shodou s Darkzin a koncertním katalogem KoncertyBrno. Vytvořen zdrojový soubor se třemi source záznamy.",
       "Rozšířena lokalizace dalších 8 venue v síti turné: Bunkr club, Klub Barrák, Baronka, MC Fabrika, Lucky Pery club, KlonDike music club, Slash bar a Randal Club. Doplněny adresy a GPS podle profilů venue v Darkzin; pro každé venue byl vytvořen samostatný source záznam. U Barráku je výslovně zachována historická adresa Havlíčkovo nábř. 28 pro koncert z října 2022 a současná adresa Fügnerova 595/1 po přestěhování v létě 2023.",
-      "Doplněny údaje zbývajících pěti venue: Bílej Medvěd (Prokopova 336, GPS 49.7416584, 13.3792319; městský katalog současně uvádí Prokopova 30, rozpor ponechán v poznámce), Rock Café (Národní 116/20, GPS 50.0820111, 14.4184177), Cihellna (Tesařská 728, GPS nedohledáno), Melodka a Falcon Club. U Melodky opravena časová identita adres: koncert z 29.10.2022 se konal v původním prostoru na Kounicově; klub se na konci 2023 přesunul dočasně na Palackého třídu a od roku 2026 působí na Pisárecké 270/9 (GPS 49.1913998, 16.5649554). Falcon Club má adresu Kpt. Jaroše 118 a GPS 49.3958076, 13.2901687. Přidáno 10 source záznamů v pěti souborech."
+      "Doplněny údaje zbývajících pěti venue: Bílej Medvěd (Prokopova 336, GPS 49.7416584, 13.3792319; městský katalog současně uvádí Prokopova 30, rozpor ponechán v poznámce), Rock Café (Národní 116/20, GPS 50.0820111, 14.4184177), Cihellna (Tesařská 728, GPS nedohledáno), Melodka a Falcon Club. U Melodky opravena časová identita adres: koncert z 29.10.2022 se konal v původním prostoru na Kounicově; klub se na konci 2023 přesunul dočasně na Palackého třídu a od roku 2026 působí na Pisárecké 270/9 (GPS 49.1913998, 16.5649554). Falcon Club má adresu Kpt. Jaroše 118 a GPS 49.3958076, 13.2901687. Přidáno 10 source záznamů v pěti souborech.",
+      "Odstraněn duplicitní soubor tour/_tour.json; indext.json je jediným zdrojem záznamů turné podle metodiky."
     ],
     "next_step": "Provést validační kontrolu všech JSON souborů, jedinečnosti ID a indexů, odkazů eventů na kapely/venue, source links a obousměrné vazby turné. Ověřit také historickou adresu Barráku a Melodky proti datům eventů. Neuzavírat otevřené rozpory Teplice a Bílej Medvěd bez nového důkazu.",
     "open_questions": [
@@ -54,7 +55,7 @@
       "Pec pod Sněžkou: archiv koncertů Driáku na Bandzone potvrzuje společný koncert Driák, VHS PUNK a S.P.S. dne 3.12.2022; účast Driáku a VHS je nyní confirmed_performed."
     ]
   },
-  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: doplněna lokalizace všech venue; u Cihellny GPS nedohledáno, u Bíleho Medvěda otevřen rozdíl adres.",
+  "last_completed": "Opraven datový model turné: evidence je pouze v json/index/indext.json, duplicitní json/tour/_tour.json odstraněn.",
   "next_step": "Provést validační kontrolu všech JSON souborů, jedinečnosti ID a indexů, odkazů eventů na kapely/venue, source links a obousměrné vazby turné. Ověřit také historickou adresu Barráku a Melodky proti datům eventů. Neuzavírat otevřené rozpory Teplice a Bílej Medvěd bez nového důkazu.",
   "counts": {
     "bands": 12,
