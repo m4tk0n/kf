@@ -13,8 +13,9 @@ data/seed-priprava/
 ├── status.json
 └── json/
     ├── band/
-    │   ├── #/
-    │   ├── a/ ... z/
+    │   ├── <iso2>/
+    │   │   ├── #/
+    │   │   └── a/ ... z/
     ├── venue/
     │   ├── cz/
     │   ├── sk/
@@ -66,14 +67,14 @@ Všechny cesty níže jsou relativní ke kořeni `data/seed-priprava/json/`.
 
 ### 3.1 Kapely
 
-`band/<letter-or-#>/<id>_<iso2>_<slug>.json`
+`band/<iso2>/<letter-or-#>/<slug>_<id>.json`
 
 Příklady:
-- `band/s/000000_cz_sps.json`
-- `band/t/000123_cz_the-fialky.json`
-- `band/#/000124_sk_123-punk.json`
+- `band/cz/s/sps_000001.json`
+- `band/cz/t/the-fialky_000123.json`
+- `band/sk/#/123-punk_000124.json`
 
-Adresář určuje první znak zobrazovaného kanonického názvu po odstranění diakritiky a převodu na malá písmena. Členy názvu The/Die/Los neodstraňovat. Nealfabetický začátek patří do `#/`. ISO2 je ověřená země původu kapely, nikoli země aktuálního působení. Není-li země ověřena, nesmí se kód domýšlet; záznam zůstane v pracovním stavu bez falešného ISO2 a dostane úkol k ověření.
+Nejprve se použije dvoupísmenný ISO 3166-1 alpha-2 kód ověřené země původu kapely (malými písmeny). Teprve uvnitř této země se soubor zařadí do podsložky podle prvního znaku kanonického zobrazovaného názvu: po odstranění diakritiky a převodu na malá písmena; členy názvu The/Die/Los se neodstraňují. Nealfabetický začátek patří do `#/`. Název souboru je normalizovaný slug kanonického názvu, podtržítko a šestimístné ID. Pořadí je vždy `slug_id`, nikoli `id_iso2_slug`. ISO2 označuje ověřenou zemi původu, nikoli zemi aktuálního působení. Není-li země původu ověřena, ISO2 se nesmí domýšlet a kapela se zatím nezařadí do ostré adresářové struktury; zůstane v pracovním seznamu k ověření.
 
 ### 3.2 Venue
 
@@ -142,7 +143,7 @@ Index kapel a venue obsahuje `type` a `items[]`; každá položka obsahuje `id` 
   "country_code": "CZ",
   "letter": "s",
   "items": [
-    { "id": "000123", "file": "band/s/000123_cz_sps.json" }
+    { "id": "000123", "file": "band/cz/s/sps_000123.json" }
   ]
 }
 ```
