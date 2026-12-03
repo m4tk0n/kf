@@ -1,0 +1,63 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-krest-ra-dost-bez-sance-2021-06-12",
+    "url": "https://bandzone.cz/bezsance?at=gig&cd=1&gy=2021",
+    "domain": "bandzone.cz",
+    "title": "Křest alba RA-DOST a 7 let Bez Šance – archiv 2021",
+    "source_type": "band_concert_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-krest-alba-ra-dost-bez-sance-police-2021-06-12",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Archiv uvádí akci 12.6.2021 v Hospůdce U Pavla, 18:00, 220 Kč a line-up pěti kapel."
+      },
+      {
+        "entity_key": "band-bez-sance-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bez Šance je pořadatelská kapela a název akce připomíná její sedmé výročí."
+      },
+      {
+        "entity_key": "band-houba-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Houba je uvedena v archivu jako účinkující."
+      },
+      {
+        "entity_key": "band-baby-secondhand-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Baby Secondhand je uveden v archivu jako účinkující."
+      },
+      {
+        "entity_key": "band-blank-out-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Blank Out je uveden v archivu jako účinkující."
+      },
+      {
+        "entity_key": "band-svindl-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Švindl je uveden v archivu jako účinkující."
+      },
+      {
+        "entity_key": "band-aldo-raine-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "ALDO RAINE je uveden v archivu jako účinkující."
+      },
+      {
+        "entity_key": "venue-hospudka-u-pavla-zderina-police-nad-metuji",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv uvádí Hospůdku U Pavla, Police nad Metují."
+      }
+    ],
+    "notes": "Line-up potvrzují také archivy Houby a Švindlu; oficiální historie Bez Šance potvrzuje, že křest alba skutečně proběhl 12.6.2021."
+  }
+]
