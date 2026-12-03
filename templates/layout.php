@@ -25,7 +25,8 @@ $clearFilterSession = (string)($_GET['clear_filter_session'] ?? '') === '1';
 <script src="<?= e(asset('js/filters.js')) ?>" defer></script>
 <script src="<?= e(asset('js/app.js')) ?>" defer></script>
 <?php if (($path ?? '') === 'seed/test'): ?><script src="<?= e(asset('js/seed-test.js')) ?>" defer></script><?php endif; ?>
-<?php if (($path ?? '') === 'seed/validator'): ?>
+<?php // Load the dedicated validator assets only on its own route.
+if (($path ?? '') === 'seed/validator'): ?>
 <link rel="stylesheet" href="<?= e(url('validator/validator.css')) ?>?v=<?= (int)(@filemtime(KF_ROOT . '/validator/validator.css') ?: 0) ?>">
 <script src="<?= e(url('validator/validator.js')) ?>?v=<?= (int)(@filemtime(KF_ROOT . '/validator/validator.js') ?: 0) ?>" defer></script>
 <?php endif; ?>

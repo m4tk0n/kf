@@ -1,5 +1,5 @@
 <?php
-// validator/controller.php
+// validator/controller.php — prepares read-only scan data for the validator page.
 declare(strict_types=1);
 
 require_once __DIR__ . '/scanner.php';

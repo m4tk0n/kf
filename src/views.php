@@ -17,6 +17,7 @@ function render(string $tpl, array $vars = []): string
     if (!preg_match('/^[a-z_]+$/', $tpl)) {
         throw new InvalidArgumentException('Neplatný název šablony.');
     }
+    // Validator page source is kept with its dedicated assets in /validator/.
     $file = $tpl === 'seed_validator'
         ? KF_ROOT . '/validator/page.php'
         : abs_path((string)cfg('paths.templates')) . '/' . $tpl . '.php';
@@ -59,6 +60,7 @@ function menu_items(?array $user): array
     if ((int)$user['id'] === 2) {
         $items[] = ['label' => t('menu.db'), 'href' => url('db')];
         $items[] = ['label' => t('menu.seed_history'), 'href' => url('seed/history')];
+        // Only the real active user ID 2 receives the validator menu entry.
         $items[] = ['label' => t('seed.menu.validator'), 'href' => url('seed/validator')];
         $items[] = ['label' => t('menu.diagnostics'), 'href' => url('diagnostics')];
     }

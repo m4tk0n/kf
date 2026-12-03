@@ -1,5 +1,5 @@
 <?php
-// validator/page.php
+// validator/page.php — rendered by the application's guarded seed/validator route.
 /** @var array $validator */
 $validator = is_array($validator ?? null) ? $validator : [];
 $issues = (array)($validator['issues'] ?? []);

@@ -32,6 +32,7 @@ function kf_dispatch(): void
         'seed/process' => 'route_seed_process',
         'seed/log' => 'route_seed_tool',
         'seed/review' => 'route_seed_tool',
+        // Seed Validator shares the guarded seed-tools entry point.
         'seed/validator' => 'route_seed_tool',
         'seed/db' => 'route_seed_tool',
         'seed/test' => 'route_seed_tool',

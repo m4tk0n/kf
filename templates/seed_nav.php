@@ -6,6 +6,7 @@ $seedLinks = [
     'seed/run' => t('seed.menu.run'),
     'seed/log' => t('seed.menu.log'),
     'seed/review' => t('seed.menu.review'),
+    // The validator is part of the private seed-tool navigation.
     'seed/validator' => t('seed.menu.validator'),
     'seed/db' => t('seed.menu.db'),
 ];

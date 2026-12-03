@@ -69,6 +69,7 @@ return [
     'menu.seed_history' => 'Seed history',
     'seed.menu.log' => 'Log',
     'seed.menu.review' => 'Schvalování',
+    // Shared label used by the user menu and the private seed navigation.
     'seed.menu.validator' => 'Seed Validator',
     'seed.menu.db' => 'DB',
     'seed.menu.install' => 'Install',

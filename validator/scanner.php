@@ -1,5 +1,5 @@
 <?php
-// validator/scanner.php
+// validator/scanner.php — read-only validation of the seed-preparation JSON tree.
 declare(strict_types=1);
 
 /**

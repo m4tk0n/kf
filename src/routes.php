@@ -712,6 +712,7 @@ function route_seed_tool(): never
         page(t('seed.menu.review'), 'seed_review', $vars);
     }
 
+    // Validator stays read-only and is available only after seed_admin_guard().
     if ($section === 'seed/validator') {
         require_once KF_ROOT . '/validator/controller.php';
         $vars['validator'] = kfv_page_data();
