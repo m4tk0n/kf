@@ -43,19 +43,19 @@
     ],
     "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran."
   },
-  "last_completed": "Zapsán FFUD Fest vol. XV (Sereď, 8.–9.8.2025), doplněno 22 plných profilů kapel z line-upu a doloženy změny oproti původnímu programu. Výzkum pokračuje do hloubky 5 hran; produkční import neproveden.",
+  "last_completed": "Zapsány první koncerty RozpoR (1999), Rozpor & Adacta (13.2.2026), HLUK #4 (4.9.2026; announced, line-up conflict), 17 let Azylu (29.8.2026; post-event report) a NIGHTMARE OR REALITY 18 (25.7.2026; announced, bez post-event reportu). Doplněny nové profily kapel, venue, eventů a zdrojů. Aktivní větev RozpoR má limit 3 hran; produkční import neproveden.",
   "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran.",
   "counts": {
-    "bands": 70,
-    "venues": 28,
-    "events": 42,
+    "bands": 83,
+    "venues": 31,
+    "events": 47,
     "tours": 2,
-    "sources": 155
+    "sources": 176
   },
   "next_ids": {
-    "band": "000071",
-    "venue": "000029",
-    "event": "000043",
+    "band": "000084",
+    "venue": "000032",
+    "event": "000048",
     "tour": "000003"
   },
   "production_import": false,
@@ -131,7 +131,7 @@
         "name": "Baby Secondhand"
       },
       "topic": "Koncertní historie Baby Secondhand a navazující síť kapel, festivalů, akcí a míst",
-      "status": "active",
+      "status": "paused",
       "max_depth": 5,
       "last_checkpoint": "Zapsán FFUD Fest vol. XV v Camping Sereď (SK), 8.–9.8.2025 (event 000042, venue 000028). Doplněno 22 plných profilů českých/slovenských kapel z programu. Post-event report potvrzuje řadu vystoupení a změnu line-upu: Controlled Existence odpadli, nahradili je Six Score (AT).",
       "completed_steps": [
@@ -258,6 +258,64 @@
         "28.10.2023: Blackout Vol. 3, KC Jitka, Jindřichův Hradec – ověřit úplný line-up a účast Baby Secondhand.",
         "21.6.2024: SOS Fest IX, areál WooX/Moravolen, Jeseník – ověřit celý program a přesné místo.",
         "Dokončit deduplikovaný průchod všech 56 koncertních záznamů Baby Secondhand proti Bandzone, Festivaly.eu, Plzeňské hudbě a archivům pořadatelů."
+      ]
+    },
+    {
+      "id": "rozpor",
+      "root_entity": {
+        "type": "band",
+        "id": "000071",
+        "key": "band-rozpor-sk",
+        "name": "RozpoR"
+      },
+      "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
+      "status": "active",
+      "max_depth": 3,
+      "last_checkpoint": "Zapsány první koncerty RozpoR (1999), Rozpor & Adacta (13.2.2026), HLUK #4 (4.9.2026), 17 let Azylu (29.8.2026) a NIGHTMARE OR REALITY 18 (25.7.2026). Doplněny profily českých a slovenských kapel a dvou zahraničních účinkujících Crow Noise (MY) a Fatface (GR); foreign bands jsou evidovány bez další rekurze.",
+      "completed_steps": [
+        "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
+        "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
+        "Založen samostatný source profil RozpoR; aktualizován indexb_sk_r.json a čítač band na 71.",
+        "Ověřeno: vznik květen 1999; první koncert 2.10.1999 v garážovém komplexu na Pionierskej ulici v Bratislavě; další koncert 26.11.1999 v DK Dúbravka.",
+        "Zjištěny koncertní kandidáty z let 2024–2026 v ČR a SR; zatím nebyly zapsány jako eventy, dokud neproběhne deduplikace a kontrola úplného line-upu.",
+        "Založen plný profil Wargame (000072, Bratislava, SK) s Bandcamp diskografií a doloženou aktivitou nejpozději od roku 2020.",
+        "Založen plný profil Mental Tension (000073, Trenčín, SK) s diskografií DEMO (2016), split 7-inch s Medication Time (2018) a SLON (2018).",
+        "Založeno venue Kabinet Múz v Brně (000029), adresa Sukova 49/4 a GPS 49.1956153, 16.6125552.",
+        "Zapsán odehraný koncert Rozpor & Adacta – Brno 2026 dne 13.2.2026 (event 000043), s kompletním line-upem Wargame, Mental Tension, Adacta a RozpoR. Report potvrzuje přibližně 140 návštěvníků, vstupné 300 Kč, start akce 20:00; Wargame začali skutečně ve 20:30, Mental Tension v 21:15. Adacta a RozpoR vystoupili, jejich skutečné časy nástupu nebyly potvrzeny.",
+        "Aktualizovány indexy slovenských kapel M a W, českých míst a českých akcí 2026; čítače nastaveny na band 73, venue 29, event 43.",
+        "Zapsán první koncert RozpoR dne 2.10.1999 v garážovém komplexu na Pionierskej ulici v Bratislavě (event 000044); první_concert v profilu kapely propojen s datem. Přesná identita venue není doložena, St.Oi! není zahrnuta do line-upu, protože zdroj uvádí pouze její zkušebnu ve stejném komplexu.",
+        "Založeny plné profily Nekultúra (000074; alias Masová Onania), Municia (000075), Right to Kill (000076) a Zloba (000077) včetně diskografií a zdrojů.",
+        "Založeno venue Garáže Bratislava (000030), adresa Pod Prístavným mostom / Prístavná 9 a GPS 48.141918, 17.1452567.",
+        "Zapsán event HLUK #4 dne 4.9.2026 (000045) v Garážích Bratislava. Event je v archivech veden jako minulý, ale line-up má rozpor: původní oznámení uvádí Nekultúru, pozdější listingy Muníciu. Obě vazby jsou zachovány jako announced; důvod změny a skutečné odehrání jednotlivých kapel nejsou potvrzeny.",
+        "Aktualizovány slovenské indexy kapel N/M/R/Z, index míst SK a index akcí SK/2026; čítače nastaveny na band 77, venue 30, event 45.",
+        "Založeny plné profily Léthé (000078, emo crust Praha/Liberec), Kibera (000079, Beroun), ZVLN (000080, alternative rap Děčín) a Nummer Zwei (000081, punk Děčín). Interpunkce je použita již existujícím ID 000041.",
+        "Založeno venue Azyl Pivní Bar v Liberci (000031), adresa Široká 302/31, GPS 50.769465, 15.0504092.",
+        "Zapsán event 17 let Azylu aneb Mejdan roku v Azyláku dne 29.8.2026 (000046). Post-event report potvrzuje Léthé, Kibera, RozpoR a Interpunkce; pořadatel potvrzuje pět vystupujících kapel a report uvádí ZVLN jako poslední kapelu, takže ZVLN je vedena jako odehraná. Původní program obsahuje šest jmen včetně Nummer Zwei; report ji nejmenuje a pořadatel děkuje pěti kapelám. Nummer Zwei zůstává announced, protože její neúčast, důvod a případná náhrada nejsou výslovně doloženy.",
+        "U Léthé je zaznamenána absence baskytaristky z důvodu kolize s dalšími projekty; kapela jako celek vystoupila.",
+        "Aktualizovány české indexy kapel K/L/N/Z, český index míst a index akcí CZ/2026; čítače nastaveny na band 81, venue 31, event 46.",
+        "Založeny evidenční profily zahraničních účinkujících Crow Noise (000082, Malajsie) a Fatface (000083, Řecko); další rekurze do zahraničních kapel se neprovádí.",
+        "Zapsán event NIGHTMARE OR REALITY 18 dne 25.7.2026 (000047) v Garážích Bratislava. Archiv potvrzuje začátek 18:30 a kompletní line-up Crow Noise (MAL), Right to Kill, Wargame a Fatface (GRE). Event je v archivech veden jako minulý, ale post-event report nebyl nalezen; všechny kapely zůstávají announced.",
+        "Aktualizovány indexy kapel MY/C a GR/F a index akcí SK/2026; čítače nastaveny na band 83, venue 31, event 47.",
+        "Kontrola metodiky hloubky: aktivní větev RozpoR je nastavena na maximálně 3 doložené hrany podle aktuálního README. Starší větev Baby Secondhand si zachovává vlastní dřívější pokyn k 5 hranám.",
+        "Opraven stav eventů bez post-event důkazu: HLUK #4 a NIGHTMARE OR REALITY 18 zůstávají announced; jejich pozdější archivní zařazení samo o sobě nedokládá uskutečnění."
+      ],
+      "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran.",
+      "open_questions": [
+        "9.–11.7.2026: Pohoda Festival 2026, letiště Trenčín. RozpoR má set 10.7. v 02:30–03:30 na EUrópa Stage; ověřit oficiální program a odehrání, projít relevantní slovenské a české kapely celého festivalu.",
+        "8.5.2026: HLUK #3, Garáže Bratislava. Ověřit line-up a vystoupení RozpoR.",
+        "2.5.2026: DIY Fest 2026, Cesta, Tábor. Ověřit celý festivalový line-up a účast RozpoR.",
+        "11.4.2026: Rozpor - Trnava, 10BAR. Ověřit line-up a venue.",
+        "10.4.2026: Pivnica & Rozpor & Nä, BarBar Zvolen. Ověřit line-up a profily Pivnica/Nä.",
+        "14.3.2026: Zputnik & Rozpor, loď Kamina, Praha. Ověřit úplný line-up, místo, skutečné odehrání a profil Zputnik.",
+        "14.2.2026: Mejdan Pouliční Zvěře, Rock Hill music club, Ostrava. Ověřit kompletní line-up a odehrání RozpoR.",
+        "5.12.2026: Mikulášsky benefit pre ultras Ľvov, Klub Lúč, Trenčín – Darkzin označuje akci jako zrušenou, zatímco Hapsy ji stále uvádí. Ověřit původní program, stav a důvod zrušení.",
+        "14.2.2025: NOISE Bar, Bohuslavice nad Metují – Leptospirosy, Aso-Naga, Rozruch, RozpoR. Ověřit report a profily.",
+        "15.2.2025: Tattooed BOi!s Punk HC Party, Hudební klub Ponorka, Litvínov – RozpoR, Just wär, Aculeos, The Peacemakers. Ověřit program.",
+        "7.5.2025: Solidrones Fundraiser, Pink Whale, Bratislava – RozpoR, Adacta, Beton, Kanál. Ověřit report a doplnit profily chybějících kapel.",
+        "11.1.2025: Winter Oi! Is Coming, Futurum Music Bar, Praha – kompletní sestava a skutečné vystoupení.",
+        "2.2.–25.5.2024: Make Moravia Great Again Tour – devět zastávek; ověřit každou zastávku, venue, line-up a odehrání RozpoR, MÄRNØ a Distax.",
+        "2023–2022: koncerty a festivaly včetně Detonator Festu, Hot Dog Festu, Pohody, Vzdor Festu, Punkáči v Exilu, Papagajův Punk/Papouch 30, PuNk'S Not Dead Festu, Číro Festu, OHY Festu, Punkáči deťom a dalších. Deduplikovat podle existujících event indexů.",
+        "1999–2021: z oficiální biografie ověřit konkrétní koncerty a festivaly včetně prvních garážových akcí, Punk Island 2008, MayDay Praha, Antifestu a Koncertu proti násilí 2005."
       ]
     }
   ],
