@@ -26,8 +26,20 @@
         "entity_type": "venue",
         "field_name": "name;city;address",
         "evidence": "Místo konání je uvedeno jako KlonDike music club, Pec pod Sněžkou."
+      },
+      {
+        "entity_key": "band-driak-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "Festivaly.eu uvádí Driák v line-upu."
+      },
+      {
+        "entity_key": "band-vhs-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "Festivaly.eu uvádí VHS v line-upu."
       }
     ],
-    "notes": null
+    "notes": "Festivaly.eu uvádí trojici S.P.S., Driák a VHS; samostatný report o skutečném vystoupení doprovodných kapel nebyl nalezen."
   }
 ]
