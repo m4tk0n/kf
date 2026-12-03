@@ -1,0 +1,21 @@
+[
+  {
+    "type": "source",
+    "key": "source-randal-club-bratislava-profile",
+    "url": "https://www.darkzin.cz/kluby-slovensko/randal-club/",
+    "domain": "www.darkzin.cz",
+    "title": "Randal Club – profil hudebního klubu",
+    "source_type": "venue_profile",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-randal-club-bratislava",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps",
+        "evidence": "Profil klubu uvádí adresu Karpatská 3089/2 a GPS 48.1569826, 17.1138865."
+      }
+    ],
+    "notes": "Profil venue v katalogu Darkzin; použit pro doplnění adresy a GPS."
+  }
+]
