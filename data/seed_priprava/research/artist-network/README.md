@@ -424,7 +424,7 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Kandidátní video RozpoR: https://www.youtube.com/watch?v=egBFcjFij-c – název uvádí celý koncert z Pohody 2026, ale původ a obsah je třeba nezávisle ověřit.
 - Event zatím obsahuje pouze vybrané CZ/SK kapely relevantní pro punk/rock/metalovou síť; **celý hudební line-up všech dnů a pódií je otevřený úkol**.
 - Zdroje: https://www.pohodafestival.sk/index.php/sk/artist/rozpor-2026 ; https://www.pohodafestival.sk/en/timeline/wednesday ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/news/pohoda-festival-2026-official-aftermovie ; https://www.protisedi.cz/reportaz-pohoda-2026/
-- Aktuální čítače v tomto checkpointu: 109 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000110`, venue `000033`, event `000049`.
+- Aktuální čítače v tomto checkpointu: 116 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000117`, venue `000033`, event `000049`.
 
 
 ### Další objev přes Pohodu – The Wilderness
@@ -458,7 +458,7 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - **Oprava Garage & Tony Ducháček (`000097`):** původní profil chybně tvrdil, že jde o samostatnou kapelu vzniklou v roce 1993 po rozdělení Garáže. Primární profil Pohody uvádí vznik skupiny na přelomu 70. a 80. let kolem Iva Pospíšila a příchod Tonyho Ducháčka v roce 1982. Profil, diskografie, source záznam i popis eventu byly opraveny; hypotéza o rozdělení v roce 1993 byla odstraněna.
 - Další sobotní položky k ověření a doplnění: Jana Kirschner & Robert Balzar Trio, Life Goes On: OLIVER TREEbute by B-Complex, Stroon, Vesnu, Akustika, Christina Mantis, MonoPlastic, Blue Mental, Krtko Bain, Duplex Komplex a další slovenské hudební projekty. U každé položky je nutné ověřit, zda jde o kapelu, sólový projekt, DJ nebo nehudební pořad.
 - Zdroje: https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/david-koller ; https://www.pohodafestival.sk/en/artist/medial-banana ; https://www.pohodafestival.sk/en/artist/para-2026 ; https://www.pohodafestival.sk/en/artist/longital ; https://www.pohodafestival.sk/en/artist/chor-vazskych-muzikantov ; https://www.pohodafestival.sk/en/artist/gleb-2026 ; https://www.davidkoller.cz/ ; https://medialbanana.com/music/ ; https://www.para.sk/ ; https://longital.com/ ; https://www.chvm.sk/ ; https://www.hudbas.sk/gleb
-- Aktuální stav: 109 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000110`, venue `000033`, event `000049`. Produkční import nebyl proveden.
+- Aktuální stav: 116 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000117`, venue `000033`, event `000049`. Produkční import nebyl proveden.
 
 ### Pohoda 2026 – další sobotní interpreti
 
@@ -473,4 +473,23 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Pro všechny entity byly vytvořeny profily, source záznamy, indexové položky a eventové vazby. Účasti zůstávají `announced` do individuálního post-event potvrzení.
 - Zdroje: https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/akustika ; https://www.pohodafestival.sk/en/artist/blue-mental ; https://www.pohodafestival.sk/en/artist/monoplastic ; https://www.pohodafestival.sk/en/artist/stroon ; https://www.pohodafestival.sk/en/artist/vesnu ; https://www.pohodafestival.sk/en/artist/jana-kirschner-robert-balzar-trio
 - Další krok: doplnit zbývající slovenské hudební projekty sobotního programu, poté dokončit ostatní dny Pohody 2026 a následně rozvíjet koncertní historii prioritních kapel do pěti hran.
-- Aktuální stav: 109 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000110`, venue `000033`, event `000049`. Produkční import nebyl proveden.
+- Aktuální stav: 116 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000117`, venue `000033`, event `000049`. Produkční import nebyl proveden.
+
+### Pohoda 2026 – doplnění celé scény Garáž a dalších sobotních účinkujících
+
+- Event `000048` nyní eviduje **34 účinkujících**.
+- Nové profily, source záznamy, indexy a eventové vazby:
+  - `000110` Christina Mantis (SK, Košice; rock’n’roll/soul/punk; eponymní EP 2025) – 11. 7., 17:45–18:45, Café Kušnierik.
+  - `000111` Krtko Bain (SK; alternativní/noise rock) – 12. 7., 02:40–03:20, Garáž.
+  - `000112` Duplex Komplex (SK, Bratislava; elektronika/trip-hop/post-punk; EP pseudodiy) – 12. 7., 04:00–04:40, Garáž.
+  - `000113` LOW KUNST CREW (SK; rap/punkový projekt Adama Karáseka, Lukáše Brutovského a DJ Anny Andrisové) – 10. 7., 01:20–02:00, Garáž.
+  - `000114` Marhule (SK, Nitra; antipunk; Dno dien a Odvrátená strana chleba) – 10. 7., 02:40–03:20, Garáž.
+  - `000115` satur99999 (SK, východní Slovensko; punk/post-club/rap) – 10. 7., 04:00–04:50, Garáž.
+  - `000116` B-Complex (SK, Bratislava; drum’n’bass DJka a producentka Matia Lenická) – speciální set Life Goes On: OLIVER TREEbute by B-Complex, 11. 7., 21:30–22:20, Zlatý Bažant Stage.
+- **Garáž je kompletní:** všech šest oficiálně uvedených projektů je propojeno – Blue Mental (`000105`), LOW KUNST CREW (`000113`), Marhule (`000114`), satur99999 (`000115`), Krtko Bain (`000111`) a Duplex Komplex (`000112`).
+- U LOW KUNST CREW je zaznamenán původ spojením Nízka Kultúra a Nižšie Rozlíšenie; tyto předchozí projekty nebyly bez důkazu samostatných koncertních identit importovány jako další kapely.
+- U B-Complex používá profil aktuální jméno **Matia Lenická** podle novějších zdrojů; starší prameny uvádějí dřívější jméno Matúš Lenický. Není převzato jako aktuální jméno.
+- U Marhule je zachován rozpor v dataci debutu *Dno dien*: Denník N uvádí 2019, zatímco Bandcamp eviduje digitální vydání 23. 11. 2021.
+- Zdroje: https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/christina-mantis ; https://www.pohodafestival.sk/en/artist/krtko-bain ; https://www.pohodafestival.sk/en/artist/duplex-komplex ; https://www.pohodafestival.sk/en/artist/low-kunst-crew ; https://www.pohodafestival.sk/en/artist/marhule ; https://www.pohodafestival.sk/en/artist/satur99999 ; https://www.pohodafestival.sk/en/artist/life-goes-on-oliver-treebute-by-b-complex ; https://www.radiokosice.sk/christina-mantis-vydava-debutove-ep-plne-emocii-a-drzosti ; https://dennikn.sk/5317813/kapela-marhule-pocuvaju-nas-mentalni-dobrodruhovia-ktori-maju-zvlastny-problem/ ; https://marhule.bandcamp.com/album/dno-dien ; https://goout.net/sk/b-complex/pzkqumc/ ; https://sharpe.sk/matia-lenicka/
+- Další úkol: projít sobotní hudební program ostatních scén, zejména slovenské DJ/projekty Gabanna B2B Galagha w MC Fava, Ke3n B2B Subtension, DJ Pupišta & Nuts, Chichi-Chuchu, Spectakuläre Paula, #zlomenyskejter, DJ Džbán, Sancta, Beyuz, Dalyb, Ultrazvuk a RudeBoys Radio. Následně obdobně doplnit další dny; diskuse, workshopy a divadlo nejsou kapely.
+- Aktuální stav: 116 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000117`, venue `000033`, event `000049`. Produkční import nebyl proveden.
