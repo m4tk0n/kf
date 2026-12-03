@@ -12,7 +12,7 @@
   "tour_id": "000001",
   "event_type": "concert",
   "status": "performed",
-  "start_time": null,
+  "start_time": "20:00",
   "end_time": null,
   "price": null,
   "lineup": [
@@ -21,9 +21,15 @@
       "name": "S.P.S.",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": null,
+      "name": "ETERNAL FIRE",
+      "participation_status": "announced",
+      "billing": "support"
     }
   ],
-  "lineup_note": "Kompletní line-up této zastávky nebyl v použitém zdroji doložen; další účinkující se nedoplňují odhadem.",
+  "lineup_note": "Detail akce uvádí SPS a ETERNAL FIRE; účast ETERNAL FIRE je zatím doložena jako součást oznámeného programu, nikoli samostatným post-event reportem.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -34,6 +40,11 @@
       "key": "sps-jsme-v-hajzlu-2022-official",
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv kapely: říjnové a listopadovo-prosincové zastávky turné; kapela 15.12.2022 potvrzuje dokončení turné a 14 odehraných koncertů."
+    },
+    {
+      "key": "sps-ash-eternal-fire-2022",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-as/",
+      "note": "Detail akce: 22.10.2022, Cihellna, 20:00, SPS a ETERNAL FIRE."
     }
   ]
 }
