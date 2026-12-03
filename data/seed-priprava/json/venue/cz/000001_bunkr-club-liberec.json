@@ -6,8 +6,11 @@
   "city": "Liberec",
   "country": "CZ",
   "country_code": "CZ",
-  "address": "nám. Tržní 876/11, Liberec, Česko",
-  "gps": null,
+  "address": "náměstí Tržní 876/11, Liberec, Česko",
+  "gps": {
+    "lat": 50.774402,
+    "lon": 15.061395
+  },
   "urls": [],
   "description": {
     "period": null,
@@ -17,6 +20,10 @@
     {
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-liberec/",
       "note": "Archivní detail koncertu uvádí Bunkr club a adresu nám. Tržní 876/11, Liberec."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/bunkr-club/",
+      "note": "Profil klubu uvádí adresu nám. Tržní 876/11 a GPS 50.774402, 15.061395."
     }
   ]
 }
