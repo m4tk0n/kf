@@ -10,6 +10,6 @@ function kfv_page_data(): array
     return [
         'api_url' => url('validator/api.php'),
         'available' => $root !== false && is_dir($root),
-        'workspace' => 'data/seed-priprava/json/',
+        'workspace' => 'data/seed-priprava/',
     ];
 }
