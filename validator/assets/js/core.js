@@ -19,4 +19,4 @@ const tm=s=>/^([01]\d|2[0-3]):[0-5]\d$/.test(s);
 function kind(p){const b=p.split('/').pop();if(b=='counters.json')return['counters'];if(b=='status.json')return['status'];if(/^indext/.test(b))return['tours'];
 let m=b.match(/^index([bve])_/);if(m)return['index',{b:'band',v:'venue',e:'event'}[m[1]]];if(/^source-/.test(b))return['source'];
 const d=p.split('/')[0];return['band','venue','event'].includes(d)?['profile',d]:null}
-function norm(s){let i=s.indexOf('json');if(i<0)i=s.indexOf('seed-priprava');let p=i>=0?s.slice(i+1):s.length>1?s.slice(1):s;return p.join('/').replace(/^_examples\//,'')}
+function norm(s){let i=s.indexOf('json');if(i<0)i=s.indexOf('seed-priprava');let p=i>=0?s.slice(i+1):s.length>1?s.slice(1):s;return p.join('/')}
