@@ -12,18 +12,30 @@
   "tour_id": "000001",
   "event_type": "concert",
   "status": "performed",
-  "start_time": null,
+  "start_time": "20:00",
   "end_time": null,
   "price": null,
   "lineup": [
     {
+      "band_id": "000008",
+      "name": "Driák",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
       "band_id": "000001",
       "name": "S.P.S.",
       "participation_status": "performed",
-      "billing": 1
+      "billing": 2
+    },
+    {
+      "band_id": "000009",
+      "name": "VHS",
+      "participation_status": "performed",
+      "billing": 3
     }
   ],
-  "lineup_note": "Oficiální archiv uvádí S.P.S. na této zastávce. Další účinkující nejsou doloženi v dostupném přehledu.",
+  "lineup_note": "Celý dohledaný program: Driák, S.P.S. a VHS. Festivaly.eu uvádí všechny tři účinkující a čas 20:00; samostatný časový rozpis kapel není doložen.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -31,8 +43,8 @@
   "poster_url": null,
   "sources": [
     {
-      "url": "https://sps.litvinoff.cz/_novinky.html",
-      "note": "Oficiální archiv uvádí datum, město a místo; rekapitulace potvrzuje 14 odehraných koncertů turné."
+      "url": "https://festivaly.eu/sps-vhs-driak-music-club-klondike-pec-pod-snezkou-2022",
+      "note": "Archivní přehled uvádí všechny tři kapely, datum, místo Music Club Klondike a začátek ve 20:00."
     }
   ]
 }
