@@ -4,7 +4,7 @@
   "workspace": "data/seed-priprava",
   "active_branch": "sps-jsme-v-hajzlu-tour-2022",
   "last_completed": "Založeno celé turné se 14 eventy a venue; doplněny ověřené adresy/GPS u 13 míst, profily S.N.A.D. a No More Hiroshima, další doložené line-upy, zdroje a indexy.",
-  "next_step": "Pokračovat v pětih raném výzkumu od nově doplněných kapel a jejich doložených koncertů; současně doplnit line-upy zbývajících zastávek a vyřešit otevřené rozpory.",
+  "next_step": "Pokračovat v rekurzivním výzkumu do hloubky nejvýše 3 hran od kořenové entity; současně doplnit line-upy zbývajících zastávek a vyřešit otevřené rozpory.",
   "counts": {
     "bands": 3,
     "venues": 14,
@@ -21,13 +21,13 @@
   "production_import": false,
   "notes": [
     "Turné S.P.S. – Jsme v hajzlu Tour 2022 je zapsáno jako 14 chronologických eventů a propojeno s tour ID 000001.",
-    "Uživatel výslovně povolil pro tuto větev hloubku 5 hran jako jednorázové rozšíření obecné metodiky.",
     "Založeny profily S.N.A.D. (000002) a No More Hiroshima (000003); jejich profily a zdroje jsou v katalogu.",
     "Line-upy doplněny: Plzeň – S.N.A.D.; Aš – ETERNAL FIRE (band identity pending); Klatovy a Jindřichův Hradec – No More Hiroshima; Brno – Tragedis, Nežfaleš, Supertesla.",
     "U Plzně zůstává rozpor místa: dobový report a jeho název uvádějí Bílej Medvěd, detail Darkzinu Klub Watt. Event zatím zachovává Bílej Medvěd podle reportu.",
     "U Teplic zůstává rozpor data: oficiální archiv S.P.S. uvádí 10.12.2022, detail Darkzinu 16.12.2022. Bez důkazu samostatné akce nebyla vytvořena duplicita.",
     "Adresa a GPS doplněny u 13 venue; Plzeňské místo je zatím nevyřešené. U Melodky je odlišena současná adresa a historická adresa do konce 2023.",
-    "Všechny nové soubory zůstávají v data/seed-priprava; produkční import nebyl proveden."
+    "Všechny nové soubory zůstávají v data/seed-priprava; produkční import nebyl proveden.",
+    "Aktivní větev artist-network má aktuální limit nejvýše 3 hrany od kořenové entity."
   ],
   "branches": [
     {
@@ -39,9 +39,9 @@
       },
       "tour_id": "000001",
       "status": "active",
-      "requested_depth": 5,
+      "requested_depth": 3,
       "last_checkpoint": "14 tour events and venues registered; verified venue data for 13 places; profiles for S.N.A.D. and No More Hiroshima created; several lineups expanded.",
-      "next_step": "Continue recursion through newly discovered Czech/Slovak priority bands and their documented events up to five edges; complete remaining lineups and resolve Plzeň/Teplice conflicts.",
+      "next_step": "Continue recursion through newly discovered Czech/Slovak priority bands and their documented events up to three edges; complete remaining lineups and resolve Plzeň/Teplice conflicts.",
       "open_questions": [
         "Complete lineup verification for the remaining tour stops.",
         "ETERNAL FIRE identity, country and discography remain unverified.",
