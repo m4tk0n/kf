@@ -234,3 +234,14 @@ Aktuální počty: 37 kapel, 23 míst, 35 akcí, 2 turné, 110 zdrojových zázn
 - **Vegalité**, venue `000025`: Slovákova 10, 602 00 Brno, GPS 49.2004122, 16.6025456.
 
 Aktuální počty: 41 kapel, 25 míst, 38 akcí, 2 turné, 119 zdrojových záznamů. Další ID: band `000042`, venue `000026`, event `000039`, tour `000003`.
+
+
+### Rekurze přes Moral Hangover – Sonic Riot, Praha, 18. 7. 2023
+
+- **Event `000039` – Sonic Riot**, 18. 7. 2023 od 19:00, kulturní centrum Stalin Letná, Letenské sady, Praha 7.
+- Oficiální program: Prime Regime (CO), Eastern Syndrome (DE), Moral Hangover (Brno), Slavery (Praha) a afterparty Ravedigger (Cirkus Alien).
+- **Slavery**, profil `000042`: pražská crust-punková kapela. Rok vzniku není doložen. Bandcamp uvádí splitová vydání a debutové album; Šváb Records uvádí kazetu *Slavery s/t* (2022).
+- **Stalin Letná**, venue `000026`: venkovní kulturní centrum pod kyvadlem v Letenských sadech. Prague City Tourism potvrzuje adresu a umístění; GPS nebylo doplněno, protože použité autoritativní zdroje poskytují pouze adresní lokalizaci. Stálý provoz skončil v roce 2026.
+- Prime Regime a Eastern Syndrome jsou zahraniční účinkující bez další rekurze; Ravedigger je evidován pouze jako afterparty.
+
+Aktuální počty: 42 kapel, 26 míst, 39 akcí, 2 turné, 122 zdrojových záznamů. Další ID: band `000043`, venue `000027`, event `000040`, tour `000003`.
