@@ -28,7 +28,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "000001",
@@ -54,7 +54,7 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     },
     {
       "id": "000008",
@@ -67,12 +67,12 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     }
   ],
   "description": {
     "period": "2022-10-29",
-    "text": "Program podle předprodejové stránky: Tragedis, S.P.S., Nežfaleš a Supertesla. Časový rozpis setů je na stránce doložen; u dalších účinkujících než S.P.S. je stav účasti veden jako oznámený, nikoli potvrzený samostatným post-event reportem."
+    "text": "Post-event archivy kapel potvrzují odehrání Tragedis, Nežfaleš a Supertesly na Melodce 29. 10. 2022. Nežfaleš eviduje koncert ve vlastním archivu odehraných koncertů; Tragedis a Supertesla mají stejnou zastávku v koncertních archivech Darkzin. Úplný line-up a časový rozpis setů potvrzuje předprodejní stránka SMS Ticket."
   },
   "urls": [
     {
@@ -100,14 +100,43 @@
         "date",
         "city"
       ]
+    },
+    {
+      "url": "https://www.nezfales.cz/odehrane-koncerty/",
+      "note": "Oficiální archiv odehraných koncertů Nežfaleš uvádí 29.10.2022, Brno, Melodka – Nežfaleš 20 let v Brně; potvrzuje odehranou účast kapely.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://www.darkzin.cz/shlednute-kapely/tragedis/",
+      "note": "Koncertní archiv Tragedis eviduje 29.10.2022 akci S.P.S. – 30 let Jsme v hajzlu tour v Melodce v Brně.",
+      "role": "secondary",
+      "supports": [
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/supertesla/",
+      "note": "Koncertní archiv Supertesly eviduje 29.10.2022 akci S.P.S. – 30 let Jsme v hajzlu tour v Melodce v Brně.",
+      "role": "secondary",
+      "supports": [
+        "bands",
+        "event_status"
+      ]
     }
   ],
   "event_status": "occurred",
   "status": "active",
-  "confidence": 0.9,
-  "verification_level": "official_tour_listing_plus_archived_event_or_report",
+  "confidence": 0.98,
+  "verification_level": "official_lineup_plus_post_event_band_archives",
   "checked_at": "2026-12-03",
   "notes": [
-    "Program podle předprodejové stránky: Tragedis, S.P.S., Nežfaleš a Supertesla. Časový rozpis setů je na stránce doložen; u dalších účinkujících než S.P.S. je stav účasti veden jako oznámený, nikoli potvrzený samostatným post-event reportem."
+    "Post-event archiv Nežfaleš potvrzuje koncert v Brně na Melodce 29.10.2022.",
+    "Koncertní archivy Tragedis a Supertesla evidují stejnou zastávku S.P.S. turné v Brně dne 29.10.2022.",
+    "SMS Ticket dokládá kompletní line-up Tragedis, S.P.S., Nežfaleš a Supertesla a časový rozpis setů."
   ]
 }
