@@ -32,8 +32,9 @@ function kf_dispatch(): void
         'seed/process' => 'route_seed_process',
         'seed/log' => 'route_seed_tool',
         'seed/review' => 'route_seed_tool',
-        // Seed Validator shares the guarded seed-tools entry point.
-        'seed/validator' => 'route_seed_tool',
+        'validator' => 'route_validator',
+        // Backward-compatible URL; the Validator is now a standalone page.
+        'seed/validator' => 'route_validator',
         'seed/db' => 'route_seed_tool',
         'seed/test' => 'route_seed_tool',
         'diagnostics/log' => 'route_diagnostics_log',

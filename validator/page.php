@@ -9,10 +9,9 @@ $severityLabels = ['critical' => 'Kritická', 'high' => 'Vysoká', 'medium' => '
 $severityOrder = ['critical' => 0, 'high' => 1, 'medium' => 2, 'low' => 3];
 usort($issues, static fn(array $a, array $b): int => ($severityOrder[$a['severity']] ?? 9) <=> ($severityOrder[$b['severity']] ?? 9));
 ?>
-<section class="card seed-tool validator-tool" data-seed-validator>
-  <?php require KF_ROOT . '/templates/seed_nav.php'; ?>
+<section class="validator-tool" data-seed-validator>
   <div class="validator-head">
-    <h1><?= e(t('seed.menu.validator')) ?> <span class="muted">v0.1</span></h1>
+    <div><a class="validator-back" href="<?= e(url('')) ?>">← Zpět</a><h1><?= e(t('seed.menu.validator')) ?></h1></div>
     <span class="muted"><?= e((string)($validator['scanned_at'] ?? '')) ?></span>
   </div>
   <div class="validator-summary">

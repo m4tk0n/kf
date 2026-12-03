@@ -1,7 +1,9 @@
-/* Validator-only styles; loaded exclusively on /seed/validator. */
+/* Validator-only styles; loaded exclusively on /validator. */
 /* validator/validator.css – Seed Validator v0.1 */
-.validator-tool{font-size:11px!important;line-height:1.4}
-.validator-tool *{font-size:11px}
+body.validator-page .main{max-width:1280px}
+.validator-tool{font-size:12px!important;line-height:1.45}
+.validator-back{display:inline-block;margin:0 0 8px;color:var(--muted)}
+
 .validator-head,.validator-control-head,.validator-results-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .validator-head h1{margin:0 0 5px}
 .validator-head .muted{white-space:nowrap}
@@ -20,7 +22,7 @@
 .validator-results-head{margin:10px 0 5px}
 .validator-search{width:min(48%,190px);height:25px;padding:3px 6px;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--text);outline:none}
 .validator-search:focus{border-color:var(--concert)}
-.validator-table{font-size:11px}
+.validator-table{font-size:12px}
 .validator-table th,.validator-table td{padding:4px 5px}
 .validator-table td:first-child{white-space:nowrap}
 .validator-table code{font-size:10px;overflow-wrap:anywhere;white-space:normal;color:#c5d5e8}

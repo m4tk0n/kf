@@ -26,7 +26,7 @@ $clearFilterSession = (string)($_GET['clear_filter_session'] ?? '') === '1';
 <script src="<?= e(asset('js/app.js')) ?>" defer></script>
 <?php if (($path ?? '') === 'seed/test'): ?><script src="<?= e(asset('js/seed-test.js')) ?>" defer></script><?php endif; ?>
 <?php // Load the dedicated validator assets only on its own route.
-if (($path ?? '') === 'seed/validator'): ?>
+if (in_array(($path ?? ''), ['validator', 'seed/validator'], true)): ?>
 <link rel="stylesheet" href="<?= e(url('validator/validator.css')) ?>?v=<?= (int)(@filemtime(KF_ROOT . '/validator/validator.css') ?: 0) ?>">
 <script src="<?= e(url('validator/validator.js')) ?>?v=<?= (int)(@filemtime(KF_ROOT . '/validator/validator.js') ?: 0) ?>" defer></script>
 <?php endif; ?>
@@ -48,7 +48,7 @@ if (($path ?? '') === 'seed/validator'): ?>
 <script src="<?= e(asset('js/lightbox.js')) ?>" defer></script>
 <?php endif; ?>
 </head>
-<body<?= ($path ?? '') === 'seed/test' ? ' class="seed-test-page"' : '' ?> data-home-url="<?= e(url('')) ?>" data-back-label="<?= e(t('common.back')) ?>" data-filter-identity="<?= e($filterIdentity) ?>"<?= $clearFilterSession ? ' data-clear-filter-session="1"' : '' ?><?= $flash && !$sessionReplaced ? ' data-flash-text="' . e($flash) . '"' : '' ?>>
+<body<?= ($path ?? '') === 'seed/test' ? ' class="seed-test-page"' : ((($path ?? '') === 'validator' || ($path ?? '') === 'seed/validator') ? ' class="validator-page"' : '') ?> data-home-url="<?= e(url('')) ?>" data-back-label="<?= e(t('common.back')) ?>" data-filter-identity="<?= e($filterIdentity) ?>"<?= $clearFilterSession ? ' data-clear-filter-session="1"' : '' ?><?= $flash && !$sessionReplaced ? ' data-flash-text="' . e($flash) . '"' : '' ?>>
 <div class="head">
   <?php if (!empty($user['is_impersonating'])): ?>
   <div class="wrap simulation-banner"><span>Testovací profil: <strong><?= e((string)$user['display_name']) ?></strong></span><a href="<?= e(url('debug/users')) ?>">Přepnout profil</a></div>
@@ -77,6 +77,7 @@ if (($path ?? '') === 'seed/validator'): ?>
       </div>
     <?php endif; ?>
   </header>
+  <?php if (!in_array(($path ?? ''), ['validator', 'seed/validator'], true)): ?>
   <div class="wrap bar">
     <form class="bar-search" method="get" action="<?= e(url('')) ?>">
       <?php if ($favOn && $user !== null): ?><input type="hidden" name="fav" value="1"><?php endif; ?>
@@ -90,6 +91,7 @@ if (($path ?? '') === 'seed/validator'): ?>
     <?php $quickSection = (string)($_GET['s'] ?? $req['s'] ?? 'events'); if (!in_array($quickSection, ['events', 'bands', 'venues'], true)) $quickSection = 'events'; $quickParams = ['s' => $quickSection, 'q' => (string)($_GET['q'] ?? $req['q']), 'p' => max(1, (int)($_GET['p'] ?? $req['p'])), 'd' => (string)($_GET['d'] ?? $req['d']), 'k' => max(0, (int)($_GET['k'] ?? $req['k']))]; if ($favOn && $user !== null) $quickParams['fav'] = 1; ?>
     <a class="btn bar-filter-toggle" href="<?= e(url('quick-filters') . '?' . http_build_query($quickParams)) ?>"><?= e(t('filters')) ?></a>
   </div>
+  <?php endif; ?>
 </div>
 <main class="wrap main">
 <?php if ($sessionReplaced): ?>

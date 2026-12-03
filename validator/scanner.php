@@ -46,6 +46,7 @@ function kfv_scan(): array
     $realBase = realpath($base);
     $issues = [];
     $entities = ['band' => [], 'venue' => [], 'event' => []];
+    $entityKeys = ['band' => [], 'venue' => [], 'event' => []];
     $records = [];
     $indexFiles = [];
     $sourceFiles = [];
@@ -92,8 +93,9 @@ function kfv_scan(): array
                 kfv_add($issues, 'structure', 'high', $relative, 'type', 'Typ záznamu neodpovídá složce ' . $type . '.');
             }
             $id = trim((string)($data['id'] ?? ''));
-            if ($id === '') {
-                kfv_add($issues, 'structure', 'critical', $relative, 'id', 'Chybí stabilní ID záznamu.');
+            $key = trim((string)($data['key'] ?? ''));
+            if (!preg_match('/^\\d{6}$/', $id)) {
+                kfv_add($issues, 'structure', 'critical', $relative, 'id', 'ID musí být text přesně šesti číslic.');
             } else {
                 if (isset($entities[$type][$id])) {
                     kfv_add($issues, 'duplicates', 'critical', $relative, 'id', 'ID ' . $id . ' je duplicitní; první výskyt: ' . $entities[$type][$id]['file']);
@@ -102,7 +104,14 @@ function kfv_scan(): array
                     $entities[$type][$id] = ['file' => $relative, 'data' => $data];
                 }
             }
-            $records[] = ['type' => $type, 'id' => $id, 'file' => $relative, 'data' => $data];
+            if ($key === '') {
+                kfv_add($issues, 'structure', 'critical', $relative, 'key', 'Chybí stabilní textový key.');
+            } elseif (isset($entityKeys[$type][$key])) {
+                kfv_add($issues, 'duplicates', 'critical', $relative, 'key', 'Key ' . $key . ' je duplicitní; první výskyt: ID ' . $entityKeys[$type][$key]);
+            } else {
+                $entityKeys[$type][$key] = $id;
+            }
+            $records[] = ['type' => $type, 'id' => $id, 'key' => $key, 'file' => $relative, 'data' => $data];
             $filenameId = null;
             if ($type === 'event' && preg_match('/^\\d{4}-(?:\\d{2}|xx)-(?:\\d{2}|xx)_(\\d+)_/i', basename($relative), $match)) {
                 $filenameId = $match[1];
@@ -167,12 +176,11 @@ function kfv_scan(): array
             && kfv_date_valid($from) && kfv_date_valid($to) && $to < $from) {
             kfv_add($issues, 'dates', 'high', $file, 'date_to', 'Konec akce předchází jejímu začátku.');
         }
-        $venueId = trim((string)($event['venue_id'] ?? ''));
-        if ($venueId !== '') {
-            if (!isset($entities['venue'][$venueId])) {
-                kfv_add($issues, 'links', 'high', $file, 'venue_id', 'Odkaz na neexistující místo ID ' . $venueId . '.');
-            } else {
-            }
+        $venueKey = trim((string)($event['venue_key'] ?? ''));
+        if ($venueKey === '') {
+            kfv_add($issues, 'links', 'medium', $file, 'venue_key', 'Akce nemá přiřazené stabilní key konkrétního místa.');
+        } elseif (!isset($entityKeys['venue'][$venueKey])) {
+            kfv_add($issues, 'links', 'high', $file, 'venue_key', 'Odkaz na neexistující místo key ' . $venueKey . '.');
         }
         $bands = $event['bands'] ?? [];
         if (!is_array($bands) || !$bands) {
@@ -180,11 +188,15 @@ function kfv_scan(): array
             continue;
         }
         foreach ($bands as $i => $band) {
+            $bandKey = is_array($band) ? trim((string)($band['band_key'] ?? '')) : '';
             $bandId = is_array($band) ? trim((string)($band['id'] ?? '')) : trim((string)$band);
-            if ($bandId === '' || !isset($entities['band'][$bandId])) {
-                kfv_add($issues, 'links', 'high', $file, 'bands.' . $i, 'Účinkující odkazuje na neexistující profil kapely' . ($bandId !== '' ? ' ID ' . $bandId : '') . '.');
+            $foundBand = $bandKey !== '' ? isset($entityKeys['band'][$bandKey]) : isset($entities['band'][$bandId]);
+            if (!$foundBand) {
+                $reference = $bandKey !== '' ? ' key ' . $bandKey : ($bandId !== '' ? ' ID ' . $bandId : '');
+                kfv_add($issues, 'links', 'high', $file, 'bands.' . $i, 'Účinkující odkazuje na neexistující profil kapely' . $reference . '.');
             } else {
-                $eventBandIds[$bandId][] = $eventId;
+                $resolvedId = $bandKey !== '' ? (string)($entityKeys['band'][$bandKey] ?? '') : $bandId;
+                if ($resolvedId !== '') $eventBandIds[$resolvedId][] = $eventId;
             }
         }
     }
@@ -279,6 +291,10 @@ function kfv_scan(): array
                 }
             }
         }
+    }
+
+    if ($filesChecked === 0) {
+        kfv_add($issues, 'structure', 'medium', 'data/seed-priprava/json', '', 'V katalogu nejsou žádné ostré JSON záznamy mimo _examples/. Ukázkové soubory se záměrně nekontrolují.');
     }
 
     // Výzkumné mezery: kapely bez jediné evidované koncertní vazby.

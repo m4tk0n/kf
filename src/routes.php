@@ -637,6 +637,17 @@ function route_seed_stop_post(): never
 }
 
 /** Jednotný vstup do soukromých seed nástrojů. */
+/** Samostatná stránka Validatoru; není součástí navigace ani workflow tvorby seedu. */
+function route_validator(): never
+{
+    seed_admin_guard();
+    require_once KF_ROOT . '/validator/controller.php';
+    page(t('seed.menu.validator'), 'validator_page', [
+        'section' => 'validator',
+        'validator' => kfv_page_data(),
+    ]);
+}
+
 function route_seed_tool(): never
 {
     seed_admin_guard();
@@ -710,13 +721,6 @@ function route_seed_tool(): never
         $vars['counts'] = $counts;
         $vars['records'] = array_slice($records, 0, 100);
         page(t('seed.menu.review'), 'seed_review', $vars);
-    }
-
-    // Validator stays read-only and is available only after seed_admin_guard().
-    if ($section === 'seed/validator') {
-        require_once KF_ROOT . '/validator/controller.php';
-        $vars['validator'] = kfv_page_data();
-        page(t('seed.menu.validator'), 'seed_validator', $vars);
     }
 
     if ($section === 'seed/db') {
