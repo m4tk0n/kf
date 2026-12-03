@@ -2,7 +2,7 @@ Budu se řídit vzorovými JSON soubory v `json/_examples/`; jejich struktura je
 
 # K&F – autoritativní seed úložiště
 
-Tento adresář je jediným pracovním domovem všech seed JSON dat, výzkumných zdrojů, indexů, čítačů a stavu výzkumu. Je zdrojem pravdy pro další výzkum a přípravu seedu. Starší umístění a dokumenty jsou pouze historické podklady; nesmějí být automaticky používány jako souběžný zdroj pravdy.
+Tento adresář je jediným pracovním domovem všech seed JSON dat, výzkumných zdrojů, indexů, čítačů a stavu výzkumu. Je zdrojem pravdy pro další výzkum a přípravu seedu.
 
 **Produkční databáze se tímto úložištěm nemění. Import do produkce je zakázán, dokud nebude výslovně a samostatně schválen.**
 
@@ -87,7 +87,7 @@ Adresářová struktura rozděluje akce podle země, roku a měsíce, aby se ani
 
 - známý rok a měsíc: `event/<iso2>/<yyyy>/<mm>/`;
 - známý rok, neznámý měsíc: `event/<iso2>/<yyyy>/#/`;
-- neznámý rok: `event/<iso2>/#/` (pro neznámý rok se nepoužívá složka `unknown`).
+- neznámý rok: `event/<iso2>/#/`.
 
 Název souboru je vždy `<date>_<id>_<slug>.json`. Příklady:
 - `event/cz/2022/10/2022-10-29_000000_sps-tour-brno.json`
@@ -96,7 +96,7 @@ Název souboru je vždy `<date>_<id>_<slug>.json`. Příklady:
 - `event/cz/1988/#/1988-xx-xx_000125_nazev-akce.json`
 - `event/cz/#/xxxx-xx-xx_000126_nazev-akce.json`
 
-Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Měsíční adresář je dvoumístný (`01` až `12`). U vícedenní akce rozhoduje doložený měsíc a datum začátku. Země je zemí konání akce. Neznámý rok se ukládá do společného `event/#/`, nikoli do smyšlené země ani adresáře `unknown`.
+Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Měsíční adresář je dvoumístný (`01` až `12`). U vícedenní akce rozhoduje doložený měsíc a datum začátku. Země je zemí konání akce. Neznámý rok se ukládá do společného `event/#/`, nikoli do smyšlené země.
 
 ### 3.4 Tour
 
@@ -172,7 +172,7 @@ Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce ak
 
 ## 5. counters.json a status.json
 
-`counters.json` je jediný zdroj dalších ID. Obsahuje čítače `band`, `venue`, `event` a `tour`. Čítač znamená poslední přidělené ostré ID; při prázdném katalogu je `0`. Při založení další entity se zvýší o jedna a výsledek se uloží jako šestimístný řetězec do entity. Demo ID `000000` čítač neovlivňuje.
+`counters.json` je jediný zdroj dalších ID. Obsahuje čítače `band`, `venue`, `event` a `tour`. Čítač znamená poslední přidělené ostré ID; při prázdném katalogu je `0`. Při založení další entity se zvýší o jedna a výsledek se uloží jako šestimístný řetězec do entity. Ukázkové ID `000000` čítač neovlivňuje.
 
 `status.json` uchovává stav a checkpoint výzkumu: aktivní větev, poslední dokončenou jednotku, další konkrétní krok, otevřené otázky, datum aktualizace, počty entit a potvrzení, že produkční import nebyl proveden. Aktualizuje se až po ověření a uložení celé pracovní dávky.
 
@@ -227,7 +227,6 @@ Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity
 - Nepřidělovat ID `000000` skutečné entitě.
 - Nezapočítávat ukázky do katalogu.
 - Neprovádět produkční import, synchronizaci ani mazání produkčních dat.
-- Staré umístění `data/seed_priprava/` a starší dokumenty nemaž automaticky. Případné odstranění je samostatný krok až po ověření úplnosti nového úložiště a výslovném pokynu uživatele.
 
 ## 9. Ukázkové soubory a kontrakt validatoru
 
