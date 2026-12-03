@@ -1,0 +1,45 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-moral-hangover-tvoi-postoi-altercation-2022",
+    "url": "https://vegalite.cz/koncerty/158/",
+    "domain": "vegalite.cz",
+    "title": "Moral Hangover / Tvoi Postoi / Altercation – Brno, 16. 9. 2022",
+    "source_type": "official_event_page",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-moral-hangover-tvoi-postoi-altercation-brno-2022-09-16",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;bands",
+        "evidence": "Oficiální stránka uvádí datum, Vegalité, adresu, začátek 19:00 a všechny tři kapely."
+      },
+      {
+        "entity_key": "band-moral-hangover-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Moral Hangover je uvedena v názvu a popisu akce."
+      },
+      {
+        "entity_key": "band-tvoi-postoi-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Tvoi Postoi! je uvedena v názvu a popisu akce."
+      },
+      {
+        "entity_key": "band-altercation-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Altercation je uvedena v názvu a popisu akce."
+      },
+      {
+        "entity_key": "venue-vegalite-brno",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Oficiální stránka označuje Vegalité na Slovákově 10 jako místo konání."
+      }
+    ],
+    "notes": "Archiv Darkzin potvrzuje proběhlou akci."
+  }
+]
