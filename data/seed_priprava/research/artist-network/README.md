@@ -340,7 +340,7 @@ Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kom
 - **Kabinet Múz**, venue `000029`: Sukova 49/4, 602 00 Brno, GPS 49.1956153, 16.6125552.
 - Uloženy samostatné source záznamy pro Wargame, Mental Tension, Kabinet Múz a event. Aktualizovány indexy kapel SK/M a SK/W, míst CZ a akcí CZ/2026.
 - První koncert RozpoR 2. 10. 1999 je samostatný event `000044` v indexu SK/1999. Přesné místo není převedeno na venue, protože zdroj uvádí pouze garážový komplex na Pionierskej bez jednoznačné identifikace.
-- Aktuální čítače: 77 kapel, 30 míst, 45 akcí, 2 turné. Další ID: band `000078`, venue `000031`, event `000046`.
+- Aktuální čítače: 81 kapel, 31 míst, 46 akcí, 2 turné. Další ID: band `000082`, venue `000032`, event `000047`.
 
 #### Další postup
 
@@ -370,3 +370,19 @@ Pokračovat rokem 2026 od nejnovějších koncertů RozpoR: HLUK #4 (4.9.), 17 l
 #### Další postup
 
 Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími koncerty a festivaly RozpoR z léta 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 5 hran.
+
+
+### Třetí koncertní vazba – 17 let Azylu, Liberec, 29. 8. 2026
+
+- **Event `000046` – 17 let Azylu aneb Mejdan roku v Azyláku**, Azyl Pivní Bar, Široká 302/31, Liberec. Akce začala v 15:00; první koncertní tóny zazněly v 18:00. Vstupné bylo označeno jako symbolické.
+- **Venue `000031` – Azyl Pivní Bar**, GPS 50.769465, 15.0504092.
+- Nové profily: **Léthé** (`000078`, emo crust, Praha/Liberec), **Kibera** (`000079`, crust punk, Beroun), **ZVLN** (`000080`, alternative rap, Děčín, unclassified) a **Nummer Zwei** (`000081`, punk, Děčín). **Interpunkce** je již evidována pod ID `000041`.
+- Post-event report potvrzuje sety Léthé, Kibera, RozpoR a Interpunkce; popisuje Léthé bez baskytaristky kvůli kolizi s dalšími projekty. ZVLN označuje jako poslední kapelu, jejíž set autor již osobně neviděl; provozovatel následně poděkoval pěti kapelám, které hrály. Z těchto dvou zdrojů je ZVLN vedena jako odehraná.
+- Původní program Vikendo uváděl šest kapel včetně Nummer Zwei. Post-event report Nummer Zwei nejmenuje a pořadatel děkuje pěti kapelám. Její neúčast je pravděpodobná, ale není výslovně potvrzena; důvod ani náhrada nejsou doloženy. Vazba Nummer Zwei proto zůstává `announced`, nikoli zrušená či nahrazená.
+- Pozor na shodu názvu Léthé: tento profil je emo-crustový projekt z Prahy/Liberec, nikoli starší rock-reggae kapela Léthé z roku 2007.
+- Zdroje: https://vikendo.cz/events/17-let-azylu-aneb-mejdan-roku-v-azylaku ; https://crum-pit.blogspot.com/ ; https://www.restaurants10.com/CZ/Liberec/579654755528867/Azyl-Pivni-Bar ; https://www.darkzin.cz/mista-cesko/azyl-pivni-bar/
+- Aktuální čítače: 81 kapel, 31 míst, 46 akcí, 2 turné. Další ID: band `000082`, venue `000032`, event `000047`.
+
+#### Další postup
+
+Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohodou 2026, HLUK #3, DIY Festem a dalšími koncerty RozpoR z jara 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 5 hran.
