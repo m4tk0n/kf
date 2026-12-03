@@ -94,6 +94,15 @@ function kfv_scan(): array
                 }
             }
             $records[] = ['type' => $type, 'id' => $id, 'file' => $relative, 'data' => $data];
+            $filenameId = null;
+            if ($type === 'event' && preg_match('/^\\d{4}-(?:\\d{2}|xx)-(?:\\d{2}|xx)_(\\d+)_/i', basename($relative), $match)) {
+                $filenameId = $match[1];
+            } elseif (in_array($type, ['band', 'venue'], true) && preg_match('/^(\\d+)_/', basename($relative), $match)) {
+                $filenameId = $match[1];
+            }
+            if ($filenameId !== null && $id !== '' && $filenameId !== $id) {
+                kfv_add($issues, 'structure', 'high', $relative, 'id', 'ID v názvu souboru (' . $filenameId . ') neodpovídá ID uvnitř JSON (' . $id . ').');
+            }
 
             if ($type === 'band') {
                 foreach (['name', 'country_code', 'genres', 'description', 'discography', 'sources'] as $field) {
@@ -176,6 +185,7 @@ function kfv_scan(): array
 
     // Indexy kapel, míst a akcí: každá položka musí mířit na existující soubor a stejné ID.
     $tourIds = [];
+    $indexedIds = ['band' => [], 'venue' => [], 'event' => []];
     foreach ($indexFiles as $index) {
         $file = $index['file'];
         $data = $index['data'];
@@ -197,6 +207,7 @@ function kfv_scan(): array
             }
             continue;
         }
+        $indexType = str_starts_with(basename($file), 'indexb_') ? 'band' : (str_starts_with(basename($file), 'indexv_') ? 'venue' : (str_starts_with(basename($file), 'indexe_') ? 'event' : ''));
         foreach ((array)($data['items'] ?? []) as $i => $row) {
             if (!is_array($row)) {
                 kfv_add($issues, 'indexes', 'high', $file, 'items.' . $i, 'Položka indexu nemá platnou strukturu.');
@@ -204,6 +215,9 @@ function kfv_scan(): array
             }
             $target = trim((string)($row['file'] ?? ''));
             $id = trim((string)($row['id'] ?? ''));
+            if ($indexType !== '' && $id !== '') {
+                $indexedIds[$indexType][$id] = true;
+            }
             if ($target === '' || str_contains($target, '..') || str_starts_with($target, '/')) {
                 kfv_add($issues, 'indexes', 'critical', $file, 'items.' . $i . '.file', 'Neplatná nebo chybějící relativní cesta v indexu.');
                 continue;
@@ -216,6 +230,14 @@ function kfv_scan(): array
             $targetData = json_decode((string)@file_get_contents($targetAbs), true);
             if (!is_array($targetData) || (string)($targetData['id'] ?? '') !== $id) {
                 kfv_add($issues, 'indexes', 'high', $file, 'items.' . $i . '.id', 'ID indexu neodpovídá cílovému souboru: ' . $target);
+            }
+        }
+    }
+
+    foreach ($entities as $type => $rows) {
+        foreach ($rows as $id => $entry) {
+            if (!isset($indexedIds[$type][$id])) {
+                kfv_add($issues, 'indexes', 'high', $entry['file'], 'id', 'Záznam ID ' . $id . ' chybí v odpovídajícím centrálním indexu.');
             }
         }
     }
