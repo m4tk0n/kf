@@ -24,7 +24,16 @@ function kfv_empty(mixed $value): bool
 
 function kfv_date_valid(mixed $value): bool
 {
-    if (!is_string($value) || !preg_match('/^\d{4}-\d{2}-\d{2}$/', $value)) {
+    if (!is_string($value)) {
+        return false;
+    }
+    if (preg_match('/^\d{4}-xx-xx$/i', $value)) {
+        return true;
+    }
+    if (preg_match('/^(\d{4})-(\d{2})-xx$/i', $value, $match)) {
+        return (int)$match[2] >= 1 && (int)$match[2] <= 12;
+    }
+    if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $value)) {
         return false;
     }
     [$y, $m, $d] = array_map('intval', explode('-', $value));
@@ -152,7 +161,10 @@ function kfv_scan(): array
         if ($to !== null && !kfv_date_valid($to)) {
             kfv_add($issues, 'dates', 'high', $file, 'date_to', 'Datum konce nemá platný formát YYYY-MM-DD.');
         }
-        if (kfv_date_valid($from) && kfv_date_valid($to) && $to < $from) {
+        if (is_string($from) && is_string($to)
+            && preg_match('/^\d{4}-\d{2}-\d{2}$/', $from)
+            && preg_match('/^\d{4}-\d{2}-\d{2}$/', $to)
+            && kfv_date_valid($from) && kfv_date_valid($to) && $to < $from) {
             kfv_add($issues, 'dates', 'high', $file, 'date_to', 'Konec akce předchází jejímu začátku.');
         }
         $venueId = trim((string)($event['venue_id'] ?? ''));
