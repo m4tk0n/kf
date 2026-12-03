@@ -13,7 +13,7 @@
     "topic": "Koncertní historie Baby Secondhand a navazující síť kapel, festivalů, akcí a míst",
     "status": "active",
     "max_depth": 5,
-    "last_checkpoint": "Dokončena hlavní pětice zastávek turné Tak na co čekáš? 2022: Brno 11.3. (event 000031), Litoměřice 18.3. (000032), Litvínov 19.3. (000033), Náchod 26.3. (000034) a Havlíčkův Brod 1.4. (000035). Doplněny profily Tom77, Beach Bum, Bratislavské Dievčatá, Out of Control a Píchlá duše a místa Bajkazyl, Ponorka, Basswood Republic a Klub Oko.",
+    "last_checkpoint": "Dokončena a propojena pětice zastávek turné Tak na co čekáš? Tour 2022. V indexu data/seed-priprava/json/index/indext.json je nový záznam turné ID 000002 se zastávkami event 000031–000035; všech pět eventů má tour_id 000002. Samostatný soubor /tour/_tour.json nebyl vytvořen.",
     "completed_steps": [
       "Založen úplný profil Baby Secondhand a doložena diskografie, historie a koncertní premiéra 14.2.2014.",
       "Založeny profily Degradace, Bulbulators, The Adicts a Zóna A podle line-upů akcí z roku 2014.",
@@ -47,9 +47,10 @@
       "Zapsána zastávka Tak na co čekáš? Tour 2022 v Náchodě dne 26.3.2022 (event 000034); line-up Bez Šance, Blank Out, Švindl, Out of Control a Nasty Pack (DE), doložený archivy Out of Control a Švindl.",
       "Založen profil Píchlá duše (000037), punkové kapely z Českých Budějovic, včetně vydání Restart (2019), Možnost volby (2021) a LIVE 2022 (2023).",
       "Založen profil Klubu Oko v Havlíčkově Brodě (venue 000023) s adresou a GPS.",
-      "Zapsána zastávka Tak na co čekáš? Tour 2022 v Havlíčkově Brodě dne 1.4.2022 (event 000035), potvrzená městským programem a archivem Švindl."
+      "Zapsána zastávka Tak na co čekáš? Tour 2022 v Havlíčkově Brodě dne 1.4.2022 (event 000035), potvrzená městským programem a archivem Švindl.",
+      "Založen záznam Tak na co čekáš? Tour 2022 (tour 000002) v jediném souboru data/seed-priprava/json/index/indext.json; zastávky tvoří eventy 000031–000035. Všech pět eventů má tour_id 000002. Samostatný /tour/_tour.json se nepoužívá."
     ],
-    "next_step": "Dokončit turné Tak na co čekáš? 2022: zkontrolovat všechny zastávky v jednotném turné indexu indext.json a uzavřít rozpor 19.3.2022 (Bandzone Švindl Mělník vs. Darkzin + archivy Bez Šance/Blank Out Litvínov). Poté zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 (Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77, Moral Hangover), ověřit úplný line-up a rekurzivně rozvíjet nové české/slovenské kapely do 5 hran.",
+    "next_step": "Dokončit výzkum přímých koncertů Baby Secondhand 2019–2024 a poté rozvíjet další koncertní větve kapel Bez Šance, Blank Out, Švindl, Out of Control, Píchlá duše, Tom77, Beach Bum a Bratislavské Dievčatá do 5 hran. Nejbližší konkrétní úkol: ověřit a zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 a vyřešit kolizi Mělník/Litvínov dne 19.3.2022.",
     "open_questions": [
       "1.4.2022: Tak na co čekáš? Tour 2022 – Havlíčkův Brod, Klub Oko; event 000035 zapsán s Bez Šance, Blank Out, Švindl a Píchlá duše. Line-up potvrzuje městský program duben 2022 i archiv Švindl.",
       "26.3.2022: Tak na co čekáš? Tour 2022 – Náchod, Basswood Republic; event 000034 zapsán s pěti účinkujícími Bez Šance, Blank Out, Švindl, Out of Control a Nasty Pack (DE). Line-up potvrzují archivy Out of Control a Švindl; Nasty Pack se nerekurzuje.",
@@ -76,14 +77,14 @@
     "bands": 37,
     "venues": 23,
     "events": 35,
-    "tours": 1,
+    "tours": 2,
     "sources": 110
   },
   "next_ids": {
     "band": "000038",
     "venue": "000024",
     "event": "000036",
-    "tour": "000002"
+    "tour": "000003"
   },
   "production_import": false,
   "notes": [
@@ -160,7 +161,7 @@
       "topic": "Koncertní historie Baby Secondhand a navazující síť kapel, festivalů, akcí a míst",
       "status": "active",
       "max_depth": 5,
-      "last_checkpoint": "Dokončena hlavní pětice zastávek turné Tak na co čekáš? 2022: Brno 11.3. (event 000031), Litoměřice 18.3. (000032), Litvínov 19.3. (000033), Náchod 26.3. (000034) a Havlíčkův Brod 1.4. (000035). Doplněny profily Tom77, Beach Bum, Bratislavské Dievčatá, Out of Control a Píchlá duše a místa Bajkazyl, Ponorka, Basswood Republic a Klub Oko.",
+      "last_checkpoint": "Dokončena a propojena pětice zastávek turné Tak na co čekáš? Tour 2022. V indexu data/seed-priprava/json/index/indext.json je nový záznam turné ID 000002 se zastávkami event 000031–000035; všech pět eventů má tour_id 000002. Samostatný soubor /tour/_tour.json nebyl vytvořen.",
       "completed_steps": [
         "Založen úplný profil Baby Secondhand a doložena diskografie, historie a koncertní premiéra 14.2.2014.",
         "Založeny profily Degradace, Bulbulators, The Adicts a Zóna A podle line-upů akcí z roku 2014.",
@@ -190,9 +191,10 @@
         "Zapsána zastávka Tak na co čekáš? Tour 2022 v Náchodě dne 26.3.2022 (event 000034); line-up Bez Šance, Blank Out, Švindl, Out of Control a Nasty Pack (DE), doložený archivy Out of Control a Švindl.",
         "Založen profil Píchlá duše (000037), punkové kapely z Českých Budějovic, včetně vydání Restart (2019), Možnost volby (2021) a LIVE 2022 (2023).",
         "Založen profil Klubu Oko v Havlíčkově Brodě (venue 000023) s adresou a GPS.",
-        "Zapsána zastávka Tak na co čekáš? Tour 2022 v Havlíčkově Brodě dne 1.4.2022 (event 000035), potvrzená městským programem a archivem Švindl."
+        "Zapsána zastávka Tak na co čekáš? Tour 2022 v Havlíčkově Brodě dne 1.4.2022 (event 000035), potvrzená městským programem a archivem Švindl.",
+        "Založen záznam Tak na co čekáš? Tour 2022 (tour 000002) v jediném souboru data/seed-priprava/json/index/indext.json; zastávky tvoří eventy 000031–000035. Všech pět eventů má tour_id 000002. Samostatný /tour/_tour.json se nepoužívá."
       ],
-      "next_step": "Dokončit turné Tak na co čekáš? 2022: zkontrolovat všechny zastávky v jednotném turné indexu indext.json a uzavřít rozpor 19.3.2022 (Bandzone Švindl Mělník vs. Darkzin + archivy Bez Šance/Blank Out Litvínov). Poté zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 (Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77, Moral Hangover), ověřit úplný line-up a rekurzivně rozvíjet nové české/slovenské kapely do 5 hran.",
+      "next_step": "Dokončit výzkum přímých koncertů Baby Secondhand 2019–2024 a poté rozvíjet další koncertní větve kapel Bez Šance, Blank Out, Švindl, Out of Control, Píchlá duše, Tom77, Beach Bum a Bratislavské Dievčatá do 5 hran. Nejbližší konkrétní úkol: ověřit a zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 a vyřešit kolizi Mělník/Litvínov dne 19.3.2022.",
       "open_questions": [
         "1.4.2022: Tak na co čekáš? Tour 2022 – Havlíčkův Brod, Klub Oko; event 000035 zapsán s Bez Šance, Blank Out, Švindl a Píchlá duše. Line-up potvrzuje městský program duben 2022 i archiv Švindl.",
         "26.3.2022: Tak na co čekáš? Tour 2022 – Náchod, Basswood Republic; event 000034 zapsán s pěti účinkujícími Bez Šance, Blank Out, Švindl, Out of Control a Nasty Pack (DE). Line-up potvrzují archivy Out of Control a Švindl; Nasty Pack se nerekurzuje.",
