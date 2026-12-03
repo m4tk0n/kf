@@ -1,15 +1,15 @@
 /* ui.js – vykreslení serverových seed dat a ovládání filtrů. */
-function draw(){const q=ST.q.toLowerCase(),O=['band','event','venue','other'],ok=f=>ST.sev.has(f.sev)&&(!ST.code||f.code==ST.code),st={},bt={};
+function draw(){const q=ST.q.toLowerCase(),O=['band','event','venue','tour'],ok=f=>ST.sev.has(f.sev)&&(!ST.code||f.code==ST.code),st={},bt={};
 FI.filter(ok).forEach(f=>{const s=st[f.file]=st[f.file]||{ERROR:0,WARNING:0,INFO:0};s[f.sev]++});
 const wt=r=>{const s=st[r.path];return s?s.ERROR?'ERROR':s.WARNING?'WARNING':'INFO':'ok'};
 const all=RECS.slice();
 all.forEach(r=>{const b=bt[r.et]=bt[r.et]||{n:0,e:0};b.n++;if(wt(r)=='ERROR')b.e++});
-$('#tc').innerHTML=O.slice(0,3).map(t=>{const b=bt[t]||{n:0,e:0};return`<label class=ch><input type=checkbox data-t=${t} ${ST.types.has(t)?'checked':''}><span>${TL[t]} ${b.n}${b.e?` <i class=ERROR>${b.e}</i>`:''}</span></label>`}).join('');
+$('#tc').innerHTML=O.map(t=>{const b=bt[t]||{n:0,e:0};return`<label class=ch><input type=checkbox data-t=${t} ${ST.types.has(t)?'checked':''}><span>${TL[t]} ${b.n}${b.e?` <i class=ERROR>${b.e}</i>`:''}</span></label>`}).join('');
 const sc={};FI.forEach(f=>sc[f.sev]=(sc[f.sev]||0)+1);
 $('#sc').innerHTML=Object.keys(SV).map(s=>`<label class=pill><input type=checkbox data-s=${s} ${ST.sev.has(s)?'checked':''}><span class=${s}>${s[0]=='E'?'Ch':s[0]=='W'?'Var':'Inf'} ${sc[s]||0}</span></label>`).join('');
 const cc={};FI.forEach(f=>cc[f.code]=(cc[f.code]||0)+1);
 $('#code').innerHTML='<option value="">Všechny kódy</option>'+Object.keys(cc).sort().map(c=>`<option value="${c}" ${ST.code==c?'selected':''}>${c} (${cc[c]})</option>`).join('');
-const lb=r=>r.et!='other'&&T.o(r.data)?(r.data.name||r.data.title||'(bez názvu)')+' #'+(r.data.id||''):r.path.split('/').pop();
+const lb=r=>r.et=='tour'&&T.a(r.data)?'Registr turné ('+r.data.length+')':r.et!='other'&&T.o(r.data)?(r.data.name||r.data.title||'(bez názvu)')+' #'+(r.data.id||''):r.path.split('/').pop();
 const fs=all.filter(r=>ST.types.has(r.et)&&(!ST.only||st[r.path])&&(!q||(lb(r)+r.path).toLowerCase().includes(q))).sort((a,b)=>O.indexOf(a.et)-O.indexOf(b.et)||a.path.localeCompare(b.path));
 let last='';
 $('#ov').innerHTML=fs.length?fs.slice(0,ST.lim).map(r=>{const s=st[r.path]||{ERROR:0,WARNING:0,INFO:0},h=r.et!=last?`<div class=fh>${TL[r.et]}</div>`:'',open=ST.file==r.path;last=r.et;let x='';
