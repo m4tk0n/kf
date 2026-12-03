@@ -1,0 +1,133 @@
+{
+  "type": "event",
+  "id": "000035",
+  "key": "event-tak-na-co-cekas-tour-havlickuv-brod-2022-04-01",
+  "tour_id": null,
+  "name": "Tak na co čekáš? Tour 2022 – Havlíčkův Brod",
+  "event_type": "concert",
+  "date": "2022-04-01",
+  "date_from": "2022-04-01",
+  "date_to": "2022-04-01",
+  "city": "Havlíčkův Brod",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000023",
+  "venue_key": "venue-klub-oko-havlickuv-brod",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000029",
+      "band_key": "band-bez-sance-cz",
+      "name": "Bez Šance",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2022-04-01",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000030",
+      "band_key": "band-blank-out-cz",
+      "name": "Blank Out",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2022-04-01",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000031",
+      "band_key": "band-svindl-cz",
+      "name": "Švindl",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2022-04-01",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000037",
+      "band_key": "band-pichla-duse-cz",
+      "name": "Píchlá duše",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2022-04-01",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-04-01",
+    "text": "Havlíčkobrodská zastávka turné Tak na co čekáš? 2022 v Klubu Oko. Městský měsíčník Havlíčkův Brod v dubnu 2022 uvádí datum 1. 4. a line-up Bez Šance, Švindl, Blank Out a Píchlá duše. Archiv Švindl uvádí stejné datum, místo a tři ostatní účinkující; jeho vlastní účast je proto doplněna jako čtvrtá kapela."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2022"
+    },
+    {
+      "type": "city_program",
+      "url": "https://www.muhb.cz/docs/texty/0/601/hbl-duben-2022.pdf#page=22"
+    },
+    {
+      "type": "venue_archive",
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/klub-oko/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.muhb.cz/docs/texty/0/601/hbl-duben-2022.pdf#page=22",
+      "note": "Městský měsíčník Havlíčkův Brod, duben 2022, uvádí 1.4. v Klubu Oko akci Na co čekáš tour a kompletní line-up Bez Šance, Švindl, Blank Out, Píchlá duše.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2022",
+      "note": "Archiv Švindl uvádí 1.4.2022, Klub Oko v Havlíčkově Brodě a ostatní účinkující Bez Šance, Blank Out a Píchlá duše; Švindl je implicitně účinkující jako vlastník archivu.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/klub-oko/",
+      "note": "Archiv místa uvádí koncert Tak na co čekáš? Tour 2022 v Klubu Oko dne 1.4.2022.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "city_program_and_band_archive",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Přesný čas začátku a vstupné nejsou doloženy.",
+    "Line-up je potvrzen městským programem; pořadí uvedených kapel není pořadím vystoupení."
+  ]
+}
