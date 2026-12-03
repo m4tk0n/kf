@@ -4,16 +4,20 @@
   "name": "Falcon Club",
   "city": "Klatovy",
   "country": "CZ",
-  "address": null,
+  "address": "Kpt. Jaroše 118, Klatovy",
   "gps": null,
   "phone": null,
-  "website_url": null,
+  "website_url": "https://falconclub.cz/",
   "email": null,
-  "description": "Název místa je uveden v oficiálním archivu turné S.P.S. 2022. Přesná adresa, provozovatel a případné historické změny zatím nejsou ověřeny.",
+  "description": "Hudební klub / koncertní místo. Adresa je doložena archivním detailem koncertu S.P.S. z roku 2022 nebo oficiálním profilem místa.",
   "sources": [
     {
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv S.P.S. uvádí 2022-11-25, Klatovy a místo Falcon Club jako zastávku turné."
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-klatovy/",
+      "note": "Archivní detail koncertu S.P.S. 25. 11. 2022 uvádí Falcon Club na adrese Kpt. Jaroše 118; současný web KC Falcon potvrzuje adresu a kontinuitu kulturního centra na místě."
     }
   ]
 }
