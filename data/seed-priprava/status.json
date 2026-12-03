@@ -13,7 +13,7 @@
     "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Zapsány první koncerty RozpoR (1999), Rozpor & Adacta (13.2.2026), HLUK #4 (4.9.2026; announced, line-up conflict), 17 let Azylu (29.8.2026; post-event report) a NIGHTMARE OR REALITY 18 (25.7.2026; announced, bez post-event reportu). Doplněny profily kapel, venue a zdrojů; historická etapa Masová Onania má samostatný profil se sdíleným identity_id s Nekultúrou. Aktivní větev RozpoR má limit 3 hran.",
+    "last_checkpoint": "Zpracována první část Pohoda Festival 2026 (8.–11.7., Letisko Trenčín): event 000048 a venue 000032 založeny; potvrzen celý festival a oficiální program RozpoR 10.7. 02:30–03:30 na EUrópa Stage. Přidány profily Slobodná Európa (000085), Besna (000086), Hex (000087), P/\\ST (000088), Dušan Vlk (000089), Vydrapená Bužírka Punk System (000090), FVCK_KVLT (000091); propojen také existující Edúv Syn (000068). Jednotlivé odehrání setu RozpoR zatím není ověřeno; video z YouTube je kandidátní zdroj. Festivalový line-up v eventu je zatím částečný a čeká na doplnění.",
     "completed_steps": [
       "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
       "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
@@ -40,23 +40,28 @@
       "Aktualizovány indexy kapel MY/C a GR/F a index akcí SK/2026; čítače nastaveny na band 83, venue 31, event 47.",
       "Kontrola metodiky hloubky: aktivní větev RozpoR je nastavena na maximálně 3 doložené hrany podle aktuálního README. Starší větev Baby Secondhand si zachovává vlastní dřívější pokyn k 5 hranám.",
       "Opraven stav eventů bez post-event důkazu: HLUK #4 a NIGHTMARE OR REALITY 18 zůstávají announced; jejich pozdější archivní zařazení samo o sobě nedokládá uskutečnění.",
-      "Opraveno historické přejmenování: Masová Onania (000084) dostala samostatný profil a sdílí identity_id 000074 s Nekultúrou (000074); nejde o pouhý alias. Rozpor mezi rokem vzniku 2001 a diskografickým splitem z roku 2000 je ponechán jako otevřený."
+      "Opraveno historické přejmenování: Masová Onania (000084) dostala samostatný profil a sdílí identity_id 000074 s Nekultúrou (000074); nejde o pouhý alias. Rozpor mezi rokem vzniku 2001 a diskografickým splitem z roku 2000 je ponechán jako otevřený.",
+      "Založen event Pohoda Festival 2026 (000048), 8.–11.7.2026, Letisko Trenčín (venue 000032). Oficiální aftermovie a nezávislá reportáž potvrzují uskutečnění festivalu jako celku.",
+      "Oficiální časové programy potvrzují plánovaný set RozpoR v pátek 10.7.2026 od 02:30 do 03:30 na EUrópa Stage. Setlist.fm eviduje dvě návštěvy, ale bez setlistu; nalezené YouTube video s názvem Full show zatím nebylo nezávisle ověřeno. Účast RozpoR zůstává announced.",
+      "Založeny profily Slobodná Európa (000085), Besna (000086), Hex (000087), P/\\ST (000088), Dušan Vlk (000089), Vydrapená Bužírka Punk System (000090) a FVCK_KVLT (000091); existujúci Edúv Syn (000068) prepojený s festivalom. Profily vychádzajú z oficiálnych festivalových profilov a ďalších zdrojov.",
+      "Založen profil venue Letisko Trenčín (000032). Presná adresa a GPS neboli spoľahlivo potvrdené a zostávajú null.",
+      "Aktualizované príslušné band indexy, slovenský venue index, event index SK/2026 a čítače; produkčný import nebol vykonaný."
     ],
-    "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran."
+    "next_step": "Dokončit Pohoda Festival 2026: doplnit celý hudební line-up všech dnů a pódií (nejen vybraných CZ/SK kapel), založit a propojit chybějící profily; prověřit zejména post-event potvrzení setu RozpoR z kandidátního videa. Poté pokračovat HLUK #3 (8.5.2026), DIY Fest Tábor (2.5.2026), Trnava (11.4.2026), Zvolen (10.4.2026), Zputnik & RozpoR (14.3.2026) a Mejdan Pouliční Zvěře (14.2.2026), vždy s úplným line-upem a hloubkou 3 hrany."
   },
   "last_completed": "Zapsány první koncerty RozpoR (1999), Rozpor & Adacta (13.2.2026), HLUK #4 (4.9.2026; announced, line-up conflict), 17 let Azylu (29.8.2026; post-event report) a NIGHTMARE OR REALITY 18 (25.7.2026; announced, bez post-event reportu). Doplněny profily kapel, venue, eventů a zdrojů. Historická etapa Masová Onania má vlastní profil se sdíleným identity_id s Nekultúrou. Aktivní větev RozpoR má limit 3 hran; produkční import neproveden.",
-  "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran.",
+  "next_step": "Dokončit Pohoda Festival 2026: doplnit celý hudební line-up všech dnů a pódií (nejen vybraných CZ/SK kapel), založit a propojit chybějící profily; prověřit zejména post-event potvrzení setu RozpoR z kandidátního videa. Poté pokračovat HLUK #3 (8.5.2026), DIY Fest Tábor (2.5.2026), Trnava (11.4.2026), Zvolen (10.4.2026), Zputnik & RozpoR (14.3.2026) a Mejdan Pouliční Zvěře (14.2.2026), vždy s úplným line-upem a hloubkou 3 hrany.",
   "counts": {
-    "bands": 84,
-    "venues": 31,
-    "events": 47,
+    "bands": 91,
+    "venues": 32,
+    "events": 48,
     "tours": 2,
-    "sources": 177
+    "sources": 186
   },
   "next_ids": {
-    "band": "000085",
-    "venue": "000032",
-    "event": "000048",
+    "band": "000092",
+    "venue": "000033",
+    "event": "000049",
     "tour": "000003"
   },
   "production_import": false,
@@ -272,7 +277,7 @@
       "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
       "status": "active",
       "max_depth": 3,
-      "last_checkpoint": "Zapsány první koncerty RozpoR (1999), Rozpor & Adacta (13.2.2026), HLUK #4 (4.9.2026; announced, line-up conflict), 17 let Azylu (29.8.2026; post-event report) a NIGHTMARE OR REALITY 18 (25.7.2026; announced, bez post-event reportu). Doplněny profily kapel, venue a zdrojů; historická etapa Masová Onania má samostatný profil se sdíleným identity_id s Nekultúrou. Aktivní větev RozpoR má limit 3 hran.",
+      "last_checkpoint": "Zpracována první část Pohoda Festival 2026 (8.–11.7., Letisko Trenčín): event 000048 a venue 000032 založeny; potvrzen celý festival a oficiální program RozpoR 10.7. 02:30–03:30 na EUrópa Stage. Přidány profily Slobodná Európa (000085), Besna (000086), Hex (000087), P/\\ST (000088), Dušan Vlk (000089), Vydrapená Bužírka Punk System (000090), FVCK_KVLT (000091); propojen také existující Edúv Syn (000068). Jednotlivé odehrání setu RozpoR zatím není ověřeno; video z YouTube je kandidátní zdroj. Festivalový line-up v eventu je zatím částečný a čeká na doplnění.",
       "completed_steps": [
         "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
         "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
@@ -299,9 +304,14 @@
         "Aktualizovány indexy kapel MY/C a GR/F a index akcí SK/2026; čítače nastaveny na band 83, venue 31, event 47.",
         "Kontrola metodiky hloubky: aktivní větev RozpoR je nastavena na maximálně 3 doložené hrany podle aktuálního README. Starší větev Baby Secondhand si zachovává vlastní dřívější pokyn k 5 hranám.",
         "Opraven stav eventů bez post-event důkazu: HLUK #4 a NIGHTMARE OR REALITY 18 zůstávají announced; jejich pozdější archivní zařazení samo o sobě nedokládá uskutečnění.",
-        "Opraveno historické přejmenování: Masová Onania (000084) dostala samostatný profil a sdílí identity_id 000074 s Nekultúrou (000074); nejde o pouhý alias. Rozpor mezi rokem vzniku 2001 a diskografickým splitem z roku 2000 je ponechán jako otevřený."
+        "Opraveno historické přejmenování: Masová Onania (000084) dostala samostatný profil a sdílí identity_id 000074 s Nekultúrou (000074); nejde o pouhý alias. Rozpor mezi rokem vzniku 2001 a diskografickým splitem z roku 2000 je ponechán jako otevřený.",
+        "Založen event Pohoda Festival 2026 (000048), 8.–11.7.2026, Letisko Trenčín (venue 000032). Oficiální aftermovie a nezávislá reportáž potvrzují uskutečnění festivalu jako celku.",
+        "Oficiální časové programy potvrzují plánovaný set RozpoR v pátek 10.7.2026 od 02:30 do 03:30 na EUrópa Stage. Setlist.fm eviduje dvě návštěvy, ale bez setlistu; nalezené YouTube video s názvem Full show zatím nebylo nezávisle ověřeno. Účast RozpoR zůstává announced.",
+        "Založeny profily Slobodná Európa (000085), Besna (000086), Hex (000087), P/\\ST (000088), Dušan Vlk (000089), Vydrapená Bužírka Punk System (000090) a FVCK_KVLT (000091); existujúci Edúv Syn (000068) prepojený s festivalom. Profily vychádzajú z oficiálnych festivalových profilov a ďalších zdrojov.",
+        "Založen profil venue Letisko Trenčín (000032). Presná adresa a GPS neboli spoľahlivo potvrdené a zostávajú null.",
+        "Aktualizované príslušné band indexy, slovenský venue index, event index SK/2026 a čítače; produkčný import nebol vykonaný."
       ],
-      "next_step": "Pokračovat festivalem Pohoda 2026 (RozpoR 10.7. v 02:30 na EUrópa Stage), ověřit odehrání a relevantní CZ/SK kapely. Poté zpracovat 8.5. HLUK #3, 2.5. DIY Fest Tábor, 11.4. Trnava, 10.4. Zvolen, 14.3. Zputnik & Rozpor a 14.2. Mejdan Pouliční Zvěře. V rámci rekurze dále projít koncertní historii Wargame, Right to Kill a dalších nově objevených CZ/SK kapel do hloubky 3 hran.",
+      "next_step": "Dokončit Pohoda Festival 2026: doplnit celý hudební line-up všech dnů a pódií (nejen vybraných CZ/SK kapel), založit a propojit chybějící profily; prověřit zejména post-event potvrzení setu RozpoR z kandidátního videa. Poté pokračovat HLUK #3 (8.5.2026), DIY Fest Tábor (2.5.2026), Trnava (11.4.2026), Zvolen (10.4.2026), Zputnik & RozpoR (14.3.2026) a Mejdan Pouliční Zvěře (14.2.2026), vždy s úplným line-upem a hloubkou 3 hrany.",
       "open_questions": [
         "9.–11.7.2026: Pohoda Festival 2026, letiště Trenčín. RozpoR má set 10.7. v 02:30–03:30 na EUrópa Stage; ověřit oficiální program a odehrání, projít relevantní slovenské a české kapely celého festivalu.",
         "8.5.2026: HLUK #3, Garáže Bratislava. Ověřit line-up a vystoupení RozpoR.",
@@ -318,7 +328,10 @@
         "2.2.–25.5.2024: Make Moravia Great Again Tour – devět zastávek; ověřit každou zastávku, venue, line-up a odehrání RozpoR, MÄRNØ a Distax.",
         "2023–2022: koncerty a festivaly včetně Detonator Festu, Hot Dog Festu, Pohody, Vzdor Festu, Punkáči v Exilu, Papagajův Punk/Papouch 30, PuNk'S Not Dead Festu, Číro Festu, OHY Festu, Punkáči deťom a dalších. Deduplikovat podle existujících event indexů.",
         "1999–2021: z oficiální biografie ověřit konkrétní koncerty a festivaly včetně prvních garážových akcí, Punk Island 2008, MayDay Praha, Antifestu a Koncertu proti násilí 2005.",
-        "Masová Onania / Nekultúra: Bandzone biografie uvádí vznik kapely v roce 2001 pod názvem Masová Onania, zatímco diskografie uvádí split Masová onania / Problém už v roce 2000. Profily sdílejí identity_id 000074; chronologii je třeba ověřit."
+        "Masová Onania / Nekultúra: Bandzone biografie uvádí vznik kapely v roce 2001 pod názvem Masová Onania, zatímco diskografie uvádí split Masová onania / Problém už v roce 2000. Profily sdílejí identity_id 000074; chronologii je třeba ověřit.",
+        "Pohoda 2026: oficiální program uvádí RozpoR 10.7.2026 02:30–03:30 na EUrópa Stage. Festival jako celek se uskutečnil, ale set RozpoR není post-event zdrojem zatím nezávisle potvrzen. YouTube https://www.youtube.com/watch?v=egBFcjFij-c je kandidátní video s názvem Full show; ověřit obsah, datum a původ.",
+        "Pohoda 2026: event 000048 obsahuje pouze vybrané relevantní CZ/SK kapely; doplnit celý hudební program všech dnů a pódií podle oficiálních časových os. U zahraničních účinkujících se další koncertní historie nerozvíjí.",
+        "Pohoda 2026: ověřit přesnou adresu a GPS venue Letisko Trenčín; aktuální profil uvádí pouze název, město a stát."
       ]
     }
   ],
@@ -339,6 +352,9 @@
     "2.2.–25.5.2024: Make Moravia Great Again Tour – devět zastávek; ověřit každou zastávku, venue, line-up a odehrání RozpoR, MÄRNØ a Distax.",
     "2023–2022: koncerty a festivaly včetně Detonator Festu, Hot Dog Festu, Pohody, Vzdor Festu, Punkáči v Exilu, Papagajův Punk/Papouch 30, PuNk'S Not Dead Festu, Číro Festu, OHY Festu, Punkáči deťom a dalších. Deduplikovat podle existujících event indexů.",
     "1999–2021: z oficiální biografie ověřit konkrétní koncerty a festivaly včetně prvních garážových akcí, Punk Island 2008, MayDay Praha, Antifestu a Koncertu proti násilí 2005.",
-    "Masová Onania / Nekultúra: Bandzone biografie uvádí vznik kapely v roce 2001 pod názvem Masová Onania, zatímco diskografie uvádí split Masová onania / Problém už v roce 2000. Profily sdílejí identity_id 000074; chronologii je třeba ověřit."
+    "Masová Onania / Nekultúra: Bandzone biografie uvádí vznik kapely v roce 2001 pod názvem Masová Onania, zatímco diskografie uvádí split Masová onania / Problém už v roce 2000. Profily sdílejí identity_id 000074; chronologii je třeba ověřit.",
+    "Pohoda 2026: oficiální program uvádí RozpoR 10.7.2026 02:30–03:30 na EUrópa Stage. Festival jako celek se uskutečnil, ale set RozpoR není post-event zdrojem zatím nezávisle potvrzen. YouTube https://www.youtube.com/watch?v=egBFcjFij-c je kandidátní video s názvem Full show; ověřit obsah, datum a původ.",
+    "Pohoda 2026: event 000048 obsahuje pouze vybrané relevantní CZ/SK kapely; doplnit celý hudební program všech dnů a pódií podle oficiálních časových os. U zahraničních účinkujících se další koncertní historie nerozvíjí.",
+    "Pohoda 2026: ověřit přesnou adresu a GPS venue Letisko Trenčín; aktuální profil uvádí pouze název, město a stát."
   ]
 }
