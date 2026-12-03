@@ -12,7 +12,7 @@
   "tour_id": "000001",
   "event_type": "concert",
   "status": "performed",
-  "start_time": null,
+  "start_time": "20:00",
   "end_time": null,
   "price": null,
   "lineup": [
@@ -21,9 +21,15 @@
       "name": "S.P.S.",
       "participation_status": "performed",
       "billing": 1
+    },
+    {
+      "band_id": null,
+      "name": "Host (neuveden)",
+      "participation_status": "performed",
+      "billing": 2
     }
   ],
-  "lineup_note": "Oficiální archiv kapely uvádí S.P.S. jako účinkující na této zastávce. Další účinkující nejsou v dostupném oficiálním přehledu vypsáni; program proto není potvrzen jako úplný.",
+  "lineup_note": "Oficiální historie Barrák Music Clubu uvádí S.P.S. + host. Jméno hostující kapely se v dostupném archivu nepodařilo dohledat, proto zůstává anonymní a bez profilu.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -31,8 +37,8 @@
   "poster_url": null,
   "sources": [
     {
-      "url": "https://sps.litvinoff.cz/_novinky.html",
-      "note": "Oficiální archiv uvádí datum, město a venue v seznamu zastávek turné; prosincová rekapitulace kapely potvrzuje odehrání 14 koncertů v rámci turné."
+      "url": "https://www.barrak-club.cz/en/history/2022",
+      "note": "Oficiální historie klubu uvádí 8. 10. 2022 punkový koncert S.P.S. (30 let od vydání desky Jsme v hajzlu) + host; host není pojmenován."
     }
   ]
 }
