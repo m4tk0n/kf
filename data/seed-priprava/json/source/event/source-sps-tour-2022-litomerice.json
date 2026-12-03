@@ -29,5 +29,30 @@
       }
     ],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-venue-archive-sps-tour-2022-litoměřice",
+    "url": "https://buyer-api.darkzin.cz/kluby-cesko/baronka/",
+    "domain": "buyer-api.darkzin.cz",
+    "title": "Baronka – archiv akcí, Litoměřice",
+    "source_type": "venue_event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-litomerice-2022-11-18",
+        "entity_type": "event",
+        "field_name": "date;venue_id;name",
+        "evidence": "Archiv klubu uvádí 18.11.2022 akci „SPS - 30 LET JSME V HAJZLU TOUR“ v Baronce. Zobrazený přehled neuvádí další účinkující, proto z něj nelze odvodit úplný line-up."
+      },
+      {
+        "entity_key": "venue-baronka-litomerice",
+        "entity_type": "venue",
+        "field_name": "name;city;event_history",
+        "evidence": "Klubový archiv eviduje koncert S.P.S. dne 2022-11-18."
+      }
+    ],
+    "notes": "Zdroj potvrzuje konání evidované akce a venue, nikoli úplnost line-upu."
   }
 ]
