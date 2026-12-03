@@ -1,0 +1,21 @@
+[
+  {
+    "type": "source",
+    "key": "source-venue-letisko-trencin-sk",
+    "url": "https://www.pohodafestival.sk/en/thecure/info",
+    "domain": "pohodafestival.sk",
+    "title": "Pohoda – oficiálne informácie o mieste konania",
+    "source_type": "venue_profile",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-letisko-trencin-sk",
+        "entity_type": "venue",
+        "field_name": "name;city;country;description",
+        "evidence": "Oficiálna stránka uvádza areál Pohody na letisku v Trenčíne približne 5 km od centra mesta."
+      }
+    ],
+    "notes": "Presná adresa a GPS neboli potvrdené; zostávajú null."
+  }
+]
