@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "S.P.S. – turné 2022, Aš",
+  "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-as/",
+  "domain": "buyer-api.darkzin.cz",
+  "reliability": "secondary",
+  "note": "Archivní detail potvrzuje datum, venue, adresu, čas a line-up S.P.S. a Eternal Fire.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000005",
+      "fields": [
+        "date",
+        "venue_id",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000004",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000005",
+      "fields": [
+        "address"
+      ]
+    }
+  ]
+}
