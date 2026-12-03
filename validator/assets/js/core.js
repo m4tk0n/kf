@@ -1,6 +1,6 @@
 /* core.js – pomocné funkce, stav, schémata typů a normalizace cest. Načítá se první. */
 const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const TL={band:'Kapely',event:'Akce',venue:'Místa',other:'Ostatní'},SV={ERROR:'Chyby',WARNING:'Varování',INFO:'Info'};
+const TL={band:'Kapely',event:'Akce',venue:'Místa'},SV={ERROR:'Chyby',WARNING:'Varování',INFO:'Info'};
 const ST={file:'',types:new Set(Object.keys(TL)),sev:new Set(Object.keys(SV)),code:'',q:'',only:false,grp:'file',lim:300};
 let RAW=[],RECS=[],R=[],FI=[];
 const D={n:'číslo',s:'text',ns:'neprázdný text',sn:'text nebo null',i:'celé číslo',iN:'celé číslo nebo null',pi:'kladné celé číslo',piN:'kladné celé číslo nebo null',a:'pole',as:'pole textů',o:'objekt',oN:'objekt nebo null',b:'true/false',id:'šestimístné ID (text)',idN:'šestimístné ID nebo null'};
