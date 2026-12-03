@@ -18,9 +18,9 @@
   "time_end": null,
   "bands": [
     {
-      "id": "000001",
-      "band_key": "band-sps-cz",
-      "name": "S.P.S.",
+      "id": "000005",
+      "band_key": "band-tragedis-cz",
+      "name": "Tragedis",
       "role": "performer",
       "order": 1,
       "sort_order": 1,
@@ -28,12 +28,51 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000001",
+      "band_key": "band-sps-cz",
+      "name": "S.P.S.",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
       "status": "confirmed_performed"
+    },
+    {
+      "id": "000004",
+      "band_key": "band-nezfales-cz",
+      "name": "Nežfaleš",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000008",
+      "band_key": "band-supertesla-cz",
+      "name": "Supertesla",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 4,
+      "day": "2022-10-29",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
     }
   ],
   "description": {
     "period": "2022-10-29",
-    "text": "Archivní a oficiální přehledy dokládají zastávku turné S.P.S. v Brno. Další účinkující doložení zdrojem: Tragedis, Nežfaleš, Supertesla. Jejich samostatné profily a vazby zatím nejsou vytvořeny; pole bands proto obsahuje pouze S.P.S. a úplnost line-upu zůstává částečná."
+    "text": "Program podle předprodejové stránky: Tragedis, S.P.S., Nežfaleš a Supertesla. Časový rozpis setů je na stránce doložen; u dalších účinkujících než S.P.S. je stav účasti veden jako oznámený, nikoli potvrzený samostatným post-event reportem."
   },
   "urls": [
     {
@@ -69,7 +108,6 @@
   "verification_level": "official_tour_listing_plus_archived_event_or_report",
   "checked_at": "2026-12-03",
   "notes": [
-    "Archivní a oficiální přehledy dokládají zastávku turné S.P.S. v Brno.",
-    "Další účinkující doložení zdrojem: Tragedis, Nežfaleš, Supertesla. Jejich samostatné profily a vazby zatím nejsou vytvořeny; pole bands proto obsahuje pouze S.P.S. a úplnost line-upu zůstává částečná."
+    "Program podle předprodejové stránky: Tragedis, S.P.S., Nežfaleš a Supertesla. Časový rozpis setů je na stránce doložen; u dalších účinkujících než S.P.S. je stav účasti veden jako oznámený, nikoli potvrzený samostatným post-event reportem."
   ]
 }
