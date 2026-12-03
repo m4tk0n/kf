@@ -13,32 +13,36 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Zapsáno všech 14 zastávek turné jako samostatné eventy, včetně 14 míst, zdrojů a vazeb na turné. Otevřený rozpor u Teplic 10. 12. vs 16. 12. 2022 a neúplné line-upy u části zastávek.",
+    "last_checkpoint": "Vytvořeno 7 nových profilů účinkujících (Driák, VHS, Nežfaleš, Tragedis, No More Hiroshima, Zaseklý Stroje, Supertesla) a doplněny doložené line-upy Brno, Pec pod Sněžkou, Klatovy a České Budějovice. U části hostujících kapel zůstává stav oznámené účasti, pokud chybí nezávislý post-event důkaz.",
     "completed_steps": [
       "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
       "Zapsána první zastávka Liberec 7. 10. 2022.",
       "Zapsáno dalších 13 zastávek včetně Bratislavy; vytvořena venue, event a source data.",
-      "Vytvořeny české a slovenské event/venue indexy a doplněn registr turné."
+      "Vytvořeny české a slovenské event/venue indexy a doplněn registr turné.",
+      "Doplněno 7 profilů českých kapel z line-upů turné a jejich zdrojové záznamy.",
+      "Doplněny vazby a úplnější programy pro Brno 29.10., České Budějovice 19.11., Klatovy 25.11. a Pec pod Sněžkou 3.12.2022."
     ],
-    "next_step": "Dohledat úplné line-upy a samostatné profily dalších doložených účinkujících; ověřit rozpor termínu Teplice a chybějící detaily venue.",
+    "next_step": "Dohledat a doplnit S.N.A.D. (Plzeň 14.10.2022), Eternal Fire (Aš 22.10.2022) a No More Hiroshima v Jindřichově Hradci 26.11.2022; pokračovat ověřením line-upů ostatních zastávek.",
     "open_questions": [
       "Teplice: oficiální archiv uvádí 10. 12. 2022, Darkzin detail odehrané akce uvádí 16. 12. 2022; potvrdit přesun nebo chybu.",
-      "U části eventů je potvrzena účast S.P.S., ale úplný line-up zatím není ověřen.",
-      "Další účinkující doložení ze zdrojů: S.N.A.D., Eternal Fire, Tragedis, Nežfaleš, Supertesla, Zaseklý Stroje, No More Hiroshima, VHS a Driák; profily a vazby zatím nejsou vytvořeny.",
+      "Brno: účast Tragedis, Nežfaleš a Supertesla je doložena ticketingovou stránkou a časovým rozpisem; samostatný post-event report pro tyto kapely zatím chybí.",
+      "Pec pod Sněžkou: Driák a VHS jsou v line-upu archivní stránky; samostatný report o jejich skutečném vystoupení nebyl nalezen.",
+      "České Budějovice: Zaseklý Stroje jsou uvedeni v oficiálním kalendáři MC Fabrika, ale samostatný post-event doklad chybí.",
+      "U dalších zastávek zůstávají neúplné line-upy a chybějící samostatné profily doložených hostujících kapel.",
       "U některých venue chybí přesná adresa a GPS."
     ]
   },
-  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: všech 14 zastávek zapsáno.",
-  "next_step": "Doplnit profily a vazby dalších doložených účinkujících a ověřit otevřené rozpory.",
+  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: 14 zastávek zapsáno; první dávka doplněných kapel a line-upů.",
+  "next_step": "Dohledat a doplnit S.N.A.D. (Plzeň 14.10.2022), Eternal Fire (Aš 22.10.2022) a No More Hiroshima v Jindřichově Hradci 26.11.2022; pokračovat ověřením line-upů ostatních zastávek.",
   "counts": {
-    "bands": 1,
+    "bands": 8,
     "venues": 14,
     "events": 14,
     "tours": 1,
-    "sources": 17
+    "sources": 24
   },
   "next_ids": {
-    "band": "000002",
+    "band": "000009",
     "venue": "000015",
     "event": "000015",
     "tour": "000002"
@@ -47,6 +51,7 @@
   "notes": [
     "Autoritativní úložiště je data/seed-priprava.",
     "Do produkce nebylo nic importováno.",
-    "Teplice jsou vedeny k datu archivního detailu 16. 12.; původně oznámené datum 10. 12. zůstává zaznamenáno jako rozpor."
+    "Teplice jsou vedeny k datu archivního detailu 16. 12.; původně oznámené datum 10. 12. zůstává zaznamenáno jako rozpor.",
+    "Účast dalších kapel je oddělena na oznámenou a potvrzenou podle úrovně důkazu."
   ]
 }
