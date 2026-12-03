@@ -713,32 +713,8 @@ function route_seed_tool(): never
     }
 
     if ($section === 'seed/validator') {
-        $checks = [];
-        if (seed_table_exists('seed_jobs')) {
-            $checks[] = ['name' => 'Úlohy s obráceným rozsahem let', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_jobs') . ' WHERE year_from > year_to')->fetchColumn()];
-        }
-        if (seed_table_exists('seed_bands')) {
-            $checks[] = ['name' => 'Kapely bez názvu nebo normalizovaného názvu', 'count' => (int)q("SELECT COUNT(*) FROM " . seed_table('seed_bands') . " WHERE TRIM(name) = '' OR TRIM(name_normalized) = ''")->fetchColumn()];
-        }
-        if (seed_table_exists('seed_venues')) {
-            $checks[] = ['name' => 'Místa bez názvu nebo normalizovaného názvu', 'count' => (int)q("SELECT COUNT(*) FROM " . seed_table('seed_venues') . " WHERE TRIM(name) = '' OR TRIM(name_normalized) = ''")->fetchColumn()];
-        }
-        if (seed_table_exists('seed_events')) {
-            $checks[] = ['name' => 'Akce s koncem před začátkem', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_events') . ' WHERE date_to < date_from')->fetchColumn()];
-            if (seed_table_exists('seed_venues')) {
-                $checks[] = ['name' => 'Akce s neexistujícím místem', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_events') . ' e LEFT JOIN ' . seed_table('seed_venues') . ' v ON v.id = e.venue_id WHERE e.venue_id IS NOT NULL AND v.id IS NULL')->fetchColumn()];
-            }
-        }
-        if (seed_table_exists('seed_event_bands') && seed_table_exists('seed_events') && seed_table_exists('seed_bands')) {
-            $checks[] = ['name' => 'Vazby účinkujících s chybějící akcí nebo kapelou', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_event_bands') . ' eb LEFT JOIN ' . seed_table('seed_events') . ' e ON e.id = eb.event_id LEFT JOIN ' . seed_table('seed_bands') . ' b ON b.id = eb.band_id WHERE e.id IS NULL OR b.id IS NULL')->fetchColumn()];
-        }
-        if (seed_table_exists('seed_tour_events') && seed_table_exists('seed_tours') && seed_table_exists('seed_events')) {
-            $checks[] = ['name' => 'Vazby turné s chybějícím turné nebo akcí', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_tour_events') . ' te LEFT JOIN ' . seed_table('seed_tours') . ' t ON t.id = te.tour_id LEFT JOIN ' . seed_table('seed_events') . ' e ON e.id = te.event_id WHERE t.id IS NULL OR e.id IS NULL')->fetchColumn()];
-        }
-        if (seed_table_exists('seed_source_links')) {
-            $checks[] = ['name' => 'Důkazy bez právě jedné propojené entity', 'count' => (int)q('SELECT COUNT(*) FROM ' . seed_table('seed_source_links') . ' WHERE (event_id IS NOT NULL) + (band_id IS NOT NULL) + (venue_id IS NOT NULL) + (tour_id IS NOT NULL) <> 1')->fetchColumn()];
-        }
-        $vars['checks'] = $checks;
+        require_once KF_ROOT . '/validator/controller.php';
+        $vars['validator'] = kfv_page_data();
         page(t('seed.menu.validator'), 'seed_validator', $vars);
     }
 
