@@ -186,3 +186,15 @@ Aktuální počty: 35 kapel, 21 míst, 33 akcí, 1 turné, 104 zdrojových zázn
 - Line-up: Bez Šance, Blank Out, Švindl, Out of Control a Nasty Pack (DE). Dva nezávislé archivy (Out of Control a Švindl) se vzájemně doplňují; Nasty Pack je uveden pouze jako zahraniční účinkující bez rekurzivního profilu.
 
 Aktuální počty: 36 kapel, 22 míst, 34 akcí, 1 turné, 107 zdrojových záznamů. Další ID: band `000037`, venue `000023`, event `000035`, tour `000002`.
+
+
+### Rekurze přes turné Tak na co čekáš? – Havlíčkův Brod
+
+- **Píchlá duše**, ID `000037`: punková kapela z Českých Budějovic. Doložená vydání: *Restart* (2019), *Možnost volby* (EP 2021) a *LIVE 2022* (EP 2023).
+- **Klub Oko**, venue ID `000023`: Smetanovo náměstí 30, Havlíčkův Brod, GPS 49.6082825, 15.5775752.
+- **1. 4. 2022 – Tak na co čekáš? Tour 2022 – Havlíčkův Brod**, event ID `000035`.
+- Line-up: Bez Šance, Blank Out, Švindl a Píchlá duše. Městský měsíčník Havlíčkův Brod pro duben 2022 potvrzuje datum, místo i všechny čtyři kapely; archiv Švindl potvrzuje stejnou zastávku.
+
+Hlavní zastávky turné jsou nyní zapsány pro Brno 11. 3., Litoměřice 18. 3., Litvínov 19. 3., Náchod 26. 3. a Havlíčkův Brod 1. 4. 2022. Mělník 19. 3. zůstává otevřenou kolizí a není evidován jako samostatná akce.
+
+Aktuální počty: 37 kapel, 23 míst, 35 akcí, 1 turné, 110 zdrojových záznamů. Další ID: band `000038`, venue `000024`, event `000036`, tour `000002`.
