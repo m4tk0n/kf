@@ -6,17 +6,37 @@
   "city": "Brno",
   "country": "CZ",
   "country_code": "CZ",
-  "address": null,
-  "gps": null,
-  "urls": [],
+  "address": "Pisárecká 270/9, Brno, Česko",
+  "gps": {
+    "lat": 49.1913998,
+    "lon": 16.5649554
+  },
+  "urls": [
+    {
+      "type": "website",
+      "url": "https://www.melodka.cz/"
+    }
+  ],
   "description": {
     "period": null,
-    "text": "Hudební prostor uvedený jako místo zastávky turné S.P.S. dne 2022-10-29. Přesná adresa a GPS nebyly v použitých zdrojích spolehlivě ověřeny."
+    "text": "Hudební klub Melodka, založený jako vinárna Melodie v roce 1929. Klub působil do konce roku 2023 na Kounicově ulici (historická adresa Kounicova 685/20), od ledna 2024 do října 2025 dočasně na Palackého třídě 148 a od roku 2026 na adrese Pisárecká 270/9. Koncert S.P.S. dne 29.10.2022 se konal v původním prostoru na Kounicově, nikoli na současné adrese. Oficiální kontakt klubu stále v některých stránkách uvádí starší adresu Pisárecká 525/7a; novější profil a aktuální historie stěhování uvádějí Pisárecká 270/9."
   },
   "sources": [
     {
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/",
       "note": "Zdroj dokládá Melodka jako místo zastávky S.P.S. v Brno dne 2022-10-29."
+    },
+    {
+      "url": "https://www.melodka.cz/o-klubu/",
+      "note": "Oficiální historie potvrzuje založení v roce 1929 a konec působení na Kounicově na konci roku 2023."
+    },
+    {
+      "url": "https://www.melodka.cz/aktualita/13-04-2023-nechcem-ale-musime-se-stehovat",
+      "note": "Oficiální oznámení z 13.4.2023 potvrzuje poslední den v původním prostoru v prosinci 2023."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/melodka/",
+      "note": "Profil uvádí aktuální adresu Pisárecká 270/9, GPS 49.1913998, 16.5649554 a historické adresy Kounicova 685/20 do konce 2023 a Palackého třída 148 do listopadu 2025."
     }
   ]
 }
