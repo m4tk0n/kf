@@ -118,7 +118,9 @@ Source soubory jsou rozdělené podle hlavní entity, kterou zdrojový soubor do
 - `source/venue/source-<slug>.json`
 - `source/event/source-<slug>.json`
 
-Source záznam je objekt bez `id` a bez `key`; identifikuje jej umístění souboru a URL. Obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`. Každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a pole `fields[]`. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s `url` a `note`. Tyto reference mohou obsahovat více bibliografických URL; neznamenají povinnost vytvářet samostatný source JSON pro každou URL. Samostatný source soubor zakládej jen pro ucelený důkazní záznam, který potřebuje vlastní `title`, `reliability`, `note` a konkrétní `links[]`.
+Source reference v profilu (`sources[]`) je výchozí a dostačující způsob evidence bibliografických odkazů. Každá položka obsahuje `url` a `note`; profil může mít libovolný počet těchto odkazů. **Pro jednotlivou kapelu, venue ani event se nevytváří samostatný source JSON pro každý odkaz ani pro každý zdroj dokládající pouze její vlastní pole.**
+
+Samostatný source JSON se vytváří pouze tehdy, když jeden důkazní dokument propojuje více entit nebo dokládá konkrétní vztah mezi nimi (například plakát spojující event, venue a několik kapel). Takový soubor obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`; každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a `fields[]`. Jeden source soubor se stejnou URL může přes `links[]` doložit více entit a vazeb a nesmí se kopírovat. Source JSON není povinným protějškem položky `sources[]` v profilu. Tím se počet souborů řídí počtem skutečně sdílených důkazů, nikoli počtem kapel nebo URL.
 
 ## 4. Indexy
 
@@ -354,7 +356,7 @@ Source soubor leží v `source/<band|venue|event>/source-<slug>.json`. Kořen je
 
 Každá položka `links[]` má přesně `entity_type` (`band`, `venue` nebo `event`), `id` (šestimístný string) a `fields` (neprázdné pole názvů polí/vazeb, které zdroj podporuje). Zdroj může dokládat více entit; nevytváří se jeho kopie pro každou z nich. Typ cílové entity nemusí být stejný jako typ v kořenovém `type`, například eventový zdroj může doložit také kapelu a venue. Cílové ID se v ostrém katalogu musí dohledat v odpovídajícím katalogu.
 
-V `sources[]` uvnitř profilu je každá položka objekt s `url` a `note`. Její URL musí odpovídat některému samostatnému source souboru, který danou entitu uvádí v `links[]`; validator má tuto vazbu kontrolovat oběma směry. Pokud je v profilu zdrojový odkaz, ale neexistuje odpovídající source soubor nebo source neodkazuje zpět na dané ID, jde o chybu konzistence.
+V `sources[]` uvnitř profilu je každá položka objekt s `url` a `note`. Jde o samostatnou bibliografickou evidenci a **nevyžaduje odpovídající source JSON soubor**. Pokud source JSON existuje, jeho `links[]` se kontrolují na existenci cílových entit; pokud odkazuje na jedinou entitu, její profil má obsahovat odpovídající URL v `sources[]`. Source JSON ale není povinný pro každý profilový odkaz.
 
 ### 9.7 Indexy a turné – přesné kontroly
 
