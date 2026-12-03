@@ -26,8 +26,14 @@
         "entity_type": "venue",
         "field_name": "name;city;address",
         "evidence": "Místo konání je uvedeno jako Falcon Club, Klatovy."
+      },
+      {
+        "entity_key": "band-no-more-hiroshima-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "Plzeňská hudba řadí No More Hiroshima mezi odehrané koncerty 25. 11. 2022."
       }
     ],
-    "notes": null
+    "notes": "Plzeňská hudba uvádí odehraný koncert No More Hiroshima + S.P.S. dne 25. 11. 2022."
   }
 ]
