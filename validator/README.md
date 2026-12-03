@@ -5,10 +5,10 @@ Validátor je součástí aplikace K&F. Stránka je dostupná přes uživatelsk�
 ## Propojení s K&F
 
 - Přihlášení a oprávnění zajišťuje společný K&F bootstrap a `seed_admin_guard()`.
-- API je pouze pro čtení a načítá JSON z `data/seed-priprava/`.
+- Jediným zdrojem dat je serverový adresář `data/seed-priprava/`, načítaný automaticky přes chráněné API při otevření stránky.
+- Validátor nemá režim katalogu ani ukázek a nepodporuje místní výběr složek, souborů ani přetahování.
 - Nepoužívá samostatný přístupový token ani vlastní uživatelské účty.
 - CSS a JavaScript jsou v `validator/assets/` a používají `filemtime` pro cache-busting.
-- Katalog a ukázky jsou oddělené režimy. Ukázky v `json/_examples/` se nekontrolují jako ostrá data.
 
 ## Bezpečnost a omezení
 
@@ -24,9 +24,9 @@ API vrací pouze JSON soubory pod kořenem `data/seed-priprava/`. Symbolické od
 - `api.php` – chráněné read-only API.
 - `config.php` – cesta k pracovnímu katalogu a limity.
 - `templates/app.html` – rozhraní.
-- `assets/js/` – schémata, kontroly, vykreslení a načítání serverových dat.
+- `assets/js/` – schémata, kontroly, vykreslení a automatické načtení serverových dat.
 - `assets/validator.css` – kompaktní responzivní styly.
 
 ## Datový kontrakt
 
-Strukturu a povinná pole určuje `data/seed-priprava/README.md`, zejména kapitola 9, a soubory v `json/_examples/`. Při změně datového modelu se nejprve aktualizuje README a ukázky a následně schémata a kontroly validátoru.
+Strukturu a povinná pole určuje aktuální `data/seed-priprava/README.md`. Při změně datového modelu se aktualizují schémata a kontroly validátoru.
