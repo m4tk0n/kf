@@ -1,0 +1,92 @@
+{
+  "type": "event",
+  "id": "000026",
+  "key": "event-nezfales-baby-secondhand-houba-rock-cafe-2022-11-03",
+  "tour_id": null,
+  "name": "Nežfaleš + special guests: Baby Secondhand, Houba",
+  "event_type": "concert",
+  "date": "2022-11-03",
+  "date_from": "2022-11-03",
+  "date_to": "2022-11-03",
+  "city": "Praha",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000004",
+  "venue_key": "venue-rock-cafe-praha",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000004",
+      "band_key": "band-nezfales-cz",
+      "name": "Nežfaleš",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000026",
+      "band_key": "band-houba-cz",
+      "name": "Houba",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": null,
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-11-03",
+    "text": "Koncert Nežfaleš + special guests v Rock Café na Národní třídě. Festivaly.eu uvádí Baby Secondhand a Houba jako hostující kapely a začátek ve 20:00; archiv The Fialky potvrzuje, že Nežfaleš ten večer slavili 20 let existence."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://festivaly.eu/de/nezfales-special-guests-rock-cafe-praha-2022"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://festivaly.eu/de/nezfales-special-guests-rock-cafe-praha-2022",
+      "note": "Festivaly.eu uvádí datum 3. 11. 2022, 20:00, Rock Café a line-up Nežfaleš, Baby Secondhand a Houba.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.91,
+  "verification_level": "secondary_past_event_listing",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Záznam je v minulém archivu Festivaly.eu; samostatný report z průběhu večera zatím nebyl nalezen."
+  ]
+}
