@@ -1,22 +1,21 @@
-[
-  {
-    "type": "source",
-    "key": "example-source-melodka-official-contact",
-    "url": "https://melodka.cz/kontakt/",
-    "domain": "melodka.cz",
-    "title": "Melodka – oficiální kontakt",
-    "source_type": "official_venue",
-    "reliability": "primary",
-    "accessed_at": "2026-12-03",
-    "links": [
-      {
-        "entity_key": "example-venue-melodka-brno",
-        "entity_type": "venue",
-        "field_name": "name;city;country;address",
-        "evidence": "Oficiální kontakt klubu dokládá současnou identitu a adresu."
-      }
-    ],
-    "notes": null,
-    "example_only": true
-  }
-]
+{
+  "type": "venue",
+  "title": "Melodka – oficiální kontakt",
+  "url": "https://melodka.cz/kontakt/",
+  "domain": "melodka.cz",
+  "reliability": "primary",
+  "note": "Oficiální kontakt klubu dokládá současnou identitu a adresu.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000000",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    }
+  ],
+  "example_only": true
+}
