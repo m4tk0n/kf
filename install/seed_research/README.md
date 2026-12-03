@@ -462,7 +462,7 @@ Neúspěšný požadavek na web není důkazem, že informace neexistuje. Techni
 
 ### 9.5 Povinný živý checkpoint a ukládání bez prodlevy
 
-Úplný aktuální stav a deník výzkumu se vede v jediném souboru `data/seed_priprava/docs/research-progress.md`. Tento soubor je povinným bodem obnovení při ztrátě spojení, přerušení relace nebo předání práce jinému běhu asistenta.
+Úplný aktuální stav a deník výzkumu se vede v jediném souboru `data/seed-priprava/docs/research-progress.md`. Tento soubor je povinným bodem obnovení při ztrátě spojení, přerušení relace nebo předání práce jinému běhu asistenta.
 
 - Na začátku každé výzkumné jednotky aktualizuj část **„Právě prohledávám“**: konkrétní entita/ročník, otázka, vyhledávací dotaz, očekávaný výsledek a stav.
 - Jakmile otevřeš relevantní zdroj, zapiš jeho přímou URL a stručně, co dokládá. Zaznamenej i zdroj, který hledanou informaci nepotvrdil, pokud je důležitý pro vyloučení kandidáta nebo řešení rozporu.
@@ -488,7 +488,7 @@ Při přerušení spojení se práce obnovuje z posledního potvrzeného commitu
 
 ## 10. Struktura JSON souborů a pravidla zápisu
 
-Aktivní katalog je v `data/seed_priprava/jsons/` a používá samostatné adresáře pro kapely, akce a místa. Turné jsou vedena společně v jediném souboru `_tour.json`. Pomocné indexy a čítače jsou uloženy přímo v kořeni tohoto adresáře.
+Aktivní katalog je v `data/seed-priprava/jsons/` a používá samostatné adresáře pro kapely, akce a místa. Turné jsou vedena společně v jediném souboru `_tour.json`. Pomocné indexy a čítače jsou uloženy přímo v kořeni tohoto adresáře.
 
 - `band/` – profily kapel; indexuje je `_index_band.json`.
 - `event/` – koncerty a festivaly; každý kalendářní rok má vlastní index `_index_event_YYYY.json`.
@@ -529,11 +529,11 @@ Při zjištění osiřelé položky nebo neindexovaného profilu problém nejprv
 
 ### 10.0.3 Ukládání a kontrola
 
-Po každé malé jednotce práce ulož změněné datové soubory a aktualizuj pouze odpovídající typový index. Při novém číselném ID aktualizuj také `_counters.json`; po ověření jednotky aktualizuj `_status.json`. Ověř cesty, jedinečnost klíčů a ID, source reference, vazby event–band a event–venue i reciproční vazby. Průběžný checkpoint zapisuj do `data/seed_priprava/docs/research-progress.md`.
+Po každé malé jednotce práce ulož změněné datové soubory a aktualizuj pouze odpovídající typový index. Při novém číselném ID aktualizuj také `_counters.json`; po ověření jednotky aktualizuj `_status.json`. Ověř cesty, jedinečnost klíčů a ID, source reference, vazby event–band a event–venue i reciproční vazby. Průběžný checkpoint zapisuj do `data/seed-priprava/docs/research-progress.md`.
 
 ### 10.1 Záznam turné
 
-Všechna turné se ukládají společně do jediného souboru `data/seed_priprava/jsons/_tour.json`. Soubor obsahuje JSON pole; každá položka představuje jedno turné a má pouze tři klíče: `id`, `name` a `stops`.
+Všechna turné se ukládají společně do jediného souboru `data/seed-priprava/jsons/_tour.json`. Soubor obsahuje JSON pole; každá položka představuje jedno turné a má pouze tři klíče: `id`, `name` a `stops`.
 
 Příklad:
 
@@ -598,7 +598,7 @@ Kapela nalezená pouze v line-upu se přesto zapíše. Neznámá země nebo žá
 
 ### 10.3.1 Uložení souborů kapel
 
-Profily kapel se ukládají do `data/seed_priprava/jsons/band/` a dále se třídí do podadresářů podle prvního znaku evidovaného názvu kapely.
+Profily kapel se ukládají do `data/seed-priprava/jsons/band/` a dále se třídí do podadresářů podle prvního znaku evidovaného názvu kapely.
 
 - Pro písmena se používají adresáře `a/` až `z/`.
 - Před určením adresáře se odstraní diakritika a název se převede na malá písmena.
@@ -611,7 +611,7 @@ Profily kapel se ukládají do `data/seed_priprava/jsons/band/` a dále se tří
 - Centrální index `jsons/_index_band.json` zůstává v kořeni `jsons/`. Hodnota `file` je relativní cesta od tohoto kořene, například `band/s/00024_sps-cz.json`.
 - Při každém přesunu nebo přejmenování profilu se současně aktualizuje cesta v indexu. Pole `id`, `identity_id` a identita kapely se nemění.
 
-Podrobný lokální popis a živý příklad existujícího plnohodnotného profilu jsou v `data/seed_priprava/jsons/band/README.md`; ukázkový reálný profil SPS je uložen jako `band/s/00024_sps-cz.json`.
+Podrobný lokální popis a živý příklad existujícího plnohodnotného profilu jsou v `data/seed-priprava/jsons/band/README.md`; ukázkový reálný profil SPS je uložen jako `band/s/00024_sps-cz.json`.
 
 ### 10.4 Záznam akce
 
@@ -832,7 +832,7 @@ Tento dokument je jediným závazným popisem metodiky výzkumu v této složce.
 
 ## 16. Stabilní seed ID a bezpečné mapování do produkce
 
-Při zakládání každé entity zachovávej její stabilní JSON `key`. Toto pole je seed ID a nesmí se měnit při opravě názvu, data, adresy ani zdrojů. Produkční číselné `id` je odlišný interní identifikátor; nikdy jej nepřebírej ze seedu ani nepřepisuj. Budoucí import bude používat samostatný textový sloupec `seed_id` v tabulkách `bands`, `events`, `venues` a `events_tour`, přičemž přesný DDL se připraví až po opětovné kontrole aktuálního SQL schématu. Vazby Event–Band, Event–Venue a Tour–Event se při importu přeloží ze seed `key` na interní číselná ID v `event_bands`, `events.venue_id` a `events_tour_events`. Import musí být transakční, idempotentní, bezpečný při opakování a nesmí automaticky mazat produkční záznamy. Shoda názvu nestačí k propojení se starším produkčním řádkem; vyžaduje se jednoznačné ověření identity. Podrobný závazný kontrakt, pořadí importu, konflikty, příklady a kontrolní seznam jsou v [dokumentu seed-id-import.md](../../data/seed_priprava/docs/seed-id-import.md). Produkční import zůstává zakázán, dokud nebude samostatně schválen a otestován.
+Při zakládání každé entity zachovávej její stabilní JSON `key`. Toto pole je seed ID a nesmí se měnit při opravě názvu, data, adresy ani zdrojů. Produkční číselné `id` je odlišný interní identifikátor; nikdy jej nepřebírej ze seedu ani nepřepisuj. Budoucí import bude používat samostatný textový sloupec `seed_id` v tabulkách `bands`, `events`, `venues` a `events_tour`, přičemž přesný DDL se připraví až po opětovné kontrole aktuálního SQL schématu. Vazby Event–Band, Event–Venue a Tour–Event se při importu přeloží ze seed `key` na interní číselná ID v `event_bands`, `events.venue_id` a `events_tour_events`. Import musí být transakční, idempotentní, bezpečný při opakování a nesmí automaticky mazat produkční záznamy. Shoda názvu nestačí k propojení se starším produkčním řádkem; vyžaduje se jednoznačné ověření identity. Podrobný závazný kontrakt, pořadí importu, konflikty, příklady a kontrolní seznam jsou v [dokumentu seed-id-import.md](../../data/seed-priprava/docs/seed-id-import.md). Produkční import zůstává zakázán, dokud nebude samostatně schválen a otestován.
 
 
 ## SQL jako základ datového modelu a rozšířené identifikátory
@@ -859,7 +859,7 @@ V JSON se navíc ukládají podle dostupnosti: `organizer`, `promoter`, `faceboo
 
 ### Zdroje a důkazní vazby
 
-Každý zdroj se ukládá jako samostatný záznam do `data/seed_priprava/jsons/source/` v souboru `source_*.json`. Záznamy zdrojů jsou uloženy v samostatných souborech `jsons/source/source_*.json`; žádný společný index zdrojů se nevytváří. Entity si ponechávají vlastní pole `sources[]` jako seznam důkazních odkazů na konkrétní URL a poznámku, co zdroj dokládá. Samostatný source profil je centrální evidencí zdroje, zatímco `sources[]` u entity vyjadřuje, které zdroje podporují její údaje a vazby. Při budoucím SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek.
+Každý zdroj se ukládá jako samostatný záznam do `data/seed-priprava/jsons/source/` v souboru `source_*.json`. Záznamy zdrojů jsou uloženy v samostatných souborech `jsons/source/source_*.json`; žádný společný index zdrojů se nevytváří. Entity si ponechávají vlastní pole `sources[]` jako seznam důkazních odkazů na konkrétní URL a poznámku, co zdroj dokládá. Samostatný source profil je centrální evidencí zdroje, zatímco `sources[]` u entity vyjadřuje, které zdroje podporují její údaje a vazby. Při budoucím SQL importu se zdrojové URL a jejich důkazní vazby mapují do příslušných seed tabulek.
 
 ### Povinná úplnost profilů
 
@@ -879,9 +879,8 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 
 ## Autoritativní stav výzkumu – jediný checkpoint
 
-- Jediným zdrojem aktuálního stavu, aktivní větve, posledního dokončeného kroku a dalšího kroku je `data/seed_priprava/jsons/source/_research-progress.md`.
-- Před každým pokračováním výzkumu tento Markdown načti jako první stavový dokument. Starší `data/seed_priprava/docs/research-progress.md` se již nepoužívá jako zdroj aktuálního stavu; je pouze archivem historických poznámek.
-- `data/seed_priprava/research/artist-network/README.md` je podpůrný archiv detailních rešerší, nikoli autoritativní checkpoint. Pokud se jeho stavová hlavička liší od Markdown checkpointu, platí Markdown.
+- Jediným zdrojem aktuálního stavu, aktivní větve, posledního dokončeného kroku a dalšího kroku je `data/seed-priprava/jsons/source/_research-progress.md`.
+- Před každým pokračováním výzkumu tento Markdown načti jako první stavový dokument. Starší `data/seed-priprava/docs/research-progress.md` se již nepoužívá jako zdroj aktuálního stavu; je pouze archivem historických poznámek.
 - Po každé ucelené jednotce aktualizuj `_research-progress.md`: aktivní větev, dosaženou hloubku, provedené zápisy, otevřené rozpory a jediný konkrétní další krok. Neponechávej paralelní aktuální stav v Markdownu.
 - Tento soubor je řídicí checkpoint, nikoli běžný důkazní zdroj; není součástí žádného typového indexu ani zdrojového profilu.
 
