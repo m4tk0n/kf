@@ -6,7 +6,7 @@ Aktualizováno: 2026-12-03
 
 ## Aktivní výzkumná větev
 
-**Baby Secondhand (Opava)** – koncertní historie a navazující síť českých a slovenských kapel, koncertů, festivalů a míst. Maximální hloubka: 3 hrany.
+**Baby Secondhand (Opava)** – koncertní historie a navazující síť českých a slovenských kapel, koncertů, festivalů a míst. Maximální hloubka této větve: 5 hran.
 
 ## Rozsah a pravidla
 
@@ -111,3 +111,26 @@ Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní histori
 ## Pravidlo pro kapely z plakátu, které nakonec nevystoupily
 
 Původní plakátový line-up se zachovává. Pokud některá uvedená kapela nakonec nevystoupila, popis příslušné události musí obsahovat odkaz na její profil, doložený důvod neúčasti a odkaz na profil náhradní kapely, pokud skutečně nastoupila. Pokud důvod nebo náhrada nejsou ověřené, výslovně se označí jako nezjištěné; nesmějí se domýšlet. Oznámená účast původní kapely se nesmí zaměnit za potvrzené odehrání. Metodika je závazně doplněna také v `install/seed_research/README.md`.
+
+
+### Rozšíření větve na 5 hran – 3. 12. 2026
+
+Na pokyn uživatele byla aktivní větev rozšířena z 3 na **5 hran**. Výchozí kapelou zůstává Baby Secondhand; u každé nově zařazené české/slovenské prioritní kapely se její vlastní koncertní historie počítá samostatně od jejího profilu.
+
+#### Nové profily kapel
+
+- `000029` **Bez Šance** – Police nad Metují, punk rock, vznik 2014.
+- `000030` **Blank Out** – Kolín, punk rock, vznik 2011.
+- `000031` **Švindl** – Litoměřice, melodický punk rock, od 2008.
+- `000032` **Aldo Raine** – Praha, indie punk. Ověřeno jako pražská kapela podle programu Cross Clubu; neslučovat se stejnojmenným německým projektem.
+
+#### Nově zapsaná akce
+
+- **12. 6. 2021 – Křest alba RA-DOST a 7 let Bez Šance**, Hospůdka U Pavla, Žděřina, Police nad Metují; event ID `000030`.
+- Začátek 18:00, vstupné 220 Kč.
+- Line-up: Houba, Baby Secondhand, Blank Out, Švindl a Aldo Raine.
+- Archivy Houby, Bez Šance a Švindlu se shodují na line-upu, datu, místě a čase. Oficiální historie Bez Šance potvrzuje, že křest proběhl a šlo o první koncert kapely v roce 2021. Přesné časy jednotlivých setů nejsou doloženy.
+
+#### Další postup
+
+Dokončit přímé koncertní kandidáty Baby Secondhand z let 2019–2024 a poté rozvíjet koncertní archivy nových prioritních kapel do 5 hran. Nové kapely, akce a místa se zapisují jen při doložené vazbě; zahraniční účinkující se nerekurzují.
