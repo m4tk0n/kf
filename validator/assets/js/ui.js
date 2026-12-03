@@ -15,7 +15,7 @@ let last='';
 $('#ov').innerHTML=fs.length?fs.slice(0,ST.lim).map(r=>{const s=st[r.path]||{ERROR:0,WARNING:0,INFO:0},h=r.et!=last?`<div class=fh>${TL[r.et]}</div>`:'',open=ST.file==r.path;last=r.et;let x='';
 if(open){const fl=FI.filter(f=>f.file==r.path&&ok(f));x=`<div class=x><div class=p><code>${E(r.path)}</code></div>`+(fl.length?fl.map(f=>`<div class="f ${f.sev}"><div><code class=cd>${f.code}</code> ${E(f.msg)}</div><div class=p><span class=jp>${E(f.jp)}</span></div>${f.hint?`<div class=rh>→ ${E(f.hint)}</div>`:''}</div>`).join(''):'<div class=p>Bez nálezů</div>')+'</div>'}
 return h+`<button class="r fi" data-p="${E(r.path)}"><i class="dot ${wt(r)}"></i><span class=fn>${E(lb(r))}</span>${['ERROR','WARNING','INFO'].map(k=>s[k]?`<span class="n ${k}">${s[k]}</span>`:'').join('')}<span class=mut>${open?'▾':'▸'}</span></button>`+x}).join('')+(fs.length>ST.lim?`<p style="padding:8px 10px"><button class=btn id=more>Zobrazit další (${fs.length-ST.lim})</button></p>`:''):'<p class=empty>Na serveru nebyly nalezeny záznamy pro zobrazení.</p>';
-const E1=sc.ERROR||0;$('#sum').innerHTML=`<span class=mut>${RECS.length} souborů</span><span class="vd ${E1?'ERROR':''}">${E1?E1+' chyb':'OK'}</span>`;}
+}
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.t){t.checked?ST.types.add(t.dataset.t):ST.types.delete(t.dataset.t);draw()}if(t.dataset.s){t.checked?ST.sev.add(t.dataset.s):ST.sev.delete(t.dataset.s);draw()}});
 $('#filters-toggle').onclick=()=>{$('#fp').hidden=!$('#fp').hidden};
 $('#code').onchange=e=>{ST.code=e.target.value;draw()};$('#only').onchange=e=>{ST.only=e.target.checked;draw()};
