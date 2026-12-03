@@ -165,3 +165,14 @@ Další ověřené zastávky turné čekají na zápis: 18. 3. Litoměřice (Bar
 - Čas začátku a vstupné nebyly v archivním výpisu uvedeny.
 
 Aktuální počty: 35 kapel, 20 míst, 32 akcí, 1 turné, 102 zdrojových záznamů. Další ID: band `000036`, venue `000021`, event `000033`, tour `000002`.
+
+
+### Rekurze přes turné Tak na co čekáš? – Litvínov
+
+- **19. 3. 2022 – Tak na co čekáš? Tour 2022 – Litvínov**, event ID `000033`, Hudební klub Ponorka (venue `000021`).
+- Line-up: Bez Šance, Blank Out a Švindl. Detailní stránka akce Darkzin uvádí datum, místo i všechny tři kapely; archivy Bez Šance a Blank Out nezávisle potvrzují Litvínov.
+- Venue: Podkrušnohorská 1720, GPS 50.609219, 13.62665.
+
+**Otevřený rozpor:** archiv Švindl na Bandzone uvádí pro 19. 3. 2022 Mělník / Starou mydlárnu, zatímco detailní stránka akce a archivy Bez Šance a Blank Out uvádějí Litvínov / Ponorku. Zapsán je pouze Litvínov; Mělník není považován za druhou potvrzenou akci, dokud nebude rozpor vyřešen.
+
+Aktuální počty: 35 kapel, 21 míst, 33 akcí, 1 turné, 104 zdrojových záznamů. Další ID: band `000036`, venue `000022`, event `000034`, tour `000002`.
