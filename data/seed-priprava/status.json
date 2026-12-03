@@ -13,7 +13,7 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Prověřeny zastávky Litoměřice 18.11.2022 a Karlovy Vary 9.12.2022. Klubové archivy potvrzují datum, místo a evidenci koncertu S.P.S., ale neuvádějí další účinkující; line-upy zůstávají otevřené a bez nepodložených kapel. Provedena kontrola všech 14 eventů a jejich aktuálních band vazeb.",
+    "last_checkpoint": "Doklad k Peci pod Sněžkou 3.12.2022 posílen archivem koncertů Driáku na Bandzone: společný koncert Driák, VHS PUNK a S.P.S. je uveden mezi proběhlými koncerty. Driák a VHS proto změněni z announced na confirmed_performed. Ostatní prověřené klubové archivy neposkytly další doložené kapely.",
     "completed_steps": [
       "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
       "Zapsána první zastávka Liberec 7. 10. 2022.",
@@ -29,9 +29,10 @@
       "Přidán profil Dafy and the Rafters (SK) a oznámené vazby na Ostravu, Prahu a Bratislavu.",
       "Přidán profil Kohout plaší smrt a potvrzená účast v Liberci.",
       "Prověřeny klubové archivy Baronky a Slash baru pro Litoměřice 18.11. a Karlovy Vary 9.12.2022; nebyl nalezen doložený další účinkující, oba line-upy ponechány otevřené.",
-      "Zkontrolováno všech 14 eventů turné v CZ/SK indexech, jejich data, města a aktuální vazby kapel."
+      "Zkontrolováno všech 14 eventů turné v CZ/SK indexech, jejich data, města a aktuální vazby kapel.",
+      "Doplněn archiv proběhlých koncertů Driáku z Bandzone pro Pec pod Sněžkou 3.12.2022; Driák a VHS změněni na confirmed_performed a zdroj připojen k eventu."
     ],
-    "next_step": "Dohledat další doklady k otevřeným line-upům (zejména Ostrava, Praha, Aš, Brno, České Budějovice, Jindřichův Hradec, Pec pod Sněžkou a Karlovy Vary/Litoměřice); potom vyřešit rozpor data Teplice 10.12. vs 16.12.2022 a uzavřít větev.",
+    "next_step": "Dále ověřit účast oznámených hostů na Ostravě, Praze, Aši, Brně a Jindřichově Hradci pomocí archivů koncertů samotných kapel; následně prověřit rozpor teplického data 10.12. vs 16.12.2022.",
     "open_questions": [
       "Teplice: oficiální archiv S.P.S. uvádí 10.12.2022, zatímco archivní detail Darkzin uvádí 16.12.2022. Zatím zapsáno 16.12. podle detailu odehrané akce; původní termín ponechán jako rozpor.",
       "Litoměřice 18.11.2022: archiv Baronky potvrzuje akci S.P.S., ale nezobrazuje další kapely; line-up nad rámec S.P.S. není ověřen.",
@@ -41,18 +42,18 @@
       "Brno: Tragedis, Nežfaleš a Supertesla doloženi ticketingovou stránkou a časovým rozpisem; post-event report pro tyto kapely chybí.",
       "České Budějovice: Zaseklý Stroje uvedeni v oficiálním kalendáři MC Fabrika; samostatný post-event doklad chybí.",
       "Jindřichův Hradec: No More Hiroshima uvedena v archivním detailu; samostatný post-event doklad chybí.",
-      "Pec pod Sněžkou: Driák a VHS uvedeni v archivním line-upu; samostatný post-event doklad chybí.",
-      "U některých venue stále chybí GPS nebo přesnější adresa."
+      "U některých venue stále chybí GPS nebo přesnější adresa.",
+      "Pec pod Sněžkou: archiv koncertů Driáku na Bandzone potvrzuje společný koncert Driák, VHS PUNK a S.P.S. dne 3.12.2022; účast Driáku a VHS je nyní confirmed_performed."
     ]
   },
-  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: 14 zastávek zkontrolováno; 12 kapelních profilů včetně S.P.S.; line-upy bez důkazů ponechány otevřené.",
-  "next_step": "Dohledat další doklady k otevřeným line-upům (zejména Ostrava, Praha, Aš, Brno, České Budějovice, Jindřichův Hradec, Pec pod Sněžkou a Karlovy Vary/Litoměřice); potom vyřešit rozpor data Teplice 10.12. vs 16.12.2022 a uzavřít větev.",
+  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: 14 zastávek; potvrzená účast Driáku a VHS v Peci pod Sněžkou na základě archivu koncertů kapely Driák.",
+  "next_step": "Dále ověřit účast oznámených hostů na Ostravě, Praze, Aši, Brně a Jindřichově Hradci pomocí archivů koncertů samotných kapel; následně prověřit rozpor teplického data 10.12. vs 16.12.2022.",
   "counts": {
     "bands": 12,
     "venues": 14,
     "events": 14,
     "tours": 1,
-    "sources": 32
+    "sources": 33
   },
   "next_ids": {
     "band": "000013",
