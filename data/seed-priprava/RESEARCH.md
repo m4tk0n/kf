@@ -206,7 +206,7 @@ Po každé dávce ověřit:
 - neexistují duplicitní entity;
 - event odkazuje na existující kapely a venue;
 - tour stops a event tour_id souhlasí oběma směry;
-- source links vedou na existující entity a odpovídají jejich klíčům;
+- source links vedou na existující entity a odpovídají jejich šestimístným ID;
 - žádná vazba nepřesahuje třetí hranu.
 
 ## 10. Dokončení větve
