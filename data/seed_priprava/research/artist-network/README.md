@@ -245,3 +245,15 @@ Aktuální počty: 41 kapel, 25 míst, 38 akcí, 2 turné, 119 zdrojových zázn
 - Prime Regime a Eastern Syndrome jsou zahraniční účinkující bez další rekurze; Ravedigger je evidován pouze jako afterparty.
 
 Aktuální počty: 42 kapel, 26 míst, 39 akcí, 2 turné, 122 zdrojových záznamů. Další ID: band `000043`, venue `000027`, event `000040`, tour `000003`.
+
+
+### Rekurze přes Moral Hangover – Vegalité, 15. 8. 2025
+
+- **Event `000040` – SCALP // PIAVA // PESTVO // MORAL HANGOVER**, 15. 8. 2025, Vegalité, Brno.
+- Oficiální archiv Vegalité uvádí všechny čtyři účinkující. Bandcamp Moral Hangover nezávisle uvádí 15. 8. 2025 jako zastávku Brno–Vegalité.
+- **SCALP**, profil `000043`: severočeská hardcore-punková kapela z Liberecka, vznik 2007, první koncert 16. 11. 2007 ve Smržovce.
+- **Piava**, profil `000044`: mělnická hardcore-punková/emo kapela, vznik 2021, album *s/t* (12" LP, 2024).
+- **Pestvo**, profil `000045`: improvizační noise-jazz-rockové trio z Brna, evidováno jako `unclassified`; Bandcamp uvádí nahrávky *Live in Vegalité* a *Demo – zkušebna, květen 2024*.
+- V profilu Moral Hangover bylo doplněno přesné datum vydání *4 way split* – říjen 2016 podle kapelního Bandcampu.
+
+Aktuální počty: 45 kapel, 26 míst, 40 akcí, 2 turné, 126 zdrojových záznamů. Další ID: band `000046`, venue `000027`, event `000041`, tour `000003`.
