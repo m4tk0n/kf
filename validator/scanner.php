@@ -46,6 +46,7 @@ function kfv_scan(): array
     $realBase = realpath($base);
     $issues = [];
     $entities = ['band' => [], 'venue' => [], 'event' => []];
+    $entityKeys = ['band' => [], 'venue' => [], 'event' => []];
     $records = [];
     $indexFiles = [];
     $sourceFiles = [];
@@ -92,6 +93,7 @@ function kfv_scan(): array
                 kfv_add($issues, 'structure', 'high', $relative, 'type', 'Typ záznamu neodpovídá složce ' . $type . '.');
             }
             $id = trim((string)($data['id'] ?? ''));
+            $key = trim((string)($data['key'] ?? ''));
             if (!preg_match('/^\\d{6}$/', $id)) {
                 kfv_add($issues, 'structure', 'critical', $relative, 'id', 'ID musí být text přesně šesti číslic.');
             } else {
@@ -102,7 +104,14 @@ function kfv_scan(): array
                     $entities[$type][$id] = ['file' => $relative, 'data' => $data];
                 }
             }
-            $records[] = ['type' => $type, 'id' => $id, 'file' => $relative, 'data' => $data];
+            if ($key === '') {
+                kfv_add($issues, 'structure', 'critical', $relative, 'key', 'Chybí stabilní textový key.');
+            } elseif (isset($entityKeys[$type][$key])) {
+                kfv_add($issues, 'duplicates', 'critical', $relative, 'key', 'Key ' . $key . ' je duplicitní; první výskyt: ID ' . $entityKeys[$type][$key]);
+            } else {
+                $entityKeys[$type][$key] = $id;
+            }
+            $records[] = ['type' => $type, 'id' => $id, 'key' => $key, 'file' => $relative, 'data' => $data];
             $filenameId = null;
             if ($type === 'event' && preg_match('/^\\d{4}-(?:\\d{2}|xx)-(?:\\d{2}|xx)_(\\d+)_/i', basename($relative), $match)) {
                 $filenameId = $match[1];
@@ -132,7 +141,7 @@ function kfv_scan(): array
                     kfv_add($issues, 'venues', 'low', $relative, 'description.text', 'Chybí popis místa.');
                 }
             } else {
-                foreach (['name', 'date', 'city', 'country_code', 'bands', 'sources'] as $field) {
+                foreach (['name', 'date', 'city', 'country_code', 'venue_key', 'bands', 'sources'] as $field) {
                     if (kfv_empty($data[$field] ?? null)) {
                         kfv_add($issues, 'events', $field === 'name' ? 'critical' : 'medium', $relative, $field, 'Akce nemá vyplněné pole ' . $field . '.');
                     }
@@ -167,11 +176,13 @@ function kfv_scan(): array
             && kfv_date_valid($from) && kfv_date_valid($to) && $to < $from) {
             kfv_add($issues, 'dates', 'high', $file, 'date_to', 'Konec akce předchází jejímu začátku.');
         }
-        $venueId = trim((string)($event['venue_id'] ?? ''));
-        if ($venueId === '') {
-            kfv_add($issues, 'links', 'medium', $file, 'venue_id', 'Akce nemá přiřazené konkrétní místo.');
-        } elseif (!isset($entities['venue'][$venueId])) {
-            kfv_add($issues, 'links', 'high', $file, 'venue_id', 'Odkaz na neexistující místo ID ' . $venueId . '.');
+        $venueKey = trim((string)($event['venue_key'] ?? ''));
+        if ($venueKey === '') {
+            kfv_add($issues, 'links', 'medium', $file, 'venue_key', 'Akce nemá přiřazené stabilní key konkrétního místa.');
+        } elseif (!isset($entityKeys['venue'][$venueKey])) {
+            kfv_add($issues, 'links', 'high', $file, 'venue_key', 'Odkaz na neexistující místo key ' . $venueKey . '.');
+        } elseif (!empty($event['venue_id']) && (string)$event['venue_id'] !== (string)$entityKeys['venue'][$venueKey]) {
+            kfv_add($issues, 'links', 'high', $file, 'venue_id', 'venue_id neodpovídá místu určenému pomocí venue_key.');
         }
         $bands = $event['bands'] ?? [];
         if (!is_array($bands) || !$bands) {
@@ -179,18 +190,25 @@ function kfv_scan(): array
             continue;
         }
         foreach ($bands as $i => $band) {
-            $bandId = is_array($band) ? trim((string)($band['id'] ?? '')) : trim((string)$band);
-            if (!isset($entities['band'][$bandId])) {
-                $reference = $bandId !== '' ? ' ID ' . $bandId : '';
-                kfv_add($issues, 'links', 'high', $file, 'bands.' . $i, 'Účinkující odkazuje na neexistující profil kapely' . $reference . '.');
-            } elseif ($bandId !== '') {
-                $eventBandIds[$bandId][] = $eventId;
+            $bandKey = is_array($band) ? trim((string)($band['band_key'] ?? '')) : '';
+            $bandId = is_array($band) ? trim((string)($band['id'] ?? '')) : '';
+            if ($bandKey === '') {
+                kfv_add($issues, 'links', 'high', $file, 'bands.' . $i . '.band_key', 'Účinkující nemá band_key podle datového vzoru.');
+            } elseif (!isset($entityKeys['band'][$bandKey])) {
+                kfv_add($issues, 'links', 'high', $file, 'bands.' . $i . '.band_key', 'Odkaz na neexistující kapelu key ' . $bandKey . '.');
+            } else {
+                $resolvedId = (string)$entityKeys['band'][$bandKey];
+                if ($bandId === '' || $bandId !== $resolvedId) {
+                    kfv_add($issues, 'links', 'high', $file, 'bands.' . $i . '.id', 'ID účinkující kapely neodpovídá band_key.');
+                }
+                $eventBandIds[$resolvedId][] = $eventId;
             }
         }
     }
 
     // Indexy kapel, míst a akcí: každá položka musí mířit na existující soubor a stejné ID.
     $tourIds = [];
+    $tourStopsById = [];
     $indexedIds = ['band' => [], 'venue' => [], 'event' => []];
     foreach ($indexFiles as $index) {
         $file = $index['file'];
@@ -199,12 +217,19 @@ function kfv_scan(): array
             $list = array_is_list($data) ? $data : [];
             foreach ($list as $i => $tour) {
                 $tourId = trim((string)($tour['id'] ?? ''));
-                if ($tourId !== '') {
+                if (!preg_match('/^\\d{6}$/', $tourId)) {
+                    kfv_add($issues, 'tours', 'critical', $file, $i . '.id', 'Turné musí mít šestimístné textové ID.');
+                } elseif (in_array($tourId, $tourIds, true)) {
+                    kfv_add($issues, 'duplicates', 'critical', $file, $i . '.id', 'ID turné ' . $tourId . ' je duplicitní.');
+                } else {
                     $tourIds[] = $tourId;
                 }
+                $tourStopsById[$tourId] = array_map('strval', (array)($tour['stops'] ?? []));
                 foreach ((array)($tour['stops'] ?? []) as $stopId) {
                     if (!isset($entities['event'][(string)$stopId])) {
                         kfv_add($issues, 'tours', 'high', $file, $i . '.stops', 'Turné ' . ($tourId ?: '(bez ID)') . ' odkazuje na neexistující akci ID ' . (string)$stopId . '.');
+                    } elseif ((string)($entities['event'][(string)$stopId]['data']['tour_id'] ?? '') !== $tourId) {
+                        kfv_add($issues, 'tours', 'high', $file, $i . '.stops', 'Zpětná vazba event.tour_id neodpovídá turné ' . $tourId . '.');
                     }
                 }
                 if (empty($tour['name']) || empty($tour['stops'])) {
@@ -252,6 +277,8 @@ function kfv_scan(): array
         $tourId = trim((string)($entry['data']['tour_id'] ?? ''));
         if ($tourId !== '' && !in_array($tourId, $tourIds, true)) {
             kfv_add($issues, 'tours', 'high', $entry['file'], 'tour_id', 'Akce odkazuje na neexistující turné ID ' . $tourId . ' v index/indext.json.');
+        } elseif ($tourId !== '' && !in_array((string)$eventId, $tourStopsById[$tourId] ?? [], true)) {
+            kfv_add($issues, 'tours', 'high', $entry['file'], 'tour_id', 'Akce není uvedena v stops[] svého turné.');
         }
     }
 
@@ -268,16 +295,48 @@ function kfv_scan(): array
             }
         }
     }
+    $sourceKeys = [];
     foreach ($sourceFiles as $sourceFile) {
         $sourceRows = array_is_list($sourceFile['data']) ? $sourceFile['data'] : [$sourceFile['data']];
         foreach ($sourceRows as $i => $source) {
-            foreach ((array)($source['links'] ?? []) as $j => $link) {
-                $kind = (string)($link['entity_type'] ?? '');
-                $id = trim((string)($link['entity_id'] ?? ''));
-                if (!in_array($kind, ['band', 'venue', 'event'], true) || $id === '') {
-                    kfv_add($issues, 'sources', 'low', $sourceFile['file'], 'links.' . $i . '.' . $j, 'Zdrojová vazba nemá platný entity_type nebo entity_id.');
-                } elseif (!isset($entities[$kind][$id])) {
-                    kfv_add($issues, 'sources', 'medium', $sourceFile['file'], 'links.' . $i . '.' . $j, 'Zdrojová vazba odkazuje na neexistující ' . $kind . ' ID ' . $id . '.');
+            $sourcePath = $sourceFile['file'];
+            if (!is_array($source)) {
+                kfv_add($issues, 'sources', 'high', $sourcePath, (string)$i, 'Source záznam musí být objekt.');
+                continue;
+            }
+            if (($source['type'] ?? null) !== 'source') {
+                kfv_add($issues, 'sources', 'high', $sourcePath, $i . '.type', 'Source záznam musí mít type "source".');
+            }
+            $sourceKey = trim((string)($source['key'] ?? ''));
+            if ($sourceKey === '') {
+                kfv_add($issues, 'sources', 'critical', $sourcePath, $i . '.key', 'Source nemá stabilní textový key.');
+            } elseif (isset($sourceKeys[$sourceKey])) {
+                kfv_add($issues, 'duplicates', 'critical', $sourcePath, $i . '.key', 'Source key ' . $sourceKey . ' je duplicitní; první výskyt: ' . $sourceKeys[$sourceKey] . '.');
+            } else {
+                $sourceKeys[$sourceKey] = $sourcePath;
+            }
+            if (empty($source['url'])) {
+                kfv_add($issues, 'sources', 'high', $sourcePath, $i . '.url', 'Source nemá URL.');
+            }
+            $links = $source['links'] ?? [];
+            if (!is_array($links) || !$links) {
+                kfv_add($issues, 'sources', 'medium', $sourcePath, $i . '.links', 'Source nemá žádnou doloženou vazbu na entitu.');
+                continue;
+            }
+            foreach ($links as $j => $link) {
+                if (!is_array($link)) {
+                    kfv_add($issues, 'sources', 'high', $sourcePath, 'links.' . $i . '.' . $j, 'Vazba zdroje musí být objekt.');
+                    continue;
+                }
+                $kind = trim((string)($link['entity_type'] ?? ''));
+                $key = trim((string)($link['entity_key'] ?? ''));
+                if (!in_array($kind, ['band', 'venue', 'event'], true) || $key === '') {
+                    kfv_add($issues, 'sources', 'high', $sourcePath, 'links.' . $i . '.' . $j, 'Zdrojová vazba musí obsahovat platné entity_type a entity_key.');
+                } elseif (!isset($entityKeys[$kind][$key])) {
+                    kfv_add($issues, 'sources', 'high', $sourcePath, 'links.' . $i . '.' . $j, 'Zdroj odkazuje na neexistující ' . $kind . ' key ' . $key . '.');
+                }
+                if (empty($link['field_name']) || empty($link['evidence'])) {
+                    kfv_add($issues, 'sources', 'medium', $sourcePath, 'links.' . $i . '.' . $j, 'Vazbě zdroje chybí field_name nebo evidence.');
                 }
             }
         }
@@ -316,8 +375,8 @@ function kfv_scan(): array
         $overview[] = [
             'type' => $record['type'],
             'id' => $record['id'],
-            'name' => (string)($data['name'] ?? ''),
-            'date' => (string)($data['date_from'] ?? $data['date'] ?? ''),
+            'name' => (string)($data['name'] ?? $data['title'] ?? ''),
+            'date' => (string)($data['date_from'] ?? $data['date'] ?? $data['start_date'] ?? ''),
             'city' => (string)($data['city'] ?? ''),
             'file' => $record['file'],
         ];
