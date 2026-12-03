@@ -6,5 +6,5 @@ if(!r.ok)throw new Error(j.error||('HTTP '+r.status));
 if(!Array.isArray(j.files))throw new Error('Odpověď serveru nemá očekávaný seznam souborů');
 RAW=j.files;ST.lim=300;ST.file='';run();
 if(j.skipped&&j.skipped.length)status.insertAdjacentHTML('afterbegin','<p class=empty>Přeskočeno '+j.skipped.length+' souborů: '+E(j.skipped.slice(0,5).map(s=>s.rp+' ('+s.reason+')').join(', '))+'</p>');
-}catch(e){$('#sum').innerHTML='';status.innerHTML='<p class=empty>Načtení serverových dat selhalo: '+E(e.message)+'</p>'}
+}catch(e){status.innerHTML='<p class=empty>Načtení serverových dat selhalo: '+E(e.message)+'</p>'}
 })();
