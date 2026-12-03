@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Tragedis – koncertní historie 2015",
+  "url": "https://plzenskahudba.cz/kapely.php?detail=6075",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Regionální archiv odehraných koncertů uvádí Vánoční punkovou apokalypsu 4 dne 19. 12. 2015 v U Pardála v Rokycanech, úplný vypsaný line-up, začátek a vstupné.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000020",
+      "fields": [
+        "date",
+        "venue_id",
+        "start_time",
+        "price",
+        "lineup",
+        "status"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000005",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000017",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ]
+}
