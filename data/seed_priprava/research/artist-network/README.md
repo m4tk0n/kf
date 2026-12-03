@@ -613,3 +613,35 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Založeny source záznamy a indexy pro GB, SE, US, RO, LV a BG. Zahraniční profily slouží pouze k evidenci účasti; rekurzivní výzkum jejich koncertních sítí se neprovádí. Všechny účasti zůstávají `announced`.
 - Zdroje: https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/artist/lykke-li-2026 ; https://www.pohodafestival.sk/sk/artist/denzel-curry ; https://www.pohodafestival.sk/en/artist/fanfare-ciocarlia ; https://www.pohodafestival.sk/sk/artist/annie-and-the-caldwells ; https://www.pohodafestival.sk/index.php/en/artist/adrian-quesadas-trio-asesino ; https://www.pohodafestival.sk/en/artist/tautumeitas ; https://www.pohodafestival.sk/index.php/en/artist/the-sophs ; https://www.pohodafestival.sk/en/artist/pistamashina
 - Aktuální čítače: 184 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000185`. Produkční import nebyl proveden.
+
+
+### Pohoda 2026 – zahraniční účinkující, část 3 a opravy harmonogramu
+
+- Event `000048` rozšířen o 23 profilů `000185–000207`:
+  - `000185` The Prodigy (GB) – 12. 7., 00:00–01:20, Zlatý Bažant Stage.
+  - `000186` EN:VY B2B Molecular (AT/PT) – 12. 7., 02:30–03:30, Aréna Slovenskej sporiteľne.
+  - `000187` Native James (GB) – 11. 7., 19:00–20:00, ESET Science Aréna.
+  - `000188` MUOVIPUSSI (FI) – 11. 7., 21:30–22:30, ESET Science Aréna.
+  - `000189` SHERELLE A/V Show (GB) – 12. 7., 00:00–01:00, ESET Science Aréna.
+  - `000190` Panjabi Hit Squad (GB) – 11. 7., 22:45–23:45, Curious City 18+.
+  - `000191` INSO-Lviv Orchestra (UA) – 11. 7., 14:00–15:00, Zlatý Bažant Stage.
+  - `000192` Emilíana Torrini (IS) – 11. 7., 19:00–20:00, Zlatý Bažant Stage.
+  - `000193` Kalush Orchestra (UA) – 9. 7., 15:00–16:00, Zlatý Bažant Stage.
+  - `000194` Alina Pash (UA) – 9. 7., 18:45–19:45, Orange Stage.
+  - `000195` Aldous Harding (NZ) – 9. 7., 21:15–22:15, Orange Stage.
+  - `000196` Sofia Kourtesis (PE) – 10. 7., 00:15–02:00, Orange Stage.
+  - `000197` Daria Kolosova (UA) – původně oznámený slot 10. 7., 00:15–02:00, Aréna; **zrušeno ze zdravotních důvodů**.
+  - `000198` sim0ne (GB) – aktualizovaný slot 10. 7., 00:15–02:00, Aréna; převzala původní čas Darii Kolosové.
+  - `000199` Miklei (UA) – 10. 7., 02:00–04:00, Aréna; doplněna do aktualizovaného programu po zrušení Darii Kolosové.
+  - `000200` Stereo Tourist (UA) – 10. 7., 00:15–02:15, ESET Science Aréna.
+  - `000201` Hiroko Yamamura (US) – 9. 7., 00:00–02:00, Aréna.
+  - `000202` Iglooghost (GB) – 11. 7., 01:30–03:00, ESET Science Aréna.
+  - `000203` Penguin Cafe (GB) – 11. 7., 00:00–01:00, EUrópa Stage.
+  - `000204` Hildur Guðnadóttir (IS) – 10. 7., 21:30–22:30, EUrópa Stage.
+  - `000205` Apashe & Brass Orchestra (BE-CA) – 10. 7., 22:45–23:45, Aréna.
+  - `000206` YUKO (UA) – 11. 7., 21:30–22:30, EUrópa Stage.
+  - `000207` Hyphen Dash (UA) – 10. 7., 16:30–17:30, EUrópa Stage.
+- Důležitá oprava: oficiální aktualizace z 9. 7. 2026 uvádí, že Daria Kolosova nevystoupí ze zdravotních důvodů. Její původní čas 00:15–02:00 převzala sim0ne; Miklei byla přidána na 02:00–04:00. Daria je v eventu vedena jako `cancelled`, nikoli jako odehraná. Oznámení: https://www.pohodafestival.sk/en/news/miklei-joins-the-late-night-programme-at-the-slovenska-sporitelna-arena
+- Opraveny také časy podle aktuální oficiální sobotní osy: Stroon `000107` na 16:30–17:30 a Vesnu `000108` na 01:30–03:00. Native James, MUOVIPUSSI a SHERELLE byly zapsány do skutečných slotů 19:00, 21:30 a 00:00.
+- Zdroje: https://www.pohodafestival.sk/en/artist/the-prodigy-2026 ; https://www.pohodafestival.sk/en/artist/drumatique-envy-molecular ; https://www.pohodafestival.sk/sk/artist/native-james ; https://www.pohodafestival.sk/index.php/en/artist/muovipussi ; https://www.pohodafestival.sk/en/artist/sherelle-av-show ; https://www.pohodafestival.sk/en/artist/panjabi-hit-squad ; https://www.pohodafestival.sk/en/artist/inso-lviv-orchestra ; https://www.pohodafestival.sk/en/artist/emiliana-torrini ; https://www.pohodafestival.sk/index.php/en/artist/kalush-orchestra ; https://www.pohodafestival.sk/en/artist/alina-pash ; https://www.pohodafestival.sk/en/artist/aldous-harding ; https://www.pohodafestival.sk/sk/artist/sofia-kourtesis ; https://www.pohodafestival.sk/en/news/techno-queen-daria-kolosova-heads-to-pohoda-2026 ; https://www.pohodafestival.sk/en/artist/sim0ne ; https://www.pohodafestival.sk/en/artist/miklei-2026 ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/artist/hiroko-yamamura ; https://www.pohodafestival.sk/index.php/en/artist/iglooghost ; https://www.pohodafestival.sk/en/news/the-unique-penguin-cafe-as-a-tribute-to-penguin-cafe-orchestra-at-pohoda-2026 ; https://www.pohodafestival.sk/sk/artist/hildur-gudjnadottir ; https://www.pohodafestival.sk/en/artist/apashe-brass-orchestra ; https://www.pohodafestival.sk/en/artist/yuko ; https://www.pohodafestival.sk/en/artist/hyphen-dash
+- Aktuální čítače: 207 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000208`. Produkční import nebyl proveden.
