@@ -36,6 +36,37 @@ function kfv_check_forbidden_fields(array &$issues, mixed $value, string $file, 
     }
 }
 
+
+/** Compare the stored JSON shape with the matching authoritative example. */
+function kfv_compare_shape(array &$issues, mixed $sample, mixed $actual, string $file, string $path = ''): void
+{
+    if (is_array($sample)) {
+        if (!is_array($actual)) {
+            kfv_add($issues, 'structure', 'high', $file, $path, 'Datový typ neodpovídá vzorovému example souboru.');
+            return;
+        }
+        $sampleIsList = array_is_list($sample);
+        if ($sampleIsList !== array_is_list($actual)) {
+            kfv_add($issues, 'structure', 'high', $file, $path, 'Objekt/pole neodpovídá vzorovému example souboru.');
+            return;
+        }
+        if ($sampleIsList) {
+            if (isset($sample[0], $actual[0])) kfv_compare_shape($issues, $sample[0], $actual[0], $file, $path . '.0');
+            return;
+        }
+        foreach ($sample as $key => $sampleValue) {
+            if ($key === 'example_only' || !array_key_exists($key, $actual)) continue;
+            kfv_compare_shape($issues, $sampleValue, $actual[$key], $file, $path === '' ? (string)$key : $path . '.' . $key);
+        }
+        return;
+    }
+    if ($sample === null || $actual === null) return;
+    $sampleType = gettype($sample);
+    $actualType = gettype($actual);
+    $compatible = $sampleType === $actualType || (in_array($sampleType, ['integer', 'double'], true) && in_array($actualType, ['integer', 'double'], true));
+    if (!$compatible) kfv_add($issues, 'structure', 'high', $file, $path, 'Datový typ neodpovídá vzorovému example souboru.');
+}
+
 function kfv_scan(): array
 {
     $base = KF_ROOT . '/data/seed-priprava/json';
@@ -46,6 +77,23 @@ function kfv_scan(): array
     $indexFiles = [];
     $sourceFiles = [];
     $filesChecked = 0;
+    $schemaPaths = [
+        'band' => '_examples/band/cz/s/000000_sps.json',
+        'venue' => '_examples/venue/cz/000000_melodka.json',
+        'event' => '_examples/event/cz/2022/10/2022-10-29_000000_sps-tour-brno.json',
+        'source_band' => '_examples/source/band/source-sps-profile.json',
+        'source_venue' => '_examples/source/venue/source-melodka-profile.json',
+        'source_event' => '_examples/source/event/source-sps-tour-brno-2022.json',
+        'tour' => '_examples/tour/000000_sps-tour-2022.json',
+    ];
+    $schemas = [];
+    foreach ($schemaPaths as $schemaType => $schemaPath) {
+        $schemaRaw = @file_get_contents($realBase . '/' . $schemaPath);
+        if (is_string($schemaRaw)) {
+            $schemaData = json_decode($schemaRaw, true);
+            if (json_last_error() === JSON_ERROR_NONE && is_array($schemaData)) $schemas[$schemaType] = $schemaData;
+        }
+    }
 
     if ($realBase === false || !is_dir($realBase)) {
         kfv_add($issues, 'structure', 'critical', 'data/seed-priprava/json', '', 'Adresář přípravného JSON katalogu nebyl nalezen.');
@@ -92,6 +140,7 @@ function kfv_scan(): array
                 $entities[$type][$id] = ['file' => $relative, 'data' => $data];
             }
             $records[] = ['type' => $type, 'id' => $id, 'file' => $relative, 'data' => $data];
+            if (isset($schemas[$type])) kfv_compare_shape($issues, $schemas[$type], $data, $relative);
 
             $filenameId = null;
             if ($type === 'event' && preg_match('/^(?:\d{4}|xxxx)-(?:\d{2}|xx)-(?:\d{2}|xx)_(\d{6})_/', basename($relative), $m)) {
@@ -178,6 +227,7 @@ function kfv_scan(): array
                     kfv_add($issues, 'tours', 'high', $file, (string)$i, 'Záznam turné musí být objekt.');
                     continue;
                 }
+                if (isset($schemas['tour'])) kfv_compare_shape($issues, $schemas['tour'], $tour, $file . ':' . $i);
                 $tourId = trim((string)($tour['id'] ?? ''));
                 if (!preg_match('/^\d{6}$/', $tourId) || $tourId === '000000') {
                     kfv_add($issues, 'tours', 'critical', $file, $i . '.id', 'Turné musí mít šestimístné ostré ID od 000001 výše.');
@@ -242,6 +292,7 @@ function kfv_scan(): array
         $source = $sourceFile['data'];
         $sourcePath = $sourceFile['file'];
         $folderType = explode('/', $sourcePath)[1] ?? '';
+        if (isset($schemas['source_' . $folderType])) kfv_compare_shape($issues, $schemas['source_' . $folderType], $source, $sourcePath);
         if (array_is_list($source)) {
             kfv_add($issues, 'sources', 'high', $sourcePath, '', 'Source soubor musí obsahovat jeden objekt, nikoli pole záznamů.');
             continue;
