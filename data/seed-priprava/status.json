@@ -2,32 +2,56 @@
   "schema_version": 1,
   "updated_at": "2026-12-03",
   "workspace": "data/seed-priprava",
-  "active_branch": null,
-  "last_completed": null,
-  "next_step": "Veškerý předchozí výzkum, pracovní záznamy, zdrojové dávky a ukázkové entity byly odstraněny. Začít zcela novou větev pouze podle nového zadání; první ostrá ID začínají 000001.",
+  "active_branch": "sps-jsme-v-hajzlu-tour-2022",
+  "last_completed": "Založen profil S.P.S., 14 zastávek turné, 14 venue, obousměrné vazby Tour–Event, indexy a zdroje; u 2 zastávek doplněn doložený další line-up.",
+  "next_step": "Pokračovat v rekurzivním výzkumu od line-upů 14 zastávek: dohledat další účinkující, založit jejich profily a vazby, poté jejich doložené koncerty a místa až do uživatelem požadované hloubky 5 hran. Neopakovat již zapsané entity.",
   "counts": {
-    "bands": 0,
-    "venues": 0,
-    "events": 0,
-    "tours": 0,
-    "sources": 0
+    "bands": 1,
+    "venues": 14,
+    "events": 14,
+    "tours": 1,
+    "sources": 4
   },
   "next_ids": {
-    "band": "000001",
-    "venue": "000001",
-    "event": "000001",
-    "tour": "000001"
+    "band": "000002",
+    "venue": "000015",
+    "event": "000015",
+    "tour": "000002"
   },
   "production_import": false,
   "notes": [
-    "Na výslovný pokyn uživatele byl kompletně resetován předchozí výzkum; žádné entity, zdrojové záznamy, rozpracované větve ani checkpointy se nepřebírají.",
-    "Odstraněny byly také staré výzkumné dávky install/seed_research/*.jsonl a všechny historické/ukázkové entity v json/_examples/.",
-    "Čítače všech katalogových entit jsou vynulovány; první nové ID v každém typu bude 000001.",
-    "Indexy se vytvoří až při založení prvních nových entit; prázdné/odstraněné indexy se nepředstírají jako existující.",
-    "Evidence turné bude výhradně v json/index/indext.json; json/tour/_tour.json se nikdy nepoužije ani nevytvoří.",
-    "Kapely se ukládají do json/band/<iso2>/<letter-or-#>/<slug>_<id>.json.",
-    "Produkční import nebyl proveden a zůstává zakázán."
+    "Nová větev založena výslovným zadáním uživatele: S.P.S. – Jsme v hajzlu Tour 2022.",
+    "Uživatel výslovně požádal o pokračování do hloubky 5 hran; tato větev zaznamenává požadovanou hloubku 5 jako jednorázové rozšíření oproti obecné metodice.",
+    "Oficiální web kapely uvádí 14 odehraných koncertů a 14 zastávek od 7.10. do 10.12.2022. Turné je propojeno se všemi 14 samostatnými eventy.",
+    "Oficiální archiv uvádí Teplice – KNAK dne 10.12.2022, zatímco Darkzin eviduje SPS v KNAK dne 16.12.2022. Zachovat jako otevřený rozpor, nezakládat duplicitní zastávku bez dalšího ověření.",
+    "Line-up S.N.A.D. je doložen pro Plzeň 14.10.2022. Line-up Tragedis, SPS, Nežfaleš a Supertesla je doložen pro Brno 29.10.2022. U ostatních zastávek je úplný line-up otevřeným úkolem.",
+    "Sestava S.P.S. z oficiálního profilu je současný stav 2026; nesmí se automaticky považovat za sestavu v roce 2022.",
+    "Adresy, GPS, kontakty a weby jednotlivých venue zatím nebyly nezávisle ověřeny a zůstávají null.",
+    "Žádný produkční import nebyl proveden."
   ],
-  "branches": [],
-  "open_questions": []
+  "branches": [
+    {
+      "id": "sps-jsme-v-hajzlu-tour-2022",
+      "root": {
+        "type": "band",
+        "id": "000001",
+        "name": "S.P.S."
+      },
+      "tour_id": "000001",
+      "status": "active",
+      "requested_depth": 5,
+      "last_checkpoint": "14 tour stops and venues created; known lineups added for Plzeň and Brno.",
+      "next_step": "Complete the lineup of every stop, then recurse through newly found Czech/Slovak bands and their documented events/venues up to five edges.",
+      "open_questions": [
+        "Teplice KNAK: official archive 10.12.2022 vs Darkzin listing 16.12.2022.",
+        "Complete lineup and performance confirmation for the other 12 stops.",
+        "Venue addresses, GPS and official contacts for 14 venues.",
+        "Verify full historical band profile details and discography where sources disagree."
+      ]
+    }
+  ],
+  "open_questions": [
+    "Teplice KNAK: official archive 10.12.2022 vs Darkzin listing 16.12.2022.",
+    "Complete lineups for 12 stops."
+  ]
 }
