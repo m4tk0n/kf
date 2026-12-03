@@ -6,7 +6,7 @@ Aktualizováno: 2026-12-03
 
 ## Aktivní výzkumná větev
 
-**Baby Secondhand (Opava)** – koncertní historie a navazující síť českých a slovenských kapel, koncertů, festivalů a míst. Maximální hloubka této větve: 5 hran.
+**RozpoR (Bratislava, SK)** – nově aktivní samostatná větev koncertní historie slovenské oi!/hardcore-punkové kapely a navazující sítě českých a slovenských kapel, akcí a míst. Maximální hloubka této větve: 5 hran. Předchozí větev Baby Secondhand zůstává archivována níže.
 
 ## Rozsah a pravidla
 
@@ -281,3 +281,50 @@ Aktuální počty: 48 kapel, 27 míst, 41 akcí, 2 turné, 131 zdrojových zázn
 - Původní a finální program jsou zachovány odděleně: finální skutečné sety vycházejí z reportu, nikoli pouze z plakátu.
 
 Aktuální počty: 70 kapel, 28 míst, 42 akcí, 2 turné, 155 zdrojových záznamů. Další ID: band `000071`, venue `000029`, event `000043`, tour `000003`.
+
+
+## Nová aktivní větev – RozpoR (SK), zahájení 3. 12. 2026
+
+### Kořenová kapela
+
+- **RozpoR**, ID `000071`, key `band-rozpor-sk`, Bratislava, Slovensko; vznik v máji 1999.
+- Stylizace názvu: RozpoR, Rozpor a ЯozpoR.
+- Žánry: oi!, hardcore punk, punk rock. Klasifikace: `priority_cz_sk_punk`.
+- Oficiální web: https://rozpor.sk/
+- Facebook: https://www.facebook.com/Rozpor/?locale=sk_SK
+- Instagram: https://www.instagram.com/rozpor161/
+- Kontakt: rozpor@rozpor.sk, +421 903 129 822.
+- Profil a zdrojový záznam byly založeny v `data/seed-priprava/json/band/r/000071_sk_rozpor.json` a `data/seed-priprava/json/source/band/source-band-rozpor.json`.
+- První koncert: 2. 10. 1999 v garážovém komplexu na Pionierskej ulici v Bratislavě; prostor měl zkušebnu kapely St.Oi!. Další koncert následoval 26. 11. 1999 v DK Dúbravka. Přesná identita prvního garážového prostoru není zatím dostatečně doložena pro samostatný venue profil.
+- Historická sestava: zakládající Walter a Filip, dále Lupes a Datra. V červnu 2001 se přidal Rumun (Roman), který po odchodu Waltera zůstal zpěvákem. Po odchodu Lupese se v roce 2012 stal plnohodnotným členem Jazzy. GoOut uvádí sestavu Rumun, Filip, Datra a Jazzy; údaj je převzat z profilu třetí strany.
+- Oficiální diskografie uvádí osm nahrávek: *Nezabudneme!* (2000), *Ilegálna spravodlivosť* (2002), *Organizovaný punk* (2004), *RozpoR...su uchilny zido bolsevycky fetaci!!!* (2009), *V lete oi, v zime crust...* (2011), *Soundtrack out of the Box* (2014), *Radikálna ľudskosť* (2016) a *Hrubá sila* (2022).
+
+### První dohledané koncertní vazby – kandidáti k zápisu
+
+Následující akce jsou dohledané v archivech Darkzin, Festivaly.eu a na oficiálních stránkách kapely. Nejsou zatím zapsány jako eventy; před zápisem se provede deduplikace proti event indexům, ověření celého line-upu a stavu odehrání.
+
+| Datum | Akce / místo | Další doložení účinkující |
+|---|---|---|
+| 13. 2. 2026 | Rozpor & Adacta, Kabinet múz, Brno | Adacta, Mental Tension, Wargame |
+| 14. 3. 2026 | Zputnik & Rozpor, loď Kamina, Praha | Zputnik |
+| 14. 2. 2025 | NOISE Bar, Bohuslavice nad Metují | Leptospirosy, Aso-Naga, Rozruch |
+| 15. 2. 2025 | Hudební klub Ponorka, Litvínov | Just wär, Aculeos, The Peacemakers |
+| 7. 5. 2025 | Pink Whale, Bratislava | Adacta, Beton, Kanál |
+| 11. 1. 2025 | Futurum Music Bar, Praha | Winter Oi! Is Coming – další kapely nutno potvrdit |
+| 2024 | Devět zastávek Make Moravia Great Again Tour | MÄRNØ, Distax |
+| 2023–2022 | Festivaly a klubové koncerty v ČR/SR | Kompletní line-upy se budou ověřovat po jednotlivých akcích |
+
+### Ověřené zdroje kořenové kapely
+
+- https://rozpor.sk/biografia/ – oficiální vznik, historie, první koncerty, členové a personální změny.
+- https://rozpor.sk/diskografia/ – oficiální seznam diskografie.
+- https://rozpor.sk/kontakt – e-mail a telefon.
+- https://www.darkzin.cz/shlednute-kapely/rozpor/ – nezávislý profil a koncertní archiv.
+- https://www.pohodafestival.sk/index.php/sk/artist/rozpor-2026 – profil Pohody 2026 a potvrzení původu/aktivity.
+- https://festivaly.eu/en/artists/rozpor/228447/gigography – souhrnný koncertní archiv.
+- https://goout.net/cs/rozpor/pzxynpf/ – profil kapely a zveřejněná sestava.
+- https://rozpor.sk/blog/clanok/make-moravia-great-again-tour-2024 – oficiální oznámení devíti zastávek turné a účinkujících MÄRNØ a Distax.
+
+### Další krok
+
+Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kompletní line-up, místo a zdroje; u již existujících kapel použít jejich stabilní ID. Nové české a slovenské prioritní kapely z line-upů zařadit do rekurze do hloubky 5 hran.
