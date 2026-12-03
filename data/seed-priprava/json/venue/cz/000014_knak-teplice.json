@@ -6,17 +6,41 @@
   "city": "Teplice",
   "country": "CZ",
   "country_code": "CZ",
-  "address": "Rooseveltovo nám. 265/3, Teplice, Česko",
-  "gps": null,
-  "urls": [],
+  "address": "Rooseveltovo náměstí 265/3, 415 03 Teplice, Česko",
+  "gps": {
+    "lat": 50.63912,
+    "lon": 13.805404
+  },
+  "urls": [
+    {
+      "type": "website",
+      "url": "https://knak-pub-bar.webnode.cz/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/knakteplice"
+    }
+  ],
   "description": {
     "period": null,
-    "text": "Hudební prostor uvedený jako místo zastávky turné S.P.S. dne 2022-12-16. Adresa je doložena zdrojem."
+    "text": "Hudební klub v teplické části Řetenice. Adresa Rooseveltovo náměstí 265/3 a GPS byly porovnány v katalogu míst Darkzin a v samostatných místních katalozích Firmy.cz a KoncertyBrno; souřadnice se shodují v řádu několika metrů."
   },
   "sources": [
     {
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-teplice/",
       "note": "Zdroj dokládá KNAK v Teplice jako místo zastávky turné."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/knak/",
+      "note": "Profil venue uvádí adresu Rooseveltovo nám. 265/3, Teplice a GPS 50.63912, 13.805404."
+    },
+    {
+      "url": "https://www.firmy.cz/detail/13208330-knak-teplice-retenice.html",
+      "note": "Firemní katalog uvádí adresu Rooseveltovo náměstí 265/3, 415 03 Teplice, Řetenice."
+    },
+    {
+      "url": "https://www.koncertybrno.cz/kulturni-zarizeni.php?id=3719&nazev=knak-music-klub-teplice",
+      "note": "Samostatný koncertní katalog uvádí KNAK music klub, Rooseveltovo náměstí 3, Teplice a GPS 50.63911420, 13.80539000; souřadnice odpovídají lokalitě venue."
     }
   ]
 }
