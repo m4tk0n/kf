@@ -43,12 +43,12 @@ data/seed-priprava/
     │   └── event/
 ```
 
-Po resetu nezůstávají v pracovním úložišti žádné historické profily ani ukázkové entity. Datové formáty jsou popsány přímo v této metodice; první ostré záznamy začínají ID `000001`.
+Ukázkové entity jsou výhradně v `json/_examples/` a nikdy se nepočítají jako ostrá data. První ostré záznamy začínají ID `000001`.
 
 ## 2. ID – jednotné pravidlo
 
 - Každá entita má ID jako řetězec přesně šesti číslic: `000001`, `000002`, …
-- Platí pro čtyři katalogové entity: kapelu, venue, event a tour. Source je důkazní záznam, nikoli katalogová entita, a používá stabilní textové pole `key` bez číselného ID.
+- Platí pro čtyři katalogové entity: kapelu, venue, event a tour. Source je důkazní záznam, nikoli katalogová entita, a nemá vlastní ID ani žádné pole `key`.
 - `000000` je vyhrazeno výhradně pro ukázkové záznamy. Nikdy se nepřidělí skutečné entitě.
 - Číslování ostrých záznamů začíná od `000001`.
 - ID je jedinečné v rámci typu entity, stabilní a po přidělení se nikdy nemění.
@@ -118,7 +118,7 @@ Source soubory jsou rozdělené podle hlavní entity, kterou zdrojový soubor do
 - `source/venue/source-<slug>.json`
 - `source/event/source-<slug>.json`
 
-Každý source záznam má stabilní textové `key`; číselné ID se nepřiděluje, protože zdroj je důkazní objekt, nikoli katalogová entita. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s URL a vysvětlením, co dokládá.
+Source záznam je objekt bez `id` a bez `key`; identifikuje jej umístění souboru a URL. Obsahuje `type`, `title`, `url`, `domain`, `reliability`, `note` a `links[]`. Každá položka `links[]` obsahuje `entity_type`, šestimístné `id` a pole `fields[]`. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s `url` a `note`.
 
 ## 4. Indexy
 
@@ -230,4 +230,4 @@ Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity
 
 ## 9. Ukázkové soubory
 
-Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Vzorové profily jsou v `json/_examples/`. Jsou vytvořené z existujících doložených údajů (S.P.S., Melodka, zastávka SPS tour 29. 10. 2022), ale jejich ID `000000` a umístění pod `_examples` znamenají, že nejsou skutečnými záznamy. Ukázkový event záměrně demonstruje jednu vazbu Band–Event; při ostrém zápisu se musí doplnit celý doložený line-up.
+Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Vzorové profily v `json/_examples/` jsou závaznou strukturální předlohou pro všechna ostrá data i validator. Používají ID `000000`, které je vyhrazeno pouze ukázkám. Ukázkový event obsahuje kompletní doložený line-up. V žádném JSON záznamu se nepoužívá `key`, `venue_key`, `band_key` ani `entity_key`; všechny vazby se vyjadřují výhradně šestimístnými ID. Struktura ukázek a ostrých souborů musí zůstat shodná.
