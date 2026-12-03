@@ -1,0 +1,33 @@
+[
+  {
+    "type": "source",
+    "key": "source-sps-tour-2022-klatovy",
+    "url": "https://plzenskahudba.cz/mista.php?detail=2831",
+    "domain": "plzenskahudba.cz",
+    "title": "S.P.S. – Turné Jsme v hajzlu 2022 – Klatovy",
+    "source_type": "event_archive_or_report",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-klatovy-2022-11-25",
+        "entity_type": "event",
+        "field_name": "date;venue_id;bands",
+        "evidence": "Zastávka turné S.P.S. v Klatovy dne 2022-11-25. Další doložení účinkující: No More Hiroshima; jejich profily a vazby budou doplněny samostatně."
+      },
+      {
+        "entity_key": "band-sps-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "S.P.S. je uvedena jako účinkující v Klatovy."
+      },
+      {
+        "entity_key": "venue-falcon-club-klatovy",
+        "entity_type": "venue",
+        "field_name": "name;city;address",
+        "evidence": "Místo konání je uvedeno jako Falcon Club, Klatovy."
+      }
+    ],
+    "notes": null
+  }
+]
