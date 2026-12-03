@@ -1,0 +1,158 @@
+{
+  "type": "event",
+  "id": "000034",
+  "key": "event-tak-na-co-cekas-tour-nachod-2022-03-26",
+  "tour_id": null,
+  "name": "Tak na co čekáš? Tour 2022 – Náchod",
+  "event_type": "concert",
+  "date": "2022-03-26",
+  "date_from": "2022-03-26",
+  "date_to": "2022-03-26",
+  "city": "Náchod",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000022",
+  "venue_key": "venue-basswood-republic-nachod",
+  "price": null,
+  "time_start": null,
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000029",
+      "band_key": "band-bez-sance-cz",
+      "name": "Bez Šance",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2022-03-26",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000030",
+      "band_key": "band-blank-out-cz",
+      "name": "Blank Out",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2022-03-26",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000031",
+      "band_key": "band-svindl-cz",
+      "name": "Švindl",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2022-03-26",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000036",
+      "band_key": "band-out-of-control-cz",
+      "name": "Out of Control",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2022-03-26",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": null,
+      "band_key": null,
+      "name": "Nasty Pack (DE)",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 4,
+      "day": "2022-03-26",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-03-26",
+    "text": "Náchodská zastávka turné Tak na co čekáš? 2022 v klubu Basswood Republic. Archiv kapely Out of Control uvádí Bez Šance, Švindl, Blank Out a Nasty Pack (DE); archiv kapely Švindl uvádí Bez Šance, Blank Out, Out of Control a Nasty Pack (DE). Vzájemným porovnáním obou archivů je potvrzen line-up pěti účinkujících včetně Švindl a Out of Control. Nasty Pack je zahraniční německá kapela a v této rekurzi se dále nerozvíjí."
+  },
+  "urls": [
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/outofcontrolpunx?at=gig&gy=2022"
+    },
+    {
+      "type": "band_archive",
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2022"
+    },
+    {
+      "type": "venue_archive",
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/basswood-republic/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/outofcontrolpunx?at=gig&gy=2022",
+      "note": "Archiv Out of Control uvádí 26.3.2022, Náchod, BassWood Republic a další kapely Bez Šance, Švindl, Blank Out a Nasty Pack (D); Out of Control je implicitně účinkující jako vlastník archivu.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://bandzone.cz/svindl?at=gig&gy=2022",
+      "note": "Archiv Švindl uvádí 26.3.2022, BassWood Republic v Náchodě a Bez Šance, Blank Out, Out of Control a Nasty Pack (D); Švindl je implicitní účinkující.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/basswood-republic/",
+      "note": "Archiv místa uvádí koncert Tak na co čekáš? Tour 2022 v Basswood Republic dne 26.3.2022.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id"
+      ]
+    },
+    {
+      "url": "https://www.bezsance.com/o-nas/",
+      "note": "Oficiální historie Bez Šance potvrzuje jarní tour 2022 s kapelami Švindl a Blank Out.",
+      "role": "primary",
+      "supports": [
+        "name",
+        "date",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "two_band_archives_and_venue_archive",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Nasty Pack (DE) je uveden pouze jako zahraniční účinkující bez rekurzivního profilu.",
+    "Pořadí kapel v archivech není pořadím vystoupení; přesný čas a vstupné nejsou doloženy.",
+    "Basswood Republic je historická identita místa; neslučovat s pozdějším El Passo."
+  ]
+}
