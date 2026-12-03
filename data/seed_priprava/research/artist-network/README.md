@@ -515,3 +515,20 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Zdroje: https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/sancta ; https://www.pohodafestival.sk/en/artist/dalyb ; https://www.pohodafestival.sk/en/artist/ultrazvuk ; https://www.pohodafestival.sk/en/artist/rudeboys-radio ; https://www.pohodafestival.sk/en/artist/pohoda-drumatique30-gabanna-b2b-galagha ; https://www.pohodafestival.sk/en/artist/pohoda-drumatique30-ke3n-b2b-subtension ; https://www.pohodafestival.sk/en/artist/kesaj-tchave ; https://www.lfo.sk/beyuz ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-chichi-chuchu-eclectic-dj-set ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-spectakulaere-paula ; https://www.pohodafestival.sk/en/artist/21-30-22-30-pohoda-teasm-djs-zlomenyskejter ; https://www.pohodafestival.sk/sk/artist/dj-dzban ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-dj-pupista-nuts
 - Další úkol: dokončit zbylé sobotní hudební účinkující a vyjasnit ZUŠ Karola Pádivého: Trenčín dolinečka, Tepláreň kabaret, Komorný orchester mesta Trenčín, Funny Fellows, dále zahraniční účinkující. Poté projít pátek, čtvrtek a středeční Extra Day.
 - Aktuální stav: 129 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000130`, venue `000033`, event `000049`. Produkční import nebyl proveden.
+
+
+### Pohoda 2026 – další rozšíření úplného programu
+
+- Event `000048` byl rozšířen z 47 na **55 evidovaných účinkujících**.
+- Nově založené profily a vazby podle oficiálních profilů a časových os:
+  - `000130` Komorný orchester mesta Trenčín – pátek 10. 7., 14:00–15:00, Zlatý Bažant Stage. Orchestr působí přibližně od roku 1990; oficiální profil popisuje 36letou historii a amatérské hudebníky z Trenčína a okolí.
+  - `000131` Lúčnica – pátek 10. 7., 22:45–23:45, Orange Stage. Samostatný slovenský umělecký soubor založený roku 1948; na Pohodě vystoupil s tanečním souborem, orchestrem a pěveckou skupinou.
+  - `000132` Meowlau – pátek 10. 7., 15:15–16:15, Aréna Slovenskej sporiteľne. Sólový projekt Laury Jaškovej; debutové album `Kvety` vyšlo v únoru 2026.
+  - `000133` Kristie Kardio – pátek 10. 7., 03:00–04:45, ESET Science Aréna. Bratislavská techno DJka a producentka aktivní od roku 2017. Její techno identita je oddělena od projektu Blue Mental (`000105`).
+  - `000134` Štefan Štec – pátek 10. 7., 17:45–18:45, Café Kušnierik. Slovenský zpěvák současné rusínské hudby, spolupracující s kapelou Fajta.
+  - `000135` HUMAN WAVE – čtvrtek 9. 7., 00:15–01:15, Garáž (kalendářní datum 10. 7.). Site-specific hudební formace konceptuálního projektu; profil uvádí mimo jiné Kristie Kardio, Dominika Proka, Tomo Michalčáka a Petera Radkoffa.
+  - `000136` KILL YOUR RAP IDOLS – čtvrtek 9. 7., 21:15–22:15, Aréna Slovenskej sporiteľne. Projektová spolupráce založená roku 2024; oficiální sestavu tvoří Berlin Manson, Temný Rudo, FVCK_KVLT, Edúv Syn a Dušan Vlk. Vede se jako samostatný koncertní projekt.
+  - `000137` Jimmy Pé – afterparty po koncertu The Cure Extra Day, 9. 7., 00:00–02:00, Curious City 18+.
+- Založeny source záznamy, aktualizovány slovenské indexy H/J/K/L/M/S, event a čítače. Všechny nové účasti zůstávají `announced` bez individuálního post-event potvrzení.
+- Zdroje: https://www.pohodafestival.sk/en/artist/komorny-orchester-mesta-trencin ; https://www.pohodafestival.sk/sk/artist/lucnica ; https://www.pohodafestival.sk/en/artist/meowlau ; https://www.pohodafestival.sk/en/artist/kristie-kardio ; https://www.pohodafestival.sk/en/artist/stefan-stec ; https://www.pohodafestival.sk/index.php/en/artist/human-wave-site-specific-na-garazi ; https://www.pohodafestival.sk/en/artist/kill-your-rap-idols ; https://www.pohodafestival.sk/sk/artist/jimmy-pe ; https://www.pohodafestival.sk/en/timeline/wednesday ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday
+- Aktuální čítače: 137 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000138`, venue `000033`, event `000049`. Produkční import nebyl proveden.
