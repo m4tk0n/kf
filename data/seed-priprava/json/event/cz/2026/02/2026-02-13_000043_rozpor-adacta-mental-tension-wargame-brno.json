@@ -1,0 +1,138 @@
+{
+  "type": "event",
+  "id": "000043",
+  "key": "event-rozpor-adacta-mental-tension-wargame-brno-2026-02-13",
+  "tour_id": null,
+  "name": "Rozpor & Adacta – Brno 2026",
+  "event_type": "concert",
+  "date": "2026-02-13",
+  "date_from": "2026-02-13",
+  "date_to": "2026-02-13",
+  "city": "Brno",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000029",
+  "venue_key": "venue-kabinet-muz-brno",
+  "price": "300 Kč",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000072",
+      "band_key": "band-wargame-sk",
+      "name": "Wargame",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-02-13",
+      "time_start": "20:30",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000073",
+      "band_key": "band-mental-tension-sk",
+      "name": "Mental Tension",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2026-02-13",
+      "time_start": "21:15",
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000053",
+      "band_key": "band-adacta-sk",
+      "name": "Adacta",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2026-02-13",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000071",
+      "band_key": "band-rozpor-sk",
+      "name": "RozpoR",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2026-02-13",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2026-02-13",
+    "text": "Koncert čtyř slovenských hardcore/punkových kapel v Kabinetu Múz v Brně. Akce začala v 20:00, předprodejné vstupné bylo 300 Kč a report uvádí návštěvnost přibližně 140 lidí. Původní program: Wargame 20:15, Mental Tension 21:15, Adacta 22:15 a RozpoR 23:15. Post-event report potvrzuje všechna čtyři vystoupení; Wargame začali se zpožděním až ve 20:30 a jejich set skončil před 20:45, Mental Tension začali přesně v 21:15. Skutečné časy nástupů Adacta a RozpoR nejsou v reportu samostatně potvrzeny. Žádná z kapel z původního programu neodpadla a nebyla nahrazena."
+  },
+  "urls": [
+    {
+      "type": "post_event_report",
+      "url": "https://buyer-api.darkzin.cz/klubove-akce/rozpor-adacta-brno-2026-report/"
+    },
+    {
+      "type": "event_archive",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/rozpor-adacta-brno-2026/"
+    },
+    {
+      "type": "venue_official",
+      "url": "https://www.kabinetmuz.cz/kontakt"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/klubove-akce/rozpor-adacta-brno-2026-report/",
+      "note": "Post-event report potvrzuje datum, místo, začátek, vstupné, návštěvnost, celý line-up, vystoupení všech čtyř kapel a skutečné časy Wargame a Mental Tension.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "price",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/rozpor-adacta-brno-2026/",
+      "note": "Archiv akce potvrzuje datum 13.2.2026, Kabinet Múz, 20:00, 300 Kč a line-up Rozpor, Adacta, Mental Tension a Wargame.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "price",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://www.kabinetmuz.cz/kontakt",
+      "note": "Oficiální web potvrzuje adresu Kabinetu Múz na Sukově 49/4 v Brně.",
+      "role": "primary",
+      "supports": [
+        "venue_id"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "post_event_report_and_event_archive",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Programový čas Wargame 20:15 byl podle reportu opožděn; skutečný začátek byl 20:30.",
+    "Mental Tension začali v 21:15. U Adacta a RozpoR jsou v profilu ponechány skutečné časy setů nevyplněné; 22:15 a 23:15 jsou pouze časy v publikovaném programu.",
+    "Všechny čtyři kapely z původního line-upu vystoupily. Nebyla doložena žádná náhrada ani odpadlá kapela."
+  ]
+}
