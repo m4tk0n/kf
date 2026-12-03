@@ -23,6 +23,7 @@ const dz=$('#drop');dz.ondragover=e=>{e.preventDefault();dz.classList.add('on')}
 dz.ondrop=async e=>{e.preventDefault();dz.classList.remove('on');const en=[...e.dataTransfer.items].map(i=>i.webkitGetAsEntry&&i.webkitGetAsEntry()).filter(Boolean),out=[];for(const x of en)await walk(x,out,'');load(out)};
 document.querySelectorAll('[name=mode]').forEach(m=>m.onchange=()=>RAW.length&&run());
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.t){t.checked?ST.types.add(t.dataset.t):ST.types.delete(t.dataset.t);draw()}if(t.dataset.s){t.checked?ST.sev.add(t.dataset.s):ST.sev.delete(t.dataset.s);draw()}});
+$('#filters-toggle').onclick=()=>{$('#fp').hidden=!$('#fp').hidden};
 $('#code').onchange=e=>{ST.code=e.target.value;draw()};$('#only').onchange=e=>{ST.only=e.target.checked;draw()};
 $('#q').oninput=e=>{ST.q=e.target.value;draw()};
 document.addEventListener('click',e=>{const a=e.target.closest('.fi');if(a){ST.file=ST.file==a.dataset.p?'':a.dataset.p;draw()}if(e.target.id=='more'){ST.lim+=300;draw()}});
