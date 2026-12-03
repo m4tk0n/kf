@@ -1,0 +1,121 @@
+{
+  "type": "event",
+  "id": "000024",
+  "key": "event-tragedis-rambanbam-bonnie-baby-secondhand-plzen-2023-05-20",
+  "tour_id": null,
+  "name": "Tragedis, Rambanbám, Bonnie",
+  "event_type": "concert",
+  "date": "2023-05-20",
+  "date_from": "2023-05-20",
+  "date_to": "2023-05-20",
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000016",
+  "venue_key": "venue-divadlo-pod-lampou-plzen",
+  "price": null,
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000022",
+      "band_key": "band-bonnie-cz",
+      "name": "Bonnie",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000005",
+      "band_key": "band-tragedis-cz",
+      "name": "Tragedis",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000023",
+      "band_key": "band-rambanbam-cz",
+      "name": "Rambanbám",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2023-05-20",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2023-05-20",
+    "text": "Původní program počítal s Baby Secondhand jako úvodní kapelou. Několik dní před koncertem se Bart zranil a nemohl hrát ani zpívat; pořadatelé proto Baby Secondhand nahradili skupinou Bonnie. Post-event report potvrzuje skutečné vystoupení Bonnie, Tragedis a Rambanbám. Archiv Plzeňské hudby stále uvádí původně plánovaný line-up Baby Secondhand, Rambanbám a Tragedis."
+  },
+  "urls": [
+    {
+      "type": "post_event_report",
+      "url": "https://www.plzenskekapely.cz/report-tragedis-rambanbam-bonnie-pod-lampou-05-2023"
+    },
+    {
+      "type": "concert_archive",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6181"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.plzenskekapely.cz/report-tragedis-rambanbam-bonnie-pod-lampou-05-2023",
+      "note": "Post-event report z 22. 5. 2023 potvrzuje skutečný line-up Bonnie, Tragedis a Rambanbám a výslovně uvádí, že Bonnie nahradili Baby Secondhand kvůli Bartovu zranění.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "bands",
+        "event_status"
+      ]
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6181",
+      "note": "Archiv odehraných koncertů zachovává původně plánovaný program Baby Secondhand, Rambanbám a Tragedis, datum 20. 5. 2023, Divadlo pod lampou a začátek 19:00.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "time_start",
+        "planned_bands"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "post_event_report_and_concert_archive",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Baby Secondhand byli oznámeni, ale kvůli zranění frontmana nevystoupili; jejich účast je vedena jako cancelled, nikoli confirmed_performed.",
+    "Bonnie je skutečná náhradní kapela."
+  ]
+}
