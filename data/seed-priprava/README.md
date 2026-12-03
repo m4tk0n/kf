@@ -47,7 +47,7 @@ Ukázky jsou oddělené v `json/_examples/`. Nikdy se nezapočítávají do ostr
 ## 2. ID – jednotné pravidlo
 
 - Každá entita má ID jako řetězec přesně šesti číslic: `000001`, `000002`, …
-- Platí pro kapelu, venue, event, tour i jednotlivý source záznam.
+- Platí pro čtyři katalogové entity: kapelu, venue, event a tour. Source je důkazní záznam, nikoli katalogová entita, a používá stabilní textové pole `key` bez číselného ID.
 - `000000` je vyhrazeno výhradně pro ukázkové záznamy. Nikdy se nepřidělí skutečné entitě.
 - Číslování ostrých záznamů začíná od `000001`.
 - ID je jedinečné v rámci typu entity, stabilní a po přidělení se nikdy nemění.
@@ -112,7 +112,7 @@ Source soubory jsou rozdělené podle hlavní entity, kterou zdrojový soubor do
 - `source/venue/source-<slug>.json`
 - `source/event/source-<slug>.json`
 
-Každý source záznam má vlastní šestimístné `id` a stabilní `key`. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s URL a vysvětlením, co dokládá.
+Každý source záznam má stabilní textové `key`; číselné ID se nepřiděluje, protože zdroj je důkazní objekt, nikoli katalogová entita. Jeden source záznam může přes `links[]` dokládat více entit a konkrétní pole/vazby. Zdroj se nekopíruje do více souborů jen proto, že dokládá více entit. V profilech entit je zároveň stručná reference `sources[]` s URL a vysvětlením, co dokládá.
 
 ## 4. Indexy
 
@@ -130,7 +130,7 @@ Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce ak
 
 ## 5. counters.json a status.json
 
-`counters.json` je jediný zdroj dalších ID. Obsahuje čítače `band`, `venue`, `event`, `tour` a `source`. Čítač znamená poslední přidělené ostré ID; při prázdném katalogu je `0`. Při založení další entity se zvýší o jedna a výsledek se uloží jako šestimístný řetězec do entity. Demo ID `000000` čítač neovlivňuje.
+`counters.json` je jediný zdroj dalších ID. Obsahuje čítače `band`, `venue`, `event` a `tour`. Čítač znamená poslední přidělené ostré ID; při prázdném katalogu je `0`. Při založení další entity se zvýší o jedna a výsledek se uloží jako šestimístný řetězec do entity. Demo ID `000000` čítač neovlivňuje.
 
 `status.json` uchovává stav a checkpoint výzkumu: aktivní větev, poslední dokončenou jednotku, další konkrétní krok, otevřené otázky, datum aktualizace, počty entit a potvrzení, že produkční import nebyl proveden. Aktualizuje se až po ověření a uložení celé pracovní dávky.
 
@@ -175,4 +175,4 @@ Výzkum je rekurzivní do maximálně tří hran od aktuální kořenové entity
 
 ## 9. Ukázkové soubory
 
-Vzorové profily jsou v `json/_examples/`. Jsou vytvořené z existujících doložených údajů (S.P.S., Melodka, zastávka SPS tour 29. 10. 2022), ale jejich ID `000000` a umístění pod `_examples` znamenají, že nejsou skutečnými záznamy. Ukázkový event záměrně demonstruje jednu vazbu Band–Event; při ostrém zápisu se musí doplnit celý doložený line-up.
+Podrobný postup rekurzivního výzkumu je v `RESEARCH.md`. Vzorové profily jsou v `json/_examples/`. Jsou vytvořené z existujících doložených údajů (S.P.S., Melodka, zastávka SPS tour 29. 10. 2022), ale jejich ID `000000` a umístění pod `_examples` znamenají, že nejsou skutečnými záznamy. Ukázkový event záměrně demonstruje jednu vazbu Band–Event; při ostrém zápisu se musí doplnit celý doložený line-up.
