@@ -168,6 +168,10 @@
     {
       "type": "official_timeline_saturday",
       "url": "https://www.pohodafestival.sk/en/timeline/saturday"
+    },
+    {
+      "type": "official_timeline_wednesday",
+      "url": "https://www.pohodafestival.sk/en/timeline/wednesday"
     }
   ],
   "sources": [
@@ -245,6 +249,17 @@
       "role": "secondary",
       "supports": [
         "event_status"
+      ]
+    },
+    {
+      "url": "https://www.pohodafestival.sk/en/timeline/wednesday",
+      "note": "Oficiálny program uvádza vystúpenie Denis Bango hrá Fvck_Kvlt 8.7.2026 od 20:15 do 21:00.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "date",
+        "time_play",
+        "stage"
       ]
     }
   ],
