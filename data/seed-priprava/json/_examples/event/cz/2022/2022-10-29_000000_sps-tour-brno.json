@@ -1,77 +1,61 @@
 {
   "type": "event",
   "id": "000000",
-  "key": "example-event-sps-tour-brno-2022-10-29",
-  "tour_id": "000000",
-  "name": "SPS – 30 let jsme v hajzlu tour – Brno",
-  "event_type": "concert",
+  "title": "S.P.S. – Jsme v hajzlu Tour 2022 – Brno",
   "date": "2022-10-29",
-  "date_from": "2022-10-29",
-  "date_to": "2022-10-29",
-  "city": "Brno",
+  "start_date": "2022-10-29",
+  "end_date": "2022-10-29",
   "country": "CZ",
-  "country_code": "CZ",
+  "city": "Brno",
   "venue_id": "000000",
-  "venue_key": "example-venue-melodka-brno",
+  "venue_name": "Melodka",
+  "tour_id": "000000",
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
   "price": "300 Kč předprodej / 350 Kč na místě",
-  "time_start": "20:00",
-  "time_end": null,
-  "bands": [
+  "lineup": [
     {
-      "id": "000000",
-      "band_key": "example-band-sps-cz",
+      "band_id": null,
+      "name": "Tragedis",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000000",
       "name": "S.P.S.",
-      "role": "performer",
-      "order": 2,
-      "sort_order": 2,
-      "day": "2022-10-29",
-      "time_start": "21:20",
-      "time_end": "22:20",
-      "time_play": "21:20",
-      "status": "confirmed_performed"
-    }
-  ],
-  "description": {
-    "period": "2022-10-29",
-    "text": "Ukázkový event představuje brněnskou zastávku turné SPS dne 29. 10. 2022 v klubu Melodka. Archivní detail uvádí začátek ve 20:00, vstupné 300/350 Kč a harmonogram čtyř účinkujících. V tomto zkráceném demonstračním profilu je kvůli ukázce vazeb uvedena pouze kapela S.P.S.; ostrý záznam musí obsahovat celý doložený line-up. Historická adresa Melodky v roce 2022 byla Kounicova 20/22."
-  },
-  "urls": [
+      "participation_status": "performed",
+      "billing": 2
+    },
     {
-      "type": "event_archive",
-      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/"
+      "band_id": null,
+      "name": "Nežfaleš",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": null,
+      "name": "Supertesla",
+      "participation_status": "performed",
+      "billing": 4
     }
   ],
+  "lineup_note": "Ukázka obsahuje celý doložený program akce.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
   "sources": [
     {
-      "url": "https://buyer-api.darkzin.cz/archiv-probehlých-akci/sps-30-let-jsme-v-hajzlu-tour-brno/",
-      "note": "Archivní detail dokládá datum, Melodku Brno, začátek, cenu a program včetně pořadí a časů vystoupení.",
-      "role": "secondary",
-      "supports": [
-        "date",
-        "venue_id",
-        "price",
-        "bands",
-        "performance_times"
-      ]
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-brno/",
+      "note": "Archivní detail dokládá datum, Melodku Brno, začátek, cenu a program včetně pořadí a časů vystoupení."
     },
     {
       "url": "https://sps.litvinoff.cz/_novinky.html",
-      "note": "Oficiální archiv kapely potvrzuje turné a celkem 14 odehraných koncertů.",
-      "role": "primary",
-      "supports": [
-        "tour",
-        "event_status"
-      ]
+      "note": "Oficiální archiv kapely potvrzuje turné a jeho odehrání."
     }
-  ],
-  "event_status": "occurred",
-  "status": "example",
-  "confidence": 0.94,
-  "verification_level": "archived_event_listing_with_set_times",
-  "checked_at": "2026-12-03",
-  "notes": [
-    "Ukázkový záznam používá pouze ID 000000 a není součástí ostrého indexu.",
-    "Před ostrým zápisem je nutné doplnit celý line-up a ověřit přesnou historickou polohu venue."
   ],
   "example_only": true
 }
