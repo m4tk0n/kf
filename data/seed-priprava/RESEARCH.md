@@ -148,7 +148,6 @@ Turné se zakládá jen tehdy, když společný název a návaznost zastávek do
 
 - Každá zastávka je samostatný event.
 - Evidence všech turné je vedena výhradně v `json/index/indext.json`; tento soubor obsahuje záznamy turné s poli `id`, `name`, `stops[]` (ID eventů).
-- Samostatný soubor `json/tour/_tour.json` se nepoužívá, nevytváří ani neudržuje. Data turné se v něm neduplikují.
 - Event obsahuje `tour_id`.
 - Vazba musí být obousměrná a event může patřit nejvýše do jednoho turné.
 - Zastávky řadit chronologicky podle doložených dat.
