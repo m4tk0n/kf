@@ -9,7 +9,7 @@ for(const k in o)if(!(k in sp))add(r,'ERROR',k=='members'?'FORBIDDEN_KEY':'UNKNO
 const forb=(r,o,b='')=>{if(o&&typeof o=='object')for(const k in o){const j=b?b+'.'+k:k;if(FORB.test(k))add(r,'ERROR','FORBIDDEN_KEY',j,'Zakázaný klíč '+k,'Vazby se vyjadřují jen ID');forb(r,o[k],j)}};
 const ents={band:{},venue:{},event:{}},srcs=[],idx=[],tours=[],byP={},cnt={},tmap={};
 for(const w of RAW){const s=w.rp.split('/');
-const r={path:norm(s),et:'other',data:undefined,k:null};r.k=kind(r.path);if(r.k&&r.k[0]=='profile')r.et=r.k[1];RECS.push(r);byP[r.path]=r;
+const r={path:norm(s),et:'other',data:undefined,k:null};r.k=kind(r.path);if(r.k&&r.k[0]=='profile')r.et=r.k[1];else if(r.k&&r.k[0]=='tours')r.et='tour';RECS.push(r);byP[r.path]=r;
 try{r.data=JSON.parse(w.text.replace(/^\uFEFF/,''))}catch(e){add(r,'ERROR','INVALID_JSON','$',String(e.message).slice(0,160),'Oprav syntaxi (čárky, uvozovky, komentáře)');continue}
 const d=r.data;if(!r.k&&T.o(d)){r.k=d.links?['source']:['band','venue','event'].includes(d.type)?['profile',d.type]:null;if(r.k&&r.k[0]=='profile')r.et=d.type}
 if(!r.k){add(r,'INFO','UNKNOWN_FILE','$','Soubor se nepodařilo zařadit podle cesty ani obsahu');continue}
