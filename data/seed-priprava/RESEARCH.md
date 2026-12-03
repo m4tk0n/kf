@@ -218,7 +218,9 @@ Checkpoint aktualizovat v `status.json` jako poslední soubor po dokončení a v
 - Centrální evidence větví musí uvádět jejich identifikátor, kořenovou entitu/téma, stav (např. `active`, `paused`, `completed`), poslední checkpoint a návazný úkol.
 - Každá větev se zpracovává do maximální hloubky 3 hran podle této metodiky. Sdílené kapely, venue, eventy a source záznamy se ukládají pouze jednou; další větev na ně odkazuje existujícím ID.
 - Při pokračování se nejprve načte centrální přehled větví a checkpoint konkrétní větve. Již dokončené kroky se neopakují. Pokud uživatel řekne pouze „pokračuj“, naváže se na poslední nedokončenou větev a její uložený další krok.
-- Dokončená větev se nemaže. Označí se jako `completed`; její checkpoint, historie, zdroje a výsledky zůstávají zachované. Větev lze na výslovný pokyn znovu otevřít.
+- Dokončená větev se standardně označí jako `completed`. Samostatný pracovní/checkpoint soubor větve lze následně smazat, pokud už není potřebný a jeho podstatné výsledky, vazby, zdroje, otevřené závěry a stručná historie jsou bezpečně zapsané v katalogových datech a centrální evidenci větví. Před smazáním ověřit, že nezmizí žádná jedinečná informace a že větev lze z centrální evidence dohledat nebo znovu otevřít.
+- Mazání pracovních souborů slouží k omezení zbytečného růstu adresářů. Není důvod uchovávat každý průběžný checkpoint jako samostatný soubor, pokud už jeho obsah není potřebný.
+- Toto pravidlo se nevztahuje na katalogové JSON kapel, venue, eventů a turné ani na source záznamy, které dokládají data a vazby. Ty se nemažou jen proto, že výzkumná větev skončila.
 - Přerušení běhu nesmí znamenat ztrátu výsledků: po každé ověřené dávce se uloží entity, vazby, zdroje a checkpoint. `status.json` se zapisuje jako poslední soubor dávky.
 - Výzkumné větve jsou datové pracovní jednotky, nikoli samostatné Git větve. Standardně se pracuje na Git větvi `main`, pokud uživatel neurčí jinak.
 
