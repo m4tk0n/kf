@@ -41,5 +41,30 @@
       }
     ],
     "notes": "Festivaly.eu uvádí trojici S.P.S., Driák a VHS; samostatný report o skutečném vystoupení doprovodných kapel nebyl nalezen."
+  },
+  {
+    "type": "source",
+    "key": "source-driak-bandzone-gigs-2022-pec-klondike",
+    "url": "https://bandzone.cz/driak?at=gig&gy=2022&np=12",
+    "domain": "bandzone.cz",
+    "title": "Driák – archiv proběhlých koncertů 2022",
+    "source_type": "band_concert_archive",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-pec-pod-snezkou-2022-12-03",
+        "entity_type": "event",
+        "field_name": "bands;date;venue_id",
+        "evidence": "Archiv koncertů kapely Driák uvádí 3.12.2022 koncert Driák, VHS PUNK a SPS v KlonDike Music Clubu v Peci pod Sněžkou."
+      },
+      {
+        "entity_key": "band-driak-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Kapela Driák eviduje koncert 3.12.2022 v KlonDike Music Clubu společně s VHS PUNK a SPS."
+      }
+    ],
+    "notes": "Archiv proběhlých koncertů kapely; silnější doklad než pouhý plánovaný plakát."
   }
 ]
