@@ -386,3 +386,13 @@ Pokračovat nejprve akcí 17 let Azylu v Liberci 29. 8. 2026, poté dalšími ko
 #### Další postup
 
 Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohodou 2026, HLUK #3, DIY Festem a dalšími koncerty RozpoR z jara 2026. U každé akce ověřit celý program, skutečné odehrání a případné změny sestavy; nové české a slovenské prioritní kapely ihned profilovat a rekurzivně rozvíjet do hloubky 5 hran.
+
+
+### Čtvrtá koncertní vazba – NIGHTMARE OR REALITY 18, Bratislava, 25. 7. 2026
+
+- **Event `000047` – NIGHTMARE OR REALITY 18 (2026)**, Garáže Bratislava, Pod Prístavným mostom / Prístavná 9; začátek 18:30.
+- Kompletní oznámený line-up: **Crow Noise** (`000082`, Malajsie), **Right to Kill** (`000076`, Slovensko), **Wargame** (`000072`, Slovensko) a **Fatface** (`000083`, Řecko).
+- Archiv Darkzin potvrzuje datum, místo, čas a všechny čtyři účinkující; archiv Garáží a Hapsy akci vedou jako minulou. Post-event report nebyl nalezen, proto jsou všechny kapely zatím `announced`, nikoli potvrzeně odehrané.
+- Crow Noise a Fatface jsou zahraniční účinkující: vytvořeny pouze evidenční profily, další rekurze do nich se neprovádí.
+- Zdroj: https://collaborate.darkzin.cz/archiv-probehlych-akci/nightmare-or-reality-18-2026-/
+- Aktuální čítače: 83 kapel, 31 míst, 47 akcí, 2 turné. Další ID: band `000084`, venue `000032`, event `000048`.
