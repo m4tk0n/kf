@@ -104,7 +104,7 @@ Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní histori
 
 - Aktuální katalogové záznamy a indexy jsou v `data/seed-priprava/json/`.
 - Centrální stav je v `data/seed-priprava/status.json`; čítače v `data/seed-priprava/counters.json`.
-- Aktuální kontrolovaný stav: 28 kapel, 18 míst, 29 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000019`, event `000030`, tour `000002`.
+- Aktuální kontrolovaný stav: 28 kapel, 19 míst, 29 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000020`, event `000030`, tour `000002`.
 - Turné se indexují pouze v `json/index/indext.json`; samostatný `json/tour/_tour.json` se nepoužívá.
 - Tento archiv není katalogovým indexem, není zdrojovým důkazním záznamem a nevyvolává žádný produkční import.
 
