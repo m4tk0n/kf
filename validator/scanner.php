@@ -338,6 +338,7 @@ function kfv_scan(): array
         'issues' => $issues,
         'files' => $filesChecked,
         'entities' => $counts,
+        'overview' => $overview,
         'base' => 'data/seed-priprava/json',
         'scanned_at' => date('Y-m-d H:i:s'),
     ];
