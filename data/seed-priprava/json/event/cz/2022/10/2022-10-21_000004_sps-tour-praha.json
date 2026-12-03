@@ -41,12 +41,12 @@
       "time_start": null,
       "time_end": null,
       "time_play": null,
-      "status": "announced"
+      "status": "confirmed_performed"
     }
   ],
   "description": {
     "period": "2022-10-21",
-    "text": "Dobové oznámení kapely Dafy and the Rafters uvádí společný koncert se S.P.S. v Praha v rámci podzimního miniturné k deseti letům kapely. Účast Dafy and the Rafters je vedena jako oznámená; samostatný report o odehrání nebyl nalezen."
+    "text": "Roční zpráva provozovatele Rock Café za rok 2022 potvrzuje, že v říjnu vystoupili na koncertě S.P.S. jako předkapela Dafy and the Rafters ze Slovenska. Kapelní oznámení z 30. 9. 2022 přesně uvádí společný koncert v Rock Café dne 21. 10. 2022; v rámci této větve jde o jedinou doloženou říjnovou zastávku S.P.S. v Rock Café. Účast Dafy and the Rafters je proto potvrzena jako odehraná."
   },
   "urls": [
     {
@@ -74,15 +74,24 @@
         "date",
         "city"
       ]
+    },
+    {
+      "url": "https://static.goout.cloud/rockcafecz/2023/06/2b387823-v%C3%BDro%C4%8Dn%C3%AD-zpr%C3%A1va-2022.pdf",
+      "note": "Výroční zpráva provozovatele Rock Café za rok 2022 potvrzuje, že v říjnu na koncertě S.P.S. předskakovali Dafy and the Rafters ze Slovenska.",
+      "role": "primary",
+      "supports": [
+        "bands",
+        "event_status"
+      ]
     }
   ],
   "event_status": "occurred",
   "status": "active",
-  "confidence": 0.9,
-  "verification_level": "official_tour_listing_plus_archived_event_or_report",
+  "confidence": 0.98,
+  "verification_level": "official_tour_listing_plus_venue_annual_report_and_artist_announcement",
   "checked_at": "2026-12-03",
   "notes": [
-    "Archivní a oficiální přehledy dokládají zastávku turné S.P.S. v Praha.",
-    "Dobové oznámení kapely Dafy and the Rafters uvádí společný koncert se S.P.S. v Praha v rámci podzimního miniturné k deseti letům kapely. Účast Dafy and the Rafters je vedena jako oznámená; samostatný report o odehrání nebyl nalezen."
+    "Roční zpráva provozovatele Rock Café za rok 2022 uvádí, že koncertu S.P.S. v říjnu předskakovali Dafy and the Rafters ze Slovenska.",
+    "Kapelní oznámení Dafy and the Rafters z 30.9.2022 uvádí společný koncert se S.P.S. v Rock Café dne 21.10.2022; tím se časově propojuje výroční zpráva s konkrétní zastávkou turné."
   ]
 }

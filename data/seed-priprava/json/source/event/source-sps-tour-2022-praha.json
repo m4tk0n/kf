@@ -48,5 +48,30 @@
       }
     ],
     "notes": "Oznámená účast; samostatný report o odehrání není v tomto zdroji doložen."
+  },
+  {
+    "type": "source",
+    "key": "source-rock-cafe-annual-report-sps-dafy-2022-praha",
+    "url": "https://static.goout.cloud/rockcafecz/2023/06/2b387823-v%C3%BDro%C4%8Dn%C3%AD-zpr%C3%A1va-2022.pdf",
+    "domain": "static.goout.cloud",
+    "title": "Rock Café – výroční zpráva za rok 2022",
+    "source_type": "venue_annual_report",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-praha-2022-10-21",
+        "entity_type": "event",
+        "field_name": "bands;event_status",
+        "evidence": "Výroční zpráva provozovatele Rock Café uvádí, že v říjnu 2022 na koncertě S.P.S. předskakovali Dafy and the Rafters ze Slovenska."
+      },
+      {
+        "entity_key": "band-dafy-and-the-rafters-sk",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Rock Café potvrzuje odehranou účast Dafy and the Rafters jako předkapely S.P.S. v říjnu 2022; kapelní oznámení určuje termín 21.10.2022."
+      }
+    ],
+    "notes": "Přesné datum 21.10.2022 je určeno spojením výroční zprávy s kapelním oznámením konkrétní zastávky."
   }
 ]
