@@ -198,31 +198,10 @@ jobs:
                   else:
                       uploads, deletions = parse_changes(deployed, target)
 
-              # Reconcile every tracked deployable file on every run.
-              # This repairs any missing/stale server file even when Git's
-              # checkpoint says it was already deployed (or pending runs coalesce).
-              tracked_paths = git("ls-files", "-z").decode(
-                  "utf-8", "surrogateescape"
-              ).split("\0")
-              deployable_paths = sorted(
-                  p for p in tracked_paths if p and not is_excluded(p)
-              )
-              missing_or_different = []
-              for path in deployable_paths:
-                  with open(path, "rb") as local:
-                      local_data = local.read()
-                  try:
-                      remote_data = read_remote(path)
-                  except ftplib.error_perm as exc:
-                      if not str(exc).startswith("550"):
-                          raise
-                      remote_data = None
-                  if remote_data != local_data:
-                      missing_or_different.append(path)
-
-              uploads = sorted(set(uploads) | set(missing_or_different))
-              print(f"Tracked deployable files checked: {len(deployable_paths)}")
-              print(f"Files missing or different on server: {len(missing_or_different)}")
+              # Deploy only the commit delta since the last successful server
+              # checkpoint. Do not scan or download the whole server tree on
+              # every run; failed deployments keep the old checkpoint so the
+              # same changed paths are retried next time.
 
               print(f"Target commit: {target}")
               print(f"Files to upload: {len(uploads)}")
