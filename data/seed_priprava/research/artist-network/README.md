@@ -595,3 +595,21 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Založeny source záznamy a indexy pro země GB, IE, RS, NL, JP, SE a MX. Zahraniční účinkující jsou pouze evidováni jako účastníci Pohody; rekurze se na ně nevztahuje. Všechny účasti zůstávají `announced`.
 - Zdroje: https://www.pohodafestival.sk/en/artist/the-cure ; https://www.pohodafestival.sk/en/artist/the-twilight-sad ; https://www.pohodafestival.sk/index.php/en/artist/just-mustard-2026 ; https://www.pohodafestival.sk/en/artist/idles ; https://www.pohodafestival.sk/en/artist/gorillaz ; https://www.pohodafestival.sk/en/artist/maruja ; https://www.pohodafestival.sk/sk/artist/koikoi ; https://www.pohodafestival.sk/sk/artist/tramhaus ; https://www.pohodafestival.sk/index.php/en/artist/turtle-island ; https://www.pohodafestival.sk/en/artist/kae-tempest ; https://www.pohodafestival.sk/en/artist/boko-yout ; https://www.pohodafestival.sk/en/artist/yuki-chiba ; https://www.pohodafestival.sk/en/artist/ltj-bukem ; https://www.pohodafestival.sk/index.php/en/artist/luisa-almaguer
 - Aktuální čítače: 174 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000175`. Produkční import nebyl proveden.
+
+
+### Pohoda 2026 – zahraniční účinkující, část 2
+
+- Event `000048` rozšířen o dalších 10 zahraničních účinkujících:
+  - `000175` Fat Dog (GB) – pátek 10. 7., 16:30–17:30, Zlatý Bažant Stage.
+  - `000176` Baxter Dury (GB) – pátek 10. 7., 19:00–20:00, Zlatý Bažant Stage.
+  - `000177` Lykke Li (SE) – pátek 10. 7., 21:30–22:30, Zlatý Bažant Stage.
+  - `000178` Denzel Curry (US) – sobota 11. 7., 00:00–01:00, Zlatý Bažant Stage.
+  - `000179` Fanfare Ciocărlia (RO) – pátek 10. 7., 12:45–13:45, Orange Stage.
+  - `000180` Annie & The Caldwells (US) – pátek 10. 7., 17:45–18:45, Orange Stage.
+  - `000181` Adrian Quesada’s Trio Asesino (US) – pátek 10. 7., 20:15–21:15, Orange Stage.
+  - `000182` Tautumeitas (LV) – pátek 10. 7., 15:15–16:15, Café Kušnierik.
+  - `000183` The Sophs (US) – pátek 10. 7., 19:00–20:00, ESET Science Aréna.
+  - `000184` Pistamashina (BG) – pátek 10. 7., 21:30–22:30, ESET Science Aréna.
+- Založeny source záznamy a indexy pro GB, SE, US, RO, LV a BG. Zahraniční profily slouží pouze k evidenci účasti; rekurzivní výzkum jejich koncertních sítí se neprovádí. Všechny účasti zůstávají `announced`.
+- Zdroje: https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/artist/lykke-li-2026 ; https://www.pohodafestival.sk/sk/artist/denzel-curry ; https://www.pohodafestival.sk/en/artist/fanfare-ciocarlia ; https://www.pohodafestival.sk/sk/artist/annie-and-the-caldwells ; https://www.pohodafestival.sk/index.php/en/artist/adrian-quesadas-trio-asesino ; https://www.pohodafestival.sk/en/artist/tautumeitas ; https://www.pohodafestival.sk/index.php/en/artist/the-sophs ; https://www.pohodafestival.sk/en/artist/pistamashina
+- Aktuální čítače: 184 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000185`. Produkční import nebyl proveden.
