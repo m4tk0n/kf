@@ -1,0 +1,88 @@
+{
+  "type": "event",
+  "id": "000079",
+  "key": "event-vvu-diazepam-vyblitek-klatovy-2026-02-13",
+  "tour_id": null,
+  "name": "!V.V.Ú. + Diazepam + Výblitek – Klatovy 2026",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2026-02-13",
+  "date_from": "2026-02-13",
+  "date_to": "2026-02-13",
+  "city": "Klatovy",
+  "country": "Česko",
+  "country_code": "CZ",
+  "venue_id": "000056",
+  "venue_key": "venue-falcon-club-klatovy",
+  "time_start": "20:00",
+  "time_end": null,
+  "price": null,
+  "bands": [
+    {
+      "id": "000269",
+      "band_key": "band-vvu-cz",
+      "name": "!V.V.Ú.",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-02-13",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Falcon Club",
+      "status": "announced"
+    },
+    {
+      "id": "000303",
+      "band_key": "band-diazepam-cz",
+      "name": "Diazepam",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2026-02-13",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Falcon Club",
+      "status": "announced"
+    },
+    {
+      "id": "000304",
+      "band_key": "band-vyblitek-cz",
+      "name": "Výblitek",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2026-02-13",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Falcon Club",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-02-13",
+    "text": "Punk-rockový koncert !V.V.Ú., Diazepam a Výblitek ve Falcon Clubu v Klatovech. Archiv Darkzin uvádí 13. 2. 2026, začátek 20:00, adresu Kpt. Jaroše 118 a všechny tři kapely. Bez post-event reportu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/-v-v-u-klatovy-2026/"
+    },
+    {
+      "type": "band_official_archive",
+      "url": "https://www.veveucka.cz/odehrane_akce"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/-v-v-u-klatovy-2026/",
+      "note": "Archiv Darkzin potvrzuje datum 13. 2. 2026, 20:00, Falcon Club Klatovy, adresu a line-up !V.V.Ú., Diazepam a Výblitek."
+    },
+    {
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "note": "Oficiální archiv !V.V.Ú. potvrzuje koncert 13. 2. 2026 v Klatovech."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "type": "event",
+  "id": "000078",
+  "key": "event-vvu-jednota-kolin-synove-vycepu-plzen-2025-10-11",
+  "tour_id": null,
+  "name": "!V.V.Ú. + Jednota Kolín + Synové výčepu",
+  "event_type": "concert",
+  "status": "occurred",
+  "date": "2025-10-11",
+  "date_from": "2025-10-11",
+  "date_to": "2025-10-11",
+  "city": "Plzeň",
+  "country": "Česko",
+  "country_code": "CZ",
+  "venue_id": "000055",
+  "venue_key": "venue-divadlo-pod-lampou-plzen",
+  "time_start": "20:00",
+  "time_end": null,
+  "price": "200–250 Kč",
+  "bands": [
+    {
+      "id": "000269",
+      "band_key": "band-vvu-cz",
+      "name": "!V.V.Ú.",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2025-10-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Divadlo pod lampou",
+      "status": "announced"
+    },
+    {
+      "id": "000301",
+      "band_key": "band-jednota-kolin-cz",
+      "name": "Jednota Kolín",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2025-10-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Divadlo pod lampou",
+      "status": "announced"
+    },
+    {
+      "id": "000302",
+      "band_key": "band-synove-vycepu-cz",
+      "name": "Synové výčepu",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2025-10-11",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "stage": "Divadlo pod lampou",
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2025-10-11",
+    "text": "Koncert !V.V.Ú., Jednota Kolín a Synové výčepu v Divadle pod lampou v Plzni. Oficiální koncertní archiv !V.V.Ú. i plzeňský kulturní přehled potvrzují datum 11. 10. 2025, začátek 20:00 a sestavu všech tří kapel. Bez post-event reportu zůstávají účasti announced."
+  },
+  "urls": [
+    {
+      "type": "band_official_archive",
+      "url": "https://www.veveucka.cz/odehrane_akce"
+    },
+    {
+      "type": "event_listing",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=9903"
+    },
+    {
+      "type": "venue_website",
+      "url": "https://podlampou.cz/about/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "note": "Oficiální archiv !V.V.Ú. potvrzuje 11. 10. 2025 v Divadle pod lampou v Plzni a spoluúčinkující Jednota Kolín a Synové výčepu."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=9903",
+      "note": "Plzeňská hudba potvrzuje začátek 20:00, line-up a vstupné 200/250 Kč."
+    },
+    {
+      "url": "https://podlampou.cz/about/",
+      "note": "Oficiální web Divadla pod lampou potvrzuje adresu Havířská 11, Plzeň."
+    }
+  ]
+}

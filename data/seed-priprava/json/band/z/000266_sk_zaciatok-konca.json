@@ -10,7 +10,7 @@
   "city": null,
   "country": "Slovensko",
   "country_code": "SK",
-  "formed": null,
+  "formed": 1990,
   "genres": [
     "hardcore punk",
     "punk"
@@ -26,15 +26,38 @@
   "email": null,
   "phone": null,
   "description": {
-    "period": "",
-    "text": "Slovenská hardcore-punková kapela uvedená v programu Winter Oi! Is Coming v Praze 11. 1. 2025. Festivaly.eu potvrzuje její slovenský původ a hardcore zařazení."
+    "period": "1990-",
+    "text": "Slovenská punková a hardcoreová kapela založená roku 1990. Její diskografie zahrnuje alba Čas hrá proti nám (2010), Zovretá päsť (2012) a Nádej umiera posledná (2021). V roce 2025 hrála mimo jiné v 10BARu v Trnavě s Driák, Štamgasti a RROR."
   },
   "first_concert": null,
-  "discography": [],
+  "discography": [
+    {
+      "year": 2010,
+      "title": "Čas hrá proti nám",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 2012,
+      "title": "Zovretá päsť",
+      "format": "album",
+      "reissue": null
+    },
+    {
+      "year": 2021,
+      "title": "Nádej umiera posledná",
+      "format": "album",
+      "reissue": null
+    }
+  ],
   "sources": [
     {
       "url": "https://festivaly.eu/en/winter-oi-is-coming-futurum-music-bar-praha-2025",
       "note": "Profil založen na ověřených koncertech a programových zdrojích; bez nezávislé biografie jsou údaje záměrně stručné."
+    },
+    {
+      "url": "https://goout.net/sk/zaciatok-konca/pzpot/",
+      "note": "GoOut potvrzuje slovenskou punkovou a hardcoreovou kapelu založenou roku 1990 a diskografii."
     }
   ]
 }

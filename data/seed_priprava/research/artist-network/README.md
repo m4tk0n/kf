@@ -746,3 +746,15 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Nová místa `000050–000052`: Bosorka Banská Bystrica (Horná 4), KD Klobučan Valašské Klobouky (Masarykovo nám. 942) a Mariatchi Nitra (Mostná 35; GPS 48.3147246, 18.0859803).
 - Vianočný punk 2025 zatím nepřidán: Hapsy uvádí 12. 12. 2025 v 18:30, profil RozpoR 13. 12. 2025 v 19:00 a místo není spolehlivě potvrzeno. Nezakládám duplicitní ani domnělou akci.
 - Čítače: 295 kapel/interpretů, 52 míst, 74 akcí, 418 zdrojových souborů; další ID band `000296`, venue `000053`, event `000075`. Produkční import nebyl proveden.
+
+
+### RozpoR – pátá hrana dalších místních kapel
+
+- `000075` Punkáreň: Uhol Dopadu + Fire Your Boss + Echomaniac – 9. 10. 2026, 19:00, KC Hoffmann Žilina. Uhol Dopadu (Trenčín), Fire Your Boss (Bratislava), Echomaniac (Bratislava; slovensko-ukrajinský melodic hardcore).
+- `000076` Letná Punkáreň – 8. 8. 2026, 18:00, Bike Kitchen – Cyklo Kuchyňa, Bratislava. Nekultura + Uhol Dopadu + Fire Your Boss + Echomaniac.
+- `000077` Začiatok konca + Driák + Štamgasti + RROR – 12. 4. 2025, 20:00, 10BAR Trnava.
+- `000078` !V.V.Ú. + Jednota Kolín + Synové výčepu – 11. 10. 2025, 20:00, Divadlo pod lampou Plzeň.
+- `000079` !V.V.Ú. + Diazepam + Výblitek – 13. 2. 2026, 20:00, Falcon Club Klatovy.
+- Nové profily `000296–000304`: Fire Your Boss (SK), Echomaniac (SK), Nekultura (SK), Driák (CZ), Štamgasti (CZ), Jednota Kolín (CZ), Synové výčepu (CZ), Diazepam (CZ), Výblitek (CZ). Profily Uhol Dopadu, Začiatok konca a !V.V.Ú. byly zároveň doplněny o ověřené údaje a diskografii.
+- Nová místa `000053–000056`: KC Hoffmann Žilina (Národná 18), Bike Kitchen – Cyklo Kuchyňa Bratislava (Tyršovo nábrežie), Divadlo pod lampou Plzeň (Havířská 11) a Falcon Club Klatovy (Kpt. Jaroše 118).
+- Čítače: 304 kapel/interpretů, 56 míst, 79 akcí, 436 zdrojových souborů; další ID band `000305`, venue `000057`, event `000080`. Produkční import nebyl proveden.
