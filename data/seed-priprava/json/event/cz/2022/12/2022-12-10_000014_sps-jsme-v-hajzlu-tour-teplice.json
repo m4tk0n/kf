@@ -12,7 +12,7 @@
   "tour_id": "000001",
   "event_type": "concert",
   "status": "performed",
-  "start_time": "20:00",
+  "start_time": null,
   "end_time": null,
   "price": null,
   "lineup": [
@@ -23,7 +23,7 @@
       "billing": 1
     }
   ],
-  "lineup_note": "Oficiální archiv S.P.S. uvádí 10. 12. 2022, zatímco archivní detail KNAK uvádí 16. 12. 2022. Jde o nevyřešený rozpor data; další účinkující nejsou v použitých zdrojích uvedeni.",
+  "lineup_note": "Oficiální archiv S.P.S. uvádí 10. 12. 2022, zatímco archivní detail KNAK uvádí 16. 12. 2022 a čas 20:00. Čas z detailu nelze bezpečně přiřadit k oficiálnímu datu 10. 12.; datum i čas zůstávají nevyřešené.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -36,7 +36,7 @@
     },
     {
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-teplice/",
-      "note": "Archivní detail KNAK uvádí 16. 12. 2022, zatímco oficiální seznam turné uvádí 10. 12. 2022; datum zůstává sporné."
+      "note": "Archivní detail KNAK uvádí 16. 12. 2022 a čas 20:00, zatímco oficiální seznam turné uvádí 10. 12. 2022. Čas 20:00 proto není přenesen na event s oficiálním datem 10. 12."
     }
   ]
 }
