@@ -125,7 +125,8 @@ Venue je konkrétní fyzický prostor, nikoli město, pořadatel nebo obecná bu
 - Adresu a GPS zapisovat jen z důvěryhodného zdroje.
 - Klub uvnitř kulturního domu může být samostatným venue, pokud je provozně nebo názvem odlišen.
 - Dvě místa se stejnou adresou neslučovat automaticky.
-- Při stěhování rozlišit, zda se přestěhoval tentýž klub, nebo vznikla jiná fyzická provozovna. Zachovat historické adresy a období, pokud jsou doložené.
+- Při stěhování rozlišit, zda se přestěhoval tentýž klub, nebo vznikla jiná fyzická provozovna. Pokud jde o tentýž klub, zůstává jedním venue záznamem; aktuální adresa je v `address` a historické adresy s obdobím jsou výhradně v `description`, ve formátu `YYYY–YYYY, Ulice číslo` nebo `Od YYYY, Ulice číslo`. Město se v těchto řádcích neopakuje, protože je v poli `city`.
+- Přesun koncertu na fotbalové hřiště nebo jiné dočasné místo není přestěhováním klubu/venue; jde o samostatné místo konání konkrétního eventu.
 - Event se propojí s místem, kde se konal v daném datu, nikoli automaticky se současnou adresou.
 - Pokud zdroj uvádí jen název budovy, nezaměňovat ji za konkrétní klub nebo sál bez důkazu.
 - Místo známé pouze z event listingu lze zapsat s nižší úrovní ověření; nedoplňovat neověřenou adresu.
