@@ -1,0 +1,45 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-baby-secondhand-klub-art-opava-2017-03-04",
+    "url": "https://www.opava-city.cz/files/cz/nabidka-temat/media/hlaska/2017_03_hlaska.pdf#page=24",
+    "domain": "opava-city.cz",
+    "title": "Hláska 03/2017 – program Klubu Art",
+    "source_type": "official_city_program",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-baby-secondhand-svz-ldgc-opava-2017-03-04",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;bands",
+        "evidence": "Oficiální městský program uvádí 4. 3. v 20:00 koncert Baby Secondhand + SVZ + LDGC v Klubu Art."
+      },
+      {
+        "entity_key": "band-baby-secondhand-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Baby Secondhand je uvedena v programu koncertu."
+      },
+      {
+        "entity_key": "band-svz-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "SVZ je uvedena v programu koncertu."
+      },
+      {
+        "entity_key": "band-ldgc-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "LDGC je uvedena v programu koncertu."
+      },
+      {
+        "entity_key": "venue-klub-art-opava",
+        "entity_type": "venue",
+        "field_name": "name;address",
+        "evidence": "Městský program řadí koncert do Klubu Art a uvádí adresu Opavské kulturní organizace Ostrožná 46."
+      }
+    ],
+    "notes": "PDF je dobový oficiální městský program. Dokládá ohlášenou účast, nikoli post-event odehrání."
+  }
+]
