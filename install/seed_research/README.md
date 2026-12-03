@@ -2,7 +2,7 @@
 
 > Tento dokument je závazným pracovním postupem pro člověka i automatizovaný výzkum. Určuje, co hledat, v jakém pořadí, jak ověřovat informace, jak objevovat další entity, jak zapisovat vazby a kdy lze práci označit za dokončenou. Pokud údaj nelze doložit, nesmí se domýšlet ani nahrazovat odhadem.
 
-> **Aktuální pravidlo umístění seed souborů:** Pro současné katalogové JSON v `data/seed-priprava/json/` je autoritativní struktura popsána v `data/seed-priprava/README.md`. Profily kapel se ukládají jako `band/<iso2>/<letter-or-#>/<slug>_<id>.json`; starší příklady cest v historických částech tohoto dokumentu nepřebíjejí aktuální pravidlo. Turné se evidují pouze v `index/indext.json`, nikoli v `tour/_tour.json`.
+> **Aktuální pravidlo umístění seed souborů:** Pro současné katalogové JSON v `data/seed-priprava/json/` je autoritativní struktura popsána v `data/seed-priprava/README.md`. Profily kapel se ukládají jako `band/<iso2>/<letter-or-#>/<id>_<slug>.json`; starší příklady cest v historických částech tohoto dokumentu nepřebíjejí aktuální pravidlo. Turné se evidují pouze v `index/indext.json`, nikoli v `tour/_tour.json`.
 
 ## 1. Cíl a princip výzkumu
 

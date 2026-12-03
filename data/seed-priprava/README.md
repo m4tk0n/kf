@@ -60,14 +60,14 @@ Všechny cesty níže jsou relativní ke kořeni `data/seed-priprava/json/`.
 
 ### 3.1 Kapely
 
-`band/<iso2>/<letter-or-#>/<slug>_<id>.json`
+`band/<iso2>/<letter-or-#>/<id>_<slug>.json`
 
 Příklady:
-- `band/cz/s/sps_000001.json`
-- `band/cz/t/the-fialky_000123.json`
-- `band/sk/#/123-punk_000124.json`
+- `band/cz/s/000001_sps.json`
+- `band/cz/t/000123_the-fialky.json`
+- `band/sk/#/000124_123-punk.json`
 
-Nejprve se použije dvoupísmenný ISO 3166-1 alpha-2 kód ověřené země původu kapely (malými písmeny). Teprve uvnitř této země se soubor zařadí do podsložky podle prvního znaku kanonického zobrazovaného názvu: po odstranění diakritiky a převodu na malá písmena; členy názvu The/Die/Los se neodstraňují. Nealfabetický začátek patří do `#/`. Název souboru je normalizovaný slug kanonického názvu, podtržítko a šestimístné ID. Pořadí je vždy `slug_id`, nikoli `id_iso2_slug`. ISO2 označuje ověřenou zemi původu, nikoli zemi aktuálního působení. Není-li země původu ověřena, ISO2 se nesmí domýšlet a kapela se zatím nezařadí do ostré adresářové struktury; zůstane v pracovním seznamu k ověření.
+Nejprve se použije dvoupísmenný ISO 3166-1 alpha-2 kód ověřené země původu kapely (malými písmeny). Teprve uvnitř této země se soubor zařadí do podsložky podle prvního znaku kanonického zobrazovaného názvu: po odstranění diakritiky a převodu na malá písmena; členy názvu The/Die/Los se neodstraňují. Nealfabetický začátek patří do `#/`. Název souboru tvoří šestimístné ID, podtržítko a normalizovaný slug kanonického názvu. Pořadí je vždy `id_slug`. ISO2 označuje ověřenou zemi původu, nikoli zemi aktuálního působení. Není-li země původu ověřena, ISO2 se nesmí domýšlet a kapela se zatím nezařadí do ostré adresářové struktury; zůstane v pracovním seznamu k ověření.
 
 ### 3.2 Venue
 
@@ -136,7 +136,7 @@ Index kapel a venue obsahuje `type` a `items[]`; každá položka obsahuje `id` 
   "country_code": "CZ",
   "letter": "s",
   "items": [
-    { "id": "000123", "file": "band/cz/s/sps_000123.json" }
+    { "id": "000123", "file": "band/cz/s/000123_sps.json" }
   ]
 }
 ```
