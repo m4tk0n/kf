@@ -1,0 +1,39 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-zona-a-baby-secondhand-ostrava-2014-02-14",
+    "url": "https://www.barrak-club.cz/en/program/20-zona-a-sk-baby-secondhand",
+    "domain": "barrak-club.cz",
+    "title": "Zóna A (SK), Baby Secondhand – Barrák 14. 2. 2014",
+    "source_type": "official_event_detail",
+    "reliability": "primary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-zona-a-baby-secondhand-ostrava-2014-02-14",
+        "entity_type": "event",
+        "field_name": "name;date;venue;time_start;price;bands",
+        "evidence": "Oficiální detail uvádí pátek 14. 2. 2014, začátek 20:00, Barrák, Zónu A a Baby Secondhand, cenu 130 Kč v předprodeji a 150 Kč na místě. Text označuje vystoupení Baby Secondhand za exkluzivní premiéru."
+      },
+      {
+        "entity_key": "band-baby-secondhand-cz",
+        "entity_type": "band",
+        "field_name": "first_concert;event_participation",
+        "evidence": "Pořadatel označuje akci za exkluzivní premiéru Baby Secondhand."
+      },
+      {
+        "entity_key": "band-zona-a-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Zóna A je uvedena jako účinkující."
+      },
+      {
+        "entity_key": "venue-barrak-havlickovo-nabrezi-ostrava",
+        "entity_type": "venue",
+        "field_name": "name;address",
+        "evidence": "Detail akce uvádí Barrák jako místo konání; historická adresa je doložena historií klubu."
+      }
+    ],
+    "notes": null
+  }
+]
