@@ -68,6 +68,13 @@ Neopakovat již hotovou rešerši. Neúspěšné dotazy a prohledané archivy za
 
 ## 4. Výzkum kapely
 
+### 4.1 Závazné ukládání profilů kapel
+
+Každý ostrý profil kapely se ukládá výhradně do cesty `json/band/<iso2>/<letter-or-#>/<slug>_<id>.json`, relativně ke kořeni `data/seed-priprava/`. `iso2` je malé dvoupísmenné ISO 3166-1 alpha-2 označení ověřené země původu kapely. Podsložka `letter-or-#` se určuje podle prvního znaku kanonického názvu po odstranění diakritiky a převodu na malá písmena; `The`, `Die` ani `Los` se neodstraňují. Nealfabetický začátek patří do `#`. Název souboru je normalizovaný slug kanonického názvu, podtržítko a šestimístné ID, například `json/band/cz/t/the-fialky_000123.json` nebo `json/band/sk/#/123-punk_000124.json`. Starý tvar `band/<letter-or-#>/<id>_<iso2>_<slug>.json` se pro nové zápisy nesmí používat. Pokud země původu není ověřena, ISO2 se nesmí odhadnout; profil se do ostré adresářové struktury nezařadí, dokud nebude země doložena.
+
+Při každém založení nebo přesunu profilu musí být současně aktualizována odpovídající položka v `json/index/indexb_<iso2>_<letter-or-#>.json`; její `file` musí obsahovat novou cestu relativní ke kořeni `json/`. Před přesunem zachovat ID a obsah profilu, ověřit všechny odkazy a odstranit starou indexovou cestu. Nikdy nezakládat druhý profil jen kvůli změně cesty.
+
+
 U každé nové kapely:
 1. Ověřit kanonický název, pravopisné varianty a případné zkratky.
 2. Pokud existuje zkratka i plný název, uvést obě hodnoty v samostatných polích `short_name` a `full_name`. Kanonické zobrazované `name` zvolit podle běžného oficiálního užití.
