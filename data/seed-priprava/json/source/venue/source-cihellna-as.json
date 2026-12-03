@@ -1,0 +1,21 @@
+[
+  {
+    "type": "source",
+    "key": "source-cihellna-songkick",
+    "url": "https://www.songkick.com/venues/3862524-cihellna-as",
+    "domain": "www.songkick.com",
+    "title": "Cihellna – Songkick venue profile",
+    "source_type": "venue_profile_or_history",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-cihellna-as",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps;description",
+        "evidence": "Koncertní katalog uvádí adresu Aš, Tesařská 728, 35201; přesné GPS neuvádí."
+      }
+    ],
+    "notes": "Zdroj použit pro lokalizaci nebo historii konkrétního venue."
+  }
+]
