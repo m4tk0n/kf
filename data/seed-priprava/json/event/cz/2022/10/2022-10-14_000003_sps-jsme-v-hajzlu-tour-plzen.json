@@ -17,13 +17,19 @@
   "price": null,
   "lineup": [
     {
+      "band_id": "000002",
+      "name": "S.N.A.D.",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
       "band_id": "000001",
       "name": "S.P.S.",
       "participation_status": "performed",
-      "billing": 1
+      "billing": 2
     }
   ],
-  "lineup_note": "Oficiální archiv kapely uvádí S.P.S. jako účinkující na této zastávce. Další účinkující nejsou v dostupném oficiálním přehledu vypsáni; program proto není potvrzen jako úplný.",
+  "lineup_note": "Dobová reportáž potvrzuje S.N.A.D. jako předkapelu a S.P.S. jako hlavní kapelu. Další účinkující nejsou v použitých zdrojích uvedeni.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -33,6 +39,10 @@
     {
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv uvádí datum, město a venue v seznamu zastávek turné; prosincová rekapitulace kapely potvrzuje odehrání 14 koncertů v rámci turné."
+    },
+    {
+      "url": "https://www.plzenskekapely.cz/fr/jsme-v-hajzlu-tour-sps-snad-bilej-medved-10-2022",
+      "note": "Dobová reportáž potvrzuje kompletní zveřejněný program S.N.A.D. a S.P.S., místo a uskutečnění koncertu."
     }
   ]
 }
