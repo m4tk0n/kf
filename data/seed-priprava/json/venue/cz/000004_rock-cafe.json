@@ -4,16 +4,20 @@
   "name": "Rock Café",
   "city": "Praha",
   "country": "CZ",
-  "address": null,
+  "address": "Národní 20, 110 00 Praha 1",
   "gps": null,
-  "phone": null,
-  "website_url": null,
+  "phone": "+420 775 207 205",
+  "website_url": "https://rockcafe.cz/",
   "email": null,
-  "description": "Název místa je uveden v oficiálním archivu turné S.P.S. 2022. Přesná adresa, provozovatel a případné historické změny zatím nejsou ověřeny.",
+  "description": "Hudební klub / koncertní místo. Adresa je doložena oficiálním kontaktním profilem nebo archivním detailem koncertu S.P.S. z roku 2022.",
   "sources": [
     {
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv S.P.S. uvádí 2022-10-21, Praha a místo Rock Café jako zastávku turné."
+    },
+    {
+      "url": "https://rockcafe.cz/cs/info-a-kontakty/",
+      "note": "Oficiální kontaktní stránka uvádí adresu Národní 20, Praha 1 a telefon klubu."
     }
   ]
 }
