@@ -1,0 +1,21 @@
+{
+  "key": "venue-darkzin-knak-profile",
+  "type": "venue",
+  "title": "KNAK – profil místa",
+  "url": "https://buyer-api.darkzin.cz/kluby-cesko/knak/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Adresa a GPS podle profilu KNAK; detail koncertu SPS uvádí stejnou adresu. Datum koncertu zůstává sporné.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000014",
+      "fields": [
+        "name",
+        "address",
+        "gps",
+        "description"
+      ]
+    }
+  ]
+}
