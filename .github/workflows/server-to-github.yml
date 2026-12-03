@@ -128,4 +128,25 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git status --short
           git commit -m "Import source changes from live server"
-          git push origin HEAD:main
+
+          # The FTP download can take long enough for GitHub main to advance.
+          # Rebase on the latest main before each push instead of losing the
+          # server import to a non-fast-forward race. Conflicts stop safely.
+          for attempt in 1 2 3 4 5; do
+            echo "Synchronizing with latest main (attempt $attempt/5)..."
+            git fetch origin main
+            if ! git rebase origin/main; then
+              echo "::error::Server import conflicts with newer GitHub changes. No force-push was attempted."
+              git rebase --abort || true
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Server changes imported successfully."
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+
+          echo "::error::Could not push server changes after five synchronization attempts."
+          exit 1
