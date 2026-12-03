@@ -1,0 +1,104 @@
+# K&F – artist network research archive
+
+Archiv detailní rešerše koncertní sítě. Nejde o produkční data ani o samostatný autoritativní checkpoint. Aktuální stav aktivní větve a další krok jsou vedeny v `data/seed-priprava/status.json` v autoritativním pracovním seedu.
+
+Aktualizováno: 2026-12-03
+
+## Aktivní výzkumná větev
+
+**Baby Secondhand (Opava)** – koncertní historie a navazující síť českých a slovenských kapel, koncertů, festivalů a míst. Maximální hloubka: 3 hrany.
+
+## Rozsah a pravidla
+
+- Výzkum se vede rekurzivně: kapela → akce → místo a další účinkující → koncertní historie prioritních CZ/SK kapel.
+- Zahraniční kapely se evidují jako účinkující na relevantních akcích, jejich vlastní koncertní historie se v této větvi nerozvíjí.
+- Plánované, odehrané, zrušené a neověřené akce zůstávají rozlišené.
+- Neověřené údaje se nedoplňují odhadem.
+- Záznamy se deduplikují podle stabilních klíčů a vazeb; již existující entity se znovu nezakládají.
+- Produkční import je zakázán.
+
+## Provedené výzkumné kroky
+
+### Kořenová kapela
+
+- **Baby Secondhand**, ID `000013`, Opava, punk rock/kabaret punk, vznik 2012.
+- Profil obsahuje historii sestavy, diskografii (*Střepy*, *V Zrcadlech* a singly), zdroje a koncertní souvislosti.
+- Koncertní premiéra uvedená pořadatelem: 14. 2. 2014, Barrák, Ostrava, společně se Zónou A. Záznam rozlišuje pořadatelem označenou „exkluzivní premiéru“ od neprokázaného úplně prvního neveřejného vystoupení.
+
+### Kapely objevené přes line-upy
+
+- `000014` Degradace (CZ)
+- `000015` Bulbulators (PL) – pouze účinkující
+- `000016` The Adicts (GB) – pouze účinkující
+- `000017` Zóna A (SK)
+- `000018` S.V.Z. (CZ)
+- `000019` The Jokers (CZ)
+- `000020` Cheers! (CZ)
+- `000021` L.D.G.C. (CZ)
+- `000022` Bonnie (CZ)
+- `000023` Rambanbám (CZ)
+- `000024` The Fialky (CZ)
+- `000025` Upside Down!cz (CZ)
+- `000026` Houba (CZ)
+- `000027` Garage Rattlesnakes (CZ)
+- `000028` The Desperate Mind (CZ)
+
+U prioritních českých a slovenských kapel je třeba pokračovat koncertní historií do hloubky 3. Zahraniční účinkující se nerekurzují.
+
+### Místa
+
+- `000015` historický Barrák – Havlíčkovo nábřeží, Ostrava; samostatná fyzická lokace, neslučovat se současným Barrákem.
+- `000016` Divadlo pod lampou, Plzeň.
+- `000017` Klub Art, Opava.
+
+### Zpracované akce Baby Secondhand
+
+| Datum | Akce | Místo | Stav / poznámka |
+|---|---|---|---|
+| 14. 2. 2014 | Zóna A + Baby Secondhand | Barrák, Ostrava | Pořadatelem označená koncertní premiéra; samotné odehrání není samostatně potvrzeno |
+| 12. 4. 2014 | The Adicts + Bulbulators + Degradace + Baby Secondhand | historický Barrák, Ostrava | Oficiální archiv programu; stav odehrání ponechán neověřený |
+| 6. 6. 2015 | Baby Secondhand + Upside Down!cz | Jeseník, venue nezjištěno | Výslovně zrušeno |
+| 16. 4. 2016 | Baby Secondhand + S.V.Z. + The Jokers | Divadlo pod lampou, Plzeň | Archiv odehraných koncertů |
+| 4. 3. 2017 | Baby Secondhand + S.V.Z. + L.D.G.C. | Klub Art, Opava | Program doložen, odehrání nepotvrzeno |
+| 22. 4. 2017 | Baby Secondhand + Nežfaleš + The Jokers | Divadlo pod lampou, Plzeň | Archiv odehraných koncertů |
+| 28. 10. 2017 | Baby Secondhand + Cheers! + Tragedis | Divadlo pod lampou, Plzeň | Archiv odehraných koncertů |
+| 18. 11. 2017 | Baby Secondhand + Cheers! | Klub Art, Opava | Program doložen, odehrání nepotvrzeno |
+| 30. 3. 2019 | Baby Secondhand + Nežfaleš | Falcon Club, Klatovy | Archiv odehraných koncertů |
+| 6. 12. 2019 | Baby Secondhand + Nežfaleš + The Fialky | Divadlo pod lampou, Plzeň | Archiv odehraných koncertů |
+| 29. 10. 2021 | Rock In Brünn Halloween – Baby Secondhand + Garage Rattlesnakes + The Desperate Mind + Supertesla | Melodka, Brno | Zatím pouze předkoncertní pozvánka; účasti announced |
+| 3. 11. 2022 | Nežfaleš + special guests: Baby Secondhand + Houba | Rock Café, Praha | Archiv minulých akcí uvádí jako proběhlé |
+| 3. 3. 2023 | Baby Secondhand + Degradace + Upside Down!cz | Klub Art, Opava | Archiv minulých akcí a městský kalendář |
+| 20. 5. 2023 | Tragedis + Rambanbám + Bonnie | Divadlo pod lampou, Plzeň | Skutečný line-up; Baby Secondhand byli původně ohlášeni, ale kvůli Bartovu zranění nevystoupili a nahradili je Bonnie |
+
+### Ověřené opravy
+
+1. Koncert 12. 4. 2014 v Barráku byl z archivního pořadí programu správně datován na sobotu 12. dubna, nikoli na pátek 11. dubna.
+2. Záznam 6. 6. 2015 v Jeseníku je zrušený. Nesmí být označen jako odehraný a nelze domýšlet venue.
+3. Dne 20. 5. 2023 Baby Secondhand nevystoupili; skutečnou náhradní kapelou byli Bonnie. Původní oznámený program se zachovává v poznámce a zdrojích.
+4. Rock In Brünn Halloween 29. 10. 2021 je zatím jen oznámený. Předkoncertní pozvánka sama neprokazuje konání.
+5. Historický Barrák na Havlíčkově nábřeží je odlišné fyzické místo od pozdějšího Barráku na Fügnerově.
+
+## Otevřené úkoly – přímá větev Baby Secondhand
+
+1. **26. 11. 2021:** Baby Secondhand + Garage Rattlesnakes, Divadlo pod lampou. Festivaly.eu zobrazuje zvláštní status „Aufgelöst“; zjistit význam a ověřit konání.
+2. **23.–24. 7. 2021:** Bez Šance Fest VII, Hospůdka U Pavla, Police nad Metují. Ověřit účast a celý program.
+3. **5.–7. 8. 2021:** Keltská Noc, Harrachov. Ověřit konkrétní den/čas Baby Secondhand a úplný program. V této výzkumné větvi nezakládat profil Horkýže Slíže.
+4. **29. 10. 2021:** Rock In Brünn Halloween. Dohledat post-event potvrzení.
+5. **13. 9. 2019:** The Fialky + Baby Secondhand, Music Club Drago. Zdroje uvádějí rozdílně Nový Jičín/Kopřivnici; ověřit přesnou adresu a město.
+6. **27. 6. 2019:** Za Koule Punk Fest, Modrá Vopice, Praha. Ověřit úplný line-up a skutečné odehrání.
+7. **7. 12. 2019:** Kids and Heroes Punkrock X-Mas, Storm Club Praha. Ověřit, zda Baby Secondhand skutečně vystoupili.
+8. **28. 10. 2023:** Blackout Vol. 3, KC Jitka, Jindřichův Hradec. Ověřit úplný line-up a účast Baby Secondhand.
+9. **21. 6. 2024:** SOS Fest IX, areál WooX/Moravolen, Jeseník. Ověřit celý program a přesné festivalové místo.
+10. Dokončit deduplikovaný průchod všech 56 koncertních záznamů Baby Secondhand na Bandzone proti Festivaly.eu, Plzeňské hudbě a archivům pořadatelů.
+
+## Následná rekurze – hrana 3
+
+Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní historii nových prioritních CZ/SK kapel objevených na hraně 2: S.V.Z., The Jokers, Cheers!, L.D.G.C., Bonnie, Rambanbám, The Fialky, Upside Down!cz, Houba, Garage Rattlesnakes a The Desperate Mind. U sdílených kapel, míst a eventů používat již existující stabilní klíče a ID.
+
+## Technický stav pracovního seedu
+
+- Aktuální katalogové záznamy a indexy jsou v `data/seed-priprava/json/`.
+- Centrální stav je v `data/seed-priprava/status.json`; čítače v `data/seed-priprava/counters.json`.
+- Poslední kontrolovaný stav: 28 kapel, 17 míst, 28 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000018`, event `000029`, tour `000002`.
+- Turné se indexují pouze v `json/index/indext.json`; samostatný `json/tour/_tour.json` se nepoužívá.
+- Tento archiv není katalogovým indexem, není zdrojovým důkazním záznamem a nevyvolává žádný produkční import.
