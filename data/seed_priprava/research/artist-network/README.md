@@ -396,3 +396,12 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Crow Noise a Fatface jsou zahraniční účinkující: vytvořeny pouze evidenční profily, další rekurze do nich se neprovádí.
 - Zdroj: https://collaborate.darkzin.cz/archiv-probehlych-akci/nightmare-or-reality-18-2026-/
 - Aktuální čítače: 83 kapel, 31 míst, 47 akcí, 2 turné. Další ID: band `000084`, venue `000032`, event `000048`.
+
+
+### Oprava historické identity – Masová Onania → Nekultúra
+
+- Bandzone biografie uvádí, že kapela vznikla v roce 2001 pod názvem Masová Onania a následně se přejmenovala na Nekultúra.
+- Podle metodiky se veřejně používaná historická etapa neeviduje pouze jako alias: založen samostatný profil **Masová Onania** (`000084`), který sdílí `identity_id: 000074` s profilem **Nekultúra** (`000074`).
+- Split *Masová onania / Problém* (2000) je přesunut do diskografie historického profilu. Chronologický rozpor mezi vznikem 2001 a vydáním 2000 zůstává otevřený; nic se nedopočítává.
+- U kapely Kibera byl odstraněn neověřený rok vzniku 2016; demo z roku 2016 dokládá aktivitu nejpozději od tohoto data, nikoli nutně založení kapely.
+- Aktuální čítače: 84 kapel, 31 míst, 47 akcí, 2 turné. Další ID: band `000085`, venue `000032`, event `000048`.
