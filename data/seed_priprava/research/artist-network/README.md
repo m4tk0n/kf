@@ -50,6 +50,7 @@ U prioritních českých a slovenských kapel je třeba pokračovat koncertní h
 - `000015` historický Barrák – Havlíčkovo nábřeží, Ostrava; samostatná fyzická lokace, neslučovat se současným Barrákem.
 - `000016` Divadlo pod lampou, Plzeň.
 - `000017` Klub Art, Opava.
+- `000018` MusicBar Drago, Kopřivnice – Smetanova 1121/2, GPS 49.5897574, 18.1413903; adresa ověřena ve Firmy.cz a TicketLIVE, GPS v katalogu Darkzin.
 
 ### Zpracované akce Baby Secondhand
 
@@ -88,7 +89,7 @@ U prioritních českých a slovenských kapel je třeba pokračovat koncertní h
 2. **23.–25. 7. 2021:** Bez Šance Fest VII, Hospůdka U Pavla, Žděřina, Police nad Metují. Festivalové datum a místo jsou potvrzeny; Festivaly.eu uvádí Baby Secondhand, ale zdroje se liší v rozsahu line-upu. Ověřit jejich účast a sjednotit kompletní program.
 3. **5.–7. 8. 2021:** Keltská Noc, Harrachov. Baby Secondhand jsou potvrzeni v line-upu a festivalový záznam účinkujících ukazuje pátek 6. 8. jako začátek záznamu; přesný čas setu Baby Secondhand zůstává neznámý. Doplnit úplný program. V této výzkumné větvi nezakládat profil Horkýže Slíže.
 4. **29. 10. 2021:** Rock In Brünn Halloween. Dohledat post-event potvrzení.
-5. **13. 9. 2019:** město je potvrzeno jako Kopřivnice a začátek v 19:00; ověřit přesnou adresu MusicBar Drago.
+5. **13. 9. 2019:** město Kopřivnice, čas 19:00 a místo MusicBar Drago jsou ověřeny; venue je zapsáno jako ID `000018` s adresou a GPS. Zbývá samostatné post-event potvrzení a vytvoření eventu.
 6. **27. 6. 2019:** Za Koule Punk Fest, Modrá Vopice, Praha. Line-up šesti kapel je potvrzen shodou archivů The Fialky, Houby a S.P.S.; dohledat samostatný post-event report a založit event až po doplnění profilů chybějících účinkujících a venue.
 7. **7. 12. 2019:** Kids and Heroes Punkrock X-Mas, Storm Club Praha. Ověřit, zda Baby Secondhand skutečně vystoupili.
 8. **28. 10. 2023:** Blackout Vol. 3, KC Jitka, Jindřichův Hradec. Ověřit úplný line-up a účast Baby Secondhand.
@@ -103,7 +104,7 @@ Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní histori
 
 - Aktuální katalogové záznamy a indexy jsou v `data/seed-priprava/json/`.
 - Centrální stav je v `data/seed-priprava/status.json`; čítače v `data/seed-priprava/counters.json`.
-- Poslední kontrolovaný stav: 28 kapel, 17 míst, 28 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000018`, event `000029`, tour `000002`.
+- Aktuální kontrolovaný stav: 28 kapel, 18 míst, 28 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000019`, event `000029`, tour `000002`.
 - Turné se indexují pouze v `json/index/indext.json`; samostatný `json/tour/_tour.json` se nepoužívá.
 - Tento archiv není katalogovým indexem, není zdrojovým důkazním záznamem a nevyvolává žádný produkční import.
 
