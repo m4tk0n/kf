@@ -67,7 +67,8 @@
     "Při eventu 20.5.2023 je Baby Secondhand veden jako cancelled; Bonnie jako skutečná náhradní kapela.",
     "Event 29.10.2021 Rock In Brünn Halloween je pouze oznámený; post-event potvrzení chybí.",
     "Záznam 6.6.2015 v Jeseníku je výslovně zrušený a venue zůstává null.",
-    "Turné se ukládají výhradně v json/index/indext.json; soubor json/tour/_tour.json se nepoužívá."
+    "Turné se ukládají výhradně v json/index/indext.json; soubor json/tour/_tour.json se nepoužívá.",
+    "Detailní archiv výzkumné větve je uložen v data/seed_priprava/research/artist-network/README.md; autoritativní aktuální checkpoint zůstává v tomto status.json."
   ],
   "branches": [
     {
@@ -166,5 +167,6 @@
         "V hloubce 3 rozvíjet koncertní archivy nově založených prioritních kapel po dokončení přímých koncertů Baby Secondhand."
       ]
     }
-  ]
+  ],
+  "research_archive": "data/seed_priprava/research/artist-network/README.md"
 }
