@@ -13,7 +13,7 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Pražská zastávka 21.10.2022: výroční zpráva Rock Café za rok 2022 potvrzuje, že koncertu S.P.S. předskakovali Dafy and the Rafters; kapelní oznámení určuje konkrétní datum. Účast Dafy and the Rafters změněna na confirmed_performed.",
+    "last_checkpoint": "Teplice: detail akce a archiv programu KNAK v Darkzin shodně uvádějí 16.12.2022; oficiální seznam S.P.S. z 31.10. uvádí 10.12.2022. Oba záznamy Darkzin pocházejí ze stejné databáze, proto je termín 16.12. pravděpodobný, ale rozpor zůstává otevřený a event needs_review.",
     "completed_steps": [
       "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
       "Zapsána první zastávka Liberec 7. 10. 2022.",
@@ -32,11 +32,12 @@
       "Zkontrolováno všech 14 eventů turné v CZ/SK indexech, jejich data, města a aktuální vazby kapel.",
       "Doplněn archiv proběhlých koncertů Driáku z Bandzone pro Pec pod Sněžkou 3.12.2022; Driák a VHS změněni na confirmed_performed a zdroj připojen k eventu.",
       "Potvrzeno odehrání Tragedis, Nežfaleš a Supertesly na Brně 29.10.2022 třemi nezávislými koncertními archivy; doplněny zdroje a upraveny vazby.",
-      "Potvrzena odehraná účast Dafy and the Rafters na pražské zastávce 21.10.2022 propojením výroční zprávy Rock Café a kapelního oznámení; doplněny event, band a source záznamy."
+      "Potvrzena odehraná účast Dafy and the Rafters na pražské zastávce 21.10.2022 propojením výroční zprávy Rock Café a kapelního oznámení; doplněny event, band a source záznamy.",
+      "Porovnán archivní detail teplické akce s archivem programu KNAK; oba uvádějí 16.12.2022, ale pocházejí ze stejné databáze Darkzin. Rozpor s oficiálním oznámením S.P.S. 10.12. proto zůstává otevřený."
     ],
-    "next_step": "Dále ověřit post-event účast Dafy and the Rafters v Ostravě a Bratislavě, Eternal Fire v Aši a No More Hiroshima v Jindřichově Hradci; poté vyřešit rozpor teplického data 10.12. vs 16.12.2022.",
+    "next_step": "Dále dohledat primární post-event důkazy k účasti Dafy and the Rafters v Ostravě a Bratislavě, Eternal Fire v Aši a No More Hiroshima v Jindřichově Hradci; zároveň hledat nezávislý doklad skutečného termínu teplického koncertu.",
     "open_questions": [
-      "Teplice: oficiální archiv S.P.S. uvádí 10.12.2022, zatímco archivní detail Darkzin uvádí 16.12.2022. Zatím zapsáno 16.12. podle detailu odehrané akce; původní termín ponechán jako rozpor.",
+      "Teplice: oficiální archiv S.P.S. uvádí 10.12.2022; detail akce i archiv programu KNAK v Darkzin uvádějí 16.12.2022. Oba Darkzin záznamy pocházejí ze stejné databáze, takže nezávislé potvrzení skutečného data ani případného přesunu chybí. Event zůstává needs_review.",
       "Litoměřice 18.11.2022: archiv Baronky potvrzuje akci S.P.S., ale nezobrazuje další kapely; line-up nad rámec S.P.S. není ověřen.",
       "Karlovy Vary 9.12.2022: archiv Slash baru potvrzuje akci S.P.S., ale nezobrazuje další kapely; line-up nad rámec S.P.S. není ověřen.",
       "Ostrava a Bratislava: Dafy and the Rafters doloženi kapelním oznámením podzimního miniturné; nezávislé potvrzení odehrání těchto dvou zastávek chybí.",
@@ -47,14 +48,14 @@
       "Pec pod Sněžkou: archiv koncertů Driáku na Bandzone potvrzuje společný koncert Driák, VHS PUNK a S.P.S. dne 3.12.2022; účast Driáku a VHS je nyní confirmed_performed."
     ]
   },
-  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: potvrzeno odehrání Dafy and the Rafters v Praze 21.10.2022.",
-  "next_step": "Dále ověřit post-event účast Dafy and the Rafters v Ostravě a Bratislavě, Eternal Fire v Aši a No More Hiroshima v Jindřichově Hradci; poté vyřešit rozpor teplického data 10.12. vs 16.12.2022.",
+  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: Teplický termín porovnán s archivem programu KNAK; rozpor zůstává otevřený.",
+  "next_step": "Dále dohledat primární post-event důkazy k účasti Dafy and the Rafters v Ostravě a Bratislavě, Eternal Fire v Aši a No More Hiroshima v Jindřichově Hradci; zároveň hledat nezávislý doklad skutečného termínu teplického koncertu.",
   "counts": {
     "bands": 12,
     "venues": 14,
     "events": 14,
     "tours": 1,
-    "sources": 37
+    "sources": 38
   },
   "next_ids": {
     "band": "000013",

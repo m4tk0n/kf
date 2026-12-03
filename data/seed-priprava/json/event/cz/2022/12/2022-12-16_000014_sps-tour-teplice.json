@@ -33,7 +33,7 @@
   ],
   "description": {
     "period": "2022-12-16",
-    "text": "Zastávka turné S.P.S. v Teplice dne 2022-12-16."
+    "text": "Archivní detail akce a archiv programu klubu KNAK (oba v databázi Darkzin) shodně uvádějí koncert S.P.S. dne 16. 12. 2022. Oficiální seznam S.P.S. z 31. 10. 2022 však uvádí 10. 12. 2022. Datum 16. 12. je proto pravděpodobným datem uskutečnění, ale protože oba podpůrné záznamy pocházejí z jedné databáze, rozpor zatím nelze považovat za nezávisle vyřešený."
   },
   "urls": [
     {
@@ -61,15 +61,25 @@
         "date",
         "city"
       ]
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-cesko/knak/",
+      "note": "Archiv programu klubu KNAK v databázi Darkzin uvádí akci S.P.S. – 30 LET JSME V HAJZLU TOUR dne 16.12.2022. Jde o shodný záznam v rámci stejné databáze jako archivní detail akce, nikoli o nezávislý primární zdroj.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id"
+      ]
     }
   ],
   "event_status": "occurred",
   "status": "needs_review",
-  "confidence": 0.78,
-  "verification_level": "official_listing_and_archived_event_detail_conflict",
+  "confidence": 0.82,
+  "verification_level": "two_consistent_darkzin_archives_official_band_announcement_conflict",
   "checked_at": "2026-12-03",
   "notes": [
-    "Zastávka turné S.P.S. v Teplice dne 2022-12-16.",
-    "Oficiální archiv uvádí původně oznámený termín 10. 12. 2022, zatímco archivní detail odehrané akce uvádí 16. 12. 2022; přesun nebo chybný údaj zůstává nevyřešen."
+    "Archivní detail akce Darkzin uvádí 16.12.2022, KNAK, Teplice.",
+    "Archiv programu klubu KNAK v Darkzin uvádí stejný termín 16.12.2022; jde o druhý výpis z téže databáze, nikoli nezávislý primární doklad.",
+    "Oficiální archiv S.P.S. z 31.10.2022 uvádí původně oznámený termín 10.12.2022. Není doloženo, zda šlo o přesun nebo chybu v původním oznámení."
   ]
 }

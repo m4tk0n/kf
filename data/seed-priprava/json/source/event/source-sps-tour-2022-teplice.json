@@ -29,5 +29,30 @@
       }
     ],
     "notes": "Oficiální archiv kapely uvádí původně oznámený termín 10. 12. 2022. Není zatím potvrzeno, zda šlo o přesun nebo chybu v jednom ze zdrojů."
+  },
+  {
+    "type": "source",
+    "key": "source-knak-darkzin-venue-archive-sps-teplice-2022",
+    "url": "https://www.darkzin.cz/kluby-cesko/knak/",
+    "domain": "www.darkzin.cz",
+    "title": "KNAK – archiv programu klubu",
+    "source_type": "venue_event_archive",
+    "reliability": "secondary_same_database_as_event_archive",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-teplice-2022-12-16",
+        "entity_type": "event",
+        "field_name": "date;venue_id",
+        "evidence": "Archiv programu klubu KNAK uvádí S.P.S. – 30 LET JSME V HAJZLU TOUR dne 16.12.2022."
+      },
+      {
+        "entity_key": "venue-knak-teplice",
+        "entity_type": "venue",
+        "field_name": "event_history",
+        "evidence": "Program klubu eviduje koncert S.P.S. dne 16.12.2022."
+      }
+    ],
+    "notes": "Tento záznam pochází ze stejné databáze Darkzin jako detail akce, nelze jej proto považovat za nezávislé potvrzení."
   }
 ]
