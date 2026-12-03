@@ -1,0 +1,21 @@
+{
+  "key": "venue-darkzin-bunkr-profile",
+  "type": "venue",
+  "title": "Bunkr – profil místa",
+  "url": "https://buyer-api.darkzin.cz/kluby-cesko/bunkr-club/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Adresa a GPS odpovídají profilu Bunkr club; zdroj uvádí stav k 2.10.2026, nikoli výslovně historickou adresu v roce 2022.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000001",
+      "fields": [
+        "name",
+        "address",
+        "gps",
+        "description"
+      ]
+    }
+  ]
+}
