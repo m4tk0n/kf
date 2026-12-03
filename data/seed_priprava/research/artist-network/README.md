@@ -424,7 +424,7 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Kandidátní video RozpoR: https://www.youtube.com/watch?v=egBFcjFij-c – název uvádí celý koncert z Pohody 2026, ale původ a obsah je třeba nezávisle ověřit.
 - Event zatím obsahuje pouze vybrané CZ/SK kapely relevantní pro punk/rock/metalovou síť; **celý hudební line-up všech dnů a pódií je otevřený úkol**.
 - Zdroje: https://www.pohodafestival.sk/index.php/sk/artist/rozpor-2026 ; https://www.pohodafestival.sk/en/timeline/wednesday ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/news/pohoda-festival-2026-official-aftermovie ; https://www.protisedi.cz/reportaz-pohoda-2026/
-- Aktuální čítače: 91 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000092`, venue `000033`, event `000049`.
+- Aktuální čítače v tomto checkpointu: 93 kapel, 32 míst, 48 akcí, 2 turné. Další ID: band `000094`, venue `000033`, event `000049`.
 
 
 ### Další objev přes Pohodu – The Wilderness
@@ -432,4 +432,14 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - **The Wilderness** (`000092`) je samostatná trnavská DIY HC/punková kapela, aktivní od roku 2011. Profil Pohody potvrzuje její účast na festivalu v sobotu 12. 7. 2026 od 02:30 do 03:30 na EUrópa Stage.
 - Denis Bango působí v The Wilderness a současně v projektu FVCK_KVLT (`000091`), ale jde o dvě samostatné hudební entity. Nejsou sloučeny ani nesdílejí `identity_id`.
 - Založen profil a zdroj, aktualizován slovenský index kapel `indexb_sk_t.json` a propojen event `000048`.
-- Nová samostatná výzkumná větev The Wilderness čeká na zpracování koncertní historie do hloubky 3 hran po dokončení celého programu Pohody.
+- Koncertní historie The Wilderness bude rozvíjena v rámci aktivní větve RozpoR do maximální hloubky 5 hran po dokončení celého programu Pohody.
+
+
+### Pohoda 2026 – pokračování úplného line-upu
+
+- Oficiální páteční časová osa potvrzuje český elektronický projekt **Ventolin** (David Doubek) dne 10. 7. 2026 od 17:45 do 18:45 v Aréně Slovenskej sporiteľne. Založen profil `000093`, samostatný source záznam a aktualizován `indexb_cz_v.json` + event `000048`. Diskografie ověřena na oficiálním webu: *Mžitky* (2009), *Totem* (2012), *Playbour* (2015), *Supersonik / MC Supersonik Extended* (2015), *The Game YS ROTTYN* (2016), *Vitajte* (2017), *Dneska se vyčasilo* (2021), *MHD* (2023), *Všechno nejlepší* (2025). Účast zůstává announced.
+- Oficiální program dále odhaluje **Wychitawacs** – DJský projekt Mária Michny, nikoli kapelu. Jeho profil a zařazení do eventu je třeba zpracovat jako samostatného interpreta, ne jako skupinu.
+- **Flitre v rytme** je podle oficiálního profilu stand-up/dance comedy workshop Petry Polnišové a Laca Cmoreje, nikoli hudební vystoupení; nebude proto chybně zakládáno jako kapela.
+- Zatím zůstává k doplnění celý program dalších českých a slovenských hudebních účinkujících, zejména páteční a sobotní interpreti z oficiálních časových os. U každého se nejprve ověří, zda již má profil a zda jde o kapelu, sólový projekt nebo DJ.
+- Zdroje: https://www.pohodafestival.sk/en/timeline/friday ; https://www.pohodafestival.sk/en/timeline/saturday ; https://www.pohodafestival.sk/en/artist/wychitawacs ; https://www.pohodafestival.sk/index.php/sk/artist/flitre-v-rytme-2026 ; https://www.ventolin.cz/music.html ; https://www.soundczech.cz/cs/umelci/54-ventolin ; https://bumbumsatori.org/artists/ventolin/
+- Aktivní větev RozpoR má maximální hloubku 5 hran. Produkční import nebyl proveden.
