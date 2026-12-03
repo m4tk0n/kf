@@ -4,17 +4,22 @@
   "name": "Cihellna",
   "city": "Aš",
   "country": "CZ",
-  "address": null,
-  "gps": null,
+  "address": "Tesařská 728",
+  "gps": "50.2155357, 12.1959086",
   "phone": null,
   "website_url": null,
   "email": null,
-  "description": "Místo konání uvedené v oficiálním seznamu zastávek turné S.P.S. 2022. Adresa a další provozní údaje zatím nebyly nezávisle ověřeny.",
+  "description": "Místo konání uvedené v oficiálním seznamu zastávek turné S.P.S. 2022. Adresa a další provozní údaje zatím nebyly nezávisle ověřeny. Adresa a GPS podle profilu Cihellna; adresa souhlasí s detailem koncertu SPS 22.10.2022.",
   "sources": [
     {
       "key": "sps-jsme-v-hajzlu-2022-official",
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv kapely uvádí toto místo jako zastávku turné."
+    },
+    {
+      "key": "venue-darkzin-cihellna-profile",
+      "url": "https://buyer-api.darkzin.cz/kluby-cesko/cihellna/",
+      "note": "Adresa a GPS podle profilu Cihellna; adresa souhlasí s detailem koncertu SPS 22.10.2022."
     }
   ]
 }
