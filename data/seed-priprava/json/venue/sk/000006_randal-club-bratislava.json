@@ -7,7 +7,10 @@
   "country": "SK",
   "country_code": "SK",
   "address": "Karpatská 3089/2, Bratislava, Slovensko",
-  "gps": null,
+  "gps": {
+    "lat": 48.1569826,
+    "lon": 17.1138865
+  },
   "urls": [],
   "description": {
     "period": null,
@@ -17,6 +20,10 @@
     {
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-bratislava/",
       "note": "Zdroj dokládá Randal Club jako místo zastávky S.P.S. v Bratislava dne 2022-10-28."
+    },
+    {
+      "url": "https://www.darkzin.cz/kluby-slovensko/randal-club/",
+      "note": "Profil klubu uvádí adresu Karpatská 3089/2 a GPS 48.1569826, 17.1138865."
     }
   ]
 }
