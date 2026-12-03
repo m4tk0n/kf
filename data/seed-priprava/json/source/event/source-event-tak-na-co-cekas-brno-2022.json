@@ -1,0 +1,57 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-tak-na-co-cekas-brno-2022-03-11",
+    "url": "https://bandzone.cz/svindl?at=gig&gy=2022",
+    "domain": "bandzone.cz",
+    "title": "Švindl – archiv koncertů 2022",
+    "source_type": "band_concert_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-tak-na-co-cekas-tour-brno-2022-03-11",
+        "entity_type": "event",
+        "field_name": "name;date;venue;bands",
+        "evidence": "Archiv uvádí koncert 11.3.2022 v Bajkazylu v Brně a další účinkující Bez Šance, Blank Out, Tom77 a Beach Bum; archiv je na profilu Švindl, proto je Švindl pátým účinkujícím."
+      },
+      {
+        "entity_key": "band-bez-sance-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bez Šance jsou výslovně uvedeni v programu."
+      },
+      {
+        "entity_key": "band-blank-out-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Blank Out jsou výslovně uvedeni v programu."
+      },
+      {
+        "entity_key": "band-svindl-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Jde o archiv na profilu Švindl, který zachycuje jejich koncertní historii; samotná kapela není v seznamu ostatních účinkujících opakována."
+      },
+      {
+        "entity_key": "band-tom77-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Tom77 je výslovně uveden v programu."
+      },
+      {
+        "entity_key": "band-beach-bum-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Beach Bum jsou výslovně uvedeni v programu."
+      },
+      {
+        "entity_key": "venue-bajkazyl-brno",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Archiv uvádí Bajkazyl Brno jako místo konání."
+      }
+    ],
+    "notes": "Oficiální historie Bez Šance potvrzuje, že jarní tour 2022 absolvovali společně se Švindl a Blank Out."
+  }
+]
