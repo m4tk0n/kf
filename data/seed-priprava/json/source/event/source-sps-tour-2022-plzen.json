@@ -4,7 +4,7 @@
   "url": "https://www.plzenskekapely.cz/fr/jsme-v-hajzlu-tour-sps-snad-bilej-medved-10-2022",
   "domain": "plzenskekapely.cz",
   "reliability": "secondary",
-  "note": "Dobová reportáž potvrzuje uskutečnění koncertu, místo Bílej Medvěd a S.N.A.D. jako předkapelu S.P.S.; nezávislý regionální koncertní archiv potvrzuje datum, místo i pořadí kapel.",
+  "note": "Dobová reportáž potvrzuje uskutečnění koncertu, místo Bílej Medvěd a S.N.A.D. jako předkapelu S.P.S.; nezávislý regionální koncertní archiv potvrzuje datum, místo, pořadí kapel a začátek ve 20:00.",
   "links": [
     {
       "entity_type": "event",
@@ -13,7 +13,8 @@
         "date",
         "venue_id",
         "lineup",
-        "status"
+        "status",
+        "start_time"
       ]
     },
     {
