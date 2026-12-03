@@ -1,0 +1,21 @@
+{
+  "key": "venue-darkzin-baronka-profile",
+  "type": "venue",
+  "title": "Baronka – profil místa",
+  "url": "https://buyer-api.darkzin.cz/kluby-cesko/baronka/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Adresa a GPS podle profilu Baronka; adresa souhlasí s detailem koncertu SPS 18.11.2022.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000008",
+      "fields": [
+        "name",
+        "address",
+        "gps",
+        "description"
+      ]
+    }
+  ]
+}
