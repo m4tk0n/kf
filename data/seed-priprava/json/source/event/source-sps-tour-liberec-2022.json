@@ -26,8 +26,39 @@
         "entity_type": "venue",
         "field_name": "event_location",
         "evidence": "Detail označuje Bunkr club v Liberci jako místo konání."
+      },
+      {
+        "entity_key": "band-kohout-plasi-smrt-cz",
+        "entity_type": "band",
+        "field_name": "name;concert_history",
+        "evidence": "Report z 7.10.2022 uvádí Kohout plaší smrt jako místní předkapelu S.P.S. v libereckém Bunkru."
       }
     ],
     "notes": null
+  },
+  {
+    "type": "source",
+    "key": "source-kohout-plasi-smrt-liberec-2022-10-07",
+    "url": "https://crum-pit.blogspot.com/2022/10/?m=0",
+    "domain": "crum-pit.blogspot.com",
+    "title": "Report: S.P.S. – Jsme v hajzlu tour, Liberec 7.10.2022",
+    "source_type": "post_event_report",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-liberec-2022-10-07",
+        "entity_type": "event",
+        "field_name": "bands;event_status",
+        "evidence": "Report popisuje první zastávku turné v libereckém Bunkru a potvrzuje vystoupení Kohout plaší smrt před S.P.S."
+      },
+      {
+        "entity_key": "band-kohout-plasi-smrt-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "Kohout plaší smrt vystoupila jako místní punkrocková předkapela."
+      }
+    ],
+    "notes": "Post-event report; potvrzuje odehrání obou kapel."
   }
 ]
