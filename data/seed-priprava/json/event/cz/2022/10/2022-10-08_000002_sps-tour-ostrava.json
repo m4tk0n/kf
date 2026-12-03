@@ -1,0 +1,74 @@
+{
+  "type": "event",
+  "id": "000002",
+  "key": "event-sps-tour-ostrava-2022-10-08",
+  "tour_id": "000001",
+  "name": "S.P.S. – Turné Jsme v hajzlu 2022 – Ostrava",
+  "event_type": "concert",
+  "date": "2022-10-08",
+  "date_from": "2022-10-08",
+  "date_to": "2022-10-08",
+  "city": "Ostrava",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000002",
+  "venue_key": "venue-klub-barrak-ostrava",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000001",
+      "band_key": "band-sps-cz",
+      "name": "S.P.S.",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-08",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-10-08",
+    "text": "Archivní a oficiální přehledy dokládají zastávku turné S.P.S. v Ostrava."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-ostrava/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-ostrava/",
+      "note": "Zdroj dokládá datum, místo konání a účast S.P.S. v Ostrava.",
+      "role": "secondary",
+      "supports": [
+        "date",
+        "venue_id",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://sps.litvinoff.cz/_novinky.html",
+      "note": "Oficiální archiv uvádí zastávku v seznamu turné; souhrn kapely potvrzuje celkem 14 odehraných koncertů.",
+      "role": "primary",
+      "supports": [
+        "tour_id",
+        "date",
+        "city"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "active",
+  "confidence": 0.9,
+  "verification_level": "official_tour_listing_plus_archived_event_or_report",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Archivní a oficiální přehledy dokládají zastávku turné S.P.S. v Ostrava."
+  ]
+}
