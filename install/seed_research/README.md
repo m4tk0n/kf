@@ -907,3 +907,14 @@ Každý profil se zakládá s kompletní sadou klíčů pro daný typ, i když n
 - Před přidělením nového ID načti aktuální čítač i všechny relevantní indexy a ověř, že ID ještě není použito. Nikdy nepředpokládej, že čítač nebo `_status.json` je aktuální bez porovnání s indexy.
 - Při každém zápisu zkontroluj duplicity ID i cest, existenci cílových souborů a soulad mezi profilem, typovým indexem, ročním event indexem, čítačem a `_status.json`.
 - Po opravě kolize nikdy nepřepisuj existující entitu. Zachovej původní ID a konfliktní novou entitu přečísluj na nové globálně volné ID; oprav všechny indexy a reference.
+
+## Neodehraná kapela uvedená na plakátu – povinný popis události
+
+Pokud je kapela uvedena na původním plakátu nebo v původním oznámeném programu, ale následně nevystoupila, její původní účast se z evidence nemaže. Zachovej ji v oznámeném line-upu a v `description.text` události vždy uveď:
+
+1. odkaz na profil neodehrané kapely;
+2. výslovný stav, že kapela nakonec nevystoupila;
+3. důvod neúčasti, pokud je doložený konkrétním zdrojem;
+4. název a odkaz na profil náhradní kapely, pokud někdo skutečně nastoupil místo ní.
+
+Popis musí jasně odlišit původní plakátový line-up od skutečného programu. Pokud důvod nebo náhradní kapela nejsou doloženy, napiš, že nejsou ověřeny; nic neodvozuj. Pokud náhrada nebyla, výslovně to uveď jen tehdy, je-li to doloženo. Vazbu původně ohlášené kapely na akci ponech jako oznámenou/zrušenou podle datového modelu; skutečnou náhradní kapelu eviduj jako účinkující podle doloženého výsledku.
