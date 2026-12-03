@@ -1,4 +1,0 @@
-# Keep implementation files private while serving the validator's static assets.
-<FilesMatch "\\.(php|md)$">
-  Require all denied
-</FilesMatch>
