@@ -548,3 +548,28 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Čtyři B2B sety Palicavonzvreca x Pohoda jsou vedeny jako samostatné programové projekty; jednotliví účinkující nejsou sloučeni do společné identity. Všechny účasti zůstávají `announced`.
 - Zdroje: https://www.pohodafestival.sk/en/artist/dj-gap ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-regis-b2b-loktibrada ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-james-ruskin-b2b-toky ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-takaaki-itoh-b2b-the-outsiders ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-djboss-b2b-peal ; https://www.pohodafestival.sk/en/artist/julia-kozakova ; https://www.pohodafestival.sk/sk/artist/dfs-radost ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday
 - Aktuální čítače: 144 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000145`. Produkční import nebyl proveden.
+
+
+### Pohoda 2026 – doplnění kapel, DJ setů a doprovodných hudebních projektů
+
+- Event `000048` nyní obsahuje **88 účastí / programových slotů**; opakovaná vystoupení jedné kapely jsou vedena opakovaně pod stejným ID, nikoli jako duplicitní profily.
+- Nové profily `000145–000160`:
+  - `000145` Bazzookas (NL) – devět samostatných autobusových setů od středečního Extra Day do soboty, včetně zvláštního vystoupení.
+  - `000146` Funny Fellows (SK) – roamingová vystoupení ve veteránu Barkas; oficiální profil neuvádí pevný rozpis, proto nejsou domýšleny konkrétní časy.
+  - `000147` Mimóza DJ set – Jana Kovalčíková a Lenka Libjaková; pátek 10:15–11:15 a 12:45–13:45, Curious City 18+.
+  - `000148` Lixx – slovenský drum’n’bass DJ; pátek 22:45–23:45, Curious City 18+.
+  - `000149` C:rcle – slovenská DnB DJka a producentka; sobota 01:15–03:00, Curious City 18+.
+  - `000150` SJU – slovenská alternativní popová performerka; pátek 17:45–18:45, Curious City 18+.
+  - `000151` ADONXS – slovenský popový zpěvák; pátek 20:15–21:15, Curious City 18+.
+  - `000152` Tepláreň kabaret – bratislavský queer kabaretní projekt; pátek 24:00–01:00, ESET Science Aréna.
+  - `000153` Eva Šušková a hostia: Nesieme pokoj k vám – participativní hudební koncert s AZZP Trenčín a dětmi Superar; pátek 12:45–13:45, Albatros Family Park.
+  - `000154` Spojené spevácke zbory ZUŠ Karola Pádivého (OSMINKY a VOICEANA) – dvě programové varianty `Cez hory a doly` a `Trenčín dolinečka` pod jednou identitou. První program nemá v dostupném oficiálním rozpisu doložený čas; druhý je v sobotu 12:45–13:45 v Albatros Family Parku.
+  - `000155` DJ Mahatma – pátek 14:00–15:00, Ayvens Roller Disco.
+  - `000156` Dabako – pátek 16:30–17:30, Ayvens Roller Disco; pseudonym ponechán bez odhadu civilní identity.
+  - `000157` DJ Vondra – pátek 19:00–20:00, Ayvens Roller Disco.
+  - `000158` Ján ¡Vamos! Komenský – pátek 21:30–22:30, Ayvens Roller Disco; bez dalších biografických údajů, které oficiální harmonogram neuvádí.
+  - `000159` Gabstronomy Selection Limited Edition XXL – Gabriel „Gabstro“ Sebő; sobota 00:00–01:00, Ayvens Roller Disco.
+  - `000160` Laci Strike: COUNTDOWN Video DJ set – čtvrtek 00:15–02:15, Curious City 18+ (kalendářní datum 10. 7.).
+- Založeny samostatné zdrojové záznamy, aktualizovány indexy SK A/C/D/E/F/G/J/L/M/S/T a NL B. Všechny účasti zůstávají `announced`.
+- Zdroje: https://www.pohodafestival.sk/en/artist/bazzookas ; https://www.pohodafestival.sk/index.php/en/artist/funny-fellows ; https://www.pohodafestival.sk/sk/artist/mimoza-dj-set ; https://www.pohodafestival.sk/index.php/en/artist/lixx ; https://www.pohodafestival.sk/en/artist/circle ; https://www.pohodafestival.sk/en/artist/sju ; https://www.pohodafestival.sk/sk/artist/adonxs ; https://www.pohodafestival.sk/sk/artist/teplaren-kabaret ; https://www.pohodafestival.sk/sk/artist/eva-suskova-a-hostia-nesieme-pokoj-k-vam ; https://www.pohodafestival.sk/en/artist/cez-hory-a-doly-so-zus-karola-padiveho ; https://www.pohodafestival.sk/sk/artist/trencin-dolinecka ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-dj-mahatma ; https://www.pohodafestival.sk/en/artist/pohoda-teasm-djs-dabako-svet-je-krajsi-ked-sa-blysti ; https://www.pohodafestival.sk/sk/artist/pohoda-team-djs-dj-vondra ; https://www.pohodafestival.sk/index.php/en/artist/pohoda-teasm-djs-gabstronomy-selection-limited-edition-xxl ; https://www.pohodafestival.sk/index.php/en/artist/countdown-by-laci-strike
+- Aktuální čítače: 160 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000161`. Produkční import nebyl proveden.
