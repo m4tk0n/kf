@@ -103,22 +103,27 @@ jobs:
           def ensure_dir(path):
               if not path or path == ".":
                   return
+              root_dir = "/" + root if root else "/"
+              ftp.cwd(root_dir)
               current = ""
               for part in path.split("/"):
                   if not part:
                       continue
                   current = posixpath.join(current, part)
                   try:
-                      ftp.mkd(current)
+                      ftp.mkd(part)
                   except ftplib.error_perm as exc:
                       # Existing directory is fine; any other failure is fatal.
                       try:
-                          ftp.cwd(current)
-                          ftp.cwd("/" + root if root else "/")
+                          ftp.cwd(part)
                       except ftplib.all_errors:
+                          ftp.cwd(root_dir)
                           raise RuntimeError(
                               f"Cannot create/access remote directory {current}: {exc}"
                           )
+                  else:
+                      ftp.cwd(part)
+              ftp.cwd(root_dir)
 
           def parse_changes(base, head):
               raw = git("diff", "--name-status", "-z", "--find-renames",
