@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "title": "S.P.S. – turné 2022, Pec pod Sněžkou",
+  "url": "https://festivaly.eu/sps-vhs-driak-music-club-klondike-pec-pod-snezkou-2022",
+  "domain": "festivaly.eu",
+  "reliability": "tertiary",
+  "note": "Archivní agregátor uvádí line-up Driák, S.P.S. a VHS, datum, místo a čas 20:00.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000012",
+      "fields": [
+        "date",
+        "venue_id",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000008",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000009",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000011",
+      "fields": [
+        "address"
+      ]
+    }
+  ]
+}
