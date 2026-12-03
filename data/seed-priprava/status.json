@@ -1,15 +1,20 @@
 {
-  "status": "idle",
-  "active_branch": null,
-  "checkpoint": null,
-  "next_step": "Vybrat kořenovou entitu a zahájit nový výzkum.",
-  "open_questions": [],
+  "status": "active",
+  "active_branch": "sps-jsme-v-hajzlu-tour-2022",
+  "checkpoint": "Dokončeno založení profilu S.P.S., 14 zastávek turné, 14 venue, obousměrné vazby Tour–Event a dva doložené další účinkující (S.N.A.D., No More Hiroshima). Hloubka 2 zpracována; hloubka 3 čeká.",
+  "next_step": "Dohledat koncertní historii S.N.A.D. a No More Hiroshima pro třetí hranu; poté doplnit kompletní line-upy zbývajících 12 zastávek a ověřit historické adresy venue.",
+  "open_questions": [
+    "U 12 ze 14 zastávek není zatím ověřen kompletní line-up.",
+    "Teplice: oficiální archiv uvádí 10. 12. 2022, sekundární archiv uvádí 16. 12. 2022; rozpor zůstává otevřen.",
+    "U 14 venue nejsou doplněny nezávisle ověřené adresy a GPS.",
+    "Koncertní historie S.N.A.D. a No More Hiroshima na třetí hraně čeká na zpracování."
+  ],
   "updated_at": "2026-12-03",
   "counts": {
-    "band": 0,
-    "venue": 0,
-    "event": 0,
-    "tour": 0
+    "band": 3,
+    "venue": 14,
+    "event": 14,
+    "tour": 1
   },
   "production_import": false
 }
