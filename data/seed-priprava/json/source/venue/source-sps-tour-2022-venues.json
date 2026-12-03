@@ -98,6 +98,16 @@
     },
     {
       "entity_type": "venue",
+      "id": "000014",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "event_location"
+      ]
+    },
+    {
+      "entity_type": "venue",
       "id": "000010",
       "fields": [
         "name",
@@ -129,16 +139,6 @@
     {
       "entity_type": "venue",
       "id": "000013",
-      "fields": [
-        "name",
-        "city",
-        "country",
-        "event_location"
-      ]
-    },
-    {
-      "entity_type": "venue",
-      "id": "000014",
       "fields": [
         "name",
         "city",
