@@ -257,3 +257,15 @@ Aktuální počty: 42 kapel, 26 míst, 39 akcí, 2 turné, 122 zdrojových zázn
 - V profilu Moral Hangover bylo doplněno přesné datum vydání *4 way split* – říjen 2016 podle kapelního Bandcampu.
 
 Aktuální počty: 45 kapel, 26 míst, 40 akcí, 2 turné, 126 zdrojových záznamů. Další ID: band `000046`, venue `000027`, event `000041`, tour `000003`.
+
+
+### Rekurze přes Moral Hangover – MEZISEKEC 2025, Blansko, 8. 11. 2025
+
+- **Event `000041` – MEZISEKEC 2025 (VOL.1)**, Suterén Blansko, Smetanova 2359/6, Blansko; začátek 20:00, vstupné 250 Kč.
+- Line-up: Dissected Flesh, Žampach, Leptospirosy a Moral Hangover. Archiv proběhlých akcí uvádí všechny čtyři kapely; Bandcamp Moral Hangover potvrzuje Blansko 8. 11. 2025.
+- **Dissected Flesh**, profil `000046`: Brno, death metal/grindcore, vznik 2023; album *deliverance in suffering* (2025).
+- **Žampach**, profil `000047`: Boskovice, death metal/hardcore; EP *Popel smyl pláč* (2021). Rok vzniku není doložen, Bandzone uvádí obnovení sestavy v dubnu 2024.
+- **Leptospirosy**, profil `000048`: Přísnotice, grindcore/crust, aktivní od 2018; doložen Bandcamp a koncertní historie.
+- **Suterén Blansko**, venue `000027`: Smetanova 2359/6, GPS 49.3602947, 16.6448851.
+
+Aktuální počty: 48 kapel, 27 míst, 41 akcí, 2 turné, 131 zdrojových záznamů. Další ID: band `000049`, venue `000028`, event `000042`, tour `000003`.
