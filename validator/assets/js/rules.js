@@ -1,6 +1,6 @@
 /* rules.js – run(): parsování souborů a všechny kontroly (README kap. 9). Pouze čtení. */
 function run(){
-const ex=document.querySelector('[name=mode]:checked').value=='ex';FI=[];RECS=[];R=[];
+FI=[];RECS=[];R=[];
 const add=(r,sev,code,jp,msg,hint='')=>FI.push({sev,code,file:r?r.path:'(katalog)',jp,msg,hint,et:r?r.et:'other'});
 const chk=(r,o,sp,b='')=>{const J=k=>b?b+'.'+k:k;
 for(const k in sp){if(!(k in o)){add(r,'ERROR','MISSING_REQUIRED_FIELD',J(k),'Chybí povinný klíč '+k+' (typ: '+D[sp[k]]+')','Doplň klíč, neznámá hodnota je null');continue}
@@ -8,7 +8,7 @@ if(!T[sp[k]](o[k]))add(r,'ERROR','WRONG_TYPE',J(k),'Očekáváno: '+D[sp[k]]+', 
 for(const k in o)if(!(k in sp))add(r,'ERROR',k=='members'?'FORBIDDEN_KEY':'UNKNOWN_KEY',J(k),'Nepovolený klíč '+k,k=='members'?'Členy patří do description.text':'Odstraň klíč nebo uprav README a ukázky')};
 const forb=(r,o,b='')=>{if(o&&typeof o=='object')for(const k in o){const j=b?b+'.'+k:k;if(FORB.test(k))add(r,'ERROR','FORBIDDEN_KEY',j,'Zakázaný klíč '+k,'Vazby se vyjadřují jen ID');forb(r,o[k],j)}};
 const ents={band:{},venue:{},event:{}},srcs=[],idx=[],tours=[],byP={},cnt={},tmap={};
-for(const w of RAW){const s=w.rp.split('/'),isEx=s.includes('_examples');if(isEx!=ex)continue;
+for(const w of RAW){const s=w.rp.split('/');
 const r={path:norm(s),et:'other',data:undefined,k:null};r.k=kind(r.path);if(r.k&&r.k[0]=='profile')r.et=r.k[1];RECS.push(r);byP[r.path]=r;
 try{r.data=JSON.parse(w.text.replace(/^\uFEFF/,''))}catch(e){add(r,'ERROR','INVALID_JSON','$',String(e.message).slice(0,160),'Oprav syntaxi (čárky, uvozovky, komentáře)');continue}
 const d=r.data;if(!r.k&&T.o(d)){r.k=d.links?['source']:['band','venue','event'].includes(d.type)?['profile',d.type]:null;if(r.k&&r.k[0]=='profile')r.et=d.type}
@@ -16,8 +16,7 @@ if(!r.k){add(r,'INFO','UNKNOWN_FILE','$','Soubor se nepodařilo zařadit podle c
 forb(r,d);const dir=r.path.includes('/'),k=r.k[0];
 if(k=='profile'){const t=r.k[1];if(!T.o(d)){add(r,'ERROR','ROOT_NOT_OBJECT','$','Kořen musí být objekt');continue}
 chk(r,d,SP[t]);if(d.type&&d.type!=t)add(r,'ERROR','TYPE_MISMATCH','type','Typ '+d.type+' neodpovídá složce '+t);
-if(T.id(d.id)){if(ex&&d.id!='000000')add(r,'WARNING','EXAMPLE_ID','id','Ukázky mají mít ID 000000');
-if(!ex){if(d.id=='000000')add(r,'ERROR','RESERVED_ID','id','000000 je vyhrazeno pro ukázky');if(ents[t][d.id])add(r,'ERROR','DUPLICATE_ID','id','ID '+d.id+' už má '+ents[t][d.id].path);else ents[t][d.id]=r}}
+if(T.id(d.id)){if(d.id=='000000')add(r,'ERROR','RESERVED_ID','id','ID 000000 je vyhrazeno a nelze ho použít v pracovních datech');if(ents[t][d.id])add(r,'ERROR','DUPLICATE_ID','id','ID '+d.id+' už má '+ents[t][d.id].path);else ents[t][d.id]=r}
 const pm=(re,fn)=>{if(!dir)return;const m=r.path.match(re);if(!m)add(r,'ERROR','BAD_PATH','path','Cesta neodpovídá vzoru pro '+t);else fn(m)};
 if(t=='band'){pm(/^band\/([a-z]{2})\/([a-z#])\/(\d{6})_[a-z0-9-]+\.json$/,m=>{if(m[3]!=d.id)add(r,'ERROR','PATH_ID_MISMATCH','id','ID v názvu '+m[3]+' ≠ '+d.id);
 if(d.country&&m[1]!=d.country.toLowerCase())add(r,'ERROR','PATH_COUNTRY_MISMATCH','country','Složka '+m[1]+' ≠ země '+d.country);if(T.ns(d.name)&&m[2]!=L1(d.name))add(r,'ERROR','PATH_LETTER_MISMATCH','name','Složka '+m[2]+' ≠ '+L1(d.name))});
@@ -51,7 +50,7 @@ const m=b.match(t=='band'?/^indexb_([a-z]{2})_([a-z#])/:t=='venue'?/^indexv_([a-
 if(m){if(T.ns(d.country_code)&&d.country_code.toLowerCase()!=m[1])add(r,'ERROR','INDEX_NAME_MISMATCH','country_code','Název souboru říká '+m[1]);if(t=='band'&&d.letter!=m[2])add(r,'ERROR','INDEX_NAME_MISMATCH','letter','Název říká '+m[2]);if(t=='event'&&d.year!=+m[2])add(r,'ERROR','INDEX_NAME_MISMATCH','year','Název říká '+m[2])}else add(r,'WARNING','BAD_FILENAME','path','Neobvyklý název indexu');
 if(T.a(d.items))d.items.forEach((x,i)=>{const j='items['+i+']';if(!T.o(x))return add(r,'ERROR','WRONG_TYPE',j,'Očekáván objekt');chk(r,x,{id:'id',file:'ns'},j);
 if(T.ns(x.file)&&(/^([a-zA-Z]:|\/)/.test(x.file)||x.file.includes('..')))add(r,'ERROR','BAD_INDEX_PATH',j+'.file','Cesta musí být relativní bez ..');
-if(!ex&&T.ns(x.file)){const g=byP[x.file]||(!r.path.includes('/')?RECS.find(q=>q.path.split('/').pop()==x.file.split('/').pop()):null);
+if(T.ns(x.file)){const g=byP[x.file]||(!r.path.includes('/')?RECS.find(q=>q.path.split('/').pop()==x.file.split('/').pop()):null);
 if(!g||!g.data)add(r,'ERROR','INDEX_TARGET_MISSING',j+'.file','Soubor '+x.file+' nebyl nalezen','Oprav cestu nebo ID, případně soubor chybí v načtené složce');
 else{cnt[g.path]=(cnt[g.path]||0)+1;if(!g.k||g.k[0]!='profile'||g.k[1]!=t)add(r,'ERROR','INDEX_TARGET_TYPE',j+'.file','Cíl není profil typu '+t);else if(g.data.id!=x.id)add(r,'ERROR','INDEX_ID_MISMATCH',j+'.id','Index '+x.id+' ≠ ID v souboru '+g.data.id);
 else if(t=='event'&&vd(g.data.date)&&+g.data.date.slice(0,4)!=d.year)add(r,'ERROR','INDEX_YEAR_MISMATCH',j,'Rok akce ≠ year indexu')}}})}
@@ -63,7 +62,7 @@ else if(k=='status'){chk(r,d,{schema_version:'pi',updated_at:'ns',workspace:'ns'
 if(T.ns(d.updated_at)&&!vd(d.updated_at))add(r,'ERROR','INVALID_DATE','updated_at','Formát YYYY-MM-DD');if(d.production_import===true)add(r,'ERROR','PRODUCTION_IMPORT','production_import','Musí být false');
 if(T.o(d.counts))chk(r,d.counts,{bands:'i',venues:'i',events:'i',tours:'i',sources:'i'},'counts');if(T.o(d.next_ids))chk(r,d.next_ids,{band:'id',venue:'id',event:'id',tour:'id'},'next_ids');
 if(T.a(d.branches))d.branches.forEach((b,i)=>{const j='branches['+i+']';if(T.o(b))chk(r,b,{id:'ns',root:'o',tour_id:'sn',status:'ns',requested_depth:'pi',last_checkpoint:'ns',next_step:'ns',open_questions:'as'},j);if(b&&T.o(b.root))chk(r,b.root,{type:'ns',id:'id',name:'ns'},j+'.root')})}}
-if(!ex){
+{
 for(const t in ents)for(const id in ents[t]){const r=ents[t][id],d=r.data,n=cnt[r.path]||0;if(!n)add(r,'ERROR','NOT_INDEXED','id','Profil není v žádném indexu');else if(n>1)add(r,'ERROR','MULTI_INDEXED','id','Profil je v indexech '+n+'×')}
 const used=new Set,tourOf={};Object.values(tmap).forEach(({t})=>T.as(t.stops)&&t.stops.forEach(s=>(tourOf[s]=tourOf[s]||[]).push(t.id)));
 for(const id in ents.event){const r=ents.event[id],d=r.data;
