@@ -1,0 +1,81 @@
+{
+  "type": "event",
+  "id": "000025",
+  "key": "event-baby-secondhand-upside-down-jesenik-2015-06-06",
+  "tour_id": null,
+  "name": "Baby Secondhand, Upside Down!cz",
+  "event_type": "concert",
+  "date": "2015-06-06",
+  "date_from": "2015-06-06",
+  "date_to": "2015-06-06",
+  "city": "Jeseník",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": null,
+  "venue_key": null,
+  "price": null,
+  "time_start": "21:20",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2015-06-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000025",
+      "band_key": "band-upside-down-cz",
+      "name": "Upside Down!cz",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2015-06-06",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    }
+  ],
+  "description": {
+    "period": "2015-06-06",
+    "text": "Bandzone eviduje koncert Baby Secondhand a Upside Down!cz v Jeseníku v sobotu 6. 6. 2015 se začátkem ve 21:20, ale akci výslovně označuje jako Zrušeno. Konkrétní venue není v záznamu uvedeno a nelze je bezpečně doplnit."
+  },
+  "urls": [
+    {
+      "type": "bandzone_event",
+      "url": "https://bandzone.cz/koncert/368856-2015-06-06-babysecondhand-jesenik"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bandzone.cz/koncert/368856-2015-06-06-babysecondhand-jesenik",
+      "note": "Bandzone uvádí město Jeseník, datum 6. 6. 2015, čas 21:20, účinkující Baby Secondhand a Upside Down!cz a stav Zrušeno; místo konání není specifikováno.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "city",
+        "time_start",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "cancelled",
+  "status": "active",
+  "confidence": 0.99,
+  "verification_level": "explicit_cancelled_bandzone_event",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Akce je vedena jako zrušená; nepřevádět účast kapel na confirmed_performed.",
+    "Venue zůstává null, protože Bandzone uvádí pouze město Jeseník."
+  ]
+}
