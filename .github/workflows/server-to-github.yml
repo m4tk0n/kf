@@ -12,21 +12,16 @@ concurrency:
 
 jobs:
   import:
-    name: Import eligible source files from the live server
+    name: Import only changed source files from the live server
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout main
+      - name: Checkout latest main
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
 
-      - name: Install lftp
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y lftp
-
-      - name: Download source files from FTP without changing the server
+      - name: Compare FTP file metadata and download only differences
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
@@ -39,114 +34,181 @@ jobs:
           : "${FTP_USERNAME:?Missing GitHub Secret FTP_USERNAME}"
           : "${FTP_PASSWORD:?Missing GitHub Secret FTP_PASSWORD}"
           : "${FTP_REMOTE_DIR:?Missing GitHub Secret FTP_REMOTE_DIR}"
-          export FTP_PORT="${FTP_PORT:-21}"
-          mkdir -p /tmp/kf-server-import
 
           python3 - <<'PY'
+          import ftplib
+          import hashlib
           import os
+          import re
+          import subprocess
+          from datetime import datetime, timezone
 
-          def q(value):
-              if "\n" in value or "\r" in value:
-                  raise SystemExit("FTP settings must not contain newlines")
-              return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+          host = os.environ["FTP_SERVER"]
+          username = os.environ["FTP_USERNAME"]
+          password = os.environ["FTP_PASSWORD"]
+          port = int(os.environ.get("FTP_PORT") or "21")
+          root = os.environ["FTP_REMOTE_DIR"].strip("/")
 
-          remote = os.environ["FTP_REMOTE_DIR"].rstrip("/") + "/"
-          commands = [
-              "set cmd:fail-exit yes",
-              "set net:max-retries 2",
-              "set net:timeout 30",
-              "set ftp:passive-mode yes",
-              f"open -p {q(os.environ['FTP_PORT'])} {q(os.environ['FTP_SERVER'])}",
-              f"user {q(os.environ['FTP_USERNAME'])} {q(os.environ['FTP_PASSWORD'])}",
-              # Download only. No server-side write, rename or delete command.
-              "mirror --verbose --parallel=2 "
-              "--exclude-glob .git --exclude-glob '.git/**' "
-              "--exclude-glob .github --exclude-glob '.github/**' "
-              "--exclude-glob .env --exclude-glob '.env.*' "
-              "--exclude-glob data --exclude-glob 'data/**' "
-              "--exclude-glob cache --exclude-glob 'cache/**' "
-              "--exclude-glob img --exclude-glob 'img/**' "
-              "--exclude-glob uploads --exclude-glob 'uploads/**' "
-              "--exclude-glob logs --exclude-glob 'logs/**' "
-              "--exclude-glob tmp --exclude-glob 'tmp/**' "
-              "--exclude-glob ai-backups --exclude-glob 'ai-backups/**' "
-              "--exclude-glob 'ai/copy/**' "
-              "--exclude-glob .ftp-deploy-sync-state.json "
-              f"{q(remote)} {q('/tmp/kf-server-import')}",
-              "bye",
-          ]
-          with open("/tmp/kf-server-import.lftp", "w", encoding="utf-8") as f:
-              f.write("\n".join(commands) + "\n")
+          excluded = (
+              ".git", ".github", ".env", "data", "cache", "img",
+              "uploads", "logs", "tmp", "ai-backups",
+              ".ftp-deploy-sync-state.json", ".kf-deploy-state.txt",
+              "ai/copy",
+          )
+          allowed = (
+              ".php", ".js", ".css", ".html", ".htm", ".json", ".md",
+              ".txt", ".sql", ".xml", ".svg", ".yml", ".yaml", ".ini",
+              ".htaccess", ".gitignore", ".example",
+          )
+
+          def eligible(path):
+              if any(path == item or path.startswith(item + "/") for item in excluded):
+                  return False
+              name = path.rsplit("/", 1)[-1]
+              return name in (".htaccess", ".gitignore") or path.endswith(allowed)
+
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+
+          tracked = set(
+              p for p in git("ls-files", "-z").decode("utf-8", "surrogateescape").split("\0")
+              if p and eligible(p)
+          )
+
+          ftp = ftplib.FTP()
+          ftp.connect(host, port, timeout=40)
+          ftp.login(username, password)
+          ftp.set_pasv(True)
+          if root:
+              ftp.cwd("/" + root)
+
+          remote_files = {}
+          def walk(directory=""):
+              listing = ftp.mlsd(directory or ".")
+              for name, facts in listing:
+                  if name in (".", ".."):
+                      continue
+                  rel = "/".join(part for part in (directory, name) if part)
+                  kind = facts.get("type", "")
+                  if kind == "dir":
+                      if not any(rel == x or rel.startswith(x + "/") for x in excluded):
+                          walk(rel)
+                  elif kind == "file" and eligible(rel):
+                      remote_files[rel] = facts
+
+          try:
+              walk()
+              hash_supported = False
+              try:
+                  ftp.sendcmd("OPTS HASH SHA-256")
+                  hash_supported = True
+              except ftplib.all_errors:
+                  try:
+                      ftp.sendcmd("OPTS HASH SHA-1")
+                      hash_supported = True
+                  except ftplib.all_errors:
+                      pass
+
+              def remote_hash(path):
+                  if not hash_supported:
+                      return None
+                  try:
+                      response = ftp.sendcmd("HASH " + path)
+                  except ftplib.all_errors:
+                      return None
+                  match = re.search(r"(?i)\b([0-9a-f]{40}|[0-9a-f]{64})\b", response)
+                  return match.group(1).lower() if match else None
+
+              changed = []
+              deleted = sorted(tracked - set(remote_files))
+
+              for path, facts in sorted(remote_files.items()):
+                  local_exists = os.path.isfile(path)
+                  if not local_exists:
+                      changed.append(path)
+                      continue
+
+                  remote_size = int(facts.get("size", "-1"))
+                  local_size = os.path.getsize(path)
+                  if remote_size >= 0 and remote_size != local_size:
+                      changed.append(path)
+                      continue
+
+                  server_digest = remote_hash(path)
+                  if server_digest:
+                      with open(path, "rb") as f:
+                          local_data = f.read()
+                      local_sha256 = hashlib.sha256(local_data).hexdigest()
+                      local_sha1 = hashlib.sha1(local_data).hexdigest()
+                      if server_digest not in (local_sha256, local_sha1):
+                          changed.append(path)
+                      continue
+
+                  # Fallback for FTP servers without HASH support:
+                  # compare server modification time with the last Git commit.
+                  modify = facts.get("modify")
+                  if modify:
+                      server_time = datetime.strptime(
+                          modify[:14], "%Y%m%d%H%M%S"
+                      ).replace(tzinfo=timezone.utc).timestamp()
+                      last_commit = int(git(
+                          "log", "-1", "--format=%ct", "--", path
+                      ).decode().strip() or "0")
+                      if server_time > last_commit + 1:
+                          changed.append(path)
+
+              for path in changed:
+                  os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+                  with open(path, "wb") as out:
+                      ftp.retrbinary("RETR " + path, out.write)
+                  print("Downloaded changed file:", path)
+
+              for path in deleted:
+                  subprocess.run(["git", "rm", "-f", "--", path], check=True)
+                  print("Removed file deleted on server:", path)
+
+              for path in changed:
+                  subprocess.run(["git", "add", "--", path], check=True)
+
+              print("Remote eligible files:", len(remote_files))
+              print("Downloaded changed/new files:", len(changed))
+              print("Removed deleted files:", len(deleted))
+              if not changed and not deleted:
+                  print("No file differences. Nothing to commit.")
+          finally:
+              try:
+                  ftp.quit()
+              except ftplib.all_errors:
+                  ftp.close()
           PY
 
-          lftp -f /tmp/kf-server-import.lftp
-          rm -f /tmp/kf-server-import.lftp
-
-      - name: Apply server files without deleting GitHub files
+      - name: Commit and push only changed paths
         run: |
           set -euo pipefail
-          imported=0
-
-          while IFS= read -r -d '' file; do
-            relative="${file#/tmp/kf-server-import/}"
-
-            # Defense in depth: only source/documentation text formats are imported.
-            case "$relative" in
-              .env|.env.*|.git|.git/*|.github|.github/*| \
-              data|data/*|cache|cache/*|img|img/*|uploads|uploads/*| \
-              logs|logs/*|tmp|tmp/*|ai-backups|ai-backups/*| \
-              ai/copy|ai/copy/*|.ftp-deploy-sync-state.json)
-                continue
-                ;;
-            esac
-
-            case "$relative" in
-              *.php|*.js|*.css|*.html|*.htm|*.json|*.md|*.txt|*.sql|*.xml|*.svg|*.yml|*.yaml|*.ini|*.htaccess|*.gitignore|*.example)
-                ;;
-              *)
-                continue
-                ;;
-            esac
-
-            mkdir -p "$(dirname "$relative")"
-            cp -- "$file" "$relative"
-            git add -- "$relative"
-            imported=$((imported + 1))
-          done < <(find /tmp/kf-server-import -type f -print0)
-
-          if [ "$imported" -eq 0 ]; then
-            echo "No eligible source files were downloaded; nothing to commit."
-            exit 0
-          fi
-
           if git diff --cached --quiet; then
-            echo "Server source files are already identical to GitHub."
+            echo "No server changes to commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git status --short
-          git commit -m "Import source changes from live server"
+          git commit -m "Import changed source files from live server"
 
-          # The FTP download can take long enough for GitHub main to advance.
-          # Rebase on the latest main before each push instead of losing the
-          # server import to a non-fast-forward race. Conflicts stop safely.
+          # Serialize imports and safely rebase if main advanced meanwhile.
           for attempt in 1 2 3 4 5; do
-            echo "Synchronizing with latest main (attempt $attempt/5)..."
             git fetch origin main
             if ! git rebase origin/main; then
               echo "::error::Server import conflicts with newer GitHub changes. No force-push was attempted."
               git rebase --abort || true
               exit 1
             fi
-
             if git push origin HEAD:main; then
-              echo "Server changes imported successfully."
+              echo "Changed server files imported successfully."
               exit 0
             fi
             sleep "$attempt"
           done
 
-          echo "::error::Could not push server changes after five synchronization attempts."
+          echo "::error::Could not push server changes after five attempts."
           exit 1
