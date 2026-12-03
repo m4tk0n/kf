@@ -1,0 +1,91 @@
+{
+  "type": "event",
+  "id": "000020",
+  "key": "event-baby-secondhand-cheers-tragedis-plzen-2017-10-28",
+  "tour_id": null,
+  "name": "Baby Secondhand, Cheers!, Tragedis",
+  "event_type": "concert",
+  "date": "2017-10-28",
+  "date_from": "2017-10-28",
+  "date_to": "2017-10-28",
+  "city": "Plzeň",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000016",
+  "venue_key": "venue-divadlo-pod-lampou-plzen",
+  "price": "100 Kč",
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000013",
+      "band_key": "band-baby-secondhand-cz",
+      "name": "Baby Secondhand",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2017-10-28",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000020",
+      "band_key": "band-cheers-cz",
+      "name": "Cheers!",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 2,
+      "day": "2017-10-28",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    },
+    {
+      "id": "000005",
+      "band_key": "band-tragedis-cz",
+      "name": "Tragedis",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 3,
+      "day": "2017-10-28",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2017-10-28",
+    "text": "Archiv Plzeňské hudby uvádí koncert Baby Secondhand, Cheers! a Tragedis v Divadle pod lampou od 20:00. Uvedené vstupné činilo 100 Kč."
+  },
+  "urls": [
+    {
+      "type": "concert_archive",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6181"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=6181",
+      "note": "Archiv odehraných koncertů Baby Secondhand uvádí datum, celý line-up, místo, čas a vstupné.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "price",
+        "bands"
+      ]
+    }
+  ],
+  "event_status": "confirmed_performed",
+  "status": "active",
+  "confidence": 0.94,
+  "verification_level": "secondary_performed_concert_archive",
+  "checked_at": "2026-12-03",
+  "notes": []
+}
