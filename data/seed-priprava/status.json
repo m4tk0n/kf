@@ -13,7 +13,7 @@
     "topic": "Koncertní historie Baby Secondhand a navazující síť kapel, festivalů, akcí a míst",
     "status": "active",
     "max_depth": 5,
-    "last_checkpoint": "Dokončena a propojena pětice zastávek turné Tak na co čekáš? Tour 2022. V indexu data/seed-priprava/json/index/indext.json je nový záznam turné ID 000002 se zastávkami event 000031–000035; všech pět eventů má tour_id 000002. Samostatný soubor /tour/_tour.json nebyl vytvořen.",
+    "last_checkpoint": "Pokračování přes Moral Hangover: Kolín 25.3.2022 (event 000036), dále Vegalité Brno 16.9.2022 (event 000037) a křest EP Mizérie 5.4.2024 (event 000038). Doplněny profily Moral Hangover, Tvoi! Postoi!, Altercation a Interpunkce a venue BAR Pod Hodinama + Vegalité.",
     "completed_steps": [
       "Založen úplný profil Baby Secondhand a doložena diskografie, historie a koncertní premiéra 14.2.2014.",
       "Založeny profily Degradace, Bulbulators, The Adicts a Zóna A podle line-upů akcí z roku 2014.",
@@ -48,9 +48,14 @@
       "Založen profil Píchlá duše (000037), punkové kapely z Českých Budějovic, včetně vydání Restart (2019), Možnost volby (2021) a LIVE 2022 (2023).",
       "Založen profil Klubu Oko v Havlíčkově Brodě (venue 000023) s adresou a GPS.",
       "Zapsána zastávka Tak na co čekáš? Tour 2022 v Havlíčkově Brodě dne 1.4.2022 (event 000035), potvrzená městským programem a archivem Švindl.",
-      "Založen záznam Tak na co čekáš? Tour 2022 (tour 000002) v jediném souboru data/seed-priprava/json/index/indext.json; zastávky tvoří eventy 000031–000035. Všech pět eventů má tour_id 000002. Samostatný /tour/_tour.json se nepoužívá."
+      "Založen záznam Tak na co čekáš? Tour 2022 (tour 000002) v jediném souboru data/seed-priprava/json/index/indext.json; zastávky tvoří eventy 000031–000035. Všech pět eventů má tour_id 000002. Samostatný /tour/_tour.json se nepoužívá.",
+      "Zapsána PUNK ROCK SHOW v Kolíně 25.3.2022 jako event 000036 v BARu Pod Hodinama (venue 000024); archiv proběhlých akcí a archiv Švindl potvrzují datum, místo, začátek 19:00, vstupné 150 Kč a sedm účinkujících.",
+      "Založen profil Moral Hangover (band 000038), brněnské hardcore-punkové kapely; doplněna ověřitelná diskografie a zdroje, přesný rok vzniku ponechán neznámý.",
+      "Založen profil BAR Pod Hodinama v Kolíně (venue 000024) s adresou a GPS.",
+      "Založeny profily Tvoi! Postoi! (000039, SK), Altercation (000040, CZ) a Interpunkce (000041, CZ) z koncertních line-upů Moral Hangover.",
+      "Založeno venue Vegalité v Brně (000025) a zapsány dvě další akce Moral Hangover: 16.9.2022 (event 000037) a křest EP Mizérie 5.4.2024 (event 000038)."
     ],
-    "next_step": "Ověřit a zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 s Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77 a Moral Hangover. Vyřešit kolizi Mělník/Litvínov 19.3.2022. Poté pokračovat v neuzavřených přímých koncertech Baby Secondhand (2019–2024) a rozvíjet další CZ/SK kapely do 5 hran.",
+    "next_step": "Pokračovat koncertní historií Moral Hangover a nově objevených prioritních kapel do 5 hran. Nejbližší doložená větev: Moral Hangover + Interpunkce + Altercation 18.7.2023 na Stalinu Letná; ověřit plný program, konkrétní místo a další české kapely. Poté projít archiv Vegalité a Bandzone Moral Hangover pro další doložené akce. Neuzavřené přímé koncerty Baby Secondhand ponechat ve frontě.",
     "open_questions": [
       "19.3.2022: Kolize místa. Detailní stránka Darkzin a archivy Bez Šance + Blank Out uvádějí Litvínov, Hudební klub Ponorka; Bandzone archiv Švindl uvádí Mělník, Stará mydlárna. Litvínov je zapsán jako event 000033 podle detailního záznamu a dvou nezávislých kapelních archivů. Mělník zůstává nevyřešený a není evidován jako druhá potvrzená akce.",
       "25.3.2022: PUNK ROCK SHOW, BAR Pod Hodinama, Kolín; archiv Švindl uvádí Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77 a Moral Hangover. Ověřit, zda šlo o samostatnou akci mimo hlavní turné, úplný line-up a profily nových českých/slovenských kapel.",
@@ -63,22 +68,33 @@
       "28.10.2023: Blackout Vol. 3, KC Jitka, Jindřichův Hradec; ověřit úplný line-up a účast Baby Secondhand.",
       "21.6.2024: SOS Fest IX, areál WooX/Moravolen, Jeseník; oficiální městský zdroj uvádí Baby Secondhand na hlavní scéně, doplnit celý program a festivalové místo.",
       "Zbývá deduplikovaný průchod všech 56 záznamů Bandzone Baby Secondhand proti Festivaly.eu, Plzeňské hudbě a archivům pořadatelů.",
-      "Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní archivy nových prioritních CZ/SK kapel do 5 hran; zahraniční účinkující nerekurzovat."
+      "Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní archivy nových prioritních CZ/SK kapel do 5 hran; zahraniční účinkující nerekurzovat.",
+      "Moral Hangover: pokračovat deduplikovaným průchodem koncertního archivu 2015–2026. Potvrzeny zatím Kolín 25.3.2022, Vegalité 16.9.2022, Sonic Riot/Stalin Letná 18.7.2023 (čeká na zápis) a Vegalité 5.4.2024. Zjistit další akce a kompletní line-upy.",
+      "18.7.2023: Sonic Riot, Stalin Letná, Praha – oficiální stránka potvrzuje Moral Hangover, Prime Regime (CO), Eastern Syndrome (DE), Slavery a afterparty Ravedigger. Založit venue a event po ověření přesného prostoru a role afterparty.",
+      "26.11.2021: Baby Secondhand + Garage Rattlesnakes, Divadlo pod lampou. Festivaly.eu zobrazuje status „Aufgelöst“; význam štítku a skutečné odehrání ověřit nezávislým zdrojem.",
+      "23.–25.7.2021: Bez Šance Fest VII, Hospůdka U Pavla. Účast Baby Secondhand a úplný line-up vyžadují další ověření.",
+      "5.–7.8.2021: Keltská Noc, Harrachov. Baby Secondhand jsou potvrzeni v line-upu; ověřit přesný čas setu a celý program. Nezakládat profil Horkýže Slíže.",
+      "29.10.2021: Rock In Brünn Halloween – dohledat post-event potvrzení.",
+      "27.6.2019: Za Koule Punk Fest, Modrá Vopice – doplnit chybějící profily a zapsat kompletní event po ověření.",
+      "7.12.2019: Kids and Heroes Punkrock X-Mas, Storm Club Praha – ověřit účast Baby Secondhand.",
+      "28.10.2023: Blackout Vol. 3, KC Jitka, Jindřichův Hradec – ověřit úplný line-up a účast Baby Secondhand.",
+      "21.6.2024: SOS Fest IX, areál WooX/Moravolen, Jeseník – ověřit celý program a přesné místo.",
+      "Dokončit deduplikovaný průchod všech 56 koncertních záznamů Baby Secondhand proti Bandzone, Festivaly.eu, Plzeňské hudbě a archivům pořadatelů."
     ]
   },
-  "last_completed": "Dokončena a propojena pětice zastávek turné Tak na co čekáš? Tour 2022 (eventy 000031–000035); záznam turné 000002 je v jediném indexu indext.json a všechny zastávky mají tour_id 000002. Rozšířena výzkumná hloubka aktivní větve na 5 hran. Nic nebylo importováno do produkce.",
-  "next_step": "Ověřit a zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 s Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77 a Moral Hangover. Vyřešit kolizi Mělník/Litvínov 19.3.2022. Poté pokračovat v neuzavřených přímých koncertech Baby Secondhand (2019–2024) a rozvíjet další CZ/SK kapely do 5 hran.",
+  "last_completed": "Přidány tři další akce větve Moral Hangover a nové profily kapel/míst; PUNK ROCK SHOW Kolín 25.3.2022 zapsána jako event 000036. Výzkum pokračuje do hloubky 5 hran. Produkční import neproveden.",
+  "next_step": "Pokračovat koncertní historií Moral Hangover a nově objevených prioritních kapel do 5 hran. Nejbližší doložená větev: Moral Hangover + Interpunkce + Altercation 18.7.2023 na Stalinu Letná; ověřit plný program, konkrétní místo a další české kapely. Poté projít archiv Vegalité a Bandzone Moral Hangover pro další doložené akce. Neuzavřené přímé koncerty Baby Secondhand ponechat ve frontě.",
   "counts": {
-    "bands": 37,
-    "venues": 23,
-    "events": 35,
+    "bands": 41,
+    "venues": 25,
+    "events": 38,
     "tours": 2,
-    "sources": 110
+    "sources": 119
   },
   "next_ids": {
-    "band": "000038",
-    "venue": "000024",
-    "event": "000036",
+    "band": "000042",
+    "venue": "000026",
+    "event": "000039",
     "tour": "000003"
   },
   "production_import": false,
@@ -156,7 +172,7 @@
       "topic": "Koncertní historie Baby Secondhand a navazující síť kapel, festivalů, akcí a míst",
       "status": "active",
       "max_depth": 5,
-      "last_checkpoint": "Dokončena a propojena pětice zastávek turné Tak na co čekáš? Tour 2022. V indexu data/seed-priprava/json/index/indext.json je nový záznam turné ID 000002 se zastávkami event 000031–000035; všech pět eventů má tour_id 000002. Samostatný soubor /tour/_tour.json nebyl vytvořen.",
+      "last_checkpoint": "Pokračování přes Moral Hangover: Kolín 25.3.2022 (event 000036), dále Vegalité Brno 16.9.2022 (event 000037) a křest EP Mizérie 5.4.2024 (event 000038). Doplněny profily Moral Hangover, Tvoi! Postoi!, Altercation a Interpunkce a venue BAR Pod Hodinama + Vegalité.",
       "completed_steps": [
         "Založen úplný profil Baby Secondhand a doložena diskografie, historie a koncertní premiéra 14.2.2014.",
         "Založeny profily Degradace, Bulbulators, The Adicts a Zóna A podle line-upů akcí z roku 2014.",
@@ -187,9 +203,14 @@
         "Založen profil Píchlá duše (000037), punkové kapely z Českých Budějovic, včetně vydání Restart (2019), Možnost volby (2021) a LIVE 2022 (2023).",
         "Založen profil Klubu Oko v Havlíčkově Brodě (venue 000023) s adresou a GPS.",
         "Zapsána zastávka Tak na co čekáš? Tour 2022 v Havlíčkově Brodě dne 1.4.2022 (event 000035), potvrzená městským programem a archivem Švindl.",
-        "Založen záznam Tak na co čekáš? Tour 2022 (tour 000002) v jediném souboru data/seed-priprava/json/index/indext.json; zastávky tvoří eventy 000031–000035. Všech pět eventů má tour_id 000002. Samostatný /tour/_tour.json se nepoužívá."
+        "Založen záznam Tak na co čekáš? Tour 2022 (tour 000002) v jediném souboru data/seed-priprava/json/index/indext.json; zastávky tvoří eventy 000031–000035. Všech pět eventů má tour_id 000002. Samostatný /tour/_tour.json se nepoužívá.",
+        "Zapsána PUNK ROCK SHOW v Kolíně 25.3.2022 jako event 000036 v BARu Pod Hodinama (venue 000024); archiv proběhlých akcí a archiv Švindl potvrzují datum, místo, začátek 19:00, vstupné 150 Kč a sedm účinkujících.",
+        "Založen profil Moral Hangover (band 000038), brněnské hardcore-punkové kapely; doplněna ověřitelná diskografie a zdroje, přesný rok vzniku ponechán neznámý.",
+        "Založen profil BAR Pod Hodinama v Kolíně (venue 000024) s adresou a GPS.",
+        "Založeny profily Tvoi! Postoi! (000039, SK), Altercation (000040, CZ) a Interpunkce (000041, CZ) z koncertních line-upů Moral Hangover.",
+        "Založeno venue Vegalité v Brně (000025) a zapsány dvě další akce Moral Hangover: 16.9.2022 (event 000037) a křest EP Mizérie 5.4.2024 (event 000038)."
       ],
-      "next_step": "Ověřit a zapsat PUNK ROCK SHOW v Kolíně 25.3.2022 s Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77 a Moral Hangover. Vyřešit kolizi Mělník/Litvínov 19.3.2022. Poté pokračovat v neuzavřených přímých koncertech Baby Secondhand (2019–2024) a rozvíjet další CZ/SK kapely do 5 hran.",
+      "next_step": "Pokračovat koncertní historií Moral Hangover a nově objevených prioritních kapel do 5 hran. Nejbližší doložená větev: Moral Hangover + Interpunkce + Altercation 18.7.2023 na Stalinu Letná; ověřit plný program, konkrétní místo a další české kapely. Poté projít archiv Vegalité a Bandzone Moral Hangover pro další doložené akce. Neuzavřené přímé koncerty Baby Secondhand ponechat ve frontě.",
       "open_questions": [
         "19.3.2022: Kolize místa. Detailní stránka Darkzin a archivy Bez Šance + Blank Out uvádějí Litvínov, Hudební klub Ponorka; Bandzone archiv Švindl uvádí Mělník, Stará mydlárna. Litvínov je zapsán jako event 000033 podle detailního záznamu a dvou nezávislých kapelních archivů. Mělník zůstává nevyřešený a není evidován jako druhá potvrzená akce.",
         "25.3.2022: PUNK ROCK SHOW, BAR Pod Hodinama, Kolín; archiv Švindl uvádí Blank Out, Nasty Pack (DE), No More Hiroshima, Bez Šance, Tom77 a Moral Hangover. Ověřit, zda šlo o samostatnou akci mimo hlavní turné, úplný line-up a profily nových českých/slovenských kapel.",
@@ -202,7 +223,18 @@
         "28.10.2023: Blackout Vol. 3, KC Jitka, Jindřichův Hradec; ověřit úplný line-up a účast Baby Secondhand.",
         "21.6.2024: SOS Fest IX, areál WooX/Moravolen, Jeseník; oficiální městský zdroj uvádí Baby Secondhand na hlavní scéně, doplnit celý program a festivalové místo.",
         "Zbývá deduplikovaný průchod všech 56 záznamů Bandzone Baby Secondhand proti Festivaly.eu, Plzeňské hudbě a archivům pořadatelů.",
-        "Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní archivy nových prioritních CZ/SK kapel do 5 hran; zahraniční účinkující nerekurzovat."
+        "Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní archivy nových prioritních CZ/SK kapel do 5 hran; zahraniční účinkující nerekurzovat.",
+        "Moral Hangover: pokračovat deduplikovaným průchodem koncertního archivu 2015–2026. Potvrzeny zatím Kolín 25.3.2022, Vegalité 16.9.2022, Sonic Riot/Stalin Letná 18.7.2023 (čeká na zápis) a Vegalité 5.4.2024. Zjistit další akce a kompletní line-upy.",
+        "18.7.2023: Sonic Riot, Stalin Letná, Praha – oficiální stránka potvrzuje Moral Hangover, Prime Regime (CO), Eastern Syndrome (DE), Slavery a afterparty Ravedigger. Založit venue a event po ověření přesného prostoru a role afterparty.",
+        "26.11.2021: Baby Secondhand + Garage Rattlesnakes, Divadlo pod lampou. Festivaly.eu zobrazuje status „Aufgelöst“; význam štítku a skutečné odehrání ověřit nezávislým zdrojem.",
+        "23.–25.7.2021: Bez Šance Fest VII, Hospůdka U Pavla. Účast Baby Secondhand a úplný line-up vyžadují další ověření.",
+        "5.–7.8.2021: Keltská Noc, Harrachov. Baby Secondhand jsou potvrzeni v line-upu; ověřit přesný čas setu a celý program. Nezakládat profil Horkýže Slíže.",
+        "29.10.2021: Rock In Brünn Halloween – dohledat post-event potvrzení.",
+        "27.6.2019: Za Koule Punk Fest, Modrá Vopice – doplnit chybějící profily a zapsat kompletní event po ověření.",
+        "7.12.2019: Kids and Heroes Punkrock X-Mas, Storm Club Praha – ověřit účast Baby Secondhand.",
+        "28.10.2023: Blackout Vol. 3, KC Jitka, Jindřichův Hradec – ověřit úplný line-up a účast Baby Secondhand.",
+        "21.6.2024: SOS Fest IX, areál WooX/Moravolen, Jeseník – ověřit celý program a přesné místo.",
+        "Dokončit deduplikovaný průchod všech 56 koncertních záznamů Baby Secondhand proti Bandzone, Festivaly.eu, Plzeňské hudbě a archivům pořadatelů."
       ]
     }
   ],
