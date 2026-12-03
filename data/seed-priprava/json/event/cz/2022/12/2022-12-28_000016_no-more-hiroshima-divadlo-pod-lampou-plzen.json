@@ -1,0 +1,58 @@
+{
+  "type": "event",
+  "id": "000016",
+  "title": "No More Hiroshima – koncert v Divadle pod lampou",
+  "date": "2022-12-28",
+  "start_date": "2022-12-28",
+  "end_date": "2022-12-28",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000015",
+  "venue_name": "Divadlo pod lampou",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
+  "price": "250 Kč předprodej / 300 Kč na místě",
+  "lineup": [
+    {
+      "band_id": null,
+      "name": "Budulínek",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000003",
+      "name": "No More Hiroshima",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": null,
+      "name": "Stav beztíže",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Regionální archiv odehraných koncertů uvádí všechny tři kapely, začátek ve 20:00 a cenu vstupného. Profily Budulínka a Stav beztíže nejsou v této větvi zakládány, protože jde o čtvrtou hranu od kořene.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=8910",
+      "note": "Profil No More Hiroshima uvádí odehraný koncert 28. 12. 2022 v Divadle pod lampou s Budulínkem a Stavem beztíže, začátek 20:00 a cenu 250/300 Kč."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=9121",
+      "note": "Profil Stav beztíže nezávisle potvrzuje stejný line-up, datum, venue a čas."
+    },
+    {
+      "url": "https://podlampou.cz/about/",
+      "note": "Oficiální profil Divadla pod lampou potvrzuje identitu klubu a jeho adresu Havířská 11, Plzeň."
+    }
+  ]
+}
