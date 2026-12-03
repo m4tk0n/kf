@@ -1,0 +1,63 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-17-let-azylu-liberec-2026",
+    "url": "https://crum-pit.blogspot.com/",
+    "domain": "crum-pit.blogspot.com",
+    "title": "17 let pivního baru Azyl – post-event report",
+    "source_type": "event_report",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-17-let-azylu-liberec-2026-08-29",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;bands;event_status",
+        "evidence": "Report z 1.9.2026 popisuje akci 17 let Azylu, datum, pět vystoupení a jejich pořadí; autor potvrzuje Léthé, Kibera, RozpoR, Interpunkce a zmiňuje ZVLN jako poslední kapelu."
+      },
+      {
+        "entity_key": "venue-azyl-pivni-bar-liberec",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Report popisuje koncerty v Pivním baru Azyl, komunitní zahradě LIAS a ulici Široká."
+      },
+      {
+        "entity_key": "band-lethe-emo-crust-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Léthé vystoupila jako první na venkovní stagi od 18:00."
+      },
+      {
+        "entity_key": "band-kibera-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Report popisuje vystoupení Kibery."
+      },
+      {
+        "entity_key": "band-rozpor-sk",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Report potvrzuje vystoupení RozpoR jako třetí kapely."
+      },
+      {
+        "entity_key": "band-interpunkce-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Report potvrzuje vystoupení Interpunkce na vnitřní stagi."
+      },
+      {
+        "entity_key": "band-zvln-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Report uvádí ZVLN jako poslední kapelu; pořadatel potvrzuje, že všech pět kapel vystoupilo."
+      },
+      {
+        "entity_key": "band-nummer-zwei-cz",
+        "entity_type": "band",
+        "field_name": "announced_participation",
+        "evidence": "Vikendo uvádí Nummer Zwei v původním programu, ale post-event report ji nejmenuje a pořadatel děkuje pěti kapelám. Skutečná neúčast není výslovně potvrzena."
+      }
+    ],
+    "notes": "Původní program a kompletní oznámený line-up: https://vikendo.cz/events/17-let-azylu-aneb-mejdan-roku-v-azylaku ; pořadatelův příspěvek z 31.8.2026: https://www.restaurants10.com/CZ/Liberec/579654755528867/Azyl-Pivni-Bar."
+  }
+]
