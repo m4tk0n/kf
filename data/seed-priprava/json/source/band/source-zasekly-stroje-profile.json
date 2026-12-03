@@ -1,0 +1,30 @@
+{
+  "type": "band",
+  "title": "Zaseklý stroje – profil a diskografie",
+  "url": "https://bandzone.cz/zs?at=gig&gy=2026",
+  "domain": "bandzone.cz",
+  "reliability": "secondary",
+  "note": "Profil uvádí Příbram, thrash-punkový žánr, nahrávky z let 2022–2025 a koncertní činnost v roce 2026.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000010",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "genres",
+        "description",
+        "discography",
+        "status"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000009",
+      "fields": [
+        "lineup"
+      ]
+    }
+  ]
+}
