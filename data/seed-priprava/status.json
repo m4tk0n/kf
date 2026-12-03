@@ -13,7 +13,7 @@
     "topic": "Koncertní historie slovenské oi!/hardcore-punkové kapely RozpoR z Bratislavy a navazující síť českých a slovenských kapel, akcí a míst",
     "status": "active",
     "max_depth": 5,
-    "last_checkpoint": "Strukturální oprava seedu: 71 nových profilů přesunuto z chybných složek podle země do požadovaných složek podle počátečního písmene; všech 89 indexů kapel znovu sestaveno z reálných profilových souborů. ID a počty beze změny.",
+    "last_checkpoint": "Přidány dvě trenčínské benefiční události na 5. 12. 2026 a profil místa Klub Lúč (000033). Původní Mikulášsky benefit pre ultras Ľvov (000049) je cancelled; důvod není v archivu uveden. Nový Mikulášsky benefit pre kamarátov z Ľvova (000050) je veden samostatně jako announced, se sedmičlennou sestavou. Přímá náhradní vazba není pořadatelem výslovně potvrzena; stejný termín a místo jsou doloženy profilem klubu.",
     "completed_steps": [
       "Provedena kontrola slovenského indexu kapel s počátečním písmenem R; RozpoR v něm dosud nebyl evidován. Přiděleno ID 000071.",
       "Založen úplný profil RozpoR včetně historie, žánrů, aliasů, kontaktů, diskografie osmi vydání a zdrojových vazeb.",
@@ -62,23 +62,25 @@
       "Pohoda 2026 doplněna o dalších 10 zahraničních účinkujících: Fat Dog (000175), Baxter Dury (000176), Lykke Li (000177), Denzel Curry (000178), Fanfare Ciocărlia (000179), Annie & The Caldwells (000180), Adrian Quesada’s Trio Asesino (000181), Tautumeitas (000182), The Sophs (000183) a Pistamashina (000184). Založeny profily, source záznamy, indexy a eventové vazby; zahraniční kapely se nerekurzují.",
       "Pohoda 2026 rozšířena o 23 zahraničních účinkujících (ID 000185–000207) a opraveny sobotní časy Stroon/Vesnu. Daria Kolosova (000197) označena cancelled: pořadatel oznámil zdravotní důvody; sim0ne převzala její slot 00:15–02:00 a Miklei byla přidána 02:00–04:00. Profily, source záznamy, indexy a eventové vazby aktualizovány.",
       "Pohoda 2026 doplněna o MC FAVA (000208; host), Ještě jsme se nedohodli (000209; koncert pro Lenku Zogatovou), Denis Bango hrá Fvck_Kvlt (000210; samostatný klavírní koncert místo nesprávného obecného záznamu FVCK_KvLT) a Emma-Jean Thackray (000211).",
-      "Strukturální oprava seedu: 71 nových profilů přesunuto z chybných složek podle země do požadovaných složek podle počátečního písmene; všech 89 indexů kapel znovu sestaveno z reálných profilových souborů. ID a počty beze změny."
+      "Strukturální oprava seedu: 71 nových profilů přesunuto z chybných složek podle země do požadovaných složek podle počátečního písmene; všech 89 indexů kapel znovu sestaveno z reálných profilových souborů. ID a počty beze změny.",
+      "Přidány dvě trenčínské benefiční události na 5. 12. 2026 a profil místa Klub Lúč (000033). Původní Mikulášsky benefit pre ultras Ľvov (000049) je cancelled; důvod není v archivu uveden. Nový Mikulášsky benefit pre kamarátov z Ľvova (000050) je veden samostatně jako announced, se sedmičlennou sestavou. Přímá náhradní vazba není pořadatelem výslovně potvrzena; stejný termín a místo jsou doloženy profilem klubu.",
+      "Přidány dvě trenčínské benefiční události na 5. 12. 2026 a profil místa Klub Lúč (000033). Původní Mikulášsky benefit pre ultras Ľvov (000049) je cancelled; důvod není v archivu uveden. Nový Mikulášsky benefit pre kamarátov z Ľvova (000050) je veden samostatně jako announced, se sedmičlennou sestavou. Přímá náhradní vazba není pořadatelem výslovně potvrzena; stejný termín a místo jsou doloženy profilem klubu."
     ],
-    "next_step": "Doplnit zbývající položky oficiálního hudebního seznamu Pohody 2026, které dosud nejsou v eventu; poté provést kontrolu úplnosti a rekurzivně rozšířit české/slovenské alternativní a punkové větve do 5 hran."
+    "next_step": "Rekurzivně rozšířit větev RozpoR do 5 hran: začít co-kapelami z přímých koncertů (Crossczech, Remdik, Adacta, Munícia, Rumaska, Saprophyte, Minimálna Trvanlivosť, Prinz von Sternberk), dohledat jejich další CZ/SK koncerty a z nich další lokální kapely. Zahraniční Non Serviam, Skacowani a Kompromitacja pouze evidovat bez rekurze. Neopakovat existující eventy."
   },
-  "last_completed": "Strukturální oprava seedu: 71 nových profilů přesunuto z chybných složek podle země do požadovaných složek podle počátečního písmene; všech 89 indexů kapel znovu sestaveno z reálných profilových souborů. ID a počty beze změny.",
-  "next_step": "Doplnit zbývající položky oficiálního hudebního seznamu Pohody 2026, které dosud nejsou v eventu; poté provést kontrolu úplnosti a rekurzivně rozšířit české/slovenské alternativní a punkové větve do 5 hran.",
+  "last_completed": "Přidány dvě trenčínské benefiční události na 5. 12. 2026 a profil místa Klub Lúč (000033). Původní Mikulášsky benefit pre ultras Ľvov (000049) je cancelled; důvod není v archivu uveden. Nový Mikulášsky benefit pre kamarátov z Ľvova (000050) je veden samostatně jako announced, se sedmičlennou sestavou. Přímá náhradní vazba není pořadatelem výslovně potvrzena; stejný termín a místo jsou doloženy profilem klubu.",
+  "next_step": "Rekurzivně rozšířit větev RozpoR do 5 hran: začít co-kapelami z přímých koncertů (Crossczech, Remdik, Adacta, Munícia, Rumaska, Saprophyte, Minimálna Trvanlivosť, Prinz von Sternberk), dohledat jejich další CZ/SK koncerty a z nich další lokální kapely. Zahraniční Non Serviam, Skacowani a Kompromitacja pouze evidovat bez rekurze. Neopakovat existující eventy.",
   "counts": {
-    "bands": 211,
-    "venues": 32,
-    "events": 48,
+    "bands": 220,
+    "venues": 33,
+    "events": 50,
     "tours": 2,
-    "sources": 306
+    "sources": 318
   },
   "next_ids": {
-    "band": "000212",
-    "venue": "000033",
-    "event": "000049",
+    "band": "000221",
+    "venue": "000034",
+    "event": "000051",
     "tour": "000003"
   },
   "production_import": false,

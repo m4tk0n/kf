@@ -1,0 +1,166 @@
+{
+  "type": "event",
+  "id": "000050",
+  "key": "event-mikulassky-benefit-pre-kamaratov-z-lvova-trencin-2026-12-05",
+  "tour_id": null,
+  "name": "Mikulášsky benefit pre kamarátov z Ľvova 2026",
+  "event_type": "concert",
+  "status": "announced",
+  "date": "2026-12-05",
+  "date_from": "2026-12-05",
+  "date_to": "2026-12-05",
+  "city": "Trenčín",
+  "country": "Slovensko",
+  "country_code": "SK",
+  "venue_id": "000033",
+  "venue_key": "venue-klub-luc-trencin",
+  "price": "20 EUR a víc (dobrovolné)",
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000215",
+      "band_key": "band-non-serviam-pl",
+      "name": "Non Serviam",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000216",
+      "band_key": "band-skacowani-pl",
+      "name": "Skacowani",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000214",
+      "band_key": "band-kompromitacja-pl",
+      "name": "Kompromitacja",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000217",
+      "band_key": "band-rumaska-sk",
+      "name": "Rumaska",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000218",
+      "band_key": "band-saprophyte-sk",
+      "name": "Saprophyte",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 4,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000219",
+      "band_key": "band-minimalna-trvanlivost-sk",
+      "name": "Minimálna Trvanlivosť",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 5,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    },
+    {
+      "id": "000220",
+      "band_key": "band-prinz-von-sternberk-sk",
+      "name": "Prinz von Sternberk",
+      "role": "performer",
+      "order": 7,
+      "sort_order": 6,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "announced"
+    }
+  ],
+  "description": {
+    "period": "2026-12-05",
+    "text": "Benefiční koncert plánovaný na 5. 12. 2026 od 19:00 v Klubu Lúč v Trenčíně. Archiv Darkzin uvádí sestavu Non Serviam (PL), Skacowani (PL), Kompromitacja (PL), Rumaska (SK), Saprophyte (SK), Minimálna Trvanlivosť (SK) a Prinz von Sternberk (SK). Jde o samostatnou událost na stejný den a místo, na které byla dříve oznámena a následně zrušena akce Mikulášsky benefit pre ultras Ľvov 2026. Přímé potvrzení, že jde o formální náhradu původního koncertu, nebylo nalezeno. K datu výzkumu 3. 12. 2026 se akce ještě nekonala; všechny účasti proto zůstávají announced."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-kamaratov-z-lvova-2026/"
+    },
+    {
+      "type": "facebook_event",
+      "url": "https://www.facebook.com/events/2115471775708277/"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://buyer-api.darkzin.cz/kluby-slovensko/klub-luc/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-kamaratov-z-lvova-2026/",
+      "note": "Archivní záznam aktualizovaný 29. 10. 2026 uvádí datum 5. 12. 2026, začátek 19:00, Klub Lúč a sestavu Non Serviam, Skacowani, Kompromitacja, Rumaska, Saprophyte, Minimálna Trvanlivosť a Prinz von Sternberk.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/kluby-slovensko/klub-luc/",
+      "note": "Profil místa k 9. 11. 2026 uvádí tuto akci jako nadcházející a zrušený benefit pro ultras Ľvov jako samostatnou předchozí položku.",
+      "role": "secondary",
+      "supports": [
+        "venue_id",
+        "status"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/events/2115471775708277/",
+      "note": "Odkaz na facebookovou událost; stránka nebyla veřejně načitatelná, proto je line-up převzat z archivního záznamu Darkzin.",
+      "role": "primary",
+      "supports": [
+        "event_url"
+      ]
+    }
+  ],
+  "notes": [
+    "Akce je k 3. 12. 2026 budoucí; statusy kapel zůstávají announced.",
+    "Kompromitacija je uvedena v původním zrušeném i v nové plánované akci."
+  ]
+}

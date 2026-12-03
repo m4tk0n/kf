@@ -663,3 +663,14 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Všech `71` chybných umístění bylo opraveno přesunem blobů bez změny obsahu profilů; staré kopie v zemských složkách byly odstraněny.
 - Znovu sestaveno `89` indexů kapel ze skutečných souborů. Indexy nyní ukazují na relativní cesty `band/<letter>/<id>_<country>_<slug>.json`.
 - ID, počty kapel, zdrojů, akcí a míst se nemění. Žádný import do produkce.
+
+
+### RozpoR – 5. 12. 2026, Klub Lúč: zrušený benefit a nová akce
+
+- Založeno místo `000033` Klub Lúč, Trenčín. Aktuální klubový profil k 9. 11. 2026 potvrzuje adresu `Kniežaťa Pribinu 197, Trenčín` a GPS `48.8942529, 18.0366809`. Jiný obchodní katalog uvádí alternativní adresu Mierové námestie 17; jako aktuální je zatím použita novější karta místa Darkzin.
+- Event `000049` – `Mikulášsky benefit pre ultras Ľvov 2026`, 5. 12. 2026 od 19:00, Klub Lúč. Archiv Darkzin (stav k 29. 10. 2026) jej označuje `ZRUŠENO`. Původní lineup: RozpoR, Adacta, Crossczech, Munícia, Remdik, Kompromitacja. Všech šest účastí je `cancelled`. Důvod zrušení archiv neuvádí.
+- Event `000050` – `Mikulášsky benefit pre kamarátov z Ľvova 2026`, 5. 12. 2026 od 19:00, stejné místo. Nový lineup: Non Serviam (PL), Skacowani (PL), Kompromitacja (PL), Rumaska (SK), Saprophyte (SK), Minimálna Trvanlivosť (SK), Prinz von Sternberk (SK). K 3. 12. 2026 jde o budoucí akci, účasti jsou `announced`.
+- Klub Lúč uvádí původní zrušenou a novou plánovanou akci vedle sebe ve stejný den a na stejném místě. Přímé prohlášení pořadatele, že nová akce formálně nahradila původní, nebylo nalezeno; v datech je proto vedena opatrná návaznost, nikoli jistá náhrada. Kompromitacija je společná oběma line-upům.
+- Nové profily: `000212` Crossczech (CZ), `000213` Remdik (SK), `000214` Kompromitacija (PL), `000215` Non Serviam (PL), `000216` Skacowani (PL), `000217` Rumaska (SK), `000218` Saprophyte (SK), `000219` Minimálna Trvanlivosť (SK), `000220` Prinz von Sternberk (SK). Profily jsou konzervativní: kde archivní zdroj neuvádí biografii, není doplňována domněnka.
+- Zdroje: https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-ultras-lvov-2026/ ; https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-kamaratov-z-lvova-2026/ ; https://buyer-api.darkzin.cz/kluby-slovensko/klub-luc/ ; https://www.facebook.com/events/2053251932127108/ ; https://www.facebook.com/events/2115471775708277/ ; https://klubluc.sk/
+- Čítače: 220 kapel/interpretů, 33 míst, 50 akcí, 318 zdrojů; další ID band `000221`, venue `000034`, event `000051`. Produkční import nebyl proveden.

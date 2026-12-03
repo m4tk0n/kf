@@ -1,0 +1,154 @@
+{
+  "type": "event",
+  "id": "000049",
+  "key": "event-mikulassky-benefit-pre-ultras-lvov-trencin-2026-12-05",
+  "tour_id": null,
+  "name": "Mikulášsky benefit pre ultras Ľvov 2026",
+  "event_type": "concert",
+  "status": "cancelled",
+  "date": "2026-12-05",
+  "date_from": "2026-12-05",
+  "date_to": "2026-12-05",
+  "city": "Trenčín",
+  "country": "Slovensko",
+  "country_code": "SK",
+  "venue_id": "000033",
+  "venue_key": "venue-klub-luc-trencin",
+  "price": "benefiční (20 EUR a víc)",
+  "time_start": "19:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000071",
+      "band_key": "band-rozpor-sk",
+      "name": "RozpoR",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 0,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000053",
+      "band_key": "band-adacta-sk",
+      "name": "Adacta",
+      "role": "performer",
+      "order": 2,
+      "sort_order": 1,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000212",
+      "band_key": "band-crossczech-cz",
+      "name": "Crossczech",
+      "role": "performer",
+      "order": 3,
+      "sort_order": 2,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000075",
+      "band_key": "band-municia-sk",
+      "name": "Munícia",
+      "role": "performer",
+      "order": 4,
+      "sort_order": 3,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000213",
+      "band_key": "band-remdik-sk",
+      "name": "Remdik",
+      "role": "performer",
+      "order": 5,
+      "sort_order": 4,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "000214",
+      "band_key": "band-kompromitacja-pl",
+      "name": "Kompromitacja",
+      "role": "performer",
+      "order": 6,
+      "sort_order": 5,
+      "day": "2026-12-05",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "cancelled"
+    }
+  ],
+  "description": {
+    "period": "2026-12-05",
+    "text": "Benefiční koncert oznámený na 5. 12. 2026 od 19:00 v Klubu Lúč v Trenčíně. Archiv Darkzin aktualizovaný 29. 10. 2026 označuje akci výslovně jako ZRUŠENO. Původně ohlášená sestava: RozpoR, Adacta, Crossczech, Munícia, Remdik a Kompromitacja. Archiv neuvádí důvod zrušení. Na stejný den a stejné místo je vedena samostatná akce Mikulášsky benefit pre kamarátov z Ľvova 2026 s jinou sestavou; profil místa ji uvádí jako nadcházející a původní akci jako zrušenou. Přímé prohlášení pořadatele, že nová akce je náhradou původní, nebylo nalezeno, proto je vazba zaznamenána jako pravděpodobná návaznost, nikoli jistota. Všech šest původně oznámených kapel má status cancelled."
+  },
+  "urls": [
+    {
+      "type": "event_listing",
+      "url": "https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-ultras-lvov-2026/"
+    },
+    {
+      "type": "facebook_event",
+      "url": "https://www.facebook.com/events/2053251932127108/"
+    },
+    {
+      "type": "venue_profile",
+      "url": "https://buyer-api.darkzin.cz/kluby-slovensko/klub-luc/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/seznam-novych-akci/mikulassky-benefit-pre-ultras-lvov-2026/",
+      "note": "Archivní záznam aktualizovaný 29. 10. 2026 uvádí datum 5. 12. 2026, začátek 19:00, Klub Lúč a sestavu RozpoR, Adacta, Crossczech, Munícia, Remdik a Kompromitacja; akce je označena ZRUŠENO.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands",
+        "status"
+      ]
+    },
+    {
+      "url": "https://buyer-api.darkzin.cz/kluby-slovensko/klub-luc/",
+      "note": "Profil místa k 9. 11. 2026 uvádí původní benefit jako zrušený a samostatný benefit pro přátele z Ľvova jako nadcházející akci ve stejný den a na stejném místě.",
+      "role": "secondary",
+      "supports": [
+        "venue_id",
+        "status"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/events/2053251932127108/",
+      "note": "Odkaz na původní facebookovou událost; stránka nebyla veřejně načitatelná, proto jsou podrobnosti převzaty z archivního záznamu Darkzin.",
+      "role": "primary",
+      "supports": [
+        "event_url"
+      ]
+    }
+  ],
+  "notes": [
+    "Důvod zrušení nebyl v dostupném archivu uveden.",
+    "Možná návaznost na Mikulášsky benefit pre kamarátov z Ľvova 2026 je doložena shodným datem a místem a odlišným line-upem, nikoli explicitním prohlášením pořadatele."
+  ]
+}
