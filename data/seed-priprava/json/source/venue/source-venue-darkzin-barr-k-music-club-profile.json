@@ -1,0 +1,21 @@
+{
+  "key": "venue-darkzin-barr-k-music-club-profile",
+  "type": "venue",
+  "title": "Barrák Music Club – profil místa",
+  "url": "https://buyer-api.darkzin.cz/kluby-cesko/klub-barrak/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Profil klubu uvádí aktuální adresu Fügnerova 595/1 a starší adresu Havlíčkovo nábř. 28; přesné období starší adresy není uvedeno.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000002",
+      "fields": [
+        "name",
+        "address",
+        "gps",
+        "description"
+      ]
+    }
+  ]
+}
