@@ -102,3 +102,7 @@ Po dokončení přímých koncertů Baby Secondhand rozvíjet koncertní histori
 - Poslední kontrolovaný stav: 28 kapel, 17 míst, 28 akcí, 1 turné; další ID podle čítačů jsou band `000029`, venue `000018`, event `000029`, tour `000002`.
 - Turné se indexují pouze v `json/index/indext.json`; samostatný `json/tour/_tour.json` se nepoužívá.
 - Tento archiv není katalogovým indexem, není zdrojovým důkazním záznamem a nevyvolává žádný produkční import.
+
+## Pravidlo pro kapely z plakátu, které nakonec nevystoupily
+
+Původní plakátový line-up se zachovává. Pokud některá uvedená kapela nakonec nevystoupila, popis příslušné události musí obsahovat odkaz na její profil, doložený důvod neúčasti a odkaz na profil náhradní kapely, pokud skutečně nastoupila. Pokud důvod nebo náhrada nejsou ověřené, výslovně se označí jako nezjištěné; nesmějí se domýšlet. Oznámená účast původní kapely se nesmí zaměnit za potvrzené odehrání. Metodika je závazně doplněna také v `install/seed_research/README.md`.
