@@ -22,8 +22,13 @@ data/seed-priprava/
     ├── event/
     │   ├── cz/
     │   │   └── <yyyy>/
-    │   └── sk/
-    │       └── <yyyy>/
+    │   │       ├── 01/ ... 12/
+    │   │       └── #/
+    │   ├── sk/
+    │   │   └── <yyyy>/
+    │   │       ├── 01/ ... 12/
+    │   │       └── #/
+    │   └── #/
     ├── index/
     │   ├── indext.json
     │   ├── indexb_<iso2>_<letter-or-#>.json
@@ -82,15 +87,20 @@ ISO2 určuje zemi fyzického místa. Město a adresa jsou samostatná pole v JSO
 
 ### 3.3 Event
 
-`event/<iso2>/<yyyy>/<date>_<id>_<slug>.json`
+Adresářová struktura rozděluje akce podle země, roku a měsíce, aby se ani při více než 3 000 akcích za rok nehromadily tisíce souborů v jediném adresáři:
 
-Příklady:
-- `event/cz/2022/2022-10-29_000000_sps-tour-brno.json`
-- `event/sk/2002/2002-07-20_000123_punk-island-vol-1.json`
-- `event/cz/1988/1988-12-xx_000124_nazev-akce.json`
-- `event/cz/1988/1988-xx-xx_000125_nazev-akce.json`
+- známý rok a měsíc: `event/<iso2>/<yyyy>/<mm>/`;
+- známý rok, neznámý měsíc: `event/<iso2>/<yyyy>/#/`;
+- neznámý rok: `event/#/` (země konání je stále uvedena v datech JSON; pro neznámý rok se nepoužívá složka `unknown`).
 
-Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Adresář roku odpovídá doloženému roku začátku akce. U vícedenní akce rozhoduje datum začátku. Pokud není znám ani rok, použije se pracovní umístění `event/unknown/` a název `unknown-xx-xx_<id>_<slug>.json`; taková akce nebude vkládána do běžného ročního indexu, dokud rok nebude doložen. Země je zemí konání akce.
+Název souboru je vždy `<date>_<id>_<slug>.json`. Příklady:
+- `event/cz/2022/10/2022-10-29_000000_sps-tour-brno.json`
+- `event/sk/2002/07/2002-07-20_000123_punk-island-vol-1.json`
+- `event/cz/1988/12/1988-12-xx_000124_nazev-akce.json`
+- `event/cz/1988/#/1988-xx-xx_000125_nazev-akce.json`
+- `event/#/xxxx-xx-xx_000126_nazev-akce.json`
+
+Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Měsíční adresář je dvoumístný (`01` až `12`). U vícedenní akce rozhoduje doložený měsíc a datum začátku. Země je zemí konání akce. Neznámý rok se ukládá do společného `event/#/`, nikoli do smyšlené země ani adresáře `unknown`.
 
 ### 3.4 Tour
 
@@ -180,11 +190,23 @@ Při přesunu nebo přejmenování profilu se musí v jedné změnové dávce ak
 - Rozlišovat ohlášenou účast od skutečně odehraného vystoupení. Plakát dokládá oznámený program, nikoli automaticky uskutečnění.
 - U eventu zapsat celý dohledaný program. Ukázkové soubory mohou být záměrně zkrácené, ale ostré eventy nesmějí vynechat doložené účinkující.
 - Kapely s doloženými historickými názvy a odlišnými etapami se vedou samostatně. `identity_id` sdílet pouze při doložené kontinuitě.
-- U kapel se nevede pole `members`; personální historie patří do souvislého textu `description.text`.
+- U kapel se nevede pole `members`; všichni současní i bývalí členové, období členství, změny sestavy a související personální historie patří výhradně do pole `description`.
 - Diskografie patří přímo do profilu kapely; každá položka má `year`, `title`, `format`, `reissue`.
 - Stejná budova může obsahovat více samostatných venue. Klub a kulturní dům neslučovat bez důkazu, že jde o totožný prostor.
 - Stěhování klubu na jinou fyzickou adresu posuzovat podle identity prostoru a historických vazeb. Event se propojí s místem, kde se skutečně konal.
 - Každý event má samostatný profil; festivalové ročníky a zastávky turné se neslučují do jednoho záznamu.
+
+### 6.1 Velikost a obsah JSON souborů
+
+- Jeden katalogový záznam zůstává v jednom samostatném JSON souboru: jedna kapela, jedno venue, jeden event nebo jedno turné = jeden soubor.
+- Soubor o velikosti přibližně 100 KB je přijatelný a sám o sobě není důvodem k rozdělení profilu.
+- Orientační interní hranice: do 20 KB běžná velikost; 20–100 KB bez problému; 100–250 KB sledovat obsah; 250–500 KB prověřit možnost zjednodušení; nad 500 KB zvážit úpravu struktury. Jde o provozní doporučení K&F, nikoli limity GitHubu.
+- Profily kapel, venue ani eventy nerozdělovat jen kvůli dosažení určité velikosti. Přednost má úplnost a konzistence údajů.
+- Description má být věcný a přiměřeně stručný, ale nesmí se kvůli úspoře místa vypustit doložená historie, členové kapel ani historické adresy venue.
+- Zdroje ukládat samostatně do `json/source/`; do profilů vkládat reference a stručné vysvětlení, co dokládají, nikoli celé kopie článků.
+- Fotografie, plakáty a další binární soubory nevkládat jako data do JSON; ukládat pouze ověřené URL.
+- Diskografii a další opakující se údaje ukládat strukturovaně, bez zbytečného opakování stejných informací.
+- Vazby vyjadřovat ID souvisejících entit, nikoli kopírováním jejich celých profilů.
 
 ## 7. Povinný pracovní postup
 
