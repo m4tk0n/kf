@@ -10,8 +10,8 @@ on:
 permissions:
   contents: read
 
-# All pushes share one deployment queue. Each run deploys the current main,
-# not a possibly outdated event commit.
+# Serialize deployments. GitHub may coalesce pending runs, so every run below
+# reconciles the complete tracked file set from the latest main.
 concurrency:
   group: kf-github-to-server
   cancel-in-progress: false
@@ -198,20 +198,17 @@ jobs:
                   else:
                       uploads, deletions = parse_changes(deployed, target)
 
-              # Always reconcile the complete seed-preparation JSON set.
-              # This repairs files missing on the server even when their Git
-              # contents have not changed since the last deployment checkpoint.
+              # Reconcile every tracked deployable file on every run.
+              # This repairs any missing/stale server file even when Git's
+              # checkpoint says it was already deployed (or pending runs coalesce).
               tracked_paths = git("ls-files", "-z").decode(
                   "utf-8", "surrogateescape"
               ).split("\0")
-              seed_json_paths = sorted(
-                  p for p in tracked_paths
-                  if p.startswith("data/seed-priprava/")
-                  and p.endswith(".json")
-                  and not is_excluded(p)
+              deployable_paths = sorted(
+                  p for p in tracked_paths if p and not is_excluded(p)
               )
               missing_or_different = []
-              for path in seed_json_paths:
+              for path in deployable_paths:
                   with open(path, "rb") as local:
                       local_data = local.read()
                   try:
@@ -224,8 +221,8 @@ jobs:
                       missing_or_different.append(path)
 
               uploads = sorted(set(uploads) | set(missing_or_different))
-              print(f"Seed JSON files checked: {len(seed_json_paths)}")
-              print(f"Seed JSON files needing upload: {len(missing_or_different)}")
+              print(f"Tracked deployable files checked: {len(deployable_paths)}")
+              print(f"Files missing or different on server: {len(missing_or_different)}")
 
               print(f"Target commit: {target}")
               print(f"Files to upload: {len(uploads)}")
