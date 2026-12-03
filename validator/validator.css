@@ -12,6 +12,7 @@ body.validator-page .main{max-width:980px}
 .validator-overview-head .muted{font-size:11px}
 .validator-overview-list{display:flex;flex-direction:column;gap:5px}
 .validator-record{padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface)}
+.validator-record[hidden],.validator-empty-state[hidden]{display:none!important}
 .validator-record-main{display:flex;align-items:center;gap:8px;min-width:0}
 .validator-record-main strong{overflow-wrap:anywhere}
 .validator-record-type{flex:none;padding:2px 5px;border-radius:4px;background:var(--surface-2,var(--line));font-size:10px;color:var(--muted)}
@@ -25,11 +26,6 @@ body.validator-page .main{max-width:980px}
 .validator-issues>p{margin:8px 0;color:var(--muted)}
 .validator-issue-list{display:flex;flex-direction:column;gap:7px;margin:10px 0 0;padding:0;list-style:none}
 .validator-issue-list li{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:7px 9px;border:1px solid var(--line);border-radius:6px}
-.validator-issue-list small{color:var(--muted);font-size:10px}
 .validator-severity{display:inline-block;padding:1px 5px;border:1px solid var(--line);border-radius:4px;font-size:10px}
-.severity-critical{color:#ff806d;border-color:rgba(255,128,109,.45)}
-.severity-high{color:#ffb36b;border-color:rgba(255,179,107,.4)}
-.severity-medium{color:#e8d17c}
-.severity-low{color:var(--muted)}
 .validator-foot{margin-top:9px!important;font-size:10px!important}
 @media(max-width:440px){.validator-type-select{gap:8px 13px}.validator-record{padding:7px}.validator-record-meta{gap:3px 8px}}
