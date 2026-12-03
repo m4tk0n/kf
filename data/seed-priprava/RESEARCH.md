@@ -72,8 +72,8 @@ U každé nové kapely:
 4. Ověřit žánry z oficiálního profilu a důvěryhodných hudebních zdrojů; nevycházet pouze z plakátu, názvu ani žánru spoluúčinkujících.
 5. Dohledat oficiální web, sociální sítě, kontakty, logo a diskografii.
 6. Vytvořit plnohodnotný profil ihned při prvním zápisu. Nedělat prázdné nebo provizorní profily, pokud lze dostupné informace dohledat.
-7. Do `description.text` uvést souvislou historii, období činnosti, přejmenování a personální vývoj v rozsahu doloženém zdroji.
-8. Nezakládat pole `members`; členství patří do textového popisu.
+7. Do pole `description` uvést souvislou historii, období činnosti, přejmenování a personální vývoj v rozsahu doloženém zdroji.
+8. Nezakládat pole `members`; všichni současní i bývalí členové, období členství a změny sestavy patří výhradně do pole `description`.
 9. Diskografii zapsat přímo do pole `discography`; ověřit alba, EP, singly, dema, živá vydání, kompilace, formáty a reedice. Každá položka má `year`, `title`, `format`, `reissue`.
 10. Připojit zdroje ke konkrétním polím a source záznamům.
 
@@ -126,6 +126,7 @@ Venue je konkrétní fyzický prostor, nikoli město, pořadatel nebo obecná bu
 - Klub uvnitř kulturního domu může být samostatným venue, pokud je provozně nebo názvem odlišen.
 - Dvě místa se stejnou adresou neslučovat automaticky.
 - Při stěhování rozlišit, zda se přestěhoval tentýž klub, nebo vznikla jiná fyzická provozovna. Pokud jde o tentýž klub, zůstává jedním venue záznamem; aktuální adresa je v `address` a historické adresy s obdobím jsou výhradně v `description`, ve formátu `YYYY–YYYY, Ulice číslo` nebo `Od YYYY, Ulice číslo`. Město se v těchto řádcích neopakuje, protože je v poli `city`.
+- Přesun koncertu na fotbalové hřiště nebo jiné dočasné místo není přestěhováním klubu/venue; jde o samostatné místo konání konkrétního eventu.
 - Přesun koncertu na fotbalové hřiště nebo jiné dočasné místo není přestěhováním klubu/venue; jde o samostatné místo konání konkrétního eventu.
 - Event se propojí s místem, kde se konal v daném datu, nikoli automaticky se současnou adresou.
 - Pokud zdroj uvádí jen název budovy, nezaměňovat ji za konkrétní klub nebo sál bez důkazu.
