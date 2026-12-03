@@ -12,7 +12,7 @@
   "tour_id": "000001",
   "event_type": "concert",
   "status": "performed",
-  "start_time": null,
+  "start_time": "20:00",
   "end_time": null,
   "price": null,
   "lineup": [
@@ -21,9 +21,15 @@
       "name": "S.P.S.",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": "000003",
+      "name": "No More Hiroshima",
+      "participation_status": "announced",
+      "billing": "support"
     }
   ],
-  "lineup_note": "Kompletní line-up této zastávky nebyl v použitých zdrojích doložen; další účinkující se nedoplňují odhadem.",
+  "lineup_note": "Detail akce uvádí S.P.S. a No More Hiroshima; u druhé kapely je potvrzen programový listing, nikoli samostatný post-event report.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -34,6 +40,11 @@
       "key": "sps-jsme-v-hajzlu-2022-official",
       "url": "https://sps.litvinoff.cz/_novinky.html",
       "note": "Oficiální archiv kapely uvádí tuto zastávku; závěrečná zpráva kapely potvrzuje odehrání 14 koncertů turné."
+    },
+    {
+      "key": "sps-jindrichuv-hradec-no-more-hiroshima-2022",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-jindrichuv-hradec/",
+      "note": "Detail akce: 26.11.2022, Lucky Pery Club, 20:00, SPS a No More Hiroshima."
     }
   ]
 }
