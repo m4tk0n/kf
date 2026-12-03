@@ -1,0 +1,21 @@
+{
+  "key": "venue-darkzin-melodka-profile",
+  "type": "venue",
+  "title": "Melodka – profil místa",
+  "url": "https://buyer-api.darkzin.cz/kluby-cesko/melodka/",
+  "domain": "darkzin.cz",
+  "reliability": "secondary",
+  "note": "Aktuální adresa a GPS podle profilu Melodka. Profil uvádí starší adresu Kounicova do konce roku 2023; koncert SPS v roce 2022 proto spadá do historického působiště, nikoli do dnešní adresy.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000007",
+      "fields": [
+        "name",
+        "address",
+        "gps",
+        "description"
+      ]
+    }
+  ]
+}
