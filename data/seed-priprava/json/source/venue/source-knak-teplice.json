@@ -1,0 +1,59 @@
+[
+  {
+    "type": "source",
+    "key": "source-knak-darkzin-profile",
+    "url": "https://www.darkzin.cz/kluby-cesko/knak/",
+    "domain": "www.darkzin.cz",
+    "title": "KNAK – profil hudebního klubu",
+    "source_type": "venue_profile",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-knak-teplice",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps",
+        "evidence": "Profil uvádí KNAK, Teplice, Rooseveltovo nám. 265/3 a GPS 50.63912, 13.805404."
+      }
+    ],
+    "notes": "Sekundární katalogový zdroj."
+  },
+  {
+    "type": "source",
+    "key": "source-knak-firmy-cz-profile",
+    "url": "https://www.firmy.cz/detail/13208330-knak-teplice-retenice.html",
+    "domain": "firmy.cz",
+    "title": "KNAK – Firmy.cz",
+    "source_type": "business_directory",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-knak-teplice",
+        "entity_type": "venue",
+        "field_name": "name;city;address",
+        "evidence": "Firemní katalog uvádí adresu Rooseveltovo náměstí 265/3, 415 03 Teplice, Řetenice."
+      }
+    ],
+    "notes": "Samostatný katalogový záznam potvrzující adresu."
+  },
+  {
+    "type": "source",
+    "key": "source-knak-koncertybrno-profile",
+    "url": "https://www.koncertybrno.cz/kulturni-zarizeni.php?id=3719&nazev=knak-music-klub-teplice",
+    "domain": "koncertybrno.cz",
+    "title": "KNAK music klub – koncertní katalog",
+    "source_type": "venue_profile",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "venue-knak-teplice",
+        "entity_type": "venue",
+        "field_name": "name;city;address;gps",
+        "evidence": "Katalog uvádí Rooseveltovo náměstí 3, Teplice a GPS 50.63911420, 13.80539000; souřadnice se shodují s polohou uváděnou Darkzin."
+      }
+    ],
+    "notes": "Nezávislý katalogový záznam; číslo popisné/adresní je uvedeno zkráceně, GPS je téměř totožná."
+  }
+]
