@@ -13,7 +13,7 @@
     "topic": "Turné Jsme v hajzlu 2022",
     "status": "active",
     "max_depth": 3,
-    "last_checkpoint": "Doplněny profily S.N.A.D. (Pchery, 1997) a Eternal Fire (Sokolov, 1994), jejich zdrojové záznamy a vazby na koncerty Plzeň 14.10.2022 a Aš 22.10.2022. Plzeňská účast S.N.A.D. potvrzena post-event reportem; Eternal Fire zatím doložena dobovým oznámením.",
+    "last_checkpoint": "Doplněna slovenská kapela Dafy and the Rafters (Bratislava, 2012) a její oznámené společné koncerty se S.P.S. v Ostravě 8.10., Praze 21.10. a Bratislavě 28.10.2022. Aktualizovány eventy, zdroje a slovenský band index.",
     "completed_steps": [
       "Ověřena oficiální historie S.P.S. a oficiální seznam zastávek turné.",
       "Zapsána první zastávka Liberec 7. 10. 2022.",
@@ -23,9 +23,10 @@
       "Doplněny vazby a úplnější programy pro Brno 29.10., České Budějovice 19.11., Klatovy 25.11. a Pec pod Sněžkou 3.12.2022.",
       "Doplněna oznámená účast No More Hiroshima v Jindřichově Hradci 26.11.2022.",
       "Vytvořen profil S.N.A.D. a potvrzena jeho odehraná účast v Plzni 14.10.2022.",
-      "Vytvořen profil Eternal Fire a doplněna oznámená účast v Aši 22.10.2022."
+      "Vytvořen profil Eternal Fire a doplněna oznámená účast v Aši 22.10.2022.",
+      "Vytvořen profil Dafy and the Rafters a doplněny oznámené vazby na tři zastávky turné (Ostrava, Praha, Bratislava)."
     ],
-    "next_step": "Dohledat další účinkující a úplnost line-upů zbývajících zastávek turné; ověřit, zda existují další hostující kapely mimo již zapsané.",
+    "next_step": "Prověřit zbývající zastávky turné (Liberec, Litoměřice, Karlovy Vary, Teplice) a zjistit, zda se k nim vážou další účinkující; následně uzavřít line-up všech 14 koncertů nebo přesně označit neověřené.",
     "open_questions": [
       "Teplice: oficiální archiv uvádí 10. 12. 2022, Darkzin detail odehrané akce uvádí 16. 12. 2022; potvrdit přesun nebo chybu.",
       "Brno: účast Tragedis, Nežfaleš a Supertesla je doložena ticketingovou stránkou a časovým rozpisem; samostatný post-event report pro tyto kapely zatím chybí.",
@@ -33,21 +34,22 @@
       "České Budějovice: Zaseklý Stroje jsou uvedeni v oficiálním kalendáři MC Fabrika, ale samostatný post-event doklad chybí.",
       "Jindřichův Hradec: No More Hiroshima je uvedena v archivním detailu; samostatný post-event doklad chybí.",
       "Aš: Eternal Fire je doložena dobovým koncertním přehledem jako předkapela; nezávislý post-event report zatím nebyl nalezen.",
-      "U zastávek Liberec, Ostrava, Praha, Bratislava, Litoměřice, Karlovy Vary a Teplice je třeba dále prověřit, zda existovali další účinkující.",
+      "Ostrava, Praha a Bratislava: Dafy and the Rafters jsou doloženi kapelním oznámením podzimního turné; samostatné potvrzení odehrání těchto tří koncertů nebylo nalezeno.",
+      "U zastávek Liberec, Litoměřice a Karlovy Vary je třeba dále prověřit, zda existovali další účinkující.",
       "U některých venue chybí přesná adresa a GPS."
     ]
   },
-  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: 14 zastávek; profily 9 dalších účinkujících celkem, doplněny vazby a line-upy.",
-  "next_step": "Dohledat další účinkující a úplnost line-upů zbývajících zastávek turné; ověřit, zda existují další hostující kapely mimo již zapsané.",
+  "last_completed": "S.P.S. – Turné Jsme v hajzlu 2022: 14 zastávek; doplněny profily a vazby doložených hostujících kapel.",
+  "next_step": "Prověřit zbývající zastávky turné (Liberec, Litoměřice, Karlovy Vary, Teplice) a zjistit, zda se k nim vážou další účinkující; následně uzavřít line-up všech 14 koncertů nebo přesně označit neověřené.",
   "counts": {
-    "bands": 10,
+    "bands": 11,
     "venues": 14,
     "events": 14,
     "tours": 1,
-    "sources": 26
+    "sources": 28
   },
   "next_ids": {
-    "band": "000011",
+    "band": "000012",
     "venue": "000015",
     "event": "000015",
     "tour": "000002"
