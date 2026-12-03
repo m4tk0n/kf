@@ -1,16 +1,14 @@
 /* Validator-only compact overview. */
 body.validator-page .main{max-width:980px}
 .validator-tool{font-size:13px!important;line-height:1.45}
-.validator-back{display:inline-block;margin:0 0 7px;color:var(--muted)}
-.validator-head,.validator-overview-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.validator-head h1{margin:0 0 10px}
-.validator-head>.muted{white-space:nowrap;font-size:11px}
+.validator-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.validator-head h1{margin:0;font-size:14px;font-weight:600;line-height:1.35}
 .validator-type-select{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
 .validator-type-title{width:100%;font-weight:600}
 .validator-type-check{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .validator-type-check input{width:15px;height:15px;margin:0;accent-color:var(--concert)}
 .validator-type-check b{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
-.validator-overview-head{margin:14px 0 7px}
+.validator-overview-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 7px}
 .validator-overview-head .muted{font-size:11px}
 .validator-overview-list{display:flex;flex-direction:column;gap:5px}
 .validator-record{padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface)}

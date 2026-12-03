@@ -11,8 +11,7 @@ usort($issues, static fn(array $a, array $b): int => ($severityOrder[$a['severit
 ?>
 <section class="validator-tool" data-seed-validator>
   <div class="validator-head">
-    <div><a class="validator-back" href="<?= e(url('')) ?>">← Zpět</a><h1><?= e(t('seed.menu.validator')) ?></h1></div>
-    <span class="muted"><?= e((string)($validator['scanned_at'] ?? '')) ?></span>
+    <h1><?= e(t('seed.menu.validator')) ?></h1>
   </div>
 
   <div class="validator-type-select" aria-label="Zobrazit v přehledu">
