@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03",
+  "workspace": "data/seed-priprava",
+  "active_branch": null,
+  "last_completed": null,
+  "next_step": "Dokončit kontrolu metodiky a ukázkových JSON profilů; poté teprve zahájit nový výzkum.",
+  "counts": {
+    "bands": 0,
+    "venues": 0,
+    "events": 0,
+    "tours": 0,
+    "sources": 0
+  },
+  "next_ids": {
+    "band": "000001",
+    "venue": "000001",
+    "event": "000001",
+    "tour": "000001",
+    "source": "000001"
+  },
+  "production_import": false,
+  "notes": [
+    "Toto je počáteční stav nového úložiště, nikoli tvrzení, že starší katalog neobsahuje žádná data.",
+    "Ukázkové profily s ID 000000 jsou mimo ostré indexy a čítače."
+  ],
+  "open_questions": [
+    "Před přesunem historických dat provést audit staršího úložiště, deduplikaci a převod do nového schématu.",
+    "Před zahájením skutečných zápisů ověřit finální formát všech čtyř entit a indexů."
+  ]
+}
