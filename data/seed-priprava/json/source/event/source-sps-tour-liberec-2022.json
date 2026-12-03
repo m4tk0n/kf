@@ -1,0 +1,33 @@
+[
+  {
+    "type": "source",
+    "key": "source-sps-tour-liberec-2022",
+    "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-liberec/",
+    "domain": "darkzin.cz",
+    "title": "S.P.S. – 30 LET JSME V HAJZLU TOUR – Liberec",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-sps-tour-liberec-2022-10-07",
+        "entity_type": "event",
+        "field_name": "name;date;venue_id;time_start;bands",
+        "evidence": "Archivní detail uvádí 7. 10. 2022, Bunkr club, Liberec, začátek ve 20:00 a kapelu S.P.S."
+      },
+      {
+        "entity_key": "band-sps-cz",
+        "entity_type": "band",
+        "field_name": "concert_history",
+        "evidence": "S.P.S. je v detailu uvedena jako účinkující kapela."
+      },
+      {
+        "entity_key": "venue-bunkr-club-liberec",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail označuje Bunkr club v Liberci jako místo konání."
+      }
+    ],
+    "notes": null
+  }
+]

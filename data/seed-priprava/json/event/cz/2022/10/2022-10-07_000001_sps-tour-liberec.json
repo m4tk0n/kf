@@ -1,0 +1,77 @@
+{
+  "type": "event",
+  "id": "000001",
+  "key": "event-sps-tour-liberec-2022-10-07",
+  "tour_id": "000001",
+  "name": "S.P.S. – Turné Jsme v hajzlu 2022 – Liberec",
+  "event_type": "concert",
+  "date": "2022-10-07",
+  "date_from": "2022-10-07",
+  "date_to": "2022-10-07",
+  "city": "Liberec",
+  "country": "CZ",
+  "country_code": "CZ",
+  "venue_id": "000001",
+  "venue_key": "venue-bunkr-club-liberec",
+  "price": null,
+  "time_start": "20:00",
+  "time_end": null,
+  "bands": [
+    {
+      "id": "000001",
+      "band_key": "band-sps-cz",
+      "name": "S.P.S.",
+      "role": "performer",
+      "order": 1,
+      "sort_order": 1,
+      "day": "2022-10-07",
+      "time_start": null,
+      "time_end": null,
+      "time_play": null,
+      "status": "confirmed_performed"
+    }
+  ],
+  "description": {
+    "period": "2022-10-07",
+    "text": "První doložená zastávka podzimní části turné Jsme v hajzlu 2022. Archivní záznam uvádí datum 7. 10. 2022, začátek akce ve 20:00, Bunkr club v Liberci a účast S.P.S. Další účinkující ani časy setů nejsou v dostupném detailu uvedeny; úplnost line-upu zůstává otevřená."
+  },
+  "urls": [
+    {
+      "type": "event_archive",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-liberec/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/sps-30-let-jsme-v-hajzlu-tour-liberec/",
+      "note": "Archivní detail dokládá název zastávky, datum, místo, adresu, začátek a účast S.P.S.",
+      "role": "secondary",
+      "supports": [
+        "name",
+        "date",
+        "venue_id",
+        "time_start",
+        "bands"
+      ]
+    },
+    {
+      "url": "https://sps.litvinoff.cz/_novinky.html",
+      "note": "Oficiální archiv kapely zařazuje Liberec 7. 10. 2022 do říjnového programu turné; prosincové shrnutí uvádí celkem 14 odehraných koncertů.",
+      "role": "primary",
+      "supports": [
+        "tour_id",
+        "bands",
+        "event_status"
+      ]
+    }
+  ],
+  "event_status": "occurred",
+  "status": "active",
+  "confidence": 0.92,
+  "verification_level": "official_tour_listing_plus_archived_event_detail",
+  "checked_at": "2026-12-03",
+  "notes": [
+    "Archivní detail uvádí pouze S.P.S.; line-up není považován za úplný.",
+    "Skutečné odehrání zastávky je přiřazeno v kontextu oficiálního souhrnu turné o 14 odehraných koncertech; samostatný report této zastávky zatím nebyl nalezen."
+  ]
+}

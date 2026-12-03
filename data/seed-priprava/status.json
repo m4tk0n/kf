@@ -2,29 +2,49 @@
   "schema_version": 1,
   "updated_at": "2026-12-03",
   "workspace": "data/seed-priprava",
-  "active_branch": null,
+  "active_branch": {
+    "id": "sps-tour-2022",
+    "root_entity": {
+      "type": "band",
+      "id": "000001",
+      "key": "band-sps-cz",
+      "name": "S.P.S."
+    },
+    "topic": "Turné Jsme v hajzlu 2022",
+    "status": "active",
+    "max_depth": 3,
+    "last_checkpoint": "Ověřena oficiální identita S.P.S., oficiální název turné a celkový počet 14 odehraných koncertů. Zapsána první zastávka 7. 10. 2022 v Liberci.",
+    "completed_steps": [
+      "Načtena metodika a prázdné indexy nového úložiště.",
+      "Ověřen oficiální profil a historie S.P.S.",
+      "Ověřeno oficiální oznámení turné a souhrn 14 odehraných koncertů.",
+      "Zapsána první zastávka Liberec 7. 10. 2022 včetně místa a zdrojů."
+    ],
+    "next_step": "Dohledat a zapsat zbývající zastávky turné včetně úplných line-upů a venue; zvlášť vyřešit rozpor Teplice 10. 12. vs 16. 12. 2022.",
+    "open_questions": [
+      "Úplnost line-upu jednotlivých zastávek zatím není ověřena.",
+      "Oficiální archiv uvádí Teplice 10. 12. 2022, Darkzin uvádí 16. 12. 2022.",
+      "Ověřit přesný stav každého vystoupení a případné přesuny."
+    ]
+  },
   "last_completed": null,
-  "next_step": "Dokončit kontrolu metodiky a ukázkových JSON profilů; poté teprve zahájit nový výzkum.",
+  "next_step": "Pokračovat další zastávkou turné Jsme v hajzlu 2022 – Ostrava 8. 10. 2022.",
   "counts": {
-    "bands": 0,
-    "venues": 0,
-    "events": 0,
-    "tours": 0,
-    "sources": 0
+    "bands": 1,
+    "venues": 1,
+    "events": 1,
+    "tours": 1,
+    "sources": 4
   },
   "next_ids": {
-    "band": "000001",
-    "venue": "000001",
-    "event": "000001",
-    "tour": "000001"
+    "band": "000002",
+    "venue": "000002",
+    "event": "000002",
+    "tour": "000002"
   },
   "production_import": false,
   "notes": [
-    "Toto je počáteční stav nového úložiště, nikoli tvrzení, že starší katalog neobsahuje žádná data.",
-    "Ukázkové profily s ID 000000 jsou mimo ostré indexy a čítače."
-  ],
-  "open_questions": [
-    "Před přesunem historických dat provést audit staršího úložiště, deduplikaci a převod do nového schématu.",
-    "Před zahájením skutečných zápisů ověřit finální formát všech čtyř entit a indexů."
+    "Nové úložiště je jediným zdrojem pravdy; žádná data nebyla importována do produkce.",
+    "Line-upy, které nejsou ve zdrojích doložené, se nesmějí domýšlet."
   ]
 }
