@@ -532,3 +532,19 @@ Pokračovat 25. 7. 2026 akcí NIGHTMARE OR REALITY 18 v Bratislavě, poté Pohod
 - Založeny source záznamy, aktualizovány slovenské indexy H/J/K/L/M/S, event a čítače. Všechny nové účasti zůstávají `announced` bez individuálního post-event potvrzení.
 - Zdroje: https://www.pohodafestival.sk/en/artist/komorny-orchester-mesta-trencin ; https://www.pohodafestival.sk/sk/artist/lucnica ; https://www.pohodafestival.sk/en/artist/meowlau ; https://www.pohodafestival.sk/en/artist/kristie-kardio ; https://www.pohodafestival.sk/en/artist/stefan-stec ; https://www.pohodafestival.sk/index.php/en/artist/human-wave-site-specific-na-garazi ; https://www.pohodafestival.sk/en/artist/kill-your-rap-idols ; https://www.pohodafestival.sk/sk/artist/jimmy-pe ; https://www.pohodafestival.sk/en/timeline/wednesday ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday
 - Aktuální čítače: 137 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000138`, venue `000033`, event `000049`. Produkční import nebyl proveden.
+
+
+### Pohoda 2026 – čtvrtek/pátek, další projekty a DJ program
+
+- Event `000048` byl rozšířen z 55 na **62 evidovaných účinkujících**.
+- Nové profily a vazby podle oficiálních profilů a časových os:
+  - `000138` DJ GÄP – čtvrtek 9. 7., 21:15–22:15, Curious City 18+; bratislavský producent, jehož EP `Burning Brakes` vyšlo v roce 2022.
+  - `000139` Regis B2B Loktibrada – pátek 10. 7., 01:10–02:10, Aréna Slovenskej sporiteľne.
+  - `000140` James Ruskin B2B TOKY – pátek 10. 7., 02:10–03:10, Aréna Slovenskej sporiteľne.
+  - `000141` Takaaki Itoh B2B The Outsiders – pátek 10. 7., 03:10–04:00, Aréna Slovenskej sporiteľne; The Outsiders je projekt bratislavského producenta Petera Strakoše (DJ HU).
+  - `000142` DJ Boss B2B Peal – pátek 10. 7., 04:00–04:50, Aréna Slovenskej sporiteľne.
+  - `000143` Júlia Kozáková – Manuša II – čtvrtek 9. 7., 16:15–17:15, Orange Stage; profil projektu eviduje alba `Manuša` (2022) a `Manuša II` (2025).
+  - `000144` DFS Radosť – pátek 10. 7., 17:45–18:45, Albatros Family Park; dětský folklorní soubor z Trenčína, založený roku 1974.
+- Čtyři B2B sety Palicavonzvreca x Pohoda jsou vedeny jako samostatné programové projekty; jednotliví účinkující nejsou sloučeni do společné identity. Všechny účasti zůstávají `announced`.
+- Zdroje: https://www.pohodafestival.sk/en/artist/dj-gap ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-regis-b2b-loktibrada ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-james-ruskin-b2b-toky ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-takaaki-itoh-b2b-the-outsiders ; https://www.pohodafestival.sk/en/artist/palicavonzvreca-pohoda-djboss-b2b-peal ; https://www.pohodafestival.sk/en/artist/julia-kozakova ; https://www.pohodafestival.sk/sk/artist/dfs-radost ; https://www.pohodafestival.sk/en/timeline/thursday ; https://www.pohodafestival.sk/en/timeline/friday
+- Aktuální čítače: 144 kapel/interpretů, 32 míst, 48 akcí, 2 turné; další ID band `000145`. Produkční import nebyl proveden.
