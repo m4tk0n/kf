@@ -328,3 +328,19 @@ Následující akce jsou dohledané v archivech Darkzin, Festivaly.eu a na ofici
 ### Další krok
 
 Deduplikovat a zpracovat nejprve koncerty 2026 a 2025. U každé akce zapsat kompletní line-up, místo a zdroje; u již existujících kapel použít jejich stabilní ID. Nové české a slovenské prioritní kapely z line-upů zařadit do rekurze do hloubky 5 hran.
+
+
+### První dokončená koncertní vazba – Kabinet Múz, Brno, 13. 2. 2026
+
+- **Event `000043` – Rozpor & Adacta – Brno 2026**, Kabinet Múz, Sukova 49/4, Brno; začátek akce 20:00, vstupné 300 Kč, návštěvnost přibližně 140 lidí.
+- Line-up: Wargame (`000072`), Mental Tension (`000073`), Adacta (`000053`) a RozpoR (`000071`). Všechny čtyři kapely podle post-event reportu vystoupily; žádná nebyla nahrazena.
+- Programové časy: Wargame 20:15, Mental Tension 21:15, Adacta 22:15, RozpoR 23:15. Report potvrzuje skutečný start Wargame až ve 20:30 a konec před 20:45; Mental Tension začali přesně v 21:15. Skutečné časy nástupu Adacta a RozpoR nejsou doloženy a zůstávají prázdné.
+- **Wargame**, ID `000072`: Bratislava, SK, d-beat crust; přesný rok vzniku nezjištěn, koncertní aktivita doložena nejpozději od 2020, první album *Wargame* (2021).
+- **Mental Tension**, ID `000073`: Trenčín, SK, hardcore punk/power violence, vznik 2016; *DEMO* (2016), *SPLIT W/ MEDICATION TIME* (2018), *SLON* (2018). Členové mají doloženou minulost v Beton, Boiling Point, Fyasko a Downstream.
+- **Kabinet Múz**, venue `000029`: Sukova 49/4, 602 00 Brno, GPS 49.1956153, 16.6125552.
+- Uloženy samostatné source záznamy pro Wargame, Mental Tension, Kabinet Múz a event. Aktualizovány indexy kapel SK/M a SK/W, míst CZ a akcí CZ/2026.
+- Aktuální čítače: 73 kapel, 29 míst, 43 akcí, 2 turné. Další ID: band `000074`, venue `000030`, event `000044`.
+
+#### Další postup
+
+Pokračovat rokem 2026 od nejnovějších koncertů RozpoR: HLUK #4 (4.9.), 17 let Azylu (29.8.), NIGHTMARE OR REALITY 18 (25.7.), Pohoda Festival (9.–11.7.), HLUK #3 (8.5.) a Zputnik & Rozpor (14.3.). Poté zpracovat rok 2025 a pokračovat rekurzí do hloubky 5 hran.
