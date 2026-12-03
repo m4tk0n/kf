@@ -1,0 +1,45 @@
+[
+  {
+    "type": "source",
+    "key": "source-event-tak-na-co-cekas-litvinov-2022-03-19",
+    "url": "https://mautic.darkzin.cz/archiv-probehlych-akci/tak-na-co-cekas-tour-2022-litvinov/",
+    "domain": "darkzin.cz",
+    "title": "Tak na co čekáš? Tour 2022 – Litvínov",
+    "source_type": "event_archive",
+    "reliability": "secondary",
+    "accessed_at": "2026-12-03",
+    "links": [
+      {
+        "entity_key": "event-tak-na-co-cekas-tour-litvinov-2022-03-19",
+        "entity_type": "event",
+        "field_name": "name;date;venue;bands",
+        "evidence": "Detail akce uvádí 19.3.2022, Hudební klub Ponorka a kapely Bez Šance, Blank Out a Švindl."
+      },
+      {
+        "entity_key": "band-bez-sance-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Bez Šance jsou výslovně uvedeni na detailní stránce akce."
+      },
+      {
+        "entity_key": "band-blank-out-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Blank Out jsou výslovně uvedeni na detailní stránce akce."
+      },
+      {
+        "entity_key": "band-svindl-cz",
+        "entity_type": "band",
+        "field_name": "event_participation",
+        "evidence": "Švindl je výslovně uveden na detailní stránce akce."
+      },
+      {
+        "entity_key": "venue-hudebni-klub-ponorka-litvinov",
+        "entity_type": "venue",
+        "field_name": "event_location",
+        "evidence": "Detail akce uvádí Hudební klub Ponorka v Litvínově."
+      }
+    ],
+    "notes": "Koncertní archivy Bez Šance a Blank Out podporují Litvínov. Bandzone archiv Švindl uvádí stejné datum, ale Mělník; tento rozpor je explicitně zachován a nevede k založení druhé akce."
+  }
+]
