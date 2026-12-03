@@ -155,3 +155,13 @@ Další ověřené zastávky turné čekají na zápis: 18. 3. Litoměřice (Bar
 - Turné: 1
 - Zdrojové záznamy: 100
 - Další ID: band `000035`, venue `000021`, event `000032`, tour `000002`.
+
+
+### Rekurze přes turné Tak na co čekáš? – Litoměřice
+
+- **Bratislavské Dievčatá**, ID `000035`: slovenská punkrocková kapela z Bratislavy, založená 8. 3. 2016. Členové Lump-Čupe, Roman K. a Mikko; tři eponymní alba (2017, 2020, 2023).
+- **18. 3. 2022 – Tak na co čekáš? Tour 2022 – Litoměřice**, event ID `000032`, klub Baronka (venue `000008`).
+- Line-up: Bratislavské Dievčatá, Bez Šance, Blank Out a Švindl. Archiv na profilu Švindl uvádí ostatní tři kapely; Švindl je proto zahrnut jako čtvrtý účinkující.
+- Čas začátku a vstupné nebyly v archivním výpisu uvedeny.
+
+Aktuální počty: 35 kapel, 20 míst, 32 akcí, 1 turné, 102 zdrojových záznamů. Další ID: band `000036`, venue `000021`, event `000033`, tour `000002`.
