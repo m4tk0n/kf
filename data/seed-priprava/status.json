@@ -3,31 +3,31 @@
   "updated_at": "2026-12-03",
   "workspace": "data/seed-priprava",
   "active_branch": "sps-jsme-v-hajzlu-tour-2022",
-  "last_completed": "Založen profil S.P.S., 14 zastávek turné, 14 venue, obousměrné vazby Tour–Event, indexy a zdroje; u 2 zastávek doplněn doložený další line-up.",
-  "next_step": "Pokračovat v rekurzivním výzkumu od line-upů 14 zastávek: dohledat další účinkující, založit jejich profily a vazby, poté jejich doložené koncerty a místa až do uživatelem požadované hloubky 5 hran. Neopakovat již zapsané entity.",
+  "last_completed": "Založeno celé turné se 14 eventy a venue; doplněny ověřené adresy/GPS u 13 míst, profily S.N.A.D. a No More Hiroshima, další doložené line-upy, zdroje a indexy.",
+  "next_step": "Pokračovat v pětih raném výzkumu od nově doplněných kapel a jejich doložených koncertů; současně doplnit line-upy zbývajících zastávek a vyřešit otevřené rozpory.",
   "counts": {
-    "bands": 1,
+    "bands": 3,
     "venues": 14,
     "events": 14,
     "tours": 1,
-    "sources": 4
+    "sources": 25
   },
   "next_ids": {
-    "band": "000002",
+    "band": "000004",
     "venue": "000015",
     "event": "000015",
     "tour": "000002"
   },
   "production_import": false,
   "notes": [
-    "Nová větev založena výslovným zadáním uživatele: S.P.S. – Jsme v hajzlu Tour 2022.",
-    "Uživatel výslovně požádal o pokračování do hloubky 5 hran; tato větev zaznamenává požadovanou hloubku 5 jako jednorázové rozšíření oproti obecné metodice.",
-    "Oficiální web kapely uvádí 14 odehraných koncertů a 14 zastávek od 7.10. do 10.12.2022. Turné je propojeno se všemi 14 samostatnými eventy.",
-    "Oficiální archiv uvádí Teplice – KNAK dne 10.12.2022, zatímco Darkzin eviduje SPS v KNAK dne 16.12.2022. Zachovat jako otevřený rozpor, nezakládat duplicitní zastávku bez dalšího ověření.",
-    "Line-up S.N.A.D. je doložen pro Plzeň 14.10.2022. Line-up Tragedis, SPS, Nežfaleš a Supertesla je doložen pro Brno 29.10.2022. U ostatních zastávek je úplný line-up otevřeným úkolem.",
-    "Sestava S.P.S. z oficiálního profilu je současný stav 2026; nesmí se automaticky považovat za sestavu v roce 2022.",
-    "Adresy, GPS, kontakty a weby jednotlivých venue zatím nebyly nezávisle ověřeny a zůstávají null.",
-    "Žádný produkční import nebyl proveden."
+    "Turné S.P.S. – Jsme v hajzlu Tour 2022 je zapsáno jako 14 chronologických eventů a propojeno s tour ID 000001.",
+    "Uživatel výslovně povolil pro tuto větev hloubku 5 hran jako jednorázové rozšíření obecné metodiky.",
+    "Založeny profily S.N.A.D. (000002) a No More Hiroshima (000003); jejich profily a zdroje jsou v katalogu.",
+    "Line-upy doplněny: Plzeň – S.N.A.D.; Aš – ETERNAL FIRE (band identity pending); Klatovy a Jindřichův Hradec – No More Hiroshima; Brno – Tragedis, Nežfaleš, Supertesla.",
+    "U Plzně zůstává rozpor místa: dobový report a jeho název uvádějí Bílej Medvěd, detail Darkzinu Klub Watt. Event zatím zachovává Bílej Medvěd podle reportu.",
+    "U Teplic zůstává rozpor data: oficiální archiv S.P.S. uvádí 10.12.2022, detail Darkzinu 16.12.2022. Bez důkazu samostatné akce nebyla vytvořena duplicita.",
+    "Adresa a GPS doplněny u 13 venue; Plzeňské místo je zatím nevyřešené. U Melodky je odlišena současná adresa a historická adresa do konce 2023.",
+    "Všechny nové soubory zůstávají v data/seed-priprava; produkční import nebyl proveden."
   ],
   "branches": [
     {
@@ -40,18 +40,22 @@
       "tour_id": "000001",
       "status": "active",
       "requested_depth": 5,
-      "last_checkpoint": "14 tour stops and venues created; known lineups added for Plzeň and Brno.",
-      "next_step": "Complete the lineup of every stop, then recurse through newly found Czech/Slovak bands and their documented events/venues up to five edges.",
+      "last_checkpoint": "14 tour events and venues registered; verified venue data for 13 places; profiles for S.N.A.D. and No More Hiroshima created; several lineups expanded.",
+      "next_step": "Continue recursion through newly discovered Czech/Slovak priority bands and their documented events up to five edges; complete remaining lineups and resolve Plzeň/Teplice conflicts.",
       "open_questions": [
-        "Teplice KNAK: official archive 10.12.2022 vs Darkzin listing 16.12.2022.",
-        "Complete lineup and performance confirmation for the other 12 stops.",
-        "Venue addresses, GPS and official contacts for 14 venues.",
-        "Verify full historical band profile details and discography where sources disagree."
+        "Complete lineup verification for the remaining tour stops.",
+        "ETERNAL FIRE identity, country and discography remain unverified.",
+        "Plzeň venue conflict: Bílej Medvěd vs Klub Watt.",
+        "Teplice date conflict: official 10.12.2022 vs Darkzin 16.12.2022.",
+        "Historical 2022 addresses should be distinguished from current venue addresses."
       ]
     }
   ],
   "open_questions": [
-    "Teplice KNAK: official archive 10.12.2022 vs Darkzin listing 16.12.2022.",
-    "Complete lineups for 12 stops."
+    "Complete lineup verification for the remaining tour stops.",
+    "ETERNAL FIRE identity, country and discography remain unverified.",
+    "Plzeň venue conflict: Bílej Medvěd vs Klub Watt.",
+    "Teplice date conflict: official 10.12.2022 vs Darkzin 16.12.2022.",
+    "Historical 2022 addresses should be distinguished from current venue addresses."
   ]
 }
