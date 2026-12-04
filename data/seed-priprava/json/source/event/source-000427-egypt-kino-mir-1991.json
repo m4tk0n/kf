@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Egypt – koncert při surrealistické výstavě, léto 1991",
+  "url": "https://www.idobryden.cz/kultura/mir-tak-to-je-kult-aneb-vzpominky-zasvecenych-38295.html",
+  "domain": "idobryden.cz",
+  "reliability": "primary",
+  "note": "Vzpomínka Jiřího Králíka, zakladatele/provozovatele Míru: v létě 1991 proběhla výstava surrealistické skupiny spojená s koncertem Egypta; v sále bylo asi 600 lidí. Přesný den a měsíc nejsou uvedeny. Publikovaný rozhovor zároveň uvádí první oficiální akci klubu 18. 10. 1991, proto je event spojován s historickou budovou kina Mír, ne s předpokladem, že klub už tehdy běžně fungoval.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000427",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000518",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000126",
+      "fields": [
+        "name",
+        "address",
+        "description"
+      ]
+    }
+  ]
+}
