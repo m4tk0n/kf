@@ -1370,3 +1370,37 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 - U eventů 000331–000362 byly odstraněny názvy měst z názvů souborů; město zůstává pouze v poli city.
 - U eventů 000331–000336 byl sjednocen title na Punishment Park bez doplněného města.
 - Aktualizovány indexy CZ/SK 1991, CZ 1993, CZ/SK/PL/DE 1994. Kontrola všech položek indexů potvrdila, že cílové soubory existují.
+
+
+## Mezinárodní větev S.O. War – Polsko, ČR a SR (1993–1994)
+
+### Nové profily
+- 000357 S.O. War (PL, Strzelce Opolskie): založeni 1987 jako Necrowar, od 1988 S.O. War, ukončili činnost 1995.
+- 000358 Los Sommros (CZ, Brno): doloženi jako brněnská hardcore/thrash-punková kapela a doprovod S.O. War na turné v říjnu 1993.
+- 000359 You Think Bad (SK, Bratislava): slovenská hardcore-punková kapela vznikající kolem roku 1992.
+- 000360 Clean Slate (CZ, Praha): hardcore/emo/indie punk; doloženi na koncertě v Olomouci v říjnu 1993 a v Košicích 29. 10. 1994.
+- 000361 Doom (GB, Birmingham): crust-punková skupina založená 1987.
+- 000362 Extinction of Mankind (GB, Oldham): crust-punková skupina založená 1992.
+- Založeno také místo Ladronka (venue 000106), doložené jako squat a místo posledního koncertu turné.
+
+### Nové akce
+- 23. 10. 1993 – Brno: S.O. War + Los Sommros + You Think Bad; pramen zmiňuje ještě jednu neidentifikovanou místní kapelu (event 000363).
+- říjen 1993 – Bratislava: S.O. War + Los Sommros (event 000364; den a venue neznámé).
+- říjen 1993 – Tábor: S.O. War + Los Sommros (event 000365; den a venue neznámé).
+- říjen 1993 – Olomouc, Klub Nausea: S.O. War + Los Sommros + Kritická Situace + Clean Slate (event 000366; den neznámý).
+- říjen 1993 – Praha, Ladronka: S.O. War + Los Sommros (event 000367; den neznámý).
+- 26. 7. 1994 – Brno: S.O. War + Doom + Extinction of Mankind (event 000368; venue není uvedena).
+
+### Zásadní zahraniční zdroj
+
+Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Pazażer a přináší podrobnou historii S.O. War, jejich polského undergroundového kontextu a cest do Československa. Potvrzuje, že S.O. War hráli v ČR/SR opakovaně, že Los Sommros s nimi cestovali a že v Olomouci se k nim přidali Kritická Situace a Clean Slate. Stejný pramen potvrzuje brněnský koncert 26. 7. 1994 s Doom a Extinction of Mankind.
+- https://punkowastrona.wordpress.com/2020/03/04/z-cyklu-kiedys-to-grali-6-s-o-war/
+- https://pablopunkart.blogspot.com/2010/05/so-war-zaprogramowana-wolnosc.html
+- https://maget.sk/viete-ako-vznikala-punkova-subkultura-na-slovensku/
+- https://obsceneextreme.cz/en/bands/detail/id/extinction-of-mankind/2007
+- https://www.punx.co.uk/bands/doom/
+
+### Další práce
+1. Najít dobový plakát nebo další report k říjnovému turné S.O. War a doplnit přesné dny, pořadí zastávek a případné další místní kapely.
+2. Ověřit další české a slovenské koncerty S.O. War z let 1992–1994, zejména společné akce s Yuppicide a Lougaroo.
+3. Procházet zahraniční fanziny a koncertní archivy dalších polských, německých, rakouských a maďarských kapel, které hrály v ČR/SR.
