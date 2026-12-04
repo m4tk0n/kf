@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "C&K Vocal",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1305-c-k-vocal",
+  "domain": "ceskatelevize.cz",
+  "reliability": "institutional",
+  "note": "Profil vychází z ČT Bigbít, CzechMusic, rozhovoru Jiřího Cerhy na Proglasu a vzpomínky Jiřího Cerhy na Ladislava Kantora publikované OSA. Zdroje se mírně rozcházejí v roce založení (1969/1970); profil uvádí 1969 podle CzechMusic a Proglasu a rozpor výslovně zachovává.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000542",
+      "fields": [
+        "name",
+        "aliases",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000438",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
