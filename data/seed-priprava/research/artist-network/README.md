@@ -3005,3 +3005,17 @@ Další krok:
 3. Dále chronologicky pokračovat třetím festivalem druhé kultury na Hrádečku 1. 10. 1977 a souvisejícími soukromými koncerty.
 4. Pokračovat v zahraniční rešerši v němčině a polštině; neověřené místo ani line-up nedoplňovat odhadem.
 5. Produkční import zůstává zakázán.
+
+
+## II. festival druhé kultury – Bojanovice, 21. 2. 1976 (zpřesnění)
+
+- Stávající event **000308** byl doplněn o konkrétní místo **000145 – Pohostinství Jednoty – sál**. Hnědá kniha o procesech s českým undergroundem výslovně uvádí sál Pohostinství Jednoty v Bojanovicích u Prahy; sál byl pronajat a MNV povolil prodloužení zavírací doby. Přesná adresa objektu není doložena.
+- Potvrzený line-up eventu nyní tvoří **The New Old Teenagers 000271, Umělá hmota 2 000273, Umělá hmota 3 000274, Sanhedrin 000272, Doktor Prostěradlo Band 000270, Bílé světlo 000267, The Hever and Vazelína Band 000261 a The Plastic People of the Universe 000258**. Při vystoupení Umělé hmoty 3 hostoval Egon Bondy. Písničkáři Karel Soukup, Svatopluk Karásek, Zdeněk Londýn Vokatý a Petr Pinďa Ouda zůstávají v poznámce, nikoli v seznamu kapel.
+- **DG 307 000259 – sporná účast:** Hnědá kniha (soupis účinkujících v archivním materiálu) a Studentské listy 1991 skupinu uvádějí, ale ČT Bigbít výslovně píše, že DG 307 nakonec nevystoupili. Akademická rekonstrukce Magdaleny Ungerové také uvádí line-up bez DG 307; pasáž s Hlavsovou vzpomínkou na vystoupení DG 307 se týká Postupic 1974, nikoli Bojanovic. DG 307 proto není v potvrzeném line-upu, rozpor je zaznamenán v eventu i source dossier.
+- **Datum:** převládající a nejlépe doložené datum je **21. 2. 1976** (oficiální historie PPU, ÚSTR a další prameny). Studentské listy 1991 uvádějí 1. 2. 1976; tento údaj je považován za chybný přepis.
+- Založen venue **000145 – Pohostinství Jednoty – sál** a samostatný source dossier. Doplněny vazby a poznámky v profilech PPU a DG 307.
+- Zdroje: Hnědá kniha (archivní dokumentace a místo); ÚSTR – *Akce Bojanovice*; oficiální historie PPU; ČT Bigbít – DG 307; Babylon revue; diplomová práce Magdaleny Ungerové; Studentské listy 1991.
+- Counters: band **569**, venue **145**, event **461**, tour **3**. Produkční import neproveden.
+
+### Další krok
+Prověřit **III. festival druhé kultury na Hrádečku, 1. 10. 1977**. Zvlášť oddělit skutečně vystupující hudební skupiny, písničkáře a hosty; ověřit, zda existují další soukromé koncerty v roce 1976 mezi Bojanovicemi a Hrádečkem.
