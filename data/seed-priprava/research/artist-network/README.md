@@ -3065,3 +3065,24 @@ Pokračovat rokem **1978**: ověřit premiéru *Pašijových her velikonočních
 
 ### Přesné pokračování
 Prověřit koncertní činnost PPU a dalších undergroundových kapel v letech **1978–1979**. Oddělit živá vystoupení od studiových nahrávek na Hrádečku, sledovat soukromé akce a vazby na Novou Vísku. Zvlášť prověřit, zda lze doložit další samostatná vystoupení po premiéře Pašijových her a před festivalem na Nové Vísce.
+
+
+## Nová Víska 1978/79 – vytěžení dobové reportáže Vokno 1/1979
+
+- Rozšířen existující event **000303 – Silvestrovský festival na Nové Vísce** (29. 12. 1978 až 1. 1. 1979). Původní line-up DOM byl doplněn podle dobové reportáže K. Havelky ve Voknu 1/1979 a pozdější vzpomínky účastníka.
+- Nově založené profily kapel/koncertních projektů:
+  - **000570 Neo Surrealistic Psycho Dada Band** (alias Neo Sun) – první doložené vystoupení 29. 12. 1978; sestava v OCR částečně nejasná.
+  - **000571 SB Trubec** (varianty BB Trubec, Bobes Band) – vznik říjen 1977; Vokno uvádí pět členů a čtvrtý koncert právě na Nové Vísce.
+  - **000572 Pepa Janíček and His Boys** – příležitostná sestava; doložena na Nové Vísce 1978/79 i na punkovém večeru 30. 6. 1979.
+  - **000573 Betlém** – pražská skupina s doloženou sedmičlennou sestavou, jazz-rockový/experimentální projev.
+  - **000574 The Water Closet Band** (alias WC Band) – jihlavská skupina, čtyřčlenná sestava doložena ve Voknu.
+  - **000575 Charlie Soukup's Electric Orchestra** – jednorázová elektrická sestava vzniklá spontánně na festivalu; neexistují doklady o stabilní skupině.
+- Line-up eventu 000303 nyní obsahuje **Neo Surrealistic Psycho Dada Band, SB Trubec, Pepa Janíček and His Boys, Betlém, The Water Closet Band, Charlie Soukup's Electric Orchestra, Umělá hmota 2, DOM a Bílé světlo**. Poslední dvě kapely doplňuje pouze pozdější vzpomínka Jaroslava Chnápka; v eventu je tento rozdíl zdrojů výslovně uveden.
+- Dobový článek dále popisuje sólové vystoupení **Františka Jirů Hordce** a **Petra Kluzáka**. Nejsou založeni jako kapelní entity. Projekt **UH and Sandwich Company** měl vystoupit, ale kvůli poruše elektroinstalace byl set odložen; následný spontánní jam není veden jako koncertní set.
+- Rozšířen event **000302 – Punk-rockový festival na Nové Vísce, 30. 6. 1979** o **Pepa Janíček and His Boys 000572**. Festival probíhal 29. 6.–1. 7. 1979; Jim Čert vystoupil sólově a není přidáván jako kapelní entita.
+- Vytvořeny samostatné source dossiers pro všech šest nových kapel a oba festivalové eventy. Aktualizovány band indexy písmen B, C, N, P, S a T.
+- Zdroje: Vokno 1/1979 (dobová reportáž, strany 5–11); studie ABS o zásahu na Nové Vísce v červnu 1979; vzpomínka Jaroslava Chnápka v Mašurkovském podzemném 23/2001; akademická práce k českému undergroundu.
+- Counters: band **575**, venue **147**, event **464**, tour **3**. Produkční import neproveden.
+
+### Další krok
+Pokračovat po chronologii roku **1979**: ověřit jednotlivá vystoupení kapel vzniklých na Nové Vísce, jejich vazby na koncerty v Praze, Jihlavě a severních Čechách; následně vytěžit festival na Nové Vísce v červnu 1979 a další punkové akce. Rozlišovat stabilní kapely od příležitostných projektů a sólových vystoupení.
