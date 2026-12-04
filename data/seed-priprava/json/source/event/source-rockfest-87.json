@@ -1,0 +1,80 @@
+{
+  "type": "event",
+  "title": "Rockfest ’87",
+  "url": "https://soapraha.gov.cz/files/publikace/1902.pdf",
+  "domain": "soapraha.gov.cz",
+  "reliability": "secondary",
+  "note": "Historický přehled uvádí Rockfest v Paláci kultury 24.–26. 4. 1987. Fotografická galerie z Rockfestu 1987 v Paláci kultury jmenovitě zachycuje F.P.B., HNF, Majklův strýček, Modrý tanky, Radegast a Zónu A. Pavel Štěpán potvrzuje koncert HNF na Rockfestu 1987 v Paláci kultury. Kmeny 0 uvádějí vedle HNF na Rockfestu 1987 také P.S. a Bratrovu svatbu; bez přesného dne a konkrétního programu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000140",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000066",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000156",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000177",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000182",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000176",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000056",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
