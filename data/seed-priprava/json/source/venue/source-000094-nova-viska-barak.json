@@ -4,7 +4,7 @@
   "url": "https://www.abscr.cz/wp-content/uploads/2018/01/sbornik14.pdf#page=362",
   "domain": "abscr.cz",
   "reliability": "institutional",
-  "note": "Studie Archivu bezpečnostních složek identifikuje usedlost č.p. 4 v Nové Vísce (dnes část obce Kadaň), uvádí vznik komunity v roce 1978, vyvlastňování od října 1979 do září 1980 a odchod posledních obyvatel v lednu 1981. Paměť národa potvrzuje stodolu jako koncertní sál a konání prvního punkového festivalu. Nově propojeno také se silvestrovským festivalem 29. 12. 1978 až 1. 1. 1979 (event 000303).",
+  "note": "Studie Archivu bezpečnostních složek identifikuje usedlost č.p. 4 v Nové Vísce (dnes část obce Kadaň), uvádí vznik komunity v roce 1978, vyvlastňování od října 1979 do září 1980 a odchod posledních obyvatel v lednu 1981. Paměť národa potvrzuje stodolu jako koncertní sál a konání prvního punkového festivalu. Nově propojeno také se silvestrovským festivalem 29. 12. 1978 až 1. 1. 1979 (event 000303). Doplněna vazba na svatební oslavu Vendelína Laurenčíka a Lenky Běhalové 8. 7. 1978, při níž sólově vystoupil Charlie Soukup (event 000465).",
   "searched_languages": [
     "cs",
     "en",
@@ -44,6 +44,17 @@
         "date",
         "start_date",
         "end_date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000465",
+      "fields": [
+        "title",
+        "date",
         "city",
         "venue_id",
         "lineup"
