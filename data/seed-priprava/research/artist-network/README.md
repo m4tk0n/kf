@@ -1186,3 +1186,19 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 3. Prověřit další doložené akce Stromboli a související vazby na Michala Pavlíčka, Báru Basikovou a projekty jejich členů.
 4. U H.R.B. dohledat rozvinutí názvu, sestavu a další koncertní historii; do té doby ponechat profil částečný.
 5. Zachovat oddělení plánovaných a skutečně odehraných vystoupení. Produkční import zůstává zakázán.
+
+
+## Historický katalog kapel bez přímé koncertní vazby – nový pokyn (4. 12. 2026)
+
+- Nové závazné pravidlo: do 31. 12. 1990 ukládat všechny identifikovatelné kapely, které se objeví v relevantních historických pramenech, bez ohledu na žánr a i tehdy, když zatím nemají přímou vazbu na český/slovenský koncert v katalogu. Důvodem je zachování historického kontextu a zdrojů, které mohou později odhalit další propojení.
+- U každé kapely zachovat skutečně doložený žánr a historické názvové etapy. Neznámé údaje neodhadovat; částečný profil je lepší než vynechání identity. Samotné založení profilu ale nikdy nedokládá účast na konkrétní akci – eventové vazby přidávat výhradně podle zdrojů.
+- Po roce 1990 zůstává dosavadní pravidlo rozšiřování podle doložené vazby na zkoumanou síť.
+
+### Progres 2 (000257) – Brno
+- Založen samostatný historický profil `000257` v `json/band/cz/p/000257_progres-2.json`, včetně source záznamu `json/source/band/source-000257-progres-2.json` a aktualizace `indexb_cz_p.json`.
+- Progres 2 je brněnská artrocková/progressive-rocková skupina. Profil rozlišuje její předchůdce The Progress Organization (1968–1971), návrat pod názvem Progres 2 v roce 1977 a souběžnou studiovou etapu Barnodaj. Část zdrojů datuje začátek koncertní etapy Progres 2 rokem 1978, kdy měla premiéru opera Dialog s vesmírem; tento rozdíl je v profilu zachován.
+- Historická osa zahrnuje Dialog s vesmírem (premiéra 27. 2. 1978), Třetí knihu džunglí (premiéra 1981), Mozek (1983/1984), přejmenování na Progres-Pokrok na konci roku 1987 a projekt Otrava krve (1988–1990). Obnovení Progres 2 následovalo v roce 1992.
+- Hlavní zdroje: Český hudební slovník Masarykovy univerzity (https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000496&option=com_mdictionary&task=record.record_detail), Encyklopedie dějin města Brna (https://encyklopedie.brna.cz/home-mmb/?acc=profil-udalosti&load=3810), Brno – město hudby (https://www.mestohudby.cz/zpravodajstvi/progres-hraje-jiz-45-let), iBrno – historie Progres 2 (https://www.ibrno.cz/kultura/59485-po-stopach-brnenskeho-bigbitu-x-progres-2.html), oficiální diskografie (https://www.progres2.org/diskografie), CzechMusic CZ/EN a Progarchives.
+- Prohledány jazyky čeština, angličtina a němčina. Německé hledání nepřineslo použitelný nezávislý pramen; negativní výsledek je zaznamenán ve source JSON.
+- Progres 2 nebyl nalezen v doložených soupiskách Mírového koncertu Olofa Palmeho v Plzni 15. 9. 1987. Není připojen do eventu `000304`; jeho profil je uložen jako samostatná historická entita bez vymyšlené koncertní vazby.
+- Counters: band `000257`, venue `000095`, event `000304`, tour `000002`. Produkční import zůstává zakázán.
