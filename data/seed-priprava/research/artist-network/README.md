@@ -1712,3 +1712,9 @@ Tato větev se týká výhradně pop-punkové kapely Selfish z Tuchlovic (vznik 
 - 14. 11. 2008 – Blansko, Rachota: Suffer archiv uvádí Selfish + NSOS. Protože stejný archiv prokazatelně eviduje řadu koncertů českého Selfish, jde o silnou stopu, nikoli však zatím o nezávisle potvrzenou identitu. Nevyřazovat, ale vést jako „pravděpodobný“ do dohledání plakátu nebo profilu účinkujících.
 
 Po doplnění je v pracovním seznamu 24 konkrétních koncertních položek (včetně dvou ne zcela potvrzených identit). Nejde o kompletní historii: biografie uvádí více než deset koncertů s Iné Kafe už v roce 2002 a přes padesát, resp. téměř sedmdesát koncertů v letech 2003 a 2004. Zásadní otevřený úkol zůstává vytěžit všech 42 koncertních položek z profilu Bandzone a dohledat archivy Iné Kafe a dalších spoluúčinkujících.
+
+
+### Doplnění rešerše – 21. 12. 2004
+- 21. 12. 2004, Praha – Futurum Music Bar: Iné Kafe (SK), Selfish (CZ, Tuchlovice) a Houba (CZ, Ústí nad Labem). Dobová reportáž v časopise Protein, leden 2005, str. 25, výslovně označuje Selfish a Houba za předkapely Iné Kafe a uvádí pražské Futurum a datum 21. 12. Rok 2004 je určen podle data vydání čísla (leden 2005) a redakční uzávěrky 20. 12. 2004. Identitu Selfish potvrzuje žánrová a geografická shoda s profilem Bandzone „Selfish pop-punk / Tuchlovice“ a biografie kapely, která uvádí více než deset společných koncertů s Iné Kafe v roce 2002. Záznam je potvrzený; nezaměňovat s finským Selfish (000313).
+- Zdroj: https://www.protein.ymca.cz/storage/1240825335_sb_p_05_01.pdf#page=25
+- Identifikační kontrola: https://bandzone.cz/selfish?at=info (český profil, Tuchlovice, pop-punk, sestava Reeko/Maart/Domek/Novas); https://o-skupine.hudebniskupiny.cz/selfish (historie společných koncertů s Iné Kafe).
