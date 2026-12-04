@@ -2281,3 +2281,55 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 3. Dohledat datum a celý line-up koncertu na Štvanici (Garáž, Plastic People, Psí vojáci a Slobodná Európa).
 4. Najít konkrétní dobové koncerty Slobodné Európy v Čechách v letech 1990–1991 a případné další zastávky po vydání Pakárně; teprve poté rozvíjet další kapely a místa.
 5. U bratislavského vyprodaného koncertu s cca 800 lidmi ověřit, zda šlo o 24. 2. 1990 v DK Vajnorská, nebo o jinou akci.
+
+
+## Slobodná Európa – koncertní propojení přes Akutní otravu (1989 a 1992), nová větev pražského undergroundu (2026-12-04)
+
+### Nově doložené koncerty
+- **19. 12. 1989 – Klub 007 Strahov, Praha: první koncert Akutní otravy.** Vlastní biografie Akutní otravy uvádí první koncert s Kritickou situací a Českou disharmonií. Oficiální web České disharmonie potvrzuje datum 19. 12. 1989, místo na Sedmičce i oba spřízněné soubory. Vytvořen event 000425; Klub 007 je existující venue 000101.
+- **29. 4. 1992 – Štvanice, Praha: 1. pražská rocková událost.** Vlastní biografie Akutní otravy označuje akci za její poslední koncert a uvádí, že zde hrály mimo jiné Půlnoc, Hudba Praha, Prouza, Priessnitz a Slobodná Európa. Vytvořen event 000424 a obecná lokalita Ostrov Štvanice 000124. Přesná část ostrova ani pódium nejsou známy; venue má proto adresu a GPS ponechané jako null.
+- Line-up eventu 000424 je záměrně označen jako částečný, protože zdroj používá formulaci „mimo jiné“. Nejsou domýšleni další účinkující ani pořadí vystupujících.
+- Koncert 29. 4. 1992 na Štvanici se **nesmí** automaticky ztotožnit s jiným, retrospektivně popsaným koncertem Slobodné Európy na Štvanici s Garáží, Plastiky a Psími vojáky. Pro druhou vzpomínku není zatím dohledáno datum ani program; může jít o samostatnou akci.
+
+### Nové profily a historické vazby
+- 000511 Půlnoc – pražský underground, založení 1988, vazba na bývalé členy Plastic People; profily a diskografie z ČT Bigbít, CzechMusic a akademické práce.
+- 000512 Hudba Praha – pokračování Jasné Páky od roku 1984, pražská rocková/new-wave scéna; diskografie a sestavy z ČT Bigbít a dalších hudebních katalogů.
+- 000513 Prouza – Frýdek-Místek, vznik 1989, první koncert 17. 11. 1989 v Ostravě, alba V otrhaném domě (1990) a Ve dne v noci (1992); zdroje ProjektPunk, CzechMusic a městský profil. Městský zdroj popisuje koncertní tandem Prouzy a Priessnitz.
+- 000514 Priessnitz – Jeseník, vznik 1989 z punkových Chlapů z práce; alba Freiwaldau a Nebel (1992); oficiální web, Český hudební slovník a iDNES.
+- 000515 Akutní otrava – pražský frýbcore/hardcore, 1989–1992; první koncert 19. 12. 1989, přibližně 23 koncertů, demo a účast na sampleru Epidemie; vlastní biografie kapely.
+- 000516 Chlapi z práce – jesenická punková kapela, předchůdce Priessnitz, založení uváděno 1986, stabilizace sestavy kolem 1987, přejmenování 1989. EL-34 je uvedeno jen jako raný název/alias; Jaromír Švejdík vzpomíná, že pod ním pravděpodobně ještě veřejně nevystoupili, proto nemá samostatný profil.
+- 000517 Česká disharmonie – pražský underground s počátky kolem 1985; vlastní historie upozorňuje na nejisté přesné datum založení. Doloženo demo z října 1989 a účast na koncertu Akutní otravy na 007.
+- Nové profily jsou propojené s eventy 000424 a 000425; existující profily Kritická situace 000212, Jasná Páka 000235, Psí vojáci 000185 a Plastic People 000258 zůstávají bez duplicitního importu.
+
+### Další jména z profilu Akutní otravy
+- Vlastní biografie Akutní otravy zmiňuje jako spřízněné kapely Kritickou situaci, Mdlobu, Zelené kanibaly, Číšníky, Svobodné slovo a Stres.
+- V seed datech už existují Kritická situace 000212, Zelení kanibalové 000215, Svobodný slovo 000216 a Stres 000217.
+- Pro Mdlobu a Číšníky zatím nebyly nalezeny dostatečně spolehlivé samostatné profily ani přesná data společných koncertů. Nejsou proto vytvořeny nové profily ani eventy; pokračovat cíleným dohledáním jejich identity a prvních let.
+- Česká disharmonie potvrzuje, že její první demo vzniklo v říjnu 1989 ve Slunečnici na Jižním Městě. Zatím není doložen samostatný veřejný koncert v tomto prostoru, proto se nezakládá event ani venue.
+
+### Zdroje
+- https://bandzone.cz/akutniotrava – vlastní biografie Akutní otravy: vznik, první a poslední koncert, spoluúčinkující, styl, nahrávky.
+- https://disharmonie.cz/page/4/ – oficiální potvrzení koncertu 19. 12. 1989 na Sedmičce s Akutní otravou a Kritickou situací.
+- https://disharmonie.cz/historie/ – vlastní historie České disharmonie a demo z října 1989.
+- https://www.ceskatelevize.cz/specialy/bigbit/kapely/2996-pulnoc/ – historie a sestava Půlnoci.
+- https://www.ceskatelevize.cz/specialy/bigbit/kapely/1172-hudba-praha/ – historie Hudby Praha.
+- https://www.projektpunk.cz/online/Prouza – archivní záznamy a diskografie Prouzy.
+- https://www.priessnitz.com/bio a https://priessnitz.com/diskografie – oficiální historie a diskografie Priessnitz.
+- https://www.magazinuni.cz/hudba/jaromir-99-porad-nestiham-takze-dobry/ – vzpomínky Jaromíra Švejdíka na EL-34 a Chlapy z práce.
+
+### Změny v datech
+- Nové band profily: 000511–000517.
+- Nová venue: 000124 Ostrov Štvanice.
+- Nové eventy: 000424 (29. 4. 1992, Štvanice) a 000425 (19. 12. 1989, Klub 007).
+- Aktualizovány indexy kapel A/C/H/P, indexy eventů CZ 1989 a 1992, index míst CZ a counters.
+- Profil Slobodné Európy 000507 a jeho source JSON propojeny s eventem 000424.
+- Counters po zápisu: band 517, venue 124, event 425, tour 3. Completed počty odpovídají 517 band profilům, 124 venue profilům, 421 eventům a 3 tour záznamům.
+- Žádné produkční záznamy nebyly změněny.
+
+### Další krok
+1. Identifikovat a datovat samostatný porevoluční společný koncert ve vyprodané Lucerně s Pražským výběrem, Dežem Ursinym, Plastic People, Lucií a Slobodnou Európou.
+2. Dohledat přesný program a datum punkové akce v Bunkru pod Stalinovým pomníkem (cca 5 000 lidí); nezaměňovat popis místa s automatickým datováním otevření klubu Bunkr.
+3. Prověřit, zda existoval ještě další koncert Slobodné Európy na Štvanici s Garáží, Plastiky a Psími vojáky, odlišný od doložené 1. pražské rockové události 29. 4. 1992.
+4. Dohledat první vyprodaný bratislavský koncert s cca 800 návštěvníky a ověřit, zda šlo o DK Vajnorská 24. 2. 1990.
+5. Cíleně identifikovat Mdlobu a Číšníky a jejich koncertní vazby s Akutní otravou; ostatní čtyři spřízněné kapely již mají profily.
+6. Teprve po ověření pokračovat dalšími doloženými koncerty a festivaly Slobodné Európy v letech 1990–1992.
