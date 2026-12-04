@@ -1585,3 +1585,13 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 1. Pokračovat srpnovými a podzimními koncerty 1993 v Prievidzi, Nitře, Brně, Vranově nad Topľou a Košicích.
 2. Dohledat původ a profily 5 Minút Strachu, Bloodline, Transcend, FH72 a No More.
 3. Prověřit, zda se zahraniční turné Outface a dalších amerických kapel dá doložit dobovým tiskem nebo koncertními letáky.
+
+
+## Konsolidace 1992–1993 a kontrola unikátních ID (4. 12. 2026)
+
+- Dokončena kontrola všech profilů, míst, akcí a turné podle úplného Git tree. Aktuálně 456 kapel, 118 míst, 405 akcí a 3 turné; všechny entity ID jsou unikátní.
+- Nové profily z pozdního roku 1993: No a Čo (000441), Hudba Hromadného Ničenia (000442), Tesne Pred Koncertom (000443), Invázia (000444), Zack Ahoi (000445), Hunger (000446), T.P.K. (000447), B.B.C. (000448), Black Hearts (000449), Nomen Mortis (000450), Davová Psychóza (000451) a přesunutý Concrete Sox (000452).
+- H.U.P. (000427) bylo podle Databáze slovenského punku identifikováno jako slovenská kapela ze Žiliny a přesunuto do slovenského indexu.
+- Opraveny kolize přidělených ID: 000438–000440 zůstávají M.V.D., Dropdead a Juggling Jugulars; 000326 zůstává Mrtvá Budoucnost a Concrete Sox má nově ID 000452.
+- Deduplikace koncertů: 13. 6. 1993 Košice sloučeno do eventu 000310, 18. 6. 1993 Košice do 000315 a 19. 7. 1993 Dolní Lutyně do 000311; do posledního byl doplněn částečný profil No More (000437). ID 000406, 000408 a 000409 jsou vyřazena a nesmějí být znovu použita. Koncert Košice 4. 3. 1993 má unikátní ID 000407.
+- Poslední nedokončená větev zůstává dobový fanzinový výzkum 1987–1989: Voknoviny č. 4/1988 (Třanovice), č. 5/1988 (Dasnice a Suchdol), Attack, Schrott Magazin, Inflagranti a Šot.
