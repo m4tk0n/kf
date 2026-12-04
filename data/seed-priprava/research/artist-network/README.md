@@ -1900,8 +1900,8 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Založeno místo `000120` – VŠ klub Konventná, Bratislava. Zdroje uvádějí ulici nejednotně jako Konventná a Panenská; číslo domu nebylo ověřeno, proto zůstává adresa null.
 
 ### Nové a aktualizované profily
-- Založen profil Kosa z nosa `000472` (SK, Bratislava): založení Braňem Špačkem a Borisem Ondreičkou v roce 1987, punkrockové začátky a pozdější alternativní/post-punkové směřování.
-- Založen částečný profil Pokrytci `000473` (SK, Bratislava). Zatím je doložena účast na koncertu 30. 8. 1988; vznik, členové, další koncerty a nahrávky nejsou ověřeny.
+- Založen profil Kosa z nosa `000475` (SK, Bratislava): založení Braňem Špačkem a Borisem Ondreičkou v roce 1987, punkrockové začátky a pozdější alternativní/post-punkové směřování.
+- Založen částečný profil Pokrytci `000476` (SK, Bratislava). Zatím je doložena účast na koncertu 30. 8. 1988; vznik, členové, další koncerty a nahrávky nejsou ověřeny.
 - Profily Lord Alex `000469` a Mladé rozlety `000470` doplněny o konkrétní koncert a jeho prameny.
 
 ### Důležitá bibliografická poznámka
@@ -1920,10 +1920,56 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 ## In Flagranti č. 11 – recenze bratislavské scény 1989 (2026-12-04)
 
 - Online popis čísla 11 uvádí úvodní text „Horiaca Bratislava“ a soubor recenzí koncertů punkových kapel uskutečněných během roku 1989. Výňatek jmenuje Anesthéziu, Lord Alex a Kosa z nosa; u Lord Alex zmiňuje 18 skladeb. Přesná data, místa a další line-upy nejsou v dostupném popisu uvedeny.
-- Založen částečný profil Anestézia `000474` (SK; město a další biografické údaje neověřeny). Fanzin ji charakterizuje jako směs hardcore, punku a AC/DC. Chronologie Lord Alex uvádí, že Mikko (Miroslav Šimboch) v Anestézii hrál od ledna do léta 1989. Nezaměňovat s českou thrashmetalovou Anestesia z Košťan/Teplic, založenou 1993.
-- Profily Lord Alex `000469` a Kosa z nosa `000472` doplněny o vazbu na recenze v In Flagranti č. 11. Rejstřík periodik propojuje číslo s Anestézií, Lord Alex a Kosa z nosa.
+- Založen částečný profil Anestézia `000477` (SK; město a další biografické údaje neověřeny). Fanzin ji charakterizuje jako směs hardcore, punku a AC/DC. Chronologie Lord Alex uvádí, že Mikko (Miroslav Šimboch) v Anestézii hrál od ledna do léta 1989. Nezaměňovat s českou thrashmetalovou Anestesia z Košťan/Teplic, založenou 1993.
+- Profily Lord Alex `000469` a Kosa z nosa `000475` doplněny o vazbu na recenze v In Flagranti č. 11. Rejstřík periodik propojuje číslo s Anestézií, Lord Alex a Kosa z nosa.
 - Plný sken čísla je odkazován přes MediaFire, ale odkaz v současnosti není přístupný přes veřejný nástroj. Zatím proto nevzniká žádný nový event ani venue. Voknoviny text „P. Inflagranti – Volá Bratislava“ je samostatná dobová reportáž a nesmí být zaměněn za fanzin In Flagranti.
 - Zdroj: https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-11.html ; https://csmusic.cz/skup-1103-lord-alex
 
 ### Další krok
 - Získat úplný obsah In Flagranti č. 11 a rozlišit jednotlivé recenze koncertů. Teprve podle konkrétních dat, míst a sestav založit eventy; z textu zatím vycházejí pouze vazby periodikum → kapely.
+## In Flagranti č. 6 – Jarocin ’87 a přerušená veřejná zkouška v Horském parku (2026-12-04)
+
+### Bibliografické a obsahové potvrzení
+- Rozhovor s Peterem „Koňýkem“ Schredlem potvrzuje, že číslo 6 vyšlo v říjnu 1987 a obsahovalo jeho reportáž z Jarocinu ’87, recenzi koncertu Die Toten Hosen v Plzni a text o přerušené akci v bratislavském Horském parku. Tím se propojuje In Flagranti s již existujícím eventem 000304 (Mírový koncert Olofa Palmeho, Plzeň 15. 9. 1987), eventem 000292 (koncert Feeling B na festivalové louce v Jarocinu) a novým eventem 000413.
+- Koňýk dále uvádí, že první číslo vyšlo v únoru 1987, číslo 12 v listopadu 1989 a číslo 15 (poslední původní) v březnu 1991. Rozpracované číslo 16 dokončil až při stěhování v roce 1999; neznamená to pravidelné vydávání do roku 1999.
+
+### Bratislava – Horský park, září 1987
+- Založen event `000413`: `event/sk/1987/09/1987-09-xx_000413_prerusena-verejna-zkouska-horsky-park.json`, status `interrupted`, město Bratislava, místo popsáno jako vysokoškolský klub v Horském parku; venue ID a adresa zůstávají null, protože přesné označení klubu nebylo doloženo.
+- Dobová reportáž Voknovin č. 3 „K holiči do Bratislavy“ uvádí veřejnou zkoušku ve vysokoškolském klubu na Horském parku, první vystupující kapelu bez zaznamenaného jména a policejní zásah. Pozdější účastnické vzpomínky a profil Krachu potvrzují, že Barbus odehrál celý set a Krach začal hrát, než policie koncert přerušila.
+- Založen profil Barbus `000479` (Bratislava, 1986–1987) a Krach `000478` (Bratislava, přibližně 1985/86–1987), oba včetně diskografie a časově rozlišené sestavy. Existující Tlak `000472` a Zóna A `000056` jsou v line-upu vedeny jako plánovaní, ale nevystupující.
+- Zdroje se rozcházejí v počtu skladeb Krachu: Veslo vzpomíná na dvě, jiné retrospektivní záznamy uvádějí třetí či čtvrtou skladbu. Dobový reportér navíc popisuje první kapelu jako neznámý neopunk; pozdější vzpomínka označuje za první Barbus. Neznámá skupina není identifikována ani profilována.
+- Voknoviny uvádějí „v pátek 27. září“, ale 27. 9. 1987 nebyla pátek. Proto je datum ponecháno pouze jako září 1987; přesný den se nepřebírá bez ověření.
+
+### Jarocin 1987 – festivalový rámec a zahraniční síť
+- Založen festivalový event `000414`: `event/pl/1987/08/1987-08-05_000414_festiwal-muzykow-rockowych-jarocin-87.json`, datum 5.–9. 8. 1987 podle archivu IPN, město Jarocin, bez jediného venue ID, protože festival používal velkou scénu na stadionu a soutěžní malou scénu v amfiteátru.
+- Line-up je záměrně částečný: čtyři laureáti Detonator BN `000480`, Wańka Wstańka `000481`, Wilczy Pająk `000482` a Stan Zvezda `000483`, dále host Czesław Niemen a samostatně doložené Feeling B `000243`, které hrály na festivalové louce mimo oficiální pódia. Samostatný koncert Feeling B zůstává eventem `000292`.
+- Založeny čtyři polské profily: Detonator BN (Sochaczew, melodický punk s hobojem), Wańka Wstańka (Rzeszów, punk/rock’n’roll), Wilczy Pająk (Poznań, heavy/thrash metal; později Wolf Spider) a Stan Zvezda (Warszawa, raný punk, v roce 1987 rock’n’roll/rockabilly). Zdroje kombinují archiv IPN, polský tisk, městské zdroje, hudební databáze a odbornou studii.
+- Archiv IPN uvádí 5.–9. 8. 1987; některé jiné polské přehledy a festivalový folder uvádějí 5.–8. 8. Rozpor zůstává zaznamenán, pro event je použito datum z archivu IPN. Výčet šesti účinkujících není úplným line-upem.
+- Voknoviny/Koňýk potvrzují reportáž z Jarocinu ’87 v In Flagranti č. 6. Zahraniční rozšíření se dále soustředí na ověřený festivalový program, nikoli na všechny kapely z katalogových seznamů bez důkazu, že skutečně vystoupily.
+
+### Oprava kolize ID kapel
+- Při následném auditu bylo zjištěno, že ID `000472`, `000473` a `000474` již patřila existujícím profilům Tlak, CBB a Halušky. Nově přidané Kosa z nosa, Pokrytci a Anestézia byly proto přečíslovány na `000475`, `000476` a `000477`; jejich původní chybné soubory byly odstraněny, nové soubory, indexy, event `000412` a source vazby opraveny. Původní profily Tlak, CBB a Halušky nebyly změněny ani přepsány.
+
+### Další krok
+- Získat úplný sken In Flagranti č. 11 a vytěžit jednotlivé recenze na konkrétní koncerty; online popis zatím potvrzuje pouze Anestéziu, Lord Alex a Kosa z nosa. Poté pokračovat ve vytěžení původního folderu Jarocin ’87 a rozšiřovat polské profily a eventové vazby jen u doložených skutečných vystoupení.
+
+### Zdroje
+- https://bandzone.cz/fan/thomasss?at=blog&bp=42
+- https://www.vons.cz/data/pdf/voknoviny/voknoviny_03.pdf#page=4
+- https://muzika-komunika.blogspot.com/2009/09/barbus-prve-vydanie.html
+- https://www.databazapunku.sk/kapela/krach/
+- https://bandzone.cz/lordalex?at=info&vc=1
+- https://muzika-komunika.blogspot.com/2014/01/lord-alex-televizna-rodina-2006.html
+- https://www.sav.sk/journals/uploads/03122129michela%20a.pdf#page=5
+- https://www.archiwum.ipn.gov.pl/pl/archiw/archiwalia/archiwalia-lodz/31610%2CFestiwal-Muzykow-Rockowych-w-Jarocinie.html
+- https://venco.com.pl/~gregland/jarocin-festiwal/1987/1987.html
+- https://e-sochaczew.pl/artykul/sochaczewskie-punki-zdetonowaly-n1209673
+- https://e-sochaczew.pl/artykul/zlote-lata-sochaczewskiego-n2397808
+- https://ziemiasochaczewska.sochaczew.pl/files/media/archiwalne-wydania/2012/Ziemia_nr_34_2012.pdf#page=17
+- https://erzeszow.pl/print/47/14113/14116
+- https://musicbrainz.org/artist/79acc1ac-dfa7-437c-a70b-eceee9040a5e
+- https://www.metal-archives.com/bands/wolf_spider/2624
+- https://muzyka.interia.pl/metal/news-wolf-spider-powraca-po-20-latach%2CnId%2C1655283
+- https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=21
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
