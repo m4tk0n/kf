@@ -150,3 +150,89 @@ Aktualizováno: 2026-12-04
 3. Prověřit Open Air Fest Prysk 11. 7. 2009 a Křikloun fest Louny 2022.
 4. Rozpracovat personální vazbu Šukec ↔ Totální nasazení z primárních nebo dobových zdrojů.
 5. Rozpracovat Stars Are So Far a ověřit Matesovo členství.
+
+
+## Rozšíření – Ewol Punk Fest 2010 a Kladenská scéna
+
+### Ewol Punk Fest No. 3 – 25. 9. 2010
+- Místo: Dům kultury / kulturní dům Kladno.
+- Bezstarost vystoupili v 16:00 jako vítěz internetové soutěže regionálních kapel.
+- Program podle iKladno:
+  - Bezstarost
+  - Nežfaleš
+  - Vnitřní Faktor
+  - The Fialky
+  - Peshata
+  - Falešný Obvinění
+  - Pipes and Pints
+  - Ska-Pécs
+  - Odpad
+- Program podle e15 potvrzuje stejné hlavní účinkující a výslovně uvádí, že Bezstarost byli vítězem internetové soutěže.
+- Zdroje:
+  - https://www.ikladno.cz/ewol-punk-fest-no-3-ke-konci-zari
+  - https://www.e15.cz/magazin/vnitrni-faktor-natoci-zivy-koncert-844433
+- Tato akce vytváří samostatné vazby Bezstarost ↔ Nežfaleš, Vnitřní Faktor, The Fialky, Peshata, Falešný Obvinění, Pipes and Pints, Ska-Pécs a Odpad.
+- Název akce se ve zdrojích objevuje jako „Ewol Punk Fest No. 3“, „Ewol Fest“ i „Ewol Punk Fest 2010“; kanonicky používat „Ewol Punk Fest No. 3 (2010)“.
+
+### Nové personální vazby Bezstarost ↔ Wajgl
+- Profil Bezstarost uvádí příchod zpěváka Ďuďu v červnu 2009 a označuje jej jako ex-Wajgl.
+- Samostatný profil Wajgl uvádí vznik v létě 2005, první vystoupení v únoru 2006 a demo nahrávky „Až tu nebudem“ (2006) a „Tam, kde je ticho“ (2008).
+- Starší profil Punk.cz uvádí první koncert Wajgl 18. 2. 2006 v Krušovickém sklípku na Kladně.
+- Zdroje:
+  - https://bandzone.cz/wajgl
+  - https://www.punk.cz/index.asp?menu=602&pgf0=20&record=5505&tot0=216
+- Pozor na možnou záměnu přezdívek: profil Falešný Obvinění uvádí „Wajgi“ jako zpěv/basu; zatím není prokázáno, že Wajgi = Ďuďu. Neslučovat identity bez přímého důkazu.
+
+### Falešný Obvinění – profil a historie
+- Punkrocková kapela z Kladna; vznik 2003 podle Punk.cz (kapela začala vznikat na přelomu 2001/2002 podle delšího textu na témže profilu).
+- První koncert: 17. 12. 2004, Kladno – bar Barnie.
+- Sestava od 2009 podle Punk.cz: Wajgi (zpěv, basa), MildaLik (kytara, zpěv), Bart (sólová kytara), Jarda (bicí).
+- Zdroje:
+  - https://www.punk.cz/index.asp?menu=602&record=13005
+  - https://bandzone.cz/fo
+- Rozpor v dataci založení: stručná položka uvádí 2003, rozšířený text počátek 2001–2002. Zatím uvádět „vznik 2001–2003, přesný rok nejednotný v sekundárním zdroji“.
+
+### Rumble Ansamble – úplný profil a návaznost na Bezstarost / Falešný Obvinění
+- Oficiální biografie uvádí, že Bezstarost vznikla ve Pcherách v letech 2007/2009 a fungovala do 2015.
+- V roce 2020 se zastavila činnost jiné kladenské kapely, v níž působili Peťák, Svobi, Kuba, Vojta a Ciril; následně Ďuďu navrhl oživit Bezstarost, ale skupina se rozhodla pro nový projekt.
+- Rumble Ansamble vznikli na začátku roku 2022; první demo „Krásný a zvláštní“ / „Kladenskej punk“; první vystoupení následovalo po přípravě v roce 2022.
+- Sestava uvedená na oficiálním webu: Ďuďu (zpěv), Svobi (kytara/vokály), Alfy (kytara), Peťák (basa/vokály), Vojta (bicí).
+- Oficiální profily:
+  - https://www.rumbleansamble.cz/bio/
+  - https://www.rumbleansamble.cz/
+- Oficiální biografie popisuje Svobiho jako zakladatele Bezstarost a bývalého člena Falešný Obvinění (2012–2020); Peťáka jako zakladatele Bezstarost a bývalého člena Falešný Obvinění; Ďuďu jako ex-Wajgl a ex-Bezstarost; Vojtu jako ex-Wajgl a ex-Svoloč.
+- Vznik Rumble Ansamble je navíc potvrzen novinkou na profilu Bezstarost z 24. 2. 2022.
+- V roce 2024 Rumble Ansamble pokřtili album „Anděl i ďábel mají číra“ v klubu Auto Da Fé na Kladně; report uvádí jako hosty Apple Juice a The Fialky.
+- Zdroj: https://www.ireport.cz/fotoreporty/rumble-ansamble-pokrtili-sve-album-gratulovat-prijeli-i-the-fialky
+
+### Rumble Ansamble – KřikLoun Fest no. 5 (2022)
+- 18. 6. 2022, Klub Stromovka, Louny.
+- Rumble Ansamble jsou uvedeni v line-upu společně se Stamp Out System, Roztrhlej Dedáč, Nízká úroveň, S.A.S., Svoloč, Reckless, Do řady!, Plexis a Průser.
+- Zdroj:
+  - https://bandzone.cz/koncert/ (záznam potvrzený také koncertními výpisy)
+  - https://bandzone.cz/visiondays?at=gig&gy=2022
+  - https://bandzone.cz/nizkaurovenrokycany?at=gig&gy=2022
+- Poznámka: původní novinka Bezstarost avizovala červnový koncert na Křikloun festu; dohledaný konkrétní záznam potvrzuje datum 18. 6. 2022 a line-up. Název se v archivech zapisuje „KřikLOUN FEST no.5“.
+
+### Nová událost S.N.A.D. – ČKSD CUP 2026
+- 11. 7. 2026, Prysk, Česko, start 14:00; S.N.A.D. jsou uvedeni mezi vystupujícími spolu s Reckless, S.P.S., Zputnik, Cocotte Minute a dalšími.
+- Zdroj: https://bandzone.cz/koncert/561132-2026-07-11-snad-cksd-cup
+- Pozor: nejde o stejnou událost jako Open Air Fest v Prysku 11. 7. 2009; pouze shoduje se datum a místo v různých letech.
+
+### Další ověřené koncertní propojení S.N.A.D.
+- 17. 4. 2010, Teplice, Klub Hvězda: Sandokan Rebells, Falešný Obvinění, Odpad (SK), S.N.A.D.
+- Zdroj: https://www.punk.cz/index.asp?menu=603&record=11098
+- Propojuje S.N.A.D. s kapelami z Kladna a Slovenska a s klubem Hvězda v Teplicích.
+
+### Nová událost In Public Ill – Koupák 2010
+- Profil In Public Ill uvádí novinku z 25. 10. 2014, že nový basák Mates přišel ze strašické kapely Stars Are So Far.
+- Galerie profilu uvádí „Koupák 2010“ jako jednu z fotogalerií, zatím bez potvrzeného line-upu a přesného místa.
+- Zdroj: https://bandzone.cz/inpublicill
+- Zatím nepřidávat Koupák 2010 jako samostatnou akci bez ověření města, data a místa.
+
+## Aktualizovaný další krok – pokračující větve
+1. Ověřit a doplnit profily kapel z Ewol Punk Festu 2010: Nežfaleš, Vnitřní Faktor, The Fialky, Peshata, Pipes and Pints, Ska-Pécs, Odpad; dále místa a pořadatele.
+2. Rozpracovat Rumble Ansamble od oficiální sestavy a koncertů 2022–2026; sledovat personální vazby zpět na Bezstarost, Falešný Obvinění, Wajgl a Svoloč.
+3. Rozpracovat Falešný Obvinění a Wajgl, ale neslučovat Wajgi a Ďuďu bez důkazu.
+4. Dohledat konkrétní koncerty Bezstarost z let 2009–2015 včetně klubů, festivalů a spoluúčinkujících.
+5. Rozpracovat S.N.A.D. koncertní archiv podle let a propojit jej s Kladnem, Teplicemi, Pryskem a dalšími místy.
