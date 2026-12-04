@@ -1645,3 +1645,57 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 2. Rozpracovat říjnové turné Selfish/Uutuus 1993 v Belgii a Lucembursku; ověřit 15., 16. a 28. říjen proti dobovým plakátům, reportům a archivům klubů.
 3. Dohledat zbývající dvě české zastávky z údaje BYOFL 1994; Trutnov zatím zůstává pouze ročníkovou stopou bez eventu.
 4. Nezaměnit finský Selfish (000313) s českým Selfish (000468, Tuchlovice, od 1997). Česká skupina nemůže být účastníkem koncertů z let 1992–1994.
+
+
+## Český Selfish (CZ, 000468) – koncertní rešerše (4. 12. 2026)
+
+Tato větev se týká výhradně pop-punkové kapely Selfish z Tuchlovic (vznik 1997), nikoli finské crust kapely Selfish (000313).
+
+### Rozsah a limity
+- Oficiální biografie uvádí přes deset společných koncertů s Iné Kafe v roce 2002, přes 50 koncertů v roce 2003 a téměř 70 v roce 2004. Zatím se podařilo dohledat jen malou část konkrétních dat; archivní seznam proto nelze označit za úplný.
+- V roce 2023 kapela sama oznámila dva návratové koncerty v původní sestavě Reeko, Maart, Novas, Domek.
+
+### Konkrétní dohledané koncerty
+| Datum | Město | Místo | Line-up / poznámka | Stav |
+|---|---|---|---|---|
+| 2003-01-25 | Havlíčkův Brod | MC Wagon | No Side, Albion, Selfish, Fourth Face, Malformed Thought, Mechanický Pomeranč | archiv Suffer |
+| 2003-05-24 | Hradec Králové | El Diablo | Selfish, Uffohorn | archiv Suffer |
+| 2003-05-30 | Nové Strašecí | fotbalové hřiště | Selfish, Jack's; report Houba potvrzuje i Vanuatu Tuvali a Houba | potvrzeno reportem |
+| 2003-11-21 | Písek | Paluba | Selfish, Zpraku | archiv Houba |
+| 2003-12-25 | Říčany u Prahy | Maka Bar | No Side, Houba, Selfish, Dogs Grape, R.A.F. | archiv Suffer; lineup Houba se liší/neúplný |
+| 2004-03-13 | Havlíčkův Brod | Roxor | archiv Houba uvádí „Selfi…“ vedle Zeměžluče; identitu je nutné potvrdit | kandidát, nepočítat do jistých |
+| 2004-12-11 | Cheb | Za vodou | Albion, Selfish, Eternal Fire | archiv Suffer |
+| 2005-05-20 | Volyně | KD Na Nové | Z Ničeho Nic, GOOS, In Public Ill, Selfish, Suffer | dobový report Fobia Zine |
+| 2005-06-11 | Sokolov | koupaliště | Iné Kafe, Clou, The Airbags, Selfish, Fourth Face a další | archiv Suffer |
+| 2005-06-18 | Blansko | Zeus | Plus Mínus, Zpraku, Clou, Selfish, R.A.F., The Rest, Illegality, Dark Way Dawn, Peach U.S. | archiv Suffer |
+| 2005-12-16 | Dobříš | Na statku | Selfish, Orangecap, V rámci možností | archiv Suffer |
+| 2005-12-17 | Praha | Modrá Vopice | Selfish, Orangecap, Eternal Fire, 5th April, Sandboy, NSOS | archiv Suffer |
+| 2006-03-11 | Klatovy | Metro | Selfish, Orangecap, 5th April | archiv Suffer |
+| 2006-04-07 | Plzeň | Pod Lampou | Selfish, Orangecap | archiv Suffer |
+| 2007-11-22 | Praha | Akropolis | Clou, Selfish | konkrétní záznam Bandzone |
+| 2011-03-12 | Brno | Melodka | Eyesore, We On The Moon, Criminal Colection, Selfish | konkrétní záznam Bandzone |
+| 2023-05-20 | Valašské Meziříčí | Dimenze X | Selfish, Criminal Colection, NSOS | oznámení kapely + archiv klubu |
+| 2023-05-27 | Praha | Klub 007 Strahov | Selfish, NSOS | oznámení kapely + program klubu |
+
+### Nezařazené stopy
+- 2008-11-14 Blansko – Rachota: archiv Suffer uvádí Selfish + NSOS. Protože oficiální biografie českého Selfish vymezuje období 1997–2007 a popisuje následnou koncertní pauzu až do návratu 2023, nelze zatím bez dalšího důkazu tuto položku bezpečně přiřadit k ID 000468.
+- 2004-03-13 Havlíčkův Brod – Roxor: archiv Houba uvádí zkrácený název „Selfi…“. Do potvrzení další nezávislou stopou nepřidávat jako jistý koncert.
+- 2002: biografie potvrzuje více než deset koncertů s Iné Kafe, ale zatím chybí přesné termíny a místa.
+- 2003–2004: biografie uvádí přes 50, respektive téměř 70 koncertů. Dosud nalezené archivní položky představují jen dílčí vzorek; pokračovat přes archivy Iné Kafe, Clou, Vypsané fixy, Lety mimo, The Airbags, Jaksi Taksi, UDG, 5th April a Plus Mínus.
+
+### Zdroje
+- Bandzone – profil a vlastní biografie Selfish: https://bandzone.cz/selfish?at=info
+- Suffer – archiv odehraných koncertů: https://www.suffer.cz/cz/shows.php?year=history
+- Houba – koncertní archiv: https://archiv.houba.info/koncerty.php?odehrane=ano
+- Houba – report z Nového Strašecí 30. 5. 2003: https://archiv.houba.info/recenze.php?recenze=233
+- Fobia Zine – report z Volyně 20. 5. 2005: https://www.fobiazine.net/article/1068/krest-cd-z-niceho-nic-goos-in-public-ill-z-niceho-nic-selfish-suffer-volyne-kd-na-nove-patek-20-5-2005
+- Bandzone – Praha, Akropolis 22. 11. 2007: https://bandzone.cz/koncert/58087-praha-akropolis-selfish
+- Bandzone – Brno, Melodka 12. 3. 2011: https://bandzone.cz/koncert/8227-brno-melodka-trick-or-treat-release-party
+- Darkzin – Dimenze X, 20. 5. 2023: https://www.darkzin.cz/kluby-cesko/dimenze-x/
+- Fobia Zine – program Klubu 007, květen 2023: https://www.fobiazine.net/news_detail/19340/klub-007-strahov-program-kveten-2022
+
+### Další postup
+1. Získat úplný Bandzone koncertní archiv Selfish (profil uvádí 42 koncertních položek) a exportovat jej po jednotlivých letech.
+2. Projít archivy Inekafe, Clou, Vypsané fixy, Lety mimo, The Airbags, Jaksi Taksi, UDG, 5th April a Plus Mínus; cílem je dohledat zejména více než deset koncertů s Inekafe v roce 2002 a většinu z 50/70 koncertů 2003–2004.
+3. Rozhodnout identitu položek 13. 3. 2004 a 14. 11. 2008 z dalších nezávislých zdrojů.
+4. Teprve po deduplikaci a ověření venue založit jednotlivé event JSON, aktualizovat indexy a čítače; žádný produkční import.
