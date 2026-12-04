@@ -547,3 +547,43 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 3. Rock Bilance 88 – ověřit datum, Lucernu a celý line-up; HNF zde oznámili konec.
 4. Brno-Musilka – dohledat přesný den, místo (Musilka versus přednášková síň právnické fakulty) a účinkující.
 5. Procházet koncertní historii Radegastu, Masomlejnu, Buřinek II, Majklova strýčka, Visacího zámku, F.P.B., Zóny A a Už jsme doma do konce roku 1990; v tomto časovém úseku jsou povolené také hardcore, metal a rockové kapely.
+
+
+## Další rozšíření HNF – koncerty 1987 a Rocková bilance 1988 (4. 12. 2026)
+
+### Rockfest ’87 – 24.–26. 4. 1987
+- Event `000140`: `json/event/cz/1987/04/1987-04-24_000140_rockfest-87.json`; Palác kultury, Praha.
+- HNF je potvrzeno pamětníkem Pavlem Štěpánem i fotografickou dokumentací. Punk.cz galerie jmenuje F.P.B., HNF, Majklův strýček, Modrý tanky, Radegast a Zónu A. Galerie není kompletní line-up a přesný den vystoupení HNF není znám.
+- Kmeny 0 navíc zmiňují P.S. a Bratrovu svatbu jako účastníky ročníku; P.S. v aktuálním seed indexu označuje jinou neověřenou kapelu z roku 2011, proto ji nelze bez deduplikace připojit. Bratrova svatba zůstává bez profilu a přesného ověření.
+- Zdroje: https://soapraha.gov.cz/files/publikace/1902.pdf; https://www.punk.cz/index.asp?menu=1852&record=7972; https://www.pametnaroda.cz/cs/stepan-pavel-20170216-0; https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf.
+
+### Neoficiální koncert – začátek října 1987
+- Event `000141`: `json/event/cz/1987/10/1987-10-xx_000141_neoficialni-koncert-hnf-a-spol.json`.
+- Line-up podle dobové recenze: Závodnička 5, HNF, Houpací kůň, Mrtvá dlažba, Radegast, Prdel páně, Oscar Band, MCH Band, Hudební hluch.
+- Diplomová práce datuje akci na začátek října 1987 a uvádí, že šlo o anonymní venkovskou hospodu; obec ani hospoda nebyly zveřejněny. Zůstávají proto `city`, `venue_id` a `venue_name` prázdné.
+- Dobová recenze Voknovin potvrzuje pořadí a popisuje jednotlivá vystoupení. Sekundární práce u jednoho názvu uvádí variantu Houpací křeslo; jako primární název je ponechán Houpací kůň podle dobového textu.
+- ČT Bigbít samostatně potvrzuje vystoupení HNF v říjnu 1987 na hudební akci ve Stojicích, kde se několik místních muzikantů inspirovalo jejich vystoupením a založilo Naše žití visí na vlásku. Zatím není prokázáno, že šlo o stejnou anonymní akci, proto se záznamy neslučují.
+- Zdroje: https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf; https://www.academia.edu/44448355/%C4%8Cesk%C3%A1_nov%C3%A1_vlna_v_rockov%C3%A9_hudb%C4%9B_a_politika_p%C5%99estavby_1986_1989; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2742-nase-ziti-visi-na-vlasku/.
+
+### Rocková bilance ’88 – prosinec 1988
+- Event `000142`: `json/event/cz/1988/12/1988-12-xx_000142_rockova-bilance-88.json`; Lucerna – Velký sál, Praha.
+- Potvrzené kapely v dobové recenzi: MCH Band, Echt!, Psí vojáci, Zóna A, HNF a Michael’s Uncle/Majklův strýček.
+- Datum není sjednoceno: hlavička dobové recenze v Za 2 piva uvádí 3. 12. 1988, oficiální archiv MCH Bandu uvádí 4. 12. 1988. Proto je event zatím veden pouze jako prosinec 1988. Přesný den se nesmí odhadnout.
+- Zdroje: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf; https://www.mchband.cz/archiv_koncerty.html; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2693-psi-vojaci/.
+
+### Nové profily v této dávce
+- `000182` Modrý tanky – Praha, 1986–1991; post-punk/gothic rock s raným punkovým materiálem. Zdroje: ČT Bigbít, Projekt Punk.
+- `000183` MCH Band – Praha, od 1982; experimentální/avantgardní underground rock. Zdroje: ČT Bigbít a oficiální koncertní archiv.
+- `000184` Echt! – Praha, od 1988; pub rock/alternativní rock. Zdroj: ČT Bigbít.
+- `000185` Psí vojáci – Praha, 1978–2013; alternativní/underground rock. Zdroje: ČT Bigbít a Český hudební slovník.
+- `000186` Oscar Band – Pardubice, 1986–1990; taneční underground. Zdroj: ČT Bigbít.
+- `000187` Hudební hluch – Hradec Králové, činnost do 1988; underground rock. Zdroje: VONS a akademická práce.
+- `000188` Závodnička 5, `000189` Houpací kůň, `000190` Mrtvá dlažba a `000191` Prdel páně – profily zůstávají částečné, protože byly nalezeny pouze dobové koncertní zmínky; chybějící města, členové, žánry a diskografie nejsou domýšleny.
+- Nové místo `000068`: Lucerna – Velký sál, Štěpánská 61, Praha 1. Nezaměňovat s Lucerna Music Barem.
+
+### Pokračování
+1. Ověřit, zda akce ve Stojicích v říjnu 1987 souvisí s anonymním koncertem v eventu `000141`; dohledat také vznik a první koncerty Naše žití visí na vlásku.
+2. Procházet koncertní archiv MCH Bandu a další koncertní vazby z roku 1987–1990; každou akci deduplikovat a doplňovat venue a line-up.
+3. Rozšířit koncertní historii Radegastu, Modrých tanků, Oscar Bandu, Psích vojáků, Masomlejnu, Buřinek II, Majklova strýčka, Visacího zámku, F.P.B. a Zóny A.
+4. Dohledat program Rockfestu ’87 včetně P.S. a Bratrovy svatby; nepropojovat s profilem P.S. ID `000072`, dokud nebude ověřena identita.
+5. U Rockové bilance ’88 dohledat původní plakát nebo další dobový záznam, který rozhodne mezi 3. a 4. prosincem.
