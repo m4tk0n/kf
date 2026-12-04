@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Neoficiální vystoupení Extempore na parníku Děvín",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/14-extempore/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít uvádí dvě neoficiální vystoupení Extempore během 8. Pražských jazzových dnů v květnu 1979: v klubu Eden a na parníku Děvín. Pro tento záznam je zachycena samostatná akce na parníku Děvín; přesný den a kotviště nejsou doloženy. Kapela nebyla zařazena do oficiálního programu 8. PJD.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Hledání v angličtině a němčině podle Extempore, parník Děvín, Prague 1979 a Prague Jazz Days nepřineslo nezávislé potvrzení přesného dne ani místa kotvení."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000301",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
