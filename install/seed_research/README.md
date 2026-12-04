@@ -17,9 +17,10 @@ Pokud se dokumenty dostanou do rozporu, datovou strukturu určuje `data/seed-pri
 
 - Výzkum rozvíjej jako propojenou síť kapel, koncertů, festivalů, míst a zdrojů.
 - Základní geografický a žánrový rozsah určuje `data/seed-priprava/RESEARCH.md`.
-- Rekurze má maximální hloubku **3 hrany od kořenové entity**. Každá nově objevená prioritní česká nebo slovenská kapela může dostat vlastní úplný profil a vlastní větev v tomto limitu.
+- Pro každou nově nalezenou kapelu je cílem zpracovat až **1 000 ověřených hran a vazeb**. Nejde o limit hloubky jedné cesty: rozvíjej celou síť do šířky i do dalších úrovní, dokud přibývají nové doložené vazby. Výslovný novější pokyn uživatele stanovuje tento rozsah a má přednost před dřívějším limitem 3 hran.
 - Navazuj na poslední nedokončený checkpoint. Dokončené hledání neopakuj, pokud se neobjeví nový důvod nebo zdroj.
 - Průběžně ověřuj celé line-upy, návazné koncerty a identitu míst. Každou vazbu podlož konkrétním zdrojem.
+- Žánrový filtr: zahrnuj punk, punk rock, ska-punk a další žánry pouze tehdy, když je u kapely doložená skutečná punková složka. Čistý metal a rock bez punkové vazby vyřazuj. Žánrové zařazení ověřuj z profilu kapely, její vlastní prezentace nebo důvěryhodných hudebních zdrojů.
 - Neúplné údaje označ jako neověřené; nic nedoplňuj odhadem.
 
 ## Zápis a bezpečnost
