@@ -1562,3 +1562,26 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 1. Pokračovat koncerty v Košicích, Nitře, Prievidzi a dalších městech v březnu až listopadu 1993.
 2. Dohledat původ a profily kapel Dukát, Znovu Pod Zemou, Noise Attack a Infesione.
 3. Doplňovat zahraniční účastníky a československé kapely v zahraničních archivech a fanzinech.
+
+
+## Červen–červenec 1993 – zahraniční turné a košická scéna
+
+### Nové profily
+- 000431 V koupelně je břitva (CZ, Ostrava) – voice-core/noise-poetry projekt vzniklý 1992, Total demo 1993.
+- 000432 5 Minút Strachu – částečný profil, doložen v Košicích a Nitře.
+- 000433 Outface (US, Cleveland) – americká hardcore/punková skupina; doložená pražská zastávka evropského turné 30. 6. 1993. Databáze se rozcházejí v konci činnosti 1992 vs. doložený koncert 1993, proto je v profilu zaznamenán rozpor.
+- 000434 Bloodline, 000435 Transcend, 000436 FH72 a 000437 No More – částečné profily. U No More je otevřená možnost záměny s fanzinem stejného názvu ze Sobranic; záznamy nejsou slučovány.
+
+### Nové místo
+- 000116 Klub U Zoufalců, Praha – doložený koncert 30. 6. 1993; adresa zatím neověřena.
+
+### Nové koncerty
+- 13. 6. 1993 – Košice, Átrium: Social Silence + Nonconformist + V koupelně je břitva + 5 Minút Strachu + Mentally Parasites + Noise Attack (000397).
+- 18. 6. 1993 – Košice: Fleas and Lice + Hiatus (000398).
+- 30. 6. 1993 – Praha, U Zoufalců: Bloodline + Transcend + Outface (000399); line-up potvrzuje také Concert Archives.
+- 19. 7. 1993 – Dolní Lutyně: Selfish + FH72 + No More + Agathocles (000400).
+
+### Další práce
+1. Pokračovat srpnovými a podzimními koncerty 1993 v Prievidzi, Nitře, Brně, Vranově nad Topľou a Košicích.
+2. Dohledat původ a profily 5 Minút Strachu, Bloodline, Transcend, FH72 a No More.
+3. Prověřit, zda se zahraniční turné Outface a dalších amerických kapel dá doložit dobovým tiskem nebo koncertními letáky.
