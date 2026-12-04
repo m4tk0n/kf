@@ -1,0 +1,38 @@
+{
+  "type": "band",
+  "title": "H.R.B. – doložené vystoupení v Plzni",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1987_02_ocr.pdf#page=1",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž potvrzuje H.R.B. jako místní bluegrassovou skupinu zahajující Mírový koncert 15. 9. 1987. Další biografické údaje zatím nejsou doloženy; profil zůstává částečný.",
+  "searched_languages": [
+    "cs"
+  ],
+  "negative_findings": [
+    "Nepodařilo se rozvinout zkratku H.R.B. ani dohledat spolehlivou samostatnou diskografii či sestavu."
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000256",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
