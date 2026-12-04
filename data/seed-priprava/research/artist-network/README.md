@@ -2912,3 +2912,10 @@ Další krok:
 1. Pokračovat ve vytěžování konkrétních čísel fanzinů z roku 1988 (zejména Attack 1/88 a 2/88, Sračka 1/88, Šot 1/88 a In Flagranti v návaznosti na rok 1988).
 2. U každé zmínky rozlišit rozhovor, recenzi, oznámení, plánovanou akci a skutečně odehraný koncert; nové eventy zakládat pouze při ověřeném datu a místě.
 3. Neimportovat do produkce.
+
+
+### Datovací rozpor u Půlnoci – Čertovo kolo 1988
+
+- Profil ČT Bigbít u Půlnoci uvádí vystoupení na Čertově kole v **září 1988**.
+- Slovenský filmový ústav / Kino Lumière a Supraphonův sleeve note uvádějí přesné datum **16. 10. 1988**.
+- Event **000452** proto používá 16. 10. 1988, podložené dvěma archivními/katalogovými zdroji a záznamem vydaným pod hlavičkou pořadatele; odlišná datace ČT je výslovně zachována v poznámce eventu i profilu Půlnoci. Nejde o dvě akce.
