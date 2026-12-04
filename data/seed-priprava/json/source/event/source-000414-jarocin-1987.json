@@ -1,0 +1,102 @@
+{
+  "type": "event",
+  "title": "Festiwal Muzyków Rockowych Jarocin ’87 – program a účast",
+  "url": "https://www.archiwum.ipn.gov.pl/pl/archiw/archiwalia/archiwalia-lodz/31610%2CFestiwal-Muzykow-Rockowych-w-Jarocinie.html",
+  "domain": "archiwum.ipn.gov.pl",
+  "reliability": "primary",
+  "note": "Základní festivalový záznam vychází z archivu IPN. Line-up je záměrně omezen na laureáty, hosta Czesława Niemena a samostatně doložené Feeling B; nejde o úplný program.",
+  "searched_languages": [
+    "pl",
+    "de",
+    "en",
+    "cs",
+    "sk"
+  ],
+  "negative_findings": [
+    "Archiv IPN uvádí festival 5.–9. 8. 1987, zatímco některé jiné polské přehledy a folder uvádějí 5.–8. 8.; rozpor není uzavřen.",
+    "Přesné dny vystoupení jednotlivých kapel nejsou u všech laureátů ověřeny.",
+    "Původní festivalový folder obsahuje rozsáhlý seznam přihlášených či účinkujících skupin; bez potvrzení konkrétního vystoupení nejsou všechny automaticky přidány do line-upu.",
+    "Feeling B hráli na festivalové louce mimo oficiální pódia; jejich konkrétní koncert je samostatně veden jako event 000292."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000414",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "country",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000292",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000480",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000481",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000482",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000483",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000243",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
