@@ -1,0 +1,36 @@
+{
+  "type": "event",
+  "title": "Koncert na svatbě – Na Klamovce",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Oficiální archiv Zóny A uvádí 31. 3. 1989 v Praze položku „Na Klamovce – Svadba [ + Egypt ]“. Potvrzuje Zónu A a Egypt jako účinkující. Přesný prostor ani veřejný název akce nejsou uvedeny; nevytvářet venue ani nepřisuzovat akci klub Na Klamovce bez dalšího pramene.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000426",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000056",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000518",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
