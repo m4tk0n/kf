@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "id": "000111",
+  "title": "S.A.S. + T.B.N.",
+  "date": "2019-07-05",
+  "start_date": "2019-07-05",
+  "end_date": "2019-07-05",
+  "country": "CZ",
+  "city": "Bor u Tachova",
+  "venue_id": "000052",
+  "venue_name": "Hřiště",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000107",
+      "name": "T.B.N.",
+      "participation_status": "performed",
+      "billing": 2
+    }
+  ],
+  "lineup_note": "Archiv S.A.S. potvrzuje společný koncert s T.B.N. na hřišti v Boru u Tachova od 20:00.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, line-up, místo a čas."
+    },
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=2921",
+      "note": "Profil hřiště Bor u Tachova potvrzuje stejnou akci."
+    }
+  ]
+}
