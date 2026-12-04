@@ -1917,3 +1917,13 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - https://hudba.zoznam.sk/kosa-z-nosa/
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+## In Flagranti č. 11 – recenze bratislavské scény 1989 (2026-12-04)
+
+- Online popis čísla 11 uvádí úvodní text „Horiaca Bratislava“ a soubor recenzí koncertů punkových kapel uskutečněných během roku 1989. Výňatek jmenuje Anesthéziu, Lord Alex a Kosa z nosa; u Lord Alex zmiňuje 18 skladeb. Přesná data, místa a další line-upy nejsou v dostupném popisu uvedeny.
+- Založen částečný profil Anestézia `000474` (SK; město a další biografické údaje neověřeny). Fanzin ji charakterizuje jako směs hardcore, punku a AC/DC. Chronologie Lord Alex uvádí, že Mikko (Miroslav Šimboch) v Anestézii hrál od ledna do léta 1989. Nezaměňovat s českou thrashmetalovou Anestesia z Košťan/Teplic, založenou 1993.
+- Profily Lord Alex `000469` a Kosa z nosa `000472` doplněny o vazbu na recenze v In Flagranti č. 11. Rejstřík periodik propojuje číslo s Anestézií, Lord Alex a Kosa z nosa.
+- Plný sken čísla je odkazován přes MediaFire, ale odkaz v současnosti není přístupný přes veřejný nástroj. Zatím proto nevzniká žádný nový event ani venue. Voknoviny text „P. Inflagranti – Volá Bratislava“ je samostatná dobová reportáž a nesmí být zaměněn za fanzin In Flagranti.
+- Zdroj: https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-11.html ; https://csmusic.cz/skup-1103-lord-alex
+
+### Další krok
+- Získat úplný obsah In Flagranti č. 11 a rozlišit jednotlivé recenze koncertů. Teprve podle konkrétních dat, míst a sestav založit eventy; z textu zatím vycházejí pouze vazby periodikum → kapely.
