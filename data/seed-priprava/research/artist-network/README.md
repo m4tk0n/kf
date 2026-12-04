@@ -2109,3 +2109,48 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 4. Samostatný event pro 22. 5. 1994 vytvořit až po kontrole kompletního line-upu, ID všech účinkujících a případné duplicity.
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+
+## Slobodná Európa – počátky 1987–1991 (2026-12-04)
+
+### Založení a první sestava
+- Založen profil Slobodná Európa `000507` (SK, Bratislava), source JSON a polský index? Ne – slovenský index `indexb_sk_s.json` aktualizován.
+- Založen profil Extip `000508` (SK, Bratislava) jako doložená předchozí kapela a zkušebnové zázemí Slobodné Európy; založen source JSON a nový index `indexb_sk_e.json`.
+- Slobodná Európa vznikla koncem roku 1989. První sestava: Miloslav „Whisky“ Láber (zpěv), Svetozár „Sveťo“ Korbeľ (kytara), Braňo Alex (basa), Peter „Ozi“ Hurtig (bicí). Oficiální archiv uvádí sestavu od 12/1989 do 1991.
+- Personální vazba: Korbeľ, Alex a Hurtig odešli ze Zóny A; Korbeľ přešel do obnoveného Extipu už v druhé polovině 80. let. Zóna A potvrzuje, že Sveťo byl v její sestavě do února 1988 a později se objevil v obnoveném Extipu.
+- Kořeny spolupráce Whiskyho a Korbeľa sahají do let 1987–1988. Whisky přinesl text a hudební nápad skladby „Analýza dokázala hovno“; Korbeľ ji hrál s Extipem a Whisky ji na některých koncertech zpíval jako host. Špako z Kosa z nosa naučil Whiskyho první akordy na kytaru. Tato vazba je doložena oficiální biografií Slobodné Európy.
+- První zkoušky Slobodné Európy probíhaly ve zkušebně Extipu. Kapela začala koncertovat od února 1990.
+- Debut „Pakáreň“ vyšel v roce 1991 u Opusu. V roce 1991 odešel Ozi a na bicí nastoupil Juraj „Ďuro“ Černý; přesný den změny zatím není ověřen.
+
+### První koncerty – rozpor k dořešení
+- Oficiální archiv Zóny A uvádí Slobodnou Európu na těchto akcích:
+  - 23. 2. 1990 – Trnava, Kopánka; společně s Pydžama Porno a Ex Tip.
+  - 24. 2. 1990 – Bratislava, DK Vajnorská; společně s Pydžama Porno.
+  - 23. 3. 1990 – Bratislava, PKO, Punk’s Not Dead; společně mj. s Třemi sestrami a Plexis.
+  - 19. 4. 1990 – Praha, Lucerna, Akce Punk; společně mj. s Třemi sestrami, Šanovem a Plexis.
+- Akademická práce (Krociť, Univerzita Palackého) označuje první koncert Slobodné Európy za únorový koncert v trnavském amfiteátru. Oficiální archiv Zóny A konkrétně uvádí 23. 2. 1990 v Trnavě-Kopánce. Zatím není ověřeno, zda jde o tutéž akci a zda „Kopánka“ označuje amfiteátr. Nezakládat duplicitní event ani venue, dokud nebude identita místa a data ověřena.
+- Rozhovor Denníku N s kapelou uvádí, že první koncert po odchodu ze zkušebny odehráli v pražské Lucerně a první bratislavský koncert byl vyprodaný. Jde o retrospektivní vzpomínku, která se na první pohled rozchází s únorovým záznamem Trnavy; prověřit, zda se vztahuje k úplně prvnímu koncertu, nebo k prvnímu velkému/veřejně významnému koncertu.
+
+### Provedené hledání a zdroje
+- Slovensky: oficiální biografie Slobodné Európy, rozhovory s Whiskym a Sveťem, oficiální koncertní archiv Zóny A.
+- Česky: akademická práce Univerzity Palackého, rozhovor Denníku N, profil Extipu v Novinkách.
+- Anglicky a německy: v této první rešeršní dávce nebyl nalezen nezávislý dobový pramen; před uzavřením historických událostí do roku 1990 je nutné dohledat relevantní zahraniční koncertní databáze, archivy a dobový tisk.
+- Zdroje:
+  - https://www.slobodnaeuropa.sk/biografia/
+  - https://www.slobodnaeuropa.cz/clenove-kapely/
+  - https://www.zonaa.sk/koncerty.html
+  - https://www.zonaa.sk/CLANKY/IMG/CL021/clanok21.pdf
+  - https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=58
+  - https://www.dubravka.sk/files/documents/organizacie/dubravske_noviny/2021/dn-2021-07-08.pdf#page=10
+  - https://dennikn.sk/600219/slobodna-europa-oslavi-25-rokov-pakarne-dozili-sme-zahrajeme-si-cely-tento-album/
+  - https://www.novinky.cz/clanek/kultura-slovenska-punkova-legenda-extip-se-vratila-40052306
+  - https://dennikn.sk/947016/sveto-korbel-keby-som-dnes-nemal-spievat-o-vsetkom-cim-uz-nezivem-nespievam-takmer-nic/
+
+### Další krok
+1. Ověřit rozpor o úplně prvním koncertu: Trnava-Kopánka/amfiteátr vs. pražská Lucerna; dohledat dobový plakát, recenzi, nahrávku nebo další přímé svědectví.
+2. Prověřit, zda koncert 23. 2. 1990 v Trnavě-Kopánce a 24. 2. 1990 v DK Vajnorská mají samostatné existující venue profily a eventy; před zápisem zkontrolovat indexy a duplicity.
+3. Rozpracovat rok 1990 po jednotlivých doložených koncertech, zejména společné akce s Pydžama Porno, Extipem, Třemi sestrami, Plexis a Šanovem; kompletní line-upy doplňovat pouze podle zdrojů.
+4. Prověřit dobové české, polské, rakouské a německé zdroje a koncertní archivy pro první zahraniční přesahy.
+5. Projít vznik a nahrávání alba „Pakáreň“ (1990–1991), dobové recenze, kompilace a koncerty s novou sestavou po odchodu Oziho.
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
