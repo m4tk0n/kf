@@ -1,0 +1,76 @@
+{
+  "type": "event",
+  "id": "000016",
+  "title": "Punk v Pod kopcem",
+  "date": "2013-10-05",
+  "start_date": "2013-10-05",
+  "end_date": "2013-10-05",
+  "country": "CZ",
+  "city": "Plzeň-Božkov",
+  "venue_id": "000016",
+  "venue_name": "Pod kopcem",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "19:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000004",
+      "name": "Falešný Obvinění",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000006",
+      "name": "P.U.M.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000007",
+      "name": "Provokace bez Legrace",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": "000002",
+      "name": "S.N.A.D.",
+      "participation_status": "performed",
+      "billing": 4
+    },
+    {
+      "band_id": null,
+      "name": "VHS",
+      "participation_status": "performed",
+      "billing": 5
+    },
+    {
+      "band_id": "000008",
+      "name": "Wajgl",
+      "participation_status": "performed",
+      "billing": 6
+    }
+  ],
+  "lineup_note": "Archiv místa a profil kapely potvrzují šest uvedených účinkujících a začátek v 19:00. Identita účinkujícího „VHS“ není zatím jednoznačně určena, proto zatím nemá samostatný profil ani ID.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=58",
+      "note": "Archiv místa potvrzuje datum, místo, začátek v 19:00 a všech šest účinkujících."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=1663",
+      "note": "Koncertní archiv Falešný obvinění potvrzuje stejnou akci a line-up."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=4101",
+      "note": "Koncertní archiv Wajgl potvrzuje stejnou akci."
+    }
+  ]
+}
