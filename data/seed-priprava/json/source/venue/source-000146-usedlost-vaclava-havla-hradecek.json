@@ -1,0 +1,51 @@
+{
+  "type": "venue",
+  "title": "Usedlost Václava Havla – Hrádeček",
+  "reliability": "contemporary_primary_source_and_local_history_crosscheck",
+  "note": "Usedlost Václava Havla na Hrádečku u Trutnova (čp. 221). III. festival druhé kultury se 1. 10. 1977 konal ve stodole na usedlosti; po přestávce pokračoval program recitály sólových zpěváků v obytných prostorách domu. Hrádeček je místní část obce Vlčice.",
+  "sources": [
+    {
+      "url": "https://web2.mlp.cz/koweb/00/04/51/32/80/magoruv_zapisnik.pdf#page=185",
+      "note": "Dobový text Ivana Martina Jirouse: festival se konal 1. 10. 1977 v usedlosti Václava Havla na Hrádečku; hlavní koncert ve stodole, sólové recitály v bytě."
+    },
+    {
+      "url": "https://archive.vaclavhavel.cz/Archive/Detail/18408?DocYear=1977&Language=Czech&SearchType=Basic&SortType=TitleDesc&Storage=Archiv+Anny+F%C3%A1rov%C3%A9&ViewType=All",
+      "note": "Archiv Knihovny Václava Havla identifikuje III. festival druhé kultury na Hrádečku a uvádí datum vzniku fotografického souboru 1. 10. 1977."
+    },
+    {
+      "url": "https://turistabuky.cz/home/pametihodnosti/97-hradecek",
+      "note": "Popis Hrádečku identifikuje Havlův statek čp. 221 a uvádí zde konání Třetího festivalu druhé kultury v roce 1977."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000146",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000462",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Nebylo nalezeno nezávislé německé nebo polské potvrzení přesné polohy stodoly v rámci usedlosti."
+  ]
+}
