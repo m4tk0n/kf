@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 274,
+    "bands": 276,
     "venues": 96,
     "events": 308,
     "tours": 2
   },
-  "open": "Pokračovat v síti československé alternativní a undergroundové scény 1973–1981: doplnit profily chybějících skupin z okruhu Elektrobus, Stehlík, Švehlík, F.O.K., Expanze, Amalgam, Kilhets a Duševní hrob; ověřit vazby hudebníků mezi kapelami a jejich koncerty. Následně rozšířit punkovou větev CZ/SK do roku 1990. Dále prověřit Ale a Jazz, Infinitas a všechny kapely z festivalů druhé kultury; neověřené účasti nepropojovat jako odehrané.",
+  "open": "Pokračovat v historické síti alternativní a undergroundové scény: doplnit chybějící profily a ověřené personální vazby kapel Stehlík, Elektrobus, Švehlík, F.O.K., Expanze, Amalgam, Kilhets a Duševní hrob. Následně propojit MCH Band, Marno Union, Fimfárum, Extempore a Zikkurat; rozšířit punkovou větev CZ/SK do roku 1990. Všechny koncerty a sestavy evidovat jen s doloženými zdroji.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -99,6 +99,7 @@
     "Underground – první datová dávka: založeno 10 historických profilů kapel 000258–000267 (PPU, DG 307, Umělá hmota, Hever & Vaselina, Sen noci svatojánské band, Old Teenagers, Goldberg Grass Band, Aktual, Adept, Bílé světlo), jejich source JSON a abecední indexy. Přidán event 000305 První festival druhé kultury, Postupice, 1. 9. 1974, s pěti identifikovanými kapelami; konkrétní venue zůstává null. JSON profily, event, source a indexy prošly parse kontrolou. Counters.band=267, event=305; completed.bands=267, completed.events=304. Produkční import zakázán.",
     "2026-12-04: Přidány profily Ale a Jazz (000268), Infinitas (000269), Doktor Prostěradlo Band (000270), The New Old Teenagers (000271), Sanhedrin (000272), Umělá hmota 2 (000273) a Umělá hmota 3 (000274). Opraven profil DG 307 (000259): první doložené vystoupení bylo 8. 7. 1973 v Klukovicích, nikoli 7. 10. 1973; říjnové vystoupení bylo další v pořadí.",
     "2026-12-04: Přidána restaurace Na Americe v Rudolfově (venue 000096) a samostatné události 29. 3. 1974 (Infinitas, event 000306), 30. 3. 1974 (Adepti; plánované PPU a DG 307, přerušená akce, event 000307) a II. festival druhé kultury v Bojanovicích 21. 2. 1976 (event 000308) s doloženou sestavou kapel.",
-    "2026-12-04: ID čítače aktualizovány po zápisu; produkční import zůstává zakázán."
+    "2026-12-04: ID čítače aktualizovány po zápisu; produkční import zůstává zakázán.",
+    "2026-12-04: Přidány profily Combo FH (000275) a Marno Union (000276). MCH Band (000183) doplněn o alias Fimfárum s vysvětlením, že šlo o dočasné označení sestavy pro Rockové Vianoce 1981, nikoli samostatnou dlouhodobou kapelu. Zdroje: ČT Bigbít, Český hudební slovník FF MU a rozhovor s Danielem Fikejzem."
   ]
 }
