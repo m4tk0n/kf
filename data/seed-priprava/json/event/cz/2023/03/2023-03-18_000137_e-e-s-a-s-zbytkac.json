@@ -1,0 +1,62 @@
+{
+  "type": "event",
+  "id": "000137",
+  "title": "E!E + S.A.S. + Zbytkáč",
+  "date": "2023-03-18",
+  "start_date": "2023-03-18",
+  "end_date": "2023-03-18",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000003",
+  "venue_name": "Bílej Medvěd",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
+  "price": "230 Kč předprodej / 250 Kč na místě",
+  "lineup": [
+    {
+      "band_id": "000032",
+      "name": "E!E",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000174",
+      "name": "Zbytkáč",
+      "participation_status": "performed",
+      "billing": 3
+    }
+  ],
+  "lineup_note": "Shodný line-up, datum, místo, čas a ceny potvrzují archivy S.A.S., E!E a Zbytkáče.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje akci, line-up, místo, čas a vstupné."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=922",
+      "note": "Archiv E!E nezávisle potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=9790",
+      "note": "Archiv Zbytkáče potvrzuje účast a koncertní místo."
+    },
+    {
+      "url": "https://bandzone.cz/ee?at=gig&gy=2023",
+      "note": "Bandzone archiv E!E uvádí 18. 3. 2023, Plzeň, Bílej Medvěd a spoluúčinkující S.A.S. a Zbytkáč."
+    }
+  ]
+}
