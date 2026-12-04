@@ -1,0 +1,63 @@
+{
+  "type": "event",
+  "title": "Historický hodokvas II – Plzeň-Božkov, září 1988",
+  "url": "https://www.znc.cz/archive/index/detail/id/183",
+  "domain": "znc.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Znouzectnosti datuje druhý Historický hodokvas na 19. 9. 1988 a uvádí Bradavice a Po čtyřech. Diplomová práce Jany Petrové a příběh ZNC uvádějí 10. 9. 1988; přesný den proto zůstává sporný a event je uložen pouze s měsíční přesností.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/pomucky/petrova_zapomenuta-generace_nezavisle-aktivity-a-samizdat-na-plzensku-80-let-20-st.pdf#page=67",
+      "note": "Akademická práce uvádí 10. 9. 1988 a policejní zásah."
+    },
+    {
+      "url": "https://www.sibek.cz/wp-content/uploads/znc_story.pdf#page=7",
+      "note": "Příběh Znouzectnosti uvádí 10. září 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000470",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000016",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000144",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000104",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000581",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
