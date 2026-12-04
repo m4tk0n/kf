@@ -988,3 +988,16 @@ Zdroje v cizích jazycích:
 - https://www.vons.cz/wroclaw-1989-klosova
 - https://www.wroclaw.pl/kultura/tablica-pamiatkowa-25-rocznica-festiwalu-niezaleznej-kultury-czechoslowackiej
 
+
+
+### Další cizojazyčné ověření MCH Bandu – Kodaň 1989
+
+- Event 000202 – Permutant ’89, Den Gra Hall, Kodaň, 2. 12. 1989:
+  - Doplněn anglicky psaný profil Mikoláše Chadimy z knihovny Václava Havla; potvrzuje vystoupení MCH Bandu na festivalu Permutant 89 v Kodani v prosinci 1989.
+  - Přidán také německojazyčný překlad historie MCH Bandu jako další cizojazyčný referenční zdroj.
+  - Přesný den 2. 12. a místo Den Gra Hall jsou nadále doloženy koncertním a fotoarchivem kapely.
+- Event 000178 – Wrocław 5. 11. 1989:
+  - K již přidaným polským zdrojům doplněn anglický profil knihovny Václava Havla a německá verze historie MCH Bandu.
+- Rešerše 1990: pro zahraniční koncerty MCH Bandu v Budapešti (Festival Karot, 22. 3.), Berlíně (22. 4.) a Grazu (Jazz Klub, 28. 5.) zatím nebyl nalezen nezávislý místní cizojazyčný záznam. Zkoušeny dotazy v maďarštině, němčině a angličtině s názvy kapely, měst, festivalu a místa. Data zatím zůstávají doložena pouze oficiálním archivem MCH; nejde o potvrzení, že místní archivní prameny neexistují.
+- Cizojazyčné hledání pro IQ:60 / Sbor hudby / Nucleus zatím nepřineslo použitelný nezávislý zahraniční zdroj pro konkrétní československý koncert. Zkoušeny polské, německé a anglické varianty názvů, míst a událostí.
+- Další metodický krok: systematicky auditovat již uložené eventy s datem do 31. 12. 1990 a doplňovat zahraniční prameny po tematických/geografických dávkách. Neoznačovat záznam za kompletně prověřený, dokud není cizojazyčné hledání zaznamenáno.
