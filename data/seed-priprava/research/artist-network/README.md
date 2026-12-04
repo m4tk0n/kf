@@ -1990,3 +1990,12 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Zdroje: https://muzika-komunika.blogspot.com/2017/01/poezia-punk-rocku-new-wave-1985.html?m=0 ; https://issuu.com/stichfolk/docs/po__zia_punk_rocku_a_new_wave__1985 ; https://muzika-komunika.blogspot.com/2009/12/poezia-punk-rocku-new-wave-in-flagranti_29.html?m=0 ; https://muzika-komunika.blogspot.com/2010/01/poezia-punk-rocku-new-wave-in-flagranti.html?m=0 ; https://muzika-komunika.blogspot.com/2010/03/poezia-punk-rocku-new-wave-in-flagranti.html
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+## In Flagranti č. 11 – zahraniční obsah a bibliografický rozsah (2026-12-04)
+
+- Bibliografický katalog uvádí č. 11/1989 jako A4/16 stran. Veřejný obsahový popis uvádí úvod „Horiaca Bratislava“, koncertní recenze roku 1989 a materiály o Die Toten Hosen, 4 Skins a Cro-Mags; katalogový přehled zmiňuje také The Clash.
+- Existující profil Die Toten Hosen `000252` doplněn o vazbu na číslo 11. Založeny zahraniční profily 4 Skins `000485` (GB, London), Cro-Mags `000486` (US, New York) a The Clash `000487` (GB, London). Tyto profily jsou zahrnuty pouze kvůli výskytu v lokálním fanzinu a nebudou samostatně rekurzivně rozšiřovány do zahraničních koncertů.
+- Plný scan č. 11 nebyl získán. Původní MediaFire link je veřejným nástrojem nedostupný; v roce 2014 byl zveřejněn re-upload celého balíku In Flagranti na Ulož.to (`xc8s1REG`), ale současný přístup k souboru se nepodařilo ověřit. Konkrétní data a místa recenzovaných koncertů proto zůstávají nevytažena a žádný event nebyl vytvořen.
+- Bibliografické rozlišení: č. 11/1989 A4/16 stran; č. 12/1989 A4/24 stran; č. 13/1990 A4/20 stran; č. 14/1990 A4/11 stran; č. 15/1991 A4/10 stran. Koňýk uvádí běžný rozsah 15–25 stran, první náklad přibližně 6 kusů, později 20–30 a ke konci až 50 kusů.
+- Zdroje: https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-11.html ; https://muzika-komunika.blogspot.com/2014/10/in-flagranti-ziny-re-upload.html ; https://www.bazar.sk/vyhladavanie/?p%5Bkeyword%5D=kniha+slovensky&p%5Bpage%5D=43&p%5Bparam5%5D=6 ; https://www.allmusic.com/artist/the-4-skins-mn0000752151 ; https://www.allmusic.com/artist/cro-mags-mn0000781766/biography ; https://www.londonmuseum.org.uk/collections/london-stories/how-london-shaped-the-clash/
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
