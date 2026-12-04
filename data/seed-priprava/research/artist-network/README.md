@@ -1083,3 +1083,21 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 - Hledané jazyky v této první dávce: čeština a angličtina (New Musical Express je zmíněn jako zdroj dobové represe Energie G; zatím není ověřen přesný text článku). Německý vliv na Hlavy 2000 je doložen časopisem Bravo, ale konkrétní dobové číslo/článek zatím nebyly nalezeny. Další krok: prohledat dobové programy Jazzové sekce/Scriptum/Popmuseum, Libri Prohibiti a regionální zdroje pro Havířov, Šenov a Čimelice; následně pokračovat přes Antitma 16, Dom, Amalgam, Garáž a ranou teplickou a severomoravskou scénu.
 
 - **Oprava programu 9. Pražských jazzových dnů:** oficiální archiv Jazzové sekce uvádí Extempore 2. 11. v sále U Zábranských; 3. 11. hrála Energie G dopoledne na Folimance, Zikkurat odpoledne a Extempore večer. Event 000299 a jeho source JSON byly podle primárního programu opraveny. Index 1979 je seřazen chronologicky.
+
+
+## Antitma 16 – pražská školní punková kapela (1978–1981)
+
+- Založen profil kapely **Antitma 16**, ID `000249`, Praha. ČT Bigbít a Punk.cz shodně uvádějí vznik v říjnu 1978, první neoficiální koncert v červnu 1979 a vystoupení na 9. Pražských jazzových dnech. První aparát vznikl v únoru 1979, zkušebna byla získána v březnu.
+- Založen event `000300` – první neoficiální koncert Antitma 16, `1979-06-xx`. Zdroje uvádějí pouze oslavu konce docházky na ZDŠ; přesný den, město a místo nejsou doloženy, proto `city`, `venue_id` i `venue_name` zůstávají null.
+- Doplněna vazba Antitma 16 → event `000299` (9. Pražské jazzové dny). Primární program Jazzové sekce přesně uvádí Antitmu 16 v neděli 4. 11. 1979 v 10 hodin na Folimance. Event 000299 a source záznam byly aktualizovány; lineup nyní zachycuje čtyři sledované rané kapely: Energie G, Zikkurat, Extempore a Antitma 16.
+- Profil zachovává rozdíl mezi původní punkovou fází 1978–1979 a pozdější proměnou stejnojmenné sestavy v instrumentální hardrockovou skupinu od roku 1980. Nejsou doloženy nahrávky původní punkové sestavy.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/75-antitma-16 ; https://www.punk.cz/index.asp?menu=602&record=5543 ; https://jazzova-sekce.cz/9-prazske-jazzove-dny/.
+- Cizojazyčné ověření: hledání v angličtině a němčině podle Antitma 16 / Antima 16, Praha a 1979 nepřineslo nezávislý dobový profil ani potvrzení koncertů. Negativní výsledek je zaznamenán ve source JSON; nejde o důkaz neexistence dalších pramenů.
+
+### Hlavy 2000 – nové prameny k dataci prvních koncertů
+
+- Článek Jiřího Prokše „Otrávená generace“, magazín UNI 02/2020 (květen 1991), uvádí, že Hlavy 2000 odehrály v Šenově v roce 1978 dva punkové koncerty. Je to časově blízký text, který podporuje rok 1978, ale neříká, zda šlo o první a druhý koncert kapely, nebo zda v roce 1977 předcházela ještě další akce.
+- Kmeny 0 / kapitola Punk přebírá vzpomínku Milana Jonšty z fanzinu Malárie č. 3 (1991) a první koncert klade do prosince 1978. ČT Bigbít naopak zachovává rozpor prosinec 1977 vs. prosinec 1978 a přepisuje Jonštovu výpověď, podle níž se kapela dala dohromady po návratu z Jugoslávie v létě 1977 a první punková zábava se konala někdy v prosinci 1977.
+- Akademická práce Jakuba Doležala o hudební scéně na Karvinsku uvádí první dva koncerty v Horakůvce v letech 1977 a 1978 a tvrdí, že druhý skončil demolováním hospody; jde o pozdější sekundární zpracování, jehož poznámka odkazuje na Petra Melichara. Tento údaj je třeba ověřit v původním svědectví, nikoli automaticky převzít.
+- Nový Prostor – Bob Kuřík, „Ocelové srdce otrávené“, přináší pozdější rozhovorovou vzpomínku Milana Jonšty na první koncert v zimě 1977. Zatím jde o další variantu téhož svědectví, nikoli nezávislé dobové potvrzení.
+- Závěr: rozpor zatím nelze rozhodnout. Nezakládat první koncertní event Hlavy 2000, dokud nebude dohledán originální rozhovor Malárie 3, původní text Petra Melichara / Havířovský underground nebo nezávislý místní doklad (fotografie, kronika, archiv učiliště či hostince). Zdroje: https://www.magazinuni.cz/hudba/profily-hudba/otravena-generace/ ; https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf#page=8 ; https://theses.cz/id/pk6zk0/Dolezal_Jakub_Hudebni_scena_na_Karvinsku.txt ; https://novyprostor.cz/clanky/358/ocelove-srdce-otravene ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/106-hlavy-2000/.
