@@ -2783,3 +2783,25 @@ Další krok:
 2. Pokračovat v porovnávání oficiálního archivu Zóny A s fanziny, OCR a existujícími eventy; nové akce zapisovat pouze s ověřenou přímou vazbou.
 3. Vrátit se k získání **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986 a k OCR Schrott Magazinu.
 4. Neimportovat do produkce.
+
+
+## Uživatelský pokyn – časový rozsah a hloubka (2026-12-04)
+
+- Zpracovávat pouze akce do **31. 12. 2000 včetně**; pozdější koncerty a festivaly do výzkumu nepřidávat.
+- Priorita je nejstarší historie: underground a druhá kultura, alternativní scéna, kořeny punku a první punková vlna. Postupovat chronologicky směrem k roku 2000.
+- Není pevný limit hloubky. Až 1 000 ověřených hran lze zpracovat tam, kde to přináší užitečné nové vazby; nejde o kvótu. Deduplikace a důkaz pro každou vazbu zůstávají povinné.
+- U každé historické větve používat primární dobové prameny, archivní katalogy, fanziny a samizdaty, institucionální a akademické zdroje, vzpomínky účinkujících a relevantní zahraniční zdroje v jazycích podle země a vazeb.
+
+## 8. Pražské jazzové dny – koncert v Lucerně, 26. 5. 1979
+
+- Založen event **000437 – 8. Pražské jazzové dny – koncert v Lucerně**, 26. 5. 1979, 20:00, Lucerna – Velký sál (**venue 000068**).
+- Line-up: F.O.K. (**000280**), Nouzový úlet (**000541**), Art Bears (**000540**) a Classic Rock'n'Roll Band (**000287**). Oficiální program Jazzové sekce a dobový Logr uvádějí rozdílné pořadí jmen; billing proto zůstává null.
+- Nový profil **Art Bears 000540**: anglické avant-rockové trio Chris Cutler, Fred Frith a Dagmar Krause, vznik 1978, konec 1981, vazba na Rock in Opposition; doložená pražská účast.
+- Nový profil **Nouzový úlet 000541**: příležitostný experimentální projekt Michaela Kocába, doložený v Lucerně 26. 5. 1979. Výslovně odlišen od dřívějšího projektu Nouzové přistání.
+- Zdroje: oficiální program Jazzové sekce (primární), dobový časopis Logr 1979 (primární, včetně času 20:00), Scriptum – přehled Jazzové sekce, ČT Bigbít, akademická práce Ostravské univerzity, magazín UNI, OSA a AllMusic; doplněna německojazyčná rešerše Art Bears.
+- Aktualizovány eventový a bandové indexy, source dossiers a counters. Aktuální čítače: band **541**, venue **132**, event **437**, tour **3**. Produkční import neproveden.
+
+### Další krok
+1. Vytěžit kompletní dobové programy a archivní materiály 8. Pražských jazzových dnů 23.–27. 5. 1979; rozlišit jednotlivé scény a koncerty a prověřit identitu všech účinkujících, kteří dosud nemají profil.
+2. Chronologicky pokračovat v nejstarších větvích alternativní a punkové scény 1977–1981; zvláštní pozornost věnovat dobovým fanzinům, Jazzové sekci a zahraničním stopám.
+3. Všechny nové akce omezit na roky do 2000 včetně; žádné pozdější eventy nepřidávat.
