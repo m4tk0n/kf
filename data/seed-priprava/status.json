@@ -3,12 +3,12 @@
   "root": "HNF – Hrdinové nové fronty (1985–1988)",
   "state": "in_progress",
   "completed": {
-    "bands": 191,
-    "venues": 68,
-    "events": 142,
+    "bands": 195,
+    "venues": 69,
+    "events": 144,
     "tours": 1
   },
-  "open": "HNF: pokračovat přes další koncertní archivy kapel z Rockfestu 1987/1988, neoficiální koncerty 1987 a Rockovou bilanci 1988; rozvíjet další doložené akce Radegastu, MCH Bandu, Psích vojáků, Masomlejnu, Buřinek II, Modrých tanků, F.P.B., Zóny A, Visacího zámku a dalších účastníků. Ověřit rozpor data Rockové bilance 3. vs 4. 12. 1988.",
+  "open": "HNF: ověřit přesný den a místo nahrávky Brno-Musilka 1988, dohledat další koncerty 1985–1988 a rozvíjet větve MCH Bandu, Radegastu, Odapdu, Našeho žití, Psích vojáků, Masomlejnu, Buřinek II, Modrých tanků a dalších účastníků. U Zborné 1985 a Musilky chybí přesný den; u Stojic 3. 10. 1987 chybí název konkrétní hospody/sálu.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -25,6 +25,10 @@
     "Přidán Rockfest ’87, 24.–26. 4. 1987, Palác kultury Praha (event 000140), s HNF a dalšími pěti fotograficky doloženými kapelami.",
     "Přidána neoficiální venkovská akce na začátku října 1987 (event 000141) s devíti doloženými kapelami; obec ani hospoda nejsou v prameni uvedeny, venue a city proto zůstávají null.",
     "Přidána Rocková bilance ’88 v Lucerně (event 000142); line-up HNF, Zóna A, Psí vojáci, MCH Band, Echt! a Majklův strýček. Datum ponecháno na úrovni měsíce kvůli rozporu 3. vs 4. 12. 1988.",
-    "Přidáno místo Lucerna – Velký sál (000068), odlišené od Lucerna Music Baru."
+    "Přidáno místo Lucerna – Velký sál (000068), odlišené od Lucerna Music Baru.",
+    "Upřesněn event 000141: anonymní venkovská akce byla identifikována jako koncert HNF a dalších kapel ve Stojicích dne 3. 10. 1987. Přesná hospoda/sál zůstává neznámý. Shodu potvrzuje ČT Bigbít a reedice Naše žití visí na vlásku.",
+    "Přidány profily Naše žití visí na vlásku (000192), Odpad (000193), Formanky výplod (000194) a Druhá směna v kovošrotu (000195), včetně source záznamů.",
+    "Přidán event Zborná 1985 (000143): koncert několika skupin včetně HNF, přesný den a venue neznámé.",
+    "Přidán event HNF – Live Brno-Musilka (000144) a místo Musilka, Brno-Husovice (000069); rok 1988 je doložen nahrávkou, přesný den chybí."
   ]
 }
