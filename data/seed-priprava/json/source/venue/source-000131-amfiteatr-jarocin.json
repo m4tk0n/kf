@@ -1,0 +1,43 @@
+{
+  "type": "venue",
+  "title": "Amfiteatr w Jarocinie – alternativní festivalová scéna",
+  "reliability": "high",
+  "note": "Oficiální turistický portál Jarocina uvádí amfiteátr v Parku Radolińskich, vybudovaný v roce 1978 a zrušený v roce 2017. Dobová reportáž Sado-Maso popisuje jeho využití na Jarocině 1985 a vystoupení F.P.B. na punkové scéně.",
+  "sources": [
+    {
+      "url": "https://turystyka.jarocin.pl/turystyka/",
+      "note": "Oficiální turistický portál: umístění v Parku Radolińskich, vznik 1978, zrušení 2017."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+      "note": "Primární reportáž z Jarocinu 1985: punkové kapely a F.P.B. v amfiteátru."
+    },
+    {
+      "url": "https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=18",
+      "note": "Odborná studie potvrzuje dvě scény festivalu v roce 1985."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000131",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000431",
+      "fields": [
+        "title",
+        "date",
+        "venue_ids",
+        "lineup"
+      ]
+    }
+  ]
+}
