@@ -2433,3 +2433,10 @@ Další krok:
 1. Dohledat originál fakezinu Trip 10:15 (1990) a ověřit, zda existuje nahrávka/demo Egypt s rokem 1990 a jak se jmenuje.
 2. Dohledat datum a místo dalšího live videa Egypta z roku 1989 (skladby „Egypt“ a „Nebeská noc“, kamera Tomáš Procházka).
 3. Pokračovat přes Petra Kumandžase, Ivana Pelíška a Jiřího Egrta; prověřit koncertní vazby jejich dalších kapel, ale nevytvářet nové eventy bez konkrétního programu nebo termínu.
+
+
+### Rešerše fakezinu Trip 10:15 – nalezen digitální archiv (2026-12-04)
+- Knihovna Popmusea popisuje 10:15 Fakezine Trip 10:15 jako periodikum agentury 10:15 Promotion vydávané v letech 1990–1991; uvádí vedoucího redaktora Davida Berdycha a grafika Jakuba Janečka.
+- Popmuseum zpřístupňuje skeny čísel 3–90, 4–90, 6–90 a speciálu s přehledem roku 1990. Samostatný antikvariátní katalog identifikuje Trip 10:15 č. 4/1990 jako číslo věnované The Young Gods (15 stran). ČT Bigbít cituje rozhovor s Petrem Kumandžasem z Tripu 10:15 (1990), ale konkrétní číslo rozhovoru zatím není určeno.
+- Odkazy: https://www.popmuseum.cz/knihovna/hudebni-casopisy/10-15-fakezine-a-trip ; https://www.antikvariat-divis.cz/cze/kategorie/category%3A34-hudba/sort%3APublisher.name/direction%3Aasc ; https://www.bigmag.cz/upload/file/BigMag-BB-cesky.pdf#page=2
+- Zatím žádný další event ani diskografický údaj nevzniká. Další krok je projít dostupné skeny č. 3, 4, 6 a speciál a určit číslo s rozhovorem; ověřit, zda rozhovor obsahuje další koncertní stopy a informace o nahrávce Egypt.
