@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 251,
-    "venues": 94,
-    "events": 302,
-    "tours": 1
+    "bands": 256,
+    "venues": 95,
+    "events": 303,
+    "tours": 2
   },
-  "open": "Pokračovat v rekonstrukci českého punku 1977–1981. Nejbližší úkol: ověřit, zda silvestrovský festival na Nové Vísce 29. 12. 1978 až 1. 1. 1979 představuje první punkový večer (a zda Pepa Janíček and his Boys skutečně zahráli The Clash), dohledat první punkový večer před akcí 30. 6. 1979, identifikovat další kapely z poškozeného přepisu Vokna a ověřit archivní spis ABS 804883. Paralelně rozplést koncertní síť 8. PJD a vyřešit rozpor prvního koncertu Hlavy 2000 (1977/1978). Produkční import je zakázán.",
+  "open": "Pokračovat v rozšířené historické síti kolem Die Toten Hosen. Nejbližší úkol: prověřit další zastávky turné 1987, zejména Garching 12. 9., Vídeň 18. 9., Graz 19. 9., Bregenz 20. 9. a Salzburg 29. 6.; hledat další československé koncerty; rozvíjet doložené vazby NO 55, Haindling a Stromboli z Plzně 1987. Současně zachovat otevřené úkoly původního kořene českého punku 1977–1981: Nová Víska, 8. Pražské jazzové dny a rozpor prvního koncertu Hlavy 2000. Produkční import je zakázán.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -92,6 +92,7 @@
     "Event 000299 rozšířen o Psí vojáci (000185): primární program uvádí jejich vystoupení 3. 11. 1979 na Folimance, ČT potvrzuje veřejný debut a Kmeny 0 jejich duchovní blízkost punku. Žánry profilu zůstávají alternative rock / underground rock / jazz rock; nejsou přeznačeni na punk.",
     "Hlavy 2000: doplněno bibliografické ověření. UNI 1991 uvádí dva koncerty v roce 1978; Kmeny 0 cituje Malárii 3/1991 a prosinec 1978; Nový Prostor obsahuje vzpomínku na zimu 1977; akademická práce uvádí první dva koncerty 1977 a 1978. HADR je podle bibliografie z let 1988–1989, nikoli přímý pramen k 1977–78. První event Hlavy 2000 zůstává nezaložen.",
     "Přidán event 000302 – Punk-rockový festival na Nové Vísce, 30. 6. 1979 (rozsah víkend 29. 6.–1. 7.), s DOM, Rumour Emise Group In Europe a Energie G. Založeny profily DOM (000250), Rumour Emise Group In Europe (000251), místo Usedlost Nová Víska / Barák (000094), source JSON a indexy. Dobové Vokno potvrzuje DOM 30. 6.; studie ABS cituje line-up a rozpory v hlášeních informátorů. Čítače: band 251, venue 94, event 302. Produkční import zakázán.",
-    "Přidán event 000303 – Silvestrovský festival na Nové Vísce (zahájen 29. 12. 1978; zdroje uvádějí konec 31. 12. nebo 1. 1. 1979), propojený s DOM (000250) a usedlostí Nová Víska (000094). Dobové Vokno potvrzuje Pepu Janíčka and his Boys; pozdější svědectví Chnápka uvádí DOM s Vaťákem. Možný repertoár The Clash je zatím nepotvrzená hypotéza. Counters.event=303; completed.events=302. Produkční import zakázán."
+    "Přidán event 000303 – Silvestrovský festival na Nové Vísce (zahájen 29. 12. 1978; zdroje uvádějí konec 31. 12. nebo 1. 1. 1979), propojený s DOM (000250) a usedlostí Nová Víska (000094). Dobové Vokno potvrzuje Pepu Janíčka and his Boys; pozdější svědectví Chnápka uvádí DOM s Vaťákem. Možný repertoár The Clash je zatím nepotvrzená hypotéza. Counters.event=303; completed.events=302. Produkční import zakázán.",
+    "Přidána historická větev Die Toten Hosen: profil 000252, turné „Ein bunter Abend für eine schwarze Republik“ 000002, plzeňský Mírový koncert Olofa Palmeho 15. 9. 1987 (event 000304), místo Amfiteátr Lochotín (000095) a profily NO 55 (000253), Haindling (000254), Stromboli (000255) a částečný profil H.R.B. (000256). Založeny source JSON a aktualizovány indexy. Ověřeno proti dobovým Voknovinám, Chartě 77/VONS, ABS, Goethe-Institutu, Muzikusu a německým koncertním/kapelním zdrojům. Turné má podle DTH-DTA 47 koncertů ve 38 městech; v katalogu je zatím propojena pouze plzeňská zastávka. Einstürzende Neubauten byli plánováni, ale nevystoupili. Counters: band 256, venue 95, event 304, tour 2; completed: bands 256, venues 95, events 303, tours 2. Produkční import zakázán."
   ]
 }
