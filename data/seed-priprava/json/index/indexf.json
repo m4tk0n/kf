@@ -83,8 +83,8 @@
     "city": null,
     "period": {
       "from": "1988",
-      "to": null,
-      "notes": "Doloženo nejméně číslo 1/1988."
+      "to": "1989",
+      "notes": "Pražský punkový fanzin; bibliografické soupisy uvádějí dvě čísla, č. 1/1988 a č. 2/1988–1989. Katalog MZK uvádí Attack, Praha 1988, dvě čísla, Josef Maraczi a Václav Žufan; Posset eviduje redaktora „Pepíno“ a dvě čísla. ČT Bigbít označuje Václava Žufana a Pepina Maracziho za zakladatele."
     },
     "type": "punkový fanzin",
     "focus": [
@@ -124,6 +124,18 @@
       {
         "url": "https://scriptum.cz/",
         "note": "Digitální archiv fanzinu; konkrétní přímá URL záznamu čísla zatím nedoplněna."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf",
+        "note": "Katalog výstavy Vzdor: Attack, hudební časopis pro punk, Praha 1988, dvě čísla, Josef Maraczi a Václav Žufan."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/acta/acta-5-8_1988_ocr.pdf",
+        "note": "Předběžný soupis samizdatových periodik 1977–1988: Attack navazuje na 10 Years Flexi Disc; záznam uvádí datum 23. 3. 1988 a Václava Žufana."
+      },
+      {
+        "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/punk-hardcore/clanky/196-samizdaty-a-nahravky-druha-polovina-80-let/",
+        "note": "ČT Bigbít uvádí Václava Žufana a Pepina Maracziho jako zakladatele plzeňsko-pražského Attacku."
       }
     ]
   },
@@ -138,7 +150,7 @@
     "period": {
       "from": "1987",
       "to": "1988",
-      "notes": "Jihlava; Scriptum uvádí vydávání v letech 1987 a 1988. Název Biafra označuje skupinu vydavatelů/autorů, nikoli ověřený alternativní titul periodika. Scriptum připouští možný další rok otazníkem, ten není potvrzen."
+      "notes": "Jihlava; Scriptum uvádí vydávání v letech 1987 a 1988. Skupina mladých autorů a undergroundových nadšenců vydávala časopis pod názvem Biafra. Neztotožňovat automaticky tuto skupinu s Petrem „Biafrou“ Štěpánem: jeho přezdívku a roli v HNF potvrzuje ČT Bigbít, ale totožnost všech členů či přesný rozsah kolektivu Biafra není doložen. Scriptum připouští možný další rok otazníkem."
     },
     "type": "punkový fanzin",
     "focus": [
@@ -148,7 +160,13 @@
     "archive_urls": [
       "https://scriptum.cz/cs/periodika/schrott"
     ],
-    "known_links": [],
+    "known_links": [
+      {
+        "type": "band",
+        "name": "Hrdinové nové fronty (HNF)",
+        "note": "Scriptum uvádí, že se časopis zabýval punkem, zejména HNF; ČT Bigbít potvrzuje, že HNF vydávali Punk Maglajz a později Schrott Magazin."
+      }
+    ],
     "verification": "verified",
     "sources": [
       {
@@ -162,6 +180,10 @@
       {
         "url": "https://files.scriptum.cz/scriptum/pomucky/kudlackova_vybrane-samizd-casop-1979-89_txt.pdf",
         "note": "Odborná práce Lucie Kudláčkové, Vybrané samizdatové časopisy posledního desetiletí socialismu, uvádí Punk šrot."
+      },
+      {
+        "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+        "note": "Petr „Biafra“ Štěpán je člen HNF; ČT uvádí, že HNF vydávali Punkmaglajz a později Schrott Magazin. Neprokazuje, že kolektiv Biafra tvořil pouze Petr Štěpán."
       }
     ]
   },
@@ -172,8 +194,8 @@
     "city": "Bratislava",
     "period": {
       "from": "1987",
-      "to": null,
-      "notes": "V Attacku je přetištěna historie bratislavského punku převzatá z In Flagranti (březen 1987)."
+      "to": "1991",
+      "notes": "Bratislava, vydávání 1987–1991 podle katalogu MZK; fanzin vytvořil zpěvák Zóny A Peter „Koňýk“ Schredl podle rozhovoru/rekonstrukce publikované na Muzika-Komunika. Dostupné skeny jednotlivých čísel jsou neúplné a některé odkazy vedou mimo archiv Scriptum."
     },
     "type": "punkový fanzin",
     "focus": [
@@ -186,7 +208,7 @@
       {
         "type": "band",
         "name": "Zóna A",
-        "note": "Periodikum je propojeno s bratislavskou punkovou scénou; konkrétní přímá vazba na kapelu vyžaduje bibliografické ověření původního čísla."
+        "note": "Fanzin je spojen s bratislavským okruhem Zóny A; jeho tvůrcem byl zpěvák kapely Peter „Koňýk“ Schredl."
       }
     ],
     "verification": "provisional",
@@ -194,6 +216,18 @@
       {
         "url": "https://scriptum.cz/",
         "note": "Archivní rozcestník; přesný záznam periodika zatím nedoplněn."
+      },
+      {
+        "url": "https://muzika-komunika.blogspot.com/2010/08/",
+        "note": "Publikované skeny a popisy čísel In Flagranti; autor blogu uvádí, že zin dělal zpěvák Zóny A Koňýk. Č. 11 obsahuje recenze koncertů z roku 1989 a jména Anesthézia, Lord Alex, Kosa z nosa; č. 12 uvádí Punk Eden a další kapely; č. 13 je z března 1990 a píše o rozdělení Zóny A a vzniku Slobodnej Európy."
+      },
+      {
+        "url": "https://www.mzk.cz/sites/mzk.cz/files/souboryMZK/samizdat_katalog_online.pdf",
+        "note": "Katalog Moravské zemské knihovny: In Flagranti, Bratislava, 1987–1991."
+      },
+      {
+        "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/punk-hardcore/clanky/196-samizdaty-a-nahravky-druha-polovina-80-let/",
+        "note": "ČT Bigbít: strojopisný In Flagranti vznikl v okruhu Zóny A (Peter „Koňýk“ Schredl)."
       }
     ]
   },
@@ -357,7 +391,7 @@
     "period": {
       "from": "1988",
       "to": "1989",
-      "notes": "Scriptum eviduje nejméně dvě čísla; u čísel jsou neúplná data. Časopis pro hudbu a literaturu."
+      "notes": "Scriptum uvádí Jihlavu, 1988–1990(?) a přibližně dvě čísla ročně; Posset eviduje nejméně dvě čísla a nejisté pokračování 1989?. Katalog výstavy Vzdor vymezuje 1988–1989. OCR čísla 1988/02 zmiňuje případ Ivana Polanského a Petra Cibulky. OCR čísla 1989/04 obsahuje prohlášení nezávislé mládeže Jihlavska datované 26. 11. 1989 a zmínky o Zborné a výjezdu kapely na první koncert mimo okres do Přelouče. Konkrétní kapela, datum koncertu, pořadatel a přesná místa nejsou z těchto úryvků bezpečně identifikovány."
     },
     "type": "hudební samizdat",
     "focus": [
@@ -367,6 +401,9 @@
       "literatura"
     ],
     "archive_urls": [
+      "https://scriptum.cz/cs/periodika/lysohlav",
+      "https://files.scriptum.cz/scriptum/lysohlav/lysohlav_1988_02_ocr.pdf",
+      "https://files.scriptum.cz/scriptum/lysohlav/lysohlav_1989_04_ocr.pdf",
       "https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf"
     ],
     "known_links": [],
@@ -379,6 +416,18 @@
       {
         "url": "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf",
         "note": "Katalog výstavy Vzdor uvádí Lysohlav jako hudební časopis pro underground, Jihlava 1988–1989."
+      },
+      {
+        "url": "https://scriptum.cz/cs/periodika/lysohlav",
+        "note": "Katalogová karta Scriptum: Jihlava, 1988–1990(?), periodicita přibližně 2× ročně; digitalizovaná čísla."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/lysohlav/lysohlav_1988_02_ocr.pdf",
+        "note": "OCR čísla 1988/02; úryvky zmiňují případ Ivana Polanského a Petra Cibulky. Zatím z toho nevytvářet koncertní vazby."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/lysohlav/lysohlav_1989_04_ocr.pdf",
+        "note": "OCR čísla 1989/04; prohlášení „My, nezávislá mládež Jihlavska…“ datované 26. 11. 1989; zmínka o Zborné a o výjezdu kapely na první koncert mimo okres do Přelouče. Název kapely, datum a venue nejsou z úryvku identifikovány."
       }
     ]
   },
