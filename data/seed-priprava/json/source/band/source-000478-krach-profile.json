@@ -1,0 +1,36 @@
+{
+  "type": "band",
+  "title": "Krach – historický profil",
+  "url": "https://www.databazapunku.sk/kapela/krach/",
+  "domain": "databazapunku.sk",
+  "reliability": "secondary",
+  "note": "Profil historické kapely; zdroje účastníků a dobová reportáž se doplňují. Rozpory v počtu odehraných skladeb a pořadí vystoupení jsou ponechány v popisu eventu.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000478",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000413",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup",
+        "status"
+      ]
+    }
+  ]
+}
