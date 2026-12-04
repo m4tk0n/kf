@@ -1,0 +1,38 @@
+{
+  "type": "venue",
+  "title": "Amfiteátr Lochotín – historické místo koncertu",
+  "url": "https://www.abscr.cz/archivalie/festival-v-lochotine-ocima-x-spravy-snb/",
+  "domain": "abscr.cz",
+  "reliability": "institutional",
+  "note": "Archiv bezpečnostních složek identifikuje místo jako přírodní divadlo v Plzni-Lochotíně a popisuje mírovou slavnost 15. 9. 1987. Historii amfiteátru doplňuje oficiální web Zoo Plzeň.",
+  "searched_languages": [
+    "cs"
+  ],
+  "negative_findings": [
+    "Přesná historická adresa a GPS poloha prostoru pódia nebyly ověřeny."
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000095",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
