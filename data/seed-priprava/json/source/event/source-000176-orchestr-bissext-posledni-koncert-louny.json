@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Orchestr Bissext – poslední koncert, Baráčnická rychta",
+  "url": "https://musicbase.net/prokapany-cas",
+  "domain": "musicbase.net",
+  "reliability": "secondary",
+  "note": "Archivní reedice uvádí koncert 13. 6. 1990 v sále Baráčnické rychty v Lounech jako poslední vystoupení Orchestru Bissext.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000176",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000085",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000197",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
