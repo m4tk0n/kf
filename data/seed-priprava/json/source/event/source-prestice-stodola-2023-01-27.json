@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "title": "Přeštice – punkový koncert ve Stodole 27. 1. 2023",
+  "url": "https://ludek.blovsky.cz/prasata-v-presticich-punkovy-koncert-ve-stodole-27-1-2023",
+  "domain": "ludek.blovsky.cz",
+  "reliability": "primary_report",
+  "note": "Report z koncertu popisuje tři vystupující kapely a potvrzuje, že akce proběhla. Údaje o čase a úplném line-upu jsou doplněny archivem Plzeňské hudby.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000136",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000065",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "gps"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000107",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000011",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000013",
+      "fields": [
+        "concert_history"
+      ]
+    }
+  ]
+}
