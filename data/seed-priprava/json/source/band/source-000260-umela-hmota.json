@@ -4,7 +4,7 @@
   "url": "https://www.umelahmota.cz/historie.htm",
   "domain": "umelahmota.cz",
   "reliability": "institutional_or_first_party",
-  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Jedna z kmenových skupin československého undergroundu, vznikající postupně v letech 1973–1974 kolem Milana Vopálky („Dino“) a Josefa Vondrušky („Vaťák“). První etapa skončila v roce 1978. V polovině 70. let se původní soubor rozdělil na větve označované Umělá hmota II (kolem Vopálky) a Umělá hmota III (kolem Vondrušky); obě větve se často objevovaly společně. Činnost byla obnovena v září 1989 a skupina pokračovala i v dalších desetiletích. Raná tvorba spojovala recitovanou poezii, experimentální zvuk a nekonvenční perkusivní nástroje. Sestavy jsou popsány v textu.",
+  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Jedna z kmenových skupin československého undergroundu, vznikající postupně v letech 1973–1974 kolem Milana Vopálky („Dino“) a Josefa Vondrušky („Vaťák“). První etapa skončila v roce 1978. V polovině 70. let se původní soubor rozdělil na větve označované Umělá hmota II (kolem Vopálky) a Umělá hmota III (kolem Vondrušky); obě větve se často objevovaly společně. Činnost byla obnovena v září 1989 a skupina pokračovala i v dalších desetiletích. Raná tvorba spojovala recitovanou poezii, experimentální zvuk a nekonvenční perkusivní nástroje. Sestavy jsou popsány v textu. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací.",
   "links": [
     {
       "entity_type": "band",
@@ -18,14 +18,26 @@
         "description",
         "discography"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000459",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
     }
   ],
   "searched_languages": [
     "cs",
     "en",
-    "de"
+    "de",
+    "pl"
   ],
   "negative_findings": [
-    "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie."
+    "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie.",
+    "Německé a polské dotazy pro koncertní historii 1974–1975 nepřinesly nezávislý eventový doklad."
   ]
 }
