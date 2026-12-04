@@ -791,3 +791,26 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
   - https://www.ceskatelevize.cz/specialy/bigbit/kapely/3979-cerstve-natreno/
 - Další konkrétní větev: dohledat místo akce „10 let punku“, reportáž v Punk Maglajzu č. 5 a jednotlivé koncerty HNF po premiéře „Obyčejných hrdinů“ v březnu 1987. Nezakládat akce pouze z obecných výčtů měst.
 - Stav po dávce: 233 kapel, 90 míst, 272 akcí, 1 turné. Counters.event=273 je poslední přidělené ID; rozdíl je dán dříve vyřazenými/nepoužitými ID. Produkční import zůstává vypnutý.
+
+
+## Rozšíření – koncertní síť roku 1982 (4. 12. 2026)
+
+- Založeny čtyři samostatné eventy s MCH Bandem a zdrojové záznamy:
+  - `000274` – Valná hromada, Brno, 22. 5. 1982; premiéra pořadu Krokodlak. Line-up zatím obsahuje pouze MCH Band, protože kompletní program přehlídky není uzavřen.
+  - `000275` – festival v Žabčicích, 19. 6. 1982; MCH Band hrál jako první. Svědectví Mikoláše Chadimy potvrzuje také účast Ještě jsme se nedohodli, ale jejich samostatný profil a ID je třeba doplnit před přidáním vazby do line-upu.
+  - `000276` – večerní koncert na parníku Jazzové sekce v Praze, 19. 6. 1982; Ještě jsme se nedohodli vystoupili před MCH Bandem. MCH Band nedohrál Krokodlaka, protože lodníci vypnuli proud a přivolali VB. Místo je uvedeno textově, bez venue ID.
+  - `000277` – derniéra pořadu Krokodlak, Brno, 19. 12. 1982; oficiální archiv MCH Bandu a retrospektiva UNI potvrzují, že šlo o poslední koncert této sestavy. Konkrétní sál není znám.
+- Vytvořen český roční index `indexe_cz_1982.json`. Čítač eventů je nyní 277; žádné ID nebylo znovu použito.
+- Důležité rozšíření rešerše:
+  - 17. 12. 1982 proběhla další Valná hromada. Petr Randula vzpomíná na Třírychlostního Pepíčka, Precedens, Jablkoň a MCH Band. Zatím nebyl vytvořen event, protože je třeba doplnit/ověřit profily a přesné město/venue; datum a účast těchto čtyř interpretů jsou doloženy článkem UNI.
+  - Odvážní bobříci: UNI uvádí první veřejné vystoupení v listopadu 1981 a jen několik koncertů do září 1982; ČT Bigbít popisuje veřejný debut v únoru 1982 a sestavu. Rozdíl mezi zdroji bude zachován, bez domýšlení dalších dat.
+  - Visací zámek: 7. 12. 1982, klub 007 Strahov, Praha, první koncert – potvrzeno oficiální historií klubu 007 a archivem kapely. Existující profil kapely je `000178`; event ještě čeká na zápis po doplnění dávky.
+- Zdroje:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/
+  - https://www.magazinuni.cz/hudba/profily-hudba/fimfarum-mch-band-1981-1982/
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2651-odvazni-bobrici/
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2654-trirychlostni-pepicek/
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2663-visaci-zamek-v-z-nebo-traktor
+  - https://klub007strahov.cz/historie/
+- Další přesný krok: založit event Visací zámek 7. 12. 1982; dohledat a založit Valnou hromadu 17. 12. 1982 po doplnění profilů Třírychlostní Pepíček, Precedens a Jablkoň; doplnit profil Ještě jsme se nedohodli a jeho vazby na Žabčice a parník; ověřit úplný line-up Valné hromady 22. 5. 1982 a konkrétní místo všech brněnských přehlídek.
