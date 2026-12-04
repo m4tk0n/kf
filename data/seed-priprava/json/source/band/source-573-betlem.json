@@ -1,0 +1,44 @@
+{
+  "type": "band",
+  "title": "Betlém",
+  "reliability": "contemporary_fanzine_and_retrospective_crosscheck",
+  "note": "Profil vychází z dobového článku K. Havelky ve Voknu 1/1979; tam, kde je doplněna pozdější účast, je výslovně odlišena od dobového svědectví.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/vokno/vokno_1979_01_ocr.pdf#page=5",
+      "note": "Dobový článek ve Voknu 1/1979 dokumentuje vystoupení a sestavu na silvestrovském festivalu na Nové Vísce 1978/79."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "573",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000303",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Německá a polská rešerše nepřinesla další nezávislé historické záznamy, sestavy ani diskografii."
+  ]
+}
