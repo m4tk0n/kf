@@ -195,7 +195,7 @@
     "period": {
       "from": "1987",
       "to": "1991",
-      "notes": "Bratislava, vydávání 1987–1991 podle katalogu MZK; fanzin vytvořil zpěvák Zóny A Peter „Koňýk“ Schredl podle rozhovoru/rekonstrukce publikované na Muzika-Komunika. Dostupné skeny jednotlivých čísel jsou neúplné a některé odkazy vedou mimo archiv Scriptum."
+      "notes": "Vydávání zahájeno v únoru 1987; Koňýk uvádí 12. číslo v listopadu 1989 a 15. (poslední původní číslo) v březnu 1991. V roce 1990 vyšla dvě čísla. Při stěhování v roce 1999 našel rozpracované 16. číslo a dokončil je dodatečně pro původní okruh čtenářů; nejde o pokračování pravidelné řady po roce 1991. Číslo 6 vyšlo v říjnu 1987 a obsahovalo reportáže z Jarocinu ’87, koncertu Toten Hosen v Plzni a přerušené akce v bratislavském Horském parku."
     },
     "type": "punkový fanzin",
     "focus": [
@@ -231,15 +231,41 @@
       {
         "type": "band",
         "name": "Anestézia",
-        "note": "In Flagranti č. 11 uvádí Anesthéziu v recenzích koncertů roku 1989; samostatný profil je částečný, protože přesné datumy a místa recenzovaných koncertů nejsou v online výňatku."
+        "note": "In Flagranti č. 11 uvádí recenzi Anesthézie z koncertu roku 1989; přesné datum a místo nejsou v dostupném popisu skenu.",
+        "band_id": "000477"
       },
       {
         "type": "band",
         "name": "Kosa z nosa",
-        "note": "In Flagranti č. 11 obsahuje recenzi Kosa z nosa z koncertu roku 1989; konkrétní datum a místo nejsou v online výňatku uvedeny."
+        "note": "In Flagranti č. 11 uvádí recenzi Kosa z nosa z koncertu roku 1989; přesné datum a místo nejsou v dostupném popisu skenu.",
+        "band_id": "000475"
+      },
+      {
+        "type": "event",
+        "name": "Mírový koncert Olofa Palmeho",
+        "event_id": "000304",
+        "date": "1987-09-15",
+        "city": "Plzeň",
+        "venue": "Amfiteátr Lochotín",
+        "note": "Koňýk v rozhovoru potvrzuje, že číslo 6 (říjen 1987) obsahovalo jeho recenzi koncertu Toten Hosen v Plzni; event 000304 je již evidovaný koncert Toten Hosen v Plzni 15. 9. 1987."
+      },
+      {
+        "type": "event",
+        "name": "Jarocin ’87",
+        "date": "1987",
+        "city": "Jarocin",
+        "country": "PL",
+        "note": "Koňýk v rozhovoru potvrzuje, že číslo 6 obsahovalo jeho reportáž z festivalu v Jarocinu ’87. Konkrétní datum a line-up je nutné ověřit v polských dobových pramenech."
+      },
+      {
+        "type": "event",
+        "name": "Koncert v Horském parku",
+        "date": "1987-09-xx",
+        "city": "Bratislava",
+        "note": "Číslo 6 a Koňýkovo svědectví popisují akci v září 1987, kde vystoupily dvě předkapely a policie zasáhla před setem Zóny A. Další zúčastněné kapely Krach, Barbus a Tlak; nelze zatím určit, které dvě skutečně hrály. Bez přesnější identifikace místa a data zatím nezakládat event."
       }
     ],
-    "verification": "provisional",
+    "verification": "verified",
     "sources": [
       {
         "url": "https://scriptum.cz/",
@@ -264,6 +290,10 @@
       {
         "url": "https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-11.html",
         "note": "Online popis čísla 11: úvodní text „Horiaca Bratislava“ a recenze koncertů roku 1989; jmenovány Anesthézia, Lord Alex a Kosa z nosa. Přesná data a místa koncertů ve výňatku chybí."
+      },
+      {
+        "url": "https://bandzone.cz/fan/thomasss?at=blog&bp=42",
+        "note": "Rozhovor JustDIY s Peterem „Koňýkem“ Schredlem: přesná chronologie vydávání (č. 1 únor 1987, č. 12 listopad 1989, č. 15 březen 1991; č. 16 dokončeno dodatečně v roce 1999), obsah č. 6 z října 1987 včetně Jarocinu ’87, koncertu Toten Hosen v Plzni a přerušené akce v Horském parku; potvrzení rozhovoru s Lord Alex a Mladými rozlety v listopadu 1989."
       }
     ]
   },
