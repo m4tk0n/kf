@@ -4,7 +4,7 @@
   "url": "https://www.zonaa.sk/koncerty.html",
   "domain": "zonaa.sk",
   "reliability": "high",
-  "note": "Oficiální archiv Zóny A lokalizuje koncert s HNF v listopadu 1987 do Domu kultúry Drahovce. Adresu Hlavná 126 potvrzuje Slovenský filmový ústav pro obecní kino Napred; SNG uchovává fotografii koncertu Metalindy v Drahovcích z roku 1987.",
+  "note": "Oficiální archiv Zóny A lokalizuje koncert s HNF v listopadu 1987 do Domu kultúry Drahovce. Adresu Hlavná 126 potvrzuje Slovenský filmový ústav pro obecní kino Napred; SNG uchovává fotografii koncertu Metalindy v Drahovcích z roku 1987. Archiv Zóny A navíc dokládá další koncert v březnu 1988 s Krachom, Bez ladu a skladu, Slniečkem a Karpatskými chrbáty.",
   "sources": [
     {
       "url": "https://www.zonaa.sk/koncerty.html",
@@ -17,6 +17,10 @@
     {
       "url": "https://1989.sng.sk/lucia-bartosova",
       "note": "Koncert Metalindy v Drahovcích, 1987."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Drahovce, Dom kultúry, březen 1988, Zóna A a čtyři hostující kapely."
     }
   ],
   "links": [
@@ -34,6 +38,16 @@
     {
       "entity_type": "event",
       "id": "000435",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000436",
       "fields": [
         "title",
         "date",
