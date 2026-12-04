@@ -1011,3 +1011,20 @@ Zdroje v cizích jazycích:
 - Zahraniční místa lze přidávat, pokud jsou potřebná k zachycení těchto historických akcí.
 - Po roce 1999 zůstává původní pravidlo: zahraniční kapela/místo vyžaduje přímou vazbu na CZ/SK kapelu nebo událost.
 - Toto rozšíření nemění povinné hledání cizojazyčných zdrojů pro všechny historické záznamy do 31. 12. 1990.
+
+
+## Jarocin – zahraniční kapely do roku 1999
+
+### Feeling B (NDR) – doložená vazba na Jarocin
+- Profil Feeling B byl založen jako kapela 000243: `data/seed-priprava/json/band/de/f/000243_feeling-b.json`.
+- Event 000292: koncert Feeling B na festivalové louce v Jarocinu, srpen 1987; soubor `data/seed-priprava/json/event/pl/1987/08/1987-08-xx_000292_koncert-feeling-b-jarocin.json`.
+- Německý přehled kapely uvádí, že Feeling B navštívili Jarocin v roce 1986 a o rok později odehráli koncert na festivalové louce, nikoli na oficiálním pódiu: https://de.wikipedia.org/wiki/Feeling_B. Pasáž odkazuje na rozhovorovou knihu Ronald Galenza a Heinz Havemeister, *Feeling B – Mix mir einen Drink*, 3. vydání, 2010, s. 153 a násl., a fotoreportáž Spiegel.
+- Rozhovor s režisérem/historikem Leszkem Gnoińským uvádí, že Paul Landers potvrdil cestu Feeling B do Polska a návštěvu Jarocinu: https://kultura.onet.pl/wywiady-i-artykuly/leszek-gnoinski-o-jarocinie-i-roli-muzyki-rockowej-w-polsce/p9vb65e. Tento rozhovor potvrzuje přítomnost kapely v Jarocinu, nikoli sám o sobě koncert.
+- Německý profil Deutsche Mugge dokládá historii, sestavu, diskografii a další kariéru Feeling B: https://www.deutsche-mugge.de/interpreten/3069-feeling-b.html.
+- IPN uvádí termín festivalu Jarocin 1987 jako 5.–9. 8. 1987: https://www.archiwum.ipn.gov.pl/pl/archiw/archiwalia/archiwalia-lodz/31610%2CFestiwal-Muzykow-Rockowych-w-Jarocinie.html. Přesný den koncertu Feeling B není doložen, proto zůstává datum pouze 1987-08-xx; venue_id je null a venue_name popisuje jen festivalovou louku.
+
+### Jarocin 1988 – důležitý zahraniční zdrojový lead
+- Státní archiv v Kaliszi zveřejnil dobový plakát Jarocin ’88, který uvádí 3.–6. 8. 1988 a vedle jmenovitě vypsaných hostů také „70 neprofesionálních skupin domácích a zahraničních“, výslovně z ČSSR, Nizozemska, NDR, Švédska a SSSR: https://www.kalisz.ap.gov.pl/pliki/wydawnictwa-archiwum-kalisza-w-plakatach.pdf (strana 163 publikace / strana 158 PDF).
+- Polský akademický text Rafała Sankiewicze přepisuje 45 kapel uvedených v programu Jarocin ’88, ale neidentifikuje všechny zahraniční amatérské skupiny: https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895.
+- Článek o Jarocin ’88 uvádí, že techniku na velké scéně zajišťovali Holanďané Stage Power a světla Gerd Helinski z NDR; nejde o důkaz, že šlo o účinkující kapely: https://dekret-kielce-punk.blogspot.com/2021/06/dekret-jarocin-1988.html.
+- Další krok: identifikovat jmenovitě zahraniční kapely z ČSSR, Nizozemska, NDR, Švédska a SSSR, zejména v archivech Jarocińskiego Ośrodka Kultury, polském dobovém tisku a fanzinech a v archivech zemí původu. Nezaměňovat zahraniční techniky, návštěvníky či účastníky happeningu za účinkující kapely.
