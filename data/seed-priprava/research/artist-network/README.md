@@ -944,3 +944,14 @@ Oficiální koncertní archiv Sboru hudby uvádí čtyři další akce. Každá 
 Sbor hudby 000240 má doplněnou koncertní historii a source profil odkazuje na všechny čtyři nové eventy. Index 1983 a event counter jsou aktualizovány. Zdroj pro všechny čtyři záznamy: https://www.sborhudby.cz/koncerty
 
 Další výzkum: rozplést účast IQ:60 v Praze v únoru 1983 vůči odlišné zmínce ČT Bigbít o vystoupení v Strašnicích; ověřit, zda se Zikkurat a Miky Volek skutečně objevili na pražské Valné hromadě; identifikovat havířovské sdružení; pokračovat v koncertní síti Nucleusu a IQ:60.
+
+
+## IQ:60 – koncertní síť 1983 a upřesnění pražské Valné hromady
+
+- ČT Bigbít uvádí v koncertní sezoně 1983 vedle Prahy také Ostravu-Radvanice, Hnojník a Třanovice.
+- Přidány samostatné year-only eventy:
+  - 000290 – koncert IQ:60, Ostrava-Radvanice, 1983 (přesný den a venue neznámé).
+  - 000291 – undergroundová akce IQ:60, Hnojník, 1983 (přesný den a venue neznámé; podle ČT akci rozehnala VB).
+- Třanovice zatím nejsou založeny jako další event IQ:60: oficiální archiv Sboru hudby již eviduje soukromou akci na statku v Třanovicích v září 1983 (event 000288). Může jít o stejnou událost, ale bez data a line-upu nelze obě zmínky bezpečně sloučit ani IQ:60 doplnit do line-upu.
+- Pražská stopa IQ:60 byla posílena: ČT Bigbít uvádí pětiminutové vystoupení IQ:60 ve Strašnicích; rozhovor se Semišem popisuje krátký neohlášený set na únorové Valné hromadě. Historický text o klubu v Čáslavské uvádí, že šlo o podnikový klub Tesly Strašnice. Všechny tři prameny společně podporují přiřazení setu k eventu 000284, přestože přesná identifikace historického sálu zůstává bez čísla domu.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2684-iq-60/ ; https://www.ostravan.cz/68258/z-nekterych-akci-jsme-museli-utect-zadnim-vchodem-aby-nas-policajti-neposbirali-vzpomina-semis-z-punkove-skupiny-iq60/ ; https://www.hutka.cz/new/html/sam3.htm
