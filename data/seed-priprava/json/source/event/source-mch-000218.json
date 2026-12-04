@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "MCH Band – Koncert pro Chartu 77 a její přátele",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1990-03-18 – Koncert pro Chartu 77 a její přátele, Velký sál Lucerny, Praha.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000218",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
