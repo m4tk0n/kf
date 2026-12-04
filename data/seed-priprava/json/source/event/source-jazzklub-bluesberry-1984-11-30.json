@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Bluesberry – Mariánské Údolí, 30. 11. 1984",
+  "url": "https://vnor76.wixsite.com/vnor/bluesberry",
+  "domain": "vnor76.wixsite.com",
+  "reliability": "primary",
+  "note": "Archiv Jazzklubu uvádí vystoupení Bluesberry dne 30. 11. 1984.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000500",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000289",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000153",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
