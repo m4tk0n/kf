@@ -5,10 +5,10 @@
   "completed": {
     "bands": 239,
     "venues": 90,
-    "events": 279,
+    "events": 281,
     "tours": 1
   },
-  "open": "Pokračovat v síti roku 1982: dohledat konkrétní místo a úplný line-up Valných hromad 22. 5. a 17. 12. 1982; hledat další datované koncerty Odvážných bobříků, Ještě jsme se nedohodli, Třírychlostního Pepíčka, Precedens, Jablkoně, Jasné Páky a MCH Bandu. Eventy 000274–000280 jsou zapsané a nesmí se duplikovat. Jedna kapela může mít v jeden den více samostatných akcí.",
+  "open": "Pokračovat ve výzkumu roku 1982: ověřit hostování na Folkovém kolotoči v Ostravě 26. 3. 1982 (MCH Band vs. osobní hostování Mikoláše Chadimy); dohledat místo a úplný line-up Valných hromad; hledat další datované koncerty kapel propojených s MCH Bandem, Ještě jsme se nedohodli, Odvážnými bobříky, Třírychlostním Pepíčkem, Precedens a Jablkoní. Eventy 000274–000282 jsou zapsané a nesmí se duplikovat. Jedna kapela může mít v jeden den více samostatných akcí.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -70,6 +70,7 @@
     "Přidáno pět doložených akcí roku 1982: Valná hromada Brno 22. 5. (000274), festival Žabčice 19. 6. (000275), parník Jazzové sekce Praha 19. 6. (000276), derniéra Krokodlaka MCH Bandu Brno 19. 12. (000277) a první koncert Visacího zámku v klubu 007 Strahov Praha 7. 12. (000278). Každý event má samostatný source JSON; český roční index 1982 byl vytvořen. Produkční import zůstává zakázán.",
     "Prověřen údaj 18. 6. 1982 pro Žabčice a pražský parník. Oficiální archiv MCH Bandu, jeho fotoarchiv, UNI a ČT Bigbít shodně dokládají 19. 6. 1982. Eventy 000275 a 000276 zůstávají na 19. 6.; doplněny poznámky a zdroje.",
     "Přidány profily Ještě jsme se nedohodli (000234) a Jasná Páka (000235), potvrzeny jejich vazby na Valnou hromadu 22. 5. 1982, festival v Žabčicích a parník 19. 6. 1982; přidán koncert MCH Bandu a Jasné Páky v Bruntálu 26. 6. 1982 (event 000279). Produkční import neproveden.",
-    "Přidán profil Odvážných bobříků (000236) a doplněna jejich vazba na II. Valnou hromadu 22. 5. 1982. Založeny profily Třírychlostní Pepíček (000237), Precedens (000238), Jablkoň (000239) a event Valná hromada 17. 12. 1982 (000280) se čtyřmi doloženými účinkujícími. Produkční import neproveden."
+    "Přidán profil Odvážných bobříků (000236) a doplněna jejich vazba na II. Valnou hromadu 22. 5. 1982. Založeny profily Třírychlostní Pepíček (000237), Precedens (000238), Jablkoň (000239) a event Valná hromada 17. 12. 1982 (000280) se čtyřmi doloženými účinkujícími. Produkční import neproveden.",
+    "Z oficiálního archivu MCH Bandu doplněny koncerty Vítězná u Trutnova 12. 6. 1982 (000281) a Ondřejov 11. 9. 1982 (000282), každý se samostatným source JSON. Záznam 26. 3. 1982 Folkový kolotoč Ostrava zůstává otevřený kvůli nejasné identitě účinkujícího (MCH Band vs. hostování Mikoláše Chadimy)."
   ]
 }
