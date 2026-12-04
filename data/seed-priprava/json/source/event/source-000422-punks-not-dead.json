@@ -1,0 +1,46 @@
+{
+  "type": "event",
+  "title": "Punk's Not Dead – 1990-03-23",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Archiv Zóny A uvádí Tři sestry, Slobodnou Európu a Plexis jako spoluúčinkující; seznam je v archivu zkrácený a nemusí být úplný.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000422",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000223",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000507",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000037",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
