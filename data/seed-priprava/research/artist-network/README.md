@@ -286,3 +286,50 @@ Aktualizováno: 2026-12-04
 - Pokračovat od Wajgl přes členy Ďuďu, Vojtu a případné vazby na Reckless/Falešný Obvinění.
 - Pokračovat od Falešný Obvinění přes historické členy a koncertní archivy, zejména kladenská místa.
 - Pokračovat od S.N.A.D. přes koncertní archiv, zejména roky 2008–2016, a navazující festivaly.
+
+
+## Rozšíření – další hrany z Ewol Punk Festu 2010
+
+### Nežfaleš
+- Pražská punkrocková kapela vzniklá v létě 2002; první koncert 13. 12. 2002 v sálku řevnického Grandhotelu.
+- Oficiální historie uvádí aktuální a bývalé členy s časovými intervaly.
+- V roce 2009 odehráli „Ber šance tour 09“ společně s The Fialky.
+- V roce 2010 vydali album „Pár lacinejch triků“ u Cecek Records a odehráli řadu koncertů a festivalů, včetně Brněnce a PodParou.
+- Zdroje:
+  - https://www.nezfales.cz/
+  - https://bandzone.cz/nezfales?at=gig&gy=2010
+- Další doložená vazba: Nežfaleš ↔ The Fialky (společné Ber šance tour 2009); ověřit jednotlivé zastávky turné.
+
+### The Fialky – další koncertní síť
+- Oficiální historie potvrzuje společné hraní s Nežfaleš a Proti Směru a vazby na slovenskou scénu přes Zónu A.
+- Historie zmiňuje první setkání s Pipes and Pints na Koblih festu poblíž Jablonce nad Nisou; přesné datum a místo ověřit v samostatném zdroji.
+- Rok 2010: přes 50 koncertů, mimo jiné sedm na Slovensku, tři v Polsku a jeden v Rakousku; festivaly Mighty Sounds a Topfest; koncerty s Marky Ramone a Sham 69.
+- Zdroje:
+  - https://thefialky.cz/bandstory/
+  - https://thefialky.cz/koncerty-2000-2015/
+  - https://bandzone.cz/thefialky?at=gig&gy=2010&vc=2
+- Konkrétní doložené akce z roku 2010:
+  - 2010-04-24, Banská Bystrica (SK), Klub 77: The Fialky, Bullboxers, Street Spirit. Zdroj: https://www.punk.cz/index.asp?menu=603&record=11054
+  - 2010-10-19, Praha, Matrix: „If the Kids Are United Night!“ – Sham 69 (UK), Slobodná Európa (SK), Sour Bitch a The Fialky. Zdroj: https://thefialky.cz/koncerty-2000-2015/
+  - 2010-12-18, Praha, Matrix: Kidsandheroes.com punkrock xmas! – The Fialky, Nežfaleš, Starý pušky, Proti směru, Muerti, Falešný Obvinění. Zdroj: https://thefialky.cz/koncerty-2000-2015/
+- Vystoupení na Ewol Punk Festu 25. 9. 2010 je potvrzeno programem iKladno a e15; archiv The Fialky je doplňkový zdroj.
+
+### Peshata
+- Jihočeská zoopunková kapela; oficiální historie popisuje změnu zpěváka v roce 2006, návrat k pravidelnému koncertování v roce 2007 a vydání alba „Svět za sifonem“ dne 13. 3. 2010.
+- V roce 2007 oslavila desetiletí existence koncertem ve Skrýchově; hosty byli In Public Ill, Houba, Totální nasazení a Znouzectnost.
+- Zdroje:
+  - https://www.peshata.cz/cz/kapela
+- Tato historie vytváří další doložené koncertní vazby Peshata ↔ In Public Ill, Houba, Totální nasazení a Znouzectnost; konkrétní event je nutné doplnit datem a místem podle dalších zdrojů.
+
+### Ewol Punk Fest No. 3 – potvrzení místa a line-upu
+- e15 potvrzuje konání v sobotu 25. 9. 2010 v Domě kultury v Kladně.
+- iKladno uvádí přesný pořadí programu a všechny účinkující včetně Bezstarost, Nežfaleš, Vnitřní Faktor, The Fialky, Peshata, Falešný Obvinění, Pipes and Pints, Ska-Pécs a Odpad.
+- Zdroje:
+  - https://www.e15.cz/magazin/vnitrni-faktor-natoci-zivy-koncert-844433
+  - https://www.ikladno.cz/ewol-punk-fest-no-3-ke-konci-zari
+
+## Nové větve k dalšímu průchodu
+1. Nežfaleš → The Fialky → Proti Směru / Zóna A / Pipes and Pints; dohledat konkrétní společné koncerty a místa.
+2. Peshata → In Public Ill / Houba / Totální nasazení / Znouzectnost; doplnit desetiletý koncert ve Skrýchově a návazné koncerty.
+3. Vnitřní Faktor → místní Kladenská scéna a Ewol Fest; prověřit jejich koncertní historii a další místa.
+4. Odpad (SK) a Ska-Pécs (HU) ponechat jako přímé zahraniční účastníky českého festivalu; jejich další výzkum rozšiřovat pouze do vazeb na CZ/SK kapely a akce.
