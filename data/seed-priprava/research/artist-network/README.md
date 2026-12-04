@@ -15,7 +15,7 @@ Od nového pokynu uživatele platí pro všechny záznamy do 31. 12. 1990:
 
 
 - Rešerše byla zahájena znovu od nuly; starší neověřené výsledky se nepovažují za hotová data.
-- Aktivní výzkumný kořen podle posledního pokynu: Hrdinové nové fronty (HNF), Jihlava, 1985–1988.
+- Aktivní výzkumný kořen podle posledního pokynu: vznik českého punku 1977–1981; HNF zůstává pozdější navázaná větev.
 - Starší dokončená větev S.P.S. → turné „Jsme v hajzlu 2022“ zůstává v checkpointu zachována jako samostatná větev; aktuální výzkum pokračuje HNF.
 - Pro každou nově nalezenou kapelu je cílem až 1 000 ověřených hran a vazeb napříč celou sítí; nejde o maximální délku jedné cesty. Pokračovat do šířky i dalších úrovní, dokud jsou nové doložené vazby.
 - Pro každou nově nalezenou kapelu je cílem až 1 000 ověřených hran a vazeb. Každou hranu doložit zdrojem; počet je cíl, ne důvod k vymýšlení nebo duplikaci.
@@ -1120,3 +1120,15 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 - Důležitá korekce: HADR (Havířovský drbník) není fanzin z let 1977–1978. Bibliografie Johanny Posset a svědectví Petra Melichara jej datují do let 1988–1989, se třemi čísly. Jeho archiv může pomoci s pozdější havířovskou scénou, nikoli s přímým datováním prvního koncertu Hlavy 2000.
 - Negativní rešerše: zatím nebyl nalezen veřejný sken Malárie č. 3, dobový plakát, kronikový zápis, archiv učiliště ani dokument hostince Horakůvka. Anglické a německé dotazy podle názvu kapely, měst a let 1977–1978 nepřinesly nezávislý zahraniční doklad. Tyto výsledky jsou uloženy v source JSON profilu 000245.
 - Závěr se nemění: první koncertní event Hlavy 2000 nezakládat, dokud nebude rozpor 1977/1978 vyřešen primárním nebo nezávislým dokladem.
+
+
+## Nová Víska – punk-rockový festival 30. 6. 1979
+
+- Založen event **000302 – Punk-rockový festival na Nové Vísce**, datum `1979-06-30`, víkendový rámec `1979-06-29` až `1979-07-01`. Dobové *Vokno* č. 2 (1979) výslovně uvádí vystoupení DOM na „Punk-rockovém festivalu“ dne 30. června na Nové Vísce: https://files.scriptum.cz/scriptum/vokno/vokno_1979_02_ocr.pdf#page=14.
+- Archiv bezpečnostních složek ve studii o Františku Horáčkovi (Sborník ABS 14/2016, s. 373–377) popisuje druhý punkový večer v Nové Vísce během srazu 29. 6.–1. 7. 1979. Uvádí tři punk-rockové skupiny a cituje vzpomínku Jiřího Kostúra: Rumour Emise Group In Europe, „Vaťák s Domem“ a Energie G. Vondruška „Vaťák“ je člen DOM, nikoli samostatný interpret. Studie srovnává rozporné zprávy dvou informátorů o tom, zda hlavní program proběhl v pátek 29. 6., nebo v sobotu; Vokno potvrzuje datum vystoupení DOM 30. 6. a proto je festival datován tímto dnem, s celým víkendem jako rozsahem akce.
+- Založen profil **DOM (000250)**: kapela vznikla v roce 1976 pod vedením Stanislava Vokouna, Josef Vondruška se připojil později; sestava s Vondruškou vystupovala od listopadu 1978. Jde o underground/proto-punkovou skupinu s vlivy Velvet Underground, ne o čistě punkovou kapelu. Zdroje zahrnují Jirousův dobový text, Vokno a Encyklopedii české alternativní scény.
+- Založen profil **Rumour Emise Group In Europe (000251)**: ČT Bigbít ji označuje za košířský pub-punkový soubor a první kapelovou zkušenost Karla Malíka. Přesná sestava, rok založení a konec původní skupiny zůstávají neznámé; nevyplňovat odhadem.
+- Založeno místo **Undergroundová usedlost Nová Víska / Barák (000094)**. ABS potvrzuje historickou usedlost č.p. 4 v Nové Vísce (dnes část obce Kadaň), koupi v roce 1978, vyvlastňování od října 1979 do září 1980 a odchod posledních obyvatel v lednu 1981. Stodola sloužila jako koncertní sál.
+- Line-up eventu 000302 obsahuje tři doložené skupiny: Rumour Emise Group In Europe, DOM a Energie G. Nejde o kompletní program celého undergroundového víkendu. Další názvy v OCR Vokna jsou poškozené; varianta „Grow in Europe“ zatím není bezpečně identifikována. Jim Čert a Pepa Janíček and his Boys jsou v pramenech uvedeni jako následný kulturní program, nikoli jako punkové kapely.
+- Cizojazyčné ověření: angličtina přinesla akademickou kapitolu COURAGE, která potvrzuje první punkový festival v roce 1979 na Nové Vísce a účast Energie G; anglické svědectví Jaroslava Chnápka potvrzuje, že se na usedlosti konal první punkový festival v zemi. Německé hledání nepřineslo nezávislý dobový pramen. Negativní výsledky a použité jazyky jsou v source JSON.
+- Otevřené otázky: identifikovat další kapely z poškozeného přepisu Vokna; zjistit, co se stalo při prvním punkovém večeru v Nové Vísce (ABS označuje červnovou akci jako druhý večer); dohledat úplný archivní spis ABS 804883 a případné dobové fotografie/nahrávky z 30. 6. 1979.
