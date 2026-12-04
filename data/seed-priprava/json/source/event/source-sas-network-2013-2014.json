@@ -32,18 +32,6 @@
     },
     {
       "entity_type": "event",
-      "id": "000072",
-      "fields": [
-        "date",
-        "venue_id",
-        "venue_name",
-        "start_time",
-        "price",
-        "lineup"
-      ]
-    },
-    {
-      "entity_type": "event",
       "id": "000073",
       "fields": [
         "date",
@@ -193,6 +181,18 @@
       "fields": [
         "name",
         "city"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000017",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "price",
+        "lineup"
       ]
     }
   ]
