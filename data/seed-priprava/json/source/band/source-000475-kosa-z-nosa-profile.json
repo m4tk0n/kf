@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "Kosa z nosa – historický profil",
+  "url": "https://bbonline.sk/legendarna-skupina-kosa-z-nosa-prvykrat-v-bystrici/",
+  "domain": "bbonline.sk",
+  "reliability": "secondary",
+  "note": "Profil vychází z citovaných biografických a dobových pramenů. U částečných údajů jsou neověřené biografické detaily ponechány prázdné; konkrétní koncertní vazby jsou zapsány pouze tam, kde je podporuje zdroj.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000475",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000412",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
