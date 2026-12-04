@@ -63,3 +63,17 @@ Ověřit, zda nahrávka Suicidal Commando z Opatova 1988 pochází z festivalu 1
 - Nové profily **Po čtyřech 000581**, **Gigantická pauza 000582** a **Velký žert 000583**. Doplněny profily Bradavic 000104, Znouzectnost 000144, O.P.M. 000579, Ložiska 000455 a venue 000016.
 - U Po čtyřech potvrzena návaznost na Smíšené pocity; Gigantická pauza má doložené varianty Žába s peněženkou na zádech a Kapitáni Slavík. V Dýšině zůstává rozpor „Kuličkový ložisko“ vs. archivní „Ložisko“ nevyřešen.
 - Detailní poznámka: historicky-hodokvas-bozkov-1987-1988.md. Counters: band **583**, venue **147**, event **473**, tour **3**. Produkční import neproveden.
+
+
+## Voknoviny č. 11/1988 – další koncertní síť (2026-12-04)
+
+- Založen event **000475** – veřejná premiéra Underground Alkohol Bandu 7. 11. 1987 v Lidovém domě ve Starém Plzenci; historická adresa zatím není určena.
+- Založen event **000474** – poslední koncert Underground Alkohol Bandu 30. 9. 1988 s Mony a Klid; Lidový dům byl uzavřen a účastníci se přesunuli do neznámého lokálu. Profil 000576 uzavřen rokem 1988.
+- Založen event **000476** – Vokno na Vltavě 30. 9. 1988 na parníku Vltava, nové venue **000148**. Line-up: Tátova vepřová pečínka, Rány z těla a pravděpodobně Orchestr Bissext (Voknoviny OCR: „Orchestr busext“).
+- Založen event **000477** – punkový večer v Mladé Boleslavi 23. 9. 1988 s T.P.B.; Debustrol a jedna neznámá kapela jsou v poznámce, bez importu do užší punkové sítě.
+- Nové profily **000584 Mony a Klid**, **000585 Tátova vepřová pečínka**, **000586 Rány těla**, **000587 T.P.B.**; Orchestr Bissext 000197 doplněn o předběžnou vazbu.
+- Voknoviny přidány do indexu fanzinů s vazbami na nová data. Detailní poznámka: voknoviny-1988-11-ocr.md.
+- Counters: band **587**, venue **148**, event **477**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Ověřit totožnost Orchestru „busext“ vs. Bissext, vztah T.P.B. a Tátovy vepřové pečínky, historickou adresu Lidového domu ve Starém Plzenci a případné další koncerty Mony a Klid. Poté pokračovat ve starších číslech Voknovin a v otevřených větvích Attacku a Suicidal Commando.
