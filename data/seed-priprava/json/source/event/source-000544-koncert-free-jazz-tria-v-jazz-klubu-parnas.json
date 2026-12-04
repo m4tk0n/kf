@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Koncert Free Jazz Tria v jazz klubu Parnas",
+  "url": "https://freejazztrio.wixsite.com/freejazztrio/historie",
+  "domain": "freejazztrio.wixsite.com",
+  "reliability": "academic",
+  "note": "Oficiální historie Free Jazz Tria uvádí vystoupení v pražském jazz klubu Parnas v roce 1982. Přesný den není doložen.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000544",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000640",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000162",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ]
+}
