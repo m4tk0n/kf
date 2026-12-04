@@ -1,0 +1,29 @@
+{
+  "type": "band",
+  "title": "Underground Alkohol Band – profil",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_09_ocr.pdf",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Voknoviny 1988, archivní OCR soubor 09, identifikuje Underground Alkohol Band ze Starého Plzence a jeho alias Skupina Antonína Blikače.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000576",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000467",
+      "fields": [
+        "title",
+        "date",
+        "city"
+      ]
+    }
+  ]
+}
