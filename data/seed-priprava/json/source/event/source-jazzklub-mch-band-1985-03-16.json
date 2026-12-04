@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Karel Štětka Junior – MCH Band, Mariánské Údolí, 16. 3. 1985",
+  "url": "https://vnor76.wixsite.com/vnor/karelstetka",
+  "domain": "vnor76.wixsite.com",
+  "reliability": "primary",
+  "note": "Archiv Jazzklubu popisuje koncert pod krycím názvem Karel Štětka Junior a uvádí členy sestavy MCH Bandu. Záznam je propojen s identitou MCH Band, nikoli jako samostatná kapela.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000501",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000153",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
