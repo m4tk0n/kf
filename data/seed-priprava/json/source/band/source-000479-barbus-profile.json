@@ -1,0 +1,36 @@
+{
+  "type": "band",
+  "title": "Barbus – historický profil",
+  "url": "https://muzika-komunika.blogspot.com/2009/09/barbus-prve-vydanie.html",
+  "domain": "muzika-komunika.blogspot.com",
+  "reliability": "secondary",
+  "note": "Profil historické kapely; zdroje účastníků a dobová reportáž se doplňují. Rozpory v počtu odehraných skladeb a pořadí vystoupení jsou ponechány v popisu eventu.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000479",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000413",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup",
+        "status"
+      ]
+    }
+  ]
+}
