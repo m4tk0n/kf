@@ -1,0 +1,65 @@
+{
+  "type": "event",
+  "id": "000486",
+  "identity_id": "000486",
+  "title": "Rockmise",
+  "date": "1989-09-16",
+  "start_date": "1989-09-16",
+  "end_date": "1989-09-16",
+  "country": "CZ",
+  "city": "Sokolov",
+  "venue_id": null,
+  "venue_name": "Sportovní hala",
+  "tour_id": null,
+  "event_type": "festival",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000602",
+      "name": "Orlík",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000185",
+      "name": "Psí vojáci",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000454",
+      "name": "Beatové družstvo Sokolov",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": null,
+      "name": "Vindobona",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Oficiální archiv Znouzectnosti uvádí 16. 9. 1989 v Sokolově, sportovní hala, festival Rockmise, a mezi účinkujícími Orlík, Psí vojáky, Beatové družstvo Sokolov a Vindobonu. Retrospektivní stránka Orlíku cituje záznam Encyklopedie československé alternativní scény s datem 6. 9. 1989 a stejným městem/prostorem/festivalem. Rozpor 6. vs. 16. září zůstává otevřen; jako datum eventu použito 16. 9. podle primárního archivu spoluúčinkující kapely. Přesná identifikace sportovní haly/adresa zatím není ověřena, venue_id zůstává null. U Vindobony zatím není potvrzena identita profilu, proto band_id zůstává null.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.znc.cz/archive/index/detail/id/183",
+      "note": "Oficiální archiv Znouzectnosti: 16. 9. 1989, Sokolov, sportovní hala, Rockmise; lineup zahrnuje Psí vojáky, Beatové družstvo Sokolov, Orlík a Vindobonu."
+    },
+    {
+      "url": "https://orlik198891.estranky.cz/clanky/orlik-1989-91/co-bylo-po-vstupu-daniela-landy-1988_1989.html",
+      "note": "Retrospektivní článek přebírá z ProjektPunk datum 6. 9. 1989, Sokolov, Sportovní hala, Rockmise; připojuje sestavu Orlíku."
+    },
+    {
+      "url": "https://projektpunk.cz/online/Orlik",
+      "note": "Encyklopedie potvrzuje živou nahrávku Orlíku ze Sokolova z roku 1989."
+    }
+  ]
+}
