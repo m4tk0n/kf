@@ -2,7 +2,7 @@
 
 ## Objective
 
-Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tours and venues. The active root branch is Hrdinové nové fronty (HNF), 1985–1988, with related historical networks and directly connected scenes.
+Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tours and venues. The active root branch is the origins of Czech punk (1977–1981), with the HNF (1985–1988) network retained as a later connected branch. The current research distinguishes the first clearly punk band, the first public punk repertoire by an alternative band, and the first dedicated punk bands; it does not collapse these into a single unsupported 'first'.
 
 ## Scope
 
