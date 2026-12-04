@@ -221,3 +221,16 @@ Ověřit Ball Bearing vs. Kuličkové ložisko a dohledat druhé veřejné vysto
 
 ### Další přesné pokračování
 Rozvinout Moped přes Horizont, Motorové kolo, Gen, Tvůj problém, Pražský výběr/Výběr, Vitacit a Kreyson; nejprve ověřit, které profily už existují. U Bon Pari dohledat konkrétní termíny dvojkoncertů Na Chmelnici a další vystoupení 1984–1986 z dochovaných nahrávek a dobových pramenů. Poté pokračovat koncertními vazbami Gentiany a plzeňských kapel Šrot, Zkrat a Krach. Nepřidávat akce pouze podle názvu nahrávky bez dalšího potvrzení.
+
+
+## Moped a Rockové maratóny – rozšíření sítě (2026-12-05)
+
+- Rozvinuta větev Moped 000618 do navazujících skupin: Horizont Rock 000621, Motorové kolo 000622, Gen 000623, Tvůj problém 000624, Pražský výběr/Výběr 000625, Vitacit 000626, Kreyson 000627 a ZOO 000628. Vytvořeny profily a source dossiers; u Pražského výběru a Výběru je zachována jedna historická identita s přejmenováním, u Mopedu je Lady Jane alias.
+- Založeny částečné profily kapel doložených na samplerech Rockový maratón 1985 a Rockový maratón II 1986: Natural 000629, Nomen 000630, Odyssea 000631, Pumpa 000632, Spektrum 000633, Sprint 000634, Video 000635, Dr. Max 000636 a Futurum 000637. U těchto kapel zůstává neznámý žánr/město/sestava; vazba na sampler není zaměňována za živou účast na koncertě.
+- Založeny eventy 000491 Rockový maratón 1984, 000492 Rockový maratón 1985 a 000493 Rockfest 1986, všechny s potvrzenou účastí Mopedu a bez domýšlení data, města či venue.
+- Profil Mopedu rozšířen o alias Lady Jane, Rockové maratóny 1984/1985, Rockfest 1986, rozhlasovou soutěž Rock pro tento den, dva samplery a singl Válka / Pro peníze peníze. Aktualizovány indexy kapel, eventů, source dossiers a counters.
+- Nová poznámka `moped-1980-1990.md` zaznamenává 50 nových konkrétních vztahů v této dávce. Společně s nejméně 70 vztahy v předchozí větvi Bon Pari je v aktivním výzkumu popsáno přes 120 vazeb. Část z nich jsou výslovně nahrávkové vazby, nikoli koncertní hrany.
+- Counters: band 637, venue 152, event 493, tour 3. Produkční import neproveden.
+
+### Další přesné pokračování
+Dohledat dobové programy a úplné line-upy Rockových maratónů 1984/1985 a Rockfestu 1986; prověřit živé koncerty Mopedu a propojit je s existujícími kapelami ze samplerů. U nových profilů Natural, Nomen, Odyssea, Pumpa, Spektrum, Sprint, Video, Dr. Max a Futurum doplnit biografie a případné samostatné koncertní sítě, ale pouze po nezávislém ověření. Poté pokračovat přes plzeňské Šrot, Zkrat a Krach a přes Gentianu v Milíně. Neopakovat již zapsané vazby.
