@@ -67,3 +67,9 @@ Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tour
 ## Checkpoint discipline
 
 Each branch checkpoint should state its root, verified records and relationships, sources, exact unresolved questions, negative findings, and the next concrete branch to investigate. Mark a branch complete only when its available connected sources have been checked and the remaining gaps are explicitly documented.
+
+## Current date boundary and priority (user instruction, 2026-12-04)
+
+- Research and create event records only for events dated on or before **31 December 2000**. Do not add concerts, festivals or tour stops after 2000, even when they appear in a band's current concert archive.
+- Prioritize the earliest history chronologically: Czechoslovak underground and second culture, alternative music, the roots and first wave of punk, then continue forward through 2000.
+- The 1,000-edge target is an upper research goal where useful and evidence supports it, not a mandatory quota. Follow as many verified links as materially improve the historical network; never pad the graph.
