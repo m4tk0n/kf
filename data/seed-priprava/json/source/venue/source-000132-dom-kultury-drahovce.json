@@ -1,0 +1,45 @@
+{
+  "type": "venue",
+  "title": "Dom kultúry Drahovce – Hlavná 126",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "high",
+  "note": "Oficiální archiv Zóny A lokalizuje koncert s HNF v listopadu 1987 do Domu kultúry Drahovce. Adresu Hlavná 126 potvrzuje Slovenský filmový ústav pro obecní kino Napred; SNG uchovává fotografii koncertu Metalindy v Drahovcích z roku 1987.",
+  "sources": [
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Zóna A + HNF, Drahovce, Dom kultúry, listopad 1987."
+    },
+    {
+      "url": "https://sfu.sk/evidencie-v-audiovizii/zoznam-osob-posobiacich-v-audiovizii/zoznam-prevadzkovatelov-audiovizualnych-technickych-zariadeni/",
+      "note": "Obec Drahovce, Kino Napred, Hlavná 126, Drahovce 922 41."
+    },
+    {
+      "url": "https://1989.sng.sk/lucia-bartosova",
+      "note": "Koncert Metalindy v Drahovcích, 1987."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000132",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000435",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
