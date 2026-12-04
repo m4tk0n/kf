@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "id": "000452",
+  "title": "Koncert Elektrobusu",
+  "date": "1976-03-19",
+  "start_date": "1976-03-19",
+  "end_date": "1976-03-19",
+  "country": "CZ",
+  "city": "Mochov",
+  "venue_id": null,
+  "venue_name": null,
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000277",
+      "name": "Elektrobus",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Oficiální archiv uvádí pouze „Hospoda, Mochov“. Konkrétní podnik není identifikován; venue_id a venue_name proto zůstávají null.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "note": "Oficiální koncertní archiv MCH Bandu/Elektrobusu uvádí datum, město a dostupné označení místa; neúplné historické názvy jsou zachovány bez domýšlení."
+    }
+  ]
+}
