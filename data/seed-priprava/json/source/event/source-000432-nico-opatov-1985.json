@@ -1,0 +1,58 @@
+{
+  "type": "event",
+  "title": "Nico – Kulturní středisko Opatov, Praha, 4. 10. 1985",
+  "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+  "domain": "files.scriptum.cz",
+  "reliability": "primary",
+  "note": "Číslo Sado-Maso 7½ obsahuje přímou reportáž „Mí Pražané mi rozumějí“ o koncertu Nico v Kulturním domě Opatov. Odborná studie Hany Zimmerhaklové a další zdroje potvrzují datum 4. 10. 1985. Jeden retrospektivní článek Respekt uvádí 5. 10.; hlavní záznam používá datum odborné studie a shodných dalších zdrojů, rozpor je zachován.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+      "note": "Primární reportáž „Mí Pražané mi rozumějí“; podrobně popisuje průběh koncertu, publikum, organizátory, policii a dokončení vystoupení."
+    },
+    {
+      "url": "https://www.usd.cas.cz/casopis/soudobe-dejiny-3-2011/",
+      "note": "Hana Zimmerhaklová: pražský koncert Nico 4. 10. 1985 v Kulturním domě Opatov."
+    },
+    {
+      "url": "https://musicbase.net/industrial/prague-1985-91",
+      "note": "Anglicky psaný přehled: Nico 4 October 1985, Opatov, vstupenky přes Jazzovou sekci."
+    },
+    {
+      "url": "https://www.ireport.cz/clanky/smrt-si-rika-rocknroll/clanky/recenze/clanky/style/top-10-koncertu-zahranicnich-umelcu-v-ceskoslovensku-pred-sametovou-revoluci-depeche-mode-elton-john-i-tina-turner",
+      "note": "Retrospektivní přehled potvrzuje říjen 1985 a Kulturní středisko Opatov."
+    },
+    {
+      "url": "https://www.respekt.cz/tydenik/2010/49/labute-za-zdi?page=2",
+      "note": "Rozdílné sekundární datum 5. 10. 1985."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000432",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000084",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000535",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
