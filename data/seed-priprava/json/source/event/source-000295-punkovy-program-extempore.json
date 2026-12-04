@@ -1,0 +1,32 @@
+{
+  "type": "event",
+  "title": "Punkový program Extempore",
+  "url": "https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf#page=6",
+  "domain": "punk.cz",
+  "reliability": "secondary",
+  "note": "Kmeny 0 / Punk uvádí přesné datum 23. 2. 1979, sál hostince U Zábranských v Karlíně a punkové převzaté skladby s českými texty. Radio Prague International a ČT Bigbít událost nezávisle připomínají.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000295",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
