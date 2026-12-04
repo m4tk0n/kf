@@ -51,3 +51,26 @@ Datum rešerše: 2026-12-04
 2. Prověřit, zda existují další prameny k SMS a Duo Želva a Dumák.
 3. Pokračovat nevyřešenou větví Marchewka (Varšava, 1988) a ověřit identitu „Šanov II“.
 4. Neopakovat již vytěžené pasáže z Voknovin č. 9 a 10.
+
+
+## Pogo – pogo: Sokolka I u Plas, 16. 7. 1988
+
+Původní přepis Voknovin č. 10 uváděl „samotu Sokolník“. Nezávislé prameny však identifikují lokalitu jako **Sokolka u Plas**:
+
+- Oficiální archiv Znouzectnosti uvádí 16. 7. 1988, Sokolka u Plas, soukromá zahrada; jako spoluúčinkující jmenuje Šanov 1 a Beatové družstvo.
+- Organizátor Honza Cholínský v rozhovoru potvrzuje minifestival **Sokolka I (1988)** na pozemku u chalupy přátel ze Stochova. Uvádí line-up: Znouzectnost, Beatové družstvo Sokolov, Šanov 1, Divize, Fabrika, Matky Mrskoc, Haj Hou, Luncheon Beat, Guten Tag, Smutní potápěči a Litinovej Pepa.
+- Studie v časopise Paměť a dějiny reprodukuje fotografii Beatového družstva Sokolov s popiskem „Sokolka u Plas 1988“.
+- Založeno místo **000149 – Sokolka u Plas**, typ soukromá zahrada, bez adresy/GPS.
+- Založen event **000482 – Sokolka I**, 16. 7. 1988, venue 000149. Potvrzený line-up podle archivních a účastnických pramenů je zapsán s existujícími i novými profily.
+- Voknoviny navíc jmenují Lanšbit-Sokolov a uvádějí „Šanov II“; druhý název je v rozporu s archivem ZNC a pořadatelem, kteří uvádějí Šanov 1. V databázi je proto účast spojena s profilem Šanov 1 a dobová varianta zachována v poznámce. Lanšbit **000595** a Divize T **000594** jsou propojeny s akcí.
+- Nové profily z pořadatelova line-upu: Fabrika **000596**, Matky Mrskoc **000597**, Haj Hou **000598**, Guten Tag **000599**, Smutní potápěči **000600**. U skupin bez dalších pramenů jsou profily záměrně částečné.
+- „Luncheon Beat“ je alias existujícího profilu Luncheon Meat **000453**. Litinovej Pepa and Průmyslovej plyn je existující profil **000456**.
+- Voknoviny uvádějí také nejmenovanou kladenskou punkovou skupinu a skupinu vedenou Bumbrlíkem ze Sokolova; jejich identita zůstává otevřená, nové profily nebyly vytvořeny.
+
+### Zdroje
+
+1. ZNC – koncertní archiv, 16. 7. 1988: https://www.znc.cz/archive/index/detail/id/183
+2. R.U.M. zine – rozhovor s organizátorem Sokolky, část 6: https://rumzine.com/%E2%80%9E80%E2%80%B3-aneb-o-undergroundu-s-honzou-cholinskym-cast-6
+3. R.U.M. zine – rozhovor, část 5: https://rumzine.com/%E2%80%9E80%E2%80%B3-aneb-o-undergroundu-s-honzou-cholinskym-cast-5
+4. Paměť a dějiny 1/2015, studie „Stojíme u zdi“: https://www.ustrcr.cz/data/pdf/pamet-dejiny/pad1501/078-091.pdf
+5. Voknoviny 1988 č. 10, „Pogo – pogo“: https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=8
