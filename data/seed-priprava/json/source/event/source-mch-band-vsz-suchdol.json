@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "MCH Band – VŠZ Suchdol",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální koncertní archiv MCH Bandu: 4. 3. 1988 – Vysoká škola zemědělská v Suchdole, Praha.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000153",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000072",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
