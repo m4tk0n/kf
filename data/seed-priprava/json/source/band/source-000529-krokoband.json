@@ -1,0 +1,43 @@
+{
+  "type": "band",
+  "title": "Krokoband – Bratislava, hard rock a blues rock",
+  "reliability": "secondary",
+  "note": "Profil vychází z retrospektivy bratislavské bluesové scény a z materiálů Kultúrnych zariadení Petržalky. Vznik je uváděn na podzim 1983; přesné rané obsazení není v dostupných zdrojích doloženo. Dobový fanzin potvrzuje účast na Čertově kole 26. 10. 1987.",
+  "sources": [
+    {
+      "url": "https://www.kzp.sk/podujatie/livin-blues-festival-0-1-2",
+      "note": "Vznik na podzim 1983 a proměny sestavy."
+    },
+    {
+      "url": "https://hobbyportal.sk/umenie/hudba/blues-v-bratislave-pred-rokom-1989/",
+      "note": "Peter „Kroko“ Vasil, bratislavské působení, haly PKO a Pasienky, existence do roku 1998."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Přímá reportáž z Čertova kola: Krokoband zahajoval program."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000529",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
