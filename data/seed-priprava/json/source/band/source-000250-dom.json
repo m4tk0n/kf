@@ -4,7 +4,7 @@
   "url": "https://web2.mlp.cz/koweb/00/04/51/32/80/magoruv_zapisnik.pdf#page=199",
   "domain": "mlp.cz",
   "reliability": "primary",
-  "note": "Dobový text Ivana M. Jirouse uvádí založení DOM Standou Vokounem v roce 1976, pozdější příchod Josefa Vondrušky a současnou sestavu od listopadu 1978. Vokno č. 2 potvrzuje vystoupení DOM na punk-rockovém festivalu 30. 6. 1979 na Nové Vísce.",
+  "note": "Dobový text Ivana M. Jirouse uvádí založení DOM Standou Vokounem v roce 1976, pozdější příchod Josefa Vondrušky a současnou sestavu od listopadu 1978. Vokno č. 2 potvrzuje vystoupení DOM na punk-rockovém festivalu 30. 6. 1979 na Nové Vísce. Doplněna vzpomínka Jaroslava Chnápka na účast DOM s Vaťákem na silvestrovském festivalu 1978/79 na Nové Vísce; dobové Vokno č. 1 DOM výslovně nejmenuje, proto je tato vazba hodnocena jako pozdější svědectví, nikoli současné potvrzení.",
   "searched_languages": [
     "cs",
     "en",
@@ -30,6 +30,19 @@
     {
       "entity_type": "event",
       "id": "000302",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000303",
       "fields": [
         "title",
         "date",
