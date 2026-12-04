@@ -4,7 +4,7 @@
   "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5",
   "domain": "scriptum.cz",
   "reliability": "primary",
-  "note": "Dobový samizdatový report Za 2 piva č. 63 obsahuje programový seznam Koncertu pro Arménii (14. 1. 1989, od 16:00, Sportovní hala Praha-Holešovice) a navazující recenzi skutečných vystoupení. Recenze popisuje Markýže Johna jako první hodnocenou kapelu a hned poté vystoupení YETTI v pozměněné sestavě bez „Oži Flyna“; v programu je skupina zapsána jako Yeti. Dále text popisuje Dux, Žentour, Dr. Max, ČP 87, SLIS, Modrý efekt, Jižní Pól, ASPM, Krásné nové stroje, Paniku, Nerez, Máma Bubo, MCH Band, Psí vojáky, Egypt, Echt! a další. Laura a její tygři podle textu nevystoupili. Eventový lineup obsahuje pouze doložené kapely, pro které již existují katalogové profily; další jmenované kapely se přidávají po ověření identity a profilování. Oficiální archiv MCH Bandu a vzpomínka Mikoláše Chadimy potvrzují datum a místo.",
+  "note": "Dobový samizdatový report Za 2 piva č. 63 obsahuje programový seznam Koncertu pro Arménii (14. 1. 1989, od 16:00, Sportovní hala Praha-Holešovice) a navazující recenzi skutečných vystoupení. Recenze popisuje Markýže Johna jako první hodnocenou kapelu a hned poté vystoupení YETTI v pozměněné sestavě bez „Oži Flyna“; v programu je skupina zapsána jako Yeti. Dále text popisuje Dux, Žentour, Dr. Max, ČP 87, SLIS, Modrý efekt, Jižní Pól, ASPM, Krásné nové stroje, Paniku, Nerez, Máma Bubo, MCH Band, Psí vojáky, Egypt, Echt! a další. Laura a její tygři podle textu nevystoupili. Eventový lineup obsahuje pouze doložené kapely, pro které již existují katalogové profily; další jmenované kapely se přidávají po ověření identity a profilování. Oficiální archiv MCH Bandu a vzpomínka Mikoláše Chadimy potvrzují datum a místo. Dux je potvrzen jako skutečně vystupující v recenzi mezi YETTI a Žentourem; autor výslovně uvádí, že kapela již hrála bez Vladimíra Padrůňka.",
   "links": [
     {
       "entity_type": "event",
@@ -78,6 +78,15 @@
       "fields": [
         "name",
         "aliases",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000525",
+      "fields": [
+        "name",
         "description",
         "discography"
       ]
