@@ -3,12 +3,12 @@
   "root": "HNF – Hrdinové nové fronty (1985–1988)",
   "state": "in_progress",
   "completed": {
-    "bands": 217,
+    "bands": 230,
     "venues": 89,
-    "events": 264,
+    "events": 267,
     "tours": 1
   },
-  "open": "Pokračovat třemi anonymními venkovskými akcemi z února, března a dubna 1988: ověřit identitu všech účinkujících a existující profily, vytvořit eventy s přesností pouze na měsíc a doplnit source/index vazby. Poté rozvíjet další koncerty Houpacího křesla, Závodničky 5, Hudebního hluchu a ostatních účastníků HNF/Stojice do konce roku 1990.",
+  "open": "Pokračovat po nově zmapované síti anonymních venkovských akcí 1987–1988: dohledat konkrétní další koncerty a line-upy Nátěrové hmoty, Tří sester, Houpacího křesla, Hudebního hluchu, Závodničky 5 a Staré dobré ruční práce do 31. 12. 1990. Ověřit variantu názvu A-A POI/A-A Pot a doplnit biografie částečných profilů z dobových fanzinů a archivů.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -55,6 +55,9 @@
     "Přidány archivní koncertní eventy Šanov 1: Live Praha a Live Sokolov (1989; 000253–000254), Live Ostrava, Live Záhřeb, Live Praha a Live Božtětice (1990; 000255–000258). Přesné dny a venue nejsou v katalogu Projekt Punk uvedeny, proto zůstávají na úrovni roku/města. Profil Šanov 1 rozšířen o tyto nahrávky a kompilace Punkeden 89, Stále stejné oběti, Rebelie – Punk’n’Oi! a Akce Punk.",
     "Přepočet skutečných JSON souborů podle úplného Git tree: 217 kapel, 89 míst, 264 akcí, 1 turné. Counters.json zůstává na posledních přidělených ID band 217, venue 89, event 265, tour 1; rozdíl mezi event counter a počtem souborů je způsoben mezerami/odloženými ID a žádné ID se nesmí znovu použít.",
     "Opraven název profilu 000189 a line-upu eventu 000141 z chybného Houpací kůň na Houpací křeslo podle dobové recenze, Paměti národa a profilu Záře na ČT Bigbít.",
-    "Checkpoint doplněn o tři další anonymní venkovské akce z února, března a dubna 1988 a jejich line-upy z akademické práce. Eventy zatím nevytvořeny, dokud nebudou rozlišeny identity kapel."
+    "Checkpoint doplněn o tři další anonymní venkovské akce z února, března a dubna 1988 a jejich line-upy z akademické práce. Eventy zatím nevytvořeny, dokud nebudou rozlišeny identity kapel.",
+    "Přidány tři anonymní venkovské akce z února, března a dubna 1988 jako eventy 000266–000268, s přesností pouze na měsíc, bez domýšlení obcí a sálů. Doplněno 13 částečných/úplnějších profilů kapel 000218–000230 a jejich source JSON; doplněny kapelní indexy a index akcí 1988.",
+    "Opraven profil 000189 na Houpací křeslo (včetně názvu souboru a indexu) a jeho vazba v eventu 000141 podle dobové recenze, Paměti národa a ČT Bigbít.",
+    "Po poslední dávce ověřeno počítáním JSON souborů v Git tree: 230 kapel, 89 míst, 267 akcí, 1 turné. Counters.json uvádí poslední přidělená ID band 230, venue 89, event 268, tour 1."
   ]
 }
