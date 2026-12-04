@@ -1973,3 +1973,12 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=21
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+## Rzeszów – Wańka Wstańka, 1984 a Rock Plus 1985 (2026-12-04)
+
+- Z profilu města Rzeszów a rozhovoru s Piotrem „Mizerným“ Liszczem je doložena přímá personální vazba Wańka Wstańka ↔ 1984: Krzysztof „Bufet“ Bara působil v rané sestavě 1984 a s Liszczem později založil Wańka Wstańka. Oba projekty patří k propojené rzeszovské scéně.
+- Založen profil 1984 `000484` (PL, Rzeszów), novovlnná/alternativní skupina založená v lednu 1985. Projekt Modeln z roku 1984 je veden jako předchůdce, nikoli alias.
+- Založen event `000415` – debut skupiny 1984 na přehlídce Rock Plus v Rzeszówě v březnu 1985. Přesný den a venue nebyly v použitých zdrojích nalezeny; datum zůstává `1985-03-xx` a venue_id null.
+- Tím je Jarocin 1987 (event `000414`) propojen přes Wańka Wstańka `000481` s její předchozí skupinou 1984 `000484` a koncertem Rock Plus `000415`. Další rozšiřování rzeszovské scény musí pokračovat přes doložené osoby a konkrétní akce.
+- Zdroje: https://erzeszow.pl/print/47/14113/14116 ; https://radiogdansk.pl/kultura/2016/02/03/30-lat-minelo-piotr-liszcz-lider-grupy-1984-w-radiu-gdansk-2/ ; https://www.wzrocktv.pl/wzrockowe-zespoly/1984 ; https://cantaramusic.pl/wywiad/piotr-mizerny-liszcz-1984-55 ; https://www.infomusic.pl/artykul/36358%2Ckultowa-grupa-1984-zagra-w-poznaniu
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
