@@ -2731,3 +2731,21 @@ Další krok:
 2. Vytěžit další OCR texty **Schrott Magazinu** a navazující čísla Sado-Maso, zejména koncertní reportáže, zmínky o kapelách, lidech, místech a zahraničních zdrojích.
 3. Rozšířit výzkum do dalších jazyků podle konkrétních stop; zahraniční kapely a místa ukládat pouze při přímé vazbě na českou/slovenskou scénu a dále je nerekurzovat.
 4. Zachovat hloubku tří hran, nehádat chybějící údaje a neimportovat do produkce.
+
+
+## Punk Maglajz – festival v Pečičkách, 1. 9. 1985 (2026-12-04)
+
+- Vytěžena kompletní reportáž „Punk Maglajz: REPORTÁŽ“ z primárního fanzinového textu. Uvádí festival punkové kultury v **Pečičkách u Příbrami**, sál bez přesného názvu, datum **1. 9. 1985** a pořadí vystoupení.
+- Nový event **000434 – Punkový festival v Pečičkách**. Venue_id zůstává null: pramen uvádí pouze sál v obci, bez názvu a adresy.
+- Nové profily: **Parta brusiče Karhana 000536** (Příbram, 1984–1985, demo s 23 evidovanými skladbami) a **Franta Mast 000537** (Příbram, 1984–1986 a 1988–1990, Dělník 1985, Live Zborná 1985). Oba mají samostatné source dossiers.
+- Další účinkující: **Sidol 000484** a **Hrdinové nové fronty 000175** pod jednorázovým názvem **Vylízaný palice**. HNF profil doplněn o alias Vylízaný palice. ČT Bigbít a bakalářská práce UP potvrzují, že šlo o rané vystoupení budoucích HNF v září 1985, při kterém zazněly jen dvě skladby kvůli výpadku proudu.
+- Člen Admirálu Bob hostoval během setu Sidolu v jedné skladbě; Admirál Bob není veden jako samostatný účinkující. Parta brusiče Karhana hrála také převzaté skladby polské Brygada Kryzys; cizí kapela není do českého line-upu přidána.
+- Reportáž píše „1. září 1985, sobota“, ale 1. 9. 1985 byla neděle. Číselné datum je zachováno podle primárního pramene; rozpor je zaznamenán v eventu a source dossieru. Program začal přibližně v 16:00, přesný čas není nastaven.
+- **Punk Maglajz** v indexf.json nyní propojuje event 000434 s kapelami Parta brusiče Karhana, Franta Mast, Sidol a HNF/Vylízaný palice.
+
+### Další postup
+
+1. Zjistit, zda se rozpor data 1. 9. 1985 / sobota dá vyřešit dalším dobovým pramenem, a dohledat název sálu v Pečičkách.
+2. Získat **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986.
+3. Pokračovat v extrakci OCR **Schrott Magazinu** a dalších čísel Sado-Maso; záznamy propojovat do tří hran.
+4. Zahraniční kapely a místa ukládat pouze při přímé vazbě na CZ/SK kapelu nebo událost; neimportovat do produkce.
