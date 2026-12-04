@@ -4,11 +4,11 @@
   "state": "in_progress",
   "completed": {
     "bands": 208,
-    "venues": 86,
-    "events": 176,
+    "venues": 87,
+    "events": 178,
     "tours": 1
   },
-  "open": "Pokračovat přes MCH Band a další účastníky HNF akcí do konce 1990. Ověřit další HNF koncerty v letech 1985–1988; rozvíjet větve Závodnička 5, Našrot, Helmutova stříkačka, Orchestr Bissext, W.C. Band a jihlavské kapely. U soukromé akce nedaleko Jihlavy 1988 chybí přesné datum/místo; u Zborné 1985 a Brno-Musilky chybí přesný den.",
+  "open": "Pokračovat v HNF síti přes potvrzené koncerty a účastníky: rozšířit Rockfest 1987, Rockfest 1988, Stojice 3. 10. 1987 a ostravskou derniéru 11. 12. 1988; dále ověřovat HNF nahrávky/live místa a rozvíjet MCH Band–Šanov 1 přes koncerty 1989–1990. Otevřený rozpor: MCH archiv uvádí pro 3. 10. 1987 Heřmanův Městec, zatímco další zdroje uvádějí Stojice; zatím se neoddělují jako dvě akce.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -40,6 +40,10 @@
     "Doplněn úplný profil Závodičky 5 (000188) včetně sestav, diskografie a historie 1985–1991; nově potvrzeno vystoupení ve Stojicích v říjnu 1988 a ve Zborné v září 1988 s Našrotem a Helmutovou stříkačkou.",
     "Přidána jihlavská přehlídka 23. 4. 1988 – Koncert věnovaný Františku Bakulému a jeho zpěváčkům (event 000170), s TO, Antikoncepčním bigbitem, Léčbou migrénou, Čerstvě napěněno Bandem a W.C. Bandem/PARK.",
     "Přidány eventy Závodnička 5 – Stojice říjen 1988 (000171), Zborná září 1988 – Našrot + Helmutova stříkačka + Závodnička 5 (000172), Anti Rockfest 86 – Libina (000173), Live in Oskava 1986 (000174), Kamenec u Rožnova 1986 (000175) a poslední koncert Orchestru Bissext v Lounech 13. 6. 1990 (000176).",
-    "Přidána místa Baráčnická rychta Louny (000085) a Statek Janka Soldána Libina (000086)."
+    "Přidána místa Baráčnická rychta Louny (000085) a Statek Janka Soldána Libina (000086).",
+    "Oprava čítačové kolize: při ukládání MCH Band – Trenčín 5. 9. 1987 byl nejprve omylem použit event ID 000169, které již patřilo jiné akci; chybný soubor a index byly odstraněny a koncert byl správně zapsán jako event 000177. Křižánky dostaly venue ID 000087, protože 000085 a 000086 již byla obsazena. Čítače jsou ověřeny na band 208, venue 87, event 178.",
+    "Upřesněna lokalita MCH Band – soukromá akce Jazzové sekce 11. 7. 1987: Křižánky na Českomoravské vrchovině; přidáno místo 000087 a vazba event 000162 → venue 000087.",
+    "Přidán MCH Band – Trenčín 5. 9. 1987 jako event 000177; zdroj uvádí datum a město, konkrétní klub není znám.",
+    "Přidán event 000178: Festival Niezależnej Kultury Czeskiej i Słowackiej, Wrocław 5. 11. 1989, společné vystoupení MCH Bandu a Šanova 1. Přímá punková vazba rozšiřuje větev k již existujícímu profilu Šanov 1 (000046)."
   ]
 }
