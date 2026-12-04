@@ -804,7 +804,7 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Důležité rozšíření rešerše:
   - 17. 12. 1982 proběhla další Valná hromada. Petr Randula vzpomíná na Třírychlostního Pepíčka, Precedens, Jablkoň a MCH Band. Zatím nebyl vytvořen event, protože je třeba doplnit/ověřit profily a přesné město/venue; datum a účast těchto čtyř interpretů jsou doloženy článkem UNI.
   - Odvážní bobříci: UNI uvádí první veřejné vystoupení v listopadu 1981 a jen několik koncertů do září 1982; ČT Bigbít popisuje veřejný debut v únoru 1982 a sestavu. Rozdíl mezi zdroji bude zachován, bez domýšlení dalších dat.
-  - Visací zámek: 7. 12. 1982, klub 007 Strahov, Praha, první koncert – potvrzeno oficiální historií klubu 007 a archivem kapely. Existující profil kapely je `000178`; event ještě čeká na zápis po doplnění dávky.
+  - Visací zámek: 7. 12. 1982, klub 007 Strahov, Praha, první koncert – potvrzeno oficiální historií klubu 007, archivem kapely a ČT Bigbít. Existující profil kapely je `000178`; event `000278` je zapsán s line-upem pouze Visací zámek.
 - Zdroje:
   - https://www.mchband.cz/archiv_koncerty.html
   - https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/
