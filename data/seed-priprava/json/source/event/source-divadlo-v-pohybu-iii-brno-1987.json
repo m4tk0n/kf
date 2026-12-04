@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Divadlo v pohybu III – Kapucínské zahrady",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální archiv MCH Bandu: 1987-10-18 – Festival Divadlo v pohybu III – Pokusy o pohyby v kultuře a myšlení.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000164",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000080",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
