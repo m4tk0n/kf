@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "title": "Karlínská beseda – Scéna Jazzové sekce",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Místo konání koncertu Ebonitový samotář dne 1977-09-16. Historické koncertní místo Jazzové sekce v Karlíně. Dne 16. 9. 1977 zde Extempore uvedlo premiéru pořadu Ebonitový samotář; podle pozdější dokumentace zde zazněla pouze Chadimova část. Přesná adresa této konkrétní scény není zatím ověřena.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000134",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000440",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
