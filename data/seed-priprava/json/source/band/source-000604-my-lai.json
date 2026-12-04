@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "My-Lai",
+  "reliability": "secondary",
+  "note": "Profil My-Lai byl doplněn v souvislosti s festivalem Live in Bzenec 29. 6. 1991.",
+  "sources": [
+    {
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/189808/120472032.pdf?isAllowed=y&sequence=1#page=96",
+      "note": "Akademická práce uvádí My-Lai mezi účinkujícími na Live in Bzenec."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000604",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000484",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
