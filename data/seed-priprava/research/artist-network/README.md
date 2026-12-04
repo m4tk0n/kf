@@ -2333,3 +2333,55 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 4. Dohledat první vyprodaný bratislavský koncert s cca 800 návštěvníky a ověřit, zda šlo o DK Vajnorská 24. 2. 1990.
 5. Cíleně identifikovat Mdlobu a Číšníky a jejich koncertní vazby s Akutní otravou; ostatní čtyři spřízněné kapely již mají profily.
 6. Teprve po ověření pokračovat dalšími doloženými koncerty a festivaly Slobodné Európy v letech 1990–1992.
+
+
+## Antitma 16 – první punková etapa a personální pokračování přes Karla Jančáka (2026-12-04)
+
+### Ověřená chronologie Antitmy 16
+- Existující profil **000249 Antitma 16** byl rozšířen; nový duplicitní profil nebyl vytvořen.
+- Říjen 1978: vznik školní skupiny v Praze; zakládající trojice Tomáš Archleb (bicí), Oldřich Sládek (basa), Karel Jančák (kytara).
+- Únor 1979: první aparát; březen 1979: zkušebna.
+- Červen 1979: první neoficiální koncert při oslavě ukončení docházky na ZDŠ. Přesný den a místo nejsou doloženy; event **000300** zůstává správně bez města a venue.
+- 4. 11. 1979, 10:00, Folimanka: vystoupení na 9. Pražských jazzových dnech. Archiv Jazzové sekce uvádí dopolední blok Jazz Mary, Jablkoň, Cui Bono, Skupina T.V., Ventyl Brothers a Antitma 16. Event **000299** již Antitmu obsahuje; doplněna přesná denní a časová informace a nezávislé potvrzení ČT Bigbít.
+- Po 9. PJD se kapela rozdělila kvůli hudebnímu směřování. Punková sestava: Karel Jančák, Ivan Mikloš, Jan Bokor a Jaroslav Mareš; známé názvy skladeb „Smrček“, „Hrbáč“ a „Něco“. Nahrávky se nedochovaly.
+- V roce 1980 pokračovala pod stejným názvem, ale v jiné sestavě (Jančák, Jan Matouš, Luděk Adámek, Pavel Kománek) jako převážně instrumentální hard rock inspirovaný Led Zeppelin a Zikkuratem. Tato podoba zkoušela přibližně rok a podle ČT Bigbít měla snad nulovou koncertní aktivitu. Nezaměňovat ji se školní punkovou etapou 1978–1979.
+
+### Personální síť Karla Jančáka
+- **Antitma 16 → Michael's Uncle / Majklův strýček 000177:** Jančák se v roce 1987 podílel na vzniku kapely a patřil k její rané sestavě.
+- **Antitma 16 → Egypt 000518:** ČT Bigbít přímo označuje Jančáka za bývalého člena Antitmy 16. Po počátečním projektu Petra Kumandžase s Radkem Šimůnkem a Ivanem Pelíškem se Jančák stal kytaristou tria Egypt (Kumandžas – basa/zpěv, Pelíšek – bicí, Jančák – kytara).
+- **Egypt → Půlnoc 000511:** Petr Kumandžas i Karel Jančák přešli na jaře 1988 do Půlnoci; souběh projektů omezil koncertní činnost Egypta.
+- Egypt (000518) vznikl v roce 1987, debutoval na Rockfestu v dubnu 1988, v roce 1989 Jančák zůstal v USA a nahradil jej Jiří Egrt; později nastoupil bubeník Filip Skiba. Kapela se rozpadla na jaře 1992. Žánrově šlo nejprve o temnou tvrdou novou vlnu s psychedelickými vlivy; pozdější sestava se posunula k funky-rocku.
+- Karel Jančák je tedy spojovacím článkem mezi nejstarší školní punkovou generací a pražským hardcorem i undergroundem druhé poloviny 80. let.
+
+### Nově doložené akce s Egyptem
+- **Rockfest ’88, 1.–3. 4. 1988, Praha – event 000138:** ČT Bigbít označuje Rockfest v dubnu 1988 za koncertní debut Egypta. Přidán do festivalového line-upu bez konkrétního dne, scény a pořadí. Není součástí doloženého programu scény Tvrdé jádro v Malém sále 1. 4.; tato nejistota je výslovně uvedena v eventu.
+- **14. 1. 1989 – Koncert pro Arménii, Sportovní hala, Praha-Holešovice – event 000179:** dobová recenze Za 2 piva č. 63 jmenuje Egypt mezi účinkujícími; oficiální archiv MCH Bandu a vzpomínka Mikoláše Chadimy potvrzují datum a místo. Egypt je přidán do částečného line-upu bez pořadí.
+- Založeno venue **000125 Sportovní hala – Výstaviště Holešovice**. Přesná dobová adresa a tehdejší oficiální název nejsou ověřeny, proto zůstávají null a není použit pozdější obchodní název arény.
+- Záznamy o Egyptu na Rockové bilanci 1988 a dalším koncertu v roce 1989 zatím nejsou rozděleny do samostatných eventů: dostupný profil ČT potvrzuje existenci videozáznamů, ale bez dostatečného datování a samostatného programu.
+
+### Zdroje a jazykové hledání
+- Česká televize – Antitma 16: https://www.ceskatelevize.cz/specialy/bigbit/kapely/75-antitma-16
+- Jazzová sekce – přesný program 9. PJD: https://jazzova-sekce.cz/9-prazske-jazzove-dny/
+- ČT Bigbít – retrospektiva 9. PJD: https://www.ceskatelevize.cz/specialy/bigbit/70-leta/clanky/191-prazske-jazzove-dny/
+- Egypt – historie, sestavy a Rockfest: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/1622-egypt/
+- Jančákův nekrolog a kapelní návaznosti: https://www.idnes.cz/kultura/hudba/zemrel-rockovy-kytarista-karel-jancak.A120730_112053_hudba_ob
+- Koncert pro Arménii – dobová recenze: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5
+- Vzpomínka Mikoláše Chadimy: https://www.magazinuni.cz/literatura/eseje-literatura/mikolas-chadima-vzpomina/?event_id1=71325
+- Anglicky: https://www.punkmusiccatalogue.wordpress.com/antitma-16/ a https://diyconspiracy.net/the-history-of-czechoslovakian-punk/ – retrospektivní kontext, nikoli nezávislý dobový doklad konkrétního koncertu.
+- Provedeno cílené hledání v češtině, angličtině, němčině a polštině podle Antitma 16/Antima 16, Prague punk 1979 a 9th Prague Jazz Days. Nebyl nalezen nezávislý zahraniční dobový koncertní záznam; program 9. PJD je lépe doložen primárním českým archivem Jazzové sekce.
+
+### Změny v datech
+- Antitma 16 000249: doplněna personální návaznost na Michael's Uncle 000177, Egypt 000518 a Půlnoc 000511; rozšířeny zdroje.
+- Egypt 000518: nový úplný profil a source JSON.
+- Event 000299: doplněn přesný nedělní slot Antitmy 16 a další potvrzení ČT.
+- Event 000138: Egypt přidán jako festivalový účastník bez domýšlení konkrétního dne/scény.
+- Event 000179: Egypt doplněn do line-upu Koncertu pro Arménii 14. 1. 1989.
+- Venue 000125: Sportovní hala – Výstaviště Holešovice, adresa neověřena.
+- Aktualizovány source JSON a indexy; counters nyní band 518, venue 125, event 425, tour 3.
+- Produkční import nebyl proveden.
+
+### Další krok
+1. Projít dobové materiály Egypta (Trip 10:15, Za 2 piva, Rock & Pop, plakáty a videozáznamy) a rozlišit jeho jednotlivé koncerty 1988–1991; zejména určit samostatnou akci „Rocková bilance“ a „Koncert pro Arménii“ bez domýšlení termínů.
+2. Ověřit přesný den/scénu Egypta na Rockfestu 1988 a zjistit, zda se dochoval dobový program nebo plakát.
+3. Prověřit další členy Antitmy 16 (Ivan Mikloš, Jan Bokor, Jaroslav Mareš, Jan Matouš, Luděk Adámek, Pavel Kománek) v samostatných historických zdrojích; nevytvářet profily osob jako kapel.
+4. Dále rozvíjet personální vazby Karla Jančáka v Michael's Uncle, Egyptu a Půlnoci; každou společnou akci doložit samostatně.
