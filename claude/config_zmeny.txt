@@ -1,0 +1,26 @@
+// config.php: uprav v poli 'ai_import' a 'limits' (zbytek nech beze zmeny)
+
+'limits' => [
+    // ...
+    'ai_endpoint_max_hits' => 600,   // bylo 60: worker vola API castěji (lookup, fronta, import)
+    'event_bands_max' => 80,         // bylo 10: festivaly maji vice kapel (formular i import)
+],
+
+'ai_import' => [
+    'enabled' => true,
+    'mode' => 'external',
+    'endpoint' => 'api/ai',
+    'max_body_bytes' => 262144,
+    'max_items_per_request' => 120,  // bylo 10: 1 akce + misto + az ~100 kapel v jednom balicku
+    'auto_approve' => false,         // nech false
+    'publish_verified' => true,      // NOVE: balicky potvrzene >= 2 zdroji se publikuji rovnou, ostatni jdou do pending
+    'crawl_countries' => ['CZ', 'SK'],// NOVE: kapely jen z techto zemi se prochazeji (cizi se zalozi, ale neprochazeji)
+    'default_genre' => 'Punk rock',  // NOVE: zanr, kdyz ho zdroj neuvede (musi existovat v tabulce genres)
+    'unknown_city' => 'Neuvedeno',   // NOVE: mesto pro kapelu, jejiz mesto zdroj neuvedl
+    'queue_max_tries' => 20,         // NOVE: kolikrat se muze kapela vzit znovu (rozdelane behy po ~35 min)
+    'max_sources_per_run' => 3,
+    'max_new_events_per_run' => 10,
+    'sources' => [
+        'https://punkhudba.wz.cz/koncerty/',
+    ],
+],

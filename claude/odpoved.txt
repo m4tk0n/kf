@@ -1,0 +1,17 @@
+﻿Přepsal jsem to tak, aby běželo jen na GitHubu a na tvém serveru, bez Anthropic API (nový ZIP je hotový, soubor kf-ai-balicek.zip).
+
+Co se změnilo:
+
+• Secrets: stačí KF_BASE_URL a AI_WRITE_KEY, ANTHROPIC_API_KEY už není potřeba.
+• Čtení akcí: worker čte strukturovaná data schema.org (JSON-LD Event/MusicEvent), která mnoho webů s akcemi obsahuje. Z nich bere datum, čas, místo, GPS, cenu a kapely. Ověření ze dvou nezávislých domén a import na server zůstaly stejné.
+• Plakáty: čte je Tesseract OCR, který se v Actions nainstaluje zdarma. U stylizovaných plakátů bude chybovost vyšší.
+
+Co je teď horší, než by bylo s AI: stránky bez strukturovaných dat a plakáty se z textu nedají spolehlivě rozdělit na místo a line-up. Worker u nich uloží jen „kandidáty“ (kapela, datum a úryvek textu) do souboru candidates.jsonl,
+který si po každém běhu stáhneš jako artefakt v Actions. Do databáze se nic neimportuje, dokud nejsou známé aspoň datum a město. Skutečné pokrytí tvých zdrojů (bandzone, punkhudba, punk.cz, thepunkavec…) proto uvidíme až po prvním běhu. Jestli nepoužívají schema.org, bude potřeba psát adaptér na každý z nich.
+
+Jak dál: spusť první běh s jednou kapelou (postup v README_NASAZENI.md). Pak mi pošli log a pár ukázkových stránek z kandidátů a napíšu adaptéry pro weby, které se nepodaří přečíst. Extrakci jsem zkoušel jen na ukázkové stránce, na reálné weby se moje prostředí nedostane.
+
+Soubory:
+
+• kf-ai-balicek.zip 
+- obsah balicku je rozbaleny v repo /claude/

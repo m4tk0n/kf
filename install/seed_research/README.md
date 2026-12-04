@@ -1,0 +1,33 @@
+# K&F – metodika rekurzivního koncertního výzkumu
+
+Tento soubor je vstupním bodem pro výzkumnou práci. Závazná pravidla jsou udržována v aktuálních dokumentech pracovního úložiště; tento soubor jejich obsah neduplikuje.
+
+## Autoritativní dokumenty
+
+Před zahájením práce načti v tomto pořadí:
+
+1. `data/seed-priprava/README.md` – struktura katalogu, JSON schémata, ID, indexy, čítače, source záznamy a pravidla zápisu.
+2. `data/seed-priprava/RESEARCH.md` – rozsah výzkumu, ověřování zdrojů, rekurze, deduplikace a dokončování větví.
+3. `data/seed-priprava/status.json` – aktuální souhrnný stav, čítače a další krok.
+4. `data/seed-priprava/research/artist-network/README.md` – checkpoint aktivní větve, její kořen, dokončené kroky, otevřené otázky a přesné pokračování.
+
+Pokud se dokumenty dostanou do rozporu, datovou strukturu určuje `data/seed-priprava/README.md`, výzkumnou metodiku `data/seed-priprava/RESEARCH.md` a aktuální postup checkpoint v `data/seed-priprava/research/artist-network/README.md`. Výslovný novější pokyn uživatele má přednost.
+
+## Rozsah a hloubka
+
+- Výzkum rozvíjej jako propojenou síť kapel, koncertů, festivalů, míst a zdrojů.
+- Základní geografický a žánrový rozsah určuje `data/seed-priprava/RESEARCH.md`.
+- Rekurze má maximální hloubku **3 hrany od kořenové entity**. Každá nově objevená prioritní česká nebo slovenská kapela může dostat vlastní úplný profil a vlastní větev v tomto limitu.
+- Navazuj na poslední nedokončený checkpoint. Dokončené hledání neopakuj, pokud se neobjeví nový důvod nebo zdroj.
+- Průběžně ověřuj celé line-upy, návazné koncerty a identitu míst. Každou vazbu podlož konkrétním zdrojem.
+- Neúplné údaje označ jako neověřené; nic nedoplňuj odhadem.
+
+## Zápis a bezpečnost
+
+- Všechny pracovní výsledky ukládej výhradně do `data/seed-priprava/` podle jeho aktuální README a příkladů v `json/_examples/`.
+- Před přidělením ID načti aktuální `counters.json`, relevantní indexy a existující profily.
+- Vazby vyjadřuj výhradně šestimístnými ID podle aktuálních JSON schémat. Nepřidávej pole `key` ani jeho varianty.
+- Aktualizuj profily, source záznamy, indexy a čítače v jedné konzistentní dávce; `status.json` aktualizuj až po ověření dávky.
+- Nic nemaž ani nepřepisuj jen kvůli nejistotě nebo možné duplicitě. Nejprve ověř identitu a zachovej důkazy.
+- **Neprováděj produkční import, synchronizaci ani mazání produkčních dat.**
+
