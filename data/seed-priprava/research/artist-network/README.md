@@ -151,3 +151,17 @@ Rozvíjet nově připojené kapely přes jejich další doložené koncerty a vz
 
 ### Další postup
 Dohledat přesný areál a dokumentární záznam Live in Bzenec; prověřit první jarní festival v Bzenci 1991 odděleně, aby nedošlo ke sloučení dvou akcí. Poté pokračovat koncertními vazbami nových profilů Orlík, Braník, Krátký proces, My-Lai, Valašská liga a Jen žádnou paniku.
+
+
+## Orlík a F.A.S. – návrat k počátkům 1988–1989 (2026-12-04)
+
+- Rozvinuta historická větev Orlíku směrem před Bzenec. Podle rozhovoru s Adolfem Vitáčkem vznikla F.A.S. v létě 1988 v sestavě Vitáček (bicí), Šimon Budský (baskytara) a Petr Štěpánek (kytara). První vystoupení F.A.S. se odehrálo v divadélku Albatros pro gymnázium; další koncerty následovaly například v Opatově. Přesné datum prvního koncertu a přesná identita/umístění tehdejšího divadélka Albatros zůstávají otevřené. Již existující event **000469 – Punkový festival na Opatově, 11. 6. 1988** je propojen s F.A.S. 000580.
+- Na podzim 1988 přivedl Petr Štěpánek do kapely Daniela Landu; změnilo se hudební směřování od hardcore k Oi! a skupina přijala název **Orlík 000602**. David Matásek se připojil jako druhý kytarista. F.A.S. a Orlík jsou zachovány jako dvě historické identity propojené personální a vývojovou návazností, nikoli sloučené.
+- Založeno místo **000150 – Klub Delta**, Praha-Dědina, adresa Vlastina 887, Praha 6. Kulturní dům byl otevřen v květnu 1987; rozdílné adresní zápisy Vlastina 887 a 888/34 jsou zachovány ve zdrojích.
+- Založen event **000485 – Koncert**, 28. 4. 1989, Klub Delta, s Orlíkem. Založen event **000486 – Rockmise**, Sokolov, 16. 9. 1989, s Orlíkem, Psími vojáky, Beatovým družstvem Sokolov a Vindobonou (zatím bez identifikovaného profilu). U Rockmise existuje rozpor: oficiální archiv Znouzectnosti uvádí 16. 9., zatímco retrospektivní kronika Orlíku přebírá z ProjektPunk datum 6. 9. 1989. Jako kanonické datum je prozatím použito 16. 9. podle primárního archivu; rozpor je výslovně zachován.
+- Existující event **000181 – Přehlídka rockových skupin**, 14. 5. 1989, Velký sál Lucerny, doplněn o Orlík na základě jeho koncertní kroniky. Nebyl založen duplicitní event.
+- První koncert Orlíku u Bílého koníčka zůstává bez eventu: David Matásek vzpomíná na školní mikulášskou zábavu, zatímco jiná retrospektivní kronika klade první pražské koncerty do první poloviny roku 1989. Hotel Tichý, V Zálesí, Rokoska, KD Opatov a VŠ klub u Pankráce jsou další doložená místa koncertního období 1989, ale bez konkrétního data/line-upu se zatím nevytvářejí samostatné eventy.
+- Profil Orlíku 000602 doplněn o přechod z F.A.S., počáteční sestavu, diskografii a koncertní chronologii. Aktualizovány source dossiers, eventový index 1989, index míst a counters. Counters: band **606**, venue **150**, event **486**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Dohledat dobové a archivní prameny k F.A.S. v divadélku Albatros a Opatově před 11. 6. 1988; rozřešit datum Rockmise 6. vs. 16. 9. 1989 a identitu Vindobony; dále ověřovat první koncert Orlíku u Bílého koníčka a přesná data koncertů v Hotelu Tichý, V Zálesí, Rokosce a KD Opatov. Poté pokračovat zpět do roku 1987 a dříve v pražské hardcore/punkové síti F.A.S., Plexis, A 64 a Kečup.
