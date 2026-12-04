@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "title": "Hostinec U Zábranských – historické místo",
+  "url": "https://cesky.radio.cz/pred-45-lety-se-zrodil-cesky-punk-8808396",
+  "domain": "radio.cz",
+  "reliability": "secondary",
+  "note": "Radio Prague International uvádí koncert Extempore 23. 2. 1979 v hostinci U Zábranských v Praze. Kmeny 0 doplňuje přesnější popis sálu v Karlíně.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000093",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000295",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
