@@ -814,3 +814,15 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
   - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2663-visaci-zamek-v-z-nebo-traktor
   - https://klub007strahov.cz/historie/
 - Další přesný krok: založit event Visací zámek 7. 12. 1982; dohledat a založit Valnou hromadu 17. 12. 1982 po doplnění profilů Třírychlostní Pepíček, Precedens a Jablkoň; doplnit profil Ještě jsme se nedohodli a jeho vazby na Žabčice a parník; ověřit úplný line-up Valné hromady 22. 5. 1982 a konkrétní místo všech brněnských přehlídek.
+
+
+## Ověření sporného data – Žabčice a pražský parník (4. 12. 2026)
+
+- Byl prověřen nový údaj 18. 6. 1982. Dostupné primární a nezávislé zdroje jej nepotvrzují; všechny nalezené prameny uvádějí 19. 6. 1982:
+  - oficiální koncertní archiv MCH Bandu: Žabčice odpoledne 19.06.1982, Parník Jazzové sekce večer 19.06.1982 – https://www.mchband.cz/archiv_koncerty.html
+  - oficiální fotoarchiv MCH Bandu: fotografie „MCH (Post Extempore) Band – Žabčice u Brna. 19. červen 1982“ a identifikace sestavy – https://mchband.cz/mcharchiv.htm a https://mchband.cz/bandy.htm
+  - UNI: osobní svědectví Mikoláše Chadimy popisuje odpolední festival v Žabčicích a večerní koncert na parníku 19. června – https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/
+  - ČT Bigbít: uvádí festival v Žabčicích a pražský parník jako dvě červnová vystoupení téhož dne – https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/
+- Eventy `000275` (Žabčice) a `000276` (parník Praha) proto zůstávají na datu 19. 6. 1982. Údaj 18. 6. je zatím nepodložený a nebyl převzat do dat.
+- Doplněny zdroje a poznámky k chronologii. Fotoarchiv navíc potvrzuje sestavu MCH (Post Extempore) Bandu v Žabčicích: Mikoláš Chadima, Pavel Richter, Ivan Paulů, Luboš Fidler; hosté František Skála ml. a Miroslav Šimáček.
+- Ještě jsme se nedohodli jsou potvrzeni na festivalu v Žabčicích i na večerním parníku; jejich samostatný profil a ID zůstává otevřeným úkolem. Jejich účast se zatím nepromítá do lineup JSON, aby nevznikla vazba bez ověřené entity.
