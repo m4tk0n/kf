@@ -38,3 +38,6 @@ Vytěžit Voknoviny č. 11 (listopad 1988), prověřit černošické „Velvety�
 
 ### Další přesné pokračování
 Získat kompletní OCR Attacku č. 2; ověřit Janida a pražské kulturní středisko v Řepích; následně vytěžit Voknoviny 5–11/1988 a vrátit se k odděleným ročníkům Třanovic 1982/1983/1985. Neopakovat již zpracované články a nepřidělovat ID bez ověření.
+
+
+- Doplňující ověření: A.W.B. byl projekt Wonida a Johnyho Chaose, z něhož se vyvinulo Suicidal Commando (Pork Pie e-zin). Kulturní středisko Průhon, Socháňova 1220/27, je pravděpodobným kandidátem místa posledního koncertu v Řepích; objekt byl postaven roku 1984, ale přímá vazba na koncert chybí, proto event 000468 stále nemá venue_id a nebylo založeno nové venue.
