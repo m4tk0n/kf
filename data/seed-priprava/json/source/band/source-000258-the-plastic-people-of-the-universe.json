@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1791-plastic-people-of-the-universe-the/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional_or_first_party",
-  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Česká undergroundová skupina založená v Praze v roce 1968. Patřila k nejvýznamnějším hudebním formacím československé druhé kultury; její neoficiální koncertní činnost, zákazy a represivní zásahy měly zásadní společenský dopad. V letech 1968–1986 působila v několika sestavách a etapách, v roce 1997 byla obnovena. Mezi klíčové osobnosti patřili Milan „Mejla“ Hlavsa, Josef Janíček, Jiří Kabeš, Vratislav Brabenec a Ivan Martin Jirous jako umělecký vedoucí a spolupracovník. Sestavy a spolupracovníci jsou popsáni v textu, nikoli v samostatném poli members. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací. Doplněna ověřená koncertní vazba PPU – Klukovice 20. 12. 1975. Doplněna vazba PPU na II. festival druhé kultury v Bojanovicích 21. 2. 1976. Doplněna vazba na III. festival druhé kultury na Hrádečku 1. 10. 1977.",
+  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Česká undergroundová skupina založená v Praze v roce 1968. Patřila k nejvýznamnějším hudebním formacím československé druhé kultury; její neoficiální koncertní činnost, zákazy a represivní zásahy měly zásadní společenský dopad. V letech 1968–1986 působila v několika sestavách a etapách, v roce 1997 byla obnovena. Mezi klíčové osobnosti patřili Milan „Mejla“ Hlavsa, Josef Janíček, Jiří Kabeš, Vratislav Brabenec a Ivan Martin Jirous jako umělecký vedoucí a spolupracovník. Sestavy a spolupracovníci jsou popsáni v textu, nikoli v samostatném poli members. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací. Doplněna ověřená koncertní vazba PPU – Klukovice 20. 12. 1975. Doplněna vazba PPU na II. festival druhé kultury v Bojanovicích 21. 2. 1976. Doplněna vazba na III. festival druhé kultury na Hrádečku 1. 10. 1977. Doplněna vazba na rozlučkový koncert s Paulem Wilsonem v Rychnově 9. 7. 1977.",
   "links": [
     {
       "entity_type": "band",
@@ -62,6 +62,16 @@
     {
       "entity_type": "event",
       "id": "000462",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000463",
       "fields": [
         "title",
         "date",
