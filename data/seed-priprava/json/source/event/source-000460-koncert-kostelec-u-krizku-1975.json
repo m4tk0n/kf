@@ -1,0 +1,55 @@
+{
+  "type": "event",
+  "title": "Koncert DG 307 na svatbě Milana Hlavsy a Jany Němcové – 1975-06-21",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2686-dg-307/",
+  "reliability": "primary_and_institutional_crosscheck",
+  "note": "Koncert DG 307 se konal pod záminkou svatební oslavy Milana Hlavsy a Jany Němcové v sále místního hostince. ČT Bigbít uvádí červen 1975; archivní soudní dokumentace datuje akci přesně na 21. 6. 1975. Přesný název hostince ani adresa nejsou doloženy, proto venue_id zůstává null. Vzpomínkový rozhovor člena DG 307 v magazínu UNI uvádí únor 1975; časový rozpor je zachován. PPU není uvedeno jako vystupující.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2686-dg-307/",
+      "note": "ČT Bigbít: koncert DG 307 v Kostelci u Křížku v červnu 1975 při svatbě Milana Hlavsy a Jany Němcové."
+    },
+    {
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Hneda-kniha.pdf#page=140",
+      "note": "Archivní soudní dokumentace výslovně uvádí vystoupení DG 307 v Kostelci u Křížků dne 21. 6. 1975 v sále místní restaurace."
+    },
+    {
+      "url": "https://www.magazinuni.cz/hudba/hledani-basniveho-snivce/",
+      "note": "Vzpomínka člena DG 307 potvrzuje koncert v Kostelci u Křížků, avšak měsíc uvádí únor 1975; rozpor zachován."
+    },
+    {
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2024/06/PD_01_2024_Nekrolog_web.pdf#page=1",
+      "note": "ÚSTR shrnuje Kostelec u Křížků jako jeden z klíčových koncertů DG 307 roku 1975."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000460",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000259",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Německé a polské dotazy na Kostelec u Křížků a DG 307 v roce 1975 nepřinesly nezávislý pramen. Česká svědectví se rozcházejí v měsíci konání."
+  ]
+}
