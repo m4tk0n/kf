@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Koncert MCH Bandu – Mariánské Údolí, 17. 6. 1983",
+  "url": "https://vnor76.wixsite.com/vnor/jsme-ve-finale-ale",
+  "domain": "vnor76.wixsite.com",
+  "reliability": "primary",
+  "note": "Archiv Jazzklubu potvrzuje koncert MCH Bandu pod krycím označením „Jsme ve finále ale…“ a program „Buďte zdrávi, daří se nám dobře“. Krycí název je alias události, nikoli nová kapela.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000498",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000153",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
