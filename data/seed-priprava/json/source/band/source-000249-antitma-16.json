@@ -1,0 +1,52 @@
+{
+  "type": "band",
+  "title": "Antitma 16 – profil a koncertní historie",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/75-antitma-16",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít uvádí vznik v říjnu 1978, první aparát v únoru 1979, zkušebnu v březnu, první neoficiální koncert v červnu 1979 a vystoupení na 9. Pražských jazzových dnech 4. 11. 1979. Popisuje obě odlišné sestavy a změnu punkového zaměření na instrumentální hard rock po roce 1979.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Cílené hledání v angličtině a němčině podle přesného názvu Antitma 16, varianty Antima 16, Prahy a roku 1979 nepřineslo nezávislý dobový zahraniční doklad koncertů ani profilu kapely."
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000249",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000300",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000299",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    }
+  ]
+}
