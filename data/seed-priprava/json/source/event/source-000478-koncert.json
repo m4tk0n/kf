@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Koncert",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_08_ocr.pdf#page=3",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž „Zpráva z Nišovic“ ve Voknovinách uvádí, že akce proběhla poslední květnovou sobotu; v roce 1988 to bylo 28. 5. Vrozená vada vystoupila jako první a Přátelé včelího bzučení jako druzí. Alkohol Band z Plzně se podle autora teprve připravoval k vystoupení, ale reportér odjel před jeho setem; jeho účast proto není potvrzena a není zařazen do line-upu. Mezi sety recitovali Platon a Quido Machulka. Přesný sál ani adresa v Nišovicích nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000478",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000588",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000589",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
