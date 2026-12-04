@@ -870,3 +870,11 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Archiv dále uvádí 26. 3. 1982 hostování s folkovým triem Bodlák, Vondrák a Polák na festivalu Folkový kolotoč v Ostravě. Zatím není jisté, zda šlo o MCH Band jako celek, nebo pouze o hostování Mikoláše Chadimy; proto záznam zatím nevytvářím.
 - Nový stav counters: band 239, venue 90, event 282, tour 1. Produkční import zůstává zakázán.
 - Další krok: ověřit identitu a účast při vystoupení na Folkovém kolotoči 26. 3. 1982; dohledat konkrétní místo a další line-upy Valných hromad; pokračovat v nezávislých koncertech kapel připojených k síti roku 1982.
+
+
+## Ověření hostování na Folkovém kolotoči – 26. 3. 1982
+
+- Oficiální archiv MCH uvádí 26. 3. 1982 hostování folkového tria Bodlák, Vondrák a Polák na festivalu Folkový kolotoč v Ostravě.
+- ČT Bigbít v profilu MCH Bandu upřesňuje, že v prvních měsících roku 1982 jezdil Mikoláš Chadima hostovat s brněnskou trojicí Bodlák, Vondrák, Polák. Nejde tedy o doložené vystoupení MCH Bandu jako kapely.
+- Event nebyl založen a do line-upu MCH Bandu se tato akce nepřidává. Záznam zůstává mimo katalog kapelních koncertů, dokud nebude jasně vymezen samostatný osobní profil Mikoláše Chadimy nebo jiná odpovídající entita.
+- Zdroje: https://www.mchband.cz/archiv_koncerty.html ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/
