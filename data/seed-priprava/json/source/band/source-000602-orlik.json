@@ -2,11 +2,27 @@
   "type": "band",
   "title": "Orlík",
   "reliability": "secondary",
-  "note": "Profil Orlík byl doplněn v souvislosti s festivalem Live in Bzenec 29. 6. 1991.",
+  "note": "Profil Orlíku rozšířen o přechod z F.A.S. na podzim 1988, první koncertní období 1989 a ověřené koncertní vazby.",
   "sources": [
     {
       "url": "https://orlik198891.estranky.cz/clanky/koncerty/seznam-koncertu--aktualizace--rijen-2024-.html",
       "note": "Retrospektivní koncertní seznam uvádí festival Bzenec 1991 a shrnuje sestavy i historii skupiny."
+    },
+    {
+      "url": "https://hockey-music.estranky.cz/clanky/orlik/historie-od-f_a_s__-az-po-rozpad-orliku.html",
+      "note": "Přechod z F.A.S. na Orlík, původní sestava a změna hudebního směřování."
+    },
+    {
+      "url": "https://orlik198891.estranky.cz/clanky/koncerty/prvni-koncerty.html",
+      "note": "První pražské koncerty 1989 včetně Delty 28. 4. a Lucerny 14. 5."
+    },
+    {
+      "url": "https://orlik198891.estranky.cz/clanky/orlik-1989-91/co-bylo-po-vstupu-daniela-landy-1988_1989.html",
+      "note": "Rozpor v dataci prvního koncertu U Bílého koníčka a údaje o zářijovém Sokolově."
+    },
+    {
+      "url": "https://projektpunk.cz/online/Orlik",
+      "note": "Encyklopedie a dochované nahrávky Orlíku z let 1989–1991."
     }
   ],
   "links": [
@@ -22,6 +38,34 @@
     {
       "entity_type": "event",
       "id": "000484",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000580",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000485",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000486",
       "fields": [
         "title",
         "date",
