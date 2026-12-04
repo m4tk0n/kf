@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Vánoční koncert Zikkuratu – vizuální punková premiéra",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/61-zikkurat/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít uvádí vánoční zábavu v hospodě Na Hvížďalce v Čimelicích v prosinci 1978 a vizuální punkovou premiéru Viléma Čoka. Přesný den není doložen.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000294",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000246",
+      "fields": [
+        "name",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
