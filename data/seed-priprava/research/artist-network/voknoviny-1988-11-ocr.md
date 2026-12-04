@@ -20,8 +20,8 @@ Datum rešerše: 2026-12-04
 ### 30. 9. 1988 – Session dětí 20. století
 
 - Reportáž uvádí poslední vystoupení Underground Alkohol Bandu ve Starém Plzenci společně s hostující skupinou **Mony a Klid**.
-- Koncert měl proběhnout v Lidovém domě, ale v 17 hodin jej předseda MNV a příslušníci SNB z technických důvodů uzavřeli. Přibližně padesát účastníků se přesunulo do nedalekého lokálu; jeho jméno není uvedeno.
-- VONS textový OCR přepis čte rok jako 1983, ale sken stránky ukazuje 1988 a vnitřní chronologie potvrzuje 1988: veřejná premiéra U.A. Bandu proběhla 7. 11. 1987 a článek je v čísle z listopadu 1988.
+- Koncert měl proběhnout v Lidovém domě, ale v 17 hodin jej předseda MNV a příslušníci SNB z technických důvodů uzavřeli. Přibližně padesát účastníků se přesunulo do nedalekého lomu; jeho jméno není uvedeno.
+- Voknoviny v textu uvádějí 30. 9. 1983, což je v rozporu s veřejnou premiérou U.A. Bandu 7. 11. 1987. Rok 1988 je pravděpodobná oprava podle kontextu čísla z listopadu 1988 a souběžné akce Vokno na Vltavě 30. 9. 1988, ale není doslovně potvrzen.
 - Založen event **000474 – Session dětí 20. století**, bez venue_id.
 - Profil Underground Alkohol Band **000576** doplněn: aktivní od roku 1987 do posledního koncertu 30. 9. 1988; status inactive.
 - Založen částečný profil **000584 – Mony a Klid** (OCR/pravopisná varianta Móny a Klid); další historie a sestava nejsou zatím doloženy.
