@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/3030-old-teenagers/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional_or_first_party",
-  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Pražská rock'n'rollová skupina založená kolem zpěváka a kytaristy Josefa Pilaře. Česká televize uvádí činnost od roku 1973 a přejmenování na Classic Rock'n'Roll Band v roce 1977; CzechMusic datuje založení Old Teenagers do roku 1974 a přejmenování do roku 1978. Rozpor v přesném roce přejmenování zůstává otevřený. Old Teenagers vystoupili na Prvním festivalu druhé kultury v Postupicích 1. 9. 1974. Pozdější název je veden jako alias/názvová etapa, nikoli automaticky jako samostatná kapela.",
+  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Pražská rock'n'rollová skupina založená kolem zpěváka a kytaristy Josefa Pilaře. Česká televize uvádí činnost od roku 1973 a přejmenování na Classic Rock'n'Roll Band v roce 1977; CzechMusic datuje založení Old Teenagers do roku 1974 a přejmenování do roku 1978. Rozpor v přesném roce přejmenování zůstává otevřený. Old Teenagers vystoupili na Prvním festivalu druhé kultury v Postupicích 1. 9. 1974. Pozdější název je veden jako alias/názvová etapa, nikoli automaticky jako samostatná kapela. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací.",
   "links": [
     {
       "entity_type": "band",
@@ -18,14 +18,26 @@
         "description",
         "discography"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000459",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
     }
   ],
   "searched_languages": [
     "cs",
     "en",
-    "de"
+    "de",
+    "pl"
   ],
   "negative_findings": [
-    "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie."
+    "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie.",
+    "Německé a polské dotazy pro koncertní historii 1974–1975 nepřinesly nezávislý eventový doklad."
   ]
 }
