@@ -1,0 +1,51 @@
+{
+  "type": "event",
+  "id": "000453",
+  "title": "Věrovaný rock 88",
+  "date": "1988-09-10",
+  "start_date": "1988-09-10",
+  "end_date": "1988-09-10",
+  "country": "CZ",
+  "city": "Věrovany",
+  "venue_id": null,
+  "venue_name": null,
+  "tour_id": null,
+  "event_type": "festival",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000180",
+      "name": "Masomlejn",
+      "participation_status": "performed"
+    },
+    {
+      "band_id": "000561",
+      "name": "Co by dut",
+      "participation_status": "performed"
+    },
+    {
+      "band_id": "000562",
+      "name": "Moderní doba",
+      "participation_status": "performed"
+    }
+  ],
+  "lineup_note": "Dobová zpráva ve Voknovinách 11 nese název Věrovaný rock 88 a uvádí, že 10. září proběhla ve Věrovanech pod hlavičkou TJ Sokol přehlídka rockových skupin. Jmenovitě potvrzuje Masomlejn z Havířova, olomoucké Co by dut a Moderní dobu včetně její tehdejší sestavy. Sračka č. 1–2 podle pozdějšího přehledu obsahovala recenze koncertů včetně prvního festivalu ve Věrovanech, což propojuje událost s fanzinem. Přesné fyzické místo (sál/hřiště) není v prameni uvedeno; venue_id zůstává null, TJ Sokol je pouze pořadatelská hlavička.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_11.pdf#page=7",
+      "note": "Voknoviny 11, str. 7: Věrovaný rock 88, 10. září ve Věrovanech pod hlavičkou TJ Sokol; Masomlejn, Co by dut a Moderní doba."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf#page=14",
+      "note": "Masurkovské podzemné 9/1990: Sračka č. 1–2 obsahovala recenze koncertů včetně prvního festivalu ve Věrovanech."
+    }
+  ]
+}

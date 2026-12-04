@@ -1,0 +1,43 @@
+{
+  "type": "band",
+  "title": "Alexej Panzerfaust",
+  "reliability": "high",
+  "note": "Olomoucká punková kapela reprezentující radikální punkovou alternativu, zformovaná v letech 1987–1988. Na konci roku 1988 tvořili sestavu Dědek (bicí), Punkis (kytara) a Hroch (baskytara). V pozdějším období vystupovala také pod kratším názvem Alexej. Druhé číslo olomouckého fanzinu Sračka se kapele věnovalo v kontextu místní punkové a skinheadské scény; čísla 3–4 přinesla článek o skupině.",
+  "sources": [
+    {
+      "url": "https://theses.cz/id/c04y6e/DISERTACE_Bluml.pdf#page=250",
+      "note": "Jan Blüml: olomoucká kapela Alexej Panzerfaust, vznik 1987–1988, sestava na konci roku 1988 a pozdější zkrácení názvu na Alexej."
+    },
+    {
+      "url": "https://bandzone.cz/alexejpanzerfaust",
+      "note": "Profil kapely Alexej Panzerfaust, Olomouc; zachované skladby a identifikace skupiny."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf#page=14",
+      "note": "Masurkovské podzemné 9/1990 rekapituluje články o Alexejovi v číslech 3–4 Sračky."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000560",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000453",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

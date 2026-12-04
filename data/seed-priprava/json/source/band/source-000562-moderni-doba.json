@@ -1,0 +1,47 @@
+{
+  "type": "band",
+  "title": "Moderní doba",
+  "reliability": "high",
+  "note": "Olomoucká alternativní skupina psychedelického a industriálního zaměření, spřízněná se souborem Elektrická svině. V roce 1988 vystoupila na přehlídce Věrovaný rock 88; Voknoviny uvádějí sestavu Marian (příčná flétna a zpěv), Bob Konečný (baskytara), Pepa Pospíšil (klávesy), Logo (bicí) a Jiří Kolář „Děděk“ (akustická kytara a zpěv). Přesný rok založení a další diskografie zatím nejsou bezpečně doloženy.",
+  "sources": [
+    {
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_11.pdf#page=7",
+      "note": "Voknoviny 11, str. 7: sestava Moderní doby na Věrovaném rocku 88, 10. 9. 1988."
+    },
+    {
+      "url": "https://musicologica.upol.cz/pdfs/mus/2012/01/02.pdf#page=6",
+      "note": "Studie o olomoucké hudební scéně: Moderní doba byla psychedelicky a industriálně laděný soubor spřízněný s Elektrickou sviní."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2648-stara-dobra-rucni-prace/",
+      "note": "ČT Bigbít: basista Bob Konečný působil v roce 1988 také v olomoucké Moderní době."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf#page=14",
+      "note": "Masurkovské podzemné shrnuje Sračku jako zdroj dobových koncertních recenzí a zpráv o olomoucké scéně."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000562",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000453",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

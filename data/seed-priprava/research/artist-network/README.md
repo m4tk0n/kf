@@ -2947,3 +2947,14 @@ Další krok:
 - **M. Efekt** není nová kapela: jde o historické jméno skupiny Blue Effect (Modrý efekt / M. efekt); v profilu je zachována jednotná identita.
 - **SLS** je v roce 1989 vedena jako značka doprovodné sestavy Leška Semelky; nelze ji zaměňovat jen s původní sestavou Společnosti Leška Semelky z let 1981–1985.
 - Counters: band **559**, venue **141**, event **452**, tour **3**. Produkční import neproveden.
+
+
+### Sračka 1–4/1988–1989 – Věrovany a olomoucká punková větev
+
+- **Věrovaný rock 88** je doložen ve Voknovinách 11: 10. září ve Věrovanech, pod hlavičkou TJ Sokol. Zpráva jmenuje Masomlejn z Havířova, olomoucké Co by dut a Moderní dobu. Sračka č. 1–2 podle pozdějšího přehledu obsahovala recenze koncertů včetně prvního festivalu ve Věrovanech. Založen event **000453**, datum **10. 9. 1988**, město Věrovany.
+- Přesné fyzické místo akce není v dostupném prameni uvedeno; TJ Sokol je pořadatelská hlavička, nikoli potvrzená adresa či název sálu/hřiště. Proto zůstává **venue_id null** a není vytvořen vymyšlený záznam místa.
+- Line-up eventu: **Masomlejn 000180**, **Co by dut 000561**, **Moderní doba 000562**. Moderní doba je v odborném přehledu popsána jako psychedelicky a industriálně laděná olomoucká skupina spřízněná s Elektrickou sviní.
+- **Alexej Panzerfaust 000560**: olomoucká punková kapela zformovaná v letech 1987–1988, později vystupující i pod kratším názvem Alexej. Disertace Blümla uvádí na konci roku 1988 trio Dědek, Punkis a Hroch; Sračka č. 3–4 přinesla o skupině článek. Záznam je propojen s fanzinem, nikoli s Věrovaným rockem 88, protože účast Alexeje na této konkrétní akci není doložena.
+- U Co by dut zůstává profil záměrně stručný: zatím je doloženo pouze vystoupení na Věrovaném rocku 88 a olomoucký původ.
+- Zdroje: Voknoviny 11 (primární reportáž); Masurkovské podzemné 9/1990 (retrospektivní popis obsahu Sračky); disertace Jana Blümla (Alexej Panzerfaust); odborná studie *An Outline of the development of rock and alternative genres in Olomouc 1960–2010* (Moderní doba).
+- Counters: band **562**, venue **141**, event **453**, tour **3**. Produkční import neproveden.
