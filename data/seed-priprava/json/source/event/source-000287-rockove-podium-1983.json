@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Rockové pódium – Valašské Meziříčí, 1983-06-xx",
+  "url": "https://www.sborhudby.cz/koncerty",
+  "domain": "sborhudby.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Sboru hudby uvádí vystoupení na Rockovém pódiu v červnu 1983 ve Valašském Meziříčí, místo zkracuje jako JKZ. Význam zkratky a konkrétní prostor nejsou ověřeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000287",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000240",
+      "fields": [
+        "name",
+        "description",
+        "concert_history"
+      ]
+    }
+  ]
+}
