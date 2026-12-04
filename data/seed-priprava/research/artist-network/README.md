@@ -1699,3 +1699,16 @@ Tato větev se týká výhradně pop-punkové kapely Selfish z Tuchlovic (vznik 
 2. Projít archivy Inekafe, Clou, Vypsané fixy, Lety mimo, The Airbags, Jaksi Taksi, UDG, 5th April a Plus Mínus; cílem je dohledat zejména více než deset koncertů s Inekafe v roce 2002 a většinu z 50/70 koncertů 2003–2004.
 3. Rozhodnout identitu položek 13. 3. 2004 a 14. 11. 2008 z dalších nezávislých zdrojů.
 4. Teprve po deduplikaci a ověření venue založit jednotlivé event JSON, aktualizovat indexy a čítače; žádný produkční import.
+
+
+### Dodatečně ověřené koncerty Selfish CZ (druhá rešeršní dávka, 4. 12. 2026)
+
+- 26. 6. 2004 – Brno, Mariánské údolí, Semtex Culture Festival: Selfish 13:00–13:40 na Semtex Live Stage, před Clou. Zdroj: https://www.shadowbox.cz/press/2548-semtex-culture-festival a https://www.bbarak.cz/fotoreport-ze-stavby-festivalu-semtex-culture-brno-1-den-stavby/
+- 10. 12. 2004 – Praha, Palác Akropolis: charitativní večer ke Dni lidských práv / Amnesty International, 2v1 + Našrot + Selfish. Primární pořadatel/label Cecek Records uvádí akci i účinkující: https://cecek.com/main.php3?id=1
+- 9. 11. 2007 – Beroun, Klub Labe: Clou – Ghosts of November Tour 2007, předkapely The Prostitutes a Selfish. Zdroj: městský program https://www.mesto-beroun.cz/modules/file_storage/download.php?file=83488b6b%7C961#page=7
+- 22. 11. 2007 – Praha, Akropolis: Clou + Selfish. Bandzone event + Radniční noviny Prahy 3: https://bandzone.cz/koncert/58087-praha-akropolis-selfish ; https://www.praha3.cz/getFile/id%3A1068781/Radnicni_noviny_-_listopad_2007.pdf#page=10
+- 30. 11. 2007 – Havlíčkův Brod, Effect Music Club: Clou + The Prostitutes + Selfish. Archiv klubu a městský měsíčník potvrzují skutečné vystoupení: https://effectmusic.cz/itemdetail.php ; https://www.muhb.cz/docs/texty/0/169/havlickobrodske-listy-leden-2008.pdf#page=4
+- 11. 1. 2011 – Praha, Akropolis: Selfish jako předkapela Iné Kafe. Potvrzuje reportáž z koncertu a oficiální přehled Iné Kafe Tour: https://www.ireport.cz/clanky/recenze/9544-reportaz-z-koncertu-ine-kafe-punk-rock-jaksepatri ; https://www.punk.cz/index.asp?menu=623&record=12491
+- 14. 11. 2008 – Blansko, Rachota: Suffer archiv uvádí Selfish + NSOS. Protože stejný archiv prokazatelně eviduje řadu koncertů českého Selfish, jde o silnou stopu, nikoli však zatím o nezávisle potvrzenou identitu. Nevyřazovat, ale vést jako „pravděpodobný“ do dohledání plakátu nebo profilu účinkujících.
+
+Po doplnění je v pracovním seznamu 24 konkrétních koncertních položek (včetně dvou ne zcela potvrzených identit). Nejde o kompletní historii: biografie uvádí více než deset koncertů s Iné Kafe už v roce 2002 a přes padesát, resp. téměř sedmdesát koncertů v letech 2003 a 2004. Zásadní otevřený úkol zůstává vytěžit všech 42 koncertních položek z profilu Bandzone a dohledat archivy Iné Kafe a dalších spoluúčinkujících.
