@@ -1,0 +1,60 @@
+{
+  "type": "band",
+  "title": "Nico (Christa Päffgen) – německá zpěvačka a sólová umělkyně",
+  "reliability": "high",
+  "note": "Profil vychází z MusicBrainz a anglického hudebního profilu; česká odborná studie a dobový samizdat dokládají dvě vystoupení v Československu v říjnu 1985.",
+  "sources": [
+    {
+      "url": "https://musicbrainz.org/artist/37c61bf2-5fb1-47ae-9605-80025d956958",
+      "note": "Identita Christa Päffgen, německá zpěvačka, herečka a diskografie."
+    },
+    {
+      "url": "https://explore.band/en/artist/nico-20708315",
+      "note": "Anglický profil, původ v Kolíně nad Rýnem, aktivita 1938–1988 a sólová diskografie."
+    },
+    {
+      "url": "https://www.usd.cas.cz/casopis/soudobe-dejiny-3-2011/",
+      "note": "Odborná studie Hany Zimmerhaklové potvrzuje brněnský a pražský koncert 3.–4. 10. 1985."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+      "note": "Dobová reportáž z koncertu v pražském Opatově."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000535",
+      "fields": [
+        "name",
+        "aliases",
+        "country",
+        "city",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000432",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000433",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
