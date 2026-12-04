@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "Ženy – profil kapely",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2470-zeny/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "institutional",
+  "note": "ČT Bigbít dokumentuje vznik Žen v roce 1985, jejich hudebně-happeningový charakter, personální vývoj, poslední vystoupení na začátku roku 1989 a obnovení v 90. letech. Voknoviny 1988 nezávisle potvrzují jejich vystoupení na Rockfestu 1988.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000578",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000138",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
