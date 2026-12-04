@@ -1,0 +1,42 @@
+{
+  "type": "event",
+  "id": "000276",
+  "title": "Koncert na parníku Jazzové sekce",
+  "date": "1982-06-19",
+  "start_date": "1982-06-19",
+  "end_date": "1982-06-19",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "venue_name": "Parník Jazzové sekce",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000183",
+      "name": "MCH Band",
+      "participation_status": "performed",
+      "billing": 2
+    }
+  ],
+  "lineup_note": "Ještě jsme se nedohodli vystoupili před MCH Bandem; jejich profil a ID je třeba doplnit před vytvořením samostatné vazby v line-upu. MCH Band nedohrál skladbu Krokodlak, protože lodníci vypnuli proud a přivolali Veřejnou bezpečnost. Pořadí vystoupení je potvrzeno svědectvím Mikoláše Chadimy.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/",
+      "note": "Mikoláš Chadima popisuje večerní koncert na parníku 19. 6. 1982; Ještě jsme se nedohodli hráli před MCH Bandem, jehož vystoupení přerušili lodníci."
+    },
+    {
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "note": "Oficiální archiv uvádí 19. 6. 1982 večer – Parník Jazzové sekce, Praha."
+    }
+  ]
+}
