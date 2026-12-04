@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "MCH Band – S-klub Olomouc",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální koncertní archiv MCH Bandu: 15. 12. 1988 – S-klub, Olomouc.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000158",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000076",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
