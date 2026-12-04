@@ -1,0 +1,50 @@
+{
+  "type": "band",
+  "title": "Dux – profil a koncertní historie",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1001006&task=record.record_detail",
+  "domain": "slovnik.ceskyhudebnislovnik.cz",
+  "reliability": "secondary",
+  "note": "Český hudební slovník a CzechMusic dokládají pražský původ, založení 1985 Martinem Koubkem, původní název Moby Dick, změnu na Dux v roce 1986, sestavy, diskografii a obnovu v roce 2000. Dobový report Za 2 piva č. 63 potvrzuje skutečné vystoupení Duxu na Koncertu pro Arménii 14. 1. 1989 a slovní hříčkou uvádí, že skupina již byla bez Padrůňka. Zpravodaj Benátecka potvrzuje vystoupení Duxu na benefičním festivalu v Benátkách 18. 6. 1988. Zahraniční rešerše EN/DE/PL/HU nepřinesla nezávislý relevantní pramen.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000525",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000428",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl",
+    "hu"
+  ],
+  "negative_findings": [
+    "Vyhledávání v angličtině, němčině, polštině a maďarštině nepřineslo nezávislý relevantní pramen k pražské skupině Dux ani k jejím koncertům v letech 1988–1989."
+  ]
+}
