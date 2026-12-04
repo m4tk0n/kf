@@ -1355,3 +1355,18 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 2. Dohledat úplný line-up a přesnou identitu prostoru Sklep v Olomouci 12. 5. 1991.
 3. Identifikovat košickou venue koncertu Mentally Parasites + Smelly Gambas 28. 6. 1991.
 4. Prověřit další koncertní reporty a profily v Malárie #3 (1991), Mentally Parasites Journal #1–5 (1991–1992) a dalších dobových fanzinech.
+
+
+## Katalogové profily z dalších zahraničních zmínek v DIY fanzinech (1991–1992)
+
+- `000353` The Ex (NL, Amsterdam) – založeni 1979; oficiální historie a diskografie. Fanzinový archiv uvádí jejich koncert s Tomem Corou ve Vídni 20. 5. 1992. Profil je zachován, samostatný event mimo CZ/SK síť zatím nevytváříme.
+- `000354` Fugazi (US, Washington, D.C.) – založeni 1987; oficiální Dischord archiv potvrzuje sestavu a neurčitou pauzu od roku 2003. Fanzinový archiv uvádí Budapešť 11. 6. 1992.
+- `000355` Victims Family (US, Santa Rosa) – založeni 1984; oficiální biografie a diskografie. Fanzinový archiv uvádí Vídeň 11. 4. 1992.
+- `000356` Rollins Band (US, Los Angeles) – založeni 1987, ukončili činnost 2006. Fanzinový archiv uvádí Norimberk 7. 6. 1991.
+- Tyto profily jsou zapsány proto, že byly identifikovány v relevantních československých fanzinových pramenech. Samostatné zahraniční eventy bez CZ/SK účinkujících zatím nezakládáme; zachováváme tak katalog kapel, aniž bychom rozšiřovali koncertní síť mimo její současné hranice.
+
+## Normalizace názvů souborů eventů
+
+- U eventů 000331–000362 byly odstraněny názvy měst z názvů souborů; město zůstává pouze v poli city.
+- U eventů 000331–000336 byl sjednocen title na Punishment Park bez doplněného města.
+- Aktualizovány indexy CZ/SK 1991, CZ 1993, CZ/SK/PL/DE 1994. Kontrola všech položek indexů potvrdila, že cílové soubory existují.
