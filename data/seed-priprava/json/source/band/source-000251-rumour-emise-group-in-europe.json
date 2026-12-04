@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Rumour Emise Group In Europe – profil",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2997-echt/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít identifikuje Rumour Emise Group In Europe jako pub-punkový soubor a první kapelovou zkušenost Karla Malíka. Studie ABS cituje jeho účast na punkovém večeru v Nové Vísce v červnu 1979. Přesné složení, rok založení a konec původní sestavy nejsou doloženy.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Anglické a německé hledání přesného názvu Rumour Emise Group In Europe a Karel Malík nepřineslo nezávislý zahraniční profil ani dobový záznam.",
+    "Variantní OCR přepis Grow in Europe ve Voknu nelze bez dalšího důkazu považovat za samostatný název kapely."
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000251",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000302",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
