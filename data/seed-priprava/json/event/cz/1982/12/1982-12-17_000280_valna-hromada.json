@@ -41,7 +41,7 @@
       "billing": null
     }
   ],
-  "lineup_note": "Petr Randula ve vzpomínce pro UNI výslovně uvádí koncert 17. 12. 1982 a účast Třírychlostního Pepíčka, Precedens, Jablkoně a MCH Bandu. Akce patřila k brněnským Valným hromadám. Konkrétní klub/sál ani pořadí účinkujících zdroj neuvádí; venue_id a billing proto zůstávají null.",
+  "lineup_note": "Petr Randula ve vzpomínce pro UNI výslovně uvádí koncert 17. 12. 1982 a účast Třírychlostního Pepíčka, Precedens, Jablkoně a MCH Bandu. Datum nezávisle podporuje dochovaná nahrávka vystoupení Precedens v Brně z téhož dne. UNI připisuje MCH Bandu program „Jsme zdrávi a daří se nám dobře“, avšak oficiální archiv MCH Bandu uvádí premiéru tohoto programu až 17. 5. 1983; název programu proto nepřebíráme jako potvrzený pro prosinec 1982. Konkrétní klub/sál ani pořadí účinkujících nejsou jednoznačně doloženy; venue_id a billing zůstávají null.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -55,6 +55,14 @@
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2654-trirychlostni-pepicek/",
       "note": "Profil Třírychlostního Pepíčka potvrzuje existenci kapely v roce 1982 a její vystupování na brněnských Valných hromadách."
+    },
+    {
+      "url": "https://www.magazinuni.cz/hudba/profily-hudba/dusevni-hrob-precedens-1974-1984/",
+      "note": "Retrospektiva Precedens uvádí, že zvukař Petr Werner 17. 12. 1982 natočil vystoupení skupiny v Brně; jde o nezávislé potvrzení data koncertu."
+    },
+    {
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "note": "Oficiální archiv MCH Bandu datuje premiéru programu „Jsme zdrávi a daří se nám dobře“ na 17. 5. 1983 v sále Domovina v Praze. To je v rozporu s přiřazením programu k vystoupení 17. 12. 1982 v UNI; účast MCH Bandu 17. 12. 1982 je ponechána, ale název programu není potvrzen."
     }
   ]
 }
