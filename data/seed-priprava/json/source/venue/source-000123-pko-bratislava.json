@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "title": "PKO Bratislava – historický koncertní prostor",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Koncertní archiv Zóny A uvádí 23. 3. 1990 akci Punk's Not Dead v bratislavském PKO. Konkrétní sál a historická adresa nejsou v použitém záznamu specifikovány.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000123",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000422",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
