@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Milá čtyř viselců – 1976-11-27",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "note": "Další uvedení rockové operety Milá čtyř viselců po pražské premiéře.",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000446",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000139",
+      "fields": [
+        "name",
+        "city",
+        "country"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
