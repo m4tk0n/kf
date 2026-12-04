@@ -878,3 +878,29 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - ČT Bigbít v profilu MCH Bandu upřesňuje, že v prvních měsících roku 1982 jezdil Mikoláš Chadima hostovat s brněnskou trojicí Bodlák, Vondrák, Polák. Nejde tedy o doložené vystoupení MCH Bandu jako kapely.
 - Event nebyl založen a do line-upu MCH Bandu se tato akce nepřidává. Záznam zůstává mimo katalog kapelních koncertů, dokud nebude jasně vymezen samostatný osobní profil Mikoláše Chadimy nebo jiná odpovídající entita.
 - Zdroje: https://www.mchband.cz/archiv_koncerty.html ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/
+
+
+## Rozšíření – debut Třírychlostního Pepíčka a revize Valných hromad (4. 12. 2026)
+
+### Třírychlostní Pepíček – první koncert (event 000283)
+- ČT Bigbít i UNI výslovně uvádějí první vystoupení kapely v srpnu 1982 v Havířově. Založen event 000283 s přesností pouze na měsíc (1982-08-xx), městem Havířov a line-upem pouze Třírychlostní Pepíček (000237).
+- Přesný den a venue nejsou doloženy; obě hodnoty zůstávají neznámé.
+- Profil kapely 000237 doplněn o první koncert a odkaz na UNI.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2654-trirychlostni-pepicek/ ; https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/
+
+### Revize line-upu 22. 5. 1982 (event 000274)
+- MCH Band, Ještě jsme se nedohodli a Odvážní bobříci zůstávají potvrzenými účinkujícími.
+- Třírychlostní Pepíček není do květnové akce přidán. Ačkoli pasáž UNI o druhé Valné hromadě zmiňuje jeho koncert, ČT Bigbít i UNI uvádějí první koncert Třírychlostního Pepíčka až v srpnu 1982. Pasáž článku proto nelze bezpečně použít jako důkaz účasti 22. 5. 1982; pravděpodobně slučuje vzpomínky na více Valných hromad.
+- Odstraněno nepodložené pořadí MCH Bandu (billing 1); pořadí účinkujících zůstává null.
+
+### Valná hromada 17. 12. 1982 (event 000280) – program MCH Bandu
+- Datum 17. 12. 1982 a čtyři účinkující (Třírychlostní Pepíček, Precedens, Jablkoň, MCH Band) potvrzuje UNI. Článek o Precedens navíc uvádí, že Petr Werner 17. 12. 1982 v Brně pořídil nahrávku koncertu Precedens.
+- UNI přiřazuje MCH Bandu program „Jsme zdrávi a daří se nám dobře“, avšak oficiální archiv MCH Bandu uvádí premiéru tohoto programu až 17. 5. 1983 v pražské Domovině. Účast MCH Bandu na prosincové akci ponechána podle svědectví, ale název programu není pro 17. 12. 1982 potvrzen a do dat se nepřebírá.
+- Místo konání zůstává bez venue ID. ČT Bigbít u Nucleusu a diplomová práce UHK spojují Valné hromady s klubem Křenová, zatímco Petr Randula v UNI uvádí, že pořadatelé museli jednotlivé přehlídky přesouvat do různých brněnských obvodů. Obecná vazba na Křenovou proto nestačí k přiřazení konkrétního prosincového koncertu.
+- Zdroje: https://www.magazinuni.cz/hudba/profily-hudba/dusevni-hrob-precedens-1974-1984/ ; https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/ ; https://www.mchband.cz/archiv_koncerty.html ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/1672-nucleus/ ; https://theses.cz/id/2547qi/STAG101472.pdf
+
+### Další neuzavřené vazby
+- ČT Bigbít potvrzuje, že Nucleus (Nukleus) se opakovaně účastnil Valných hromad a existuje nahrávka „Valná Hromada 1982-3“, ale zatím není doloženo, na které konkrétní datum/ročník se vztahuje. Profil Nucleus zatím nezakládám jako účastníka konkrétního eventu.
+- UNI uvádí další koncerty Třírychlostního Pepíčka v Praze 25. 2. 1983 (Čáslavská) a 26. 2. 1983 (dvojkoncert v Žižkovském divadle). To je další samostatná větev po dokončení hlavního průzkumu roku 1982.
+- Nový stav: 239 kapel, 90 míst, 282 akcí, 1 turné; poslední přidělené event ID 000283. Produkční import zůstává zakázán.
+- Další krok: pokračovat ve vyhledávání nezávislých koncertů Odvážných bobříků, Ještě jsme se nedohodli, Jasné Páky a dalších účastníků Valných hromad; zkusit dohledat konkrétní místo 17. 12. 1982 a přesný program 22. 5. 1982. Následně přejít na doložené pražské koncerty Třírychlostního Pepíčka v únoru 1983.
