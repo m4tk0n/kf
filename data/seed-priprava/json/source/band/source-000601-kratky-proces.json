@@ -1,0 +1,37 @@
+{
+  "type": "band",
+  "title": "Krátký proces",
+  "reliability": "secondary",
+  "note": "Profil Krátký proces byl doplněn v souvislosti s festivalem Live in Bzenec 29. 6. 1991.",
+  "sources": [
+    {
+      "url": "https://www.czechmusic.net/band.php?id=2269-Kratky-Proces",
+      "note": "Profil uvádí slovenský původ, aktivitu od roku 1987 a Rastislava Rogela."
+    },
+    {
+      "url": "https://noveslovo.eu/archiv/kratky-proces-2-cast/",
+      "note": "Historický článek popisuje význam skupiny pro vznik slovenského skinheadského hnutí a její první koncert v lednu 1990."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000601",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000484",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
