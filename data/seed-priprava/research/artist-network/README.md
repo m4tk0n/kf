@@ -2546,3 +2546,24 @@ Další krok:
 1. Ověřit, zda Tománek vzpomíná na stejnou surrealistickou výstavu/koncert jako Jiří Králík, nebo na jiný koncert Egypta v Míru.
 2. Zjistit, zda se dochoval dobový program, plakát nebo fotografie z koncertu Egypta v Míru 1991, které by upřesnily sestavu a roli Kumandžase.
 3. Pokračovat v koncertní rešerši Egypta 1988–1990 a pokusit se identifikovat další konkrétní koncerty z období po Rockfestu 1988.
+
+
+## Egypt 000518 – Mír 1991 a dobová recenze 1990 (2026-12-04)
+
+### Kino Mír / Klub Mír – sjednocení vzpomínek
+- PDF týdeníku *Dobrý den s kurýrem* (číslo 38, 19. 9. 2016, str. 14; digitální PDF str. 13) obsahuje vzpomínku označenou „Jiří Králík, zakladatel Míru“. Králík píše, že po nástupu do Městských kin v červenci 1991 plánoval přeměnu kina Mír na rockový klub; v létě 1991 proběhla surrealistická výstava spojená s koncertem Egypta a přibližně 600 návštěvníky. První oficiální klubová akce následovala 18. 10. 1991 – koncert Pepy Nose.
+- Petr Tománek v rozhovoru Rocksound z 3. 4. 2024 uvádí Egypt jako pravděpodobně první kapelu, která v Míru hrála v roce 1991. Vzhledem ke shodě kapely, prostoru a roku je tato vzpomínka přiřazena k témuž úvodnímu koncertu při surrealistické výstavě; Tománek však výstavu ani 600 návštěvníků výslovně nezmiňuje.
+- Tománkova poznámka, že Kumandžas možná seděl za bicími, zůstává nejistá a nesmí přepsat doložené sestavy Egypta.
+- Přesný den a měsíc koncertu nejsou doloženy; event 000427 zůstává s datem 1991-xx-xx a venue 000126 (historické Kino Mír). Nezakládat druhý event pro Tománkovu vzpomínku.
+- Opravené pramenné údaje: PDF *Dobrý den s kurýrem* je datováno pondělím 19. 9. 2016 (nikoli 15. 9.); relevantní text je na tištěné straně 14 / PDF straně 13.
+
+### Egypt – další dobová koncertní stopa z roku 1990
+- *Demokratické noviny / List LDS*, č. 15 (1990), OCR PDF: https://files.scriptum.cz/scriptum/zpravodaj_di/demokraticke-noviny_list-lds_1990_15_ocr.pdf
+- Z poskytnutého OCR úryvku je doloženo, že recenze popisuje vystoupení Egypta jako pražského tria a Petra Kumandžase označuje za zpěváka a baskytaristu; formulace o založení „zhruba před třemi lety“ odpovídá již doložené historii kapely.
+- Plný PDF soubor se v tomto průchodu nepodařilo otevřít, proto zatím nejsou ověřeny přesné datum, město/místo konání ani další kapely v line-upu. Samostatný event se nezakládá, dokud nebude z článku vytěženo místo a identifikace akce.
+- Záznam zdroje byl přidán do profilu Egypt 000518 a source dossier. Další krok: získat čitelný plný OCR text / stránku č. 15 a z ní vytěžit celý report včetně názvu akce, místa, data a všech vystupujících.
+
+### Zdroje
+- https://www.ddk.cz/repository/papers/a2cb0416-7857-11e6-802c-005056ab0011.pdf#page=14 – vzpomínka Jiřího Králíka, zakladatele Míru; PDF str. 13, tištěná str. 14.
+- https://rocksound.cz/2024/04/03/petr-tomanek-klub-mir-v-uherskem-hradisti-pri-napalm-death-prselo-ze-stropu/ – rozhovor Petra Tománka, 3. 4. 2024.
+- https://files.scriptum.cz/scriptum/zpravodaj_di/demokraticke-noviny_list-lds_1990_15_ocr.pdf – dobová recenze Egypta, č. 15/1990; plný text k vytěžení.
