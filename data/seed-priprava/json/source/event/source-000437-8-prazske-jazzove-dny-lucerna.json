@@ -1,0 +1,60 @@
+{
+  "type": "event",
+  "title": "8. Pražské jazzové dny – koncert v Lucerně",
+  "url": "https://jazzova-sekce.cz/8-prazske-jazzove-dny/",
+  "domain": "jazzova-sekce.cz",
+  "reliability": "primary",
+  "note": "Dobový a institucionální program potvrzuje koncertní blok v Lucerně 26. 5. 1979 v rámci 8. Pražských jazzových dnů. Oficiální archiv Jazzové sekce a dobový Logr uvádějí stejnou čtveřici účinkujících, ale liší se v pořadí jmen; billing proto zůstává null. Čas 20:00 je převzat z dobového Logru. Lucerna – Velký sál je existující venue 000068.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000437",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000068",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000280",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000541",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000540",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000287",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
