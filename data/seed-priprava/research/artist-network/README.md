@@ -2871,3 +2871,11 @@ Další krok:
 - Místo **000141 – Rock & Jazz Centrum Rokoska**. Adresa ponechána null; nepřenášet na něj adresu pozdějších klubů či jiných objektů.
 - Zdroje: oficiální kalendář a historie Jazzové sekce, ČT Bigbít, archiv MCH Bandu, Knihovna Popmusea a Český hudební slovník Masarykovy univerzity.
 - Counters nyní: band **546**, venue **141**, event **449**, tour **3**. Produkční import neproveden.
+
+
+## Extempore – únor 1977: další uvedení Milé čtyř viselců
+
+- **000450** – 16. 2. 1977, R-klub (Vagon), Praha (**venue 000140**). Jaroslav Riedel v UNI uvádí, že šlo o velmi úspěšné vystoupení, z něhož vznikla nahrávka později vydaná na CD.
+- **000451** – 22. 2. 1977, Klub 1 – Strahov (**venue 000138**), další doložené uvedení pořadu.
+- Obě akce propojeny s Extempore (**000248**); datum a místa potvrzuje oficiální koncertní archiv MCH Bandu, kontext doplňuje retrospektiva Jaroslava Riedela v UNI.
+- Counters nyní: band **546**, venue **141**, event **451**, tour **3**. Produkční import neproveden.
