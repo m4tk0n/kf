@@ -103,3 +103,12 @@ Prověřit neidentifikované kapely z oslavy nedaleko Jihlavy (Rozmazlené děti
 
 ### Další přesné pokračování
 Dohledat datum a přesnější lokaci akce na Sokolníku; ověřit SMS a Duo Želva a Dumák dalšími prameny; vyřešit identitu „Šanov II“ a pokračovat polskou větví Marchewka. Neopakovat vytěžené pasáže Voknovin č. 9–11.
+
+
+## Sokolník – identifikace kapel z Voknovin č. 10 (2026-12-04)
+
+- „Divize-Teplice“ z reportáže „Pogo – pogo“ ztotožněna s **Divize T 000594** podle ČT Bigbít: teplická punková kapela z let 1988–1991, první koncert v září 1988.
+- Založen částečný profil **Lanšbit 000595**, skupina ze Sokolova; zatím jediný doklad je vystoupení na Sokolníku.
+- Profil **SMS 000593** doplněn o vznik kolem roku 1987, krátké období činnosti, členy a nahrávku „Veselý hřbitov“ podle ČT Bigbít a vzpomínky Petra Fialy.
+- Event Sokolník zatím nevytvořen: přesný den/rok a identifikace usedlosti zůstávají neověřené. Šanov II neslučovat bez důkazu se Šanovem 1; kladenská skupina a projekt Bumbrlíka zůstávají nepojmenované.
+- Counters: band **595**, venue **148**, event **481**, tour **3**. Produkční import neproveden.
