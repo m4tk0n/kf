@@ -3,12 +3,12 @@
   "root": "HNF – Hrdinové nové fronty (1985–1988)",
   "state": "in_progress",
   "completed": {
-    "bands": 235,
+    "bands": 239,
     "venues": 90,
-    "events": 278,
+    "events": 279,
     "tours": 1
   },
-  "open": "Pokračovat ve výzkumu koncertů roku 1982: dohledat úplný line-up a přesné místo II. Valné hromady 22. 5. 1982; prověřit Valnou hromadu 17. 12. 1982 včetně města a místa a profilů Třírychlostní Pepíček, Precedens a Jablkoň; dále hledat další datované koncerty Ještě jsme se nedohodli, Jasné Páky a MCH Bandu. Eventy 000274–000279 jsou zapsané a nesmí se duplikovat. Jedna kapela může mít v jeden den více samostatných akcí.",
+  "open": "Pokračovat v síti roku 1982: dohledat konkrétní místo a úplný line-up Valných hromad 22. 5. a 17. 12. 1982; hledat další datované koncerty Odvážných bobříků, Ještě jsme se nedohodli, Třírychlostního Pepíčka, Precedens, Jablkoně, Jasné Páky a MCH Bandu. Eventy 000274–000280 jsou zapsané a nesmí se duplikovat. Jedna kapela může mít v jeden den více samostatných akcí.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -69,6 +69,7 @@
     "Při pokračování HNF ověřeno iDNES rozhovorem s Petrem Štěpánem, že premiéra HNF proběhla 2. 11. 1985 na přehlídce punkových skupin ve Zborné; event 000143 doplněn o tento zdroj. ČT potvrzuje Čerstvě natřeno poprvé s programem Opaky v Pístově na jaře 1986, takže kapela nebyla bez důkazu přidána do line-upu Zborné 1985. Přidán event 000273 „10 let punku“, 4. 10. 1986, s HNF; místo zůstává neznámé. Závodnička 5 pomáhala s filmovou dokumentací akce, ale není potvrzena jako účinkující. Upraveny profily HNF a Závodičky 5, index 1986, source záznamy a checkpoint. Aktuální JSON: 233 kapel, 90 míst, 272 akcí, 1 turné; counters.event=273. Produkční import vypnutý.",
     "Přidáno pět doložených akcí roku 1982: Valná hromada Brno 22. 5. (000274), festival Žabčice 19. 6. (000275), parník Jazzové sekce Praha 19. 6. (000276), derniéra Krokodlaka MCH Bandu Brno 19. 12. (000277) a první koncert Visacího zámku v klubu 007 Strahov Praha 7. 12. (000278). Každý event má samostatný source JSON; český roční index 1982 byl vytvořen. Produkční import zůstává zakázán.",
     "Prověřen údaj 18. 6. 1982 pro Žabčice a pražský parník. Oficiální archiv MCH Bandu, jeho fotoarchiv, UNI a ČT Bigbít shodně dokládají 19. 6. 1982. Eventy 000275 a 000276 zůstávají na 19. 6.; doplněny poznámky a zdroje.",
-    "Přidány profily Ještě jsme se nedohodli (000234) a Jasná Páka (000235), potvrzeny jejich vazby na Valnou hromadu 22. 5. 1982, festival v Žabčicích a parník 19. 6. 1982; přidán koncert MCH Bandu a Jasné Páky v Bruntálu 26. 6. 1982 (event 000279). Produkční import neproveden."
+    "Přidány profily Ještě jsme se nedohodli (000234) a Jasná Páka (000235), potvrzeny jejich vazby na Valnou hromadu 22. 5. 1982, festival v Žabčicích a parník 19. 6. 1982; přidán koncert MCH Bandu a Jasné Páky v Bruntálu 26. 6. 1982 (event 000279). Produkční import neproveden.",
+    "Přidán profil Odvážných bobříků (000236) a doplněna jejich vazba na II. Valnou hromadu 22. 5. 1982. Založeny profily Třírychlostní Pepíček (000237), Precedens (000238), Jablkoň (000239) a event Valná hromada 17. 12. 1982 (000280) se čtyřmi doloženými účinkujícími. Produkční import neproveden."
   ]
 }
