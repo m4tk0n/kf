@@ -1,0 +1,29 @@
+{
+  "type": "event",
+  "title": "Buřinky II – Live Vyšní Lhoty",
+  "url": "https://www.projektpunk.cz/online/Burinky-II",
+  "domain": "projektpunk.cz",
+  "reliability": "secondary",
+  "note": "Projekt Punk uvádí dochovanou koncertní nahrávku Live Vyšní Lhoty (1991). Přesný den a konkrétní místo konání nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000251",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000181",
+      "fields": [
+        "name",
+        "discography",
+        "concert_history"
+      ]
+    }
+  ]
+}
