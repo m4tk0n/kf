@@ -2239,3 +2239,45 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 3. Projít ročníky časopisu Rock & Pop 1990–1992 kvůli ocenění Objev roku, dobovým recenzím a konkrétním termínům koncertní šňůry.
 4. Najít přesný itinerář koncertů Slobodné Európy v letech 1990–1991, zejména české kluby a festivaly; nevytvářet eventy z obecných tvrzení o „velké šňůře“.
 5. U zahraničních zemí pokračovat až s novým konkrétním vodítkem; dosavadní negativní hledání neopakovat bez nové stopy.
+
+
+## Slobodná Európa – rozlišení lucernských koncertů a sestava 1991–1994 (2026-12-04)
+
+### Nové ověření
+- Oficiální archiv kapely uvádí pro období 1991–1994 druhou koncertní sestavu: Whisky (zpěv), Sveťo Korbeľ (kytara), Braňo Alex (basa), Ďuro Černý / Roman „Čunďo“ Čunderlík (bicí). Bubeníci se tedy v tomto období střídali; nejde o dvě po sobě jdoucí pevně oddělené sestavy.
+- Tentýž oficiální archiv uvádí koncertního hosta Pata Atkinsona na kytaru. Přesné období hostování ani konkrétní akce nejsou uvedeny. Nezakládat pro něj samostatnou kapelu ani personální event bez další identifikace.
+- Bandzone biografie rozlišuje dva typy pražských akcí:
+  1. „pamätný porevolučný spoločný koncert vo vypredanej Lucerne“ s Pražským výběrem, Dežem Ursinym, The Plastic People of the Universe a Lucií;
+  2. samostatnou punkovou akci v Bunkru pod Stalinovým pomníkem s přibližně 5 000 návštěvníky;
+  3. další koncert na Štvanici s Garáží, Plastiky a Psími vojáky.
+- První z těchto akcí nesmí být zaměněna s „Akcí Punk 90“ z 19. 4. 1990. Akci Punk potvrzuje živá nahrávka a její doložený line-up je Tři sestry, Slobodná Európa, Šanov 1, Plexis a Zóna A. Pražský výběr, Dežo Ursiny, Plastic People a Lucie v tomto doloženém line-upu nejsou.
+- Pro samostatný porevoluční koncert ve vyprodané Lucerně, akci v Bunkru a koncert na Štvanici nebylo v této dávce nalezeno přesné datum ani nezávislý dobový program. Nezakládají se proto nové eventy ani venue. Označení „Bunkr pod Stalinovým pomníkem“ zatím chápat jako popis místa v retrospektivní biografii, ne automaticky jako již otevřený klub Bunkr.
+- Akademická práce k dějinám časopisu Rock & Pop uvádí, že klub Bunkr byl otevřen a pokřtěn skupinou Garáž 15. 10. 1990. Tento údaj je pouze časovým kontextem; neprokazuje, že vystoupení Slobodné Európy v „Bunkru pod Stalinovým pomníkem“ proběhlo právě při otevření klubu nebo že šlo o totožné místo/akci.
+- Rozhovor Denníku N s Whiskym uvádí, že první bratislavský koncert byl vyprodaný a navštívilo jej přibližně 800 lidí. Zóna A uvádí koncert Slobodné Európy 24. 2. 1990 v DK Vajnorská, ale zatím není nezávisle doloženo, že právě tato akce byla oním vyprodaným bratislavským koncertem. Vazbu ponechat jako hypotézu, ne jako potvrzený údaj eventu.
+
+### Zdroje a jazykové hledání
+- Slovensky: oficiální biografie a archiv sestav Slobodné Európy; Bandzone biografie; Denník N; archiv Zóny A.
+- Česky: akademická práce k dějinám časopisu Rock & Pop (PDF, pasáž o přestěhování redakce a otevření klubu Bunkr); katalog živé kompilace Akce Punk; archiv České televize/ČT v záznamu pořadu z porevoluční Lucerny.
+- Zdroje:
+  - https://www.slobodnaeuropa.sk/biografia/
+  - https://www.slobodnaeuropa.cz/clenove-kapely/
+  - https://bandzone.cz/slobodnaeuropa?at=info&np=1
+  - https://dennikn.sk/600219/slobodna-europa-oslavi-25-rokov-pakarne-dozili-sme-zahrajeme-si-cely-tento-album/
+  - https://www.zonaa.sk/koncerty.html
+  - https://musicbase.net/akce-punk
+  - https://czechmusic.net/record.php?id=8080-Akce-punk
+  - https://dspace.cuni.cz/bitstream/handle/20.500.11956/99934/120299261.pdf?isAllowed=y&sequence=1#page=111
+  - https://www.hutka.cz/new/html/ctv.html
+- Německé a maďarské zdroje nebyly v této dávce znovu plošně prohledávány; bez nové zahraniční stopy by šlo o opakování již zaznamenaného negativního hledání.
+
+### Změny v datech
+- Profil Slobodná Európa 000507 doplněn o druhou koncertní sestavu 1991–1994 a hostujícího kytaristu Pata Atkinsona s výslovným omezením, že přesné období ani akce nejsou známy.
+- Source JSON profilu rozšířen o rozlišení tří pražských vzpomínkových akcí a upozornění, že „vyprodaná Lucerna“ z biografie není doložená jako Akce Punk 19. 4. 1990.
+- Žádný nový event, venue, band ani ID nebyly založeny. Indexy a counters zůstávají beze změny. Produkční data nebyla dotčena.
+
+### Další krok
+1. Identifikovat porevoluční společný koncert ve vyprodané Lucerně podle souběžného line-upu Pražský výběr, Dežo Ursiny, Plastic People a Lucie; ověřit, zda se konal v roce 1990 nebo 1991 a zda na něm Slobodná Európa skutečně vystoupila.
+2. Dohledat datum a program punkové akce v Bunkru pod Stalinovým pomníkem; nezaměňovat ji automaticky s otevřením klubu Bunkr 15. 10. 1990.
+3. Dohledat datum a celý line-up koncertu na Štvanici (Garáž, Plastic People, Psí vojáci a Slobodná Európa).
+4. Najít konkrétní dobové koncerty Slobodné Európy v Čechách v letech 1990–1991 a případné další zastávky po vydání Pakárně; teprve poté rozvíjet další kapely a místa.
+5. U bratislavského vyprodaného koncertu s cca 800 lidmi ověřit, zda šlo o 24. 2. 1990 v DK Vajnorská, nebo o jinou akci.
