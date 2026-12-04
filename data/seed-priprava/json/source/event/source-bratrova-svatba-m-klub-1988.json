@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Rockové pódium – Bratrova Svatba",
+  "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1988_03_ocr.pdf",
+  "domain": "files.scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobový fanzin popisuje 3. 3. Rockové pódium v M-klubu ve Valašském Meziříčí; Bratrova Svatba z Frýdku-Místku byla jedinou přespolní kapelou.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000260",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000209",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000089",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
