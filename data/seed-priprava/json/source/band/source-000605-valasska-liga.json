@@ -1,0 +1,37 @@
+{
+  "type": "band",
+  "title": "Valašská liga",
+  "reliability": "secondary",
+  "note": "Profil Valašská liga byl doplněn v souvislosti s festivalem Live in Bzenec 29. 6. 1991.",
+  "sources": [
+    {
+      "url": "https://www.projektpunk.cz/online/Valasska-liga",
+      "note": "Encyklopedie uvádí aktivitu 1989–1994, Valašské Meziříčí a dochované nahrávky."
+    },
+    {
+      "url": "https://w.czechmusic.net/band.php?id=2069-Valasska-liga",
+      "note": "Profil potvrzuje punk/Oi! zaměření, původ a zakladatele Romana Morocze."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000605",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000484",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
