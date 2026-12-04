@@ -4,6 +4,16 @@ Aktualizováno: 2026-12-04
 
 ## Pracovní stav
 
+## Povinné zahraniční zdroje pro historické záznamy
+
+Od nového pokynu uživatele platí pro všechny záznamy do 31. 12. 1990:
+- Vedle českých a slovenských pramenů povinně hledat i v zahraničních zdrojích a relevantních jazycích. Platí to i pro koncerty na území ČR/SR a pro profily českých/slovenských kapel.
+- Podle vazeb a geografie prověřovat zejména německé, polské, maďarské a další sousední/regionální archivy; u zahraničních turné také jazyk cílové země.
+- Zahraniční prameny hledat v archivech klubů a festivalů, dobovém tisku, fanzinech, plakátech, discografiích, koncertních databázích a vzpomínkách účinkujících.
+- Zahraniční kapely a místa zapisovat pouze při přímé vazbě na českou/slovenskou kapelu nebo akci v této síti. Samotné zahraniční hledání ale slouží i ke křížovému ověření domácích záznamů.
+- U každé historické větve zaznamenat použité jazyky a konkrétní zahraniční URL; pokud se relevantní zahraniční stopu nepodaří najít, zapsat, co a kde bylo hledáno. Neověřená data nedoplňovat odhadem.
+
+
 - Rešerše byla zahájena znovu od nuly; starší neověřené výsledky se nepovažují za hotová data.
 - Aktivní výzkumný kořen podle posledního pokynu: Hrdinové nové fronty (HNF), Jihlava, 1985–1988.
 - Starší dokončená větev S.P.S. → turné „Jsme v hajzlu 2022“ zůstává v checkpointu zachována jako samostatná větev; aktuální výzkum pokračuje HNF.
