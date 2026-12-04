@@ -635,3 +635,13 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 ### Čítače a pokračování
 - Čítače po této dávce: kapely 208, místa 86, akce 176, turné 1.
 - Další krok: rozšířit koncertní síť Orchestru Bissext, W.C. Bandu, Závodničky 5, Našrotu, Helmutovy stříkačky, Čerstvě natřeno a dalších jihlavských a východočeských kapel; dohledat úplné line-upy, další koncerty a místa do konce roku 1990.
+
+
+## Pokračování větve MCH Band → Šanov 1 (4. 12. 2026)
+
+- Opraven event `000162`: soukromá kulturní akce Jazzové sekce dne 11. 7. 1987 se konala v **Křižánkách na Českomoravské vrchovině**, nikoli na neurčeném místě Moravy. Fotografický archiv MCH Bandu lokalitu výslovně uvádí. Přidáno místo `000087` (bez domýšlení konkrétní budovy) a vazba `000162 → 000087`.
+- Přidán event `000177`: MCH Band – Trenčín, 5. 9. 1987. Archiv uvádí datum a město, nikoli klub; venue zůstává prázdné.
+- Přidán event `000178`: Festival Niezależnej Kultury Czeskiej i Słowackiej, Wrocław, 5. 11. 1989. MCH Band zde vystoupil se Šanovem 1; společné vystoupení potvrzuje fotografický archiv MCH i profil MCH Bandu v ČT. Šanov 1 je existující profil `000046`, nový profil se nevytvářel.
+- Event `000178` je uložen v polské větvi `event/pl/1989/11/` a indexován v `indexe_pl_1989.json`. Sál vysoké školy uměleckoprůmyslové je zachycen v názvu místa, ale přesná budova/adresa zůstává neověřená.
+- Čítače po opravě a nové dávce: kapely 208, místa 87, akce 178, turné 1. Produkční import zůstává vypnutý.
+- Otevřená otázka: MCH Band archiv uvádí 3. 10. 1987 soukromý koncert v Heřmanově Městci, zatímco HNF/Naše žití a další dokumentace spojují tentýž den s akcí ve Stojicích. Záznam `000141` zůstává jediný, s oběma lokalizačními stopami; bez dalšího důkazu se nedělí na dvě akce.
