@@ -1,0 +1,78 @@
+{
+  "type": "event",
+  "title": "Zóna A + hosté – Drahovce, březen 1988",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv Zóny A uvádí „??.03.1988 | Drahovce, Dom kultúry [ + Krach, Bez ladu a skladu, Slniečko, Karpatské chrbáty ]“. Přesný den a pořadí kapel nejsou uvedeny; datum zůstává na úrovni měsíce.",
+  "sources": [
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Primární archiv Zóny A: březen 1988, Drahovce, Dom kultúry, Krach, Bez ladu a skladu, Slniečko, Karpatské chrbáty."
+    },
+    {
+      "url": "https://www.chvm.sk/karpatske-chrbaty/",
+      "note": "Oficiální profil Karpatských chrbátů: vznik, historie a diskografie."
+    },
+    {
+      "url": "https://www.csmusic.cz/skup-389-slniecko",
+      "note": "Profil Slniečka: vznik, aliasy, žánry a diskografie."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000436",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000132",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000056",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000478",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000482",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000538",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000539",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
