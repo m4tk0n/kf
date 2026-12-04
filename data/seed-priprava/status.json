@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 352,
+    "bands": 356,
     "venues": 105,
     "events": 361,
     "tours": 3
   },
-  "open": "Pokračovat po DIY fanzinových reportech 1991–1994: rozlišit Maelstorm, dohledat chybějící prostory a line-upy, dále procházet Malárie, Mentally Parasites Journal a zahraniční fanziny pro české/slovenské kapely na turné v zahraničí.",
+  "open": "Pokračovat po DIY fanzinových reportech 1991–1994: ověřit Maelstorm, Force Fed a další nejasné identity; doplnit domácí kapely a kompletní line-upy reportů; ověřovat zahraniční prameny pro CZ/SK kapely na cestách.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -143,6 +143,9 @@
     "Kontrola zápisu: poslední přidělená ID band 000343, venue 000105, event 000356, tour 000003. Produkční import zůstává vypnutý.",
     "2026-12-04: Přidány profily Assassins of God (000344), Trottel (000345), Smelly Gambas (000346), Can't Decide (000347), Force Fed (000348), AHC (000349), Into Another (000350), Life... But How to Live It? (000351) a Farside (000352), včetně samostatných source JSON a indexů.",
     "2026-12-04: Přidáno šest koncertů z archivu DIY fanzinů: Olomouc 12. 5. 1991 (000357), Brno 18. 6. 1991 (000358), Košice 28. 6. 1991 (000359), Praha 11. 9. 1991 (000360), Praha 27. 11. 1991 (000361) a Praha 7. 1. 1993 (000362). Maelstorm zůstává jako účinkující bez band_id kvůli nevyřešené identitě.",
-    "Kontrola po dávce: poslední přidělená ID band 000352, venue 000105, event 000362, tour 000003. Produkční import zůstává vypnutý."
+    "Kontrola po dávce: poslední přidělená ID band 000352, venue 000105, event 000362, tour 000003. Produkční import zůstává vypnutý.",
+    "2026-12-04: Přidány další čtyři profily z československých fanzinových zmínek: The Ex (000353), Fugazi (000354), Victims Family (000355) a Rollins Band (000356). Zahraniční eventy bez CZ/SK účinkujících zatím nebyly vytvořeny.",
+    "2026-12-04: Sjednoceny názvy souborů eventů 000331–000362 bez měst v názvu souboru; title u 000331–000336 sjednocen na Punishment Park. Aktualizovány indexy a ověřena jejich konzistence.",
+    "Kontrola po dávce: poslední přidělená ID band 000356, venue 000105, event 000362, tour 000003. Produkční import zůstává vypnutý."
   ]
 }
