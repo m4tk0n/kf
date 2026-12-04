@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "Koncert severomoravských kapel",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_08_ocr.pdf#page=3",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Reportáž „Na Moravě to šlape“ ve Voknovinách 1988 uvádí datum 7. května a sál vesnické hospody nedaleko Frýdku-Místku. Rok 1988 je odvozen z kontextu čísla Voknovin vydaného v roce 1988; samotný odstavec rok neopakuje. Vystoupily IQ:60, Bratrova Svatba a Rozžhavený žhavý žár (RŽŽ). Přesná obec, název hospody a adresa nejsou uvedeny; city a venue proto zůstávají null.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000479",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000242",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000209",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000591",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
