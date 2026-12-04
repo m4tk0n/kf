@@ -2689,3 +2689,27 @@ Další krok:
 1. Pokračovat v extrakci jednotlivých OCR čísel **Schrott Magazinu**: nejprve položky „Punk HNF“, „Co nového u hrdinů“, „K jihlavské situaci“ a „Reportáž“; z každé vytěžit jména, koncerty, data, místa, osoby a další samizdaty.
 2. Prověřit další koncerty HNF po programu *Obyčejní hrdinové* v zahraničních i domácích archivech; používat češtinu, slovenštinu, angličtinu, němčinu, polštinu, ruštinu, španělštinu a další jazyky podle stop.
 3. Pokračovat hloubkou tří hran; nepřidávat neověřená data, neztotožňovat osoby jen podle přezdívek a neimportovat do produkce.
+
+
+## Sado-Maso 7½ – Jarocin 1985 a české kapely (2026-12-04)
+
+- Do **indexf.json** přidáno periodikum **Sado-Maso**: Praha, 1983–1986, osm čísel, vydavatel Lubomír Drožď / Čaroděj OZ. Poslední číslo 7½ vyšlo na jaře 1986; obsahuje punkovou přílohu „10 let punku“ a reportáž „Popis jednoho festivalu aneb K bratrům přes dráty“.
+- Reportáž je primární pramen k účasti českých kapel na polském festivalu **Festiwal Muzyków Rockowych – Jarocin 1985**. Jmenuje **F.P.B.** na amfiteátrové scéně a pražský **Precedens** na hlavním stadionu.
+- Polská odborná studie a dobový přehled Gazeta Jarocińska potvrzují termín **13.–17. 8. 1985** a dvě festivalové scény: amfiteátr a stadion. Nový event **000431** je propojen s profily F.P.B. **000156** a Precedens **000238**.
+- Nová místa: **000130 – Stadion Miejski Jarocin**, ul. Sportowa 6, a **000131 – Amfiteatr w Jarocinie**, Park Radolińskich. Event má primární venue 000130 a pole venue_ids propojuje obě scény.
+- Reportáž končí datací „Jan.85“, která je v rozporu s doloženým srpnovým termínem festivalu. Rozpor zůstává výslovně zaznamenán; termín akce se opírá o polské odborné a dobové zdroje.
+- Další polské a zahraniční kapely vypsané v reportáži jsou zatím pouze v lineup_note; budou profilovány jen po ověření identity a přímé vazby na českou/slovenskou scénu.
+
+## 10 let punku – 4. 10. 1986, místo zatím neznámé (2026-12-04)
+
+- K eventu **000273** přidán samostatný source dossier. Text HNF zveřejněný na Punk.cz potvrzuje, že 4. 10. 1986 kapela naposledy uvedla program *Válka* na akci k desátému výročí punku.
+- Z koncertu vznikly dva patnáctiminutové filmy, diapozitivy a fotografie ve spolupráci se spřátelenou jihlavskou skupinou **Závodnička 5 (000188)**. Závodnička 5 zde není účinkující kapela.
+- Text výslovně uvádí, že obsáhlejší reportáž o akci vyšla v **5. čísle Punk Maglajzu**. Do indexu Punk Maglajz doplněna vazba na event 000273.
+- **Místo konání se nepodařilo potvrdit.** Neodvozovat Jihlavu ani konkrétní sál pouze z původu HNF a Závodničky 5. K určení místa je třeba získat nebo dohledat Punk Maglajz č. 5.
+
+### Další postup
+
+1. Získat a vytěžit **Punk Maglajz č. 5**; prioritně zjistit místo akce 10 let punku 4. 10. 1986 a další účinkující/osoby.
+2. Pokračovat po jednotlivých OCR položkách **Schrott Magazinu** („Punk HNF“, „Co nového u hrdinů“, „K jihlavské situaci“, „Reportáž“) a vytěžit koncerty, místa, osoby a další samizdaty.
+3. Rozšířit Jarocin 1985 o další polské a zahraniční účinkující jen tehdy, když bude doložena jejich identita a přímá vazba na českou/slovenskou kapelu; zahraniční kapely dále nerekurzovat.
+4. Zachovat hloubku tří hran, nehádat chybějící data a neimportovat do produkce.
