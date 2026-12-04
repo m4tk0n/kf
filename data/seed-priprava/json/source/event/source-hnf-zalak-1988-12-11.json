@@ -1,0 +1,56 @@
+{
+  "type": "event",
+  "title": "HNF – Masomlejn – Buřinky II",
+  "url": "https://patriotzpravy.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti",
+  "domain": "patriotzpravy.cz",
+  "reliability": "primary_secondary",
+  "note": "Článek uvádí přesné datum 11. 12. 1988, místo Žalák a všechny tři účinkující: HNF, Masomlejn a Buřinky II; popisuje derniéru HNF a debut Buřinek II. Potvrzuje, že Buřinky II debutovaly v Žaláku v prosinci 1988 jako předkapela Masomlejnu a HNF; popisuje přejmenování z Knedlíku vzor 58. Profil Masomlejnu a jeho historické koncertní působení. Historie HNF a konec původní sestavy v prosinci 1988.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000139",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000067",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000180",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000181",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
