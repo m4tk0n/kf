@@ -1797,3 +1797,36 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Jazzbulletin byl přejmenován a oddělen od situačních zpráv.
 - U ověřených titulů pokračovat vytěžováním konkrétních digitalizovaných čísel: nejprve Punk Maglajz a Schrott Magazin. Zaznamenávat pouze výslovně identifikované kapely, koncerty, festivaly a místa; nejasné OCR varianty ponechat jako nevyřešené, dokud je nepotvrdí další pramen.
 - Zápisy jsou pouze ve staging rejstříku a checkpointu. Produkční import nebyl proveden.
+
+## Doplnění fanzinové větve – OCR a bibliografická identifikace (2026-12-04)
+
+### Schrott Magazin / Biafra – rozlišení osoby a vydavatelského označení
+- Scriptum přímo uvádí, že Schrott Magazin vydávala v Jihlavě v letech 1987–1988 skupina mladých autorů a undergroundových nadšenců „pod názvem Biafra“. Jde tedy o označení vydavatelského kolektivu; nelze bez dalšího důkazu tvrdit, že kolektiv tvořil pouze Petr Štěpán.
+- ČT Bigbít nezávisle potvrzuje, že Petr „Biafra“ Štěpán byl frontman HNF a že HNF vydávali Punkmaglajz a později Schrott Magazin. To dokládá jeho osobní přezdívku i vazbu HNF na oba časopisy, nikoli úplné personální složení kolektivu Biafra.
+- Scriptum zpřístupňuje sedm OCR položek: „Punk HNF“, „Punk magazin“, „Co nového u hrdinů“, „Damned“, „K jihlavské situaci“, „Reportáž“ a „Sněhurka a 7 malých skins“. Jejich obsah je třeba vytěžit jednotlivě; názvy samy o sobě nejsou dokladem koncertu ani konkrétní sestavy.
+- Zdroje: https://scriptum.cz/cs/periodika/schrott ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/
+
+### Lysohlav – bibliografické a OCR stopy
+- Scriptum uvádí Jihlavu, vydávání 1988–1990(?) a přibližně dvě čísla ročně. Posset eviduje nejméně dvě čísla, neúplné datování a nejisté pokračování 1989?; katalog výstavy Vzdor vymezuje 1988–1989. Pro rejstřík ponecháno konzervativní období 1988–1989, rozpor/nejistotu zachovat v poznámce.
+- OCR čísla lysohlav_1988_02_ocr.pdf obsahuje zmínky o případu Ivana Polanského a Petra Cibulky. Jde o lidskoprávní/politickou stopu, nikoli o koncertní vazbu.
+- OCR čísla lysohlav_1989_04_ocr.pdf obsahuje prohlášení „My, nezávislá mládež Jihlavska…“ datované Jihlava 26. 11. 1989. Dále se objevuje zmínka o Zborné a výjezdu kapely na první koncert mimo okres do Přelouče. Bez úplného kontextu OCR není bezpečně identifikován název kapely, datum koncertu, pořadatel ani přesné místo; nevytvářet zatím event ani venue.
+- Zdroje: https://scriptum.cz/cs/periodika/lysohlav ; https://files.scriptum.cz/scriptum/lysohlav/lysohlav_1988_02_ocr.pdf ; https://files.scriptum.cz/scriptum/lysohlav/lysohlav_1989_04_ocr.pdf ; https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf ; https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf
+
+### In Flagranti – rozsah a obsah dochovaných čísel
+- Katalog Moravské zemské knihovny uvádí Bratislavu a období 1987–1991. ČT Bigbít potvrzuje vazbu na okruh Zóny A a Petera „Koňýka“ Schredla; autor blogového přehledu Muzika-Komunika výslovně uvádí, že zin dělal zpěvák Zóny A Koňýk.
+- Popisy dochovaných skenů na Muzika-Komunika: č. 11 obsahuje „Horiaca Bratislava“ a recenze koncertů punkových kapel z roku 1989; ve výňatku jsou jmenováni Anesthézia, Lord Alex a Kosa z nosa a texty o Toten Hosen, 4 Skins a Cro-Mags. Č. 12 uvádí koncert Punk Eden a jména Lord Alex, Mladé rozlety, UK Subs a Cure; bez úplného kontextu se tyto zmínky nesmějí převést na line-up jedné akce. Č. 13 z března 1990 popisuje rozdělení Zóny A a vznik Slobodnej Európy.
+- Z těchto popisů vznikají kandidáti na samostatné historické profily kapel, nikoli automaticky koncertní eventy. Konkrétní koncerty a jejich účastníky je nutné ověřit přímo v obsahu skenů nebo dalším dobovém prameni.
+- Zdroje: https://www.mzk.cz/sites/mzk.cz/files/souboryMZK/samizdat_katalog_online.pdf ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/punk-hardcore/clanky/196-samizdaty-a-nahravky-druha-polovina-80-let/ ; https://muzika-komunika.blogspot.com/2010/08/
+
+### Attack – bibliografické zpřesnění
+- Attack byl pražský punkový fanzin, bibliograficky doložený ve dvou číslech. Katalog MZK uvádí rok 1988, dvě čísla a jména Josefa Maracziho a Václava Žufana; další soupis uvádí redaktora „Pepíno“ a datum 23. 3. 1988. ČT Bigbít označuje Václava Žufana a Pepina Maracziho za zakladatele.
+- V rejstříku je období nastaveno na 1988–1989 podle bibliografických záznamů čísel; přesná datace druhého čísla zůstává mezi sekundárními záznamy nejednotná.
+- Zdroje: https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf ; https://files.scriptum.cz/scriptum/acta/acta-5-8_1988_ocr.pdf ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/punk-hardcore/clanky/196-samizdaty-a-nahravky-druha-polovina-80-let/
+
+### Další krok
+1. Vytěžit OCR položky Schrott Magazinu jednu po druhé a vyhledat konkrétní kapely, koncertní reportáže, místa a data; zachovat původní znění a OCR nejistoty.
+2. Získat plný kontext obou OCR čísel Lysohlavu, zejména věty o Zborné a Přelouči; teprve poté identifikovat kapelu a případnou akci.
+3. U In Flagranti rozlišit obsah čísel 11, 12 a 13: jednotlivé recenze koncertů, samostatné články a pouhé zmínky o zahraničních kapelách.
+4. U Attacku dohledat plné skeny obou čísel a ověřit rozhovor s HNF i případné koncertní reportáže.
+
+Žádné nové band, venue ani event entity nebyly touto bibliografickou aktualizací založeny; produkční data nebyla změněna.
