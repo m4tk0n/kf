@@ -396,3 +396,22 @@ Aktualizováno: 2026-12-04
 3. Totální nasazení → Šukec (2005–2008) → S.N.A.D. (návrat 2009).
 4. Vnitřní Faktor → Kladenské koncerty, Ewol Punk Fest, spoluúčinkující.
 5. Volant → Peshata / Totální nasazení / N.V.Ú. / Tleskač a jejich koncertní místa.
+
+
+## Datová dávka – Turné Jsme v hajzlu 2022
+
+- Vytvořen skutečný JSON záznam turné ID 000001: `json/tour/000001_turne-jsme-v-hajzlu-2022.json`.
+- Založen profil S.P.S. ID 000001 a S.N.A.D. ID 000002.
+- Založeno 14 samostatných zastávek turné, ID 000001–000014, včetně jediné slovenské zastávky Bratislava – Randal Club.
+- Založeno 14 profilů míst, ID 000001–000014; adresy a kontakty zůstávají null, dokud nebudou samostatně ověřeny.
+- Založeny indexy kapel, míst, koncertů podle země a turné; doplněny `counters.json` a `status.json` v kořeni pracovních dat.
+- Zapsány zdrojové záznamy: oficiální archiv S.P.S., místní archiv Plzeňská hudba a profil S.P.S.
+- Každá zastávka je propojena přes `tour_id` s turné a přes `venue_id` s místem; lineup každé zastávky obsahuje S.P.S. Plzeňská zastávka navíc propojuje S.N.A.D. a S.P.S.
+- Primární zdroj turné: https://sps.litvinoff.cz/_novinky.html — 7 říjnových a 7 listopadových/prosincových zastávek; zpráva z 15. 12. 2022 potvrzuje celkový počet 14 koncertů.
+- Plzeň 14. 10. 2022: https://plzenskahudba.cz/mista.php?detail=14 potvrzuje S.N.A.D., S.P.S., Bílej Medvěd a začátek ve 20:00; https://www.plzenskekapely.cz/fr/jsme-v-hajzlu-tour-sps-snad-bilej-medved-10-2022 potvrzuje S.N.A.D. jako předkapelu.
+- Rozpor v sekundárních databázích: Darkzin u Plzně uvádí Klub Watt, zatímco oficiální archiv S.P.S. a lokální archiv Plzeňská hudba potvrzují Bílej Medvěd. V záznamu je proto Bílej Medvěd.
+- Další rekurze: od S.N.A.D. projít doložené koncerty, členy a návazné kapely; od S.P.S. procházet další koncertní archiv 2022 a festivalové vazby. Pokračovat bez pevného limitu hran, pokud každá hrana má ověřitelný zdroj.
+
+## Důležité provozní zjištění
+
+- `install/seed_research/README.md` je dostupný a byl načten. Odkazuje na `data/seed-priprava/README.md`, `RESEARCH.md` a `status.json`; první dva dokumenty v aktuální větvi repozitáře chybějí. `status.json` a `counters.json` byly nyní založeny. Datová struktura se proto řídí existujícími JSON příklady a metodikou v install README; chybějící dokumentaci je nutné doplnit po ověření všech očekávaných polí.
