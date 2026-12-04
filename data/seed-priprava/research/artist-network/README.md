@@ -645,3 +645,13 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Event `000178` je uložen v polské větvi `event/pl/1989/11/` a indexován v `indexe_pl_1989.json`. Sál vysoké školy uměleckoprůmyslové je zachycen v názvu místa, ale přesná budova/adresa zůstává neověřená.
 - Čítače po opravě a nové dávce: kapely 208, místa 87, akce 178, turné 1. Produkční import zůstává vypnutý.
 - Otevřená otázka: MCH Band archiv uvádí 3. 10. 1987 soukromý koncert v Heřmanově Městci, zatímco HNF/Naše žití a další dokumentace spojují tentýž den s akcí ve Stojicích. Záznam `000141` zůstává jediný, s oběma lokalizačními stopami; bez dalšího důkazu se nedělí na dvě akce.
+
+
+## MCH Band – rozšíření koncertní sítě za rok 1989 (4. 12. 2026)
+
+- Oficiální archiv MCH Bandu byl zpracován pro celý rok 1989. Přidány eventy `000179` až `000202` (24 záznamů): Koncert pro Arménii (14. 1.), Futurum (17. 3.), Lucerna – přehlídka rockových skupin (14. 5.), Žďár nad Orlicí (26. 5.), Klub Delta (1. 6.), M-klub Kopřivnice (2. 6.), Open Air Festival Dolní Lhota u Ostravy (3. 6.), Valašský špalíček (23. 6.), S-klub Olomouc (25. 6.), Rock klub Litvínov (29. 6.), Letní scéna Žofín (20. 7.), VŠ klub Kounicovy koleje (27. 7.), Letní scéna Výstaviště (22. 8.), Klub Delta (31. 8.), Festival Boskovice (2. 9.), Litoměřický kořen (9. 9.), Open Air Festival Chvaletice (30. 9.), Klub Delta (14. 10.), Mladá garda Bratislava (20. 10.), Divadelní klub Kolín (21. 10.), Musilka Brno (30. 10.), Lucerna (3. 11.), Plzeň – přehlídka rockových skupin (15. 11.) a Permutant ’89 v Kodani (2. 12.).
+- Záznamy mají každý samostatný source JSON a jsou indexovány v `indexe_cz_1989.json`, `indexe_sk_1989.json` a `indexe_dk_1989.json`. U míst, kde archiv uvádí pouze město nebo neurčitý název, zůstává `venue_id` prázdné; nedoplňují se odhadem.
+- Nová přímá punková vazba: MCH Band – Buřinky II. ČT Bigbít uvádí, že druhý koncert Buřinek II proběhl na jaře 1989 v Dolní Lhotě společně s MCH Bandem. MCH archiv uvádí Open Air Festival v Dolní Lhotě dne 3. 6. 1989. V eventu `000185` je proto Buřinky II uvedeno jako ne zcela potvrzená účast – shoduje se místo i období, ale ČT neuvádí přesný den.
+- Propojení MCH Bandu s Buřinkami II rozšiřuje větev původního HNF koncertu v Žaláku, kde Buřinky II debutovaly jako předkapela HNF a Masomlejnu. Nejde o nový profil; Buřinky II již mají ID `000181`.
+- Čítač akcí po dávce: `202`. Čítače kapel a míst se neměnily (208 / 87). Produkční import zůstává vypnutý.
+- Další krok: zpracovat MCH Band 1990 z téhož oficiálního archivu, ověřit úplnou sestavu Buřinek II a další punkové účastníky akcí; potom rozšířit síť Šanov 1, Našrot, Závodnička 5 a kapel z HNF Rockfestů.
