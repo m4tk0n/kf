@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "V noci a Garáž – Mariánské Údolí, 21. 9. 1985",
+  "url": "https://vnor76.wixsite.com/vnor/vnoci",
+  "domain": "vnor76.wixsite.com",
+  "reliability": "primary",
+  "note": "Archiv Jazzklubu uvádí V noci jako předkapelu Garáže; datum 21. 9. 1985 potvrzuje samostatná stránka Garáže.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000504",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000642",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000548",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000153",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
