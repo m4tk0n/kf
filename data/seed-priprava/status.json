@@ -8,7 +8,7 @@
     "events": 405,
     "tours": 3
   },
-  "open": "Pokračovat v československých fanzinech a dobových reportážích 1987–1989. U Voknovin č. 4/1988 rozlišit jednotlivé Třanovice (usedlost vs. kulturní dům), ověřit rok a rozdělení line-upů; potom vytěžit Attack č. 1 a 2/1988–1989, Schrott Magazin/Biafra, Hadr, In Flagranti a brněnský Šot. Zprávy o kapelách zapisovat do profilů; koncertní eventy vytvářet až po ověření data a místa.",
+  "open": "Další krok: systematicky projít Attack č. 1/1988 a č. 2/1988–1989 po jednotlivých článcích a vytěžit kapely, koncerty, místa a osobní vazby. Poté pokračovat ve Voknovinách č. 4–6/1988 a rozlišit jednotlivé Třanovice (zemědělská usedlost vs. kulturní dům); následně Schrott Magazin/Biafra, Hadr, In Flagranti a Šot. Nezakládat koncertní eventy, dokud není jisté, které line-upy patří ke kterému ročníku.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -179,6 +179,7 @@
     "2026-12-04: Kontrola úplného Git tree po konsolidaci: 456 unikátních kapel, 118 míst, 405 unikátních eventů a 3 turné; v adresářích band/venue/event/tour nezůstaly duplicitní entity ID.",
     "2026-12-04: Opraveny kolize ID z průběžného výzkumu. No a Čo, Hudba Hromadného Ničenia, Tesne Pred Koncertom a Concrete Sox přesunuty na unikátní ID 000441, 000442, 000443 a 000452; profily 000438–000440 a 000326 zůstaly zachovány pro M.V.D., Dropdead, Juggling Jugulars a Mrtvou Budoucnost. HUP 000427 zařazen do SK/Žilina.",
     "2026-12-04: Deduplikovány koncerty 1993: Košice 13. 6. sloučen do eventu 000310, Košice 18. 6. do 000315 a Dolní Lutyně 19. 7. do 000311 (doplněn No More s otevřenou identitou). Eventy 000406, 000408 a 000409 byly odstraněny jako duplicitní; ID se znovu nepoužijí. Košice 4. 3. 1993 je event 000407.",
-    "Z Voknovin č. 4/1988 (OCR) vytěženy kapely a vazby z reportáže „Severní Morava taky žije“. Založeny profily Brachyblast (000458), Adolf Morgenstern (000459), PbK I. (000460) a PBK Blues (000461); existující profily Naše žití visí na vlásku, Nátěrová hmota, Stará dobrá ruční práce, Radegast, IQ:60 a Druhá směna v kovošrotu doplněny o dobový zdroj. Třanovice zatím bez nového eventu: OCR naznačuje více ročníků/koncertů a nejednoznačné rozdělení line-upů; nutné nejprve rozlišit zemědělskou usedlost a pozdější kulturní dům."
+    "Z Voknovin č. 4/1988 (OCR) vytěženy kapely a vazby z reportáže „Severní Morava taky žije“. Založeny profily Brachyblast (000458), Adolf Morgenstern (000459), PbK I. (000460) a PBK Blues (000461); existující profily Naše žití visí na vlásku, Nátěrová hmota, Stará dobrá ruční práce, Radegast, IQ:60 a Druhá směna v kovošrotu doplněny o dobový zdroj. Třanovice zatím bez nového eventu: OCR naznačuje více ročníků/koncertů a nejednoznačné rozdělení line-upů; nutné nejprve rozlišit zemědělskou usedlost a pozdější kulturní dům.",
+    "Propojeny další fanzinové prameny s profily kapel: HNF – Punk Maglajz (1985–1987), Schrott Magazin/Biafra (Jihlava 1987–1988) a Attack (od 1988); Zóna A – In Flagranti (Bratislava od 1987); PBK Blues – havířovský Hadr (první číslo 1987). Šot (Brno, od října 1988) identifikován jako samostatný hudební fanzin Luboše Vlacha, který se později posunul k punku a hardcore."
   ]
 }
