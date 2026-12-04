@@ -4,7 +4,7 @@
   "url": "https://www.projektpunk.cz/online/Suicidal-commando",
   "domain": "projektpunk.cz",
   "reliability": "secondary",
-  "note": "Profil 1987–1988, Praha, dochované nahrávky a tracklisty. Veřejný debut v červenci 1987 v Jahodnici, žánrové zařazení metalcore punk a sestava Johny Chaos, Janid, Dan Jahoda. Vznik projektu z okruhu P.S. a vazba Johnyho a Wonida na Suicidal Commando.",
+  "note": "Profil 1987–1988, Praha. Zpřesněn veřejný debut na 31. 7. 1987 v Jahodnici podle citace Attacku č. 2; rané označení A.W.B.; později doložená trojice Jukl/Cvach/Malaniuk; přibližně deset koncertů, převážně s P.S. a Kritickou situací; poslední vystoupení v červenci 1988 v Praze-Řepích; demo Made in Perestroika nahrané v září 1988 v Kouřimi.",
   "links": [
     {
       "entity_type": "band",
@@ -47,6 +47,16 @@
       "fields": [
         "title",
         "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000468",
+      "fields": [
+        "title",
+        "date",
+        "city",
         "lineup"
       ]
     }
