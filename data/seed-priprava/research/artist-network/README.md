@@ -449,3 +449,45 @@ Aktualizováno: 2026-12-04
 - Všechny nové koncerty mají obousměrné vazby kapely–akce a akce–místo; každá nová kapela má vlastní profil a zdroje. Neověřené údaje (např. přesná adresa nebo rok založení) zůstávají prázdné.
 - Stav pracovních dat: **155 kapel/aktů, 50 míst, 107 akcí a 1 turné**. Čítač akcí pokračuje hodnotou 000108.
 - Produkční databáze nebyla dotčena.
+
+## Nová výzkumná větev – Hrdinové nové fronty (HNF), 4. 12. 2026
+
+### Založený profil
+- Kapela: **Hrdinové nové fronty (HNF)**, ID `000175`.
+- Soubor: `json/band/cz/h/000175_hnf.json`.
+- Zdrojový záznam: `json/source/band/source-hnf-profile.json`.
+- Jihlava, Československo; vznik na sklonku roku 1985; původní činnost 1985–1988.
+- Původní sestava: Petr „Biafra“ Štěpán (kytara, zpěv), Pavel „Naci“ Štěpán (bicí), Leoš „Kosťa“ Kostelecký (baskytara).
+- Předchůdci: Admirál Bob (Petr Štěpán) a Sidol (Pavel Štěpán, Leoš Kostelecký).
+- V září 1985 jednorázově vystoupili jako Vylízaný palice; následně přijali název HNF.
+- Po rozpadu bratři Štěpánovi založili XIII. století. Pozdější návrat HNF po roce 2020 je nutné vést odděleně od původní sestavy.
+- Diskografie v profilu vychází z ČT Bigbít, CzechMusic, PHR Records a Projekt Punk; každá položka má rok a formát, pokud je doložen.
+
+### Ověřené zdroje
+- https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ — vznik, sestava, Jihlava, předchůdci, Vylízaný palice a raná koncertní historie.
+- https://www.pametnaroda.cz/cs/stepan-pavel-20170216-0 — pamětnické svědectví Pavla Štěpána o Sidolu, improvizovaném vystoupení a vzniku HNF.
+- https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/?newwindow=true — podrobná historie Sidolu, Vylízaný palice a HNF.
+- https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty — časová osa členů a diskografie.
+- https://phr.cz/hnf.htm — působení 1985–1988 a archivní vydání.
+- https://projektpunk.cz/online/Hrdinove-nove-fronty/8-Nova-drakulomania — nahrávka Nová drákulománia 1988, sestava a tracklist.
+- https://bandzone.cz/hnf — doplňkový profil kapely.
+- https://www.hudebniknihovna.cz/to-svet-se-posral-hrdinove-nove-fronty-jsou-stale-aktualni-.html — poslední koncert v Ostravě 1988 a archivní záznam.
+
+### Oprava časového zadání a koncertní otázka
+- Koncert HNF v roce 1984 není možný: více nezávislých zdrojů klade vznik kapely do roku 1985.
+- Nezaměňovat HNF s jejich předchůdci Sidol / Admirál Bob ani s jednorázovým projektem Vylízaný palice.
+- Henčovský koncert v roce 1985 patřil Vylízaným palicím, nikoli HNF pod jejich pozdějším názvem. Nezakládat jej jako koncert HNF.
+- Zatím nebyl vytvořen žádný koncertní záznam HNF: jednotlivé doložené koncerty musí být nejprve ověřeny datem, místem a line-upem. Zmínky o Zborné 1985, Rockfestu 1987/1988, Brně a Ostravě jsou výzkumné stopy, nikoli automaticky hotové eventy.
+
+### Otevřené otázky
+1. Ověřit přesný den a místo prvního koncertu HNF pod vlastním názvem v listopadu 1985.
+2. Dohledat úplný koncertní archiv 1985–1988 z dobových fanzinů, plakátů, nahrávek a svědectví.
+3. Prověřit koncertní záznam Zborná 1985 a oddělit jej od vystoupení Vylízaných palic.
+4. Dohledat přesná data vystoupení HNF na Rockfestu 1987 a Rockfestu 88.
+5. Ověřit přesné místo a datum koncertu v Brně uváděného jako Musilka / přednášková síň právnické fakulty.
+6. Zpracovat samostatné profily Sidol, Admirál Bob, Vylízaný palice a XIII. století; nepřenášet personální a koncertní vazby bez časového rozlišení.
+7. Prověřit obnovenou činnost HNF po roce 2020 jako samostatnou časovou etapu.
+
+### Další krok
+Pokračovat od HNF přes ověřené koncerty 1985–1988 a personální předchůdce. Každou novou kapelu a místo nejprve deduplikovat, vytvořit úplný profil a zdrojové záznamy; koncert založit pouze při doloženém datu a místě. Rekurzi držet do 3 hran od kořene. Produkční import je zakázán.
+
