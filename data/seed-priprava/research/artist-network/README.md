@@ -236,3 +236,53 @@ Aktualizováno: 2026-12-04
 3. Rozpracovat Falešný Obvinění a Wajgl, ale neslučovat Wajgi a Ďuďu bez důkazu.
 4. Dohledat konkrétní koncerty Bezstarost z let 2009–2015 včetně klubů, festivalů a spoluúčinkujících.
 5. Rozpracovat S.N.A.D. koncertní archiv podle let a propojit jej s Kladnem, Teplicemi, Pryskem a dalšími místy.
+
+
+## Rozšíření – křest alba Rumble Ansamble (2024)
+
+### Rumble Ansamble – „Anděl i ďábel mají číra“
+- Datum: pátek 2. 2. 2024.
+- Místo: Auto Da Fé, Kladno.
+- Událost: křest debutového alba Rumble Ansamble.
+- Účast kapel: Rumble Ansamble, Apple Juice a The Fialky.
+- iREPORT píše, že Apple Juice a The Fialky přijeli Rumble Ansamble pogratulovat; oficiální koncertní archiv The Fialky vede akci „Punk rock live!“ a uvádí Apple Juice a Rumble Ansamble.
+- Zdroje:
+  - https://www.ireport.cz/fotoreporty/rumble-ansamble-pokrtili-sve-album-gratulovat-prijeli-i-the-fialky
+  - https://thefialky.cz/odehrane-koncerty/
+  - https://www.darkzin.cz/kluby-cesko/auto-da-fe/
+- Adresa Auto Da Fé: Ocelárenská 1793, Kladno, Česko. Zdroj: https://www.firmy.cz/detail/13121928-auto-da-fe-music-pub-kladno.html
+- Zatím je bezpečné evidovat všechny tři kapely jako účastníky události; přesnou roli Apple Juice a The Fialky (samostatný set vs. hosté/přátelská účast) neupřesňovat nad rámec zdrojů.
+
+### Apple Juice – profil a návazné vazby
+- Pražská punkrocková kapela, veřejně deklarovaný vznik 2001; některé zdroje kladou počátky do 1999.
+- Založili ji muzikanti z Plexis: Dušan Lébl a Martin Švec; další raní členové zahrnovali Štěpána Svobodu, Pepana Říhu a Jiřího Štarhu.
+- Zdroje:
+  - https://bandzone.cz/applejuice
+  - https://www.czechmusic.net/band.php?id=1068-Apple-Juice&lang=CZ
+  - https://www.badysfest.cz/kapely/apple-juice
+- Vazba na Plexis je doložená přes zakladatele Dušana Lébla a Martina Švece.
+
+### Auto Da Fé – místo
+- Hudební klub v Kladně.
+- Adresa: Ocelárenská 1793, 272 01 Kladno, Česko.
+- Zdroje:
+  - https://www.firmy.cz/detail/13121928-auto-da-fe-music-pub-kladno.html
+  - https://www.kultura.cz/profile/15150-auto-da-fe
+- Propojení s Bezstarost: klub hostil 1. 2. 2013 křest alba „Tak tohle ne!“ a dema „A sme nahraný“; hosty byli Mad Pigs, Funkce Šroubu a Wajgl.
+- Propojení s Rumble Ansamble: 2. 2. 2024 křest alba „Anděl i ďábel mají číra“.
+
+### Větev Apple Juice → Plexis
+- Apple Juice založili Dušan Lébl a Martin Švec, kteří v té době působili v Plexis.
+- Plexis je přímou personální vazbou do další samostatné výzkumné větve.
+- Členství je časově omezené a musí být vedeno s roky; nepřenášet automaticky další členy Plexis do profilu Apple Juice.
+
+## Ověřené a rozpracované personální vazby – doplnění
+- Rumble Ansamble → křest alba v Auto Da Fé 2. 2. 2024 → Apple Juice + The Fialky.
+- Apple Juice → zakladatelé z Plexis (Dušan Lébl, Martin Švec).
+- Auto Da Fé → dřívější koncertní uzel Bezstarost (2013) a Rumble Ansamble (2024).
+
+## Další výzkumná větev
+- Pokračovat od Plexis přes Dušana Lébla a Martina Švece, ale u každé nové kapely ověřit konkrétní členství a roky.
+- Pokračovat od Wajgl přes členy Ďuďu, Vojtu a případné vazby na Reckless/Falešný Obvinění.
+- Pokračovat od Falešný Obvinění přes historické členy a koncertní archivy, zejména kladenská místa.
+- Pokračovat od S.N.A.D. přes koncertní archiv, zejména roky 2008–2016, a navazující festivaly.
