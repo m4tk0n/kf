@@ -1,0 +1,82 @@
+{
+  "type": "event",
+  "title": "Koncert",
+  "reliability": "secondary",
+  "note": "Voknoviny 1988, reportáž „Pogo – pogo“, popisují akci na samotě, kterou OCR přepisuje jako „Sokolník“, poblíž Plas. Nezávislé prameny identifikují lokalitu jako Sokolka u Plas. Reportáž uvádí Divizi-Teplice, Šanov II, Lanšbit-Sokolov, Znouzectnost a další nejmenované skupiny. Encyklopedie československé alternativní scény eviduje nahrávku Beatového družstva Sokolov „Live Sokolka“ jako pořízenou 16. 8. 1988 v Plasích na Sokolce. Datum 16. 8. 1988 je proto přiřazeno této srpnové akci; je odlišné od červencového minifestivalu Sokolka I (event 000482), který oficiální archiv Znouzectnosti datuje na 16. 7. 1988. Označení Šanov II ve Voknovinách je v rozporu s archivem ZNC a pořadatelem Sokolky I, kteří uvádějí Šanov 1; účast je připojena k profilu Šanov 1 s poznámkou o dobové variantě. Nejmenovaná kladenská skupina a kapela vedená Bumbrlíkem ze Sokolova zůstávají neidentifikované.",
+  "sources": [
+    {
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=8",
+      "note": "Voknoviny 1988, „Pogo – pogo“: Divize-Teplice, Šanov II, Lanšbit-Sokolov, Znouzectnost, nejmenovaná kladenská kapela a skupina vedená Bumbrlíkem ze Sokolova na akci poblíž Plas."
+    },
+    {
+      "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=43",
+      "note": "Encyklopedie uvádí nahrávku Beatového družstva Sokolov Live Sokolka, pořízenou live 16. srpna 1988 v Plasích na Sokolce."
+    },
+    {
+      "url": "https://rumzine.com/%E2%80%9E80%E2%80%B3-aneb-o-undergroundu-s-honzou-cholinskym-cast-6",
+      "note": "Organizátor potvrzuje samostatný minifestival Sokolka I v červenci 1988 a Sokolka II v roce 1989; tím pomáhá odlišit červencovou a srpnovou akci."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000483",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000149",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000454",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000144",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000594",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000046",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000595",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
