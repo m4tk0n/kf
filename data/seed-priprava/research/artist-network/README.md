@@ -1419,3 +1419,50 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 - DIY fanzinový archiv uvádí druhý koncert Punishment Park + Ostrov P v Nitře 19. 5. 1994.
 - Vlastní archiv norských Punishment Park však uvádí 19. 5. 1994 koncert v Berlíně.
 - Druhý nitraňský záznam proto zatím není vytvořen jako samostatný event a neslučuje se s berlínskou zastávkou. Je třeba dohledat původní plakát, report nebo jiný nezávislý zdroj; nelze vyloučit chybu data ani záměnu kapel stejného názvu.
+
+
+## Slovenská koncertní síť 1994 – Bratislava, Košice, Prešov a Nitra
+
+### Nové kapely
+- 000365 Testimony (SK, Bratislava) – death metal/thrash/crossover s hardcore vlivy; aktivní 1992–2000.
+- 000366 Antikapitál (SK, Bratislava) – anarchopunk/crust; aliasy Anticapital a Eva Braun podle rozhovoru s členy Rozporu.
+- 000367 Správny Smer (SK, Bratislava/Petržalka) – dvoučlenný HC/punk/mosh projekt.
+- 000368 System of Greed (SK, Bratislava) – crust/dis-punk z poloviny 90. let, ovlivněný Discharge.
+- 000369 New Kids on the Bollock (SK, Nitra) – melodic hardcore punk, doložené období 1988–1995 a demo 1994.
+- 000370 The People (SK, Prešov) – retro rock/beat, založeni 25. 11. 1993.
+- 000371 I.M.T. Smile (SK, Prešov) – rocková skupina založená 1992; rané názvy Epitath a Ruka.
+- 000372 Odber Krvi (SK, Stropkov) – punková skupina doložená v Prešově 25. 10. 1994.
+- 000373 Obliterate (SK, Košice) – death metal/grindcore, založeni 1992.
+- 000374 Trhlina (SK, částečný profil), 000375 Maelstorm (XX, částečný profil) a 000376 Jennet & Joe (XX, částečný profil) jsou zachováni jako samostatné identity s neznámými údaji, protože jejich názvy jsou uvedeny v koncertních pramenech, ale další identifikace zatím chybí.
+
+### Nová místa
+- 000107 Zelený dvor, Košice – squat a alternativní koncertní prostor.
+- 000108 PKO – Čierny orol, Prešov – sál pro křest dema The People.
+- 000109 Tatra klub, Nitra – koncertní prostor doložený v listopadu 1994.
+- Garáž/garáže v Bratislavě zůstávají bez venue ID, protože pramen neumožňuje bezpečně určit, zda jde o stejný prostor. Košické Átrium u eventu 000374 také zůstává bez venue ID kvůli rozporu v dataci provozu.
+
+### Nové eventy
+- 25. 5. 1994 – Bratislava, garáž: Testimony + Nonconformist + Selfish + Los Sommros + Chromatic Absurdity (000370).
+- 31. 8. 1994 – Bratislava, garáže: Antikapitál + Správny Smer + Trhlina + Chromatic Absurdity + Mentally Parasites (000371).
+- 17. 9. 1994 – Košice, Zelený dvor: Social Silence + Chromatic Absurdity + Antikapitál + Mentally Parasites + Obliterate (000372).
+- 25. 10. 1994 – Prešov, PKO – Čierny orol: The People + I.M.T. Smile + Odber Krvi (000373).
+- 29. 10. 1994 – Košice, Átrium: Kritická Situace + Clean Slate (000374); venue link zůstává otevřený.
+- 2. 11. 1994 – Nitra, Tatra klub: System of Greed + New Kids on the Bollock + Antikapitál (000375).
+- 10. 11. 1994 – Košice, Zelený dvor: Active Minds (000376).
+- 18. 11. 1994 – Nitra, Klub Vrštať: Oi Polloi + Mrtvá Budoucnost (000377).
+
+### Důležité zdroje
+- Archiv DIY fanzinů – kompletní koncertní přehled 1991–1995: https://ziny-archiv.blogspot.com/2016/08/archiv_24.html
+- Rozhovor s členy Rozporu – System of Greed, Anticapital/Eva Braun a New Kids on the Bollock: https://punkgen.sk/interview.php?with=rozpor
+- Slovenská punková subkultura – Antikapitál a vznik scény po roce 1989: https://maget.sk/viete-ako-vznikala-punkova-subkultura-na-slovensku/
+- Testimony – historie a sestavy: https://www.metalopolis.net/Articles.asp?id=6483
+- New Kids on the Bollock – demo 1994: https://muzika-komunika.blogspot.com/2013/04/new-kids-on-bollocks-demo-1994.html
+- The People – historie a křest dema: https://pis.sk/clanok/2860/fhe-the_people.html
+- I.M.T. Smile – profil v CzechMusic Database: https://www.czechmusic.net/band.php?id=497-I-M-T-Smile
+- Obliterate – profil a diskografie: https://www.metal-archives.com/bands/Obliterate/13116
+
+### Další práce
+1. Ověřit původ a identitu Trhlina a Maelstorm; dohledat také, zda Jennet & Joe byla kapela nebo duo.
+2. Rozlišit přesné místo bratislavských garáží a ověřit historii košického Átria po roce 1993.
+3. Pokračovat po dalších reportech 1991–1994 a doplňovat profily všech účinkujících včetně ne-punkových kapel na smíšených akcích.
+4. Prověřit další zahraniční fanziny a dobové zdroje k českým a slovenským kapelám na cestách.
