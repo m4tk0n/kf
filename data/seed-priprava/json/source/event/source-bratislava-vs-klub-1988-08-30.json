@@ -1,0 +1,56 @@
+{
+  "type": "event",
+  "title": "Bratislava – VŠ klub Konventná, 30. 8. 1988",
+  "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=9",
+  "domain": "vons.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž obsahuje line-up a čas začátku, ale OCR rok čte jako 1986. Úterý v textu, ročník Voknovin 1988 a nezávislé biografické/akademické prameny ukazují na 30. 8. 1988. Doplněno ověřením z UJEP a vzpomínkou zveřejněnou na Muzika-Komunika.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000412",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000120",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000472",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000470",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000469",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000473",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
