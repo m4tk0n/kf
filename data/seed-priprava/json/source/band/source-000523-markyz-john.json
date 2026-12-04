@@ -1,0 +1,45 @@
+{
+  "type": "band",
+  "title": "Markýz John – profil a koncertní historie",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002993&task=record.record_print&tmpl=component",
+  "domain": "slovnik.ceskyhudebnislovnik.cz",
+  "reliability": "secondary",
+  "note": "Český hudební slovník a CzechMusic dokládají vznik Markýze Johna v Praze roku 1967, historii sestav, příchod Vladimíra Růžka v roce 1978, odchod Jana Vršeckého v roce 1987, Jana Prachaře ve zpěvu do roku 1989 a diskografii. Primární dobový report Za 2 piva č. 63 výslovně popisuje skutečné vystoupení Markýze Johna na Koncertu pro Arménii 14. 1. 1989. Zahraniční rešerše v angličtině, němčině, polštině a maďarštině nepřinesla nezávislý relevantní pramen; anglická verze CzechMusic je pouze překlad stejného katalogového záznamu. Český hudební slovník uvádí také koncert k 20. výročí kapely v Lucerně na jaře 1988, což je v rozporu s údajem o založení v roce 1967; přesné datum ani konkrétní sál nejsou doloženy, proto tento koncert zatím není samostatným eventem.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000523",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl",
+    "hu"
+  ],
+  "negative_findings": [
+    "Vyhledávání v angličtině, němčině, polštině a maďarštině nepřineslo nezávislý zahraniční pramen k historii kapely nebo koncertu 14. 1. 1989.",
+    "Anglický záznam CzechMusic je jazyková verze téhož českého katalogu, nikoli nezávislé potvrzení.",
+    "Koncert v Lucerně na jaře 1988 je uveden jako oslava 20. výročí, ale při založení kapely v roce 1967 vzniká rozpor v dataci výročí; bez dalšího pramene nebyl založen event."
+  ]
+}
