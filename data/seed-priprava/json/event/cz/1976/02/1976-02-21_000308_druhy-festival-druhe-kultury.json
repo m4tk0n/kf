@@ -7,8 +7,8 @@
   "end_date": "1976-02-21",
   "country": "CZ",
   "city": "Bojanovice",
-  "venue_id": null,
-  "venue_name": "Místní restaurace (přesný název a adresa neověřeny)",
+  "venue_id": "000145",
+  "venue_name": "Pohostinství Jednoty – sál",
   "tour_id": null,
   "event_type": "festival",
   "status": "performed",
@@ -63,15 +63,9 @@
       "name": "The Plastic People of the Universe",
       "participation_status": "performed",
       "billing": null
-    },
-    {
-      "band_id": "000259",
-      "name": "DG 307",
-      "participation_status": "performed",
-      "billing": null
     }
   ],
-  "lineup_note": "Festival byl uspořádán jako opožděná oslava svatby Ivana Martina Jirouse a Juliany Stritzkové. Při vystoupení Umělé hmoty 3 hostoval Egon Bondy. Karel Soukup, Svatopluk Karásek, Zdeněk Londýn Vokatý a Petr Pinďa Ouda byli písničkáři, nikoli kapely, proto nejsou uvedeni jako band entity. Přesný název restaurace ani její adresa nejsou v použitých zdrojích spolehlivě doloženy; venue_id zůstává null.",
+  "lineup_note": "Festival byl uspořádán jako opožděná oslava svatby Ivana Martina Jirouse a Juliany Stritzkové. V potvrzeném line-upu jsou The New Old Teenagers, Umělá hmota 2, Umělá hmota 3, Sanhedrin, Doktor Prostěradlo Band, Bílé světlo, The Hever and Vazelína Band a The Plastic People of the Universe. Při vystoupení Umělé hmoty 3 hostoval Egon Bondy. Karel Soukup, Svatopluk Karásek, Zdeněk Londýn Vokatý a Petr Pinďa Ouda byli písničkáři, nikoli kapely, proto nejsou uvedeni jako band entity. Účast DG 307 je ve zdrojích sporná: Hnědá kniha o procesech s undergroundem ji uvádí mezi účinkujícími, zatímco ČT Bigbít výslovně tvrdí, že DG 307 nakonec nevystoupili; jiná odborná rekonstrukce a vzpomínkový materiál potvrzují program bez DG 307. Proto DG 307 není vedeno jako potvrzený účinkující. Přesné místo je sál Pohostinství Jednoty; adresa není doložena.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -89,6 +83,22 @@
     {
       "url": "https://babylonrevue.cz/svatba-ktera-stvorila-spolecenstvi/",
       "note": "Vladimír Lábus Drápal doplňuje kontext, vztahy mezi kapelami a vývoj Umělé hmoty i The Old Teenagers."
+    },
+    {
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Hneda-kniha.pdf#page=93",
+      "note": "Archivní soudní dokumentace potvrzuje datum 21. 2. 1976, sál Pohostinství Jednoty, a v jednom soupisu uvádí také DG 307 mezi skupinami."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2686-dg-307/",
+      "note": "ČT Bigbít výslovně uvádí, že DG 307 na festivalu nakonec nevystoupili; jejich účast je proto vedena jako sporná, nikoli potvrzená."
+    },
+    {
+      "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/27947/Milan_Mejla_Hlavsa_%28monografie%29.pdf?isAllowed=y&sequence=1#page=36",
+      "note": "Diplomová práce Magdaleny Ungerové shrnuje line-up festivalu bez DG 307 a reprodukuje Hlavsovy vzpomínky na festivaly; pasáž o vystoupení DG 307 se vztahuje k Postupicím 1974."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/studentske-listy/studentske-listy_1991_19_ocr.pdf#page=11",
+      "note": "Studentské listy 1991 uvádějí pohostinství Jednoty a účast DG 307, ale chybně datují akci 1. 2. 1976; zachováno jako rozporný sekundární údaj."
     }
   ]
 }
