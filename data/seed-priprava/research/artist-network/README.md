@@ -2091,3 +2091,21 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 3. Pokračovat v koncertní síti Dekretu, zejména Jarocin ’88 a další doložené akce, bez opakování již ověřených záznamů.
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+
+## Znovu Pod Zemou – rozšíření profilu 000418 (2026-12-04)
+
+- Profil `000418` doplněn o ověřený původ SK a město Nitra. Divadelní archiv uvádí Znovu pod zemou jako živou rockovou skupinu v inscenaci `Faust` (Bábkové divadlo v Nitre, 1995).
+- U hudby a textů inscenace je uvedeno pět jmen: Rišo Uljanko, Marcel Nevin, Juro Khun, Martin Kalinka a Andrej Kalinka. Tato jména jsou vedena jako doložení autoři/spolupracovníci inscenace; bez dalšího zdroje se nepovažují za kompletní sestavu kapely ani se jim nepřiřazují nástroje.
+- Muzika-Komunika (14. 11. 2018) výslovně označuje Andreje Kalinku za bývalého bubeníka Znovu pod Zemou. Profil Martina Kalinky a článek o Folk&Bass Orchestra potvrzují jeho působení v Znovu pod Zemou a Last minute a jeho roli baskytaristy.
+- Původní archiv DIY fanzinů zůstává zdrojem obou koncertů: 6. 2. 1993, Domino, Nitra (event `000392`), a 22. 5. 1994, Svätoplukovo námestie, Nitra. Druhý koncert zatím zůstává pouze doložen v profilu; samostatný event se bez dokončení line-upu a kontroly duplicit nevytváří.
+- Žánr je doplněn jako rock / alternative rock podle divadelního archivu a recenzního kontextu. Žádný punkový podžánr není tvrzen. Přesné období činnosti, úplná sestava, další role členů a diskografie zůstávají otevřené.
+- Zdroje: https://dnarchivy.sk/en/faust-2/ ; https://muzika-komunika.blogspot.com/2018/11/ ; https://slovenskevideoklipy.sk/kapela-folk-and-bass-orchestra-pripravuje-koncerty/ ; https://musicbase.net/martin-kalinka ; https://muzika-komunika.blogspot.com/2015/10/va-spolupatricnost-tolerancia.html ; https://ziny-archiv.blogspot.com/2016/08/archiv_24.html
+
+### Další krok
+1. Ověřit, zda je možné získat hledané demo/nahrávku Znovu pod Zemou a zda obsahuje sestavu nebo další identifikační údaje.
+2. Prověřit Riša Uljanka, Marcela Nevina a Jura Khuna v dobových nitrianských hudebních a divadelních zdrojích; neodvozovat nástrojové role z pořadí jmen.
+3. Prověřit návaznosti Martina a Andreje Kalinkových na Last minute a další doložené projekty, přičemž oddělit jejich osobní profily od identity kapely.
+4. Samostatný event pro 22. 5. 1994 vytvořit až po kontrole kompletního line-upu, ID všech účinkujících a případné duplicity.
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
