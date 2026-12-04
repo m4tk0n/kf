@@ -1,0 +1,64 @@
+{
+  "type": "event",
+  "title": "Silvestrovský koncert v Pod kopcem – 31. 12. 2013",
+  "url": "https://plzenskahudba.cz/kapely.php?detail=323",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Koncertní archiv potvrzuje datum, místo, čas 20:00 a pět kapel včetně polské Reakcja.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000019",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000016",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000004",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000015",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000017",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000018",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000019",
+      "fields": [
+        "concert_history"
+      ]
+    }
+  ]
+}
