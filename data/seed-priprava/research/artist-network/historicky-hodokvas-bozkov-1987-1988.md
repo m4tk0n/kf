@@ -47,10 +47,10 @@ Datum rešerše: 2026-12-04
 
 ## Záznamy a čítače
 
-- Event 000470 – Historický hodokvas II, Božkov, září 1988 (datum 10/19. 9. v rozporu).
-- Event 000471 – I. Historický hodokvas, Božkov, 5. 9. 1987.
+- Event 000470 – Historický hodokvas, Božkov, září 1988 (datum 10/19. 9. v rozporu).
+- Event 000471 – Historický hodokvas, Božkov, 5. 9. 1987.
 - Event 000472 – Znouzectnost + O.P.M., Božkov, 29. 9. 1987.
-- Event 000473 – Znouzectnost a plzeňské kapely, Dýšina, 18. 6. 1988.
+- Event 000473 – Plzeň žije!, Dýšina, 18. 6. 1988.
 - Counters: band **583**, venue **147**, event **473**, tour **3**.
 - Produkční import neproveden.
 
