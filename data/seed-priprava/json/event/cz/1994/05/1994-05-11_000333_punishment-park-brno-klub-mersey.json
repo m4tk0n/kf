@@ -9,7 +9,7 @@
   "city": "Brno",
   "venue_id": null,
   "venue_name": "Klub Mersey",
-  "tour_id": null,
+  "tour_id": "000003",
   "event_type": "concert",
   "status": "performed",
   "start_time": null,
@@ -21,9 +21,15 @@
       "name": "Punishment Park",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": "000340",
+      "name": "Red Letter Day",
+      "participation_status": "performed",
+      "billing": null
     }
   ],
-  "lineup_note": "Vlastní koncertní archiv Punishment Park uvádí tuto zastávku během evropského turné v dubnu a květnu 1994. Uváděný název prostoru je převzat z archivního itineráře; identifikátor místa zatím není propojen.",
+  "lineup_note": "Vlastní koncertní archiv Punishment Park uvádí tuto zastávku během evropského turné v dubnu a květnu 1994. Uváděný název prostoru je převzat z archivního itineráře; identifikátor místa zatím není propojen. Dobový český programový list archivovaný kapelou potvrzuje, že šlo o společný koncert s britskou kapelou Red Letter Day.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -37,6 +43,10 @@
     {
       "url": "https://octoberpartyrecords.r01.no/artists/punishment-park/history",
       "note": "Historie kapely potvrzuje čtyřapůltýdenní turné přes Polsko, Slovensko, Českou republiku a Německo."
+    },
+    {
+      "url": "https://octoberpartyrecords.r01.no/press/1994-czech-programme-punishment-park-brno",
+      "note": "Archivovaný český programový list potvrzuje společné vystoupení Punishment Park a Red Letter Day v klubu Mersey 11. 5. 1994."
     }
   ]
 }
