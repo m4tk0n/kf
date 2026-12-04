@@ -2919,3 +2919,19 @@ Další krok:
 - Profil ČT Bigbít u Půlnoci uvádí vystoupení na Čertově kole v **září 1988**.
 - Slovenský filmový ústav / Kino Lumière a Supraphonův sleeve note uvádějí přesné datum **16. 10. 1988**.
 - Event **000452** proto používá 16. 10. 1988, podložené dvěma archivními/katalogovými zdroji a záznamem vydaným pod hlavičkou pořadatele; odlišná datace ČT je výslovně zachována v poznámce eventu i profilu Půlnoci. Nejde o dvě akce.
+
+
+## Další doložená hudební periodika roku 1988
+
+- **Za 2 piva** – Scriptum potvrzuje pražský hudební časopis od roku 1988. První čísla měla sestupné číslování: 66 (říjen 1988), 65 (listopad 1988), 64 (prosinec 1988). V roce 1989 pokračoval čísly 63–58; číslo 63 obsahuje reportáž „Zpráva dobrá“ z Koncertu pro Arménii 14. 1. 1989, která je již propojena s eventem **000179** a kapelami z reportáže.
+- **Hadr (Havířovský drbník)** – Scriptum nově podrobně popisuje havířovský undergroundový časopis Lumíra Salzmana a přátel: nulté číslo vyšlo počátkem roku 1988, číslo 1 bylo připraveno ještě roku 1988 a číslo 2 vyšlo 1989. V nultém čísle převažují zprávy o ilegálních a pololegálních hudebních produkcích; další čísla obsahují rozhovor s Jiřím „Bobšem“ Prokešem z Masomlejn, texty o PPU a vazby na PbK Blues a Kmochovu paralýzu. Zatím jde o obsahové vazby, nikoli o nové koncertní eventy.
+- **Independent Information** – severomoravský hudební fanzin se zaměřením především na punk. Scriptum eviduje OCR čísel 2, 3 a 4 z roku 1988; Posset uvádí nejméně čtyři čísla a první dochované 4/1987. Katalog Vzdor uvádí Úvalno a vydavatele Václava Malíka.
+- Zpřesněn záznam **Šot**: první číslo 1/[11-88], vydavatel Luboš Vlach, Brno; MZK uvádí období 1988–1994, zatímco Scriptum má digitalizované ročníky do roku 1991. Doplněna přímá archivní karta.
+- Zpřesněn přímý archivní odkaz na **Attack**. Nezaměňovat jeho dvě čísla (1/1988 a 2/1988–1989) s pozdějšími fanziny stejného či podobného názvu.
+- Přidány pouze bibliografické záznamy; u Hadru a Independent Information zatím nebyly vytvořeny nové eventy, protože z dostupných popisů nelze bezpečně určit konkrétní datum a místo jednotlivých koncertů.
+- Zdroje: Scriptum (karty Šot, Za 2 piva, Hadr, Independent Information), Johanna Posset – *Česká samizdatová periodika 1968–1989*, katalog výstavy Vzdor, MZK a Popmuseum.
+
+### Další krok
+1. Vytěžit OCR Hadru 0/1988 a 1/1988, Za 2 piva 66–64/1988 a Independent Information 2–4/1988. Vytvářet vazby na kapely, koncerty a místa jen z konkrétních pasáží.
+2. U Attacku 1/1988 a 2/1988–1989 doplnit obsah rozhovorů, reportáží a korespondence; nevytvářet duplicitní profily kapel, které už v indexech jsou.
+3. Neimportovat do produkce.
