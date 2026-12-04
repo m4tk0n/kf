@@ -2063,3 +2063,31 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Sex Bomba `000496` (Legionowo): punkrocková kapela založená v roce 1986; její biografie potvrzuje vystoupení na Jarocinu v roce 1987.
 - Všechny čtyři profily mají samostatné source JSON a polské indexy; event `000414` je propojen s jejich ID. Přesné dny ani časy jejich vystoupení nebyly doloženy.
 - Zdroje: https://punkowastrona.wordpress.com/2021/04/14/z-cyklu-kiedys-to-grali-63-defekt-muzgo/ ; https://www.youtube.com/watch?v=kx8ssXVDphs ; https://www.wkatowicach.eu/miasto/brynow-osiedle-zgrzebnioka-/Poznajcie-laureatow-Nagrody-Prezydenta-Miasta-Katowice-w-dziedzinie-kultury-Zdjecia/idn%3A7365 ; https://www.farbenlehre.plocman.pl/historia.htm ; https://bibliotekapiosenki.pl/zespoly/SexBomba ; https://wiararocka.com/wiara-rocka/czy-wiesz-ze/sex-bomba-lekcja-historii-czyli-woda-woda-woda-4732/
+
+
+## Krakovská větev Dekret – Püdelsi – One Million Bulgarians a Jarocin ’87 (2026-12-04)
+
+### Koncert v Rotundě, Kraków – 22. 5. 1987
+- Založen event `000416`: `event/pl/1987/05/1987-05-22_000416_koncert-w-klubie-rotunda.json`.
+- Primární pramen: vlastní archiv Dekretu uvádí přesné datum, klub Rotunda a kapely „Dekret – Pudelsi – Milion Bułgarów“ přímo pod označením „Na scenie“. Všechny tři kapely jsou proto vedeny jako `performed`.
+- Založeno venue `000121` – Centrum Kultury Studenckiej UJ Rotunda, Oleandry 1, 30-060 Kraków. Adresu potvrzuje PolMIC a retrospektiva Dziennika Polskiego.
+- Založen profil Püdelsi `000498` (PL, Kraków; rock/alternative rock) a One Million Bulgarians `000497` (PL, Rzeszów; new wave/post-punk/industrial rock). „Milion Bułgarów“ je alias/pravopisná varianta názvu One Million Bulgarians; Red Star je předchůdčí samostatný projekt, nikoli alias.
+- Přesná sestava Püdelsi a One Million Bulgarians pro tento konkrétní koncert není doložena. Archiv Dekretu uvádí sestavu Dekretu a koncertního zprostředkovatele Artura „Stonu“ Stanka.
+- Hledání polsky, anglicky, česky a slovensky: druhý nezávislý dobový report nebo plakát ke konkrétní akci nebyl nalezen. Zápis proto stojí na primárním archivu účinkující kapely, identitu místa a profilů doplňují nezávislé institucionální/kapelní zdroje.
+
+### Jarocin ’87 – dobová recenze a čtyři krakovské kapely
+- Dobová recenze Głos Nowej Huty, nr 34 (1582), 21. 8. 1987, s. 10, potvrzuje, že na Jarocinu ’87 skutečně vystoupily čtyři krakovské kapely: Dekiel, Chłopcy z Placu Broni, De Vodka a Voo Doo.
+- Recenze přímo hodnotí vystoupení De Vodka, Dekielu a Voo Doo; u Dekielu uvádí frontmana Pawła Noszkiewicze. Waldemar Raźny je v článku identifikován jako hudebník spojený s Dekielem, De Vodka a Chłopcy z Placu Broni.
+- Voo Doo je v dobovém textu označeno jako „Voo Doo Heavy Metal“. Jde o krakovskou heavy metalovou skupinu, nikoli o pozvanou skupinu Voo Voo (Wojciecha Waglewského). Tyto dvě identity se nesmějí sloučit.
+- Založeny profily De Vodka `000499`, Dekiel `000500` a Voo Doo `000501`, source JSON a polské indexy. De Vodka: krátká činnost cca 1986–1987, styl rock/new wave/funk/electric jazz s punkovými texty; zpěvák Python je ve vzpomínkovém prameni identifikován jako Grzegorz Drozd z Vavel Underground. Po Jarocinu přešli Jacek Dyląg a Waldek Raźny do Chłopców z Placu Broni.
+- Event `000414` doplněn o De Vodka, Dekiel a Voo Doo jako `performed`; existující Chłopcy z Placu Broni zůstávají `performed`.
+- Stejná dobová recenze výslovně popisuje také skutečná vystoupení Dżem, Fotones, Izrael, Kult a Recydywa; jejich stav v line-upu byl opraven z `invited` na `performed`.
+- Voo Voo zůstává samostatně `invited`; nesmí být zaměněno s Voo Doo. Ostatní pozvané kapely bez přímého důkazu vystoupení zůstávají `invited`. Není doloženo, že určitě nevystoupily, ani proč by případně nevystoupily; důvody se proto nevymýšlejí a vysvětlení je v poli `description` eventu.
+- Zdroje: https://dekret-kielce-punk.blogspot.com/2021/06/dekret-koncert-krakow-rotunda-22061987.html ; https://www.pudelsi.pl/about ; https://radio.rzeszow.pl/105538/kris-trznadel-nie-zyje-wspoltworzyl-zespol-one-million-bulgarians/ ; https://polmic.pl/pl/encyklopedia/rzeczowe/domy-centra-kultury/stowarzyszenie-rotunda-centrum-kultury ; https://dziennikpolski24.pl/trzy-dekady-rotundy/ar/1446510 ; https://cyfrowa.biblioteka.krakow.pl/Content/3797/PDF/nr34_1987.pdf#page=10 ; https://www.tygodnikpowszechny.pl/w-kanciapie-na-tysiaclecia-143327 ; https://stilon-c60.blogspot.com/2009/09/vavel-underground-kiedy-widzisz-jak-w.html ; https://okn.edu.pl/epublikacje/Pobierz/id/31.html#page=24
+
+### Další krok
+1. Pokračovat v Jarocinu ’87 přes zbylé pozvané hosty: dohledat dobové recenze, nahrávky a archivní doklady, které rozliší skutečná vystoupení od pouhého pozvání; důvody neúčasti zapisovat jen při přímém dokladu.
+2. Rozvinout De Vodka přes personální vazby Grzegorz „Python“ Drozd → Vavel Underground a Waldek Raźny → Dekiel / Chłopcy z Placu Broni; ověřit přesné období překryvů a samostatné koncerty.
+3. Pokračovat v koncertní síti Dekretu, zejména Jarocin ’88 a další doložené akce, bez opakování již ověřených záznamů.
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
