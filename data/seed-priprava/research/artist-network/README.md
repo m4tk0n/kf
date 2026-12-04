@@ -901,6 +901,6 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 
 ### Další neuzavřené vazby
 - ČT Bigbít potvrzuje, že Nucleus (Nukleus) se opakovaně účastnil Valných hromad a existuje nahrávka „Valná Hromada 1982-3“, ale zatím není doloženo, na které konkrétní datum/ročník se vztahuje. Profil Nucleus zatím nezakládám jako účastníka konkrétního eventu.
-- UNI uvádí další koncerty Třírychlostního Pepíčka v Praze 25. 2. 1983 (Čáslavská) a 26. 2. 1983 (dvojkoncert v Žižkovském divadle). To je další samostatná větev po dokončení hlavního průzkumu roku 1982.
+- UNI uvádí tři pražské koncerty v únoru 1983: 25. 2. v Čáslavské (pražská Valná hromada) a 26. 2. dvojkoncert v Žižkovském divadle. Účinkující v popisu 25. 2. jsou Sbor hudby, blíže neurčené havířovské punkové sdružení a Nukleus; Petr Randula zároveň uvádí, že se připojil k Sboru hudby jako bubeník. Není zatím jednoznačné, zda tyto akce hrály i pod hlavičkou Třírychlostního Pepíčka, nebo šlo o jeho pozdější účinkování se Sborem hudby. Nezakládat zatím TP eventy ani nepřiřazovat neznámou havířovskou kapelu.
 - Nový stav: 239 kapel, 90 míst, 282 akcí, 1 turné; poslední přidělené event ID 000283. Produkční import zůstává zakázán.
 - Další krok: pokračovat ve vyhledávání nezávislých koncertů Odvážných bobříků, Ještě jsme se nedohodli, Jasné Páky a dalších účastníků Valných hromad; zkusit dohledat konkrétní místo 17. 12. 1982 a přesný program 22. 5. 1982. Následně přejít na doložené pražské koncerty Třírychlostního Pepíčka v únoru 1983.
