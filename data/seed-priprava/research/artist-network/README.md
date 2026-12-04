@@ -2831,3 +2831,15 @@ Další krok:
 - Datum a místo potvrzuje oficiální archiv a fotoarchiv MCH Bandu; dobový program 5. PJD na Scriptum dokládá titul, účinkující a tehdejší sestavu. Rozhovor s Neduhou a Chadimou poskytuje další potvrzení.
 - Profil Extempore **000248** doplněn o vystoupení a dobové prameny. Nový index `indexe_cz_1977.json` založen.
 - Counters nyní: band **542**, venue **133**, event **439**, tour **3**. Produkční import neproveden.
+
+
+## Ebonitový samotář – koncertní větev 1977
+
+- Založeny čtyři samostatné eventy Extempore (**000248**) a čtyři venue uzly:
+  - **000440** – 16. 9. 1977, Karlínská beseda – Scéna Jazzové sekce (**venue 000134**), premiéra. Důležitá nuance: podle dokumentace Black Point zde zazněla pouze Chadimova část pořadu, nikoli celý program.
+  - **000441** – 7. 10. 1977, Kino Jas, Novosedlice (**venue 000135**); Riedel potvrzuje uvedení celého pořadu v Novosedlicích.
+  - **000442** – 15. 10. 1977, Kulturní dům Všenory (**venue 000136**); současná adresa je doložena oficiální historií a kontaktem kulturního domu.
+  - **000443** – 10. 12. 1977, ZK Tesla Strašnice (**venue 000137**), Čáslavská 5; adresu potvrzují prameny k ZK Tesla Strašnice.
+- Zdroje: oficiální archiv a fotoarchiv MCH Bandu, Jaroslav Riedel v UNI, ČT Bigbít, dokumentace vydavatelství Black Point, oficiální web Kulturního domu Všenory a historie divadla Esence.
+- U Karlínské besedy a Kina Jas zůstává adresa null; nebyla bezpečně ověřena. Všenory a ZK Tesla mají ověřené adresy.
+- Counters nyní: band **542**, venue **137**, event **443**, tour **3**. Produkční import neproveden.
