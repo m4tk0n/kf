@@ -1466,3 +1466,35 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 2. Rozlišit přesné místo bratislavských garáží a ověřit historii košického Átria po roce 1993.
 3. Pokračovat po dalších reportech 1991–1994 a doplňovat profily všech účinkujících včetně ne-punkových kapel na smíšených akcích.
 4. Prověřit další zahraniční fanziny a dobové zdroje k českým a slovenským kapelám na cestách.
+
+
+## Československé koncerty zahraničních kapel a zahraniční zdroje – 1992
+
+### Nové profily
+- 000377 Apatia (PL, Poznań) – polská hardcore-punková skupina založená 1989, doložené koncerty v Liberci a Prievidzi.
+- 000378 Schizma (PL, Bydgoszcz) – polská hardcoreová skupina založená 1990.
+- 000379 Use Your Strength (DE, Bautzen) – východoněmecká hardcore/paincore skupina, doložená 7″ kolem 1992/93 a LP Zodiac (1994).
+- 000380 Zeměžluč (CZ, Brno) – doplněn úplný profil brněnské punkové kapely založené 1986.
+- 000381 Hoten Toten – částečný profil nevyřešené identity; není sloučen se známou žilinskou HT, protože dobový report upozorňuje na další stejnojmennou kapelu.
+- 000382 Big Bang, 000383 Kershik, 000384 Shluk a 000385 12° – částečné profily; zachovány jako samostatné názvy z koncertních reportů bez domýšlení původu a žánru.
+- 000386 Villa (CZ, Praha) – částečný profil doložený dobovým programem Golet Rock Clubu.
+- Založeno místo 000110 Golet Rock Club, Liberec, s doloženou adresou Tržní náměstí 11.
+
+### Nové eventy
+- 25. 4. 1992 – Liberec, Golet Rock Club: Villa + Apatia (000378). Dobový program je dochován v soukromém archivu Vlad'ky Komňacké a digitalizován v repozitáři Technické univerzity v Liberci.
+- 1. 5. 1992 – Prievidza: Apatia + Zeměžluč + Big Bang + Kershik + Kritická Situace + Shluk (000379); venue není uvedena.
+- 9. 5. 1992 – Nováky: Hoten Toten + Ostrov P + 12° (000380); venue není uvedena a identita Hoten Toten zůstává otevřená.
+- 24. 6. 1992 – Olomouc, Klub Nausea: Schizma + Use Your Strength (000381).
+
+### Zdroje
+- Program Golet Rock Clubu, duben 1992, archiv TUL: https://dspace.tul.cz/server/api/core/bitstreams/043b6b12-f8ef-4920-98b1-b5a625574261/content
+- Polská Apatia – vznik, historie a konec činnosti: https://kultura.onet.pl/muzyka/wiadomosci/legenda-polskiego-hardcorepunka-po-21-latach-konczy-dzialalnosc-pozegnalny-koncert-w/z4p9c93
+- Schizma – oficiální profil Piranha Music: https://www.piranha-music.com/en/bands/schizma/
+- Use Your Strength – východoněmecká hardcore scéna: https://lopcuk.org/2021/01/06/east-german-hc-scene-1998/
+- Zeměžluč – ČT Bigbít: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+- DIY archiv koncertních reportů: https://ziny-archiv.blogspot.com/2016/08/archiv_24.html
+
+### Další práce
+1. Rozšířit rok 1992 o koncerty v Humenném, Nitře, Košicích, Dolinkách a Bratislavě; založit profily pro všechny chybějící účinkující.
+2. Ověřit identitu Hoten Toten (HT) z Novák 9. 5. 1992, Big Bang, Kershik, Shluk a 12°.
+3. Procházet polské, německé a rakouské archivy kvůli dalším koncertům Apatie, Schizmy, Use Your Strength a československých kapel v zahraničí.
