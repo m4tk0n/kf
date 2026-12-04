@@ -1,0 +1,41 @@
+{
+  "type": "venue",
+  "title": "Vysokoškolský klub Oko, Plzeň",
+  "reliability": "secondary",
+  "note": "Vysokoškolský klub Oko v Kollárově ulici; identitu prostoru a adresu podporuje výroční návrat Znouzectnosti na stejné místo po třiceti letech.",
+  "sources": [
+    {
+      "url": "https://www.znc.cz/archive/index/detail/id/183",
+      "note": "Oficiální archiv kapely uvádí VŠ klub Oko jako místo prvního koncertu 26. 11. 1986."
+    },
+    {
+      "url": "https://www.plzenskekapely.cz/uk/znouzectnost-triceti-letech-miste-cinu-zahrala-klubu-ok",
+      "note": "Výroční reportáž potvrzuje návrat do stejného klubu Oko v roce 2016."
+    },
+    {
+      "url": "https://www.piseckysvet.cz/rozhovory/znouzectnost-cimrmani-ceskeho-punku-slavi-30-let-i-v-podcare",
+      "note": "Rozhovor uvádí přesnou adresu Kollárova 1239/19."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000151",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000487",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    }
+  ]
+}
