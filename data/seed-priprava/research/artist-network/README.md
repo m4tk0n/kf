@@ -7,7 +7,7 @@ Aktualizováno: 2026-12-04
 - Rešerše byla zahájena znovu od nuly; starší neověřené výsledky se nepovažují za hotová data.
 - Kořen aktuální větve: S.P.S. → turné „Jsme v hajzlu 2022“ → zastávka Plzeň 14. 10. 2022.
 - Pokračující větev: S.N.A.D. (Pchery).
-- Rekurze není omezena na pevný počet hran, pokud další hrany přinášejí doložené vazby.
+- Pro každou nově nalezenou kapelu je cílem až 1 000 ověřených hran a vazeb napříč celou sítí; nejde o maximální délku jedné cesty. Pokračovat do šířky i dalších úrovní, dokud jsou nové doložené vazby.
 - Zatím uložen výzkumný checkpoint. Datové JSON profily a ID se nevytvářejí, dokud není ověřen aktuální čítač a schéma všech typů záznamů; v aktuálním repozitáři nebyly nalezeny očekávané README, RESEARCH.md, status.json ani artist-network checkpoint.
 
 ## Ověřené entity a vazby
@@ -100,6 +100,7 @@ Aktualizováno: 2026-12-04
 - Každou hranu doložit konkrétním URL a popisem toho, co zdroj potvrzuje.
 - Nezaměňovat společnou účast na akci za členství, předkapelu nebo turné bez přímého důkazu.
 - Zahraniční kapely a místa rozšiřovat jen v přímé vazbě na CZ/SK kapelu nebo událost.
+- Žánrový filtr: zahrnovat punk, punk rock, ska-punk a další žánry jen s doloženou punkovou složkou; čistý metal a rock bez punkové vazby vyřazovat.
 - Produkční import je zakázán.
 
 
@@ -491,3 +492,12 @@ Aktualizováno: 2026-12-04
 ### Další krok
 Pokračovat od HNF přes ověřené koncerty 1985–1988 a personální předchůdce. Každou novou kapelu a místo nejprve deduplikovat, vytvořit úplný profil a zdrojové záznamy; koncert založit pouze při doloženém datu a místě. Rekurzi držet do 3 hran od kořene. Produkční import je zakázán.
 
+
+
+## Aktualizace výzkumných pravidel – 4. 12. 2026
+
+- Nový rozsah: až **1 000 ověřených hran a vazeb od každé nově nalezené kapely**. Jde o součet síťových vazeb v její větvi, nikoli o hloubku jediné lineární cesty.
+- Žánrový filtr: punk, punk rock, ska-punk a další žánry pouze s prokazatelnou punkovou složkou.
+- Čistý metal a rock bez doložené punkové vazby se nezahrnují.
+- Každá hrana musí mít zdroj; počet 1 000 je výzkumný cíl, nikoli důvod k vymýšlení nebo duplikování dat. Pokud ověřitelných vazeb není dost, zaznamenat skutečný počet a otevřené stopy.
+- Nový pokyn uživatele nahrazuje starší omezení hloubky 3 hran.
