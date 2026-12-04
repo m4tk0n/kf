@@ -3086,3 +3086,16 @@ Prověřit koncertní činnost PPU a dalších undergroundových kapel v letech 
 
 ### Další krok
 Pokračovat po chronologii roku **1979**: ověřit jednotlivá vystoupení kapel vzniklých na Nové Vísce, jejich vazby na koncerty v Praze, Jihlavě a severních Čechách; následně vytěžit festival na Nové Vísce v červnu 1979 a další punkové akce. Rozlišovat stabilní kapely od příležitostných projektů a sólových vystoupení.
+
+
+### Nová Víska – svatební oslava s Charliem Soukupem, 8. 7. 1978
+
+- Přidán event **000465 – Koncert Charlieho Soukupa na svatbě**, **8. 7. 1978**, na usedlosti Nová Víska (venue **000094**).
+- Šlo o svatební oslavu **Vendelína Laurenčíka a Lenky Běhalové**. Charlie (Karel) Soukup vystoupil sólově s akustickou kytarou. Dochovaný záznam byl vydán v roce 2021 na albu *Zní píseň nad pracovním táborem*; vydavatel uvádí šestnáct skladeb nahraných na Nové Vísce 8. 7. 1978.
+- Event má prázdný band line-up záměrně: Charlie Soukup je zde sólový performer, nikoli kapelní entita. Záznamy z pražského bytu z roku 1975 a Trutnova z roku 1990, které jsou na stejném albu, nebyly do této události přimíchány.
+- Venue **000094 – Undergroundová usedlost Nová Víska (Barák)** doplněna o další historickou vazbu; nový venue záznam nevznikal.
+- Zdroje: Guerilla Records (vydavatelský katalog a popis svatební oslavy), Supraphonline (metadata nahrávky), Black Point.
+- Counters: band **575**, venue **147**, event **465**, tour **3**. Produkční import neproveden.
+
+### Další krok
+Prověřit další doložené akce na Nové Vísce v roce **1978** a na přelomu 1978/79. Pamětnické tvrzení o téměř každovíkendových akcích samo o sobě nestačí k zakládání eventů; hledat konkrétní data, účinkující a archivní potvrzení.
