@@ -1,0 +1,44 @@
+{
+  "type": "band",
+  "title": "DOM – profil a raná koncertní historie",
+  "url": "https://web2.mlp.cz/koweb/00/04/51/32/80/magoruv_zapisnik.pdf#page=199",
+  "domain": "mlp.cz",
+  "reliability": "primary",
+  "note": "Dobový text Ivana M. Jirouse uvádí založení DOM Standou Vokounem v roce 1976, pozdější příchod Josefa Vondrušky a současnou sestavu od listopadu 1978. Vokno č. 2 potvrzuje vystoupení DOM na punk-rockovém festivalu 30. 6. 1979 na Nové Vísce.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Anglické a německé hledání přesné kapely DOM / The Dom / Josef Vondruška / 1976–1979 nepřineslo nezávislý zahraniční profil; dostupné zahraniční zdroje se věnují českému undergroundu obecně."
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000250",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000302",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
