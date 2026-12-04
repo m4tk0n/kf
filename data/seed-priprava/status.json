@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 473,
+    "bands": 479,
     "venues": 120,
-    "events": 408,
+    "events": 410,
     "tours": 3
   },
-  "open": "Navázat na slovenskou bratislavskou větev po eventech Punkeden 1989 (000411) a koncertu ve VŠ klubu Konventná 30. 8. 1988 (000412). Z In Flagranti č. 11 je doloženo, že obsahuje recenze koncertů roku 1989 s kapelami Anestézia (000474), Lord Alex (000469) a Kosa z nosa (000472); získat plný sken a vytěžit jednotlivé recenze na konkrétní data, místa a další účinkující. Anestézia je zatím částečný profil a nesmí se zaměnit s českou Anestesia z Teplic. Dále prohledat koncertní historii Lord Alex a Mladých rozletů v Bratislavě, Brně a Praze; bez přesného data a místa nezakládat eventy. Produkční import zůstává zakázán.",
+  "open": "Pokračovat po In Flagranti č. 11: získat úplný sken a vytěžit jednotlivé recenze na konkrétní koncerty s Anestézií (000477), Lord Alex (000469) a Kosa z nosa (000475). Online popis zatím neuvádí data ani místa, proto nevytvářet eventy bez plného textu. Paralelně rozvíjet Jarocin 1987 (festival event 000414) z původního festivalového folderu a polských dobových pramenů: ověřit skutečné vystoupení dalších kapel z katalogových seznamů, zejména Chłopcy z Placu Broni, Kolaboranci, Aurora a další; nevkládat pouhé přihlášené či pozvané kapely jako potvrzený line-up. U Horského parku (event 000413) ponechat datum pouze září 1987, dokud nebude rozpor 27. 9. vs den v týdnu vyřešen. Produkční import zůstává zakázán.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -194,6 +194,9 @@
     "2026-12-04: Do indexu fanzinů doplněno Za 2 piva (1988–1991) a přímé vazby na existující Rockovou bilanci ’88 (event 000142), HNF, Zónu A, MCH Band, Echt!, Psí vojáky a Majklův strýček. Dobový OCR pramen je číslo 64; žádný nový event ani venue nebyl založen.",
     "2026-12-04: Ověřen a založen event 000411 Punkeden ’89, Praha – Palác Žofín, 6. 10. 1989. Datum a místo potvrzuje oficiální archiv Zóny A, dobová recenze Melodie 1/1990 a odborná studie Acta Historia. Oficiální historie Našrotu uvádí 12 kapel; dobová recenze navíc výslovně dokládá S.P.S. a Spray. Zapsáno 14 doložených účastníků, rozdíl pramenů popsán v lineup_note. Založeno venue 000119 Palác Žofín a profily Lord Alex 000469, Mladé rozlety 000470 a Spray 000471. In Flagranti č. 12 propojeno s eventem jako pravděpodobná obsahová vazba; UK Subs a Cure nejsou považováni za účinkující. Zahraniční jazykové hledání provedeno německy a polsky, bez nezávislého relevantního záznamu. Produkce nedotčena.",
     "2026-12-04: Založen event 000412, koncert Kosa z nosa, Mladé rozlety, Lord Alex a Pokrytci v Bratislavě 30. 8. 1988; OCR Voknovin chybně čte rok 1986, ale uvádí úterý a číslo je z roku 1988. Přesné datum potvrzuje akademická práce UJEP a vzpomínka Lord Alex. Založeno venue 000120 VŠ klub Konventná (adresa ponechána null kvůli rozporu Konventná/Panenská) a profily Kosa z nosa 000472, Pokrytci 000473; aktualizovány profily Lord Alex 000469 a Mladé rozlety 000470. Produkce nedotčena.",
-    "2026-12-04: Z In Flagranti č. 11 doplněny vazby na Anestéziu, Lord Alex a Kosa z nosa; založen částečný profil Anestézia 000474 (SK, město neověřeno) a doplněny existující profily Lord Alex 000469 a Kosa z nosa 000472. Online popis čísla uvádí recenze koncertů roku 1989, nikoli jejich konkrétní data a místa; žádné nové eventy/venues proto nevznikly."
+    "2026-12-04: Z In Flagranti č. 11 doplněny vazby na Anestéziu, Lord Alex a Kosa z nosa; založen částečný profil Anestézia 000474 (SK, město neověřeno) a doplněny existující profily Lord Alex 000469 a Kosa z nosa 000472. Online popis čísla uvádí recenze koncertů roku 1989, nikoli jejich konkrétní data a místa; žádné nové eventy/venues proto nevznikly.",
+    "2026-12-04: Z Koňýkova rozhovoru a Voknovin č. 3 vytěžena větev In Flagranti č. 6. Založen event 000413 – přerušená veřejná zkouška v bratislavském Horském parku (září 1987); Barbus 000479 a Krach 000478 vystoupili, Tlak 000472 a Zóna A 000056 byli plánováni, ale nevystoupili. Založeny profily Barbus a Krach a jejich source JSON. Voknoviny uvádějí 27. září jako pátek, což neodpovídá kalendáři 1987, proto datum zůstává pouze na úrovni měsíce.",
+    "2026-12-04: Založen festivalový event 000414 – Festiwal Muzyków Rockowych Jarocin ’87 (5.–9. 8. 1987 podle archivu IPN), propojený s existujícím koncertem Feeling B 000292 a In Flagranti č. 6. Založeny profily Detonator BN 000480, Wańka Wstańka 000481, Wilczy Pająk 000482 a Stan Zvezda 000483. Line-up je částečný a obsahuje čtyři laureáty, Czesława Niemena a Feeling B; rozpor v dataci festivalu 5.–9. vs 5.–8. 8. zůstává zaznamenán. Produkce nedotčena.",
+    "2026-12-04: Oprava kolize ID: původně přidělená ID 000472, 000473 a 000474 byla již obsazena profily Tlak, CBB a Halušky. Nové profily Kosa z nosa, Pokrytci a Anestézia byly přesunuty na 000475, 000476 a 000477; indexy, event 000412 a source vazby byly opraveny. Původní profily Tlak/CBB/Halušky zůstaly zachovány. Counters nyní band 000483, venue 000120, event 000414, tour 000003."
   ]
 }
