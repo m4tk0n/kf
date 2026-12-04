@@ -1,0 +1,45 @@
+{
+  "type": "band",
+  "title": "Karpatské chrbáty – Vrbové",
+  "reliability": "high",
+  "note": "Profil vychází z oficiální historie skupiny CHVM a studie Jula Fujaka. Oficiální koncertní archiv Zóny A potvrzuje účast na akci v Drahovcích v březnu 1988.",
+  "sources": [
+    {
+      "url": "https://www.chvm.sk/karpatske-chrbaty/",
+      "note": "Oficiální web: Harmasan → Veget → Karpatské chrbáty, původní sestava a demo 1988."
+    },
+    {
+      "url": "https://www.sav.sk/journals/uploads/07031618Fujak.pdf#page=5",
+      "note": "Studie Jula Fujaka: počátky ve Vrbovém v roce 1982, členové, hudební vlivy a recesistický projev."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Koncert v Drahovcích, březen 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000539",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000436",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
