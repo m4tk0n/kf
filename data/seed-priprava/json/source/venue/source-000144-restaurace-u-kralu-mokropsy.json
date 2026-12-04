@@ -1,0 +1,47 @@
+{
+  "type": "venue",
+  "title": "Restaurace U Králů",
+  "reliability": "first_person_testimony_and_institutional_crosscheck",
+  "note": "Restaurace v Mokropsech, kde se 31. 1. 1975 konala oslava církevní svatby Jaroslava a Jaroslavy Kukalových spojená s koncertem undergroundových skupin. Svatopluk Karásek ve vzpomínce výslovně uvádí restauraci U Králů. Přesná adresa historického objektu není ověřena.",
+  "sources": [
+    {
+      "url": "https://www.magazinuni.cz/hudba/svatopluk-karasek-byl-jsem-prijat-tolerantnimi-a-premyslivymi-manickami/",
+      "note": "Svatopluk Karásek: 31. 1. 1975 vystoupil v restauraci U Králů v Mokropsech při oslavě svatby Jaroslava a Jaroslavy Kukalových."
+    },
+    {
+      "url": "https://plastic-people.cz/historie-skupiny/1971-1975/",
+      "note": "Oficiální historie PPU potvrzuje koncert v Mokropsech 31. 1. 1975."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000144",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000459",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Přesná historická adresa restaurace nebyla dohledána; německé a polské dotazy nepřinesly nezávislý záznam."
+  ]
+}
