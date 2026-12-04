@@ -1,0 +1,28 @@
+{
+  "type": "venue",
+  "title": "Klub v Čáslavské – Praha",
+  "url": "https://www.sborhudby.cz/koncerty",
+  "domain": "sborhudby.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Sboru hudby uvádí místo konání Valné hromady 25. 2. 1983. Přesné číslo domu není uvedeno.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000091",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000284",
+      "fields": [
+        "title",
+        "date",
+        "venue_id"
+      ]
+    }
+  ]
+}
