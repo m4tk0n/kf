@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "title": "Kino Jas",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Místo konání koncertu Ebonitový samotář dne 1977-10-07. Historické kino v Novosedlicích u Teplic. Extempore zde 7. 10. 1977 uvedlo pořad Ebonitový samotář. Přesná adresa a současná identifikace budovy nejsou zatím ověřeny.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000135",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000441",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
