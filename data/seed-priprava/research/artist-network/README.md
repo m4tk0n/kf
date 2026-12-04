@@ -1112,3 +1112,11 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 - Cizojazyčné hledání: angličtina a němčina, varianty Extempore / Prague Jazz Days / Děvín / 1979; nebyl nalezen nezávislý zdroj, který by doplnil přesný den nebo kotviště.
 
 - **Psí vojáci (000185) – doplněná vazba na 9. PJD:** primární program Jazzové sekce uvádí kapelu 3. 11. 1979 v 10 hodin na Folimance; ČT Bigbít potvrzuje její veřejný debut na festivalu. Filip Fuchs v Kmeny 0 píše, že Psí vojáci bývají do punku přinejmenším duchovně počítáni. Přidáni do line-upu eventu 000299 jako punkově spřízněná alternativní kapela, ale profilové žánry zůstávají alternative rock / underground rock / jazz rock. Svíce, Omnibus, Relaxace a Elegie jsou v primárním programu uvedeny ve stejném bloku, ale bez ověřené punkové vazby nejsou v této větvi samostatně zakládány.
+
+### Hlavy 2000 – doplnění bibliografického ověření a negativních stop
+
+- UNI, Jiří Prokš, „Otrávená generace“ (02/2020, květen 1991), uvádí dva punkové koncerty Hlavy 2000 v Šenově v roce 1978. Kmeny 0 přebírá vzpomínku Milana Jonšty z Malárie č. 3 (1991) a klade první koncert do prosince 1978. Pozdější rozhovorová vzpomínka otištěná v Novém Prostoru klade první koncert do zimy 1977. ČT Bigbít zachovává obě varianty.
+- Akademická práce Jakuba Doležala uvádí dva koncerty v Horakůvce v letech 1977 a 1978 a tvrdí, že druhý skončil poškozením hospody. Zatím není dohledán původní doklad tohoto rozlišení; nelze z něj automaticky vyvodit, že první koncert proběhl v roce 1977.
+- Důležitá korekce: HADR (Havířovský drbník) není fanzin z let 1977–1978. Bibliografie Johanny Posset a svědectví Petra Melichara jej datují do let 1988–1989, se třemi čísly. Jeho archiv může pomoci s pozdější havířovskou scénou, nikoli s přímým datováním prvního koncertu Hlavy 2000.
+- Negativní rešerše: zatím nebyl nalezen veřejný sken Malárie č. 3, dobový plakát, kronikový zápis, archiv učiliště ani dokument hostince Horakůvka. Anglické a německé dotazy podle názvu kapely, měst a let 1977–1978 nepřinesly nezávislý zahraniční doklad. Tyto výsledky jsou uloženy v source JSON profilu 000245.
+- Závěr se nemění: první koncertní event Hlavy 2000 nezakládat, dokud nebude rozpor 1977/1978 vyřešen primárním nebo nezávislým dokladem.
