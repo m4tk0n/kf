@@ -1,17 +1,30 @@
 {
   "type": "band",
-  "title": "Zabloudil – částečný profil",
-  "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
-  "domain": "ziny-archiv.blogspot.com",
-  "reliability": "secondary",
-  "note": "Archiv DIY fanzinů uvádí Zabloudil v koncertním reportu z roku 1993; další identifikační údaje zatím nejsou ověřeny.",
+  "title": "Zabloudil – historie, identita a diskografie",
+  "url": "https://csindustrial19822010.blogspot.com/2024/11/zabloudil-proste-je-to-potreba.html",
+  "domain": "csindustrial19822010.blogspot.com",
+  "reliability": "primary",
+  "note": "Rozhovor se zakladatelem Čuňďou potvrzuje počátky skupiny v létě 1987, ranou podobu hudby a skutečnost, že prvních přibližně pět let neměla stabilní název. Ve spojení s kapelním Bandcampem (album Zabloudil, září 1993) a archivem koncertů lze identitu účinkujícího na košickém koncertě 4. 3. 1993 ztotožnit s přerovskou skupinou. Přesná sestava pro košický koncert doložena není.",
   "links": [
     {
       "entity_type": "band",
       "id": "000423",
       "fields": [
         "name",
-        "description"
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000407",
+      "fields": [
+        "lineup",
+        "lineup_note"
       ]
     }
   ]
