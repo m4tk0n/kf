@@ -1,0 +1,51 @@
+{
+  "type": "event",
+  "title": "Silvestrovský festival na Nové Vísce 1978/79",
+  "url": "https://files.scriptum.cz/scriptum/vokno/vokno_1979_01_ocr.pdf#page=5",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž Karla „Kocoura“ Havelky popisuje silvestrovský festival na Baráku, zahájený 29. 12. 1978. Bibliografie Vokna uvádí 29.–31. 12. 1978, studie ABS širší rozsah 29. 12. 1978–1. 1. 1979. Vokno uvádí vystoupení Neo Surrealistic Psycho Dada Band, Františka Jirů Hordce, SB Trubec a Pepy Janíčka and his Boys. Jaroslav Chnápko ve vzpomínce účastníka navíc uvádí DOM s Vaťákem. Pozdější tvrzení, že Janíčkova sestava mohla zahrát The Clash, zůstává nepotvrzenou hypotézou.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Anglické a německé hledání nepřineslo nezávislý zdroj k účasti DOM nebo punkovému repertoáru Pepa Janíček and His Boys.",
+    "Vokno č. 1 v dostupném OCR výslovně nejmenuje DOM; její účast je zatím doložena jen pozdější vzpomínkou Jaroslava Chnápka."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000303",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000094",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000250",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
