@@ -1754,3 +1754,46 @@ Po doplnění je v pracovním seznamu 25 konkrétních koncertních položek (23
 - Škoda 120, Píča, O.K. 88, Křik, Hlína a Splašky jsou zatím vedeny pouze jako neověřené rešeršní tipy. Jejich údaje se nesmějí používat jako potvrzená fakta ani jako podklad pro nové entity.
 - Jazzbulletiny / Situační zprávy jsou evidovány předběžně jako soubor tiskovin Jazzové sekce; konkrétní řady a bibliografické záznamy je nutné rozlišit.
 - Další postup: dohledat primární čísla a přesné bibliografické záznamy u předběžných a neověřených titulů; teprve poté vytěžovat konkrétní kapely, koncerty a místa. Bez odhadování utajených míst a bez produkčního importu.
+
+
+## Oprava a bibliografické zpřesnění fanzinů a tiskovin Jazzové sekce – 2026-12-04
+
+Na základě doplněných bibliografických údajů a přímých archivních záznamů byl opraven rejstřík `json/index/indexf.json`. Tato větev zůstává samostatným historickým rejstříkem; nevytvářet z pouhé existence periodika koncertní eventy ani kapelní vazby bez konkrétního obsahu čísla.
+
+### Punk Maglajz – ověřeno, opravené období
+- Kanonický název: **Punk Maglajz**; Jihlava.
+- Období v rejstříku: **1985–1987** podle doplněných archivních a odborných podkladů.
+- Johanna Posset v hesle 103 přímo eviduje číslo 1/1985 a číslo 2/1986, formát A4, průklep, rozsah přibližně 12–14 stran a nejméně dvě čísla. Uvádí vznik sloučením edic Gratis a Maglajz. Poznámka „1989?“ je nejistota pokračování v době uzávěrky bibliografie, nikoli důkaz vydávání v roce 1989.
+- Obsah: punkový časopis, reportáže z domácích i zahraničních koncertů (včetně Polska), zprávy o punkovém hnutí, portréty skupin a texty písní.
+- Zdroje:
+  - https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf
+  - https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf
+  - https://www.ceskatelevize.cz/specialy/bigbit/
+- Posset potvrzuje samotný titul, lokalitu, raná čísla a obsah. Vydávání do roku 1987 a vazbu na okruh HNF doplňují další archivní/odborné podklady; přesnou redakční odpovědnost nepřevádět na členství kapely bez samostatného dokladu.
+
+### Schrott Magazin / Punk šrot – ověřeno a sjednoceno
+- Jeden záznam, kanonický název **Schrott Magazin**, alias **Punk šrot**.
+- Scriptum uvádí Jihlavu, roky 1987–1988 (s otazníkem pro možné pokračování), nepravidelné vydávání a skupinu vydavatelů/autorů vystupující pod názvem **Biafra**. Biafra proto není vedena jako alternativní název časopisu.
+- Scriptum zpřístupňuje digitalizované materiály a OCR.
+- Zdroje:
+  - https://scriptum.cz/cs/periodika/schrott
+  - https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf
+  - https://files.scriptum.cz/scriptum/pomucky/kudlackova_vybrane-samizd-casop-1979-89_txt.pdf
+
+### Bulletin Jazz – oprava názvu, datace a záměn
+- Samostatný ověřený titul **Bulletin Jazz**, vydávaný Jazzovou sekcí v letech **1972–1980**; celkem 28 čísel.
+- Čísla 1–19 nesla název „JAZZ – Bulletin Jazzové sekce Svazu hudebníků ČSR“, od čísla 20 „Jazz – Bulletin současné hudby“.
+- **Situační zprávy nejsou alternativním názvem Bulletinu Jazz.** Nezaměňovat je s dokumenty „Situační zpráva o Chartě 77“, se svodkami StB ani s edicí Situace Jazzové sekce. Samostatný interní zpravodaj Jazzové sekce „43/10/88“ je jiná tiskovina a případné doplnění musí mít vlastní bibliografický záznam.
+- Zdroje:
+  - https://jazzova-sekce.cz/bulletin-jazz/
+  - https://scriptum.cz/cs/periodika/jazzova-sekce
+  - https://jazzova-sekce.cz/edice/
+
+### Vyřazené chybné nebo nedoložené tipy
+Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hlína a Splašky**. V uvedeném významu a období se nepotvrdily jako samostatná československá punková periodika; názvy se nesmějí dále používat jako výzkumné entity bez nového primárního dokladu. U O.K. 88 nelze zaměňovat název s odlišným titulem Revue 88.
+
+### Stav zápisu a další postup
+- Rejstřík byl zredukován na 15 jedinečných záznamů; sloučena duplicitní položka Punk Šrot pod Schrott Magazin.
+- Jazzbulletin byl přejmenován a oddělen od situačních zpráv.
+- U ověřených titulů pokračovat vytěžováním konkrétních digitalizovaných čísel: nejprve Punk Maglajz a Schrott Magazin. Zaznamenávat pouze výslovně identifikované kapely, koncerty, festivaly a místa; nejasné OCR varianty ponechat jako nevyřešené, dokud je nepotvrdí další pramen.
+- Zápisy jsou pouze ve staging rejstříku a checkpointu. Produkční import nebyl proveden.
