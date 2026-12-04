@@ -2046,3 +2046,11 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Zdroje: https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=21 ; https://bc.wbp.lodz.pl/Content/64878/Odglosy1987nr40a.pdf#page=11 ; https://bibliotekapiosenki.pl/zespoly/Chlopcy_z_Placu_Broni ; https://venco.com.pl/~gregland/jarocin-festiwal/1987/1987.html
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+
+### Nové profily potvrzených účinkujících Jarocinu ’87
+- Aurora `000490` (Rzeszów): profil zachycuje vznik v roce 1987 z návaznosti Restrykcja/Noah Noah, sestavu s Romanem Rzucidłem, Maciejem Miernikiem, Jackem Pałysem a Piotrem Wallachem a svědectví o zásahu SB během festivalu. Přesný konec činnosti zůstává neověřen.
+- Chłopcy z Placu Broni `000491` (Kraków): založení v březnu 1987, první veřejné vystoupení na Jarocinu ’87, další ročníky a diskografie. Místo vzniku se ve zdrojích rozchází mezi Krakówem a Gdańskem; konflikt je uveden v popisu.
+- Kolaboranci `000492` (Szczecin): vznik 1986, raná sestava, změna bubeníka v roce 1987, varianta názvu Kolaboranci–Kolaborawo a dobová recenze jedenácti odehraných skladeb v Jarocinu.
+- Pro všechny tři kapely jsou založeny samostatné source JSON a aktualizovány polské indexy. Event `000414` nyní odkazuje na jejich profily.
+- Zdroje: https://punkowastrona.wordpress.com/2021/07/14/kiedys-to-grali-76-aurora-restrykcja-noah-noah/ ; https://ordynacka.pl/wp-content/uploads/2020/12/Punkowcy-i-okularnicy.pdf#page=12 ; https://bibliotekapiosenki.pl/zespoly/Chlopcy_z_Placu_Broni ; https://www.radiokrakow.pl/muzyka/pamiec-o-nim-nie-zaginie-powrot-zespolu-chlopcy-z-placu-broni-34072/59578 ; https://www.jimmyjazz.pl/Reaktywowali-sie-KOLABORANCI-blog-pol-453.html ; https://bc.wbp.lodz.pl/Content/64878/Odglosy1987nr40a.pdf#page=11
