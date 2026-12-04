@@ -257,3 +257,18 @@ Dohledat dobové programy a úplné line-upy Rockových maratónů 1984/1985 a R
 
 ### Další přesné pokračování
 Procházet archiv Jazzklubu Mariánské Údolí po jednotlivých datech 1983–1987 a doplnit další doložené koncerty, účinkující a vztahy. Ověřit přesnou polohu sálu ROH Moravia bez odhadování adresy.
+
+
+## Jazzový klub Mariánské Údolí – kompletní archiv 1983–1987 (2026-12-05)
+
+- Projity archivní stránky Jazzklubu po jednotlivých datech 1983–1987. Detailní rozbor a zdrojové odkazy: `jazzklub-marianske-udoli-1983-1987.md`.
+- Nové profily: **Pro pocit jistoty 000638**, **Durman & Posejpal & Kodym 000639** (jednorázově doložený projekt, nevyjasněná role Kodyma), **Free Jazz Trio 000640**, **THZ Trio 000641**, **V noci 000642**, **HLT 000643**, **Iva Bittová & Pavel Fajt 000644** (koncertní duo), **Děsně Fajn 000645** a **Veselí Filištínové 000646**. Všechny mají samostatné source dossiers.
+- Založeny eventy **000498** (MCH Band pod názvem „Jsme ve finále ale…“, 17. 6. 1983), **000499** (Pro pocit jistoty + Ještě jsme se nedohodli, 12. 11. 1983), **000500** (Bluesberry, 30. 11. 1984), **000501** (MCH Band pod názvem „Karel Štětka Junior“, 16. 3. 1985), **000502** (Divadlo a hudba v klubu, 19. 4. 1985), **000503** (Free Jazz Trio + Venca Koubek, 18. 5. 1985), **000504** (V noci + Garáž, 21. 9. 1985), **000505** (Folk v Údolí 85, 26. 10. 1985), **000506** (Free Jazz Trio, 19. 4. 1986), **000507** (Veselí Filištínové + E, 14. 6. 1986), **000508** (Folk v Údolí 87, 16. 5. 1987) a samostatný event **000509** (Durman & Posejpal & Kodym, 12. 11. 1983).
+- Eventy **000499** a **000509** zůstávají oddělené: archiv potvrzuje Pro pocit jistoty společně s JJSN, ale u Durman & Posejpal & Kodym neříká výslovně, zda šlo o stejný program. Neslučovat bez dalšího důkazu.
+- Krycí názvy „Jsme ve finále ale…“ a „Karel Štětka Junior“ jsou propojeny s MCH Bandem 000183, nikoli založeny jako samostatné kapely. „TŘI“ na Folk v Údolí 85 není zakládáno jako nová kapela; archivní autor upřesňuje, že šlo o Pepu Nose. Sólo účinkující nejsou přidáváni do kapelního line-upu.
+- Rozšířeny profily MCH Bandu 000183, Ještě jsme se nedohodli 000234, Bluesberry 000289, Jablkoně 000239, E 000547 a Garáže 000548. Free Jazz Trio má vznik opravený na 1971 podle anglické akademické studie a vlastního archivu.
+- Venue **000153** doplněno o anglickou akademickou studii. Založení klubu zůstává v rozporu 1981 vs. 1982; přesná adresa a GPS nejsou doloženy. Pro koncert 14. 6. 1986 je výslovně uveden sál ROH.
+- Counters: band **646**, venue **153**, event **509**, tour **3**. Indexy CZ/1983–1987 a source dossiers aktualizovány. Produkční import neproveden.
+
+### Další přesné pokračování
+Archiv Jazzklubu 1983–1987 je projitý; neopakovat jeho základní přepis. Pokračovat po nově nalezených kapelách do jejich dalších koncertů, festivalů a míst: Free Jazz Trio, Pro pocit jistoty, Ještě jsme se nedohodli, V noci, Garáž, Veselí Filištínové, E, HLT, THZ Trio a Bittová & Fajt. Dále ověřit historickou polohu sálu ROH Moravia pouze z plánů, podnikových dokumentů nebo adresářů. Žádné adresy ani koncerty neodvozovat odhadem.
