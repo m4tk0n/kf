@@ -1052,3 +1052,32 @@ Zdroje v cizích jazycích:
 - Polský přehled Dezerteru uvádí koncertní výměnu: Dezerter odjel v červnu 1990 na pozvání Michira Enda do Japonska a se Stalin vystoupil v Kawasaki (dvakrát), Nagoyi a Osace; následně manažer Dezerteru pozval Stalin do Jarocinu. Zatím jde o sekundární zdroj, proto nejsou zakládány samostatné japonské eventy bez primárního koncertního itineráře: https://en.wikipedia.org/wiki/Dezerter ; paralelní databázový záznam: https://database.unearthingthemusic.eu/Dezerter.
 - Japonský osobní profil APIA potvrzuje obecně Berlín a polský festival, nikoli konkrétní berlínské venue. Další krok je dohledat archivní itinerář záznamu „Saigo no Akai Natsu / Stalin Call in East Europe“ a ověřit, zda existují datované koncertní položky pro Berlín, Jarocin a další zastávky.
 - Cílené hledání v polštině, japonštině a angličtině pro přesné přepisy „Tojo“, „Septenaber Kain“ a „Triptycli“ zatím nepřineslo nezávislou identifikaci prvních dvou skupin ani ověření belgické kapely nad rámec dobové reportáže. Nezakládat profily, dokud nebude ověřena jejich identita a původ.
+
+
+## Aktivní větev: vznik českého punku (1977–1981)
+
+Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocinské větve na rekonstrukci vzniku punku v českých zemích. Jarocin zůstává podpůrnou zahraniční větví, nikoli hlavním cílem. Je nutné rozlišovat: (1) první jednoznačně punkovou kapelu, (2) první veřejný koncert s punkovým repertoárem, (3) první kapelu, která hrála vlastní punkové skladby, a (4) první širší koncertní síť. Tyto mezníky se v pramenech překrývají, ale nejsou totožné.
+
+### První doložené uzly
+
+- **Hlavy 2000 (CZ, Havířov; profil 000245):** ČT Bigbít je označuje za pravděpodobně první jednoznačně punkovou kapelu v Československu. Založení klade na podzim 1977, alternativně 1978. První koncert v hospodě Na Horakůvce v Šenově u Ostravy pamětníci datují buď do prosince 1977, nebo prosince 1978. Skupina odehrála asi čtyři koncerty. Kvůli rozporu není založen event prvního koncertu; rok musí být dál ověřen místními svědectvími, dobovým tiskem, archivem a případnými fotografiemi. Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/106-hlavy-2000/.
+- **Zikkurat (CZ, Praha; profil 000246):** vznikl v lednu 1978, ale jeho hudba kombinovala jazz rock, experiment a punk. ČT uvádí vizuální punkovou premiéru v prosinci 1978 v hospodě Na Hvížďalce v Čimelicích, první veřejné zahrání převzatých punkových skladeb v parku v Prčicích v květnu 1979 a průlom na 9. Pražských jazzových dnech v listopadu 1979. Poslední koncert původní sestavy proběhl v březnu 1982. Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/61-zikkurat/.
+- **Extempore (CZ, Praha; profil 000248):** původně alternativní folkrocková skupina založená v roce 1972. Není čistě punkovou kapelou; pod vedením Mikoláše Chadimy však 23. 2. 1979 uvedla v hostinci U Zábranských punkový blok převzatých skladeb s českými texty. Radio Prague International označuje tento koncert za začátek historie československého punku. V březnu 1979 následovala punková tancovačka v Libouchci a zásah Veřejné bezpečnosti proti návštěvníkům. Zdroje: https://cesky.radio.cz/pred-45-lety-se-zrodil-cesky-punk-8808396 ; https://www.nm.cz/ceske-muzeum-hudby/the-ex-extempore-members-play-the-city ; https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf#page=6.
+- **Energie G (CZ, Praha; profil 000247):** vznikla na konci roku 1978 jako teenagerská punková kapela inspirovaná mimo jiné Sham 69. První koncert odehrála v květnu 1979 v Edenu jako předkapela Extempore. V listopadu 1979 hrála na 9. Pražských jazzových dnech; represe StB přispěla k rozpadu v roce 1981. Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/62-energie-g/.
+
+### Založené eventy a místa
+
+- Event 000294: Zikkurat, vánoční koncert a vizuální punková premiéra, Na Hvížďalce, Čimelice, prosinec 1978 (přesný den neznámý).
+- Event 000295: punkový program Extempore, Hostinec U Zábranských, Praha-Karlín, 23. 2. 1979; venue 000093.
+- Event 000296: první koncert Energie G s Extempore v Edenu, Praha, květen 1979 (přesný den/sál neznámý).
+- Event 000297: Zikkurat a první veřejné uvedení punkových coverů v parku v Prčicích, květen 1979 (přesný den neznámý).
+- Event 000298: punková tancovačka Extempore v Libouchci, březen 1979 (přesný den a sál neznámé).
+- Event 000299: 9. Pražské jazzové dny, 2.–4. 11. 1979; zapsáni pouze tři sledovaní účinkující: Energie G, Zikkurat a Extempore. Nejde o úplný festivalový line-up. Oficiální program: https://jazzova-sekce.cz/9-prazske-jazzove-dny/.
+
+### Důležitá metodická rozlišení
+
+- Nelze zatím tvrdit, že Extempore bylo první čistě punkovou kapelou: šlo o alternativní skupinu, která v únoru 1979 představila punkový repertoár.
+- Nelze zatím bezpečně určit, zda první čistě punková kapela Hlavy 2000 odehrála první koncert v roce 1977, nebo 1978. Event se proto nevytváří, dokud nebude rozpor vyřešen.
+- Zikkurat byl žánrově hybridní; jeho rané koncerty jsou důležité pro šíření punkového zvuku a vizáže, ale není vhodné ho zjednodušit na výhradně punkovou skupinu.
+- Energie G je v dostupných pramenech jasně doložena jako jedna z prvních pražských autentických punkových kapel a hrála vlastní české punkové skladby.
+- Hledané jazyky v této první dávce: čeština a angličtina (New Musical Express je zmíněn jako zdroj dobové represe Energie G; zatím není ověřen přesný text článku). Německý vliv na Hlavy 2000 je doložen časopisem Bravo, ale konkrétní dobové číslo/článek zatím nebyly nalezeny. Další krok: prohledat dobové programy Jazzové sekce/Scriptum/Popmuseum, Libri Prohibiti a regionální zdroje pro Havířov, Šenov a Čimelice; následně pokračovat přes Antitma 16, Dom, Amalgam, Garáž a ranou teplickou a severomoravskou scénu.
