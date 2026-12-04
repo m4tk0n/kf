@@ -1,0 +1,39 @@
+{
+  "type": "band",
+  "title": "Stromboli – historie skupiny a koncert v Plzni",
+  "url": "https://www.hudebniknihovna.cz/stromboli.html",
+  "domain": "hudebniknihovna.cz",
+  "reliability": "secondary",
+  "note": "Profil potvrzuje vznik tria roku 1985, název Stromboli od února 1986, členy a diskografii. Účast na Mírovém koncertu potvrzuje vzpomínkový článek Muzikus.",
+  "searched_languages": [
+    "cs"
+  ],
+  "negative_findings": [],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000255",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
