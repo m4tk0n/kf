@@ -1,0 +1,29 @@
+{
+  "type": "venue",
+  "title": "Rock & Jazz Centrum Rokoska",
+  "url": "https://jazzova-sekce.cz/4-prazske-jazzove-dny/",
+  "domain": "jazzova-sekce.cz",
+  "reliability": "institutional",
+  "note": "Pražské koncertní a metodické centrum na Rokosce, spojené s pořadatelem Milošem Čuříkem. Dne 20. 3. 1976 zde v rámci 4. Pražských jazzových dnů proběhla 3. celopražská přehlídka amatérských jazzových a rockových skupin. Přesná historická adresa centra není v použitých pramenech ověřena.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000141",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000449",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
