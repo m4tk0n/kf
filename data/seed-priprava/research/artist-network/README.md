@@ -1202,3 +1202,40 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 - Prohledány jazyky čeština, angličtina a němčina. Německé hledání nepřineslo použitelný nezávislý pramen; negativní výsledek je zaznamenán ve source JSON.
 - Progres 2 nebyl nalezen v doložených soupiskách Mírového koncertu Olofa Palmeho v Plzni 15. 9. 1987. Není připojen do eventu `000304`; jeho profil je uložen jako samostatná historická entita bez vymyšlené koncertní vazby.
 - Counters: band `000257`, venue `000095`, event `000304`, tour `000002`. Produkční import zůstává zakázán.
+
+
+## Nová hlavní historická větev: československý underground / druhá kultura (4. 12. 2026)
+
+### Rozsah a pravidla
+- Underground a druhá kultura jsou nově jedním z hlavních historických zdrojů K&F vedle punku a alternativní scény.
+- Do konce roku 1990 ukládat všechny identifikovatelné hudební kapely a projekty nalezené v relevantních historických pramenech bez ohledu na žánr a bez nutnosti přímé punkové vazby. Nezaměňovat hudební projekt za jednotlivého básníka, výtvarníka, pořadatele nebo dokumentátora.
+- Mapovat festivaly druhé kultury, soukromé a neveřejné koncerty, svatby jako zástupné příležitosti, usedlosti, hospody, ateliéry, kluby, pořadatele, samizdat, represivní zásahy a soudní procesy. U každé akce rozlišovat skutečné účinkující od plánovaných, zakázaných, zrušených nebo pouze zmíněných.
+- Zvlášť pečlivě evidovat nejistá data a místa. Neznámou usedlost či hospodu nikdy neodvozovat z obce nebo bydliště pořadatele. Rozdíly mezi dobovým pramenem, pozdější vzpomínkou a akademickou rekonstrukcí ponechat viditelné.
+
+### První časová osa a výzkumné rozcestníky
+- Kořeny a The Plastic People of the Universe (1968–1972); související psychedelická a undergroundová scéna.
+- DG 307 od roku 1973, první doložená vystoupení v Klukovicích a další rané akce; navazující vazby na PPU a další hudební projekty.
+- Rudolfov u Českých Budějovic, březen 1974 – plánovaná účast PPU a DG 307, skutečně vystoupil Adept; následný policejní zásah a zatýkání. PPU/DG 307 proto neuvádět jako skutečné účinkující.
+- První festival druhé kultury, Postupice, září 1974 – svatební příležitost, doložené kapely Sen noci svatojánské band, DG 307, Plastic People a další účinkující/písničkáři.
+- Druhý festival druhé kultury, Bojanovice 1976; následné zatýkání a proces.
+- Třetí festival druhé kultury, Hrádeček 1977.
+- Nová Víska 1979 a navazující koncertní aktivity undergroundové komunity; propojit s již existujícími eventy 000302 a 000303, bez vytváření duplicit.
+- Poté rozšířit na 80. léta, alternativní scénu, Jazzovou sekci, samizdat a punkové prostředí, přičemž odlišné scény neslévat.
+
+### Výchozí zdroje
+- ČT Bigbít, Underground II (1973–1981): https://www.ceskatelevize.cz/specialy/bigbit/29735818344/ – přehled Postupic, Bojanovic, Hrádečku, Nové Vísky a kapel DG 307, PPU, Umělá hmota, Hever & Vazelína a Sen noci svatojánské band.
+- ČT Bigbít, profil DG 307: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2686-dg-307/ – rané koncerty v Klukovicích, Rudolfově, Postupicích a Nové Vísce; line-upy a nahrávky.
+- ČT Bigbít, Počátky čs. undergroundu: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/clanky/237-pocatky-cs-undergroundu/ – vznik PPU a kontext počátků undergroundu.
+- Ústav pro soudobé dějiny AV ČR, syntéza dějin undergroundu: https://usd.cas.cz/wp-content/uploads/CS_dejiny_web_komplet.pdf#page=783 – druhá kultura, festivaly 1974/1976/1977/1979, represivní kontext.
+- Historický archiv PPU 1971–1975: https://plastic-people.cz/historie-skupiny/1971-1975/ – Rudolfov a Postupice.
+- ÚSTR, studie a archivní materiály: https://www.ustrcr.cz/ – doplňovat dobové represivní dokumenty a soudní souvislosti.
+
+### Další postup
+1. Zkontrolovat existující profily a eventy PPU, DG 307, Umělé hmoty, Hever & Vazelína, Sen noci svatojánské band, Adept a dalších projektů z těchto pramenů; nejprve deduplikovat, pak doplnit profily a source JSON.
+2. Zpracovat Rudolfov 1974 jako přesný případ rozdílu mezi plánovanou a skutečnou účastí; místo/venue pojmenovat jen podle doloženého dobového zdroje.
+3. Projít Postupice 1974 a Bojanovice 1976: ověřit datum, skutečné účinkující, pořadatele, lokaci a zdrojové rozpory; teprve poté vytvářet/aktualizovat eventy.
+4. Zpracovat Hrádeček 1977 a propojit s již existujícími profily a nahrávkami.
+5. Navázat na Novou Vísku 1979 a již existující eventy 000302/000303; nehledat znovu potvrzené údaje, soustředit se na nové vazby a dosud nevyřešené rozpory.
+6. Pokračovat do 80. let přes prameny Vokno, samizdat, archivy účastníků a ÚSTR; zahrnout i méně známé regionální projekty, pokud jsou identifikovatelné.
+
+- Tento krok zatím mění metodiku a pořadí výzkumu; žádný nový koncertní event ani kapelní profil nebyl vytvořen pouze na základě přehledového článku. Counters se nemění. Produkční import zůstává zakázán.
