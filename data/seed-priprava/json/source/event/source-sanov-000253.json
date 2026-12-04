@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Šanov 1 – Live Praha",
+  "url": "https://www.projektpunk.cz/online/Sanov",
+  "domain": "projektpunk.cz",
+  "reliability": "secondary",
+  "note": "Projekt Punk uvádí dochovanou koncertní nahrávku „Live Praha“ z roku 1989. Přesné datum a venue nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000253",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000046",
+      "fields": [
+        "name",
+        "discography",
+        "concert_history"
+      ]
+    }
+  ]
+}
