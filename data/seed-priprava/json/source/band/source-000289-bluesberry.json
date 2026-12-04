@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "title": "Bluesberry – pražská bluesová skupina",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000421&option=com_mdictionary&task=record.record_detail",
+  "domain": "ceskyhudebnislovnik.cz",
+  "reliability": "institutional",
+  "note": "Český hudební slovník dokumentuje historii Bluesberry od roku 1971; archiv Jazzklubu potvrzuje koncert v Mariánském Údolí 30. 11. 1984.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000289",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000500",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000153",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
