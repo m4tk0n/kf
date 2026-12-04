@@ -1,0 +1,105 @@
+{
+  "type": "event",
+  "title": "Mírový koncert Olofa Palmeho – program a průběh",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1987_02_ocr.pdf#page=1",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobový report z roku 1987 dokládá pořadí úvodních vystoupení H.R.B., Die Toten Hosen a NO 55 a skutečnost, že Die Toten Hosen nahradili plánované Einstürzende Neubauten. Pozdější účinkující a okolnosti zásahu doplňuje vzpomínková rekonstrukce Muzikus, dobové sdělení VONS a archivní materiály ABS.",
+  "searched_languages": [
+    "cs",
+    "de",
+    "en"
+  ],
+  "negative_findings": [
+    "Einstürzende Neubauten byli ohlášeni, ale nevystoupili; jejich set byl zrušen před zahájením.",
+    "Odhady návštěvnosti se rozcházejí mezi přibližně 10 000, 12 000 a 10–13 tisíci; přesný počet není stanoven.",
+    "Miroslav Žbirka a COP byli podle vzpomínkové rekonstrukce z programu vyřazeni ještě před akcí."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "lineup",
+        "tour_id"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000252",
+      "fields": [
+        "name",
+        "country",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000253",
+      "fields": [
+        "name",
+        "country",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000254",
+      "fields": [
+        "name",
+        "country",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000255",
+      "fields": [
+        "name",
+        "country",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000256",
+      "fields": [
+        "name",
+        "country",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000095",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "event_location"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000002",
+      "fields": [
+        "name",
+        "band_ids",
+        "start_date",
+        "end_date",
+        "stops"
+      ]
+    }
+  ]
+}
