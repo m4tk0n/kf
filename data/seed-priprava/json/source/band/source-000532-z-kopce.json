@@ -1,0 +1,49 @@
+{
+  "type": "band",
+  "title": "Z kopce / Ošklid – Brno",
+  "reliability": "high",
+  "note": "Profil propojuje Z kopce a pozdější název Ošklid podle ČT Bigbít a Encyklopedie dějin města Brna. Dobová reportáž z Čertova kola zachovává původní název Z kopce.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2659-z-kopce-osklid/",
+      "note": "ČT Bigbít: vznik v roce 1985, Brno, raná sestava, přejmenování na Ošklid a diskografie."
+    },
+    {
+      "url": "https://encyklopedie.brna.cz/home-mmb/?acc=profil-udalosti&load=3779",
+      "note": "Městská encyklopedie: založení, zákaz v roce 1987 a přechod k názvu Ošklid."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=951-Z-kopce",
+      "note": "Doplňující obsazení a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Dobová reportáž potvrzuje účast pod názvem Z kopce."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000532",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
