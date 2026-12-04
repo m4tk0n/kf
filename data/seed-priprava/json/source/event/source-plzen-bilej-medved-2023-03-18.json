@@ -1,0 +1,51 @@
+{
+  "type": "event",
+  "title": "Plzeň – E!E, S.A.S. a Zbytkáč, Bílej Medvěd 18. 3. 2023",
+  "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Tři samostatné koncertní archivy (S.A.S., E!E, Zbytkáč) potvrzují stejný line-up, datum, místo a čas; E!E a S.A.S. uvádějí také vstupné 230/250 Kč.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000137",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "price",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000011",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000174",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000003",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
