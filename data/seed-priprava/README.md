@@ -88,14 +88,14 @@ Adresářová struktura rozděluje akce podle země, roku a měsíce, aby se ani
 - známý rok, neznámý měsíc: `event/<iso2>/<yyyy>/#/`;
 - neznámý rok: `event/<iso2>/#/`.
 
-Název souboru je vždy `<date>_<id>_<slug>.json`. Příklady:
-- `event/cz/2022/10/2022-10-29_000000_sps-tour-brno.json`
+Název souboru je vždy `<date>_<id>_<slug>.json`; `slug` vychází z názvu akce (`title`) a nikdy neobsahuje město konání. Město se ukládá výhradně do samostatného pole `city`. Příklady:
+- `event/cz/2022/10/2022-10-29_000000_sps-jsme-v-hajzlu-tour-2022.json`
 - `event/sk/2002/07/2002-07-20_000123_punk-island-vol-1.json`
 - `event/cz/1988/12/1988-12-xx_000124_nazev-akce.json`
 - `event/cz/1988/#/1988-xx-xx_000125_nazev-akce.json`
 - `event/cz/#/xxxx-xx-xx_000126_nazev-akce.json`
 
-Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Měsíční adresář je dvoumístný (`01` až `12`). U vícedenní akce rozhoduje doložený měsíc a datum začátku. Země je zemí konání akce. Neznámý rok se ukládá do společného `event/#/`, nikoli do smyšlené země.
+Datum je vždy zachováno v názvu. Neznámé části data se zapisují malými písmeny `xx`; nevynechávají se a nenahrazují odhadem. Měsíční adresář je dvoumístný (`01` až `12`). U vícedenní akce rozhoduje doložený měsíc a datum začátku. Země je zemí konání akce. Neznámý rok se ukládá do společného `event/#/`, nikoli do smyšlené země. `title` obsahuje pouze vlastní název akce; nepřipojuje se k němu město ani název místa konání. Město je pouze v `city` a místo je určeno přes `venue_id` (případné `venue_name` je jen zobrazovací údaj). Ani slug názvu souboru nesmí obsahovat město. U zastávek téhož turné se stejným `title` rozlišují soubory datem a ID, nikoli městem.
 
 ### 3.4 Tour
 
