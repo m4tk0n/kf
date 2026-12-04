@@ -165,3 +165,16 @@ Dohledat přesný areál a dokumentární záznam Live in Bzenec; prověřit prv
 
 ### Další přesné pokračování
 Dohledat dobové a archivní prameny k F.A.S. v divadélku Albatros a Opatově před 11. 6. 1988; rozřešit datum Rockmise 6. vs. 16. 9. 1989 a identitu Vindobony; dále ověřovat první koncert Orlíku u Bílého koníčka a přesná data koncertů v Hotelu Tichý, V Zálesí, Rokosce a KD Opatov. Poté pokračovat zpět do roku 1987 a dříve v pražské hardcore/punkové síti F.A.S., Plexis, A 64 a Kečup.
+
+
+## Znouzectnost – první veřejné vystoupení a plzeňská scéna 1986 (2026-12-05)
+
+- Ověřen první veřejný koncert Znouzectnosti **26. 11. 1986** ve vysokoškolském klubu Oko v Plzni. Datum a místo potvrzuje oficiální archiv ZNC; výroční reportáže z roku 2016 potvrzují návrat kapely do stejného prostoru po třiceti letech.
+- Založeno venue **000151 – Vysokoškolský klub Oko**, adresa Kollárova 1239/19, Plzeň. Identitu historického prostoru podporuje výroční koncert na stejném místě; přesná adresa je doložena rozhovorem s členy Znouzectnosti.
+- Založen event **000487 – Přehlídka mladých talentů**, 26. 11. 1986, venue 000151. Potvrzené kapely: Znouzectnost **000144**, AK Plech **000608**, PVC **000607** a Tančírna **000609**.
+- Založeny profily **PVC 000607** (Litice u Plzně, 1984–1987; sestava Petr Černý, Zdeněk Havlíček, Petr Hoščálek), **AK Plech 000608** (Miloš Annetta, Tomáš Hrubý, Petr Nosek; rozpad začátkem 1987) a **Tančírna 000609** (novovlnné klávesové duo; další údaje neznámé). Profily jsou propojeny s eventem a mají samostatné source dossiers.
+- Důležitý rozpor v line-upu: oficiální archiv ZNC a retrospektiva z roku 1997 uvádějí O.P.M., zatímco akademická práce Jany Petrové identifikuje AK Plech a výslovně datuje vznik O.P.M. až na jaro 1987. O.P.M. proto není do line-upu 1986 přidáno; rozpor zůstává zaznamenán. Tepláková holka se objevuje pouze v retrospektivě z roku 1997 a zatím není potvrzena nezávislým pramenem.
+- Counters: band **609**, venue **151**, event **487**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Rozvinout nejvýše tři hrany od nových kapel: ověřit další koncerty a identitu Tančírny, dohledat případné další akce PVC a AK Plech a pokračovat přes plzeňskou síť Znouzectnost–PVC–AK Plech–O.P.M. do let 1985–1987. Nezakládat Teplákovou holku ani O.P.M. jako účinkující 1986 bez nového důkazu.
