@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/62-energie-g/",
   "domain": "ceskatelevize.cz",
   "reliability": "secondary",
-  "note": "ČT Bigbít výslovně označuje vystoupení v Edenu v květnu 1979 za první koncert Energie G a uvádí Extempore jako hlavní kapelu. Přesný den a konkrétní sál nejsou doloženy.",
+  "note": "ČT Bigbít výslovně označuje vystoupení v Edenu v květnu 1979 za první koncert Energie G a uvádí Extempore jako hlavní kapelu. Přesný den a konkrétní sál nejsou doloženy. Další pramen ČT Bigbít o Extempore uvádí, že kapela během 8. PJD v květnu 1979 hrála neoficiálně v Edenu a na parníku Děvín; ztotožnění vystoupení v Edenu s prvním koncertem Energie G zůstává pravděpodobné, ale ne zcela výslovně potvrzené.",
   "links": [
     {
       "entity_type": "event",
@@ -34,6 +34,15 @@
       "fields": [
         "name",
         "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
         "genres",
         "description"
       ]
