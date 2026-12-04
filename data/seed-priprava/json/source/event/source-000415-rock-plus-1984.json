@@ -1,0 +1,42 @@
+{
+  "type": "event",
+  "title": "1984 – koncertní debut na Rock Plus, Rzeszów, březen 1985",
+  "url": "https://www.wzrocktv.pl/wzrockowe-zespoly/1984",
+  "domain": "wzrocktv.pl",
+  "reliability": "secondary",
+  "note": "Sekundární historický profil uvádí první koncert 1984 na rzeszovské přehlídce Rock Plus v březnu 1985. Přesný den a místo konání nebyly dohledány.",
+  "searched_languages": [
+    "pl",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Přesný den vystoupení nebyl nalezen.",
+    "Přesný sál/klub přehlídky Rock Plus nebyl ověřen.",
+    "Projekt Modeln z roku 1984 je předchůdcem skupiny 1984, nikoli aliasem stejné sestavy."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000415",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000484",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
