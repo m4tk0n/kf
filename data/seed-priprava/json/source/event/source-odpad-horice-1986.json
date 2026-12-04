@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Odpad – Hořice u Kuzmy",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2741-odpad/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil Odpadu uvádí nahrávku Live Hořice – u Kuzmy z listopadu 1986.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000148",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000193",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
