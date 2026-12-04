@@ -4,11 +4,11 @@
   "state": "in_progress",
   "completed": {
     "bands": 233,
-    "venues": 89,
+    "venues": 90,
     "events": 271,
     "tours": 1
   },
-  "open": "Pokračovat koncertní historií Nátěrové hmoty (000213) do 31. 12. 1990: ověřit další koncerty 1986–1989, rozpor prvního vystoupení Jaroměř 12/1985 vs Dobruška 12/1984 a nejistou účast na pardubické akci Našrotu v dubnu 1990. U A 64 (000231) dohledat tištěnou koncertní kartu z reedice Demo 1984 a doplnit jednotlivé doložené koncerty. Neopakovat eventy 000259, 000266, 000268, 000270, 000271, 000272.",
+  "open": "Pokračovat koncertní historií HNF 1985–1988: dohledat další konkrétní koncerty a přesný line-up Zborné 2. 11. 1985 z úplného čísla Lysohlav 1/1988; ověřit, zda Závodnička 5 nebo Čerstvě natřeno skutečně vystoupily na této konkrétní akci. Nezaměňovat se Zbornou v září 1988 (event 000172: Našrot + Helmutova stříkačka + Závodnička 5). Dále pokračovat otevřenými větvemi Nátěrová hmota (000213) a A 64 (000231), bez opakování existujících eventů.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -64,6 +64,7 @@
     "Přidán event 000270 – undergroundová akce v Hrádku u Nechanic/Hrádku u Hořic v květnu 1988, lineup Našrot, Gumovej knedlík, Kmitací Adaptér (pozdější N.V.Ú.), Nátěrová hmota, Záře, Hudební hluch a Naše žití visí na vlásku. Přidány profily Záře 000232 a Gumovej knedlík 000233 včetně source JSON a indexů.",
     "Nátěrová hmota: přidán doložený event 000271 v Jaroměři na konci prosince 1985 podle PNBO; sekundární zdroj uvádí odlišný první koncert v prosinci 1984 v Dobrušce, rozpor zůstává otevřený. Potvrzena také účast na Hrádku v květnu 1988.",
     "A 64: přidán event 000272 – definitivní poslední doložený koncert v Kladně 2. 11. 1984. Profil upřesněn o rozpor počtu koncertů duben–červen 1984 (ČT uvádí nejméně deset, Fobiazine sedm); koncertní karta z reedice Demo 1984 je potvrzena jako součást tištěné přílohy, ale její konkrétní seznam není ve veřejném článku.",
-    "Kontrolní přepočet úplného Git tree po poslední dávce: 233 kapel, 89 míst, 271 akcí a 1 turné. Counters.event=272 je poslední přidělené ID, nikoli počet souborů; ID se znovu nepoužívají."
+    "Kontrolní přepočet úplného Git tree po poslední dávce: 233 kapel, 89 míst, 271 akcí a 1 turné. Counters.event=272 je poslední přidělené ID, nikoli počet souborů; ID se znovu nepoužívají.",
+    "Zpřesněn existující event Zborná 1985 (000143) na 2. 11. 1985 a Hostinec U Lípy, sál; přidáno místo 000090, source JSON a aktualizován profil HNF. Line-up zůstává pouze HNF; Závodnička 5 a Čerstvě natřeno nejsou potvrzeny jako účinkující této konkrétní akce. Našrot je chronologicky vyloučen (vznik 1988) a jeho samostatná akce ve Zborné v září 1988 zůstává event 000172. Git tree ověřuje 233 kapel, 90 míst, 271 akcí a 1 turné; counters.event=272 je poslední přidělené ID. Produkční import zůstává vypnutý."
   ]
 }
