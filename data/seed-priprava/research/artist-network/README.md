@@ -2805,3 +2805,11 @@ Další krok:
 1. Vytěžit kompletní dobové programy a archivní materiály 8. Pražských jazzových dnů 23.–27. 5. 1979; rozlišit jednotlivé scény a koncerty a prověřit identitu všech účinkujících, kteří dosud nemají profil.
 2. Chronologicky pokračovat v nejstarších větvích alternativní a punkové scény 1977–1981; zvláštní pozornost věnovat dobovým fanzinům, Jazzové sekci a zahraničním stopám.
 3. Všechny nové akce omezit na roky do 2000 včetně; žádné pozdější eventy nepřidávat.
+
+
+## Libouchec – Extempore, 3. 3. 1979
+
+- Záznam **000298** byl zpřesněn z měsíce března na přesné datum **3. 3. 1979**. Původní soubor s `1979-03-xx` byl přejmenován na `1979-03-03_000298_punkova-tancovacka-extempore.json` a index opraven.
+- Nové místo **000133 – Restaurace Dům svobody, Libouchec**. Adresa zůstává null, protože nebyla ověřena.
+- Přesné datum a místo potvrzují oficiální koncertní archiv a fotoarchiv MCH Bandu; dále UNI, Národní muzeum a kniha Mikoláše Chadimy *Alternativa I*. Zdroje rozlišují samotný koncert od následného policejního zásahu proti návštěvníkům po odchodu ze sálu.
+- Counters nyní: band **541**, venue **133**, event **437**, tour **3**. Produkční import neproveden.
