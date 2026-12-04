@@ -1830,3 +1830,14 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 4. U Attacku dohledat plné skeny obou čísel a ověřit rozhovor s HNF i případné koncertní reportáže.
 
 Žádné nové band, venue ani event entity nebyly touto bibliografickou aktualizací založeny; produkční data nebyla změněna.
+
+## Nový propojený pramen – Za 2 piva a Rocková bilance ’88 (2026-12-04)
+
+- Za 2 piva je doložený hudební fanzin z let 1988–1991, předchůdce magazínu UNI. Popmuseum jej charakterizuje jako svérázný fanzin na přelomu 80. a 90. let; profil Eduarda Svítivého na magazínu UNI potvrzuje jeho úzké spojení s periodikem a návaznost na vznik UNI.
+- OCR čísla 64 (1988) obsahuje dobovou recenzi „Rock-Bilance ’88 v Lucerně“. Autor popisuje vystoupení Zóny A, HNF a Michael’s Uncle; celý text recenze jmenuje také MCH Band, Echt! a Psí vojáky.
+- Jde o nezávislý dobový pramen k již existujícímu eventu 000142 – Rocková bilance ’88, Lucerna – Velký sál. Nezakládat duplicitní event. Datum zůstává na úrovni prosince kvůli rozporu 3. vs 4. 12. 1988, který je už zaznamenán v eventu a jeho source JSON.
+- Za 2 piva bylo přidáno do rejstříku json/index/indexf.json s vazbami na event 000142 a šest potvrzených účinkujících. Tím se doplnila další přímá cesta fanzin → dobová reportáž → koncert → kapely/místo.
+- Zdroje: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf ; https://www.popmuseum.cz/knihovna/hudebni-casopisy ; https://www.magazinuni.cz/autori/eduard-svitivy/ ; https://muzika-komunika.blogspot.com/2010/12/
+
+### Navazující krok
+- Pokračovat vytěžováním dalších čísel Za 2 piva z archivu Scriptum, ale jen pro konkrétní koncertní reportáže, kapely a místa; nepřepisovat obecné hudební zmínky na eventy.
