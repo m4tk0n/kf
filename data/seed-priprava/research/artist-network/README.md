@@ -666,3 +666,12 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Záměrně nebyly vytvořeny eventy pro tři hostování Mikoláše Chadimy s J. J. Neduhou a The Rock & Jokes Extempore Band (22. 6., 28. 6. a 15. 12. 1990), protože archiv je výslovně neoznačuje jako vystoupení MCH Bandu. Samostatná „Ex Extempore Chiefs Jam Session“ ve Vídni 8. 4. 1989 je také zatím mimo eventovou větev MCH Bandu.
 - Čítače po této dávce: kapely 208, místa 87, akce 250, turné 1. Produkční import zůstává vypnutý.
 - Další krok: ověřit, zda se na některých festivalech 1989–1990 potkali MCH Band a punkové kapely; doplnit společné line-upy pouze z plakátů, archivů nebo nezávislých svědectví. Poté rozšířit samostatné koncertní větve Buřinek II, Šanova 1 a účastníků HNF Rockfestů.
+
+
+## Buřinky II – koncertní a nahrávací síť (4. 12. 2026)
+
+- Rozšířen profil `000181` podle oficiálního webu kapely a Projektu Punk: druhý koncert na jaře 1989 v Dolní Lhotě s MCH Bandem; další hraní zejména v Ostravě a okolí, kluby Rockhill, C5 a návrat do Žaláku na akci Pogo. Přesná data těchto koncertů zatím chybí, proto z nich nejsou vytvářeny samostatné eventy.
+- Na konci roku 1989 odešli David Shorf (baskytara) a Vratislav Narovec (kytara); Shorfa nahradil Miroslav „Čilka“ Hudeček. Demo `Mrtvot` (1990) vzniklo za pomoci Richarda Pastrňáka a Richarda Kroczka Jr. ze skupiny Buty. Buty zatím nedostávají vlastní profil, protože v tomto kontextu jsou doloženi jako spolupracovníci nahrávky, nikoli jako punková kapela.
+- Projekt Punk uvádí dochované nahrávky `Rockfest` (1990), `Live Vyšní Lhoty` (1991), `Live Ostrava` (rok neznámý) a `Live Vilímkovice` (1995). Vytvořeny eventy `000251` (Vyšní Lhoty, 1991) a `000252` (Vilímkovice, 1995) s rokem jako jedinou časovou přesností. Bez data a místa nebyly domýšleny konkrétní venue.
+- `Rockfest` (1990) zůstává pouze nahrávkovou stopou; nepodařilo se potvrdit, že šlo o samostatný festivalový ročník. Historický Rockfest skončil v roce 1989 a transformace v roce 1990 se podle Popmusea nepodařila, proto se event nezakládá.
+- Počet eventů po této dávce: 252. Další krok: dohledat datované koncerty Buřinek II v Rockhillu, C5 a na Pogo v Žaláku; ověřit, zda existují plakáty, dobové recenze nebo záznamy, které dovolí vytvořit přesné eventy.
