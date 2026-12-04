@@ -415,3 +415,17 @@ Aktualizováno: 2026-12-04
 ## Důležité provozní zjištění
 
 - `install/seed_research/README.md` je dostupný a byl načten. Odkazuje na `data/seed-priprava/README.md`, `RESEARCH.md` a `status.json`; první dva dokumenty v aktuální větvi repozitáře chybějí. `status.json` a `counters.json` byly nyní založeny. Datová struktura se proto řídí existujícími JSON příklady a metodikou v install README; chybějící dokumentaci je nutné doplnit po ověření všech očekávaných polí.
+
+
+## Rekurzivní rozšíření sítě – stav 4. 12. 2026
+
+- Základní větev: `S.P.S. → Turné Jsme v hajzlu 2022` – 14 zastávek, 14 míst, včetně ověřené plzeňské vazby na S.N.A.D.
+- Rekurze pokračovala přes S.N.A.D., Falešný Obvinění, S.A.S., S.V.Z., S.P.S., E!E a koncertní archivy regionálních kapel.
+- Rozšířeny koncerty 2010–2013 v Plzni-Božkově (Pod kopcem), Teplicích, Neznašovech, Domažlicích, Nýřanech, Stodě, Stříbře, Rokycanech, Tlumačově, Žihli a dalších místech.
+- Přidány festivaly Old Punx fest 2010, Anti komunist fest II. 2010, Úmrtí Sida fest 2011 a 10. Úmrtí Sida fest 2012; u dostupných programů jsou uloženy přesné časy vystoupení a přechody přes půlnoc.
+- Aktuální počty v pracovních datech: 80 profilů kapel/aktů, 29 míst, 49 koncertů/festivalů a 1 turné. ID jsou vedena v `data/seed-priprava/counters.json`; stav v `data/seed-priprava/status.json`.
+- Všechny entity jsou zapsány do `data/seed-priprava/json/`, včetně indexů podle země/abecedy/roku a zdrojových záznamů v `json/source/`. Záznamy nejsou importovány do produkce.
+- Zahraniční kapely byly přidány pouze tehdy, když jsou doložené na české/slovenské akci (např. Konflikt, Zóna A, Vice Squad, Reakcja, Cyanide Pills, Drugsmokkel, Kezus Krijst).
+- Nejasné identity jsou zachovány jako provizorní nebo neúplné záznamy (např. Ex-Tip, P.S., BroumBand, VHS); nebyly sloučeny s podobně pojmenovanými projekty bez důkazu.
+- Adresy míst zůstávají null, pokud nebyla ověřena konkrétní historická adresa; současná adresa nebyla automaticky přenesena do historického koncertu.
+- Další větev k procházení: kompletní archiv S.A.S. 2011–2014, koncertní archivy nově přidaných kapel (Vision Days, Zóna A, Do řady!, V3SKA, P.V.A., Punk Floid, E!E, Plexis, Apple Juice, Nežfaleš) a jejich festivalové vazby.
