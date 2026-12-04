@@ -1,0 +1,86 @@
+{
+  "type": "event",
+  "id": "000021",
+  "title": "Koncert v Pod kopcem",
+  "date": "2010-11-20",
+  "start_date": "2010-11-20",
+  "end_date": "2010-11-20",
+  "country": "CZ",
+  "city": "Plzeň-Božkov",
+  "venue_id": "000016",
+  "venue_name": "Pod kopcem",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "18:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000026",
+      "name": "Ani Krok Späť!",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000027",
+      "name": "Disdainful",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000021",
+      "name": "Neparkovat vjezd",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": "000022",
+      "name": "Pilsner Oiquell",
+      "participation_status": "performed",
+      "billing": 4
+    },
+    {
+      "band_id": "000028",
+      "name": "Prilično Prazni",
+      "participation_status": "performed",
+      "billing": 5
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 6
+    },
+    {
+      "band_id": "000025",
+      "name": "The Riot",
+      "participation_status": "performed",
+      "billing": 7
+    }
+  ],
+  "lineup_note": "Archiv místa uvádí sedm kapel a začátek v 18:00; pořadí seznamu není potvrzeným pořadím vystoupení.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=58",
+      "note": "Archiv Pod kopcem potvrzuje datum 20. 11. 2010, místo, začátek a všech sedm kapel."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=1681",
+      "note": "Archiv The Riot potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=1685",
+      "note": "Archiv Neparkovat vjezd potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://www.svornost.com/rozhovor-prilicno-prazni/",
+      "note": "Rozhovor s Prilično Prazni uvádí vystoupení v Plzni 20. 11. 2010."
+    }
+  ]
+}
