@@ -1841,3 +1841,9 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 
 ### Navazující krok
 - Pokračovat vytěžováním dalších čísel Za 2 piva z archivu Scriptum, ale jen pro konkrétní koncertní reportáže, kapely a místa; nepřepisovat obecné hudební zmínky na eventy.
+
+
+### Kandidátní shoda: In Flagranti č. 12 a Punkeden 1989
+- Popis In Flagranti č. 12 uvádí „Koncert PUNK EDEN“ a jména Lord Alex, Mladé rozlety, UK Subs a Cure. Oficiální koncertní archiv Zóny A samostatně eviduje 6. 10. 1989, Praha – Žofín, akci Punkeden s Lord Alex, Spray, Tři sestry, Plexis a Telex.
+- Jde o možnou, nikoli zatím prokázanou shodu. Rozdílný seznam kapel může znamenat, že číslo 12 popisuje více témat nebo jinou akci; bez skenu článku se nesmí ztotožnit line-up ani založit vazba In Flagranti → event.
+- Zdroje: https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-12.html ; https://www.zonaa.sk/koncerty.html
