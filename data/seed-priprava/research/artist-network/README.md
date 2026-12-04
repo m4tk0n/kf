@@ -1734,3 +1734,12 @@ Po doplnění je v pracovním seznamu 25 konkrétních koncertních položek (23
 - 21. 12. 2004 Praha – Futurum je navíc potvrzen i v archivu Houby jako „Vánoční koncert“; dobová reportáž v Proteinu výslovně jmenuje Selfish a Houba jako předkapely Iné Kafe. Zdroje: https://archiv.houba.info/koncerty.php?odehrane=ano ; https://www.protein.ymca.cz/storage/1240825335_sb_p_05_01.pdf#page=25
 - Identifikační filtr: u výsledků s pouhým názvem Selfish byly vyřazeny zahraniční koncerty finské/americké/anglické stejnojmenné skupiny. Pro český profil vyžadovat shodu s pop-punkem, Tuchlovicemi/Kladenskem, členy Reeko–Maart–Domek–Novas nebo návazností na českou scénu. Profil Bandzone `Selfish pop-punk / Tuchlovice`: https://bandzone.cz/selfish?at=info
 - Po této dávce nebyl nalezen další nový koncertní termín, který by splnil důkazní standard. Počet zůstává 25 položek (23 potvrzených + 2 nejisté). Nové event JSON ani indexy/čítače nebyly vytvořeny ani měněny.
+
+
+## Fanziny a samizdatová periodika – rejstřík
+
+- Na základě rešerše československých fanzinů a samizdatů byl vytvořen samostatný rejstřík `data/seed-priprava/json/index/indexf.json`.
+- Zahrnuté tituly: Voknoviny, Attack, Schrott Magazin (Biafra), In Flagranti, Šot, Sračka, Mašurkovské podzemné a Pogo Journal.
+- Rejstřík zachycuje bibliografické údaje, doložené vazby na kapely/akce, archivní rozcestníky a stav ověření. Není katalogem jednotlivých čísel a nezakládá nové kapelní, koncertní ani místní entity.
+- U záznamů označených jako `provisional` je nutné doplnit přímé bibliografické nebo dobové zdroje. Obecný archivní rozcestník není považován za přímý důkaz konkrétního údaje.
+- Zatím nebyly vytvořeny nové koncerty ani importována data do produkce. Další krok ve fanzinové větvi: dohledat přesné archivní URL a bibliografické údaje jednotlivých titulů/čísel, poté z jejich obsahu vytěžit pouze konkrétně doložené kapelní a koncertní vazby.
