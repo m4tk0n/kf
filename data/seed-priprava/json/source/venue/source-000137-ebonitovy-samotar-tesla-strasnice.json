@@ -1,0 +1,31 @@
+{
+  "type": "venue",
+  "title": "ZK Tesla Strašnice",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Místo konání koncertu Ebonitový samotář dne 1977-12-10. Závodní klub Tesla Strašnice v Čáslavské ulici na Praze 3. Prostor sloužil také koncertům a kulturním pořadům; Extempore zde 10. 12. 1977 uvedlo Ebonitový samotář.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000137",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000443",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
