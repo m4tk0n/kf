@@ -11,6 +11,12 @@ Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tour
 - After 1990, include non-punk genres only where a documented punk connection remains.
 - Historical foreign-band expansion through 31 December 1999 is allowed: add foreign bands when they are documented participants in a researched historical concert, festival or tour, even if the event has no direct Czech/Slovak performer. Jarocin and comparable historical festival networks may therefore form their own connected research branches. Build profiles and follow their documented event/venue/band links within the historical scope; do not expand unrelated scenes without a verified graph edge. Foreign venues are added when needed to represent a documented event.
 
+## Historical band catalogue rule
+
+- User instruction: for the historical period through 31 December 1990, save every identifiable band encountered in relevant research sources, regardless of genre and even if it has no direct Czech/Slovak event edge yet. The goal is to preserve historical context and source trails that may later reveal connections.
+- Create a source-backed band profile with the best available biography, timeline, genre, discography and aliases. Mark partial profiles honestly and leave unknown fields null. Do not label non-punk bands as punk.
+- This catalogue rule does not authorize inventing event participation or linking a band to an event without evidence. It also does not require expanding unrelated scenes indefinitely: follow further links only where research sources establish a relevant historical context or graph edge.
+
 ## Historical and international source coverage
 
 - For every historical record dated on or before 31 December 1990, search both Czech/Slovak sources and relevant foreign-language sources. This is mandatory even when the event took place in Czechoslovakia or the band is Czech/Slovak.
