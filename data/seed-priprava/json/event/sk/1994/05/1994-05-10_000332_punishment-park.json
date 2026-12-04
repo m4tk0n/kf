@@ -8,7 +8,7 @@
   "country": "SK",
   "city": "Nitra",
   "venue_id": null,
-  "venue_name": "Klub Vistat",
+  "venue_name": null,
   "tour_id": "000003",
   "event_type": "concert",
   "status": "performed",
@@ -21,9 +21,15 @@
       "name": "Punishment Park",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": "000364",
+      "name": "Ostrov P",
+      "participation_status": "performed",
+      "billing": null
     }
   ],
-  "lineup_note": "Vlastní koncertní archiv Punishment Park uvádí tuto zastávku během evropského turné v dubnu a květnu 1994. Uváděný název prostoru je převzat z archivního itineráře; identifikátor místa zatím není propojen.",
+  "lineup_note": "Vlastní koncertní archiv Punishment Park uvádí tuto zastávku během evropského turné; archiv DIY fanzinů potvrzuje společné vystoupení s Ostrov P. Zdroje se rozcházejí v názvu prostoru: norský archiv uvádí Klub Vistat, fanzinový archiv Klub Tatra. Venue zůstává nepropojená do vyřešení rozporu.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -37,6 +43,10 @@
     {
       "url": "https://octoberpartyrecords.r01.no/artists/punishment-park/history",
       "note": "Historie kapely potvrzuje čtyřapůltýdenní turné přes Polsko, Slovensko, Českou republiku a Německo."
+    },
+    {
+      "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
+      "note": "Archiv DIY fanzinů uvádí 10. 5. 1994 Punishment Park + Ostrov P v Nitře, klub Tatra."
     }
   ]
 }
