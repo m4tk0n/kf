@@ -1,0 +1,62 @@
+{
+  "type": "event",
+  "title": "Koncert věnovaný Františku Bakulému a jeho zpěváčkům",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf",
+  "domain": "scriptum.cz",
+  "reliability": "secondary",
+  "note": "Dobová recenze datuje akci na 23. 4. 1988, uvádí název, počet diváků, pořadí a všechny účinkující.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000170",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000204",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000205",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000201",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000206",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000198",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
