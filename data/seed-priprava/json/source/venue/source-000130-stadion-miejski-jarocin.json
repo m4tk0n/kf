@@ -1,0 +1,44 @@
+{
+  "type": "venue",
+  "title": "Stadion Miejski Jarocin – hlavní scéna festivalu",
+  "reliability": "high",
+  "note": "Adresa Sportowa 6 je ověřena oficiálním klubovým webem. Polské prameny potvrzují, že stadion byl jednou ze dvou festivalových scén v Jarocinu v roce 1985; reportáž Sado-Maso popisuje hlavní stadionovou část a vystoupení Precedens.",
+  "sources": [
+    {
+      "url": "https://jarota.com/stadion/",
+      "note": "Oficiální adresa Stadionu Miejskiego Jarocin."
+    },
+    {
+      "url": "https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=18",
+      "note": "Jarocin 1985: dvě festivalové scény, amfiteátr a stadion."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+      "note": "Dobová reportáž popisuje hlavní stadion a vystoupení Precedens."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000130",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000431",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_ids",
+        "lineup"
+      ]
+    }
+  ]
+}
