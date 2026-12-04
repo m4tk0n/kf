@@ -2154,3 +2154,48 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 5. Projít vznik a nahrávání alba „Pakáreň“ (1990–1991), dobové recenze, kompilace a koncerty s novou sestavou po odchodu Oziho.
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+
+## Slobodná Európa – první roky a koncertní síť 1987–1991 (checkpoint 2026-12-04)
+
+### Ověřené profily a nové identity
+- Slobodná Európa 000507: vznik koncem 1989, první sestava Whisky / Sveťo Korbeľ / Braňo Alex / Ozi; profil aktualizován o koncerty a diskografii 1990–1991.
+- Extip 000508: předchozí kapela Sveťa Korbeľa a zkušebnové zázemí Slobodné Európy.
+- Pidżama Porno 000509 (PL, Poznań): nový profil; oficiální polská historie potvrzuje československé turné v roce 1990. Přepis „Pydžama Porno“ v archivu Zóny A je veden jako alias, nikoli samostatná kapela.
+- Temelín 000510: nový částečný profil jednočlenného studiového projektu Jiřího Křivky. Není účastníkem koncertu Akce Punk; jeho dvě skladby na kompilaci jsou studiové.
+- Další existující propojené kapely: Zóna A 000056, Kosa z nosa 000475, Zeměžluč 000380, Tři sestry 000223, Plexis 000037, Šanov 1 000046.
+
+### Založené koncertní záznamy
+- Event 000418: 20. 2. 1990, Brno-Tuřany – Pidżama Porno, Zeměžluč, Extip. Bez Slobodné Európy.
+- Event 000419: 22. 2. 1990, Žďár nad Sázavou – Pidżama Porno, Extip. Bez Slobodné Európy.
+- Event 000420: 23. 2. 1990, Trnava-Kopánka – Pidżama Porno, Slobodná Európa, Extip podle archivu Zóny A. Konkrétní sál/amfiteátr není ověřen.
+- Event 000421: 24. 2. 1990, Bratislava-DK Vajnorská, Víkend plný Punku – Pidżama Porno, Slobodná Európa, Extip podle archivu Zóny A.
+- Event 000422: 23. 3. 1990, Bratislava-PKO, Punk's Not Dead – Tři sestry, Slobodná Európa, Plexis podle archivu Zóny A.
+- Event 000423: 19. 4. 1990, Praha-Lucerna, Akce Punk 90 – Tři sestry, Slobodná Európa, Šanov 1, Plexis, Zóna A. Živý záznam potvrzuje účast a čtyři skladby Slobodné Európy.
+- Založena místa 000122 DK Vajnorská a 000123 PKO Bratislava. U obou zůstává adresa null; v historických zdrojích zatím nebyla ověřena.
+- Eventy a místa jsou zaindexovány; source JSON existuje pro každý nový event a novou kapelu.
+
+### Opravené zjištění – kdo skutečně hrál na Akci Punk
+- Akademická studie Michely (Historický časopis 5/2024) uvádí, že skladby Do řady! a Temelínu na LP „Akce Punk“ byly studiové nahrávky a obě kapely na koncertě 19. 4. 1990 nevystoupily.
+- Line-up eventu 000423 proto obsahuje jen Tři sestry, Slobodnou Európu, Šanov 1, Plexis a Zónu A. Do řady! a Temelín se nesmí do eventu přidat jako účinkující.
+- Temelín je v katalogu zachován jako identifikovaný studiový projekt a jeho vazba je k nahrávce/kompilaci, nikoli ke koncertní účasti.
+
+### Rozpor k prvnímu koncertu Slobodné Európy
+- Oficiální archiv Zóny A uvádí Slobodnú Európu 23. 2. 1990 v Trnavě-Kopánce a 24. 2. 1990 v DK Vajnorská.
+- Tentýž archiv uvádí také 23. 3. 1990 na Punk's Not Dead v PKO a 19. 4. 1990 na Akci Punk v Lucerně.
+- Whisky v rozhovoru pro Denník N (4. 11. 2016) říká, že kapela šla „rovnou ze zkušebny“ na první koncert do pražské Lucerny. Jde o retrospektivní výpověď, která je v rozporu s únorovými položkami archivu Zóny A.
+- Rozpor není uzavřen. Únorové eventy jsou založeny s poznámkou, že účast vychází z archivu Zóny A a čeká na nezávislé potvrzení. Trnavská Kopánka není automaticky označena za amfiteátr; konkrétní prostor zůstává neznámý.
+- Předchozí pracovní tvrzení, že 20. 2. Brno a 22. 2. Žďár byly koncerty Slobodné Európy, je chybné: archiv Zóny A u těchto dvou dat uvádí Pidżama Porno a Extip, nikoli Slobodnú Európu. Eventy 000418 a 000419 jsou proto bez Slobodné Európy.
+
+### První alba a nahrávky
+- „Akce Punk“ (1990): čtyři živé skladby Slobodné Európy z koncertu v Lucerně 19. 4. 1990: Šport nás nebaví, Komunistická partiya, Apatia, Ivan.
+- „Punk's Not Dead“ (1990): kompilace obsahuje studiové skladby Slobodné Európy Som ten a Nikdy to tak nebude; nezaměňovat s živou Akcí Punk.
+- „Pakáreň“: původní LP Opus z roku 1991; katalog Musicbase uvádí původní sestavu Whisky, Sveťo Korbeľ, Braňo Alex a Ozi. Sekundární diskografický zdroj uvádí nahrávání v létě 1990 v PKO Bratislava a vydání v únoru 1991.
+- Pidżama Porno: oficiální web potvrzuje demo „Ulice jak stygmaty“ (1989), album „Futurista“ nahrané v roce 1990 a československé turné v roce 1990; po turné se původní sestava rozpadla a obnovila se v roce 1995.
+
+### Povinné jazykové hledání a další práce
+- Provedeno: slovenština/čeština (archiv Zóny A, Denník N, akademická studie, katalogy alb) a polština (oficiální web Pidżama Porno, polské biografické profily).
+- Německé a maďarské zdroje pro koncertní trasu Pidżama Porno/Slobodná Európa zatím nebyly prohledány dostatečně; pokračovat jejich ověřením, zejména zda kapela hrála v zahraničí už v roce 1990–1991.
+- Další krok: dohledat dobové plakáty a tisk k únorovým akcím v Trnavě a Bratislavě, potvrdit či vyvrátit skutečnou účast Slobodné Európy; projít celý koncertní archiv Zóny A a další české/slovenské programy z let 1990–1991, hledat samostatné koncerty Slobodné Európy a první zahraniční koncerty.
+- Poté rozšířit síť o doložené další kapely, festivaly a místa z těchto akcí; neodvozovat koncertní vazby pouze ze souběžné existence kapel nebo z kompilací.
+- Produkční import zakázán; všechna data zůstávají výhradně v data/seed-priprava/.
