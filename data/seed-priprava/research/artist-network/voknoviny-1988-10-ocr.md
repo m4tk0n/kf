@@ -74,3 +74,13 @@ Původní přepis Voknovin č. 10 uváděl „samotu Sokolník“. Nezávislé p
 3. R.U.M. zine – rozhovor, část 5: https://rumzine.com/%E2%80%9E80%E2%80%B3-aneb-o-undergroundu-s-honzou-cholinskym-cast-5
 4. Paměť a dějiny 1/2015, studie „Stojíme u zdi“: https://www.ustrcr.cz/data/pdf/pamet-dejiny/pad1501/078-091.pdf
 5. Voknoviny 1988 č. 10, „Pogo – pogo“: https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=8
+
+
+### Upřesnění: dvě různé akce na Sokolce v roce 1988
+
+Při porovnání zdrojů se ukázalo, že původní sloučení červencového Sokolka I a reportáže „Pogo – pogo“ bylo nepřesné:
+
+- **Sokolka I – 16. 7. 1988 (event 000482):** datum a místo potvrzuje archiv Znouzectnosti; širší line-up uvádí pořadatel Honza Cholínský. Voknoviny nejsou zdrojem tohoto červencového line-upu.
+- **Samostatný koncert – 16. 8. 1988 (event 000483):** Voknoviny popisují akci s Divizí-Teplice, Šanovem II, Lanšbitem, Znouzectností a dalšími skupinami. Encyklopedie československé alternativní scény datuje nahrávku Beatového družstva „Live Sokolka“ na 16. 8. 1988 v Plasích na Sokolce. Proto je srpnová reportáž vedena jako oddělený koncert, nikoli jako Sokolka I.
+- U srpnového koncertu je line-up propojen pouze s doloženými profily: Beatové družstvo Sokolov **000454**, Znouzectnost **000144**, Divize T **000594**, Šanov 1 **000046** (dobový text má variantu Šanov II) a Lanšbit **000595**. Nejmenovaná kladenská skupina a projekt vedený Bumbrlíkem zůstávají bez identity.
+- V encyklopedii je datum nahrávky 16. 8. 1988; oficiální archiv ZNC uvádí samostatnou červencovou akci 16. 7. 1988. Tyto dva doklady se tedy nevylučují.
