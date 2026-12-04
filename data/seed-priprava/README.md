@@ -11,7 +11,7 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 - `json/event/{country}/{year}/{month}/`: event and festival records.
 - `json/tour/`: tour records.
 - `json/source/{entity}/`: source records supporting profiles and event records.
-- `json/index/`: lookup indexes for bands, venues, events and tours.
+- `json/index/`: lookup indexes for bands, venues, events and tours; `indexf.json` is the separate research register of historical fanzines and samizdat periodicals.
 - `json/_examples/`: schema examples.
 - `research/`: research checkpoints and branch notes.
 
