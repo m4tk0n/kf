@@ -711,3 +711,27 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Název `A-A POI` je zachován podle Voknovinového přepisu; akademická práce uvádí také `A-A Pot`. Jde zatím o jednu pravděpodobnou identitu s nevyřešenou podobou názvu, nikoli o dvě kapely.
 - Eventy a všechny nové profily mají source JSON; kapelní indexy podle počátečních písmen byly doplněny a roční index `indexe_cz_1988.json` obsahuje všechny tři akce.
 - Další krok: dohledat původní Voknoviny 7/1988 a související čísla/fanziny pro skutečná jména, města a další koncerty kapel z těchto tří line-upů. Přednostně prověřit Nátěrovou hmotu, Tři sestry, Houpací křeslo, Hudební hluch a Stará dobrou ruční práci; následně navázat na jejich koncerty do konce roku 1990.
+
+
+
+## Rozšíření sítě – A 64 a Nátěrová hmota (4. 12. 2026)
+
+### A 64 (000231)
+- Doplněn profil pražské punkové kapely A 64, varianty zápisu A-64 a A/64; aktivní 1983–1984. Základní sestava: Marcel Průcha (zpěv), Radek „Šimon“ Šimůnek (kytara), Antonín „Tonda“ Hlávka (baskytara), Jan „Limburák“ Limburský (bicí); v roce 1984 hostoval saxofonista Martin Klapper.
+- První vystoupení proběhlo 25. 11. 1983 na svatbě na Libeňském ostrově, ještě pod názvem Plastelína. Založen event 000269; přesný sál není doložen a venue_id zůstává null.
+- Od dubna do června 1984 odehrála nejméně deset koncertů, mimo jiné v Praze, Ostrově nad Ohří a Brně. ČT Bigbít uvádí také klub Na Chmelnici, Barču a parník; konkrétní data jednotlivých koncertů nejsou doložena, proto z nich zatím nevznikají samostatné eventy.
+- Jednou s A 64 hostoval Mikoláš Chadima z MCH Bandu (000183); jde o přímou hudební/personální vazbu, nikoli o doložený společný koncert celého MCH Bandu.
+- Průcha a Šimůnek předtím působili v Red Devils; Limburský v Kečupu/Flastru. Po rozpadu A 64 se členové rozešli mimo jiné do Marlene, Garáže, Veselých Filištínů/Střední Evropy a později Orlíku. Tyto projekty zatím nejsou přidávány jako nové profily bez dalšího ověření identity a konkrétních časových vazeb.
+- Zdroje: ČT Bigbít – https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3-a-64/ ; Punk.cz – https://www.punk.cz/index.asp?menu=602&record=5542 ; dobový přehled prvního/posledního koncertu – https://www.punk.cz/index.asp?menu=623&record=8880 ; Fobiazine – https://www.fobiazine.net/article/13313/a-64-demo-1984 ; CzechMusic – https://czechmusic.net/band.php?id=2078-A-64 .
+
+### Nátěrová hmota (000213) – potvrzené koncertní hrany
+- Profil Nátěrové hmoty již obsahuje vznik v Dobrušce roku 1984 a základní/pozdější sestavy. Dvě konkrétní koncertní vazby jsou nyní doloženy v katalogu:
+  - Event 000259: září 1986, Domeček, Praha–Horní Počernice – F.P.B. (000156), Nátěrová hmota (000213) a krátké vystoupení P.S. (000210; dva songy, s hostujícím Samirem Hauserem).
+  - Event 000268: polovina dubna 1988, anonymní venkovská akce – Nátěrová hmota (000213) společně s devíti dalšími kapelami. Obec ani hospoda nejsou v akademickém prameni uvedeny.
+- Další přímé propojení na akci z února 1988 je uvedeno v eventu 000266; Nátěrová hmota zde vystupuje s Prdlou mámou, Božími bojovníky, Třemi sestrami a dalšími kapelami.
+- První koncert Nátěrové hmoty v prosinci 1984 v Dobrušce je uveden v sekundárních profilech, ale bez přesného dne a konkrétního prostoru; nevytvářet přesnější event, dokud nebude nalezen primární doklad.
+- Zatím nebyla nalezena doložená přímá koncertní hrana A 64 ↔ Nátěrová hmota. Obě kapely patří do rané české punkové sítě, ale nespojovat je bez společného koncertu, člena nebo jiného přímého pramene.
+- Zdroje Nátěrové hmoty: https://pnbo.webnode.cz/vintage/kauza-kamil-petrovicky/ ; https://www.ceskatelevize.cz/specialy/bigbit/vyhledavani/hardcore/clanky/179-okolo-hradce-cesticka-aneb-vychodni-cechy/ ; https://www.fobiazine.net/article/14053/p-s-v-oslovskych-lavicich ; https://www.academia.edu/44448355/%C4%8Cesk%C3%A1_nová_vlna_v_rockové_hudbě_a_politika_přestavby_1986_1989 .
+
+- Nově přidáno: 1 kapelní profil (A 64, 000231), 1 event (000269), 2 source JSON a indexy kapely A a eventů 1983. Čítače: band 231, venue 89, event 269, tour 1. Produkční import zůstává zakázán.
+- Další krok: dohledat konkrétní koncertní kartu A 64 z archivního vydání dema (data/místa 1984), a pokračovat ve výzkumu koncertů Nátěrové hmoty do konce roku 1990; bez opakování již evidovaných eventů.
