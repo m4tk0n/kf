@@ -843,3 +843,18 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 
 - Nově přidáno: 2 profily kapel (000234–000235), 1 event (000279), 3 source JSON. Aktualizovány eventy 000274–000276, index kapel J, roční index eventů 1982 a čítače. Nové hodnoty counters: band 235, venue 90, event 279, tour 1. Produkční import zůstává zakázán.
 - Další krok: dohledat úplný line-up a přesné místo Valné hromady 22. 5. 1982; prověřit Valnou hromadu 17. 12. 1982 (Třírychlostní Pepíček, Precedens, Jablkoň, MCH Band) včetně města a místa; dále hledat další datované koncerty Ještě jsme se nedohodli, Jasné Páky a MCH Bandu v roce 1982. Při výzkumu zachovat možnost více samostatných akcí jedné kapely v jediném dni.
+
+
+## Rozšíření sítě – Odvážní bobříci a Valná hromada 17. 12. 1982 (4. 12. 2026)
+
+### Odvážní bobříci (000236)
+- Založen profil brněnské alternativní/post-undergroundové kapely (1981–1983), včetně sestavy, hudebního profilu a návaznosti na Pro pocit jistoty.
+- Doplněna potvrzená účast na II. Valné hromadě 22. 5. 1982 (event 000274). Vedle MCH Bandu a Ještě jsme se nedohodli jsou nyní v line-upu Odvážní bobříci. Účast potvrzuje vzpomínka Mikoláše Chadimy v iDNES a retrospektiva UNI; ČT Bigbít a CzechMusic dokládají profil kapely.
+
+### Valná hromada – 17. 12. 1982 (event 000280)
+- Založeny profily Třírychlostní Pepíček (000237), Precedens (000238) a Jablkoň (000239).
+- Založen event 000280 s datem 17. 12. 1982 a městem Brno. Petr Randula v UNI výslovně uvádí účast Třírychlostního Pepíčka, Precedens, Jablkoně a MCH Bandu.
+- Konkrétní klub/sál ani pořadí účinkujících nejsou v použitém svědectví uvedeny; venue_id a billing zůstávají null. Místo se nebude odvozovat pouze z obecné historie konání Valných hromad.
+
+- Nově přidáno: 4 profily kapel (000236–000239), 1 event (000280), 5 source JSON. Doplněn event 000274 o Odvážné bobříky. Aktualizovány indexy kapel J/O/P/T, roční index eventů 1982 a čítače. Counters: band 239, venue 90, event 280, tour 1. Produkční import zůstává zakázán.
+- Další krok: dohledat konkrétní místo a další účinkující Valné hromady 22. 5. 1982 a 17. 12. 1982; hledat další datované koncerty kapel nově připojených k síti, zejména Odvážných bobříků, Ještě jsme se nedohodli, Třírychlostního Pepíčka, Precedens a Jablkoně. Zachovat pravidlo více samostatných akcí jedné kapely v jediném dni.
