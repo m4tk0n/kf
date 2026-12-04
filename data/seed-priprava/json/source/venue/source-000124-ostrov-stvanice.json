@@ -1,0 +1,28 @@
+{
+  "type": "venue",
+  "title": "Ostrov Štvanice – koncertní lokalita 1992",
+  "url": "https://bandzone.cz/akutniotrava",
+  "domain": "bandzone.cz",
+  "reliability": "primary",
+  "note": "Vlastní biografie Akutní otravy dokládá její poslední koncert 29. 4. 1992 na Štvanici; přesný areál ani pódium neuvádí.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000124",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000424",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name"
+      ]
+    }
+  ]
+}
