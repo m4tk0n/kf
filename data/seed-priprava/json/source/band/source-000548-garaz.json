@@ -1,0 +1,49 @@
+{
+  "type": "band",
+  "title": "Garáž – Praha",
+  "reliability": "high",
+  "note": "Profil pražské skupiny Garáž; rozpor v dataci založení 1979/1980 zachován a nevyhlazen.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/82-garaz/",
+      "note": "ČT Bigbít: vznik skupiny, sestavy, vývoj od roku 1982, diskografie a historický kontext."
+    },
+    {
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/59088/130112272.pdf?isAllowed=y&sequence=1#page=33",
+      "note": "Akademická práce: založení Garáže v roce 1979, první fáze, sestava a přechod do druhé fáze."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=72-Garaz",
+      "note": "CzechMusic: aktivita 1980–1994, diskografie a personální vývoj."
+    },
+    {
+      "url": "https://www.kino-lumiere.sk/klient-863/kino-241/stranka-8409/film-437327",
+      "note": "Slovenský filmový ústav uvádí Garáž mezi účinkujícími na Čertově kole 16. 10. 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000548",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "active_since",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000452",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

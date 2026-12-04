@@ -4,7 +4,7 @@
   "url": "https://register-architektury.sk/objekt/126-sportova-hala-pasienky",
   "domain": "register-architektury.sk",
   "reliability": "high",
-  "note": "Dobová reportáž lokalizuje Čertovo kolo 26. 10. 1987 do sportovní haly Na Pasienkoch. Městský památkový soupis a registr moderní architektury potvrzují adresu Trnavská cesta 29 a realizaci haly v roce 1962.",
+  "note": "Dobová reportáž lokalizuje Čertovo kolo 26. 10. 1987 do sportovní haly Na Pasienkoch. Městský památkový soupis a registr moderní architektury potvrzují adresu Trnavská cesta 29 a realizaci haly v roce 1962. Druhý ročník festivalu Čertovo kolo se v hale uskutečnil 16. 10. 1988.",
   "sources": [
     {
       "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
@@ -17,6 +17,10 @@
     {
       "url": "https://zastupitelstvo.bratislava.sk/data/att/33157.pdf#page=66",
       "note": "Městský památkový soupis uvádí sportovní halu Pasienky od roku 1962 na Trnavské cestě 29."
+    },
+    {
+      "url": "https://www.kino-lumiere.sk/klient-863/kino-241/stranka-8409/film-437327",
+      "note": "Kino Lumière / Slovenský filmový ústav: druhý ročník Čertova kola 16. 10. 1988, hala na Pasienkoch."
     }
   ],
   "links": [
@@ -34,6 +38,16 @@
     {
       "entity_type": "event",
       "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000452",
       "fields": [
         "title",
         "date",

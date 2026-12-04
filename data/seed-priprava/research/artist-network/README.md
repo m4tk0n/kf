@@ -2895,3 +2895,20 @@ Další krok:
 2. Založit samostatné eventy pro potvrzené scény v Městské knihovně a Lucerně; zachovat oddělení od již existujícího eventu 000449 na Rokosce 20. 3. a oba časy 21. 3.
 3. Následně chronologicky zpracovat koncerty Elektrobusu 19. 3.–27. 5. 1976 podle oficiálního archivu MCH Bandu; Klukovice 27. 3. zaznamenat pouze jako zrušenou/plánovanou událost.
 4. Neimportovat do produkce.
+
+
+## Sračka č. 1/1988 – Čertovo kolo, Bratislava
+
+- Bibliografické zpřesnění fanzinu **Sračka**: Scriptum eviduje první číslo v roce 1988 a další čísla v letech 1989–1990; disertační práce Jana Blümla (2014, s. 249) potvrzuje vznik olomouckého fanzinu bratří Aleše a Jaroslava Ježkových v roce 1988. Některé pozdější vzpomínkové texty volně uvádějí začátek 1989, ale první číslo je v archivu datováno 1988.
+- Příspěvek z 19. 1. 2018 na Muzika–Komunika výslovně označuje zveřejněnou recenzi festivalu Čertovo kolo za text z **Sračka č. 1**. Přímá stránka archivu: https://scriptum.cz/cs/periodika/sracka ; identifikace recenze: https://muzika-komunika.blogspot.com/2018/01/festival-certovo-kolo-1989-recenzia-z.html .
+- Založen samostatný event **000452 – Čertovo kolo**, **16. 10. 1988**, Športová hala Pasienky, Bratislava (**venue 000129**). Jde o druhý ročník a nesmí se slučovat s eventem **000430** z 26. 10. 1987.
+- Ověřený line-up podle Slovenského filmového ústavu: **E 000547**, **Garáž 000548**, **Už jsme doma 000179**, **Bez ladu a skladu 000482**, **Laura a její tygři 000534**, **Půlnoc 000511**. Filmové kredity uvádějí také Mariána Vargu a Jiřího Stivína; pořadatel/uvádějící Ladislav Snopko je uveden v poznámce, nikoli jako kapela. Pořadí účinkujících není doloženo.
+- Profily E a Garáž jsou nové. E je brněnské alternativní seskupení, nikoli E!E z Příbrami. U Garáže zůstává zachován rozpor v dataci založení 1979/1980.
+- Zdroje: Slovenský filmový ústav a Kino Lumière (datum, místo, line-up); Supraphon (Půlnoc 16. 10. 1988); Scriptum a disertační práce UPOL (Sračka); ČT Bigbít, Český hudební slovník MU a akademická práce UK (profily E/Garáž).
+- Zahraniční rešerše: dotazy v němčině, polštině a maďarštině na název festivalu, Bratislavu a rok 1988 nepřinesly nezávislý relevantní pramen. Základní datum a line-up stojí na slovenském filmovém archivu a jeho katalogu.
+- Counters: band **548**, venue **141**, event **452**, tour **3**. Produkční import neproveden.
+
+### Další krok
+1. Pokračovat ve vytěžování konkrétních čísel fanzinů z roku 1988 (zejména Attack 1/88 a 2/88, Sračka 1/88, Šot 1/88 a In Flagranti v návaznosti na rok 1988).
+2. U každé zmínky rozlišit rozhovor, recenzi, oznámení, plánovanou akci a skutečně odehraný koncert; nové eventy zakládat pouze při ověřeném datu a místě.
+3. Neimportovat do produkce.

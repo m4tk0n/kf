@@ -1,0 +1,44 @@
+{
+  "type": "band",
+  "title": "E – Brno",
+  "reliability": "high",
+  "note": "Profil brněnského alternativního seskupení E. Identita je odlišena od příbramské punkové kapely E!E.",
+  "sources": [
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002092&task=record.record_detail",
+      "note": "Český hudební slovník Masarykovy univerzity: brněnské E, aktivita 1985–1997, vznik z okruhu Kolektivu a základní historie."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2657-e-ecko",
+      "note": "ČT Bigbít: vznik projektu, Vladimír Václavek, Josef Ostřanský a Vladimír Kokolia; zachované nahrávky a video z roku 1988."
+    },
+    {
+      "url": "https://www.kino-lumiere.sk/klient-863/kino-241/stranka-8409/film-437327",
+      "note": "Slovenský filmový ústav uvádí E mezi účinkujícími na Čertově kole 16. 10. 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000547",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000452",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

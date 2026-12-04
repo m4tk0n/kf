@@ -784,8 +784,8 @@
     "city": "Olomouc",
     "period": {
       "from": "1988",
-      "to": null,
-      "notes": "První číslo doloženo rokem 1988."
+      "to": "1990",
+      "notes": "Olomoucký punkový fanzin bratří Aleše a Jaroslava Ježkových. Scriptum eviduje první číslo v roce 1988 a další čísla v letech 1989–1990; odborná práce Jana Blümla datuje vznik na rok 1988. Pozdější blogový příspěvek volně uvádí začátek 1989, ale jeho samostatný příspěvek z 19. 1. 2018 reprodukuje recenzi festivalu Čertovo kolo z čísla 1. První číslo je proto vedeno od roku 1988."
     },
     "type": "punkový fanzin",
     "focus": [
@@ -794,14 +794,35 @@
       "skinheads"
     ],
     "archive_urls": [
-      "https://scriptum.cz/"
+      "https://scriptum.cz/cs/periodika/sracka"
     ],
-    "known_links": [],
+    "known_links": [
+      {
+        "type": "event",
+        "name": "Čertovo kolo",
+        "date": "1988-10-16",
+        "city": "Bratislava",
+        "venue": "Športová hala Pasienky",
+        "note": "Sračka č. 1 obsahuje recenzi druhého ročníku festivalu; příspěvek z 19. 1. 2018 ji výslovně identifikuje jako text z tohoto čísla. Datum, místo a vystupující ověřuje Slovenský filmový ústav."
+      }
+    ],
     "verification": "verified",
     "sources": [
       {
-        "url": "https://scriptum.cz/",
-        "note": "Scriptum eviduje OCR prvního a dalších čísel; přímé URL konkrétního titulu doplnit po přesném ověření."
+        "url": "https://scriptum.cz/cs/periodika/sracka",
+        "note": "Digitální archiv: Sračka, fanzin pro punk, novou vlnu a skinheads; první číslo v roce 1988, další čísla 1989–1990."
+      },
+      {
+        "url": "https://theses.cz/id/c04y6e/DISERTACE_Bluml.pdf#page=249",
+        "note": "Jan Blüml, Dějiny moderní populární hudby v Olomouci (2014), s. 249: bratři Aleš a Jaroslav Ježkovi vydávali Sračku od roku 1988; obsah zahrnoval regionální i celorepublikové akce a profily skupin."
+      },
+      {
+        "url": "https://muzika-komunika.blogspot.com/2018/01/festival-certovo-kolo-1989-recenzia-z.html",
+        "note": "Příspěvek z 19. 1. 2018 výslovně označuje recenzi Čertova kola za text z fanzinu Sračka č. 1; URL obsahuje rok 1989, ale název a text uvádějí festival 1988."
+      },
+      {
+        "url": "https://sfu.sk/novinky/cyklus-music-film-ponukne-v-kine-lumiere-doma-mariku-gombitovu-tublatanku-i-certovo-kolo/",
+        "note": "Slovenský filmový ústav potvrzuje druhý ročník Čertova kola v říjnu 1988 a účast kapel E, Garáž, Už jsme doma, Bez ladu a skladu, Laura a její tygři a Půlnoc."
       }
     ]
   },
