@@ -1,0 +1,62 @@
+{
+  "type": "event",
+  "title": "HNF – Zborná, Hostinec U Lípy, 2. 11. 1985",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "primary",
+  "note": "ČT potvrzuje archivní koncertní záznam „Zborná 1985“ jako akci několika skupin včetně HNF. Přesné datum 2. 11. 1985 a Hostinec U Lípy jsou převzaty z nově dodaného výzkumného podkladu. Článek ČT o Českomoravské Vysočině potvrzuje Zbornou jako místo undergroundových akcí, ale nejmenuje přesný sál ani účinkující této konkrétní akce. Našrot se nezahrnuje: jeho vlastní historie i ČT Bigbít datují vznik kapely do roku 1988 a jeho koncert ve Zborné do září 1988.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000143",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000090",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000188",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000202",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000172",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
