@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "Divadlo a hudba v klubu – Mariánské Údolí, 19. 4. 1985",
+  "url": "https://vnor76.wixsite.com/vnor/hostevklubu",
+  "domain": "vnor76.wixsite.com",
+  "reliability": "primary",
+  "note": "Archiv Jazzklubu popisuje divadelní představení Břetislava Rychlíka „Dnes naposled“ a hudební část večera: Free Jazz Trio a THZ Trio.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000502",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000640",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000641",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000153",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
