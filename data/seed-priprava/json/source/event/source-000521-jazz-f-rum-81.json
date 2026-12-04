@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Jazz Fórum 81",
+  "url": "https://library.upol.cz/arl-upol/cs/csg/?key=70054772464&repo=upolrepo#page=20",
+  "domain": "library.upol.cz",
+  "reliability": "academic",
+  "note": "Free Jazz Trio vystoupilo 12. 3. 1981 jako jediný mimobrněnský soubor na přehlídce brněnských jazzových souborů. Koncert se konal v Lidovém domě v Husovicích a natáčel jej Československý rozhlas; nahrávka se nedochovala.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000521",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000640",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000156",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
