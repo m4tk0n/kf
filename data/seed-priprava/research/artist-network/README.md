@@ -1888,3 +1888,32 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-12.html
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+## Bratislava – VŠ klub Konventná, koncert 30. 8. 1988 (2026-12-04)
+
+### Oprava chybně přečteného roku
+- V OCR Voknovin č. 10 je v textu reportáže „P. Inflagranti – Volá Bratislava“ uvedeno `30. 8. 86`, ale tentýž text výslovně říká, že šlo o úterý. Datum 30. 8. 1986 připadlo na sobotu; 30. 8. 1988 bylo úterý. Samotné číslo Voknovin je navíc z roku 1988.
+- Rok 1988 a přesné datum 30. 8. 1988 nezávisle potvrzuje akademická práce UJEP, biografické profily Lord Alex a Mladých rozletů a vzpomínka Lord Alex zveřejněná na Muzika-Komunika. Zápis tedy používá 30. 8. 1988 a zachovává poznámku o chybném OCR/tisku.
+
+### Event a line-up
+- Založen event `000412`: `event/sk/1988/08/1988-08-30_000412_lord-alex-mlade-rozlety-kosa-z-nosa-pokrytci.json`.
+- Dobová reportáž uvádí pořadí Kosa z nosa → Mladé rozlety → Lord Alex → Pokrytci, začátek ve 13:00 a přibližně 60 návštěvníků. Přepis vzpomínky Lord Alex potvrzuje přesné datum, místo a všechny čtyři kapely.
+- Založeno místo `000120` – VŠ klub Konventná, Bratislava. Zdroje uvádějí ulici nejednotně jako Konventná a Panenská; číslo domu nebylo ověřeno, proto zůstává adresa null.
+
+### Nové a aktualizované profily
+- Založen profil Kosa z nosa `000472` (SK, Bratislava): založení Braňem Špačkem a Borisem Ondreičkou v roce 1987, punkrockové začátky a pozdější alternativní/post-punkové směřování.
+- Založen částečný profil Pokrytci `000473` (SK, Bratislava). Zatím je doložena účast na koncertu 30. 8. 1988; vznik, členové, další koncerty a nahrávky nejsou ověřeny.
+- Profily Lord Alex `000469` a Mladé rozlety `000470` doplněny o konkrétní koncert a jeho prameny.
+
+### Důležitá bibliografická poznámka
+- Označení `P. Inflagranti` v záhlaví textu Voknovin je podpis/byline reportáže „Volá Bratislava“; není to důkaz, že text vydal nebo převzal fanzin In Flagranti. Tuto stopu proto nepropojuji s periodikem In Flagranti.
+
+### Zdroje
+- https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=9
+- https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430#page=63
+- https://www.databazapunku.sk/kapela/lord-alex/
+- https://www.databazapunku.sk/kapela/mlade-rozlety/
+- https://muzika-komunika.blogspot.com/2018/04/barbus-lord-alex-re-ups.html
+- https://bbonline.sk/legendarna-skupina-kosa-z-nosa-prvykrat-v-bystrici/
+- https://hudba.zoznam.sk/kosa-z-nosa/
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
