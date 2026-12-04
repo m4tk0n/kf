@@ -2611,3 +2611,25 @@ Další krok:
 ### Další krok
 1. Rozlišit název Yeti/YETTI z programu a recenze Za 2 piva č. 63 a ověřit identitu účinkující skupiny.
 2. Poté pokračovat Duxem a Žentourem; u každé kapely nejprve ověřit existující profil, historii a vazbu na skutečný koncert.
+
+## Koncert pro Arménii 1989 – Yeti / Yetti 000524 (2026-12-04)
+
+- Dobový report „Zpráva dobrá“ v Za 2 piva č. 63 potvrzuje skutečné vystoupení skupiny na Koncertu pro Arménii 14. 1. 1989. V programu je název zapsán jako Yeti, v recenzi jako YETTI; recenze popisuje vystoupení v pozměněné sestavě bez „Oži Flyna“ a se syntezátorovým zvukem.
+- CzechMusic identifikuje středočeskou hardrockovou skupinu Yeti jako aktivní v letech 1982–1989 a uvádí původní název Yetti, který byl kvůli cenzuře počeštěn. Rocklist doplňuje vzpomínku na Jiřího Bareše, Jana Rottu, Jana Kavaleho, Ivo Bohuslávka a zpěváka Petra Zdeňka Flyna.
+- Katalogy Supraphonu/CzechMusic potvrzují singly Dovolená v Praze / Je to prima (1986), Kolo rolo / Zavři dveře z druhé strany (1987) a To co máme rádi / Vzpomínka na Jana Wericha (1989); sampler Rockový maratón (1985) obsahuje skladbu Potom.
+- Založen profil Yeti 000524 a source dossier source-000524-yeti.json. Event 000179 byl doplněn o Yeti jako potvrzeného účinkujícího; eventový source dossier, index CZ/Y a counters aktualizovány.
+- Dobový přepis „Oži Flyn“ zatím nelze bezpečně ztotožnit s katalogově doloženým zpěvákem Petrem Flynem. Profil zachovává tuto nejistotu a nevytváří samostatný hudebnický záznam.
+- Zahraniční rešerše provedena anglicky, německy, polsky a maďarsky; nebyl nalezen nezávislý relevantní pramen.
+- Counters: band 524, venue 126, event 427, tour 3. Produkční import neproveden.
+
+### Zdroje
+- https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5 – dobový program a recenze skutečného vystoupení.
+- https://www.czechmusic.net/band.php?id=391-Yeti – identita, roky činnosti, původní název, členové a diskografie.
+- https://rocklist.cz/vzpominka-na-rockovou-kapelu-yetti/ – vzpomínka na kapelu a její členy.
+- https://www.czechmusic.net/record.php?id=8246-Dovolena-v-Praze-Je-to-prima – katalog singlu z roku 1986 a zpěvák Petr Flyn.
+- https://www.czechmusic.net/record.php?id=902-Rockovy-maraton – sampler a doložená sestava Yeti.
+- https://omrapo.cz/ – profil Jiřího Bareše.
+
+### Další krok
+1. Prověřit Dux: identitu, sestavu, diskografii a další doložené koncerty; v reportu je uveden jako skutečně vystupující.
+2. Poté zpracovat Žentour a Dr. Max; oddělit skutečná vystoupení od pouhého seznamu programu.
