@@ -10,7 +10,7 @@ Od nového pokynu uživatele platí pro všechny záznamy do 31. 12. 1990:
 - Vedle českých a slovenských pramenů povinně hledat i v zahraničních zdrojích a relevantních jazycích. Platí to i pro koncerty na území ČR/SR a pro profily českých/slovenských kapel.
 - Podle vazeb a geografie prověřovat zejména německé, polské, maďarské a další sousední/regionální archivy; u zahraničních turné také jazyk cílové země.
 - Zahraniční prameny hledat v archivech klubů a festivalů, dobovém tisku, fanzinech, plakátech, discografiích, koncertních databázích a vzpomínkách účinkujících.
-- Zahraniční kapely a místa zapisovat pouze při přímé vazbě na českou/slovenskou kapelu nebo akci v této síti. Samotné zahraniční hledání ale slouží i ke křížovému ověření domácích záznamů.
+- Zahraniční kapely do 31. 12. 1999 lze nově zapisovat i bez české/slovenské kapely na stejné akci, pokud jsou doloženými účastníky historického festivalu, koncertu nebo turné v právě zkoumané síti (např. Jarocin). Jejich profily a další koncertní vazby lze rozvíjet po ověřených hranách. Zahraniční místa přidávat, pokud jsou potřebná k záznamu doložených akcí. Po roce 1999 zůstává původní omezení přímé vazby na CZ/SK síť.
 - U každé historické větve zaznamenat použité jazyky a konkrétní zahraniční URL; pokud se relevantní zahraniční stopu nepodaří najít, zapsat, co a kde bylo hledáno. Neověřená data nedoplňovat odhadem.
 
 
@@ -111,7 +111,7 @@ Od nového pokynu uživatele platí pro všechny záznamy do 31. 12. 1990:
 - U každé nové entity ověřit, zda už v katalogu existuje, před přidělením ID.
 - Každou hranu doložit konkrétním URL a popisem toho, co zdroj potvrzuje.
 - Nezaměňovat společnou účast na akci za členství, předkapelu nebo turné bez přímého důkazu.
-- Zahraniční kapely a místa rozšiřovat jen v přímé vazbě na CZ/SK kapelu nebo událost.
+- Zahraniční kapely do roku 1999 rozšiřovat také přes doložené historické festivaly/koncerty/turné v aktivní výzkumné větvi, i bez CZ/SK účastníka; další rozvoj pouze po ověřených hranách. Po roce 1999 vyžadovat přímou vazbu na CZ/SK kapelu nebo událost.
 - Žánrový filtr: do 31. 12. 1990 lze v přímé koncertní síti HNF zahrnout také hardcore, metal a rock; po tomto datu zahrnovat punk, punk rock, ska-punk a další žánry jen s doloženou punkovou složkou.
 - Produkční import je zakázán.
 
@@ -1001,3 +1001,13 @@ Zdroje v cizích jazycích:
 - Rešerše 1990: pro zahraniční koncerty MCH Bandu v Budapešti (Festival Karot, 22. 3.), Berlíně (22. 4.) a Grazu (Jazz Klub, 28. 5.) zatím nebyl nalezen nezávislý místní cizojazyčný záznam. Zkoušeny dotazy v maďarštině, němčině a angličtině s názvy kapely, měst, festivalu a místa. Data zatím zůstávají doložena pouze oficiálním archivem MCH; nejde o potvrzení, že místní archivní prameny neexistují.
 - Cizojazyčné hledání pro IQ:60 / Sbor hudby / Nucleus zatím nepřineslo použitelný nezávislý zahraniční zdroj pro konkrétní československý koncert. Zkoušeny polské, německé a anglické varianty názvů, míst a událostí.
 - Další metodický krok: systematicky auditovat již uložené eventy s datem do 31. 12. 1990 a doplňovat zahraniční prameny po tematických/geografických dávkách. Neoznačovat záznam za kompletně prověřený, dokud není cizojazyčné hledání zaznamenáno.
+
+
+## Rozšíření rozsahu – zahraniční kapely do roku 1999
+
+- Nový pokyn uživatele: zahraniční kapely lze přidávat pro historické období do 31. 12. 1999, i když konkrétní festivalový/koncertní line-up neobsahuje českou ani slovenskou kapelu.
+- Vstupní vazbou musí být doložená účast na historickém festivalu, koncertu nebo turné v právě zkoumané síti (například Jarocin); samotná existence kapely nebo obecná příslušnost ke scéně nestačí.
+- Po založení profilu pokračovat po doložených hranách: další festivalová vystoupení, koncerty, místa a společné účasti. Neopakovat existující záznamy a neodvozovat účast bez pramene.
+- Zahraniční místa lze přidávat, pokud jsou potřebná k zachycení těchto historických akcí.
+- Po roce 1999 zůstává původní pravidlo: zahraniční kapela/místo vyžaduje přímou vazbu na CZ/SK kapelu nebo událost.
+- Toto rozšíření nemění povinné hledání cizojazyčných zdrojů pro všechny historické záznamy do 31. 12. 1990.
