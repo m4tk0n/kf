@@ -553,13 +553,22 @@
       "punk"
     ],
     "archive_urls": [
-      "https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf"
+      "https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf",
+      "https://www.punk.cz/index.asp?menu=3&record=10272"
     ],
     "known_links": [
       {
         "type": "band",
         "name": "HNF",
         "note": "Sekundární pramen uvádí, že fanzin vydávali HNF; přesnou redakční a distribuční vazbu ověřit v dobových číslech."
+      },
+      {
+        "type": "event",
+        "name": "10 let punku",
+        "date": "1986-10-04",
+        "city": null,
+        "venue": null,
+        "note": "Dobový text HNF zveřejněný na Punk.cz říká, že obsáhlá reportáž o koncertu vyšla v 5. čísle Punk Maglajzu. Místo konání zatím není určeno."
       }
     ],
     "verification": "verified",
@@ -575,6 +584,91 @@
       {
         "url": "https://www.ceskatelevize.cz/specialy/bigbit/",
         "note": "Sekundární historický kontext a vazba vydávání na okruh HNF; redakční vazbu je vhodné dále zpřesnit podle jednotlivých čísel."
+      },
+      {
+        "url": "https://www.punk.cz/index.asp?menu=3&record=10272",
+        "note": "Dobový text HNF potvrzuje koncert 4. 10. 1986 a výslovně odkazuje na obsáhlou reportáž v 5. čísle Punk Maglajzu."
+      },
+      {
+        "url": "https://www.mzk.cz/sites/mzk.cz/files/souboryMZK/samizdat_katalog_online.pdf",
+        "note": "Katalog samizdatů MZK uvádí jihlavský Punk Maglajz v období 1985–1987."
+      }
+    ]
+  },
+  {
+    "name": "Sado-Maso",
+    "aliases": [
+      "Sado/Maso",
+      "S/M"
+    ],
+    "country": "CZ",
+    "city": "Praha",
+    "period": {
+      "from": "1983",
+      "to": "1986",
+      "notes": "Undergroundový samizdat vydávaný v Praze Lubomírem Drožděm, známým jako Čaroděj OZ; osm čísel, nepravidelně 2–3× ročně. Poslední číslo 7½ vyšlo na jaře 1986. Věnoval se literatuře, hudbě a filozofii; obsahoval texty o punku, rocku, nové vlně, Plastic People, Nině Hagen a Nico, včetně punkové přílohy „10 let punku“."
+    },
+    "type": "undergroundový samizdatový magazín",
+    "focus": [
+      "underground",
+      "punk",
+      "rock",
+      "new wave",
+      "literatura",
+      "filozofie"
+    ],
+    "archive_urls": [
+      "https://scriptum.cz/cs/periodika/sado-maso-0",
+      "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf"
+    ],
+    "known_links": [
+      {
+        "type": "event",
+        "name": "Festiwal Muzyków Rockowych – Jarocin 1985",
+        "date": "1985-08-13",
+        "city": "Jarocin",
+        "country": "PL",
+        "venue": "Stadion Miejski Jarocin + Amfiteatr w Parku Radolińskich",
+        "note": "Číslo 7½ obsahuje přímou reportáž „K bratrům přes dráty“; uvádí F.P.B. na amfiteátrové scéně a Precedens na stadionu."
+      },
+      {
+        "type": "band",
+        "name": "F.P.B.",
+        "note": "Reportáž v čísle 7½ uvádí českou skupinu F.P.B. mezi účinkujícími Jarocinu 1985."
+      },
+      {
+        "type": "band",
+        "name": "Precedens",
+        "note": "Reportáž v čísle 7½ uvádí pražskou skupinu Precedens na hlavní stadionové scéně Jarocinu 1985."
+      },
+      {
+        "type": "article",
+        "name": "Punk – 10 let",
+        "date": "1986",
+        "note": "Punková příloha v čísle 7½, přetištěný historický text o britské punkové scéně a jejích kapelách."
+      }
+    ],
+    "verification": "verified",
+    "sources": [
+      {
+        "url": "https://scriptum.cz/cs/periodika/sado-maso-0",
+        "note": "Bibliografická karta Scriptum: Praha, 1983–1986, osm čísel, 2–3× ročně; vydavatel Lubomír Drožď/Čaroděj OZ; poslední číslo 7½ – jaro 1986; obsah a formát."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+        "note": "Primární digitalizovaný pramen: číslo 7½, punková příloha „10 let punku“ a reportáž „Popis jednoho festivalu aneb K bratrům přes dráty“ z Jarocinu 1985."
+      },
+      {
+        "url": "https://dspace.cuni.cz/handle/20.500.11956/39969",
+        "note": "Gabriela Romanová, Sado-Maso 1983–1986: historie, bibliografie, vydavatel, redakční okruh a tematické zaměření."
+      },
+      {
+        "url": "https://www.avcr.cz/export/sites/avcr.cz/.content/galerie-souboru/pro-verejnost/VYSTAVA_samizdat.pdf#page=11",
+        "note": "Akademie věd ČR: charakteristika Sado-Maso jako undergroundového časopisu ovlivněného punkem a novým romantismem."
+      },
+      {
+        "url": "https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=18",
+        "note": "Polská odborná studie potvrzuje termín Jarocin 1985 a dvě festivalové scény."
       }
     ]
   },
