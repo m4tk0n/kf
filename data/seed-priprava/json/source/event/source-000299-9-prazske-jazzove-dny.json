@@ -1,0 +1,50 @@
+{
+  "type": "event",
+  "title": "9. Pražské jazzové dny",
+  "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
+  "domain": "jazzova-sekce.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Jazzové sekce uvádí termín 2.–4. 11. 1979, jednotlivé prostory a program: Energie G a Zikkurat 3. 11. na Folimance, Extempore 2. 11. v Divadle hudby a 3. 11. večer na Folimance.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000299",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000247",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000246",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
