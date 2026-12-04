@@ -1,0 +1,44 @@
+{
+  "type": "band",
+  "title": "Laura a její tygři – Most",
+  "reliability": "high",
+  "note": "Profil vychází z Českého hudebního slovníku a Hudební knihovny. Dobová reportáž z Čertova kola potvrzuje vystoupení skupiny jako závěrečného účinkujícího.",
+  "sources": [
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000436&option=com_mdictionary&task=record.record_detail",
+      "note": "Český hudební slovník: vznik v roce 1985 v Mostu, zakladatel Karel Šůcha, první koncert a raná sestava."
+    },
+    {
+      "url": "https://www.hudebniknihovna.cz/laura-a-jeji-tygri.html",
+      "note": "Doplňující profil a diskografie, včetně alba Žár trvá (1988)."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Dobová reportáž uvádí skupinu jako posledního účinkujícího na Čertově kole 26. 10. 1987."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000534",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
