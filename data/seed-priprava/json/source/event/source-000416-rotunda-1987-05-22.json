@@ -1,0 +1,86 @@
+{
+  "type": "event",
+  "event_id": "000416",
+  "title": "Koncert w klubie Rotunda – Kraków, 22. 5. 1987",
+  "research_date": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://dekret-kielce-punk.blogspot.com/2021/06/dekret-koncert-krakow-rotunda-22061987.html",
+      "reliability": "primary",
+      "note": "Vlastní archiv účinkující skupiny Dekret: přesné datum, klub, tři kapely na pódiu, sestava Dekretu a jméno koncertního zprostředkovatele."
+    },
+    {
+      "url": "https://polmic.pl/pl/encyklopedia/rzeczowe/domy-centra-kultury/stowarzyszenie-rotunda-centrum-kultury",
+      "note": "Institucionální zdroj ověřuje adresu a identitu kulturního centra Rotunda."
+    },
+    {
+      "url": "https://www.pudelsi.pl/about",
+      "note": "Oficiální historie Püdelsi ověřuje identitu kapely, její vznik a ranou historii."
+    },
+    {
+      "url": "https://radio.rzeszow.pl/105538/kris-trznadel-nie-zyje-wspoltworzyl-zespol-one-million-bulgarians/",
+      "note": "Polské Radio Rzeszów ověřuje identitu a vznik One Million Bulgarians."
+    }
+  ],
+  "searched_languages": [
+    "pl",
+    "en",
+    "cs",
+    "sk"
+  ],
+  "negative_findings": [
+    "Ve veřejně dohledatelných výsledcích nebyl nalezen druhý nezávislý dobový report ani plakát ke konkrétnímu koncertu 22. 5. 1987; datum a line-up jsou proto opřeny především o archiv účinkující kapely Dekret.",
+    "Polské digitální noviny a festivalové přehledy byly prověřeny pro přesný název akce; nebyl nalezen samostatný dobový inzerát s dalšími kapelami.",
+    "Nebyly nalezeny další identifikovatelné kapely mimo tři jmenované v primárním archivu. Neexistuje podklad pro záznam neúčastníků ani důvodů jejich případné neúčasti."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000416",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000488",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000498",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000497",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000121",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    }
+  ]
+}
