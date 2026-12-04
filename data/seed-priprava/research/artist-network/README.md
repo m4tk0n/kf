@@ -2440,3 +2440,42 @@ Další krok:
 - Popmuseum zpřístupňuje skeny čísel 3–90, 4–90, 6–90 a speciálu s přehledem roku 1990. Samostatný antikvariátní katalog identifikuje Trip 10:15 č. 4/1990 jako číslo věnované The Young Gods (15 stran). ČT Bigbít cituje rozhovor s Petrem Kumandžasem z Tripu 10:15 (1990), ale konkrétní číslo rozhovoru zatím není určeno.
 - Odkazy: https://www.popmuseum.cz/knihovna/hudebni-casopisy/10-15-fakezine-a-trip ; https://www.antikvariat-divis.cz/cze/kategorie/category%3A34-hudba/sort%3APublisher.name/direction%3Aasc ; https://www.bigmag.cz/upload/file/BigMag-BB-cesky.pdf#page=2
 - Zatím žádný další event ani diskografický údaj nevzniká. Další krok je projít dostupné skeny č. 3, 4, 6 a speciál a určit číslo s rozhovorem; ověřit, zda rozhovor obsahuje další koncertní stopy a informace o nahrávce Egypt.
+
+
+## Egypt 000518 – potvrzení dema Rehearsal a přechod k Jolly Joker (2026-12-04)
+
+### Primární pramen: Metal Breath 5–6/1996
+- V digitalizovaném čísle Metal Breath 5–6/1996 (č. 36), v rozhovoru s Petrem Kumandžasem na tištěné straně 20, je výslovně uvedeno, že pod názvem Egypt nahrála sestava Petr Kumandžas (basa, zpěv), Jiří Egrt (kytara), Filip Skiba (bicí, zpěv) v roce 1991 první vlastní písničky.
+- Demo dostalo název Rehearsal („Zkouška“). Kumandžas říká, že nahrávka měla proti debutovému albu Jolly Joker syrovější a tvrdší zvuk a že některé skladby z Rehearsal vyšly na albu Heavy Funky Boxing N’ Roll.
+- Tentýž rozhovor uvádí, že v roce 1992 vznikl první živý záznam při koncertu Jolly Joker v Rock Café; tento záznam vyšel jako demo pouze na kazetách. Oficiální diskografie Jolly Joker vede titul Live in Rock Café (1992).
+- Příjmení bubeníka je v OCR přepisu Metal Breath uvedeno jako „Skoba“. Pozdější rozhovor Petra Kumandžase pro Novinky (2018) používá podobu Filip Skiba; katalog CzechMusic uvádí Filip Skyba. V profilu zůstává Filip Skiba, variantu Skoba zatím nepovažujeme za samostatnou osobu ani ověřený alias.
+
+### Dobový rozhovor v UNI – přesné datum přechodu na Jolly Joker
+- Rozhovor s Petrem Kumandžasem v kulturním magazínu UNI 05/1992 uvádí, že někdejší Egypt vystoupil pod novým názvem 8. 4. 1992.
+- Kumandžas popisuje změnu sestavy: po odchodu Karla Jančáka do USA nastoupil kytarista Jiří Egrt; později byl vyměněn bubeník Ivan Pelíšek. Po výměně bubeníka začala sestava denně zkoušet a později pořídila šest syrových živých nahrávek.
+- UNI neuvádí město ani místo koncertu 8. 4. 1992. Event proto zatím nevzniká; datum je uvedeno pouze v historii Egypta jako první doložené vystoupení bývalé kapely pod novým názvem.
+- Rozhovor v UNI dále popisuje plánované západoevropské turné Jolly Joker: v květnu 1992 bylo předběžně dohodnuto 12 koncertů v Belgii, Francii a Nizozemsku, další dva měly být na festivalech ve Francii. Jde o plán, nikoli doklad skutečně odehraných koncertů; tour ani zastávky nezakládat bez potvrzení realizace.
+
+### Diskografie – rozlišení nejasného záznamu „Egypt“
+- Profil Egypt 000518 nyní obsahuje doložené demo Rehearsal (1991).
+- Dřívější sekundární databáze uvádějí také titul Egypt (1990) jako demo/psychedelický vinyl. Metal Breath potvrzuje Rehearsal (1991), ale neříká, zda šlo o další samostatnou nahrávku, nebo zda sekundární katalogy chybně datují či pojmenovávají tentýž materiál. Položka Egypt (1990) proto zůstává v profilu pouze jako nevyřešený sekundární údaj; neslučovat ji s Rehearsal a neodstraňovat bez dalšího pramene.
+- Oficiální diskografie Jolly Joker uvádí Live in Rock Café (1992) a Heavy, Funky, Boxing N’ Roll (1993). Metal Breath potvrzuje, že některé skladby z dema Rehearsal byly později na debutu, ale konkrétní názvy skladeb zatím nejsou určeny.
+
+### Trip 10:15 – evidence periodika
+- Knihovna Popmusea potvrzuje, že 10:15 Fakezine Trip 10:15 vydávala agentura 10:15 Promotion v letech 1990–1991; dostupné skeny zahrnují č. 3–90, 4–90, 6–90 a speciál s přehledem roku 1990.
+- Periodikum bylo doplněno do json/index/indexf.json. ČT Bigbít z Tripu 10:15 (1990) cituje Kumandžasovy výroky o textech Egypta a o Jiřím Egrtovi, ale přesné číslo rozhovoru zatím není určeno.
+- Zatím nebyl vytvořen žádný nový event ani band profil. Aktualizován profil Egypt 000518, jeho source JSON a index fanzinů. Produkční import nebyl proveden.
+
+### Zdroje
+- https://metalbreath.cz/PDF/MB36.pdf#page=8 – rozhovor s Petrem Kumandžasem, Metal Breath 5–6/1996, č. 36, tištěná str. 20.
+- https://www.magazinuni.cz/hudba/jolly-joker-and-plastic-beatles-of-the-universe/ – rozhovor v UNI 05/1992, datum 8. 4. 1992 a proměny sestavy.
+- https://jollyjoker.fun/discography/ – oficiální diskografie, Live in Rock Café (1992), Heavy, Funky, Boxing N’ Roll (1993).
+- https://www.novinky.cz/clanek/kultura-petr-kumandzas-z-jolly-joker-and-the-pbu-progrese-se-k-nam-dostava-se-zpozdenim-40067627 – potvrzení jména Filip Skiba.
+- https://www.popmuseum.cz/knihovna/hudebni-casopisy/10-15-fakezine-a-trip – bibliografický záznam a digitalizovaná čísla Trip 10:15.
+
+### Další krok
+1. Projít skeny Trip 10:15 č. 3–90, 4–90, 6–90 a speciálu 1990 a určit konkrétní číslo rozhovoru s Kumandžasem; dohledat, zda obsahuje další koncertní údaje nebo podrobnosti o nahrávání.
+2. Ověřit, zda Egypt (1990) a Rehearsal (1991) jsou dvě různé nahrávky; hledat fyzický nosič, obal, katalogový záznam, dobovou recenzi nebo přímou vzpomínku.
+3. Identifikovat šest syrových živých nahrávek zmiňovaných v UNI a oddělit je od kazetového Live in Rock Café.
+4. Dohledat místo koncertu bývalého Egypta pod názvem Jolly Joker dne 8. 4. 1992 a skutečně realizované zastávky plánovaného západoevropského turné; zatím bez eventů a tour záznamu.
+5. Vrátit se k dalšímu live videu Egypta z roku 1989 („Egypt“, „Nebeská noc“, kamera Tomáš Procházka) a hledat původní kazetu, pořadatele nebo místo.
