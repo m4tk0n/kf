@@ -1,0 +1,53 @@
+{
+  "type": "event",
+  "title": "Vokno na Vltavě – 30. 9. 1988",
+  "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_11.pdf#page=7",
+  "domain": "vons.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž datuje setkání nezávislé hudby a VOKNA na parníku Vltava na pátek 30. 9. 1988 od 18 hodin. Uvádí Tátovu vepřovou pečínku, Rány z těla a Orchestr busext; poslední název je pravděpodobně OCR variantou Orchestru Bissext. Samostatný článek v témže čísle zmiňuje T.P.B. jako plánovaného účinkujícího na lodi, ale samotná reportáž uvádí jiný název.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000476",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000148",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000585",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000586",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000197",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
