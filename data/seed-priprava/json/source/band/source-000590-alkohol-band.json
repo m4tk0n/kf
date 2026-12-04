@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "Alkohol Band",
+  "reliability": "primary",
+  "note": "Voknoviny, „Zpráva z Nišovic“: Alkohol Band z Plzně se připravoval k vystoupení; reportér odjel před potvrzením setu. Neztotožňovat s Underground Alkohol Bandem.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_08_ocr.pdf#page=3",
+      "note": "Voknoviny, „Zpráva z Nišovic“: Alkohol Band z Plzně se připravoval k vystoupení; reportér odjel před potvrzením setu. Neztotožňovat s Underground Alkohol Bandem."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000590",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000478",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup_note"
+      ]
+    }
+  ]
+}
