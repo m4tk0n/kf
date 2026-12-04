@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "MCH Band – Kulturní středisko Opatov",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální archiv MCH Bandu: 1987-12-20 – Koncert MCH Bandu v Kulturním středisku Opatov v Praze.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000168",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000084",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
