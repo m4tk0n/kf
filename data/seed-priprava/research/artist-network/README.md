@@ -1595,3 +1595,11 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 - Opraveny kolize přidělených ID: 000438–000440 zůstávají M.V.D., Dropdead a Juggling Jugulars; 000326 zůstává Mrtvá Budoucnost a Concrete Sox má nově ID 000452.
 - Deduplikace koncertů: 13. 6. 1993 Košice sloučeno do eventu 000310, 18. 6. 1993 Košice do 000315 a 19. 7. 1993 Dolní Lutyně do 000311; do posledního byl doplněn částečný profil No More (000437). ID 000406, 000408 a 000409 jsou vyřazena a nesmějí být znovu použita. Koncert Košice 4. 3. 1993 má unikátní ID 000407.
 - Poslední nedokončená větev zůstává dobový fanzinový výzkum 1987–1989: Voknoviny č. 4/1988 (Třanovice), č. 5/1988 (Dasnice a Suchdol), Attack, Schrott Magazin, Inflagranti a Šot.
+
+
+## Attack č. 1/1988 – první průchod a italská punková stopa (4. 12. 2026)
+
+- Zpřesněn event 000304 Mírový koncert Olofa Palmeho, Plzeň-Lochotín, 15. 9. 1987 podle Attack č. 1/1988. Skutečně vystoupili H.R.B., Die Toten Hosen, N.55, Michal David s Allegrem, Haindling, Stromboli a Dalibor Janda. Einstürzende Neubauten byli zadrženi a vyhoštěni před vystoupením; COP a Miroslav Žbirka byli z programu vyřazeni před koncertem. Plakát uvádí Prototyp u Dalibora Jandy, ale reportáž nepotvrzuje doprovodnou sestavu, proto je Prototyp pouze ohlášený.
+- Přidány profily Einstürzende Neubauten (000462), COP (000463), Allegro (000464) a Prototyp (000465).
+- Attack č. 1/1988 přetiskuje část italského soudního dokumentu k veřejnému koncertu v Arezzu 27. 11. 1982. Založeny profily Stalag 17 (000466, Bologna) a Anna Falkss (000467, Bologna) a event 000410 Arezzo. OCR zápis „Sanna Falkss“ byl ověřen jako chybný přepis správného názvu Anna Falkss.
+- V Attacku č. 1 jsou dále identifikovány další větve k dopracování: polské festivaly Jarocin 1987 a Róbrege 1987, kompilace Bullshit Two, historie bratislavského punku převzatá z In Flagranti (březen 1987), rozhovor s HNF a zprávy o represích včetně Služetína. Tyto části zůstávají otevřené; profily se budou doplňovat bez vytváření neověřených koncertních vazeb.
