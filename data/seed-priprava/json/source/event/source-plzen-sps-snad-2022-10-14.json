@@ -1,0 +1,44 @@
+{
+  "type": "event",
+  "title": "S.N.A.D. + S.P.S. – Bílej Medvěd 14. 10. 2022",
+  "url": "https://plzenskahudba.cz/mista.php?detail=14",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Místní koncertní archiv potvrzuje datum, místo, obě kapely a začátek ve 20:00. Report Plzeňské kapely potvrzuje S.N.A.D. jako předkapelu S.P.S.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000003",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000002",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000003",
+      "fields": [
+        "name",
+        "city",
+        "country"
+      ]
+    }
+  ]
+}
