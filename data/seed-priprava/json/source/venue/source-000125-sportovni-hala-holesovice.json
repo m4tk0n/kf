@@ -1,0 +1,28 @@
+{
+  "type": "venue",
+  "title": "Sportovní hala – Výstaviště Holešovice",
+  "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobový program/recenze potvrzuje konání Koncertu pro Arménii 14. 1. 1989 ve Sportovní hale; vzpomínka Mikoláše Chadimy lokalizuje halu do Prahy-Holešovic. Přesná dobová adresa není doložena.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000125",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name"
+      ]
+    }
+  ]
+}
