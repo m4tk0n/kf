@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Undergroundová akce – Kamenec u Rožnova",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2776-orchestr-bissext/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil Orchestru Bissext uvádí video z undergroundové akce v Kamenci u Rožnova v roce 1986, mimo jiné s koncertem kapely.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000175",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000197",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
