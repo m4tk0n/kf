@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "id": "000279",
+  "title": "Koncert MCH Bandu a Jasné Páky",
+  "date": "1982-06-26",
+  "start_date": "1982-06-26",
+  "end_date": "1982-06-26",
+  "country": "CZ",
+  "city": "Bruntál",
+  "venue_id": null,
+  "venue_name": null,
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000183",
+      "name": "MCH Band",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000235",
+      "name": "Jasná Páka",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Retrospektiva MCH Bandu v magazínu UNI uvádí vystoupení v Bruntálu 26. 6. 1982 společně s Jasnou pákou. Konkrétní klub ani pořadí účinkujících zdroj neuvádí; venue_id a billing proto zůstávají null.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.magazinuni.cz/hudba/profily-hudba/fimfarum-mch-band-1981-1982/",
+      "note": "Retrospektivní profil MCH Bandu uvádí vystoupení v Bruntálu 26. června 1982 s Jasnou pákou."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1171-jasna-paka/",
+      "note": "Profil ČT Bigbít ověřuje identitu, časové období, pražský původ a hudební charakter Jasné Páky."
+    }
+  ]
+}
