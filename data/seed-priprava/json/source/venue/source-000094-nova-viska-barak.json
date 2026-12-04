@@ -1,0 +1,40 @@
+{
+  "type": "venue",
+  "title": "Usedlost Nová Víska – Barák",
+  "url": "https://www.abscr.cz/wp-content/uploads/2018/01/sbornik14.pdf#page=362",
+  "domain": "abscr.cz",
+  "reliability": "institutional",
+  "note": "Studie Archivu bezpečnostních složek identifikuje usedlost č.p. 4 v Nové Vísce (dnes část obce Kadaň), uvádí vznik komunity v roce 1978, vyvlastňování od října 1979 do září 1980 a odchod posledních obyvatel v lednu 1981. Paměť národa potvrzuje stodolu jako koncertní sál a konání prvního punkového festivalu.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Nebyly nalezeny spolehlivé současné GPS souřadnice historické usedlosti ani ověření, zda je č.p. 4 zachováno v dnešním adresním systému."
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000094",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000302",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
