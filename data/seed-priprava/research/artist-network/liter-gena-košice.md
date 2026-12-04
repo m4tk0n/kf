@@ -60,3 +60,28 @@
 4. Původní fyzické vydání EP Zvuky z pelechu stále vyžaduje obal, kazetu/desku, katalogové číslo nebo dobový inzerát; digitální platformy samy neřeší rozdíl 1992/1993.
 
 Produkční data nebyla změněna. Produkční import zůstává zakázán.
+
+
+## Navázaná síťová větev – Kurkus a Skapal Pes Fest 2015
+
+### Personální hrana Liter Geňa → Kurkus
+- Pohoda Festival (20. 4. 2015) uvádí, že Honoré je Pavol Havaši a hrál v Liter Geňa vedené Agdou Bavi Painem.
+- Rádio_FM (9. 10. 2017) znovu potvrzuje, že Pavol Havaši/Honoré hrál v Liter Geňa; tím je přímá personální vazba Liter Geňa 000502 → Kurkus 000503 doložena dvěma nezávislými zdroji.
+- Kurkus vznikli v Košicích roku 2011. Raná sestava 2015: Pixtibaxti (Filip Orator), Honoré (Pavol Havaši), Obalajtman (Róbert Tkáč); v roce 2017 zdroje uvádějí také Ri Za (Richard Zagiba).
+- Profil Kurkus 000503, source JSON a index SK/K jsou založeny. Zapsána diskografie Octameron (osm alb, 2015), Apoka (2017) a pětidílný cyklus Kázne/Sermons (2025–2026).
+
+### Další účastníci Skapal Pes Festu
+- Yektal 000504: instrumentální alternative/experimental skupina z východního Slovenska, Bandzone ji lokalizuje do Prešova; program ArtFilmFest 2016 popisuje pět členů a nástrojové obsazení. Profil, source JSON a index SK/Y založeny.
+- MacGyver 000505: brněnská punk/hardcore kapela vzniklá z prostředí Pazi Snajper; zdroje uvádějí debutové album 2006 a LP Panthalassa 2012. Profil, source JSON a index CZ/M založeny.
+- Cascabel 000506: folk-punk z Banské Bystrice; doložena sestava v proměnách, EP Slow Down (2015) a Blood, Wood & Rats (2017). Profil, source JSON a index SK/C založeny.
+- Event 000417: Skapal Pes Fest, Trebišov, 4.–5. 9. 2015; zapsán sobotní line-up 5. 9. podle Punkgen. Kurkus, Yektal, MacGyver a Cascabel jsou propojeni profilovými ID. RATM Guerilla Tribute Band a Karavana zůstávají v line-upu s null ID, protože jejich samostatnou identitu zatím nelze bezpečně určit. Venue „Koronč“ není přesně identifikována a venue_id zůstává null.
+- Oznámený koncertní okruh Kurkus z října/listopadu 2017: 31. 10. Slovenský rozhlas – Štúdio č. 5 (Bratislava), 1. 11. Farhof Art Club (Banská Bystrica), 3. 11. Wave (Prešov), 4. 11. Tabačka (Košice). Článek Hudba.sk uvádí termíny jako nadcházející; dokud nebude dohledán post-event doklad, nepřidávat je jako odehrané eventy. Yektal je výslovně uveden jako host na 3. a 4. 11.
+- Zahraniční hledání k této větvi: relevantní polské/německé a maďarské zdroje zatím nepřinesly nezávislé záznamy; větev je převážně slovenská a česká. Pro historické záznamy do roku 1990 zůstává povinné zahraniční hledání.
+
+### Další postup
+1. Ověřit identitu a další historii Karavana a RATM Guerilla Tribute Band; poté případně doplnit profily a přesné vazby.
+2. Dohledat potvrzení, že se koncerty Kurkus 31. 10.–4. 11. 2017 skutečně odehrály; rozšířit line-upy a venue až podle post-event zdrojů.
+3. Projít další koncertní archiv Kurkus a Yektal; rozlišit oznámené, odehrané a zrušené akce.
+4. Vrátit se k otevřeným otázkám Liter Geňa 000502: první koncert v Átriu, Malá scéna/Štúdio S, předchozí projekty Birdlizard/M.H.M./A.I.H. a původní vydání EP.
+
+Produkční import zakázán; produkční data nedotčena.
