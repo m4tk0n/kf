@@ -1,0 +1,78 @@
+{
+  "type": "event",
+  "title": "Festiwal Muzyków Rockowych – Jarocin 1985",
+  "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+  "domain": "files.scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž v Sado-Maso 86! (č. 7½, jaro 1986) „Popis jednoho festivalu aneb K bratrům přes dráty“ popisuje pětidenní festival v Jarocině. Zmiňuje F.P.B. jako českou punkovou kapelu na amfiteátrové scéně a pražský Precedens na hlavním stadionu. Polská odborná studie a dobový přehled Gazeta Jarocińska potvrzují termín 13.–17. 8. 1985 a dvě scény. Přepis reportáže končí datací „Jan.85“, která je v rozporu s termínem festivalu; zachováno jako otevřený rozpor, nikoli důvod ke změně ověřeného termínu.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/sado-maso/sado-maso_1986_7-a-pul_ocr.pdf#page=133",
+      "note": "Primární reportáž: F.P.B., Precedens, polské a zahraniční kapely; dvě scény – amfiteátr a stadion."
+    },
+    {
+      "url": "https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=18",
+      "note": "Rafał Sankiewicz: přesný termín 13.–17. 8. 1985, 131 vystoupení, dvě scény."
+    },
+    {
+      "url": "https://www.wbc.poznan.pl/Content/332827/PDF/Segregator31.pdf#page=10",
+      "note": "Gazeta Jarocińska: 13.–17. 8. 1985, pět dní hudby v amfiteátru a na stadionu."
+    },
+    {
+      "url": "https://musicbase.net/f-p-b",
+      "note": "F.P.B. profil potvrzuje Jarocin 1985."
+    },
+    {
+      "url": "https://muzika-komunika.blogspot.com/2020/01/various-jarocin-85.html?m=0",
+      "note": "Kompilační kazeta Jarocin 1985 a potvrzení F.P.B. jako československé kapely."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000431",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "venue_ids",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000130",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000131",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000156",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000238",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
