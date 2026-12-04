@@ -1,0 +1,73 @@
+{
+  "type": "event",
+  "id": "000417",
+  "title": "Skapal Pes Fest",
+  "date": "2015-09-04",
+  "start_date": "2015-09-04",
+  "end_date": "2015-09-05",
+  "country": "SK",
+  "city": "Trebišov",
+  "venue_id": null,
+  "venue_name": "Koronč",
+  "tour_id": null,
+  "event_type": "festival",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000503",
+      "name": "Kurkus",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000504",
+      "name": "Yektal",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000505",
+      "name": "MacGyver",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000506",
+      "name": "Cascabel",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": null,
+      "name": "RATM Guerilla Tribute Band",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": null,
+      "name": "Karavana",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "description": "Dvoudňový Skapal Pes Fest se konal 4.–5. 9. 2015 v Trebišově. Záznam zachycuje sobotní program 5. 9., v němž koncertní archiv Punkgen uvádí RATM Guerilla Tribute Band, Cascabel, Yektal, MacGyver, Kurkus a Karavana. Přesné místo je v archivu uvedeno pouze jako „Koronč“; samostatná identita venue ani adresa nebyla ověřena, proto venue_id zůstává null. Identita kapel RATM Guerilla Tribute Band a Karavana není zatím dostatečně rozlišena a jejich band_id zůstává null.",
+  "lineup_note": "Částečný line-up: zaznamenán sobotní program, který přímo propojuje Kurkus, Yektal, MacGyver a Cascabel. Pátek 4. 9. má v archivu samostatný program a není v tomto line-upu rozepisován. RATM Guerilla Tribute Band a Karavana jsou ponechány bez profilových ID do ověření identity.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.punkgen.sk/koncerty.php?year=2015",
+      "note": "Koncertní archiv Punkgen uvádí Skapal Pes Fest v Trebišově 4.–5. 9. 2015, místo „Koronč“ a sobotní program RATM Guerilla Tribute Band, Cascabel, Yektal, MacGyver, Kurkus a Karavana."
+    },
+    {
+      "url": "https://www.punkgen.sk/novinky.php?old=206",
+      "note": "Oznámení z 3. 9. 2015 potvrzuje konání festivalu v Trebišově v pátek 4. a sobotu 5. 9. 2015 a předběžný program."
+    }
+  ]
+}
