@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Rockový maratón 1985 – Palác kultury a vítězství Mopedu",
+  "url": "https://www.sorfest.cz/vilemcok/",
+  "domain": "sorfest.cz",
+  "reliability": "secondary",
+  "note": "Biografický přehled Viléma Čoka cituje dobový článek z 29. 12. 1985 o třetím ročníku Rockového maratónu: tři večery v Paláci kultury, hlavní cenu získal Moped a cenu PKS skladba Pro peníze peníze. Akademická studie potvrzuje Moped na festivalu Pražského kulturního střediska v roce 1985.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000492",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000066",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000618",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
