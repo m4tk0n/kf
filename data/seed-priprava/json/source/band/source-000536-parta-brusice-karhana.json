@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "title": "Parta brusiče Karhana – Příbram, 1984–1985",
+  "reliability": "high",
+  "note": "Krátkodobá kapela z Příbrami doložená encyklopedií Projekt Punk a dobovou reportáží Punk Maglajzu. Přesné obsazení není z dostupných zdrojů známo.",
+  "sources": [
+    {
+      "url": "https://www.projektpunk.cz/online/Parta-brusice-Karhana",
+      "note": "Projekt Punk: 1984–1985, Příbram, demo a 23 dochovaných skladeb."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+      "note": "Primární reportáž: festival Pečičky 1. 9. 1985, styl, neúplná sestava, opakované vystoupení a cover verze Brygada Kryzys."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000536",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000434",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
