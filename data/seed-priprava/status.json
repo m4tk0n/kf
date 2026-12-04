@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 456,
+    "bands": 460,
     "venues": 118,
     "events": 405,
     "tours": 3
   },
-  "open": "Pokračovat v dobových fanzinech 1987–1989. Následuje Voknoviny č. 4/1988: rozplést reportáž z Třanovic (pravděpodobně říjen 1987, ověřit rok a line-up), poté další čísla Voknovin 1988, Attack 1988–1989, Schrott Magazin, Inflagranti a Šot. Získané koncerty porovnávat s archivy kapel a nahrávkami; zachovat varianty názvů a rozpory zdrojů.",
+  "open": "Pokračovat v československých fanzinech a dobových reportážích 1987–1989. U Voknovin č. 4/1988 rozlišit jednotlivé Třanovice (usedlost vs. kulturní dům), ověřit rok a rozdělení line-upů; potom vytěžit Attack č. 1 a 2/1988–1989, Schrott Magazin/Biafra, Hadr, In Flagranti a brněnský Šot. Zprávy o kapelách zapisovat do profilů; koncertní eventy vytvářet až po ověření data a místa.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -178,6 +178,7 @@
     "Přidán a zaindexován event 000409: festival západočeských neoficiálních kapel v Dasnicích 20. 2. 1988. Profily Luncheon Meat (000453), Beatové družstvo Sokolov (000454), Ložisko (000455), Litinovej Pepa and Průmyslovej plyn (000456), Day Art Company (000457) a venue Hospoda v Dasnicích (000118). Existující profily Znouzectnost a Svobodný slovo propojeny s akcí. ID 000404 bylo použito jinou událostí; duplicitní event byl odstraněn a nahrazen 000409. Datum 20. 2. potvrzuje dobová reportáž Voknovin č. 5/1988 a archiv Live Dasnice; jedna pozdější studie uvádí odlišný měsíc duben.",
     "2026-12-04: Kontrola úplného Git tree po konsolidaci: 456 unikátních kapel, 118 míst, 405 unikátních eventů a 3 turné; v adresářích band/venue/event/tour nezůstaly duplicitní entity ID.",
     "2026-12-04: Opraveny kolize ID z průběžného výzkumu. No a Čo, Hudba Hromadného Ničenia, Tesne Pred Koncertom a Concrete Sox přesunuty na unikátní ID 000441, 000442, 000443 a 000452; profily 000438–000440 a 000326 zůstaly zachovány pro M.V.D., Dropdead, Juggling Jugulars a Mrtvou Budoucnost. HUP 000427 zařazen do SK/Žilina.",
-    "2026-12-04: Deduplikovány koncerty 1993: Košice 13. 6. sloučen do eventu 000310, Košice 18. 6. do 000315 a Dolní Lutyně 19. 7. do 000311 (doplněn No More s otevřenou identitou). Eventy 000406, 000408 a 000409 byly odstraněny jako duplicitní; ID se znovu nepoužijí. Košice 4. 3. 1993 je event 000407."
+    "2026-12-04: Deduplikovány koncerty 1993: Košice 13. 6. sloučen do eventu 000310, Košice 18. 6. do 000315 a Dolní Lutyně 19. 7. do 000311 (doplněn No More s otevřenou identitou). Eventy 000406, 000408 a 000409 byly odstraněny jako duplicitní; ID se znovu nepoužijí. Košice 4. 3. 1993 je event 000407.",
+    "Z Voknovin č. 4/1988 (OCR) vytěženy kapely a vazby z reportáže „Severní Morava taky žije“. Založeny profily Brachyblast (000458), Adolf Morgenstern (000459), PbK I. (000460) a PBK Blues (000461); existující profily Naše žití visí na vlásku, Nátěrová hmota, Stará dobrá ruční práce, Radegast, IQ:60 a Druhá směna v kovošrotu doplněny o dobový zdroj. Třanovice zatím bez nového eventu: OCR naznačuje více ročníků/koncertů a nejednoznačné rozdělení line-upů; nutné nejprve rozlišit zemědělskou usedlost a pozdější kulturní dům."
   ]
 }
