@@ -1,0 +1,28 @@
+{
+  "type": "venue",
+  "title": "Žižkovské divadlo – Praha",
+  "url": "https://www.sborhudby.cz/koncerty",
+  "domain": "sborhudby.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Sboru hudby uvádí Valnou hromadu 26. 2. 1983 v Žižkovském divadle. Historická adresa není z tohoto pramene doložena.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000092",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000285",
+      "fields": [
+        "title",
+        "date",
+        "venue_id"
+      ]
+    }
+  ]
+}
