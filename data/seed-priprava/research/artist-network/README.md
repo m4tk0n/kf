@@ -1312,3 +1312,46 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 3. Rozlišit a ověřit identitu „Jennet & Joe“ z programu Halberstadt 23. 5. 1994.
 4. Pokračovat dalšími zahraničními kapelami z československých koncertních reportů 1990–1994 a hledat české/slovenské kapely v zahraničních archivech.
 5. U každé nové kapely ihned vytvořit profil; u každé akce doplnit doložený kompletní line-up, venue a source vazby. Nic neimportovat do produkce.
+
+
+## Rozšíření – koncertní reporty DIY fanzinů 1991–1993
+
+### Nové kapely a profily
+
+- `000344` Assassins of God (US, San Francisco) – doložen profil, album Technological Mythic Limbo (1992) a koncert v Olomouci 12. 5. 1991.
+- `000345` Trottel (HU, Budapest) – oficiální historie dokládá první formaci z roku 1982; koncert v Brně 18. 6. 1991.
+- `000346` Smelly Gambas (CH, Schaffhausen) – švýcarská punková kapela 1986–1992; koncert v Košicích 28. 6. 1991.
+- `000347` Can't Decide (GB) – britská hardcoreová kapela s vazbou na členy Heresy/Ripcord; Praha 11. 9. 1991.
+- `000348` Force Fed (GB) – britská hardcoreová kapela; společný pražský koncert s Can't Decide 11. 9. 1991.
+- `000349` AHC (SK, Bratislava) – CzechMusic Database potvrzuje slovenský původ a účast na kompilaci HARDCORE / Fuck Off, Major Labels!!!! (1991); koncert v Brně 18. 6. 1991.
+- `000350` Into Another (US, New York) – doložen profil a pražský koncert 27. 11. 1991.
+- `000351` Life... But How to Live It? (NO, Oslo) – norská hardcore-punková skupina 1988–1994; Praha 7. 1. 1993.
+- `000352` Farside (US, Orange County) – kalifornská melodic-hardcore kapela 1989–2000; Praha 7. 1. 1993.
+- Každá z devíti kapel má samostatný profil, source JSON a abecední index.
+
+### Nové koncertní záznamy
+
+- 12. 5. 1991 – Olomouc, Sklep: Assassins of God (event 000357).
+- 18. 6. 1991 – Brno, Machina: AHC + Trottel (event 000358).
+- 28. 6. 1991 – Košice: Mentally Parasites + Smelly Gambas (event 000359); venue zůstává neznámá.
+- 11. 9. 1991 – Praha, Klub 007 Strahov: Can't Decide + Force Fed (event 000360).
+- 27. 11. 1991 – Praha, Klub 007 Strahov: Into Another + Maelstorm (event 000361). Maelstorm zůstává v line-upu jako účinkující bez band_id, dokud nebude rozlišena identita.
+- 7. 1. 1993 – Praha, Klub 007 Strahov: Life... But How to Live It? + Farside (event 000362).
+- U eventů 000357–000362 jsou doplněny indexy CZ/SK podle země a roku. Všechny koncerty mají zdrojový odkaz na archiv DIY fanzinů a další dostupné ověřovací zdroje.
+
+### Zdroje
+
+- Archiv DIY fanzinů – koncertní reporty 1991–1994: https://ziny-archiv.blogspot.com/
+- SwissPunk – Smelly Gambas: https://swisspunk.ch/index.php/discography-s/
+- Trottel Records – historie: https://trottel.hu/trottel-stereodream-experience/trottel-biography/
+- CzechMusic Database – AHC: https://czechmusic.net/band.php?id=1939-AHC
+- Revelation Records – Farside: https://classic.revelationrecords.com/band/111
+- Into Another – oficiální historie: https://intoanother.com/about
+- Life... But How to Live It? – rozhovor v Ox-Fanzine: https://www.ox-fanzine.de/interview/life-but-how-to-live-it-11814
+
+### Otevřené otázky
+
+1. Rozlišit identitu kapely Maelstorm z pražského koncertu 27. 11. 1991.
+2. Dohledat úplný line-up a přesnou identitu prostoru Sklep v Olomouci 12. 5. 1991.
+3. Identifikovat košickou venue koncertu Mentally Parasites + Smelly Gambas 28. 6. 1991.
+4. Prověřit další koncertní reporty a profily v Malárie #3 (1991), Mentally Parasites Journal #1–5 (1991–1992) a dalších dobových fanzinech.
