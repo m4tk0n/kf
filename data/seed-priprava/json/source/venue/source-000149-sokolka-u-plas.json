@@ -1,0 +1,36 @@
+{
+  "type": "venue",
+  "title": "Sokolka u Plas",
+  "reliability": "secondary",
+  "note": "Soukromá zahrada u chalupy v lokalitě Sokolka poblíž Plas. Oficiální koncertní archiv Znouzectnosti uvádí 16. 7. 1988 a typ místa soukromá zahrada; organizátor Honza Cholínský popisuje pozemek u chalupy přátel ze Stochova a pojmenování minifestivalů Sokolka I (1988) a Sokolka II (1989). Přesná adresa ani GPS nejsou doloženy.",
+  "sources": [
+    {
+      "url": "https://www.znc.cz/archive/index/detail/id/183",
+      "note": "ZNC archiv: 16. 7. 1988, Sokolka u Plas, soukromá zahrada."
+    },
+    {
+      "url": "https://rumzine.com/%E2%80%9E80%E2%80%B3-aneb-o-undergroundu-s-honzou-cholinskym-cast-6",
+      "note": "Organizátor potvrzuje Sokolku I a II na pozemku u chalupy přátel ze Stochova."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000149",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000482",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    }
+  ]
+}
