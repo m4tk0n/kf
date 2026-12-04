@@ -41,3 +41,15 @@ Získat kompletní OCR Attacku č. 2; ověřit Janida a pražské kulturní stř
 
 
 - Doplňující ověření: A.W.B. byl projekt Wonida a Johnyho Chaose, z něhož se vyvinulo Suicidal Commando (Pork Pie e-zin). Kulturní středisko Průhon, Socháňova 1220/27, je pravděpodobným kandidátem místa posledního koncertu v Řepích; objekt byl postaven roku 1984, ale přímá vazba na koncert chybí, proto event 000468 stále nemá venue_id a nebylo založeno nové venue.
+
+
+## Historický hodokvas – Praha–Opatov, 11. 6. 1988
+
+- Založen event **000469** v existujícím venue **000084 – Kulturní středisko Opatov**. Oficiální archiv Znouzectnosti potvrzuje datum a line-up Znouzectnost, Helmutova stříkačka, O.P.M., F.A.S., Do řady! a Masomlejn; akademická práce identifikuje akci jako Historický hodokvas a popisuje policejní zásah.
+- Založen profil **O.P.M. 000579** (Okres Plzeň Město, Plzeň, vznik 1987) a **F.A.S. 000580** (Fetal Alcohol Syndrome, Praha, 1988–1989); F.A.S. Live Praha potvrzuje záznam pořízený na akci 11. 6. 1988.
+- Profily Znouzectnost 000144, Helmutova stříkačka 000208, Do řady! 000057 a Masomlejn 000180 propojeny s eventem; venue 000084 a source dossier aktualizovány.
+- Svědecký komentář u Suicidal Commando uvádí SC a Kritickou situaci na Opatově v roce 1988 společně s O.P.M., ale bez přesného dne. Zatím nejsou přidány do potvrzeného line-upu 11. 6.; ověřit, zda jde o stejný festival.
+- Detailní poznámka: opatov-1988-06-11.md. Counters: band **580**, venue **147**, event **469**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Ověřit, zda nahrávka Suicidal Commando z Opatova 1988 pochází z festivalu 11. 6.; poté dohledat přesný koncertní program a případné další O.P.M./F.A.S. vazby. Současně získat úplné OCR Attacku č. 2.
