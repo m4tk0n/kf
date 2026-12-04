@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Ebonitový samotář – 1977-12-10",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Uvedení pořadu Ebonitový samotář v ZK Tesla Strašnice v Čáslavské ulici. Přesné datum a místo uvádí oficiální archiv MCH Bandu a fotoarchiv; Jaroslav Riedel potvrzuje koncert v Tesla klubu v Čáslavské. Adresa Čáslavská 5 je doložena prameny k provozu ZK Tesla Strašnice. Záznam propojuje koncert s profilem Extempore a samostatným profilem místa konání.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000443",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000137",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
