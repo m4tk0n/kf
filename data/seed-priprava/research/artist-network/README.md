@@ -965,3 +965,26 @@ Další výzkum: rozplést účast IQ:60 v Praze v únoru 1983 vůči odlišné 
 - Třanovice zatím nejsou založeny jako další event IQ:60: oficiální archiv Sboru hudby již eviduje soukromou akci na statku v Třanovicích v září 1983 (event 000288). Může jít o stejnou událost, ale bez data a line-upu nelze obě zmínky bezpečně sloučit ani IQ:60 doplnit do line-upu.
 - Pražská stopa IQ:60 byla posílena: ČT Bigbít uvádí pětiminutové vystoupení IQ:60 ve Strašnicích; rozhovor se Semišem popisuje krátký neohlášený set na únorové Valné hromadě. Historický text o klubu v Čáslavské uvádí, že šlo o podnikový klub Tesly Strašnice. Všechny tři prameny společně podporují přiřazení setu k eventu 000284, přestože přesná identifikace historického sálu zůstává bez čísla domu.
 - Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2684-iq-60/ ; https://www.ostravan.cz/68258/z-nekterych-akci-jsme-museli-utect-zadnim-vchodem-aby-nas-policajti-neposbirali-vzpomina-semis-z-punkove-skupiny-iq60/ ; https://www.hutka.cz/new/html/sam3.htm
+
+
+## První aplikace povinného zahraničního ověřování – polské koncerty MCH Bandu (4. 12. 2026)
+
+Pro historické záznamy do roku 1990 byly zahájeny cílené rešerše mimo české a slovenské zdroje. U polské koncertní větve MCH Bandu se podařilo doplnit tyto nezávislé cizojazyčné prameny:
+
+- Event 000154 – Warszawa, Klub Remont, 11. 4. 1988, MCH Band + Encore+Grande:
+  - Musicbase (angličtina) uvádí tajné vystoupení MCH Bandu ve Varšavě v dubnu 1988 společně s projektem Encore Plus Grande.
+  - Dobový český fanzin Voknoviny 08/1988 zmiňuje, že v klubu Remont byly stále vidět plakáty po nedávném koncertu MCH Bandu; jde o podpůrný dobový doklad místa, nikoli cizojazyčný zdroj.
+  - Přesný den 11. 4. 1988 a venue Remont nadále vychází z oficiálního koncertního archivu MCH Bandu.
+- Event 000178 – Wrocław, 5. 11. 1989, Festival Niezależnej Kultury Czeskiej i Słowackiej, MCH Band + Šanov 1:
+  - VONS.cz publikuje polsky psanou vzpomínku Ewy Kłosowej na festival ve dnech 3.–5. 11. 1989.
+  - Oficiální portál města Wrocław potvrzuje v polštině konání festivalu 3.–5. 11. 1989.
+  - Musicbase (angličtina) výslovně uvádí vystoupení MCH Bandu se Šanovem 1 na Festivalu polsko-československé solidarity ve Wrocławi.
+  - Line-up a datum konkrétního vystoupení 5. 11. nadále podpírá fotoarchiv MCH Bandu; polské zdroje ověřují kontext a termín festivalu.
+- Zahraniční jazykové hledání pro větev IQ:60 / Sbor hudby / Nucleus (dotazy v polštině, angličtině a němčině, včetně variant IQ:60, IQ 60, Havířov, Létorocky, Žilina, Třanovice a Hnojník) zatím nepřineslo použitelný nezávislý zahraniční záznam konkrétního koncertu. Tyto negativní výsledky nejsou důkazem, že další zdroje neexistují; při nových stopách se hledání zopakuje cíleně.
+- Upraveny eventy 000154 a 000178, jejich source JSON a profil MCH Bandu 000183. Bez nových entit, bez změny čítačů a bez produkčního importu.
+
+Zdroje v cizích jazycích:
+- https://musicbase.net/mch-band
+- https://www.vons.cz/wroclaw-1989-klosova
+- https://www.wroclaw.pl/kultura/tablica-pamiatkowa-25-rocznica-festiwalu-niezaleznej-kultury-czechoslowackiej
+
