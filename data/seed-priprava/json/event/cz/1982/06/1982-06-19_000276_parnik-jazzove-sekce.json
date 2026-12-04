@@ -17,13 +17,19 @@
   "price": null,
   "lineup": [
     {
+      "band_id": "000234",
+      "name": "Ještě jsme se nedohodli",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
       "band_id": "000183",
       "name": "MCH Band",
       "participation_status": "performed",
       "billing": 2
     }
   ],
-  "lineup_note": "Ještě jsme se nedohodli vystoupili před MCH Bandem; jejich profil a ID je třeba doplnit před vytvořením samostatné vazby v line-upu. MCH Band nedohrál skladbu Krokodlak, protože lodníci vypnuli proud a přivolali Veřejnou bezpečnost. Podle osobního svědectví Mikoláše Chadimy šlo o večerní pokračování téhož dne, kdy MCH Band hrál odpoledne v Žabčicích. Datum 19. 6. 1982 potvrzuje oficiální archiv MCH Bandu, UNI i ČT Bigbít; datum 18. 6. nebylo potvrzeno.",
+  "lineup_note": "Ještě jsme se nedohodli vystoupili před MCH Bandem. MCH Band nedohrál skladbu Krokodlak, protože lodníci vypnuli proud a přivolali Veřejnou bezpečnost. Podle osobního svědectví Mikoláše Chadimy šlo o večerní pokračování téhož dne, kdy MCH Band hrál odpoledne v Žabčicích. Datum 19. 6. 1982 potvrzuje oficiální archiv MCH Bandu, UNI i ČT Bigbít.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -41,6 +47,10 @@
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/",
       "note": "ČT Bigbít výslovně řadí festival v Žabčicích a pražský parník Jazzové sekce do téhož dne v červnu 1982."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2655-jeste-jsme-se-nedohodli/",
+      "note": "Profil ČT Bigbít potvrzuje vystoupení kapely na parníku Jazzové sekce v Praze v roce 1982."
     }
   ]
 }
