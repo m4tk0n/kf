@@ -4,7 +4,7 @@
   "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002132&task=record.record_detail",
   "domain": "ceskyhudebnislovnik.cz",
   "reliability": "institutional",
-  "note": "Český hudební slovník Ústavu hudební vědy FF MU shrnuje historii Extempore od roku 1972; Národní muzeum a ČT Bigbít doplňují období Mikoláše Chadimy a punkové programy 1979.",
+  "note": "Český hudební slovník Ústavu hudební vědy FF MU shrnuje historii Extempore od roku 1972; Národní muzeum a ČT Bigbít doplňují období Mikoláše Chadimy a punkové programy 1979. ČT Bigbít navíc uvádí neoficiální vystoupení Extempore v klubu Eden a na parníku Děvín během květnových 8. Pražských jazzových dnů; skupina nesměla hrát v oficiálním programu.",
   "links": [
     {
       "entity_type": "band",
@@ -18,6 +18,29 @@
         "genres",
         "description",
         "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000296",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000301",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
       ]
     }
   ]
