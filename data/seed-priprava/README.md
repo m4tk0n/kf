@@ -36,3 +36,14 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 4. Validate IDs, paths, links, date precision and duplicate identity.
 5. Update counters after successful writes; update `status.json` last.
 6. Keep all work in this directory. Never import, sync, delete or alter production data as part of research.
+
+
+## Československý underground jako samostatná historická výzkumná větev
+
+- Československý underground / druhá kultura je hlavní historický zdroj vedle punkové a alternativní scény. Zkoumat jej v širším kulturním a koncertním kontextu, nikoli jen jako žánrovou kategorii.
+- Pro období do 31. 12. 1990 ukládat všechny identifikovatelné hudební kapely a projekty nalezené v relevantních pramenech bez ohledu na žánr a bez požadavku na přímou punkovou vazbu. Platí také předchozí pravidlo historického katalogu kapel.
+- Sledovat festivaly druhé kultury, soukromé a neveřejné koncerty, svatby a jiné zástupné příležitosti, venkovské usedlosti, hospody, ateliéry, kluby a kulturní prostory; vedle účinkujících také pořadatele, organizátory, dokumentátory, samizdat a represivní zásahy. Osoby a nekapelní aktéry zaznamenávat v popisech, line-upech a zdrojích; nevytvářet z nich kapely.
+- První pracovní časová osa: kořeny 1968–1972; vznik a koncerty DG 307 a okruhu PPU 1973–1975; Rudolfov a Postupice 1974; Bojanovice 1976; Hrádeček 1977; Nová Víska 1979; další soukromé koncerty a festivaly do roku 1989. Dále navázat alternativní scénou, Jazzovou sekcí, samizdatem a punkovou scénou, ale neslévat různé proudy do jedné identity.
+- U každé akce rozlišovat plánované, skutečně vystupující, zakázané/zrušené a pouze zmíněné účastníky. Represivní zásah není důkazem, že ohlášená kapela vystoupila. Neznámá místa venkovských akcí neodvozovat z bydliště pořadatele.
+- Preferovat dobové plakáty, letáky, samizdat, Vokno, záznamy a svědectví účastníků; doplňovat archivní dokumenty StB/SNB, soudní spisy, akademické práce a institucionální hudební archivy. Zaznamenávat rozdíly mezi svědectvími a pozdějšími rekonstrukcemi.
+- Základní orientační zdroje: ČT Bigbít – Underground I/II a profily kapel (https://www.ceskatelevize.cz/specialy/bigbit/); Český archivní výzkum k undergroundu (https://usd.cas.cz/wp-content/uploads/CS_dejiny_web_komplet.pdf); ÚSTR – dokumenty a studie (https://www.ustrcr.cz/); historie PPU (https://plastic-people.cz/historie-skupiny/1971-1975/). Tyto přehledy slouží jako rozcestník, nikoli jako náhrada primárního ověření každé akce.
