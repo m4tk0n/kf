@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 488,
+    "bands": 492,
     "venues": 120,
     "events": 411,
     "tours": 3
   },
-  "open": "Pokračovat v Jarocinu ’87 ověřováním dalších kapel z kvalifikačního seznamu (zejména De Vodka, Defekt Muzgó, Sex Bomba, Dragon a Farben Lehre) a zbylých pozvaných hostů. Nové profily Aurora 000490, Chłopcy z Placu Broni 000491 a Kolaboranci 000492 jsou propojeny s eventem 000414. U dalších pozvaných hostů zůstává status invited, dokud nebude ověřeno vystoupení; důvod neúčasti neuvádět bez pramene. Následně rozpracovat koncert Dekret – Püdelsi – One Million Bulgarians, Kraków–Rotunda, 22. 5. 1987. Produkční import zakázán.",
+  "open": "Pokračovat v Jarocinu ’87: prověřit zbývající kandidáty z kvalifikačního seznamu, zejména De Vodka, a ověřit účast dalších hostů, kteří jsou zatím pouze invited. Nově jsou potvrzeny a propojeny Defekt Muzgó 000493, Dragon 000494, Farben Lehre 000495 a Sex Bomba 000496. U pozvaných hostů bez dokladu vystoupení ponechat status invited; nevymýšlet důvody neúčasti. Poté rozpracovat koncert Dekret – Püdelsi – One Million Bulgarians, Kraków–Rotunda, 22. 5. 1987. Produkční import zakázán.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -205,6 +205,7 @@
     "2026-12-04: Přidán profil Dekret 000488 (PL, Kielce) a ověřena jeho skutečná účast na Jarocinu ’87 dne 5. 8. 1987 ve 13:04 podle vlastního archivu kapely; event 000414 a polský index kapel aktualizovány. Nová stopa k ověření: Dekret + Püdelsi + One Million Bulgarians, Kraków–Rotunda, 22. 5. 1987. Produkce nedotčena.",
     "2026-12-04: Přidán profil Cela Nr 3 000489 (PL, Grudziądz) a source JSON; doložen koncert na Malé scéně Jarocinu 6. 8. 1987 živým albem Jarocin ’87 a městským profilem Grudziądze. Doplněn festivalový event 000414 a vytvořen index indexb_pl_c.json. Výskyt dalších kapel v původním folderu je evidován jako program/kvalifikace, nikoli automaticky jako skutečné vystoupení; pozvaní hosté jsou odděleni.",
     "2026-12-04: Event Jarocin ’87 (000414) rozšířen o kapely ze seznamu 28 pozvaných hostů podle akademického přepisu původního folderu. Potvrzeny další výstupy Armia, Dezerter, T.Love, Róże Europy, Chłopcy z Placu Broni, Kolaboranci a Aurora; dobová recenze Odgłosy č. 40/1987 přímo dokládá Kolaboranty a Auroru, městská biblioteka potvrzuje první veřejný koncert Chłopců v Jarocinu. Ostatní hosté jsou označeni invited, nikoli jako neúčastnící se; důvod neúčasti se nevymýšlí. Produkce nedotčena.",
-    "2026-12-04: Založeny a ověřeny profily Aurora 000490, Chłopcy z Placu Broni 000491 a Kolaboranci 000492 včetně source JSON; doplněny indexy PL/A, PL/C a PL/K a vazby v eventu Jarocin ’87 000414. Band counter aktualizován na 492. Produkční data nedotčena."
+    "2026-12-04: Založeny a ověřeny profily Aurora 000490, Chłopcy z Placu Broni 000491 a Kolaboranci 000492 včetně source JSON; doplněny indexy PL/A, PL/C a PL/K a vazby v eventu Jarocin ’87 000414. Band counter aktualizován na 492. Produkční data nedotčena.",
+    "2026-12-04: Přidány profily Defekt Muzgó 000493, Dragon 000494, Farben Lehre 000495 a Sex Bomba 000496 včetně source JSON, indexů PL/D, PL/F, PL/S a vazeb v eventu 000414. Všechna čtyři vystoupení na Jarocinu ’87 jsou doložena; přesné dny/časy nejsou známy. Band counter aktualizován na 496. Produkce nedotčena."
   ]
 }
