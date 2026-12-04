@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "MCH Band – Východočeský Woodstock",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1990-06-29 – Východočeský Woodstock, Letní kino – Rekreační středisko Rozkoš, Česká Skalice.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000241",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
