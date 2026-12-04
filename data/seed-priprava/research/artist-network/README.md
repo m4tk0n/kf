@@ -2385,3 +2385,30 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 2. Ověřit přesný den/scénu Egypta na Rockfestu 1988 a zjistit, zda se dochoval dobový program nebo plakát.
 3. Prověřit další členy Antitmy 16 (Ivan Mikloš, Jan Bokor, Jaroslav Mareš, Jan Matouš, Luděk Adámek, Pavel Kománek) v samostatných historických zdrojích; nevytvářet profily osob jako kapel.
 4. Dále rozvíjet personální vazby Karla Jančáka v Michael's Uncle, Egyptu a Půlnoci; každou společnou akci doložit samostatně.
+
+
+## Egypt – oprava Rockfestu ’88, Rocková bilance a koncert se Zónou A (2026-12-04)
+
+### Ověřené nové a opravené vazby
+- Rockfest ’88 – event 000138: původní zápis chybně spojoval Egypt s programem scény Tvrdé jádro dne 1. 4. 1988. Dobový plakát ÚSTR na straně 175 uvádí Egypt až v sobotu 2. 4. 1988 od 17:00, na scéně Novoromantický podvečer, ve foyer Sjezdového sálu Paláce kultury. Program bloku: Generál Bass, Omnibus, Jižní pól, Máma Bubo, Egypt, Kokrment a Vidiek. Event byl opraven; Egypt není součástí pátečního programu Tvrdé jádro.
+- Rocková bilance ’88 – event 000142: ČT Bigbít výslovně potvrzuje dochované video z akce, na kterém Egypt hraje jednu skladbu. Egypt byl doplněn jako skutečný účinkující do již existujícího eventu. Přesné pořadí ani čas nejsou známy; nový event nebyl vytvořen.
+- 31. 3. 1989 – Praha, Na Klamovce – svatba: oficiální archiv Zóny A uvádí „31.03.1989 | CZ, Praha, Na Klamovce - Svadba [ + Egypt ]“. Založen event 000426 Koncert na svatbě se Zónou A 000056 a Egyptem 000518. venue_id zůstává null: archiv neidentifikuje konkrétní budovu ani klub a „Na Klamovce“ se nepovyšuje na samostatné venue.
+- Sekundární profily Kultura.cz a CS Music uvádějí stejnojmenné demo/psychedelický vinyl Egypt a rok 1990. V profilu 000518 je zapsán jako předběžný diskografický údaj s výslovnou poznámkou, že přesný formát a vydání nejsou nezávisle ověřeny. ČT Bigbít potvrzuje videozáznamy Egypta z Rockfestu 1988, Rockové bilance 1988, Koncertu pro Arménii 1989 a dalšího koncertu 1989; poslednímu záznamu zatím chybí datum a místo, proto z něj nevzniká event.
+- Článek Rocksound z roku 2024 zmiňuje Egypt jako pravděpodobně první kapelu, která hrála v klubu Mír v Uherském Hradišti v roce 1991, ale autor sám výslovně označuje vzpomínku za nejistou. Nezakládat event ani venue link bez nezávislého potvrzení.
+
+### Zahraniční rešerše
+- Prověřeny dotazy v němčině, polštině a maďarštině (Egypt + Prag/Praha, Rockfest 1988, Rockbilanz/Rocková bilance, Karel Jančák, Petr Kumandžas); nebyl nalezen nezávislý zahraniční archivní záznam koncertů Egypta.
+- Anglické dotazy na Egypt/Rockfest 1988/Prague rovněž nepřinesly nezávislý dobový koncertní pramen. Pro tuto konkrétní větev jsou rozhodující český původní plakát, oficiální archiv Zóny A a ČT Bigbít.
+
+### Aktualizované záznamy
+- Opraven event 000138 a jeho source záznam: Egypt je v přesném programu 2. 4. 1988, nikoli 1. 4. v Malém sále.
+- Rozšířen event 000142 o Egypt a založen source JSON.
+- Založen event 000426, source JSON a index CZ 1989; bez nového venue.
+- Profil Egypt 000518 doplněn o koncert 31. 3. 1989 a opatrný diskografický údaj.
+- Produkční import nebyl proveden.
+
+### Další krok
+1. Najít dobové číslo Trip 10:15 z roku 1990 a ověřit diskografický údaj Egypt (1990), sestavu s Jiřím Egrtem a případné koncertní vzpomínky.
+2. Dohledat přesný záznam/termín dalšího live videa Egypta z roku 1989 (skladby „Egypt“ a „Nebeská noc“, kamera Tomáš Procházka); neodhadovat datum ani místo.
+3. Prověřit, zda je možné potvrdit koncert Egypta v klubu Mír v Uherském Hradišti v roce 1991, který je zatím pouze nejistou vzpomínkou.
+4. Pokračovat přes personální síť Petra Kumandžase, Ivana Pelíška a Jiřího Egrta; odlišovat Egypt od pozdějšího Jolly Joker & The Plastic Beatles of the Universe.
