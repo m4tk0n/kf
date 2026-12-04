@@ -1,7 +1,7 @@
 {
   "type": "event",
-  "title": "Example Band – Example Tour 2022",
-  "url": "https://example.org/events/example-tour-2022",
+  "title": "Example Concert",
+  "url": "https://example.org/events/example-concert",
   "domain": "example.org",
   "reliability": "example",
   "note": "Fiktivní zdroj slouží pouze k ukázce vazby zdroje na entity.",
@@ -9,17 +9,27 @@
     {
       "entity_type": "event",
       "id": "000000",
-      "fields": ["date", "venue_id", "price", "lineup", "start_time"]
+      "fields": [
+        "date",
+        "venue_id",
+        "price",
+        "lineup",
+        "start_time"
+      ]
     },
     {
       "entity_type": "band",
       "id": "000000",
-      "fields": ["concert_history"]
+      "fields": [
+        "concert_history"
+      ]
     },
     {
       "entity_type": "venue",
       "id": "000000",
-      "fields": ["event_location"]
+      "fields": [
+        "event_location"
+      ]
     }
   ]
 }
