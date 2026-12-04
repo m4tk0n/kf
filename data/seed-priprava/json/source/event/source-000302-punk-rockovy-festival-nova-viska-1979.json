@@ -1,0 +1,47 @@
+{
+  "type": "event",
+  "title": "Punk-rockový festival na Nové Vísce – 30. 6. 1979",
+  "url": "https://www.abscr.cz/wp-content/uploads/2018/01/sbornik14.pdf#page=359",
+  "reliability": "archival_document_and_participant_recollection",
+  "note": "Program punkového večera 30. 6. 1979 zahrnoval Rumour Emise Group in Europe, DOM/Vaťák, Energie G, sólové vystoupení Jima Čerta a Pepa Janíček and His Boys. Zpráva StB i vzpomínka Jiřího Kostúra potvrzují pořadí a účast Pepovy kapely; Jim Čert je sólový performer, nikoli band entity. Festival probíhal 29. 6.–1. 7. 1979.",
+  "sources": [
+    {
+      "url": "https://www.abscr.cz/wp-content/uploads/2018/01/sbornik14.pdf#page=359",
+      "note": "Archivní studie ABS shrnuje zprávy StB o festivalu 29. 6.–1. 7. 1979 a uvádí vystoupení Jima Čerta a Pepa Janíček and His Boys."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_2001_23_ocr.pdf#page=15",
+      "note": "Vzpomínka účastníka potvrzuje skupiny a účinkující na punkovém večeru v Nové Vísce."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000302",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000572",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Jim Čert vystupoval jako sólový performer; není zakládán jako kapelní záznam.",
+    "Zahraniční rešerše nepřinesla nezávislý dobový program."
+  ]
+}
