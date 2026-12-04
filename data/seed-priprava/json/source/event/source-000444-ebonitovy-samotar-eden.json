@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Ebonitový samotář",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Derniera pořadu Ebonitový samotář. Oficiální archiv MCH Bandu uvádí 15. 3. 1978 v klubu Eden; retrospektiva ČT Bigbít potvrzuje, že se pořad hrál v Edenu v březnu 1978.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000444",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000138",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
