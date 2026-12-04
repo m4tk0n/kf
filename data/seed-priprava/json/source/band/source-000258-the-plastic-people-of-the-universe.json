@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1791-plastic-people-of-the-universe-the/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional_or_first_party",
-  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Česká undergroundová skupina založená v Praze v roce 1968. Patřila k nejvýznamnějším hudebním formacím československé druhé kultury; její neoficiální koncertní činnost, zákazy a represivní zásahy měly zásadní společenský dopad. V letech 1968–1986 působila v několika sestavách a etapách, v roce 1997 byla obnovena. Mezi klíčové osobnosti patřili Milan „Mejla“ Hlavsa, Josef Janíček, Jiří Kabeš, Vratislav Brabenec a Ivan Martin Jirous jako umělecký vedoucí a spolupracovník. Sestavy a spolupracovníci jsou popsáni v textu, nikoli v samostatném poli members. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací.",
+  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Česká undergroundová skupina založená v Praze v roce 1968. Patřila k nejvýznamnějším hudebním formacím československé druhé kultury; její neoficiální koncertní činnost, zákazy a represivní zásahy měly zásadní společenský dopad. V letech 1968–1986 působila v několika sestavách a etapách, v roce 1997 byla obnovena. Mezi klíčové osobnosti patřili Milan „Mejla“ Hlavsa, Josef Janíček, Jiří Kabeš, Vratislav Brabenec a Ivan Martin Jirous jako umělecký vedoucí a spolupracovník. Sestavy a spolupracovníci jsou popsáni v textu, nikoli v samostatném poli members. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací. Doplněna ověřená koncertní vazba PPU – Klukovice 20. 12. 1975.",
   "links": [
     {
       "entity_type": "band",
@@ -38,6 +38,16 @@
         "venue_id",
         "lineup"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000461",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
     }
   ],
   "searched_languages": [
@@ -48,6 +58,7 @@
   ],
   "negative_findings": [
     "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie.",
-    "Německé a polské dotazy pro koncertní historii 1974–1975 nepřinesly nezávislý eventový doklad."
+    "Německé a polské dotazy pro koncertní historii 1974–1975 nepřinesly nezávislý eventový doklad.",
+    "Německé a polské dotazy na koncert PPU v Klukovicích 20. 12. 1975 nepřinesly nezávislý místní pramen ani přesnou identifikaci objektu."
   ]
 }
