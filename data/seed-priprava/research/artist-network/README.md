@@ -2525,3 +2525,24 @@ Další krok:
 2. Zjistit, zda LP vyšlo v jedné nebo více lisovacích variantách (01 0027-1 331 / 01 0027-1 311) a zda existuje skutečné pozdější vydání.
 3. Porovnat skladby LP Egypt s demem Rehearsal a debutem Jolly Joker; nevyvozovat totožnost sessions bez přímého důkazu.
 4. Pokračovat v koncertní rešerši Egypta 1988–1990, zejména Voknoviny, Scriptum a další dobové pražské programy.
+
+
+## Egypt 000518 – retrospektivní vzpomínka Petra Tománka na koncert v Míru (2026-12-04)
+
+- Rozhovor Sylvy Kaplanové s Petrem Tománkem pro Rocksound z 3. 4. 2024 přináší další vzpomínku na Egypt v Uherském Hradišti. Tománek říká, že Egypt mohl být úplně první kapelou, která v Míru hrála, a klade tuto událost do roku 1991.
+- Tománek zároveň vzpomíná, že Petr Kumandžas tehdy seděl za bicími, ale výslovně dodává, že si tím není jistý. Tento detail proto není převzat do potvrzené sestavy Egypta. Ověřená základní sestava z ČT Bigbít zůstává Kumandžas (basa/zpěv), Karel Jančák (kytara), Ivan Pelíšek (bicí); pozdější sestava měla Jiřího Egrta a Filipa Skibu.
+- ČT Bigbít uvádí koncertní premiéru Egypta na Rockfestu v dubnu 1988. Tománkova vzpomínka na první kapelu, která hrála v Míru v roce 1991, se tedy vztahuje k historii místa, nikoli k prvnímu koncertu Egypta vůbec.
+- Jiří Králík již dříve doložil koncert Egypta v létě 1991 při surrealistické výstavě v budově kina Mír, přibližně 600 návštěvníků. Rocksound surrealistickou výstavu nezmiňuje, proto zatím není jisté, zda Tománek vzpomíná na stejnou akci, nebo na jiný koncert Egypta v témže prostoru.
+- Event 000427 (Egypt – koncert při surrealistické výstavě, léto 1991) zůstává na úrovni roku 1991 a nadále používá historický název Kino Mír (budoucí Klub Mír), venue 000126. Rocksound byl přidán pouze jako související retrospektivní pramen; datum, název ani line-up eventu se neměnily.
+- Údaj o Kumandžasovi za bicími je v Rocksoundu nejistá vzpomínka a nesmí přepsat potvrzené sestavy. Nezaměňovat tento detail s původním působením Kumandžase jako bubeníka v Babaletu a Půlnoci.
+- Aktualizovány: profil Egypt 000518, event 000427, venue 000126 a source dossier Egypt. Žádné nové entity, eventy ani ID. Counters beze změny (band 518, venue 126, event 427, tour 3). Produkční import nebyl proveden.
+
+### Zdroje
+- https://rocksound.cz/2024/04/03/petr-tomanek-klub-mir-v-uherskem-hradisti-pri-napalm-death-prselo-ze-stropu/ – rozhovor s Petrem Tománkem, 3. 4. 2024; Egypt jako možná první kapela v Míru v roce 1991, nejistá vzpomínka na Kumandžase za bicími.
+- https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/1622-egypt/ – koncertní premiéra na Rockfestu 1988, sestavy a archivní záznamy.
+- https://www.idobryden.cz/kultura/mir-tak-to-je-kult-aneb-vzpominky-zasvecenych-38295.html – Jiří Králík: koncert Egypta při surrealistické výstavě v létě 1991, přibližně 600 návštěvníků.
+
+### Další krok
+1. Ověřit, zda Tománek vzpomíná na stejnou surrealistickou výstavu/koncert jako Jiří Králík, nebo na jiný koncert Egypta v Míru.
+2. Zjistit, zda se dochoval dobový program, plakát nebo fotografie z koncertu Egypta v Míru 1991, které by upřesnily sestavu a roli Kumandžase.
+3. Pokračovat v koncertní rešerši Egypta 1988–1990 a pokusit se identifikovat další konkrétní koncerty z období po Rockfestu 1988.
