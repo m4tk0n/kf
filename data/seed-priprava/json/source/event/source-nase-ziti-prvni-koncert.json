@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Naše žití visí na vlásku – první koncert",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2742-nase-ziti-visi-na-vlasku/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil kapely uvádí první vystoupení na konci října 1987.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000146",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000192",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
