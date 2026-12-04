@@ -1610,3 +1610,38 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 - Potvrzeny dvě odlišné kapely: finský Selfish z Turku (ID 000313; vznik 1989, crust/hardcore) a český Selfish z Tuchlovic (nový profil ID 000468; vznik 1997, pop-punk).
 - Koncert v Dolní Lutyni 19. 7. 1993 patří finskému Selfish (000313), nikoli české skupině, která vznikla až v roce 1997. Česká skupina byla založena samostatně v CZ/S indexu a má vlastní zdrojový záznam.
 - Závazné pravidlo pro další výzkum: názvy kapel nejsou identifikátory. Při shodném názvu se nejprve porovnává země, město, období, žánr, členové, diskografie a koncertní trasa; bez průkazné shody se zakládají oddělené identity. Nejasný účinkující zůstává bez přiřazeného band_id.
+
+
+## Selfish (FI, 000313) – evropská koncertní síť 1992–1994 (4. 12. 2026)
+
+### Ověřené doplnění profilu
+- Selfish je finská crust/hardcore kapela z Turku, založená roku 1989. Dobový adresář *Book Your Own Fuckin' Life* 1994 uvádí kontakt na Otto Itkonena, prodej 7″ EP a tři odehrané koncerty v České republice; další polské turné bylo v době zápisu pouze plánované.
+- Doplněna diskografie: *Patriotism Is Not Excuse* (demo, 1990), *Selfish* (7″, 1993), *Força Macabra / Uutuus / Selfish* (1993), *Pro-Life Control / Tear Silence Into Pieces* se skupinou Doom (1994) a split 7″ s Disclose (1994; nahrávky Selfish ze září 1993).
+- Vort’n Vis archiv dokládá tři vystoupení v Ieperu: 25. 7. 1992, 31. 10. 1993 a 17. 9. 1994. Třetí datum je součástí 6th Leed Festivalu; Selfish je uveden v line-upu 17. září.
+- Pro říjen 1993 archiv Vort’n Vis uvádí sestavu Selfish na turné: Petri „Pete“ – kytara, Otto Itkonen – bicí, Jaakko „Jasko“ Penttinen – basa, Sebastian „Basse“ Särekallio – zpěv; Vikke se turné nezúčastnil. U studiového nahrávání splitu s Doom je uvedena jiná sestava (Otto, Basse, Jaba, Vikke), proto jsou obě informace zachovány jako rozdílné časové/kontextové sestavy.
+
+### Česká a slovenská stopa
+- 19. 7. 1993 – Dolní Lutyně/Bohumín: Selfish + FH 72 + No More + Agathocles (event 000311). DIY archiv uvádí přesné datum a sestavu; Otto Itkonen nezávisle vzpomíná na koncert Agathocles v Bohumíně/Dolní Lutyni.
+- 1993 – Trutnov: člen Agathocles ve vzpomínkovém rozhovoru potvrzuje další koncert v Trutnově a výslovně zmiňuje, že na něm zpíval Otto ze Selfish. Datum, venue a úplný line-up nejsou doloženy; samostatný event zatím nevytvářet.
+- 25. 5. 1994 – Bratislava, garáž: Testimony + Nonconformist + Selfish + Los Sommros + Chromatic Absurdity (event 000370). DIY archiv uvádí datum, město a line-up. Fotografie publikované v roce 2012 potvrzují finský Selfish a Nonconformist na DIY akci v roce 1994, ale samy o sobě neurčují přesné datum.
+- BYOFL 1994 uvádí tři české koncerty Selfish. Zatím je přesně datován pouze koncert Dolní Lutyně; Trutnov je potvrzen jen rokem a třetí česká zastávka zůstává neidentifikována. Žádné další datum ani místo nedoplňovat odhadem.
+
+### Další ověřené zahraniční vazby k rozpracování
+- 25. 7. 1992 – Vort’n Vis, Ieper (BE): Hell No + Decline + Ivich + Selfish. Archiv klubu obsahuje retrospektivní report, potvrzení účastníků a sestavu Selfish (Otto, Vikke, Jaska). Neověřená zmínka Human Alert se nepřevádí do line-upu.
+- 31. 10. 1993 – Vort’n Vis, Ieper (BE): Disrupt + Selfish + Uutuus + Hypocritical Society; Corpus Christi zahráli neohlášený krátký set. Přímé vzpomínky pořadatele, členů Disrupt, Corpus Christi a Selfish potvrzují skutečné vystoupení i sestavy. Corpus Christi proto evidovat jako skutečně vystupující, nikoli pouze ohlášené.
+- 17. 9. 1994 – 6th Leed Festival, Vort’n Vis, Ieper (BE): Citizen Fish + AOS3 + Bender + Inkisiçao + Bad Influence + Selfish + Agathocles + Der Machinisten. Klubový archiv uvádí tento line-up pro sobotu 17. září; festivalové dny 16.–18. 9. mají oddělené programy.
+- Další stopa říjnového turné Selfish/Uutuus: 15. 10. 1993 Muuzaike, Tessenderlo (Selfish, Uutuus, Corpus Christi, Intestinal Disease, Muggles); 16. 10. 1993 Lucembursko (Selfish + Uutuus potvrzeni vzpomínkou účastníka); 28. 10. 1993 Planète Interdite, Liège (Selfish + Uutuus podle koncertního přehledu). Před vytvořením eventů ověřit jednotlivé venue, skutečný line-up a duplicity.
+
+### Zdroje
+- BYOFL 1994, #3, Selfish entry: https://brian.carnell.com/wp-content/uploads/2018/06/byofl_03_1994.pdf
+- Vort’n Vis in the 90s – Selfish tag, události 1992–1994 a přímé vzpomínky: https://90svortnvis.wordpress.com/tag/selfish/
+- Otto Itkonen – vzpomínky na Bohumín/Dolní Lutyni a říjnovou dodávku Selfish/Uutuus: https://muzika-komunika.blogspot.com/2020/06/los-sommros-dogs-anti-cops-live-sets.html
+- Agathocles – vzpomínky na Bohumín a Trutnov 1993: https://brobtiltszineworld2.wordpress.com/2023/11/
+- Vort’n Vis – turné Selfish 1992/1993 a Leed Festival 1994: https://90svortnvis.wordpress.com/2015/06/
+- DIY archiv koncertů – Dolní Lutyně 19. 7. 1993 a Bratislava 25. 5. 1994: https://ziny-archiv.blogspot.com/2016/08/archiv_24.html
+
+### Přesný další krok
+1. Založit doložené zahraniční eventy 25. 7. 1992, 31. 10. 1993 a 17. 9. 1994 v Ieperu; před zápisem prověřit existenci profilů všech účinkujících a místa Vort’n Vis.
+2. Rozpracovat říjnové turné Selfish/Uutuus 1993 v Belgii a Lucembursku; ověřit 15., 16. a 28. říjen proti dobovým plakátům, reportům a archivům klubů.
+3. Dohledat zbývající dvě české zastávky z údaje BYOFL 1994; Trutnov zatím zůstává pouze ročníkovou stopou bez eventu.
+4. Nezaměnit finský Selfish (000313) s českým Selfish (000468, Tuchlovice, od 1997). Česká skupina nemůže být účastníkem koncertů z let 1992–1994.
