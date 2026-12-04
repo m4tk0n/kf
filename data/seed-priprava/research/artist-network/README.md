@@ -2858,6 +2858,16 @@ Další krok:
 - Counters nyní: band **542**, venue **140**, event **448**, tour **3**. Produkční import neproveden.
 
 ### Přesné pokračování
-1. Vytěžit jednotlivé denní programy 4. Pražských jazzových dnů (18.–23. 3. 1976) z digitalizovaných materiálů Jazzové sekce; porovnat s archivem Extempore a identifikovat všechny další kapely i místa.
+1. Vytěžit zbývající denní programy 4. Pražských jazzových dnů (18.–19. a 21.–23. 3. 1976) z digitalizovaných materiálů Jazzové sekce; porovnat s archivem Extempore a identifikovat všechny další kapely i místa.
 2. Dále chronologicky zpracovat koncerty Elektrobusu a Extempore z ledna až května 1976, včetně zrušené akce v Klukovicích z 27. 3. 1976 (zaznamenat jako zrušenou/plánovanou, nikoli odehranou).
 3. Paralelně rozvíjet samostatnou větev československého undergroundu 1973–1977: PPU, DG 307, Inrou, Elektrobus a okruh Jazzové sekce; dohledat dobové programy, Vokno a další samizdat. Nepřevádět účastníky mezi větvemi bez konkrétní vazby.
+
+
+## 4. Pražské jazzové dny – Rokoska, 20. 3. 1976
+
+- Přidán event **000449 – 4. Pražské jazzové dny: 3. celopražská přehlídka amatérských jazzových a rockových skupin**, 20. 3. 1976, Rock & Jazz Centrum Rokoska (**venue 000141**).
+- Ověřený line-up podle oficiálního přehledu Jazzové sekce: **Expanze 000279**, **Elektrobus 000277**, **Loď 000544**, **Tlön 000545**, **Yo Yo Band 000543** a **Skupina tradičního jazzu ČSA 000546**. Hostující duo Jiří Stivín – Gabriel Jonáš je zaznamenáno v poznámce, nikoli jako kapela.
+- Nové profily: Yo Yo Band (plnější profil podle Českého hudebního slovníku MU, oficiální biografie, ČT Bigbít a CzechMusic); Loď (částečný, doložen kytarista Jan Martínek); Tlön (částečný, další doložené vazby 1977 a 1979); Skupina tradičního jazzu ČSA (částečný, zatím pouze programová identifikace).
+- Místo **000141 – Rock & Jazz Centrum Rokoska**. Adresa ponechána null; nepřenášet na něj adresu pozdějších klubů či jiných objektů.
+- Zdroje: oficiální kalendář a historie Jazzové sekce, ČT Bigbít, archiv MCH Bandu, Knihovna Popmusea a Český hudební slovník Masarykovy univerzity.
+- Counters nyní: band **546**, venue **141**, event **449**, tour **3**. Produkční import neproveden.
