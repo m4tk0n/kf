@@ -9,14 +9,14 @@ Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tour
 - Primary genre scope: punk, punk rock and ska-punk, including mixed-genre events when a punk band is part of the verified line-up.
 - HNF historical exception through 31 December 1990: include hardcore, metal, rock and underground acts when they are directly connected to HNF's concert/festival network or to a band discovered through that network. Preserve the source's own genre description; do not relabel an act as punk without evidence.
 - After 1990, include non-punk genres only where a documented punk connection remains.
-- Include foreign bands and venues only when they are directly linked to a Czech or Slovak band/event in this research. Do not recursively build unrelated foreign scenes.
+- Historical foreign-band expansion through 31 December 1999 is allowed: add foreign bands when they are documented participants in a researched historical concert, festival or tour, even if the event has no direct Czech/Slovak performer. Jarocin and comparable historical festival networks may therefore form their own connected research branches. Build profiles and follow their documented event/venue/band links within the historical scope; do not expand unrelated scenes without a verified graph edge. Foreign venues are added when needed to represent a documented event.
 
 ## Historical and international source coverage
 
 - For every historical record dated on or before 31 December 1990, search both Czech/Slovak sources and relevant foreign-language sources. This is mandatory even when the event took place in Czechoslovakia or the band is Czech/Slovak.
 - Search in languages relevant to the connected scene and geography, not only English: for example German, Polish, Hungarian, Austrian/German regional sources, and the language of any country visited by a Czech/Slovak band. Include foreign archives, contemporary press, fanzines, venue/festival archives, discographies, posters, and first-person recollections.
 - Foreign-language sources are useful for confirming tours abroad, festival bills, visiting bands, venue identities and historical spellings, as well as independently corroborating domestic events.
-- Keep the graph boundary: foreign bands and venues are recorded only when directly connected to a Czech or Slovak band/event already in the researched network. Do not expand an unrelated foreign scene.
+- Keep the graph boundary: through 1999, a foreign band may enter through a documented historical event/festival/tour in an active research branch, without requiring a Czech/Slovak performer on that bill. Continue only along verified graph edges. Foreign venues are recorded when needed for those events; do not expand unrelated scenes.
 - Record the searched languages, source URLs and useful negative findings in the relevant source record or branch checkpoint. A historical event is not considered fully researched until relevant foreign-language searches have been attempted or a clear reason why they are not applicable is recorded.
 - Translate and normalize source information carefully; preserve original event, band and venue spellings in aliases/notes where useful. Do not treat machine translation or an unsourced repost as independent corroboration.
  
