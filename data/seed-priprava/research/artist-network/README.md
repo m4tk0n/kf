@@ -2663,3 +2663,29 @@ Další krok:
 1. Prověřit další koncertní stopy SADA pro Arménii: Nymburk 7. 2. 1989, Čistá u Mladé Boleslavi 15. 2. 1989 a Havlíčkův Brod 29. 3. 1989; identifikovat další účinkující IRAS, Rodford a FAX.
 2. Pokusit se identifikovat skupinu Soda z Vojnárky; do té doby ponechat pouze jako nepropojenou zmínku v eventu 000428.
 3. Pokračovat další kapelou z reportu Koncertu pro Arménii – Žentour.
+
+
+## HNF – Rockový kolotoč a Čertovo kolo, Bratislava 1987 (2026-12-04)
+
+### Rockový kolotoč – Mladá Garda, 11. 4. 1987
+
+- Nový event **000429**, venue **000128 – Mladá Garda**, Bratislava, SK.
+- Oficiální koncertní archiv Zóny A uvádí 11. 4. 1987, Mladou Gardu a akci Rockový kolotoč; v poznámce jmenuje Hrdinové nové fronty a Masomlejn. Zóna A je sama účinkující skupinou a její oficiální archiv akci eviduje.
+- Setlist.fm nezávisle potvrzuje vystoupení HNF v Bratislavě ve stejný den a zachovává setlist; místo samo neidentifikuje. Konkrétní sál Mladé Gardy není znám.
+- Mladá Garda je doložena jako areál studentského domova na adrese Račianska 103; záznam neuvádí neověřenou konkrétní místnost.
+
+### Čertovo kolo – Športová hala Pasienky, 26. 10. 1987
+
+- Nový event **000430**, venue **000129 – Športová hala Pasienky**, Bratislava, SK.
+- Primární pramen: *Západočeskej průser* č. 2, reportáž „Čertovo kolo — Petra“, digitalizovaná v Scriptum. Reportáž uvádí datum 26. 10. 1987, sportovní halu Na Pasienkoch a pořadí všech jedenácti vystupujících.
+- Pořadí doložené reportáží: Krokoband → HNF → Zóna A → Bez ladu a skladu → Krásné nové stroje → Ciment → Tublatanka → PVO → Z kopce → Dunaj → Laura a její tygři. Reportáž popisuje první vystoupení po 16. hodině, ale přesný začátek akce není znám.
+- PVO je alias Psích vojáků (profil **000185**), nikoli samostatná kapela.
+- Zóna A potvrzuje datum a místo a nezávisle uvádí HNF, Tublatanku, PVO a Bez ladu a skladu. ČT Bigbít datuje vznik projektu Dunaj do října 1987; reportáž z Čertova kola tak zachycuje rané vystoupení skupiny pod tímto jménem.
+- Nové profily kapel: Krokoband **000529**, Ciment **000530**, Tublatanka **000531**, Z kopce/Ošklid **000532**, Dunaj **000533**, Laura a její tygři **000534**. Každý má samostatný source dossier.
+- Do fanzinového indexu **indexf.json** přidán *Západočeskej průser* (Sokolov, 1987–1988) s vazbou na event 000430 a na účinkující kapely.
+
+### Další postup
+
+1. Pokračovat v extrakci jednotlivých OCR čísel **Schrott Magazinu**: nejprve položky „Punk HNF“, „Co nového u hrdinů“, „K jihlavské situaci“ a „Reportáž“; z každé vytěžit jména, koncerty, data, místa, osoby a další samizdaty.
+2. Prověřit další koncerty HNF po programu *Obyčejní hrdinové* v zahraničních i domácích archivech; používat češtinu, slovenštinu, angličtinu, němčinu, polštinu, ruštinu, španělštinu a další jazyky podle stop.
+3. Pokračovat hloubkou tří hran; nepřidávat neověřená data, neztotožňovat osoby jen podle přezdívek a neimportovat do produkce.
