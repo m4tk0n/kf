@@ -1,0 +1,52 @@
+{
+  "type": "band",
+  "title": "Franta Mast – Příbram",
+  "reliability": "high",
+  "note": "Profil vychází z encyklopedie Projekt Punk, ČT Bigbít, dobové reportáže Punk Maglajzu a OCR Voknovin 4/1990.",
+  "sources": [
+    {
+      "url": "https://www.projektpunk.cz/online/Franta-mast",
+      "note": "Projekt Punk: aktivita 1984–1986 a 1988–1990, Příbram, nahrávky a sestava."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/punk-hardcore/clanky/158-punk-v-tvorbe-tuzemskych-kapel-prvni-polovina-80-let/",
+      "note": "ČT Bigbít: Franta Mast jako punková skupina ze středních Čech."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+      "note": "Primární reportáž z Pečiček 1. 9. 1985: dvě vystoupení a dobový popis."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1990_04_ocr.pdf#page=2",
+      "note": "Voknoviny 4/1990: pozdější koncert a dobový komentář."
+    },
+    {
+      "url": "https://www.zpravypribram.cz/punkova-legenda-ee-slavi-35-let-existence/",
+      "note": "Petr Stawarz přešel do E!E z Franta Mast v roce 1991."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000537",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000434",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
