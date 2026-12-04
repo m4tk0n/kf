@@ -675,3 +675,13 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Projekt Punk uvádí dochované nahrávky `Rockfest` (1990), `Live Vyšní Lhoty` (1991), `Live Ostrava` (rok neznámý) a `Live Vilímkovice` (1995). Vytvořeny eventy `000251` (Vyšní Lhoty, 1991) a `000252` (Vilímkovice, 1995) s rokem jako jedinou časovou přesností. Bez data a místa nebyly domýšleny konkrétní venue.
 - `Rockfest` (1990) zůstává pouze nahrávkovou stopou; nepodařilo se potvrdit, že šlo o samostatný festivalový ročník. Historický Rockfest skončil v roce 1989 a transformace v roce 1990 se podle Popmusea nepodařila, proto se event nezakládá.
 - Počet eventů po této dávce: 252. Další krok: dohledat datované koncerty Buřinek II v Rockhillu, C5 a na Pogo v Žaláku; ověřit, zda existují plakáty, dobové recenze nebo záznamy, které dovolí vytvořit přesné eventy.
+
+
+## Šanov 1 – rozšíření koncertní sítě 1989–1990 (4. 12. 2026)
+
+- Rozšířen existující profil `000046` na základě katalogu Projekt Punk. Přidány dochované koncertní nahrávky a eventy: `000253` Live Praha (1989), `000254` Live Sokolov (1989), `000255` Live Ostrava (1990), `000256` Live Záhřeb (1990), `000257` Live Praha (1990) a `000258` Live Božtětice (1990).
+- Přesné dny a konkrétní venues nejsou v katalogu uvedeny; datum zůstává ve formátu rok-xx-xx a venue_id null. Záhřeb je v chorvatské větvi a indexu `indexe_hr_1990.json`.
+- Profil doplněn také o kompilace/nahrávkové účasti Punkeden 89, Stále stejné oběti – Always The Same Victims, Rebelie – Punk’n’Oi! a Akce Punk. Nejsou z nich vytvářeny další koncerty, protože nejde o nové doložené akce.
+- Tato větev navazuje na přímou společnou účast Šanova 1 a MCH Bandu na festivalu ve Wrocławi 5. 11. 1989 (`000178`).
+- Čítač akcí po dávce: 258. Produkční import zůstává vypnutý.
+- Další krok: hledat původní kazety, obaly, koncertní plakáty a archivní recenze, které zpřesní data a místa; následně se vrátit k HNF a Rockfestům 1987–1988.
