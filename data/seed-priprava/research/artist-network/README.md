@@ -735,3 +735,22 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 
 - Nově přidáno: 1 kapelní profil (A 64, 000231), 1 event (000269), 2 source JSON a indexy kapely A a eventů 1983. Čítače: band 231, venue 89, event 269, tour 1. Produkční import zůstává zakázán.
 - Další krok: dohledat konkrétní koncertní kartu A 64 z archivního vydání dema (data/místa 1984), a pokračovat ve výzkumu koncertů Nátěrové hmoty do konce roku 1990; bez opakování již evidovaných eventů.
+
+
+## Nátěrová hmota – Hrádek 1988 a Jaroměř 1985; A 64 – Kladno 1984 (4. 12. 2026)
+
+### Nátěrová hmota (000213)
+- Nově ověřena undergroundová akce v květnu 1988 v Hrádku. Oficiální historie Našrotu uvádí lokalitu „Hrádek u Hořic“ a účast Našrotu, Gumového knedlíku, Kmitacího adaptéru, Nátěrové hmoty, Záře, Hudebního hluchu a Našeho žití visícího na vlásku. ČT Bigbít pro třetí akci Záře a první vystoupení N.V.Ú. uvádí „Hrádek u Nechanic“; event 000270 proto používá Hrádek u Nechanic a variantu Hrádek u Hořic ponechává v poznámce. Přesný den a sál nejsou známy.
+- Vytvořen event 000270 (1988-05-xx) s ověřenými vazbami na Našrot (000207), Gumovej knedlík (000233), Kmitací Adaptér / pozdější N.V.Ú. (000029), Nátěrovou hmotu (000213), Zář (000232), Hudební hluch (000187) a Naše žití visí na vlásku (000192).
+- Založeny úplné profily Záře (000232, Hradec Králové, 1983–1989) a Gumovej knedlík (000233, Havlíčkův Brod, 1982–1992) s vlastními source JSON a indexy.
+- Zpřesněna historie Nátěrové hmoty: PNBO uvádí premiéru na konci prosince 1985 v Jaroměři a dochovaný živý záznam z prvního koncertu. Jiný sekundární web uvádí první koncert v prosinci 1984 v Dobrušce. Rozpor zůstává otevřený; event 000271 je proto veden jako doložené vystoupení v Jaroměři, nikoli jako definitivně potvrzený první koncert. Přesný den a venue zůstávají neznámé.
+- Našrotova oficiální historie zmiňuje první dubnovou akci roku 1990 v pardubické hospodě s Rozmazanými dětmi a „nejspíš Nátěrovou hmotou“. Účast Nátěrové hmoty je nejistá, proto zatím nevzniká event ani potvrzená hrana.
+- Další otevřený směr: dohledat datované koncerty Nátěrové hmoty v letech 1986–1990. Nepřepisovat nejistou pardubickou účast z roku 1990 jako jistou.
+
+### A 64 (000231)
+- Doplněn event 000272: A 64 – Kladno, 2. 11. 1984, definitivní poslední doložené vystoupení; konkrétní venue není uvedena.
+- Aktualizován profil: první koncert 25. 11. 1983 pod názvem Plastelína (event 000269), poslední koncert 2. 11. 1984 v Kladně (000272). Počet koncertů duben–červen 1984 je v pramenech rozporný: ČT Bigbít uvádí nejméně deset, recenze reedice dema sedm. Přesný počet zůstává otevřený.
+- Recenze reedice Demo 1984 potvrzuje, že její tištěná příloha obsahuje koncertní kartu s přesnými daty, místy a poznámkami; veřejný článek však obsah karty nerozepisuje. Bez samotné přílohy proto zatím nevznikají další jednotlivé eventy A 64.
+- Zdroje: Našrot – https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; ČT Bigbít – Záře https://www.ceskatelevize.cz/specialy/bigbit/kapely/2700-zare/ ; Kmitací Adaptér / N.V.Ú. https://www.ceskatelevize.cz/specialy/bigbit/kapely/2678-kmitaci-adapter-n-v-u-neprichazi-v-uvahu/ ; Gumovej knedlík https://www.ceskatelevize.cz/specialy/bigbit/kapely/2714-gumovej-knedlik/ ; PNBO https://pnbo.webnode.cz/vintage/kauza-kamil-petrovicky/ ; A 64 https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3-a-64/ ; Fobiazine https://www.fobiazine.net/article/13313/a-64-demo-1984 ; Punk.cz https://www.punk.cz/index.asp?menu=623&record=8880 .
+
+- Nově přidáno: 2 profily kapel (000232, 000233), 3 eventy (000270–000272), 3 source JSON a roční index 1984; doplněny indexy kapel G/Z a eventové indexy 1985/1988. Počty JSON: 233 kapel, 89 míst, 270 akcí, 1 turné. Counters zachovávají poslední přidělená ID band 233 a event 272. Produkční import zůstává vypnutý.
