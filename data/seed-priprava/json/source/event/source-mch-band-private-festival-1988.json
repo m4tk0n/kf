@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "MCH Band – soukromý festival u Litoměřic",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální archiv MCH Bandu: 11. 6. 1988 – soukromý festival na fotbalovém hřišti kdesi u Litoměřic.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000156",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
