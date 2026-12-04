@@ -77,3 +77,16 @@ Ověřit, zda nahrávka Suicidal Commando z Opatova 1988 pochází z festivalu 1
 
 ### Další přesné pokračování
 Ověřit totožnost Orchestru „busext“ vs. Bissext, vztah T.P.B. a Tátovy vepřové pečínky, historickou adresu Lidového domu ve Starém Plzenci a případné další koncerty Mony a Klid. Poté pokračovat ve starších číslech Voknovin a v otevřených větvích Attacku a Suicidal Commando.
+
+
+## Voknoviny 1988 – Nišovice a severní Morava (2026-12-04)
+
+- Zpracovány další dvě koncertní reportáže z OCR č. 9 (archivní soubor 08): „Zpráva z Nišovic“ a „Na Moravě to šlape“.
+- Event **000478 – Koncert**, 28. 5. 1988, Nišovice: potvrzené účasti Vrozená vada **000588** a Přátelé včelího bzučení **000589**. Alkohol Band z Plzně **000590** se podle reportáže připravoval k setu, ale autor před jeho vystoupením odjel; účast zůstává nepotvrzená a kapela není v line-upu.
+- Event **000479 – Koncert severomoravských kapel**, 7. 5. 1988: IQ:60 **000242**, Bratrova Svatba **000209** a Rozžhavený žhavý žár **000591**. Rok 1988 vychází z kontextu čísla; přesná obec a hospoda zůstávají neznámé, proto city a venue jsou null.
+- U RŽŽ je doložena zkratka, přibližně dvanáctičlenné uskupení a nejasná hranice členství; členové nejsou domýšleni.
+- Voknoviny index rozšířen o nové kapely a oba eventy. Detailní rozbor v `voknoviny-1988-08-ocr.md`.
+- Counters: band **591**, venue **148**, event **479**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Prověřit neidentifikované kapely z oslavy nedaleko Jihlavy (Rozmazlené děti již existují jako 000200; BISEXT zatím není bezpečně identifikován), vztah „Šanov II“ k profilu Šanov 1, a polskou dataci Marchewky 1988. Neopakovat vytěžené články z Voknovin č. 9–11.
