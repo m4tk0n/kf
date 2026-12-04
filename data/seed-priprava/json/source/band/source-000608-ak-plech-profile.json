@@ -1,0 +1,32 @@
+{
+  "type": "band",
+  "title": "AK Plech – profil",
+  "url": "https://files.scriptum.cz/scriptum/pomucky/petrova_zapomenuta-generace_nezavisle-aktivity-a-samizdat-na-plzensku-80-let-20-st.pdf#page=66",
+  "domain": "scriptum.cz",
+  "reliability": "academic",
+  "note": "Krátkodobá plzeňská kapela v sestavě Miloš Annetta, Tomáš Hrubý a Petr Nosek. Akademická práce uvádí koncert v listopadu 1986 jako pravděpodobně první a poslední vystoupení a rozpad na začátku 1987.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "00060",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000487",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
