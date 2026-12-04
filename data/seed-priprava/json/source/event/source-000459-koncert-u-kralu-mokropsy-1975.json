@@ -1,0 +1,89 @@
+{
+  "type": "event",
+  "title": "Koncert v restauraci U Králů – 1975-01-31",
+  "url": "https://plastic-people.cz/historie-skupiny/1971-1975/",
+  "reliability": "primary_and_institutional_crosscheck",
+  "note": "Koncert se konal při oslavě církevní svatby Jaroslava a Jaroslavy Kukalových. PPU uvádí datum 31. 1. 1975 a společný program s The Old Teenagers, Umělou hmotou a DG 307; účast Svatopluka Karáska jako písničkáře potvrzuje jeho vlastní vzpomínka. Karel Soukup je uváděn v souvislosti s undergroundovým okruhem, ale jeho vystoupení na této konkrétní akci není dostatečně jasně potvrzeno.",
+  "sources": [
+    {
+      "url": "https://plastic-people.cz/historie-skupiny/1971-1975/",
+      "note": "Oficiální historie PPU: 31. 1. 1975 Mokropsy; uvádí také The Old Teenagers, Umělou hmotu a DG 307."
+    },
+    {
+      "url": "https://plastic-people.cz/diskografie/vozralej-jak-sliva-1973/",
+      "note": "Oficiální diskografie PPU: živé skladby z koncertu v Mokropsech 31. 1. 1975."
+    },
+    {
+      "url": "https://www.guerilla.cz/?id=19&s=cd",
+      "note": "Archiv vydavatele DG 307 uvádí koncertní záznam z 31. 1. 1975 v Mokropsech."
+    },
+    {
+      "url": "https://www.magazinuni.cz/hudba/svatopluk-karasek-byl-jsem-prijat-tolerantnimi-a-premyslivymi-manickami/",
+      "note": "Svatopluk Karásek ve vzpomínce potvrzuje vystoupení při oslavě svatby Jaroslava a Jaroslavy Kukalových v restauraci U Králů v Mokropsech."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000459",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000144",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000258",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000259",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000263",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000260",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Německé a polské dotazy na Mokropsy, U Králů a názvy kapel nepřinesly nezávislý dobový pramen."
+  ]
+}
