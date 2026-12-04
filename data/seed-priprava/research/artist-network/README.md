@@ -333,3 +333,66 @@ Aktualizováno: 2026-12-04
 2. Peshata → In Public Ill / Houba / Totální nasazení / Znouzectnost; doplnit desetiletý koncert ve Skrýchově a návazné koncerty.
 3. Vnitřní Faktor → místní Kladenská scéna a Ewol Fest; prověřit jejich koncertní historii a další místa.
 4. Odpad (SK) a Ska-Pécs (HU) ponechat jako přímé zahraniční účastníky českého festivalu; jejich další výzkum rozšiřovat pouze do vazeb na CZ/SK kapely a akce.
+
+
+## Rozšíření – Peshata, In Public Ill, Houba a Totální nasazení
+
+### Peshata – desetiletý koncert ve Skrýchově
+- Datum: 28. 4. 2007.
+- Místo: Skrýchov u Opařan, kulturní dům (KD).
+- Akce: 10 let Peshaty.
+- Line-up podle koncertního archivu In Public Ill: In Public Ill, Houba, Totální nasazení, Znouzectnost a Peshata (všechny tři sestavy Peshaty).
+- Oficiální historie Peshaty potvrzuje desetiletý koncert v dubnu 2007 a účast In Public Ill, Houby, Totálního nasazení a Znouzectnosti.
+- Zdroje:
+  - https://www.peshata.cz/cz/kapela
+  - https://bandzone.cz/inpublicill?at=info&vc=1
+  - https://www.archiv.houba.info/koncerty.php?odehrane=ano
+- Tím vzniká doložená síť Peshata ↔ In Public Ill ↔ Houba ↔ Totální nasazení ↔ Znouzectnost a místo kulturní dům ve Skrýchově u Opařan.
+
+### In Public Ill – další koncerty a propojení (2007)
+- 2007-09-22, Nýřany: In Public Ill + S.A.S. + S.N.A.D.
+- 2007-05-25, Havlíčkův Brod, Čechovka: In Public Ill + Sex Deviants + Peshata + Totální nasazení.
+- 2007-04-28, Skrýchov u Opařan, KD: 10 let Peshaty, In Public Ill + Houba + Totální nasazení + Znouzectnost + Peshata.
+- 2007-06-09, Houštka u Staré Boleslavi: In Public Ill + Zelený tulipán + S.P.S. + Švihadlo + A bude hůř.
+- 2007-07-07, Skalákův mlýn: In Public Ill + Sex Deviants + A bude hůř a další.
+- 2007-07-20, Strašice, Koupák Open Air.
+- Zdroj koncertního archivu: https://bandzone.cz/inpublicill?at=info&vc=1
+- Poznámka: u položek, kde archiv neuvádí přesný klub, nevymýšlet místo konání; samostatný event záznam vyžaduje ověření pořadatele nebo dalšího zdroje.
+
+### Totální nasazení – potvrzené členství Šukce
+- Oficiální stránka Totálního nasazení uvádí Šukce (Jan Šulgan) jako bývalého kytaristu a zpěváka v letech 2005–2008.
+- To potvrzuje identitu zkratky T.N. v historii S.N.A.D. jako Totální nasazení.
+- Historie S.N.A.D. na CS Music uvádí, že Šukec odešel na čtyřleté angažmá do T.N. a v březnu 2009 se vrátil.
+- Zdroje:
+  - https://totaci.cz/kapela
+  - https://www.csmusic.cz/skup-742-s-n-a-d
+  - https://cecek.com/main.php3?id=1
+- Časový rozdíl: oficiální Totální nasazení uvádí 2005–2008, zatímco S.N.A.D. píše návrat v březnu 2009. Evidovat členství u Totálního nasazení 2005–2008 a návrat do S.N.A.D. v březnu 2009; přesný měsíc odchodu z Totálního nasazení zůstává neznámý.
+
+### Vnitřní Faktor – profil
+- Kladenská punkrocková kapela; první zkouška 27. 2. 1999, toto datum považuje za oficiální začátek.
+- První koncert 20. 11. 1999 v Pticích.
+- První oficiální demo „VFšude dobře Kladno smrdí“ vzniklo v lednu 2002 v Doksech u Kladna.
+- Album „Čtyři z punku a pes“ nahráli v dubnu 2006 ve studiu ExAvik v Plzni; vyšlo v říjnu 2006 u Papagájův Hlasatel Records.
+- Zdroje:
+  - https://backstagehub.cz/e/vnitrnifaktor
+  - https://bandzone.cz/vnitrnifaktor
+  - https://o-skupine.hudebniskupiny.cz/vnitrni-faktor
+- U Ewol Punk Festu 2010 je Vnitřní Faktor potvrzen jako účinkující i jako místní Kladenská kapela.
+
+### Další Peshata – Volant – Totální nasazení vazby (2010)
+- 2010-03-26, Praha, Vagon: společný koncert Volant + Peshata; Peshata zde křtila CD „Svět za sifonem“.
+- Zdroj oficiálního koncertního archivu Volant: https://volant.cz/konc_main.php?year=2010
+- Oficiální koncertní archiv Volant dále potvrzuje společné hraní s Totálním nasazením:
+  - 2010-01-30, Městec Králové, kulturní dům: Volant + N.V.Ú. + Tleskač.
+  - 2010-09-04, Bukovina u Přelouče, letní parket: Volant + Totální nasazení.
+  - 2010-10-23, Praha, Abaton: 20 let Totálního nasazení, Volant vystupovali v line-upu.
+- Zdroj: https://www.volant.cz/konc_main.php?year=2010
+- Tím se rozšiřuje větev Totální nasazení přes společné koncerty s Volantem a Peshatou; další konkrétní eventy ověřovat podle oficiálních archivů.
+
+## Nové větve k dalšímu průchodu
+1. Peshata → Skrýchov 2007 → In Public Ill / Houba / Totální nasazení / Znouzectnost.
+2. In Public Ill → S.N.A.D. / S.A.S. (Nýřany 2007), Sex Deviants / Peshata / Totální nasazení (Havlíčkův Brod 2007), S.P.S. / Švihadlo / A bude hůř (Houštka 2007).
+3. Totální nasazení → Šukec (2005–2008) → S.N.A.D. (návrat 2009).
+4. Vnitřní Faktor → Kladenské koncerty, Ewol Punk Fest, spoluúčinkující.
+5. Volant → Peshata / Totální nasazení / N.V.Ú. / Tleskač a jejich koncertní místa.
