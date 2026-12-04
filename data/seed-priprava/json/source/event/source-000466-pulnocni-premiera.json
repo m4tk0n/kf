@@ -1,0 +1,49 @@
+{
+  "type": "event",
+  "title": "Půlnoční premiéra – Půlnoc a Garáž, Na Chmelnici 28. 6. 1988",
+  "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_09_ocr.pdf",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž Voknovin obsahuje recenzi premiérového koncertu Půlnoci 28. 6. 1988 v Junior klubu Na Chmelnici. Autor popisuje Hlavsu, Kabeše a Janíčka v nové sestavě a následné vystoupení Garáže, která několikrát přidávala. Akademická práce samostatně potvrzuje 28. 6. 1988 jako začátek koncertní činnosti Půlnoci.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000466",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000071",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000511",
+      "fields": [
+        "name",
+        "description",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000548",
+      "fields": [
+        "name",
+        "description",
+        "concert_history"
+      ]
+    }
+  ]
+}
