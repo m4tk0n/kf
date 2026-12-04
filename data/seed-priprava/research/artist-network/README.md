@@ -2633,3 +2633,33 @@ Další krok:
 ### Další krok
 1. Prověřit Dux: identitu, sestavu, diskografii a další doložené koncerty; v reportu je uveden jako skutečně vystupující.
 2. Poté zpracovat Žentour a Dr. Max; oddělit skutečná vystoupení od pouhého seznamu programu.
+
+## Dux 000525 – Koncert pro Arménii a Vojnarka 1988 (2026-12-04)
+
+- Dux je pražská hard-jazz-blues-rocková skupina založená Martinem Koubkem v roce 1985. První sestava vznikla jako Moby Dick; po odmítnutí názvu Pražským kulturním střediskem kapela od roku 1986 vystupovala jako Dux. Raná sestava: Martin Koubek, Radek Čermák, Vladimír Padrůněk, Odon Schiesl a Josef Nováček. Český hudební slovník uvádí Padrůňka jako rytmickou oporu do roku 1988; dobová recenze potvrzuje, že na Koncertu pro Arménii 14. 1. 1989 už Dux hrál bez něj.
+- Dux 000525 je připojen k eventu 000179 (Koncert pro Arménii) podle reportáže „Zpráva dobrá“ v Za 2 piva č. 63. Recenze popisuje jeho skutečné vystoupení po YETTI a před Žentourem; nejde jen o jméno v programovém seznamu.
+- Další primární pramen: Zpravodaj Benátecka, červenec 1988, článek „Rockové kapely na Vojnárce“. Potvrzuje skutečný benefiční rockový festival v areálu letního kina Vojnarka v sobotu 18. 6. 1988. Vystoupili v pořadí Orient, Projektil, Dux, Soda a na závěr domácí SADA. Festival iniciovala SADA; výtěžek byl určen na vybavení laboratoře pro výzkum AIDS při Krajské hygienické stanici v Praze.
+- Vytvořeno venue 000127 Letní kino Vojnarka, Benátky nad Jizerou, a event 000428 Rockový festival na Vojnárce. Připojeny profily Orient 000526, Projektil 000527, Dux 000525 a SADA 000528. Soda je uvedena pouze v pramenné poznámce: nepodařilo se ji bezpečně identifikovat, proto nedostala ID ani profil.
+- Rozpor v dataci: předběžný program v červnovém čísle zpravodaje avizoval čtvrtek 16. 6. 1988 od 14:00, zatímco následná reportáž po uskutečnění festivalu výslovně uvádí sobotu 18. 6. 1988. Event používá pozdější skutečný termín 18. 6.; čas z předběžného programu nebyl převzat.
+- Orient 000526: oficiální historie potvrzuje vznik v Modřanech v roce 1964 a sestavu 1988–1989 (Oldřich Bureš, Zdeněk Jung, Jindřich Pavlišta, Rudolf Rožďalovský, Antonín Valíček).
+- Projektil 000527: vznik 1979, původní sestava Ivan Sekyra, Pavel Roth, Zdeněk Fák a Karel Jenčík; po zákazech se původní sestava rozpadla v roce 1982, Sekyra kapelu obnovil v novém obsazení. Jeho historie je uzavřena po Sekyrově smrti v roce 2012.
+- SADA 000528: místní zpravodaj uvádí vznik v prosinci 1987, vlastní skladby na pomezí melodického a tvrdého rocku, rozhlasové nahrávky a přípravu druhého videoklipu. Zpravodaj z června 1989 uvádí také koncert 7. 6. 1989 v Mladé Boleslavi a zapojení SADA do koncertů pro Arménii.
+- Aktualizovány event 000179 a jeho source dossier, source dossier Dux, event 000428, source eventu, venue 000127, indexy CZ/D, CZ/O, CZ/P, CZ/S, CZ venues a event index CZ/1988. Counters: band 528, venue 127, event 428, tour 3. Produkční import neproveden.
+
+### Zdroje
+- https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5 – dobový report Koncertu pro Arménii, včetně skutečného vystoupení Duxu.
+- https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1001006&task=record.record_detail – Dux, historie, sestavy, diskografie a obnova.
+- https://www.czechmusic.net/band.php?id=200-Dux – obsazení a diskografie Duxu.
+- https://www.benatky.cz/modules/file_storage/download.php?file=e1faf4d0%7C1912#page=11 – Zpravodaj Benátecka, červenec 1988, reportáž o skutečném festivalu 18. 6. 1988.
+- https://www.benatky.cz/modules/file_storage/download.php?file=cdd5d6e7%7C1913#page=11 – předběžný program, který uváděl 16. 6. 1988.
+- https://www.benatky.cz/modules/file_storage/download.php?file=ad429ed3%7C2027#page=10 – historie přírodního divadla Vojnarka a přeměna na letní kino.
+- https://orientrockpraha.cz/historie/ – oficiální historie a sestava Orientu 1988–1989.
+- https://www.czechmusic.net/band.php?id=832-Projektil – sestavy a diskografie Projektilu.
+- https://pavelroth.cz/novinky.htm – vzpomínka Pavla Rotha na historii Projektilu.
+- https://www.metal-archives.com/bands/Projektil/93167 – doplňující časová osa Projektilu.
+- https://www.benatky.cz/modules/file_storage/download.php?file=1cebd8fd%7C1901#page=20 – Zpravodaj Benátecka, červen 1989, profil SADA a koncertní stopa Mladá Boleslav 7. 6. 1989.
+
+### Další krok
+1. Prověřit další koncertní stopy SADA pro Arménii: Nymburk 7. 2. 1989, Čistá u Mladé Boleslavi 15. 2. 1989 a Havlíčkův Brod 29. 3. 1989; identifikovat další účinkující IRAS, Rodford a FAX.
+2. Pokusit se identifikovat skupinu Soda z Vojnárky; do té doby ponechat pouze jako nepropojenou zmínku v eventu 000428.
+3. Pokračovat další kapelou z reportu Koncertu pro Arménii – Žentour.
