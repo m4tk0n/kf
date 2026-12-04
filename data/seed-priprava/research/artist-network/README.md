@@ -2019,3 +2019,19 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 3. Následně prověřit Dekret na Jarocinu ’88 a další jeho koncerty, pokud povedou k doloženým vazbám v historické síti.
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+
+## Jarocin ’87 – Cela Nr 3, doložený koncert na Malé scéně (2026-12-04)
+
+- Doplněn profil Cela Nr 3 `000489` (PL, Grudziądz), punk rock / melodic punk. Skupina vznikla v roce 1985 pod názvem Zanik Pamięci a v roce 1986 se přejmenovala na Cela nr 3. Původní činnost skončila v roce 1990; po přestávce byla obnovena. Historie a raná sestava jsou popsány podle městského profilu Grudziądze a profilu Student News.
+- Skutečné vystoupení na Jarocinu ’87 je doloženo živým albem *Cela Nr 3 – Jarocin ’87*: koncert na Malé scéně se konal 6. 8. 1987. Městský profil Grudziądze potvrzuje, že kapela byla kvalifikována na ročník 1987 a hrála na Malé scéně. Proto byla Cela Nr 3 přidána do festivalového eventu `000414` jako `performed`; samostatný duplicitní event nebyl vytvořen.
+- Založen source JSON `source-000489-cela-nr-3.json` a polský kapelní index `indexb_pl_c.json`.
+- Zdroje: https://nopasaranrecords.bandcamp.com/album/cela-nr-3-jarocin-87-lp ; https://grudziadz.pl/artykul/69/22904/koncert-jubileuszowy-grudziadzkiego-zespolu-cela-nr-3 ; https://lodz.studentnews.pl/s/18/53028-Lodz-imprezy-koncerty-informacje/278180-Cela-Nr-3.htm?c2=11056&l=520 ; https://grudziadz.pl/artykul/128/6808/nowa-plyta-celi-nr-3
+
+### Rozlišení programových seznamů a skutečných vystoupení
+- Akademická studie Rafała Sankiewicze přepisuje z původního folderu seznam kapel uvedených v programu/kvalifikaci (mj. Cela Nr 3, Dekret, Detonator BN, De Vodka, Dragon, Farben Lehre, Kolaboranci, Sex Bomba, Wańka Wstańka, Wilczy Pająk a další) a zvlášť seznam pozvaných hostů (mj. Armia, Daab, Dezerter, Dżem, Izrael, Kat, Kobranocka, Tadeusz Nalepa, Czesław Niemen). Samotný výskyt v těchto seznamech není dostatečný důkaz konkrétního odehraného koncertu.
+- Pro přidávání dalších kapel do eventu `000414` vyžadovat důkaz skutečného vystoupení (živá nahrávka s datem/místem, dobová recenze, plakát s potvrzením odehrání, svědectví účastníka nebo archiv kapely), ne pouze kvalifikaci či pozvání.
+- F.P.B.: zdroje k československé scéně zmiňují Jarocin v dřívějším období do roku 1986, nikoli potvrzené vystoupení v roce 1987. HNF: pro rok 1987 nebyl nalezen přímý důkaz vystoupení v Jarocinu; jejich doložené vazby v tomto období směřují k Rockfestu ’87 a Stojicím. Ani jednu kapelu proto do eventu `000414` nepřidávat bez nového přímého pramene.
+- Zdroje k rozlišení: https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=21 ; https://www.archiwum.ipn.gov.pl/pl/archiw/archiwalia/archiwalia-lodz/31610%2CFestiwal-Muzykow-Rockowych-w-Jarocinie.html ; https://venco.com.pl/~gregland/jarocin-festiwal/1987/1987.html ; https://diyconspiracy.net/the-history-of-czechoslovakian-punk/
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
