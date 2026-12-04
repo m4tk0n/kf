@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Koncert pro Arménii – MCH Band",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-01-14 – Koncert pro Arménii – MCH Band; místo: Sportovní hala (Pegas Aréna), Výstaviště v Holešovicích.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
