@@ -2713,3 +2713,21 @@ Další krok:
 2. Pokračovat po jednotlivých OCR položkách **Schrott Magazinu** („Punk HNF“, „Co nového u hrdinů“, „K jihlavské situaci“, „Reportáž“) a vytěžit koncerty, místa, osoby a další samizdaty.
 3. Rozšířit Jarocin 1985 o další polské a zahraniční účinkující jen tehdy, když bude doložena jejich identita a přímá vazba na českou/slovenskou kapelu; zahraniční kapely dále nerekurzovat.
 4. Zachovat hloubku tří hran, nehádat chybějící data a neimportovat do produkce.
+
+
+## Sado-Maso 7½ – Nico v Brně a Praze, říjen 1985 (2026-12-04)
+
+- OCR čísla **Sado-Maso 7½** vytěženo dále: článek „Mí Pražané mi rozumějí“ je přímou reportáží z koncertu Nico v pražském Kulturním středisku Opatov. Číslo obsahuje také rozhovorovou zmínku „Nico/Praha-Opatov“.
+- Odborná studie Hany Zimmerhaklové v *Soudobých dějinách* potvrzuje dvě vystoupení: **Brno-Kníničky 3. 10. 1985** a **Praha–Opatov 4. 10. 1985**. Další nezávislé zdroje potvrzují brněnské datum a místo; setlist.fm zachovává setlist z Kníniček.
+- Nový profil účinkující **Nico 000535**. Nové eventy: **000433 – Nico, Brno-Kníničky, 3. 10. 1985** a **000432 – Nico, Kulturní středisko Opatov, Praha, 4. 10. 1985**.
+- Brněnský koncert se konal v hospodském sále v Kníničkách, ale přesný název podniku a adresa nebyly potvrzeny; event proto nemá venue_id. Nevytvářet domnělý název hospody.
+- U pražského koncertu je hlavní datace 4. 10. 1985 podle odborné studie a dalších zdrojů. Respekt v retrospektivním článku uvádí 5. 10.; rozpor je uveden v source dossier, datum nebylo změněno.
+- Existující venue **000084 – Kulturní středisko Opatov** doplněno o adresu **Opatovská 1754/14, Praha 11**. Výroční zpráva Městské knihovny potvrzuje, že současná pobočka sídlí v objektu bývalého Kulturního domu Opatov.
+- Periodikum Sado-Maso v **indexf.json** propojeno s pražským eventem 000432 a profilem Nico 000535.
+
+### Další postup
+
+1. Pokračovat v získání a vytěžení **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986.
+2. Vytěžit další OCR texty **Schrott Magazinu** a navazující čísla Sado-Maso, zejména koncertní reportáže, zmínky o kapelách, lidech, místech a zahraničních zdrojích.
+3. Rozšířit výzkum do dalších jazyků podle konkrétních stop; zahraniční kapely a místa ukládat pouze při přímé vazbě na českou/slovenskou scénu a dále je nerekurzovat.
+4. Zachovat hloubku tří hran, nehádat chybějící údaje a neimportovat do produkce.
