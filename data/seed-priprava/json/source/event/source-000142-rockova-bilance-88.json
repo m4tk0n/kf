@@ -1,0 +1,36 @@
+{
+  "type": "event",
+  "title": "Rocková bilance ’88",
+  "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobová recenze Za 2 piva č. 64 popisuje vystoupení MCH Bandu, Echt!, Psích vojáků, Zóny A, HNF a Michael's Uncle; hlavička uvádí 3. 12. 1988, zatímco oficiální archiv MCH Bandu uvádí 4. 12. 1988, proto je event ponechán na úrovni měsíce. Profil ČT Bigbít potvrzuje, že Egypt na Rockové bilanci 1988 skutečně vystoupil a dochovalo se video jedné skladby. Line-up zůstává částečný.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000142",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000518",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000177",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
