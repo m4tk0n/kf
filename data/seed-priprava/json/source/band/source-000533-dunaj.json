@@ -1,0 +1,49 @@
+{
+  "type": "band",
+  "title": "Dunaj – brněnská alternativní skupina",
+  "reliability": "high",
+  "note": "ČT Bigbít datuje vznik projektu Dunaj do října 1987 a popisuje sestavu. Český hudební slovník doplňuje diskografii a vývoj. Dobová reportáž z Čertova kola potvrzuje vystoupení skupiny pod tímto jménem.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2658-dunaj-manana-kolektiv/",
+      "note": "ČT Bigbít: projekt Dunaj vznikl v říjnu 1987; rané názvy, sestava a historie."
+    },
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1001709&option=com_mdictionary&task=record.record_detail",
+      "note": "Český hudební slovník: historie uskupení Kolektiv a přechod k Dunaji, diskografie."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=68-Dunaj&lang=EN",
+      "note": "Anglicky psaný profil: počátky, členové, vývoj a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Dobová reportáž uvádí vystoupení Dunaje na Čertově kole."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000533",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
