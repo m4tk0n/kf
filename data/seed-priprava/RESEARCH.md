@@ -26,6 +26,15 @@ Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tour
 - Record the searched languages, source URLs and useful negative findings in the relevant source record or branch checkpoint. A historical event is not considered fully researched until relevant foreign-language searches have been attempted or a clear reason why they are not applicable is recorded.
 - Translate and normalize source information carefully; preserve original event, band and venue spellings in aliases/notes where useful. Do not treat machine translation or an unsourced repost as independent corroboration.
  
+## Czechoslovak underground and the second culture
+
+- Treat the Czechoslovak underground as a major historical research branch alongside punk and alternative music, not merely as a genre label.
+- Through 31 December 1990, catalogue every identifiable band and musical project encountered in relevant sources regardless of genre or direct punk connection. Keep solo poets, organizers, artists and other non-band actors in event line-ups, descriptions and source notes rather than inventing band records for them.
+- Research private and unofficial concerts, weddings and other cover occasions, rural houses/estates, pubs, studios, clubs, festivals of the second culture, organizers, samizdat and state repression. Preserve the distinction between announced, planned, cancelled, prohibited and actually performing acts.
+- Initial chronological leads: roots and PPU (1968–1972); DG 307 and related groups (1973 onward); Rudolfov and Postupice (1974); Bojanovice (1976); Hrádeček (1977); Nová Víska (1979); then continue through the 1980s and cross-check with alternative music, Jazz Section and punk networks without conflating them.
+- Prefer contemporary flyers, samizdat (including Vokno), recordings, participant testimony, archival police/state-security files and court records; use academic and institutional histories as finding aids. Record conflicting recollections and unresolved venue identities explicitly.
+- Starting references: ČT Bigbít (https://www.ceskatelevize.cz/specialy/bigbit/), Institute of Contemporary History (https://usd.cas.cz/wp-content/uploads/CS_dejiny_web_komplet.pdf), ÚSTR (https://www.ustrcr.cz/), and the Plastic People historical archive (https://plastic-people.cz/historie-skupiny/1971-1975/). Overview pages do not replace event-level verification.
+
 ## Graph expansion
 
 - Treat the catalogue as a graph: band ↔ event/festival ↔ venue, plus band ↔ band links supported by shared line-ups, membership histories, collaborations or documented scene relationships.
