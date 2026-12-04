@@ -1,0 +1,15 @@
+{
+  "type": "venue",
+  "title": "Example Club – profil místa",
+  "url": "https://example.org/venues/example-club",
+  "domain": "example.org",
+  "reliability": "example",
+  "note": "Fiktivní zdroj slouží pouze k ukázce vazby zdroje na záznam místa.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000000",
+      "fields": ["name", "city", "country", "address"]
+    }
+  ]
+}

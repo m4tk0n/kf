@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "id": "000000",
+  "title": "Example Band – Example Tour 2022",
+  "date": "2022-10-29",
+  "start_date": "2022-10-29",
+  "end_date": "2022-10-29",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "000000",
+  "venue_name": "Example Club",
+  "tour_id": "000000",
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
+  "price": "250 Kč předprodej / 300 Kč na místě",
+  "lineup": [
+    {
+      "band_id": "000000",
+      "name": "Example Band",
+      "participation_status": "performed",
+      "billing": 1
+    }
+  ],
+  "lineup_note": "Ukázkový program akce.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://example.org/events/example-tour-2022",
+      "note": "Fiktivní zdroj uvedený pouze jako ukázka struktury."
+    }
+  ]
+}
