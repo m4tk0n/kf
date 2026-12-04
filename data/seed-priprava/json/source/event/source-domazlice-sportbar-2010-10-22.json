@@ -1,0 +1,50 @@
+{
+  "type": "event",
+  "title": "Koncert v Sport baru Patriot – 22. 10. 2010",
+  "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Archiv S.A.S. potvrzuje koncert E!E, S.A.S. a S.P.S. v Domažlicích, Sport bar Patriot, 22. 10. 2010 od 21:00. Archiv S.P.S. potvrzuje stejnou událost.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000023",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000018",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000011",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "concert_history"
+      ]
+    }
+  ]
+}
