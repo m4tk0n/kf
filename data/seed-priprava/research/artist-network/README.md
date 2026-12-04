@@ -3033,3 +3033,21 @@ Prověřit **III. festival druhé kultury na Hrádečku, 1. 10. 1977**. Zvláš�
 
 ### Další krok
 Prověřit koncerty a setkání undergroundu v letech **1976–1978** mimo tři hlavní festivaly: soukromé akce v Rychnově (9. 7. 1977), Hrádečku (fotografické popisky s datem přibližně 5. 8. 1977), usedlostech v okolí Trutnova a další doložená vystoupení PPU, Umělé hmoty a Heveru. Nezakládat duplicitní event, pokud se ukáže, že srpnové fotografie patří k jinému již existujícímu záznamu.
+
+
+### Rychnov – rozloučení s Paulem Wilsonem, 9. 7. 1977
+
+- Přidán event **000463 – Rozloučení s Paulem Wilsonem**, **9. 7. 1977**, dům manželů Princových v Rychnově u Verneřic.
+- Založeno místo **000147 – Dům manželů Princových (čp. 138)**. Hnědá kniha, dobový dokument ve Studiích a ČSDS potvrzují soukromý dům čp. 138 v Rychnově, uzavřený zvukově izolovaný sál a uskutečněný improvizovaný hudební recitál. Paměť národa doplňuje příběh místa a potvrzuje jeho zánik v roce 1978.
+- Účinkující entita: **The Plastic People of the Universe 000258**. Paul Wilson se připojil jako zpěvák při rozloučení; PPU se vrátili k repertoáru The Fugs a The Velvet Underground.
+- **Dočasná sestava:** Milan Hlavsa, Josef Janíček, Jiří Kabeš, Pavel Zeman a Michl. Oficiální historie PPU uvádí Otakara Michla, magazín UNI Alfréda Michla; rozdíl je zaznamenán bez násilného sjednocení.
+- Koncert ukončil policejní zásah. Jan Princ byl následně odsouzen za pořádání koncertu.
+- Counters: band **569**, venue **147**, event **463**, tour **3**. Produkční import neproveden.
+
+### Poznámka k Hrádečku 5. 8. 1977
+
+Archiv Knihovny Václava Havla eviduje fotografie festivalu s datem vzniku 1. 10. 1977, ale několik rubových poznámek uvádí „asi 5. 8. 77, koncert na Hrádečku“. Zatím nebyl nalezen nezávislý program, svědectví ani policejní dokument potvrzující samostatný srpnový koncert. Nevzniká proto druhý event; zůstává pouze upozornění v source dossier festivalu 000462.
+
+### Přesné pokračování
+
+Pokračovat rokem **1978**: ověřit premiéru *Pašijových her velikonočních* na Hrádečku 22. 4. 1978, případné další soukromé koncerty PPU a personální vazby na nové sestavy. Poté pokračovat k roku 1979 a Nové Vísce.
