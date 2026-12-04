@@ -3051,3 +3051,17 @@ Archiv Knihovny Václava Havla eviduje fotografie festivalu s datem vzniku 1. 10
 ### Přesné pokračování
 
 Pokračovat rokem **1978**: ověřit premiéru *Pašijových her velikonočních* na Hrádečku 22. 4. 1978, případné další soukromé koncerty PPU a personální vazby na nové sestavy. Poté pokračovat k roku 1979 a Nové Vísce.
+
+
+## Pašijové hry velikonoční – Hrádeček, 22. 4. 1978
+
+- Přidán event **000464 – Pašijové hry velikonoční – koncertní premiéra**, **22. 4. 1978**, stodola usedlosti Václava Havla na Hrádečku (venue **000146**).
+- Šlo o první veřejné provedení rozsáhlé kompozice PPU s hudbou Milana Hlavsy a texty Vratislava Brabence (část textu Pavel Zajíček). Projekt rozšířil základní sestavu PPU na deset hudebníků: **Milan Hlavsa, Josef Janíček, Vratislav Brabenec, Jiří Kabeš, Jan Brabec, Pavel Zajíček, Jaroslav Unger, Ladislav Leština, Ivan Bierhanzl a Jan Schneider**.
+- Koncertní záznam premiéry vyšel až v roce 2023 jako *Pašijové hry velikonoční / Live 1978*. Devět částí programu je uvedeno v poznámce eventu podle vydaného záznamu.
+- Důležité rozlišení: nahrávka pořízená na Hrádečku v **květnu 1978** je studiová verze, nikoli další koncert. V roce 1980 vyšla v Kanadě pod názvem *Passion Play*. Do eventové databáze je proto přidána pouze koncertní premiéra 22. 4. 1978.
+- Zdroje: oficiální historie a diskografie PPU; Český rozhlas Vltava; Jaroslav Riedel, Magazín UNI 06/2023; Econnect.
+- Při aktualizaci profilu PPU byla zároveň odstraněna duplicitní věta o koncertu v Klukovicích 20. 12. 1975.
+- Counters: band **569**, venue **147**, event **464**, tour **3**. Produkční import neproveden.
+
+### Přesné pokračování
+Prověřit koncertní činnost PPU a dalších undergroundových kapel v letech **1978–1979**. Oddělit živá vystoupení od studiových nahrávek na Hrádečku, sledovat soukromé akce a vazby na Novou Vísku. Zvlášť prověřit, zda lze doložit další samostatná vystoupení po premiéře Pašijových her a před festivalem na Nové Vísce.
