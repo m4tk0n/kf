@@ -1,0 +1,64 @@
+{
+  "type": "event",
+  "title": "Rockový kolotoč – Mladá Garda, Bratislava, 11. 4. 1987",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv Zóny A uvádí akci Rockový kolotoč dne 11. 4. 1987 na Mladé Gardě v Bratislavě a jmenuje Hrdinové nové fronty a Masomlejn. Zóna A je sama účinkující skupinou, jejíž archiv koncert eviduje. Setlist.fm samostatně potvrzuje vystoupení HNF v Bratislavě téhož dne, ale místo ponechává jako neznámé. Přesný sál Mladé Gardy není zjištěn.",
+  "sources": [
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Oficiální koncertní archiv Zóny A: 11. 4. 1987, Mladá Garda, Rockový kolotoč, HNF a Masomlejn."
+    },
+    {
+      "url": "https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-33d1a0d5.html",
+      "note": "Setlist.fm: koncert HNF v Bratislavě 11. 4. 1987 a dochovaný setlist."
+    },
+    {
+      "url": "https://register-architektury.sk/sk/objekt/259-internat-mlada-garda",
+      "note": "Adresa a identifikace areálu Mladá Garda."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000429",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000128",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000056",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000180",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
