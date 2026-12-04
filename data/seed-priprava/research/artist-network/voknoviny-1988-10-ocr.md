@@ -23,15 +23,19 @@ Datum rešerše: 2026-12-04
 ## Pogo – pogo: Sokolník, Plasy
 
 - Reportáž popisuje akci na samotě Sokolník, přibližně 3 km od Plas. Uvádí Šanov II, Divizi z Teplic, Lanšbit ze Sokolova, Znouzectnost, nejmenovanou kladenskou kapelu a další punkovou skupinu vedenou Bumbrlíkem ze Sokolova. Šanov II zahrál znovu po technických problémech s osvětlením.
-- Přesné datum není uvedeno. Záznam zatím nezakládat, dokud nebude ověřeno, zda jde o rok 1988 a zda lze dohledat konkrétní lokaci Sokolníku. Šanov II neslučovat automaticky se Šanovem 1.
+- Přesné datum není uvedeno a konkrétní usedlost/lokalita Sokolníku zatím není určena; event proto nevznikl.
+- „Divize-Teplice“ je ztotožněna s kapelou **Divize T 000594**: ČT Bigbít dokládá teplickou punkovou skupinu z let 1988–1991 a její první koncert v září 1988. Voknoviny tak poskytují další koncertní stopu, ale bez datace akce.
+- **Lanšbit 000595** je zapsán jako částečný profil skupiny ze Sokolova; jediným zatím doloženým vystoupením je právě Sokolník. Autor přirovnává její projev ke Captain Beefheartovi, žánr proto zůstává nezařazen.
+- Šanov II neslučovat automaticky se Šanovem 1. Kladenská skupina bez uvedeného názvu a další skupina vedená Bumbrlíkem ze Sokolova zůstávají neidentifikované.
 
 ## Změny v seed datech
 
-- Nové profily: **Duo Želva a Dumák 000592**, **SMS / Smrt mladého sebevraha 000593**.
+- Nové profily: **Duo Želva a Dumák 000592**, **SMS / Smrt mladého sebevraha 000593**, **Divize T 000594** a **Lanšbit 000595**.
+- Profil SMS doplněn o vznik kolem roku 1987, krátké působení, členy (Jindřich Spilka, Petr Fiala, Čert, Čeči) a nahrávku „Veselý hřbitov“ podle ČT Bigbít a vzpomínky Petra Fialy.
 - Nové eventy: **000480** (Mariánské Lázně, 13. 8. 1988) a **000481** (Rohle, 1987 – pouze rok).
 - Profil Vrozená vada **000588** doplněn: původ Nišovice a začátek činnosti 1987 podle regionální retrospektivy.
 - Profil Underground Alkohol Bandu **000576** propojen s Mariánskými Lázněmi; alias Skupina Antonína Blikače je potvrzen již dřívějším dobovým pramenem.
-- Counters: band **593**, venue **148**, event **481**, tour **3**. Produkční import neproveden.
+- Counters: band **595**, venue **148**, event **481**, tour **3**. Produkční import neproveden.
 
 ## Zdroje
 
