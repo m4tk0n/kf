@@ -1,0 +1,32 @@
+{
+  "type": "band",
+  "title": "PVC – profil",
+  "url": "https://files.scriptum.cz/scriptum/pomucky/petrova_zapomenuta-generace_nezavisle-aktivity-a-samizdat-na-plzensku-80-let-20-st.pdf#page=66",
+  "domain": "scriptum.cz",
+  "reliability": "academic",
+  "note": "Punková kapela z Litic u Plzně, činná 1984–1987. Akademická práce uvádí sestavu a účast na koncertě Znouzectnosti v listopadu 1986; Punk.cz doplňuje změny sestavy a poslední vystoupení.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "00060",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000487",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
