@@ -5,10 +5,10 @@
   "completed": {
     "bands": 239,
     "venues": 90,
-    "events": 281,
+    "events": 282,
     "tours": 1
   },
-  "open": "Pokračovat ve výzkumu roku 1982: dohledat konkrétní místo a úplný line-up Valných hromad 22. 5. a 17. 12. 1982; hledat další datované koncerty kapel propojených s MCH Bandem, Ještě jsme se nedohodli, Odvážnými bobříky, Třírychlostním Pepíčkem, Precedens a Jablkoní. Eventy 000274–000282 jsou zapsané a nesmí se duplikovat. Jedna kapela může mít v jeden den více samostatných akcí.",
+  "open": "Pokračovat v síti roku 1982: dohledat konkrétní místo Valné hromady 17. 12. 1982 a úplnější program Valné hromady 22. 5. 1982; hledat další doložené koncerty Odvážných bobříků, Ještě jsme se nedohodli, Jasné Páky a dalších účastníků brněnské alternativní scény. Nucleus má obecně doloženou účast na Valných hromadách, ale zatím bez přesného data, proto ho nepřipojovat k jednotlivému eventu. Po uzavření roku 1982 pokračovat koncerty Třírychlostního Pepíčka v Praze 25. a 26. 2. 1983. Eventy 000274–000283 jsou zapsané a nesmí se duplikovat. Jedna kapela může mít v jeden den více samostatných akcí.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -72,6 +72,7 @@
     "Přidány profily Ještě jsme se nedohodli (000234) a Jasná Páka (000235), potvrzeny jejich vazby na Valnou hromadu 22. 5. 1982, festival v Žabčicích a parník 19. 6. 1982; přidán koncert MCH Bandu a Jasné Páky v Bruntálu 26. 6. 1982 (event 000279). Produkční import neproveden.",
     "Přidán profil Odvážných bobříků (000236) a doplněna jejich vazba na II. Valnou hromadu 22. 5. 1982. Založeny profily Třírychlostní Pepíček (000237), Precedens (000238), Jablkoň (000239) a event Valná hromada 17. 12. 1982 (000280) se čtyřmi doloženými účinkujícími. Produkční import neproveden.",
     "Z oficiálního archivu MCH Bandu doplněny koncerty Vítězná u Trutnova 12. 6. 1982 (000281) a Ondřejov 11. 9. 1982 (000282), každý se samostatným source JSON. Záznam 26. 3. 1982 Folkový kolotoč Ostrava zůstává otevřený kvůli nejasné identitě účinkujícího (MCH Band vs. hostování Mikoláše Chadimy).",
-    "Ověřeno, že 26. 3. 1982 na Folkovém kolotoči v Ostravě šlo podle ČT Bigbít o hostování Mikoláše Chadimy s triem Bodlák, Vondrák, Polák, nikoli o vystoupení MCH Bandu; event proto nebyl přidán do kapelního katalogu."
+    "Ověřeno, že 26. 3. 1982 na Folkovém kolotoči v Ostravě šlo podle ČT Bigbít o hostování Mikoláše Chadimy s triem Bodlák, Vondrák, Polák, nikoli o vystoupení MCH Bandu; event proto nebyl přidán do kapelního katalogu.",
+    "Přidán event 000283 – první koncert Třírychlostního Pepíčka v Havířově, srpen 1982 (přesnost pouze měsíc). Profil 000237 doplněn. U eventu 000274 odstraněno nepodložené billing 1; Třírychlostní Pepíček nebyl přidán do květnového line-upu, protože jeho první vystoupení je doloženo až v srpnu. U eventu 000280 zaznamenán rozpor v označení programu MCH Bandu: UNI uvádí program z roku 1983, oficiální archiv potvrzuje premiéru 17. 5. 1983; prosincový program proto není specifikován."
   ]
 }
