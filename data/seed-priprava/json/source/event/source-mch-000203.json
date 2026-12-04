@@ -1,0 +1,29 @@
+{
+  "type": "event",
+  "title": "Festival Vlnobytí – MCH Band",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 27. 5. 1989 – Festival Vlnobytí, Letní kino, Olomouc.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000203",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
