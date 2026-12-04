@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Vlnobytí 1987",
+  "url": "https://freejazztrio.wixsite.com/freejazztrio/historie",
+  "domain": "freejazztrio.wixsite.com",
+  "reliability": "academic",
+  "note": "Free Jazz Trio vystoupilo 25. 5. 1987 na olomouckém festivalu Vlnobytí v Kulturním domě Sigma.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000530",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000640",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000078",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ]
+}
