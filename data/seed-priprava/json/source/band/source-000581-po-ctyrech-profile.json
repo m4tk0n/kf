@@ -1,0 +1,39 @@
+{
+  "type": "band",
+  "title": "Po čtyřech – profil plzeňské písničkářské kapely",
+  "url": "https://www.memoryofnations.sk/cs/pestak-kamil-20230831-0",
+  "domain": "memoryofnations.sk",
+  "reliability": "primary",
+  "note": "Pamětník Kamil Pešťák uvádí založení Po čtyřech s Evou Jungovou a Michalem Vanišem, první veřejné vystoupení v hospodě Pod kopcem a pozdější přechod k Smíšeným pocitům. ZNC archiv potvrzuje koncerty v Božkově a Dýšině.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000581",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000470",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000473",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
