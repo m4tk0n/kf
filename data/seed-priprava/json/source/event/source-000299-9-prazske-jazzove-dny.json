@@ -4,7 +4,7 @@
   "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
   "domain": "jazzova-sekce.cz",
   "reliability": "primary",
-  "note": "Oficiální archiv Jazzové sekce uvádí termín 2.–4. 11. 1979 a přesný program: Extempore 2. 11. v sále U Zábranských; Energie G 3. 11. dopoledne na Folimance; Zikkurat 3. 11. odpoledne na Folimance; Extempore znovu 3. 11. večer na Folimance.",
+  "note": "Oficiální archiv Jazzové sekce uvádí termín 2.–4. 11. 1979 a přesný program: Extempore 2. 11. v sále U Zábranských; 3. 11. Energie G dopoledne a Zikkurat odpoledne na Folimance, Extempore večer na Folimance; 4. 11. v 10 hodin Antitma 16 na Folimance.",
   "links": [
     {
       "entity_type": "event",
@@ -40,6 +40,15 @@
     {
       "entity_type": "band",
       "id": "000248",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000249",
       "fields": [
         "name",
         "genres",
