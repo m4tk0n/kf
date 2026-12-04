@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "P.S. – vystoupení s Fata Morgana",
+  "url": "https://www.fobiazine.net/article/14053/p-s-v-oslovskych-lavicich",
+  "domain": "fobiazine.net",
+  "reliability": "secondary",
+  "note": "Článek uvádí, že Fata Morgana nechala P.S. zahrát v roce 1987 v přestávce zábavy v Mirovicích.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000263",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000210",
+      "fields": [
+        "name",
+        "genres",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000122",
+      "fields": [
+        "name",
+        "genres",
+        "concert_history"
+      ]
+    }
+  ]
+}
