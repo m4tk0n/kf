@@ -1,0 +1,65 @@
+{
+  "type": "event",
+  "title": "Koncert v Amfi – Tlumačov 23. 6. 2012",
+  "url": "https://plzenskahudba.cz/kapely.php?detail=750",
+  "domain": "plzenskahudba.cz",
+  "reliability": "secondary",
+  "note": "Archiv S.P.S. potvrzuje datum, místo, začátek 20:30, vstupné a line-up pěti kapel. Text „20 let kapely“ je ponechán jako poznámka bez přiřazení konkrétnímu interpretovi.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000030",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "price",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000022",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000038",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000039",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000040",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000041",
+      "fields": [
+        "concert_history"
+      ]
+    }
+  ]
+}
