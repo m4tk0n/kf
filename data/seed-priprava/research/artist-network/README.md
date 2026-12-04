@@ -2567,3 +2567,14 @@ Další krok:
 - https://www.ddk.cz/repository/papers/a2cb0416-7857-11e6-802c-005056ab0011.pdf#page=14 – vzpomínka Jiřího Králíka, zakladatele Míru; PDF str. 13, tištěná str. 14.
 - https://rocksound.cz/2024/04/03/petr-tomanek-klub-mir-v-uherskem-hradisti-pri-napalm-death-prselo-ze-stropu/ – rozhovor Petra Tománka, 3. 4. 2024.
 - https://files.scriptum.cz/scriptum/zpravodaj_di/demokraticke-noviny_list-lds_1990_15_ocr.pdf – dobová recenze Egypta, č. 15/1990; plný text k vytěžení.
+
+
+## Egypt 000518 – plný report Koncertu pro Arménii (2026-12-04)
+
+- Přímý OCR přístup k dobovému samizdatu *Za 2 piva* č. 63 byl úspěšný přes PDF náhled: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5.
+- Strana 5 obsahuje programový seznam Koncertu pro Arménii 14. 1. 1989 od 16:00 ve Sportovní hale Praha-Holešovice; následující text „Zpráva dobrá“ je podrobná recenze skutečných vystoupení.
+- Recenze výslovně popisuje skutečné vystoupení Egypta po Psích vojácích a před Echt!; uvádí kytarový bigbít a rockovější vokál Petra Kumandžase. Tím je doložena nejen účast v programu, ale i skutečné vystoupení a přibližná pozice v pořadí.
+- Recenze popisuje také Markýz John, Yetti, Dux, Žentour, Dr. Max, Ivan Hlas/Nahlas, Jablkoň, ČP 87, SLIS, Modrý efekt, Jižní pól, Krásné nové stroje, Panika, Nerez, Máma Bubo, MCH Band, Psí vojáci, Echt!, Mišíka s Nejezchlebou, Jasnou páku, Hudbu Praha a Precedens. Laura a její tygři se omluvili a nevystoupili, přestože byli v programovém seznamu.
+- Event 000179 byl aktualizován: kanonický titul „Koncert pro Arménii“, lineup doplněn o již existující profily (Jablkoň 000239, Precedens 000238, Psí vojáci 000185, Echt! 000184, Jasná páka 000235, Hudba Praha 000512, MCH Band 000183 a Egypt 000518). Ostatní identifikované kapely zůstávají zatím v poznámce jako ověřený, ale dosud neprofilovaný seznam; nebudou připojeny jako ID, dokud nebude ověřena jejich identita a vytvořen profil.
+- Další krok: vytvořit/ověřit profily historických kapel z reportu, které dosud v katalogu chybí, a doplnit jejich eventové vazby; zvlášť prověřit dobové názvy a identity (Yetti/Yeti, SLIS, ČP 87, Modrý efekt, Ivan Hlas/Nahlas). Poté pokračovat koncertními vazbami jednotlivých nově katalogizovaných kapel.
+- Counters beze změny; nevznikly nové entity ani eventy. Produkční import zakázán.
