@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "Pokrytci – historický profil",
+  "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=9",
+  "domain": "vons.cz",
+  "reliability": "secondary",
+  "note": "Profil vychází z citovaných biografických a dobových pramenů. U částečných údajů jsou neověřené biografické detaily ponechány prázdné; konkrétní koncertní vazby jsou zapsány pouze tam, kde je podporuje zdroj.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000476",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000412",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
