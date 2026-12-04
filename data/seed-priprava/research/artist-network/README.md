@@ -605,3 +605,33 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 
 - Event `000141` je veden jako koncert HNF a dalších skupin dne 3. 10. 1987 v oblasti Stojic. ČT Bigbít a historie Našeho žití uvádějí Stojice; oficiální archiv MCH Bandu pro stejné datum uvádí soukromý koncert v Heřmanově Městci. Vzhledem k blízkosti lokalit může jít o regionální označení téže akce, ale přesná hospoda/sál nebyly nalezeny. Místo proto zůstává otevřené a v poznámce je zachována obě označení.
 - Voknoviny a akademická práce poskytují line-up devíti skupin. Záznam je zatím jeden, aby nevznikla duplicita; pokud se najde důkaz dvou samostatných akcí, rozdělí se až po ověření.
+
+
+## Jihlavská a východočeská síť – další větvení (4. 12. 2026)
+
+### Soukromá oslava nedaleko Jihlavy – 1988
+- Event `000169`: `json/event/cz/1988/xx/1988-xx-xx_000169_hnf-private-celebration-jihlava.json`.
+- Dobová recenze Voknovin uvádí pořadí HNF, Slaďákova formace, Rozmazlené děti, Orchestr Bissext a W.C. Band. Akci pořádali novopečení rodiče nedaleko Jihlavy; přesné datum, obec a sál nejsou uvedeny.
+- Nové profily: `000197` Orchestr Bissext (Žatec, 1986–1990), `000198` W.C. Band (Jihlava, 1972–1996; v roce 1986 používal krycí název Modré oči a v dubnu 1988 vystupoval jako W.C. Band/PARK), `000199` Slaďákova formace a `000200` Rozmazlené děti (u posledních dvou zatím pouze doložená účast na této akci).
+
+### Jihlavská přehlídka 23. 4. 1988
+- Event `000170`: „Koncert věnovaný Františku Bakulému a jeho zpěváčkům“.
+- Dobová recenze Voknovin uvádí hosty TO a třebíčský Antikoncepční bigbit; následovaly jihlavské Léčba migrénou, Čerstvě napěněno Band a W.C. Band, tehdy uváděný jako PARK. Vystoupily také divadelní soubory Rychlé šípy a Perform člověk, které nejsou zařazeny mezi hudební kapely.
+- Nové profily: `000201` Léčba migrénou, `000202` Čerstvě natřeno, `000203` Definitivní šlus, `000204` TO, `000205` Antikoncepční bigbit a `000206` Čerstvě napěněno Band. Totožnost posledních dvou názvů Čerstvě natřeno / Čerstvě napěněno Band zůstává neověřená, proto jsou profily oddělené.
+
+### Další koncerty Závodničky 5 a hardcoreové větve
+- Profil Závodničky 5 `000188` byl doplněn z ČT Bigbít: Jihlava, 1985–1988 a 1989–1991, původní sestava, personální změny, dema ProZ5měny (1985), Krajkokraj (1986), O tarapan (1987), koncerty v Henčově, Zborné a Pístově. Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3978-zavodnicka-5/ a https://www.guerilla.cz/?id=48&s=cd.
+- Event `000171`: Závodnička 5 ve Stojicích u Pardubic, říjen 1988; přesný den, sál a další účinkující nejsou uvedeni.
+- Nové profily `000207` Našrot (Havlíčkův Brod, hardcore od 1988) a `000208` Helmutova stříkačka (Brno, od 1986).
+- Event `000172`: Zborná u Jihlavy, září 1988 – Našrot, Helmutova stříkačka a Závodnička 5. Zdrojem je oficiální historie Našrotu: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx.
+
+### Koncertní větev Orchestru Bissext
+- Event `000173`: Anti Rockfest 86, statek Janka Soldána, Libina, červenec 1986 – premiéra Orchestru Bissext pod novým názvem.
+- Event `000174`: Live in Oskava 1986, vícekapelový koncert s Orches­trem Bissext; přesný den a venue neznámé. Zdroje se rozcházejí v tom, zda šlo o první vystoupení: ČT uvádí premiéru v Libině v červenci 1986, zatímco archivní vydání Live in Oskava 1986 mluví o prvním vystoupení kapely. Rozpor zůstává otevřený.
+- Event `000175`: video z undergroundové akce v Kamenci u Rožnova v roce 1986 zachycuje také Orchestr Bissext.
+- Event `000176`: poslední koncert Orchestru Bissext, 13. 6. 1990, Baráčnická rychta, Louny.
+- Nová místa: statek Janka Soldána, Libina `000086`; Baráčnická rychta, Louny `000085`.
+
+### Čítače a pokračování
+- Čítače po této dávce: kapely 208, místa 86, akce 176, turné 1.
+- Další krok: rozšířit koncertní síť Orchestru Bissext, W.C. Bandu, Závodničky 5, Našrotu, Helmutovy stříkačky, Čerstvě natřeno a dalších jihlavských a východočeských kapel; dohledat úplné line-upy, další koncerty a místa do konce roku 1990.
