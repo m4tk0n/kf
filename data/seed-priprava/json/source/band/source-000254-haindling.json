@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Haindling – biografie a plzeňské vystoupení",
+  "url": "https://helloconcerts.de/wp-content/uploads/2013/01/HAINDLING-2017-PRESSEINFO.pdf#page=5",
+  "domain": "helloconcerts.de",
+  "reliability": "secondary",
+  "note": "Tisková informace uvádí vznik skupiny roku 1983 a jejího zakladatele. Účast v Plzni 15. 9. 1987 potvrzuje vzpomínkový článek Muzikus a koncertní chronologie From The Archives.",
+  "searched_languages": [
+    "de",
+    "en",
+    "cs"
+  ],
+  "negative_findings": [
+    "Zatím nebyl nalezen nezávislý dobový německý plakát nebo reportáž z plzeňského vystoupení."
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000254",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
