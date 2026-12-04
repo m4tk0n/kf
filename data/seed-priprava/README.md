@@ -26,7 +26,7 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 - Index entries point to paths relative to `json/`. Update the relevant index whenever a record is added or its path changes.
 - Every factual profile/event claim must be traceable to one or more source entries. Keep a separate source JSON under `json/source/` when following the established source-record pattern.
 - Use `null` or an explicit uncertainty note for unknown values. Never manufacture dates, venues, billing order, membership or genre.
-- Foreign bands and venues are included only when directly connected to a Czech or Slovak band/event in the researched graph.
+- Historical band rule (user instruction): record every identifiable band encountered in relevant research sources for activity through 31 December 1990, regardless of genre and even when no direct Czech/Slovak event edge has yet been established. Preserve its documented genre and history; do not invent event or performer links. Keep venue/event creation evidence-based. For post-1990 discoveries, retain the existing graph-boundary rules.
 
 ## Safe workflow
 
