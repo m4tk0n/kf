@@ -1847,3 +1847,44 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Popis In Flagranti č. 12 uvádí „Koncert PUNK EDEN“ a jména Lord Alex, Mladé rozlety, UK Subs a Cure. Oficiální koncertní archiv Zóny A samostatně eviduje 6. 10. 1989, Praha – Žofín, akci Punkeden s Lord Alex, Spray, Tři sestry, Plexis a Telex.
 - Jde o možnou, nikoli zatím prokázanou shodu. Rozdílný seznam kapel může znamenat, že číslo 12 popisuje více témat nebo jinou akci; bez skenu článku se nesmí ztotožnit line-up ani založit vazba In Flagranti → event.
 - Zdroje: https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-12.html ; https://www.zonaa.sk/koncerty.html
+
+## Punkeden ’89 – ověření kandidátní vazby In Flagranti č. 12 (2026-12-04)
+
+### Event a datum
+- Založen event `000411`: `1989-10-06_000411_punkeden-89.json`, název `Punkeden ’89`, Praha, Palác Žofín (`venue_id 000119`).
+- Datum a místo 6. 10. 1989, Praha – Žofín, potvrzuje oficiální koncertní archiv Zóny A, dobová recenze „Punkový ráj na Žofíně“ v Melodii 1/1990 a odborná studie Acta Historia.
+- Palác Žofín je zapsán jako samostatné místo `000119`, adresa Slovanský ostrov 226, 110 00 Praha 1. Prameny neidentifikují konkrétní sál, proto není uveden Velký sál ani jiná místnost.
+
+### Line-up a rozdíly pramenů
+- Oficiální historie Našrotu uvádí 12 kapel: Našrot, Michael’s Uncle (v katalogu Majklův strýček), Plexis, Tři sestry, Kritická situace, Šanov 1, Telex, Do řady!, Modrý tanky, Zóna A, Lord Alex a Mladé rozlety.
+- Dobová recenze Melodie 1/1990 popisuje navíc zahajující S.P.S. a výslovně také Spray; uvádí dále Kritickou situaci, Do řady!, Našrot, Majklův strýček, Tři sestry, Plexis, Telex, Šanov, Modré tanky, Lord Alex a Zónu A.
+- Zapsáno 14 účinkujících doložených alespoň jedním konkrétním pramenem. Rozpor mezi retrospektivním seznamem 12 kapel a dobovou recenzí je zachován v `lineup_note`; pořadí všech kapel není doplňováno.
+- UK Subs a The Cure jsou zmíněni v krátkém online popisu obsahu In Flagranti č. 12, ale není doloženo, že na Punkedenu vystoupili. Nejsou tedy v line-upu.
+
+### Nové kapely a vazby
+- Založen profil Lord Alex `000469` (SK, Bratislava): původ z Barbusu/Krachu, sestava, první koncert pod názvem Lord Alex v srpnu 1988, pozdější obnova.
+- Založen profil Mladé rozlety `000470` (SK, Bratislava): vznik 1987, časově rozlišené sestavy, dema Düsseldorf a MR II, konec první etapy 1990 a pozdější obnova.
+- Založen profil Spray `000471` (SK, Bratislava/Devínska Nová Ves): předchozí názvy Gips a Napalm, přejmenování 1984, nová sestava od 1988 a aktivní koncertování od 1989.
+- Již existující profily účinkujících byly použity beze změny ID: S.P.S. 000001, Kritická situace 000212, Do řady! 000057, Našrot 000207, Majklův strýček 000177, Tři sestry 000223, Plexis 000037, Telex 000124, Šanov 1 000046, Modrý tanky 000182 a Zóna A 000056.
+
+### In Flagranti č. 12 – stav shody
+- Online popis čísla 12 uvádí položku „Koncert PUNK EDEN“ a jména Lord Alex, Mladé rozlety, UK Subs a Cure. Nezávislé prameny potvrzují, že Lord Alex a Mladé rozlety na Punkedenu vystoupily; shoda tématu a kapel je silná.
+- Plný sken čísla je odkazován přes MediaFire a nebyl v této dávce přímo analyzován. Vazba In Flagranti → Punkeden je proto v rejstříku označena jako pravděpodobná, nikoli definitivní. UK Subs a Cure zůstávají pouze zmínkami obsahu čísla.
+
+### Zahraniční kontrola
+- Vyhledávání provedeno také v angličtině, němčině a polštině s variantami Punkeden/Punkedén, Žofín/Zofin a názvy účinkujících. Nebyl nalezen nezávislý zahraniční archivní záznam s konkrétním line-upem. Hlavní eventová evidence proto stojí na dobové české recenzi, oficiálním archivu kapely a odborné studii.
+
+### Zdroje
+- https://www.zonaa.sk/koncerty.html
+- https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+- https://www.nasrot.cz/tisk/magazin-melodie-%281-90-o-punkedenu-%28praha-zofin-6-10-1989/s30n84.aspx
+- https://publikace.nm.cz/file/1c8b81c6f2827a5822f85907af8bc876/36414/ACTA%20HISTORIA%2074_2020_3-4_9-56-67.pdf#page=7
+- https://www.zofin.cz/
+- https://www.databazapunku.sk/kapela/lord-alex/
+- https://www.databazapunku.sk/kapela/mlade-rozlety/
+- https://www.projektpunk.cz/online/Mlade-rozlety
+- https://bandzone.cz/spray?at=info&np=1&vc=1
+- https://muzika-komunika.blogspot.com/2010/03/spray-demo-1988.html
+- https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-12.html
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
