@@ -1982,3 +1982,11 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Zdroje: https://erzeszow.pl/print/47/14113/14116 ; https://radiogdansk.pl/kultura/2016/02/03/30-lat-minelo-piotr-liszcz-lider-grupy-1984-w-radiu-gdansk-2/ ; https://www.wzrocktv.pl/wzrockowe-zespoly/1984 ; https://cantaramusic.pl/wywiad/piotr-mizerny-liszcz-1984-55 ; https://www.infomusic.pl/artykul/36358%2Ckultowa-grupa-1984-zagra-w-poznaniu
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+## In Flagranti – samostatná publikace z roku 1985 (2026-12-04)
+
+- Záznam „Poézia Punk Rocku a New Wave“ potvrzuje, že vydavatelská značka In Flagranti existovala již v roce 1985 a vydala samizdatovou publikaci s překlady textů punkových a new wave skupin. Celý text je odkazován na Issuu; Muzika-Komunika jej v letech 2009–2010 zveřejňovala po částech.
+- Publikace je vedena jako samostatný titul, nikoli jako první číslo periodika. Číslovaná řada In Flagranti zůstává datována od února 1987; rok 1985 se vztahuje k vydavatelské činnosti a samostatnému překladovému sborníku.
+- Z dostupných částí je doloženo členění: kapitola II – kapely na pomezí punku a nové vlny; kapitola III – druhá punková generace 1978–1980; kapitola IV – postpunková nová vlna 1979–1983; kapitola V – new punk a art punk 1981–1984. Jednotlivé kapely je nutné vytěžit z plného textu, ne pouze z názvů kapitol.
+- Zdroje: https://muzika-komunika.blogspot.com/2017/01/poezia-punk-rocku-new-wave-1985.html?m=0 ; https://issuu.com/stichfolk/docs/po__zia_punk_rocku_a_new_wave__1985 ; https://muzika-komunika.blogspot.com/2009/12/poezia-punk-rocku-new-wave-in-flagranti_29.html?m=0 ; https://muzika-komunika.blogspot.com/2010/01/poezia-punk-rocku-new-wave-in-flagranti.html?m=0 ; https://muzika-komunika.blogspot.com/2010/03/poezia-punk-rocku-new-wave-in-flagranti.html
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
