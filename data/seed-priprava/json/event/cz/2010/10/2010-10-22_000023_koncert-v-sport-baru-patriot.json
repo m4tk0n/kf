@@ -1,0 +1,58 @@
+{
+  "type": "event",
+  "id": "000023",
+  "title": "Koncert v Sport baru Patriot",
+  "date": "2010-10-22",
+  "start_date": "2010-10-22",
+  "end_date": "2010-10-22",
+  "country": "CZ",
+  "city": "Domažlice",
+  "venue_id": "000018",
+  "venue_name": "Sport bar Patriot",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "21:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000032",
+      "name": "E!E",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000001",
+      "name": "S.P.S.",
+      "participation_status": "performed",
+      "billing": 3
+    }
+  ],
+  "lineup_note": "Archiv kapel uvádí všechny tři účinkující a začátek ve 21:00; pořadí seznamu není potvrzeným pořadím vystoupení.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, místo, začátek a line-up."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=750",
+      "note": "Archiv S.P.S. nezávisle potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2677-e-e-hudebni-krouzek-e-e-e-ecka",
+      "note": "Primární historický profil E!E."
+    }
+  ]
+}
