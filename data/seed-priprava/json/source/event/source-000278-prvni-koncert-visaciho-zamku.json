@@ -1,0 +1,29 @@
+{
+  "type": "event",
+  "title": "První koncert Visacího zámku – Klub 007, 7. 12. 1982",
+  "url": "https://klub007strahov.cz/historie/",
+  "domain": "klub007strahov.cz",
+  "reliability": "primary",
+  "note": "Oficiální historie klubu potvrzuje datum a místo premiéry Visacího zámku; oficiální tisková zpráva kapely a ČT Bigbít potvrzují datum a historický kontext.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000278",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000178",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
