@@ -1,0 +1,78 @@
+{
+  "type": "event",
+  "id": "000030",
+  "title": "Koncert v Amfi",
+  "date": "2012-06-23",
+  "start_date": "2012-06-23",
+  "end_date": "2012-06-23",
+  "country": "CZ",
+  "city": "Tlumačov",
+  "venue_id": "000022",
+  "venue_name": "Amfi",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:30",
+  "end_time": null,
+  "price": "160 Kč předprodej / 190 Kč na místě",
+  "lineup": [
+    {
+      "band_id": "000038",
+      "name": "Anča Band",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000039",
+      "name": "Blackmailers",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000040",
+      "name": "Compromysh",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": "000001",
+      "name": "S.P.S.",
+      "participation_status": "performed",
+      "billing": 4
+    },
+    {
+      "band_id": "000041",
+      "name": "Zvlášňý škola",
+      "participation_status": "performed",
+      "billing": 5
+    }
+  ],
+  "lineup_note": "Archiv S.P.S. uvádí pět kapel, začátek 20:30 a vstupné 160 Kč v předprodeji / 190 Kč na místě. Poznámku „20 let kapely“ zdroj neupřesňuje, proto není přiřazena konkrétní kapele.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=750",
+      "note": "Archiv S.P.S. potvrzuje datum, místo, začátek, vstupné a pět kapel."
+    },
+    {
+      "url": "https://bandzone.cz/ancaband",
+      "note": "Profil Anča Band."
+    },
+    {
+      "url": "https://bandzone.cz/blackmailers?at=info",
+      "note": "Profil Blackmailers."
+    },
+    {
+      "url": "https://bandzone.cz/compromysh?at=info",
+      "note": "Profil Compromysh."
+    },
+    {
+      "url": "https://bandzone.cz/zvlasnyskola?at=info",
+      "note": "Profil Zvlášňý škola."
+    }
+  ]
+}
