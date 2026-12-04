@@ -234,3 +234,16 @@ Rozvinout Moped přes Horizont, Motorové kolo, Gen, Tvůj problém, Pražský v
 
 ### Další přesné pokračování
 Dohledat dobové programy a úplné line-upy Rockových maratónů 1984/1985 a Rockfestu 1986; prověřit živé koncerty Mopedu a propojit je s existujícími kapelami ze samplerů. U nových profilů Natural, Nomen, Odyssea, Pumpa, Spektrum, Sprint, Video, Dr. Max a Futurum doplnit biografie a případné samostatné koncertní sítě, ale pouze po nezávislém ověření. Poté pokračovat přes plzeňské Šrot, Zkrat a Krach a přes Gentianu v Milíně. Neopakovat již zapsané vazby.
+
+
+## Moped – koncertní síť a festivaly 1984–1986 (2026-12-05)
+
+- Založen event **000494 – Taneční zábava**, 22. 9. 1984, Tetín, Moped. Přesný sál není doložen; venue_id null.
+- Založeny eventy **000495** a **000496** – koncerty Mopedu v Liberci v lednu a březnu 1985. Regionální chronologie uvádí měsíce, nikoli přesné dny nebo místa.
+- Rockový maratón **000491 (1984)** propojen s Prahou a Palácem kultury 000066; studie Jiřího Andrse potvrzuje konání Rockového maratónu za mír a život v Paláci kultury v roce 1984.
+- Rockový maratón **000492 (1985)** propojen s Prahou a Palácem kultury 000066. Dobový článek citovaný v přehledu Viléma Čoka potvrzuje třívečerní festival, vítězství Mopedu a cenu PKS za skladbu „Pro peníze peníze“. Přesné dny zatím neověřeny.
+- Rockfest **000493** zpřesněn na 28.–30. 6. 1986, Palác kultury 000066; Moped je jmenován mezi účinkujícími. Přesný den jeho vystoupení není znám.
+- Doplněny profily Mopedu a Paláce kultury, eventové indexy a source dossiers. Counters: band 637, venue 152, event **496**, tour 3. Produkční import neproveden.
+
+### Další přesné pokračování
+Dohledat dobové programy a úplné line-upy Rockových maratónů 1984/1985 a Rockfestu 1986; poté pokračovat koncertní chronologií Mopedu 1986–1989. Neopakovat již zapsané koncerty Tetín 22. 9. 1984 a Liberec leden/březen 1985.
