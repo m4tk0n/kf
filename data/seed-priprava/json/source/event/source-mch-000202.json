@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Permutant ’89 – MCH Band",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-12-02 – Permutant ’89 – MCH Band; místo: Den Gra Hall.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000202",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
