@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Koncert Free Jazz Tria v Malostranské besedě",
+  "url": "https://freejazztrio.wixsite.com/freejazztrio/historie",
+  "domain": "freejazztrio.wixsite.com",
+  "reliability": "academic",
+  "note": "Oficiální historie Free Jazz Tria uvádí koncert v Malostranské besedě v roce 1981. Přesný den není doložen.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000543",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000640",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000161",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ]
+}
