@@ -1,0 +1,46 @@
+{
+  "type": "event",
+  "title": "Koncert Free Jazz Tria a Olomouckého dixielandu",
+  "url": "https://musicologica.upol.cz/pdfs/mus/2013/01/05.pdf#page=9",
+  "domain": "musicologica.upol.cz",
+  "reliability": "academic",
+  "note": "První doložený koncert Free Jazz Tria v Divadle hudby. Oba soubory společně zahrály skladbu Johna Surmana Episoda, poté následovalo samostatné vystoupení Free Jazz Tria.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000532",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000640",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000648",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000160",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ]
+}
