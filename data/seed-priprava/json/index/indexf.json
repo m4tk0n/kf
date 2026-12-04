@@ -130,14 +130,15 @@
   {
     "name": "Schrott Magazin",
     "aliases": [
-      "Biafra"
+      "Punk šrot",
+      "Punk Srot"
     ],
     "country": "CZ",
     "city": "Jihlava",
     "period": {
       "from": "1987",
       "to": "1988",
-      "notes": "Období vydávání je zatím vymezeno podle dosavadní rešerše."
+      "notes": "Jihlava; Scriptum uvádí vydávání v letech 1987 a 1988. Název Biafra označuje skupinu vydavatelů/autorů, nikoli ověřený alternativní titul periodika. Scriptum připouští možný další rok otazníkem, ten není potvrzen."
     },
     "type": "punkový fanzin",
     "focus": [
@@ -145,14 +146,22 @@
       "hardcore"
     ],
     "archive_urls": [
-      "https://scriptum.cz/"
+      "https://scriptum.cz/cs/periodika/schrott"
     ],
     "known_links": [],
-    "verification": "provisional",
+    "verification": "verified",
     "sources": [
       {
-        "url": "https://scriptum.cz/",
-        "note": "Archivní rozcestník; přesný záznam a bibliografické údaje ověřit."
+        "url": "https://scriptum.cz/cs/periodika/schrott",
+        "note": "Přímá karta Scriptum: Schrott Magazin, Jihlava, 1987–1988–?, nepravidelně; vydávala skupina autorů z Jihlavy pod názvem Biafra; digitalizované materiály včetně OCR."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf",
+        "note": "Katalog výstavy Vzdor uvádí jihlavský Punk šrot jako časopis pro punkovou hudbu."
+      },
+      {
+        "url": "https://files.scriptum.cz/scriptum/pomucky/kudlackova_vybrane-samizd-casop-1979-89_txt.pdf",
+        "note": "Odborná práce Lucie Kudláčkové, Vybrané samizdatové časopisy posledního desetiletí socialismu, uvádí Punk šrot."
       }
     ]
   },
@@ -381,16 +390,16 @@
     "country": "CZ",
     "city": "Jihlava",
     "period": {
-      "from": null,
-      "to": null,
-      "notes": "Jihlavský časopis pro punkovou hudbu; přesné roky a čísla zatím nedoloženy."
+      "from": "1985",
+      "to": "1987",
+      "notes": "Jihlava. Posset eviduje číslo 1 z roku 1985 a číslo 2 z roku 1986; podle doplněných archivních a odborných podkladů je období vydávání vymezeno 1985–1987. Vzniklo sloučením edic Gratis a Maglajz. Bibliografie Posset uvádí formát A4, průklep, přibližně 12–14 stran a nejméně dvě doložená čísla; její údaj 1989? znamená nejistotu pokračování, nikoli potvrzené vydávání v roce 1989."
     },
     "type": "punkový fanzin",
     "focus": [
       "punk"
     ],
     "archive_urls": [
-      "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf"
+      "https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf"
     ],
     "known_links": [
       {
@@ -399,43 +408,19 @@
         "note": "Sekundární pramen uvádí, že fanzin vydávali HNF; přesnou redakční a distribuční vazbu ověřit v dobových číslech."
       }
     ],
-    "verification": "provisional",
+    "verification": "verified",
     "sources": [
       {
-        "url": "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf",
-        "note": "Katalog výstavy uvádí Punk Maglajz jako jihlavský časopis pro punkovou hudbu."
+        "url": "https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_txt.pdf",
+        "note": "Johanna Posset, heslo Punk Maglajz, bibliografická položka 103: Jihlava, čísla 1/1985 a 2/1986, A4, průklep, 12–14 stran; vznik sloučením edic Gratis a Maglajz; popis obsahu a koncertních reportáží."
       },
       {
-        "url": "https://www.ceskatelevize.cz/porady/1096008034-bigbit/",
-        "note": "Sekundární text o českém punku jej označuje za první čistě punkový fanzin a spojuje vydávání s HNF."
-      }
-    ]
-  },
-  {
-    "name": "Punk Šrot",
-    "aliases": [
-      "Punk Srot"
-    ],
-    "country": "CZ",
-    "city": "Jihlava",
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Doložen pouze bibliografickou zmínkou jako jihlavský časopis pro punkovou hudbu; roky, čísla a vydavatelé zatím neověřeni."
-    },
-    "type": "punkový fanzin",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [
-      "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf"
-    ],
-    "known_links": [],
-    "verification": "provisional",
-    "sources": [
-      {
         "url": "https://files.scriptum.cz/scriptum/texty-dokumenty/katalog-vystavy-vzdor_ocr.pdf",
-        "note": "Katalog výstavy Vzdor uvádí Punk Šrot jako jihlavský časopis pro punkovou hudbu."
+        "note": "Katalog výstavy Vzdor uvádí Punk Maglajz jako jihlavský časopis pro punkovou hudbu."
+      },
+      {
+        "url": "https://www.ceskatelevize.cz/specialy/bigbit/",
+        "note": "Sekundární historický kontext a vazba vydávání na okruh HNF; redakční vazbu je vhodné dále zpřesnit podle jednotlivých čísel."
       }
     ]
   },
@@ -549,146 +534,45 @@
     ]
   },
   {
-    "name": "Jazzbulletiny / Situační zprávy Jazzové sekce",
+    "name": "Bulletin Jazz",
     "aliases": [
-      "Jazzbulletiny",
-      "Situační zprávy"
+      "JAZZ – Bulletin Jazzové sekce Svazu hudebníků ČSR",
+      "Jazz – Bulletin současné hudby",
+      "Jazzbulletin"
     ],
     "country": "CZ",
     "city": "Praha",
     "period": {
-      "from": null,
-      "to": "1986",
-      "notes": "Soubor bulletinů a situačních zpráv Jazzové sekce; přesnou bibliografickou identifikaci jednotlivých řad a čísel je nutné rozlišit. Nejde o jeden samostatný punkový fanzin."
+      "from": "1972",
+      "to": "1980",
+      "notes": "Členský bulletin Jazzové sekce. Čísla 1–19 vycházela pod názvem JAZZ – Bulletin Jazzové sekce Svazu hudebníků ČSR, od č. 20 jako Jazz – Bulletin současné hudby; celkem 28 čísel včetně dvojčísel 21/22 a 27/28. Nezaměňovat se samostatným zpravodajem 43/10/88, edicí Situace ani dokumenty/situačními zprávami StB či Charty 77."
     },
-    "type": "hudební bulletin / dokumentační tiskovina",
+    "type": "hudební bulletin",
     "focus": [
       "jazz",
-      "nová vlna",
-      "alternativní hudba"
+      "rock",
+      "alternativní hudba",
+      "hudební publicistika"
     ],
-    "archive_urls": [],
+    "archive_urls": [
+      "https://jazzova-sekce.cz/bulletin-jazz/",
+      "https://scriptum.cz/cs/periodika/jazzova-sekce"
+    ],
     "known_links": [],
-    "verification": "provisional",
+    "verification": "verified",
     "sources": [
       {
-        "url": "https://www.guerilla.cz/?id=16&s=rozhovory",
-        "note": "Vzpomínka hudebního publicisty na Jazzbulletiny a jejich ukončení před procesem s Jazzovou sekcí; přesné bibliografické údaje doplnit."
+        "url": "https://jazzova-sekce.cz/bulletin-jazz/",
+        "note": "Oficiální bibliografický přehled Bulletinu Jazz 1972–1980, názvové varianty, redakce a úplný seznam 28 čísel."
+      },
+      {
+        "url": "https://scriptum.cz/cs/periodika/jazzova-sekce",
+        "note": "Archivní přehled Jazzové sekce, bulletin JAZZ a další samostatné tiskoviny."
+      },
+      {
+        "url": "https://jazzova-sekce.cz/edice/",
+        "note": "Oficiální historie ediční činnosti rozlišuje bulletin Jazz, přílohy a edice Situace/Jazzpetit."
       }
     ]
-  },
-  {
-    "name": "Škoda 120",
-    "aliases": [],
-    "country": "CZ",
-    "city": "Praha",
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Uživatelský výchozí tip: 1988–1989. Uváděné datum 1988–1989 nebylo zatím potvrzeno nezávislým archivním záznamem."
-    },
-    "type": "punkový fanzin",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [],
-    "known_links": [],
-    "verification": "unverified",
-    "sources": []
-  },
-  {
-    "name": "Píča",
-    "aliases": [],
-    "country": "CZ",
-    "city": null,
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Uživatelský výchozí tip: od 1989?. Uváděné datum od 1989? nebylo zatím potvrzeno nezávislým archivním záznamem."
-    },
-    "type": "punkový fanzin",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [],
-    "known_links": [],
-    "verification": "unverified",
-    "sources": []
-  },
-  {
-    "name": "O.K. 88",
-    "aliases": [],
-    "country": "CZ",
-    "city": null,
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Uživatelský výchozí tip: 1988?. Uváděné datum 1988? nebylo zatím potvrzeno nezávislým archivním záznamem."
-    },
-    "type": "kulturní/hudební samizdat",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [],
-    "known_links": [],
-    "verification": "unverified",
-    "sources": []
-  },
-  {
-    "name": "Křik",
-    "aliases": [],
-    "country": "CZ",
-    "city": null,
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Uživatelský výchozí tip: neověřené období. Uváděné datum neznámé nebylo zatím potvrzeno nezávislým archivním záznamem."
-    },
-    "type": "regionální punková tiskovina",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [],
-    "known_links": [],
-    "verification": "unverified",
-    "sources": []
-  },
-  {
-    "name": "Hlína",
-    "aliases": [],
-    "country": "CZ",
-    "city": null,
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Uživatelský výchozí tip: neověřené období. Uváděné datum neznámé nebylo zatím potvrzeno nezávislým archivním záznamem."
-    },
-    "type": "regionální punková tiskovina",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [],
-    "known_links": [],
-    "verification": "unverified",
-    "sources": []
-  },
-  {
-    "name": "Splašky",
-    "aliases": [],
-    "country": "CZ",
-    "city": null,
-    "period": {
-      "from": null,
-      "to": null,
-      "notes": "Uživatelský výchozí tip: neověřené období. Uváděné datum neznámé nebylo zatím potvrzeno nezávislým archivním záznamem."
-    },
-    "type": "regionální punková tiskovina",
-    "focus": [
-      "punk"
-    ],
-    "archive_urls": [],
-    "known_links": [],
-    "verification": "unverified",
-    "sources": []
   }
 ]
