@@ -4,8 +4,8 @@
   "state": "in_progress",
   "completed": {
     "bands": 534,
-    "venues": 129,
-    "events": 430,
+    "venues": 131,
+    "events": 431,
     "tours": 3
   },
   "open": true,
@@ -230,7 +230,10 @@
     "2026-12-04: Dokončena větev Dux 000525. Profil a source dossier Dux propojeny s Koncertem pro Arménii 000179; dobová recenze Za 2 piva č. 63 potvrzuje skutečné vystoupení a uvádí, že Dux hrál již bez Vladimíra Padrůňka. Navazující dobová reportáž Zpravodaje Benátecka doložila festival na Vojnárce v Benátkách nad Jizerou 18. 6. 1988. Založeno venue 000127, event 000428 a source dossier; lineup: Orient 000526, Projektil 000527, Dux 000525, SADA 000528. Soda zůstává neidentifikovaná bez samostatného profilu. Ověřen rozpor předběžného programu (16. 6. 14:00) a následné reportáže po akci (sobota 18. 6.); jako datum konání použito 18. 6. 1988, čas ponechán null. Indexy a counters aktualizovány: band 528, venue 127, event 428, tour 3. Produkční import neproveden.",
     "Rozšířeno vícejazyčné hledání (CZ/SK/EN/DE/PL/RU/ES a další) a přidány dva doložené koncertní záznamy HNF v Bratislavě: Rockový kolotoč 11. 4. 1987, Mladá Garda (event 000429, venue 000128), a Čertovo kolo 26. 10. 1987, Športová hala Pasienky (event 000430, venue 000129). Čertovo kolo je doloženo primární reportáží v Západočeském průseru č. 2 a archivem Zóny A; obsahuje 11 vystupujících v pořadí podle reportáže.",
     "Přidány úplné profily a source dossiers Krokoband 000529, Ciment 000530, Tublatanka 000531, Z kopce/Ošklid 000532, Dunaj 000533 a Laura a její tygři 000534. P.V.O. bylo správně propojeno s existujícím profilem Psích vojáků 000185.",
-    "Přidána místa Mladá Garda 000128 a Športová hala Pasienky 000129, source dossiers, event dossiers, slovenské indexy 1987 a indexf.json s periodikem Západočeskej průser. README artist-network doplněno o checkpoint a další krok extrakce OCR Schrott Magazinu. Produkční import neproveden."
+    "Přidána místa Mladá Garda 000128 a Športová hala Pasienky 000129, source dossiers, event dossiers, slovenské indexy 1987 a indexf.json s periodikem Západočeskej průser. README artist-network doplněno o checkpoint a další krok extrakce OCR Schrott Magazinu. Produkční import neproveden.",
+    "Přidán polský festival Jarocin 1985 (event 000431, 13.–17. 8. 1985) podle primární reportáže Sado-Maso 86! a polských odborných/dobových zdrojů. Propojeny české kapely F.P.B. 000156 a Precedens 000238; vytvořena místa Stadion Miejski Jarocin 000130 a Amfiteatr w Jarocinie 000131. Zahraniční kapely z reportáže zůstaly v poznámce, bez neověřených profilů.",
+    "Přidáno periodikum Sado-Maso (Praha, 1983–1986) do indexf.json; číslo 7½ obsahuje přílohu „10 let punku“ a reportáž z Jarocinu 1985. K eventu 000273 přidán source dossier: koncert HNF 4. 10. 1986, poslední uvedení programu Válka, filmová dokumentace Závodnička 5 a odkaz na reportáž v Punk Maglajzu č. 5. Místo konání zůstává nepotvrzené.",
+    "Index Punk Maglajz propojen s eventem 000273; README artist-network aktualizováno o Jarocin 1985, Sado-Maso a otevřenou otázku místa akce 10 let punku. Produkční import neproveden."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
