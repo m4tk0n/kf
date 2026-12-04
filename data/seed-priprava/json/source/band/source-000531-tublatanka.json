@@ -1,0 +1,44 @@
+{
+  "type": "band",
+  "title": "Tublatanka – Bratislava",
+  "reliability": "primary",
+  "note": "Profil je založen na oficiální historii skupiny. Dobový fanzin potvrzuje její účast na Čertově kole 26. 10. 1987.",
+  "sources": [
+    {
+      "url": "https://www.tublatanka.sk/historia-tublatanky/",
+      "note": "Oficiální historie: formování od podzimu 1982, zakládající členové a raný vývoj."
+    },
+    {
+      "url": "https://www.tublatanka.sk/",
+      "note": "Oficiální web skupiny."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Dobová reportáž potvrzuje vystoupení Tublatanky na Čertově kole."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000531",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
