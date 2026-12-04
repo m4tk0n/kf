@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 337,
+    "bands": 343,
     "venues": 105,
-    "events": 335,
-    "tours": 2
+    "events": 355,
+    "tours": 3
   },
-  "open": "Pokračovat po zahraničních kapelách z českých a slovenských koncertních archivů 1990–1994. Doplnit propojení existujících míst pro turné Punishment Park a hledat další zahraniční itineráře.",
+  "open": "Pokračovat po mezinárodní koncertní síti 1990–1994: ověřit prostory a line-upy zastávek Punishment Park, rozřešit pražský termín 15. 5. 1994 a identitu Jennet & Joe; dále procházet zahraniční fanziny a archivy pro CZ/SK kapely vystupující v zahraničí.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -137,6 +137,9 @@
     "Přidány profily britských Dirt (000335) a Hellkrusher (000336) a koncert v Brně na Jamborově 9. 4. 1993; itinerář Dirt a retrospektiva společného turné potvrzují datum a propojení kapel.",
     "Přidán norský profil Punishment Park (000337) podle vlastního archivu October Party Records; doloženo turné v ČR a SR v květnu 1994.",
     "Přidáno šest koncertů norských Punishment Park: Košice 9. 5., Nitra 10. 5., Brno 11. 5., České Budějovice 12. 5., Pardubice 13. 5. a Plzeň 14. 5. 1994. Data pocházejí z vlastního koncertního archivu kapely.",
-    "Kontrola stromu GitHub po zápisu 4. 12. 2026: fyzicky existuje 337 profilových souborů kapel, 105 míst a 335 souborů událostí. Counters uchovává nejvyšší přidělené ID, proto se nemusí rovnat počtu fyzických souborů."
+    "Kontrola stromu GitHub po zápisu 4. 12. 2026: fyzicky existuje 337 profilových souborů kapel, 105 míst a 335 souborů událostí. Counters uchovává nejvyšší přidělené ID, proto se nemusí rovnat počtu fyzických souborů.",
+    "2026-12-04: Přidány zahraniční profily Alians (000338), Jawbox (000339), Red Letter Day (000340), GrimSkunk (000341), Horace Pinker (000342) a Hammerhead (000343), každý se samostatným source JSON a indexem.",
+    "2026-12-04: Rozšířeno turné Punishment Park 1994 o 20 doložených zastávek v Polsku a Německu (eventy 000337–000356), propojeno se šesti již existujícími zastávkami v SR/ČR a založeno turné 000003. Doplněny společné koncertní vazby Alians, Jawbox, Dirt, Hellkrusher, Hammerhead a Red Letter Day. Pražský zrušený termín 15. 5. 1994 není veden jako odehraný.",
+    "Kontrola zápisu: poslední přidělená ID band 000343, venue 000105, event 000356, tour 000003. Produkční import zůstává vypnutý."
   ]
 }
