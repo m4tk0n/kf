@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Panika – profil a koncertní historie",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2468-panika/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít popisuje vznik, sestavu, žánr, skladby a nahrávky; potvrzuje videozáznam Paniky z Koncertu pro Arménii 1989. Dobová recenze Za 2 piva č. 63 popisuje skutečné vystoupení Paniky na akci. Primární dobový report: https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5 potvrzuje skutečné vystoupení na Koncertu pro Arménii 14. 1. 1989. Historický zahraniční průzkum: dotazy v angličtině a němčině/polštině na název kapely a Arménii 1989 nepřinesly nezávislý relevantní výsledek; české institucionální a dobové prameny zůstávají hlavními doklady.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000520",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Při hledání v angličtině, němčině a polštině nebyl nalezen nezávislý zahraniční pramen potvrzující koncertní účast; účast potvrzují dobový český report a dochované záznamy ČT Bigbít."
+  ]
+}
