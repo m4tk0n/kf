@@ -1,0 +1,37 @@
+{
+  "type": "band",
+  "title": "Jen žádnou paniku",
+  "reliability": "secondary",
+  "note": "Profil Jen žádnou paniku byl doplněn v souvislosti s festivalem Live in Bzenec 29. 6. 1991.",
+  "sources": [
+    {
+      "url": "https://www.czechmusic.net/band.php?id=1230-Jen-zadnou-paniku",
+      "note": "Profil uvádí aktivitu 1990–1991, dívčí punk/Oi! skupinu, sestavu a profesionální záznam z Bzence."
+    },
+    {
+      "url": "https://www.projektpunk.cz/online/Jen-zadnou-paniku",
+      "note": "Encyklopedie uvádí Prahu, období 1989–1991 a dvě dochované živé nahrávky z roku 1990."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000606",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000484",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
