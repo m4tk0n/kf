@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2686-dg-307/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional_or_first_party",
-  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Undergroundová skupina založená v Praze v roce 1973 básníkem Pavlem Zajíčkem a Milanem „Mejlou“ Hlavsou. Hudba spojovala improvizaci, nekonvenční nástroje, zvukové experimenty a Zajíčkovu poezii. První doložené vystoupení se uskutečnilo 8. 7. 1973 v restauraci Na Zavadilce v pražských Klukovicích společně s Plastic People a Ale A Jazz; další vystoupení následovalo 7. 10. 1973. V letech 1973–1976 následovala řada soukromých a neoficiálních vystoupení; po represích a emigraci Pavla Zajíčka se činnost přerušila. Kapela obnovila činnost v letech 1979–1980 a znovu po Zajíčkově návratu od roku 1992. Další doložené koncertní stopy: ateliér Jaroslava Kadlece 2. 6. 1974, Postupice 1. 9. 1974, Mokropsy 31. 1. 1975 a Houska v listopadu 1975. Záznamy vyšly mimo jiné na kompilaci Historie hysterie.",
+  "note": "Historický katalogový profil založený na dohledatelných pramenech. Záznam neznamená automatické propojení s konkrétní akcí; eventové vazby jsou zakládány pouze při doložené účasti. Undergroundová skupina založená v Praze v roce 1973 básníkem Pavlem Zajíčkem a Milanem „Mejlou“ Hlavsou. Hudba spojovala improvizaci, nekonvenční nástroje, zvukové experimenty a Zajíčkovu poezii. První doložené vystoupení se uskutečnilo 8. 7. 1973 v restauraci Na Zavadilce v pražských Klukovicích společně s Plastic People a Ale A Jazz; další vystoupení následovalo 7. 10. 1973. V letech 1973–1976 následovala řada soukromých a neoficiálních vystoupení; po represích a emigraci Pavla Zajíčka se činnost přerušila. Kapela obnovila činnost v letech 1979–1980 a znovu po Zajíčkově návratu od roku 1992. Další doložené koncertní stopy: ateliér Jaroslava Kadlece 2. 6. 1974, Postupice 1. 9. 1974, Mokropsy 31. 1. 1975 a Houska v listopadu 1975. Záznamy vyšly mimo jiné na kompilaci Historie hysterie. Nově propojeno s doloženými koncertními eventy 1974–1975. Německé a polské dotazy na názvy kapel, místa a data nepřinesly nezávislý místní pramen s novou ověřitelnou informací.",
   "links": [
     {
       "entity_type": "band",
@@ -18,14 +18,46 @@
         "description",
         "discography"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000458",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000459",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000460",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
     }
   ],
   "searched_languages": [
     "cs",
     "en",
-    "de"
+    "de",
+    "pl"
   ],
   "negative_findings": [
-    "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie."
+    "Anglické a německé hledání zatím nepřineslo nezávislý zdroj, který by bylo možné bezpečně použít k rozšíření biografie.",
+    "Německé a polské dotazy pro koncertní historii 1974–1975 nepřinesly nezávislý eventový doklad."
   ]
 }
