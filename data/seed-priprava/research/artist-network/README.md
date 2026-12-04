@@ -112,3 +112,18 @@ Dohledat datum a přesnější lokaci akce na Sokolníku; ověřit SMS a Duo Že
 - Profil **SMS 000593** doplněn o vznik kolem roku 1987, krátké období činnosti, členy a nahrávku „Veselý hřbitov“ podle ČT Bigbít a vzpomínky Petra Fialy.
 - Event Sokolník zatím nevytvořen: přesný den/rok a identifikace usedlosti zůstávají neověřené. Šanov II neslučovat bez důkazu se Šanovem 1; kladenská skupina a projekt Bumbrlíka zůstávají nepojmenované.
 - Counters: band **595**, venue **148**, event **481**, tour **3**. Produkční import neproveden.
+
+
+## Sokolka I u Plas – uzavření větve „Pogo – pogo“ (2026-12-04)
+
+- OCR přepis „Sokolník“ z Voknovin č. 10 byl ověřen proti nezávislým pramenům a opraven na **Sokolka u Plas**. ZNC archiv uvádí 16. 7. 1988, soukromou zahradu; účastnický rozhovor pořadatele potvrzuje název minifestivalu **Sokolka I** a line-up. Studie v Paměti a dějinách potvrzuje fotografii Beatového družstva na Sokolce 1988.
+- Založeno místo **000149 – Sokolka u Plas** (soukromá zahrada, Plasy; adresa/GPS neznámé).
+- Založen event **000482 – Sokolka I**, 16. 7. 1988, venue 000149.
+- Potvrzené vazby na existující profily: Znouzectnost **000144**, Beatové družstvo Sokolov **000454**, Šanov 1 **000046**, Divize T **000594**, Lanšbit **000595**, Luncheon Meat / alias Luncheon Beat **000453**, Litinovej Pepa and Průmyslovej plyn **000456**.
+- Nové profily podle pořadatelova line-upu: Fabrika **000596**, Matky Mrskoc **000597**, Haj Hou **000598**, Guten Tag **000599**, Smutní potápěči **000600**. Jde o částečné profily; další sestavy a historie nejsou doloženy.
+- Rozpor: Voknoviny píší „Šanov II“, ZNC archiv a pořadatel uvádějí Šanov 1. Vazba je vedena na Šanov 1 s výslovnou poznámkou o rozporu. Neznámá kladenská kapela a Bumbrlíkův projekt zůstávají bez identity.
+- Aktualizovány profily účinkujících, indexy kapel/míst/akcí, index Voknovin a source záznamy. Detail: `voknoviny-1988-10-ocr.md`.
+- Counters: band **600**, venue **149**, event **482**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Rozvíjet nově připojené kapely přes jejich další doložené koncerty a vztahy, zejména Beatové družstvo Sokolov, Lanšbit, Divize T a severočeské účastníky. Poté pokračovat otevřenou větví Marchewka 1988 a ověřováním dalších koncertů v okolí Plas. Neopakovat vytěžené pasáže Voknovin č. 9–11.
