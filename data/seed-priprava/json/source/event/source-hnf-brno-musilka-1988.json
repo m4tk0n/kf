@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "HNF – Live Brno-Musilka",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil HNF uvádí dochovanou nahrávku „Live Brno-Musilka“ z roku 1988. Diplomová práce identifikuje Musilku jako kulturní centrum v Brně-Husovicích na Musilově ulici.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000144",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000069",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
