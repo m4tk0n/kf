@@ -3099,3 +3099,13 @@ Pokračovat po chronologii roku **1979**: ověřit jednotlivá vystoupení kapel
 
 ### Další krok
 Prověřit další doložené akce na Nové Vísce v roce **1978** a na přelomu 1978/79. Pamětnické tvrzení o téměř každovíkendových akcích samo o sobě nestačí k zakládání eventů; hledat konkrétní data, účinkující a archivní potvrzení.
+
+
+## Fanziny 1988 a Třanovice – pokračování 2026-12-04
+
+- Nová samostatná výzkumná poznámka: `fanziny-1988-tranovice.md`. Zahrnuje bibliografickou kontrolu Attacku a nově ověřenou chronologii festivalů v Třanovicích 1982, 1983 a 1985 a navazující ročník v Havířově 1986.
+- Attack č. 1/1988 je již částečně vytěžen: rozhovor s HNF a italský soudní dokument/Arezzo 27. 11. 1982 jsou hotové; jejich záznamy neopakovat. Následuje kompletní OCR č. 2/1988.
+- Třanovice 1982: Paměť národa identifikuje na fotografiích Psí vojáky, Slepé střevo, Třírychlostní Pepíčky, IQ:60 a nejmenovanou kapelu z Kounic; rozhovor navíc jmenuje Analfabet Band a Čím hůř, tím líp. Přesné datum zůstává pouze rok 1982.
+- Třanovice 1983: event 000288 Sboru hudby na statku zachovat odděleně, dokud nebude ověřeno, zda jde o festivalový ročník, nebo samostatnou soukromou akci.
+- Třetí ročník 1985 se přesunul do místního kulturního domu; poslední ročník 1986 se konal v hospodě U Jelena v Havířově. Nezaměňovat tato místa se statkem Radomíra Kisse.
+- **Další krok:** vytěžit Attack č. 2/1988; následně prověřit Voknoviny 5–11/1988 a rozlišit ročníky Třanovic podle samostatných pramenů. Produkční import zakázán.
