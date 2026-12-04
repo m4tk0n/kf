@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Live in Oskava 1986 – multi-band koncert",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2776-orchestr-bissext/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil uvádí dochovaný záznam Live in Oskava 1986 z koncertu několika skupin včetně Orchestru Bissext. Archivní vydání Orchestru Bissext uvádí Live in Oskava 1986 jako vícekapelový živý záznam.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000174",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000197",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
