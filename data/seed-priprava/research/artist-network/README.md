@@ -2199,3 +2199,43 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Další krok: dohledat dobové plakáty a tisk k únorovým akcím v Trnavě a Bratislavě, potvrdit či vyvrátit skutečnou účast Slobodné Európy; projít celý koncertní archiv Zóny A a další české/slovenské programy z let 1990–1991, hledat samostatné koncerty Slobodné Európy a první zahraniční koncerty.
 - Poté rozšířit síť o doložené další kapely, festivaly a místa z těchto akcí; neodvozovat koncertní vazby pouze ze souběžné existence kapel nebo z kompilací.
 - Produkční import zakázán; všechna data zůstávají výhradně v data/seed-priprava/.
+
+
+## Slobodná Európa – druhá rešeršní dávka: raná česká scéna a Pakáreň (2026-12-04)
+
+### Nově ověřené skutečnosti
+- Rozhovor Olivera Reháka s Whiskym v Denníku N (4. 11. 2016) obsahuje přímou vzpomínku: Slobodná Európa měla být pozvána hrát do Čech ihned po vzniku a „rovnou ze zkušebny“ odjela na první koncert do pražské Lucerny na Akci Punk. Whisky dále uvádí, že první bratislavský koncert byl vyprodaný a přišlo přibližně 800 lidí; přesné datum ani název bratislavské akce rozhovor neuvádí.
+- Tentýž rozhovor datuje vznik skladby „Analýza dokázala hovno“ do Whiskyho vojenské služby v Malackách v roce 1987. Whisky uvádí, že se na vojně setkal se Špakem z Kosy z nosa, který ho naučil kytarové akordy; skladbu tehdy složil (hudba i text) ještě před vznikem Slobodné Európy. Po návratu do Bratislavy ji nabídl Sveťovi Korbeľovi a hostoval s ní na přibližně pěti koncertech Extipu ještě za komunismu.
+- Biografie Bandzone (profil kapely) a R.U.M. zine dokládají, že v letech 1990–1991 Slobodná Európa rychle prorazila především na české undergroundové scéně. Bandzone zmiňuje velké akce v pražské Lucerně, na punkové akci pod Stalinovým pomníkem a na Štvanici; přesná data a přesné názvy akcí ale neuvádí. Z těchto zmínek proto nebyly vytvořeny samostatné eventy.
+- Festival Pohoda retrospektivně potvrzuje ocenění „Objev roku 1991“ časopisem Rock & Pop.
+- R.U.M. zine uvádí, že při nahrávání debutu odešel Ozi a na bicí nastoupil Ďuro Černý z Tublatanky; Roman „Čunďo“ Čunderlík pomáhal při rozsáhlém koncertním turné. Začátkem roku 1992 kapela absolvovala samostatné 17denní turné po ČSFR. Toto turné je již mimo hlavní časový rozsah této dávky a nesmí být zaměněno za neurčenou koncertní šňůru kolem vydání debutu v roce 1991.
+- Oficiální tracklist alba „Pakáreň“ (1991) uvádí Oziho jako bubeníka na většině nahrávek; Ďuro Černý je uveden jako hostující bubeník u skladeb „Dievča z horných 10 000“ a „Nedeľa“. Další hosté: Peci Uherčík (kytara), Pavol Ruček (saxofon), Marek Brezovský (klavír a aranžmá smyčců) a smyčcové trio. Je proto nepřesné psát, že celé album nahrál Ďuro po úplném odchodu Oziho.
+- Katalog původního LP potvrzuje vydání u Opusu v roce 1991, katalogové číslo 91 2352-1 331 a Oziho v kreditech bicích. Sekundární katalog Gramodesky uvádí nahrávání v létě 1990 v PKO Bratislava a vydání v únoru 1991; datum vydání a studio zatím nejsou potvrzeny primárním obalem/kolofonem v ruce.
+
+### Rozpor k prvním koncertům – zachovat jako otevřený
+- Whiskyho přímá retrospektivní výpověď v Denníku N označuje Lucernu/Akci Punk za první koncert.
+- Oficiální koncertní archiv Zóny A přitom uvádí Slobodnou Európu 23. 2. 1990 v Trnavě-Kopánce, 24. 2. 1990 v DK Vajnorská a 23. 3. 1990 v PKO Bratislava.
+- Akademická práce Krociť uvádí první koncert v únoru 1990 v trnavském amfiteátru, ale neuvádí den ani přesný název prostoru.
+- Není prokázáno, zda archiv Zóny A obsahuje chybný údaj, zda se vzpomínka vztahuje k prvnímu velkému/veřejně významnému koncertu, nebo zda jde o odlišné akce. Eventy 000420–000422 zůstávají jako archivně doložené, ale nezávisle nepotvrzené záznamy. Nepřepisovat jejich účast na potvrzenou jen na základě opakování téhož archivu.
+
+### Zahraniční jazykové hledání
+- Provedeno další vyhledávání ve slovenštině a češtině (Denník N, Bandzone, R.U.M. zine, oficiální web kapely, Rockboard, Pohoda, katalogy alba).
+- Polština: hledány varianty „Slobodna Europa“ spolu s roky 1990/1991 a výrazy pro koncerty/turné a s městy Kraków, Poznań, Budapest a Wien; nenalezen nezávislý polský doklad konkrétního vystoupení Slobodné Európy.
+- Němčina: hledány varianty názvu a dotazy na koncerty/turné v Rakousku a Německu; nenalezen nezávislý dobový koncertní záznam.
+- Maďarština: hledány varianty „Slobodna Europa“ s výrazy „koncert“ a „turné“ a s geografickým kontextem Maďarska/Budapešti; nenalezen nezávislý relevantní výsledek.
+- Negativní výsledek neznamená, že kapela v těchto zemích nehrála; pouze nebyl nalezen ověřitelný záznam pro roky 1990–1991.
+
+### Změny v pracovních datech
+- Profil Slobodná Európa 000507 rozšířen o rané působení na české undergroundové scéně, ocenění Rock & Pop 1991, rozporné zprávy o prvním koncertu, rané pražské akce bez dat a přesnější rozlišení Ozi/Ďuro/Čunďo.
+- Diskografie „Pakáreň“ doplněna o hostující hudebníky a track-level bicí kredity.
+- Source JSON profilu rozšířen o R.U.M. zine, Bandzone, oficiální tracklist, Musicbase, Rockboard a Pohodu.
+- Eventy 000420, 000421 a 000422 doplněny o přímou Whiskyho vzpomínku a akademický údaj o Trnavě; event 000420 přejmenován na neutrální „Koncert“, protože nemá doložený oficiální název.
+- Nebyl založen žádný nový event ani venue: zdroje pro pražský Bunkr pod Stalinovým pomníkem a Štvanici neposkytují přesná data, a koncertní šňůra roku 1991 nemá dohledaný itinerář.
+- Counters ani indexy se neměnily; žádná nová ID nebyla přidělena. Produkční data nebyla dotčena.
+
+### Přesný další krok
+1. Hledat dobové programy/letáky a reportáže k pražské Lucerně „Akce Punk“, k akci pod Stalinovým pomníkem (Bunkr) a k pražské Štvanici; oddělit případné různé lucernské koncerty.
+2. Dohledat první vyprodaný bratislavský koncert (Whisky uvádí asi 800 návštěvníků), jeho datum, název akce a místo.
+3. Projít ročníky časopisu Rock & Pop 1990–1992 kvůli ocenění Objev roku, dobovým recenzím a konkrétním termínům koncertní šňůry.
+4. Najít přesný itinerář koncertů Slobodné Európy v letech 1990–1991, zejména české kluby a festivaly; nevytvářet eventy z obecných tvrzení o „velké šňůře“.
+5. U zahraničních zemí pokračovat až s novým konkrétním vodítkem; dosavadní negativní hledání neopakovat bez nové stopy.
