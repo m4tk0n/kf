@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "MCH Band – Nymburk",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální archiv MCH Bandu: 1987-10-20 – Koncert MCH Bandu v Kulturním domě Nymburk.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000165",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000081",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
