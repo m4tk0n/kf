@@ -439,3 +439,13 @@ Aktualizováno: 2026-12-04
 - Přidána místa Na Zahrádce (Stod), U Malátů (Týnec u Klatov), Šeříkovka (Plzeň), areál bývalého koupaliště (Tachov) a kulturní dům (Stříbro).
 - Stav pracovních dat po této dávce: **138 kapel/aktů, 46 míst, 92 akcí a 1 turné**. Čítač akcí pokračuje hodnotou 000093; ID 000072 je záměrně ponecháno jako mezera po odstranění duplicitního záznamu.
 - Produkční databáze nebyla dotčena.
+
+
+## Rozšíření sítě – 2017 až 2018
+
+- Zpracován další průchod archivem S.A.S. pro roky 2017–2018: 15 koncertních záznamů včetně akcí v Klatovech, Plzni, Nýřanech, Pňovanech, Týnci u Klatov, Staňkově a Holýšově.
+- Nově propojeny kapely Drtimosaz, Cela pro Klárku, Zatrest, Flaška visočini, Stone Leek (JP), Znouzectnost, Zaseklý stroje, Zreslej řetěs, Arogants, Rewizja (PL), Dildo Boyz, Emoce, Hakmak, Speichelbroiss (DE), VPV, Concrete a Diverze.
+- Přidána místa Kavárna KD Klatovy, fotbalové hřiště Pňovany, Sokolovna Staňkov a Bar 66 Holýšov.
+- Všechny nové koncerty mají obousměrné vazby kapely–akce a akce–místo; každá nová kapela má vlastní profil a zdroje. Neověřené údaje (např. přesná adresa nebo rok založení) zůstávají prázdné.
+- Stav pracovních dat: **155 kapel/aktů, 50 míst, 107 akcí a 1 turné**. Čítač akcí pokračuje hodnotou 000108.
+- Produkční databáze nebyla dotčena.
