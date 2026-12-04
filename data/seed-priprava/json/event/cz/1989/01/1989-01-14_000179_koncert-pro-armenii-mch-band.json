@@ -1,7 +1,7 @@
 {
   "type": "event",
   "id": "000179",
-  "title": "Koncert pro Arménii – MCH Band",
+  "title": "Koncert pro Arménii",
   "date": "1989-01-14",
   "start_date": "1989-01-14",
   "end_date": "1989-01-14",
@@ -17,8 +17,20 @@
   "price": null,
   "lineup": [
     {
+      "band_id": "000238",
+      "name": "Precedens",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
       "band_id": "000183",
       "name": "MCH Band",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000185",
+      "name": "Psí vojáci",
       "participation_status": "performed",
       "billing": null
     },
@@ -27,9 +39,33 @@
       "name": "Egypt",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": "000184",
+      "name": "Echt!",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000235",
+      "name": "Jasná páka",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000512",
+      "name": "Hudba Praha",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000239",
+      "name": "Jablkoň",
+      "participation_status": "performed",
+      "billing": null
     }
   ],
-  "lineup_note": "Dobová recenze v samizdatovém časopise Za 2 piva č. 63 uvádí Egypt v programu Koncertu pro Arménii dne 14. 1. 1989 ve Sportovní hale v Praze-Holešovicích. Oficiální archiv MCH Bandu nezávisle potvrzuje stejnou akci, datum a místo. Pořadí a konkrétní čas vystoupení Egyptu nejsou doloženy; line-up proto neuvádí billing.",
+  "lineup_note": "Dobový report „Zpráva dobrá“ v Za 2 piva č. 63 (1989) potvrzuje Koncert pro Arménii 14. 1. 1989 od 16:00 ve Sportovní hale v Praze-Holešovicích. Report obsahuje programový seznam a následnou podrobnou recenzi, z níž lze doložit skutečné vystoupení a přibližné pořadí řady účinkujících. V recenzi jsou výslovně popsána vystoupení Markýz John, Yetti, Dux, Žentour, Dr. Max, Ivan Hlas/Nahlas, Jablkoň, ČP 87, SLIS, Modrý efekt, Jižní pól, Krásné nové stroje, Panika, Nerez, Máma Bubo, MCH Band, Psí vojáci, Egypt, Echt!, Mišík s Nejezchlebou, Jasná páka, Hudba Praha a Precedens. Laura a její tygři podle recenze nevystoupili, přestože jsou v původním seznamu programu. Line-up v tomto záznamu zatím obsahuje pouze kapely, pro něž již existuje odpovídající profil v katalogu; další identifikované kapely budou doplněny po ověření identity a vytvoření profilů. Pořadí v poli lineup není kompletní billing.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -47,6 +83,10 @@
     {
       "url": "https://www.magazinuni.cz/literatura/eseje-literatura/mikolas-chadima-vzpomina/?event_id1=71325",
       "note": "Mikoláš Chadima ve vzpomínce potvrzuje Koncert pro Arménii v sobotu 14. ledna 1989 ve Sportovní hale Praha-Holešovice."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5",
+      "note": "Dobový report „Zpráva dobrá“: programový seznam na straně 5 a podrobná recenze skutečných vystoupení na následujících stranách. Recenze výslovně popisuje Egypt po Psích vojácích a před Echt!, a dále vystoupení dalších kapel; Laura a její tygři se omluvili a nevystoupili."
     }
   ]
 }
