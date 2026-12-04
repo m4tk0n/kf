@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Zborná 1985 – koncert několika skupin",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil HNF uvádí audio „Zborná 1985“ a výslovně píše, že jde o koncert několika skupin, mj. HNF.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000143",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
