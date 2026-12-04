@@ -826,3 +826,20 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Eventy `000275` (Žabčice) a `000276` (parník Praha) proto zůstávají na datu 19. 6. 1982. Údaj 18. 6. je zatím nepodložený a nebyl převzat do dat.
 - Doplněny zdroje a poznámky k chronologii. Fotoarchiv navíc potvrzuje sestavu MCH (Post Extempore) Bandu v Žabčicích: Mikoláš Chadima, Pavel Richter, Ivan Paulů, Luboš Fidler; hosté František Skála ml. a Miroslav Šimáček.
 - Ještě jsme se nedohodli jsou potvrzeni na festivalu v Žabčicích i na večerním parníku; jejich samostatný profil a ID zůstává otevřeným úkolem. Jejich účast se zatím nepromítá do lineup JSON, aby nevznikla vazba bez ověřené entity.
+
+
+## Rozšíření sítě – Ještě jsme se nedohodli a Bruntál 1982 (4. 12. 2026)
+
+### Ještě jsme se nedohodli (000234)
+- Doplněn samostatný profil brněnské alternativní/undergroundové kapely založené roku 1980. Zpracována historie, pseudonym Králíci, základní sestava, žánrové zařazení a diskografie.
+- Nově potvrzena účast na II. Valné hromadě 22. 5. 1982 v Brně (event 000274). Svědectví Mikoláše Chadimy citované iDNES výslovně jmenuje Ještě jsme se nedohodli a Odvážné bobříky; ČT Bigbít potvrzuje účast JJSN na Valné hromadě v roce 1982.
+- Doplněna potvrzená účast na festivalu v Žabčicích 19. 6. 1982 (event 000275) a na večerním parníku Jazzové sekce v Praze téhož dne (event 000276). Na parníku hráli před MCH Bandem; billing je nyní uveden jako JJSN 1, MCH Band 2.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2655-jeste-jsme-se-nedohodli/ ; https://www.memoryofnations.eu/cs/hromadka-petr-20250722 ; https://www.czechmusic.net/band.php?id=777-Jeste-jsme-se-nedohodli ; https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/ ; https://www.idnes.cz/brno/zpravy/brnenska-alternativa-kapely-ktere-hraly-proti-komunistickemu-rezimu.A100310_1348709_brno-zpravy_dmk
+
+### Jasná Páka (000235) a Bruntál
+- Založen profil pražské punkové/pub-rockové/new-wave kapely Jasná Páka (1981–1983), včetně ověřené historie, časového rámce a raných členů.
+- Přidán event 000279: MCH Band + Jasná Páka, Bruntál, 26. 6. 1982. Datum i společné vystoupení uvádí retrospektiva MCH Bandu v UNI. Konkrétní klub a pořadí účinkujících nejsou doloženy; venue_id a billing zůstávají null.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/1171-jasna-paka/ ; https://www.czechmusic.net/band.php?id=512-Jasna-paka ; https://www.magazinuni.cz/hudba/profily-hudba/fimfarum-mch-band-1981-1982/
+
+- Nově přidáno: 2 profily kapel (000234–000235), 1 event (000279), 3 source JSON. Aktualizovány eventy 000274–000276, index kapel J, roční index eventů 1982 a čítače. Nové hodnoty counters: band 235, venue 90, event 279, tour 1. Produkční import zůstává zakázán.
+- Další krok: dohledat úplný line-up a přesné místo Valné hromady 22. 5. 1982; prověřit Valnou hromadu 17. 12. 1982 (Třírychlostní Pepíček, Precedens, Jablkoň, MCH Band) včetně města a místa; dále hledat další datované koncerty Ještě jsme se nedohodli, Jasné Páky a MCH Bandu v roce 1982. Při výzkumu zachovat možnost více samostatných akcí jedné kapely v jediném dni.
