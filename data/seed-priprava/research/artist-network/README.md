@@ -208,3 +208,16 @@ Pokračovat po dvou předskakováních Zastávky Mileč s Bon Pari a přes člen
 
 ### Další přesné pokračování
 Ověřit Ball Bearing vs. Kuličkové ložisko a dohledat druhé veřejné vystoupení Kuličkového ložiska; následně prověřit Parazit, Náhradní díl, 158, Agent, Laser a Požár v pramenech z plzeňské scény. Paralelně rozvinout konkrétní koncertní síť Bon Pari 1983–1986, ale eventy vytvářet až po ověření dat a míst. Neopakovat obecné přehledy ČT a Punk.cz bez nového konkrétního pramene.
+
+
+## Bon Pari a příbramská nová vlna – rozšíření sítě (2026-12-05)
+
+- Rozvinuta větev Bon Pari 000612 o Colorit 000617 (předchůdce), Moped 000618, Společenství Bédy Foltýna 000619 a Gentianu 000620. Zapsány částečné/úplné profily a source dossiers. U Coloritu zůstává rozpor počátku 1977 vs. cca 1981; Společenství Bédy Foltýna má zatím jen doložené 2. místo Beat Salonu a přechod Jiřího Krova do Bon Pari. Gentiana je samostatná hardrocková/metalová identita; Luboš Zelner přešel k Bon Pari po zákazu vystupování Gentiany.
+- Založen event 000490 – Beat Salon, finále prosinec 1983: Moped 000618 první, Společenství Bédy Foltýna 000619 druhé, Bon Pari 000612 třetí. Přesný den, město, venue a další účastníci nejsou doloženi.
+- Založeno venue 000152 – Kulturní dům Gong, Praha 9, Sokolovská 969/191; a event 000489 – Koncert Bon Pari, 23. 10. 1984, Gong. Dobový seznam nahrávek v Informacích o Chartě 77 uvádí Bon Pari – Live/Nic moc, 23.10.84, Gong. GPS zůstává null.
+- Profil Bon Pari doplněn o personální vývoj 1983–1990 a katalog nahrávek: Demo 1984, Tenkrát na zábavě 1982–1986, Live 1985, Live 1986 (dva záznamy), Live/Nic moc 23. 10. 1984, Studio 1987, kompilace 1992 a album 1993. ProjektPunk eviduje 61 písní a opakované vazby skladba–nahrávka; podrobnosti v `bon-pari-1981-1990.md`.
+- Síť nyní zahrnuje nejméně 70 samostatně popsaných vztahů: historické identity a personální přechody, soutěžní pořadí, společné akce, místa, nahrávky, členy a 61 katalogizovaných skladeb. Nejsou započítávány odhadnuté koncerty. Tato větev není uzavřena a cíl 100 ověřených hran zůstává aktivní.
+- Counters: band 620, venue 152, event 490, tour 3. Produkční import neproveden.
+
+### Další přesné pokračování
+Rozvinout Moped přes Horizont, Motorové kolo, Gen, Tvůj problém, Pražský výběr/Výběr, Vitacit a Kreyson; nejprve ověřit, které profily už existují. U Bon Pari dohledat konkrétní termíny dvojkoncertů Na Chmelnici a další vystoupení 1984–1986 z dochovaných nahrávek a dobových pramenů. Poté pokračovat koncertními vazbami Gentiany a plzeňských kapel Šrot, Zkrat a Krach. Nepřidávat akce pouze podle názvu nahrávky bez dalšího potvrzení.
