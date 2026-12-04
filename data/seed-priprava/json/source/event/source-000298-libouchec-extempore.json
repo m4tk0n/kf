@@ -1,10 +1,10 @@
 {
   "type": "event",
-  "title": "Punková tancovačka Extempore",
-  "url": "https://www.nm.cz/ceske-muzeum-hudby/the-ex-extempore-members-play-the-city",
-  "domain": "nm.cz",
-  "reliability": "institutional",
-  "note": "Národní muzeum uvádí punkovou tancovačku Extempore v Libouchci v březnu 1979. Akademická práce cituje archiv bezpečnostních složek a popisuje následný zásah Veřejné bezpečnosti.",
+  "title": "Punková tancovačka Extempore – Libouchec",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Přesné datum 3. 3. 1979 a místo Restaurace Dům svobody potvrzuje oficiální archiv koncertů a fotoarchiv MCH Bandu; nezávisle je potvrzuje Jaroslav Riedel v UNI a Mikoláš Chadima v knize Alternativa I. Policejní zásah následoval po skončení koncertu proti návštěvníkům mimo sál; samotné vystoupení proběhlo bez incidentu.",
   "links": [
     {
       "entity_type": "event",
@@ -12,9 +12,20 @@
       "fields": [
         "title",
         "date",
-        "city",
+        "venue_id",
+        "venue_name",
         "lineup",
         "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000133",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
       ]
     },
     {
@@ -22,8 +33,6 @@
       "id": "000248",
       "fields": [
         "name",
-        "formed_year",
-        "genres",
         "description"
       ]
     }
