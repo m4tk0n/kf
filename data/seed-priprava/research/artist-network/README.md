@@ -1,6 +1,6 @@
 # Artist network – průběžný checkpoint
 
-Aktualizováno: 2026-12-04
+Aktualizováno: 2026-12-05
 
 ## Voknoviny 1988 – OCR č. 9 (2026-12-04)
 
