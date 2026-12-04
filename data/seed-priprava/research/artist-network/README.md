@@ -655,3 +655,14 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Propojení MCH Bandu s Buřinkami II rozšiřuje větev původního HNF koncertu v Žaláku, kde Buřinky II debutovaly jako předkapela HNF a Masomlejnu. Nejde o nový profil; Buřinky II již mají ID `000181`.
 - Čítač akcí po dávce: `202`. Čítače kapel a míst se neměnily (208 / 87). Produkční import zůstává vypnutý.
 - Další krok: zpracovat MCH Band 1990 z téhož oficiálního archivu, ověřit úplnou sestavu Buřinek II a další punkové účastníky akcí; potom rozšířit síť Šanov 1, Našrot, Závodnička 5 a kapel z HNF Rockfestů.
+
+
+## MCH Band – rozšíření koncertní sítě za rok 1990 (4. 12. 2026)
+
+- Doplněn chybějící koncert Festivalu Vlnobytí 27. 5. 1989 v Letním kině Olomouc jako event `000203` (archiv jej řadí mezi koncerty MCH Bandu, den po Žďáru nad Orlicí).
+- Zpracován koncertní archiv MCH Bandu pro rok 1990: eventy `000204`–`000250` (47 záznamů). Pokrývají Prahu, Sázavu, Náchod, Olomouc, Ostravu, Brno, Rakvice, Bratislavu, Čadcu, Žilinu, Českou Lípu, Třebíč, Budapešť, Ústí nad Labem, Strakonice, Berlín, Kroměříž, České Budějovice, Pardubice, Piešťany, Graz, Zvolen, Českou Skalici, Senec, Jilemnici, Příbram a Litvínov.
+- Z významných festivalových/veřejných akcí: Noc dlouhých srpů (Lucerna 25. 2.), Koncert pro Chartu 77 (Lucerna 18. 3.), Karot (Budapešť 22. 3.), 12. Pražské jazzové dny (KD Eden 15. 4.), Vlnobytí (Olomouc 26. 5.), Východočeský Woodstock (Rozkoš 29. 6.), Totalitní zóna (Praha 27. 10.), 1. Pražské rockové dny (Lucerna 13. 11.) a Support Copernicus (hokejová hala Slavie 8. 12.).
+- Každá akce má vlastní source JSON s odkazem na oficiální archiv a národní index: `indexe_cz_1990.json`, `indexe_sk_1990.json`, `indexe_hu_1990.json`, `indexe_de_1990.json` a `indexe_at_1990.json`. U neurčených sálů zůstává `venue_id` null.
+- Záměrně nebyly vytvořeny eventy pro tři hostování Mikoláše Chadimy s J. J. Neduhou a The Rock & Jokes Extempore Band (22. 6., 28. 6. a 15. 12. 1990), protože archiv je výslovně neoznačuje jako vystoupení MCH Bandu. Samostatná „Ex Extempore Chiefs Jam Session“ ve Vídni 8. 4. 1989 je také zatím mimo eventovou větev MCH Bandu.
+- Čítače po této dávce: kapely 208, místa 87, akce 250, turné 1. Produkční import zůstává vypnutý.
+- Další krok: ověřit, zda se na některých festivalech 1989–1990 potkali MCH Band a punkové kapely; doplnit společné line-upy pouze z plakátů, archivů nebo nezávislých svědectví. Poté rozšířit samostatné koncertní větve Buřinek II, Šanova 1 a účastníků HNF Rockfestů.
