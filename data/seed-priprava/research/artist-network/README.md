@@ -685,3 +685,17 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Tato větev navazuje na přímou společnou účast Šanova 1 a MCH Bandu na festivalu ve Wrocławi 5. 11. 1989 (`000178`).
 - Čítač akcí po dávce: 258. Produkční import zůstává vypnutý.
 - Další krok: hledat původní kazety, obaly, koncertní plakáty a archivní recenze, které zpřesní data a místa; následně se vrátit k HNF a Rockfestům 1987–1988.
+
+
+## Stojice – oprava identity a navazující venkovské akce 1987–1988 (4. 12. 2026)
+
+- Opraven chybný pracovní název kapely `Houpací kůň` na `Houpací křeslo` u profilu `000189` a v line-upu eventu `000141`. Rozhodující je souběh dobové recenze Voknovin s profilem zakladatele Luďka Pucholta v Paměti národa; Česká televize v profilu Záře navíc potvrzuje personální vazby Romana Horáka a Josky Vinaře na Houpací křeslo.
+- Ověřená vazba: Roman „Bob“ Horák působil v roce 1988 současně v Záři a Houpacím křesle i Hudebním hluchu; Joska Vinař v Záři a Houpacím křesle. Jde o doloženou personální síť, ne o domněnku založenou pouze na společném koncertu.
+- Česká televize potvrzuje historii Závodničky 5: Jihlava, vznik 1985, první koncert v Henčově, další koncerty ve Zborné a Pístově, program Krajkokraj (1986), vystoupení ve Služetíně (1987) a závěrečné vystoupení ve Stojicích v říjnu 1988. Event `000171` ve Stojicích je tedy nezávisle podpořen profilem kapely; přesný den a venue se nedoplňují.
+- Akademická práce o neoficiálních venkovských akcích popisuje další tři události po koncertu z počátku října 1987: polovinu února 1988, polovinu března 1988 a polovinu dubna 1988. Jejich line-upy jsou uvedeny v práci, ale obce a sály nejsou zveřejněny. Zatím se nezakládají eventy, dokud nebude ověřeno, zda jsou příslušné kapely a vazby v katalogu správně identifikované.
+- Line-up únor 1988: Nátěrová hmota, Prdlá máma, Boží bojovníci, Zdá se, že u Hyklů je dnes všechno v pořádku, Rozmazané děti, A-A POI (přepis názvu vyžaduje ověření), Tři sestry, TO, Mr. Shadow.
+- Line-up březen 1988: Viktor a spol., A-A POI, Tři sestry, Rozmazané děti.
+- Line-up duben 1988: Lucidum Interval, Zpupný potomek, Houpací křeslo, Všichni se dnes usmívají band, Zdá se, že u Hyklů je dnes všechno v pořádku, Rozmazané děti, Stará dobrá ruční práce, Boží bojovníci, Druhá verze, Nátěrová hmota.
+- Nezaměňovat Houpací křeslo s Houpacím koněm: aktuální dostupné důkazy ukazují, že v eventu `000141` šlo o Houpací křeslo. Starší označení Houpací kůň bylo chybným přepisem, nikoli potvrzeným samostatným projektem.
+- Zdroje této větve: Voknoviny 7/1988 (`https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf`), akademická práce o české nové vlně a politice přestavby 1986–1989 (`https://www.academia.edu/44448355/%C4%8Cesk%C3%A1_nov%C3%A1_vlna_v_rockov%C3%A9_hudb%C4%9B_a_politika_p%C5%99estavby_1986_1989`), ČT Bigbít – Závodnička 5 (`https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3978-zavodnicka-5/`), Naše žití (`https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2742-nase-ziti-visi-na-vlasku/`), Houpací křeslo – Luděk Pucholt (`https://www.pametnaroda.cz/cs/pucholt-ludek-0`) a ČT Bigbít – Záře (`https://www.ceskatelevize.cz/specialy/bigbit/kapely/2700-zare/`).
+- Další konkrétní krok: rozlišit identity kapel z únorové, březnové a dubnové akce, doplnit profily pouze z ověřených pramenů a následně vytvořit tři eventy s přesností data `1988-02-xx`, `1988-03-xx` a `1988-04-xx`. Poté sledovat koncertní historii nově identifikovaných kapel do konce roku 1990.
