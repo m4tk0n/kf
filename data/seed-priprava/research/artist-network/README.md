@@ -90,3 +90,16 @@ Ověřit totožnost Orchestru „busext“ vs. Bissext, vztah T.P.B. a Tátovy v
 
 ### Další přesné pokračování
 Prověřit neidentifikované kapely z oslavy nedaleko Jihlavy (Rozmazlené děti již existují jako 000200; BISEXT zatím není bezpečně identifikován), vztah „Šanov II“ k profilu Šanov 1, a polskou dataci Marchewky 1988. Neopakovat vytěžené články z Voknovin č. 9–11.
+
+
+## Voknoviny 1988 – OCR č. 10 (2026-12-04)
+
+- Zpracován sken VONS `voknoviny_10.pdf`; detailní poznámka: `voknoviny-1988-10-ocr.md`.
+- Založen event **000480 – Fotbalové utkání a koncert**, Mariánské Lázně, 13. 8. 1988. Voknoviny popisují fotbal a hudební program; Paměť národa potvrzuje Mariánské Lázně a archivní fotografie datuje utkání na 13. 8. 1988. Line-up: Duo Želva a Dumák **000592** a Underground Alkohol Band **000576** (v dobovém textu Skupina Antonína Blikače). „Mony a smích“ je jednorázový duet, nikoli nová kapela.
+- Založen event **000481 – Oslava v Rohli**, datace pouze rok **1987** odvozená z formulace „rok uplynul“ vůči doložené Oskavě 1986 (event 000174). Line-up: Rozmazlené děti **000200**, SMS / Smrt mladého sebevraha **000593** a Stará dobrá ruční práce **000229**. Přesný den a usedlost nejsou známy.
+- Založeny profily **000592 Duo Želva a Dumák** a **000593 SMS**; profil Vrozená vada **000588** doplněn o Nišovice a vznik v roce 1987 podle regionální retrospektivy. Profil Underground Alkohol Bandu **000576** rozšířen o vystoupení v Mariánských Lázních.
+- Reportáž „Pogo – pogo“ popisuje další akci na samotě Sokolník u Plas se Šanovem II, Divizí, Lanšbitem, Znouzectností a dalšími skupinami. Bez přesného data a identifikace lokality zatím event nevznikl.
+- Counters: band **593**, venue **148**, event **481**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Dohledat datum a přesnější lokaci akce na Sokolníku; ověřit SMS a Duo Želva a Dumák dalšími prameny; vyřešit identitu „Šanov II“ a pokračovat polskou větví Marchewka. Neopakovat vytěžené pasáže Voknovin č. 9–11.
