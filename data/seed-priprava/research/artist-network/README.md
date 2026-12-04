@@ -193,3 +193,18 @@ Rozvinout nejvýše tři hrany od nových kapel: ověřit další koncerty a ide
 
 ### Další větev
 Pokračovat po dvou předskakováních Zastávky Mileč s Bon Pari a přes členy Kuličkového ložiska; prozkoumat rané plzeňské skupiny Šrot, Zkrat, Krach a Petr Mach, dále příbramskou novou vlnu a její koncertní místa. Nezakládat akce s odhadnutými daty nebo místy.
+
+
+## Plzeňská první generace – rozšíření sítě (2026-12-05)
+
+- Rozšířena rešerše zdrojů k plzeňským kapelám první poloviny 80. let. ČT Bigbít uvádí Šrot, Kuličkové ložisko, Zkrat, Krach a Petr Mach; odborná studie Lucie Markové doplňuje počátky Ball Bearing/Kuličkového ložiska a vznik Petra Macha.
+- Založeny částečné profily: Šrot 000613, Zkrat 000614, Krach (Plzeň) 000615 a Petr Mach 000616. U Krachu je výslovně odlišena slovenská kapela Krach 000478. U Petra Macha zůstává rozpor ve vzniku: MEMO 2019/2 uvádí 1981, bakalářská práce Lucie Kročíty 1983; formed_year proto zůstává null.
+- U Šrotu je doložen rok 1979 a personální spojení Démou s Kuličkovým ložiskem. U Zkratu se rozcházejí žánrové popisy: ČT jej řadí mezi punkové skupiny, retrospektiva Punk.cz mezi plzeňské undergroundové party. Profil zachovává tuto nejistotu.
+- Důležitý otevřený rozpor identity: ZNC story popisuje Ball Bearing jako název později počeštěný na Kuličkové ložisko; studie MEMO 2019/2 naopak uvádí, že Ball Bearing předcházel a na jeho základě vznikla nová skupina Kuličkové ložisko. Stávající alias se proto nemá považovat za definitivně vyřešený; nutné ověřit dobové nahrávky, sestavy a vzpomínky.
+- ZNC story uvádí, že Kuličkové ložisko hrálo do roku 1985, ale veřejně vystoupilo pouze dvakrát; jeden koncert v zimě 1982 jako předkapela Atolů potvrzuje retrospektiva Punk.cz. Přesné datum a venue nejsou doloženy, event nevznikl. Zmíněný Parazit zůstává účinkujícím jednoho koncertu bez samostatného profilu, dokud nebude ověřena identita.
+- Bon Pari: ČT Bigbít rozšiřuje profil 000612 o účast ve finále Beat Salonu 1983 (3. místo), koncerty 1983–1984 v pražských klubech Na Chmelnici a Gong i po republice, změnu sestavy a sporadickou činnost od cca 1987. Konkrétní data klubových koncertů nejsou doložena, nové eventy ani venue nebyly vytvořeny.
+- Zastávka Mileč: ČT Bigbít a ZNC story potvrzují dva koncerty jako předkapela Bon Pari, nahrávání hodinové kazety ve zkušebně Bon Pari a přejmenování na M.P. provo před posledním vystoupením v září 1984. M.P. provo je vedeno jako dočasné označení, nikoli nová kapela.
+- Založeny source dossiers a indexy pro profily 000613–000616; counters: band 616, venue 151, event 488, tour 3. Žádné datum ani místo koncertu nebylo domyšleno. Produkční import neproveden.
+
+### Další přesné pokračování
+Ověřit Ball Bearing vs. Kuličkové ložisko a dohledat druhé veřejné vystoupení Kuličkového ložiska; následně prověřit Parazit, Náhradní díl, 158, Agent, Laser a Požár v pramenech z plzeňské scény. Paralelně rozvinout konkrétní koncertní síť Bon Pari 1983–1986, ale eventy vytvářet až po ověření dat a míst. Neopakovat obecné přehledy ČT a Punk.cz bez nového konkrétního pramene.
