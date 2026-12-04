@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "id": "000001",
+  "title": "Example Tour Stop",
+  "date": "2022-10-30",
+  "start_date": "2022-10-30",
+  "end_date": "2022-10-30",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "000000",
+  "venue_name": "Example Club",
+  "tour_id": "000000",
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000000",
+      "name": "Example Band",
+      "participation_status": "performed",
+      "billing": 1
+    }
+  ],
+  "lineup_note": "Ukázková zastávka fiktivního turné.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://example.org/events/example-tour-stop",
+      "note": "Fiktivní zdroj uvedený pouze jako ukázka struktury."
+    }
+  ]
+}
