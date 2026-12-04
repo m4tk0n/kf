@@ -4,7 +4,7 @@
   "url": "https://www.mchband.cz/archiv_koncerty.html",
   "domain": "mchband.cz",
   "reliability": "secondary",
-  "note": "Oficiální archiv MCH Bandu: 11. 4. 1988 – koncert s Encore+Grande (F, NL), Klub Remont, Warszawa.",
+  "note": "Oficiální archiv MCH Bandu: 11. 4. 1988 – koncert s Encore+Grande (F, NL), Klub Remont, Warszawa. Foreign-language cross-check: Musicbase (English) describes a secret April 1988 Warsaw performance with Encore Plus Grande. This supports the event's foreign-country connection and collaboration; the exact date 11 April and Klub Remont are still grounded in the band's concert archive. A Czech contemporary fanzine scan in Voknoviny 08/1988 also reports that posters for a recent MCH Band performance were still visible at Klub Remont, but it is not a Polish-language source.",
   "links": [
     {
       "entity_type": "event",
@@ -42,6 +42,17 @@
         "name",
         "country",
         "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000154",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
       ]
     }
   ]
