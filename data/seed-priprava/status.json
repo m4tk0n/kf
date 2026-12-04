@@ -5,10 +5,10 @@
   "completed": {
     "bands": 208,
     "venues": 87,
-    "events": 178,
+    "events": 202,
     "tours": 1
   },
-  "open": "Pokračovat v HNF síti přes potvrzené koncerty a účastníky: rozšířit Rockfest 1987, Rockfest 1988, Stojice 3. 10. 1987 a ostravskou derniéru 11. 12. 1988; dále ověřovat HNF nahrávky/live místa a rozvíjet MCH Band–Šanov 1 přes koncerty 1989–1990. Otevřený rozpor: MCH archiv uvádí pro 3. 10. 1987 Heřmanův Městec, zatímco další zdroje uvádějí Stojice; zatím se neoddělují jako dvě akce.",
+  "open": "Pokračovat přes MCH Band 1990 (oficiální archiv), dohledat přesný line-up druhého koncertu Buřinek II v Dolní Lhotě na jaře 1989, rozvíjet další koncerty Šanova 1 a Buřinek II, a vrátit se k Rockfestům 1987/1988 a HNF stopám. U nových kapel cílit až 1 000 ověřených hran; bez vymýšlení a bez produkčního importu.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -44,6 +44,8 @@
     "Oprava čítačové kolize: při ukládání MCH Band – Trenčín 5. 9. 1987 byl nejprve omylem použit event ID 000169, které již patřilo jiné akci; chybný soubor a index byly odstraněny a koncert byl správně zapsán jako event 000177. Křižánky dostaly venue ID 000087, protože 000085 a 000086 již byla obsazena. Čítače jsou ověřeny na band 208, venue 87, event 178.",
     "Upřesněna lokalita MCH Band – soukromá akce Jazzové sekce 11. 7. 1987: Křižánky na Českomoravské vrchovině; přidáno místo 000087 a vazba event 000162 → venue 000087.",
     "Přidán MCH Band – Trenčín 5. 9. 1987 jako event 000177; zdroj uvádí datum a město, konkrétní klub není znám.",
-    "Přidán event 000178: Festival Niezależnej Kultury Czeskiej i Słowackiej, Wrocław 5. 11. 1989, společné vystoupení MCH Bandu a Šanova 1. Přímá punková vazba rozšiřuje větev k již existujícímu profilu Šanov 1 (000046)."
+    "Přidán event 000178: Festival Niezależnej Kultury Czeskiej i Słowackiej, Wrocław 5. 11. 1989, společné vystoupení MCH Bandu a Šanova 1. Přímá punková vazba rozšiřuje větev k již existujícímu profilu Šanov 1 (000046).",
+    "Přidáno 24 dalších koncertních/festivalových záznamů MCH Bandu za rok 1989 (event IDs 000179–000202, včetně koncertů v Praze, Olomouci, Brně, Kopřivnici, Valašském Meziříčí, Litvínově, Boskovicích, Litoměřicích, Bratislavě, Kolíně, Plzni, Wrocławi a Kodani). Každý záznam má samostatný source JSON a je zařazen do národního/ročního indexu.",
+    "Event 000185 (Open Air Festival, Dolní Lhota, 3. 6. 1989) má možnou vazbu na Buřinky II: ČT uvádí jejich druhý koncert na jaře 1989 v Dolní Lhotě společně s MCH Bandem, ale přesný den nepotvrzuje. Účast Buřinek II proto zůstává výslovně ne zcela potvrzená."
   ]
 }
