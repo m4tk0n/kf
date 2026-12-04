@@ -1043,3 +1043,12 @@ Zdroje v cizích jazycích:
 - Výzkum Jarocin ’88: polský deník *Echo Dnia*, č. 151 (3919), 4. 8. 1988, str. 1, potvrzuje 12 zahraničních skupin, mj. z Československa, Nizozemska, Švédska a SSSR: https://sbc.wbp.kielce.pl/Content/41680/PDF/Echo_Dnia_1988_nr_151ocr.pdf#page=1. Jména skupin v tomto článku uvedena nejsou; nepřidávat neidentifikované kapely.
 - Další konkrétní krok: identifikovat Tojo, Septenaber Kain a Triptycli přes polské dobové články, plakáty a zdroje zemí původu; následně dohledat konkrétní zahraniční účastníky Jarocinu 1988 a pokračovat po doložených vazbách.
 - Jazykové hledání: polština, japonština, angličtina. Negativní výsledek: zatím nebyl nalezen nezávislý zdroj, který by bezpečně identifikoval kapely Tojo a Septenaber Kain; neznamená to, že pramen neexistuje.
+
+
+### Stalin – další ověřené mezinárodní vazby a otevřené stopy
+
+- Oficiální japonský profil Michira Enda https://apia-net.com/michiro/profile.html výslovně uvádí pro rok 1990 koncerty v klubech ve východním a západním Berlíně a vystoupení na polském rockovém festivalu. Potvrzuje tak širší východoevropskou koncertní větev skupiny Stalin, ale bez konkrétních berlínských klubů a přesných dat.
+- Oficiální profil vydavatelství Teichiku https://www.teichiku.co.jp/artist/michiro/profile/profile.html potvrzuje, že Stalin vznikli v roce 1989 a absolvovali východoevropské turné.
+- Polský přehled Dezerteru uvádí koncertní výměnu: Dezerter odjel v červnu 1990 na pozvání Michira Enda do Japonska a se Stalin vystoupil v Kawasaki (dvakrát), Nagoyi a Osace; následně manažer Dezerteru pozval Stalin do Jarocinu. Zatím jde o sekundární zdroj, proto nejsou zakládány samostatné japonské eventy bez primárního koncertního itineráře: https://en.wikipedia.org/wiki/Dezerter ; paralelní databázový záznam: https://database.unearthingthemusic.eu/Dezerter.
+- Japonský osobní profil APIA potvrzuje obecně Berlín a polský festival, nikoli konkrétní berlínské venue. Další krok je dohledat archivní itinerář záznamu „Saigo no Akai Natsu / Stalin Call in East Europe“ a ověřit, zda existují datované koncertní položky pro Berlín, Jarocin a další zastávky.
+- Cílené hledání v polštině, japonštině a angličtině pro přesné přepisy „Tojo“, „Septenaber Kain“ a „Triptycli“ zatím nepřineslo nezávislou identifikaci prvních dvou skupin ani ověření belgické kapely nad rámec dobové reportáže. Nezakládat profily, dokud nebude ověřena jejich identita a původ.
