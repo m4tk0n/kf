@@ -1603,3 +1603,10 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 - Přidány profily Einstürzende Neubauten (000462), COP (000463), Allegro (000464) a Prototyp (000465).
 - Attack č. 1/1988 přetiskuje část italského soudního dokumentu k veřejnému koncertu v Arezzu 27. 11. 1982. Založeny profily Stalag 17 (000466, Bologna) a Anna Falkss (000467, Bologna) a event 000410 Arezzo. OCR zápis „Sanna Falkss“ byl ověřen jako chybný přepis správného názvu Anna Falkss.
 - V Attacku č. 1 jsou dále identifikovány další větve k dopracování: polské festivaly Jarocin 1987 a Róbrege 1987, kompilace Bullshit Two, historie bratislavského punku převzatá z In Flagranti (březen 1987), rozhovor s HNF a zprávy o represích včetně Služetína. Tyto části zůstávají otevřené; profily se budou doplňovat bez vytváření neověřených koncertních vazeb.
+
+
+## Rozlišení stejnojmenných kapel Selfish (4. 12. 2026)
+
+- Potvrzeny dvě odlišné kapely: finský Selfish z Turku (ID 000313; vznik 1989, crust/hardcore) a český Selfish z Tuchlovic (nový profil ID 000468; vznik 1997, pop-punk).
+- Koncert v Dolní Lutyni 19. 7. 1993 patří finskému Selfish (000313), nikoli české skupině, která vznikla až v roce 1997. Česká skupina byla založena samostatně v CZ/S indexu a má vlastní zdrojový záznam.
+- Závazné pravidlo pro další výzkum: názvy kapel nejsou identifikátory. Při shodném názvu se nejprve porovnává země, město, období, žánr, členové, diskografie a koncertní trasa; bez průkazné shody se zakládají oddělené identity. Nejasný účinkující zůstává bez přiřazeného band_id.
