@@ -1,0 +1,45 @@
+{
+  "type": "venue",
+  "title": "Mladá Garda – Bratislava",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "high",
+  "note": "Archiv Zóny A uvádí Mladou Gardu jako místo Rockového kolotoče 11. 4. 1987. Adresa Račianska 103 je ověřena registrem moderní architektury a oficiálním webem studentského domova. Konkrétní sál nebo místnost není určena.",
+  "sources": [
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Rockový kolotoč, 11. 4. 1987, Mladá Garda, účast HNF a Masomlejn."
+    },
+    {
+      "url": "https://register-architektury.sk/sk/objekt/259-internat-mlada-garda",
+      "note": "Historický areál, adresa a architekt."
+    },
+    {
+      "url": "https://garda.sk/",
+      "note": "Současný oficiální název a adresa."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000128",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000429",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
