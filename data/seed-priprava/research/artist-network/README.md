@@ -766,3 +766,28 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - **Našrot se k roku 1985 nepřiřazuje.** Kapela vznikla až v březnu 1988. Její koncert ve Zborné je doložen v září 1988 s Helmutovou stříkačkou a Závodničkou 5 (existující event 000172); nejde o stejnou akci.
 - Zdroje: ČT HNF https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; ČT regionální článek https://www.ceskatelevize.cz/specialy/bigbit/vyhledavani/nova/clanky/224-ceskomoravska-vysocina-moravska-cast/ ; Scriptum katalog Lysohlavu https://scriptum.cz/cs/periodika/obsah ; oficiální historie Našrotu https://www.nasrot.cz/page/historie-1988-1992/s43.aspx .
 - Nový stav po změně: 233 kapel, 90 míst, 271 akcí, 1 turné. Counters.event zůstává 272, protože byl aktualizován existující event 000143. Produkční import zůstává zakázán.
+
+
+## Pokračování HNF – koncert „10 let punku“ a upřesnění Zborné
+
+### Zborná 1985 – potvrzení data
+- Event **000143** zůstává jediným záznamem akce.
+- Rozhovor s Petrem Štěpánem na iDNES výslovně uvádí, že HNF měli premiéru **2. 11. 1985 na přehlídce punkových skupin ve Zborné**: https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv
+- ČT Bigbít nezávisle uvádí první koncerty HNF v listopadu 1985 a dochovaný záznam „Zborná 1985“ s několika skupinami včetně HNF.
+- Konkrétní Hostinec U Lípy je v eventu zachován podle dodaného výzkumného podkladu; citovaný text iDNES potvrzuje Zbornou a datum, ale hostinec nejmenuje.
+- Závodnička 5: ČT uvádí několik jejích koncertů ve Zborné bez přesných dat. Není potvrzeno, že hrála právě 2. 11. 1985.
+- Čerstvě natřeno: ČT uvádí koncertní premiéru programu „Opaky“ na jaře 1986 v Pístově a premiéru dalšího programu později ve Zborné. Účast na akci HNF v listopadu 1985 není doložena.
+- Našrot: chronologicky vyloučen, vznikl až v roce 1988. Jeho koncert ve Zborné v září 1988 je samostatný event 000172.
+
+### HNF – „10 let punku“, 4. 10. 1986
+- Přidán event **000273**: akce „10 let punku“, 4. 10. 1986. HNF jsou potvrzeným účinkujícím; podle kapelního historického textu zde naposledy uvedli program „Válka“.
+- Město a sál zůstávají null, protože dostupný text místa nejmenuje.
+- Z koncertu vznikly dva patnáctiminutové filmy, diapozitivy a fotografie. Závodnička 5 pomáhala s filmovou dokumentací; není výslovně uvedena jako účinkující, proto není součástí line-upu. Tím je doložena další spolupráce HNF ↔ Závodnička 5.
+- Premiéru programu „Obyčejní hrdinové“ kapelní text klade do března 1987; následovala koncertní šňůra v Bratislavě, Brně, Praze, Jihlavě a Znojmě. Přesná data a místa těchto koncertů zatím nejsou v tomto zdroji.
+- Zdroje:
+  - https://www.punk.cz/index.asp?menu=3&record=10272
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/
+  - https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/3979-cerstve-natreno/
+- Další konkrétní větev: dohledat místo akce „10 let punku“, reportáž v Punk Maglajzu č. 5 a jednotlivé koncerty HNF po premiéře „Obyčejných hrdinů“ v březnu 1987. Nezakládat akce pouze z obecných výčtů měst.
+- Stav po dávce: 233 kapel, 90 míst, 272 akcí, 1 turné. Counters.event=273 je poslední přidělené ID; rozdíl je dán dříve vyřazenými/nepoužitými ID. Produkční import zůstává vypnutý.
