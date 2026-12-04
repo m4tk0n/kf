@@ -1,0 +1,58 @@
+{
+  "type": "event",
+  "id": "000136",
+  "title": "T.B.N. + S.A.S. + Bijolit",
+  "date": "2023-01-27",
+  "start_date": "2023-01-27",
+  "end_date": "2023-01-27",
+  "country": "CZ",
+  "city": "Přeštice",
+  "venue_id": "000065",
+  "venue_name": "Stodola Music Club & Bowling",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "20:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000107",
+      "name": "T.B.N.",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000013",
+      "name": "Bijolit",
+      "participation_status": "performed",
+      "billing": 3
+    }
+  ],
+  "lineup_note": "Archiv Plzeňské hudby uvádí pořadí Bijolit, S.A.S., T.B.N.; report z akce potvrzuje vystoupení všech tří kapel. Pořadí billing zde zachováno podle primárního koncertního archivu.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, line-up, místo a začátek 20:00."
+    },
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=1727",
+      "note": "Archiv Stodoly nezávisle potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://ludek.blovsky.cz/prasata-v-presticich-punkovy-koncert-ve-stodole-27-1-2023",
+      "note": "Report potvrzuje, že skutečně vystoupily T.B.N., S.A.S. a Bijolit."
+    }
+  ]
+}
