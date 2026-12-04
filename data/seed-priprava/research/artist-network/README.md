@@ -247,3 +247,13 @@ Dohledat dobové programy a úplné line-upy Rockových maratónů 1984/1985 a R
 
 ### Další přesné pokračování
 Dohledat dobové programy a úplné line-upy Rockových maratónů 1984/1985 a Rockfestu 1986; poté pokračovat koncertní chronologií Mopedu 1986–1989. Neopakovat již zapsané koncerty Tetín 22. 9. 1984 a Liberec leden/březen 1985.
+
+
+## Jazzový klub Mariánské Údolí – Moped a Omnibus (2026-12-05)
+
+- Založen event **000497 – Koncert Mopedu a Omnibusu**, 15. 6. 1985, Jazzový klub Mariánské Údolí. Archiv zakladatele klubu uvádí Moped i Omnibus samostatně pod stejným datem a místem; pořadí není doloženo.
+- Založeno venue **000153 – Jazzový klub Mariánské Údolí**. Diplomová práce Moniky Sukové potvrzuje klub při podniku Moravia a jeho zřizovatele; přesná adresa a sál zůstávají neznámé, GPS null.
+- Omnibus **000293** již existoval, byl pouze propojen s eventem. Aktualizovány profily Mopedu a Omnibusu, eventový a venue index, source dossier. Counters: band 637, venue **153**, event **497**, tour 3. Produkční import neproveden.
+
+### Další přesné pokračování
+Procházet archiv Jazzklubu Mariánské Údolí po jednotlivých datech 1983–1987 a doplnit další doložené koncerty, účinkující a vztahy. Ověřit přesnou polohu sálu ROH Moravia bez odhadování adresy.
