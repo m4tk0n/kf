@@ -1,14 +1,95 @@
 {
   "type": "band",
-  "title": "Slobodná Európa – počátky a první sestava",
+  "title": "Slobodná Európa – počátky, koncerty 1990 a debut Pakáreň",
   "url": "https://www.slobodnaeuropa.sk/biografia/",
   "domain": "slobodnaeuropa.sk",
   "reliability": "primary",
-  "note": "Oficiální biografie kapely. Potvrzuje vznik koncem roku 1989, první koncertní činnost od února 1990, zakládající sestavu a vazby na Zónu A, Extip a Kosa z nosa.",
+  "note": "Oficiální biografie, koncertní archiv Zóny A, rozhovor Whiskyho pro Denník N a katalogy dobových nahrávek. První koncert zůstává otevřený kvůli rozporu mezi únorovými záznamy Zóny A a vzpomínkou na Lucernu 19. 4. 1990.",
   "links": [
-    {"entity_type": "band", "id": "000507", "fields": ["name", "country", "city", "formed_year", "genres", "description", "discography"]},
-    {"entity_type": "band", "id": "000056", "fields": ["name", "description"]},
-    {"entity_type": "band", "id": "000508", "fields": ["name", "description"]},
-    {"entity_type": "band", "id": "000475", "fields": ["name", "description"]}
+    {
+      "entity_type": "band",
+      "id": "000507",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000056",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000508",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000475",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000509",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000420",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000421",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000422",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000423",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
   ]
 }
