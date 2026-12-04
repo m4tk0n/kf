@@ -4,7 +4,7 @@
   "url": "https://www.mchband.cz/archiv_koncerty.html",
   "domain": "mchband.cz",
   "reliability": "primary",
-  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-05-14 – Přehlídka rockových skupin – MCH Band; místo: Velký sál Lucerny.",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-05-14 – Přehlídka rockových skupin – MCH Band; místo: Velký sál Lucerny. Doplněna vazba na Orlík 000602 podle jeho koncertní kroniky: Lucerna 14. 5. 1989, setlist doložen.",
   "links": [
     {
       "entity_type": "event",
@@ -25,6 +25,20 @@
         "name",
         "concert_history"
       ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000602",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://orlik198891.estranky.cz/clanky/koncerty/prvni-koncerty.html",
+      "note": "Orlík: Lucerna 14. 5. 1989."
     }
   ]
 }
