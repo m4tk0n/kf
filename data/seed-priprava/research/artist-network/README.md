@@ -2989,3 +2989,19 @@ Další krok:
 3. Dále rozvíjet větve DG 307, PPU, Umělá hmota a dalších doložených skupin podle ověřených koncertních a personálních vazeb; nezaměňovat studia, přehrávky a koncerty.
 4. Pokračovat v německé a polské rešerši u každé nové historické větve; bez ověřitelného pramene nepřidávat spekulativní vazby.
 5. Produkční import zůstává zakázán.
+
+
+### Klukovice – koncert Plastic People, 20. 12. 1975
+
+- Přidán event **000461 – Koncert Plastic People**, Klukovice, **20. 12. 1975**. Účinkující: **The Plastic People of the Universe 000258**.
+- Oficiální historie PPU uvádí, že na koncertě měly premiéru skladby *Ach to státu hanobení*, *Píseň brance*, *Apokalyptickej pták* a *Eliášův oheň*. Oficiální diskografie nezávisle potvrzuje živý záznam skladby *Mír* z Klukovic téhož dne.
+- Přesný objekt v Klukovicích není v použitých pramenech pojmenován. Nezaměňovat automaticky s restaurací Na Zavadilce z koncertů roku 1973; venue zůstává null. DG 307 není doloženo jako účinkující.
+- Zahraniční rešerše v němčině a polštině nepřinesla nezávislý místní pramen ani přesnější identifikaci místa.
+- Counters: band **569**, venue **144**, event **461**, tour **3**. Produkční import neproveden.
+
+### Přesné pokračování
+1. Vytěžit **II. festival druhé kultury v Bojanovicích, 21. 2. 1976** z kronik PPU, dobových dokumentů, samizdatu a archivních svědectví. Rozlišit skutečně vystupující, hosty, písničkáře a pouze plánované účastníky.
+2. Prověřit úplné koncertní a personální vazby kapel The New Old Teenagers, Umělá hmota 2, Umělá hmota 3, Sanhedrin, Doktor Prostěradlo Band, Bílé světlo a The Hever And Vazelína.
+3. Dále chronologicky pokračovat třetím festivalem druhé kultury na Hrádečku 1. 10. 1977 a souvisejícími soukromými koncerty.
+4. Pokračovat v zahraniční rešerši v němčině a polštině; neověřené místo ani line-up nedoplňovat odhadem.
+5. Produkční import zůstává zakázán.
