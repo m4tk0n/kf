@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Fotbalové utkání a koncert",
+  "reliability": "primary",
+  "note": "Voknoviny 1988, reportáž „Fotbal nikoliv bez alkoholu“, popisuje fotbalové utkání a navazující hudební program. Datum 13. 8. 1988 a identitu setkání v Mariánských Lázních potvrzuje také popisek archivních fotografií Vladimíra Svobody v Paměti národa. Reportér před prvními tóny odjel, proto popis koncertních setů přebírá z druhé ruky. Vystoupilo Duo Želva a Dumák a Skupina Antonína Blikače, což je podle Voknovin 9/1988 alias Underground Alkohol Bandu 000576. „Mony a smích“ byl jednorázový duet tanečníka Monyho a Franty, nikoli zatím doložená samostatná kapela. Místo fotbalového utkání ani přesná koncertní venue nejsou určeny; zmíněná kubánská terasa je pouze místo závěru odpoledne.",
+  "sources": [
+    {
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=7",
+      "note": "Voknoviny 1988, reportáž „Fotbal nikoliv bez alkoholu“, popisuje fotbalové utkání a navazující hudební program. Datum 13. 8. 1988 a identitu setkání v Mariánských Lázních potvrzuje také popisek archivních fotografií Vladimíra Svobody v Paměti národa. Reportér před prvními tóny odjel, proto popis koncertních setů přebírá z druhé ruky. Vystoupilo Duo Želva a Dumák a Skupina Antonína Blikače, což je podle Voknovin 9/1988 alias Underground Alkohol Bandu 000576. „Mony a smích“ byl jednorázový duet tanečníka Monyho a Franty, nikoli zatím doložená samostatná kapela. Místo fotbalového utkání ani přesná koncertní venue nejsou určeny; zmíněná kubánská terasa je pouze místo závěru odpoledne."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000480",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000592",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000576",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
