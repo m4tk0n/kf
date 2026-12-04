@@ -1743,3 +1743,14 @@ Po doplnění je v pracovním seznamu 25 konkrétních koncertních položek (23
 - Rejstřík zachycuje bibliografické údaje, doložené vazby na kapely/akce, archivní rozcestníky a stav ověření. Není katalogem jednotlivých čísel a nezakládá nové kapelní, koncertní ani místní entity.
 - U záznamů označených jako `provisional` je nutné doplnit přímé bibliografické nebo dobové zdroje. Obecný archivní rozcestník není považován za přímý důkaz konkrétního údaje.
 - Zatím nebyly vytvořeny nové koncerty ani importována data do produkce. Další krok ve fanzinové větvi: dohledat přesné archivní URL a bibliografické údaje jednotlivých titulů/čísel, poté z jejich obsahu vytěžit pouze konkrétně doložené kapelní a koncertní vazby.
+
+
+## Rozšíření rejstříku samizdatů a fanzinů
+
+- Rejstřík `data/seed-priprava/json/index/indexf.json` byl rozšířen na 22 záznamů.
+- Nově archivně doložené tituly: Vokno, Lysohlav, Host, Box a Jednou nohou / Revolver Revue. Doplněny také Punk Maglajz a Punk Šrot podle katalogu výstavy Vzdor; u Punk Maglajzu zůstává přesné datování a redakční vazba na HNF k dalšímu ověření.
+- Vokno: Scriptum eviduje vydávání od roku 1979 do roku 1989, včetně čísel a jejich dat. Voknoviny jsou samostatná příloha od roku 1987 a mají vlastní archivní záznam.
+- Oprava: Kontra není doložen jako samostatný punk/HC fanzin od roku 1989. Jde o nástupnický titul Voknovin, přechod proběhl v roce 1990; A-Kontra se vyprofilovala později. Kontra proto nebyla přidána jako samostatný titul v tomto kroku.
+- Škoda 120, Píča, O.K. 88, Křik, Hlína a Splašky jsou zatím vedeny pouze jako neověřené rešeršní tipy. Jejich údaje se nesmějí používat jako potvrzená fakta ani jako podklad pro nové entity.
+- Jazzbulletiny / Situační zprávy jsou evidovány předběžně jako soubor tiskovin Jazzové sekce; konkrétní řady a bibliografické záznamy je nutné rozlišit.
+- Další postup: dohledat primární čísla a přesné bibliografické záznamy u předběžných a neověřených titulů; teprve poté vytěžovat konkrétní kapely, koncerty a místa. Bez odhadování utajených míst a bez produkčního importu.
