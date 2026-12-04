@@ -1,0 +1,39 @@
+{
+  "type": "venue",
+  "title": "Parník Vltava – Praha",
+  "url": "https://www.prague-boats.cz/cs/parnik-vltava/",
+  "domain": "prague-boats.cz",
+  "reliability": "high",
+  "note": "Historický kolesový parník Vltava, spuštěný na vodu roku 1940; v polovině 80. let pravidelně plul z Prahy pod Slapy. Voknoviny 11/1988 dokládají jeho využití pro nezávislé hudební setkání 30. 9. 1988.",
+  "sources": [
+    {
+      "url": "https://www.paroplavba.cz/historie-paroplavby/kniha/parniky-postavene-cpsl",
+      "note": "Historie pražské paroplavby: Vltava byla v polovině 80. let v provozu na pravidelné trase z Prahy pod Slapy."
+    },
+    {
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_11.pdf#page=7",
+      "note": "Voknoviny 11/1988: koncert Vokno na Vltavě 30. 9. 1988 na parníku stejného jména."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000148",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000476",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
