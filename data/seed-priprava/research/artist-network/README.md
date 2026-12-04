@@ -137,3 +137,17 @@ Rozvíjet nově připojené kapely přes jejich další doložené koncerty a vz
 - Neznámá kladenská skupina a kapela vedená Bumbrlíkem ze Sokolova zůstávají bez identity.
 - Místo **000149 – Sokolka u Plas** slouží oběma akcím; adresa a GPS zůstávají neznámé. V roce 1989 zde proběhla také Sokolka II – Světu knír, zatím pouze doložená jako samostatný festival bez přesného data.
 - Counters: band **600**, venue **149**, event **483**, tour **3**. Produkční import neproveden. Detailní poznámka: `voknoviny-1988-10-ocr.md`.
+
+
+## Live in Bzenec – 29. 6. 1991 (2026-12-04)
+
+- Identifikována druhá, známější bzenecká festivalová akce: **Live in Bzenec**, 29. 6. 1991. Datum a základní line-up potvrzuje diplomová práce Univerzity Karlovy; rozhovor s účastníkem Jindrou Kettnerem potvrzuje datum a účast Braníku.
+- Založen event **000484 – Live in Bzenec**, Bzenec, 29. 6. 1991. Přesný areál/venue se nepodařilo spolehlivě určit; venue_id zůstává null, místo nebylo vymyšleno.
+- Potvrzený line-up: **Krátký proces 000601**, **Orlík 000602**, **Hubert Macháně 000043**, **Tři sestry 000223**, **Braník 000603**, **My-Lai 000604**, **Valašská liga 000605**, **Jen žádnou paniku 000606**. Nově vytvořené profily jsou záměrně částečné tam, kde chybí biografické údaje.
+- Jindra Kettner používá pro dívčí skupinu označení AntiPanika; retrospektivní přehled koncertů Orlíku ji popisuje jako dřívější název Jen žádnou paniku. U profilu 000606 jsou proto obě varianty vedeny jako aliasy.
+- Kettner nejistě vzpomíná také na Buldoga a další slovenskou skupinu; protože si není jistý, nejsou přidány do potvrzeného line-upu ani jako profily. Účastník Martin Korec upozorňuje, že červnová akce byla druhým bzeneckým festivalem; první měl proběhnout na jaře 1991, ale jeho datum, průběh a line-up zůstávají otevřené.
+- Kontext festivalu byl politicky a subkulturně konfliktní; zdroje popisují střety mezi částí skinheadského publika a punkery. Záznam zachycuje historickou událost, nikoli endorsement ideologií účinkujících.
+- Aktualizovány profily Tří sester a Huberta Macháně, indexy CZ/SK kapel, roční index 1991 a source JSON. Counters: band **606**, venue **149**, event **484**, tour **3**. Produkční import neproveden.
+
+### Další postup
+Dohledat přesný areál a dokumentární záznam Live in Bzenec; prověřit první jarní festival v Bzenci 1991 odděleně, aby nedošlo ke sloučení dvou akcí. Poté pokračovat koncertními vazbami nových profilů Orlík, Braník, Krátký proces, My-Lai, Valašská liga a Jen žádnou paniku.
