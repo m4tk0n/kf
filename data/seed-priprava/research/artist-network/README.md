@@ -59,7 +59,7 @@ Ověřit, zda nahrávka Suicidal Commando z Opatova 1988 pochází z festivalu 1
 
 - Založeny eventy **000471** (5. 9. 1987, I. Historický hodokvas), **000472** (29. 9. 1987, Znouzectnost + O.P.M.) a **000470** (II. Historický hodokvas, září 1988). Všechny v existujícím venue **000016 – Pod kopcem**.
 - U eventu 000470 je rozpor v dataci: oficiální ZNC archiv uvádí 19. 9. 1988, diplomová práce a ZNC story 10. 9. 1988. Datum proto zůstává pouze na úrovni měsíce.
-- Založen event **000473** – koncert Znouzectnosti a plzeňských kapel v Dýšině 18. 6. 1988; přesná hospoda není známa, venue_id null.
+- Založen event **000473** – Plzeň žije! v Dýšině 18. 6. 1988; přesná hospoda není známa, venue_id null.
 - Nové profily **Po čtyřech 000581**, **Gigantická pauza 000582** a **Velký žert 000583**. Doplněny profily Bradavic 000104, Znouzectnost 000144, O.P.M. 000579, Ložiska 000455 a venue 000016.
 - U Po čtyřech potvrzena návaznost na Smíšené pocity; Gigantická pauza má doložené varianty Žába s peněženkou na zádech a Kapitáni Slavík. V Dýšině zůstává rozpor „Kuličkový ložisko“ vs. archivní „Ložisko“ nevyřešen.
 - Detailní poznámka: historicky-hodokvas-bozkov-1987-1988.md. Counters: band **583**, venue **147**, event **473**, tour **3**. Produkční import neproveden.
