@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Milá čtyř viselců – 1976-11-23",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "note": "Premiéra rockové operety Milá čtyř viselců a první vystoupení pod názvem The Rock & Jokes Extempore Band. Národní muzeum potvrzuje premiéru v listopadu 1976; přesný den a místo uvádí oficiální archiv Extempore.",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000445",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000138",
+      "fields": [
+        "name",
+        "city",
+        "country"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
