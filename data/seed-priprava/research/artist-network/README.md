@@ -1530,3 +1530,35 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 1. Pokračovat po reportech roku 1993: Poprad, Nitra, Košice, Vranov nad Topľou, Brno, Praha a další místa.
 2. U částečných profilů z let 1992–1993 dohledávat dobové nahrávky, rozhovory, fanziny a původ kapel; zachovat neznámé údaje jako null.
 3. Procházet zahraniční prameny a hledat české/slovenské kapely na polských, německých, rakouských a maďarských koncertech a festivalech.
+
+
+## Začátek roku 1993 – nové slovenské kapely a koncertní vazby
+
+### Nové profily
+- 000412 Infesione – částečný profil, identita a pravopis názvu zatím neověřeny; doplněno do pražského koncertu 7. 1. 1993.
+- 000413 Noise Attack – částečný profil, doložen v Popradu 11. 1. a Košicích 13. 6. 1993.
+- 000414 Horkýže Slíže (SK, Nitra) – profil podle oficiální historie, vznik 4. 11. 1992.
+- 000415 Amnestia (SK, Levice) – doložena jako předkapela na prvním koncertě Horkýže Slíže.
+- 000416 Dukát – částečný profil, identita zatím nerozlišena od stejnojmenné pozdější taneční kapely z Topoľčan.
+- 000417 Love Boat (SK, Nitra) – studentská hudební skupina z Domina.
+- 000418 Znovu Pod Zemou – částečný profil, doložena v Nitre v letech 1993 a 1994.
+- 000419 Junk (SK) – punk/hardcore skupina doložená v letech 1993.
+- 000420 Imbecilofília (SK, Nové Mesto nad Váhom) – hardcoreová skupina vzniklá z metalové kapely Agresor.
+- Profil 000385 (12°) byl rozlišen a přesunut do slovenské větve: oficiální historie Horkýže Slíže potvrzuje název 12 stupňov a původ v Prievidzi.
+
+### Nová místa
+- 000113 Kultúrny dom Ivánka, Ivanka pri Nitre.
+- 000114 Domino, Nitra.
+- 000115 Hotel Stavoindustria, Nové Mesto nad Váhom.
+
+### Nové akce
+- 11. 1. 1993 – Poprad: Noise Attack (000390).
+- 1. 2. 1993 – Nitra, Kultúrny dom Ivánka: Horkýže Slíže + 12° + Amnestia + New Kids on the Bollock (000391).
+- 6. 2. 1993 – Nitra, Domino: Dukát + Oáza + Love Boat + Znovu Pod Zemou + Chabý Vlas (000392).
+- 20. 2. 1993 – Nové Mesto nad Váhom, Hotel Stavoindustria: Junk + Imbecilofília (000393).
+- Doplněna účast Infesione do eventu 000362 (Praha 7. 1. 1993); upraven title, line-up, název souboru a index.
+
+### Další práce
+1. Pokračovat koncerty v Košicích, Nitře, Prievidzi a dalších městech v březnu až listopadu 1993.
+2. Dohledat původ a profily kapel Dukát, Znovu Pod Zemou, Noise Attack a Infesione.
+3. Doplňovat zahraniční účastníky a československé kapely v zahraničních archivech a fanzinech.
