@@ -490,7 +490,7 @@ Aktualizováno: 2026-12-04
 7. Prověřit obnovenou činnost HNF po roce 2020 jako samostatnou časovou etapu.
 
 ### Další krok
-Pokračovat od HNF přes ověřené koncerty 1985–1988 a personální předchůdce. Každou novou kapelu a místo nejprve deduplikovat, vytvořit úplný profil a zdrojové záznamy; koncert založit pouze při doloženém datu a místě. Rekurzi držet do 3 hran od kořene. Produkční import je zakázán.
+Pokračovat od HNF přes ověřené koncerty 1985–1988 a personální předchůdce. Každou novou kapelu a místo nejprve deduplikovat, vytvořit úplný profil a zdrojové záznamy; koncert založit pouze při doloženém datu a místě. Produkční import je zakázán.
 
 
 
