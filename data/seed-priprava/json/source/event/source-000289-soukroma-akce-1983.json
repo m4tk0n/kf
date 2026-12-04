@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Soukromá akce – Choryně, 1983-09-xx",
+  "url": "https://www.sborhudby.cz/koncerty",
+  "domain": "sborhudby.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Sboru hudby uvádí soukromou akci v místní hospodě v Choryni v září 1983. Přesný den a název hospody nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000289",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000240",
+      "fields": [
+        "name",
+        "description",
+        "concert_history"
+      ]
+    }
+  ]
+}
