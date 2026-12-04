@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Nerez",
+  "reliability": "high",
+  "note": "Profil původní pražské sestavy Nerez; datum založení a konec činnosti jsou opřeny o vzpomínky zakladatelů a dobovou diskografii.",
+  "sources": [
+    {
+      "url": "https://www.muzikus.cz/workshopy/pribeh-jedne-desky-nerez-masopust-1986",
+      "note": "Muzikus: vznik Nerezu kolem Sázavského, Vřešťála a Navarové; okolnosti založení a album Masopust."
+    },
+    {
+      "url": "https://www.novinky.cz/clanek/kultura-vit-sazavsky-a-zdenek-vrestal-se-vratime-k-nerezu-17983",
+      "note": "Rozhovor se zakladateli: Nerez skončil v roce 1994 a jeho původní sestava i kontinuita."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová reportáž potvrzuje skutečné vystoupení Nerezu na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000553",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

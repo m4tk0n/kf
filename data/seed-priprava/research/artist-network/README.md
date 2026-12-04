@@ -2935,3 +2935,15 @@ Další krok:
 1. Vytěžit OCR Hadru 0/1988 a 1/1988, Za 2 piva 66–64/1988 a Independent Information 2–4/1988. Vytvářet vazby na kapely, koncerty a místa jen z konkrétních pasáží.
 2. U Attacku 1/1988 a 2/1988–1989 doplnit obsah rozhovorů, reportáží a korespondence; nevytvářet duplicitní profily kapel, které už v indexech jsou.
 3. Neimportovat do produkce.
+
+
+### Za 2 piva č. 63/1989 – úplný line-up Koncertu pro Arménii
+
+- OCR čísla 63 bylo přečteno od programového seznamu (s. 4) po vlastní reportáž (s. 4–9). Reportáž umožňuje rozlišit skutečně popsané sety od pouhého programu.
+- Event **000179** byl rozšířen o skutečně popsané skupiny: **Žentour 000554, Dr. Max 000550, Ivan Hlas a Nahlas 000556, Čp.87 000559, SLS 000555, M. Efekt/Blue Effect 000557, Nerez 000553, Framus 5 000551, Krausberry 000552, Abraxas 000549 a Babalet 000558**. Doplněny již existující profily **C&K Vocal 000542** a **Yo Yo Band 000543**.
+- Původní sestava eventu zůstává zachována a je doplněna o další potvrzené sety. Pořadí je upraveno podle pořadí popisů v reportáži.
+- **Laura a její tygři** byli v programu, ale podle reportáže nevystoupili. Kalandra–Viklický–Skála je jednorázové trio jednotlivých hudebníků. Merta, Prokop, Mišík/Nejezchleba, Pavlíček a Bára Basiková jsou sóloví či hostující hudebníci. ASPM je součástí hokejové slovní hříčky; P.V.O. je pouze v programu. **Mandragora** je zmíněna v závěru recenze, ale její identita není zatím bezpečně určena.
+- **Čp.87** je ověřena jako samostatná kapela vzniklá z Čp.8 po změně sestavy a repertoáru; Dan Kohout ji vedl od roku 1987. „Č. p. 87“ v programu a „CF 87“ v OCR reportáže jsou stejná skupina.
+- **M. Efekt** není nová kapela: jde o historické jméno skupiny Blue Effect (Modrý efekt / M. efekt); v profilu je zachována jednotná identita.
+- **SLS** je v roce 1989 vedena jako značka doprovodné sestavy Leška Semelky; nelze ji zaměňovat jen s původní sestavou Společnosti Leška Semelky z let 1981–1985.
+- Counters: band **559**, venue **141**, event **452**, tour **3**. Produkční import neproveden.

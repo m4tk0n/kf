@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Ivan Hlas a Nahlas",
+  "reliability": "high",
+  "note": "Skupina vedená Ivanem Hlasem, založená z okruhu Navi Papaya v roce 1983; dobový report potvrzuje její účast na Koncertu pro Arménii.",
+  "sources": [
+    {
+      "url": "https://praha.rozhlas.cz/ivan-hlas-hudebnik-z-hanspaulky-7322111",
+      "note": "Český rozhlas: Ivan Hlas stál od roku 1983 v čele skupiny Ivan Hlas a Nahlas; kontext hanspaulské scény."
+    },
+    {
+      "url": "https://hradec.rozhlas.cz/ivan-hlas-vzpomina-a-pousti-pisnicky-ktere-provazely-jeho-zivot-porad-desky-9169276",
+      "note": "Český rozhlas Hradec Králové: Ivan Hlas vedl skupinu Nahlas a navazující hudební projekty."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová recenze potvrzuje vystoupení Ivana Hlase a Nahlas na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000556",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

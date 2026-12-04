@@ -1,0 +1,38 @@
+{
+  "type": "band",
+  "title": "Babalet",
+  "reliability": "high",
+  "note": "Pražská reggae skupina založená roku 1984; reportáž z roku 1989 potvrzuje její skutečný set a popisuje jeho reggae charakter.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1283-babalet/",
+      "note": "ČT Bigbít: vznik 1984, zakladatelé, první sestava a posun k reggae v roce 1985."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová reportáž potvrzuje vystoupení Babaletu na Koncertu pro Arménii 14. 1. 1989 a popisuje reggae set."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000558",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

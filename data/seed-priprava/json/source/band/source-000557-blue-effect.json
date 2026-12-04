@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "title": "Blue Effect / M. Efekt",
+  "reliability": "high",
+  "note": "M. Efekt z reportáže je historický název Blue Effectu, nikoli nová kapela. Profil zachovává společnou identitu a názvové varianty.",
+  "sources": [
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000506&option=com_mdictionary&task=record.record_detail",
+      "note": "Český hudební slovník MU: Blue Effect, varianty Modrý efekt/M. efekt, historie 1968–2016."
+    },
+    {
+      "url": "https://www.ireport.cz/13617-blue-effect",
+      "note": "Historie skupiny a změny názvu během normalizace."
+    },
+    {
+      "url": "https://theses.cz/id/tzfgqq/67066-104799984.pdf#page=43",
+      "note": "Akademická práce: vznik názvů Modrý efekt a M. Efekt a návrat k názvu Blue Effect v roce 1989."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová recenze potvrzuje vystoupení M. Efektu na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000557",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

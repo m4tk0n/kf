@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Žentour",
+  "reliability": "high",
+  "note": "Pražská skupina vzniklá pod názvem Hemenex; profil zachycuje přejmenování, personální proměny a doložený koncert v roce 1989.",
+  "sources": [
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1000468&task=record.record_detail",
+      "note": "Český hudební slovník MU: založení, přejmenování z Hemenexu, členové a historie."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=383-Zentour",
+      "note": "CzechMusic: aktivita 1982–1992, personální změny a konec skupiny."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová recenze potvrzuje set Žentouru na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000554",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Dr. Max",
+  "reliability": "high",
+  "note": "Historie skupiny a datace založení/ukončení jsou převzaty z ČT Bigbít a Českého hudebního slovníku; koncertní účast dokládá dobová reportáž.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1512-dr-max",
+      "note": "ČT Bigbít: vznik v říjnu 1979, první sestava, vývoj, návraty a město Praha."
+    },
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1000525&task=record.record_print&tmpl=component",
+      "note": "Český hudební slovník MU: aktivita 1979–1994 a historie skupiny."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová recenze potvrzuje skutečné vystoupení Dr. Max na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000550",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

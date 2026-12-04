@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "title": "Krausberry",
+  "reliability": "high",
+  "note": "Pražská bluesrocková skupina založená Martinem Krausem roku 1984; zdroje dokládají přerušení a obnovení činnosti. Koncertní účast v roce 1989 potvrzuje dobový report.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2467-krausberry/",
+      "note": "ČT Bigbít: vznik 1984/1985, první sestava, pražské scény a přerušení/obnovení činnosti."
+    },
+    {
+      "url": "https://www.krausberry.cz/o-kapele",
+      "note": "Oficiální historie kapely Martina Krause."
+    },
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1000491&task=record.record_print&tmpl=component",
+      "note": "Český hudební slovník MU: založení 1984, sestavy a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová recenze potvrzuje skutečné vystoupení Krausberry na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000552",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

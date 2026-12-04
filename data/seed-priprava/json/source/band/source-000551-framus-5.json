@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "title": "Framus 5",
+  "reliability": "high",
+  "note": "Profil zahrnuje původní skupinu i obnovenou sestavu od roku 1978; vystoupení v roce 1989 a hostující kytaristy dokládá dobový report.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/1321-framus-five-framus-5/",
+      "note": "ČT Bigbít: původní skupina, obnova v roce 1978, období aktivity 1978–1990 a diskografie."
+    },
+    {
+      "url": "https://www.michalprokop.cz/cs/interpret/framus-five",
+      "note": "Oficiální profil Michala Prokopa a historie Framus Five."
+    },
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1000484&task=record.record_detail",
+      "note": "Český hudební slovník MU: historický vývoj a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová reportáž potvrzuje set Framusu 5 na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000551",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

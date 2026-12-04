@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "title": "Čp.87",
+  "reliability": "high",
+  "note": "Samostatná kapela vzniklá ze skupiny Čp.8 po změně sestavy a repertoáru. Ztotožnění „Č. p. 87“ a OCR varianty „CF 87“ potvrzuje historie Čp.8 a dobový videozáznam.",
+  "sources": [
+    {
+      "url": "https://www.cp8.cz/file/3/cp8-knizka2.pdf#page=24",
+      "note": "Oficiální publikace Čp.8: po smrti Jaroslava Ježka a změně repertoáru přešla kapela pod názvem Čp.87."
+    },
+    {
+      "url": "https://www.cp8.cz/fotoalbum/fotografie/z-ruznych-zdroju/",
+      "note": "Oficiální fotoalbum označuje dobové fotografie kapely Čp.87 s Danem Kohoutem."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5wte8__N4AI",
+      "note": "Dobový záznam z pořadu Aréna z jara 1989: Dan Kohout & ČP 87, sestava a vystoupení."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Program a reportáž Koncertu pro Arménii: Č. p. 87 / CF 87 a vystoupení Dana Kohouta."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000559",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}

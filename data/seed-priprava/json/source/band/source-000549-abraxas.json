@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Abraxas",
+  "reliability": "high",
+  "note": "Vystoupení Abraxasu na Koncertu pro Arménii potvrzuje dobová reportáž; profil skupiny a diskografie vycházejí z oficiálního webu a Českého hudebního slovníku.",
+  "sources": [
+    {
+      "url": "https://abraxas.cz/biografie/",
+      "note": "Oficiální historie: založení 1976 na troskách Abraam, sestavy a návrat činnosti."
+    },
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000409&option=com_mdictionary&task=record.record_detail",
+      "note": "Český hudební slovník MU: pražská skupina založená 1976, historický vývoj a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
+      "note": "Dobová recenze potvrzuje vystoupení Abraxasu na Koncertu pro Arménii 14. 1. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000549",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000179",
+      "fields": [
+        "title",
+        "date",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
