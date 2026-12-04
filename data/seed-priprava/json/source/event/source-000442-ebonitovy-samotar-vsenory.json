@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Ebonitový samotář – 1977-10-15",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Uvedení pořadu Ebonitový samotář v kulturním domě ve Všenorech. Oficiální archiv MCH Bandu uvádí přesné datum 15. 10. 1977; Jaroslav Riedel potvrzuje, že se zde pořad hrál v roce 1977. Současný kulturní dům sídlí v historické budově společenského sálu z roku 1886. Záznam propojuje koncert s profilem Extempore a samostatným profilem místa konání.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000442",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000136",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
