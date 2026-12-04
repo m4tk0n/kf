@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Koncert Elektrobusu – R-klub 8. 5. 1976",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu/Elektrobusu uvádí tuto akci v chronologickém přehledu roku 1976. Přesné označení místa je zachováno podle pramene; chybějící název prostoru ani adresu nelze domýšlet.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000458",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000277",
+      "fields": [
+        "concert_history",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000140",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
