@@ -1498,3 +1498,35 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 1. Rozšířit rok 1992 o koncerty v Humenném, Nitře, Košicích, Dolinkách a Bratislavě; založit profily pro všechny chybějící účinkující.
 2. Ověřit identitu Hoten Toten (HT) z Novák 9. 5. 1992, Big Bang, Kershik, Shluk a 12°.
 3. Procházet polské, německé a rakouské archivy kvůli dalším koncertům Apatie, Schizmy, Use Your Strength a československých kapel v zahraničí.
+
+
+## Československá koncertní síť 1992 – další reporty z DIY fanzinů
+
+### Nové profily a doplnění
+
+- 000387 Serious Music (CZ, Jindřichův Hradec) – hardcore/punková kapela 1990–1995, dvě alba.
+- 000388 Chirurgia (CZ, Praha) – progresivní/thrash/death metalová skupina 1990–2004.
+- 000389 S.P.S. (CZ, Praha) – opraven původ a doplněna historie podle ČT Bigbít a Českého hudebního slovníku; původní chybná lokalita Jablonec byla opravena na Prahu.
+- 000390 SBD IV, 000391 The Weed, 000392 Chabý Vlas, 000393 NN, 000394 Dr. No, 000395 Oáza, 000396 Otras Mozgu – částečné profily z koncertních reportů.
+- 000397 Suicidal Pigs, 000398 Pornoplod, 000399 SZM, 000400 Uzavretá Spoločnosť, 000401 Los Bastardos, 000402 Animal Farm, 000403 Colaps, 000404 Morbid Pig, 000405 Čenkovej Deti a 000406 Celd Core – částečné profily zachovávající všechny identifikované názvy z reportů.
+- 000407 Crime and Punishment, 000408 DMB, 000409 Hoolo Baloo, 000410 Extended Version a 000411 AMD – částečné profily z dalších reportů; nejasné zkratky a stejnojmenné identity zůstávají otevřené.
+
+### Nová místa
+- 000111 Telocvičňa ŠD PF, Nitra – koncertní prostor studentských domovů.
+- 000112 Rock Fabrik Danubius, Bratislava – doložená adresa Komárňanská 3.
+- Košické Átrium (venue 000097) bylo opraveno: DIY archiv dokládá koncerty 20. 6. 1992 a 29. 10. 1994, takže dřívější tvrzení o ukončení provozu na začátku 90. let nebylo správné.
+
+### Nové koncerty
+- 18. 4. 1992 – Košice, garáž: Mentally Parasites (000389).
+- 25. 4. 1992 – Humenné: Serious Music + SBD IV + The Weed + Mentally Parasites (000382).
+- 14. 5. 1992 – Nitra, Telocvičňa ŠD PF: New Kids on the Bollock + Chabý Vlas + NN + Dr. No + Oáza (000383).
+- 20. 6. 1992 – Košice, Átrium: Otras Mozgu + Chirurgia + Suicidal Pigs + SBD IV + Mentally Parasites (000384).
+- 29. 6. 1992 – Dolinky: Pornoplod + Ostrov P + Kershik + Kritická Situace + SZM + Uzavretá Spoločnosť + Los Bastardos (000385).
+- 23. 7. 1992 – Bratislava: Animal Farm + Colaps + Morbid Pig + S.P.S. + Čenkovej Deti + Celd Core (000386).
+- 22. 9. 1992 – Olomouc, Klub Nausea: Crime and Punishment + Assassins of God (000387).
+- 2. 12. 1992 – Bratislava, Rock Fabrik Danubius: DMB + Hoolo Baloo (000388).
+
+### Další práce
+1. Pokračovat po reportech roku 1993: Poprad, Nitra, Košice, Vranov nad Topľou, Brno, Praha a další místa.
+2. U částečných profilů z let 1992–1993 dohledávat dobové nahrávky, rozhovory, fanziny a původ kapel; zachovat neznámé údaje jako null.
+3. Procházet zahraniční prameny a hledat české/slovenské kapely na polských, německých, rakouských a maďarských koncertech a festivalech.
