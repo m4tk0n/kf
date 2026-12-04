@@ -1,0 +1,61 @@
+{
+  "type": "event",
+  "title": "10 let punku – 4. 10. 1986",
+  "url": "https://www.punk.cz/index.asp?menu=3&record=10272",
+  "domain": "punk.cz",
+  "reliability": "primary",
+  "note": "Text zveřejněný na Punk.cz přepisuje dobový materiál HNF ze Schrott Magazinu. Potvrzuje, že HNF 4. 10. 1986 naposledy uvedli program Válka na akci k desátému výročí punku. Z koncertu vznikly dva patnáctiminutové filmy, diapozitivy a fotografie ve spolupráci se spřátelenou jihlavskou skupinou Závodnička 5. Text výslovně říká, že obsáhlejší reportáž o akci vyšla v 5. čísle Punk Maglajzu. Místo konání v tomto zdroji uvedeno není; město ani sál proto zůstávají null.",
+  "sources": [
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10272",
+      "note": "Dobový text HNF v přepisu: datum, název akce, poslední uvedení programu Válka, filmová dokumentace a odkaz na reportáž v Punk Maglajz č. 5."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "note": "ČT Bigbít potvrzuje dva patnáctiminutové filmy z koncertu „10 let punku“ v roce 1986."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3978-zavodnicka-5/",
+      "note": "ČT Bigbít: Závodnička 5 byla jihlavská alternativní skupina; její spolupráce na filmové dokumentaci koncertu HNF je oddělena od účasti v line-upu."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/pomucky/posset_ceska-samizdatova-periodika-1968-89_ocr.pdf#page=125",
+      "note": "Bibliografie Posset: Punk Maglajz, Jihlava, čísla 1/1985 a 2/1986; potvrzuje, že jde o samizdatový punkový fanzin."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000273",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000188",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "publication",
+      "name": "Punk Maglajz",
+      "note": "HNF text uvádí, že 5. číslo obsahovalo obsáhlou reportáž o této akci."
+    }
+  ]
+}
