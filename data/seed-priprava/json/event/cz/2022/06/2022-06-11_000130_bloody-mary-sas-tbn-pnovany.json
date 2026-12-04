@@ -1,0 +1,54 @@
+{
+  "type": "event",
+  "id": "000130",
+  "title": "Bloody Mary + S.A.S. + T.B.N.",
+  "date": "2022-06-11",
+  "start_date": "2022-06-11",
+  "end_date": "2022-06-11",
+  "country": "CZ",
+  "city": "Pňovany",
+  "venue_id": "000048",
+  "venue_name": "Fotbalové hřiště",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "18:00",
+  "end_time": null,
+  "price": "120 Kč",
+  "lineup": [
+    {
+      "band_id": "000116",
+      "name": "Bloody Mary",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000107",
+      "name": "T.B.N.",
+      "participation_status": "performed",
+      "billing": 3
+    }
+  ],
+  "lineup_note": "Archiv S.A.S. potvrzuje tři kapely, začátek v 18:00 a vstupné 120 Kč.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, line-up, místo, čas a vstupné."
+    },
+    {
+      "url": "https://plzenskahudba.cz/mista.php?detail=1881",
+      "note": "Profil fotbalového hřiště Pňovany potvrzuje místo."
+    }
+  ]
+}
