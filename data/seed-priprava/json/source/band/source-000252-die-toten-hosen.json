@@ -1,0 +1,51 @@
+{
+  "type": "band",
+  "title": "Die Toten Hosen – kapelní profil",
+  "url": "https://www.dth.de/band/biographie/80er",
+  "domain": "dth.de",
+  "reliability": "primary",
+  "note": "Oficiální biografie skupiny potvrzuje založení v roce 1982, návaznost na ZK a ranou sestavu. DTH-DTA doplňuje turné 1987 a plzeňský koncert.",
+  "searched_languages": [
+    "de",
+    "en",
+    "cs"
+  ],
+  "negative_findings": [],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000252",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "tour_id"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000002",
+      "fields": [
+        "name",
+        "start_date",
+        "end_date",
+        "stops"
+      ]
+    }
+  ]
+}
