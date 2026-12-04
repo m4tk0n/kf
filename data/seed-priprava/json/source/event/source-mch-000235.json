@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "MCH Band – Jazz klub",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1990-05-28 – Jazz klub, Jazz klub, Graz.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000235",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
