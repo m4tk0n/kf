@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Anti Rockfest 86 – Libina",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2776-orchestr-bissext/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "Profil Orchestru Bissext uvádí premiéru v červenci 1986 na statku Janka Soldána v Libině v rámci Anti Rockfestu 86.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000173",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000086",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000197",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
