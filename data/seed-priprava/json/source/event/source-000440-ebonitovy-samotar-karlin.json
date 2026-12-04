@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Ebonitový samotář – 1977-09-16",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Premiérové uvedení pořadu Ebonitový samotář. Pozdější vydavatelská dokumentace Black Point upřesňuje, že při tomto vystoupení v centru Jazzové sekce v Karlíně zazněla pouze Chadimova část pořadu; nejde tedy o doložené uvedení kompletního celovečerního programu. Záznam propojuje koncert s profilem Extempore a samostatným profilem místa konání.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000440",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000134",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
