@@ -74,7 +74,7 @@ Profily všech nových identit mají vlastní source dossiers. U jednorázového
 ## Stav po dávce
 
 - Nové profily: 9 (000638–000646).
-- Nové eventy: 11 (000498–000509; event 000497 byl z předchozí dávky).
+- Nové eventy: 12 (000498–000509; event 000497 byl z předchozí dávky).
 - Existující venue: 000153, bez nové fyzické adresy.
 - Counters: band **646**, venue **153**, event **509**, tour **3**.
 - Všechny nové entity a eventy mají source dossiers; indexy CZ/1983–1987 aktualizovány.
