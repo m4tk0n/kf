@@ -5,10 +5,12 @@ Aktualizováno: 2026-12-04
 ## Pracovní stav
 
 - Rešerše byla zahájena znovu od nuly; starší neověřené výsledky se nepovažují za hotová data.
-- Kořen aktuální větve: S.P.S. → turné „Jsme v hajzlu 2022“ → zastávka Plzeň 14. 10. 2022.
-- Pokračující větev: S.N.A.D. (Pchery).
+- Aktivní výzkumný kořen podle posledního pokynu: Hrdinové nové fronty (HNF), Jihlava, 1985–1988.
+- Starší dokončená větev S.P.S. → turné „Jsme v hajzlu 2022“ zůstává v checkpointu zachována jako samostatná větev; aktuální výzkum pokračuje HNF.
 - Pro každou nově nalezenou kapelu je cílem až 1 000 ověřených hran a vazeb napříč celou sítí; nejde o maximální délku jedné cesty. Pokračovat do šířky i dalších úrovní, dokud jsou nové doložené vazby.
-- Zatím uložen výzkumný checkpoint. Datové JSON profily a ID se nevytvářejí, dokud není ověřen aktuální čítač a schéma všech typů záznamů; v aktuálním repozitáři nebyly nalezeny očekávané README, RESEARCH.md, status.json ani artist-network checkpoint.
+- Pro každou nově nalezenou kapelu je cílem až 1 000 ověřených hran a vazeb. Každou hranu doložit zdrojem; počet je cíl, ne důvod k vymýšlení nebo duplikaci.
+- Pro akce do 31. 12. 1990 je povoleno rozšiřovat síť také přes hardcore, metalové a rockové kapely. Po tomto datu zůstává žánrový filtr punk/punk rock/ska-punk a žánry s doloženou punkovou složkou.
+- Datové JSON profily, source záznamy, eventy, indexy a čítače jsou průběžně zapisovány do `data/seed-priprava/`; produkční import je zakázán.
 
 ## Ověřené entity a vazby
 
@@ -100,7 +102,7 @@ Aktualizováno: 2026-12-04
 - Každou hranu doložit konkrétním URL a popisem toho, co zdroj potvrzuje.
 - Nezaměňovat společnou účast na akci za členství, předkapelu nebo turné bez přímého důkazu.
 - Zahraniční kapely a místa rozšiřovat jen v přímé vazbě na CZ/SK kapelu nebo událost.
-- Žánrový filtr: zahrnovat punk, punk rock, ska-punk a další žánry jen s doloženou punkovou složkou; čistý metal a rock bez punkové vazby vyřazovat.
+- Žánrový filtr: do 31. 12. 1990 lze v přímé koncertní síti HNF zahrnout také hardcore, metal a rock; po tomto datu zahrnovat punk, punk rock, ska-punk a další žánry jen s doloženou punkovou složkou.
 - Produkční import je zakázán.
 
 
@@ -478,7 +480,9 @@ Aktualizováno: 2026-12-04
 - Koncert HNF v roce 1984 není možný: více nezávislých zdrojů klade vznik kapely do roku 1985.
 - Nezaměňovat HNF s jejich předchůdci Sidol / Admirál Bob ani s jednorázovým projektem Vylízaný palice.
 - Henčovský koncert v roce 1985 patřil Vylízaným palicím, nikoli HNF pod jejich pozdějším názvem. Nezakládat jej jako koncert HNF.
-- Zatím nebyl vytvořen žádný koncertní záznam HNF: jednotlivé doložené koncerty musí být nejprve ověřeny datem, místem a line-upem. Zmínky o Zborné 1985, Rockfestu 1987/1988, Brně a Ostravě jsou výzkumné stopy, nikoli automaticky hotové eventy.
+- Založeny dva ověřené eventy: Rockfest ’88 – 1. 4. 1988, Palác kultury Praha, scéna Tvrdé jádro (event 000138); HNF + Masomlejn + Buřinky II – 11. 12. 1988, Žalák Ostrava (event 000139, poslední koncert původních HNF a debut Buřinek II).
+- Zborná 1985 je potvrzena jako koncert několika skupin, na kterém hráli i HNF; přesné datum a konkrétní místo zatím nejsou známy, proto zatím není vytvořen event.
+- Rockfest 1987, Brno-Musilka a Rock Bilance 88 zůstávají dalšími koncertními stopami k ověření.
 
 ### Otevřené otázky
 1. Ověřit přesný den a místo prvního koncertu HNF pod vlastním názvem v listopadu 1985.
@@ -490,7 +494,7 @@ Aktualizováno: 2026-12-04
 7. Prověřit obnovenou činnost HNF po roce 2020 jako samostatnou časovou etapu.
 
 ### Další krok
-Pokračovat od HNF přes ověřené koncerty 1985–1988 a personální předchůdce. Každou novou kapelu a místo nejprve deduplikovat, vytvořit úplný profil a zdrojové záznamy; koncert založit pouze při doloženém datu a místě. Produkční import je zakázán.
+Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bilance 88 a Brno-Musilka; rozšířit síť o doložené koncerty Radegastu, Masomlejnu, Buřinek II, Majklova strýčka, Visacího zámku, F.P.B., Zóny A a Už jsme doma. Každou novou kapelu a místo nejprve deduplikovat, vytvořit úplný profil a zdrojové záznamy; koncert založit pouze při doloženém datu a místě. Produkční import je zakázán.
 
 
 
@@ -501,3 +505,45 @@ Pokračovat od HNF přes ověřené koncerty 1985–1988 a personální předch�
 - Čistý metal a rock bez doložené punkové vazby se nezahrnují.
 - Každá hrana musí mít zdroj; počet 1 000 je výzkumný cíl, nikoli důvod k vymýšlení nebo duplikování dat. Pokud ověřitelných vazeb není dost, zaznamenat skutečný počet a otevřené stopy.
 - Nový pokyn uživatele nahrazuje starší omezení hloubky 3 hran.
+
+
+## Ověřená koncertní větev HNF – rozšíření 4. 12. 2026
+
+### Rockfest ’88 – 1. 4. 1988
+- Event `000138`: `json/event/cz/1988/04/1988-04-01_000138_rockfest-88.json`.
+- Místo: Palác kultury, Praha, Malý sál; scéna **Tvrdé jádro**, začátek 17:00.
+- Doložený line-up v pořadí dobového plakátu: Radegast, F.P.B., Majklův strýček, VZ (Visací zámek), Zóna A, HNF, Už jsme doma.
+- Festival jako celek probíhal 1.–3. 4. 1988 v Paláci kultury a Lucerně; tento event zachycuje jen konkrétní program Malého sálu 1. dubna.
+- Zdroj programu: https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf (strany 174–175 PDF, dobový plakát).
+- Nezávislé potvrzení HNF na scéně Tvrdé jádro: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/.
+- Místo a adresa Paláce kultury: https://iispp.npu.cz/mis_public/documentDetail.htm?id=679479; GPS ověřeno v https://www.sochyamesta.cz/zaznam/19764.
+
+### Poslední koncert HNF – Žalák, Ostrava, 11. 12. 1988
+- Event `000139`: `json/event/cz/1988/12/1988-12-11_000139_hnf-masomlejn-burinky-ii.json`.
+- Line-up: HNF, Masomlejn, Buřinky II.
+- Jde o poslední koncert původních HNF; současně první koncert Buřinek II, které se před vystoupením přejmenovaly z Knedlíku vzor 58.
+- Klub Žalák sídlil v sále hostince v Mariánských Horách, Přemyslovců 503, Ostrava. Přesná adresa je doložena historickým popisem objektu.
+- Zdroj data a line-upu: https://patriotzpravy.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti (11. 12. 1988, řádky 138–144); doplňkově https://www.ceskatelevize.cz/specialy/bigbit/kapely/2682-burinky-ll/.
+
+### Nové profily kapel
+- Radegast `000176` – Havířov, hardcore/punk, 1981–1993; zdroj ČT Bigbít: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/.
+- Majklův strýček `000177` – Praha, post-punk/hardcore, od 1987; zdroje: https://www.czechmusic.net/band.php?id=560-Majkluv-strycek a https://www.blackpoint.cz/michaels-uncle-ale-my-stale-hledame-stesti-cd/.
+- Visací zámek `000178` – Praha, punk, od 1982; zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2663-visaci-zamek-v-z-nebo-traktor/.
+- Už jsme doma `000179` – Teplice, experimentální/alternativní rock, od 1985; zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2617-uz-jsme-doma/.
+- Masomlejn `000180` – Havířov, crazy punk s hardcoreovými prvky, od 1986; zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn/.
+- Buřinky II `000181` – Ostrava, recesistický punk, 1987–1995; původně Knedlík vzor 58; zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2682-burinky-ll/.
+- U každého profilu je uložen samostatný source záznam v `json/source/band/`.
+
+### Nová místa a indexy
+- Palác kultury Praha `000066`; historický název dnešního Kongresového centra Praha.
+- Žalák Ostrava `000067`; historický rockový klub v Mariánských Horách.
+- Aktualizovány abecední indexy kapel B, H, M, R, U a V, index míst CZ a vytvořen `indexe_cz_1988.json`.
+- Čítače po dávce: kapely 181, místa 67, akce 139, turné 1.
+- Produkční databáze nebyla dotčena.
+
+### Další hledání
+1. Zborná 1985 – dohledat konkrétní místo, pořadatele, další účinkující a případné další nahrávky; neodvozovat venue pouze z názvu nahrávky.
+2. Rockfest 1987 – dohledat dobový program, přesný den, sály a kompletní line-up; HNF, P.S. a Bratrova svatba jsou doložené účastnické stopy.
+3. Rock Bilance 88 – ověřit datum, Lucernu a celý line-up; HNF zde oznámili konec.
+4. Brno-Musilka – dohledat přesný den, místo (Musilka versus přednášková síň právnické fakulty) a účinkující.
+5. Procházet koncertní historii Radegastu, Masomlejnu, Buřinek II, Majklova strýčka, Visacího zámku, F.P.B., Zóny A a Už jsme doma do konce roku 1990; v tomto časovém úseku jsou povolené také hardcore, metal a rockové kapely.
