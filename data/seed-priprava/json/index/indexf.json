@@ -5,9 +5,9 @@
     "country": "CZ",
     "city": null,
     "period": {
-      "from": null,
-      "to": null,
-      "notes": "Číslo 7 obsahuje reportáže z neveřejných akcí z období říjen 1987 až duben 1988."
+      "from": "1987",
+      "to": "1990",
+      "notes": "Samostatná příloha Vokna od roku 1987; 19 čísel vyšlo v letech 1987–1989 a dalších 25 v roce 1990."
     },
     "type": "samizdatové hudební periodikum",
     "focus": [
@@ -16,7 +16,8 @@
       "punk"
     ],
     "archive_urls": [
-      "https://scriptum.cz/"
+      "https://scriptum.cz/cs/periodika/voknoviny",
+      "https://www.vons.cz/voknoviny"
     ],
     "known_links": [
       {
@@ -66,8 +67,12 @@
     "verification": "verified",
     "sources": [
       {
-        "url": "https://scriptum.cz/",
-        "note": "Digitální archiv samizdatu; konkrétní přímá URL záznamu čísla zatím nedoplněna."
+        "url": "https://scriptum.cz/cs/periodika/voknoviny",
+        "note": "Bibliografický záznam a digitalizovaná čísla 1987–1990."
+      },
+      {
+        "url": "https://www.vons.cz/voknoviny",
+        "note": "Kompletní elektronická verze ve spolupráci s Libri prohibiti; 19 čísel 1987–1989 a 25 čísel 1990."
       }
     ]
   },
