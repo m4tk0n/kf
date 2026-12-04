@@ -587,3 +587,21 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 3. Rozšířit koncertní historii Radegastu, Modrých tanků, Oscar Bandu, Psích vojáků, Masomlejnu, Buřinek II, Majklova strýčka, Visacího zámku, F.P.B. a Zóny A.
 4. Dohledat program Rockfestu ’87 včetně P.S. a Bratrovy svatby; nepropojovat s profilem P.S. ID `000072`, dokud nebude ověřena identita.
 5. U Rockové bilance ’88 dohledat původní plakát nebo další dobový záznam, který rozhodne mezi 3. a 4. prosincem.
+
+
+## Rozšíření přes MCH Band – koncertní archiv 1987–1988 (4. 12. 2026)
+
+- Oficiální archiv MCH Bandu byl použit jako primární rozcestník pro další koncertní síť kapely, která se objevila na HNF akci z 3. 10. 1987.
+- Nové eventy 1987: `000159` Ostrov nad Ohří (16. 5.), `000160` Olomouc – KD Sigma (23. 5.), `000161` Chvaletice – Letní divadlo (20. 6.), `000162` soukromá akce Jazzové sekce na Moravě (11. 7., obec neznámá), `000163` Otevřený dialog I v Brně (rok znám, přesný den a místo neznámé), `000164` Divadlo v pohybu III – Kapucínské zahrady Brno (18. 10.), `000165` Nymburk – KD (20. 10.), `000166` Martin – Klub Městského divadla (5. 12.), `000167` Kounicova kolej Brno (9. 12.) a `000168` Kulturní středisko Opatov Praha (20. 12.).
+- Nové eventy 1988: `000151` Opolany – KD (8. 1.), `000152` Otevřený dialog II – Junior klub Na Chmelnici Praha (11. 1.), `000153` VŠZ Suchdol Praha (4. 3.), `000154` Klub Remont Warszawa (11. 4., MCH Band + Encore+Grande), `000155` festival Vlnobytí – Letní kino Olomouc (28. 5.), `000156` soukromý festival na fotbalovém hřišti kdesi u Litoměřic (11. 6., přesná obec neznámá), `000157` KD Čajkovského Olomouc (24. 9.) a `000158` S-klub Olomouc (15. 12.). Rocková bilance 4. 12. je vedena samostatně jako event `000142`.
+- Místo Remont ve Varšavě je v polské větvi `venue/pl/000073_klub-remont_warszawa.json`, adresa Waryńskiego 12a. Event `000154` je uložen v `event/pl/1988/04/` a v `indexe_pl_1988.json`, nikoli v české větvi.
+- Nový profil `000196` Encore+Grande (FR/NL) byl vytvořen jen na základě doloženého společného koncertu s MCH Bandem; další biografie, členové a diskografie zatím nejsou ověřeni.
+- Další místa MCH Bandu: Kulturní dům Opolany `000070`, Junior klub Na Chmelnici `000071` (historická adresa Koněvova 219), VŠZ Suchdol `000072`, Letní kino Olomouc `000074`, KD Čajkovského `000075`, S-klub `000076`, KD Ostrov nad Ohří `000077`, KD Sigma Olomouc `000078`, Letní divadlo Chvaletice `000079`, Kapucínské zahrady Brno `000080`, KD Nymburk `000081`, Klub Městského divadla Martin `000082`, Kounicova kolej Brno `000083` a Kulturní středisko Opatov Praha `000084`.
+- Zdroj všech těchto termínů a názvů míst: oficiální archiv MCH Bandu https://www.mchband.cz/archiv_koncerty.html. U eventů s neúplným místem zůstávají pole venue/city null; žádná konkrétní hospoda ani sál nebyly domýšleny.
+- Čítače po této dávce: kapely 196, místa 84, akce 168, turné 1.
+- Pokračovat roky 1989–1990 v archivu MCH Bandu a zároveň hledat další společné účinkující, pořadatele, festivaly a místa; nové zahraniční kapely/místa ukládat pouze při přímé vazbě na českou/slovenskou kapelu nebo akci.
+
+## Korekce k lokaci koncertu 3. 10. 1987
+
+- Event `000141` je veden jako koncert HNF a dalších skupin dne 3. 10. 1987 v oblasti Stojic. ČT Bigbít a historie Našeho žití uvádějí Stojice; oficiální archiv MCH Bandu pro stejné datum uvádí soukromý koncert v Heřmanově Městci. Vzhledem k blízkosti lokalit může jít o regionální označení téže akce, ale přesná hospoda/sál nebyly nalezeny. Místo proto zůstává otevřené a v poznámce je zachována obě označení.
+- Voknoviny a akademická práce poskytují line-up devíti skupin. Záznam je zatím jeden, aby nevznikla duplicita; pokud se najde důkaz dvou samostatných akcí, rozdělí se až po ověření.
