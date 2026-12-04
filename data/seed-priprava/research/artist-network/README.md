@@ -1142,3 +1142,47 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 - Event 000303 je propojen s DOM (000250) a usedlostí Nová Víska (000094). Tvoří důležitý předstupeň k punk-rockovému festivalu 30. 6. 1979 (event 000302), který ABS označuje jako druhý punkový večer v Nové Vísce. Zda silvestrovská akce byla prvním punkovým večerem, zůstává otevřené.
 - Zdroje: https://files.scriptum.cz/scriptum/vokno/vokno_1979_01_ocr.pdf#page=5 ; https://files.scriptum.cz/scriptum/vokno/ruzkova_vokno_clankova-bibliografie_rejstriky.pdf#page=1 ; https://www.abscr.cz/wp-content/uploads/2018/01/sbornik14.pdf#page=359 ; https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_2001_23_ocr.pdf#page=15 ; https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf#page=8.
 - Cizojazyčné hledání v angličtině a němčině nepřineslo nezávislý zdroj k účasti DOM ani k údajnému repertoáru The Clash; negativní výsledek je zaznamenán ve source JSON.
+
+
+## Rozšířená větev: Die Toten Hosen – Mírový koncert Plzeň 1987
+
+### Založené záznamy
+- Band 000252 – Die Toten Hosen (DE, Düsseldorf, od 1982). Profil vychází z oficiální biografie kapely a WDR; dobový koncertní archiv DTH-DTA potvrzuje turné roku 1987 a plzeňský set.
+- Tour 000002 – „Ein bunter Abend für eine schwarze Republik“ (1987). DTH-DTA eviduje 47 koncertů ve 38 městech; v katalogu je zatím propojena pouze plzeňská zastávka 000304. Další zastávky se budou doplňovat po ověření.
+- Event 000304 – Mírový koncert Olofa Palmeho, 15. 9. 1987, Plzeň. Venue 000095 – Amfiteátr Lochotín.
+- Band 000253 – NO 55 (NDR/DE, Berlín, 1981–1989); dobová Voknoviny uvádějí vystoupení po Die Toten Hosen.
+- Band 000254 – Haindling (DE, od 1983); vzpomínkový článek potvrzuje pozdější vystoupení po policejním zásahu.
+- Band 000255 – Stromboli (CZ, od 1985; název od 1986); vystoupili v pozdější části programu.
+- Band 000256 – H.R.B. (CZ, Plzeň); částečný profil místní bluegrassové skupiny, kterou dobová reportáž uvádí jako zahajující kapelu. Další biografické údaje a rozvinutí zkratky nejsou doloženy.
+
+### Rekonstrukce programu a rozpory
+- Dobové Voknoviny č. 2/1987 uvádějí pořadí H.R.B. → Die Toten Hosen → NO 55 → Michal David se skupinou Allegro. Die Toten Hosen nastoupili místo plánovaných Einstürzende Neubauten.
+- Vzpomínkový článek Muzikus doplňuje pozdější vystoupení Haindling, Stromboli a Dalibora Jandy. Miroslav Žbirka a COP podle tohoto zdroje z programu vypadli ještě před akcí.
+- Einstürzende Neubauten byli ohlášeni, ale jejich set byl zrušen před vystoupením. Nejsou vedeni jako účinkující.
+- Michal David a Dalibor Janda jsou sóloví interpreti; Allegro je zde doloženo jako doprovodná skupina, nikoli jako samostatně identifikovaný projekt.
+- DTH-DTA uvádí setlist 14 skladeb včetně coververzí „Disco in Moskau“ (The Vibrators) a „Police on my back“ (The Clash).
+- Odhady návštěvnosti nejsou jednotné: DTH-DTA cca 10 000, Charta 77 cca 12 000 a Muzikus 10–13 tisíc. Přesný počet není stanoven.
+- Dobové Voknoviny a Charta 77, archivní materiály ABS, Goethe-Institut, Zoo Plzeň, Muzikus a německá koncertní chronologie byly porovnány. Hledané jazyky: čeština, němčina a angličtina.
+
+### Zdroje
+- https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1987_02_ocr.pdf#page=1
+- https://www.dth.de/band/biographie/80er
+- https://www.dth-dta.de/de/1982-1990/tour/ein-bunter-abend-fuer-eine-schwarze-republik
+- https://www.dth-dta.de/de/1982-1990/tour/ein-bunter-abend-fuer-eine-schwarze-republik/1987-09-15-pilsen-amphitheater-lochotin
+- https://files.scriptum.cz/scriptum/informace-o-charte-77/infoch_1987_13_ocr.pdf#page=5
+- https://www.abscr.cz/archivalie/festival-v-lochotine-ocima-x-spravy-snb/
+- https://www.goethe.de/ins/cz/prj/jug/the/wen/cs13572984.htm
+- https://www.muzikus.cz/publicistika/Na-takovou-kulturu-tady-zvykli-jsme-Mirovy-koncert-Olofa-Palmeho-15-9-1987-Plzen-Lochotin~09~cervenec~2002/
+- https://www.fromthearchives.com/en/chronology1.html
+- https://www.ddr-tanzmusik.de/index.php?title=NO_55
+- https://helloconcerts.de/wp-content/uploads/2013/01/HAINDLING-2017-PRESSEINFO.pdf#page=5
+- https://www.hudebniknihovna.cz/stromboli.html
+- https://www.czechmusic.net/band.php?id=648-Stromboli
+- https://zooplzen.cz/o-nas/amfiteatr/historie-amfiteatru/
+
+### Další postup
+1. Rozšířit koncertní síť DTH v roce 1987: Garching 12. 9., Vídeň 18. 9., Graz 19. 9., Bregenz 20. 9. a předchozí zastávku Salzburg 29. 6.; dohledat také případné další československé koncerty.
+2. Projít dobové a zahraniční zdroje k NO 55 a Haindling a hledat další ověřené koncertní vazby.
+3. Prověřit další doložené akce Stromboli a související vazby na Michala Pavlíčka, Báru Basikovou a projekty jejich členů.
+4. U H.R.B. dohledat rozvinutí názvu, sestavu a další koncertní historii; do té doby ponechat profil částečný.
+5. Zachovat oddělení plánovaných a skutečně odehraných vystoupení. Produkční import zůstává zakázán.
