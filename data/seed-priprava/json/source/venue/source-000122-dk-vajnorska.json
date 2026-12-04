@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "title": "DK Vajnorská – Bratislava, historický koncertní prostor",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Koncertní archiv Zóny A uvádí 24. 2. 1990 akci Víkend plný Punku v DK Vajnorská v Bratislavě. Přesná historická adresa ani sál nebyly v použitém prameni ověřeny.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000122",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000421",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
