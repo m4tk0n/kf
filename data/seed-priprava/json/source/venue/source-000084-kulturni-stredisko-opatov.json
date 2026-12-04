@@ -1,0 +1,60 @@
+{
+  "type": "venue",
+  "title": "Kulturní středisko Opatov – Praha 11",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/vyhledavani/nov/clanky/174-opatov/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "high",
+  "note": "ČT Bigbít popisuje vznik kulturního střediska kolem roku 1982 a dramaturgii Vojtěcha Lindaura od roku 1983. Výroční zpráva Městské knihovny v Praze potvrzuje, že současná pobočka Opatov sídlí v objektu bývalého Kulturního domu Opatov; oficiální adresa je Opatovská 1754/14.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/vyhledavani/nov/clanky/174-opatov/",
+      "note": "Historie střediska a dramaturgie."
+    },
+    {
+      "url": "https://embed-rech-01.dialog.cm/mestskaknihovnavpraze/docs/vyrocni_zprava_mkp_2025",
+      "note": "Současná pobočka je v objektu bývalého Kulturního domu Opatov."
+    },
+    {
+      "url": "https://www.mlp.cz/pobocky/opatov/",
+      "note": "Adresa Opatovská 1754/14, Praha 11."
+    },
+    {
+      "url": "https://www.usd.cas.cz/casopis/soudobe-dejiny-3-2011/",
+      "note": "Koncert Nico 4. 10. 1985 v Kulturním domě Opatov."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000084",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000432",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000168",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
