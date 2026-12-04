@@ -3,12 +3,12 @@
   "root": "HNF – Hrdinové nové fronty (1985–1988)",
   "state": "in_progress",
   "completed": {
-    "bands": 242,
+    "bands": 243,
     "venues": 92,
-    "events": 290,
+    "events": 291,
     "tours": 1
   },
-  "open": "Systematicky auditovat existující historické eventy do 31. 12. 1990 na přítomnost relevantních zahraničních zdrojů. Pokračovat po dávkách podle zemí a scén: nejprve zahraniční akce MCH Bandu 1988–1990 (Warszawa, Wrocław, Kodaň, Budapešť, Berlín, Graz), poté české/slovenské historické koncerty s hledáním v polských, německých, maďarských a dalších sousedních archivech. Zaznamenávat i negativní výsledky; neměnit data bez nového důkazu. Poté navázat na otevřené koncertní vazby IQ:60, Sboru hudby a Nucleusu. Produkční import je zakázán.",
+  "open": "Pokračovat v jarocinské historické větvi: dohledat konkrétní zahraniční účastníky ročníků 1988–1994, zejména neprofesionální kapely ze zemí uvedených na plakátu Jarocin ’88 (ČSSR, Nizozemsko, NDR, Švédsko, SSSR). U každé kapely ověřit účast, založit profil a navázané koncertní hrany podle doložených zdrojů. Poté pokračovat po propojených zahraničních kapelách do roku 1999. Paralelně se vrátit k otevřenému auditu zahraničních zdrojů historických eventů MCH Bandu. Produkční import je zakázán.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -79,6 +79,7 @@
     "Ze samostatného oficiálního archivu Sboru hudby doplněny čtyři koncerty 1983: Valná hromada Brno (červen, místo pouze „asi Šelepka“) 000286; Rockové pódium Valašské Meziříčí (červen, JKZ) 000287; soukromá akce statek Třanovice (září) 000288; soukromá akce místní hospoda Choryně (září) 000289. Přesné dny a neověřené venue zůstávají null.",
     "Přidány IQ:60 koncerty 1983: Ostrava-Radvanice (000290) a undergroundová akce Hnojník (000291), oba pouze s přesností na rok podle ČT Bigbít. IQ:60 Třanovice zůstávají otevřené kvůli možné shodě s eventem Sboru hudby 000288. Pražská Valná hromada 000284 byla posílena o zdroj ČT k pětiminutovému setu IQ:60 ve Strašnicích a historický kontext Klubu v Čáslavské jako podnikového klubu Tesly Strašnice.",
     "Nový závazný požadavek: u všech záznamů do 31. 12. 1990 povinně prohledávat také relevantní zahraniční zdroje, i u domácích akcí a českých/slovenských kapel. Metodika je zapsána v RESEARCH.md a checkpointu. Doplněny cizojazyčné zdroje k MCH Bandu: Musicbase (EN) pro Warszawa 1988 a Wrocław 1989; polské zdroje VONS a města Wrocław pro festival 1989; anglický profil knihovny Václava Havla a německá historie kapely pro Wrocław 1989 a Kodaň 1989. Zahraniční koncerty MCH Bandu v Budapešti, Berlíně a Grazu zatím bez nalezeného nezávislého místního cizojazyčného pramene.",
-    "Nový pokyn uživatele: zahraniční kapely lze přidávat pro historické období do 31. 12. 1999 i bez CZ/SK účastníka, pokud jejich účast na koncertě/festivalu/turné tvoří doloženou vstupní hranu aktivní výzkumné větve (např. Jarocin). Dál rozvíjet jen ověřené vazby; zahraniční místa přidávat pro doložené akce. Po roce 1999 zůstává požadavek přímé vazby na CZ/SK síť. Metodika a checkpoint aktualizovány; produkční import zakázán."
+    "Nový pokyn uživatele: zahraniční kapely lze přidávat pro historické období do 31. 12. 1999 i bez CZ/SK účastníka, pokud jejich účast na koncertě/festivalu/turné tvoří doloženou vstupní hranu aktivní výzkumné větve (např. Jarocin). Dál rozvíjet jen ověřené vazby; zahraniční místa přidávat pro doložené akce. Po roce 1999 zůstává požadavek přímé vazby na CZ/SK síť. Metodika a checkpoint aktualizovány; produkční import zakázán.",
+    "Přidán profil německé punkové kapely Feeling B (000243) a doložený koncert na festivalové louce v Jarocinu v srpnu 1987 (event 000292). Přesný den a konkrétní venue nejsou známy; event má datum 1987-08-xx a venue_id null. Založeny source JSON a indexy DE/F a PL/1987. Polský plakát Jarocin ’88 dokládá účast 70 amatérských skupin včetně zahraničních zemí ČSSR, Nizozemska, NDR, Švédska a SSSR; jejich jména jsou dalším cílem výzkumu. Produkční import zakázán."
   ]
 }
