@@ -858,3 +858,15 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 
 - Nově přidáno: 4 profily kapel (000236–000239), 1 event (000280), 5 source JSON. Doplněn event 000274 o Odvážné bobříky. Aktualizovány indexy kapel J/O/P/T, roční index eventů 1982 a čítače. Counters: band 239, venue 90, event 280, tour 1. Produkční import zůstává zakázán.
 - Další krok: dohledat konkrétní místo a další účinkující Valné hromady 22. 5. 1982 a 17. 12. 1982; hledat další datované koncerty kapel nově připojených k síti, zejména Odvážných bobříků, Ještě jsme se nedohodli, Třírychlostního Pepíčka, Precedens a Jablkoně. Zachovat pravidlo více samostatných akcí jedné kapely v jediném dni.
+
+
+## Další koncerty MCH Bandu – červen a září 1982 (4. 12. 2026)
+
+- Z oficiálního koncertního archivu MCH Bandu byly doplněny dvě dosud neevidované samostatné akce:
+  - 000281 – soukromý koncert, Vítězná u Trutnova, 12. 6. 1982. Konkrétní venue není uvedena.
+  - 000282 – koncert MCH Bandu, Ondřejov, 11. 9. 1982. Konkrétní venue není uvedena.
+- Obě akce mají vlastní event JSON, source JSON a záznam v indexe_cz_1982.json. Nejsou slučovány s dalšími vystoupeními MCH Bandu v jiných dnech.
+- Zdroj: https://www.mchband.cz/archiv_koncerty.html
+- Archiv dále uvádí 26. 3. 1982 hostování s folkovým triem Bodlák, Vondrák a Polák na festivalu Folkový kolotoč v Ostravě. Zatím není jisté, zda šlo o MCH Band jako celek, nebo pouze o hostování Mikoláše Chadimy; proto záznam zatím nevytvářím.
+- Nový stav counters: band 239, venue 90, event 282, tour 1. Produkční import zůstává zakázán.
+- Další krok: ověřit identitu a účast při vystoupení na Folkovém kolotoči 26. 3. 1982; dohledat konkrétní místo a další line-upy Valných hromad; pokračovat v nezávislých koncertech kapel připojených k síti roku 1982.
