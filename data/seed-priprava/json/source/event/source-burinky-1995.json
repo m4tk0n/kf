@@ -1,0 +1,29 @@
+{
+  "type": "event",
+  "title": "Buřinky II – Live Vilímkovice",
+  "url": "https://www.projektpunk.cz/online/Burinky-II",
+  "domain": "projektpunk.cz",
+  "reliability": "secondary",
+  "note": "Projekt Punk uvádí dochovanou koncertní nahrávku Live Vilímkovice (1995). Přesný den a konkrétní místo konání nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000252",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000181",
+      "fields": [
+        "name",
+        "discography",
+        "concert_history"
+      ]
+    }
+  ]
+}
