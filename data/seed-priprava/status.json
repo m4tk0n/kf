@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 479,
+    "bands": 480,
     "venues": 120,
-    "events": 410,
+    "events": 411,
     "tours": 3
   },
-  "open": "Pokračovat po In Flagranti č. 11: získat úplný sken a vytěžit jednotlivé recenze na konkrétní koncerty s Anestézií (000477), Lord Alex (000469) a Kosa z nosa (000475). Online popis zatím neuvádí data ani místa, proto nevytvářet eventy bez plného textu. Paralelně rozvíjet Jarocin 1987 (festival event 000414) z původního festivalového folderu a polských dobových pramenů: ověřit skutečné vystoupení dalších kapel z katalogových seznamů, zejména Chłopcy z Placu Broni, Kolaboranci, Aurora a další; nevkládat pouhé přihlášené či pozvané kapely jako potvrzený line-up. U Horského parku (event 000413) ponechat datum pouze září 1987, dokud nebude rozpor 27. 9. vs den v týdnu vyřešen. Produkční import zůstává zakázán.",
+  "open": "Pokračovat po In Flagranti č. 11: získat úplný sken a vytěžit jednotlivé recenze na konkrétní koncerty s Anestézií (000477), Lord Alex (000469) a Kosa z nosa (000475). Online popis zatím neuvádí data ani místa, proto nevytvářet eventy bez plného textu. Paralelně rozvíjet Jarocin 1987 (festival event 000414) z původního festivalového folderu a polských dobových pramenů: ověřit skutečné vystoupení dalších kapel z katalogových seznamů, zejména Chłopcy z Placu Broni, Kolaboranci, Aurora a další; nevkládat pouhé přihlášené či pozvané kapely jako potvrzený line-up. Navázat také na rzeszovskou větev přes 1984 (000484) a jeho debut Rock Plus (event 000415), následně doložené vazby na Wańka Wstańka a další místní kapely. U Horského parku (event 000413) ponechat datum pouze září 1987, dokud nebude rozpor 27. 9. vs den v týdnu vyřešen. Produkční import zůstává zakázán.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -198,6 +198,7 @@
     "2026-12-04: Z Koňýkova rozhovoru a Voknovin č. 3 vytěžena větev In Flagranti č. 6. Založen event 000413 – přerušená veřejná zkouška v bratislavském Horském parku (září 1987); Barbus 000479 a Krach 000478 vystoupili, Tlak 000472 a Zóna A 000056 byli plánováni, ale nevystoupili. Založeny profily Barbus a Krach a jejich source JSON. Voknoviny uvádějí 27. září jako pátek, což neodpovídá kalendáři 1987, proto datum zůstává pouze na úrovni měsíce.",
     "2026-12-04: Založen festivalový event 000414 – Festiwal Muzyków Rockowych Jarocin ’87 (5.–9. 8. 1987 podle archivu IPN), propojený s existujícím koncertem Feeling B 000292 a In Flagranti č. 6. Založeny profily Detonator BN 000480, Wańka Wstańka 000481, Wilczy Pająk 000482 a Stan Zvezda 000483. Line-up je částečný a obsahuje čtyři laureáty, Czesława Niemena a Feeling B; rozpor v dataci festivalu 5.–9. vs 5.–8. 8. zůstává zaznamenán. Produkce nedotčena.",
     "2026-12-04: Oprava kolize ID: původně přidělená ID 000472, 000473 a 000474 byla již obsazena profily Tlak, CBB a Halušky. Nové profily Kosa z nosa, Pokrytci a Anestézia byly přesunuty na 000475, 000476 a 000477; indexy, event 000412 a source vazby byly opraveny. Původní profily Tlak/CBB/Halušky zůstaly zachovány. Counters nyní band 000483, venue 000120, event 000414, tour 000003.",
-    "2026-12-04: Doplněny samostatné source JSON profily pro Kosa z nosa 000475, Pokrytci 000476 a Anestézia 000477."
+    "2026-12-04: Doplněny samostatné source JSON profily pro Kosa z nosa 000475, Pokrytci 000476 a Anestézia 000477.",
+    "2026-12-04: Založen profil 1984 000484 (Rzeszów, PL) a event 000415 – koncertní debut na přehlídce Rock Plus v březnu 1985; přesný den a venue zůstávají neznámé. Vazba na Wańka Wstańka 000481 je doložena společnými členy Piotrem Liszczem a Krzysztofem „Bufetem“ Barou. Counters nyní band 000484, event 000415; produkce nedotčena."
   ]
 }
