@@ -1,10 +1,10 @@
 {
   "type": "band",
-  "title": "Slobodná Európa – počátky, koncerty 1990 a debut Pakáreň",
+  "title": "Slobodná Európa – vznik, první koncerty, česká scéna 1990–1991 a debut Pakáreň",
   "url": "https://www.slobodnaeuropa.sk/biografia/",
   "domain": "slobodnaeuropa.sk",
   "reliability": "primary",
-  "note": "Oficiální biografie, koncertní archiv Zóny A, rozhovor Whiskyho pro Denník N a katalogy dobových nahrávek. První koncert zůstává otevřený kvůli rozporu mezi únorovými záznamy Zóny A a vzpomínkou na Lucernu 19. 4. 1990.",
+  "note": "Doplněno o českou retrospektivu R.U.M. zine, Bandzone biografii, oficiální tracklist Pakárně, katalog Musicbase a profil festivalu Pohoda. První koncert zůstává sporný: Whisky uvádí Lucernu/Akci Punk, Zóna A uvádí únorové akce v Trnavě a Bratislavě a akademická práce zmiňuje trnavský amfiteátr. Rané velké koncerty v Praze bez přesných dat nejsou převáděny na eventy.",
   "links": [
     {
       "entity_type": "band",
@@ -74,6 +74,16 @@
     {
       "entity_type": "event",
       "id": "000422",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000423",
       "fields": [
         "title",
         "date",
