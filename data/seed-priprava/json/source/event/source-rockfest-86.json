@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Rockfest 86 – Palác kultury, 28.–30. 6. 1986",
+  "url": "https://dvorana-rakovnik.cz/z-historie-bigbitu-na-rakovnicku-51.html",
+  "domain": "dvorana-rakovnik.cz",
+  "reliability": "secondary",
+  "note": "Retrospektiva Dvorany slávy rakovnického bigbítu uvádí první Rockfest ve dnech 28.–30. 6. 1986 v Paláci kultury a jmenuje Moped mezi účinkujícími. Úplný line-up a rozpis účinkujících po dnech nejsou v textu uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000493",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000066",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000618",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
