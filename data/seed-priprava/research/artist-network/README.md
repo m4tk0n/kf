@@ -429,3 +429,13 @@ Aktualizováno: 2026-12-04
 - Nejasné identity jsou zachovány jako provizorní nebo neúplné záznamy (např. Ex-Tip, P.S., BroumBand, VHS); nebyly sloučeny s podobně pojmenovanými projekty bez důkazu.
 - Adresy míst zůstávají null, pokud nebyla ověřena konkrétní historická adresa; současná adresa nebyla automaticky přenesena do historického koncertu.
 - Další větev k procházení: kompletní archiv S.A.S. 2011–2014, koncertní archivy nově přidaných kapel (Vision Days, Zóna A, Do řady!, V3SKA, P.V.A., Punk Floid, E!E, Plexis, Apple Juice, Nežfaleš) a jejich festivalové vazby.
+
+
+## Další rozšíření – 2015 až 2016
+
+- Rozšířen kompletní koncertní archiv S.A.S. pro roky 2015–2016, včetně koncertů v Divadle pod lampou, Pod kopcem, Na Zahrádce, U Košile, U Pardála, Pankráci, U Malátů a dalších místech.
+- Zapsány festivaly **Jsme v hajzlu fest vol. IV** (2015), **Ještě jeden fest vol. 5** (2016) a **Jsme v hajzlu fest vol. 5** (2016), včetně přesných časů kapel, přechodů přes půlnoc a vstupného tam, kde je rozpis uvádí.
+- Nově propojeny kapely Honem, Reckless, Stuck In Mind, Gauneři, Ramones Plzeň, Záviš, Bloody Mary, Tom IS, Fiasko, Presumpce neviny, Dead Wish Kids, Dilemma In Cinema, Fata Morgana, Našrot, Telex, Absolutní všechno, Pirates of the Pubs, Stamp Out System, Tom77, Houba, Donnie Darko, Trautenberk, Search and Destroy, The Fialky, Chasing Christy, Staré pušky, E.O.S., Driák a Tragedis.
+- Přidána místa Na Zahrádce (Stod), U Malátů (Týnec u Klatov), Šeříkovka (Plzeň), areál bývalého koupaliště (Tachov) a kulturní dům (Stříbro).
+- Stav pracovních dat po této dávce: **138 kapel/aktů, 46 míst, 92 akcí a 1 turné**. Čítač akcí pokračuje hodnotou 000093; ID 000072 je záměrně ponecháno jako mezera po odstranění duplicitního záznamu.
+- Produkční databáze nebyla dotčena.
