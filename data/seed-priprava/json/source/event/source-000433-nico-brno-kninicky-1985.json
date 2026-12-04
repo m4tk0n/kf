@@ -1,0 +1,47 @@
+{
+  "type": "event",
+  "title": "Nico – Brno-Kníničky, 3. 10. 1985",
+  "url": "https://www.usd.cas.cz/casopis/soudobe-dejiny-3-2011/",
+  "domain": "usd.cas.cz",
+  "reliability": "high",
+  "note": "Odborná studie Hany Zimmerhaklové potvrzuje brněnský koncert Nico 3. 10. 1985 v hospodském sále na okraji Brna. Archiv Lenky Zogatové a další zdroje upřesňují Kníničky a organizátorku; přesný název hospody ani její adresa nejsou známy, proto není vytvořen venue záznam.",
+  "sources": [
+    {
+      "url": "https://www.usd.cas.cz/casopis/soudobe-dejiny-3-2011/",
+      "note": "Odborná studie: 3. 10. 1985, Brno, hospodský sál na okraji města."
+    },
+    {
+      "url": "https://archiv.protisedi.cz/article/vysla-deska-nico-v-brne-byvala-zpevacka-velvet-underground-v-roce-1985-na-ilegalnim-koncerte",
+      "note": "Archiv Lenky Zogatové: přesné datum, hospoda v Kníničkách, organizátorka a vydání nahrávky."
+    },
+    {
+      "url": "https://www.idnes.cz/brno/zpravy/30-let-svobody-hudba-koncerty-rezim-komunismus-brno-underground.A190511_475194_brno-zpravy_krut",
+      "note": "Vzpomínka Lenky Zogatové na Kníničky, maskování koncertu a organizaci."
+    },
+    {
+      "url": "https://www.setlist.fm/setlist/nico/1985/pub-kniniky-brno-czechia-3b944cc8.html",
+      "note": "Setlist.fm: koncert Nico 3. 10. 1985, Pub Kníničky, Brno; dochovaný setlist."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000433",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000535",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
