@@ -2969,3 +2969,23 @@ Další krok:
 - Profil Alexej 000560 a jeho source dossier doplněny o vazbu na event 000454. Periodikum Mašurkovské podzemné propojeno s eventem a všemi doloženými kapelami.
 - Zdroje: Mašurkovské podzemné 7/1989 (primární plakát a recenze); ČT Bigbít (Černý penicilin, Původní Bureš, Para-ment, Posádková hudba); CzechMusic (Posádková hudba, Bratrstvo); Ministerstvo obrany (Kmochova paralýza).
 - Counters: band **569**, venue **142**, event **454**, tour **3**. Produkční import neproveden.
+
+
+## Underground 1974–1975 – koncertní vazby PPU a DG 307 (2026-12-04)
+
+- **000458 – Koncert v ateliéru Jaroslava Kadlece**, Praha-Žižkov, **2. 6. 1974**. Společně vystoupili **The Plastic People of the Universe 000258** a **DG 307 000259**. Datum a místo potvrzuje oficiální diskografie PPU; ČT Bigbít výslovně uvádí společné vystoupení obou kapel. Založeno místo **000143 – Ateliér Jaroslava Kadlece**; přesná adresa zůstává neznámá.
+- **000459 – Koncert v restauraci U Králů**, Mokropsy, **31. 1. 1975**. Line-up: **PPU 000258, DG 307 000259, Old Teenagers 000263 a Umělá hmota 000260**. Oficiální historie PPU potvrzuje program a datum; vydavatelský archiv DG 307 a oficiální diskografie PPU potvrzují živé záznamy z této akce. Svatopluk Karásek ve vzpomínce identifikuje restauraci U Králů a příležitost – oslavu církevní svatby Jaroslava a Jaroslavy Kukalových. Založeno místo **000144 – Restaurace U Králů**, adresa neznámá. Karáska uvádíme v poznámce jako písničkáře, nikoli jako kapelu.
+- **000460 – Koncert DG 307 na svatbě Milana Hlavsy a Jany Němcové**, Kostelec u Křížků, **21. 6. 1975**. Line-up obsahuje pouze DG 307 **000259**; PPU nejsou doloženi jako účinkující. ČT Bigbít uvádí červen 1975 a soudní dokumentace ABS přesné datum 21. 6. 1975. Sál místního hostince je doložen obecně, konkrétní objekt ne; venue zůstává null.
+- **Datovací rozpor Kostelec:** vzpomínkový rozhovor člena DG 307 v magazínu UNI uvádí únor 1975, zatímco ČT Bigbít a soudní dokumentace uvádějí červen, respektive 21. 6. 1975. V katalogu je použito přesné datum archivního soudního pramene; rozpor je zachován v eventu a source dossier.
+- **Postupice 1. 9. 1974 (event 000305):** nově nalezené svědectví Svatopluka Karáska označuje místo jako postupickou sokolovnu; jeho soudní obhajoba hovoří o hostinském sále a soudní spis o místním kinosále. Proto se zatím nezakládá venue a event zůstává s venue_id null.
+- **Negativní metodická kontrola:** nahrávka DG 307 z hradu Houska (XI/1975) je v katalogu vydavatele označena jako studiová nahrávka, proto nevzniká koncertní event. Přehrávky DG 307 u Zábranských na podzim 1975 byly kvalifikačním posouzením, nikoli veřejným koncertem; nepřevádět je na koncertní event.
+- **Zahraniční kontrola:** hledání v němčině a polštině podle názvů kapel, míst a let 1974–1975 nepřineslo nezávislý dobový pramen, který by přidal novou událost nebo rozhodl spornou lokaci.
+- Zdroje: oficiální archiv PPU (diskografie a historie), ČT Bigbít – DG 307, Guerilla Records – *Historie hysterie*, magazín UNI (vzpomínky Svatopluka Karáska a člena DG 307), archivní soudní dokumentace ABS a ÚSTR.
+- Counters: band **569**, venue **144**, event **460**, tour **3**. Produkční import neproveden.
+
+### Přesné pokračování
+1. Pokračovat chronologicky rokem **1975**: prověřit koncert DG 307 a PPU v Klukovicích 20. 12. 1975, další doložené soukromé akce a personální vazby po koncertu v Kostelci.
+2. Následně vytěžit **II. festival druhé kultury v Bojanovicích 21. 2. 1976** z dobových pramenů, včetně kompletního line-upu, pořadatelů, místa a rozlišení skutečně vystupujících od plánovaných.
+3. Dále rozvíjet větve DG 307, PPU, Umělá hmota a dalších doložených skupin podle ověřených koncertních a personálních vazeb; nezaměňovat studia, přehrávky a koncerty.
+4. Pokračovat v německé a polské rešerši u každé nové historické větve; bez ověřitelného pramene nepřidávat spekulativní vazby.
+5. Produkční import zůstává zakázán.
