@@ -1999,3 +1999,23 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Zdroje: https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-11.html ; https://muzika-komunika.blogspot.com/2014/10/in-flagranti-ziny-re-upload.html ; https://www.bazar.sk/vyhladavanie/?p%5Bkeyword%5D=kniha+slovensky&p%5Bpage%5D=43&p%5Bparam5%5D=6 ; https://www.allmusic.com/artist/the-4-skins-mn0000752151 ; https://www.allmusic.com/artist/cro-mags-mn0000781766/biography ; https://www.londonmuseum.org.uk/collections/london-stories/how-london-shaped-the-clash/
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+## Jarocin ’87 – Dekret a navazující krakovská větev (2026-12-04)
+
+### Potvrzené vystoupení Dekretu
+- Vlastní archiv skupiny Dekret uvádí konkrétní vystoupení na malé scéně v amfiteátru festivalu Jarocin ’87 dne 5. 8. 1987 ve 13:04. Text z roku 2024 popisuje debut kapely na festivalu a potvrzuje, že koncert odehráli celý; samostatný příspěvek z roku 2021 uvádí stejný den, scénu a sestavu.
+- Vznikl profil Dekret 000488 (PL, Kielce). Základní historie podle přepisu hesla Punk Rock Encyklopedie: založení koncem roku 1981, garážové období 1982–1986, od roku 1986 sestava Piotr „Broda“ Stanek, Jarosław „Jarp/Pisklak“ Pisarski, Ryszard „Rysiu“ Szczęk a Artur „Kajtek“ Kobus; styl od punk rocku k prvkům hardcore a metalu.
+- Event 000414 byl doplněn o Dekret jako performed. Přesný čas 13:04 je ponechán v poznámce a zdroji, nikoli v obecném čase celého festivalu.
+- Zdroje: https://dekret-kielce-punk.blogspot.com/2024/08/dekret-37-lat-temu-w-jarocinie.html ; https://dekret-kielce-punk.blogspot.com/2021/06/dekret-jarocin-87.html ; https://dekret-kielce-punk.blogspot.com/2022/12/dekret-dodany-do-punk-rock-encyklopedia.html
+
+### Další doložená koncertní stopa Dekretu
+- Vlastní archiv kapely uvádí koncert 22. 5. 1987 v krakovském klubu Rotunda společně s Püdelsi a Milion Bułgarów (One Million Bulgarians). Dekret uvádí sestavu Broda Stanek, Jarp Pisarski, Rysiu Szczęk a Kajtek Kobus.
+- Tato stopa je zatím pouze v profilu Dekret a není vytvořen samostatný event. Před zápisem akce je nutné ověřit identitu a profily Püdelsi a One Million Bulgarians, existenci místa Rotunda v katalogu a případné další nezávislé doklady koncertu.
+- Zdroj: https://dekret-kielce-punk.blogspot.com/2021/06/dekret-koncert-krakow-rotunda-22061987.html
+
+### Další krok
+1. Ověřit a rozpracovat koncert Dekret – Püdelsi – One Million Bulgarians, Kraków, Rotunda, 22. 5. 1987; rozlišit One Million Bulgarians od dřívějšího projektu Red Star a ověřit přesný název kapely.
+2. Projít polský dobový tisk a archivní recenzi Jana Skaradzińského v Non Stop k Jarocinu ’87, hledat další jmenovitě potvrzené skutečné účinkující, nikoli pouze kapely v programu nebo pozvané do finále.
+3. Následně prověřit Dekret na Jarocinu ’88 a další jeho koncerty, pokud povedou k doloženým vazbám v historické síti.
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
