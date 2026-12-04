@@ -1,0 +1,76 @@
+{
+  "type": "event",
+  "title": "Přehlídka mladých talentů – VŠ klub Oko, 26. 11. 1986",
+  "reliability": "academic",
+  "note": "První veřejné vystoupení Znouzectnosti na svépomocném minifestu. Line-up normalizován podle akademické práce; rozpor s pozdějšími retrospektivami (O.P.M. vs. AK Plech, Tepláková holka) je zachován v eventu.",
+  "sources": [
+    {
+      "url": "https://www.znc.cz/archive/index/detail/id/183",
+      "note": "Primární archiv kapely potvrzuje přesné datum, místo a minifest; zmiňuje OPM, Tančírnu a PVC."
+    },
+    {
+      "url": "https://www.znc.cz/archive/index/detail/id/128",
+      "note": "Retrospektiva uvádí OPM, PVC, Tančírnu a Teplákovou holku."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/pomucky/petrova_zapomenuta-generace-a-samizdat-na-plzensku-80-let-20-st.pdf#page=66",
+      "note": "Jana Petrová uvádí AK Plech, PVC a Tančírnu; AK Plech rozlišuje od O.P.M., která vznikla na jaře 1987."
+    },
+    {
+      "url": "https://www.plzenskekapely.cz/uk/znouzectnost-triceti-letech-miste-cinu-zahrala-klubu-ok",
+      "note": "Výroční reportáž potvrzuje datum a návrat Znouzectnosti do klubu po třiceti letech."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000487",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000144",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000607",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000608",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000609",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000151",
+      "fields": [
+        "name",
+        "address"
+      ]
+    }
+  ]
+}
