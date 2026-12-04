@@ -26,3 +26,15 @@ Vytěžit Voknoviny č. 10 (září 1988) a č. 11 (listopad 1988), potom ověř
 
 ### Další přesné pokračování
 Vytěžit Voknoviny č. 11 (listopad 1988), prověřit černošické „Velvety“, dále rozvíjet profily 000576/000577 a dokončit polskou rešerši Marchewky. Neopakovat č. 9 ani 10.
+
+
+## Attack č. 2/1988 – Suicidal Commando (2026-12-04)
+
+- Kompletní OCR druhého čísla se zatím nepodařilo zpřístupnit; Scriptum bibliograficky potvrzuje 2/88, ale jeho textový odkaz na PDF není v dostupném zobrazení čitelný. Detailní dílčí rešerše: attack-1988-02.md.
+- Citace Attacku č. 2 v retrospektivním článku Disorderbrain zpřesňuje debut Suicidal Commando (000211) v Jahodnici na **31. 7. 1987**. Event 000262 byl opraven a soubor přejmenován podle přesného data.
+- Založen event **000468** – poslední doložené vystoupení Suicidal Commando v kulturním středisku v Praze-Řepích, červenec 1988. Přesný den a název prostoru nejsou známy; venue_id zůstává null.
+- Profil 000211 doplněn o rané označení A.W.B., přibližně deset koncertů, poslední vystoupení a rozpor v rané sestavě „Janid“ vs. „Wonid“. Nezakládán samostatný profil A.W.B. ani nové venue.
+- Attack index propojen s kapelou 000211 a debutem 000262. Counters: band **578**, venue **147**, event **468**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Získat kompletní OCR Attacku č. 2; ověřit Janida a pražské kulturní středisko v Řepích; následně vytěžit Voknoviny 5–11/1988 a vrátit se k odděleným ročníkům Třanovic 1982/1983/1985. Neopakovat již zpracované články a nepřidělovat ID bez ověření.
