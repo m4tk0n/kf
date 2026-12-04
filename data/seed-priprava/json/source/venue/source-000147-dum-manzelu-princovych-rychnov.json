@@ -1,0 +1,51 @@
+{
+  "type": "venue",
+  "title": "Dům manželů Princových (čp. 138), Rychnov",
+  "reliability": "contemporary_document_and_memory_archive",
+  "note": "Soukromý dům Květy a Jana Princových v Rychnově u Verneřic, okres Děčín, čp. 138. Dne 9. 7. 1977 se zde konal rozlučkový koncert The Plastic People of the Universe s Paulem Wilsonem. V domě byl uzavřený, zvukově izolovaný sál; objekt byl státem vyvlastněn a v roce 1978 zbořen.",
+  "sources": [
+    {
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Hneda-kniha.pdf#page=353",
+      "note": "Archivní materiál StB identifikuje soukromý dům manželů Princových v Rychnově jako čp. 138 a plánuje na 9. 7. 1977 koncert PPU."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/studie/studie_1977_054_ocr.pdf#page=88",
+      "note": "Dobový dokument ve Studiích potvrzuje, že se 9. 7. 1977 v soukromém domě čp. 138 manželů Jana a Květy Princových uskutečnil improvizovaný hudební recitál."
+    },
+    {
+      "url": "https://www.mistapametinaroda.cz/?id=2762&lc=cs",
+      "note": "Paměť národa identifikuje barák Květy a Jana Princových v Rychnově a potvrzuje koncertní rozloučení s Paulem Wilsonem 9. 7. 1977; dům byl zbořen v roce 1978."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000147",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000463",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Přesné souřadnice ani uliční název pro zaniklý dům nebyly nezávisle ověřeny."
+  ]
+}
