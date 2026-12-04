@@ -1,0 +1,44 @@
+{
+  "type": "event",
+  "title": "Koncert Orlíku – Klub Delta",
+  "reliability": "secondary",
+  "note": "Doložený koncert Orlíku v klubu Delta 28. 4. 1989.",
+  "sources": [
+    {
+      "url": "https://orlik198891.estranky.cz/clanky/koncerty/prvni-koncerty.html",
+      "note": "Koncertní kronika uvádí datum 28. 4. 1989, Klub Delta, sídliště Dědina, a setlist Orlíku."
+    },
+    {
+      "url": "https://www.revize-casopis.cz/vsechny-clanky/esej/svedkove-doby-prelomu/",
+      "note": "Historie klubu Delta a jeho původ v kulturním domě na sídlišti Dědina."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000485",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000602",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000150",
+      "fields": [
+        "name",
+        "address"
+      ]
+    }
+  ]
+}
