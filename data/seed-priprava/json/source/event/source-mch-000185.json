@@ -4,7 +4,7 @@
   "url": "https://www.mchband.cz/archiv_koncerty.html",
   "domain": "mchband.cz",
   "reliability": "primary",
-  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-06-03 – Open Air Festival – MCH Band; místo: Open Air Festival.",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-06-03 – Open Air Festival – MCH Band; místo: Open Air Festival. Druhý zdroj: ČT Bigbít uvádí druhý koncert Buřinek II na jaře 1989 v Dolní Lhotě společně s MCH Bandem. Přesné datum ČT neuvádí, proto je účast Buřinek II u 3. 6. 1989 označena jako ne zcela potvrzená.",
   "links": [
     {
       "entity_type": "event",
@@ -21,6 +21,14 @@
     {
       "entity_type": "band",
       "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000181",
       "fields": [
         "name",
         "concert_history"
