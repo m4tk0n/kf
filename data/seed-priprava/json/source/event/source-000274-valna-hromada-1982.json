@@ -4,7 +4,7 @@
   "url": "https://www.mchband.cz/archiv_koncerty.html",
   "domain": "mchband.cz",
   "reliability": "primary",
-  "note": "Oficiální koncertní archiv MCH Bandu uvádí premiéru pořadu Krokodlak na přehlídce Valná hromada v Brně. UNI a svědectví Mikoláše Chadimy v iDNES potvrzují účast Ještě jsme se nedohodli; ČT Bigbít uvádí také Odvážné bobříky.",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí premiéru pořadu Krokodlak na přehlídce Valná hromada v Brně. UNI a svědectví Mikoláše Chadimy v iDNES potvrzují účast Ještě jsme se nedohodli a Odvážných bobříků.",
   "links": [
     {
       "entity_type": "event",
@@ -27,6 +27,14 @@
     {
       "entity_type": "band",
       "id": "000234",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000236",
       "fields": [
         "name",
         "concert_history"
