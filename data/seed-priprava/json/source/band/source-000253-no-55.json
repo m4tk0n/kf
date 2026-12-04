@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "title": "NO 55 – historie skupiny",
+  "url": "https://www.ddr-tanzmusik.de/index.php?title=NO_55",
+  "domain": "ddr-tanzmusik.de",
+  "reliability": "secondary",
+  "note": "Německý přehled uvádí založení v Berlíně v prosinci 1981, členy, krátkodobý název Enno a rozpad v roce 1989. Voknoviny dokládají vystoupení v Plzni v roce 1987.",
+  "searched_languages": [
+    "de",
+    "cs"
+  ],
+  "negative_findings": [
+    "Další koncertní vazby NO 55 v československých zdrojích zatím nebyly dohledány."
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000253",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000304",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
