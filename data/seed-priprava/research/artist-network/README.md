@@ -2054,3 +2054,12 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Kolaboranci `000492` (Szczecin): vznik 1986, raná sestava, změna bubeníka v roce 1987, varianta názvu Kolaboranci–Kolaborawo a dobová recenze jedenácti odehraných skladeb v Jarocinu.
 - Pro všechny tři kapely jsou založeny samostatné source JSON a aktualizovány polské indexy. Event `000414` nyní odkazuje na jejich profily.
 - Zdroje: https://punkowastrona.wordpress.com/2021/07/14/kiedys-to-grali-76-aurora-restrykcja-noah-noah/ ; https://ordynacka.pl/wp-content/uploads/2020/12/Punkowcy-i-okularnicy.pdf#page=12 ; https://bibliotekapiosenki.pl/zespoly/Chlopcy_z_Placu_Broni ; https://www.radiokrakow.pl/muzyka/pamiec-o-nim-nie-zaginie-powrot-zespolu-chlopcy-z-placu-broni-34072/59578 ; https://www.jimmyjazz.pl/Reaktywowali-sie-KOLABORANCI-blog-pol-453.html ; https://bc.wbp.lodz.pl/Content/64878/Odglosy1987nr40a.pdf#page=11
+
+
+### Jarocin ’87 – další čtyři ověřené kapely
+- Defekt Muzgó `000493` (Wałbrzych): historická posloupnost Bunt → Defekt Mózgu → Defekt Muzgó; dobový přehled a dochovaný videozáznam potvrzují návrat na Jarocin v roce 1987. Pravopisné varianty jsou zachovány jako aliasy.
+- Dragon `000494` (Katowice): thrashmetalová skupina založená v roce 1984; městský profil Katowic potvrzuje vystoupení na Jarocinu ’87. Zahrnuta podle historického pravidla i přes metalový žánr.
+- Farben Lehre `000495` (Płock): punkrocková kapela založená v září 1986; oficiální historie a digitální biblioteka potvrzují účast na Jarocinu od roku 1987.
+- Sex Bomba `000496` (Legionowo): punkrocková kapela založená v roce 1986; její biografie potvrzuje vystoupení na Jarocinu v roce 1987.
+- Všechny čtyři profily mají samostatné source JSON a polské indexy; event `000414` je propojen s jejich ID. Přesné dny ani časy jejich vystoupení nebyly doloženy.
+- Zdroje: https://punkowastrona.wordpress.com/2021/04/14/z-cyklu-kiedys-to-grali-63-defekt-muzgo/ ; https://www.youtube.com/watch?v=kx8ssXVDphs ; https://www.wkatowicach.eu/miasto/brynow-osiedle-zgrzebnioka-/Poznajcie-laureatow-Nagrody-Prezydenta-Miasta-Katowice-w-dziedzinie-kultury-Zdjecia/idn%3A7365 ; https://www.farbenlehre.plocman.pl/historia.htm ; https://bibliotekapiosenki.pl/zespoly/SexBomba ; https://wiararocka.com/wiara-rocka/czy-wiesz-ze/sex-bomba-lekcja-historii-czyli-woda-woda-woda-4732/
