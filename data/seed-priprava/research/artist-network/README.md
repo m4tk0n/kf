@@ -2879,3 +2879,19 @@ Další krok:
 - **000451** – 22. 2. 1977, Klub 1 – Strahov (**venue 000138**), další doložené uvedení pořadu.
 - Obě akce propojeny s Extempore (**000248**); datum a místa potvrzuje oficiální koncertní archiv MCH Bandu, kontext doplňuje retrospektiva Jaroslava Riedela v UNI.
 - Counters nyní: band **546**, venue **141**, event **451**, tour **3**. Produkční import neproveden.
+
+
+## 4. Pražské jazzové dny – vytěžení denních programů 18.–23. 3. 1976 (2026-12-04)
+
+- Dohledán oficiální denní přehled všech šesti dnů 4. PJD na webu Jazzové sekce a ověřena existence šesti samostatných dobových OCR programů na Scriptum a šesti digitalizovaných sešitů v Knihovně Popmusea.
+- Zpracován pracovní soupis oddělených scén: 18. 3. Divadlo hudby; 19. 3. Rokoska a Městská knihovna; 20. 3. Rokoska a Městská knihovna; 21. 3. Lucerna (dvě totožná vystoupení 13:30 a 19:30); 22. 3. Lucerna; 23. 3. Lucerna.
+- Nově zachycené programové vazby zahrnují mimo jiné Ultra, Argus, Fluidum, Novum, J 4, Frekvenci, Marsyas, Traditional Jazz Studio, Metropolitan Jazz Band, Indigo, Steamboat Stompers, Hot Club, Spirituál kvintet, Classic Jazz Collegium, Classic Jazz Memorial, Jazz Fiddlers, Pražský dixieland, Originální pražský synkopický orchestr, Krakatit, Mahagon, E.T.C., Nikomu ani moog, Orchestr Gustava Broma, Jazz Sanatorium Luďka Hulana, Celulu, Jazz Q, Impuls a Pražský Big Band. Jde o výzkumný soupis, nikoli o již založené profily nebo potvrzené nové eventy.
+- U nejednoznačných historických názvů (zejména Ultra, Argus, Fluidum, Novum, J 4 a Frekvence) se zatím nezakládají profily bez dalšího ověření identity. Osoby a jednorázová označení projektů se nesmějí automaticky měnit na kapelní entity.
+- Založen samostatný výzkumný dokument `1976-03-4-prazske-jazzove-dny.md` s denním soupisem, zdroji, negativním výsledkem zahraniční rešerše a přesnými kroky k dalšímu ověření.
+- Primární zdroje: https://jazzova-sekce.cz/4-prazske-jazzove-dny/ ; https://scriptum.cz/cs/periodika/jazzova-sekce ; https://www.popmuseum.cz/knihovna/programy-a-bulletiny/zpravodaje-prazskych-jazzovych-dnu . OCR programu 23. 3. 1976: https://files.scriptum.cz/scriptum/jazzova-sekce/1976-03-23_4-prazske-jazz-dny_ocr.pdf .
+
+### Přesné pokračování
+1. Vytěžit denní PDF/OCR 19.–23. 3. 1976 a vyřešit identitu dosud nejednoznačných skupin; porovnat všechny názvy s existujícími band indexy.
+2. Založit samostatné eventy pro potvrzené scény v Městské knihovně a Lucerně; zachovat oddělení od již existujícího eventu 000449 na Rokosce 20. 3. a oba časy 21. 3.
+3. Následně chronologicky zpracovat koncerty Elektrobusu 19. 3.–27. 5. 1976 podle oficiálního archivu MCH Bandu; Klukovice 27. 3. zaznamenat pouze jako zrušenou/plánovanou událost.
+4. Neimportovat do produkce.
