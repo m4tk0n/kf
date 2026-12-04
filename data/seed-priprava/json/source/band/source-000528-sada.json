@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "title": "SADA – profil a lokální koncertní historie",
+  "url": "https://www.benatky.cz/modules/file_storage/download.php?file=1cebd8fd%7C1901#page=20",
+  "domain": "benatky.cz",
+  "reliability": "primary",
+  "note": "Dobový Zpravodaj Benátecka 5/1989 je místní primární pramen: uvádí vznik skupiny SADA v Benátkách nad Jizerou v prosinci 1987, melodicko-hardrockový styl, vlastní skladby, rozhlasové nahrávky, přípravu druhého videoklipu, iniciaci benefičního festivalu v roce 1988 a účast na koncertech pro Arménii. Zpravodaj 7/1988 potvrzuje SADA jako posledního účinkujícího na festivalu 18. 6. 1988. Zahraniční rešerše EN/DE/PL/HU nepřinesla nezávislý relevantní pramen.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000528",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000428",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl",
+    "hu"
+  ],
+  "negative_findings": [
+    "Mimo místní dobové zpravodaje nebyl nalezen nezávislý zahraniční pramen ani bezpečně ověřená jména členů či úplná diskografie."
+  ]
+}
