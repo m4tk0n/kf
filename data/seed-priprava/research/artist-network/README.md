@@ -2412,3 +2412,24 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 2. Dohledat přesný záznam/termín dalšího live videa Egypta z roku 1989 (skladby „Egypt“ a „Nebeská noc“, kamera Tomáš Procházka); neodhadovat datum ani místo.
 3. Prověřit, zda je možné potvrdit koncert Egypta v klubu Mír v Uherském Hradišti v roce 1991, který je zatím pouze nejistou vzpomínkou.
 4. Pokračovat přes personální síť Petra Kumandžase, Ivana Pelíška a Jiřího Egrta; odlišovat Egypt od pozdějšího Jolly Joker & The Plastic Beatles of the Universe.
+
+
+## Egypt – potvrzený koncert v Uherském Hradišti v létě 1991 (2026-12-04)
+
+- Nejistá vzpomínka na první vystoupení Egypta v Míru byla nově potvrzena výrazně lepším místním pramenem: Jiří Králík, jeden z prvních provozovatelů prostoru, v rozhovoru pro iDobryDen vzpomíná, že v létě 1991 se zde konala výstava surrealistické skupiny spojená s koncertem Egypta; v sále bylo přibližně 600 lidí.
+- Stejná vzpomínka byla publikována také ve sborníku Kultura na Slovácku. Není to přesné datum, ale je to nezávislé vydání stejného svědectví, nikoli nutně druhý nezávislý svědek.
+- Městská encyklopedie identifikuje budovu jako Kino Mír, historická adresa Náměstí Míru 765. Kino zde fungovalo do roku 1990; v roce 1991 přešla budova do vlastnictví města a začala být používána pro kulturní akce.
+- Důležitá časová nuance: podle Jiřího Králíka se první oficiální klubová akce konala až 18. 10. 1991 (koncert Pepy Nose). Egyptův letní koncert tedy nezapisovat jako běžný koncert po otevření klubu; event je navázán na historickou budovu Kina Mír / budoucího Klubu Mír.
+- Založen event **000427 Egypt – koncert při surrealistické výstavě**, datum pouze 1991-xx-xx, venue **000126 Kino Mír (budoucí Klub Mír)**, adresa Náměstí Míru 765. Účast Egypta je potvrzena; přesný den a měsíc zůstávají neznámé.
+- Založen source JSON pro event a venue, aktualizován profil Egypt 000518, jeho source JSON, index CZ 1991 a index venues. Produkce nedotčena.
+
+Zdroje:
+- https://www.idobryden.cz/kultura/mir-tak-to-je-kult-aneb-vzpominky-zasvecenych-38295.html
+- https://www.ddk.cz/repository/papers/a2cb0416-7857-11e6-802c-005056ab0011.pdf#page=14
+- https://encyklopedie.mesto-uh.cz/home-muh/?acc=profil_domu&load=2045
+- https://theses.cz/id/6gi3me/Rozvoj_kin_na_Uherskohradi__sku.pdf?stahnout=1%3Bdk%3DGuc6lKnP#page=65
+
+Další krok:
+1. Dohledat originál fakezinu Trip 10:15 (1990) a ověřit, zda existuje nahrávka/demo Egypt s rokem 1990 a jak se jmenuje.
+2. Dohledat datum a místo dalšího live videa Egypta z roku 1989 (skladby „Egypt“ a „Nebeská noc“, kamera Tomáš Procházka).
+3. Pokračovat přes Petra Kumandžase, Ivana Pelíška a Jiřího Egrta; prověřit koncertní vazby jejich dalších kapel, ale nevytvářet nové eventy bez konkrétního programu nebo termínu.
