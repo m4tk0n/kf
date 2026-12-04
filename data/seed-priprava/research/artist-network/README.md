@@ -1239,3 +1239,38 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 6. Pokračovat do 80. let přes prameny Vokno, samizdat, archivy účastníků a ÚSTR; zahrnout i méně známé regionální projekty, pokud jsou identifikovatelné.
 
 - Tento krok zatím mění metodiku a pořadí výzkumu; žádný nový koncertní event ani kapelní profil nebyl vytvořen pouze na základě přehledového článku. Counters se nemění. Produkční import zůstává zakázán.
+
+
+## Československý underground – první uložená dávka profilů a Postupice 1974 (4. 12. 2026)
+
+### Nové profily kapel
+- `000258` The Plastic People of the Universe – Praha, vznik 1968, underground/experimental/psychedelic rock; první etapa 1968–1986, obnova 1997. Profil: `json/band/cz/t/000258_the-plastic-people-of-the-universe.json`.
+- `000259` DG 307 – Praha, vznik 1973, underground/experimental/spoken word; etapy 1973–1976, 1979–1980 a od 1992. Profil: `json/band/cz/d/000259_dg-307.json`.
+- `000260` Umělá hmota – Praha, vznik 1973/74, první etapa do 1978, obnovení 1989; rozštěpení na UH II a UH III zachyceno jako historické názvové větve. Profil: `json/band/cz/u/000260_umela-hmota.json`.
+- `000261` The Hever & Vaselina Band – Nová Ves u Chomutova, doložené období 1975–1980, obnova cca v polovině 90. let. Profil: `json/band/cz/t/000261_the-hever-vaselina-band.json`.
+- `000262` Sen noci svatojánské band – částečný profil; doložen jako účinkující v Postupicích 1974, město a časová osa zatím neověřeny. Profil: `json/band/cz/s/000262_sen-noci-svatojanske-band.json`.
+- `000263` Old Teenagers – Praha; doloženi v Postupicích 1974. Pozdější název Classic Rock'n'Roll Band je zachycen jako alias/názvová etapa; zdroje se rozcházejí v datu přejmenování 1977/1978. Profil: `json/band/cz/o/000263_old-teenagers.json`.
+- `000264` Goldberg Grass Band – částečný profil, bluegrass, doloženi v Postupicích 1974; další biografické údaje neověřeny. Profil: `json/band/cz/g/000264_goldberg-grass-band.json`.
+- `000265` Aktual – Mariánské Lázně, 1967–1972, experimentální/avantgardní rock; zdokumentován vliv na DG 307 a PPU. Profil: `json/band/cz/a/000265_aktual.json`.
+- `000266` Adept – částečný profil pražské hard-bluesové skupiny; doloženi v souvislosti s Rudolfovem 30. 3. 1974. Profil: `json/band/cz/a/000266_adept.json`.
+- `000267` Bílé světlo – Humpolec, 1973–1977, underground/jazz rock; akademický zdroj dokládá účast na Bojanovicích 1976. Profil: `json/band/cz/b/000267_bile-svetlo.json`.
+- Ke všem deseti profilům existují samostatné source JSON a aktualizované abecední indexy. Neznámá data zůstávají null; žádné pole members nebylo přidáno.
+
+### Event 000305 – První festival druhé kultury, Postupice, 1. 9. 1974
+- Založen event `000305` v `json/event/cz/1974/09/1974-09-01_000305_prvni-festival-druhe-kultury.json` a source `json/source/event/source-000305-prvni-festival-druhe-kultury.json`.
+- Line-up kapel: Old Teenagers (000263), Sen noci svatojánské band (000262), Goldberg Grass Band (000264), DG 307 (000259), The Plastic People of the Universe (000258). Charlie Soukup a Svatopluk Karásek jsou uvedeni v poznámce jako sóloví písničkáři, ne jako kapely.
+- Místo konání je zatím jen obec Postupice; konkrétní dům/objekt není doložen, proto `venue_id:null`. Nevytvářet domnělou venue.
+- Zdroje: ČT Bigbít – Underground II; profil DG 307; archivní popis filmu Jana Ságla „Hanibalova svatba“ (ArchivTV / MFDF Jihlava).
+
+### Další ověřené stopy a rozpory
+- DG 307 a PPU: 8. 7. 1973 vystoupení v restauraci Na Zavadilce v Klukovicích společně s Ale a Jazz; 7. 10. 1973 další vystoupení v Klukovicích, při němž měla premiéru DG 307. Česká televize na profilu DG 307 první vystoupení DG 307 popisuje obecně jako červenec, zatímco archiv PPU přesně datuje červencovou akci na 8. 7. a říjnovou premiéru DG 307 na 7. 10. Nezaměňovat obě události a nepřepisovat datum červencového koncertu na říjen.
+- Rudolfov, 30. 3. 1974: ČT Bigbít a Místa Paměti národa uvádějí plánované PPU, DG 307 a Adept; ČT/PPU historie uvádí, že skutečně začal hrát Adept, zatímco jiný pamětnický popis říká, že hudebníci pouze ladili nástroje. Přesný průběh účasti Adeptu je tedy rozporný. PPU a DG 307 nevystoupili. Restaurace se v pramenech objevuje jako Amerika / Na Americe.
+- Bojanovice, 21. 2. 1976: PPU archiv uvádí The New Old Teenagers, Umělá hmota III s hostujícím Egonem Bondym, Umělá hmota II, Sanhedrin, Doktor Prostěradlo Band, Bílé světlo a The Hever And Vazelína; písničkáři Soukup a Karásek. Založit další profily a event až po deduplikaci všech názvových variant a ověření proti dalším zdrojům.
+- Counters po této dávce: band `000267`, venue `000095`, event `000305`, tour `000002`. Produkční import zůstává zakázán.
+
+### Další postup
+1. Zpracovat obě klukovické události odděleně: 8. 7. 1973 (PPU + Ale a Jazz; doložit i DG 307? ne, premiéra až říjen) a 7. 10. 1973 (PPU + Ale a Jazz + první vystoupení DG 307). Nejprve ověřit venue Na Zavadilce a identitu Ale a Jazz.
+2. Zpracovat Rudolfov 30. 3. 1974 jako přerušenou akci, včetně ověření venue Amerika/Na Americe a rozdílu mezi „Adept hrál několik skladeb“ versus „pouze ladili nástroje“.
+3. Rozpracovat soukromé vystoupení v ateliéru Jaroslava Kadlece 2. 6. 1974; oddělit skutečné účinkující PPU a DG 307 od přítomných hostů.
+4. Zpracovat Bojanovice 21. 2. 1976 a Hrádeček 1. 10. 1977; pokračovat Novou Vískou 1979 přes existující eventy 000302/000303.
+5. Pro každou nově nalezenou kapelu do 1990 doplnit profil a zdroje; u každé akce ověřit line-up, datum, lokaci a stav účasti samostatně.
