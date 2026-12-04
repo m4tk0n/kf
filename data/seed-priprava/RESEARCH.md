@@ -11,6 +11,15 @@ Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tour
 - After 1990, include non-punk genres only where a documented punk connection remains.
 - Include foreign bands and venues only when they are directly linked to a Czech or Slovak band/event in this research. Do not recursively build unrelated foreign scenes.
 
+## Historical and international source coverage
+
+- For every historical record dated on or before 31 December 1990, search both Czech/Slovak sources and relevant foreign-language sources. This is mandatory even when the event took place in Czechoslovakia or the band is Czech/Slovak.
+- Search in languages relevant to the connected scene and geography, not only English: for example German, Polish, Hungarian, Austrian/German regional sources, and the language of any country visited by a Czech/Slovak band. Include foreign archives, contemporary press, fanzines, venue/festival archives, discographies, posters, and first-person recollections.
+- Foreign-language sources are useful for confirming tours abroad, festival bills, visiting bands, venue identities and historical spellings, as well as independently corroborating domestic events.
+- Keep the graph boundary: foreign bands and venues are recorded only when directly connected to a Czech or Slovak band/event already in the researched network. Do not expand an unrelated foreign scene.
+- Record the searched languages, source URLs and useful negative findings in the relevant source record or branch checkpoint. A historical event is not considered fully researched until relevant foreign-language searches have been attempted or a clear reason why they are not applicable is recorded.
+- Translate and normalize source information carefully; preserve original event, band and venue spellings in aliases/notes where useful. Do not treat machine translation or an unsourced repost as independent corroboration.
+ 
 ## Graph expansion
 
 - Treat the catalogue as a graph: band ↔ event/festival ↔ venue, plus band ↔ band links supported by shared line-ups, membership histories, collaborations or documented scene relationships.
