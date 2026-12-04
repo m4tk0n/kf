@@ -1,0 +1,75 @@
+{
+  "type": "event",
+  "title": "Rockový festival na Vojnárce – Benátky nad Jizerou",
+  "url": "https://www.benatky.cz/modules/file_storage/download.php?file=e1faf4d0%7C1912#page=11",
+  "domain": "benatky.cz",
+  "reliability": "primary",
+  "note": "Dobová reportáž „Rockové kapely na Vojnárce“ ve Zpravodaji Benátecka (červenec 1988) uvádí skutečný koncert v sobotu 18. 6. 1988 v areálu letního kina. Účinkovalo pět skupin v pořadí Orient, Projektil, Dux, Soda a na závěr domácí SADA. Festival iniciovala SADA a výtěžek byl určen na část vybavení laboratoře pro výzkum AIDS při Krajské hygienické stanici v Praze. Červnový předběžný program avizoval termín 16. 6. od 14:00; následná reportáž po konání akce však výslovně potvrzuje 18. 6., proto je použit pozdější skutečný termín. Soda zatím není bezpečně identifikována a nemá připojený band ID.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000428",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000127",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000525",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000526",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000527",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000528",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl",
+    "hu"
+  ],
+  "negative_findings": [
+    "Soda je v primárním reportu uvedena pouze názvem. Nebyl nalezen dostatečně průkazný další zdroj, který by identifikoval konkrétní kapelu; profil ani ID proto nebyly vytvořeny.",
+    "Zahraniční rešerše v angličtině, němčině, polštině a maďarštině nepřinesla relevantní nezávislé prameny."
+  ]
+}
