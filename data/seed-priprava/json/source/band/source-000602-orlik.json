@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "Orlík",
+  "reliability": "secondary",
+  "note": "Profil Orlík byl doplněn v souvislosti s festivalem Live in Bzenec 29. 6. 1991.",
+  "sources": [
+    {
+      "url": "https://orlik198891.estranky.cz/clanky/koncerty/seznam-koncertu--aktualizace--rijen-2024-.html",
+      "note": "Retrospektivní koncertní seznam uvádí festival Bzenec 1991 a shrnuje sestavy i historii skupiny."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000602",
+      "fields": [
+        "name",
+        "description",
+        "genres"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000484",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
