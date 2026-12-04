@@ -68,7 +68,7 @@ Ověřit, zda nahrávka Suicidal Commando z Opatova 1988 pochází z festivalu 1
 ## Voknoviny č. 11/1988 – další koncertní síť (2026-12-04)
 
 - Založen event **000475** – veřejná premiéra Underground Alkohol Bandu 7. 11. 1987 v Lidovém domě ve Starém Plzenci; historická adresa zatím není určena.
-- Založen event **000474** – poslední koncert Underground Alkohol Bandu 30. 9. 1988 s Mony a Klid; Lidový dům byl uzavřen a účastníci se přesunuli do neznámého lokálu. Profil 000576 uzavřen rokem 1988.
+- Založen event **000474** – poslední koncert Underground Alkohol Bandu 30. 9. 1988 s Mony a Klid; Lidový dům byl uzavřen a účastníci se přesunuli do nedalekého lomu. Profil 000576 uzavřen rokem 1988.
 - Založen event **000476** – Vokno na Vltavě 30. 9. 1988 na parníku Vltava, nové venue **000148**. Line-up: Tátova vepřová pečínka, Rány z těla a pravděpodobně Orchestr Bissext (Voknoviny OCR: „Orchestr busext“).
 - Založen event **000477** – punkový večer v Mladé Boleslavi 23. 9. 1988 s T.P.B.; Debustrol a jedna neznámá kapela jsou v poznámce, bez importu do užší punkové sítě.
 - Nové profily **000584 Mony a Klid**, **000585 Tátova vepřová pečínka**, **000586 Rány těla**, **000587 T.P.B.**; Orchestr Bissext 000197 doplněn o předběžnou vazbu.
