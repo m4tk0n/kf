@@ -1,0 +1,45 @@
+{
+  "type": "venue",
+  "title": "Športová hala Pasienky – Bratislava",
+  "url": "https://register-architektury.sk/objekt/126-sportova-hala-pasienky",
+  "domain": "register-architektury.sk",
+  "reliability": "high",
+  "note": "Dobová reportáž lokalizuje Čertovo kolo 26. 10. 1987 do sportovní haly Na Pasienkoch. Městský památkový soupis a registr moderní architektury potvrzují adresu Trnavská cesta 29 a realizaci haly v roce 1962.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Přímá reportáž: Bratislava, 26. 10. 1987, sportovní hala Na Pasienkoch."
+    },
+    {
+      "url": "https://register-architektury.sk/objekt/126-sportova-hala-pasienky",
+      "note": "Adresa Trnavská cesta 29, realizace 1962."
+    },
+    {
+      "url": "https://zastupitelstvo.bratislava.sk/data/att/33157.pdf#page=66",
+      "note": "Městský památkový soupis uvádí sportovní halu Pasienky od roku 1962 na Trnavské cestě 29."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000129",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
