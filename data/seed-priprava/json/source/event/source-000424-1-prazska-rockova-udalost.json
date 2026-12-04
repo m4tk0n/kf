@@ -1,0 +1,76 @@
+{
+  "type": "event",
+  "title": "1. pražská rocková událost",
+  "url": "https://bandzone.cz/akutniotrava",
+  "domain": "bandzone.cz",
+  "reliability": "primary",
+  "note": "Vlastní biografie účinkující Akutní otravy dokládá datum 29. 4. 1992, lokalitu Štvanice a částečný line-up: Půlnoc, Hudba Praha, Prouza, Priessnitz a Slobodná Európa. Akutní otrava zde odehrála svůj poslední koncert.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000424",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000124",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000511",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000512",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000513",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000514",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000507",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000515",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
