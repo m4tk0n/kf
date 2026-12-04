@@ -2749,3 +2749,22 @@ Další krok:
 2. Získat **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986.
 3. Pokračovat v extrakci OCR **Schrott Magazinu** a dalších čísel Sado-Maso; záznamy propojovat do tří hran.
 4. Zahraniční kapely a místa ukládat pouze při přímé vazbě na CZ/SK kapelu nebo událost; neimportovat do produkce.
+
+
+## Zóna A + HNF – Drahovce, listopad 1987 (2026-12-04)
+
+- Oficiální koncertní archiv Zóny A přináší další dosud nezapsanou vazbu: **??. 11. 1987, Drahovce, Dom kultúry [+ HNF]**.
+- Nový event **000435** s datem pouze na úrovni měsíce a venue **000132 – Dom kultúry Drahovce**, adresa Hlavná 126, 922 41 Drahovce, SK. Přesný den se nepodařilo dohledat; datum se nesmí domýšlet.
+- Adresu Hlavná 126 potvrzuje evidence Slovenského filmového ústavu. Slovenská národní galerie uchovává fotografii koncertu Metalindy v Drahovcích z roku 1987; jde o podpůrný doklad koncertního využití místa, nikoli o účast Metalindy na akci Zóny A a HNF.
+
+## Rocková bilance ’88 – nové ověření data (2026-12-04)
+
+- U existujícího eventu **000142** přidán oficiální koncertní archiv Zóny A, který uvádí **4. 12. 1988, Praha, Lucerna – Rockbilance**, s HNF a Majklovým strýčkem.
+- Datum zůstává na úrovni měsíce: dobová recenze *Za 2 piva* má v hlavičce 3. 12. 1988, zatímco oficiální archivy MCH Bandu a Zóny A uvádějí 4. 12. 1988. Rozpor není definitivně vysvětlen.
+
+### Další postup
+
+1. Hledat další dobový pramen k přesnému dni koncertu Zóna A + HNF v Drahovcích v listopadu 1987.
+2. Prověřit další data z oficiálního archivu Zóny A proti existujícím eventům; nové záznamy zakládat jen při potvrzení přímé účasti české/slovenské kapely.
+3. Pokračovat v získání **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986 a ve vytěžení OCR Schrott Magazinu.
+4. Neimportovat do produkce.
