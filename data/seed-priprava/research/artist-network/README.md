@@ -1274,3 +1274,41 @@ Výzkumný cíl byl podle upřesnění uživatele přesunut z paralelní jarocin
 3. Rozpracovat soukromé vystoupení v ateliéru Jaroslava Kadlece 2. 6. 1974; oddělit skutečné účinkující PPU a DG 307 od přítomných hostů.
 4. Zpracovat Bojanovice 21. 2. 1976 a Hrádeček 1. 10. 1977; pokračovat Novou Vískou 1979 přes existující eventy 000302/000303.
 5. Pro každou nově nalezenou kapelu do 1990 doplnit profil a zdroje; u každé akce ověřit line-up, datum, lokaci a stav účasti samostatně.
+
+
+## Aktivní pokračování – mezinárodní koncertní síť 1990–1994
+
+### Punishment Park – evropské turné 1994
+
+- Založen profil norské kapely Punishment Park (000337) a navázána kompletní koncertní trasa podle jejího vlastního archivu.
+- Založeno šest nových zahraničních profilů:
+  - Alians (PL, 000338) – Piła; doložen společný koncert s Punishment Park v Bydhošti 29. 4. 1994.
+  - Jawbox (US, 000339) – Washington, D.C.; doložen společný koncert v Poznani 30. 4. 1994.
+  - Red Letter Day (GB, 000340) – Portsmouth; český programový list potvrzuje společný koncert s Punishment Park v Brně 11. 5. 1994. Rok založení zůstává sporný (1983/1984).
+  - GrimSkunk (CA, 000341) – Montréal; uvedeni na programu plánovaného pražského koncertu 15. 5. 1994, účast na akci zatím nepotvrzena.
+  - Horace Pinker (US, 000342) – původem Los Angeles, později Tempe; uvedeni na programu plánovaného pražského koncertu 15. 5. 1994, účast na akci zatím nepotvrzena.
+  - Hammerhead (DE, 000343) – Bad Honnef; doloženo společné vystoupení v Halberstadtu 23. 5. 1994.
+- Každá nová kapela má samostatný profil, source JSON a abecední index. Neověřená data zůstala označena nebo null.
+- Přidáno 20 eventů Punishment Park v Polsku (000337–000345) a Německu (000346–000356). Doplněny společné line-upy tam, kde je vlastní archiv výslovně uvádí: Alians, Jawbox, Dirt, Hellkrusher a Hammerhead.
+- Existující slovenské a české eventy 000331–000336 byly propojeny s turné ID 000003. Event 000333 byl doplněn o potvrzenou kapelu Red Letter Day.
+- Vytvořeno turné '000003' – Punishment Park European Tour 1994. V archivu je 27 záznamů; pražský termín 15. 5. 1994 je výslovně označen jako zrušená účast Punishment Park, proto nebyl přidán jako odehraný event. Katalog nyní obsahuje 26 doložených odehraných zastávek.
+- Neznámé prostory zůstávají null; názvy prostorů uvedené archivem jsou ponechány jako venue_name a čekají na samostatnou identifikaci.
+- Nevyřešená položka „Jennet & Joe“ z line-upu v Halberstadtu 23. 5. 1994 není zatím založena jako kapela, protože její identita nebyla spolehlivě ověřena.
+
+### Zdroje a jazyky
+
+- Norština/angličtina: vlastní koncertní archiv a historie Punishment Park, včetně zachovaných přepisů norského tisku.
+- Polština: biografie Alians, diskografie a vydavatelský archiv Jimmy Jazz.
+- Němčina: Ox-Fanzine a německá historie Hammerhead.
+- Angličtina: AllMusic, Ground Control Touring, MusicBrainz, oficiální web Red Letter Day, Indica Records a rozhovory v Ox-Fanzine.
+- Primární itinerář: https://octoberpartyrecords.r01.no/artists/punishment-park/gigs
+- Historie turné: https://octoberpartyrecords.r01.no/artists/punishment-park/history
+- Český programový list k Brnu: https://octoberpartyrecords.r01.no/press/1994-czech-programme-punishment-park-brno
+
+### Další konkrétní práce
+
+1. Dohledat zahraniční fanziny a lokální německé/polské zdroje k jednotlivým zastávkám turné; určit prostory, pořadatele a úplné line-upy.
+2. Ověřit, zda se pražský koncert 15. 5. 1994 uskutečnil s GrimSkunk a Horace Pinker, přestože Punishment Park účast zrušili.
+3. Rozlišit a ověřit identitu „Jennet & Joe“ z programu Halberstadt 23. 5. 1994.
+4. Pokračovat dalšími zahraničními kapelami z československých koncertních reportů 1990–1994 a hledat české/slovenské kapely v zahraničních archivech.
+5. U každé nové kapely ihned vytvořit profil; u každé akce doplnit doložený kompletní line-up, venue a source vazby. Nic neimportovat do produkce.
