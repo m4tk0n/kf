@@ -1,0 +1,45 @@
+# Concert-network research methodology
+
+## Objective
+
+Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tours and venues. The active root branch is Hrdinové nové fronty (HNF), 1985–1988, with related historical networks and directly connected scenes.
+
+## Scope
+
+- Primary genre scope: punk, punk rock and ska-punk, including mixed-genre events when a punk band is part of the verified line-up.
+- HNF historical exception through 31 December 1990: include hardcore, metal, rock and underground acts when they are directly connected to HNF's concert/festival network or to a band discovered through that network. Preserve the source's own genre description; do not relabel an act as punk without evidence.
+- After 1990, include non-punk genres only where a documented punk connection remains.
+- Include foreign bands and venues only when they are directly linked to a Czech or Slovak band/event in this research. Do not recursively build unrelated foreign scenes.
+
+## Graph expansion
+
+- Treat the catalogue as a graph: band ↔ event/festival ↔ venue, plus band ↔ band links supported by shared line-ups, membership histories, collaborations or documented scene relationships.
+- For every newly discovered band, aim to collect up to 1,000 verified edges and relationships across the connected graph. This is a research target, not permission to invent links or repeat existing records.
+- Expand breadth-first from the active checkpoint, following newly discovered bands to their independently documented concerts, festival appearances, line-ups and venues. Continue through connected bands where evidence supports the next edge.
+- Do not stop at an arbitrary three-edge path. Keep a clear distinction between graph depth, the number of verified edges, and completed research tasks.
+- Build a complete profile as soon as a new band identity is sufficiently established. If the available sources are sparse, create a clearly marked partial profile with unknown fields left null and continue research later.
+- Every event should link to all confidently identified performers. Do not add an uncertain performer as confirmed; use an explicit uncertainty note or leave the relationship open.
+
+## Evidence and uncertainty
+
+- Prefer primary evidence: contemporary posters, fanzines, concert reports, archival recordings, band archives and first-person testimony. Use reliable institutional histories and academic research to corroborate.
+- Cross-check dates, locations, band identities, spellings and line-up order. Distinguish the event date from the publication date and from a recording's release date.
+- A recording titled after a place/year is not automatically proof of a concert date or a specific venue.
+- If a source gives only a year or month, preserve that precision in the event date and filename. Never guess a day.
+- If a source gives a city but not a venue, keep `venue_id` null. If the event is a private rural concert with concealed location, do not infer a village or hall.
+- Record negative findings and unresolved conflicts in the active checkpoint, including the sources and search scope already checked. Do not repeat completed searches without a new lead.
+- Distinguish separate bands with similar names; resolve OCR and transcription variants against contemporary sources and independent band histories before merging identities.
+
+## Deduplication and data integrity
+
+- Search existing profiles, events, venues and indexes before creating a record.
+- One event may have several conflicting location descriptions; retain a single record until evidence demonstrates separate events.
+- Use six-digit IDs allocated from `counters.json`. Never recycle an ID, even if a record is retired or a previous attempt was removed.
+- Keep filenames and event titles independent of city metadata. City belongs in the event's `city` field.
+- Maintain source records, entity profiles, indexes and counters together. Write `status.json` last.
+- Do not add a `members` property to band profiles; put historical membership and line-up changes in the description.
+- All work is staging-only. Never import or sync research into production.
+
+## Checkpoint discipline
+
+Each branch checkpoint should state its root, verified records and relationships, sources, exact unresolved questions, negative findings, and the next concrete branch to investigate. Mark a branch complete only when its available connected sources have been checked and the remaining gaps are explicitly documented.
