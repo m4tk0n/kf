@@ -2813,3 +2813,12 @@ Další krok:
 - Nové místo **000133 – Restaurace Dům svobody, Libouchec**. Adresa zůstává null, protože nebyla ověřena.
 - Přesné datum a místo potvrzují oficiální koncertní archiv a fotoarchiv MCH Bandu; dále UNI, Národní muzeum a kniha Mikoláše Chadimy *Alternativa I*. Zdroje rozlišují samotný koncert od následného policejního zásahu proti návštěvníkům po odchodu ze sálu.
 - Counters nyní: band **541**, venue **133**, event **437**, tour **3**. Produkční import neproveden.
+
+
+## 6. Pražské jazzové dny – Extempore a C&K Vocal, 20. 5. 1978
+
+- Přidán event **000438 – Dům č.p. 112/34**, 20. 5. 1978, Velký sál Lucerny (**venue 000068**). Šlo o premiéru a derniéru stejnojmenného scénického pořadu v rámci 6. Pražských jazzových dnů.
+- Line-up: Extempore (**000248**) a C&K Vocal (**000542**); C&K Vocal vystoupil jako host. Společné provedení potvrzuje oficiální fotoarchiv MCH Bandu a ČT Bigbít.
+- Nový profil **C&K Vocal 000542**: vokální těleso z Prahy, založení prameny kladou do let 1969/1970; rozdíl je zachován v popisu. Profil propojuje členy, diskografii a vývoj od folku k progresivnímu rocku.
+- Zdroje: oficiální archiv koncertů a fotoarchiv MCH Bandu, ČT Bigbít, CzechMusic, Proglas a OSA.
+- Counters nyní: band **542**, venue **133**, event **438**, tour **3**. Produkční import neproveden.
