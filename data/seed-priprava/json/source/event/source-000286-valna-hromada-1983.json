@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Valná hromada – Brno, 1983-06-xx",
+  "url": "https://www.sborhudby.cz/koncerty",
+  "domain": "sborhudby.cz",
+  "reliability": "primary",
+  "note": "Oficiální archiv Sboru hudby uvádí Valnou hromadu v Brně v červnu 1983 a místo označuje pouze nejistou poznámkou „asi Šelepka“. Konkrétní venue proto není přiřazena.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000286",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000240",
+      "fields": [
+        "name",
+        "description",
+        "concert_history"
+      ]
+    }
+  ]
+}
