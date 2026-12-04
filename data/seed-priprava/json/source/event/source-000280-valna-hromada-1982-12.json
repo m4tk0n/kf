@@ -4,7 +4,7 @@
   "url": "https://www.magazinuni.cz/hudba/profily-hudba/valne-hromady-a-jejich-prazske-obdoby-1981-983/",
   "domain": "magazinuni.cz",
   "reliability": "secondary",
-  "note": "Vzpomínka Petra Randuly výslovně potvrzuje datum a čtyři účinkující: Třírychlostní Pepíček, Precedens, Jablkoň a MCH Band. Konkrétní místo a pořadí účinkujících nejsou uvedeny.",
+  "note": "Petr Randula v UNI potvrzuje datum 17. 12. 1982 a čtyři účinkující: Třírychlostní Pepíček, Precedens, Jablkoň a MCH Band. Článek o historii Precedens nezávisle uvádí nahrávku koncertu Precedens v Brně pořízenou 17. 12. 1982. UNI současně přiřazuje MCH Bandu program „Jsme zdrávi a daří se nám dobře“, ale oficiální archiv MCH Bandu klade premiéru tohoto programu na 17. 5. 1983; název programu pro prosinec 1982 proto není potvrzen. Konkrétní místo Valné hromady a pořadí účinkujících zůstávají neznámé.",
   "links": [
     {
       "entity_type": "event",
@@ -43,6 +43,14 @@
     {
       "entity_type": "band",
       "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000238",
       "fields": [
         "name",
         "concert_history"
