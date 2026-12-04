@@ -930,3 +930,17 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Každý profil, venue i event má samostatný source JSON. Indexy kapel i míst a roční index akcí 1983 jsou aktualizovány.
 - Nový stav counters: band 242, venue 92, event 285, tour 1.
 - Další krok: ověřit, zda pražská Valná hromada v únoru 1983 měla ještě další doložené účinkující (zejména Zikkurat/Miky Volek versus jejich chronologie), dohledat konkrétní identitu havířovského sdružení a pokračovat po koncertních vazbách Sboru hudby, Nucleusu a IQ:60. U Sboru prověřit další soukromé akce 1983 a u IQ:60 konkrétní pražskou stopu v Strašnicích.
+
+
+## Další koncerty Sboru hudby v roce 1983 – rozšíření větve
+
+Oficiální koncertní archiv Sboru hudby uvádí čtyři další akce. Každá je zapsána jako samostatný event; neznámé dny a místa nebyly doplňovány odhadem:
+
+- 000286 – Valná hromada, Brno, červen 1983. Místo je v archivu uvedeno pouze jako „asi Šelepka“, proto venue_id zůstává null.
+- 000287 – Rockové pódium, Valašské Meziříčí, červen 1983. Archiv uvádí pouze zkratku JKZ; venue_id zůstává null.
+- 000288 – soukromá akce na statku, Třanovice, září 1983. Přesný statek a den neznámé.
+- 000289 – soukromá akce v místní hospodě, Choryně, září 1983. Název hospody a den neznámé.
+
+Sbor hudby 000240 má doplněnou koncertní historii a source profil odkazuje na všechny čtyři nové eventy. Index 1983 a event counter jsou aktualizovány. Zdroj pro všechny čtyři záznamy: https://www.sborhudby.cz/koncerty
+
+Další výzkum: rozplést účast IQ:60 v Praze v únoru 1983 vůči odlišné zmínce ČT Bigbít o vystoupení v Strašnicích; ověřit, zda se Zikkurat a Miky Volek skutečně objevili na pražské Valné hromadě; identifikovat havířovské sdružení; pokračovat v koncertní síti Nucleusu a IQ:60.
