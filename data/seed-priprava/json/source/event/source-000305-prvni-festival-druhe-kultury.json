@@ -1,0 +1,66 @@
+{
+  "type": "event",
+  "title": "První festival druhé kultury – Postupice 1974",
+  "url": "https://www.archivtv.cz/hanibalova-svatba-1974",
+  "domain": "archivtv.cz",
+  "reliability": "secondary_archival_catalogue",
+  "note": "Datum 1. 9. 1974 potvrzuje ČT Bigbít a dokumentární/archivní popis Hanibalovy svatby. Line-up se skládal z kapel Old Teenagers, Sen noci svatojánské band, Goldberg Grass Band, DG 307 a Plastic People a sólových písničkářů Svatopluka Karáska a Charlieho Soukupa. Přesné místo v rámci Postupic není identifikováno; venue_id zůstává null. Nezakládat venue jen podle obce.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Anglické a německé hledání nepřineslo nezávislý místní pramen s přesnější adresou místa konání ani jiným datem.",
+    "Nebylo nalezeno dostatečné potvrzení konkrétního domu či sálu; venue zůstává nevyplněné."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000305",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "event_type",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000258",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000259",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000262",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000263",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000264",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
