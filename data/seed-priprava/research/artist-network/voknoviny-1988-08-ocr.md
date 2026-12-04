@@ -25,7 +25,9 @@ Datum rešerše: 2026-12-04
 - Vystoupily: Vrozená vada; Přátelé včelího bzučení; Alkohol Band z Plzně.
 - Mezi sety recitoval Platon verše J. S. Fialy; Quido Machulka četl vlastní básně. Nejde o kapelní entity.
 - Akce je v reportáži popsána jako proběhlá. Přesné místo/venue v obci není uvedeno.
-- Před založením profilů je potřeba ověřit identitu a sestavy kapel; zejména „Alkohol Band“ je obecný název a nesmí být zaměněn za jiný soubor.
+- Založen event **000478 – Koncert**, 28. 5. 1988, Nišovice; venue_id zůstává null.
+- Založeny částečné profily **000588 Vrozená vada** a **000589 Přátelé včelího bzučení**. U Vrozené vady je doložen zpěvák a saxofonista Olda; Přátelé včelího bzučení jsou dobovým autorem výslovně označeni jako punk.
+- **Alkohol Band 000590** je veden jako samostatná plzeňská identita, ale není potvrzen jako účinkující: reportér píše, že se kapela připravovala, a před jejím setem odjel. Není slučována s Underground Alkohol Bandem ze Starého Plzence.
 
 ### 3. Zásnubní oslava – Stankovice u Žatce, 4. 6. 1988
 
@@ -38,8 +40,10 @@ Datum rešerše: 2026-12-04
 
 - Text popisuje setkání několika severomoravských rockových kapel v sále vesnické hospody nedaleko Frýdku-Místku.
 - Uvádí vystoupení IQ:60, Bratrovy Svatby a Rozžhaveného žhavého žáru (OCR: „ROZŽHAVÉHO ŽHAVÉHO ŽÁRU“). Článek popisuje i další kapely, ale jejich jména/pořadí jsou v OCR poškozená.
-- Přesné datum, obec a venue nejsou uvedeny. Nelze spojit s existujícím eventem bez dalšího zdroje.
-- Bratrova Svatba je existující profil 000209; IQ:60 je existující profil 000242. „Rozžhavený žhavý žár“ je nový kandidát na kapelu/projekt, ale je třeba ověřit přesný název a zda šlo o stabilní skupinu.
+- Reportáž uvádí přesné datum 7. května; rok 1988 je odvozen z kontextu vydání Voknovin v roce 1988. Obec a venue nejsou uvedeny.
+- Založen event **000479 – Koncert severomoravských kapel**, 7. 5. 1988; city a venue zůstávají null, protože zdroj uvádí pouze vesnickou hospodu nedaleko Frýdku-Místku.
+- Potvrzený line-up: IQ:60 **000242**, Bratrova Svatba **000209** a Rozžhavený žhavý žár **000591**.
+- Založen částečný profil **000591 Rozžhavený žhavý žár**, alias RŽŽ. Reportáž uvádí zhruba dvanáct lidí, ale sama upozorňuje, že nebylo jasné, kdo ke skupině patří; členové nejsou domýšleni.
 
 ### 5. Soukromá oslava nedaleko Jihlavy, datum neurčeno
 
@@ -76,8 +80,8 @@ Datum rešerše: 2026-12-04
 
 ## Další konkrétní postup
 
-1. Vytěžit Voknoviny č. 10 (září 1988) a č. 11 (listopad 1988), které následují po již zpracovaném OCR č. 9.
-2. Ověřit kapely Vrozená vada, Přátelé včelího bzučení, Alkohol Band, BISEXT, Rozmazlené děti, Rozžhavený žhavý žár, Okresní beatové družstvo Sokolov a Litinovej Pepa and Průmyslovej plyn.
-3. Prověřit identitu „Šanov II“ vůči Šanovu 1; nepřepisovat název bez pramene.
-4. Dohledat polské zdroje k přesné dataci a line-upu Marchewky, včetně festivalových archivů, dobového tisku a účastnických vzpomínek.
-5. Teprve poté zakládat eventy, místa, nové profily a vazby. Produkční import zůstává zakázán.
+1. Prověřit identitu „Šanov II“ vůči Šanovu 1; nepřepisovat název bez pramene.
+2. Ověřit, zda se dochované nahrávky nebo vzpomínky vážou k „Přátelům včelího bzučení“ a Vrozené vadě; Alkohol Band z Plzně ponechat odděleně od Underground Alkohol Bandu.
+3. Dohledat přesný název hospody a obec severomoravské akce 7. 5. 1988; datum a tři vystupující jsou zapsáni, ale lokalita zůstává otevřená.
+4. Rozlišit skutečné identity kapel z oslavy nedaleko Jihlavy a případně doplnit další koncertní vazby Rozmazlených dětí a BISEXT.
+5. Dokončit polské ověření festivalu Marchewka; česká dobová reportáž uvádí 6.–7. 5., zatímco polské archivní/účastnické záznamy potvrzují festival 7.–8. 5. 1988. Produkční import zůstává zakázán.
