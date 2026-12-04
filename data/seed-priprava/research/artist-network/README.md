@@ -3019,3 +3019,17 @@ Další krok:
 
 ### Další krok
 Prověřit **III. festival druhé kultury na Hrádečku, 1. 10. 1977**. Zvlášť oddělit skutečně vystupující hudební skupiny, písničkáře a hosty; ověřit, zda existují další soukromé koncerty v roce 1976 mezi Bojanovicemi a Hrádečkem.
+
+
+## III. festival druhé kultury – Hrádeček, 1. 10. 1977
+
+- Přidán event **000462 – III. festival druhé kultury**, **1. 10. 1977**, usedlost Václava Havla na Hrádečku u Trutnova.
+- Založeno místo **000146 – Usedlost Václava Havla – Hrádeček**, čp. 221, Vlčice. Dobový text Ivana Martina Jirouse v *Magorově zápisníku* výslovně říká, že hlavní koncert probíhal ve stodole a po přestávce pokračoval program v obytných prostorách domu. Proto je venue vedeno jako usedlost, nikoli pouze stodola.
+- Potvrzené kapelní vystoupení: **Umělá hmota 2 000273**, **The Hever and Vazelína Band 000261** a **The Plastic People of the Universe 000258**. Jirousův dobový text uvádí Umělou hmotu jako první; oficiální historie PPU upřesňuje variantu Umělá hmota 2. The Hever and Vazelína sestavil leader Miroslav Skalický přímo na místě z hudebníků i diváků. PPU uzavřeli hlavní koncertní část ve stodole.
+- Sólová vystoupení: **Svatopluk Karásek, Charlie Soukup, Jaroslav Hutka, Vlasta Třešňák a Marta Kubišová**. Kubišovou na kytaru doprovázel Hutka; zazněla píseň *Starala se máti má*. Tito interpreti zůstávají v poznámce, nikoli jako kapelní entity.
+- **Fotografická datace:** archiv Knihovny Václava Havla eviduje snímky festivalu k 1. 10. 1977, ale na rubu některých je poznámka „asi 5. 8. 77“. Nelze prokázat, zda jde o chybný odhad, nebo o dřívější samostatný koncert na Hrádečku; pro event je použito datum 1. 10. 1977 potvrzené Jirousovým textem a oficiální chronologií.
+- Zdroje: Ivan Martin Jirous, *Magorův zápisník* (dobový text, str. 185–188); oficiální historie PPU; Archiv Knihovny Václava Havla (fotografie); místní popis Hrádečku a usedlosti čp. 221.
+- Counters: band **569**, venue **146**, event **462**, tour **3**. Produkční import neproveden.
+
+### Další krok
+Prověřit koncerty a setkání undergroundu v letech **1976–1978** mimo tři hlavní festivaly: soukromé akce v Rychnově (9. 7. 1977), Hrádečku (fotografické popisky s datem přibližně 5. 8. 1977), usedlostech v okolí Trutnova a další doložená vystoupení PPU, Umělé hmoty a Heveru. Nezakládat duplicitní event, pokud se ukáže, že srpnové fotografie patří k jinému již existujícímu záznamu.
