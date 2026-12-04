@@ -1,0 +1,58 @@
+{
+  "type": "event",
+  "id": "000044",
+  "title": "P.V.A. + S.A.S. + Vyčůrat a spát",
+  "date": "2011-10-01",
+  "start_date": "2011-10-01",
+  "end_date": "2011-10-01",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000029",
+  "venue_name": "Divadlo pod lampou",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "21:00",
+  "end_time": null,
+  "price": "70 Kč",
+  "lineup": [
+    {
+      "band_id": "000064",
+      "name": "P.V.A.",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000065",
+      "name": "Vyčůrat a spát",
+      "participation_status": "performed",
+      "billing": 3
+    }
+  ],
+  "lineup_note": "Archiv S.A.S. potvrzuje tři kapely, začátek ve 21:00 a vstupné 70 Kč.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, line-up, místo, čas a vstupné."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=962",
+      "note": "Profil P.V.A. potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://bandzone.cz/vycurataspat?at=info",
+      "note": "Profil Vyčůrat a spát."
+    }
+  ]
+}
