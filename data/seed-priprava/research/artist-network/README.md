@@ -2768,3 +2768,18 @@ Další krok:
 2. Prověřit další data z oficiálního archivu Zóny A proti existujícím eventům; nové záznamy zakládat jen při potvrzení přímé účasti české/slovenské kapely.
 3. Pokračovat v získání **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986 a ve vytěžení OCR Schrott Magazinu.
 4. Neimportovat do produkce.
+
+
+## Drahovce – druhý koncertní záznam Zóny A, březen 1988 (2026-12-04)
+
+- Oficiální koncertní archiv Zóny A uvádí další akci v Domě kultury Drahovce: **??. 3. 1988**, účast Zóny A, Krachu, Bez ladu a skladu, Slniečka a Karpatských chrbátů.
+- Nový event **000436**, venue **000132 – Dom kultúry Drahovce**. Přesný den a pořadí kapel nejsou uvedeny; datum zůstává na úrovni měsíce.
+- Nové profily: **Slniečko 000538** (Piešťany, folk-rock/punk/world music; alias Punto & Rybacé hlavy) a **Karpatské chrbáty 000539** (Vrbové; dřívější názvy Harmasan a Veget, první demo 1988). Oba mají samostatné source dossiers.
+- Venue 000132 a jeho source dossier doplněny o vazbu na březen 1988. Tím je doloženo, že Drahovce byly v letech 1987–1988 místem více koncertů slovenské alternativní a punkové scény.
+
+### Další postup
+
+1. Hledat dobový pramen k přesnému dni obou koncertů v Drahovcích (listopad 1987 a březen 1988), případně další účinkující.
+2. Pokračovat v porovnávání oficiálního archivu Zóny A s fanziny, OCR a existujícími eventy; nové akce zapisovat pouze s ověřenou přímou vazbou.
+3. Vrátit se k získání **Punk Maglajz č. 5** kvůli místu akce „10 let punku“ 4. 10. 1986 a k OCR Schrott Magazinu.
+4. Neimportovat do produkce.
