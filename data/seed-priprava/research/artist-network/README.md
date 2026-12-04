@@ -2035,3 +2035,14 @@ Z rejstříku byly odstraněny položky **Škoda 120, Píča, O.K. 88, Křik, Hl
 - Zdroje k rozlišení: https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=21 ; https://www.archiwum.ipn.gov.pl/pl/archiw/archiwalia/archiwalia-lodz/31610%2CFestiwal-Muzykow-Rockowych-w-Jarocinie.html ; https://venco.com.pl/~gregland/jarocin-festiwal/1987/1987.html ; https://diyconspiracy.net/the-history-of-czechoslovakian-punk/
 
 Žádný produkční import ani změna produkčních dat nebyly provedeny.
+
+
+## Jarocin ’87 – pozvané kapely a ověřená vystoupení (2026-12-04)
+
+- Event `000414` byl rozšířen o kapely uvedené v původním folderu jako pozvaní hosté. Sóloví interpreti a nekapelní projekty z téhož seznamu nejsou převáděni na kapelní profily.
+- Pozvání do finálového koncertu se týkalo Chłopců z Placu Broni, Kolaborantů a Aurory. Všechny tři kapely jsou doloženy jako skutečně vystupující: Chłopcy měli v Jarocinu ’87 první veřejné vystoupení; dobová recenze *Odgłosy* č. 40/1987 přímo popisuje koncert Kolaborantů i Aurory. U Aurory zmiňuje opožděný příchod z hotelu na vystoupení, nikoli neúčast.
+- Další potvrzená vystoupení z pozvaných hostů: Armia, T.Love a Róże Europy – akademická studie Rafała Sankiewicze jejich koncerty výslovně hodnotí jako skutečně odehrané; Dezerterovo vystoupení a společný přídavek s Kolaboranty popisuje retrospektiva Jarocin-Festiwal. Czesław Niemen je v eventu již veden jako performed.
+- Ostatní kapely ze seznamu pozvaných hostů jsou v line-upu vedeny jako `invited`, dokud nebude ověřeno jejich skutečné vystoupení. Neznamená to automaticky, že nevystoupily. Pokud se nepodaří doložit, zda hrály, nebude vymýšlen důvod neúčasti; v popisu zůstane výslovně uvedeno, že výsledek pozvání není znám.
+- Zdroje: https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895#page=21 ; https://bc.wbp.lodz.pl/Content/64878/Odglosy1987nr40a.pdf#page=11 ; https://bibliotekapiosenki.pl/zespoly/Chlopcy_z_Placu_Broni ; https://venco.com.pl/~gregland/jarocin-festiwal/1987/1987.html
+
+Žádný produkční import ani změna produkčních dat nebyly provedeny.
