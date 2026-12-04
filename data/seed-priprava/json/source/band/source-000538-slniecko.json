@@ -1,0 +1,49 @@
+{
+  "type": "band",
+  "title": "Slniečko (Punto & Rybacé hlavy) – Piešťany",
+  "reliability": "high",
+  "note": "Profil vychází z CSMusic, rozhovoru s členy a kroniky města Piešťany. Oficiální archiv Zóny A potvrzuje účast na koncertu v Drahovcích v březnu 1988.",
+  "sources": [
+    {
+      "url": "https://www.csmusic.cz/skup-389-slniecko",
+      "note": "Vznik 1983 v Piešťanech, Bahno, alias Punto & Rybacé hlavy, žánry a diskografie."
+    },
+    {
+      "url": "https://www.piestanskydennik.sk/2009/01/05/slniecko-odohrame-secko-aj-odchody-vlakov/",
+      "note": "Rozhovor: první koncert 23. 12. 1983 a raná sestava."
+    },
+    {
+      "url": "https://www.piestany.sk/e_download.php?file=data%2Feditor%2F189sk_11.pdf&original=Kronika_2006-2010.pdf#page=279",
+      "note": "Městská kronika potvrzuje vznik a zakladatele."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Koncert v Drahovcích, březen 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000538",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000436",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
