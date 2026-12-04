@@ -4,7 +4,7 @@
   "url": "https://vnor76.wixsite.com/vnor/durmanposejpalkodym",
   "domain": "vnor76.wixsite.com",
   "reliability": "primary",
-  "note": "Archiv Jazzklubu uvádí tři účinkující pod stejným datem a místem: Durman & Posejpal & Kodym, Pro pocit jistoty a Ještě jsme se nedohodli. Záznamy jsou sloučeny do jednoho večera, pořadí není známo.",
+  "note": "Archiv Jazzklubu potvrzuje společný koncert Pro pocit jistoty a Ještě jsme se nedohodli dne 12. 11. 1983. Samostatná stránka archivu uvádí pod stejným datem a místem také sestavu Durman & Posejpal & Kodym; není však výslovně řečeno, že šlo o společný program, proto je tato sestava evidována v odděleném eventu 000509.",
   "links": [
     {
       "entity_type": "event",
@@ -14,14 +14,6 @@
         "date",
         "venue_id",
         "lineup"
-      ]
-    },
-    {
-      "entity_type": "band",
-      "id": "000639",
-      "fields": [
-        "name",
-        "description"
       ]
     },
     {
@@ -47,6 +39,16 @@
         "name",
         "city",
         "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000509",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
       ]
     }
   ]
