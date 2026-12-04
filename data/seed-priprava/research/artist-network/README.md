@@ -14,3 +14,15 @@ Aktualizováno: 2026-12-04
 
 ### Další přesné pokračování
 Vytěžit Voknoviny č. 10 (září 1988) a č. 11 (listopad 1988), potom ověřit identity nových kapel a rozpor datace Marchewky v polských pramenech. Až následně vytvářet profily, eventy a místa. Neopakovat č. 9 ani již dříve zpracovaná čísla 4 a 7.
+
+## Voknoviny 1988 – OCR č. 10 (2026-12-04)
+
+- Vytěženo OCR `voknoviny_1988_09_ocr.pdf` (archivní soubor 09; bibliograficky č. 10, září 1988). Detailní rozbor: `voknoviny-1988-09-ocr.md`.
+- **Půlnoc:** dobová recenze potvrzuje premiérový koncert 28. 6. 1988 v Junior klubu Na Chmelnici. Založen event 000466 s Půlnocí 000511 a Garáží 000548; profil Půlnoci doplněn o přesné datum debutu.
+- **Středověký hodokvas:** 18. 6. 1988, vrchol Radyně, Starý Plzenec. Založen event 000467 a profily Underground Alkohol Band 000576 (alias Skupina Antonína Blikače) a Pan Club recidivisty Václavíka 000577. Venue zůstává null, protože přesný objekt není identifikován.
+- **Rockfest ’88:** dobové Voknoviny výslovně potvrzují vystoupení Žen v Paláci kultury. Založen profil Ženy 000578 a doplněn event 000138; den a scéna zůstávají neznámé.
+- Otevřená stopa: „Velveti“ hráli v pondělí večer v hospodě v Černošicích; datum, přesná identita kapely a hospoda nejsou doloženy. Bez eventu a venue.
+- Counters: band **578**, venue **147**, event **467**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+Vytěžit Voknoviny č. 11 (listopad 1988), prověřit černošické „Velvety“, dále rozvíjet profily 000576/000577 a dokončit polskou rešerši Marchewky. Neopakovat č. 9 ani 10.
