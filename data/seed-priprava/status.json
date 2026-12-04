@@ -3,12 +3,12 @@
   "root": "HNF – Hrdinové nové fronty (1985–1988)",
   "state": "in_progress",
   "completed": {
-    "bands": 231,
+    "bands": 233,
     "venues": 89,
-    "events": 268,
+    "events": 270,
     "tours": 1
   },
-  "open": "Pokračovat koncertní historií Nátěrové hmoty (000213) do 31. 12. 1990; dohledat konkrétní koncertní kartu A 64 (000231) z roku 1984 a ověřené vazby na další kapely/místa. Přímá hrana A 64 ↔ Nátěrová hmota zatím není doložena. Neopakovat eventy 000259, 000266 a 000268.",
+  "open": "Pokračovat koncertní historií Nátěrové hmoty (000213) do 31. 12. 1990: ověřit další koncerty 1986–1989, rozpor prvního vystoupení Jaroměř 12/1985 vs Dobruška 12/1984 a nejistou účast na pardubické akci Našrotu v dubnu 1990. U A 64 (000231) dohledat tištěnou koncertní kartu z reedice Demo 1984 a doplnit jednotlivé doložené koncerty. Neopakovat eventy 000259, 000266, 000268, 000270, 000271, 000272.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -60,6 +60,9 @@
     "Opraven profil 000189 na Houpací křeslo (včetně názvu souboru a indexu) a jeho vazba v eventu 000141 podle dobové recenze, Paměti národa a ČT Bigbít.",
     "Po poslední dávce ověřeno počítáním JSON souborů v Git tree: 230 kapel, 89 míst, 267 akcí, 1 turné. Counters.json uvádí poslední přidělená ID band 230, venue 89, event 268, tour 1.",
     "Přidán profil A 64 (000231; aliasy A-64/A/64), event prvního vystoupení pod názvem Plastelína na Libeňském ostrově 25. 11. 1983 (000269), source záznamy a indexy. Ověřené vazby A 64: hostování Mikoláše Chadimy z MCH Bandu; předchozí působení členů v Red Devils a Kečupu/Flastru; pozdější přechody do Garáže, Marlene, Veselých Filištínů/Střední Evropy a Orlíku jsou popsány v profilu, bez vytváření neověřených profilů těchto projektů.",
-    "Nátěrová hmota (000213): ověřené koncertní vazby v eventech 000259 (září 1986, Domeček, F.P.B. + Nátěrová hmota + krátké vystoupení P.S.) a 000266/000268 (anonymní venkovské akce 1988). Přímá koncertní/personální vazba A 64 ↔ Nátěrová hmota nebyla nalezena; nespojovat bez důkazu."
+    "Nátěrová hmota (000213): ověřené koncertní vazby v eventech 000259 (září 1986, Domeček, F.P.B. + Nátěrová hmota + krátké vystoupení P.S.) a 000266/000268 (anonymní venkovské akce 1988). Přímá koncertní/personální vazba A 64 ↔ Nátěrová hmota nebyla nalezena; nespojovat bez důkazu.",
+    "Přidán event 000270 – undergroundová akce v Hrádku u Nechanic/Hrádku u Hořic v květnu 1988, lineup Našrot, Gumovej knedlík, Kmitací Adaptér (pozdější N.V.Ú.), Nátěrová hmota, Záře, Hudební hluch a Naše žití visí na vlásku. Přidány profily Záře 000232 a Gumovej knedlík 000233 včetně source JSON a indexů.",
+    "Nátěrová hmota: přidán doložený event 000271 v Jaroměři na konci prosince 1985 podle PNBO; sekundární zdroj uvádí odlišný první koncert v prosinci 1984 v Dobrušce, rozpor zůstává otevřený. Potvrzena také účast na Hrádku v květnu 1988.",
+    "A 64: přidán event 000272 – definitivní poslední doložený koncert v Kladně 2. 11. 1984. Profil upřesněn o rozpor počtu koncertů duben–červen 1984 (ČT uvádí nejméně deset, Fobiazine sedm); koncertní karta z reedice Demo 1984 je potvrzena jako součást tištěné přílohy, ale její konkrétní seznam není ve veřejném článku."
   ]
 }
