@@ -1,0 +1,89 @@
+{
+  "type": "event",
+  "title": "Punkový festival v Pečičkách – 1. 9. 1985",
+  "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+  "domain": "punk.cz",
+  "reliability": "primary",
+  "note": "Primární reportáž z Punk Maglajzu uvádí 1. 9. 1985, Pečičky u Příbrami, sál a pořadí vystoupení. Parta brusiče Karhana a Franta Mast hrály dvakrát, Sidol jednou; na závěr vystoupila Vylízaný palice. ČT Bigbít a další historické zdroje potvrzují, že šlo o jednorázové vystoupení budoucích HNF pod jejich předchozím názvem; pouze dvě skladby zazněly kvůli výpadku proudu. Reportáž uvádí den v týdnu sobota, avšak 1. 9. 1985 byla neděle. Číselné datum je zachováno podle primárního pramene, rozpor je otevřený.",
+  "sources": [
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+      "note": "Punk Maglajz: přesné datum, Pečičky, sál, průběh, pořadí kapel, hosté a repertoár."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "note": "ČT Bigbít: jednorázové vystoupení Vylízaný palice v září 1985 a přechod k názvu HNF."
+    },
+    {
+      "url": "https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=47",
+      "note": "Bakalářská práce UP: první vystoupení Vylízaný palice v září 1985, dvě skladby a výpadek proudu."
+    },
+    {
+      "url": "https://www.projektpunk.cz/online/Parta-brusice-Karhana",
+      "note": "Projekt Punk: Parta brusiče Karhana, Příbram, 1984–1985, demo a 23 skladeb."
+    },
+    {
+      "url": "https://www.projektpunk.cz/online/Franta-mast",
+      "note": "Projekt Punk: Franta Mast, Příbram, 1984–1986 a 1988–1990, nahrávky a sestava."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000434",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000536",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000537",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000484",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000175",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000485",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
