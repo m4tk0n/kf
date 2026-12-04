@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Ebonitový samotář – 1977-10-07",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Uvedení pořadu Ebonitový samotář v kině Jas v Novosedlicích u Teplic. Retrospektiva Jaroslava Riedela uvádí, že zde v říjnu zazněl celý pořad; přesné datum 7. 10. 1977 uvádí oficiální archiv MCH Bandu. Záznam propojuje koncert s profilem Extempore a samostatným profilem místa konání.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000441",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000135",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000248",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ]
+}
