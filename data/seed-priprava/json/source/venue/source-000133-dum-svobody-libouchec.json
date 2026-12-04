@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "Restaurace Dům svobody",
+  "url": "https://www.mchband.cz/fotoarchiv.htm",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Oficiální fotoarchiv MCH Bandu dokládá restauraci Dům svobody v Libouchci fotografií z koncertu Extempore dne 3. 3. 1979. Přesná adresa budovy zatím není ověřena.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000133",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000298",
+      "fields": [
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ]
+}
