@@ -2843,3 +2843,21 @@ Další krok:
 - Zdroje: oficiální archiv a fotoarchiv MCH Bandu, Jaroslav Riedel v UNI, ČT Bigbít, dokumentace vydavatelství Black Point, oficiální web Kulturního domu Všenory a historie divadla Esence.
 - U Karlínské besedy a Kina Jas zůstává adresa null; nebyla bezpečně ověřena. Všenory a ZK Tesla mají ověřené adresy.
 - Counters nyní: band **542**, venue **137**, event **443**, tour **3**. Produkční import neproveden.
+
+
+## Rozšíření nejstarší větve Extempore – rok 1976
+
+- Z oficiálního archivu Extempore doplněny čtyři koncerty pořadu **Milá čtyř viselců** a jeden starší program:
+  - **000444** – 23. 1. 1976, *Nedefinitivní*, Klub 1 – Strahov (**venue 000138**).
+  - **000445** – 23. 11. 1976, premiéra *Milé čtyř viselců*, Klub 1 – Strahov (**000138**). Národní muzeum potvrzuje premiéru v listopadu 1976 a význam pořadu; přesný den a klub uvádí oficiální archiv kapely.
+  - **000446** – 27. 11. 1976, Kulturní dům Svítkov, Pardubice (**venue 000139**).
+  - **000447** – 3. 12. 1976, R-klub (Vagon), Praha (**venue 000140**).
+  - **000448** – 21. 12. 1976, Klub 1 – Strahov (**venue 000138**).
+- Nová místa: **000138 Klub 1 – Strahov**, **000139 Kulturní dům Svítkov**, **000140 R-klub (Vagon)**. Klub 1 je výslovně odlišen od klubu 007; přesné adresy historických prostor zůstávají neověřené.
+- Zdroje: oficiální koncertní archiv a historie sestav MCH Bandu/Extempore; Národní muzeum – České muzeum hudby. Programy Jazzové sekce na Scriptum a Popmuseu jsou identifikovány jako další primární prameny k vytěžení.
+- Counters nyní: band **542**, venue **140**, event **448**, tour **3**. Produkční import neproveden.
+
+### Přesné pokračování
+1. Vytěžit jednotlivé denní programy 4. Pražských jazzových dnů (18.–23. 3. 1976) z digitalizovaných materiálů Jazzové sekce; porovnat s archivem Extempore a identifikovat všechny další kapely i místa.
+2. Dále chronologicky zpracovat koncerty Extempore z ledna až května 1976, včetně zrušené akce v Klukovicích z 27. 3. 1976 (zaznamenat jako zrušenou/plánovanou, nikoli odehranou).
+3. Paralelně rozvíjet samostatnou větev československého undergroundu 1973–1977: PPU, DG 307, Inrou, Elektrobus a okruh Jazzové sekce; dohledat dobové programy, Vokno a další samizdat. Nepřevádět účastníky mezi větvemi bez konkrétní vazby.
