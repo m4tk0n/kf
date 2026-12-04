@@ -2591,3 +2591,23 @@ Další krok:
 - Jazykové vyhledávání provedeno v češtině, angličtině, němčině, polštině a maďarštině. Zahraniční vyhledávání nepřineslo nezávislý pramen potvrzující konkrétní účast těchto čtyř kapel; klíčovým důkazem zůstává dobový český report a dochované záznamy shrnuté ČT Bigbít.
 - Další větev: pokračovat identifikací a profilováním ostatních kapel z reportu (Markýz John, Yetti/Yeti, Dux, Žentour, Dr. Max, ČP 87, SLIS, Modrý efekt, Nerez, ASPM, Framus 5, Krausberry, Babalet, Abraxas, Kalandra, C & K Vocal, Yo Yo Band a další); po každém ověřeném profilu doplnit event 000179 a navázat jeho koncertní sítí. Zvlášť rozlišit skupinu, projekt, sólového interpreta a jednorázovou sestavu.
 - Produkční import zakázán.
+
+## Koncert pro Arménii 1989 – Markýz John 000523 (2026-12-04)
+
+- Dobový report „Zpráva dobrá“ v samizdatu Za 2 piva č. 63 (1989) výslovně popisuje skutečné vystoupení Markýze Johna na Koncertu pro Arménii 14. 1. 1989. V recenzi jde o první hodnocenou kapelu; autor kritizuje rozpačitý úvod a označuje její projev za popmetalový. Nejde pouze o jméno v původním programu.
+- Český hudební slovník dokládá založení v Praze roku 1967 Janem Vršeckým, původní westcoastové vokální zaměření, příchod Vladimíra Růžka v roce 1978, odchod Vršeckého v roce 1987, posun k pompéznímu rocku/pop a singl „Lesní muž / Ve stínu slovanské lípy“ z roku 1989.
+- CzechMusic doplňuje časovou osu členů a diskografii; Jan Prachař zpíval v letech 1979–1989. Profil nepřidává samostatné pole members; personální historii zachycuje v popisu.
+- Založen profil Markýz John 000523 a source dossier source-000523-markyz-john.json. Event 000179 byl doplněn o Markýže Johna jako potvrzeného účinkujícího; jeho source dossier a index indexb_cz_m.json byly aktualizovány.
+- Český hudební slovník zmiňuje také koncert v Lucerně na jaře 1988 k 20. výročí kapely. To je v rozporu s doloženým založením v roce 1967; přesný den a konkrétní sál nejsou známy. Samostatný event proto zatím nevznikl.
+- Zahraniční rešerše provedena anglicky, německy, polsky a maďarsky; nebyl nalezen nezávislý relevantní pramen. Anglický profil CzechMusic je pouze překlad téhož katalogového záznamu.
+- Counters: band 523, venue 126, event 427, tour 3. Produkční import neproveden.
+
+### Zdroje
+- https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf#page=5 – dobový program a recenze skutečných vystoupení, Markýz John na začátku reportu.
+- https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002993&task=record.record_print&tmpl=component – historie, sestavy, styl, diskografie a nevyřešená datace koncertu v Lucerně 1988.
+- https://www.czechmusic.net/band.php?id=563-Markyz-John – časová osa členů a diskografie.
+- https://www.markyz-john.cz/o-nas – oficiální současný profil kapely.
+
+### Další krok
+1. Rozlišit název Yeti/YETTI z programu a recenze Za 2 piva č. 63 a ověřit identitu účinkující skupiny.
+2. Poté pokračovat Duxem a Žentourem; u každé kapely nejprve ověřit existující profil, historii a vazbu na skutečný koncert.
