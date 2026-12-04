@@ -1,0 +1,82 @@
+{
+  "type": "event",
+  "id": "000022",
+  "title": "Koncert v hangáru",
+  "date": "2010-09-18",
+  "start_date": "2010-09-18",
+  "end_date": "2010-09-18",
+  "country": "CZ",
+  "city": "Neznašovy",
+  "venue_id": "000017",
+  "venue_name": "Hangár",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "18:00",
+  "end_time": null,
+  "price": "120 Kč",
+  "lineup": [
+    {
+      "band_id": "000013",
+      "name": "Bijolit",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000029",
+      "name": "N.V.Ú.",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000022",
+      "name": "Pilsner Oiquell",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 4
+    },
+    {
+      "band_id": "000015",
+      "name": "S.V.Z.",
+      "participation_status": "performed",
+      "billing": 5
+    },
+    {
+      "band_id": "000030",
+      "name": "Spivo 26",
+      "participation_status": "performed",
+      "billing": 6
+    },
+    {
+      "band_id": "000031",
+      "name": "Tenkej led",
+      "participation_status": "performed",
+      "billing": 7
+    }
+  ],
+  "lineup_note": "Archiv kapel potvrzuje sedm účinkujících, místo, začátek 18:00 a vstupné 120 Kč; pořadí seznamu není potvrzeným pořadím vystoupení.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, line-up, místo, začátek a vstupné."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=326",
+      "note": "Archiv S.V.Z. potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=329",
+      "note": "Archiv Spivo 26 potvrzuje stejnou akci."
+    }
+  ]
+}
