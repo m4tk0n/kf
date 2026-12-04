@@ -1,0 +1,64 @@
+{
+  "type": "venue",
+  "title": "Pod kopcem – Plzeň-Božkov",
+  "url": "https://www.prazdroj.cz/nase-pivo/sametove-hospody/hospody/hostinec-pod-kopcem",
+  "domain": "prazdroj.cz",
+  "reliability": "high",
+  "note": "Hostinec Pod kopcem v Božkově je doložen jako významné undergroundové místo před listopadem 1989; adresa Božkovská náves 18. ZNC archiv zde potvrzuje Historické hodokvasy 5. 9. 1987 a v září 1988, a koncert ZNC s O.P.M. 29. 9. 1987.",
+  "sources": [
+    {
+      "url": "https://www.znc.cz/archive/index/detail/id/183",
+      "note": "Koncertní archiv Znouzectnosti: 5. 9. 1987, 29. 9. 1987 a září 1988."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/184-plzen-a-okoli/",
+      "note": "ČT Bigbít: hospoda Pod kopcem byla častým místem plzeňských alternativních kapel."
+    },
+    {
+      "url": "https://www.plzenskahudba.cz/mista.php?detail=58",
+      "note": "Profil místa a koncertní archiv."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000016",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000470",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000471",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000472",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
