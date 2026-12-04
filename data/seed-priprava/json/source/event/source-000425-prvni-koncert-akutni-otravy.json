@@ -1,0 +1,50 @@
+{
+  "type": "event",
+  "title": "První koncert Akutní otravy",
+  "url": "https://disharmonie.cz/page/4/",
+  "domain": "disharmonie.cz",
+  "reliability": "primary",
+  "note": "Oficiální historie České disharmonie a vlastní biografie Akutní otravy potvrzují datum 19. 12. 1989, klub 007 Strahov a společné vystoupení Akutní otravy, Kritické situace a České disharmonie.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000425",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000515",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000212",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000517",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
