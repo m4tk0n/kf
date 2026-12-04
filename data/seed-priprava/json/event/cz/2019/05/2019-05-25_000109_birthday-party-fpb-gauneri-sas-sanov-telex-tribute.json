@@ -1,0 +1,70 @@
+{
+  "type": "event",
+  "id": "000109",
+  "title": "Birthday party",
+  "date": "2019-05-25",
+  "start_date": "2019-05-25",
+  "end_date": "2019-05-25",
+  "country": "CZ",
+  "city": "Plzeň-Božkov",
+  "venue_id": "000016",
+  "venue_name": "Pod kopcem",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": "18:00",
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000156",
+      "name": "F.P.B.",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000113",
+      "name": "Gauneři",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000011",
+      "name": "S.A.S.",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": "000046",
+      "name": "Šanov 1",
+      "participation_status": "performed",
+      "billing": 4
+    },
+    {
+      "band_id": "000157",
+      "name": "Telex Tribute",
+      "participation_status": "performed",
+      "billing": 5
+    }
+  ],
+  "lineup_note": "Archiv S.A.S. potvrzuje pět kapel, začátek v 18:00 a označení Birthday party.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "note": "Archiv S.A.S. potvrzuje datum, line-up, místo, čas a informaci Birthday party."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=8418",
+      "note": "Profil F.P.B. potvrzuje stejnou akci."
+    },
+    {
+      "url": "https://plzenskahudba.cz/kapely.php?detail=8419",
+      "note": "Profil Telex Tribute potvrzuje stejnou akci."
+    }
+  ]
+}
