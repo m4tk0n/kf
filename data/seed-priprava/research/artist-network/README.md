@@ -1404,3 +1404,18 @@ Polský článek na Punkowa Strona je přepisem staršího textu z fanzinu Paza�
 1. Najít dobový plakát nebo další report k říjnovému turné S.O. War a doplnit přesné dny, pořadí zastávek a případné další místní kapely.
 2. Ověřit další české a slovenské koncerty S.O. War z let 1992–1994, zejména společné akce s Yuppicide a Lougaroo.
 3. Procházet zahraniční fanziny a koncertní archivy dalších polských, německých, rakouských a maďarských kapel, které hrály v ČR/SR.
+
+
+## Doplnění vazeb 1992 a 1994 – Lougaroo, Ostrov P a You Think Bad
+
+- 000363 Lougaroo (CH, Bern): švýcarská hardcore/punková kapela aktivní 1987–1994. Profil doplněn podle archivu bubeníka Stefana Woodtli, katalogu Junkie Records a fanzinových záznamů.
+- 000364 Ostrov P (SK, Topoľčany): slovenská punk/hardcore kapela, aktivní na začátku 90. let až do roku 1998; doloženo EP Neverte (1995).
+- Event 000323 – Olomouc 7. 5. 1992: doplněny ověřené ID pro Lougaroo (000363), Kritická Situace (000212) a S.O. War (000357); opraven title a název souboru bez města.
+- Event 000332 – Nitra 10. 5. 1994: doplněna vazba na Ostrov P (000364). Venue zůstává nepropojená, protože norský archiv Punishment Park uvádí Klub Vistat, zatímco DIY fanzinový archiv uvádí Klub Tatra.
+- Event 000369 – Nitra 6. 2. 1994: přidán koncert You Think Bad (000359); venue není v prameni uvedena.
+
+### Otevřené konflikty k Punishment Park / Ostrov P
+
+- DIY fanzinový archiv uvádí druhý koncert Punishment Park + Ostrov P v Nitře 19. 5. 1994.
+- Vlastní archiv norských Punishment Park však uvádí 19. 5. 1994 koncert v Berlíně.
+- Druhý nitraňský záznam proto zatím není vytvořen jako samostatný event a neslučuje se s berlínskou zastávkou. Je třeba dohledat původní plakát, report nebo jiný nezávislý zdroj; nelze vyloučit chybu data ani záměnu kapel stejného názvu.
