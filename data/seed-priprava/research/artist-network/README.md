@@ -754,3 +754,15 @@ Pokračovat od HNF přes koncertní stopy Zborná 1985, Rockfest 1987, Rock Bila
 - Zdroje: Našrot – https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; ČT Bigbít – Záře https://www.ceskatelevize.cz/specialy/bigbit/kapely/2700-zare/ ; Kmitací Adaptér / N.V.Ú. https://www.ceskatelevize.cz/specialy/bigbit/kapely/2678-kmitaci-adapter-n-v-u-neprichazi-v-uvahu/ ; Gumovej knedlík https://www.ceskatelevize.cz/specialy/bigbit/kapely/2714-gumovej-knedlik/ ; PNBO https://pnbo.webnode.cz/vintage/kauza-kamil-petrovicky/ ; A 64 https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3-a-64/ ; Fobiazine https://www.fobiazine.net/article/13313/a-64-demo-1984 ; Punk.cz https://www.punk.cz/index.asp?menu=623&record=8880 .
 
 - Nově přidáno: 2 profily kapel (000232, 000233), 3 eventy (000270–000272), 3 source JSON a roční index 1984; doplněny indexy kapel G/Z a eventové indexy 1985/1988. Počty JSON: 233 kapel, 89 míst, 271 akcí, 1 turné. Counters zachovávají poslední přidělená ID band 233 a event 272. Produkční import zůstává vypnutý.
+
+
+## Aktualizace – Zborná 1985 (2. 11. 1985)
+
+- Existující event **000143** byl zpřesněn; nový duplicitní event nevznikl.
+- Datum: 2. 11. 1985. Místo: Hostinec U Lípy, sál, Zborná u Jihlavy. HNF (000175) jsou vedeni jako potvrzený účinkující a akce jako jejich první veřejné vystoupení pod definitivním názvem; předchozí jednorázové vystoupení Vylízaných palic proběhlo v září 1985.
+- Přidáno místo **000090 Hostinec U Lípy**, současná adresa Zborná 16, Jihlava. Adresa je současná; historická identifikace sálu vychází z dodaného výzkumného podkladu.
+- ČT Bigbít potvrzuje archivní záznam „Zborná 1985“ jako koncert několika skupin včetně HNF. Článek ČT o Českomoravské Vysočině potvrzuje Zbornou jako místo undergroundových akcí a uvádí místní scénu včetně Závodičky 5 a Čerstvě natřeno.
+- Line-up je ponechán pouze s HNF. Závodnička 5 a Čerstvě natřeno jsou v poznámce vedeny jako místní scéna / nepotvrzení účinkující; jejich společné vystoupení přesně 2. 11. 1985 není prokázáno.
+- **Našrot se k roku 1985 nepřiřazuje.** Kapela vznikla až v březnu 1988. Její koncert ve Zborné je doložen v září 1988 s Helmutovou stříkačkou a Závodničkou 5 (existující event 000172); nejde o stejnou akci.
+- Zdroje: ČT HNF https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; ČT regionální článek https://www.ceskatelevize.cz/specialy/bigbit/vyhledavani/nova/clanky/224-ceskomoravska-vysocina-moravska-cast/ ; Scriptum katalog Lysohlavu https://scriptum.cz/cs/periodika/obsah ; oficiální historie Našrotu https://www.nasrot.cz/page/historie-1988-1992/s43.aspx .
+- Nový stav po změně: 233 kapel, 90 míst, 271 akcí, 1 turné. Counters.event zůstává 272, protože byl aktualizován existující event 000143. Produkční import zůstává zakázán.
