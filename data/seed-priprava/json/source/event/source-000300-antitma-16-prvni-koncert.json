@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "První neoficiální koncert Antitma 16",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/75-antitma-16",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít uvádí první neoficiální koncert Antitma 16 v červnu 1979 při oslavě konce docházky na ZDŠ. Punk.cz uvádí stejný měsíc a účel akce. Ani jeden zdroj neurčuje přesný den, město nebo venue; tyto údaje zůstávají null.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "V angličtině a němčině nebyl nalezen nezávislý pramen, který by doplnil přesný den nebo místo této první neoficiální akce."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000300",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000249",
+      "fields": [
+        "name",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
