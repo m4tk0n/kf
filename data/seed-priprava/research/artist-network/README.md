@@ -127,3 +127,13 @@ Dohledat datum a přesnější lokaci akce na Sokolníku; ověřit SMS a Duo Že
 
 ### Další přesné pokračování
 Rozvíjet nově připojené kapely přes jejich další doložené koncerty a vztahy, zejména Beatové družstvo Sokolov, Lanšbit, Divize T a severočeské účastníky. Poté pokračovat otevřenou větví Marchewka 1988 a ověřováním dalších koncertů v okolí Plas. Neopakovat vytěžené pasáže Voknovin č. 9–11.
+
+
+## Sokolka u Plas – oddělení červencové a srpnové akce (2026-12-04)
+
+- Původní reportáž „Pogo – pogo“ z Voknovin č. 10 byla nejprve spojena s červencovým minifestivalem Sokolka I. Další ověření ale prokázalo dvě samostatné akce v roce 1988.
+- **Event 000482 – Sokolka I**, 16. 7. 1988: oficiální archiv Znouzectnosti uvádí datum, Sokolku u Plas a soukromou zahradu; pořadatel Honza Cholínský uvádí line-up Znouzectnost, Beatové družstvo Sokolov, Šanov 1, Divize, Fabrika, Matky Mrskoc, Haj Hou, Luncheon Beat, Guten Tag, Smutní potápěči a Litinovej Pepa. Z line-upu 000482 byl odstraněn Lanšbit, protože jej pořadatel pro červencovou akci neuvádí.
+- **Event 000483 – Koncert**, 16. 8. 1988: samostatná akce z reportáže „Pogo – pogo“. Datum podporuje encyklopedický záznam nahrávky Beatového družstva „Live Sokolka“, pořízené 16. 8. 1988 v Plasích na Sokolce. Doložené profily v line-upu: Beatové družstvo Sokolov **000454**, Znouzectnost **000144**, Divize T **000594**, Šanov 1 **000046** (Voknoviny píší Šanov II) a Lanšbit **000595**.
+- Neznámá kladenská skupina a kapela vedená Bumbrlíkem ze Sokolova zůstávají bez identity.
+- Místo **000149 – Sokolka u Plas** slouží oběma akcím; adresa a GPS zůstávají neznámé. V roce 1989 zde proběhla také Sokolka II – Světu knír, zatím pouze doložená jako samostatný festival bez přesného data.
+- Counters: band **600**, venue **149**, event **483**, tour **3**. Produkční import neproveden. Detailní poznámka: `voknoviny-1988-10-ocr.md`.
