@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "Kino Mír – Uherské Hradiště",
+  "url": "https://encyklopedie.mesto-uh.cz/home-muh/?acc=profil_domu&load=2045",
+  "domain": "encyklopedie.mesto-uh.cz",
+  "reliability": "primary",
+  "note": "Městská encyklopedie identifikuje historické kino Mír na adrese Náměstí Míru 765; provoz kina 1954–1990, městské vlastnictví od roku 1991. Vzpomínka Jiřího Králíka a publikovaný rozhovor potvrzují kulturní akci s Egyptem v létě 1991 v tomto prostoru, před první klubovou akcí 18. 10. 1991.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000126",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000427",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
