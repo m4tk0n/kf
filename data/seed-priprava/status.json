@@ -3,12 +3,12 @@
   "root": "Počátky českého punku (1977–1981)",
   "state": "in_progress",
   "completed": {
-    "bands": 362,
+    "bands": 364,
     "venues": 106,
-    "events": 367,
+    "events": 368,
     "tours": 3
   },
-  "open": "Pokračovat po polské větvi S.O. War a československých fanzinových reportech 1991–1994: dohledat dobové plakáty a přesné dny turné 1993, další koncerty S.O. War v ČR/SR 1992–1994 a další zahraniční kapely na českých/slovenských akcích.",
+  "open": "Pokračovat po DIY archivech 1992–1994: ověřit konflikty Nitra 10./19. 5. 1994 (Punishment Park/Ostrov P), doplnit další chybějící kapely a události z reportů 1994, pokračovat v zahraničních zdrojích k CZ/SK kapelám na cestách.",
   "production_import": false,
   "notes": [
     "ID event 000072 bylo zrušeno jako duplicita 14. 12. 2013; existující event 000017 byl doplněn o druhý zdroj. Čítač proto pokračuje od 000077 a ID se znovu nepoužije.",
@@ -149,6 +149,10 @@
     "Kontrola po dávce: poslední přidělená ID band 000356, venue 000105, event 000362, tour 000003. Produkční import zůstává vypnutý.",
     "2026-12-04: Přidány profily S.O. War (000357), Los Sommros (000358), You Think Bad (000359), Clean Slate (000360), Doom (000361) a Extinction of Mankind (000362), včetně zdrojových záznamů a indexů.",
     "2026-12-04: Zapsáno šest akcí S.O. War v ČR/SR: Brno 23. 10. 1993 (000363), Bratislava/Tábor/Olomouc/Praha v říjnu 1993 s přesností pouze na měsíc (000364–000367) a Brno 26. 7. 1994 s Doom a Extinction of Mankind (000368). Přidáno místo Ladronka 000106.",
-    "Kontrola po dávce: poslední přidělená ID band 000362, venue 000106, event 000368, tour 000003. Produkční import zůstává vypnutý."
+    "Kontrola po dávce: poslední přidělená ID band 000362, venue 000106, event 000368, tour 000003. Produkční import zůstává vypnutý.",
+    "2026-12-04: Přidány profily Lougaroo (000363, CH/Bern) a Ostrov P (000364, SK/Topoľčany), se zdrojovými JSON a indexy.",
+    "2026-12-04: Opraven event 000323 (Olomouc 7. 5. 1992): doplněny band_id Lougaroo 000363, Kritická Situace 000212 a S.O. War 000357; title i filename bez města. Event 000332 doplněn o Ostrov P 000364 a konflikt názvu venue Vistat/Tatra.",
+    "2026-12-04: Přidán event 000369 – You Think Bad, Nitra 6. 2. 1994. Konfliktní údaj o Punishment Park + Ostrov P v Nitře 19. 5. 1994 zůstává otevřený kvůli rozporu s berlínskou zastávkou v norském itineráři.",
+    "Kontrola po dávce: poslední přidělená ID band 000364, venue 000106, event 000369, tour 000003. Produkční import zůstává vypnutý."
   ]
 }
