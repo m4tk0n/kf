@@ -1,0 +1,59 @@
+{
+  "type": "event",
+  "title": "Punk Teplice – 17. 4. 2010",
+  "url": "https://www.punk.cz/index.asp?menu=603&record=11098",
+  "domain": "punk.cz",
+  "reliability": "secondary",
+  "note": "Dobová koncertní pozvánka zveřejněná 7. 4. 2010. Potvrzuje datum, klub, začátek, vstupné a účinkující; pořadí kapel na stránce není výslovně označeno jako pořadí vystoupení.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000015",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "start_time",
+        "price",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000015",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000002",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000003",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000004",
+      "fields": [
+        "concert_history"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000005",
+      "fields": [
+        "concert_history"
+      ]
+    }
+  ]
+}
