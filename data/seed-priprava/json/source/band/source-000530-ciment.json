@@ -1,0 +1,48 @@
+{
+  "type": "band",
+  "title": "Ciment – Valašské Meziříčí / Vsetín",
+  "reliability": "high",
+  "note": "ČT Bigbít uvádí vznik skupiny v březnu 1987, původní sestavu a hudební charakter. Oficiální web a Hudební knihovna doplňují diskografii a další vývoj.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2645-ciment/",
+      "note": "Primární biografický přehled ČT Bigbít: vznik, sestava, žánr."
+    },
+    {
+      "url": "https://www.ciment.cz/",
+      "note": "Oficiální web skupiny: historie, členové, diskografie."
+    },
+    {
+      "url": "https://www.hudebniknihovna.cz/ciment.html",
+      "note": "Doplňující historie a album."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "note": "Dobová reportáž potvrzuje účast na Čertově kole 26. 10. 1987."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000530",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000430",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
