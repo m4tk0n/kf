@@ -178,3 +178,18 @@ Dohledat dobové a archivní prameny k F.A.S. v divadélku Albatros a Opatově p
 
 ### Další přesné pokračování
 Rozvinout nejvýše tři hrany od nových kapel: ověřit další koncerty a identitu Tančírny, dohledat případné další akce PVC a AK Plech a pokračovat přes plzeňskou síť Znouzectnost–PVC–AK Plech–O.P.M. do let 1985–1987. Nezakládat Teplákovou holku ani O.P.M. jako účinkující 1986 bez nového důkazu.
+
+
+## Kořeny Znouzectnosti – Kuličkové ložisko, Zastávka Mileč a Bon Pari (2026-12-05)
+
+- Rozvinuta historická větev do let **1979–1984**. Česká televize a rozhovor Petra Škabrady pro Paměť národa potvrzují personální a scénickou návaznost: Kuličkové ložisko → Zastávka Mileč → Znouzectnost.
+- Založeno **000610 – Kuličkové ložisko** (alias Ball Bearing), plzeňská první generace punku, přibližně 1979–1985. Doloženi Déma a Caine; rozhovor doplňuje přezdívky dalších členů. Nezaměňovat s pozdějším Ložiskem 000455, jehož totožnost není prokázána.
+- Založena **000611 – Zastávka Mileč**, Plzeň, 1983–1984. Sestava: Déma, Jožžin a Bowí. Dvakrát hrála jako předkapela Bon Pari a měla jeden samostatný koncert. V září 1984 odehrála derniéru na punkové svatbě ve Slunečné u České Lípy.
+- Založena **000612 – Bon Pari**, Příbram, od 1981. Doložena vazba na Zastávku Mileč jako spřízněná kapela, před kterou Zastávka dvakrát hrála; Bon Pari umožnili také vznik hodinové nahrávky „Zzzzzzz Mmmmmmmm“ ve své zkušebně. Přesná data a místa těchto dvou společných vystoupení nejsou známa, proto nejsou založeny samostatné eventy.
+- Založen event **000488 – Punková svatba – derniéra Zastávky Mileč**, září 1984, Slunečná u České Lípy. Den a venue neznámé; venue_id zůstává null. Samostatný zdrojový dossier připojen.
+- Profil Znouzectnosti **000144** doplněn o prehistorii a vazby. Nové profily mají samostatné source dossiers. Indexy a counters aktualizovány.
+- Zdroje: ČT Bigbít (plzeňská scéna, Zastávka Mileč, Bon Pari), oficiální archiv ZNC, Paměť národa – rozhovor s Petrem Škrabadou, HlídacíPes.org a ProjektPunk.
+- Counters: band **612**, venue **151**, event **488**, tour **3**. Produkční import neproveden.
+
+### Další větev
+Pokračovat po dvou předskakováních Zastávky Mileč s Bon Pari a přes členy Kuličkového ložiska; prozkoumat rané plzeňské skupiny Šrot, Zkrat, Krach a Petr Mach, dále příbramskou novou vlnu a její koncertní místa. Nezakládat akce s odhadnutými daty nebo místy.
