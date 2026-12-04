@@ -1,0 +1,70 @@
+{
+  "type": "event",
+  "title": "Punk-rockový festival na Nové Vísce",
+  "url": "https://files.scriptum.cz/scriptum/vokno/vokno_1979_02_ocr.pdf#page=14",
+  "domain": "scriptum.cz",
+  "reliability": "primary",
+  "note": "Dobové Vokno č. 2 výslovně uvádí vystoupení DOM na Punk-rockovém festivalu 30. 6. 1979 na Nové Vísce. Archivní studie ABS dokládá víkend 29. 6.–1. 7. 1979, popisuje druhý punkový večer a cituje Jiřího Kostúra, který uvádí Rumour Emise Group In Europe, DOM/Vaťáka a Energie G. Jméno Vaťák označuje Josefa Vondrušku, člena DOM. Zprávy informátorů se rozcházejí v dni hlavního programu; přesné pořadí a časové údaje zůstávají otevřené.",
+  "searched_languages": [
+    "cs",
+    "en",
+    "de"
+  ],
+  "negative_findings": [
+    "Německé vyhledávání nepřineslo nezávislý dobový zdroj k festivalu.",
+    "Další názvy kapel v poškozeném OCR Vokna nejsou zatím identifikovatelné.",
+    "Rozpor v dataci hlavního programu pátek/sobota nelze bez úplného archivního dokumentu vyřešit; dobové Vokno však potvrzuje vystoupení DOM dne 30. 6."
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000302",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000094",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000250",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000251",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000247",
+      "fields": [
+        "name",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
