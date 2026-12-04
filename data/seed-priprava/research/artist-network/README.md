@@ -2822,3 +2822,12 @@ Další krok:
 - Nový profil **C&K Vocal 000542**: vokální těleso z Prahy, založení prameny kladou do let 1969/1970; rozdíl je zachován v popisu. Profil propojuje členy, diskografii a vývoj od folku k progresivnímu rocku.
 - Zdroje: oficiální archiv koncertů a fotoarchiv MCH Bandu, ČT Bigbít, CzechMusic, Proglas a OSA.
 - Counters nyní: band **542**, venue **133**, event **438**, tour **3**. Produkční import neproveden.
+
+
+## 5. Pražské jazzové dny – Extempore, 9. 4. 1977
+
+- Přidán event **000439 – Milá čtyř viselců**, 9. 4. 1977, Velký sál Lucerny (**venue 000068**).
+- Extempore (**000248**) zde uvedlo rockovou operetu pod dobovým názvem The Rock & Jokes Extempore Band společně s Divadlem Paskvil (Pantomima skvělých iluzí). Paskvil není veden jako kapela; jeho účast je zachycena v poznámce akce.
+- Datum a místo potvrzuje oficiální archiv a fotoarchiv MCH Bandu; dobový program 5. PJD na Scriptum dokládá titul, účinkující a tehdejší sestavu. Rozhovor s Neduhou a Chadimou poskytuje další potvrzení.
+- Profil Extempore **000248** doplněn o vystoupení a dobové prameny. Nový index `indexe_cz_1977.json` založen.
+- Counters nyní: band **542**, venue **133**, event **439**, tour **3**. Produkční import neproveden.
