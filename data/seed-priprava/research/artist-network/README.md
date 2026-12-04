@@ -2958,3 +2958,14 @@ Další krok:
 - U Co by dut zůstává profil záměrně stručný: zatím je doloženo pouze vystoupení na Věrovaném rocku 88 a olomoucký původ.
 - Zdroje: Voknoviny 11 (primární reportáž); Masurkovské podzemné 9/1990 (retrospektivní popis obsahu Sračky); disertace Jana Blümla (Alexej Panzerfaust); odborná studie *An Outline of the development of rock and alternative genres in Olomouc 1960–2010* (Moderní doba).
 - Counters: band **562**, venue **141**, event **453**, tour **3**. Produkční import neproveden.
+
+
+### Hudba správných hochů – Věrovany, 8. 7. 1989
+
+- Mašurkovské podzemné 7/1989 přináší plakát TJ Sokol Věrovany a rozsáhlou reportáž „/Příliš/ Hot Věrovany“. Potvrzuje přesné datum **8. 7. 1989 od 14:00** a místo **hřiště TJ Věrovany**; pořadatelem byl TJ Sokol Věrovany. Jde o třetí díl seriálu rockových festivalů Hudba správných hochů.
+- Založen event **000454 – Hudba správných hochů** a venue **000142 – Hřiště TJ Sokol Věrovany**. Reportáž popisuje skutečné sety: **Alexej 000560, Kmochova paralýza 000563, Původní Bureš 000564, Priessnitz 000514, Para-ment 000565, Černý penicilin 000566, PBK Blues 000461, Posádková hudba Marného slávy 000567, Helmutova stříkačka 000208, Bratrstvo 000568 a Blues Station 000569**.
+- **Stará dobrá ruční práce 000229** byla na plakátu, ale nevystoupila: chyběl bubeník a program vyplnila nahrávka demo kazety. **Zóna / Lehká múza** jsou uvedeny na plakátu, ale reportáž jejich vystoupení nepotvrzuje; nejsou proto vedeny jako odehrané.
+- Alexej zahajoval festival a reportáž podrobně popisuje jeho punkový set. V návazném textu je doloženo vyšetřování a soudní řízení v říjnu 1989 kvůli údajnému výtržnictví; tato represe je propojena s profilem Alexej 000560, nikoli vedena jako koncertní event.
+- Profil Alexej 000560 a jeho source dossier doplněny o vazbu na event 000454. Periodikum Mašurkovské podzemné propojeno s eventem a všemi doloženými kapelami.
+- Zdroje: Mašurkovské podzemné 7/1989 (primární plakát a recenze); ČT Bigbít (Černý penicilin, Původní Bureš, Para-ment, Posádková hudba); CzechMusic (Posádková hudba, Bratrstvo); Ministerstvo obrany (Kmochova paralýza).
+- Counters: band **569**, venue **142**, event **454**, tour **3**. Produkční import neproveden.

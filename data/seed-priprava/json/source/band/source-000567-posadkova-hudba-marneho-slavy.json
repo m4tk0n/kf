@@ -1,0 +1,43 @@
+{
+  "type": "band",
+  "title": "Posádková hudba Marného slávy",
+  "reliability": "high",
+  "note": "Vsetínská undergroundová skupina založená v roce 1985; reportáž z Věrovan popisuje její skutečné vystoupení a repertoár.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2647-posadkova-hudba-marneho-slavy/",
+      "note": "ČT Bigbít: vznik na jaře 1985 ve Vsetíně, zakladatelé, hudební vlivy a vývoj."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=1332-Posadkova-hudba-Marneho-Slavy&lang=CZ",
+      "note": "CzechMusic: sestavy a kompilace Post Mortem I a II."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: recenze skutečného vystoupení Posádkové hudby Marného slávy ve Věrovanech 8. 7. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000567",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

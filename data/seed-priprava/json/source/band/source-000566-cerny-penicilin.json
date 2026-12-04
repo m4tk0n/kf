@@ -1,0 +1,43 @@
+{
+  "type": "band",
+  "title": "Černý penicilin",
+  "reliability": "high",
+  "note": "Tovačovská skupina kolem Romana Hopkirka; zdroje dokládají dvě období aktivity a vystoupení s novým houslistou ve Věrovanech.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2865-cerny-penicilin/",
+      "note": "ČT Bigbít: historie 1984–1989 a 1991–1995, Tovačov, sestavy a demo 1987."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1991_12_ocr.pdf#page=25",
+      "note": "Mašurkovské podzemné 12/1991: profil skupiny a její kazeta."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: skutečné vystoupení Černého penicilinu ve Věrovanech, nová sestava a houslista."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000566",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

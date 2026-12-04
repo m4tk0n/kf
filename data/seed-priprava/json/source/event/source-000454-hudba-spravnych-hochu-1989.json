@@ -1,0 +1,127 @@
+{
+  "type": "event",
+  "title": "Hudba správných hochů – Věrovany, 8. 7. 1989",
+  "reliability": "high",
+  "note": "Třetí díl seriálu rockových festivalů Hudba správných hochů. Plakát TJ Sokol Věrovany a reportáž v Mašurkovském podzemném 7/1989 dokládají datum, čas, hřiště a jedenáct skutečně vystupujících kapel. Stará dobrá ruční práce nevystoupila; Zóna/Lehká múza jsou pouze na plakátu bez potvrzeného setu.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: plakát, přesné datum 8. 7. 1989 od 14:00, hřiště TJ Věrovany a reportáž o jednotlivých vystoupeních."
+    },
+    {
+      "url": "https://3odboj.mo.gov.cz/aktuality/radomir-kiss",
+      "note": "Ministerstvo obrany: Kmochova paralýza a její účast na festivalu ve Věrovanech v roce 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000142",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000560",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000563",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000564",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000514",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000565",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000566",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000461",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000567",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000208",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000568",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000569",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}

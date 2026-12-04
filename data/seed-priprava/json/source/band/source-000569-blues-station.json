@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "Blues Station",
+  "reliability": "medium",
+  "note": "Bluesová skupina ze Zlína doložená v jediné zatím nalezené dobové reportáži, která popisuje její závěrečný set ve Věrovanech.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: závěrečný set Blues Station ze Zlína na festivalu ve Věrovanech 8. 7. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000569",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

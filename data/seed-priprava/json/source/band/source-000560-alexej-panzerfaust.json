@@ -15,6 +15,10 @@
     {
       "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf#page=14",
       "note": "Masurkovské podzemné 9/1990 rekapituluje články o Alexejovi v číslech 3–4 Sračky."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Primární reportáž o vystoupení Alexeje ve Věrovanech 8. 7. 1989 a následném soudním řízení."
     }
   ],
   "links": [
@@ -32,6 +36,16 @@
     {
       "entity_type": "event",
       "id": "000453",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
       "fields": [
         "title",
         "date",

@@ -1,0 +1,43 @@
+{
+  "type": "band",
+  "title": "Původní Bureš",
+  "reliability": "high",
+  "note": "Pražská skupina vzniklá v lednu 1987 z Jogurt BB; dobový report potvrzuje set ve Věrovanech 8. 7. 1989.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2465-puvodni-bures/",
+      "note": "ČT Bigbít: vznik v lednu 1987 z Jogurt BB, členové, hudební styl a vývoj."
+    },
+    {
+      "url": "https://www.czechmusic.net/band.php?id=652-Puvodni-Bures",
+      "note": "CzechMusic: obsazení 1987–1989, styl psychedelicpunkfolkrock a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: recenze skutečného vystoupení Původního Bureše ve Věrovanech 8. 7. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000564",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

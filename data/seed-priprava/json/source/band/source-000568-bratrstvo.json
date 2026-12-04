@@ -1,0 +1,43 @@
+{
+  "type": "band",
+  "title": "Bratrstvo",
+  "reliability": "high",
+  "note": "Brněnská novoromantická skupina; historické kořeny v roce 1981, skutečná činnost současné sestavy od jara 1989.",
+  "sources": [
+    {
+      "url": "https://www.czechmusic.net/band.php?id=53-Bratrstvo&lang=CZ",
+      "note": "CzechMusic: Bratrstvo, Brno, aktivní do 1994, sestavy a diskografie."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/studentske-listy/studentske-listy_1991_20_ocr.pdf#page=12",
+      "note": "Studentské listy 20/1991: kořeny hudebního Bratrstva v Boskovicích 1981 a skutečný začátek nové skupiny na jaře 1989."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: recenze vystoupení Bratrstva ve Věrovanech 8. 7. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000568",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

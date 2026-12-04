@@ -1,0 +1,34 @@
+{
+  "type": "venue",
+  "title": "Hřiště TJ Sokol Věrovany",
+  "reliability": "high",
+  "note": "Přesné místo konání festivalu Hudba správných hochů 8. 7. 1989. Název a charakter místa vycházejí z dobové reportáže; adresa není uvedena.",
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Primární reportáž a plakát: TJ Sokol Věrovany uvádí festival 8. 7. 1989; reportáž výslovně uvádí hřiště TJ Věrovany."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000142",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "band",
+  "title": "Para-ment",
+  "reliability": "high",
+  "note": "Pražská skupina založená Josefem Barchánkem v březnu 1983; její vystoupení ve Věrovanech je popsáno v dobové reportáži.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1656-para-ment/",
+      "note": "ČT Bigbít: založení v březnu 1983, původ názvu, první sestava, styl a konec v roce 1990."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: recenze vystoupení Para-mentu na festivalu ve Věrovanech 8. 7. 1989."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000565",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}

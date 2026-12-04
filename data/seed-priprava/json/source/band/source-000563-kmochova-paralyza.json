@@ -1,0 +1,39 @@
+{
+  "type": "band",
+  "title": "Kmochova paralýza",
+  "reliability": "high",
+  "note": "Havířovská recesistická undergroundová skupina založená kolem roku 1987; dobový report popisuje její set na Věrovanech 8. 7. 1989.",
+  "sources": [
+    {
+      "url": "https://3odboj.mo.gov.cz/aktuality/radomir-kiss",
+      "note": "Ministerstvo obrany: Radomír Kiss působil od roku 1987 jako saxofonista Kmochovy paralýzy; skupina měla recesistický charakter a vystupovala na soukromých akcích."
+    },
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
+      "note": "Mašurkovské podzemné 7/1989: druhé vystoupení festivalu Hudba správných hochů ve Věrovanech 8. 7. 1989; popis setu Kmochovy paralýzy."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000563",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000454",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
