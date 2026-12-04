@@ -101,3 +101,52 @@ Aktualizováno: 2026-12-04
 - Nezaměňovat společnou účast na akci za členství, předkapelu nebo turné bez přímého důkazu.
 - Zahraniční kapely a místa rozšiřovat jen v přímé vazbě na CZ/SK kapelu nebo událost.
 - Produkční import je zakázán.
+
+
+## Rozšíření větve Bezstarost – potvrzené další vazby
+
+### Podrobnější časová osa Bezstarost
+- 2009-05-22: první koncert Bezstarost ve Pcherách na křtu CD S.N.A.D. „Love’s Not Dead“, společně se S.P.S., In Public Ill a SAS.
+- 2009-07-11: druhý koncert Bezstarost na Open Air Festu v Prysku u České Kamenice; uvedeny Falešný Obvinění, S.N.A.D., N.V.Ú. a místní kapely.
+- 2009: dalších osm koncertů; profil jmenuje společné hraní se S.P.S., N.V.Ú., Spínacím Špejlíkem a Konfliktem.
+- 2010-01-22: Praha, Modrá Vopice – koncertní víkend Bezstarost.
+- 2010-01-23: BuštěFest, Buštěhrad.
+- 2010: přibližně 17 koncertů, mimo jiné ČKSD fest v České Kamenici a Ewol punk fest; přesné termíny a line-upy je nutné dohledat.
+- 2011-05-14: Kladno, Ponorka – poslední koncert bubeníka Vládi.
+- 2011-06-04: Praha, Na Hrádku – první koncert s bubeníkem Masem.
+- 2013-02-01: Kladno, Auto Da Fé – křest dvojalba „Tak tohle ne!“ a dema „A sme nahraný“; hosté Mad Pigs, Funkce Šroubu a Wajgl.
+- 2014-10: Bezstarost odehráli mini turné v Polsku; doloženo pouze obecně, konkrétní zastávky zatím chybí.
+- Zdroj celé časové osy: https://bandzone.cz/bezstarost?at=gig
+
+### Nové personální hrany z profilu Bezstarost
+- Hovnýs (Shit): ex-S.N.A.D.; od června 2008 kytarista Bezstarost; odešel v listopadu 2012.
+- Ďuďu: zpěvák Bezstarost od června 2009; profil ho označuje jako ex-Wajgl.
+- Maso: bubeník Bezstarost od května 2011; ex-Všechno Špatně.
+- Chlebe: kytarista Bezstarost od října 2014; ex-Falešný Obvinění.
+- Prasopes: kytarista Bezstarost od konce roku 2013; ex-Anexe.
+- Honzis (Reckless): v roce 2014 pomáhal Bezstarost na zkouškách a odehrál s nimi jeden koncert na Rock na Valníku; neoznačovat za stálého člena.
+- Zdroj: https://bandzone.cz/bezstarost?at=gig
+
+### Falešný Obvinění → Rumble Ansamble
+- Bandzone profil Bezstarost uvádí, že 23. 2. 2022 oficiálně vznikla kapela Rumble Ansamble na základech kapel Bezstarost a Falešný Obvinění.
+- V únoru 2022 probíhalo nahrávání prvních demo nahrávek; první koncert byl avizován na červen 2022 na Křikloun festu v Lounech.
+- Zdroj: https://bandzone.cz/bezstarost (novinka z 24. 2. 2022).
+- Tato vazba je přímá, ale přesné personální překryvy a kompletní sestava Rumble Ansamble se musí ověřit samostatně.
+
+### Další ověřené hrany S.N.A.D. → Totální nasazení
+- Historie S.N.A.D. na CS Music uvádí, že Šukec se po přibližně měsíci od založení kapely připojil k sestavě, později odešel na čtyřleté angažmá do kapely T.N. a v březnu 2009 se vrátil.
+- V témže profilu je současná/pozdější sestava uvedena s Daviďákem, Dufínem, Sumcem, Marcelem „Déélle“ a Šukcem.
+- Zkratku T.N. lze v tomto kontextu rozumně spojovat s Totálním nasazením pouze po potvrzení dalším zdrojem; zatím je to pracovní identifikace, nikoli definitivní vazba.
+- Zdroj: https://www.csmusic.cz/skup-742-s-n-a-d
+
+### Nová větev In Public Ill
+- Profil Bandzone potvrzuje Strašice a historii vydání/nahrávek; novinka z 25. 10. 2014 oznamuje příchod baskytaristy Matesa ze strašické kapely Stars Are So Far.
+- To zakládá další personální hranu In Public Ill ↔ Stars Are So Far; je třeba ověřit samostatný profil a časovou osu Stars Are So Far.
+- Zdroj: https://bandzone.cz/inpublicill
+
+## Aktualizovaný další krok
+1. Rozpracovat Bezstarost jako samostatnou síťovou větev: Falešný Obvinění, Wajgl, Všechno Špatně, Anexe, Reckless, Mad Pigs, Funkce Šroubu, Spínací Špejlík, Konflikt, N.V.Ú. a navázané akce/místa.
+2. Dohledat přesný prostor koncertu 22. 5. 2009 ve Pcherách a potvrdit, zda byl v Dělnickém domě, škole nebo jiném místě.
+3. Prověřit Open Air Fest Prysk 11. 7. 2009 a Křikloun fest Louny 2022.
+4. Rozpracovat personální vazbu Šukec ↔ Totální nasazení z primárních nebo dobových zdrojů.
+5. Rozpracovat Stars Are So Far a ověřit Matesovo členství.
