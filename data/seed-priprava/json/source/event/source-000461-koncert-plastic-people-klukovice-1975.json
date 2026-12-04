@@ -1,0 +1,50 @@
+{
+  "type": "event",
+  "title": "Koncert Plastic People – Klukovice, 20. 12. 1975",
+  "url": "https://plastic-people.cz/historie-skupiny/1971-1975/",
+  "reliability": "first_party_and_recording_catalogue",
+  "note": "Utajený koncert PPU v Klukovicích, na němž měly premiéru nové skladby Ach to státu hanobení, Píseň brance, Apokalyptickej pták a Eliášův oheň. Datum potvrzuje oficiální historie kapely a oficiální diskografie, která označuje živý záznam skladby Mír jako nahraný v Klukovicích 20. 12. 1975. Přesný objekt v Klukovicích není těmito prameny pojmenován; venue_id zůstává null. DG 307 není doloženo jako účinkující.",
+  "sources": [
+    {
+      "url": "https://plastic-people.cz/historie-skupiny/1971-1975/",
+      "note": "Oficiální historie PPU: 20. 12. 1975 Klukovice, premiéra čtyř nových skladeb."
+    },
+    {
+      "url": "https://plastic-people.cz/diskografie/vozralej-jak-sliva-1973/",
+      "note": "Oficiální diskografie: živý záznam skladby Mír nahraný v Klukovicích 20. 12. 1975."
+    },
+    {
+      "url": "https://www.radiotv.cz/p_tv/t_program/dokument-the-plastic-people-of-the-universe-na-ct/",
+      "note": "Retrospektivní chronologie uvádí koncert PPU 20. 12. 1975 v Klukovicích a premiéru nových skladeb."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000461",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000258",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "searched_languages": [
+    "cs",
+    "en",
+    "de",
+    "pl"
+  ],
+  "negative_findings": [
+    "Německé a polské dotazy na Plastic People, Klukovice a 20. 12. 1975 nepřinesly nezávislý místní pramen. Přesný objekt konání nebyl identifikován."
+  ]
+}
