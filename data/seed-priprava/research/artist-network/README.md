@@ -2479,3 +2479,49 @@ Další krok:
 3. Identifikovat šest syrových živých nahrávek zmiňovaných v UNI a oddělit je od kazetového Live in Rock Café.
 4. Dohledat místo koncertu bývalého Egypta pod názvem Jolly Joker dne 8. 4. 1992 a skutečně realizované zastávky plánovaného západoevropského turné; zatím bez eventů a tour záznamu.
 5. Vrátit se k dalšímu live videu Egypta z roku 1989 („Egypt“, „Nebeská noc“, kamera Tomáš Procházka) a hledat původní kazetu, pořadatele nebo místo.
+
+
+## Egypt 000518 – ověření studiového LP Egypt (Monitor, 1991) (2026-12-04)
+
+### Potvrzené studiové album
+- Opraven dřívější chybný závěr, že samostatná studiová diskografie Egypta není doložena. Kapela vydala stejnojmenné studiové LP **Egypt** u vydavatelství **Monitor** v roce **1991**.
+- Katalogová čísla: **01 0027-1 331** a **01 0027-1 311** (varianty uvedené u vydání/reissue).
+- Formát: Vinyl, LP, Album; země vydání Československo; stylové katalogové zařazení Alternative Rock / Indie Rock.
+- Katalogový tracklist:
+  - A1 Na schodech chrámu (5:44)
+  - A2 Andělské zvony (7:27)
+  - A3 Noční vidění (3:44)
+  - A4 Srdce (4:36)
+  - B1 Naděje i ve smrti (3:53)
+  - B2 Z písní labutích (5:04)
+  - B3 Věčný koloběh (5:43)
+  - B4 Pozdní podzim (3:47)
+- ČT Bigbít výslovně spojuje skladbu Pozdní podzim s básní Bohuslava Reynka. Autorství textu „Z písní labutích“ (v dodaném katalogovém popisu uváděno I. M. Jirous) zatím není ověřeno z bookletu/etikety, proto se do profilu nepřidává jako potvrzený kredit.
+- Studio Kiwi je uváděno v katalogových profilech; před doplněním do samostatného strukturovaného pole je vhodné ověřit údaj přímo z bookletu LP.
+
+### Rozlišení tří nahrávek
+- **Live (1988, STCV)** – samizdatová živá nahrávka, výslovně evidovaná ČT Bigbít.
+- **Egypt (1991, Monitor)** – regulérní studiové LP, osm skladeb, katalogová čísla výše.
+- **Rehearsal (1991)** – samostatné demo první původní tvorby pozdější sestavy Kumandžas/Egrt/Skiba, potvrzené přímým rozhovorem Petra Kumandžase v Metal Breath 5–6/1996. Některé skladby z něj se později objevily na albu Jolly Joker Heavy Funky Boxing N’ Roll.
+- Starší sekundární profily Kultura.cz a Punk.cz datují stejnojmenný „demo-psychedelický vinyl Egypt“ do roku 1990. Nově ověřené fyzické vydání a katalogové záznamy však ukazují, že titul Egypt je studiové LP z roku 1991. Samostatný nosič „Egypt (1990)“ nebyl doložen; nepřidávat jej jako čtvrtou položku.
+- Zatím není ověřeno, zda materiál Rehearsal obsahuje některé skladby později vydané na LP Egypt, nebo zda jde o dvě zcela odlišné nahrávací sessions. Nezaměňovat je.
+
+### Zdroje
+- https://www.discogs.com/release/4271300-Egypt-Egypt- – katalogový záznam LP, Monitor, 1991, katalogová čísla a tracklist.
+- https://www.czechmusic.net/record.php?id=228-Egypt – katalog alba Egypt.
+- https://www.czechmusic.net/band.php?id=202-Egypt – profil kapely Egypt.
+- https://rockmusicshop.eu/index.php?kat=8podkat%3D97strana%3D13&podkat=453 – fyzický LP katalogovaný jako Monitor 1991, číslo 01 0027-1 331, tracklist a stopáže.
+- https://aukro.cz/egypt-egypt-lp-7129087546 – katalogové údaje fyzického LP, Monitor 1991, čísla 01 0027-1 331 / 01 0027-1 311 a tracklist.
+- https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/1622-egypt/ – sestavy, hudební profil, textové inspirace, video/audio archivy a Egypt: Live (1988, STCV).
+- https://metalbreath.cz/PDF/MB36.pdf#page=8 – rozhovor Petra Kumandžase: Rehearsal (1991).
+
+### Aktualizované záznamy
+- Profil Egypt 000518: diskografie přepsána na tři samostatné položky Live (1988), Egypt (1991 LP) a Rehearsal (1991 demo); opraveno tvrzení o nedoložené studiové diskografii.
+- Source JSON profilu doplněn o Discogs, CzechMusic a fyzické katalogové záznamy LP.
+- Žádné nové entity, eventy ani ID; indexy a counters beze změny. Produkční import nebyl proveden.
+
+### Další krok
+1. Ověřit booklet LP Egypt: přesné kredity autorů textů, studio Kiwi, producenta, zvukového mistra a sestavu při nahrávání.
+2. Zjistit, zda LP vyšlo v jedné nebo více lisovacích variantách (01 0027-1 331 / 01 0027-1 311) a zda existuje skutečné pozdější vydání.
+3. Porovnat skladby LP Egypt s demem Rehearsal a debutem Jolly Joker; nevyvozovat totožnost sessions bez přímého důkazu.
+4. Pokračovat v koncertní rešerši Egypta 1988–1990, zejména Voknoviny, Scriptum a další dobové pražské programy.
