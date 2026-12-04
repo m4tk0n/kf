@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Vlnobytí 1988 – Letní kino Olomouc",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "secondary",
+  "note": "Oficiální koncertní archiv MCH Bandu: 28. 5. 1988 – festival Vlnobytí, Letní kino, Olomouc.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000155",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000074",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "concert_history"
+      ]
+    }
+  ]
+}
