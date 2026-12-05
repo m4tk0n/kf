@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot + Point Break – Hořice, 1996-03-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální historie Našrotu uvádí v březnu 1996 průměrný koncert v Hořicích s Point Break a blíže neurčenou hradeckou kytarovou skupinou. Přesný den, venue a název třetí kapely nejsou doloženy. Třetí skupina není do katalogu doplněna, protože ji nelze identifikovat.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000615",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Třetí kapela je popsána jen jako neurčená hradecká kytarová skupina a nelze ji bezpečně identifikovat."
+  ]
+}
