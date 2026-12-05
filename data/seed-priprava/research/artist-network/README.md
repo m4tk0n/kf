@@ -1518,3 +1518,17 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
 3. Pokračovat chronologicky do konce roku 2000. Neznámé názvy a účastníky ponechávat v poznámkách, dokud nebude ověřena jejich identita.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nasrot.cz/page/historie-2006-2008/s47.aspx ; https://www.kamzajit.cz/mesto/zdar-nad-sazavou.php ; https://www.frantisekkovac.com/rozhovory/hypnotic-face-na-konci-prvni-dekady/ ; https://www.metalopolis.net/Articles/1410/HYPNOTIC-FACE-Rozhovor-s-Radkem-Bednarem/ ; https://www.fobiazine.net/article/742/metalworld-tour-2005---info/ ; https://www.metal-archives.com/bands/Hypnotic_Face/8630 .
+
+
+### Našrot 1998 – červen (eventy 000660–000661)
+- **Praha–klub Tango, červen 1998 – event 000660:** Našrot + Gnu **000796** + Slut **000766** + Dead House Chicago I.R.A. **000832**. Název klubu je doložen primární chronologií; přesný den a adresa nejsou známy, proto zůstává `venue_id` null a „Tango“ je uvedeno jen v `venue_name`.
+- **Branišovice, červen 1998 – event 000661:** festival s Našrot, Insanií **000812**, Slut **000766** a Debustrolem **000831**. Primární zdroj používá „např.“, takže line-up je neúplný. Přesný den a konkrétní areál nejsou doloženy.
+- Založen profil **Debustrol 000831** (Mladá Boleslav, thrash metal, vznik 1986) a profil **Meat-House Chicago I.R.A. 000832** s aliasy Dead House / Mad-House / Mad-Mouse Chicago I.R.A. Profil zachovává jednu identitu kapely, která v různých obdobích používala odlišné varianty názvu; koncert 1998 je pod dobovou variantou Dead House Chicago I.R.A. Zdroje potvrzují vznik Meat-House Chicago I.R.A. v roce 1990 a album *Steak!* (1991), pozdější album *The House At The Black Madonna* (1998).
+- Obě nové kapely nejsou klasifikovány jako punk: Debustrol je thrash metal, Meat-House/Dead House hardcore. Do grafu jsou zařazeny pouze díky přímé společné koncertní/festivalové vazbě s Našrot. Aktualizován profil a source dossier Našrot **000207**, založeny event a band source dossiers, aktualizovány indexy CZ/D, CZ/M a CZ/1998. Žádné nové venue nebylo založeno. Counters: band **832**, venue **185**, event **661**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Červenec 1998: v primární chronologii není uveden koncert; kapela pouze zkoušela v Havlíčkově Brodě–Vršovicích. Nezakládat event.
+2. Srpen 1998: festival v Lipnici nad Sázavou s Našrot, -123min., HC-3 a Satisfucktion; ověřit datum, areál a úplný line-up. Neúčast na Trutnovu 98 zaznamenat pouze jako negativní nález, nikoli jako event.
+3. Pokračovat zářím až prosincem 1998 a dále do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2630-debustrol/ ; https://www.debustrol.com/kapela ; https://www.debustrol.com/diskografie ; https://www.fullmoonzine.cz/petr-vysohlid-meat-house-chicago-i-r-a-naval-invence-se-nedal-zvladat-aneb-osudovy-stret-hardcoreu-s-popartem/ ; https://www.kabinetmuz.cz/program/2025-10-17-slut-krest-meat-house-chicago-ira .
