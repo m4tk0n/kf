@@ -1,96 +1,67 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "mrtvy-miminka-1984-1985-20261205-29",
-    "prepared_at": "2026-12-05T14:46:00+01:00",
-    "operation": "create_mrtvy_miminka_and_confirmed_related_bands_and_events_1984_1985",
+    "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
+    "prepared_at": "2026-12-05T14:55:00+01:00",
+    "operation": "create_orchestr_bissext_first_javornice_and_final_performances",
     "entity_types": [
-      "band",
       "event"
     ],
     "reserved_ids": {
-      "band": [
-        "000057",
-        "000058",
-        "000059",
-        "000060"
-      ],
+      "band": [],
       "venue": [],
       "event": [
-        "000032",
-        "000033",
-        "000034"
+        "000035",
+        "000036",
+        "000037"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/m/000057_mrtvy-miminka.json",
-      "json/band/cz/p/000058_plexis.json",
-      "json/band/cz/z/000059_zastavka-milec.json",
-      "json/band/cz/a/000060_a-64.json",
-      "json/event/cz/1984/09/1984-09-xx_000032_punkova-svatba-slunecna.json",
-      "json/event/cz/1984/10/1984-10-xx_000033_kladno-a64-plexis-mrtvy-miminka.json",
-      "json/event/cz/1985/xx/1985-xx-xx_000034_stara-lysa-punkova-akce.json"
+      "json/event/cz/1980/12/1980-12-xx_000035_prvni-vystoupeni-e-ucho.json",
+      "json/event/cz/1984/01/1984-01-xx_000036_javornice-undergroundova-akce.json",
+      "json/event/cz/1990/06/1990-06-13_000037_posledni-koncert-orchestru-bissext.json"
     ],
-    "modified_files": [],
+    "modified_files": [
+      "json/band/cz/o/000054_orchestr-bissext.json",
+      "json/event/cz/1988/xx/1988-xx-xx_000002_chromekuv-koncert-na-parniku.json",
+      "json/venue/cz/000015_baracnicka-rychta.json"
+    ],
     "index_files": [
-      "json/index/indexb_cz_a.json",
-      "json/index/indexb_cz_m.json",
-      "json/index/indexb_cz_p.json",
-      "json/index/indexb_cz_z.json",
+      "json/index/indexe_cz_1980.json",
       "json/index/indexe_cz_1984.json",
-      "json/index/indexe_cz_1985.json"
+      "json/index/indexe_cz_1990.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Event 000032 (Slunečná, 1984-09-xx) links Mrtvý miminka 000057, Plexis 000058 and Zastávka Mileč 000059; venue remains null because the rented hall is unidentified.",
-      "Event 000033 (Kladno, 1984-10-xx) links A 64 000060, Plexis 000058 and Mrtvý miminka 000057; venue_name is Divadelní klub but no venue profile is created because the exact historic object is not identified.",
-      "Event 000034 (Stará Lysá, 1985-xx-xx) links Mrtvý miminka 000057, Plexis 000058 and Radegast 000021; F.P.B. is excluded from confirmed lineup because sources conflict on whether it performed.",
-      "Mrtvý miminka canonical name is supported by ČT Bigbít; MM, M M and Mrtvá miminka are aliases, not separate profiles.",
-      "Plexis P.M. is the early name of Plexis; Zastávka Mileč's M.P. provoz is an alias, not a separate band; A 64's early name Plastelína is an alias.",
-      "Legacy IDs 000668, 000037, 000611 and 000231 are preserved in archived source dossiers only and are not reused in the active catalogue.",
-      "No new venue or tour is created within the Mrtvý miminka transaction; all event venues are unknown or insufficiently identified."
+      "Orchestr Bissext identity 000054 (É Ucho Debil Accord Band until 1986) -> first public performance at Velichov u Žatce before Christmas 1980 (event 000035).",
+      "Orchestr Bissext identity 000054 -> January 1984 performance in Javornice u Rychnova (event 000036).",
+      "Orchestr Bissext identity 000054 -> last concert 13 June 1990 at Baráčnická rychta, Louny, venue 000015 (event 000037).",
+      "USTR photo caption places Orchestr Bissext on Parník Vokna, Prague 1988; possible match with Chromek event 000002 remains unresolved and is not merged into its lineup."
     ],
     "checklist": {
-      "audit_previous_transaction_and_recent_commits": true,
+      "audit_previous_recovered_transaction": true,
       "audit_active_counts_and_indexes": true,
       "verify_reserved_ids_and_paths": true,
-      "research_mrtvy_branch_and_event_lineups": true,
-      "create_mrtvy_miminka_profile": true,
-      "create_plexis_profile": true,
-      "create_zastavka_milec_profile": true,
-      "create_a64_profile": true,
-      "create_slunecna_event": true,
-      "create_kladno_event": true,
-      "create_stara_lysa_event": true,
-      "update_band_and_event_indexes": true,
+      "research_sources_checked": true,
+      "update_orchestr_profile": true,
+      "create_baracnicka_venue": true,
+      "create_velichov_event": false,
+      "create_javornice_event": false,
+      "create_louny_final_event": false,
+      "annotate_possible_parnik_match": true,
+      "update_indexes": false,
       "reserve_counters": true,
-      "validate_all_json_and_links": true,
-      "update_checkpoint_and_work_log": true,
-      "update_status_last": true,
-      "final_read_back": true,
-      "final_commit": true
+      "validate_json_and_links": false,
+      "update_checkpoint_and_work_log": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "Recovery completed: event IDs 000029–000031 were retired and the three Mrtvý miminka events were reissued as 000032–000034. All old duplicate files were deleted and indexes repaired. Concurrent Orchestr Bissext work preserved: profile 000054 updated, venue 000015 Baráčnická rychta created and indexed, event 000002 annotated with an unresolved Parník Vokna match. Orchestr Bissext events will be re-created only after this transaction commits, using new IDs 000035–000037. Production import=false.",
-    "validation": "Recovery read-back passed. Four band profiles 000057–000060 and three event files 000032–000034 parse. Event 000032 links 000057/000058/000059; event 000033 links 000060/000058/000057; event 000034 links 000057/000058/000021. Indexes A/M/P/Z and event years 1984/1985 contain the new paths exactly once; retired event files 000029–000031 are deleted. Active Git tree: 60 bands, 15 venues, 31 events, 0 tours; counters high-water 60/15/34/0 and status counts 60/15/31/0. No duplicate active IDs. Venue 000015 and Orchestr Bissext 000054/event 000002 edits are separate concurrent branch writes and are preserved. Production import=false.",
-    "retired_ids": {
-      "event": [
-        "000029",
-        "000030",
-        "000031"
-      ]
-    },
-    "recovery_files": [
-      "json/event/cz/1984/09/1984-09-xx_000029_punkova-svatba-slunecna.json",
-      "json/event/cz/1984/10/1984-10-xx_000030_kladno-a64-plexis-mrtvy-miminka.json",
-      "json/event/cz/1985/xx/1985-xx-xx_000031_stara-lysa-punkova-akce.json"
-    ],
-    "research_files": [
-      "research/artist-network/mrtvy-miminka-1984-1985.md"
-    ],
-    "completed_at": "2026-12-05T14:55:00+01:00"
+    "notes": "Venue 000015 Baráčnická rychta, Orchestr Bissext profile 000054 and event 000002 note were created in the immediately preceding concurrent write and are preserved; this transaction creates the three related event records with fresh IDs 000035–000037. Retired IDs 000029–000031 are not reused. Production import=false.",
+    "production_import": false
   },
   "last_completed": {
     "transaction_id": "mrtvy-miminka-1984-1985-20261205-29",
