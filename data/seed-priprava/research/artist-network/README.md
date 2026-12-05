@@ -24,6 +24,7 @@
 - Rozpracována starší historie P.V.A. 1994–2003: první zkouška, rané nahrávky, vazba na Vencu Vacíka a Pod Stolem, rozpad a poslední slovenské vystoupení.
 - Zapsána samostatná evidence koncertů P.V.A. 2010–2026.
 - Rozšířena větev Taras Bullba: koncerty 2010–2026, festivalové ročníky 2011–2026 a nové spoluúčinkující kapely.
+- Rozšířena větev Adult Misery (AM): první samostatné koncertní uzly 2010–2013, tři navazující větve Minute of Fame, SPZ 06-05 a Vipýchaná fčela a festivalový archiv 2010–2025. Sdílené koncerty a festivalové ročníky mají jeden kanonický uzel.
 - Zapsány uzly míst a festivalů; u nejasných míst se zatím neslučují identity.
 - Zapsány explicitní hrany pro historické vazby P.V.A. a první rekurzivní větve Taras Bullba.
 - Archiv Plzeňské hudby je evidován jako agregovaný koncertní pramen, nikoli jako nezávislé potvrzení konání každé akce.
