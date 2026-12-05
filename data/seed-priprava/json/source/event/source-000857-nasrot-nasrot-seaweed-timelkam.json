@@ -1,0 +1,34 @@
+{
+  "type": "event",
+  "title": "Koncert Našrotu a Seaweed – 1992-06-xx",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Červnový koncert Našrotu v rakouském Timelkam(u) společně s americkou skupinou Seaweed, kterou primární historie označuje jako sub-popovou. Zdroj používá variantu zápisu „Timmelkamm“; normalizováno na obec Timelkam. Přesný den a venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000857",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000873",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
