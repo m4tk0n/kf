@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "Šišatý kolo – chebská punková kapela",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/183-karlovarsko-na-vlne-alternativy/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "secondary",
+  "note": "ČT Bigbít uvádí vznik chebské punkové kapely Šišatý kolo koncem 80. let a zpěváka Míru Pátého. Rozhovor se Z ničeho nic potvrzuje její účast na Punkci v Sokolovně Blatná přibližně v srpnu 1990.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000760",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000582",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný rok založení a úplná sestava nejsou doloženy."
+  ]
+}
