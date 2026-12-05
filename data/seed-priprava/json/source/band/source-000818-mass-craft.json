@@ -1,19 +1,20 @@
 {
   "type": "band",
-  "title": "Mass Craft – profil a koncertní vazba 1996",
-  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
-  "domain": "nasrot.cz",
-  "reliability": "primary_artist_archive",
-  "note": "Identita je doložena pouze primární koncertní chronologií Našrotu, která potvrzuje společný koncert v pražském Rock Café v prosinci 1996. Další biografické údaje nejsou ověřeny.",
+  "title": "Mass Craft – profil a koncert s Našrot v Rock Café 1996",
+  "url": "https://bandzone.cz/afrodisiak?at=info",
+  "domain": "bandzone.cz",
+  "reliability": "secondary_and_primary_event_archive",
+  "note": "Retrospektivní bio bubeníka Daddy Mike uvádí jeho působení s rapperem MC Henry D. na desítkách koncertů a festivalů se skupinou Mass Craft v letech 1995–1998 a popisuje Mass Craft jako hardcore-rap. Primární archiv Našrotu potvrzuje společný koncert Mass Craft a Našrotu v pražském Rock Café v prosinci 1996. Původ kapely, úplná sestava a město vzniku zůstávají neověřené.",
   "links": [
     {
       "entity_type": "band",
       "id": "000818",
       "fields": [
         "name",
-        "description",
+        "formed_year",
+        "end_year",
         "genres",
-        "city"
+        "description"
       ]
     },
     {
@@ -22,11 +23,12 @@
       "fields": [
         "date",
         "city",
+        "venue_id",
         "lineup"
       ]
     }
   ],
   "negative_findings": [
-    "Nezávislé biografické údaje nebyly dohledány; profil je částečný."
+    "Bandzone profil dokládá žánr a období, ale neuvádí bezpečně původní město ani kompletní sestavu."
   ]
 }
