@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "hnf-rockfest-1987-lineup-20261205-05",
     "prepared_at": "2026-12-05T20:35:00+01:00",
@@ -54,8 +54,8 @@
       "validate_links_and_sources": true,
       "update_checkpoint": true,
       "update_work_log": true,
-      "update_status": false,
-      "final_commit": false
+      "update_status": true,
+      "final_commit": true
     },
     "notes": "Only festival laureates explicitly listed by ČT and HNF directly confirmed by participant testimony are added to the active line-up. Additional bands in the Punk.cz photo gallery are not automatically treated as performers because captions alone do not prove their stage participation. No production import.",
     "validation": {
@@ -91,7 +91,8 @@
       "production_import": false,
       "final_readback": "Fresh GitHub read-back passed for five band profiles, updated event, four band indexes, event index and counters. Old year-only event path was deleted.",
       "checkpoint_sha": "a81a7e4c96be52c89d2beb2a9532848d40467040",
-      "work_log_sha": "f3198951deefbbd3fb94155b998541e16d996433"
+      "work_log_sha": "f3198951deefbbd3fb94155b998541e16d996433",
+      "status_sha": "58c8c49446d644f10a0aab6c6d916809505a32cb"
     },
     "files": [
       {
@@ -142,16 +143,21 @@
         "path": "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json",
         "deleted": true
       }
-    ]
+    ],
+    "committed_at": "2026-12-05T21:00:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "hnf-drahovce-1987-20261205-04",
-    "completed_at": "2026-12-05T20:25:00+01:00",
+    "transaction_id": "hnf-rockfest-1987-lineup-20261205-05",
+    "completed_at": "2026-12-05T21:00:00+01:00",
     "entity_ids": [
-      "000007",
-      "000012"
+      "000014",
+      "000015",
+      "000016",
+      "000017",
+      "000018",
+      "000005"
     ],
-    "validation": "Venue 000007, month-precision event 000012, Slovak venue/event indexes, counters, status, checkpoint and work log freshly read back. Event links Zóna A 000004, HNF 000001 and venue 000007. Address and exact day remain unknown. Production import=false."
+    "validation": "Five new profiles and Rockfest 1987 event 000005 freshly read back; all eight verified band links, date range 24–26 April 1987, venue 000002, band/event indexes, counters, status, checkpoint and work log passed. Old event path deleted. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
