@@ -3,7 +3,7 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 0,
+    "bands": 1,
     "venues": 1,
     "events": 2,
     "tours": 0
@@ -454,7 +454,8 @@
     "2026-12-05: Chromek/V3S follow-up completed. Restored event 000881 as 1987-10-xx on Parník Děvín 000192 with Zlínská dlažba 000912, Tři sestry 000223 and Stará dobrá ruční práce 000229; fourth band remains unidentified and the summer-vs-October dating discrepancy is preserved. Normalized events 000882–000884; corrected Na Pile 1988 lineup to Moderní doba 000562, Játro U 000918 and Alexej Pancerfaust 000919; retained U Potoka/U Potkana name conflict and U Kaple without speculative event date. Added V3S debut event 000897 at VŠ club 011 Strahov 000209 (first half 1984). 1988 Děvín photo is a possible but unconfirmed relation to event 000710, not a separate event. Direct F.P.B. Strahov concert remains unconfirmed. Counters 919/209/897/7. Production import not performed.",
     "2026-12-05 integrity checkpoint: repaired stale counters.json event maximum from 897 to 901 after verifying indexed event files 000895, 000897–000901 (1976 and 1967); venue maximum 209 is confirmed by VŠ klub 011 Strahov. This does not change completed entity counts. Detailed repair register: research/artist-network/REPAIR-LOG.md. Full historical event-ID duplicate audit remains scheduled. Production import not performed.",
     "2026-12-05 band ID collision repair: 26 duplicate band IDs repaired by assigning new IDs 000920–000945. All 26 new profile paths, own source dossier links and band index entries verified. Event 000414 lineup/source corrected for Wilczy Pająk (000935); event 000436 retains Bez ladu a skladu (000482). Verified no duplicate filename IDs across band (940 files), event (896), venue (207) and tour (7). Maxima band 945, venue 209, event 901, tour 7. Production import not performed.",
-    "Catalogue restart verified: current live catalogue contains venue 000001 and events 000001–000002; historical legacy source dossiers are preserved but do not count as active entities. Entity citations are stored directly in each record's sources array."
+    "Catalogue restart verified: current live catalogue contains venue 000001 and events 000001–000002; historical legacy source dossiers are preserved but do not count as active entities. Entity citations are stored directly in each record's sources array.",
+    "2026-12-05: Rebuilt the HNF (Hrdinové nové fronty) band profile in the clean staging catalogue as band 000001. Added 14 discography entries, seven inline sources and Czech/H index. Historical ID 000175 remains only in preserved legacy source dossiers; no old event links were imported. Production import not performed."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -606,6 +607,10 @@
     {
       "date": "2026-12-05",
       "summary": "Added Dělnický dům Černovír 000001, the separately documented 1988 Chromek underground festival 000001 and 1988 Prague steamboat concert 000002. Exact dates and lineups remain unknown. Entity sources stored inline; production import not performed."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Created and read-back validated the rebuilt HNF band profile 000001 (Jihlava, 1985–1988; original trio; 14 discography entries; seven inline sources) and indexb_cz_h.json. Updated the Czech band directory README. Legacy ID 000175 remains archival only. Production import not performed."
     }
   ]
 }
