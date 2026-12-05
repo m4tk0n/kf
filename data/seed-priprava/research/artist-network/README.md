@@ -958,3 +958,13 @@ Counters po této dávce: band **725**, venue **170**, event **578**, tour **3**
 - Všech pět profilů má vlastní source dossier a index; neúplné informace jsou označeny jako neúplné. Žádné koncertní eventy nebyly vytvořeny.
 
 Counters po této dávce: band **730**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
+
+
+## První československý beat festival – účast Sinners (2026-12-05)
+
+- Založen event **000579 – 1. československý beat festival**, Praha, Lucerna – Velký sál (**venue 000068**), rok 1967; propojen s The Sinners **000707**.
+- Anna Vlčková (2007), s. 42, uvádí účast Sinners v Lucerně a datum **21. 12. 1967**, s odkazem na dobový článek v Melodii, roč. VI (1968), č. 3, s. 79–84.
+- iREPORT uvádí třídenní festival v Lucerně v prosinci 1967, ale bez přesných dnů. Muzikus naopak uvádí **20.–22. 11. 1967**. Proto je event v seed datech záměrně veden pouze s rokem 1967 (`1967-xx-xx`), dokud nebude rozpor ověřen z dobového čísla Melodie/plakátu.
+- Line-up je částečný: Sinners jsou doloženi, úplný program nebyl převzat ani domýšlen. Venue 000068 je existující záznam Lucerny; nevzniká duplicita místa.
+
+Counters po této dávce: band **730**, venue **170**, event **579**, tour **3**. Produkční import neproveden.
