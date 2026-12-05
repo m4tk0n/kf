@@ -2818,3 +2818,13 @@ Pokračovat přes **Orchestr Bissext 000054 / É Ucho Debil Accord Band**: ově�
 ### Další přesné pokračování po Mrtvých miminkách
 
 Pokračovat kapelou **IQ:60**. Starý archivní identifikátor nepřenášet do aktivního katalogu; před alokací znovu načíst journal, strom, indexy a čítače. Poté pokračovat podle pořadí uživatele: **Igelit & Contingent → Visací zámek → Bon Pari**.
+
+
+## Uzavření Orchestr Bissext – eventy 000035–000037
+
+Po uzavření transakce Mrtvý miminka byly tři historické akce Orchestru Bissext znovu založeny s novými ID:
+- **000035** – první vystoupení É Ucho Debil Accord Band, Velichov u Žatce, před Vánocemi 1980; přesný den a venue neznámé.
+- **000036** – undergroundová akce v Javornici u Rychnova, leden 1984; přesný den a venue neznámé.
+- **000037** – poslední koncert Orchestru Bissext, 13. 6. 1990, Baráčnická rychta **000015**, Louny.
+Všechny tři eventy odkazují na jedinou identitu bandu **000054**. Indexy CZ 1980, 1984 a 1990 byly zpětně ověřeny; v aktivním Git stromu nejsou duplicitní ID.
+Aktuální staging: **60 kapel, 15 míst, 34 akcí, 0 turné**; counters high-water **60/15/37/0**. ID 000029–000031 jsou retired, 000032–000034 patří Mrtvý miminka.
