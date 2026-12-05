@@ -15,10 +15,11 @@ Zdroj: https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=
 V Obědném je doložena svatba Romana Moravce a Lenky Hudáčkové dne **8. 11. 1986** (event 000876). VONS Infoch 3/1987 uvádí datum 8. 11. a zásah SNB; Paměť národa uvádí stejné datum. Diplomová práce Lukáše Haberlanda uvádí 9. 11. a 33 zadržených.
 
 Shoda inventární jednotky 1539 s touto svatbou je **pravděpodobná, ale zatím neprokázaná**. Inventární regest neuvádí den, název akce ani počet akcí v Obědném. Z tohoto důvodu:
-- Hally Belly (v inventáři „Hali Beli“) zůstává jedinou kapelou v potvrzeném line-upu eventu 000876, protože vystoupení potvrzuje také svědectví Antonína Mikšíka.
-- Povinná slepota a Stará dobrá ruční práce jsou vedeny jako skupiny doložené v Obědném během roku 1986, ale zatím nejsou připsány ke konkrétní svatbě.
-- „Duševní deprese – Otřes“ se nerozděluje na dvě kapely bez dalšího pramene.
-- Hurvínkova koloběžka je divadelní soubor; „Otřes“ z Rožnova je zatím jen jméno v inventárním regestu. Nevytváří se nové profily bez ověření identity a žánru.
+- Hally Belly (v inventáři „Hali Beli“) a Stará dobrá ruční práce jsou potvrzeny na svatbě také přípisem Antonína Mikšíka z 21. 5. 2020, citovaným v práci Lukáše Haberlanda.
+- Line-up eventu 000876 je nyní doplněn podle Mikšíkova svědectví a katalogu Klikotoč Records: Roman Řeřicha, Kilashica Band (Brix Bar Band), Stará dobrá ruční práce, Elektrická svině, Zlínská dlažba, Duševní otřes z Rožnova, Absolutní bezedno a Hally Belly. Roman Řeřicha je veden jako hudebník, nikoli kapela.
+- ABS regest samostatně uvádí „Otřes“ z Rožnova; profil **Otřes (Rožnov pod Radhoštěm) 000914** zachovává rozdíl v názvu („Duševní otřes“ v knize vs. „Otřes“ v inventáři). Samostatný výraz „Duševní deprese – Otřes“ se bez dalšího pramene neslučuje s tímto profilem.
+- Povinná slepota a Hurvínkova koloběžka zůstávají pouze v inventárním regestu pro Obědné 1986; není potvrzeno, že hrály přímo na svatbě Romana Moravce. Hurvínkova koloběžka je divadelní soubor.
+- Profily souvisejících kapel: Elektrická svině **000913**, Zlínská dlažba **000912**, Otřes (Rožnov) **000914**, Absolutní bezedno **000915**. Stará dobrá ruční práce **000229**, Brix Bar Band **000900**, Hally Belly **000892**.
 
 ## Další archivní krok
 
@@ -27,3 +28,9 @@ Vyžádat nebo osobně prostudovat vlastní archivní jednotku **AKR 36, inv. č
 **Metodická poznámka:** Veřejný inventář je archivní pomůcka (regest), nikoli plný text archiválie. Tato rešerše proto není prezentována jako přímý nález v samotném spise.
 
 Produkční import neproveden.
+
+
+## Aktualizace po porovnání svědectví a nahrávkového katalogu (2026-12-05)
+
+Přípis Antonína Mikšíka, citovaný v práci Lukáše Haberlanda (str. 88), a katalog Klikotoč Records „Dnes v Obědné je svatba“ umožnily rozšířit line-up eventu 000876. ABS inventární jednotka 1539 zůstává samostatným archivním dokladem undergroundových koncertů v Obědném v roce 1986, ale sama o sobě neurčuje konkrétní den. Proto jsou účinkující svatby rozlišeni od dalších skupin uvedených jen v regestu.
+
