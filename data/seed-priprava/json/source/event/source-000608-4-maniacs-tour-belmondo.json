@@ -1,0 +1,64 @@
+{
+  "type": "event",
+  "title": "Našrot + M.A.C. OF MAD + Gnu – Belmondo, 17. 11. 1995",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_contemporary_press",
+  "note": "Oficiální historie Našrotu uvádí listopadové 4 Maniacs Tour a pražský koncert v Belmondu s M.A.C. OF MAD a Gnu u příležitosti vydání alba Cornered Animal. Reflex 46/95 nezávisle uvádí přesné datum velkého koncertu Našrotu v Belmondu: 17. 11. 1995. Z toho vyplývá event 000608.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000608",
+      "fields": [
+        "date",
+        "venue_id",
+        "tour_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000005",
+      "fields": [
+        "name",
+        "start_date",
+        "stops"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000179",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000799",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000796",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Ostravská, teplická a plzeňská zastávka 4 Maniacs Tour nejsou zatím samostatně založeny: zdroj uvádí města a některé spoluúčinkující, ale ne přesná data a u části zastávek ani jednoznačné místo."
+  ]
+}
