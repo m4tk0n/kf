@@ -130,3 +130,9 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Založen event 000016 (1988-03-10) a band profily 000026 Kritická situace, 000027 Suicidal Commando, 000028 P.S. Profily obsahují historii, sestavy v popisu, diskografii, aliasy a zdroje.
 - Místo je uvedeno jen jako koleje v Suchdole; konkrétní kolej není doložena, proto venue_id=null a nebylo přiděleno venue ID.
 - Změněné soubory: tři band profily, event 000016, indexy K/P/S a event CZ 1988, counters, status, `suchdol-hardcore-1988.md`, checkpoint README a WORK-LOG. Counters band 25→28, event 15→16.
+
+## Krok 32 – Koncertní premiéra Suicidal Commando v Jahodnici
+- Datum zápisu: 2026-12-05
+- Historie na Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí první koncert Suicidal Commando 31. 7. 1987 v Jahodnici; před vystoupením kapela zkoušela pouze dvakrát.
+- Založen event 000017 (1987-07-31), city Praha, venue_id=null, venue_name „Jahodnice (konkrétní prostor nezjištěn)“. Propojeno pouze Suicidal Commando 000027; další lineup není doložen.
+- Aktualizovány index CZ 1987, counters.event 16→17, status.completed.events 16→17, výzkumný dokument, checkpoint a WORK-LOG. Scan Attack č. 2 zůstává k dohledání.
