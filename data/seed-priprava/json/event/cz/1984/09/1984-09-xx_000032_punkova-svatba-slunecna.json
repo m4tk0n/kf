@@ -1,0 +1,62 @@
+{
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "type": "event",
+  "id": "000032",
+  "title": "Punková svatba ve Slunečné",
+  "date": "1984-09-xx",
+  "start_date": "1984-09-xx",
+  "end_date": "1984-09-xx",
+  "country": "CZ",
+  "city": "Slunečná u České Lípy",
+  "venue_id": null,
+  "venue_name": null,
+  "lineup": [
+    {
+      "band_id": "000057",
+      "name": "Mrtvý miminka",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000058",
+      "name": "Plexis",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000059",
+      "name": "Zastávka Mileč",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Punková svatba přítele z České Lípy, konaná v pronajatém sále. ČT Bigbít označuje akci za koncertní premiéru Mrtvých miminek a zároveň derniéru Zastávky Mileč; Plexis a Zastávku uvádí také retrospektiva Punk.cz. Zkratka M M v dobovém/retrospektivním zápisu je ztotožněna s Mrtvý miminka. Přesný den ani konkrétní sál nejsou doloženy; venue_id zůstává null.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "note": "ČT Bigbít: koncertní premiéra Mrtvých miminek v září 1984 na punkové svatbě ve Slunečné u České Lípy; společně s Plexis a Zastávkou Mileč."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2668-zastavka-milec/",
+      "note": "ČT Bigbít: derniéra Zastávky Mileč v září 1984 na punkové svatbě ve Slunečné u České Lípy."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=8904",
+      "note": "Punk.cz: svatba přítele z České Lípy v pronajatém sále roku 1984; účinkující Plexis, M M a Zastávka Mileč."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9696",
+      "note": "Punk.cz: retrospektiva Plexis potvrzuje jejich vystoupení ve Slunečné v září 1984 a účast Mrtvých miminek."
+    }
+  ]
+}
