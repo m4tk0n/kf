@@ -1,0 +1,121 @@
+# Hrany – explicitní evidence vazeb
+
+Hrana je samostatné tvrzení mezi dvěma uzly. Každá má typ vztahu, směr, zdroj a stav. Hrany nejsou katalogová data ani produkční ID.
+
+## Stupnice hloubky
+
+Hloubka se počítá od kořenové kapely P.V.A. po jednotlivých hranách. Cílem je rozvíjet větve až do hloubky 10, nikoli tvrdit, že už je všech deset úrovní prozkoumáno.
+
+- H1: kapela → koncert / festival / osoba / nahrávka
+- H2: koncert → místo / další účinkující / pořadatel
+- H3: další účinkující → jeho vlastní koncerty / festivaly / osoby
+- H4–H10: opakovat stejný postup přes další kapely, koncerty, místa, festivaly, pořadatele, osoby a historické vazby.
+- Každá cesta se vede pouze tam, kde existuje doložený zdroj. Nevyplňovat chybějící hrany odhadem.
+
+## Hrany P.V.A. – historie
+
+| Klíč | Hloubka | Z | Vztah | Do | Zdroj | Stav |
+|---|---:|---|---|---|---|---|
+| E-PVA-001 | 1 | P.V.A. | první zkouška v | Plzeň | CS MUSIC; Bandzone | potvrzeno, leden 1994 |
+| E-PVA-002 | 1 | P.V.A. | název a počáteční písně přinesl | Venca Vacík | CS MUSIC; Bandzone | potvrzeno |
+| E-PVA-003 | 2 | Venca Vacík | zakládající člen | Pod Stolem | bbkult; CS MUSIC | potvrzeno |
+| E-PVA-004 | 1 | P.V.A. | první demo kazeta | Prasata Vyšší Autority | CS MUSIC; Bandzone; Fobia | potvrzeno, září 1995 |
+| E-PVA-005 | 2 | Prasata Vyšší Autority | vydavatel | Papagájův Hlasatel | CS MUSIC; Bandzone | potvrzeno |
+| E-PVA-006 | 1 | P.V.A. | studiová kazeta | Poruchy Vitální Aktivity | CS MUSIC; Fobia; Kultura21 | potvrzeno, jaro 1998 |
+| E-PVA-007 | 1 | P.V.A. | studiové nahrávání | Tvař se významně | Bandzone | potvrzeno, leden 2003 |
+| E-PVA-008 | 1 | P.V.A. | poslední koncertní vystoupení | Slovensko | Bandzone; CS MUSIC | potvrzeno jen obecně, podzim 2003; přesná akce otevřená |
+| E-PVA-009 | 1 | P.V.A. | obnovení koncertní činnosti | léto 2009 | Bandzone; Fobia | potvrzeno období, přesný koncert otevřený |
+
+## Hrany P.V.A. – společné koncerty
+
+| Klíč | Hloubka | Z | Vztah | Do | Zdroj | Stav |
+|---|---:|---|---|---|---|---|
+| E-PVA-010 | 1 | P.V.A. | účinkovala na | C-PVA-2010-09-11 | Plzeňská hudba; archiv Taras Bullba | archivní záznam |
+| E-PVA-011 | 2 | C-PVA-2010-09-11 | konal se v | areál ZŠ Podmostní, Plzeň | Plzeňská hudba | archivní záznam |
+| E-PVA-012 | 2 | C-PVA-2010-09-11 | spoluúčinkovala | Adult Misery (AM) | Plzeňská hudba; profil AM | archivní záznam |
+| E-PVA-013 | 2 | C-PVA-2010-09-11 | spoluúčinkovala | Taras Bullba | Plzeňská hudba; profil Taras Bullba | archivní záznam |
+| E-PVA-014 | 1 | P.V.A. | účinkovala na | C-PVA-2010-10-27 | Plzeňská hudba | archivní záznam; pouze 2010 |
+| E-PVA-015 | 1 | P.V.A. | účinkovala na | C-PVA-2011-01-29 | Plzeňská hudba; archiv Taras Bullba | archivní záznam |
+| E-PVA-016 | 2 | C-PVA-2011-01-29 | konal se v | Watt Music Club, Plzeň | Plzeňská hudba | archivní záznam |
+| E-PVA-017 | 2 | C-PVA-2011-01-29 | spoluúčinkovala | Adolpho | Plzeňská hudba | archivní záznam |
+| E-PVA-018 | 2 | C-PVA-2011-01-29 | spoluúčinkovala | Infuzze | Plzeňská hudba | archivní záznam |
+| E-PVA-019 | 2 | C-PVA-2011-01-29 | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
+| E-PVA-020 | 1 | P.V.A. | účinkovala na | C-PVA-2011-04-23 | Plzeňská hudba | archivní záznam |
+| E-PVA-021 | 2 | C-PVA-2011-04-23 | konal se v | Watt Music Club, Plzeň | Plzeňská hudba | archivní záznam |
+| E-PVA-022 | 2 | C-PVA-2011-04-23 | spoluúčinkovala | Zputnik | Plzeňská hudba; profil Zputnik | archivní záznam |
+| E-PVA-023 | 2 | C-PVA-2011-04-23 | spoluúčinkovala | Košutka Hills | Plzeňská hudba; profil Taras Bullba uvádí tuto kapelu v roce 2015 | archivní záznam |
+| E-PVA-024 | 1 | P.V.A. | účinkovala na | C-PVA-2011-09-27 | Plzeňská hudba; archiv Taras Bullba | archivní záznam |
+| E-PVA-025 | 2 | C-PVA-2011-09-27 | konal se v | U Mrože, Plzeň | Plzeňská hudba | archivní záznam |
+| E-PVA-026 | 2 | C-PVA-2011-09-27 | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
+| E-PVA-027 | 1 | P.V.A. | účinkovala na | C-PVA-2013-10-26 | Plzeňská hudba; archiv Taras Bullba | archivní záznam |
+| E-PVA-028 | 2 | C-PVA-2013-10-26 | konal se v | Vinárna pod věží, Horažďovice | Plzeňská hudba | archivní záznam |
+| E-PVA-029 | 2 | C-PVA-2013-10-26 | spoluúčinkovala | Kohout plaší smrt | Plzeňská hudba; profil kapely | archivní záznam |
+| E-PVA-030 | 2 | C-PVA-2013-10-26 | spoluúčinkovala | Děti chaosu | Plzeňská hudba | archivní záznam |
+| E-PVA-031 | 2 | C-PVA-2013-10-26 | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
+| E-PVA-032 | 1 | P.V.A. | účinkovala na | C-PVA-2021-06-25 | Plzeňská hudba; archiv Taras Bullba | archivní záznam |
+| E-PVA-033 | 2 | C-PVA-2021-06-25 | konal se v | Pod kopcem, Plzeň-Božkov | Plzeňská hudba | archivní záznam |
+| E-PVA-034 | 2 | C-PVA-2021-06-25 | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
+
+## Hrany Taras Bullba – rozvětvení
+
+| Klíč | Hloubka | Z | Vztah | Do | Zdroj | Stav |
+|---|---:|---|---|---|---|---|
+| E-TB-001 | 3 | Taras Bullba | účinkovala na | C-TB-2010-08-20 | Plzeňská hudba – Taras Bullba | archivní záznam |
+| E-TB-002 | 4 | C-TB-2010-08-20 | konal se v | Matrix-open air, Stříbro | Plzeňská hudba | archivní záznam |
+| E-TB-003 | 4 | C-TB-2010-08-20 | spoluúčinkovala | Keep Panic | Plzeňská hudba | archivní záznam |
+| E-TB-004 | 4 | C-TB-2010-08-20 | spoluúčinkovala | SPZ 06-05 | Plzeňská hudba | archivní záznam |
+| E-TB-005 | 4 | C-TB-2010-08-20 | spoluúčinkovala | Without Happy Yesterday | Plzeňská hudba | archivní záznam |
+| E-TB-006 | 3 | Taras Bullba | účinkovala na | C-TB-2010-12-28 | Plzeňská hudba | archivní záznam |
+| E-TB-007 | 4 | C-TB-2010-12-28 | konal se v | Divadlo pod lampou, Plzeň | Plzeňská hudba | archivní záznam |
+| E-TB-008 | 4 | C-TB-2010-12-28 | spoluúčinkovala | Canaima | Plzeňská hudba | archivní záznam |
+| E-TB-009 | 4 | C-TB-2010-12-28 | spoluúčinkovala | The Critters | Plzeňská hudba | archivní záznam |
+| E-TB-010 | 4 | C-TB-2010-12-28 | spoluúčinkovala | V.T. Marvin | Plzeňská hudba | archivní záznam |
+| E-TB-011 | 3 | Taras Bullba | účinkovala na | C-TB-2011-03-18 | Plzeňská hudba | archivní záznam |
+| E-TB-012 | 4 | C-TB-2011-03-18 | spoluúčinkovala | Noisy Whores | Plzeňská hudba | archivní záznam |
+| E-TB-013 | 4 | C-TB-2011-03-18 | spoluúčinkovala | Žblept | Plzeňská hudba | archivní záznam |
+| E-TB-014 | 3 | Taras Bullba | účinkovala na | C-TB-2011-03-26-CHUDENICE | Plzeňská hudba | archivní záznam |
+| E-TB-015 | 4 | C-TB-2011-03-26-CHUDENICE | konal se v | Stará škola, Chudenice | Plzeňská hudba | archivní záznam |
+| E-TB-016 | 4 | C-TB-2011-03-26-CHUDENICE | spoluúčinkovala | Vipýchaná fčela | Plzeňská hudba | archivní záznam |
+| E-TB-017 | 3 | Taras Bullba | účinkovala na | C-TB-2011-03-26-DOMAZLICE | Plzeňská hudba | archivní záznam |
+| E-TB-018 | 4 | C-TB-2011-03-26-DOMAZLICE | konal se v | Moskyto, Domažlice | Plzeňská hudba | archivní záznam |
+| E-TB-019 | 4 | C-TB-2011-03-26-DOMAZLICE | spoluúčinkovala | Demolition workers | Plzeňská hudba | archivní záznam |
+| E-TB-020 | 4 | C-TB-2011-03-26-DOMAZLICE | spoluúčinkovala | Mother | Plzeňská hudba | archivní záznam |
+| E-TB-021 | 4 | C-TB-2011-03-26-DOMAZLICE | spoluúčinkovala | Owls Are Not What They Seem | Plzeňská hudba | archivní záznam |
+| E-TB-022 | 3 | Taras Bullba | účinkovala na | C-TB-2011-09-09 | Plzeňská hudba | archivní záznam |
+| E-TB-023 | 4 | C-TB-2011-09-09 | spoluúčinkovala | Noisy Whores | Plzeňská hudba | archivní záznam |
+| E-TB-024 | 4 | C-TB-2011-09-09 | spoluúčinkovala | Time Of My Life | Plzeňská hudba | archivní záznam |
+| E-TB-025 | 4 | C-TB-2011-09-09 | výroční koncert | 10 let Taras Bullba | Plzeňská hudba | archivní záznam |
+| E-TB-026 | 3 | Taras Bullba | účinkovala na | C-TB-2015-10-31 | Plzeňská hudba | archivní záznam |
+| E-TB-027 | 4 | C-TB-2015-10-31 | konal se v | Pod kopcem, Plzeň-Božkov | Plzeňská hudba | archivní záznam |
+| E-TB-028 | 4 | C-TB-2015-10-31 | spoluúčinkovala | Košutka Hills | Plzeňská hudba | archivní záznam |
+| E-TB-029 | 4 | C-TB-2015-10-31 | spoluúčinkovala | Tass | Plzeňská hudba | archivní záznam |
+| E-TB-030 | 4 | C-TB-2015-10-31 | spoluúčinkovala | Zeměžluč | Plzeňská hudba | archivní záznam |
+| E-TB-031 | 3 | Taras Bullba | účinkovala na | C-TB-2022-05-14 | Plzeňská hudba | archivní záznam |
+| E-TB-032 | 4 | C-TB-2022-05-14 | spoluúčinkovala | Bohužel | Plzeňská hudba | archivní záznam |
+| E-TB-033 | 4 | C-TB-2022-05-14 | spoluúčinkovala | Drunken Rabbits | Plzeňská hudba | archivní záznam |
+| E-TB-034 | 3 | Taras Bullba | účinkovala na | C-TB-2023-04-22 | Plzeňská hudba | archivní záznam |
+| E-TB-035 | 4 | C-TB-2023-04-22 | konal se v | garáž na Borech, Plzeň | Plzeňská hudba | archivní záznam |
+| E-TB-036 | 4 | C-TB-2023-04-22 | spoluúčinkovala | Blank Out | Plzeňská hudba | archivní záznam |
+| E-TB-037 | 4 | C-TB-2023-04-22 | spoluúčinkovala | Bohužel | Plzeňská hudba | archivní záznam |
+| E-TB-038 | 4 | C-TB-2023-04-22 | spoluúčinkovala | Indiánská rezervace | Plzeňská hudba | archivní záznam |
+| E-TB-039 | 4 | C-TB-2023-04-22 | spoluúčinkovala | LilixElbe | Plzeňská hudba | archivní záznam |
+| E-TB-040 | 3 | Taras Bullba | účinkovala na | C-TB-2024-11-02 | Plzeňská hudba | archivní záznam |
+| E-TB-041 | 4 | C-TB-2024-11-02 | spoluúčinkovala | Adult Misery (AM) | Plzeňská hudba | archivní záznam |
+| E-TB-042 | 4 | C-TB-2024-11-02 | spoluúčinkovala | Špinavej ubrus | Plzeňská hudba | archivní záznam |
+| E-TB-043 | 3 | Taras Bullba | účinkovala na | C-TB-2025-06-14-BOZKOV | Plzeňská hudba | archivní záznam |
+| E-TB-044 | 4 | C-TB-2025-06-14-BOZKOV | konal se v | Pod kopcem, Plzeň-Božkov | Plzeňská hudba | archivní záznam |
+| E-TB-045 | 4 | C-TB-2025-06-14-BOZKOV | spoluúčinkovala | Bohužel | Plzeňská hudba | archivní záznam |
+| E-TB-046 | 4 | C-TB-2025-06-14-BOZKOV | spoluúčinkovala | Infarkt | Plzeňská hudba | archivní záznam |
+| E-TB-047 | 4 | C-TB-2025-06-14-BOZKOV | spoluúčinkovala | LUSKY | Plzeňská hudba | archivní záznam |
+| E-TB-048 | 4 | C-TB-2025-06-14-BOZKOV | spoluúčinkovala | Presumpce neviny | Plzeňská hudba | archivní záznam |
+
+## Další potvrzené cesty k rozvinutí
+
+- P.V.A. → C-PVA-2012-10-12 → Kohout plaší smrt → vlastní koncertní síť KPS (od 1997; oficiální historie) → další účinkující a místa.
+- P.V.A. → C-PVA-2011-04-23 → Zputnik → jeho vlastní koncerty (archiv Plzeňské hudby uvádí mj. 18. 9. 2010, 22. 10. 2011 a další).
+- P.V.A. → C-PVA-2010-09-11 → Adult Misery → C-TB-2024-11-02 → další účinkující a Moskyto.
+- P.V.A. → C-PVA-2013-10-26 → Taras Bullba → C-TB-2015-10-31 → Košutka Hills / Tass / Zeměžluč.
+- P.V.A. → C-PVA-2016-06-29 → Znouzectnost → oficiální historie → Zastávka Mileč a Kuličkové ložisko → historické koncerty a festivaly.
+- P.V.A. → Venca Vacík → Pod Stolem → koncertní vazby s Gauneři, E!E, Požár mlýna, Zóna A, The Feather Heads, The Stains, Squad 69 a In Publicc Ill (BBKult; přesné jednotlivé akce a data nutno doložit).
+
+Žádná z těchto cest se neoznačuje za uzavřenou. Další hrany se doplní po ověření vlastních archivů navazujících kapel.
