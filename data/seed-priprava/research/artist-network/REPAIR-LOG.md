@@ -115,3 +115,11 @@ Uživatel upozornil na riziko přerušení práce uprostřed zápisu: může zů
 ### Omezení
 
 GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy nelze považovat za jednu atomickou databázovou transakci. Write-ahead journal umožňuje bezpečně zjistit a opravit částečný stav, nikoli zabránit samotnému přerušení mezi commity.
+
+
+## Oprava auditní stopy a Rockfest 1988 (2026-12-05)
+
+- Při návratu k transakci `hnf-rockfest-1987-lineup-20261205-05` byl WORK-LOG krok 13 stále označen jako čekající na aktualizaci statusu, ačkoli `status.json` i WRITE-STATE již byly ve skutečnosti aktualizovány a transakce byla committed. Stav kroku 13 byl opraven na committed; původní rozpor je popsán v pracovním deníku.
+- Starší maxima band 000945 / venue 000209 / event 000901 / tour 000007 uvedená v historických částech tohoto registru pocházejí z katalogu před uživatelským resetem 5. 12. 2026. Nejsou to aktuální čítače nového staging katalogu. Po resetu je aktuální aktivní stav nyní band 000024 / venue 000007 / event 000012 / tour 000000.
+- Rockfest 1988: event 000006 zpřesněn na 1. 4. 1988, scénu Tvrdé jádro v Malém sále Paláce kultury. Plakát je důkazem programu, nikoli automaticky uskutečnění všech setů. Potvrzené provedení HNF a Radegastu; pět dalších položek zůstává scheduled. Modrý tanky má doložená dvě vystoupení v rámci Tvrdého jádra, ale bez přesného dne a zatím bez vazby na jednodenní event.
+- Produkční import neproveden.
