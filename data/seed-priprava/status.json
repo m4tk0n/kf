@@ -5,7 +5,7 @@
   "completed": {
     "bands": 919,
     "venues": 208,
-    "events": 894,
+    "events": 896,
     "tours": 7
   },
   "open": true,
@@ -445,7 +445,8 @@
     "2026-12-05: Final reconciliation after Chromek follow-up: added venue 000204 Hospoda U Kaple (Olomouc, activity 1988–1989; exact address and individual dates unknown). Bands 000918 Játro U and 000919 Alexej Pancerfaust; events 000882 Dubčany 1986, 000883 U Potoka 1987 and 000884 Na Pile 1988. Counters 919/204/892/7. Production import not performed.",
     "2026-12-05: Added event 000893, Dino's birthday steamboat concert in mid-September 1989. Confirmed lineup: Orchestr Bissext 000197, Aku Aku 000868, Litinovej Pepa + Průmyslovej Plyn 000456 and Hally Belly 000892. Exact date, city, river and vessel remain unknown; kept separate from 1985, 1987 and 1988 steamboat traces. Counters 919/204/893/7. Production import not performed.",
     "2026-12-05: Final venue audit/index update: ensured venue IDs 000204–000208 are in the CZ venue index (U Kaple, Klub Eden, KaSS Dubí, Dělnický dům Prostějov, KD Barikádníků). Their source dossiers exist. Event links for 1978 and 1994 are deferred until legacy duplicate event IDs are repaired. Counters 919/208/893/7. Production import not performed.",
-    "2026-12-05: ID integrity repair completed. Venue 000127 duplicates merged; venue collisions 000138/000139/000140/000196 resolved with new unique IDs 000205–000208; canonical Areál Na Bojišti remains 000184, event 000826 corrected, Barča event 000797 linked to 000208. Restored/indexed venues 000199 and 000204. Duplicate event 000428 merged; 1978 duplicate event IDs 000444/000445 renumbered to 000893/000894 and indexed. Venue/event indexes and source dossiers reconciled. Counters 919/208/894/7. Production import not performed."
+    "2026-12-05: ID integrity repair completed. Venue 000127 duplicates merged; venue collisions 000138/000139/000140/000196 resolved with new unique IDs 000205–000208; canonical Areál Na Bojišti remains 000184, event 000826 corrected, Barča event 000797 linked to 000208. Restored/indexed venues 000199 and 000204. Duplicate event 000428 merged; 1978 duplicate event IDs 000444/000445 renumbered to 000893/000894 and indexed. Venue/event indexes and source dossiers reconciled. Counters 919/208/894/7. Production import not performed.",
+    "2026-12-05 correction: event ID 000893 belongs to Extempore Ebonitový samotář at Klub Eden (15. 3. 1978); event 000894 is Extempore at KaSS Dubí (24. 3. 1978). The September 1989 birthday steamboat was reassigned to event 000896. All source dossiers, 1989 index and band links corrected. Counters 919/208/896/7. Production import not performed."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -581,6 +582,10 @@
     {
       "date": "2026-12-05",
       "summary": "Repaired venue identity collisions 000127/000138/000139/000140/000196, merged duplicate event 000428, renumbered 1978 event collisions to 000893/000894, restored venue index and reconciled counters to 919/208/894/7."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Resolved event ID collision: 1978 Extempore events remain 000893/000894; 1989 birthday steamboat reassigned to 000896."
     }
   ]
 }
