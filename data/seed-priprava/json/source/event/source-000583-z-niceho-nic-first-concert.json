@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "title": "První koncert Z ničeho nic – 4. 5. 1990",
+  "url": "https://www.punk.cz/index.asp?menu=623&record=17697",
+  "domain": "punk.cz",
+  "reliability": "primary_oral_history",
+  "note": "Honza Raus v rozhovoru potvrzuje první koncert Z ničeho nic 4. května 1990 ve Sokolovně Strakonice s blatenskou kapelou Faust. Jde o přesné datum, město a společný lineup.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000583",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000100",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000761",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000176",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný sál uvnitř Sokolovny není znám."
+  ]
+}
