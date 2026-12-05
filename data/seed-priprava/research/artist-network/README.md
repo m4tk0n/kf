@@ -2694,3 +2694,14 @@ Prověřit samostatnou akci/svatbu Romana Moravce v Obědném 8. 11. 1986: porov
 ### Další přesné pokračování
 
 Ověřit sedm jmen z Klikotoče a rozlišit je od širšího regestu ABS 1539 a od nedatovaného policejně rozehnaného koncertu Hally Belly. Teprve poté založit event 000023 a nové profily. Následně rozvinout vazby Posádkové hudby Marného Slávy na Kamenec, Libinu/Oskavu a Věrovany.
+
+
+## Opravená a potvrzená větev – svatba Romana Moravce, Obědné (1986)
+
+- Předchozí předběžný závěr, že Hally Belly nejsou potvrzenými účinkujícími, je **nahrazen** přímým svědectvím Antonína Mikšíka z 21. 5. 2020, citovaným v knize *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365. Mikšík uvádí Hally Belly přímo na pódiu v okamžiku zásahu a jmenuje celou sestavu účinkujících.
+- Potvrzený line-up: Roman Řeřicha (osoba, nikoli kapela), Kilashica Band / Brix Bar Band 000039, Stará dobrá ruční práce, Elektrická svině, Zlínská dlažba, Duševní otřes z Rožnova / Otřes, Absolutní bezedno a Hally Belly. Je to sedm kapel + jeden hudebník.
+- Klikotoč Records a VONS/Paměť národa uvádějí 8. 11. 1986; kniha uvádí 9. 11. 1986. Mikšík odhaduje policejní zásah kolem půlnoci. Aktivní event bude veden jako 8. 11. s explicitní poznámkou o rozdílu.
+- „Krokodýl“ v seznamu Klikotoče je přezdívka Zdeňka Dudky, ne samostatná kapela; Kilashica Band je podle ČT Bigbít varianta Brix Bar Bandu. Hally Belly jsou potvrzeni svědectvím, přestože chybí v katalogovém sedmipoložkovém seznamu Klikotoče.
+- ABS AKR 36, inv. 1539, zůstává samostatnou archivní stopou bez přesného dne a názvu akce. „Duševní deprese – Otřes“ se neslučuje s „Otřesem“ z Rožnova.
+- Nové profily a event budou založeny v aktivním staging katalogu podle aktuálních counters; legacy ID 000876 a 000229/000892/000912–000915 zůstávají pouze v archivních source dokumentech.
+- Další větev po zápisu: propojit Hally Belly a Starou dobrou s Kamenec/Rožnov 1986 a statkem Janka Soldána v Oskavě-Libině; poté rozšířit Elektrickou svini přes Vlnobytí 1983/1988 a Absolutní bezedno přes Chromkův festival v Černovíru 12/1986. Nezaměnit akce a neodvozovat přesná data.
