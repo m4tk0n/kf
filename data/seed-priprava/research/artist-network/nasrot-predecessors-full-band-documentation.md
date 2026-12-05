@@ -93,3 +93,40 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 3. Doložit přesnější sestavy Oxygen, Hayaya Bandu, H-Bandu, Sfinxu a Polyduru; zjistit, zda existují další dobové záznamy koncertů.
 4. Prověřit osobní a objektové fondy ABS pro každou kapelu, členy, pořadatele a místa.
 5. Teprve na základě nových důkazů doplňovat eventy a venue. Žádné datum, účinkující ani místo neodvozovat z pouhé personální návaznosti.
+
+
+## Rozšíření koncertní sítě 1983–1986 (2026-12-05)
+
+### Nové a rozšířené profily
+- **Hally Belly 000892** – pražská undergroundová pub-rocková kapela, potvrzená účast na Antirockfestu 1986.
+- **Největší svině 000893** – jednorázové improvizované seskupení Bruno (sax), Jouza (bicí), Hraboš (kytara), leden 1986 u Libiny.
+- **Divize MV 000894** – pražská undergroundová skupina Pavla „Krýzla“ Krysla; koncerty s Křečovými žilami a Gumovým knedlíkem na Baráčku, Třemešku, v 1. lomu a Lomničce.
+- **Pod hladinou 000895** – moravská undergroundová kapela Stena Vlče a Romana Matuly; osm koncertů, ukončení činnosti leden 1986; archivní Live 1985.
+- **Homo Hemeroid Band 000896** – omezeně doložené seskupení, v němž působil Lukáš Hraběta; alias Home Homeroid Band.
+- **Šilhavý Olin 000897** – pouze doložený název v line-upu 1985; není zatím jisté, zda jde o kapelu či sólový projekt.
+- **Beru Všechno 000898** – pražská undergroundová skupina založená na podzim 1984; sestavy a nahrávky doloženy ve Voknu 10/1986.
+- **Die Untere Welt 000899** – pouze doložený název v line-upu 1985; další identifikace otevřená.
+
+### Eventy a místa
+- **000860 Knyk, jaro 1983** – Křečový žíly, Gumovej knedlík, PVC (Havlíčkův Brod); Maama mezi diváky.
+- **000861 kočárkárna, začátek 1983** – první happening Křečových žil.
+- **000862 Juliánbar, 31. 12. 1983** – silvestrovské vystoupení Křečových žil, vypnutí elektřiny.
+- **000863 Pod tou strážní věží I, květen 1984** – palouček pod baráčkem Žvatlovy tety, pouze Křečový žíly.
+- **000864 Pod tou strážní věží, prosinec 1984** – Baráček, Křečový žíly, následné první výslechy StB.
+- **000865 duben 1985** – Baráček, Křečový žíly + Gumovej knedlík + Divize MV.
+- **000866 květen 1985** – vrch Třemešek u Uničova, Křečový žíly + Divize MV; dochovaná nahrávka Uničov 1985.
+- **000867 červen 1985** – 1. lom u řeky Šlapanky, Křečový žíly + Gumovej knedlík + Divize MV.
+- **000868 léto 1985** – Statek Maa Šmerdy, Lomnička u Hracholusk, Křečový žíly + Divize MV; nové venue 000197.
+- **000869 14. 9. 1985** – Pod tou strážní věží VIII / Underground Festival of Music, 2. lom u Šlapanky. Sedm jmenovitě doložených kapel, dvě divadla a promítání. Počet kapel a návštěvníků se liší podle pramenů (cca 7–10 kapel, 250–300 osob). Test Department nedorazili.
+- **000173 Antirockfest 86** – opraveno datum na 21. 6. 1986 podle oficiálního archivu MCH Bandu; lineup MCH Band, Posádková hudba Marného slávy, Orchestr Bissext, Hally Belly a Křečový žíly. Záznam Live in Oskava 1986 (původní event 000174) sloučen jako zdrojová stopa.
+- **000859 leden 1986 u Libiny** – Největší svině; možná souvislost se svatebním festivalem Jana Soldána v Obědné 25. 1. 1986 není přímo doložena, proto zůstává místo a den otevřené.
+
+### Zdroje a metodické poznámky
+- ČT Bigbít – Divize MV: https://www.ceskatelevize.cz/specialy/bigbit/kapely/4681-divize-mv/
+- ČT Bigbít – Hally Belly: https://www.ceskatelevize.cz/specialy/bigbit/kapely/4686-hally-belly/
+- ČT Bigbít – Homo Hemeroid Band / Rány těla: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2473-rany-tela/
+- Pod hladinou – Live 1985: https://vylovrybnika.bandcamp.com/album/live-1985
+- Paměť národa – Jan Soldán: https://www.pametnaroda.cz/cs/soldan-jan-1966
+- MCH Band – archiv koncertů: https://www.mchband.cz/archiv_koncerty.html
+- Vokno 10/1986 – Beru Všechno: https://files.scriptum.cz/scriptum/vokno/vokno_1986_10_ocr.pdf
+- Neověřené identity z line-upu nejsou rozšiřovány bez zdrojů; přesné adresy a GPS nejsou domýšleny. Přímá rešerše eBadatelny ABS nebyla provedena. Produkční import neproveden.
