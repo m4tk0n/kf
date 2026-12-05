@@ -2211,3 +2211,15 @@ Prověřit koncert Elektrické svině v Bratislavě na Hradě a v Olomouci U Kap
 
 ### Následná kontrola souběžných zápisů (2026-12-05)
 - Po předchozím auditu byl do stromu souběžně přidán profil **000916 Klikoroh**. Counters a status proto navýšeny na **band 916, venue 199, event 888, tour 7**. Žádné ID této ostrovské větve se nemění. Produkční import neproveden.
+
+
+## Dělnický dům Černovír – první festival Jaroslava Chromka (2026-12-05)
+
+- Založeno venue **000199 – Dělnický dům Černovír**, Heydukova 240/20, Olomouc-Černovír. V roce 1986 zde fungovala hospoda Peklo; venue je odlišné od Dělnického domu v Prostějově 000140.
+- Založen event **000880 – První undergroundový festival Jaroslava Chromka**, prosinec 1986, Dělnický dům Černovír. Přesný den není doložen. Akce byla úředně registrována jako svatba/oslava; organizátor očekával asi 50 lidí, dorazilo přes 300 a festival ukončil policejní zásah.
+- Doložení účinkující: **Psí vojáci 000185**, **Stará dobrá ruční práce 000229**, **Klikoroh 000916**, **Absolutní bezedno 000915** a **Moderní doba 000562**. Paměť národa a práce Lukáše Haberlanda uvádějí tyto kapely jako příklady, line-up nemusí být úplný.
+- Založen profil **Klikoroh 000916**; sestava, město původu a další koncertní historie zůstávají neznámé.
+- Counters: **band 916, venue 199, event 880, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Prověřit další Chromkovy akce v Dubčanech (1986), U Potoka v Mariánském údolí (1987), Na Pile a U Kaple v Olomouci (1988–1989) a na parníku Vltava (1987). Zvlášť ověřit, zda existují samostatné line-upy a zda se některé akce již nevyskytují pod jinými názvy v event indexech.
