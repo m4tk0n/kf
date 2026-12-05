@@ -946,3 +946,15 @@ Counters po této dávce: band **725**, venue **170**, event **578**, tour **3**
 - K eventu Parkán 000579 doplněna diplomová práce Jany Kohoutové (Jihočeská univerzita, 2022), s. 67. Uvádí zásah VB a StB, 36 psovodů, výzvu StB k ukončení zábavy a následný zásah; poznámka 211 odkazuje na inventář MNV Čeřovice (1946–1990), SoKA Strakonice, 2018. Poznámka 214 výslovně říká, že autorka nedohledala články Rudého práva a Mladé fronty, takže nejsou vedeny jako ověřené.
 - eBadatelna ABS podporuje fulltextové hledání v metadatech i OCR; k 5. 10. 2026 zpřístupnila další části fondů StB v jižních Čechách (B 2). Konkrétní spis k Parkánu/Čepřovicím zatím nebyl nalezen; další krok je přímá rešerše podle názvů, osob a MNV Čeřovice.
 - Nejnovější souběžné doplnění českobudějovické scény pokračovalo profily Fortuna 000721, Paraplíčko 000722, Cvrčci 000723, Trilobit/Siræl 000724, MO Band/JK Band 000725 a dalšími záznamy až po band ID **728**. Aktuální counters: band **728**, venue **171**, event **581**, tour **3**. Produkční import neproveden.
+
+
+## Další 80s skupiny – Gepard, Faktor, Combo CBB, Abec, Orion (2026-12-05)
+
+- **000726 Gepard** – doložen pouze název v přehledu 80. let, bez datace a sestavy.
+- **000727 Faktor** – doložen pouze název v přehledu 80. let. Kytarista Ladislav Faktor je uveden u Let 000696, ale personální vazba na skupinu Faktor zatím není potvrzena.
+- **000728 Combo CBB** – v přehledu uveden Jiří Klimeš (kytara); propojeno s Fluidum 000719 a MO Band/JK Band 000725 přes opakující se personální stopu Jiřího Klimeše.
+- **000729 Abec** – doložen pouze název, bez datace a sestavy.
+- **000730 Orion** – doložen pouze název, bez datace a sestavy.
+- Všech pět profilů má vlastní source dossier a index; neúplné informace jsou označeny jako neúplné. Žádné koncertní eventy nebyly vytvořeny.
+
+Counters po této dávce: band **730**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
