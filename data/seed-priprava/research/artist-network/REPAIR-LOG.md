@@ -291,3 +291,13 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Antirockfest 86 na statku Janka Soldána je samostatná lokalita/akce. Datumové zdroje se rozcházejí (21. 6. MCH archiv, 24. 6. profil Jana Soldána, červenec ČT); event bude veden pouze rokem 1986.
 - MCH Band vystoupil pod názvem Extempore a s programem Gorleben; Gorleben není samostatná kapela. Otakar/Ota Veverka je osoba; Vlasta Marek měl přednášku.
 - Nové profily budou jen Orchestr Bissext a MCH Band; žádný profil pro Gorleben, Extempore, Otu Veverku ani Vlastu Marka. Produkční import neproveden.
+
+
+## Dokončení transakce Kamenec / Antirockfest 86 – 2026-12-05 14:26 CET
+- Transakce: antirockfest-86-kamenec-1986-20261205-27.
+- Založeny band 000054 Orchestr Bissext a band 000055 MCH Band, venue 000011 Statek Janka Soldána a event 000024 Antirockfest 86 (datum pouze rok 1986).
+- Event 000021 rozšířen o pět doložených kapel z Kamence u Rožnova; duplicitní event nevytvořen.
+- Upraveny profily 000031, 000036, 000043, 000048 a 000053; indexy M/O, CZ venue a CZ 1986 event aktualizovány.
+- Read-back nových záznamů, eventů, profilů a indexů prošel. Aktivní tree 55 band / 11 venue / 24 event / 0 tour; žádné duplicitní ID v rámci typů. Counters 55/11/24/0; status čeká na poslední zápis.
+- Datum Antirockfestu ponecháno jako rok-only kvůli rozporu 21. 6. / 24. 6. / červenec. Gorleben a Extempore nejsou samostatné kapely; Otakar/Ota Veverka je osoba.
+- Produkční import neproveden.
