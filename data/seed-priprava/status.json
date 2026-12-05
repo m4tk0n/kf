@@ -3,7 +3,7 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 917,
+    "bands": 919,
     "venues": 203,
     "events": 892,
     "tours": 7
@@ -439,7 +439,8 @@
     "2026-12-05: Následný audit Git tree zachytil souběžně přidaný profil Klikoroh 000916; counters/status sjednoceny na band 916, venue 199, event 888, tour 7. Produkční import neproveden.",
     "2026-12-05: Added venue 000199 Dělnický dům Černovír, band 000916 Klikoroh and event 000880 – first underground festival organized by Jaroslav Chromek in December 1986. Confirmed acts include Psí vojáci 000185, Stará dobrá ruční práce 000229, Klikoroh 000916, Absolutní bezedno 000915 and Moderní doba 000562. Counters 916/199/880/7. Production import not performed.",
     "2026-12-05: Added event 000881 – Jaroslav Chromek's underground concert on a steamboat on the Vltava in 1987, with Stará dobrá ruční práce 000229 and Tři sestry 000223. Exact day and vessel unknown; not conflated with Parník Vltava 000148 event 000878 from 1985. Photo captions from 1988 remain unresolved. Counters 916/199/881/7. Production import not performed.",
-    "2026-12-05: Added venue 000200 U Kapličky (unique ID after collision fix), venue 000201 Junior klub Na Chmelnici, band 000917 V3S and events 000889–000892: F.P.B. Gong 14.12.1984, F.P.B. Opatov 1985, F.P.B. + V3S at Na Chmelnici 26.9.1985 at 16:00 and 19:00. Elektrická svině links to U Kapličky, Bratislava Hrad (alias Orchestr Františka Macháčka) and undated Černovír with Marno Union documented without speculative event dates. Counters 917/203/892/7. Production import not performed."
+    "2026-12-05: Added venue 000200 U Kapličky (unique ID after collision fix), venue 000201 Junior klub Na Chmelnici, band 000917 V3S and events 000889–000892: F.P.B. Gong 14.12.1984, F.P.B. Opatov 1985, F.P.B. + V3S at Na Chmelnici 26.9.1985 at 16:00 and 19:00. Elektrická svině links to U Kapličky, Bratislava Hrad (alias Orchestr Františka Macháčka) and undated Černovír with Marno Union documented without speculative event dates. Counters 917/203/892/7. Production import not performed.",
+    "2026-12-05: Added venues 000202 Hospoda Na Pile and 000203 Hospoda U Potoka; bands 000918 Játro U and 000919 Alexej Pancerfaust; events 000882 Dubčany 1986, 000883 U Potoka/Mariánské údolí 1987 and 000884 Na Pile 1988. Current counters preserve higher event max 892 from parallel research. Production import not performed."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -555,6 +556,10 @@
     {
       "date": "2026-12-05",
       "summary": "Added U Kapličky and Junior klub Na Chmelnici venues; F.P.B. Gong/Opatov concerts; two dated F.P.B. + V3S Chmelnice shows; historic V3S profile."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Expanded Jaroslav Chromek network with Dubčany 1986, U Potoka 1987 and Na Pile 1988, plus two venues and two band profiles."
     }
   ]
 }
