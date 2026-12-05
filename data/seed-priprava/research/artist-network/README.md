@@ -2623,3 +2623,10 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - ČT Bigbít identifikuje koncertní premiéru jako březen 1988 v Noutonicích. Založen event 000015 s přesností `1988-03-xx`, city Noutonice, venue_id=null a popisným názvem neidentifikované hospody.
 - Modrý tanky 000024 a Tři sestry 000025 jsou propojeny jako performed; Demoliční četa zůstává v lineup_note bez band_id, protože není ověřeno, zda jde o SGT – Demoliční četa z dochované nahrávky z Edenu 1987.
 - Event index CZ 1988 a counters/status aktualizovány na 15 akcí. Žádné nové band ani venue ID. Podrobnosti a zdroje v `rockfest-1988-tvrde-jadro.md`.
+
+## Suchdolský hardcore – Přehlídka chlivu, 10. 3. 1988 (2026-12-05)
+
+- Voknoviny č. 5, s. 3, přímo datují koncert na čtvrtek 10. 3. v Suchdole na kolejích a uvádějí pořadí Kritická situace → Suicidal Commando → P.S. Kritická situace použila zpěváka a bubeníka z P.S.; po setu Suicidal Commando se P.S. vrátili jako třetí kapela.
+- Založen event 000016 (1988-03-10) a úplné profily band 000026 Kritická situace, 000027 Suicidal Commando a 000028 P.S. Konkrétní kolej není identifikována, proto venue_id=null.
+- Indexy K/P/S a CZ 1988 aktualizovány; counters/status nyní 28 kapel, 8 míst, 16 akcí, 0 turné.
+- Podrobnosti, sestavy, diskografie a zdroje: `suchdol-hardcore-1988.md`. Žádné nové venue ID; produkční import neproveden.
