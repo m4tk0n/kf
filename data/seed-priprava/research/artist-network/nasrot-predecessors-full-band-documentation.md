@@ -395,3 +395,42 @@ Produkční import neproveden.
 ### Oprava ID parníku z roku 1989
 
 Event 000893 je již používán pro Extempore v Klubu Eden dne 15. 3. 1978 a event 000894 pro premiéru nové sestavy Extempore v KaSS Dubí dne 24. 3. 1978. Dinoův parník z poloviny září 1989 má proto unikátní ID **000896**; index, source dossier a všechny kapelní vazby byly opraveny.
+
+
+## Jankova svatba – převod do aktivního staging katalogu (2026-12-05)
+
+Původní výzkumný dossier používal archivní identifikátory 000859 a 000901–000906. Tyto identifikátory zůstávají pouze v historických podkladech a **nebyly převzaty ani znovu použity**. Po kontrole aktivního katalogu (37 kapel, 9 míst, 21 akcí) byla větev převedena do nových aktivních ID:
+
+- **Event 000022** – Jankova svatba, 25. 1. 1986, kulturní dům v Obědném.
+- **Venue 000010** – Kulturní dům Obědná; adresa a GPS zůstávají null.
+- **Band 000039** – Brix Bar Band; aliasy Invalid, Invalid Band, Krokodýlova skupina a Kilashica Band. ČT Bigbít výslovně potvrzuje názvovou kontinuitu.
+- **Band 000042** – Největší svině; jednorázové improvizované seskupení Bruno (sax), Jouza (bicí), Hraboš (kytara).
+- **Band 000043** – Posádková hudba Marného Slávy; Vsetín, založena 1985, dostupná chronologie a diskografie.
+- **Band 000044** – Povinná slepota; Uničov, založena 1983, původní sestava a pozdější obnovení.
+- **Band 000045** – Prasidets; varianty Präsidents a Přísidents jsou zachovány jako pravopisné/transkripční varianty, ne jako další kapely.
+- **Band 000046** – Střeštidlo; částečný profil, protože další biografické údaje nejsou potvrzeny.
+- **Band 000047** – Žaludeční vředy; částečný profil ze stejného důvodu.
+- **Band 000038** – Adolf Morgenstern; profil dolnokounické undergroundové skupiny. Jméno je v seznamu účinkujících Jankovy svatby, ale spojení s dolnokounickou skupinou není nezávisle prokázáno; proto zůstává položka v event line-upu bez band_id.
+- **Band 000040** – Františkův odpočinek a **000041** – Hudba pod psa; částečné profily názvů uvedených pouze v dobovém katalogu INFOCH 4/1987. Nejsou přidány do potvrzeného line-upu, protože je neuvádí svědectví Paměti národa.
+
+Potvrzený line-up eventu 000022 podle Paměti národa obsahuje devět vystupujících: Adolf Morgenstern, Povinná slepota, Střeštidlo, Žaludeční vředy, Krokodýlova skupina/Brix Bar Band, Hudební hluch, Největší svině, Posádková hudba Marného Slávy a Prasidets. Pořadí zdroje není interpretováno jako billing. Nahrávku pořídil Halfskin na Unitra M1417; Spodní proudy ji vydaly jako SPL 038-2. Hudební hluch zahrál skladbu Kapavka.
+
+### Oddělená archivní stopa Obědné – neztotožňovat s Jankovou svatbou
+
+ABS, fond AKR 36, inventární jednotka 1539, regestuje pro rok 1986 undergroundové koncerty v Obědném a jmenuje Povinnou slepotu, „Hali Beli“, „Duševní deprese – Otřes“, Hurvínkovu koloběžku, Starou dobrou ruční práci a Otřes z Rožnova. Regest neuvádí přesný den, název akce ani počet akcí. Seznam se liší od devíti kapel na Jankově svatbě, proto není s eventem 000022 sloučen. ČT Bigbít navíc zmiňuje koncert Hally Belly v Obědném rozehnaný policií; vydavatelský zdroj dokumentuje samostatnou svatbu Romana Moravce v témže kulturním domě dne 8. 11. 1986. Shoda těchto stop je pravděpodobná, nikoli však prokázaná. Zůstává otevřená samostatná větev.
+
+### ABS – rozsah provedené rešerše
+
+Veřejný inventář AKR 36 byl prohledán a jednotka 1539 ověřena přímo v PDF (str. 96 inventáře). Individuální veřejné dotazy na ABS byly provedeny pro účinkující a jejich názvy; jediný konkrétní relevantní nález je právě regest 1539. To **není negativní výsledek ABS** pro ostatní kapely a nenahrazuje přímé fulltextové prohledání eBadatelny, které zůstává otevřené. Z inventárního regestu se nevyvozuje spolupráce s StB.
+
+Zdroje:
+- Paměť národa – Jan Soldán: https://www.pametnaroda.cz/cs/soldan-jan-20170703-0
+- Spodní proudy – Jankova svatba, SPL 038-2: https://spodniproudy.cz/vydavatelstvi/tituly-vydane/
+- INFOCH 4/1987, s. 29: https://www.vons.cz/data/pdf/infoch/INFOCH_04_1987.pdf#page=29
+- ABS, AKR 36, inventární jednotka 1539: https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=96
+- ČT Bigbít – Brix Bar Band: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2867-brix-bar-band/
+- ČT Bigbít – Posádková hudba Marného Slávy: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2647-posadkova-hudba-marneho-slavy/
+- Povinná slepota: https://bandzone.cz/povinnaslepota?at=info
+- Našrot – historie: https://www.nasrot.cz/page/historie-1962-1987/s42.aspx
+
+Produkční import neproveden.
