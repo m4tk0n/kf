@@ -1,0 +1,32 @@
+{
+  "type": "event",
+  "title": "Našrot – Teplice nad Metují, červen 1999",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje vystoupení v červnu 1999 na venkovním parketu v Teplicích nad Metují, v nepříznivém chladném počasí. Přesný den a konkrétní parket nejsou identifikovány. Ve stejném měsíci kapela neodehrála plánovaný minifestival v Ledči nad Sázavou, protože předchozí vystoupení Metallica Revival výrazně překročilo časový plán a publikum odešlo; neodehraný koncert není vytvořen jako performed event.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000677",
+      "fields": [
+        "date",
+        "city",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy.",
+    "Plánovaný minifestival v Ledči nad Sázavou nebyl Našrotem odehrán; není evidován jako uskutečněný koncert."
+  ]
+}
