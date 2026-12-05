@@ -466,3 +466,22 @@ Zdroje:
 - ABS AKR 36, inventární jednotka 1539: https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=96
 
 Produkční import neproveden; aktivní katalog se touto předběžnou rešerší nemění.
+
+
+## Oprava předběžného line-upu – Mikšíkův přípis z 21. 5. 2020
+
+Předchozí poznámka, že Hally Belly nejsou na svatbě Romana Moravce potvrzeni, je **překonána** přímým účastnickým pramenem. Kniha *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365 (PDF str. 1), cituje přípis Antonína Mikšíka z 21. 5. 2020. Mikšík uvádí: Roman Řeřicha, uničovský Kilashica Band, přerovská Stará dobrá ruční práce, olomoucká Elektrická svině, Zlínská dlažba, Duševní otřes z Rožnova, havířovské Absolutní bezedno a pražské Hally Belly. Při zásahu právě hráli Hally Belly.
+
+- Roman Řeřicha je osoba/hudebník, nikoli kapela.
+- Kilashica Band je Brix Bar Band 000039; ČT Bigbít potvrzuje alias Kilashica Band / Invalid / Krokodýlova skupina. Krokodýl je přezdívka Zdeňka Dudky.
+- „Duševní otřes z Rožnova“ odpovídá inventárnímu názvu „Otřes“ z Rožnova. „Duševní deprese – Otřes“ z ABS je samostatná položka a zůstává nepropojena.
+- Klikotočův katalog uvádí „Krokodýl“ a sedm jmen, ale Hally Belly vynechává. Jejich účast potvrzuje Mikšíkův přípis; line-up proto obsahuje sedm kapel + Romana Řeřichu.
+- Klikotoč a VONS/Paměť národa uvádějí 8. 11. 1986, kniha 9. 11. 1986. Mikšík odhaduje zásah kolem půlnoci; datum eventu zůstává 8. 11. s uvedeným rozporem.
+- ABS inventární jednotka 1539 není sloučena s eventem jen na základě společného místa a roku.
+
+Zdroje:
+- *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365: https://static.artforum.sk/media/products-files/74/e1/169672_7221e91.pdf#page=1
+- ČT Bigbít – Brix Bar Band: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2867-brix-bar-band/
+- ČT Bigbít – Hally Belly: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/4686-hally-belly/
+- ČT Bigbít – Stará dobrá ruční práce: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2648-stara-dobra-rucni-prace/
+- ČT Bigbít – Elektrická svině: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2871-elektricka-svine/
