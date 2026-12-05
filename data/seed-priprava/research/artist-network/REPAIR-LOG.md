@@ -317,3 +317,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Ověřeny nové větve MCH Band: Gorleben premiéra 13. 9. 1985 KS Opatov, derniéra 6. 12. 1986 Martin; Wrocław 5. 11. 1989 s MCH Band a Šanov 1; Permutant ’89 2. 12. 1989 Den Grå Hal.
 - Nový profil bude pouze Šanov 1; žádný profil pro Gorleben ani Extempore.
 - Zatím žádné katalogové zápisy ani změny counters. Produkční import neproveden.
+
+
+## Uzavření transakce MCH Band – 2026-12-05 14:43 CET
+- Při auditu byl nalezen připravený journal `mch-band-gorleben-and-international-1985-1989-20261205-28`. Zápisy profilu Šanov 1, tří zahraničních míst, profilu MCH Band a premiéry Gorlebenu již existovaly; zbývající tři eventy a indexy byly dokončeny podle rezervovaných ID.
+- Nové eventy 000026–000028 vytvořeny a zpětně načteny. Event 000026 nemá venue, protože pramen uvádí pouze Martin; eventy 000027 a 000028 odkazují na venue 000013 a 000014.
+- Aktualizovány indexy `indexb_cz_s`, `indexv_cz`, `indexv_pl`, `indexv_dk`, `indexe_cz_1985`; vytvořeny `indexe_sk_1986`, `indexe_pl_1989`, `indexe_dk_1989`. Kontrola všech osmi indexů: bez duplicitních položek a se správnými relativními cestami.
+- Aktivní Git tree: 56 band / 14 venue / 28 event / 0 tour. Kontrola ID podle názvů souborů: bez duplicit v rámci typů; maxima band 000056, venue 000014, event 000028.
+- Counters již byly rezervovány na 56/14/28/0; status zůstával 55/11/24/0 a byl zapsán až po aktualizaci checkpointu a pracovního/repair logu. Produkční import neproveden.
