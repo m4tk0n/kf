@@ -57,3 +57,11 @@ The staging database is being rebuilt from scratch. Apply these rules to every n
 - Before creating a band, event or venue, always perform a collision check against the current records and indexes of that entity type. Check exact names, aliases, alternate spellings and known identity/history information. Resolve whether a match is the same entity before creating anything.
 - Read the relevant type-specific counter and inspect existing/retired IDs before allocating an ID. Never reuse an ID that has already been allocated, including IDs belonging to deleted records.
 - After a successful write, update only that entity type's counter. Keep all work in staging; do not import these records into production as part of research.
+
+## Band research and event chronology
+
+- Research each band from the beginning of its history: establish its formation, development, lineup/history, releases and relevant scene connections from the earliest verifiable period.
+- Record the band's events chronologically from the beginning of the band's existence, not merely from the currently researched period. Include concerts, festivals and other verifiable performances, with dates and venues at the precision supported by sources.
+- Continue this historical coverage through the band's documented activity unless the user explicitly sets a different starting point, end point, period or scope.
+- Do not infer that a band performed at an event from an announcement, planned billing or retrospective mention alone. Distinguish confirmed performances from planned, cancelled, prohibited or uncertain appearances.
+- Keep every event and relationship source-backed; record uncertainty explicitly rather than filling gaps with assumptions.
