@@ -1,21 +1,10 @@
-## Krok 42 – Aktivní staging zápis svatby Romana Moravce
-- Datum a čas: 2026-12-05 14:11 CET
-- Založeny aktivní profily: Stará dobrá ruční práce 000048, Absolutní bezedno 000049, Elektrická svině 000050, Zlínská dlažba 000051, Otřes (Rožnov pod Radhoštěm) 000052 a Hally Belly 000053. U Zlínské dlažby a Otřesu zůstávají neznámé údaje null; žádné město ani sestava nebyly odvozeny z názvu. Roman Řeřicha nemá profil kapely, protože jde o osobu.
-- Založen event 000023 – Svatba Romana Moravce, 8. 11. 1986, Kulturní dům Obědná 000010. Line-up má sedm kapel a Romana Řeřichu jako osobu. Brix Bar Band 000039 je propojen pod aliasem Kilashica Band; Krokodýl je přezdívka Zdeňka Dudky. Hally Belly 000053 jsou přidáni na základě Mikšíkova přípisu, protože při zásahu právě hráli.
-- Datum 8. 11. (Klikotoč/VONS/Paměť národa) vs. 9. 11. (kniha) je zachováno v lineup_note; přesný čas zásahu není doplněn.
-- Aktualizován profil Brix Bar Band 000039; vytvořeny/aktualizovány band indexy A/E/H/O/S/Z a event index CZ 1986. Venue 000010 zůstává beze změny.
-- Counters rezervovány na 53/10/23/0; status.json zůstává 47/10/22/0 a čeká na poslední zápis po dokumentaci.
-- Read-back všech šesti profilů, eventu, Brix profilu a sedmi dotčených indexů prošel. Aktivní Git tree 53 band / 10 venue / 23 event / 0 tour; žádné duplicitní ID v rámci typů. Všechny nové entity mají zdroje, bez pole members; event má osm položek line-upu a sedm unikátních band_id. Produkční import neproveden.
-
-
-
-
 ## Krok 43 – Závěrečný read-back a uzavření transakce
 - Datum a čas: 2026-12-05 14:11 CET
 - Po dokončení dokumentace byl jako poslední datový soubor zapsán status.json. Zpětné načtení potvrzuje completed 53/10/23/0 a shodu s counters.json 53/10/23/0.
 - Závěrečný aktivní Git tree: 53 band, 10 venue, 23 event, 0 tour; žádné duplicitní ID v rámci typů. Indexy pokrývají 53 kapel, 23 akcí a 10 míst; nové indexové položky A/E/H/O/S/Z a CZ 1986 jsou právě jednou.
 - Znovu ověřeny profily 000048–000053, event 000023, Brix Bar Band 000039, venue 000010, dotčené indexy, counters a status. Event má 8 účinkujících: 7 band_id a Roman Řeřicha bez band_id; žádné duplicitní vazby. Všechny nové entity mají zdroje, žádný profil nemá pole members.
 - WRITE-STATE bude uzavřen jako committed po zápisu tohoto kroku a závěrečném ověření journalu. Produkční import neproveden.
+
 
 
 
@@ -30,6 +19,7 @@
 - Produkční import neproveden; zatím nebyly vytvořeny žádné entity ani upraveny counters.
 
 
+
 ## Krok 45 – Aktivní zápis Kamenec 1986 a Antirockfest 86
 - Datum a čas: 2026-12-05 14:26 CET
 - Založeny profily Orchestr Bissext 000054 (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band 000055. Založeno místo Statek Janka Soldána 000011 a event 000024 Antirockfest 86, rok 1986 bez měsíce a dne kvůli rozporu zdrojů.
@@ -38,6 +28,7 @@
 - Aktualizovány profily 000031, 000036, 000043, 000048 a 000053. Indexy M/O, CZ venues a CZ 1986 events aktualizovány. Counters rezervovány na 55/11/24/0.
 - Read-back nových profilů, venue, eventu 000024, eventu 000021, upravených profilů a indexů prošel. Aktivní Git tree 55 band / 11 venue / 24 event / 0 tour; bez duplicitních ID v rámci typů. Status.json zůstává 53/10/23/0 a čeká na poslední zápis. Produkční import neproveden.
 
+
 ## Krok 46 – Závěrečný read-back Antirockfestu a uzavření transakce
 - Datum a čas: 2026-12-05 14:26 CET
 - Status.json byl zapsán jako poslední datový soubor. Zpětné načtení potvrzuje completed 55/11/24/0 a shodu s counters.json 55/11/24/0.
@@ -45,3 +36,13 @@
 - Read-back potvrdil Orchestr Bissext 000054, MCH Band 000055, Statek Janka Soldána 000011, Antirockfest 000024, rozšířený event 000021, profily 000031/000036/000043/000048/000053 a indexy M/O, CZ venue a CZ 1986 events.
 - Event 000021 má pět unikátních kapelních vazeb; event 000024 má pět unikátních band_id a osobu Otakara Veverku bez band_id. Datum Antirockfestu zůstává pouze rok 1986; žádný přesný den nebyl domyšlen.
 - WRITE-STATE bude uzavřen jako committed po závěrečném ověření journalu. Produkční import neproveden.
+
+## Krok 47 – MCH Band: Gorleben a zahraniční koncertní větev
+- Datum a čas: 2026-12-05 14:31 CET
+- Audit před pokračováním: poslední transakce antirockfest-86-kamenec-1986-20261205-27 je committed; counters/status 55/11/24/0; aktivní tree 55 band / 11 venue / 24 event; bez duplicitních ID. Volná aktivní ID: band 000056, venues 000012–000014, events 000025–000028. MCH Band 000055 je již aktivní, profil má 6 zdrojů.
+- MCH Band archiv a fotografický archiv: premiéra programu Gorleben 13. 9. 1985 v Kulturním středisku Opatov (Praha); derniéra programu 6. 12. 1986 v Martině. Uni článek MCH Band 1985–1987 potvrzuje premiéru a programovou historii.
+- Festival nezávislé české a slovenské kultury ve Wrocławi probíhal 3.–5. 11. 1989; MCH Band a Šanov 1 vystoupily 5. 11. v sále Vysoké školy uměleckoprůmyslové, s Adamem Michnikem. MCH archiv přímo uvádí oba soubory.
+- Permutant ’89 – Festival for performance, experimental music and video: MCH Band poprvé na Západě, Den Grå Hal, Christiania, København, 2. 12. 1989.
+- Šanov 1: aktivní profil v katalogu chybí; ČT Bigbít a CzechMusic potvrzují vznik v Teplicích v září 1987, zakládající sestavu a diskografii. Veřejný webový indexový dotaz site:ebadatelna.cz na „Šanov 1“ nepřinesl jednoznačný výsledek; přímé eBadatelna/fulltext zůstávají otevřené.
+- Gorleben je program/nahrávka MCH Bandu, ne samostatná kapela. MCH Band vystupoval na Antirockfestu 86 jako Extempore; to není další kapela.
+- Zatím žádné katalogové entity, indexy ani counters nebyly změněny. Produkční import neproveden.
