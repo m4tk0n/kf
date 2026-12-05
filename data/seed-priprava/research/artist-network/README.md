@@ -2552,3 +2552,12 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Žádná nová ID, žádná duplicita eventu, produkční import neproveden.
 
 - Dodatečná kontrola stromu odhalila chybný název souboru existující akce 000002 (chyběl oddělovač `_` mezi ID a názvem). Soubor byl přejmenován na `1988-xx-xx_000002_chromekuv-koncert-na-parniku.json` a index `indexe_cz_1988.json` opraven; obsah a ID zůstaly beze změny.
+
+## Audit před pokračováním – uzavření Rockového kolotoče (5. 12. 2026)
+
+- Povinný audit potvrdil aktivní katalog: 25 kapel (000001–000025), 8 míst (000001–000008), 14 akcí (000001–000014), 0 turné. V každém typu jsou ID v aktivních názvech souborů jedinečná; napříč typy se číslování posuzuje odděleně.
+- Event 000010 byl znovu načten: 11. 4. 1987, venue 000005 Internát Mladá Garda, lineup Zóna A 000004 / HNF 000001 / Masomlejn 000002, všechny účasti performed. Ověřeny profily všech tří kapel a venue 000005.
+- Event indexy 1985–1988 CZ a 1987–1988 SK obsahují dohromady všech 14 aktivních akcí; indexy míst CZ/SK pokrývají všech 8 aktivních míst. Opravený název eventu 000002 je v souboru i indexu shodný.
+- Counters a status souhlasí: band 25 / venue 8 / event 14 / tour 0. Nebyla nalezena kolize ID v aktivním katalogu.
+- Opraven auditní stav: WRITE-STATE chybně zůstával `prepared` s checklistem false, přestože změny byly uloženy. Po read-backu všech položek byl stav transakce Rockový kolotoč uzavřen jako `committed`. Produkční import neproveden.
+- Rozsah auditu: kompletní inventura ID a počtů aktivních souborů; kontrola všech ročních event indexů a obou venue indexů; detailní kontrola poslední transakce a jejích tří band vazeb. Nejde o tvrzení, že byly ručně znovu ověřeny všechny historické zdrojové skutečnosti každé entity.
