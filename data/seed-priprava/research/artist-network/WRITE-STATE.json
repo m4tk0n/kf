@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "rockfest-1988-tvrde-jadro-20261205-06",
     "prepared_at": "2026-12-05T21:15:00+01:00",
@@ -55,33 +55,157 @@
       "No new venue; event links existing Palác kultury 000002. Existing HNF 000001 and Zóna A 000004 are reused."
     ],
     "checklist": {
-      "reserve_counters": false,
-      "create_band_profiles": false,
-      "update_event": false,
-      "update_indexes": false,
-      "rename_event_file": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
-      "repair_previous_worklog_step": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_status": false,
-      "final_commit": false
+      "reserve_counters": true,
+      "create_band_profiles": true,
+      "update_event": true,
+      "update_indexes": true,
+      "rename_event_file": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
+      "repair_previous_worklog_step": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_status": true,
+      "final_commit": true
     },
-    "notes": "Repair the stale Step 13 status line in WORK-LOG.md. Keep the last five steps only. No production import."
+    "notes": "Repair the stale Step 13 status line in WORK-LOG.md. Keep the last five steps only. No production import.",
+    "validation": {
+      "entity_counts": {
+        "bands": 6,
+        "venues": 0,
+        "events": 1
+      },
+      "ids": {
+        "bands": [
+          "000019",
+          "000020",
+          "000021",
+          "000022",
+          "000023",
+          "000024"
+        ],
+        "event": "000006",
+        "venue": "000002"
+      },
+      "event_date": "1988-04-01",
+      "event_venue": "Palác kultury 000002",
+      "lineup": "Poster order: Radegast 000021 (performed), F.P.B. 000019 (scheduled), Majklův strýček 000020 (scheduled), Visací zámek 000023 (scheduled), Zóna A 000004 (scheduled), HNF 000001 (performed), Už jsme doma 000022 (scheduled).",
+      "source_qualification": "Contemporary poster proves programme only. Lidové noviny confirms HNF performed; ČT Bigbít confirms Radegast was first act. Modrý tanky 000024 confirmed twice at Tvrdé jádro by ČT Bigbít but exact day unknown; not linked to one-day event.",
+      "indexes": "Band indexes f/m/r/u/v and event index 1988 read back and include all new IDs. Old year-only event file removed; index points to new exact-date path.",
+      "counters": {
+        "band": 24,
+        "venue": 7,
+        "event": 12,
+        "tour": 0
+      },
+      "status": {
+        "bands": 24,
+        "venues": 7,
+        "events": 12,
+        "tours": 0,
+        "production_import": false
+      },
+      "documentation": "Checkpoint, five-step rolling WORK-LOG, REPAIR-LOG, counters and status freshly read back. Step 13 stale status corrected; Step 15 marked committed.",
+      "production_import": false,
+      "final_readback": "All six band profiles, event, six indexes, counters, status, checkpoint, work log and repair log passed fresh read-back. Entity types, IDs, inline sources, poster order, performance statuses, venue link and counter values validated.",
+      "checkpoint_sha": "23cb691edb3803b849d3f86819099ca48bb3c08f",
+      "work_log_sha": "9255cb7efebf570f1cadeb07c01a0335deb3eaf1",
+      "repair_log_sha": "0fe22694017e1c87e38c5626582be8732a4bc579",
+      "status_sha": "420b13442723022b939c950d05cb72ced0076edb"
+    },
+    "files": [
+      {
+        "path": "json/band/cz/f/000019_fpb.json",
+        "blob_sha": "a8491e26ed8e59241d0cea1292e1241b74d8cc8e"
+      },
+      {
+        "path": "json/band/cz/m/000020_majkluv-strycek.json",
+        "blob_sha": "fa9797cb5f7abd7b06831ae6aa913898246f22bb"
+      },
+      {
+        "path": "json/band/cz/r/000021_radegast.json",
+        "blob_sha": "7434ad4449eac5d431d307db1e8c6d5fee14f795"
+      },
+      {
+        "path": "json/band/cz/u/000022_uz-jsme-doma.json",
+        "blob_sha": "7c4e611d1e1ab5d8700e46686ceaa2dc147a9f01"
+      },
+      {
+        "path": "json/band/cz/v/000023_visaci-zamek.json",
+        "blob_sha": "ac8344d486f4032764439939b8aaf47622179130"
+      },
+      {
+        "path": "json/band/cz/m/000024_modry-tanky.json",
+        "blob_sha": "7ecb54398ab576bd5427b70a33b85a5f64c2c4d6"
+      },
+      {
+        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+        "blob_sha": "5928e03ea352c35b86b97ba60c2d4f08292aaecf"
+      },
+      {
+        "path": "json/index/indexb_cz_f.json",
+        "blob_sha": "fd8eabe044a18f142359b12127f69629ee9b72d8"
+      },
+      {
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "90720bb5f45200c8bfb2228937b9a2ef81c5a86b"
+      },
+      {
+        "path": "json/index/indexb_cz_r.json",
+        "blob_sha": "19e21feb9480db70547a334d3d2a909b9e099b77"
+      },
+      {
+        "path": "json/index/indexb_cz_u.json",
+        "blob_sha": "cdba4a2101c2b57f4c818924a964fb644b57fdfe"
+      },
+      {
+        "path": "json/index/indexb_cz_v.json",
+        "blob_sha": "6ce3e53238b5d49704c80bfc2e036b73c1a8ed41"
+      },
+      {
+        "path": "json/index/indexe_cz_1988.json",
+        "blob_sha": "0fdaccd2b59a1ad126b87f1a3397ca034adcc362"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "cdb6e9f45de6dc5eb741fce09ae5c3602a12b589"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "420b13442723022b939c950d05cb72ced0076edb"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "23cb691edb3803b849d3f86819099ca48bb3c08f"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "9255cb7efebf570f1cadeb07c01a0335deb3eaf1"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "0fe22694017e1c87e38c5626582be8732a4bc579"
+      },
+      {
+        "path": "json/event/cz/1988/xx/1988-xx-xx_000006_rockfest-1988-tvrde-jadro.json",
+        "action": "deleted"
+      }
+    ],
+    "committed_at": "2026-12-05T21:35:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "hnf-rockfest-1987-lineup-20261205-05",
-    "completed_at": "2026-12-05T21:00:00+01:00",
+    "transaction_id": "rockfest-1988-tvrde-jadro-20261205-06",
+    "completed_at": "2026-12-05T21:35:00+01:00",
     "entity_ids": [
-      "000014",
-      "000015",
-      "000016",
-      "000017",
-      "000018",
-      "000005"
+      "000019",
+      "000020",
+      "000021",
+      "000022",
+      "000023",
+      "000024",
+      "000006"
     ],
-    "validation": "Five new profiles and Rockfest 1987 event 000005 freshly read back; all eight verified band links, date range 24–26 April 1987, venue 000002, band/event indexes, counters, status, checkpoint and work log passed. Old event path deleted. Production import=false."
+    "validation": "All profiles, event, indexes, counters, status, checkpoint, work log and repair log freshly read back and passed. Confirmed and scheduled performances are distinguished. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
