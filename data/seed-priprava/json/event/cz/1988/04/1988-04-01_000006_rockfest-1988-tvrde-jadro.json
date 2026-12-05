@@ -37,13 +37,13 @@
     {
       "band_id": "000023",
       "name": "Visací zámek",
-      "participation_status": "scheduled",
+      "participation_status": "performed",
       "billing": 4
     },
     {
       "band_id": "000004",
       "name": "Zóna A",
-      "participation_status": "scheduled",
+      "participation_status": "performed",
       "billing": 5
     },
     {
@@ -57,9 +57,15 @@
       "name": "Už jsme doma",
       "participation_status": "scheduled",
       "billing": 7
+    },
+    {
+      "band_id": "000025",
+      "name": "Tři sestry",
+      "participation_status": "performed",
+      "billing": null
     }
   ],
-  "lineup_note": "Dobový plakát Rockfestu '88 uvádí pro pátek 1. 4. 1988 v Malém sále Paláce kultury program TVRDÉ JÁDRO v pořadí Radegast, FPB, Majklův strýček, VZ, Zona A, HNF a Už jsme doma. Plakát dokládá plánovaný program, nikoli automaticky uskutečnění každého vystoupení. Skutečné vystoupení Radegastu jako první kapely potvrzuje ČT Bigbít; vystoupení HNF potvrzuje dobová reportáž Lidových novin z května 1988. U ostatních pěti kapel je v tomto záznamu zachován pouze status scheduled, dokud nebude nalezen nezávislý doklad odehrání. ČT Bigbít dále potvrzuje dvě vystoupení Modrých tanků v rámci koncertu Tvrdé jádro na Rockfestu 1988, avšak neuvádí přesný den; Modrý tanky 000024 proto nejsou připojeny k tomuto jednodennímu eventu. Zkratka VZ je rozvedena jako Visací zámek podle Českého hudebního slovníku.",
+  "lineup_note": "Dobový plakát Rockfestu '88 uvádí pro pátek 1. 4. 1988 v Malém sále Paláce kultury program TVRDÉ JÁDRO v pořadí Radegast, FPB, Majklův strýček, VZ, Zona A, HNF a Už jsme doma. Plakát dokládá plánovaný program, nikoli automaticky uskutečnění každého vystoupení. Skutečné vystoupení Radegastu jako první kapely potvrzuje ČT Bigbít; vystoupení HNF potvrzuje dobová reportáž Lidových novin z května 1988. U ostatních pěti kapel je v tomto záznamu zachován pouze status scheduled, dokud nebude nalezen nezávislý doklad odehrání. ČT Bigbít dále potvrzuje dvě vystoupení Modrých tanků v rámci koncertu Tvrdé jádro na Rockfestu 1988, avšak neuvádí přesný den; Modrý tanky 000024 proto nejsou připojeny k tomuto jednodennímu eventu. Zkratka VZ je rozvedena jako Visací zámek podle Českého hudebního slovníku.\nOficiální koncertní archiv Zóny A eviduje 1. 4. 1988 Rockfest v Paláci kultury a uvádí Visací zámek, Tři sestry a HNF jako spoluúčinkující. Proto jsou jako odehrané potvrzeny také Zóna A, Visací zámek a Tři sestry. U Tří sester není doloženo pořadí vystoupení, billing zůstává null. F.P.B., Majklův strýček a Už jsme doma zůstávají pouze plánovanými účastníky podle plakátu.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -85,6 +91,10 @@
     {
       "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002633&task=record.record_print&tmpl=component",
       "note": "Český hudební slovník uvádí VZ jako alternativní označení pražské punkové skupiny Visací zámek."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Oficiální koncertní archiv Zóny A: záznam 1. 4. 1988, Praha, Palác kultury – Rockfest, s uvedenými spoluúčinkujícími Visací zámek, Tři sestry a HNF. Protože jde o archiv koncertů samotné Zóny A, potvrzuje i její vlastní vystoupení."
     }
   ]
 }
