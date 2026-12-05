@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "ps-naterova-hmota-domecek-1986-jaromer-1985-20261205-22",
     "prepared_at": "2026-12-05",
@@ -44,68 +44,96 @@
       "Event 000018 -> Nátěrová hmota 000029 (performed; Jaroměř, late December 1985; venue unknown)."
     ],
     "checklist": {
-      "verify_legacy_dossiers_and_identity": false,
-      "verify_source_conflict": false,
-      "create_naterova_hmota_profile": false,
-      "create_domecek_venue": false,
-      "create_jaromer_1985_event": false,
-      "create_domecek_1986_event": false,
-      "update_band_index": false,
-      "update_venue_index": false,
-      "update_event_indexes": false,
-      "reserve_counters": false,
-      "read_back_and_validate": false,
-      "update_status": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "final_commit": false
+      "verify_legacy_dossiers_and_identity": true,
+      "verify_source_conflict": true,
+      "create_naterova_hmota_profile": true,
+      "create_domecek_venue": true,
+      "create_jaromer_1985_event": true,
+      "create_domecek_1986_event": true,
+      "update_band_index": true,
+      "update_venue_index": true,
+      "update_event_indexes": true,
+      "reserve_counters": true,
+      "read_back_and_validate": true,
+      "update_status": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "final_commit": true
     },
-    "notes": "Five verified graph edges. Reconcile legacy dossier IDs 000213/000259/000088 as retired identifiers only; do not reuse or rewrite json/source archives. PNBO records a late-Dec 1985 premiere in Jaroměř; pisnicky-akordy.cz claims first gig in Dec 1984 in Dobruška. Record only the source-backed 1985 performance, leave the first-concert dispute unresolved, and do not create an unverified 1984 event. P.S. played two songs between the two main acts at Domeček; main-act order is unknown. The exact Jaroměř venue is unknown."
+    "notes": "Five verified graph edges. Reconcile legacy dossier IDs 000213/000259/000088 as retired identifiers only; do not reuse or rewrite json/source archives. PNBO records a late-Dec 1985 premiere in Jaroměř; pisnicky-akordy.cz claims first gig in Dec 1984 in Dobruška. Record only the source-backed 1985 performance, leave the first-concert dispute unresolved, and do not create an unverified 1984 event. P.S. played two songs between the two main acts at Domeček; main-act order is unknown. The exact Jaroměř venue is unknown.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified band 000029, venue 000009, events 000018 and 000019, and indexes indexb_cz_n, indexv_cz, indexe_cz_1985 and indexe_cz_1986. Five graph edges resolve: event 000018→band 000029; event 000019→F.P.B. 000019, P.S. 000028, Nátěrová hmota 000029 and Domeček 000009. Counters and status both 29 bands, 9 venues, 19 events, 0 tours. Legacy source dossiers retain retired IDs 000213, 000259 and 000088; no active record reuses them and source archives were not modified. The first-concert dispute (Dobruška 12/1984 vs Jaroměř 12/1985) remains unresolved; event 000018 is not marked as definitive debut. P.S. two-song guest appearance and unknown main-act billing order preserved. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "suicidal-commando-jahodnice-debut-19870731-event-20261205-21",
+    "transaction_id": "ps-naterova-hmota-domecek-1986-jaromer-1985-20261205-22",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000017",
-      "000027"
+      "000029",
+      "000009",
+      "000018",
+      "000019"
     ],
     "files": [
       {
-        "path": "json/event/cz/1987/07/1987-07-31_000017_suicidal-commando-debut-jahodnice.json",
-        "blob_sha": "88a40008352ee3fa29985caca712a7881bfb90eb"
+        "path": "json/band/cz/n/000029_naterova-hmota.json",
+        "blob_sha": "56a1c1f36cf288e24b6f0ff3551e10a9a7aaa842"
       },
       {
-        "path": "json/index/indexe_cz_1987.json",
-        "blob_sha": "dacd7dae799ff1796856eeaa3fb3dcc84890f2f9"
+        "path": "json/venue/cz/000009_domecek-horni-pocernice.json",
+        "blob_sha": "ca5c031815bdb655188f11fcaaabc70533dc0208"
+      },
+      {
+        "path": "json/event/cz/1985/12/1985-12-xx_000018_naterova-hmota-jaromer.json",
+        "blob_sha": "498f3d04c0061905481547f3d2a523655db90fc1"
+      },
+      {
+        "path": "json/event/cz/1986/09/1986-09-xx_000019_ps-fpb-naterova-hmota-domecek.json",
+        "blob_sha": "ab4e76f23e12f1a01dfab8e3b5378647512283fd"
+      },
+      {
+        "path": "json/index/indexb_cz_n.json",
+        "blob_sha": "e4a486658e826607caae5234ec849911c0107830"
+      },
+      {
+        "path": "json/index/indexv_cz.json",
+        "blob_sha": "77a207300c678e3c893bb4cc016fa33b4d6f9f50"
+      },
+      {
+        "path": "json/index/indexe_cz_1985.json",
+        "blob_sha": "c9e10f5df639fd694d89c84311700a02e4712ee3"
+      },
+      {
+        "path": "json/index/indexe_cz_1986.json",
+        "blob_sha": "990b3b9164ba6fe51a5cfe18898e9934f86ac029"
       },
       {
         "path": "counters.json",
-        "blob_sha": "61cab668021600e28e315303d221785ff5208cc7"
+        "blob_sha": "50549a199c40c209ec6043c614450c56df4ecd90"
       },
       {
         "path": "status.json",
-        "blob_sha": "c1923fafb3531ad334d5911f3ea3d3eb5e2e4e37"
+        "blob_sha": "9bc1fc675644b9dad3c8104c1f8de454454018d7"
       },
       {
-        "path": "research/artist-network/suchdol-hardcore-1988.md",
-        "blob_sha": "f9a57b1b9283dd0e99d2b1b21dc45c2a96207400"
+        "path": "research/artist-network/naterova-hmota-domecek-1986.md",
+        "blob_sha": "bba48a1aec6626be0e08386f7fbd6cf160a6f816"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "bf993c4fd07bf6f40a8fc1f0637855c8eb3d59f8"
+        "blob_sha": "ae0b106ac2c938f92d7359690a3ccb3125350059"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "485ede3657ba844e936dc2b82b34475ff26748b7"
+        "blob_sha": "4db728f485b0d16e218926f27ffeba57e7a9af58"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "a3f87c55e55cf8d8d60c7d123f1f0d939e46f91c"
+        "blob_sha": "2a2a26884f7793cec6deca6a646aa96c04511580"
       }
     ],
-    "validation": "Read-back passed; debut event recorded with source limitations. Production import=false."
+    "validation": "Read-back passed; five graph edges verified, indexes and counters/status consistent. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
