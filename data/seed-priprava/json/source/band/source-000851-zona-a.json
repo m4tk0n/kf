@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "Zóna A – slovenská punková skupina",
+  "url": "https://www.zonaa.sk/kapela.html",
+  "domain": "zonaa.sk",
+  "reliability": "official_band_history_and_concert_archive",
+  "note": "Oficiální historie Zóny A potvrzuje vznik v Bratislavě v roce 1984, punkrockový styl a diskografii. Oficiální koncertní archiv potvrzuje vystoupení v Pardubicích, Žlutý pes, 12. 11. 1999 společně s Našrot.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000851",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000688",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
