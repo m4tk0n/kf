@@ -1945,3 +1945,17 @@ Provést kontrolu úplnosti a vazeb roku **1996** proti oficiální historii, ze
 
 ### Další krok – Našrot 1988–1991
 Prověřit úplnost prvních akcí a sporné lokalizace: Hrádek u Hořic / Hrádek u Nechanic (květen 1988), nejasný koncert v Hořicích na přelomu 1988–1990, Mokrovousy (květen 1989), a akce Knyk / Pod Stalinem na přelomu 1990–1991. Poté rozvinout zahraniční koncerty 1991 v Rakousku (Vöcklabruck a Vídeň) a jejich line-upy/venues. Neopakovat již zapsané koncerty.
+
+
+## Našrot – zahraniční koncerty a závěr roku 1991 (2026-12-05)
+
+- Doplněny dvě odehrané zastávky rakouského výjezdu v červenci 1991: **000838 Vöcklabruck** (Našrot + belgické The Excessives 000870; vídeňský kytarista Helmut Heiland je uveden jako hostující hudebník, nikoli kapela) a **000839 Vídeň – klub B.A.CH.** Plánovaný Innsbruck byl odřeknut, proto není evidován jako odehraný koncert.
+- Doplněny dvě švýcarské akce v říjnu 1991: **000840 Neuchâtel** (zvuk zajišťoval Dizzy z Half Japanese / Debile Mentols; Nick Hobbs byl přítomen jako posluchač) a **000841 Zürich – squat Wohlgroth**. Dizzy ani Nick Hobbs nejsou uvedeni jako účinkující.
+- Doplněny domácí koncerty: **000842 Uničov** (hospoda, bez bližší identifikace), **000843 Havlíčkův Brod – klub „8“** s Požárem mlýna 000871, **000844 koncert za legalizaci marihuany v Klubu mládeže HB** a **000845 Humpolec** (B.O.I.S. uvedeno v prameni, ale identita skupiny zatím není ověřena, proto bez profilu a ID vazby).
+- Založeny profily **The Excessives 000870** (Belgie; garage rock/punk-influenced rock; diskografie podle ČT Bigbít) a **Požár mlýna 000871** (Plzeň; profil podle ČT Bigbít). Každý nový event a profil má samostatný source dossier. Aktualizovány indexy AT/CH/CZ 1991, kapelní indexy, profil a source dossier Našrotu.
+- Ověřeno rozlišení neuskutečněných akcí: Innsbruck byl odřeknut; koncert Našrotu se Stand To Fall v Brně je výslovně označen jako neuskutečněný. Ani jeden není veden jako odehraný event.
+- Zahraniční doplňující rešerše: německojazyčné a anglické dotazy na Vöcklabruck, B.A.CH. a The Excessives; institucionální archiv Sozialarchiv potvrzuje, že Wohlgroth v roce 1991 fungoval jako squat s koncertním prostorem, nikoli však konkrétní koncert Našrotu. Přesná data a neznámé sály zůstávají otevřené. Zdrojové rozcestníky jsou uvedeny v dossiers; bez nezávislého plakátu nebo dobového programu nebyly doplňovány konkrétní dny.
+- Counters: band **871**, venue **195**, event **845**, tour **7**. Produkční import neproveden.
+
+### Další krok – Našrot 1991 / 1992
+Dokončit otevřené hraniční záznamy: Knyk u Havlíčkova Brodu (konec 1990 nebo začátek 1991; doložené kapely Našrot, Jerry & the Alligators, Gumovej knedlík/Vždy Redy a Lord), koncert Pod Stalinem (datum nejisté), a ověřit, zda klubová akce za legalizaci marihuany a Humpolec lze doplnit o dobové materiály. Poté projít úplný rok 1992 znovu proti indexům a rozšířit line-upy, zejména rakouské koncerty z června 1992 (Eberschwang/Bulldog Rock Festival, Timmelkamm a Innsbruck), včetně zahraničních kapel a venue.
