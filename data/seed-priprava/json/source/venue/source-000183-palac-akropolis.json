@@ -1,0 +1,29 @@
+{
+  "type": "venue",
+  "title": "Palác Akropolis – historická identifikace a program Našrot 1997",
+  "url": "https://www.palacakropolis.cz/work/29690?hc_index=19&no=16",
+  "domain": "palacakropolis.cz",
+  "reliability": "primary_venue_archive",
+  "note": "Oficiální archiv Paláce Akropolis uvádí Našrot v pátek 28. března 1997 v 19:30 ve velkém sále. Prague City Tourism a databáze divadelní architektury potvrzují identitu budovy a adresu Kubelíkova 1548/27, Praha 3.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000183",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000630",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
