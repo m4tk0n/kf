@@ -329,3 +329,16 @@ Dohledat jednotlivá data dvou koncertů FJT v Redutě (1981), ověřit dvě pol
 3. Prověřit další koncerty CHVM s MCH Bandem a českou alternativní scénou, včetně plánovaných/zrušených koncertů u Olomouce 1985; tyto akce nezapisovat jako performed.
 4. Rockfest Praha 1989: potvrzeno vystoupení CHVM v dubnu, slovenský line-up doložen, přesný den a konkrétní scéna/venue zatím neověřeny.
 5. Akce 20 rokov CHVM 1998: oficiální kronika potvrzuje line-up A.B. Normal, Ajhľa, D.K.P., Home Made, Šmox, Bez ladu a skladu, Tritol, Karpatské chrbáty, No More Heroes a Väzenské gule; přesné datum a venue zatím chybí.
+
+
+## Prověření názvu Primaf jako údajné trenčínské kapely (2026-12-05)
+
+- Dodaný text popisoval „Primaf“ jako punk-rockovou/garage-punkovou kapelu z Trenčína od druhé poloviny 80. let, s personálními vazbami na CHVM a koncerty v klubech Lúč a Piano Club. Pro tato tvrzení se nepodařilo dohledat žádný nezávislý ani primární doklad.
+- Dostupné zdroje naopak identifikují **Primaf jako vysokoškolský hudební klub v Bratislavě**, nikoli kapelu: oficiální kronika CHVM jej uvádí jako místo koncertů CHVM; Ľuboš Dzúrik popisuje společné vystoupení CHVM a MCH Bandu; rozhovor s Romanem Olžbutem potvrzuje pravidelné koncerty a veřejné zkoušky CHVM v klubu.
+- CzechMusic Database rozepisuje Primaf jako zkratku názvu přírodovědecké a matematicko-fyzikální fakulty; .týždeň a Denník N jej popisují jako historický klub/pivničný prostor pod Bratislavským hradem.
+- Prověřené vyhledávací varianty: „Primaf Trenčín kapela“, „Primaf kapela Slovensko“, spojení s „Piano Club“ a „Lúč“. Výsledky vracejí klub Primaf a CHVM, nikoli samostatnou kapelu Primaf. To je negativní výsledek rešerše, nikoli důkaz absolutní neexistence stejnojmenné lokální formace.
+- Existující venue **000163 Primaf, Bratislava** zůstává správně vedené. Nebyl založen kapelní profil, koncert ani personální vazba na základě nepodloženého textu; counters beze změny. Produkční import neproveden.
+- Zdroje: https://www.chvm.sk/chvm-2/historia/ ; https://www.chvm.sk/mch-band/comment-page-1/ ; https://www.rockovy-svet.cz/rozhovory/rozhovory-rocku-2026/roman-olzbut-pionyr-slovenske-alternativy/ ; https://www.czechmusic.net/band.php?id=942-Chor-vazskych-muzikantov ; https://www.tyzden.sk/rozhovory/103364/odomykame-lubos-dzurik--korene-alternativnej-hudby-aj-koliky-pre-pohodu/ ; https://dennikn.sk/2343371/preco-cena-za-prinos-do-hudby-patri-geodetovi/ .
+
+### Další krok
+Pokračovat v otevřené větvi CHVM: dohledat samostatné Večery Jazzovej sekcie v Primafu 1983–1985 mimo již zapsaný koncert 8. 12. 1984, a hledat původní programy THFM. Pokud se objeví dobový doklad stejnojmenné trenčínské kapely Primaf, znovu posoudit identitu odděleně od bratislavského klubu.
