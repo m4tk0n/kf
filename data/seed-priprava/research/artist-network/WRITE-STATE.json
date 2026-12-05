@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "state": "idle",
+  "transaction": null,
+  "last_completed": {
+    "transaction_id": null,
+    "completed_at": null,
+    "entity_ids": [],
+    "files": [],
+    "validation": "No transaction has yet been recorded in this journal."
+  },
+  "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
+}
