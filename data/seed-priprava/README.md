@@ -65,3 +65,13 @@ The staging database is being rebuilt from scratch. Apply these rules to every n
 - Continue this historical coverage through the band's documented activity unless the user explicitly sets a different starting point, end point, period or scope.
 - Do not infer that a band performed at an event from an announcement, planned billing or retrospective mention alone. Distinguish confirmed performances from planned, cancelled, prohibited or uncertain appearances.
 - Keep every event and relationship source-backed; record uncertainty explicitly rather than filling gaps with assumptions.
+
+## Source files and entity numbering
+
+- Source files in `json/source/` are numbered by the entity they document; they do not have an independent global source-ID sequence.
+- Keep source files grouped by entity type, for example `json/source/band/`, `json/source/event/`, `json/source/venue/` and `json/source/tour/`.
+- A source filename must include the entity type and that entity's current ID, for example `band_000001_01.json` or `event_000001_01.json`. The final two-digit (or longer, if needed) suffix distinguishes multiple source files for the same entity.
+- The entity ID in a source filename must match the new record it supports. Never carry an old catalogue ID into a newly created source filename or use an old ID as a current entity link.
+- If one document supports several entities, associate it with a clearly identified primary entity and record the other supported entities explicitly in the source content; do not create ambiguous filenames or duplicate source identities.
+- Existing source files with legacy IDs remain archival research material until their claims and entity associations are rechecked. They are not active source records for the rebuilt catalogue merely because they exist in the archive.
+- There is no separate source counter. Before writing, check the target entity's source directory for an existing matching file and choose the next unused suffix.
