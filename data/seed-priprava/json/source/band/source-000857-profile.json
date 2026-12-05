@@ -1,0 +1,32 @@
+{
+  "type": "band",
+  "title": "Post-It – pražská rocková skupina",
+  "url": "https://www.post-it.cz/",
+  "domain": "post-it.cz",
+  "reliability": "official_or_institutional_band_history_and_artist_archive",
+  "note": "Oficiální stránky Post-It potvrzují pražskou rockovou skupinu a její diskografii. XPlaylist uvádí vznik v září 1997, první koncert v lednu 1998 a personální změny 1998–2001. iDNES potvrzuje původ ve Vršovicích a spojení rocku, funku a popu. Našrotův archiv potvrzuje společný koncert v Havlíčkově Brodě v červnu 2000.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000857",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000696",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
