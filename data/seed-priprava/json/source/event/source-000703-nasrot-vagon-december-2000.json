@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Našrot – druhý křest The Mirror & The Mask, Vagon, prosinec 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje druhý křest alba na domácím koncertě v zaplněném klubu Vagon v Havlíčkově Brodě v prosinci 2000. S kapelou vystoupil hostující houslista „Beďár“ Bořil a koncert byl zaznamenán na video M. Bártou. Přesný den není uveden.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000703",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000186",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den koncertu není doložen."
+  ]
+}
