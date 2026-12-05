@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "title": "1. československý beat festival – Praha 1967",
+  "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/26165/AnnaVlckova2007.pdf?isAllowed=y&sequence=1",
+  "domain": "dspace.jcu.cz",
+  "reliability": "secondary_with_date_conflict",
+  "note": "Sinners/The Sinners jsou doloženi jako účinkující v Lucerně při 1. československém beat festivalu. Přesný den a měsíc nejsou uzavřeny: Anna Vlčková uvádí 21. 12. 1967, iREPORT pouze prosinec 1967, zatímco Muzikus uvádí 20.–22. 11. 1967. Záznam proto používá pouze rok 1967. Venue Lucerna je doloženo, line-up je záměrně částečný.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000707",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000068",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ireport.cz/clanky/bigbit/bigbit-5-cast-od-beat-festivalu-ke-kureti",
+      "note": "Festival v prosinci 1967 v Lucerně."
+    },
+    {
+      "url": "https://www.muzikus.cz/publicistika/Festivaly-Festivaly~26~cervenec~2004/",
+      "note": "Alternativní datování 20.–22. listopadu 1967; ponecháno jako nevyřešený rozpor."
+    }
+  ]
+}
