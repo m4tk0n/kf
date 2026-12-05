@@ -192,3 +192,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - ČT Bigbít, Fobiazine a Pork Pie naproti tomu uvádějí koncertní premiéru Modrých tanků v Noutonicích v březnu 1988. Původ fotografie ani její datace nebyly ověřeny; popisek proto zůstává rozpornou archivní stopou.
 - Oprava: přidána poznámka a zdroj do profilu band 000024 a výzkumné dokumentace. Nebyl založen event 1987, nebyla změněna chronologie ani eventové vazby.
 - Další ověření: dohledat autora fotografie Kilča nebo pamětníka, původní negativ/obálku a nezávislé potvrzení místa a data. Produkční import neproveden.
+
+## Zápis koncertní premiéry Modrých tanků – Noutonice 03/1988 (2026-12-05)
+
+- Dobový pramen Voknoviny č. 5, s. 3, přímo popisuje sobotní koncert: Modrý tanky jako první („křest“), Tři sestry jako druhé, Demoliční četa jako třetí; po příchodu „bengálů“ byla produkce ukončena. ČT Bigbít identifikuje koncertní premiéru Modrých tanků jako březen 1988 v Noutonicích.
+- Založen event 000015 s datem `1988-03-xx`, city Noutonice, venue_id=null a popisným venue_name „Hospoda v Noutonicích (název nezjištěn)“. Přesný den a jméno hospody nebyly v pramenech doloženy.
+- Modrý tanky 000024 a Tři sestry 000025 propojeny jako performed. Demoliční četa je doložena jako třetí účinkující, ale její identita není ověřena vůči skupině SGT – Demoliční četa z nahrávky Eden 1987; není jí proto přidělen band_id ani nové ID.
+- Aktualizován indexe_cz_1988, counters.event 14→15 a status.completed.events 14→15. Žádné nové band/venue ID; produkční import neproveden.
