@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "hnf-bratislava-rockovy-kolotac-20261205-02",
     "prepared_at": "2026-12-05T19:10:00+01:00",
@@ -47,8 +47,8 @@
       "validate_links_and_sources": true,
       "update_checkpoint": true,
       "update_work_log": true,
-      "update_status": false,
-      "final_commit": false
+      "update_status": true,
+      "final_commit": true
     },
     "notes": "Legacy source dossiers for Zóna A, Rockový kolotoč and Mladá Garda are research leads only. Active identities and links are rebuilt with new IDs. Exact venue room and any additional performers remain unknown. No production import.",
     "validation": {
@@ -73,7 +73,9 @@
       "source_checks": "All three entities have inline sources. Fresh GitHub read-back parsed every JSON file; entity types, IDs, event date, line-up and venue link passed.",
       "production_import": false,
       "checkpoint_sha": "58e8b3f93e96f1f038539531603cc5924d45ceef",
-      "work_log_sha": "cdd292effe989b7a23c8f3a59101bdc63d5fd4bb"
+      "work_log_sha": "cdd292effe989b7a23c8f3a59101bdc63d5fd4bb",
+      "status_sha": "6e569365dcd4ab1762d2cb07ea918c4a5e0fb069",
+      "final_readback": "All 11 affected JSON/Markdown files freshly read from GitHub. All JSON parsed; band, venue and event IDs/types, event date, all three lineup links, venue link, all indexes, counters, status and checkpoint/work-log entries passed."
     },
     "files": [
       {
@@ -100,80 +102,52 @@
         "path": "json/index/indexe_sk_1987.json",
         "blob_sha": "8c2ffb2730fdea82ababb23b01f6e9dcc575ecde"
       }
-    ]
+    ],
+    "committed_at": "2026-12-05T19:25:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "hnf-concert-network-20261205-01",
-    "completed_at": "2026-12-05T12:45:00+01:00",
+    "transaction_id": "hnf-bratislava-rockovy-kolotac-20261205-02",
+    "completed_at": "2026-12-05T19:25:00+01:00",
     "entity_ids": [
-      "000002",
-      "000003",
       "000004",
       "000005",
-      "000006",
-      "000007",
-      "000008",
-      "000009"
+      "000010"
     ],
     "files": [
       {
-        "path": "json/band/cz/m/000002_masomlejn.json",
-        "blob_sha": "e97eb741fdc05f14253635b5dc4a065ab0f9ee7c"
+        "path": "json/band/sk/z/000004_zona-a.json",
+        "blob_sha": "ffee9108114b9dfed216f09218b89ad833e1005b"
       },
       {
-        "path": "json/band/cz/b/000003_burinky-ii.json",
-        "blob_sha": "3fd5a77adbc401056ff901973ee941127d818806"
+        "path": "json/venue/sk/000005_internat-mlada-garda.json",
+        "blob_sha": "5f8af11fa8085fe9a4836202571f3b5a96e8db8e"
       },
       {
-        "path": "json/venue/cz/000002_palac-kultury.json",
-        "blob_sha": "7eaf93ab5900c42058e9a971c09f92955ba5c230"
+        "path": "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
+        "blob_sha": "b5d77cf09658ebdd40b48fd9ecbc938d658d6461"
       },
       {
-        "path": "json/venue/cz/000003_palac-lucerna-velky-sal.json",
-        "blob_sha": "651b0c9bfc13e82324319729445a51fb87545b9e"
+        "path": "json/index/indexb_sk_z.json",
+        "blob_sha": "beced70431d594cf14702712330566862ba87f7f"
       },
       {
-        "path": "json/venue/cz/000004_klub-zalak.json",
-        "blob_sha": "a140ee3452b7b7262d59c985cc99658a840c046f"
+        "path": "json/index/indexv_sk.json",
+        "blob_sha": "4a37d9a8d4d93b6160b8d0c5a0ba6688a2841068"
       },
       {
-        "path": "json/event/cz/1985/xx/1985-xx-xx_000003_zborna-1985.json",
-        "blob_sha": "548c07810a8b9fa7328fe0354dc37282092f61c5"
-      },
-      {
-        "path": "json/event/cz/1986/10/1986-10-04_000004_10-let-punku.json",
-        "blob_sha": "c46f74ea35a0ae623aee0f2637806fc78afe0465"
-      },
-      {
-        "path": "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json",
-        "blob_sha": "d60d15579edad6fbe21dca0f10b9af16237cba34"
-      },
-      {
-        "path": "json/event/cz/1988/xx/1988-xx-xx_000006_rockfest-1988-tvrde-jadro.json",
-        "blob_sha": "7f50a8c1cfeb795d0900517699250b735f55cea9"
-      },
-      {
-        "path": "json/event/cz/1988/12/1988-12-03_000007_rock-bilance-88.json",
-        "blob_sha": "a83546aa9d32fc2209fb9cbe261622a497c27535"
-      },
-      {
-        "path": "json/event/cz/1988/12/1988-12-11_000008_posledni-koncert-hnf.json",
-        "blob_sha": "4ae6b370035bb45ce6f3816e675f5e9204c3ce7f"
-      },
-      {
-        "path": "json/event/cz/1988/xx/1988-xx-xx_000009_live-brno-musilka.json",
-        "blob_sha": "38d43cc5857728bff665ffe7cafce2bb8651814e"
+        "path": "json/index/indexe_sk_1987.json",
+        "blob_sha": "8c2ffb2730fdea82ababb23b01f6e9dcc575ecde"
       },
       {
         "path": "counters.json",
-        "blob_sha": "b3075017cf3efbac53c4df3d593080284a9fb4da"
+        "blob_sha": "2471017024e11730562734e254760405e6d3f95d"
       },
       {
         "path": "status.json",
-        "blob_sha": "59a61d82fcd0c3fa8c421704e13175575a24c34f"
+        "blob_sha": "6e569365dcd4ab1762d2cb07ea918c4a5e0fb069"
       }
     ],
-    "validation": "Fresh GitHub read-back passed for all created band, venue and event records and indexes. All seven events link to HNF 000001; final show links Masomlejn 000002 and Buřinky II 000003. Venue links resolve. Counters and status match active catalogue. Every entity has inline sources. Production import=false."
+    "validation": "Fresh GitHub read-back passed for all entities, indexes, counters, status, checkpoint and work log. Event 000010 links Zóna A 000004, HNF 000001 and Masomlejn 000002 at venue 000005. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
