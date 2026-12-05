@@ -1,10 +1,10 @@
 {
   "type": "event",
-  "title": "Našrot + M.A.C. OF MAD + Gnu – Belmondo, 17. 11. 1995",
+  "title": "Našrot + M.A.C. OF MAD + Gnu + S.H.I.T. – Belmondo, 17. 11. 1995",
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive_and_contemporary_press",
-  "note": "Oficiální historie Našrotu uvádí listopadové 4 Maniacs Tour a pražský koncert v Belmondu s M.A.C. OF MAD a Gnu u příležitosti vydání alba Cornered Animal. Reflex 46/95 nezávisle uvádí přesné datum velkého koncertu Našrotu v Belmondu: 17. 11. 1995. Z toho vyplývá event 000608.",
+  "note": "Oficiální historie Našrotu uvádí listopadové 4 Maniacs Tour a pražský koncert v Belmondu s M.A.C. OF MAD a Gnu u příležitosti vydání alba Cornered Animal. Reflex 46/95 nezávisle uvádí přesné datum velkého koncertu Našrotu v Belmondu: 17. 11. 1995. Dobový článek Bang! z října 1995 oznamuje tentýž koncert na 17. 11. v Belmondu a výslovně uvádí S.H.I.T. jako předkapelu. Proto je event propojen se všemi čtyřmi kapelami; přesné pořadí dalších kapel není z pramenů patrné.",
   "links": [
     {
       "entity_type": "event",
@@ -56,9 +56,24 @@
         "name",
         "description"
       ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000800",
+      "fields": [
+        "name",
+        "description"
+      ]
     }
   ],
   "negative_findings": [
-    "Ostravská, teplická a plzeňská zastávka 4 Maniacs Tour nejsou zatím samostatně založeny: zdroj uvádí města a některé spoluúčinkující, ale ne přesná data a u části zastávek ani jednoznačné místo."
+    "Ostravská, teplická a plzeňská zastávka 4 Maniacs Tour nejsou zatím samostatně založeny: zdroj uvádí města a některé spoluúčinkující, ale ne přesná data a u části zastávek ani jednoznačné místo.",
+    "Bang! výslovně uvádí S.H.I.T. jako předkapelu; oficiální historie Našrotu uvádí M.A.C. OF MAD a Gnu, ale bez přesného dne. Všechny kapely jsou propojeny s potvrzeným koncertem 17. 11. 1995; pořadí není určeno."
+  ],
+  "sources": [
+    {
+      "url": "https://www.nasrot.cz/tisk/clanek-o-nasrot-v-casopisu-bang-%28rijen-1995/s30n99.aspx",
+      "note": "Bang! 10/1995 oznamuje koncert Našrotu v Belmondu 17. 11. 1995 a S.H.I.T. jako předkapelu."
+    }
   ]
 }
