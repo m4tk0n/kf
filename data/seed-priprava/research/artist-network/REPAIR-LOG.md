@@ -265,3 +265,13 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Legacy ID 000876 a band IDs 000229/000892/000912–000915 zůstávají pouze v archivech předchozího katalogu; do aktivního katalogu se nepřenášejí.
 - Individuální veřejné dotazy eBadatelna/ABS pro šest kapel nepřinesly další jednoznačné jmenné záznamy. Inventář AKR 36, jednotka 1539, je pouze regest bez dne/názvu akce; přímé studium kartonu 208 zůstává otevřené.
 - Žádné entity ani counters zatím změněny; aktivní stav zůstává 47/10/22/0. Produkční import neproveden.
+
+
+## Dokončení transakce svatby Romana Moravce – 2026-12-05
+- Transakce: roman-moravec-obedne-1986-active-network-20261205-26.
+- Založeny profily 000048–000053 a event 000023; aktualizován Brix Bar Band 000039. Venue 000010 zůstává společné s Jankovou svatbou.
+- Band indexy A/E/H/O/S/Z a event index CZ 1986 aktualizovány; každý nový záznam je v příslušném indexu právě jednou.
+- Read-back: všech šest profilů, event, Brix profil, sedm indexů a counters parsují a odpovídají ID/cestám; event má sedm unikátních band_id a osobu Romana Řeřichu bez band_id. Nové profily nemají pole members.
+- Aktivní Git tree po zápisu: 53 band / 10 venue / 23 event / 0 tour; žádné duplicitní ID v rámci typu. Counters rezervovány na 53/10/23/0. Status.json je dosud 47/10/22/0 a čeká na poslední zápis po dokončení dokumentace.
+- Žádná nová venue; ABS AKR 36 jednotka 1539 zůstává oddělenou archivní stopou. Hally Belly jsou potvrzeni Mikšíkovým přípisem; předchozí předběžný závěr byl opraven.
+- Produkční import neproveden.
