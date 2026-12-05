@@ -405,3 +405,16 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 2. Vyřešit rozpor kulturní dům vs. požární zbrojnice pro ročník 1985; venue nezakládat před identifikací.
 3. Prověřit poslední ročník 1986 v havířovské hospodě U Jelena a účast Psích vojáků.
 4. Pokračovat v rozpracované větvi Visací zámek/Bon Pari a ověřit koncert Visacího zámku na letní scéně PKOJF 30. 4. 1988.
+
+## Třanovice 1983–1986: druhý až poslední ročník (2026-12-05)
+
+- Založen profil **Slepé střevo 000666** (Valašské Meziříčí, 1983–1986) podle ČT Bigbít a CzechMusic; doplněny sestavy, krycí názvy Fíkus/Rytmus 84 a kazeta Nečum a tleskej!. Akademická práce potvrzuje jeho účast na druhém třanovickém festivalu 1983. Event 000288 Sboru hudby zůstává oddělen, dokud nebude potvrzeno, zda šlo o stejnou akci.
+- Založen profil **Mňága a Žďorp 000667** (Valašské Meziříčí, od 1987) a propojen jako pozdější kapela bývalých členů Slepého střeva.
+- Založeno venue **000167 – Požární zbrojnice Třanovice** a event **000562 – Undergroundový festival 1985**. Přímá vzpomínka Jiřího Fiedora uvádí požární zbrojnici; Paměť národa a akademická práce používají označení kulturní dům. Zaznamenán rozpor; jako doložený účinkující je uvedena Druhá směna v kovošrotu **000195**, line-up zůstává neúplný.
+- Založeno venue **000168 – Hospoda U Jelena, Havířov** a event **000563 – Undergroundový festival 1986**. Poslední ročník festivalové série zde proběhl podle Jiřího Fiedora a Radomíra Kisse; doložená účast Psích vojáků **000185**.
+- Aktualizovány profily a source dossiers Druhé směny v kovošrotu, Slepého střeva a návazné Mňágy; indexy CZ a counters. Counters: band **667**, venue **168**, event **563**, tour **3**. Produkční import neproveden.
+
+### Další krok
+1. Ověřit, zda event Sboru hudby 000288 ze září 1983 odpovídá druhému festivalovému ročníku, nebo jiné soukromé akci na statku.
+2. Dohledat úplnější line-upy festivalů 1985 a 1986 a přesnou identitu požární zbrojnice/kulturního domu.
+3. V pokračující větvi prověřit koncert Visacího zámku na letní scéně PKOJF 30. 4. 1988 a další doložené koncerty Bon Pari.
