@@ -1934,3 +1934,14 @@ Provést kontrolu úplnosti a vazeb roku **1996** proti oficiální historii, ze
 - Nevyřešené identity zůstávají výslovně otevřené: hradecká kytarová skupina v Hořicích; Mechanický Pomeranč v Brně; P.S. v Oudoleni. Neznámé venue a přesné dny nebyly doplňovány odhadem. Nezjištěny další chybějící doložené akce v rámci oficiální chronologie.
 - Kontrola návaznosti: counters a indexy již obsahují pokračování Našrotu 1997–2000 (eventy 000628–000708); tato období proto nebudou znovu zakládána. Další větev se vrací k neúplným raným rokům **1988–1991**, počínaje ověřením úplnosti prvních koncertů a všech spoluúčinkujících. U každé historické kapely/projektu do 31. 12. 1990 paralelně provádět archivní rešerši ABS podle aktuální metodiky.
 - Counters beze změny: band **868**, venue **195**, event **831**, tour **7**. Produkční import neproveden.
+
+
+## Našrot – doplnění koncertní sítě roku 1990 (2026-12-05)
+
+- Při porovnání oficiální chronologie 1988–1992 s CZ indexem 1990 bylo nalezeno šest chybějících odehraných akcí. Doplněny **000832** Pardubice (duben, undergroundová sešlost; Rozmazané děti potvrzeny, Nátěrová hmota pouze pravděpodobná), **000833** Jihlava (jaro; první doložené vystoupení projektu Jerry & the Alligators), **000834** Hamry u Žďáru (jaro; potvrzena Půlnoc, Šanov/Atomová mihule/Psí vojáci zůstávají nejisté), **000835** Praha–Petynka (říjen; Stalinovy oběti), **000836** Nová Ves u Havlíčkova Brodu (prosinec; Jára a Aligátoři a Gumovej knedlík) a **000837** další Zilvarova undergroundová akce v pardubické hospodě (prosinec; další kapely nepotvrzeny).
+- Založen profil **Jerry & the Alligators 000869**, krátkodobého pub-rockového vedlejšího projektu Našrotu. Alias „Jára a Aligátoři“ je převzat z prosincové chronologie; přesná identita Jerryho a úplná sestava nejsou doloženy. Propojen s eventy 000833 a 000836.
+- Každá akce má samostatný source dossier; aktualizovány index CZ 1990, index kapel CZ/J, profil a source dossier Našrotu, counters a status. Neznámé dny a místa zůstaly nevyplněné. Akce na Knyku na přelomu 1990/1991 a koncert Pod Stalinem zůstávají nevyřešené, protože chronologie sama připouští nejisté zařazení do období.
+- Counters: band **869**, venue **195**, event **837**, tour **7**. Produkční import neproveden.
+
+### Další krok – Našrot 1988–1991
+Prověřit úplnost prvních akcí a sporné lokalizace: Hrádek u Hořic / Hrádek u Nechanic (květen 1988), nejasný koncert v Hořicích na přelomu 1988–1990, Mokrovousy (květen 1989), a akce Knyk / Pod Stalinem na přelomu 1990–1991. Poté rozvinout zahraniční koncerty 1991 v Rakousku (Vöcklabruck a Vídeň) a jejich line-upy/venues. Neopakovat již zapsané koncerty.
