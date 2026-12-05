@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "state": "idle",
-  "transaction": null,
+  "state": "prepared",
+  "transaction": {
+    "transaction_id": "hnf-band-000001-20261205-01",
+    "prepared_at": "2026-12-05T11:32:00+01:00",
+    "operation": "create_band_profile",
+    "entity_type": "band",
+    "reserved_ids": [
+      "000001"
+    ],
+    "entity_files": [
+      "json/band/cz/h/000001_hnf.json"
+    ],
+    "index_files": [
+      "json/index/indexb_cz_h.json"
+    ],
+    "counter_file": "counters.json",
+    "expected_links": [],
+    "checklist": {
+      "reserve_counter": false,
+      "create_entity": false,
+      "update_index": false,
+      "read_back_entity": false,
+      "read_back_index": false,
+      "validate_sources": false,
+      "update_status": false,
+      "update_checkpoint": false,
+      "final_commit": false
+    },
+    "notes": "Rebuilt staging catalogue: historical ID 000175 remains only in preserved legacy source dossiers; current band sequence was reset to 0 and no current band profile/index exists. New active catalogue ID is 000001."
+  },
   "last_completed": {
     "transaction_id": null,
     "completed_at": null,
