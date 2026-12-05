@@ -1,69 +1,86 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
-    "prepared_at": "2026-12-05T14:55:00+01:00",
-    "operation": "create_orchestr_bissext_first_javornice_and_final_performances",
+    "transaction_id": "iq60-tranovice-letorocky-10-edges-20261205-67-39",
+    "prepared_at": "2026-12-05T19:00:00+01:00",
+    "operation": "create_iq60_tranovice_and_letorocky_network_10_edges",
     "entity_types": [
+      "band",
       "event"
     ],
     "reserved_ids": {
-      "band": [],
+      "band": [
+        "000061",
+        "000062",
+        "000063",
+        "000064",
+        "000065",
+        "000066",
+        "000067"
+      ],
       "venue": [],
       "event": [
-        "000035",
-        "000036",
-        "000037"
+        "000038",
+        "000039"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/event/cz/1980/12/1980-12-xx_000035_prvni-vystoupeni-e-ucho.json",
-      "json/event/cz/1984/01/1984-01-xx_000036_javornice-undergroundova-akce.json",
-      "json/event/cz/1990/06/1990-06-13_000037_posledni-koncert-orchestru-bissext.json"
+      "json/band/cz/i/000061_iq-60.json",
+      "json/band/cz/b/000062_brachyblast.json",
+      "json/band/cz/p/000063_pbk-blues.json",
+      "json/band/cz/p/000064_pbk-i.json",
+      "json/band/cz/d/000065_druha-smena-kovosrotu.json",
+      "json/band/cz/k/000066_krach.json",
+      "json/band/cz/t/000067_trirychlostni-pepicek.json",
+      "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
+      "json/event/cz/1982/12/1982-12-xx_000039_letorocky.json"
     ],
-    "modified_files": [
-      "json/band/cz/o/000054_orchestr-bissext.json",
-      "json/event/cz/1988/xx/1988-xx-xx_000002_chromekuv-koncert-na-parniku.json",
-      "json/venue/cz/000015_baracnicka-rychta.json"
-    ],
+    "modified_files": [],
     "index_files": [
-      "json/index/indexe_cz_1980.json",
-      "json/index/indexe_cz_1984.json",
-      "json/index/indexe_cz_1990.json"
+      "json/index/indexb_cz_b.json",
+      "json/index/indexb_cz_d.json",
+      "json/index/indexb_cz_i.json",
+      "json/index/indexb_cz_k.json",
+      "json/index/indexb_cz_p.json",
+      "json/index/indexb_cz_t.json",
+      "json/index/indexe_cz_1982.json",
+      "json/index/indexe_cz_1987.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Orchestr Bissext identity 000054 (É Ucho Debil Accord Band until 1986) -> first public performance at Velichov u Žatce before Christmas 1980 (event 000035).",
-      "Orchestr Bissext identity 000054 -> January 1984 performance in Javornice u Rychnova (event 000036).",
-      "Orchestr Bissext identity 000054 -> last concert 13 June 1990 at Baráčnická rychta, Louny, venue 000015 (event 000037).",
-      "USTR photo caption places Orchestr Bissext on Parník Vokna, Prague 1988; possible match with Chromek event 000002 remains unresolved and is not merged into its lineup."
+      "1987-10-xx Třanovice musical showcase -> PbK I 000064",
+      "1987-10-xx Třanovice musical showcase -> Adolf Morgenstern 000038",
+      "1987-10-xx Třanovice musical showcase -> Radegast 000021",
+      "1987-10-xx Třanovice musical showcase -> PBK Blues 000063",
+      "1987-10-xx Třanovice musical showcase -> IQ:60 000061",
+      "1987-10-xx Třanovice musical showcase -> Brachyblast 000062",
+      "1987-10-xx Třanovice musical showcase -> Druhá směna kovošrotu 000065 (later name 'Hele, nemáš nějaký drobný?')",
+      "1982-12-xx Létorocky, Žilina/VŠD -> IQ:60 000061",
+      "1982-12-xx Létorocky, Žilina/VŠD -> Krach 000066",
+      "1982-12-xx Létorocky, Žilina/VŠD -> Třírychlostní Pepíček 000067"
     ],
     "checklist": {
-      "audit_previous_recovered_transaction": true,
-      "audit_active_counts_and_indexes": true,
-      "verify_reserved_ids_and_paths": true,
-      "research_sources_checked": true,
-      "update_orchestr_profile": true,
-      "create_baracnicka_venue": true,
-      "create_velichov_event": true,
-      "create_javornice_event": true,
-      "create_louny_final_event": true,
-      "annotate_possible_parnik_match": true,
-      "update_indexes": true,
-      "reserve_counters": true,
-      "validate_json_and_links": true,
-      "update_checkpoint_and_work_log": true,
+      "audit_previous_transaction": true,
+      "audit_global_filename_id_collisions": true,
+      "audit_relevant_indexes": true,
+      "verify_sources": true,
+      "reserve_band_ids": true,
+      "reserve_event_ids": true,
+      "create_seven_band_profiles": true,
+      "create_two_events": true,
+      "update_band_indexes": true,
+      "create_event_indexes": true,
+      "validate_all_links": true,
+      "validate_json_and_paths": true,
+      "update_checkpoint_and_worklog": true,
       "update_status_last": true,
       "final_read_back": true,
       "final_commit": true
     },
-    "notes": "Completed after recovering the prior Mrtvý miminka collision transaction. Orchestr Bissext profile 000054 expanded; Baráčnická rychta 000015 and event 000002's unresolved Parník Vokna source note preserved. New events: 000035 Velichov 1980, 000036 Javornice 1984, 000037 last concert in Louny 1990. Retired IDs 000029–000031 remain unused. Production import=false.",
-    "production_import": false,
-    "completed_at": "2026-12-05T14:57:00+01:00",
-    "validation": "Final read-back passed. Events 000035–000037 parse and link to Orchestr Bissext identity 000054; event 000037 links venue 000015. Indexes CZ 1980, 1984 and 1990 contain each new event path exactly once and no duplicate IDs. Active Git tree: 60 bands, 15 venues, 34 events, 0 tours; counters high-water 60/15/37/0 and status counts 60/15/34/0. Work log contains last five steps 47–51. No duplicate active IDs. Production import=false."
+    "notes": "Ten documented graph edges: seven performers at the Třanovice showcase and three performers at Létorocky 1982. Třanovice year 1987 inferred from the contemporary report context and CT Bigbít's post-1987 IQ:60 concert history; report itself says early October but does not print the year. Třanovice venue kept unlinked because only 'local cultural house' is identified. Druhá směna kovošrotu is not conflated with Hradec's separately documented Hudební hluch/Druhá směna v kovošrotu. production_import=false."
   },
   "last_completed": {
     "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
@@ -141,97 +158,78 @@
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
-    "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
-    "completed_at": "2026-12-05T14:43:00+01:00",
+    "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
+    "completed_at": "2026-12-05T14:57:00+01:00",
     "entity_ids": [
-      "000056",
-      "000012",
-      "000013",
-      "000014",
-      "000025",
-      "000026",
-      "000027",
-      "000028"
+      "000035",
+      "000036",
+      "000037",
+      "000015",
+      "000054"
     ],
     "files": [
       {
-        "path": "json/band/cz/s/000056_sanov-1.json",
-        "blob_sha": "6cee7a20025b400c3d59ebafb6e64145be5e28fe"
+        "path": "json/band/cz/o/000054_orchestr-bissext.json",
+        "blob_sha": "9c325d7b883621d6c933daf6a57dadeacd1718f5"
       },
       {
-        "path": "json/band/cz/m/000055_mch-band.json",
-        "blob_sha": "8d47e4bad9ebe0b2d3aec8291e534688d2e80421"
+        "path": "json/venue/cz/000015_baracnicka-rychta.json",
+        "blob_sha": "e2041b724efe36cca037d35dc7721214a4b4de23"
       },
       {
-        "path": "json/venue/cz/000012_kulturni-stredisko-opatov.json",
-        "blob_sha": "b290d87d2e5cef1ff8478f8cf93a3fa2e4c96688"
+        "path": "json/event/cz/1988/xx/1988-xx-xx_000002_chromekuv-koncert-na-parniku.json",
+        "blob_sha": "39a95efe01cfed2c100e802a99b584ceadc615aa"
       },
       {
-        "path": "json/venue/pl/000013_sal-vysoke-skoly-umeleckoprumyslove.json",
-        "blob_sha": "13a43347e7d4c209d64fa6c22c8564c349d417aa"
+        "path": "json/event/cz/1980/12/1980-12-xx_000035_prvni-vystoupeni-e-ucho.json",
+        "blob_sha": "9d3c3ea1aac4bb2ee6a7c3289b07a9a174de9f9c"
       },
       {
-        "path": "json/venue/dk/000014_den-gra-hal.json",
-        "blob_sha": "b97e8ebdbe41a8fb0841b82465bc75d18bb939c9"
+        "path": "json/event/cz/1984/01/1984-01-xx_000036_javornice-undergroundova-akce.json",
+        "blob_sha": "3d3af44a9108673b1527c61b84b759aba7444744"
       },
       {
-        "path": "json/event/cz/1985/09/1985-09-13_000025_premiera-gorleben.json",
-        "blob_sha": "7b05e6438f2ea15c529d9495e7ad79f7e23f4f3b"
+        "path": "json/event/cz/1990/06/1990-06-13_000037_posledni-koncert-orchestru-bissext.json",
+        "blob_sha": "0a5b9762b4a806ebbec488aa6782292a3b461589"
       },
       {
-        "path": "json/event/sk/1986/12/1986-12-06_000026_derniere-gorleben.json",
-        "blob_sha": "2d3daa94c93d71721cec9996248ac2cdbfd3616d"
+        "path": "json/index/indexe_cz_1980.json",
+        "blob_sha": "3caed9eb6bc48f2a8339eaec39422cabd753fdde"
       },
       {
-        "path": "json/event/pl/1989/11/1989-11-05_000027_festival-nezavisle-kultury.json",
-        "blob_sha": "d442bb4050b408fec2bcb4550897196ba59a94d0"
+        "path": "json/index/indexe_cz_1984.json",
+        "blob_sha": "ad752933075d94be396316c19ab11ec2bc0b04d5"
       },
       {
-        "path": "json/event/dk/1989/12/1989-12-02_000028_permutant-89.json",
-        "blob_sha": "878d8fe9eae543bb6966fc6186c43b5bca23bcaa"
-      },
-      {
-        "path": "json/index/indexb_cz_s.json",
-        "blob_sha": "bbc942405f9ac40287664a226d10979d867bfbac"
-      },
-      {
-        "path": "json/index/indexv_cz.json",
-        "blob_sha": "09bf527d34381d0afc2d4cf85cb191b45cfc2919"
-      },
-      {
-        "path": "json/index/indexv_pl.json",
-        "blob_sha": "5e1bcf17b49c46de63628f861f4e9cbc426e99d8"
-      },
-      {
-        "path": "json/index/indexv_dk.json",
-        "blob_sha": "7c8f7ea76327661108d4e02a8397428371d99a3c"
-      },
-      {
-        "path": "json/index/indexe_cz_1985.json",
-        "blob_sha": "baab69ff497095c81a1993f355e330ea5fe17895"
-      },
-      {
-        "path": "json/index/indexe_sk_1986.json",
-        "blob_sha": "7fd3f5c76b90b7ab44f1c475c129672ce79383d1"
-      },
-      {
-        "path": "json/index/indexe_pl_1989.json",
-        "blob_sha": "88fc11edab22322157bfe8e346b3e1aa70740da1"
-      },
-      {
-        "path": "json/index/indexe_dk_1989.json",
-        "blob_sha": "fb4271acd79413e152f721f0b5e198b42562f662"
+        "path": "json/index/indexe_cz_1990.json",
+        "blob_sha": "304a54a077b1df48946f14c7f0b9638bc7e256cc"
       },
       {
         "path": "counters.json",
-        "blob_sha": "82f96e122d1f978053b4ffe124455fe2906aa72b"
+        "blob_sha": "c1a5747b67b7e2c5d21bd28ada4d02b1d301105d"
       },
       {
         "path": "status.json",
-        "blob_sha": "0e3c7c51036369c2a9ac37d549f3e0fc140e64fa"
+        "blob_sha": "23fe1519f1282b643100e3ca2a609369a8b20951"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "64d9935070124fd74ebab574be35b088752bdb19"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "bd9139eb3925d58e5365f204526b2b498be79be5"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "71fb9aa36cb2d1138dd157e3f8966b9f0e052dd3"
+      },
+      {
+        "path": "research/artist-network/orchestr-bissext-network.md",
+        "blob_sha": "db2f9b8ecd583a77a29c2ce6732aa12ec842c34c"
       }
     ],
-    "validation": "56/14/28/0; counters/status agree; no duplicate IDs; all new indexes and links verified; production import=false."
+    "validation": "60/15/34/0 active; counters high-water 60/15/37/0; no duplicate IDs; production import=false."
   },
   "external_writes_observed": [
     {
