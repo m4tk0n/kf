@@ -434,3 +434,8 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 
 - Stejný program Junior klubu doplnil ještě dvě samostatná vystoupení Bon Pari **27. 4. 1984 v 17:00 (event 000569, 160 návštěvníků)** a **20:00 (event 000570, 230 návštěvníků)**. Obě akce jsou v venue 000071.
 - Profil Bon Pari 000612, source dossier a index CZ 1984 aktualizovány. Counters nyní band **667**, venue **168**, event **570**, tour **3**. Produkční import neproveden.
+## Visací zámek – letní scéna PKOJF (2026-12-05)
+
+- Z oficiálního webu Visacího zámku ověřeno, že živý záznam **Julda Fulda** byl nahrán **30. 4. 1988 na letní scéně PKOJF**. Založen event **000571** s Visacím zámkem 000178.
+- Založeno venue **000169 – Letní scéna Výstaviště** s aliasem Letní scéna PKOJF. Přesná poloha uvnitř areálu není doložena; místo je odlišeno od sportovní haly Výstaviště 000125.
+- Existující event MCH Bandu **000191** z 22. 8. 1989, dosud s venue_id null a názvem Letní scéna Výstaviště, byl propojen s venue 000169. Aktualizovány profily, source dossiers, indexy CZ a counters: band **667**, venue **169**, event **571**, tour **3**. Produkční import neproveden.
