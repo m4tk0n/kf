@@ -359,3 +359,15 @@ Pokračovat v otevřené větvi CHVM: dohledat samostatné Večery Jazzovej sekc
 1. Ověřit, zda neurčený záznam *Live Bratislava* z roku 1985 v Mlynskej doline a živé části alba *Úteky od živých* představují další samostatné koncerty; bez přesného dne zatím neduplikovat.
 2. Projít CHVM mimo Primaf: koncert Kino Hviezda 14. 6. 1984, vystoupení v Unic Clube v Mlynskej doline (1985) a koncert na Mladé Gardě (1988), včetně rozlišení skutečně vystupujících od avizovaných hostů.
 3. Poté otevřít uživatelem určenou další větev kapel: **Mrtvá miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Před založením každé identity prověřit existující profily, aliasy, koncerty a propojení.
+
+
+## CHVM – koncerty mimo Primaf: Trenčín, Mlynská dolina a Mladá Garda (2026-12-05)
+
+- Založen event **000555 – CHVM – koncert v kině Hviezda**, **14. 6. 1984**, Trenčín. Encyklopedie uvádí živou nahrávku *Live Trenčín* pořízenou v kině Hviezda. Místo je nyní vedeno jako venue **000165 Kino Hviezda**, historická budova na Kniežaťa Pribinu 197/3. Akce není bez důkazu slučována s ročníkem THFM 1984 (event 000549).
+- Založeno venue **000164 Unic Club**, Bratislava, Mlynská dolina, a event **000556 – CHVM – koncert v Unic Clubu**, rok 1985 (den neznámý). Přímá vzpomínka CHVM uvádí 27 skladeb a první použití saxofonu v kapele. Univerzita Komenského potvrzuje, že dnešní Unique Club navazuje na historický klub Unic v internátu Ľ. Štúra. **Unic Club není U-Club**: U-Club 000105 je bývalý protiatomový bunkr pod Bratislavským hradem.
+- Založen event **000557 – CHVM – koncert na Mladé Gardě**, rok 1988, venue **000128**. Přímý archiv CHVM potvrzuje, že koncert proběhl; Masomlejn měl být předkapelou, ale kvůli sněhové kalamitě nedorazil, a proto není v line-upu jako vystupující. Přesný den není znám. Archiv Zóny A eviduje 23. 4. 1988 na Mladé Gardě jiný program (Tři sestry, Visací zámek, Masomlejn); bez přímého důkazu nebyl tento koncert sloučen s CHVM akcí.
+- Aktualizovány profily CHVM **000659**, venue index SK, event indexy 1984/1985/1988, source dossiers a čítače. Counters: band **661**, venue **165**, event **557**, tour **3**. Produkční import neproveden.
+- Zdroje: https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=53 ; https://www.chvm.sk/chvm-rarity/ ; https://www.hviezda.eu/o-nas/historia-hviezdy/ ; https://www.pamiatky.sk/en/aktuality/detail?cHash=403c6c8b2e5c9efecb9bb4addd4a2fe0&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1096 ; https://fns.uniba.sk/en/study/bachelor-studies/bachelor-study-programmes/study-programmes-in-english/practical-information/entertainment/ ; https://www.zonaa.sk/koncerty.html .
+
+### Další větev podle pokynu uživatele
+Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Nejdříve ověřit jejich stávající identity a indexy; poté dohledat historické koncerty, společné line-upy, festivaly a místa. Nezakládat duplicitní profily ani spojení bez dokladu.
