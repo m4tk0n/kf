@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "VŠ klub 011 – Strahov",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2671-v3s/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "historical_reference",
+  "note": "ČT Bigbít identifikuje klub 011 jako vysokoškolský klub na Strahovských kolejích a uvádí zde první koncert pražské punkové skupiny V3S v první polovině roku 1984. Přesná budova ani uliční adresa nejsou uvedeny. Nezaměňovat s klubem 007 Strahov.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000209",
+      "fields": [
+        "name",
+        "full_name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000897",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
