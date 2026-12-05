@@ -1,10 +1,10 @@
 {
   "type": "band",
-  "title": "Našrot – JAM ’96 a koncertní historie 1992–1996",
+  "title": "Našrot – koncertní historie 1992–1996 a U Zoufalců 1993",
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive",
-  "note": "Oficiální historie Našrotu potvrzuje vystoupení na festivalu JAM ’96 v Praze v červnu 1996 společně s Ministry, Bad Religion, Frankem Blackem, The Jesus Lizard, Godflesh a Slut. Retrospektiva pořadatelů JAM’26 doplňuje termín 20.–21. 6. 1996 a účast Rán těla.",
+  "note": "Oficiální historie Našrotu potvrzuje vystoupení na festivalu JAM ’96 v Praze v červnu 1996 společně s Ministry, Bad Religion, Frankem Blackem, The Jesus Lizard, Godflesh a Slut. Retrospektiva pořadatelů JAM’26 doplňuje termín 20.–21. 6. 1996 a účast Rán těla. Oficiální chronologie dále dokládá tři koncertní uzly v U Zoufalců: leden 1993 (premiéra skladby „Let's Go To The Show“, event 000603), únor 1993 (undergroundový festival, event 000604; další kapely pouze nejisté) a červen 1993 (poslední koncert Našrotu v klubu s Gnu, event 000605). Červnovou akci nezávisle podpírá popisek archivní fotografie Petra Hrabalika na Paměti národa.",
   "links": [
     {
       "entity_type": "band",
@@ -25,9 +25,41 @@
         "venue_id",
         "lineup"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000603",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000604",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000605",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
     }
   ],
   "negative_findings": [
-    "Přesný den vystoupení Našrot v rámci dvoudenního festivalu není z oficiální historie kapely zřejmý; setlist.fm uvádí 20. 6. 1996."
+    "Přesný den vystoupení Našrot v rámci dvoudenního festivalu není z oficiální historie kapely zřejmý; setlist.fm uvádí 20. 6. 1996.",
+    "Lednová účast Gnu je v oficiální historii označena pouze jako možná; potvrzená účast Gnu je až u posledního koncertu v červnu 1993.",
+    "U únorového undergroundového festivalu nejsou uvedeni další potvrzení účinkující ani přesný den."
   ]
 }
