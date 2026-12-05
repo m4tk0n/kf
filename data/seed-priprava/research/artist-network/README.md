@@ -290,3 +290,23 @@ Archiv Jazzklubu 1983–1987 je projitý; neopakovat jeho základní přepis. Po
 
 ### Další přesné pokračování
 Dohledat jednotlivá data dvou koncertů FJT v Redutě (1981), ověřit dvě položky Jazz Praha 84 (Lucerna) – zda jde o dva samostatné koncerty nebo duplicitní zápis – a doplnit přesná data/místa Jazzových setkání Olomouc 1984 a Olomouckého kulturního léta 1990. Poté pokračovat koncertní chronologií FJT a WSS přes kluby, vernisáže a další kapely z programu Olomouckých jazzových dnů 1972. Neopakovat již zapsané akce.
+
+
+## Chór vážskych muzikantov (CHVM) – historická větev (2026-12-05)
+
+- Založen profil **CHVM 000659** (Trenčín, 1980) včetně historických názvů The We, Yellow Dodo and Company a WECO. Oficiální historie uvádí vznik v září 1980; první velký koncert se uskutečnil v listopadu 1981 na Gympelrocku pod názvem Yellow Dodo and Company. Název CHVM se ustálil na začátku roku 1983.
+- Opraveny nepřesnosti v dodaném podkladu: rané jádro tvořili Julo Berith, Ľuboš Dzúrik, Rasťo Dobranský a Miro Puna; Ľuboš začínal na bicí a přešel na baskytaru. Julo Berith byl kytarista, nikoli Miroslav Dzúrik; tvrzení o Miroslavu Dzúrikovi jako zakládajícím bratrovi nebylo potvrzeno. Ivan Drgoň a Roman Olžbut vstoupili do sestavy při obnovení CHVM v roce 1983. Dechy a další nástroje přibyly od roku 1985.
+- Založeny částečné profily **Dr. Faust 000660** (alias Faust – rozdíl názvu mezi retrospektivou a fórem zatím nevyřešen) a **Tritol 000661**, obě kapely doložené na Gympelrocku 1981.
+- Založen event **000546 – Gympelrock**, listopad 1981, Trenčín. Doložené účinkující: Yellow Dodo and Company/CHVM, Dr. Faust a Tritol. Venue zůstává null: pramen uvádí tělocvičnu III. ZDŠ, ale její konkrétní identita a adresa nebyly bezpečně ověřeny.
+- Založen event **000547 – Koncert CHVM + Bez ladu a skladu + E**, 17. 3. 1986, Mladá Garda, Bratislava (venue 000128). Přesné datum a line-up potvrzuje rozhovor s Ľubošem Dzúrikem; další zdroje nezávisle potvrzují jaro 1986 a stejné účinkující.
+- Důležitá síťová vazba: CHVM pozvalo Bez ladu a skladu do Bratislavy; na koncertě byla Lenka Zogatová a skupina E. Vystoupení významně pomohlo rozjezdu koncertní kariéry BLAS a vedlo k jejich pozvání na Rockfest 1986. Rockfest 1986 je však samostatná akce BLAS a zatím není připojován CHVM bez přímého dokladu.
+- Zdroje: oficiální historie CHVM, oficiální fórum CHVM, rozhovory v .týždeň a Denníku N, GREGI.NET, KKC Hviezda, Pohoda a Rockboard.
+- Counters: band **661**, venue **162**, event **547**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Projít účast CHVM na Trenčianském hudebním festivalu mladých (THFM) v letech 1983, 1984 a 1985; odlišit kvalifikační kola a finále, zjistit konkrétní data a místa. Ľuboš Dzúrik potvrzuje účast ve všech třech ročnících a popisuje kvalifikace v kině Hviezda a finále v amfiteátru Trenčínského hradu.
+2. Dohledat jednotlivé Večery Jazzovej sekcie v klubu Primaf v Bratislavě 1983–1985. Nezaměňovat zkoušku/nahrávku „Skúška Primaf 1985“ za koncert.
+3. Prověřit březnový koncert 1986 v Mladé Gardě (již zapsán jako 000547) a návazné vazby BLAS–E–Lenka Zogatová; neopakovat jeho zápis.
+4. Dohledat, zda CHVM skutečně vystoupilo na Rocklete 1988 (projekt výběru a studiové nahrávky; neplést s živým koncertem), a ověřit přesné datum/venue Rockfestu Praha v dubnu 1989.
+5. Rozpracovat koncert s Plastic People of the Universe v roce 1997 a akci **20 rokov CHVM** z roku 1998. U akce 1998 doložit přesné datum, venue a rozlišit skutečně vystupující od pouhého zmínění v retrospektivě.
+6. Projít další trenčínské kapely a vazby z line-upu 1998: A.B. Normal, Ajhľa, D.K.P., Home Made, Šmox, Bez ladu a skladu, Tritol, Captain Slice, Pocta Ivanovi, Karpatské chrbáty, No More Heroes a Väzenské gule. Nezakládat duplicitní identity; před každým profilem ověřit indexy.
