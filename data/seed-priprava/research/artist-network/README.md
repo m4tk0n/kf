@@ -2477,3 +2477,19 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 1. Pokračovat po dalších HNF koncertech roku 1987: ověřit stopy pro Brno, Prahu, Jihlavu a Znojmo z dobových fanzinů, plakátů, archivních fotografií a svědectví. Nepřebírat města jako automatické zastávky turné bez konkrétního dokladu.
 2. Chronologicky doplnit HNF v Jihlavě a okolí 1985–1986; zvlášť rozlišovat pořadatelské akce členů od jejich skutečných vystoupení.
 3. Rekonstruovat line-upy Rockfestů 1987 a 1988, kde je HNF potvrzeno, ale další kapely je nutné ověřit jednotlivě.
+
+
+## Rockfest 1987 – doplnění laureátů (2026-12-05)
+
+- Upřesněno datum existujícího eventu **Rockfest 1987 000005** na třídenní pražské finále **24.–26. 4. 1987**, místo zůstává Palác kultury 000002. Datum potvrzuje městská publikace SOAPRAHA.
+- ČT Art v retrospektivě o Rockfestech uvádí jako laureáty druhého ročníku 1987 sedm skupin: **Z kopce**, **Buty**, **Laura a její tygři**, **Titanic**, **Betula Pendula**, **Hudba Praha** a **Precedens**. Přímé svědectví Pavla Štěpána potvrzuje také HNF. Do eventu bylo připojeno těchto osm ověřených účastí; pořadí ani konkrétní festivalové dny jednotlivých kapel nejsou známy.
+- Založeno pět profilů: **Buty 000014**, **Titanic 000015**, **Betula Pendula 000016**, **Hudba Praha 000017** a **Precedens 000018**. Každý profil obsahuje historii od počátků, vývoj sestavy v popisu, diskografii a vlastní zdroje.
+- Event soubor byl přejmenován na 1987-04-24_000005_rockfest-1987.json a indexe_cz_1987.json aktualizován. Rozšířeny indexy bandů b, h a p a vytvořen indexb_cz_t.json. Fotogalerie Punk.cz zmiňuje další skupiny (FPB, Majklův strýček, Modrý tanky, Radegast, Zóna A), ale popisky samy o sobě neprokazují, že šlo o vystupující; zatím zůstávají pouze rešeršními stopami.
+- Aktivní čítače: **band 000018, venue 000007, event 000012, tour 000000**. Produkční import neproveden.
+- Zdroje: https://soapraha.gov.cz/files/publikace/1902.pdf#page=38 ; https://art.ceskatelevize.cz/360/normalizacni-hudebni-festivaly-vykladni-skrin-i-drobny-hrebik-do-rakve-rezimu-wjFu9 ; https://www.pametnaroda.cz/cs/stepan-pavel-20170216-0 ; profily a diskografie nových kapel mají další zdroje inline.
+
+### Další přesné pokračování
+
+1. Rekonstruovat **Rockfest 1988 – Tvrdé jádro** z dobových programů, reportáží a fanzinů; oddělit účastníky jednotlivých scén a dnů.
+2. Prověřit další koncerty HNF v roce 1987 v Brně, Jihlavě, Praze a Znojmě pouze podle konkrétních dokladů.
+3. Pokračovat chronologicky koncerty HNF v Jihlavě a okolí 1985–1986 a rozlišovat pořadatelské akce od skutečných vystoupení.
