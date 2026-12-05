@@ -1,0 +1,34 @@
+{
+  "type": "venue",
+  "title": "Sokolovna Blatná – dějiště Punkce 1990",
+  "url": "https://www.punk.cz/index.asp?menu=623&record=17697",
+  "domain": "punk.cz",
+  "reliability": "primary_oral_history",
+  "note": "Honza Raus ze Z ničeho nic vzpomíná, že jedna z prvních větších polistopadových akcí Punkce se konala asi v srpnu 1990 v Sokolovně Blatná. Adresu Kalinovo náměstí 580 potvrzují další zdroje; sokolovna byla postavena v letech 1931–1933.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000175",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000582",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den Punkce 1990 není v rozhovoru uveden; datum zůstává na úrovni měsíce srpna."
+  ]
+}
