@@ -2254,3 +2254,16 @@ Dohledat samostatné line-upy a případné přesnější termíny pro Dubčany 
 
 ### Další pokračování
 Navázat na poslední Chromkovu větev: dohledat samostatné line-upy a přesnější termíny pro Dubčany 1986, U Potoka v Mariánském údolí 1987, Na Pile a U Kaple v Olomouci 1988–1989. Prověřit druhý koncert na parníku v roce 1988 a zachovat odlišení od eventu 000881 (1987) a punkového parníku 000878 (1985). F.P.B. větev lze dále rozšířit o přesné koncerty na Strahově, pokud se najdou datované programy.
+
+
+## Další Chromkovy akce – Dubčany, U Potoka a Na Pile (2026-12-05)
+
+- **Event 000882 – Dubčany, 1986**: tajná hudební akce pořádaná Jaroslavem Chromkem potvrzena Pamětí národa a Musicbase. Přesný den, venue a line-up nejsou známy; záznam proto zůstává bez venue a účinkujících.
+- Založeno venue **000203 – Hospoda U Potoka**, Mariánské údolí, Hlubočky. Musicbase uvádí variantu „U Potkana“, Paměť národa „U Potoka“; pravděpodobně jde o překlep. **Event 000883** zachycuje Chromkovu akci v hospodě v roce 1987, bez doloženého line-upu.
+- Založeno venue **000202 – Hospoda Na Pile**, Olomouc, bez adresy. **Event 000884** zachycuje koncert v roce 1988; Musicbase uvádí Moderní dobu **000562**, Játro U **000918** a Alexej Pancerfaust **000919**. Fotografie Paměti národa potvrzuje Alexeje Pancerfausta na Na Pile. Současná restaurace Na Pile na Pavlovické ulici není bez dalšího pramene považována za totožnou historickou provozovnu.
+- Založeny profily **000918 Játro U** a **000919 Alexej Pancerfaust**; sestavy a další koncertní historie zatím nejsou doloženy.
+- Akce v hospodě U Kaple v Olomouci (1988/1989) zůstává v rešerši bez samostatného eventu, dokud nebude jasněji přiřazen rok a line-up. Nezaměňovat s hospodou U Kapličky v Řepčíně ani s jinými podniky U Kaple.
+- Counters: **band 919, venue 203, event 892, tour 7**. Vyšší event counter 892 zachován podle paralelně doplněné sítě. Produkční import neproveden.
+
+### Další pokračování
+Prověřit line-upy a přesnější data pro U Kaple (1988–1989), Na Hrádku v Praze a Dubčany. Ověřit, zda „U Potkana“ v Musicbase je pouze překlep, a hledat další koncertní vazby Játro U a Alexeje Pancerfausta.
