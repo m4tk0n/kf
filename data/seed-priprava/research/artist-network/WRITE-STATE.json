@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "jankova-svatba-obedne-1986-active-network-20261205-25",
     "prepared_at": "2026-12-05",
@@ -95,131 +95,150 @@
       "update_work_log": true,
       "update_repair_log": true,
       "validate_all_json_and_links": true,
-      "update_status_last": false,
-      "final_read_back": false,
-      "final_commit": false
+      "update_status_last": true,
+      "final_read_back": true,
+      "final_commit": true
     },
     "notes": "Prepared transaction only. No entity write has occurred yet. Adolf Morgenstern profile is created for the documented Dolní Kounice group, but its event-lineup link remains null until identity is resolved. Františkův odpočinek and Hudba pod psa are source-only partial profiles, not confirmed lineup links. Venue address and GPS remain null; no invented times or billing order.",
-    "validation": "Read-back validation passed for all ten band JSON profiles (IDs 000038–000047), venue 000010, event 000022, eight Czech band indexes A/B/F/H/N/P/S/Z, Czech venue index, Czech 1986 event index, counters, research note, checkpoint, work log and repair log. Every band profile has matching identity_id, description and source list; no members field. Event 000022 has nine lineup entries; eight band_id references resolve to existing active profiles, Adolf Morgenstern remains deliberately unlinked. No duplicate IDs in updated indexes. Czech venue index has six items and Slovak venue index four, matching total venue counter 10. Counters are 47/10/22/0. Status update is intentionally pending as the final data-file write. Production import=false."
+    "validation": "Final read-back passed after status.json was written last. Ten band profiles 000038–000047 parse and have matching identity_id, descriptions and sources; no members field. Venue 000010 and event 000022 parse. Event has nine performers, eight resolved active band links and one deliberately unlinked Adolf Morgenstern identity. Band indexes A/B/F/H/N/P/S/Z have no duplicate IDs; CZ venue index has 6 and SK index 4 (10 total); CZ 1986 event index contains 000022. Counters and status both 47/10/22/0. Work log contains only steps 35–39. Checkpoint, dossier and repair log read back. No duplicate IDs or paths; production_import=false.",
+    "completed_at": "2026-12-05"
   },
   "last_completed": {
-    "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
+    "transaction_id": "jankova-svatba-obedne-1986-active-network-20261205-25",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000030",
-      "000031",
-      "000032",
-      "000033",
-      "000034",
-      "000035",
-      "000036",
-      "000037",
-      "000020",
-      "000021"
+      "000038",
+      "000039",
+      "000040",
+      "000041",
+      "000042",
+      "000043",
+      "000044",
+      "000045",
+      "000046",
+      "000047",
+      "000010",
+      "000022"
     ],
     "files": [
       {
-        "path": "json/band/cz/g/000030_gumovej-knedlik.json",
-        "blob_sha": "a66122f3681f11a03ddb371fb8e0631fac4db922"
+        "path": "json/band/cz/a/000038_adolf-morgenstern.json",
+        "blob_sha": "d4b951c1b69ef04f81d86b13422b76d0dfcf07f6"
       },
       {
-        "path": "json/band/cz/h/000031_hudebni-hluch.json",
-        "blob_sha": "de526f37cd9d91ee143df3d92ffcc23acc770ee6"
+        "path": "json/band/cz/b/000039_brix-bar-band.json",
+        "blob_sha": "3df0459a017b58370075f4bcd332e0e121a251f1"
       },
       {
-        "path": "json/band/cz/k/000032_kmitaci-adapter.json",
-        "blob_sha": "a5556ff51978518476280a4a99957364b5199ea5"
+        "path": "json/band/cz/f/000040_frantiskuv-odpocinek.json",
+        "blob_sha": "3747b32bce0cdd0a71690fd7c07b46630181fe08"
       },
       {
-        "path": "json/band/cz/n/000033_nasrot.json",
-        "blob_sha": "827cf46c4f320a4a2dfd2131582fd12384019f85"
+        "path": "json/band/cz/h/000041_hudba-pod-psa.json",
+        "blob_sha": "9243f80d790016c216fa79f50d4e863447cef500"
       },
       {
-        "path": "json/band/cz/n/000034_nase-ziti-visi-na-vlasku.json",
-        "blob_sha": "83275ea9a39a6d64c0b2b4eb8da2db6ef397e74d"
+        "path": "json/band/cz/n/000042_nejvetsi-svine.json",
+        "blob_sha": "2fa54642c9efdf576c423fb2bbee911100de055f"
       },
       {
-        "path": "json/band/cz/z/000035_zare.json",
-        "blob_sha": "9585ba6bda315803d4f3d10585d9c1aa149cd4cf"
+        "path": "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
+        "blob_sha": "d132c162ef6d9d8b255dbf2b9a3797aca8328f54"
       },
       {
-        "path": "json/band/cz/k/000036_krecovy-zily.json",
-        "blob_sha": "03bbcd68481164c8924953398399f68c7d98f996"
+        "path": "json/band/cz/p/000044_povinna-slepota.json",
+        "blob_sha": "a6d3b168ab60985fc7eb1ce08371014641b9bdfa"
       },
       {
-        "path": "json/band/cz/m/000037_maama.json",
-        "blob_sha": "f6785f80d1a7f78ad38431dbba48afd9642b677a"
+        "path": "json/band/cz/p/000045_prasidets.json",
+        "blob_sha": "fae335e8895b1f57421899a2fc1e953c35fe3709"
       },
       {
-        "path": "json/band/cz/n/000029_naterova-hmota.json",
-        "blob_sha": "dbfb39a163894a124d0b14a6899a893c28485b4d"
+        "path": "json/band/cz/s/000046_strestidlo.json",
+        "blob_sha": "b0ac5af80bbb4ebfd7a564c827cad338730a8627"
       },
       {
-        "path": "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce.json",
-        "blob_sha": "24ac684322ba95e272bf3283500ec1f337eddf72"
+        "path": "json/band/cz/z/000047_zaludecni-vredy.json",
+        "blob_sha": "f5852d8d67d13aa69dab3bf4274713e2b1930ccb"
       },
       {
-        "path": "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
-        "blob_sha": "884671a7b5ce1346582198c80afe21f8fdb0a669"
+        "path": "json/venue/cz/000010_kulturni-dum-obedna.json",
+        "blob_sha": "0a16fae9bd07c5dbd67661ef0433e6d0772a493a"
       },
       {
-        "path": "json/index/indexb_cz_g.json",
-        "blob_sha": "68edc68ab9407ae85e63832a7f4b0f0e04b488c6"
+        "path": "json/event/cz/1986/01/1986-01-25_000022_jankova-svatba.json",
+        "blob_sha": "8cf65559d11559dc4cc3a1b4736d2ad8495114ea"
+      },
+      {
+        "path": "json/index/indexb_cz_a.json",
+        "blob_sha": "2a31e0190754a0b6331a610b26916365bb1f7ee0"
+      },
+      {
+        "path": "json/index/indexb_cz_b.json",
+        "blob_sha": "f0aa4a7b073bc0505eca330869bb0fc55a25644b"
+      },
+      {
+        "path": "json/index/indexb_cz_f.json",
+        "blob_sha": "3ed6402e164c237ddab4883afbf07824e7b3b281"
       },
       {
         "path": "json/index/indexb_cz_h.json",
-        "blob_sha": "30579022a1d2b400f255dc8133b92ccb60a8b593"
-      },
-      {
-        "path": "json/index/indexb_cz_k.json",
-        "blob_sha": "b5721e884938361656128481dd92171da3718d98"
-      },
-      {
-        "path": "json/index/indexb_cz_m.json",
-        "blob_sha": "ac811fe15e9a5636db3fb3f11aa4ec6ccd3e24e2"
+        "blob_sha": "0254c852c17c3679f0ae88967d7df0a212548218"
       },
       {
         "path": "json/index/indexb_cz_n.json",
-        "blob_sha": "e9fd6449a089fc39306996896576f0b29349519c"
+        "blob_sha": "1abdb092020d8f2add3ff09bf7677e20ad1de877"
+      },
+      {
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "a2e58bc1824b997bd0a3aad5007274bf6655abcf"
+      },
+      {
+        "path": "json/index/indexb_cz_s.json",
+        "blob_sha": "b2502fb3b00404c9a9ce59a4b65ffa6e1bc5166e"
       },
       {
         "path": "json/index/indexb_cz_z.json",
-        "blob_sha": "fe4d1157354bb884e3fd1dfc6a1b1b47b10f3485"
+        "blob_sha": "fbb3bad88564b7df6bd20f4e1840ca26f8fffd89"
+      },
+      {
+        "path": "json/index/indexv_cz.json",
+        "blob_sha": "1dcca93e05ffeccb51fef4049b3946b24d9ec9f6"
       },
       {
         "path": "json/index/indexe_cz_1986.json",
-        "blob_sha": "7a72ee77bfc5f8df3cbdbe5ed5aed15caf04ceb3"
+        "blob_sha": "ef2ca65e4bfccdf244540f103c896879503fb8ae"
       },
       {
-        "path": "json/index/indexe_cz_1988.json",
-        "blob_sha": "b8747ea73b69984c2e2c35f89ebeebcc37325a29"
+        "path": "json/band/cz/h/000031_hudebni-hluch.json",
+        "blob_sha": "8580a4d53d074fc761064c39a18dacb4a7251307"
       },
       {
         "path": "counters.json",
-        "blob_sha": "2a0aff0480cd15ccaf97aa4d533316f01b4a457f"
+        "blob_sha": "8bd8926f7e83842efbf0e124b64b3fb51f441835"
       },
       {
         "path": "status.json",
-        "blob_sha": "75e079d14c7bef5f25a76aeed2fc3bd91cbabd4c"
+        "blob_sha": "202e8c750235de6dc78ae39eda7f088a5c929317"
+      },
+      {
+        "path": "research/artist-network/nasrot-predecessors-full-band-documentation.md",
+        "blob_sha": "fd04bcac4d03d398c78b597e94637aa330fe3145"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "88f467aa0e5a886864c1bea2e8abc2ea88bc9cd6"
+        "blob_sha": "4b08908db011b0988042ec723024907f086eab3e"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "ce6ce0772671ef57bb14f284ec9df8a20ba7ec00"
+        "blob_sha": "b9bb98b98b9588f2b27520fb289165f008f63079"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "4037fca06cc851f46edb1b441743c8af8ffaa89a"
-      },
-      {
-        "path": "research/artist-network/naterova-hmota-hradek-1988-network.md",
-        "blob_sha": "9abd9216f18ac85538909b319196356be17cbaaa"
+        "blob_sha": "c347a9642693d7e60cc9d486df077a4f4e55c1b2"
       }
     ],
-    "validation": "Read-back passed; counters/status 37/9/21/0; no duplicate IDs; production import=false."
+    "validation": "All transaction writes read back; 47 bands, 10 venues, 22 events, 0 tours; counters/status/indexes agree; no duplicate IDs; no production import."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
