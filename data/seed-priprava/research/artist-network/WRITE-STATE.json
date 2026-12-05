@@ -63,19 +63,45 @@
       "Event 000009 records Brno / Musilka as a venue-name lead only; venue_id remains null pending exact venue identity."
     ],
     "checklist": {
-      "reserve_counters": false,
-      "create_band_profiles": false,
-      "create_venue_profiles": false,
-      "create_event_records": false,
-      "update_indexes": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
+      "reserve_counters": true,
+      "create_band_profiles": true,
+      "create_venue_profiles": true,
+      "create_event_records": true,
+      "update_indexes": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
       "update_checkpoint": false,
       "update_work_log": false,
       "update_status": false,
       "final_commit": false
     },
-    "notes": "All IDs are from the rebuilt staging sequences, checked against current active catalogue files and indexes. Legacy IDs in json/source are archival and are not active links. Date precision remains year-only or unknown wherever sources do not support a day. No production import."
+    "notes": "All IDs are from the rebuilt staging sequences, checked against current active catalogue files and indexes. Legacy IDs in json/source are archival and are not active links. Date precision remains year-only or unknown wherever sources do not support a day. No production import.",
+    "validation": {
+      "entity_counts": {
+        "bands": 2,
+        "venues": 3,
+        "events": 7
+      },
+      "event_ids": [
+        "000003",
+        "000004",
+        "000005",
+        "000006",
+        "000007",
+        "000008",
+        "000009"
+      ],
+      "lineup_links": "All seven events link to HNF 000001; final Žalák event additionally links to Masomlejn 000002 and Buřinky II 000003.",
+      "venue_links": "Rockfest 1987 and 1988 -> Palác kultury 000002; Rock Bilance 88 -> Palác Lucerna – Velký sál 000003; final Žalák concert -> Klub Žalák 000004. Brno-Musilka remains venue_id null pending exact identity.",
+      "indexes": "Band b/m indexes created; Czech venue index now contains four venues; event indexes 1985, 1986, 1987 created; 1988 index contains six events including the two pre-existing Chromek events.",
+      "counters": {
+        "band": 3,
+        "venue": 4,
+        "event": 9,
+        "tour": 0
+      },
+      "source_checks": "All new band, venue and event JSON files contain inline sources with URL and claim-specific note. All JSON files parsed on fresh GitHub read-back; index references match created file paths."
+    }
   },
   "last_completed": {
     "transaction_id": "hnf-band-000001-20261205-01",
