@@ -4,7 +4,7 @@
   "url": "https://www.allmusic.com/artist/chumbawamba-mn0000781370/biography",
   "domain": "allmusic.com",
   "reliability": "secondary_and_official",
-  "note": "Anglická anarcho-punková skupina založená roku 1982 v Burnley; později byla spojena také s Leedsem. V průběhu tří desetiletí propojovala anarcho-punk, folk, pop a alternativní rock. V 80. a na začátku 90. let vydala politicky zaměřené punkové nahrávky, v roce 1997 dosáhla celosvětového úspěchu se singlem Tubthumping. Na druhém dni festivalu JAM ’96 v Praze vystoupila 21. 6. 1996 (event 000591).",
+  "note": "Anglická anarcho-punková skupina založená roku 1982 v Burnley; později byla spojena také s Leedsem. V průběhu tří desetiletí propojovala anarcho-punk, folk, pop a alternativní rock. V 80. a na začátku 90. let vydala politicky zaměřené punkové nahrávky, v roce 1997 dosáhla celosvětového úspěchu se singlem Tubthumping. Na druhém dni festivalu JAM ’96 v Praze vystoupila 21. 6. 1996 (event 000591). Přidána pražská koncertní vazba: Onet uvádí svědectví pamětníka o koncertu Chumbawamby v klubu U Zoufalců 1. 5. 1993 (event 000592).",
   "links": [
     {
       "entity_type": "band",
@@ -27,6 +27,15 @@
         "start_date",
         "end_date",
         "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000592",
+      "fields": [
+        "date",
         "venue_id",
         "lineup"
       ]
