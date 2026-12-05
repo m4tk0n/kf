@@ -1,54 +1,95 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
+    "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
     "prepared_at": "2026-12-05",
-    "operation": "record_naterova_hmota_performance_at_hradek_u_horic_may_1988",
+    "operation": "create_complete_available_band_profiles_for_horice_1988_lineup_and_hudebni_hluch_network; structure_lineup; add_roznov_1986_event",
     "entity_types": [
-      "event",
-      "band"
+      "band",
+      "event"
     ],
     "reserved_ids": {
-      "band": [],
+      "band": [
+        "000030",
+        "000031",
+        "000032",
+        "000033",
+        "000034",
+        "000035",
+        "000036",
+        "000037"
+      ],
       "venue": [],
       "event": [
-        "000020"
+        "000021"
       ],
       "tour": []
     },
     "entity_files": [
+      "json/band/cz/g/000030_gumovej-knedlik.json",
+      "json/band/cz/h/000031_hudebni-hluch.json",
+      "json/band/cz/k/000032_kmitaci-adapter.json",
+      "json/band/cz/n/000033_nasrot.json",
+      "json/band/cz/n/000034_nase-ziti-visi-na-vlasku.json",
+      "json/band/cz/z/000035_zare.json",
+      "json/band/cz/k/000036_krecovy-zily.json",
+      "json/band/cz/m/000037_maama.json",
+      "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json"
+    ],
+    "modified_files": [
+      "json/band/cz/n/000029_naterova-hmota.json",
       "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce-hradek-u-horic.json",
-      "json/band/cz/n/000029_naterova-hmota.json"
+      "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce.json"
     ],
     "index_files": [
+      "json/index/indexb_cz_g.json",
+      "json/index/indexb_cz_h.json",
+      "json/index/indexb_cz_k.json",
+      "json/index/indexb_cz_m.json",
+      "json/index/indexb_cz_n.json",
+      "json/index/indexb_cz_z.json",
+      "json/index/indexe_cz_1986.json",
       "json/index/indexe_cz_1988.json"
     ],
     "counter_file": "counters.json",
+    "status_file": "status.json",
     "expected_links": [
-      "Official Našrot history states an underground event in Hrádek u Hořic in May 1988 and explicitly lists Nátěrová hmota among bands that appeared.",
-      "Create event 000020 with month precision 1988-05-xx, city Hrádek u Hořic, venue_id=null because exact venue is unknown.",
-      "Link Nátěrová hmota 000029 as performed.",
-      "Record other source-listed acts in lineup_note only until their identities/profiles are verified: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku, Gumovej Knedlík. Křečové žíly were expected but did not appear; do not mark performed."
+      "Event 000020 Hrádek May 1988 links Nátěrová hmota 000029, Gumovej Knedlík 000030, Hudební hluch 000031, Kmitací Adapter/N.V.Ú. 000032, Našrot 000033, Naše žití visí na vlásku 000034, Záře 000035. No billing order is claimed. Křečový žíly 000036 did not attend; do not add them to lineup.",
+      "Našrot 000033, Křečový žíly 000036 and Maama 000037 profiles record the supported shared-personnel and chronology network; these are band-history links, not event attendance links.",
+      "Event 000021 records Hudební hluch 000031 in Rožnov pod Radhoštěm in 1986, based on InfoCh 17/1987 page 18. Exact date and venue are unknown; venue_id=null.",
+      "Kmitací Adapter and N.V.Ú. are one band identity with a documented name transition; no separate N.V.Ú. profile.",
+      "Hrádek location is normalized to Hrádek u Nechanic based on multiple ČT Bigbít pages; Našrot's primary archive variant 'Hrádek u Hořic' is preserved in the event note and source citation.",
+      "ABS identity candidates are not asserted as confirmed; Jiří Rakaš and Pavel Doležal entries remain qualified, unlinked archival candidates pending identity verification."
     ],
     "checklist": {
-      "verify_source": true,
-      "verify_event_not_existing": true,
-      "create_event": true,
-      "update_naterova_profile": true,
-      "update_event_index": true,
-      "update_counters": true,
-      "update_status": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "read_back": true,
-      "final_commit": true
+      "audit_counters_and_indexes": false,
+      "verify_target_ids_and_names": false,
+      "create_gumovej_knedlik": false,
+      "create_hudebni_hluch": false,
+      "create_kmitaci_adapter": false,
+      "create_nasrot": false,
+      "create_nase_ziti": false,
+      "create_zare": false,
+      "create_krecovy_zily": false,
+      "create_maama": false,
+      "create_roznov_event": false,
+      "update_hradek_event_lineup": false,
+      "normalize_hradek_location_and_path": false,
+      "update_naterova_profile": false,
+      "update_band_indexes": false,
+      "update_event_indexes": false,
+      "update_counters": false,
+      "update_status": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Only Nátěrová hmota is linked as an existing profile. Other performer names are recorded as unresolved participants in lineup_note, not assigned fabricated band IDs. No venue ID; exact location unknown.",
-    "completed_at": "2026-12-05",
-    "validation": "Recovery/read-back audit at current HEAD fac40668a05e9b93f465682f4581d5e3e4a20264: event 000020 parses as JSON, uses unique active event ID and month precision 1988-05-xx, links existing band 000029 as performed, leaves venue_id null because no exact building is known, and records the other source-named acts in lineup_note without fabricating IDs. Band profile 000029 contains the Hrádek source. CZ 1988 event index contains event 000020 exactly once. Active counters and status both read band=29, venue=9, event=20, tour=0. WORK-LOG step 34, checkpoint, and REPAIR-LOG contain the same event details. No duplicate active event ID or new venue/band ID. Production import=false."
+    "notes": "No venue IDs are allocated because neither Hrádek nor Rožnov sources identify an exact building. Do not model members as a separate field. Do not conflate old legacy IDs (e.g. legacy N.V.Ú. 000029) with current active ID 000029 Nátěrová hmota. Jankova svatba 25.1.1986 is a separate open event branch; its eight other named acts require their own profiles and are not included in this transaction.",
+    "completed_at": null,
+    "validation": null
   },
   "last_completed": {
     "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
