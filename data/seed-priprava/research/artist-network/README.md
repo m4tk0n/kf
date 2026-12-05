@@ -488,3 +488,11 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 - ČT Bigbít uvádí Mrtvá miminka na koncertě A 64 v Kladně v říjnu 1984 společně s Plexis. Punk.cz nezávisle popisuje říjnový soukromý večírek Plexis v kladenském divadelním klubu. Založen samostatný event **000574 – Koncert A 64, Plexis a Mrtvý miminka**, říjen 1984, Kladno; venue je pouze popsáno jako Divadelní klub, bez vytvoření nové identity místa.
 - Existující event **000272** z 2. 11. 1984 zůstává samostatný: Punk.cz jej označuje za definitivní poslední koncert A 64. Rozpor s označením říjnové akce za poslední koncert v profilu ČT je zachován; Mrtvý miminka nebyla chybně připojena k listopadovému eventu.
 - Counters: band **668**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+
+### Stará Lysá – upřesnění archivní stopy a data (2026-12-05)
+
+- Event **000573** je opraven z neurčitého podzimu 1985 na přesné datum **4. 10. 1985**; soubor přesunut do adresáře 1985/10 a index aktualizován. Fobiazine (2023) uvádí toto datum a skutečný line-up Plexis P.M., FPB, Mrtvý miminka a Radegast; popisuje výpadky elektřiny a přítomnost SNB. Starší stručný koncertní seznam Plexis uváděl 7. 9. 1985, ale detailní rekonstrukce a archivní citace podporují 4. 10.
+- Podle dodaného shrnutí odborné práce čerpající z fondu **X. správy SNB (ABS)** se dochovalo hlášení k zásahu ve Staré Lysé: výčepní se pokusil produkci ukončit, návštěvníci odmítli a následoval zásah SNB; po akci měla FPB přijít o přehrávky. Konkrétní název práce, citace inventární jednotky a přímý sken zatím nejsou v našem souboru pramenů identifikovány; shrnutí proto není vydáváno za přímou četbu archiválie.
+- Zásadní rozlišení: veřejné citace archivního hlášení uvádějí kapelu plným názvem **Mrtvý miminka**, nikoli MM/M M. Zkratky jsou doloženy v publicistice a pamětnických textech (ČT Bigbít, Punk.cz), nikoli zatím v publikovaném přepisu samotné archiválie. Není doložen samostatný svazek vedený pouze pod MM/M M. Odstraňuje se jakákoli implikace, že iniciály vznikly z důvodu cenzury nebo skrývání před StB.
+- Přidán odkaz na dochovaný zvukový dokument „Mrtvý Miminka – Záznam ze zkušebny 1984“: https://www.youtube.com/watch?v=QjM_ALjp2io. Profil 000668, event 000573 a source dossier aktualizovány. Counters beze změny: band 668, venue 170, event 574, tour 3. Produkční import neproveden.
