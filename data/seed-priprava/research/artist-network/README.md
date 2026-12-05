@@ -2636,3 +2636,16 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Historie na Disorderbrain cituje fanzin Attack č. 2 a datuje první koncert Suicidal Commando na 31. 7. 1987 v Jahodnici.
 - Založen event 000017 s přesným datem, městem Praha a popisným místem „Jahodnice (konkrétní prostor nezjištěn)“. Propojeno pouze Suicidal Commando 000027; další účinkující ani budova nejsou doloženi.
 - Index CZ 1987 a counters/status aktualizovány na 17 akcí. Scan Attack č. 2 zůstává k dohledání; podrobnosti v `suicidal-commando-jahodnice-1987.md`.
+
+
+## Nátěrová hmota – Domeček 1986 a Jaroměř 1985 (2026-12-05)
+
+- Z legacy source dossiers byly znovu ověřeny historické vazby Nátěrové hmoty; stará ID 000213, event 000259 a venue 000088 jsou retired a nejsou použita jako aktivní reference. Archiv `json/source/` zůstal beze změny.
+- Založen profil **Nátěrová hmota 000029** (Dobruška, vznik 1984), včetně doložených sestav, žánru, alba *Životní režim* (2001) a rozporu v dataci prvního koncertu.
+- Založeno venue **000009 – Domeček**, historický název „Domeček – kulturní středisko Osvětové besedy a mládeže“, adresa Votuzská 322/12, Horní Počernice.
+- Založen event **000018** – koncert Nátěrové hmoty v Jaroměři, konec prosince 1985; venue neznámé. Založen event **000019** – Domeček, Praha, začátek září 1986; F.P.B. 000019, P.S. 000028 a Nátěrová hmota 000029 jako performed. P.S. odehráli dva songy mezi hlavními kapelami; jejich pořadí zůstává neurčeno.
+- Pět vazeb je podloženo zdroji. První koncert zůstává sporný: PNBO uvádí Jaroměř 12/1985, jiný sekundární zdroj Dobrušku 12/1984. Event 1985 není označen jako definitivní debut.
+- Counters/status po ověření: **29 kapel, 9 míst, 19 akcí, 0 turné**. Podrobnosti a zdroje: `naterova-hmota-domecek-1986.md`. Produkční import neproveden.
+
+### Další přesné pokračování
+Prověřit další koncerty Nátěrové hmoty ve východních Čechách, zejména ověřit její účast na akci v Hrádku u Hořic v květnu 1988. Rozlišit skutečně odehrané vystoupení od pouhé zmínky či plánované účasti; současně dohledat dochovaný jaroměřský živý záznam a vyřešit rozpor prvního koncertu.
