@@ -142,6 +142,9 @@ Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010�
 | C-AM-2011-11-12 | 2011-11-12 | Holýšov | Club U Nováků | Concrete, Interloud | archivní záznam |
 | C-AM-2011-12-03 | 2011-12-03 | Třemošná | Restaurace Lesanka | Ape Town | archivní záznam |
 | C-AM-2011-12-09 | 2011-12-09 | Plzeň | Divadlo pod lampou | Jaksi Taksi | archivní záznam |
+| C-AM-2012-02-02 | 2012-02-02 | Plzeň | Divadlo pod lampou | Afera, Curlies, Cheers!, Sticx, Žblept; Múza 2011 (4. kolo) | archivní záznam |
+| C-AM-2012-08-17 | 2012-08-17 | Tachov | Letní parket u bowlingu | Dr. Marcy, Minute of Fame, The Road to Happiness; Tachovské rockové historické slavnosti | archivní záznam |
+| C-AM-2013-09-27 | 2013-09-27 | Přeštice | Hell's Rock Café | Fiasko, Žblept; Rockstart | archivní záznam |
 | C-MOF-2010-09-11 | 2010-09-11 | Plzeň | Divadlo pod lampou | Evelynne, Marina, Sphere | archivní záznam Minute of Fame |
 | C-MOF-2010-10-06 | 2010-10-06 | Plzeň | Divadlo pod lampou | Behind the Barricade, Paraschutist | archivní záznam Minute of Fame |
 | C-MOF-2010-10-08 | 2010-10-08 | Domažlice | Sport bar Patriot | 4Spirits, Aneurysm, TraiTor | archivní záznam Minute of Fame |
