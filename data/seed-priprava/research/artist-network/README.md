@@ -839,3 +839,20 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 2. Prověřit archivní spisy StB/VB a správní spisy ONV Strakonice a Prachatice k zákazu Park X a zásahu v Čepřovicích.
 3. Dohledat přesný program taneční zábavy, pořadatele a další účinkující.
 4. Pokračovat po ověřených personálních stopách Tomáše Maxy, Romana Doležala, Jana Krále a Romana Křenka; u neuzavřených osobních identit ponechat poznámky bez potvrzené hrany.
+
+
+## Českobudějovická beatová scéna – Gama, Flamings a Everyday People (2026-12-05)
+
+### Další profily
+- **000708 Gama** (alias Gamma) – českobudějovická beatová skupina od 1965; sestava Jaroslav Kolena, Milan Kudrle, Milan Porkristl, Jaroslav Pans, Zdeněk Bína a Jaroslav Chrt. Anna Vlčková zachycuje i Kudrleho svědectví o cenzurním zásahu při rozhlasovém nahrávání písně; Helios používá pravopisnou variantu Gamma.
+- **000709 Flamings** (aliasová varianta Flemings) – českobudějovická skupina od 1967; sestava Oldřich Říha, Bohuslav Vávra, Jiří Schneider a Sedláček. Diplomová práce píše Flamings, vzpomínka Heliosu Flemings; totožnost je vedena jako pravděpodobná pravopisná varianta, s otevřenou poznámkou.
+- **000710 Everyday People** (alias Všední lidé) – českobudějovická skupina od 1970; diplomová práce výslovně potvrzuje počeštěný název jako tutéž identitu. Sestava Horymír Vavřů, Oldřich Skupník a Petr Čejka.
+- U The Fellows 000691 doplněn alias **Kamarádi**, protože Anna Vlčková (s. 46) uvádí počeštění názvu po roce 1968.
+
+### Nové síťové vazby
+- Gama/Gamma 000708 a Flamings/Flemings 000709 jsou propojeny s Helios 000704 přes doložené pravidelné beatové přehlídky v Besedě.
+- Everyday People/Všední lidé 000710 je vedeno jako jedna identita, nikoli dvě kapely.
+- Rozšířena síť historických jmen a variant bez vytváření konkrétních koncertních eventů, protože prameny neuvádějí přesná data jednotlivých přehlídek.
+- Zdrojové opory: diplomová práce Anny Vlčkové (2007), s. 40 a 46; retrospektiva Heliosu na https://the-helios.webnode.cz/english/ .
+
+Counters po této dávce: band **710**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
