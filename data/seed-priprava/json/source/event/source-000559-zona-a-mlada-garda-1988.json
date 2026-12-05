@@ -1,0 +1,57 @@
+{
+  "type": "event",
+  "title": "Zóna A + hosté – Mladá Garda, 23. 4. 1988",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "primary",
+  "note": "Oficiální koncertní archiv Zóny A uvádí přesné datum, Bratislavu, Mladou Gardu a hostující kapely Tři sestry, Visací zámek a Masomlejn. Výpustka v seznamu znamená, že úplnost line-upu není jistá.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000559",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000128",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000056",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000223",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000178",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000180",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
