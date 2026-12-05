@@ -38,19 +38,67 @@
       "Venue 000005 identifies the Mladá Garda student-dormitory site at Račianska 103, Bratislava; exact hall remains unknown."
     ],
     "checklist": {
-      "reserve_counters": false,
-      "create_band_profiles": false,
-      "create_venue_profiles": false,
-      "create_event_records": false,
-      "update_indexes": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
+      "reserve_counters": true,
+      "create_band_profiles": true,
+      "create_venue_profiles": true,
+      "create_event_records": true,
+      "update_indexes": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
       "update_checkpoint": false,
       "update_work_log": false,
       "update_status": false,
       "final_commit": false
     },
-    "notes": "Legacy source dossiers for Zóna A, Rockový kolotoč and Mladá Garda are research leads only. Active identities and links are rebuilt with new IDs. Exact venue room and any additional performers remain unknown. No production import."
+    "notes": "Legacy source dossiers for Zóna A, Rockový kolotoč and Mladá Garda are research leads only. Active identities and links are rebuilt with new IDs. Exact venue room and any additional performers remain unknown. No production import.",
+    "validation": {
+      "entity_counts": {
+        "bands": 1,
+        "venues": 1,
+        "events": 1
+      },
+      "ids": {
+        "band": "000004",
+        "venue": "000005",
+        "event": "000010"
+      },
+      "links": "Event 000010 links HNF 000001, Masomlejn 000002 and Zóna A 000004; venue 000005 resolves.",
+      "indexes": "indexb_sk_z.json, indexv_sk.json and indexe_sk_1987.json each contain the expected new path exactly once.",
+      "counters": {
+        "band": 4,
+        "venue": 5,
+        "event": 10,
+        "tour": 0
+      },
+      "source_checks": "All three entities have inline sources. Fresh GitHub read-back parsed every JSON file; entity types, IDs, event date, line-up and venue link passed.",
+      "production_import": false
+    },
+    "files": [
+      {
+        "path": "json/band/sk/z/000004_zona-a.json",
+        "blob_sha": "ffee9108114b9dfed216f09218b89ad833e1005b"
+      },
+      {
+        "path": "json/venue/sk/000005_internat-mlada-garda.json",
+        "blob_sha": "5f8af11fa8085fe9a4836202571f3b5a96e8db8e"
+      },
+      {
+        "path": "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
+        "blob_sha": "b5d77cf09658ebdd40b48fd9ecbc938d658d6461"
+      },
+      {
+        "path": "json/index/indexb_sk_z.json",
+        "blob_sha": "beced70431d594cf14702712330566862ba87f7f"
+      },
+      {
+        "path": "json/index/indexv_sk.json",
+        "blob_sha": "4a37d9a8d4d93b6160b8d0c5a0ba6688a2841068"
+      },
+      {
+        "path": "json/index/indexe_sk_1987.json",
+        "blob_sha": "8c2ffb2730fdea82ababb23b01f6e9dcc575ecde"
+      }
+    ]
   },
   "last_completed": {
     "transaction_id": "hnf-concert-network-20261205-01",
