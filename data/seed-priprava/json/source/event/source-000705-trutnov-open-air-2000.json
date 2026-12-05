@@ -1,0 +1,70 @@
+{
+  "type": "event",
+  "title": "Trutnov Open Air – Na Bojišti, 20. 8. 2000",
+  "url": "https://totaci.cz/koncerty",
+  "domain": "totaci.cz",
+  "reliability": "contemporary_event_archive_and_official_festival_history",
+  "note": "Koncertní archiv Totálního nasazení uvádí 20. 8. 2000, Trutnov–Na Bojišti, společný program Našrot, Znouzectnost, N.V.Ú., Kashmir a Boron. Dobová ČTK zpráva potvrzuje ročník 18.–20. 8. 2000 v areálu Na Bojišti; iDNES uvádí Našrot mezi vystupujícími a oficiální historie festivalu potvrzuje termín. Boron není bezpečně identifikován.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000705",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000144",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000029",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000809",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000184",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Boron zůstává bez bezpečné identifikace."
+  ]
+}
