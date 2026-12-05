@@ -80,3 +80,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: nalezena fotografie titulní strany Zpravodaje Rockfestu ’88; záhlaví potvrzuje termín 1.–3. 4. 1988 a prostory Palác kultury a Lucerna. Studie Lucie Markové (MEMO 2019/2) cituje konkrétní strany dobového zpravodaje: s. 1 Milan Teplý, s. 2 Krásné nové stroje, s. 4 VZ, s. 6 Tři sestry a Garuda, s. 10 Petr Dvořák.
 - Změněné soubory: `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné entity, ID, event lineupy, indexy ani counters se neměnily.
 - Další krok: získat celý Zpravodaj a ověřit nedělní program 3. 4.; poté vytřídit sobotní kapely relevantní pro punkovou/alternativní síť.
+
+## Krok 25 – Další archivní stopy k Rockfestu 1988
+- Datum: 2026-12-05
+- Záměr: dohledat úplný Zpravodaj Rockfestu ’88 a dostupnost Melodie 6/1988.
+- Zjištění: Punk.cz publikuje stránku s 12 obrazovými položkami označenými Rockfest 88, poskytnutými uživatelem Benym; textové načtení však nezpřístupnilo obsah jednotlivých snímků. Popmuseum u Melodie výslovně uvádí, že nemá online kompletní skeny čísel, pouze obálky a obsahy ročníků; fyzické výtisky jsou v badatelně.
+- Závěr: máme konkrétní archivní stopu k dalším stránkám Zpravodaje, ale nelze tvrdit, že byly přečteny. Melodie 6/1988, s. 10–11, vyžaduje fyzické studium nebo jiný dostupný scan.
+- Změněné soubory: `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné entity, ID, event lineupy, indexy ani counters se neměnily.
