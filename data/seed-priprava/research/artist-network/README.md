@@ -1054,3 +1054,20 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 - U bubeníka Ztracený Existence 000759 je Honza Hladík uveden pouze jako kandidát, nikoli potvrzený člen; přímé pojmenování v prameni chybí.
 - Písecká poznámka a venue Družba 000173 doplněny o dobové sdělení VONS č. 737 z 17. 3. 1988: zásahy VB/StB, Kolář, Matějček, Předota a desetiměsíční zákaz vstupu do Družby.
 - Aktuální auditní counters: band **767**, venue **176**, event **586**, tour **3**. Produkční import neproveden.
+
+
+## A.M.B. – Gummy Pig – Slut – Sociální deprese: ověření punk.cz a první koncert Slut (2026-12-05)
+
+- Punk.cz byl použit jako katalogový rozcestník a retrospektivní svědectví, nikoli jako jediný důkaz. Jeho archiv A.M.B. uvádí vznik 3. 4. 1988 v Praze, Honzu Žaluda a Honzu Hladíka, demo *Praha poguje* (1988) a návaznost na Gummy Pig a Sociální depresi. Jiný příspěvek v diskusi Punk.cz uvádí A.M.B. už v roce 1987.
+- Nezávislé dobové ověření v *Rock Report* 92/03 (1992), s. 13, potvrzuje A.M.B. jako jednu z prvních českých core skupin působící v letech 1987–1988 a jmenuje Hladíka a Žaluda. Přesný den 3. 4. 1988 proto zůstává údajem jednoho retrospektivního zdroje, nikoli definitivně potvrzeným datem založení.
+- Gummy Pig: Punk.cz uvádí založení na jaře 1989 Hladíkem a Žaludem, koncertní rozjezd na podzim 1990 a demo *Yuppie!* z dubna 1991. *Rock Report* 92/03 nezávisle potvrzuje vznik v roce 1989, sestavu Jan Hladík (bicí), Jan Žalud (basa), David Fišer (kytara), Zákeřná Svině (zpěv) a nahrávání dema 4.–6. 4. 1991. První koncert na Smíchově zůstává bez přesného data a přesného názvu kulturního domu; event zatím nezakládat.
+- Slut: vlastní historie na Bandzone a článek Novinky z roku 2021 potvrzují vznik na podzim 1991 z okruhu Gummy Pig a Akutní otravy. Dobový *Rock Report* 92/03 uvádí první veřejné vystoupení 21. 6. 1991 v klubu 007 na Strahově. Založen event **000587** s jedinou potvrzenou kapelou Slut a místem **000101**; úplná sestava konkrétního večera není doložena.
+- Sociální deprese: Punk.cz uvádí Hladíka, Tomáše Černého a písecké punkery a pololegální akce v okolí Písku. Martin Suicide v retrospektivě Badwords Zine potvrzuje Hladíkovo spoluzaložení na konci 80. let a zkoušení v domě v Nebřehovicích, kde byla i zkušebna Zelených Kanibalů **000215**. Přesná sestava, adresa a data koncertů zůstávají neznámé; žádné eventy nebyly vytvořeny.
+- Doplněny profily a source dossiers kapel **000764–000767** o nezávislé prameny a vzájemné vazby; přidán event **000587**, jeho source dossier a položka v indexu indexe_cz_1991.json. Event counter je nyní **587**; ostatní poslední ID zůstávají band **767**, venue **176**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Dohledat původní nahrávku/demo *Praha poguje* a nezávislé dobové zmínky o A.M.B.; vyřešit, zda 3. 4. 1988 je skutečný den založení, nebo datum pozdějšího záznamu.
+2. Identifikovat první Gummy Pig koncert na Smíchově (název KD, datum a původně ohlášený line-up Samiam / Hells Kitchen); nevytvářet event bez přesného data a potvrzení, kdo skutečně vystoupil.
+3. Ověřit incident v Březí u Prahy, po němž Gummy Pig ukončili činnost: datum, pořadatele, místo a skutečný line-up. Oddělit násilný zásah od potvrzení účasti jednotlivých kapel.
+4. Rozšířit koncertní síť Slut 1991–2000 a doložit personální návaznosti na Akutní otravu, Gummy Pig, Mud Pies a OTK; nerozšiřovat události po 31. 12. 2000.
+5. U Sociální deprese hledat dobové stopy v píseckých samizdatech, VONS/archivních materiálech, fotografiích a svědectvích; zkušebna v Nebřehovicích je zatím doložená, ale její přesná adresa a koncertní využití ne.
