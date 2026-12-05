@@ -60,6 +60,17 @@
         "genres",
         "description"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
     }
   ],
   "sources": [
