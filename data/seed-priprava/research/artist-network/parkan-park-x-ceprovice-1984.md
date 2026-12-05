@@ -28,7 +28,7 @@ Tím je personální návaznost Fellows → Park X/Parkán a Prospekt → Parká
 - Místo: **Kulturní dům Čepřovice 000171**.
 - Účinkující: **Parkán 000702**.
 - Typ události: taneční zábava, nikoli koncert. ČT Bigbít výslovně upozorňuje na toto rozlišení, které je pro jihočeský venkovský hudební provoz důležité.
-- Během zábavy došlo k brutálnímu zásahu Veřejné bezpečnosti a represivních složek; lidé byli zraněni. Parkánův text uvádí účast pohotovostního oddílu a psovodů, regionální vzpomínkový článek potvrzuje místo a datum. Přesný čas a úplný seznam účinkujících nejsou doloženy.
+- Během zábavy došlo k zásahu VB a StB. Diplomová práce Jany Kohoutové (Jihočeská univerzita, 2022), s. 67, popisuje přítomnost 36 psovodů se služebními psy, výzvu vedení StB k ukončení akce, pokračování zábavy po odmítnutí pořadatelů a následné ukončení organizátory přibližně po hodině a půl; poté následoval brutální zásah vedený pracovníky StB. Zranění byli odváženi do nemocnic ve Strakonicích a Vimperku. Poznámka 211 odkazuje na J. Košková, MNV Čeřovice (1946–1990), inventář, SoKA Strakonice, 2018. Poznámka 214 výslovně upozorňuje, že autorka nedohledala články Rudého práva a Mladé fronty, které zmiňují pamětníci a historie kapely. Tyto novinové články proto nejsou vedeny jako ověřené prameny.
 - V některých pozdějších vzpomínkách se událost označuje jako „Masakr v Čepřovicích“; vlastní název eventu zůstává neutrální **Taneční zábava Parkánu**.
 - Po události se nad dalším veřejným působením Parkánu vznášel zákaz; kapela obnovila činnost na konci roku 1988.
 
@@ -47,6 +47,7 @@ Oficiální historie obce uvádí zahájení stavby sálu 15. února 1974 a kola
 5. Obec Čepřovice, *Historie kulturního domu* – https://www.ceprovice.cz/obec/kulturni-dum-ceprovice/historie-kulturniho-domu/
 6. Obec Čepřovice, *Modernizace vybavení KD Čepřovice* – https://www.ceprovice.cz/obec/kulturni-dum-ceprovice/modernizace-kd-ceprovice/modernizace-vybaveni-kd-ceprovice-39cs.html
 7. bbkult.net, *Parkán* – https://www.bbkult.net/addresses/174666-parkan-coverrock/
+8. Jana Kohoutová, *„Tak nejlépe uctíme památku předků.“ Venkovská usedlost „U Táborsků“ a obec Čepovice ve světle pramenů a literatury*, diplomová práce, Jihočeská univerzita, 2022, s. 67 – https://theses.cz/id/59f2hi/DP__Kohoutova.pdf#page=67
 
 ## Další výzkum
 
@@ -54,3 +55,8 @@ Oficiální historie obce uvádí zahájení stavby sálu 15. února 1974 a kola
 2. Prověřit archivní dokumenty StB/VB a správní spisy ONV Strakonice a Prachatice k zákazu Park X, přesunu zřizovatele a zásahu v Čepřovicích.
 3. Dohledat přesný program zábavy, plakát, pořadatele a případné další účinkující; do té doby zůstává lineup omezen na potvrzený Parkán.
 4. Ověřit další personální vazby přes Tomáše Maxu, Jana Krále, Romana Křenka a další členy napříč jihočeskými kapelami.
+
+
+### Archivní stopa k zásahu
+
+Kohoutová v poznámce 211 odkazuje na inventář **MNV Čeřovice (1946–1990)**, zpracovaný J. Koškovou (SoKA Strakonice, 2018). Jde o konkrétní archivní vodítko k dohledání dokumentace místní správy a zásahu; samotný inventář ani jednotlivé archiválie zatím nebyly přímo prohlédnuty. Autorka zároveň uvádí, že články Rudého práva a Mladé fronty o události nedohledala (pozn. 214), proto je nelze považovat za ověřené články.
