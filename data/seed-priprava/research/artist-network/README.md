@@ -1417,3 +1417,21 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Pokračovat chronologií Našrot 1997 od března: Brno a Praha–Akropolis; duben Trutnov a Okříšky; květen Mírovka a Ledeč nad Sázavou. Rozlišovat samostatné koncerty a festivaly, identifikovat účinkující i konkrétní místa.
 2. Následně zpracovat léto a podzim 1997 včetně Ledče, Trutnova, Přibyslavi, Drážďan, Day For Šnajc, Rakovníka a Krucemburku.
 3. Neznámé názvy kapel a neúplné line-upy ponechávat v poznámkách, dokud nebude ověřena jejich identita; přesná data neodvozovat z pořadí odstavců.
+
+
+### Našrot 1997 – leden až květen (eventy 000628–000634)
+- **Praha–Roxy, leden 1997 – event 000628:** narozeninová Lůzr párty Hraboše s Našrot, Slut 000766, Plexis 000037 a GNU 000796. Klub Roxy je nově evidován jako venue **000182**, adresa Dlouhá 33, Praha 1; přesný den akce není znám.
+- **Brno, březen 1997 – event 000629:** samostatný koncert Našrotu. Přesný den a venue nejsou doloženy.
+- **Praha–Palác Akropolis, 28. 3. 1997 – event 000630:** oficiální archiv Paláce Akropolis uvádí Našrot ve velkém sále v 19:30. Založen venue **000183**, Kubelíkova 1548/27, Praha 3. Toto je přesné nezávislé zpřesnění březnové zmínky v historii kapely.
+- **Trutnov, duben 1997 – event 000631:** studený a špatně nazvučený koncert Našrotu; bez doloženého venue a dalších účinkujících.
+- **Okříšky, duben 1997 – event 000632:** minifestival s Našrot, Kurtizánami z 25. Avenue **000820** a Pink Chubby Cigar **000806**. Úplný line-up není znám. Kurtizány jsou doloženy jako pražská postpunk/gothic/noise-hardcore skupina vzniklá roku 1989; profil a source dossier vycházejí z ČT Bigbít a CzechMusic.
+- **Mírovka u Havlíčkova Brodu, květen 1997 – event 000633:** Našrot + Kejvaví koně **000822**. Primární zdroj jméno potvrzuje, ale historická identita není dosud bezpečně propojena se současnou stejnojmennou kapelou; profil zůstává provizorní a bez odhadovaného roku vzniku či žánru.
+- **Ledeč nad Sázavou, květen 1997 – event 000634:** Našrot + Perpetuum Debile **000821** + další neidentifikované punkové kapely. Název „rodinného klubu“ ani přesný den nejsou doloženy. Perpetuum Debile je potvrzeno jako samostatná ledečská punková skupina: městský měsíčník z ledna 1997 uvádí její jedenáctiskladbové CD nahrané v listopadu 1996 ve studiu BENAS na Seči; hosty byli Majka Dušková a Pavel Prášek. Pallasitův archiv dokládá její koncerty s Do prďáku a Pedofilními dětmi už v letech 1995–1996. Nesmí být zaměněna s brněnským Detto a jeho EP stejného názvu.
+- Rozšířen profil Našrot **000207** i jeho source dossier o eventy 000629–000634. Založeny nové profily **Kurtizány z 25. Avenue 000820**, **Perpetuum Debile 000821** a provizorní **Kejvaví koně 000822**; jejich source dossiers a kapelní indexy CZ/K a CZ/P jsou doplněny. Event index CZ/1997 nyní obsahuje 000628–000634. Aktuální maxima: band **822**, venue **183**, event **634**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Pokračovat Našrot 1997 od září: Přibyslav (Kejvaví koně a neurčení „Keltové“), Dresden s Rebel Power a skateboardová akce Day For Šnajc (Artherey, Plexis, Wohnout). Rozlišit tři samostatné akce a dohledat data, místa a plakáty.
+2. Pokračovat říjnem 1997: Rakovník a minifestival v Krucemburku (Priessnitz, Pro Babalu Aye a další), poté prosincové koncerty Tábor (Pesticide), Jihlava a Žďár nad Sázavou.
+3. U Kejvavých koní ověřit historickou kontinuitu; u Perpetuum Debile dohledat titul CD, sestavu a další koncertní síť Ledeč–Zruč 1995–2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.palacakropolis.cz/work/29690?hc_index=19&no=16 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2476-kurtizany-z-25-avenue/ ; https://www.czechmusic.net/band.php?id=597-Kurtizany-z-25-Avenue ; https://www.ledecns.cz/filemanager/files/87657.pdf#page=8 ; https://pallasit-popes-ass.mozellosite.com/koncerty--events/ ; https://www.czakce.cz/kalendarni-akce/29843 .
