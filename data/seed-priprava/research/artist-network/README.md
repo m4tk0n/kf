@@ -1040,3 +1040,8 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 2. Rozvinout přechod F.P.B. → Už jsme doma (A.S.P. jako předchůdce UJD, punkový parník 1985, personální přesuny Wanek/Hanzlík/Nový/Horváth) a F.P.B. → Šanov 1 (Růžička, Uhlíř, Kalousek, Kyselka, Horváth) až do 90. let.
 3. Vrátit se k prvním punkovým uzlům 1977–1979: Hlavy 2000, Energie G, Zikkurat, Extempore, DOM a Nová Víska. Propojovat pouze doložené koncertní/personální hrany; neplést proto-punk, alternativu a čistý punk do jedné žánrové kategorie.
 4. Navazovat na již existující eventy a místa; před každým novým ID znovu kontrolovat counters a indexy. Aktuální auditní maxima: band **763**, venue **176**, event **586**, tour **3**. Produkční import neproveden.
+
+### Další ověření koncertních hran F.P.B. (2026-12-05)
+- **Jarocin 1985 – event 000431:** účast F.P.B. je potvrzena dobovou reportáží Sado-Maso 86! na amfiteátrové punkové scéně. Event už existuje a nebyla vytvořena duplicita.
+- **Stará Lysá 1985 – event 000573:** účast F.P.B. je rozporná. Fobiazine ji uvádí mezi vystupujícími, zatímco retrospektiva Punk.cz píše, že F.P.B. měla vystoupit. Její `participation_status` byl proto změněn z `performed` na `uncertain`; event zůstává jediným záznamem a přesné datum i místo zůstávají nevyřešené.
+- Source dossier a profil F.P.B. nyní odkazují na oba eventy a rozlišují potvrzenou účast v Jarocinu od sporné Staré Lysé.
