@@ -4,7 +4,7 @@
   "url": "https://files.scriptum.cz/scriptum/vokno/vokno_1986_10_ocr.pdf#page=35",
   "domain": "scriptum.cz",
   "reliability": "primary_periodical",
-  "note": "Pražská undergroundová skupina založená na podzim 1984. Zakládající sestava: Jindříšek (baskytara), Kaplan (kytara), Všenorák (klávesy) a Ondřej (bicí). Po přestávce se vrátila s Karlem a Daníkem; Vokno 10/1986 popisuje sestavu, repertoár i koncerty. Našrot ji uvádí mezi účinkujícími festivalu Pod tou strážní věží VIII v září 1985.",
+  "note": "Pražská undergroundová skupina založená na podzim 1984. Zakládající sestava: Jindříšek (baskytara), Kaplan (kytara), Všenorák (klávesy), Ondřej (bicí); v tomto obsazení hráli na Silvestra 1984 v Lomničce u Plzně. Po pauze následovaly Porvatiny hry ve Střešovicích, nahrávání čtyř studiových skladeb, vystoupení v KD Kačerov s hráči Home Homeroid Bandu a další koncert na festivalu Pod tou strážní věží v Havlíčkově Brodě. Vokno popisuje personální změny, hosty, repertoár i další projekty členů. Našrot potvrzuje účast na zářijovém ročníku 1985.",
   "links": [
     {
       "entity_type": "band",
@@ -21,6 +21,16 @@
       "id": "000869",
       "fields": [
         "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000871",
+      "fields": [
+        "title",
+        "date",
+        "city",
         "lineup"
       ]
     }
