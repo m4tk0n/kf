@@ -1435,3 +1435,25 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 3. U Kejvavých koní ověřit historickou kontinuitu; u Perpetuum Debile dohledat titul CD, sestavu a další koncertní síť Ledeč–Zruč 1995–2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.palacakropolis.cz/work/29690?hc_index=19&no=16 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2476-kurtizany-z-25-avenue/ ; https://www.czechmusic.net/band.php?id=597-Kurtizany-z-25-Avenue ; https://www.ledecns.cz/filemanager/files/87657.pdf#page=8 ; https://pallasit-popes-ass.mozellosite.com/koncerty--events/ ; https://www.czakce.cz/kalendarni-akce/29843 .
+
+
+### Našrot 1997 – srpen až prosinec (eventy 000635–000644)
+
+- **Ledeč nad Sázavou, srpen 1997 – event 000635:** festival s Našrot. Primární historie zmiňuje policejní přítomnost a pád rampy s reflektory; přesný den, areál a další účinkující nejsou uvedeni. Venue zůstává null.
+- **Trutnov 87–97, 22.–24. 8. 1997 – event 000636:** oficiální archiv festivalu uvádí Našrot, Slut, Plexis, Znouzectnost, Zónu A a United Heads. Založeno venue **000184 – Areál Na Bojišti**, Trutnov. Program měl přibližně 80 kapel; event záměrně eviduje jen ověřené punkové/hardcore vazby K&F, nikoli celý žánrově široký festival.
+- **Přibyslav, září 1997 – event 000637:** Našrot + Kejvaví koně **000822** + neidentifikovaní „Keltové“. Zkratka „K.KOŇMI“ je přiřazena ke Kejvavým koním, jejich historická kontinuita zůstává provizorní. „Keltové“ nejsou bez důkazu převáděni na samostatný profil.
+- **Dresden, září 1997 – event 000638:** Našrot + německá punková skupina Rebel Power **000823**. Profil podporuje regionální saský punkový archiv a kompilace z let 1995/1996. Přesný den a klub nejsou známy.
+- **Day For Šnajc, září 1997 – event 000639:** skateboardová akce s Našrot, Artherey **000825**, Plexis a Wohnout **000824**. Primární archiv Našrotu a koncertní archiv Plexis potvrzují akci v roce 1997; přesný den, město, venue a úplný line-up nejsou doloženy. Artherey zůstává identifikační profil bez odhadnutého žánru a biografie.
+- V září 1997 vznikla také spolupráce s elektronickým duem **Scruffa 000826** (Radek Šikýř); Scruffa vytvořila remix „Girl That's You“. Jde o doloženou hudební vazbu, nikoli koncert.
+- **Rakovník, říjen 1997 – event 000640:** samostatný koncert Našrotu; bez přesného dne, venue a dalších účinkujících.
+- **Krucemburk, říjen 1997 – event 000641:** minifestival s Našrot, Priessnitz **000514** a Pro Babalu Aye **000827**. Výčet je neúplný („např.“); Pro Babalu Aye má pouze identifikační profil, protože nezávislé biografické údaje nebyly nalezeny.
+- **Tábor, prosinec 1997 – event 000642:** Našrot + Pesticide **000828**. Fobiazine eviduje kazetu *Suicide of my eyes* (1997, Panda Music) a další report potvrzuje táborskou thrashovou skupinu. Totožnost s účastníkem koncertu je pravděpodobná, ale dosud ne zcela uzavřená; profil zachovává thrash metal, nepřeznačuje skupinu na punk.
+- **Jihlava, prosinec 1997 – event 000643** a **Žďár nad Sázavou, prosinec 1997 – event 000644:** dva další samostatné koncerty Našrotu. Přesné dny, venue a další účinkující nejsou doloženi.
+- Aktualizovány profil a source dossier Našrot **000207**, profil/source Kejvaví koně **000822**, založeny kapely **000823–000828** (Rebel Power, Wohnout, Artherey, Scruffa, Pro Babalu Aye, Pesticide), venue **000184**, eventové a kapelní source dossiers, indexy CZ/1997, DE/1997, CZ/K, CZ/A, CZ/P, CZ/S, CZ/W, DE/R a venue CZ. Counters: band **828**, venue **184**, event **644**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Začít rokem 1998 podle primární chronologie Našrotu: leden – Beroun a Plzeň; únor – Dolní Třebáň a Harrachov (snowboardová akce, která se nakonec nekonala, ale koncert proběhl). Rozlišit skutečné vystoupení od zrušeného sportovního závodu.
+2. Pokračovat březnem 1998: Praha–Klub 007, Liberec, Pardubice, Frýdek-Místek a Ostrava; ověřovat jednotlivé dny, místa a předkapely.
+3. V otevřených identitách 1997 prověřit zejména Artherey, Pro Babalu Aye, Pesticide a historickou identitu Kejvavých koní. Neopakovat již doložené základní hledání; hledat pouze nové nezávislé prameny, plakáty a dobový tisk.
+
+Zdroje pro srpen–prosinec 1997: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.festivaltrutnoff.cz/cs/history ; https://www.pametnaroda.cz/cs/hrabalik-petr-1962?clipId=143740 ; https://www.bojistetrutnov.cz/pronajem ; https://www.brno.cz/documents/20121/2330661/Materi%C3%A1l_38-38.pdf/f4a39568-c5ed-6352-8821-4b4c83b14358?t=1677010360467#page=9 ; https://plexis.ic.cz/koncerty.htm ; https://www.sachsenpunk.de/index_alt.html ; https://deploy.musik-sammler.de/artist/rebel-power/ ; https://www.czechmusic.net/band.php?id=223-Wohnout ; https://www.idnes.cz/kultura/hudba/kapela-wohnout-jsme-veseli-lidi.A_990302_234705_hudba_pch ; https://musicbase.net/scruffa ; https://musicbase.net/the-guide-to-the-wild-years ; https://www.fobiazine.net/redaction_detail/2/marty?page=9 ; https://www.zizka.fob.cz/?p=138 .
