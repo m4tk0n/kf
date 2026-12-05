@@ -2,15 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 4 – kontrola pražského parníku 1988
-- Datum: 2026-12-05
-- Záměr: zjistit, zda dvě fotografie potvrzují loď nebo účinkující.
-- Provedeno: zkontrolovány dvě fotografie a jejich popisky v archivu Paměti národa; porovnány s oddělenými stopami parníku 1987 a 1989.
-- Zjištění: popisky dokládají koncert pořádaný Jaroslavem Chromkem na pražském parníku v roce 1988, nikoli jméno lodi ani kapely. Účinkující z akcí 1987/1989 nelze přenést.
-- Změny katalogu: žádné.
-- Ověření: žádná neprokázaná kapelní ani venue vazba nebyla vytvořena.
-- Stav: dokončeno pro dostupné popisky; identifikace zůstává otevřená.
-
 ## Krok 5 – vyhodnocení procesní chyby
 - Datum: 2026-12-05
 - Záměr: zaznamenat příčinu nedostatečného postupu a zavést auditní stopu.
@@ -53,3 +44,14 @@ Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účin
 - Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/ ; https://phr.cz/hnf.htm ; https://www.idnes.cz/kultura/hudba/petr-stepan-hrdinove-punkova-legenda-album-koncerty.A210611_175240_hudba_stad ; https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty ; https://bandzone.cz/hnf
 - Ověření: čeká na zpětné načtení profilu, indexu, čítače a statusu.
 - Stav: profil a index vytvořeny; transakce zůstává otevřená do read-back validace a aktualizace statusu.
+
+
+## Krok 9 – vytvoření koncertní sítě HNF
+- Datum/čas: 2026-12-05, transakce připravena v 12:15 Europe/Prague
+- Záměr: převést nově ověřené koncertní stopy HNF do aktivního staging katalogu a vytvořit skutečné vazby na místa a další kapely.
+- Provedeno: vytvořeny profily Masomlejn 000002 a Buřinky II 000003; místa Palác kultury 000002, Palác Lucerna – Velký sál 000003 a Klub Žalák 000004; sedm eventů 000003–000009.
+- Koncerty: Zborná 1985; 10 let punku 4. 10. 1986; Rockfest 1987; Rockfest 1988 – Tvrdé jádro; Rock Bilance 88 v Lucerně 3. 12. 1988; poslední koncert HNF v Žaláku 11. 12. 1988; Live Brno-Musilka 1988.
+- Vazby: všech sedm eventů propojeno s HNF 000001; poslední koncert navíc s Masomlejnem 000002 a Buřinkami II 000003. Rockfesty propojeny s Palácem kultury, Rock Bilance s Lucernou a poslední koncert se Žalákem. Musilka zůstává bez venue_id, dokud nebude prostor přesně identifikován.
+- Zdroje: ČT Bigbít, Paměť národa, dobový fanzin Za 2 piva, Punk.cz, Fobiazine, Patriot magazín a oficiální informace o místech. Každý zdroj je uložen přímo u příslušné entity.
+- Ověření: profily, místa, eventy a indexy byly znovu načteny z GitHubu; ID, typy, source pole, line-up vazby a čítače odpovídají. Čítače: band 3, venue 4, event 9, tour 0.
+- Stav: katalogové soubory a indexy hotové; čeká se na aktualizaci checkpointu, statusu a uzavření transakce.
