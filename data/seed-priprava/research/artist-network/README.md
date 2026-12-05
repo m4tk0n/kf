@@ -2105,7 +2105,7 @@ Fotografický doklad Kilashica Bandu v Oskavě 1987 zůstává u profilu Brix Ba
 - Fotografický doklad Kilashica Bandu na tajném festivalu v Oskavě v roce 1987 byl oddělen od festivalu Jana Soldána v Libině 1985: **000873** zůstává Libina 1985, **000874** je nyní Oskava 1987. Přidán samostatný source dossier a opraven index 1987.
 - Profil Brix Bar Band 000900 doplněn o odborný údaj, že kapela vznikla v Libině kolem roku 1982 a první koncert odehrála v roce 1983. U Janka Soldána je zaznamenán rozpor: ČT jej řadí do pozdější sestavy kolem roku 1987, jeho vlastní svědectví uvádí působení od 16 let. Bez dalšího důkazu není rozpor rozhodnut.
 - Vztah Bílkovy zahrady / bývalého mlýna k venue **000086 Statek Janka Soldána** zůstává otevřený; místa nebyla sloučena. Pro event 000875 není přiřazeno venue_id.
-- Kontrola stromu odhalila i starší duplicitní event ID mimo tuto větev (000444, 000445, 000452–000454, 000458–000459, 000428, 000548–000550 a 000579). Nově vytvořená větev žádné duplicitní ID nemá; starší kolize jsou samostatný úkol pro řízenou opravu indexů a zdrojových vazeb.
+- Kontrola stromu odhalila starší duplicitní event ID: **000579, 000458, 000459, 000452–000454 a 000548–000550**. Kolize 000428 a 000444/000445 byly následně opraveny; zbývající eventové kolize jsou samostatný úkol pro řízenou opravu indexů a zdrojových vazeb.
 - Counters: **band 910, venue 198, event 875, tour 7**. Produkční import neproveden.
 
 ### Další pokračování
@@ -2200,7 +2200,7 @@ Prověřit koncert Elektrické svině v Bratislavě na Hradě a v Olomouci U Kap
 - Profil **Hubert Macháně 000043** opraven v chronologii: založení přibližně **1983**, první doložená koncertní aktivita **1984**. Doplněny nahrávky „Ostrov nad Ohří 84“ a živý záznam „Oi! Oi! Hubert Macháně – A64 – F.P.B.“ (1985). Návaznost na festival 1983 je inspirační, nikoli vystoupení.
 - Založen event **000888 – Přehlídka rockových skupin**, **6. 10. 1985**, Kulturní dům Ostrov 000077; potvrzeným účinkujícím je zatím pouze MCH Band 000183. V roce 1985 se ostrovská festivalová řada přejmenovala na Mladou rockovou scénu Ostrov. Nahrávky F.P.B. a Dybbuk z Ostrova 1985 a účast Rádia na ostrovské scéně jsou evidovány jako související stopy, ale nejsou automaticky připsány právě tomuto dni.
 - Aktualizovány profily F.P.B., Visacího zámku, Abraxasu, Babaletu, Oi Oi Hubert Macháně, MCH Bandu a venue 000077; doplněny source dossiers a indexy 1983–1985.
-- ID audit po zápisu: nejvyšší band **000915**, venue **000199**, event **000888**, tour **000007**. V existujícím stromu jsou dvě různé venue s ID **000199** a také kolize venue ID **000196**; jde o starší/souběžnou nekonzistenci mimo tuto větev, kterou nyní neopravujeme ani nemažeme. Event 000879 byl mezitím přidán v jiné větvi; nebyl změněn.
+- ID audit po zápisu: nejvyšší band **000915**, venue **000199**, event **000888**, tour **000007**. Pozdější audit sloučil dvě souborové varianty Dělnického domu Černovír do jediného kanonického profilu 000199; kolize venue 000127, 000138, 000139, 000140 a 000196 byly také opraveny v sekci „Oprava kolizí ID a sloučení duplicit“. Event 000879 nebyl změněn.
 - Counters sjednoceny na **band 915, venue 199, event 888, tour 7**. Produkční import neproveden.
 
 ### Další přesné pokračování
@@ -2321,3 +2321,10 @@ Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčan
 
 - Při doplnění Extempore byla zjištěna kolize: event **000893** patří koncertu Extempore „Ebonitový samotář“ v Klubu Eden dne 15. 3. 1978. Parník k Dinovým narozeninám ze září 1989 byl proto přečíslován na **000896**; index 1989, source dossier a vazby kapel Orchestr Bissext, Aku Aku, Litinovej Pepa a Hally Belly byly opraveny. Event **000894** patří premiéře nové sestavy Extempore v KaSS Dubí 24. 3. 1978. ID 000895 zůstává volné.
 - Aktuální maxima: **band 919, venue 208, event 896, tour 7**. Produkční import neproveden.
+
+
+### Závěrečný audit duplicit (2026-12-05)
+
+- Venue ID jsou nyní unikátní; dvě souborové varianty Dělnického domu Černovír byly sloučeny pod kanonický profil **000199_delnicky-dum_cernovir.json** a index přesměrován.
+- Zbývající duplicitní event ID v Git tree: **000579, 000458, 000459, 000452, 000453, 000454, 000548, 000549, 000550**. Jde o starší záznamy mimo právě zpracovanou větev; jejich oprava vyžaduje kontrolu všech source a index vazeb.
+- Aktuální maxima: **band 919, venue 208, event 896, tour 7**. Counters a status jsou sjednoceny. Produkční import neproveden.
