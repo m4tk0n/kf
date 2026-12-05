@@ -63,9 +63,15 @@
       "name": "Tři sestry",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": "000024",
+      "name": "Modrý tanky",
+      "participation_status": "performed",
+      "billing": null
     }
   ],
-  "lineup_note": "Dobový plakát Rockfestu '88 uvádí pro pátek 1. 4. 1988 v Malém sále Paláce kultury program TVRDÉ JÁDRO v pořadí Radegast, FPB, Majklův strýček, VZ, Zona A, HNF a Už jsme doma. Plakát dokládá plánovaný program, nikoli automaticky uskutečnění každého vystoupení. Skutečné vystoupení Radegastu jako první kapely potvrzuje ČT Bigbít; vystoupení HNF potvrzuje dobová reportáž Lidových novin z května 1988. Oficiální koncertní archiv Zóny A eviduje Rockfest v Paláci kultury dne 1. 4. 1988 a uvádí Visací zámek, Tři sestry a HNF jako spoluúčinkující; protože jde o vlastní koncertní archiv Zóny A, potvrzuje také její vystoupení. Jako odehrané jsou proto doloženy Radegast, Visací zámek, Zóna A, HNF a Tři sestry. Tři sestry nejsou na reprodukovaném plakátu a jejich pořadí není doloženo, proto mají billing null. F.P.B., Majklův strýček a Už jsme doma zůstávají pouze plánovanými účastníky podle plakátu. Modrý tanky 000024 jsou potvrzeny na scéně Tvrdé jádro v dubnu 1988 dvakrát, ale bez přesného dne; nejsou proto připojeny k jednodennímu eventu 000006.",
+  "lineup_note": "Dobový plakát Rockfestu '88 uvádí pro pátek 1. 4. 1988 v Malém sále Paláce kultury program TVRDÉ JÁDRO v pořadí Radegast, FPB, Majklův strýček, VZ, Zona A, HNF a Už jsme doma. Plakát dokládá plánovaný program, nikoli automaticky uskutečnění každého vystoupení. Skutečné vystoupení Radegastu jako první kapely potvrzuje ČT Bigbít; vystoupení HNF potvrzuje dobová reportáž Lidových novin z května 1988. Oficiální koncertní archiv Zóny A eviduje Rockfest v Paláci kultury dne 1. 4. 1988 a uvádí Visací zámek, Tři sestry a HNF jako spoluúčinkující; protože jde o vlastní koncertní archiv Zóny A, potvrzuje také její vystoupení. Jako odehrané jsou proto doloženy Radegast, Visací zámek, Zóna A, HNF a Tři sestry. Tři sestry nejsou na reprodukovaném plakátu a jejich pořadí není doloženo, proto mají billing null. F.P.B., Majklův strýček a Už jsme doma zůstávají pouze plánovanými účastníky podle plakátu. Modrý tanky 000024 jsou potvrzeny na scéně Tvrdé jádro v dubnu 1988 dvakrát, ale bez přesného dne; nejsou proto připojeny k jednodennímu eventu 000006. Fobiazine v recenzi reedice Modrých tanků (21. 11. 2023) výslovně rozlišuje jejich první vystoupení v pátek, přerušené po technických problémech, a druhé vystoupení v neděli. Protože oficiální plakát datuje páteční program Tvrdého jádra na 1. 4. 1988, je první vystoupení Modrých tanků přiřazeno k tomuto eventu jako performed; kapela na plakátu uvedena není, proto billing=null. Nedělní vystoupení zatím není založeno jako samostatný event: Fobiazine jej řadí do bloku „Jen pro ten dnešní den“, který však dochovaný plakát uvádí v sobotním programu 2. 4. Rozpor zůstává otevřený.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -95,6 +101,10 @@
     {
       "url": "https://www.zonaa.sk/koncerty.html",
       "note": "Oficiální koncertní archiv Zóny A: záznam 1. 4. 1988, Praha, Palác kultury – Rockfest, s uvedenými spoluúčinkujícími Visací zámek, Tři sestry a HNF. Protože jde o archiv koncertů samotné Zóny A, potvrzuje i její vlastní vystoupení."
+    },
+    {
+      "url": "https://www.fobiazine.net/article/13583/modry-tanky-vsechno-je-spatne-zpatky-na-stromy",
+      "note": "Recenze reedice z 21. 11. 2023 uvádí dvě vystoupení Modrých tanků na Rockfestu 1988: první v pátek, přerušené z technických důvodů, a druhé v neděli v bloku „Jen pro ten dnešní den“. Páteční program Tvrdého jádra odpovídá 1. 4. 1988 podle oficiálního plakátu; nedělní datace druhého setu je v rozporu s plakátem, který stejný název bloku uvádí v sobotu 2. 4."
     }
   ]
 }
