@@ -101,3 +101,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Recenze potvrzuje, že HNF na Rockfestu vystoupili: celý sál zpíval píseň „Svět se posral“. Popisuje samostatné punkové pódium a zásahy VB vůči návštěvníkům punkové scény.
 - Zdroj neuvádí denní program ani přesný den setů. Potvrzuje stávající performed u HNF v eventu 000006; F.P.B., Majklův strýček a Už jsme doma zůstávají scheduled. Rubrika „Píseň měsíce“ věnovaná Staré dobré ruční práci není důkazem festivalové účasti.
 - Změněné soubory: `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné entity, ID, eventové vazby, indexy ani counters se neměnily.
+
+## Krok 28 – Modrý tanky: první Rockfestový set datován na pátek 1. 4. 1988
+- Datum: 2026-12-05
+- Nový zdroj: Fobiazine, recenze reedice Modrých tanků z 21. 11. 2023. Výslovně rozlišuje první vystoupení v pátek, přerušené z technických důvodů, a druhé vystoupení v neděli v bloku „Jen pro ten dnešní den“.
+- Páteční set odpovídá programu Tvrdého jádra na plakátu pro 1. 4. 1988. Modrý tanky 000024 proto byly přidány do existujícího eventu 000006 jako performed, billing=null.
+- Nedělní set zůstává otevřený: Fobiazine uvádí neděli 3. 4., ale plakát umísťuje stejnojmenný blok do soboty 2. 4. Bez dalšího potvrzení nebyl založen event 3. 4. ani přidána druhá eventová vazba.
+- Změněné soubory: event 000006, profil band 000024, `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Indexy a counters beze změny; žádné nové ID.
