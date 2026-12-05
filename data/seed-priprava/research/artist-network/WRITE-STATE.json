@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
     "prepared_at": "2026-12-05T14:31:00+01:00",
@@ -66,118 +66,118 @@
       "audit_active_counts_and_indexes": true,
       "verify_reserved_ids_and_paths": true,
       "research_gorleben_programme_and_international_events": true,
-      "create_sanov1_profile": false,
-      "update_mch_band_profile": false,
-      "create_opatov_venue": false,
-      "create_wroclaw_venue": false,
-      "create_den_gra_hal_venue": false,
-      "create_gorleben_premiere_event": false,
-      "create_gorleben_final_event": false,
-      "create_wroclaw_festival_event": false,
-      "create_permutant_event": false,
-      "update_indexes": false,
-      "reserve_counters": false,
-      "validate_all_json_and_links": false,
-      "update_status_last": false,
-      "final_read_back": false,
-      "final_commit": false
+      "create_sanov1_profile": true,
+      "update_mch_band_profile": true,
+      "create_opatov_venue": true,
+      "create_wroclaw_venue": true,
+      "create_den_gra_hal_venue": true,
+      "create_gorleben_premiere_event": true,
+      "create_gorleben_final_event": true,
+      "create_wroclaw_festival_event": true,
+      "create_permutant_event": true,
+      "update_indexes": true,
+      "reserve_counters": true,
+      "validate_all_json_and_links": true,
+      "update_status_last": true,
+      "final_read_back": true,
+      "final_commit": true
     },
     "notes": "Research and pre-write audit complete. No entity write has occurred. Previous transaction committed and counters/status agree at 55/11/24/0. Production import=false.",
-    "validation": ""
+    "validation": "Final read-back passed. Active Git tree contains 56 bands, 14 venues, 28 events, 0 tours; counters.json and status.json both match 56/14/28/0. No duplicate active IDs by entity type. New events 000025–000028 parse and have expected MCH Band/Šanov 1 links; unknown venue for Martin remains null. All eight touched indexes parse and contain no duplicate IDs; paths match the created files. MCH Band profile 000055 and Šanov 1 profile 000056 read back. Status was written after the checkpoint, work log, repair log and dossier updates. Production import=false.",
+    "completed_at": "2026-12-05T14:43:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "antirockfest-86-kamenec-1986-20261205-27",
-    "completed_at": "2026-12-05T14:26:00+01:00",
+    "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
+    "completed_at": "2026-12-05T14:43:00+01:00",
     "entity_ids": [
-      "000054",
-      "000055",
-      "000011",
-      "000024",
-      "000021"
+      "000056",
+      "000012",
+      "000013",
+      "000014",
+      "000025",
+      "000026",
+      "000027",
+      "000028"
     ],
     "files": [
       {
-        "path": "json/band/cz/o/000054_orchestr-bissext.json",
-        "blob_sha": "c789ef36d4db57f4a98cb132e0387781e6e4b000"
+        "path": "json/band/cz/s/000056_sanov-1.json",
+        "blob_sha": "6cee7a20025b400c3d59ebafb6e64145be5e28fe"
       },
       {
         "path": "json/band/cz/m/000055_mch-band.json",
-        "blob_sha": "2c65fb5aab0e25e7d0bca6f7c3c730f0e34316d0"
+        "blob_sha": "8d47e4bad9ebe0b2d3aec8291e534688d2e80421"
       },
       {
-        "path": "json/venue/cz/000011_statek-janka-soldana.json",
-        "blob_sha": "500b0d631cc006f617969741506108c2f418f67b"
+        "path": "json/venue/cz/000012_kulturni-stredisko-opatov.json",
+        "blob_sha": "b290d87d2e5cef1ff8478f8cf93a3fa2e4c96688"
       },
       {
-        "path": "json/event/cz/1986/xx/1986-xx-xx_000024_antirockfest-86.json",
-        "blob_sha": "3f8f584d90f158c764049a292d20c35bf4f69df0"
+        "path": "json/venue/pl/000013_sal-vysoke-skoly-umeleckoprumyslove.json",
+        "blob_sha": "13a43347e7d4c209d64fa6c22c8564c349d417aa"
       },
       {
-        "path": "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
-        "blob_sha": "d7bce0e0859b0409a1c34deaec4b0e1bf5639679"
+        "path": "json/venue/dk/000014_den-gra-hal.json",
+        "blob_sha": "b97e8ebdbe41a8fb0841b82465bc75d18bb939c9"
       },
       {
-        "path": "json/band/cz/h/000031_hudebni-hluch.json",
-        "blob_sha": "19ed531e111706c3949044a705bd9e36916e2cda"
+        "path": "json/event/cz/1985/09/1985-09-13_000025_premiera-gorleben.json",
+        "blob_sha": "7b05e6438f2ea15c529d9495e7ad79f7e23f4f3b"
       },
       {
-        "path": "json/band/cz/k/000036_krecovy-zily.json",
-        "blob_sha": "3476fbfb262d1026341bf9e56e87bbc387f5307c"
+        "path": "json/event/sk/1986/12/1986-12-06_000026_derniere-gorleben.json",
+        "blob_sha": "2d3daa94c93d71721cec9996248ac2cdbfd3616d"
       },
       {
-        "path": "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
-        "blob_sha": "abdb00f213ffd339a95fa36acefc831ffe752d13"
+        "path": "json/event/pl/1989/11/1989-11-05_000027_festival-nezavisle-kultury.json",
+        "blob_sha": "d442bb4050b408fec2bcb4550897196ba59a94d0"
       },
       {
-        "path": "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
-        "blob_sha": "aa4b388aa7f6306ff3131486f3cf1cd0ff6e3909"
+        "path": "json/event/dk/1989/12/1989-12-02_000028_permutant-89.json",
+        "blob_sha": "878d8fe9eae543bb6966fc6186c43b5bca23bcaa"
       },
       {
-        "path": "json/band/cz/h/000053_hally-belly.json",
-        "blob_sha": "811aeab63b6d83c565eaa272b18af98362f733cf"
-      },
-      {
-        "path": "json/index/indexb_cz_m.json",
-        "blob_sha": "caa72835b1b806eb9be77730b218e6f8cd9ba630"
-      },
-      {
-        "path": "json/index/indexb_cz_o.json",
-        "blob_sha": "c4cd05ae74370e49abde469b6f01503b74744897"
+        "path": "json/index/indexb_cz_s.json",
+        "blob_sha": "bbc942405f9ac40287664a226d10979d867bfbac"
       },
       {
         "path": "json/index/indexv_cz.json",
-        "blob_sha": "ea01b1897c9eea31c1b83c037deff290ad7d7d50"
+        "blob_sha": "09bf527d34381d0afc2d4cf85cb191b45cfc2919"
       },
       {
-        "path": "json/index/indexe_cz_1986.json",
-        "blob_sha": "e141eeddb1c925cf7a16f214d26878ef17e51441"
+        "path": "json/index/indexv_pl.json",
+        "blob_sha": "5e1bcf17b49c46de63628f861f4e9cbc426e99d8"
+      },
+      {
+        "path": "json/index/indexv_dk.json",
+        "blob_sha": "7c8f7ea76327661108d4e02a8397428371d99a3c"
+      },
+      {
+        "path": "json/index/indexe_cz_1985.json",
+        "blob_sha": "baab69ff497095c81a1993f355e330ea5fe17895"
+      },
+      {
+        "path": "json/index/indexe_sk_1986.json",
+        "blob_sha": "7fd3f5c76b90b7ab44f1c475c129672ce79383d1"
+      },
+      {
+        "path": "json/index/indexe_pl_1989.json",
+        "blob_sha": "88fc11edab22322157bfe8e346b3e1aa70740da1"
+      },
+      {
+        "path": "json/index/indexe_dk_1989.json",
+        "blob_sha": "fb4271acd79413e152f721f0b5e198b42562f662"
       },
       {
         "path": "counters.json",
-        "blob_sha": "00991d2e69ad0369a04ee72b2b4eaaa284c98c34"
+        "blob_sha": "82f96e122d1f978053b4ffe124455fe2906aa72b"
       },
       {
         "path": "status.json",
-        "blob_sha": "541b095de3c782c3e6c088f2500bdeb84b572c34"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "ea3d3dab2042af201929cadd146d3a8c40e1bf0a"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "384376f468f268961674850285ef8aa565240f20"
-      },
-      {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "560adcd58bc0e2a02aa157c0075f15adc2bf59ea"
-      },
-      {
-        "path": "research/artist-network/nasrot-predecessors-full-band-documentation.md",
-        "blob_sha": "8e51502a2347e4a0aa11d510964536bd9f6575d3"
+        "blob_sha": "0e3c7c51036369c2a9ac37d549f3e0fc140e64fa"
       }
     ],
-    "validation": "All transaction files read back; 55/11/24/0 counts and counters/status agree; no duplicate active IDs; indexes and event links valid; status written last; production import=false."
+    "validation": "56/14/28/0; counters/status agree; no duplicate IDs; all new indexes and links verified; production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
