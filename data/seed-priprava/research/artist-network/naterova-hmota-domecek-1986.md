@@ -44,3 +44,11 @@ Starší source dossiers obsahují bývalá ID Nátěrové hmoty 000213, eventu 
 - Music Report, rozhovor o Noise Baru: https://www.music-report.cz/l/karlos%2C-sef-noise-baru-v-bohuslaicich-o-tom%2C-jak-udrzet-pri-zivote-hudebni-klub-%E2%80%9Ena-kraji-sveta%E2%80%9C/
 - Městská část Praha 20, výroční zpráva KC Horní Počernice 2018: https://www.pocernice.cz/app/uploads/2021/06/VZ-KC-2018.pdf#page=3
 - Městská část Praha 20, Kulturní centrum Domeček: https://www.pocernice.cz/mista/kulturni-centrum-domecek/
+
+## Hrádek u Hořic – undergroundová akce, květen 1988
+
+Oficiální historie Našrotu uvádí v květnu 1988 undergroundovou akci v Hrádku u Hořic. Mezi kapelami, které se představily, výslovně jmenuje Nátěrovou hmotu. Z dalších účinkujících uvádí Našrot (trio Hraboš, Martha, Jouza), Kmitací Adaptér (pozdější N.V.Ú.), Záři, Hudební Hluch, Naše Žití Visí na Vlásku a zkušební set Gumového Knedlíku s bubeníkem Jouzou. Křečové žíly se měly objevit, ale nakonec nepřijely.
+
+- Založen event 000020 s datem `1988-05-xx`, městem Hrádek u Hořic a bez venue_id; přesný prostor ani den nejsou v prameni uvedeny.
+- Nátěrová hmota 000029 je propojena jako performed. Ostatní kapely jsou zatím uvedeny v `lineup_note` bez band_id, protože jejich samostatné identity a profily je nutné ověřit a doplnit. Křečové žíly nejsou vedeny jako účinkující.
+- Zdroj: oficiální historie Našrotu, https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
