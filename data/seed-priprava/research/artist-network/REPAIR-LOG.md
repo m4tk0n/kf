@@ -228,3 +228,9 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Fresh read-back na HEAD `c42b15d7a897eae881ffd94a9e5c419b76a3c655` potvrdil všechny čtyři položky. Pět eventových/venue vazeb odpovídá očekávanému stavu.
 - Aktualizován `status.json` na 29 band / 9 venue / 19 event / 0 tour; `counters.json` odpovídá stejným hodnotám. WORK-LOG doplněn krokem 33.
 - Historická ID 000213, 000259 a 000088 nebyla znovu použita; source dossiers zůstaly beze změny. Produkční import neproveden.
+
+## Zápis Hrádku u Hořic – Nátěrová hmota, květen 1988 (2026-12-05)
+
+- Oficiální historie Našrotu potvrzuje, že Nátěrová hmota vystoupila na undergroundové akci v Hrádku u Hořic v květnu 1988. Založen event 000020 s datem 1988-05-xx a propojen band 000029 jako performed.
+- Přesný den a konkrétní prostor nejsou uvedeny; venue_id zůstává null. Další kapely uvedené v prameni jsou zaznamenány v lineup_note bez band_id, dokud nebudou ověřeny jejich identity a profily. Křečové žíly se měly objevit, ale nedorazily; nejsou vedeny jako performed.
+- Aktualizován indexe_cz_1988, counters.event 19→20, status.completed.events 19→20, profil Nátěrové hmoty, výzkumný dokument, checkpoint a WORK-LOG. Produkční import neproveden.
