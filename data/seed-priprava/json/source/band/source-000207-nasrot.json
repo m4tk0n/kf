@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "Našrot – JAM ’96 a koncertní historie 1992–1996",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální historie Našrotu potvrzuje vystoupení na festivalu JAM ’96 v Praze v červnu 1996 společně s Ministry, Bad Religion, Frankem Blackem, The Jesus Lizard, Godflesh a Slut. Retrospektiva pořadatelů JAM’26 doplňuje termín 20.–21. 6. 1996 a účast Rán těla.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000591",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den vystoupení Našrot v rámci dvoudenního festivalu není z oficiální historie kapely zřejmý; setlist.fm uvádí 20. 6. 1996."
+  ]
+}
