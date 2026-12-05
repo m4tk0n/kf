@@ -1846,3 +1846,15 @@ Zpracovat zahraniční koncerty a mini-turné Rakousko/Švýcarsko 1991, poté k
 
 ### Další krok – Našrot
 Pokračovat rokem **1993** v oficiální chronologii a paralelně dohledat dobové plakáty, koncertní záznamy a další účinkující. Ověřit, zda lze rozšířit line-up Football underground festu v Chrasti a identifikovat přesná místa akcí bez venue. Neopakovat již zapsané koncerty 1992.
+
+
+## Našrot – pokračování 1993, únor–květen (2026-12-05)
+
+- Doplněny eventy **000739–000749** podle oficiální chronologie: únor Futurum, Teplice, Ústí nad Labem; březen Liberec a pražský Bunkr; duben Kolín, Pardubice a undergroundová akce Kamenná u Jihlavy; květen Trutnov, Plzeň a Havlíčkův Brod.
+- V Kolíně poprvé zazněla „Purple Haze“. Možná účast Meat House Chicago I.R.A. v Bunkru, KŽ v Kamenné a Red Nose/KK v Havlíčkově Brodě zůstává nejistá; není vedena jako potvrzený line-up.
+- Každá akce má samostatný source dossier. Aktualizovány profil Našrotu 000207, jeho source dossier, index 1993 a čítače.
+- Pozor na název Futurum: existující venue 000187 je doložené až po znovuotevření v roce 1999, proto nebylo bez dalšího důkazu propojeno s pražským Futurem z února 1993.
+- Counters: band **868**, venue **195**, event **749**, tour **5**. Produkční import neproveden.
+
+### Další krok – Našrot
+Pokračovat červnem až prosincem 1993: Ústí nad Labem, Woodstock Svojšice, Rock festival Polná, Kutná Hora, Repre club, Klub 007, Mladá Boleslav-Debř, Olomouc Nausea, Teplice, Beroun, Plzeň, České Budějovice a Alterna Komotovka. Poté zpracovat 1994 a 1995. Neopakovat eventy 000603–000606 ani nově doplněné 000739–000749.
