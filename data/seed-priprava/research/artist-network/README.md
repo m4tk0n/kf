@@ -2650,22 +2650,16 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 ### Další přesné pokračování
 Prověřit další koncerty Nátěrové hmoty ve východních Čechách, zejména ověřit její účast na akci v Hrádku u Hořic v květnu 1988. Rozlišit skutečně odehrané vystoupení od pouhé zmínky či plánované účasti; současně dohledat dochovaný jaroměřský živý záznam a vyřešit rozpor prvního koncertu.
 
-## Nátěrová hmota – Hrádek u Hořic, květen 1988 (2026-12-05)
+## Hrádek 1988 – pětihopová síť Nátěrové hmoty a Hudebního hluchu (2026-12-05)
 
-- Oficiální historie Našrotu uvádí Nátěrovou hmotu mezi kapelami, které se představily na undergroundové akci v Hrádku u Hořic v květnu 1988.
-- Založen event 000020 s datem 1988-05-xx; Nátěrová hmota 000029 je propojena jako performed. Venue_id=null, protože přesný prostor není doložen.
-- Zdroj uvádí také Našrot, Kmitací Adaptér, Záři, Hudební Hluch, Naše Žití Visí na Vlásku a zkušební set Gumového Knedlíku; Křečové žíly se měly objevit, ale nepřijely. Tyto identity zatím zůstávají v lineup_note bez band_id, dokud nebudou ověřeny a doplněny profily.
-- Index CZ 1988 a counters/status aktualizovány na 20 akcí. Podrobnosti: `naterova-hmota-domecek-1986.md`.
-
-## Hrádek 1988 – pětihopová síť a další účinkující (2026-12-05)
-
-- Rozšířena rešerše eventu 000020 přes pět a více ověřených vazeb: Nátěrová hmota → akce; akce → Našrot (první koncert), Gumovej Knedlík (zkušební set s Jouzou), Kmitací Adaptér/N.V.Ú. (jedna identita v přejmenování) a Záře (Hrádek č. 3, květen 1988). Další dva účinkující potvrzení primárním seznamem jsou Hudební hluch a Naše žití visí na vlásku.
-- Křečový žíly jsou pouze plánovaná účast; Našrotův archiv uvádí, že nedorazily. Nejsou vedeny jako účinkující.
-- ČT Bigbít nezávisle podporuje Hrádek u Nechanic a květnovou dataci u Našrotu, Záře a N.V.Ú. Našrotův primární archiv používá variantu Hrádek u Hořic. Obě varianty zůstávají v dokumentaci, dokud nebude ověřeno, zda jde o stejnou lokalizaci; přesný sál/objekt není znám.
-- Detailní síť, profily k doplnění, jazykové hledání a ABS dotazy jsou v `naterova-hmota-hradek-1988-network.md`. Přímé fulltextové dotazy v eBadatelně a individuální ABS rešerše šesti nových kapel zůstávají otevřené; webové vyhledávání omezené na ebadatelna.cz není považováno za negativní archivní výsledek.
-- Zatím žádná nová kapela ani venue ID; aktivní event 000020 má jedinou strukturovanou kapelní vazbu na existující profil 000029. Ostatní potvrzené účinkující zůstávají v lineup_note do ověření identit a dokončení archivní rešerše.
-
-- Dílčí ABS nález: oficiální PDF APOPČB_2.pdf, s. 114, obsahuje evidenční záznam „Pavel Doležal, 16. 10. 1966“, krycí jméno KAMIL, S1 III/3. Není prokázáno, že jde o kytaristu „Pafku“ z Kmitacího Adaptéru/N.V.Ú.; jméno ani krycí jméno s kapelou nespojovat bez nezávislého ověření. Detail v `naterova-hmota-hradek-1988-network.md`.
+- Event **000020 – Undergroundová akce**, datum `1988-05-xx`, město **Hrádek u Nechanic**. Oficiální archiv Našrotu používá variantu „Hrádek u Hořic“; více nezávislých profilů ČT Bigbít (Našrot, Kmitací Adapter/N.V.Ú., Záře a Naše žití) podporuje Hrádek u Nechanic. Původní variantu zachovává lineup_note i source. Přesný den a konkrétní objekt nejsou známy; `venue_id=null`.
+- Strukturovaný line-up eventu 000020: Nátěrová hmota **000029**, Gumovej Knedlík **000030**, Hudební hluch **000031**, Kmitací Adapter/N.V.Ú. **000032**, Našrot **000033**, Naše žití visí na vlásku **000034**, Záře **000035**. Pořadí není doloženo. Gumovej Knedlík odehrál zkušební set s Jouzou, proto je veden jako performed. Křečový žíly **000036** se měly objevit, ale nedorazily; nejsou v line-upu.
+- Nové profily **000030–000037**: Gumovej Knedlík, Hudební hluch, Kmitací Adapter/N.V.Ú. (jedna identita), Našrot, Naše žití visí na vlásku, Záře, Křečový žíly a Maama. Křečový žíly a Maama jsou historické síťové vazby, nikoli účinkující eventu 000020.
+- Založen event **000021 – Koncert Hudebního hluchu**, Rožnov pod Radhoštěm, rok 1986 (`1986-xx-xx`), propojen band 000031. Dobové sdělení VONS v InfoCh 17/1987 uvádí rožnovskou produkci v roce 1986 a videozáznam, který měla StB získat při razii. Přesný den a venue nejsou doloženy; `venue_id=null`.
+- ABS nálezy zůstávají kvalifikované, ne jako potvrzené identity: Pavel Doležal (16. 10. 1966, KAMIL) není ztotožněn s kytaristou „Pafkou“ z N.V.Ú.; Jiří Rakaš (9. 3. 1962, LEDŮ I.) není bez dalšího ověření ztotožněn s hudebníkem z Hudebního hluchu. Žádné tvrzení o spolupráci s StB z těchto záznamů nevyvozujeme.
+- Další samostatná větev: **Jankova svatba, Obědné, 25. 1. 1986**. Spodní proudy potvrzují účast Hudebního hluchu a uvádějí line-up dalších osmi jmen: Adolf Morgenstern, Povinná slepota, Střeštidlo, Žaludeční vředy, Krokodýlova skupina, Největší svině, Posádková hudba Marného Slávy II a Präsidents. Event zatím nebyl založen, dokud nebudou prověřeny identity všech účinkujících a připraveny jejich profily.
+- Counters po transakci: **37 kapel, 9 míst, 21 akcí, 0 turné**. Žádné nové venue ID. Produkční import neproveden.
+- Detailní podklady a otevřené otázky: `naterova-hmota-hradek-1988-network.md`.
 
 ### Další přesné pokračování
-Provést samostatné ABS/eBadatelna dotazy pro Našrot, Gumovej Knedlík, Kmitací Adaptér/N.V.Ú., Záře, Hudební hluch a Naše žití visí na vlásku (včetně doložených variant názvů a osob). Poté vytvořit úplné či poctivě označené částečné profily a doplnit event 000020 o všechny potvrzené structured lineup vazby. Zachovat rozdíl mezi Kmitacím Adaptérem a N.V.Ú. jako dvěma názvovými fázemi jedné kapely, Křečový žíly neuvádět jako performed a nepřidělovat venue bez přesného objektu.
+Zpracovat Jankovu svatbu (Obědné 25. 1. 1986): ověřit identitu a historii všech osmi dalších uvedených kapel, provést individuální ABS/eBadatelna rešerši a poté založit event s úplným line-upem. Následně rozvinout pětihopovou větev Křečových žil přes sérii Pod tou strážní věží a Gumového Knedlíku přes Knyk 1983; znovu ověřit personální vazby a nevyvozovat StB identitu z homonymních archivních záznamů.
