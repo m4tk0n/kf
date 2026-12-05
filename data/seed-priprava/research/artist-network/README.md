@@ -2518,10 +2518,18 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - ČT Bigbít výslovně uvádí, že **Tři sestry 000025** v dubnu 1988 vystoupily na Rockfestu v rámci scény **Tvrdé jádro**; dramaturg Aleš Opekar vysvětluje jejich zařazení hudebními prvky na pomezí punku a pub-rocku.
 - Založen profil **Tři sestry 000025**: vznik v Praze 1985, původní sestava, personální vývoj 1985–1988, diskografie a zdroje. Aktualizován indexb_cz_t.json.
 - Přesný den účasti původně nebyl znám z profilu ČT a Tři sestry chyběly na reprodukovaném plakátu. Oficiální koncertní archiv Zóny A však uvádí Tři sestry jako spoluúčinkující na Rockfestu v Paláci kultury v Praze 1. 4. 1988 vedle Visacího zámku a HNF. Tím je přesný den potvrzen a Tři sestry 000025 jsou připojeny k eventu 000006 jako performed; pořadí vystoupení zůstává neznámé.
-- Aktivní čítače: **band 000025, venue 000007, event 000012, tour 000000**. Produkční import neproveden.
+- Aktivní čítače: **band 000025, venue 000007, event 000013, tour 000000**. Produkční import neproveden.
 
 ### Další přesné pokračování
 
 1. Dohledat původní Rockfest ’88 Zpravodaj a *Melodii* 6/1988; ověřit skutečné odehrání tří dosud pouze plánovaných kapel: F.P.B., Majklův strýček a Už jsme doma.
 2. Upřesnit přesné zařazení dvou vystoupení Modrých tanků v rámci Tvrdého jádra v dubnu 1988; nepřipojovat je k 1. 4. bez důkazu.
 3. Rekonstruovat program 2.–3. 4. 1988 a pokračovat doloženými koncerty HNF v roce 1987 a chronologicky v Jihlavě a okolí 1985–1986.
+
+
+## Zóna A + Tři sestry + Visací zámek + Masomlejn – Mladá Garda (23. 4. 1988)
+
+- Založen event **000013**: Bratislava, Internát Mladá Garda **000005**, přesné datum 23. 4. 1988.
+- Primární koncertní archiv Zóny A uvádí „23.04.1988 | Bratislava, Mladá Garda [ + Tři sestry, Visací zámek, Masomlejn ... ]“. Zóna A je vlastní kapela archivu; všichni čtyři účinkující jsou proto vedeni jako performed.
+- Aktualizovány profily Zóna A 000004, Tři sestry 000025, Visací zámek 000023 a Masomlejn 000002. Pořadí vystoupení a konkrétní sál nejsou známy; billing zůstává null. Další kapely skryté za výpustkou nebyly domýšleny.
+- Vytvořen indexe_sk_1988.json. Čítače: band 000025, venue 000007, event 000013, tour 000000. Produkční import neproveden.
