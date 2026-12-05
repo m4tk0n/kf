@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hnf-bratislava-rockovy-kolotac-20261205-02",
-    "prepared_at": "2026-12-05T19:10:00+01:00",
-    "operation": "add_hnf_1987_bratislava_rockovy_kolotac",
+    "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
+    "prepared_at": "2026-12-05T19:35:00+01:00",
+    "operation": "create_certovo_kolo_1987_full_lineup",
     "entity_types": [
       "band",
       "venue",
@@ -12,98 +12,69 @@
     ],
     "reserved_ids": {
       "band": [
-        "000004"
+        "000005",
+        "000006",
+        "000007",
+        "000008",
+        "000009",
+        "000010",
+        "000011",
+        "000012",
+        "000013"
       ],
       "venue": [
-        "000005"
+        "000006"
       ],
       "event": [
-        "000010"
+        "000011"
       ]
     },
     "entity_files": [
-      "json/band/sk/z/000004_zona-a.json",
-      "json/venue/sk/000005_internat-mlada-garda.json",
-      "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json"
+      "json/band/sk/k/000005_krokoband.json",
+      "json/band/sk/b/000006_bez-ladu-a-skladu.json",
+      "json/band/cz/k/000007_krasne-nove-stroje.json",
+      "json/band/cz/c/000008_ciment.json",
+      "json/band/sk/t/000009_tublatanka.json",
+      "json/band/cz/p/000010_psi-vojaci.json",
+      "json/band/cz/z/000011_z-kopce.json",
+      "json/band/cz/d/000012_dunaj.json",
+      "json/band/cz/l/000013_laura-a-jeji-tygri.json",
+      "json/venue/sk/000006_sportova-hala-pasienky.json",
+      "json/event/sk/1987/10/1987-10-26_000011_certovo-kolo.json"
     ],
     "index_files": [
-      "json/index/indexb_sk_z.json",
+      "json/index/indexb_sk_k.json",
+      "json/index/indexb_sk_b.json",
+      "json/index/indexb_cz_k.json",
+      "json/index/indexb_cz_c.json",
+      "json/index/indexb_sk_t.json",
+      "json/index/indexb_cz_p.json",
+      "json/index/indexb_cz_z.json",
+      "json/index/indexb_cz_d.json",
+      "json/index/indexb_cz_l.json",
       "json/index/indexv_sk.json",
       "json/index/indexe_sk_1987.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000010 links HNF band 000001, Masomlejn band 000002 and Zóna A band 000004.",
-      "Event 000010 links Internát Mladá Garda venue 000005.",
-      "Venue 000005 identifies the Mladá Garda student-dormitory site at Račianska 103, Bratislava; exact hall remains unknown."
+      "Event 000011 links 11 acts in documented running order: Krokoband 000005, HNF 000001, Zóna A 000004, Bez ladu a skladu 000006, Krásné nové stroje 000007, Ciment 000008, Tublatanka 000009, Psí vojáci/P.V.O. 000010, Z kopce 000011, Dunaj 000012 and Laura a její tygři 000013.",
+      "Event 000011 links to Športová hala Pasienky venue 000006.",
+      "The contemporary Západočeskej průser report and official Zóna A archive independently identify the event on 26 October 1987; Ladislav Snopko's testimony corroborates the October 1987 event at Pasienky."
     ],
     "checklist": {
-      "reserve_counters": true,
-      "create_band_profiles": true,
-      "create_venue_profiles": true,
-      "create_event_records": true,
-      "update_indexes": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "final_commit": true
+      "reserve_counters": false,
+      "create_band_profiles": false,
+      "create_venue_profiles": false,
+      "create_event_records": false,
+      "update_indexes": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "Legacy source dossiers for Zóna A, Rockový kolotoč and Mladá Garda are research leads only. Active identities and links are rebuilt with new IDs. Exact venue room and any additional performers remain unknown. No production import.",
-    "validation": {
-      "entity_counts": {
-        "bands": 1,
-        "venues": 1,
-        "events": 1
-      },
-      "ids": {
-        "band": "000004",
-        "venue": "000005",
-        "event": "000010"
-      },
-      "links": "Event 000010 links HNF 000001, Masomlejn 000002 and Zóna A 000004; venue 000005 resolves.",
-      "indexes": "indexb_sk_z.json, indexv_sk.json and indexe_sk_1987.json each contain the expected new path exactly once.",
-      "counters": {
-        "band": 4,
-        "venue": 5,
-        "event": 10,
-        "tour": 0
-      },
-      "source_checks": "All three entities have inline sources. Fresh GitHub read-back parsed every JSON file; entity types, IDs, event date, line-up and venue link passed.",
-      "production_import": false,
-      "checkpoint_sha": "58e8b3f93e96f1f038539531603cc5924d45ceef",
-      "work_log_sha": "cdd292effe989b7a23c8f3a59101bdc63d5fd4bb",
-      "status_sha": "6e569365dcd4ab1762d2cb07ea918c4a5e0fb069",
-      "final_readback": "All 11 affected JSON/Markdown files freshly read from GitHub. All JSON parsed; band, venue and event IDs/types, event date, all three lineup links, venue link, all indexes, counters, status and checkpoint/work-log entries passed."
-    },
-    "files": [
-      {
-        "path": "json/band/sk/z/000004_zona-a.json",
-        "blob_sha": "ffee9108114b9dfed216f09218b89ad833e1005b"
-      },
-      {
-        "path": "json/venue/sk/000005_internat-mlada-garda.json",
-        "blob_sha": "5f8af11fa8085fe9a4836202571f3b5a96e8db8e"
-      },
-      {
-        "path": "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
-        "blob_sha": "b5d77cf09658ebdd40b48fd9ecbc938d658d6461"
-      },
-      {
-        "path": "json/index/indexb_sk_z.json",
-        "blob_sha": "beced70431d594cf14702712330566862ba87f7f"
-      },
-      {
-        "path": "json/index/indexv_sk.json",
-        "blob_sha": "4a37d9a8d4d93b6160b8d0c5a0ba6688a2841068"
-      },
-      {
-        "path": "json/index/indexe_sk_1987.json",
-        "blob_sha": "8c2ffb2730fdea82ababb23b01f6e9dcc575ecde"
-      }
-    ],
-    "committed_at": "2026-12-05T19:25:00+01:00"
+    "notes": "The contemporary fanzine report is the primary running-order source. Krokoband is retained as a minimally documented band profile: only its name, Slovak rock description and performance on this date are currently established. The later retrospective list mentions Vidiek, but the contemporary report does not; Vidiek is not added to this event. No production import."
   },
   "last_completed": {
     "transaction_id": "hnf-bratislava-rockovy-kolotac-20261205-02",
