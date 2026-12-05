@@ -1,0 +1,32 @@
+{
+  "type": "event",
+  "title": "Tajný koncert Jaroslava Chromka – Dubčany",
+  "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0",
+  "domain": "pametnaroda.cz",
+  "reliability": "historical_sources",
+  "note": "Paměť národa uvádí Dubčany jako jedno z míst, kde Jaroslav Chromek uspořádal tajný koncert či hudební festival v roce 1986. Přesný den, konkrétní místo a účinkující nejsou doloženi; proto zůstává lineup prázdný a není vytvářena nová venue.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000882",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0",
+      "note": "Zdroj dokládá Chromkovu akci v daném místě a roce."
+    },
+    {
+      "url": "https://musicbase.net/chromek",
+      "note": "Zdroj dokládá Chromkovu akci v daném místě a roce."
+    }
+  ]
+}
