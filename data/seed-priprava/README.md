@@ -47,3 +47,13 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 - U každé akce rozlišovat plánované, skutečně vystupující, zakázané/zrušené a pouze zmíněné účastníky. Represivní zásah není důkazem, že ohlášená kapela vystoupila. Neznámá místa venkovských akcí neodvozovat z bydliště pořadatele.
 - Preferovat dobové plakáty, letáky, samizdat, Vokno, záznamy a svědectví účastníků; doplňovat archivní dokumenty StB/SNB, soudní spisy, akademické práce a institucionální hudební archivy. Zaznamenávat rozdíly mezi svědectvími a pozdějšími rekonstrukcemi.
 - Základní orientační zdroje: ČT Bigbít – Underground I/II a profily kapel (https://www.ceskatelevize.cz/specialy/bigbit/); Český archivní výzkum k undergroundu (https://usd.cas.cz/wp-content/uploads/CS_dejiny_web_komplet.pdf); ÚSTR – dokumenty a studie (https://www.ustrcr.cz/); historie PPU (https://plastic-people.cz/historie-skupiny/1971-1975/). Tyto přehledy slouží jako rozcestník, nikoli jako náhrada primárního ověření každé akce.
+
+## ID allocation and collision checks
+
+The staging database is being rebuilt from scratch. Apply these rules to every new catalogue record:
+
+- Each entity type has its own independent ID sequence starting at `000001`: bands, events, venues and tours.
+- Numeric IDs may be equal across different entity types (for example, band `000001` and event `000001`). They must never collide within the same entity type.
+- Before creating a band, event or venue, always perform a collision check against the current records and indexes of that entity type. Check exact names, aliases, alternate spellings and known identity/history information. Resolve whether a match is the same entity before creating anything.
+- Read the relevant type-specific counter and inspect existing/retired IDs before allocating an ID. Never reuse an ID that has already been allocated, including IDs belonging to deleted records.
+- After a successful write, update only that entity type's counter. Keep all work in staging; do not import these records into production as part of research.
