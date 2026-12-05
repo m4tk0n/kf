@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2684-iq-60/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional",
-  "note": "ČT Bigbít dokumentuje havířovskou punkovou skupinu, její sestavy, punk'n'rollový styl a koncertní historii. Rozhovor s Jaroslavem Sonnkem pro Ostravan přidává vzpomínku na krátké neohlášené vystoupení na pražské Valné hromadě v únoru 1983; přesné datum a místo tohoto vstupu nejsou jednoznačně určeny. ČT Bigbít navíc uvádí koncerty v Ostravě-Radvanicích, Hnojníku a Třanovicích v roce 1983; z prvních dvou jsou založeny samostatné year-only eventy 000290 a 000291. Třanovice zůstávají otevřené kvůli možné shodě se soukromou akcí Sboru hudby 000288.",
+  "note": "ČT Bigbít dokumentuje havířovskou punkovou skupinu, její sestavy, punk'n'rollový styl a koncertní historii. Rozhovor s Jaroslavem Sonnkem přidává vzpomínku na neohlášené vystoupení na pražské Valné hromadě v únoru 1983. ČT Bigbít uvádí Třanovice v roce 1983; archivní fotografie Paměti národa označuje IQ:60 jako účinkující na festivalu v Třanovicích 1982. Jde o dvě samostatné doložené časové stopy, nikoli o sloučení s eventem Sboru hudby 000288.",
   "links": [
     {
       "entity_type": "band",
@@ -42,6 +42,17 @@
         "title",
         "date",
         "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000561",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
         "lineup"
       ]
     }
