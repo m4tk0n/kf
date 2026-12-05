@@ -1,0 +1,57 @@
+{
+  "type": "event",
+  "title": "Našrot + Loaded + Bottom 12 – Teplice, listopad 1995",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu řadí koncert do listopadu 1995 v rámci 4 Maniacs Tour a uvádí Teplice, německé Loaded a kalifornské Bottom 12. Datum je proto zapsáno pouze na úrovni měsíce; konkrétní klub není znám a venue_id zůstává null.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000609",
+      "fields": [
+        "date",
+        "city",
+        "lineup",
+        "tour_id"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000005",
+      "fields": [
+        "name",
+        "start_date",
+        "stops"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000801",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000802",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Primární historie neuvádí přesný den ani konkrétní venue.",
+    "Pořadí kapel na koncertě není doloženo."
+  ]
+}
