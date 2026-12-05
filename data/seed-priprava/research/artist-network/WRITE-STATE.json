@@ -1,13 +1,12 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "rockfest-1988-day2-program-and-newsletter-20261205-13",
+    "transaction_id": "rockfest-1988-archive-locator-check-20261205-14",
     "prepared_at": "2026-12-05",
-    "operation": "document_day2_poster_and_primary_newsletter_locator",
+    "operation": "document_zpravodaj_gallery_and_melodie_access_limits",
     "entity_types": [
-      "event",
-      "band"
+      "research"
     ],
     "reserved_ids": {
       "band": [],
@@ -19,23 +18,20 @@
     "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "Poster page 175 in USTR book shows Saturday 2 April program across four rooms.",
-      "A photographed first page of Zpravodaj Rockfestu 88 confirms the official 1–3 April 1988 publication and event dates.",
-      "No Sunday 3 April program is present in the retrieved poster page; do not infer it."
+      "Punk.cz hosts 12 images captioned Rockfest 88 in a collection of historical printed materials; image contents are not individually machine-readable in the retrieved page.",
+      "Popmuseum says Melodie has no complete issue scans online; it provides covers and annual contents, while physical issues are available in its reading room."
     ],
     "checklist": {
-      "read_sources": true,
-      "transcribe_day2_program": true,
-      "locate_zpravodaj_scan": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "read_back": true,
-      "final_commit": true
+      "read_archive_pages": false,
+      "record_punkcz_gallery": false,
+      "record_melodie_access_status": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Research-only transaction; no entity IDs, event lineups, indexes or counters are to be changed.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified full Saturday 2 April program transcription, Sunday-program uncertainty note, first-page Zpravodaj scan reference, checkpoint and WORK-LOG. No entity files, IDs, event lineups, indexes or counters changed. Production import=false."
+    "notes": "Research-only update. No event or band records, IDs, indexes or counters are changed."
   },
   "last_completed": {
     "transaction_id": "rockfest-1988-day2-program-and-newsletter-20261205-13",
