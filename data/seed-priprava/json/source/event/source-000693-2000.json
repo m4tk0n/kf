@@ -1,0 +1,53 @@
+{
+  "type": "event",
+  "title": "Festival – Nové Veselí u Žďáru nad Sázavou, duben 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí festival v Novém Veselí v dubnu 2000 a jmenuje Zabloudil 000853, N.O.A., Mashy Muxx 000852 a Klafárek. N.O.A. a Klafárek nejsou bezpečně identifikovány; přesný den a areál festivalu nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000693",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000852",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000853",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
