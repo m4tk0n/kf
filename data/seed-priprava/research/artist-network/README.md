@@ -1996,3 +1996,18 @@ Provést audit CZ/SK indexů 1993 proti oficiální chronologii Našrotu 1992–
 
 ### Další krok – rekurzivní rozšíření Našrot 1994–2000
 Prověřit otevřené identitní a line-up stopy z existujících eventů, počínaje neověřenými kapelami v eventech 000788–000789, 000797, 000775, 000778, 000792 a festivalových eventech 000661–000708. Nezakládat nové koncerty Našrotu bez nového důkazu; rozvíjet jen doložené vazby a kontrolovat, zda už profily nebo eventy existují.
+
+
+## Našrot – předchůdci a havlíčkobrodský underground 1982–1988 (2026-12-05)
+
+- Založena samostatná výzkumná poznámka `nasrot-predecessors-1982-1988.md`.
+- Potvrzeny tři hlavní kořenové formace zakládající trojice Našrotu: **Křečový žíly**, **Gumovej knedlík 000233** a **Maama**. Křečový žíly jsou nejpřímější společný předchůdce – Hraboš, Martha a Jouza se v nich setkali v letech 1984–1985; Maama a Gumovej knedlík představují starší personální a scénové kořeny.
+- Zpřesněna časová osa 1982–1985: mini-underground-fest v Knyku na jaře 1983; společná sezení U Hnáta; akce „Pod tou strážní věží“ od května 1984 do září 1985; personální přechody mezi Maamou, Křečovými žilami, Gumovým knedlíkem a PVC; přerušení činnosti po odchodech na vojnu v říjnu 1985.
+- PVC, Polydur, Hayaya Band a Sfinx vedeny pouze jako související vedlejší personální větve, nikoli automaticky jako přímí předchůdci Našrotu.
+- Gumovej knedlík má existující profil 000233. Maama a Křečový žíly zatím nebyly nalezeny v načtených písmenných indexech CZ M/K; před založením profilů je nutné ověřit úplný strom a alternativní názvy. Žádné nové ID, event ani venue nebylo přiděleno.
+- ABS: pouze předběžné veřejné webové hledání názvů bez relevantního indexovaného výsledku; přímé vyhledávání v eBadatelně a dotazy na doložené osoby zůstávají otevřené. Negativní webový výsledek není archivní negativní rešerše.
+- Counters beze změny: band **877**, venue **195**, event **858**, tour **7**. Produkční import neproveden.
+
+### Další přesné pokračování – předchůdci Našrotu
+
+Prověřit úplný strom profilů a indexů pro Maamu a Křečový žíly; doplnit historii existujícího Gumového knedlíku 000233; poté detailně rozpracovat Knyk 1983 a jednotlivé akce „Pod tou strážní věží“ 1984–1985 včetně line-upů, míst a pořadatelů. Paralelně provést přímou rešerši eBadatelny ABS pro názvy kapel a doložené osoby. Nezakládat duplicitní eventy ani místa.
