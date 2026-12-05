@@ -389,3 +389,19 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 3. U Igelitu dohledat případné další nezávislé prameny k sestavě a demům; veřejné koncerty před rokem 2000 zatím doloženy nejsou.
 4. Rozvíjet Bon Pari přes konkrétní koncerty a dochované nahrávky 1984–1986, ale nezakládat event pouze podle názvu nahrávky.
 5. Mrtvá miminka ponechat jako neověřenou/fiktivní zmínku, dokud se neobjeví důkaz skutečné samostatné kapely.
+
+## Třanovice – festival 1982 a nová propojení (2026-12-05)
+
+- Založen event **000561 – Undergroundový festival 1982** v Třanovicích, rok-only, na statku Zuzany a Josefa Byrtusových **000166**. Přesná adresa ani den nejsou doloženy; pódium stálo na čele stodoly.
+- Line-up eventu propojuje **IQ:60 000242**, **Psí vojáci 000185**, **Třírychlostní Pepíček 000237**, **Analfabet Band 000664** a **Čím hůř, tím líp 000665**. První tři potvrzují popisky archivních fotografií, poslední dvě vyprávění Radomíra Kisse; Analfabet Band navíc potvrzuje Jiří Fiedor.
+- Založen profil **Analfabet Band 000664** (Havířov, underground; přesné roky a úplná sestava neznámé). Jiří Fiedor hrál na tamburínu, Radomír Kiss byl spojen s kapelou. Doplněna vazba na Kmochovu paralýzu **000563**, která vznikla po rozpadu Analfabet Bandu.
+- Založen profil **Čím hůř, tím líp 000665** (severomoravský underground; založil a vedl zpěvák Miroslav Zvára; podle akademické práce skupina fungovala do roku 1984).
+- Profil IQ:60, Psích vojáků a Třírychlostního Pepíčka doplněn o event 000561 a archivní popisky Paměti národa. IQ:60 má zároveň samostatnou stopu k Třanovicím 1983 z ČT Bigbít; 1982 a 1983 se neslučují.
+- Slepé střevo není v line-upu 1982: fotografie Paměti národa má sice popisek 1982, ale ČT Bigbít uvádí vznik skupiny v roce 1983 a akademická práce její účast na druhém ročníku 1983. Kounická kapela zůstává neidentifikovaná.
+- Opraven výzkumný dokument fanziny-1988-tranovice.md, doplněny source dossiers, indexy CZ a counters. Counters: band **665**, venue **166**, event **561**, tour **3**. Produkční import neproveden.
+
+### Další krok
+1. Ověřit, zda event Sboru hudby **000288** v září 1983 představuje druhý festivalový ročník, nebo samostatnou soukromou akci.
+2. Vyřešit rozpor kulturní dům vs. požární zbrojnice pro ročník 1985; venue nezakládat před identifikací.
+3. Prověřit poslední ročník 1986 v havířovské hospodě U Jelena a účast Psích vojáků.
+4. Pokračovat v rozpracované větvi Visací zámek/Bon Pari a ověřit koncert Visacího zámku na letní scéně PKOJF 30. 4. 1988.
