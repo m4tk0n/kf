@@ -1982,3 +1982,17 @@ Dokončit kontrolu června 1992 proti nezávislým rakouským zdrojům (festival
 
 ### Další krok – kontrola roku 1993
 Provést audit CZ/SK indexů 1993 proti oficiální chronologii Našrotu 1992–1996. Nezakládat znovu existující eventy; hledat pouze chybějící společné koncerty, nové spoluúčinkující, festivaly a ověřitelné venue. Zahraniční kapely neexpandovat do jejich samostatných koncertů mimo přímé vazby na CZ/SK scénu.
+
+
+## Našrot – audit a doplnění vazeb roku 1993 (2026-12-05)
+
+- Porovnána celá CZ 1993 indexace s oficiální chronologií Našrotu 1992–1996. Všechny koncerty z chronologie již mají eventy; nevznikl žádný duplicitní event. Eventy 000603–000606 jsou samostatné a nepřekrývají se s eventy 000739–000764.
+- Event **000751 – Woodstock, Svojšice** rozšířen o slovenský **Money Factor 000876**; identitu, původ ve Vojniciach, sestavu a diskografii dokládají CzechMusic a XPlaylist. Žánr zůstává heavy metal/hard rock.
+- Event **000752 – Rock festival, Polná** rozšířen o **Drunk President 000875** a **Charlie The Bomber 000874**. Drunk President je brněnská skupina první poloviny 90. let doložená retrospektivou Petra Korála a profilem Metal-Line; Charlie The Bomber je brněnská bluesrocková skupina doložená Bandzone a brněnskou retrospektivou. Přesné pořadí line-upu není doloženo.
+- Event **000755 – Klub 007** rozšířen o německé **Monkeys With Tools 000877** a propojen s venue **000101 – Klub 007 Strahov**. Profil vychází z ČT Bigbít a dobového německého fanzinu EB/Metronom 45 (10–11/1993, s. 37). Francouzská rockově-divadelní skupina zůstává neidentifikována.
+- Doplněny ověřitelné venue vazby: **000749 → 000195 Klub mládeže, Havlíčkův Brod** (zkratka KM), **000755 → 000101 Klub 007 Strahov**, **000758 → 000103 Klub Nausea, Olomouc**. Futurum v eventu 000739 zůstává bez venue ID: pražský klub Futurum z roku 1999 (000187) není bezpečně totožný s prostorem z roku 1993. Repre club 000754 a Alterna Komotovka 000764 zůstávají bez ověřené identity místa.
+- Red Nose a KK u eventu 000749 zůstávají jen nejistí možní účinkující; další neověřené názvy z festivalu v Polné nebyly importovány; francouzská skupina u eventu 000755 zůstává neidentifikována.
+- Aktualizovány čtyři profily a source dossiers, event line-upy, venue vazby, Našrotův profil/source dossier, kapelní indexy a čítače. Counters: band **877**, venue **195**, event **858**, tour **7**. Produkční import neproveden.
+
+### Další krok – rekurzivní rozšíření Našrot 1994–2000
+Prověřit otevřené identitní a line-up stopy z existujících eventů, počínaje neověřenými kapelami v eventech 000788–000789, 000797, 000775, 000778, 000792 a festivalových eventech 000661–000708. Nezakládat nové koncerty Našrotu bez nového důkazu; rozvíjet jen doložené vazby a kontrolovat, zda už profily nebo eventy existují.
