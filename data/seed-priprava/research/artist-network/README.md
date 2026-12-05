@@ -2679,3 +2679,18 @@ Zpracovat Jankovu svatbu (Obědné 25. 1. 1986): ověřit identitu a historii v�
 ### Další přesné pokračování
 
 Prověřit samostatnou akci/svatbu Romana Moravce v Obědném 8. 11. 1986: porovnat Paměť národa, katalog Klikotoč, ČT Bigbít a regest ABS 1539; ověřit Hally Belly/Hali Beli, Duševní otřes, Starou dobrou ruční práci a další jména. Poté pokračovat pětihopovou sítí Posádkové hudby Marného Slávy přes Vsetín, Kamenec, Libinu/Oskavu a Věrovany. Neopakovat Jankovu svatbu ani nepřisuzovat ABS regest konkrétní akci bez důkazu.
+
+
+## Předběžný průzkum další větve – svatba Romana Moravce, Obědné 8. 11. 1986
+
+- Spodní proudy a Klikotoč Records potvrzují samostatnou akci v témže kulturním domě jako Jankova svatba, tentokrát svatbu Romana Moravce dne **8. 11. 1986**.
+- Klikotoč uvádí sedm jmen: Řeřicha, Krokodýl, Zlínská dlažba, Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině a Duševní otřes.
+- Antonín Mikšík v Paměti národa potvrzuje, že šlo o druhou událost a že byla rozehnána policií. Nezaměňovat s klidnou Jankovou svatbou 25. 1. 1986.
+- ČT Bigbít uvádí také policejně rozehnaný koncert Hally Belly v Obědném, ale bez data; Hally Belly nejsou v sedmipoložkovém line-upu Klikotoče. Jejich účast na svatbě Romana Moravce proto není potvrzena.
+- ABS AKR 36, inventární jednotka 1539, obsahuje další seznam kapel z koncertů v Obědném v roce 1986. Regest neuvádí datum ani název akce; nebyl sloučen s line-upem Klikotoče.
+- Krokodýl není automaticky propojen s Brix Bar Bandem 000039; Řeřicha a vztah názvů Duševní otřes / Duševní deprese – Otřes / Otřes zůstávají nevyřešeny.
+- Zatím bez nových ID a bez aktivního eventu. Nejdříve ověřit identity účinkujících a provést individuální ABS/eBadatelna rešerši.
+
+### Další přesné pokračování
+
+Ověřit sedm jmen z Klikotoče a rozlišit je od širšího regestu ABS 1539 a od nedatovaného policejně rozehnaného koncertu Hally Belly. Teprve poté založit event 000023 a nové profily. Následně rozvinout vazby Posádkové hudby Marného Slávy na Kamenec, Libinu/Oskavu a Věrovany.
