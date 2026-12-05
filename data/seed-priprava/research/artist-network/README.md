@@ -461,3 +461,14 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 - Tentýž zdroj uvádí Plexis a „M M“ na svatbě v pronajatém sále roku 1984. V kombinaci s potvrzením ČT Bigbít, že derniéra Zastávky Mileč proběhla v září 1984 na punkové svatbě ve Slunečné, byl Plexis doplněn do existujícího eventu **000488**. „M M“ zůstává nerozklíčované a není v line-upu jako potvrzená identita.
 - ProjektPunk eviduje Bon Pari Live 1985 (nahráno 1985 nebo 1986) a dva různé Live záznamy 1986. Všechny tři nahrávky mají sestavu Jan Suk, Vlastimil Franěk, Petr David a Luboš Zelner; konkrétní koncertní datum, město a místo nejsou uvedeny. Zůstávají v diskografii, bez vytváření eventů.
 - Aktualizovány event 000488, profily Zastávka Mileč 000611, Plexis 000037 a Bon Pari 000612, source dossier Zastávky a nový source dossier eventu 000488. Žádné nové ID; counters beze změny. Produkční import neproveden.
+
+
+## Mrtvá miminka – identifikace „M M“ na svatbě ve Slunečné (2026-12-05)
+
+- Zkratka **„M M“** z retrospektivy plzeňského punku byla identifikována jako **Mrtvá miminka**. Důkaz tvoří dva texty Punk.cz: historie plzeňského punku uvádí „M M“ na svatbě v pronajatém sále roku 1984; retrospektiva Plexis výslovně uvádí, že Plexis v září 1984 vystoupili na svatbě ve Slunečné společně s Mrtvými miminky. Tentýž text později výslovně rozepisuje zkratku „MM“ jako Mrtvá miminka.
+- Založen částečný profil **000668 – Mrtvá miminka** a doplněn potvrzený účinkující do existujícího eventu **000488 – Punková svatba – derniéra Zastávky Mileč**. Bez nového eventu a venue; přesný den i pronajatý sál zůstávají neznámé.
+- Rozpor identity zůstává zaznamenán: rozhovor Martina Kopeckého popisuje člověka shánějícího zřizovatele pro kapelu tohoto jména, zatímco oficiální retrospektiva Visacího zámku označuje Mrtvá miminka za fiktivní název. Profil proto nemá domyšlenou sestavu, diskografii ani město původu.
+- Aktualizovány event 000488, index kapel CZ/M, source dossier a counters. Counters: band **668**, venue **170**, event **572**, tour **3**. Produkční import neproveden.
+
+### Další krok
+Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího zámku a IQ:60; nevracet se k již doložené identifikaci M M bez nového pramene.
