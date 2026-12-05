@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot – Pardubice, 1996-10-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí v říjnu 1996 koncert v Pardubicích, bez přesného dne, venue a dalších účinkujících. Záznam zachycuje pouze potvrzenou účast Našrotu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000624",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, venue a další účinkující nejsou uvedeni."
+  ]
+}
