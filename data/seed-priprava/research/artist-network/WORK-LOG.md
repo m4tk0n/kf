@@ -1,11 +1,3 @@
-## Krok 31 – Suchdolský hardcore, 10. 3. 1988
-- Datum zápisu: 2026-12-05
-- Primární pramen: Voknoviny č. 5, s. 3, „Suchdolský hardcore aneb Přehlídka chlivu“. Uvádí čtvrtek 10. 3. a koncert na kolejích v Suchdole.
-- Lineup a pořadí: Kritická situace (s dočasnou výpomocí zpěváka a bubeníka z P.S.), Suicidal Commando, P.S. Dobový text popisuje rychlou výměnu bubeníků před setem P.S.
-- Založen event 000016 (1988-03-10) a band profily 000026 Kritická situace, 000027 Suicidal Commando, 000028 P.S. Profily obsahují historii, sestavy v popisu, diskografii, aliasy a zdroje.
-- Místo je uvedeno jen jako koleje v Suchdole; konkrétní kolej není doložena, proto venue_id=null a nebylo přiděleno venue ID.
-- Změněné soubory: tři band profily, event 000016, indexy K/P/S a event CZ 1988, counters, status, `suchdol-hardcore-1988.md`, checkpoint README a WORK-LOG. Counters band 25→28, event 15→16.
-
 ## Krok 32 – Koncertní premiéra Suicidal Commando v Jahodnici
 - Datum zápisu: 2026-12-05
 - Historie na Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí první koncert Suicidal Commando 31. 7. 1987 v Jahodnici; před vystoupením kapela zkoušela pouze dvakrát.
@@ -38,4 +30,13 @@
 - Zahraniční rešerše: anglický Memory of Nations potvrzuje jinou – prosincovou 1988 – akci Našrotu v Hrádku; polské a německé přesné dotazy nepřinesly nezávislý relevantní pramen.
 - Změněné soubory: nový `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné nové entity, ID, indexy, čítače ani produkční změny.
 - Ověření: WRITE-STATE zůstává `committed` pro event 000020; active counters/status 29/9/20/0. Šest dalších kapel zůstává v lineup_note bez band_id do dokončení ABS a identity kontroly.
+
+## Krok 36 – ABS: rozlišení možného homonyma Pavla Doležala
+- Datum: 2026-12-05
+- Záměr: prověřit osoby spojené s novými kapelami v oficiálních evidencích ABS a nepřipsat archivní záznam nesprávnému člověku.
+- Provedeno: vyhledávání na oficiální doméně ABS a kontrola přepisu PDF `APOPCB_2.pdf`, str. 114, „Evidenční kniha archivovaných svazků“. Záznam obsahuje Pavla Doležala, datum narození 16. 10. 1966, krycí jméno KAMIL a organizační údaj S1, III/3. Další veřejné PDF výsledky ukázaly i jiné osoby stejného jména.
+- Rozhodnutí: nelze potvrdit, že jde o kytaristu Pavla „Pafku“ Doležala z Kmitacího Adaptéru/N.V.Ú.; hudební zdroje neuvádějí datum narození. Záznam ani krycí jméno KAMIL se proto s hudebníkem nespojují. Samotný archivní záznam není důkazem spolupráce ani viny.
+- Neúspěšné/otevřené hledání: dotazy na Petra Hrabalika, Jiřího Dvořáka, Josefa Bártu, Štěpána Málka a Pavla Bivoje Leiera nepřinesly jednoznačnou identifikaci. Přímý fulltext eBadatelny, rejstříky a sousední inventární jednotky nebyly prohledány; nejde o negativní výsledek ABS.
+- Změněné soubory: `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné entity, ID, indexy, counters ani produkční data nebyly změněny.
+- Ověření: nález je popsán s přesným typem pramene a URL; identita hudebníka zůstává otevřená, žádná archivní vazba nebyla přidána do profilu kapely.
 
