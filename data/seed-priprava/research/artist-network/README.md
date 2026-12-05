@@ -2299,3 +2299,19 @@ Dohledat další svědectví nebo fotografické popisky k parníku 1988 a určit
 - Klub Eden je doložen pro Extempore 15. 3. a 13. 12. 1978; KaSS Dubí pro premiéru nové sestavy Extempore 24. 3. 1978; Dělnický dům Prostějov pro předpremiéru Dům č.p. 112/34 dne 7. 4. 1978. KD Barikádníků (Barča) má doložené využití pro koncert k vydání rockového slovníku Kerrang v březnu 1994.
 - Události z let 1978 a 1994 nejsou v této dávce znovu zakládány; propojení na existující eventy je třeba provést až po řízené opravě historických duplicitních event ID (zejména 000444/000445 a dalších kolizí).
 - Counters po auditu stromu: **band 919, venue 208, event 893, tour 7**. Produkční import neproveden.
+
+
+## Oprava kolizí ID a sloučení duplicit (2026-12-05)
+
+- **Venue 000127:** Letní kino Vojnarka a Letní kino Na Vojnárce jsou jedna lokalita v Benátkách nad Jizerou. Profily a zdroje sloučeny pod 000127; ponechána jedna identita a jeden event 000428.
+- **Venue 000138:** Klub 1 – Strahov ponechává ID 000138; odlišný Klub Eden dostal nové ID **000205**. Koncert 15. 3. 1978 byl přečíslován na event **000893** a propojen s venue 000205.
+- **Venue 000139:** Kulturní dům Svítkov ponechává ID 000139; odlišné KaSS Dubí dostalo ID **000206**. Koncert 24. 3. 1978 byl přečíslován na event **000894** a propojen s venue 000206.
+- **Venue 000140:** R-klub (Vagon) ponechává ID 000140; historický Dělnický dům v Prostějově dostal ID **000207**.
+- **Venue 000196:** Areál Na Bojišti je kanonicky veden pod starším ID **000184**. Duplicitní profil 000196 byl odstraněn, event 000826 přesměrován na 000184 a zdrojové vazby sloučeny. Kulturní dům Barikádníků (Barča) dostal nové ID **000208** a event 000797 byl na něj napojen.
+- **Venue 000199 Dělnický dům Černovír** a **000204 Hospoda U Kaple** byly doplněny do českého venue indexu; obě ID jsou již rezervována v counters a jejich profily existují.
+- **Event 000428:** dvě souběžné kopie benefičního festivalu na Vojnárce byly sloučeny do jediného záznamu s úplným doloženým line-upem včetně neidentifikované Sody a se zachováním obou dobových source stop.
+- **Event IDs 000444 a 000445:** duplicity z roku 1978 byly přečíslovány na **000893** (Klub Eden) a **000894** (KaSS Dubí). Původní eventy z roku 1976 si ponechaly svá ID. Roční index 1978 byl doplněn.
+- Aktualizovány venue/event indexy a zdrojové vazby. Nové maximum: band **000919**, venue **000208**, event **000894**, tour **000007**. Produkční import neproveden.
+
+### Další pokračování
+Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčany 1986, U Potoka 1987, Na Pile a U Kaple 1988–1989, včetně samostatných line-upů a dat; paralelně dohledat datované koncerty F.P.B. na Strahově. Nevytvářet event bez konkrétního doložení.
