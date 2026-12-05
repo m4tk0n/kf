@@ -24,16 +24,16 @@ https://theses.cz/id/pk6zk0/Dolezal_Jakub_Hudebni_scena_na_Karvinsku.txt#page=32
 - **1982 – fotograficky identifikované kapely:** Psí vojáci, Třírychlostní Pepíček, IQ:60, Slepé střevo a blíže neurčená kapela z Kounic. Popisky fotografií Paměti národa výslovně spojují tyto snímky s festivalem 1982. U Slepého střeva je však datace sporná: ČT Bigbít uvádí založení až v roce 1983 a akademická práce je potvrzuje na druhém ročníku 1983. Proto není Slepé střevo zařazeno do line-upu 1982. Kounickou kapelu nelze identifikovat a nesmí dostat smyšlený název.
 - **1982 – další potvrzení účinkujících:** Analfabet Band (skupina Radomíra Kisse a Jiřího Fiedora; Fiedor hrál na tamburínu) a Čím hůř, tím líp (recesistická hornická kapela Miroslava Zváry). Účast obou potvrzuje příběh Radomíra Kisse na Paměti národa; Analfabet Band nezávisle potvrzuje také Jiří Fiedor na Moderní-Dějiny.cz.
 - **1983 – druhý ročník:** akademická práce uvádí, že návštěvnost vzrostla přibližně na 300–350 lidí a vystoupilo také Slepé střevo z Valašského Meziříčí. Již existující event 000288 je samostatně doložen jako zářijová soukromá akce Sboru hudby na statku v Třanovicích. Neprohlašovat automaticky tuto akci za celý festival ani slučovat její line-up s festivalem bez dalšího pramene.
-- **1985 – třetí ročník:** festival se kvůli obavám příbuzných přesunul mimo statek. Paměť národa uvádí místní kulturní dům, Moderní-Dějiny.cz požární zbrojnici. Jde o rozpor v identifikaci místa; venue zatím nezakládat.
-- **1986 – poslední ročník:** konal se v Havířově v hospodě U Jelena; na tomto ročníku vystoupili také Psí vojáci. Nejde o akci v Třanovicích.
+- **1985 – třetí ročník:** Jiří Fiedor ve své vzpomínce uvádí požární zbrojnici v Třanovicích; Paměť národa a bakalářská práce Jakuba Doležala uvádějí místní kulturní dům. Venue 000167 je založena podle přímé vzpomínky, ale přesná identita budovy zůstává sporná. Fiedor jmenuje jako účinkující například Druhou směnu v kovošrotu z Hradce (000195).
+- **1986 – poslední ročník:** konal se v Havířově v hospodě U Jelena (venue 000168); na tomto ročníku vystoupili také Psí vojáci (event 000563). Nejde o akci v Třanovicích.
 
 ### Důsledky pro katalog
 
 - Stávající event 000288 (Sbor hudby, statek Třanovice, září 1983) zachovat jako samostatnou doloženou akci, dokud nebude ověřeno, zda jde o festivalový ročník či jinou soukromou akci.
-- Nezakládat jeden sloučený event pro více ročníků. Pro ročníky 1982, 1983 a 1985 vést oddělené eventy, až budou ověřena data s přesností na rok a skutečné line-upy.
+- Nezakládat jeden sloučený event pro více ročníků. Eventy 000561 (1982), 000562 (1985) a 000563 (1986) jsou samostatné; druhý ročník 1983 zůstává otevřený kvůli možné shodě s eventem 000288.
 - Statek Radomíra Kisse a kulturní dům v Třanovicích jsou dvě odlišná místa. Nezaměňovat je. Přesná adresa statku ani oficiální název kulturního domu nejsou v použitých pramenech uvedeny.
-- Event 000561 – Undergroundový festival 1982 je založen s venue 000166 – Statek Zuzany a Josefa Byrtusových. Propojeny existující profily Psí vojáci (000185), IQ:60 (000242), Třírychlostní Pepíček (000237) a nově založené profily Analfabet Band (000664) a Čím hůř, tím líp (000665). „Třírychlostní Pepíčci“ v popisku fotografie jsou normalizováni na existující kapelu Třírychlostní Pepíček.
-- Slepé střevo není do line-upu 1982 zařazeno kvůli rozporu v dataci; jeho doložená účast na festivalu 1983 zůstává samostatnou vazbou k ověření. Kounická kapela je neidentifikovaná.
+- Event 000561 – Undergroundový festival 1982 je založen s venue 000166 – Statek Zuzany a Josefa Byrtusových. Propojeny profily Psí vojáci (000185), IQ:60 (000242), Třírychlostní Pepíček (000237), Analfabet Band (000664) a Čím hůř, tím líp (000665). „Třírychlostní Pepíčci“ v popisku fotografie jsou normalizováni na existující kapelu Třírychlostní Pepíček.
+- Založen profil Slepé střevo 000666 (Valašské Meziříčí, 1983–1986) a návazný profil Mňága a Žďorp 000667 (od 1987). Akademická práce potvrzuje Slepé střevo na druhém ročníku Třanovic 1983; event 000288 Sboru hudby zůstává samostatný, dokud nebude ověřeno, zda jde o stejnou akci. Popisek fotografie Slepého střeva s rokem 1982 je v rozporu se vznikem kapely 1983 a není použit pro event 000561. Kounická kapela je neidentifikovaná.
 - Cizojazyčné vyhledávání k těmto lokálním událostem zatím není dokončeno. Před uzavřením historických eventů provést přiměřenou rešerši v polštině a němčině.
 
 ## Zdroje
@@ -49,6 +49,8 @@ https://theses.cz/id/pk6zk0/Dolezal_Jakub_Hudebni_scena_na_Karvinsku.txt#page=32
 
 1. Vytěžit kompletní OCR Attacku č. 2/1988 a porovnat s č. 1, indexem fanzinů a existujícími profily.
 2. V samostatné větvi ověřit, zda event 000288 odpovídá některému koncertu Sboru hudby během festivalového ročníku 1983.
-3. Event 1982 je nyní založen jako 000561. Dále rozlišit druhý ročník 1983 od eventu Sboru hudby 000288 a vyřešit rozpor místa třetího ročníku 1985.
-4. Prověřit poslední ročník v Havířově 1986 (hospoda U Jelena) a případné vazby Psích vojáků; pokračovat ve vytěžování Voknovin 5–11/1988 bez opakování již zpracovaného čísla 4.
+3. Ověřit, zda event Sboru hudby 000288 představuje druhý festivalový ročník 1983; vyřešit rozpor požární zbrojnice vs. kulturní dům pro 1985.
+4. Doplnit úplný line-up ročníků 1985 a 1986, pokud se objeví další prameny; pokračovat ve vytěžování Voknovin 5–11/1988 bez opakování již zpracovaného čísla 4.
 5. Produkční import zůstává zakázán.
+
+- Doplněny profily Slepé střevo 000666 a Mňága a Žďorp 000667; Slepé střevo je propojeno jako předchůdce Mňágy, nikoli s festivalem 1982. Event 000562 (1985) zachycuje požární zbrojnici a doloženou účast Druhé směny v kovošrotu 000195; event 000563 (1986) zachycuje hospodu U Jelena a Psí vojáky 000185. Counters nyní band 667, venue 168, event 563, tour 3.
