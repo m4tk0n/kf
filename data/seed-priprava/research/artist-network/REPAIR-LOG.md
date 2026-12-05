@@ -185,3 +185,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Porovnání: oficiální plakát datuje páteční Tvrdé jádro na 1. 4. 1988. První páteční set proto patří do existujícího eventu 000006 a byl doplněn jako `performed`, billing=null.
 - Nevyřešený rozpor: Fobiazine umísťuje druhý set do neděle 3. 4., zatímco plakát uvádí blok „Jen pro ten dnešní den“ v sobotním programu 2. 4. Nedělní set nebyl připojen k eventu ani nebyl vytvořen nový event, dokud nebude rozpor potvrzen dalším zdrojem.
 - Read-back a dokumentace: upraven event 000006, band 000024, výzkumný dokument, checkpoint a WORK-LOG. Žádné nové ID, venue, index ani counter. Produkční import neproveden.
+
+## Rozpor v dataci fotografie Modrých tanků – neprovádět předčasný zápis Rockfestu 1987 (2026-12-05)
+
+- Punk.cz diskuse z 14. 1. 2008 obsahuje fotografii živého vystoupení s popiskem Kilča „Modrý Tanky Rock fest Praha 1987“.
+- ČT Bigbít, Fobiazine a Pork Pie naproti tomu uvádějí koncertní premiéru Modrých tanků v Noutonicích v březnu 1988. Původ fotografie ani její datace nebyly ověřeny; popisek proto zůstává rozpornou archivní stopou.
+- Oprava: přidána poznámka a zdroj do profilu band 000024 a výzkumné dokumentace. Nebyl založen event 1987, nebyla změněna chronologie ani eventové vazby.
+- Další ověření: dohledat autora fotografie Kilča nebo pamětníka, původní negativ/obálku a nezávislé potvrzení místa a data. Produkční import neproveden.
