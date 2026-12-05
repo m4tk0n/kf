@@ -333,3 +333,13 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Transakce Mrtvý miminka přečíslovala své eventy na 000032 (Slunečná), 000033 (Kladno) a 000034 (Stará Lysá). Staré soubory 000029–000031 byly odstraněny; indexy 1984/1985 byly opraveny na nové cesty.
 - Band profily 000057–000060 jsou jedinečné. Aktuální Git strom: 60 kapel, 15 míst, 31 akcí, 0 turné; event high-water counter 34 kvůli retired ID 29–31. Aktivní ID bez duplicit.
 - Counters reconciled to band=60, venue=15, event=34, tour=0. Status bude zapsán až po finálním read-backu. Produkční import neproveden.
+
+
+## Kolize ID při větvi Mrtvý miminka / Orchestr Bissext – 2026-12-05
+
+- Při souběžném zápisu Mrtvých miminek se ukázalo, že původní předběžný audit porovnal počty souborů a čítače, ale neověřil všechny obsazené event ID napříč celým stromem. Ve stejné době byly v jiné pracovní větvi použity event ID 000029–000031 a vzniklo venue 000015 Baráčnická rychta.
+- Mrtvým miminkům byla nejprve dočasně přidělena event ID 000029–000031. Po zjištění kolize byly jejich event soubory přeneseny na nová ID 000032–000034, indexy CZ 1984/1985 opraveny a dočasné soubory 000029–000031 odstraněny. Journal WRITE-STATE označuje 000029–000031 jako retired; tato ID se v této transakci nesmějí znovu použít.
+- Kolizní soubory souběžné větve Orchestr Bissext byly odstraněny samostatnými souběžnými commity a čekají na vlastní nové ID. Tato oprava je nepovažuje za dokončené ani je nepřepisuje.
+- Venue 000015 Baráčnická rychta je aktivní a zahrnuto do čítače. Po opravě: Git tree 60 band / 15 venue / 31 event / 0 tour; counters 60/15/34/0. Indexy Mrtvých miminek obsahují jen finální event ID 000032–000034.
+- Trvalá metodická oprava: před každou alokací porovnat konkrétní navržená ID proti všem názvům souborů a obsahům záznamů stejného typu v aktuálním Git tree; samotný čítač ani počet souborů nestačí. Při souběžných commitech znovu načíst strom i dotčené indexy těsně před zápisem a při konfliktu sloučit změny z čerstvého obsahu.
+- Po read-backu jsou aktivní band/event/venue ID unikátní. Produkční import neproveden.
