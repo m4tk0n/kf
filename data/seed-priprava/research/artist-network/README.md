@@ -2738,3 +2738,21 @@ Ověřit sedm jmen z Klikotoče a rozlišit je od širšího regestu ABS 1539 a 
 ### Další krok
 
 Založit Orchestr Bissext 000054, MCH Band 000055, Statek Janka Soldána 000011 a Antirockfest 86 event 000024. Rozšířit event 000021 o potvrzenou sestavu z Kamence. Poté pokračovat pětihopově přes program Gorleben/MCH Band a starší vazby obou kapel.
+
+
+## Dokončená větev – Kamenec u Rožnova a Antirockfest 86
+
+- Event **000021** rozšířen o potvrzenou společnou akci v Kamenci u Rožnova v roce 1986: Hudební hluch **000031**, Hally Belly **000053**, Stará dobrá ruční práce **000048**, Posádková hudba Marného Slávy **000043** a Orchestr Bissext **000054**. VONS/INFOCH, ČT Bigbít a USTR se shodují v roce a regionu; ponechán jeden event, bez vymyšleného dne či venue.
+- Nový event **000024 – Antirockfest 86**, místo **Statek Janka Soldána 000011**, Oskava u Uničova, datum pouze **1986-xx-xx**. MCH Band archiv uvádí 21. 6., profil Jana Soldána 24. 6. a ČT Bigbít u debutu Orchestru Bissext červenec; rozpor je uložen v eventu.
+- Nové profily: **000054 Orchestr Bissext** (dříve É Ucho Debil Accord Band; jedna identita) a **000055 MCH Band**. MCH Band na Antirockfestu vystoupil pod názvem Extempore a uvedl program Gorleben; Gorleben není samostatná kapela. Otakar/Ota Veverka je osoba bez band profilu; Vlasta Marek měl přednášku.
+- Event 000024 line-up: MCH Band 000055, Posádková 000043, Orchestr Bissext 000054, Hally Belly 000053, Křečový žíly 000036 a Otakar/Ota Veverka jako osoba. Pořadí není billing.
+- Counters/status po uzavření: **55 kapel, 11 míst, 24 akcí, 0 turné**. Produkční import neproveden.
+- Detailní podklady: nasrot-predecessors-full-band-documentation.md.
+
+### Další přesné pokračování – pětihopová síť
+
+1. Rozšířit MCH Band přes program Gorleben (1985–1986), další programy, koncertní archivy a mezinárodní vystoupení v Polsku, Německu, Nizozemsku a Dánsku.
+2. Rozšířit Orchestr Bissext/É Ucho Debil Accord Band přes předchozí kazety, programy 1985–1989, Žatec a další doložená místa.
+3. Prověřit další vazby Hally Belly a Staré dobré ruční práce přes Kamenec, Oskavu a Služetín 1987.
+4. Rozvinout Posádkovou hudbu Marného Slávy přes Věrovany, Kamenec a další doložené akce.
+5. Vrátit se ke Křečovým žilám přes sérii Pod tou strážní věží a jejich další historické vazby.
