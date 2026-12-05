@@ -522,3 +522,17 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 1. Zjistit, zda se dochoval dobový rozhovor, fotografie, demo nebo svědectví k Red Devils; bez nového pramene nepřidávat sestavu ani eventy.
 2. Prověřit Radka Šimůnka v Garáži a Marlene, zejména přesné období souběhu a doložené koncertní vazby; existující profily a eventy nejprve deduplikovat.
 3. Vrátit se k archivní stopě Igelitu: hledat konkrétní školu v Dejvicích a případné záznamy StB/SNB pouze na základě nového identifikátoru; současný veřejný online průzkum nepřinesl signaturu ani přímý dokument.
+
+
+## Garáž – konkrétní archivní stopa StB k Ivu Pospíšilovi (2026-12-05)
+
+- V personální větvi A 64 → Garáž je nyní dohledána konkrétní archivní signatura: diplomová práce **Jiřího Andrse, Česká nová vlna v rockové hudbě a politika přestavby 1986–1989**, FF UK, Praha 2020, s. 27–28 a pozn. 78, uvádí svazek **ABS, KR-766264 „ŽID“**, vedený na Iva Pospíšila z Garáže. Autor popisuje rešerši přibližně 500 osob z neoficiální rockové scény v evidencích ABS a tento svazek jmenuje výslovně.
+- Paměť národa publikuje přímé orální svědectví Iva Pospíšila: po koncertě Garáže na fotbalovém hřišti v Lipencích na počátku 80. let došlo k policejnímu zásahu, Pospíšil byl předvolán na Barťák a absolvoval první výslech StB; další výslechy v souvislosti s hudební činností pokračovaly podle jeho životopisného svědectví do konce 80. let. Přesné datum lipenecké akce z tohoto svědectví nevyplývá, proto nevzniká nový event.
+- Důležitá metodická hranice: **KR-766264 „ŽID“ je svazek vedený na osobu Iva Pospíšila**, nikoli doložený objektový svazek Garáže. Zatím nemáme přímý sken ani obsah spisu; archivní číslo známe z odborné citace. Nesmí se zaměňovat s důkazem spolupráce – KR je v práci definován jako kontrarozvědný svazek osoby sledované/řešené StB.
+- ABS výslovně upozorňuje, že veřejné protokoly jsou pouze orientační, nezobrazují všechny evidenční systémy a ani nalezený záznam nezaručuje dochování fyzického spisu. Pro další krok je nutné dohledat evidenční záznam KR-766264 v příslušném protokolu, ověřit archivní uložení a případně požádat ABS o zpřístupnění spisu. Zatím žádné další jméno, krycí jméno ani konkrétní zásah ke Garáži nepřipojovat.
+- Aktualizován profil a source dossier Garáže **000548**. Nové kapely, eventy ani místa nepřidány; counters zůstávají band **670**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Prověřit KR-766264 „ŽID“ v archivních evidenčních protokolech ABS a zjistit datum registrace, druh svazku, útvar, archivní uložení a případné navazující číslo; nepřebírat jiné záznamy jen podle shody jména.
+2. Prověřit, zda se dochoval denní/operativní záznam k policejnímu zásahu na koncertě Garáže v Lipencích; nejprve určit přesné datum z pamětnických pramenů nebo fotografií.
+3. Vraťit se k personální trase Radek Šimůnek → Garáž → Marlene; ČT Bigbít potvrzuje, že Šimůnek byl v Garáži před nástupem do Marlene. Nezakládat duplicitní eventy, protože existující koncertní propojení A 64/Garáž už je evidováno.
