@@ -1,51 +1,68 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "suicidal-commando-jahodnice-debut-19870731-event-20261205-21",
+    "transaction_id": "ps-naterova-hmota-domecek-1986-jaromer-1985-20261205-22",
     "prepared_at": "2026-12-05",
-    "operation": "create_suicidal_commando_debut_concert_event_at_jahodnice",
+    "operation": "create_naterova_hmota_profile_domecek_1986_and_jaromer_1985_events",
     "entity_types": [
+      "band",
+      "venue",
       "event"
     ],
     "reserved_ids": {
-      "band": [],
-      "venue": [],
+      "band": [
+        "000029"
+      ],
+      "venue": [
+        "000009"
+      ],
       "event": [
-        "000017"
+        "000018",
+        "000019"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/event/cz/1987/07/1987-07-31_000017_suicidal-commando-debut-jahodnice.json"
+      "json/band/cz/n/000029_naterova-hmota.json",
+      "json/venue/cz/000009_domecek-horni-pocernice.json",
+      "json/event/cz/1985/12/1985-12-xx_000018_naterova-hmota-jaromer.json",
+      "json/event/cz/1986/09/1986-09-xx_000019_ps-fpb-naterova-hmota-domecek.json"
     ],
     "index_files": [
-      "json/index/indexe_cz_1987.json"
+      "json/index/indexb_cz_n.json",
+      "json/index/indexv_cz.json",
+      "json/index/indexe_cz_1985.json",
+      "json/index/indexe_cz_1986.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Disorderbrain history cites fanzine Attack no. 2 and gives Suicidal Commando debut as 31 July 1987 at Jahodnice.",
-      "Create event 000017 with exact date, city Praha, venue_id=null and descriptive venue_name Jahodnice because exact building is unknown.",
-      "Link only Suicidal Commando 000027 as performed; the source does not identify other acts or a specific venue.",
-      "Add event 000017 to CZ 1987 event index and advance event counter/status 16->17."
+      "Event 000019 -> F.P.B. 000019 (performed; billing order unknown).",
+      "Event 000019 -> P.S. 000028 (performed; two-song guest appearance between the two main bands).",
+      "Event 000019 -> Nátěrová hmota 000029 (performed; billing order unknown).",
+      "Event 000019 -> Domeček 000009 (historical Domeček, Votuzská 322/12, Praha-Horní Počernice).",
+      "Event 000018 -> Nátěrová hmota 000029 (performed; Jaroměř, late December 1985; venue unknown)."
     ],
     "checklist": {
-      "verify_date_source": true,
-      "verify_event_not_existing": true,
-      "create_event": true,
-      "update_event_index": true,
-      "update_counters": true,
-      "update_status": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "read_back": true,
-      "final_commit": true
+      "verify_legacy_dossiers_and_identity": false,
+      "verify_source_conflict": false,
+      "create_naterova_hmota_profile": false,
+      "create_domecek_venue": false,
+      "create_jaromer_1985_event": false,
+      "create_domecek_1986_event": false,
+      "update_band_index": false,
+      "update_venue_index": false,
+      "update_event_indexes": false,
+      "reserve_counters": false,
+      "read_back_and_validate": false,
+      "update_status": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "final_commit": false
     },
-    "notes": "Single-band debut event; source references fanzine Attack no. 2 but scan not yet located. No venue ID or additional lineup members.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified event 000017 on 1987-07-31 in Jahodnice with Suicidal Commando 000027 as performed. Source article cites fanzine Attack no. 2; exact building and other acts remain unknown, so venue_id=null and only one band linked. Event index CZ 1987 contains 000017; counters/status now 28 bands, 8 venues, 17 events, 0 tours. Research note, checkpoint, WORK-LOG and REPAIR-LOG read back. Production import=false."
+    "notes": "Five verified graph edges. Reconcile legacy dossier IDs 000213/000259/000088 as retired identifiers only; do not reuse or rewrite json/source archives. PNBO records a late-Dec 1985 premiere in Jaroměř; pisnicky-akordy.cz claims first gig in Dec 1984 in Dobruška. Record only the source-backed 1985 performance, leave the first-concert dispute unresolved, and do not create an unverified 1984 event. P.S. played two songs between the two main acts at Domeček; main-act order is unknown. The exact Jaroměř venue is unknown."
   },
   "last_completed": {
     "transaction_id": "suicidal-commando-jahodnice-debut-19870731-event-20261205-21",
