@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot – festival v Ledči nad Sázavou, srpen 1997",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí v srpnu 1997 festival v Ledči nad Sázavou; popisuje policejní přítomnost a pád rampy s reflektory. Neuvádí přesný den, konkrétní areál ani další účinkující.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000635",
+      "fields": [
+        "date",
+        "city",
+        "event_type",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, areál a line-up nejsou doloženy."
+  ]
+}
