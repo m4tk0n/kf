@@ -1,15 +1,3 @@
-## Krok 35 – Pětihopová rešerše sítě Hrádek 05/1988
-- Datum: 2026-12-05
-- Záměr: rozšířit event 000020 přes pět a více ověřených vazeb a připravit úplné profily všech identifikovaných účinkujících.
-- Provedeno: ověřena primární historie Našrotu a nezávislé profily ČT Bigbít pro Našrot, Gumovej Knedlík, Kmitací Adaptér/N.V.Ú., Záři, Hudební hluch a Naše žití visí na vlásku; doplněna akademická práce UHK, Česká hudební databáze N.V.Ú., Memory of Nations (EN) a obecní web Hrádku.
-- Potvrzené vazby: event 000020 → Nátěrová hmota 000029; event → Našrot (první koncert); event → Gumovej Knedlík (zkušební set s Jouzou); event → Kmitací Adaptér/N.V.Ú. (jedna identita v přejmenování); event → Záře (Hrádek č. 3, květen). Primární archiv dále uvádí Hudební hluch a Naše žití visí na vlásku.
-- Negativní/nejisté nálezy: Křečový žíly byly očekávány, ale nedorazily; nesmějí být vedeny jako performed. Naše žití má poslední koncert v Hrádku u Nechanic při Robertově svatbě, ale ČT neuvádí měsíc; květnové zařazení stojí na primárním seznamu Našrotu. Našrot uvádí Hrádek u Hořic, ČT Hrádek u Nechanic; přesný objekt není znám.
-- ABS: veřejné vyhledávání s omezením na ebadatelna.cz nevrátilo konkrétní záznamy, ale přímé fulltextové dotazy, rejstříky a sousední inventární jednotky nebyly prohledány. Není to negativní archivní výsledek; individuální rešerše šesti kapel zůstává povinným dalším krokem.
-- Zahraniční rešerše: anglický Memory of Nations potvrzuje jinou – prosincovou 1988 – akci Našrotu v Hrádku; polské a německé přesné dotazy nepřinesly nezávislý relevantní pramen.
-- Změněné soubory: nový `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné nové entity, ID, indexy, čítače ani produkční změny.
-- Ověření: WRITE-STATE zůstává `committed` pro event 000020; active counters/status 29/9/20/0. Šest dalších kapel zůstává v lineup_note bez band_id do dokončení ABS a identity kontroly.
-
-
 ## Krok 36 – ABS: rozlišení možného homonyma Pavla Doležala
 - Datum: 2026-12-05
 - Záměr: prověřit osoby spojené s novými kapelami v oficiálních evidencích ABS a nepřipsat archivní záznam nesprávnému člověku.
@@ -18,6 +6,7 @@
 - Neúspěšné/otevřené hledání: dotazy na Petra Hrabalika, Jiřího Dvořáka, Josefa Bártu, Štěpána Málka a Pavla Bivoje Leiera nepřinesly jednoznačnou identifikaci. Přímý fulltext eBadatelny, rejstříky a sousední inventární jednotky nebyly prohledány; nejde o negativní výsledek ABS.
 - Změněné soubory: `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné entity, ID, indexy, counters ani produkční data nebyly změněny.
 - Ověření: nález je popsán s přesným typem pramene a URL; identita hudebníka zůstává otevřená, žádná archivní vazba nebyla přidána do profilu kapely.
+
 
 
 ## Krok 37 – Strukturovaný line-up Hrádku a síť Hudebního hluchu
@@ -32,12 +21,14 @@
 - Změněné soubory: osm band JSON, dva event JSON (jeden nový, jeden přejmenovaný/rozšířený), šest band indexů, dva event indexy, counters, checkpoint, WORK-LOG a REPAIR-LOG. Žádné nové venue ID. Produkční import neproveden.
 
 
+
 ## Krok 38 – Finální read-back, zdrojové URL a opravy profilu
 - Datum: 2026-12-05
 - Provedeno: znovu načteno všech osm nových band profilů, event 000020 a 000021, indexy G/H/K/M/N/Z a event indexy 1986/1988, counters, status a dokumentace. Všechny entity parsují jako JSON, identity_id odpovídá ID, line-up eventu 000020 odkazuje na existující profily a event 000021 na Hudební hluch 000031.
 - Opraveny URL ČT Bigbít pro Hudební hluch, Naše žití a Maamu na kanonické cesty s /ceskoslovensko/. Profil Maamy doplněn o skutečnost, že nikdy veřejně nekoncertovala a její „koncerty“ byly zvukové happeningy. Profil Našrotu zpřesněn: kapelu založili Hraboš a Martha v březnu 1988, Jouza se připojil zhruba o měsíc později; doplněna diskografie do roku 2000. Profil Záře doplněn o Hrádek č. 1 (1985) a č. 2 (1986).
 - Kontrola katalogu: aktivní strom 37 band / 9 venue / 21 event; žádné duplicitní aktivní ID. Event 000020 má sedm potvrzených účinkujících, Hrádek u Nechanic; stará cesta s variantou Hrádek u Hořic odstraněna. Event 000021 je pouze roční záznam z Rožnova, bez vymyšleného dne či venue.
 - Counters a status se shodují: band=37, venue=9, event=21, tour=0. Status.json byl zapsán až po validaci ostatních souborů. WRITE-STATE byl po závěrečném read-backu uzavřen jako committed. Produkční import neproveden.
+
 
 ## Krok 39 – Jankova svatba v aktivním staging katalogu
 - Datum: 2026-12-05
@@ -49,3 +40,13 @@
 - Změněné soubory: 10 band JSON, 1 venue JSON, 1 event JSON, 8 band indexů (včetně nového A), venue index CZ, event index CZ 1986, counters, profil Hudebního hluchu, výzkumný dossier, checkpoint, WORK-LOG a REPAIR-LOG. Status.json bude zapsán jako poslední datový soubor po read-backu.
 - Nový stav po zápisu: counters 47/10/22/0. Produkční import neproveden.
 - Další větev: samostatná svatba Romana Moravce v Obědném 8. 11. 1986 a možné další koncerty v Obědném; porovnat s ABS jednotkou 1539 bez předčasného sloučení.
+
+## Krok 40 – Oddělení druhé svatby v Obědném a předběžný line-up
+- Datum: 2026-12-05
+- Zdroje: Klikotoč Records „Dnes v Obědné je svatba“, Paměť národa – Antonín Mikšík, Spodní proudy a ČT Bigbít.
+- Potvrzena samostatná svatba Romana Moravce v Kulturním domě Obědná dne 8. 11. 1986; Antonín Mikšík ji výslovně označuje jako druhou událost po Jankově svatbě a potvrzuje policejní zásah.
+- Klikotoč uvádí sedm účinkujících: Řeřicha, Krokodýl, Zlínská dlažba, Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině a Duševní otřes. Event 000023 ani nové profily zatím nevytvořeny; identity je třeba prověřit.
+- ČT Bigbít potvrzuje také policejně rozehnaný koncert Hally Belly v Obědném, ale bez data; Hally Belly nejsou v line-upu Klikotoče, účast na svatbě Romana Moravce není potvrzena.
+- ABS AKR 36, jednotka 1539, uvádí pro Obědné v roce 1986 odlišný seznam kapel bez data a názvu akce. Není sloučen ani s Jankovou svatbou, ani se svatbou Romana Moravce.
+- Krokodýl není automaticky propojen s Brix Bar Bandem 000039; Řeřicha a vztah názvů Duševní otřes / Duševní deprese – Otřes / Otřes zůstávají nevyřešeny.
+- Aktivní katalog se nemění: 47 kapel, 10 míst, 22 akcí, 0 turné. Žádné nové ID. Produkční import neproveden.
