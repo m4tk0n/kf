@@ -44,4 +44,4 @@
 - Datum: 2026-12-05
 - Zapsány band profily 000061–000067, eventy 000038–000039 a indexy B/D/I/K/P/T, CZ 1987 a SK 1982. Přidán výzkumný dossier `iq60-tranovice-1982-1987-network.md`.
 - Třanovice 1987 obsahují sedm doložených účinkujících; Létorocky 1982 tři. Přesná data zůstala v měsíční přesnosti, místa bez potvrzené identity mají venue_id null.
-- Ověření po zápisu: JSON, ID, zdroje, event→band vazby, indexy a čítače; případné chyby opravit před označením transakce committed. Produkční import neproveden.
+- Finální read-back: všech 9 nových JSON entit parsuje; profily mají zdroje; eventy 000038/000039 mají všech 10 účastnických vazeb na aktivní band profily. Dotčené indexy B/D/I/K/P/T, CZ 1987 a SK 1982 obsahují každou novou položku právě jednou a bez duplicit. Git tree: 67 band / 15 venue / 36 event / 0 tour; filename ID kolize žádné. Counters 67/15/39/0; status bude aktualizován jako poslední datový soubor. Produkční import neproveden.
