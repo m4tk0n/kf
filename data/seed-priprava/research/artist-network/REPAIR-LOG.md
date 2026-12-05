@@ -310,3 +310,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Indexy M/O, CZ venues a CZ 1986 events obsahují nové položky právě jednou. Line-upy eventů 000021 a 000024 mají unikátní band_id a osobní účinkující bez band_id.
 - Datum Antirockfestu zůstává 1986-xx-xx kvůli rozporu 21. 6. / 24. 6. / červenec. Produkční import neproveden.
 - Transakce antirockfest-86-kamenec-1986-20261205-27 je připravena k finálnímu označení committed v WRITE-STATE.json.
+
+
+## Předběžný audit MCH Band – 2026-12-05 14:31 CET
+- Předchozí transakce committed; counters/status 55/11/24/0; aktivní tree 55/11/24; žádné duplicitní ID. Volná ID band 000056, venues 000012–000014, events 000025–000028.
+- Ověřeny nové větve MCH Band: Gorleben premiéra 13. 9. 1985 KS Opatov, derniéra 6. 12. 1986 Martin; Wrocław 5. 11. 1989 s MCH Band a Šanov 1; Permutant ’89 2. 12. 1989 Den Grå Hal.
+- Nový profil bude pouze Šanov 1; žádný profil pro Gorleben ani Extempore.
+- Zatím žádné katalogové zápisy ani změny counters. Produkční import neproveden.
