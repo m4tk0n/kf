@@ -1247,3 +1247,9 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Prověřit, zda Waltari 28. 2. a 5. 7. 1993 představují další samostatné koncerty v U Zoufalců; prosincová první návštěva 1992 je už doložena a zapsána jako event 000601.
 2. Chumbawamba 2. 5. 1993: hledat nezávislé svědectví nebo dobový program; dosavadní přímé potvrzení se týká pouze 1. 5.
 3. Pokračovat koncertní historií Slut 1997–2000 a návazností na Mud Pies a OTK; nepřekračovat datum 31. 12. 2000.
+
+
+### Turné Pearl Harbor / Los Bohemos – doplnění vazby (2026-12-05)
+- Založeno turné **000004 – Pearl Harbor / Los Bohemos European Tour 1993**. Jde o popisný název podle účinkujících a roku; dobový inzerát X’N’O oficiální název turné neuvádí.
+- Itinerář TRUST 40/1993 pokrývá 12.–27. 6. 1993. Do české sítě jsou propojeny pouze pražské zastávky: event **000599** (21. 6., Klub 007, announced) a event **000600** (22. 6., U Zoufalců, performed). Oba eventy mají `tour_id` **000004** a tour obsahuje band IDs 000793 a 000794. Zahraniční zastávky nejsou v této větvi samostatně zakládány.
+- Counters: band **795**, venue **178**, event **602**, tour **4**. Produkční import neproveden.
