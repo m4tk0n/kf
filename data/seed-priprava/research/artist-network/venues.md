@@ -48,6 +48,8 @@ Názvy míst jsou zachovány tak, jak je uvádí pramen. Stejná obec ani podobn
 | V-KOUZELNA-KRAJINA | Kouzelná krajina | Bor u Tachova | Vipýchaná fčela – 25. 12. 2010 | archivní název |
 | V-SPORTAREAL-DOBRIC | sportovní areál | Dobříč | opakované koncerty Adult Misery 2011–2015 | generický název; místo neidentifikováno |
 
+| V-NARODNI-DUM-ZHILE | Národní dům | Žihle | Zputnik, Do řady!, Plexis a Šanov 1 – společný koncert 22. 10. 2011 | archivní název, přesnou identitu objektu ověřit |
+
 ## Otevřené kontroly
 
 1. Doplňovat přesné adresy jen z důvěryhodných archivů, mapových/klubových profilů nebo dobových plakátů.
