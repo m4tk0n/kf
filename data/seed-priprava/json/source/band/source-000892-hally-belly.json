@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/4686-hally-belly/",
   "domain": "ceskatelevize.cz",
   "reliability": "secondary",
-  "note": "Pražská undergroundová pub-rocková kapela založená kolem roku 1985. ČT Bigbít uvádí účast na statku Janka Soldána v Oskavě-Libině v roce 1986, společně s MCH Bandem, Orches­trem Bissext a Posádkovou hudbou Marného slávy. Profil doplňuje oficiální web kapely. Další potvrzená účast: svatba Romana Moravce v Obědném 8. 11. 1986, doloženo svědectvím Antonína Mikšíka v práci Lukáše Haberlanda; event 000876.",
+  "note": "Pražská undergroundová pub-rocková kapela založená kolem roku 1985. ČT Bigbít uvádí účast na statku Janka Soldána v Oskavě-Libině v roce 1986, společně s MCH Bandem, Orches­trem Bissext a Posádkovou hudbou Marného slávy. Profil doplňuje oficiální web kapely. Další potvrzená účast: svatba Romana Moravce v Obědném 8. 11. 1986, doloženo svědectvím Antonína Mikšíka v práci Lukáše Haberlanda; event 000876. Hally Belly vystoupila v polovině září 1989 na parníku při oslavě Dinových narozenin (event 000893).",
   "links": [
     {
       "entity_type": "band",
@@ -35,6 +35,15 @@
         "title",
         "date",
         "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000893",
+      "fields": [
+        "title",
+        "date",
         "lineup"
       ]
     }
