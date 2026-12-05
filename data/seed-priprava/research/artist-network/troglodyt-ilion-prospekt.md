@@ -38,3 +38,18 @@ Diplomová práce Anny Vlčkové poskytuje širší orientační rámec: českob
 3. Hledat koncertní programy, plakáty, fotografie, regionální tisk a nahrávky z let 1978–1985; odlišit datum vzniku kapely od první doložené akce.
 4. Prověřit lokální archivy a archivní evidenci ABS podle metodiky; dosud nebyla provedena přímá rešerše eBadatelny pro Ilion, Prospekt ani uvedené osoby.
 5. Teprve při nalezení konkrétního programu či svědectví zakládat další eventy a venue.
+
+
+## Navazující stopa: The Fellows (000691)
+
+- Vlastní web The Fellows a regionální klubový profil potvrzují českobudějovickou hardrockovou skupinu založenou Janem Králem roku 1969. Raná sestava: Jan Král (kytara), Jiří Cisler (baskytara), František Ryba (bicí), Miroslav Strnad (zpěv); později Roman Křenek a Tomáš Maxa. Původní etapa skončila přibližně roku 1976; kapela obnovila činnost v roce 2007.
+- Založen profil **The Fellows 000691**, source dossier a index CZ/F. Uvedené historické údaje mají oporu ve vlastním webu kapely, Bandzone, profilu klubu Highway 61 a diplomové práci Anny Vlčkové.
+- Prospekt a The Fellows mají v pamětnických soupisech stejnojmenné osoby **Jan Král** a **Tomáš Maxa**. Shoda města a jmen je významná stopa k možné personální kontinuitě, ale totožnost obou hudebníků zatím nebyla doložena přímým pramenem. Vazba proto zůstává v poznámkách a není zapsána jako potvrzená hrana.
+- Pozor na jmennou kolizi: Jan Král z Paměti národa, narozený roku 1967 v Ostravě, je vzhledem k věku a místu narození jinou osobou než kytarista a zakladatel The Fellows působících od roku 1969. Tyto osoby se neslučují.
+- Obecná informace, že The Fellows hrávali v českobudějovické Besedě, neobsahuje konkrétní data jednotlivých koncertů. Nebyly proto vytvořeny eventy. Věta o „osudném koncertu Plastic People na Americe“ nedokládá, že Fellows byli jeho účinkujícími; žádná taková vazba nebyla přidána.
+- Zahraniční hledání v angličtině a němčině nepřineslo relevantní nezávislé potvrzení. Přímá archivní rešerše ABS/eBadatelny pro kapelu a její členy zatím neproběhla.
+
+### Další krok
+1. Ověřit, zda Jan Král a Tomáš Maxa z Fellows jsou totožní s osobami v Prospektu, pomocí dobových fotografií, rozhovorů, regionálního tisku nebo přímých svědectví.
+2. Prověřit další českobudějovické kapely z přehledu Anny Vlčkové, zejména Klíče, Patent, Boule, He Band a ATD; nejprve porovnat s existujícími profily.
+3. Vytěžit konkrétní koncertní chronologii The Fellows a ověřit, zda lze identifikovat jednotlivé akce v Besedě a dalších sálech.
