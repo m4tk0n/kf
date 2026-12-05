@@ -1,0 +1,71 @@
+{
+  "type": "event",
+  "title": "Přehlídka rockových skupin – Ostrov nad Ohří",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary_archive_and_first_person_recollection",
+  "note": "Oficiální archiv MCH Bandu uvádí 6. 10. 1984 premiéru sestavy a programu „1980rwell“ pod krycím názvem Alfred Startka na přehlídce rockových skupin v Kulturním domě Ostrov. Retrospektiva Oi Oi Hubert Macháně potvrzuje, že na podzimní ostrovské přehlídce hráli mezi Babaletem a MCH Bandem. ČT Bigbít samostatně potvrzuje vystoupení Oi Oi Hubert Macháně na ostrovském festivalu v roce 1984 a dochovanou nahrávku Ostrov nad Ohří 84.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000887",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000077",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000558",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000043",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "aliases",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "note": "MCH Band official archive: 6 Oct 1984, Alfred Startka / MCH Band, rock groups showcase, Cultural House Ostrov."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10721",
+      "note": "Retrospective of Oi Oi Hubert Macháně: band performed between Babalet and MCH Band."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2615-oi-oi-hubert-machane",
+      "note": "ČT Bigbít: Oi Oi Hubert Macháně played in Ostrov in 1984; live recording Ostrov nad Ohří 84."
+    }
+  ]
+}
