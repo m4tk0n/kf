@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
   "domain": "ceskatelevize.cz",
   "reliability": "secondary_and_first_person_recollection",
-  "note": "Základní chronologie a personální vývoj F.P.B. podle ČT Bigbít, rozhovoru s Miroslavem Wankem, CzechMusic a dalších retrospektiv. Přímé hrany: Wanek z Elektronu do F.P.B.; Milan Nový z Mikronu do rané sestavy F.P.B.; Wanek a Romek Hanzlík následně do Už jsme doma; Radovan Uhlíř z pozdější F.P.B. sestavy do Šanovu 1. Návštěva 9. Pražských jazzových dnů a vystoupení Energie G/Zikkuratu jsou doloženým inspiračním kontextem, nikoli členstvím ani společným koncertem F.P.B. Rozpor v dataci založení a prvního koncertu zůstává otevřen.",
+  "note": "Základní chronologie a personální vývoj F.P.B. podle ČT Bigbít, rozhovoru s Miroslavem Wankem, CzechMusic a dalších retrospektiv. Přímé hrany: Wanek z Elektronu do F.P.B.; Milan Nový z Mikronu do rané sestavy F.P.B.; Wanek a Romek Hanzlík následně do Už jsme doma; Radovan Uhlíř z pozdější F.P.B. sestavy do Šanovu 1. Návštěva 9. Pražských jazzových dnů a vystoupení Energie G/Zikkuratu jsou doloženým inspiračním kontextem, nikoli členstvím ani společným koncertem F.P.B. Rozpor v dataci založení a prvního koncertu zůstává otevřen. V koncertní síti jsou přímo propojeny také Jarocin 1985 (event 000431; účast potvrzena dobovou reportáží) a Stará Lysá 1985 (event 000573; účast F.P.B. zůstává sporná a je označena jako nejistá).",
   "links": [
     {
       "entity_type": "band",
@@ -64,6 +64,28 @@
       "fields": [
         "name",
         "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000431",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000573",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup",
+        "lineup_note"
       ]
     }
   ],
