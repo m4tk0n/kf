@@ -1,0 +1,20 @@
+{
+  "type": "event",
+  "title": "CHVM + Bez ladu a skladu + E – Mladá Garda, 17. 3. 1986",
+  "url": "https://www.tyzden.sk/rozhovory/103364/odomykame-lubos-dzurik--korene-alternativnej-hudby-aj-koliky-pre-pohodu/",
+  "domain": "tyzden.sk",
+  "reliability": "high",
+  "note": "Přesné datum a line-up vycházejí z rozhovoru s Ľubošem Dzúrikem, přímým účastníkem a pořadatelem koncertu. Nezávislé retrospektivy potvrzují březen 1986, místo Mladá Garda a stejné tři kapely.",
+  "sources": [
+    {"url": "https://www.tyzden.sk/rozhovory/103364/odomykame-lubos-dzurik--korene-alternativnej-hudby-aj-koliky-pre-pohodu/", "note": "Přímé svědectví Ľuboše Dzúrika: 17. 3. 1986, Mladá Garda, BLAS, E a pořadatelská role CHVM."},
+    {"url": "https://dennikn.sk/170779/michal-kascak-musim-sa-tatka-na-nieco-spytat/", "note": "Svědectví Michala Kaščáka potvrzuje koncert na jaře 1986 na Mladé Gardě."},
+    {"url": "https://rockboard.cz/profil.php?gid=1725", "note": "Retrospektiva Bez ladu a skladu uvádí CHVM, BLAS a E v Mladé Gardě v březnu 1986."}
+  ],
+  "links": [
+    {"entity_type": "event", "id": "000547", "fields": ["title", "date", "city", "venue_id", "lineup"]},
+    {"entity_type": "venue", "id": "000128", "fields": ["name", "address"]},
+    {"entity_type": "band", "id": "000659", "fields": ["name"]},
+    {"entity_type": "band", "id": "000482", "fields": ["name"]},
+    {"entity_type": "band", "id": "000547", "fields": ["name"]}
+  ]
+}
