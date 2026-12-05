@@ -536,3 +536,16 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 1. Prověřit KR-766264 „ŽID“ v archivních evidenčních protokolech ABS a zjistit datum registrace, druh svazku, útvar, archivní uložení a případné navazující číslo; nepřebírat jiné záznamy jen podle shody jména.
 2. Prověřit, zda se dochoval denní/operativní záznam k policejnímu zásahu na koncertě Garáže v Lipencích; nejprve určit přesné datum z pamětnických pramenů nebo fotografií.
 3. Vraťit se k personální trase Radek Šimůnek → Garáž → Marlene; ČT Bigbít potvrzuje, že Šimůnek byl v Garáži před nástupem do Marlene. Nezakládat duplicitní eventy, protože existující koncertní propojení A 64/Garáž už je evidováno.
+
+
+## Garáž – potvrzení krycího jména „Žid“ a kontrola registrů ABS (2026-12-05)
+
+- Medailon Paměti národa k Ivu Pospíšilovi výslovně uvádí, že jeho osobní svazek nesl krycí jméno **„Žid“**; popisuje také opakované výslechy StB v první polovině 80. let a policejní zásah na koncertě Garáže na fotbalovém hřišti v Lipencích. Jde o posílení předchozího zjištění z diplomové práce Jiřího Andrse: signatura **ABS, KR-766264 „ŽID“** je doložena odbornou citací, krycí jméno nezávisle potvrzuje Paměť národa.
+- ABS zveřejňuje přehled **1 011 registračních protokolů**. Samotný rozcestník však neurčuje konkrétní knihu ani stranu pro KR-766264; přímý záznam, archivní uložení a obsah svazku proto zůstávají neověřené. Zatím nelze tvrdit, že fyzický spis je dochován nebo zpřístupněn.
+- Paměť národa potvrzuje pouze obecné místo „fotbalové hřiště v Lipencích“ a neuvádí datum. Současné fotbalové areály v Lipencích nelze bez historického dokladu automaticky ztotožnit s místem koncertu; event ani venue proto nevznikají.
+- Aktualizovány profil a source dossier Garáže **000548**. Bez nových kapel, eventů a míst; counters beze změny: band **670**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. V přehledu ABS projít protokoly kontrarozvědné agendy odpovídající archivním číslům KR-766xxx a dohledat konkrétní záznam KR-766264 „ŽID“ včetně knihy, strany, registrujícího útvaru, data registrace a případného archivního čísla.
+2. V eBadatelně prověřit, zda je KR-766264 veden jako dohledatelná inventární jednotka; samotná existence osobního svazku neprokazuje jeho fyzické dochování.
+3. Pokračovat v hledání datace lipeneckého koncertu přes dobové fotografie, svědectví Karla Habala a členů Nápravny. Bez přesného data nezakládat event.
