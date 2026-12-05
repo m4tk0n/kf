@@ -1,0 +1,46 @@
+{
+  "type": "event",
+  "title": "CHVM – Primaf, 5. 11. 1985",
+  "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=54",
+  "domain": "projektpunk.cz",
+  "reliability": "high",
+  "note": "Přesné datum, venue a koncertní sestava jsou uvedeny u živého záznamu Sny v pŕhľave.",
+  "sources": [
+    {
+      "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=54",
+      "note": "Oddíl CHVM, Sny v prhlave: live 5. 11. 1985, Bratislava, klub Primaf; uvedena sestava devíti hudebníků."
+    },
+    {
+      "url": "https://www.chvm.sk/chvm-rarity/comment-page-1/",
+      "note": "Oficiální archiv CHVM: Skúška Primaf 1985 je studiový pokus, nikoli koncert; proto nebyla zaměněna s live záznamem."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000554",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000163",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
