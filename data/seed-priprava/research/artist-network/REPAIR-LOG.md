@@ -275,3 +275,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Aktivní Git tree po zápisu: 53 band / 10 venue / 23 event / 0 tour; žádné duplicitní ID v rámci typu. Counters rezervovány na 53/10/23/0. Status.json je dosud 47/10/22/0 a čeká na poslední zápis po dokončení dokumentace.
 - Žádná nová venue; ABS AKR 36 jednotka 1539 zůstává oddělenou archivní stopou. Hally Belly jsou potvrzeni Mikšíkovým přípisem; předchozí předběžný závěr byl opraven.
 - Produkční import neproveden.
+
+
+## Závěrečné uzavření – 2026-12-05 14:11 CET
+- Status.json byl zapsán jako poslední datový soubor: completed 53/10/23/0. Counters.json odpovídá 53/10/23/0.
+- Finální read-back potvrdil 53 band / 10 venue / 23 event / 0 tour a nulové duplicitní ID v názvech aktivních souborů v rámci typu.
+- Nové band a event indexy obsahují všechny záznamy právě jednou; event 000023 odkazuje na existující venue 000010 a sedm existujících kapelních profilů, Roman Řeřicha je veden bez band_id.
+- Všechny změněné entity a indexy parsují; nové profily mají zdroje, bez pole members. Žádné produkční soubory ani data nebyly změněny.
+- Transakce roman-moravec-obedne-1986-active-network-20261205-26 je připravena k finálnímu označení committed v WRITE-STATE.json.
