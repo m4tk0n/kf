@@ -212,3 +212,12 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Zdroj Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí koncertní premiéru Suicidal Commando 31. 7. 1987 na Jahodnici. Před koncertem skupina zkoušela pouze dvakrát.
 - Založen event 000017; venue_id=null, protože přesná budova není identifikována. Linka pouze na band 000027, další účinkující nejsou doloženi.
 - Aktualizován index CZ 1987, counters.event 16→17 a status.completed.events 16→17. Žádné nové band/venue ID. Produkční import neproveden.
+
+
+## Reconciliace legacy identity Nátěrové hmoty a Domečku (2026-12-05)
+
+- Legacy source dossiers odkazovaly na dřívější ID Nátěrové hmoty 000213, eventu 000259 a Domečku 000088. Tato ID nejsou součástí aktivního katalogu po resetu; nebyla znovu použita ani přepsána.
+- Po kontrole aktivních indexů a cílových cest byly vytvořeny nové aktivní záznamy: band 000029, venue 000009, event 000018 a event 000019. Legacy archivy v `json/source/` zůstaly nedotčené.
+- Rozpor v dataci prvního koncertu Nátěrové hmoty (Dobruška 12/1984 vs. Jaroměř 12/1985) byl zachován. Event 000018 zachycuje doloženou akci v Jaroměři, ale není označen jako definitivní debut; event 1984 nebyl vytvořen.
+- P.S. na Domečku odehráli dva songy; billing pořadí F.P.B. a Nátěrové hmoty nebylo domýšleno. Přesná budova v Jaroměři zůstává neznámá.
+- Produkční import neproveden.
