@@ -10,7 +10,7 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 - `json/venue/{country}/`: venue profiles.
 - `json/event/{country}/{year}/{month}/`: event and festival records.
 - `json/tour/`: tour records.
-- `json/source/{entity}/`: source records supporting profiles and event records.
+- `json/source/`: preserved legacy research dossiers from the previous catalogue. Do not create new entity source files here; new entity sources belong directly in each entity record's `sources` array. Keep legacy dossiers intact until their evidence and identity links are reconciled.
 - `json/index/`: lookup indexes for bands, venues, events and tours; `indexf.json` is the separate research register of historical fanzines and samizdat periodicals.
 - `json/_examples/`: schema examples.
 - `research/`: research checkpoints and branch notes.
@@ -24,7 +24,7 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 - Event records use `title`, `date`, `start_date`, `end_date`, country/city, `venue_id`, `venue_name`, `tour_id`, `event_type`, `status`, time/price/contact fields, `lineup`, `lineup_note` and `sources`. The event title and filename must not contain a city merely to duplicate the `city` field.
 - Event filenames follow the known date precision: `YYYY-MM-DD_{id}_{slug}.json`, `YYYY-MM-xx_{id}_{slug}.json`, or `YYYY-xx-xx_{id}_{slug}.json`. Do not put city in the title or filename unless it is part of the actual event name.
 - Index entries point to paths relative to `json/`. Update the relevant index whenever a record is added or its path changes.
-- Every factual profile/event claim must be traceable to one or more source entries. Keep a separate source JSON under `json/source/` when following the established source-record pattern.
+- Every factual profile/event claim must be traceable to one or more source entries stored directly in that entity's `sources` array. Include the source URL or archival reference and a concise note stating exactly what it supports. Never rely on a separate source file as the only evidence attached to a new entity.
 - Use `null` or an explicit uncertainty note for unknown values. Never manufacture dates, venues, billing order, membership or genre.
 - Historical band rule (user instruction): record every identifiable band encountered in relevant research sources for activity through 31 December 1990, regardless of genre and even when no direct Czech/Slovak event edge has yet been established. Preserve its documented genre and history; do not invent event or performer links. Keep venue/event creation evidence-based. For post-1990 discoveries, retain the existing graph-boundary rules.
 
@@ -32,7 +32,7 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 
 1. Read the seed-research instructions, `RESEARCH.md`, the active checkpoint, `counters.json`, `status.json`, and relevant indexes.
 2. Check for an existing identity before allocating an ID.
-3. Research and record a source-backed profile/event/venue, then update source records and indexes.
+3. Research and record a source-backed profile/event/venue. Store its citations directly in the entity's `sources` array, then update the relevant indexes.
 4. Validate IDs, paths, links, date precision and duplicate identity.
 5. Update counters after successful writes; update `status.json` last.
 6. Keep all work in this directory. Never import, sync, delete or alter production data as part of research.
@@ -66,18 +66,11 @@ The staging database is being rebuilt from scratch. Apply these rules to every n
 - Do not infer that a band performed at an event from an announcement, planned billing or retrospective mention alone. Distinguish confirmed performances from planned, cancelled, prohibited or uncertain appearances.
 - Keep every event and relationship source-backed; record uncertainty explicitly rather than filling gaps with assumptions.
 
-## Source files and entity numbering
+## Sources and entity numbering
 
-The `json/source/` directory must mirror the catalogue directory tree exactly. Source files are stored under the same entity type and partition directories; do not flatten sources into one directory per entity type.
-
-- Bands: `json/source/band/{iso2}/{initial}/`, mirroring `json/band/{iso2}/{initial}/`.
-- Venues: `json/source/venue/{iso2}/`, mirroring `json/venue/{iso2}/`.
-- Events: `json/source/event/{iso2}/{year}/{month}/`, mirroring `json/event/{iso2}/{year}/{month}/`.
-- Tours: `json/tour/{year}/` and `json/source/tour/{year}/`, where `{year}` is the calendar year of the tour's first concert (its starting date). The source tree mirrors the tour catalogue tree.
-- Use the same country code, initial, year and month partition values as the corresponding catalogue entity.
-- **Exactly one source file per entity.** A band, event, venue or tour must never have multiple source files. The single source file contains all references, citations, archival identifiers, research notes and evidence for that entity; append new findings to that file rather than creating another one.
-- Source filenames include the entity type and its current entity ID, for example `band_000001.json`, `event_000001.json`, `venue_000001.json` or `tour_000001.json`.
-- The entity ID in a source filename and its content must match the new record it supports. Never carry an old catalogue ID into a newly created source filename or use an old ID as a current entity link.
-- If one document supports several entities, reference it from each entity's own single source file. Do not create a shared source file or duplicate entity source files.
-- Existing source files with legacy IDs remain archival research material until their claims and entity associations are rechecked. They are not active source records for the rebuilt catalogue merely because they exist.
-- Before writing, check the corresponding source leaf directory for the entity's existing source file. If it exists, update it; do not create a second file.
+- Store all sources for a new or updated band, event, venue or tour directly in that entity JSON file's `sources` array.
+- Each source entry must identify the exact URL, archival reference or publication and explain which claims it supports. Keep original spellings, issue/page references, archive signatures and uncertainty notes where available.
+- When a single source supports several entities, cite it separately in each relevant entity file. This keeps every entity independently auditable and avoids shared or detached source records.
+- Do not create new per-entity files under `json/source/`. That directory contains legacy research dossiers from the former catalogue and is preserved as archival material only.
+- Legacy dossiers may contain retired IDs and old associations. Never treat those IDs as current links. Reconcile their claims against the rebuilt catalogue before transferring any information; do not delete or rewrite the archive merely because an entity is recreated.
+- The six-digit ID in an entity filename and its content must match the current record. Source citations do not receive independent entity IDs.
