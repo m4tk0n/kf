@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "rockfest-1988-day2-program-and-newsletter-20261205-13",
     "prepared_at": "2026-12-05",
@@ -24,66 +24,38 @@
       "No Sunday 3 April program is present in the retrieved poster page; do not infer it."
     ],
     "checklist": {
-      "read_sources": false,
-      "transcribe_day2_program": false,
-      "locate_zpravodaj_scan": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "read_back": false,
-      "final_commit": false
+      "read_sources": true,
+      "transcribe_day2_program": true,
+      "locate_zpravodaj_scan": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Research-only transaction; no entity IDs, event lineups, indexes or counters are to be changed."
+    "notes": "Research-only transaction; no entity IDs, event lineups, indexes or counters are to be changed.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified full Saturday 2 April program transcription, Sunday-program uncertainty note, first-page Zpravodaj scan reference, checkpoint and WORK-LOG. No entity files, IDs, event lineups, indexes or counters changed. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "rockfest-1988-festival-level-appearances-20261205-12",
+    "transaction_id": "rockfest-1988-day2-program-and-newsletter-20261205-13",
     "completed_at": "2026-12-05",
-    "entity_ids": [
-      "000020",
-      "000022",
-      "000024",
-      "000019",
-      "000006"
-    ],
+    "entity_ids": [],
     "files": [
       {
-        "path": "json/band/cz/m/000020_majkluv-strycek.json",
-        "blob_sha": "868be588b340b8eafd5aa6355cd4f7256f2deb94"
-      },
-      {
-        "path": "json/band/cz/u/000022_uz-jsme-doma.json",
-        "blob_sha": "5762ebbebadb622c3dcea028a90ff44be2a6c17f"
-      },
-      {
-        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
-        "blob_sha": "de607f2c821e7d11abb35db6de6b046e4f6e8c08"
-      },
-      {
         "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "0800a927823e33f36e05d40f49c6cf9e6142648f"
+        "blob_sha": "90dfaf80ebfc72329864a06a0b22146a918bacb2"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "57338626b0a001e8be733d58eaa2571d253f8543"
+        "blob_sha": "a3fd38bb6a327f2dda0740a3906a11432d07d3f1"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "917735c0aa1de805a64a700b0bfb3fbc30b64832"
-      },
-      {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "d1da2a0e1f035ed38be8f005a45760bb5afc2326"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "e6c3045d9721ed021c24ce0ddb7f96179ff2c491"
-      },
-      {
-        "path": "counters.json",
-        "blob_sha": "df8b3586ab3eeec718a09e4d69e0c99f5e14d150"
+        "blob_sha": "eec47dec38419d4f3d819ad25660b79ef05e0954"
       }
     ],
-    "validation": "Read-back passed. Festival-level evidence is explicitly separated from day-specific participation; no unsupported event links or new IDs. Production import=false."
+    "validation": "Read-back passed; research-only update, no database entities or links changed. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
