@@ -584,3 +584,17 @@ Uživatelský pokyn rozšiřuje archivní výzkum z jednotlivých případů na 
 - ABS zveřejňuje, že od listopadu 2022 umožňuje OCR fulltextové hledání také přímo ve stránkách části digitalizovaných archiválií. OCR není dokonalé a online fondy tvoří jen část celého archivu.
 - Pokud se záznam nenajde online, ABS výslovně doporučuje podat dotaz archivu; negativní výsledek eBadatelny proto nesmí být uzavřen jako „svazek neexistuje“.
 
+
+
+### Aktuální stav digitalizace ABS – důležité fondy pro průřezové hledání (ověřeno 2026-12-05)
+
+Oficiální stránka eBadatelny uvádí nové přírůstky, které je nutné zahrnout do každé systematické rešerše:
+- **H – Historický fond Státní bezpečnosti:** 15. 12. 2025 přidáno dalších 250 inventárních jednotek, převážně operativní a objektové svazky vybrané pro historickou významnost. Další část fondu byla zpřístupněna už 21. 1. 2025.
+- **B 1 – okresní útvary StB v bývalém Pražském a Středočeském kraji:** 1. 12. 2025 přidány vybrané archiválie; popis ABS zmiňuje památníky četnických stanic a SNB, rozkazy, zprávy a dobové tiskoviny.
+- **B 2 – Jihočeský kraj:** 5. 10. 2026 přidáno přes 483 inventárních jednotek a přes 42 000 skenů z krajské a okresní StB/SNB, zejména materiály zhruba ze 40.–70. let.
+- **A-VKR:** 31. 3. 2025 přidáno dalších 9 775 svazků tajných spolupracovníků z fondu Hlavní správa Vojenské kontrarozvědky – svazky.
+- **OCR:** od 1. 11. 2022 lze hledat i přímo v textu části naskenovaných archiválií. OCR není bezchybné a online nejsou všechny archiválie.
+
+U každé kapely a doložené osoby proto kontrolovat nejen jmennou evidenci a fond KR, ale také H, AKR 36/X. správu SNB, relevantní krajské B fondy, denní hlášení a okresní fondy podle místa koncertu. Vyhledání v jedné evidenci není úplná archivní rešerše.
+
+Přímé dotazy na jednotlivá jména přes obecný webový vyhledávač nepřinesly spolehlivě indexované výsledky; to není negativní výsledek eBadatelny. Je nutné používat vlastní formulář Hledání/Hledání ve skenech a při neúspěchu tematický dotaz ABS. V této dávce nebyly jednotlivé kapely označeny jako prověřené.
