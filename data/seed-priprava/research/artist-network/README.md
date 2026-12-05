@@ -1200,3 +1200,18 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 2. Prověřit eventní stopu Pearl Harbor / Los Bohemos 22. 6. 1993 v U Zoufalců a případné druhé vystoupení Chumbawamby 2. 5. 1993.
 3. Prověřit koncert NOFX / The Offspring / Econochrist 19. 7. 1993: setlist.fm uvádí U Zoufalců, dochovaný flyer ShowSpace však uvádí Basement; bez rozřešení venue nevytvářet event.
 4. Prověřit Waltari v U Zoufalců: svědectví Support Lesbiens a člena Waltari ukazuje na leden 1993, setlist.fm uvádí 28. 2. a Concert Archives 5. 7. 1993. Zjistit, zda šlo o více koncertů.
+
+
+## Klub U Zoufalců – NOFX, The Offspring a Econochrist (2026-12-05)
+
+- Založen event **000598 – NOFX + The Offspring + Econochrist**, 19. 7. 1993, Praha, Klub U Zoufalců **000116**.
+- Dochovaný flyer ShowSpace potvrzuje všechny tři kapely a datum, ale archivní titulek uvádí venue „Basement“. Concert Archives používá „Basement Bar“, zatímco setlist.fm uvádí U Zoufalců. Rozpor řeší přímá vzpomínka kytaristy The Offspring Noodlese: v rozhovoru pro iDNES (2011) a znovu pro Novinky (2016) popisuje první pražský koncert před NOFX a výslovně jmenuje klub U Zoufalců. Noodles vzpomíná na nošení aparatury do sklepa; proto není zakládáno nové venue Basement.
+- Založeny profily **NOFX 000790**, **The Offspring 000791** a **Econochrist 000792**, včetně diskografií, source dossiers a indexů US/N, US/O a US/E. Všechny tři profily jsou přímo propojeny s eventem 000598.
+- Aktualizován profil a source dossier U Zoufalců 000116; alternativní archivní název Basement/ Basement Bar je zaznamenán jako rozpor v pramenech, nikoli jako samostatné místo.
+- Counters sjednoceny: band **792**, venue **178**, event **598**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Ověřit, zda se v dobovém tisku dochoval program koncertu NOFX 19. 7. 1993 a zda lze určit další místní předkapelu; zatím jsou potvrzeny tři účinkující z flyeru.
+2. Rozřešit Waltari v U Zoufalců (leden/28. 2./5. 7. 1993) a druhý záznam Chumbawamby 2. 5. 1993.
+3. Prověřit další koncerty The Offspring a NOFX v ČR do konce roku 1999, ale neexpandovat jejich zahraniční turné.
+4. Prověřit identitu Bloodline 000434 a Transcend 000435 z eventu 000405; názvy jsou nejednoznačné.
