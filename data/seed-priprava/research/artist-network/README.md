@@ -472,3 +472,12 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvý miminka, 
 
 ### Další krok
 Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího zámku a IQ:60; nevracet se k již doložené identifikaci M M bez nového pramene.
+
+
+## Mrtvý miminka – potvrzení identity, sestavy a posledních koncertů (2026-12-05)
+
+- Profil **000668 – Mrtvý miminka** byl doplněn podle ČT Bigbít: Praha, 1984–1985, zakladatel Jan Peterka (zpěv), další sestava Dan Materna (kytara), Jiří Mužák (baskytara) a Petr Tůma (bicí). Stylově drsnější punk s převzatými skladbami a českými texty; zachoval se „Záznam ze zkušebny“ (1984). Aliasové zápisy **MM** a **M M** jsou doplněny.
+- Potvrzeny koncertní vazby: premiéra na svatbě ve Slunečné v září 1984 (event **000488**); Kladno na posledním koncertě A 64 (event **000272**, rozpor ČT: říjen 1984 vs. Punk.cz: 2. 11. 1984); poslední krátké vystoupení ve Staré Lysé v roce 1985 (nový event **000573**).
+- Event 000573 zachovává datovací rozpor: Fobiazine uvádí 4. 10. 1985, stručný archiv Plexis 7. 9. 1985 a Punk.cz pouze začátek podzimu. Datum proto zůstává na úrovni roku. Fobiazine uvádí skutečný line-up Plexis P.M., FPB, Mrtvý miminka a Radegast; Punk.cz uvádí hostování Plexis a MM, FPB jako plánovanou a Test Department jako kapelu, která kvůli zásahu SNB nevystoupila.
+- Tvrzení, že iniciály MM/M M byly používány záměrně kvůli cenzuře nebo skrývání názvu před StB, nebylo doloženo konkrétním dobovým dokumentem; aliasy jsou potvrzeny, motivace zůstává otevřená. Rozpor s retrospektivou Visacího zámku, která název označuje za fiktivní, je zachován ve zdrojové historii.
+- Aktualizovány profil a source dossier kapely, eventy 000488/000272, jejich zdroje, nový event 000573 a roční index 1985. Counters: band **668**, venue **170**, event **573**, tour **3**. Produkční import neproveden.
