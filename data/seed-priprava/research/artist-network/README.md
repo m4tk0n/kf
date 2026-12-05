@@ -1683,3 +1683,16 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.cec
 3. Rok 2000: pokračovat chronologicky od ledna, včetně festivalů, zahraničních výjezdů a koncertních vazeb; uzavřít výzkum k 31. 12. 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.memoryofnations.eu/cs/hrabalik-petr-1962 ; https://futurum.musicbar.cz/historie-klubu/ ; https://futurum.musicbar.cz/kontakty/ .
+
+
+### Našrot 1999 – listopad (eventy 000688–000689)
+- **Pardubice–Žlutý pes, 12. 11. 1999 – event 000688:** Našrot + slovenská punková skupina **Zóna A 000851**. Oficiální koncertní archiv Zóny A potvrzuje přesné datum i klub. Založeno venue **Žlutý pes 000188**, adresa Ke Koupališti 62, Pardubice.
+- **Žďár nad Sázavou, listopad 1999 – event 000689:** velmi hlasitý koncert Našrotu; přesný den, venue a další účinkující nejsou doloženi.
+- Založen profil Zóna A **000851**, venue Žlutý pes **000188**, oba source dossiers; aktualizován Našrot **000207** a indexy SK/Z, venue CZ a event CZ/1999. Counters: band **851**, venue **188**, event **689**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Prosinec 1999: Našrot + Plexis v pražské Vinárně U Sudu. Dohledat přesný den, místo a případné další účinkující.
+2. Rok 2000: duben – Znojmo, Pardubice a festival Nové Veselí u Žďáru (Zabloudil, N.O.A., Mashy Muxx, Klafárek); červen – 15 let souboru kreténů, festival Branišovice a domácí koncert HB; červenec – Chodov; listopad – Chotusice a křest alba v Rock Café; prosinec – Hradec Králové, HB–Vagon a Chrudim.
+3. Pokračovat chronologicky do 31. 12. 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.zonaa.sk/koncerty.html ; https://www.zonaa.sk/kapela.html ; https://www.zlutak.cz/ .
