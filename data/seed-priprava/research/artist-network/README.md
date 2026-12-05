@@ -1869,3 +1869,14 @@ Pokračovat červnem až prosincem 1993: Ústí nad Labem, Woodstock Svojšice, 
 
 ### Další krok – Našrot
 Začít rok **1994**: lednová Legenda Praha; únorový Rituál mechanické destrukce v Repre clubu s ĎETI; koncerty Jihlava, Žatec, Litvínov a Havlíčkův Brod; červencový festival Kamýk, Havlíčkův Brod a Vinaře; srpnový Pardubický Woodstock a Vinaře s Peruánskými indiány, Disorderly Conduct a X-Rays; turné Mechanical Destruction (Lomnice nad Popelkou, Okrouhlice, Kladno, Žatec, Karlovy Vary); říjen–prosinec další koncerty včetně zahraniční Žiliny a Drážďan. Poté rok 1995. Neopakovat 1993.
+
+
+## Našrot – rok 1994, leden–srpen (2026-12-05)
+
+- Založeny eventy **000765–000775**: leden – klub Legenda Praha; únor – Rituál mechanické destrukce v Repre clubu a koncerty Jihlava, Žatec, Litvínov, Havlíčkův Brod; červenec – festival Kamýk, Havlíčkův Brod, Vinaře u Čáslavi; srpen – Pardubický Woodstock a Vinaře u Čáslavi.
+- Vinaře 1994 (000775): oficiální historie uvádí Peruánské indiány, Disorderly Conduct (USA) a X-Rays (Polsko); zatím zůstávají v poznámce, dokud nebudou ověřeny jejich identity a samostatné profily. Rituál 000766 je událost k vydání Brain Investigator, nikoli domyšlený koncertní line-up dalších hostů.
+- Aktualizovány source dossiers, index 1994, profil Našrotu a jeho source dossier.
+- Counters: band **868**, venue **195**, event **775**, tour **5**. Produkční import neproveden.
+
+### Další krok – Našrot
+Pokračovat zářím 1994: turné **Mechanical Destruction** (Lomnice nad Popelkou, Okrouhlice, Kladno s Pink Chubby Cigar, Žatec, Karlovy Vary), založit samostatný tour záznam a propojit jednotlivé zastávky. Poté říjen–prosinec 1994 včetně Žiliny a Drážďan.
