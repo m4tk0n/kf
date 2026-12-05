@@ -1154,3 +1154,20 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 - Založeny **Surface 000779** a **Delusion 000780**: Surface vznikli 1994, první koncert 7. 5. 1994 v Chranišově; po personální změně pokračovali jako Delusion. Personální návaznost vede přes Judgement Day 000770 a Rat Race 000771.
 - Záznam Junk (SK) byl deduplikován: profil 000419 sloučen do 000322, event 000393 a source-junk-profile přepojeny, index opraven; ID 000419 se znovu nepoužije.
 - Aktuální auditní counters po souběžných zápisech: band **783**, venue **178**, event **591**, tour **3**. Produkční import neproveden.
+
+
+## Klub U Zoufalců – Chumbawamba a The God Machine (2026-12-05)
+
+- Rozšířena historie existujícího venue **000116 – Klub U Zoufalců**. Již existující event **000405** z 30. 6. 1993 (Bloodline, Transcend, Outface) nebyl duplikován; nově byly propojeny další dvě doložené akce.
+- Založen event **000592 – Chumbawamba**, 1. 5. 1993, U Zoufalců. Polský pamětník v rozhovoru Onet (2017) výslovně říká, že koncert se konal přesně 1. května 1993; Concert Archives a setlist.fm uvádějí 1. i 2. května. Druhý den zatím nemá nezávislé potvrzení, proto pro něj event nevznikl.
+- Založen profil **The God Machine 000784** (původ San Diego, aktivní především v Londýně, 1990–1994) a event **000593 – The God Machine**, 27. 3. 1993, U Zoufalců. Datum uvádí Concert Archives a trasový archiv Loud Memories; přímý dobový plakát ani recenze zatím chybí.
+- Doplněn profil Chumbawamba **000781** o pražský koncert a jeho source dossier. Venue 000116 doplněno o oba nové eventy, existující event 000405 a samostatný source dossier.
+- Otevřené stopy: Concert Archives uvádí Waltari 5. 7. 1993, setlist.fm uvádí Waltari 28. 2. 1993, zatímco Support Lesbiens v retrospektivním rozhovoru potvrzují vystoupení Waltari v lednu 1993 bez přesného dne. Neslučovat tato data a nevytvářet event bez vyřešení rozporu. The God Machine je dále evidována v Concert Archives při koncertu s Nick Cave and The Bad Seeds v Lucerně 20. 9. 1993; tato akce zatím nebyla samostatně zpracována.
+- Counters sjednoceny: band **784**, venue **178**, event **593**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Ověřit koncert The God Machine + Nick Cave and The Bad Seeds v Lucerně 20. 9. 1993 a přesnou identitu/line-up tohoto večera.
+2. Vyřešit chronologii Waltari v U Zoufalců (leden 1993 podle Support Lesbiens, 28. 2. podle setlist.fm, 5. 7. podle Concert Archives).
+3. Získat druhé nezávislé potvrzení koncertu Chumbawamby 2. 5. 1993; do té doby ponechat pouze event 1. 5.
+4. Prověřit existující event 000405 a profily Outface 000433, Bloodline 000434 a Transcend 000435; odlišit jistou identitu Outface z Clevelandu od dosud neurčených jmen Bloodline a Transcend.
+5. Pokračovat přes Slut 1997–2000 a propojení jejich personálu s Mud Pies, OTK a dalšími pražskými kluby.
