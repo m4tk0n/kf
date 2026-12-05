@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
   "domain": "ceskatelevize.cz",
   "reliability": "secondary_and_first_person_recollection",
-  "note": "Základní chronologie a personální vývoj F.P.B. podle ČT Bigbít, rozhovoru s Miroslavem Wankem, CzechMusic a dalších retrospektiv. Přímé hrany: Wanek z Elektronu do F.P.B.; Milan Nový z Mikronu do rané sestavy F.P.B.; Wanek a Romek Hanzlík následně do Už jsme doma; Radovan Uhlíř z pozdější F.P.B. sestavy do Šanovu 1. Návštěva 9. Pražských jazzových dnů a vystoupení Energie G/Zikkuratu jsou doloženým inspiračním kontextem, nikoli členstvím ani společným koncertem F.P.B. Rozpor v dataci založení a prvního koncertu zůstává otevřen. V koncertní síti jsou přímo propojeny také Jarocin 1985 (event 000431; účast potvrzena dobovou reportáží) a Stará Lysá 1985 (event 000573; účast F.P.B. zůstává sporná a je označena jako nejistá).",
+  "note": "Základní chronologie a personální vývoj F.P.B. podle ČT Bigbít, rozhovoru s Miroslavem Wankem, CzechMusic a dalších retrospektiv. Přímé hrany: Wanek z Elektronu do F.P.B.; Milan Nový z Mikronu do rané sestavy F.P.B.; Wanek a Romek Hanzlík následně do Už jsme doma; Radovan Uhlíř z pozdější F.P.B. sestavy do Šanovu 1. Návštěva 9. Pražských jazzových dnů a vystoupení Energie G/Zikkuratu jsou doloženým inspiračním kontextem, nikoli členstvím ani společným koncertem F.P.B. Rozpor v dataci založení a prvního koncertu zůstává otevřen. V koncertní síti jsou přímo propojeny také Jarocin 1985 (event 000431; účast potvrzena dobovou reportáží) a Stará Lysá 1985 (event 000573; účast F.P.B. zůstává sporná a je označena jako nejistá). Nově doložené koncertní hrany: Setuza, Ústí nad Labem (event 000877; ČT únor 1981 vs. Wanekova vzpomínka podzim 1980, spor zachován); punkový parník Vltava 6. 7. 1985 (event 000878); první Rockfest 1986 v Paláci kultury (event 000493); již existující Domeček s Nátěrovou hmotou a P.S. (event 000259).",
   "links": [
     {
       "entity_type": "band",
@@ -87,6 +87,42 @@
         "lineup",
         "lineup_note"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000877",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000878",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000493",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
     }
   ],
   "sources": [
@@ -113,6 +149,14 @@
     {
       "url": "https://www.irozhlas.cz/kultura/miroslav-wanek-obcanske-forum-hudba-rozhovor_2401090011_vtk",
       "note": "Pozdější rozhovor s Wankem o zkušenosti ve F.P.B."
+    },
+    {
+      "url": "https://magazin.pametnaroda.cz/doba/perzekuce-komunisty/udelame-koncert-na-parniku-40letodslavneho-punkoveho-parniku-1985-2025",
+      "note": "Punkový parník Vltava 6. 7. 1985, skutečný line-up a svědectví."
+    },
+    {
+      "url": "https://www.supraphonline.cz/album/672075-rockfest-live-1986/lp?trackId=6306199",
+      "note": "Rockfest Live 1986: nahrávka F.P.B. dokončena 29. 6. 1986 v Paláci kultury."
     }
   ]
 }
