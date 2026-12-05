@@ -1,0 +1,31 @@
+{
+  "type": "band",
+  "title": "Jedna Krev – Oi!/hardcore z Hradce Králové",
+  "url": "https://punkcz.estranky.cz/clanky/ceskekapely.html",
+  "domain": "punkcz.estranky.cz",
+  "reliability": "secondary_band_directory_and_primary_artist_archive",
+  "note": "Přehled českých kapel uvádí Jedna Krev jako drsný Oi!/hardcore z Hradce Králové. Primární chronologie Našrotu potvrzuje společné vystoupení v Hradci Králové v prosinci 2000 (event 000702). Další historie, sestava a diskografie nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000861",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000702",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
