@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "title": "Restaurace Družba Písek – společenský a punkový uzel",
+  "url": "https://druzbapisek.webnode.cz/druzba/",
+  "domain": "druzbapisek.webnode.cz",
+  "reliability": "primary_retrospective",
+  "note": "Historie objektu na Nádražní 2282: výstavba počátkem 80. let, po kolaudaci provoz Restaurací a jídelen, restaurace, jídelna, kuchyně a společenský sál. Záznam Sochy a města dokládá uměleckou realizaci v jídelně v roce 1985. Schwubová uvádí Družbu jako místo písecké punkové scény a popisuje zákaz vstupu D. Matějčkovi v rámci trestního postihu; přesná doba zákazu a znění rozsudku je třeba ověřit v primárním soudním spisu.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000173",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Družba je doložena jako společenské a restaurační centrum a místo setkávání punkerů; konkrétní koncert kapely zde zatím doložen není."
+  ]
+}
