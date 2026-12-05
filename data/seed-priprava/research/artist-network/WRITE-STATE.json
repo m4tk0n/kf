@@ -33,19 +33,62 @@
       "Official Zóna A archive only gives month precision (??.11.1987); the event date remains 1987-11-xx."
     ],
     "checklist": {
-      "reserve_counters": false,
-      "create_band_profiles": true,
-      "create_venue_profiles": false,
-      "create_event_records": false,
-      "update_indexes": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
+      "reserve_counters": true,
+      "create_band_profiles": false,
+      "create_venue_profiles": true,
+      "create_event_records": true,
+      "update_indexes": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
       "update_status": false,
       "final_commit": false
     },
-    "notes": "No exact day, address or further performers are known. Venue profile will explicitly leave street address and historic building continuity unresolved. Production import not performed."
+    "notes": "No exact day, address or further performers are known. Venue profile will explicitly leave street address and historic building continuity unresolved. Production import not performed.",
+    "validation": {
+      "entity_counts": {
+        "bands": 0,
+        "venues": 1,
+        "events": 1
+      },
+      "ids": {
+        "venue": "000007",
+        "event": "000012"
+      },
+      "date_precision": "1987-11-xx; official archive gives only ?? .11.1987.",
+      "links": "Event 000012 links Zóna A 000004, HNF 000001 and venue 000007.",
+      "indexes": "indexv_sk.json and indexe_sk_1987.json read back and contain new records.",
+      "counters": {
+        "band": 13,
+        "venue": 7,
+        "event": 12,
+        "tour": 0
+      },
+      "sources": "Venue and event each have inline sources. Historic address and day remain unknown.",
+      "production_import": false,
+      "final_readback": "Fresh GitHub read-back passed for venue, event, both indexes, counters, checkpoint and work log.",
+      "checkpoint_sha": "28eb65209a2e0b40430b0bb5f4d1d8573d2bd910",
+      "work_log_sha": "c6dd51ca98947a34375141db04318284f55b5cb3"
+    },
+    "files": [
+      {
+        "path": "json/venue/sk/000007_dom-kultury-drahovce.json",
+        "blob_sha": "fc998bffd34b794c3962846832c4cdc6f3fa2cc3"
+      },
+      {
+        "path": "json/event/sk/1987/11/1987-11-xx_000012_zona-a-hnf-drahovce.json",
+        "blob_sha": "3e9b76b473c9e7d3e5d1f504fe6e3028af194dec"
+      },
+      {
+        "path": "json/index/indexv_sk.json",
+        "blob_sha": "7ee4274982bf876bed641f99335b0ee241d7199e"
+      },
+      {
+        "path": "json/index/indexe_sk_1987.json",
+        "blob_sha": "17786788547b7da722fe78de7377b37e4732bde8"
+      }
+    ]
   },
   "last_completed": {
     "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
