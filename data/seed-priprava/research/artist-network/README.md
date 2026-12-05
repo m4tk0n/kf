@@ -310,3 +310,22 @@ Dohledat jednotlivá data dvou koncertů FJT v Redutě (1981), ověřit dvě pol
 4. Dohledat, zda CHVM skutečně vystoupilo na Rocklete 1988 (projekt výběru a studiové nahrávky; neplést s živým koncertem), a ověřit přesné datum/venue Rockfestu Praha v dubnu 1989.
 5. Rozpracovat koncert s Plastic People of the Universe v roce 1997 a akci **20 rokov CHVM** z roku 1998. U akce 1998 doložit přesné datum, venue a rozlišit skutečně vystupující od pouhého zmínění v retrospektivě.
 6. Projít další trenčínské kapely a vazby z line-upu 1998: A.B. Normal, Ajhľa, D.K.P., Home Made, Šmox, Bez ladu a skladu, Tritol, Captain Slice, Pocta Ivanovi, Karpatské chrbáty, No More Heroes a Väzenské gule. Nezakládat duplicitní identity; před každým profilem ověřit indexy.
+
+
+## CHVM – THFM 1983–1985 a Primaf 8. 12. 1984 (2026-12-05)
+
+- Přímé svědectví Ľuboše Dzúrika v časopise Nový Populár potvrzuje účast CHVM na Trenčianském hudobném festivale mladých (THFM) v letech **1983, 1984 a 1985**. Kapela se každý rok dostala do finále.
+- THFM měl vícekolový formát: přihlášené skupiny dodávaly studiové/garážové nahrávky, kvalifikace se konaly v kině Hviezda a finále v amfiteátru Trenčínského hradu. Dva ze tří finálových koncertů byly kvůli dešti přesunuty do kina Hviezda; zdroj neurčuje, které konkrétní ročníky.
+- V roce 1985 došlo při vystoupení CHVM v kině Hviezda k policejnímu zásahu proti tančícím divákům. Dzúrik uvádí, že po této události CHVM na THFM již nevystoupilo. Přesný den a konkrétní kolo zůstávají neznámé.
+- Založeny ročníkové eventy **000548 THFM 1983**, **000549 THFM 1984**, **000550 THFM 1985**. Každý obsahuje potvrzenou účast CHVM; ostatní kapely z obecného přehledu THFM nejsou přiřazeny k jednotlivým ročníkům bez programu.
+- Založeno venue **000163 Primaf**, Bratislava. Článek .týždeň popisuje klub jako původní vinnou pivnici pod Bratislavským hradem a potvrzuje pravidelné koncerty CHVM a MCH Bandu. Přesná historická adresa zůstává null.
+- Založen event **000551 – CHVM + MCH Band, Večer Jazzovej sekcie**, 8. 12. 1984, Primaf. Přesné datum potvrzuje příspěvek Ľuboše Dzúrika na oficiálním webu CHVM; uvádí rovněž nahrání dvou skladeb MCH Bandu v Primafu na aparatuře CHVM. Nahrávka nebyla zaměněna za další koncert.
+- Aktualizován profil CHVM 000659, source dossier, venue index SK, event indexy 1983–1985 a čítače. Nové hodnoty: band 661, venue **163**, event **551**, tour 3. Produkční import neproveden.
+- Hlavní prameny: https://www.popular.sk/vazsky-chorus-lubosa-dzurika-trenciansky-hudobny-festival-mladych-thfm ; https://www.chvm.sk/mch-band/comment-page-1/ ; https://www.tyzden.sk/casopis/5710/hudba-v-sivej-zone/ ; https://www.popular.sk/mikolas-chadima-pro-muzikanty-je-dobry-byt-zastupovan .
+
+### Další přesné pokračování
+1. Prohledat další samostatné Večery Jazzovej sekcie v Primafu 1983–1985, ale nepočítat znovu koncert 8. 12. 1984.
+2. Dohledat původní programy THFM a identifikovat účastníky podle jednotlivých ročníků; obecný seznam kapel z Dzúrikova textu nepovažovat za line-up každého ročníku.
+3. Prověřit další koncerty CHVM s MCH Bandem a českou alternativní scénou, včetně plánovaných/zrušených koncertů u Olomouce 1985; tyto akce nezapisovat jako performed.
+4. Rockfest Praha 1989: potvrzeno vystoupení CHVM v dubnu, slovenský line-up doložen, přesný den a konkrétní scéna/venue zatím neověřeny.
+5. Akce 20 rokov CHVM 1998: oficiální kronika potvrzuje line-up A.B. Normal, Ajhľa, D.K.P., Home Made, Šmox, Bez ladu a skladu, Tritol, Karpatské chrbáty, No More Heroes a Väzenské gule; přesné datum a venue zatím chybí.
