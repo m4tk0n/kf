@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "rockfest-1988-festival-level-appearances-20261205-12",
+    "transaction_id": "rockfest-1988-day2-program-and-newsletter-20261205-13",
     "prepared_at": "2026-12-05",
-    "operation": "document_festival_level_participation_without_inventing_day_level_links",
+    "operation": "document_day2_poster_and_primary_newsletter_locator",
     "entity_types": [
+      "event",
       "band"
     ],
     "reserved_ids": {
@@ -14,32 +15,25 @@
       "event": [],
       "tour": []
     },
-    "entity_files": [
-      "json/band/cz/m/000020_majkluv-strycek.json",
-      "json/band/cz/u/000022_uz-jsme-doma.json"
-    ],
+    "entity_files": [],
     "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "Majkluv strycek is confirmed at Rockfest 1988 by a Popmuseum photograph, but exact day/scene is not stated.",
-      "Už jsme doma has surviving video footage from Rockfest 1988 according to ČT Bigbít, but exact day/scene is not stated.",
-      "Do not change event 000006 day-level scheduled status without exact date evidence; do not allocate new IDs."
+      "Poster page 175 in USTR book shows Saturday 2 April program across four rooms.",
+      "A photographed first page of Zpravodaj Rockfestu 88 confirms the official 1–3 April 1988 publication and event dates.",
+      "No Sunday 3 April program is present in the retrieved poster page; do not infer it."
     ],
     "checklist": {
-      "read_existing_profiles": true,
-      "verify_sources": true,
-      "update_majkl_profile": true,
-      "update_ujd_profile": true,
-      "write_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "read_back": true,
-      "final_commit": true
+      "read_sources": false,
+      "transcribe_day2_program": false,
+      "locate_zpravodaj_scan": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Festival-level evidence is not sufficient to attach these bands as performed to the 1988-04-01 day-specific event 000006. F.P.B. remains scheduled only; no 1988 performance evidence found.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified updated profiles 000020 and 000022, new research note, checkpoint, WORK-LOG, REPAIR-LOG and status. Majklův strýček is confirmed at Rockfest 1988 by a Popmuseum/iDNES photograph, but no exact day or scene; Už jsme doma has preserved Rockfest 1988 video footage according to ČT Bigbít, but no exact day or scene. ČT Bigbít confirms two April 1988 Tvrdé jádro appearances by Modrý tanky, without exact dates. F.P.B. remains scheduled only. Day-specific event 000006 lineup statuses were not changed; Modrý tanky were not attached. No new IDs; counters and indexes unchanged. Production import=false."
+    "notes": "Research-only transaction; no entity IDs, event lineups, indexes or counters are to be changed."
   },
   "last_completed": {
     "transaction_id": "rockfest-1988-festival-level-appearances-20261205-12",
