@@ -29,6 +29,13 @@ Výzkumná evidence, nikoli katalogové profily. Každý uzel má stabilní výz
 | B-VIPYCHANA-FCELA | Vipýchaná fčela | Bor u Tachova, punk rock | aktivní 2010–2012+ | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010 a Taras Bullba 26. 3. 2011. |
 | B-KEEP-PANIC | Keep Panic | zatím neurčeno | aktivní nejpozději 2010 | Opakovaně uvedeni v profilech SPZ 06-05 a Vipýchaná fčela; vlastní identitu a žánr dále ověřit. |
 
+| B-DO-RADY | Do řady! | Teplice, punk rock | aktivní nejpozději 2011 | Vlastní koncertní archiv potvrzuje punk-rockové zařazení a společný koncert se Zputnikem 22. 10. 2011. |
+| B-PLEXIS | Plexis | Praha, punk | aktivní nejpozději 2010 | Vlastní koncertní archiv; propojení se Zputnikem 22. 10. 2011 a s Genetickou chybou 11. 11. 2011. |
+| B-SANOV-1 | Šanov 1 | Teplice, punk | aktivní nejpozději 2011 | Vlastní koncertní archiv potvrzuje účast na společném koncertu se Zputnikem a Plexis 22. 10. 2011. |
+| B-GENETICKA-CHYBA | Genetická chyba | Plzeň, punk | aktivní nejpozději 2010 | Vlastní archiv propojuje S.A.S., Plexis, Wayward Caines, Kohout plaší smrt, SPZ 06-05 a Zputnik. |
+| B-WAYWARD-CAINES | Wayward Caines | mezinárodní sestava (Leipzig/Huntington Beach/Praha), punk | aktivní nejpozději 2010 | Archiv uvádí punk a společné koncerty s Genetickou chybou a The Peacocks. |
+| B-THE-PEACOCKS | The Peacocks | Švýcarsko, rockabilly | aktivní nejpozději 2010 | Zahraniční koncový uzel: doložen společný koncert s Wayward Caines v Plzni 22. 2. 2014; podle pravidla se dál nerekurzuje. |
+
 ## Zásady identity a aliasů
 
 - „P.V.A.“, „PVA“ a „Prasata Vyšší Autority“ se nesmějí automaticky sloučit jako tři názvy kapely: Prasata Vyšší Autority je doložený název kazety a rozvedení zkratky, nikoli bezpečně samostatný alias identity.
