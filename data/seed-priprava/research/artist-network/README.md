@@ -1015,3 +1015,8 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 - Přidány profily Ztracený Existence 000759, Šišatý kolo 000760 a Faust (Blatná) 000761; profil Z ničeho nic 000100 rozšířen o počátky, první koncert a demo Bahno.
 - S.P.S. bylo deduplikováno: údaje z profilu 000389 sloučeny do kanonického 000001, event 000386 přepojen a duplicitní soubor i indexový záznam odstraněny. ID 000389 se znovu nepoužije.
 - Aktuální auditní counters: band **761**, venue **176**, event **586**, tour **3**. Produkční import neproveden.
+
+
+## Audit ID po souběžných zápisech (2026-12-05)
+
+- Následný audit stromu po souběžném doplnění dalších profilů zjistil nejvyšší band ID **763** (předchozí checkpoint uváděl 761). Counters i status jsou nyní sjednoceny: band **763**, venue **176**, event **586**, tour **3**. Před každým dalším zápisem se znovu načítá strom a counters, aby nedošlo ke kolizi ID.
