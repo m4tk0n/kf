@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot – Chrudim, duben 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje dubnový koncert v Chrudimi s místní grungeovou skupinou, jejíž název neuvádí. Další kapela zůstává neidentifikovaná.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000656",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
