@@ -785,3 +785,35 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 3. Dohledat programy festivalů 1982 a 1983, přesný den, sál a další účinkující; prověřit Hornický dům jako konkrétní místo jednotlivých ročníků.
 4. Ověřit personální identitu Romana Doležala mezi Prospektem a Patentem/Boulí/Letem a pokračovat přes Tomáše Maxu, Jana Krále a Romana Křenka mezi místními skupinami.
 5. Rozšířit koncertní chronologii Boule/Satelit/Patent a The Fellows z regionálního tisku, rozhlasových archivů, fotografií a plakátů.
+
+
+## České Budějovice – první beatová generace a festival ve Strážském (2026-12-05)
+
+### Nové historické profily
+- **000701 Střela** – školní kapela vzniklá kolem 1963–1964 v Nové ulici; doložena vzpomínkou Zdeňka Charváta na webu Helios. Předcházela založení Heliosu; společný personální základ Karel Živnůstka a Zdeněk Charvát.
+- **000702 The Sinners** (alias Sinners, Hříšníci) – českobudějovická beatová skupina založená 1965; v roce 1969 přejmenování na Hříšníky, pod tímto jménem krátce. Zdroje: diplomová práce Anny Vlčkové a vlastní retrospektiva kapely.
+- **000703 Sharpers** – českobudějovická beatová skupina doložená od 1966; sestava z pamětnického přehledu Anny Vlčkové.
+- **000704 Helios** (pozdější název Helios Band) – založen 1965, původní etapa 1965–1968; detailní vzpomínka Zdeňka Charváta dokládá sestavy, repertoár, jihočeská vystoupení a vítězství na festivalu ve Strážském.
+- **000705 Lillys** – českobudějovická beatová skupina doložená od 1968; do Lillys po rozpadu původního Heliosu přešli Milan Šindelář a Vlastimil Tuček.
+
+### Nový event
+- **000578 – I. festival Svazu klubů mládeže**, Strážske (SK), **17.–20. 8. 1968**. Helios 000704 je potvrzeným účinkujícím a vítězem se skladbou „Taxman“ od Beatles. Přesné venue ani jména ostatních účinkujících nejsou ve vzpomínce uvedeny; pole venue_id zůstává null a neidentifikované kapely nejsou doplňovány.
+- Primární pramen: vzpomínka Zdeňka Charváta na https://the-helios.webnode.cz/english/ . Identifikaci akce jako I. festivalu SKM podporují Dějiny Svazu klubů mládeže Jaroslava Holého: https://790f4e1c23.clvaw-cdnwnd.com/b208207526fd7442e87a07d0ae02646d/200000244-80bca82b0a/D%C4%9Bjiny%20svazu%20klub%C5%AF%20ml%C3%A1de%C5%BEe.pdf .
+
+### Doložené vztahy a otevřené stopy
+- Střela → Helios: přímá personální a vývojová návaznost (Živnůstka, Charvát; přechod od školní skupiny k Heliosu).
+- Helios → Lillys: Milan Šindelář a Vlastimil Tuček odešli po rozpadu původního Heliosu do Lillys.
+- Sinners, Sharpers a Helios: společný klubový a koncertní okruh; Sinners veřejně zkoušeli v Sinners klubu v suterénu Domu odborů/Besedy a podíleli se na společných večerech se Sharpers a Helios. Zatím bez přesných dat jednotlivých večerů, proto nevznikly samostatné koncertní eventy.
+- Helios se pravidelně účastnil beatových přehlídek v Besedě spolu se Sinners, Sharpers, Flemings/Flemings (v diplomové práci „Flamings“), Gama/Gamma, Kings, Atlantic a Sirius. Jména a varianty jsou zachována jako další rešeršní stopy; zatím se nepřidávají neověřené účinkující k jednotlivým eventům.
+- Web Helios uvádí školní soubor Jitřenka jako předchozí působiště Vlastimila Tučka a jazzový Avant Quintet Vladimíra Uhlíka jako následující působiště Zdeňka Charváta. Tyto projekty budou prověřeny jako další personální hrany, bez automatického slévání s rockovými kapelami.
+
+### Oprava předchozího checkpointu – audit ID
+- Dřívější poznámka o kolizích 000692 / 000695 / 000696 byla chybná. Kontrola aktuálního main potvrdila: 000692 = Klíče, 000695 = Bee Free, 000696 = Let; 000700 = He Band. Neexistuje druhý samostatný profil Satelit/000692, Klíče/000695 ani He Band/000696. Jde o chybnou interpretaci starších indexových výpisů, nikoli o skutečné kolize identit. Žádné ID se nepřečíslovává.
+- Counters byly sjednoceny na band **705**, event **578**, venue **170**, tour **3**. Produkční import neproveden.
+
+### Další pokračování
+1. Vytěžit kompletní seznam Anny Vlčkové (s. 40–41) a ověřit již existující profily Gama, Flamings/Flemings, Fluidum, Celestion, Everyday People/Všední lidé, Combo 8, Lewis, Spiders, BBC, Sinners, Sharpers, Helios a další; nevytvářet duplicity.
+2. Prověřit přesné jméno a program I. festivalu SKM ve Strážském a zjistit, zda existují dobové slovenské zprávy/plakáty či archivní dokumentace; rozšířit line-up jen na základě pramene.
+3. Ověřit místa Heliosu (Pionýrský dům, Beseda) a Sinners klubu; oddělit zkušebny, klubovou činnost a veřejné koncerty.
+4. Rozvinout personální vazby přes Jitřenku, Avant Quintet, Lillys a další kapely z českobudějovické scény.
+5. Pro každou nově zpracovanou československou historickou kapelu provést samostatnou rešerši ABS/eBadatelny podle metodiky; zatím tato dávka přímé archivní ověření ABS neobsahuje.
