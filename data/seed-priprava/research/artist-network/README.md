@@ -371,3 +371,21 @@ Pokračovat v otevřené větvi CHVM: dohledat samostatné Večery Jazzovej sekc
 
 ### Další větev podle pokynu uživatele
 Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Nejdříve ověřit jejich stávající identity a indexy; poté dohledat historické koncerty, společné line-upy, festivaly a místa. Nezakládat duplicitní profily ani spojení bez dokladu.
+
+
+## Igelit, Marlene a koncertní síť Visacího zámku (2026-12-05)
+
+- Prověřena uživatelem zadaná identita **Mrtvá miminka**. Dostupné retrospektivní prameny ji uvádějí jako provokativní/fiktivní název, který měl být použit při shánění zřizovatele; není doložena jako skutečná kapela s vlastní sestavou, repertoárem nebo koncertní historií. Profil ani event proto nevznikl.
+- Založen profil **Igelit 000662**, Praha, punk, aktivita 1983–1985. Kapelní životopis na Bandzone a retrospektiva Punk.cz dokládají sestavu Martin Pazdera, Jiří Fiala, Marek Hořínek, Marek Vít a od roku 1984 Zdeněk Horký; existují dema z let 1983–1984. Kapela se před rozpadem nedostala k veřejnému koncertu, pouze hrála na veřejných zkouškách pro pozvané známé. Rok vzniku 1983/1984 se v prameni liší; profil používá rok zahájení zkoušení 1983 a rozpor zaznamenává.
+- Založen profil **Marlene 000663**, Praha, post-punk, 1984–1990. ČT Bigbít dokládá Marka Víta jako bubeníka po Igelitu a koncertní premiéru Marlene v říjnu 1985 na přehlídce v Ostrově nad Ohří. Založen event **000560** s přesností pouze na měsíc; přesný den a venue zůstávají null.
+- U Visacího zámku **000178** doplněny dva samostatné doložené koncerty: **000558 – Žofín, Praha, 21. 2. 1984** (Palác Žofín 000119; doloženo oficiální historií kapely a nezávislým záznamem nahrávky) a **000559 – Mladá Garda, Bratislava, 23. 4. 1988** (venue 000128; oficiální archiv Zóny A uvádí Zónu A a hosty Tři sestry 000223, Visací zámek a Masomlejn 000180; výpustka v seznamu upozorňuje, že line-up nemusí být úplný).
+- Event 000559 je odlišen od samostatného koncertu CHVM na Mladé Gardě v roce 1988 (000557), jehož přesný den není znám. Nejde o duplicitu.
+- Profily IQ:60 **000242** a Bon Pari **000612** již existují; jejich předchozí doložené vazby nebyly znovu zapisovány. U IQ:60 zůstává otevřené rozlišení vystoupení v Třanovicích 1983 od eventu Sboru hudby 000288. U Bon Pari pokračuje samostatná větev příbramské nové vlny a hledání konkrétních koncertů 1984–1986.
+- Aktualizovány source dossiers, profily Visacího zámku a Mladé Gardy, indexy CZ/SK a counters. Counters: band **663**, venue **165**, event **560**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. U IQ:60 dohledat původní program/účastnické svědectví pro Třanovice 1983 a ověřit, zda se kryje se soukromou akcí Sboru hudby 000288; do té doby neslučovat.
+2. U Visacího zámku prověřit koncertní záznam z letní scény PKOJF 30. 4. 1988 a identitu přesného místa; neodvozovat venue automaticky ze sportovní haly PKOJF.
+3. U Igelitu dohledat případné další nezávislé prameny k sestavě a demům; veřejné koncerty před rokem 2000 zatím doloženy nejsou.
+4. Rozvíjet Bon Pari přes konkrétní koncerty a dochované nahrávky 1984–1986, ale nezakládat event pouze podle názvu nahrávky.
+5. Mrtvá miminka ponechat jako neověřenou/fiktivní zmínku, dokud se neobjeví důkaz skutečné samostatné kapely.
