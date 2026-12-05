@@ -2493,3 +2493,21 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 1. Rekonstruovat **Rockfest 1988 – Tvrdé jádro** z dobových programů, reportáží a fanzinů; oddělit účastníky jednotlivých scén a dnů.
 2. Prověřit další koncerty HNF v roce 1987 v Brně, Jihlavě, Praze a Znojmě pouze podle konkrétních dokladů.
 3. Pokračovat chronologicky koncerty HNF v Jihlavě a okolí 1985–1986 a rozlišovat pořadatelské akce od skutečných vystoupení.
+
+
+## Rockfest 1988 – Tvrdé jádro (2026-12-05)
+
+- Dobový plakát reprodukovaný v publikaci ÚSTR *Každodenní život v Československu 1945/48–1989* (strana 175; PDF str. 176) uvádí 3. ročník Rockfestu na **1.–3. 4. 1988** v Paláci kultury a Lucerně. Pro pátek **1. 4. 1988 od 17:00** vypisuje v Malém sále Paláce kultury scénu **Tvrdé jádro** v pořadí: **Radegast, F.P.B., Majklův strýček, VZ, Zóna A, HNF, Už jsme doma**.
+- Upřesněn existující event **000006 – Rockfest 1988 – Tvrdé jádro** na **1. 4. 1988**, místo Palác kultury **000002**. Event je uložen v cestě `1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json`.
+- Line-up zachovává rozdíl mezi programem a skutečným vystoupením. Dobové Lidové noviny z května 1988 výslovně potvrzují vystoupení **HNF 000001**; ČT Bigbít uvádí, že **Radegast 000021** byl první účinkující večera Tvrdého jádra. Tyto dvě kapely mají status `performed`. F.P.B. **000019**, Majklův strýček **000020**, Visací zámek **000023**, Zóna A **000004** a Už jsme doma **000022** jsou zatím pouze `scheduled`, protože plakát dokládá program, nikoli samostatně odehrání každého setu.
+- Zkratka **VZ** byla ověřena jako Visací zámek podle Českého hudebního slovníku. U F.P.B. zůstává rozpor: ČT Bigbít vymezuje činnost kapely lety 1980–1987, přesto ji plakát uvádí v programu 1988. Bez dalšího důkazu není označena jako vystupující.
+- ČT Bigbít potvrzuje také dvě vystoupení **Modrých tanků 000024** v rámci koncertu Tvrdé jádro na Rockfestu 1988, avšak bez přesného dne; Modrý tanky nejsou proto připojeny k jednodennímu eventu 1. 4. Zůstává otevřeno dohledání přesného data/časového zařazení.
+- Založeno šest profilů: **F.P.B. 000019**, **Majklův strýček 000020**, **Radegast 000021**, **Už jsme doma 000022**, **Visací zámek 000023** a **Modrý tanky 000024**. Profily zachycují historii od počátků, doložené sestavy v popisu, dostupnou diskografii a vlastní zdroje. Aktualizovány band indexy f/m/r/u/v a event index 1988.
+- Čítače aktivního staging katalogu: **band 000024, venue 000007, event 000012, tour 000000**. Produkční import neproveden.
+- Zdroje: https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176 ; https://files.scriptum.cz/scriptum/lidove-noviny/lidove-noviny_1988_05_ocr.pdf#page=19 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/ ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2474-modry-tanky ; profily nových kapel mají další zdroje inline.
+
+### Další přesné pokračování
+
+1. Dohledat původní **Rockfest ’88 Zpravodaj**, *Profily Rockfestu 88* a reportáže v *Melodii* 6/1988; ověřit, které z pěti zatím plánovaných kapel skutečně vystoupily a přesné zařazení Modrých tanků.
+2. Rekonstruovat program **2.–3. 4. 1988** z dobových programů a reportáží; oddělit Palác kultury a Lucernu a rozlišit jednotlivé scény.
+3. Poté pokračovat doloženými koncerty HNF v roce 1987 a chronologicky v Jihlavě a okolí 1985–1986. Nezaměňovat pořadatelské aktivity členů za vystoupení HNF.
