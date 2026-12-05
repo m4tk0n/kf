@@ -1,0 +1,27 @@
+{
+  "type": "event",
+  "title": "Koncert Našrotu – 1992-03-xx",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Březnový koncert Našrotu v Sokolově. Další účinkující, přesný den a venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000850",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
