@@ -1912,3 +1912,14 @@ Začít rok **1995**: lednová/únorová pauza a Mírovka s Red Nose; HC festiva
 
 ### Další krok – Našrot
 Pokračovat rokem **1995** od Mírovky a HC festivalu Scrape ’n’ Bastards; následně březen, Spring Tour 95, jarní a letní koncerty, Trutnov a 4 Maniacs Tour. Neopakovat roky 1992–1994 ani již zapsané eventy 000607–000611.
+
+
+## Našrot – dokončení roku 1995 (2026-12-05)
+
+- Doplněny poslední chybějící koncerty z oficiální chronologie: **000827** říjen – Klub 007 Praha; **000828** prosinec – Brno; **000829** prosinec – pražský Bunkr s M.A.C. OF MAD **000799**; **000830** prosinec – Pardubice; **000831** prosinec – Jihlava.
+- Založeny source dossiers, aktualizovány index CZ 1995, profil Našrotu a jeho source dossier. V indexu CZ 1995 je nyní 29 položek včetně dříve existujících eventů jiných kapel.
+- Reconciliace čítačů po dříve uložených eventech **000810–000826**: band **868**, venue **195**, event **831**, tour **7**. Turné 4 Maniacs Tour je existující **000005** a zůstává propojeno s eventy 000608–000611; Mechanical Destruction Tour je **000006**; jarní turné je správně pojmenováno **Spring Mess Tour 95**, ID **000007** (dobový Tachovský deník).
+- Rok 1995 je podle dostupné oficiální chronologie Našrotu pokryt od ledna/února do prosince. Produkční import neproveden.
+
+### Další krok – Našrot
+Provést kontrolu úplnosti a vazeb roku **1996** proti oficiální historii, zejména odlišit odehrané akce od neuskutečněného Trutnova a nepotvrzeného vystoupení s Pearl Jam. Poté pokračovat kontrolou 1997–2000 a nakonec se vrátit k úplným začátkům 1988–1991, kde je třeba ověřit úplnost prvních koncertů a všech spoluúčinkujících.
