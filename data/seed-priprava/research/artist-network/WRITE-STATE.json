@@ -73,13 +73,13 @@
       "update_band_indexes": true,
       "update_event_index": true,
       "reserve_counters": true,
-      "validate_all_json_and_links": false,
+      "validate_all_json_and_links": true,
       "update_status_last": false,
-      "final_read_back": false,
+      "final_read_back": true,
       "final_commit": false
     },
-    "notes": "All six band profile files, event 000023, Brix Bar Band 000039 source/description update, seven index updates/creations and counters reservation have been written. Fresh read-back validation remains pending; status.json has not been changed. Production import=false.",
-    "validation": ""
+    "notes": "Entity files, event, Brix profile, indexes and counters have been written and read back. Validation passed. Documentation and checkpoint updates are in progress; status.json remains the final data-file write. Production import=false.",
+    "validation": "Fresh GitHub read-back passed: all six band profiles 000048–000053 parse, have matching type/id/identity_id, description, sources and no members field; event 000023 parses with date 1986-11-08, venue 000010, eight lineup entries (seven band IDs plus Roman Řeřicha without band_id), no duplicate links. Brix Bar Band 000039 has the Mikšík source and Kilashica alias; all seven updated/created indexes contain each new path exactly once and no internal duplicate IDs. Full active Git tree: 53 bands, 10 venues, 23 events, 0 tours; no duplicate IDs within any entity type. Counters 53/10/23/0. Status remains 47/10/22/0 and is intentionally pending as the final data-file write. Production import=false."
   },
   "last_completed": {
     "transaction_id": "jankova-svatba-obedne-1986-active-network-20261205-25",
