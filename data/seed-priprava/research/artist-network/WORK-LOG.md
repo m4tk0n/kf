@@ -2,16 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 12 – Drahovce, Zóna A + HNF 1987
-- Datum/čas: 2026-12-05 20:10–20:25 Europe/Prague
-- Záměr: prověřit další HNF koncertní stopu v oficiálním archivu Zóny A a zachovat přesnost neúplného data.
-- Provedeno: znovu načten oficiální koncertní archiv Zóny A; ověřena položka ??.11.1987 – Drahovce, Dom kultúry [+ HNF]. Současný obecní web použit pouze k ověření, že v obci funguje kulturní dům; historická adresa nebyla nalezena.
-- Zjištění: Zóna A a HNF vystoupili v Drahovcích v listopadu 1987. Přesný den, adresa a další účinkující nejsou doloženi.
-- Změněné soubory/ID: venue 000007, event 000012 (1987-11-xx); aktualizovány indexv_sk.json, indexe_sk_1987.json, counters.json a checkpoint README.
-- Ověření: čerstvé načtení venue, eventu, obou indexů a čítačů. ID, typy, měsíc, line-up Zóna A 000004 + HNF 000001, venue vazba a inline zdroje prošly. U venue zůstává adresa null.
-- Stav: status.json aktualizován, entity a indexy zpětně ověřeny; journal uzavřen jako committed.
-
-
 ## Krok 13 – Rockfest 1987, doplnění účastníků
 - Datum/čas: 2026-12-05 20:35–21:00 Europe/Prague
 - Záměr: zpřesnit existující HNF event Rockfest 1987 a doplnit další doložené kapely.
@@ -47,3 +37,15 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Změněné soubory/ID: nový profil Tři sestry 000025; rozšířen indexb_cz_t.json; aktualizován checkpoint a counters/status.
 - Ověření: profil obsahuje historii od roku 1985, doložené rané sestavy, diskografii a šest zdrojů. Tři sestry zatím nejsou připojeny k eventu, aby nedošlo k nepodloženému zpřesnění data.
 - Stav: status.json aktualizován, profil, index a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
+
+
+## Krok 17 – ověření skutečných účastníků Rockfestu 1988
+- Datum/čas: 2026-12-05 12:19 Europe/Prague
+- Záměr: zkontrolovat poslední změny a oddělit plánovaný program Rockfestu 1988 od doložených vystoupení.
+- Provedeno: znovu načten WRITE-STATE, status, čítače, checkpoint a poslední profily; oficiální koncertní archiv Zóny A porovnán s plakátem ÚSTR a ČT Bigbít.
+- Zjištění: archiv Zóny A uvádí 1. 4. 1988 Rockfest v Paláci kultury a jako spoluúčinkující Visací zámek, Tři sestry a HNF. Jde o vlastní koncertní archiv Zóny A, proto potvrzuje také její vystoupení.
+- Změněné soubory/ID: event 000006; profily Zóna A 000004, Visací zámek 000023 a Tři sestry 000025; status.json, research/artist-network/README.md, REPAIR-LOG.md a WORK-LOG.md.
+- Vazby: event 000006 nyní eviduje jako performed Radegast 000021, HNF 000001, Zónu A 000004, Visací zámek 000023 a Tři sestry 000025. Tři sestry mají billing null, protože pořadí není doloženo. F.P.B. 000019, Majklův strýček 000020 a Už jsme doma 000022 zůstávají scheduled. Modrý tanky 000024 nejsou připojeny k 1. 4.; přesný den jejich dvou dubnových vystoupení není znám.
+- Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2664-tri-sestry/ ; https://files.scriptum.cz/scriptum/lidove-noviny/lidove-noviny_1988_05_ocr.pdf#page=19 .
+- Ověření: čerstvě načten event, tři upravené profily, band indexy Z/V/T, event index 1988, status a counters. JSON, ID, zdroje, účasti a vazby prošly; counters zůstávají band 25 / venue 7 / event 12 / tour 0. Produkční import neproveden.
+- Stav: entity a checkpoint aktualizovány; finální journal commit následuje po read-back kontroly.
