@@ -2663,3 +2663,19 @@ Prověřit další koncerty Nátěrové hmoty ve východních Čechách, zejmén
 
 ### Další přesné pokračování
 Zpracovat Jankovu svatbu (Obědné 25. 1. 1986): ověřit identitu a historii všech osmi dalších uvedených kapel, provést individuální ABS/eBadatelna rešerši a poté založit event s úplným line-upem. Následně rozvinout pětihopovou větev Křečových žil přes sérii Pod tou strážní věží a Gumového Knedlíku přes Knyk 1983; znovu ověřit personální vazby a nevyvozovat StB identitu z homonymních archivních záznamů.
+
+
+## Jankova svatba – Obědné, 25. 1. 1986 (2026-12-05)
+
+- Větev převedena do aktivního staging katalogu: **event 000022**, **venue 000010 – Kulturní dům Obědná**.
+- Založeno deset profilů **000038–000047**: Adolf Morgenstern, Brix Bar Band, Františkův odpočinek, Hudba pod psa, Největší svině, Posádková hudba Marného Slávy, Povinná slepota, Prasidets, Střeštidlo a Žaludeční vředy. Františkův odpočinek a Hudba pod psa jsou výslovně částečné profily pouze z katalogu INFOCH 4/1987.
+- Potvrzený line-up podle Paměti národa: Adolf Morgenstern, Povinná slepota, Střeštidlo, Žaludeční vředy, Krokodýlova skupina/Brix Bar Band, Hudební hluch 000031, Největší svině, Posádková hudba Marného Slávy a Prasidets. Billing není doložen. Adolf Morgenstern zůstává v line-upu bez band_id, protože propojení s dolnokounickou skupinou stejného jména není potvrzeno.
+- INFOCH 4/1987 uvádí navíc Františkův odpočinek a Hudbu pod psa na katalogu nahrávek; nejsou proto bez dalšího důkazu přidány mezi potvrzené účinkující. „Hudební sluch“ a „Přísidents“ jsou zachovány jako variantní přepisy Hudebního hluchu a pravděpodobně Prasidets.
+- ABS AKR 36, inventární jednotka 1539, obsahuje jiný seznam kapel z koncertů v Obědném v roce 1986. Regest neuvádí datum ani název akce; nebyl sloučen s Jankovou svatbou. Přímý fulltext eBadatelny zůstává otevřený, nejde o negativní archivní výsledek.
+- Oddělená otevřená větev: svatba Romana Moravce v témže kulturním domě 8. 11. 1986 a další možná policejně rozehnaná akce v Obědném. Nezaměňovat s Jankovou svatbou.
+- Counters po transakci: **47 kapel, 10 míst, 22 akcí, 0 turné**. Žádné produkční změny; produkční import neproveden.
+- Detailní podklady: nasrot-predecessors-full-band-documentation.md.
+
+### Další přesné pokračování
+
+Prověřit samostatnou akci/svatbu Romana Moravce v Obědném 8. 11. 1986: porovnat Paměť národa, katalog Klikotoč, ČT Bigbít a regest ABS 1539; ověřit Hally Belly/Hali Beli, Duševní otřes, Starou dobrou ruční práci a další jména. Poté pokračovat pětihopovou sítí Posádkové hudby Marného Slávy přes Vsetín, Kamenec, Libinu/Oskavu a Věrovany. Neopakovat Jankovu svatbu ani nepřisuzovat ABS regest konkrétní akci bez důkazu.
