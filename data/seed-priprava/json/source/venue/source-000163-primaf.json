@@ -1,0 +1,44 @@
+{
+  "type": "venue",
+  "title": "Primaf – Bratislava",
+  "url": "https://www.chvm.sk/chvm-2/historia/",
+  "domain": "chvm.sk",
+  "reliability": "high",
+  "note": "Historický vysokoškolský hudební klub, původně vinný sklep, pod Bratislavským hradem. Přesná historická adresa není ve využitých zdrojích doložena. CHVM zde hrálo na Večerech Jazzovej sekcie; společný koncert s MCH Bandem 8. 12. 1984 je doložen přímou vzpomínkou Ľuboše Dzúrika.",
+  "sources": [
+    {
+      "url": "https://www.chvm.sk/chvm-2/historia/",
+      "note": "Oficiální chronologie CHVM: Večery Jazzovej sekcie v Primafu v letech 1983–1985."
+    },
+    {
+      "url": "https://www.chvm.sk/mch-band/comment-page-1/",
+      "note": "Přímé svědectví o koncertu CHVM + MCH Band 8. 12. 1984."
+    },
+    {
+      "url": "https://www.tyzden.sk/casopis/5710/hudba-v-sivej-zone/",
+      "note": "Nezávislý historický článek o Primafu jako původní vinné pivnici a jeho koncertním programu."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000163",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000551",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
