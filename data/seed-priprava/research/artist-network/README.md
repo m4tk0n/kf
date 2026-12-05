@@ -2011,3 +2011,20 @@ Prověřit otevřené identitní a line-up stopy z existujících eventů, poč�
 ### Další přesné pokračování – předchůdci Našrotu
 
 Prověřit úplný strom profilů a indexů pro Maamu a Křečový žíly; doplnit historii existujícího Gumového knedlíku 000233; poté detailně rozpracovat Knyk 1983 a jednotlivé akce „Pod tou strážní věží“ 1984–1985 včetně line-upů, míst a pořadatelů. Paralelně provést přímou rešerši eBadatelny ABS pro názvy kapel a doložené osoby. Nezakládat duplicitní eventy ani místa.
+
+ 
+## Našrot – kompletní dokumentace předchůdcovských a souvisejících kapel (2026-12-05)
+
+- Vytvořena souhrnná rešerše `nasrot-predecessors-full-band-documentation.md`, která popisuje všechny identifikované kapely a hudební projekty z rané hudební dráhy Hraboše, Marthy a Jouzy.
+- Nové profily a source dossiers: **Křečový žíly 000884**, **Maama 000885**, **Oxygen 000886**, **Hayaya Band 000887**, **H-Band 000888**, **Sfinx 000889**, **Polydur 000890**, **PVC (Havlíčkův Brod) 000891**. Každý profil je doplněn jen do úrovně doložené prameny; neznámé sestavy, data a koncerty zůstávají nevyplněné.
+- Existující **Gumovej knedlík 000233** byl zdokumentován v souhrnné rešerši, ale nevznikl nový profil. **Plzeňské PVC 000607** zůstává samostatnou identitou; havlíčkobrodské PVC má odlišné personální vazby a je vedeno odděleně. **He Band 000700** z Českých Budějovic není totožný s havlíčkobrodským H-Bandem.
+- Maama je evidována jako experimentální hudební/happeningové společenství, nikoli běžná koncertní kapela; ČT Bigbít uvádí, že nikdy veřejně nevystoupila. Nevytvářet jí veřejné koncertní eventy.
+- Zpřesněny personální vazby: Hraboš – Pan Randál/Oxygen, Hayaya Band, H-Band, Sfinx, Maama, Křečový žíly; Martha – Křečový žíly/PVC; Jouza – Gumovej knedlík/Polydur/Křečový žíly; Pepino a Koutňák – Maama/Křečový žíly; Beďár – PVC/Gumovej knedlík.
+- Koncertní stopy Knyk 1983, Juliánbar, Pod tou strážní věží 1984–1985, Uničov 1985 a další výjezdy Křečových žil jsou rozepsány s přesností, kterou zdroje dovolují. Žádné nové eventy ani venue nebyly vytvořeny, protože část dat a přesných míst zůstává neznámá a musí se ověřit proti indexům a dobovým materiálům.
+- Archivní rešerše ABS nebyla v této dávce provedena; přímé vyhledávání v eBadatelně a jmenných evidencích je otevřený úkol pro každou kapelu.
+- Při auditu Git tree před zápisem byl zjištěn nesoulad čítačů s existujícími daty: před dávkou bylo nejvyšší band ID **000883**, venue **000196**, event **000858**, tour **000007**, zatímco counters uváděly band 877 a venue 195. Čítače budou srovnány na nejvyšší skutečně přidělená ID.
+- Produkční import neproveden.
+
+### Další přesné pokračování
+
+Rozpracovat jednotlivé akce Pod tou strážní věží, Knyk 1983 a doložené výjezdy Křečových žil; potom doplnit diskografické a personální detaily raných rockových projektů Hraboše. Pro každou kapelu samostatně provést archivní rešerši ABS. Neopakovat již zapsané profily a nepřidávat eventy bez nového důkazu.
