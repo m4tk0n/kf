@@ -1,0 +1,56 @@
+{
+  "type": "event",
+  "title": "Punkový parník Děvín – 1. 10. 1988",
+  "url": "https://plexis.ic.cz/koncerty.htm",
+  "domain": "plexis.ic.cz",
+  "reliability": "primary_concert_archive",
+  "note": "Archiv Plexis přesně datuje pražský koncert na parníku Děvín na 1. 10. 1988 a uvádí Wanastowi Vjecy, Tři sestry a Našrot. Oficiální historie Našrotu a rozhovor Petra Hrabalika potvrzují význam akce a účast Plexis.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000710",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000223",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000037",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000864",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000192",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
