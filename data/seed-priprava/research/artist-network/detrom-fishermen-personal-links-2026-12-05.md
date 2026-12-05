@@ -33,3 +33,16 @@ Datum rešerše: 2026-12-05
 - Nebyl založen žádný nový event ani venue.
 - Žánry zůstávají rozlišené: Detrom je metal/crossover-thrash, Gummy Pig punkcore, Slut hardcore/noise a Sociální deprese lokální punková skupina.
 - Produkční import neproveden.
+
+
+## Doplňující koncertní stopa Gummy Pig
+
+- Retrospektiva na Punk.cz popisuje první koncert Gummy Pig jako záskok za nedorazivší Samiam na hardcoreové akci Roberta Vlčka v kulturním domě na pražském Smíchově; vedle Samiam byl v programu uveden Hells Kitchen. Datum, přesný název sálu a potvrzení, zda Hells Kitchen skutečně vystoupili, zatím chybí: event nevytvářet.
+- Archiv Tří čutor uvádí 17. 5. 1991 v Březí akci **Satanovo Březí**, pořádanou Pepínem a Antoniem, s Gummy Pig, P.S., Akutní otravou, Mdlobou, To je jedno a Rizikem plechového ráje. Popisuje také útok fašistů na konci akce. Je to konkrétní kandidát pro samostatný event, ale zatím není prokázáno, že jde o stejný incident, po němž Gummy Pig podle Punk.cz ukončili činnost „necelý rok nato“. Tyto dvě stopy proto neslučovat.
+- Archiv Tří čutor dále klade nahrávání dema Gummy Pig *Yuppie!* do Kouřimi na 6.–7. 4. 1991 a uvádí účast Jana Hladíka na bicí. Tato informace podporuje časovou osu, nikoli koncertní event.
+- Záznam *Satanovo Březí* zatím nebyl vytvořen: je nutné nezávisle ověřit obec Březí u Prahy, přesnou identitu pořadatelů a line-up. Nezakládat venue jen z názvu obce.
+
+Doplňující zdroje:
+- Tři čutory, historická chronologie a koncertní záznamy: https://www.oblibeny.cz/hudba/Tri-cutory/
+- Punk.cz, diskusní retrospektiva Gummy Pig: https://www.punk.cz/index.asp?menu=1750&pgf0=450&tot0=958
+- ProjektPunk, přehled kompilace *Live Hlízov* potvrzující vazbu Gummy Pig na historický záznam kompilace: https://www.projektpunk.cz/online/prehled-kompilaci
