@@ -521,3 +521,13 @@ Zdroje:
 - ČT Bigbít – MCH Band: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/
 - Našrot – historie: https://www.nasrot.cz/page/historie-1962-1987/s42.aspx
 - USTR – videozáznam z Kamence 1986: https://www.ustrcr.cz/data/pdf/pamet-dejiny/pad1501/078-091.pdf#page=9
+
+
+## Aktivní staging – Kamenec a Antirockfest 86
+
+- Event **000021** – Undergroundová akce v Kamenci u Rožnova, 1986, rozšířen o Hudební hluch 000031, Hally Belly 000053, Starou dobrou ruční práci 000048, Posádkovou hudbu Marného Slávy 000043 a Orchestr Bissext 000054. Přesný den a venue nejsou doloženy; jde pravděpodobně o produkci Hudebního hluchu v Rožnově uváděnou VONS.
+- Event **000024** – Antirockfest 86 na statku Janka Soldána 000011 v Oskavě u Uničova, datum 1986-xx-xx. Line-up: MCH Band 000055 (vystoupení oznámeno jako Extempore, program Gorleben), Posádková 000043, Orchestr Bissext 000054, Hally Belly 000053, Křečový žíly 000036 a Otakar/Ota Veverka (osoba).
+- Band **000054** – Orchestr Bissext; dřívější název É Ucho Debil Accord Band, jedna identita.
+- Band **000055** – MCH Band; na Antirockfestu jednorázově oznámený jako Extempore; Gorleben je název programu/nahrávky.
+- Venue **000011** – Statek Janka Soldána, Oskava u Uničova; v některých pramenech Oskava-Libina.
+- Datum Antirockfestu zůstává pouze rokem: MCH Band archiv 21. 6. 1986, profil Jana Soldána 24. 6. 1986, ČT Bigbít uvádí červenec pro debut Orchestru Bissext. Bez důkazu nebyly vytvořeny samostatné eventy pro jednotlivé datumové varianty.
