@@ -2603,3 +2603,10 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Indexy: 18 band indexů obsahuje všech 25 profilů, šest ročních event indexů všech 14 akcí, dva venue indexy všech 8 míst. Žádná chybějící nebo osiřelá položka.
 - Oprava: `counters.json.notes` obsahovalo zastaralé poznámky z předchozího katalogu; původní text 26 114 znaků byl přesunut do `legacy_notes_archive` a aktuální `notes` nyní popisuje pouze aktivní katalog. Oprava a důkazy jsou v `REPAIR-LOG.md`.
 - Závěr: v aktivním katalogu nebyla nalezena kolize ID ani chybějící eventová vazba. Produkční import neproveden.
+
+## Modrý tanky – páteční vystoupení Rockfestu přiřazeno k 1. 4. 1988 (2026-12-05)
+
+- Fobiazine v recenzi reedice Modrých tanků uvádí dva sety na Rockfestu 1988: první v pátek před technickým přerušením, druhý v neděli v bloku „Jen pro ten dnešní den“.
+- Páteční set je podle oficiálního plakátu přiřazen k pátečnímu Tvrdému jádru 1. 4. 1988 a přidán do existujícího eventu 000006 jako `performed` (billing=null; kapela není na plakátu).
+- Nedělní datace druhého setu je rozporná: Fobiazine říká neděle 3. 4., ale plakát umísťuje stejnojmenný blok „Jen pro ten dnešní den“ do soboty 2. 4. Druhý set zůstává bez eventové vazby, dokud nebude rozpor ověřen dalším zdrojem.
+- Aktualizovány band 000024, event 000006 a `rockfest-1988-tvrde-jadro.md`; žádné nové ID, indexy ani counters.
