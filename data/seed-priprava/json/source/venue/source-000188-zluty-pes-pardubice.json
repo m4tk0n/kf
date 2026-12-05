@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "Žlutý pes – Pardubice",
+  "url": "https://www.zlutak.cz/",
+  "domain": "zlutak.cz",
+  "reliability": "official_venue_site_and_band_concert_archive",
+  "note": "Oficiální stránky klubu uvádějí adresu Ke Koupališti 62, 530 09 Pardubice. Oficiální koncertní archiv Zóny A potvrzuje, že klub byl místem koncertu 12. 11. 1999.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000188",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000688",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
