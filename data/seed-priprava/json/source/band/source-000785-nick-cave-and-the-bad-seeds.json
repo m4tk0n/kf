@@ -4,7 +4,7 @@
   "url": "https://museum.wa.gov.au/whats-on/nick-cave/history/index.html",
   "domain": "museum.wa.gov.au",
   "reliability": "institutional_and_secondary",
-  "note": "Western Australian Museum documents the band's formation and early history; AllMusic confirms Melbourne 1983, post-punk style and discography. The 20 September 1993 Prague performance with The God Machine is documented by the band's detailed fan chronology and concert archives.",
+  "note": "Western Australian Museum documents the band's formation and early history; AllMusic confirms Melbourne 1983, post-punk style and discography. The 20 September 1993 Prague performance with The God Machine is documented by the band's detailed fan chronology and concert archives. Následující den 21. 9. 1993 odehráli v Lucerně další samostatný koncert, tentokrát s Tindersticks (event 000595).",
   "links": [
     {
       "entity_type": "band",
@@ -22,6 +22,15 @@
     {
       "entity_type": "event",
       "id": "000594",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000595",
       "fields": [
         "date",
         "venue_id",
