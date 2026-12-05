@@ -1045,3 +1045,12 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 - **Jarocin 1985 – event 000431:** účast F.P.B. je potvrzena dobovou reportáží Sado-Maso 86! na amfiteátrové punkové scéně. Event už existuje a nebyla vytvořena duplicita.
 - **Stará Lysá 1985 – event 000573:** účast F.P.B. je rozporná. Fobiazine ji uvádí mezi vystupujícími, zatímco retrospektiva Punk.cz píše, že F.P.B. měla vystoupit. Její `participation_status` byl proto změněn z `performed` na `uncertain`; event zůstává jediným záznamem a přesné datum i místo zůstávají nevyřešené.
 - Source dossier a profil F.P.B. nyní odkazují na oba eventy a rozlišují potvrzenou účast v Jarocinu od sporné Staré Lysé.
+
+
+## Hardcore síť A.M.B. – Gummy Pig – Slut – Sociální deprese (2026-12-05)
+
+- Přidány profily **A.M.B. 000764**, **Gummy Pig 000765**, **Slut 000766** a **Sociální deprese 000767** včetně source dossiers a indexů.
+- Zapsány doložené návaznosti: Honza Hladík a Honza Žalud z A.M.B. → Gummy Pig; rytmika Gummy Pig a Hrádek z Akutní otravy 000515 → Slut; Hladík, Tomáš Černý a písečtí punkeři → Sociální deprese; zkušebna Sociální deprese v domě v Nebřehovicích sdílela prostor se zkušebnou Zelených Kanibalů 000215.
+- U bubeníka Ztracený Existence 000759 je Honza Hladík uveden pouze jako kandidát, nikoli potvrzený člen; přímé pojmenování v prameni chybí.
+- Písecká poznámka a venue Družba 000173 doplněny o dobové sdělení VONS č. 737 z 17. 3. 1988: zásahy VB/StB, Kolář, Matějček, Předota a desetiměsíční zákaz vstupu do Družby.
+- Aktuální auditní counters: band **767**, venue **176**, event **586**, tour **3**. Produkční import neproveden.
