@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "rockfest-1988-official-archive-lineup-20261205-08",
     "prepared_at": "2026-12-05T12:19:00+01:00",
@@ -30,24 +30,81 @@
     ],
     "checklist": {
       "reserve_counters": true,
-      "update_event": false,
-      "update_band_profiles": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_status": false,
-      "final_commit": false
+      "update_event": true,
+      "update_band_profiles": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_status": true,
+      "final_commit": true
     },
     "notes": "Edit-only recovery transaction; no IDs reserved or counters changed. Keep billing null for Tři sestry because the official archive confirms co-billing but not its order. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "rockfest-1988-tri-sestry-profile-20261205-07",
-    "completed_at": "2026-12-05T21:45:00+01:00",
+    "transaction_id": "rockfest-1988-official-archive-lineup-20261205-08",
+    "completed_at": "2026-12-05T12:20:00+01:00",
     "entity_ids": [
+      "000006",
+      "000004",
+      "000023",
       "000025"
     ],
-    "validation": "Profile, index, counters, status, checkpoint and work log passed fresh read-back. The April 1988 Rockfest appearance is recorded in the band biography, but no exact-day event link was fabricated. Production import=false."
+    "files": [
+      {
+        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+        "blob_sha": "de607f2c821e7d11abb35db6de6b046e4f6e8c08"
+      },
+      {
+        "path": "json/band/sk/z/000004_zona-a.json",
+        "blob_sha": "12c98d411d582342cc9d182787b89389145e847e"
+      },
+      {
+        "path": "json/band/cz/v/000023_visaci-zamek.json",
+        "blob_sha": "6906715ad05750ec767667823463d5aa38b07bc7"
+      },
+      {
+        "path": "json/band/cz/t/000025_tri-sestry.json",
+        "blob_sha": "0a54db37822b344c8cb29c2f243a81a62f23bf5a"
+      },
+      {
+        "path": "json/index/indexb_sk_z.json",
+        "blob_sha": "beced70431d594cf14702712330566862ba87f7f"
+      },
+      {
+        "path": "json/index/indexb_cz_v.json",
+        "blob_sha": "6ce3e53238b5d49704c80bfc2e036b73c1a8ed41"
+      },
+      {
+        "path": "json/index/indexb_cz_t.json",
+        "blob_sha": "035eb17751f19287048d645d8a15adad2a1f7889"
+      },
+      {
+        "path": "json/index/indexe_cz_1988.json",
+        "blob_sha": "0fdaccd2b59a1ad126b87f1a3397ca034adcc362"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "af9cacd762762a22fa54ccec2b4e286643880f3d"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "52017a93516879a74183655f57637f8ec821f4f5"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "6d4fa491487f722c17807119e698af5bf2064af8"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "4a8e7e8211e70aa86a84a119fe352c51a58b29e3"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "e2c96112f3ef655b112f3ae83f985f9fef7b574f"
+      }
+    ],
+    "validation": "Fresh GitHub read-back passed. Event 000006 links five confirmed performed acts (Radegast 000021, HNF 000001, Zóna A 000004, Visací zámek 000023, Tři sestry 000025) and three scheduled acts (F.P.B. 000019, Majklův strýček 000020, Už jsme doma 000022). Tři sestry billing remains null. All four indexes point to the existing records; counters/status remain 25/7/12/0. Profiles, checkpoint, work log and repair log verified. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
