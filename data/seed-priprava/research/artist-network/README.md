@@ -1503,3 +1503,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nas
 3. Pokračovat chronologicky do konce roku 2000, s průběžným ověřováním koncertních a festivalových vazeb.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
+
+
+### Našrot 1998 – květen (eventy 000657–000659)
+- **Kraslice, květen 1998 – event 000657:** Našrot + skupina zapsaná v primárním prameni jako „SUIMATE“. Přesný den a malý klub nejsou identifikovány. Název není automaticky normalizován na Sui-Mate; shoda zůstává otevřená.
+- **Žďár nad Sázavou, květen 1998 – event 000658:** Našrot v **RC Sauna 000185**. Primární archivní popisky tří videí Našrotu z května 1998 potvrzují místo RC Sauna; další účinkující a přesný den nejsou doloženi. Lokální katalog uvádí adresu Bezručova 1497 a otevření klubu v říjnu 1997.
+- **Svitavy, květen 1998 – event 000659:** Našrot + **Hypnotic Face 000830**. Primární chronologie uvádí, že koncert ve Svitavách následoval den po žďárském vystoupení; protože datum Žďáru není známé, datum Svitav není dopočítáno. Venue není doloženo.
+- Založen úplný profil **Hypnotic Face 000830** (Svitavy, thrash/power thrash metal, vznik 1994, konec činnosti 2016, demo *The Animalman*, EP *Written By Life*, album *The End Of Sanity*). Jde o metalovou, nikoli punkovou skupinu; do sítě je zahrnuta kvůli přímé doložené koncertní vazbě na Našrot. Rok vydání EP je rozporný (1999 vs. 2000) a zůstává výslovně otevřený.
+- Založeno venue **RC Sauna 000185**, adresa Bezručova 1497, Žďár nad Sázavou; profil a source dossier vycházejí z lokálního katalogu a archivních videí Našrotu. Aktualizovány profily a source dossier Našrot **000207**, event source dossiers a indexy CZ/H, venue CZ a event CZ/1998. Counters: band **830**, venue **185**, event **659**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Červen 1998: koncert v pražském klubu Tango s GNU **000796**, Slut **000766** a Dead House Chicago I.R.A.; dále festival v Branišovicích s účastí Našrot a dalšími kapelami. Ověřit přesný den, venue, line-up a identity.
+2. Červenec–srpen 1998: dohledat případné koncerty a festival v Lipnici nad Sázavou; rozlišit neúčast na Trutnovu 98 od skutečně odehraných akcí.
+3. Pokračovat chronologicky do konce roku 2000. Neznámé názvy a účastníky ponechávat v poznámkách, dokud nebude ověřena jejich identita.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nasrot.cz/page/historie-2006-2008/s47.aspx ; https://www.kamzajit.cz/mesto/zdar-nad-sazavou.php ; https://www.frantisekkovac.com/rozhovory/hypnotic-face-na-konci-prvni-dekady/ ; https://www.metalopolis.net/Articles/1410/HYPNOTIC-FACE-Rozhovor-s-Radkem-Bednarem/ ; https://www.fobiazine.net/article/742/metalworld-tour-2005---info/ ; https://www.metal-archives.com/bands/Hypnotic_Face/8630 .
