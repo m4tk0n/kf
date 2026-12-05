@@ -25,6 +25,11 @@ Zdroje se citují u jednotlivých tvrzení/hranic. Tento seznam slouží jako ro
 | S-KPS-NOVINKY | Novinky – 20 let Kohout plaší smrt | https://www.novinky.cz/clanek/kultura-skupina-kohout-plasi-smrt-uz-davno-nejsme-klasicky-punk-40012227 | Výročí 20 let, personální historie | Rozhovor z 21. 10. 2016 |
 | S-PLH-INFO | Plzeňská hudba – upozornění provozovatele | https://plzenskahudba.cz/ | Upozornění, že web pouze informuje o akcích a není pořadatelem | Důležité omezení interpretace koncertních seznamů |
 
+| S-AM-PLH-ARCHIVE | Plzeňská hudba – Adult Misery | https://plzenskahudba.cz/kapely.php?detail=324 | Koncertní síť Adult Misery 2010–2025 a festivaly 2010–2025 | Agregátor; rozsáhlý archiv, jednotlivé akce ověřovat nezávisle |
+| S-MOF-PLH | Plzeňská hudba – Minute of Fame | https://plzenskahudba.cz/kapely.php?detail=1126 | Hardcore kapela z Plzně; koncerty 2010–2014, včetně společných akcí s AM | Agregátor |
+| S-SPZ-PLH | Plzeňská hudba – SPZ 06-05 | https://plzenskahudba.cz/kapely.php?detail=227 | Punková kapela ze Stříbra; koncerty 2010–2012, včetně společných akcí s AM a Taras Bullba | Agregátor |
+| S-VF-PLH | Plzeňská hudba – Vipýchaná fčela | https://plzenskahudba.cz/kapely.php?detail=30 | Punk-rocková kapela z Boru u Tachova; koncerty 2010–2012+, společné akce s AM, SPZ a Taras Bullba | Agregátor |
+
 ## Zásady citování
 
 1. Každá hrana v souboru edges.md musí odkazovat na jeden nebo více klíčů z tohoto registru nebo přímo uvádět URL.
