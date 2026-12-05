@@ -1,0 +1,28 @@
+{
+  "type": "event",
+  "title": "Našrot – Kolín, 1993-04-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Na koncertě v Kolíně zazněla poprvé skladba „Purple Haze“. Přesný den, venue a další účinkující nejsou uvedeni.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000744",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
