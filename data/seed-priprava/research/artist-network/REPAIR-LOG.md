@@ -34,3 +34,59 @@ Tento soubor je trvalý pracovní registr integrity a pokračování výzkumu. K
 ## Protokol dalších oprav
 
 Každá nová položka musí mít datum, dotčená ID a cesty, důvod, provedené změny, ověřovací kroky a přesný další bod pokračování.
+
+
+## Oprava kolizí ID kapel (2026-12-05)
+
+### Výsledek
+
+- Při úplném průchodu Git tree bylo nalezeno **26 kolizních band ID**. Každé kolizní ID patřilo dvěma různým kapelám. Kolize byly vyřešeny přečíslováním jednoho profilu z každé dvojice do nového rozsahu **000920–000945**; původní ID zůstalo profilu, jehož identitu potvrzovaly existující line-upy nebo starší vazby.
+- Přesunuto 26 profilů, aktualizována jejich `id` a `identity_id` (pokud pole existovalo), názvy souborů, zdrojové dossier a band indexy. Všech 26 nových profilů má právě jednu vlastní source vazbu a odpovídající položku v indexu.
+- V eventu **000414 Jarocin ’87** byla vazba `Wilczy Pająk` opravena z 000482 na **000935** v line-upu i source dossier. Event **000436 Drahovce** si ponechává **Bez ladu a skladu 000482**. Tím se rozlišily dvě kapely, které dříve sdílely ID.
+- Aktualizovány další doložené band vazby: Spleen v profilech Rat Race, Stres, Clean Slate a Kritická situace; source vazby Z ničeho nic, Rat Race, Eternal Fire, Delusion, Parkán, E!E/OTAVA, Bon Pari a další. Source 1. československého beat festivalu byl výslovně ponechán u Synkopy 61 000731 a The Soulmen 000736; JAM ’96 zůstává u Ministry 000776, Bad Religion 000777, The Jesus Lizard 000778, Godflesh 000779 a Waltari 000780.
+- Znovu ověřen Git tree: **940 band souborů, 896 event souborů, 207 venue souborů a 7 tour souborů; žádné duplicitní ID v názvech souborů v rámci stejného typu entity.** Křížové shody mezi různými typy entit nejsou kolizí.
+
+### Přečíslované profily
+
+| Původní ID | Přesunutý profil | Nové ID |
+|---:|---|---:|
+| 000785 | Eternal Fire | 000920 |
+| 000485 | Admirál Bob | 000921 |
+| 000780 | Delusion | 000922 |
+| 000731 | Extrakt | 000923 |
+| 000736 | Rotor (Strakonice) | 000924 |
+| 000468 | Paradox | 000925 |
+| 000484 | Sidol | 000926 |
+| 000776 | Spleen (Strakonice) | 000927 |
+| 000779 | Surface | 000928 |
+| 000778 | Dog on a Rope | 000929 |
+| 000487 | Actelyc | 000930 |
+| 000786 | 108 | 000931 |
+| 000480 | Kota-22 | 000932 |
+| 000483 | Ex-Tip II | 000933 |
+| 000481 | Bubo | 000934 |
+| 000482 | Wilczy Pająk | 000935 |
+| 000477 | Infarkt | 000936 |
+| 000479 | OTX | 000937 |
+| 000470 | Dokoran | 000938 |
+| 000475 | Direkt | 000939 |
+| 000476 | Inkognito | 000940 |
+| 000478 | Veteran | 000941 |
+| 000469 | Ventil RG | 000942 |
+| 000471 | Problem 5 | 000943 |
+| 000777 | Integrity | 000944 |
+| 000486 | Chadiru | 000945 |
+
+### Ověření a další kontrola
+
+- Ověřeno: všech 26 nových profilových souborů existuje; všechny původní kolizní band soubory byly odstraněny; všech 26 source dossier obsahuje vlastní nový band ID; všech 26 nových ID má správnou položku v příslušném indexu.
+- Ověřeno: event 000414 a source dossier Jarocin používají Wilczy Pająk 000935; event 000436 používá Bez ladu a skladu 000482; source beat festivalu 000900 odkazuje na Synkopy 61 000731 a The Soulmen 000736.
+- Zbývá globální obousměrný audit všech historických band indexů a úplný audit všech source dossier po starších opravách eventů a venue. Nejsou součástí této dokončené opravy 26 band kolizí.
+- Aktuální maxima: band **000945**, venue **000209**, event **000901**, tour **000007**. Další volná ID: band 000946, venue 000210, event 000902, tour 000008.
+- Produkční import: **neproveden**.
+
+## Checkpoint po opravě kolizí
+
+- Poslední dokončená pracovní větev zůstává **Chromek 1986–1988 / V3S a Strahov**; poslední doložený event je 000897 (první koncert V3S ve VŠ klubu 011).
+- Při návratu nejprve načíst tento registr, `status.json`, `counters.json` a poslední část `README.md`. Navázat na otevřené koncertní a line-up úkoly Chromek/V3S; neopakovat opravu ID.
+- Produkční data se nemění.

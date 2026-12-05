@@ -2366,3 +2366,13 @@ Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčan
 ### Opakované ověření starších event ID (2026-12-05)
 - Přesné vyhledání názvů event souborů potvrdilo právě jeden soubor pro každé z ID **000579, 000458, 000459, 000452, 000453, 000454, 000548, 000549 a 000550**. Starší kolize jsou znovu ověřeny jako opravené; stejné číslo u kapely a eventu je oddělený číselný prostor.
 - Zbývá obousměrný audit ročních event indexů a source dossier. Podrobný seznam oprav a stav je v `research/artist-network/REPAIR-LOG.md`.
+
+
+## Oprava kolizí ID kapel (2026-12-05)
+
+- Úplný audit Git tree odhalil 26 kolizí ID kapel (dvě různé kapely sdílely stejné band ID). Jedna kapela z každé dvojice dostala nové ID **000920–000945**; původní ID zůstala u kapel potvrzených existujícími koncertními line-upy a historickými vazbami.
+- Přečíslovány byly profily Eternal Fire, Admirál Bob, Delusion, Extrakt, Rotor, Paradox, Sidol, Spleen, Surface, Dog on a Rope, Actelyc, 108, Kota-22, Ex-Tip II, Bubo, Wilczy Pająk, Infarkt, OTX, Dokoran, Direkt, Inkognito, Veteran, Ventil RG, Problem 5, Integrity a Chadiru. Kompletní mapa je v `research/artist-network/REPAIR-LOG.md`.
+- Aktualizováno 26 profilových souborů, source dossier a band indexy; opraveny také navazující source/profile reference. V eventu 000414 Jarocin ’87 je Wilczy Pająk nově 000935, zatímco Bez ladu a skladu v eventu 000436 zůstává 000482.
+- Kontrolní průchod nyní potvrzuje **940 band / 896 event / 207 venue / 7 tour souborů** a žádné duplicitní ID podle názvů souborů v rámci stejného typu. Aktuální maxima: **band 000945, venue 000209, event 000901, tour 000007**.
+- Zbývá globální obousměrný audit všech historických band indexů a úplný audit source dossier po starších event/venue opravách. Produkční import neproveden.
+- Navázat lze na poslední výzkumný checkpoint **Chromek 1986–1988 / V3S a Strahov**, event 000897.
