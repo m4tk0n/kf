@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "Slapshot – U Zoufalců, 25. 4. 1993",
+  "url": "https://www.concertarchives.org/bands/slapshot?year=1993",
+  "domain": "concertarchives.org",
+  "reliability": "secondary_event_databases",
+  "note": "Concert Archives a setlist.fm uvádějí Slapshot v klubu U Zoufalců v Praze 25. 4. 1993. Concert Archives navíc dokládá evropskou trasu s koncerty v Německu 24., 26., 27. a 28. dubna a ve Francii 29. dubna, což podporuje chronologii pražské zastávky.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000597",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000789",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Dobový plakát ani recenze zatím nebyly dohledány; datum je potvrzeno dvěma koncertními databázemi."
+  ]
+}
