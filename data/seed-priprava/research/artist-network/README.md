@@ -2095,4 +2095,18 @@ Ověřit vztah mezi statkem Jaroslava Bílka a statkem Janka Soldána; rozdělit
 
 
 ### Kontrola duplicitního ID – Oskava 1987
-Fotografický doklad Kilashica Bandu v Oskavě 1987 zůstává u profilu Brix Bar Band 000900 a v rešeršních zdrojích. Samostatný eventový JSON byl odstraněn, protože ID 000873 již patří Festivalu Jana Soldána v Libině 1985; nový event bude vytvořen až s dalším volným ID. Counters zůstávají band 906, venue 198, event 873, tour 7. Produkční import neproveden.
+Fotografický doklad Kilashica Bandu v Oskavě 1987 zůstává u profilu Brix Bar Band 000900 a v rešeršních zdrojích. Event Oskava 1987 byl znovu založen pod unikátním ID 000874; event 000873 zůstává festival Jana Soldána v Libině 1985. Index 1987 a source dossier byly opraveny.
+
+
+## Oskava 1985–1987 a oprava ID (2026-12-05)
+
+- Event **000866 – Třemešek** zůstává správně datován **18. 5. 1985**. Úplný doložený hudební program: Výtah pro 4 osoby, Brix Bar Band (na záznamu Invalid), Divize MV, Křečový žíly a folkař Roman Morocz. Festival se konal na louce u domu Antonína Ďuriše; po zásahu policie se pokračovalo na zahradě. Přibližně 200 návštěvníků.
+- Založen event **000875 – tajný hudební festival na Bílkově statku v Oskavě, podzim 1985**. Konkrétní datum není doloženo. Fotografie a popisek Paměti národa u Jaroslava Hýbnera výslovně dokládají na tomto festivalu divadelní soubor Hurvínkova koloběžka. Jan Soldán potvrzuje tři menší festivaly na zahradě bývalého mlýna Jaroslava Bílka v roce 1985 a jmenuje kapely, které hrály na některé z nich; bez rozlišení konkrétního data je nepřiřazuji k eventu 000875.
+- Fotografický doklad Kilashica Bandu na tajném festivalu v Oskavě v roce 1987 byl oddělen od festivalu Jana Soldána v Libině 1985: **000873** zůstává Libina 1985, **000874** je nyní Oskava 1987. Přidán samostatný source dossier a opraven index 1987.
+- Profil Brix Bar Band 000900 doplněn o odborný údaj, že kapela vznikla v Libině kolem roku 1982 a první koncert odehrála v roce 1983. U Janka Soldána je zaznamenán rozpor: ČT jej řadí do pozdější sestavy kolem roku 1987, jeho vlastní svědectví uvádí působení od 16 let. Bez dalšího důkazu není rozpor rozhodnut.
+- Vztah Bílkovy zahrady / bývalého mlýna k venue **000086 Statek Janka Soldána** zůstává otevřený; místa nebyla sloučena. Pro event 000875 není přiřazeno venue_id.
+- Kontrola stromu odhalila i starší duplicitní event ID mimo tuto větev (000444, 000445, 000452–000454, 000458–000459, 000428, 000548–000550 a 000579). Nově vytvořená větev žádné duplicitní ID nemá; starší kolize jsou samostatný úkol pro řízenou opravu indexů a zdrojových vazeb.
+- Counters: **band 910, venue 198, event 875, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Dohledat archivní a svědecké prameny pro tři zahradní festivaly Oskava 1985; ověřit, zda existuje samostatný dobový seznam kapel nebo nahrávka. Poté rozpracovat účinkující svatby Romana Moravce v Obědné 8. 11. 1986 (bez automatického přiřazení Bílkových myší, jejichž účast Jana Soldána není potvrzena), a koncertní vazby Povinné slepoty, Střeštidla a Žaludečních vředů. Paralelně naplánovat opravu historických duplicitních event ID.
