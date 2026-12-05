@@ -17,10 +17,18 @@ Build a source-backed graph of Czech and Slovak bands, concerts, festivals, tour
 - Create a source-backed band profile with the best available biography, timeline, genre, discography and aliases. Mark partial profiles honestly and leave unknown fields null. Do not label non-punk bands as punk.
 - This catalogue rule does not authorize inventing event participation or linking a band to an event without evidence. It also does not require expanding unrelated scenes indefinitely: follow further links only where research sources establish a relevant historical context or graph edge.
 
+## Genre priority and historical bridges (user instruction, 2026-12-05)
+
+- Punk, punk rock and ska-punk remain the primary research priority. This priority does not restrict the historical network to punk-only acts.
+- Use underground / second culture, big beat, rock, new wave, alternative, hardcore, metal, jazz-rock and other documented genres to establish band origins, personnel histories, shared performances, collaborations, organizers, venues and festival connections.
+- A non-punk band or project is a valid catalogue node when it is identifiable in a relevant historical source or provides a documented bridge to the punk network. Preserve its historically documented genre; never relabel it as punk merely because it shares a bill, person or venue with punk acts.
+- Distinguish a real relationship from proximity: shared membership, collaboration, a confirmed shared line-up, a documented venue/festival circuit or an explicit contemporary scene connection can establish an edge. Similar style, geographic proximity or later association alone cannot.
+- Build profiles and relationships from the earliest verifiable origins, not only from the period when a band intersects with punk. Record the evidence and its exact scope on each edge.
+
 ## Historical and international source coverage
 
 - For every historical record dated on or before 31 December 1990, search both Czech/Slovak sources and relevant foreign-language sources. This is mandatory even when the event took place in Czechoslovakia or the band is Czech/Slovak.
-- Search in languages relevant to the connected scene and geography, not only English: for example German, Polish, Hungarian, Austrian/German regional sources, and the language of any country visited by a Czech/Slovak band. Include foreign archives, contemporary press, fanzines, venue/festival archives, discographies, posters, and first-person recollections.
+- Search in languages relevant to the connected scene and geography, not only Czech/Slovak or English. Explicitly consider Russian, English (including UK), Polish, Slovak, Hungarian, German, Dutch and other languages relevant to a band's members, tours, festivals, labels, publishers or scene links. Include foreign archives, contemporary press, fanzines, venue/festival archives, discographies, posters, recordings and first-person recollections.
 - Foreign-language sources are useful for confirming tours abroad, festival bills, visiting bands, venue identities and historical spellings, as well as independently corroborating domestic events.
 - Keep the graph boundary: through 1999, a foreign band may enter through a documented historical event/festival/tour in an active research branch, without requiring a Czech/Slovak performer on that bill. Continue only along verified graph edges. Foreign venues are recorded when needed for those events; do not expand unrelated scenes.
 - Record the searched languages, source URLs and useful negative findings in the relevant source record or branch checkpoint. A historical event is not considered fully researched until relevant foreign-language searches have been attempted or a clear reason why they are not applicable is recorded.
