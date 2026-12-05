@@ -2,15 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 14 – audit pramenů Rockfestu 1988
-- Datum/čas: 2026-12-05 21:15 Europe/Prague (čas přípravy journalu)
-- Záměr: prověřit poslední nedokončenou větev checkpointu a oddělit oznámený program od doložených vystoupení.
-- Provedeno: porovnán dobový plakát Rockfestu '88 reprodukovaný v publikaci ÚSTR (PDF str. 176), reportáž Lidových novin z května 1988 (Scriptum OCR, s. 19), profily ČT Bigbít a další biografické prameny.
-- Zjištění: plakát uvádí 1. 4. 1988 v Malém sále Paláce kultury scénu Tvrdé jádro se sedmi kapelami. Lidové noviny potvrzují HNF jako skutečně vystupující; ČT Bigbít potvrzuje Radegast jako první kapelu. Ostatní plakátem uvedené kapely zůstávají plánované. Modrý tanky hrály na Tvrdém jádru dvakrát, ale zdroj neurčuje přesný den.
-- Ověření identity: VZ = Visací zámek; F.P.B. je v ČT Bigbít vedeno jako kapela působící 1980–1987, proto jeho účast v programu 1988 není bez dalšího pramene považována za odehranou.
-- Stav: rešeršní interpretace připravena pro zápis; produkční data nedotčena.
-
-
 ## Krok 15 – zápis a validace Rockfestu 1988
 - Datum/čas: 2026-12-05 21:15–21:35 Europe/Prague
 - Záměr: doplnit profily kapel, zpřesnit event 000006 a opravit auditní stav kroku 13.
@@ -50,4 +41,16 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Vazby: event 000013 → venue 000005; lineup 000004, 000025, 000023, 000002. Pořadí vystoupení není uvedeno, billing=null. Neznámé další skupiny za výpustkou nebyly doplněny.
 - Zdroj: https://www.zonaa.sk/koncerty.html ; doplňující profil Masomlejnu: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn .
 - Ověření: čerstvý read-back eventu, čtyř profilů, venue 000005, event indexu SK 1988, counters a status. Event counter 000013; celkové počty band 25 / venue 7 / event 13 / tour 0. Produkční import neproveden.
+- Stav: entity a dokumentace zapsány; finální journal commit následuje po read-back kontroly.
+
+
+## Krok 19 – Zóna A v DK Vajnorská 1988
+- Datum/čas: 2026-12-05 12:20 Europe/Prague
+- Záměr: pokračovat v ověřování koncertní chronologie Zóny A a vytvořit bezpečnou vazbu na existující scénu.
+- Provedeno: záznam 9. 4. 1988 v oficiálním koncertním archivu Zóny A; adresa DK Vajnorská ověřena v majetkové evidenci Bratislavy a porovnána se současným Střediskem kultúry na Vajnorské 21.
+- Zjištění: Zóna A uvádí 9. 4. 1988, Bratislava, DK Vajnorská [+ Mandragora]. Adresa DK Vajnorská 21 je potvrzena městskou evidencí. Mandragora není bezpečně identifikována a nesmí být zaměněna s kapelou založenou v roce 1992.
+- Změněné soubory/ID: nové venue 000008, nový event 000014, aktualizován profil Zóny A 000004; indexv_sk.json, indexe_sk_1988.json, counters, status, checkpoint, WORK-LOG a REPAIR-LOG.
+- Vazby: event 000014 → venue 000008; lineup obsahuje Zónu A 000004 jako performed. Mandragora zůstává pouze textovou poznámkou bez band_id.
+- Zdroje: https://www.zonaa.sk/koncerty.html ; https://zastupitelstvo.bratislava.sk/data/att/40129.pdf#page=42 ; https://www.skvajnorska.sk/kontakt2/ .
+- Ověření: čerstvý read-back eventu, venue, profilu Zóny A, obou indexů, counters a status. Čítače band 25 / venue 8 / event 14 / tour 0. Produkční import neproveden.
 - Stav: entity a dokumentace zapsány; finální journal commit následuje po read-back kontroly.
