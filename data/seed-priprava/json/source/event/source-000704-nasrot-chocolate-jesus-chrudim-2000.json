@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Našrot + Chocolate Jesus – Chrudim, prosinec 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_band_profile",
+  "note": "Primární chronologie Našrotu potvrzuje velmi dobrý koncert v Chrudimi s místní skupinou Chocolate Jesus v prosinci 2000. Bandzone identifikuje Chocolate Jesus jako chrudimskou kytarovou skupinu. Přesný den a venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000704",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000862",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
