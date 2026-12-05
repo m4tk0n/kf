@@ -2362,3 +2362,7 @@ Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčan
 - Kompletní průchod všech historických event ID a všech index/source vazeb ještě není znovu proveden. Starší kolize 000452–000454, 000458–000459, 000579 a souborové varianty 000548–000550 jsou v dřívějším auditu označeny jako opravené, ale zůstávají na seznamu k opětovnému ověření proti celému Git tree.
 - Pokračovat od otevřených úkolů Chromek/V3S: line-upy a přesnější data Dubčany 1986, U Potoka 1987, Na Pile a U Kaple 1988–1989; rozlišit parníkové stopy 1987/1988/1989 a event 000710 z 1988; poté V3S/F.P.B. a datované programy ze Strahova.
 - Produkční import ani synchronizace neprovedeny.
+
+### Opakované ověření starších event ID (2026-12-05)
+- Přesné vyhledání názvů event souborů potvrdilo právě jeden soubor pro každé z ID **000579, 000458, 000459, 000452, 000453, 000454, 000548, 000549 a 000550**. Starší kolize jsou znovu ověřeny jako opravené; stejné číslo u kapely a eventu je oddělený číselný prostor.
+- Zbývá obousměrný audit ročních event indexů a source dossier. Podrobný seznam oprav a stav je v `research/artist-network/REPAIR-LOG.md`.
