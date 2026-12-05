@@ -510,3 +510,15 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 1. Zkusit identifikovat školu v Dejvicích a případné dobové školní/bezpečnostní záznamy, ale pouze pokud se objeví konkrétní vodítko; současné prameny školu nejmenují.
 2. Prověřit osobní a kapelní vazby Radka Šimůnka přes Red Devils, A 64, Garáž a Marlene; nepřevádět personální souvislosti na koncertní vazby bez dokladu.
 3. U Igelitu dál hledat dochované demo-kazety a dobové zmínky o veřejných zkouškách; nevytvářet koncertní eventy bez potvrzené akce.
+
+
+## Red Devils – předchozí kapela členů A 64 (2026-12-05)
+
+- Rozvinuta personální vazba z Parazitu **000669**: Radek „Šimon“ Šimůnek později působil v pražských Red Devils, A 64, Marlene a Garáži. ČT Bigbít a retrospektiva reedice A/64 (Fobiazine 2023) potvrzují Red Devils jako krátce fungující pražskou punkovou skupinu; Marcel Průcha zpíval a Radek Šimůnek hrál na kytaru. ČT uvádí, že druhou polovinu kapely tvořily dvě dívky, jejichž jména a nástroje nejsou doloženy.
+- Založen částečný profil **Red Devils 000670** a source dossier. Přesná léta existence, kompletní sestava, repertoár, nahrávky, koncerty a místa nejsou doloženy; nebyl vytvořen žádný event ani venue. Vazby Red Devils → A 64 a Parazit → Radek Šimůnek → Red Devils jsou personální/historické, nikoli koncertní.
+- Doplněny profily A 64 **000231** a Parazit **000669**, jejich zdrojové vazby a index CZ/R. Counters: band **670**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Zjistit, zda se dochoval dobový rozhovor, fotografie, demo nebo svědectví k Red Devils; bez nového pramene nepřidávat sestavu ani eventy.
+2. Prověřit Radka Šimůnka v Garáži a Marlene, zejména přesné období souběhu a doložené koncertní vazby; existující profily a eventy nejprve deduplikovat.
+3. Vrátit se k archivní stopě Igelitu: hledat konkrétní školu v Dejvicích a případné záznamy StB/SNB pouze na základě nového identifikátoru; současný veřejný online průzkum nepřinesl signaturu ani přímý dokument.
