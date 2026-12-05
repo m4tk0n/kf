@@ -1,0 +1,35 @@
+{
+  "type": "event",
+  "title": "Našrot – Klub mládeže, Havlíčkův Brod, 24. 2. 1990",
+  "url": "https://plexis.ic.cz/koncerty.htm",
+  "domain": "plexis.ic.cz",
+  "reliability": "primary_concert_archive",
+  "note": "Archiv Plexis přesně datuje koncert 24. 2. 1990 v Klubu mládeže v Havlíčkově Brodě a uvádí Tři sestry a Našrot. Oficiální historie Našrotu doplňuje také Plexis.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000717",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000195",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
