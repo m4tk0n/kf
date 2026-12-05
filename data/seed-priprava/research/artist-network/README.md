@@ -2550,3 +2550,5 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Event je správně uveden v `indexe_sk_1987.json`; datum, místo, ID účinkujících a index souhlasí. Čítače beze změny: band 25, venue 8, event 14, tour 0.
 - Doplněny historie všech tří kapel. HNF má navíc nezávislý dochovaný videozáznam; u Zóny A byla opravena nepodložená formulace o pořádání akce na neutrální „vystoupila“.
 - Žádná nová ID, žádná duplicita eventu, produkční import neproveden.
+
+- Dodatečná kontrola stromu odhalila chybný název souboru existující akce 000002 (chyběl oddělovač `_` mezi ID a názvem). Soubor byl přejmenován na `1988-xx-xx_000002_chromekuv-koncert-na-parniku.json` a index `indexe_cz_1988.json` opraven; obsah a ID zůstaly beze změny.
