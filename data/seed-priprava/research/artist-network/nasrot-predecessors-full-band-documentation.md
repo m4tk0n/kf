@@ -434,3 +434,35 @@ Zdroje:
 - Našrot – historie: https://www.nasrot.cz/page/historie-1962-1987/s42.aspx
 
 Produkční import neproveden.
+
+
+## Svatba Romana Moravce – Obědné, 8. 11. 1986 (předběžná rešerše, bez aktivního eventu)
+
+Tato akce je **samostatná od Jankovy svatby 25. 1. 1986**. Spodní proudy uvádějí, že větší akce v Libině v roce 1986 skončily policejním rozehnáním svatby Romana Moravce v témže kulturním domě v Obědném dne 8. 11. 1986. Klikotoč Records u titulu „Dnes v Obědné je svatba“ (1986) uvádí stejný den a následující seznam účinkujících:
+
+- Řeřicha
+- Krokodýl
+- Zlínská dlažba
+- Stará dobrá ruční práce
+- Absolutní bezedno
+- Elektrická svině
+- Duševní otřes
+
+Antonín Mikšík v Paměti národa výslovně označuje tuto akci jako druhou událost po Jankově svatbě a potvrzuje policejní zásah 8. 11. 1986. Vydavatelský katalog Klikotoče tedy poskytuje line-up; svědectví Mikšíka potvrzuje zásah a oddělení obou svateb. Prozatím **nebyl založen event ani nové aktivní profily**, protože je třeba ověřit identitu jednotlivých jmen a jejich případné aliasy.
+
+### Neuzavřené identity a související archivní stopa
+
+- **Krokodýl**: nepřevádět automaticky na Brix Bar Band 000039. ČT Bigbít uvádí Krokodýla/Zdeňka Dudku jako osobnost spojenou s Brix Bar Bandem, ale Klikotoč jej na svatbě uvádí samostatně jako účinkující jméno; je třeba ověřit, zda šlo o sólové vystoupení, projekt nebo kapelní alias.
+- **Řeřicha**: není zatím určeno, zda jde o kapelu, sólový projekt nebo přezdívku hudebníka.
+- **Duševní otřes**, **Duševní deprese – Otřes** a **Otřes** z Rožnova: nepovažovat za jednu identitu bez přímého důkazu.
+- **Hally Belly/Hali Beli**: ČT Bigbít potvrzuje, že Hally Belly hráli na koncertě v Obědném, který rozehnala policie, ale stránka neurčuje datum. Hally Belly nejsou v sedmipoložkovém line-upu Klikotoče pro svatbu Romana Moravce; jejich účast na této konkrétní svatbě proto zůstává nepotvrzená.
+- ABS AKR 36, inventární jednotka 1539, uvádí pro Obědné v roce 1986 také Povinnou slepotu, Hali Beli, Duševní deprese – Otřes, Hurvínkovu koloběžku, Starou dobrou ruční práci a Otřes. Protože regest neobsahuje datum ani název akce a jeho seznam se liší od line-upu Klikotoče, může jít o další samostatný koncert nebo souhrn více událostí. Nepřipojovat jej automaticky ke svatbě Romana Moravce.
+
+Zdroje:
+- Klikotoč Records – „Dnes v Obědné je svatba“, 8. 11. 1986: https://www.guerilla.cz/masurky/klikotoc.htm
+- Antonín Mikšík – svědectví o zásahu na svatbě Romana Moravce: https://www.memoryofnations.eu/en/miksik-antonin-1960?clipId=58698
+- Spodní proudy – Jankova svatba a samostatná svatba Romana Moravce: https://spodniproudy.cz/vydavatelstvi/tituly-vydane/
+- ČT Bigbít – Hally Belly, koncert v Obědném rozehnaný policií: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/4686-hally-belly/
+- ABS AKR 36, inventární jednotka 1539: https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=96
+
+Produkční import neproveden; aktivní katalog se touto předběžnou rešerší nemění.
