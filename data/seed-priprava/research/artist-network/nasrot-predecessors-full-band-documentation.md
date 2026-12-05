@@ -501,3 +501,23 @@ Aktivní převod je dokončen:
 
 Původní event ID 000876 a band IDs 000229, 000892, 000912–000915 zůstávají v json/source a v historických poznámkách jako legacy reference; nejsou aktivními vazbami. Line-up, datum a rozdíl mezi Klikotočem/VONS (8. 11.) a knihou (9. 11.) jsou uloženy přímo v eventu 000023.
 
+
+## Kamenec u Rožnova a Antirockfest 86 – rešerše před zápisem
+
+### Kamenec u Rožnova, 1986
+ČT Bigbít u Hally Belly uvádí společnou akci v Kamenci u Rožnova v roce 1986 s účastí Hally Belly, Staré dobré ruční práce, Posádkové hudby Marného Slávy, Orchestru Bissext a Hudebního hluchu. VONS/INFOCH 17/1987 dokládá produkci Hudebního hluchu v Rožnově v roce 1986; USTR dokumentuje video Orchestru Bissext z Kamence u Rožnova 1986. Tyto stopy pravděpodobně popisují tentýž event 000021; není zakládán druhý záznam.
+
+### Antirockfest 86, Statek Janka Soldána, Oskava
+Jan Soldán v Paměti národa potvrzuje Antirockfest 1986 na statku a uvádí MCH Band, který se pro dané vystoupení oznámil jako Extempore, jeho program Gorleben, Posádkovou hudbu Marného Slávy, Orchestr Bissext, Hally Belly a Otakara Veverku (v přepisu „Vlasta Veverka“). Nasrot navíc uvádí Křečové žíly. MCH Band archiv uvádí soukromý koncert na statku 21. 6. 1986; profil Jana Soldána uvádí 24. 6.; ČT Bigbít uvádí červenec pro debut Orchestru Bissext. Bez dalšího důkazu se tyto datumové stopy nerozdělují na více eventů; datum bude zatím pouze 1986-xx-xx.
+
+„Gorleben“ je název programu/nahrávky MCH Bandu, nikoli samostatná kapela. Extempore je pro daný den jednorázové označení MCH Bandu. Otakar/Ota Veverka je osoba, Vlasta Marek měl přednášku.
+
+Zdroje:
+- Paměť národa – Jan Soldán: https://www.memoryofnations.eu/en/soldan-jan-1966
+- MCH Band – historie: https://www.mchband.cz/historie.html
+- MCH Band – koncertní archiv: https://www.mchband.cz/archiv_koncerty.html
+- ČT Bigbít – Hally Belly: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/4686-hally-belly/
+- ČT Bigbít – Orchestr Bissext: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2776-orchestr-bissext/
+- ČT Bigbít – MCH Band: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/
+- Našrot – historie: https://www.nasrot.cz/page/historie-1962-1987/s42.aspx
+- USTR – videozáznam z Kamence 1986: https://www.ustrcr.cz/data/pdf/pamet-dejiny/pad1501/078-091.pdf#page=9
