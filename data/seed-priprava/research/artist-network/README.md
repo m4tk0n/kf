@@ -2577,3 +2577,9 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Reprodukovaná strana plakátu obsahuje program pátku 1. 4. a soboty 2. 4., nikoli neděle 3. 4. Rozsah festivalu 1.–3. 4. je potvrzen, ale nedělní lineup zatím není znám.
 - Dohledána fotografie první strany Zpravodaje Rockfestu ’88. Studie Lucie Markové v MEMO 2019/2 navíc cituje konkrétní stránky zpravodaje: Milan Teplý s. 1, Krásné nové stroje s. 2, VZ s. 4, Tři sestry a Garuda s. 6, Petr Dvořák s. 10. Zpravodaj je odlišný od profilové publikace `profilyRF088.pdf`.
 - Žádné entity ani vazby nebyly založeny; bez nových ID, změny indexů a čítačů. Další krok: získat úplný Zpravodaj a ověřit nedělní program 3. 4.; poté rozlišit punkové/alternativní kapely sobotních scén od širšího festivalového programu.
+
+## Rockfest 1988 – další archivní stopy (2026-12-05)
+
+- Punk.cz eviduje na stránce „Rockfesty, Rockpaleta, Punkce, Jihočeská pravda“ dvanáct obrazových položek označených Rockfest 88, poskytnutých uživatelem Benym. Obsah jednotlivých snímků zatím nebyl přístupný textovému načtení; jde o stopu k dalším stranám zpravodaje, nikoli o ověřený přepis.
+- Popmuseum u Melodie výslovně uvádí, že online nezveřejňuje kompletní skeny jednotlivých čísel, pouze obálky a obsahy ročníků; fyzická čísla jsou dostupná v badatelně. Melodie 6/1988, s. 10–11, proto zůstává k přímému přečtení v knihovně.
+- Podrobnosti a odkazy jsou v `rockfest-1988-tvrde-jadro.md`. Žádné entity, ID, vazby, indexy ani čítače se neměnily.
