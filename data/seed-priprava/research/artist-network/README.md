@@ -1320,3 +1320,17 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 - Založen úplný dostupný profil S.H.I.T. 000800: krátkodobý hardcoreový projekt Ceemka z Našrotu a členů ĎETÍ, vznik 1994, sestava se saxofonem, činnost přibližně do roku 1995. Přesná kompletní sestava ani diskografie nejsou doloženy.
 - Aktualizovány event 000608, jeho source dossier, profily/source dossiers Našrot a Gnu, tour 000005, index CZ/S, counters a status. Aktuální maxima: band 800, venue 179, event 608, tour 5. Produkční import neproveden.
 - Zdroje: https://www.nasrot.cz/tisk/clanek-o-nasrot-v-casopisu-bang-%28rijen-1995/s30n99.aspx ; https://www.nasrot.cz/tisk/clanek-o-nasrot-v-magazinu-reflex-46-95/s31n62.aspx ; https://www.nasrot.cz/page/historie-1992-1996/s44.aspx .
+
+
+### 4 Maniacs Tour 1995 – Teplice, listopad (event 000609)
+- Oficiální historie Našrotu uvádí na listopadové části 4 Maniacs Tour samostatný koncert v Teplicích a výslovně jmenuje německé **Loaded** a kalifornské **Bottom 12**. Založen event **000609** s datem `1995-11-xx`, městem Teplice a `venue_id: null`; přesný den ani klub nejsou v prameni uvedeny. Line-up: Našrot 000207, Loaded 000801, Bottom 12 000802. Pořadí kapel není doloženo.
+- Založen profil **Loaded 000801**: heidelberská punk/ska skupina, založená Nickem Rothsteinem v roce 1991, veřejně působící od roku 1994. Identifikaci podporuje retrospektivní promo text k Loaded a rozhovor Ox-Fanzine s heidelberským triem; úplná raná diskografie a přesná sestava pro rok 1995 zůstávají otevřené.
+- Založen profil **Bottom 12 000802**: losangeleská hardcore/skacore/crossover kapela, vznik 1990; ČT Bigbít uvádí Johna Beeloo, Tonyho Thompsona a J. P. Blackmona a alba 1995/1999. Doplněna diskografie včetně Balderdash (1996) z Musik-Sammler.
+- Turné **000005** nyní začíná v říjnu 1995 (oficiální chronologie říká, že turné začne v říjnu) a končí v listopadu; zastávky v datech jsou zatím Praha 17. 11. (000608) a Teplice 11/1995 (000609). Ostrava-Cihelna a Plzeň jsou v primární chronologii zmíněny jako další zastávky, ale bez přesných dnů a úplného line-upu; zatím bez samostatných eventů.
+- Aktualizovány profily a source dossiers Našrot 000207, Loaded 000801, Bottom 12 000802, event source dossier, turné 000005, indexy DE/L, US/B, CZ/1995 a counters. Aktuální maxima: band **802**, venue **179**, event **609**, tour **5**. Produkční import neproveden.
+- Zdroje: https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://www.ceskatelevize.cz/specialy/bigbit/svet/90-leta/punk-hardcore/clanky/124-vyznacne-soubory-crossoveru/ ; https://deploy.musik-sammler.de/artist/bottom-12/ ; https://www.mucke-und-mehr.de/musik/gigs/bottom-12-99/ ; https://www.germanscooterforum.de/topic/46179-16102004-berliner-rollermods-20jahre-jubi-party/ ; https://www.ox-fanzine.de/interview/loaded-1341 .
+
+### Další přesné pokračování
+1. Prověřit, zda se podaří určit konkrétní den a místo ostravské zastávky 4 Maniacs Tour; existující venue Cihelna v Ostravě je třeba ověřit proti roku 1995, ne automaticky převzít současnou identitu.
+2. Prověřit plzeňskou zastávku a zda Požár mlýna skutečně vystoupil, nebo je v historii uvedena jen návštěva Emila Hrubého; současný pramen **nepotvrzuje Požár mlýna jako účinkujícího**.
+3. Pokračovat chronologií Našrotu 1996–2000 a souvisejícími kapelami pouze přes doložené koncertní vazby; eventy 000608 a 000609 neopakovat.
