@@ -58,3 +58,13 @@
 - Připravena transakce igelit-contingent-network-10-edges-20261205-71-42; ID 000068–000071, venue 000016 a eventy 000040–000042 byla rezervována v counters.
 - Zapsány čtyři profily, jedno místo, tři eventy, osm indexových souborů a dossier igelit-contingent-1983-2014-network.md. Zapsány pouze doložené vazby; neznámá místa zůstala bez venue_id.
 - Před uzavřením je nutné znovu načíst všechny entity, indexy, counters a status; potvrdit JSON, unikátnost ID, existenci každého line-up ID a přesnou shodu indexů.
+
+
+## Krok 56 – Vsetínští a přerovští předchůdci (1979–1988)
+- Datum: 2026-12-05
+- Před zápisem ověřen journal (předchozí transakce committed), counters 71/16/42/0 a celý aktivní Git strom. Nejvyšší aktivní band ID bylo 000071; duplicity ID kapel nebyly nalezeny.
+- Přidány tři samostatné historické profily: Berryoza Underschmidt Band 000072, Horolezecký oddíl TJ Vsetín 000073 a WSO / Working Saturdays And Overtimes 000074. Každý profil obsahuje přímé zdroje a přesně vymezenou míru jistoty.
+- Doplněny indexy B, H a nově vytvořen index W. Personální hrany jsou popsány v profilech a v dossieru vsetin-prerov-predecessors-1979-1988.md: Berryoza → PHMS přes Ivana Ryla a Vlastislava Filgase; Horolezecký oddíl → PHMS přes Pavla Olšáka a Petra Žídka; WSO → SDRP přes Libora Stržínka.
+- Nevytvořeny nové eventy ani venue: zdroje v této dávce nedokládají další samostatnou akci s dostatečně přesným datem a místem. Lennoniáda 1982 je evidována v rešerši jako existující historická stopa, ale nepřidává se duplicitní event.
+- Read-back: tři profily parsují jako JSON, mají správné ID/identity_id a 2–4 přímé zdroje; každý nový index obsahuje příslušnou položku právě jednou; Git strom neobsahuje duplicitní band ID; counters.band = 74.
+- Aktivní staging po dávce: 74 band / 16 venue / 39 event / 0 tour; high-water counters 74/16/42/0. Produkční import neproveden.
