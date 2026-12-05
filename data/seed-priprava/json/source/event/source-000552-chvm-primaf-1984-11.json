@@ -1,0 +1,42 @@
+{
+  "type": "event",
+  "title": "CHVM – Primaf, listopad 1984",
+  "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=53",
+  "domain": "projektpunk.cz",
+  "reliability": "high",
+  "note": "Encyklopedie eviduje živou nahrávku CHVM Dedina spieva pořízenou v listopadu 1984 v klubu Primaf. Přesný den není znám. Nejde o koncert 8. 12. 1984, který je samostatně doložen jako event 000551.",
+  "sources": [
+    {
+      "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=53",
+      "note": "Oddíl CHVM, záznam Dedina spieva: live listopad 1984, Bratislava, klub Primaf; uvedená sestava."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000552",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000163",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
