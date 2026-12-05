@@ -1,13 +1,12 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "fpb-rockfest-1988-scheduled-status-crosscheck-20261205-15",
+    "transaction_id": "post-reset-counter-notes-reconciliation-20261205-16",
     "prepared_at": "2026-12-05",
-    "operation": "strengthen_fpb_1987_end_and_1988_scheduled_status_evidence",
+    "operation": "preserve_pre_reset_counter_notes_as_archive_and_correct_current_counter_annotation",
     "entity_types": [
-      "band",
-      "research"
+      "metadata"
     ],
     "reserved_ids": {
       "band": [],
@@ -15,28 +14,29 @@
       "event": [],
       "tour": []
     },
-    "entity_files": [
-      "json/band/cz/f/000019_fpb.json"
-    ],
+    "entity_files": [],
     "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "F.P.B. played Rockfest 1986 and the later New F.P.B. lineup played Rockfest 1987; attempts to revive after that failed according to Musicbase.",
-      "Do not upgrade the poster's 1 April 1988 listing to performed without a 1988 performance source."
+      "Current active JSON catalogue has 25 band profiles, 8 venue profiles, 14 events and 0 tours.",
+      "All active entity IDs match their filenames and are unique within each type.",
+      "All 14 events are covered by six annual country indexes; all 8 venues are covered by CZ/SK venue indexes; all 25 bands are covered by 18 country-letter indexes.",
+      "All event venue_id references resolve to existing venue profiles and all event lineup band_id references resolve to existing band profiles.",
+      "Historical counters.notes is preserved under legacy_notes_archive and no historical source text is discarded."
     ],
     "checklist": {
-      "read_profile": true,
-      "verify_sources": true,
-      "update_fpb_profile": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "read_back": true,
-      "final_commit": true
+      "audit_current_tree": false,
+      "verify_all_event_links": false,
+      "verify_indexes": false,
+      "preserve_legacy_notes": false,
+      "correct_counter_note": false,
+      "update_repair_log": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "No new IDs or event lineup changes; F.P.B. remains scheduled in event 000006.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified F.P.B. profile 000019, research note, checkpoint and WORK-LOG. Musicbase documents Rockfest 1986 (original lineup), Rockfest 1987 (New F.P.B.) and an unsuccessful later revival attempt. Event 000006 remains unchanged with F.P.B. scheduled only; no new IDs, event/index/counter changes. Production import=false."
+    "notes": "Metadata repair only. No entity IDs, entity files, indexes or event lineups are to be changed."
   },
   "last_completed": {
     "transaction_id": "fpb-rockfest-1988-scheduled-status-crosscheck-20261205-15",
