@@ -1,0 +1,32 @@
+{
+  "type": "event",
+  "title": "Našrot + SUIMATE – Kraslice, květen 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární archiv Našrotu uvádí koncert v Kraslicích v květnu 1998 v malém klubu a účast skupiny zapsané jako SUIMATE. Přesný den a venue nejsou doloženy; identita názvu vůči Sui-Mate nebyla ověřena.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000657",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy.",
+    "Identita SUIMATE/Sui-Mate není ověřena."
+  ]
+}
