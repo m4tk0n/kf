@@ -1380,3 +1380,21 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Pokračovat Našrot 1996 od července: punkový rockfest v Doubí u Turnova, následně září Brno a festival v Oudoleni, říjen Pardubice/Náměšť nad Oslavou a prosinec Rock Café / Nová Paka. V každém případě dohledat přesný den, místo a celý line-up; nepřidávat jen zmíněné neidentifikované kapely.
 2. Ověřit další vazby Pink Chubby Cigar a Jesus Underground Band v archivech 1995–1999, zejména společné akce s Našrot, bez rozšiřování do nesouvisejících scén.
 3. Rozlišovat festivaly s doloženým vystoupením od nedorazivších/neuskutečněných akcí; event 000617 je pouze cancelled.
+
+
+### Našrot 1996 – červenec až prosinec: dokončení roční větve (eventy 000621–000627)
+- **Doubí u Turnova, červenec 1996 – event 000621:** punkový rockfest s Našrot, Krucipüsk 000811 (v primárním textu zapsáno „Kruci Pusk“) a S.P.S. 000001. Přesný den, konkrétní areál a úplný line-up nejsou známy.
+- **Brno, září 1996 – event 000622:** Našrot + Pink Chubby Cigar 000806. Primární zdroj dále uvádí Mechanický Pomeranč, ale identita není bezpečně vyřešena: pozdější profil stejného názvu uvádí vznik v roce 2010 a současně obsahuje video označené Rondo–Brno 1996. Kapela proto není zatím připojena k eventu.
+- **Oudoleň, září 1996 – event 000623:** Našrot + VTJ Marvin 000045 + E!E 000032 + S.P.S. 000001. Zdroj zmiňuje také P.S., ale existující profil P.S. 000072 není pro tuto historickou účast bezpečně identifikován; zůstává pouze v poznámce. Festival se konal dva dny po brněnském koncertu, přesný den není znám.
+- **Pardubice, říjen 1996 – event 000624:** samostatný koncert Našrotu; bez doloženého line-upu a venue.
+- **Náměšť nad Oslavou, říjen 1996 – event 000625:** festival s Našrot, Insania 000812, Ambivalency 000815, Narajama 000813 a United Heads 000814. Profily Insanie, Narajamy a United Heads jsou doplněny z nezávislých zdrojů; Ambivalency zůstává částečný profil založený pouze na primárním seznamu účinkujících. Přesný den, název festivalu a venue nejsou doloženy.
+- **Praha–Rock Café, prosinec 1996 – event 000626:** Našrot + Mass Craft 000818. Přesný den chybí; profil Mass Craft je zatím částečný.
+- **Nová Paka, prosinec 1996 – event 000627:** Našrot + Jolly Joker and The Plastic Beatles of the Universe 000816 + Ksichties 000819 + Houpací koně 000817. Jolly Joker je oddělen jako následná skupina od dřívějšího Egypta 000518; Houpací koně mají doložený vznik v Ústí nad Labem roku 1991 a první koncert před Šanovem 1. Ksichties zůstávají částečným profilem.
+- Koncert v Nové Pace není ztotožněn s festivalem Muzika Paka 1996: jeho oficiální program uvádí samostatný rockový koncert MCH Bandu a Dunaje, nikoli koncert Našrotu.
+- Založeny profily Krucipüsk 000811, Insania 000812, Narajama 000813, United Heads 000814, Ambivalency 000815, Jolly Joker and The Plastic Beatles of the Universe 000816, Houpací koně 000817, Mass Craft 000818 a Ksichties 000819. Čtyři profily zůstávají výslovně částečné (Ambivalency, Mass Craft, Ksichties a další identifikační údaje dosud chybí); Mechanický Pomeranč a P.S. nejsou propojeny kvůli nevyřešené identitě.
+- Aktualizovány profily a source dossiers, indexy CZ/K, I, N, U, A, J, H, M a event index CZ/1996. Profil Našrot 000207 byl opraven o duplicitní opakování únorové a březnové chronologie a doplněn o všechny nové zastávky. Nové maximum: band **819**, venue **181**, event **627**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Navázat na Našrot 1997–2000 podle oficiální chronologie https://www.nasrot.cz/page/historie-1997-2002/s45.aspx; ověřovat jednotlivé koncerty, festivaly, hosty a místa, nepřebírat neurčené line-upy jako potvrzené.
+2. Vrátit se k otevřeným identitám Mechanický Pomeranč, P.S., Ambivalency, Mass Craft a Ksichties pouze při nalezení nezávislého pramene.
+3. Prověřit, zda existují dobové plakáty nebo záznamy, které zpřesní data a místa akcí z července–prosince 1996; žádný den ani venue nedoplňovat odhadem.
