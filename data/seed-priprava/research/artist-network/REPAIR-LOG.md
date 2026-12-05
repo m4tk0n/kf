@@ -206,3 +206,9 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Založen event 000016 a profily band 000026–000028. Venue_id zůstává null, protože konkrétní kolej není identifikována.
 - Aktualizovány indexy K/P/S a CZ 1988, counters band 28/event 16 a status.completed. Všechny tři nové kapely mají samostatné profily; žádné nové venue ID.
 - Produkční import neproveden.
+
+## Zápis debutu Suicidal Commando – Jahodnice 31. 7. 1987 (2026-12-05)
+
+- Zdroj Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí koncertní premiéru Suicidal Commando 31. 7. 1987 na Jahodnici. Před koncertem skupina zkoušela pouze dvakrát.
+- Založen event 000017; venue_id=null, protože přesná budova není identifikována. Linka pouze na band 000027, další účinkující nejsou doloženi.
+- Aktualizován index CZ 1987, counters.event 16→17 a status.completed.events 16→17. Žádné nové band/venue ID. Produkční import neproveden.
