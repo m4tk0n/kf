@@ -263,3 +263,20 @@ Tento inventární záznam může souviset se svatbou Romana Moravce a Lenky Hud
 Zdroj: https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=96. Jde o veřejný inventář, nikoli o přímé prostudování vlastní archivní jednotky. Další krok: vyžádat nebo osobně prostudovat AKR 36, inv. 1539, karton 208.
 
 Produkční import neproveden.
+
+
+## Svatba Romana Moravce v Obědném – rozšířený line-up (2026-12-05)
+
+Event **000876** (8. 11. 1986, Kulturní dům Obědná 000198) byl doplněn podle přípisu Antonína Mikšíka z 21. 5. 2020, citovaného v práci Lukáše Haberlanda, a katalogu Klikotoč Records „Dnes v Obědné je svatba“. Doloženi jsou Roman Řeřicha (hudebník), Kilashica Band / Brix Bar Band 000900, Stará dobrá ruční práce 000229, Elektrická svině 000913, Zlínská dlažba 000912, Duševní otřes z Rožnova / Otřes 000914, Absolutní bezedno 000915 a Hally Belly 000892.
+
+Nové profily:
+- **Elektrická svině 000913** – olomoucký underground, vznik 1980; personální a koncertní historie doložena ČT Bigbít a Mašurkovským podzemným.
+- **Zlínská dlažba 000912** – účast na svatbě doložena Mikšíkovým svědectvím a katalogem Klikotoč Records; původ a sestava neznámé.
+- **Otřes (Rožnov pod Radhoštěm) 000914** – ABS inventář uvádí „Otřes“ z Rožnova, kniha variantu „Duševní otřes z Rožnova“. Inventář samostatně uvádí také „Duševní deprese – Otřes“, což zůstává nevyřešené.
+- **Absolutní bezedno 000915** – vznik koncem léta 1986, Havířov; sestava Miroslav Herbert Procházka, Jiří Zelina, Pavel Zábranský, Ivo Politzer a Vladimír Adamíra (saxofon).
+
+ABS, fond AKR 36, inventární jednotka 1539, karton 208, eviduje undergroundové koncerty v Obědném v roce 1986 a uvádí Povinnou slepotu, Hali Beli, „Duševní deprese – Otřes“, Hurvínkovu koloběžku, Starou dobrou ruční práci a Otřes z Rožnova. Protože regest neuvádí datum, Povinná slepota a Hurvínkova koloběžka nejsou automaticky připsány ke svatbě. Stará dobrá ruční práce je na svatbě potvrzena samostatným Mikšíkovým svědectvím.
+
+Datum svatby zůstává v pramenech rozporné: VONS Infoch 3/1987 a Paměť národa uvádějí 8. 11. 1986, práce Lukáše Haberlanda 9. 11. 1986. VONS uvádí přibližně 13 zadržených, Haberland 33. Event je veden datem 8. 11. podle dobového bulletinu; rozdíl je zachován v poznámce.
+
+Counters: band 915, venue 198, event 878, tour 7. Produkční import neproveden.
