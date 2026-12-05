@@ -43,3 +43,11 @@
 - Paměť národa – Jan Soldán: https://www.memoryofnations.eu/en/soldan-jan-1966
 
 Produkční import neproveden.
+
+
+## Uzavřené eventy po přidělení nových ID
+
+- **000035** – první vystoupení É Ucho Debil Accord Band, Velichov u Žatce, před Vánocemi 1980; venue neznámé.
+- **000036** – undergroundová akce v Javornici u Rychnova, leden 1984; venue neznámé.
+- **000037** – poslední koncert Orchestru Bissext, Baráčnická rychta 000015, Louny, 13. 6. 1990.
+Všechny tři akce jsou propojeny s identitou 000054. Původně přidělená ID 000029–000031 byla při souběžné kolizi retired; aktivní eventy byly vytvořeny až s novými ID 000035–000037.
