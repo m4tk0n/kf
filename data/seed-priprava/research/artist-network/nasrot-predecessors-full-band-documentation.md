@@ -163,3 +163,13 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 - Třemešek je nyní propojen přes event 000866 s Brix Bar Bandem, Divizí MV a Křečovými žilami; Brix Bar Band se dále rozvíjí přes své personální a názvové vazby.
 - Zůstává otevřeno: úplné jméno houslistky Šury, přesný sál a datum koncertu v Ostrově nad Oslavou, původní nahrávka Ostrov, identifikace Tondy z Třemešku a další koncertní stopy Brix Bar Bandu v Libině, Obědné, Mostkově a Uničově.
 - Counters: **band 900, venue 197, event 872, tour 7**. Produkční import neproveden.
+
+
+## Brix Bar Band, Třemešek a Ostrov nad Oslavou – doplnění (2026-12-05)
+
+- **Event 000866 – Třemešek**: opraveno datum na **18. 5. 1985**. Dřívější datum 2. 5. bylo chybně odvozeno z data narození Antonína Mikšíka; Paměť národa i práce Lukáše Haberlanda uvádějí přímo 18. květen. Festival na louce u domu Antonína Ďuriše navštívilo asi 200 lidí. Doložený line-up: Výtah pro 4 osoby, Brix Bar Band (na nahrávce jako Invalid), Divize MV, Křečový žíly a folkový hudebník Roman Morocz. Po policejním zásahu se program přesunul na zahradu a následovala hra Zdeňka Dudky „Panychida za lidstvo“.
+- **Event 000872 – Ostrov nad Oslavou**: hostující houslistka Šura identifikována jako **Šárka „Šura“ Mejstříková**. ČT Bigbít ji uvádí jako hostující houslistku Křečových žil; fotografie Paměti národa zachycuje Šuru na zkoušce u Kletečků v únoru 1985.
+- **Event 000873 – Oskava 1987**: přidán samostatný záznam na základě popisku fotografie v Paměti národa: Kilashica Band na tajném rockovém festivalu v Oskavě v roce 1987. ČT Bigbít uvádí Kilashica Band jako alias Brix Bar Bandu; přesný den, místo a další line-up nejsou doloženy.
+- Personální vazby Brix Bar Bandu: Zdeněk Dudka předtím působil v Obelisku, HK Botulin Bandu a projektu Josef Novák; po přestěhování do Jičína vytvořil Pokojíček. Janek Soldán se připojil k Brix Bar Bandu kolem roku 1987 a následně založil Bílkovy myši. Samostatné profily těchto projektů nebyly založeny, protože jejich punková žánrová relevance není zatím doložena.
+- Zdroje: https://www.pametnaroda.cz/cs/miksik-antonin-20180208-0 ; https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=95 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2713-krecovy-zily/ ; https://www.pametnaroda.cz/cs/pribyl-jiri-1966?clipId=311567 ; https://www.pametnaroda.cz/cs/klic-jaroslav-1959 ; https://www.pametnaroda.cz/cs/soldan-jan-20170703-0 ; https://www.pametnaroda.cz/cs/sedlar-miroslav-1958 .
+- Produkční import neproveden.
