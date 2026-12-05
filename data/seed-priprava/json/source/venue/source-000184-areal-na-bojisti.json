@@ -1,0 +1,29 @@
+{
+  "type": "venue",
+  "title": "Areál Na Bojišti – identifikace místa",
+  "url": "https://www.bojistetrutnov.cz/pronajem",
+  "domain": "bojistetrutnov.cz",
+  "reliability": "official_venue_history",
+  "note": "Oficiální web areálu uvádí, že Trutnov Open Air Music Festival se na Bojišti konal od roku 1990. Oficiální historie festivalu potvrzuje ročník 1997 a program Našrot; městský dokument rovněž potvrzuje lokalitu Na Bojišti.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000184",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000636",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
