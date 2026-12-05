@@ -1,14 +1,14 @@
 {
   "type": "event",
   "id": "000881",
-  "title": "Podzemní koncert na parníku po Vltavě – Jaroslav Chromek",
-  "date": "1987-xx-xx",
-  "start_date": "1987-xx-xx",
-  "end_date": "1987-xx-xx",
+  "title": "Koncert Jaroslava Chromka na parníku Děvín",
+  "date": "1987-10-xx",
+  "start_date": "1987-10-xx",
+  "end_date": "1987-10-xx",
   "country": "CZ",
   "city": "Praha",
-  "venue_id": null,
-  "venue_name": "Parník na Vltavě (konkrétní plavidlo neurčeno)",
+  "venue_id": "000192",
+  "venue_name": "Parník Děvín",
   "tour_id": null,
   "event_type": "concert",
   "status": "performed",
@@ -17,8 +17,8 @@
   "price": null,
   "lineup": [
     {
-      "band_id": "000229",
-      "name": "Stará dobrá ruční práce",
+      "band_id": "000912",
+      "name": "Zlínská dlažba",
       "participation_status": "performed",
       "billing": null
     },
@@ -27,9 +27,15 @@
       "name": "Tři sestry",
       "participation_status": "performed",
       "billing": null
+    },
+    {
+      "band_id": "000229",
+      "name": "Stará dobrá ruční práce",
+      "participation_status": "performed",
+      "billing": null
     }
   ],
-  "lineup_note": "Jaroslav Chromek v rozhovoru pro Paměť národa popisuje koncert na parníku plujícím po Vltavě v roce 1987 a výslovně vzpomíná na vystoupení Tří sester. Profil Jaroslava Chromka na Musicbase uvádí na parníku také Starou dobrou ruční práci a Tři sestry. Přesný den a jméno plavidla nejsou doloženy; proto není akce automaticky spojena s Parníkem Vltava 000148, který je potvrzen pro jiný koncert v roce 1985. Na stránce Paměti národa jsou navíc fotografie s popiskem parníku z roku 1988; není jisté, zda jde o tutéž plavbu, nebo další akci, a tato fotografická stopa není slučována s eventem 000881.",
+  "lineup_note": "Dobová reportáž „V Praze, na Děvíně“ v Mašurkovském podzemném 1/1987 popisuje koncert na kolesovém parníku Děvín v Praze během předposledního říjnového víkendu. Uvádí čtyři vystupující skupiny: jako první Zlínskou dlažbu, druhou undergroundovou skupinu bez čitelného jména, třetí Tři sestry a závěrem Starou dobrou ruční práci. Neidentifikovaná druhá skupina není do line-upu přidána. Haberlandova práce propojuje tuto reportáž s Chromkovým vyprávěním o parníku v roce 1987; jeho orální historie však klade plavbu do léta 1987, zatímco dobová reportáž přesněji uvádí říjnový víkend. Zachováno je pouze přibližné datum 1987-10-xx.",
   "website_url": null,
   "facebook_url": null,
   "email": null,
@@ -37,16 +43,16 @@
   "poster_url": null,
   "sources": [
     {
-      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0?clipId=57386",
-      "note": "Paměť národa: video a svědectví Jaroslava Chromka o koncertu na parníku po Vltavě v roce 1987; výslovně zmiňuje Tři sestry."
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=11",
+      "note": "Dobová reportáž „V Praze, na Děvíně“: parník Děvín, předposlední říjnový víkend; jmenuje Zlínskou dlažbu, Tři sestry a Starou dobrou ruční práci, další skupina zůstává nejmenovaná."
     },
     {
-      "url": "https://musicbase.net/chromek",
-      "note": "Musicbase – Jaroslav Chromek: koncert na parníku v Praze v roce 1987, kapely Stará dobrá ruční práce a Tři sestry."
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=99",
+      "note": "Lukáš Haberland spojuje parník Děvín s Jaroslavem Chromkem a jeho orální historií; text uvádí léto 1987, obrazový popisek v příloze samostatně označuje další plavbu rokem 1988."
     },
     {
-      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-1956?clipId=57421",
-      "note": "Fotografické popisky na profilu Jaroslava Chromka uvádějí koncerty na parníku v Praze také v roce 1988; vztah k akci 1987 zůstává nejasný."
+      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0",
+      "note": "Paměť národa uvádí, že na parník pořádaný Jaroslavem Chromkem v roce 1987 pozval Starou dobrou ruční práci a Tři sestry."
     }
   ]
 }
