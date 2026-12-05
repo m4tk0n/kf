@@ -1574,3 +1574,17 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
 3. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
+
+
+### Našrot 1998 – listopad (eventy 000667–000669)
+- **Plzeň, listopad 1998 – event 000667:** Našrot + Gauneři **000113** + „Zima“ (neidentifikovaná kapela). Přesný den a venue nejsou doloženy; Zima není spojována s jiným profilem.
+- **Znojmo, listopad 1998 – event 000668:** samostatný koncert Našrotu. Primární zdroj uvádí jako „support“ pouze alkoholické nápoje; nejde o další účinkující.
+- **Praha–Roxy, 26. 11. 1998 – event 000669:** výroční koncert „10 let Našrot“ s Gnu **000796**, Plexis **000037**, Našrot a Slut **000766**. Dobová recenze potvrzuje pořadí Gnu, Plexis, Našrot a Slut. Primární chronologie doplňuje DJ Trávu a natáčení pro televizní pořad „60“. Použito existující venue **000182 – Roxy**.
+- Aktualizovány profily Našrot **000207** a Gauneři **000113**, source dossier Našrot, tři event source dossiers a index CZ/1998. Žádné nové band ID ani venue nebylo přiděleno. Counters: band **835**, venue **185**, event **669**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Prosinec 1998: Liberec, Žďár nad Sázavou s Kalisto, Jihlava, Uherské Hradiště a Havlíčkův Brod–Garáž (Našrot, Zima, -123min **000835**, Perpetuum Debile **000821**). Ověřit data, venues a identitu místní kapely Kalisto.
+2. Pokračovat rokem 1999 od ledna; vyhledat všechny koncerty, festivaly a propojení na již existující kapely a venues.
+3. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nasrot.cz/tisk/recenze-koncertu-10-let-nasrot-v-roxy-%28listopad-1998/s30n104.aspx .
