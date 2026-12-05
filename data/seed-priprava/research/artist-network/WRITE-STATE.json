@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "post-reset-counter-notes-reconciliation-20261205-16",
     "prepared_at": "2026-12-05",
@@ -25,45 +25,56 @@
       "Historical counters.notes is preserved under legacy_notes_archive and no historical source text is discarded."
     ],
     "checklist": {
-      "audit_current_tree": false,
-      "verify_all_event_links": false,
-      "verify_indexes": false,
-      "preserve_legacy_notes": false,
-      "correct_counter_note": false,
-      "update_repair_log": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "read_back": false,
-      "final_commit": false
+      "audit_current_tree": true,
+      "verify_all_event_links": true,
+      "verify_indexes": true,
+      "preserve_legacy_notes": true,
+      "correct_counter_note": true,
+      "update_repair_log": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Metadata repair only. No entity IDs, entity files, indexes or event lineups are to be changed."
+    "notes": "Metadata repair only. No entity IDs, entity files, indexes or event lineups are to be changed.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified: active catalogue 25 bands, 8 venues, 14 events, 0 tours; all 14 event files, 25 band profiles and 8 venue profiles have matching internal IDs; all event band and venue references resolve; 18 band indexes cover all 25 bands, six annual event indexes cover all 14 events, and two venue indexes cover all 8 venues. The original 26,114-character counters.notes was preserved unchanged in legacy_notes_archive; current counters.notes now describes only active post-reset inventory. Research note, checkpoint, work log, repair log and status audit note read back. Event 000006 lineup unchanged; no entity IDs or event links changed. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "fpb-rockfest-1988-scheduled-status-crosscheck-20261205-15",
+    "transaction_id": "post-reset-counter-notes-reconciliation-20261205-16",
     "completed_at": "2026-12-05",
-    "entity_ids": [
-      "000019",
-      "000006"
-    ],
+    "entity_ids": [],
     "files": [
       {
-        "path": "json/band/cz/f/000019_fpb.json",
-        "blob_sha": "5b7ca83b4543b08477e61d71ec95b66b5c0d44b7"
+        "path": "counters.json",
+        "blob_sha": "0b42a95f423761c3fce206f975153641a33d91ca"
       },
       {
-        "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "e0fd6a9b8727c89c43ca82f7e3fba981f817c422"
+        "path": "status.json",
+        "blob_sha": "cda2fb6a4dc981925c468f3fec341021b21e9dbd"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "3ba5e1e855b473dc723330a7d280ce1242267741"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "fd4028b1ad06dd3f431e763211de6215fdb52665"
+        "blob_sha": "dd5b6a614c036674ff5ae693f37e2bd03984a50b"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "02d9961bf56e882ba0b58db9314ef11feed95f67"
+        "blob_sha": "e02f8d21a5f1fb5fd3e4f66f982a4c20c14c0a73"
+      },
+      {
+        "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
+        "blob_sha": "ffeb570bb9eb958153fbafa4c7d3fc113cd80a3c"
+      },
+      {
+        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+        "blob_sha": "de607f2c821e7d11abb35db6de6b046e4f6e8c08"
       }
     ],
-    "validation": "Read-back passed; F.P.B. remains scheduled in event 000006 due unresolved 1988 date-level evidence. Production import=false."
+    "validation": "Read-back passed; legacy notes preserved in archive field; active counters and index coverage verified. No entity or event changes. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
