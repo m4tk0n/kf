@@ -1,0 +1,46 @@
+{
+  "type": "band",
+  "title": "Synkopy 61 – historický profil a festivalová účast",
+  "url": "https://www.synkopy61.cz/historie/",
+  "domain": "synkopy61.cz",
+  "reliability": "primary_and_institutional",
+  "note": "Oficiální chronologie potvrzuje vznik v prosinci 1960, sestavy a účast 20. a 22. prosince 1967 na 1. československém beat festivalu v pražské Lucerně; skupina získala titul nejlepší moravské skupiny. Český hudební slovník potvrzuje základní historii a sestavy.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000731",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000507&option=com_mdictionary&task=record.record_detail",
+      "note": "Odborné heslo Českého hudebního slovníku."
+    },
+    {
+      "url": "https://www.radiobeat.cz/cs/1/14781/17-12-ceskoslovensky-beat-festival-po-50-letech-lucerna-praha/",
+      "note": "Petr Směja osobně potvrzuje termín festivalu 20.–22. 12. 1967."
+    }
+  ]
+}
