@@ -130,3 +130,10 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 - MCH Band – archiv koncertů: https://www.mchband.cz/archiv_koncerty.html
 - Vokno 10/1986 – Beru Všechno: https://files.scriptum.cz/scriptum/vokno/vokno_1986_10_ocr.pdf
 - Neověřené identity z line-upu nejsou rozšiřovány bez zdrojů; přesné adresy a GPS nejsou domýšleny. Přímá rešerše eBadatelny ABS nebyla provedena. Produkční import neproveden.
+
+
+## Další doložený výjezd a personální upřesnění (2026-12-05)
+
+- Event **000870**: Křečový žíly vystoupily v březnu 1984 jako hosté na zábavě poblíž Ústí nad Orlicí. ČT Bigbít neuvádí přesnou obec ani venue, proto zůstávají nevyplněné.
+- Divize MV: potvrzené obsazení tvořili Pavel „Krýzl“ Krysl (zpěv/kytara) a Andulka Tesárková (bicí); doprovodné vokály obstarávaly Maruška Tesárková a Kateřina „Káča“ Dvořáková. V Třemešku hostoval na baskytaru Martin Zápalka; v červnovém lomu v Havlíčkově Brodě Josef „Pepino“ Frič z Maamy.
+- Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/4681-divize-mv/ a https://www.ceskatelevize.cz/specialy/bigbit/kapely/2713-krecovy-zily/.
