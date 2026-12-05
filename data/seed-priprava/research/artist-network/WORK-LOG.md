@@ -1,12 +1,3 @@
-## Krok 33 – Nátěrová hmota, Domeček 1986 a Jaroměř 1985: audit a uzavření
-- Datum zápisu: 2026-12-05
-- Proveden read-back profilu Nátěrová hmota 000029, venue Domeček 000009, eventů 000018 a 000019 a indexů N, CZ venue, CZ 1985 a CZ 1986.
-- Ověřeno pět vazeb: event 000018→Nátěrová hmota 000029; event 000019→F.P.B. 000019, P.S. 000028, Nátěrová hmota 000029 a Domeček 000009. P.S. odehráli dva songy mezi hlavními kapelami; billing hlavních kapel zůstává null.
-- Audit zjistil, že po prvním zápisu byly některé indexy ještě neúplné; následné indexační commity doplnily Domeček 000009 a eventy 000018/000019. Fresh read-back na HEAD c42b15d7 potvrdil správné položky ve všech čtyřech indexech.
-- Legacy ID 000213 (Nátěrová hmota), 000259 (starý event) a 000088 (Domeček) zůstávají pouze v historických source dossiers; aktivní záznamy používají 000029, 000018/000019 a 000009. Archivy nebyly přepsány.
-- Rozpor prvního koncertu Nátěrové hmoty zůstává otevřený: PNBO uvádí konec prosince 1985 v Jaroměři, pisnicky-akordy.cz prosinec 1984 v Dobrušce. Event 000018 zachycuje doložené vystoupení, nikoli definitivní debut.
-- Counters/status po read-backu: 29 kapel, 9 míst, 19 akcí, 0 turné. Produkční import neproveden.
-
 ## Krok 34 – Nátěrová hmota na undergroundové akci v Hrádku u Hořic (05/1988)
 - Datum zápisu: 2026-12-05
 - Oficiální historie Našrotu uvádí undergroundovou akci v Hrádku u Hořic v květnu 1988 a výslovně jmenuje Nátěrovou hmotu mezi kapelami, které se představily.
@@ -42,6 +33,13 @@
 - Založen event 000021 – koncert Hudebního hluchu v Rožnově pod Radhoštěm, rok 1986, datum 1986-xx-xx, venue_id=null. Primární zdroj InfoCh 17/1987 uvádí rožnovskou produkci a následné výstrahy/předvolání; trestní stíhání zahájeno nebylo.
 - Historické propojení: Našrot vznikl z personálního okruhu Křečových žil; Gumovej Knedlík sdílí Jouzu s KŽ a Našrotem; Maama je předchozí komunitní centrum/personální zdroj KŽ. Tyto vazby jsou popsány v profilech, nikoli chybně modelovány jako event attendance.
 - ABS: Jiří Rakaš (9. 3. 1962, LEDŮ I.) a Pavel Doležal (16. 10. 1966, KAMIL) jsou pouze neověření kandidáti z veřejných registrů. Žádná archivní identita nebyla přiřazena hudebníkovi; záznamy nejsou důkazem spolupráce s StB. Přímý fulltext eBadatelny zůstává otevřen.
-- Ověření: aktivní strom má 37 band, 9 venue a 21 event; žádné duplicitní ID. Nové indexy G/H/K/M/N/Z a event indexy 1986/1988 obsahují příslušné záznamy; stará cesta eventu 000020 neexistuje a nová existuje. Counters 37/9/21/0; status bude aktualizován až po read-backu a dokumentačním zápisu.
+- Ověření: aktivní strom má 37 band, 9 venue a 21 event; žádné duplicitní ID. Nové indexy G/H/K/M/N/Z a event indexy 1986/1988 obsahují příslušné záznamy; stará cesta eventu 000020 neexistuje a nová existuje. Counters/status 37/9/21/0; status.json byl aktualizován jako poslední datový soubor po read-backu.
 - Změněné soubory: osm band JSON, dva event JSON (jeden nový, jeden přejmenovaný/rozšířený), šest band indexů, dva event indexy, counters, checkpoint, WORK-LOG a REPAIR-LOG. Žádné nové venue ID. Produkční import neproveden.
+
+## Krok 38 – Finální read-back, zdrojové URL a opravy profilu
+- Datum: 2026-12-05
+- Provedeno: znovu načteno všech osm nových band profilů, event 000020 a 000021, indexy G/H/K/M/N/Z a event indexy 1986/1988, counters, status a dokumentace. Všechny entity parsují jako JSON, identity_id odpovídá ID, line-up eventu 000020 odkazuje na existující profily a event 000021 na Hudební hluch 000031.
+- Opraveny URL ČT Bigbít pro Hudební hluch, Naše žití a Maamu na kanonické cesty s /ceskoslovensko/. Profil Maamy doplněn o skutečnost, že nikdy veřejně nekoncertovala a její „koncerty“ byly zvukové happeningy. Profil Našrotu zpřesněn: kapelu založili Hraboš a Martha v březnu 1988, Jouza se připojil zhruba o měsíc později; doplněna diskografie do roku 2000. Profil Záře doplněn o Hrádek č. 1 (1985) a č. 2 (1986).
+- Kontrola katalogu: aktivní strom 37 band / 9 venue / 21 event; žádné duplicitní aktivní ID. Event 000020 má sedm potvrzených účinkujících, Hrádek u Nechanic; stará cesta s variantou Hrádek u Hořic odstraněna. Event 000021 je pouze roční záznam z Rožnova, bez vymyšleného dne či venue.
+- Counters a status se shodují: band=37, venue=9, event=21, tour=0. Status.json byl zapsán až po validaci ostatních souborů. WRITE-STATE bude uzavřen jako committed po závěrečném read-backu. Produkční import neproveden.
 
