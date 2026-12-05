@@ -2,16 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 13 – Rockfest 1987, doplnění účastníků
-- Datum/čas: 2026-12-05 20:35–21:00 Europe/Prague
-- Záměr: zpřesnit existující HNF event Rockfest 1987 a doplnit další doložené kapely.
-- Provedeno: městská publikace SOAPRAHA porovnána s retrospektivou ČT Art o Rockfestech, svědectvím Pavla Štěpána v Paměti národa a fotografickou galerií Punk.cz. Pro nové účastníky zpracovány samostatné biografie a diskografie.
-- Zjištění: pražské finále Rockfestu 1987 proběhlo 24.–26. 4. 1987. HNF potvrzuje Pavel Štěpán; ČT Art uvádí sedm laureátů: Z kopce, Buty, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha a Precedens. Konkrétní den ani scéna jednotlivých skupin nejsou známy.
-- Změněné soubory/ID: nové band profily 000014–000018; event 000005 převeden z data pouze rok na rozsah 24.–26. 4. 1987 a přejmenován na datumový soubor; aktualizovány band indexy b/h/p/t a event index 1987; counters.json a checkpoint README.
-- Ověření: čerstvé načtení pěti profilů, eventu, čtyř band indexů, event indexu a čítačů. Všechna ID, zdroje, datumový rozsah, osm účastnických vazeb a venue_id 000002 prošly; starý event soubor byl odstraněn.
-- Stav: status.json byl aktualizován a journal byl uzavřen jako committed.
-
-
 ## Krok 14 – audit pramenů Rockfestu 1988
 - Datum/čas: 2026-12-05 21:15 Europe/Prague (čas přípravy journalu)
 - Záměr: prověřit poslední nedokončenou větev checkpointu a oddělit oznámený program od doložených vystoupení.
@@ -49,3 +39,15 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2664-tri-sestry/ ; https://files.scriptum.cz/scriptum/lidove-noviny/lidove-noviny_1988_05_ocr.pdf#page=19 .
 - Ověření: čerstvě načten event, tři upravené profily, band indexy Z/V/T, event index 1988, status a counters. JSON, ID, zdroje, účasti a vazby prošly; counters zůstávají band 25 / venue 7 / event 12 / tour 0. Produkční import neproveden.
 - Stav: entity a checkpoint aktualizovány; finální journal commit následuje po read-back kontroly.
+
+
+## Krok 18 – Zóna A a hosté na Mladé Gardě 1988
+- Datum/čas: 2026-12-05 12:20 Europe/Prague
+- Záměr: pokračovat od koncertního archivu Zóny A a doplnit další přesně datovanou vazbu mezi existujícími kapelami.
+- Provedeno: ověřen záznam 23. 4. 1988 v oficiálním koncertním archivu Zóny A; znovu načteny profily kapel a místo Internát Mladá Garda.
+- Zjištění: Zóna A uvádí Bratislava, Mladá Garda a spoluúčinkující Tři sestry, Visací zámek a Masomlejn. Jde o primární archiv pořadatelské/účinkující kapely; všichni čtyři jsou propojeni jako performed.
+- Změněné soubory/ID: nový event 000013; aktualizovány profily Zóna A 000004, Tři sestry 000025, Visací zámek 000023 a Masomlejn 000002; vytvořen indexe_sk_1988.json; aktualizovány counters, status, checkpoint, WORK-LOG a REPAIR-LOG.
+- Vazby: event 000013 → venue 000005; lineup 000004, 000025, 000023, 000002. Pořadí vystoupení není uvedeno, billing=null. Neznámé další skupiny za výpustkou nebyly doplněny.
+- Zdroj: https://www.zonaa.sk/koncerty.html ; doplňující profil Masomlejnu: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn .
+- Ověření: čerstvý read-back eventu, čtyř profilů, venue 000005, event indexu SK 1988, counters a status. Event counter 000013; celkové počty band 25 / venue 7 / event 13 / tour 0. Produkční import neproveden.
+- Stav: entity a dokumentace zapsány; finální journal commit následuje po read-back kontroly.
