@@ -1,96 +1,63 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hnf-drahovce-1987-20261205-04",
-    "prepared_at": "2026-12-05T20:10:00+01:00",
-    "operation": "add_zona_a_hnf_drahovce_1987",
+    "transaction_id": "hnf-rockfest-1987-lineup-20261205-05",
+    "prepared_at": "2026-12-05T20:35:00+01:00",
+    "operation": "expand_hnf_rockfest_1987_lineup_and_refine_date",
     "entity_types": [
-      "venue",
+      "band",
       "event"
     ],
     "reserved_ids": {
-      "band": [],
-      "venue": [
-        "000007"
+      "band": [
+        "000014",
+        "000015",
+        "000016",
+        "000017",
+        "000018"
       ],
-      "event": [
-        "000012"
-      ]
+      "venue": [],
+      "event": []
     },
     "entity_files": [
-      "json/venue/sk/000007_dom-kultury-drahovce.json",
-      "json/event/sk/1987/11/1987-11-xx_000012_zona-a-hnf-drahovce.json"
+      "json/band/cz/b/000014_buty.json",
+      "json/band/cz/t/000015_titanic.json",
+      "json/band/cz/b/000016_betula-pendula.json",
+      "json/band/cz/h/000017_hudba-praha.json",
+      "json/band/cz/p/000018_precedens.json",
+      "json/event/cz/1987/04/1987-04-24_000005_rockfest-1987.json"
     ],
     "index_files": [
-      "json/index/indexv_sk.json",
-      "json/index/indexe_sk_1987.json"
+      "json/index/indexb_cz_b.json",
+      "json/index/indexb_cz_t.json",
+      "json/index/indexb_cz_h.json",
+      "json/index/indexb_cz_p.json",
+      "json/index/indexe_cz_1987.json"
+    ],
+    "delete_files": [
+      "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000012 links Zóna A band 000004 and HNF band 000001.",
-      "Event 000012 links Dom kultúry Drahovce venue 000007.",
-      "Official Zóna A archive only gives month precision (??.11.1987); the event date remains 1987-11-xx."
+      "Existing Rockfest 1987 event 000005 links HNF 000001, Z kopce 000011, Laura a její tygři 000013, Buty 000014, Titanic 000015, Betula Pendula 000016, Hudba Praha 000017 and Precedens 000018.",
+      "The official Czech Television retrospective identifies the seven latter bands (except HNF) as laureates/participants of Rockfest 87; Pavel Štěpán testimony confirms HNF at the same festival.",
+      "The 1987 Rockfest ran 24–26 April 1987 at Palác kultury; update date range and rename event file to start-date convention."
     ],
     "checklist": {
-      "reserve_counters": true,
+      "reserve_counters": false,
       "create_band_profiles": false,
-      "create_venue_profiles": true,
-      "create_event_records": true,
-      "update_indexes": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "final_commit": true
+      "update_event": false,
+      "update_indexes": false,
+      "rename_event_file": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "No exact day, address or further performers are known. Venue profile will explicitly leave street address and historic building continuity unresolved. Production import not performed.",
-    "validation": {
-      "entity_counts": {
-        "bands": 0,
-        "venues": 1,
-        "events": 1
-      },
-      "ids": {
-        "venue": "000007",
-        "event": "000012"
-      },
-      "date_precision": "1987-11-xx; official archive gives only ?? .11.1987.",
-      "links": "Event 000012 links Zóna A 000004, HNF 000001 and venue 000007.",
-      "indexes": "indexv_sk.json and indexe_sk_1987.json read back and contain new records.",
-      "counters": {
-        "band": 13,
-        "venue": 7,
-        "event": 12,
-        "tour": 0
-      },
-      "sources": "Venue and event each have inline sources. Historic address and day remain unknown.",
-      "production_import": false,
-      "final_readback": "Fresh GitHub read-back passed for venue, event, both indexes, counters, checkpoint and work log.",
-      "checkpoint_sha": "28eb65209a2e0b40430b0bb5f4d1d8573d2bd910",
-      "work_log_sha": "c6dd51ca98947a34375141db04318284f55b5cb3",
-      "status_sha": "2ecc233489df655c966c87f4354e94585acdea30"
-    },
-    "files": [
-      {
-        "path": "json/venue/sk/000007_dom-kultury-drahovce.json",
-        "blob_sha": "fc998bffd34b794c3962846832c4cdc6f3fa2cc3"
-      },
-      {
-        "path": "json/event/sk/1987/11/1987-11-xx_000012_zona-a-hnf-drahovce.json",
-        "blob_sha": "3e9b76b473c9e7d3e5d1f504fe6e3028af194dec"
-      },
-      {
-        "path": "json/index/indexv_sk.json",
-        "blob_sha": "7ee4274982bf876bed641f99335b0ee241d7199e"
-      },
-      {
-        "path": "json/index/indexe_sk_1987.json",
-        "blob_sha": "17786788547b7da722fe78de7377b37e4732bde8"
-      }
-    ],
-    "committed_at": "2026-12-05T20:25:00+01:00"
+    "notes": "Only festival laureates explicitly listed by ČT and HNF directly confirmed by participant testimony are added to the active line-up. Additional bands in the Punk.cz photo gallery are not automatically treated as performers because captions alone do not prove their stage participation. No production import."
   },
   "last_completed": {
     "transaction_id": "hnf-drahovce-1987-20261205-04",
