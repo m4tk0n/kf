@@ -2,15 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 3 – dohledání fotografických stop Černovíra 1988
-- Datum: 2026-12-05
-- Záměr: ověřit, zda existují další fotografie nebo popisky umožňující určit účinkující.
-- Provedeno: prohlédnuty fotografické stopy v profilu Jaroslava Chromka na Paměti národa; porovnány popisky festivalu 1988 a festivalu z prosince 1986.
-- Zjištění: u roku 1988 je fotografie vystoupení, ale dostupný popisek kapelu nejmenuje. U samostatného festivalu 1986 jsou uváděny Psí vojáci, Stará dobrá ruční práce, Klikoroh, Moderní doba a Absolutní bezedno; tento line-up není důkazem pro rok 1988.
-- Změny katalogu: žádné; kapely nebyly připojeny k akci 1988.
-- Ověření: rozlišení obou ročníků zachováno.
-- Stav: částečně dokončeno; identita kapely z fotografie zůstává otevřená.
-
 ## Krok 4 – kontrola pražského parníku 1988
 - Datum: 2026-12-05
 - Záměr: zjistit, zda dvě fotografie potvrzují loď nebo účinkující.
@@ -51,3 +42,14 @@ Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účin
 - Změněné soubory: data/seed-priprava/json/band/README.md, data/seed-priprava/json/band/cz/README.md, WORK-LOG.md.
 - Ověření: čeká se na zpětné načtení obou nových souborů a tohoto deníku.
 - Stav: strukturální oprava provedena; žádná entita ani čítač nebyly změněny.
+
+
+## Krok 8 – vytvoření nového profilu HNF
+- Datum/čas: 2026-12-05 11:32–11:36 Europe/Prague
+- Záměr: znovu vytvořit úplný profil HNF v čistém staging katalogu, nikoli převzít starý profil nebo jeho ID.
+- Provedeno: znovu ověřena identita a historie podle ČT Bigbít, Fobia/Pařát, PHR Records, iDNES, CzechMusic a Bandzone; zpracována původní sestava, předchůdci, časová osa 1985–1988, nahrávky a pozdější návrat v roce 2021.
+- Změny: vytvořen `json/band/cz/h/000001_hnf.json`; vytvořen `json/index/indexb_cz_h.json`; aktualizován `json/band/cz/README.md`; rezervován band counter 000001.
+- ID: nový katalogový HNF má ID 000001. Staré ID 000175 zůstává pouze v zachovaných historických source dossiers a není aktivní vazbou.
+- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/ ; https://phr.cz/hnf.htm ; https://www.idnes.cz/kultura/hudba/petr-stepan-hrdinove-punkova-legenda-album-koncerty.A210611_175240_hudba_stad ; https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty ; https://bandzone.cz/hnf
+- Ověření: čeká na zpětné načtení profilu, indexu, čítače a statusu.
+- Stav: profil a index vytvořeny; transakce zůstává otevřená do read-back validace a aktualizace statusu.
