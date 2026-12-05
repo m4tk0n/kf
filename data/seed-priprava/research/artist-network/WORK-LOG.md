@@ -122,3 +122,11 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - ČT Bigbít identifikuje koncertní premiéru Modrých tanků jako březen 1988 v Noutonicích a uvádí stejné spoluúčinkující. Založen event 000015 s datem 1988-03-xx; přesná sobota ani název hospody nejsou doloženy, proto venue_id=null.
 - Lineup: Modrý tanky 000024 a Tři sestry 000025 jako performed, billing 1 a 2. Demoliční četa je doložena jako třetí vystupující, ale identita není ověřena vůči SGT – Demoliční četa z nahrávky Eden 1987; zůstává bez band_id v lineup_note.
 - Změněné soubory: nový event 000015, profily band 000024 a 000025, indexe_cz_1988, counters.json, status.json, výzkumný dokument, checkpoint a WORK-LOG. Event counter 14→15. Žádné nové band/venue ID.
+
+## Krok 31 – Suchdolský hardcore, 10. 3. 1988
+- Datum zápisu: 2026-12-05
+- Primární pramen: Voknoviny č. 5, s. 3, „Suchdolský hardcore aneb Přehlídka chlivu“. Uvádí čtvrtek 10. 3. a koncert na kolejích v Suchdole.
+- Lineup a pořadí: Kritická situace (s dočasnou výpomocí zpěváka a bubeníka z P.S.), Suicidal Commando, P.S. Dobový text popisuje rychlou výměnu bubeníků před setem P.S.
+- Založen event 000016 (1988-03-10) a band profily 000026 Kritická situace, 000027 Suicidal Commando, 000028 P.S. Profily obsahují historii, sestavy v popisu, diskografii, aliasy a zdroje.
+- Místo je uvedeno jen jako koleje v Suchdole; konkrétní kolej není doložena, proto venue_id=null a nebylo přiděleno venue ID.
+- Změněné soubory: tři band profily, event 000016, indexy K/P/S a event CZ 1988, counters, status, `suchdol-hardcore-1988.md`, checkpoint README a WORK-LOG. Counters band 25→28, event 15→16.
