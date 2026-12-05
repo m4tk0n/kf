@@ -2,7 +2,7 @@
   "type": "band",
   "title": "Garáž – Praha",
   "reliability": "high",
-  "note": "Profil pražské skupiny Garáž; rozpor v dataci založení 1979/1980 zachován a nevyhlazen.",
+  "note": "Profil pražské skupiny Garáž; rozpor v dataci založení 1979/1980 zachován a nevyhlazen. Archivní program Junior klubu Na Chmelnici z roku 1984 doplňuje koncertní vazby dne 23. 3., 8. 4. a 27. 9. 1984.",
   "sources": [
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/82-garaz/",
@@ -51,6 +51,28 @@
       "fields": [
         "title",
         "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000565",
+      "fields": [
+        "title",
+        "date",
+        "start_time",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000566",
+      "fields": [
+        "title",
+        "date",
+        "start_time",
         "venue_id",
         "lineup"
       ]
