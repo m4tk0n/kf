@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "Vinárna U Sudu – Praha 1",
+  "url": "https://prague.eu/cs/objevujte/vinarna-u-sudu/",
+  "domain": "prague.eu",
+  "reliability": "official_city_tourism_and_primary_artist_archive",
+  "note": "Prague City Tourism uvádí Vinárnu U Sudu na adrese Vodičkova 10, Praha 1, s propojenými sklepními prostory. Primární archiv Našrotu a fotografie Petra Hrabalika dokládají koncert Našrotu s Plexis v prosinci 1999.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000189",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000690",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
