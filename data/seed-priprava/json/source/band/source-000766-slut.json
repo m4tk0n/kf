@@ -4,7 +4,7 @@
   "url": "https://bandzone.cz/slut?at=info",
   "domain": "bandzone.cz",
   "reliability": "primary_retrospective",
-  "note": "Vlastní historie Slut a nezávislý článek Novinky uvádějí vznik na podzim 1991 z rytmické sekce Gummy Pig (Honza Hladík, Honza Žalud) a kytaristy Hrádka z Akutní otravy; připojil se zpěvák Jakub Plachý/Cecil. První demo Sex Sucks (1992), album Get Some Slut... Or Fuck Yourself (1993), Smell Me (1996), Luftganja (1999); návrat 2006. Nezávislé ověření: Rock Report 92/03 (1992), dobový článek: Slut se poprvé představili publiku 21. 6. 1991 v klubu 007 na Strahově; uvádí odlišnost od Gummy Pig a změnu baskytaristy. Další koncertní vazby: Slut hráli v klubu U Zoufalců a v roce 1993 předskakovali Tar v pražském Bunkru (České noviny 2002; přesné datum není uvedeno). Účast na Cross Town Traffic 1994 potvrzují Novinky; účast na JAM ’96 potvrzuje retrospektiva pořadatelů.",
+  "note": "Vlastní historie Slut a nezávislý článek Novinky uvádějí vznik na podzim 1991 z rytmické sekce Gummy Pig (Honza Hladík, Honza Žalud) a kytaristy Hrádka z Akutní otravy; připojil se zpěvák Jakub Plachý/Cecil. První demo Sex Sucks (1992), album Get Some Slut... Or Fuck Yourself (1993), Smell Me (1996), Luftganja (1999); návrat 2006. Nezávislé ověření: Rock Report 92/03 (1992), dobový článek: Slut se poprvé představili publiku 21. 6. 1991 v klubu 007 na Strahově; uvádí odlišnost od Gummy Pig a změnu baskytaristy. Další koncertní vazby: Slut hráli v klubu U Zoufalců a v roce 1993 předskakovali Tar v pražském Bunkru (České noviny 2002; přesné datum není uvedeno). Účast na Cross Town Traffic 1994 potvrzují Novinky; účast na JAM ’96 potvrzuje retrospektiva pořadatelů. Personální větev po roce 1993 je nyní propojena: bubeník Jan Hladík odešel na konci 1993 do Mud Pies 000797; baskytarista Jan Žalud odešel krátce poté a později působil v OTK 000798. Obě návaznosti popisuje retrospektiva Slut na Bandzone. Slut jsou také doloženi na festivalu Scrape 'n' Bastards v Belmondu v lednu až únoru 1995 (event 000607).",
   "links": [
     {
       "entity_type": "band",
@@ -63,6 +63,31 @@
         "date",
         "start_date",
         "end_date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000797",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000798",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000607",
+      "fields": [
+        "date",
         "venue_id",
         "lineup"
       ]
