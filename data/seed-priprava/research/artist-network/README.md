@@ -718,3 +718,17 @@ Counters: band **688**, venue **170**, event **574**, tour **3**. Produkční im
 1. Ověřit další personální a koncertní vazby členů Prospektu (Tomáš Maxa, Jan Král, Roman Doležal, Jiří Elexhauser) a zjistit, zda se některá jména propojují s již existujícími kapelami.
 2. Dohledat primární prameny k Ilionu a upřesnit, zda lze určit jeho město a období.
 3. Pokračovat přes další českobudějovické kapely uvedené v diplomové práci Anny Vlčkové; nejprve porovnat celý seznam s existujícími indexy, neimportovat duplicity a zakládat profily pouze pro doložené identity.
+
+
+## Českobudějovická větev – The Fellows a otevřené personální stopy (2026-12-05)
+
+- Založen profil **The Fellows 000691** a source dossier. Vlastní web kapely, Bandzone, regionální profil Highway 61 a diplomová práce Anny Vlčkové potvrzují českobudějovickou hardrockovou skupinu založenou Janem Králem roku 1969. Raná sestava: Jan Král, Jiří Cisler, František Ryba a Miroslav Strnad; později Roman Křenek a Tomáš Maxa. Původní etapa skončila přibližně 1976, obnovení proběhlo roku 2007.
+- Prospekt 000690 a The Fellows mají v pramenech stejnojmenné osoby Jan Král a Tomáš Maxa. Jde o výzkumnou stopu, nikoli potvrzené propojení osob; nebyla proto vytvořena personální hrana ani přímý vztah kapela–kapela.
+- Jmenná kolize byla prověřena: Jan Král z Paměti národa (narozen 1967 v Ostravě) je vzhledem k věku a místu narození jiná osoba než zakladatel/kytarista Fellows působících od roku 1969. Osoby se neslučují.
+- Obecná zmínka o hraní The Fellows v Besedě neobsahuje konkrétní data. Věta o koncertu Plastic People na Americe nedokládá účast Fellows na této akci; žádné eventy ani venue nebyly založeny.
+- Aktualizován index `indexb_cz_f.json` a counters: band **691**, venue **170**, event **575**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Ověřit identitu Jana Krále a Tomáše Maxy mezi Fellows a Prospektem přímými prameny.
+2. Prověřit další českobudějovické kapely z přehledu Anny Vlčkové (Klíče, Patent, Boule, He Band, ATD) proti existujícím profilům a doplnit chybějící historické vazby.
+3. Hledat konkrétní koncertní chronologii The Fellows a jednotlivá vystoupení v Besedě či dalších sálech.
