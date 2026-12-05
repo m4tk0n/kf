@@ -1,0 +1,35 @@
+{
+  "type": "event",
+  "title": "Našrot – hotel Tichý, Praha, prosinec 1988",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu uvádí podzemní koncert osmi HC/punk kapel v hotelu Tichý, který Našrot zahajoval. Jmenuje Plexis, Psí vojáky, Divizi T, Tři sestry, Wanastowi Vjecy, S.P.S. a Orlík. Přesný den ani konkrétní sál nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000712",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000193",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
