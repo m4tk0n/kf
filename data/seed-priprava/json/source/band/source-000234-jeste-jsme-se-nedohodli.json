@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2655-jeste-jsme-se-nedohodli/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional",
-  "note": "Profil ČT Bigbít potvrzuje vznik v roce 1980 v Brně, historii, sestavu, pseudonym Králíci a vystoupení na Valné hromadě a pražském parníku. Další biografické údaje a členové jsou křížově ověřeni v CzechMusic a v pamětnickém svědectví Petra Hromádky.",
+  "note": "Profil ČT Bigbít potvrzuje vznik v roce 1980 v Brně, historii, sestavu, pseudonym Králíci a vystoupení na Valné hromadě a pražském parníku. Další biografické údaje a členové jsou křížově ověřeni v CzechMusic a v pamětnickém svědectví Petra Hromádky. Akademická práce Jana Blümla dokládá společné vystoupení s Elektrickou sviní 000913 v hospodě U Kapličky v Řepčíně v 80. letech; přesné datum není uvedeno.",
   "links": [
     {
       "entity_type": "band",
@@ -47,6 +47,23 @@
         "date",
         "venue_id",
         "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000199",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000913",
+      "fields": [
+        "name",
+        "description"
       ]
     }
   ]
