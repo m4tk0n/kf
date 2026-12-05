@@ -418,3 +418,15 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 1. Ověřit, zda event Sboru hudby 000288 ze září 1983 odpovídá druhému festivalovému ročníku, nebo jiné soukromé akci na statku.
 2. Dohledat úplnější line-upy festivalů 1985 a 1986 a přesnou identitu požární zbrojnice/kulturního domu.
 3. V pokračující větvi prověřit koncert Visacího zámku na letní scéně PKOJF 30. 4. 1988 a další doložené koncerty Bon Pari.
+
+## Bon Pari – Junior klub Na Chmelnici 1984 (2026-12-05)
+
+- Z archivního programu Junior klubu Na Chmelnici v akademické práci byly ověřeny a založeny eventy **000564–000568**: Bon Pari 23. 3. 1984 v 19:30; Garáž + Bon Pari + A 64 dvakrát 8. 4. 1984 (15:00 a 19:00); Bon Pari dvakrát 27. 9. 1984 (18:00 a 20:00).
+- Všech pět akcí je vedeno v existujícím venue **000071 – Junior klub Na Chmelnici**. Dva koncerty v jeden den jsou oddělené eventy, protože program uvádí dva samostatné časové sloty a samostatnou návštěvnost.
+- Programová tabulka uvádí návštěvnost 230 (23. 3.), 214 a 230 (8. 4.), 159 a 170 (27. 9.). Tyto hodnoty jsou zachyceny v poznámkách eventů, nikoli domýšleny jako kapacita sálu.
+- Aktualizovány profily Bon Pari **000612**, Garáž **000548** a A 64 **000231** a jejich source dossiers. Index CZ 1984 a counters aktualizovány: band **667**, venue **168**, event **568**, tour **3**. Produkční import neproveden.
+
+### Další krok
+1. Pokračovat v koncertní chronologii Bon Pari z programů Na Chmelnici a dalších pražských klubů 1983–1986; nekopírovat koncerty, které už mají event.
+2. Prověřit koncert Visacího zámku na letní scéně PKOJF 30. 4. 1988 a přesnou identitu místa.
+3. U Třanovic rozlišit druhý ročník 1983 od eventu Sboru hudby 000288 a doplnit line-up 1985/1986 jen při dalším dokladu.
