@@ -2281,3 +2281,13 @@ Prověřit line-upy a přesnější data pro U Kaple (1988–1989), Na Hrádku v
 
 ### Další pokračování Chromkovy sítě
 Prověřit, zda existují další fotografie, nahrávky nebo dobové zprávy k U Kaple (1988–1989), určit přesnější lokaci a line-up. Zjistit, zda fotografie parníku s popiskem 1988 zachycují druhou samostatnou akci, nebo chybně datovaný záznam z eventu 000881. Poté pokračovat ve třech hranách od nových kapel Játro U a Alexej Pancerfaust bez opakování eventu 000884.
+
+
+## Samostatný parník – Dinovy narozeniny, září 1989 (2026-12-05)
+
+- Přidán event **000893 – Dinoovy narozeniny na parníku**, **polovina září 1989**. Účastník rozhovoru na Guerilla Records potvrzuje šest připravených skladeb a line-up **Orchestr Bissext 000197, Aku Aku 000868, Litinovej Pepa + Průmyslovej Plyn 000456 a Hally Belly 000892**.
+- Rozhovor neuvádí přesný den, město, řeku ani konkrétní loď; tyto údaje zůstávají prázdné. Event není slučován s Chromkovým parníkem 1987 (000881), s fotografickým popiskem parníku 1988 ani s punkovým parníkem 1985 (000878).
+- Counters: **band 919, venue 204, event 893, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Dohledat další svědectví nebo fotografické popisky k parníku 1988 a určit, zda jde o další samostatnou akci. U hospody U Kaple pokračovat v hledání přesné polohy, line-upů a jednotlivých termínů v letech 1988–1989. Neztotožňovat automaticky parníky z let 1987, 1988, 1989 a 1985.
