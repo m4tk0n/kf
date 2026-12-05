@@ -1,0 +1,38 @@
+{
+  "type": "band",
+  "title": "Olympic – historický profil a účast na festivalu 1967",
+  "url": "https://www.skupina-olympic.cz/o-olympiku",
+  "domain": "skupina-olympic.cz",
+  "reliability": "primary_and_institutional",
+  "note": "Oficiální historie skupiny potvrzuje vznik roku 1963 a rané sestavy; akademický přehled festivalu uvádí Olympic mezi finalisty 1. československého beat festivalu 20.–22. 12. 1967.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000732",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://theses.cz/id/9qthgq/____BP_Zahradnik_finalni_verze_DFP.pdf?lang=cs%3Bzpet%3D%2Fvyhledavani%2F%3Fsearch%3DMatous%2C+Miroslav%26start%3D6",
+      "note": "Akademická práce uvádí Olympic mezi finalisty festivalu 1967."
+    }
+  ]
+}
