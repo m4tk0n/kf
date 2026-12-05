@@ -2570,3 +2570,10 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - F.P.B. 000019 zůstává nevyřešené: plakát je uvádí v programu 1. 4., ale ČT Bigbít popisuje konec kapely v roce 1987 a nezávislý doklad skutečného vystoupení v roce 1988 nebyl nalezen.
 - Z důvodu chybějící denní datace zůstávají Majklův strýček a Už jsme doma v jednodenním eventu 000006 jako scheduled. Modrý tanky nejsou k eventu 000006 připojeny. Nebyla přidělena ID ani změněn lineup eventu.
 - Podrobnosti, zdroje a přesné limity důkazů: `rockfest-1988-tvrde-jadro.md`. Další krok: získat a přečíst Melodii 6/1988 (str. 10–11) a Profily Rockfestu 88; potom rekonstruovat program 2.–3. 4. 1988.
+
+## Rockfest 1988 – sobotní program a zpravodaj (2026-12-05)
+
+- Z plakátu na s. 175 publikace ÚSTR přepsán sobotní program 2. 4. 1988 ve čtyřech sálech: Rockový výběr ’88; Novoromantický podvečer; Jen pro ten dnešní den; Nic míň, než blues. Kompletní seznam účinkujících a limity datace jsou v `rockfest-1988-tvrde-jadro.md`.
+- Reprodukovaná strana plakátu obsahuje program pátku 1. 4. a soboty 2. 4., nikoli neděle 3. 4. Rozsah festivalu 1.–3. 4. je potvrzen, ale nedělní lineup zatím není znám.
+- Dohledána fotografie první strany Zpravodaje Rockfestu ’88. Studie Lucie Markové v MEMO 2019/2 navíc cituje konkrétní stránky zpravodaje: Milan Teplý s. 1, Krásné nové stroje s. 2, VZ s. 4, Tři sestry a Garuda s. 6, Petr Dvořák s. 10. Zpravodaj je odlišný od profilové publikace `profilyRF088.pdf`.
+- Žádné entity ani vazby nebyly založeny; bez nových ID, změny indexů a čítačů. Další krok: získat úplný Zpravodaj a ověřit nedělní program 3. 4.; poté rozlišit punkové/alternativní kapely sobotních scén od širšího festivalového programu.
