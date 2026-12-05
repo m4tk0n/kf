@@ -1,10 +1,10 @@
 {
   "type": "band",
   "title": "Bloodline – profil a historické vazby",
-  "url": "https://www.concertarchives.org/venues/klub-u-zoufalcu",
-  "domain": "www.concertarchives.org",
-  "reliability": "secondary",
-  "note": "Concert Archives a DIY archiv potvrzují koncert Bloodline v Praze 30. 6. 1993; samostatnou identitu kapely se zatím nepodařilo rozlišit.",
+  "url": "https://90svortnvis.wordpress.com/tag/vort-n-vis/page/11/",
+  "domain": "90svortnvis.wordpress.com",
+  "reliability": "historical_archive_and_first_person_band_member_testimony",
+  "note": "Archiv Vort’n Vis identifikuje Bloodline jako hardcoreovou skupinu z oblasti St. Paul/Minneapolis v Minnesotě, popisuje sestavy, diskografii a evropské turné roku 1993. Erik Funk a Mike Paradise v přímých vzpomínkách potvrzují účast na turné a rozpad kapely po návratu. Pražský koncert s Transcend a Outface 30. 6. 1993 je doložen samostatným archivem koncertů a DIY archivem.",
   "links": [
     {
       "entity_type": "band",
@@ -15,8 +15,22 @@
         "city",
         "formed_year",
         "genres",
-        "description"
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000405",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
       ]
     }
+  ],
+  "negative_findings": [
+    "Přesný rok založení není v použitých pramenech uveden.",
+    "Sestava evropského turné 1993 se lišila od dřívější sestavy; Erik Funk a Mike Paradise výslovně rozlišují oba hráče jménem Erik."
   ]
 }
