@@ -1006,3 +1006,12 @@ Counters po této dávce: band **730**, venue **171**, event **579**, tour **3**
 - Základní pramen: ČT Bigbít, „1. Československý Beat Festival (1967)“, úplný program po dnech a blocích: https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/ .
 
 Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
+
+
+## Punkce Blatná 1990 a počátky Z ničeho nic (2026-12-05)
+
+- Založen event **000582 – Punkce 1990**, přibližně srpen 1990, Sokolovna Blatná 000175. Částečný lineup podle vzpomínky Honzy Rause zahrnuje Z ničeho nic, Šišatý kolo, Ztracený Existence, Plexis, Stres, Svobodný slovo, S.P.S., Telex, Zelení Kanibalové a Kritická Situace.
+- Založen event **000583 – první koncert Z ničeho nic**, 4. 5. 1990, Sokolovna Strakonice 000176, společně s blatenským Faustem 000761. Doplněny také akce Stop vivisekci (000584), koncert proti válkám v Iráku a Jugoslávii (000585; bez doložené lokalizace) a podzemní akce Hradiště Písek 1989 (000586; bez známého lineupu).
+- Přidány profily Ztracený Existence 000759, Šišatý kolo 000760 a Faust (Blatná) 000761; profil Z ničeho nic 000100 rozšířen o počátky, první koncert a demo Bahno.
+- S.P.S. bylo deduplikováno: údaje z profilu 000389 sloučeny do kanonického 000001, event 000386 přepojen a duplicitní soubor i indexový záznam odstraněny. ID 000389 se znovu nepoužije.
+- Aktuální auditní counters: band **761**, venue **176**, event **586**, tour **3**. Produkční import neproveden.
