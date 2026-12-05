@@ -1588,3 +1588,20 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
 3. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nasrot.cz/tisk/recenze-koncertu-10-let-nasrot-v-roxy-%28listopad-1998/s30n104.aspx .
+
+
+### Našrot 1998 – prosinec (eventy 000670–000674)
+- **Liberec, prosinec 1998 – event 000670:** samostatný koncert Našrotu; primární chronologie uvádí velmi nízkou návštěvnost. Přesný den a venue nejsou doloženy.
+- **Žďár nad Sázavou, prosinec 1998 – event 000671:** Našrot + místní skupina Kalisto. Identita Kalisto zatím není nezávisle ověřena; bez dalšího zdroje jí nebyl přidělen band ID. Přesný den a venue nejsou doloženy.
+- **Jihlava, prosinec 1998 – event 000672:** samostatný koncert Našrotu, v primární chronologii hodnocený jako jeden z nejlépe odehraných za poslední půlrok. Přesný den a venue nejsou doloženy.
+- **Uherské Hradiště, prosinec 1998 – event 000673:** koncert popsaný jako „bitva na Moravském poli“. Přesný den, venue a další účinkující nejsou doloženi.
+- **Havlíčkův Brod–Garáž, prosinec 1998 – event 000674:** přibližně 500 návštěvníků; Našrot + Zima (neidentifikovaná) + -123min **000835** + Perpetuum Debile **000821**. Název Garáž je zatím pouze `venue_name`; adresa a přesný den nejsou doloženy.
+- Aktualizovány profily Našrot **000207**, -123min **000835**, Perpetuum Debile **000821**, source dossier Našrot, pět event source dossiers a index CZ/1998. Žádné nové band ID ani venue nebylo přiděleno. Counters: band **835**, venue **185**, event **674**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Leden 1999: Našrot podle primární chronologie nemá doložené koncerty; pracuje na novém materiálu. Nezakládat event bez dalšího pramene.
+2. Únor–březen 1999: ověřit, zda se konaly koncerty; kapela měla personální a zkušební pauzu.
+3. Duben 1999: koncert v Roztěži u Kutné Hory s X-Raid, P.S.P. a The Happy Pischcots; dohledat datum, venue a profily nových kapel.
+4. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
