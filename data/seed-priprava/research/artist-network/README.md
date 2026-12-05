@@ -2630,3 +2630,9 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Založen event 000016 (1988-03-10) a úplné profily band 000026 Kritická situace, 000027 Suicidal Commando a 000028 P.S. Konkrétní kolej není identifikována, proto venue_id=null.
 - Indexy K/P/S a CZ 1988 aktualizovány; counters/status nyní 28 kapel, 8 míst, 16 akcí, 0 turné.
 - Podrobnosti, sestavy, diskografie a zdroje: `suchdol-hardcore-1988.md`. Žádné nové venue ID; produkční import neproveden.
+
+## Suicidal Commando – koncertní premiéra 31. 7. 1987 (2026-12-05)
+
+- Historie na Disorderbrain cituje fanzin Attack č. 2 a datuje první koncert Suicidal Commando na 31. 7. 1987 v Jahodnici.
+- Založen event 000017 s přesným datem, městem Praha a popisným místem „Jahodnice (konkrétní prostor nezjištěn)“. Propojeno pouze Suicidal Commando 000027; další účinkující ani budova nejsou doloženi.
+- Index CZ 1987 a counters/status aktualizovány na 17 akcí. Scan Attack č. 2 zůstává k dohledání; podrobnosti v `suchdol-hardcore-1988.md`.
