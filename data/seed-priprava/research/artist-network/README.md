@@ -2267,3 +2267,17 @@ Navázat na poslední Chromkovu větev: dohledat samostatné line-upy a přesně
 
 ### Další pokračování
 Prověřit line-upy a přesnější data pro U Kaple (1988–1989), Na Hrádku v Praze a Dubčany. Ověřit, zda „U Potkana“ v Musicbase je pouze překlep, a hledat další koncertní vazby Játro U a Alexeje Pancerfausta.
+
+
+## Chromkova síť – Dubčany, U Potoka, Na Pile a U Kaple (2026-12-05)
+
+- Event **000882 – tajný koncert Jaroslava Chromka v Dubčanech**, rok 1986. Přesný den, konkrétní prostor a účinkující nejsou doloženi; venue_id zůstává null.
+- Event **000883 – tajná akce v hospodě U Potoka**, Mariánské údolí u Hluboček, rok 1987, venue **000203**. Musicbase používá variantu „U Potkana“, pravděpodobně překlep; přesný den a účinkující nejsou doloženi.
+- Event **000884 – koncert v hospodě Na Pile**, Olomouc, rok 1988, venue **000202**. Line-up: Moderní doba **000562**, Játro U **000918** a Alexej Pancerfaust **000919**. Paměť národa a práce Lukáše Haberlanda potvrzují koncert Alexeje Pancerfausta; Musicbase uvádí všechny tři účinkující. Přesný den není znám.
+- Založeny profily **000918 Játro U** a **000919 Alexej Pancerfaust**; sestavy, původ a další koncertní historie zůstávají neznámé.
+- Založeno venue **000204 – Hospoda U Kaple**, Olomouc, pro Chromkovy akce v letech 1988–1989. Přesná adresa a jednotlivé termíny nejsou doloženy. Není slučována s U Kapličky v Řepčíně (000200).
+- Fotografie koncertů na parníku v roce 1988 zůstávají nevyřešené; nejsou sloučeny s eventem **000881** (1987) ani s punkovým parníkem **000878** (1985).
+- Counters po auditu: **band 919, venue 204, event 892, tour 7**. Produkční import neproveden.
+
+### Další pokračování Chromkovy sítě
+Prověřit, zda existují další fotografie, nahrávky nebo dobové zprávy k U Kaple (1988–1989), určit přesnější lokaci a line-up. Zjistit, zda fotografie parníku s popiskem 1988 zachycují druhou samostatnou akci, nebo chybně datovaný záznam z eventu 000881. Poté pokračovat ve třech hranách od nových kapel Játro U a Alexej Pancerfaust bez opakování eventu 000884.
