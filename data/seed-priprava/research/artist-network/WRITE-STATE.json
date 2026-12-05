@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "antirockfest-86-kamenec-1986-20261205-27",
     "prepared_at": "2026-12-05T14:26:00+01:00",
@@ -70,116 +70,107 @@
       "update_band_venue_event_indexes": true,
       "reserve_counters": true,
       "validate_all_json_and_links": true,
-      "update_status_last": false,
+      "update_status_last": true,
       "final_read_back": true,
-      "final_commit": false
+      "final_commit": true
     },
-    "notes": "Entity, event, profile and index writes are complete and read back. Research documents updated; status.json remains final data-file write. Production import=false.",
-    "validation": "Read-back passed: Orchestr Bissext 000054 and MCH Band 000055, venue 000011, event 000024, expanded event 000021, and updated profiles 000031/000036/000043/000048/000053 parse correctly. Event 000024 has five band links plus Otakar Veverka as a person; event 000021 has five unique band links and no invented venue/date. Indexes M/O, CZ venue, and CZ 1986 event contain new paths once. Active Git tree 55 bands, 11 venues, 24 events, 0 tours; no duplicate IDs within types. Counters 55/11/24/0. Status remains 53/10/23/0 and is pending as final data-file write. Production import=false."
+    "notes": "Transaction complete. Status.json was the last data-file write. All entity, event, index, counter, status and research-document writes have been read back. No production import.",
+    "validation": "Final read-back passed after status.json was written last. Orchestr Bissext 000054 and MCH Band 000055, venue 000011, event 000024, expanded event 000021 and updated profiles 000031/000036/000043/000048/000053 parse correctly. Event 000024 has five band links plus Otakar Veverka as a person; event 000021 has five unique band links and no invented day or venue. Indexes M/O, CZ venue and CZ 1986 event contain new paths once. Active Git tree: 55 bands, 11 venues, 24 events, 0 tours; no duplicate IDs within types. Counters and status both 55/11/24/0. Work log contains steps 42–46; checkpoint, dossier and repair log read back. Production import=false.",
+    "completed_at": "2026-12-05T14:26:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "roman-moravec-obedne-1986-active-network-20261205-26",
-    "completed_at": "2026-12-05T14:11:10+01:00",
+    "transaction_id": "antirockfest-86-kamenec-1986-20261205-27",
+    "completed_at": "2026-12-05T14:26:00+01:00",
     "entity_ids": [
-      "000048",
-      "000049",
-      "000050",
-      "000051",
-      "000052",
-      "000053",
-      "000023"
+      "000054",
+      "000055",
+      "000011",
+      "000024",
+      "000021"
     ],
     "files": [
       {
+        "path": "json/band/cz/o/000054_orchestr-bissext.json",
+        "blob_sha": "c789ef36d4db57f4a98cb132e0387781e6e4b000"
+      },
+      {
+        "path": "json/band/cz/m/000055_mch-band.json",
+        "blob_sha": "2c65fb5aab0e25e7d0bca6f7c3c730f0e34316d0"
+      },
+      {
+        "path": "json/venue/cz/000011_statek-janka-soldana.json",
+        "blob_sha": "500b0d631cc006f617969741506108c2f418f67b"
+      },
+      {
+        "path": "json/event/cz/1986/xx/1986-xx-xx_000024_antirockfest-86.json",
+        "blob_sha": "3f8f584d90f158c764049a292d20c35bf4f69df0"
+      },
+      {
+        "path": "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
+        "blob_sha": "d7bce0e0859b0409a1c34deaec4b0e1bf5639679"
+      },
+      {
+        "path": "json/band/cz/h/000031_hudebni-hluch.json",
+        "blob_sha": "19ed531e111706c3949044a705bd9e36916e2cda"
+      },
+      {
+        "path": "json/band/cz/k/000036_krecovy-zily.json",
+        "blob_sha": "3476fbfb262d1026341bf9e56e87bbc387f5307c"
+      },
+      {
+        "path": "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
+        "blob_sha": "abdb00f213ffd339a95fa36acefc831ffe752d13"
+      },
+      {
         "path": "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
-        "blob_sha": "6bea031d3afcf7f2e6a4b8fd97c7301943fd2684"
-      },
-      {
-        "path": "json/band/cz/a/000049_absolutni-bezedno.json",
-        "blob_sha": "f7260051b7905aa33e6ace7b2b9b58d2ab1238dc"
-      },
-      {
-        "path": "json/band/cz/e/000050_elektricka-svine.json",
-        "blob_sha": "860c71f5247b98de505c20dee96a488fff5da04d"
-      },
-      {
-        "path": "json/band/cz/z/000051_zlinska-dlazba.json",
-        "blob_sha": "df9f2391f0c799846e5307ccccaad24434b996d7"
-      },
-      {
-        "path": "json/band/cz/o/000052_otres-roznov.json",
-        "blob_sha": "dafac41a722cb47842b7e2340c5288cd51c710e6"
+        "blob_sha": "aa4b388aa7f6306ff3131486f3cf1cd0ff6e3909"
       },
       {
         "path": "json/band/cz/h/000053_hally-belly.json",
-        "blob_sha": "e4beeca9af54dbd2174f2cdbdda835d6ed90a740"
+        "blob_sha": "811aeab63b6d83c565eaa272b18af98362f733cf"
       },
       {
-        "path": "json/event/cz/1986/11/1986-11-08_000023_svatba-romana-moravce.json",
-        "blob_sha": "d38d14b930dd10ee258884d169125a28fb36b8df"
-      },
-      {
-        "path": "json/band/cz/b/000039_brix-bar-band.json",
-        "blob_sha": "a6c2a4e9789e715b5651d9f6fc64c4462fbe3e49"
-      },
-      {
-        "path": "json/index/indexb_cz_a.json",
-        "blob_sha": "1c6af2d4f44fc851622815e28a10744a1ca5ad9e"
-      },
-      {
-        "path": "json/index/indexb_cz_e.json",
-        "blob_sha": "dc97252fe58c5a9a0a916a43ca605b584826884a"
-      },
-      {
-        "path": "json/index/indexb_cz_h.json",
-        "blob_sha": "80a2754f0d013a85d8d90d33398f9c0b32b501cd"
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "caa72835b1b806eb9be77730b218e6f8cd9ba630"
       },
       {
         "path": "json/index/indexb_cz_o.json",
-        "blob_sha": "ae05958639506d9a374311dcfa3c99ba4bff2b6a"
+        "blob_sha": "c4cd05ae74370e49abde469b6f01503b74744897"
       },
       {
-        "path": "json/index/indexb_cz_s.json",
-        "blob_sha": "51645d9f914b550b2caa47237457f36033c5b0f2"
-      },
-      {
-        "path": "json/index/indexb_cz_z.json",
-        "blob_sha": "c3cafc92576c3034df1b58d39cf9d837d21c5559"
+        "path": "json/index/indexv_cz.json",
+        "blob_sha": "ea01b1897c9eea31c1b83c037deff290ad7d7d50"
       },
       {
         "path": "json/index/indexe_cz_1986.json",
-        "blob_sha": "81e093e45e821d467441c266450f76bb365c86ad"
+        "blob_sha": "e141eeddb1c925cf7a16f214d26878ef17e51441"
       },
       {
         "path": "counters.json",
-        "blob_sha": "cd852dd09aa62460a26eeed594eadd81681879ae"
+        "blob_sha": "00991d2e69ad0369a04ee72b2b4eaaa284c98c34"
       },
       {
         "path": "status.json",
-        "blob_sha": "f148d5a8b20185660e1e46cbea363517fbf993d7"
+        "blob_sha": "541b095de3c782c3e6c088f2500bdeb84b572c34"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "1dbde7495c291b503540729dc51ba75e9666c890"
+        "blob_sha": "ea3d3dab2042af201929cadd146d3a8c40e1bf0a"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "e05315d77519adf2c5fe487e0e3d936e173ebb47"
+        "blob_sha": "384376f468f268961674850285ef8aa565240f20"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "2d23c692a1ca2b08221f30ffcdefb017fe302a2e"
-      },
-      {
-        "path": "research/artist-network/abs-akr36-1539-obedne-1986.md",
-        "blob_sha": "5293e18d84f5757781a0cc9da3ec12c337fab94d"
+        "blob_sha": "560adcd58bc0e2a02aa157c0075f15adc2bf59ea"
       },
       {
         "path": "research/artist-network/nasrot-predecessors-full-band-documentation.md",
-        "blob_sha": "206f99599c45c1251a5db3c302620d362d79bbde"
+        "blob_sha": "8e51502a2347e4a0aa11d510964536bd9f6575d3"
       }
     ],
-    "validation": "All transaction files read back; 53/10/23/0 counts and counters/status agree; no duplicate active IDs; indexes and event links valid; status written last; production import=false."
+    "validation": "All transaction files read back; 55/11/24/0 counts and counters/status agree; no duplicate active IDs; indexes and event links valid; status written last; production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
