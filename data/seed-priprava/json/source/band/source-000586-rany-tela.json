@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2736-rany-tela/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional",
-  "note": "ČT Bigbít dokumentuje pražskou skupinu Rány těla, její původní název Rány z těla a personální vývoj. Voknoviny 11/1988 potvrzují vystoupení 30. 9. 1988 na parníku Vltava.",
+  "note": "ČT Bigbít dokumentuje pražskou skupinu Rány těla, její původní název Rány z těla a personální vývoj. Voknoviny 11/1988 potvrzují vystoupení 30. 9. 1988 na parníku Vltava. Retrospektiva pořadatelů JAM’26 výslovně potvrzuje účast Rán těla na festivalu JAM ’96 v Praze 20.–21. 6. 1996; přesný den a povaha obnovení kapely nejsou doloženy.",
   "links": [
     {
       "entity_type": "band",
@@ -27,6 +27,20 @@
         "venue_id",
         "lineup"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000591",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "lineup"
+      ]
     }
+  ],
+  "negative_findings": [
+    "ČT Bigbít vymezuje původní etapu skupiny do roku 1989; pozdější účast na JAM ’96 je doložena, ale její povaha (jednorázové obnovení či pokračování) není známa."
   ]
 }
