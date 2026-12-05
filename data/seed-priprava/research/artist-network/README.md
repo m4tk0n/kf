@@ -1787,3 +1787,12 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.tot
 3. Poté zpracovat 1991–1995 včetně zahraničních výjezdů, klubů, festivalů, alb a 4 Maniacs Tour; již zapsané roky 1996–2000 neopakovat.
 
 Zdroje: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://plexis.ic.cz/koncerty.htm ; https://wanastowivjecy.cz/historie/ ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/ ; https://www.nasrot.cz/tisk/nasrot-o-bubenika-nasrotu-mela-zajem-i-legendarni-skotska-hcpunk-kapela-the-exploited-rozhovor-pro-havlickobrodsky-denik-vysocina-kveten-2016/s31n254.aspx .
+
+
+### Našrot 1989 – doplnění koncertní sítě
+
+- **Event 000713 – Chotěnice, květen 1989:** potvrzen koncert Našrotu a existence videozáznamu. Propojeni Odstup 000681, Oscar Band 000186, Záře 000232 a Kmitací Adaptér 000029. Elektrická svině je uvedena v primární chronologii, ale její samostatná identita zůstává otevřená.
+- **Event 000714 – Kolence, říjen 1989:** potvrzena undergroundová akce s Našrot a Zpupným potomkem 000227. Veselí potápěči, Urnový háj a Atomová mihule jsou zachováni pouze jako nevyřešené názvy z pramene.
+- **Event 000715 – Hotel Tichý, Praha, říjen 1989:** založen druhý koncert Našrotu na stejném místě. Možný line-up z oficiálního zdroje není potvrzen, proto zůstává připojen pouze Našrot.
+- Punkeden 6. 10. 1989 je již v eventu 000411 a nebyl opakován. Mokrovousy u Dohalic zůstávají pouze přibližnou lokalizační stopou, nikoli novým eventem.
+- Counters: band **864**, venue **193**, event **715**, tour **5**. Produkční import neproveden.
