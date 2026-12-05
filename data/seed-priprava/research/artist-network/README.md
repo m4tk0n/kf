@@ -2656,3 +2656,14 @@ Prověřit další koncerty Nátěrové hmoty ve východních Čechách, zejmén
 - Založen event 000020 s datem 1988-05-xx; Nátěrová hmota 000029 je propojena jako performed. Venue_id=null, protože přesný prostor není doložen.
 - Zdroj uvádí také Našrot, Kmitací Adaptér, Záři, Hudební Hluch, Naše Žití Visí na Vlásku a zkušební set Gumového Knedlíku; Křečové žíly se měly objevit, ale nepřijely. Tyto identity zatím zůstávají v lineup_note bez band_id, dokud nebudou ověřeny a doplněny profily.
 - Index CZ 1988 a counters/status aktualizovány na 20 akcí. Podrobnosti: `naterova-hmota-domecek-1986.md`.
+
+## Hrádek 1988 – pětihopová síť a další účinkující (2026-12-05)
+
+- Rozšířena rešerše eventu 000020 přes pět a více ověřených vazeb: Nátěrová hmota → akce; akce → Našrot (první koncert), Gumovej Knedlík (zkušební set s Jouzou), Kmitací Adaptér/N.V.Ú. (jedna identita v přejmenování) a Záře (Hrádek č. 3, květen 1988). Další dva účinkující potvrzení primárním seznamem jsou Hudební hluch a Naše žití visí na vlásku.
+- Křečový žíly jsou pouze plánovaná účast; Našrotův archiv uvádí, že nedorazily. Nejsou vedeny jako účinkující.
+- ČT Bigbít nezávisle podporuje Hrádek u Nechanic a květnovou dataci u Našrotu, Záře a N.V.Ú. Našrotův primární archiv používá variantu Hrádek u Hořic. Obě varianty zůstávají v dokumentaci, dokud nebude ověřeno, zda jde o stejnou lokalizaci; přesný sál/objekt není znám.
+- Detailní síť, profily k doplnění, jazykové hledání a ABS dotazy jsou v `naterova-hmota-hradek-1988-network.md`. Přímé fulltextové dotazy v eBadatelně a individuální ABS rešerše šesti nových kapel zůstávají otevřené; webové vyhledávání omezené na ebadatelna.cz není považováno za negativní archivní výsledek.
+- Zatím žádná nová kapela ani venue ID; aktivní event 000020 má jedinou strukturovanou kapelní vazbu na existující profil 000029. Ostatní potvrzené účinkující zůstávají v lineup_note do ověření identit a dokončení archivní rešerše.
+
+### Další přesné pokračování
+Provést samostatné ABS/eBadatelna dotazy pro Našrot, Gumovej Knedlík, Kmitací Adaptér/N.V.Ú., Záře, Hudební hluch a Naše žití visí na vlásku (včetně doložených variant názvů a osob). Poté vytvořit úplné či poctivě označené částečné profily a doplnit event 000020 o všechny potvrzené structured lineup vazby. Zachovat rozdíl mezi Kmitacím Adaptérem a N.V.Ú. jako dvěma názvovými fázemi jedné kapely, Křečový žíly neuvádět jako performed a nepřidělovat venue bez přesného objektu.
