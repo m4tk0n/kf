@@ -974,3 +974,12 @@ Counters po této dávce: band **730**, venue **171**, event **579**, tour **3**
 - Nové primární a akademické zdroje uzavřely dřívější rozpor: festival proběhl **20.–22. 12. 1967** v Lucerně. Oficiální historie Synkopy 61 uvádí jejich účast 20. a 22. 12.; Petr Směja to potvrzuje v rozhovoru pro Rádio Beat; akademické práce uvádějí stejný rozsah. Anna Vlčková uvádí vystoupení Sinners 21. 12. Muzikusův údaj 20.–22. 11. je v rozporu s těmito zdroji a je považován za chybný měsíc.
 - Event 000579 byl přejmenován na `1967-12-20_000579_1-ceskoslovensky-beat-festival.json`, datum změněno na 20.–22. 12. 1967, index a source dossier aktualizovány. Založen profil Synkopy 61 **000731**, vlastní source dossier a index; event line-up nyní obsahuje Sinners 000707 a Synkopy 61 000731. Úplný line-up 28 kapel zatím není doplněn.
 - Counters po této dávce: band **731**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
+
+
+## Písek 1981–1990 – OTAVA, PUNK a síť míst (2026-12-05)
+
+- Vytvořena poznámka otava-pisek-1982-extrakt-bompari.md podle bakalářské práce Martiny Schwubové (2010), včetně pramenné kritiky a rozlišení spisu OTAVA (vojenská kontrarozvědka) od signálního svazku PUNK (KS SNB České Budějovice).
+- Doplněny profily **E!E 000032**, **Bon Pari 000612**, **Zastávka Mileč 000611**, **Telex 000124** a **Parkán 000702**; doplněn **Extrakt 000731** a jeho předchůdce **Rotor (Strakonice) 000736**. U Honzy Tyla je zachován rozpor v dataci odchodu z Park X a založení Extraktu (1981 vs. 1982).
+- Založena místa **Zlatá Studánka 000172** (punkový azyl 1987–1990), **Restaurace Družba 000173** (společenský a punkový uzel) a **Hospoda U Čepřů / U Lva 000174** (fotograficky doložené hudební místo). U restaurace Studánka z roku 1983 zůstává otevřeno, zda jde o stejný podnik jako Zlatá Studánka.
+- Zapsány vazby návštěvníků na dvě zábavy Extraktu ve druhé polovině 1982; přesná data a venue nejsou doloženy, proto nevznikly konkrétní eventy. Domácí koncerty Zastávky Mileč zůstávají bez přesných dat a adres.
+- Aktuální auditní counters po souběžném rozšíření sítě: band **755**, venue **174**, event **581**, tour **3**. Produkční import neproveden.
