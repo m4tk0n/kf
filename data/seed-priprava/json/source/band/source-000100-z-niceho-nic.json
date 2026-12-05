@@ -1,0 +1,95 @@
+{
+  "type": "band",
+  "title": "Z ničeho nic – počátky, první koncert a Punkce 1990",
+  "url": "https://www.punk.cz/index.asp?menu=623&record=17697",
+  "domain": "punk.cz",
+  "reliability": "primary_oral_history",
+  "note": "Rozhovor s Honzou Rausem a Martinem Walterem (2015) uvádí založení Z ničeho nic v září 1989, první koncert 4. 5. 1990 ve Sokolovně Strakonice s blatenským Faustem, demo Bahno (1991), Punkci v Sokolovně Blatná přibližně v srpnu 1990, akci Stop vivisekci ve Strakonicích v září 1990 a koncert proti válkám v Iráku a Jugoslávii v roce 1991. U Punkce je uveden částečný lineup; u pozdějších akcí chybí přesný den a venue.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000100",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000582",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000583",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000584",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000585",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000761",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000175",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000176",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den Punkce v srpnu 1990 není znám; lineup je jen částečný.",
+    "U akce Stop vivisekci chybí přesný den a venue.",
+    "U koncertu proti válkám v roce 1991 chybí datum, město i venue."
+  ]
+}
