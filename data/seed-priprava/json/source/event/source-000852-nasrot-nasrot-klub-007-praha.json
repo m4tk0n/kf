@@ -1,0 +1,27 @@
+{
+  "type": "event",
+  "title": "Koncert Našrotu – 1992-04-xx",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Dubnový koncert Našrotu v pražském klubu 007. Oficiální chronologie se ptá, zda šlo o první společné vystoupení s Gnu; tato možnost není potvrzena a Gnu proto není připojeno k line-upu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000852",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
