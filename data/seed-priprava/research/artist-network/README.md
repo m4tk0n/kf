@@ -2561,3 +2561,12 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Counters a status souhlasí: band 25 / venue 8 / event 14 / tour 0. Nebyla nalezena kolize ID v aktivním katalogu.
 - Opraven auditní stav: WRITE-STATE chybně zůstával `prepared` s checklistem false, přestože změny byly uloženy. Po read-backu všech položek byl stav transakce Rockový kolotoč uzavřen jako `committed`. Produkční import neproveden.
 - Rozsah auditu: kompletní inventura ID a počtů aktivních souborů; kontrola všech ročních event indexů a obou venue indexů; detailní kontrola poslední transakce a jejích tří band vazeb. Nejde o tvrzení, že byly ručně znovu ověřeny všechny historické zdrojové skutečnosti každé entity.
+
+## Rockfest 1988 – festivalová účast bez přesného dne (2026-12-05)
+
+- iDNES zveřejnil fotografii ze sbírky Popmusea s popiskem „Majklův strýček (Michael’s Uncle) na Rockfestu 1988“. Festivalová účast kapely 000020 je tím potvrzena, ale fotografie neurčuje den ani scénu.
+- ČT Bigbít u Už jsme doma 000022 uvádí dochované videozáběry z Rockfestu 1988; potvrzuje festivalový audiovizuální materiál, nikoli konkrétní den nebo scénu.
+- ČT Bigbít u Modrých tanků 000024 popisuje dvě vystoupení v dubnu 1988 v rámci Tvrdého jádra. První bylo zkráceno poruchou aparatury, druhé bylo úspěšnější. Přesné dny nejsou uvedeny.
+- F.P.B. 000019 zůstává nevyřešené: plakát je uvádí v programu 1. 4., ale ČT Bigbít popisuje konec kapely v roce 1987 a nezávislý doklad skutečného vystoupení v roce 1988 nebyl nalezen.
+- Z důvodu chybějící denní datace zůstávají Majklův strýček a Už jsme doma v jednodenním eventu 000006 jako scheduled. Modrý tanky nejsou k eventu 000006 připojeny. Nebyla přidělena ID ani změněn lineup eventu.
+- Podrobnosti, zdroje a přesné limity důkazů: `rockfest-1988-tvrde-jadro.md`. Další krok: získat a přečíst Melodii 6/1988 (str. 10–11) a Profily Rockfestu 88; potom rekonstruovat program 2.–3. 4. 1988.
