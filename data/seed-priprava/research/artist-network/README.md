@@ -1215,3 +1215,20 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 2. Rozřešit Waltari v U Zoufalců (leden/28. 2./5. 7. 1993) a druhý záznam Chumbawamby 2. 5. 1993.
 3. Prověřit další koncerty The Offspring a NOFX v ČR do konce roku 1999, ale neexpandovat jejich zahraniční turné.
 4. Prověřit identitu Bloodline 000434 a Transcend 000435 z eventu 000405; názvy jsou nejednoznačné.
+
+
+## Waltari a Support Lesbiens – U Zoufalců po Vánocích 1992 (2026-12-05)
+
+- Nový přímý pramen: rozhovor Hynka Tomana a Kryštofa Michala pro Novinky z 16. 9. 2005. Toman uvádí, že Support Lesbiens vystoupili v U Zoufalců hned po Vánocích a Waltari hráli ve stejném klubu **dva dny před nimi**.
+- Tato podrobnější vzpomínka posouvá první pražské vystoupení Waltari do **prosince 1992**, nikoli do ledna 1993, jak uvádí pozdější rozhovor z roku 2014. Přesný den zůstává neznámý; oba koncerty jsou proto vedeny s měsíční přesností.
+- Založen event **000601 – Waltari**, prosinec 1992, U Zoufalců 000116. Profil Waltari **000780** a source dossier doplněny.
+- Založen profil **Support Lesbiens 000795** (Praha, od 1992, raný crossover/alternative rock s doloženým punkovým charakterem), source dossier a index CZ/S. Založen samostatný event **000602 – Support Lesbiens**, prosinec 1992, U Zoufalců 000116. Nejde o jejich debut: první koncert kapely proběhl v Roxy; U Zoufalců šlo o rané další vystoupení.
+- Dvě možné pozdější návštěvy Waltari zůstávají oddělené a nevyřešené: setlist.fm uvádí **28. 2. 1993** v rámci turné Torcha! (okolní německé termíny 25. 2. a 1. 3. podporují časové zasazení), Concert Archives uvádí **5. 7. 1993**. Bez dalšího nezávislého pramene nebyl pro žádné z těchto dat vytvořen další event.
+- Aktualizovány profily, source dossiers, indexy CZ/S a CZ 1992, venue 000116, counters a status. Nové hodnoty: band **795**, venue **178**, event **602**, tour **3**. Produkční import neproveden.
+- Zdroje: https://www.novinky.cz/clanek/kultura/support-lesbiens-byli-jsme-takovi-mladi-pankaci-40105876 ; https://www.novinky.cz/clanek/kultura/support-lesbiens-a-waltari-vyrazi-na-spolecne-turne-251067 ; https://www.setlist.fm/setlist/waltari/1993/u-zoufalc-prague-czechia-3bd26854.html ; https://www.hudebniknihovna.cz/support-lesbiens.html ; https://www.czechmusic.net/band.php?id=188-Support-Lesbiens ; https://musicbrainz.org/artist/fb7d0ce6-e8aa-489b-8e10-ec0ead1d48fe .
+
+### Další přesné pokračování
+1. Rozlišit možné další koncerty Waltari 28. 2. a 5. 7. 1993; nehledat znovu prosincovou první návštěvu.
+2. Chumbawamba 2. 5. 1993: hledat nezávislé svědectví nebo dobový program; dosavadní přímé potvrzení se týká pouze 1. 5.
+3. Identifikovat Bloodline 000434 a Transcend 000435 přes dobový německý turné rozpis TRUST 40/1993 a další prameny; ověřit, zda jde o stejné americké kapely z evropského turné.
+4. Pokračovat koncertní historií Slut 1997–2000 a návazností na Mud Pies a OTK; nepřekračovat datum 31. 12. 2000.
