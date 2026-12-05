@@ -1,0 +1,43 @@
+{
+  "type": "venue",
+  "title": "Kulturní dům Čepřovice – historie sálu a zábava Parkánu 1984",
+  "url": "https://www.ceprovice.cz/obec/kulturni-dum-ceprovice/historie-kulturniho-domu/",
+  "domain": "ceprovice.cz",
+  "reliability": "primary",
+  "note": "Oficiální historie obce uvádí zahájení stavby sálu 15. 2. 1974, slavnostní kolaudaci 7. 2. 1975, plochu 450 m² a každoroční provoz tanečních zábav. Dne 29. 9. 1984 zde podle vlastní historie Parkánu a nezávislého článku ČT Bigbít proběhla taneční zábava Parkánu, při níž zasáhla VB. ČT výslovně upozorňuje, že šlo o zábavu, nikoli koncert. Přesná uliční adresa sálu není na obecním webu uvedena; záznam používá název objektu a obec bez vymyšleného čísla popisného.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000171",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000702",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesné číslo popisné kulturního domu není v použitých oficiálních podkladech uvedeno; adresa proto zůstává na úrovni názvu objektu a obce."
+  ]
+}
