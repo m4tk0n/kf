@@ -21,6 +21,10 @@
     {
       "url": "https://www.tyzden.sk/rozhovory/103364/odomykame-lubos-dzurik--korene-alternativnej-hudby-aj-koliky-pre-pohodu/",
       "note": "Přímé svědectví: koncert CHVM, Bez ladu a skladu a E dne 17. 3. 1986 v Mladé Gardě."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Oficiální koncertní archiv Zóny A dokládá koncert 23. 4. 1988 s hosty Tři sestry, Visací zámek a Masomlejn."
     }
   ],
   "links": [
@@ -52,6 +56,15 @@
         "title",
         "date",
         "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000559",
+      "fields": [
+        "title",
+        "date",
         "lineup"
       ]
     }
