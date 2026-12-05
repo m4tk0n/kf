@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "title": "Roxy Praha – historie a identifikace místa",
+  "url": "https://roxy.cz/presentation",
+  "domain": "roxy.cz",
+  "reliability": "primary_and_contemporary_secondary",
+  "note": "Oficiální web Roxy uvádí otevření klubu v roce 1992 a adresu Dlouhá 33. Dobová retrospektiva MF DNES z června 2001 potvrzuje, že Linhartova nadace získala prostory v Dlouhé ulici a klub otevřela v roce 1992. Primární archiv Našrotu potvrzuje použití místa pro Lůzr párty v lednu 1997.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000182",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000628",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den Lůzr párty v lednu 1997 není uveden."
+  ]
+}
