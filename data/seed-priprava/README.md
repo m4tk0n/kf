@@ -28,6 +28,29 @@ This directory contains the staging catalogue for K&F seed research. It is not p
 - Use `null` or an explicit uncertainty note for unknown values. Never manufacture dates, venues, billing order, membership or genre.
 - Historical band rule (user instruction): record every identifiable band encountered in relevant research sources for activity through 31 December 1990, regardless of genre and even when no direct Czech/Slovak event edge has yet been established. Preserve its documented genre and history; do not invent event or performer links. Keep venue/event creation evidence-based. For post-1990 discoveries, retain the existing graph-boundary rules.
 
+## Multi-file write safety and recovery
+
+A catalogue operation that creates or changes an entity is a transaction spanning the entity JSON, its index, the type counter and (for batches) the final status/checkpoint. GitHub commits these files separately, so a process interruption can leave a partially written transaction. Never assume that a successful individual file write means the entity is complete.
+
+Use `research/artist-network/WRITE-STATE.json` as the single write-ahead journal:
+
+1. Before changing any catalogue file, write a `prepared` transaction to `WRITE-STATE.json`. Include a unique transaction key, timestamp, operation, entity type, reserved ID(s), exact target entity path(s), index path(s), counter path, expected links and a checklist of pending writes/validations. For edits, also record the existing IDs and paths.
+2. Reserve the ID in `counters.json` before writing the entity. The journal is the recovery authority if interruption occurs between these two writes. Never assign a reserved ID to another entity.
+3. Write the entity JSON, then its index entry. Do not write `status.json` or mark the transaction complete yet.
+4. Re-read every changed file from GitHub and validate: JSON parses; entity type and ID match filename; ID is unique within its type; index contains the path exactly once; every referenced entity exists and has the expected type; every source is present; no dangling or duplicate links exist.
+5. Re-read `counters.json` and confirm it is at least the reserved ID and no lower than any ID found in the repository. Only after all checks pass, update `status.json` and the active checkpoint.
+6. Finally update `WRITE-STATE.json` to `committed`, recording the verified file paths, IDs, commit SHAs and validation results. A transaction is complete only in this state.
+
+Recovery after interruption:
+- On every return, read `WRITE-STATE.json` before allocating IDs or editing catalogue data.
+- If state is `prepared` or `recovering`, stop all new research writes. Inspect the exact files and counters named in the journal, determine which steps succeeded, and finish or repair that same transaction. Do not blindly repeat a create operation.
+- If an ID was reserved but the entity was never written, keep the ID reserved; either complete the same transaction or explicitly retire the ID in the journal. Never roll the counter backward or reuse the ID.
+- If an entity exists but its index/counter/links are incomplete, repair those exact parts before any new allocation.
+- If the journal and repository disagree, record the discrepancy and repair in `REPAIR-LOG.md`; do not guess which value is correct.
+- A transaction may be marked `committed` only after a fresh read-back of all affected files. A failed or interrupted validation must remain visibly pending.
+
+For operations affecting multiple entities, reserve all IDs and list every expected file/link in one transaction before the first entity write. Prefer small transactions; do not combine unrelated research branches. The rolling five-step WORK-LOG remains the activity trace, while WRITE-STATE is the live recovery journal and REPAIR-LOG is the permanent history.
+
 ## Safe workflow
 
 1. Read the seed-research instructions, `RESEARCH.md`, the active checkpoint, `counters.json`, `status.json`, and relevant indexes.
