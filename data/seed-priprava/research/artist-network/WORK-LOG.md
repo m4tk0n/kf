@@ -94,3 +94,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: ČT Bigbít vymezuje činnost kapely do roku 1987. Musicbase uvádí Rockfest 1986 pro původní sestavu, Rockfest 1987 pro nové F.P.B. a následný neúspěšný pokus Milana Nového kapelu obnovit.
 - Závěr: rozpor s plakátem je silný, ale jednorázové vystoupení v roce 1988 nelze bez přímého pramene definitivně vyloučit. Event 000006 ponechán beze změny, F.P.B. zůstává scheduled.
 - Změněné soubory: profil band 000019, `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné nové ID, event lineup, index nebo counter se neměnil.
+
+## Krok 27 – Přímé ověření recenze Rockfestu 1988 v Lidových novinách
+- Datum: 2026-12-05
+- Přímo přečtena strana 19 Lidových novin, květen 1988, č. 5, recenze Jana Samsona „Rockfest ’88“.
+- Recenze potvrzuje, že HNF na Rockfestu vystoupili: celý sál zpíval píseň „Svět se posral“. Popisuje samostatné punkové pódium a zásahy VB vůči návštěvníkům punkové scény.
+- Zdroj neuvádí denní program ani přesný den setů. Potvrzuje stávající performed u HNF v eventu 000006; F.P.B., Majklův strýček a Už jsme doma zůstávají scheduled. Rubrika „Píseň měsíce“ věnovaná Staré dobré ruční práci není důkazem festivalové účasti.
+- Změněné soubory: `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné entity, ID, eventové vazby, indexy ani counters se neměnily.
