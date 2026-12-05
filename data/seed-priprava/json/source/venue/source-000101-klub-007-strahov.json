@@ -1,10 +1,10 @@
 {
   "type": "venue",
-  "title": "Klub 007 Strahov – ohlášená zastávka Pearl Harbor / Los Bohemos, červen 1993",
+  "title": "Klub 007 Strahov – koncertní historie",
   "url": "https://trust-zine.de/misc/backissues/Trust-040.pdf#page=18",
   "domain": "trust-zine.de",
   "reliability": "contemporary_tour_ad",
-  "note": "Dobová reklama X’N’O v TRUST č. 40 uvádí 21. 6. 1993 jako pražskou zastávku Pearl Harbor s podporou Los Bohemos v klubu 007. Zápis dokládá plánované použití místa, nikoli samostatně uskutečnění koncertu.",
+  "note": "Dobová reklama X’N’O v TRUST č. 40 uvádí 21. 6. 1993 jako pražskou zastávku Pearl Harbor s podporou Los Bohemos v klubu 007. Zápis dokládá plánované použití místa, nikoli samostatně uskutečnění koncertu. Doplněn potvrzený koncert Našrot + Gnu v dubnu 1993 (event 000606), doložený oficiální historií Našrotu; stejný zdroj uvádí záznam Live Alcoholic Bootleg. Článek Rock & Pop nezávisle potvrzuje dubnový koncert Našrotu na 007.",
   "links": [
     {
       "entity_type": "venue",
@@ -23,9 +23,34 @@
         "status",
         "lineup"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000606",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000796",
+      "fields": [
+        "name",
+        "description"
+      ]
     }
   ],
   "negative_findings": [
-    "Uskutečnění koncertu 21. 6. 1993 zatím nebylo potvrzeno nezávislým pramenem."
+    "Uskutečnění koncertu 21. 6. 1993 zatím nebylo potvrzeno nezávislým pramenem.",
+    "Přesný den koncertu Našrot + Gnu v dubnu 1993 není znám."
   ]
 }
