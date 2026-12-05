@@ -194,3 +194,10 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 - Paměť národa dále dokládá tři menší tajné festivaly na zahradě Jaroslava Bílka v Oskavě v roce 1985; hrály tam mimo jiné Bílkovy myši, Dvě hodiny pohromadě, Pod hladinou a Posádková Hudba Marného Slávy. Tyto tři akce zatím nejsou rozděleny do samostatných eventů, protože pramen neidentifikuje konkrétní line-up každého z nich.
 - Otevřený rozpor: statek Jaroslava Bílka v Oskavě versus Statek Janka Soldána 000086. Bez přesné identifikace neměnit stávající venue a nevytvářet duplicitní záznam.
 - Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
+
+
+## Oprava ID festivalu v Oskavě 1987 (2026-12-05)
+
+- ID **000873** patří Festivalu Jana Soldána v Libině v roce 1985. Samostatný eventový JSON pro Kilashica Band v Oskavě 1987 byl proto odstraněn a jeho položka vyřazena z indexu 1987.
+- Fotografie a popisek Kilashica Bandu v Oskavě 1987 zůstávají doloženy v profilu Brix Bar Bandu 000900 a v rešeršních poznámkách. Nový event lze založit až s dalším volným ID po kontrole counters.
+- Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
