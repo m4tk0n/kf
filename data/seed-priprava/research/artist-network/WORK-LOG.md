@@ -2,17 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 8 – vytvoření nového profilu HNF
-- Datum/čas: 2026-12-05 11:32–11:36 Europe/Prague
-- Záměr: znovu vytvořit úplný profil HNF v čistém staging katalogu, nikoli převzít starý profil nebo jeho ID.
-- Provedeno: znovu ověřena identita a historie podle ČT Bigbít, Fobia/Pařát, PHR Records, iDNES, CzechMusic a Bandzone; zpracována původní sestava, předchůdci, časová osa 1985–1988, nahrávky a pozdější návrat v roce 2021.
-- Změny: vytvořen `json/band/cz/h/000001_hnf.json`; vytvořen `json/index/indexb_cz_h.json`; aktualizován `json/band/cz/README.md`; rezervován band counter 000001.
-- ID: nový katalogový HNF má ID 000001. Staré ID 000175 zůstává pouze v zachovaných historických source dossiers a není aktivní vazbou.
-- Zdroje: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/ ; https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/ ; https://phr.cz/hnf.htm ; https://www.idnes.cz/kultura/hudba/petr-stepan-hrdinove-punkova-legenda-album-koncerty.A210611_175240_hudba_stad ; https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty ; https://bandzone.cz/hnf
-- Ověření: čeká na zpětné načtení profilu, indexu, čítače a statusu.
-- Stav: profil a index vytvořeny; transakce zůstává otevřená do read-back validace a aktualizace statusu.
-
-
 ## Krok 9 – vytvoření koncertní sítě HNF
 - Datum/čas: 2026-12-05, transakce připravena v 12:15 Europe/Prague
 - Záměr: převést nově ověřené koncertní stopy HNF do aktivního staging katalogu a vytvořit skutečné vazby na místa a další kapely.
@@ -52,4 +41,14 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: Zóna A a HNF vystoupili v Drahovcích v listopadu 1987. Přesný den, adresa a další účinkující nejsou doloženi.
 - Změněné soubory/ID: venue 000007, event 000012 (1987-11-xx); aktualizovány indexv_sk.json, indexe_sk_1987.json, counters.json a checkpoint README.
 - Ověření: čerstvé načtení venue, eventu, obou indexů a čítačů. ID, typy, měsíc, line-up Zóna A 000004 + HNF 000001, venue vazba a inline zdroje prošly. U venue zůstává adresa null.
+- Stav: status.json aktualizován, entity a indexy zpětně ověřeny; journal uzavřen jako committed.
+
+
+## Krok 13 – Rockfest 1987, doplnění účastníků
+- Datum/čas: 2026-12-05 20:35–21:00 Europe/Prague
+- Záměr: zpřesnit existující HNF event Rockfest 1987 a doplnit další doložené kapely.
+- Provedeno: městská publikace SOAPRAHA porovnána s retrospektivou ČT Art o Rockfestech, svědectvím Pavla Štěpána v Paměti národa a fotografickou galerií Punk.cz. Pro nové účastníky zpracovány samostatné biografie a diskografie.
+- Zjištění: pražské finále Rockfestu 1987 proběhlo 24.–26. 4. 1987. HNF potvrzuje Pavel Štěpán; ČT Art uvádí sedm laureátů: Z kopce, Buty, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha a Precedens. Konkrétní den ani scéna jednotlivých skupin nejsou známy.
+- Změněné soubory/ID: nové band profily 000014–000018; event 000005 převeden z data pouze rok na rozsah 24.–26. 4. 1987 a přejmenován na datumový soubor; aktualizovány band indexy b/h/p/t a event index 1987; counters.json a checkpoint README.
+- Ověření: čerstvé načtení pěti profilů, eventu, čtyř band indexů, event indexu a čítačů. Všechna ID, zdroje, datumový rozsah, osm účastnických vazeb a venue_id 000002 prošly; starý event soubor byl odstraněn.
 - Stav: katalogové zápisy a indexy ověřeny; čeká se na aktualizaci statusu a závěrečné uzavření journalu.
