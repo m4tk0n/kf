@@ -4,7 +4,7 @@
   "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive_plus_current_local_listing",
-  "note": "Našrotova primární chronologie uvádí Kejvavé koně jako účinkující na koncertě v Mírovce v květnu 1997. Současný lokální kalendář Havlíčkova Brodu uvádí kapelu stejného jména. Zatím nelze potvrdit, zda jde o tutéž historickou skupinu; profil zůstává částečný a bez odhadovaných biografických údajů.",
+  "note": "Našrotova primární chronologie uvádí Kejvavé koně jako účinkující na koncertě v Mírovce v květnu 1997. Současný lokální kalendář Havlíčkova Brodu uvádí kapelu stejného jména. Zatím nelze potvrdit, zda jde o tutéž historickou skupinu; profil zůstává částečný a bez odhadovaných biografických údajů. Primární chronologie Našrotu uvádí v září 1997 další koncert s K.KOŇMI v Přibyslavi.",
   "links": [
     {
       "entity_type": "band",
@@ -18,6 +18,15 @@
     {
       "entity_type": "event",
       "id": "000633",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000637",
       "fields": [
         "date",
         "city",
