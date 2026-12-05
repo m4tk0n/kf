@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot – Domažlice, 1996-02-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální historie Našrotu popisuje podivný koncert v Domažlicích v únoru 1996. Smlouva uváděla pouze hodinový koncert, zatímco publikum očekávalo čtyřhodinovou taneční zábavu; kapela podle smlouvy odehrála koncert. Pozdější rozhovor s Petrem Hrabalikem potvrzuje konflikt s vlastníkem klubu a to, že nocleh nebyl zajištěn podle smlouvy. Přesný den, klub a další účinkující nejsou doloženi; venue_id zůstává null.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000614",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, konkrétní klub a další účinkující nejsou doloženi."
+  ]
+}
