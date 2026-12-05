@@ -1,0 +1,36 @@
+{
+  "type": "band",
+  "title": "The God Machine – americká skupina působící v Londýně",
+  "url": "https://www.allmusic.com/artist/the-god-machine-mn0000060981",
+  "domain": "allmusic.com",
+  "reliability": "secondary_and_music_database",
+  "note": "AllMusic a MusicBrainz dokládají vznik The God Machine v San Diegu kolem roku 1990, přesun do Londýna, sestavu Robin Proper-Sheppard / Jimmy Fernandez / Ronald Austin, diskografii a ukončení činnosti po úmrtí Fernandeze v roce 1994. Concert Archives eviduje pražský koncert v klubu U Zoufalců 27. 3. 1993 a další vystoupení v Lucerně 20. 9. 1993.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000784",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000593",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný čas vystoupení v klubu U Zoufalců není znám. Koncert v Lucerně 20. 9. 1993 je zatím jen archivní stopa a nebude sloučen s eventem 000593."
+  ]
+}
