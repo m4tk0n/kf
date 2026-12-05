@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
     "prepared_at": "2026-12-05T19:35:00+01:00",
@@ -71,8 +71,8 @@
       "validate_links_and_sources": true,
       "update_checkpoint": true,
       "update_work_log": true,
-      "update_status": false,
-      "final_commit": false
+      "update_status": true,
+      "final_commit": true
     },
     "notes": "The contemporary fanzine report is the primary running-order source. Krokoband is retained as a minimally documented band profile: only its name, Slovak rock description and performance on this date are currently established. The later retrospective list mentions Vidiek, but the contemporary report does not; Vidiek is not added to this event. No production import.",
     "validation": {
@@ -110,7 +110,8 @@
       "production_import": false,
       "final_readback": "Fresh GitHub read-back of all 9 profiles, venue, event, 11 indexes, counters, checkpoint and work log. All types, IDs, dates, source arrays, event lineup order, uniqueness, venue links, indexes and counters passed.",
       "checkpoint_sha": "08127a1fe935aac63e0a88c96435e2b1796d1e8f",
-      "work_log_sha": "c87979de95420527f491f69a2fcd91c6099966ec"
+      "work_log_sha": "c87979de95420527f491f69a2fcd91c6099966ec",
+      "status_sha": "8d4c0f12bae2a78f92855ad5c590f9c8821ce9d2"
     },
     "files": [
       {
@@ -201,51 +202,26 @@
         "path": "json/index/indexe_sk_1987.json",
         "blob_sha": "e0ab93cd2b8114273fdc9fede3c96611c441cfe7"
       }
-    ]
+    ],
+    "committed_at": "2026-12-05T20:00:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "hnf-bratislava-rockovy-kolotac-20261205-02",
-    "completed_at": "2026-12-05T19:25:00+01:00",
+    "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
+    "completed_at": "2026-12-05T20:00:00+01:00",
     "entity_ids": [
-      "000004",
       "000005",
-      "000010"
+      "000006",
+      "000007",
+      "000008",
+      "000009",
+      "000010",
+      "000011",
+      "000012",
+      "000013",
+      "000006",
+      "000011"
     ],
-    "files": [
-      {
-        "path": "json/band/sk/z/000004_zona-a.json",
-        "blob_sha": "ffee9108114b9dfed216f09218b89ad833e1005b"
-      },
-      {
-        "path": "json/venue/sk/000005_internat-mlada-garda.json",
-        "blob_sha": "5f8af11fa8085fe9a4836202571f3b5a96e8db8e"
-      },
-      {
-        "path": "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
-        "blob_sha": "b5d77cf09658ebdd40b48fd9ecbc938d658d6461"
-      },
-      {
-        "path": "json/index/indexb_sk_z.json",
-        "blob_sha": "beced70431d594cf14702712330566862ba87f7f"
-      },
-      {
-        "path": "json/index/indexv_sk.json",
-        "blob_sha": "4a37d9a8d4d93b6160b8d0c5a0ba6688a2841068"
-      },
-      {
-        "path": "json/index/indexe_sk_1987.json",
-        "blob_sha": "8c2ffb2730fdea82ababb23b01f6e9dcc575ecde"
-      },
-      {
-        "path": "counters.json",
-        "blob_sha": "2471017024e11730562734e254760405e6d3f95d"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "6e569365dcd4ab1762d2cb07ea918c4a5e0fb069"
-      }
-    ],
-    "validation": "Fresh GitHub read-back passed for all entities, indexes, counters, status, checkpoint and work log. Event 000010 links Zóna A 000004, HNF 000001 and Masomlejn 000002 at venue 000005. Production import=false."
+    "validation": "All nine band profiles, venue 000006, event 000011, nine band indexes, Slovak venue/event indexes, counters, status, checkpoint and work log freshly read back. Event date, 11 unique lineup IDs in contemporary running order, venue link and inline sources passed. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
