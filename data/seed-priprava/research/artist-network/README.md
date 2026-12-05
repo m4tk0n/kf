@@ -1312,3 +1312,11 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Prověřit přesné dny a místa dalších zastávek 4 Maniacs Tour (Ostrava, Teplice, Plzeň); neodhadovat data.
 2. Pokračovat Našrot 1995–1996 podle dobových recenzí a videí; event 000608 už existuje a nesmí být duplikován.
 3. Vrátit se k personální větvi Slut → Mud Pies → OTK a ověřit, zda existují další doložené společné koncerty do konce roku 2000.
+
+
+### Upřesnění line-upu Belmondo 17. 11. 1995 – S.H.I.T. (event 000608)
+- Dobový článek v Bang! 10/1995 výslovně oznamuje koncert Našrotu v pražském Belmondu 17. 11. 1995 a uvádí jako předkapelu **S.H.I.T.** Reflex 46/95 potvrzuje datum. Oficiální historie Našrotu uvádí pražskou zastávku listopadového 4 Maniacs Tour v Belmondu s **M.A.C. OF MAD** a **Gnu**.
+- Event 000608 byl proto doplněn o všechny čtyři doložené kapely: Našrot 000207, M.A.C. OF MAD 000799, Gnu 000796 a S.H.I.T. 000800. Přesné pořadí dalších kapel není doloženo. Nezakládal se druhý event, aby nevznikla duplicita téhož koncertu.
+- Založen úplný dostupný profil S.H.I.T. 000800: krátkodobý hardcoreový projekt Ceemka z Našrotu a členů ĎETÍ, vznik 1994, sestava se saxofonem, činnost přibližně do roku 1995. Přesná kompletní sestava ani diskografie nejsou doloženy.
+- Aktualizovány event 000608, jeho source dossier, profily/source dossiers Našrot a Gnu, tour 000005, index CZ/S, counters a status. Aktuální maxima: band 800, venue 179, event 608, tour 5. Produkční import neproveden.
+- Zdroje: https://www.nasrot.cz/tisk/clanek-o-nasrot-v-casopisu-bang-%28rijen-1995/s30n99.aspx ; https://www.nasrot.cz/tisk/clanek-o-nasrot-v-magazinu-reflex-46-95/s31n62.aspx ; https://www.nasrot.cz/page/historie-1992-1996/s44.aspx .
