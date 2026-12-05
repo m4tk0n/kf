@@ -1071,3 +1071,18 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 3. Ověřit incident v Březí u Prahy, po němž Gummy Pig ukončili činnost: datum, pořadatele, místo a skutečný line-up. Oddělit násilný zásah od potvrzení účasti jednotlivých kapel.
 4. Rozšířit koncertní síť Slut 1991–2000 a doložit personální návaznosti na Akutní otravu, Gummy Pig, Mud Pies a OTK; nerozšiřovat události po 31. 12. 2000.
 5. U Sociální deprese hledat dobové stopy v píseckých samizdatech, VONS/archivních materiálech, fotografiích a svědectvích; zkušebna v Nebřehovicích je zatím doložená, ale její přesná adresa a koncertní využití ne.
+
+
+## A.M.B. – Detrom – Fishermen: personální návaznosti (2026-12-05)
+
+- Rešerše rozšířila větev A.M.B. 000764 přes Jana Hladíka a Tomáše Černého na pražský metalový Detrom. Metal Breath 19 (Brash 3/1992), s. 8, uvádí nástup Hladíka do Detromu v dubnu 1989 po odchodu Martina Nevoleho na vojnu a následný příchod Davida Fishera; Metal Archives potvrzuje v sestavě Detromu Jana Hladíka, Tomáše Černého a Davida Fišera a vznik kapely v roce 1988. Detrom není žánrově přeznačen na punk.
+- Hladíkova návaznost Detrom → Gummy Pig 000765 je podpořena UMD chronologií (Detrom od 4/1989, Gummy Pig přibližně od 8/1991) a sestavami v Rock Report 92/03. Přesný přechod a případný časový překryv zůstávají nevyřešeny.
+- Rock Report 92/03, s. 13, dokládá Slut 000766 jako odnož Gummy Pig a první veřejné vystoupení 21. 6. 1991 v klubu 007. Rozpor mezi tímto debutem a retrospektivním označením vzniku na podzim 1991 zůstává otevřen.
+- Punk.cz uvádí další Hladíkovy a Černého vazby na Fishermen, Mud Pies a Ripcord Revival Band; UMD rozšiřuje Hladíkovu pozdější chronologii o Mud Pies, Reptiles In Subway a OTK. Tyto entity zatím nebyly zakládány ani slučovány, protože je nutná kontrola existujících profilů a další nezávislé ověření.
+- Detailní rešeršní poznámka: `detrom-fishermen-personal-links-2026-12-05.md`. Žádné nové ID, event ani venue nebyly přiděleny. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Ověřit Fishermen a Ripcord Revival Band nezávislým pramenem; prověřit, zda existují koncertní nebo demo záznamy do roku 2000.
+2. Doložit přesnou chronologii Jana Hladíka mezi A.M.B., Detromem, Gummy Pig a Slut; oddělit časové souběhy od přímých přechodů.
+3. Prověřit existující profily Mud Pies, Reptiles In Subway a OTK před jakýmkoli zápisem a doplnit jen historické vazby do 31. 12. 2000.
+4. Vrátit se k otevřenému koncertu Gummy Pig na Smíchově a k události v Březí u Prahy; bez potvrzeného data, místa a skutečného line-upu nezakládat event.
