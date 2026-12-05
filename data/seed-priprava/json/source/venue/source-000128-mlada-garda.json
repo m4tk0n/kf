@@ -4,7 +4,7 @@
   "url": "https://www.zonaa.sk/koncerty.html",
   "domain": "zonaa.sk",
   "reliability": "high",
-  "note": "Archiv Zóny A uvádí Mladou Gardu jako místo Rockového kolotoče 11. 4. 1987. Adresa Račianska 103 je ověřena registrem moderní architektury a oficiálním webem studentského domova. Konkrétní sál nebo místnost není určena.",
+  "note": "Archiv Zóny A uvádí Mladou Gardu jako místo Rockového kolotoče 11. 4. 1987. Adresa Račianska 103 je ověřena registrem moderní architektury a oficiálním webem studentského domova. Konkrétní sál nebo místnost není určena. Rozhovor s Ľubošem Dzúrikem navíc potvrzuje koncert CHVM, Bez ladu a skladu a E dne 17. 3. 1986; konkrétní sál není uveden.",
   "sources": [
     {
       "url": "https://www.zonaa.sk/koncerty.html",
@@ -17,6 +17,10 @@
     {
       "url": "https://garda.sk/",
       "note": "Současný oficiální název a adresa."
+    },
+    {
+      "url": "https://www.tyzden.sk/rozhovory/103364/odomykame-lubos-dzurik--korene-alternativnej-hudby-aj-koliky-pre-pohodu/",
+      "note": "Přímé svědectví: koncert CHVM, Bez ladu a skladu a E dne 17. 3. 1986 v Mladé Gardě."
     }
   ],
   "links": [
@@ -34,6 +38,16 @@
     {
       "entity_type": "event",
       "id": "000429",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000547",
       "fields": [
         "title",
         "date",
