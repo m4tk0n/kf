@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "title": "The Primitives Group – historický profil a účast na festivalu 1967",
+  "url": "https://primitives-group.cz/z-archivu-primitivu/",
+  "domain": "primitives-group.cz",
+  "reliability": "primary_and_secondary",
+  "note": "Pražská psychedelická skupina vzniklá 1965 jako Primitivové, přejmenovaná 1967, rozpad 1969; oficiální archiv a CzechMusic dokumentují sestavy a styl. Festivalový program ČT potvrzuje účast 21. 12. 1967.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000754",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/",
+      "note": "Oficiální program festivalu uvádí The Primitives Group 21. 12. 1967."
+    }
+  ]
+}
