@@ -60,3 +60,14 @@ Oficiální historie obce uvádí zahájení stavby sálu 15. února 1974 a kola
 ### Archivní stopa k zásahu
 
 Kohoutová v poznámce 211 odkazuje na inventář **MNV Čeřovice (1946–1990)**, zpracovaný J. Koškovou (SoKA Strakonice, 2018). Jde o konkrétní archivní vodítko k dohledání dokumentace místní správy a zásahu; samotný inventář ani jednotlivé archiválie zatím nebyly přímo prohlédnuty. Autorka zároveň uvádí, že články Rudého práva a Mladé fronty o události nedohledala (pozn. 214), proto je nelze považovat za ověřené články.
+
+
+## Archivní rešerše – další konkrétní cesta
+
+- Diplomová práce Kohoutové odkazuje na **SOkA Strakonice, J. Košková, MNV Čeřovice (1946–1990), inventář, 2018**. Poznámka 211 neuvádí konkrétní inventární jednotku; inventář je proto zatím archivním vodítkem, nikoli přímo prohlédnutým dokumentem k zásahu.
+- eBadatelna ABS umožňuje fulltextové hledání v popisných metadatech i OCR. K 5. 10. 2026 zpřístupnila také části fondu Krajská správa SNB – správa StB České Budějovice a fondy okresních útvarů StB v jižních Čechách (B 2); k dispozici jsou rovněž vyšetřovací spisy V/CB. V této rešeršní etapě nebyl nalezen konkrétní spis k Parkánu/Čepřovicím; nelze z toho vyvozovat, že neexistuje.
+- Doporučené dotazy pro přímé vyhledání: Čepřovice, Čeřovice, Parkán, Park X, Ivan Trojan, Strakonice, Volenice, Novodur, Tomáš Maxa, MNV Čeřovice. Nutné zkontrolovat i varianty bez diakritiky a fondy okresních správ SNB.
+
+Archivní nástroje:
+- eBadatelna ABS – https://ebadatelna.cz/
+- Novinky a zpřístupněné fondy – https://ebadatelna.cz/?id=s3194
