@@ -111,3 +111,11 @@ Na reprodukované straně plakátu je uveden program 1. 4. a 2. 4.; samostatný 
 - Zdroj doplněn také přímo do profilu F.P.B. 000019. Žádné ID ani event lineup se neměnily.
 
 Zdroj: https://musicbase.net/f-p-b
+
+## Přímé čtení recenze Rockfestu ’88 v Lidových novinách (květen 1988, s. 19)
+
+- OCR celé strany 19 bylo přímo otevřeno a zkontrolováno. Recenze Jana Samsona hodnotí dramaturgii jednotlivých scén, zmiňuje zásahy VB vůči návštěvníkům punkové scény a výslovně píše, že píseň HNF „Svět se posral“ zpíval celý sál. Jde o nezávislé dobové potvrzení, že HNF na Rockfestu skutečně vystoupili; podporuje stávající `performed` u HNF v eventu 000006.
+- Autor dále označuje punkové pódium za jednu z nejzajímavějších scén festivalu. Recenze však neuvádí denní rozpis účinkujících ani přesné datum jednotlivých setů; nepoužívám ji proto k převodu F.P.B., Majklova strýčka nebo Už jsme doma ze `scheduled` na `performed`.
+- Na stejné straně následuje samostatná rubrika „Píseň měsíce“ věnovaná Staré dobré ruční práci. Samotné umístění této rubriky v recenzi Rockfestu není důkazem, že kapela na festivalu vystoupila; žádná eventová vazba se nevytváří.
+
+Zdroj: Lidové noviny, květen 1988, č. 5, s. 19, „Rockfest ’88“, Jan Samson: https://files.scriptum.cz/scriptum/lidove-noviny/lidove-noviny_1988_05_ocr.pdf#page=19
