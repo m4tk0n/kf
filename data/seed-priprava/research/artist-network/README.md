@@ -688,3 +688,18 @@ Counters po této dávce: band **682**, venue **170**, event **574**, tour **3**
 5. Pro nové československé kapely do 31. 12. 1990 následně provést samostatnou rešerši ABS/eBadatelny podle metodiky; tato dávka zatím neobsahuje přímé archivní ověření.
 
 Counters: band **688**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+
+## Troglodyt – první koncert a raná chronologie (2026-12-05)
+
+- ČT Bigbít uvádí první vystoupení Troglodytu v **červnu 1980 v Srníně**, na setkání abiturientů. Založen event **000575** s přesností pouze na měsíc; město/obec Srnín, konkrétní sál a venue_id zůstávají null. Účast Troglodytu je potvrzená.
+- Zkušebny: hospoda v Plavu (jaro 1980), následně budějovická Beseda, KS Pohůrka a KS Čtyři Dvory. Pozdější zkoušení probíhalo doma u Pastora a na chatě v Roudném. Tyto prostory se nezakládají jako koncertní venues bez důkazu veřejného vystoupení.
+- Po návratu Jiřího Zikeše z vojny na podzim 1985 kapela znovu začala; další koncert na Fíkyho chalupě je doložen pouze neurčitě, bez data a přesného místa.
+- V lednu 1987 Troglodyt vyhrál Rockovou ligu; skladba „Sgerap“ byla vyhlášena nejlepší písní a René Starhon nejlepším hudebníkem. Následovaly koncerty v Lužnici, Lhotě u Borovan, Horní Plané a Včelné; zatím bez přesných dat.
+- Personální síť: zakladatel Jiří „Pastor“ Zikeš dříve hrál v Ilion a Prospekt; René Starhon později založil s Karlem Malíkem skupinu Echt! 000184. Dále doloženi Petr „Tery“ Tajrych, Ivan „Matky“ Hricuk, Tom Losenický, Ladislav Bartoň, Jan „Fíky“ Faktor, Václav Vonášek, Petr Ryba, Alan Ryvola, Jaroslav „Enžíla“ Beranský, Jaroslav Müller, Štěpán Voráček a bubeník přezdívaný Solonek.
+- Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2931-troglodyt/ . Profil a source dossier Troglodytu doplněny; index CZ/1980 a status aktualizovány.
+
+### Další krok
+1. Ověřit, zda Rocková liga 1987 má dohledatelný program, přesné datum a místo; nekopírovat obecnou účast do samostatné akce bez data.
+2. Rozlišit Ilion a Prospekt a ověřit jejich profily, sestavy a případné koncertní vazby.
+3. Zkoumat osobní síť Jiřího Zikeše, Václava Vonáška, Alana Ryvoly a dalších členů přes související kapely a koncertní prameny.
