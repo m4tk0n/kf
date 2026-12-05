@@ -1,0 +1,19 @@
+{
+  "type": "event",
+  "title": "Gympelrock – Trenčín, listopad 1981",
+  "url": "https://www.gregi.net/clanky/profil-tyzdna-chor-vazskych-muzikantov/",
+  "domain": "gregi.net",
+  "reliability": "high",
+  "note": "Retrospektivní vzpomínka Ľuboše Dzúrika a navazující článek identifikují první Gympelrock v listopadu 1981. Konal se v tělocvičně III. ZDŠ v Trenčíně; účinkovali Yellow Dodo and Company (později CHVM), Dr. Faust a Tritol. Přesný den není uveden. Rozdíl mezi označením Dr. Faust a Faust je ponechán v profilu skupiny jako nevyřešená varianta názvu.",
+  "sources": [
+    {"url": "https://www.gregi.net/clanky/profil-tyzdna-chor-vazskych-muzikantov/", "note": "Článek uvádí měsíc, rok, místo a všechny tři skupiny."},
+    {"url": "https://chvm.sk/forum/diskusia/comment-page-214/", "note": "Vzpomínka na oficiálním fóru CHVM doplňuje pořadatele, Faust a Tritol a potvrzuje Yellow Dodo and Company."},
+    {"url": "https://www.hviezda.eu/podujatie/gympelrock/", "note": "Stránka KKC Hviezda potvrzuje první Gympelrock a koncert Yellow Dodo and Co. v roce 1981."}
+  ],
+  "links": [
+    {"entity_type": "event", "id": "000546", "fields": ["title", "date", "city", "venue_id", "lineup"]},
+    {"entity_type": "band", "id": "000659", "fields": ["name", "aliases"]},
+    {"entity_type": "band", "id": "000660", "fields": ["name", "aliases"]},
+    {"entity_type": "band", "id": "000661", "fields": ["name"]}
+  ]
+}
