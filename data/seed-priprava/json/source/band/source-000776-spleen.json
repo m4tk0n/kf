@@ -65,15 +65,6 @@
     },
     {
       "entity_type": "band",
-      "id": "000004",
-      "fields": [
-        "name",
-        "city",
-        "description"
-      ]
-    },
-    {
-      "entity_type": "band",
       "id": "000322",
       "fields": [
         "name",
@@ -97,6 +88,17 @@
       "fields": [
         "name",
         "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000785",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
         "description"
       ]
     }
