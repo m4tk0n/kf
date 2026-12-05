@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "Taneční zábava Parkánu v Čepřovicích – 29. září 1984",
+  "url": "https://kapelaparkan.cz/nas-pribeh",
+  "domain": "kapelaparkan.cz",
+  "reliability": "primary",
+  "note": "Parkán ve své vlastní historii datuje čepřovickou zábavu na 29. 9. 1984 a popisuje následný represivní zásah. ČT Bigbít potvrzuje, že šlo o zábavu prachatického Parkánu, nikoli koncert. Regionální vzpomínkový článek z roku 2025 potvrzuje místo v kulturním domě a datum; autorův odhad času zásahu není přebírán. Obecní historie potvrzuje, že kulturní sál byl otevřen již v roce 1975.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000702",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000171",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný čas zásahu a úplný seznam účinkujících nejsou spolehlivě doloženy.",
+    "Událost je klasifikována jako taneční zábava, nikoli koncert."
+  ]
+}
