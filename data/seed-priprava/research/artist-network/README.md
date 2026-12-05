@@ -1145,3 +1145,12 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 2. Vytěžit dobové recenze Slut v Bang! 12/1993, 3/1994 a 31/1994 a Rock & Pop 18/1994; podle recenzí identifikovat konkrétní koncerty a místa, nikoli datum vydání časopisu.
 3. Prověřit koncert Slut s Tar v Bunkru a rané koncerty U Zoufalců v dobových fanzinech a programu promotéra Roberta Vlčka; bez přesného dne ponechat v profilu bez eventu.
 4. Pokračovat koncertní historií Slut 1997–2000 a návazností Hladík → Mud Pies, Žalud → OTK; pro zahraniční festivalové kapely rozšiřovat síť pouze přes doložené české/slovenské koncerty do konce roku 1999.
+
+
+## Strakonice 1994–1996 – Spleen, Integrity, Surface a Delusion (2026-12-05)
+
+- Založen profil **Spleen 000776**: vznik v polovině 1994, sestava včetně Jana Rause a Martina Waltera, přes 50 koncertů, CD Rozhodni se sám! (1995), rozpad 1996. Propojuje Z ničeho nic 000100, Clean Slate 000360, Rat Race 000771, Kritickou Situaci 000212 a další kapely.
+- Založeny zahraniční profily **Integrity 000777 (USA)** a **Dog on a Rope 000778 (UK)** výhradně kvůli doloženým vazbám na Rat Race a Spleen. Dog on a Rope zůstává velmi částečným profilem.
+- Založeny **Surface 000779** a **Delusion 000780**: Surface vznikli 1994, první koncert 7. 5. 1994 v Chranišově; po personální změně pokračovali jako Delusion. Personální návaznost vede přes Judgement Day 000770 a Rat Race 000771.
+- Záznam Junk (SK) byl deduplikován: profil 000419 sloučen do 000322, event 000393 a source-junk-profile přepojeny, index opraven; ID 000419 se znovu nepoužije.
+- Aktuální auditní counters po souběžných zápisech: band **783**, venue **178**, event **591**, tour **3**. Produkční import neproveden.
