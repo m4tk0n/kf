@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot, Frýdek-Místek, březen 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární archiv Našrotu uvádí koncert ve Frýdku-Místku v závěru března 1998; bez přesného dne, venue a dalších účinkujících.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000652",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a další účinkující nejsou doloženi."
+  ]
+}
