@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "suicidal-commando-jahodnice-debut-19870731-event-20261205-21",
     "prepared_at": "2026-12-05",
@@ -30,89 +30,65 @@
       "Add event 000017 to CZ 1987 event index and advance event counter/status 16->17."
     ],
     "checklist": {
-      "verify_date_source": false,
-      "verify_event_not_existing": false,
-      "create_event": false,
-      "update_event_index": false,
-      "update_counters": false,
-      "update_status": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "read_back": false,
-      "final_commit": false
+      "verify_date_source": true,
+      "verify_event_not_existing": true,
+      "create_event": true,
+      "update_event_index": true,
+      "update_counters": true,
+      "update_status": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Single-band debut event; source references fanzine Attack no. 2 but scan not yet located. No venue ID or additional lineup members."
+    "notes": "Single-band debut event; source references fanzine Attack no. 2 but scan not yet located. No venue ID or additional lineup members.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified event 000017 on 1987-07-31 in Jahodnice with Suicidal Commando 000027 as performed. Source article cites fanzine Attack no. 2; exact building and other acts remain unknown, so venue_id=null and only one band linked. Event index CZ 1987 contains 000017; counters/status now 28 bands, 8 venues, 17 events, 0 tours. Research note, checkpoint, WORK-LOG and REPAIR-LOG read back. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "suchdol-hardcore-voknoviny-1988-03-10-entities-20261205-20",
+    "transaction_id": "suicidal-commando-jahodnice-debut-19870731-event-20261205-21",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000026",
-      "000027",
-      "000028",
-      "000016"
+      "000017",
+      "000027"
     ],
     "files": [
       {
-        "path": "json/band/cz/k/000026_kriticka-situace.json",
-        "blob_sha": "8468bba8e02fdb6ee7f9005a592456cc639feba3"
+        "path": "json/event/cz/1987/07/1987-07-31_000017_suicidal-commando-debut-jahodnice.json",
+        "blob_sha": "88a40008352ee3fa29985caca712a7881bfb90eb"
       },
       {
-        "path": "json/band/cz/s/000027_suicidal-commando.json",
-        "blob_sha": "2d0fc31bd3efc140224dfdf6ce5044ce723a71da"
-      },
-      {
-        "path": "json/band/cz/p/000028_p-s.json",
-        "blob_sha": "35334eefe72ebce533a32b12087e364acc0da29f"
-      },
-      {
-        "path": "json/event/cz/1988/03/1988-03-10_000016_suchdolsky-hardcore-prehlidka-chlivu.json",
-        "blob_sha": "4db4ec30451c20399030dea144fb88cc65806046"
-      },
-      {
-        "path": "json/index/indexb_cz_k.json",
-        "blob_sha": "23ddaf03b379fcbbaf9ab1b4a977c316831ae133"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "d75c1cceace310aaae69ae13387cee005770c6c6"
-      },
-      {
-        "path": "json/index/indexb_cz_s.json",
-        "blob_sha": "d9f322b65f62c62e70dc19e3bc6f9544df211de3"
-      },
-      {
-        "path": "json/index/indexe_cz_1988.json",
-        "blob_sha": "3ce734ccdc466ed460c37487bed0e373209f560b"
+        "path": "json/index/indexe_cz_1987.json",
+        "blob_sha": "dacd7dae799ff1796856eeaa3fb3dcc84890f2f9"
       },
       {
         "path": "counters.json",
-        "blob_sha": "92cbe81ebbb119b26bc4fd72cea2fce486176f72"
+        "blob_sha": "61cab668021600e28e315303d221785ff5208cc7"
       },
       {
         "path": "status.json",
-        "blob_sha": "e22a31939457471de41efba87247d1e07e6646ba"
+        "blob_sha": "c1923fafb3531ad334d5911f3ea3d3eb5e2e4e37"
       },
       {
         "path": "research/artist-network/suchdol-hardcore-1988.md",
-        "blob_sha": "95b3d6602e8419a2bdeb4d3c9ecbcffbc18b2569"
+        "blob_sha": "f9a57b1b9283dd0e99d2b1b21dc45c2a96207400"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "29827a9b5617667aebae700ef5478204c710fcd3"
+        "blob_sha": "bf993c4fd07bf6f40a8fc1f0637855c8eb3d59f8"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "d008643e647ff79aa9647cca1c7bdb836788d3b3"
+        "blob_sha": "485ede3657ba844e936dc2b82b34475ff26748b7"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "c0702ee6c1f64991ebd659aa499bd07085cbc21c"
+        "blob_sha": "a3f87c55e55cf8d8d60c7d123f1f0d939e46f91c"
       }
     ],
-    "validation": "Read-back passed; all three band profiles and one concert event are indexed and linked. No new venue record due unknown building. Production import=false."
+    "validation": "Read-back passed; debut event recorded with source limitations. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
