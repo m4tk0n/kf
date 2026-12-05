@@ -4,7 +4,7 @@
   "url": "https://www.metal-archives.com/bands/Rat_Race/3540559809",
   "domain": "metal-archives.com",
   "reliability": "secondary_database",
-  "note": "Metal Archives uvádí Rat Race jako strakonickou crossover/thrash metalovou kapelu založenou roku 1993, s poslední sestavou Petr Špička, Miroslav Švec, Jan Samec a Tomáš Váchal; vznik z bývalých členů Judgement Day a Číšníků. Last.fm doplňuje demo Postav se proti, 100 kusů, nahrávání v Aviku, turné s Clean Slate a Kritickou Situací, koncertní podporu Integrity, turné s Davovou Psychózou a rozpad na počátku 1995. Komentář na Bandzone opravuje vznik na rok 1992, takže rok vzniku zůstává rozporný.",
+  "note": "Metal Archives uvádí Rat Race jako strakonickou crossover/thrash metalovou kapelu založenou roku 1993, s poslední sestavou Petr Špička, Miroslav Švec, Jan Samec a Tomáš Váchal; vznik z bývalých členů Judgement Day a Číšníků. Last.fm doplňuje demo Postav se proti, 100 kusů, nahrávání v Aviku, turné s Clean Slate a Kritickou Situací, koncertní podporu Integrity, turné s Davovou Psychózou a rozpad na počátku 1995. Komentář na Bandzone opravuje vznik na rok 1992, takže rok vzniku zůstává rozporný. Záznam Rat Race se rozšiřuje o vazbu na Integrity 000777 (předkapela při prvním pražském koncertě) a na Spleen 000776 (společná koncertní síť 1994–1996).",
   "links": [
     {
       "entity_type": "band",
@@ -40,6 +40,34 @@
     {
       "entity_type": "band",
       "id": "000212",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000777",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000776",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000360",
       "fields": [
         "name",
         "city",
