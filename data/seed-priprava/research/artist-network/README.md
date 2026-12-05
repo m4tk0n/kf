@@ -453,3 +453,11 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 - Založen event **000572 – První koncert E!E**, leden 1988, venue 000170, line-up E!E 000032. ČT Bigbít a Punk.cz uvádějí leden 1988; iReport a regionální články uvádějí léto 1988. Záznam zachovává rozpor a neuvádí neověřený den.
 - Vazební cesta: Bon Pari 000612 → E!E 000032 → event 000572 → venue 000170. Dále se v této větvi nepokračovalo nad tři hrany.
 - Aktualizovány profily Bon Pari a E!E, source dossiers, index venue a eventů 1988. Counters: band 667, venue 000170, event 000572, tour 3. Produkční import neproveden.
+
+
+## Bon Pari / Zastávka Mileč – doplnění doloženého line-upu (2026-12-05)
+
+- Punk.cz retrospektiva doplnila, že Zastávka Mileč vystupovala s Bon Pari také v „Mládežnickém klubu za Prahou“. Přesná identita klubu a datum nejsou známy; nový event ani venue nebyly založeny.
+- Tentýž zdroj uvádí Plexis a „M M“ na svatbě v pronajatém sále roku 1984. V kombinaci s potvrzením ČT Bigbít, že derniéra Zastávky Mileč proběhla v září 1984 na punkové svatbě ve Slunečné, byl Plexis doplněn do existujícího eventu **000488**. „M M“ zůstává nerozklíčované a není v line-upu jako potvrzená identita.
+- ProjektPunk eviduje Bon Pari Live 1985 (nahráno 1985 nebo 1986) a dva různé Live záznamy 1986. Všechny tři nahrávky mají sestavu Jan Suk, Vlastimil Franěk, Petr David a Luboš Zelner; konkrétní koncertní datum, město a místo nejsou uvedeny. Zůstávají v diskografii, bez vytváření eventů.
+- Aktualizovány event 000488, profily Zastávka Mileč 000611, Plexis 000037 a Bon Pari 000612, source dossier Zastávky a nový source dossier eventu 000488. Žádné nové ID; counters beze změny. Produkční import neproveden.
