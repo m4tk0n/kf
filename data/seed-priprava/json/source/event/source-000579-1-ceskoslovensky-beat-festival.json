@@ -4,28 +4,19 @@
   "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/26165/AnnaVlckova2007.pdf?isAllowed=y&sequence=1",
   "domain": "dspace.jcu.cz",
   "reliability": "secondary_with_date_conflict",
-  "note": "Festival se konal 20.–22. prosince 1967 v Lucerně. Anna Vlčková uvádí účast Sinners 21. 12.; oficiální historie Synkopy 61 a osobní svědectví Petra Směji potvrzují jejich účast 20. a 22. 12. Akademické práce potvrzují třídenní rozsah a část finálového programu. Muzikus chybně uvádí listopad 1967, což je v rozporu s více nezávislými zdroji.",
+  "note": "Úplný program 1. československého beat festivalu v pražské Lucerně 20.–22. 12. 1967 je převzat z ČT Bigbít. Event propojuje 27 pojmenovaných kapel/souborů a zvláštní vystoupení Junior Halgaton bří Gondolánů (zatím bez samostatného band profilu). The Meteors se objevují ve dvou blocích. Finálové kapely 22. 12. byly Flamengo, Framus Five, Olympic, Rebels, Prúdy, Soulmen a Synkopy 61. Sinners 21. 12. potvrzuje i diplomová práce Anny Vlčkové. Přesná data a pořadí vycházejí z dochovaného programu ČT.",
   "links": [
     {
       "entity_type": "event",
       "id": "000579",
       "fields": [
         "date",
-        "country",
+        "start_date",
+        "end_date",
         "city",
         "venue_id",
         "event_type",
         "lineup"
-      ]
-    },
-    {
-      "entity_type": "band",
-      "id": "000707",
-      "fields": [
-        "name",
-        "city",
-        "formed_year",
-        "description"
       ]
     },
     {
@@ -40,27 +31,345 @@
     },
     {
       "entity_type": "band",
+      "id": "000749",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000750",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000739",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000551",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000743",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000744",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
       "id": "000731",
       "fields": [
         "name",
         "city",
+        "country",
         "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000736",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000745",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000742",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000735",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000746",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000732",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000740",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000741",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000734",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000747",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000748",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000738",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000733",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000751",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000752",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000753",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000737",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000754",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000707",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000755",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "formed_year",
+        "genres",
         "description"
       ]
     }
   ],
   "sources": [
     {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/",
+      "note": "ČT Bigbít: úplný program všech dnů a bloků, 20.–22. 12. 1967."
+    },
+    {
       "url": "https://www.synkopy61.cz/historie/",
-      "note": "Oficiální chronologie potvrzuje 20. a 22. 12. 1967."
+      "note": "Oficiální historie Synkopy 61 potvrzuje účast 20. a 22. 12."
     },
     {
       "url": "https://www.radiobeat.cz/cs/1/14781/17-12-ceskoslovensky-beat-festival-po-50-letech-lucerna-praha/",
       "note": "Petr Směja potvrzuje 20.–22. 12. 1967."
     },
     {
-      "url": "https://theses.cz/id/9qthgq/____BP_Zahradnik_finalni_verze_DFP.pdf?lang=cs%3Bzpet%3D%2Fvyhledavani%2F%3Fsearch%3DMatous%2C+Miroslav%26start%3D6",
-      "note": "Akademická práce uvádí 20.–22. 12. 1967 a finálové kapely."
+      "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/26165/AnnaVlckova2007.pdf?isAllowed=y&sequence=1",
+      "note": "Anna Vlčková potvrzuje účast Sinners 21. 12."
     }
   ]
 }
