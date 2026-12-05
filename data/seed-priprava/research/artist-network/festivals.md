@@ -39,20 +39,19 @@ Zdroj: https://plzenskahudba.cz/kapely.php?detail=1344
 |---|---|---|---|---|---|
 | F-TB-RIOT-2011 | 2011-06-10/11 | Riot village | Lhůta u Tymákova | Hostinec Pod Maršálem | archivní účast Taras Bullba |
 | F-TB-CHUDENICE-2011 | 2011-07-08/10 | Chudenickej rock Fesťéék | Chudenice | Stará škola | archivní účast Taras Bullba |
-| F-TB-NEPOMUK-2013 | 2013-07-13 | XXI. Nepomucké pivní slavnosti | Nepomuk | náměstí A. Němejce | archivní účast Taras Bullba |
-| F-TB-BORSKY-2013 | 2013-09-14/15 | Borský pank | Plzeň | Beach Club | archivní účast Taras Bullba |
 | F-TB-ROZMETADLO-2013 | 2013-11-09/10 | Rozmetadlo fest 2013 | Pláně | kulturní dům | archivní účast Taras Bullba |
 | F-TB-DREMFEST-2017 | 2017-08-19/20 | Dřemfest 5 | Třemošná | Dům Exodus | archivní účast Taras Bullba |
 | F-TB-CIDRE-2018 | 2018-07-14/15 | Cidre Punk Fest | Újezd u Chanovic | moštárna | archivní účast Taras Bullba |
 | F-TB-MAJALES-2019 | 2019-05-18 | Majáles Rokycany | Rokycany | U Pardála | archivní účast Taras Bullba |
 | F-TB-NA-ULICI-2021 | 2021-08-20/28 | Festival na ulici | Plzeň | Šafaříkovy sady | archivní účast Taras Bullba |
 | F-TB-DREMFEST-2022 | 2022-08-20/21 | Dřemfest 10 | Třemošná | Dům Exodus | archivní účast Taras Bullba |
-| F-TB-NECO-2023 | 2023-05-27/28 | Něcobraní | Plzeň-Božkov | Pod kopcem | archivní účast Taras Bullba |
 | F-TB-RAW32-2023 | 2023-09-16 | RAW 32 DIY minifest nr. 5 | Němčice | zkušebna | archivní účast Taras Bullba |
 | F-TB-MINIFEST-2025 | 2025-05-24 | Mini fest pro dobrou věc | Chlumčany | Občerstvení Na hřišti | archivní účast Taras Bullba |
 | F-TB-MINIFEST-2026 | 2026-05-30/31 | Mini fest pro dobrou věc | Chlumčany | Občerstvení Na hřišti | archivní účast Taras Bullba |
 
 ## Vazby mezi festivaly
+
+- XXI. Nepomucké pivní slavnosti 2013, Borský pank 2013 a Něcobraní 2023 mají po jednom společném uzlu v tabulce P.V.A.; účast Taras Bullba je druhá kapelní hrana ke stejnému uzlu, nikoli nový festivalový záznam.
 
 - XXI. Nepomucké pivní slavnosti (2013) jsou uvedeny u P.V.A. i Taras Bullba; jde o jeden festivalový uzel, ne dvě akce.
 - Borský pank (2013) je uveden u obou kapel; sjednotit do jednoho ročníku.
