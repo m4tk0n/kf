@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "vsetin-prerunners-wso-berr-20261205-72-74",
     "prepared_at": "2026-12-05T15:05:22.472Z",
@@ -33,8 +33,7 @@
     "expected_links": [
       "Berryoza Underschmidt Band 000072 -> Posádková hudba Marného Slávy 000043 through Ivan Ryl and Vlastislav Filgas",
       "Horolezecký oddíl TJ Vsetín 000073 -> Posádková hudba Marného Slávy 000043 through Pavel Olšák and Petr Žídek",
-      "WSO 000074 -> Stará dobrá ruční práce 000048 through frontman Libor Stržínek",
-      "WSO 000074 -> Parazit 000069 remains a distinct documented personnel connection through Ladislav Topič/Jaroslav Matušenko only where source supports it"
+      "WSO 000074 -> Stará dobrá ruční práce 000048 through frontman Libor Stržínek"
     ],
     "checklist": {
       "audit_previous_transaction": true,
@@ -42,14 +41,14 @@
       "audit_relevant_indexes": true,
       "verify_sources": true,
       "reserve_band_ids": true,
-      "create_band_profiles": false,
-      "update_band_indexes": false,
-      "validate_all_links": false,
-      "validate_json_and_paths": false,
-      "update_checkpoint_and_worklog": false,
-      "update_status_last": false,
-      "final_read_back": false,
-      "final_commit": false
+      "create_band_profiles": true,
+      "update_band_indexes": true,
+      "validate_all_links": true,
+      "validate_json_and_paths": true,
+      "update_checkpoint_and_worklog": true,
+      "update_status_last": true,
+      "final_read_back": true,
+      "final_commit": true
     },
     "notes": "Three historical predecessor profiles identified in current research. No event or venue records created because no sufficiently precise, source-backed event/venue links were established for these three acts. Do not infer the current sports club is the historical band.",
     "previous_last_completed": {
@@ -153,108 +152,135 @@
       ],
       "validation": "Final GitHub read-back passed. Four new band profiles, one venue, and three event records parse and contain inline sources. All four event→band references resolve to active profiles; venue 000016 exists. All eight changed/new indexes point to existing files and contain each new ID exactly once. Git tree: 71 bands, 16 venues, 39 events, 0 tours; no duplicate filename IDs within any entity type. Counters high-water 71/16/42/0; status 71/16/39/0. Original Igelit 1983–1985 has no fabricated concert records. Production import=false."
     },
-    "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
-  },
-  "last_completed": {
-    "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
-    "completed_at": "2026-12-05T14:46:29.558Z",
-    "entity_ids": [
-      "000068",
-      "000069",
-      "000070",
-      "000071",
-      "000016",
-      "000040",
-      "000041",
-      "000042"
-    ],
+    "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
+    "completed_at": "2026-12-05T15:06:45.197Z",
+    "validation": "Final GitHub read-back passed. Three new band JSON files parse and carry inline sources; Berryoza 000072, Horolezecký oddíl 000073 and WSO 000074 are indexed exactly once in B/H/W. Linked target profiles PHMS 000043, SDRP 000048 and Parazit 000069 exist. Active Git tree counts: 74 bands, 16 venues, 39 events, 0 tours. No duplicate band filename IDs. Counters high-water 74/16/42/0; status 74/16/39/0. No event/venue IDs allocated. Production import=false.",
     "files": [
       {
-        "path": "json/band/cz/i/000068_igelit.json",
-        "blob_sha": "762ff6112ce05842afe77f801846e9862de57bd8"
+        "path": "json/band/cz/b/000072_beryoza-underschmidt-band.json",
+        "blob_sha": "6950c1449e4eb153c5e5d8b11e35bcdd28df204a"
+      },
+      {
+        "path": "json/band/cz/h/000073_horolezecky-oddil-tj-vsetin.json",
+        "blob_sha": "f1e564233920090f64284a3b4fc907ad6d9b1355"
+      },
+      {
+        "path": "json/band/cz/w/000074_wso.json",
+        "blob_sha": "cded03c42ea83b0d75e281df9c22a847d7787266"
+      },
+      {
+        "path": "json/index/indexb_cz_b.json",
+        "blob_sha": "8a697bae631a427b03b99c93b9794fedb271c386"
+      },
+      {
+        "path": "json/index/indexb_cz_h.json",
+        "blob_sha": "f753f63bd1b9b49a037288e96bdf45fe8fdb5cdb"
+      },
+      {
+        "path": "json/index/indexb_cz_w.json",
+        "blob_sha": "62a36c10e391367123bde6e6c28dc693c0b19cde"
+      },
+      {
+        "path": "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
+        "blob_sha": "abdb00f213ffd339a95fa36acefc831ffe752d13"
+      },
+      {
+        "path": "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
+        "blob_sha": "aa4b388aa7f6306ff3131486f3cf1cd0ff6e3909"
       },
       {
         "path": "json/band/cz/p/000069_parazit.json",
         "blob_sha": "34a8d4ee262587342c0a7b2fb65a15f75a8cf6d3"
       },
       {
-        "path": "json/band/cz/m/000070_marlene.json",
-        "blob_sha": "41c905e74e01dc0683ee818b0731da66c0aced7d"
-      },
-      {
-        "path": "json/band/cz/c/000071_ceska-disharmonie.json",
-        "blob_sha": "927579540833b58f026ac1b9bf82fa2e1936389c"
-      },
-      {
-        "path": "json/venue/cz/000016_klub-007-strahov.json",
-        "blob_sha": "1799df65e0857050c34b895c62d514eb6f53d826"
-      },
-      {
-        "path": "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
-        "blob_sha": "5eeecd2830596ffde5e928fb9a3a10474a08c85a"
-      },
-      {
-        "path": "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
-        "blob_sha": "666e64033d57b9de098e0506377ceecabc968bd7"
-      },
-      {
-        "path": "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json",
-        "blob_sha": "64a0763fdac813b6d47bc98154bee50623d6f423"
-      },
-      {
-        "path": "json/index/indexb_cz_c.json",
-        "blob_sha": "4c9ce1e8b1fa8a41eb398a8e0f546dd673e19684"
-      },
-      {
-        "path": "json/index/indexb_cz_i.json",
-        "blob_sha": "1d0c7e6f07e9a7e8561abf2e259171ac6fb44197"
-      },
-      {
-        "path": "json/index/indexb_cz_m.json",
-        "blob_sha": "427c3fa60cbb6d0f92c5aba9fdfe3eb33151822e"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "15f983676ebd827a87b31acf0f86b5dcad4538ac"
-      },
-      {
-        "path": "json/index/indexv_cz.json",
-        "blob_sha": "e73356006d2cc7c5b41df7eea506a789cd9b5e58"
-      },
-      {
-        "path": "json/index/indexe_cz_1985.json",
-        "blob_sha": "eee73d756340d8f9b8c2ecdc8503b8b73b537ee7"
-      },
-      {
-        "path": "json/index/indexe_cz_2009.json",
-        "blob_sha": "87d42e3b5ffbcc27c5beb46e546f8c170a32dca1"
-      },
-      {
-        "path": "json/index/indexe_cz_2013.json",
-        "blob_sha": "ac729e4c40e6e3aac15317668eeae532dbf84287"
-      },
-      {
-        "path": "research/artist-network/igelit-contingent-1983-2014-network.md",
-        "blob_sha": "2c72c18094d28b0a5a2f65344214bb19aa7c0cf5"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "e4b0514b6a2972a276bd59fabe1eef00002835bb"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "04d1cd6e45a3bdc341ceb6e51a428d45c6345a8d"
-      },
-      {
         "path": "counters.json",
-        "blob_sha": "e5921fb0d48504b16dc5a2ebfdd2a08c4681b570"
+        "blob_sha": "85c88f777bf3706f84dfa678ceb38ddfd288fc91"
       },
       {
         "path": "status.json",
-        "blob_sha": "5ff9aff608dfb4a64f32d4f935c982259071a2b5"
+        "blob_sha": "784f5071ee5c9eecd44a40710f336ff78ce24a99"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "bf25824f0f589939e5b3dd911f775c951964b36b"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "31a20224a2fd5eb5f8def31c45fbef560ee6dd3f"
+      },
+      {
+        "path": "research/artist-network/vsetin-prerov-predecessors-1979-1988.md",
+        "blob_sha": "d793ce22012ac40c64d389bb60efa7c53252d305"
+      }
+    ]
+  },
+  "last_completed": {
+    "transaction_id": "vsetin-prerunners-wso-berr-20261205-72-74",
+    "completed_at": "2026-12-05T15:06:45.197Z",
+    "entity_ids": [
+      "000072",
+      "000073",
+      "000074"
+    ],
+    "files": [
+      {
+        "path": "json/band/cz/b/000072_beryoza-underschmidt-band.json",
+        "blob_sha": "6950c1449e4eb153c5e5d8b11e35bcdd28df204a"
+      },
+      {
+        "path": "json/band/cz/h/000073_horolezecky-oddil-tj-vsetin.json",
+        "blob_sha": "f1e564233920090f64284a3b4fc907ad6d9b1355"
+      },
+      {
+        "path": "json/band/cz/w/000074_wso.json",
+        "blob_sha": "cded03c42ea83b0d75e281df9c22a847d7787266"
+      },
+      {
+        "path": "json/index/indexb_cz_b.json",
+        "blob_sha": "8a697bae631a427b03b99c93b9794fedb271c386"
+      },
+      {
+        "path": "json/index/indexb_cz_h.json",
+        "blob_sha": "f753f63bd1b9b49a037288e96bdf45fe8fdb5cdb"
+      },
+      {
+        "path": "json/index/indexb_cz_w.json",
+        "blob_sha": "62a36c10e391367123bde6e6c28dc693c0b19cde"
+      },
+      {
+        "path": "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
+        "blob_sha": "abdb00f213ffd339a95fa36acefc831ffe752d13"
+      },
+      {
+        "path": "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
+        "blob_sha": "aa4b388aa7f6306ff3131486f3cf1cd0ff6e3909"
+      },
+      {
+        "path": "json/band/cz/p/000069_parazit.json",
+        "blob_sha": "34a8d4ee262587342c0a7b2fb65a15f75a8cf6d3"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "85c88f777bf3706f84dfa678ceb38ddfd288fc91"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "784f5071ee5c9eecd44a40710f336ff78ce24a99"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "bf25824f0f589939e5b3dd911f775c951964b36b"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "31a20224a2fd5eb5f8def31c45fbef560ee6dd3f"
+      },
+      {
+        "path": "research/artist-network/vsetin-prerov-predecessors-1979-1988.md",
+        "blob_sha": "d793ce22012ac40c64d389bb60efa7c53252d305"
       }
     ],
-    "validation": "Final GitHub read-back passed. Four new band profiles, one venue, and three event records parse and contain inline sources. All four event→band references resolve to active profiles; venue 000016 exists. All eight changed/new indexes point to existing files and contain each new ID exactly once. Git tree: 71 bands, 16 venues, 39 events, 0 tours; no duplicate filename IDs within any entity type. Counters high-water 71/16/42/0; status 71/16/39/0. Original Igelit 1983–1985 has no fabricated concert records. Production import=false."
+    "validation": "Final GitHub read-back passed. Three new band JSON files parse and carry inline sources; Berryoza 000072, Horolezecký oddíl 000073 and WSO 000074 are indexed exactly once in B/H/W. Linked target profiles PHMS 000043, SDRP 000048 and Parazit 000069 exist. Active Git tree counts: 74 bands, 16 venues, 39 events, 0 tours. No duplicate band filename IDs. Counters high-water 74/16/42/0; status 74/16/39/0. No event/venue IDs allocated. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
