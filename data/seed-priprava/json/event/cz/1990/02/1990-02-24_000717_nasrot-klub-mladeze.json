@@ -1,0 +1,54 @@
+{
+  "type": "event",
+  "id": "000717",
+  "title": "Koncert",
+  "date": "1990-02-24",
+  "start_date": "1990-02-24",
+  "end_date": "1990-02-24",
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "venue_id": null,
+  "venue_name": "Klub mládeže",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000207",
+      "name": "Našrot",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000223",
+      "name": "Tři sestry",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000037",
+      "name": "Plexis",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Koncert Našrotu v Klubu mládeže v Havlíčkově Brodě společně s Třemi sestrami a Plexis. Přesné datum a lineup potvrzuje archiv Plexis; oficiální historie Našrotu popisuje následný večer jako významnou místní událost.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "note": "Archiv Plexis uvádí 24. 2. 1990, Havlíčkův Brod, Klub mládeže, s Třemi sestrami a Našrot."
+    },
+    {
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "note": "Oficiální historie Našrotu potvrzuje vystoupení 24. února v Klubu mládeže HB s Třemi sestrami a Plexis."
+    }
+  ]
+}
