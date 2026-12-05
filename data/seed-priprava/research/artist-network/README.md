@@ -1820,3 +1820,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; https://www.nas
 - Event **000720** propojen s Aku-Aku 000868. Profil a source dossier Našrotu rozšířeny o nové identity.
 - Event 000150 – jméno Tátova vepřová pečínka sjednoceno s profilem 000585.
 - Counters: band **868**, venue **195**, event **721**, tour **5**. Produkční import neproveden.
+
+
+### Našrot 1991 – koncertní síť
+
+- **000722 – Hlízov u Kutné Hory, březen 1991:** Našrot, Gummy Pig 000765, Akutní otrava 000515 a N.V.Ú. 000029; primární historie uvádí také P.S., Asanační pásmo a Problems, jejich identity zůstávají otevřené.
+- **000723 – Klub mládeže, Havlíčkův Brod, březen 1991:** Našrot + Svobodný slovo 000216 + Johnův Píst (identita/profil čeká na ověření; později z něj vznikli Support Lesbiens).
+- **000724 – AMC Jihlava, jaro 1991:** první doložené vystoupení Našrotu v tomto undergroundovém klubu; přesný den a venue adresa nejsou známy.
+- **000725 – Třebíč, jaro 1991:** koncert Našrotu; přesný den a místo neznámé.
+- **000726 – Majáles Pardubice, jaro 1991:** Našrot + Krausberry 000552; General Lee, Bokomara a Master's Hammer jsou v prameni jmenováni, ale profily/identity nejsou zatím propojeny.
+- **000727 – Rock Café Praha, červen 1991:** Našrot; The Exploited byli v publiku, nikoli mezi účinkujícími. Záznam se šířil jako Live in Prague.
+- **000728 – Klub 007 Strahov, červenec 1991:** Našrot + S.P.S. 000001.
+- Counters: band **868**, venue **195**, event **728**, tour **5**. Produkční import neproveden.
+
+### Další pokračování
+Zpracovat zahraniční koncerty a mini-turné Rakousko/Švýcarsko 1991, poté koncertní síť 1992 a navazující roky 1993–1995. Neopakovat 1996–2000.
