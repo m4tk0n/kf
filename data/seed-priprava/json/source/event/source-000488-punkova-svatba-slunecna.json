@@ -1,0 +1,47 @@
+{
+  "type": "event",
+  "title": "Punková svatba ve Slunečné – line-up",
+  "url": "https://www.punk.cz/index.asp?menu=3&record=8904",
+  "domain": "punk.cz",
+  "reliability": "secondary",
+  "note": "Retrospektiva plzeňského punku uvádí svatbu přítele z České Lípy v pronajatém sále roku 1984 a jako pozvané kapely Plexis, M M a Zastávku Mileč. ČT Bigbít potvrzuje derniéru Zastávky Mileč v září 1984 na punkové svatbě ve Slunečné u České Lípy. Identifikace akce jako event 000488 je založena na shodě roku, svatby a Zastávky Mileč. Zkratka M M není rozklíčována a nebyla převedena na profil.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2668-zastavka-milec/",
+      "note": "ČT Bigbít: derniéra Zastávky Mileč v září 1984 na punkové svatbě ve Slunečné u České Lípy."
+    },
+    {
+      "url": "https://www.pametnaroda.cz/cs/skabrada-petr-20240828-0",
+      "note": "Paměť národa: konec Zastávky Mileč po odchodu členů na vojnu; vztah kapely k Bon Pari."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000488",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000611",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000037",
+      "fields": [
+        "name",
+        "formed_year",
+        "description"
+      ]
+    }
+  ]
+}
