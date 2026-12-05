@@ -321,3 +321,30 @@ Produkční import neproveden.
 Event **000881** zachycuje koncert na parníku plujícím po Vltavě v Praze v roce 1987. Paměť národa ve videozáznamu potvrzuje Tři sestry 000223; Musicbase uvádí také Starou dobrou ruční práci 000229. Přesný den a konkrétní plavidlo nejsou doloženy, proto event nemá venue_id a není spojován s Parníkem Vltava 000148, který je doložen pro jinou akci 6. 7. 1985 (event 000878). Fotografie na profilu Jaroslava Chromka mají popisky koncertu na parníku v Praze v roce 1988; není jisté, zda jde o stejnou akci, nebo o další plavbu.
   
 Counters: band 916, venue 199, event 881, tour 7. Produkční import neproveden.
+
+
+## Elektrická svině – koncertní místa 80. let
+
+Jan Blüml dokládá vystoupení Elektrické svině v hospodě **U Kapličky v Řepčíně** společně se skupinou Ještě jsme se nedohodli. Založeno venue **000200**; adresa Břetislavova 29/3 je doložena až u pozdější akce v roce 2007, proto se nepovažuje za bezpečně ověřenou historickou adresu.
+
+Rozhovor v *Mašurkovském podzemném* 9/1990 potvrzuje koncert Elektrické svině v honosném klubu v Bratislavě na Hradě pod názvem **Orchestr Františka Macháčka**. Klub ani datum nejsou identifikovány. ČT Bigbít uvádí také samostatný koncert v Černovíru s Marno Union v roce 1983, odlišný od Vlnobytí ’83; přesný den zůstává neznámý.
+
+## F.P.B. – pražské koncerty 1984–1985
+
+- **14. 12. 1984, Kulturní dům Gong, Praha** – event 000889; živá nahrávka „Live Praha / Gong 14.12.1984“.
+- **1985, Kulturní středisko Opatov, Praha** – event 000890; vystoupení zachycené ve filmu *Hudba 85* a na živé nahrávce „Opatov – live“. Přesný den není doložen.
+- **26. 9. 1985, Junior klub Na Chmelnici, Praha** – dva koncerty F.P.B. + V3S, v 16:00 (event 000891) a 19:00 (event 000892), podle archivu programu Junior klubu.
+
+V3S (000917) byla pražská punková skupina založená na podzim 1983. Zakládající sestava: Petr „Kořala“ Rajtora, Vladimír Volman a Petr Wolf; později Martin Hřebejk, Petr Gregor a bubeník Perutka. Zanikla v roce 1987 po odchodu Rajtory. Není totožná s novodobou V3SKA 000063.
+
+Záznam F.P.B. z Ostrova 1983? a fotografie z koncertu v Ostrově mohou souviset s eventem 000886, ale ztotožnění není potvrzeno. Jiří Křivka ze Zikkuratu potvrdil, že na jednom koncertě F.P.B. v Ostrově hrál na bicí; datum není známo.
+
+Zdroje:
+- Palác Akropolis – archiv Junior klubu: https://www.palacakropolis.cz/work/29698?hc_index=10&loc_index=0&no=98
+- Paměť národa – Vladimír Volman: https://www.pametnaroda.cz/cs/volman-vladimir-1965?clipId=309347
+- ČT Bigbít – V3S: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2671-v3s/
+- ČT Bigbít – F.P.B.: https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/
+- Praha 3 – Junior klub Na Chmelnici: https://www.praha3.cz/radnicni-noviny/kultura/legendarni-junior-klub-na-chmelnici-v-novem-kabate-n1073127.htm
+- Mašurkovské podzemné 9/1990: https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf#page=31
+
+Produkční import neproveden.
