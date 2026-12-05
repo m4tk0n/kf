@@ -1,0 +1,43 @@
+{
+  "type": "event",
+  "title": "Našrot + Zeměžluč – holešovický squat, únor 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu uvádí v únoru 2000 undergroundový koncert v jednom holešovickém squatu a výslovně jmenuje Zeměžluč a další tvrdé soubory. Přesný den, konkrétní squat a další účinkující nejsou uvedeni. Následná narozeninová party Petra Hoška v Roxy je popsána jako afterparty, nikoli jako další koncert Našrotu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000698",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000380",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a název/adresa squatu nejsou doloženy.",
+    "Další účinkující jsou popsáni pouze jako další tvrdé soubory bez jmen."
+  ]
+}
