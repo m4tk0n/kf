@@ -1,0 +1,71 @@
+{
+  "record_type": "research_event",
+  "schema_status": "provisional_research_record",
+  "verification": "partially_verified",
+  "event": {
+    "name": "První koncert S.P.S.",
+    "date": "1988-11-xx",
+    "date_precision": "month",
+    "city": "Liberec",
+    "country": "CZ",
+    "venue": null,
+    "venue_note": "Zdroj uvádí pouze neurčenou libereckou hospodu; konkrétní podnik nelze bezpečně určit.",
+    "performers": [
+      "S.P.S."
+    ],
+    "description": "První skutečný koncert pražské punkové skupiny S.P.S. proběhl v listopadu 1988 v jedné liberecké hospodě. Podle ČT Bigbít se uskutečnil za asistence Veřejné bezpečnosti.",
+    "excluded_pre_event": "Vystoupení pro přátele v pražském agitačním středisku bylo předpremiérou, nikoli prvním skutečným koncertem."
+  },
+  "band": {
+    "name": "S.P.S.",
+    "fullname": "Snížená pracovní schopnost",
+    "country": "CZ",
+    "city": "Praha",
+    "formed": "1988-09",
+    "genre": [
+      "punk"
+    ],
+    "founding_lineup_at_event": [
+      "Zdeněk Růžička – zpěv, kytara",
+      "Jiří Šebek – zpěv, kytara",
+      "Lukáš „Brouk“ Brouček – baskytara",
+      "Karel Zelenka – bicí"
+    ]
+  },
+  "relationships": [
+    {
+      "from": "S.P.S.",
+      "relation": "performed_at",
+      "to": "První koncert S.P.S.",
+      "verification": "verified",
+      "source": "SRC-SPS-CT-BIGBIT"
+    },
+    {
+      "from": "První koncert S.P.S.",
+      "relation": "took_place_in",
+      "to": "Liberec",
+      "verification": "verified",
+      "source": "SRC-SPS-CT-BIGBIT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-SPS-CT-BIGBIT",
+      "title": "S.P.S. (Snížená pracovní schopnost) – Kapely – Bigbít",
+      "publisher": "Česká televize",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2674-s-p-s-snizena-pracovni-schopnost/",
+      "supports": [
+        "Vznik S.P.S. v září 1988",
+        "Zakládající sestava",
+        "Předpremiérové vystoupení v pražském agitačním středisku",
+        "První skutečný koncert v listopadu 1988 v blíže neurčené liberecké hospodě"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Přesný den koncertu",
+    "Název a adresa liberecké hospody",
+    "Případné další účinkující"
+  ],
+  "production_imported": false
+}
