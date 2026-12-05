@@ -173,3 +173,24 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 - Personální vazby Brix Bar Bandu: Zdeněk Dudka předtím působil v Obelisku, HK Botulin Bandu a projektu Josef Novák; po přestěhování do Jičína vytvořil Pokojíček. Janek Soldán se připojil k Brix Bar Bandu kolem roku 1987 a následně založil Bílkovy myši. Samostatné profily těchto projektů nebyly založeny, protože jejich punková žánrová relevance není zatím doložena.
 - Zdroje: https://www.pametnaroda.cz/cs/miksik-antonin-20180208-0 ; https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=95 ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2713-krecovy-zily/ ; https://www.pametnaroda.cz/cs/pribyl-jiri-1966?clipId=311567 ; https://www.pametnaroda.cz/cs/klic-jaroslav-1959 ; https://www.pametnaroda.cz/cs/soldan-jan-20170703-0 ; https://www.pametnaroda.cz/cs/sedlar-miroslav-1958 .
 - Produkční import neproveden.
+
+
+## Jankova svatba, Libina 1985 a další uničovské vazby (2026-12-05)
+
+### Jankova svatba – event 000859
+- Původně provizorní záznam „Undergroundová akce u Libiny – leden 1986“ byl podle Paměti národa a Ears & Wind Records ztotožněn s **Jankovou svatbou dne 25. 1. 1986** v kulturním domě v Obědné (součást Libiny).
+- Nové venue **000198 Kulturní dům Obědná**. Paměť národa uvádí přes 300 návštěvníků a devět účinkujících: Adolf Morgenstern, Povinná slepota, Střeštidlo, Žaludeční vředy, Krokodýlova skupina, Hudební hluch, Největší svině, Posádková Hudba Marného Slávy a Prasidets.
+- Krokodýlova skupina je alias Brix Bar Band 000900. Vydavatelský katalog Ears & Wind Records uvádí poslední jméno jako „Präsidents“; zachováno jako nejistá pravopisná varianta.
+- Nahrávku na magnetofon Unitra M1417 pořídil Halfskin. Nahrávky vyšly později v rámci alba Jankova svatba – Obědné 25.1.1986.
+
+### Nové profily 000901–000906
+- **000901 Povinná slepota** – Uničov, založena 1983; Ježek, Joža Sajrajt, Marcel, Želva, m.a.ros, Roze; po dvou letech Čunin (housle). Původní fáze do 1988, obnovení 1991 a další návrat 2013.
+- **000902 Střeštidlo**, **000903 Žaludeční vředy**, **000904 Prasidets/Präsidents** – zatím doložené pouze jako účinkující na Jankově svatbě; původ a sestavy nejsou ověřeny.
+- **000905 Bílkovy myši** – skupina spojená s Jankem Soldánem; další doložení členové Jura „Čunín“ Žák, Aleš Velčovský a Česťa ze Zábřehu (trubka). Účast na menších festivalech na zahradě Jaroslava Bílka v Oskavě 1985.
+- **000906 Dvě hodiny pohromadě** – doloženy na fotografii z tajného festivalu v Oskavě 1985; bez dalších ověřených údajů.
+
+### Festival Jana Soldána v Libině – event 000873
+- Samostatný festival v roce 1985, plánovaný v hospodě v centru Libiny a po zákazu přesunutý na pole za obcí. Měl být rozlučkou Soldánova bratra Zdeňka před vojnou. Přesný den, konkrétní hospoda a line-up nejsou známy; event proto zůstává na úrovni roku bez účinkujících.
+- Paměť národa dále dokládá tři menší tajné festivaly na zahradě Jaroslava Bílka v Oskavě v roce 1985; hrály tam mimo jiné Bílkovy myši, Dvě hodiny pohromadě, Pod hladinou a Posádková Hudba Marného Slávy. Tyto tři akce zatím nejsou rozděleny do samostatných eventů, protože pramen neidentifikuje konkrétní line-up každého z nich.
+- Otevřený rozpor: statek Jaroslava Bílka v Oskavě versus Statek Janka Soldána 000086. Bez přesné identifikace neměnit stávající venue a nevytvářet duplicitní záznam.
+- Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
