@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "recovering",
+  "state": "committed",
   "transaction": {
     "transaction_id": "mrtvy-miminka-1984-1985-20261205-29",
     "prepared_at": "2026-12-05T14:46:00+01:00",
@@ -18,9 +18,6 @@
       ],
       "venue": [],
       "event": [
-        "000029",
-        "000030",
-        "000031",
         "000032",
         "000033",
         "000034"
@@ -54,7 +51,7 @@
       "Mrtvý miminka canonical name is supported by ČT Bigbít; MM, M M and Mrtvá miminka are aliases, not separate profiles.",
       "Plexis P.M. is the early name of Plexis; Zastávka Mileč's M.P. provoz is an alias, not a separate band; A 64's early name Plastelína is an alias.",
       "Legacy IDs 000668, 000037, 000611 and 000231 are preserved in archived source dossiers only and are not reused in the active catalogue.",
-      "Temporary event IDs 000029–000031 are retired for this transaction; final event IDs are 000032–000034. No venue or tour is created."
+      "No new venue or tour is created within the Mrtvý miminka transaction; all event venues are unknown or insufficiently identified."
     ],
     "checklist": {
       "audit_previous_transaction_and_recent_commits": true,
@@ -71,13 +68,13 @@
       "update_band_and_event_indexes": true,
       "reserve_counters": true,
       "validate_all_json_and_links": true,
-      "update_checkpoint_and_work_log": false,
-      "update_status_last": false,
-      "final_read_back": false,
-      "final_commit": false
+      "update_checkpoint_and_work_log": true,
+      "update_status_last": true,
+      "final_read_back": true,
+      "final_commit": true
     },
-    "notes": "Recovery completed for ID collisions. Temporary event IDs 000029–000031 were retired and their files removed; replacement events 000032–000034 are active and indexed. Concurrently existing venue 000015 Baráčnická rychta is counted. Current active tree: 60 bands, 15 venues, 31 events, 0 tours; counters: 60/15/34/0. No same-type duplicate IDs. Research note and checkpoint/status still to be written. Production import=false.",
-    "validation": "Fresh read-back verified all 4 new band profiles and 3 final event records; all parse as JSON, filenames match record IDs, and sources arrays are nonempty. Band indexes A/M/P/Z contain 000060/000057/000058/000059 exactly once. Event indexes 1984 and 1985 contain 000032/000033 and 000034 respectively; retired IDs 000029–000031 are absent from files and indexes. Event band_id references resolve to active band profiles: 000057, 000058, 000059, 000060 and existing Radegast 000021. Current Git tree counts 60/15/31/0, no duplicate IDs by type. Counters last allocated IDs 60/15/34/0. Production import=false.",
+    "notes": "Recovery completed: event IDs 000029–000031 were retired and the three Mrtvý miminka events were reissued as 000032–000034. All old duplicate files were deleted and indexes repaired. Concurrent Orchestr Bissext work preserved: profile 000054 updated, venue 000015 Baráčnická rychta created and indexed, event 000002 annotated with an unresolved Parník Vokna match. Orchestr Bissext events will be re-created only after this transaction commits, using new IDs 000035–000037. Production import=false.",
+    "validation": "Recovery read-back passed. Four band profiles 000057–000060 and three event files 000032–000034 parse. Event 000032 links 000057/000058/000059; event 000033 links 000060/000058/000057; event 000034 links 000057/000058/000021. Indexes A/M/P/Z and event years 1984/1985 contain the new paths exactly once; retired event files 000029–000031 are deleted. Active Git tree: 60 bands, 15 venues, 31 events, 0 tours; counters high-water 60/15/34/0 and status counts 60/15/31/0. No duplicate active IDs. Venue 000015 and Orchestr Bissext 000054/event 000002 edits are separate concurrent branch writes and are preserved. Production import=false.",
     "retired_ids": {
       "event": [
         "000029",
@@ -92,113 +89,100 @@
     ],
     "research_files": [
       "research/artist-network/mrtvy-miminka-1984-1985.md"
-    ]
+    ],
+    "completed_at": "2026-12-05T14:55:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
-    "completed_at": "2026-12-05T14:46:00+01:00",
+    "transaction_id": "mrtvy-miminka-1984-1985-20261205-29",
+    "completed_at": "2026-12-05T14:55:00+01:00",
     "entity_ids": [
-      "000056",
-      "000012",
-      "000013",
-      "000014",
-      "000025",
-      "000026",
-      "000027",
-      "000028",
-      "000055"
+      "000057",
+      "000058",
+      "000059",
+      "000060",
+      "000032",
+      "000033",
+      "000034"
     ],
     "files": [
       {
-        "path": "json/band/cz/s/000056_sanov-1.json",
-        "blob_sha": "6cee7a20025b400c3d59ebafb6e64145be5e28fe"
+        "path": "json/band/cz/m/000057_mrtvy-miminka.json",
+        "blob_sha": "fc4bd389468d9fa76cdf726a4b457e13c98110f1"
       },
       {
-        "path": "json/venue/cz/000012_kulturni-stredisko-opatov.json",
-        "blob_sha": "b290d87d2e5cef1ff8478f8cf93a3fa2e4c96688"
+        "path": "json/band/cz/p/000058_plexis.json",
+        "blob_sha": "a1a80e377587daf1587fca2d9f2ea8fd1bfc469a"
       },
       {
-        "path": "json/venue/pl/000013_sal-vysoke-skoly-umeleckoprumyslove.json",
-        "blob_sha": "13a43347e7d4c209d64fa6c22c8564c349d417aa"
+        "path": "json/band/cz/z/000059_zastavka-milec.json",
+        "blob_sha": "e7de75927c6637b9020a1294a470691282c75c5a"
       },
       {
-        "path": "json/venue/dk/000014_den-gra-hal.json",
-        "blob_sha": "b97e8ebdbe41a8fb0841b82465bc75d18bb939c9"
+        "path": "json/band/cz/a/000060_a-64.json",
+        "blob_sha": "fb4193ba319902387a1ff56d6714d2c379ea51b3"
       },
       {
-        "path": "json/event/cz/1985/09/1985-09-13_000025_premiera-gorleben.json",
-        "blob_sha": "7b05e6438f2ea15c529d9495e7ad79f7e23f4f3b"
+        "path": "json/event/cz/1984/09/1984-09-xx_000032_punkova-svatba-slunecna.json",
+        "blob_sha": "163b473a86287e9a169b821a611cfb343bf90550"
       },
       {
-        "path": "json/event/sk/1986/12/1986-12-06_000026_derniere-gorleben.json",
-        "blob_sha": "2d3daa94c93d71721cec9996248ac2cdbfd3616d"
+        "path": "json/event/cz/1984/10/1984-10-xx_000033_kladno-a64-plexis-mrtvy-miminka.json",
+        "blob_sha": "ef31c470dd6bd865795706c520c5552d2a063ffa"
       },
       {
-        "path": "json/event/pl/1989/11/1989-11-05_000027_festival-nezavisle-kultury.json",
-        "blob_sha": "d442bb4050b408fec2bcb4550897196ba59a94d0"
+        "path": "json/event/cz/1985/xx/1985-xx-xx_000034_stara-lysa-punkova-akce.json",
+        "blob_sha": "90dbca49cc7603c8eb72edd4288da2f9fe11369e"
       },
       {
-        "path": "json/event/dk/1989/12/1989-12-02_000028_permutant-89.json",
-        "blob_sha": "878d8fe9eae543bb6966fc6186c43b5bca23bcaa"
-      },
-      {
-        "path": "json/band/cz/m/000055_mch-band.json",
-        "blob_sha": "8d47e4bad9ebe0b2d3aec8291e534688d2e80421"
-      },
-      {
-        "path": "json/index/indexb_cz_s.json",
-        "blob_sha": "bbc942405f9ac40287664a226d10979d867bfbac"
-      },
-      {
-        "path": "json/index/indexv_cz.json",
-        "blob_sha": "09bf527d34381d0afc2d4cf85cb191b45cfc2919"
-      },
-      {
-        "path": "json/index/indexv_pl.json",
-        "blob_sha": "5e1bcf17b49c46de63628f861f4e9cbc426e99d8"
-      },
-      {
-        "path": "json/index/indexv_dk.json",
-        "blob_sha": "7c8f7ea76327661108d4e02a8397428371d99a3c"
+        "path": "json/index/indexe_cz_1984.json",
+        "blob_sha": "51372a2340c85257e5c6fae949cc1aeb6d5bd03b"
       },
       {
         "path": "json/index/indexe_cz_1985.json",
-        "blob_sha": "baab69ff497095c81a1993f355e330ea5fe17895"
+        "blob_sha": "3150e6cc342e0aad698836d81a5b2fea1bd6af3b"
       },
       {
-        "path": "json/index/indexe_sk_1986.json",
-        "blob_sha": "7fd3f5c76b90b7ab44f1c475c129672ce79383d1"
+        "path": "json/index/indexb_cz_a.json",
+        "blob_sha": "14bf4a23cde72fc4613e773bff9742cf26942019"
       },
       {
-        "path": "json/index/indexe_pl_1989.json",
-        "blob_sha": "88fc11edab22322157bfe8e346b3e1aa70740da1"
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "1c986f0ff0668911dc3a7e9f7b319be8619b8bda"
       },
       {
-        "path": "json/index/indexe_dk_1989.json",
-        "blob_sha": "fb4271acd79413e152f721f0b5e198b42562f662"
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "4746a4ee129903b22337b55a0d0e8dbdcc3ae6d1"
+      },
+      {
+        "path": "json/index/indexb_cz_z.json",
+        "blob_sha": "67e6e361e9d64e95062125006cb845ea85f5b53"
       },
       {
         "path": "counters.json",
-        "blob_sha": "82f96e122d1f978053b4ffe124455fe2906aa72b"
+        "blob_sha": "474101f28dffbb35bd853806e1ce86c8151bcf7b"
       },
       {
         "path": "status.json",
-        "blob_sha": "0e3c7c51036369c2a9ac37d549f3e0fc140e64fa"
+        "blob_sha": "ca533dfd8b07cb49a1867dc3f5c6739c9d5f5ea1"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "7b153820f960d9e381954e27b72df232f400aa9a"
+        "blob_sha": "49bd583a4618e501d0ed4b6191217beab73d69c6"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "2efd2a1f2435da9833d479bda79ef242b5e93662"
+        "blob_sha": "4b6e34cfbf165b38575a9d586e82010220db55c6"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "3f53e47110ef87b11e62a5c6d41bb75d092c2743"
+        "blob_sha": "2b4ecd8ea436ca967cdc1d87137bdd8b8a032c25"
+      },
+      {
+        "path": "research/artist-network/orchestr-bissext-network.md",
+        "blob_sha": "7a548502f5e0616d5252fdc8931406b768a37a36"
       }
     ],
-    "validation": "Fresh read-back verified all 8 entity JSON files and 1 modified band profile; all parse. Event links resolve: 000025→MCH Band 000055/venue 000012; 000026→MCH Band 000055/no venue (source gives only Martin); 000027→MCH Band 000055 + Šanov 1 000056/venue 000013; 000028→MCH Band 000055/venue 000014. All 8 relevant indexes contain each expected entry exactly once with correct relative paths. Counters 56/14/28/0 agree with status.json completed counts. Active Git tree: 56 bands, 14 venues, 28 events, 0 tours; no duplicate IDs within types. No production import."
+    "validation": "60/15/31/0 active; counters high-water 60/15/34/0; no duplicate IDs; production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
@@ -293,5 +277,23 @@
       }
     ],
     "validation": "56/14/28/0; counters/status agree; no duplicate IDs; all new indexes and links verified; production import=false."
-  }
+  },
+  "external_writes_observed": [
+    {
+      "path": "json/band/cz/o/000054_orchestr-bissext.json",
+      "note": "Profile expansion in concurrent Orchestr Bissext branch."
+    },
+    {
+      "path": "json/venue/cz/000015_baracnicka-rychta.json",
+      "note": "New venue, included in global venue count and venue index."
+    },
+    {
+      "path": "json/event/cz/1988/xx/1988-xx-xx_000002_chromekuv-koncert-na-parniku.json",
+      "note": "Added unresolved Orchestr Bissext / Parník Vokna source note; lineup unchanged."
+    },
+    {
+      "path": "json/index/indexv_cz.json",
+      "note": "Includes venue 000015; global counters reconciled."
+    }
+  ]
 }
