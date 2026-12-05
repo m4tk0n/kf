@@ -1,0 +1,42 @@
+{
+  "type": "event",
+  "title": "CHVM – Primaf, 4. 5. 1985",
+  "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=54",
+  "domain": "projektpunk.cz",
+  "reliability": "high",
+  "note": "Přesné datum a klub jsou uvedeny u živého záznamu CHVM Live Bratislava.",
+  "sources": [
+    {
+      "url": "https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=54",
+      "note": "Oddíl CHVM, Live Bratislava: live 4. 5. 1985, Bratislava, klub Primaf; sedm skladeb."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000553",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000163",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
