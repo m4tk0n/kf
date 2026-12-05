@@ -1,13 +1,12 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "modry-tanky-rockfest-friday-appearance-link-20261205-17",
+    "transaction_id": "modry-tanky-rockfest-1987-photo-date-conflict-20261205-18",
     "prepared_at": "2026-12-05",
-    "operation": "link_first_modry_tanky_rockfest_appearance_to_friday_1_april_and_preserve_sunday_conflict",
+    "operation": "document_punkcz_1987_photo_caption_conflict_without_creating_unsupported_event",
     "entity_types": [
       "band",
-      "event",
       "research"
     ],
     "reserved_ids": {
@@ -17,32 +16,30 @@
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/m/000024_modry-tanky.json",
-      "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json"
+      "json/band/cz/m/000024_modry-tanky.json"
     ],
     "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "Fobiazine 2023 states first Modry Tanky Rockfest 1988 appearance was Friday before the show was interrupted for technical reasons.",
-      "The official poster dates the Friday Tvrdé jádro program to 1 April 1988; attach one performed appearance to event 000006.",
-      "Fobiazine states a second Sunday appearance in the block Jen pro ten dnešní den, while the poster assigns a same-named block to Saturday 2 April; preserve the discrepancy and do not create a Sunday event yet."
+      "Punk.cz discussion dated 14 January 2008 contains a photo captioned Modry Tanky Rock fest Praha 1987.",
+      "The linked photo is a live performance image, but the caption/date/performer identity are not independently authenticated.",
+      "CT Bigbit and later Fobiazine/Pork Pie histories place the band's concert debut in March 1988 at Noutonice; the Punk.cz caption conflicts with these accounts.",
+      "No 1987 event or event-band link is created pending verification of the photograph's date and identity."
     ],
     "checklist": {
-      "read_event_and_profile": true,
-      "verify_poster_and_secondary_source": true,
-      "update_event_lineup": true,
-      "update_band_profile": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "update_status": true,
-      "read_back": true,
-      "final_commit": true
+      "read_forum_context": false,
+      "inspect_linked_photo": false,
+      "compare_band_histories": false,
+      "update_band_profile": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "update_status": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Only one existing event and band profile are to be updated. No new IDs, event records, venue records or index changes.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified event 000006 contains Modry Tanky 000024 as performed with billing=null and source Fobiazine; band profile 000024 records first Friday set and unresolved second Sunday set. Research note, checkpoint, WORK-LOG, REPAIR-LOG and status all document the evidence and poster discrepancy. No new IDs, no new event, no index or counter change; counters remain 25/8/14/0. Production import=false."
+    "notes": "Evidence conflict only. No new IDs, event records, event lineups, indexes or counters."
   },
   "last_completed": {
     "transaction_id": "modry-tanky-rockfest-friday-appearance-link-20261205-17",
