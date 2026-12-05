@@ -1811,3 +1811,12 @@ Zdroje: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; https://www.nas
 ### Další pokračování
 - Doplnit zbytek roku 1990: Petynka, Nová Ves u Havlíčkova Brodu, pardubická Zilvarova akce a další koncerty; rozlišit nejisté zmínky z přelomu 1990/1991.
 - Poté 1991–1995; roky 1996–2000 již neopakovat.
+
+
+### Našrot – doplnění identit z line-upů 1990
+
+- Založeny historické profily **Chronická nevinost 000865**, **Do zdi 000866**, **Stalinovy oběti 000867** a **Aku-Aku 000868** podle dobových a institucionálních pramenů.
+- Event **000716** nyní obsahuje kompletní dvanáctičlenný line-up z Melodie 3/90: Našrot, Chronická nevinost, KudyKam 000214, Znouzectnost 000144, Braník 000603, Orlík 000602, Tři sestry 000223, Do zdi, Stalinovy oběti, Svobodný slovo 000216, E!E 000032 a Plexis 000037. Event type opraven na `concert`.
+- Event **000720** propojen s Aku-Aku 000868. Profil a source dossier Našrotu rozšířeny o nové identity.
+- Event 000150 – jméno Tátova vepřová pečínka sjednoceno s profilem 000585.
+- Counters: band **868**, venue **195**, event **721**, tour **5**. Produkční import neproveden.
