@@ -1,14 +1,3 @@
-## Krok 36 – ABS: rozlišení možného homonyma Pavla Doležala
-- Datum: 2026-12-05
-- Záměr: prověřit osoby spojené s novými kapelami v oficiálních evidencích ABS a nepřipsat archivní záznam nesprávnému člověku.
-- Provedeno: vyhledávání na oficiální doméně ABS a kontrola přepisu PDF `APOPCB_2.pdf`, str. 114, „Evidenční kniha archivovaných svazků“. Záznam obsahuje Pavla Doležala, datum narození 16. 10. 1966, krycí jméno KAMIL a organizační údaj S1, III/3. Další veřejné PDF výsledky ukázaly i jiné osoby stejného jména.
-- Rozhodnutí: nelze potvrdit, že jde o kytaristu Pavla „Pafku“ Doležala z Kmitacího Adaptéru/N.V.Ú.; hudební zdroje neuvádějí datum narození. Záznam ani krycí jméno KAMIL se proto s hudebníkem nespojují. Samotný archivní záznam není důkazem spolupráce ani viny.
-- Neúspěšné/otevřené hledání: dotazy na Petra Hrabalika, Jiřího Dvořáka, Josefa Bártu, Štěpána Málka a Pavla Bivoje Leiera nepřinesly jednoznačnou identifikaci. Přímý fulltext eBadatelny, rejstříky a sousední inventární jednotky nebyly prohledány; nejde o negativní výsledek ABS.
-- Změněné soubory: `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné entity, ID, indexy, counters ani produkční data nebyly změněny.
-- Ověření: nález je popsán s přesným typem pramene a URL; identita hudebníka zůstává otevřená, žádná archivní vazba nebyla přidána do profilu kapely.
-
-
-
 ## Krok 37 – Strukturovaný line-up Hrádku a síť Hudebního hluchu
 - Datum: 2026-12-05
 - Záměr: dokončit ověřený line-up Hrádku v květnu 1988, doplnit profily účinkujících a rozšířit síť o doloženou produkci Hudebního hluchu v Rožnově 1986.
@@ -22,12 +11,14 @@
 
 
 
+
 ## Krok 38 – Finální read-back, zdrojové URL a opravy profilu
 - Datum: 2026-12-05
 - Provedeno: znovu načteno všech osm nových band profilů, event 000020 a 000021, indexy G/H/K/M/N/Z a event indexy 1986/1988, counters, status a dokumentace. Všechny entity parsují jako JSON, identity_id odpovídá ID, line-up eventu 000020 odkazuje na existující profily a event 000021 na Hudební hluch 000031.
 - Opraveny URL ČT Bigbít pro Hudební hluch, Naše žití a Maamu na kanonické cesty s /ceskoslovensko/. Profil Maamy doplněn o skutečnost, že nikdy veřejně nekoncertovala a její „koncerty“ byly zvukové happeningy. Profil Našrotu zpřesněn: kapelu založili Hraboš a Martha v březnu 1988, Jouza se připojil zhruba o měsíc později; doplněna diskografie do roku 2000. Profil Záře doplněn o Hrádek č. 1 (1985) a č. 2 (1986).
 - Kontrola katalogu: aktivní strom 37 band / 9 venue / 21 event; žádné duplicitní aktivní ID. Event 000020 má sedm potvrzených účinkujících, Hrádek u Nechanic; stará cesta s variantou Hrádek u Hořic odstraněna. Event 000021 je pouze roční záznam z Rožnova, bez vymyšleného dne či venue.
 - Counters a status se shodují: band=37, venue=9, event=21, tour=0. Status.json byl zapsán až po validaci ostatních souborů. WRITE-STATE byl po závěrečném read-backu uzavřen jako committed. Produkční import neproveden.
+
 
 
 ## Krok 39 – Jankova svatba v aktivním staging katalogu
@@ -41,6 +32,7 @@
 - Nový stav po zápisu: counters 47/10/22/0. Produkční import neproveden.
 - Další větev: samostatná svatba Romana Moravce v Obědném 8. 11. 1986 a možné další koncerty v Obědném; porovnat s ABS jednotkou 1539 bez předčasného sloučení.
 
+
 ## Krok 40 – Oddělení druhé svatby v Obědném a předběžný line-up
 - Datum: 2026-12-05
 - Zdroje: Klikotoč Records „Dnes v Obědné je svatba“, Paměť národa – Antonín Mikšík, Spodní proudy a ČT Bigbít.
@@ -50,3 +42,13 @@
 - ABS AKR 36, jednotka 1539, uvádí pro Obědné v roce 1986 odlišný seznam kapel bez data a názvu akce. Není sloučen ani s Jankovou svatbou, ani se svatbou Romana Moravce.
 - Krokodýl není automaticky propojen s Brix Bar Bandem 000039; Řeřicha a vztah názvů Duševní otřes / Duševní deprese – Otřes / Otřes zůstávají nevyřešeny.
 - Aktivní katalog se nemění: 47 kapel, 10 míst, 22 akcí, 0 turné. Žádné nové ID. Produkční import neproveden.
+
+## Krok 41 – Ověření line-upu svatby Romana Moravce a oprava předběžného závěru
+- Datum a čas: 2026-12-05 14:11 CET
+- Povinný audit před pokračováním: poslední Git commit 82936731d3be9a07a62f544684ee9324b647c92e; WRITE-STATE committed; counters/status 47/10/22/0. Aktivní Git tree: 47 band, 10 venue, 22 event; ID v aktivních názvech souborů jedinečná. Band indexy obsahují 47 položek bez duplicit uvnitř typu; roční event indexy 22 položek; venue indexy 10. Kontrola všech 22 event souborů potvrdila unikátní event ID. Žádné nové katalogové ID zatím rezervováno.
+- Zásadní oprava: kniha *Komunistická strana versus mládež, léta osmdesátá* (výňatek „Kniha v barvě krve“, s. 364–365, PDF str. 1) reprodukuje přípis Antonína Mikšíka z 21. 5. 2020. Mikšík jmenuje na svatbě Romana Moravce: Romana Řeřichu, uničovský Kilashica Band, Starou dobrou ruční práci, Elektrickou svini, Zlínskou dlažbu, Duševní otřes z Rožnova, Absolutní bezedno a pražské Hally Belly; při zásahu právě hráli Hally Belly. Hally Belly tedy **jsou potvrzenými účinkujícími**, nikoli jen nedatovanou stopou jiné akce. Předchozí checkpointový závěr o nepotvrzené účasti se tímto ruší.
+- Roman Řeřicha je v prameni osoba/hudebník, nikoli kapela; nebude pro něj vytvářen band profil. Kilashica Band je alias Brix Bar Bandu 000039 podle ČT Bigbít; „Krokodýl“ v katalogu Klikotoč je přezdívka Zdeňka Dudky, nikoli další kapela.
+- Line-up: sedm kapel + Roman Řeřicha jako nekapelní účinkující. Nové kapelní identity: Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes (Rožnov pod Radhoštěm) a Hally Belly. Duševní deprese – Otřes z inventáře ABS zůstává samostatným nevyřešeným názvem; neslučovat s Otřesem z Rožnova.
+- Datum: Klikotoč Records a VONS/Paměť národa uvádějí 8. 11. 1986; kniha uvádí 9. 11. 1986. Mikšík popisuje zásah kolem půlnoci. Pro event se zachová 8. 11. podle katalogu nahrávky a dobového bulletinu; rozdíl na 9. 11. bude výslovně uveden v poznámce.
+- Individuální veřejné dotazy na eBadatelna/ABS pro šest kapel (Stará dobrá, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes, Hally Belly) nevrátily další jednoznačné jmenné záznamy. ABS AKR 36, inv. jednotka 1539, obsahuje „Hali Beli“, Starou dobrou ruční práci a Otřes z Rožnova, ale bez data/názvu akce; nepoužívá se jako samostatný důkaz účasti na svatbě. Přímý fulltext eBadatelny a studium kartonu 208 zůstávají otevřené.
+- Legacy source dossier ID 000876 a band IDs 000229, 000892, 000912–000915 jsou z předchozího katalogu; zůstávají jen archivními odkazy, nikoli aktivními ID. Aktivní katalog se zatím nemění. Produkční import neproveden.
