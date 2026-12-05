@@ -53,3 +53,10 @@ Diplomová práce Anny Vlčkové poskytuje širší orientační rámec: českob
 1. Ověřit, zda Jan Král a Tomáš Maxa z Fellows jsou totožní s osobami v Prospektu, pomocí dobových fotografií, rozhovorů, regionálního tisku nebo přímých svědectví.
 2. Prověřit další českobudějovické kapely z přehledu Anny Vlčkové, zejména Klíče, Patent, Boule, He Band a ATD; nejprve porovnat s existujícími profily.
 3. Vytěžit konkrétní koncertní chronologii The Fellows a ověřit, zda lze identifikovat jednotlivé akce v Besedě a dalších sálech.
+
+
+## Ověřená personální návaznost na Parkán (2026-12-05)
+
+Vlastní historie Parkánu potvrzuje, že zpěvák Tomáš Maxa (Máša) přišel do předchůdce Parkánu, skupiny Park „X“, z bývalých **The Fellows 000691**. Stejný text uvádí, že se v roce 1989 vrátil do Parkánu z **Prospektu 000690** a přivedl bubeníka Libora Špatného. Tím je doložena personální návaznost The Fellows → Park X/Parkán a Prospekt → Parkán přes Tomáše Maxu. Tato informace odstraňuje dřívější nejistotu ohledně totožnosti Tomáše Maxy mezi těmito třemi kapelami. Shodná jména Tomáše Maxy v Klíčích a Hroších zůstávají bez přímého propojení.
+
+Zdroj: https://kapelaparkan.cz/nas-pribeh
