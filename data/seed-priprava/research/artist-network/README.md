@@ -2522,6 +2522,6 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 
 ### Další přesné pokračování
 
-1. Dohledat původní Rockfest ’88 Zpravodaj a *Melodii* 6/1988, zejména datum vystoupení Tří sester a Modrých tanků v rámci Tvrdého jádra; rozhodnout, zda jde o 1. 4. nebo další den festivalu.
-2. Ověřit skutečné odehrání pěti kapel, které zůstávají pouze scheduled podle plakátu: F.P.B., Majklův strýček, Visací zámek, Zóna A a Už jsme doma.
-3. Poté rekonstruovat program 2.–3. 4. 1988 a pokračovat HNF 1987 a Jihlava 1985–1986.
+1. Dohledat původní Rockfest ’88 Zpravodaj a *Melodii* 6/1988; ověřit skutečné odehrání tří dosud pouze plánovaných kapel: F.P.B., Majklův strýček a Už jsme doma.
+2. Upřesnit přesné zařazení dvou vystoupení Modrých tanků v rámci Tvrdého jádra v dubnu 1988; nepřipojovat je k 1. 4. bez důkazu.
+3. Rekonstruovat program 2.–3. 4. 1988 a pokračovat doloženými koncerty HNF v roce 1987 a chronologicky v Jihlavě a okolí 1985–1986.
