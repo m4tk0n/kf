@@ -2828,3 +2828,12 @@ Po uzavření transakce Mrtvý miminka byly tři historické akce Orchestru Biss
 - **000037** – poslední koncert Orchestru Bissext, 13. 6. 1990, Baráčnická rychta **000015**, Louny.
 Všechny tři eventy odkazují na jedinou identitu bandu **000054**. Indexy CZ 1980, 1984 a 1990 byly zpětně ověřeny; v aktivním Git stromu nejsou duplicitní ID.
 Aktuální staging: **60 kapel, 15 míst, 34 akcí, 0 turné**; counters high-water **60/15/37/0**. ID 000029–000031 jsou retired, 000032–000034 patří Mrtvý miminka.
+
+
+## Dokončená větev – IQ:60, Létorocky a Třanovice (10 hran)
+
+- Nové profily: IQ:60 **000061**, Brachyblast **000062**, PBK Blues **000063**, PbK I **000064**, Druhá směna kovošrotu **000065**, Krach **000066** a Třírychlostní Pepíček **000067**. Adolf Morgenstern **000038** a Radegast **000021** zůstávají existující profily.
+- Event **000039 – Létorocky**, Žilina/VŠD, prosinec 1982: IQ:60, Krach a Třírychlostní Pepíček.
+- Event **000038 – Hudební přehlídka**, Třanovice, začátek října 1987 (rok odvozen z kontextu; zdrojový článek jej neuvádí výslovně): PbK I, Adolf Morgenstern, Radegast, PBK Blues, IQ:60, Brachyblast a Druhá směna kovošrotu / „Hele, nemáš nějaký drobný?“.
+- Třanovický kulturní dům není přesně identifikován; venue_id zůstává null. PbK I není sloučeno s PBK Blues. Druhá směna kovošrotu není sloučena s hradeckým Hudebním hluch/Druhou směnou v kovošrotě.
+- Deset hran je vypsáno v `iq60-tranovice-1982-1987-network.md`. Produkční import neproveden.

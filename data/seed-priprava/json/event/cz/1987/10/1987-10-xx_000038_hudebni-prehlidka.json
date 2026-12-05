@@ -1,0 +1,82 @@
+{
+  "type": "event",
+  "id": "000038",
+  "title": "Hudební přehlídka",
+  "date": "1987-10-xx",
+  "start_date": "1987-10-xx",
+  "end_date": "1987-10-xx",
+  "country": "CZ",
+  "city": "Třanovice",
+  "venue_id": null,
+  "venue_name": "místní kulturní dům",
+  "tour_id": null,
+  "event_type": "festival",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000064",
+      "name": "PbK I",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000038",
+      "name": "Adolf Morgenstern",
+      "participation_status": "performed",
+      "billing": 2
+    },
+    {
+      "band_id": "000021",
+      "name": "Radegast",
+      "participation_status": "performed",
+      "billing": 3
+    },
+    {
+      "band_id": "000063",
+      "name": "PBK Blues",
+      "participation_status": "performed",
+      "billing": 4
+    },
+    {
+      "band_id": "000061",
+      "name": "IQ:60",
+      "participation_status": "performed",
+      "billing": 5
+    },
+    {
+      "band_id": "000062",
+      "name": "Brachyblast",
+      "participation_status": "performed",
+      "billing": 6
+    },
+    {
+      "band_id": "000065",
+      "name": "Druhá směna kovošrotu",
+      "participation_status": "performed",
+      "billing": 7
+    }
+  ],
+  "lineup_note": "Dobová reportáž uvádí pořadí vystoupení: PbK I, Adolf Morgenstern, Radegast, PBK & blues, IQ 60, Brachyblast a Druhá směna kovošrotu (v té době „Hele, nemáš nějaký drobný?“). Začátek akce byl v 19:00. Reportáž říká „začátkem října“ a že se přehlídka konala po několika letech; rok 1987 je odvozen z obnovené činnosti IQ:60 na jaře 1987 a potvrzení několika vystoupení v Třanovicích po tomto návratu v ČT Bigbít. Samotný článek rok výslovně neuvádí. První ročníky se konaly na zemědělské usedlosti, ale tato přehlídka se kvůli změně vlastnictví přesunula do místního kulturního domu. Přesný název budovy není znám, proto není vytvořen venue profil.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_04_ocr.pdf#page=3",
+      "note": "Primární dobová reportáž „Severní Morava taky žije“, Voknoviny 4/1988, s. 3: začátek října, kulturní dům v Třanovicích, začátek v 19:00, přesné pořadí sedmi vystupujících a alternativní název poslední kapely."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2684-iq-60/",
+      "note": "ČT Bigbít: návrat IQ:60 na jaře 1987 a několik dalších akcí v Havířově a Třanovicích; opora pro datování přehlídky do října 1987, nikoli samostatný důkaz přesného dne."
+    },
+    {
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=105",
+      "note": "Lukáš Haberland, Kapitoly z undergroundu na Severní Moravě, s. 105: kontext festivalů v Třanovicích a jejich přesunu ze zemědělské usedlosti; nezaměňovat ročníky 1982, 1983, 1985, 1986 a pozdější přehlídku."
+    }
+  ]
+}

@@ -1,26 +1,3 @@
-## Krok 47 – MCH Band: Gorleben a zahraniční koncertní větev
-- Datum a čas: 2026-12-05 14:31 CET
-- Audit před pokračováním: poslední transakce antirockfest-86-kamenec-1986-20261205-27 je committed; counters/status 55/11/24/0; aktivní tree 55 band / 11 venue / 24 event; bez duplicitních ID. Volná aktivní ID: band 000056, venues 000012–000014, events 000025–000028. MCH Band 000055 je již aktivní, profil má 6 zdrojů.
-- MCH Band archiv a fotografický archiv: premiéra programu Gorleben 13. 9. 1985 v Kulturním středisku Opatov (Praha); derniéra programu 6. 12. 1986 v Martině. Uni článek MCH Band 1985–1987 potvrzuje premiéru a programovou historii.
-- Festival nezávislé české a slovenské kultury ve Wrocławi probíhal 3.–5. 11. 1989; MCH Band a Šanov 1 vystoupily 5. 11. v sále Vysoké školy uměleckoprůmyslové, s Adamem Michnikem. MCH archiv přímo uvádí oba soubory.
-- Permutant ’89 – Festival for performance, experimental music and video: MCH Band poprvé na Západě, Den Grå Hal, Christiania, København, 2. 12. 1989.
-- Šanov 1: aktivní profil v katalogu chybí; ČT Bigbít a CzechMusic potvrzují vznik v Teplicích v září 1987, zakládající sestavu a diskografii. Veřejný webový indexový dotaz site:ebadatelna.cz na „Šanov 1“ nepřinesl jednoznačný výsledek; přímé eBadatelna/fulltext zůstávají otevřené.
-- Gorleben je program/nahrávka MCH Bandu, ne samostatná kapela. MCH Band vystupoval na Antirockfestu 86 jako Extempore; to není další kapela.
-- Zatím žádné katalogové entity, indexy ani counters nebyly změněny. Produkční import neproveden.
-
-
-
-## Krok 48 – Uzavření MCH Band / Gorleben / zahraniční síť
-- Datum a čas: 2026-12-05 14:43 CET
-- Před zápisem ověřen Git strom: 56 band, 14 venue, 28 event, 0 tour; žádné duplicitní aktivní ID v rámci typů. Counters 56/14/28/0; status byl dosud 55/11/24/0 a čekal na finální zápis po připravené transakci MCH.
-- Dokončena transakce `mch-band-gorleben-and-international-1985-1989-20261205-28`: Šanov 1 000056; venues 000012 Kulturní středisko Opatov, 000013 Sál Vysoké školy uměleckoprůmyslové ve Wrocławi, 000014 Den Grå Hal; events 000025 premiéra Gorlebenu, 000026 derniéra Gorlebenu, 000027 Festival nezávislé české a slovenské kultury ve Wrocławi, 000028 Permutant ’89.
-- Event 000025: MCH Band 000055, Praha, 13. 9. 1985, KS Opatov 000012. Event 000026: MCH Band 000055, Martin, 6. 12. 1986, venue neznámé. Event 000027: MCH Band 000055 + Šanov 1 000056, Wrocław, 5. 11. 1989, venue 000013; festival probíhal 3.–5. 11. Event 000028: MCH Band 000055, Den Grå Hal 000014, København, 2. 12. 1989.
-- Indexy CZ/S kapel, CZ/PL/DK míst a CZ 1985, SK 1986, PL 1989 a DK 1989 akcí aktualizovány/vytvořeny. Read-back nových eventů a indexů prošel; každý nový index má unikátní ID.
-- Gorleben zůstává program/nahrávka MCH Bandu, Extempore jednorázové označení téže kapely; žádný duplicitní band profil nevznikl. Zahraniční místa jsou evidována jen kvůli přímým vazbám na české kapely.
-- Současný katalog: 56/14/28/0. Produkční import neproveden.
-- Další větev: Orchestr Bissext 000054 / É Ucho Debil Accord Band; následně Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková 000043 a Křečové žíly 000036.
-
-
 ## Krok 49 – Mrtvý miminka 1984–1985 a oprava kolize ID; rozšíření Orchestr Bissext
 - Datum: 2026-12-05
 - Před zápisem ověřen Git strom, poslední commit a stav journalu. Souběžná transakce Mrtvý miminka měla rezervována ID 000029–000031, zatímco paralelní větev Orchestr Bissext již tato čísla použila. Kolize byla odhalena před uzavřením transakce; žádný existující band ani venue nebyl přepsán.
@@ -55,3 +32,16 @@
 - Všechny tři eventy propojeny s kontinuální identitou Orchestr Bissext / É Ucho Debil Accord Band 000054. Indexy CZ 1980, 1984 a 1990 aktualizovány a read-back ověřen.
 - Parník Vokna 1988 zůstává pouze možnou souvislostí s eventem 000002; bez důkazu totožnosti nebyl Orchestr Bissext přidán do line-upu.
 - Aktivní katalog: 60 band / 15 venue / 34 event / 0 tour; counters high-water 60/15/37/0. ID 000029–000031 retired. Produkční import neproveden.
+
+
+## Krok 52 – Audit a rešerše IQ:60 / Třanovice / Létorocky
+- Datum: 2026-12-05
+- Před zahájením načteny metodika, checkpoint, status, counters, WRITE-STATE, poslední commit a REPAIR-LOG. Journal byl committed; Git tree obsahoval 60 band, 15 venue, 34 event a 0 tour; filename ID kolize nebyly nalezeny. Counters 60/15/37/0, status 60/15/34/0.
+- Primární pramen Voknoviny 4/1988, s. 3, doložil sedm účinkujících v Třanovicích, pořadí a začátek října; rok 1987 je odvozen z ČT Bigbít a obnovení IQ:60. ČT Bigbít doložil Létorocky v Žilině v prosinci 1982 s IQ:60, Krachem a Třírychlostním Pepíčkem.
+- Deduplikace: Adolf Morgenstern 000038 a Radegast 000021 jsou existující profily; PBK & blues normalizováno na PBK Blues; PbK I zůstává samostatná nejistá identita; Druhá směna kovošrotu není sloučena s Hudebním hluch.
+
+## Krok 53 – Zápis a validace desetihopové sítě
+- Datum: 2026-12-05
+- Zapsány band profily 000061–000067, eventy 000038–000039 a indexy B/D/I/K/P/T, CZ 1987 a SK 1982. Přidán výzkumný dossier `iq60-tranovice-1982-1987-network.md`.
+- Třanovice 1987 obsahují sedm doložených účinkujících; Létorocky 1982 tři. Přesná data zůstala v měsíční přesnosti, místa bez potvrzené identity mají venue_id null.
+- Ověření po zápisu: JSON, ID, zdroje, event→band vazby, indexy a čítače; případné chyby opravit před označením transakce committed. Produkční import neproveden.
