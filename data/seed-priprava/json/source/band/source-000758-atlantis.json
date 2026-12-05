@@ -1,0 +1,47 @@
+{
+  "type": "band",
+  "title": "Atlantis – historický profil a účast na festivalu 1968",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1002683&option=com_mdictionary&task=record.record_detail",
+  "domain": "ceskyhudebnislovnik.cz",
+  "reliability": "institutional_secondary",
+  "note": "Brněnská skupina 1966–1974 založená bývalými členy Vulkánu; odborný slovník a Encyklopedie dějin města Brna dokumentují její sestavy, nahrávky a koncertní historii. Účast na festivalu 1968 potvrzuje ČT Bigbít.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000758",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000738",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000580",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ]
+}
