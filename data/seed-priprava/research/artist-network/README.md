@@ -900,3 +900,12 @@ Counters po této dávce: band **714**, venue **170**, event **578**, tour **3**
 - Profily, source dossiers a indexy doplněny. Všechny jsou částečné tam, kde přehled neposkytuje další údaje. Žádné koncertní eventy nebyly vytvořeny bez dat a míst.
 
 Counters po této dávce: band **720**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
+
+
+## Novodur / Telex – zmařená zábava ve Volenicích 1986 (2026-12-05)
+
+- Doplněn profil Telex 000124 o historické názvy Novodur, Armavir a pravopisnou variantu Armaviar; doplněna diskografie a represivní kontext.
+- Založen event **000581 – Taneční zábava Novoduru – Volenice**, 15. 3. 1986, status **cancelled**. Dobový dokument Charty 77 v časopise Listy (XVI/4, červenec 1986, s. 39) dokládá smlouvu uzavřenou na podzim 1985, schválení OKS Strakonice, místní SSM jako pořadatele a zákaz akce dvě a půl hodiny před začátkem. Karel Bouša potvrzuje, že produkce vůbec nezačala; Novodur nevystoupil. Přesný sál není doložen, venue_id zůstává null.
+- ČT Bigbít porovnává zásah ve Volenicích 1986 na zábavě Novoduru se zásahem v Čepřovicích 1984 na zábavě Parkánu (event 000579). Obě události jsou správně klasifikovány jako taneční zábavy, nikoli koncerty.
+- Vytvořena poznámka novodur-volenice-1986.md; doplněn source dossier a indexy T/1986.
+- Aktuální auditní counters po dalších profilech beatové větve: band **720**, venue **171**, event **581**, tour **3**. Produkční import neproveden.
