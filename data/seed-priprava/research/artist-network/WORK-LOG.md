@@ -2,28 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 9 – vytvoření koncertní sítě HNF
-- Datum/čas: 2026-12-05, transakce připravena v 12:15 Europe/Prague
-- Záměr: převést nově ověřené koncertní stopy HNF do aktivního staging katalogu a vytvořit skutečné vazby na místa a další kapely.
-- Provedeno: vytvořeny profily Masomlejn 000002 a Buřinky II 000003; místa Palác kultury 000002, Palác Lucerna – Velký sál 000003 a Klub Žalák 000004; sedm eventů 000003–000009.
-- Koncerty: Zborná 1985; 10 let punku 4. 10. 1986; Rockfest 1987; Rockfest 1988 – Tvrdé jádro; Rock Bilance 88 v Lucerně 3. 12. 1988; poslední koncert HNF v Žaláku 11. 12. 1988; Live Brno-Musilka 1988.
-- Vazby: všech sedm eventů propojeno s HNF 000001; poslední koncert navíc s Masomlejnem 000002 a Buřinkami II 000003. Rockfesty propojeny s Palácem kultury, Rock Bilance s Lucernou a poslední koncert se Žalákem. Musilka zůstává bez venue_id, dokud nebude prostor přesně identifikován.
-- Zdroje: ČT Bigbít, Paměť národa, dobový fanzin Za 2 piva, Punk.cz, Fobiazine, Patriot magazín a oficiální informace o místech. Každý zdroj je uložen přímo u příslušné entity.
-- Ověření: profily, místa, eventy a indexy byly znovu načteny z GitHubu; ID, typy, source pole, line-up vazby a čítače odpovídají. Čítače: band 3, venue 4, event 9, tour 0.
-- Stav: katalogové soubory, indexy, checkpoint, pracovní deník i status.json byly zpětně ověřeny; journal byl následně uzavřen jako committed.
-
-
-## Krok 10 – Rockový kolotoč, Bratislava 1987
-- Datum/čas: 2026-12-05 19:10–19:25 Europe/Prague
-- Záměr: navázat na HNF koncertní síť a ověřit konkrétní slovenskou koncertní stopu z roku 1987.
-- Provedeno: znovu prověřen oficiální koncertní archiv Zóny A, její historie a diskografie; porovnáno se setlist.fm, dochovaným záznamem koncertu a registrem architektury Mladé Gardy.
-- Zjištění: Rockový kolotoč se konal 11. 4. 1987 na Mladé Gardě v Bratislavě. Potvrzeni Zóna A, HNF a Masomlejn. Přesný sál a případní další účinkující nejsou doloženi.
-- Změněné soubory/ID: band 000004 (Zóna A), venue 000005 (Internát Mladá Garda), event 000010; indexy indexb_sk_z.json, indexv_sk.json a indexe_sk_1987.json; counters.json; checkpoint README.
-- Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.zonaa.sk/historia.html ; https://www.zonaa.sk/diskografia.html ; https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-33d1a0d5.html ; https://www.youtube.com/watch?v=uVoCQH2BbeI ; https://register-architektury.sk/objekt/259-internat-mlada-garda ; https://garda.sk/faq/ .
-- Ověření: čerstvé načtení všech tří entit a tří indexů z GitHubu; JSON parsování, typy, ID, datum, tři lineup vazby, venue vazba, inline zdroje a čítače prošly. Produkční import neproveden.
-- Stav: status.json aktualizován, všechny soubory znovu načteny a validovány; journal uzavřen jako committed.
-
-
 ## Krok 11 – Čertovo kolo, Pasienky 1987
 - Datum/čas: 2026-12-05 19:35–20:00 Europe/Prague
 - Záměr: ověřit úplný line-up festivalu Čertovo kolo a propojit všechny doložené kapely, akci a místo.
@@ -51,4 +29,21 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: pražské finále Rockfestu 1987 proběhlo 24.–26. 4. 1987. HNF potvrzuje Pavel Štěpán; ČT Art uvádí sedm laureátů: Z kopce, Buty, Laura a její tygři, Titanic, Betula Pendula, Hudba Praha a Precedens. Konkrétní den ani scéna jednotlivých skupin nejsou známy.
 - Změněné soubory/ID: nové band profily 000014–000018; event 000005 převeden z data pouze rok na rozsah 24.–26. 4. 1987 a přejmenován na datumový soubor; aktualizovány band indexy b/h/p/t a event index 1987; counters.json a checkpoint README.
 - Ověření: čerstvé načtení pěti profilů, eventu, čtyř band indexů, event indexu a čítačů. Všechna ID, zdroje, datumový rozsah, osm účastnických vazeb a venue_id 000002 prošly; starý event soubor byl odstraněn.
+- Stav: status.json byl aktualizován a journal byl uzavřen jako committed.
+
+
+## Krok 14 – audit pramenů Rockfestu 1988
+- Datum/čas: 2026-12-05 21:15 Europe/Prague (čas přípravy journalu)
+- Záměr: prověřit poslední nedokončenou větev checkpointu a oddělit oznámený program od doložených vystoupení.
+- Provedeno: porovnán dobový plakát Rockfestu '88 reprodukovaný v publikaci ÚSTR (PDF str. 176), reportáž Lidových novin z května 1988 (Scriptum OCR, s. 19), profily ČT Bigbít a další biografické prameny.
+- Zjištění: plakát uvádí 1. 4. 1988 v Malém sále Paláce kultury scénu Tvrdé jádro se sedmi kapelami. Lidové noviny potvrzují HNF jako skutečně vystupující; ČT Bigbít potvrzuje Radegast jako první kapelu. Ostatní plakátem uvedené kapely zůstávají plánované. Modrý tanky hrály na Tvrdém jádru dvakrát, ale zdroj neurčuje přesný den.
+- Ověření identity: VZ = Visací zámek; F.P.B. je v ČT Bigbít vedeno jako kapela působící 1980–1987, proto jeho účast v programu 1988 není bez dalšího pramene považována za odehranou.
+- Stav: rešeršní interpretace připravena pro zápis; produkční data nedotčena.
+
+
+## Krok 15 – zápis a validace Rockfestu 1988
+- Datum/čas: 2026-12-05 21:15–21:35 Europe/Prague
+- Záměr: doplnit profily kapel, zpřesnit event 000006 a opravit auditní stav kroku 13.
+- Provedeno: vytvořeny profily F.P.B. 000019, Majklův strýček 000020, Radegast 000021, Už jsme doma 000022, Visací zámek 000023 a Modrý tanky 000024. Event 000006 přejmenován a zpřesněn na 1. 4. 1988; rozlišeny potvrzené a pouze plánované účasti. Aktualizovány indexy f/m/r/u/v a indexe_cz_1988; starý soubor s datem pouze rok odstraněn. V checkpointu doplněna nová větev a další přesné kroky. V kroku 13 opraven zastaralý stav čekající na status.
+- Ověření: čerstvé načtení všech šesti profilů, eventu, šesti indexů a counters.json. Všechny entity mají typ, ID a inline sources; pořadí sedmi položek odpovídá plakátu; performed jsou pouze HNF a Radegast; venue_id 000002; nový index ukazuje na nový soubor; stará cesta vrací 404; čítače band 24 / venue 7 / event 12 / tour 0.
 - Stav: katalogové zápisy a indexy ověřeny; čeká se na aktualizaci statusu a závěrečné uzavření journalu.
