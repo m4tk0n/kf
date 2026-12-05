@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "zona-a-mlada-garda-1988-04-23-20261205-09",
     "prepared_at": "2026-12-05T12:20:00+01:00",
@@ -34,84 +34,82 @@
       "All four performers have existing band profiles; no band IDs or venue IDs are allocated."
     ],
     "checklist": {
-      "reserve_counters": false,
-      "create_event": false,
-      "update_band_profiles": false,
-      "create_event_index": false,
-      "update_counters": false,
-      "update_status": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
-      "final_commit": false
+      "reserve_counters": true,
+      "create_event": true,
+      "update_band_profiles": true,
+      "create_event_index": true,
+      "update_counters": true,
+      "update_status": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
+      "final_commit": true
     },
     "notes": "Single exact-date concert from primary artist archive. Billing order is not supplied; set billing=null for all four acts. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "rockfest-1988-official-archive-lineup-20261205-08",
+    "transaction_id": "zona-a-mlada-garda-1988-04-23-20261205-09",
     "completed_at": "2026-12-05T12:20:00+01:00",
     "entity_ids": [
-      "000006",
+      "000013",
       "000004",
+      "000025",
       "000023",
-      "000025"
+      "000002",
+      "000005"
     ],
     "files": [
       {
-        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
-        "blob_sha": "de607f2c821e7d11abb35db6de6b046e4f6e8c08"
+        "path": "json/event/sk/1988/04/1988-04-23_000013_zona-a-mlada-garda.json",
+        "blob_sha": "bc229a4de73227faaed4ca2b17167d89c8d9c31c"
       },
       {
         "path": "json/band/sk/z/000004_zona-a.json",
-        "blob_sha": "12c98d411d582342cc9d182787b89389145e847e"
-      },
-      {
-        "path": "json/band/cz/v/000023_visaci-zamek.json",
-        "blob_sha": "6906715ad05750ec767667823463d5aa38b07bc7"
+        "blob_sha": "3b4f1dde6323d9fe0175c52e12f863e59c1ce954"
       },
       {
         "path": "json/band/cz/t/000025_tri-sestry.json",
-        "blob_sha": "0a54db37822b344c8cb29c2f243a81a62f23bf5a"
+        "blob_sha": "b7bf91dff95c144bd44ded8dc9495878ec90cccf"
       },
       {
-        "path": "json/index/indexb_sk_z.json",
-        "blob_sha": "beced70431d594cf14702712330566862ba87f7f"
+        "path": "json/band/cz/v/000023_visaci-zamek.json",
+        "blob_sha": "e25ff445c7090cce8b30d04691c10f93572089d0"
       },
       {
-        "path": "json/index/indexb_cz_v.json",
-        "blob_sha": "6ce3e53238b5d49704c80bfc2e036b73c1a8ed41"
+        "path": "json/band/cz/m/000002_masomlejn.json",
+        "blob_sha": "84b157ae1eaf3ed1b8e124c03190de9cd287e0b9"
       },
       {
-        "path": "json/index/indexb_cz_t.json",
-        "blob_sha": "035eb17751f19287048d645d8a15adad2a1f7889"
+        "path": "json/venue/sk/000005_internat-mlada-garda.json",
+        "blob_sha": "5f8af11fa8085fe9a4836202571f3b5a96e8db8e"
       },
       {
-        "path": "json/index/indexe_cz_1988.json",
-        "blob_sha": "0fdaccd2b59a1ad126b87f1a3397ca034adcc362"
+        "path": "json/index/indexe_sk_1988.json",
+        "blob_sha": "1b7171d84eb34e5700c583545d9b35e14a40ebb8"
       },
       {
         "path": "counters.json",
-        "blob_sha": "af9cacd762762a22fa54ccec2b4e286643880f3d"
+        "blob_sha": "6dc229c3dd6f6eb52eb1caec1a2009557e9ed96b"
       },
       {
         "path": "status.json",
-        "blob_sha": "52017a93516879a74183655f57637f8ec821f4f5"
+        "blob_sha": "f7061781e0b07df99aa066a6d75ad53061b88735"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "6d4fa491487f722c17807119e698af5bf2064af8"
+        "blob_sha": "1a6c8c173aead1f5df74775133abc4bddaf92c76"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "4a8e7e8211e70aa86a84a119fe352c51a58b29e3"
+        "blob_sha": "9d67857eb2f8a2f723adc6dc80e00f775b9b9623"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "e2c96112f3ef655b112f3ae83f985f9fef7b574f"
+        "blob_sha": "edb443e048f27dffefb700abd35d9cd4ec9bb9df"
       }
     ],
-    "validation": "Fresh GitHub read-back passed. Event 000006 links five confirmed performed acts (Radegast 000021, HNF 000001, Zóna A 000004, Visací zámek 000023, Tři sestry 000025) and three scheduled acts (F.P.B. 000019, Majklův strýček 000020, Už jsme doma 000022). Tři sestry billing remains null. All four indexes point to the existing records; counters/status remain 25/7/12/0. Profiles, checkpoint, work log and repair log verified. Production import=false."
+    "validation": "Fresh GitHub read-back passed. Event 000013 is dated 1988-04-23, linked to venue 000005 and four existing band IDs 000004, 000025, 000023, 000002, all performed with billing=null. New indexe_sk_1988.json points to the exact event file. Band profiles, venue, status, checkpoint, work log and repair log verified. Counters 25/7/13/0. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
