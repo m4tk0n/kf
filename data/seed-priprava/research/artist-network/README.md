@@ -774,7 +774,7 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 - Doplněna a propojena českobudějovická větev z diplomové práce Anny Vlčkové (2007), s. 40–48 a přílohy. Detailní poznámka: `satelit-patent-boule-cb-network.md`.
 - Zjištěno, že **Satelit → Patent → Boule** jsou po sobě jdoucí názvové fáze jedné skupiny, nikoli tři samostatné kapely. Kanonický profil **Boule 000697** proto používá aliasy Satelit a Patent; dočasný název **Monolit** během zákazu zůstává jen v popisu.
 - Existující profily **Klíče 000692**, **Hroši 000693**, **Motýlek 000694**, **Bee Free 000695**, **Let 000696** a **Boule 000697** byly porovnány s přehledem kapel a zahrnuty do indexů. **He Band 000700** (dříve Čerpadlo) a českobudějovická **ATD 000701** doplněny jako částečné profily. ATD se neslučuje s prostějovskou skupinou stejného názvu.
-- Patent získal v roce 1982 cenu publika na Festivalu politické písně v Sokolově za *Módní mozek*; event **000578** má přesnost únor 1982. V únoru 1983 získal cenu za *Rajský bál*; event **000577**. Oba eventy odkazují na kanonický profil Boule 000697, protože Patent je historický název téže skupiny. Přesné dny a konkrétní sál nejsou doloženy; venue_id zůstává null. ID **000576** již patří Rockové lize 1987 a nebylo znovu použito.
+- Patent získal v roce 1982 cenu publika na Festivalu politické písně v Sokolově za *Módní mozek*; event **000580** má přesnost únor 1982. V únoru 1983 získal cenu za *Rajský bál*; event **000577**. Oba eventy odkazují na kanonický profil Boule 000697, protože Patent je historický název téže skupiny. Přesné dny a konkrétní sál nejsou doloženy; venue_id zůstává null. ID **000576** již patří Rockové lize 1987 a nebylo znovu použito.
 - V červnu 1983 ONV odebral Patentu souhlas k veřejnému vystupování. Diplomová práce popisuje zájem StB o skupinu a výslech Antonína Coufa při přípravě odvolání. Není to doklad spolupráce Coufa s StB. Oficiální průkaz souboru v příloze práce uvádí Coufa jako vedoucího a evidenční záznamy 18. 10. 1979 a 28. 11. 1980; bez vysvětlení jejich významu nejsou převáděny na koncertní data.
 - Personální síť se rozšiřuje přes opakovaná jména: Roman Doležal (Patent/Boule/Let; Bandzone uvádí jeho bývalé členství v těchto projektech), Tomáš Maxa, Jan Král, Roman Křenek a Ladislav Faktor. U dalších opakovaných jmen zůstává totožnost osob otevřená; nebyly vytvořeny neověřené personální hrany. Zvlášť oddělen Jan Král z Paměti národa (1967, Ostrava) od českobudějovického kytaristy Jana Krále.
 - Aktualizovány indexy kapel A/B/H/K/L/M a eventové indexy 1982/1983/1987. Counters: band **701**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
@@ -856,3 +856,10 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 - Zdrojové opory: diplomová práce Anny Vlčkové (2007), s. 40 a 46; retrospektiva Heliosu na https://the-helios.webnode.cz/english/ .
 
 Counters po této dávce: band **710**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
+
+
+## Oprava globálního event ID a audit checkpointu (2026-12-05)
+
+- Festival politické písně 1982 je nyní **event 000580**. ID 000578 již bylo obsazeno jiným eventem – I. festival SKM v srpnu 1968. Event 1983 zůstává 000577, Parkán v Čepřovicích 000579 a Rocková liga 1987 000576.
+- Aktuální čítače po následném rozšíření sítě: band **707**, venue **171**, event **580**, tour **3**. Před každým dalším zápisem znovu načíst counters i strom souborů; samotný counter nemusí zachytit dosud neindexované profily.
+- Produkční import nebyl proveden.
