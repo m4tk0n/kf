@@ -871,3 +871,19 @@ Counters po této dávce: band **710**, venue **170**, event **578**, tour **3**
 - Při auditu byly obnoveny indexové položky **Pan Club 000577** a **Prospekt 000690** v indexu P a **Everyday People 000710** v indexu E. Zkontrolovány zůstaly také profily 691–707, venue 000171 a eventy 000576–000580.
 - Festival politické písně 1982 je **event 000580**; 000578 patří slovenskému festivalu SKM z roku 1968. Festival 1983 zůstává 000577, Parkán v Čepřovicích 000579 a Rocková liga 1987 000576.
 - Aktuální counters po auditu: band **710**, venue **171**, event **580**, tour **3**. Produkční import neproveden.
+
+
+## Raná českobudějovická scéna – Combo 8, Lewis, Spiders a BBC (2026-12-05)
+
+- **000711 Combo 8** (1960–1962): rané taneční těleso s elektrifikovaným repertoárem rock'n'rollu a twistu; sestava Jan Deutsch, František Andrle, Dvořák, Karel Matoušek, Karel Drunetský, Rudolf Daněk a Jan Tröster.
+- **000712 Lewis** (1963–1964): Svatopluk Starhoň, Ladislav Hovorka, Bedřich Dušák, Antonín Kohout, Vladimír Raindl a Neužil.
+- **000713 Spiders** (od 1964): Ladislav Tupý, Jindřich Melmer, Ladislav Němec a František Porkristl.
+- **000714 BBC (Big Beat Crazy)** (od 1964): Jindřich Herbst, Antonín Kohout a Ivo Hofbaur.
+- Vytvořeny profily, source dossiers a indexy CZ/C,L,S,B. Zdroje: diplomová práce Anny Vlčkové, s. 40; Encyklopedie Českých Budějovic.
+
+### Personální hrany
+- Antonín Kohout je v pamětnickém přehledu uveden u Lewis, BBC a Sharpers; propojení těchto tří profilů je vedeno jako doložená personální stopa, ale bez samostatného osobního profilu.
+- Ladislav Tupý se objevuje u Spiders a v pozdější sestavě Sinners/Hříšníků; source dossiers propojeny, totožnost osoby je ponechána jako silná personální stopa.
+- Bez konkrétních dat a míst nebyly vytvořeny koncertní eventy.
+
+Counters po této dávce: band **714**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
