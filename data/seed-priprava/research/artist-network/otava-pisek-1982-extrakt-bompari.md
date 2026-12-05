@@ -37,7 +37,11 @@ StB spis připisuje výrok „Sieg Heil“ Petru Erlichovi. Toto je nutné uvád
 
 ## Právní a lidskoprávní kontext
 
-Práce Schwubové popisuje soudní postih J. Koláře a D. Matějčka v roce 1987 podle § 198b (hanobení národa, rasy a přesvědčení). V textu je uvedeno podmíněné odsouzení J. Koláře a zákaz návštěvy restaurace Družba pro D. Matějčka; přesné znění rozsudků je nutné ověřit v soudním spise. Práce odkazuje na sdělení VONS č. 737 ze 17. 3. 1988, otištěné v Infochu 6/1988. Toto je důležitý dobový lidskoprávní pramen k postupu VB/StB vůči píseckým punkerům.
+Nejdůležitějším dobovým pramenem je **sdělení VONS č. 737, datované 17. 3. 1988**, reprodukované v archivu Punk.cz a otištěné v Infochu 6/1988. VONS uvádí, že písečtí punkeři byli opakovaně předváděni na oddělení VB, kde jim byly odebírány odznaky, kovové součásti oděvů a náušnice; podrobovali je opakovaným výslechům a podle sdělení všechny akce řídila StB.
+
+VONS uvádí, že Jan Kolář a Dušan Matějček byli odsouzeni podle § 198 písm. b) trestního zákona za hanobení rasy, národa a přesvědčení. Kolář dostal šest měsíců s podmíněným odkladem na dva roky. Matějčkovi bylo uloženo nápravné opatření: srážka 15 % platu, zákaz požívání alkoholu a zákaz návštěvy restaurace **Družba 000173 po dobu 10 měsíců**. Později byl odsouzen také Roman Předota, a to na šest měsíců podmíněně na jeden rok za křivou výpověď. VONS považoval řízení za účelové a zaměřené na zastrašení píseckých punkerů.
+
+Tato data jsou připsána dobovému sdělení VONS; originální soudní spisy zatím nebyly prohlédnuty. Práce Schwubové poskytuje další kontext a odkazuje na Infoch 6/1988.
 
 ## Pramenná kritika
 
@@ -56,7 +60,8 @@ Práce Schwubové popisuje soudní postih J. Koláře a D. Matějčka v roce 198
 6. Společenské centrum Družba, historie objektu – https://druzbapisek.webnode.cz/druzba/
 7. Město Písek, provozovna Zlatá Studánka, Rokycanova 666 – https://www.mesto-pisek.cz/assets/File.ashx?id_dokumenty=2950&id_org=12075#page=2
 8. Město Písek, Restaurace U Lva, Budějovická 471 – https://www.mesto-pisek.cz/assets/File.ashx?id_dokumenty=8444&id_org=12075#page=1
-9. VONS, Infoch 6/1988 – https://www.vons.cz/data/pdf/infoch/INFOCH_06_1988.pdf
+9. VONS, sdělení č. 737, 17. 3. 1988, reprodukované na Punk.cz – https://www.punk.cz/index.asp?menu=1852
+10. VONS, Infoch 6/1988 – https://www.vons.cz/data/pdf/infoch/INFOCH_06_1988.pdf
 
 ## Další výzkum
 
@@ -66,3 +71,12 @@ Práce Schwubové popisuje soudní postih J. Koláře a D. Matějčka v roce 198
 4. Ověřit, zda „BOMPARI z Příbrami“ je totožné s Bon Pari 000612; hledat dobové plakáty a regionální tisk.
 5. Dohledat konkrétní data a místa dvou zábav Extraktu v roce 1982; bez toho nevytvářet eventy.
 6. Pokračovat po fotografickém archivu Písek 1987–1990: Hvězda, Olympia, U Čepřů/U Lva, podzemní akce na Hradišti 1989 a kapela Ztracený existence.
+
+
+## Další propojení hardcore scény 1988–1992
+
+- **A.M.B. 000764** (Anti Melody Boys) – pražská kapela, z níž vzešli Honza Hladík a Honza Žalud do Gummy Pig 000765; zdroje se rozcházejí v dataci vzniku mezi rokem 1987 a 3. 4. 1988.
+- **Gummy Pig 000765** – vznik na jaře 1989, demo Yuppie! (1991), konec po útoku skinheadů na hardcore akci v Březí u Prahy; rytmika a zpěvák Jakub následně založili Slut 000766.
+- **Slut 000766** – vznik na podzim 1991 z rytmiky Gummy Pig a kytaristy Hrádka z Akutní otravy 000515.
+- **Sociální deprese 000767** – písecká kapela založená Honzou Hladíkem, Tomášem Černým a píseckými punkery; hrála na pololegálních akcích v okolí Písku a příležitostně zkoušela v domě v Nebřehovicích, kde byla zkušebna Zelených Kanibalů 000215.
+- Fotografický archiv Punk.cz uvádí, že bubeník Ztracený Existence 000759 později hrál v Gummy Pig a Slut. Honza Hladík je možným kandidátem, protože je doložen jako bubeník obou kapel a je spojen se Sociální depresí; žádný pramen jej však výslovně nejmenuje jako bubeníka Ztracený Existence, proto zůstává identita neuzavřená.
