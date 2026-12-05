@@ -3,9 +3,9 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 37,
-    "venues": 9,
-    "events": 21,
+    "bands": 47,
+    "venues": 10,
+    "events": 22,
     "tours": 0
   },
   "open": true,
@@ -477,7 +477,8 @@
     "2026-12-05: přidán event 000017 – koncertní premiéra Suicidal Commando 31. 7. 1987 v Jahodnici. Zdroj Disorderbrain cituje dobový fanzin Attack č. 2; konkrétní prostor ani další účinkující nejsou uvedeni, venue_id=null. Index CZ 1987 a event counter aktualizovány. Produkční import neproveden.",
     "2026-12-05: dokončena transakce Nátěrová hmota/Domeček: band 000029, venue 000009, event 000018 (Jaroměř 12/1985) a event 000019 (Domeček, Praha 09/1986). Ověřeno pět vazeb: event 000018→band 000029; event 000019→F.P.B. 000019, P.S. 000028, Nátěrová hmota 000029 a venue 000009. Indexy band N, venue CZ, event CZ 1985 a 1986 obsahují všechny nové položky. Legacy IDs 000213/000259/000088 zůstávají jen v archivech json/source a nebyly znovu použity. První koncert Nátěrové hmoty zůstává sporný 12/1984 vs 12/1985; event 000018 není označen jako definitivní debut. Produkční import neproveden.",
     "2026-12-05: přidán event 000020 – undergroundová akce v Hrádku u Hořic, květen 1988, datum 1988-05-xx. Oficiální historie Našrotu uvádí Nátěrovou hmotu 000029 mezi kapelami, které se představily. Další uvedené kapely: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku a zkušebně Gumovej Knedlík; Křečové žíly se měly objevit, ale nepřijely. Zatím jsou další kapely v lineup_note bez band_id, dokud nebudou ověřeny jejich identity a profily. Venue_id=null, přesný prostor neznámý. Index CZ 1988 a counters.event aktualizovány. Produkční import neproveden.",
-    "2026-12-05: dokončena pětihopová větev Hrádek/Hudební hluch. Přidány profily Gumovej Knedlík 000030, Hudební hluch 000031, Kmitací Adapter/N.V.Ú. 000032, Našrot 000033, Naše žití visí na vlásku 000034, Záře 000035, Křečový žíly 000036 a Maama 000037. Event 000020 má sedm potvrzených účinkujících a normalizovanou lokalizaci Hrádek u Nechanic; varianta Hrádek u Hořic zůstává citována. Přidán event 000021 – Hudební hluch, Rožnov pod Radhoštěm, rok 1986, datum a venue neznámé. Counters/status 37 band, 9 venue, 21 event, 0 tour. ABS kandidáti Jiří Rakaš a Pavel Doležal nejsou propojeni s hudebníky bez ověření identity. Produkční import neproveden."
+    "2026-12-05: dokončena pětihopová větev Hrádek/Hudební hluch. Přidány profily Gumovej Knedlík 000030, Hudební hluch 000031, Kmitací Adapter/N.V.Ú. 000032, Našrot 000033, Naše žití visí na vlásku 000034, Záře 000035, Křečový žíly 000036 a Maama 000037. Event 000020 má sedm potvrzených účinkujících a normalizovanou lokalizaci Hrádek u Nechanic; varianta Hrádek u Hořic zůstává citována. Přidán event 000021 – Hudební hluch, Rožnov pod Radhoštěm, rok 1986, datum a venue neznámé. Counters/status 37 band, 9 venue, 21 event, 0 tour. ABS kandidáti Jiří Rakaš a Pavel Doležal nejsou propojeni s hudebníky bez ověření identity. Produkční import neproveden.",
+    "Added Jankova svatba event 000022 (25. 1. 1986, Kulturní dům Obědná 000010), ten band profiles 000038–000047 and updated indexes. Confirmed nine-act lineup; Adolf Morgenstern identity remains unlinked; Františkův odpočinek and Hudba pod psa remain partial source-only profiles. ABS AKR 36 inventory unit 1539 is kept separate from Jankova pending event identification. Active staging totals 47 bands, 10 venues, 22 events, 0 tours. Production import not performed."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -641,6 +642,10 @@
     {
       "date": "2026-12-05",
       "summary": "Added eight researched band profiles 000030–000037, expanded Hrádek event 000020 to seven confirmed performers and normalized its locality to Hrádek u Nechanic while preserving Našrot's Hrádek u Hořic variant. Added Hudební hluch event 000021 in Rožnov pod Radhoštěm (1986). Active catalog totals 37 bands, 9 venues, 21 events, 0 tours; production import not performed."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Added Jankova svatba event 000022 (25. 1. 1986, Kulturní dům Obědná 000010), ten band profiles 000038–000047 and updated indexes. Confirmed nine-act lineup; Adolf Morgenstern identity remains unlinked; Františkův odpočinek and Hudba pod psa remain partial source-only profiles. ABS AKR 36 inventory unit 1539 is kept separate from Jankova pending event identification. Active staging totals 47 bands, 10 venues, 22 events, 0 tours. Production import not performed."
     }
   ]
 }
