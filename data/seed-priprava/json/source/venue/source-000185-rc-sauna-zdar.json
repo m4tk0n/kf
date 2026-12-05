@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "RC Sauna – Žďár nad Sázavou",
+  "url": "https://www.kamzajit.cz/mesto/zdar-nad-sazavou.php",
+  "domain": "kamzajit.cz",
+  "reliability": "local_business_directory_and_primary_artist_video_archive",
+  "note": "Lokální katalog uvádí RC Sauna jako rockový klub otevřený v říjnu 1997 na adrese Bezručova 1497, Žďár nad Sázavou. Archiv Našrotu identifikuje RC Sauna jako místo koncertních videí pořízených v květnu 1998.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000185",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000658",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
