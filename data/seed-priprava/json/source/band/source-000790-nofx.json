@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "NOFX – kalifornská punková skupina",
+  "url": "https://www.allmusic.com/artist/nofx-mn0000317545",
+  "domain": "allmusic.com",
+  "reliability": "secondary_and_first_person_concert_witness",
+  "note": "AllMusic a Musician Guide dokládají vznik NOFX v roce 1983, ranou sestavu a diskografii. Rozhovor s Noodlesem z The Offspring a Novinky potvrzují koncert NOFX v pražském U Zoufalců 19. 7. 1993.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000790",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000598",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Archivní název Basement je v rozporu s osobní vzpomínkou člena The Offspring a českým tiskem; jako venue je použito U Zoufalců."
+  ]
+}
