@@ -1268,3 +1268,17 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 - Rozhovor s Kärtsym Hatakkou v R.U.M. zine (2023) potvrzuje první pražské vystoupení zhruba před 30 lety, v klubu s extrémním přeplněním a krátkým přerušeným setem; článek však nejmenuje klub ani měsíc. Svědectví tedy podporuje rok 1993, ale nerozhoduje mezi lednem a únorem.
 - Setlist.fm uvádí Waltari 28. 2. 1993 v U Zoufalců v rámci turné Torcha!; okolní doložené termíny 25. 2. v Heidelbergu a 1. 3. v Übach-Palenbergu podporují časové zasazení, ale přesný pražský den je stále jen v komunitním koncertním archivu. Další vzpomínka návštěvníka uvádí únor 1993, bez přesného dne. Concert Archives uvádí 5. 7. 1993, ale bez nezávislého potvrzení. Žádný nový Waltari event nebyl vytvořen, aby se nesloučily možné další návštěvy s první návštěvou.
 - Další přesný krok: dohledat primární potvrzení pražského termínu Waltari 28. 2. 1993 nebo 5. 7. 1993 (finský/německý tour itinerary, dobový tisk, fotografie, plakát či svědectví pořadatele); teprve poté případně vytvořit samostatný event. Následně prověřit koncertní historii Gnu a propojení Našrot → Gnu → OTK/Mud Pies, vždy pouze přes doložené vazby.
+
+
+### Našrot + Gnu – Klub 007, duben 1993 (event 000606)
+- Oficiální historie Našrotu výslovně uvádí v dubnu 1993 koncert v Praze na Klubu 007 společně s **Gnu** a zmiňuje existující záznam **Live Alcoholic Bootleg**. Přesný den není znám, proto event používá datum 1993-04-xx.
+- Článek v Rock & Popu z ledna 1994 nezávisle potvrzuje dubnový koncert Našrotu na 007 a popisuje tehdejší koncertní sestavu, Gnu však nejmenuje. Společný line-up tedy stojí na primárním archivu kapely.
+- Založen event **000606**, propojen s Našrot 000207, Gnu 000796 a Klubem 007 Strahov 000101. Aktualizovány oba profily kapel, source dossiers, profil a source dossier místa, event index CZ/1993, counters a status.
+- Gnu: rozhovor Adama Nenadála potvrzuje vznik v roce 1991, stabilní sestavu od dubna 1992 a punkové inspirační kořeny. Jeho výčet vlivů obsahuje také OTK a další české i zahraniční alternativní kapely; jde o hudební vlivy, nikoli důkaz personální nebo koncertní vazby, proto nebyla vytvořena neověřená hrana k OTK.
+- Aktuální maxima: band **796**, venue **178**, event **606**, tour **4**. Produkční import neproveden.
+- Zdroje: https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://www.nasrot.cz/tisk/clanek-o-nasrot-v-magazinu-rock-and-pop-2-94-31-1-1994/s31n57.aspx ; https://www.metalopolis.net/articles/1276/GNU-Rozhovor-s-Adamom-Nenadalom/ ; https://www.silver-rocket.org/kapely/gnu .
+
+### Další přesné pokračování
+1. Ověřit dochovaný záznam **Live Alcoholic Bootleg** (duben 1993, Našrot + Gnu, Klub 007) – dohledat, zda lze získat přesnější datum, celý line-up nebo původní nahrávku.
+2. Prověřit další koncerty Gnu v letech 1993–1999 a jejich skutečné propojení s OTK, Mud Pies a Slut; rozlišovat inspirace, společné koncerty a personální vazby.
+3. Pokračovat historickou sítí Slut 1997–2000 a návazností na Mud Pies/OTK pouze na základě konkrétních dokladů.
