@@ -1,0 +1,74 @@
+{
+  "type": "event",
+  "title": "Scrape 'n' Bastards – Belmondo, Praha, 1995",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu za období leden–únor 1995 uvádí účast na HC festivalu Scrape 'n' Bastards společně se Slut, Mud Pies, La Garrapata, M.A.C. OF MAD, OTK a dalšími v Praze-Belmondu. Přesný den není uveden. La Garrapata zůstává identitně nerozřešená a není přiřazena k profilu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000607",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000179",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000766",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000797",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000798",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000799",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den festivalu není znám; oficiální historie jej řadí do oddílu leden–únor 1995.",
+    "La Garrapata je uvedena jako účinkující, ale dostupné prameny zatím neumožňují spolehlivě určit identitu této kapely.",
+    "Další účinkující jsou uvedeni jen souhrnně jako „a další“ a nejsou domýšleni."
+  ]
+}
