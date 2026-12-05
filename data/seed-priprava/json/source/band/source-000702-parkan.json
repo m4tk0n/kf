@@ -1,0 +1,64 @@
+{
+  "type": "band",
+  "title": "Parkán – historie názvů, personální návaznosti a represivní kontext",
+  "url": "https://kapelaparkan.cz/nas-pribeh",
+  "domain": "kapelaparkan.cz",
+  "reliability": "primary",
+  "note": "Vlastní historie kapely, sepsaná DJ Františkem Marešem podle dobových materiálů a rozhovorů s kapelníkem Ivanem Trojanem, popisuje posloupnost Efraim (od 1973) → Bonton (1977) → Park X (1980–1982) → Parkán (1984). Uvádí, že Tomáš Maxa (Máša) přišel do Park X z bývalých The Fellows a že se roku 1989 vrátil do Parkánu z Prospektu, odkud přivedl bubeníka Libora Špatného. Jde o přímý doklad personální návaznosti Tomáše Maxy mezi The Fellows, Park X/Parkán a Prospektem. Dále popisuje taneční zábavu v Čepřovicích 29. 9. 1984, policejní zásah, odebrání oprávnění Park X na konci roku 1982, obnovení Parkánu na konci 1988 a diskografii.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000702",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000691",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000690",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000171",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný čas zásahu a úplný line-up zábavy 29. 9. 1984 nejsou v použitých zdrojích spolehlivě doloženy.",
+    "Park X je veden jako historický název stejné skupiny, nikoli jako samostatná kapela."
+  ]
+}
