@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "modry-tanky-rockfest-1987-photo-date-conflict-20261205-18",
     "prepared_at": "2026-12-05",
@@ -27,58 +27,56 @@
       "No 1987 event or event-band link is created pending verification of the photograph's date and identity."
     ],
     "checklist": {
-      "read_forum_context": false,
-      "inspect_linked_photo": false,
-      "compare_band_histories": false,
-      "update_band_profile": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "update_status": false,
-      "read_back": false,
-      "final_commit": false
+      "read_forum_context": true,
+      "inspect_linked_photo": true,
+      "compare_band_histories": true,
+      "update_band_profile": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "update_status": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Evidence conflict only. No new IDs, event records, event lineups, indexes or counters."
+    "notes": "Evidence conflict only. No new IDs, event records, event lineups, indexes or counters.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified band 000024 contains Punk.cz 2008 discussion and mt1.jpg as an unresolved 1987 photo caption, while CT Bigbit, Fobiazine and Pork Pie place the first concert in Noutonice in March 1988. The discrepancy is recorded in research note, checkpoint, WORK-LOG, REPAIR-LOG and status. No 1987 event was created; event 000006 remains with Modry Tanky first Friday performance as performed. No new IDs, indexes or counters changed. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "modry-tanky-rockfest-friday-appearance-link-20261205-17",
+    "transaction_id": "modry-tanky-rockfest-1987-photo-date-conflict-20261205-18",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000006",
-      "000024"
+      "000024",
+      "000006"
     ],
     "files": [
       {
-        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
-        "blob_sha": "44249e3437d0eb7811745e9d22d51b5a4a641f52"
-      },
-      {
         "path": "json/band/cz/m/000024_modry-tanky.json",
-        "blob_sha": "7425e7d6b60ea0ec9aa98dc6e013724dd2cace27"
+        "blob_sha": "1aa9f3b822f93fbf3d5ab45bfdaada9c30b9bb9a"
       },
       {
         "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "0e6ef2193ebd9d457c65d15536f82adf65071915"
+        "blob_sha": "1ed286fc13d2359a5f338a18e8652c0d0c7bff4e"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "7546d925c1aebf5ed091fac4f4e93ccd7350da29"
+        "blob_sha": "f991b526c4ecf0f6e8c50e2ca6b333829ceccd16"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "8ae906814840838f8fd86abc628cc46f1ee3fb42"
+        "blob_sha": "9e3414ecc633975a5339991e00ddb9048f6b8d15"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "96784587bfc895ab78f87b585597812817faf99c"
+        "blob_sha": "9b47edf5a8ea6910fde3bea65a717f24d61c1f43"
       },
       {
         "path": "status.json",
-        "blob_sha": "4c51b7211d9a5dbc6c66c2a06bddc304b4b02e3d"
+        "blob_sha": "6a045f9154c0bc7ed4d76932d83e49e71a94ea6c"
       }
     ],
-    "validation": "Read-back passed; first Modry Tanky Rockfest set linked to 1 April; second set not linked because of Sunday/Saturday block-date discrepancy. Production import=false."
+    "validation": "Read-back passed; 1987 photo caption retained as unverified, no unsupported event created. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
