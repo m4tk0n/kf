@@ -1621,3 +1621,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
 4. Pokračovat do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.czechmusic.net/band.php?id=379-Nso-ci .
+
+
+### Našrot 1999 – červen (event 000677)
+- **Teplice nad Metují, červen 1999 – event 000677:** odehraný koncert na venkovním parketu za mimořádně chladného počasí. Přesný den a konkrétní název parketu nejsou doloženy.
+- **Ledeč nad Sázavou:** plánovaný koncert na minifestivalu Našrot neodehrál, protože předchozí set Metallica Revival výrazně překročil časový plán a publikum odešlo. Neuskutečněné vystoupení není evidováno jako odehraný event; je zachováno jako negativní nález ve source dossier.
+- Aktualizovány profil a source dossier Našrot **000207**, založen event source dossier a doplněn index CZ/1999. Counters: band **838**, venue **185**, event **677**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Srpen 1999: Lipnice nad Sázavou (Našrot, Už jsme doma, Walk Choc Ice, Divoký srdce, Ants Farm, Red Nose, Ucho, Divokej Bill, Wohnout); Roxy Praha – „15 let Plexis“; Trutnov Open Air; Roztěž u Kutné Hory (event 000675). Ověřit data, venue a line-upy.
+2. Září 1999: Jihlava, Ostrava a domácí koncert v Havlíčkově Brodě–RC Vagon s Nonsense, Funny Hippos (PL) a Dechová cvičení.
+3. Říjen 1999: Rock Café Praha s EB Squad a Bossworth; undergroundová zábava v Chotusicích.
+4. Listopad–prosinec 1999: Pardubice se Zónou A, Žďár nad Sázavou a Vinárna U Sudu Praha s Plexis.
+5. Pokračovat do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
