@@ -1,55 +1,49 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "zona-a-vajnorska-1988-04-09-20261205-10",
-    "prepared_at": "2026-12-05T12:20:00+01:00",
-    "operation": "create_zona_a_dk_vajnorska_concert",
+    "transaction_id": "rockovy-kolotac-1987-profile-history-audit-20261205-11",
+    "prepared_at": "2026-12-05T12:30:00+01:00",
+    "operation": "audit_existing_event_and_complete_linked_band_histories",
     "entity_types": [
       "event",
-      "venue",
       "band"
     ],
     "reserved_ids": {
       "band": [],
-      "venue": [
-        "000008"
-      ],
-      "event": [
-        "000014"
-      ],
+      "venue": [],
+      "event": [],
       "tour": []
     },
     "entity_files": [
-      "json/venue/sk/000008_dom-kultury-vajnorska.json",
-      "json/event/sk/1988/04/1988-04-09_000014_zona-a-dom-kultury-vajnorska.json",
-      "json/band/sk/z/000004_zona-a.json"
+      "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
+      "json/band/cz/h/000001_hnf.json",
+      "json/band/sk/z/000004_zona-a.json",
+      "json/band/cz/m/000002_masomlejn.json"
     ],
     "index_files": [
-      "json/index/indexv_sk.json",
-      "json/index/indexe_sk_1988.json"
+      "json/index/indexe_sk_1987.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000014, 1988-04-09, Bratislava, venue 000008 Dom kultúry Vajnorská.",
-      "Zóna A 000004 is the confirmed performing band from its own concert archive.",
-      "Mandragora is recorded only as an unresolved co-billed name in the event note; no identity or band profile is created."
+      "Existing event 000010, 1987-04-11, Internát Mladá Garda venue 000005.",
+      "Existing lineup HNF 000001, Zóna A 000004, Masomlejn 000002; all performed.",
+      "No new IDs; update band history text and source notes only."
     ],
     "checklist": {
-      "reserve_counters": true,
-      "create_venue": true,
-      "create_event": true,
-      "update_band_profiles": true,
-      "update_indexes": true,
-      "update_counters": true,
-      "update_status": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "final_commit": true
+      "read_existing_event": false,
+      "validate_venue_and_lineup": false,
+      "update_hnf_profile": false,
+      "update_zona_a_profile": false,
+      "update_masomlejn_profile": false,
+      "read_back_profiles": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "validate_indexes_and_counters": false,
+      "final_commit": false
     },
-    "notes": "Address Vajnorská 21 confirmed by Bratislava municipal property inventory (DK Vajnorská 21); current Stredisko kultúry at the same address. Mandragora identity unresolved; do not link to the unrelated 1992 band. Production import=false."
+    "notes": "Primary source is Zóna A official concert archive; independent surviving HNF live recording is labeled 11 April 1987 at Rockový kolotoč, Mladá Garda. Existing event 000010 is authoritative; do not create duplicate. Production import=false."
   },
   "last_completed": {
     "transaction_id": "zona-a-vajnorska-1988-04-09-20261205-10",
