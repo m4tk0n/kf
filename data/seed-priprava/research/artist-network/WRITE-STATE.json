@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
     "prepared_at": "2026-12-05",
@@ -32,90 +32,66 @@
       "Record other source-listed acts in lineup_note only until their identities/profiles are verified: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku, Gumovej Knedlík. Křečové žíly were expected but did not appear; do not mark performed."
     ],
     "checklist": {
-      "verify_source": false,
-      "verify_event_not_existing": false,
-      "create_event": false,
-      "update_naterova_profile": false,
-      "update_event_index": false,
-      "update_counters": false,
-      "update_status": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "read_back": false,
-      "final_commit": false
+      "verify_source": true,
+      "verify_event_not_existing": true,
+      "create_event": true,
+      "update_naterova_profile": true,
+      "update_event_index": true,
+      "update_counters": true,
+      "update_status": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Only Nátěrová hmota is linked as an existing profile. Other performer names are recorded as unresolved participants in lineup_note, not assigned fabricated band IDs. No venue ID; exact location unknown."
+    "notes": "Only Nátěrová hmota is linked as an existing profile. Other performer names are recorded as unresolved participants in lineup_note, not assigned fabricated band IDs. No venue ID; exact location unknown.",
+    "completed_at": "2026-12-05",
+    "validation": "Recovery/read-back audit at current HEAD fac40668a05e9b93f465682f4581d5e3e4a20264: event 000020 parses as JSON, uses unique active event ID and month precision 1988-05-xx, links existing band 000029 as performed, leaves venue_id null because no exact building is known, and records the other source-named acts in lineup_note without fabricating IDs. Band profile 000029 contains the Hrádek source. CZ 1988 event index contains event 000020 exactly once. Active counters and status both read band=29, venue=9, event=20, tour=0. WORK-LOG step 34, checkpoint, and REPAIR-LOG contain the same event details. No duplicate active event ID or new venue/band ID. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "ps-naterova-hmota-domecek-1986-jaromer-1985-20261205-22",
+    "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
     "completed_at": "2026-12-05",
     "entity_ids": [
       "000029",
-      "000009",
-      "000018",
-      "000019"
+      "000020"
     ],
     "files": [
       {
         "path": "json/band/cz/n/000029_naterova-hmota.json",
-        "blob_sha": "56a1c1f36cf288e24b6f0ff3551e10a9a7aaa842"
+        "blob_sha": "d9f1b5a24c818ffe61008bdada91cb9ffcd226f2"
       },
       {
-        "path": "json/venue/cz/000009_domecek-horni-pocernice.json",
-        "blob_sha": "ca5c031815bdb655188f11fcaaabc70533dc0208"
+        "path": "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce-hradek-u-horic.json",
+        "blob_sha": "cd0a7d8c14f24075c89382026afa4257838ef813"
       },
       {
-        "path": "json/event/cz/1985/12/1985-12-xx_000018_naterova-hmota-jaromer.json",
-        "blob_sha": "498f3d04c0061905481547f3d2a523655db90fc1"
-      },
-      {
-        "path": "json/event/cz/1986/09/1986-09-xx_000019_ps-fpb-naterova-hmota-domecek.json",
-        "blob_sha": "ab4e76f23e12f1a01dfab8e3b5378647512283fd"
-      },
-      {
-        "path": "json/index/indexb_cz_n.json",
-        "blob_sha": "e4a486658e826607caae5234ec849911c0107830"
-      },
-      {
-        "path": "json/index/indexv_cz.json",
-        "blob_sha": "77a207300c678e3c893bb4cc016fa33b4d6f9f50"
-      },
-      {
-        "path": "json/index/indexe_cz_1985.json",
-        "blob_sha": "c9e10f5df639fd694d89c84311700a02e4712ee3"
-      },
-      {
-        "path": "json/index/indexe_cz_1986.json",
-        "blob_sha": "990b3b9164ba6fe51a5cfe18898e9934f86ac029"
+        "path": "json/index/indexe_cz_1988.json",
+        "blob_sha": "94b5a5cf8fb69d7ea9b243fc1827ce49807aea13"
       },
       {
         "path": "counters.json",
-        "blob_sha": "50549a199c40c209ec6043c614450c56df4ecd90"
+        "blob_sha": "7451f660f1b399d719d5d96bb618985d12dea047"
       },
       {
         "path": "status.json",
-        "blob_sha": "9bc1fc675644b9dad3c8104c1f8de454454018d7"
-      },
-      {
-        "path": "research/artist-network/naterova-hmota-domecek-1986.md",
-        "blob_sha": "bba48a1aec6626be0e08386f7fbd6cf160a6f816"
+        "blob_sha": "a4b90a974200cfddcfd93903cfac29944c581820"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "ae0b106ac2c938f92d7359690a3ccb3125350059"
+        "blob_sha": "d119043e1ed6a4593e45008b5f151f7f4cfe8939"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "4db728f485b0d16e218926f27ffeba57e7a9af58"
+        "blob_sha": "f450737b836c542f097b174cf52c9246b514c78b"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "2a2a26884f7793cec6deca6a646aa96c04511580"
+        "blob_sha": "aded7b73822569ca2ef5e99ef63ab4179d35021f"
       }
     ],
-    "validation": "Read-back passed; five graph edges verified, indexes and counters/status consistent. Production import=false."
+    "validation": "All transaction writes read back; counters/status/index consistent; event 000020 and band 000029 linked; no venue ID or new band ID; production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
