@@ -71,3 +71,12 @@ Oficiální vstupy:
 - Česká hudební databáze, N.V.Ú.: https://www.czechmusic.net/band.php?id=1148-N-V-U – přejmenování Kmitacího Adaptéru a pozdější sestava/diskografie.
 - Memory of Nations, Petr Hrabalik (EN): https://www.memoryofnations.eu/en/hrabalik-petr-1962 – anglické archivní popisky; Hrádek u Nechanic, prosinec 1988 (oddělená akce).
 - Obec Hrádek: https://www.hradek-u-nechanic.cz/ – obecní kontext; Hrádek leží nedaleko Nechanic, nikoli důkaz konkrétního sálu.
+
+
+## ABS – dílčí nález z veřejného archivního PDF (2026-12-05)
+
+- Vyhledávání na oficiální doméně ABS našlo v dokumentu „Evidenční kniha archivovaných svazků“, fond/série APOPČB, PDF `APOPCB_2.pdf`, strana 114, řádek **Pavel DOLEŽAL, 16. 10. 1966**, krycí jméno **KAMIL**, organizační údaj **S1, III/3**. Zdroj: https://www.abscr.cz/data/pdf/knihy/APOPCB/APOPCB_2.pdf#page=114
+- Jde o skutečný katalogový/archivní přepis v evidenční knize, nikoli o zobrazený osobní svazek. Veřejný přepis sám neprokazuje, že jde o kytaristu Pavla „Pafku“ Doležala z Kmitacího Adaptéru/N.V.Ú.; jeho datum narození nebylo v hudebních zdrojích nalezeno a shoda jména nestačí. **Osobu proto s kapelou neztotožňovat a nepřipisovat jí krycí jméno KAMIL.**
+- Ve vyhledaných ABS PDF se objevují i další osoby jménem Pavel Doležal s odlišnými daty narození; potvrzuje to riziko homonym. Bez nezávislé identifikace nelze žádný z těchto záznamů spojit s hudebníkem.
+- Dotazy omezené na abscr.cz pro Petra Hrabalika, Jiřího Dvořáka, Josefa Bártu, Štěpána Málka a Pavla Bivoje Leiera nepřinesly v dostupných výsledcích jednoznačně identifikovatelný záznam. To není úplná negativní rešerše.
+- Stále otevřeno: přímé vyhledávání v eBadatelně podle názvů, variant, osob, krycích názvů a časových filtrů; kontrola souvisejících inventárních jednotek; individuální prověření všech šesti kapel. Nález Pavla Doležala je pouze kandidát k ověření, nikoli vazba na kapelu.
