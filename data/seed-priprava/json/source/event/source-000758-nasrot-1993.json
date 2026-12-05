@@ -4,7 +4,7 @@
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive",
-  "note": "Koncert Našrotu v olomouckém klubu Nausea v říjnu 1993. Oficiální chronologie popisuje mimořádně krátké nazvučení; přesný den není uveden.",
+  "note": "Koncert Našrotu v olomouckém klubu Nausea v říjnu 1993. Oficiální chronologie popisuje mimořádně krátké nazvučení; přesný den není uveden. Identifikace klubu Nausea je podpořena retrospektivou olomoucké hudební scény; venue 000103.",
   "links": [
     {
       "entity_type": "event",
@@ -20,6 +20,15 @@
       "id": "000207",
       "fields": [
         "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000103",
+      "fields": [
+        "name",
+        "city",
         "description"
       ]
     }
