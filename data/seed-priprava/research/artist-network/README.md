@@ -2241,7 +2241,7 @@ Dohledat samostatné line-upy a případné přesnější termíny pro Dubčany 
 - Založeno venue **000200 – Hospoda U Kapličky**, Olomouc–Řepčín. Jan Blüml dokládá v 80. letech koncert Elektrické svině společně s Ještě jsme se nedohodli **000234**. Adresa Břetislavova 29/3 pochází z pozdějšího koncertu v roce 2007; její shoda s historickým umístěním není potvrzena. Proto není založen samostatný event bez data.
 - Rozhovor v *Mašurkovském podzemném* 9/1990 potvrzuje vystoupení Elektrické svině v „honosném klubu v Bratislavě na Hradě“ pod názvem **Orchestr Františka Macháčka**. Přesné datum ani identifikace klubu nejsou doloženy; nevzniká event ani samostatná kapela.
 - ČT Bigbít rozlišuje samostatný koncert Elektrické svině v Černovíru s Marno Union (1983) od Vlnobytí ’83 s MCH Bandem a Precedens. Přesný den prvního koncertu s Marno Union se nepodařilo zjistit; zůstává koncertní stopou v profilu, ne samostatným eventem.
-- Venue 000200 bylo přiděleno po zjištění, že ID 000199 už patří Dělnickému domu Černovír. Kolize 000199 je tím pro novou položku odstraněna; starší venue kolize 000127, 000138, 000139, 000140 a 000196 zůstávají otevřené.
+- Venue 000200 bylo přiděleno po zjištění, že ID 000199 už patří Dělnickému domu Černovír. Kolize 000199 je tím pro novou položku odstraněna; starší venue kolize 000127, 000138, 000139, 000140 a 000196 byly následně opraveny; viz sekce „Oprava kolizí ID a sloučení duplicit“ níže.
 
 ## F.P.B. – Gong, Opatov a Chmelnice (2026-12-05)
 
