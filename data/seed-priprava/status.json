@@ -3,9 +3,9 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 47,
+    "bands": 53,
     "venues": 10,
-    "events": 22,
+    "events": 23,
     "tours": 0
   },
   "open": true,
@@ -479,7 +479,8 @@
     "2026-12-05: přidán event 000020 – undergroundová akce v Hrádku u Hořic, květen 1988, datum 1988-05-xx. Oficiální historie Našrotu uvádí Nátěrovou hmotu 000029 mezi kapelami, které se představily. Další uvedené kapely: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku a zkušebně Gumovej Knedlík; Křečové žíly se měly objevit, ale nepřijely. Zatím jsou další kapely v lineup_note bez band_id, dokud nebudou ověřeny jejich identity a profily. Venue_id=null, přesný prostor neznámý. Index CZ 1988 a counters.event aktualizovány. Produkční import neproveden.",
     "2026-12-05: dokončena pětihopová větev Hrádek/Hudební hluch. Přidány profily Gumovej Knedlík 000030, Hudební hluch 000031, Kmitací Adapter/N.V.Ú. 000032, Našrot 000033, Naše žití visí na vlásku 000034, Záře 000035, Křečový žíly 000036 a Maama 000037. Event 000020 má sedm potvrzených účinkujících a normalizovanou lokalizaci Hrádek u Nechanic; varianta Hrádek u Hořic zůstává citována. Přidán event 000021 – Hudební hluch, Rožnov pod Radhoštěm, rok 1986, datum a venue neznámé. Counters/status 37 band, 9 venue, 21 event, 0 tour. ABS kandidáti Jiří Rakaš a Pavel Doležal nejsou propojeni s hudebníky bez ověření identity. Produkční import neproveden.",
     "Added Jankova svatba event 000022 (25. 1. 1986, Kulturní dům Obědná 000010), ten band profiles 000038–000047 and updated indexes. Confirmed nine-act lineup; Adolf Morgenstern identity remains unlinked; Františkův odpočinek and Hudba pod psa remain partial source-only profiles. ABS AKR 36 inventory unit 1539 is kept separate from Jankova pending event identification. Active staging totals 47 bands, 10 venues, 22 events, 0 tours. Production import not performed.",
-    "Preliminary research separated Roman Moravec's wedding at Kulturní dům Obědná on 8 Nov 1986 from Jankova svatba. Klikotoč lists seven acts; Antonín Mikšík confirms a police intervention. Hally Belly's police-dispersed Obědné concert and ABS AKR 36 unit 1539 remain separate/unresolved. No new active IDs or events created; active counts remain 47/10/22/0. Production import not performed."
+    "Preliminary research separated Roman Moravec's wedding at Kulturní dům Obědná on 8 Nov 1986 from Jankova svatba. Klikotoč lists seven acts; Antonín Mikšík confirms a police intervention. Hally Belly's police-dispersed Obědné concert and ABS AKR 36 unit 1539 remain separate/unresolved. No new active IDs or events created; active counts remain 47/10/22/0. Production import not performed.",
+    "Added event 000023, Svatba Romana Moravce, Obědné, 8 Nov 1986, venue 000010, with seven confirmed bands and Roman Řeřicha as a person. Added band profiles 000048–000053: Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes (Rožnov), Hally Belly. Linked Kilashica Band to Brix Bar Band 000039. Mikšík's letter confirms Hally Belly played during the police raid; date discrepancy 8 Nov vs 9 Nov retained. Active totals 53 bands, 10 venues, 23 events, 0 tours; counters 53/10/23/0. Production import not performed."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -651,6 +652,10 @@
     {
       "date": "2026-12-05",
       "summary": "Preliminary research separated Roman Moravec's wedding at Kulturní dům Obědná on 8 Nov 1986 from Jankova svatba. Klikotoč lists seven acts; Antonín Mikšík confirms a police intervention. Hally Belly's police-dispersed Obědné concert and ABS AKR 36 unit 1539 remain separate/unresolved. No new active IDs or events created; active counts remain 47/10/22/0. Production import not performed."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Added event 000023, Svatba Romana Moravce, Obědné, 8 Nov 1986, venue 000010, with seven confirmed bands and Roman Řeřicha as a person. Added band profiles 000048–000053: Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes (Rožnov), Hally Belly. Linked Kilashica Band to Brix Bar Band 000039. Mikšík's letter confirms Hally Belly played during the police raid; date discrepancy 8 Nov vs 9 Nov retained. Active totals 53 bands, 10 venues, 23 events, 0 tours; counters 53/10/23/0. Production import not performed."
     }
   ]
 }
