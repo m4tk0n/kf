@@ -1,9 +1,3 @@
-## Krok 32 – Koncertní premiéra Suicidal Commando v Jahodnici
-- Datum zápisu: 2026-12-05
-- Historie na Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí první koncert Suicidal Commando 31. 7. 1987 v Jahodnici; před vystoupením kapela zkoušela pouze dvakrát.
-- Založen event 000017 (1987-07-31), city Praha, venue_id=null, venue_name „Jahodnice (konkrétní prostor nezjištěn)“. Propojeno pouze Suicidal Commando 000027; další lineup není doložen.
-- Aktualizovány index CZ 1987, counters.event 16→17, status.completed.events 16→17, výzkumný dokument, checkpoint a WORK-LOG. Scan Attack č. 2 zůstává k dohledání.
-
 ## Krok 33 – Nátěrová hmota, Domeček 1986 a Jaroměř 1985: audit a uzavření
 - Datum zápisu: 2026-12-05
 - Proveden read-back profilu Nátěrová hmota 000029, venue Domeček 000009, eventů 000018 a 000019 a indexů N, CZ venue, CZ 1985 a CZ 1986.
@@ -39,4 +33,15 @@
 - Neúspěšné/otevřené hledání: dotazy na Petra Hrabalika, Jiřího Dvořáka, Josefa Bártu, Štěpána Málka a Pavla Bivoje Leiera nepřinesly jednoznačnou identifikaci. Přímý fulltext eBadatelny, rejstříky a sousední inventární jednotky nebyly prohledány; nejde o negativní výsledek ABS.
 - Změněné soubory: `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné entity, ID, indexy, counters ani produkční data nebyly změněny.
 - Ověření: nález je popsán s přesným typem pramene a URL; identita hudebníka zůstává otevřená, žádná archivní vazba nebyla přidána do profilu kapely.
+
+## Krok 37 – Strukturovaný line-up Hrádku a síť Hudebního hluchu
+- Datum: 2026-12-05
+- Záměr: dokončit ověřený line-up Hrádku v květnu 1988, doplnit profily účinkujících a rozšířit síť o doloženou produkci Hudebního hluchu v Rožnově 1986.
+- Vytvořeny profily: Gumovej Knedlík 000030, Hudební hluch 000031, Kmitací Adapter/N.V.Ú. 000032, Našrot 000033, Naše žití visí na vlásku 000034, Záře 000035, Křečový žíly 000036 a Maama 000037. Každý profil obsahuje dostupnou historii, sestavy v popisu, diskografii a inline zdroje. Kmitací Adapter a N.V.Ú. jsou jedna identita; Křečový žíly se do line-upu Hrádku nepřidávají.
+- Event 000020 rozšířen na sedm potvrzených účinkujících (Nátěrová hmota 000029 a nových šest profilů 000030–000035). Pořadí zůstává null. Přesná lokalizace byla normalizována na Hrádek u Nechanic podle více profilů ČT Bigbít; původní varianta Našrotu „Hrádek u Hořic“ je zachována v poznámce a source. Soubor přejmenován na 1988-05-xx_000020_undergroundova-akce.json; index CZ 1988 aktualizován, stará cesta odstraněna.
+- Založen event 000021 – koncert Hudebního hluchu v Rožnově pod Radhoštěm, rok 1986, datum 1986-xx-xx, venue_id=null. Primární zdroj InfoCh 17/1987 uvádí rožnovskou produkci a následné výstrahy/předvolání; trestní stíhání zahájeno nebylo.
+- Historické propojení: Našrot vznikl z personálního okruhu Křečových žil; Gumovej Knedlík sdílí Jouzu s KŽ a Našrotem; Maama je předchozí komunitní centrum/personální zdroj KŽ. Tyto vazby jsou popsány v profilech, nikoli chybně modelovány jako event attendance.
+- ABS: Jiří Rakaš (9. 3. 1962, LEDŮ I.) a Pavel Doležal (16. 10. 1966, KAMIL) jsou pouze neověření kandidáti z veřejných registrů. Žádná archivní identita nebyla přiřazena hudebníkovi; záznamy nejsou důkazem spolupráce s StB. Přímý fulltext eBadatelny zůstává otevřen.
+- Ověření: aktivní strom má 37 band, 9 venue a 21 event; žádné duplicitní ID. Nové indexy G/H/K/M/N/Z a event indexy 1986/1988 obsahují příslušné záznamy; stará cesta eventu 000020 neexistuje a nová existuje. Counters 37/9/21/0; status bude aktualizován až po read-backu a dokumentačním zápisu.
+- Změněné soubory: osm band JSON, dva event JSON (jeden nový, jeden přejmenovaný/rozšířený), šest band indexů, dva event indexy, counters, checkpoint, WORK-LOG a REPAIR-LOG. Žádné nové venue ID. Produkční import neproveden.
 
