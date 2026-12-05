@@ -1,0 +1,14 @@
+{
+  "type": "band",
+  "title": "Tritol – Trenčín",
+  "reliability": "medium",
+  "note": "Částečný historický profil. Účast na Gympelrocku 1981 a zánik krátce po koncertu vycházejí z retrospektivních vzpomínek CHVM; žánr, sestava a další historie nejsou doloženy.",
+  "sources": [
+    {"url": "https://www.gregi.net/clanky/profil-tyzdna-chor-vazskych-muzikantov/", "note": "Uvádí Tritol na prvním Gympelrocku v listopadu 1981."},
+    {"url": "https://chvm.sk/forum/diskusia/comment-page-214/", "note": "Oficiální fórum CHVM: Tritol po koncertu zanikl; v roce 2001 na jeho troskách vznikl Captain Slice."}
+  ],
+  "links": [
+    {"entity_type": "band", "id": "000661", "fields": ["name", "city", "description"]},
+    {"entity_type": "event", "id": "000546", "fields": ["title", "date", "lineup"]}
+  ]
+}
