@@ -2391,3 +2391,40 @@ Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčan
 2. Dohledat samostatné line-upy a přesnější data pro Chromkovy akce Na Pile a U Kaple (1988–1989), U Potoka/U Potkana (1987) a Dubčany (1986).
 3. Prověřit svědectví o koncertu Oty Veverky ve Slavoníně a represivní dokumentaci; nejprve určit datum a konkrétní prostor, teprve poté případně založit event.
 4. U každé nově identifikované kapely pokračovat od jejího vzniku a propojit undergroundové, bigbítové, alternativní a punkové vazby jen tam, kde je doložená konkrétní hrana.
+
+
+## HNF – koncertní síť 1985–1988 (2026-12-05)
+
+Aktivní profil HNF je v nově budovaném katalogu veden jako **kapela 000001**. Staré ID 000175 v zachovaných historických source dossiers je pouze archivní stopa, nikoli aktivní identita nebo link.
+
+### Nově založené koncerty
+
+- **Event 000003 – Zborná 1985**, datum pouze rok; koncertní záznam „Zborná 1985“ zahrnuje HNF. Přesný prostor a další účinkující nejsou doloženi.
+- **Event 000004 – 10 let punku**, **4. 10. 1986**; HNF zde naposledy uvedli program „Válka“. Město a venue zůstávají neidentifikované.
+- **Event 000005 – Rockfest 1987**, Praha, Palác kultury **venue 000002**; účast HNF potvrzena pamětnickým svědectvím a koncertním záznamem.
+- **Event 000006 – Rockfest 1988 – Tvrdé jádro**, Praha, Palác kultury **venue 000002**; účast HNF potvrzena ČT Bigbít, přesný den neznámý.
+- **Event 000007 – Rock Bilance 88**, Praha, Palác Lucerna – Velký sál **venue 000003**, **3. 12. 1988**; HNF oznámili konec činnosti.
+- **Event 000008 – Poslední koncert HNF**, Ostrava, Klub Žalák **venue 000004**, **11. 12. 1988**; potvrzený line-up HNF 000001, Masomlejn 000002 a Buřinky II 000003.
+- **Event 000009 – Live Brno-Musilka**, Brno, 1988; dochovaný záznam potvrzuje HNF a označení Musilka, ale přesný den a identita prostoru nejsou ověřeny, proto venue_id zůstává null.
+
+### Nové kapely a místa
+
+- **Masomlejn 000002** – havířovská kapela založená roku 1986; doložená historie, sestavy v popisu a diskografie.
+- **Buřinky II 000003** – ostravská kapela vzniklá jako Knedlík vzor 58; debut 11. 12. 1988 v Žaláku.
+- **Palác kultury 000002** – historický název dnešního Kongresového centra Praha.
+- **Palác Lucerna – Velký sál 000003**.
+- **Klub Žalák 000004** – Mariánské Hory, Ostrava; historická adresa Přemyslovců 503.
+
+### Vazby a stav
+
+Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert propojuje tři kapely; Rockfesty sdílejí Palác kultury. Nové kapelní, venue a roční event indexy jsou aktualizované.
+
+Čítače aktivního staging katalogu: **band 000003, venue 000004, event 000009, tour 000000**. Staré záznamy v json/source/ zůstávají archivní a nebyly importovány. Produkční import neproveden.
+
+### Další přesné pokračování
+
+1. Rozvinout koncertní šňůru HNF z roku 1987: Bratislava, Brno, Praha, Jihlava a Znojmo; dohledat konkrétní data, místa a účinkující.
+2. Dohledat další koncerty HNF v Jihlavě a okolí v letech 1985–1986 a rozlišit pořádané akce od skutečných vystoupení.
+3. Rekonstruovat line-upy Rockfestů 1987 a 1988 z dobových programů, plakátů, fanzinů a fotografií; nové kapely profilovat před připojením do line-upu.
+4. Identifikovat přesný prostor Musilka v Brně a další případné koncerty na této scéně.
+5. U všech nových kapel pokračovat od počátků jejich historie a jejich koncerty řadit chronologicky.
