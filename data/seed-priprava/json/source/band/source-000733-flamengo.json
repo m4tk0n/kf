@@ -1,0 +1,39 @@
+{
+  "type": "band",
+  "title": "Flamengo – historický profil a účast na festivalu 1967",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000412&option=com_mdictionary&task=record.record_detail",
+  "domain": "ceskyhudebnislovnik.cz",
+  "reliability": "institutional_secondary",
+  "note": "Pražská skupina založená v srpnu 1966 Přemyslem Černým; první sestava a vývoj doloženy odborným heslem Českého hudebního slovníku. Účast ve finálovém programu festivalu 1967 potvrzuje akademická práce.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000733",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://theses.cz/id/9qthgq/____BP_Zahradnik_finalni_verze_DFP.pdf?lang=cs%3Bzpet%3D%2Fvyhledavani%2F%3Fsearch%3DMatous%2C+Miroslav%26start%3D6",
+      "note": "Akademická práce uvádí Flamengo mezi finalisty festivalu 1967."
+    }
+  ]
+}
