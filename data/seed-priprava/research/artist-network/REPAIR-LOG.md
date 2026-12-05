@@ -178,3 +178,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Oprava: původní obsah `counters.notes` byl beze ztráty přesunut do `counters.legacy_notes_archive`. Pole `notes` nyní popisuje pouze aktivní katalog 25/8/14/0 a výslovně odlišuje archivní historii od aktuálních čítačů.
 - Další kontrola: event 000006 Rockfest 1988 má platné venue 000002 a všechny lineup band_id existují; HNF 000001, Radegast 000021, Visací zámek 000023, Zóna A 000004 a Tři sestry 000025 jsou `performed`; F.P.B. 000019, Majklův strýček 000020 a Už jsme doma 000022 zůstávají `scheduled`. Modrý tanky 000024 nejsou k jednodennímu eventu přiřazeny bez přesné datace.
 - Žádné entity, ID, event lineups, indexy ani produkční data se neměnily. Produkční import neproveden.
+
+## Doplnění doloženého vystoupení Modrých tanků do Rockfestu 1. 4. 1988 (2026-12-05)
+
+- Nález: Fobiazine v recenzi reedice Modrých tanků (21. 11. 2023) uvádí první vystoupení v pátek před technickým přerušením koncertu a druhé v neděli v bloku „Jen pro ten dnešní den“.
+- Porovnání: oficiální plakát datuje páteční Tvrdé jádro na 1. 4. 1988. První páteční set proto patří do existujícího eventu 000006 a byl doplněn jako `performed`, billing=null.
+- Nevyřešený rozpor: Fobiazine umísťuje druhý set do neděle 3. 4., zatímco plakát uvádí blok „Jen pro ten dnešní den“ v sobotním programu 2. 4. Nedělní set nebyl připojen k eventu ani nebyl vytvořen nový event, dokud nebude rozpor potvrzen dalším zdrojem.
+- Read-back a dokumentace: upraven event 000006, band 000024, výzkumný dokument, checkpoint a WORK-LOG. Žádné nové ID, venue, index ani counter. Produkční import neproveden.
