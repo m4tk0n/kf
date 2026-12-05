@@ -1,0 +1,62 @@
+{
+  "type": "event",
+  "title": "Našrot – festival Lipnice nad Sázavou, srpen 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí účast na festivalu v Lipnici nad Sázavou v srpnu 1998 a označuje Našrot za headlinera; výslovně jmenuje -123min 000835, HC-3 000833 a Satisfucktion 000834. Další line-up, přesný den a areál nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000662",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000835",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000833",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000834",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, konkrétní areál a úplný line-up nejsou doloženy.",
+    "Našrot se v roce 1998 neúčastnil Trutnov Open Air; neúčast není evidována jako koncert."
+  ]
+}
