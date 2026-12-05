@@ -1,0 +1,83 @@
+{
+  "type": "event",
+  "title": "Undergroundový festival Třanovice 1982",
+  "url": "https://www.pametnaroda.cz/cs/kiss-radomir-20250920-0",
+  "domain": "pamетnaroda.cz",
+  "reliability": "high",
+  "note": "První ročník festivalu na statku Zuzany a Josefa Byrtusových. Line-up kombinuje popisky archivních fotografií s přímým vyprávěním Radomíra Kisse a nezávislým svědectvím Jiřího Fiedora. Neidentifikovaná Kounická kapela není do line-upu zařazena; Slepé střevo je kvůli rozporu v dataci vyloučeno.",
+  "sources": [
+    {
+      "url": "https://www.pametnaroda.cz/cs/kiss-radomir-20250920-0",
+      "note": "První ročník 1982, místo, Analfabet Band, Čím hůř, tím líp a popisky fotografií účinkujících."
+    },
+    {
+      "url": "https://www.moderni-dejiny.cz/clanek/seminar-pantu-o-disentu-a-samizdatu-v-severomoravskem-kraji/",
+      "note": "Jiří Fiedor potvrzuje účast Analfabet Bandu a festival 1982."
+    },
+    {
+      "url": "https://theses.cz/id/pk6zk0/Dolezal_Jakub_Hudebni_scena_na_Karvinsku.txt#page=32",
+      "note": "Akademický popis festivalu a jeho opakování."
+    },
+    {
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=105",
+      "note": "Akademické údaje o Analfabet Bandu a Čím hůř, tím líp."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000561",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000166",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000242",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000185",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000237",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000664",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000665",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
