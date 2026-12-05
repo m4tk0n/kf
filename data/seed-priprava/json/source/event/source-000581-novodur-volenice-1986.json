@@ -1,0 +1,46 @@
+{
+  "type": "event",
+  "title": "Volenice 15. března 1986 – zmařená taneční zábava Novoduru",
+  "url": "https://files.scriptum.cz/scriptum/listy-rim/listy_1986_4_zm_ocr.pdf#page=39",
+  "domain": "files.scriptum.cz",
+  "reliability": "contemporary_primary",
+  "note": "Dokument Charty 77 č. 9/86, otištěný v časopise Listy XVI, č. 4 (červenec 1986), s. 39, uvádí plánovanou taneční zábavu ve Volenicích 15. 3. 1986 s účastí strakonického Novoduru. Smlouva byla uzavřena na podzim 1985 a schválena Okresním kulturním střediskem Strakonice; pořadatelem byla místní organizace SSM. VB blokovala návštěvníky na stanicích Strakonice a Katovice i ve Volenicích; předseda MNV zábavu zakázal dvě a půl hodiny před plánovaným začátkem. Karel Bouša v rozhovoru pro Punk.cz potvrzuje, že produkce vůbec nezačala. Pozdější souhrnné texty někdy píší, že koncert byl rozehnán; pro stav eventu má přednost současný dokument a svědectví kapelníka: šlo o plánovanou, zmařenou zábavu bez vystoupení kapely.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000581",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "status",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000124",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "status",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný kulturní sál ve Volenicích není v dobovém dokumentu uveden; venue_id zůstává null.",
+    "Kapela Novodur/Telex na akci nevystoupila; event je veden jako cancelled, nikoli performed."
+  ]
+}
