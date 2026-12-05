@@ -74,3 +74,13 @@ The staging database is being rebuilt from scratch. Apply these rules to every n
 - Do not create new per-entity files under `json/source/`. That directory contains legacy research dossiers from the former catalogue and is preserved as archival material only.
 - Legacy dossiers may contain retired IDs and old associations. Never treat those IDs as current links. Reconcile their claims against the rebuilt catalogue before transferring any information; do not delete or rewrite the archive merely because an entity is recreated.
 - The six-digit ID in an entity filename and its content must match the current record. Source citations do not receive independent entity IDs.
+
+
+## Výzkumný pracovní deník – posledních pět kroků
+
+- V `research/artist-network/WORK-LOG.md` udržuj průběžný deník posledních **5 jednotlivých pracovních kroků**. Nejde o pět výzkumných větví ani pět commitů, ale o pět konkrétních akcí, aby šlo zpětně určit, kde vznikla chyba.
+- Každý krok musí obsahovat pořadové číslo, datum/čas (časové pásmo Europe/Prague), stručný záměr, přesné soubory/ID/URL nebo archivní signatury, co bylo skutečně provedeno, výsledek a stav ověření.
+- Rozlišuj **plán**, **provedenou akci**, **zjištění** a **ověřený výsledek**. Nezapisuj plán jako hotovou práci. Pokud se krok nepodařil nebo odhalil chybu, ponech jej v deníku a popiš dopad.
+- Po každém výzkumném kroku přidej nový záznam na konec a odstraň pouze nejstarší záznam tak, aby zůstalo přesně nejvýše 5 posledních kroků. Historické opravy a zásadní rozhodnutí patří navíc do `REPAIR-LOG.md` a nesmějí se zkracovat.
+- Před zápisem entity zapiš rešeršní kroky a ověření; po zápisu přidej samostatný krok pro validaci souboru, indexu, čítače a vazeb. Tím bude dohledatelné, zda chyba vznikla při rešerši, interpretaci zdroje, zápisu nebo validaci.
+- Při každém návratu načti WORK-LOG jako první auditní stopu. Pokud deník chybí nebo je neúplný, výslovně to uveď a nic nedoplňuj zpětným odhadem.
