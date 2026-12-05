@@ -26,7 +26,8 @@
 - Rozšířena větev Taras Bullba: koncerty 2010–2026, festivalové ročníky 2011–2026 a nové spoluúčinkující kapely.
 - Rozšířena větev Adult Misery (AM): první samostatné koncertní uzly 2010–2013, tři navazující větve Minute of Fame, SPZ 06-05 a Vipýchaná fčela a festivalový archiv 2010–2025. Sdílené koncerty a festivalové ročníky mají jeden kanonický uzel.
 - Zapsány uzly míst a festivalů; u nejasných míst se zatím neslučují identity.
-- Zapsány explicitní hrany pro historické vazby P.V.A. a první rekurzivní větve Taras Bullba.
+- Zapsány explicitní hrany pro historické vazby P.V.A. a rekurzivní větve Taras Bullba, Adult Misery a Zputnik.
+- Doložena jedna úplná cesta do hloubky 10: P.V.A. → Zputnik → Plexis → Genetická chyba → Wayward Caines → The Peacocks. The Peacocks je zahraniční koncový uzel a dále se nerozvíjí.
 - Archiv Plzeňské hudby je evidován jako agregovaný koncertní pramen, nikoli jako nezávislé potvrzení konání každé akce.
 
 ## Kontrola chyb, duplicit a kolizí
@@ -60,6 +61,6 @@
 
 ## Přesný další krok
 
-Pokračovat od větve **Adult Misery → Minute of Fame / SPZ 06-05 / Vipýchaná fčela**: projít jejich další koncertní archivy, deduplikovat společné akce, doplnit line-upy, místa a festivalové ročníky. Nejhlubší aktuálně zapsané cesty dosahují 6 hran; cílová hloubka zůstává 10. Paralelně ponechat nedokončenou větev P.V.A. 1994–2003 v seznamu otevřených úkolů.
+Pokračovat od větve **Adult Misery → Minute of Fame / SPZ 06-05 / Vipýchaná fčela**: projít jejich další koncertní archivy, deduplikovat společné akce, doplnit line-upy, místa a festivalové ročníky. Nejhlubší aktuálně zapsaná cesta P.V.A. → Zputnik → Plexis → Genetická chyba → Wayward Caines → The Peacocks dosahuje 10 hran; další větve pokračují paralelně. Paralelně ponechat nedokončenou větev P.V.A. 1994–2003 v seznamu otevřených úkolů.
 
 ---
