@@ -1086,3 +1086,13 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 2. Doložit přesnou chronologii Jana Hladíka mezi A.M.B., Detromem, Gummy Pig a Slut; oddělit časové souběhy od přímých přechodů.
 3. Prověřit existující profily Mud Pies, Reptiles In Subway a OTK před jakýmkoli zápisem a doplnit jen historické vazby do 31. 12. 2000.
 4. Vrátit se k otevřenému koncertu Gummy Pig na Smíchově a k události v Březí u Prahy; bez potvrzeného data, místa a skutečného line-upu nezakládat event.
+
+
+### Doplňující koncertní stopa Gummy Pig (2026-12-05)
+- Punk.cz retrospektiva popisuje první koncert Gummy Pig jako záskok za Samiam na hardcoreové akci Roberta Vlčka v kulturním domě na Smíchově; Hells Kitchen byly rovněž v programu. Datum a přesný sál nejsou doloženy.
+- Archiv Tří čutor uvádí samostatnou akci **Satanovo Březí, 17. 5. 1991**, s Gummy Pig, P.S., Akutní otravou, Mdlobou, To je jedno a Rizikem plechového ráje; na konci akce měl proběhnout útok fašistů. Zatím není doloženo, že jde o stejný incident, po němž Gummy Pig ukončili činnost. Event 000588 proto zatím nezakládat a obě stopy neslučovat.
+- Tři čutory kladou nahrávání dema *Yuppie!* do Kouřimi na 6.–7. 4. 1991. Jde o nahrávání, nikoli koncert.
+- Detailní poznámka: `detrom-fishermen-personal-links-2026-12-05.md`. Bez nových ID a bez změny counters. Produkční import neproveden.
+
+### Další konkrétní krok
+Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident vedoucí k ukončení Gummy Pig; nezávisle dohledat první smíchovský koncert, jeho datum a sál. Poté pokračovat přes koncertní archiv Slut 1991–2000 a archivní rešerši ABS pro A.M.B., Gummy Pig, Slut a Sociální depresi.
