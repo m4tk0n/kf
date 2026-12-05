@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "rockfest-1988-archive-locator-check-20261205-14",
+    "transaction_id": "fpb-rockfest-1988-scheduled-status-crosscheck-20261205-15",
     "prepared_at": "2026-12-05",
-    "operation": "document_zpravodaj_gallery_and_melodie_access_limits",
+    "operation": "strengthen_fpb_1987_end_and_1988_scheduled_status_evidence",
     "entity_types": [
+      "band",
       "research"
     ],
     "reserved_ids": {
@@ -14,26 +15,26 @@
       "event": [],
       "tour": []
     },
-    "entity_files": [],
+    "entity_files": [
+      "json/band/cz/f/000019_fpb.json"
+    ],
     "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "Punk.cz hosts 12 images captioned Rockfest 88 in a collection of historical printed materials; image contents are not individually machine-readable in the retrieved page.",
-      "Popmuseum says Melodie has no complete issue scans online; it provides covers and annual contents, while physical issues are available in its reading room."
+      "F.P.B. played Rockfest 1986 and the later New F.P.B. lineup played Rockfest 1987; attempts to revive after that failed according to Musicbase.",
+      "Do not upgrade the poster's 1 April 1988 listing to performed without a 1988 performance source."
     ],
     "checklist": {
-      "read_archive_pages": true,
-      "record_punkcz_gallery": true,
-      "record_melodie_access_status": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "read_back": true,
-      "final_commit": true
+      "read_profile": false,
+      "verify_sources": false,
+      "update_fpb_profile": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Research-only update. No event or band records, IDs, indexes or counters are changed.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified research note, checkpoint and WORK-LOG. Punk.cz source page lists 12 image items captioned Rockfest 88 but image contents were not extracted; Popmuseum confirms Melodie issues are not fully scanned online and physical issues are available in its reading room. No entity IDs, event lineups, indexes or counters changed. Production import=false."
+    "notes": "No new IDs or event lineup changes; F.P.B. remains scheduled in event 000006."
   },
   "last_completed": {
     "transaction_id": "rockfest-1988-archive-locator-check-20261205-14",
