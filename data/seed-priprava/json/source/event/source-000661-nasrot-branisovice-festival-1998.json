@@ -1,0 +1,55 @@
+{
+  "type": "event",
+  "title": "Festival – Branišovice, červen 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární archiv Našrotu potvrzuje účast na festivalu v Branišovicích v červnu 1998 a uvádí příklady dalších účinkujících: Insania 000812, Slut 000766 a Debustrol 000831. Výčet není úplný. Přesný den, konkrétní areál a úplný line-up nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000661",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000812",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000766",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000831",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, konkrétní areál a úplný line-up nejsou doloženy."
+  ]
+}
