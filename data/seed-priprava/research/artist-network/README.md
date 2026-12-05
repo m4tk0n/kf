@@ -1726,3 +1726,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.mem
 5. Uzavřít výzkum k 31. 12. 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://scool-mag.cz/wp-content/uploads/2015/02/SCOOL_18.pdf#page=11 ; https://csindustrial19822010.blogspot.com/2024/11/zabloudil-proste-je-to-potreba.html .
+
+
+### Našrot 2000 – červen (eventy 000694–000696)
+- **Praha–Štvanice, 10. 6. 2000 – event 000694:** výroční open-air „15 let souboru kreténů“ s Našrot, Třemi sestrami **000223**, Divokým Billem **000842**, Plexis **000037**, Visacím zámkem **000178** a Hagen Baden **000856**. Datum a místo potvrzuje historie Tří sester; primární archiv Našrotu potvrzuje účast Našrotu. Hagen Baden byla původně aktivní pouze 1992–1993; vystoupení v roce 2000 je vedeno jako jednorázová/reunion účast. Založeno venue **Ostrov Štvanice 000190**.
+- **Branišovice, červen 2000 – event 000695:** festival s Našrot, -123min **000835**, Kashmir 9:41 **000809**, Kurtizánami z 25. Avenue **000820**, Arakain **000854**, Psími vojáky **000185**, Dust (neidentifikovaná) a M. Pavlíčkem & Big Heads **000855**. Výčet je neúplný; přesný den a areál nejsou doloženy.
+- **Havlíčkův Brod–RC Vagon, červen 2000 – event 000696:** domácí koncert Našrotu s Post-It **000857**, Kurtizánami **000820** a Oxidem (neidentifikovaný). Venue RC Vagon **000186**.
+- Založeny profily Arakain **000854**, M. Pavlíček & Big Heads **000855**, Hagen Baden **000856** a Post-It **000857**; venue Ostrov Štvanice **000190**; source dossiers a indexy CZ/A, CZ/B, CZ/H, CZ/P, venue CZ a event CZ/2000. Aktualizován Našrot **000207**. Counters: band **857**, venue **190**, event **696**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Červenec 2000: Chodov s EsQmeq a Short Time; Našrot současně nahrává album *The Mirror & The Mask* u Z. Šikýře.
+2. Listopad 2000: minifestiválek Chotusice (T.H.C., Nenie, Navzdory) a křest alba 25. 11. v Rock Café.
+3. Prosinec 2000: Hradec Králové, domácí křest ve Vagonu a Chrudim s Chocolate Jesus.
+4. Uzavřít výzkum k 31. 12. 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://trisestry.cz/diskografie/hlavne-ze-je-vecirek-15-let-souboru-kretenu ; https://www.oblibeny.cz/hudba/Tri-Sestry/ ; https://arakain.eu/biografie/ ; https://www.czechmusic.net/band.php?id=1000-Big-Heads ; https://www.czechmusic.net/band.php?id=213-Hagen-Baden ; https://www.post-it.cz/ .
