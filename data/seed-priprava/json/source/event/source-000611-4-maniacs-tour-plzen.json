@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Našrot – Plzeň, listopad 1995",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu potvrzuje solidní koncert v Plzni v listopadu 1995 během 4 Maniacs Tour. V textu zmiňuje pouze předchozí návštěvu hospody Emila z Požáru mlýna; Požár mlýna není uveden jako účinkující. Event je proto propojen pouze s Našrot. Přesný den a venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000611",
+      "fields": [
+        "date",
+        "city",
+        "lineup",
+        "tour_id"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000005",
+      "fields": [
+        "name",
+        "stops"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Požár mlýna není uveden jako účinkující; zmíněna je pouze návštěva hospody Emila.",
+    "Přesný den a konkrétní místo koncertu nejsou uvedeny.",
+    "Další účinkující nejsou jmenováni."
+  ]
+}
