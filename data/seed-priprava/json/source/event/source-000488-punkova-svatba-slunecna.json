@@ -4,7 +4,7 @@
   "url": "https://www.punk.cz/index.asp?menu=3&record=8904",
   "domain": "punk.cz",
   "reliability": "secondary",
-  "note": "Retrospektiva plzeňského punku uvádí svatbu přítele z České Lípy v pronajatém sále roku 1984 a jako pozvané kapely Plexis, M M a Zastávku Mileč. ČT Bigbít potvrzuje derniéru Zastávky Mileč v září 1984 na punkové svatbě ve Slunečné u České Lípy. Identifikace akce jako event 000488 je založena na shodě roku, svatby a Zastávky Mileč. Zkratka M M není rozklíčována a nebyla převedena na profil.",
+  "note": "Retrospektiva plzeňského punku uvádí svatbu přítele z České Lípy v pronajatém sále roku 1984 a jako účinkující Plexis, M M a Zastávku Mileč. ČT Bigbít potvrzuje derniéru Zastávky Mileč v září 1984 na punkové svatbě ve Slunečné u České Lípy a ve vlastním profilu Mrtvých miminek potvrzuje jejich premiéru na stejné svatbě s Plexis a Zastávkou Mileč. Identifikace M M jako Mrtvý miminka je tedy potvrzena.",
   "sources": [
     {
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2668-zastavka-milec/",
@@ -40,6 +40,15 @@
       "fields": [
         "name",
         "formed_year",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000668",
+      "fields": [
+        "name",
+        "aliases",
         "description"
       ]
     }
