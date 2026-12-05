@@ -1,0 +1,53 @@
+{
+  "type": "event",
+  "title": "RC Vagon – Havlíčkův Brod, 3. 6. 1999",
+  "url": "https://www.cecek.com/main.php3?id=2",
+  "domain": "cecek.com",
+  "reliability": "primary_promoter_archive",
+  "note": "Archiv Cecek Records uvádí 3. 6. 1999 v Havlíčkově Brodě v klubu Vagon Faunovo Odpoledne, Primitiv Plebs 000850, The Pictures a Dechová Cvičení 000849. Faunovo Odpoledne a The Pictures zůstávají bez bezpečné identifikace.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000681",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000186",
+      "fields": [
+        "name",
+        "address",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000850",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000849",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Faunovo Odpoledne a The Pictures nejsou identifikovány."
+  ]
+}
