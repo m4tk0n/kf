@@ -1,0 +1,33 @@
+{
+  "type": "band",
+  "title": "Vypsaná fiXa – pardubická pop-punková skupina",
+  "url": "https://vypsanafixa.cz/",
+  "domain": "vypsanafixa.cz",
+  "reliability": "official_band_history_and_independent_music_database",
+  "note": "Oficiální historie kapely potvrzuje vznik v Pardubicích v roce 1994, základní sestavu Márdi, Mejla a Pítrs a diskografii dem z 90. let. CzechMusic ji označuje jako kytarovo-pop-punkovou skupinu z Pardubic. Primární chronologie Našrotu potvrzuje její účast na festivalu Ulítlej Nymburk v srpnu 2000 společně s Našrot (event 000708).",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000863",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000708",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
