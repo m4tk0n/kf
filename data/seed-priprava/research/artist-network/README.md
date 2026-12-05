@@ -1766,3 +1766,24 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://trisest
 3. Po rozvinutí těchto hran navázat chronologicky staršími větvemi československého undergroundu a druhé kultury podle RESEARCH.md.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.totaci.cz/koncerty ; https://www.idnes.cz/kultura/hudba/hudebni-festival-v-trutnove-bude-letos-venovan-zemi-a-vesmiru.A000810115537hudba_kne ; https://www.idnes.cz/kultura/hudba/trutnov-zase-patril-rocku.A000818110702hudba_cfa ; https://www.festivaltrutnoff.cz/cs/history ; https://www.memoryofnations.eu/cs/hrabalik-petr-1962 ; https://www.nasrot.cz/diskografie/desky-cd-lp/s5.aspx ; https://umdmusic.com/default.asp?Calendar=&Chart=&Lang=Czech&Letter=&Mod=&New=&Search=&Umd=B41758&View=I&Where= ; https://old.visaci.cz/cs/tisk/zminky-o-visacim-zamku-v-tisku-deniky-casaky-esgmeq-my-hrajeme-punknroll ; https://bandzone.cz/shortime ; https://punkcz.estranky.cz/clanky/ceskekapely.html ; https://bandzone.cz/chocolatejesus/video/CtgJU4wQiQamvfuG ; https://vypsanafixa.cz/ ; https://www.czechmusic.net/band.php?id=258-Vypsana-fiXa .
+
+
+## Našrot – doplnění rané koncertní sítě 1988 (2026-12-05)
+
+- Oficiální chronologie Našrotu a nezávislé prameny byly porovnány pro období od prvního vystoupení v květnu 1988.
+- **Event 000270 – Hrádek u Nechanic, květen 1988:** již existující záznam prvního vystoupení Našrotu; zachováno bez duplicity.
+- **Event 000172 – Zborná, září 1988:** již existující záznam Našrot + Helmutova stříkačka + Závodnička 5; zachováno bez duplicity.
+- **Event 000709 – Osvračín, září 1988:** založen koncert na mlýně manželů Chnápkových při oslavě fotografa Štěpána Stejskala; Našrot a Divize T potvrzeni, Šanov zůstává bez přesné identifikace.
+- **Event 000710 – Punkový parník Děvín, Praha, 1. 10. 1988:** lineup Našrot, Plexis, Tři sestry a Wanastowi Vjecy; datum potvrzuje archiv Plexis.
+- **Event 000711 – Mírovka/BIA 29, listopad 1988:** koncert Našrot + Babalet; přesný den a sál nejsou známy.
+- **Event 000150 – Hrádek u Nechanic, prosinec 1988:** existující event Odpadu rozšířen a sjednocen s koncertem Našrotu; line-up doplněn o Našrot, Divizi T, Záři, Odstup, Oscar Band, Druhou verzi, Rozmazané děti, Tátku vepřovou pečínku a Odpad. Soubor normalizován bez města v názvu.
+- **Event 000712 – Hotel Tichý, Praha, prosinec 1988:** podzemní koncert osmi HC/punk kapel s Našrot jako zahajující skupinou. Další doložený line-up: Plexis, Psí vojáci, Divize T, Tři sestry, Wanastowi Vjecy, S.P.S. a Orlík. Přesný den a sál zůstávají neznámé.
+- Založen profil Wanastowi Vjecy **000864** a místa **000191–000193**. Profil Našrotu **000207**, source dossier, indexy, counters a status aktualizovány.
+- Counters: band **864**, venue **193**, event **712**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování Našrotu
+1. Dokončit rok 1989: Chotěnice, pravděpodobné Mokrovousy (zatím pouze kandidát), Kolence a druhý koncert v hotelu Tichý; Punkeden 6. 10. 1989 (event 000411) je již zpracován a nesmí se opakovat.
+2. Pokračovat rokem 1990: Plzeň, Hořice, Kočí–Topol, Havlíčkův Brod 24. 2., Pardubice, Jihlava, Hamry u Žďáru, Rozkoš, Lipnice 90, Petynka, Nová Ves u HB a pardubická undergroundová akce. Rozlišovat doložené koncerty od nejistých vzpomínek a zrušené účasti na Rockové šichtě.
+3. Poté zpracovat 1991–1995 včetně zahraničních výjezdů, klubů, festivalů, alb a 4 Maniacs Tour; již zapsané roky 1996–2000 neopakovat.
+
+Zdroje: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://plexis.ic.cz/koncerty.htm ; https://wanastowivjecy.cz/historie/ ; https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/ ; https://www.nasrot.cz/tisk/nasrot-o-bubenika-nasrotu-mela-zajem-i-legendarni-skotska-hcpunk-kapela-the-exploited-rozhovor-pro-havlickobrodsky-denik-vysocina-kveten-2016/s31n254.aspx .
