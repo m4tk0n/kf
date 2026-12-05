@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "rockfest-1988-archive-locator-check-20261205-14",
     "prepared_at": "2026-12-05",
@@ -22,36 +22,38 @@
       "Popmuseum says Melodie has no complete issue scans online; it provides covers and annual contents, while physical issues are available in its reading room."
     ],
     "checklist": {
-      "read_archive_pages": false,
-      "record_punkcz_gallery": false,
-      "record_melodie_access_status": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "read_back": false,
-      "final_commit": false
+      "read_archive_pages": true,
+      "record_punkcz_gallery": true,
+      "record_melodie_access_status": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Research-only update. No event or band records, IDs, indexes or counters are changed."
+    "notes": "Research-only update. No event or band records, IDs, indexes or counters are changed.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified research note, checkpoint and WORK-LOG. Punk.cz source page lists 12 image items captioned Rockfest 88 but image contents were not extracted; Popmuseum confirms Melodie issues are not fully scanned online and physical issues are available in its reading room. No entity IDs, event lineups, indexes or counters changed. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "rockfest-1988-day2-program-and-newsletter-20261205-13",
+    "transaction_id": "rockfest-1988-archive-locator-check-20261205-14",
     "completed_at": "2026-12-05",
     "entity_ids": [],
     "files": [
       {
         "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "90dfaf80ebfc72329864a06a0b22146a918bacb2"
+        "blob_sha": "abd30e9ad495a15ba2ae794b9ff7e2318180d205"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "a3fd38bb6a327f2dda0740a3906a11432d07d3f1"
+        "blob_sha": "70e2a39f2a016e316de7194f1f793919ec46a538"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "eec47dec38419d4f3d819ad25660b79ef05e0954"
+        "blob_sha": "463da3f4430357a842d6e960ecbb44690d6904ce"
       }
     ],
-    "validation": "Read-back passed; research-only update, no database entities or links changed. Production import=false."
+    "validation": "Read-back passed; research-only update. No event or band records changed. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
