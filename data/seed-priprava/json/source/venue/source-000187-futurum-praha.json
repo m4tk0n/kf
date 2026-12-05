@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "Futurum Music Bar – Praha 5",
+  "url": "https://futurum.musicbar.cz/historie-klubu/",
+  "domain": "futurum.musicbar.cz",
+  "reliability": "official_venue_history_and_artist_photo_archive",
+  "note": "Oficiální historie Futurum Music Baru uvádí rekonstrukci v roce 1998 a znovuotevření 9. 9. 1999; oficiální kontakty potvrzují adresu Zborovská 7, Praha 5. Fotografický archiv Petra Hrabalika identifikuje Našrot na akci při znovuotevření klubu.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000187",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000685",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
