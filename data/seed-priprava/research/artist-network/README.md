@@ -2180,3 +2180,14 @@ Prověřit koncertní historii Elektrické svině a Absolutního bezedna mimo Ob
 - Nové profily **000912 Zlínská dlažba**, **000913 Elektrická svině**, **000914 Otřes (Rožnov pod Radhoštěm)** a **000915 Absolutní bezedno** mají source dossiers a jsou zahrnuty v písmenných indexech. Původ Zlínské dlažby není odvozen z názvu; profil zůstává bez města. Roman Řeřicha není zakládán jako kapela.
 - Rozpor v datu svatby (8. 11. proti 9. 11. v práci Haberlanda) zůstává otevřený; 8. 11. potvrzuje VONS, Klikotoč i Paměť národa.
 - Po auditu stromu jsou nejvyšší ID **band 915, venue 198, event 878, tour 7**. Produkční import neproveden.
+
+
+## Elektrická svině – koncertní větev 1983–1989 (2026-12-05)
+
+- Založen event **000879 – Vlnobytí ’83, Olomouc-Černovír** (pouze rok, bez přiřazeného sálu). ČT Bigbít potvrzuje účast Elektrické svině **000913**, MCH Bandu **000183** a Precedens **000238**. ČT zároveň zmiňuje další koncert Elektrické svině v Černovíru v roce 1983 s Marno Union; není prokázáno, zda šlo o jinou akci, proto není slučován s Vlnobytím.
+- Existující event **000155 – Vlnobytí ’88** doplněn o Elektrickou sviní 000913 podle ČT Bigbít. Existující event **000713 – Chotěnice, květen 1989** doplněn o Elektrickou sviní; Našrotova chronologie ji uvádí mezi účinkujícími a ČT Bigbít potvrzuje její identitu i vystoupení v Chotěnicích.
+- V profilu Elektrické svině 000913 jsou doplněny koncertní vazby na MCH Band, Precedens, Našrot a existující Vlnobytí 1988. Dělnický dům Černovír není zatím přiřazen k eventu 000879, protože prameny potvrzují čtvrť, ale ne konkrétní sál.
+- Counters: **band 915, venue 198, event 879, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Prověřit koncert Elektrické svině v Bratislavě na Hradě a v Olomouci U Kapličky; ověřit, zda existuje konkrétní datum pro černovírský koncert s Marno Union. Poté rozpracovat koncertní síť Absolutního bezedna a Otřesu a dohledat sestavy Zlínské dlažby.
