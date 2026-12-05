@@ -54,3 +54,8 @@ V indexu S byly dva profily stejné kapely: 000001 a 000389. Oba popisovaly pra�
 4. Najít konkrétní venue a datum akce Stop vivisekci.
 5. Dohledat místo a datum koncertu proti válkám v roce 1991.
 6. Prověřit, zda se dochovala fotodokumentace nebo účinkující podzemní akce na Hradišti 1989.
+
+
+## Další archivní stopa k Punkci
+
+Punk.cz má samostatnou archivní stránku „Rockfesty, Rockpaleta, Punkce, Jihočeská pravda“ (record 9388), která mezi tiskovinami uvádí také položku označenou **Punkce**. Sken zatím nebyl vizuálně přepsán, proto z něj nejsou vyvozovány datum, místo ani lineup. Jde o další primární archivní stopu, kterou je potřeba při příštím průchodu vizuálně prohlédnout: https://www.punk.cz/index.asp?menu=1852&record=9388
