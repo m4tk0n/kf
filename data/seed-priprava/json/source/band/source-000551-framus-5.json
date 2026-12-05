@@ -19,6 +19,10 @@
     {
       "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_63_ocr.pdf",
       "note": "Dobová reportáž potvrzuje set Framusu 5 na Koncertu pro Arménii 14. 1. 1989."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/",
+      "note": "ČT Bigbít: Framus Five účinkovali 20. 12. 1967 a postoupili do finále 22. 12. 1967."
     }
   ],
   "links": [
@@ -39,6 +43,19 @@
         "title",
         "date",
         "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_id",
+        "event_type",
         "lineup"
       ]
     }
