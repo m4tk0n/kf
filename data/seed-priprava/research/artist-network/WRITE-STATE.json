@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "antirockfest-86-kamenec-1986-20261205-27",
-    "prepared_at": "2026-12-05T14:26:00+01:00",
-    "operation": "extend_kamenec_1986_event_and_create_antirockfest_86_venue_event_and_profiles",
+    "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
+    "prepared_at": "2026-12-05T14:31:00+01:00",
+    "operation": "create_mch_gorleben_and_international_events_1985_1989_and_sanov1_profile",
     "entity_types": [
       "band",
       "venue",
@@ -12,71 +12,78 @@
     ],
     "reserved_ids": {
       "band": [
-        "000054",
-        "000055"
+        "000056"
       ],
       "venue": [
-        "000011"
+        "000012",
+        "000013",
+        "000014"
       ],
       "event": [
-        "000024"
+        "000025",
+        "000026",
+        "000027",
+        "000028"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/o/000054_orchestr-bissext.json",
-      "json/band/cz/m/000055_mch-band.json",
-      "json/venue/cz/000011_statek-janka-soldana.json",
-      "json/event/cz/1986/xx/1986-xx-xx_000024_antirockfest-86.json"
+      "json/band/cz/s/000056_sanov-1.json",
+      "json/venue/cz/000012_kulturni-stredisko-opatov.json",
+      "json/venue/pl/000013_sal-vysoke-skoly-umeleckoprumyslove.json",
+      "json/venue/dk/000014_den-gra-hal.json",
+      "json/event/cz/1985/09/1985-09-13_000025_premiera-gorleben.json",
+      "json/event/sk/1986/12/1986-12-06_000026_derniere-gorleben.json",
+      "json/event/pl/1989/11/1989-11-05_000027_festival-nezavisle-kultury.json",
+      "json/event/dk/1989/12/1989-12-02_000028_permutant-89.json"
     ],
     "modified_files": [
-      "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
-      "json/band/cz/h/000031_hudebni-hluch.json",
-      "json/band/cz/k/000036_krecovy-zily.json",
-      "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
-      "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
-      "json/band/cz/h/000053_hally-belly.json"
+      "json/band/cz/m/000055_mch-band.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_m.json",
-      "json/index/indexb_cz_o.json",
+      "json/index/indexb_cz_s.json",
       "json/index/indexv_cz.json",
-      "json/index/indexe_cz_1986.json"
+      "json/index/indexv_pl.json",
+      "json/index/indexv_dk.json",
+      "json/index/indexe_cz_1985.json",
+      "json/index/indexe_sk_1986.json",
+      "json/index/indexe_pl_1989.json",
+      "json/index/indexe_dk_1989.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Extend event 000021 (1986 Rožnov/Kamenec) with Hudební hluch 000031, Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková hudba Marného Slávy 000043 and Orchestr Bissext 000054. Keep one event; day and exact venue remain unknown.",
-      "Create event 000024 Antirockfest 86 at venue 000011 Statek Janka Soldána, Oskava u Uničova, date 1986-xx-xx due conflicting 21 June / 24 June / July sources.",
-      "Event 000024 lineup: MCH Band 000055 (announced as Extempore; programme Gorleben), Posádková hudba Marného Slávy 000043, Orchestr Bissext 000054, Hally Belly 000053, Křečový žíly 000036, Otakar/Ota Veverka as a person without band_id.",
-      "Gorleben is an MCH Band programme/recording, not a separate band. Extempore is a one-off announcement name for MCH Band at this event, not a separate profile. Ota Veverka is a person; Vlasta Marek delivered a lecture.",
-      "Orchestr Bissext and earlier É Ucho Debil Accord Band are one identity; do not create duplicate band. The 1986 Kamenec event and Oskava Antirockfest are distinct locations/events.",
-      "Venue 000011 uses city Oskava u Uničova (MCH archive); preserve Oskava-Libina as a variant locality in description.",
-      "Do not split the conflicting Antirockfest date sources into separate events without evidence; retain year-only date."
+      "MCH Band 000055 linked to premiere of Gorleben at Kulturní středisko Opatov, 13 Sep 1985 (event 000025, venue 000012).",
+      "MCH Band 000055 linked to Gorleben final performance in Martin, 6 Dec 1986 (event 000026, no venue).",
+      "Festival nezávislé české a slovenské kultury in Wrocław, 3–5 Nov 1989; MCH Band 000055 and Šanov 1 000056 performed 5 Nov at Sál Vysoké školy uměleckoprůmyslové 000013 (event 000027).",
+      "Permutant '89, 2 Dec 1989, Den Grå Hal 000014, Christiania, København; MCH Band 000055 (event 000028).",
+      "Gorleben is an MCH Band programme/recording, not a band. Extempore is not a new profile; MCH Band and Šanov 1 are distinct bands.",
+      "Foreign venues are included only because they are directly connected to Czech band MCH Band; Wrocław festival also connects Czech punk band Šanov 1.",
+      "Venue 000012 address remains null; the current Opatovská 14 listing is not assumed to be the exact historical KS Opatov building. Den Grå Hal address uses official venue contact details."
     ],
     "checklist": {
       "audit_previous_transaction_and_recent_commits": true,
       "audit_active_counts_and_indexes": true,
       "verify_reserved_ids_and_paths": true,
-      "research_kamenec_and_antirockfest_sources": true,
-      "confirm_orchestr_bissext_identity": true,
-      "confirm_mch_band_extempore_gorleben_identity": true,
-      "update_kamenec_event_000021": true,
-      "create_orchestr_bissext_profile": true,
-      "create_mch_band_profile": true,
-      "create_statek_janka_soldana_venue": true,
-      "create_antirockfest_event_000024": true,
-      "update_related_band_profiles": true,
-      "update_band_venue_event_indexes": true,
-      "reserve_counters": true,
-      "validate_all_json_and_links": true,
-      "update_status_last": true,
-      "final_read_back": true,
-      "final_commit": true
+      "research_gorleben_programme_and_international_events": true,
+      "create_sanov1_profile": false,
+      "update_mch_band_profile": false,
+      "create_opatov_venue": false,
+      "create_wroclaw_venue": false,
+      "create_den_gra_hal_venue": false,
+      "create_gorleben_premiere_event": false,
+      "create_gorleben_final_event": false,
+      "create_wroclaw_festival_event": false,
+      "create_permutant_event": false,
+      "update_indexes": false,
+      "reserve_counters": false,
+      "validate_all_json_and_links": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "Transaction complete. Status.json was the last data-file write. All entity, event, index, counter, status and research-document writes have been read back. No production import.",
-    "validation": "Final read-back passed after status.json was written last. Orchestr Bissext 000054 and MCH Band 000055, venue 000011, event 000024, expanded event 000021 and updated profiles 000031/000036/000043/000048/000053 parse correctly. Event 000024 has five band links plus Otakar Veverka as a person; event 000021 has five unique band links and no invented day or venue. Indexes M/O, CZ venue and CZ 1986 event contain new paths once. Active Git tree: 55 bands, 11 venues, 24 events, 0 tours; no duplicate IDs within types. Counters and status both 55/11/24/0. Work log contains steps 42–46; checkpoint, dossier and repair log read back. Production import=false.",
-    "completed_at": "2026-12-05T14:26:00+01:00"
+    "notes": "Research and pre-write audit complete. No entity write has occurred. Previous transaction committed and counters/status agree at 55/11/24/0. Production import=false.",
+    "validation": ""
   },
   "last_completed": {
     "transaction_id": "antirockfest-86-kamenec-1986-20261205-27",
