@@ -1902,3 +1902,13 @@ Pokračovat říjnem až prosincem 1994: Kamenná, Hradec Králové, Brno, Jihla
 
 ### Další krok – Našrot
 Začít rok **1995**: lednová/únorová pauza a Mírovka s Red Nose; HC festival Scrape ’n’ Bastards v pražském Belmondu; březnové Futurum a U Kroupů v Havlíčkově Brodě; dále jarní a letní koncerty, zahraniční vazby a turné 4 Maniacs Tour (podzim 1995). Neopakovat již existující eventy 000607–000611.
+
+
+### Našrot 1994 – doplnění opomenutého jara (2026-12-05)
+
+- Při úplné kontrole chronologie bylo zjištěno, že předchozí průchod přeskočil březen–červen 1994. Doplněny eventy **000794–000809**: Ostrava, Havířov, Hořice (N.V.Ú. 000029 a ĎETI), Barča Praha (program při vydání slovníku Kerrang; pramen jmenuje také Železnou neděli, Support Lesbiens, Kurtizány z 25. Avenue, Debustrol a Arakain), Pardubice, Alterna Komotovka, Kladno, Bunkr, Litomyšl, Bratislava, Rakovník, Brno, Liberec, Jihlava a Klub 007 Praha.
+- Vytvořeny samostatné source dossiers, aktualizovány indexy CZ/SK 1994, profil Našrotu a source dossier. Koncert s Bad Brains v Edenu není event – Našrot na něm nevystoupil.
+- Rok 1994 je nyní pokryt od ledna do prosince včetně zářijového turné Mechanical Destruction 000006. Counters: band **868**, venue **195**, event **809**, tour **6**. Produkční import neproveden.
+
+### Další krok – Našrot
+Pokračovat rokem **1995** od Mírovky a HC festivalu Scrape ’n’ Bastards; následně březen, Spring Tour 95, jarní a letní koncerty, Trutnov a 4 Maniacs Tour. Neopakovat roky 1992–1994 ani již zapsané eventy 000607–000611.
