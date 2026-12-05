@@ -2595,3 +2595,11 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Přímo přečtena recenze Jana Samsona „Rockfest ’88“ v Lidových novinách, květen 1988, s. 19. Recenze potvrzuje vystoupení HNF: celý sál zpíval „Svět se posral“. Zmiňuje také samostatné punkové pódium a šikanu punkových návštěvníků ze strany VB.
 - Recenze nedává denní lineup; potvrzuje již existující `performed` HNF v eventu 000006, ale nedovoluje změnit status F.P.B., Majklova strýčka ani Už jsme doma. Rubrika „Píseň měsíce“ o Staré dobré ruční práci není dokladem její účasti na festivalu.
 - Podrobnosti jsou v `rockfest-1988-tvrde-jadro.md`. Žádné nové ID ani eventové vazby nebyly vytvořeny.
+
+## Povinný audit katalogu po resetu – krok 28 (2026-12-05)
+
+- Kompletní Git tree a read-back: 25 kapel (ID 000001–000025), 8 míst (000001–000008), 14 akcí (000001–000014), 0 turné. ID jsou samostatná podle typu; žádná duplicita uvnitř typu.
+- Ověřeno všech 14 event JSON: interní ID odpovídají názvům souborů; všechny lineup `band_id` existují; všechny neprázdné `venue_id` odkazují na existující venue; `tour_id` je u všech null.
+- Indexy: 18 band indexů obsahuje všech 25 profilů, šest ročních event indexů všech 14 akcí, dva venue indexy všech 8 míst. Žádná chybějící nebo osiřelá položka.
+- Oprava: `counters.json.notes` obsahovalo zastaralé poznámky z předchozího katalogu; původní text 26 114 znaků byl přesunut do `legacy_notes_archive` a aktuální `notes` nyní popisuje pouze aktivní katalog. Oprava a důkazy jsou v `REPAIR-LOG.md`.
+- Závěr: v aktivním katalogu nebyla nalezena kolize ID ani chybějící eventová vazba. Produkční import neproveden.
