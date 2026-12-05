@@ -343,3 +343,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Venue 000015 Baráčnická rychta je aktivní a zahrnuto do čítače. Po opravě: Git tree 60 band / 15 venue / 31 event / 0 tour; counters 60/15/34/0. Indexy Mrtvých miminek obsahují jen finální event ID 000032–000034.
 - Trvalá metodická oprava: před každou alokací porovnat konkrétní navržená ID proti všem názvům souborů a obsahům záznamů stejného typu v aktuálním Git tree; samotný čítač ani počet souborů nestačí. Při souběžných commitech znovu načíst strom i dotčené indexy těsně před zápisem a při konfliktu sloučit změny z čerstvého obsahu.
 - Po read-backu jsou aktivní band/event/venue ID unikátní. Produkční import neproveden.
+
+
+## Uzavření Orchestr Bissext po kolizi – 2026-12-05
+- Po dokončení transakce Mrtvý miminka byly původní Orchestr eventy znovu založeny pod čerstvými ID 000035–000037. Původní ID 000029–000031 zůstávají retired.
+- Eventy 000035 Velichov 1980, 000036 Javornice 1984 a 000037 Baráčnická rychta/Louny 13. 6. 1990 mají validní JSON a odkazují na band 000054. Event 000037 odkazuje na venue 000015.
+- Indexy eventů CZ 1980, 1984 a 1990 odpovídají přesným cestám a neobsahují duplicitní položky.
+- Aktivní Git tree po opravě: 60 kapel, 15 míst, 34 akcí, 0 turné; bez duplicitních aktivních ID. Counters high-water 60/15/37/0, status se zapíše po závěrečném read-backu.
